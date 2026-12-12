@@ -31,40 +31,48 @@ Fish and chips: Battered fish with fries.
 ## Questions
 
 Type: short
-Q: Which food & cuisine fits this description: Roast duck with crispy skin, served with pancakes.
+Q: Roast duck with crispy skin, served with pancakes. Which food or cuisine is this?
 A: Peking duck
 Choices: Hummus and falafel ; Maple syrup
 
 Type: short
-Q: Which food & cuisine fits this description: Beef or chicken noodle soup with herbs.
+Q: Beef or chicken noodle soup with herbs. Which food or cuisine is this?
 A: Pho
 Choices: Tacos ; Croissant
 
 Type: short
-Q: Which food & cuisine fits this description: Stir-fried rice noodles promoted as a national dish in the 1930s–40s.
+Q: Stir-fried rice noodles promoted as a national dish in the 1930s–40s. Which food or cuisine is this?
 A: Pad thai
 Choices: Montreal smoked meat ; Hamburger
 
 Type: short
-Q: Which food & cuisine fits this description: Fermented spicy cabbage.
+Q: Fermented spicy cabbage. Which food or cuisine is this?
 A: Kimchi
 Choices: Hummus and falafel ; Peking duck
 
 Type: short
-Q: Which food & cuisine fits this description: Saffron rice with seafood or meat, cooked in a wide pan.
+Q: Saffron rice with seafood or meat, cooked in a wide pan. Which food or cuisine is this?
 A: Paella
 Choices: Hamburger ; Ramen
 
 Type: short
-Q: Which food & cuisine fits this description: Laminated buttery pastry.
+Q: Laminated buttery pastry. Which food or cuisine is this?
 A: Croissant
 Choices: Tacos ; Coffee
 
 Type: short
-Q: Which food & cuisine fits this description: Battered fish with fries.
+Q: Battered fish with fries. Which food or cuisine is this?
 A: Fish and chips
 Choices: Chocolate ; Tacos
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Peking duck, Pho, Pad thai, Kimchi).
 Model: Peking duck: Roast duck with crispy skin, served with pancakes. Pho: Beef or chicken noodle soup with herbs. Pad thai: Stir-fried rice noodles promoted as a national dish in the 1930s–40s.
+
+Type: explain
+Q: Compare Peking duck and Pho. What is each one, and what is the key difference between them?
+Model: Peking duck: Roast duck with crispy skin, served with pancakes. Pho: Beef or chicken noodle soup with herbs.
+
+Type: explain
+Q: Compare Pad thai and Kimchi. What is each one, and what is the key difference between them?
+Model: Pad thai: Stir-fried rice noodles promoted as a national dish in the 1930s–40s. Kimchi: Fermented spicy cabbage.

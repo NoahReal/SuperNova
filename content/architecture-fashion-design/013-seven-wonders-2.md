@@ -31,7 +31,7 @@ What is the list for Christ the Redeemer? New Seven Wonders.
 ## Questions
 
 Type: short
-Q: Which seven wonder fits this description: New Seven Wonders (2007)
+Q: New Seven Wonders (2007). Which seven wonder is this?
 A: Great Wall of China
 Choices: Hanging Gardens of Babylon ; Mausoleum at Halicarnassus
 
@@ -68,3 +68,11 @@ Choices: Ancient ; Great Wall of China
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Wall of China, Petra, Colosseum, Chichén Itzá).
 Model: Great Wall of China: New Seven Wonders (2007). What is the list for Petra? New Seven Wonders. What is the list for Colosseum? New Seven Wonders.
+
+Type: explain
+Q: Compare Great Wall of China and Petra. What is each one, and what is the key difference between them?
+Model: Great Wall of China: New Seven Wonders (2007). What is the list for Petra? New Seven Wonders.
+
+Type: explain
+Q: Compare Colosseum and Chichén Itzá. What is each one, and what is the key difference between them?
+Model: What is the list for Colosseum? New Seven Wonders. What is the list for Chichén Itzá? New Seven Wonders.

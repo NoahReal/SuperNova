@@ -33,45 +33,53 @@ Cryptocurrency: Digital money on blockchains (Bitcoin, Ethereum); highly volatil
 ## Questions
 
 Type: short
-Q: Which finance fits this description: Funding high-growth startups for equity.
+Q: Funding high-growth startups for equity. Which finance is this?
 A: Venture capital
 Choices: Credit rating ; Big Five Canadian banks
 
 Type: short
-Q: Which finance fits this description: Advising on deals, raising capital (Goldman Sachs, JPMorgan, Morgan Stanley).
+Q: Advising on deals, raising capital (Goldman Sachs, JPMorgan, Morgan Stanley). Which finance is this?
 A: Investment banking
 Choices: Index funds ; Derivatives
 
 Type: short
-Q: Which finance fits this description: RBC, TD, Scotiabank, BMO, CIBC, National Bank is sixth.
+Q: RBC, TD, Scotiabank, BMO, CIBC, National Bank is sixth. Which finance is this?
 A: Big Five Canadian banks
 Choices: CAPM and beta ; Bull and bear markets
 
 Type: short
-Q: Which finance fits this description: Lightly regulated funds using varied strategies for wealthy investors.
+Q: Lightly regulated funds using varied strategies for wealthy investors. Which finance is this?
 A: Hedge funds
 Choices: P/E ratio ; Investment banking
 
 Type: short
-Q: Which finance fits this description: Advising clients on investments, taxes and estate planning.
+Q: Advising clients on investments, taxes and estate planning. Which finance is this?
 A: Wealth management
 Choices: Interest rates and the yield curve ; Efficient market hypothesis
 
 Type: short
-Q: Which finance fits this description: AAA to junk, agencies S&P, Moody's, Fitch, DBRS Morningstar (Canadian).
+Q: AAA to junk, agencies S&P, Moody's, Fitch, DBRS Morningstar (Canadian). Which finance is this?
 A: Credit rating
 Choices: Derivatives ; Leveraged buyout
 
 Type: short
-Q: Which finance fits this description: An inverted yield curve (short rates above long rates) has often preceded recessions.
+Q: An inverted yield curve (short rates above long rates) has often preceded recessions. Which finance is this?
 A: Interest rates and the yield curve
 Choices: Diversification ; Cryptocurrency
 
 Type: short
-Q: Which finance fits this description: Digital money on blockchains (Bitcoin, Ethereum), highly volatile.
+Q: Digital money on blockchains (Bitcoin, Ethereum), highly volatile. Which finance is this?
 A: Cryptocurrency
 Choices: Efficient market hypothesis ; Venture capital
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Venture capital, Investment banking, Big Five Canadian banks, Hedge funds).
 Model: Venture capital: Funding high-growth startups for equity. Investment banking: Advising on deals, raising capital (Goldman Sachs, JPMorgan, Morgan Stanley). Big Five Canadian banks: RBC, TD, Scotiabank, BMO, CIBC, National Bank is sixth.
+
+Type: explain
+Q: Compare Venture capital and Investment banking. What is each one, and what is the key difference between them?
+Model: Venture capital: Funding high-growth startups for equity. Investment banking: Advising on deals, raising capital (Goldman Sachs, JPMorgan, Morgan Stanley).
+
+Type: explain
+Q: Compare Big Five Canadian banks and Hedge funds. What is each one, and what is the key difference between them?
+Model: Big Five Canadian banks: RBC, TD, Scotiabank, BMO, CIBC, National Bank is sixth. Hedge funds: Lightly regulated funds using varied strategies for wealthy investors.

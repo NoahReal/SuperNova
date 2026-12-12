@@ -105,3 +105,11 @@ Why: Warmth speeds it. Too hot kills it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Searing and browning, Salt and flavour, Deglazing, Roux).
 Model: Why does a dry surface brown better? Water must evaporate before browning can occur above 140 C. Why does salt improve flavour? It suppresses bitterness and boosts other tastes. What is deglazing? Adding liquid to a hot pan to lift browned bits into a sauce.
+
+Type: explain
+Q: Compare Searing and browning and Salt and flavour. What is each one, and what is the key difference between them?
+Model: Why does a dry surface brown better? Water must evaporate before browning can occur above 140 C. Why does salt improve flavour? It suppresses bitterness and boosts other tastes.
+
+Type: explain
+Q: Compare Deglazing and Roux. What is each one, and what is the key difference between them?
+Model: What is deglazing? Adding liquid to a hot pan to lift browned bits into a sauce. What is a roux? Equal parts fat and flour cooked together to thicken sauces.

@@ -83,3 +83,11 @@ Why: Too much hampers learning. Treating it as intelligence.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Habit, Flow, Phineas Gage, Mirror neurons).
 Model: How do habits form? Repetition in a stable context links cue to action. What is flow? Deep absorption in a challenging task matching your skill. Why is Phineas Gage famous? His frontal lobe injury changed his personality, showing brain areas shape behaviour.
+
+Type: explain
+Q: Compare Habit and Flow. What is each one, and what is the key difference between them?
+Model: How do habits form? Repetition in a stable context links cue to action. What is flow? Deep absorption in a challenging task matching your skill.
+
+Type: explain
+Q: Compare Phineas Gage and Mirror neurons. What is each one, and what is the key difference between them?
+Model: Why is Phineas Gage famous? His frontal lobe injury changed his personality, showing brain areas shape behaviour. What are mirror neurons? Cells that fire when performing and when observing an action.

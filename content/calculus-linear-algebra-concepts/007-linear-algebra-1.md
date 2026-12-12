@@ -118,3 +118,11 @@ Why: Basis vectors are independent. Dependence means redundancy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vector, Dot product, Matrix, Matrix multiplication).
 Model: What is a vector? A quantity with magnitude and direction, or an ordered list of numbers. What does the dot product tell you? How aligned two vectors are, zero means perpendicular. What does a matrix represent? A linear transformation or a table of numbers.
+
+Type: explain
+Q: Compare Vector and Dot product. What is each one, and what is the key difference between them?
+Model: What is a vector? A quantity with magnitude and direction, or an ordered list of numbers. What does the dot product tell you? How aligned two vectors are, zero means perpendicular.
+
+Type: explain
+Q: Compare Matrix and Matrix multiplication. What is each one, and what is the key difference between them?
+Model: What does a matrix represent? A linear transformation or a table of numbers. Why is matrix multiplication not commutative? Applying transformations in a different order gives different results.

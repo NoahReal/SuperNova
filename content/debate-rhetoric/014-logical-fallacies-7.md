@@ -23,20 +23,24 @@ Burden of the hasty cure: Accepting a remedy as proven because the patient got b
 ## Questions
 
 Type: short
-Q: Which logical fallacie fits this description: Asserting something is true simply because "I said so"
+Q: Asserting something is true simply because "I said so" Which logical fallacy is this?
 A: Red tape of authority: ipse dixit
 Choices: Straw man ; Cherry picking
 
 Type: short
-Q: Which logical fallacie fits this description: Arguing from an analogy whose similarities are not relevant
+Q: Arguing from an analogy whose similarities are not relevant. Which logical fallacy is this?
 A: Weak analogy
 Choices: Cherry picking ; Appeal to nature
 
 Type: short
-Q: Which logical fallacie fits this description: Accepting a remedy as proven because the patient got better afterward
+Q: Accepting a remedy as proven because the patient got better afterward. Which logical fallacy is this?
 A: Burden of the hasty cure
 Choices: Appeal to authority ; Tu quoque ("you too")
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Red tape of authority: ipse dixit, Weak analogy, Burden of the hasty cure).
 Model: Red tape of authority: ipse dixit: Asserting something is true simply because "I said so". Weak analogy: Arguing from an analogy whose similarities are not relevant. Burden of the hasty cure: Accepting a remedy as proven because the patient got better afterward.
+
+Type: explain
+Q: Compare Red tape of authority: ipse dixit and Weak analogy. What is each one, and what is the key difference between them?
+Model: Red tape of authority: ipse dixit: Asserting something is true simply because "I said so". Weak analogy: Arguing from an analogy whose similarities are not relevant.

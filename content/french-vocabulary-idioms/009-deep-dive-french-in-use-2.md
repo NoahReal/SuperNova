@@ -105,3 +105,11 @@ Why: Applies to le, la, je, ne. Not before aspirated h.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Il faut, Depuis, Y and en, Partitive articles).
 Model: What does il faut mean? It is necessary, or one must. How is depuis used with the present tense? Il habite ici depuis deux ans means he has lived here for two years. What do the pronouns y and en replace? Y replaces a place or à phrase, en replaces de plus a noun or quantity.
+
+Type: explain
+Q: Compare Il faut and Depuis. What is each one, and what is the key difference between them?
+Model: What does il faut mean? It is necessary, or one must. How is depuis used with the present tense? Il habite ici depuis deux ans means he has lived here for two years.
+
+Type: explain
+Q: Compare Y and en and Partitive articles. What is each one, and what is the key difference between them?
+Model: What do the pronouns y and en replace? Y replaces a place or à phrase, en replaces de plus a noun or quantity. What are partitive articles in French? Du, de la and des, meaning some.

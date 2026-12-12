@@ -27,30 +27,38 @@ Post-tropical storms (Fiona 2022): Fiona was the costliest storm in Atlantic Can
 ## Questions
 
 Type: short
-Q: Which environment fits this description: Meeting present needs without harming future generations.
+Q: Meeting present needs without harming future generations. Which environment is this?
 A: Sustainability
 Choices: Paris Agreement (2015) ; Ozone layer
 
 Type: short
-Q: Which environment fits this description: Total greenhouse gases caused by a person or product.
+Q: Total greenhouse gases caused by a person or product. Which environment is this?
 A: Carbon footprint
 Choices: Wildfires ; Nuclear power
 
 Type: short
-Q: Which environment fits this description: Reusing and recycling materials instead of throwing them away.
+Q: Reusing and recycling materials instead of throwing them away. Which environment is this?
 A: Circular economy
 Choices: Carbon footprint ; Greenhouse effect
 
 Type: short
-Q: Which environment fits this description: Canada's 2023 season was its worst on record (about 15 million hectares burned).
+Q: Canada's 2023 season was its worst on record (about 15 million hectares burned). Which environment is this?
 A: Wildfires
 Choices: Paris Agreement (2015) ; Post-tropical storms (Fiona 2022)
 
 Type: short
-Q: Which environment fits this description: Fiona was the costliest storm in Atlantic Canada, severely hitting PEI.
+Q: Fiona was the costliest storm in Atlantic Canada, severely hitting PEI. Which environment is this?
 A: Post-tropical storms (Fiona 2022)
 Choices: Kyoto Protocol (1997) ; Coral bleaching
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sustainability, Carbon footprint, Circular economy, Wildfires).
 Model: Sustainability: Meeting present needs without harming future generations. Carbon footprint: Total greenhouse gases caused by a person or product. Circular economy: Reusing and recycling materials instead of throwing them away.
+
+Type: explain
+Q: Compare Sustainability and Carbon footprint. What is each one, and what is the key difference between them?
+Model: Sustainability: Meeting present needs without harming future generations. Carbon footprint: Total greenhouse gases caused by a person or product.
+
+Type: explain
+Q: Compare Circular economy and Wildfires. What is each one, and what is the key difference between them?
+Model: Circular economy: Reusing and recycling materials instead of throwing them away. Wildfires: Canada's 2023 season was its worst on record (about 15 million hectares burned).

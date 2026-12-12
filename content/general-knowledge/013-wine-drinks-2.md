@@ -31,40 +31,48 @@ Wine terms: Terroir (place), tannin (dryness), vintage (year), sommelier (wine e
 ## Questions
 
 Type: short
-Q: Which wine & drink fits this description: Aromatic white from dry to sweet.
+Q: Aromatic white from dry to sweet. Which wine or drink is this?
 A: Riesling
 Choices: Prosecco ; Sake
 
 Type: short
-Q: Which wine & drink fits this description: Sparkling wine made by second fermentation in the bottle.
+Q: Sparkling wine made by second fermentation in the bottle. Which wine or drink is this?
 A: Champagne
 Choices: Rum ; Gin
 
 Type: short
-Q: Which wine & drink fits this description: Sparkling wine made in tanks.
+Q: Sparkling wine made in tanks. Which wine or drink is this?
 A: Prosecco
 Choices: Merlot ; Syrah / Shiraz
 
 Type: short
-Q: Which wine & drink fits this description: Sweet wine from grapes frozen on the vine, Canada is the world's largest producer.
+Q: Sweet wine from grapes frozen on the vine, Canada is the world's largest producer. Which wine or drink is this?
 A: Icewine
 Choices: Gin ; Malbec
 
 Type: short
-Q: Which wine & drink fits this description: Crisp white wine appellation.
+Q: Crisp white wine appellation. Which wine or drink is this?
 A: Nova Scotia Tidal Bay
 Choices: Chardonnay ; Champagne
 
 Type: short
-Q: Which wine & drink fits this description: Fortified wines.
+Q: Fortified wines. Which wine or drink is this?
 A: Port and sherry
 Choices: Malbec ; Icewine
 
 Type: short
-Q: Which wine & drink fits this description: Terroir (place), tannin (dryness), vintage (year), sommelier (wine expert).
+Q: Terroir (place), tannin (dryness), vintage (year), sommelier (wine expert). Which wine or drink is this?
 A: Wine terms
 Choices: Sauvignon Blanc ; Rum
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Riesling, Champagne, Prosecco, Icewine).
 Model: Riesling: Aromatic white from dry to sweet. Champagne: Sparkling wine made by second fermentation in the bottle. Prosecco: Sparkling wine made in tanks.
+
+Type: explain
+Q: Compare Riesling and Champagne. What is each one, and what is the key difference between them?
+Model: Riesling: Aromatic white from dry to sweet. Champagne: Sparkling wine made by second fermentation in the bottle.
+
+Type: explain
+Q: Compare Prosecco and Icewine. What is each one, and what is the key difference between them?
+Model: Prosecco: Sparkling wine made in tanks. Icewine: Sweet wine from grapes frozen on the vine, Canada is the world's largest producer.

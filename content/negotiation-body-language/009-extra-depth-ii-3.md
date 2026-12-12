@@ -118,3 +118,11 @@ Why: Context. Same.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Deadline, Good cop, Nibble, Walk away).
 Model: How do deadlines affect negotiation? They pressure parties toward concessions. What is good cop bad cop? Contrasting tones to extract concessions. What is nibbling? Asking for small extras at the end.
+
+Type: explain
+Q: Compare Deadline and Good cop. What is each one, and what is the key difference between them?
+Model: How do deadlines affect negotiation? They pressure parties toward concessions. What is good cop bad cop? Contrasting tones to extract concessions.
+
+Type: explain
+Q: Compare Nibble and Walk away. What is each one, and what is the key difference between them?
+Model: What is nibbling? Asking for small extras at the end. Why must you be willing to walk away? It protects against bad deals.

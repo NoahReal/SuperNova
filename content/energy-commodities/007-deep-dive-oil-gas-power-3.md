@@ -93,3 +93,11 @@ Why: Demand for lithium and copper rises. Mining brings environmental costs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cobalt supply, Wheat and food prices, Hedging with futures, Carbon credits).
 Model: Why is cobalt supply controversial? Most comes from the Democratic Republic of the Congo, with labour concerns. Why does a Black Sea disruption affect wheat prices? Ukraine and Russia export a large share of global wheat. How do airlines hedge fuel? They buy futures or options to lock in future fuel prices.
+
+Type: explain
+Q: Compare Cobalt supply and Wheat and food prices. What is each one, and what is the key difference between them?
+Model: Why is cobalt supply controversial? Most comes from the Democratic Republic of the Congo, with labour concerns. Why does a Black Sea disruption affect wheat prices? Ukraine and Russia export a large share of global wheat.
+
+Type: explain
+Q: Compare Hedging with futures and Carbon credits. What is each one, and what is the key difference between them?
+Model: How do airlines hedge fuel? They buy futures or options to lock in future fuel prices. What is a carbon credit? A tradable certificate for reducing or removing one tonne of CO2.

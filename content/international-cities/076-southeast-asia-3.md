@@ -97,3 +97,11 @@ Why: Vientiane sits on a river and as a national capital, at about 17.95°N, 102
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Da Nang, Siem Reap, Phnom Penh, Vientiane).
 Model: Where is Da Nang, and what is it best known for? Vietnam. Beaches and the Dragon Bridge. Where is Siem Reap, and what is it best known for? Cambodia. The gateway to Angkor Wat. Where is Phnom Penh, and what is it best known for? Cambodia. Capital at the confluence of the Mekong and Tonlé Sap rivers.
+
+Type: explain
+Q: Compare Da Nang and Siem Reap. What is each one, and what is the key difference between them?
+Model: Where is Da Nang, and what is it best known for? Vietnam. Beaches and the Dragon Bridge. Where is Siem Reap, and what is it best known for? Cambodia. The gateway to Angkor Wat.
+
+Type: explain
+Q: Compare Phnom Penh and Vientiane. What is each one, and what is the key difference between them?
+Model: Where is Phnom Penh, and what is it best known for? Cambodia. Capital at the confluence of the Mekong and Tonlé Sap rivers. Where is Vientiane, and what is it best known for? Laos. A quiet capital on the Mekong.

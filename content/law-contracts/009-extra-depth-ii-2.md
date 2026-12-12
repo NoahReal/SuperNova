@@ -117,3 +117,11 @@ Why: Fault is apportioned. Barring all recovery.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Restraint of trade, Liquidated damages, Penalty clause, Tort).
 Model: When is a non-compete enforceable? When reasonable in time, area and scope. What is a liquidated damages clause? A pre-agreed sum payable on breach. Why are penalty clauses unenforceable? They punish rather than compensate.
+
+Type: explain
+Q: Compare Restraint of trade and Liquidated damages. What is each one, and what is the key difference between them?
+Model: When is a non-compete enforceable? When reasonable in time, area and scope. What is a liquidated damages clause? A pre-agreed sum payable on breach.
+
+Type: explain
+Q: Compare Penalty clause and Tort. What is each one, and what is the key difference between them?
+Model: Why are penalty clauses unenforceable? They punish rather than compensate. What is the neighbour principle? You owe a duty to those foreseeably affected by your actions.

@@ -97,3 +97,11 @@ Why: Kampala sits near mountains and as a national capital, at about 0.3°N, 32.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Asmara, Djibouti, Mogadishu, Kampala).
 Model: Where is Asmara, and what is it best known for? Eritrea. An Art Deco and modernist highland capital. Where is Djibouti, and what is it best known for? Djibouti. A strategic Red Sea port at the Horn of Africa. Where is Mogadishu, and what is it best known for? Somalia. A long-standing Indian Ocean port and capital.
+
+Type: explain
+Q: Compare Asmara and Djibouti. What is each one, and what is the key difference between them?
+Model: Where is Asmara, and what is it best known for? Eritrea. An Art Deco and modernist highland capital. Where is Djibouti, and what is it best known for? Djibouti. A strategic Red Sea port at the Horn of Africa.
+
+Type: explain
+Q: Compare Mogadishu and Kampala. What is each one, and what is the key difference between them?
+Model: Where is Mogadishu, and what is it best known for? Somalia. A long-standing Indian Ocean port and capital. Where is Kampala, and what is it best known for? Uganda. A hill city near Lake Victoria.

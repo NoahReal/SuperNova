@@ -81,3 +81,11 @@ Why: Speeds iteration. Models must be validated.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Failure analysis, Hydraulics, Lean manufacturing, Six Sigma).
 Model: What did the Tacoma Narrows collapse teach? Wind-induced resonance can destroy bridges. How do hydraulic systems multiply force? Pressure is transmitted equally in a fluid, so a larger piston gives more force. What is lean manufacturing? Eliminating waste to deliver value efficiently.
+
+Type: explain
+Q: Compare Failure analysis and Hydraulics. What is each one, and what is the key difference between them?
+Model: What did the Tacoma Narrows collapse teach? Wind-induced resonance can destroy bridges. How do hydraulic systems multiply force? Pressure is transmitted equally in a fluid, so a larger piston gives more force.
+
+Type: explain
+Q: Compare Lean manufacturing and Six Sigma. What is each one, and what is the key difference between them?
+Model: What is lean manufacturing? Eliminating waste to deliver value efficiently. What does Six Sigma aim for? Reducing defects to about 3.4 per million.

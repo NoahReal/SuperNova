@@ -105,3 +105,11 @@ Why: Add a drill later. Buy quality.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (GFCI outlets, Radon, Sump pump, Humidity control).
 Model: What does a GFCI outlet do? It cuts power when it detects a ground fault. What is radon? A radioactive gas that seeps into homes and raises lung cancer risk. What is a sump pump? A pump that removes water from a basement pit.
+
+Type: explain
+Q: Compare GFCI outlets and Radon. What is each one, and what is the key difference between them?
+Model: What does a GFCI outlet do? It cuts power when it detects a ground fault. What is radon? A radioactive gas that seeps into homes and raises lung cancer risk.
+
+Type: explain
+Q: Compare Sump pump and Humidity control. What is each one, and what is the key difference between them?
+Model: What is a sump pump? A pump that removes water from a basement pit. What is the ideal indoor humidity? About 30 to 50 percent.

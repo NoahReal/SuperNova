@@ -33,45 +33,53 @@ Sobey family: Stellarton-based grocery giant; namesake of the Sobey School of Bu
 ## Questions
 
 Type: short
-Q: Which business leader fits this description: Grocery and retail family dynasty.
+Q: Grocery and retail family dynasty. Which business leader is this?
 A: Galen Weston
 Choices: Masayoshi Son ; Mukesh Ambani
 
 Type: short
-Q: Which business leader fits this description: Canada (Austrian-born)
+Q: Canada (Austrian-born). Which business leader is this?
 A: Frank Stronach
 Choices: Sobey family ; Masayoshi Son
 
 Type: short
-Q: Which business leader fits this description: Vancouver billionaire, Ripley's, Save-On-Foods.
+Q: Vancouver billionaire, Ripley's, Save-On-Foods. Which business leader is this?
 A: Jim Pattison
 Choices: Frank Stronach ; Akio Morita
 
 Type: short
-Q: Which business leader fits this description: Invented the snowmobile.
+Q: Invented the snowmobile. Which business leader is this?
 A: Joseph-Armand Bombardier
 Choices: Indra Nooyi ; John D. Rockefeller
 
 Type: short
-Q: Which business leader fits this description: Built Canada's coffee chain (Horton was an NHL star).
+Q: Built Canada's coffee chain (Horton was an NHL star). Which business leader is this?
 A: Ron Joyce and Tim Horton
 Choices: Mary Barra ; Amancio Ortega
 
 Type: short
-Q: Which business leader fits this description: Wild blueberry and telecom empire.
+Q: Wild blueberry and telecom empire. Which business leader is this?
 A: John Bragg
 Choices: Larry Fink ; Joseph-Armand Bombardier
 
 Type: short
-Q: Which business leader fits this description: Built Canada's biggest tech company.
+Q: Built Canada's biggest tech company. Which business leader is this?
 A: Tobias Lütke
 Choices: K. C. Irving ; Sam Walton
 
 Type: short
-Q: Which business leader fits this description: Stellarton-based grocery giant, namesake of the Sobey School of Business.
+Q: Stellarton-based grocery giant, namesake of the Sobey School of Business. Which business leader is this?
 A: Sobey family
 Choices: Ratan Tata ; Sam Walton
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Galen Weston, Frank Stronach, Jim Pattison, Joseph-Armand Bombardier).
 Model: Galen Weston: Grocery and retail family dynasty. Frank Stronach: Canada (Austrian-born). Jim Pattison: Vancouver billionaire, Ripley's, Save-On-Foods.
+
+Type: explain
+Q: Compare Galen Weston and Frank Stronach. What is each one, and what is the key difference between them?
+Model: Galen Weston: Grocery and retail family dynasty. Frank Stronach: Canada (Austrian-born).
+
+Type: explain
+Q: Compare Jim Pattison and Joseph-Armand Bombardier. What is each one, and what is the key difference between them?
+Model: Jim Pattison: Vancouver billionaire, Ripley's, Save-On-Foods. Joseph-Armand Bombardier: Invented the snowmobile.

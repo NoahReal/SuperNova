@@ -117,3 +117,11 @@ Why: Tankers. Ground.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Diego Garcia, Guam, Okinawa, Djibouti).
 Model: What is Diego Garcia? A US-UK base in the Indian Ocean. Why is Guam strategic? A US Pacific territory hosting bases. Why is Okinawa significant? It hosts major US forces in Japan.
+
+Type: explain
+Q: Compare Diego Garcia and Guam. What is each one, and what is the key difference between them?
+Model: What is Diego Garcia? A US-UK base in the Indian Ocean. Why is Guam strategic? A US Pacific territory hosting bases.
+
+Type: explain
+Q: Compare Okinawa and Djibouti. What is each one, and what is the key difference between them?
+Model: Why is Okinawa significant? It hosts major US forces in Japan. Why is Djibouti notable? It hosts several foreign bases near Bab-el-Mandeb.

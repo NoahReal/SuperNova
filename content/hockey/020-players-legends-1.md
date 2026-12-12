@@ -34,50 +34,63 @@ Quinn Hughes: Elite puck-moving defenceman and Norris Trophy winner.
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Widely seen as the best player in the world, with blinding speed, multiple MVPs with Edmonton and the 4 Nations winning goal in 2025.
+Q: Widely seen as the best player in the world, with blinding speed, multiple MVPs with Edmonton and the 4 Nations winning goal in 2025. Which player or legend is this?
 A: Connor McDavid
 Choices: Mike Bossy ; Bobby Hull
 
 Type: short
-Q: Which players & legend fits this description: German scoring star and McDavid's partner in Edmonton, a former Hart Trophy winner.
+Q: German scoring star and McDavid's partner in Edmonton, a former Hart Trophy winner. Which player or legend is this?
 A: Leon Draisaitl
 Choices: Auston Matthews ; Zach Werenski
 
 Type: short
-Q: Which players & legend fits this description: Nova Scotian from Cole Harbour, 2022 Cup winner and 2024 MVP with Colorado.
+Q: Nova Scotian from Cole Harbour, 2022 Cup winner and 2024 MVP with Colorado. Which player or legend is this?
 A: Nathan MacKinnon
 Choices: Wayne Gretzky ; Steve Yzerman
 
 Type: short
-Q: Which players & legend fits this description: Cole Harbour, NS legend with three Cups, two Olympic golds and the 2010 "Golden Goal."
+Q: Cole Harbour, NS legend with three Cups, two Olympic golds and the 2010 "Golden Goal." Which player or legend is this?
 A: Sidney Crosby
 Choices: Brady Tkachuk ; Paul Maurice
 
 Type: short
-Q: Which players & legend fits this description: Passed Wayne Gretzky in 2025 to become the NHL's all-time leading goal scorer, won the 2018 Cup.
+Q: Passed Wayne Gretzky in 2025 to become the NHL's all-time leading goal scorer, won the 2018 Cup. Which player or legend is this?
 A: Alex Ovechkin
 Choices: Artemi Panarin ; Nathan MacKinnon
 
 Type: short
-Q: Which players & legend fits this description: Toronto Maple Leafs captain and elite goal scorer.
+Q: Toronto Maple Leafs captain and elite goal scorer. Which player or legend is this?
 A: Auston Matthews
 Choices: Wayne Gretzky ; Daniel Sedin
 
 Type: short
-Q: Which players & legend fits this description: Tampa Bay's playmaking star and two-time Cup winner.
+Q: Tampa Bay's playmaking star and two-time Cup winner. Which player or legend is this?
 A: Nikita Kucherov
 Choices: Ken Dryden ; Hayley Wickenheiser
 
 Type: short
-Q: Which players & legend fits this description: Colorado defenceman who won the Norris, Conn Smythe and Cup in 2022.
+Q: Colorado defenceman who won the Norris, Conn Smythe and Cup in 2022. Which player or legend is this?
 A: Cale Makar
 Choices: Elias Pettersson ; Marc-André Fleury
 
 Type: short
-Q: Which players & legend fits this description: Elite puck-moving defenceman and Norris Trophy winner.
+Q: Elite puck-moving defenceman and Norris Trophy winner. Which player or legend is this?
 A: Quinn Hughes
 Choices: Steve Yzerman ; Brett Hull
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Connor McDavid, Leon Draisaitl, Nathan MacKinnon, Sidney Crosby).
 Model: Connor McDavid: Widely seen as the best player in the world, with blinding speed, multiple MVPs with Edmonton and the 4 Nations winning goal in 2025. Leon Draisaitl: German scoring star and McDavid's partner in Edmonton, a former Hart Trophy winner. Nathan MacKinnon: Nova Scotian from Cole Harbour, 2022 Cup winner and 2024 MVP with Colorado.
+
+Type: explain
+Q: Compare Connor McDavid and Leon Draisaitl. What is each one, and what is the key difference between them?
+Model: Connor McDavid: Widely seen as the best player in the world, with blinding speed, multiple MVPs with Edmonton and the 4 Nations winning goal in 2025. Leon Draisaitl: German scoring star and McDavid's partner in Edmonton, a former Hart Trophy winner.
+
+Type: explain
+Q: Compare Nathan MacKinnon and Sidney Crosby. What is each one, and what is the key difference between them?
+Model: Nathan MacKinnon: Nova Scotian from Cole Harbour, 2022 Cup winner and 2024 MVP with Colorado. Sidney Crosby: Cole Harbour, NS legend with three Cups, two Olympic golds and the 2010 "Golden Goal.".
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Sidney Crosby ; Nathan MacKinnon ; Connor McDavid
+Why: Sidney Crosby: 2010. Nathan MacKinnon: 2022. Connor McDavid: 2025.

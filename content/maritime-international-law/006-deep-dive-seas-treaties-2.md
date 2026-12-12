@@ -105,3 +105,11 @@ Why: Fishing and resources raise stakes. Patrols raise tension.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Port state control, Refugees at sea, Fisheries management, Illegal fishing).
 Model: What is port state control? Inspecting foreign ships in a country's ports for safety. What is the duty to rescue at sea? Ships must help people in distress. What do Regional Fisheries Management Organisations do? They set catch limits for shared fish stocks.
+
+Type: explain
+Q: Compare Port state control and Refugees at sea. What is each one, and what is the key difference between them?
+Model: What is port state control? Inspecting foreign ships in a country's ports for safety. What is the duty to rescue at sea? Ships must help people in distress.
+
+Type: explain
+Q: Compare Fisheries management and Illegal fishing. What is each one, and what is the key difference between them?
+Model: What do Regional Fisheries Management Organisations do? They set catch limits for shared fish stocks. What is IUU fishing? Illegal, unreported and unregulated fishing.

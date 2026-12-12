@@ -32,45 +32,53 @@ Mutation: Change in DNA; the raw material of evolution.
 ## Questions
 
 Type: short
-Q: Which biology fits this description: All living things are made of cells, cells come from other cells.
+Q: All living things are made of cells, cells come from other cells. Which biology is this?
 A: Cell theory
 Choices: Mutation ; CRISPR
 
 Type: short
-Q: Which biology fits this description: Simple cells without a nucleus (bacteria) vs cells with a nucleus (plants, animals, fungi).
+Q: Simple cells without a nucleus (bacteria) vs cells with a nucleus (plants, animals, fungi). Which biology is this?
 A: Prokaryotes vs eukaryotes
 Choices: Immune system ; Cellular respiration
 
 Type: short
-Q: Which biology fits this description: Nucleus (DNA), mitochondria (energy, "powerhouse of the cell"), ribosomes (protein), chloroplasts (photosynthesis).
+Q: Nucleus (DNA), mitochondria (energy, "powerhouse of the cell"), ribosomes (protein), chloroplasts (photosynthesis). Which biology is this?
 A: Organelles
 Choices: Homeostasis ; Prokaryotes vs eukaryotes
 
 Type: short
-Q: Which biology fits this description: Double-helix molecule carrying genetic instructions, four bases A, T, C, G, structure found 1953 (Watson, Crick, Franklin, Wilkins).
+Q: Double-helix molecule carrying genetic instructions, four bases A, T, C, G, structure found 1953 (Watson, Crick, Franklin, Wilkins). Which biology is this?
 A: DNA
 Choices: Cellular respiration ; Organelles
 
 Type: short
-Q: Which biology fits this description: Genes are DNA segments coding proteins, humans have 23 chromosome pairs and about 20,000 genes.
+Q: Genes are DNA segments coding proteins, humans have 23 chromosome pairs and about 20,000 genes. Which biology is this?
 A: Genes and chromosomes
 Choices: Bacteria ; Prokaryotes vs eukaryotes
 
 Type: short
-Q: Which biology fits this description: DNA → RNA → protein (the "central dogma").
+Q: DNA → RNA → protein (the "central dogma"). Which biology is this?
 A: RNA and protein synthesis
 Choices: Homeostasis ; Classification
 
 Type: short
-Q: Which biology fits this description: Dominant and recessive traits (Mendel's peas).
+Q: Dominant and recessive traits (Mendel's peas). Which biology is this?
 A: Mendelian inheritance
 Choices: Classification ; Ecosystem
 
 Type: short
-Q: Which biology fits this description: Change in DNA, the raw material of evolution.
+Q: Change in DNA, the raw material of evolution. Which biology is this?
 A: Mutation
 Choices: Mendelian inheritance ; Genes and chromosomes
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cell theory, Prokaryotes vs eukaryotes, Organelles, DNA).
 Model: Cell theory: All living things are made of cells, cells come from other cells. Prokaryotes vs eukaryotes: Simple cells without a nucleus (bacteria) vs cells with a nucleus (plants, animals, fungi). Organelles: Nucleus (DNA), mitochondria (energy, "powerhouse of the cell"), ribosomes (protein), chloroplasts (photosynthesis).
+
+Type: explain
+Q: Compare Cell theory and Prokaryotes vs eukaryotes. What is each one, and what is the key difference between them?
+Model: Cell theory: All living things are made of cells, cells come from other cells. Prokaryotes vs eukaryotes: Simple cells without a nucleus (bacteria) vs cells with a nucleus (plants, animals, fungi).
+
+Type: explain
+Q: Compare Organelles and DNA. What is each one, and what is the key difference between them?
+Model: Organelles: Nucleus (DNA), mitochondria (energy, "powerhouse of the cell"), ribosomes (protein), chloroplasts (photosynthesis). DNA: Double-helix molecule carrying genetic instructions, four bases A, T, C, G, structure found 1953 (Watson, Crick, Franklin, Wilkins).

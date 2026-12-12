@@ -97,3 +97,11 @@ Why: Tripoli sits on a coast and as a national capital, at about 32.9°N, 13.2°
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tangier, Tunis, Algiers, Tripoli).
 Model: Where is Tangier, and what is it best known for? Morocco. A port on the Strait of Gibraltar where Africa meets Europe. Where is Tunis, and what is it best known for? Tunisia. Near ancient Carthage, with a historic medina. Where is Algiers, and what is it best known for? Algeria. The white city rising from the Mediterranean to the Casbah.
+
+Type: explain
+Q: Compare Tangier and Tunis. What is each one, and what is the key difference between them?
+Model: Where is Tangier, and what is it best known for? Morocco. A port on the Strait of Gibraltar where Africa meets Europe. Where is Tunis, and what is it best known for? Tunisia. Near ancient Carthage, with a historic medina.
+
+Type: explain
+Q: Compare Algiers and Tripoli. What is each one, and what is the key difference between them?
+Model: Where is Algiers, and what is it best known for? Algeria. The white city rising from the Mediterranean to the Casbah. Where is Tripoli, and what is it best known for? Libya. A Mediterranean capital with a Roman-era past.

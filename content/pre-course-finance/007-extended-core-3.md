@@ -107,3 +107,11 @@ Why: It returns cash and can raise earnings per share. Calling it a dividend.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sharpe ratio, CAPM, WACC, Capital structure).
 Model: What does the Sharpe ratio measure? Excess return per unit of risk. What does CAPM say? Expected return equals the risk-free rate plus beta times the market premium. What is WACC? The weighted average cost of a company's debt and equity financing.
+
+Type: explain
+Q: Compare Sharpe ratio and CAPM. What is each one, and what is the key difference between them?
+Model: What does the Sharpe ratio measure? Excess return per unit of risk. What does CAPM say? Expected return equals the risk-free rate plus beta times the market premium.
+
+Type: explain
+Q: Compare WACC and Capital structure. What is each one, and what is the key difference between them?
+Model: What is WACC? The weighted average cost of a company's debt and equity financing. What is capital structure? The mix of debt and equity a firm uses.

@@ -118,3 +118,11 @@ Why: Enables safe communication. Host countries can expel offenders.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inverted pyramid, Source verification, Anonymous sources, Media bias).
 Model: What is the inverted pyramid in news writing? Put the most important facts first and details after. How do journalists verify claims? Cross-check with independent sources and documents. When are anonymous sources justified? When information is important and sources face real risk.
+
+Type: explain
+Q: Compare Inverted pyramid and Source verification. What is each one, and what is the key difference between them?
+Model: What is the inverted pyramid in news writing? Put the most important facts first and details after. How do journalists verify claims? Cross-check with independent sources and documents.
+
+Type: explain
+Q: Compare Anonymous sources and Media bias. What is each one, and what is the key difference between them?
+Model: When are anonymous sources justified? When information is important and sources face real risk. How does bias enter news? Through story selection, framing, sourcing and ownership.

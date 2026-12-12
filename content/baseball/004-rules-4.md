@@ -31,40 +31,48 @@ Walk-off: A hit that ends the game in the bottom of the final inning.
 ## Questions
 
 Type: short
-Q: Which rule fits this description: On-base plus slugging measures hitting, Wins Above Replacement estimates a player's total value.
+Q: On-base plus slugging measures hitting, Wins Above Replacement estimates a player's total value. Which rule is this?
 A: OPS and WAR
 Choices: Balk ; Designated hitter
 
 Type: short
-Q: Which rule fits this description: 162 games, then a 12-team postseason: Wild Card Series, Division Series, League Championship Series and the best-of-seven World Series.
+Q: 162 games, then a 12-team postseason: Wild Card Series, Division Series, League Championship Series and the best-of-seven World Series. Which rule is this?
 A: MLB season
 Choices: Hit by pitch ; Cycle
 
 Type: short
-Q: Which rule fits this description: American League and National League, each with East, Central and West divisions.
+Q: American League and National League, each with East, Central and West divisions. Which rule is this?
 A: Leagues
 Choices: Hits ; Walk-off
 
 Type: short
-Q: Which rule fits this description: A no-hitter allows no hits, a perfect game allows no baserunners at all (only 24 in MLB history).
+Q: A no-hitter allows no hits, a perfect game allows no baserunners at all (only 24 in MLB history). Which rule is this?
 A: No-hitter / perfect game
 Choices: Walk-off ; Innings
 
 Type: short
-Q: Which rule fits this description: Leading the league in batting average, home runs and RBIs (or for pitchers: wins, strikeouts, ERA).
+Q: Leading the league in batting average, home runs and RBIs (or for pitchers: wins, strikeouts, ERA). Which rule is this?
 A: Triple Crown
 Choices: Run ; Hit by pitch
 
 Type: short
-Q: Which rule fits this description: A single, double, triple and home run in one game.
+Q: A single, double, triple and home run in one game. Which rule is this?
 A: Cycle
 Choices: ERA ; Strike
 
 Type: short
-Q: Which rule fits this description: A hit that ends the game in the bottom of the final inning.
+Q: A hit that ends the game in the bottom of the final inning. Which rule is this?
 A: Walk-off
 Choices: Home run ; Stolen base
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (OPS and WAR, MLB season, Leagues, No-hitter / perfect game).
 Model: OPS and WAR: On-base plus slugging measures hitting, Wins Above Replacement estimates a player's total value. MLB season: 162 games, then a 12-team postseason: Wild Card Series, Division Series, League Championship Series and the best-of-seven World Series. Leagues: American League and National League, each with East, Central and West divisions.
+
+Type: explain
+Q: Compare OPS and WAR and MLB season. What is each one, and what is the key difference between them?
+Model: OPS and WAR: On-base plus slugging measures hitting, Wins Above Replacement estimates a player's total value. MLB season: 162 games, then a 12-team postseason: Wild Card Series, Division Series, League Championship Series and the best-of-seven World Series.
+
+Type: explain
+Q: Compare Leagues and No-hitter / perfect game. What is each one, and what is the key difference between them?
+Model: Leagues: American League and National League, each with East, Central and West divisions. No-hitter / perfect game: A no-hitter allows no hits, a perfect game allows no baserunners at all (only 24 in MLB history).

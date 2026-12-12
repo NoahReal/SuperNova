@@ -30,40 +30,53 @@ Baptists: Adult believer's baptism; large in the US South.
 ## Questions
 
 Type: short
-Q: Which abrahamic branche fits this description: Led by the Pope in Rome, seven sacraments, tradition and scripture, Pope Leo XIV elected 2025.
+Q: Led by the Pope in Rome, seven sacraments, tradition and scripture, Pope Leo XIV elected 2025. Which abrahamic branch is this?
 A: Catholicism
 Choices: Shia Islam ; Pentecostalism
 
 Type: short
-Q: Which abrahamic branche fits this description: Split from Rome in 1054, patriarchs, icons, Russia, Greece, Balkans.
+Q: Split from Rome in 1054, patriarchs, icons, Russia, Greece, Balkans. Which abrahamic branch is this?
 A: Eastern Orthodoxy
 Choices: Methodism ; Protestantism
 
 Type: short
-Q: Which abrahamic branche fits this description: Began with Luther (1517): faith alone, scripture alone.
+Q: Began with Luther (1517): faith alone, scripture alone. Which abrahamic branch is this?
 A: Protestantism
 Choices: Catholicism ; Jehovah's Witnesses
 
 Type: short
-Q: Which abrahamic branche fits this description: Followers of Luther, Germany and Scandinavia.
+Q: Followers of Luther, Germany and Scandinavia. Which abrahamic branch is this?
 A: Lutheranism
 Choices: Baptists ; Protestantism
 
 Type: short
-Q: Which abrahamic branche fits this description: Church of England and global communion, Anglican Church of Canada.
+Q: Church of England and global communion, Anglican Church of Canada. Which abrahamic branch is this?
 A: Anglicanism
 Choices: Pentecostalism ; Sunni Islam
 
 Type: short
-Q: Which abrahamic branche fits this description: Predestination and God's sovereignty, Scotland, Netherlands.
+Q: Predestination and God's sovereignty, Scotland, Netherlands. Which abrahamic branch is this?
 A: Calvinism / Reformed / Presbyterian
 Choices: Methodism ; Sufism
 
 Type: short
-Q: Which abrahamic branche fits this description: Adult believer's baptism, large in the US South.
+Q: Adult believer's baptism, large in the US South. Which abrahamic branch is this?
 A: Baptists
 Choices: Hasidic Judaism ; Ahmadiyya
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Catholicism, Eastern Orthodoxy, Protestantism, Lutheranism).
 Model: Catholicism: Led by the Pope in Rome, seven sacraments, tradition and scripture, Pope Leo XIV elected 2025. Eastern Orthodoxy: Split from Rome in 1054, patriarchs, icons, Russia, Greece, Balkans. Protestantism: Began with Luther (1517): faith alone, scripture alone.
+
+Type: explain
+Q: Compare Catholicism and Eastern Orthodoxy. What is each one, and what is the key difference between them?
+Model: Catholicism: Led by the Pope in Rome, seven sacraments, tradition and scripture, Pope Leo XIV elected 2025. Eastern Orthodoxy: Split from Rome in 1054, patriarchs, icons, Russia, Greece, Balkans.
+
+Type: explain
+Q: Compare Protestantism and Lutheranism. What is each one, and what is the key difference between them?
+Model: Protestantism: Began with Luther (1517): faith alone, scripture alone. Lutheranism: Followers of Luther, Germany and Scandinavia.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Eastern Orthodoxy ; Protestantism ; Catholicism
+Why: Eastern Orthodoxy: 1054. Protestantism: 1517. Catholicism: 2025.

@@ -33,45 +33,53 @@ Ted Rogers: Cable and wireless giant.
 ## Questions
 
 Type: short
-Q: Which business leader fits this description: Fast fashion pioneer.
+Q: Fast fashion pioneer. Which business leader is this?
 A: Amancio Ortega
 Choices: Elon Musk ; Tobias Lütke
 
 Type: short
-Q: Which business leader fits this description: Airlines, music, space tourism.
+Q: Airlines, music, space tourism. Which business leader is this?
 A: Richard Branson
 Choices: Larry Fink ; Indra Nooyi
 
 Type: short
-Q: Which business leader fits this description: Asia's richest person for much of the 2010s–2020s.
+Q: Asia's richest person for much of the 2010s–2020s. Which business leader is this?
 A: Mukesh Ambani
 Choices: Jack Welch ; Joseph-Armand Bombardier
 
 Type: short
-Q: Which business leader fits this description: Expanded Tata globally (Jaguar Land Rover).
+Q: Expanded Tata globally (Jaguar Land Rover). Which business leader is this?
 A: Ratan Tata
 Choices: Indra Nooyi ; Bernard Arnault
 
 Type: short
-Q: Which business leader fits this description: Huge tech investor (Vision Fund).
+Q: Huge tech investor (Vision Fund). Which business leader is this?
 A: Masayoshi Son
 Choices: J. P. Morgan ; Oprah Winfrey
 
 Type: short
-Q: Which business leader fits this description: Newspaper empire, family now controls Thomson Reuters.
+Q: Newspaper empire, family now controls Thomson Reuters. Which business leader is this?
 A: Lord Thomson of Fleet
 Choices: Ron Joyce and Tim Horton ; Richard Branson
 
 Type: short
-Q: Which business leader fits this description: Built a Maritime empire in oil, forestry and shipping.
+Q: Built a Maritime empire in oil, forestry and shipping. Which business leader is this?
 A: K. C. Irving
 Choices: Bill Gates ; Sobey family
 
 Type: short
-Q: Which business leader fits this description: Cable and wireless giant.
+Q: Cable and wireless giant. Which business leader is this?
 A: Ted Rogers
 Choices: Jamie Dimon ; Charlie Munger
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Amancio Ortega, Richard Branson, Mukesh Ambani, Ratan Tata).
 Model: Amancio Ortega: Fast fashion pioneer. Richard Branson: Airlines, music, space tourism. Mukesh Ambani: Asia's richest person for much of the 2010s–2020s.
+
+Type: explain
+Q: Compare Amancio Ortega and Richard Branson. What is each one, and what is the key difference between them?
+Model: Amancio Ortega: Fast fashion pioneer. Richard Branson: Airlines, music, space tourism.
+
+Type: explain
+Q: Compare Mukesh Ambani and Ratan Tata. What is each one, and what is the key difference between them?
+Model: Mukesh Ambani: Asia's richest person for much of the 2010s–2020s. Ratan Tata: Expanded Tata globally (Jaguar Land Rover).

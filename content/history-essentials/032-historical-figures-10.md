@@ -33,45 +33,53 @@ Ho Chi Minh: Led Vietnam's independence struggle.
 ## Questions
 
 Type: short
-Q: Which historical figure fits this description: Glasnost and perestroika ended the Cold War.
+Q: Glasnost and perestroika ended the Cold War. Which historical figure is this?
 A: Mikhail Gorbachev
 Choices: Harriet Tubman ; Martin Luther King Jr.
 
 Type: short
-Q: Which historical figure fits this description: "Iron Lady", first female UK PM.
+Q: "Iron Lady", first female UK PM. Which historical figure is this?
 A: Margaret Thatcher
 Choices: Queen Victoria ; Vladimir Lenin
 
 Type: short
-Q: Which historical figure fits this description: Pushed the end of the Cold War.
+Q: Pushed the end of the Cold War. Which historical figure is this?
 A: Ronald Reagan
 Choices: Isaac Newton ; Martin Luther King Jr.
 
 Type: short
-Q: Which historical figure fits this description: Opened China's economy.
+Q: Opened China's economy. Which historical figure is this?
 A: Deng Xiaoping
 Choices: Confucius ; Frederick Douglass
 
 Type: short
-Q: Which historical figure fits this description: India's only female PM, assassinated.
+Q: India's only female PM, assassinated. Which historical figure is this?
 A: Indira Gandhi
 Choices: Kwame Nkrumah ; Constantine the Great
 
 Type: short
-Q: Which historical figure fits this description: One of the world's first female heads of government.
+Q: One of the world's first female heads of government. Which historical figure is this?
 A: Golda Meir
 Choices: Saladin ; Muhammad
 
 Type: short
-Q: Which historical figure fits this description: Ruled communist Cuba for nearly 50 years.
+Q: Ruled communist Cuba for nearly 50 years. Which historical figure is this?
 A: Fidel Castro
 Choices: Genghis Khan ; Johannes Gutenberg
 
 Type: short
-Q: Which historical figure fits this description: Led Vietnam's independence struggle.
+Q: Led Vietnam's independence struggle. Which historical figure is this?
 A: Ho Chi Minh
 Choices: Siddhartha Gautama (the Buddha) ; Simón Bolívar
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mikhail Gorbachev, Margaret Thatcher, Ronald Reagan, Deng Xiaoping).
 Model: Mikhail Gorbachev: Glasnost and perestroika ended the Cold War. Margaret Thatcher: "Iron Lady", first female UK PM. Ronald Reagan: Pushed the end of the Cold War.
+
+Type: explain
+Q: Compare Mikhail Gorbachev and Margaret Thatcher. What is each one, and what is the key difference between them?
+Model: Mikhail Gorbachev: Glasnost and perestroika ended the Cold War. Margaret Thatcher: "Iron Lady", first female UK PM.
+
+Type: explain
+Q: Compare Ronald Reagan and Deng Xiaoping. What is each one, and what is the key difference between them?
+Model: Ronald Reagan: Pushed the end of the Cold War. Deng Xiaoping: Opened China's economy.

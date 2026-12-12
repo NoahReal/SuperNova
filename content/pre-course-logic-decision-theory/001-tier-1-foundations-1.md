@@ -81,3 +81,11 @@ Why: Decision problems. Ignoring variance and bankroll.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Argument, Valid vs sound, Deductive vs inductive, Fallacy).
 Model: What is an argument in logic? Premises offered as support for a conclusion. What is the difference between valid and sound? Valid: conclusion follows from premises, sound: valid with true premises. How do deduction and induction differ? Deduction guarantees the conclusion, induction makes it probable.
+
+Type: explain
+Q: Compare Argument and Valid vs sound. What is each one, and what is the key difference between them?
+Model: What is an argument in logic? Premises offered as support for a conclusion. What is the difference between valid and sound? Valid: conclusion follows from premises, sound: valid with true premises.
+
+Type: explain
+Q: Compare Deductive vs inductive and Fallacy. What is each one, and what is the key difference between them?
+Model: How do deduction and induction differ? Deduction guarantees the conclusion, induction makes it probable. What is a logical fallacy? A pattern of reasoning that looks persuasive but is flawed.

@@ -82,3 +82,11 @@ Why: Refiners earn from the price gap between inputs and outputs. Margins swing 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inelastic demand, OPEC and spare capacity, Shale economics, LNG).
 Model: Why do small supply shifts cause large oil price swings? Short-run demand and supply are both inelastic, so price must jump to balance. How does OPEC influence prices? It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer. Why did US shale change oil markets? Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply.
+
+Type: explain
+Q: Compare Inelastic demand and OPEC and spare capacity. What is each one, and what is the key difference between them?
+Model: Why do small supply shifts cause large oil price swings? Short-run demand and supply are both inelastic, so price must jump to balance. How does OPEC influence prices? It coordinates output quotas, and spare capacity lets Saudi Arabia act as swing producer.
+
+Type: explain
+Q: Compare Shale economics and LNG. What is each one, and what is the key difference between them?
+Model: Why did US shale change oil markets? Horizontal drilling and fracking made shale wells quick and flexible to drill, adding responsive supply. Why is natural gas harder to trade globally than oil? Gas must be liquefied at minus 162 C, shipped and regasified, requiring costly terminals.

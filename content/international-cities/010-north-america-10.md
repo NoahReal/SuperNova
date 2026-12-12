@@ -122,3 +122,11 @@ Why: Santo Domingo sits on a coast, in a tropical climate, with a historic old t
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Guanajuato, Havana, San Juan, Kingston).
 Model: Guanajuato, Mexico.: Colourful hillside colonial town with tunnels and silver history. Where is Havana, and what is it best known for? Cuba. Classic American cars and colonial architecture on the Malecón. Where is San Juan, and what is it best known for? Puerto Rico. Old San Juan fortresses and Caribbean colour.
+
+Type: explain
+Q: Compare Guanajuato and Havana. What is each one, and what is the key difference between them?
+Model: Guanajuato, Mexico.: Colourful hillside colonial town with tunnels and silver history. Where is Havana, and what is it best known for? Cuba. Classic American cars and colonial architecture on the Malecón.
+
+Type: explain
+Q: Compare San Juan and Kingston. What is each one, and what is the key difference between them?
+Model: Where is San Juan, and what is it best known for? Puerto Rico. Old San Juan fortresses and Caribbean colour. Where is Kingston, and what is it best known for? Jamaica. The birthplace of reggae and the home of Bob Marley's legacy.

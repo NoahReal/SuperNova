@@ -117,3 +117,11 @@ Why: Only the good's own price moves along the curve. Mixing up the two is a com
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Public goods, Asymmetric information, Comparative advantage, Game theory in markets).
 Model: Why do markets underprovide public goods? People can free ride because use is non-excludable and non-rival. How does asymmetric information cause market failure? When one side knows more, bad products or risks can drive out good ones, as in the market for lemons. What is comparative advantage? Producing at lower opportunity cost than others, so trade benefits both.
+
+Type: explain
+Q: Compare Public goods and Asymmetric information. What is each one, and what is the key difference between them?
+Model: Why do markets underprovide public goods? People can free ride because use is non-excludable and non-rival. How does asymmetric information cause market failure? When one side knows more, bad products or risks can drive out good ones, as in the market for lemons.
+
+Type: explain
+Q: Compare Comparative advantage and Game theory in markets. What is each one, and what is the key difference between them?
+Model: What is comparative advantage? Producing at lower opportunity cost than others, so trade benefits both. What is a Nash equilibrium in pricing? A state where no firm benefits from changing its price alone.

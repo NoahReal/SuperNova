@@ -105,3 +105,11 @@ Why: Volatility. None.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rice, Tariffs, Export bans, Food prices index).
 Model: Which region grows most rice? Asia. How do tariffs affect food trade? Raise import prices and shift flows. Why do export bans matter? They spike global prices.
+
+Type: explain
+Q: Compare Rice and Tariffs. What is each one, and what is the key difference between them?
+Model: Which region grows most rice? Asia. How do tariffs affect food trade? Raise import prices and shift flows.
+
+Type: explain
+Q: Compare Export bans and Food prices index. What is each one, and what is the key difference between them?
+Model: Why do export bans matter? They spike global prices. What is the FAO Food Price Index? A measure of global food commodity prices.

@@ -79,7 +79,7 @@ A: Minnesota Lynx
 Choices: NBA Finals 1988 ; NBA Finals 1976
 
 Type: short
-Q: Which championship fits this description: Indiana Fever
+Q: Indiana Fever. Which championship is this?
 A: WNBA Finals 2012
 Choices: Baltimore Bullets ; Las Vegas Aces
 
@@ -101,3 +101,16 @@ Choices: NBA MVP (regular season) 2010-11 ; NBA Finals 1949
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (WNBA Finals 2003, WNBA Finals 2004, WNBA Finals 2005, WNBA Finals 2006).
 Model: Who was the winner of WNBA Finals 2003? Detroit Shock. Who was the winner of WNBA Finals 2004? Seattle Storm. WNBA Finals 2005: Sacramento Monarchs.
+
+Type: explain
+Q: Compare WNBA Finals 2003 and WNBA Finals 2004. What is each one, and what is the key difference between them?
+Model: Who was the winner of WNBA Finals 2003? Detroit Shock. Who was the winner of WNBA Finals 2004? Seattle Storm.
+
+Type: explain
+Q: Compare WNBA Finals 2005 and WNBA Finals 2006. What is each one, and what is the key difference between them?
+Model: WNBA Finals 2005: Sacramento Monarchs. Who was the winner of WNBA Finals 2006? Detroit Shock.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: WNBA Finals 2003 ; WNBA Finals 2004 ; WNBA Finals 2005 ; WNBA Finals 2006 ; WNBA Finals 2007
+Why: WNBA Finals 2003: 2003. WNBA Finals 2004: 2004. WNBA Finals 2005: 2005. WNBA Finals 2006: 2006. WNBA Finals 2007: 2007.

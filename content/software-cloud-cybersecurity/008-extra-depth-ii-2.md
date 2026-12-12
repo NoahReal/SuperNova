@@ -118,3 +118,11 @@ Why: Keys required. Hash.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (API, REST, Microservices, CI/CD).
 Model: What is an API? A defined interface for software to communicate. What is REST? An architectural style using HTTP resources. What are microservices? Small independent services forming an app.
+
+Type: explain
+Q: Compare API and REST. What is each one, and what is the key difference between them?
+Model: What is an API? A defined interface for software to communicate. What is REST? An architectural style using HTTP resources.
+
+Type: explain
+Q: Compare Microservices and CI/CD. What is each one, and what is the key difference between them?
+Model: What are microservices? Small independent services forming an app. What is CI/CD? Automated build, test and deployment pipelines.

@@ -33,45 +33,53 @@ Fergie Jenkins: First Canadian in the Hall of Fame, from Chatham, Ontario.
 ## Questions
 
 Type: short
-Q: Which people fits this description: Record 262 hits in a season, 4,367 pro hits combined in Japan and MLB.
+Q: Record 262 hits in a season, 4,367 pro hits combined in Japan and MLB. Which person is this?
 A: Ichiro Suzuki
 Choices: Greg Maddux ; Clayton Kershaw
 
 Type: short
-Q: Which people fits this description: Professional baseball's career home-run leader.
+Q: Professional baseball's career home-run leader. Which person is this?
 A: Sadaharu Oh
 Choices: John Schneider ; Cal Quantrill
 
 Type: short
-Q: Which people fits this description: Star whose career was marred by a steroid suspension.
+Q: Star whose career was marred by a steroid suspension. Which person is this?
 A: Alex Rodriguez
 Choices: Ty Cobb ; Bo Bichette
 
 Type: short
-Q: Which people fits this description: Last Triple Crown winner (2012).
+Q: Last Triple Crown winner (2012). Which person is this?
 A: Miguel Cabrera
 Choices: Roger Clemens ; Randy Johnson
 
 Type: short
-Q: Which people fits this description: "Mr. Padre," eight batting titles.
+Q: "Mr. Padre," eight batting titles. Which person is this?
 A: Tony Gwynn
 Choices: Hank Aaron ; Yoshinobu Yamamoto
 
 Type: short
-Q: Which people fits this description: Greatest leadoff hitter and base stealer ever.
+Q: Greatest leadoff hitter and base stealer ever. Which person is this?
 A: Rickey Henderson
 Choices: Mariano Rivera ; Éric Gagné
 
 Type: short
-Q: Which people fits this description: Canada's greatest hitter, from Maple Ridge, BC.
+Q: Canada's greatest hitter, from Maple Ridge, BC. Which person is this?
 A: Larry Walker
 Choices: Jacob deGrom ; Miguel Cabrera
 
 Type: short
-Q: Which people fits this description: First Canadian in the Hall of Fame, from Chatham, Ontario.
+Q: First Canadian in the Hall of Fame, from Chatham, Ontario. Which person is this?
 A: Fergie Jenkins
 Choices: John Schneider ; Bryce Harper
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ichiro Suzuki, Sadaharu Oh, Alex Rodriguez, Miguel Cabrera).
 Model: Ichiro Suzuki: Record 262 hits in a season, 4,367 pro hits combined in Japan and MLB. Sadaharu Oh: Professional baseball's career home-run leader. Alex Rodriguez: Star whose career was marred by a steroid suspension.
+
+Type: explain
+Q: Compare Ichiro Suzuki and Sadaharu Oh. What is each one, and what is the key difference between them?
+Model: Ichiro Suzuki: Record 262 hits in a season, 4,367 pro hits combined in Japan and MLB. Sadaharu Oh: Professional baseball's career home-run leader.
+
+Type: explain
+Q: Compare Alex Rodriguez and Miguel Cabrera. What is each one, and what is the key difference between them?
+Model: Alex Rodriguez: Star whose career was marred by a steroid suspension. Miguel Cabrera: Last Triple Crown winner (2012).

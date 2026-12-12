@@ -118,3 +118,11 @@ Why: It simplifies conditions. Distributing negation wrongly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Proposition, Conjunction, Disjunction, Negation).
 Model: What is a proposition? A statement that is either true or false. When is A and B true? Only when both A and B are true. When is A or B true? When at least one is true.
+
+Type: explain
+Q: Compare Proposition and Conjunction. What is each one, and what is the key difference between them?
+Model: What is a proposition? A statement that is either true or false. When is A and B true? Only when both A and B are true.
+
+Type: explain
+Q: Compare Disjunction and Negation. What is each one, and what is the key difference between them?
+Model: When is A or B true? When at least one is true. What does not A do? Flips the truth value of A.

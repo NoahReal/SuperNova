@@ -117,3 +117,11 @@ Why: Stocks are riskier with higher expected returns. Bonds fall when rates rise
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Credit score, Credit utilization, Compound interest, APR).
 Model: What is a credit score? A number that reflects your history of repaying debt. What is credit utilization? The share of your credit limit you are using. What is compound interest? Interest earned on both principal and past interest.
+
+Type: explain
+Q: Compare Credit score and Credit utilization. What is each one, and what is the key difference between them?
+Model: What is a credit score? A number that reflects your history of repaying debt. What is credit utilization? The share of your credit limit you are using.
+
+Type: explain
+Q: Compare Compound interest and APR. What is each one, and what is the key difference between them?
+Model: What is compound interest? Interest earned on both principal and past interest. What is APR? The yearly cost of borrowing including interest and some fees.

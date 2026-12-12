@@ -117,3 +117,11 @@ Why: Private decisions ignore the effect on others. Without correction, markets 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fixed vs variable cost, Sunk cost, Diminishing returns, Perfect competition).
 Model: What distinguishes fixed from variable costs? Fixed costs do not change with output in the short run, variable costs do. What is a sunk cost and how should it affect decisions? A cost already incurred and unrecoverable, it should be ignored in forward-looking choices. What is the law of diminishing marginal returns? Adding more of one input while others are fixed eventually yields smaller output increases.
+
+Type: explain
+Q: Compare Fixed vs variable cost and Sunk cost. What is each one, and what is the key difference between them?
+Model: What distinguishes fixed from variable costs? Fixed costs do not change with output in the short run, variable costs do. What is a sunk cost and how should it affect decisions? A cost already incurred and unrecoverable, it should be ignored in forward-looking choices.
+
+Type: explain
+Q: Compare Diminishing returns and Perfect competition. What is each one, and what is the key difference between them?
+Model: What is the law of diminishing marginal returns? Adding more of one input while others are fixed eventually yields smaller output increases. What characterizes perfect competition? Many small firms, identical products, free entry and exit, and price takers.

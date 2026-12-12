@@ -117,3 +117,11 @@ Why: 2015. 1997.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pre-industrial, Methane, Climate sensitivity, Paleoclimate).
 Model: What was pre-industrial CO2? About 280 parts per million. Why is methane potent? It traps far more heat per molecule than CO2. What is climate sensitivity? Warming from doubling CO2.
+
+Type: explain
+Q: Compare Pre-industrial and Methane. What is each one, and what is the key difference between them?
+Model: What was pre-industrial CO2? About 280 parts per million. Why is methane potent? It traps far more heat per molecule than CO2.
+
+Type: explain
+Q: Compare Climate sensitivity and Paleoclimate. What is each one, and what is the key difference between them?
+Model: What is climate sensitivity? Warming from doubling CO2. How do ice cores show past climate? Trapped air bubbles record past gases.

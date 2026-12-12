@@ -81,3 +81,11 @@ Why: Short war. Chile.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bolivar, Chile copper, Lithium, Venezuela oil).
 Model: Who was Simon Bolivar? A leader of independence from Spain. What is Chile's key export? Copper. Where is the lithium triangle? Chile, Argentina and Bolivia.
+
+Type: explain
+Q: Compare Bolivar and Chile copper. What is each one, and what is the key difference between them?
+Model: Who was Simon Bolivar? A leader of independence from Spain. What is Chile's key export? Copper.
+
+Type: explain
+Q: Compare Lithium and Venezuela oil. What is each one, and what is the key difference between them?
+Model: Where is the lithium triangle? Chile, Argentina and Bolivia. What does Venezuela hold? The world's largest proven oil reserves.

@@ -117,3 +117,11 @@ Why: Mistake. Under.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ace, Davis Cup, Golf majors, Masters).
 Model: What is an ace? A serve the opponent cannot touch. What is the Davis Cup? Men's international team tennis competition. What are men's golf majors? Masters, PGA Championship, US Open and Open Championship.
+
+Type: explain
+Q: Compare Ace and Davis Cup. What is each one, and what is the key difference between them?
+Model: What is an ace? A serve the opponent cannot touch. What is the Davis Cup? Men's international team tennis competition.
+
+Type: explain
+Q: Compare Golf majors and Masters. What is each one, and what is the key difference between them?
+Model: What are men's golf majors? Masters, PGA Championship, US Open and Open Championship. Where is the Masters played? Augusta National in Georgia.

@@ -105,3 +105,11 @@ Why: Seller. Buyer.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Piracy, Salvage, General average, Bill of lading).
 Model: What does the law say about piracy? Any state may arrest pirates on the high seas. What is salvage law? Rewards those who save ships or cargo at sea. What is general average? Losses from sacrifice for the common safety are shared.
+
+Type: explain
+Q: Compare Piracy and Salvage. What is each one, and what is the key difference between them?
+Model: What does the law say about piracy? Any state may arrest pirates on the high seas. What is salvage law? Rewards those who save ships or cargo at sea.
+
+Type: explain
+Q: Compare General average and Bill of lading. What is each one, and what is the key difference between them?
+Model: What is general average? Losses from sacrifice for the common safety are shared. What is a bill of lading? A document acknowledging cargo receipt and its terms.

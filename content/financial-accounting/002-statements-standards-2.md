@@ -117,3 +117,11 @@ Why: Different treatments of LIFO and development costs. Convergence is incomple
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Goodwill, Leases, Deferred taxes, Equity statement).
 Model: How is goodwill treated? Recorded at acquisition and tested annually for impairment. What changed with IFRS 16? Leases now appear on the balance sheet as assets and liabilities. Why do deferred taxes exist? Differences between book and tax accounting create future tax payments or savings.
+
+Type: explain
+Q: Compare Goodwill and Leases. What is each one, and what is the key difference between them?
+Model: How is goodwill treated? Recorded at acquisition and tested annually for impairment. What changed with IFRS 16? Leases now appear on the balance sheet as assets and liabilities.
+
+Type: explain
+Q: Compare Deferred taxes and Equity statement. What is each one, and what is the key difference between them?
+Model: Why do deferred taxes exist? Differences between book and tax accounting create future tax payments or savings. What does the statement of changes in equity show? Movements in share capital, retained earnings and other reserves.

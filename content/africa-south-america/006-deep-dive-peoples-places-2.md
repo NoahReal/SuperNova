@@ -116,3 +116,11 @@ Why: It is among Africa's biggest cities. Infrastructure strain is severe.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inca Empire, Brazil's economy, Argentina inflation, Falkland Islands).
 Model: What was the Inca Empire? The largest pre-Columbian empire, centred in Cusco, Peru. What drives Brazil's economy? Agriculture, mining, oil and a large domestic market. Why has Argentina had recurring inflation? Chronic deficits financed by printing money.
+
+Type: explain
+Q: Compare Inca Empire and Brazil's economy. What is each one, and what is the key difference between them?
+Model: What was the Inca Empire? The largest pre-Columbian empire, centred in Cusco, Peru. What drives Brazil's economy? Agriculture, mining, oil and a large domestic market.
+
+Type: explain
+Q: Compare Argentina inflation and Falkland Islands. What is each one, and what is the key difference between them?
+Model: Why has Argentina had recurring inflation? Chronic deficits financed by printing money. What is the Falklands dispute? Argentina claims islands Britain governs, leading to the 1982 war.

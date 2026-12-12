@@ -117,3 +117,16 @@ Why: Britain sought revenue to pay war debts. French support was decisive.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Women's suffrage, Spanish flu, Printing and literacy, Crusades (deep dive)).
 Model: When did women win the vote? New Zealand in 1893, Britain partly in 1918 and the US in 1920. What was the 1918 flu pandemic? An influenza outbreak killing an estimated 50 million people worldwide. How did the printing press affect Europe? It spread books quickly, boosting literacy and ideas.
+
+Type: explain
+Q: Compare Women's suffrage and Spanish flu. What is each one, and what is the key difference between them?
+Model: When did women win the vote? New Zealand in 1893, Britain partly in 1918 and the US in 1920. What was the 1918 flu pandemic? An influenza outbreak killing an estimated 50 million people worldwide.
+
+Type: explain
+Q: Compare Printing and literacy and Crusades (deep dive). What is each one, and what is the key difference between them?
+Model: How did the printing press affect Europe? It spread books quickly, boosting literacy and ideas. What were the Crusades? Religious wars from 1095 to the 1200s launched by Western Christians to retake Jerusalem.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Crusades (deep dive) ; Hundred Years' War (deep dive) ; Women's suffrage ; Spanish flu
+Why: Crusades (deep dive): 1095. Hundred Years' War (deep dive): 1337. Women's suffrage: 1893. Spanish flu: 1918.

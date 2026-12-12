@@ -93,3 +93,11 @@ Why: Words like char for car are used. It is mutually understood.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Savoir vs connaître, Tutoiement, Nasal vowels, Silent letters).
 Model: How do savoir and connaître differ? Savoir is knowing facts or how to do, connaître is being familiar with people or places. When do French speakers switch from vous to tu? When both agree to be informal, often after the older proposes. What are nasal vowels? Vowels pronounced through the nose, like in vin and bon.
+
+Type: explain
+Q: Compare Savoir vs connaître and Tutoiement. What is each one, and what is the key difference between them?
+Model: How do savoir and connaître differ? Savoir is knowing facts or how to do, connaître is being familiar with people or places. When do French speakers switch from vous to tu? When both agree to be informal, often after the older proposes.
+
+Type: explain
+Q: Compare Nasal vowels and Silent letters. What is each one, and what is the key difference between them?
+Model: What are nasal vowels? Vowels pronounced through the nose, like in vin and bon. Why are final consonants often silent in French? Historic spelling kept letters no longer pronounced.

@@ -42,7 +42,8 @@ for i in range(0, len(todo), 50):
         pp = p.get('pageprops', {}); f = pp.get('page_image_free')
         if not f or 'disambiguation' in pp or person(pp.get('wikibase-shortdesc', '')) or fp.SKIP_FILE.search(f): continue
         done[back.get(p['title'], p['title'])] = [p['title'], f]
-    if i % 1000 == 0: print(i, flush=True)
+    if i % 1000 == 0:
+        print(i, flush=True); json.dump(done, open(os.path.join(ROOT, 'cache', 'imported_pageprops.json'), 'w'))
 json.dump(done, open(os.path.join(ROOT, 'cache', 'imported_pageprops.json'), 'w'))
 used = {}
 n = 0

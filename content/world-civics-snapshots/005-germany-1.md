@@ -82,3 +82,11 @@ Why: Members are appointed by Länder governments. Not elected directly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (German federalism, Chancellor, Mixed-member proportional, Constructive no confidence).
 Model: What kind of state is Germany? A federal parliamentary republic with 16 states. Who runs the German government? The chancellor. How are Bundestag members elected? A mixed system combining constituency seats and party lists.
+
+Type: explain
+Q: Compare German federalism and Chancellor. What is each one, and what is the key difference between them?
+Model: What kind of state is Germany? A federal parliamentary republic with 16 states. Who runs the German government? The chancellor.
+
+Type: explain
+Q: Compare Mixed-member proportional and Constructive no confidence. What is each one, and what is the key difference between them?
+Model: How are Bundestag members elected? A mixed system combining constituency seats and party lists. What is a constructive vote of no confidence? Parliament can only remove a chancellor by electing a successor.

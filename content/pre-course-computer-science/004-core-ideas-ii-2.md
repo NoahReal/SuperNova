@@ -95,3 +95,11 @@ Why: Relationships between tables depend on it. Using a value that can repeat.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Array vs linked list, Hash tables, Recursion, Git).
 Model: When is an array better than a linked list? When you need fast access by index, linked lists make insertion easier. Why are hash tables fast for lookup? A hash function maps a key directly to a location, giving near constant time on average. What does a recursive function need to work? A base case that stops it and a step that moves toward it.
+
+Type: explain
+Q: Compare Array vs linked list and Hash tables. What is each one, and what is the key difference between them?
+Model: When is an array better than a linked list? When you need fast access by index, linked lists make insertion easier. Why are hash tables fast for lookup? A hash function maps a key directly to a location, giving near constant time on average.
+
+Type: explain
+Q: Compare Recursion and Git. What is each one, and what is the key difference between them?
+Model: What does a recursive function need to work? A base case that stops it and a step that moves toward it. What problem does version control solve? It tracks changes over time so you can collaborate, compare and undo.

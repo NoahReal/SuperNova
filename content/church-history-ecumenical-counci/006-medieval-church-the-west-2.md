@@ -117,3 +117,16 @@ Why: Reason and faith complement each other. Some of his ideas were condemned sh
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (First Lateran Council (1123), Second Lateran Council (1139), Third Lateran Council (1179), Fourth Lateran Council (1215)).
 Model: What did the First Lateran Council (1123) do? The first Western general council, it confirmed the Concordat of Worms and banned simony and clerical marriage. What did the Second Lateran Council do? It ended the schism of antipope Anacletus II and enforced celibacy by declaring clerical marriages invalid. What did the Third Lateran Council (1179) set? It required a two-thirds majority of cardinals to elect a pope and condemned the Cathars and Waldensians.
+
+Type: explain
+Q: Compare First Lateran Council (1123) and Second Lateran Council (1139). What is each one, and what is the key difference between them?
+Model: What did the First Lateran Council (1123) do? The first Western general council, it confirmed the Concordat of Worms and banned simony and clerical marriage. What did the Second Lateran Council do? It ended the schism of antipope Anacletus II and enforced celibacy by declaring clerical marriages invalid.
+
+Type: explain
+Q: Compare Third Lateran Council (1179) and Fourth Lateran Council (1215). What is each one, and what is the key difference between them?
+Model: What did the Third Lateran Council (1179) set? It required a two-thirds majority of cardinals to elect a pope and condemned the Cathars and Waldensians. What did the Fourth Lateran Council (1215) decide? Annual confession and Easter communion, transubstantiation as doctrine and rules against heresy.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: First Lateran Council (1123) ; Third Lateran Council (1179) ; Francis of Assisi ; Fourth Lateran Council (1215) ; Dominic and preaching orders
+Why: First Lateran Council (1123): 1123. Third Lateran Council (1179): 1179. Francis of Assisi: 1209. Fourth Lateran Council (1215): 1215. Dominic and preaching orders: 1216.

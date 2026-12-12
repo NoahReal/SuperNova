@@ -69,3 +69,11 @@ Why: Benefits can lag. Concluding tech is useless.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (AI, Creative destruction, Luddites, Productivity).
 Model: What defines the current AI wave? Large models trained on data enabling language, image and code tasks. What is creative destruction? New innovations replace old industries and jobs. Who were the Luddites? Workers who destroyed machines threatening their jobs in early industrial Britain.
+
+Type: explain
+Q: Compare AI and Creative destruction. What is each one, and what is the key difference between them?
+Model: What defines the current AI wave? Large models trained on data enabling language, image and code tasks. What is creative destruction? New innovations replace old industries and jobs.
+
+Type: explain
+Q: Compare Luddites and Productivity. What is each one, and what is the key difference between them?
+Model: Who were the Luddites? Workers who destroyed machines threatening their jobs in early industrial Britain. What is the productivity paradox? Technology investment sometimes shows slow measurable gains.

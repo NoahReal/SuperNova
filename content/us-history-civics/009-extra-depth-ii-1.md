@@ -118,3 +118,11 @@ Why: Grand juries. Jury.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Declaration, Articles, Constitution, Bill of Rights).
 Model: When was the Declaration of Independence adopted? July 4, 1776. What was weak about the Articles of Confederation? A weak central government without taxing power. When was the Constitution written? 1787.
+
+Type: explain
+Q: Compare Declaration and Articles. What is each one, and what is the key difference between them?
+Model: When was the Declaration of Independence adopted? July 4, 1776. What was weak about the Articles of Confederation? A weak central government without taxing power.
+
+Type: explain
+Q: Compare Constitution and Bill of Rights. What is each one, and what is the key difference between them?
+Model: When was the Constitution written? 1787. What is the Bill of Rights? The first ten amendments.

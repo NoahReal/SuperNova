@@ -105,3 +105,11 @@ Why: Effortful recall at longer gaps builds durable traces. It feels harder and 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Interference, Procedural memory, Sleep and memory, Working memory).
 Model: What is proactive versus retroactive interference? Old learning disrupts new learning in proactive, new learning disrupts old in retroactive. What is procedural memory? Memory for skills and habits, such as riding a bike. How does sleep help memory? It consolidates new learning, replaying and stabilising it.
+
+Type: explain
+Q: Compare Interference and Procedural memory. What is each one, and what is the key difference between them?
+Model: What is proactive versus retroactive interference? Old learning disrupts new learning in proactive, new learning disrupts old in retroactive. What is procedural memory? Memory for skills and habits, such as riding a bike.
+
+Type: explain
+Q: Compare Sleep and memory and Working memory. What is each one, and what is the key difference between them?
+Model: How does sleep help memory? It consolidates new learning, replaying and stabilising it. What is working memory? A limited system that holds and manipulates information for a few seconds.

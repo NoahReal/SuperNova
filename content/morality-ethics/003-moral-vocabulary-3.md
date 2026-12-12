@@ -31,40 +31,48 @@ Conscience: One's inner sense of right and wrong.
 ## Questions
 
 Type: short
-Q: Which moral vocabulary fits this description: A being capable of acting morally and being held responsible
+Q: A being capable of acting morally and being held responsible. Which moral vocabulary is this?
 A: Moral agent
 Choices: Moral luck ; Vice
 
 Type: short
-Q: Which moral vocabulary fits this description: A being whose interests matter morally, even if it can't act morally
+Q: A being whose interests matter morally, even if it can't act morally. Which moral vocabulary is this?
 A: Moral patient
 Choices: Non-maleficence ; Theological virtues
 
 Type: short
-Q: Which moral vocabulary fits this description: Acting to benefit others at some cost to oneself
+Q: Acting to benefit others at some cost to oneself. Which moral vocabulary is this?
 A: Altruism
 Choices: Maxim ; Metaethics
 
 Type: short
-Q: Which moral vocabulary fits this description: A situation where someone takes more risk because others bear the cost
+Q: A situation where someone takes more risk because others bear the cost. Which moral vocabulary is this?
 A: Moral hazard
 Choices: Naturalistic fallacy ; Non-maleficence
 
 Type: short
-Q: Which moral vocabulary fits this description: A situation where personal interests could compromise professional judgment
+Q: A situation where personal interests could compromise professional judgment. Which moral vocabulary is this?
 A: Conflict of interest
 Choices: Akrasia ; Felicific calculus
 
 Type: short
-Q: Which moral vocabulary fits this description: A legal and ethical duty to act in another's best interest
+Q: A legal and ethical duty to act in another's best interest. Which moral vocabulary is this?
 A: Fiduciary duty
 Choices: Moral agent ; Cardinal virtues
 
 Type: short
-Q: Which moral vocabulary fits this description: One's inner sense of right and wrong
+Q: One's inner sense of right and wrong. Which moral vocabulary is this?
 A: Conscience
 Choices: Moral patient ; Supererogation
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Moral agent, Moral patient, Altruism, Moral hazard).
 Model: Moral agent: A being capable of acting morally and being held responsible. Moral patient: A being whose interests matter morally, even if it can't act morally. Altruism: Acting to benefit others at some cost to oneself.
+
+Type: explain
+Q: Compare Moral agent and Moral patient. What is each one, and what is the key difference between them?
+Model: Moral agent: A being capable of acting morally and being held responsible. Moral patient: A being whose interests matter morally, even if it can't act morally.
+
+Type: explain
+Q: Compare Altruism and Moral hazard. What is each one, and what is the key difference between them?
+Model: Altruism: Acting to benefit others at some cost to oneself. Moral hazard: A situation where someone takes more risk because others bear the cost.

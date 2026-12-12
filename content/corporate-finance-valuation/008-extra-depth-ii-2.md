@@ -117,3 +117,11 @@ Why: It is often most of value. Initial value.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Capital structure, Modigliani Miller, Leverage, Trade-off theory).
 Model: What does capital structure mean? The mix of debt and equity financing. What does MM say without taxes? Capital structure does not affect firm value. What does leverage do? Amplifies gains and losses.
+
+Type: explain
+Q: Compare Capital structure and Modigliani Miller. What is each one, and what is the key difference between them?
+Model: What does capital structure mean? The mix of debt and equity financing. What does MM say without taxes? Capital structure does not affect firm value.
+
+Type: explain
+Q: Compare Leverage and Trade-off theory. What is each one, and what is the key difference between them?
+Model: What does leverage do? Amplifies gains and losses. What is the trade-off theory? Firms balance debt's tax benefit against distress costs.

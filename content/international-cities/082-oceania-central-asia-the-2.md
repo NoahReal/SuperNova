@@ -97,3 +97,11 @@ Why: Hobart sits on a coast and near mountains, at about 42.9°S, 147.3°E. Plac
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Adelaide, Canberra, Darwin, Hobart).
 Model: Where is Adelaide, and what is it best known for? Australia. Festivals and the Barossa wine region. Where is Canberra, and what is it best known for? Australia. A planned capital designed by Walter Burley Griffin. Where is Darwin, and what is it best known for? Australia. A tropical northern gateway to Asia.
+
+Type: explain
+Q: Compare Adelaide and Canberra. What is each one, and what is the key difference between them?
+Model: Where is Adelaide, and what is it best known for? Australia. Festivals and the Barossa wine region. Where is Canberra, and what is it best known for? Australia. A planned capital designed by Walter Burley Griffin.
+
+Type: explain
+Q: Compare Darwin and Hobart. What is each one, and what is the key difference between them?
+Model: Where is Darwin, and what is it best known for? Australia. A tropical northern gateway to Asia. Where is Hobart, and what is it best known for? Australia. Tasmania's capital under Mount Wellington.

@@ -118,3 +118,11 @@ Why: Limits are allowed only by fundamental justice. It is not a general right t
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Supreme Court size, Judicial appointment, Retirement age, Charter of Rights and Freedoms).
 Model: How many judges sit on the Supreme Court of Canada? Nine. Who appoints Supreme Court justices? The Governor General on the PM's advice. At what age must Supreme Court justices retire? 75.
+
+Type: explain
+Q: Compare Supreme Court size and Judicial appointment. What is each one, and what is the key difference between them?
+Model: How many judges sit on the Supreme Court of Canada? Nine. Who appoints Supreme Court justices? The Governor General on the PM's advice.
+
+Type: explain
+Q: Compare Retirement age and Charter of Rights and Freedoms. What is each one, and what is the key difference between them?
+Model: At what age must Supreme Court justices retire? 75. When was the Charter added to the Constitution? 1982.

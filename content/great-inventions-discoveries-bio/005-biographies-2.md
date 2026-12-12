@@ -93,3 +93,11 @@ Why: She saw machines manipulating symbols. Her actual contribution is debated.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Abraham Lincoln (deep dive), Mahatma Gandhi (deep dive), Nelson Mandela (deep dive), Martin Luther King Jr. (deep dive)).
 Model: Who was Abraham Lincoln? The US president who led the Union in the Civil War and issued the Emancipation Proclamation. Who was Mahatma Gandhi? The leader of India's independence movement who used nonviolent civil disobedience. Who was Nelson Mandela? The anti-apartheid leader imprisoned for 27 years who became South Africa's first Black president in 1994.
+
+Type: explain
+Q: Compare Abraham Lincoln (deep dive) and Mahatma Gandhi (deep dive). What is each one, and what is the key difference between them?
+Model: Who was Abraham Lincoln? The US president who led the Union in the Civil War and issued the Emancipation Proclamation. Who was Mahatma Gandhi? The leader of India's independence movement who used nonviolent civil disobedience.
+
+Type: explain
+Q: Compare Nelson Mandela (deep dive) and Martin Luther King Jr. (deep dive). What is each one, and what is the key difference between them?
+Model: Who was Nelson Mandela? The anti-apartheid leader imprisoned for 27 years who became South Africa's first Black president in 1994. Who was Martin Luther King Jr.? A Baptist minister and leader of the US civil rights movement, assassinated in 1968.

@@ -118,3 +118,11 @@ Why: Europe hub. Japan.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Logistics, Tooth to tail, Supply line, Forward base).
 Model: What is military logistics? Supplying forces with fuel, ammunition, food and equipment. What is the tooth-to-tail ratio? Combat troops relative to support troops. Why are long supply lines vulnerable? They can be cut or stretched.
+
+Type: explain
+Q: Compare Logistics and Tooth to tail. What is each one, and what is the key difference between them?
+Model: What is military logistics? Supplying forces with fuel, ammunition, food and equipment. What is the tooth-to-tail ratio? Combat troops relative to support troops.
+
+Type: explain
+Q: Compare Supply line and Forward base. What is each one, and what is the key difference between them?
+Model: Why are long supply lines vulnerable? They can be cut or stretched. What is a forward operating base? A small base near the front.

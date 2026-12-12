@@ -82,3 +82,11 @@ Why: Costs fall on one place but benefits flow elsewhere, making local approval 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cost overruns, Hoover and Three Gorges, Nuclear build costs, Interconnectors).
 Model: Why do mega-projects almost always run over budget? Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation. What do giant dams trade off? They provide power, flood control and water storage but alter rivers and displace people. Why do new nuclear plants in the West cost so much and take so long? Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs.
+
+Type: explain
+Q: Compare Cost overruns and Hoover and Three Gorges. What is each one, and what is the key difference between them?
+Model: Why do mega-projects almost always run over budget? Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation. What do giant dams trade off? They provide power, flood control and water storage but alter rivers and displace people.
+
+Type: explain
+Q: Compare Nuclear build costs and Interconnectors. What is each one, and what is the key difference between them?
+Model: Why do new nuclear plants in the West cost so much and take so long? Bespoke designs, regulatory changes mid-build and loss of construction experience raise costs. Why do countries build cross-border power links? Linking grids lets regions share surplus, balance renewables and reduce the need for backup capacity.

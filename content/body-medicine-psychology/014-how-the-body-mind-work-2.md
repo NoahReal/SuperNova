@@ -93,3 +93,11 @@ Why: Thin walls and large surface area speed exchange. Smoking damages alveoli.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sleep stages, Memory formation, Spaced repetition, Cognitive biases).
 Model: What are the stages of sleep? Light, deep and REM sleep cycle about every 90 minutes. How are memories consolidated? Hippocampus strengthens connections during sleep, moving memories to long-term storage. Why does spacing study sessions work? Reviewing just before forgetting strengthens memory more than cramming.
+
+Type: explain
+Q: Compare Sleep stages and Memory formation. What is each one, and what is the key difference between them?
+Model: What are the stages of sleep? Light, deep and REM sleep cycle about every 90 minutes. How are memories consolidated? Hippocampus strengthens connections during sleep, moving memories to long-term storage.
+
+Type: explain
+Q: Compare Spaced repetition and Cognitive biases. What is each one, and what is the key difference between them?
+Model: Why does spacing study sessions work? Reviewing just before forgetting strengthens memory more than cramming. Why do we have cognitive biases? Mental shortcuts save effort but cause systematic errors.

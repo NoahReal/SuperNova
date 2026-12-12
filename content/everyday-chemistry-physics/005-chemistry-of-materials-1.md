@@ -94,3 +94,11 @@ Why: It offers an alternative pathway with a lower energy barrier. Catalysts can
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Corrosion and rust, Polymers, Combustion, Acids and bases).
 Model: Why does iron rust but stainless steel does not? Iron reacts with oxygen and water to form porous iron oxide, stainless steel's chromium forms a thin, self-healing oxide layer. What is a polymer and why are plastics useful? Long chains of repeating units that can be moulded, are cheap and resist water and corrosion. What is combustion? A fast reaction of fuel with oxygen releasing heat and light.
+
+Type: explain
+Q: Compare Corrosion and rust and Polymers. What is each one, and what is the key difference between them?
+Model: Why does iron rust but stainless steel does not? Iron reacts with oxygen and water to form porous iron oxide, stainless steel's chromium forms a thin, self-healing oxide layer. What is a polymer and why are plastics useful? Long chains of repeating units that can be moulded, are cheap and resist water and corrosion.
+
+Type: explain
+Q: Compare Combustion and Acids and bases. What is each one, and what is the key difference between them?
+Model: What is combustion? A fast reaction of fuel with oxygen releasing heat and light. What does pH measure? The concentration of hydrogen ions, below 7 is acidic, above 7 basic.

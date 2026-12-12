@@ -110,3 +110,11 @@ Why: Dili sits on a coast, in a tropical climate and as a national capital, at a
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Makassar, Manila, Cebu City, Bandar Seri Begawan).
 Model: Makassar, Indonesia.: A Sulawesi port with historic spice trading. Where is Manila, and what is it best known for? Philippines. Historic Intramuros and a dense bay metro. Where is Cebu City, and what is it best known for? Philippines. The oldest Spanish city in the Philippines.
+
+Type: explain
+Q: Compare Makassar and Manila. What is each one, and what is the key difference between them?
+Model: Makassar, Indonesia.: A Sulawesi port with historic spice trading. Where is Manila, and what is it best known for? Philippines. Historic Intramuros and a dense bay metro.
+
+Type: explain
+Q: Compare Cebu City and Bandar Seri Begawan. What is each one, and what is the key difference between them?
+Model: Where is Cebu City, and what is it best known for? Philippines. The oldest Spanish city in the Philippines. Where is Bandar Seri Begawan, and what is it best known for? Brunei. The Omar Ali Saifuddien Mosque in a wealthy sultanate.

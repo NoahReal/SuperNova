@@ -106,3 +106,11 @@ Why: Following suit is required if possible. Trump control decides many hands.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hand rankings, Bluffing, Expected value in poker, Blackjack basic strategy).
 Model: What is the poker hand order from high to low? Royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, pair, high card. When does a bluff work? When your story is credible and the opponent can fold better hands. What is expected value in poker? The average result of a decision over many repeats.
+
+Type: explain
+Q: Compare Hand rankings and Bluffing. What is each one, and what is the key difference between them?
+Model: What is the poker hand order from high to low? Royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, pair, high card. When does a bluff work? When your story is credible and the opponent can fold better hands.
+
+Type: explain
+Q: Compare Expected value in poker and Blackjack basic strategy. What is each one, and what is the key difference between them?
+Model: What is expected value in poker? The average result of a decision over many repeats. What is basic strategy in blackjack? A table of the best play for each hand versus the dealer card, minimizing house edge.

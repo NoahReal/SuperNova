@@ -31,40 +31,48 @@ Telegraph and Morse code: Instant long-distance communication.
 ## Questions
 
 Type: short
-Q: Which item fits this description: Hans Lippershey, improved by Galileo
+Q: Hans Lippershey, improved by Galileo. Which thing is this?
 A: Telescope
 Choices: Penicillin ; Photography
 
 Type: short
-Q: Which item fits this description: Discovered cells and microbes.
+Q: Discovered cells and microbes. Which thing is this?
 A: Microscope
 Choices: Anesthesia ; World Wide Web
 
 Type: short
-Q: Which item fits this description: Powered the Industrial Revolution.
+Q: Powered the Industrial Revolution. Which thing is this?
 A: Steam engine
 Choices: Theory of relativity ; Printing press
 
 Type: short
-Q: Which item fits this description: Smallpox prevention, smallpox eradicated in 1980.
+Q: Smallpox prevention, smallpox eradicated in 1980. Which thing is this?
 A: Vaccine
 Choices: Penicillin ; Dynamite
 
 Type: short
-Q: Which item fits this description: First steady electric current.
+Q: First steady electric current. Which thing is this?
 A: Battery
 Choices: Insulin ; Penicillin
 
 Type: short
-Q: Which item fits this description: Captured images permanently.
+Q: Captured images permanently. Which thing is this?
 A: Photography
 Choices: Theory of relativity ; Nuclear fission
 
 Type: short
-Q: Which item fits this description: Instant long-distance communication.
+Q: Instant long-distance communication. Which thing is this?
 A: Telegraph and Morse code
 Choices: Automobile ; Dynamite
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Telescope, Microscope, Steam engine, Vaccine).
 Model: Telescope: Hans Lippershey, improved by Galileo. Microscope: Discovered cells and microbes. Steam engine: Powered the Industrial Revolution.
+
+Type: explain
+Q: Compare Telescope and Microscope. What is each one, and what is the key difference between them?
+Model: Telescope: Hans Lippershey, improved by Galileo. Microscope: Discovered cells and microbes.
+
+Type: explain
+Q: Compare Steam engine and Vaccine. What is each one, and what is the key difference between them?
+Model: Steam engine: Powered the Industrial Revolution. Vaccine: Smallpox prevention, smallpox eradicated in 1980.

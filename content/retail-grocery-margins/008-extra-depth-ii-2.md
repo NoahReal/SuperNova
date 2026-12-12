@@ -117,3 +117,11 @@ Why: Scale. Boutique.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Perishables, Shelf placement, Planogram, Basket size).
 Model: Why do perishables matter in grocery? High waste but they drive visits. What is eye-level placement? Premium shelf space that boosts sales. What is a planogram? A diagram of product placement on shelves.
+
+Type: explain
+Q: Compare Perishables and Shelf placement. What is each one, and what is the key difference between them?
+Model: Why do perishables matter in grocery? High waste but they drive visits. What is eye-level placement? Premium shelf space that boosts sales.
+
+Type: explain
+Q: Compare Planogram and Basket size. What is each one, and what is the key difference between them?
+Model: What is a planogram? A diagram of product placement on shelves. What is basket size? Average amount spent per transaction.

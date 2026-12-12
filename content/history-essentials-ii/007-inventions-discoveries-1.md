@@ -30,40 +30,48 @@ Printing press: Spread literacy and ideas.
 ## Questions
 
 Type: short
-Q: Which item fits this description: Cooking, warmth and protection.
+Q: Cooking, warmth and protection. Which thing is this?
 A: Fire control
 Choices: Laser ; Computer (electronic)
 
 Type: short
-Q: Which item fits this description: Transport and pottery.
+Q: Transport and pottery. Which thing is this?
 A: Wheel
 Choices: Computer (electronic) ; World Wide Web
 
 Type: short
-Q: Which item fits this description: Recorded history and law.
+Q: Recorded history and law. Which thing is this?
 A: Writing
 Choices: Wheel ; World Wide Web
 
 Type: short
-Q: Which item fits this description: Cheap writing material.
+Q: Cheap writing material. Which thing is this?
 A: Paper
 Choices: Pacemaker ; Microscope
 
 Type: short
-Q: Which item fits this description: Navigation at sea.
+Q: Navigation at sea. Which thing is this?
 A: Compass
 Choices: Internet ; Wheel
 
 Type: short
-Q: Which item fits this description: Changed warfare.
+Q: Changed warfare. Which thing is this?
 A: Gunpowder
 Choices: Laser ; Jet engine
 
 Type: short
-Q: Which item fits this description: Spread literacy and ideas.
+Q: Spread literacy and ideas. Which thing is this?
 A: Printing press
 Choices: Steam engine ; Dynamite
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fire control, Wheel, Writing, Paper).
 Model: Fire control: Cooking, warmth and protection. Wheel: Transport and pottery. Writing: Recorded history and law.
+
+Type: explain
+Q: Compare Fire control and Wheel. What is each one, and what is the key difference between them?
+Model: Fire control: Cooking, warmth and protection. Wheel: Transport and pottery.
+
+Type: explain
+Q: Compare Writing and Paper. What is each one, and what is the key difference between them?
+Model: Writing: Recorded history and law. Paper: Cheap writing material.

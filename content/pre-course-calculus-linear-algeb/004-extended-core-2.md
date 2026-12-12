@@ -119,3 +119,11 @@ Why: Many theorems need continuity. Thinking a hole is fine.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Logarithm, Log rules, Trig basics, Radians).
 Model: What is log base b of x? The power you raise b to in order to get x. What does log(ab) equal? Log a plus log b. What are sin and cos on the unit circle? The y and x coordinates of a point at a given angle.
+
+Type: explain
+Q: Compare Logarithm and Log rules. What is each one, and what is the key difference between them?
+Model: What is log base b of x? The power you raise b to in order to get x. What does log(ab) equal? Log a plus log b.
+
+Type: explain
+Q: Compare Trig basics and Radians. What is each one, and what is the key difference between them?
+Model: What are sin and cos on the unit circle? The y and x coordinates of a point at a given angle. Why does calculus use radians? Derivative formulas for sine and cosine are simplest in radians.

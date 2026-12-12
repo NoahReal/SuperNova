@@ -32,40 +32,48 @@ Smallest continent: Australia is the smallest continental landmass.
 ## Questions
 
 Type: short
-Q: Which world geography fact fits this description: About 17.1 million km², more than 1.7 times the size of Canada.
+Q: About 17.1 million km², more than 1.7 times the size of Canada. Which world geography fact is this?
 A: Largest country
 Choices: Largest river by volume ; Smallest continent
 
 Type: short
-Q: Which world geography fact fits this description: About 9.98 million km², also has the longest coastline in the world.
+Q: About 9.98 million km², also has the longest coastline in the world. Which world geography fact is this?
 A: Second-largest country
 Choices: Highest waterfall ; Number of continents
 
 Type: short
-Q: Which world geography fact fits this description: About 0.49 km², inside Rome.
+Q: About 0.49 km², inside Rome. Which world geography fact is this?
 A: Smallest country
 Choices: Deepest point in the ocean ; Highest mountain
 
 Type: short
-Q: Which world geography fact fits this description: About 1.45 billion people, passing China in 2023.
+Q: About 1.45 billion people, passing China in 2023. Which world geography fact is this?
 A: Most populous country
 Choices: Highest mountain ; Largest river by volume
 
 Type: short
-Q: Which world geography fact fits this description: Fewer than 1,000 residents.
+Q: Fewer than 1,000 residents. Which world geography fact is this?
 A: Least populous country
 Choices: Largest rainforest ; Lowest point on land
 
 Type: short
-Q: Which world geography fact fits this description: Over 18,000 people per km², Singapore is next among sizeable countries.
+Q: Over 18,000 people per km², Singapore is next among sizeable countries. Which world geography fact is this?
 A: Most densely populated country
 Choices: Highest mountain ; Polar circles
 
 Type: short
-Q: Which world geography fact fits this description: About 30% of Earth's land and about 60% of its people.
+Q: About 30% of Earth's land and about 60% of its people. Which world geography fact is this?
 A: Largest continent
 Choices: Lowest point on land ; Hemispheres
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Largest country, Second-largest country, Smallest country, Most populous country).
 Model: Largest country: About 17.1 million km², more than 1.7 times the size of Canada. Second-largest country: About 9.98 million km², also has the longest coastline in the world. Smallest country: About 0.49 km², inside Rome.
+
+Type: explain
+Q: Compare Largest country and Second-largest country. What is each one, and what is the key difference between them?
+Model: Largest country: About 17.1 million km², more than 1.7 times the size of Canada. Second-largest country: About 9.98 million km², also has the longest coastline in the world.
+
+Type: explain
+Q: Compare Smallest country and Most populous country. What is each one, and what is the key difference between them?
+Model: Smallest country: About 0.49 km², inside Rome. Most populous country: About 1.45 billion people, passing China in 2023.

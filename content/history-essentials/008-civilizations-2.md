@@ -31,40 +31,48 @@ Persian (Achaemenid) Empire: Founded by Cyrus the Great; road networks and toler
 ## Questions
 
 Type: short
-Q: Which civilization fits this description: Early iron-working empire, fought Egypt at Kadesh.
+Q: Early iron-working empire, fought Egypt at Kadesh. Which civilization is this?
 A: Hittites
 Choices: Qin and Han China ; Roman Republic
 
 Type: short
-Q: Which civilization fits this description: Oracle bones, early Chinese writing and the "Mandate of Heaven."
+Q: Oracle bones, early Chinese writing and the "Mandate of Heaven." Which civilization is this?
 A: Shang and Zhou China
 Choices: Phoenicians ; Olmec
 
 Type: short
-Q: Which civilization fits this description: "Mother culture" of Mesoamerica, famous for giant stone heads.
+Q: "Mother culture" of Mesoamerica, famous for giant stone heads. Which civilization is this?
 A: Olmec
 Choices: Mycenaean Greece ; Persian (Achaemenid) Empire
 
 Type: short
-Q: Which civilization fits this description: Sea traders who created an alphabet ancestral to Greek and Latin.
+Q: Sea traders who created an alphabet ancestral to Greek and Latin. Which civilization is this?
 A: Phoenicians
 Choices: Inca Empire ; Maya
 
 Type: short
-Q: Which civilization fits this description: Feared military empire with capital Nineveh.
+Q: Feared military empire with capital Nineveh. Which civilization is this?
 A: Assyria
 Choices: Akkadian Empire ; Olmec
 
 Type: short
-Q: Which civilization fits this description: Kingdoms of David and Solomon in tradition, origin of Judaism's texts.
+Q: Kingdoms of David and Solomon in tradition, origin of Judaism's texts. Which civilization is this?
 A: Ancient Israel and Judah
 Choices: Vikings ; Hittites
 
 Type: short
-Q: Which civilization fits this description: Founded by Cyrus the Great, road networks and tolerant rule, conquered by Alexander.
+Q: Founded by Cyrus the Great, road networks and tolerant rule, conquered by Alexander. Which civilization is this?
 A: Persian (Achaemenid) Empire
 Choices: Ottoman Empire ; Roman Republic
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hittites, Shang and Zhou China, Olmec, Phoenicians).
 Model: Hittites: Early iron-working empire, fought Egypt at Kadesh. Shang and Zhou China: Oracle bones, early Chinese writing and the "Mandate of Heaven.". Olmec: "Mother culture" of Mesoamerica, famous for giant stone heads.
+
+Type: explain
+Q: Compare Hittites and Shang and Zhou China. What is each one, and what is the key difference between them?
+Model: Hittites: Early iron-working empire, fought Egypt at Kadesh. Shang and Zhou China: Oracle bones, early Chinese writing and the "Mandate of Heaven.".
+
+Type: explain
+Q: Compare Olmec and Phoenicians. What is each one, and what is the key difference between them?
+Model: Olmec: "Mother culture" of Mesoamerica, famous for giant stone heads. Phoenicians: Sea traders who created an alphabet ancestral to Greek and Latin.

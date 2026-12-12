@@ -31,35 +31,43 @@ Just war: Just war theory: just cause, right authority, last resort, proportiona
 ## Questions
 
 Type: short
-Q: Which applied ethic fits this description: Utilitarian harm minimizing versus rules against targeting individuals
+Q: Utilitarian harm minimizing versus rules against targeting individuals. Which applied ethic is this?
 A: Autonomous vehicles
 Choices: White lies ; Human cloning
 
 Type: short
-Q: Which applied ethic fits this description: How much surveillance is acceptable to prevent crime and terrorism?
+Q: How much surveillance is acceptable to prevent crime and terrorism. Which applied ethic is this?
 A: Privacy versus security
 Choices: Medical triage ; Social media and well-being
 
 Type: short
-Q: Which applied ethic fits this description: Duty to the public versus loyalty and confidentiality
+Q: Duty to the public versus loyalty and confidentiality. Which applied ethic is this?
 A: Whistleblowing
 Choices: Psychedelic therapy ; Social media and well-being
 
 Type: short
-Q: Which applied ethic fits this description: Kantians say no, consequentialists weigh harms and benefits
+Q: Kantians say no, consequentialists weigh harms and benefits. Which applied ethic is this?
 A: White lies
 Choices: Whistleblowing ; Cultural appropriation
 
 Type: short
-Q: Which applied ethic fits this description: Singer's demanding duty versus views stressing local ties, rights and property
+Q: Singer's demanding duty versus views stressing local ties, rights and property. Which applied ethic is this?
 A: Global poverty and aid
 Choices: Gene editing (CRISPR) ; Torture
 
 Type: short
-Q: Which applied ethic fits this description: Arguments from national self-determination versus global equality of opportunity
+Q: Arguments from national self-determination versus global equality of opportunity. Which applied ethic is this?
 A: Immigration and borders
 Choices: Climate justice ; Cultural appropriation
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Autonomous vehicles, Privacy versus security, Whistleblowing, White lies).
 Model: Autonomous vehicles: Utilitarian harm minimizing versus rules against targeting individuals. Privacy versus security: How much surveillance is acceptable to prevent crime and terrorism. Whistleblowing: Duty to the public versus loyalty and confidentiality.
+
+Type: explain
+Q: Compare Autonomous vehicles and Privacy versus security. What is each one, and what is the key difference between them?
+Model: Autonomous vehicles: Utilitarian harm minimizing versus rules against targeting individuals. Privacy versus security: How much surveillance is acceptable to prevent crime and terrorism.
+
+Type: explain
+Q: Compare Whistleblowing and White lies. What is each one, and what is the key difference between them?
+Model: Whistleblowing: Duty to the public versus loyalty and confidentiality. White lies: Kantians say no, consequentialists weigh harms and benefits.

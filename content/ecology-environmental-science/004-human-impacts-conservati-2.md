@@ -93,3 +93,11 @@ Why: Habitat loss is the main driver. Exact numbers are uncertain.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Endangered species (deep dive), Overfishing (deep dive), Deforestation (deep dive), Coral reefs (deep dive)).
 Model: What does the IUCN Red List do? It assesses the extinction risk of species into categories from Least Concern to Extinct. What is overfishing? Catching fish faster than populations can replenish. Why does deforestation matter for climate? Trees store carbon, so clearing releases CO2 and removes a sink.
+
+Type: explain
+Q: Compare Endangered species (deep dive) and Overfishing (deep dive). What is each one, and what is the key difference between them?
+Model: What does the IUCN Red List do? It assesses the extinction risk of species into categories from Least Concern to Extinct. What is overfishing? Catching fish faster than populations can replenish.
+
+Type: explain
+Q: Compare Deforestation (deep dive) and Coral reefs (deep dive). What is each one, and what is the key difference between them?
+Model: Why does deforestation matter for climate? Trees store carbon, so clearing releases CO2 and removes a sink. Why are coral reefs vulnerable? Corals bleach when stressed by heat and suffer from acidification.

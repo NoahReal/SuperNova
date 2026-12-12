@@ -82,3 +82,11 @@ Why: Lower shipping cost let firms offshore production. Port towns and manufactu
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Agricultural surplus, Printing press, Steam and factories, Electrification).
 Model: Why did farming lead to cities and states? Surplus food let some people specialise in crafts, rule and trade. Why did the printing press accelerate science and religion's fragmentation? Cheap copies spread ideas faster than authorities could suppress them. Why did the Industrial Revolution begin in Britain? Cheap coal, high wages and strong institutions made labour-saving machines profitable.
+
+Type: explain
+Q: Compare Agricultural surplus and Printing press. What is each one, and what is the key difference between them?
+Model: Why did farming lead to cities and states? Surplus food let some people specialise in crafts, rule and trade. Why did the printing press accelerate science and religion's fragmentation? Cheap copies spread ideas faster than authorities could suppress them.
+
+Type: explain
+Q: Compare Steam and factories and Electrification. What is each one, and what is the key difference between them?
+Model: Why did the Industrial Revolution begin in Britain? Cheap coal, high wages and strong institutions made labour-saving machines profitable. Why did electricity take decades to lift productivity? Factories needed to redesign layouts around electric motors, not just swap power sources.

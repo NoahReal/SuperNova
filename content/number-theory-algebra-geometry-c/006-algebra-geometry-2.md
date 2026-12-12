@@ -79,3 +79,11 @@ Why: Area scales as the square of length. Volume scales by eight.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Euclid's fifth postulate, Pi, Euler's identity, Similar triangles).
 Model: What does non-Euclidean geometry change? It replaces the parallel postulate, allowing curved spaces. What is pi? The ratio of a circle's circumference to its diameter, about 3.14159. What is Euler's identity? E to the i pi plus 1 equals 0.
+
+Type: explain
+Q: Compare Euclid's fifth postulate and Pi. What is each one, and what is the key difference between them?
+Model: What does non-Euclidean geometry change? It replaces the parallel postulate, allowing curved spaces. What is pi? The ratio of a circle's circumference to its diameter, about 3.14159.
+
+Type: explain
+Q: Compare Euler's identity and Similar triangles. What is each one, and what is the key difference between them?
+Model: What is Euler's identity? E to the i pi plus 1 equals 0. What do similar triangles share? Equal angles and proportional sides.

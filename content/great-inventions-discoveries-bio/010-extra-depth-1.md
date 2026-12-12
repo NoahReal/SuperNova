@@ -106,3 +106,16 @@ Why: He sent signals across the Atlantic. Crediting Tesla alone.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Printing press, Telescope, Calculus, Electricity).
 Model: Who built the first printing press with movable metal type in Europe? Johannes Gutenberg, around 1440. Who first used the telescope for astronomy? Galileo, in 1609. Who developed calculus independently? Newton and Leibniz.
+
+Type: explain
+Q: Compare Printing press and Telescope. What is each one, and what is the key difference between them?
+Model: Who built the first printing press with movable metal type in Europe? Johannes Gutenberg, around 1440. Who first used the telescope for astronomy? Galileo, in 1609.
+
+Type: explain
+Q: Compare Calculus and Electricity. What is each one, and what is the key difference between them?
+Model: Who developed calculus independently? Newton and Leibniz. Who discovered electromagnetic induction? Michael Faraday.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Printing press ; Telescope ; Telephone
+Why: Printing press: 1440. Telescope: 1609. Telephone: 1876.

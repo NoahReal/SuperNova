@@ -49,7 +49,7 @@ A: Boston Red Sox
 Choices: MLB MVP 2019 ; MLB MVP 2022
 
 Type: short
-Q: Which championship fits this description: Brooklyn Robins
+Q: Brooklyn Robins. Which championship is this?
 A: World Series (MLB) 1916
 Choices: World Series (MLB) 1981 ; World Series (MLB) 2007
 
@@ -64,7 +64,7 @@ A: Boston Red Sox
 Choices: World Series (MLB) 2020 ; World Series (MLB) 2007
 
 Type: short
-Q: Which championship fits this description: 'Black Sox' scandal: White Sox players fixed the series
+Q: 'Black Sox' scandal: White Sox players fixed the series. Which championship is this?
 A: World Series (MLB) 1919
 Choices: Detroit Tigers ; Cincinnati Reds
 
@@ -91,3 +91,16 @@ Choices: World Series (MLB) 1992 ; Olympic baseball 2020
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1914, World Series (MLB) 1915, World Series (MLB) 1916, World Series (MLB) 1917).
 Model: Who was the winner of World Series (MLB) 1914? Boston Braves. Who was the winner of World Series (MLB) 1915? Boston Red Sox. World Series (MLB) 1916: Brooklyn Robins.
+
+Type: explain
+Q: Compare World Series (MLB) 1914 and World Series (MLB) 1915. What is each one, and what is the key difference between them?
+Model: Who was the winner of World Series (MLB) 1914? Boston Braves. Who was the winner of World Series (MLB) 1915? Boston Red Sox.
+
+Type: explain
+Q: Compare World Series (MLB) 1916 and World Series (MLB) 1917. What is each one, and what is the key difference between them?
+Model: World Series (MLB) 1916: Brooklyn Robins. Who was the winner of World Series (MLB) 1917? Chicago White Sox.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: World Series (MLB) 1914 ; World Series (MLB) 1915 ; World Series (MLB) 1916 ; World Series (MLB) 1917 ; World Series (MLB) 1918
+Why: World Series (MLB) 1914: 1914. World Series (MLB) 1915: 1915. World Series (MLB) 1916: 1916. World Series (MLB) 1917: 1917. World Series (MLB) 1918: 1918.

@@ -117,3 +117,11 @@ Why: Chi sounds like key. Like ch.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cognates, False friends, Rolled R, Spanish J).
 Model: What are cognates? Words in different languages with a shared origin and similar form. What is a false friend? A word that looks similar but means something different. What is the rolled r in Spanish and Italian? A trilled consonant.
+
+Type: explain
+Q: Compare Cognates and False friends. What is each one, and what is the key difference between them?
+Model: What are cognates? Words in different languages with a shared origin and similar form. What is a false friend? A word that looks similar but means something different.
+
+Type: explain
+Q: Compare Rolled R and Spanish J. What is each one, and what is the key difference between them?
+Model: What is the rolled r in Spanish and Italian? A trilled consonant. How is j pronounced in Spanish? Like a throaty h.

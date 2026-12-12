@@ -117,3 +117,11 @@ Why: Numbers change with demographics. Many people hold mixed practices.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Currencies, Calendar systems, Famous inventors, Longest river (deep dive)).
 Model: What currencies do Japan, UK and China use? Yen, pound sterling and yuan (renminbi). What other calendars are used? Islamic lunar, Hebrew lunisolar and Chinese lunisolar calendars. Who invented the telephone and light bulb? Bell patented the telephone in 1876, Edison commercialized the practical bulb.
+
+Type: explain
+Q: Compare Currencies and Calendar systems. What is each one, and what is the key difference between them?
+Model: What currencies do Japan, UK and China use? Yen, pound sterling and yuan (renminbi). What other calendars are used? Islamic lunar, Hebrew lunisolar and Chinese lunisolar calendars.
+
+Type: explain
+Q: Compare Famous inventors and Longest river (deep dive). What is each one, and what is the key difference between them?
+Model: Who invented the telephone and light bulb? Bell patented the telephone in 1876, Edison commercialized the practical bulb. Which are the longest rivers? The Nile and the Amazon compete, measurements vary, with the Nile traditionally first.

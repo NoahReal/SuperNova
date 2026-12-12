@@ -79,3 +79,11 @@ Why: Flips are independent and the coin has no memory. Believing tails is due.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Law of large numbers, Birthday problem, Bayesian updating, Medical test).
 Model: What does the law of large numbers say? As sample size grows, the sample average approaches the true expected value. Why do just 23 people give about a 50 percent chance of a shared birthday? The number of pairs grows quickly, 253 pairs with 23 people. What is the order in Bayesian updating? Start with a prior, observe evidence, apply the likelihood, get the posterior.
+
+Type: explain
+Q: Compare Law of large numbers and Birthday problem. What is each one, and what is the key difference between them?
+Model: What does the law of large numbers say? As sample size grows, the sample average approaches the true expected value. Why do just 23 people give about a 50 percent chance of a shared birthday? The number of pairs grows quickly, 253 pairs with 23 people.
+
+Type: explain
+Q: Compare Bayesian updating and Medical test. What is each one, and what is the key difference between them?
+Model: What is the order in Bayesian updating? Start with a prior, observe evidence, apply the likelihood, get the posterior. A disease affects 1 in 1,000 people. A test is 99 percent accurate both ways. If you test positive, roughly how likely is it you have the disease? About 9 percent.

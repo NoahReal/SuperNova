@@ -94,3 +94,11 @@ Why: Louis Braille invented it in 1824 from a military code. Contractions add sp
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kanji, Hiragana and katakana, Chinese characters, Simplified vs traditional).
 Model: What are kanji? Chinese characters used in Japanese, each representing meaning and often several readings. What are hiragana and katakana? Two Japanese syllabaries of 46 basic characters each, hiragana for native words and grammar, katakana for foreign words and emphasis. How do Chinese characters work? Each character represents a morpheme and many combine a meaning component and a sound component.
+
+Type: explain
+Q: Compare Kanji and Hiragana and katakana. What is each one, and what is the key difference between them?
+Model: What are kanji? Chinese characters used in Japanese, each representing meaning and often several readings. What are hiragana and katakana? Two Japanese syllabaries of 46 basic characters each, hiragana for native words and grammar, katakana for foreign words and emphasis.
+
+Type: explain
+Q: Compare Chinese characters and Simplified vs traditional. What is each one, and what is the key difference between them?
+Model: How do Chinese characters work? Each character represents a morpheme and many combine a meaning component and a sound component. What is the difference between simplified and traditional Chinese? Simplified uses fewer strokes (mainland China, Singapore), traditional is used in Taiwan and Hong Kong.

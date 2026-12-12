@@ -95,3 +95,11 @@ Why: Matrices represent exactly these. Thinking shifts are linear.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Eigenvalue, Linear independence, Span, Basis).
 Model: What is an eigenvector? A vector whose direction does not change under a transformation, only its length. What does linearly independent mean? No vector can be built from the others. What is the span of a set of vectors? All combinations of them.
+
+Type: explain
+Q: Compare Eigenvalue and Linear independence. What is each one, and what is the key difference between them?
+Model: What is an eigenvector? A vector whose direction does not change under a transformation, only its length. What does linearly independent mean? No vector can be built from the others.
+
+Type: explain
+Q: Compare Span and Basis. What is each one, and what is the key difference between them?
+Model: What is the span of a set of vectors? All combinations of them. What is a basis? An independent set of vectors that spans a space.

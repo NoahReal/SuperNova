@@ -33,45 +33,53 @@ Salary cap: The NBA limits team payrolls, with a luxury tax and 'aprons' that pu
 ## Questions
 
 Type: short
-Q: Which rule fits this description: For unsportsmanlike behaviour like arguing, gives the other team one free throw. Two technicals means ejection.
+Q: For unsportsmanlike behaviour like arguing, gives the other team one free throw. Two technicals means ejection. Which rule is this?
 A: Technical foul
 Choices: Foul out ; Double dribble
 
 Type: short
-Q: Which rule fits this description: Unnecessary or excessive contact, gives free throws and the ball, and can mean ejection.
+Q: Unnecessary or excessive contact, gives free throws and the ball, and can mean ejection. Which rule is this?
 A: Flagrant foul
 Choices: Shot clock ; Points
 
 Type: short
-Q: Which rule fits this description: If a defender has set position first, the attacker is called for charging, if the defender is still moving into the path, it's a blocking foul.
+Q: If a defender has set position first, the attacker is called for charging, if the defender is still moving into the path, it's a blocking foul. Which rule is this?
 A: Charge vs block
 Choices: Salary cap ; Out of bounds
 
 Type: short
-Q: Which rule fits this description: Each game starts with the referee tossing the ball up between two players at centre court.
+Q: Each game starts with the referee tossing the ball up between two players at centre court. Which rule is this?
 A: Jump ball
 Choices: Out of bounds ; Charge vs block
 
 Type: short
-Q: Which rule fits this description: Teams can stop the clock to talk strategy, the NBA allows 7 per game.
+Q: Teams can stop the clock to talk strategy, the NBA allows 7 per game. Which rule is this?
 A: Timeouts
 Choices: Goaltending ; Three-point line
 
 Type: short
-Q: Which rule fits this description: 82 regular-season games, then a play-in tournament and 16-team playoffs with best-of-seven series.
+Q: 82 regular-season games, then a play-in tournament and 16-team playoffs with best-of-seven series. Which rule is this?
 A: NBA season
 Choices: Foul out ; Assist
 
 Type: short
-Q: Which rule fits this description: Each summer teams pick young players, with the worst teams having the best lottery odds for the top picks.
+Q: Each summer teams pick young players, with the worst teams having the best lottery odds for the top picks. Which rule is this?
 A: NBA Draft
 Choices: Technical foul ; Foul out
 
 Type: short
-Q: Which rule fits this description: The NBA limits team payrolls, with a luxury tax and 'aprons' that punish heavy spending.
+Q: The NBA limits team payrolls, with a luxury tax and 'aprons' that punish heavy spending. Which rule is this?
 A: Salary cap
 Choices: Three-second rule ; Pick-and-roll
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Technical foul, Flagrant foul, Charge vs block, Jump ball).
 Model: Technical foul: For unsportsmanlike behaviour like arguing, gives the other team one free throw. Two technicals means ejection. Flagrant foul: Unnecessary or excessive contact, gives free throws and the ball, and can mean ejection. Charge vs block: If a defender has set position first, the attacker is called for charging, if the defender is still moving into the path, it's a blocking foul.
+
+Type: explain
+Q: Compare Technical foul and Flagrant foul. What is each one, and what is the key difference between them?
+Model: Technical foul: For unsportsmanlike behaviour like arguing, gives the other team one free throw. Two technicals means ejection. Flagrant foul: Unnecessary or excessive contact, gives free throws and the ball, and can mean ejection.
+
+Type: explain
+Q: Compare Charge vs block and Jump ball. What is each one, and what is the key difference between them?
+Model: Charge vs block: If a defender has set position first, the attacker is called for charging, if the defender is still moving into the path, it's a blocking foul. Jump ball: Each game starts with the referee tossing the ball up between two players at centre court.

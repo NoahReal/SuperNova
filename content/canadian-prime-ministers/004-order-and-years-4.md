@@ -117,3 +117,11 @@ Why: Say the order aloud as a chain, each name leading to the next. Canada count
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (PM number 1, PM number 2, PM number 3, PM number 4).
 Model: Who was Canada's 1st prime minister? John A. Macdonald. Who was Canada's 2nd prime minister? Alexander Mackenzie. Who was Canada's 3rd prime minister? John Abbott.
+
+Type: explain
+Q: Compare PM number 1 and PM number 2. What is each one, and what is the key difference between them?
+Model: Who was Canada's 1st prime minister? John A. Macdonald. Who was Canada's 2nd prime minister? Alexander Mackenzie.
+
+Type: explain
+Q: Compare PM number 3 and PM number 4. What is each one, and what is the key difference between them?
+Model: Who was Canada's 3rd prime minister? John Abbott. Who was Canada's 4th prime minister? John Thompson.

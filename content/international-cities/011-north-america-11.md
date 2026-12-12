@@ -116,3 +116,11 @@ Why: Antigua Guatemala sits with a historic old town and near mountains, at abou
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Port-au-Prince, Panama City, San José, Guatemala City).
 Model: Where is Port-au-Prince, and what is it best known for? Haiti. Capital of the first free Black republic, with vibrant art. Where is Panama City, and what is it best known for? Panama. Skyscrapers at the Pacific entrance to the Panama Canal. Where is San José, and what is it best known for? Costa Rica. Gateway to rainforests and volcanoes in a green country.
+
+Type: explain
+Q: Compare Port-au-Prince and Panama City. What is each one, and what is the key difference between them?
+Model: Where is Port-au-Prince, and what is it best known for? Haiti. Capital of the first free Black republic, with vibrant art. Where is Panama City, and what is it best known for? Panama. Skyscrapers at the Pacific entrance to the Panama Canal.
+
+Type: explain
+Q: Compare San José and Guatemala City. What is each one, and what is the key difference between them?
+Model: Where is San José, and what is it best known for? Costa Rica. Gateway to rainforests and volcanoes in a green country. Where is Guatemala City, and what is it best known for? Guatemala. Largest city in Central America, near Maya heritage and volcanoes.

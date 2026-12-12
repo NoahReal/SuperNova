@@ -118,3 +118,11 @@ Why: Telescope looks far. Using hear.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (bio, geo, hydro, aero).
 Model: What does the root bio mean? Life. What does geo mean? Earth. What does hydro mean? Water.
+
+Type: explain
+Q: Compare bio and geo. What is each one, and what is the key difference between them?
+Model: What does the root bio mean? Life. What does geo mean? Earth.
+
+Type: explain
+Q: Compare hydro and aero. What is each one, and what is the key difference between them?
+Model: What does hydro mean? Water. What does aero mean? Air.

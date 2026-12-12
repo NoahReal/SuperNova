@@ -105,3 +105,11 @@ Why: Without one, provincial law decides. Update after life changes.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inflation and cash, Risk tolerance, Asset allocation, Expense ratio).
 Model: Why is holding too much cash risky? Inflation erodes purchasing power. What is risk tolerance? How much loss you can accept without panic. What is asset allocation? How you split investments between stocks, bonds and cash.
+
+Type: explain
+Q: Compare Inflation and cash and Risk tolerance. What is each one, and what is the key difference between them?
+Model: Why is holding too much cash risky? Inflation erodes purchasing power. What is risk tolerance? How much loss you can accept without panic.
+
+Type: explain
+Q: Compare Asset allocation and Expense ratio. What is each one, and what is the key difference between them?
+Model: What is asset allocation? How you split investments between stocks, bonds and cash. Why do fund fees matter? Small fees compound into large costs over decades.

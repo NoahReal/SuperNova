@@ -118,3 +118,11 @@ Why: BFS finds shortest paths in unweighted graphs. DFS uses less memory on wide
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Big O, Binary search, Sorting, Hash table).
 Model: What does O(n log n) describe? Running time that grows slightly faster than linear as input grows. Why is binary search fast? It halves the search space each step, taking about log n steps. What is the trade-off between quicksort and mergesort? Quicksort is usually faster in practice but has a bad worst case, mergesort is steady but needs extra memory.
+
+Type: explain
+Q: Compare Big O and Binary search. What is each one, and what is the key difference between them?
+Model: What does O(n log n) describe? Running time that grows slightly faster than linear as input grows. Why is binary search fast? It halves the search space each step, taking about log n steps.
+
+Type: explain
+Q: Compare Sorting and Hash table. What is each one, and what is the key difference between them?
+Model: What is the trade-off between quicksort and mergesort? Quicksort is usually faster in practice but has a bad worst case, mergesort is steady but needs extra memory. Why are hash tables fast on average? A hash function maps keys to slots, giving near constant-time lookup.

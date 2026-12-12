@@ -106,3 +106,11 @@ Why: Links accounting to liquidity and cash management. Assuming more is always 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Trial balance, Accounts receivable, Accrued expense, Prepaid expense).
 Model: What does a trial balance check, and what can it miss? It checks total debits equal total credits, it misses errors that affect both sides equally, such as a wrong account. When a company sells on credit, which account rises and what is not yet received? Accounts receivable rises and revenue is recognised, but no cash has arrived. Wages are earned in December but paid in January. What is the December entry? Debit wage expense and credit wages payable in December.
+
+Type: explain
+Q: Compare Trial balance and Accounts receivable. What is each one, and what is the key difference between them?
+Model: What does a trial balance check, and what can it miss? It checks total debits equal total credits, it misses errors that affect both sides equally, such as a wrong account. When a company sells on credit, which account rises and what is not yet received? Accounts receivable rises and revenue is recognised, but no cash has arrived.
+
+Type: explain
+Q: Compare Accrued expense and Prepaid expense. What is each one, and what is the key difference between them?
+Model: Wages are earned in December but paid in January. What is the December entry? Debit wage expense and credit wages payable in December. A firm pays a year of insurance upfront. Is it an expense immediately? No. It is an asset (prepaid insurance) expensed month by month as coverage is used.

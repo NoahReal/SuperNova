@@ -37,50 +37,58 @@ Cavendish Farms: Irving-owned frozen-potato maker based on PEI.
 ## Questions
 
 Type: short
-Q: Which companies & brand fits this description: North America's oldest company, went bankrupt and closed in 2025.
+Q: North America's oldest company, went bankrupt and closed in 2025. Which company or brand is this?
 A: Hudson's Bay Company
 Choices: Coca-Cola ; JPMorgan Chase
 
 Type: short
-Q: Which companies & brand fits this description: Founded in Stellarton, Nova Scotia.
+Q: Founded in Stellarton, Nova Scotia. Which company or brand is this?
 A: Sobeys (Empire)
 Choices: Lego ; Ford
 
 Type: short
-Q: Which companies & brand fits this description: Canadian icon, now owned by Restaurant Brands International.
+Q: Canadian icon, now owned by Restaurant Brands International. Which company or brand is this?
 A: Tim Hortons
 Choices: IKEA ; Irving Oil
 
 Type: short
-Q: Which companies & brand fits this description: Vancouver athleisure brand.
+Q: Vancouver athleisure brand. Which company or brand is this?
 A: Lululemon
 Choices: Visa and Mastercard ; Irving Oil
 
 Type: short
-Q: Which companies & brand fits this description: Toronto luxury parkas.
+Q: Toronto luxury parkas. Which company or brand is this?
 A: Canada Goose
 Choices: Canadian Pacific Kansas City (CPKC) ; ExxonMobil
 
 Type: short
-Q: Which companies & brand fits this description: Owns Circle K.
+Q: Owns Circle K. Which company or brand is this?
 A: Couche-Tard
 Choices: Bombardier ; Costco
 
 Type: short
-Q: Which companies & brand fits this description: Business jets, formerly trains and snowmobiles.
+Q: Business jets, formerly trains and snowmobiles. Which company or brand is this?
 A: Bombardier
 Choices: Enbridge ; Adidas
 
 Type: short
-Q: Which companies & brand fits this description: Saint John, NB, Canada's largest refinery.
+Q: Saint John, NB, Canada's largest refinery. Which company or brand is this?
 A: Irving Oil
 Choices: Canadian Pacific Kansas City (CPKC) ; IKEA
 
 Type: short
-Q: Which companies & brand fits this description: Irving-owned frozen-potato maker based on PEI.
+Q: Irving-owned frozen-potato maker based on PEI. Which company or brand is this?
 A: Cavendish Farms
 Choices: General Motors ; Lego
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hudson's Bay Company, Loblaw, Sobeys (Empire), Tim Hortons).
 Model: Hudson's Bay Company: North America's oldest company, went bankrupt and closed in 2025. Loblaw: Loblaws, No Frills, Shoppers Drug Mart, President's Choice. Sobeys (Empire): Founded in Stellarton, Nova Scotia.
+
+Type: explain
+Q: Compare Hudson's Bay Company and Loblaw. What is each one, and what is the key difference between them?
+Model: Hudson's Bay Company: North America's oldest company, went bankrupt and closed in 2025. Loblaw: Loblaws, No Frills, Shoppers Drug Mart, President's Choice.
+
+Type: explain
+Q: Compare Sobeys (Empire) and Tim Hortons. What is each one, and what is the key difference between them?
+Model: Sobeys (Empire): Founded in Stellarton, Nova Scotia. Tim Hortons: Canadian icon, now owned by Restaurant Brands International.

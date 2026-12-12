@@ -33,45 +33,53 @@ Laozi: Tao Te Ching: live in harmony with the Tao (the Way); wu wei (effortless 
 ## Questions
 
 Type: short
-Q: Which philosopher fits this description: Student of Plato, tutor of Alexander, logic, ethics (virtue as the mean), politics, biology, Nicomachean Ethics.
+Q: Student of Plato, tutor of Alexander, logic, ethics (virtue as the mean), politics, biology, Nicomachean Ethics. Which philosopher is this?
 A: Aristotle
 Choices: Jean-Paul Sartre ; Parmenides
 
 Type: short
-Q: Which philosopher fits this description: Lived in a barrel rejecting convention, told Alexander to stand out of his sunlight.
+Q: Lived in a barrel rejecting convention, told Alexander to stand out of his sunlight. Which philosopher is this?
 A: Diogenes
 Choices: Edmund Husserl ; Xunzi
 
 Type: short
-Q: Which philosopher fits this description: Happiness through simple pleasures, friendship and freedom from fear of death.
+Q: Happiness through simple pleasures, friendship and freedom from fear of death. Which philosopher is this?
 A: Epicurus
 Choices: Xunzi ; George Berkeley
 
 Type: short
-Q: Which philosopher fits this description: Founded Stoicism: virtue is the only good, accept what you cannot control.
+Q: Founded Stoicism: virtue is the only good, accept what you cannot control. Which philosopher is this?
 A: Zeno of Citium
 Choices: Marcus Aurelius ; Ludwig Wittgenstein
 
 Type: short
-Q: Which philosopher fits this description: Letters on living well, adviser to Nero.
+Q: Letters on living well, adviser to Nero. Which philosopher is this?
 A: Seneca
 Choices: Marshall McLuhan ; Socrates
 
 Type: short
-Q: Which philosopher fits this description: Former slave, Enchiridion: focus only on what is in your control.
+Q: Former slave, Enchiridion: focus only on what is in your control. Which philosopher is this?
 A: Epictetus
 Choices: Parmenides ; G. W. F. Hegel
 
 Type: short
-Q: Which philosopher fits this description: Roman emperor whose private Meditations became a Stoic classic.
+Q: Roman emperor whose private Meditations became a Stoic classic. Which philosopher is this?
 A: Marcus Aurelius
 Choices: Zhuangzi ; G. W. F. Hegel
 
 Type: short
-Q: Which philosopher fits this description: Tao Te Ching: live in harmony with the Tao (the Way), wu wei (effortless action).
+Q: Tao Te Ching: live in harmony with the Tao (the Way), wu wei (effortless action). Which philosopher is this?
 A: Laozi
 Choices: Erasmus ; Jeremy Bentham
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aristotle, Diogenes, Epicurus, Zeno of Citium).
 Model: Aristotle: Student of Plato, tutor of Alexander, logic, ethics (virtue as the mean), politics, biology, Nicomachean Ethics. Diogenes: Lived in a barrel rejecting convention, told Alexander to stand out of his sunlight. Epicurus: Happiness through simple pleasures, friendship and freedom from fear of death.
+
+Type: explain
+Q: Compare Aristotle and Diogenes. What is each one, and what is the key difference between them?
+Model: Aristotle: Student of Plato, tutor of Alexander, logic, ethics (virtue as the mean), politics, biology, Nicomachean Ethics. Diogenes: Lived in a barrel rejecting convention, told Alexander to stand out of his sunlight.
+
+Type: explain
+Q: Compare Epicurus and Zeno of Citium. What is each one, and what is the key difference between them?
+Model: Epicurus: Happiness through simple pleasures, friendship and freedom from fear of death. Zeno of Citium: Founded Stoicism: virtue is the only good, accept what you cannot control.

@@ -118,3 +118,11 @@ Why: Panama. Higher.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Shanghai, Rotterdam, Halifax, Prince Rupert).
 Model: Which port is the world's busiest by containers? Shanghai. What is Rotterdam? Europe's largest port. What is notable about Port of Halifax? A deep ice-free Atlantic container port.
+
+Type: explain
+Q: Compare Shanghai and Rotterdam. What is each one, and what is the key difference between them?
+Model: Which port is the world's busiest by containers? Shanghai. What is Rotterdam? Europe's largest port.
+
+Type: explain
+Q: Compare Halifax and Prince Rupert. What is each one, and what is the key difference between them?
+Model: What is notable about Port of Halifax? A deep ice-free Atlantic container port. Why is Prince Rupert notable? Closest North American port to Asia.

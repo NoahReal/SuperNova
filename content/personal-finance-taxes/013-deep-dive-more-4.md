@@ -93,3 +93,11 @@ Why: Low-cost funds help. Ignoring MER.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Insurance, Disability insurance, Identity theft, Scams).
 Model: What does term life insurance do? Pays a benefit if you die within a set term. Why consider disability insurance? It replaces income if you cannot work. How can you reduce identity theft risk? Use strong passwords, monitor accounts and avoid sharing sensitive data.
+
+Type: explain
+Q: Compare Insurance and Disability insurance. What is each one, and what is the key difference between them?
+Model: What does term life insurance do? Pays a benefit if you die within a set term. Why consider disability insurance? It replaces income if you cannot work.
+
+Type: explain
+Q: Compare Identity theft and Scams. What is each one, and what is the key difference between them?
+Model: How can you reduce identity theft risk? Use strong passwords, monitor accounts and avoid sharing sensitive data. What is a common scam warning sign? Pressure to act urgently or pay by gift card.

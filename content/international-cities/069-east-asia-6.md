@@ -97,3 +97,11 @@ Why: Macau sits on a coast and on an island, at about 22.2°N, 113.55°E. Place 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Guangzhou, Shenzhen, Hong Kong, Macau).
 Model: Where is Guangzhou, and what is it best known for? China. A Pearl River Delta trade city with Cantonese cuisine. Where is Shenzhen, and what is it best known for? China. A tech hub that grew from a fishing village. Where is Hong Kong, and what is it best known for? China. Victoria Harbour and a vertical skyline.
+
+Type: explain
+Q: Compare Guangzhou and Shenzhen. What is each one, and what is the key difference between them?
+Model: Where is Guangzhou, and what is it best known for? China. A Pearl River Delta trade city with Cantonese cuisine. Where is Shenzhen, and what is it best known for? China. A tech hub that grew from a fishing village.
+
+Type: explain
+Q: Compare Hong Kong and Macau. What is each one, and what is the key difference between them?
+Model: Where is Hong Kong, and what is it best known for? China. Victoria Harbour and a vertical skyline. Where is Macau, and what is it best known for? China. Casinos and Portuguese-influenced streets.

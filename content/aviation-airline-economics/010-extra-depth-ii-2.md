@@ -117,3 +117,11 @@ Why: It manages risk. Greed only.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Point to point, Low-cost model, Fuel, Hedging).
 Model: What is point-to-point flying? Direct flights between city pairs without a hub. What drives low-cost carrier cost advantage? Single aircraft type, quick turns, no frills and secondary airports. What share of airline costs is fuel? Roughly 20 to 30 percent.
+
+Type: explain
+Q: Compare Point to point and Low-cost model. What is each one, and what is the key difference between them?
+Model: What is point-to-point flying? Direct flights between city pairs without a hub. What drives low-cost carrier cost advantage? Single aircraft type, quick turns, no frills and secondary airports.
+
+Type: explain
+Q: Compare Fuel and Hedging. What is each one, and what is the key difference between them?
+Model: What share of airline costs is fuel? Roughly 20 to 30 percent. Why do airlines hedge fuel? To lock in prices and cut volatility.

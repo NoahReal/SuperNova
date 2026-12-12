@@ -92,3 +92,11 @@ Why: Renewable. Controversial use.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mediation, Precedent hierarchy, Rule of law, Natural justice).
 Model: What is mediation? A neutral helps the parties reach their own settlement. Which courts' decisions bind lower courts? Higher courts in the same jurisdiction. What does the rule of law mean? Everyone, including government, is subject to law applied fairly.
+
+Type: explain
+Q: Compare Mediation and Precedent hierarchy. What is each one, and what is the key difference between them?
+Model: What is mediation? A neutral helps the parties reach their own settlement. Which courts' decisions bind lower courts? Higher courts in the same jurisdiction.
+
+Type: explain
+Q: Compare Rule of law and Natural justice. What is each one, and what is the key difference between them?
+Model: What does the rule of law mean? Everyone, including government, is subject to law applied fairly. What are the two main principles of natural justice? The right to be heard and the right to an unbiased decision-maker.

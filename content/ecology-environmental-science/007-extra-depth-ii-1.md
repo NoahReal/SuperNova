@@ -118,3 +118,11 @@ Why: Competition. Address.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ecosystem, Trophic level, Ten percent rule, Producer).
 Model: What is an ecosystem? Living things and their physical environment interacting. What is a trophic level? A position in the food chain. What is the 10 percent rule? About 10 percent of energy passes to the next trophic level.
+
+Type: explain
+Q: Compare Ecosystem and Trophic level. What is each one, and what is the key difference between them?
+Model: What is an ecosystem? Living things and their physical environment interacting. What is a trophic level? A position in the food chain.
+
+Type: explain
+Q: Compare Ten percent rule and Producer. What is each one, and what is the key difference between them?
+Model: What is the 10 percent rule? About 10 percent of energy passes to the next trophic level. What is a producer? An organism making food from sunlight or chemicals.

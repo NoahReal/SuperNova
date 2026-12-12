@@ -92,3 +92,11 @@ Why: Cooking in batches saves time. Food safety matters in storage.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Emulsifier in mayo, Spices vs herbs, Pressure cooking, Cooking rice).
 Model: What makes mayonnaise stable? Lecithin in egg yolk binds oil and water. What is the difference between herbs and spices? Herbs are leaves, spices come from seeds, bark or roots. How does a pressure cooker work? Higher pressure raises the boiling point, cooking faster.
+
+Type: explain
+Q: Compare Emulsifier in mayo and Spices vs herbs. What is each one, and what is the key difference between them?
+Model: What makes mayonnaise stable? Lecithin in egg yolk binds oil and water. What is the difference between herbs and spices? Herbs are leaves, spices come from seeds, bark or roots.
+
+Type: explain
+Q: Compare Pressure cooking and Cooking rice. What is each one, and what is the key difference between them?
+Model: How does a pressure cooker work? Higher pressure raises the boiling point, cooking faster. Why rinse rice? It removes surface starch for separate grains.

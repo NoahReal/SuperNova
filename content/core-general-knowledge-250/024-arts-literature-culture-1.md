@@ -74,3 +74,11 @@ Choices: Cue → craving/routine → reward, changing cues and friction makes ne
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Three-act story structure, Protagonist vs. antagonist, Show, don't just tell, Mythic archetypes).
 Model: Explain: Three-act story structure. Setup (characters, world, inciting incident), confrontation (rising stakes, obstacles), and resolution. Explain: Protagonist vs. antagonist. The protagonist drives or experiences the central arc, the antagonist creates major opposition (not always a villain). Explain: Show, don't just tell. Evoke emotion or character through specific actions, sensory details, and choices rather than labels alone.
+
+Type: explain
+Q: Compare Three-act story structure and Protagonist vs. antagonist. What is each one, and what is the key difference between them?
+Model: Explain: Three-act story structure. Setup (characters, world, inciting incident), confrontation (rising stakes, obstacles), and resolution. Explain: Protagonist vs. antagonist. The protagonist drives or experiences the central arc, the antagonist creates major opposition (not always a villain).
+
+Type: explain
+Q: Compare Show, don't just tell and Mythic archetypes. What is each one, and what is the key difference between them?
+Model: Explain: Show, don't just tell. Evoke emotion or character through specific actions, sensory details, and choices rather than labels alone. Explain: Mythic archetypes. Recurring story patterns (the mentor, the trickster, the threshold crossing) appear across world cultures.

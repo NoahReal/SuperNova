@@ -117,3 +117,16 @@ Why: Price rations road space. Equity concerns and politics.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Shinkansen, New York subway, Paris Metro, Hub airports).
 Model: What is the Shinkansen? Japan's high-speed rail, opened in 1964, with an excellent safety record. What defines the New York subway? One of the largest systems, open 24 hours, opened in 1904. What defines the Paris Metro? A dense network with stations every few hundred metres, opened in 1900.
+
+Type: explain
+Q: Compare Shinkansen and New York subway. What is each one, and what is the key difference between them?
+Model: What is the Shinkansen? Japan's high-speed rail, opened in 1964, with an excellent safety record. What defines the New York subway? One of the largest systems, open 24 hours, opened in 1904.
+
+Type: explain
+Q: Compare Paris Metro and Hub airports. What is each one, and what is the key difference between them?
+Model: What defines the Paris Metro? A dense network with stations every few hundred metres, opened in 1900. Which are the busiest airports? Atlanta traditionally top by passengers, with Dubai leading on international traffic.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Paris Metro ; New York subway ; Shinkansen
+Why: Paris Metro: 1900. New York subway: 1904. Shinkansen: 1964.

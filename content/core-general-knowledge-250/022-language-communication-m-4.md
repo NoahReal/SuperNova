@@ -68,3 +68,11 @@ Choices: Feeds amplify what holds attention, which can make fringe or one-sided 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Phishing red flags, Metadata awareness, Intellectual property basics, Open source vs. proprietary).
 Model: Explain: Phishing red flags. Urgent threats, weird sender addresses, or unexpected links asking for logins/money—verify via a trusted channel. Explain: Metadata awareness. Files and photos can contain hidden details (timestamps, locations, edit history). Explain: Intellectual property basics. Copyright protects original creative expression automatically, trademarks protect brand identifiers, patents protect inventions.
+
+Type: explain
+Q: Compare Phishing red flags and Metadata awareness. What is each one, and what is the key difference between them?
+Model: Explain: Phishing red flags. Urgent threats, weird sender addresses, or unexpected links asking for logins/money—verify via a trusted channel. Explain: Metadata awareness. Files and photos can contain hidden details (timestamps, locations, edit history).
+
+Type: explain
+Q: Compare Intellectual property basics and Open source vs. proprietary. What is each one, and what is the key difference between them?
+Model: Explain: Intellectual property basics. Copyright protects original creative expression automatically, trademarks protect brand identifiers, patents protect inventions. Explain: Open source vs. proprietary. Open-source software lets anyone inspect/use/modify code under a license, proprietary keeps source code closed.

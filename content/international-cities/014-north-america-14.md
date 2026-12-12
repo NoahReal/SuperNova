@@ -116,3 +116,11 @@ Why: Saskatoon sits on a river, on open plains and in a cold climate, at about 5
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (San Antonio, Albuquerque, Juneau, Regina).
 Model: Where is San Antonio, and what is it best known for? United States. The Alamo and the River Walk. Where is Albuquerque, and what is it best known for? United States. Hot-air balloon fiesta and desert mountains. Where is Juneau, and what is it best known for? United States. A capital reachable only by sea or air, beside glaciers.
+
+Type: explain
+Q: Compare San Antonio and Albuquerque. What is each one, and what is the key difference between them?
+Model: Where is San Antonio, and what is it best known for? United States. The Alamo and the River Walk. Where is Albuquerque, and what is it best known for? United States. Hot-air balloon fiesta and desert mountains.
+
+Type: explain
+Q: Compare Juneau and Regina. What is each one, and what is the key difference between them?
+Model: Where is Juneau, and what is it best known for? United States. A capital reachable only by sea or air, beside glaciers. Where is Regina, and what is it best known for? Canada. Saskatchewan's capital on the open prairie.

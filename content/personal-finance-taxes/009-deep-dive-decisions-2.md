@@ -81,3 +81,11 @@ Why: It is a trade-off between cost and protection. Assuming it lowers total cos
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Interest on debt, Index funds, Inflation, Insurance).
 Model: Why pay high-interest debt before investing? Paying it off is a guaranteed return equal to the interest rate. Why do many people choose low-cost index funds? They give broad diversification at low fees, and fees compound against you. How does inflation affect cash savings? It erodes purchasing power if the interest earned is lower than inflation.
+
+Type: explain
+Q: Compare Interest on debt and Index funds. What is each one, and what is the key difference between them?
+Model: Why pay high-interest debt before investing? Paying it off is a guaranteed return equal to the interest rate. Why do many people choose low-cost index funds? They give broad diversification at low fees, and fees compound against you.
+
+Type: explain
+Q: Compare Inflation and Insurance. What is each one, and what is the key difference between them?
+Model: How does inflation affect cash savings? It erodes purchasing power if the interest earned is lower than inflation. What is the main purpose of insurance? To transfer the risk of large, unlikely losses to an insurer for a premium.

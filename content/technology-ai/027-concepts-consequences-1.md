@@ -118,3 +118,11 @@ Why: Altering history requires redoing work. Slow and energy-heavy in some desig
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Moore's law (deep dive), Algorithms bias, Neural networks, Large language models).
 Model: What is Moore's law? The number of transistors on a chip doubled about every two years. How can AI systems become biased? They learn patterns from historical data that may reflect past discrimination. What is a neural network? Layers of simple units whose weights are adjusted to map inputs to outputs.
+
+Type: explain
+Q: Compare Moore's law (deep dive) and Algorithms bias. What is each one, and what is the key difference between them?
+Model: What is Moore's law? The number of transistors on a chip doubled about every two years. How can AI systems become biased? They learn patterns from historical data that may reflect past discrimination.
+
+Type: explain
+Q: Compare Neural networks and Large language models. What is each one, and what is the key difference between them?
+Model: What is a neural network? Layers of simple units whose weights are adjusted to map inputs to outputs. How do large language models generate text? They predict the next token using patterns learned from vast text.

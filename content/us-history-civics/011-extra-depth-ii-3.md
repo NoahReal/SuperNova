@@ -117,3 +117,11 @@ Why: After long campaign. 1870.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (13th, 14th, 15th, Reconstruction).
 Model: What did the 13th Amendment do? Abolished slavery. What does the 14th Amendment guarantee? Citizenship and equal protection. What did the 15th Amendment protect? Voting rights regardless of race.
+
+Type: explain
+Q: Compare 13th and 14th. What is each one, and what is the key difference between them?
+Model: What did the 13th Amendment do? Abolished slavery. What does the 14th Amendment guarantee? Citizenship and equal protection.
+
+Type: explain
+Q: Compare 15th and Reconstruction. What is each one, and what is the key difference between them?
+Model: What did the 15th Amendment protect? Voting rights regardless of race. What was Reconstruction? The post-war rebuilding and integration era.

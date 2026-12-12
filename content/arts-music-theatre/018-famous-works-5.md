@@ -29,35 +29,43 @@ Salvator Mundi: Sold for a record $450 million in 2017; attribution debated.
 ## Questions
 
 Type: short
-Q: Which famous work fits this description: Lone pine against a lake, an icon of Canadian art.
+Q: Lone pine against a lake, an icon of Canadian art. Which famous work is this?
 A: The Jack Pine
 Choices: The Starry Night ; Bust of Nefertiti
 
 Type: short
-Q: Which famous work fits this description: 32 canvases of soup cans.
+Q: 32 canvases of soup cans. Which famous work is this?
 A: Campbell's Soup Cans
 Choices: The Kiss ; Water Lilies
 
 Type: short
-Q: Which famous work fits this description: Paul Landowski (with others)
+Q: Paul Landowski (with others). Which famous work is this?
 A: Christ the Redeemer
 Choices: Fountain ; Lascaux cave paintings
 
 Type: short
-Q: Which famous work fits this description: Gift from France, symbol of freedom.
+Q: Gift from France, symbol of freedom. Which famous work is this?
 A: Statue of Liberty
 Choices: Les Demoiselles d'Avignon ; American Gothic
 
 Type: short
-Q: Which famous work fits this description: Seated bronze man deep in thought.
+Q: Seated bronze man deep in thought. Which famous work is this?
 A: The Thinker
 Choices: Les Demoiselles d'Avignon ; The Night Watch
 
 Type: short
-Q: Which famous work fits this description: Sold for a record $450 million in 2017, attribution debated.
+Q: Sold for a record $450 million in 2017, attribution debated. Which famous work is this?
 A: Salvator Mundi
 Choices: Statue of Liberty ; Les Demoiselles d'Avignon
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Jack Pine, Campbell's Soup Cans, Christ the Redeemer, Statue of Liberty).
 Model: The Jack Pine: Lone pine against a lake, an icon of Canadian art. Campbell's Soup Cans: 32 canvases of soup cans. Christ the Redeemer: Paul Landowski (with others).
+
+Type: explain
+Q: Compare The Jack Pine and Campbell's Soup Cans. What is each one, and what is the key difference between them?
+Model: The Jack Pine: Lone pine against a lake, an icon of Canadian art. Campbell's Soup Cans: 32 canvases of soup cans.
+
+Type: explain
+Q: Compare Christ the Redeemer and Statue of Liberty. What is each one, and what is the key difference between them?
+Model: Christ the Redeemer: Paul Landowski (with others). Statue of Liberty: Gift from France, symbol of freedom.

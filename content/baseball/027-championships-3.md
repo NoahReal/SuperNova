@@ -91,3 +91,16 @@ Choices: World Series (MLB) 1912 ; New York Giants
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1925, World Series (MLB) 1926, World Series (MLB) 1927, World Series (MLB) 1928).
 Model: Who was the winner of World Series (MLB) 1925? Pittsburgh Pirates. Who was the winner of World Series (MLB) 1926? St. Louis Cardinals. Who was the winner of World Series (MLB) 1927? New York Yankees.
+
+Type: explain
+Q: Compare World Series (MLB) 1925 and World Series (MLB) 1926. What is each one, and what is the key difference between them?
+Model: Who was the winner of World Series (MLB) 1925? Pittsburgh Pirates. Who was the winner of World Series (MLB) 1926? St. Louis Cardinals.
+
+Type: explain
+Q: Compare World Series (MLB) 1927 and World Series (MLB) 1928. What is each one, and what is the key difference between them?
+Model: Who was the winner of World Series (MLB) 1927? New York Yankees. Who was the winner of World Series (MLB) 1928? New York Yankees.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: World Series (MLB) 1925 ; World Series (MLB) 1926 ; World Series (MLB) 1927 ; World Series (MLB) 1928 ; World Series (MLB) 1929
+Why: World Series (MLB) 1925: 1925. World Series (MLB) 1926: 1926. World Series (MLB) 1927: 1927. World Series (MLB) 1928: 1928. World Series (MLB) 1929: 1929.

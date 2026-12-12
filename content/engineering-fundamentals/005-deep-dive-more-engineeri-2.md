@@ -93,3 +93,11 @@ Why: Manages interfaces. Fails when requirements change.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Transformers, Beam design, Concrete and steel, Material selection).
 Model: What does a transformer do? It changes AC voltage using coupled coils. Why are I-beams shaped as they are? Material at top and bottom resists bending efficiently. Why combine concrete and steel? Concrete resists compression, steel resists tension.
+
+Type: explain
+Q: Compare Transformers and Beam design. What is each one, and what is the key difference between them?
+Model: What does a transformer do? It changes AC voltage using coupled coils. Why are I-beams shaped as they are? Material at top and bottom resists bending efficiently.
+
+Type: explain
+Q: Compare Concrete and steel and Material selection. What is each one, and what is the key difference between them?
+Model: Why combine concrete and steel? Concrete resists compression, steel resists tension. What is a trade-off in material choice? Strength versus weight versus cost.

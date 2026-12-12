@@ -116,3 +116,11 @@ Why: Direction is a convention linked to writing materials. Mixed-direction text
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alphabets vs abjads, Abugida, Japanese scripts, Latin alphabet spread).
 Model: What is an abjad? A script writing mainly consonants, such as Arabic and Hebrew. What is an abugida? A script where consonants carry an inherent vowel, modified by marks, as in Devanagari. What are the three Japanese scripts? Kanji, hiragana and katakana.
+
+Type: explain
+Q: Compare Alphabets vs abjads and Abugida. What is each one, and what is the key difference between them?
+Model: What is an abjad? A script writing mainly consonants, such as Arabic and Hebrew. What is an abugida? A script where consonants carry an inherent vowel, modified by marks, as in Devanagari.
+
+Type: explain
+Q: Compare Japanese scripts and Latin alphabet spread. What is each one, and what is the key difference between them?
+Model: What are the three Japanese scripts? Kanji, hiragana and katakana. Why is the Latin alphabet so widespread? Roman expansion, later colonial and Christian missions carried it worldwide.

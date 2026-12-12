@@ -94,3 +94,11 @@ Why: Regression builds on it. Inferring causation or ignoring nonlinear patterns
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Normal distribution, Z-score, Conditional probability, Central limit theorem).
 Model: What does the 68-95-99.7 rule say? About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean. What does a z-score of 2 mean? The value is two standard deviations above the mean. What does P(A given B) mean? The probability of A once you know B has occurred.
+
+Type: explain
+Q: Compare Normal distribution and Z-score. What is each one, and what is the key difference between them?
+Model: What does the 68-95-99.7 rule say? About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean. What does a z-score of 2 mean? The value is two standard deviations above the mean.
+
+Type: explain
+Q: Compare Conditional probability and Central limit theorem. What is each one, and what is the key difference between them?
+Model: What does P(A given B) mean? The probability of A once you know B has occurred. Why are sample means approximately normal? Averages of many independent observations tend toward a normal shape regardless of the original distribution.

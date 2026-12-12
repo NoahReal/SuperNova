@@ -33,45 +33,53 @@ Thomas Jefferson: Wrote the Declaration of Independence; also enslaved people.
 ## Questions
 
 Type: short
-Q: Which historical figure fits this description: Religious tolerance and expansion.
+Q: Religious tolerance and expansion. Which historical figure is this?
 A: Akbar the Great
 Choices: Mikhail Gorbachev ; Charlemagne
 
 Type: short
-Q: Which historical figure fits this description: "Father of New France", founded Quebec City.
+Q: "Father of New France", founded Quebec City. Which historical figure is this?
 A: Samuel de Champlain
 Choices: Vladimir Lenin ; Qin Shi Huang
 
 Type: short
-Q: Which historical figure fits this description: Telescope discoveries, tried by the Inquisition.
+Q: Telescope discoveries, tried by the Inquisition. Which historical figure is this?
 A: Galileo Galilei
 Choices: Winston Churchill ; Augustus
 
 Type: short
-Q: Which historical figure fits this description: Laws of motion and gravity.
+Q: Laws of motion and gravity. Which historical figure is this?
 A: Isaac Newton
 Choices: Queen Elizabeth II ; Tecumseh
 
 Type: short
-Q: Which historical figure fits this description: "The Sun King", built Versailles, longest reign in European history (72 years).
+Q: "The Sun King", built Versailles, longest reign in European history (72 years). Which historical figure is this?
 A: Louis XIV
 Choices: Harriet Tubman ; Mao Zedong
 
 Type: short
-Q: Which historical figure fits this description: Westernised Russia, founded St. Petersburg.
+Q: Westernised Russia, founded St. Petersburg. Which historical figure is this?
 A: Peter the Great
 Choices: George-Étienne Cartier ; Vladimir Lenin
 
 Type: short
-Q: Which historical figure fits this description: Led the American Revolution, first US president.
+Q: Led the American Revolution, first US president. Which historical figure is this?
 A: George Washington
 Choices: Augustus ; Muhammad
 
 Type: short
-Q: Which historical figure fits this description: Wrote the Declaration of Independence, also enslaved people.
+Q: Wrote the Declaration of Independence, also enslaved people. Which historical figure is this?
 A: Thomas Jefferson
 Choices: Peter the Great ; Suleiman the Magnificent
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Akbar the Great, Samuel de Champlain, Galileo Galilei, Isaac Newton).
 Model: Akbar the Great: Religious tolerance and expansion. Samuel de Champlain: "Father of New France", founded Quebec City. Galileo Galilei: Telescope discoveries, tried by the Inquisition.
+
+Type: explain
+Q: Compare Akbar the Great and Samuel de Champlain. What is each one, and what is the key difference between them?
+Model: Akbar the Great: Religious tolerance and expansion. Samuel de Champlain: "Father of New France", founded Quebec City.
+
+Type: explain
+Q: Compare Galileo Galilei and Isaac Newton. What is each one, and what is the key difference between them?
+Model: Galileo Galilei: Telescope discoveries, tried by the Inquisition. Isaac Newton: Laws of motion and gravity.

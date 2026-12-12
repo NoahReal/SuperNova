@@ -33,45 +33,53 @@ Louis Riel: Founded Manitoba; executed after the North-West Resistance.
 ## Questions
 
 Type: short
-Q: Which historical figure fits this description: Led the Union in the Civil War, Emancipation Proclamation, assassinated.
+Q: Led the Union in the Civil War, Emancipation Proclamation, assassinated. Which historical figure is this?
 A: Abraham Lincoln
 Choices: Vladimir Lenin ; Qin Shi Huang
 
 Type: short
-Q: Which historical figure fits this description: Led enslaved people to freedom, some to Canada, on the Underground Railroad.
+Q: Led enslaved people to freedom, some to Canada, on the Underground Railroad. Which historical figure is this?
 A: Harriet Tubman
 Choices: Joan of Arc ; John F. Kennedy
 
 Type: short
-Q: Which historical figure fits this description: Escaped slavery to become a great orator and writer.
+Q: Escaped slavery to become a great orator and writer. Which historical figure is this?
 A: Frederick Douglass
 Choices: Otto von Bismarck ; Isaac Brock
 
 Type: short
-Q: Which historical figure fits this description: Wrote The Communist Manifesto and Das Kapital.
+Q: Wrote The Communist Manifesto and Das Kapital. Which historical figure is this?
 A: Karl Marx
 Choices: Cyrus the Great ; Pierre Elliott Trudeau
 
 Type: short
-Q: Which historical figure fits this description: Unified Germany in 1871.
+Q: Unified Germany in 1871. Which historical figure is this?
 A: Otto von Bismarck
 Choices: Martin Luther King Jr. ; Ramesses II
 
 Type: short
-Q: Which historical figure fits this description: First PM, built the railway, responsible for harsh policies toward Indigenous peoples.
+Q: First PM, built the railway, responsible for harsh policies toward Indigenous peoples. Which historical figure is this?
 A: John A. Macdonald
 Choices: Benito Mussolini ; Akbar the Great
 
 Type: short
-Q: Which historical figure fits this description: Brought Quebec into Confederation.
+Q: Brought Quebec into Confederation. Which historical figure is this?
 A: George-Étienne Cartier
 Choices: Wilfrid Laurier ; Louis XIV
 
 Type: short
-Q: Which historical figure fits this description: Founded Manitoba, executed after the North-West Resistance.
+Q: Founded Manitoba, executed after the North-West Resistance. Which historical figure is this?
 A: Louis Riel
 Choices: Lester B. Pearson ; Simón Bolívar
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Abraham Lincoln, Harriet Tubman, Frederick Douglass, Karl Marx).
 Model: Abraham Lincoln: Led the Union in the Civil War, Emancipation Proclamation, assassinated. Harriet Tubman: Led enslaved people to freedom, some to Canada, on the Underground Railroad. Frederick Douglass: Escaped slavery to become a great orator and writer.
+
+Type: explain
+Q: Compare Abraham Lincoln and Harriet Tubman. What is each one, and what is the key difference between them?
+Model: Abraham Lincoln: Led the Union in the Civil War, Emancipation Proclamation, assassinated. Harriet Tubman: Led enslaved people to freedom, some to Canada, on the Underground Railroad.
+
+Type: explain
+Q: Compare Frederick Douglass and Karl Marx. What is each one, and what is the key difference between them?
+Model: Frederick Douglass: Escaped slavery to become a great orator and writer. Karl Marx: Wrote The Communist Manifesto and Das Kapital.

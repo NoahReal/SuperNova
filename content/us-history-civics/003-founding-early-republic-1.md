@@ -82,3 +82,11 @@ Why: Added to win ratification. Initially applied only to the federal government
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Declaration of Independence, Articles of Confederation, Constitutional Convention, Federalist Papers).
 Model: What did the Declaration of Independence argue? That governments derive power from the consent of the governed, justifying separation from Britain. Why did the Articles of Confederation fail? They created a weak central government with no power to tax or regulate trade. What compromise settled representation? The Great Compromise created a House by population and a Senate with equal votes.
+
+Type: explain
+Q: Compare Declaration of Independence and Articles of Confederation. What is each one, and what is the key difference between them?
+Model: What did the Declaration of Independence argue? That governments derive power from the consent of the governed, justifying separation from Britain. Why did the Articles of Confederation fail? They created a weak central government with no power to tax or regulate trade.
+
+Type: explain
+Q: Compare Constitutional Convention and Federalist Papers. What is each one, and what is the key difference between them?
+Model: What compromise settled representation? The Great Compromise created a House by population and a Senate with equal votes. What were the Federalist Papers? Essays by Hamilton, Madison and Jay urging ratification of the Constitution.

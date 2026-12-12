@@ -117,3 +117,16 @@ Why: Tie each achievement to one name and a decade. Many policies span governmen
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lester B. Pearson: Medicare, Lester B. Pearson: Canada Pension Plan, Lester B. Pearson: Auto Pact, Lester B. Pearson: signature legacy).
 Model: Which prime minister is linked to Medicare (federal support for medical insurance in 1966)? Lester B. Pearson. Which prime minister is linked to Canada Pension Plan (created in 1965)? Lester B. Pearson. Which prime minister is linked to Auto Pact (1965 free trade in cars with the US)? Lester B. Pearson.
+
+Type: explain
+Q: Compare Lester B. Pearson: Medicare and Lester B. Pearson: Canada Pension Plan. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Medicare (federal support for medical insurance in 1966)? Lester B. Pearson. Which prime minister is linked to Canada Pension Plan (created in 1965)? Lester B. Pearson.
+
+Type: explain
+Q: Compare Lester B. Pearson: Auto Pact and Lester B. Pearson: signature legacy. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Auto Pact (1965 free trade in cars with the US)? Lester B. Pearson. Name two things Lester B. Pearson is remembered for. Maple Leaf flag, Medicare.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Lester B. Pearson: Canada Pension Plan ; Lester B. Pearson: Medicare ; Pierre Trudeau: Official Languages Act ; Pierre Trudeau: October Crisis ; Pierre Trudeau: Constitution Act 1982
+Why: Lester B. Pearson: Canada Pension Plan: 1965. Lester B. Pearson: Medicare: 1966. Pierre Trudeau: Official Languages Act: 1969. Pierre Trudeau: October Crisis: 1970. Pierre Trudeau: Constitution Act 1982: 1982.

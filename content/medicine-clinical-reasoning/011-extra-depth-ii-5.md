@@ -93,3 +93,11 @@ Why: It is not only end of life. Calling it giving up.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chronic vs acute, Prognosis, Etiology, Informed consent).
 Model: What distinguishes acute from chronic illness? Acute is sudden and short, chronic is long-lasting. What is prognosis? The likely course and outcome of a disease. What is etiology? The cause of a disease.
+
+Type: explain
+Q: Compare Chronic vs acute and Prognosis. What is each one, and what is the key difference between them?
+Model: What distinguishes acute from chronic illness? Acute is sudden and short, chronic is long-lasting. What is prognosis? The likely course and outcome of a disease.
+
+Type: explain
+Q: Compare Etiology and Informed consent. What is each one, and what is the key difference between them?
+Model: What is etiology? The cause of a disease. What does informed consent require? Capacity, information and voluntariness.

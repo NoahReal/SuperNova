@@ -119,3 +119,11 @@ Why: It limits government action. Thinking it covers private conduct directly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Citizenship, Voting systems, Proportional representation, Political parties).
 Model: What do citizens typically have? Rights such as voting, and duties such as obeying laws. What is first past the post? The candidate with the most votes in a riding wins. What does proportional representation do? Allocates seats in proportion to votes.
+
+Type: explain
+Q: Compare Citizenship and Voting systems. What is each one, and what is the key difference between them?
+Model: What do citizens typically have? Rights such as voting, and duties such as obeying laws. What is first past the post? The candidate with the most votes in a riding wins.
+
+Type: explain
+Q: Compare Proportional representation and Political parties. What is each one, and what is the key difference between them?
+Model: What does proportional representation do? Allocates seats in proportion to votes. What do parties do? Organize candidates and policies and mobilize voters.

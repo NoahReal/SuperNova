@@ -80,3 +80,11 @@ Why: Kepler used it to find thousands. Needs alignment, so it misses many planet
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Parallax, Cepheids, Type Ia supernova, Milky Way).
 Model: How does parallax measure distance? It uses a star's apparent shift as Earth orbits the Sun. Why are Cepheid variables useful? Their pulsation period relates to luminosity, so they act as standard candles. Why are Type Ia supernovae standard candles? They explode at nearly the same mass, so they have similar peak brightness.
+
+Type: explain
+Q: Compare Parallax and Cepheids. What is each one, and what is the key difference between them?
+Model: How does parallax measure distance? It uses a star's apparent shift as Earth orbits the Sun. Why are Cepheid variables useful? Their pulsation period relates to luminosity, so they act as standard candles.
+
+Type: explain
+Q: Compare Type Ia supernova and Milky Way. What is each one, and what is the key difference between them?
+Model: Why are Type Ia supernovae standard candles? They explode at nearly the same mass, so they have similar peak brightness. What type of galaxy is the Milky Way? A barred spiral galaxy.

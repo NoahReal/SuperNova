@@ -107,3 +107,11 @@ Why: Sharing demand data reduces it. Blaming one supplier rather than the system
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Brand equity, Throughput, Little's Law, Capacity utilization).
 Model: What is brand equity? The added value a brand name gives a product beyond its functional features. In operations, what does the bottleneck determine? The maximum output of the whole process, because the slowest step limits flow. What does Little's Law say? Average inventory in a process equals throughput times average flow time.
+
+Type: explain
+Q: Compare Brand equity and Throughput. What is each one, and what is the key difference between them?
+Model: What is brand equity? The added value a brand name gives a product beyond its functional features. In operations, what does the bottleneck determine? The maximum output of the whole process, because the slowest step limits flow.
+
+Type: explain
+Q: Compare Little's Law and Capacity utilization. What is each one, and what is the key difference between them?
+Model: What does Little's Law say? Average inventory in a process equals throughput times average flow time. Why is 100% utilization usually a bad target? Variability makes queues and delays explode as utilization approaches 100%.

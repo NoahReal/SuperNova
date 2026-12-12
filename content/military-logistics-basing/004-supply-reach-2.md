@@ -69,3 +69,11 @@ Why: Long-range missiles threaten ships and bases. Defenders must protect a larg
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Napoleon's Russian campaign, Berlin Airlift, Logistics of drones, Anti-access area denial).
 Model: Why did Napoleon's 1812 invasion fail? Supply lines stretched across vast distance, and scorched earth and winter destroyed his army. What was the Berlin Airlift? In 1948-49 Allied planes supplied West Berlin for 11 months during the Soviet blockade. How are drones changing logistics? Cheap drones strike supply depots, forcing dispersal of stocks.
+
+Type: explain
+Q: Compare Napoleon's Russian campaign and Berlin Airlift. What is each one, and what is the key difference between them?
+Model: Why did Napoleon's 1812 invasion fail? Supply lines stretched across vast distance, and scorched earth and winter destroyed his army. What was the Berlin Airlift? In 1948-49 Allied planes supplied West Berlin for 11 months during the Soviet blockade.
+
+Type: explain
+Q: Compare Logistics of drones and Anti-access area denial. What is each one, and what is the key difference between them?
+Model: How are drones changing logistics? Cheap drones strike supply depots, forcing dispersal of stocks. What is A2/AD? Missiles and sensors that make approaching a region costly for outside forces.

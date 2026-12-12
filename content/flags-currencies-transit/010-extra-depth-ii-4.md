@@ -105,3 +105,11 @@ Why: The Tube. Paris.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Exchange rate, Floating rate, Peg, Inflation).
 Model: What is an exchange rate? The price of one currency in another. What is a floating exchange rate? A rate set by market supply and demand. What is a currency peg? Fixing a currency's value to another.
+
+Type: explain
+Q: Compare Exchange rate and Floating rate. What is each one, and what is the key difference between them?
+Model: What is an exchange rate? The price of one currency in another. What is a floating exchange rate? A rate set by market supply and demand.
+
+Type: explain
+Q: Compare Peg and Inflation. What is each one, and what is the key difference between them?
+Model: What is a currency peg? Fixing a currency's value to another. Why does inflation hurt currency value? It erodes purchasing power.

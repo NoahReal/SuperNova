@@ -93,3 +93,11 @@ Why: Cooling stopped fusion after minutes. Heavier elements came from stars.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hubble expansion, Big Bang, CMB, Dark matter).
 Model: What did Hubble discover? Galaxies recede from us at speeds proportional to their distance. What does the Big Bang theory describe? The universe expanding from an extremely hot, dense state about 13.8 billion years ago. What is the cosmic microwave background? Relic radiation from about 380,000 years after the Big Bang when atoms formed.
+
+Type: explain
+Q: Compare Hubble expansion and Big Bang. What is each one, and what is the key difference between them?
+Model: What did Hubble discover? Galaxies recede from us at speeds proportional to their distance. What does the Big Bang theory describe? The universe expanding from an extremely hot, dense state about 13.8 billion years ago.
+
+Type: explain
+Q: Compare CMB and Dark matter. What is each one, and what is the key difference between them?
+Model: What is the cosmic microwave background? Relic radiation from about 380,000 years after the Big Bang when atoms formed. What evidence supports dark matter? Galaxy rotation curves, gravitational lensing and cluster dynamics.

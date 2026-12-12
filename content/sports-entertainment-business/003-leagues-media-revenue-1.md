@@ -116,3 +116,11 @@ Why: Stars reach target audiences cheaply. Injuries and scandals can destroy val
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Franchise valuations, Relegation vs closed leagues, Gate vs broadcast revenue, Film box office split).
 Model: Why do franchise values keep rising? Scarce teams, rising media money and monopoly status. How do European and North American leagues differ? Europe uses promotion and relegation, the US uses closed leagues with draft and caps. What are the main revenue streams of a club? Matchday, broadcasting, commercial sponsorship and merchandise.
+
+Type: explain
+Q: Compare Franchise valuations and Relegation vs closed leagues. What is each one, and what is the key difference between them?
+Model: Why do franchise values keep rising? Scarce teams, rising media money and monopoly status. How do European and North American leagues differ? Europe uses promotion and relegation, the US uses closed leagues with draft and caps.
+
+Type: explain
+Q: Compare Gate vs broadcast revenue and Film box office split. What is each one, and what is the key difference between them?
+Model: What are the main revenue streams of a club? Matchday, broadcasting, commercial sponsorship and merchandise. How is box office revenue split? Theaters keep roughly half, with studios taking the rest, and the split favors studios early.

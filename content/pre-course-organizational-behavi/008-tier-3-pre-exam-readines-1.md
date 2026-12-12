@@ -66,3 +66,11 @@ Why: Power topics. Missing referent power.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Goal-setting, Conflict types, Organizational culture, Power and influence).
 Model: What kind of goals most improve performance? Specific and difficult goals with feedback and commitment. What are task and relationship conflict? Disagreement about work versus interpersonal friction. How does culture influence behaviour? Shared assumptions and norms guide what people do.
+
+Type: explain
+Q: Compare Goal-setting and Conflict types. What is each one, and what is the key difference between them?
+Model: What kind of goals most improve performance? Specific and difficult goals with feedback and commitment. What are task and relationship conflict? Disagreement about work versus interpersonal friction.
+
+Type: explain
+Q: Compare Organizational culture and Power and influence. What is each one, and what is the key difference between them?
+Model: How does culture influence behaviour? Shared assumptions and norms guide what people do. What are French and Raven's bases of power? Legitimate, reward, coercive, expert and referent.

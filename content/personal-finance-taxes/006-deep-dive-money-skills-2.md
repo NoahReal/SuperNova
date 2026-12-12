@@ -105,3 +105,11 @@ Why: Contribute enough to get the full match. Vesting rules may apply.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Down payment, Amortisation, RESP, FHSA).
 Model: Why does a larger down payment help? It lowers the loan and interest. Why are early mortgage payments mostly interest? Interest is charged on a large balance first. What is a Registered Education Savings Plan? A Canadian plan with government grants for education savings.
+
+Type: explain
+Q: Compare Down payment and Amortisation. What is each one, and what is the key difference between them?
+Model: Why does a larger down payment help? It lowers the loan and interest. Why are early mortgage payments mostly interest? Interest is charged on a large balance first.
+
+Type: explain
+Q: Compare RESP and FHSA. What is each one, and what is the key difference between them?
+Model: What is a Registered Education Savings Plan? A Canadian plan with government grants for education savings. What is the First Home Savings Account? A Canadian account combining deductible contributions and tax-free withdrawal for a first home.

@@ -71,3 +71,11 @@ Why: Ecology. Thinking energy is recycled.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Osmosis, Homeostasis, Mendelian inheritance, Food web).
 Model: Which way does water move in osmosis? Toward the region with higher solute concentration. What is homeostasis? Keeping internal conditions stable through feedback. What does a dominant allele do? It shows in the phenotype when present.
+
+Type: explain
+Q: Compare Osmosis and Homeostasis. What is each one, and what is the key difference between them?
+Model: Which way does water move in osmosis? Toward the region with higher solute concentration. What is homeostasis? Keeping internal conditions stable through feedback.
+
+Type: explain
+Q: Compare Mendelian inheritance and Food web. What is each one, and what is the key difference between them?
+Model: What does a dominant allele do? It shows in the phenotype when present. Why do energy levels fall up a food chain? Most energy is lost as heat at each level.

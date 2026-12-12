@@ -31,40 +31,48 @@ Affirmative action: Corrective justice and diversity versus individual merit and
 ## Questions
 
 Type: short
-Q: Which applied ethic fits this description: Absolute prohibition versus extreme "ticking bomb" cases
+Q: Absolute prohibition versus extreme "ticking bomb" cases. Which applied ethic is this?
 A: Torture
 Choices: Nuclear deterrence ; Data ownership
 
 Type: short
-Q: Which applied ethic fits this description: Marketplace of ideas (Mill) versus protecting vulnerable groups
+Q: Marketplace of ideas (Mill) versus protecting vulnerable groups. Which applied ethic is this?
 A: Free speech limits
 Choices: Medical triage ; Deepfakes and misinformation
 
 Type: short
-Q: Which applied ethic fits this description: Historical responsibility, ability to pay and the rights of future generations
+Q: Historical responsibility, ability to pay and the rights of future generations. Which applied ethic is this?
 A: Climate justice
 Choices: Medical assistance in dying (MAID) ; Human cloning
 
 Type: short
-Q: Which applied ethic fits this description: Autonomy and saving lives versus exploitation of the poor
+Q: Autonomy and saving lives versus exploitation of the poor. Which applied ethic is this?
 A: Organ markets
 Choices: White lies ; Medical assistance in dying (MAID)
 
 Type: short
-Q: Which applied ethic fits this description: Reproductive autonomy versus commodification and exploitation concerns
+Q: Reproductive autonomy versus commodification and exploitation concerns. Which applied ethic is this?
 A: Surrogacy
 Choices: Privacy versus security ; Capital punishment
 
 Type: short
-Q: Which applied ethic fits this description: Should personal drug use be treated as a health issue rather than a crime?
+Q: Should personal drug use be treated as a health issue rather than a crime. Which applied ethic is this?
 A: Drug decriminalization
 Choices: Torture ; Cultural appropriation
 
 Type: short
-Q: Which applied ethic fits this description: Corrective justice and diversity versus individual merit and equal treatment
+Q: Corrective justice and diversity versus individual merit and equal treatment. Which applied ethic is this?
 A: Affirmative action
 Choices: Social media and well-being ; Surrogacy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Torture, Free speech limits, Climate justice, Organ markets).
 Model: Torture: Absolute prohibition versus extreme "ticking bomb" cases. Free speech limits: Marketplace of ideas (Mill) versus protecting vulnerable groups. Climate justice: Historical responsibility, ability to pay and the rights of future generations.
+
+Type: explain
+Q: Compare Torture and Free speech limits. What is each one, and what is the key difference between them?
+Model: Torture: Absolute prohibition versus extreme "ticking bomb" cases. Free speech limits: Marketplace of ideas (Mill) versus protecting vulnerable groups.
+
+Type: explain
+Q: Compare Climate justice and Organ markets. What is each one, and what is the key difference between them?
+Model: Climate justice: Historical responsibility, ability to pay and the rights of future generations. Organ markets: Autonomy and saving lives versus exploitation of the poor.

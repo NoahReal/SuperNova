@@ -93,3 +93,11 @@ Why: Trade-offs. Elected.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Judicial review, Civil liberties, Social contract, Divine right).
 Model: What is judicial review? Courts can strike down unconstitutional laws. What are civil liberties? Protections against government interference. What is the social contract? People accept authority in exchange for protection.
+
+Type: explain
+Q: Compare Judicial review and Civil liberties. What is each one, and what is the key difference between them?
+Model: What is judicial review? Courts can strike down unconstitutional laws. What are civil liberties? Protections against government interference.
+
+Type: explain
+Q: Compare Social contract and Divine right. What is each one, and what is the key difference between them?
+Model: What is the social contract? People accept authority in exchange for protection. What was the divine right of kings? Monarchs derive authority from God.

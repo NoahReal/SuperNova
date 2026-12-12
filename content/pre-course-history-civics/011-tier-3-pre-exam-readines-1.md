@@ -93,3 +93,11 @@ Why: World history link. Ignoring local agency.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Historiography, Presentism, Counterfactual, Evidence use).
 Model: What is historiography? The study of how history is written and interpreted. What is presentism? Judging the past by present standards. What is a counterfactual? A what-if used to test the importance of a cause.
+
+Type: explain
+Q: Compare Historiography and Presentism. What is each one, and what is the key difference between them?
+Model: What is historiography? The study of how history is written and interpreted. What is presentism? Judging the past by present standards.
+
+Type: explain
+Q: Compare Counterfactual and Evidence use. What is each one, and what is the key difference between them?
+Model: What is a counterfactual? A what-if used to test the importance of a cause. How do you support a historical claim? Use specific evidence and explain how it supports the claim.

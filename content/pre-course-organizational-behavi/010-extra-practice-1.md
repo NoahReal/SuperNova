@@ -118,3 +118,11 @@ Why: It is more flexible than a strict hierarchy. Treating needs as strictly ord
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Intrinsic motivation, Equity theory, Leadership styles, Job design).
 Model: What drives intrinsic motivation? Interest and satisfaction in the work itself. How do people judge fairness at work? By comparing their input-to-outcome ratio with others. What is transformational leadership? Inspiring followers through vision and individual attention.
+
+Type: explain
+Q: Compare Intrinsic motivation and Equity theory. What is each one, and what is the key difference between them?
+Model: What drives intrinsic motivation? Interest and satisfaction in the work itself. How do people judge fairness at work? By comparing their input-to-outcome ratio with others.
+
+Type: explain
+Q: Compare Leadership styles and Job design. What is each one, and what is the key difference between them?
+Model: What is transformational leadership? Inspiring followers through vision and individual attention. What does job enrichment do? Adds autonomy and meaningful tasks to a role.

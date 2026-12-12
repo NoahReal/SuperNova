@@ -96,3 +96,11 @@ Why: Feedback reduces distortion. Blaming the receiver.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Change, Resistance, Structure, Culture).
 Model: What is Lewin's change model? Unfreeze, change, refreeze. Why do people resist change? Uncertainty, loss of control and habit. What is span of control? The number of subordinates a manager directs.
+
+Type: explain
+Q: Compare Change and Resistance. What is each one, and what is the key difference between them?
+Model: What is Lewin's change model? Unfreeze, change, refreeze. Why do people resist change? Uncertainty, loss of control and habit.
+
+Type: explain
+Q: Compare Structure and Culture. What is each one, and what is the key difference between them?
+Model: What is span of control? The number of subordinates a manager directs. What is Schein's view of culture? Layers of artifacts, espoused values and basic assumptions.

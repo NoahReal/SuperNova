@@ -93,3 +93,11 @@ Why: Descartes started modern debate. Treating it as denying all belief.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Common fallacies, Straw man, Trolley problem, Is-ought gap).
 Model: What is an ad hominem fallacy? Attacking the person instead of the argument. What is a straw man? Misrepresenting an opponent's view to attack a weaker version. What does the trolley problem test? Intuitions about harming one to save many.
+
+Type: explain
+Q: Compare Common fallacies and Straw man. What is each one, and what is the key difference between them?
+Model: What is an ad hominem fallacy? Attacking the person instead of the argument. What is a straw man? Misrepresenting an opponent's view to attack a weaker version.
+
+Type: explain
+Q: Compare Trolley problem and Is-ought gap. What is each one, and what is the key difference between them?
+Model: What does the trolley problem test? Intuitions about harming one to save many. What is the is-ought problem? You cannot derive moral conclusions purely from factual statements.

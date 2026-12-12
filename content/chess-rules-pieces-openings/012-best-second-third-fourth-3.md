@@ -117,3 +117,11 @@ Why: White builds the ideal pawn centre and Black must undermine it. 4.Nf3 is fl
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (After 1.d4, After 1.d4 d5, After 1.d4 d5 2.c4, After 1.d4 d5 2.c4 e6 3.Nc3 Nf6).
 Model: After 1.d4, what is Black's most solid reply? 1...d5 or 1...Nf6 (Indian defences). After 1.d4 d5, what is White's best second move? 2.c4 (the Queen's Gambit). After 2.c4 in the Queen's Gambit, what are Black's main replies? 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav).
+
+Type: explain
+Q: Compare After 1.d4 and After 1.d4 d5. What is each one, and what is the key difference between them?
+Model: After 1.d4, what is Black's most solid reply? 1...d5 or 1...Nf6 (Indian defences). After 1.d4 d5, what is White's best second move? 2.c4 (the Queen's Gambit).
+
+Type: explain
+Q: Compare After 1.d4 d5 2.c4 and After 1.d4 d5 2.c4 e6 3.Nc3 Nf6. What is each one, and what is the key difference between them?
+Model: After 2.c4 in the Queen's Gambit, what are Black's main replies? 2...e6 (Declined), 2...dxc4 (Accepted) or 2...c6 (Slav). In the QGD after 3.Nc3 Nf6, what is White's best fourth move? 4.Bg5 pinning the knight to increase pressure on d5.

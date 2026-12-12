@@ -117,3 +117,11 @@ Why: Canada. Oil.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cameco, Copper, Gold, Silver).
 Model: What is Cameco? A Saskatchewan uranium producer. Why is copper called Dr Copper? Its price signals economic health. Why is gold a safe haven? It tends to hold value in crises.
+
+Type: explain
+Q: Compare Cameco and Copper. What is each one, and what is the key difference between them?
+Model: What is Cameco? A Saskatchewan uranium producer. Why is copper called Dr Copper? Its price signals economic health.
+
+Type: explain
+Q: Compare Gold and Silver. What is each one, and what is the key difference between them?
+Model: Why is gold a safe haven? It tends to hold value in crises. What drives silver demand? Industrial use and investment.

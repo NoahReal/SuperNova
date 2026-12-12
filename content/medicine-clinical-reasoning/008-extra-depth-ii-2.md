@@ -105,3 +105,11 @@ Why: Early treatment matters. Calling it a rash.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Triage, ABCDE, Vital signs, Normal heart rate).
 Model: What is triage? Prioritizing patients by urgency. What does ABCDE stand for in emergencies? Airway, breathing, circulation, disability and exposure. What are the main vital signs? Temperature, pulse, respiratory rate, blood pressure and oxygen saturation.
+
+Type: explain
+Q: Compare Triage and ABCDE. What is each one, and what is the key difference between them?
+Model: What is triage? Prioritizing patients by urgency. What does ABCDE stand for in emergencies? Airway, breathing, circulation, disability and exposure.
+
+Type: explain
+Q: Compare Vital signs and Normal heart rate. What is each one, and what is the key difference between them?
+Model: What are the main vital signs? Temperature, pulse, respiratory rate, blood pressure and oxygen saturation. What is a normal adult resting heart rate? 60 to 100 beats per minute.

@@ -118,3 +118,16 @@ Why: Number 8 on the list, so anchor it between Wilfrid Laurier and Arthur Meigh
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (John A. Macdonald, Alexander Mackenzie, John Abbott, John Thompson).
 Model: When did John A. Macdonald serve as prime minister? 1867-1873 and 1878-1891. When did Alexander Mackenzie serve as prime minister? 1873-1878. When did John Abbott serve as prime minister? 1891-1892.
+
+Type: explain
+Q: Compare John A. Macdonald and Alexander Mackenzie. What is each one, and what is the key difference between them?
+Model: When did John A. Macdonald serve as prime minister? 1867-1873 and 1878-1891. When did Alexander Mackenzie serve as prime minister? 1873-1878.
+
+Type: explain
+Q: Compare John Abbott and John Thompson. What is each one, and what is the key difference between them?
+Model: When did John Abbott serve as prime minister? 1891-1892. When did John Thompson serve as prime minister? 1892-1894.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: John A. Macdonald ; Alexander Mackenzie ; John Abbott ; John Thompson ; Mackenzie Bowell
+Why: John A. Macdonald: 1867. Alexander Mackenzie: 1873. John Abbott: 1891. John Thompson: 1892. Mackenzie Bowell: 1894.

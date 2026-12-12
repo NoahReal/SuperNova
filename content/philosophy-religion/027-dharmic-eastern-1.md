@@ -30,40 +30,48 @@ Shaivism: Devotion to Shiva.
 ## Questions
 
 Type: short
-Q: Which dharmic & eastern fits this description: "Teaching of the Elders", oldest school, Sri Lanka, Thailand, Myanmar.
+Q: "Teaching of the Elders", oldest school, Sri Lanka, Thailand, Myanmar. Which dharmic or eastern is this?
 A: Theravada
 Choices: Digambara and Svetambara ; Trimurti
 
 Type: short
-Q: Which dharmic & eastern fits this description: "Great Vehicle", bodhisattvas help all beings, China, Japan, Korea, Vietnam.
+Q: "Great Vehicle", bodhisattvas help all beings, China, Japan, Korea, Vietnam. Which dharmic or eastern is this?
 A: Mahayana
 Choices: Shaivism ; Zen
 
 Type: short
-Q: Which dharmic & eastern fits this description: Rituals and mantras, the Dalai Lama.
+Q: Rituals and mantras, the Dalai Lama. Which dharmic or eastern is this?
 A: Vajrayana (Tibetan)
 Choices: Mahayana ; Digambara and Svetambara
 
 Type: short
-Q: Which dharmic & eastern fits this description: Meditation and sudden insight, koans, Japan.
+Q: Meditation and sudden insight, koans, Japan. Which dharmic or eastern is this?
 A: Zen
 Choices: Shaivism ; Digambara and Svetambara
 
 Type: short
-Q: Which dharmic & eastern fits this description: Rebirth in Amitabha Buddha's paradise through devotion.
+Q: Rebirth in Amitabha Buddha's paradise through devotion. Which dharmic or eastern is this?
 A: Pure Land
 Choices: Shaivism ; Theravada
 
 Type: short
-Q: Which dharmic & eastern fits this description: Devotion to Vishnu and his avatars Rama and Krishna (includes ISKCON/Hare Krishna).
+Q: Devotion to Vishnu and his avatars Rama and Krishna (includes ISKCON/Hare Krishna). Which dharmic or eastern is this?
 A: Vaishnavism
 Choices: Trimurti ; Vajrayana (Tibetan)
 
 Type: short
-Q: Which dharmic & eastern fits this description: Devotion to Shiva.
+Q: Devotion to Shiva. Which dharmic or eastern is this?
 A: Shaivism
 Choices: Golden Temple (Harmandir Sahib) ; Varanasi and the Ganges
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Theravada, Mahayana, Vajrayana (Tibetan), Zen).
 Model: Theravada: "Teaching of the Elders", oldest school, Sri Lanka, Thailand, Myanmar. Mahayana: "Great Vehicle", bodhisattvas help all beings, China, Japan, Korea, Vietnam. Vajrayana (Tibetan): Rituals and mantras, the Dalai Lama.
+
+Type: explain
+Q: Compare Theravada and Mahayana. What is each one, and what is the key difference between them?
+Model: Theravada: "Teaching of the Elders", oldest school, Sri Lanka, Thailand, Myanmar. Mahayana: "Great Vehicle", bodhisattvas help all beings, China, Japan, Korea, Vietnam.
+
+Type: explain
+Q: Compare Vajrayana (Tibetan) and Zen. What is each one, and what is the key difference between them?
+Model: Vajrayana (Tibetan): Rituals and mantras, the Dalai Lama. Zen: Meditation and sudden insight, koans, Japan.

@@ -119,3 +119,11 @@ Why: Courage sits between cowardice and recklessness. Meaning average.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dualism, Personal identity, Ethics, Utilitarianism).
 Model: What did Descartes argue about mind and body? They are distinct substances. What is the personal identity question? What makes you the same person over time. What does ethics study? How we ought to live and what is right and wrong.
+
+Type: explain
+Q: Compare Dualism and Personal identity. What is each one, and what is the key difference between them?
+Model: What did Descartes argue about mind and body? They are distinct substances. What is the personal identity question? What makes you the same person over time.
+
+Type: explain
+Q: Compare Ethics and Utilitarianism. What is each one, and what is the key difference between them?
+Model: What does ethics study? How we ought to live and what is right and wrong. What does utilitarianism hold? The right action produces the greatest overall happiness.

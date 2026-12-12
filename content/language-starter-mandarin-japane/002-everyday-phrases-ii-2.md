@@ -118,3 +118,11 @@ Why: A daytime greeting. Using it at night.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hanzi, Mandarin me, Mandarin numbers, Mandarin how are you).
 Model: What are Chinese characters called? Hanzi. How do you say my name is in Mandarin? Wo jiao (我叫) followed by your name. How do you count to three in Mandarin? Yi, er, san (一, 二, 三).
+
+Type: explain
+Q: Compare Hanzi and Mandarin me. What is each one, and what is the key difference between them?
+Model: What are Chinese characters called? Hanzi. How do you say my name is in Mandarin? Wo jiao (我叫) followed by your name.
+
+Type: explain
+Q: Compare Mandarin numbers and Mandarin how are you. What is each one, and what is the key difference between them?
+Model: How do you count to three in Mandarin? Yi, er, san (一, 二, 三). How do you ask how are you in Mandarin? Ni hao ma (你好吗).

@@ -117,3 +117,11 @@ Why: Overbetting risks ruin. Betting all-in.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Certainty effect, Allais paradox, Ellsberg, Value at risk).
 Model: What is the certainty effect? Overweighting outcomes that are certain relative to probable ones. What does the Allais paradox show? People violate expected utility in certain choices. What does the Ellsberg paradox show? People prefer known risks to unknown ambiguity.
+
+Type: explain
+Q: Compare Certainty effect and Allais paradox. What is each one, and what is the key difference between them?
+Model: What is the certainty effect? Overweighting outcomes that are certain relative to probable ones. What does the Allais paradox show? People violate expected utility in certain choices.
+
+Type: explain
+Q: Compare Ellsberg and Value at risk. What is each one, and what is the key difference between them?
+Model: What does the Ellsberg paradox show? People prefer known risks to unknown ambiguity. What is value at risk? The loss not exceeded with a given probability over a period.

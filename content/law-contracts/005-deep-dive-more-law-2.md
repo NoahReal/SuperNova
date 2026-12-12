@@ -93,3 +93,11 @@ Why: Faster and confidential. Limited appeal.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Duress and undue influence, Privity of contract, Unconscionability, Statute of limitations).
 Model: How do duress and undue influence affect a contract? They make it voidable because consent was not free. What is privity? Only parties to a contract can enforce it. What is an unconscionable contract? One so one-sided and unfair it is unenforceable.
+
+Type: explain
+Q: Compare Duress and undue influence and Privity of contract. What is each one, and what is the key difference between them?
+Model: How do duress and undue influence affect a contract? They make it voidable because consent was not free. What is privity? Only parties to a contract can enforce it.
+
+Type: explain
+Q: Compare Unconscionability and Statute of limitations. What is each one, and what is the key difference between them?
+Model: What is an unconscionable contract? One so one-sided and unfair it is unenforceable. What does a limitation period do? It sets a deadline for starting a claim.

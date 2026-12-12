@@ -94,3 +94,11 @@ Why: Function. Only sweet.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Coffee, Wine, Spice, Food preservation).
 Model: What affects coffee extraction? Grind size, temperature and time. What does tannin do in wine? Gives astringency and structure. What are spices vs herbs? Spices come from seeds, bark or roots, herbs from leaves.
+
+Type: explain
+Q: Compare Coffee and Wine. What is each one, and what is the key difference between them?
+Model: What affects coffee extraction? Grind size, temperature and time. What does tannin do in wine? Gives astringency and structure.
+
+Type: explain
+Q: Compare Spice and Food preservation. What is each one, and what is the key difference between them?
+Model: What are spices vs herbs? Spices come from seeds, bark or roots, herbs from leaves. How does salting preserve food? It draws out water and inhibits microbes.

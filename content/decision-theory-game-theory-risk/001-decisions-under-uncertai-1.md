@@ -93,3 +93,11 @@ Why: A positive test for a rare disease is often false. Always combine with base
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Expected value, Risk aversion, Prospect theory, Sunk cost).
 Model: What is expected value? The probability-weighted average of possible outcomes. What is risk aversion? Preferring a certain outcome over a gamble with equal expected value. What does prospect theory say about losses? People weigh losses more heavily than equal gains.
+
+Type: explain
+Q: Compare Expected value and Risk aversion. What is each one, and what is the key difference between them?
+Model: What is expected value? The probability-weighted average of possible outcomes. What is risk aversion? Preferring a certain outcome over a gamble with equal expected value.
+
+Type: explain
+Q: Compare Prospect theory and Sunk cost. What is each one, and what is the key difference between them?
+Model: What does prospect theory say about losses? People weigh losses more heavily than equal gains. What is the sunk cost fallacy? Continuing something because of past investment rather than future value.

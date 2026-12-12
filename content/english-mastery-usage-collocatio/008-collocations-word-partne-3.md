@@ -117,3 +117,11 @@ Why: Example: Scientists grapple with complex questions. Formal and literary.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Foster collaboration, Spark debate, Pose a threat, Shed light on).
 Model: Which verb collocates with “collaboration”: foster or grow? Foster. Which verb collocates with “debate”: spark or fire? Spark. Which verb collocates with “a threat”: pose or place? Pose.
+
+Type: explain
+Q: Compare Foster collaboration and Spark debate. What is each one, and what is the key difference between them?
+Model: Which verb collocates with “collaboration”: foster or grow? Foster. Which verb collocates with “debate”: spark or fire? Spark.
+
+Type: explain
+Q: Compare Pose a threat and Shed light on. What is each one, and what is the key difference between them?
+Model: Which verb collocates with “a threat”: pose or place? Pose. Which verb completes the expression ___ light on: shed or put? Shed.

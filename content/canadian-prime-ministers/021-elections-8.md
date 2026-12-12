@@ -129,3 +129,16 @@ Why: Records stick when tied to a person and a year. Distinguish most seats from
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Record: King longest, Record: Tupper shortest, Record: Mackenzie Liberal, Record: Two PMs died in office).
 Model: Which PM held office the longest? William Lyon Mackenzie King at 21 years and 154 days. Who is the shortest-serving PM? Charles Tupper with 68 days in 1896. Who was the first Liberal PM? Alexander Mackenzie from 1873.
+
+Type: explain
+Q: Compare Record: King longest and Record: Tupper shortest. What is each one, and what is the key difference between them?
+Model: Which PM held office the longest? William Lyon Mackenzie King at 21 years and 154 days. Who is the shortest-serving PM? Charles Tupper with 68 days in 1896.
+
+Type: explain
+Q: Compare Record: Mackenzie Liberal and Record: Two PMs died in office. What is each one, and what is the key difference between them?
+Model: Who was the first Liberal PM? Alexander Mackenzie from 1873. Which two PMs died in office? Macdonald in 1891 and Thompson in 1894.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Record: Mackenzie Liberal ; Record: Two PMs died in office ; Record: Tupper shortest ; Record: Campbell first woman ; Record: 2025 election
+Why: Record: Mackenzie Liberal: 1873. Record: Two PMs died in office: 1891. Record: Tupper shortest: 1896. Record: Campbell first woman: 1993. Record: 2025 election: 2025.

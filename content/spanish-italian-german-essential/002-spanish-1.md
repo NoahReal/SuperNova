@@ -82,3 +82,11 @@ Why: Questions with interrogative words work like English but need the inverted 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ser vs estar, Gendered nouns and articles, Por vs para, Subjunctive triggers).
 Model: What is the difference between ser and estar? Ser is for identity and permanent traits, estar is for location and temporary states. How do Spanish nouns take articles? El for masculine and la for feminine, usually -o and -a, with exceptions like el día and la mano. What is the difference between por and para? Por for cause, exchange or duration, para for purpose, destination or deadline.
+
+Type: explain
+Q: Compare Ser vs estar and Gendered nouns and articles. What is each one, and what is the key difference between them?
+Model: What is the difference between ser and estar? Ser is for identity and permanent traits, estar is for location and temporary states. How do Spanish nouns take articles? El for masculine and la for feminine, usually -o and -a, with exceptions like el día and la mano.
+
+Type: explain
+Q: Compare Por vs para and Subjunctive triggers. What is each one, and what is the key difference between them?
+Model: What is the difference between por and para? Por for cause, exchange or duration, para for purpose, destination or deadline. When does Spanish use the subjunctive? After wish, doubt, emotion or impersonal expressions: quiero que vengas.

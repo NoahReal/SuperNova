@@ -105,3 +105,11 @@ Why: Liberal, Conservative and Progressive Conservative are the three big labels
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pierre Trudeau: party, Joe Clark: party, John Turner: party, Brian Mulroney: party).
 Model: Which party did Pierre Trudeau lead as prime minister? Liberal. Which party did Joe Clark lead as prime minister? Progressive Conservative. Which party did John Turner lead as prime minister? Liberal.
+
+Type: explain
+Q: Compare Pierre Trudeau: party and Joe Clark: party. What is each one, and what is the key difference between them?
+Model: Which party did Pierre Trudeau lead as prime minister? Liberal. Which party did Joe Clark lead as prime minister? Progressive Conservative.
+
+Type: explain
+Q: Compare John Turner: party and Brian Mulroney: party. What is each one, and what is the key difference between them?
+Model: Which party did John Turner lead as prime minister? Liberal. Which party did Brian Mulroney lead as prime minister? Progressive Conservative.

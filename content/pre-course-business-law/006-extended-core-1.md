@@ -94,3 +94,11 @@ Why: It discharges the parties. Using it for higher cost.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Contract: intention, Contract: certainty, Unconscionability, Duress).
 Model: Why are social agreements usually not contracts? The parties lack intention to create legal relations. Why must contract terms be certain? Courts cannot enforce vague agreements. What is unconscionability? A contract so unfair that arises from unequal bargaining power may be set aside.
+
+Type: explain
+Q: Compare Contract: intention and Contract: certainty. What is each one, and what is the key difference between them?
+Model: Why are social agreements usually not contracts? The parties lack intention to create legal relations. Why must contract terms be certain? Courts cannot enforce vague agreements.
+
+Type: explain
+Q: Compare Unconscionability and Duress. What is each one, and what is the key difference between them?
+Model: What is unconscionability? A contract so unfair that arises from unequal bargaining power may be set aside. What is duress? Pressure or threats forcing agreement.

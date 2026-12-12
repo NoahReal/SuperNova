@@ -134,3 +134,11 @@ Why: Birmingham sits on open plains, at about 52.5°N, 1.9°W. Place it on the m
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (London, Edinburgh, Glasgow, Manchester).
 Model: Where is London, and what is it best known for? United Kingdom. Big Ben, the Thames, the Tower and a global financial centre. Where is Edinburgh, and what is it best known for? United Kingdom. A castle on an extinct volcano and the Scottish capital. Where is Glasgow, and what is it best known for? United Kingdom. Scotland's largest city, Victorian architecture and music.
+
+Type: explain
+Q: Compare London and Edinburgh. What is each one, and what is the key difference between them?
+Model: Where is London, and what is it best known for? United Kingdom. Big Ben, the Thames, the Tower and a global financial centre. Where is Edinburgh, and what is it best known for? United Kingdom. A castle on an extinct volcano and the Scottish capital.
+
+Type: explain
+Q: Compare Glasgow and Manchester. What is each one, and what is the key difference between them?
+Model: Where is Glasgow, and what is it best known for? United Kingdom. Scotland's largest city, Victorian architecture and music. Where is Manchester, and what is it best known for? United Kingdom. Industrial Revolution cotton city and football giants.

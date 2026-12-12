@@ -118,3 +118,11 @@ Why: It buys more units when prices are low. Lump sums often beat it when market
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Index funds, Diversification personal, TFSA and RRSP, Inflation and savings).
 Model: Why do many advisers favor index funds? They hold the whole market at low fees, and most active managers underperform after fees. Why diversify investments? Spreading across assets reduces the risk of one failure. How do TFSA and RRSP differ in Canada? RRSP contributions are deductible and withdrawals taxed, TFSA is after-tax but growth and withdrawals are tax-free.
+
+Type: explain
+Q: Compare Index funds and Diversification personal. What is each one, and what is the key difference between them?
+Model: Why do many advisers favor index funds? They hold the whole market at low fees, and most active managers underperform after fees. Why diversify investments? Spreading across assets reduces the risk of one failure.
+
+Type: explain
+Q: Compare TFSA and RRSP and Inflation and savings. What is each one, and what is the key difference between them?
+Model: How do TFSA and RRSP differ in Canada? RRSP contributions are deductible and withdrawals taxed, TFSA is after-tax but growth and withdrawals are tax-free. Why does inflation matter to savers? It reduces purchasing power of money, so returns must beat inflation.

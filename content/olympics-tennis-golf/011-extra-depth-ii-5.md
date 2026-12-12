@@ -118,3 +118,11 @@ Why: WADA enforces. Allowed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Eagle, Handicap, Ryder Cup, Tiger Woods).
 Model: What is an eagle? Two strokes under par. What is a golf handicap? A measure letting players of different skill compete. What is the Ryder Cup? A team golf contest between the US and Europe.
+
+Type: explain
+Q: Compare Eagle and Handicap. What is each one, and what is the key difference between them?
+Model: What is an eagle? Two strokes under par. What is a golf handicap? A measure letting players of different skill compete.
+
+Type: explain
+Q: Compare Ryder Cup and Tiger Woods. What is each one, and what is the key difference between them?
+Model: What is the Ryder Cup? A team golf contest between the US and Europe. How many majors has Tiger Woods won? 15.

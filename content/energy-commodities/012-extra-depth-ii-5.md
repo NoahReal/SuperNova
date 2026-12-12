@@ -93,3 +93,11 @@ Why: Tax or cap. Subsidy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Speculators, Negative oil price, Renewable, EV demand).
 Model: What role do speculators play? Provide liquidity but can add volatility. What happened to WTI in April 2020? It briefly went negative due to storage limits. What is the cost trend of solar? Falling sharply over a decade.
+
+Type: explain
+Q: Compare Speculators and Negative oil price. What is each one, and what is the key difference between them?
+Model: What role do speculators play? Provide liquidity but can add volatility. What happened to WTI in April 2020? It briefly went negative due to storage limits.
+
+Type: explain
+Q: Compare Renewable and EV demand. What is each one, and what is the key difference between them?
+Model: What is the cost trend of solar? Falling sharply over a decade. How do EVs change commodity demand? Raise demand for lithium, cobalt and copper.

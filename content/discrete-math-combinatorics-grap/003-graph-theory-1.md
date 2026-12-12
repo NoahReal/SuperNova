@@ -93,3 +93,11 @@ Why: It greedily expands the nearest node. Fails with negative edges.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Graph basics, Degree sum, Euler path, Tree).
 Model: What are vertices and edges? Vertices are nodes and edges are connections between them. What is the handshake lemma? The sum of vertex degrees equals twice the number of edges. When does a graph have an Euler circuit? When it is connected and every vertex has even degree.
+
+Type: explain
+Q: Compare Graph basics and Degree sum. What is each one, and what is the key difference between them?
+Model: What are vertices and edges? Vertices are nodes and edges are connections between them. What is the handshake lemma? The sum of vertex degrees equals twice the number of edges.
+
+Type: explain
+Q: Compare Euler path and Tree. What is each one, and what is the key difference between them?
+Model: When does a graph have an Euler circuit? When it is connected and every vertex has even degree. What is a tree in graph theory? A connected graph with no cycles.

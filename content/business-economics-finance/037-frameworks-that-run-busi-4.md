@@ -81,3 +81,11 @@ Why: Trust lets firms charge premiums. Scandals can erase it quickly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Disruptive innovation, Break-even analysis, Debt vs equity financing, Compound annual growth rate).
 Model: What is disruptive innovation? A cheaper, simpler product that starts in low-end markets and improves until it displaces incumbents, per Christensen. How do you compute break-even sales? Fixed costs divided by contribution margin per unit. What are the trade-offs of debt versus equity? Debt is cheaper and keeps ownership but must be repaid, equity shares ownership but has no repayment.
+
+Type: explain
+Q: Compare Disruptive innovation and Break-even analysis. What is each one, and what is the key difference between them?
+Model: What is disruptive innovation? A cheaper, simpler product that starts in low-end markets and improves until it displaces incumbents, per Christensen. How do you compute break-even sales? Fixed costs divided by contribution margin per unit.
+
+Type: explain
+Q: Compare Debt vs equity financing and Compound annual growth rate. What is each one, and what is the key difference between them?
+Model: What are the trade-offs of debt versus equity? Debt is cheaper and keeps ownership but must be repaid, equity shares ownership but has no repayment. What does CAGR measure? The steady yearly growth rate that links a start value to an end value over time.

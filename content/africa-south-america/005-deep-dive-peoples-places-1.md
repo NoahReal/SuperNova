@@ -118,3 +118,11 @@ Why: The world largely failed to intervene. Rwanda has since rebuilt.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lake Victoria, Victoria Falls, Madagascar, Okavango Delta).
 Model: Why is Lake Victoria important? Africa's largest lake feeds the White Nile and supports fisheries. Where is Victoria Falls? On the Zambezi River between Zambia and Zimbabwe. What makes Madagascar's wildlife unique? Long isolation produced many species found nowhere else, such as lemurs.
+
+Type: explain
+Q: Compare Lake Victoria and Victoria Falls. What is each one, and what is the key difference between them?
+Model: Why is Lake Victoria important? Africa's largest lake feeds the White Nile and supports fisheries. Where is Victoria Falls? On the Zambezi River between Zambia and Zimbabwe.
+
+Type: explain
+Q: Compare Madagascar and Okavango Delta. What is each one, and what is the key difference between them?
+Model: What makes Madagascar's wildlife unique? Long isolation produced many species found nowhere else, such as lemurs. What is the Okavango Delta? An inland delta in Botswana that floods seasonally.

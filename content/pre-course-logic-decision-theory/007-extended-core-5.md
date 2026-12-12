@@ -119,3 +119,11 @@ Why: Trade is usually not zero-sum. Treating all competition so.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gambler's fallacy, Hot hand, Survivorship bias, Correlation vs cause).
 Model: What is the gambler's fallacy? Believing past random outcomes change future odds. What is the hot hand belief? That success makes further success more likely. What is survivorship bias? Studying only the successes and missing the failures.
+
+Type: explain
+Q: Compare Gambler's fallacy and Hot hand. What is each one, and what is the key difference between them?
+Model: What is the gambler's fallacy? Believing past random outcomes change future odds. What is the hot hand belief? That success makes further success more likely.
+
+Type: explain
+Q: Compare Survivorship bias and Correlation vs cause. What is each one, and what is the key difference between them?
+Model: What is survivorship bias? Studying only the successes and missing the failures. Why is correlation not cause in logic? Another factor or direction may explain it.

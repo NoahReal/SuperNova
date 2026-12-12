@@ -81,3 +81,11 @@ Why: Example: Coffee shops have proliferated in the city. Neutral, suggests unco
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Preclude, Engender, Perpetuate, Abate).
 Model: What does “preclude” (prih-KLOOD) mean? To prevent something from happening or make it impossible. What does “engender” (en-JEN-der) mean? To cause a feeling or situation to exist. What does “perpetuate” (per-PECH-oo-ayt) mean? To cause something, often bad, to continue.
+
+Type: explain
+Q: Compare Preclude and Engender. What is each one, and what is the key difference between them?
+Model: What does “preclude” (prih-KLOOD) mean? To prevent something from happening or make it impossible. What does “engender” (en-JEN-der) mean? To cause a feeling or situation to exist.
+
+Type: explain
+Q: Compare Perpetuate and Abate. What is each one, and what is the key difference between them?
+Model: What does “perpetuate” (per-PECH-oo-ayt) mean? To cause something, often bad, to continue. What does “abate” (uh-BAYT) mean? To become less intense or widespread.

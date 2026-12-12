@@ -117,3 +117,11 @@ Why: Example: She takes after her mother. Used for family only.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Look into, Make up for, Pass away, Pull off).
 Model: What does the phrasal verb “look into” mean? To investigate something. What does the phrasal verb “make up for” mean? To compensate for something. What does the phrasal verb “pass away” mean? To die, said gently.
+
+Type: explain
+Q: Compare Look into and Make up for. What is each one, and what is the key difference between them?
+Model: What does the phrasal verb “look into” mean? To investigate something. What does the phrasal verb “make up for” mean? To compensate for something.
+
+Type: explain
+Q: Compare Pass away and Pull off. What is each one, and what is the key difference between them?
+Model: What does the phrasal verb “pass away” mean? To die, said gently. What does the phrasal verb “pull off” mean? To succeed in doing something difficult.

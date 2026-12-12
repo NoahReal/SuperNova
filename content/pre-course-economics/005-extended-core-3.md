@@ -120,3 +120,11 @@ Why: They sustain market power. Calling them illegal.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Price system, Surplus, Shortage, Elasticity).
 Model: What role do prices play? They signal scarcity and coordinate decisions. What happens when price is above equilibrium? A surplus and downward pressure on price. What happens when price is below equilibrium? A shortage and upward pressure on price.
+
+Type: explain
+Q: Compare Price system and Surplus. What is each one, and what is the key difference between them?
+Model: What role do prices play? They signal scarcity and coordinate decisions. What happens when price is above equilibrium? A surplus and downward pressure on price.
+
+Type: explain
+Q: Compare Shortage and Elasticity. What is each one, and what is the key difference between them?
+Model: What happens when price is below equilibrium? A shortage and upward pressure on price. What makes demand more elastic? Many substitutes and a larger share of income.

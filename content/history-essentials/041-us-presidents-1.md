@@ -32,45 +32,58 @@ Martin Van Buren: Panic of 1837.
 ## Questions
 
 Type: short
-Q: Which us president fits this description: Led the Revolution, set the two-term tradition.
+Q: Led the Revolution, set the two-term tradition. Which US president is this?
 A: George Washington
 Choices: John Tyler ; Grover Cleveland
 
 Type: short
-Q: Which us president fits this description: First to live in the White House.
+Q: First to live in the White House. Which US president is this?
 A: John Adams
 Choices: Dwight D. Eisenhower ; Abraham Lincoln
 
 Type: short
-Q: Which us president fits this description: Declaration of Independence, Louisiana Purchase (1803).
+Q: Declaration of Independence, Louisiana Purchase (1803). Which US president is this?
 A: Thomas Jefferson
 Choices: Grover Cleveland ; Donald Trump
 
 Type: short
-Q: Which us president fits this description: "Father of the Constitution", War of 1812.
+Q: "Father of the Constitution", War of 1812. Which US president is this?
 A: James Madison
 Choices: Harry S. Truman ; Lyndon B. Johnson
 
 Type: short
-Q: Which us president fits this description: Monroe Doctrine against European meddling in the Americas.
+Q: Monroe Doctrine against European meddling in the Americas. Which US president is this?
 A: James Monroe
 Choices: John Quincy Adams ; Thomas Jefferson
 
 Type: short
-Q: Which us president fits this description: Son of John Adams, later anti-slavery congressman.
+Q: Son of John Adams, later anti-slavery congressman. Which US president is this?
 A: John Quincy Adams
 Choices: Thomas Jefferson ; Theodore Roosevelt
 
 Type: short
-Q: Which us president fits this description: Populist, Indian Removal Act and Trail of Tears.
+Q: Populist, Indian Removal Act and Trail of Tears. Which US president is this?
 A: Andrew Jackson
 Choices: George Washington ; James Monroe
 
 Type: short
-Q: Which us president fits this description: Panic of 1837.
+Q: Panic of 1837. Which US president is this?
 A: Martin Van Buren
 Choices: Warren G. Harding ; Joe Biden
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (George Washington, John Adams, Thomas Jefferson, James Madison).
 Model: George Washington: Led the Revolution, set the two-term tradition. John Adams: First to live in the White House. Thomas Jefferson: Declaration of Independence, Louisiana Purchase (1803).
+
+Type: explain
+Q: Compare George Washington and John Adams. What is each one, and what is the key difference between them?
+Model: George Washington: Led the Revolution, set the two-term tradition. John Adams: First to live in the White House.
+
+Type: explain
+Q: Compare Thomas Jefferson and James Madison. What is each one, and what is the key difference between them?
+Model: Thomas Jefferson: Declaration of Independence, Louisiana Purchase (1803). James Madison: "Father of the Constitution", War of 1812.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Thomas Jefferson ; James Madison ; Martin Van Buren
+Why: Thomas Jefferson: 1803. James Madison: 1812. Martin Van Buren: 1837.

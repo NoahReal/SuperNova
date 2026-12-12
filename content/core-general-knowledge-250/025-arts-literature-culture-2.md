@@ -75,3 +75,11 @@ Choices: Proper tire pressure improves safety, handling, and fuel economy, know 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Architectural basics, World religions overview, Calendar systems (core), Time management (Eisenhower matrix)).
 Model: Explain: Architectural basics. Load-bearing walls, beams, arches, and foundations distribute weight safely to the ground. Explain: World religions overview. Major global traditions include Christianity, Islam, Hinduism, Buddhism, and Judaism—each with distinct histories, texts, and practices. Explain: Calendar systems. The Gregorian calendar is the international civil standard, lunar/lunisolar calendars (like Islamic or Hebrew calendars) align differently with moon cycles.
+
+Type: explain
+Q: Compare Architectural basics and World religions overview. What is each one, and what is the key difference between them?
+Model: Explain: Architectural basics. Load-bearing walls, beams, arches, and foundations distribute weight safely to the ground. Explain: World religions overview. Major global traditions include Christianity, Islam, Hinduism, Buddhism, and Judaism—each with distinct histories, texts, and practices.
+
+Type: explain
+Q: Compare Calendar systems (core) and Time management (Eisenhower matrix). What is each one, and what is the key difference between them?
+Model: Explain: Calendar systems. The Gregorian calendar is the international civil standard, lunar/lunisolar calendars (like Islamic or Hebrew calendars) align differently with moon cycles. Explain: Time management (Eisenhower matrix). Separate tasks by urgent vs. important so urgent trivia doesn't crowd out high-impact work.

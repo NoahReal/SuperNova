@@ -83,55 +83,68 @@ Pelé: Brazilian forward and the only player to win three World Cups (1958, 1962
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Creative US midfielder who scored in the 2019 World Cup final.
+Q: Creative US midfielder who scored in the 2019 World Cup final. Which player or legend is this?
 A: Rose Lavelle
 Choices: Christian Pulisic ; Rivaldo
 
 Type: short
-Q: Which players & legend fits this description: US forward who won the 2019 World Cup Golden Ball and Ballon d'Or, and a high-profile activist.
+Q: US forward who won the 2019 World Cup Golden Ball and Ballon d'Or, and a high-profile activist. Which player or legend is this?
 A: Megan Rapinoe
 Choices: Darwin Núñez ; Ronaldinho
 
 Type: short
-Q: Which players & legend fits this description: Spanish centre-back and World Cup winner.
+Q: Spanish centre-back and World Cup winner. Which player or legend is this?
 A: Irene Paredes
 Choices: Paulo Dybala ; Karim Benzema
 
 Type: short
-Q: Which players & legend fits this description: French winger known for speed and goals.
+Q: French winger known for speed and goals. Which player or legend is this?
 A: Kadidiatou Diani
 Choices: Diogo Costa ; Jeremie Frimpong
 
 Type: short
-Q: Which players & legend fits this description: German striker at Bayern Munich.
+Q: German striker at Bayern Munich. Which player or legend is this?
 A: Lea Schüller
 Choices: Kyle Walker ; Park Ji-sung
 
 Type: short
-Q: Which players & legend fits this description: Haitian attacking midfielder at Lyon, one of the game's brightest young talents.
+Q: Haitian attacking midfielder at Lyon, one of the game's brightest young talents. Which player or legend is this?
 A: Melchie Dumornay
 Choices: Stanislav Lobotka ; Alfredo Di Stéfano
 
 Type: short
-Q: Which players & legend fits this description: Brazilian forward, six-time FIFA World Player of the Year, and the top scorer in World Cup history.
+Q: Brazilian forward, six-time FIFA World Player of the Year, and the top scorer in World Cup history. Which player or legend is this?
 A: Marta
 Choices: Steven Gerrard ; Thomas Tuchel
 
 Type: short
-Q: Which players & legend fits this description: Swedish striker who scored the winner in Arsenal's 2025 Champions League final.
+Q: Swedish striker who scored the winner in Arsenal's 2025 Champions League final. Which player or legend is this?
 A: Stina Blackstenius
 Choices: Frank Rijkaard ; Arjen Robben
 
 Type: short
-Q: Which players & legend fits this description: Canadian centre-back with multiple Champions League titles at Lyon.
+Q: Canadian centre-back with multiple Champions League titles at Lyon. Which player or legend is this?
 A: Kadeisha Buchanan
 Choices: Alex Ferguson ; Harry Kane
 
 Type: short
-Q: Which players & legend fits this description: Canadian goalkeeper and NWSL Goalkeeper of the Year.
+Q: Canadian goalkeeper and NWSL Goalkeeper of the Year. Which player or legend is this?
 A: Kailen Sheridan
 Choices: Nico Williams ; Ada Hegerberg
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rose Lavelle, Naomi Girma, Alex Morgan, Megan Rapinoe).
 Model: Rose Lavelle: Creative US midfielder who scored in the 2019 World Cup final. Naomi Girma: US centre-back who became the first $1M transfer in women's football when joining Chelsea in 2025. Alex Morgan: US striker, two-time World Cup winner and global icon of the women's game, retired in 2024.
+
+Type: explain
+Q: Compare Rose Lavelle and Naomi Girma. What is each one, and what is the key difference between them?
+Model: Rose Lavelle: Creative US midfielder who scored in the 2019 World Cup final. Naomi Girma: US centre-back who became the first $1M transfer in women's football when joining Chelsea in 2025.
+
+Type: explain
+Q: Compare Alex Morgan and Megan Rapinoe. What is each one, and what is the key difference between them?
+Model: Alex Morgan: US striker, two-time World Cup winner and global icon of the women's game, retired in 2024. Megan Rapinoe: US forward who won the 2019 World Cup Golden Ball and Ballon d'Or, and a high-profile activist.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Ada Hegerberg ; Rose Lavelle ; Salma Paralluelo ; Alex Morgan ; Naomi Girma
+Why: Ada Hegerberg: 2018. Rose Lavelle: 2019. Salma Paralluelo: 2023. Alex Morgan: 2024. Naomi Girma: 2025.

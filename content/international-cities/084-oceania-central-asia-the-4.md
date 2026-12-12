@@ -97,3 +97,11 @@ Why: Suva sits on an island, on a coast, in a tropical climate and as a national
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Christchurch, Queenstown, Rotorua, Suva).
 Model: Where is Christchurch, and what is it best known for? New Zealand. The Garden City rebuilt after earthquakes. Where is Queenstown, and what is it best known for? New Zealand. Adventure capital on Lake Wakatipu. Where is Rotorua, and what is it best known for? New Zealand. Geothermal geysers and Māori culture.
+
+Type: explain
+Q: Compare Christchurch and Queenstown. What is each one, and what is the key difference between them?
+Model: Where is Christchurch, and what is it best known for? New Zealand. The Garden City rebuilt after earthquakes. Where is Queenstown, and what is it best known for? New Zealand. Adventure capital on Lake Wakatipu.
+
+Type: explain
+Q: Compare Rotorua and Suva. What is each one, and what is the key difference between them?
+Model: Where is Rotorua, and what is it best known for? New Zealand. Geothermal geysers and Māori culture. Where is Suva, and what is it best known for? Fiji. The Pacific's largest city, on Viti Levu.

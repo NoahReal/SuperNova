@@ -97,3 +97,11 @@ Why: Honiara sits on an island, on a coast, in a tropical climate and as a natio
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Port Moresby, Nouméa, Papeete, Honiara).
 Model: Where is Port Moresby, and what is it best known for? Papua New Guinea. The capital of a very linguistically diverse country. Where is Nouméa, and what is it best known for? New Caledonia. A French Pacific city beside a huge lagoon. Where is Papeete, and what is it best known for? French Polynesia. The Tahitian capital in the South Pacific.
+
+Type: explain
+Q: Compare Port Moresby and Nouméa. What is each one, and what is the key difference between them?
+Model: Where is Port Moresby, and what is it best known for? Papua New Guinea. The capital of a very linguistically diverse country. Where is Nouméa, and what is it best known for? New Caledonia. A French Pacific city beside a huge lagoon.
+
+Type: explain
+Q: Compare Papeete and Honiara. What is each one, and what is the key difference between them?
+Model: Where is Papeete, and what is it best known for? French Polynesia. The Tahitian capital in the South Pacific. Where is Honiara, and what is it best known for? Solomon Islands. A Pacific capital on Guadalcanal, site of a major WWII campaign.

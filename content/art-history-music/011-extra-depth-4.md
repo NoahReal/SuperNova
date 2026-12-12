@@ -81,3 +81,11 @@ Why: Orchestras group by family. Calling it woodwind.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jazz, Blues, Rock and roll, Hip hop).
 Model: Where did jazz originate? New Orleans, among African American communities. What are blues known for? Expressive songs rooted in African American experience. Who is called the king of rock and roll? Elvis Presley.
+
+Type: explain
+Q: Compare Jazz and Blues. What is each one, and what is the key difference between them?
+Model: Where did jazz originate? New Orleans, among African American communities. What are blues known for? Expressive songs rooted in African American experience.
+
+Type: explain
+Q: Compare Rock and roll and Hip hop. What is each one, and what is the key difference between them?
+Model: Who is called the king of rock and roll? Elvis Presley. Where did hip hop emerge? The Bronx, New York, in the 1970s.

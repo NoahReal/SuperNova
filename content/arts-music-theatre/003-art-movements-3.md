@@ -33,45 +33,53 @@ Fauvism: "Wild beasts": pure, unnatural colour.
 ## Questions
 
 Type: short
-Q: Which art movement fits this description: Delacroix, Géricault, Turner, Friedrich, Goya
+Q: Delacroix, Géricault, Turner, Friedrich, Goya. Which art movement is this?
 A: Romanticism
 Choices: Surrealism ; Romanesque
 
 Type: short
-Q: Which art movement fits this description: Ordinary people and work shown honestly.
+Q: Ordinary people and work shown honestly. Which art movement is this?
 A: Realism
 Choices: Baroque ; Islamic art
 
 Type: short
-Q: Which art movement fits this description: Bright colour and detail inspired by medieval art.
+Q: Bright colour and detail inspired by medieval art. Which art movement is this?
 A: Pre-Raphaelites
 Choices: Baroque ; Northern Renaissance
 
 Type: short
-Q: Which art movement fits this description: Quick brushstrokes capturing light and moments, often outdoors.
+Q: Quick brushstrokes capturing light and moments, often outdoors. Which art movement is this?
 A: Impressionism
 Choices: Street art ; Dutch Golden Age
 
 Type: short
-Q: Which art movement fits this description: Bolder colour, structure and personal expression.
+Q: Bolder colour, structure and personal expression. Which art movement is this?
 A: Post-Impressionism
 Choices: Minimalism ; Art Deco
 
 Type: short
-Q: Which art movement fits this description: Flowing organic lines in design, posters and buildings.
+Q: Flowing organic lines in design, posters and buildings. Which art movement is this?
 A: Art Nouveau
 Choices: Street art ; Futurism
 
 Type: short
-Q: Which art movement fits this description: Distorted forms and colours to show inner feeling.
+Q: Distorted forms and colours to show inner feeling. Which art movement is this?
 A: Expressionism
 Choices: Dada ; Early Renaissance
 
 Type: short
-Q: Which art movement fits this description: "Wild beasts": pure, unnatural colour.
+Q: "Wild beasts": pure, unnatural colour. Which art movement is this?
 A: Fauvism
 Choices: Roman art ; Byzantine art
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Romanticism, Realism, Pre-Raphaelites, Impressionism).
 Model: Romanticism: Delacroix, Géricault, Turner, Friedrich, Goya. Realism: Ordinary people and work shown honestly. Pre-Raphaelites: Bright colour and detail inspired by medieval art.
+
+Type: explain
+Q: Compare Romanticism and Realism. What is each one, and what is the key difference between them?
+Model: Romanticism: Delacroix, Géricault, Turner, Friedrich, Goya. Realism: Ordinary people and work shown honestly.
+
+Type: explain
+Q: Compare Pre-Raphaelites and Impressionism. What is each one, and what is the key difference between them?
+Model: Pre-Raphaelites: Bright colour and detail inspired by medieval art. Impressionism: Quick brushstrokes capturing light and moments, often outdoors.

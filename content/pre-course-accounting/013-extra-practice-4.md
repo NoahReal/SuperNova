@@ -107,3 +107,11 @@ Why: It rewards investments above the cost of capital. Treating it as the same a
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Price and quantity variance, Favourable variance, Relevant costs, Make or buy).
 Model: What does a direct materials price variance measure? The difference between actual and standard price multiplied by actual quantity purchased. What does a favourable variance mean? Actual results improved operating income compared with the standard or budget. Which costs are relevant to a decision? Future costs that differ between alternatives.
+
+Type: explain
+Q: Compare Price and quantity variance and Favourable variance. What is each one, and what is the key difference between them?
+Model: What does a direct materials price variance measure? The difference between actual and standard price multiplied by actual quantity purchased. What does a favourable variance mean? Actual results improved operating income compared with the standard or budget.
+
+Type: explain
+Q: Compare Relevant costs and Make or buy. What is each one, and what is the key difference between them?
+Model: Which costs are relevant to a decision? Future costs that differ between alternatives. What should a make-or-buy decision compare? The relevant costs of making the item internally against the purchase price, plus opportunity cost of capacity.

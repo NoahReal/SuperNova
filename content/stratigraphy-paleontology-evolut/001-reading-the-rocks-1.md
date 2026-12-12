@@ -106,3 +106,11 @@ Why: Living things stop taking up C-14 at death. Older material needs isotopes w
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Law of superposition, Original horizontality, Cross-cutting relationships, Unconformity).
 Model: What does the law of superposition state? In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top. What is the principle of original horizontality? Sediments are deposited in roughly horizontal layers, so tilted strata were deformed later. How do cross-cutting relationships help date rocks? A fault or intrusion is younger than the rocks it cuts.
+
+Type: explain
+Q: Compare Law of superposition and Original horizontality. What is each one, and what is the key difference between them?
+Model: What does the law of superposition state? In undisturbed sedimentary layers, the oldest are at the bottom and the youngest at the top. What is the principle of original horizontality? Sediments are deposited in roughly horizontal layers, so tilted strata were deformed later.
+
+Type: explain
+Q: Compare Cross-cutting relationships and Unconformity. What is each one, and what is the key difference between them?
+Model: How do cross-cutting relationships help date rocks? A fault or intrusion is younger than the rocks it cuts. What is an unconformity? A buried surface of erosion or non-deposition representing a gap in the rock record.

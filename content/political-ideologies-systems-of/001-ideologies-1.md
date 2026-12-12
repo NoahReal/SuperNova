@@ -93,3 +93,11 @@ Why: It relies on high taxes. Sustainability depends on economic growth and trus
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Left and right, Liberalism, Conservatism (deep dive), Socialism (deep dive)).
 Model: Where do the terms left and right come from? From seating in the French National Assembly of 1789. What are core ideas of classical liberalism? Individual rights, limited government, rule of law and free markets. What does conservatism emphasize? Tradition, gradual change and established institutions.
+
+Type: explain
+Q: Compare Left and right and Liberalism. What is each one, and what is the key difference between them?
+Model: Where do the terms left and right come from? From seating in the French National Assembly of 1789. What are core ideas of classical liberalism? Individual rights, limited government, rule of law and free markets.
+
+Type: explain
+Q: Compare Conservatism (deep dive) and Socialism (deep dive). What is each one, and what is the key difference between them?
+Model: What does conservatism emphasize? Tradition, gradual change and established institutions. What is socialism? An ideology advocating collective or social ownership and reducing inequality.

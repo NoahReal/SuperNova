@@ -82,3 +82,11 @@ Why: It explains cartels and trust. Believing it needs a binding contract.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Expected value, Risk aversion, Nash equilibrium, Prisoner's dilemma).
 Model: How do you compute expected value? Multiply each outcome by its probability and add the results. What is risk aversion? Preferring a certain outcome to a gamble with the same expected value. What is a Nash equilibrium? A set of strategies where no player gains by changing alone.
+
+Type: explain
+Q: Compare Expected value and Risk aversion. What is each one, and what is the key difference between them?
+Model: How do you compute expected value? Multiply each outcome by its probability and add the results. What is risk aversion? Preferring a certain outcome to a gamble with the same expected value.
+
+Type: explain
+Q: Compare Nash equilibrium and Prisoner's dilemma. What is each one, and what is the key difference between them?
+Model: What is a Nash equilibrium? A set of strategies where no player gains by changing alone. Why do both players defect in a one-shot prisoner's dilemma? Defecting is the best response whatever the other does, though both end worse than if they cooperated.

@@ -105,3 +105,11 @@ Why: Shares roots with Tibetan and Burmese. Calling it related to Japanese.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arabic dialects, Arabic goodbye, Arabic welcome, Arabic numbers).
 Model: How do spoken Arabic dialects differ? Regional dialects vary widely and differ from Modern Standard Arabic. How do you say goodbye in Arabic? Ma'a as-salama (مع السلامة). How do you say welcome in Arabic? Ahlan wa sahlan (أهلا وسهلا).
+
+Type: explain
+Q: Compare Arabic dialects and Arabic goodbye. What is each one, and what is the key difference between them?
+Model: How do spoken Arabic dialects differ? Regional dialects vary widely and differ from Modern Standard Arabic. How do you say goodbye in Arabic? Ma'a as-salama (مع السلامة).
+
+Type: explain
+Q: Compare Arabic welcome and Arabic numbers. What is each one, and what is the key difference between them?
+Model: How do you say welcome in Arabic? Ahlan wa sahlan (أهلا وسهلا). What are Arabic numerals? Arabic uses its own digits, while Western numerals came from them.

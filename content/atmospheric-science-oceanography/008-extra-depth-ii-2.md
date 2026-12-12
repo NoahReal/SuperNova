@@ -117,3 +117,11 @@ Why: Opposite. Warm.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dew point, Cloud formation, Hurricane, Saffir-Simpson).
 Model: What is the dew point? Temperature at which air becomes saturated. How do clouds form? Rising air cools and water vapour condenses on particles. What fuels a hurricane? Warm ocean water.
+
+Type: explain
+Q: Compare Dew point and Cloud formation. What is each one, and what is the key difference between them?
+Model: What is the dew point? Temperature at which air becomes saturated. How do clouds form? Rising air cools and water vapour condenses on particles.
+
+Type: explain
+Q: Compare Hurricane and Saffir-Simpson. What is each one, and what is the key difference between them?
+Model: What fuels a hurricane? Warm ocean water. What does the Saffir-Simpson scale rate? Hurricane wind intensity.

@@ -31,40 +31,48 @@ Metonymy: Substituting a related word for the thing meant.
 ## Questions
 
 Type: short
-Q: Which rhetorical device fits this description: Meaning the opposite of what is said, or a gap between expectation and reality
+Q: Meaning the opposite of what is said, or a gap between expectation and reality. Which rhetorical device is this?
 A: Irony
 Choices: Pun (paronomasia) ; Analogy
 
 Type: short
-Q: Which rhetorical device fits this description: Making something seem less important than it is
+Q: Making something seem less important than it is. Which rhetorical device is this?
 A: Understatement (meiosis)
 Choices: Anaphora ; Alliteration
 
 Type: short
-Q: Which rhetorical device fits this description: A statement that seems contradictory but reveals a truth
+Q: A statement that seems contradictory but reveals a truth. Which rhetorical device is this?
 A: Paradox
 Choices: Synecdoche ; Alliteration
 
 Type: short
-Q: Which rhetorical device fits this description: Combining two contradictory terms
+Q: Combining two contradictory terms. Which rhetorical device is this?
 A: Oxymoron
 Choices: Analogy ; Apostrophe
 
 Type: short
-Q: Which rhetorical device fits this description: A short personal story used to illustrate a point
+Q: A short personal story used to illustrate a point. Which rhetorical device is this?
 A: Anecdote
 Choices: Logos ; Rhetorical question
 
 Type: short
-Q: Which rhetorical device fits this description: "I used to be a banker but I lost interest."
+Q: "I used to be a banker but I lost interest." Which rhetorical device is this?
 A: Pun (paronomasia)
 Choices: Metonymy ; Kairos
 
 Type: short
-Q: Which rhetorical device fits this description: Substituting a related word for the thing meant
+Q: Substituting a related word for the thing meant. Which rhetorical device is this?
 A: Metonymy
 Choices: Epistrophe ; Apostrophe
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Irony, Understatement (meiosis), Paradox, Oxymoron).
 Model: Irony: Meaning the opposite of what is said, or a gap between expectation and reality. Understatement (meiosis): Making something seem less important than it is. Paradox: A statement that seems contradictory but reveals a truth.
+
+Type: explain
+Q: Compare Irony and Understatement (meiosis). What is each one, and what is the key difference between them?
+Model: Irony: Meaning the opposite of what is said, or a gap between expectation and reality. Understatement (meiosis): Making something seem less important than it is.
+
+Type: explain
+Q: Compare Paradox and Oxymoron. What is each one, and what is the key difference between them?
+Model: Paradox: A statement that seems contradictory but reveals a truth. Oxymoron: Combining two contradictory terms.

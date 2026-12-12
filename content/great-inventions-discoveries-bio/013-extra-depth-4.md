@@ -81,3 +81,16 @@ Why: Canada has many inventors. Crediting American firms.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ford, Nikola Tesla, Insulin, Basketball).
 Model: What did Henry Ford do? Popularized the moving assembly line for cars. What is Tesla known for? Developing alternating current systems. Who discovered insulin? Banting and Best at the University of Toronto in 1921.
+
+Type: explain
+Q: Compare Ford and Nikola Tesla. What is each one, and what is the key difference between them?
+Model: What did Henry Ford do? Popularized the moving assembly line for cars. What is Tesla known for? Developing alternating current systems.
+
+Type: explain
+Q: Compare Insulin and Basketball. What is each one, and what is the key difference between them?
+Model: Who discovered insulin? Banting and Best at the University of Toronto in 1921. Who invented basketball? James Naismith, a Canadian, in 1891.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Basketball ; Insulin ; Zipper and more
+Why: Basketball: 1891. Insulin: 1921. Zipper and more: 1950.

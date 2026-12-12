@@ -81,3 +81,11 @@ Why: It provides an alternative pathway. It does not change equilibrium yield.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Contact process, Chlor-alkali, Le Chatelier in industry, Green chemistry).
 Model: What does the contact process produce? Sulfuric acid from SO2 oxidized over vanadium pentoxide. What does the chlor-alkali process produce? Chlorine, hydrogen and sodium hydroxide by electrolysis of brine. How does Le Chatelier's principle guide plant design? Adjust pressure, temperature and concentrations to push equilibrium toward product.
+
+Type: explain
+Q: Compare Contact process and Chlor-alkali. What is each one, and what is the key difference between them?
+Model: What does the contact process produce? Sulfuric acid from SO2 oxidized over vanadium pentoxide. What does the chlor-alkali process produce? Chlorine, hydrogen and sodium hydroxide by electrolysis of brine.
+
+Type: explain
+Q: Compare Le Chatelier in industry and Green chemistry. What is each one, and what is the key difference between them?
+Model: How does Le Chatelier's principle guide plant design? Adjust pressure, temperature and concentrations to push equilibrium toward product. What is green chemistry? Designing processes that reduce waste and hazards, including atom economy.

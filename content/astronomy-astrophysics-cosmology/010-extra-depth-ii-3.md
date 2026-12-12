@@ -117,3 +117,11 @@ Why: The Sun lies in an arm. Placing us at the centre.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Event horizon, Hawking radiation, Exoplanet, Habitable zone).
 Model: What is the event horizon? The boundary beyond which nothing can return. What is Hawking radiation? Predicted faint radiation from black holes due to quantum effects. How are exoplanets often found? By the transit method, detecting dips in starlight.
+
+Type: explain
+Q: Compare Event horizon and Hawking radiation. What is each one, and what is the key difference between them?
+Model: What is the event horizon? The boundary beyond which nothing can return. What is Hawking radiation? Predicted faint radiation from black holes due to quantum effects.
+
+Type: explain
+Q: Compare Exoplanet and Habitable zone. What is each one, and what is the key difference between them?
+Model: How are exoplanets often found? By the transit method, detecting dips in starlight. What is the habitable zone? The orbit range where liquid water could exist.

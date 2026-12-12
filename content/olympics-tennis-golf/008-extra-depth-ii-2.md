@@ -120,3 +120,16 @@ Why: Traditional. Clay.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Boycott, Jesse Owens, Phelps, Bolt).
 Model: What was notable about the 1980 Moscow Games? A US-led boycott. What did Jesse Owens do in 1936? Won four gold medals in Berlin. Who holds the most Olympic gold medals? Michael Phelps with 23.
+
+Type: explain
+Q: Compare Boycott and Jesse Owens. What is each one, and what is the key difference between them?
+Model: What was notable about the 1980 Moscow Games? A US-led boycott. What did Jesse Owens do in 1936? Won four gold medals in Berlin.
+
+Type: explain
+Q: Compare Phelps and Bolt. What is each one, and what is the key difference between them?
+Model: Who holds the most Olympic gold medals? Michael Phelps with 23. What did Usain Bolt win? Eight Olympic golds in sprints.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Jesse Owens ; Nadia ; Boycott
+Why: Jesse Owens: 1936. Nadia: 1976. Boycott: 1980.

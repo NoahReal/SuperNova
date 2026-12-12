@@ -106,3 +106,11 @@ Why: Hedging can smooth price swings. Hedging can backfire when prices fall.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lift, Stall, Hub-and-spoke, Point-to-point).
 Model: How do wings generate lift? Shaped wings deflect air downward and create lower pressure above, so the air pushes the wing up. What is an aerodynamic stall? Airflow separates from the wing at a high angle of attack, and lift drops. Why do airlines use hub-and-spoke networks? Routing through hubs fills planes and connects many city pairs.
+
+Type: explain
+Q: Compare Lift and Stall. What is each one, and what is the key difference between them?
+Model: How do wings generate lift? Shaped wings deflect air downward and create lower pressure above, so the air pushes the wing up. What is an aerodynamic stall? Airflow separates from the wing at a high angle of attack, and lift drops.
+
+Type: explain
+Q: Compare Hub-and-spoke and Point-to-point. What is each one, and what is the key difference between them?
+Model: Why do airlines use hub-and-spoke networks? Routing through hubs fills planes and connects many city pairs. How does point-to-point differ from hub-and-spoke? Flights go directly between cities without connecting.

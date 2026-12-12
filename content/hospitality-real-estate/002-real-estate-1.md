@@ -82,3 +82,11 @@ Why: Supply lags demand by years, so developers overbuild into downturns. Cycles
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Leverage, Cap rate, Location premium, Zoning and supply).
 Model: Why does a mortgage amplify gains and losses in property? A small down payment controls a large asset, so price changes hit equity multiplied. What does the capitalization rate tell investors? It is net operating income divided by property value, a yield before financing. Why is land, not buildings, usually what gains value? Buildings depreciate while land near jobs and amenities is scarce.
+
+Type: explain
+Q: Compare Leverage and Cap rate. What is each one, and what is the key difference between them?
+Model: Why does a mortgage amplify gains and losses in property? A small down payment controls a large asset, so price changes hit equity multiplied. What does the capitalization rate tell investors? It is net operating income divided by property value, a yield before financing.
+
+Type: explain
+Q: Compare Location premium and Zoning and supply. What is each one, and what is the key difference between them?
+Model: Why is land, not buildings, usually what gains value? Buildings depreciate while land near jobs and amenities is scarce. Why do rents rise in cities that restrict building? Zoning limits housing supply while demand grows, so prices bid up.

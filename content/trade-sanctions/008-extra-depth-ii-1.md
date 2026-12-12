@@ -118,3 +118,11 @@ Why: Geneva. Lends.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tariff, Quota, Free trade, CUSMA).
 Model: What is a tariff? A tax on imported goods. What is an import quota? A limit on quantity imported. What is a free trade agreement? A deal reducing barriers among members.
+
+Type: explain
+Q: Compare Tariff and Quota. What is each one, and what is the key difference between them?
+Model: What is a tariff? A tax on imported goods. What is an import quota? A limit on quantity imported.
+
+Type: explain
+Q: Compare Free trade and CUSMA. What is each one, and what is the key difference between them?
+Model: What is a free trade agreement? A deal reducing barriers among members. What is CUSMA? The 2020 trade deal between Canada, the US and Mexico.

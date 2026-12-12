@@ -102,3 +102,11 @@ Why: Kota Kinabalu sits on a coast, near mountains and in a tropical climate, at
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kuala Lumpur, George Town, Malacca, Kota Kinabalu).
 Model: Where is Kuala Lumpur, and what is it best known for? Malaysia. The Petronas Towers in a green capital. Where is George Town, and what is it best known for? Malaysia. Penang's street art and heritage shophouses. Where is Malacca, and what is it best known for? Malaysia. A Strait of Malacca trading port with Portuguese and Dutch history.
+
+Type: explain
+Q: Compare Kuala Lumpur and George Town. What is each one, and what is the key difference between them?
+Model: Where is Kuala Lumpur, and what is it best known for? Malaysia. The Petronas Towers in a green capital. Where is George Town, and what is it best known for? Malaysia. Penang's street art and heritage shophouses.
+
+Type: explain
+Q: Compare Malacca and Kota Kinabalu. What is each one, and what is the key difference between them?
+Model: Where is Malacca, and what is it best known for? Malaysia. A Strait of Malacca trading port with Portuguese and Dutch history. Where is Kota Kinabalu, and what is it best known for? Malaysia. Gateway to Mount Kinabalu in Borneo.

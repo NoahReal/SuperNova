@@ -70,3 +70,11 @@ Why: Strategic interaction. Thinking it is the best joint outcome.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bayesian updating, Straw man, Framing effects, Nash equilibrium).
 Model: How should you update on evidence? Combine the prior with the likelihood to form a posterior. What is a straw man? Misrepresenting an opponent's argument to refute it easily. Why can the same options be chosen differently? Framing as gains or losses changes preferences.
+
+Type: explain
+Q: Compare Bayesian updating and Straw man. What is each one, and what is the key difference between them?
+Model: How should you update on evidence? Combine the prior with the likelihood to form a posterior. What is a straw man? Misrepresenting an opponent's argument to refute it easily.
+
+Type: explain
+Q: Compare Framing effects and Nash equilibrium. What is each one, and what is the key difference between them?
+Model: Why can the same options be chosen differently? Framing as gains or losses changes preferences. What is a Nash equilibrium? A set of strategies where no player gains by changing alone.

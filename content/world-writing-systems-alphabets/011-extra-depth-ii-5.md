@@ -117,3 +117,11 @@ Why: Computing. Font.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ethiopic, Tifinagh, Writing direction, Orthography).
 Model: What is the Ge'ez script? An abugida for Amharic and Tigrinya. What is Tifinagh? A script used for Berber languages. What is boustrophedon? Alternating direction by line.
+
+Type: explain
+Q: Compare Ethiopic and Tifinagh. What is each one, and what is the key difference between them?
+Model: What is the Ge'ez script? An abugida for Amharic and Tigrinya. What is Tifinagh? A script used for Berber languages.
+
+Type: explain
+Q: Compare Writing direction and Orthography. What is each one, and what is the key difference between them?
+Model: What is boustrophedon? Alternating direction by line. What is orthography? The conventions for spelling a language.

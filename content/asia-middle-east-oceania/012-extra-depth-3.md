@@ -117,3 +117,11 @@ Why: It is a global chokepoint. Placing it near Suez.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Barrier Reef, Uluru, Mekong, Ganges).
 Model: Where is the Great Barrier Reef? Off the coast of Queensland, Australia. What is Uluru? A giant sandstone monolith in central Australia, sacred to Anangu people. What is the Mekong? A major river flowing through Southeast Asia to the South China Sea.
+
+Type: explain
+Q: Compare Great Barrier Reef and Uluru. What is each one, and what is the key difference between them?
+Model: Where is the Great Barrier Reef? Off the coast of Queensland, Australia. What is Uluru? A giant sandstone monolith in central Australia, sacred to Anangu people.
+
+Type: explain
+Q: Compare Mekong and Ganges. What is each one, and what is the key difference between them?
+Model: What is the Mekong? A major river flowing through Southeast Asia to the South China Sea. What is the Ganges? A sacred river flowing from the Himalayas across northern India and Bangladesh.

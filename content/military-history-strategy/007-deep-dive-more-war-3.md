@@ -93,3 +93,11 @@ Why: Deniability. Hard to respond.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Air power, Logistics, Intelligence in war, Cyber warfare).
 Model: What did strategic bombing aim to do? Break the enemy's economy and will. Why do logistics decide campaigns? Armies cannot fight without supply. What did Ultra do? Allied decryption of Enigma gave insight into German plans.
+
+Type: explain
+Q: Compare Air power and Logistics. What is each one, and what is the key difference between them?
+Model: What did strategic bombing aim to do? Break the enemy's economy and will. Why do logistics decide campaigns? Armies cannot fight without supply.
+
+Type: explain
+Q: Compare Intelligence in war and Cyber warfare. What is each one, and what is the key difference between them?
+Model: What did Ultra do? Allied decryption of Enigma gave insight into German plans. How has cyber changed conflict? It enables attacks on infrastructure without crossing borders.

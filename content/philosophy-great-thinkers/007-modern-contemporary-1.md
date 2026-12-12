@@ -105,3 +105,11 @@ Why: Behaviour as criterion. Searle's Chinese Room disputes this.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Existentialism, Absurdism, Nietzsche, Pragmatism).
 Model: What is the existentialist claim about meaning? Existence precedes essence, so we create meaning through choices. What is Camus's absurd? The clash between our search for meaning and a silent universe. What did Nietzsche mean by God is dead? Traditional religious foundations of morality had lost credibility, creating a crisis of values.
+
+Type: explain
+Q: Compare Existentialism and Absurdism. What is each one, and what is the key difference between them?
+Model: What is the existentialist claim about meaning? Existence precedes essence, so we create meaning through choices. What is Camus's absurd? The clash between our search for meaning and a silent universe.
+
+Type: explain
+Q: Compare Nietzsche and Pragmatism. What is each one, and what is the key difference between them?
+Model: What did Nietzsche mean by God is dead? Traditional religious foundations of morality had lost credibility, creating a crisis of values. What is pragmatism? Truth is judged by practical consequences.

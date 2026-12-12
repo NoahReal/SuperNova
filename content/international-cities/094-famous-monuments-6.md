@@ -309,3 +309,11 @@ Why: The canal house where a famous diary was written. It stands in Amsterdam, N
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Belém Tower, Belém Tower: what it is, Jerónimos Monastery, Jerónimos Monastery: what it is).
 Model: In which city would you find Belém Tower? Lisbon, Portugal. What is Belém Tower, and why is it famous? A 16th-century fortress tower on the Tagus. It is in Lisbon. In which city would you find Jerónimos Monastery? Lisbon, Portugal.
+
+Type: explain
+Q: Compare Belém Tower and Belém Tower: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Belém Tower? Lisbon, Portugal. What is Belém Tower, and why is it famous? A 16th-century fortress tower on the Tagus. It is in Lisbon.
+
+Type: explain
+Q: Compare Jerónimos Monastery and Jerónimos Monastery: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Jerónimos Monastery? Lisbon, Portugal. What is Jerónimos Monastery, and why is it famous? A Manueline masterpiece celebrating the Age of Discovery. It is in Lisbon.

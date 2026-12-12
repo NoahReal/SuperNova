@@ -105,3 +105,11 @@ Why: Auctions use it. Calling it game solving.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Real options, Monte Carlo, Expected utility, Marginal utility).
 Model: What is a real option? The flexibility to expand, delay or abandon an investment. What is Monte Carlo simulation? Using random sampling to estimate outcome distributions. How does expected utility differ from expected value? It weighs outcomes by their subjective value to the decision maker.
+
+Type: explain
+Q: Compare Real options and Monte Carlo. What is each one, and what is the key difference between them?
+Model: What is a real option? The flexibility to expand, delay or abandon an investment. What is Monte Carlo simulation? Using random sampling to estimate outcome distributions.
+
+Type: explain
+Q: Compare Expected utility and Marginal utility. What is each one, and what is the key difference between them?
+Model: How does expected utility differ from expected value? It weighs outcomes by their subjective value to the decision maker. What is diminishing marginal utility? Each extra unit adds less satisfaction.

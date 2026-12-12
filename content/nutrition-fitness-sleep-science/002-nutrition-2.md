@@ -81,3 +81,11 @@ Why: It is a screening tool. It can misclassify athletes and different ethnic gr
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vitamin D, Iron (deep dive), Saturated vs unsaturated fat, Energy balance).
 Model: Why is vitamin D important? It helps absorb calcium for bones, and the skin makes it from sunlight. What does iron do in the body? It is part of haemoglobin, carrying oxygen in red blood cells. How do saturated and unsaturated fats differ? Saturated fats are solid at room temperature and raise LDL cholesterol, unsaturated fats are generally healthier.
+
+Type: explain
+Q: Compare Vitamin D and Iron (deep dive). What is each one, and what is the key difference between them?
+Model: Why is vitamin D important? It helps absorb calcium for bones, and the skin makes it from sunlight. What does iron do in the body? It is part of haemoglobin, carrying oxygen in red blood cells.
+
+Type: explain
+Q: Compare Saturated vs unsaturated fat and Energy balance. What is each one, and what is the key difference between them?
+Model: How do saturated and unsaturated fats differ? Saturated fats are solid at room temperature and raise LDL cholesterol, unsaturated fats are generally healthier. What determines weight change? Calories in versus calories out over time.

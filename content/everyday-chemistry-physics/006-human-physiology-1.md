@@ -82,3 +82,11 @@ Why: Natural selection favours bacteria with resistance genes. New antibiotics a
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Heart pumping, Insulin and blood sugar, Immune memory, Sleep and memory).
 Model: How does the heart keep blood flowing one way? Four valves open and close with pressure changes between chambers. How does insulin regulate blood sugar? It signals cells to take up glucose, lowering blood sugar after meals. Why do vaccines protect you? They train the immune system with a harmless form of a germ so memory cells respond quickly later.
+
+Type: explain
+Q: Compare Heart pumping and Insulin and blood sugar. What is each one, and what is the key difference between them?
+Model: How does the heart keep blood flowing one way? Four valves open and close with pressure changes between chambers. How does insulin regulate blood sugar? It signals cells to take up glucose, lowering blood sugar after meals.
+
+Type: explain
+Q: Compare Immune memory and Sleep and memory. What is each one, and what is the key difference between them?
+Model: Why do vaccines protect you? They train the immune system with a harmless form of a germ so memory cells respond quickly later. Why does sleep matter for learning? During sleep the brain consolidates memories and clears metabolic waste.

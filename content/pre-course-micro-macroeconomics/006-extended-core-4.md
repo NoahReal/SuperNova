@@ -120,3 +120,11 @@ Why: It tracks inflation. Treating it as perfect.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Economies of scale, Profit, Labour market, Minimum wage).
 Model: What are economies of scale? Lower average cost as output grows. How is economic profit different from accounting profit? Economic profit also subtracts opportunity costs. What determines wages in a competitive market? Supply and demand for labour.
+
+Type: explain
+Q: Compare Economies of scale and Profit. What is each one, and what is the key difference between them?
+Model: What are economies of scale? Lower average cost as output grows. How is economic profit different from accounting profit? Economic profit also subtracts opportunity costs.
+
+Type: explain
+Q: Compare Labour market and Minimum wage. What is each one, and what is the key difference between them?
+Model: What determines wages in a competitive market? Supply and demand for labour. What is the debate about the minimum wage? It raises pay for some workers but may reduce hours or jobs for others.

@@ -80,3 +80,11 @@ Why: Later releases fix them. Headlines rarely mention revisions.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Confirmation bias, Deepfakes, Economic indicators, Seasonal adjustment).
 Model: What is confirmation bias? Favouring information that agrees with your existing beliefs. How can you spot fake images or video? Check source, reverse-search images and look for oddities. Which indicators do news reports track? GDP, inflation, unemployment, interest rates and retail sales.
+
+Type: explain
+Q: Compare Confirmation bias and Deepfakes. What is each one, and what is the key difference between them?
+Model: What is confirmation bias? Favouring information that agrees with your existing beliefs. How can you spot fake images or video? Check source, reverse-search images and look for oddities.
+
+Type: explain
+Q: Compare Economic indicators and Seasonal adjustment. What is each one, and what is the key difference between them?
+Model: Which indicators do news reports track? GDP, inflation, unemployment, interest rates and retail sales. Why are data seasonally adjusted? To remove regular seasonal patterns like holiday hiring.

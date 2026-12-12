@@ -83,55 +83,68 @@ Mikel Oyarzabal: Real Sociedad captain who scored Spain's winning goal in the Eu
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Tall Slovenian striker who developed at Salzburg and Leipzig before joining Man United in 2025.
+Q: Tall Slovenian striker who developed at Salzburg and Leipzig before joining Man United in 2025. Which player or legend is this?
 A: Benjamin Šeško
 Choices: Vinícius Júnior ; Savinho
 
 Type: short
-Q: Which players & legend fits this description: Versatile Belgian forward valued for his technique and clutch goals.
+Q: Versatile Belgian forward valued for his technique and clutch goals. Which player or legend is this?
 A: Leandro Trossard
 Choices: Alexia Putellas ; Eduardo Camavinga
 
 Type: short
-Q: Which players & legend fits this description: English striker who earned a big move to Tottenham after excelling at Bournemouth.
+Q: English striker who earned a big move to Tottenham after excelling at Bournemouth. Which player or legend is this?
 A: Dominic Solanke
 Choices: Landon Donovan ; Mikel Arteta
 
 Type: short
-Q: Which players & legend fits this description: English attacking midfielder who broke through at Aston Villa and earned England caps.
+Q: English attacking midfielder who broke through at Aston Villa and earned England caps. Which player or legend is this?
 A: Morgan Rogers
 Choices: Paul Scholes ; Kingsley Coman
 
 Type: short
-Q: Which players & legend fits this description: Brazilian winger who joined Man City after a breakout season at Girona.
+Q: Brazilian winger who joined Man City after a breakout season at Girona. Which player or legend is this?
 A: Savinho
 Choices: Pau Cubarsí ; Christine Sinclair
 
 Type: short
-Q: Which players & legend fits this description: Brazilian forward who starred for Brighton and joined Chelsea in 2025, scoring at the Club World Cup.
+Q: Brazilian forward who starred for Brighton and joined Chelsea in 2025, scoring at the Club World Cup. Which player or legend is this?
 A: João Pedro
 Choices: Vivianne Miedema ; Bastian Schweinsteiger
 
 Type: short
-Q: Which players & legend fits this description: German winger who scored four goals against Spurs in a Champions League game in 2019.
+Q: German winger who scored four goals against Spurs in a Champions League game in 2019. Which player or legend is this?
 A: Serge Gnabry
 Choices: Jurriën Timber ; Rui Costa
 
 Type: short
-Q: Which players & legend fits this description: English winger who shone at Borussia Dortmund before a difficult spell at Man United.
+Q: English winger who shone at Borussia Dortmund before a difficult spell at Man United. Which player or legend is this?
 A: Jadon Sancho
 Choices: Elliot Anderson ; Milos Kerkez
 
 Type: short
-Q: Which players & legend fits this description: Italian striker who rediscovered his best form at Fiorentina.
+Q: Italian striker who rediscovered his best form at Fiorentina. Which player or legend is this?
 A: Moise Kean
 Choices: Adriana Leon ; Kyle Walker
 
 Type: short
-Q: Which players & legend fits this description: Belgium's all-time top scorer, a powerful striker who has played for Chelsea, Man United, Inter and Napoli.
+Q: Belgium's all-time top scorer, a powerful striker who has played for Chelsea, Man United, Inter and Napoli. Which player or legend is this?
 A: Romelu Lukaku
 Choices: Sam Kerr ; Roberto Carlos
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Benjamin Šeško, Darwin Núñez, Gabriel Martinelli, Leandro Trossard).
 Model: Benjamin Šeško: Tall Slovenian striker who developed at Salzburg and Leipzig before joining Man United in 2025. Darwin Núñez: Uruguayan striker known for chaotic energy and power, formerly of Benfica and Liverpool. Gabriel Martinelli: Brazilian winger who developed at Arsenal from a teenager.
+
+Type: explain
+Q: Compare Benjamin Šeško and Darwin Núñez. What is each one, and what is the key difference between them?
+Model: Benjamin Šeško: Tall Slovenian striker who developed at Salzburg and Leipzig before joining Man United in 2025. Darwin Núñez: Uruguayan striker known for chaotic energy and power, formerly of Benfica and Liverpool.
+
+Type: explain
+Q: Compare Gabriel Martinelli and Leandro Trossard. What is each one, and what is the key difference between them?
+Model: Gabriel Martinelli: Brazilian winger who developed at Arsenal from a teenager. Leandro Trossard: Versatile Belgian forward valued for his technique and clutch goals.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Serge Gnabry ; Kingsley Coman ; Jarrod Bowen ; Ollie Watkins ; Benjamin Šeško
+Why: Serge Gnabry: 2019. Kingsley Coman: 2020. Jarrod Bowen: 2023. Ollie Watkins: 2024. Benjamin Šeško: 2025.

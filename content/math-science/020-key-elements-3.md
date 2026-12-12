@@ -31,40 +31,48 @@ Iodine: Thyroid health.
 ## Questions
 
 Type: short
-Q: Which key element fits this description: Bones and teeth.
+Q: Bones and teeth. Which key element is this?
 A: Calcium
 Choices: Copper ; Uranium
 
 Type: short
-Q: Which key element fits this description: Steel, blood's hemoglobin, Earth's core.
+Q: Steel, blood's hemoglobin, Earth's core. Which key element is this?
 A: Iron
 Choices: Uranium ; Mercury
 
 Type: short
-Q: Which key element fits this description: Wiring.
+Q: Wiring. Which key element is this?
 A: Copper
 Choices: Iodine ; Hydrogen
 
 Type: short
-Q: Which key element fits this description: Galvanising steel.
+Q: Galvanising steel. Which key element is this?
 A: Zinc
 Choices: Oxygen ; Aluminum
 
 Type: short
-Q: Which key element fits this description: Best electrical conductor.
+Q: Best electrical conductor. Which key element is this?
 A: Silver
 Choices: Uranium ; Tin
 
 Type: short
-Q: Which key element fits this description: Combined with copper to make bronze.
+Q: Combined with copper to make bronze. Which key element is this?
 A: Tin
 Choices: Zinc ; Potassium
 
 Type: short
-Q: Which key element fits this description: Thyroid health.
+Q: Thyroid health. Which key element is this?
 A: Iodine
 Choices: Silver ; Chlorine
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Calcium, Iron, Copper, Zinc).
 Model: Calcium: Bones and teeth. Iron: Steel, blood's hemoglobin, Earth's core. Copper: Wiring.
+
+Type: explain
+Q: Compare Calcium and Iron. What is each one, and what is the key difference between them?
+Model: Calcium: Bones and teeth. Iron: Steel, blood's hemoglobin, Earth's core.
+
+Type: explain
+Q: Compare Copper and Zinc. What is each one, and what is the key difference between them?
+Model: Copper: Wiring. Zinc: Galvanising steel.

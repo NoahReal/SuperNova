@@ -106,3 +106,11 @@ Why: Credentials are things to believe. Creed is a belief.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Root aud, Root vid vis, Root ject, Root duc duct).
 Model: What does the Latin root aud mean? To hear, as in audience and audible. What does the root vid or vis mean? To see, as in video and vision. What does ject mean? To throw, as in project and reject.
+
+Type: explain
+Q: Compare Root aud and Root vid vis. What is each one, and what is the key difference between them?
+Model: What does the Latin root aud mean? To hear, as in audience and audible. What does the root vid or vis mean? To see, as in video and vision.
+
+Type: explain
+Q: Compare Root ject and Root duc duct. What is each one, and what is the key difference between them?
+Model: What does ject mean? To throw, as in project and reject. What does duc or duct mean? To lead, as in educate and conduct.

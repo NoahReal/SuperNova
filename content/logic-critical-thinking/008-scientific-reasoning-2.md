@@ -33,45 +33,53 @@ Systematic review: A structured search and appraisal of all studies on a questio
 ## Questions
 
 Type: short
-Q: Which scientific reasoning fits this description: How large an effect is, not just whether it exists
+Q: How large an effect is, not just whether it exists. Which scientific reasoning is this?
 A: Effect size
 Choices: Confidence interval ; Sample size
 
 Type: short
-Q: Which scientific reasoning fits this description: The number of observations in a study
+Q: The number of observations in a study. Which scientific reasoning is this?
 A: Sample size
 Choices: Replication crisis ; Sampling error
 
 Type: short
-Q: Which scientific reasoning fits this description: Participants are not representative of the target population
+Q: Participants are not representative of the target population. Which scientific reasoning is this?
 A: Selection bias
 Choices: Pseudoscience ; Sampling error
 
 Type: short
-Q: Which scientific reasoning fits this description: Studies with positive results are published more often
+Q: Studies with positive results are published more often. Which scientific reasoning is this?
 A: Publication bias
 Choices: Law of large numbers ; Statistical significance
 
 Type: short
-Q: Which scientific reasoning fits this description: Many published findings fail to replicate when repeated
+Q: Many published findings fail to replicate when repeated. Which scientific reasoning is this?
 A: Replication crisis
 Choices: Base rate ; Placebo effect
 
 Type: short
-Q: Which scientific reasoning fits this description: Experts evaluate research before publication
+Q: Experts evaluate research before publication. Which scientific reasoning is this?
 A: Peer review
 Choices: Survivorship bias in data ; Control group
 
 Type: short
-Q: Which scientific reasoning fits this description: Statistically combining the results of many studies
+Q: Statistically combining the results of many studies. Which scientific reasoning is this?
 A: Meta-analysis
 Choices: Null hypothesis ; Sampling error
 
 Type: short
-Q: Which scientific reasoning fits this description: A structured search and appraisal of all studies on a question
+Q: A structured search and appraisal of all studies on a question. Which scientific reasoning is this?
 A: Systematic review
 Choices: Simpson's paradox ; Survivorship bias in data
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Effect size, Sample size, Selection bias, Publication bias).
 Model: Effect size: How large an effect is, not just whether it exists. Sample size: The number of observations in a study. Selection bias: Participants are not representative of the target population.
+
+Type: explain
+Q: Compare Effect size and Sample size. What is each one, and what is the key difference between them?
+Model: Effect size: How large an effect is, not just whether it exists. Sample size: The number of observations in a study.
+
+Type: explain
+Q: Compare Selection bias and Publication bias. What is each one, and what is the key difference between them?
+Model: Selection bias: Participants are not representative of the target population. Publication bias: Studies with positive results are published more often.

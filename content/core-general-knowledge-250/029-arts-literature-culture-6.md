@@ -54,3 +54,11 @@ Choices: Salt enhances flavor, acid (lemon, vinegar) brightens heavy dishes, fat
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gratitude & perspective, Curiosity over judgment, Consistency beats intensity, Respecting institutional memory).
 Model: Explain: Gratitude & perspective. Noticing small wins and everyday stability counteracts the brain's natural negativity bias. Explain: Curiosity over judgment. Asking "Why did that happen?" opens doors that quick judgment slams shut. Explain: Consistency beats intensity. Showing up moderately most days beats sporadic bursts of extreme effort followed by burnout.
+
+Type: explain
+Q: Compare Gratitude & perspective and Curiosity over judgment. What is each one, and what is the key difference between them?
+Model: Explain: Gratitude & perspective. Noticing small wins and everyday stability counteracts the brain's natural negativity bias. Explain: Curiosity over judgment. Asking "Why did that happen?" opens doors that quick judgment slams shut.
+
+Type: explain
+Q: Compare Consistency beats intensity and Respecting institutional memory. What is each one, and what is the key difference between them?
+Model: Explain: Consistency beats intensity. Showing up moderately most days beats sporadic bursts of extreme effort followed by burnout. Explain: Respecting institutional memory. Rules and traditions sometimes exist for good historical reasons—understand why a rule exists before breaking it.

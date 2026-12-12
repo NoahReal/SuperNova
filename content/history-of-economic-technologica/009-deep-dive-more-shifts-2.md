@@ -105,3 +105,11 @@ Why: Resilience. Higher cost.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Globalisation, Smartphones, Platform economy, Automation).
 Model: What drove globalisation? Lower trade barriers and transport costs. How did smartphones shift economies? App ecosystems and mobile. What is a platform business? Connects users and providers.
+
+Type: explain
+Q: Compare Globalisation and Smartphones. What is each one, and what is the key difference between them?
+Model: What drove globalisation? Lower trade barriers and transport costs. How did smartphones shift economies? App ecosystems and mobile.
+
+Type: explain
+Q: Compare Platform economy and Automation. What is each one, and what is the key difference between them?
+Model: What is a platform business? Connects users and providers. How does automation affect jobs? Displaces some, creates others.

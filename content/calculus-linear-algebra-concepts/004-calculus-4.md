@@ -117,3 +117,11 @@ Why: It is the chain rule run backwards. With a definite integral, either conver
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Optimization, Related rates, Mean Value Theorem, Definite integral meaning).
 Model: What are the usual steps to optimize a quantity such as the area of a fenced field? Write the quantity as a function of one variable using the constraint, differentiate, set to zero, then check endpoints and the second derivative. What is the idea behind a related-rates problem? Differentiate an equation connecting changing quantities with respect to time to relate their rates. What does the Mean Value Theorem guarantee? For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval.
+
+Type: explain
+Q: Compare Optimization and Related rates. What is each one, and what is the key difference between them?
+Model: What are the usual steps to optimize a quantity such as the area of a fenced field? Write the quantity as a function of one variable using the constraint, differentiate, set to zero, then check endpoints and the second derivative. What is the idea behind a related-rates problem? Differentiate an equation connecting changing quantities with respect to time to relate their rates.
+
+Type: explain
+Q: Compare Mean Value Theorem and Definite integral meaning. What is each one, and what is the key difference between them?
+Model: What does the Mean Value Theorem guarantee? For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval. What does the definite integral of f from a to b represent? The net signed area between the graph of f and the x-axis from a to b.

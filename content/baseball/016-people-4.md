@@ -33,45 +33,53 @@ Will Smith: Hit the 11th-inning homer that won Game 7 of the 2025 World Series.
 ## Questions
 
 Type: short
-Q: Which people fits this description: Cleveland's long-time star.
+Q: Cleveland's long-time star. Which person is this?
 A: José Ramírez
 Choices: Francisco Lindor ; Greg Maddux
 
 Type: short
-Q: Which people fits this description: Powerful hitter traded from Boston to San Francisco in 2025.
+Q: Powerful hitter traded from Boston to San Francisco in 2025. Which person is this?
 A: Rafael Devers
 Choices: Greg Maddux ; Aaron Judge
 
 Type: short
-Q: Which people fits this description: Mets captain, Puerto Rico's star.
+Q: Mets captain, Puerto Rico's star. Which person is this?
 A: Francisco Lindor
 Choices: Mookie Betts ; Barry Bonds
 
 Type: short
-Q: Which people fits this description: Two-time World Series MVP with two teams.
+Q: Two-time World Series MVP with two teams. Which person is this?
 A: Corey Seager
 Choices: Vladimir Guerrero ; José Bautista
 
 Type: short
-Q: Which people fits this description: Power-speed outfielder.
+Q: Power-speed outfielder. Which person is this?
 A: Kyle Tucker
 Choices: Pedro Martínez ; Nolan Ryan
 
 Type: short
-Q: Which people fits this description: Mets' all-time home-run leader.
+Q: Mets' all-time home-run leader. Which person is this?
 A: Pete Alonso
 Choices: Kyle Tucker ; Ty Cobb
 
 Type: short
-Q: Which people fits this description: "Big Dumper" broke the catcher home-run record in 2025.
+Q: "Big Dumper" broke the catcher home-run record in 2025. Which person is this?
 A: Cal Raleigh
 Choices: Dave Stieb ; Dave Roberts
 
 Type: short
-Q: Which people fits this description: Hit the 11th-inning homer that won Game 7 of the 2025 World Series.
+Q: Hit the 11th-inning homer that won Game 7 of the 2025 World Series. Which person is this?
 A: Will Smith
 Choices: Vladimir Guerrero Jr. ; Mickey Mantle
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (José Ramírez, Rafael Devers, Francisco Lindor, Corey Seager).
 Model: José Ramírez: Cleveland's long-time star. Rafael Devers: Powerful hitter traded from Boston to San Francisco in 2025. Francisco Lindor: Mets captain, Puerto Rico's star.
+
+Type: explain
+Q: Compare José Ramírez and Rafael Devers. What is each one, and what is the key difference between them?
+Model: José Ramírez: Cleveland's long-time star. Rafael Devers: Powerful hitter traded from Boston to San Francisco in 2025.
+
+Type: explain
+Q: Compare Francisco Lindor and Corey Seager. What is each one, and what is the key difference between them?
+Model: Francisco Lindor: Mets captain, Puerto Rico's star. Corey Seager: Two-time World Series MVP with two teams.

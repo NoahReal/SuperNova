@@ -91,3 +91,11 @@ Why: Proposed by Eldredge and Gould. Debated versus gradualism, both patterns ap
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Amniotic egg, Avian origins, Mammal radiation, Hominin timeline).
 Model: Why was the amniotic egg a milestone? It let vertebrates reproduce away from water. What links birds to dinosaurs? Birds are theropod dinosaurs, shown by feathered fossils like Archaeopteryx and Chinese theropods. When did mammals diversify? After the Cretaceous extinction, in the Paleocene and Eocene.
+
+Type: explain
+Q: Compare Amniotic egg and Avian origins. What is each one, and what is the key difference between them?
+Model: Why was the amniotic egg a milestone? It let vertebrates reproduce away from water. What links birds to dinosaurs? Birds are theropod dinosaurs, shown by feathered fossils like Archaeopteryx and Chinese theropods.
+
+Type: explain
+Q: Compare Mammal radiation and Hominin timeline. What is each one, and what is the key difference between them?
+Model: When did mammals diversify? After the Cretaceous extinction, in the Paleocene and Eocene. About when did Homo sapiens appear? Around 300,000 years ago in Africa.

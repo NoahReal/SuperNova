@@ -93,3 +93,11 @@ Why: Power concentrates in a few hands or in clerics. Few systems are pure examp
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gerrymandering (deep dive), Electoral College (deep dive), Judicial review (deep dive), Authoritarian vs totalitarian).
 Model: What is gerrymandering? Drawing district lines to favour a party or group. How does the US Electoral College work? Voters choose electors who formally elect the president, with each state getting votes by representation. What is judicial review? Courts can strike down laws that violate the constitution, established in the US by Marbury v. Madison in 1803.
+
+Type: explain
+Q: Compare Gerrymandering (deep dive) and Electoral College (deep dive). What is each one, and what is the key difference between them?
+Model: What is gerrymandering? Drawing district lines to favour a party or group. How does the US Electoral College work? Voters choose electors who formally elect the president, with each state getting votes by representation.
+
+Type: explain
+Q: Compare Judicial review (deep dive) and Authoritarian vs totalitarian. What is each one, and what is the key difference between them?
+Model: What is judicial review? Courts can strike down laws that violate the constitution, established in the US by Marbury v. Madison in 1803. How does totalitarianism differ from authoritarianism? Totalitarian regimes try to control all aspects of life and ideology, authoritarian ones mainly restrict politics.

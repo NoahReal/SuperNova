@@ -118,3 +118,11 @@ Why: Design principle. Hiding too much so it becomes unusable.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Big O, Hash table, Recursion, Stack and queue).
 Model: What does O(n squared) say about running time? Time grows roughly with the square of input size. Why are hash tables fast for lookup? A hash function maps keys to positions, giving average constant time. What two parts does a recursive function need? A base case and a recursive step.
+
+Type: explain
+Q: Compare Big O and Hash table. What is each one, and what is the key difference between them?
+Model: What does O(n squared) say about running time? Time grows roughly with the square of input size. Why are hash tables fast for lookup? A hash function maps keys to positions, giving average constant time.
+
+Type: explain
+Q: Compare Recursion and Stack and queue. What is each one, and what is the key difference between them?
+Model: What two parts does a recursive function need? A base case and a recursive step. How do stacks and queues order items? Stack is last in, first out, queue is first in, first out.

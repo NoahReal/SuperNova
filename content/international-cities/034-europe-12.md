@@ -134,3 +134,11 @@ Why: Dubrovnik sits on a coast and with a historic old town, at about 42.65°N, 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Budapest, Bucharest, Sofia, Belgrade).
 Model: Budapest, Hungary.: Thermal baths and the Danube-split twin cities. Where is Bucharest, and what is it best known for? Romania. The Palace of the Parliament, one of the largest buildings. Where is Sofia, and what is it best known for? Bulgaria. An old capital below Mount Vitosha.
+
+Type: explain
+Q: Compare Budapest and Bucharest. What is each one, and what is the key difference between them?
+Model: Budapest, Hungary.: Thermal baths and the Danube-split twin cities. Where is Bucharest, and what is it best known for? Romania. The Palace of the Parliament, one of the largest buildings.
+
+Type: explain
+Q: Compare Sofia and Belgrade. What is each one, and what is the key difference between them?
+Model: Where is Sofia, and what is it best known for? Bulgaria. An old capital below Mount Vitosha. Where is Belgrade, and what is it best known for? Serbia. Where the Sava meets the Danube.

@@ -96,3 +96,11 @@ Why: Safety is paramount. Wearing them on the head.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Organic, Hydrocarbons, Functional groups, Polymers).
 Model: What defines organic chemistry? The study of carbon compounds. What are alkanes? Hydrocarbons with single bonds only. What is a functional group? A group of atoms that gives a molecule characteristic reactions.
+
+Type: explain
+Q: Compare Organic and Hydrocarbons. What is each one, and what is the key difference between them?
+Model: What defines organic chemistry? The study of carbon compounds. What are alkanes? Hydrocarbons with single bonds only.
+
+Type: explain
+Q: Compare Functional groups and Polymers. What is each one, and what is the key difference between them?
+Model: What is a functional group? A group of atoms that gives a molecule characteristic reactions. What is a polymer? A large molecule made of repeating units.

@@ -31,40 +31,48 @@ Golden Temple (Harmandir Sahib): Holiest site, in Amritsar; famous free kitchen 
 ## Questions
 
 Type: short
-Q: Which dharmic & eastern fits this description: Devotion to the Goddess (Devi, Durga, Kali).
+Q: Devotion to the Goddess (Devi, Durga, Kali). Which dharmic or eastern is this?
 A: Shaktism
 Choices: Varanasi and the Ganges ; Digambara and Svetambara
 
 Type: short
-Q: Which dharmic & eastern fits this description: Worship of five deities equally, Advaita philosophy.
+Q: Worship of five deities equally, Advaita philosophy. Which dharmic or eastern is this?
 A: Smartism
 Choices: Shaivism ; Mahayana
 
 Type: short
-Q: Which dharmic & eastern fits this description: Brahma the creator, Vishnu the preserver, Shiva the destroyer.
+Q: Brahma the creator, Vishnu the preserver, Shiva the destroyer. Which dharmic or eastern is this?
 A: Trimurti
 Choices: Vaishnavism ; Mahayana
 
 Type: short
-Q: Which dharmic & eastern fits this description: Holiest city and river.
+Q: Holiest city and river. Which dharmic or eastern is this?
 A: Varanasi and the Ganges
 Choices: Vaishnavism ; Theravada
 
 Type: short
-Q: Which dharmic & eastern fits this description: "Sky-clad" monks who wear nothing vs "white-clad" monks.
+Q: "Sky-clad" monks who wear nothing vs "white-clad" monks. Which dharmic or eastern is this?
 A: Digambara and Svetambara
 Choices: Five Ks ; Smartism
 
 Type: short
-Q: Which dharmic & eastern fits this description: Kesh (uncut hair), kara (steel bracelet), kanga (comb), kachera (undergarment), kirpan (small blade).
+Q: Kesh (uncut hair), kara (steel bracelet), kanga (comb), kachera (undergarment), kirpan (small blade). Which dharmic or eastern is this?
 A: Five Ks
 Choices: Vaishnavism ; Trimurti
 
 Type: short
-Q: Which dharmic & eastern fits this description: Holiest site, in Amritsar, famous free kitchen (langar).
+Q: Holiest site, in Amritsar, famous free kitchen (langar). Which dharmic or eastern is this?
 A: Golden Temple (Harmandir Sahib)
 Choices: Five Ks ; Zen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Shaktism, Smartism, Trimurti, Varanasi and the Ganges).
 Model: Shaktism: Devotion to the Goddess (Devi, Durga, Kali). Smartism: Worship of five deities equally, Advaita philosophy. Trimurti: Brahma the creator, Vishnu the preserver, Shiva the destroyer.
+
+Type: explain
+Q: Compare Shaktism and Smartism. What is each one, and what is the key difference between them?
+Model: Shaktism: Devotion to the Goddess (Devi, Durga, Kali). Smartism: Worship of five deities equally, Advaita philosophy.
+
+Type: explain
+Q: Compare Trimurti and Varanasi and the Ganges. What is each one, and what is the key difference between them?
+Model: Trimurti: Brahma the creator, Vishnu the preserver, Shiva the destroyer. Varanasi and the Ganges: Holiest city and river.

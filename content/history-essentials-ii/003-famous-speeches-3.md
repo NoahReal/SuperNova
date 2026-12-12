@@ -29,35 +29,43 @@ Malala at the UN: Education for girls; youngest Nobel laureate.
 ## Questions
 
 Type: short
-Q: Which famous speeche fits this description: Response to the October Crisis.
+Q: Response to the October Crisis. Which famous speech is this?
 A: Just Watch Me
 Choices: Tryst with Destiny ; Tear Down This Wall
 
 Type: short
-Q: Which famous speeche fits this description: Challenge to Gorbachev at the Berlin Wall.
+Q: Challenge to Gorbachev at the Berlin Wall. Which famous speech is this?
 A: Tear Down This Wall
 Choices: Ich bin ein Berliner ; The Four Freedoms
 
 Type: short
-Q: Which famous speeche fits this description: Inspired Canada's cancer fundraising.
+Q: Inspired Canada's cancer fundraising. Which famous speech is this?
 A: Terry Fox's Marathon of Hope remarks
 Choices: I Am Prepared to Die ; Vive le Québec libre
 
 Type: short
-Q: Which famous speeche fits this description: Formal apology in the House of Commons.
+Q: Formal apology in the House of Commons. Which famous speech is this?
 A: Apology for residential schools
 Choices: I Have a Dream ; Just Watch Me
 
 Type: short
-Q: Which famous speeche fits this description: Campaign theme of hope.
+Q: Campaign theme of hope. Which famous speech is this?
 A: Yes We Can
 Choices: Just Watch Me ; Sermon on the Mount
 
 Type: short
-Q: Which famous speeche fits this description: Education for girls, youngest Nobel laureate.
+Q: Education for girls, youngest Nobel laureate. Which famous speech is this?
 A: Malala at the UN
 Choices: I Have a Dream ; Funeral Oration
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Just Watch Me, Tear Down This Wall, Terry Fox's Marathon of Hope remarks, Apology for residential schools).
 Model: Just Watch Me: Response to the October Crisis. Tear Down This Wall: Challenge to Gorbachev at the Berlin Wall. Terry Fox's Marathon of Hope remarks: Inspired Canada's cancer fundraising.
+
+Type: explain
+Q: Compare Just Watch Me and Tear Down This Wall. What is each one, and what is the key difference between them?
+Model: Just Watch Me: Response to the October Crisis. Tear Down This Wall: Challenge to Gorbachev at the Berlin Wall.
+
+Type: explain
+Q: Compare Terry Fox's Marathon of Hope remarks and Apology for residential schools. What is each one, and what is the key difference between them?
+Model: Terry Fox's Marathon of Hope remarks: Inspired Canada's cancer fundraising. Apology for residential schools: Formal apology in the House of Commons.

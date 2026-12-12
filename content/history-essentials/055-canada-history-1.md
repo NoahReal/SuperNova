@@ -32,45 +32,53 @@ Treaty of Utrecht: France ceded mainland Nova Scotia (Acadia) and Newfoundland t
 ## Questions
 
 Type: short
-Q: Which canada history fits this description: Ancestors of First Nations and Inuit peoples settle across what is now Canada.
+Q: Ancestors of First Nations and Inuit peoples settle across what is now Canada. Which moment in Canadian history is this?
 A: First Peoples arrive
 Choices: Statute of Westminster ; Constitution Act
 
 Type: short
-Q: Which canada history fits this description: Norse settlement in Newfoundland, first known Europeans in North America.
+Q: Norse settlement in Newfoundland, first known Europeans in North America. Which moment in Canadian history is this?
 A: L'Anse aux Meadows
 Choices: Official Languages Act ; Rebellions in Upper and Lower Canada
 
 Type: short
-Q: Which canada history fits this description: Sailing for England, opened the rich Grand Banks fishery.
+Q: Sailing for England, opened the rich Grand Banks fishery. Which moment in Canadian history is this?
 A: John Cabot reaches Newfoundland
 Choices: Island renamed Prince Edward Island ; PEI becomes a separate colony
 
 Type: short
-Q: Which canada history fits this description: Name "Canada" comes from the Iroquoian word kanata (village).
+Q: Name "Canada" comes from the Iroquoian word kanata (village). Which moment in Canadian history is this?
 A: Jacques Cartier claims Gaspé for France
 Choices: Official Languages Act ; War of 1812
 
 Type: short
-Q: Which canada history fits this description: Early French settlements in Acadia (Nova Scotia/New Brunswick).
+Q: Early French settlements in Acadia (Nova Scotia/New Brunswick). Which moment in Canadian history is this?
 A: Île Sainte-Croix and Port-Royal (1605)
 Choices: Quebec referendum ; Centennial and Expo 67
 
 Type: short
-Q: Which canada history fits this description: By Samuel de Champlain, heart of New France.
+Q: By Samuel de Champlain, heart of New France. Which moment in Canadian history is this?
 A: Quebec City founded
 Choices: Plains of Abraham ; Loyalist migration
 
 Type: short
-Q: Which canada history fits this description: Given trading rights over Rupert's Land, fur trade dominated for 200 years.
+Q: Given trading rights over Rupert's Land, fur trade dominated for 200 years. Which moment in Canadian history is this?
 A: Hudson's Bay Company chartered
 Choices: World War I ; Persons Case
 
 Type: short
-Q: Which canada history fits this description: France ceded mainland Nova Scotia (Acadia) and Newfoundland to Britain, kept Île Saint-Jean (PEI) and Cape Breton.
+Q: France ceded mainland Nova Scotia (Acadia) and Newfoundland to Britain, kept Île Saint-Jean (PEI) and Cape Breton. Which moment in Canadian history is this?
 A: Treaty of Utrecht
 Choices: Halifax Explosion ; Nova Scotia mass shooting
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (First Peoples arrive, L'Anse aux Meadows, John Cabot reaches Newfoundland, Jacques Cartier claims Gaspé for France).
 Model: First Peoples arrive: Ancestors of First Nations and Inuit peoples settle across what is now Canada. L'Anse aux Meadows: Norse settlement in Newfoundland, first known Europeans in North America. John Cabot reaches Newfoundland: Sailing for England, opened the rich Grand Banks fishery.
+
+Type: explain
+Q: Compare First Peoples arrive and L'Anse aux Meadows. What is each one, and what is the key difference between them?
+Model: First Peoples arrive: Ancestors of First Nations and Inuit peoples settle across what is now Canada. L'Anse aux Meadows: Norse settlement in Newfoundland, first known Europeans in North America.
+
+Type: explain
+Q: Compare John Cabot reaches Newfoundland and Jacques Cartier claims Gaspé for France. What is each one, and what is the key difference between them?
+Model: John Cabot reaches Newfoundland: Sailing for England, opened the rich Grand Banks fishery. Jacques Cartier claims Gaspé for France: Name "Canada" comes from the Iroquoian word kanata (village).

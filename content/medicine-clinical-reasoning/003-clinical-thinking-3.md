@@ -104,3 +104,11 @@ Why: Shared liver enzymes alter levels. Polypharmacy in older adults multiplies 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chest pain, Sepsis, Anaphylaxis, Stroke FAST).
 Model: Why is chest pain taken seriously? It may signal heart attack, clot or aortic tear, which are time-critical. What is sepsis? A life-threatening organ dysfunction caused by the body's response to infection. How is anaphylaxis treated? Intramuscular epinephrine immediately.
+
+Type: explain
+Q: Compare Chest pain and Sepsis. What is each one, and what is the key difference between them?
+Model: Why is chest pain taken seriously? It may signal heart attack, clot or aortic tear, which are time-critical. What is sepsis? A life-threatening organ dysfunction caused by the body's response to infection.
+
+Type: explain
+Q: Compare Anaphylaxis and Stroke FAST. What is each one, and what is the key difference between them?
+Model: How is anaphylaxis treated? Intramuscular epinephrine immediately. What does FAST stand for? Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.

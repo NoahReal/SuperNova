@@ -106,3 +106,11 @@ Why: Appears in decision making, social and clinical topics. Assuming biases onl
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Scientific method in psychology, Operational definition, Sampling, Nature and nurture).
 Model: Why do psychologists use experiments with a control group? To isolate whether the manipulated factor causes a change by comparing with a group that did not get it. What is an operational definition? A precise, measurable way of defining a concept for study, like measuring stress by cortisol level. Why does a random sample matter? It gives each person an equal chance of being picked, so results generalise to the population.
+
+Type: explain
+Q: Compare Scientific method in psychology and Operational definition. What is each one, and what is the key difference between them?
+Model: Why do psychologists use experiments with a control group? To isolate whether the manipulated factor causes a change by comparing with a group that did not get it. What is an operational definition? A precise, measurable way of defining a concept for study, like measuring stress by cortisol level.
+
+Type: explain
+Q: Compare Sampling and Nature and nurture. What is each one, and what is the key difference between them?
+Model: Why does a random sample matter? It gives each person an equal chance of being picked, so results generalise to the population. What is the nature-nurture debate? The question of how much genes versus environment shape behaviour.

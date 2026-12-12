@@ -45,45 +45,53 @@ Cyprus: White with a copper-coloured map of the island and olive branches.
 ## Questions
 
 Type: short
-Q: Which country fits this description: Blue with white and red stripes and a ring of 10 yellow stars
+Q: Blue with white and red stripes and a ring of 10 yellow stars. Which country is this?
 A: Cabo Verde
 Choices: Saint Vincent and the Grenadines ; Tonga
 
 Type: short
-Q: Which country fits this description: Home of Angkor Wat, the world's largest religious monument.
+Q: Home of Angkor Wat, the world's largest religious monument. Which country is this?
 A: Cambodia
 Choices: Tunisia ; Sierra Leone
 
 Type: short
-Q: Which country fits this description: Four horizontal stripes crossed by a red vertical band, with a yellow star
+Q: Four horizontal stripes crossed by a red vertical band, with a yellow star. Which country is this?
 A: Central African Republic
 Choices: Sri Lanka ; Liechtenstein
 
 Type: short
-Q: Which country fits this description: Second most populous country, has the Great Wall, the Yangtze and Mount Everest's north side.
+Q: Second most populous country, has the Great Wall, the Yangtze and Mount Everest's north side. Which country is this?
 A: China
 Choices: Liechtenstein ; Nauru
 
 Type: short
-Q: Which country fits this description: Only South American country with Pacific and Caribbean coasts, famous for coffee.
+Q: Only South American country with Pacific and Caribbean coasts, famous for coffee. Which country is this?
 A: Colombia
 Choices: Central African Republic ; Kuwait
 
 Type: short
-Q: Which country fits this description: Four stripes with a green triangle, white crescent and stars
+Q: Four stripes with a green triangle, white crescent and stars. Which country is this?
 A: Comoros
 Choices: Barbados ; Maldives
 
 Type: short
-Q: Which country fits this description: Red, white and blue stripes with a red-and-white checkerboard shield
+Q: Red, white and blue stripes with a red-and-white checkerboard shield. Which country is this?
 A: Croatia
 Choices: Micronesia ; Kyrgyzstan
 
 Type: short
-Q: Which country fits this description: Blue and white stripes with a red triangle and white star
+Q: Blue and white stripes with a red triangle and white star. Which country is this?
 A: Cuba
 Choices: Gabon ; Republic of the Congo
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cabo Verde, Cambodia, Cameroon, Canada).
 Model: Cabo Verde: Blue with white and red stripes and a ring of 10 yellow stars. Cambodia: Home of Angkor Wat, the world's largest religious monument. Cameroon: Called "Africa in miniature" for its range of landscapes, Mount Cameroon is an active volcano.
+
+Type: explain
+Q: Compare Cabo Verde and Cambodia. What is each one, and what is the key difference between them?
+Model: Cabo Verde: Blue with white and red stripes and a ring of 10 yellow stars. Cambodia: Home of Angkor Wat, the world's largest religious monument.
+
+Type: explain
+Q: Compare Cameroon and Canada. What is each one, and what is the key difference between them?
+Model: Cameroon: Called "Africa in miniature" for its range of landscapes, Mount Cameroon is an active volcano. Canada: Second-largest country by area with the world's longest coastline and border with the US.

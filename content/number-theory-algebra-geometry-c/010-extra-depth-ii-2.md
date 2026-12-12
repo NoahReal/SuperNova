@@ -117,3 +117,11 @@ Why: It is a difference of squares. Giving (x minus 3) squared.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Perfect number, Infinite primes, Modular, Fermat little).
 Model: What is a perfect number? A number equal to the sum of its proper divisors, like 6. How did Euclid prove infinitely many primes? By showing a product of primes plus one has a new prime factor. What is clock arithmetic? Arithmetic where values wrap around a modulus.
+
+Type: explain
+Q: Compare Perfect number and Infinite primes. What is each one, and what is the key difference between them?
+Model: What is a perfect number? A number equal to the sum of its proper divisors, like 6. How did Euclid prove infinitely many primes? By showing a product of primes plus one has a new prime factor.
+
+Type: explain
+Q: Compare Modular and Fermat little. What is each one, and what is the key difference between them?
+Model: What is clock arithmetic? Arithmetic where values wrap around a modulus. What does Fermat's little theorem say? If p is prime and a not divisible by p, a^(p-1) is 1 mod p.

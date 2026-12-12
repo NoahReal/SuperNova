@@ -61,3 +61,11 @@ Choices: Mount Everest in the Himalayas (~8,849 m / 29,032 ft). ; Canada, the Un
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (G7 vs. G20, North American countries, European Union vs. Europe, Bering Strait).
 Model: Explain: G7 vs. G20. The G7 is a group of seven major advanced economies, the G20 includes major developed and emerging economies plus the EU and African Union. Explain: North American countries. Canada, the United States, and Mexico (plus Central American and Caribbean nations geographically). Explain: European Union vs. Europe. The EU is a political and economic union of European member states, not the whole continent.
+
+Type: explain
+Q: Compare G7 vs. G20 and North American countries. What is each one, and what is the key difference between them?
+Model: Explain: G7 vs. G20. The G7 is a group of seven major advanced economies, the G20 includes major developed and emerging economies plus the EU and African Union. Explain: North American countries. Canada, the United States, and Mexico (plus Central American and Caribbean nations geographically).
+
+Type: explain
+Q: Compare European Union vs. Europe and Bering Strait. What is each one, and what is the key difference between them?
+Model: Explain: European Union vs. Europe. The EU is a political and economic union of European member states, not the whole continent. Explain: Bering Strait. Separates Russia and Alaska and connects the Pacific and Arctic oceans.

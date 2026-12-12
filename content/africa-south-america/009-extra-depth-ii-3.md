@@ -117,3 +117,16 @@ Why: 55 members. Nairobi.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mandela, Colonial borders, Berlin Conference, Ethiopia).
 Model: When did Nelson Mandela become president? 1994. How were many African borders drawn? By European powers at the Berlin Conference. When was the Berlin Conference? 1884 to 1885.
+
+Type: explain
+Q: Compare Mandela and Colonial borders. What is each one, and what is the key difference between them?
+Model: When did Nelson Mandela become president? 1994. How were many African borders drawn? By European powers at the Berlin Conference.
+
+Type: explain
+Q: Compare Berlin Conference and Ethiopia. What is each one, and what is the key difference between them?
+Model: When was the Berlin Conference? 1884 to 1885. What is special about Ethiopia's history? It resisted colonization, defeating Italy at Adwa in 1896.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Berlin Conference ; Ethiopia ; Mandela
+Why: Berlin Conference: 1884. Ethiopia: 1896. Mandela: 1994.

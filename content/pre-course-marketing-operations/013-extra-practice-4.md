@@ -71,3 +71,11 @@ Why: System output equals the capacity of the slowest step. Improving step one o
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inventory trade-off, Total quality management, Pricing a new gadget, Bottleneck fix).
 Model: What is the trade-off in holding inventory? Holding costs and obsolescence versus ordering costs and stockouts. What is the principle of total quality management? Continuous improvement involving everyone to meet customer requirements. A firm launches a unique new gadget with strong demand and few competitors. Which pricing approach fits and why? Price skimming, because early buyers will pay more and the firm can lower the price later.
+
+Type: explain
+Q: Compare Inventory trade-off and Total quality management. What is each one, and what is the key difference between them?
+Model: What is the trade-off in holding inventory? Holding costs and obsolescence versus ordering costs and stockouts. What is the principle of total quality management? Continuous improvement involving everyone to meet customer requirements.
+
+Type: explain
+Q: Compare Pricing a new gadget and Bottleneck fix. What is each one, and what is the key difference between them?
+Model: A firm launches a unique new gadget with strong demand and few competitors. Which pricing approach fits and why? Price skimming, because early buyers will pay more and the firm can lower the price later. In a three-step line, step two can make 40 units an hour while the others make 60. Where do you invest to raise output? Step two, the bottleneck.

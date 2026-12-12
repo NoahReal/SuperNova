@@ -119,3 +119,11 @@ Why: Fluids restore balance. Waiting for severe signs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mindfulness, Social connection, Public health, Health literacy).
 Model: What is mindfulness? Paying attention to the present moment without judgement. How does social connection affect health? Strong ties are linked to longer, healthier lives. What does public health do? Protects and improves population health through prevention, policy and monitoring.
+
+Type: explain
+Q: Compare Mindfulness and Social connection. What is each one, and what is the key difference between them?
+Model: What is mindfulness? Paying attention to the present moment without judgement. How does social connection affect health? Strong ties are linked to longer, healthier lives.
+
+Type: explain
+Q: Compare Public health and Health literacy. What is each one, and what is the key difference between them?
+Model: What does public health do? Protects and improves population health through prevention, policy and monitoring. What is health literacy? The ability to find, understand and use health information.

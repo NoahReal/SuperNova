@@ -104,3 +104,11 @@ Why: Pandemic exclusions surprised many. Premiums can be high.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Opening weekend, Film financing, Streaming churn, Music streaming payouts).
 Model: Why does opening weekend matter in film? Studios take a larger share of early ticket revenue. How are big films financed? Studio funds, pre-sales, investors and tax credits. What is churn for streaming services? The rate at which subscribers cancel.
+
+Type: explain
+Q: Compare Opening weekend and Film financing. What is each one, and what is the key difference between them?
+Model: Why does opening weekend matter in film? Studios take a larger share of early ticket revenue. How are big films financed? Studio funds, pre-sales, investors and tax credits.
+
+Type: explain
+Q: Compare Streaming churn and Music streaming payouts. What is each one, and what is the key difference between them?
+Model: What is churn for streaming services? The rate at which subscribers cancel. How do streaming royalties flow to artists? Platforms pay rights holders a share of revenue per stream, then labels pay artists.

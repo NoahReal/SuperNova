@@ -82,3 +82,11 @@ Why: Baumol effect: labour-intensive services cannot be automated as easily as g
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Single payer vs multi payer, Insurance and adverse selection, Fee for service vs capitation, Emergency room economics).
 Model: How do healthcare systems differ in who pays? Single-payer systems fund care through taxes, others rely on insurers or mixes. Why can voluntary health insurance unravel? Sick people buy more insurance than healthy ones, pushing premiums up and driving the healthy out. How do payment methods shape care? Fee-for-service pays per procedure and rewards volume, capitation pays per patient and rewards efficiency.
+
+Type: explain
+Q: Compare Single payer vs multi payer and Insurance and adverse selection. What is each one, and what is the key difference between them?
+Model: How do healthcare systems differ in who pays? Single-payer systems fund care through taxes, others rely on insurers or mixes. Why can voluntary health insurance unravel? Sick people buy more insurance than healthy ones, pushing premiums up and driving the healthy out.
+
+Type: explain
+Q: Compare Fee for service vs capitation and Emergency room economics. What is each one, and what is the key difference between them?
+Model: How do payment methods shape care? Fee-for-service pays per procedure and rewards volume, capitation pays per patient and rewards efficiency. Why are emergency visits costly? ERs maintain 24/7 capacity and must treat everyone regardless of ability to pay.

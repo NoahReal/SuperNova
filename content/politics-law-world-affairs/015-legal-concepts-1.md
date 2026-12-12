@@ -30,40 +30,48 @@ Habeas corpus: Right to challenge unlawful detention.
 ## Questions
 
 Type: short
-Q: Which legal concept fits this description: Everyone, including government, is subject to the law.
+Q: Everyone, including government, is subject to the law. Which legal concept is this?
 A: Rule of law
 Choices: Common law vs civil law ; Agency
 
 Type: short
-Q: Which legal concept fits this description: Judge-made precedent (Canada outside Quebec, UK, US) vs codified law (Quebec, France, most of Europe).
+Q: Judge-made precedent (Canada outside Quebec, UK, US) vs codified law (Quebec, France, most of Europe). Which legal concept is this?
 A: Common law vs civil law
 Choices: Habeas corpus ; Tort
 
 Type: short
-Q: Which legal concept fits this description: Courts follow precedent from higher courts.
+Q: Courts follow precedent from higher courts. Which legal concept is this?
 A: Stare decisis
 Choices: Jurisdiction ; International law
 
 Type: short
-Q: Which legal concept fits this description: Crimes prosecuted by the state vs disputes between private parties.
+Q: Crimes prosecuted by the state vs disputes between private parties. Which legal concept is this?
 A: Criminal vs civil law
 Choices: Habeas corpus ; Stare decisis
 
 Type: short
-Q: Which legal concept fits this description: "Beyond a reasonable doubt" in criminal cases, "balance of probabilities" in civil cases.
+Q: "Beyond a reasonable doubt" in criminal cases, "balance of probabilities" in civil cases. Which legal concept is this?
 A: Burden of proof
 Choices: Habeas corpus ; Stare decisis
 
 Type: short
-Q: Which legal concept fits this description: Accused are innocent until proven guilty.
+Q: Accused are innocent until proven guilty. Which legal concept is this?
 A: Presumption of innocence
 Choices: Stare decisis ; Rule of law
 
 Type: short
-Q: Which legal concept fits this description: Right to challenge unlawful detention.
+Q: Right to challenge unlawful detention. Which legal concept is this?
 A: Habeas corpus
 Choices: Stare decisis ; Presumption of innocence
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rule of law, Common law vs civil law, Stare decisis, Criminal vs civil law).
 Model: Rule of law: Everyone, including government, is subject to the law. Common law vs civil law: Judge-made precedent (Canada outside Quebec, UK, US) vs codified law (Quebec, France, most of Europe). Stare decisis: Courts follow precedent from higher courts.
+
+Type: explain
+Q: Compare Rule of law and Common law vs civil law. What is each one, and what is the key difference between them?
+Model: Rule of law: Everyone, including government, is subject to the law. Common law vs civil law: Judge-made precedent (Canada outside Quebec, UK, US) vs codified law (Quebec, France, most of Europe).
+
+Type: explain
+Q: Compare Stare decisis and Criminal vs civil law. What is each one, and what is the key difference between them?
+Model: Stare decisis: Courts follow precedent from higher courts. Criminal vs civil law: Crimes prosecuted by the state vs disputes between private parties.

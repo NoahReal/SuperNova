@@ -309,3 +309,11 @@ Why: A large granite tomb in Ba Dinh Square. It stands in Hanoi, Vietnam (21°N,
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fushimi Inari Shrine, Fushimi Inari Shrine: what it is, Kinkaku-ji, Kinkaku-ji: what it is).
 Model: In which city would you find Fushimi Inari Shrine? Kyoto, Japan. What is Fushimi Inari Shrine, and why is it famous? Thousands of red torii gates up a mountain. It is in Kyoto. In which city would you find Kinkaku-ji? Kyoto, Japan.
+
+Type: explain
+Q: Compare Fushimi Inari Shrine and Fushimi Inari Shrine: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Fushimi Inari Shrine? Kyoto, Japan. What is Fushimi Inari Shrine, and why is it famous? Thousands of red torii gates up a mountain. It is in Kyoto.
+
+Type: explain
+Q: Compare Kinkaku-ji and Kinkaku-ji: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Kinkaku-ji? Kyoto, Japan. What is Kinkaku-ji, and why is it famous? The Golden Pavilion. It is in Kyoto.

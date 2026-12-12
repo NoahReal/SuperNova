@@ -106,3 +106,11 @@ Why: Avoid sparks near the battery. Let it run before disconnecting.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Winter tires, Wiper blades, Engine air filter, Spark plugs).
 Model: Why use winter tires? Soft rubber grips in cold temperatures below about 7 C. When replace wiper blades? When they streak or squeak, about once a year. What does an air filter do? It stops dirt from entering the engine.
+
+Type: explain
+Q: Compare Winter tires and Wiper blades. What is each one, and what is the key difference between them?
+Model: Why use winter tires? Soft rubber grips in cold temperatures below about 7 C. When replace wiper blades? When they streak or squeak, about once a year.
+
+Type: explain
+Q: Compare Engine air filter and Spark plugs. What is each one, and what is the key difference between them?
+Model: What does an air filter do? It stops dirt from entering the engine. What do spark plugs do? They ignite the fuel mix in a petrol engine.

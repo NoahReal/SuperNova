@@ -97,3 +97,11 @@ Why: Jerusalem sits with a historic old town and near mountains, at about 31.8°
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tehran, Isfahan, Shiraz, Jerusalem).
 Model: Where is Tehran, and what is it best known for? Iran. A vast capital under the Alborz mountains. Where is Isfahan, and what is it best known for? Iran. Half the world, with grand squares and blue-tiled mosques. Where is Shiraz, and what is it best known for? Iran. The city of poets, gardens and nearby Persepolis.
+
+Type: explain
+Q: Compare Tehran and Isfahan. What is each one, and what is the key difference between them?
+Model: Where is Tehran, and what is it best known for? Iran. A vast capital under the Alborz mountains. Where is Isfahan, and what is it best known for? Iran. Half the world, with grand squares and blue-tiled mosques.
+
+Type: explain
+Q: Compare Shiraz and Jerusalem. What is each one, and what is the key difference between them?
+Model: Where is Shiraz, and what is it best known for? Iran. The city of poets, gardens and nearby Persepolis. Where is Jerusalem, and what is it best known for? Israel. Sacred to three faiths, with the Western Wall, the Dome of the Rock and the Holy Sepulchre.

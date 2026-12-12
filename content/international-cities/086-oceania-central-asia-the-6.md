@@ -97,3 +97,11 @@ Why: Almaty sits near mountains, at about 43.25°N, 76.95°E. Place it on the ma
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tashkent, Samarkand, Bukhara, Almaty).
 Model: Where is Tashkent, and what is it best known for? Uzbekistan. The Silk Road capital rebuilt after a 1966 earthquake. Where is Samarkand, and what is it best known for? Uzbekistan. Registan Square's blue domes, a Silk Road jewel. Where is Bukhara, and what is it best known for? Uzbekistan. A medieval trading city with minarets.
+
+Type: explain
+Q: Compare Tashkent and Samarkand. What is each one, and what is the key difference between them?
+Model: Where is Tashkent, and what is it best known for? Uzbekistan. The Silk Road capital rebuilt after a 1966 earthquake. Where is Samarkand, and what is it best known for? Uzbekistan. Registan Square's blue domes, a Silk Road jewel.
+
+Type: explain
+Q: Compare Bukhara and Almaty. What is each one, and what is the key difference between them?
+Model: Where is Bukhara, and what is it best known for? Uzbekistan. A medieval trading city with minarets. Where is Almaty, and what is it best known for? Kazakhstan. A former capital below the snow-capped Tian Shan mountains.

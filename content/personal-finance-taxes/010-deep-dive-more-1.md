@@ -106,3 +106,11 @@ Why: Insurance may be avoided. Using all savings.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Budget, Pay yourself first, Net worth, Credit utilization).
 Model: What is the 50/30/20 rule? About 50% needs, 30% wants and 20% savings and debt. What does pay yourself first mean? Saving before spending. How is net worth calculated? Assets minus liabilities.
+
+Type: explain
+Q: Compare Budget and Pay yourself first. What is each one, and what is the key difference between them?
+Model: What is the 50/30/20 rule? About 50% needs, 30% wants and 20% savings and debt. What does pay yourself first mean? Saving before spending.
+
+Type: explain
+Q: Compare Net worth and Credit utilization. What is each one, and what is the key difference between them?
+Model: How is net worth calculated? Assets minus liabilities. What is credit utilization? The share of available credit you use.

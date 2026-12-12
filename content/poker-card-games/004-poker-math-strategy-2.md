@@ -92,3 +92,11 @@ Why: Losses trigger risky plays to chase back losses. Taking breaks, stop-loss l
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Expected value, Fold equity, Bluffing frequency, GTO vs exploitative).
 Model: What does +EV mean? An action with positive expected value profits on average over many repetitions. What is fold equity? The extra value a bet gains from the chance that opponents fold. How often should you bluff? Often enough that your opponent is indifferent between calling and folding, for a pot-sized bet about 1 bluff for every 2 value bets.
+
+Type: explain
+Q: Compare Expected value and Fold equity. What is each one, and what is the key difference between them?
+Model: What does +EV mean? An action with positive expected value profits on average over many repetitions. What is fold equity? The extra value a bet gains from the chance that opponents fold.
+
+Type: explain
+Q: Compare Bluffing frequency and GTO vs exploitative. What is each one, and what is the key difference between them?
+Model: How often should you bluff? Often enough that your opponent is indifferent between calling and folding, for a pot-sized bet about 1 bluff for every 2 value bets. What is the difference between GTO and exploitative poker? GTO play is unexploitable but earns only against mistakes, exploitative play deviates to punish opponents' specific errors.

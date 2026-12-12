@@ -106,3 +106,11 @@ Why: Inflation lowers it. Nominal income can rise while purchasing power falls.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Exchange rate, Weaker Canadian dollar, Stronger dollar and travel, Exporters and the dollar).
 Model: What is an exchange rate? The price of one currency in terms of another. What happens to imported goods when the Canadian dollar weakens? They get more expensive in Canadian dollars. Why does a weaker CAD make US travel pricier? You need more Canadian dollars to get the same US dollars.
+
+Type: explain
+Q: Compare Exchange rate and Weaker Canadian dollar. What is each one, and what is the key difference between them?
+Model: What is an exchange rate? The price of one currency in terms of another. What happens to imported goods when the Canadian dollar weakens? They get more expensive in Canadian dollars.
+
+Type: explain
+Q: Compare Stronger dollar and travel and Exporters and the dollar. What is each one, and what is the key difference between them?
+Model: Why does a weaker CAD make US travel pricier? You need more Canadian dollars to get the same US dollars. Who benefits when the Canadian dollar falls? Exporters, since their goods become cheaper abroad and USD revenue converts into more CAD.

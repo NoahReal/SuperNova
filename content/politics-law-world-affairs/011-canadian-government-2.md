@@ -29,35 +29,43 @@ Political parties: Liberal, Conservative, Bloc Québécois, NDP, Green.
 ## Questions
 
 Type: short
-Q: Which canadian government fits this description: Patriated the Constitution and added the Charter of Rights and Freedoms.
+Q: Patriated the Constitution and added the Charter of Rights and Freedoms. Which canadian government is this?
 A: Constitution Act, 1982
 Choices: Prime Minister ; Minority government
 
 Type: short
-Q: Which canadian government fits this description: Fundamental freedoms, democratic, mobility, legal and equality rights, language rights.
+Q: Fundamental freedoms, democratic, mobility, legal and equality rights, language rights. Which canadian government is this?
 A: Charter of Rights and Freedoms
 Choices: Section 33 (notwithstanding clause) ; Political parties
 
 Type: short
-Q: Which canadian government fits this description: Lets legislatures override some Charter rights for five years at a time.
+Q: Lets legislatures override some Charter rights for five years at a time. Which canadian government is this?
 A: Section 33 (notwithstanding clause)
 Choices: Supreme Court of Canada ; Constitution Act, 1982
 
 Type: short
-Q: Which canadian government fits this description: Nine justices, three from Quebec, final court of appeal.
+Q: Nine justices, three from Quebec, final court of appeal. Which canadian government is this?
 A: Supreme Court of Canada
 Choices: Cabinet ; Constitution Act, 1982
 
 Type: short
-Q: Which canadian government fits this description: First reading, second reading, committee, report stage, third reading in both houses, then royal assent.
+Q: First reading, second reading, committee, report stage, third reading in both houses, then royal assent. Which canadian government is this?
 A: How a bill becomes law
 Choices: Constitution Act, 1982 ; Responsible government
 
 Type: short
-Q: Which canadian government fits this description: Liberal, Conservative, Bloc Québécois, NDP, Green.
+Q: Liberal, Conservative, Bloc Québécois, NDP, Green. Which canadian government is this?
 A: Political parties
 Choices: Indigenous self-government ; Elections
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Constitution Act, 1982, Charter of Rights and Freedoms, Section 33 (notwithstanding clause), Supreme Court of Canada).
 Model: Constitution Act, 1982: Patriated the Constitution and added the Charter of Rights and Freedoms. Charter of Rights and Freedoms: Fundamental freedoms, democratic, mobility, legal and equality rights, language rights. Section 33 (notwithstanding clause): Lets legislatures override some Charter rights for five years at a time.
+
+Type: explain
+Q: Compare Constitution Act, 1982 and Charter of Rights and Freedoms. What is each one, and what is the key difference between them?
+Model: Constitution Act, 1982: Patriated the Constitution and added the Charter of Rights and Freedoms. Charter of Rights and Freedoms: Fundamental freedoms, democratic, mobility, legal and equality rights, language rights.
+
+Type: explain
+Q: Compare Section 33 (notwithstanding clause) and Supreme Court of Canada. What is each one, and what is the key difference between them?
+Model: Section 33 (notwithstanding clause): Lets legislatures override some Charter rights for five years at a time. Supreme Court of Canada: Nine justices, three from Quebec, final court of appeal.

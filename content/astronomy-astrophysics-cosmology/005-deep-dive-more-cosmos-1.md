@@ -119,3 +119,11 @@ Why: Radial velocity also helps. Biased toward big close-in planets.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stellar lifecycle, Red giant, White dwarf, Black hole).
 Model: What determines a star's fate? Its mass. What happens when a Sun-like star exhausts core hydrogen? It swells into a red giant. What is a white dwarf? The dense core left after a Sun-like star sheds its layers.
+
+Type: explain
+Q: Compare Stellar lifecycle and Red giant. What is each one, and what is the key difference between them?
+Model: What determines a star's fate? Its mass. What happens when a Sun-like star exhausts core hydrogen? It swells into a red giant.
+
+Type: explain
+Q: Compare White dwarf and Black hole. What is each one, and what is the key difference between them?
+Model: What is a white dwarf? The dense core left after a Sun-like star sheds its layers. What defines a black hole? A region where gravity is so strong that not even light can escape.

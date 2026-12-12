@@ -81,3 +81,11 @@ Why: Costs must differ between types. Pure credentialism can waste resources.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mixed strategy, Tragedy of the commons, Auction types, Backward induction).
 Model: Why use a mixed strategy? Randomizing makes you unpredictable when no pure equilibrium exists. What is the tragedy of the commons? Individuals overuse a shared resource, harming everyone. Why does a second-price auction encourage honest bids? Bidding your true value is a dominant strategy since you pay the second-highest bid.
+
+Type: explain
+Q: Compare Mixed strategy and Tragedy of the commons. What is each one, and what is the key difference between them?
+Model: Why use a mixed strategy? Randomizing makes you unpredictable when no pure equilibrium exists. What is the tragedy of the commons? Individuals overuse a shared resource, harming everyone.
+
+Type: explain
+Q: Compare Auction types and Backward induction. What is each one, and what is the key difference between them?
+Model: Why does a second-price auction encourage honest bids? Bidding your true value is a dominant strategy since you pay the second-highest bid. What is backward induction? Solve sequential games by reasoning from the last move back to the first.

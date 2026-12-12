@@ -33,40 +33,48 @@ New Mexico: Southwestern state with strong Hispanic and Native American cultures
 ## Questions
 
 Type: short
-Q: Which countries & region fits this description: Central state with St. Louis's Gateway Arch and Kansas City. Capital is Jefferson City.
+Q: Central state with St. Louis's Gateway Arch and Kansas City. Capital is Jefferson City. Which country or region is this?
 A: Missouri
 Choices: Greenland ; Puerto Rico
 
 Type: short
-Q: Which countries & region fits this description: Big Sky Country with Glacier National Park. Capital is Helena.
+Q: Big Sky Country with Glacier National Park. Capital is Helena. Which country or region is this?
 A: Montana
 Choices: Nova Scotia ; Mississippi
 
 Type: short
-Q: Which countries & region fits this description: Plains state, home of Warren Buffett's Omaha. Capital is Lincoln.
+Q: Plains state, home of Warren Buffett's Omaha. Capital is Lincoln. Which country or region is this?
 A: Nebraska
 Choices: Cuba ; Prince Edward Island
 
 Type: short
-Q: Which countries & region fits this description: Desert state with Las Vegas. Capital is Carson City.
+Q: Desert state with Las Vegas. Capital is Carson City. Which country or region is this?
 A: Nevada
 Choices: Northwest Territories ; Washington
 
 Type: short
-Q: Which countries & region fits this description: New England state with "Live Free or Die" motto and the first presidential primary. Capital is Concord.
+Q: New England state with "Live Free or Die" motto and the first presidential primary. Capital is Concord. Which country or region is this?
 A: New Hampshire
 Choices: Saint Pierre and Miquelon ; Puerto Rico
 
 Type: short
-Q: Which countries & region fits this description: Densely populated state between New York and Philadelphia. Capital is Trenton.
+Q: Densely populated state between New York and Philadelphia. Capital is Trenton. Which country or region is this?
 A: New Jersey
 Choices: Canada ; Massachusetts
 
 Type: short
-Q: Which countries & region fits this description: Southwestern state with strong Hispanic and Native American cultures. Capital is Santa Fe.
+Q: Southwestern state with strong Hispanic and Native American cultures. Capital is Santa Fe. Which country or region is this?
 A: New Mexico
 Choices: Arctic Archipelago ; Alaska
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mississippi, Missouri, Montana, Nebraska).
 Model: Mississippi: Deep South state along the Mississippi River. Capital is Jackson. Missouri: Central state with St. Louis's Gateway Arch and Kansas City. Capital is Jefferson City. Montana: Big Sky Country with Glacier National Park. Capital is Helena.
+
+Type: explain
+Q: Compare Mississippi and Missouri. What is each one, and what is the key difference between them?
+Model: Mississippi: Deep South state along the Mississippi River. Capital is Jackson. Missouri: Central state with St. Louis's Gateway Arch and Kansas City. Capital is Jefferson City.
+
+Type: explain
+Q: Compare Montana and Nebraska. What is each one, and what is the key difference between them?
+Model: Montana: Big Sky Country with Glacier National Park. Capital is Helena. Nebraska: Plains state, home of Warren Buffett's Omaha. Capital is Lincoln.

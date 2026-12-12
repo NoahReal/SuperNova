@@ -31,35 +31,43 @@ Robo-advisors: Automated portfolios (Wealthsimple, Questwealth).
 ## Questions
 
 Type: short
-Q: Which personal finance fits this description: Home loans, Canadian terms usually 5 years within a 25–30 year amortization, minimum down payment 5%.
+Q: Home loans, Canadian terms usually 5 years within a 25–30 year amortization, minimum down payment 5%. Which personal finance is this?
 A: Mortgages
 Choices: Insurance ; TFSA
 
 Type: short
-Q: Which personal finance fits this description: Low-cost ETFs tracking whole markets beat most active managers over time.
+Q: Low-cost ETFs tracking whole markets beat most active managers over time. Which personal finance is this?
 A: Index investing
 Choices: Good vs bad debt ; TFSA
 
 Type: short
-Q: Which personal finance fits this description: Mix of stocks, bonds and cash suited to your age and risk tolerance.
+Q: Mix of stocks, bonds and cash suited to your age and risk tolerance. Which personal finance is this?
 A: Asset allocation
 Choices: Mortgages ; Dollar-cost averaging
 
 Type: short
-Q: Which personal finance fits this description: Investing a fixed amount regularly regardless of price.
+Q: Investing a fixed amount regularly regardless of price. Which personal finance is this?
 A: Dollar-cost averaging
 Choices: Credit score ; RESP
 
 Type: short
-Q: Which personal finance fits this description: Management expense ratio, a 2% fee can cost a third of returns over decades.
+Q: Management expense ratio, a 2% fee can cost a third of returns over decades. Which personal finance is this?
 A: MER / fees
 Choices: Student loans ; Asset allocation
 
 Type: short
-Q: Which personal finance fits this description: Automated portfolios (Wealthsimple, Questwealth).
+Q: Automated portfolios (Wealthsimple, Questwealth). Which personal finance is this?
 A: Robo-advisors
 Choices: RESP ; TFSA
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mortgages, Student loans, Index investing, Asset allocation).
 Model: Mortgages: Home loans, Canadian terms usually 5 years within a 25–30 year amortization, minimum down payment 5%. Student loans: Canada Student Loans are now interest-free federally. Index investing: Low-cost ETFs tracking whole markets beat most active managers over time.
+
+Type: explain
+Q: Compare Mortgages and Student loans. What is each one, and what is the key difference between them?
+Model: Mortgages: Home loans, Canadian terms usually 5 years within a 25–30 year amortization, minimum down payment 5%. Student loans: Canada Student Loans are now interest-free federally.
+
+Type: explain
+Q: Compare Index investing and Asset allocation. What is each one, and what is the key difference between them?
+Model: Index investing: Low-cost ETFs tracking whole markets beat most active managers over time. Asset allocation: Mix of stocks, bonds and cash suited to your age and risk tolerance.

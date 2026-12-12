@@ -117,3 +117,11 @@ Why: Volume. Salary.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (US system, Medicare US, Medicaid, Cost drivers).
 Model: What features the US system? Mixed private insurance and public programs. What is US Medicare? Federal insurance for people 65 and over. What is Medicaid? US public insurance for low-income people.
+
+Type: explain
+Q: Compare US system and Medicare US. What is each one, and what is the key difference between them?
+Model: What features the US system? Mixed private insurance and public programs. What is US Medicare? Federal insurance for people 65 and over.
+
+Type: explain
+Q: Compare Medicaid and Cost drivers. What is each one, and what is the key difference between them?
+Model: What is Medicaid? US public insurance for low-income people. What drives rising health costs? Aging, technology and prices.

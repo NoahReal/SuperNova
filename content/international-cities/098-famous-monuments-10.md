@@ -309,3 +309,16 @@ Why: A basalt arch built in 1924 on the waterfront. It stands in Mumbai, India (
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Apartheid Museum, Apartheid Museum: what it is, Union Buildings, Union Buildings: what it is).
 Model: In which city would you find Apartheid Museum? Johannesburg, South Africa. What is Apartheid Museum, and why is it famous? A museum documenting South Africa's apartheid era. It is in Johannesburg. In which city would you find Union Buildings? Pretoria, South Africa.
+
+Type: explain
+Q: Compare Apartheid Museum and Apartheid Museum: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Apartheid Museum? Johannesburg, South Africa. What is Apartheid Museum, and why is it famous? A museum documenting South Africa's apartheid era. It is in Johannesburg.
+
+Type: explain
+Q: Compare Union Buildings and Union Buildings: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Union Buildings? Pretoria, South Africa. What is Union Buildings, and why is it famous? The seat of the South African government. It is in Pretoria.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Djinguereber Mosque: what it is ; Fort Jesus: what it is ; Taj Mahal: what it is ; Independence Arch: what it is ; Kigali Genocide Memorial: what it is
+Why: Djinguereber Mosque: what it is: 1327. Fort Jesus: what it is: 1593. Taj Mahal: what it is: 1653. Independence Arch: what it is: 1957. Kigali Genocide Memorial: what it is: 1994.

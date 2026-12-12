@@ -118,3 +118,11 @@ Why: Error drives correction. Poor tuning causes oscillation.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Factor of safety, Stress and strain, Tension vs compression, Fatigue failure).
 Model: What is a factor of safety? The ratio of a structure's strength to the expected load. What do stress and strain mean? Stress is force per area, strain is relative deformation. Which materials resist tension or compression? Steel resists tension well, concrete resists compression but cracks in tension.
+
+Type: explain
+Q: Compare Factor of safety and Stress and strain. What is each one, and what is the key difference between them?
+Model: What is a factor of safety? The ratio of a structure's strength to the expected load. What do stress and strain mean? Stress is force per area, strain is relative deformation.
+
+Type: explain
+Q: Compare Tension vs compression and Fatigue failure. What is each one, and what is the key difference between them?
+Model: Which materials resist tension or compression? Steel resists tension well, concrete resists compression but cracks in tension. What is metal fatigue? Cracks grow from repeated loading below yield strength.

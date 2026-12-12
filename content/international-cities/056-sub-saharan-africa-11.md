@@ -116,3 +116,11 @@ Why: Gqeberha sits on a coast, at about 33.95°S, 25.6°E. Place it on the map b
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pretoria, Cape Town, Durban, Stellenbosch).
 Model: Where is Pretoria, and what is it best known for? South Africa. The administrative capital with blooming jacarandas. Where is Cape Town, and what is it best known for? South Africa. Table Mountain, the Cape of Good Hope and vineyards. Where is Durban, and what is it best known for? South Africa. Indian Ocean beaches and the largest African port.
+
+Type: explain
+Q: Compare Pretoria and Cape Town. What is each one, and what is the key difference between them?
+Model: Where is Pretoria, and what is it best known for? South Africa. The administrative capital with blooming jacarandas. Where is Cape Town, and what is it best known for? South Africa. Table Mountain, the Cape of Good Hope and vineyards.
+
+Type: explain
+Q: Compare Durban and Stellenbosch. What is each one, and what is the key difference between them?
+Model: Where is Durban, and what is it best known for? South Africa. Indian Ocean beaches and the largest African port. Where is Stellenbosch, and what is it best known for? South Africa. Cape Dutch architecture and wine estates.

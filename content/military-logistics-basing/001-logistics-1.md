@@ -82,3 +82,11 @@ Why: Industrial capacity cannot ramp quickly because production lines and materi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tooth-to-tail, Supply lines, Railheads and ports, Strategic airlift).
 Model: What is the tooth-to-tail ratio? It is the number of support personnel needed per frontline combatant, often many times higher. Why do advancing armies lose strength as they go deeper? Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo. Why do offensives often halt at rail or port limits? Rail and ports move bulk supplies far more efficiently than trucks.
+
+Type: explain
+Q: Compare Tooth-to-tail and Supply lines. What is each one, and what is the key difference between them?
+Model: What is the tooth-to-tail ratio? It is the number of support personnel needed per frontline combatant, often many times higher. Why do advancing armies lose strength as they go deeper? Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo.
+
+Type: explain
+Q: Compare Railheads and ports and Strategic airlift. What is each one, and what is the key difference between them?
+Model: Why do offensives often halt at rail or port limits? Rail and ports move bulk supplies far more efficiently than trucks. Why is airlift limited for large operations? Aircraft carry tiny fractions of the tonnage ships do.

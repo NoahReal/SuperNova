@@ -28,35 +28,43 @@ Welterweight: 147 lb boxing; 170 lb MMA.
 ## Questions
 
 Type: short
-Q: Which weight classe fits this description: Women's division in the UFC.
+Q: Women's division in the UFC. Which weight classe is this?
 A: Strawweight
 Choices: Lightweight ; Heavyweight
 
 Type: short
-Q: Which weight classe fits this description: Smallest men's UFC division.
+Q: Smallest men's UFC division. Which weight classe is this?
 A: Flyweight
 Choices: Bantamweight ; Super middleweight
 
 Type: short
-Q: Which weight classe fits this description: 118 lb boxing, 135 lb MMA
+Q: 118 lb boxing, 135 lb MMA. Which weight classe is this?
 A: Bantamweight
 Choices: Featherweight ; Strawweight
 
 Type: short
-Q: Which weight classe fits this description: 126 lb boxing, 145 lb MMA
+Q: 126 lb boxing, 145 lb MMA. Which weight classe is this?
 A: Featherweight
 Choices: Bantamweight ; Light heavyweight
 
 Type: short
-Q: Which weight classe fits this description: Often the deepest UFC division.
+Q: Often the deepest UFC division. Which weight classe is this?
 A: Lightweight
 Choices: Welterweight ; Light heavyweight
 
 Type: short
-Q: Which weight classe fits this description: 147 lb boxing, 170 lb MMA
+Q: 147 lb boxing, 170 lb MMA. Which weight classe is this?
 A: Welterweight
 Choices: Bantamweight ; Strawweight
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Strawweight, Flyweight, Bantamweight, Featherweight).
 Model: Strawweight: Women's division in the UFC. Flyweight: Smallest men's UFC division. Bantamweight: 118 lb boxing, 135 lb MMA.
+
+Type: explain
+Q: Compare Strawweight and Flyweight. What is each one, and what is the key difference between them?
+Model: Strawweight: Women's division in the UFC. Flyweight: Smallest men's UFC division.
+
+Type: explain
+Q: Compare Bantamweight and Featherweight. What is each one, and what is the key difference between them?
+Model: Bantamweight: 118 lb boxing, 135 lb MMA. Featherweight: 126 lb boxing, 145 lb MMA.

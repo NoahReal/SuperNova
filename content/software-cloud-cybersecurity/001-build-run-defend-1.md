@@ -106,3 +106,11 @@ Why: Speed and cost fall. Stale data and invalidation are hard.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Big-O in practice, Database indexing, SQL vs NoSQL, ACID).
 Model: Why does algorithm complexity matter? Slow algorithms break at scale even if fine on small data. What does a database index do? It speeds lookups by keeping a sorted structure of key values. When pick SQL over NoSQL? When data is structured with relationships and needs transactions.
+
+Type: explain
+Q: Compare Big-O in practice and Database indexing. What is each one, and what is the key difference between them?
+Model: Why does algorithm complexity matter? Slow algorithms break at scale even if fine on small data. What does a database index do? It speeds lookups by keeping a sorted structure of key values.
+
+Type: explain
+Q: Compare SQL vs NoSQL and ACID. What is each one, and what is the key difference between them?
+Model: When pick SQL over NoSQL? When data is structured with relationships and needs transactions. What does ACID guarantee? Atomicity, consistency, isolation and durability for transactions.

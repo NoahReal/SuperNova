@@ -119,3 +119,11 @@ Why: Check yearly. Never.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Oil change, Tire pressure, Tread, Rotation).
 Model: Why change engine oil? It lubricates and cleans, old oil degrades. Why check tyre pressure? Wrong pressure hurts safety, wear and fuel economy. How can you check tyre tread? With a tread gauge or coin.
+
+Type: explain
+Q: Compare Oil change and Tire pressure. What is each one, and what is the key difference between them?
+Model: Why change engine oil? It lubricates and cleans, old oil degrades. Why check tyre pressure? Wrong pressure hurts safety, wear and fuel economy.
+
+Type: explain
+Q: Compare Tread and Rotation. What is each one, and what is the key difference between them?
+Model: How can you check tyre tread? With a tread gauge or coin. Why rotate tyres? It evens out wear.

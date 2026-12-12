@@ -118,3 +118,11 @@ Why: Partitions force a choice. Real systems tune trade-offs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (CPU cycle, Memory hierarchy, Operating system, Process vs thread).
 Model: What is the fetch-decode-execute cycle? The CPU fetches an instruction, decodes it and executes it, repeatedly. Why do computers have caches? Fast small memory near the CPU hides the slowness of main memory. What does an operating system do? Manages hardware, memory, processes and files for programs.
+
+Type: explain
+Q: Compare CPU cycle and Memory hierarchy. What is each one, and what is the key difference between them?
+Model: What is the fetch-decode-execute cycle? The CPU fetches an instruction, decodes it and executes it, repeatedly. Why do computers have caches? Fast small memory near the CPU hides the slowness of main memory.
+
+Type: explain
+Q: Compare Operating system and Process vs thread. What is each one, and what is the key difference between them?
+Model: What does an operating system do? Manages hardware, memory, processes and files for programs. How do processes and threads differ? Processes have separate memory, threads share memory within a process.

@@ -119,3 +119,11 @@ Why: Desk workers risk back and neck pain. Ignoring it until pain appears.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Iron, Eating disorders, Body image, Healthy relationships).
 Model: What does iron do? It helps blood carry oxygen. Are eating disorders only about food? No, they are serious mental health conditions needing professional care. How can social media affect body image? Comparison to edited images can harm self-esteem.
+
+Type: explain
+Q: Compare Iron and Eating disorders. What is each one, and what is the key difference between them?
+Model: What does iron do? It helps blood carry oxygen. Are eating disorders only about food? No, they are serious mental health conditions needing professional care.
+
+Type: explain
+Q: Compare Body image and Healthy relationships. What is each one, and what is the key difference between them?
+Model: How can social media affect body image? Comparison to edited images can harm self-esteem. What marks a healthy relationship? Respect, honesty, consent and communication.

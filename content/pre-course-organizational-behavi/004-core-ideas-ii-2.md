@@ -107,3 +107,11 @@ Why: Conflict in storming is normal, not a sign of failure. Expecting teams to s
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Motivation: Maslow, Herzberg, Expectancy theory, Equity theory).
 Model: What does Maslow's hierarchy claim? Needs ascend from physiological to safety, belonging, esteem and self-actualization. What is Herzberg's two-factor theory? Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction. What are the three links in expectancy theory? Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence).
+
+Type: explain
+Q: Compare Motivation: Maslow and Herzberg. What is each one, and what is the key difference between them?
+Model: What does Maslow's hierarchy claim? Needs ascend from physiological to safety, belonging, esteem and self-actualization. What is Herzberg's two-factor theory? Hygiene factors prevent dissatisfaction, while motivators like achievement and recognition create satisfaction.
+
+Type: explain
+Q: Compare Expectancy theory and Equity theory. What is each one, and what is the key difference between them?
+Model: What are the three links in expectancy theory? Effort leads to performance (expectancy), performance leads to reward (instrumentality) and the reward is valued (valence). What does equity theory predict? People compare their input-to-outcome ratio with others and act to restore balance if it feels unfair.

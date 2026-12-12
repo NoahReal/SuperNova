@@ -93,3 +93,11 @@ Why: Example: I caught a cold. Also come down with.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fierce competition, Vested interest, Burning issue, Bitter disappointment).
 Model: Which adjective collocates with “competition”: fierce or hard? Fierce. Which adjective collocates with “interest” to mean a personal stake: vested or paid? Vested. Which adjective collocates with “issue” to mean urgent: burning or hot? Burning.
+
+Type: explain
+Q: Compare Fierce competition and Vested interest. What is each one, and what is the key difference between them?
+Model: Which adjective collocates with “competition”: fierce or hard? Fierce. Which adjective collocates with “interest” to mean a personal stake: vested or paid? Vested.
+
+Type: explain
+Q: Compare Burning issue and Bitter disappointment. What is each one, and what is the key difference between them?
+Model: Which adjective collocates with “issue” to mean urgent: burning or hot? Burning. Which adjective collocates with “disappointment”: bitter or sour? Bitter.

@@ -117,3 +117,11 @@ Why: Inspect means look into. Using speak.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (tele, micro, macro, anthrop).
 Model: What does tele mean? Far. What does micro mean? Small. What does macro mean? Large.
+
+Type: explain
+Q: Compare tele and micro. What is each one, and what is the key difference between them?
+Model: What does tele mean? Far. What does micro mean? Small.
+
+Type: explain
+Q: Compare macro and anthrop. What is each one, and what is the key difference between them?
+Model: What does macro mean? Large. What does anthrop mean? Human.

@@ -82,3 +82,11 @@ Why: Mongols used terror and siege engineers to break walled cities. Destroyed i
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Achaemenid Persia, Royal Road, Parthians and Sasanians, Silk Road cities).
 Model: How did Cyrus and Darius run the Persian Empire? By satraps (provincial governors), a royal road, standard coinage and tolerance of local customs. What was the Royal Road? A Persian highway of about 2,700 km from Sardis to Susa with relay stations for fast messages. Why did Rome fight Parthia and Sasanian Persia for centuries? They controlled the eastern end of the Silk Road and the Mesopotamian borderlands.
+
+Type: explain
+Q: Compare Achaemenid Persia and Royal Road. What is each one, and what is the key difference between them?
+Model: How did Cyrus and Darius run the Persian Empire? By satraps (provincial governors), a royal road, standard coinage and tolerance of local customs. What was the Royal Road? A Persian highway of about 2,700 km from Sardis to Susa with relay stations for fast messages.
+
+Type: explain
+Q: Compare Parthians and Sasanians and Silk Road cities. What is each one, and what is the key difference between them?
+Model: Why did Rome fight Parthia and Sasanian Persia for centuries? They controlled the eastern end of the Silk Road and the Mesopotamian borderlands. What role did Samarkand and Bukhara play? They were oases and trade hubs where merchants swapped goods and ideas across Eurasia.

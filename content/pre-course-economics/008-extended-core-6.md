@@ -119,3 +119,11 @@ Why: Policy tries to fix them. Blaming one cause.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fiscal stimulus, Automatic stabilizers, Crowding out, Trade gains).
 Model: What does fiscal stimulus do? Raises spending or cuts taxes to lift demand. What are automatic stabilizers? Programs like unemployment insurance that expand in downturns without new laws. What is crowding out? Government borrowing raising interest rates and reducing private investment.
+
+Type: explain
+Q: Compare Fiscal stimulus and Automatic stabilizers. What is each one, and what is the key difference between them?
+Model: What does fiscal stimulus do? Raises spending or cuts taxes to lift demand. What are automatic stabilizers? Programs like unemployment insurance that expand in downturns without new laws.
+
+Type: explain
+Q: Compare Crowding out and Trade gains. What is each one, and what is the key difference between them?
+Model: What is crowding out? Government borrowing raising interest rates and reducing private investment. Why do countries gain from trade? Specialization and larger markets raise efficiency.

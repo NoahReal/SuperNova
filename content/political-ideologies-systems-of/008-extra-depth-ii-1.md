@@ -118,3 +118,11 @@ Why: Free markets. Welfare.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Liberalism, Conservatism, Socialism, Communism).
 Model: What does classical liberalism stress? Individual rights, limited government and free markets. What does conservatism value? Tradition, order and gradual change. What does socialism advocate? Collective or public ownership and greater equality.
+
+Type: explain
+Q: Compare Liberalism and Conservatism. What is each one, and what is the key difference between them?
+Model: What does classical liberalism stress? Individual rights, limited government and free markets. What does conservatism value? Tradition, order and gradual change.
+
+Type: explain
+Q: Compare Socialism and Communism. What is each one, and what is the key difference between them?
+Model: What does socialism advocate? Collective or public ownership and greater equality. What is Marxist communism's goal? A classless society with common ownership.

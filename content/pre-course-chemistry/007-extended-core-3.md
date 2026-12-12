@@ -119,3 +119,11 @@ Why: It links gas properties. Using Celsius.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Metallic bonding, Intermolecular forces, Polarity, Solubility).
 Model: What is metallic bonding? A lattice of ions in a sea of delocalized electrons. What is hydrogen bonding? A strong attraction involving hydrogen bonded to N, O or F. Why is water polar? Oxygen pulls electrons more, creating partial charges.
+
+Type: explain
+Q: Compare Metallic bonding and Intermolecular forces. What is each one, and what is the key difference between them?
+Model: What is metallic bonding? A lattice of ions in a sea of delocalized electrons. What is hydrogen bonding? A strong attraction involving hydrogen bonded to N, O or F.
+
+Type: explain
+Q: Compare Polarity and Solubility. What is each one, and what is the key difference between them?
+Model: Why is water polar? Oxygen pulls electrons more, creating partial charges. What does like dissolves like mean? Polar substances dissolve polar ones, nonpolar dissolve nonpolar.

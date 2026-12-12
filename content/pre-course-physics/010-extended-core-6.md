@@ -119,3 +119,11 @@ Why: Sirens show it. Saying the source changes pitch.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Magnetism, Induction, Waves, Frequency).
 Model: What creates a magnetic field? Moving electric charge. What does Faraday's law describe? Changing magnetic flux induces voltage. What is the difference between transverse and longitudinal waves? Transverse oscillate perpendicular to travel, longitudinal oscillate along it.
+
+Type: explain
+Q: Compare Magnetism and Induction. What is each one, and what is the key difference between them?
+Model: What creates a magnetic field? Moving electric charge. What does Faraday's law describe? Changing magnetic flux induces voltage.
+
+Type: explain
+Q: Compare Waves and Frequency. What is each one, and what is the key difference between them?
+Model: What is the difference between transverse and longitudinal waves? Transverse oscillate perpendicular to travel, longitudinal oscillate along it. What is frequency? Cycles per second, in hertz.

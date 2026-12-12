@@ -117,3 +117,11 @@ Why: Perimeter control. Encrypts.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ransomware, Zero day, SQL injection, XSS).
 Model: What is ransomware? Malware encrypting files for payment. What is a zero-day? A flaw unknown to the vendor. What is SQL injection? Inserting malicious queries through input.
+
+Type: explain
+Q: Compare Ransomware and Zero day. What is each one, and what is the key difference between them?
+Model: What is ransomware? Malware encrypting files for payment. What is a zero-day? A flaw unknown to the vendor.
+
+Type: explain
+Q: Compare SQL injection and XSS. What is each one, and what is the key difference between them?
+Model: What is SQL injection? Inserting malicious queries through input. What is cross-site scripting? Injecting scripts into pages other users view.

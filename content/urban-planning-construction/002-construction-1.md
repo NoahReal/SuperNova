@@ -82,3 +82,11 @@ Why: Bearing capacity depends on soil type and water. Unexpected soil conditions
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Why building costs keep rising, Reinforced concrete, Load paths, Critical path).
 Model: Why has construction productivity lagged other industries? Projects are bespoke, fragmented and heavily regulated, limiting standardisation. Why combine concrete with steel? Concrete resists compression while steel resists tension. How does a building stay up? Loads travel through floors, beams and columns down to the foundation.
+
+Type: explain
+Q: Compare Why building costs keep rising and Reinforced concrete. What is each one, and what is the key difference between them?
+Model: Why has construction productivity lagged other industries? Projects are bespoke, fragmented and heavily regulated, limiting standardisation. Why combine concrete with steel? Concrete resists compression while steel resists tension.
+
+Type: explain
+Q: Compare Load paths and Critical path. What is each one, and what is the key difference between them?
+Model: How does a building stay up? Loads travel through floors, beams and columns down to the foundation. Why do projects slip even when most tasks are on time? The longest chain of dependent tasks sets the finish date, so delay on it delays everything.

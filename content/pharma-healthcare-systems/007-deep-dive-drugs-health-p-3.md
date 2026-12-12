@@ -105,3 +105,11 @@ Why: Training capacity is capped. Importing staff harms poorer countries.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Preventive care economics, Hospital pricing, Biotech funding, Orphan drug incentives).
 Model: Why is preventive care not always cost-saving? Many screenings cost more than treating the few who get sick. Why are hospital prices opaque? Charges vary by payer and are negotiated confidentially. How do biotech start-ups usually fund themselves? Venture capital and public markets before any revenue.
+
+Type: explain
+Q: Compare Preventive care economics and Hospital pricing. What is each one, and what is the key difference between them?
+Model: Why is preventive care not always cost-saving? Many screenings cost more than treating the few who get sick. Why are hospital prices opaque? Charges vary by payer and are negotiated confidentially.
+
+Type: explain
+Q: Compare Biotech funding and Orphan drug incentives. What is each one, and what is the key difference between them?
+Model: How do biotech start-ups usually fund themselves? Venture capital and public markets before any revenue. What incentives encourage orphan drug development? Market exclusivity, tax credits and fee waivers.

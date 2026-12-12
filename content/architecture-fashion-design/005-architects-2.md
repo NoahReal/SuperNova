@@ -31,40 +31,48 @@ Moshe Safdie: Habitat 67; Marina Bay Sands; National Gallery of Canada.
 ## Questions
 
 Type: short
-Q: Which architect fits this description: Fallingwater, Guggenheim New York, organic architecture.
+Q: Fallingwater, Guggenheim New York, organic architecture. Which architect is this?
 A: Frank Lloyd Wright
 Choices: I. M. Pei ; Zaha Hadid
 
 Type: short
-Q: Which architect fits this description: Villa Savoye, modernist pioneer.
+Q: Villa Savoye, modernist pioneer. Which architect is this?
 A: Le Corbusier
 Choices: Andrea Palladio ; Ludwig Mies van der Rohe
 
 Type: short
-Q: Which architect fits this description: "Less is more", Seagram Building, Toronto-Dominion Centre.
+Q: "Less is more", Seagram Building, Toronto-Dominion Centre. Which architect is this?
 A: Ludwig Mies van der Rohe
 Choices: Le Corbusier ; Andrea Palladio
 
 Type: short
-Q: Which architect fits this description: Founded the Bauhaus.
+Q: Founded the Bauhaus. Which architect is this?
 A: Walter Gropius
 Choices: Zaha Hadid ; Vitruvius
 
 Type: short
-Q: Which architect fits this description: Louvre glass pyramid.
+Q: Louvre glass pyramid. Which architect is this?
 A: I. M. Pei
 Choices: Norman Foster ; Le Corbusier
 
 Type: short
-Q: Which architect fits this description: Museum of Anthropology (UBC), Robson Square.
+Q: Museum of Anthropology (UBC), Robson Square. Which architect is this?
 A: Arthur Erickson
 Choices: Ludwig Mies van der Rohe ; Filippo Brunelleschi
 
 Type: short
-Q: Which architect fits this description: Habitat 67, Marina Bay Sands, National Gallery of Canada.
+Q: Habitat 67, Marina Bay Sands, National Gallery of Canada. Which architect is this?
 A: Moshe Safdie
 Choices: Arthur Erickson ; Frank Lloyd Wright
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Frank Lloyd Wright, Le Corbusier, Ludwig Mies van der Rohe, Walter Gropius).
 Model: Frank Lloyd Wright: Fallingwater, Guggenheim New York, organic architecture. Le Corbusier: Villa Savoye, modernist pioneer. Ludwig Mies van der Rohe: "Less is more", Seagram Building, Toronto-Dominion Centre.
+
+Type: explain
+Q: Compare Frank Lloyd Wright and Le Corbusier. What is each one, and what is the key difference between them?
+Model: Frank Lloyd Wright: Fallingwater, Guggenheim New York, organic architecture. Le Corbusier: Villa Savoye, modernist pioneer.
+
+Type: explain
+Q: Compare Ludwig Mies van der Rohe and Walter Gropius. What is each one, and what is the key difference between them?
+Model: Ludwig Mies van der Rohe: "Less is more", Seagram Building, Toronto-Dominion Centre. Walter Gropius: Founded the Bauhaus.

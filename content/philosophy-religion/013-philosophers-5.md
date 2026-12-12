@@ -33,45 +33,53 @@ Francis Bacon: Scientific method based on observation; "knowledge is power.".
 ## Questions
 
 Type: short
-Q: Which philosopher fits this description: Ontological argument for God's existence.
+Q: Ontological argument for God's existence. Which philosopher is this?
 A: Anselm of Canterbury
 Choices: Epicurus ; Michel de Montaigne
 
 Type: short
-Q: Which philosopher fits this description: Summa Theologica, Five Ways to prove God, joined Aristotle and Christianity.
+Q: Summa Theologica, Five Ways to prove God, joined Aristotle and Christianity. Which philosopher is this?
 A: Thomas Aquinas
 Choices: Sun Tzu ; John Rawls
 
 Type: short
-Q: Which philosopher fits this description: Ockham's razor: don't multiply entities beyond necessity.
+Q: Ockham's razor: don't multiply entities beyond necessity. Which philosopher is this?
 A: William of Ockham
 Choices: John Rawls ; Simone de Beauvoir
 
 Type: short
-Q: Which philosopher fits this description: The Prince: rulers must be willing to be feared, "ends justify the means" is a popular summary.
+Q: The Prince: rulers must be willing to be feared, "ends justify the means" is a popular summary. Which philosopher is this?
 A: Niccolò Machiavelli
 Choices: René Descartes ; Bertrand Russell
 
 Type: short
-Q: Which philosopher fits this description: Utopia, an imagined ideal society.
+Q: Utopia, an imagined ideal society. Which philosopher is this?
 A: Thomas More
 Choices: Jacques Derrida ; Adam Smith
 
 Type: short
-Q: Which philosopher fits this description: In Praise of Folly, critic of Church corruption.
+Q: In Praise of Folly, critic of Church corruption. Which philosopher is this?
 A: Erasmus
 Choices: Pythagoras ; Edmund Husserl
 
 Type: short
-Q: Which philosopher fits this description: Invented the personal essay: "What do I know?"
+Q: Invented the personal essay: "What do I know?" Which philosopher is this?
 A: Michel de Montaigne
 Choices: Charles Taylor ; Laozi
 
 Type: short
-Q: Which philosopher fits this description: Scientific method based on observation, "knowledge is power."
+Q: Scientific method based on observation, "knowledge is power." Which philosopher is this?
 A: Francis Bacon
 Choices: Gottlob Frege ; Adi Shankara
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anselm of Canterbury, Thomas Aquinas, William of Ockham, Niccolò Machiavelli).
 Model: Anselm of Canterbury: Ontological argument for God's existence. Thomas Aquinas: Summa Theologica, Five Ways to prove God, joined Aristotle and Christianity. William of Ockham: Ockham's razor: don't multiply entities beyond necessity.
+
+Type: explain
+Q: Compare Anselm of Canterbury and Thomas Aquinas. What is each one, and what is the key difference between them?
+Model: Anselm of Canterbury: Ontological argument for God's existence. Thomas Aquinas: Summa Theologica, Five Ways to prove God, joined Aristotle and Christianity.
+
+Type: explain
+Q: Compare William of Ockham and Niccolò Machiavelli. What is each one, and what is the key difference between them?
+Model: William of Ockham: Ockham's razor: don't multiply entities beyond necessity. Niccolò Machiavelli: The Prince: rulers must be willing to be feared, "ends justify the means" is a popular summary.

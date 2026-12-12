@@ -104,3 +104,11 @@ Why: Context matters more than abstract rules. Risk of favoring those close to u
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Medical ethics, Business ethics, Animal ethics, Whistleblowing (deep dive)).
 Model: What are the four principles of medical ethics? Autonomy, beneficence, non-maleficence and justice. What is stakeholder theory? Firms should consider employees, customers and communities, not only shareholders. What is Peter Singer's argument? Equal consideration of interests means animal suffering counts.
+
+Type: explain
+Q: Compare Medical ethics and Business ethics. What is each one, and what is the key difference between them?
+Model: What are the four principles of medical ethics? Autonomy, beneficence, non-maleficence and justice. What is stakeholder theory? Firms should consider employees, customers and communities, not only shareholders.
+
+Type: explain
+Q: Compare Animal ethics and Whistleblowing (deep dive). What is each one, and what is the key difference between them?
+Model: What is Peter Singer's argument? Equal consideration of interests means animal suffering counts. When is whistleblowing justified? When serious harm is revealed after internal channels fail.

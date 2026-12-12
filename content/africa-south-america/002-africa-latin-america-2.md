@@ -104,3 +104,11 @@ Why: Shapes rainfall across South America. Deforestation could cross a tipping p
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nigeria, Ethiopia highlands, Maghreb, Horn of Africa).
 Model: Why is Nigeria significant? Africa's most populous country and a major oil producer. What makes Ethiopia distinctive? A high plateau, never colonized, with the source of the Blue Nile and coffee origin. What countries make up the Maghreb? Morocco, Algeria, Tunisia, Libya and Mauritania.
+
+Type: explain
+Q: Compare Nigeria and Ethiopia highlands. What is each one, and what is the key difference between them?
+Model: Why is Nigeria significant? Africa's most populous country and a major oil producer. What makes Ethiopia distinctive? A high plateau, never colonized, with the source of the Blue Nile and coffee origin.
+
+Type: explain
+Q: Compare Maghreb and Horn of Africa. What is each one, and what is the key difference between them?
+Model: What countries make up the Maghreb? Morocco, Algeria, Tunisia, Libya and Mauritania. Why is the Horn of Africa strategic? It lies next to Bab el-Mandeb and the Red Sea route.

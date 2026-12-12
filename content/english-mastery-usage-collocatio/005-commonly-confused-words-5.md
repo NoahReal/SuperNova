@@ -81,3 +81,11 @@ Why: Example: Fruit, e.g. apples, the capital, i.e. Ottawa. Don't mix them in fo
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alternate vs alternative, Precede vs proceed, Stationary vs stationery, Council vs counsel).
 Model: What is the difference between alternate and alternative? Alternate means every other, alternative means another option. What is the difference between precede and proceed? Precede means come before, proceed means go on. What is the difference between stationary and stationery? Stationary means not moving, stationery means writing materials.
+
+Type: explain
+Q: Compare Alternate vs alternative and Precede vs proceed. What is each one, and what is the key difference between them?
+Model: What is the difference between alternate and alternative? Alternate means every other, alternative means another option. What is the difference between precede and proceed? Precede means come before, proceed means go on.
+
+Type: explain
+Q: Compare Stationary vs stationery and Council vs counsel. What is each one, and what is the key difference between them?
+Model: What is the difference between stationary and stationery? Stationary means not moving, stationery means writing materials. What is the difference between council and counsel? Council is a group of officials, counsel is advice or a lawyer.

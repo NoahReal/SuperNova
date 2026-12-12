@@ -117,3 +117,11 @@ Why: Multiply independent choices. Forgetting restrictions.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Graph coloring, Boolean algebra, Sets, Relations).
 Model: What is the four colour theorem? Any planar map can be colored with four colors so neighbors differ. What does Boolean algebra describe? Logic operations on true and false values. What is the difference between union and intersection? Union has elements in either set, intersection has those in both.
+
+Type: explain
+Q: Compare Graph coloring and Boolean algebra. What is each one, and what is the key difference between them?
+Model: What is the four colour theorem? Any planar map can be colored with four colors so neighbors differ. What does Boolean algebra describe? Logic operations on true and false values.
+
+Type: explain
+Q: Compare Sets and Relations. What is each one, and what is the key difference between them?
+Model: What is the difference between union and intersection? Union has elements in either set, intersection has those in both. What makes a relation an equivalence relation? It is reflexive, symmetric and transitive.

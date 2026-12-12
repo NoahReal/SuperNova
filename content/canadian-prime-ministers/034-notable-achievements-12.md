@@ -117,3 +117,16 @@ Why: Tie each achievement to one name and a decade. Many policies span governmen
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Paul Martin: signature legacy, Stephen Harper: Residential schools apol, Stephen Harper: GST cut, Stephen Harper: Tax-Free Savings Account).
 Model: Name two things Paul Martin is remembered for. Civil Marriage Act, Kelowna Accord. Which prime minister is linked to Residential schools apology (delivered in 2008)? Stephen Harper. Which prime minister is linked to GST cut (lowered from 7 to 5 percent)? Stephen Harper.
+
+Type: explain
+Q: Compare Paul Martin: signature legacy and Stephen Harper: Residential schools apology. What is each one, and what is the key difference between them?
+Model: Name two things Paul Martin is remembered for. Civil Marriage Act, Kelowna Accord. Which prime minister is linked to Residential schools apology (delivered in 2008)? Stephen Harper.
+
+Type: explain
+Q: Compare Stephen Harper: GST cut and Stephen Harper: Tax-Free Savings Account. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to GST cut (lowered from 7 to 5 percent)? Stephen Harper. Which prime minister is linked to Tax-Free Savings Account (launched in 2009)? Stephen Harper.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Stephen Harper: Federal Accountability Act ; Stephen Harper: Residential schools apology ; Stephen Harper: Tax-Free Savings Account ; Justin Trudeau: Canada Child Benefit ; Justin Trudeau: Cannabis legalisation
+Why: Stephen Harper: Federal Accountability Act: 2006. Stephen Harper: Residential schools apology: 2008. Stephen Harper: Tax-Free Savings Account: 2009. Justin Trudeau: Canada Child Benefit: 2016. Justin Trudeau: Cannabis legalisation: 2018.

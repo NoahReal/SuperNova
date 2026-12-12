@@ -82,3 +82,11 @@ Why: Questions ask which statement an item belongs on and how they link. Mixing 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Accounting equation, Debit and credit, Revenue vs cash, Expense vs asset).
 Model: If assets are 500 and liabilities are 200, what is equity, and why must the equation always balance? Equity is 300, because Assets = Liabilities + Equity and every transaction changes both sides equally. What do debit and credit mean in accounting? Debit is the left side and credit the right side of an account, neither means good or bad. When is revenue recorded under accrual accounting? When it is earned (the service or goods are delivered), not when cash arrives.
+
+Type: explain
+Q: Compare Accounting equation and Debit and credit. What is each one, and what is the key difference between them?
+Model: If assets are 500 and liabilities are 200, what is equity, and why must the equation always balance? Equity is 300, because Assets = Liabilities + Equity and every transaction changes both sides equally. What do debit and credit mean in accounting? Debit is the left side and credit the right side of an account, neither means good or bad.
+
+Type: explain
+Q: Compare Revenue vs cash and Expense vs asset. What is each one, and what is the key difference between them?
+Model: When is revenue recorded under accrual accounting? When it is earned (the service or goods are delivered), not when cash arrives. Why is buying a delivery truck not an expense on day one? It provides benefits over many years, so it is capitalised as an asset and depreciated.

@@ -117,3 +117,11 @@ Why: Trustees owe fiduciary duties. Calling it a gift.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Strict liability, Defamation, Nuisance, Trespass).
 Model: What is strict liability? Liability without proof of fault. What is defamation? A false statement harming reputation. What is private nuisance? Unreasonable interference with enjoying your land.
+
+Type: explain
+Q: Compare Strict liability and Defamation. What is each one, and what is the key difference between them?
+Model: What is strict liability? Liability without proof of fault. What is defamation? A false statement harming reputation.
+
+Type: explain
+Q: Compare Nuisance and Trespass. What is each one, and what is the key difference between them?
+Model: What is private nuisance? Unreasonable interference with enjoying your land. What is trespass to land? Unauthorized entry onto land.

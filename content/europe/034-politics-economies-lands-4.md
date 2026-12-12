@@ -117,3 +117,11 @@ Why: Wide tax base keeps rates workable. Aging populations strain budgets.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Luxembourg (deep dive), Medieval city layouts, European Parliament, Common Agricultural Policy).
 Model: Why is Luxembourg wealthy? Financial services, low taxes and EU institutions. How can you spot a medieval city plan? Winding streets around a cathedral and old walls, unlike planned grids. How is the European Parliament chosen? Citizens of each EU country elect MEPs every five years, with seats roughly allocated by population.
+
+Type: explain
+Q: Compare Luxembourg (deep dive) and Medieval city layouts. What is each one, and what is the key difference between them?
+Model: Why is Luxembourg wealthy? Financial services, low taxes and EU institutions. How can you spot a medieval city plan? Winding streets around a cathedral and old walls, unlike planned grids.
+
+Type: explain
+Q: Compare European Parliament and Common Agricultural Policy. What is each one, and what is the key difference between them?
+Model: How is the European Parliament chosen? Citizens of each EU country elect MEPs every five years, with seats roughly allocated by population. What is the Common Agricultural Policy? EU subsidies to farmers, historically the largest share of the EU budget.

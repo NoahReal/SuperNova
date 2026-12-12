@@ -117,3 +117,11 @@ Why: Early night dominant. Dreaming.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (HIIT, VO2 max, Recovery, Warm-up).
 Model: What is HIIT? Alternating hard bursts and rest. What is VO2 max? The maximum oxygen use during exercise. Why is recovery important? Adaptation occurs during rest.
+
+Type: explain
+Q: Compare HIIT and VO2 max. What is each one, and what is the key difference between them?
+Model: What is HIIT? Alternating hard bursts and rest. What is VO2 max? The maximum oxygen use during exercise.
+
+Type: explain
+Q: Compare Recovery and Warm-up. What is each one, and what is the key difference between them?
+Model: Why is recovery important? Adaptation occurs during rest. Why warm up? Raises temperature and prepares muscles.

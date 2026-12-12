@@ -67,3 +67,11 @@ Choices: Politics ; Groundwork of the Metaphysics of Morals
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Republic, Apology, Nicomachean Ethics, Politics).
 Model: Which work is this: The ideal city, philosopher-kings, the allegory of the cave. The Republic. Which work is this: Socrates' defence at his trial: "the unexamined life is not worth living". Apology. Which work is this: Virtue as the mean between extremes, friendship. Nicomachean Ethics.
+
+Type: explain
+Q: Compare The Republic and Apology. What is each one, and what is the key difference between them?
+Model: Which work is this: The ideal city, philosopher-kings, the allegory of the cave. The Republic. Which work is this: Socrates' defence at his trial: "the unexamined life is not worth living". Apology.
+
+Type: explain
+Q: Compare Nicomachean Ethics and Politics. What is each one, and what is the key difference between them?
+Model: Which work is this: Virtue as the mean between extremes, friendship. Nicomachean Ethics. Which work is this: Types of constitution. Politics.

@@ -106,3 +106,11 @@ Why: Example: A subtle hint. Silent b appears in debt and doubt.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Noun verb stress, Schwa, Comfortable, Wednesday).
 Model: How does stress change in record as noun and verb? Noun: REcord, verb: reCORD. What is the schwa sound? The weak vowel /ə/ found in unstressed syllables, like the a in about. How is “comfortable” usually pronounced? KUMF-ter-bul, often with three syllables.
+
+Type: explain
+Q: Compare Noun verb stress and Schwa. What is each one, and what is the key difference between them?
+Model: How does stress change in record as noun and verb? Noun: REcord, verb: reCORD. What is the schwa sound? The weak vowel /ə/ found in unstressed syllables, like the a in about.
+
+Type: explain
+Q: Compare Comfortable and Wednesday. What is each one, and what is the key difference between them?
+Model: How is “comfortable” usually pronounced? KUMF-ter-bul, often with three syllables. How is “Wednesday” pronounced? WENZ-day.

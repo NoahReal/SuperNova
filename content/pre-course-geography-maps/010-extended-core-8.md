@@ -71,3 +71,11 @@ Why: Conclusions depend on scale. Assuming patterns hold at every scale.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Capital cities, European Union, Prime meridian time, Spatial thinking).
 Model: What is the capital of Turkey? Ankara. What is the EU? A political and economic union of European member states. What is GMT? Time at the prime meridian, the basis for world time zones.
+
+Type: explain
+Q: Compare Capital cities and European Union. What is each one, and what is the key difference between them?
+Model: What is the capital of Turkey? Ankara. What is the EU? A political and economic union of European member states.
+
+Type: explain
+Q: Compare Prime meridian time and Spatial thinking. What is each one, and what is the key difference between them?
+Model: What is GMT? Time at the prime meridian, the basis for world time zones. Why do geographers study scale? Patterns can look different from local to global.

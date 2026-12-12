@@ -119,3 +119,11 @@ Why: It is translated to run. Calling it machine code.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Computer, CPU, RAM, Storage).
 Model: What does a computer do? Takes input, processes it by instructions and produces output. What does the CPU do? Executes instructions. What is RAM? Fast temporary memory for running programs.
+
+Type: explain
+Q: Compare Computer and CPU. What is each one, and what is the key difference between them?
+Model: What does a computer do? Takes input, processes it by instructions and produces output. What does the CPU do? Executes instructions.
+
+Type: explain
+Q: Compare RAM and Storage. What is each one, and what is the key difference between them?
+Model: What is RAM? Fast temporary memory for running programs. How does storage differ from RAM? Storage keeps data persistently, RAM is fast but temporary.

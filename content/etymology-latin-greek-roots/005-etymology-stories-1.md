@@ -70,3 +70,11 @@ Why: Ancients believed stars controlled fate. Words keep old beliefs inside them
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Salary, Quarantine, Sabotage, Disaster).
 Model: What is the origin of the word salary? From Latin salarium, perhaps salt money paid to Roman soldiers. Where does quarantine come from? Italian quaranta giorni, forty days, the isolation of ships during plagues. Where does sabotage come from? French sabot, a wooden shoe, possibly workers disrupting machines.
+
+Type: explain
+Q: Compare Salary and Quarantine. What is each one, and what is the key difference between them?
+Model: What is the origin of the word salary? From Latin salarium, perhaps salt money paid to Roman soldiers. Where does quarantine come from? Italian quaranta giorni, forty days, the isolation of ships during plagues.
+
+Type: explain
+Q: Compare Sabotage and Disaster. What is each one, and what is the key difference between them?
+Model: Where does sabotage come from? French sabot, a wooden shoe, possibly workers disrupting machines. What does disaster literally mean? Bad star (Italian dis- astro), blamed on astrology.

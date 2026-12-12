@@ -82,3 +82,11 @@ Why: Independence assumptions justify many formulas. Confusing independent with 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mean median mode, Standard deviation, Population vs sample, Probability basics).
 Model: When is the median a better summary than the mean? When data are skewed or have outliers, since the median resists extremes. What does standard deviation measure? The typical distance of values from the mean. What is the difference between a population and a sample? A population is the whole group, a sample is a subset used to estimate it.
+
+Type: explain
+Q: Compare Mean median mode and Standard deviation. What is each one, and what is the key difference between them?
+Model: When is the median a better summary than the mean? When data are skewed or have outliers, since the median resists extremes. What does standard deviation measure? The typical distance of values from the mean.
+
+Type: explain
+Q: Compare Population vs sample and Probability basics. What is each one, and what is the key difference between them?
+Model: What is the difference between a population and a sample? A population is the whole group, a sample is a subset used to estimate it. What are the bounds and complement rule of probability? Probability lies between 0 and 1 and P(not A) = 1 - P(A).

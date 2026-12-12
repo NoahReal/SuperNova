@@ -117,3 +117,11 @@ Why: Isolation breeds unique species. Small areas hold large losses.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Seasons, Animal adaptation, Food chains, Keystone species (deep dive)).
 Model: What causes the seasons? Earth's 23.5-degree axial tilt, not its distance from the Sun. What is adaptation? A trait that improves survival and reproduction in an environment. What is a trophic level? A position in a food chain from producers to top predators.
+
+Type: explain
+Q: Compare Seasons and Animal adaptation. What is each one, and what is the key difference between them?
+Model: What causes the seasons? Earth's 23.5-degree axial tilt, not its distance from the Sun. What is adaptation? A trait that improves survival and reproduction in an environment.
+
+Type: explain
+Q: Compare Food chains and Keystone species (deep dive). What is each one, and what is the key difference between them?
+Model: What is a trophic level? A position in a food chain from producers to top predators. What is a keystone species? One with outsized influence on its ecosystem, like sea otters controlling urchins.

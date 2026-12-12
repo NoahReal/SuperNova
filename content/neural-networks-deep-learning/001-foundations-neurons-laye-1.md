@@ -94,3 +94,11 @@ Why: It adjusted its weights whenever it misclassified an example, learning a st
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Artificial neuron, Weights and biases, Activation function, ReLU).
 Model: What does a single artificial neuron compute? A weighted sum of its inputs plus a bias, passed through an activation function. What are a network's weights and biases? The adjustable numbers (parameters) the network learns during training. Why does a neural network need activation functions? They add non-linearity, so stacked layers can model curved, complex relationships.
+
+Type: explain
+Q: Compare Artificial neuron and Weights and biases. What is each one, and what is the key difference between them?
+Model: What does a single artificial neuron compute? A weighted sum of its inputs plus a bias, passed through an activation function. What are a network's weights and biases? The adjustable numbers (parameters) the network learns during training.
+
+Type: explain
+Q: Compare Activation function and ReLU. What is each one, and what is the key difference between them?
+Model: Why does a neural network need activation functions? They add non-linearity, so stacked layers can model curved, complex relationships. What is ReLU and why is it popular? Rectified Linear Unit: output = max(0, x).

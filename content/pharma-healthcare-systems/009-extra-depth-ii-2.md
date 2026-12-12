@@ -117,3 +117,11 @@ Why: Germany. Tax.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Orphan drug, R and D cost, Pharmacare, Canada Health Act).
 Model: What is an orphan drug? A drug for a rare disease with incentives. Why are drug prices high? R and D risk, failures and monopoly periods. What is pharmacare? Public coverage of prescription drugs.
+
+Type: explain
+Q: Compare Orphan drug and R and D cost. What is each one, and what is the key difference between them?
+Model: What is an orphan drug? A drug for a rare disease with incentives. Why are drug prices high? R and D risk, failures and monopoly periods.
+
+Type: explain
+Q: Compare Pharmacare and Canada Health Act. What is each one, and what is the key difference between them?
+Model: What is pharmacare? Public coverage of prescription drugs. What are the Canada Health Act principles? Public administration, comprehensiveness, universality, portability and accessibility.

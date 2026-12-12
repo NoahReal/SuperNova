@@ -118,3 +118,11 @@ Why: Daytona 500 is its biggest race. Drafting is key.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Formula One points, DRS, Ground effect, Pit stop strategy).
 Model: How do Formula One points work? Top ten finishers score points, with 25 for a win. What is DRS in Formula One? A flap that opens to reduce drag and help overtaking. What is ground effect in racing? Shaped underfloor tunnels create low pressure that sucks the car down.
+
+Type: explain
+Q: Compare Formula One points and DRS. What is each one, and what is the key difference between them?
+Model: How do Formula One points work? Top ten finishers score points, with 25 for a win. What is DRS in Formula One? A flap that opens to reduce drag and help overtaking.
+
+Type: explain
+Q: Compare Ground effect and Pit stop strategy. What is each one, and what is the key difference between them?
+Model: What is ground effect in racing? Shaped underfloor tunnels create low pressure that sucks the car down. Why does pit stop timing matter? Fresh tyres cost time in the pit lane but gain pace on track.

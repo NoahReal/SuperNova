@@ -83,32 +83,32 @@ Jan Oblak: Slovenian goalkeeper and Atlético Madrid's long-time rock.
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: English centre-back from Chelsea's academy.
+Q: English centre-back from Chelsea's academy. Which player or legend is this?
 A: Levi Colwill
 Choices: Myles Lewis-Skelly ; Weston McKennie
 
 Type: short
-Q: Which players & legend fits this description: Argentine centre-back and World Cup winner, known for aggression despite his size.
+Q: Argentine centre-back and World Cup winner, known for aggression despite his size. Which player or legend is this?
 A: Lisandro Martínez
 Choices: Phil Foden ; George Weah
 
 Type: short
-Q: Which players & legend fits this description: Italian left-back at Tottenham.
+Q: Italian left-back at Tottenham. Which player or legend is this?
 A: Destiny Udogie
 Choices: Marc-André ter Stegen ; Beth Mead
 
 Type: short
-Q: Which players & legend fits this description: Dutch centre-back who captained Ajax at 19.
+Q: Dutch centre-back who captained Ajax at 19. Which player or legend is this?
 A: Matthijs de Ligt
 Choices: Robert Lewandowski ; Maxime Crépeau
 
 Type: short
-Q: Which players & legend fits this description: German centre-back at Borussia Dortmund.
+Q: German centre-back at Borussia Dortmund. Which player or legend is this?
 A: Nico Schlotterbeck
 Choices: Dani Carvajal ; Joško Gvardiol
 
 Type: short
-Q: Which players & legend fits this description: Italian centre-back at Napoli.
+Q: Italian centre-back at Napoli. Which player or legend is this?
 A: Alessandro Buongiorno
 Choices: Endrick ; Arsène Wenger
 
@@ -123,15 +123,28 @@ A: Defender
 Choices: Gordon Banks ; Mason Mount
 
 Type: short
-Q: Which players & legend fits this description: Canadian right-back who won trophies with Celtic.
+Q: Canadian right-back who won trophies with Celtic. Which player or legend is this?
 A: Alistair Johnston
 Choices: Martín Zubimendi ; Eric Cantona
 
 Type: short
-Q: Which players & legend fits this description: Italian goalkeeper who was player of the tournament at Euro 2020 and a hero of PSG's 2025 Champions League run.
+Q: Italian goalkeeper who was player of the tournament at Euro 2020 and a hero of PSG's 2025 Champions League run. Which player or legend is this?
 A: Gianluigi Donnarumma
 Choices: Fernando Torres ; Ismaël Koné
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Levi Colwill, Reece James, Wesley Fofana, Lisandro Martínez).
 Model: Levi Colwill: English centre-back from Chelsea's academy. Reece James: English right-back and Chelsea captain. Wesley Fofana: French centre-back at Chelsea.
+
+Type: explain
+Q: Compare Levi Colwill and Reece James. What is each one, and what is the key difference between them?
+Model: Levi Colwill: English centre-back from Chelsea's academy. Reece James: English right-back and Chelsea captain.
+
+Type: explain
+Q: Compare Wesley Fofana and Lisandro Martínez. What is each one, and what is the key difference between them?
+Model: Wesley Fofana: French centre-back at Chelsea. Lisandro Martínez: Argentine centre-back and World Cup winner, known for aggression despite his size.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Lucas Hernández ; Gianluigi Donnarumma ; Nahuel Molina ; Marc Guéhi
+Why: Lucas Hernández: 2018. Gianluigi Donnarumma: 2020. Nahuel Molina: 2022. Marc Guéhi: 2025.

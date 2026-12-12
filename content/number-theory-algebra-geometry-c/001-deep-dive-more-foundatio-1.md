@@ -94,3 +94,11 @@ Why: Symmetries of an object form a group. Commutativity is not required.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Euclidean algorithm, Fundamental theorem of arithmetic, Modular arithmetic, Fermat's little theorem).
 Model: How does the Euclidean algorithm find a greatest common divisor? It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero. What does the fundamental theorem of arithmetic say? Every integer above 1 factors into primes in exactly one way, ignoring order. What is 17 mod 5, and what does modular arithmetic describe? 2, it describes remainders, where numbers wrap around like a clock.
+
+Type: explain
+Q: Compare Euclidean algorithm and Fundamental theorem of arithmetic. What is each one, and what is the key difference between them?
+Model: How does the Euclidean algorithm find a greatest common divisor? It repeatedly replaces the larger number with the remainder of dividing the larger by the smaller until the remainder is zero. What does the fundamental theorem of arithmetic say? Every integer above 1 factors into primes in exactly one way, ignoring order.
+
+Type: explain
+Q: Compare Modular arithmetic and Fermat's little theorem. What is each one, and what is the key difference between them?
+Model: What is 17 mod 5, and what does modular arithmetic describe? 2, it describes remainders, where numbers wrap around like a clock. What does Fermat's little theorem say for prime p and a not divisible by p? A to the power p minus 1 is congruent to 1 mod p.

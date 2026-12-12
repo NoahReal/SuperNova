@@ -64,12 +64,12 @@ A: Florida
 Choices: Maccabi Tel Aviv ; NBA Finals 1972
 
 Type: short
-Q: Which championship fits this description: Beat UConn 69-63, first title since 1989
+Q: Beat UConn 69-63, first title since 1989. Which championship is this?
 A: NCAA men's basketball (March Madness) 2026
 Choices: Milwaukee Bucks ; NBA Finals 2021
 
 Type: short
-Q: Which championship fits this description: Texas A&M
+Q: Texas A&M. Which championship is this?
 A: NCAA women's basketball 2011
 Choices: WNBA Finals 2024 ; South Carolina
 
@@ -101,3 +101,16 @@ Choices: WNBA Finals 2005 ; NBA MVP (regular season) 2013-14
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20).
 Model: Who was the winner of NCAA men's basketball (March Madness) 2022? Kansas. Who was the winner of NCAA men's basketball (March Madness) 2023? UConn. NCAA men's basketball (March Madness) 2024: Back-to-back.
+
+Type: explain
+Q: Compare NCAA men's basketball (March Madness) 2022 and NCAA men's basketball (March Madness) 2023. What is each one, and what is the key difference between them?
+Model: Who was the winner of NCAA men's basketball (March Madness) 2022? Kansas. Who was the winner of NCAA men's basketball (March Madness) 2023? UConn.
+
+Type: explain
+Q: Compare NCAA men's basketball (March Madness) 2024 and NCAA men's basketball (March Madness) 2025. What is each one, and what is the key difference between them?
+Model: NCAA men's basketball (March Madness) 2024: Back-to-back. Who was the winner of NCAA men's basketball (March Madness) 2025? Florida.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: NCAA men's basketball (March Madness) 2022 ; NCAA men's basketball (March Madness) 2023 ; NCAA men's basketball (March Madness) 2024 ; NCAA men's basketball (March Madness) 2025 ; NCAA men's basketball (March Madness) 2026
+Why: NCAA men's basketball (March Madness) 2022: 2022. NCAA men's basketball (March Madness) 2023: 2023. NCAA men's basketball (March Madness) 2024: 2024. NCAA men's basketball (March Madness) 2025: 2025. NCAA men's basketball (March Madness) 2026: 2026.

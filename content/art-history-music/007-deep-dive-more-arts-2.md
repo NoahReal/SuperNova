@@ -105,3 +105,11 @@ Why: Stolen in 1911. Fame partly from the theft.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Blues, Rock and roll, Hip hop, Harmony vs melody).
 Model: What defines the blues? A twelve-bar form with expressive melodies. How did rock and roll emerge? From blues, country and rhythm and blues in the 1950s. Where did hip hop begin? The Bronx in the 1970s.
+
+Type: explain
+Q: Compare Blues and Rock and roll. What is each one, and what is the key difference between them?
+Model: What defines the blues? A twelve-bar form with expressive melodies. How did rock and roll emerge? From blues, country and rhythm and blues in the 1950s.
+
+Type: explain
+Q: Compare Hip hop and Harmony vs melody. What is each one, and what is the key difference between them?
+Model: Where did hip hop begin? The Bronx in the 1970s. How do melody and harmony differ? Melody is the tune, harmony is supporting chords.

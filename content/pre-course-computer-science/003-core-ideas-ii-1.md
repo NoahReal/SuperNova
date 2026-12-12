@@ -94,3 +94,11 @@ Why: It shows how structure beats brute force. Using it on unsorted data.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Algorithm, Variables and types, Control flow, Functions).
 Model: What is an algorithm? A finite, step-by-step procedure for solving a problem. Why do data types matter? They determine what values a variable can hold and which operations are valid. What do conditionals and loops do? Conditionals choose which code runs, loops repeat code.
+
+Type: explain
+Q: Compare Algorithm and Variables and types. What is each one, and what is the key difference between them?
+Model: What is an algorithm? A finite, step-by-step procedure for solving a problem. Why do data types matter? They determine what values a variable can hold and which operations are valid.
+
+Type: explain
+Q: Compare Control flow and Functions. What is each one, and what is the key difference between them?
+Model: What do conditionals and loops do? Conditionals choose which code runs, loops repeat code. Why use functions? They package reusable logic, hide detail and make code easier to test.

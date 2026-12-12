@@ -31,40 +31,48 @@ Sustainable / green: Energy efficiency, green roofs, mass timber.
 ## Questions
 
 Type: short
-Q: Which architecture style fits this description: Chrysler Building, Empire State Building.
+Q: Chrysler Building, Empire State Building. Which architecture style is this?
 A: Art Deco
 Choices: Renaissance ; Islamic
 
 Type: short
-Q: Which architecture style fits this description: "Form follows function," glass, steel, no ornament
+Q: "Form follows function," glass, steel, no ornament. Which architecture style is this?
 A: Bauhaus / International Style
 Choices: Neoclassical ; Beaux-Arts
 
 Type: short
-Q: Which architecture style fits this description: Habitat 67 (Montreal, by Moshe Safdie) is related, Boston City Hall.
+Q: Habitat 67 (Montreal, by Moshe Safdie) is related, Boston City Hall. Which architecture style is this?
 A: Brutalism
 Choices: Postmodernism ; Roman
 
 Type: short
-Q: Which architecture style fits this description: Playful references, colour, mixing styles
+Q: Playful references, colour, mixing styles. Which architecture style is this?
 A: Postmodernism
 Choices: Victorian ; Bauhaus / International Style
 
 Type: short
-Q: Which architecture style fits this description: Guggenheim Bilbao (Frank Gehry, Toronto-born).
+Q: Guggenheim Bilbao (Frank Gehry, Toronto-born). Which architecture style is this?
 A: Deconstructivism
 Choices: Gothic Revival ; Georgian / Colonial
 
 Type: short
-Q: Which architecture style fits this description: Centre Pompidou, Lloyd's building.
+Q: Centre Pompidou, Lloyd's building. Which architecture style is this?
 A: High-tech
 Choices: Art Deco ; Roman
 
 Type: short
-Q: Which architecture style fits this description: Energy efficiency, green roofs, mass timber
+Q: Energy efficiency, green roofs, mass timber. Which architecture style is this?
 A: Sustainable / green
 Choices: Neoclassical ; Renaissance
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Art Deco, Bauhaus / International Style, Brutalism, Postmodernism).
 Model: Art Deco: Chrysler Building, Empire State Building. Bauhaus / International Style: "Form follows function," glass, steel, no ornament. Brutalism: Habitat 67 (Montreal, by Moshe Safdie) is related, Boston City Hall.
+
+Type: explain
+Q: Compare Art Deco and Bauhaus / International Style. What is each one, and what is the key difference between them?
+Model: Art Deco: Chrysler Building, Empire State Building. Bauhaus / International Style: "Form follows function," glass, steel, no ornament.
+
+Type: explain
+Q: Compare Brutalism and Postmodernism. What is each one, and what is the key difference between them?
+Model: Brutalism: Habitat 67 (Montreal, by Moshe Safdie) is related, Boston City Hall. Postmodernism: Playful references, colour, mixing styles.

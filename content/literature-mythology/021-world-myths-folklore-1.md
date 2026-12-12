@@ -32,45 +32,53 @@ Glooscap (Kluskap): Culture hero who shaped the land of the Maritimes and taught
 ## Questions
 
 Type: short
-Q: Which world myths & folklore fits this description: Creator, preserver and destroyer.
+Q: Creator, preserver and destroyer. Which world myth or folklore is this?
 A: Brahma, Vishnu, Shiva
 Choices: Sky Woman ; Golem
 
 Type: short
-Q: Which world myths & folklore fits this description: Elephant-headed remover of obstacles.
+Q: Elephant-headed remover of obstacles. Which world myth or folklore is this?
 A: Ganesha
 Choices: Nanabozho ; Beowulf
 
 Type: short
-Q: Which world myths & folklore fits this description: Prince Rama rescues Sita from the demon king Ravana with the monkey god Hanuman.
+Q: Prince Rama rescues Sita from the demon king Ravana with the monkey god Hanuman. Which world myth or folklore is this?
 A: Ramayana
 Choices: King Arthur ; Sun Wukong (Monkey King)
 
 Type: short
-Q: Which world myths & folklore fits this description: Rebellious monkey hero of Journey to the West.
+Q: Rebellious monkey hero of Journey to the West. Which world myth or folklore is this?
 A: Sun Wukong (Monkey King)
 Choices: Sky Woman ; Raven
 
 Type: short
-Q: Which world myths & folklore fits this description: Sun goddess, ancestor of the imperial family.
+Q: Sun goddess, ancestor of the imperial family. Which world myth or folklore is this?
 A: Amaterasu
 Choices: Loch Ness Monster ; Popol Vuh
 
 Type: short
-Q: Which world myths & folklore fits this description: Feathered serpent god of wind and learning.
+Q: Feathered serpent god of wind and learning. Which world myth or folklore is this?
 A: Quetzalcoatl
 Choices: Cú Chulainn ; Robin Hood
 
 Type: short
-Q: Which world myths & folklore fits this description: Creation story of the Hero Twins.
+Q: Creation story of the Hero Twins. Which world myth or folklore is this?
 A: Popol Vuh
 Choices: Golem ; Loch Ness Monster
 
 Type: short
-Q: Which world myths & folklore fits this description: Culture hero who shaped the land of the Maritimes and taught people, linked to Cape Blomidon and the Bay of Fundy.
+Q: Culture hero who shaped the land of the Maritimes and taught people, linked to Cape Blomidon and the Bay of Fundy. Which world myth or folklore is this?
 A: Glooscap (Kluskap)
 Choices: Vampires and werewolves ; Golem
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Brahma, Vishnu, Shiva, Ganesha, Ramayana, Sun Wukong (Monkey King)).
 Model: Brahma, Vishnu, Shiva: Creator, preserver and destroyer. Ganesha: Elephant-headed remover of obstacles. Ramayana: Prince Rama rescues Sita from the demon king Ravana with the monkey god Hanuman.
+
+Type: explain
+Q: Compare Brahma, Vishnu, Shiva and Ganesha. What is each one, and what is the key difference between them?
+Model: Brahma, Vishnu, Shiva: Creator, preserver and destroyer. Ganesha: Elephant-headed remover of obstacles.
+
+Type: explain
+Q: Compare Ramayana and Sun Wukong (Monkey King). What is each one, and what is the key difference between them?
+Model: Ramayana: Prince Rama rescues Sita from the demon king Ravana with the monkey god Hanuman. Sun Wukong (Monkey King): Rebellious monkey hero of Journey to the West.

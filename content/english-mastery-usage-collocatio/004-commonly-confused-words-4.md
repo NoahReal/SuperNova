@@ -105,3 +105,11 @@ Why: Example: Anxious about results, eager to start. Anxious to mean eager is co
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Literally, Bring vs take, Borrow vs lend, Sceptical vs cynical).
 Model: What does literally mean, and what is its common misuse? In a literal sense, it is often misused for emphasis. What is the difference between bring and take? Bring toward the speaker or listener, take away from them. What is the difference between borrow and lend? You borrow from someone, you lend to someone.
+
+Type: explain
+Q: Compare Literally and Bring vs take. What is each one, and what is the key difference between them?
+Model: What does literally mean, and what is its common misuse? In a literal sense, it is often misused for emphasis. What is the difference between bring and take? Bring toward the speaker or listener, take away from them.
+
+Type: explain
+Q: Compare Borrow vs lend and Sceptical vs cynical. What is each one, and what is the key difference between them?
+Model: What is the difference between borrow and lend? You borrow from someone, you lend to someone. What is the difference between sceptical and cynical? Sceptical means doubtful until shown evidence, cynical means distrusting others' motives.

@@ -68,3 +68,11 @@ Choices: A measure of distance (how far light travels in one Earth year, ~9.46 t
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Speed of light in vacuum, Speed of sound in air, Electromagnetic spectrum (core), Primary colors of light vs. pigment).
 Model: Explain: Speed of light in vacuum. Approximately 300,000 km/s (3 × 10⁸ m/s)—the cosmic speed limit. Explain: Speed of sound in air. Around 343 m/s at 20°C—much slower than light, which is why lightning precedes thunder. Explain: Electromagnetic spectrum. Radio, microwave, infrared, visible light, ultraviolet, X-rays, and gamma rays (from longest to shortest wavelength).
+
+Type: explain
+Q: Compare Speed of light in vacuum and Speed of sound in air. What is each one, and what is the key difference between them?
+Model: Explain: Speed of light in vacuum. Approximately 300,000 km/s (3 × 10⁸ m/s)—the cosmic speed limit. Explain: Speed of sound in air. Around 343 m/s at 20°C—much slower than light, which is why lightning precedes thunder.
+
+Type: explain
+Q: Compare Electromagnetic spectrum (core) and Primary colors of light vs. pigment. What is each one, and what is the key difference between them?
+Model: Explain: Electromagnetic spectrum. Radio, microwave, infrared, visible light, ultraviolet, X-rays, and gamma rays (from longest to shortest wavelength). Explain: Primary colors of light vs. pigment. Light adds to white (red, green, blue), subtractive pigments mix toward dark/black (cyan, magenta, yellow).

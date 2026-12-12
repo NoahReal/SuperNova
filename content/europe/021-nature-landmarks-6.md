@@ -45,55 +45,63 @@ Mount Teide: Volcano on Tenerife, the highest point in Spain.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Low range in eastern France facing the Black Forest.
+Q: Low range in eastern France facing the Black Forest. Which natural wonder or landmark is this?
 A: Vosges
 Choices: Thames ; Central European Time
 
 Type: short
-Q: Which nature & landmark fits this description: Highest range in northern Germany, tied to witch legends.
+Q: Highest range in northern Germany, tied to witch legends. Which natural wonder or landmark is this?
 A: Harz Mountains
 Choices: Loch Ness ; Tatra Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Range along the Czech-Polish border.
+Q: Range along the Czech-Polish border. Which natural wonder or landmark is this?
 A: Sudetes
 Choices: Celtic Sea ; Svalbard
 
 Type: short
-Q: Which nature & landmark fits this description: Dramatic pale limestone peaks in northern Italy, a UNESCO site.
+Q: Dramatic pale limestone peaks in northern Italy, a UNESCO site. Which natural wonder or landmark is this?
 A: Dolomites
 Choices: Peloponnese ; Mount Teide
 
 Type: short
-Q: Which nature & landmark fits this description: Mountainous region of northern Scotland with Ben Nevis.
+Q: Mountainous region of northern Scotland with Ben Nevis. Which natural wonder or landmark is this?
 A: Scottish Highlands
 Choices: Paris Basin ; Baltic states
 
 Type: short
-Q: Which nature & landmark fits this description: Mountainous national park in north Wales.
+Q: Mountainous national park in north Wales. Which natural wonder or landmark is this?
 A: Snowdonia (Eryri)
 Choices: Kaliningrad ; Balkan Peninsula
 
 Type: short
-Q: Which nature & landmark fits this description: Another name for the Scandinavian Mountains.
+Q: Another name for the Scandinavian Mountains. Which natural wonder or landmark is this?
 A: Kjölen
 Choices: Gibraltar ; Ruhr
 
 Type: short
-Q: Which nature & landmark fits this description: Highest mountain in the UK at 1,345 m.
+Q: Highest mountain in the UK at 1,345 m. Which natural wonder or landmark is this?
 A: Ben Nevis
 Choices: Eurozone ; Carpathian Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Greece's highest peak, mythical home of the gods.
+Q: Greece's highest peak, mythical home of the gods. Which natural wonder or landmark is this?
 A: Mount Olympus
 Choices: Scandinavian Mountains ; Great Hungarian Plain
 
 Type: short
-Q: Which nature & landmark fits this description: Highest peak in mainland Spain.
+Q: Highest peak in mainland Spain. Which natural wonder or landmark is this?
 A: Mulhacén
 Choices: Main ; Louvre
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vosges, Harz Mountains, Sudetes, Tatra Mountains).
 Model: Vosges: Low range in eastern France facing the Black Forest. Harz Mountains: Highest range in northern Germany, tied to witch legends. Sudetes: Range along the Czech-Polish border.
+
+Type: explain
+Q: Compare Vosges and Harz Mountains. What is each one, and what is the key difference between them?
+Model: Vosges: Low range in eastern France facing the Black Forest. Harz Mountains: Highest range in northern Germany, tied to witch legends.
+
+Type: explain
+Q: Compare Sudetes and Tatra Mountains. What is each one, and what is the key difference between them?
+Model: Sudetes: Range along the Czech-Polish border. Tatra Mountains: Highest part of the Carpathians.

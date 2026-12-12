@@ -119,3 +119,11 @@ Why: It creates deserts. Putting it on the windward side.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Watershed, Population, Urbanization, Megacity).
 Model: What is a watershed? Land area draining to a common river or lake. What is population density? People per unit of land area. What is urbanization? The growing share of people living in cities.
+
+Type: explain
+Q: Compare Watershed and Population. What is each one, and what is the key difference between them?
+Model: What is a watershed? Land area draining to a common river or lake. What is population density? People per unit of land area.
+
+Type: explain
+Q: Compare Urbanization and Megacity. What is each one, and what is the key difference between them?
+Model: What is urbanization? The growing share of people living in cities. What is a megacity? A city with over 10 million residents.

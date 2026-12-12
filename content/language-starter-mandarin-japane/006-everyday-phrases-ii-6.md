@@ -117,3 +117,11 @@ Why: Gender shows in you. Using one form for both.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arabic please, Arabic yes no, Arabic direction, Arabic alphabet).
 Model: How do you say please in Arabic? Min fadlak (to a man) or min fadlik (to a woman). How do you say yes and no in Arabic? Na'am (نعم) and la (لا). Which direction is Arabic written? Right to left.
+
+Type: explain
+Q: Compare Arabic please and Arabic yes no. What is each one, and what is the key difference between them?
+Model: How do you say please in Arabic? Min fadlak (to a man) or min fadlik (to a woman). How do you say yes and no in Arabic? Na'am (نعم) and la (لا).
+
+Type: explain
+Q: Compare Arabic direction and Arabic alphabet. What is each one, and what is the key difference between them?
+Model: Which direction is Arabic written? Right to left. How many letters are in the Arabic alphabet? Twenty-eight.

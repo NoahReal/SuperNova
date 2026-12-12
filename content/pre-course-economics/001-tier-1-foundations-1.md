@@ -81,3 +81,11 @@ Why: Policy analysis depends on it. Assuming people ignore incentives or are ful
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Opportunity cost, Supply and demand, Marginal thinking, Scarcity).
 Model: What is opportunity cost? The value of the next best alternative you give up. What happens to price if demand rises and supply stays fixed? The equilibrium price and quantity rise. Why do rational choices depend on marginal rather than total benefit? Decisions are about one more unit, you gain when marginal benefit exceeds marginal cost.
+
+Type: explain
+Q: Compare Opportunity cost and Supply and demand. What is each one, and what is the key difference between them?
+Model: What is opportunity cost? The value of the next best alternative you give up. What happens to price if demand rises and supply stays fixed? The equilibrium price and quantity rise.
+
+Type: explain
+Q: Compare Marginal thinking and Scarcity. What is each one, and what is the key difference between them?
+Model: Why do rational choices depend on marginal rather than total benefit? Decisions are about one more unit, you gain when marginal benefit exceeds marginal cost. Why does scarcity force trade-offs? Wants exceed resources, so choosing one thing means giving up another.

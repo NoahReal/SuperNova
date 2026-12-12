@@ -106,3 +106,11 @@ Why: Emperor Theodosius I called it after Arian dominance. Rome later accepted i
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Council of Jerusalem, Edict of Milan, Diocletian persecution, Council of Nicaea I (325)).
 Model: What did the Council of Jerusalem (c. 49 CE, Acts 15) decide? Gentile converts did not have to be circumcised or follow the whole Mosaic law. What was the Edict of Milan (313)? Constantine and Licinius granted religious toleration, ending state persecution of Christians. What was the Great Persecution (303-311)? Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned.
+
+Type: explain
+Q: Compare Council of Jerusalem and Edict of Milan. What is each one, and what is the key difference between them?
+Model: What did the Council of Jerusalem (c. 49 CE, Acts 15) decide? Gentile converts did not have to be circumcised or follow the whole Mosaic law. What was the Edict of Milan (313)? Constantine and Licinius granted religious toleration, ending state persecution of Christians.
+
+Type: explain
+Q: Compare Diocletian persecution and Council of Nicaea I (325). What is each one, and what is the key difference between them?
+Model: What was the Great Persecution (303-311)? Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned. What did the First Council of Nicaea (325) decide? It condemned Arianism, affirmed Christ as homoousios (of one substance) with the Father and produced the first form of the Nicene Creed.

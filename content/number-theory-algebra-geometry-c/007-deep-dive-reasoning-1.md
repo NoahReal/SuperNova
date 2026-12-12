@@ -82,3 +82,11 @@ Why: It solves every quadratic. Forgetting the plus-minus.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prime numbers, Fundamental theorem, GCD, Modular arithmetic).
 Model: What is a prime number? A whole number greater than 1 with exactly two divisors, 1 and itself. What does the fundamental theorem of arithmetic say? Every integer greater than 1 factors uniquely into primes. How do you find the greatest common divisor efficiently? Use the Euclidean algorithm, repeatedly taking remainders.
+
+Type: explain
+Q: Compare Prime numbers and Fundamental theorem. What is each one, and what is the key difference between them?
+Model: What is a prime number? A whole number greater than 1 with exactly two divisors, 1 and itself. What does the fundamental theorem of arithmetic say? Every integer greater than 1 factors uniquely into primes.
+
+Type: explain
+Q: Compare GCD and Modular arithmetic. What is each one, and what is the key difference between them?
+Model: How do you find the greatest common divisor efficiently? Use the Euclidean algorithm, repeatedly taking remainders. What does 17 mod 5 equal? 2, the remainder when 17 is divided by 5.

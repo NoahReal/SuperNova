@@ -119,3 +119,11 @@ Why: It separates style from structure. Putting content in it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Scope, Objects, Class, Inheritance).
 Model: What is variable scope? Where a variable can be used. What is object-oriented programming? Organizing code into objects that combine data and behaviour. What is a class? A blueprint for creating objects.
+
+Type: explain
+Q: Compare Scope and Objects. What is each one, and what is the key difference between them?
+Model: What is variable scope? Where a variable can be used. What is object-oriented programming? Organizing code into objects that combine data and behaviour.
+
+Type: explain
+Q: Compare Class and Inheritance. What is each one, and what is the key difference between them?
+Model: What is a class? A blueprint for creating objects. What is inheritance? A class reusing and extending another.

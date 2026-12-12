@@ -106,3 +106,11 @@ Why: It replaced the Red Ensign. The maple leaf is a national symbol.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Flag of Switzerland, Flag of Nepal, Union Jack, Stars and Stripes).
 Model: What is distinctive about Switzerland's flag? It is square with a white cross on red. What makes Nepal's flag unique? It is the only non-rectangular national flag, made of two stacked pennants. What does the Union Jack combine? The crosses of England, Scotland and Ireland.
+
+Type: explain
+Q: Compare Flag of Switzerland and Flag of Nepal. What is each one, and what is the key difference between them?
+Model: What is distinctive about Switzerland's flag? It is square with a white cross on red. What makes Nepal's flag unique? It is the only non-rectangular national flag, made of two stacked pennants.
+
+Type: explain
+Q: Compare Union Jack and Stars and Stripes. What is each one, and what is the key difference between them?
+Model: What does the Union Jack combine? The crosses of England, Scotland and Ireland. What do the US flag's stars and stripes represent? Fifty stars for states and thirteen stripes for the original colonies.

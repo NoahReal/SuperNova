@@ -119,3 +119,11 @@ Why: Use outside views. Trusting best case plans.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Expected value, Decision tree, Utility, Risk attitude).
 Model: How is expected value used in decisions? It averages outcomes by probability to compare options. How do you evaluate a decision tree? Work backward from outcomes, choosing the best at each decision node. What is utility? A measure of satisfaction or value from outcomes.
+
+Type: explain
+Q: Compare Expected value and Decision tree. What is each one, and what is the key difference between them?
+Model: How is expected value used in decisions? It averages outcomes by probability to compare options. How do you evaluate a decision tree? Work backward from outcomes, choosing the best at each decision node.
+
+Type: explain
+Q: Compare Utility and Risk attitude. What is each one, and what is the key difference between them?
+Model: What is utility? A measure of satisfaction or value from outcomes. What is risk aversion? Preferring a sure outcome over a risky one with equal expected value.

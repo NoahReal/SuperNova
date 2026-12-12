@@ -98,3 +98,11 @@ Why: Dakar sits on a coast and as a national capital, at about 14.7°N, 17.45°W
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lagos, Abuja, Accra, Dakar).
 Model: Where is Lagos, and what is it best known for? Nigeria. Nigeria's biggest city and a huge commercial and cultural engine. Where is Abuja, and what is it best known for? Nigeria. A planned capital moved from Lagos in 1991. Where is Accra, and what is it best known for? Ghana. A coastal capital with independence landmarks.
+
+Type: explain
+Q: Compare Lagos and Abuja. What is each one, and what is the key difference between them?
+Model: Where is Lagos, and what is it best known for? Nigeria. Nigeria's biggest city and a huge commercial and cultural engine. Where is Abuja, and what is it best known for? Nigeria. A planned capital moved from Lagos in 1991.
+
+Type: explain
+Q: Compare Accra and Dakar. What is each one, and what is the key difference between them?
+Model: Where is Accra, and what is it best known for? Ghana. A coastal capital with independence landmarks. Where is Dakar, and what is it best known for? Senegal. The westernmost city of mainland Africa.

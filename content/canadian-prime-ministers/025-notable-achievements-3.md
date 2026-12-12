@@ -117,3 +117,16 @@ Why: Tie each achievement to one name and a decade. Many policies span governmen
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mackenzie Bowell: Manitoba Schools Quest, Mackenzie Bowell: Cabinet revolt, Mackenzie Bowell: signature legacy, Charles Tupper: Shortest term).
 Model: Which prime minister is linked to Manitoba Schools Question (struggled over Catholic school rights in Manitoba)? Mackenzie Bowell. Which prime minister is linked to Cabinet revolt (seven ministers resigned in 1896 and forced him out)? Mackenzie Bowell. Name two things Mackenzie Bowell is remembered for. Manitoba Schools Question, Cabinet revolt.
+
+Type: explain
+Q: Compare Mackenzie Bowell: Manitoba Schools Question and Mackenzie Bowell: Cabinet revolt. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Manitoba Schools Question (struggled over Catholic school rights in Manitoba)? Mackenzie Bowell. Which prime minister is linked to Cabinet revolt (seven ministers resigned in 1896 and forced him out)? Mackenzie Bowell.
+
+Type: explain
+Q: Compare Mackenzie Bowell: signature legacy and Charles Tupper: Shortest term. What is each one, and what is the key difference between them?
+Model: Name two things Mackenzie Bowell is remembered for. Manitoba Schools Question, Cabinet revolt. Which prime minister is linked to Shortest term (68 days in office, the shortest of any PM)? Charles Tupper.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Mackenzie Bowell: Cabinet revolt ; Wilfrid Laurier: Alberta and Saskatchewan ; Wilfrid Laurier: Naval Service Act
+Why: Mackenzie Bowell: Cabinet revolt: 1896. Wilfrid Laurier: Alberta and Saskatchewan: 1905. Wilfrid Laurier: Naval Service Act: 1910.

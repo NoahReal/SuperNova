@@ -81,3 +81,11 @@ Why: Restricts density in some areas. It affects supply and price.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Home equity, Rent vs buy, Housing supply, Property taxes).
 Model: What is home equity? The home's value minus the mortgage you still owe. What should you compare in rent versus buy? Total ownership costs, opportunity costs and time horizon. Why do housing prices rise in cities? Strong demand and constrained supply from zoning, land and building costs.
+
+Type: explain
+Q: Compare Home equity and Rent vs buy. What is each one, and what is the key difference between them?
+Model: What is home equity? The home's value minus the mortgage you still owe. What should you compare in rent versus buy? Total ownership costs, opportunity costs and time horizon.
+
+Type: explain
+Q: Compare Housing supply and Property taxes. What is each one, and what is the key difference between them?
+Model: Why do housing prices rise in cities? Strong demand and constrained supply from zoning, land and building costs. What are property taxes? Taxes on property value paid to municipalities.

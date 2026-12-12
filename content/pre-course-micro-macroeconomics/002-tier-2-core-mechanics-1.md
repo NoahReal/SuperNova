@@ -106,3 +106,11 @@ Why: Works through the economy with lags. Thinking it sets all prices directly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Elasticity, Shifts of demand, Marginal analysis, Market structures).
 Model: What does price elasticity of demand measure? How sensitive quantity demanded is to price changes. What shifts the demand curve? Income, tastes, prices of related goods, expectations and population. What is marginal thinking? Deciding based on the extra benefit versus the extra cost of one more unit.
+
+Type: explain
+Q: Compare Elasticity and Shifts of demand. What is each one, and what is the key difference between them?
+Model: What does price elasticity of demand measure? How sensitive quantity demanded is to price changes. What shifts the demand curve? Income, tastes, prices of related goods, expectations and population.
+
+Type: explain
+Q: Compare Marginal analysis and Market structures. What is each one, and what is the key difference between them?
+Model: What is marginal thinking? Deciding based on the extra benefit versus the extra cost of one more unit. How does perfect competition differ from monopoly? Many price-taking firms versus a single firm with price power.

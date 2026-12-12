@@ -133,3 +133,11 @@ Why: Brno sits with a historic old town, at about 49.2°N, 16.6°E. Place it on 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vilnius, Warsaw, Kraków, Gdańsk).
 Model: Where is Vilnius, and what is it best known for? Lithuania. A baroque old town and the capital of Lithuania. Where is Warsaw, and what is it best known for? Poland. Rebuilt after World War II, a lively capital on the Vistula. Where is Kraków, and what is it best known for? Poland. A Gothic old town, Wawel Castle and a huge market square.
+
+Type: explain
+Q: Compare Vilnius and Warsaw. What is each one, and what is the key difference between them?
+Model: Where is Vilnius, and what is it best known for? Lithuania. A baroque old town and the capital of Lithuania. Where is Warsaw, and what is it best known for? Poland. Rebuilt after World War II, a lively capital on the Vistula.
+
+Type: explain
+Q: Compare Kraków and Gdańsk. What is each one, and what is the key difference between them?
+Model: Where is Kraków, and what is it best known for? Poland. A Gothic old town, Wawel Castle and a huge market square. Where is Gdańsk, and what is it best known for? Poland. The Solidarity movement's birthplace on the Baltic.

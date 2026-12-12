@@ -69,3 +69,11 @@ Why: Cheap chips and networks made it possible. Attention economy and privacy co
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Container revolution, Dot-com bubble, 2008 financial crisis, Smartphone era).
 Model: How did containers reshape economies? Cheap shipping let factories move to low-wage countries. What happened in the dot-com bubble? Internet stock valuations soared and crashed in 2000-02. What triggered the 2008 crisis? Subprime mortgage losses spread through leveraged banks holding securitized debt.
+
+Type: explain
+Q: Compare Container revolution and Dot-com bubble. What is each one, and what is the key difference between them?
+Model: How did containers reshape economies? Cheap shipping let factories move to low-wage countries. What happened in the dot-com bubble? Internet stock valuations soared and crashed in 2000-02.
+
+Type: explain
+Q: Compare 2008 financial crisis and Smartphone era. What is each one, and what is the key difference between them?
+Model: What triggered the 2008 crisis? Subprime mortgage losses spread through leveraged banks holding securitized debt. How did the smartphone shift the economy? It put computing and sensors in billions of pockets, enabling apps, gig work and mobile payments.

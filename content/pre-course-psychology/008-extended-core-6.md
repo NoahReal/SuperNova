@@ -119,3 +119,11 @@ Why: Situations shape behaviour. Attributing it to evil people.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Coping, Development, Attachment, Adolescence).
 Model: What is problem-focused coping? Acting to change the stressor. What did Piaget propose? Children pass through stages of cognitive development. What did Bowlby and Ainsworth study? How early bonds with caregivers shape development.
+
+Type: explain
+Q: Compare Coping and Development. What is each one, and what is the key difference between them?
+Model: What is problem-focused coping? Acting to change the stressor. What did Piaget propose? Children pass through stages of cognitive development.
+
+Type: explain
+Q: Compare Attachment and Adolescence. What is each one, and what is the key difference between them?
+Model: What did Bowlby and Ainsworth study? How early bonds with caregivers shape development. What changes in adolescence? Brain, identity and social relationships develop rapidly.

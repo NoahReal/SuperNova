@@ -106,3 +106,11 @@ Why: Funded from federal revenue. It is not a transfer between provinces.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Provinces and territories, Premier, Lieutenant governor, Unicameral legislatures).
 Model: How many provinces and territories does Canada have? Ten provinces and three territories. What is a premier? The head of a provincial government. What does a lieutenant governor do? Represents the Crown in each province.
+
+Type: explain
+Q: Compare Provinces and territories and Premier. What is each one, and what is the key difference between them?
+Model: How many provinces and territories does Canada have? Ten provinces and three territories. What is a premier? The head of a provincial government.
+
+Type: explain
+Q: Compare Lieutenant governor and Unicameral legislatures. What is each one, and what is the key difference between them?
+Model: What does a lieutenant governor do? Represents the Crown in each province. Do provinces have senates? No, provincial legislatures are unicameral.

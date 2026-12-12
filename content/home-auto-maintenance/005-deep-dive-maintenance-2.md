@@ -105,3 +105,11 @@ Why: Replace cracked caulk. Dry surfaces first.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Brake fluid, Tire rotation, Dashboard lights, Furnace maintenance).
 Model: Why replace brake fluid? It absorbs moisture, which lowers boiling point. Why rotate tires? Wear evens out so tires last longer. What does a red dashboard light mean? Stop safely, it signals a serious problem.
+
+Type: explain
+Q: Compare Brake fluid and Tire rotation. What is each one, and what is the key difference between them?
+Model: Why replace brake fluid? It absorbs moisture, which lowers boiling point. Why rotate tires? Wear evens out so tires last longer.
+
+Type: explain
+Q: Compare Dashboard lights and Furnace maintenance. What is each one, and what is the key difference between them?
+Model: What does a red dashboard light mean? Stop safely, it signals a serious problem. How often should a furnace be serviced? Once a year before winter.

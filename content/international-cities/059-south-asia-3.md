@@ -97,3 +97,11 @@ Why: Jodhpur sits in or beside a desert and with a historic old town, at about 2
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Varanasi, Amritsar, Udaipur, Jodhpur).
 Model: Where is Varanasi, and what is it best known for? India. The holy Ganges ghats and one of the oldest living cities. Where is Amritsar, and what is it best known for? India. The Golden Temple, the holiest Sikh shrine. Where is Udaipur, and what is it best known for? India. The City of Lakes and a floating palace.
+
+Type: explain
+Q: Compare Varanasi and Amritsar. What is each one, and what is the key difference between them?
+Model: Where is Varanasi, and what is it best known for? India. The holy Ganges ghats and one of the oldest living cities. Where is Amritsar, and what is it best known for? India. The Golden Temple, the holiest Sikh shrine.
+
+Type: explain
+Q: Compare Udaipur and Jodhpur. What is each one, and what is the key difference between them?
+Model: Where is Udaipur, and what is it best known for? India. The City of Lakes and a floating palace. Where is Jodhpur, and what is it best known for? India. The Blue City below Mehrangarh Fort.

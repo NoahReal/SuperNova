@@ -119,3 +119,11 @@ Why: It reads graph shape from the sign. Mixing up with the second derivative.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Quotient rule, Chain rule, Derivative of e^x, Derivative of ln x).
 Model: What is the quotient rule? (f/g)' = (f'g - fg') / g^2. What is the chain rule? (f(g(x)))' = f'(g(x)) times g'(x). What is the derivative of e^x? E^x.
+
+Type: explain
+Q: Compare Quotient rule and Chain rule. What is each one, and what is the key difference between them?
+Model: What is the quotient rule? (f/g)' = (f'g - fg') / g^2. What is the chain rule? (f(g(x)))' = f'(g(x)) times g'(x).
+
+Type: explain
+Q: Compare Derivative of e^x and Derivative of ln x. What is each one, and what is the key difference between them?
+Model: What is the derivative of e^x? E^x. What is the derivative of ln x? 1/x.

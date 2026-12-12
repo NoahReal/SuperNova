@@ -117,3 +117,11 @@ Why: 7 is neutral. Using temperature.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Heat transfer, Insulation, Metal feel, Microwave).
 Model: What are the three ways heat transfers? Conduction, convection and radiation. Why do thermos flasks keep drinks hot? A vacuum limits conduction and convection. Why does metal feel colder than wood? It conducts heat away faster.
+
+Type: explain
+Q: Compare Heat transfer and Insulation. What is each one, and what is the key difference between them?
+Model: What are the three ways heat transfers? Conduction, convection and radiation. Why do thermos flasks keep drinks hot? A vacuum limits conduction and convection.
+
+Type: explain
+Q: Compare Metal feel and Microwave. What is each one, and what is the key difference between them?
+Model: Why does metal feel colder than wood? It conducts heat away faster. How do microwaves heat food? They make water molecules rotate, producing heat.

@@ -82,3 +82,11 @@ Why: Scattering is stronger at short wavelengths. Sunsets look red because light
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Why salt melts ice, Rust, Boiling and altitude, Microwaves).
 Model: Why does salt melt ice on roads? It lowers the freezing point of water, so ice melts at lower temperatures. What causes rust? Iron reacts with oxygen and water to form iron oxide. Why does water boil at a lower temperature at altitude? Lower air pressure means less pressure to overcome, so it boils at lower temperature.
+
+Type: explain
+Q: Compare Why salt melts ice and Rust. What is each one, and what is the key difference between them?
+Model: Why does salt melt ice on roads? It lowers the freezing point of water, so ice melts at lower temperatures. What causes rust? Iron reacts with oxygen and water to form iron oxide.
+
+Type: explain
+Q: Compare Boiling and altitude and Microwaves. What is each one, and what is the key difference between them?
+Model: Why does water boil at a lower temperature at altitude? Lower air pressure means less pressure to overcome, so it boils at lower temperature. How do microwaves heat food? Microwaves make polar water molecules rotate, producing heat.

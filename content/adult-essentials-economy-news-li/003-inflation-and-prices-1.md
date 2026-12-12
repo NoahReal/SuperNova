@@ -106,3 +106,11 @@ Why: Inflation falls from 5 to 3 percent. Not the same as falling prices.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inflation, CPI, Bank of Canada target, Cost-push inflation).
 Model: What is inflation? A sustained rise in the general price level. What does the Consumer Price Index measure? The change in prices of a fixed basket of goods and services bought by households. What is the Bank of Canada's inflation target? Two percent, with a control range of one to three percent.
+
+Type: explain
+Q: Compare Inflation and CPI. What is each one, and what is the key difference between them?
+Model: What is inflation? A sustained rise in the general price level. What does the Consumer Price Index measure? The change in prices of a fixed basket of goods and services bought by households.
+
+Type: explain
+Q: Compare Bank of Canada target and Cost-push inflation. What is each one, and what is the key difference between them?
+Model: What is the Bank of Canada's inflation target? Two percent, with a control range of one to three percent. What is cost-push inflation? Prices rise because input costs like energy or wages rise.

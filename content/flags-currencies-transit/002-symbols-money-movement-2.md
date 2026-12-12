@@ -117,3 +117,11 @@ Why: Transit shapes the city. Peak crowding is extreme.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Yuan, Pound sterling, Swiss franc, Exchange rates).
 Model: What is China's currency? The renminbi, with yuan as the unit. What is the oldest currency still in use? The British pound, with roots in Anglo-Saxon times. Why is the Swiss franc a safe haven? Political stability, strong institutions and low inflation.
+
+Type: explain
+Q: Compare Yuan and Pound sterling. What is each one, and what is the key difference between them?
+Model: What is China's currency? The renminbi, with yuan as the unit. What is the oldest currency still in use? The British pound, with roots in Anglo-Saxon times.
+
+Type: explain
+Q: Compare Swiss franc and Exchange rates. What is each one, and what is the key difference between them?
+Model: Why is the Swiss franc a safe haven? Political stability, strong institutions and low inflation. What drives exchange rates? Interest rates, inflation, trade balances and investor sentiment.

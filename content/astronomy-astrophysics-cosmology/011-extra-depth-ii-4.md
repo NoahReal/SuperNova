@@ -117,3 +117,11 @@ Why: Not distance from the Sun. Blaming orbit shape.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Andromeda, Local Group, Observable universe, Kepler laws).
 Model: What is Andromeda? The nearest large spiral galaxy, about 2.5 million light-years away. What is the Local Group? The galaxy cluster including the Milky Way and Andromeda. What is the observable universe? The region from which light has had time to reach us.
+
+Type: explain
+Q: Compare Andromeda and Local Group. What is each one, and what is the key difference between them?
+Model: What is Andromeda? The nearest large spiral galaxy, about 2.5 million light-years away. What is the Local Group? The galaxy cluster including the Milky Way and Andromeda.
+
+Type: explain
+Q: Compare Observable universe and Kepler laws. What is each one, and what is the key difference between them?
+Model: What is the observable universe? The region from which light has had time to reach us. What does Kepler's third law say? Orbital period squared is proportional to semi-major axis cubed.

@@ -118,3 +118,11 @@ Why: Upselling and bundles raise it. Larger baskets can mean longer queues.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gross margin vs net margin, Markup vs margin, Cost of goods sold, Inventory shrink causes).
 Model: What is the difference between gross margin and net margin in retail? Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs. Why is a 50 percent markup not a 50 percent margin? Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin. What is cost of goods sold (COGS) in retail? The direct cost of the products a store actually sold in a period.
+
+Type: explain
+Q: Compare Gross margin vs net margin and Markup vs margin. What is each one, and what is the key difference between them?
+Model: What is the difference between gross margin and net margin in retail? Gross margin is sales minus cost of goods, net margin also subtracts rent, labour and other costs. Why is a 50 percent markup not a 50 percent margin? Markup is based on cost and margin on selling price, so a 50 percent markup gives a 33 percent margin.
+
+Type: explain
+Q: Compare Cost of goods sold and Inventory shrink causes. What is each one, and what is the key difference between them?
+Model: What is cost of goods sold (COGS) in retail? The direct cost of the products a store actually sold in a period. What are the main causes of retail shrink? Employee theft, shoplifting, administrative error and supplier fraud.

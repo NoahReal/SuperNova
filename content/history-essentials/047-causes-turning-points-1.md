@@ -118,3 +118,16 @@ Why: Calling the Estates General opened political conflict. Radicalization produ
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fall of Rome, Black Death (deep dive), Magna Carta (deep dive), Reformation (deep dive)).
 Model: Why did the Western Roman Empire fall in 476? Barbarian invasions, fiscal strain, political instability and weakened armies together ended imperial rule in the west. What was the impact of the Black Death (1347-51)? It killed perhaps a third of Europe, causing labor shortages that raised wages and weakened serfdom. What did Magna Carta (1215) establish? The principle that even the king is subject to law, limiting arbitrary power.
+
+Type: explain
+Q: Compare Fall of Rome and Black Death (deep dive). What is each one, and what is the key difference between them?
+Model: Why did the Western Roman Empire fall in 476? Barbarian invasions, fiscal strain, political instability and weakened armies together ended imperial rule in the west. What was the impact of the Black Death (1347-51)? It killed perhaps a third of Europe, causing labor shortages that raised wages and weakened serfdom.
+
+Type: explain
+Q: Compare Magna Carta (deep dive) and Reformation (deep dive). What is each one, and what is the key difference between them?
+Model: What did Magna Carta (1215) establish? The principle that even the king is subject to law, limiting arbitrary power. What sparked the Protestant Reformation? Luther's 95 Theses of 1517 challenged indulgences, aided by the printing press.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Magna Carta (deep dive) ; Black Death (deep dive) ; Reformation (deep dive) ; Peace of Westphalia (deep dive) ; French Revolution (deep dive)
+Why: Magna Carta (deep dive): 1215. Black Death (deep dive): 1347. Reformation (deep dive): 1517. Peace of Westphalia (deep dive): 1648. French Revolution (deep dive): 1789.

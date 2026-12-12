@@ -119,3 +119,16 @@ Why: It built identity. Saying Canada was conquered.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jacques Cartier, Champlain, New France, Plains of Abraham).
 Model: What did Jacques Cartier do? Explored the St Lawrence for France in the 1530s. Who founded Quebec City? Samuel de Champlain in 1608. What was New France? The French colony in North America from 1534 to 1763.
+
+Type: explain
+Q: Compare Jacques Cartier and Champlain. What is each one, and what is the key difference between them?
+Model: What did Jacques Cartier do? Explored the St Lawrence for France in the 1530s. Who founded Quebec City? Samuel de Champlain in 1608.
+
+Type: explain
+Q: Compare New France and Plains of Abraham. What is each one, and what is the key difference between them?
+Model: What was New France? The French colony in North America from 1534 to 1763. What happened on the Plains of Abraham? Britain won the 1759 battle that led to the conquest of New France.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: New France ; Champlain ; Plains of Abraham ; Treaty of Paris ; Quebec Act
+Why: New France: 1534. Champlain: 1608. Plains of Abraham: 1759. Treaty of Paris: 1763. Quebec Act: 1774.

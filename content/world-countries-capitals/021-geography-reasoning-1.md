@@ -106,3 +106,11 @@ Why: Ataturk moved the capital to central Anatolia. Istanbul remains the largest
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Largest countries, Smallest countries, Landlocked count, Equator countries).
 Model: Which are the five largest countries by area? Russia, Canada, China, the United States and Brazil. Which are the smallest countries? Vatican City, Monaco and Nauru. About how many countries are landlocked? Around 44.
+
+Type: explain
+Q: Compare Largest countries and Smallest countries. What is each one, and what is the key difference between them?
+Model: Which are the five largest countries by area? Russia, Canada, China, the United States and Brazil. Which are the smallest countries? Vatican City, Monaco and Nauru.
+
+Type: explain
+Q: Compare Landlocked count and Equator countries. What is each one, and what is the key difference between them?
+Model: About how many countries are landlocked? Around 44. Which countries does the equator cross? Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, Congo, DRC, Uganda, Kenya, Somalia, Indonesia and Maldives waters.

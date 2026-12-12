@@ -105,3 +105,11 @@ Why: Example: An affluent suburb. Neutral.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Austerity, Solvent, Remuneration, Lucrative).
 Model: What does “austerity” (aw-STAIR-ih-tee) mean? Strict economic conditions through government cuts. What does “solvent” (SOL-vunt) mean? Having more assets than liabilities and able to pay debts. What does “remuneration” (rih-myoo-nuh-RAY-shun) mean? Money paid for work or services.
+
+Type: explain
+Q: Compare Austerity and Solvent. What is each one, and what is the key difference between them?
+Model: What does “austerity” (aw-STAIR-ih-tee) mean? Strict economic conditions through government cuts. What does “solvent” (SOL-vunt) mean? Having more assets than liabilities and able to pay debts.
+
+Type: explain
+Q: Compare Remuneration and Lucrative. What is each one, and what is the key difference between them?
+Model: What does “remuneration” (rih-myoo-nuh-RAY-shun) mean? Money paid for work or services. What does “lucrative” (LOO-kruh-tiv) mean? Producing a great deal of profit.

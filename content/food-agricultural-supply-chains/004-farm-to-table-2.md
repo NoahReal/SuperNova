@@ -81,3 +81,11 @@ Why: Property rights reduce the race to fish. Enforcement and illegal fishing un
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Supermarket buying power, Export bans, Seed patents, Cold storage and ripening).
 Model: How do supermarkets shape farming? Large buyers demand standards and low prices, squeezing growers. Why do countries ban food exports? To protect domestic prices in a crisis, as India did with rice in 2023. How do seed patents affect farmers? Companies own patented varieties, so farmers must buy new seed each season.
+
+Type: explain
+Q: Compare Supermarket buying power and Export bans. What is each one, and what is the key difference between them?
+Model: How do supermarkets shape farming? Large buyers demand standards and low prices, squeezing growers. Why do countries ban food exports? To protect domestic prices in a crisis, as India did with rice in 2023.
+
+Type: explain
+Q: Compare Seed patents and Cold storage and ripening. What is each one, and what is the key difference between them?
+Model: How do seed patents affect farmers? Companies own patented varieties, so farmers must buy new seed each season. Why are bananas shipped green? Ethylene ripening in the destination controls timing to avoid spoilage.

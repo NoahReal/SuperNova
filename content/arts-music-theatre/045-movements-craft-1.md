@@ -118,3 +118,11 @@ Why: Improvisation and syncopation defined it. Racial segregation limited early 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Impressionism (deep dive), Cubism (deep dive), Surrealism (deep dive), Renaissance perspective).
 Model: What did the Impressionists paint? Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise. What is Cubism? Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once. What did Surrealists seek? To express the unconscious through dreamlike imagery, as with Dali and Magritte.
+
+Type: explain
+Q: Compare Impressionism (deep dive) and Cubism (deep dive). What is each one, and what is the key difference between them?
+Model: What did the Impressionists paint? Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise. What is Cubism? Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once.
+
+Type: explain
+Q: Compare Surrealism (deep dive) and Renaissance perspective. What is each one, and what is the key difference between them?
+Model: What did Surrealists seek? To express the unconscious through dreamlike imagery, as with Dali and Magritte. How did Renaissance painters create depth? Linear perspective with a vanishing point, as formalized by Brunelleschi and Alberti.

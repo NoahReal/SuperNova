@@ -119,3 +119,11 @@ Why: Inverses solve Ax = b directly. Inverting a zero-determinant matrix.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vector, Dot product, Matrix, Matrix multiplication).
 Model: What is a vector? A quantity with magnitude and direction, often written as a list of numbers. What does the dot product measure? The sum of products of components, showing how aligned two vectors are. What is a matrix? A rectangular array of numbers that can represent a linear transformation.
+
+Type: explain
+Q: Compare Vector and Dot product. What is each one, and what is the key difference between them?
+Model: What is a vector? A quantity with magnitude and direction, often written as a list of numbers. What does the dot product measure? The sum of products of components, showing how aligned two vectors are.
+
+Type: explain
+Q: Compare Matrix and Matrix multiplication. What is each one, and what is the key difference between them?
+Model: What is a matrix? A rectangular array of numbers that can represent a linear transformation. When can you multiply two matrices? When the columns of the first equal the rows of the second.

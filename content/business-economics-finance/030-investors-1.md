@@ -28,35 +28,43 @@ Jim Simons: Mathematician who built Renaissance Technologies, the most successfu
 ## Questions
 
 Type: short
-Q: Which investor fits this description: Father of value investing, The Intelligent Investor, Buffett's mentor.
+Q: Father of value investing, The Intelligent Investor, Buffett's mentor. Which investor is this?
 A: Benjamin Graham
 Choices: Warren Buffett ; Peter Lynch
 
 Type: short
-Q: Which investor fits this description: Best-known investor ever, buy great businesses at fair prices and hold.
+Q: Best-known investor ever, buy great businesses at fair prices and hold. Which investor is this?
 A: Warren Buffett
 Choices: Prem Watsa ; George Soros
 
 Type: short
-Q: Which investor fits this description: Fidelity Magellan fund, "invest in what you know."
+Q: Fidelity Magellan fund, "invest in what you know." Which investor is this?
 A: Peter Lynch
 Choices: Michael Burry ; Carl Icahn
 
 Type: short
-Q: Which investor fits this description: Founded Vanguard and the first index fund.
+Q: Founded Vanguard and the first index fund. Which investor is this?
 A: John Bogle
 Choices: Carl Icahn ; George Soros
 
 Type: short
-Q: Which investor fits this description: "Broke the Bank of England" shorting the pound (1992).
+Q: "Broke the Bank of England" shorting the pound (1992). Which investor is this?
 A: George Soros
 Choices: Michael Burry ; Warren Buffett
 
 Type: short
-Q: Which investor fits this description: Mathematician who built Renaissance Technologies, the most successful quant fund.
+Q: Mathematician who built Renaissance Technologies, the most successful quant fund. Which investor is this?
 A: Jim Simons
 Choices: Carl Icahn ; Warren Buffett
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Benjamin Graham, Warren Buffett, Peter Lynch, John Bogle).
 Model: Benjamin Graham: Father of value investing, The Intelligent Investor, Buffett's mentor. Warren Buffett: Best-known investor ever, buy great businesses at fair prices and hold. Peter Lynch: Fidelity Magellan fund, "invest in what you know.".
+
+Type: explain
+Q: Compare Benjamin Graham and Warren Buffett. What is each one, and what is the key difference between them?
+Model: Benjamin Graham: Father of value investing, The Intelligent Investor, Buffett's mentor. Warren Buffett: Best-known investor ever, buy great businesses at fair prices and hold.
+
+Type: explain
+Q: Compare Peter Lynch and John Bogle. What is each one, and what is the key difference between them?
+Model: Peter Lynch: Fidelity Magellan fund, "invest in what you know.". John Bogle: Founded Vanguard and the first index fund.

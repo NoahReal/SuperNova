@@ -69,3 +69,11 @@ Why: Majors hire from regionals, draining them. Higher wages raise fares or redu
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fleet commonality, Leasing, Airline alliances, Pilot shortage economics).
 Model: Why do airlines favor a single aircraft family? Shared pilots, parts and training cut costs and allow flexible crewing. Why do many airlines lease aircraft? Leasing preserves capital and gives fleet flexibility, lessors own about half of the world's fleet. Why do airlines join alliances like Star Alliance? Codeshares and shared lounges let them sell connections across partners' networks.
+
+Type: explain
+Q: Compare Fleet commonality and Leasing. What is each one, and what is the key difference between them?
+Model: Why do airlines favor a single aircraft family? Shared pilots, parts and training cut costs and allow flexible crewing. Why do many airlines lease aircraft? Leasing preserves capital and gives fleet flexibility, lessors own about half of the world's fleet.
+
+Type: explain
+Q: Compare Airline alliances and Pilot shortage economics. What is each one, and what is the key difference between them?
+Model: Why do airlines join alliances like Star Alliance? Codeshares and shared lounges let them sell connections across partners' networks. Why do regional airlines struggle with pilot supply? Low pay and training cost, plus the 1,500-hour rule in the US, limit new pilots.

@@ -106,3 +106,11 @@ Why: It contrasts with integrative bargaining. Treating all talks as fixed pie.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Emotional intelligence, Organizational citizenship, Job design, Teams).
 Model: What is emotional intelligence? Perceiving, understanding and managing emotions in yourself and others. What is organizational citizenship behaviour? Voluntary helpful behaviour beyond formal duties. What does job enrichment do? Adds responsibility and autonomy to jobs.
+
+Type: explain
+Q: Compare Emotional intelligence and Organizational citizenship. What is each one, and what is the key difference between them?
+Model: What is emotional intelligence? Perceiving, understanding and managing emotions in yourself and others. What is organizational citizenship behaviour? Voluntary helpful behaviour beyond formal duties.
+
+Type: explain
+Q: Compare Job design and Teams. What is each one, and what is the key difference between them?
+Model: What does job enrichment do? Adds responsibility and autonomy to jobs. What distinguishes a team from a group? Interdependent work toward shared goals with mutual accountability.

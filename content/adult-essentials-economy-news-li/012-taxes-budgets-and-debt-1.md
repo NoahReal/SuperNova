@@ -105,3 +105,11 @@ Why: Sales taxes are partly regressive. Rebates can offset it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Progressive tax, Marginal tax rate, GST and HST, Deficit and debt).
 Model: What is a progressive tax system? Higher income is taxed at higher rates. What is a marginal tax rate? The rate on your next dollar of income. What is the GST? A federal 5 percent sales tax, and harmonized taxes combine it with provincial sales taxes.
+
+Type: explain
+Q: Compare Progressive tax and Marginal tax rate. What is each one, and what is the key difference between them?
+Model: What is a progressive tax system? Higher income is taxed at higher rates. What is a marginal tax rate? The rate on your next dollar of income.
+
+Type: explain
+Q: Compare GST and HST and Deficit and debt. What is each one, and what is the key difference between them?
+Model: What is the GST? A federal 5 percent sales tax, and harmonized taxes combine it with provincial sales taxes. What is the difference between a deficit and a debt? Deficit is the yearly gap between spending and revenue, debt is the accumulated total.

@@ -118,3 +118,11 @@ Why: Capacity. Surplus.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Burden, QALY, HTA, Telehealth).
 Model: What is DALY? Disability-adjusted life year measuring disease burden. What is a QALY? A quality-adjusted life year used to evaluate treatments. What is health technology assessment? Evaluating the value of treatments.
+
+Type: explain
+Q: Compare Burden and QALY. What is each one, and what is the key difference between them?
+Model: What is DALY? Disability-adjusted life year measuring disease burden. What is a QALY? A quality-adjusted life year used to evaluate treatments.
+
+Type: explain
+Q: Compare HTA and Telehealth. What is each one, and what is the key difference between them?
+Model: What is health technology assessment? Evaluating the value of treatments. What is telehealth? Remote care via technology.

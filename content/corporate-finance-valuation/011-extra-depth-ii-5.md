@@ -105,3 +105,11 @@ Why: It stabilizes cash flows. Speculate.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Real options, Sensitivity, Hurdle rate, Agency problem).
 Model: What is a real option? Flexibility to expand, delay or abandon. What is sensitivity analysis? Testing how outputs change with inputs. What is a hurdle rate? The minimum required return on a project.
+
+Type: explain
+Q: Compare Real options and Sensitivity. What is each one, and what is the key difference between them?
+Model: What is a real option? Flexibility to expand, delay or abandon. What is sensitivity analysis? Testing how outputs change with inputs.
+
+Type: explain
+Q: Compare Hurdle rate and Agency problem. What is each one, and what is the key difference between them?
+Model: What is a hurdle rate? The minimum required return on a project. What is the agency problem? Managers' interests diverge from owners'.

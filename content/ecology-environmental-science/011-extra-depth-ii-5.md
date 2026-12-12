@@ -105,3 +105,11 @@ Why: Fisheries. Cooperation.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pollinators, Wetlands, Coral reefs, Mangroves).
 Model: Why are pollinators important? Many crops depend on them. What do wetlands do? Filter water, absorb floods and store carbon. Why are coral reefs threatened? Warming and acidification cause bleaching.
+
+Type: explain
+Q: Compare Pollinators and Wetlands. What is each one, and what is the key difference between them?
+Model: Why are pollinators important? Many crops depend on them. What do wetlands do? Filter water, absorb floods and store carbon.
+
+Type: explain
+Q: Compare Coral reefs and Mangroves. What is each one, and what is the key difference between them?
+Model: Why are coral reefs threatened? Warming and acidification cause bleaching. What do mangroves protect? Coasts from storms and nurseries for fish.

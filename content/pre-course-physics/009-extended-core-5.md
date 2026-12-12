@@ -119,3 +119,11 @@ Why: Branches work independently. Saying current is equal.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Coulomb, Electric field, Current, Voltage).
 Model: What does Coulomb's law say? Force between charges falls with distance squared. What is an electric field? The force per unit charge at a point. What is electric current? The flow of charge, in amperes.
+
+Type: explain
+Q: Compare Coulomb and Electric field. What is each one, and what is the key difference between them?
+Model: What does Coulomb's law say? Force between charges falls with distance squared. What is an electric field? The force per unit charge at a point.
+
+Type: explain
+Q: Compare Current and Voltage. What is each one, and what is the key difference between them?
+Model: What is electric current? The flow of charge, in amperes. What is voltage? Energy per unit charge.

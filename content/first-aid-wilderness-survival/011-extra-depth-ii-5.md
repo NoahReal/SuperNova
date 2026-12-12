@@ -93,3 +93,11 @@ Why: It saves lives. Not needed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Avalanche, River crossing, Foraging, Leave No Trace).
 Model: What gear helps avalanche rescue? Beacon, probe and shovel. How should you cross a river? Face upstream, unbuckle pack and use poles. Why be careful foraging plants? Many look like poisonous species.
+
+Type: explain
+Q: Compare Avalanche and River crossing. What is each one, and what is the key difference between them?
+Model: What gear helps avalanche rescue? Beacon, probe and shovel. How should you cross a river? Face upstream, unbuckle pack and use poles.
+
+Type: explain
+Q: Compare Foraging and Leave No Trace. What is each one, and what is the key difference between them?
+Model: Why be careful foraging plants? Many look like poisonous species. What is Leave No Trace? Principles for minimizing outdoor impact.

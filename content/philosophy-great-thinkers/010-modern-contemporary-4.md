@@ -69,3 +69,11 @@ Why: Care and context matter alongside abstract principles. Can conflict with im
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Trolley problem, Veganism ethics debate, Feminist philosophy, Ethics of care).
 Model: What does the trolley problem illustrate? Tension between consequentialist and duty-based intuitions about killing versus letting die. What is Peter Singer's argument on animals? Interests, including suffering, matter regardless of species, so animal suffering counts. What do feminist philosophers examine? How gender shapes knowledge, ethics and politics.
+
+Type: explain
+Q: Compare Trolley problem and Veganism ethics debate. What is each one, and what is the key difference between them?
+Model: What does the trolley problem illustrate? Tension between consequentialist and duty-based intuitions about killing versus letting die. What is Peter Singer's argument on animals? Interests, including suffering, matter regardless of species, so animal suffering counts.
+
+Type: explain
+Q: Compare Feminist philosophy and Ethics of care. What is each one, and what is the key difference between them?
+Model: What do feminist philosophers examine? How gender shapes knowledge, ethics and politics. What is the ethics of care? Moral thinking centred on relationships and responsibility to those dependent on us.

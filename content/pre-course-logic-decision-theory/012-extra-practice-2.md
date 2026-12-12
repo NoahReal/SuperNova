@@ -71,3 +71,11 @@ Why: Better choices. Evaluating options in isolation.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Base rate neglect, Framing effect, Prisoner's dilemma, Opportunity framing).
 Model: What is base rate neglect? Ignoring how common something is when judging probability. What is the framing effect? Choices change with how identical options are described. Why do rational players defect in a one-shot prisoner's dilemma? Defecting is each player's best response whatever the other does.
+
+Type: explain
+Q: Compare Base rate neglect and Framing effect. What is each one, and what is the key difference between them?
+Model: What is base rate neglect? Ignoring how common something is when judging probability. What is the framing effect? Choices change with how identical options are described.
+
+Type: explain
+Q: Compare Prisoner's dilemma and Opportunity framing. What is each one, and what is the key difference between them?
+Model: Why do rational players defect in a one-shot prisoner's dilemma? Defecting is each player's best response whatever the other does. Why compare options to the best alternative? Value depends on what you give up.

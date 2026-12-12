@@ -106,3 +106,11 @@ Why: Loftus showed leading questions alter recall. Vivid confidence is not proof
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Working memory, Forgetting curve, Spacing effect, Testing effect).
 Model: What is working memory and roughly how much can it hold? A short-term workspace for manipulating information, holding about four chunks at once. What does Ebbinghaus's forgetting curve show? Memory for new material drops steeply at first, then levels off. Why does spaced practice beat massed practice? Retrieving after some forgetting strengthens memory more than repeating while it is fresh.
+
+Type: explain
+Q: Compare Working memory and Forgetting curve. What is each one, and what is the key difference between them?
+Model: What is working memory and roughly how much can it hold? A short-term workspace for manipulating information, holding about four chunks at once. What does Ebbinghaus's forgetting curve show? Memory for new material drops steeply at first, then levels off.
+
+Type: explain
+Q: Compare Spacing effect and Testing effect. What is each one, and what is the key difference between them?
+Model: Why does spaced practice beat massed practice? Retrieving after some forgetting strengthens memory more than repeating while it is fresh. Why does retrieval practice beat rereading? Pulling information out of memory strengthens it more than seeing it again.

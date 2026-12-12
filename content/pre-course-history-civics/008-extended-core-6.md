@@ -119,3 +119,11 @@ Why: Canada is one. Thinking the monarch rules directly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Globalization, Democracy, Constitution, Rule of law).
 Model: What is globalization? Growing connection of economies, cultures and people worldwide. What are core features of democracy? Free elections, rule of law and protected rights. What is a constitution? The basic law setting how government works and what it cannot do.
+
+Type: explain
+Q: Compare Globalization and Democracy. What is each one, and what is the key difference between them?
+Model: What is globalization? Growing connection of economies, cultures and people worldwide. What are core features of democracy? Free elections, rule of law and protected rights.
+
+Type: explain
+Q: Compare Constitution and Rule of law. What is each one, and what is the key difference between them?
+Model: What is a constitution? The basic law setting how government works and what it cannot do. What does the rule of law mean? Everyone, including rulers, is subject to the same laws.

@@ -105,3 +105,11 @@ Why: They show attention. Fake listening is detectable.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anchoring first, Concession size, Escalation of commitment, Posture and power).
 Model: Should you make the first offer? If you know the market, yes, it anchors the range. What should concessions signal? Smaller each time, signalling you're near your limit. What is escalation of commitment? Continuing a failing course because of past investment.
+
+Type: explain
+Q: Compare Anchoring first and Concession size. What is each one, and what is the key difference between them?
+Model: Should you make the first offer? If you know the market, yes, it anchors the range. What should concessions signal? Smaller each time, signalling you're near your limit.
+
+Type: explain
+Q: Compare Escalation of commitment and Posture and power. What is each one, and what is the key difference between them?
+Model: What is escalation of commitment? Continuing a failing course because of past investment. What does open posture signal? Confidence and receptiveness.

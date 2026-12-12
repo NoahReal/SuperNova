@@ -33,45 +33,53 @@ Leader of the Opposition: The first speaker of the Opposition side.
 ## Questions
 
 Type: short
-Q: Which item fits this description: A speech where a side builds its case
+Q: A speech where a side builds its case. Which thing is this?
 A: Constructive speech
 Choices: Inherency ; Burden of rejoinder
 
 Type: short
-Q: Which item fits this description: A speech or part of one that answers the other side's arguments
+Q: A speech or part of one that answers the other side's arguments. Which thing is this?
 A: Rebuttal
 Choices: Judge paradigm ; Crossfire
 
 Type: short
-Q: Which item fits this description: A period when one debater questions the other
+Q: A period when one debater questions the other. Which thing is this?
 A: Cross-examination
 Choices: Framework ; Impact
 
 Type: short
-Q: Which item fits this description: A questioning period where both debaters question each other
+Q: A questioning period where both debaters question each other. Which thing is this?
 A: Crossfire
 Choices: Value criterion ; Topicality
 
 Type: short
-Q: Which item fits this description: A short interjection a speaker may accept from the other side
+Q: A short interjection a speaker may accept from the other side. Which thing is this?
 A: Point of information (POI)
 Choices: Signposting ; Status quo
 
 Type: short
-Q: Which item fits this description: The closing speech that summarizes a side's case without new arguments
+Q: The closing speech that summarizes a side's case without new arguments. Which thing is this?
 A: Whip speech
 Choices: World Schools Debate ; Weighing
 
 Type: short
-Q: Which item fits this description: The first speaker of the Government side
+Q: The first speaker of the Government side. Which thing is this?
 A: Prime Minister
 Choices: Crossfire ; Contention
 
 Type: short
-Q: Which item fits this description: The first speaker of the Opposition side
+Q: The first speaker of the Opposition side. Which thing is this?
 A: Leader of the Opposition
 Choices: Public Forum debate ; Reason for decision (RFD)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Constructive speech, Rebuttal, Cross-examination, Crossfire).
 Model: Constructive speech: A speech where a side builds its case. Rebuttal: A speech or part of one that answers the other side's arguments. Cross-examination: A period when one debater questions the other.
+
+Type: explain
+Q: Compare Constructive speech and Rebuttal. What is each one, and what is the key difference between them?
+Model: Constructive speech: A speech where a side builds its case. Rebuttal: A speech or part of one that answers the other side's arguments.
+
+Type: explain
+Q: Compare Cross-examination and Crossfire. What is each one, and what is the key difference between them?
+Model: Cross-examination: A period when one debater questions the other. Crossfire: A questioning period where both debaters question each other.

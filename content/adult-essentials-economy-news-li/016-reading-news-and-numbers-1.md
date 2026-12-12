@@ -106,3 +106,11 @@ Why: A rare disease test positive is often a false alarm. Combine test accuracy 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mean vs median, Percentage vs percentage point, Correlation vs causation, Sample size and margin of error).
 Model: Why is the median often better for income? A few very high incomes pull the mean up. What is the difference between percent and percentage point? Going from 4 to 5 percent is one percentage point and a 25 percent rise. Why does correlation not prove causation? Two things can move together because of a third factor or chance.
+
+Type: explain
+Q: Compare Mean vs median and Percentage vs percentage point. What is each one, and what is the key difference between them?
+Model: Why is the median often better for income? A few very high incomes pull the mean up. What is the difference between percent and percentage point? Going from 4 to 5 percent is one percentage point and a 25 percent rise.
+
+Type: explain
+Q: Compare Correlation vs causation and Sample size and margin of error. What is each one, and what is the key difference between them?
+Model: Why does correlation not prove causation? Two things can move together because of a third factor or chance. What does a poll's margin of error mean? The range within which the true value likely lies, usually with 95 percent confidence.

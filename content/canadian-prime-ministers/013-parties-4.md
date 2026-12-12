@@ -92,3 +92,11 @@ Why: Reunited the right after Reform and Alliance splits. Stephen Harper won its
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stephen Harper: party, Justin Trudeau: party, Mark Carney: party, Liberal-Conservative).
 Model: Which party did Stephen Harper lead as prime minister? Conservative. Which party did Justin Trudeau lead as prime minister? Liberal. Which party did Mark Carney lead as prime minister? Liberal.
+
+Type: explain
+Q: Compare Stephen Harper: party and Justin Trudeau: party. What is each one, and what is the key difference between them?
+Model: Which party did Stephen Harper lead as prime minister? Conservative. Which party did Justin Trudeau lead as prime minister? Liberal.
+
+Type: explain
+Q: Compare Mark Carney: party and Liberal-Conservative. What is each one, and what is the key difference between them?
+Model: Which party did Mark Carney lead as prime minister? Liberal. What was Macdonald's party called? The Liberal-Conservative Party.

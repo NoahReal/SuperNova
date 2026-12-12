@@ -117,3 +117,11 @@ Why: Superforecasters track it. Overconfidence is common.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Poisson distribution, Expected value fallacy, Gambler's fallacy, Monty Hall).
 Model: When is the Poisson distribution used? For counts of rare events in fixed time. Why isn't expected value always the right guide? Risk and ruin matter, not just averages. What is the gambler's fallacy? Believing past random outcomes affect future independent ones.
+
+Type: explain
+Q: Compare Poisson distribution and Expected value fallacy. What is each one, and what is the key difference between them?
+Model: When is the Poisson distribution used? For counts of rare events in fixed time. Why isn't expected value always the right guide? Risk and ruin matter, not just averages.
+
+Type: explain
+Q: Compare Gambler's fallacy and Monty Hall. What is each one, and what is the key difference between them?
+Model: What is the gambler's fallacy? Believing past random outcomes affect future independent ones. Why should you switch in the Monty Hall problem? Switching wins two thirds of the time.

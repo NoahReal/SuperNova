@@ -33,45 +33,53 @@ Cal Ripken Jr.: Broke Gehrig's streak with 2,632 straight games.
 ## Questions
 
 Type: short
-Q: Which people fits this description: Switch-hitting Yankees icon.
+Q: Switch-hitting Yankees icon. Which person is this?
 A: Mickey Mantle
 Choices: Cal Ripken Jr. ; Willie Mays
 
 Type: short
-Q: Which people fits this description: Highest career batting average ever (.366).
+Q: Highest career batting average ever (.366). Which person is this?
 A: Ty Cobb
 Choices: Tyler O'Neill ; Dennis Martínez
 
 Type: short
-Q: Which people fits this description: First Latin American Hall of Famer, died in a 1972 humanitarian plane crash.
+Q: First Latin American Hall of Famer, died in a 1972 humanitarian plane crash. Which person is this?
 A: Roberto Clemente
 Choices: Andre Dawson ; Derek Jeter
 
 Type: short
-Q: Which people fits this description: Yankees captain known for clutch hits like "the Flip."
+Q: Yankees captain known for clutch hits like "the Flip." Which person is this?
 A: Derek Jeter
 Choices: Larry Walker ; Gerrit Cole
 
 Type: short
-Q: Which people fits this description: "The Kid" with the beautiful swing.
+Q: "The Kid" with the beautiful swing. Which person is this?
 A: Ken Griffey Jr.
 Choices: Lou Gehrig ; Tarik Skubal
 
 Type: short
-Q: Which people fits this description: All-time home-run king, career clouded by steroid allegations.
+Q: All-time home-run king, career clouded by steroid allegations. Which person is this?
 A: Barry Bonds
 Choices: Roy Halladay ; John Schneider
 
 Type: short
-Q: Which people fits this description: "Charlie Hustle," banned for betting until his reinstatement after death (2025).
+Q: "Charlie Hustle," banned for betting until his reinstatement after death (2025). Which person is this?
 A: Pete Rose
 Choices: Tarik Skubal ; Éric Gagné
 
 Type: short
-Q: Which people fits this description: Broke Gehrig's streak with 2,632 straight games.
+Q: Broke Gehrig's streak with 2,632 straight games. Which person is this?
 A: Cal Ripken Jr.
 Choices: Roger Clemens ; Kyle Tucker
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mickey Mantle, Ty Cobb, Roberto Clemente, Derek Jeter).
 Model: Mickey Mantle: Switch-hitting Yankees icon. Ty Cobb: Highest career batting average ever (.366). Roberto Clemente: First Latin American Hall of Famer, died in a 1972 humanitarian plane crash.
+
+Type: explain
+Q: Compare Mickey Mantle and Ty Cobb. What is each one, and what is the key difference between them?
+Model: Mickey Mantle: Switch-hitting Yankees icon. Ty Cobb: Highest career batting average ever (.366).
+
+Type: explain
+Q: Compare Roberto Clemente and Derek Jeter. What is each one, and what is the key difference between them?
+Model: Roberto Clemente: First Latin American Hall of Famer, died in a 1972 humanitarian plane crash. Derek Jeter: Yankees captain known for clutch hits like "the Flip.".

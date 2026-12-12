@@ -99,3 +99,11 @@ Why: It also forms past tenses. Using etre for age.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Articles, Verbs, Negation, Numbers).
 Model: What are the French definite articles? Le, la, l' and les. What is etre? To be. How do you form negation in French? Surround the verb with ne and pas.
+
+Type: explain
+Q: Compare Articles and Verbs. What is each one, and what is the key difference between them?
+Model: What are the French definite articles? Le, la, l' and les. What is etre? To be.
+
+Type: explain
+Q: Compare Negation and Numbers. What is each one, and what is the key difference between them?
+Model: How do you form negation in French? Surround the verb with ne and pas. How do you say eighty in French? Quatre-vingts.

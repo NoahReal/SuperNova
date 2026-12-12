@@ -69,3 +69,11 @@ Why: Rich telemetry helps debugging. Data volume is costly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Encryption at rest and transit, Incident response, Rate limiting, Observability).
 Model: What is the difference between at rest and in transit encryption? At rest protects stored data, in transit protects data moving over networks. What are incident response steps? Prepare, detect, contain, eradicate, recover and review. What is rate limiting? Capping requests per client to prevent abuse.
+
+Type: explain
+Q: Compare Encryption at rest and transit and Incident response. What is each one, and what is the key difference between them?
+Model: What is the difference between at rest and in transit encryption? At rest protects stored data, in transit protects data moving over networks. What are incident response steps? Prepare, detect, contain, eradicate, recover and review.
+
+Type: explain
+Q: Compare Rate limiting and Observability. What is each one, and what is the key difference between them?
+Model: What is rate limiting? Capping requests per client to prevent abuse. What is observability? Understanding system state from logs, metrics and traces.

@@ -95,3 +95,11 @@ Why: It exposes clumsy phrasing. Skimming silently.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Revision strategy, Voice, Show vs tell, Hook).
 Model: What is reverse outlining? Listing each paragraph's main point after drafting to check structure. What is a writer's voice? The distinctive personality conveyed through word choice and rhythm. What does show, don't tell mean? Use concrete detail rather than stating conclusions.
+
+Type: explain
+Q: Compare Revision strategy and Voice. What is each one, and what is the key difference between them?
+Model: What is reverse outlining? Listing each paragraph's main point after drafting to check structure. What is a writer's voice? The distinctive personality conveyed through word choice and rhythm.
+
+Type: explain
+Q: Compare Show vs tell and Hook. What is each one, and what is the key difference between them?
+Model: What does show, don't tell mean? Use concrete detail rather than stating conclusions. What is a hook? An opening that grabs the reader.

@@ -117,3 +117,11 @@ Why: Repeated application of A scales each eigen-direction by lambda each time. 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Matrix as transformation, Matrix multiplication order, Identity and inverse, Determinant).
 Model: What does multiplying a vector by a matrix do? Applies a linear transformation, such as a rotation, stretch or projection. Is matrix multiplication commutative? No, AB and BA are generally different. What does the inverse of a matrix A do? It undoes A, so A times its inverse is the identity matrix.
+
+Type: explain
+Q: Compare Matrix as transformation and Matrix multiplication order. What is each one, and what is the key difference between them?
+Model: What does multiplying a vector by a matrix do? Applies a linear transformation, such as a rotation, stretch or projection. Is matrix multiplication commutative? No, AB and BA are generally different.
+
+Type: explain
+Q: Compare Identity and inverse and Determinant. What is each one, and what is the key difference between them?
+Model: What does the inverse of a matrix A do? It undoes A, so A times its inverse is the identity matrix. What does the determinant of a matrix represent geometrically? The factor by which the transformation scales area or volume, with a sign for orientation flips.

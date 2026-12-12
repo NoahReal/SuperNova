@@ -32,45 +32,53 @@ Sovereignty: Supreme authority over a territory.
 ## Questions
 
 Type: short
-Q: Which political term fits this description: From the French Revolution's seating, left favours equality and change, right favours tradition and markets (broadly).
+Q: From the French Revolution's seating, left favours equality and change, right favours tradition and markets (broadly). Which political term is this?
 A: Left vs right
 Choices: Referendum ; Geopolitics
 
 Type: short
-Q: Which political term fits this description: Supported by both major parties.
+Q: Supported by both major parties. Which political term is this?
 A: Bipartisan
 Choices: Civil liberties ; Left vs right
 
 Type: short
-Q: Which political term fits this description: Several parties share power.
+Q: Several parties share power. Which political term is this?
 A: Coalition government
 Choices: Confidence vote ; Lobbying
 
 Type: short
-Q: Which political term fits this description: Vote on whether the government keeps the legislature's support.
+Q: Vote on whether the government keeps the legislature's support. Which political term is this?
 A: Confidence vote
 Choices: Diplomatic immunity ; Sovereignty
 
 Type: short
-Q: Which political term fits this description: Drawing districts to favour a party.
+Q: Drawing districts to favour a party. Which political term is this?
 A: Gerrymandering
 Choices: Referendum ; Sanctions
 
 Type: short
-Q: Which political term fits this description: Trying to influence lawmakers.
+Q: Trying to influence lawmakers. Which political term is this?
 A: Lobbying
 Choices: Diplomatic immunity ; Bipartisan
 
 Type: short
-Q: Which political term fits this description: Direct public vote on a question.
+Q: Direct public vote on a question. Which political term is this?
 A: Referendum
 Choices: Diplomatic immunity ; Sanctions
 
 Type: short
-Q: Which political term fits this description: Supreme authority over a territory.
+Q: Supreme authority over a territory. Which political term is this?
 A: Sovereignty
 Choices: Diplomatic immunity ; Lobbying
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Left vs right, Bipartisan, Coalition government, Confidence vote).
 Model: Left vs right: From the French Revolution's seating, left favours equality and change, right favours tradition and markets (broadly). Bipartisan: Supported by both major parties. Coalition government: Several parties share power.
+
+Type: explain
+Q: Compare Left vs right and Bipartisan. What is each one, and what is the key difference between them?
+Model: Left vs right: From the French Revolution's seating, left favours equality and change, right favours tradition and markets (broadly). Bipartisan: Supported by both major parties.
+
+Type: explain
+Q: Compare Coalition government and Confidence vote. What is each one, and what is the key difference between them?
+Model: Coalition government: Several parties share power. Confidence vote: Vote on whether the government keeps the legislature's support.

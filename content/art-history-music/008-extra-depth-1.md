@@ -106,3 +106,11 @@ Why: He also sculpted David. Crediting Raphael.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cave art, Egyptian art, Greek art, Gothic).
 Model: What is Lascaux known for? Prehistoric cave paintings in France. What marks ancient Egyptian art? Stylized figures and symbolic conventions. What did classical Greek sculpture emphasize? Idealized proportion and balance.
+
+Type: explain
+Q: Compare Cave art and Egyptian art. What is each one, and what is the key difference between them?
+Model: What is Lascaux known for? Prehistoric cave paintings in France. What marks ancient Egyptian art? Stylized figures and symbolic conventions.
+
+Type: explain
+Q: Compare Greek art and Gothic. What is each one, and what is the key difference between them?
+Model: What did classical Greek sculpture emphasize? Idealized proportion and balance. What defines Gothic cathedrals? Pointed arches, ribbed vaults and flying buttresses.

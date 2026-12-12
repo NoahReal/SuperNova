@@ -70,3 +70,11 @@ Why: Ecology. Saying energy is destroyed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Evolution misconceptions, Control and variable, Homeostasis, Ecosystem energy).
 Model: Does evolution have a goal? No, it is not directed, selection acts on existing variation. Why does an experiment need a control? To isolate the effect of the variable being tested. How does negative feedback keep conditions stable? A change triggers a response that reverses the change.
+
+Type: explain
+Q: Compare Evolution misconceptions and Control and variable. What is each one, and what is the key difference between them?
+Model: Does evolution have a goal? No, it is not directed, selection acts on existing variation. Why does an experiment need a control? To isolate the effect of the variable being tested.
+
+Type: explain
+Q: Compare Homeostasis and Ecosystem energy. What is each one, and what is the key difference between them?
+Model: How does negative feedback keep conditions stable? A change triggers a response that reverses the change. Why is only about 10% of energy passed between trophic levels? Most energy is lost as heat and used in life processes.

@@ -119,3 +119,11 @@ Why: It guides energy policy. Blaming the Sun alone.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Galaxy, Big Bang, Expansion, Black hole).
 Model: What is a galaxy? A huge system of stars, gas and dust held by gravity. What does the Big Bang theory describe? The expansion of the universe from a hot dense early state. What evidence shows the universe is expanding? Distant galaxies show redshift.
+
+Type: explain
+Q: Compare Galaxy and Big Bang. What is each one, and what is the key difference between them?
+Model: What is a galaxy? A huge system of stars, gas and dust held by gravity. What does the Big Bang theory describe? The expansion of the universe from a hot dense early state.
+
+Type: explain
+Q: Compare Expansion and Black hole. What is each one, and what is the key difference between them?
+Model: What evidence shows the universe is expanding? Distant galaxies show redshift. What is a black hole? A region where gravity is so strong that nothing, including light, escapes.

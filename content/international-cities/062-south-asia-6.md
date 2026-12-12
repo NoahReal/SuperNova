@@ -97,3 +97,11 @@ Why: Kandy sits near mountains, with a historic old town and in a tropical clima
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chittagong, Kathmandu, Colombo, Kandy).
 Model: Where is Chittagong, and what is it best known for? Bangladesh. A hilly port city on the Bay of Bengal. Where is Kathmandu, and what is it best known for? Nepal. Temples in a Himalayan valley, the gateway to Everest treks. Where is Colombo, and what is it best known for? Sri Lanka. A commercial port on the island's west coast.
+
+Type: explain
+Q: Compare Chittagong and Kathmandu. What is each one, and what is the key difference between them?
+Model: Where is Chittagong, and what is it best known for? Bangladesh. A hilly port city on the Bay of Bengal. Where is Kathmandu, and what is it best known for? Nepal. Temples in a Himalayan valley, the gateway to Everest treks.
+
+Type: explain
+Q: Compare Colombo and Kandy. What is each one, and what is the key difference between them?
+Model: Where is Colombo, and what is it best known for? Sri Lanka. A commercial port on the island's west coast. Where is Kandy, and what is it best known for? Sri Lanka. The Temple of the Tooth and tea-covered hills.

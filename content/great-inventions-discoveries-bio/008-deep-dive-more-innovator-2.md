@@ -93,3 +93,16 @@ Why: Distinct from the internet. Open standard.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Germ theory, X-rays, Radioactivity, Relativity).
 Model: What did Pasteur and Koch show? Microbes cause disease. Who discovered X-rays? Wilhelm Roentgen in 1895. Who pioneered radioactivity research? Marie Curie.
+
+Type: explain
+Q: Compare Germ theory and X-rays. What is each one, and what is the key difference between them?
+Model: What did Pasteur and Koch show? Microbes cause disease. Who discovered X-rays? Wilhelm Roentgen in 1895.
+
+Type: explain
+Q: Compare Radioactivity and Relativity. What is each one, and what is the key difference between them?
+Model: Who pioneered radioactivity research? Marie Curie. What did Einstein's relativity change? Our view of space, time and gravity.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: X-rays ; Wright brothers ; Internet
+Why: X-rays: 1895. Wright brothers: 1903. Internet: 1989.

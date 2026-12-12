@@ -118,3 +118,11 @@ Why: Keep cold foods cold and hot foods hot. Leaving food out over two hours is 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Maillard reaction, Caramelization, Salting meat, Resting meat).
 Model: What is the Maillard reaction? Amino acids and sugars react at high heat to brown food and make flavor. How does caramelization differ? It is the browning of sugar alone at high heat. Why salt meat ahead of time? Salt draws moisture out and back in, seasoning deeply and aiding tenderness.
+
+Type: explain
+Q: Compare Maillard reaction and Caramelization. What is each one, and what is the key difference between them?
+Model: What is the Maillard reaction? Amino acids and sugars react at high heat to brown food and make flavor. How does caramelization differ? It is the browning of sugar alone at high heat.
+
+Type: explain
+Q: Compare Salting meat and Resting meat. What is each one, and what is the key difference between them?
+Model: Why salt meat ahead of time? Salt draws moisture out and back in, seasoning deeply and aiding tenderness. Why rest meat after cooking? Juices redistribute and don't run out when cut.

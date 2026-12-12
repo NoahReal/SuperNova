@@ -118,3 +118,11 @@ Why: It models populations, interest and decay. Confusing it with polynomial gro
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Function, Domain and range, Slope, Linear function).
 Model: What is a function? A rule that assigns exactly one output to each input. What are the domain and range of a function? Domain is the set of allowed inputs, range is the set of outputs produced. How do you calculate the slope between two points? Change in y divided by change in x.
+
+Type: explain
+Q: Compare Function and Domain and range. What is each one, and what is the key difference between them?
+Model: What is a function? A rule that assigns exactly one output to each input. What are the domain and range of a function? Domain is the set of allowed inputs, range is the set of outputs produced.
+
+Type: explain
+Q: Compare Slope and Linear function. What is each one, and what is the key difference between them?
+Model: How do you calculate the slope between two points? Change in y divided by change in x. What does y = mx + b mean? M is the slope and b is the y-intercept.

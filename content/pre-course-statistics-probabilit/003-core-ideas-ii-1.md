@@ -118,3 +118,11 @@ Why: It is the first thing you check before fitting a regression line. Concludin
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Population vs sample, Parameter vs statistic, Mean vs median, Standard deviation).
 Model: What is the difference between a population and a sample? A population is every member of the group you care about, a sample is the subset you actually measure. What is the difference between a parameter and a statistic? A parameter describes a population (such as mu), a statistic describes a sample (such as x-bar). When is the median a better measure of centre than the mean? When the data are skewed or have outliers, because the median is resistant to extreme values.
+
+Type: explain
+Q: Compare Population vs sample and Parameter vs statistic. What is each one, and what is the key difference between them?
+Model: What is the difference between a population and a sample? A population is every member of the group you care about, a sample is the subset you actually measure. What is the difference between a parameter and a statistic? A parameter describes a population (such as mu), a statistic describes a sample (such as x-bar).
+
+Type: explain
+Q: Compare Mean vs median and Standard deviation. What is each one, and what is the key difference between them?
+Model: When is the median a better measure of centre than the mean? When the data are skewed or have outliers, because the median is resistant to extreme values. What does the standard deviation tell you? The typical distance of observations from the mean, in the data's own units.

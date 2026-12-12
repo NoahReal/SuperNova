@@ -68,3 +68,11 @@ Choices: Light adds to white (red, green, blue), subtractive pigments mix toward
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Evolution by natural selection (core), Viruses vs. bacteria, Solar System order from Sun, Rocky vs. gas/ice giants).
 Model: Explain: Evolution by natural selection. Heritable traits that improve survival/reproduction become more common over generations. Explain: Viruses vs. bacteria. Bacteria are living single-celled organisms (many treatable with antibiotics), viruses are acellular infectious agents that hijack host cells (antibiotics don't work on them). Explain: Solar System order from Sun. Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.
+
+Type: explain
+Q: Compare Evolution by natural selection (core) and Viruses vs. bacteria. What is each one, and what is the key difference between them?
+Model: Explain: Evolution by natural selection. Heritable traits that improve survival/reproduction become more common over generations. Explain: Viruses vs. bacteria. Bacteria are living single-celled organisms (many treatable with antibiotics), viruses are acellular infectious agents that hijack host cells (antibiotics don't work on them).
+
+Type: explain
+Q: Compare Solar System order from Sun and Rocky vs. gas/ice giants. What is each one, and what is the key difference between them?
+Model: Explain: Solar System order from Sun. Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Explain: Rocky vs. gas/ice giants. Inner four are terrestrial/rocky, Jupiter and Saturn are gas giants, Uranus and Neptune are ice giants.

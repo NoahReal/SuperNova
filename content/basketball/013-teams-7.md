@@ -33,45 +33,58 @@ Crvena Zvezda (Red Star): Belgrade club with famously intense fans, rivals of Pa
 ## Questions
 
 Type: short
-Q: Which team fits this description: Piraeus giant and three-time European champions, Panathinaikos's arch-rivals.
+Q: Piraeus giant and three-time European champions, Panathinaikos's arch-rivals. Which team is this?
 A: Olympiacos
 Choices: Charlotte Hornets ; Phoenix Suns
 
 Type: short
-Q: Which team fits this description: Eight-time European champions, currently banned from European competition.
+Q: Eight-time European champions, currently banned from European competition. Which team is this?
 A: CSKA Moscow
 Choices: Tennessee Lady Vols ; Detroit Pistons
 
 Type: short
-Q: Which team fits this description: Istanbul club that won the EuroLeague in 2017 and 2025.
+Q: Istanbul club that won the EuroLeague in 2017 and 2025. Which team is this?
 A: Fenerbahçe Beko
 Choices: Virtus Bologna ; Houston Cougars
 
 Type: short
-Q: Which team fits this description: Istanbul club that won back-to-back EuroLeagues in 2021 and 2022.
+Q: Istanbul club that won back-to-back EuroLeagues in 2021 and 2022. Which team is this?
 A: Anadolu Efes
 Choices: Oklahoma City Thunder ; CSKA Moscow
 
 Type: short
-Q: Which team fits this description: Israel's iconic club with six European titles.
+Q: Israel's iconic club with six European titles. Which team is this?
 A: Maccabi Tel Aviv
 Choices: Flamengo Basketball ; UConn Huskies (men)
 
 Type: short
-Q: Which team fits this description: Lithuania's pride, which won the 1999 EuroLeague with fanatical support.
+Q: Lithuania's pride, which won the 1999 EuroLeague with fanatical support. Which team is this?
 A: Žalgiris Kaunas
 Choices: UConn Huskies (men) ; Guangdong Southern Tigers
 
 Type: short
-Q: Which team fits this description: Serbian club that won the 1992 European title and produced many NBA players.
+Q: Serbian club that won the 1992 European title and produced many NBA players. Which team is this?
 A: Partizan Belgrade
 Choices: Golden State Valkyries ; North Carolina Tar Heels
 
 Type: short
-Q: Which team fits this description: Belgrade club with famously intense fans, rivals of Partizan.
+Q: Belgrade club with famously intense fans, rivals of Partizan. Which team is this?
 A: Crvena Zvezda (Red Star)
 Choices: LSU Tigers (women) ; Seattle Storm
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Olympiacos, CSKA Moscow, Fenerbahçe Beko, Anadolu Efes).
 Model: Olympiacos: Piraeus giant and three-time European champions, Panathinaikos's arch-rivals. CSKA Moscow: Eight-time European champions, currently banned from European competition. Fenerbahçe Beko: Istanbul club that won the EuroLeague in 2017 and 2025.
+
+Type: explain
+Q: Compare Olympiacos and CSKA Moscow. What is each one, and what is the key difference between them?
+Model: Olympiacos: Piraeus giant and three-time European champions, Panathinaikos's arch-rivals. CSKA Moscow: Eight-time European champions, currently banned from European competition.
+
+Type: explain
+Q: Compare Fenerbahçe Beko and Anadolu Efes. What is each one, and what is the key difference between them?
+Model: Fenerbahçe Beko: Istanbul club that won the EuroLeague in 2017 and 2025. Anadolu Efes: Istanbul club that won back-to-back EuroLeagues in 2021 and 2022.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Partizan Belgrade ; Žalgiris Kaunas ; Fenerbahçe Beko ; Anadolu Efes
+Why: Partizan Belgrade: 1992. Žalgiris Kaunas: 1999. Fenerbahçe Beko: 2017. Anadolu Efes: 2021.

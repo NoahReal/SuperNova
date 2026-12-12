@@ -118,3 +118,11 @@ Why: It needs credibility. Bluffing against calling stations.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hand ranking, Royal flush, Full house, Pot odds).
 Model: Which is higher, a flush or a straight? A flush. What is a royal flush? Ace, king, queen, jack and ten of the same suit. What is a full house? Three of a kind plus a pair.
+
+Type: explain
+Q: Compare Hand ranking and Royal flush. What is each one, and what is the key difference between them?
+Model: Which is higher, a flush or a straight? A flush. What is a royal flush? Ace, king, queen, jack and ten of the same suit.
+
+Type: explain
+Q: Compare Full house and Pot odds. What is each one, and what is the key difference between them?
+Model: What is a full house? Three of a kind plus a pair. What are pot odds? The ratio of the pot to the cost of a call.

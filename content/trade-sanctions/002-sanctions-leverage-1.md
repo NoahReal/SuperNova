@@ -82,3 +82,11 @@ Why: Switching needs LNG terminals and alternative supply, which take time. Dive
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (How sanctions work, SWIFT and dollar dominance, Secondary sanctions, Export controls).
 Model: How are sanctions supposed to change behaviour? They raise the cost of policies by cutting access to finance, trade and technology. Why do US financial sanctions bite so hard? Most global trade finance clears through dollars and US banks. What are secondary sanctions? They penalise third-country firms that trade with a sanctioned state.
+
+Type: explain
+Q: Compare How sanctions work and SWIFT and dollar dominance. What is each one, and what is the key difference between them?
+Model: How are sanctions supposed to change behaviour? They raise the cost of policies by cutting access to finance, trade and technology. Why do US financial sanctions bite so hard? Most global trade finance clears through dollars and US banks.
+
+Type: explain
+Q: Compare Secondary sanctions and Export controls. What is each one, and what is the key difference between them?
+Model: What are secondary sanctions? They penalise third-country firms that trade with a sanctioned state. Why restrict chip technology exports? Advanced chips enable military and AI capabilities, so denying them slows rivals.

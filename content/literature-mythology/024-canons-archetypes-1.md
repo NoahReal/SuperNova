@@ -94,3 +94,11 @@ Why: Punishments mirror sins. Medieval theology frames it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hero's journey, Homer's epics, Greek gods, Norse mythology).
 Model: What is the hero's journey? A story pattern from Campbell: call, trials, return transformed. What are the Iliad and the Odyssey about? The Trojan War's final weeks and Odysseus's ten-year journey home. Who were the Olympian gods? Zeus, Hera, Poseidon, Athena, Apollo, Artemis and others on Olympus.
+
+Type: explain
+Q: Compare Hero's journey and Homer's epics. What is each one, and what is the key difference between them?
+Model: What is the hero's journey? A story pattern from Campbell: call, trials, return transformed. What are the Iliad and the Odyssey about? The Trojan War's final weeks and Odysseus's ten-year journey home.
+
+Type: explain
+Q: Compare Greek gods and Norse mythology. What is each one, and what is the key difference between them?
+Model: Who were the Olympian gods? Zeus, Hera, Poseidon, Athena, Apollo, Artemis and others on Olympus. What are key figures in Norse myth? Odin, Thor and Loki, with Ragnarok as the end of the world.

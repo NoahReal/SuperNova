@@ -69,3 +69,11 @@ Why: Higher costs shift choices toward cleaner options. Carbon leakage moves pro
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Coal to gas switching, Commodity cycles, Lithium and critical minerals, Carbon pricing).
 Model: Why did US coal decline? Cheap shale gas undercut coal power, plus environmental rules. Why do commodity prices boom and bust? Supply responds slowly to price, so high prices trigger overinvestment and later gluts. Why are lithium, cobalt and nickel strategic? They are essential to batteries, and supply is concentrated in a few countries.
+
+Type: explain
+Q: Compare Coal to gas switching and Commodity cycles. What is each one, and what is the key difference between them?
+Model: Why did US coal decline? Cheap shale gas undercut coal power, plus environmental rules. Why do commodity prices boom and bust? Supply responds slowly to price, so high prices trigger overinvestment and later gluts.
+
+Type: explain
+Q: Compare Lithium and critical minerals and Carbon pricing. What is each one, and what is the key difference between them?
+Model: Why are lithium, cobalt and nickel strategic? They are essential to batteries, and supply is concentrated in a few countries. How does a carbon price work? It charges emitters per ton of CO2, via a tax or cap-and-trade, to reflect damage.

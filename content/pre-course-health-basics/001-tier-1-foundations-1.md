@@ -104,3 +104,11 @@ Why: Infection control. Relying on sanitizer when hands are dirty.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Homeostasis, Organ systems, Cells, Macronutrients).
 Model: What is homeostasis? The body's maintenance of stable internal conditions. What does the circulatory system do? Moves blood to carry oxygen and nutrients. What is the basic unit of life? The cell.
+
+Type: explain
+Q: Compare Homeostasis and Organ systems. What is each one, and what is the key difference between them?
+Model: What is homeostasis? The body's maintenance of stable internal conditions. What does the circulatory system do? Moves blood to carry oxygen and nutrients.
+
+Type: explain
+Q: Compare Cells and Macronutrients. What is each one, and what is the key difference between them?
+Model: What is the basic unit of life? The cell. What are the three macronutrients? Carbohydrates, proteins and fats.

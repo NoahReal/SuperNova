@@ -118,3 +118,11 @@ Why: Both improve health. Mix for balance.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Macronutrients, Protein quality, Fibre, Glycemic index).
 Model: What are the three macronutrients? Carbohydrates, protein and fat. What makes a complete protein? It contains all essential amino acids. Why is fibre beneficial? It aids digestion and gut health and lowers cholesterol.
+
+Type: explain
+Q: Compare Macronutrients and Protein quality. What is each one, and what is the key difference between them?
+Model: What are the three macronutrients? Carbohydrates, protein and fat. What makes a complete protein? It contains all essential amino acids.
+
+Type: explain
+Q: Compare Fibre and Glycemic index. What is each one, and what is the key difference between them?
+Model: Why is fibre beneficial? It aids digestion and gut health and lowers cholesterol. What does glycemic index measure? How quickly a food raises blood sugar.

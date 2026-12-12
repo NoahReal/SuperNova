@@ -106,3 +106,11 @@ Why: Spinal cord handles it. Protective.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cardiac cycle, Blood pressure, Pulmonary circulation, Gas exchange).
 Model: What are the two phases of the cardiac cycle? Systole, when the heart contracts, and diastole, when it relaxes. What do the two numbers in a blood pressure reading mean? Systolic pressure during contraction over diastolic during relaxation. What does pulmonary circulation do? Carries blood from the heart to the lungs and back for oxygen.
+
+Type: explain
+Q: Compare Cardiac cycle and Blood pressure. What is each one, and what is the key difference between them?
+Model: What are the two phases of the cardiac cycle? Systole, when the heart contracts, and diastole, when it relaxes. What do the two numbers in a blood pressure reading mean? Systolic pressure during contraction over diastolic during relaxation.
+
+Type: explain
+Q: Compare Pulmonary circulation and Gas exchange. What is each one, and what is the key difference between them?
+Model: What does pulmonary circulation do? Carries blood from the heart to the lungs and back for oxygen. Where does gas exchange happen in the lungs? In the alveoli.

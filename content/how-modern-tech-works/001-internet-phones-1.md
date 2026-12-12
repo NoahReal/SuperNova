@@ -94,3 +94,11 @@ Why: Light speed in fibre makes distance cost latency. Cache invalidation is har
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Packet switching, DNS, Undersea cables, Cell networks).
 Model: Why does the internet split messages into packets? Small packets can take different routes and share links efficiently. What does DNS do? It translates names like example.com into IP addresses. How does most intercontinental internet traffic travel? Fibre-optic cables on the seabed carry about 95% of international data.
+
+Type: explain
+Q: Compare Packet switching and DNS. What is each one, and what is the key difference between them?
+Model: Why does the internet split messages into packets? Small packets can take different routes and share links efficiently. What does DNS do? It translates names like example.com into IP addresses.
+
+Type: explain
+Q: Compare Undersea cables and Cell networks. What is each one, and what is the key difference between them?
+Model: How does most intercontinental internet traffic travel? Fibre-optic cables on the seabed carry about 95% of international data. Why are cellular networks built from cells? Frequency reuse across cells serves many users with limited spectrum.

@@ -105,3 +105,11 @@ Why: Outcomes are not proportionally better. Causes are debated.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Formularies, Prior authorization, Adverse selection, Moral hazard).
 Model: What is a formulary? A list of drugs an insurer will cover, often in tiers. What is prior authorization? Insurer approval required before a treatment is covered. What is adverse selection in insurance? Sicker people are more likely to buy coverage, pushing up premiums.
+
+Type: explain
+Q: Compare Formularies and Prior authorization. What is each one, and what is the key difference between them?
+Model: What is a formulary? A list of drugs an insurer will cover, often in tiers. What is prior authorization? Insurer approval required before a treatment is covered.
+
+Type: explain
+Q: Compare Adverse selection and Moral hazard. What is each one, and what is the key difference between them?
+Model: What is adverse selection in insurance? Sicker people are more likely to buy coverage, pushing up premiums. What is moral hazard in health care? Insured people may use more care because they pay less at the point of use.

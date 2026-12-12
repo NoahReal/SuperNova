@@ -118,3 +118,11 @@ Why: 50 million people. Texas.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Grid, Baseload, Peaker, Frequency).
 Model: What is an electrical grid? A network delivering electricity from producers to consumers. What is baseload power? Continuous minimum supply, such as nuclear or hydro. What is a peaker plant? A plant run only at high demand.
+
+Type: explain
+Q: Compare Grid and Baseload. What is each one, and what is the key difference between them?
+Model: What is an electrical grid? A network delivering electricity from producers to consumers. What is baseload power? Continuous minimum supply, such as nuclear or hydro.
+
+Type: explain
+Q: Compare Peaker and Frequency. What is each one, and what is the key difference between them?
+Model: What is a peaker plant? A plant run only at high demand. What frequency does the North American grid use? 60 Hz.

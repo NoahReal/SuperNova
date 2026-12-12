@@ -118,3 +118,11 @@ Why: Swing producer. Fell.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Brent, WTI, WCS, Oil sands).
 Model: What is Brent crude? A global oil price benchmark from the North Sea. What is WTI? West Texas Intermediate, the US oil benchmark. What is Western Canadian Select? A heavy crude benchmark trading at a discount.
+
+Type: explain
+Q: Compare Brent and WTI. What is each one, and what is the key difference between them?
+Model: What is Brent crude? A global oil price benchmark from the North Sea. What is WTI? West Texas Intermediate, the US oil benchmark.
+
+Type: explain
+Q: Compare WCS and Oil sands. What is each one, and what is the key difference between them?
+Model: What is Western Canadian Select? A heavy crude benchmark trading at a discount. What are oil sands? Bitumen deposits in Alberta needing heavy processing.

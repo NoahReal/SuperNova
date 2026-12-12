@@ -67,3 +67,11 @@ Why: Scaling effects are not linear. Doubling the area.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pythagorean theorem, Exponents, Logarithms, Area and perimeter).
 Model: What does the Pythagorean theorem say? In a right triangle, a^2 + b^2 = c^2 where c is the hypotenuse. What does x^0 equal for x not zero? 1. What is a logarithm? The exponent to which a base must be raised to get a number.
+
+Type: explain
+Q: Compare Pythagorean theorem and Exponents. What is each one, and what is the key difference between them?
+Model: What does the Pythagorean theorem say? In a right triangle, a^2 + b^2 = c^2 where c is the hypotenuse. What does x^0 equal for x not zero? 1.
+
+Type: explain
+Q: Compare Logarithms and Area and perimeter. What is each one, and what is the key difference between them?
+Model: What is a logarithm? The exponent to which a base must be raised to get a number. How does doubling a square's side length change its area? The area becomes four times larger.

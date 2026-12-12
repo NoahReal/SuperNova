@@ -105,3 +105,11 @@ Why: It causes unpredictable behaviour. Believing tests always catch it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Recursion, Stack vs heap, Big-O, Hash collision).
 Model: What is a base case? The condition that stops a recursive function. How do stack and heap memory differ? The stack stores function calls and locals, the heap stores dynamically allocated data. What is the Big-O of binary search? O(log n).
+
+Type: explain
+Q: Compare Recursion and Stack vs heap. What is each one, and what is the key difference between them?
+Model: What is a base case? The condition that stops a recursive function. How do stack and heap memory differ? The stack stores function calls and locals, the heap stores dynamically allocated data.
+
+Type: explain
+Q: Compare Big-O and Hash collision. What is each one, and what is the key difference between them?
+Model: What is the Big-O of binary search? O(log n). What is a hash collision? Two keys hashing to the same location.

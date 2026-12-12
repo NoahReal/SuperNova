@@ -38,17 +38,17 @@ A: Aaron Rodgers
 Choices: Georgia ; Heisman Trophy 2020
 
 Type: short
-Q: Which championship fits this description: Cam Newton
+Q: Cam Newton. Which championship is this?
 A: NFL MVP (AP) 2015 season
 Choices: Super Bowl X (1976) ; Super Bowl XVI (1982)
 
 Type: short
-Q: Which championship fits this description: Matt Ryan
+Q: Matt Ryan. Which championship is this?
 A: NFL MVP (AP) 2016 season
 Choices: Lamar Jackson ; Super Bowl XLIII (2009)
 
 Type: short
-Q: Which championship fits this description: Tom Brady
+Q: Tom Brady. Which championship is this?
 A: NFL MVP (AP) 2017 season
 Choices: Super Bowl XVI (1982) ; Heisman Trophy 2021
 
@@ -75,3 +75,16 @@ Choices: Heisman Trophy 2024 ; Grey Cup (CFL) 2016
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NFL MVP (AP) 2014 season, NFL MVP (AP) 2015 season, NFL MVP (AP) 2016 season, NFL MVP (AP) 2017 season).
 Model: Who was the winner of NFL MVP (AP) 2014 season? Aaron Rodgers. NFL MVP (AP) 2015 season: Cam Newton. NFL MVP (AP) 2016 season: Matt Ryan.
+
+Type: explain
+Q: Compare NFL MVP (AP) 2014 season and NFL MVP (AP) 2015 season. What is each one, and what is the key difference between them?
+Model: Who was the winner of NFL MVP (AP) 2014 season? Aaron Rodgers. NFL MVP (AP) 2015 season: Cam Newton.
+
+Type: explain
+Q: Compare NFL MVP (AP) 2016 season and NFL MVP (AP) 2017 season. What is each one, and what is the key difference between them?
+Model: NFL MVP (AP) 2016 season: Matt Ryan. NFL MVP (AP) 2017 season: Tom Brady.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: NFL MVP (AP) 2014 season ; NFL MVP (AP) 2015 season ; NFL MVP (AP) 2016 season ; NFL MVP (AP) 2017 season ; NFL MVP (AP) 2018 season
+Why: NFL MVP (AP) 2014 season: 2014. NFL MVP (AP) 2015 season: 2015. NFL MVP (AP) 2016 season: 2016. NFL MVP (AP) 2017 season: 2017. NFL MVP (AP) 2018 season: 2018.

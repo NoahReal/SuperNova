@@ -117,3 +117,11 @@ Why: Universal distress signal. Visible signals need open sky.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bear safety, Snake bites, Poisoning, Drowning).
 Model: What should you do if you see a bear? Stay calm, back away slowly and use spray if it charges. How should you treat a snake bite? Keep still, immobilize the limb and get medical care fast. What should you do for a suspected poisoning? Call poison control or emergency services and follow instructions.
+
+Type: explain
+Q: Compare Bear safety and Snake bites. What is each one, and what is the key difference between them?
+Model: What should you do if you see a bear? Stay calm, back away slowly and use spray if it charges. How should you treat a snake bite? Keep still, immobilize the limb and get medical care fast.
+
+Type: explain
+Q: Compare Poisoning and Drowning. What is each one, and what is the key difference between them?
+Model: What should you do for a suspected poisoning? Call poison control or emergency services and follow instructions. How do you help a drowning person? Reach or throw a rescue aid rather than swimming out, start CPR when out.

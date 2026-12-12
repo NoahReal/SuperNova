@@ -107,3 +107,11 @@ Why: Improving it raises throughput. Improving non-bottleneck steps and expectin
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marketing research, SWOT, Ansoff matrix, Customer lifetime value).
 Model: What is the difference between primary and secondary data? Primary data is collected for the current purpose, secondary data already exists. What does SWOT analyze? Internal strengths and weaknesses and external opportunities and threats. What are the four strategies of the Ansoff matrix? Market penetration, market development, product development and diversification.
+
+Type: explain
+Q: Compare Marketing research and SWOT. What is each one, and what is the key difference between them?
+Model: What is the difference between primary and secondary data? Primary data is collected for the current purpose, secondary data already exists. What does SWOT analyze? Internal strengths and weaknesses and external opportunities and threats.
+
+Type: explain
+Q: Compare Ansoff matrix and Customer lifetime value. What is each one, and what is the key difference between them?
+Model: What are the four strategies of the Ansoff matrix? Market penetration, market development, product development and diversification. What is customer lifetime value? The present value of profit expected from a customer relationship.

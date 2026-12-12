@@ -82,3 +82,11 @@ Why: Mechanized units need constant refueling. Fuel convoys are prime targets.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aerial refueling, Diego Garcia, Sealift and airlift, Prepositioning).
 Model: Why does aerial refueling matter? It extends range, letting aircraft reach distant targets without nearby bases. Why is Diego Garcia important? A remote Indian Ocean island base used by the US and UK for bombers and ships. How are heavy forces moved overseas? By sealift for tanks and supplies and by airlift for urgent troops and light gear.
+
+Type: explain
+Q: Compare Aerial refueling and Diego Garcia. What is each one, and what is the key difference between them?
+Model: Why does aerial refueling matter? It extends range, letting aircraft reach distant targets without nearby bases. Why is Diego Garcia important? A remote Indian Ocean island base used by the US and UK for bombers and ships.
+
+Type: explain
+Q: Compare Sealift and airlift and Prepositioning. What is each one, and what is the key difference between them?
+Model: How are heavy forces moved overseas? By sealift for tanks and supplies and by airlift for urgent troops and light gear. What is prepositioning? Storing equipment near likely conflict zones to shorten deployment.

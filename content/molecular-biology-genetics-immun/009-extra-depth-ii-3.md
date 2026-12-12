@@ -117,3 +117,11 @@ Why: Charge. Copy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mendel, Linked genes, Sex chromosomes, Sex-linked).
 Model: What did Mendel discover? Basic laws of inheritance using pea plants. What are linked genes? Genes close on a chromosome inherited together. Which chromosomes determine human sex? X and Y.
+
+Type: explain
+Q: Compare Mendel and Linked genes. What is each one, and what is the key difference between them?
+Model: What did Mendel discover? Basic laws of inheritance using pea plants. What are linked genes? Genes close on a chromosome inherited together.
+
+Type: explain
+Q: Compare Sex chromosomes and Sex-linked. What is each one, and what is the key difference between them?
+Model: Which chromosomes determine human sex? X and Y. Why are X-linked disorders more common in males? Males have one X chromosome.

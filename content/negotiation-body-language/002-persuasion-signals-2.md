@@ -117,3 +117,11 @@ Why: Cultural norms vary. Staring feels aggressive.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mirroring, Deadlines, Reciprocity, Social proof).
 Model: What is mirroring? Repeating the last few words to encourage elaboration, per Chris Voss. How do deadlines affect negotiation? The party under more time pressure concedes more. What is the reciprocity principle? People feel obliged to return favors and concessions.
+
+Type: explain
+Q: Compare Mirroring and Deadlines. What is each one, and what is the key difference between them?
+Model: What is mirroring? Repeating the last few words to encourage elaboration, per Chris Voss. How do deadlines affect negotiation? The party under more time pressure concedes more.
+
+Type: explain
+Q: Compare Reciprocity and Social proof. What is each one, and what is the key difference between them?
+Model: What is the reciprocity principle? People feel obliged to return favors and concessions. What is social proof? People follow what others do, especially when uncertain.

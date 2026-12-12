@@ -95,3 +95,11 @@ Why: Analytics questions. Treating clicks as sales.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Product life cycle, Market research, Capacity, Supply chain).
 Model: What are the stages of the product life cycle? Introduction, growth, maturity and decline. What is the difference between primary and secondary research? Primary is collected new, secondary uses existing data. What is capacity utilisation? The share of capacity actually used.
+
+Type: explain
+Q: Compare Product life cycle and Market research. What is each one, and what is the key difference between them?
+Model: What are the stages of the product life cycle? Introduction, growth, maturity and decline. What is the difference between primary and secondary research? Primary is collected new, secondary uses existing data.
+
+Type: explain
+Q: Compare Capacity and Supply chain. What is each one, and what is the key difference between them?
+Model: What is capacity utilisation? The share of capacity actually used. What is the bullwhip effect? Small demand changes amplify upstream in the supply chain.

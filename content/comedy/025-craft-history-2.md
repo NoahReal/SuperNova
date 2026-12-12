@@ -93,3 +93,11 @@ Why: Topical jokes shape discussion. Declining ratings reflect streaming.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Slapstick (deep dive), Sitcom format, Sketch comedy, Dark comedy (deep dive)).
 Model: What is slapstick? Physical comedy with exaggerated action, from vaudeville and silent film stars like Chaplin and Keaton. How does the sitcom work? A recurring cast in familiar settings solves a small problem each episode. What is sketch comedy? Short scenes built on one premise, as on Saturday Night Live and Monty Python.
+
+Type: explain
+Q: Compare Slapstick (deep dive) and Sitcom format. What is each one, and what is the key difference between them?
+Model: What is slapstick? Physical comedy with exaggerated action, from vaudeville and silent film stars like Chaplin and Keaton. How does the sitcom work? A recurring cast in familiar settings solves a small problem each episode.
+
+Type: explain
+Q: Compare Sketch comedy and Dark comedy (deep dive). What is each one, and what is the key difference between them?
+Model: What is sketch comedy? Short scenes built on one premise, as on Saturday Night Live and Monty Python. What is dark comedy? Humor about grim subjects like death, creating discomfort and laughter.

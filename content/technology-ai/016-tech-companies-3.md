@@ -33,45 +33,53 @@ Airbnb: Brian Chesky, Joe Gebbia, Nathan Blecharczyk.
 ## Questions
 
 Type: short
-Q: Which tech company fits this description: Only maker of extreme ultraviolet (EUV) chipmaking machines.
+Q: Only maker of extreme ultraviolet (EUV) chipmaking machines. Which tech company is this?
 A: ASML
 Choices: Nintendo ; Sony
 
 Type: short
-Q: Which tech company fits this description: Mainframes, early PCs, now cloud, consulting and quantum.
+Q: Mainframes, early PCs, now cloud, consulting and quantum. Which tech company is this?
 A: IBM
 Choices: Google DeepMind ; Spotify
 
 Type: short
-Q: Which tech company fits this description: Databases and cloud, big AI data centre builder.
+Q: Databases and cloud, big AI data centre builder. Which tech company is this?
 A: Oracle
 Choices: ByteDance (TikTok) ; Sony
 
 Type: short
-Q: Which tech company fits this description: Cloud customer-management software.
+Q: Cloud customer-management software. Which tech company is this?
 A: Salesforce
 Choices: Palantir ; Amazon
 
 Type: short
-Q: Which tech company fits this description: John Warnock, Charles Geschke
+Q: John Warnock, Charles Geschke. Which tech company is this?
 A: Adobe
 Choices: Tencent ; Anthropic
 
 Type: short
-Q: Which tech company fits this description: Streaming pioneer that started with DVDs by mail.
+Q: Streaming pioneer that started with DVDs by mail. Which tech company is this?
 A: Netflix
 Choices: Microsoft ; Tencent
 
 Type: short
-Q: Which tech company fits this description: Ride-hailing and food delivery.
+Q: Ride-hailing and food delivery. Which tech company is this?
 A: Uber
 Choices: SpaceX ; Nintendo
 
 Type: short
-Q: Which tech company fits this description: Brian Chesky, Joe Gebbia, Nathan Blecharczyk
+Q: Brian Chesky, Joe Gebbia, Nathan Blecharczyk. Which tech company is this?
 A: Airbnb
 Choices: Oracle ; BlackBerry (RIM)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (ASML, IBM, Oracle, Salesforce).
 Model: ASML: Only maker of extreme ultraviolet (EUV) chipmaking machines. IBM: Mainframes, early PCs, now cloud, consulting and quantum. Oracle: Databases and cloud, big AI data centre builder.
+
+Type: explain
+Q: Compare ASML and IBM. What is each one, and what is the key difference between them?
+Model: ASML: Only maker of extreme ultraviolet (EUV) chipmaking machines. IBM: Mainframes, early PCs, now cloud, consulting and quantum.
+
+Type: explain
+Q: Compare Oracle and Salesforce. What is each one, and what is the key difference between them?
+Model: Oracle: Databases and cloud, big AI data centre builder. Salesforce: Cloud customer-management software.

@@ -81,3 +81,11 @@ Why: It aims at privacy and control. It raises costs for firms.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Magnitsky acts, Export controls on chips, Trade war, Free trade zones).
 Model: What do Magnitsky sanctions target? Individuals responsible for human rights abuses and corruption. Why did the US restrict advanced chip exports to China? To limit military and AI capabilities. What happened in the US-China trade war? Tariffs were raised on hundreds of billions of goods starting in 2018.
+
+Type: explain
+Q: Compare Magnitsky acts and Export controls on chips. What is each one, and what is the key difference between them?
+Model: What do Magnitsky sanctions target? Individuals responsible for human rights abuses and corruption. Why did the US restrict advanced chip exports to China? To limit military and AI capabilities.
+
+Type: explain
+Q: Compare Trade war and Free trade zones. What is each one, and what is the key difference between them?
+Model: What happened in the US-China trade war? Tariffs were raised on hundreds of billions of goods starting in 2018. What is a special economic zone? An area with special rules to attract investment.

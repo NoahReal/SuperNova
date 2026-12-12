@@ -119,3 +119,11 @@ Why: Treatment is effective. Calling it weakness.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sodium, Physical activity, Strength training, Sleep).
 Model: What is a risk of too much sodium? High blood pressure. How much activity do adults need weekly? At least 150 minutes of moderate aerobic activity. Why is strength training useful? It maintains muscle and bone and improves metabolism.
+
+Type: explain
+Q: Compare Sodium and Physical activity. What is each one, and what is the key difference between them?
+Model: What is a risk of too much sodium? High blood pressure. How much activity do adults need weekly? At least 150 minutes of moderate aerobic activity.
+
+Type: explain
+Q: Compare Strength training and Sleep. What is each one, and what is the key difference between them?
+Model: Why is strength training useful? It maintains muscle and bone and improves metabolism. How much sleep do most adults need? About 7 to 9 hours.

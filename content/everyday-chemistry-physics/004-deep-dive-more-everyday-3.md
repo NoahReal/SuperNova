@@ -81,3 +81,11 @@ Why: Lemon juice. Teeth erosion.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Insulation, Light bulbs, Sound, Combustion).
 Model: How does insulation keep houses warm? It slows heat transfer. Why are LEDs more efficient than incandescent bulbs? They convert more electricity into light, less into heat. Why can't sound travel in space? It needs a medium to travel through.
+
+Type: explain
+Q: Compare Insulation and Light bulbs. What is each one, and what is the key difference between them?
+Model: How does insulation keep houses warm? It slows heat transfer. Why are LEDs more efficient than incandescent bulbs? They convert more electricity into light, less into heat.
+
+Type: explain
+Q: Compare Sound and Combustion. What is each one, and what is the key difference between them?
+Model: Why can't sound travel in space? It needs a medium to travel through. What does a fire need? Fuel, oxygen and heat.

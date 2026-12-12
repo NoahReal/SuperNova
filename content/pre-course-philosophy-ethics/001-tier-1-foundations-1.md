@@ -105,3 +105,11 @@ Why: Helps place each reading. Mixing up levels of the question.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Argument, Validity, Soundness, Deduction and induction).
 Model: What is an argument in philosophy? A set of premises offered to support a conclusion. What does it mean for an argument to be valid? If the premises are true the conclusion must be true. What makes an argument sound? It is valid and its premises are true.
+
+Type: explain
+Q: Compare Argument and Validity. What is each one, and what is the key difference between them?
+Model: What is an argument in philosophy? A set of premises offered to support a conclusion. What does it mean for an argument to be valid? If the premises are true the conclusion must be true.
+
+Type: explain
+Q: Compare Soundness and Deduction and induction. What is each one, and what is the key difference between them?
+Model: What makes an argument sound? It is valid and its premises are true. How do deduction and induction differ? Deduction guarantees the conclusion, induction makes it probable.

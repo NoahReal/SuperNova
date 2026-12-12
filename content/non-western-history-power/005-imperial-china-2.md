@@ -81,3 +81,16 @@ Why: Regional army defections, rail nationalization anger and reform failure top
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ming treasure fleets, Qing Qianlong and Canton System, Opium Wars, Taiping Rebellion).
 Model: Who was Zheng He and what did his voyages show? A Ming admiral who led huge fleets to Southeast Asia, India, Arabia and East Africa between 1405 and 1433. What was the Canton System? From 1757 Qing rules limited European maritime trade to Canton through licensed merchants. How did the Opium Wars change China's position? Britain won, forcing treaty ports, Hong Kong and extraterritorial rights through the 1842 Treaty of Nanjing.
+
+Type: explain
+Q: Compare Ming treasure fleets and Qing Qianlong and Canton System. What is each one, and what is the key difference between them?
+Model: Who was Zheng He and what did his voyages show? A Ming admiral who led huge fleets to Southeast Asia, India, Arabia and East Africa between 1405 and 1433. What was the Canton System? From 1757 Qing rules limited European maritime trade to Canton through licensed merchants.
+
+Type: explain
+Q: Compare Opium Wars and Taiping Rebellion. What is each one, and what is the key difference between them?
+Model: How did the Opium Wars change China's position? Britain won, forcing treaty ports, Hong Kong and extraterritorial rights through the 1842 Treaty of Nanjing. What was the Taiping Rebellion? A 1850-1864 civil war led by Hong Xiuquan, who claimed to be Jesus's brother, it killed tens of millions.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Ming treasure fleets ; Qing Qianlong and Canton System ; Opium Wars ; Taiping Rebellion ; Xinhai Revolution
+Why: Ming treasure fleets: 1405. Qing Qianlong and Canton System: 1757. Opium Wars: 1842. Taiping Rebellion: 1850. Xinhai Revolution: 1912.

@@ -93,3 +93,16 @@ Why: Control of oil and a precedent against annexation mattered. Saddam stayed i
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Meiji vs China response, Spanish Civil War, Nuremberg Trials, Korean and Vietnam wars compared).
 Model: Why did Japan modernize faster than China? Meiji leaders centralized quickly, while Qing reform was blocked by court politics. What was the Spanish Civil War? A 1936-39 conflict between Republicans and Franco's Nationalists, backed by Italy and Germany. What did the Nuremberg Trials establish? Individuals, including leaders, can be held accountable for crimes against humanity.
+
+Type: explain
+Q: Compare Meiji vs China response and Spanish Civil War. What is each one, and what is the key difference between them?
+Model: Why did Japan modernize faster than China? Meiji leaders centralized quickly, while Qing reform was blocked by court politics. What was the Spanish Civil War? A 1936-39 conflict between Republicans and Franco's Nationalists, backed by Italy and Germany.
+
+Type: explain
+Q: Compare Nuremberg Trials and Korean and Vietnam wars compared. What is each one, and what is the key difference between them?
+Model: What did the Nuremberg Trials establish? Individuals, including leaders, can be held accountable for crimes against humanity. How did the Korean and Vietnam wars differ? Korea ended in a stalemate with clear fronts, Vietnam was a guerrilla conflict ending in a communist victory.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Spanish Civil War ; Space Race ; Oil and Gulf Wars
+Why: Spanish Civil War: 1936. Space Race: 1957. Oil and Gulf Wars: 1991.

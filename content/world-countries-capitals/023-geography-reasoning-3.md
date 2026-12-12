@@ -105,3 +105,11 @@ Why: Overseas territories add zones. China uses a single time zone.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (South American capitals, Africa largest countries, Archipelago nations, Rivers and borders).
 Model: What are the capitals of Chile, Peru and Colombia? Santiago, Lima and Bogota. Which are Africa's largest countries by area? Algeria, DR Congo and Sudan, while Nigeria is most populous. Which country has the most islands? Sweden has the most, about 267,000, though Indonesia is the largest island nation.
+
+Type: explain
+Q: Compare South American capitals and Africa largest countries. What is each one, and what is the key difference between them?
+Model: What are the capitals of Chile, Peru and Colombia? Santiago, Lima and Bogota. Which are Africa's largest countries by area? Algeria, DR Congo and Sudan, while Nigeria is most populous.
+
+Type: explain
+Q: Compare Archipelago nations and Rivers and borders. What is each one, and what is the key difference between them?
+Model: Which country has the most islands? Sweden has the most, about 267,000, though Indonesia is the largest island nation. Which river forms much of the US-Mexico border? The Rio Grande.

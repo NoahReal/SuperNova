@@ -117,3 +117,11 @@ Why: Often overestimated. Guaranteed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gordon growth, P/E, EV, EV/EBITDA).
 Model: What is the Gordon growth formula? Next cash flow divided by discount rate minus growth. What does a P/E ratio show? Price relative to earnings per share. What is enterprise value? Equity value plus debt minus cash.
+
+Type: explain
+Q: Compare Gordon growth and P/E. What is each one, and what is the key difference between them?
+Model: What is the Gordon growth formula? Next cash flow divided by discount rate minus growth. What does a P/E ratio show? Price relative to earnings per share.
+
+Type: explain
+Q: Compare EV and EV/EBITDA. What is each one, and what is the key difference between them?
+Model: What is enterprise value? Equity value plus debt minus cash. Why use EV/EBITDA? It is capital-structure neutral.

@@ -225,3 +225,11 @@ Why: Picture it in Vladivostok, Russia. Link Russky Island Bridge to Vladivostok
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Parliament House, Parliament House: what it is, Uluru, Uluru: what it is).
 Model: In which city would you find Parliament House? Canberra, Australia. What is Parliament House, and why is it famous? A parliament building with a flagpole on top. It is in Canberra. In which city would you find Uluru? Alice Springs, Australia.
+
+Type: explain
+Q: Compare Parliament House and Parliament House: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Parliament House? Canberra, Australia. What is Parliament House, and why is it famous? A parliament building with a flagpole on top. It is in Canberra.
+
+Type: explain
+Q: Compare Uluru and Uluru: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Uluru? Alice Springs, Australia. What is Uluru, and why is it famous? A huge sandstone monolith sacred to Anangu people. It is in Alice Springs.

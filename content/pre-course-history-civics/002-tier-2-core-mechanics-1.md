@@ -104,3 +104,11 @@ Why: Foundation for civics. Equating it with harsh law.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Continuity and change, Perspective, Revolution, Industrialisation).
 Model: What does continuity and change mean? What stayed the same and what shifted over time. Why consider multiple perspectives? Groups experienced events differently. What are common causes of revolution? Inequality, weak government, new ideas and crisis.
+
+Type: explain
+Q: Compare Continuity and change and Perspective. What is each one, and what is the key difference between them?
+Model: What does continuity and change mean? What stayed the same and what shifted over time. Why consider multiple perspectives? Groups experienced events differently.
+
+Type: explain
+Q: Compare Revolution and Industrialisation. What is each one, and what is the key difference between them?
+Model: What are common causes of revolution? Inequality, weak government, new ideas and crisis. What changes did industrialisation bring? Factories, urban growth and new classes.

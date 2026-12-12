@@ -81,3 +81,11 @@ Why: CFCs released chlorine that destroyed it. The Montreal Protocol is leading 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fronts, Hurricane formation, El Nino, Adiabatic cooling).
 Model: What happens at a cold front? Dense cold air wedges under warm air, forcing it up and often causing storms. What does a hurricane need to form? Warm ocean water above about 26.5 C, moist air, low wind shear and distance from the equator. What is El Nino? A warm phase of ENSO when trade winds weaken and warm water spreads east across the tropical Pacific.
+
+Type: explain
+Q: Compare Fronts and Hurricane formation. What is each one, and what is the key difference between them?
+Model: What happens at a cold front? Dense cold air wedges under warm air, forcing it up and often causing storms. What does a hurricane need to form? Warm ocean water above about 26.5 C, moist air, low wind shear and distance from the equator.
+
+Type: explain
+Q: Compare El Nino and Adiabatic cooling. What is each one, and what is the key difference between them?
+Model: What is El Nino? A warm phase of ENSO when trade winds weaken and warm water spreads east across the tropical Pacific. Why does rising air cool? It expands in lower pressure and does work, losing internal energy.

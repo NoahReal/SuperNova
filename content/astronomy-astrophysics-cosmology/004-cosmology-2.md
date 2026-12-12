@@ -81,3 +81,11 @@ Why: It measures distance, not time. Cosmic distances need parsecs too.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inflation, Gravitational waves, Redshift, Fermi paradox).
 Model: What problem does cosmic inflation solve? It explains the universe's flatness and uniform temperature through rapid early expansion. What did LIGO detect in 2015? Gravitational waves from merging black holes. What does redshift indicate? Light stretched to longer wavelengths, often from recession or expansion.
+
+Type: explain
+Q: Compare Inflation and Gravitational waves. What is each one, and what is the key difference between them?
+Model: What problem does cosmic inflation solve? It explains the universe's flatness and uniform temperature through rapid early expansion. What did LIGO detect in 2015? Gravitational waves from merging black holes.
+
+Type: explain
+Q: Compare Redshift and Fermi paradox. What is each one, and what is the key difference between them?
+Model: What does redshift indicate? Light stretched to longer wavelengths, often from recession or expansion. What is the Fermi paradox? The tension between high odds of alien life and the lack of evidence.

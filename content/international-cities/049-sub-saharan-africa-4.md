@@ -97,3 +97,11 @@ Why: Luanda sits on a coast, as a major port and as a national capital, at about
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Yaoundé, Libreville, Kinshasa, Luanda).
 Model: Where is Yaoundé, and what is it best known for? Cameroon. The hilly capital of Cameroon. Where is Libreville, and what is it best known for? Gabon. A rainforest-edged capital on the Gulf of Guinea. Where is Kinshasa, and what is it best known for? Democratic Republic of the Congo. One of Africa's largest cities, facing Brazzaville across the Congo River.
+
+Type: explain
+Q: Compare Yaoundé and Libreville. What is each one, and what is the key difference between them?
+Model: Where is Yaoundé, and what is it best known for? Cameroon. The hilly capital of Cameroon. Where is Libreville, and what is it best known for? Gabon. A rainforest-edged capital on the Gulf of Guinea.
+
+Type: explain
+Q: Compare Kinshasa and Luanda. What is each one, and what is the key difference between them?
+Model: Where is Kinshasa, and what is it best known for? Democratic Republic of the Congo. One of Africa's largest cities, facing Brazzaville across the Congo River. Where is Luanda, and what is it best known for? Angola. An oil-rich Atlantic capital.

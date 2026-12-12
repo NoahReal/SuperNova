@@ -117,3 +117,11 @@ Why: Articles agree with gender. Saying none.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hallo, Danke, Bitte, Guten Morgen).
 Model: What does hallo mean in German? Hello. What does danke mean? Thank you. What does bitte mean? Please or you are welcome.
+
+Type: explain
+Q: Compare Hallo and Danke. What is each one, and what is the key difference between them?
+Model: What does hallo mean in German? Hello. What does danke mean? Thank you.
+
+Type: explain
+Q: Compare Bitte and Guten Morgen. What is each one, and what is the key difference between them?
+Model: What does bitte mean? Please or you are welcome. What does guten Morgen mean? Good morning.

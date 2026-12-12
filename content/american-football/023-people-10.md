@@ -33,45 +33,53 @@ Andy Reid: Chiefs coach with three Super Bowls.
 ## Questions
 
 Type: short
-Q: Which people fits this description: Hail Mary at Boston College, CFL legend with 3 Grey Cups.
+Q: Hail Mary at Boston College, CFL legend with 3 Grey Cups. Which person is this?
 A: Doug Flutie
 Choices: Dan Marino ; Nick Saban
 
 Type: short
-Q: Which people fits this description: Won five straight Grey Cups in Edmonton before an NFL Hall of Fame career.
+Q: Won five straight Grey Cups in Edmonton before an NFL Hall of Fame career. Which person is this?
 A: Warren Moon
 Choices: Josh Allen ; Derrick Henry
 
 Type: short
-Q: Which people fits this description: Greatest Canadian-born CFL quarterback.
+Q: Greatest Canadian-born CFL quarterback. Which person is this?
 A: Russ Jackson
 Choices: Joe Namath ; Jayden Daniels
 
 Type: short
-Q: Which people fits this description: Pro football's all-time passing yards leader at retirement (79,816 CFL yards).
+Q: Pro football's all-time passing yards leader at retirement (79,816 CFL yards). Which person is this?
 A: Anthony Calvillo
 Choices: Ed Reed ; Bijan Robinson
 
 Type: short
-Q: Which people fits this description: Victoria-born quarterback with a record-setting 2022 CFL season.
+Q: Victoria-born quarterback with a record-setting 2022 CFL season. Which person is this?
 A: Nathan Rourke
 Choices: Fred Warner ; Mike Vrabel
 
 Type: short
-Q: Which people fits this description: Edmonton-born NFL running back.
+Q: Edmonton-born NFL running back. Which person is this?
 A: Chuba Hubbard
 Choices: Fred Warner ; Sauce Gardner
 
 Type: short
-Q: Which people fits this description: Six Super Bowls with New England, now coaching North Carolina.
+Q: Six Super Bowls with New England, now coaching North Carolina. Which person is this?
 A: Bill Belichick
 Choices: Ray Lewis ; Joe Montana
 
 Type: short
-Q: Which people fits this description: Chiefs coach with three Super Bowls.
+Q: Chiefs coach with three Super Bowls. Which person is this?
 A: Andy Reid
 Choices: Warren Moon ; Josh Allen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Doug Flutie, Warren Moon, Russ Jackson, Anthony Calvillo).
 Model: Doug Flutie: Hail Mary at Boston College, CFL legend with 3 Grey Cups. Warren Moon: Won five straight Grey Cups in Edmonton before an NFL Hall of Fame career. Russ Jackson: Greatest Canadian-born CFL quarterback.
+
+Type: explain
+Q: Compare Doug Flutie and Warren Moon. What is each one, and what is the key difference between them?
+Model: Doug Flutie: Hail Mary at Boston College, CFL legend with 3 Grey Cups. Warren Moon: Won five straight Grey Cups in Edmonton before an NFL Hall of Fame career.
+
+Type: explain
+Q: Compare Russ Jackson and Anthony Calvillo. What is each one, and what is the key difference between them?
+Model: Russ Jackson: Greatest Canadian-born CFL quarterback. Anthony Calvillo: Pro football's all-time passing yards leader at retirement (79,816 CFL yards).

@@ -68,3 +68,11 @@ Why: Written left to right. Mixed in text.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gender, Definite article, Sentence types, Numbers and digits).
 Model: How does gender work in Arabic? Nouns, adjectives and verbs agree in gender and number. How is the definite article formed? By adding al- to the noun. What are Arabic nominal sentences? Sentences without a verb, such as the house big.
+
+Type: explain
+Q: Compare Gender and Definite article. What is each one, and what is the key difference between them?
+Model: How does gender work in Arabic? Nouns, adjectives and verbs agree in gender and number. How is the definite article formed? By adding al- to the noun.
+
+Type: explain
+Q: Compare Sentence types and Numbers and digits. What is each one, and what is the key difference between them?
+Model: What are Arabic nominal sentences? Sentences without a verb, such as the house big. Which digits are used in the Arab world? Eastern Arabic numerals in some places and Western digits in others.

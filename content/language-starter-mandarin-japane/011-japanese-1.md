@@ -82,3 +82,11 @@ Why: Flat objects use mai. Many counters to memorise.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Three scripts, Word order Japanese, Particles wa and ga, Politeness levels).
 Model: What are the three Japanese scripts? Hiragana, katakana and kanji. What is Japanese word order? Subject, object, verb, with the verb at the end. What do wa and ga do? Wa marks the topic, ga marks the subject.
+
+Type: explain
+Q: Compare Three scripts and Word order Japanese. What is each one, and what is the key difference between them?
+Model: What are the three Japanese scripts? Hiragana, katakana and kanji. What is Japanese word order? Subject, object, verb, with the verb at the end.
+
+Type: explain
+Q: Compare Particles wa and ga and Politeness levels. What is each one, and what is the key difference between them?
+Model: What do wa and ga do? Wa marks the topic, ga marks the subject. Why does Japanese have politeness levels? Verb forms change according to relationship and context.

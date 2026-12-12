@@ -117,3 +117,11 @@ Why: Fix leaks quickly. Paint.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Furnace filter, Water heater, Shutoff valve, Clogged drain).
 Model: How often change furnace filters? Every one to three months. What is a typical water heater setting? About 49 to 60 degrees Celsius. Why know the main water shutoff? To stop floods quickly.
+
+Type: explain
+Q: Compare Furnace filter and Water heater. What is each one, and what is the key difference between them?
+Model: How often change furnace filters? Every one to three months. What is a typical water heater setting? About 49 to 60 degrees Celsius.
+
+Type: explain
+Q: Compare Shutoff valve and Clogged drain. What is each one, and what is the key difference between them?
+Model: Why know the main water shutoff? To stop floods quickly. What is a safe first fix for a clog? A plunger or drain snake.

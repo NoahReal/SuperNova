@@ -95,3 +95,11 @@ Why: They can be wrong. Treating them as infallible.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Informed consent, Conflict of interest, Moral courage, Applied reasoning).
 Model: What does informed consent require? Information, understanding and voluntariness. What is a conflict of interest? A situation where personal gain could affect professional judgement. What is moral courage? Acting on your values despite risk.
+
+Type: explain
+Q: Compare Informed consent and Conflict of interest. What is each one, and what is the key difference between them?
+Model: What does informed consent require? Information, understanding and voluntariness. What is a conflict of interest? A situation where personal gain could affect professional judgement.
+
+Type: explain
+Q: Compare Moral courage and Applied reasoning. What is each one, and what is the key difference between them?
+Model: What is moral courage? Acting on your values despite risk. What is a counterexample in ethics? A case showing a moral principle gives a result we reject.

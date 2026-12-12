@@ -81,3 +81,16 @@ Why: Atomic clocks keep time precise. Relativity corrections are needed for accu
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Transistor (deep dive), DNA structure (deep dive), Turing and computing, World Wide Web (deep dive)).
 Model: Why was the transistor important? Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics. Who discovered the structure of DNA? Watson and Crick proposed the double helix in 1953, using key data from Rosalind Franklin and Maurice Wilkins. Why was Alan Turing important? He formalized computation in 1936 and helped break Enigma in WWII.
+
+Type: explain
+Q: Compare Transistor (deep dive) and DNA structure (deep dive). What is each one, and what is the key difference between them?
+Model: Why was the transistor important? Invented at Bell Labs in 1947, it replaced vacuum tubes and enabled modern electronics. Who discovered the structure of DNA? Watson and Crick proposed the double helix in 1953, using key data from Rosalind Franklin and Maurice Wilkins.
+
+Type: explain
+Q: Compare Turing and computing and World Wide Web (deep dive). What is each one, and what is the key difference between them?
+Model: Why was Alan Turing important? He formalized computation in 1936 and helped break Enigma in WWII. Who invented the World Wide Web? Tim Berners-Lee at CERN in 1989.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Turing and computing ; Transistor (deep dive) ; DNA structure (deep dive) ; World Wide Web (deep dive)
+Why: Turing and computing: 1936. Transistor (deep dive): 1947. DNA structure (deep dive): 1953. World Wide Web (deep dive): 1989.

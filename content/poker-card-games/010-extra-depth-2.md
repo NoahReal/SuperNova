@@ -117,3 +117,11 @@ Why: The best hand wins. Winning without it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bankroll, Tilt, Texas Holdem, Betting rounds).
 Model: What is bankroll management? Playing stakes that limit risk of ruin. What is tilt? Emotional frustration causing poor play. How many hole cards in Texas Hold'em? Two.
+
+Type: explain
+Q: Compare Bankroll and Tilt. What is each one, and what is the key difference between them?
+Model: What is bankroll management? Playing stakes that limit risk of ruin. What is tilt? Emotional frustration causing poor play.
+
+Type: explain
+Q: Compare Texas Holdem and Betting rounds. What is each one, and what is the key difference between them?
+Model: How many hole cards in Texas Hold'em? Two. What are the four betting rounds in Hold'em? Preflop, flop, turn and river.

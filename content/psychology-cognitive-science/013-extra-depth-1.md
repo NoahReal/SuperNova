@@ -80,3 +80,11 @@ Why: It explains nagging to-dos. Saying completed tasks stay in mind.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dunning-Kruger, Cognitive dissonance, Spotlight effect, Hindsight bias).
 Model: What is the Dunning-Kruger effect? People with low skill tend to overestimate their ability. Who introduced cognitive dissonance? Leon Festinger. What is the spotlight effect? Overestimating how much others notice you.
+
+Type: explain
+Q: Compare Dunning-Kruger and Cognitive dissonance. What is each one, and what is the key difference between them?
+Model: What is the Dunning-Kruger effect? People with low skill tend to overestimate their ability. Who introduced cognitive dissonance? Leon Festinger.
+
+Type: explain
+Q: Compare Spotlight effect and Hindsight bias. What is each one, and what is the key difference between them?
+Model: What is the spotlight effect? Overestimating how much others notice you. What is hindsight bias? Believing after the fact that you knew it all along.

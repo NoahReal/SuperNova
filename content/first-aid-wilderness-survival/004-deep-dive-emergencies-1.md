@@ -107,3 +107,11 @@ Why: Keep still unless in danger. Support the head and neck.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Primary survey, Stroke signs, Heart attack signs, Seizure response).
 Model: What does the ABC approach check? Airway, breathing and circulation. What does FAST stand for? Face drooping, arm weakness, speech difficulty, time to call. What are common heart attack signs? Chest pressure, pain spreading to arm or jaw, shortness of breath, sweating.
+
+Type: explain
+Q: Compare Primary survey and Stroke signs. What is each one, and what is the key difference between them?
+Model: What does the ABC approach check? Airway, breathing and circulation. What does FAST stand for? Face drooping, arm weakness, speech difficulty, time to call.
+
+Type: explain
+Q: Compare Heart attack signs and Seizure response. What is each one, and what is the key difference between them?
+Model: What are common heart attack signs? Chest pressure, pain spreading to arm or jaw, shortness of breath, sweating. What should you do during a seizure? Protect the head, time it and don't restrain or put anything in the mouth.

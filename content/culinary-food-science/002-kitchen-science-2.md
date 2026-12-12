@@ -117,3 +117,11 @@ Why: Fat coats the tongue. Too much feels greasy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cross-contamination, Poultry doneness, Sous vide, Knife skills).
 Model: How does cross-contamination happen? Bacteria transfer from raw meat to ready foods via hands, boards or knives. What internal temperature makes chicken safe? 74 C (165 F). What is sous vide? Cooking sealed food in a precisely controlled water bath.
+
+Type: explain
+Q: Compare Cross-contamination and Poultry doneness. What is each one, and what is the key difference between them?
+Model: How does cross-contamination happen? Bacteria transfer from raw meat to ready foods via hands, boards or knives. What internal temperature makes chicken safe? 74 C (165 F).
+
+Type: explain
+Q: Compare Sous vide and Knife skills. What is each one, and what is the key difference between them?
+Model: What is sous vide? Cooking sealed food in a precisely controlled water bath. Why keep knives sharp? Sharp knives need less force and slip less often.

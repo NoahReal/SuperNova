@@ -29,35 +29,43 @@ Cogito ergo sum: "I think, therefore I am": the one certainty (Descartes).
 ## Questions
 
 Type: short
-Q: Which branches & concept fits this description: How do you know your experiences are real?
+Q: How do you know your experiences are real. Which branch or concept is this?
 A: Brain in a vat
 Choices: Dualism ; Logic
 
 Type: short
-Q: Which branches & concept fits this description: Plato: prisoners mistake shadows for reality.
+Q: Plato: prisoners mistake shadows for reality. Which branch or concept is this?
 A: Allegory of the Cave
 Choices: Nihilism ; Categorical imperative
 
 Type: short
-Q: Which branches & concept fits this description: Design a just society without knowing your place in it (Rawls).
+Q: Design a just society without knowing your place in it (Rawls). Which branch or concept is this?
 A: Veil of ignorance
 Choices: Categorical imperative ; Existentialism
 
 Type: short
-Q: Which branches & concept fits this description: Why physical processes produce subjective experience (David Chalmers).
+Q: Why physical processes produce subjective experience (David Chalmers). Which branch or concept is this?
 A: Hard problem of consciousness
 Choices: Stoicism ; Trolley problem
 
 Type: short
-Q: Which branches & concept fits this description: How can an all-good, all-powerful God allow suffering?
+Q: How can an all-good, all-powerful God allow suffering. Which branch or concept is this?
 A: Problem of evil
 Choices: Metaphysics ; Absurdism
 
 Type: short
-Q: Which branches & concept fits this description: "I think, therefore I am": the one certainty (Descartes).
+Q: "I think, therefore I am": the one certainty (Descartes). Which branch or concept is this?
 A: Cogito ergo sum
 Choices: Ship of Theseus ; Logic
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Brain in a vat, Allegory of the Cave, Veil of ignorance, Hard problem of consciousness).
 Model: Brain in a vat: How do you know your experiences are real. Allegory of the Cave: Plato: prisoners mistake shadows for reality. Veil of ignorance: Design a just society without knowing your place in it (Rawls).
+
+Type: explain
+Q: Compare Brain in a vat and Allegory of the Cave. What is each one, and what is the key difference between them?
+Model: Brain in a vat: How do you know your experiences are real. Allegory of the Cave: Plato: prisoners mistake shadows for reality.
+
+Type: explain
+Q: Compare Veil of ignorance and Hard problem of consciousness. What is each one, and what is the key difference between them?
+Model: Veil of ignorance: Design a just society without knowing your place in it (Rawls). Hard problem of consciousness: Why physical processes produce subjective experience (David Chalmers).

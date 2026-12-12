@@ -117,3 +117,11 @@ Why: UK is an example. Absolute.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nationalism, Environmentalism, Populism, Democracy).
 Model: What is nationalism? Loyalty and identity based on nation. What is green politics? Policy centred on ecological sustainability. What is populism? Pitting the people against elites.
+
+Type: explain
+Q: Compare Nationalism and Environmentalism. What is each one, and what is the key difference between them?
+Model: What is nationalism? Loyalty and identity based on nation. What is green politics? Policy centred on ecological sustainability.
+
+Type: explain
+Q: Compare Populism and Democracy. What is each one, and what is the key difference between them?
+Model: What is populism? Pitting the people against elites. What is a liberal democracy? Elections with protected rights and rule of law.

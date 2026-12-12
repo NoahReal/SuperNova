@@ -94,3 +94,11 @@ Why: Corps system. Overextension in Russia.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Clausewitz, Sun Tzu, Phalanx, Roman legion).
 Model: What does Clausewitz argue war is? A continuation of politics by other means. What is a core idea of The Art of War? Win by outmanoeuvring the enemy without fighting where possible. Why was the Greek phalanx effective? Tight formations of spearmen presented a wall of shields and spears.
+
+Type: explain
+Q: Compare Clausewitz and Sun Tzu. What is each one, and what is the key difference between them?
+Model: What does Clausewitz argue war is? A continuation of politics by other means. What is a core idea of The Art of War? Win by outmanoeuvring the enemy without fighting where possible.
+
+Type: explain
+Q: Compare Phalanx and Roman legion. What is each one, and what is the key difference between them?
+Model: Why was the Greek phalanx effective? Tight formations of spearmen presented a wall of shields and spears. What made Roman legions successful? Training, flexible units and engineering.

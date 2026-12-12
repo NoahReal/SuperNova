@@ -105,3 +105,11 @@ Why: Licensing turns IP into income. Over-licensing can dilute value.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Secondary ticket market, Super Bowl economics, Broadcast rights bidding, Fantasy sports).
 Model: Why do resale sites inflate prices? Scarcity and bots let resellers charge above face value. Why are Super Bowl ads so expensive? The event delivers the largest guaranteed live audience in the US. Why have media rights prices surged? Live sports are among the last must-watch events, so platforms compete.
+
+Type: explain
+Q: Compare Secondary ticket market and Super Bowl economics. What is each one, and what is the key difference between them?
+Model: Why do resale sites inflate prices? Scarcity and bots let resellers charge above face value. Why are Super Bowl ads so expensive? The event delivers the largest guaranteed live audience in the US.
+
+Type: explain
+Q: Compare Broadcast rights bidding and Fantasy sports. What is each one, and what is the key difference between them?
+Model: Why have media rights prices surged? Live sports are among the last must-watch events, so platforms compete. How did fantasy sports change viewership? They increase engagement across games, not just the favourite team.

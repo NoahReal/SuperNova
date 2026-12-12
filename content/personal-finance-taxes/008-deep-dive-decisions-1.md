@@ -94,3 +94,11 @@ Why: It sets borrowing costs. Believing checking your own score lowers it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Emergency fund, Compound interest, TFSA, RRSP).
 Model: How big an emergency fund do many planners suggest? Three to six months of essential expenses. What does the rule of 72 estimate? Years to double money, about 72 divided by the interest rate in percent. What is special about a TFSA in Canada? Growth and withdrawals are tax-free, though contributions are not deductible.
+
+Type: explain
+Q: Compare Emergency fund and Compound interest. What is each one, and what is the key difference between them?
+Model: How big an emergency fund do many planners suggest? Three to six months of essential expenses. What does the rule of 72 estimate? Years to double money, about 72 divided by the interest rate in percent.
+
+Type: explain
+Q: Compare TFSA and RRSP. What is each one, and what is the key difference between them?
+Model: What is special about a TFSA in Canada? Growth and withdrawals are tax-free, though contributions are not deductible. How does an RRSP reduce tax? Contributions are deductible, growth is tax-deferred, and withdrawals are taxed as income.

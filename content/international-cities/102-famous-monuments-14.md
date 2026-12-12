@@ -309,3 +309,16 @@ Why: A steel arch bridge nicknamed the Coathanger. It stands in Sydney, Australi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Imperial City, Imperial City: what it is, Marina Bay Sands, Marina Bay Sands: what it is).
 Model: In which city would you find Imperial City? Hue, Vietnam. What is Imperial City, and why is it famous? The walled royal enclosure of the Nguyen dynasty. It is in Hue. In which city would you find Marina Bay Sands? Singapore, Singapore.
+
+Type: explain
+Q: Compare Imperial City and Imperial City: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Imperial City? Hue, Vietnam. What is Imperial City, and why is it famous? The walled royal enclosure of the Nguyen dynasty. It is in Hue.
+
+Type: explain
+Q: Compare Marina Bay Sands and Marina Bay Sands: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Marina Bay Sands? Singapore, Singapore. What is Marina Bay Sands, and why is it famous? A three-tower hotel with a rooftop SkyPark. It is in Singapore.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: A Famosa: what it is ; Sydney Opera House: what it is ; Petronas Towers: what it is
+Why: A Famosa: what it is: 1511. Sydney Opera House: what it is: 1973. Petronas Towers: what it is: 1998.

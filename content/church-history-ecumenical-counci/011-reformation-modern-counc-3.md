@@ -105,3 +105,16 @@ Why: They defined Trinity and Christology. Oriental Orthodox accept only the fir
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Azusa Street, Vatican II (1962-65), Ecumenical movement, Lifting of 1054 anathemas).
 Model: What was the Azusa Street Revival (1906)? A Los Angeles revival that launched modern Pentecostalism. What did the Second Vatican Council do? It allowed vernacular Mass, affirmed the laity's role, religious freedom and dialogue with other faiths. What is the ecumenical movement? Efforts for Christian unity, such as the World Council of Churches (1948).
+
+Type: explain
+Q: Compare Azusa Street and Vatican II (1962-65). What is each one, and what is the key difference between them?
+Model: What was the Azusa Street Revival (1906)? A Los Angeles revival that launched modern Pentecostalism. What did the Second Vatican Council do? It allowed vernacular Mass, affirmed the laity's role, religious freedom and dialogue with other faiths.
+
+Type: explain
+Q: Compare Ecumenical movement and Lifting of 1054 anathemas. What is each one, and what is the key difference between them?
+Model: What is the ecumenical movement? Efforts for Christian unity, such as the World Council of Churches (1948). What happened in 1965? Pope Paul VI and Patriarch Athenagoras lifted the mutual excommunications of 1054.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Azusa Street ; Ecumenical movement ; Church councils summary ; Lifting of 1054 anathemas
+Why: Azusa Street: 1906. Ecumenical movement: 1948. Church councils summary: 1962. Lifting of 1054 anathemas: 1965.

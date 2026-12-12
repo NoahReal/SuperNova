@@ -30,40 +30,48 @@ Kick-off: Starts each half and restarts play after a goal, from the centre spot.
 ## Questions
 
 Type: short
-Q: Which rule fits this description: Two teams of 11 (10 outfield players and a goalkeeper) try to get the ball into the other team's net. The team with more goals wins.
+Q: Two teams of 11 (10 outfield players and a goalkeeper) try to get the ball into the other team's net. The team with more goals wins. Which rule is this?
 A: The aim
 Choices: Own goal ; Drop ball
 
 Type: short
-Q: Which rule fits this description: Two 45-minute halves with a 15-minute break, plus stoppage (added) time decided by the referee for delays.
+Q: Two 45-minute halves with a 15-minute break, plus stoppage (added) time decided by the referee for delays. Which rule is this?
 A: Match length
 Choices: Direct free kick ; Scoring a goal
 
 Type: short
-Q: Which rule fits this description: In knockout games tied after 90 minutes, two 15-minute halves of extra time are played, if still tied, a penalty shootout of 5 kicks each, then sudden death.
+Q: In knockout games tied after 90 minutes, two 15-minute halves of extra time are played, if still tied, a penalty shootout of 5 kicks each, then sudden death. Which rule is this?
 A: Extra time and penalties
 Choices: Formation ; Direct free kick
 
 Type: short
-Q: Which rule fits this description: The whole ball must cross the whole goal line between the posts and under the bar.
+Q: The whole ball must cross the whole goal line between the posts and under the bar. Which rule is this?
 A: Scoring a goal
 Choices: VAR ; Clean sheet
 
 Type: short
-Q: Which rule fits this description: Only the goalkeeper may handle the ball, and only inside their own penalty area. Outfield players can use any part of the body except hands and arms.
+Q: Only the goalkeeper may handle the ball, and only inside their own penalty area. Outfield players can use any part of the body except hands and arms. Which rule is this?
 A: Using hands
 Choices: Derby ; No offside from
 
 Type: short
-Q: Which rule fits this description: Roughly 100-110 m long and 64-75 m wide for top matches, with a halfway line, centre circle, penalty areas (18-yard box), goal areas (6-yard box) and penalty sp
+Q: Roughly 100-110 m long and 64-75 m wide for top matches, with a halfway line, centre circle, penalty areas (18-yard box), goal areas (6-yard box) and penalty sp. Which rule is this?
 A: Pitch
 Choices: Extra time and penalties ; Substitutions
 
 Type: short
-Q: Which rule fits this description: Starts each half and restarts play after a goal, from the centre spot.
+Q: Starts each half and restarts play after a goal, from the centre spot. Which rule is this?
 A: Kick-off
 Choices: Indirect free kick ; VAR
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The aim, Match length, Extra time and penalties, Scoring a goal).
 Model: The aim: Two teams of 11 (10 outfield players and a goalkeeper) try to get the ball into the other team's net. The team with more goals wins. Match length: Two 45-minute halves with a 15-minute break, plus stoppage (added) time decided by the referee for delays. Extra time and penalties: In knockout games tied after 90 minutes, two 15-minute halves of extra time are played, if still tied, a penalty shootout of 5 kicks each, then sudden death.
+
+Type: explain
+Q: Compare The aim and Match length. What is each one, and what is the key difference between them?
+Model: The aim: Two teams of 11 (10 outfield players and a goalkeeper) try to get the ball into the other team's net. The team with more goals wins. Match length: Two 45-minute halves with a 15-minute break, plus stoppage (added) time decided by the referee for delays.
+
+Type: explain
+Q: Compare Extra time and penalties and Scoring a goal. What is each one, and what is the key difference between them?
+Model: Extra time and penalties: In knockout games tied after 90 minutes, two 15-minute halves of extra time are played, if still tied, a penalty shootout of 5 kicks each, then sudden death. Scoring a goal: The whole ball must cross the whole goal line between the posts and under the bar.

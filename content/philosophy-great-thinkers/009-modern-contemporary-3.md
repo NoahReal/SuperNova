@@ -105,3 +105,11 @@ Why: Function can be explained, but experience is harder. No consensus theory ex
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pragmatism, Wittgenstein, Logical positivism, Popper falsification).
 Model: What is the pragmatist theory of truth? An idea is true if it works in practice and survives inquiry. What did the later Wittgenstein say about meaning? Meaning comes from use in language games. What did logical positivists claim? Only statements verifiable by experience or true by definition are meaningful.
+
+Type: explain
+Q: Compare Pragmatism and Wittgenstein. What is each one, and what is the key difference between them?
+Model: What is the pragmatist theory of truth? An idea is true if it works in practice and survives inquiry. What did the later Wittgenstein say about meaning? Meaning comes from use in language games.
+
+Type: explain
+Q: Compare Logical positivism and Popper falsification. What is each one, and what is the key difference between them?
+Model: What did logical positivists claim? Only statements verifiable by experience or true by definition are meaningful. What is Popper's criterion for science? A theory is scientific only if it can be falsified by evidence.

@@ -118,3 +118,11 @@ Why: Trade. Irrelevant.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Scarcity, Comparative advantage, Resource curse, Dutch disease).
 Model: What is scarcity? Limited resources against unlimited wants. What is comparative advantage? Producing at lower opportunity cost than others. What is the resource curse? Resource-rich countries often grow slowly.
+
+Type: explain
+Q: Compare Scarcity and Comparative advantage. What is each one, and what is the key difference between them?
+Model: What is scarcity? Limited resources against unlimited wants. What is comparative advantage? Producing at lower opportunity cost than others.
+
+Type: explain
+Q: Compare Resource curse and Dutch disease. What is each one, and what is the key difference between them?
+Model: What is the resource curse? Resource-rich countries often grow slowly. What is Dutch disease? A resource boom strengthens currency and hurts other exports.

@@ -63,7 +63,7 @@ A: Minneapolis Lakers
 Choices: New York Knicks ; FIBA Basketball World Cup (men) 2002
 
 Type: short
-Q: Which championship fits this description: Rochester Royals
+Q: Rochester Royals. Which championship is this?
 A: NBA Finals 1951
 Choices: NBA MVP (regular season) 2014-15 ; Olympic basketball (women) 2024
 
@@ -73,7 +73,7 @@ A: Minneapolis Lakers
 Choices: NCAA women's basketball 2021 ; NCAA women's basketball 2018
 
 Type: short
-Q: Which championship fits this description: Syracuse Nationals
+Q: Syracuse Nationals. Which championship is this?
 A: NBA Finals 1955
 Choices: NCAA men's basketball (March Madness) 2018 ; Kansas
 
@@ -100,3 +100,16 @@ Choices: NBA Finals 1988 ; NBA Finals 1949
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NBA Finals 1947, NBA Finals 1948, NBA Finals 1949, NBA Finals 1950).
 Model: Who was the winner of NBA Finals 1947? Philadelphia Warriors. Who was the winner of NBA Finals 1948? Baltimore Bullets. NBA Finals 1949: Washington Capitols.
+
+Type: explain
+Q: Compare NBA Finals 1947 and NBA Finals 1948. What is each one, and what is the key difference between them?
+Model: Who was the winner of NBA Finals 1947? Philadelphia Warriors. Who was the winner of NBA Finals 1948? Baltimore Bullets.
+
+Type: explain
+Q: Compare NBA Finals 1949 and NBA Finals 1950. What is each one, and what is the key difference between them?
+Model: NBA Finals 1949: Washington Capitols. Who was the winner of NBA Finals 1950? Minneapolis Lakers.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: NBA Finals 1947 ; NBA Finals 1948 ; NBA Finals 1949 ; NBA Finals 1950 ; NBA Finals 1951
+Why: NBA Finals 1947: 1947. NBA Finals 1948: 1948. NBA Finals 1949: 1949. NBA Finals 1950: 1950. NBA Finals 1951: 1951.

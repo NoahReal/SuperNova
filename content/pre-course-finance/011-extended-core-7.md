@@ -107,3 +107,11 @@ Why: It explains bubbles. Assuming markets are always rational.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Private equity, M&A, Options, Futures).
 Model: What does private equity do? Buys and improves private companies, often using leverage. What is a merger? Two companies combining into one. What is a call option? The right but not the obligation to buy at a set price.
+
+Type: explain
+Q: Compare Private equity and M&A. What is each one, and what is the key difference between them?
+Model: What does private equity do? Buys and improves private companies, often using leverage. What is a merger? Two companies combining into one.
+
+Type: explain
+Q: Compare Options and Futures. What is each one, and what is the key difference between them?
+Model: What is a call option? The right but not the obligation to buy at a set price. What is a futures contract? An obligation to buy or sell an asset at a set price on a future date.

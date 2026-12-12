@@ -31,40 +31,48 @@ Jet engine: Frank Whittle, Hans von Ohain.
 ## Questions
 
 Type: short
-Q: Which item fits this description: Medical imaging.
+Q: Medical imaging. Which thing is this?
 A: X-rays
 Choices: Telegraph and Morse code ; Canadian inventions
 
 Type: short
-Q: Which item fits this description: Wright brothers
+Q: Wright brothers. Which thing is this?
 A: Airplane
 Choices: Television ; Laser
 
 Type: short
-Q: Which item fits this description: New understanding of space and time.
+Q: New understanding of space and time. Which thing is this?
 A: Theory of relativity
 Choices: Internet ; Penicillin
 
 Type: short
-Q: Which item fits this description: Saved millions with diabetes.
+Q: Saved millions with diabetes. Which thing is this?
 A: Insulin
 Choices: mRNA vaccines ; Telescope
 
 Type: short
-Q: Which item fits this description: Mass broadcast media.
+Q: Mass broadcast media. Which thing is this?
 A: Television
 Choices: DNA structure ; Dynamite
 
 Type: short
-Q: Which item fits this description: Alexander Fleming
+Q: Alexander Fleming. Which thing is this?
 A: Penicillin
 Choices: Nuclear fission ; X-rays
 
 Type: short
-Q: Which item fits this description: Frank Whittle, Hans von Ohain
+Q: Frank Whittle, Hans von Ohain. Which thing is this?
 A: Jet engine
 Choices: Vaccine ; Internet
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (X-rays, Airplane, Theory of relativity, Insulin).
 Model: X-rays: Medical imaging. Airplane: Wright brothers. Theory of relativity: New understanding of space and time.
+
+Type: explain
+Q: Compare X-rays and Airplane. What is each one, and what is the key difference between them?
+Model: X-rays: Medical imaging. Airplane: Wright brothers.
+
+Type: explain
+Q: Compare Theory of relativity and Insulin. What is each one, and what is the key difference between them?
+Model: Theory of relativity: New understanding of space and time. Insulin: Saved millions with diabetes.

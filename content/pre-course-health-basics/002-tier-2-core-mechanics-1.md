@@ -106,3 +106,11 @@ Why: Terminology. Assuming acute is worse.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Germs, Immune system, Heart and blood pressure, Digestion).
 Model: What is the difference between bacteria and viruses? Bacteria are living cells, viruses need host cells to reproduce. How do vaccines work? They train the immune system to recognise a pathogen before real exposure. What does blood pressure measure? The force of blood against artery walls.
+
+Type: explain
+Q: Compare Germs and Immune system. What is each one, and what is the key difference between them?
+Model: What is the difference between bacteria and viruses? Bacteria are living cells, viruses need host cells to reproduce. How do vaccines work? They train the immune system to recognise a pathogen before real exposure.
+
+Type: explain
+Q: Compare Heart and blood pressure and Digestion. What is each one, and what is the key difference between them?
+Model: What does blood pressure measure? The force of blood against artery walls. What is the role of the small intestine? Absorbing most nutrients.

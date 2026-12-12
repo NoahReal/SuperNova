@@ -82,3 +82,11 @@ Why: Underlies CAPM and cost of capital. Assuming high risk guarantees high retu
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Time value of money, Compounding, Present value, NPV rule).
 Model: Why is 100 dollars today worth more than 100 dollars in a year? It can be invested to earn a return, and inflation erodes future money. What makes compounding powerful over long periods? Returns earn returns, so growth accelerates over time. What does discounting do to a future cash flow? It converts it to today's dollars using a required rate of return.
+
+Type: explain
+Q: Compare Time value of money and Compounding. What is each one, and what is the key difference between them?
+Model: Why is 100 dollars today worth more than 100 dollars in a year? It can be invested to earn a return, and inflation erodes future money. What makes compounding powerful over long periods? Returns earn returns, so growth accelerates over time.
+
+Type: explain
+Q: Compare Present value and NPV rule. What is each one, and what is the key difference between them?
+Model: What does discounting do to a future cash flow? It converts it to today's dollars using a required rate of return. When should a firm accept a project under the NPV rule? When net present value is positive at the cost of capital.

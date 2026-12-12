@@ -106,3 +106,11 @@ Why: Rates change at renewal. Prepayment penalties differ.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Budgeting 50 30 20, Pay yourself first, High-interest debt, Debt snowball).
 Model: What is the 50/30/20 budgeting rule? Fifty percent needs, thirty wants, twenty savings and debt. What does pay yourself first mean? Save automatically before spending the rest. Why pay off high-interest debt first? It costs more than most investments earn.
+
+Type: explain
+Q: Compare Budgeting 50 30 20 and Pay yourself first. What is each one, and what is the key difference between them?
+Model: What is the 50/30/20 budgeting rule? Fifty percent needs, thirty wants, twenty savings and debt. What does pay yourself first mean? Save automatically before spending the rest.
+
+Type: explain
+Q: Compare High-interest debt and Debt snowball. What is each one, and what is the key difference between them?
+Model: Why pay off high-interest debt first? It costs more than most investments earn. What is the debt snowball method? Pay smallest debts first for motivation.

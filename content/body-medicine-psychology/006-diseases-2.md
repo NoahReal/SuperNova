@@ -33,45 +33,53 @@ Antibiotic resistance: Bacteria evolving to resist drugs ("superbugs").
 ## Questions
 
 Type: short
-Q: Which disease fits this description: Attacks the immune system, now manageable with antiretroviral drugs.
+Q: Attacks the immune system, now manageable with antiretroviral drugs. Which disease is this?
 A: HIV/AIDS
 Choices: Malaria ; Stroke
 
 Type: short
-Q: Which disease fits this description: Spread by mosquitoes, kills about 600,000 a year, mostly African children.
+Q: Spread by mosquitoes, kills about 600,000 a year, mostly African children. Which disease is this?
 A: Malaria
 Choices: Tuberculosis ; Cardiovascular disease
 
 Type: short
-Q: Which disease fits this description: One of the deadliest infectious diseases worldwide.
+Q: One of the deadliest infectious diseases worldwide. Which disease is this?
 A: Tuberculosis
 Choices: Ebola ; Antibiotic resistance
 
 Type: short
-Q: Which disease fits this description: Highly contagious, vaccine-preventable, outbreaks returned in the 2020s.
+Q: Highly contagious, vaccine-preventable, outbreaks returned in the 2020s. Which disease is this?
 A: Measles
 Choices: Cholera ; Stroke
 
 Type: short
-Q: Which disease fits this description: Nearly eradicated by vaccines.
+Q: Nearly eradicated by vaccines. Which disease is this?
 A: Polio
 Choices: Ebola ; COVID-19
 
 Type: short
-Q: Which disease fits this description: Severe haemorrhagic fever, outbreaks in Africa.
+Q: Severe haemorrhagic fever, outbreaks in Africa. Which disease is this?
 A: Ebola
 Choices: HIV/AIDS ; Cancer
 
 Type: short
-Q: Which disease fits this description: Spread through contaminated water.
+Q: Spread through contaminated water. Which disease is this?
 A: Cholera
 Choices: HIV/AIDS ; Malaria
 
 Type: short
-Q: Which disease fits this description: Bacteria evolving to resist drugs ("superbugs").
+Q: Bacteria evolving to resist drugs ("superbugs"). Which disease is this?
 A: Antibiotic resistance
 Choices: Influenza ; Asthma
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (HIV/AIDS, Malaria, Tuberculosis, Measles).
 Model: HIV/AIDS: Attacks the immune system, now manageable with antiretroviral drugs. Malaria: Spread by mosquitoes, kills about 600,000 a year, mostly African children. Tuberculosis: One of the deadliest infectious diseases worldwide.
+
+Type: explain
+Q: Compare HIV/AIDS and Malaria. What is each one, and what is the key difference between them?
+Model: HIV/AIDS: Attacks the immune system, now manageable with antiretroviral drugs. Malaria: Spread by mosquitoes, kills about 600,000 a year, mostly African children.
+
+Type: explain
+Q: Compare Tuberculosis and Measles. What is each one, and what is the key difference between them?
+Model: Tuberculosis: One of the deadliest infectious diseases worldwide. Measles: Highly contagious, vaccine-preventable, outbreaks returned in the 2020s.

@@ -106,3 +106,11 @@ Why: Also needs Canadian citizenship. Residency in a riding determines where you
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (First past the post, Riding, Fixed election date, Writ of election).
 Model: How are MPs elected federally? By first past the post in single-member ridings. What is a riding? An electoral district that elects one MP. When are fixed federal elections held? On the third Monday in October four years after the last, but PMs can still call earlier.
+
+Type: explain
+Q: Compare First past the post and Riding. What is each one, and what is the key difference between them?
+Model: How are MPs elected federally? By first past the post in single-member ridings. What is a riding? An electoral district that elects one MP.
+
+Type: explain
+Q: Compare Fixed election date and Writ of election. What is each one, and what is the key difference between them?
+Model: When are fixed federal elections held? On the third Monday in October four years after the last, but PMs can still call earlier. What is a writ? A formal order from the Governor General to hold an election.

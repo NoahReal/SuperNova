@@ -134,3 +134,11 @@ Why: Rome sits on a river, with a historic old town and as a national capital, a
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marseille, Nice, Bordeaux, Strasbourg).
 Model: Marseille, France.: France's oldest city and a major Mediterranean port. Where is Nice, and what is it best known for? France. The French Riviera and the Promenade des Anglais. Where is Bordeaux, and what is it best known for? France. The world's wine capital on the Garonne.
+
+Type: explain
+Q: Compare Marseille and Nice. What is each one, and what is the key difference between them?
+Model: Marseille, France.: France's oldest city and a major Mediterranean port. Where is Nice, and what is it best known for? France. The French Riviera and the Promenade des Anglais.
+
+Type: explain
+Q: Compare Bordeaux and Strasbourg. What is each one, and what is the key difference between them?
+Model: Where is Bordeaux, and what is it best known for? France. The world's wine capital on the Garonne. Where is Strasbourg, and what is it best known for? France. Seat of the European Parliament on the German border.

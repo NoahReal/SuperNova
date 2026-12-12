@@ -98,3 +98,11 @@ Why: Perth sits on a coast, at about 31.95°S, 115.85°E. Place it on the map be
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sydney, Melbourne, Brisbane, Perth).
 Model: Where is Sydney, and what is it best known for? Australia. The Opera House and Harbour Bridge. Where is Melbourne, and what is it best known for? Australia. Laneway cafés, trams and sport culture. Where is Brisbane, and what is it best known for? Australia. A sunny river city in Queensland.
+
+Type: explain
+Q: Compare Sydney and Melbourne. What is each one, and what is the key difference between them?
+Model: Where is Sydney, and what is it best known for? Australia. The Opera House and Harbour Bridge. Where is Melbourne, and what is it best known for? Australia. Laneway cafés, trams and sport culture.
+
+Type: explain
+Q: Compare Brisbane and Perth. What is each one, and what is the key difference between them?
+Model: Where is Brisbane, and what is it best known for? Australia. A sunny river city in Queensland. Where is Perth, and what is it best known for? Australia. One of the world's most isolated big cities.

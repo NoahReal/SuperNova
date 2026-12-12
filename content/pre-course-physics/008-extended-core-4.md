@@ -119,3 +119,11 @@ Why: Opposites attract. Reversing it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Specific heat, Phase change, Thermodynamics, Entropy).
 Model: What is specific heat capacity? Energy to raise one kilogram by one degree. Why does temperature stay constant during melting? Energy breaks bonds rather than raising kinetic energy. What does the first law say? Energy is conserved, change equals heat added minus work done.
+
+Type: explain
+Q: Compare Specific heat and Phase change. What is each one, and what is the key difference between them?
+Model: What is specific heat capacity? Energy to raise one kilogram by one degree. Why does temperature stay constant during melting? Energy breaks bonds rather than raising kinetic energy.
+
+Type: explain
+Q: Compare Thermodynamics and Entropy. What is each one, and what is the key difference between them?
+Model: What does the first law say? Energy is conserved, change equals heat added minus work done. What does the second law say? Entropy of an isolated system tends to increase.

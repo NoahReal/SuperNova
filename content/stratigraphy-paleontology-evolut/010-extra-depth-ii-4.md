@@ -105,3 +105,11 @@ Why: She walked upright. A Neanderthal.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Plate tectonics, Pangaea, Tiktaalik, Archaeopteryx).
 Model: What did plate tectonics change? It explained continental drift and earthquakes. What was Pangaea? A supercontinent about 300 million years ago. What is Tiktaalik? A fish with limb-like fins, a transitional form.
+
+Type: explain
+Q: Compare Plate tectonics and Pangaea. What is each one, and what is the key difference between them?
+Model: What did plate tectonics change? It explained continental drift and earthquakes. What was Pangaea? A supercontinent about 300 million years ago.
+
+Type: explain
+Q: Compare Tiktaalik and Archaeopteryx. What is each one, and what is the key difference between them?
+Model: What is Tiktaalik? A fish with limb-like fins, a transitional form. What is Archaeopteryx? An early bird-like dinosaur with feathers.

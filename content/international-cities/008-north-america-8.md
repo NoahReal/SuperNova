@@ -122,3 +122,11 @@ Why: Monterrey sits near mountains, at about 25.7°N, 100.3°W. Place it on the 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Victoria, Yellowknife, Mexico City, Guadalajara).
 Model: Victoria, Canada.: British Columbia's capital with gardens and a British feel on Vancouver Island. Where is Yellowknife, and what is it best known for? Canada. Aurora viewing capital on Great Slave Lake in the Northwest Territories. Where is Mexico City, and what is it best known for? Mexico. Built on the Aztec capital Tenochtitlan at high altitude, one of the world's largest cities.
+
+Type: explain
+Q: Compare Victoria and Yellowknife. What is each one, and what is the key difference between them?
+Model: Victoria, Canada.: British Columbia's capital with gardens and a British feel on Vancouver Island. Where is Yellowknife, and what is it best known for? Canada. Aurora viewing capital on Great Slave Lake in the Northwest Territories.
+
+Type: explain
+Q: Compare Mexico City and Guadalajara. What is each one, and what is the key difference between them?
+Model: Where is Mexico City, and what is it best known for? Mexico. Built on the Aztec capital Tenochtitlan at high altitude, one of the world's largest cities. Where is Guadalajara, and what is it best known for? Mexico. Birthplace of tequila and mariachi music.

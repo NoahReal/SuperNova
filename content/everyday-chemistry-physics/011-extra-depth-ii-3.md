@@ -117,3 +117,11 @@ Why: Space is a near vacuum. Saying it is too cold.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Acids, Bleach mixing, Static, Battery).
 Model: What is the pH of lemon juice? About 2. Why must bleach and ammonia not be mixed? They produce toxic gas. What causes static shocks? A buildup of electric charge from friction.
+
+Type: explain
+Q: Compare Acids and Bleach mixing. What is each one, and what is the key difference between them?
+Model: What is the pH of lemon juice? About 2. Why must bleach and ammonia not be mixed? They produce toxic gas.
+
+Type: explain
+Q: Compare Static and Battery. What is each one, and what is the key difference between them?
+Model: What causes static shocks? A buildup of electric charge from friction. How does a battery produce current? Chemical reactions move electrons between terminals.

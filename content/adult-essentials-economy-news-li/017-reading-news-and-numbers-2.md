@@ -104,3 +104,11 @@ Why: Used by professional fact-checkers. Staying on the page can mislead.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Truncated axes, Cherry picking, Primary vs secondary source, Headline vs article).
 Model: Why can charts with truncated axes mislead? They exaggerate small changes by not starting at zero. What is cherry picking? Showing only the data that supports a point. What is a primary source? Original evidence like official data or direct records.
+
+Type: explain
+Q: Compare Truncated axes and Cherry picking. What is each one, and what is the key difference between them?
+Model: Why can charts with truncated axes mislead? They exaggerate small changes by not starting at zero. What is cherry picking? Showing only the data that supports a point.
+
+Type: explain
+Q: Compare Primary vs secondary source and Headline vs article. What is each one, and what is the key difference between them?
+Model: What is a primary source? Original evidence like official data or direct records. Why read beyond the headline? Headlines simplify and may overstate.

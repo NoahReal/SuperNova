@@ -119,3 +119,11 @@ Why: It aligns clocks with the Sun. Assuming zones follow straight lines.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Compass rose, Legend, Contour lines, Thematic map).
 Model: What does a compass rose show? Cardinal directions on a map. What does a map legend do? Explains the symbols and colours on the map. What do contour lines show? Lines of equal elevation.
+
+Type: explain
+Q: Compare Compass rose and Legend. What is each one, and what is the key difference between them?
+Model: What does a compass rose show? Cardinal directions on a map. What does a map legend do? Explains the symbols and colours on the map.
+
+Type: explain
+Q: Compare Contour lines and Thematic map. What is each one, and what is the key difference between them?
+Model: What do contour lines show? Lines of equal elevation. What is a thematic map? A map showing a single theme such as population or rainfall.

@@ -81,3 +81,11 @@ Why: Dismissed PM Whitlam in 1975. Reserve powers are rarely used.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Australian system, Compulsory voting, Preferential voting, Australian Senate).
 Model: What type of government does Australia have? A constitutional monarchy with a federal parliamentary system. Is voting compulsory in Australia? Yes for federal elections. How does Australia elect its House of Representatives? Instant-runoff preferential voting.
+
+Type: explain
+Q: Compare Australian system and Compulsory voting. What is each one, and what is the key difference between them?
+Model: What type of government does Australia have? A constitutional monarchy with a federal parliamentary system. Is voting compulsory in Australia? Yes for federal elections.
+
+Type: explain
+Q: Compare Preferential voting and Australian Senate. What is each one, and what is the key difference between them?
+Model: How does Australia elect its House of Representatives? Instant-runoff preferential voting. How is the Australian Senate elected? By proportional representation with 12 senators per state.

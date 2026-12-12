@@ -117,3 +117,11 @@ Why: Planes are grounded. Daily check.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aircraft leasing, Narrowbody, Widebody, ETOPS).
 Model: Why do airlines lease planes? It preserves capital and adds flexibility. What is a narrowbody aircraft? A single-aisle plane like the 737 or A320. What is a widebody? A twin-aisle plane used for long routes.
+
+Type: explain
+Q: Compare Aircraft leasing and Narrowbody. What is each one, and what is the key difference between them?
+Model: Why do airlines lease planes? It preserves capital and adds flexibility. What is a narrowbody aircraft? A single-aisle plane like the 737 or A320.
+
+Type: explain
+Q: Compare Widebody and ETOPS. What is each one, and what is the key difference between them?
+Model: What is a widebody? A twin-aisle plane used for long routes. What is ETOPS? Rules allowing twin-engine planes to fly far from diversion airports.

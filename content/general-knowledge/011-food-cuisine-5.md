@@ -31,40 +31,48 @@ Tea: Most consumed drink after water.
 ## Questions
 
 Type: short
-Q: Which food & cuisine fits this description: Slow-cooked stew named after its cone-shaped pot.
+Q: Slow-cooked stew named after its cone-shaped pot. Which food or cuisine is this?
 A: Tagine
 Choices: Feijoada ; Tea
 
 Type: short
-Q: Which food & cuisine fits this description: Chickpea dip and fried chickpea balls.
+Q: Chickpea dip and fried chickpea balls. Which food or cuisine is this?
 A: Hummus and falafel
 Choices: Tacos ; Pad thai
 
 Type: short
-Q: Which food & cuisine fits this description: Black bean and pork stew.
+Q: Black bean and pork stew. Which food or cuisine is this?
 A: Feijoada
 Choices: Ceviche ; Pasta
 
 Type: short
-Q: Which food & cuisine fits this description: Raw fish cured in citrus.
+Q: Raw fish cured in citrus. Which food or cuisine is this?
 A: Ceviche
 Choices: Croissant ; Barbecue
 
 Type: short
-Q: Which food & cuisine fits this description: Cacao was used by the Maya and Aztecs, sweetened in Europe.
+Q: Cacao was used by the Maya and Aztecs, sweetened in Europe. Which food or cuisine is this?
 A: Chocolate
 Choices: Hummus and falafel ; Nanaimo bar
 
 Type: short
-Q: Which food & cuisine fits this description: Discovered in Ethiopia, spread via Yemen and the Ottoman Empire.
+Q: Discovered in Ethiopia, spread via Yemen and the Ottoman Empire. Which food or cuisine is this?
 A: Coffee
 Choices: Ceviche ; Lobster supper
 
 Type: short
-Q: Which food & cuisine fits this description: Most consumed drink after water.
+Q: Most consumed drink after water. Which food or cuisine is this?
 A: Tea
 Choices: Pho ; Dim sum
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tagine, Hummus and falafel, Feijoada, Ceviche).
 Model: Tagine: Slow-cooked stew named after its cone-shaped pot. Hummus and falafel: Chickpea dip and fried chickpea balls. Feijoada: Black bean and pork stew.
+
+Type: explain
+Q: Compare Tagine and Hummus and falafel. What is each one, and what is the key difference between them?
+Model: Tagine: Slow-cooked stew named after its cone-shaped pot. Hummus and falafel: Chickpea dip and fried chickpea balls.
+
+Type: explain
+Q: Compare Feijoada and Ceviche. What is each one, and what is the key difference between them?
+Model: Feijoada: Black bean and pork stew. Ceviche: Raw fish cured in citrus.

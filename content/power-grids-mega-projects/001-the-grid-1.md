@@ -94,3 +94,11 @@ Why: Power flows follow physics, not contracts, so an outage redistributes flow 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Real-time balance, High-voltage transmission, AC versus DC, Baseload and peakers).
 Model: Why must electricity supply match demand every second? Grids can store almost no electricity, so generation must equal consumption instantly. Why is power sent over long distances at very high voltage? Raising voltage lowers current for the same power, and line losses fall with the square of current. Why did alternating current win the grid, and why is HVDC returning? AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables.
+
+Type: explain
+Q: Compare Real-time balance and High-voltage transmission. What is each one, and what is the key difference between them?
+Model: Why must electricity supply match demand every second? Grids can store almost no electricity, so generation must equal consumption instantly. Why is power sent over long distances at very high voltage? Raising voltage lowers current for the same power, and line losses fall with the square of current.
+
+Type: explain
+Q: Compare AC versus DC and Baseload and peakers. What is each one, and what is the key difference between them?
+Model: Why did alternating current win the grid, and why is HVDC returning? AC is easy to step up and down with transformers, while HVDC is more efficient over very long lines and undersea cables. Why do grids use different plants for different parts of the load curve? Cheap, slow-to-adjust plants run constantly while fast, costly plants cover peaks.

@@ -117,3 +117,11 @@ Why: Cars. Bulk.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gibraltar, Danish straits, Cape route, Container ship).
 Model: What is the Strait of Gibraltar? The Atlantic-Mediterranean entrance. Why are Danish straits important? They link the Baltic to the North Sea. Why did ships reroute around the Cape of Good Hope in 2024? Red Sea attacks.
+
+Type: explain
+Q: Compare Gibraltar and Danish straits. What is each one, and what is the key difference between them?
+Model: What is the Strait of Gibraltar? The Atlantic-Mediterranean entrance. Why are Danish straits important? They link the Baltic to the North Sea.
+
+Type: explain
+Q: Compare Cape route and Container ship. What is each one, and what is the key difference between them?
+Model: Why did ships reroute around the Cape of Good Hope in 2024? Red Sea attacks. What is the largest container ship class? About 24,000 TEU.

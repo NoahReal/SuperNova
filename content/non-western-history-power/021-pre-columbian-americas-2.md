@@ -81,3 +81,16 @@ Why: Yellow fever and divided European armies helped the rebels defeat Napoleon'
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Conquest of Peru, Cahokia, Haudenosaunee Confederacy, Mesoamerican chinampas).
 Model: How did Pizarro take the Inca Empire? He captured Atahualpa at Cajamarca in 1532 with about 168 men during a civil war. What was Cahokia? A large mound city near modern St. Louis, peak around 1100 CE, with perhaps 10,000-20,000 people. What was the Haudenosaunee Confederacy? An alliance of Iroquois nations governed by a council with consensus decision-making.
+
+Type: explain
+Q: Compare Conquest of Peru and Cahokia. What is each one, and what is the key difference between them?
+Model: How did Pizarro take the Inca Empire? He captured Atahualpa at Cajamarca in 1532 with about 168 men during a civil war. What was Cahokia? A large mound city near modern St. Louis, peak around 1100 CE, with perhaps 10,000-20,000 people.
+
+Type: explain
+Q: Compare Haudenosaunee Confederacy and Mesoamerican chinampas. What is each one, and what is the key difference between them?
+Model: What was the Haudenosaunee Confederacy? An alliance of Iroquois nations governed by a council with consensus decision-making. What were chinampas? Raised artificial garden plots in lake shallows near Tenochtitlan, producing multiple crops a year.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Cahokia ; Conquest of Peru ; Haitian Revolution
+Why: Cahokia: 1100. Conquest of Peru: 1532. Haitian Revolution: 1804.

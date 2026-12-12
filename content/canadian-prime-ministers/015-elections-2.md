@@ -117,3 +117,11 @@ Why: Count them to check you have the right number. Winning after taking over mi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (John Thompson: no election wins, John Thompson: election story, Mackenzie Bowell: no election wins, Mackenzie Bowell: election story).
 Model: Did John Thompson win a federal election as leader? No. First Catholic PM, he died suddenly at Windsor Castle in December 1894. What is the key election note on John Thompson? First Catholic PM, he died suddenly at Windsor Castle in December 1894. Did Mackenzie Bowell win a federal election as leader? No. Replaced by Charles Tupper after a cabinet revolt.
+
+Type: explain
+Q: Compare John Thompson: no election wins and John Thompson: election story. What is each one, and what is the key difference between them?
+Model: Did John Thompson win a federal election as leader? No. First Catholic PM, he died suddenly at Windsor Castle in December 1894. What is the key election note on John Thompson? First Catholic PM, he died suddenly at Windsor Castle in December 1894.
+
+Type: explain
+Q: Compare Mackenzie Bowell: no election wins and Mackenzie Bowell: election story. What is each one, and what is the key difference between them?
+Model: Did Mackenzie Bowell win a federal election as leader? No. Replaced by Charles Tupper after a cabinet revolt. What is the key election note on Mackenzie Bowell? Replaced by Charles Tupper after a cabinet revolt.

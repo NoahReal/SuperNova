@@ -117,3 +117,11 @@ Why: Language law protects French culture. Referendums on sovereignty in 1980 an
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (US federalism, Electoral College, Great Lakes (deep dive), Mississippi basin).
 Model: How does US federalism divide power? The federal government has delegated powers, states hold the rest, per the Tenth Amendment. How does the Electoral College work? States get electors equal to their senators plus representatives, and most award all to the state winner. What are the Great Lakes? Superior, Michigan, Huron, Erie and Ontario, holding about a fifth of the world's fresh surface water.
+
+Type: explain
+Q: Compare US federalism and Electoral College. What is each one, and what is the key difference between them?
+Model: How does US federalism divide power? The federal government has delegated powers, states hold the rest, per the Tenth Amendment. How does the Electoral College work? States get electors equal to their senators plus representatives, and most award all to the state winner.
+
+Type: explain
+Q: Compare Great Lakes (deep dive) and Mississippi basin. What is each one, and what is the key difference between them?
+Model: What are the Great Lakes? Superior, Michigan, Huron, Erie and Ontario, holding about a fifth of the world's fresh surface water. Why is the Mississippi basin economically vital? It drains much of the continent, carrying grain and goods to New Orleans.

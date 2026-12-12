@@ -106,3 +106,11 @@ Why: They change triage. Ignoring them.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sensitivity, Specificity, PPV, Base rate).
 Model: What is sensitivity? The proportion of sick people a test correctly identifies. What is specificity? The proportion of healthy people correctly identified as negative. What affects positive predictive value? Disease prevalence along with test accuracy.
+
+Type: explain
+Q: Compare Sensitivity and Specificity. What is each one, and what is the key difference between them?
+Model: What is sensitivity? The proportion of sick people a test correctly identifies. What is specificity? The proportion of healthy people correctly identified as negative.
+
+Type: explain
+Q: Compare PPV and Base rate. What is each one, and what is the key difference between them?
+Model: What affects positive predictive value? Disease prevalence along with test accuracy. Why does base rate matter in diagnosis? It sets the prior probability of disease.

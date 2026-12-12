@@ -93,3 +93,11 @@ Why: Relatability makes it land. Quickly dated.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Callbacks, Deadpan (deep dive), Parody vs satire, British vs American comedy).
 Model: What is a callback? Returning to an earlier joke later for a bigger laugh. What is deadpan? Delivering absurd lines with a straight face. How do parody and satire differ? Parody imitates a work for humor, satire targets society or ideas.
+
+Type: explain
+Q: Compare Callbacks and Deadpan (deep dive). What is each one, and what is the key difference between them?
+Model: What is a callback? Returning to an earlier joke later for a bigger laugh. What is deadpan? Delivering absurd lines with a straight face.
+
+Type: explain
+Q: Compare Parody vs satire and British vs American comedy. What is each one, and what is the key difference between them?
+Model: How do parody and satire differ? Parody imitates a work for humor, satire targets society or ideas. How do British and American comedy styles differ? British leans on irony and awkwardness, American on bigger setups.

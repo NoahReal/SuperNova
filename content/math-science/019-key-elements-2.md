@@ -31,40 +31,48 @@ Potassium: Essential nutrient (bananas); Saskatchewan has the world's largest po
 ## Questions
 
 Type: short
-Q: Which key element fits this description: Half of table salt.
+Q: Half of table salt. Which key element is this?
 A: Sodium
 Choices: Helium ; Silicon
 
 Type: short
-Q: Which key element fits this description: Light metal, cans and planes.
+Q: Light metal, cans and planes. Which key element is this?
 A: Aluminum
 Choices: Sulfur ; Lead
 
 Type: short
-Q: Which key element fits this description: Computer chips, sand and glass.
+Q: Computer chips, sand and glass. Which key element is this?
 A: Silicon
 Choices: Aluminum ; Plutonium
 
 Type: short
-Q: Which key element fits this description: DNA, bones and fertiliser.
+Q: DNA, bones and fertiliser. Which key element is this?
 A: Phosphorus
 Choices: Chlorine ; Lead
 
 Type: short
-Q: Which key element fits this description: Rotten-egg smell, gunpowder.
+Q: Rotten-egg smell, gunpowder. Which key element is this?
 A: Sulfur
 Choices: Silver ; Neon
 
 Type: short
-Q: Which key element fits this description: Disinfects pools and water.
+Q: Disinfects pools and water. Which key element is this?
 A: Chlorine
 Choices: Gold ; Neon
 
 Type: short
-Q: Which key element fits this description: Essential nutrient (bananas), Saskatchewan has the world's largest potash reserves.
+Q: Essential nutrient (bananas), Saskatchewan has the world's largest potash reserves. Which key element is this?
 A: Potassium
 Choices: Silver ; Nitrogen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sodium, Aluminum, Silicon, Phosphorus).
 Model: Sodium: Half of table salt. Aluminum: Light metal, cans and planes. Silicon: Computer chips, sand and glass.
+
+Type: explain
+Q: Compare Sodium and Aluminum. What is each one, and what is the key difference between them?
+Model: Sodium: Half of table salt. Aluminum: Light metal, cans and planes.
+
+Type: explain
+Q: Compare Silicon and Phosphorus. What is each one, and what is the key difference between them?
+Model: Silicon: Computer chips, sand and glass. Phosphorus: DNA, bones and fertiliser.

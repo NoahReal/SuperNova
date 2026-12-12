@@ -117,3 +117,11 @@ Why: Example: I'll follow up on your email tomorrow. Common in business.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Turn down, Back down, Brush up on, Catch on).
 Model: What does the phrasal verb “turn down” mean? To reject an offer, or lower volume. What does the phrasal verb “back down” mean? To withdraw from a position in an argument. What does the phrasal verb “brush up on” mean? To improve a skill you've partly forgotten.
+
+Type: explain
+Q: Compare Turn down and Back down. What is each one, and what is the key difference between them?
+Model: What does the phrasal verb “turn down” mean? To reject an offer, or lower volume. What does the phrasal verb “back down” mean? To withdraw from a position in an argument.
+
+Type: explain
+Q: Compare Brush up on and Catch on. What is each one, and what is the key difference between them?
+Model: What does the phrasal verb “brush up on” mean? To improve a skill you've partly forgotten. What does the phrasal verb “catch on” mean? To become popular, or to understand eventually.

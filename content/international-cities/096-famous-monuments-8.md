@@ -309,3 +309,11 @@ Why: A sail-shaped luxury hotel on an island. It stands in Dubai, United Arab Em
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Saint Sophia Cathedral, Saint Sophia Cathedral: what it is, City Walls, City Walls: what it is).
 Model: In which city would you find Saint Sophia Cathedral? Kyiv, Ukraine. What is Saint Sophia Cathedral, and why is it famous? An 11th-century cathedral with golden domes. It is in Kyiv. In which city would you find City Walls? Dubrovnik, Croatia.
+
+Type: explain
+Q: Compare Saint Sophia Cathedral and Saint Sophia Cathedral: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Saint Sophia Cathedral? Kyiv, Ukraine. What is Saint Sophia Cathedral, and why is it famous? An 11th-century cathedral with golden domes. It is in Kyiv.
+
+Type: explain
+Q: Compare City Walls and City Walls: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find City Walls? Dubrovnik, Croatia. What is City Walls, and why is it famous? Ramparts that circle the old town. It is in Dubrovnik.

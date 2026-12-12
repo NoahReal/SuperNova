@@ -116,3 +116,11 @@ Why: Greek khronos, time. Chronic means lasting a long time.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Root spec/spect, Root dict, Root scrib/script, Root port).
 Model: What does spec/spect mean in English words? To look (inspect, spectator, perspective). What does dict mean? To say or speak (dictate, predict, verdict). What does scrib/script mean? To write (describe, manuscript).
+
+Type: explain
+Q: Compare Root spec/spect and Root dict. What is each one, and what is the key difference between them?
+Model: What does spec/spect mean in English words? To look (inspect, spectator, perspective). What does dict mean? To say or speak (dictate, predict, verdict).
+
+Type: explain
+Q: Compare Root scrib/script and Root port. What is each one, and what is the key difference between them?
+Model: What does scrib/script mean? To write (describe, manuscript). What does port mean as a root? To carry (transport, portable, import).

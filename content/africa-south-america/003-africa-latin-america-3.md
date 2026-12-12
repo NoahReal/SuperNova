@@ -105,3 +105,11 @@ Why: Free trade deals. Inequality sparked protests in 2019.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Andes, Atacama, Patagonia, Pampas).
 Model: What are the Andes? The longest continental mountain range, running 7,000 km along South America's west coast. What is special about the Atacama? One of the driest places on Earth, rich in copper and lithium. What is Patagonia? The southern region of Argentina and Chile with glaciers, steppe and wind.
+
+Type: explain
+Q: Compare Andes and Atacama. What is each one, and what is the key difference between them?
+Model: What are the Andes? The longest continental mountain range, running 7,000 km along South America's west coast. What is special about the Atacama? One of the driest places on Earth, rich in copper and lithium.
+
+Type: explain
+Q: Compare Patagonia and Pampas. What is each one, and what is the key difference between them?
+Model: What is Patagonia? The southern region of Argentina and Chile with glaciers, steppe and wind. Why are the Pampas important? Fertile grasslands of Argentina and Uruguay producing grain and beef.

@@ -117,3 +117,11 @@ Why: Hormone levels rise and fall. Disruptions affect fertility.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Skin, Endocrine system, Thyroid, Nervous system).
 Model: What are the functions of skin? Barrier, temperature regulation, sensation and vitamin D production. What does the endocrine system do? Glands release hormones that regulate growth, metabolism and mood. What does the thyroid control? Metabolic rate through thyroxine.
+
+Type: explain
+Q: Compare Skin and Endocrine system. What is each one, and what is the key difference between them?
+Model: What are the functions of skin? Barrier, temperature regulation, sensation and vitamin D production. What does the endocrine system do? Glands release hormones that regulate growth, metabolism and mood.
+
+Type: explain
+Q: Compare Thyroid and Nervous system. What is each one, and what is the key difference between them?
+Model: What does the thyroid control? Metabolic rate through thyroxine. What are the CNS and PNS? Central: brain and spinal cord, peripheral: nerves to the body.

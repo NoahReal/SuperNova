@@ -119,3 +119,11 @@ Why: It handles products of functions. Writing f'g'.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Infinite limit, Limits at infinity, Secant slope, Derivative notation).
 Model: What does a vertical asymptote mean? The function grows without bound near that input. What does the limit as x goes to infinity describe? The end behaviour, or horizontal asymptote. What does the secant slope measure? The average rate of change between two points.
+
+Type: explain
+Q: Compare Infinite limit and Limits at infinity. What is each one, and what is the key difference between them?
+Model: What does a vertical asymptote mean? The function grows without bound near that input. What does the limit as x goes to infinity describe? The end behaviour, or horizontal asymptote.
+
+Type: explain
+Q: Compare Secant slope and Derivative notation. What is each one, and what is the key difference between them?
+Model: What does the secant slope measure? The average rate of change between two points. What do f prime and dy/dx mean? Both denote the derivative, the instant rate of change.

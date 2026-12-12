@@ -115,3 +115,11 @@ Why: Long runs and touring recoup huge costs. Most shows lose money.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Blues (deep dive), Rock and roll (deep dive), Hip hop (deep dive), Orchestra sections).
 Model: What are features of the blues? The 12-bar form and blue notes with themes of hardship. How did rock and roll emerge? 1950s fusion of rhythm and blues, country and gospel, popularized by Elvis and Chuck Berry. What are the pillars of hip hop? MCing, DJing, breakdancing and graffiti, born in the Bronx in the 1970s.
+
+Type: explain
+Q: Compare Blues (deep dive) and Rock and roll (deep dive). What is each one, and what is the key difference between them?
+Model: What are features of the blues? The 12-bar form and blue notes with themes of hardship. How did rock and roll emerge? 1950s fusion of rhythm and blues, country and gospel, popularized by Elvis and Chuck Berry.
+
+Type: explain
+Q: Compare Hip hop (deep dive) and Orchestra sections. What is each one, and what is the key difference between them?
+Model: What are the pillars of hip hop? MCing, DJing, breakdancing and graffiti, born in the Bronx in the 1970s. What are the four orchestra sections? Strings, woodwinds, brass and percussion.

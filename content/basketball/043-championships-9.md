@@ -49,7 +49,7 @@ Olympic basketball (men) 2020: Held in 2021.
 ## Questions
 
 Type: short
-Q: Which championship fits this description: Washington Mystics
+Q: Washington Mystics. Which championship is this?
 A: WNBA Finals 2019
 Choices: Panathinaikos ; Boston Celtics
 
@@ -69,12 +69,12 @@ A: Las Vegas Aces
 Choices: Cancelled ; NCAA women's basketball 2011
 
 Type: short
-Q: Which championship fits this description: Swept Phoenix, A'ja Wilson Finals MVP
+Q: Swept Phoenix, A'ja Wilson Finals MVP. Which championship is this?
 A: WNBA Finals 2025
 Choices: NBA MVP (regular season) 2015-16 ; St. Louis Hawks
 
 Type: short
-Q: Which championship fits this description: The 'Dream Team' with Jordan, Magic and Bird
+Q: The 'Dream Team' with Jordan, Magic and Bird. Which championship is this?
 A: Olympic basketball (men) 1992
 Choices: Olympiacos ; WNBA Finals 2026
 
@@ -84,12 +84,12 @@ A: USA
 Choices: NBA Finals 2016 ; NBA MVP (regular season) 2003-04
 
 Type: short
-Q: Which championship fits this description: Beat USA in semis, Ginóbili's golden generation
+Q: Beat USA in semis, Ginóbili's golden generation. Which championship is this?
 A: Olympic basketball (men) 2004
 Choices: Tim Duncan ; NCAA men's basketball (March Madness) 2013
 
 Type: short
-Q: Which championship fits this description: 'Redeem Team'
+Q: 'Redeem Team'. Which championship is this?
 A: Olympic basketball (men) 2008
 Choices: Los Angeles Sparks ; Spain
 
@@ -101,3 +101,16 @@ Choices: Minnesota Lynx ; NCAA women's basketball 2025
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (WNBA Finals 2019, WNBA Finals 2020, WNBA Finals 2021, WNBA Finals 2022).
 Model: WNBA Finals 2019: Washington Mystics. Who was the winner of WNBA Finals 2020? Seattle Storm. WNBA Finals 2021: Chicago Sky.
+
+Type: explain
+Q: Compare WNBA Finals 2019 and WNBA Finals 2020. What is each one, and what is the key difference between them?
+Model: WNBA Finals 2019: Washington Mystics. Who was the winner of WNBA Finals 2020? Seattle Storm.
+
+Type: explain
+Q: Compare WNBA Finals 2021 and WNBA Finals 2022. What is each one, and what is the key difference between them?
+Model: WNBA Finals 2021: Chicago Sky. Who was the winner of WNBA Finals 2022? Las Vegas Aces.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: WNBA Finals 2019 ; WNBA Finals 2020 ; WNBA Finals 2021 ; WNBA Finals 2022 ; WNBA Finals 2023
+Why: WNBA Finals 2019: 2019. WNBA Finals 2020: 2020. WNBA Finals 2021: 2021. WNBA Finals 2022: 2022. WNBA Finals 2023: 2023.

@@ -94,3 +94,11 @@ Why: Queries are compared with keys to get weights, which then mix the values: s
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Convolutional neural network (CNN), Convolution and filters, Pooling, Recurrent neural network (RNN)).
 Model: Why are CNNs good at images? They slide small learned filters across the image, detecting local patterns wherever they appear. What does a convolutional filter do? A small grid of weights is slid over the input, producing a map of where its pattern appears. What is pooling in a CNN? Shrinking a feature map by summarising small regions, for example taking the max of each 2×2 block.
+
+Type: explain
+Q: Compare Convolutional neural network (CNN) and Convolution and filters. What is each one, and what is the key difference between them?
+Model: Why are CNNs good at images? They slide small learned filters across the image, detecting local patterns wherever they appear. What does a convolutional filter do? A small grid of weights is slid over the input, producing a map of where its pattern appears.
+
+Type: explain
+Q: Compare Pooling and Recurrent neural network (RNN). What is each one, and what is the key difference between them?
+Model: What is pooling in a CNN? Shrinking a feature map by summarising small regions, for example taking the max of each 2×2 block. How does an RNN handle sequences? It processes items one at a time, carrying a hidden state that acts as memory of what came before.

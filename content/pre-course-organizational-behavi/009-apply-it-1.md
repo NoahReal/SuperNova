@@ -58,3 +58,7 @@ Why: Structure limits one trait colouring everything else. Trusting a general im
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pay and motivation, Team slowdown, Interview bias).
 Model: Employees are paid fairly but say they feel bored. Using Herzberg, what should the manager change? Add motivators like challenge, responsibility and recognition, because pay is a hygiene factor. A group of ten produces less per person than groups of four did. Name the likely cause and a fix. Social loafing, assign clear individual responsibilities and make contributions visible. An interviewer rates a candidate high on everything after they impress in the first minute. Which bias is this and how can it be reduced? The halo effect, use structured questions and score each criterion separately.
+
+Type: explain
+Q: Compare Pay and motivation and Team slowdown. What is each one, and what is the key difference between them?
+Model: Employees are paid fairly but say they feel bored. Using Herzberg, what should the manager change? Add motivators like challenge, responsibility and recognition, because pay is a hygiene factor. A group of ten produces less per person than groups of four did. Name the likely cause and a fix. Social loafing, assign clear individual responsibilities and make contributions visible.

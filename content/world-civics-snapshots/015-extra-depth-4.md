@@ -105,3 +105,11 @@ Why: It guides policy. Using proven cases only.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Commonwealth, ASEAN, African Union, OPEC).
 Model: What is the Commonwealth? A voluntary association of mostly former British territories. What is ASEAN? A regional group of Southeast Asian nations. What is the African Union? A continental union of African states.
+
+Type: explain
+Q: Compare Commonwealth and ASEAN. What is each one, and what is the key difference between them?
+Model: What is the Commonwealth? A voluntary association of mostly former British territories. What is ASEAN? A regional group of Southeast Asian nations.
+
+Type: explain
+Q: Compare African Union and OPEC. What is each one, and what is the key difference between them?
+Model: What is the African Union? A continental union of African states. What is OPEC? A group of oil-producing countries coordinating production.

@@ -32,45 +32,53 @@ Communism: Classless, stateless society; in practice one-party states with plann
 ## Questions
 
 Type: short
-Q: Which ideologie fits this description: Individual rights, rule of law, free markets, limited government.
+Q: Individual rights, rule of law, free markets, limited government. Which ideology is this?
 A: Liberalism (classical)
 Choices: Nationalism ; Democratic socialism
 
 Type: short
-Q: Which ideologie fits this description: Individual rights plus government action on inequality and welfare.
+Q: Individual rights plus government action on inequality and welfare. Which ideology is this?
 A: Modern liberalism / social liberalism
 Choices: Nationalism ; Fascism
 
 Type: short
-Q: Which ideologie fits this description: Tradition, gradual change, order, institutions, often free markets.
+Q: Tradition, gradual change, order, institutions, often free markets. Which ideology is this?
 A: Conservatism
 Choices: Populism ; Fascism
 
 Type: short
-Q: Which ideologie fits this description: Minimal government, maximal personal and economic freedom.
+Q: Minimal government, maximal personal and economic freedom. Which ideology is this?
 A: Libertarianism
 Choices: Communism ; Democratic socialism
 
 Type: short
-Q: Which ideologie fits this description: Capitalism with strong welfare state and regulation.
+Q: Capitalism with strong welfare state and regulation. Which ideology is this?
 A: Social democracy
 Choices: Conservatism ; Liberalism (classical)
 
 Type: short
-Q: Which ideologie fits this description: Democratic path to social ownership of major industries.
+Q: Democratic path to social ownership of major industries. Which ideology is this?
 A: Democratic socialism
 Choices: Modern liberalism / social liberalism ; Liberalism (classical)
 
 Type: short
-Q: Which ideologie fits this description: Collective or state ownership of the means of production.
+Q: Collective or state ownership of the means of production. Which ideology is this?
 A: Socialism
 Choices: Nationalism ; Fascism
 
 Type: short
-Q: Which ideologie fits this description: Classless, stateless society, in practice one-party states with planned economies.
+Q: Classless, stateless society, in practice one-party states with planned economies. Which ideology is this?
 A: Communism
 Choices: Democratic socialism ; Anarchism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Liberalism (classical), Modern liberalism / social liberalism, Conservatism, Libertarianism).
 Model: Liberalism (classical): Individual rights, rule of law, free markets, limited government. Modern liberalism / social liberalism: Individual rights plus government action on inequality and welfare. Conservatism: Tradition, gradual change, order, institutions, often free markets.
+
+Type: explain
+Q: Compare Liberalism (classical) and Modern liberalism / social liberalism. What is each one, and what is the key difference between them?
+Model: Liberalism (classical): Individual rights, rule of law, free markets, limited government. Modern liberalism / social liberalism: Individual rights plus government action on inequality and welfare.
+
+Type: explain
+Q: Compare Conservatism and Libertarianism. What is each one, and what is the key difference between them?
+Model: Conservatism: Tradition, gradual change, order, institutions, often free markets. Libertarianism: Minimal government, maximal personal and economic freedom.

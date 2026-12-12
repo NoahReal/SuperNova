@@ -83,7 +83,7 @@ A: Manchester United
 Choices: UEFA Europa League 2021 ; Ajax
 
 Type: short
-Q: Which championship fits this description: Leicester City
+Q: Leicester City. Which championship is this?
 A: Premier League (England) 2015-16
 Choices: Cristiano Ronaldo (Portugal) ; Lionel Messi (Argentina)
 
@@ -125,3 +125,16 @@ Choices: Ballon d'Or (men) 1963 ; FIFA World Cup 2014
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Premier League (England) 2010-11, Premier League (England) 2011-12, Premier League (England) 2012-13, Premier League (England) 2013-14).
 Model: Who was the winner of Premier League (England) 2010-11? Manchester United. Premier League (England) 2011-12: Agüero's last-second winner. Who was the winner of Premier League (England) 2012-13? Manchester United.
+
+Type: explain
+Q: Compare Premier League (England) 2010-11 and Premier League (England) 2011-12. What is each one, and what is the key difference between them?
+Model: Who was the winner of Premier League (England) 2010-11? Manchester United. Premier League (England) 2011-12: Agüero's last-second winner.
+
+Type: explain
+Q: Compare Premier League (England) 2012-13 and Premier League (England) 2013-14. What is each one, and what is the key difference between them?
+Model: Who was the winner of Premier League (England) 2012-13? Manchester United. Who was the winner of Premier League (England) 2013-14? Manchester City.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Premier League (England) 2010-11 ; Premier League (England) 2011-12 ; Premier League (England) 2012-13 ; Premier League (England) 2013-14 ; Premier League (England) 2014-15
+Why: Premier League (England) 2010-11: 2010. Premier League (England) 2011-12: 2011. Premier League (England) 2012-13: 2012. Premier League (England) 2013-14: 2013. Premier League (England) 2014-15: 2014.

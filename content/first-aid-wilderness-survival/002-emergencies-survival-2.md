@@ -117,3 +117,11 @@ Why: Tinder, kindling then logs. Wet wood fails, build on a dry base.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hypothermia, Heat stroke, Frostbite, Water purification).
 Model: What are signs of hypothermia? Shivering, confusion, slurred speech and drowsiness. How is heat stroke treated? Cool rapidly and call emergency services. How do you treat frostbite? Warm affected area gently and avoid rubbing.
+
+Type: explain
+Q: Compare Hypothermia and Heat stroke. What is each one, and what is the key difference between them?
+Model: What are signs of hypothermia? Shivering, confusion, slurred speech and drowsiness. How is heat stroke treated? Cool rapidly and call emergency services.
+
+Type: explain
+Q: Compare Frostbite and Water purification. What is each one, and what is the key difference between them?
+Model: How do you treat frostbite? Warm affected area gently and avoid rubbing. How do you make wild water safe? Boil for a minute, or filter and treat with chemicals.

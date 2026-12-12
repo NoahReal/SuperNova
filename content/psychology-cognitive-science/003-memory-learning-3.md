@@ -105,3 +105,11 @@ Why: Neural replay strengthens connections overnight. Sleep loss impairs it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Retrieval practice, Interleaving, Desirable difficulties, Chunking).
 Model: What is the testing effect? Recalling information from memory strengthens it more than re-reading. What is interleaving? Mixing different problem types in practice instead of blocking one type. What are desirable difficulties? Learning conditions that slow initial performance but improve long-term retention.
+
+Type: explain
+Q: Compare Retrieval practice and Interleaving. What is each one, and what is the key difference between them?
+Model: What is the testing effect? Recalling information from memory strengthens it more than re-reading. What is interleaving? Mixing different problem types in practice instead of blocking one type.
+
+Type: explain
+Q: Compare Desirable difficulties and Chunking. What is each one, and what is the key difference between them?
+Model: What are desirable difficulties? Learning conditions that slow initial performance but improve long-term retention. What is chunking? Grouping items into meaningful units to fit more into working memory.

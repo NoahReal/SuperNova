@@ -117,3 +117,11 @@ Why: A mix of levers. Doesn't capture digital models fully.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Venture capital (deep dive), Startup unit economics, Inflation and interest rates, Stock vs bond valuation).
 Model: How does venture capital work? Funds back risky startups hoping a few big winners return the fund. What are unit economics? The revenue and cost of one customer, including CAC and lifetime value. How do central banks fight inflation? By raising interest rates to cool borrowing and spending.
+
+Type: explain
+Q: Compare Venture capital (deep dive) and Startup unit economics. What is each one, and what is the key difference between them?
+Model: How does venture capital work? Funds back risky startups hoping a few big winners return the fund. What are unit economics? The revenue and cost of one customer, including CAC and lifetime value.
+
+Type: explain
+Q: Compare Inflation and interest rates and Stock vs bond valuation. What is each one, and what is the key difference between them?
+Model: How do central banks fight inflation? By raising interest rates to cool borrowing and spending. How is a stock valued? By the present value of expected future earnings or dividends.

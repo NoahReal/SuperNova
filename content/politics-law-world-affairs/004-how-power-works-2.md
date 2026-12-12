@@ -117,3 +117,11 @@ Why: Alliances shift to counter rising powers. It can fail, leading to arms race
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Common law vs civil law (deep dive), Constitutional monarchy (deep dive), Federalism Canada, Charter of Rights).
 Model: How do common and civil law differ? Common law relies on precedent, civil law relies on codes. What is a constitutional monarchy? A monarch with limited, largely ceremonial powers under a constitution. How does Canadian federalism divide power? The federal government handles defence and criminal law, provinces handle health and education.
+
+Type: explain
+Q: Compare Common law vs civil law (deep dive) and Constitutional monarchy (deep dive). What is each one, and what is the key difference between them?
+Model: How do common and civil law differ? Common law relies on precedent, civil law relies on codes. What is a constitutional monarchy? A monarch with limited, largely ceremonial powers under a constitution.
+
+Type: explain
+Q: Compare Federalism Canada and Charter of Rights. What is each one, and what is the key difference between them?
+Model: How does Canadian federalism divide power? The federal government handles defence and criminal law, provinces handle health and education. What is the Canadian Charter of Rights and Freedoms? Part of the 1982 Constitution protecting rights, with a notwithstanding clause.

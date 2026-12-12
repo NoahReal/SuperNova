@@ -80,3 +80,11 @@ Why: Planetary gravity questions. Using them interchangeably.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vectors vs scalars, Acceleration, Newton's first law, Newton's second law).
 Model: What is the difference between speed and velocity? Speed has magnitude only, velocity includes direction. What is acceleration? The rate of change of velocity. Why does an object keep moving without a force? Inertia: no net force means no change in motion.
+
+Type: explain
+Q: Compare Vectors vs scalars and Acceleration. What is each one, and what is the key difference between them?
+Model: What is the difference between speed and velocity? Speed has magnitude only, velocity includes direction. What is acceleration? The rate of change of velocity.
+
+Type: explain
+Q: Compare Newton's first law and Newton's second law. What is each one, and what is the key difference between them?
+Model: Why does an object keep moving without a force? Inertia: no net force means no change in motion. What does F = ma say? Net force equals mass times acceleration.

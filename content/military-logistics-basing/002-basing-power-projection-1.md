@@ -82,3 +82,11 @@ Why: Survivable second strike deters first strike. Subs are costly and crew endu
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aircraft carriers, Overseas bases, Island chains, A2/AD).
 Model: Why do carriers matter for projecting power? They are mobile airbases that do not need permission from host nations. Why does a global power want foreign bases? Bases shorten distances for aircraft and ships and signal commitment to allies. What are the first and second island chains? Lines of islands from Japan to Taiwan to the Philippines that shape naval access to the Pacific.
+
+Type: explain
+Q: Compare Aircraft carriers and Overseas bases. What is each one, and what is the key difference between them?
+Model: Why do carriers matter for projecting power? They are mobile airbases that do not need permission from host nations. Why does a global power want foreign bases? Bases shorten distances for aircraft and ships and signal commitment to allies.
+
+Type: explain
+Q: Compare Island chains and A2/AD. What is each one, and what is the key difference between them?
+Model: What are the first and second island chains? Lines of islands from Japan to Taiwan to the Philippines that shape naval access to the Pacific. What does anti-access/area-denial mean? It uses missiles, sensors and mines to make it dangerous for enemy forces to approach.

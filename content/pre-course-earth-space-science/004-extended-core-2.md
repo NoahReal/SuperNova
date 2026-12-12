@@ -119,3 +119,11 @@ Why: It changes sunlight angle through the year. Blaming distance from the Sun.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sedimentary rock, Metamorphic rock, Weathering, Water cycle).
 Model: How do sedimentary rocks form? By compaction and cementing of sediments. What creates metamorphic rock? Heat and pressure changing existing rock without melting it. What is the difference between weathering and erosion? Weathering breaks rock down, erosion moves the pieces.
+
+Type: explain
+Q: Compare Sedimentary rock and Metamorphic rock. What is each one, and what is the key difference between them?
+Model: How do sedimentary rocks form? By compaction and cementing of sediments. What creates metamorphic rock? Heat and pressure changing existing rock without melting it.
+
+Type: explain
+Q: Compare Weathering and Water cycle. What is each one, and what is the key difference between them?
+Model: What is the difference between weathering and erosion? Weathering breaks rock down, erosion moves the pieces. What are the main steps of the water cycle? Evaporation, condensation, precipitation and runoff.

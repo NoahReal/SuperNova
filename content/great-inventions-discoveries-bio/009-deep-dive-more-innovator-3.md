@@ -93,3 +93,11 @@ Why: Not credited fairly at the time. Watson and Crick used it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ada Lovelace, Alan Turing, Compass, Agricultural revolution).
 Model: Why is Ada Lovelace notable? She wrote what is considered the first algorithm for Babbage's machine. What did Alan Turing contribute? Foundations of computing and wartime codebreaking. How did the compass aid exploration? It gave reliable direction at sea.
+
+Type: explain
+Q: Compare Ada Lovelace and Alan Turing. What is each one, and what is the key difference between them?
+Model: Why is Ada Lovelace notable? She wrote what is considered the first algorithm for Babbage's machine. What did Alan Turing contribute? Foundations of computing and wartime codebreaking.
+
+Type: explain
+Q: Compare Compass and Agricultural revolution. What is each one, and what is the key difference between them?
+Model: How did the compass aid exploration? It gave reliable direction at sea. What was the Neolithic revolution? Shift from hunting to farming about 10,000 years ago.

@@ -35,50 +35,58 @@ Paul Coffey: Fast, offensive defenceman on Edmonton's dynasty.
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Four Cups and a record three Conn Smythes, fiery Quebec legend.
+Q: Four Cups and a record three Conn Smythes, fiery Quebec legend. Which player or legend is this?
 A: Patrick Roy
 Choices: Hayley Wickenheiser ; Miro Heiskanen
 
 Type: short
-Q: Which players & legend fits this description: NHL's all-time leader in wins and shutouts with New Jersey.
+Q: NHL's all-time leader in wins and shutouts with New Jersey. Which player or legend is this?
 A: Martin Brodeur
 Choices: Paul Maurice ; Brad Marchand
 
 Type: short
-Q: Which players & legend fits this description: "The Dominator," two-time MVP and hero of the 1998 Olympic gold.
+Q: "The Dominator," two-time MVP and hero of the 1998 Olympic gold. Which player or legend is this?
 A: Dominik Hašek
 Choices: Sergei Bobrovsky ; Ken Dryden
 
 Type: short
-Q: Which players & legend fits this description: Montreal goalie with six Cups, later author and politician.
+Q: Montreal goalie with six Cups, later author and politician. Which player or legend is this?
 A: Ken Dryden
 Choices: Mark Scheifele ; Taylor Heise
 
 Type: short
-Q: Which players & legend fits this description: Record-setting goalie of the 1950s and 60s.
+Q: Record-setting goalie of the 1950s and 60s. Which player or legend is this?
 A: Terry Sawchuk
 Choices: Guy Lafleur ; Don Cherry
 
 Type: short
-Q: Which players & legend fits this description: First goalie to regularly wear a mask.
+Q: First goalie to regularly wear a mask. Which player or legend is this?
 A: Jacques Plante
 Choices: Sebastian Aho ; Nicklas Lidström
 
 Type: short
-Q: Which players & legend fits this description: Seven-time Norris winner and first European captain to win the Cup.
+Q: Seven-time Norris winner and first European captain to win the Cup. Which player or legend is this?
 A: Nicklas Lidström
 Choices: Mark Messier ; Adam Fox
 
 Type: short
-Q: Which players & legend fits this description: Boston icon who finally won the Cup with Colorado in 2001.
+Q: Boston icon who finally won the Cup with Colorado in 2001. Which player or legend is this?
 A: Ray Bourque
 Choices: Viacheslav Fetisov ; Phil Esposito
 
 Type: short
-Q: Which players & legend fits this description: Fast, offensive defenceman on Edmonton's dynasty.
+Q: Fast, offensive defenceman on Edmonton's dynasty. Which player or legend is this?
 A: Paul Coffey
 Choices: Al MacInnis ; Gavin McKenna
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Patrick Roy, Martin Brodeur, Dominik Hašek, Ken Dryden).
 Model: Patrick Roy: Four Cups and a record three Conn Smythes, fiery Quebec legend. Martin Brodeur: NHL's all-time leader in wins and shutouts with New Jersey. Dominik Hašek: "The Dominator," two-time MVP and hero of the 1998 Olympic gold.
+
+Type: explain
+Q: Compare Patrick Roy and Martin Brodeur. What is each one, and what is the key difference between them?
+Model: Patrick Roy: Four Cups and a record three Conn Smythes, fiery Quebec legend. Martin Brodeur: NHL's all-time leader in wins and shutouts with New Jersey.
+
+Type: explain
+Q: Compare Dominik Hašek and Ken Dryden. What is each one, and what is the key difference between them?
+Model: Dominik Hašek: "The Dominator," two-time MVP and hero of the 1998 Olympic gold. Ken Dryden: Montreal goalie with six Cups, later author and politician.

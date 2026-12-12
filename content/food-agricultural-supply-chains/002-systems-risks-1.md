@@ -81,3 +81,11 @@ Why: Inventory is replenished frequently, so shocks propagate immediately. Buffe
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Monoculture risk, Fertiliser geopolitics, Aquifer depletion, Meat's land and feed cost).
 Model: Why are monoculture crops fragile? Uniform genetics means one disease can devastate entire crops. Why do fertiliser supply shocks spike food prices? Few countries supply potash, phosphate and nitrogen, and gas drives nitrogen cost. Why is irrigation from aquifers unsustainable? Pumping exceeds recharge, lowering water tables.
+
+Type: explain
+Q: Compare Monoculture risk and Fertiliser geopolitics. What is each one, and what is the key difference between them?
+Model: Why are monoculture crops fragile? Uniform genetics means one disease can devastate entire crops. Why do fertiliser supply shocks spike food prices? Few countries supply potash, phosphate and nitrogen, and gas drives nitrogen cost.
+
+Type: explain
+Q: Compare Aquifer depletion and Meat's land and feed cost. What is each one, and what is the key difference between them?
+Model: Why is irrigation from aquifers unsustainable? Pumping exceeds recharge, lowering water tables. Why is beef so resource intensive? Animals convert only a small fraction of feed calories to meat.

@@ -117,3 +117,11 @@ Why: It appears in nature. Starting from zero only.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Factorial, Permutations with repeats, Combinations, Binomial theorem).
 Model: What is 5 factorial? 120. How many arrangements of the word LEVEL? 30, which is 5 factorial divided by 2 factorial times 2 factorial. What is n choose k? N factorial divided by k factorial times n minus k factorial.
+
+Type: explain
+Q: Compare Factorial and Permutations with repeats. What is each one, and what is the key difference between them?
+Model: What is 5 factorial? 120. How many arrangements of the word LEVEL? 30, which is 5 factorial divided by 2 factorial times 2 factorial.
+
+Type: explain
+Q: Compare Combinations and Binomial theorem. What is each one, and what is the key difference between them?
+Model: What is n choose k? N factorial divided by k factorial times n minus k factorial. What does the binomial theorem give? The expansion of (a + b)^n with coefficients n choose k.

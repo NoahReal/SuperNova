@@ -117,3 +117,11 @@ Why: The confounder drives both variables. Randomization is the best protection 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Margin of error, Confidence interval, p-value, Statistical significance).
 Model: What does a margin of error describe? The range within which the true population value likely falls, given sampling variation. What does a 95 percent confidence interval mean? If you repeated the study many times, about 95 percent of such intervals would contain the true value. What does a p-value measure? The probability of seeing data at least this extreme if the null hypothesis were true.
+
+Type: explain
+Q: Compare Margin of error and Confidence interval. What is each one, and what is the key difference between them?
+Model: What does a margin of error describe? The range within which the true population value likely falls, given sampling variation. What does a 95 percent confidence interval mean? If you repeated the study many times, about 95 percent of such intervals would contain the true value.
+
+Type: explain
+Q: Compare p-value and Statistical significance. What is each one, and what is the key difference between them?
+Model: What does a p-value measure? The probability of seeing data at least this extreme if the null hypothesis were true. What does statistical significance not tell you? The size or practical importance of an effect.

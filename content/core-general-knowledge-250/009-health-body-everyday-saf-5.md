@@ -68,3 +68,11 @@ Choices: Water conducts electricity—never touch plugged-in appliances with wet
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lightning safety, Hypothermia & heatstroke, Medication label literacy, Allergic reactions vs. intolerance).
 Model: Explain: Lightning safety. Get indoors or inside a hard-topped metal vehicle, avoid open fields, tall isolated trees, and water during storms. Explain: Hypothermia & heatstroke. Shivering/confusion/slurred speech signal cold danger, hot dry/flushed skin, confusion, or fainting signal heat emergency. Explain: Medication label literacy. Check active ingredients, dosing intervals, max daily limits, and interactions before taking OTC or prescription drugs.
+
+Type: explain
+Q: Compare Lightning safety and Hypothermia & heatstroke. What is each one, and what is the key difference between them?
+Model: Explain: Lightning safety. Get indoors or inside a hard-topped metal vehicle, avoid open fields, tall isolated trees, and water during storms. Explain: Hypothermia & heatstroke. Shivering/confusion/slurred speech signal cold danger, hot dry/flushed skin, confusion, or fainting signal heat emergency.
+
+Type: explain
+Q: Compare Medication label literacy and Allergic reactions vs. intolerance. What is each one, and what is the key difference between them?
+Model: Explain: Medication label literacy. Check active ingredients, dosing intervals, max daily limits, and interactions before taking OTC or prescription drugs. Explain: Allergic reactions vs. intolerance. True allergies can involve the immune system (including life-threatening anaphylaxis), intolerances cause discomfort like bloating without anaphylaxis.

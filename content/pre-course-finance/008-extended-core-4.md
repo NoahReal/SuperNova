@@ -107,3 +107,11 @@ Why: Value equals payment divided by rate. Believing infinite payments have infi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (P/E ratio, Market cap, Enterprise value, DCF).
 Model: What is the P/E ratio? Share price divided by earnings per share. How is market capitalization calculated? Share price times shares outstanding. What is enterprise value? Market cap plus debt minus cash.
+
+Type: explain
+Q: Compare P/E ratio and Market cap. What is each one, and what is the key difference between them?
+Model: What is the P/E ratio? Share price divided by earnings per share. How is market capitalization calculated? Share price times shares outstanding.
+
+Type: explain
+Q: Compare Enterprise value and DCF. What is each one, and what is the key difference between them?
+Model: What is enterprise value? Market cap plus debt minus cash. What is discounted cash flow valuation? Valuing an asset as the present value of expected cash flows.

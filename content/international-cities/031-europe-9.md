@@ -133,3 +133,11 @@ Why: Luxembourg City sits with a historic old town and as a national capital, at
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rotterdam, The Hague, Brussels, Bruges).
 Model: Where is Rotterdam, and what is it best known for? Netherlands. Europe's largest port and modern architecture. Where is The Hague, and what is it best known for? Netherlands. Seat of government and the International Court of Justice. Where is Brussels, and what is it best known for? Belgium. The EU's main hub, chocolate and the Grand Place.
+
+Type: explain
+Q: Compare Rotterdam and The Hague. What is each one, and what is the key difference between them?
+Model: Where is Rotterdam, and what is it best known for? Netherlands. Europe's largest port and modern architecture. Where is The Hague, and what is it best known for? Netherlands. Seat of government and the International Court of Justice.
+
+Type: explain
+Q: Compare Brussels and Bruges. What is each one, and what is the key difference between them?
+Model: Where is Brussels, and what is it best known for? Belgium. The EU's main hub, chocolate and the Grand Place. Where is Bruges, and what is it best known for? Belgium. A medieval canal town of lace and chocolate.

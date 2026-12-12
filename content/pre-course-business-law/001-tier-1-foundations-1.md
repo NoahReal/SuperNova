@@ -81,3 +81,11 @@ Why: Negligence is a major tort topic. Confusing torts with breach of contract.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sources of law, Contract formation, Offer vs invitation, Civil vs criminal).
 Model: What are the main sources of law in Canada? Statutes, regulations and judicial decisions (common law), with Quebec civil law in private matters. What elements form a valid contract? Offer, acceptance, consideration, intention and capacity. Is a shop price tag an offer? Usually an invitation to treat, the customer makes the offer.
+
+Type: explain
+Q: Compare Sources of law and Contract formation. What is each one, and what is the key difference between them?
+Model: What are the main sources of law in Canada? Statutes, regulations and judicial decisions (common law), with Quebec civil law in private matters. What elements form a valid contract? Offer, acceptance, consideration, intention and capacity.
+
+Type: explain
+Q: Compare Offer vs invitation and Civil vs criminal. What is each one, and what is the key difference between them?
+Model: Is a shop price tag an offer? Usually an invitation to treat, the customer makes the offer. How do civil and criminal law differ? Civil resolves private disputes on a balance of probabilities, criminal punishes wrongs against society beyond a reasonable doubt.

@@ -70,3 +70,11 @@ Why: Hub model. Saying ocean liner.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Draft, Panamax, Suezmax, Feeder).
 Model: Why does ship draft matter? It limits which ports and channels a vessel can use. What is a Panamax vessel? A ship sized to fit the original Panama Canal locks. What is a Suezmax vessel? The largest ship able to transit the Suez Canal fully loaded.
+
+Type: explain
+Q: Compare Draft and Panamax. What is each one, and what is the key difference between them?
+Model: Why does ship draft matter? It limits which ports and channels a vessel can use. What is a Panamax vessel? A ship sized to fit the original Panama Canal locks.
+
+Type: explain
+Q: Compare Suezmax and Feeder. What is each one, and what is the key difference between them?
+Model: What is a Suezmax vessel? The largest ship able to transit the Suez Canal fully loaded. What is a feeder ship? A small vessel carrying containers between hubs and smaller ports.

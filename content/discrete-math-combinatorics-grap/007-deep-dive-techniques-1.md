@@ -82,3 +82,11 @@ Why: It models networks like roads, friendships and the web. Confusing it with a
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Permutations, Combinations, Pigeonhole, Induction).
 Model: How many ways can 5 distinct items be arranged in a line? 5 factorial, which is 120. How many ways can you choose 2 items from 5 when order does not matter? 10, from 5 choose 2. What does the pigeonhole principle say? If more than n items go into n boxes, some box holds at least two.
+
+Type: explain
+Q: Compare Permutations and Combinations. What is each one, and what is the key difference between them?
+Model: How many ways can 5 distinct items be arranged in a line? 5 factorial, which is 120. How many ways can you choose 2 items from 5 when order does not matter? 10, from 5 choose 2.
+
+Type: explain
+Q: Compare Pigeonhole and Induction. What is each one, and what is the key difference between them?
+Model: What does the pigeonhole principle say? If more than n items go into n boxes, some box holds at least two. What are the two steps of mathematical induction? Prove the base case, then prove that if it holds for n it holds for n+1.

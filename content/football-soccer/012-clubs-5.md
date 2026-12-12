@@ -55,55 +55,68 @@ Hertha BSC: Berlin's biggest traditional club, playing at the Olympiastadion. Ha
 ## Questions
 
 Type: short
-Q: Which club fits this description: Sicilian club now part of the City Football Group, a former Serie A regular that produced Edinson Cavani and Paulo Dybala's breakthroughs.
+Q: Sicilian club now part of the City Football Group, a former Serie A regular that produced Edinson Cavani and Paulo Dybala's breakthroughs. Which club is this?
 A: Palermo
 Choices: Lens ; Lille
 
 Type: short
-Q: Which club fits this description: Southern Italian club from Puglia known for surviving in Serie A on a small budget.
+Q: Southern Italian club from Puglia known for surviving in Serie A on a small budget. Which club is this?
 A: Lecce
 Choices: Athletico Paranaense ; Sampdoria
 
 Type: short
-Q: Which club fits this description: Famous for the "Yellow Wall," the biggest standing terrace in Europe. Won the 1997 Champions League and develops elite young talent.
+Q: Famous for the "Yellow Wall," the biggest standing terrace in Europe. Won the 1997 Champions League and develops elite young talent. Which club is this?
 A: Borussia Dortmund
 Choices: Olimpia ; Wrexham
 
 Type: short
-Q: Which club fits this description: Red Bull-backed club founded in 2009 that rose rapidly to the Bundesliga's top end. Controversial with traditional German fans.
+Q: Red Bull-backed club founded in 2009 that rose rapidly to the Bundesliga's top end. Controversial with traditional German fans. Which club is this?
 A: RB Leipzig
 Choices: Montpellier ; Lyon
 
 Type: short
-Q: Which club fits this description: Massively supported Ruhr club with seven German titles, mostly pre-war. Fell into the second tier in the 2020s.
+Q: Massively supported Ruhr club with seven German titles, mostly pre-war. Fell into the second tier in the 2020s. Which club is this?
 A: Schalke 04
 Choices: Sheffield Wednesday ; Udinese
 
 Type: short
-Q: Which club fits this description: Five-time German champions who finished second in 2024 and won the 2025 German Cup.
+Q: Five-time German champions who finished second in 2024 and won the 2025 German Cup. Which club is this?
 A: VfB Stuttgart
 Choices: Inter Milan ; Atlético Nacional
 
 Type: short
-Q: Which club fits this description: Won the 1983 European Cup and was the only original club never relegated from the Bundesliga until 2018. Returned to the top flight in 2025.
+Q: Won the 1983 European Cup and was the only original club never relegated from the Bundesliga until 2018. Returned to the top flight in 2025. Which club is this?
 A: Hamburger SV
 Choices: Liverpool ; Mallorca
 
 Type: short
-Q: Which club fits this description: Volkswagen-backed club that won a surprise Bundesliga title in 2009. Also one of Europe's best women's teams.
+Q: Volkswagen-backed club that won a surprise Bundesliga title in 2009. Also one of Europe's best women's teams. Which club is this?
 A: VfL Wolfsburg
 Choices: Toronto FC ; Yokohama F. Marinos
 
 Type: short
-Q: Which club fits this description: Village club funded by SAP co-founder Dietmar Hopp that climbed from the amateur leagues to the Champions League.
+Q: Village club funded by SAP co-founder Dietmar Hopp that climbed from the amateur leagues to the Champions League. Which club is this?
 A: Hoffenheim
 Choices: Manchester City ; Toronto FC
 
 Type: short
-Q: Which club fits this description: Cologne club with a goat mascot and three German titles, including the first Bundesliga title in 1964.
+Q: Cologne club with a goat mascot and three German titles, including the first Bundesliga title in 1964. Which club is this?
 A: 1. FC Köln
 Choices: Urawa Red Diamonds ; Marseille
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Palermo, Lecce, Bayern Munich, Borussia Dortmund).
 Model: Palermo: Sicilian club now part of the City Football Group, a former Serie A regular that produced Edinson Cavani and Paulo Dybala's breakthroughs. Lecce: Southern Italian club from Puglia known for surviving in Serie A on a small budget. Bayern Munich: Germany's dominant club with a record number of Bundesliga titles and six European Cups. Won the treble in 2013 and 2020.
+
+Type: explain
+Q: Compare Palermo and Lecce. What is each one, and what is the key difference between them?
+Model: Palermo: Sicilian club now part of the City Football Group, a former Serie A regular that produced Edinson Cavani and Paulo Dybala's breakthroughs. Lecce: Southern Italian club from Puglia known for surviving in Serie A on a small budget.
+
+Type: explain
+Q: Compare Bayern Munich and Borussia Dortmund. What is each one, and what is the key difference between them?
+Model: Bayern Munich: Germany's dominant club with a record number of Bundesliga titles and six European Cups. Won the treble in 2013 and 2020. Borussia Dortmund: Famous for the "Yellow Wall," the biggest standing terrace in Europe. Won the 1997 Champions League and develops elite young talent.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Borussia Dortmund ; RB Leipzig ; Bayern Munich ; Eintracht Frankfurt ; Bayer Leverkusen
+Why: Borussia Dortmund: 1997. RB Leipzig: 2009. Bayern Munich: 2013. Eintracht Frankfurt: 2022. Bayer Leverkusen: 2024.

@@ -93,3 +93,11 @@ Why: Governments subsidise operations. Cost overruns can derail projects.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Railway electrification, High-speed rail case, Trans-Siberian railway, Canadian railways).
 Model: Why are many railways electrified? Electric trains are efficient and cleaner. When does high-speed rail make sense? Between large cities 300 to 800 km apart with high demand. What is the Trans-Siberian Railway? A line linking Moscow and the Russian Far East, about 9,200 km.
+
+Type: explain
+Q: Compare Railway electrification and High-speed rail case. What is each one, and what is the key difference between them?
+Model: Why are many railways electrified? Electric trains are efficient and cleaner. When does high-speed rail make sense? Between large cities 300 to 800 km apart with high demand.
+
+Type: explain
+Q: Compare Trans-Siberian railway and Canadian railways. What is each one, and what is the key difference between them?
+Model: What is the Trans-Siberian Railway? A line linking Moscow and the Russian Far East, about 9,200 km. Why are railways central to Canadian history? They united the country and moved grain, lumber and minerals.

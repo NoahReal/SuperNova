@@ -93,3 +93,11 @@ Why: They have transformed battlefields like Ukraine. Countermeasures and civili
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nuclear deterrence (deep dive), Dreadnought, Aircraft carriers (deep dive), Siege warfare).
 Model: What is mutually assured destruction? The doctrine that both sides can destroy each other, deterring a first strike. Why did HMS Dreadnought matter? Launched in 1906, it made earlier battleships obsolete with its uniform big-gun design and turbines. How did aircraft carriers change naval war? They let fleets strike from beyond gun range, replacing the battleship as the capital ship.
+
+Type: explain
+Q: Compare Nuclear deterrence (deep dive) and Dreadnought. What is each one, and what is the key difference between them?
+Model: What is mutually assured destruction? The doctrine that both sides can destroy each other, deterring a first strike. Why did HMS Dreadnought matter? Launched in 1906, it made earlier battleships obsolete with its uniform big-gun design and turbines.
+
+Type: explain
+Q: Compare Aircraft carriers (deep dive) and Siege warfare. What is each one, and what is the key difference between them?
+Model: How did aircraft carriers change naval war? They let fleets strike from beyond gun range, replacing the battleship as the capital ship. What is a siege? Surrounding a fortified place to starve or break in.

@@ -105,3 +105,11 @@ Why: It lowers crashes. Drivers may protest.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Floor area ratio, Single-family zoning, Gentle density, Inclusionary zoning).
 Model: What is floor area ratio (FAR)? Total building floor area divided by lot size. What is single-family zoning? Land reserved for detached houses only. What is gentle density? Adding duplexes and small apartments in low-rise areas.
+
+Type: explain
+Q: Compare Floor area ratio and Single-family zoning. What is each one, and what is the key difference between them?
+Model: What is floor area ratio (FAR)? Total building floor area divided by lot size. What is single-family zoning? Land reserved for detached houses only.
+
+Type: explain
+Q: Compare Gentle density and Inclusionary zoning. What is each one, and what is the key difference between them?
+Model: What is gentle density? Adding duplexes and small apartments in low-rise areas. What is inclusionary zoning? Rules requiring developers to include affordable units.

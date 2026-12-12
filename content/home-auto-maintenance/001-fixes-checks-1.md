@@ -118,3 +118,11 @@ Why: Prevents wire fires. Repeated tripping means a fault, not a bad breaker.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Oil changes, Tire pressure, Tire tread, Brake warning signs).
 Model: Why change engine oil? It lubricates and cleans, old oil breaks down and holds contaminants. Why check tire pressure? Correct pressure improves safety, wear and fuel use. How do you test tire tread? The penny or tread-wear indicator shows if depth is low.
+
+Type: explain
+Q: Compare Oil changes and Tire pressure. What is each one, and what is the key difference between them?
+Model: Why change engine oil? It lubricates and cleans, old oil breaks down and holds contaminants. Why check tire pressure? Correct pressure improves safety, wear and fuel use.
+
+Type: explain
+Q: Compare Tire tread and Brake warning signs. What is each one, and what is the key difference between them?
+Model: How do you test tire tread? The penny or tread-wear indicator shows if depth is low. What signals worn brakes? Squealing, grinding or a soft pedal.

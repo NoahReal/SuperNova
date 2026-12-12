@@ -30,40 +30,48 @@ Metaphor vs simile: Saying something is something else vs saying it is "like" so
 ## Questions
 
 Type: short
-Q: Which poetry & form fits this description: Long narrative poem about heroic deeds (The Iliad, Beowulf).
+Q: Long narrative poem about heroic deeds (The Iliad, Beowulf). Which poetry or form is this?
 A: Epic
 Choices: Free verse ; Irony
 
 Type: short
-Q: Which poetry & form fits this description: 14-line poem, Petrarchan (Italian) or Shakespearean (English).
+Q: 14-line poem, Petrarchan (Italian) or Shakespearean (English). Which poetry or form is this?
 A: Sonnet
 Choices: Alliteration ; Bildungsroman
 
 Type: short
-Q: Which poetry & form fits this description: Japanese 5-7-5 syllable poem about nature (Bashō).
+Q: Japanese 5-7-5 syllable poem about nature (Bashō). Which poetry or form is this?
 A: Haiku
 Choices: Unreliable narrator ; Alliteration
 
 Type: short
-Q: Which poetry & form fits this description: Humorous five-line AABBA poem.
+Q: Humorous five-line AABBA poem. Which poetry or form is this?
 A: Limerick
 Choices: Protagonist / antagonist ; Magical realism
 
 Type: short
-Q: Which poetry & form fits this description: Poetry without regular metre or rhyme (Whitman).
+Q: Poetry without regular metre or rhyme (Whitman). Which poetry or form is this?
 A: Free verse
 Choices: Limerick ; Epic
 
 Type: short
-Q: Which poetry & form fits this description: Ten syllables alternating unstressed and stressed, Shakespeare's rhythm.
+Q: Ten syllables alternating unstressed and stressed, Shakespeare's rhythm. Which poetry or form is this?
 A: Iambic pentameter
 Choices: Metaphor vs simile ; Irony
 
 Type: short
-Q: Which poetry & form fits this description: Saying something is something else vs saying it is "like" something.
+Q: Saying something is something else vs saying it is "like" something. Which poetry or form is this?
 A: Metaphor vs simile
 Choices: Alliteration ; Magical realism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Epic, Sonnet, Haiku, Limerick).
 Model: Epic: Long narrative poem about heroic deeds (The Iliad, Beowulf). Sonnet: 14-line poem, Petrarchan (Italian) or Shakespearean (English). Haiku: Japanese 5-7-5 syllable poem about nature (Bashō).
+
+Type: explain
+Q: Compare Epic and Sonnet. What is each one, and what is the key difference between them?
+Model: Epic: Long narrative poem about heroic deeds (The Iliad, Beowulf). Sonnet: 14-line poem, Petrarchan (Italian) or Shakespearean (English).
+
+Type: explain
+Q: Compare Haiku and Limerick. What is each one, and what is the key difference between them?
+Model: Haiku: Japanese 5-7-5 syllable poem about nature (Bashō). Limerick: Humorous five-line AABBA poem.

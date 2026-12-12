@@ -83,3 +83,11 @@ Why: Frames the active versus passive debate. Treating it as a claim that prices
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Diversification, Bond price and rates, Cost of capital, Leverage).
 Model: What does diversification reduce? Company-specific risk, but not market-wide risk. What happens to a bond's price when market rates rise? Its price falls. What is the weighted average cost of capital? The blended required return on debt and equity, weighted by their share of financing.
+
+Type: explain
+Q: Compare Diversification and Bond price and rates. What is each one, and what is the key difference between them?
+Model: What does diversification reduce? Company-specific risk, but not market-wide risk. What happens to a bond's price when market rates rise? Its price falls.
+
+Type: explain
+Q: Compare Cost of capital and Leverage. What is each one, and what is the key difference between them?
+Model: What is the weighted average cost of capital? The blended required return on debt and equity, weighted by their share of financing. What does debt do to equity returns and risk? It magnifies both gains and losses.

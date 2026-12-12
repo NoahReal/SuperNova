@@ -81,3 +81,11 @@ Why: They held that knowledge comes from experience. Descartes and Leibniz were 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Utilitarianism, Mill, Spinoza, Leibniz).
 Model: What does utilitarianism hold? The right action produces the greatest happiness for the greatest number. What did Mill add to utilitarianism? A distinction between higher and lower pleasures and strong defence of liberty. What is Spinoza's view of God and nature? God is identical with nature, everything follows necessarily.
+
+Type: explain
+Q: Compare Utilitarianism and Mill. What is each one, and what is the key difference between them?
+Model: What does utilitarianism hold? The right action produces the greatest happiness for the greatest number. What did Mill add to utilitarianism? A distinction between higher and lower pleasures and strong defence of liberty.
+
+Type: explain
+Q: Compare Spinoza and Leibniz. What is each one, and what is the key difference between them?
+Model: What is Spinoza's view of God and nature? God is identical with nature, everything follows necessarily. What did Leibniz claim about the world? That this is the best of all possible worlds, with a pre-established harmony.

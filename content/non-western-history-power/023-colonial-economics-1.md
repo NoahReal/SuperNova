@@ -82,3 +82,11 @@ Why: Colonial tariffs reversed the earlier trade flow. India shifted to exportin
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mercantilism, Triangular trade, Plantation economics, Silver and Potosi).
 Model: What was mercantilism? Policy of accumulating gold by exporting more than importing and keeping colonies as captive markets. How did the triangular trade work? Ships carried goods to Africa, enslaved people to the Americas and sugar or cotton back to Europe. Why did sugar plantations drive slavery? Sugar needed intense labor and fast processing, so planters bought enslaved workers for scale.
+
+Type: explain
+Q: Compare Mercantilism and Triangular trade. What is each one, and what is the key difference between them?
+Model: What was mercantilism? Policy of accumulating gold by exporting more than importing and keeping colonies as captive markets. How did the triangular trade work? Ships carried goods to Africa, enslaved people to the Americas and sugar or cotton back to Europe.
+
+Type: explain
+Q: Compare Plantation economics and Silver and Potosi. What is each one, and what is the key difference between them?
+Model: Why did sugar plantations drive slavery? Sugar needed intense labor and fast processing, so planters bought enslaved workers for scale. How did Potosi change the world economy? Silver from Potosi (Bolivia) flowed to Spain and onward to China, which demanded silver for taxes.

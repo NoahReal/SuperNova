@@ -32,45 +32,53 @@ Johnny Carson: The Tonight Show for 30 years; launched countless careers.
 ## Questions
 
 Type: short
-Q: Which comedian fits this description: The Tramp, The Gold Rush, Modern Times, The Great Dictator.
+Q: The Tramp, The Gold Rush, Modern Times, The Great Dictator. Which comedian is this?
 A: Charlie Chaplin
 Choices: Eddie Murphy ; Lenny Bruce
 
 Type: short
-Q: Which comedian fits this description: "The Great Stone Face", The General.
+Q: "The Great Stone Face", The General. Which comedian is this?
 A: Buster Keaton
 Choices: Shane Gillis ; Dan Aykroyd
 
 Type: short
-Q: Which comedian fits this description: Thin, childlike Stan and pompous Ollie.
+Q: Thin, childlike Stan and pompous Ollie. Which comedian is this?
 A: Laurel and Hardy
 Choices: Ali Wong ; Bill Burr
 
 Type: short
-Q: Which comedian fits this description: Duck Soup, Groucho's moustache and cigar.
+Q: Duck Soup, Groucho's moustache and cigar. Which comedian is this?
 A: The Marx Brothers
 Choices: Tina Fey and Amy Poehler ; Louis C.K.
 
 Type: short
-Q: Which comedian fits this description: I Love Lucy, first woman to run a major TV studio (Desilu).
+Q: I Love Lucy, first woman to run a major TV studio (Desilu). Which comedian is this?
 A: Lucille Ball
 Choices: Robin Williams ; Ali Wong
 
 Type: short
-Q: Which comedian fits this description: Entertained troops for decades, hosted the Oscars 19 times.
+Q: Entertained troops for decades, hosted the Oscars 19 times. Which comedian is this?
 A: Bob Hope
 Choices: Steve Martin ; Mel Brooks
 
 Type: short
-Q: Which comedian fits this description: Arrested for obscenity, free-speech icon for comedians.
+Q: Arrested for obscenity, free-speech icon for comedians. Which comedian is this?
 A: Lenny Bruce
 Choices: Shane Gillis ; Bill Burr
 
 Type: short
-Q: Which comedian fits this description: The Tonight Show for 30 years, launched countless careers.
+Q: The Tonight Show for 30 years, launched countless careers. Which comedian is this?
 A: Johnny Carson
 Choices: Bob Hope ; Laurel and Hardy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Charlie Chaplin, Buster Keaton, Laurel and Hardy, The Marx Brothers).
 Model: Charlie Chaplin: The Tramp, The Gold Rush, Modern Times, The Great Dictator. Buster Keaton: "The Great Stone Face", The General. Laurel and Hardy: Thin, childlike Stan and pompous Ollie.
+
+Type: explain
+Q: Compare Charlie Chaplin and Buster Keaton. What is each one, and what is the key difference between them?
+Model: Charlie Chaplin: The Tramp, The Gold Rush, Modern Times, The Great Dictator. Buster Keaton: "The Great Stone Face", The General.
+
+Type: explain
+Q: Compare Laurel and Hardy and The Marx Brothers. What is each one, and what is the key difference between them?
+Model: Laurel and Hardy: Thin, childlike Stan and pompous Ollie. The Marx Brothers: Duck Soup, Groucho's moustache and cigar.

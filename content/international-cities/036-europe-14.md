@@ -140,3 +140,11 @@ Why: Monaco sits on a coast, with a big skyline and as a national capital, at ab
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ankara, Moscow, Saint Petersburg, Kyiv).
 Model: Ankara, Turkey.: Atatürk's mausoleum and the republic's capital. Where is Moscow, and what is it best known for? Russia. The Kremlin, Red Square and St. Basil's. Where is Saint Petersburg, and what is it best known for? Russia. Peter the Great's canal-laced capital and the Hermitage.
+
+Type: explain
+Q: Compare Ankara and Moscow. What is each one, and what is the key difference between them?
+Model: Ankara, Turkey.: Atatürk's mausoleum and the republic's capital. Where is Moscow, and what is it best known for? Russia. The Kremlin, Red Square and St. Basil's.
+
+Type: explain
+Q: Compare Saint Petersburg and Kyiv. What is each one, and what is the key difference between them?
+Model: Where is Saint Petersburg, and what is it best known for? Russia. Peter the Great's canal-laced capital and the Hermitage. Where is Kyiv, and what is it best known for? Ukraine. Golden-domed monasteries on the Dnieper.

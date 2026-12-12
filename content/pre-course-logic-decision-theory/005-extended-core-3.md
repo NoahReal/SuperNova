@@ -119,3 +119,11 @@ Why: It formalizes learning. Reversing conditional probabilities.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Modus tollens, Affirming consequent, Quantifiers, Counterexample).
 Model: What is modus tollens? If A then B, not B, therefore not A. Why is if A then B, B, therefore A invalid? B could be caused by something else. What do for all and there exists mean? Universal claims cover every case, existential claims need one case.
+
+Type: explain
+Q: Compare Modus tollens and Affirming consequent. What is each one, and what is the key difference between them?
+Model: What is modus tollens? If A then B, not B, therefore not A. Why is if A then B, B, therefore A invalid? B could be caused by something else.
+
+Type: explain
+Q: Compare Quantifiers and Counterexample. What is each one, and what is the key difference between them?
+Model: What do for all and there exists mean? Universal claims cover every case, existential claims need one case. What does one counterexample show? A universal claim is false.

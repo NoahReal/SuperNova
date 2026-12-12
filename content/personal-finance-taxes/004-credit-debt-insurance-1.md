@@ -82,3 +82,11 @@ Why: Liquid savings convert emergencies into inconveniences. Cash loses to infla
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Credit score, Mortgage amortisation, Interest rates and prices, Insurance principle).
 Model: What affects a credit score most? Payment history and credit utilisation (balance as a share of limits) carry the most weight. Why is early mortgage payment mostly interest? Interest is charged on the outstanding balance, which is largest at the start. Why do rising rates cut house and bond prices? Higher discount rates reduce the present value of future payments, and borrowing becomes costlier.
+
+Type: explain
+Q: Compare Credit score and Mortgage amortisation. What is each one, and what is the key difference between them?
+Model: What affects a credit score most? Payment history and credit utilisation (balance as a share of limits) carry the most weight. Why is early mortgage payment mostly interest? Interest is charged on the outstanding balance, which is largest at the start.
+
+Type: explain
+Q: Compare Interest rates and prices and Insurance principle. What is each one, and what is the key difference between them?
+Model: Why do rising rates cut house and bond prices? Higher discount rates reduce the present value of future payments, and borrowing becomes costlier. How does insurance work economically? Many pay small premiums to cover rare large losses, pooling risk.

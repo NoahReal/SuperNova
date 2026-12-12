@@ -93,3 +93,16 @@ Why: It governs trade among the three countries. It is reviewed every six years.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vimy Ridge (deep dive), October Crisis (deep dive), Multiculturalism, Immigration history).
 Model: Why is Vimy Ridge significant? In April 1917 the four Canadian divisions fought together and captured the ridge in World War I. What was the October Crisis of 1970? The FLQ kidnapped a British diplomat and a Quebec minister, and Ottawa invoked the War Measures Act. What is Canada's multiculturalism policy? Adopted in 1971, it affirms cultural diversity as part of Canadian identity, later enshrined in law.
+
+Type: explain
+Q: Compare Vimy Ridge (deep dive) and October Crisis (deep dive). What is each one, and what is the key difference between them?
+Model: Why is Vimy Ridge significant? In April 1917 the four Canadian divisions fought together and captured the ridge in World War I. What was the October Crisis of 1970? The FLQ kidnapped a British diplomat and a Quebec minister, and Ottawa invoked the War Measures Act.
+
+Type: explain
+Q: Compare Multiculturalism and Immigration history. What is each one, and what is the key difference between them?
+Model: What is Canada's multiculturalism policy? Adopted in 1971, it affirms cultural diversity as part of Canadian identity, later enshrined in law. Which past policies discriminated against immigrants? The Chinese head tax, the Komagata Maru exclusion and the wartime internment of Japanese Canadians.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Vimy Ridge (deep dive) ; October Crisis (deep dive) ; Multiculturalism ; Terry Fox (deep dive) ; CUSMA
+Why: Vimy Ridge (deep dive): 1917. October Crisis (deep dive): 1970. Multiculturalism: 1971. Terry Fox (deep dive): 1980. CUSMA: 2020.

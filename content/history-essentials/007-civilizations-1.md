@@ -30,40 +30,48 @@ Mycenaean Greece: Setting of the Trojan War legends.
 ## Questions
 
 Type: short
-Q: Which civilization fits this description: Invented cuneiform writing, the wheel and the first cities like Uruk and Ur.
+Q: Invented cuneiform writing, the wheel and the first cities like Uruk and Ur. Which civilization is this?
 A: Sumer
 Choices: Islamic Caliphates ; Phoenicians
 
 Type: short
-Q: Which civilization fits this description: Pharaohs, pyramids, hieroglyphs, ended when Rome took over after Cleopatra.
+Q: Pharaohs, pyramids, hieroglyphs, ended when Rome took over after Cleopatra. Which civilization is this?
 A: Ancient Egypt
 Choices: Shang and Zhou China ; Holy Roman Empire
 
 Type: short
-Q: Which civilization fits this description: Planned cities like Harappa and Mohenjo-daro with drainage systems, script still undeciphered.
+Q: Planned cities like Harappa and Mohenjo-daro with drainage systems, script still undeciphered. Which civilization is this?
 A: Indus Valley Civilization
 Choices: Mughal Empire ; Ancient Egypt
 
 Type: short
-Q: Which civilization fits this description: Often called the first empire, under Sargon of Akkad.
+Q: Often called the first empire, under Sargon of Akkad. Which civilization is this?
 A: Akkadian Empire
 Choices: Kingdom of Aksum ; Sumer
 
 Type: short
-Q: Which civilization fits this description: Hammurabi's law code, Nebuchadnezzar II, conquered by Persia.
+Q: Hammurabi's law code, Nebuchadnezzar II, conquered by Persia. Which civilization is this?
 A: Babylon
 Choices: Maurya Empire ; Haudenosaunee (Iroquois) Confederacy
 
 Type: short
-Q: Which civilization fits this description: Palace at Knossos, Europe's first advanced civilization.
+Q: Palace at Knossos, Europe's first advanced civilization. Which civilization is this?
 A: Minoans
 Choices: Olmec ; Tang Dynasty
 
 Type: short
-Q: Which civilization fits this description: Setting of the Trojan War legends.
+Q: Setting of the Trojan War legends. Which civilization is this?
 A: Mycenaean Greece
 Choices: Tang Dynasty ; Akkadian Empire
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sumer, Ancient Egypt, Indus Valley Civilization, Akkadian Empire).
 Model: Sumer: Invented cuneiform writing, the wheel and the first cities like Uruk and Ur. Ancient Egypt: Pharaohs, pyramids, hieroglyphs, ended when Rome took over after Cleopatra. Indus Valley Civilization: Planned cities like Harappa and Mohenjo-daro with drainage systems, script still undeciphered.
+
+Type: explain
+Q: Compare Sumer and Ancient Egypt. What is each one, and what is the key difference between them?
+Model: Sumer: Invented cuneiform writing, the wheel and the first cities like Uruk and Ur. Ancient Egypt: Pharaohs, pyramids, hieroglyphs, ended when Rome took over after Cleopatra.
+
+Type: explain
+Q: Compare Indus Valley Civilization and Akkadian Empire. What is each one, and what is the key difference between them?
+Model: Indus Valley Civilization: Planned cities like Harappa and Mohenjo-daro with drainage systems, script still undeciphered. Akkadian Empire: Often called the first empire, under Sargon of Akkad.

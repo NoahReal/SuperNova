@@ -105,3 +105,11 @@ Why: Public good. Profit.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Subway, Tokyo rail, Shinkansen, TGV).
 Model: What is the New York subway known for? 24-hour service and many stations. What is notable about Tokyo's rail? Extreme punctuality and very high ridership. What is the Shinkansen? Japan's high-speed bullet train network, opened 1964.
+
+Type: explain
+Q: Compare Subway and Tokyo rail. What is each one, and what is the key difference between them?
+Model: What is the New York subway known for? 24-hour service and many stations. What is notable about Tokyo's rail? Extreme punctuality and very high ridership.
+
+Type: explain
+Q: Compare Shinkansen and TGV. What is each one, and what is the key difference between them?
+Model: What is the Shinkansen? Japan's high-speed bullet train network, opened 1964. What is the TGV? France's high-speed train.

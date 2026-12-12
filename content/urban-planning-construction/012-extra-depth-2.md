@@ -105,3 +105,11 @@ Why: It is the most used building material. Calling cement and concrete identica
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inclusionary zoning, NIMBY, Gentrification, Green space).
 Model: What is inclusionary zoning? Requiring some affordable units in new developments. What does NIMBY mean? Not in my backyard, opposition to local development. What is gentrification? Rising neighbourhood costs displacing lower-income residents.
+
+Type: explain
+Q: Compare Inclusionary zoning and NIMBY. What is each one, and what is the key difference between them?
+Model: What is inclusionary zoning? Requiring some affordable units in new developments. What does NIMBY mean? Not in my backyard, opposition to local development.
+
+Type: explain
+Q: Compare Gentrification and Green space. What is each one, and what is the key difference between them?
+Model: What is gentrification? Rising neighbourhood costs displacing lower-income residents. Why do cities need green space? It improves health, cooling and stormwater control.

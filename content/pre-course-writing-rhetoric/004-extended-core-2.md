@@ -119,3 +119,11 @@ Why: Passive can hide the actor. Banning passive entirely.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Transitions, Introduction, Conclusion, Outline).
 Model: Why use transitions? They show relationships between ideas. What should an introduction do? Hook the reader, give context and state the thesis. What should a conclusion do? Synthesize the argument and show its significance.
+
+Type: explain
+Q: Compare Transitions and Introduction. What is each one, and what is the key difference between them?
+Model: Why use transitions? They show relationships between ideas. What should an introduction do? Hook the reader, give context and state the thesis.
+
+Type: explain
+Q: Compare Conclusion and Outline. What is each one, and what is the key difference between them?
+Model: What should a conclusion do? Synthesize the argument and show its significance. Why outline before drafting? It organizes ideas and shows gaps.

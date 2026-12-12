@@ -117,3 +117,11 @@ Why: Drying early causes cracks. Cold weather slows it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Challenger disaster, Unit analysis, Materials selection, Load paths).
 Model: What caused the Challenger disaster? Cold-weather O-ring seal failure, with management overriding engineer warnings. Why do engineers check units? Consistent units catch calculation errors. How do engineers choose materials? By strength, weight, cost, durability and manufacturability.
+
+Type: explain
+Q: Compare Challenger disaster and Unit analysis. What is each one, and what is the key difference between them?
+Model: What caused the Challenger disaster? Cold-weather O-ring seal failure, with management overriding engineer warnings. Why do engineers check units? Consistent units catch calculation errors.
+
+Type: explain
+Q: Compare Materials selection and Load paths. What is each one, and what is the key difference between them?
+Model: How do engineers choose materials? By strength, weight, cost, durability and manufacturability. What is a load path? The route forces take through a structure to the ground.

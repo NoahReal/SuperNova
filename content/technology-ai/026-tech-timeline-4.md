@@ -29,35 +29,43 @@ AI agents and data-centre boom: AI systems that act on computers; huge investmen
 ## Questions
 
 Type: short
-Q: Which tech timeline fits this description: "Attention Is All You Need."
+Q: "Attention Is All You Need." Which tech timeline is this?
 A: Transformer paper
 Choices: Apple founded ; Integrated circuit
 
 Type: short
-Q: Which tech timeline fits this description: Solved protein-structure prediction.
+Q: Solved protein-structure prediction. Which tech timeline is this?
 A: AlphaFold 2
 Choices: ARPANET and Moon landing ; iPhone
 
 Type: short
-Q: Which tech timeline fits this description: Generative AI goes mainstream.
+Q: Generative AI goes mainstream. Which tech timeline is this?
 A: ChatGPT
 Choices: AlphaFold 2 ; Google founded
 
 Type: short
-Q: Which tech timeline fits this description: Frontier model race.
+Q: Frontier model race. Which tech timeline is this?
 A: GPT-4, Claude, Gemini
 Choices: Macintosh ; AI agents and data-centre boom
 
 Type: short
-Q: Which tech timeline fits this description: Hinton/Hopfield (Physics) and Hassabis/Jumper/Baker (Chemistry).
+Q: Hinton/Hopfield (Physics) and Hassabis/Jumper/Baker (Chemistry). Which tech timeline is this?
 A: AI Nobels
 Choices: Integrated circuit ; AlphaGo
 
 Type: short
-Q: Which tech timeline fits this description: AI systems that act on computers, huge investment in AI infrastructure.
+Q: AI systems that act on computers, huge investment in AI infrastructure. Which tech timeline is this?
 A: AI agents and data-centre boom
 Choices: World Wide Web ; Android and App Store
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Transformer paper, AlphaFold 2, ChatGPT, GPT-4, Claude, Gemini).
 Model: Transformer paper: "Attention Is All You Need.". AlphaFold 2: Solved protein-structure prediction. ChatGPT: Generative AI goes mainstream.
+
+Type: explain
+Q: Compare Transformer paper and AlphaFold 2. What is each one, and what is the key difference between them?
+Model: Transformer paper: "Attention Is All You Need.". AlphaFold 2: Solved protein-structure prediction.
+
+Type: explain
+Q: Compare ChatGPT and GPT-4, Claude, Gemini. What is each one, and what is the key difference between them?
+Model: ChatGPT: Generative AI goes mainstream. GPT-4, Claude, Gemini: Frontier model race.

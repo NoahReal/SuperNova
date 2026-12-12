@@ -97,3 +97,11 @@ Why: Chongqing sits on a river, near mountains and with a big skyline, at about 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chengdu, Xi'an, Hangzhou, Chongqing).
 Model: Where is Chengdu, and what is it best known for? China. Giant pandas and fiery Sichuan food. Where is Xi'an, and what is it best known for? China. Terracotta Army and the Silk Road start. Where is Hangzhou, and what is it best known for? China. West Lake and a tech giant's hometown.
+
+Type: explain
+Q: Compare Chengdu and Xi'an. What is each one, and what is the key difference between them?
+Model: Where is Chengdu, and what is it best known for? China. Giant pandas and fiery Sichuan food. Where is Xi'an, and what is it best known for? China. Terracotta Army and the Silk Road start.
+
+Type: explain
+Q: Compare Hangzhou and Chongqing. What is each one, and what is the key difference between them?
+Model: Where is Hangzhou, and what is it best known for? China. West Lake and a tech giant's hometown. Where is Chongqing, and what is it best known for? China. A mountain megacity with multilevel roads.

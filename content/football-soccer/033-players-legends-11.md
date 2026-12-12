@@ -83,55 +83,68 @@ Roberto Carlos: Brazilian left-back famous for his "impossible" banana free kick
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Argentine genius who won the 1986 World Cup almost single-handedly, including the "Hand of God" and "Goal of the Century." Napoli's idol.
+Q: Argentine genius who won the 1986 World Cup almost single-handedly, including the "Hand of God" and "Goal of the Century." Napoli's idol. Which player or legend is this?
 A: Diego Maradona
 Choices: Gianfranco Zola ; Millie Bright
 
 Type: short
-Q: Which players & legend fits this description: Argentine-born forward who led Real Madrid to five straight European Cups (1956-60). Considered one of the most complete players ever.
+Q: Argentine-born forward who led Real Madrid to five straight European Cups (1956-60). Considered one of the most complete players ever. Which player or legend is this?
 A: Alfredo Di Stéfano
 Choices: Theo Hernández ; Frank Rijkaard
 
 Type: short
-Q: Which players & legend fits this description: Northern Irish winger and Man United's 1968 European Cup winner, football's first celebrity rock star.
+Q: Northern Irish winger and Man United's 1968 European Cup winner, football's first celebrity rock star. Which player or legend is this?
 A: George Best
 Choices: Federico Dimarco ; Bob Paisley
 
 Type: short
-Q: Which players & legend fits this description: Soviet goalkeeper and the only goalkeeper to win the Ballon d'Or (1963). The best goalkeeper award is named after him.
+Q: Soviet goalkeeper and the only goalkeeper to win the Ballon d'Or (1963). The best goalkeeper award is named after him. Which player or legend is this?
 A: Lev Yashin
 Choices: Javier Mascherano ; Thomas Frank
 
 Type: short
-Q: Which players & legend fits this description: French playmaker who won the 1998 World Cup with two headers in the final. Later coached Real Madrid to three straight Champions Leagues.
+Q: French playmaker who won the 1998 World Cup with two headers in the final. Later coached Real Madrid to three straight Champions Leagues. Which player or legend is this?
 A: Zinedine Zidane
 Choices: Lionel Messi ; Andriy Shevchenko
 
 Type: short
-Q: Which players & legend fits this description: Brazilian attacking midfielder and the 2007 Ballon d'Or winner, the last before the Messi-Ronaldo era.
+Q: Brazilian attacking midfielder and the 2007 Ballon d'Or winner, the last before the Messi-Ronaldo era. Which player or legend is this?
 A: Kaká
 Choices: Tyler Adams ; Dayot Upamecano
 
 Type: short
-Q: Which players & legend fits this description: Spanish playmaker who defined Barcelona and Spain's tiki-taka era, later Barcelona's coach.
+Q: Spanish playmaker who defined Barcelona and Spain's tiki-taka era, later Barcelona's coach. Which player or legend is this?
 A: Xavi
 Choices: Luís Figo ; Dino Zoff
 
 Type: short
-Q: Which players & legend fits this description: Liverpool captain and hero of the 2005 "Miracle of Istanbul" Champions League final comeback.
+Q: Liverpool captain and hero of the 2005 "Miracle of Istanbul" Champions League final comeback. Which player or legend is this?
 A: Steven Gerrard
 Choices: Dean Huijsen ; Iker Casillas
 
 Type: short
-Q: Which players & legend fits this description: English midfielder famous for crossing and free kicks, a global icon who later co-founded Inter Miami.
+Q: English midfielder famous for crossing and free kicks, a global icon who later co-founded Inter Miami. Which player or legend is this?
 A: David Beckham
 Choices: Raymond Kopa ; Paul Scholes
 
 Type: short
-Q: Which players & legend fits this description: Brazilian playmaker known as the "White Pelé," star of the 1982 World Cup team.
+Q: Brazilian playmaker known as the "White Pelé," star of the 1982 World Cup team. Which player or legend is this?
 A: Zico
 Choices: Stanislav Lobotka ; Jurriën Timber
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Diego Maradona, Johan Cruyff, Franz Beckenbauer, Alfredo Di Stéfano).
 Model: Diego Maradona: Argentine genius who won the 1986 World Cup almost single-handedly, including the "Hand of God" and "Goal of the Century." Napoli's idol. Johan Cruyff: Dutch master of "Total Football" and three-time Ballon d'Or winner. As Barcelona coach he created the philosophy behind La Masia and the modern Barça. Franz Beckenbauer: German "Kaiser" who reinvented the sweeper role and won the World Cup as both captain (1974) and coach (1990).
+
+Type: explain
+Q: Compare Diego Maradona and Johan Cruyff. What is each one, and what is the key difference between them?
+Model: Diego Maradona: Argentine genius who won the 1986 World Cup almost single-handedly, including the "Hand of God" and "Goal of the Century." Napoli's idol. Johan Cruyff: Dutch master of "Total Football" and three-time Ballon d'Or winner. As Barcelona coach he created the philosophy behind La Masia and the modern Barça.
+
+Type: explain
+Q: Compare Franz Beckenbauer and Alfredo Di Stéfano. What is each one, and what is the key difference between them?
+Model: Franz Beckenbauer: German "Kaiser" who reinvented the sweeper role and won the World Cup as both captain (1974) and coach (1990). Alfredo Di Stéfano: Argentine-born forward who led Real Madrid to five straight European Cups (1956-60). Considered one of the most complete players ever.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Alfredo Di Stéfano ; Eusébio ; George Best ; Franz Beckenbauer ; Diego Maradona
+Why: Alfredo Di Stéfano: 1956. Eusébio: 1962. George Best: 1968. Franz Beckenbauer: 1974. Diego Maradona: 1986.

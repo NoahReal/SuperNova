@@ -93,3 +93,11 @@ Why: Oxygen is necessary for fire but not sufficient. Confusing them reverses lo
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Falsifiability (deep dive), Confirmation bias, Anchoring, Availability heuristic).
 Model: What is falsifiability? A claim is scientific if some observation could prove it wrong, per Popper. What is confirmation bias? Favoring evidence that supports existing beliefs. What is anchoring? Relying too heavily on the first number or piece of information.
+
+Type: explain
+Q: Compare Falsifiability (deep dive) and Confirmation bias. What is each one, and what is the key difference between them?
+Model: What is falsifiability? A claim is scientific if some observation could prove it wrong, per Popper. What is confirmation bias? Favoring evidence that supports existing beliefs.
+
+Type: explain
+Q: Compare Anchoring and Availability heuristic. What is each one, and what is the key difference between them?
+Model: What is anchoring? Relying too heavily on the first number or piece of information. What is the availability heuristic? Judging likelihood by how easily examples come to mind.

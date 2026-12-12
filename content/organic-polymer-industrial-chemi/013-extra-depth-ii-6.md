@@ -105,3 +105,11 @@ Why: Curing. Drying.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pharma synthesis, Spectroscopy, Mass spec, Petrochemicals).
 Model: Why use protecting groups? To shield a functional group during a reaction. What does NMR reveal? The structure of molecules via hydrogen environments. What does mass spectrometry measure? Mass-to-charge ratio of ions.
+
+Type: explain
+Q: Compare Pharma synthesis and Spectroscopy. What is each one, and what is the key difference between them?
+Model: Why use protecting groups? To shield a functional group during a reaction. What does NMR reveal? The structure of molecules via hydrogen environments.
+
+Type: explain
+Q: Compare Mass spec and Petrochemicals. What is each one, and what is the key difference between them?
+Model: What does mass spectrometry measure? Mass-to-charge ratio of ions. What are petrochemicals? Chemicals derived from oil and gas.

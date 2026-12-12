@@ -119,3 +119,11 @@ Why: It shows understanding. Changing a few words.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Subject-verb agreement, Parallelism, Pronoun reference, Semicolon).
 Model: What does agreement require? Verbs match their subjects in number. What is parallel structure? Using the same grammatical form for related items. What is an unclear pronoun reference? A pronoun whose noun is ambiguous.
+
+Type: explain
+Q: Compare Subject-verb agreement and Parallelism. What is each one, and what is the key difference between them?
+Model: What does agreement require? Verbs match their subjects in number. What is parallel structure? Using the same grammatical form for related items.
+
+Type: explain
+Q: Compare Pronoun reference and Semicolon. What is each one, and what is the key difference between them?
+Model: What is an unclear pronoun reference? A pronoun whose noun is ambiguous. When do you use a semicolon? To join closely related independent clauses.

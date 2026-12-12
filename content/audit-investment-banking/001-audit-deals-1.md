@@ -118,3 +118,11 @@ Why: Fees come from deals. Conflicts arise between advice and trading.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Audit purpose, Materiality, Audit evidence, Internal controls).
 Model: What does an external audit provide? Independent assurance that financial statements are fairly presented. What is materiality? The size of misstatement that would influence a reader's decisions. What makes audit evidence reliable? It comes from independent external sources and is obtained directly by the auditor.
+
+Type: explain
+Q: Compare Audit purpose and Materiality. What is each one, and what is the key difference between them?
+Model: What does an external audit provide? Independent assurance that financial statements are fairly presented. What is materiality? The size of misstatement that would influence a reader's decisions.
+
+Type: explain
+Q: Compare Audit evidence and Internal controls. What is each one, and what is the key difference between them?
+Model: What makes audit evidence reliable? It comes from independent external sources and is obtained directly by the auditor. What are internal controls? Procedures that prevent or detect errors and fraud, like separation of duties.

@@ -105,3 +105,11 @@ Why: Botnets supply volume. Mitigation needs capacity and filtering.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (SQL injection, XSS, Hashing passwords, Least privilege).
 Model: What is SQL injection? Attackers insert SQL through input fields to read or alter data. What is cross-site scripting? Injecting scripts into pages viewed by others. How should passwords be stored? As salted slow hashes like bcrypt, never plain text.
+
+Type: explain
+Q: Compare SQL injection and XSS. What is each one, and what is the key difference between them?
+Model: What is SQL injection? Attackers insert SQL through input fields to read or alter data. What is cross-site scripting? Injecting scripts into pages viewed by others.
+
+Type: explain
+Q: Compare Hashing passwords and Least privilege. What is each one, and what is the key difference between them?
+Model: How should passwords be stored? As salted slow hashes like bcrypt, never plain text. What is least privilege? Give users and programs only the access needed.

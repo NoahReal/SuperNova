@@ -117,3 +117,11 @@ Why: E-commerce. Always.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Effectiveness, Russia 2022, Iran, Cuba).
 Model: Why do sanctions often fall short? Evasion and workarounds. What did sanctions on Russia target? Banks, energy and elites after the invasion. What did Iran sanctions target? Oil and finance over the nuclear programme.
+
+Type: explain
+Q: Compare Effectiveness and Russia 2022. What is each one, and what is the key difference between them?
+Model: Why do sanctions often fall short? Evasion and workarounds. What did sanctions on Russia target? Banks, energy and elites after the invasion.
+
+Type: explain
+Q: Compare Iran and Cuba. What is each one, and what is the key difference between them?
+Model: What did Iran sanctions target? Oil and finance over the nuclear programme. What is the US embargo on Cuba? A long-running trade embargo since the 1960s.

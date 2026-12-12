@@ -81,3 +81,11 @@ Why: Each item is checked against the set in O(1) on average, giving O(n) overal
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (O(n log n) sorts, Hash table facts, Binary search steps, Searching a contact list).
 Model: Which sorts have O(n log n) average time? Merge sort, quicksort and heap sort. Which statements about hash tables are true? They give average constant lookup, use hash functions and must handle collisions. What is the order of one binary search step? Find the middle, compare, discard half, repeat.
+
+Type: explain
+Q: Compare O(n log n) sorts and Hash table facts. What is each one, and what is the key difference between them?
+Model: Which sorts have O(n log n) average time? Merge sort, quicksort and heap sort. Which statements about hash tables are true? They give average constant lookup, use hash functions and must handle collisions.
+
+Type: explain
+Q: Compare Binary search steps and Searching a contact list. What is each one, and what is the key difference between them?
+Model: What is the order of one binary search step? Find the middle, compare, discard half, repeat. You have a million sorted contacts and search often. What approach is best and how many steps does it take at most? Binary search, about 20 steps.

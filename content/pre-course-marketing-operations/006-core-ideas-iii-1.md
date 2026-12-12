@@ -94,3 +94,11 @@ Why: Relationships dominate. Using mass tactics.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marketing research, Survey, Brand, Packaging).
 Model: What is a focus group? A guided discussion with a small group to explore attitudes. What is response bias in surveys? Answers that do not reflect true views, like social desirability. What is a brand? The name, symbols and associations that distinguish a seller.
+
+Type: explain
+Q: Compare Marketing research and Survey. What is each one, and what is the key difference between them?
+Model: What is a focus group? A guided discussion with a small group to explore attitudes. What is response bias in surveys? Answers that do not reflect true views, like social desirability.
+
+Type: explain
+Q: Compare Brand and Packaging. What is each one, and what is the key difference between them?
+Model: What is a brand? The name, symbols and associations that distinguish a seller. What roles does packaging play? Protects, informs and promotes the product.

@@ -81,3 +81,11 @@ Why: Ninety-five percent VaR is common. Says nothing about losses beyond the thr
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Decision tree, Kelly criterion, Diversification, Black swan).
 Model: What does a decision tree show? Choices, chance events and payoffs, with expected values at each branch. What does the Kelly criterion do? It sizes bets to maximize long-run growth based on edge and odds. Why does diversification reduce risk? Imperfectly correlated assets offset each other's swings.
+
+Type: explain
+Q: Compare Decision tree and Kelly criterion. What is each one, and what is the key difference between them?
+Model: What does a decision tree show? Choices, chance events and payoffs, with expected values at each branch. What does the Kelly criterion do? It sizes bets to maximize long-run growth based on edge and odds.
+
+Type: explain
+Q: Compare Diversification and Black swan. What is each one, and what is the key difference between them?
+Model: Why does diversification reduce risk? Imperfectly correlated assets offset each other's swings. What is a black swan event? A rare, high-impact event that seems predictable only in hindsight.

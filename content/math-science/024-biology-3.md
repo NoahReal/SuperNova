@@ -33,45 +33,53 @@ Symbiosis: Close relationships: mutualism (both benefit), commensalism, parasiti
 ## Questions
 
 Type: short
-Q: Which biology fits this description: Not cells, need a host to replicate, antibiotics don't work on them.
+Q: Not cells, need a host to replicate, antibiotics don't work on them. Which biology is this?
 A: Viruses
 Choices: Biodiversity ; CRISPR
 
 Type: short
-Q: Which biology fits this description: Single-celled, many helpful (gut), some cause disease, treated with antibiotics.
+Q: Single-celled, many helpful (gut), some cause disease, treated with antibiotics. Which biology is this?
 A: Bacteria
 Choices: RNA and protein synthesis ; Homeostasis
 
 Type: short
-Q: Which biology fits this description: White blood cells and antibodies defend the body, vaccines train it.
+Q: White blood cells and antibodies defend the body, vaccines train it. Which biology is this?
 A: Immune system
 Choices: RNA and protein synthesis ; Bacteria
 
 Type: short
-Q: Which biology fits this description: Keeping internal conditions stable, like body temperature.
+Q: Keeping internal conditions stable, like body temperature. Which biology is this?
 A: Homeostasis
 Choices: Prokaryotes vs eukaryotes ; Mendelian inheritance
 
 Type: short
-Q: Which biology fits this description: Living things and their environment interacting.
+Q: Living things and their environment interacting. Which biology is this?
 A: Ecosystem
 Choices: Homeostasis ; CRISPR
 
 Type: short
-Q: Which biology fits this description: Producers (plants) → herbivores → carnivores → decomposers.
+Q: Producers (plants) → herbivores → carnivores → decomposers. Which biology is this?
 A: Food chain / web
 Choices: Bacteria ; Prokaryotes vs eukaryotes
 
 Type: short
-Q: Which biology fits this description: Variety of life, about 8.7 million species estimated, most undescribed.
+Q: Variety of life, about 8.7 million species estimated, most undescribed. Which biology is this?
 A: Biodiversity
 Choices: Cellular respiration ; CRISPR
 
 Type: short
-Q: Which biology fits this description: Close relationships: mutualism (both benefit), commensalism, parasitism.
+Q: Close relationships: mutualism (both benefit), commensalism, parasitism. Which biology is this?
 A: Symbiosis
 Choices: Mendelian inheritance ; Immune system
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Viruses, Bacteria, Immune system, Homeostasis).
 Model: Viruses: Not cells, need a host to replicate, antibiotics don't work on them. Bacteria: Single-celled, many helpful (gut), some cause disease, treated with antibiotics. Immune system: White blood cells and antibodies defend the body, vaccines train it.
+
+Type: explain
+Q: Compare Viruses and Bacteria. What is each one, and what is the key difference between them?
+Model: Viruses: Not cells, need a host to replicate, antibiotics don't work on them. Bacteria: Single-celled, many helpful (gut), some cause disease, treated with antibiotics.
+
+Type: explain
+Q: Compare Immune system and Homeostasis. What is each one, and what is the key difference between them?
+Model: Immune system: White blood cells and antibodies defend the body, vaccines train it. Homeostasis: Keeping internal conditions stable, like body temperature.

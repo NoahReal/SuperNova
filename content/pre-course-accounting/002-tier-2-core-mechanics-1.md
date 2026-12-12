@@ -94,3 +94,11 @@ Why: Inventory costing links cost of goods sold to taxes and profit. Assuming LI
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Adjusting entries, Depreciation, Contribution margin, Fixed vs variable cost).
 Model: Why do we adjust accounts before preparing statements? To record revenue and expenses in the right period so the matching principle holds. Does depreciation provide cash to replace the asset? No, it allocates cost over the useful life, it is a non-cash expense. What is contribution margin per unit? Selling price minus variable cost per unit.
+
+Type: explain
+Q: Compare Adjusting entries and Depreciation. What is each one, and what is the key difference between them?
+Model: Why do we adjust accounts before preparing statements? To record revenue and expenses in the right period so the matching principle holds. Does depreciation provide cash to replace the asset? No, it allocates cost over the useful life, it is a non-cash expense.
+
+Type: explain
+Q: Compare Contribution margin and Fixed vs variable cost. What is each one, and what is the key difference between them?
+Model: What is contribution margin per unit? Selling price minus variable cost per unit. If volume doubles, what happens to total fixed cost and fixed cost per unit? Total fixed cost stays the same within the relevant range, per-unit fixed cost halves.

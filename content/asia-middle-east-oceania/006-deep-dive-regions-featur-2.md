@@ -81,3 +81,11 @@ Why: Dams upstream reduce sediment. Sea level rise threatens it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sri Lanka, Uluru, Pacific islands, Himalayan mountain peaks).
 Model: What is Sri Lanka known for geographically? An island south of India known for tea and spices. What is Uluru? A giant sandstone monolith in central Australia sacred to the Anangu. Why are Pacific island nations at risk? Rising seas threaten low-lying atolls.
+
+Type: explain
+Q: Compare Sri Lanka and Uluru. What is each one, and what is the key difference between them?
+Model: What is Sri Lanka known for geographically? An island south of India known for tea and spices. What is Uluru? A giant sandstone monolith in central Australia sacred to the Anangu.
+
+Type: explain
+Q: Compare Pacific islands and Himalayan mountain peaks. What is each one, and what is the key difference between them?
+Model: Why are Pacific island nations at risk? Rising seas threaten low-lying atolls. Which mountain is the highest above sea level? Mount Everest, about 8,849 metres.

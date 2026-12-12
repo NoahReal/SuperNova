@@ -70,3 +70,11 @@ Why: Example: Bit and beat. Used to train hearing.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Intonation, Sentence stress, Linking, Minimal pairs).
 Model: How does intonation change a statement into a question? Rising intonation at the end. Which words are usually stressed in English sentences? Content words such as nouns and main verbs. What is linking in connected speech? Joining sounds across words, such as pick it up pronounced pi-ki-tup.
+
+Type: explain
+Q: Compare Intonation and Sentence stress. What is each one, and what is the key difference between them?
+Model: How does intonation change a statement into a question? Rising intonation at the end. Which words are usually stressed in English sentences? Content words such as nouns and main verbs.
+
+Type: explain
+Q: Compare Linking and Minimal pairs. What is each one, and what is the key difference between them?
+Model: What is linking in connected speech? Joining sounds across words, such as pick it up pronounced pi-ki-tup. What are minimal pairs? Words that differ by one sound, such as ship and sheep.

@@ -81,3 +81,11 @@ Why: Tools like saliency maps, probing and mechanistic interpretability try to r
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Data augmentation, GPU and parallelism, Training vs inference, Bias in training data).
 Model: What is data augmentation? Creating extra training examples by transforming existing ones, for example by flipping, cropping or rotating images. Why do neural networks run on GPUs? Training is mostly huge matrix multiplications, which GPUs do in parallel across thousands of cores. What is the difference between training and inference? Training updates the weights from data, inference uses the frozen weights to make predictions.
+
+Type: explain
+Q: Compare Data augmentation and GPU and parallelism. What is each one, and what is the key difference between them?
+Model: What is data augmentation? Creating extra training examples by transforming existing ones, for example by flipping, cropping or rotating images. Why do neural networks run on GPUs? Training is mostly huge matrix multiplications, which GPUs do in parallel across thousands of cores.
+
+Type: explain
+Q: Compare Training vs inference and Bias in training data. What is each one, and what is the key difference between them?
+Model: What is the difference between training and inference? Training updates the weights from data, inference uses the frozen weights to make predictions. How do neural networks end up biased? They learn the patterns in their data, including skewed or unfair ones.

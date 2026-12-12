@@ -33,45 +33,53 @@ Survivorship bias in data: Analyzing only the cases that survived a selection pr
 ## Questions
 
 Type: short
-Q: Which scientific reasoning fits this description: Claims that look scientific but lack testability and evidence
+Q: Claims that look scientific but lack testability and evidence. Which scientific reasoning is this?
 A: Pseudoscience
 Choices: Survivorship bias in data ; Statistical significance
 
 Type: short
-Q: Which scientific reasoning fits this description: Evidence from personal stories rather than controlled study
+Q: Evidence from personal stories rather than controlled study. Which scientific reasoning is this?
 A: Anecdotal evidence
 Choices: Sample size ; Survivorship bias in data
 
 Type: short
-Q: Which scientific reasoning fits this description: How common something is in the general population
+Q: How common something is in the general population. Which scientific reasoning is this?
 A: Base rate
 Choices: Sample size ; Law of large numbers
 
 Type: short
-Q: Which scientific reasoning fits this description: Hiding group assignment to prevent bias
+Q: Hiding group assignment to prevent bias. Which scientific reasoning is this?
 A: Blinding
 Choices: Effect size ; Systematic review
 
 Type: short
-Q: Which scientific reasoning fits this description: Defining a concept by how it will be measured
+Q: Defining a concept by how it will be measured. Which scientific reasoning is this?
 A: Operational definition
 Choices: Systematic review ; Placebo effect
 
 Type: short
-Q: Which scientific reasoning fits this description: Reporting only favourable results
+Q: Reporting only favourable results. Which scientific reasoning is this?
 A: Cherry picking data
 Choices: p-value ; Base rate
 
 Type: short
-Q: Which scientific reasoning fits this description: Natural variation between a sample and the population
+Q: Natural variation between a sample and the population. Which scientific reasoning is this?
 A: Sampling error
 Choices: Statistical significance ; Publication bias
 
 Type: short
-Q: Which scientific reasoning fits this description: Analyzing only the cases that survived a selection process
+Q: Analyzing only the cases that survived a selection process. Which scientific reasoning is this?
 A: Survivorship bias in data
 Choices: Base rate ; Blinding
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pseudoscience, Anecdotal evidence, Base rate, Blinding).
 Model: Pseudoscience: Claims that look scientific but lack testability and evidence. Anecdotal evidence: Evidence from personal stories rather than controlled study. Base rate: How common something is in the general population.
+
+Type: explain
+Q: Compare Pseudoscience and Anecdotal evidence. What is each one, and what is the key difference between them?
+Model: Pseudoscience: Claims that look scientific but lack testability and evidence. Anecdotal evidence: Evidence from personal stories rather than controlled study.
+
+Type: explain
+Q: Compare Base rate and Blinding. What is each one, and what is the key difference between them?
+Model: Base rate: How common something is in the general population. Blinding: Hiding group assignment to prevent bias.

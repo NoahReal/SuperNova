@@ -118,3 +118,11 @@ Why: The base has 4 points and each pair makes a triangle with the apex: 4 choos
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cube basics, Painted cube two faces, Painted cube three faces, Painted cube one face).
 Model: How many faces, edges and vertices does a cube have? 6 faces, 12 edges, 8 vertices. A 3 x 3 x 3 cube is painted and cut into 27 small cubes. How many have exactly two painted faces? 12. In the painted 3 x 3 x 3 cube, how many small cubes have three painted faces? 8.
+
+Type: explain
+Q: Compare Cube basics and Painted cube two faces. What is each one, and what is the key difference between them?
+Model: How many faces, edges and vertices does a cube have? 6 faces, 12 edges, 8 vertices. A 3 x 3 x 3 cube is painted and cut into 27 small cubes. How many have exactly two painted faces? 12.
+
+Type: explain
+Q: Compare Painted cube three faces and Painted cube one face. What is each one, and what is the key difference between them?
+Model: In the painted 3 x 3 x 3 cube, how many small cubes have three painted faces? 8. In the painted 3 x 3 x 3 cube, how many small cubes have exactly one painted face? 6.

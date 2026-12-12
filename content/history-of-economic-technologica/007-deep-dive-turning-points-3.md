@@ -92,3 +92,11 @@ Why: It raises productivity potential. Job and regulation concerns remain.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (China's opening, Globalisation, Bitcoin and crypto, Gig economy).
 Model: What did China's reforms from 1978 do? Market reforms and foreign investment drove rapid growth. What drove the globalisation of the 1990s? Falling trade barriers, cheap shipping and information technology. What did Bitcoin introduce in 2009? A decentralised digital currency without a central bank.
+
+Type: explain
+Q: Compare China's opening and Globalisation. What is each one, and what is the key difference between them?
+Model: What did China's reforms from 1978 do? Market reforms and foreign investment drove rapid growth. What drove the globalisation of the 1990s? Falling trade barriers, cheap shipping and information technology.
+
+Type: explain
+Q: Compare Bitcoin and crypto and Gig economy. What is each one, and what is the key difference between them?
+Model: What did Bitcoin introduce in 2009? A decentralised digital currency without a central bank. What is the gig economy? Short-term work arranged through digital platforms.

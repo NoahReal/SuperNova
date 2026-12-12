@@ -91,3 +91,16 @@ Choices: Houston Astros ; Olympic baseball 2020
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1936, World Series (MLB) 1937, World Series (MLB) 1938, World Series (MLB) 1939).
 Model: Who was the winner of World Series (MLB) 1936? New York Yankees. Who was the winner of World Series (MLB) 1937? New York Yankees. Who was the winner of World Series (MLB) 1938? New York Yankees.
+
+Type: explain
+Q: Compare World Series (MLB) 1936 and World Series (MLB) 1937. What is each one, and what is the key difference between them?
+Model: Who was the winner of World Series (MLB) 1936? New York Yankees. Who was the winner of World Series (MLB) 1937? New York Yankees.
+
+Type: explain
+Q: Compare World Series (MLB) 1938 and World Series (MLB) 1939. What is each one, and what is the key difference between them?
+Model: Who was the winner of World Series (MLB) 1938? New York Yankees. Who was the winner of World Series (MLB) 1939? New York Yankees.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: World Series (MLB) 1936 ; World Series (MLB) 1937 ; World Series (MLB) 1938 ; World Series (MLB) 1939 ; World Series (MLB) 1940
+Why: World Series (MLB) 1936: 1936. World Series (MLB) 1937: 1937. World Series (MLB) 1938: 1938. World Series (MLB) 1939: 1939. World Series (MLB) 1940: 1940.

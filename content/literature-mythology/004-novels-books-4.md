@@ -33,45 +33,53 @@ Nineteen Eighty-Four: Winston Smith rebels against Big Brother's totalitarian su
 ## Questions
 
 Type: short
-Q: Which novels & book fits this description: Gregor Samsa wakes up as a giant insect.
+Q: Gregor Samsa wakes up as a giant insect. Which novel or book is this?
 A: The Metamorphosis
 Choices: Ulysses ; One Hundred Years of Solitude
 
 Type: short
-Q: Which novels & book fits this description: One day in Dublin told in experimental stream of consciousness.
+Q: One day in Dublin told in experimental stream of consciousness. Which novel or book is this?
 A: Ulysses
 Choices: The Stranger ; Life of Pi
 
 Type: short
-Q: Which novels & book fits this description: Mysterious millionaire Jay Gatsby chases his lost love Daisy in the Jazz Age.
+Q: Mysterious millionaire Jay Gatsby chases his lost love Daisy in the Jazz Age. Which novel or book is this?
 A: The Great Gatsby
 Choices: The Stranger ; Harry Potter series
 
 Type: short
-Q: Which novels & book fits this description: One day in a London woman's life, told through inner thoughts.
+Q: One day in a London woman's life, told through inner thoughts. Which novel or book is this?
 A: Mrs Dalloway
 Choices: War and Peace ; The Hunger Games
 
 Type: short
-Q: Which novels & book fits this description: A dystopia controlled through pleasure and engineering.
+Q: A dystopia controlled through pleasure and engineering. Which novel or book is this?
 A: Brave New World
 Choices: The Catcher in the Rye ; Gulliver's Travels
 
 Type: short
-Q: Which novels & book fits this description: A family flees the Dust Bowl for California.
+Q: A family flees the Dust Bowl for California. Which novel or book is this?
 A: The Grapes of Wrath
 Choices: Anna Karenina ; Pride and Prejudice
 
 Type: short
-Q: Which novels & book fits this description: Emotionally detached man commits a murder, absurdism.
+Q: Emotionally detached man commits a murder, absurdism. Which novel or book is this?
 A: The Stranger
 Choices: Life of Pi ; Lord of the Flies
 
 Type: short
-Q: Which novels & book fits this description: Winston Smith rebels against Big Brother's totalitarian surveillance state.
+Q: Winston Smith rebels against Big Brother's totalitarian surveillance state. Which novel or book is this?
 A: Nineteen Eighty-Four
 Choices: The Odyssey ; The Iliad
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Metamorphosis, Ulysses, The Great Gatsby, Mrs Dalloway).
 Model: The Metamorphosis: Gregor Samsa wakes up as a giant insect. Ulysses: One day in Dublin told in experimental stream of consciousness. The Great Gatsby: Mysterious millionaire Jay Gatsby chases his lost love Daisy in the Jazz Age.
+
+Type: explain
+Q: Compare The Metamorphosis and Ulysses. What is each one, and what is the key difference between them?
+Model: The Metamorphosis: Gregor Samsa wakes up as a giant insect. Ulysses: One day in Dublin told in experimental stream of consciousness.
+
+Type: explain
+Q: Compare The Great Gatsby and Mrs Dalloway. What is each one, and what is the key difference between them?
+Model: The Great Gatsby: Mysterious millionaire Jay Gatsby chases his lost love Daisy in the Jazz Age. Mrs Dalloway: One day in a London woman's life, told through inner thoughts.

@@ -93,3 +93,11 @@ Why: Greater contrast means faster winds. Arctic warming may weaken and kink it,
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Atmospheric layers, Greenhouse effect, Coriolis effect, Hadley cell).
 Model: What are the atmosphere's layers from the ground up? Troposphere, stratosphere, mesosphere, thermosphere, exosphere. How does the greenhouse effect warm Earth? Gases absorb outgoing infrared and re-radiate some downward. What does the Coriolis effect do? Earth's rotation deflects moving air and water right in the Northern Hemisphere, left in the Southern.
+
+Type: explain
+Q: Compare Atmospheric layers and Greenhouse effect. What is each one, and what is the key difference between them?
+Model: What are the atmosphere's layers from the ground up? Troposphere, stratosphere, mesosphere, thermosphere, exosphere. How does the greenhouse effect warm Earth? Gases absorb outgoing infrared and re-radiate some downward.
+
+Type: explain
+Q: Compare Coriolis effect and Hadley cell. What is each one, and what is the key difference between them?
+Model: What does the Coriolis effect do? Earth's rotation deflects moving air and water right in the Northern Hemisphere, left in the Southern. What is the Hadley cell? Air rises at the equator, flows poleward aloft, sinks near 30 degrees and returns as trade winds.

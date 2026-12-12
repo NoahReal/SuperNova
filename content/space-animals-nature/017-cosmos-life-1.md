@@ -118,3 +118,11 @@ Why: Spring tides occur at new and full moon. Coastline shape modifies range.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Big Bang (deep dive), Black holes, Life cycle of stars, Exoplanets (deep dive)).
 Model: What is the Big Bang theory? The universe expanded from a hot dense state about 13.8 billion years ago. What is a black hole? A region where gravity is so strong that not even light escapes. How do stars die? Small stars become white dwarfs, massive ones explode as supernovae leaving neutron stars or black holes.
+
+Type: explain
+Q: Compare Big Bang (deep dive) and Black holes. What is each one, and what is the key difference between them?
+Model: What is the Big Bang theory? The universe expanded from a hot dense state about 13.8 billion years ago. What is a black hole? A region where gravity is so strong that not even light escapes.
+
+Type: explain
+Q: Compare Life cycle of stars and Exoplanets (deep dive). What is each one, and what is the key difference between them?
+Model: How do stars die? Small stars become white dwarfs, massive ones explode as supernovae leaving neutron stars or black holes. How do we find exoplanets? By watching stars dim as planets pass in front (transit) or wobble from gravitational pull.

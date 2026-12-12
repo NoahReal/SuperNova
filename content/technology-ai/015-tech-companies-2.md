@@ -33,45 +33,53 @@ AMD: CPUs and GPUs; Intel and Nvidia rival.
 ## Questions
 
 Type: short
-Q: Which tech company fits this description: Sam Altman, Elon Musk, Ilya Sutskever, Greg Brockman and others
+Q: Sam Altman, Elon Musk, Ilya Sutskever, Greg Brockman and others. Which tech company is this?
 A: OpenAI
 Choices: Adobe ; Oracle
 
 Type: short
-Q: Which tech company fits this description: Dario Amodei, Daniela Amodei and others
+Q: Dario Amodei, Daniela Amodei and others. Which tech company is this?
 A: Anthropic
 Choices: Uber ; Oracle
 
 Type: short
-Q: Which tech company fits this description: AlphaGo, AlphaFold (protein folding, Nobel 2024).
+Q: AlphaGo, AlphaFold (protein folding, Nobel 2024). Which tech company is this?
 A: Google DeepMind
 Choices: AMD ; ASML
 
 Type: short
-Q: Which tech company fits this description: San Francisco area
+Q: San Francisco area. Which tech company is this?
 A: xAI
 Choices: SpaceX ; Salesforce
 
 Type: short
-Q: Which tech company fits this description: Phones, TVs, memory chips, South Korea's largest firm.
+Q: Phones, TVs, memory chips, South Korea's largest firm. Which tech company is this?
 A: Samsung
 Choices: Alphabet (Google) ; Meta (Facebook)
 
 Type: short
-Q: Which tech company fits this description: Makes most of the world's advanced chips for Apple, Nvidia and AMD.
+Q: Makes most of the world's advanced chips for Apple, Nvidia and AMD. Which tech company is this?
 A: TSMC
 Choices: SpaceX ; Sony
 
 Type: short
-Q: Which tech company fits this description: Pioneer of PC processors, has struggled recently.
+Q: Pioneer of PC processors, has struggled recently. Which tech company is this?
 A: Intel
 Choices: Microsoft ; Broadcom
 
 Type: short
-Q: Which tech company fits this description: CPUs and GPUs, Intel and Nvidia rival.
+Q: CPUs and GPUs, Intel and Nvidia rival. Which tech company is this?
 A: AMD
 Choices: Alibaba ; Uber
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (OpenAI, Anthropic, Google DeepMind, xAI).
 Model: OpenAI: Sam Altman, Elon Musk, Ilya Sutskever, Greg Brockman and others. Anthropic: Dario Amodei, Daniela Amodei and others. Google DeepMind: AlphaGo, AlphaFold (protein folding, Nobel 2024).
+
+Type: explain
+Q: Compare OpenAI and Anthropic. What is each one, and what is the key difference between them?
+Model: OpenAI: Sam Altman, Elon Musk, Ilya Sutskever, Greg Brockman and others. Anthropic: Dario Amodei, Daniela Amodei and others.
+
+Type: explain
+Q: Compare Google DeepMind and xAI. What is each one, and what is the key difference between them?
+Model: Google DeepMind: AlphaGo, AlphaFold (protein folding, Nobel 2024). xAI: San Francisco area.

@@ -118,3 +118,11 @@ Why: Complementary to national courts. Major powers including the US are not mem
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Separation of powers (deep dive), Parliamentary vs presidential, Judicial review, First-past-the-post (deep dive)).
 Model: What is separation of powers? Dividing government into legislative, executive and judicial branches to prevent tyranny. How do parliamentary and presidential systems differ? In parliamentary systems the executive comes from the legislature and can fall by confidence vote. What is judicial review? Courts can strike down laws that violate the constitution, established in Marbury v. Madison (1803).
+
+Type: explain
+Q: Compare Separation of powers (deep dive) and Parliamentary vs presidential. What is each one, and what is the key difference between them?
+Model: What is separation of powers? Dividing government into legislative, executive and judicial branches to prevent tyranny. How do parliamentary and presidential systems differ? In parliamentary systems the executive comes from the legislature and can fall by confidence vote.
+
+Type: explain
+Q: Compare Judicial review and First-past-the-post (deep dive). What is each one, and what is the key difference between them?
+Model: What is judicial review? Courts can strike down laws that violate the constitution, established in Marbury v. Madison (1803). What is first-past-the-post voting? The candidate with the most votes in a district wins.

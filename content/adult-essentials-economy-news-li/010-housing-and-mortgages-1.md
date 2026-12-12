@@ -94,3 +94,11 @@ Why: Ensures resilience to rate rises. It applies to new borrowers, not all rene
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mortgage basics, Amortization, Mortgage term, Down payment).
 Model: What is a mortgage? A loan secured by a property, repaid over time with interest. What is amortization? The total years scheduled to repay a mortgage. What is a mortgage term? The length of time your rate and conditions are locked in, often five years.
+
+Type: explain
+Q: Compare Mortgage basics and Amortization. What is each one, and what is the key difference between them?
+Model: What is a mortgage? A loan secured by a property, repaid over time with interest. What is amortization? The total years scheduled to repay a mortgage.
+
+Type: explain
+Q: Compare Mortgage term and Down payment. What is each one, and what is the key difference between them?
+Model: What is a mortgage term? The length of time your rate and conditions are locked in, often five years. What is the minimum down payment in Canada? Five percent on the first 500,000 and 10 percent on the rest up to 1.5 million.

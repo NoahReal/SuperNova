@@ -94,3 +94,16 @@ Why: A slave elite had no local family ties and depended on the sultan. Janissar
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Abbasid Baghdad, Islamic Golden Age science, Fall of Baghdad, Mamluk Egypt).
 Model: Why was Abbasid Baghdad a center of learning? Caliphs funded translation of Greek, Persian and Indian works and paper made books cheap. Name contributions of Al-Khwarizmi and Ibn al-Haytham. Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics. What happened in 1258? The Mongols under Hulagu sacked Baghdad and ended the Abbasid Caliphate.
+
+Type: explain
+Q: Compare Abbasid Baghdad and Islamic Golden Age science. What is each one, and what is the key difference between them?
+Model: Why was Abbasid Baghdad a center of learning? Caliphs funded translation of Greek, Persian and Indian works and paper made books cheap. Name contributions of Al-Khwarizmi and Ibn al-Haytham. Al-Khwarizmi's algebra and algorithms, Ibn al-Haytham's experimental optics.
+
+Type: explain
+Q: Compare Fall of Baghdad and Mamluk Egypt. What is each one, and what is the key difference between them?
+Model: What happened in 1258? The Mongols under Hulagu sacked Baghdad and ended the Abbasid Caliphate. Who were the Mamluks? Slave soldiers who seized power in Egypt in 1250 and ruled until 1517, they stopped the Mongols at Ain Jalut.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Mamluk Egypt ; Fall of Baghdad ; Ottoman rise
+Why: Mamluk Egypt: 1250. Fall of Baghdad: 1258. Ottoman rise: 1453.

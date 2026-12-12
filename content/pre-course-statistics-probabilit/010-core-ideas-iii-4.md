@@ -95,3 +95,11 @@ Why: Large samples make small effects significant. Using p alone.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Confounding, Observational study, Bias types, Ethics).
 Model: What is a confounding variable? A third factor related to both cause and effect. Why can observational studies mislead? Groups may differ in other ways. What is nonresponse bias? Bias when those who respond differ from those who do not.
+
+Type: explain
+Q: Compare Confounding and Observational study. What is each one, and what is the key difference between them?
+Model: What is a confounding variable? A third factor related to both cause and effect. Why can observational studies mislead? Groups may differ in other ways.
+
+Type: explain
+Q: Compare Bias types and Ethics. What is each one, and what is the key difference between them?
+Model: What is nonresponse bias? Bias when those who respond differ from those who do not. Why is data ethics important? Misuse can mislead or harm.

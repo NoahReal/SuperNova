@@ -106,3 +106,11 @@ Why: It's an abugida. Reading needs context.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Phoenician alphabet, Greek vowels, Runes, Ogham).
 Model: Why is the Phoenician alphabet important? It's the ancestor of Greek, Latin and Arabic scripts. What did Greeks add to the alphabet? Vowel letters. What are runes? The alphabet used by early Germanic peoples.
+
+Type: explain
+Q: Compare Phoenician alphabet and Greek vowels. What is each one, and what is the key difference between them?
+Model: Why is the Phoenician alphabet important? It's the ancestor of Greek, Latin and Arabic scripts. What did Greeks add to the alphabet? Vowel letters.
+
+Type: explain
+Q: Compare Runes and Ogham. What is each one, and what is the key difference between them?
+Model: What are runes? The alphabet used by early Germanic peoples. What is Ogham? An early Irish script made of lines on a stem.

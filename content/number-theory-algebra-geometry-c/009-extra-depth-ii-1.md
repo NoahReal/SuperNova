@@ -118,3 +118,11 @@ Why: It extends the rule for 3. Using last two digits.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prime, Composite, FTA, GCD).
 Model: What is a prime number? A number greater than 1 with only two factors, 1 and itself. What is a composite number? A number with more than two factors. What does the fundamental theorem of arithmetic say? Every integer above 1 factors uniquely into primes.
+
+Type: explain
+Q: Compare Prime and Composite. What is each one, and what is the key difference between them?
+Model: What is a prime number? A number greater than 1 with only two factors, 1 and itself. What is a composite number? A number with more than two factors.
+
+Type: explain
+Q: Compare FTA and GCD. What is each one, and what is the key difference between them?
+Model: What does the fundamental theorem of arithmetic say? Every integer above 1 factors uniquely into primes. How do you find the GCD? Use prime factors or the Euclidean algorithm.

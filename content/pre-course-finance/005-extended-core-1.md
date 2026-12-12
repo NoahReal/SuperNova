@@ -106,3 +106,11 @@ Why: It offers low-cost diversification. Thinking it always tracks perfectly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Finance, Stocks, Bonds, Coupon).
 Model: What does finance study? How people and firms raise, invest and manage money over time under risk. What does owning a stock represent? A share of ownership in a company. What is a bond? A loan to a government or company that pays interest and returns principal.
+
+Type: explain
+Q: Compare Finance and Stocks. What is each one, and what is the key difference between them?
+Model: What does finance study? How people and firms raise, invest and manage money over time under risk. What does owning a stock represent? A share of ownership in a company.
+
+Type: explain
+Q: Compare Bonds and Coupon. What is each one, and what is the key difference between them?
+Model: What is a bond? A loan to a government or company that pays interest and returns principal. What is a bond coupon? The periodic interest payment.

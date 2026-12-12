@@ -105,3 +105,11 @@ Why: High yield. Safe.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Due diligence, Merger model, Accretive, Hostile takeover).
 Model: What is due diligence? Investigating a target before a deal. What does a merger model test? EPS accretion or dilution after a deal. What is accretive? A deal raising acquirer EPS.
+
+Type: explain
+Q: Compare Due diligence and Merger model. What is each one, and what is the key difference between them?
+Model: What is due diligence? Investigating a target before a deal. What does a merger model test? EPS accretion or dilution after a deal.
+
+Type: explain
+Q: Compare Accretive and Hostile takeover. What is each one, and what is the key difference between them?
+Model: What is accretive? A deal raising acquirer EPS. What is a hostile takeover? An offer made without board approval.

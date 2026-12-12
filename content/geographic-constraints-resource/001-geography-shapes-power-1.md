@@ -106,3 +106,11 @@ Why: Investing abroad avoids overheating the domestic economy. Poor governance o
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Navigable rivers, Landlocked penalty, Mountains and unity, Russia's open plains).
 Model: Why were countries with navigable rivers and natural harbours richer historically? Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply. Why do landlocked countries tend to be poorer? They depend on neighbours for port access and face higher transport costs and border delays. Why do mountainous regions fragment into many small polities? Mountains block movement and communication, so valleys develop separate cultures and rule.
+
+Type: explain
+Q: Compare Navigable rivers and Landlocked penalty. What is each one, and what is the key difference between them?
+Model: Why were countries with navigable rivers and natural harbours richer historically? Water transport is far cheaper than land transport, so rivers and ports connect markets cheaply. Why do landlocked countries tend to be poorer? They depend on neighbours for port access and face higher transport costs and border delays.
+
+Type: explain
+Q: Compare Mountains and unity and Russia's open plains. What is each one, and what is the key difference between them?
+Model: Why do mountainous regions fragment into many small polities? Mountains block movement and communication, so valleys develop separate cultures and rule. Why has Russia historically sought buffer territory? The North European Plain offers no natural barrier against invasion from the west.

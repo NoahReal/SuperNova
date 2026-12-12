@@ -68,3 +68,11 @@ Choices: Pace yourself, pause instead of rushing, project clearly, and anchor on
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (False dilemma (false dichotomy) (core), Appeal to authority vs. expertise, Active listening (core), Clear writing rule).
 Model: Explain: False dilemma (false dichotomy). Presenting only two extreme choices when viable middle grounds or alternatives exist. Explain: Appeal to authority vs. expertise. Citing a real domain expert is helpful, citing fame or irrelevant authority isn't proof. Explain: Active listening. Focusing on understanding the other person's point before planning your rebuttal.
+
+Type: explain
+Q: Compare False dilemma (false dichotomy) (core) and Appeal to authority vs. expertise. What is each one, and what is the key difference between them?
+Model: Explain: False dilemma (false dichotomy). Presenting only two extreme choices when viable middle grounds or alternatives exist. Explain: Appeal to authority vs. expertise. Citing a real domain expert is helpful, citing fame or irrelevant authority isn't proof.
+
+Type: explain
+Q: Compare Active listening (core) and Clear writing rule. What is each one, and what is the key difference between them?
+Model: Explain: Active listening. Focusing on understanding the other person's point before planning your rebuttal. Explain: Clear writing rule. Lead with the main point, use concrete verbs and plain words, and cut unnecessary fluff.

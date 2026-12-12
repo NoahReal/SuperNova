@@ -32,35 +32,43 @@ Winnipeg: Manitoba's capital at the junction of the Red and Assiniboine rivers.
 ## Questions
 
 Type: short
-Q: Which city fits this description: Canada's largest city and financial centre, one of the most multicultural cities on Earth.
+Q: Canada's largest city and financial centre, one of the most multicultural cities on Earth. Which city is this?
 A: Toronto
 Choices: Kitchener-Waterloo ; San Antonio
 
 Type: short
-Q: Which city fits this description: Quebec's largest city and one of the world's biggest French-speaking cities.
+Q: Quebec's largest city and one of the world's biggest French-speaking cities. Which city is this?
 A: Montreal
 Choices: Hamilton ; Minneapolis
 
 Type: short
-Q: Which city fits this description: Pacific port city between mountains and ocean, regularly ranked among the most liveable.
+Q: Pacific port city between mountains and ocean, regularly ranked among the most liveable. Which city is this?
 A: Vancouver
 Choices: Miami ; Chicago
 
 Type: short
-Q: Which city fits this description: Alberta's capital and the gateway to the north, with one of the largest malls in North America.
+Q: Alberta's capital and the gateway to the north, with one of the largest malls in North America. Which city is this?
 A: Edmonton
 Choices: Ottawa ; Saskatoon
 
 Type: short
-Q: Which city fits this description: Walled old city, the cradle of French North America, founded in 1608.
+Q: Walled old city, the cradle of French North America, founded in 1608. Which city is this?
 A: Quebec City
 Choices: Vancouver ; St. John's
 
 Type: short
-Q: Which city fits this description: Manitoba's capital at the junction of the Red and Assiniboine rivers.
+Q: Manitoba's capital at the junction of the Red and Assiniboine rivers. Which city is this?
 A: Winnipeg
 Choices: Honolulu ; Los Angeles
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Toronto, Montreal, Vancouver, Calgary).
 Model: Toronto: Canada's largest city and financial centre, one of the most multicultural cities on Earth. Montreal: Quebec's largest city and one of the world's biggest French-speaking cities. Vancouver: Pacific port city between mountains and ocean, regularly ranked among the most liveable.
+
+Type: explain
+Q: Compare Toronto and Montreal. What is each one, and what is the key difference between them?
+Model: Toronto: Canada's largest city and financial centre, one of the most multicultural cities on Earth. Montreal: Quebec's largest city and one of the world's biggest French-speaking cities.
+
+Type: explain
+Q: Compare Vancouver and Calgary. What is each one, and what is the key difference between them?
+Model: Vancouver: Pacific port city between mountains and ocean, regularly ranked among the most liveable. Calgary: Alberta's oil and business hub, host of the Calgary Stampede.

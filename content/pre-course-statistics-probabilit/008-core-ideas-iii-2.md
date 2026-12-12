@@ -119,3 +119,11 @@ Why: It uses sample mean and standard error. Using it for two groups.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Standard normal, Probability rules, Binomial, Expected value).
 Model: What is the standard normal distribution? A normal with mean 0 and standard deviation 1. What is the addition rule? P(A or B) = P(A) + P(B) minus P(A and B). What conditions define a binomial setting? Fixed trials, two outcomes, constant probability and independence.
+
+Type: explain
+Q: Compare Standard normal and Probability rules. What is each one, and what is the key difference between them?
+Model: What is the standard normal distribution? A normal with mean 0 and standard deviation 1. What is the addition rule? P(A or B) = P(A) + P(B) minus P(A and B).
+
+Type: explain
+Q: Compare Binomial and Expected value. What is each one, and what is the key difference between them?
+Model: What conditions define a binomial setting? Fixed trials, two outcomes, constant probability and independence. How do you compute expected value of a discrete variable? Sum each value times its probability.

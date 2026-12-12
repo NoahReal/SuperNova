@@ -69,3 +69,11 @@ Why: Mining nodules is regulated by license. Environmental risks and disputes sl
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Flag state jurisdiction, Antarctic Treaty, Continental shelf, Deep seabed mining).
 Model: Who regulates a ship at sea? The flag state has primary jurisdiction over the ship. What does the Antarctic Treaty do? It reserves Antarctica for peaceful science, bans military use and freezes territorial claims. What is the extended continental shelf? Seabed beyond 200 nm that a state can claim if it is a natural prolongation of its land.
+
+Type: explain
+Q: Compare Flag state jurisdiction and Antarctic Treaty. What is each one, and what is the key difference between them?
+Model: Who regulates a ship at sea? The flag state has primary jurisdiction over the ship. What does the Antarctic Treaty do? It reserves Antarctica for peaceful science, bans military use and freezes territorial claims.
+
+Type: explain
+Q: Compare Continental shelf and Deep seabed mining. What is each one, and what is the key difference between them?
+Model: What is the extended continental shelf? Seabed beyond 200 nm that a state can claim if it is a natural prolongation of its land. Who governs deep seabed minerals? The International Seabed Authority manages them as the common heritage of humankind.

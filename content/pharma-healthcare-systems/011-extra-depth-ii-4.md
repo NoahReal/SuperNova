@@ -118,3 +118,11 @@ Why: Outbreaks. Cure.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Capitation, Value-based, PBM, Formulary).
 Model: What is capitation? Paying a fixed amount per patient. What is value-based care? Paying for outcomes not volume. What do pharmacy benefit managers do? Negotiate drug prices for insurers.
+
+Type: explain
+Q: Compare Capitation and Value-based. What is each one, and what is the key difference between them?
+Model: What is capitation? Paying a fixed amount per patient. What is value-based care? Paying for outcomes not volume.
+
+Type: explain
+Q: Compare PBM and Formulary. What is each one, and what is the key difference between them?
+Model: What do pharmacy benefit managers do? Negotiate drug prices for insurers. What is a formulary? A list of covered drugs.

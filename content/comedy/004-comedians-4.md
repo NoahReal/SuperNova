@@ -33,45 +33,53 @@ Dave Chappelle: Chappelle's Show; controversial specials.
 ## Questions
 
 Type: short
-Q: Which comedian fits this description: SCTV, Schitt's Creek swept the 2020 Emmys.
+Q: SCTV, Schitt's Creek swept the 2020 Emmys. Which comedian is this?
 A: Catherine O'Hara and Eugene Levy
 Choices: Rowan Atkinson ; Mel Brooks
 
 Type: short
-Q: Which comedian fits this description: This Hour Has 22 Minutes, the "rant."
+Q: This Hour Has 22 Minutes, the "rant." Which comedian is this?
 A: Rick Mercer
 Choices: Chris Rock ; Hannah Gadsby
 
 Type: short
-Q: Which comedian fits this description: Among the first stand-ups to blow up on YouTube.
+Q: Among the first stand-ups to blow up on YouTube. Which comedian is this?
 A: Russell Peters
 Choices: Catherine O'Hara and Eugene Levy ; Steve Martin
 
 Type: short
-Q: Which comedian fits this description: SNL "Weekend Update", the moth joke.
+Q: SNL "Weekend Update", the moth joke. Which comedian is this?
 A: Norm Macdonald
 Choices: Russell Peters ; Ricky Gervais
 
 Type: short
-Q: Which comedian fits this description: Superbad, Pineapple Express.
+Q: Superbad, Pineapple Express. Which comedian is this?
 A: Seth Rogen
 Choices: Dan Aykroyd ; Ricky Gervais
 
 Type: short
-Q: Which comedian fits this description: The Office (UK), Golden Globes host.
+Q: The Office (UK), Golden Globes host. Which comedian is this?
 A: Ricky Gervais
 Choices: Laurel and Hardy ; Eddie Murphy
 
 Type: short
-Q: Which comedian fits this description: Bring the Pain, Everybody Hates Chris.
+Q: Bring the Pain, Everybody Hates Chris. Which comedian is this?
 A: Chris Rock
 Choices: Rick Mercer ; The Marx Brothers
 
 Type: short
-Q: Which comedian fits this description: Chappelle's Show, controversial specials.
+Q: Chappelle's Show, controversial specials. Which comedian is this?
 A: Dave Chappelle
 Choices: Steve Martin ; Jim Carrey
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Catherine O'Hara and Eugene Levy, Rick Mercer, Russell Peters, Norm Macdonald).
 Model: Catherine O'Hara and Eugene Levy: SCTV, Schitt's Creek swept the 2020 Emmys. Rick Mercer: This Hour Has 22 Minutes, the "rant.". Russell Peters: Among the first stand-ups to blow up on YouTube.
+
+Type: explain
+Q: Compare Catherine O'Hara and Eugene Levy and Rick Mercer. What is each one, and what is the key difference between them?
+Model: Catherine O'Hara and Eugene Levy: SCTV, Schitt's Creek swept the 2020 Emmys. Rick Mercer: This Hour Has 22 Minutes, the "rant.".
+
+Type: explain
+Q: Compare Russell Peters and Norm Macdonald. What is each one, and what is the key difference between them?
+Model: Russell Peters: Among the first stand-ups to blow up on YouTube. Norm Macdonald: SNL "Weekend Update", the moth joke.

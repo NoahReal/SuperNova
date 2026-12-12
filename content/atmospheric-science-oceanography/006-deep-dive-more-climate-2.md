@@ -104,3 +104,11 @@ Why: The effect depends on type and height. Largest uncertainty in sensitivity.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hurricanes, Monsoon, Ozone layer, Climate vs weather).
 Model: What conditions let hurricanes form? Warm ocean water, moist air and low wind shear. What causes a monsoon? Seasonal temperature differences between land and sea reverse wind direction. Why does the ozone layer matter? It absorbs most harmful ultraviolet radiation.
+
+Type: explain
+Q: Compare Hurricanes and Monsoon. What is each one, and what is the key difference between them?
+Model: What conditions let hurricanes form? Warm ocean water, moist air and low wind shear. What causes a monsoon? Seasonal temperature differences between land and sea reverse wind direction.
+
+Type: explain
+Q: Compare Ozone layer and Climate vs weather. What is each one, and what is the key difference between them?
+Model: Why does the ozone layer matter? It absorbs most harmful ultraviolet radiation. What is the difference between climate and weather? Weather is short-term conditions, climate is the long-term average.

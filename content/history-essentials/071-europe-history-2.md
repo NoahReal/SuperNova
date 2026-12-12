@@ -33,45 +33,53 @@ Fall of Constantinople: Ottomans conquered the Byzantine capital.
 ## Questions
 
 Type: short
-Q: Which europe history fits this description: Split between Catholic and Orthodox churches.
+Q: Split between Catholic and Orthodox churches. Which moment in European history is this?
 A: Great Schism
 Choices: Brexit ; Thirty Years' War
 
 Type: short
-Q: Which europe history fits this description: Normans took England.
+Q: Normans took England. Which moment in European history is this?
 A: Norman Conquest
 Choices: Rome (Republic and Empire) ; Treaty of Versailles
 
 Type: short
-Q: Which europe history fits this description: Wars over the Holy Land.
+Q: Wars over the Holy Land. Which moment in European history is this?
 A: Crusades
 Choices: Berlin Airlift ; Italian and German unification
 
 Type: short
-Q: Which europe history fits this description: Limited English royal power.
+Q: Limited English royal power. Which moment in European history is this?
 A: Magna Carta
 Choices: Treaty of Rome ; Thirty Years' War
 
 Type: short
-Q: Which europe history fits this description: England vs France.
+Q: England vs France. Which moment in European history is this?
 A: Hundred Years' War
 Choices: Napoleonic Empire ; German reunification
 
 Type: short
-Q: Which europe history fits this description: Killed 30-50% of Europe.
+Q: Killed 30-50% of Europe. Which moment in European history is this?
 A: Black Death
 Choices: Revolutions of 1848 ; Magna Carta
 
 Type: short
-Q: Which europe history fits this description: Italian-led revival of art and learning.
+Q: Italian-led revival of art and learning. Which moment in European history is this?
 A: Renaissance
 Choices: World War II ; Norman Conquest
 
 Type: short
-Q: Which europe history fits this description: Ottomans conquered the Byzantine capital.
+Q: Ottomans conquered the Byzantine capital. Which moment in European history is this?
 A: Fall of Constantinople
 Choices: Thirty Years' War ; Russian Revolution
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Schism, Norman Conquest, Crusades, Magna Carta).
 Model: Great Schism: Split between Catholic and Orthodox churches. Norman Conquest: Normans took England. Crusades: Wars over the Holy Land.
+
+Type: explain
+Q: Compare Great Schism and Norman Conquest. What is each one, and what is the key difference between them?
+Model: Great Schism: Split between Catholic and Orthodox churches. Norman Conquest: Normans took England.
+
+Type: explain
+Q: Compare Crusades and Magna Carta. What is each one, and what is the key difference between them?
+Model: Crusades: Wars over the Holy Land. Magna Carta: Limited English royal power.

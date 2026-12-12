@@ -93,3 +93,11 @@ Why: Escape velocity exceeds light speed. Hawking radiation lets them slowly eva
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stellar fusion, Main sequence, HR diagram, Stellar death).
 Model: What powers the Sun? Hydrogen fusing into helium in its core. What is the main sequence? The stage when stars fuse hydrogen, with mass setting their position. What does the Hertzsprung-Russell diagram plot? Stellar luminosity versus temperature.
+
+Type: explain
+Q: Compare Stellar fusion and Main sequence. What is each one, and what is the key difference between them?
+Model: What powers the Sun? Hydrogen fusing into helium in its core. What is the main sequence? The stage when stars fuse hydrogen, with mass setting their position.
+
+Type: explain
+Q: Compare HR diagram and Stellar death. What is each one, and what is the key difference between them?
+Model: What does the Hertzsprung-Russell diagram plot? Stellar luminosity versus temperature. How does a star's mass decide its end? Low mass becomes a white dwarf, high mass explodes as a supernova, leaving a neutron star or black hole.

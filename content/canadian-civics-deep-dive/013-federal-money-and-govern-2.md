@@ -93,3 +93,11 @@ Why: Used by Pierre Trudeau. Replaced by the Emergencies Act.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lobbying, Federal debt, Federal tax sources, Crown prerogative).
 Model: What does the Lobbying Act require? Lobbyists must register their activities. What is the difference between deficit and debt? Deficit is one year's shortfall, debt is the accumulated total. What are the largest federal revenue sources? Personal income tax, corporate tax and GST.
+
+Type: explain
+Q: Compare Lobbying and Federal debt. What is each one, and what is the key difference between them?
+Model: What does the Lobbying Act require? Lobbyists must register their activities. What is the difference between deficit and debt? Deficit is one year's shortfall, debt is the accumulated total.
+
+Type: explain
+Q: Compare Federal tax sources and Crown prerogative. What is each one, and what is the key difference between them?
+Model: What are the largest federal revenue sources? Personal income tax, corporate tax and GST. What is the royal prerogative? Executive powers like declaring war and signing treaties held by the Crown and used by ministers.

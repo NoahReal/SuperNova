@@ -74,3 +74,11 @@ Choices: Summa Theologica ; Zohar
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Masnavi, Ihya Ulum al-Din, Zohar, Guide for the Perplexed).
 Model: Which work is this: About 25,000 couplets, opens with the song of the reed. Masnavi. Which work is this: The Revival of the Religious Sciences, 40 books. Ihya Ulum al-Din. Which work is this: Foundation of Kabbalah. Zohar.
+
+Type: explain
+Q: Compare Masnavi and Ihya Ulum al-Din. What is each one, and what is the key difference between them?
+Model: Which work is this: About 25,000 couplets, opens with the song of the reed. Masnavi. Which work is this: The Revival of the Religious Sciences, 40 books. Ihya Ulum al-Din.
+
+Type: explain
+Q: Compare Zohar and Guide for the Perplexed. What is each one, and what is the key difference between them?
+Model: Which work is this: Foundation of Kabbalah. Zohar. Which work is this: Negative theology, prophecy, reasons for the commandments. Guide for the Perplexed.

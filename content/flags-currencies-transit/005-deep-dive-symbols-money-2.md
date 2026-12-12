@@ -105,3 +105,11 @@ Why: It could improve payments. Privacy concerns arise.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Canadian dollar, Reserve currency, Pegged exchange rate, Floating rates).
 Model: What is Canada's currency nicknamed? The loonie, from the loon on the one-dollar coin. What is a reserve currency? A currency held by central banks for international trade and reserves. What is a currency peg? A government fixes its currency to another.
+
+Type: explain
+Q: Compare Canadian dollar and Reserve currency. What is each one, and what is the key difference between them?
+Model: What is Canada's currency nicknamed? The loonie, from the loon on the one-dollar coin. What is a reserve currency? A currency held by central banks for international trade and reserves.
+
+Type: explain
+Q: Compare Pegged exchange rate and Floating rates. What is each one, and what is the key difference between them?
+Model: What is a currency peg? A government fixes its currency to another. What is a floating exchange rate? The currency's value is set by market supply and demand.

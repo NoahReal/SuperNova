@@ -106,3 +106,11 @@ Why: Example: A disinterested judge, an uninterested audience. The distinction i
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Affect vs effect, Imply vs infer, Fewer vs less, Complement vs compliment).
 Model: Which word is usually the verb meaning to influence: affect or effect? Affect. What is the difference between imply and infer? The speaker implies, the listener infers. When do you use fewer rather than less? Fewer with countable nouns, less with uncountable ones.
+
+Type: explain
+Q: Compare Affect vs effect and Imply vs infer. What is each one, and what is the key difference between them?
+Model: Which word is usually the verb meaning to influence: affect or effect? Affect. What is the difference between imply and infer? The speaker implies, the listener infers.
+
+Type: explain
+Q: Compare Fewer vs less and Complement vs compliment. What is each one, and what is the key difference between them?
+Model: When do you use fewer rather than less? Fewer with countable nouns, less with uncountable ones. What is the difference between complement and compliment? Complement completes or goes well with, compliment is praise.

@@ -97,3 +97,11 @@ Why: Port Louis sits on an island, on a coast, as a major port and as a national
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bulawayo, Maputo, Antananarivo, Port Louis).
 Model: Where is Bulawayo, and what is it best known for? Zimbabwe. A city of grand colonial buildings near Matobo hills. Where is Maputo, and what is it best known for? Mozambique. An Art Deco Indian Ocean capital. Where is Antananarivo, and what is it best known for? Madagascar. A hillside capital on an island with unique wildlife.
+
+Type: explain
+Q: Compare Bulawayo and Maputo. What is each one, and what is the key difference between them?
+Model: Where is Bulawayo, and what is it best known for? Zimbabwe. A city of grand colonial buildings near Matobo hills. Where is Maputo, and what is it best known for? Mozambique. An Art Deco Indian Ocean capital.
+
+Type: explain
+Q: Compare Antananarivo and Port Louis. What is each one, and what is the key difference between them?
+Model: Where is Antananarivo, and what is it best known for? Madagascar. A hillside capital on an island with unique wildlife. Where is Port Louis, and what is it best known for? Mauritius. A harbour capital in an island nation.

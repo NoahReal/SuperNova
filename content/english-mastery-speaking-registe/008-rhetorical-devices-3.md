@@ -117,3 +117,11 @@ Why: Example: A solemn speech ending with a joke about lunch. Often unintentiona
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Personification, Paradox, Ethos pathos logos, Zeugma).
 Model: What is personification? Giving human qualities to non-human things. What is a paradox? A statement that seems contradictory but may be true. What are ethos, pathos and logos? Aristotle's three appeals: credibility, emotion and logic.
+
+Type: explain
+Q: Compare Personification and Paradox. What is each one, and what is the key difference between them?
+Model: What is personification? Giving human qualities to non-human things. What is a paradox? A statement that seems contradictory but may be true.
+
+Type: explain
+Q: Compare Ethos pathos logos and Zeugma. What is each one, and what is the key difference between them?
+Model: What are ethos, pathos and logos? Aristotle's three appeals: credibility, emotion and logic. What is zeugma (ZOOG-muh)? One word applied to two others in different senses.

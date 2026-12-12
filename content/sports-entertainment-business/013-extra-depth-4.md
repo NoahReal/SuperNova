@@ -81,3 +81,11 @@ Why: It raises integrity concerns. Assuming no effect.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gaming, IP, Esports, Olympics economics).
 Model: How do games earn revenue? Sales, subscriptions and in-game purchases. Why is intellectual property valuable in entertainment? Characters and stories can be licensed across many products. What is esports? Organized competitive video gaming.
+
+Type: explain
+Q: Compare Gaming and IP. What is each one, and what is the key difference between them?
+Model: How do games earn revenue? Sales, subscriptions and in-game purchases. Why is intellectual property valuable in entertainment? Characters and stories can be licensed across many products.
+
+Type: explain
+Q: Compare Esports and Olympics economics. What is each one, and what is the key difference between them?
+Model: What is esports? Organized competitive video gaming. Why do host cities often lose money? Costs of venues exceed revenue.

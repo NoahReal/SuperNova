@@ -93,3 +93,11 @@ Why: Safe practice. Relying on search results.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Risk factors, Prevention levels, Evidence quality, Mental health).
 Model: What is a risk factor? Something that raises the chance of a disease. What are primary, secondary and tertiary prevention? Prevent disease, detect early and reduce harm from existing disease. Why trust randomised trials over anecdotes? They reduce bias and confounding.
+
+Type: explain
+Q: Compare Risk factors and Prevention levels. What is each one, and what is the key difference between them?
+Model: What is a risk factor? Something that raises the chance of a disease. What are primary, secondary and tertiary prevention? Prevent disease, detect early and reduce harm from existing disease.
+
+Type: explain
+Q: Compare Evidence quality and Mental health. What is each one, and what is the key difference between them?
+Model: Why trust randomised trials over anecdotes? They reduce bias and confounding. Why is mental health part of health? It affects function, relationships and physical health.

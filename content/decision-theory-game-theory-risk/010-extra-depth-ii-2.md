@@ -117,3 +117,11 @@ Why: Kahneman and Tversky developed it. Assuming utility of wealth only.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Signalling, Screening, Commitment, Tragedy of commons).
 Model: What is signalling? An action showing hidden quality, like a degree. What is screening? Uninformed parties designing tests to reveal information. Why can limiting your options help? It makes threats and promises credible.
+
+Type: explain
+Q: Compare Signalling and Screening. What is each one, and what is the key difference between them?
+Model: What is signalling? An action showing hidden quality, like a degree. What is screening? Uninformed parties designing tests to reveal information.
+
+Type: explain
+Q: Compare Commitment and Tragedy of commons. What is each one, and what is the key difference between them?
+Model: Why can limiting your options help? It makes threats and promises credible. What is the tragedy of the commons? Shared resources get overused when individuals act in self-interest.

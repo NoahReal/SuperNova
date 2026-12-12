@@ -117,3 +117,11 @@ Why: Say the order aloud as a chain, each name leading to the next. Canada count
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (PM number 9, PM number 10, PM number 11, PM number 12).
 Model: Who was Canada's 9th prime minister? Arthur Meighen. Who was Canada's 10th prime minister? William Lyon Mackenzie King. Who was Canada's 11th prime minister? R. B. Bennett.
+
+Type: explain
+Q: Compare PM number 9 and PM number 10. What is each one, and what is the key difference between them?
+Model: Who was Canada's 9th prime minister? Arthur Meighen. Who was Canada's 10th prime minister? William Lyon Mackenzie King.
+
+Type: explain
+Q: Compare PM number 11 and PM number 12. What is each one, and what is the key difference between them?
+Model: Who was Canada's 11th prime minister? R. B. Bennett. Who was Canada's 12th prime minister? Louis St. Laurent.

@@ -106,3 +106,11 @@ Why: Explains risk misjudgements in news and finance. Assuming vivid events are 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Operant conditioning, Confirmation bias, Working memory limits, Spacing effect).
 Model: How do reinforcement and punishment differ? Reinforcement increases a behaviour and punishment decreases it. What is confirmation bias? Favouring evidence that fits what you already believe. Roughly how many chunks can working memory hold? About four, possibly seven according to older estimates.
+
+Type: explain
+Q: Compare Operant conditioning and Confirmation bias. What is each one, and what is the key difference between them?
+Model: How do reinforcement and punishment differ? Reinforcement increases a behaviour and punishment decreases it. What is confirmation bias? Favouring evidence that fits what you already believe.
+
+Type: explain
+Q: Compare Working memory limits and Spacing effect. What is each one, and what is the key difference between them?
+Model: Roughly how many chunks can working memory hold? About four, possibly seven according to older estimates. Why is spaced practice better than cramming? Retrieval after forgetting strengthens memory more than massed repetition.

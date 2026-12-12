@@ -81,3 +81,11 @@ Why: Early cost estimates are often too low to win approval. Reference class for
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (HVDC, Interconnection queues, Capacity markets, Texas ERCOT).
 Model: When is HVDC better than AC? For very long distances and undersea links, where it has lower losses and avoids reactive power. Why are interconnection queues a bottleneck? Projects wait years for grid studies and upgrades, delaying new generation. What is a capacity market? A market paying generators to be available in future years to ensure reliability.
+
+Type: explain
+Q: Compare HVDC and Interconnection queues. What is each one, and what is the key difference between them?
+Model: When is HVDC better than AC? For very long distances and undersea links, where it has lower losses and avoids reactive power. Why are interconnection queues a bottleneck? Projects wait years for grid studies and upgrades, delaying new generation.
+
+Type: explain
+Q: Compare Capacity markets and Texas ERCOT. What is each one, and what is the key difference between them?
+Model: What is a capacity market? A market paying generators to be available in future years to ensure reliability. Why did the Texas grid fail in February 2021? Extreme cold froze gas supply and plants, and the isolated grid could not import enough power.

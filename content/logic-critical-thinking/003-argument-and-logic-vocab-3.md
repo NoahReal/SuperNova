@@ -33,45 +33,53 @@ De Morgan's laws: Rules for negating conjunctions and disjunctions: not(A and B)
 ## Questions
 
 Type: short
-Q: Which item fits this description: A statement that is true in every possible case
+Q: A statement that is true in every possible case. Which thing is this?
 A: Tautology
 Choices: Biconditional ; Counterexample
 
 Type: short
-Q: Which item fits this description: A statement that is false in every possible case
+Q: A statement that is false in every possible case. Which thing is this?
 A: Contradiction
 Choices: Deductive argument ; Soundness versus validity
 
 Type: short
-Q: Which item fits this description: Something that must be true for another thing to be true
+Q: Something that must be true for another thing to be true. Which thing is this?
 A: Necessary condition
 Choices: Counterexample ; Argument
 
 Type: short
-Q: Which item fits this description: Being a square is sufficient for being a rectangle
+Q: Being a square is sufficient for being a rectangle. Which thing is this?
 A: Sufficient condition
 Choices: Disjunction ; Contradiction
 
 Type: short
-Q: Which item fits this description: A statement cannot be both true and false in the same way at once
+Q: A statement cannot be both true and false in the same way at once. Which thing is this?
 A: Law of non-contradiction
 Choices: Counterexample ; Hitchens's razor
 
 Type: short
-Q: Which item fits this description: Every statement is either true or false
+Q: Every statement is either true or false. Which thing is this?
 A: Law of excluded middle
 Choices: Premise ; Hanlon's razor
 
 Type: short
-Q: Which item fits this description: Everything is identical to itself
+Q: Everything is identical to itself. Which thing is this?
 A: Law of identity
 Choices: Argument from analogy ; Inductive generalization
 
 Type: short
-Q: Which item fits this description: Rules for negating conjunctions and disjunctions: not(A and B) equals (not A) or (not B)
+Q: Rules for negating conjunctions and disjunctions: not(A and B) equals (not A) or (not B). Which thing is this?
 A: De Morgan's laws
 Choices: Syllogism ; Premise
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tautology, Contradiction, Necessary condition, Sufficient condition).
 Model: Tautology: A statement that is true in every possible case. Contradiction: A statement that is false in every possible case. Necessary condition: Something that must be true for another thing to be true.
+
+Type: explain
+Q: Compare Tautology and Contradiction. What is each one, and what is the key difference between them?
+Model: Tautology: A statement that is true in every possible case. Contradiction: A statement that is false in every possible case.
+
+Type: explain
+Q: Compare Necessary condition and Sufficient condition. What is each one, and what is the key difference between them?
+Model: Necessary condition: Something that must be true for another thing to be true. Sufficient condition: Being a square is sufficient for being a rectangle.

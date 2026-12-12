@@ -117,3 +117,11 @@ Why: Black gets the bishop out first then hits at the centre. Black has a health
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sicilian Najdorf, Sicilian Dragon, Sicilian Sveshnikov, Sicilian Alapin).
 Model: What are the first five moves of the Sicilian Najdorf and what is the main idea? 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6. What are the first five moves of the Sicilian Dragon and what is the main idea? 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6. What are the first five moves of the Sicilian Sveshnikov and what is the main idea? 1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5.
+
+Type: explain
+Q: Compare Sicilian Najdorf and Sicilian Dragon. What is each one, and what is the key difference between them?
+Model: What are the first five moves of the Sicilian Najdorf and what is the main idea? 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6. What are the first five moves of the Sicilian Dragon and what is the main idea? 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6.
+
+Type: explain
+Q: Compare Sicilian Sveshnikov and Sicilian Alapin. What is each one, and what is the key difference between them?
+Model: What are the first five moves of the Sicilian Sveshnikov and what is the main idea? 1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5. What are the first five moves of the Sicilian Alapin and what is the main idea? 1.e4 c5 2.c3 Nf6 3.e5 Nd5 4.d4 cxd4 5.Nf3 Nc6.

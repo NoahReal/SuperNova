@@ -117,3 +117,11 @@ Why: Louis Braille. Print.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pinyin, Hangul, Cuneiform, Hieroglyphs).
 Model: What is pinyin? A romanization system for Mandarin. Who created Hangul? King Sejong in 1443. What is cuneiform? One of the earliest writing systems, from Mesopotamia.
+
+Type: explain
+Q: Compare Pinyin and Hangul. What is each one, and what is the key difference between them?
+Model: What is pinyin? A romanization system for Mandarin. Who created Hangul? King Sejong in 1443.
+
+Type: explain
+Q: Compare Cuneiform and Hieroglyphs. What is each one, and what is the key difference between them?
+Model: What is cuneiform? One of the earliest writing systems, from Mesopotamia. What are hieroglyphs? Ancient Egyptian pictorial writing.

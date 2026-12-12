@@ -32,45 +32,53 @@ Programming language: Human-readable code (Python, JavaScript, C) translated int
 ## Questions
 
 Type: short
-Q: Which how tech work fits this description: A CPU follows instructions stored in memory, doing billions of simple maths and logic steps per second on binary numbers (0s and 1s).
+Q: A CPU follows instructions stored in memory, doing billions of simple maths and logic steps per second on binary numbers (0s and 1s). Which how tech work is this?
 A: Computer
 Choices: Bluetooth ; Digital camera sensor
 
 Type: short
-Q: Which how tech work fits this description: A tiny electronic switch, billions on one chip form the logic gates that compute. Invented at Bell Labs in 1947.
+Q: A tiny electronic switch, billions on one chip form the logic gates that compute. Invented at Bell Labs in 1947. Which how tech work is this?
 A: Transistor
 Choices: HTTP/HTTPS ; Semiconductor fab
 
 Type: short
-Q: Which how tech work fits this description: The "brain": fetches, decodes and executes instructions, speed measured in GHz and cores.
+Q: The "brain": fetches, decodes and executes instructions, speed measured in GHz and cores. Which how tech work is this?
 A: CPU
 Choices: Cellular networks (4G/5G) ; Encryption
 
 Type: short
-Q: Which how tech work fits this description: Thousands of small cores doing math in parallel, built for graphics, now the engine of AI training.
+Q: Thousands of small cores doing math in parallel, built for graphics, now the engine of AI training. Which how tech work is this?
 A: GPU
 Choices: Wi-Fi ; 3D printing
 
 Type: short
-Q: Which how tech work fits this description: Fast, temporary working memory that is wiped when power is off.
+Q: Fast, temporary working memory that is wiped when power is off. Which how tech work is this?
 A: RAM
 Choices: Wi-Fi ; Digital camera sensor
 
 Type: short
-Q: Which how tech work fits this description: Long-term memory: SSDs use flash chips, hard drives use spinning magnetic platters.
+Q: Long-term memory: SSDs use flash chips, hard drives use spinning magnetic platters. Which how tech work is this?
 A: Storage (SSD/HDD)
 Choices: Cloud computing ; Lithium-ion battery
 
 Type: short
-Q: Which how tech work fits this description: Manages hardware and runs apps (Windows, macOS, Linux, iOS, Android).
+Q: Manages hardware and runs apps (Windows, macOS, Linux, iOS, Android). Which how tech work is this?
 A: Operating system
 Choices: Malware, phishing and ransomware ; Cellular networks (4G/5G)
 
 Type: short
-Q: Which how tech work fits this description: Human-readable code (Python, JavaScript, C) translated into machine instructions by compilers or interpreters.
+Q: Human-readable code (Python, JavaScript, C) translated into machine instructions by compilers or interpreters. Which how tech work is this?
 A: Programming language
 Choices: GPS ; Semiconductor fab
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Computer, Transistor, CPU, GPU).
 Model: Computer: A CPU follows instructions stored in memory, doing billions of simple maths and logic steps per second on binary numbers (0s and 1s). Transistor: A tiny electronic switch, billions on one chip form the logic gates that compute. Invented at Bell Labs in 1947. CPU: The "brain": fetches, decodes and executes instructions, speed measured in GHz and cores.
+
+Type: explain
+Q: Compare Computer and Transistor. What is each one, and what is the key difference between them?
+Model: Computer: A CPU follows instructions stored in memory, doing billions of simple maths and logic steps per second on binary numbers (0s and 1s). Transistor: A tiny electronic switch, billions on one chip form the logic gates that compute. Invented at Bell Labs in 1947.
+
+Type: explain
+Q: Compare CPU and GPU. What is each one, and what is the key difference between them?
+Model: CPU: The "brain": fetches, decodes and executes instructions, speed measured in GHz and cores. GPU: Thousands of small cores doing math in parallel, built for graphics, now the engine of AI training.

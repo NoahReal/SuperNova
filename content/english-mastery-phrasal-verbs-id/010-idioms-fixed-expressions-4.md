@@ -117,3 +117,11 @@ Why: Example: Let's not jump the gun before the results. Comes from athletics.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Read between the lines, Steal the show, Turn a blind eye, Up in the air).
 Model: What does the idiom “read between the lines” mean? To understand the hidden meaning. What does the idiom “steal the show” mean? To attract the most attention. What does the idiom “turn a blind eye” mean? To deliberately ignore wrongdoing.
+
+Type: explain
+Q: Compare Read between the lines and Steal the show. What is each one, and what is the key difference between them?
+Model: What does the idiom “read between the lines” mean? To understand the hidden meaning. What does the idiom “steal the show” mean? To attract the most attention.
+
+Type: explain
+Q: Compare Turn a blind eye and Up in the air. What is each one, and what is the key difference between them?
+Model: What does the idiom “turn a blind eye” mean? To deliberately ignore wrongdoing. What does the idiom “up in the air” mean? Not yet decided.

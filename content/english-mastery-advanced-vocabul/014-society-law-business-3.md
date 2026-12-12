@@ -105,3 +105,11 @@ Why: Example: The case falls outside our jurisdiction. Legal.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mandate, Ratify, Moratorium, Nepotism).
 Model: What does “mandate” (MAN-dayt) mean? An official order or authority to carry out a policy. What does “ratify” (RAT-ih-fy) mean? To formally approve an agreement. What does “moratorium” (mor-uh-TOR-ee-um) mean? A temporary ban on an activity.
+
+Type: explain
+Q: Compare Mandate and Ratify. What is each one, and what is the key difference between them?
+Model: What does “mandate” (MAN-dayt) mean? An official order or authority to carry out a policy. What does “ratify” (RAT-ih-fy) mean? To formally approve an agreement.
+
+Type: explain
+Q: Compare Moratorium and Nepotism. What is each one, and what is the key difference between them?
+Model: What does “moratorium” (mor-uh-TOR-ee-um) mean? A temporary ban on an activity. What does “nepotism” (NEP-uh-tiz-um) mean? Favouring relatives in giving jobs or advantages.

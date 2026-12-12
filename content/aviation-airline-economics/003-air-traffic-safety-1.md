@@ -82,3 +82,11 @@ Why: Many crashes involved a competent crew failing to speak up about a known pr
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Transponder and TCAS, Separation standards, Wake turbulence, Black box).
 Model: How do aircraft avoid midair collisions even when pilots do not see each other? TCAS lets aircraft transponders interrogate each other and issue coordinated climb or descend commands. Why does air traffic control keep planes miles apart? Standards guarantee a vertical or horizontal buffer, such as 1,000 ft vertical or about 5 nautical miles lateral. Why must a small plane wait behind a heavy jet? Heavy aircraft shed powerful counter-rotating vortices from the wingtips that can flip following planes.
+
+Type: explain
+Q: Compare Transponder and TCAS and Separation standards. What is each one, and what is the key difference between them?
+Model: How do aircraft avoid midair collisions even when pilots do not see each other? TCAS lets aircraft transponders interrogate each other and issue coordinated climb or descend commands. Why does air traffic control keep planes miles apart? Standards guarantee a vertical or horizontal buffer, such as 1,000 ft vertical or about 5 nautical miles lateral.
+
+Type: explain
+Q: Compare Wake turbulence and Black box. What is each one, and what is the key difference between them?
+Model: Why must a small plane wait behind a heavy jet? Heavy aircraft shed powerful counter-rotating vortices from the wingtips that can flip following planes. Why do aircraft carry two recorders and what do they record? The flight data recorder logs hundreds of parameters and the cockpit voice recorder logs audio so investigators can reconstruct accidents.

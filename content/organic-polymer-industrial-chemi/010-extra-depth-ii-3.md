@@ -105,3 +105,11 @@ Why: Condensation. Natural.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Addition polymer, Condensation polymer, Thermoplastic, Thermoset).
 Model: What is polyethylene made from? Ethylene monomers by addition. What forms in condensation polymerization? A polymer plus small molecules like water. What is a thermoplastic? A plastic that softens on heating and can be remoulded.
+
+Type: explain
+Q: Compare Addition polymer and Condensation polymer. What is each one, and what is the key difference between them?
+Model: What is polyethylene made from? Ethylene monomers by addition. What forms in condensation polymerization? A polymer plus small molecules like water.
+
+Type: explain
+Q: Compare Thermoplastic and Thermoset. What is each one, and what is the key difference between them?
+Model: What is a thermoplastic? A plastic that softens on heating and can be remoulded. What is a thermoset? A plastic that sets permanently when cured.

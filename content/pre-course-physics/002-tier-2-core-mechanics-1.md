@@ -94,3 +94,11 @@ Why: Electricity unit. Mixing series and parallel rules.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Free fall, Newton's third law, Work and energy, Conservation of energy).
 Model: How does mass affect free fall without air resistance? It does not: all objects accelerate at about 9.8 m/s squared. Do action and reaction forces cancel? No, they act on different objects. What is work? Force times displacement in the direction of the force.
+
+Type: explain
+Q: Compare Free fall and Newton's third law. What is each one, and what is the key difference between them?
+Model: How does mass affect free fall without air resistance? It does not: all objects accelerate at about 9.8 m/s squared. Do action and reaction forces cancel? No, they act on different objects.
+
+Type: explain
+Q: Compare Work and energy and Conservation of energy. What is each one, and what is the key difference between them?
+Model: What is work? Force times displacement in the direction of the force. What stays constant in a frictionless pendulum? Total mechanical energy.

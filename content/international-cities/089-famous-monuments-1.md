@@ -310,3 +310,16 @@ Why: A 1962 World's Fair tower with a saucer-shaped top. It stands in Seattle, U
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Statue of Liberty, Statue of Liberty: what it is, Empire State Building, Empire State Building: what it is).
 Model: In which city would you find Statue of Liberty? New York City, United States. What is Statue of Liberty, and why is it famous? A gift from France dedicated in 1886 on Liberty Island. It is in New York City. In which city would you find Empire State Building? New York City, United States.
+
+Type: explain
+Q: Compare Statue of Liberty and Statue of Liberty: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Statue of Liberty? New York City, United States. What is Statue of Liberty, and why is it famous? A gift from France dedicated in 1886 on Liberty Island. It is in New York City.
+
+Type: explain
+Q: Compare Empire State Building and Empire State Building: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Empire State Building? New York City, United States. What is Empire State Building, and why is it famous? An Art Deco skyscraper opened in 1931 with 102 floors. It is in New York City.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Brooklyn Bridge: what it is ; Statue of Liberty: what it is ; Hollywood Sign: what it is ; Empire State Building: what it is ; Willis Tower: what it is
+Why: Brooklyn Bridge: what it is: 1883. Statue of Liberty: what it is: 1886. Hollywood Sign: what it is: 1923. Empire State Building: what it is: 1931. Willis Tower: what it is: 1973.

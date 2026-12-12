@@ -105,3 +105,11 @@ Why: Late filing brings penalties. Using December.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rebalancing, Asset allocation, Tax deduction, Tax brackets).
 Model: What is rebalancing? Adjusting a portfolio back to target mix. What drives long-run returns most? The mix of asset classes. How does a deduction differ from a credit? A deduction lowers taxable income, a credit lowers tax owed.
+
+Type: explain
+Q: Compare Rebalancing and Asset allocation. What is each one, and what is the key difference between them?
+Model: What is rebalancing? Adjusting a portfolio back to target mix. What drives long-run returns most? The mix of asset classes.
+
+Type: explain
+Q: Compare Tax deduction and Tax brackets. What is each one, and what is the key difference between them?
+Model: How does a deduction differ from a credit? A deduction lowers taxable income, a credit lowers tax owed. What is a progressive tax? A system with rising rates on higher income slices.

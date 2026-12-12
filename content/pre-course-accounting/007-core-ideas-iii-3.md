@@ -107,3 +107,11 @@ Why: It guides decisions. Including sunk costs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Job costing, Process costing, CVP, Budgets).
 Model: What is job order costing? Accumulating costs for each distinct job. What is process costing? Averaging cost across many identical units. What is the margin of safety? Sales above break-even.
+
+Type: explain
+Q: Compare Job costing and Process costing. What is each one, and what is the key difference between them?
+Model: What is job order costing? Accumulating costs for each distinct job. What is process costing? Averaging cost across many identical units.
+
+Type: explain
+Q: Compare CVP and Budgets. What is each one, and what is the key difference between them?
+Model: What is the margin of safety? Sales above break-even. What is a master budget? The overall plan combining operating and financial budgets.

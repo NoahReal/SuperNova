@@ -106,3 +106,11 @@ Why: Brands create loyalty. Risk of fatigue.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Salary cap, Franchise valuation, Media rights, Relegation).
 Model: What does a salary cap do? Limits team payroll to promote competitive balance. Why are sports franchises so valuable? Media rights and scarcity drive prices. Why are media rights central to sports? Broadcasting deals provide major revenue.
+
+Type: explain
+Q: Compare Salary cap and Franchise valuation. What is each one, and what is the key difference between them?
+Model: What does a salary cap do? Limits team payroll to promote competitive balance. Why are sports franchises so valuable? Media rights and scarcity drive prices.
+
+Type: explain
+Q: Compare Media rights and Relegation. What is each one, and what is the key difference between them?
+Model: Why are media rights central to sports? Broadcasting deals provide major revenue. How does relegation differ from North American leagues? Bottom teams drop to a lower division.

@@ -94,3 +94,11 @@ Why: Early layers' general features (edges, grammar) carry over, so the new task
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Train / validation / test split, Accuracy, precision and recall, Confusion matrix, Cross-entropy loss).
 Model: Why split data into train, validation and test sets? Train to learn the weights, validation to tune settings, and test for one final honest score. Why isn't accuracy always enough? With rare classes, a model can score high accuracy by always guessing the common class. What does a confusion matrix show? A table counting true positives, false positives, true negatives and false negatives.
+
+Type: explain
+Q: Compare Train / validation / test split and Accuracy, precision and recall. What is each one, and what is the key difference between them?
+Model: Why split data into train, validation and test sets? Train to learn the weights, validation to tune settings, and test for one final honest score. Why isn't accuracy always enough? With rare classes, a model can score high accuracy by always guessing the common class.
+
+Type: explain
+Q: Compare Confusion matrix and Cross-entropy loss. What is each one, and what is the key difference between them?
+Model: What does a confusion matrix show? A table counting true positives, false positives, true negatives and false negatives. Why is cross-entropy used for classification? It heavily penalises confident wrong answers and rewards giving high probability to the right class.

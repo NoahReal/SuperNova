@@ -117,3 +117,11 @@ Why: Florida. Indy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prost, Verstappen, Constructors, Ferrari).
 Model: Who was Alain Prost? A French four-time champion. Who is Max Verstappen? A Dutch multiple-time champion with Red Bull. What is the constructors' championship? Awards for teams based on combined driver points.
+
+Type: explain
+Q: Compare Prost and Verstappen. What is each one, and what is the key difference between them?
+Model: Who was Alain Prost? A French four-time champion. Who is Max Verstappen? A Dutch multiple-time champion with Red Bull.
+
+Type: explain
+Q: Compare Constructors and Ferrari. What is each one, and what is the key difference between them?
+Model: What is the constructors' championship? Awards for teams based on combined driver points. What is notable about Ferrari? The oldest and most successful F1 team.

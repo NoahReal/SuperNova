@@ -81,3 +81,11 @@ Why: It runs with extreme punctuality. Costs are high.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Metro systems, Cable cars as transit, Bike share, Airport codes).
 Model: Which city has the world's longest metro network? Shanghai. Why do some cities use cable cars? They cross steep terrain over traffic and are cheap to build. How do bike-share systems work? Users rent bikes from docks or by app.
+
+Type: explain
+Q: Compare Metro systems and Cable cars as transit. What is each one, and what is the key difference between them?
+Model: Which city has the world's longest metro network? Shanghai. Why do some cities use cable cars? They cross steep terrain over traffic and are cheap to build.
+
+Type: explain
+Q: Compare Bike share and Airport codes. What is each one, and what is the key difference between them?
+Model: How do bike-share systems work? Users rent bikes from docks or by app. What are IATA airport codes? Three-letter codes like YYZ for Toronto Pearson.

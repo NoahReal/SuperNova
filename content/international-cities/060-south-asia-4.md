@@ -97,3 +97,11 @@ Why: Leh sits near mountains, in a cold climate and in or beside a desert, at ab
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kochi, Panaji, Srinagar, Leh).
 Model: Where is Kochi, and what is it best known for? India. Chinese fishing nets and spice-trade heritage. Where is Panaji, and what is it best known for? India. Goa's capital with Portuguese-era houses and beaches. Where is Srinagar, and what is it best known for? India. Dal Lake houseboats in a Himalayan valley.
+
+Type: explain
+Q: Compare Kochi and Panaji. What is each one, and what is the key difference between them?
+Model: Where is Kochi, and what is it best known for? India. Chinese fishing nets and spice-trade heritage. Where is Panaji, and what is it best known for? India. Goa's capital with Portuguese-era houses and beaches.
+
+Type: explain
+Q: Compare Srinagar and Leh. What is each one, and what is the key difference between them?
+Model: Where is Srinagar, and what is it best known for? India. Dal Lake houseboats in a Himalayan valley. Where is Leh, and what is it best known for? India. A high-altitude Ladakh town of Buddhist monasteries.

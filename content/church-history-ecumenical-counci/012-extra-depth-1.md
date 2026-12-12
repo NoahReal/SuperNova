@@ -58,3 +58,7 @@ Why: It divided some Eastern churches. Saying it concerned the Trinity.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Council of Nicaea, Council of Constantinople, Council of Chalcedon).
 Model: What did the Council of Nicaea in 325 affirm? That the Son is of the same substance as the Father, rejecting Arianism. What did the Council of Constantinople in 381 add? It affirmed the divinity of the Holy Spirit and completed the Nicene-Constantinopolitan Creed. What did Chalcedon in 451 define? That Christ has two natures, divine and human, in one person.
+
+Type: explain
+Q: Compare Council of Nicaea and Council of Constantinople. What is each one, and what is the key difference between them?
+Model: What did the Council of Nicaea in 325 affirm? That the Son is of the same substance as the Father, rejecting Arianism. What did the Council of Constantinople in 381 add? It affirmed the divinity of the Holy Spirit and completed the Nicene-Constantinopolitan Creed.

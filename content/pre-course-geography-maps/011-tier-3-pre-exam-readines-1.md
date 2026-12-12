@@ -94,3 +94,11 @@ Why: Core skill. Describing without explaining.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Choropleth maps, Geopolitics, Chokepoints, Migration).
 Model: What does a choropleth map show? Data by region using colour intensity. How does geography shape politics? Borders, chokepoints and resources affect power. What is a maritime chokepoint? A narrow passage that concentrates trade, like the Strait of Hormuz.
+
+Type: explain
+Q: Compare Choropleth maps and Geopolitics. What is each one, and what is the key difference between them?
+Model: What does a choropleth map show? Data by region using colour intensity. How does geography shape politics? Borders, chokepoints and resources affect power.
+
+Type: explain
+Q: Compare Chokepoints and Migration. What is each one, and what is the key difference between them?
+Model: What is a maritime chokepoint? A narrow passage that concentrates trade, like the Strait of Hormuz. What are push and pull factors? Reasons for leaving and reasons for choosing a destination.

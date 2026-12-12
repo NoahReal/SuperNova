@@ -81,3 +81,11 @@ Why: Infrastructure ran from mines to ports, not between regions. After independ
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Opium and silver, Suez Canal, Famine and colonial policy, Rubber and Congo).
 Model: How did opium trade finance British commerce? India grew opium sold in China, and the silver earned paid for tea and Indian administration. Why did Britain buy into the Suez Canal? It shortened the route to India, so in 1875 Disraeli bought Egypt's shares, and Britain occupied Egypt in 1882. Why were the Bengal famines of 1770 and 1943 deadly? Heavy taxation, grain exports and war priorities worsened shortages.
+
+Type: explain
+Q: Compare Opium and silver and Suez Canal. What is each one, and what is the key difference between them?
+Model: How did opium trade finance British commerce? India grew opium sold in China, and the silver earned paid for tea and Indian administration. Why did Britain buy into the Suez Canal? It shortened the route to India, so in 1875 Disraeli bought Egypt's shares, and Britain occupied Egypt in 1882.
+
+Type: explain
+Q: Compare Famine and colonial policy and Rubber and Congo. What is each one, and what is the key difference between them?
+Model: Why were the Bengal famines of 1770 and 1943 deadly? Heavy taxation, grain exports and war priorities worsened shortages. Why did rubber become a colonial crisis? The tire boom made wild rubber valuable, and quotas were enforced by violence in the Congo.

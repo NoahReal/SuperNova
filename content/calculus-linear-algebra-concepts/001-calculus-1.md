@@ -118,3 +118,11 @@ Why: Models growth, motion and decay. Many lack closed-form solutions.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Limit, Derivative, Chain rule, Optimization).
 Model: What is a limit? The value a function approaches as input approaches a point. What does a derivative measure? The instantaneous rate of change, or slope of the tangent line. When do you use the chain rule? When differentiating a function inside another function.
+
+Type: explain
+Q: Compare Limit and Derivative. What is each one, and what is the key difference between them?
+Model: What is a limit? The value a function approaches as input approaches a point. What does a derivative measure? The instantaneous rate of change, or slope of the tangent line.
+
+Type: explain
+Q: Compare Chain rule and Optimization. What is each one, and what is the key difference between them?
+Model: When do you use the chain rule? When differentiating a function inside another function. How do derivatives help find maxima and minima? They are zero at critical points, which you then test.

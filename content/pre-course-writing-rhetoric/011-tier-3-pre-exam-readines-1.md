@@ -93,3 +93,11 @@ Why: Common assignment. Giving opinions only.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Logical fallacies, Rhetorical devices, Kairos, Citing sources).
 Model: What is a slippery slope fallacy? Claiming a small step will inevitably lead to extreme outcomes without evidence. What is a rhetorical question? A question asked for effect, not an answer. What is kairos? Using the right moment and context for an argument.
+
+Type: explain
+Q: Compare Logical fallacies and Rhetorical devices. What is each one, and what is the key difference between them?
+Model: What is a slippery slope fallacy? Claiming a small step will inevitably lead to extreme outcomes without evidence. What is a rhetorical question? A question asked for effect, not an answer.
+
+Type: explain
+Q: Compare Kairos and Citing sources. What is each one, and what is the key difference between them?
+Model: What is kairos? Using the right moment and context for an argument. Why cite sources in a consistent style? It credits authors and lets readers check evidence.

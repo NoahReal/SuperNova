@@ -68,3 +68,11 @@ Choices: Made of protons (positive) and neutrons (neutral) in the nucleus, orbit
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Voltage, current, and resistance, AC vs. DC, Kinetic vs. potential energy, Photosynthesis basics).
 Model: Explain: Voltage, current, and resistance. Voltage (V) pushes charge, current (I) is flow rate, resistance (R) opposes flow (V = IR). Explain: AC vs. DC. Alternating current periodically reverses direction (standard wall outlets), direct current flows one way (batteries, electronics). Explain: Kinetic vs. potential energy. Kinetic is energy of motion, potential is stored energy (gravitational, elastic, chemical).
+
+Type: explain
+Q: Compare Voltage, current, and resistance and AC vs. DC. What is each one, and what is the key difference between them?
+Model: Explain: Voltage, current, and resistance. Voltage (V) pushes charge, current (I) is flow rate, resistance (R) opposes flow (V = IR). Explain: AC vs. DC. Alternating current periodically reverses direction (standard wall outlets), direct current flows one way (batteries, electronics).
+
+Type: explain
+Q: Compare Kinetic vs. potential energy and Photosynthesis basics. What is each one, and what is the key difference between them?
+Model: Explain: Kinetic vs. potential energy. Kinetic is energy of motion, potential is stored energy (gravitational, elastic, chemical). Explain: Photosynthesis basics. Plants use sunlight, water, and CO₂ to produce glucose and oxygen.

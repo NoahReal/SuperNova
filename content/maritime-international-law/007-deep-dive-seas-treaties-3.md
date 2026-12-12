@@ -105,3 +105,11 @@ Why: It sets discharge limits. Violations often go unpunished.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hague Convention, Law of armed conflict, Sovereign immunity, Extradition).
 Model: What do the Hague Conventions regulate? Rules of war and dispute settlement. What is the law of armed conflict? Rules protecting civilians and limiting weapons and methods. What is sovereign immunity? States can't be sued in another country's courts without consent.
+
+Type: explain
+Q: Compare Hague Convention and Law of armed conflict. What is each one, and what is the key difference between them?
+Model: What do the Hague Conventions regulate? Rules of war and dispute settlement. What is the law of armed conflict? Rules protecting civilians and limiting weapons and methods.
+
+Type: explain
+Q: Compare Sovereign immunity and Extradition. What is each one, and what is the key difference between them?
+Model: What is sovereign immunity? States can't be sued in another country's courts without consent. What is extradition? Handing a suspect to another state for trial.

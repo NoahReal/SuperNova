@@ -119,3 +119,11 @@ Why: Decisions affect people. Assuming algorithms are neutral.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Occam's razor, Thought experiment, Applied ethics, Consequentialism).
 Model: What does Occam's razor say? Prefer the simplest adequate explanation. Why use thought experiments? They test ideas in imagined cases. What is applied ethics? Using ethical theory on real problems.
+
+Type: explain
+Q: Compare Occam's razor and Thought experiment. What is each one, and what is the key difference between them?
+Model: What does Occam's razor say? Prefer the simplest adequate explanation. Why use thought experiments? They test ideas in imagined cases.
+
+Type: explain
+Q: Compare Applied ethics and Consequentialism. What is each one, and what is the key difference between them?
+Model: What is applied ethics? Using ethical theory on real problems. What is consequentialism? Judging actions by their consequences.

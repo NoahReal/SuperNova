@@ -83,55 +83,68 @@ Didier Deschamps: France's coach who won the 2018 World Cup, having also won it 
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Argentine captain of Inter Milan's 2010 treble, playing over 800 games for Inter.
+Q: Argentine captain of Inter Milan's 2010 treble, playing over 800 games for Inter. Which player or legend is this?
 A: Javier Zanetti
 Choices: Benjamin Šeško ; Thomas Frank
 
 Type: short
-Q: Which players & legend fits this description: Uruguayan forward who won the 2010 World Cup Golden Ball.
+Q: Uruguayan forward who won the 2010 World Cup Golden Ball. Which player or legend is this?
 A: Diego Forlán
 Choices: Alfredo Di Stéfano ; Levi Colwill
 
 Type: short
-Q: Which players & legend fits this description: Mexican centre-back who captained Mexico at five World Cups and won with Barcelona.
+Q: Mexican centre-back who captained Mexico at five World Cups and won with Barcelona. Which player or legend is this?
 A: Rafael Márquez
 Choices: Dennis Bergkamp ; Giorgi Mamardashvili
 
 Type: short
-Q: Which players & legend fits this description: Canadian attacking midfielder and former Canadian men's top scorer.
+Q: Canadian attacking midfielder and former Canadian men's top scorer. Which player or legend is this?
 A: Dwayne De Rosario
 Choices: Darwin Núñez ; Carles Puyol
 
 Type: short
-Q: Which players & legend fits this description: Spanish coach widely seen as the most influential of his era, won trebles with Barcelona (2009) and Man City (2023).
+Q: Spanish coach widely seen as the most influential of his era, won trebles with Barcelona (2009) and Man City (2023). Which player or legend is this?
 A: Pep Guardiola
 Choices: Sócrates ; Rodrygo
 
 Type: short
-Q: Which players & legend fits this description: Spanish coach who won trebles with Barcelona (2015) and PSG (2025).
+Q: Spanish coach who won trebles with Barcelona (2015) and PSG (2025). Which player or legend is this?
 A: Luis Enrique
 Choices: Ferran Torres ; Peter Schmeichel
 
 Type: short
-Q: Which players & legend fits this description: Portuguese "Special One" who won the Champions League with Porto and Inter and three titles at Chelsea.
+Q: Portuguese "Special One" who won the Champions League with Porto and Inter and three titles at Chelsea. Which player or legend is this?
 A: José Mourinho
 Choices: Leandro Trossard ; Atiba Hutchinson
 
 Type: short
-Q: Which players & legend fits this description: Italian coach who led Chelsea to the 2025 Conference League and Club World Cup.
+Q: Italian coach who led Chelsea to the 2025 Conference League and Club World Cup. Which player or legend is this?
 A: Enzo Maresca
 Choices: Cole Palmer ; Nathan Aké
 
 Type: short
-Q: Which players & legend fits this description: Spanish coach and Europa League specialist with four titles, who lifted Aston Villa into the Champions League.
+Q: Spanish coach and Europa League specialist with four titles, who lifted Aston Villa into the Champions League. Which player or legend is this?
 A: Unai Emery
 Choices: Thomas Tuchel ; Josip Stanišić
 
 Type: short
-Q: Which players & legend fits this description: Italian coach who won five straight Serie A titles at Juventus.
+Q: Italian coach who won five straight Serie A titles at Juventus. Which player or legend is this?
 A: Massimiliano Allegri
 Choices: Sam Kerr ; Jérémy Doku
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Javier Zanetti, Javier Mascherano, Enzo Francescoli, Diego Forlán).
 Model: Javier Zanetti: Argentine captain of Inter Milan's 2010 treble, playing over 800 games for Inter. Javier Mascherano: Argentine defensive midfielder for Liverpool and Barcelona, later Inter Miami coach. Enzo Francescoli: Uruguayan playmaker "El Príncipe," idol of River Plate and of a young Zidane.
+
+Type: explain
+Q: Compare Javier Zanetti and Javier Mascherano. What is each one, and what is the key difference between them?
+Model: Javier Zanetti: Argentine captain of Inter Milan's 2010 treble, playing over 800 games for Inter. Javier Mascherano: Argentine defensive midfielder for Liverpool and Barcelona, later Inter Miami coach.
+
+Type: explain
+Q: Compare Enzo Francescoli and Diego Forlán. What is each one, and what is the key difference between them?
+Model: Enzo Francescoli: Uruguayan playmaker "El Príncipe," idol of River Plate and of a young Zidane. Diego Forlán: Uruguayan forward who won the 2010 World Cup Golden Ball.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Pep Guardiola ; Javier Zanetti ; Luis Enrique ; Atiba Hutchinson ; Carlo Ancelotti
+Why: Pep Guardiola: 2009. Javier Zanetti: 2010. Luis Enrique: 2015. Atiba Hutchinson: 2022. Carlo Ancelotti: 2025.

@@ -117,3 +117,11 @@ Why: It exposes the most important directions of a transformation. It is more ex
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Orthogonality, Projection, Least squares, PCA idea).
 Model: What does it mean for vectors to be orthogonal? Their dot product is zero, so they are perpendicular. What is the projection of a vector onto another? The component of the first vector along the direction of the second. What does least squares regression minimize? The sum of squared differences between observed and predicted values.
+
+Type: explain
+Q: Compare Orthogonality and Projection. What is each one, and what is the key difference between them?
+Model: What does it mean for vectors to be orthogonal? Their dot product is zero, so they are perpendicular. What is the projection of a vector onto another? The component of the first vector along the direction of the second.
+
+Type: explain
+Q: Compare Least squares and PCA idea. What is each one, and what is the key difference between them?
+Model: What does least squares regression minimize? The sum of squared differences between observed and predicted values. What does principal component analysis find? The orthogonal directions along which data varies most, which are eigenvectors of the covariance matrix.

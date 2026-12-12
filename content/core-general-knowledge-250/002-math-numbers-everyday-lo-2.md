@@ -75,3 +75,11 @@ Choices: Over-relying on the first number or piece of information encountered wh
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Expected value (core), Compound vs. simple interest, Opportunity cost (core), Sunk cost fallacy (core)).
 Model: Explain: Expected value. Multiply each outcome by its probability and sum them, guides smart risk decisions over repeated trials. Explain: Compound vs. simple interest. Compound interest earns interest on prior interest, creating exponential growth over time. Explain: Opportunity cost. The true cost of choosing one option is the value of the next-best alternative you give up.
+
+Type: explain
+Q: Compare Expected value (core) and Compound vs. simple interest. What is each one, and what is the key difference between them?
+Model: Explain: Expected value. Multiply each outcome by its probability and sum them, guides smart risk decisions over repeated trials. Explain: Compound vs. simple interest. Compound interest earns interest on prior interest, creating exponential growth over time.
+
+Type: explain
+Q: Compare Opportunity cost (core) and Sunk cost fallacy (core). What is each one, and what is the key difference between them?
+Model: Explain: Opportunity cost. The true cost of choosing one option is the value of the next-best alternative you give up. Explain: Sunk cost fallacy. Past unrecoverable costs shouldn't dictate future decisions, only future marginal costs and benefits matter.

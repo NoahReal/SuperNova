@@ -32,45 +32,53 @@ Bastet: Protector of home; cats were sacred.
 ## Questions
 
 Type: short
-Q: Which egyptian myth fits this description: Sails across the sky by day and through the underworld by night.
+Q: Sails across the sky by day and through the underworld by night. Which egyptian myth is this?
 A: Ra
 Choices: Osiris ; Anubis
 
 Type: short
-Q: Which egyptian myth fits this description: Killed by his brother Set, revived by Isis.
+Q: Killed by his brother Set, revived by Isis. Which egyptian myth is this?
 A: Osiris
 Choices: Set ; Thoth
 
 Type: short
-Q: Which egyptian myth fits this description: Restored Osiris, mother of Horus.
+Q: Restored Osiris, mother of Horus. Which egyptian myth is this?
 A: Isis
 Choices: Horus ; Bastet
 
 Type: short
-Q: Which egyptian myth fits this description: Avenged his father, pharaohs were his earthly form.
+Q: Avenged his father, pharaohs were his earthly form. Which egyptian myth is this?
 A: Horus
 Choices: Bastet ; Isis
 
 Type: short
-Q: Which egyptian myth fits this description: God of chaos and storms
+Q: God of chaos and storms. Which egyptian myth is this?
 A: Set
 Choices: Ra ; Anubis
 
 Type: short
-Q: Which egyptian myth fits this description: Weighs the hearts of the dead against a feather.
+Q: Weighs the hearts of the dead against a feather. Which egyptian myth is this?
 A: Anubis
 Choices: Thoth ; Ra
 
 Type: short
-Q: Which egyptian myth fits this description: Ibis-headed god of writing and wisdom
+Q: Ibis-headed god of writing and wisdom. Which egyptian myth is this?
 A: Thoth
 Choices: Ra ; Isis
 
 Type: short
-Q: Which egyptian myth fits this description: Protector of home, cats were sacred.
+Q: Protector of home, cats were sacred. Which egyptian myth is this?
 A: Bastet
 Choices: Thoth ; Horus
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ra, Osiris, Isis, Horus).
 Model: Ra: Sails across the sky by day and through the underworld by night. Osiris: Killed by his brother Set, revived by Isis. Isis: Restored Osiris, mother of Horus.
+
+Type: explain
+Q: Compare Ra and Osiris. What is each one, and what is the key difference between them?
+Model: Ra: Sails across the sky by day and through the underworld by night. Osiris: Killed by his brother Set, revived by Isis.
+
+Type: explain
+Q: Compare Isis and Horus. What is each one, and what is the key difference between them?
+Model: Isis: Restored Osiris, mother of Horus. Horus: Avenged his father, pharaohs were his earthly form.

@@ -105,3 +105,11 @@ Why: Water and climate set settlement. Droughts and bushfires are frequent.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Saudi Arabia, Iran, Iraq's rivers, Israel and Palestine).
 Model: What shapes Saudi Arabia's economy? Oil reserves and the holy cities of Mecca and Medina. What is notable about Iran's geography? A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz. Why are the Tigris and Euphrates crucial? They created Mesopotamian farming and still supply Iraq and Syria.
+
+Type: explain
+Q: Compare Saudi Arabia and Iran. What is each one, and what is the key difference between them?
+Model: What shapes Saudi Arabia's economy? Oil reserves and the holy cities of Mecca and Medina. What is notable about Iran's geography? A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz.
+
+Type: explain
+Q: Compare Iraq's rivers and Israel and Palestine. What is each one, and what is the key difference between them?
+Model: Why are the Tigris and Euphrates crucial? They created Mesopotamian farming and still supply Iraq and Syria. What are the main geographic features of the dispute? A small territory with Jerusalem, the West Bank and Gaza, the Jordan River and limited water.

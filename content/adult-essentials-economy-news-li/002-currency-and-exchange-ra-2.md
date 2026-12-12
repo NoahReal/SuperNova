@@ -105,3 +105,11 @@ Why: Visitors get more for their money. Locals travelling abroad pay more.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Floating exchange rate, Fixed peg, Capital flight, Remittances).
 Model: What is a floating exchange rate? A rate set by market supply and demand, not fixed by government. What is a currency peg? A government fixes its currency to another currency or gold. What causes currency crashes? Investors pulling money out because of fear, debt or political risk.
+
+Type: explain
+Q: Compare Floating exchange rate and Fixed peg. What is each one, and what is the key difference between them?
+Model: What is a floating exchange rate? A rate set by market supply and demand, not fixed by government. What is a currency peg? A government fixes its currency to another currency or gold.
+
+Type: explain
+Q: Compare Capital flight and Remittances. What is each one, and what is the key difference between them?
+Model: What causes currency crashes? Investors pulling money out because of fear, debt or political risk. What are remittances? Money migrants send to families in other countries.

@@ -93,3 +93,11 @@ Why: Each entry is the sum of two above it. Large n needs formulas.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Multiplication principle, Permutations, Combinations, Pigeonhole principle).
 Model: What is the multiplication principle? If tasks have m and n ways, doing both can be done in m times n ways. How many ways can n distinct items be ordered? N factorial. What is the combination formula nCr? N! divided by r!(n-r)!, selecting r from n without order.
+
+Type: explain
+Q: Compare Multiplication principle and Permutations. What is each one, and what is the key difference between them?
+Model: What is the multiplication principle? If tasks have m and n ways, doing both can be done in m times n ways. How many ways can n distinct items be ordered? N factorial.
+
+Type: explain
+Q: Compare Combinations and Pigeonhole principle. What is each one, and what is the key difference between them?
+Model: What is the combination formula nCr? N! divided by r!(n-r)!, selecting r from n without order. What is the pigeonhole principle? If more items than boxes, some box holds at least two.

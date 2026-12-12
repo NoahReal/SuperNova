@@ -33,40 +33,48 @@ Diffusion models: Generate images by starting from noise and removing it step by
 ## Questions
 
 Type: short
-Q: Which ai basic fits this description: First stage: learn language and knowledge by predicting text across the internet and books.
+Q: First stage: learn language and knowledge by predicting text across the internet and books. Which ai basic is this?
 A: Pre-training
 Choices: Prompt and prompt engineering ; Reinforcement learning
 
 Type: short
-Q: Which ai basic fits this description: Further training on curated examples and human feedback so the model is helpful and safe.
+Q: Further training on curated examples and human feedback so the model is helpful and safe. Which ai basic is this?
 A: Fine-tuning and RLHF
 Choices: Training vs inference ; Bias
 
 Type: short
-Q: Which ai basic fits this description: How much text a model can consider at once.
+Q: How much text a model can consider at once. Which ai basic is this?
 A: Context window
 Choices: AI agents ; Bias
 
 Type: short
-Q: Which ai basic fits this description: The instructions you give, clear context and examples get better results.
+Q: The instructions you give, clear context and examples get better results. Which ai basic is this?
 A: Prompt and prompt engineering
 Choices: Embeddings ; Canada's AI role
 
 Type: short
-Q: Which ai basic fits this description: When AI confidently states something false, always verify important facts.
+Q: When AI confidently states something false, always verify important facts. Which ai basic is this?
 A: Hallucination
 Choices: Attention ; Turing test
 
 Type: short
-Q: Which ai basic fits this description: Handles text, images, audio and video together.
+Q: Handles text, images, audio and video together. Which ai basic is this?
 A: Multimodal AI
 Choices: Attention ; RAG (retrieval-augmented generation)
 
 Type: short
-Q: Which ai basic fits this description: Generate images by starting from noise and removing it step by step (Midjourney, DALL-E, Stable Diffusion).
+Q: Generate images by starting from noise and removing it step by step (Midjourney, DALL-E, Stable Diffusion). Which ai basic is this?
 A: Diffusion models
 Choices: ImageNet moment (2012) ; Bias
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pre-training, Fine-tuning and RLHF, Context window, Prompt and prompt engineering).
 Model: Pre-training: First stage: learn language and knowledge by predicting text across the internet and books. Fine-tuning and RLHF: Further training on curated examples and human feedback so the model is helpful and safe. Context window: How much text a model can consider at once.
+
+Type: explain
+Q: Compare Pre-training and Fine-tuning and RLHF. What is each one, and what is the key difference between them?
+Model: Pre-training: First stage: learn language and knowledge by predicting text across the internet and books. Fine-tuning and RLHF: Further training on curated examples and human feedback so the model is helpful and safe.
+
+Type: explain
+Q: Compare Context window and Prompt and prompt engineering. What is each one, and what is the key difference between them?
+Model: Context window: How much text a model can consider at once. Prompt and prompt engineering: The instructions you give, clear context and examples get better results.

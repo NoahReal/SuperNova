@@ -116,3 +116,16 @@ Why: Each has distinct institutions, with devolved governments. The UK has no si
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Iberian peninsula, Balkans (deep dive), Poland and Baltics, Switzerland neutrality).
 Model: What do Spain and Portugal share? The Iberian Peninsula separated from France by the Pyrenees, with a Moorish heritage and colonial empires. Why is the Balkans called a powder keg? Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s. How did Poland and the Baltics change after 1989? They moved from communism to markets and joined NATO and the EU.
+
+Type: explain
+Q: Compare Iberian peninsula and Balkans (deep dive). What is each one, and what is the key difference between them?
+Model: What do Spain and Portugal share? The Iberian Peninsula separated from France by the Pyrenees, with a Moorish heritage and colonial empires. Why is the Balkans called a powder keg? Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s.
+
+Type: explain
+Q: Compare Poland and Baltics and Switzerland neutrality. What is each one, and what is the key difference between them?
+Model: How did Poland and the Baltics change after 1989? They moved from communism to markets and joined NATO and the EU. Why is Switzerland neutral? Neutrality since 1815, backed by armed defense, mountains and consensus politics.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Switzerland neutrality ; Balkans (deep dive) ; Poland and Baltics
+Why: Switzerland neutrality: 1815. Balkans (deep dive): 1914. Poland and Baltics: 1989.

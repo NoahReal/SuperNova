@@ -118,3 +118,16 @@ Why: Link the number of terms to minorities or majorities. Do not assume every w
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (John A. Macdonald: elections won, John A. Macdonald: elections lost, John A. Macdonald: election story, Alexander Mackenzie: elections won).
 Model: In which federal elections did John A. Macdonald win government as leader? 1867, 1872, 1878, 1882, 1887, 1891. In which election did John A. Macdonald lose power or lose as leader? 1874. What is the key election note on John A. Macdonald? Resigned in 1873 over the Pacific Scandal, then returned in 1878. Died in office in 1891.
+
+Type: explain
+Q: Compare John A. Macdonald: elections won and John A. Macdonald: elections lost. What is each one, and what is the key difference between them?
+Model: In which federal elections did John A. Macdonald win government as leader? 1867, 1872, 1878, 1882, 1887, 1891. In which election did John A. Macdonald lose power or lose as leader? 1874.
+
+Type: explain
+Q: Compare John A. Macdonald: election story and Alexander Mackenzie: elections won. What is each one, and what is the key difference between them?
+Model: What is the key election note on John A. Macdonald? Resigned in 1873 over the Pacific Scandal, then returned in 1878. Died in office in 1891. In which federal elections did Alexander Mackenzie win government as leader? 1874.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: John A. Macdonald: elections won ; John A. Macdonald: election story ; John A. Macdonald: elections lost ; Alexander Mackenzie: elections lost ; John Abbott: no election wins
+Why: John A. Macdonald: elections won: 1867. John A. Macdonald: election story: 1873. John A. Macdonald: elections lost: 1874. Alexander Mackenzie: elections lost: 1878. John Abbott: no election wins: 1892.

@@ -80,3 +80,11 @@ Why: Efficiency is measured by PUE. Demand from AI is rising.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Blockchain, Two-factor authentication, Quantum computing, Open-source software).
 Model: What is a blockchain? A shared ledger of records linked in tamper-evident blocks. Why does two-factor authentication improve security? A stolen password alone is not enough to log in. What is a qubit? A quantum bit that can be in a mix of 0 and 1 until measured.
+
+Type: explain
+Q: Compare Blockchain and Two-factor authentication. What is each one, and what is the key difference between them?
+Model: What is a blockchain? A shared ledger of records linked in tamper-evident blocks. Why does two-factor authentication improve security? A stolen password alone is not enough to log in.
+
+Type: explain
+Q: Compare Quantum computing and Open-source software. What is each one, and what is the key difference between them?
+Model: What is a qubit? A quantum bit that can be in a mix of 0 and 1 until measured. Why do companies use open-source software? It's free, inspectable and improved by many contributors.

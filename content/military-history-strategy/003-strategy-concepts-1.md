@@ -106,3 +106,11 @@ Why: Mao stressed fish swimming in the sea of the people. It rarely wins without
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sun Tzu (deep dive), Clausewitz, Combined arms, Blitzkrieg (deep dive)).
 Model: What is The Art of War? An ancient Chinese treatise by Sun Tzu stressing deception, preparation and winning without fighting. What did Clausewitz say about war? That war is the continuation of politics by other means. What is combined arms warfare? Using infantry, armour, artillery and air power together so each covers the others' weaknesses.
+
+Type: explain
+Q: Compare Sun Tzu (deep dive) and Clausewitz. What is each one, and what is the key difference between them?
+Model: What is The Art of War? An ancient Chinese treatise by Sun Tzu stressing deception, preparation and winning without fighting. What did Clausewitz say about war? That war is the continuation of politics by other means.
+
+Type: explain
+Q: Compare Combined arms and Blitzkrieg (deep dive). What is each one, and what is the key difference between them?
+Model: What is combined arms warfare? Using infantry, armour, artillery and air power together so each covers the others' weaknesses. What was blitzkrieg? Fast, concentrated armoured and air attack to break through and disorganize the enemy.

@@ -105,3 +105,11 @@ Why: Holds most wins. Competed across eras.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rally racing, Karting, Safety innovations, Budget cap).
 Model: How does rallying differ from circuit racing? Cars race one at a time against the clock on varied roads. Why is karting a common start? It teaches racecraft cheaply at an early age. What did the halo device add? A strong frame protecting the driver's head.
+
+Type: explain
+Q: Compare Rally racing and Karting. What is each one, and what is the key difference between them?
+Model: How does rallying differ from circuit racing? Cars race one at a time against the clock on varied roads. Why is karting a common start? It teaches racecraft cheaply at an early age.
+
+Type: explain
+Q: Compare Safety innovations and Budget cap. What is each one, and what is the key difference between them?
+Model: What did the halo device add? A strong frame protecting the driver's head. What is the F1 budget cap? A limit on team spending to level competition.

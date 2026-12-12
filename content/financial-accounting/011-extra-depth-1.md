@@ -118,3 +118,11 @@ Why: It links statements. Treating it as cash.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Revenue recognition, Contra account, Closing entries, Inventory methods).
 Model: When is revenue recognized under accrual accounting? When it is earned, as performance obligations are satisfied. What is a contra asset account? An account that reduces an asset, like accumulated depreciation. What do closing entries do? Reset temporary accounts to zero and move net income to retained earnings.
+
+Type: explain
+Q: Compare Revenue recognition and Contra account. What is each one, and what is the key difference between them?
+Model: When is revenue recognized under accrual accounting? When it is earned, as performance obligations are satisfied. What is a contra asset account? An account that reduces an asset, like accumulated depreciation.
+
+Type: explain
+Q: Compare Closing entries and Inventory methods. What is each one, and what is the key difference between them?
+Model: What do closing entries do? Reset temporary accounts to zero and move net income to retained earnings. What is FIFO? First-in, first-out costing, assuming oldest costs expense first.

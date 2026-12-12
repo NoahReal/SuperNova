@@ -119,3 +119,11 @@ Why: They are rocky. Including Jupiter.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ocean currents, Tides, El Nino, Fossils).
 Model: What drives surface ocean currents? Wind and Earth's rotation. What mainly causes ocean tides? The Moon's gravitational pull, with help from the Sun. What is El Nino? A warming of the equatorial Pacific that changes weather worldwide.
+
+Type: explain
+Q: Compare Ocean currents and Tides. What is each one, and what is the key difference between them?
+Model: What drives surface ocean currents? Wind and Earth's rotation. What mainly causes ocean tides? The Moon's gravitational pull, with help from the Sun.
+
+Type: explain
+Q: Compare El Nino and Fossils. What is each one, and what is the key difference between them?
+Model: What is El Nino? A warming of the equatorial Pacific that changes weather worldwide. What can fossils tell us? Past life, environments and relative ages of rock layers.

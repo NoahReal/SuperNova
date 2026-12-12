@@ -45,55 +45,63 @@ Jura Mountains: Range that gave its name to the Jurassic period.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Moorish palace in Granada.
+Q: Moorish palace in Granada. Which natural wonder or landmark is this?
 A: Alhambra
 Choices: Continental climate ; Great Hungarian Plain
 
 Type: short
-Q: Which nature & landmark fits this description: Rail tunnel under the English Channel, opened in 1994.
+Q: Rail tunnel under the English Channel, opened in 1994. Which natural wonder or landmark is this?
 A: Channel Tunnel
 Choices: Balkan Peninsula ; Strait of Dover
 
 Type: short
-Q: Which nature & landmark fits this description: Former Nazi death camp, now a memorial and museum.
+Q: Former Nazi death camp, now a memorial and museum. Which natural wonder or landmark is this?
 A: Auschwitz-Birkenau
 Choices: Mediterranean Sea ; Bosphorus
 
 Type: short
-Q: Which nature & landmark fits this description: Group of European countries without internal border checks.
+Q: Group of European countries without internal border checks. Which natural wonder or landmark is this?
 A: Schengen Area
 Choices: Mount Etna ; Pyrenees
 
 Type: short
-Q: Which nature & landmark fits this description: Military alliance founded in 1949, including Canada and the US.
+Q: Military alliance founded in 1949, including Canada and the US. Which natural wonder or landmark is this?
 A: NATO
 Choices: Stromboli ; Black Forest
 
 Type: short
-Q: Which nature & landmark fits this description: Range across Bulgaria that gave the Balkan Peninsula its name.
+Q: Range across Bulgaria that gave the Balkan Peninsula its name. Which natural wonder or landmark is this?
 A: Balkan Mountains
 Choices: Irish Sea ; Apennines
 
 Type: short
-Q: Which nature & landmark fits this description: Southern Balkan range with deep gorges.
+Q: Southern Balkan range with deep gorges. Which natural wonder or landmark is this?
 A: Rhodope Mountains
 Choices: Oceanic climate ; Benelux
 
 Type: short
-Q: Which nature & landmark fits this description: Backbone mountain range of mainland Greece.
+Q: Backbone mountain range of mainland Greece. Which natural wonder or landmark is this?
 A: Pindus Mountains
 Choices: Skagerrak and Kattegat ; Mediterranean Sea
 
 Type: short
-Q: Which nature & landmark fits this description: Range along Spain's northern coast.
+Q: Range along Spain's northern coast. Which natural wonder or landmark is this?
 A: Cantabrian Mountains
 Choices: Crimea ; Vatnajökull
 
 Type: short
-Q: Which nature & landmark fits this description: Old volcanic highlands in south-central France.
+Q: Old volcanic highlands in south-central France. Which natural wonder or landmark is this?
 A: Massif Central
 Choices: Iceland (island) ; Alps
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alhambra, Channel Tunnel, Auschwitz-Birkenau, European Union).
 Model: Alhambra: Moorish palace in Granada. Channel Tunnel: Rail tunnel under the English Channel, opened in 1994. Auschwitz-Birkenau: Former Nazi death camp, now a memorial and museum.
+
+Type: explain
+Q: Compare Alhambra and Channel Tunnel. What is each one, and what is the key difference between them?
+Model: Alhambra: Moorish palace in Granada. Channel Tunnel: Rail tunnel under the English Channel, opened in 1994.
+
+Type: explain
+Q: Compare Auschwitz-Birkenau and European Union. What is each one, and what is the key difference between them?
+Model: Auschwitz-Birkenau: Former Nazi death camp, now a memorial and museum. European Union: Political and economic union of 27 countries, most use the euro.

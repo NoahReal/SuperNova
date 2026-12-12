@@ -105,3 +105,11 @@ Why: Natural rights limit rulers. Property emphasis has been criticized.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Utilitarianism, Social contract theory, Rousseau, Rationalism vs empiricism).
 Model: What is utilitarianism? Right actions maximise overall happiness. How do Hobbes and Locke differ? Hobbes sees a strong sovereign as needed to escape war, Locke limits government to protect natural rights. What is Rousseau's general will? The common interest of the people that law should express.
+
+Type: explain
+Q: Compare Utilitarianism and Social contract theory. What is each one, and what is the key difference between them?
+Model: What is utilitarianism? Right actions maximise overall happiness. How do Hobbes and Locke differ? Hobbes sees a strong sovereign as needed to escape war, Locke limits government to protect natural rights.
+
+Type: explain
+Q: Compare Rousseau and Rationalism vs empiricism. What is each one, and what is the key difference between them?
+Model: What is Rousseau's general will? The common interest of the people that law should express. How do rationalists and empiricists differ? Rationalists hold that reason is the main source of knowledge, empiricists say it is sense experience.

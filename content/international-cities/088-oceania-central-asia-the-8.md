@@ -78,3 +78,7 @@ Why: Vladivostok sits on a coast, as a major port and in a cold climate, at abou
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Yerevan, Novosibirsk, Vladivostok).
 Model: Where is Yerevan, and what is it best known for? Armenia. A pink-tuff city beneath Mount Ararat. Where is Novosibirsk, and what is it best known for? Russia. Siberia's largest city on the Ob River. Where is Vladivostok, and what is it best known for? Russia. The Trans-Siberian railway's Pacific terminus.
+
+Type: explain
+Q: Compare Yerevan and Novosibirsk. What is each one, and what is the key difference between them?
+Model: Where is Yerevan, and what is it best known for? Armenia. A pink-tuff city beneath Mount Ararat. Where is Novosibirsk, and what is it best known for? Russia. Siberia's largest city on the Ob River.

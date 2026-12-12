@@ -119,3 +119,11 @@ Why: Both coordinate. Saying they are faster.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Taxonomy, Domains, Bacteria, Viruses).
 Model: What is the order of taxonomic ranks? Domain, kingdom, phylum, class, order, family, genus, species. What are the three domains of life? Bacteria, Archaea and Eukarya. How do bacteria reproduce? By binary fission.
+
+Type: explain
+Q: Compare Taxonomy and Domains. What is each one, and what is the key difference between them?
+Model: What is the order of taxonomic ranks? Domain, kingdom, phylum, class, order, family, genus, species. What are the three domains of life? Bacteria, Archaea and Eukarya.
+
+Type: explain
+Q: Compare Bacteria and Viruses. What is each one, and what is the key difference between them?
+Model: How do bacteria reproduce? By binary fission. Why are viruses not considered cells? They lack cell structure and need hosts to replicate.

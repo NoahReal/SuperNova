@@ -83,55 +83,68 @@ Jamal Musiala: German attacking midfielder known for slaloming dribbles, a Bayer
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Japanese playmaker who came through Barcelona's academy and starred for Real Sociedad.
+Q: Japanese playmaker who came through Barcelona's academy and starred for Real Sociedad. Which player or legend is this?
 A: Takefusa Kubo
 Choices: Benjamin Šeško ; Luis Díaz
 
 Type: short
-Q: Which players & legend fits this description: Fast German winger at Borussia Dortmund.
+Q: Fast German winger at Borussia Dortmund. Which player or legend is this?
 A: Karim Adeyemi
 Choices: Kenan Yıldız ; Tajon Buchanan
 
 Type: short
-Q: Which players & legend fits this description: French forward who nearly won the 2022 World Cup final with a last-minute chance.
+Q: French forward who nearly won the 2022 World Cup final with a last-minute chance. Which player or legend is this?
 A: Randal Kolo Muani
 Choices: Hugo Sánchez ; Endrick
 
 Type: short
-Q: Which players & legend fits this description: Congolese forward known for acrobatic goals at Brentford.
+Q: Congolese forward known for acrobatic goals at Brentford. Which player or legend is this?
 A: Yoane Wissa
 Choices: Giorgi Mamardashvili ; Antoine Semenyo
 
 Type: short
-Q: Which players & legend fits this description: Brazilian teenage striker who joined Real Madrid from Palmeiras.
+Q: Brazilian teenage striker who joined Real Madrid from Palmeiras. Which player or legend is this?
 A: Endrick
 Choices: Rose Lavelle ; Tajon Buchanan
 
 Type: short
-Q: Which players & legend fits this description: Senegalese winger and AFCON winner, a key player at Crystal Palace.
+Q: Senegalese winger and AFCON winner, a key player at Crystal Palace. Which player or legend is this?
 A: Ismaïla Sarr
 Choices: Romário ; Nico Williams
 
 Type: short
-Q: Which players & legend fits this description: Canadian winger who played for Club Brugge and Inter Milan.
+Q: Canadian winger who played for Club Brugge and Inter Milan. Which player or legend is this?
 A: Tajon Buchanan
 Choices: Jules Koundé ; Sandro Tonali
 
 Type: short
-Q: Which players & legend fits this description: Dutch midfielder with smooth dribbling and press resistance, who starred for Ajax before joining Barcelona.
+Q: Dutch midfielder with smooth dribbling and press resistance, who starred for Ajax before joining Barcelona. Which player or legend is this?
 A: Frenkie de Jong
 Choices: Andy Robertson ; Hannah Hampton
 
 Type: short
-Q: Which players & legend fits this description: Norwegian playmaker and Arsenal captain, a former child prodigy who signed for Real Madrid at 16.
+Q: Norwegian playmaker and Arsenal captain, a former child prodigy who signed for Real Madrid at 16. Which player or legend is this?
 A: Martin Ødegaard
 Choices: Mateo Retegui ; Roberto Baggio
 
 Type: short
-Q: Which players & legend fits this description: Portuguese midfielder who runs PSG's possession game, central to their Champions League success.
+Q: Portuguese midfielder who runs PSG's possession game, central to their Champions League success. Which player or legend is this?
 A: Vitinha
 Choices: Josip Stanišić ; Javier Mascherano
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Takefusa Kubo, Kaoru Mitoma, Serhou Guirassy, Karim Adeyemi).
 Model: Takefusa Kubo: Japanese playmaker who came through Barcelona's academy and starred for Real Sociedad. Kaoru Mitoma: Japanese winger famous for dribbling, who wrote a university thesis on dribbling before turning pro. Serhou Guirassy: Guinean striker who scored prolifically for Stuttgart and Dortmund.
+
+Type: explain
+Q: Compare Takefusa Kubo and Kaoru Mitoma. What is each one, and what is the key difference between them?
+Model: Takefusa Kubo: Japanese playmaker who came through Barcelona's academy and starred for Real Sociedad. Kaoru Mitoma: Japanese winger famous for dribbling, who wrote a university thesis on dribbling before turning pro.
+
+Type: explain
+Q: Compare Serhou Guirassy and Karim Adeyemi. What is each one, and what is the key difference between them?
+Model: Serhou Guirassy: Guinean striker who scored prolifically for Stuttgart and Dortmund. Karim Adeyemi: Fast German winger at Borussia Dortmund.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Patrik Schick ; Randal Kolo Muani ; Victor Boniface ; Franco Mastantuono
+Why: Patrik Schick: 2020. Randal Kolo Muani: 2022. Victor Boniface: 2024. Franco Mastantuono: 2025.

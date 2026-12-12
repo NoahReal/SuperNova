@@ -117,3 +117,11 @@ Why: Framework and criterion guide the round. Can become abstract.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Circular reasoning, Cherry picking (deep dive), Equivocation (deep dive), Whataboutism (deep dive)).
 Model: What is circular reasoning? A conclusion assumed in its own premise. What is cherry picking? Selecting only evidence that supports your case. What is equivocation? Using a word with two meanings in the same argument.
+
+Type: explain
+Q: Compare Circular reasoning and Cherry picking (deep dive). What is each one, and what is the key difference between them?
+Model: What is circular reasoning? A conclusion assumed in its own premise. What is cherry picking? Selecting only evidence that supports your case.
+
+Type: explain
+Q: Compare Equivocation (deep dive) and Whataboutism (deep dive). What is each one, and what is the key difference between them?
+Model: What is equivocation? Using a word with two meanings in the same argument. What is whataboutism? Deflecting criticism by pointing to another's wrongdoing.

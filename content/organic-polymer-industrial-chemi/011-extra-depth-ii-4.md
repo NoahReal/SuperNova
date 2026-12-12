@@ -106,3 +106,11 @@ Why: Industry. Ammonia.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rubber, Biodegradable, Microplastics, Cracking).
 Model: What is vulcanization? Heating rubber with sulphur for strength. What is a biodegradable plastic? One microbes can break down. What are microplastics? Plastic particles under 5 mm.
+
+Type: explain
+Q: Compare Rubber and Biodegradable. What is each one, and what is the key difference between them?
+Model: What is vulcanization? Heating rubber with sulphur for strength. What is a biodegradable plastic? One microbes can break down.
+
+Type: explain
+Q: Compare Microplastics and Cracking. What is each one, and what is the key difference between them?
+Model: What are microplastics? Plastic particles under 5 mm. What is cracking in refining? Breaking large hydrocarbons into smaller ones.

@@ -81,3 +81,11 @@ Why: Higher octane tolerates more compression. It does not mean more energy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Esterification, Aromaticity, Fractional distillation, Cracking).
 Model: What is esterification? An acid and alcohol react to form an ester and water. Why is benzene unusually stable? Delocalized pi electrons form a ring with 4n+2 electrons. How does fractional distillation split crude oil? It heats oil and separates fractions by boiling point up a column.
+
+Type: explain
+Q: Compare Esterification and Aromaticity. What is each one, and what is the key difference between them?
+Model: What is esterification? An acid and alcohol react to form an ester and water. Why is benzene unusually stable? Delocalized pi electrons form a ring with 4n+2 electrons.
+
+Type: explain
+Q: Compare Fractional distillation and Cracking. What is each one, and what is the key difference between them?
+Model: How does fractional distillation split crude oil? It heats oil and separates fractions by boiling point up a column. What does catalytic cracking do? It breaks large hydrocarbons into smaller, more valuable ones such as gasoline.

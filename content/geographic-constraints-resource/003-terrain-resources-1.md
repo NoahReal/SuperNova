@@ -94,3 +94,11 @@ Why: Control of upstream flow gives leverage. Treaties and joint management ease
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Landlocked disadvantage, Russia's warm-water ports, Mountains and borders, Deserts and oases).
 Model: Why are landlocked countries poorer on average? They depend on neighbors' ports and roads, raising trade costs. Why does Russia seek warm-water ports? Many of its ports freeze or sit behind chokepoints. How do mountains shape politics? They hinder movement, protect small states and divide regions.
+
+Type: explain
+Q: Compare Landlocked disadvantage and Russia's warm-water ports. What is each one, and what is the key difference between them?
+Model: Why are landlocked countries poorer on average? They depend on neighbors' ports and roads, raising trade costs. Why does Russia seek warm-water ports? Many of its ports freeze or sit behind chokepoints.
+
+Type: explain
+Q: Compare Mountains and borders and Deserts and oases. What is each one, and what is the key difference between them?
+Model: How do mountains shape politics? They hinder movement, protect small states and divide regions. Why do cities form around oases? Water is the limiting resource in deserts, concentrating settlement.

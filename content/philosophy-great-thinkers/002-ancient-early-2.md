@@ -117,3 +117,11 @@ Why: Arguments show that justification is uncertain. Radical skepticism is hard 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Confucius, Taoism, Plato's Forms, Allegory of the cave).
 Model: What did Confucius stress? Ethics through family, ritual and benevolence, with the ruler leading by example. What is the Tao in Taoism? The underlying natural way of things, followed by acting without forcing. What is Plato's theory of Forms? The idea that perfect abstract Forms exist beyond physical things, which are imperfect copies.
+
+Type: explain
+Q: Compare Confucius and Taoism. What is each one, and what is the key difference between them?
+Model: What did Confucius stress? Ethics through family, ritual and benevolence, with the ruler leading by example. What is the Tao in Taoism? The underlying natural way of things, followed by acting without forcing.
+
+Type: explain
+Q: Compare Plato's Forms and Allegory of the cave. What is each one, and what is the key difference between them?
+Model: What is Plato's theory of Forms? The idea that perfect abstract Forms exist beyond physical things, which are imperfect copies. What does the allegory of the cave illustrate? People mistake shadows for reality until education turns them toward truth.

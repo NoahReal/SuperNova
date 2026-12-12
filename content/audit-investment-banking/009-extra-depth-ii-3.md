@@ -105,3 +105,11 @@ Why: 1933. Auditing.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Independence, SOX, PCAOB, Big Four).
 Model: Why must auditors be independent? To keep opinions objective. What did Sarbanes-Oxley do? Strengthened corporate governance and auditing after Enron. What is the PCAOB? The US regulator overseeing public company auditors.
+
+Type: explain
+Q: Compare Independence and SOX. What is each one, and what is the key difference between them?
+Model: Why must auditors be independent? To keep opinions objective. What did Sarbanes-Oxley do? Strengthened corporate governance and auditing after Enron.
+
+Type: explain
+Q: Compare PCAOB and Big Four. What is each one, and what is the key difference between them?
+Model: What is the PCAOB? The US regulator overseeing public company auditors. Who are the Big Four? Deloitte, PwC, EY and KPMG.

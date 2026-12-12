@@ -97,3 +97,11 @@ Why: Damascus sits with a historic old town, in or beside a desert and as a nati
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tel Aviv, Amman, Beirut, Damascus).
 Model: Where is Tel Aviv, and what is it best known for? Israel. Bauhaus White City and a beach-front tech hub. Where is Amman, and what is it best known for? Jordan. Built on hills with a Roman theatre, near Petra. Where is Beirut, and what is it best known for? Lebanon. A Mediterranean capital known as the Paris of the Middle East.
+
+Type: explain
+Q: Compare Tel Aviv and Amman. What is each one, and what is the key difference between them?
+Model: Where is Tel Aviv, and what is it best known for? Israel. Bauhaus White City and a beach-front tech hub. Where is Amman, and what is it best known for? Jordan. Built on hills with a Roman theatre, near Petra.
+
+Type: explain
+Q: Compare Beirut and Damascus. What is each one, and what is the key difference between them?
+Model: Where is Beirut, and what is it best known for? Lebanon. A Mediterranean capital known as the Paris of the Middle East. Where is Damascus, and what is it best known for? Syria. One of the world's oldest continuously inhabited cities.

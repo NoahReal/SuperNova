@@ -82,3 +82,11 @@ Why: It is a fixed phrase made of il (it) + y (there) + a (has). It does not cha
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bonjour vs Salut, S'il vous plaît, Je voudrais, Avoir faim and froid).
 Model: When do you use bonjour versus salut? Bonjour is the polite all-day greeting, salut is informal for friends and family. How do you say please politely to a stranger in French? S'il vous plaît (formal), s'il te plaît with friends. Why is je voudrais better than je veux when ordering? Je voudrais (I would like) is polite, je veux (I want) sounds demanding.
+
+Type: explain
+Q: Compare Bonjour vs Salut and S'il vous plaît. What is each one, and what is the key difference between them?
+Model: When do you use bonjour versus salut? Bonjour is the polite all-day greeting, salut is informal for friends and family. How do you say please politely to a stranger in French? S'il vous plaît (formal), s'il te plaît with friends.
+
+Type: explain
+Q: Compare Je voudrais and Avoir faim and froid. What is each one, and what is the key difference between them?
+Model: Why is je voudrais better than je veux when ordering? Je voudrais (I would like) is polite, je veux (I want) sounds demanding. How do you say I am hungry or cold in French? J'ai faim and j'ai froid: French uses avoir (to have) for states.

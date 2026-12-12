@@ -105,3 +105,11 @@ Why: Plastics. Breaking.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Carboxylic acid, Ester, Amine, Isomers).
 Model: What is a carboxylic acid group? COOH. What are esters? Compounds from acids and alcohols, often fruity. What is an amine? A compound with a nitrogen group derived from ammonia.
+
+Type: explain
+Q: Compare Carboxylic acid and Ester. What is each one, and what is the key difference between them?
+Model: What is a carboxylic acid group? COOH. What are esters? Compounds from acids and alcohols, often fruity.
+
+Type: explain
+Q: Compare Amine and Isomers. What is each one, and what is the key difference between them?
+Model: What is an amine? A compound with a nitrogen group derived from ammonia. What are isomers? Compounds with the same formula but different structure.

@@ -117,3 +117,11 @@ Why: It carries vocabulary. Thinking it is phonetic.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Japanese thanks, Japanese good morning, Japanese goodnight, Japanese sorry).
 Model: How do you say thank you in Japanese? Arigato (ありがとう). How do you say good morning in Japanese? Ohayo gozaimasu (おはようございます). How do you say good night in Japanese? Oyasumi nasai (おやすみなさい).
+
+Type: explain
+Q: Compare Japanese thanks and Japanese good morning. What is each one, and what is the key difference between them?
+Model: How do you say thank you in Japanese? Arigato (ありがとう). How do you say good morning in Japanese? Ohayo gozaimasu (おはようございます).
+
+Type: explain
+Q: Compare Japanese goodnight and Japanese sorry. What is each one, and what is the key difference between them?
+Model: How do you say good night in Japanese? Oyasumi nasai (おやすみなさい). How do you say excuse me or sorry in Japanese? Sumimasen (すみません).

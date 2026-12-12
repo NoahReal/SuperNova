@@ -78,12 +78,12 @@ A: Real Madrid
 Choices: FIFA World Cup 1966 ; Ballon d'Or (men) 1998
 
 Type: recall
-Q: Which championship fits this description: Bayer Leverkusen
+Q: Bayer Leverkusen. Which championship is this?
 A: European Cup / UEFA Champions League 2002
 Choices: European Cup / UEFA Champions League 2023 ; European Cup / UEFA Champions League 2005
 
 Type: recall
-Q: Which championship fits this description: 'Miracle of Istanbul' comeback from 3-0 down
+Q: 'Miracle of Istanbul' comeback from 3-0 down. Which championship is this?
 A: European Cup / UEFA Champions League 2005
 Choices: European Cup / UEFA Champions League 2001 ; European Cup / UEFA Champions League 2012
 
@@ -103,12 +103,12 @@ A: Real Madrid
 Choices: FIFA Club World Cup 2025 ; Seattle Sounders
 
 Type: recall
-Q: Which championship fits this description: Start of three in a row
+Q: Start of three in a row. Which championship is this?
 A: European Cup / UEFA Champions League 2016
 Choices: European Cup / UEFA Champions League 1978 ; European Cup / UEFA Champions League 1999
 
 Type: recall
-Q: Which championship fits this description: Tottenham Hotspur
+Q: Tottenham Hotspur. Which championship is this?
 A: European Cup / UEFA Champions League 2019
 Choices: European Cup / UEFA Champions League 1970 ; European Cup / UEFA Champions League 2024
 
@@ -118,10 +118,23 @@ A: Real Madrid
 Choices: Ballon d'Or (men) 1964 ; Copa América 2015
 
 Type: recall
-Q: Which championship fits this description: Beat Inter 5-0 in the final
+Q: Beat Inter 5-0 in the final. Which championship is this?
 A: European Cup / UEFA Champions League 2025
 Choices: European Cup / UEFA Champions League 2002 ; European Cup / UEFA Champions League 1992
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200, European Cup / UEFA Champions League 200).
 Model: Who was the winner of European Cup / UEFA Champions League 2000? Real Madrid. Which championship fits this description: 1-1 (5-4 pens). European Cup / UEFA Champions League 2001. Which championship fits this description: Bayer Leverkusen. European Cup / UEFA Champions League 2002.
+
+Type: explain
+Q: Compare European Cup / UEFA Champions League 2000 and European Cup / UEFA Champions League 2001. What is each one, and what is the key difference between them?
+Model: Who was the winner of European Cup / UEFA Champions League 2000? Real Madrid. Which championship fits this description: 1-1 (5-4 pens). European Cup / UEFA Champions League 2001.
+
+Type: explain
+Q: Compare European Cup / UEFA Champions League 2002 and European Cup / UEFA Champions League 2003. What is each one, and what is the key difference between them?
+Model: Which championship fits this description: Bayer Leverkusen. European Cup / UEFA Champions League 2002. Which championship fits this description: 0-0 (3-2 pens). European Cup / UEFA Champions League 2003.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: European Cup / UEFA Champions League 2000 ; European Cup / UEFA Champions League 2001 ; European Cup / UEFA Champions League 2002 ; European Cup / UEFA Champions League 2003 ; European Cup / UEFA Champions League 2004
+Why: European Cup / UEFA Champions League 2000: 2000. European Cup / UEFA Champions League 2001: 2001. European Cup / UEFA Champions League 2002: 2002. European Cup / UEFA Champions League 2003: 2003. European Cup / UEFA Champions League 2004: 2004.

@@ -106,3 +106,11 @@ Why: Productivity. Jobs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Railways, Telegraph, Gold standard, Great Depression).
 Model: How did railways change economies? Cut transport costs and unified markets. How did the telegraph change business? Instant long-distance communication. What was the gold standard? Currencies were backed by gold.
+
+Type: explain
+Q: Compare Railways and Telegraph. What is each one, and what is the key difference between them?
+Model: How did railways change economies? Cut transport costs and unified markets. How did the telegraph change business? Instant long-distance communication.
+
+Type: explain
+Q: Compare Gold standard and Great Depression. What is each one, and what is the key difference between them?
+Model: What was the gold standard? Currencies were backed by gold. What caused the Great Depression's spread? Bank failures and falling demand.

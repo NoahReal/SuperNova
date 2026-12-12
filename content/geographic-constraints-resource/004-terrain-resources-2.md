@@ -81,3 +81,11 @@ Why: Groundwater pumping accelerates subsidence. Moving a capital, as Indonesia 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Island chains, Natural harbors, Permafrost and Arctic routes, Rare earths).
 Model: Why is the first island chain strategic? It forms a barrier along East Asia's coast, from Japan to Taiwan and the Philippines, shaping naval access. Why do natural harbors create great cities? Deep sheltered water allows large ships and defense. Why is the Arctic route changing trade? Melting ice opens the Northern Sea Route, cutting Asia-Europe distance.
+
+Type: explain
+Q: Compare Island chains and Natural harbors. What is each one, and what is the key difference between them?
+Model: Why is the first island chain strategic? It forms a barrier along East Asia's coast, from Japan to Taiwan and the Philippines, shaping naval access. Why do natural harbors create great cities? Deep sheltered water allows large ships and defense.
+
+Type: explain
+Q: Compare Permafrost and Arctic routes and Rare earths. What is each one, and what is the key difference between them?
+Model: Why is the Arctic route changing trade? Melting ice opens the Northern Sea Route, cutting Asia-Europe distance. Why are rare earths strategic? They are essential for magnets and electronics, and China dominates processing.

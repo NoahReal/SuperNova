@@ -119,3 +119,11 @@ Why: They contain Everest. Placing them in Europe.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rocky Mountains, Canadian Shield, Prairies, Amazon).
 Model: Where do the Rocky Mountains run? From British Columbia and Alberta south into the United States. What is the Canadian Shield? A huge area of ancient exposed rock covering much of eastern and central Canada. Which provinces are the Prairie provinces? Alberta, Saskatchewan and Manitoba.
+
+Type: explain
+Q: Compare Rocky Mountains and Canadian Shield. What is each one, and what is the key difference between them?
+Model: Where do the Rocky Mountains run? From British Columbia and Alberta south into the United States. What is the Canadian Shield? A huge area of ancient exposed rock covering much of eastern and central Canada.
+
+Type: explain
+Q: Compare Prairies and Amazon. What is each one, and what is the key difference between them?
+Model: Which provinces are the Prairie provinces? Alberta, Saskatchewan and Manitoba. What is the Amazon? The world's largest rainforest and river basin, in South America.

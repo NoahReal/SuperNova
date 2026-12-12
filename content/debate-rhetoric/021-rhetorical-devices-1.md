@@ -30,40 +30,48 @@ Antithesis: Placing contrasting ideas side by side in parallel structure.
 ## Questions
 
 Type: short
-Q: Which rhetorical device fits this description: An appeal to the speaker's credibility or character
+Q: An appeal to the speaker's credibility or character. Which rhetorical device is this?
 A: Ethos
 Choices: Ad nauseam ; Hyperbole
 
 Type: short
-Q: Which rhetorical device fits this description: An appeal to the audience's emotions
+Q: An appeal to the audience's emotions. Which rhetorical device is this?
 A: Pathos
 Choices: Parallelism ; Understatement (meiosis)
 
 Type: short
-Q: Which rhetorical device fits this description: Presenting statistics and a clear argument
+Q: Presenting statistics and a clear argument. Which rhetorical device is this?
 A: Logos
 Choices: Litotes ; Parallelism
 
 Type: short
-Q: Which rhetorical device fits this description: Making an argument at the right moment or using the opportune time
+Q: Making an argument at the right moment or using the opportune time. Which rhetorical device is this?
 A: Kairos
 Choices: Ad nauseam ; Synecdoche
 
 Type: short
-Q: Which rhetorical device fits this description: Repeating a word or phrase at the start of successive clauses
+Q: Repeating a word or phrase at the start of successive clauses. Which rhetorical device is this?
 A: Anaphora
 Choices: Alliteration ; Paradox
 
 Type: short
-Q: Which rhetorical device fits this description: "of the people, by the people, for the people"-style endings
+Q: "of the people, by the people, for the people"-style endings. Which rhetorical device is this?
 A: Epistrophe
 Choices: Zeugma ; Simile
 
 Type: short
-Q: Which rhetorical device fits this description: Placing contrasting ideas side by side in parallel structure
+Q: Placing contrasting ideas side by side in parallel structure. Which rhetorical device is this?
 A: Antithesis
 Choices: Metonymy ; Paradox
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ethos, Pathos, Logos, Kairos).
 Model: Ethos: An appeal to the speaker's credibility or character. Pathos: An appeal to the audience's emotions. Logos: Presenting statistics and a clear argument.
+
+Type: explain
+Q: Compare Ethos and Pathos. What is each one, and what is the key difference between them?
+Model: Ethos: An appeal to the speaker's credibility or character. Pathos: An appeal to the audience's emotions.
+
+Type: explain
+Q: Compare Logos and Kairos. What is each one, and what is the key difference between them?
+Model: Logos: Presenting statistics and a clear argument. Kairos: Making an argument at the right moment or using the opportune time.

@@ -105,3 +105,11 @@ Why: It is a chamber of sober second thought, not elected. Assuming senators are
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Responsible government, Confidence, Division of powers, Charter).
 Model: What is responsible government? The executive (cabinet) must keep the confidence of the elected House, and falls if it loses a confidence vote. What happens if a government loses a confidence vote in the House of Commons? It must resign or ask for an election. Which level of government handles education in Canada? The provinces, under section 93 of the Constitution Act, 1867.
+
+Type: explain
+Q: Compare Responsible government and Confidence. What is each one, and what is the key difference between them?
+Model: What is responsible government? The executive (cabinet) must keep the confidence of the elected House, and falls if it loses a confidence vote. What happens if a government loses a confidence vote in the House of Commons? It must resign or ask for an election.
+
+Type: explain
+Q: Compare Division of powers and Charter. What is each one, and what is the key difference between them?
+Model: Which level of government handles education in Canada? The provinces, under section 93 of the Constitution Act, 1867. What does section 1 of the Charter allow? Reasonable limits on rights that can be justified in a free and democratic society.

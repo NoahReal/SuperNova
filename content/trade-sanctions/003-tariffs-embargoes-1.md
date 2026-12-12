@@ -82,3 +82,11 @@ Why: Cutting banks off hinders international transfers. Alternatives like China'
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Smoot-Hawley, Comparative advantage in trade, WTO, Sanctions effectiveness).
 Model: What did the Smoot-Hawley Tariff do? It raised US tariffs in 1930, prompting retaliation and shrinking world trade. Why do countries gain from trade? They specialize where opportunity cost is lowest and trade for the rest. What does the WTO do? It sets trade rules and settles disputes among members.
+
+Type: explain
+Q: Compare Smoot-Hawley and Comparative advantage in trade. What is each one, and what is the key difference between them?
+Model: What did the Smoot-Hawley Tariff do? It raised US tariffs in 1930, prompting retaliation and shrinking world trade. Why do countries gain from trade? They specialize where opportunity cost is lowest and trade for the rest.
+
+Type: explain
+Q: Compare WTO and Sanctions effectiveness. What is each one, and what is the key difference between them?
+Model: What does the WTO do? It sets trade rules and settles disputes among members. When do sanctions work? When broad coalitions cut vital access and the target has limited alternatives.

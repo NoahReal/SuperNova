@@ -117,3 +117,11 @@ Why: Exchanges build goodwill. Policy hypocrisy undermines it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Intelligence failures, Counterintelligence, Propaganda, Press conference tactics).
 Model: Why do intelligence failures happen? Mirror imaging, confirmation bias and poor information sharing, as before 9/11 and the Iraq war. What is counterintelligence? Efforts to detect and stop foreign spying. How does propaganda work? Emotional, repeated messages shape beliefs and loyalty.
+
+Type: explain
+Q: Compare Intelligence failures and Counterintelligence. What is each one, and what is the key difference between them?
+Model: Why do intelligence failures happen? Mirror imaging, confirmation bias and poor information sharing, as before 9/11 and the Iraq war. What is counterintelligence? Efforts to detect and stop foreign spying.
+
+Type: explain
+Q: Compare Propaganda and Press conference tactics. What is each one, and what is the key difference between them?
+Model: How does propaganda work? Emotional, repeated messages shape beliefs and loyalty. Why do officials use prepared statements? To control the message and avoid errors.

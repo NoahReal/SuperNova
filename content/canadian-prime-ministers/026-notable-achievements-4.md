@@ -117,3 +117,16 @@ Why: Pick the two that fit best and repeat them. Remember the context as well as
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Wilfrid Laurier: Sunny ways, Wilfrid Laurier: Reciprocity, Wilfrid Laurier: signature legacy, Robert Borden: First World War leadershi).
 Model: Which prime minister is linked to Sunny ways (conciliatory approach to French-English relations)? Wilfrid Laurier. Which prime minister is linked to Reciprocity (failed free trade deal with the US that cost him 1911)? Wilfrid Laurier. Name two things Wilfrid Laurier is remembered for. Alberta and Saskatchewan, Naval Service Act.
+
+Type: explain
+Q: Compare Wilfrid Laurier: Sunny ways and Wilfrid Laurier: Reciprocity. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Sunny ways (conciliatory approach to French-English relations)? Wilfrid Laurier. Which prime minister is linked to Reciprocity (failed free trade deal with the US that cost him 1911)? Wilfrid Laurier.
+
+Type: explain
+Q: Compare Wilfrid Laurier: signature legacy and Robert Borden: First World War leadership. What is each one, and what is the key difference between them?
+Model: Name two things Wilfrid Laurier is remembered for. Alberta and Saskatchewan, Naval Service Act. Which prime minister is linked to First World War leadership (led Canada through the war)? Robert Borden.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Wilfrid Laurier: Reciprocity ; Robert Borden: Conscription ; Robert Borden: Separate signature at Versailles
+Why: Wilfrid Laurier: Reciprocity: 1911. Robert Borden: Conscription: 1917. Robert Borden: Separate signature at Versailles: 1919.

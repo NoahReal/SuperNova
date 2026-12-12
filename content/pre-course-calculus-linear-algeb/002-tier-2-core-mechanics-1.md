@@ -106,3 +106,11 @@ Why: Links to solvability. Treating it as always bad.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Power rule, Chain rule, Product rule, Fundamental theorem).
 Model: What is the derivative of x squared? Two x. When do you use the chain rule? When differentiating a function inside another function. How do you differentiate a product of functions? Derivative of first times second plus first times derivative of second.
+
+Type: explain
+Q: Compare Power rule and Chain rule. What is each one, and what is the key difference between them?
+Model: What is the derivative of x squared? Two x. When do you use the chain rule? When differentiating a function inside another function.
+
+Type: explain
+Q: Compare Product rule and Fundamental theorem. What is each one, and what is the key difference between them?
+Model: How do you differentiate a product of functions? Derivative of first times second plus first times derivative of second. What does the fundamental theorem of calculus connect? Differentiation and integration as inverse operations.

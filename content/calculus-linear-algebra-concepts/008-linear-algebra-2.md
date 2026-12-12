@@ -117,3 +117,11 @@ Why: It gives every vector a unique coordinate representation. A space has many 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Systems of equations, Principal component analysis, Vector, Dot product).
 Model: When does a linear system have no unique solution? When equations are dependent or contradictory. What does PCA do? Finds directions of greatest variance to reduce dimensions. What is a vector, geometrically and algebraically? An object with magnitude and direction, written as an ordered list of numbers.
+
+Type: explain
+Q: Compare Systems of equations and Principal component analysis. What is each one, and what is the key difference between them?
+Model: When does a linear system have no unique solution? When equations are dependent or contradictory. What does PCA do? Finds directions of greatest variance to reduce dimensions.
+
+Type: explain
+Q: Compare Vector and Dot product. What is each one, and what is the key difference between them?
+Model: What is a vector, geometrically and algebraically? An object with magnitude and direction, written as an ordered list of numbers. What does the dot product of two vectors measure? How much they point in the same direction, equal to the product of their lengths times cos of the angle between them.

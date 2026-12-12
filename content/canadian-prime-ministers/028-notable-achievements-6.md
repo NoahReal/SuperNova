@@ -117,3 +117,16 @@ Why: Tie each achievement to one name and a decade. Many policies span governmen
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (R. B. Bennett: Bank of Canada, R. B. Bennett: CBC precursor, R. B. Bennett: Canadian Wheat Board, R. B. Bennett: Bennett New Deal).
 Model: Which prime minister is linked to Bank of Canada (founded in 1934)? R. B. Bennett. Which prime minister is linked to CBC precursor (created a public broadcaster in 1932)? R. B. Bennett. Which prime minister is linked to Canadian Wheat Board (created in 1935)? R. B. Bennett.
+
+Type: explain
+Q: Compare R. B. Bennett: Bank of Canada and R. B. Bennett: CBC precursor. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Bank of Canada (founded in 1934)? R. B. Bennett. Which prime minister is linked to CBC precursor (created a public broadcaster in 1932)? R. B. Bennett.
+
+Type: explain
+Q: Compare R. B. Bennett: Canadian Wheat Board and R. B. Bennett: Bennett New Deal. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Canadian Wheat Board (created in 1935)? R. B. Bennett. Which prime minister is linked to Bennett New Deal (1935 radio broadcasts promising reforms)? R. B. Bennett.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: R. B. Bennett: CBC precursor ; R. B. Bennett: Bank of Canada ; R. B. Bennett: Canadian Wheat Board ; Louis St. Laurent: Newfoundland joins
+Why: R. B. Bennett: CBC precursor: 1932. R. B. Bennett: Bank of Canada: 1934. R. B. Bennett: Canadian Wheat Board: 1935. Louis St. Laurent: Newfoundland joins: 1949.

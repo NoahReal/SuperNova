@@ -118,3 +118,16 @@ Why: Canada. 1988.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Modern Olympics, Olympic rings, Olympic cycle, Motto).
 Model: When were the first modern Olympics? 1896 in Athens. What do the Olympic rings represent? The union of five continents. How often are Summer Games held? Every four years.
+
+Type: explain
+Q: Compare Modern Olympics and Olympic rings. What is each one, and what is the key difference between them?
+Model: When were the first modern Olympics? 1896 in Athens. What do the Olympic rings represent? The union of five continents.
+
+Type: explain
+Q: Compare Olympic cycle and Motto. What is each one, and what is the key difference between them?
+Model: How often are Summer Games held? Every four years. What is the Olympic motto? Faster, Higher, Stronger, Together.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Modern Olympics ; Toronto ; Calgary ; Vancouver
+Why: Modern Olympics: 1896. Toronto: 1976. Calgary: 1988. Vancouver: 2010.

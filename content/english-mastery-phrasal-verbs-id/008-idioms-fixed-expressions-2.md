@@ -117,3 +117,11 @@ Why: Example: After three attempts, he threw in the towel. Boxing origin.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Back to square one, Burn the midnight oil, Spill the beans, Under the weather).
 Model: What does the idiom “back to square one” mean? Back at the beginning after a failure. What does the idiom “burn the midnight oil” mean? To work or study late into the night. What does the idiom “spill the beans” mean? To reveal a secret.
+
+Type: explain
+Q: Compare Back to square one and Burn the midnight oil. What is each one, and what is the key difference between them?
+Model: What does the idiom “back to square one” mean? Back at the beginning after a failure. What does the idiom “burn the midnight oil” mean? To work or study late into the night.
+
+Type: explain
+Q: Compare Spill the beans and Under the weather. What is each one, and what is the key difference between them?
+Model: What does the idiom “spill the beans” mean? To reveal a secret. What does the idiom “under the weather” mean? Slightly ill.

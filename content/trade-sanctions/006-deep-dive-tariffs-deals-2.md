@@ -105,3 +105,11 @@ Why: It raised de-dollarisation talk. The dollar remains dominant.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (GATT, NAFTA to CUSMA, Economic coercion, Embargo vs sanction).
 Model: What was the GATT? A 1947 trade agreement that lowered tariffs and became the WTO in 1995. What replaced NAFTA? CUSMA, effective in 2020. What is economic coercion? Using trade or finance pressure to force political change.
+
+Type: explain
+Q: Compare GATT and NAFTA to CUSMA. What is each one, and what is the key difference between them?
+Model: What was the GATT? A 1947 trade agreement that lowered tariffs and became the WTO in 1995. What replaced NAFTA? CUSMA, effective in 2020.
+
+Type: explain
+Q: Compare Economic coercion and Embargo vs sanction. What is each one, and what is the key difference between them?
+Model: What is economic coercion? Using trade or finance pressure to force political change. How do embargoes differ from sanctions? An embargo bans trade with a country, sanctions can be targeted measures.

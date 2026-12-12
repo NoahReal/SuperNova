@@ -30,40 +30,48 @@ Framework: Pre-built code structure (React, Django, Flask).
 ## Questions
 
 Type: short
-Q: Which tech term fits this description: A bit is a 0 or 1, a byte is 8 bits. KB, MB, GB, TB scale by about 1,000 each.
+Q: A bit is a 0 or 1, a byte is 8 bits. KB, MB, GB, TB scale by about 1,000 each. Which tech term is this?
 A: Bit / byte
 Choices: VR / AR ; SaaS
 
 Type: short
-Q: Which tech term fits this description: How much data a connection can carry per second (Mbps).
+Q: How much data a connection can carry per second (Mbps). Which tech term is this?
 A: Bandwidth
 Choices: Front end / back end ; Edge computing
 
 Type: short
-Q: Which tech term fits this description: Delay before data arrives (ms).
+Q: Delay before data arrives (ms). Which tech term is this?
 A: Latency
 Choices: Silicon Valley ; Front end / back end
 
 Type: short
-Q: Which tech term fits this description: Code anyone can view, use and modify (Linux, Python).
+Q: Code anyone can view, use and modify (Linux, Python). Which tech term is this?
 A: Open source
 Choices: IoT ; SaaS
 
 Type: short
-Q: Which tech term fits this description: What users see (HTML, CSS, JavaScript) vs servers and databases (Python, Node.js).
+Q: What users see (HTML, CSS, JavaScript) vs servers and databases (Python, Node.js). Which tech term is this?
 A: Front end / back end
 Choices: Zero-day ; Latency
 
 Type: short
-Q: Which tech term fits this description: Working on both front and back end.
+Q: Working on both front and back end. Which tech term is this?
 A: Full stack
 Choices: Edge computing ; Version control / Git
 
 Type: short
-Q: Which tech term fits this description: Pre-built code structure (React, Django, Flask).
+Q: Pre-built code structure (React, Django, Flask). Which tech term is this?
 A: Framework
 Choices: IoT ; VPN
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bit / byte, Bandwidth, Latency, Open source).
 Model: Bit / byte: A bit is a 0 or 1, a byte is 8 bits. KB, MB, GB, TB scale by about 1,000 each. Bandwidth: How much data a connection can carry per second (Mbps). Latency: Delay before data arrives (ms).
+
+Type: explain
+Q: Compare Bit / byte and Bandwidth. What is each one, and what is the key difference between them?
+Model: Bit / byte: A bit is a 0 or 1, a byte is 8 bits. KB, MB, GB, TB scale by about 1,000 each. Bandwidth: How much data a connection can carry per second (Mbps).
+
+Type: explain
+Q: Compare Latency and Open source. What is each one, and what is the key difference between them?
+Model: Latency: Delay before data arrives (ms). Open source: Code anyone can view, use and modify (Linux, Python).

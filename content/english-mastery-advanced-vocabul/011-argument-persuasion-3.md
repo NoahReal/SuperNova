@@ -93,3 +93,11 @@ Why: Example: She rationalized skipping the gym. Implies self-deception.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Contentious, Dogmatic, Pedantic, Platitude).
 Model: What does “contentious” (kun-TEN-shus) mean? Causing or likely to cause disagreement. What does “dogmatic” (dog-MAT-ik) mean? Insisting that one's views are correct and not open to question. What does “pedantic” (puh-DAN-tik) mean? Overly concerned with minor details or rules.
+
+Type: explain
+Q: Compare Contentious and Dogmatic. What is each one, and what is the key difference between them?
+Model: What does “contentious” (kun-TEN-shus) mean? Causing or likely to cause disagreement. What does “dogmatic” (dog-MAT-ik) mean? Insisting that one's views are correct and not open to question.
+
+Type: explain
+Q: Compare Pedantic and Platitude. What is each one, and what is the key difference between them?
+Model: What does “pedantic” (puh-DAN-tik) mean? Overly concerned with minor details or rules. What does “platitude” (PLAT-ih-tyood) mean? A remark that is overused and lacks originality.

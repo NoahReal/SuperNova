@@ -104,3 +104,11 @@ Why: Core modelling tool. Interpreting the slope as causal.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Normal distribution, Central limit theorem, Confidence interval, P-value).
 Model: Roughly what share of data lies within two standard deviations of the mean in a normal distribution? About 95 percent. What does the central limit theorem say about sample means? They become approximately normal as sample size grows, regardless of the population shape. What does a 95 percent confidence interval mean? The procedure captures the true value in 95 percent of repeated samples.
+
+Type: explain
+Q: Compare Normal distribution and Central limit theorem. What is each one, and what is the key difference between them?
+Model: Roughly what share of data lies within two standard deviations of the mean in a normal distribution? About 95 percent. What does the central limit theorem say about sample means? They become approximately normal as sample size grows, regardless of the population shape.
+
+Type: explain
+Q: Compare Confidence interval and P-value. What is each one, and what is the key difference between them?
+Model: What does a 95 percent confidence interval mean? The procedure captures the true value in 95 percent of repeated samples. What is a p-value? The probability of data at least this extreme if the null hypothesis is true.

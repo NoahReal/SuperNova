@@ -118,3 +118,11 @@ Why: Example: He remained obstinate despite the evidence. Negative, tenacious is
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Magnanimous, Taciturn, Loquacious, Gregarious).
 Model: What does “magnanimous” (mag-NAN-ih-mus) mean? Generous and forgiving, especially towards a rival. What does “taciturn” (TAS-ih-turn) mean? Reserved and saying little. What does “loquacious” (loh-KWAY-shus) mean? Talking a lot.
+
+Type: explain
+Q: Compare Magnanimous and Taciturn. What is each one, and what is the key difference between them?
+Model: What does “magnanimous” (mag-NAN-ih-mus) mean? Generous and forgiving, especially towards a rival. What does “taciturn” (TAS-ih-turn) mean? Reserved and saying little.
+
+Type: explain
+Q: Compare Loquacious and Gregarious. What is each one, and what is the key difference between them?
+Model: What does “loquacious” (loh-KWAY-shus) mean? Talking a lot. What does “gregarious” (grih-GAIR-ee-us) mean? Fond of company and sociable.

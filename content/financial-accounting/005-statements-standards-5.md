@@ -117,3 +117,11 @@ Why: Higher leverage magnifies returns and risk. Leverage raises bankruptcy risk
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Matching principle, Depreciation, Straight-line vs declining, Current vs non-current).
 Model: What is the matching principle? Expenses are recorded in the same period as the revenues they help produce. What is depreciation? The systematic allocation of an asset's cost over its useful life. How does declining balance depreciation differ from straight-line? It charges more expense early and less later.
+
+Type: explain
+Q: Compare Matching principle and Depreciation. What is each one, and what is the key difference between them?
+Model: What is the matching principle? Expenses are recorded in the same period as the revenues they help produce. What is depreciation? The systematic allocation of an asset's cost over its useful life.
+
+Type: explain
+Q: Compare Straight-line vs declining and Current vs non-current. What is each one, and what is the key difference between them?
+Model: How does declining balance depreciation differ from straight-line? It charges more expense early and less later. What are current assets? Assets expected to be turned into cash or used within one year or operating cycle.

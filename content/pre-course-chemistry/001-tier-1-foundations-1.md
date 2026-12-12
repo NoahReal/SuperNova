@@ -80,3 +80,11 @@ Why: Gas laws and phase changes. Forgetting particles still move in solids.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Atom structure, Periodic trends, Ionic vs covalent, Mole).
 Model: What determines an element's identity? The number of protons (atomic number). How does atomic radius change across a period and down a group? It decreases across a period and increases down a group. How do ionic and covalent bonds differ? Ionic transfers electrons, covalent shares them.
+
+Type: explain
+Q: Compare Atom structure and Periodic trends. What is each one, and what is the key difference between them?
+Model: What determines an element's identity? The number of protons (atomic number). How does atomic radius change across a period and down a group? It decreases across a period and increases down a group.
+
+Type: explain
+Q: Compare Ionic vs covalent and Mole. What is each one, and what is the key difference between them?
+Model: How do ionic and covalent bonds differ? Ionic transfers electrons, covalent shares them. What is a mole? 6.022 x 10^23 particles, a bridge between mass and counting.

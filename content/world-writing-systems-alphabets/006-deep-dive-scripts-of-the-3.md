@@ -93,3 +93,11 @@ Why: Numbers still run left to right. Mixed text needs bidirectional support.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chinese radicals, Pinyin, Arabic ligatures, Cyrillic origins).
 Model: What are radicals in Chinese characters? Components that hint at meaning and organise dictionaries. What is Pinyin? A system for writing Chinese sounds in the Latin alphabet. Why do Arabic letters change shape? Letters connect and take different forms by position.
+
+Type: explain
+Q: Compare Chinese radicals and Pinyin. What is each one, and what is the key difference between them?
+Model: What are radicals in Chinese characters? Components that hint at meaning and organise dictionaries. What is Pinyin? A system for writing Chinese sounds in the Latin alphabet.
+
+Type: explain
+Q: Compare Arabic ligatures and Cyrillic origins. What is each one, and what is the key difference between them?
+Model: Why do Arabic letters change shape? Letters connect and take different forms by position. Who is Cyrillic named after? Saint Cyril, who with Methodius created a script for the Slavs.

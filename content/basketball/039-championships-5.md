@@ -49,7 +49,7 @@ NBA Finals 2026: Finals MVP: Jalen Brunson; beat San Antonio 4-1, first title si
 ## Questions
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Dirk Nowitzki
+Q: Finals MVP: Dirk Nowitzki. Which championship is this?
 A: NBA Finals 2011
 Choices: WNBA Finals 2024 ; Steve Nash (Canada)
 
@@ -59,12 +59,12 @@ A: Miami Heat
 Choices: Spain ; Panathinaikos
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Kawhi Leonard
+Q: Finals MVP: Kawhi Leonard. Which championship is this?
 A: NBA Finals 2014
 Choices: NBA Finals 2021 ; Nikola Jokić
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Andre Iguodala
+Q: Finals MVP: Andre Iguodala. Which championship is this?
 A: NBA Finals 2015
 Choices: Fenerbahçe ; NCAA men's basketball (March Madness) 2003
 
@@ -74,30 +74,43 @@ A: Golden State Warriors
 Choices: NBA Finals 2006 ; NBA Finals 1966
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Kawhi Leonard, first title for a Canadian team
+Q: Finals MVP: Kawhi Leonard, first title for a Canadian team. Which championship is this?
 A: NBA Finals 2019
 Choices: NCAA women's basketball 2021 ; NBA Finals 1996
 
 Type: short
-Q: Which championship fits this description: Finals MVP: LeBron James, played in the Orlando 'bubble'
+Q: Finals MVP: LeBron James, played in the Orlando 'bubble'. Which championship is this?
 A: NBA Finals 2020
 Choices: Real Madrid ; Milwaukee Bucks
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Stephen Curry
+Q: Finals MVP: Stephen Curry. Which championship is this?
 A: NBA Finals 2022
 Choices: Cancelled ; NBA MVP (regular season) 2014-15
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Nikola Jokić
+Q: Finals MVP: Nikola Jokić. Which championship is this?
 A: NBA Finals 2023
 Choices: NCAA men's basketball (March Madness) 2002 ; Minnesota Lynx
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Shai Gilgeous-Alexander, beat Indiana in 7
+Q: Finals MVP: Shai Gilgeous-Alexander, beat Indiana in 7. Which championship is this?
 A: NBA Finals 2025
 Choices: NBA Finals 1949 ; NBA Finals 1957
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NBA Finals 2011, NBA Finals 2012, NBA Finals 2013, NBA Finals 2014).
 Model: NBA Finals 2011: Finals MVP: Dirk Nowitzki. Who was the winner of NBA Finals 2012? Miami Heat. Who was the winner of NBA Finals 2013? Miami Heat.
+
+Type: explain
+Q: Compare NBA Finals 2011 and NBA Finals 2012. What is each one, and what is the key difference between them?
+Model: NBA Finals 2011: Finals MVP: Dirk Nowitzki. Who was the winner of NBA Finals 2012? Miami Heat.
+
+Type: explain
+Q: Compare NBA Finals 2013 and NBA Finals 2014. What is each one, and what is the key difference between them?
+Model: Who was the winner of NBA Finals 2013? Miami Heat. NBA Finals 2014: Finals MVP: Kawhi Leonard.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: NBA Finals 2011 ; NBA Finals 2012 ; NBA Finals 2013 ; NBA Finals 2014 ; NBA Finals 2015
+Why: NBA Finals 2011: 2011. NBA Finals 2012: 2012. NBA Finals 2013: 2013. NBA Finals 2014: 2014. NBA Finals 2015: 2015.

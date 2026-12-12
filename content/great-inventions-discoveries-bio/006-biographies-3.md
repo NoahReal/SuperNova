@@ -93,3 +93,11 @@ Why: His spending affected gold prices. Details come from limited sources.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Florence Nightingale, Charles Darwin (deep dive), Cleopatra, Confucius (deep dive)).
 Model: Who was Florence Nightingale? The founder of modern nursing, who improved hygiene and used statistics during the Crimean War. Who was Charles Darwin? The naturalist who proposed evolution by natural selection in On the Origin of Species (1859). Who was Cleopatra VII? The last active ruler of Ptolemaic Egypt, allied with Caesar and Mark Antony and died in 30 BC.
+
+Type: explain
+Q: Compare Florence Nightingale and Charles Darwin (deep dive). What is each one, and what is the key difference between them?
+Model: Who was Florence Nightingale? The founder of modern nursing, who improved hygiene and used statistics during the Crimean War. Who was Charles Darwin? The naturalist who proposed evolution by natural selection in On the Origin of Species (1859).
+
+Type: explain
+Q: Compare Cleopatra and Confucius (deep dive). What is each one, and what is the key difference between them?
+Model: Who was Cleopatra VII? The last active ruler of Ptolemaic Egypt, allied with Caesar and Mark Antony and died in 30 BC. Who was Confucius? A Chinese philosopher of about 500 BC who stressed ethics, family duty and good government.

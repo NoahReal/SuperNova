@@ -117,3 +117,11 @@ Why: Needs vary. Ten.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Added sugar, Saturated fat, Trans fat, Omega-3).
 Model: What is a common sugar limit? Under 10 percent of calories. Why limit saturated fat? It raises LDL cholesterol. Why avoid trans fat? It raises LDL and lowers HDL.
+
+Type: explain
+Q: Compare Added sugar and Saturated fat. What is each one, and what is the key difference between them?
+Model: What is a common sugar limit? Under 10 percent of calories. Why limit saturated fat? It raises LDL cholesterol.
+
+Type: explain
+Q: Compare Trans fat and Omega-3. What is each one, and what is the key difference between them?
+Model: Why avoid trans fat? It raises LDL and lowers HDL. What is a source of omega-3? Fatty fish, flax and walnuts.

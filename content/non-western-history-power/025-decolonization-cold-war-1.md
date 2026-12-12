@@ -82,3 +82,16 @@ Why: Land seizure for white settlers fed grievances. It sped Kenyan independence
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bandung Conference, Indian independence, Indonesian independence, Vietnam from Dien Bien Phu).
 Model: What was the 1955 Bandung Conference? A meeting of 29 Asian and African states opposing colonialism and rejecting bloc politics. How did India win independence? Through mass nonviolent campaigns led by Gandhi and the Congress, plus postwar British exhaustion, in 1947. How did Indonesia gain independence? Sukarno declared it in 1945 and the Dutch finally recognized it in 1949 after armed and diplomatic struggle.
+
+Type: explain
+Q: Compare Bandung Conference and Indian independence. What is each one, and what is the key difference between them?
+Model: What was the 1955 Bandung Conference? A meeting of 29 Asian and African states opposing colonialism and rejecting bloc politics. How did India win independence? Through mass nonviolent campaigns led by Gandhi and the Congress, plus postwar British exhaustion, in 1947.
+
+Type: explain
+Q: Compare Indonesian independence and Vietnam from Dien Bien Phu. What is each one, and what is the key difference between them?
+Model: How did Indonesia gain independence? Sukarno declared it in 1945 and the Dutch finally recognized it in 1949 after armed and diplomatic struggle. How did the French lose Indochina? Viet Minh forces under Giap defeated France at Dien Bien Phu in 1954 and the Geneva Accords split Vietnam.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Indonesian independence ; Indian independence ; Vietnam from Dien Bien Phu ; Bandung Conference
+Why: Indonesian independence: 1945. Indian independence: 1947. Vietnam from Dien Bien Phu: 1954. Bandung Conference: 1955.

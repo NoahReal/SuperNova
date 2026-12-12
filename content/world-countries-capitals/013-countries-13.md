@@ -47,55 +47,63 @@ Zimbabwe: Green, gold, red and black stripes with a white triangle and Zimbabwe 
 ## Questions
 
 Type: short
-Q: Which country fits this description: One of the smallest and lowest-lying countries, threatened by rising seas, earns money from its ".tv" web domain.
+Q: One of the smallest and lowest-lying countries, threatened by rising seas, earns money from its ".tv" web domain. Which country is this?
 A: Tuvalu
 Choices: Benin ; Niger
 
 Type: short
-Q: Which country fits this description: Black, yellow and red stripes with a grey crowned crane
+Q: Black, yellow and red stripes with a grey crowned crane. Which country is this?
 A: Uganda
 Choices: Portugal ; Yemen
 
 Type: short
-Q: Which country fits this description: Seven emirates including Dubai, home of the Burj Khalifa, the tallest building.
+Q: Seven emirates including Dubai, home of the Burj Khalifa, the tallest building. Which country is this?
 A: United Arab Emirates
 Choices: Niger ; Armenia
 
 Type: short
-Q: Which country fits this description: The Union Jack, combining the crosses of England, Scotland and Ireland
+Q: The Union Jack, combining the crosses of England, Scotland and Ireland. Which country is this?
 A: United Kingdom
 Choices: Mozambique ; Bolivia
 
 Type: short
-Q: Which country fits this description: Won the first World Cup (1930), one of the most stable democracies in Latin America.
+Q: Won the first World Cup (1930), one of the most stable democracies in Latin America. Which country is this?
 A: Uruguay
 Choices: Tajikistan ; Burkina Faso
 
 Type: short
-Q: Which country fits this description: Silk Road cities Samarkand and Bukhara, one of two double-landlocked countries.
+Q: Silk Road cities Samarkand and Bukhara, one of two double-landlocked countries. Which country is this?
 A: Uzbekistan
 Choices: Russia ; Liberia
 
 Type: short
-Q: Which country fits this description: World's smallest country, run by the Pope, inside Rome, one of two square flags.
+Q: World's smallest country, run by the Pope, inside Rome, one of two square flags. Which country is this?
 A: Vatican City
 Choices: North Macedonia ; Suriname
 
 Type: short
-Q: Which country fits this description: Has Angel Falls, the highest waterfall, and the largest proven oil reserves.
+Q: Has Angel Falls, the highest waterfall, and the largest proven oil reserves. Which country is this?
 A: Venezuela
 Choices: Namibia ; Côte d'Ivoire (Ivory Coast)
 
 Type: short
-Q: Which country fits this description: At the southern tip of Arabia, in a long civil war.
+Q: At the southern tip of Arabia, in a long civil war. Which country is this?
 A: Yemen
 Choices: Kiribati ; Nigeria
 
 Type: short
-Q: Which country fits this description: Green with an orange eagle and red, black and orange bars
+Q: Green with an orange eagle and red, black and orange bars. Which country is this?
 A: Zambia
 Choices: Vietnam ; Nigeria
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tuvalu, Uganda, Ukraine, United Arab Emirates).
 Model: Tuvalu: One of the smallest and lowest-lying countries, threatened by rising seas, earns money from its ".tv" web domain. Uganda: Black, yellow and red stripes with a grey crowned crane. Ukraine: Largest country entirely in Europe, a major grain exporter, invaded by Russia in 2022.
+
+Type: explain
+Q: Compare Tuvalu and Uganda. What is each one, and what is the key difference between them?
+Model: Tuvalu: One of the smallest and lowest-lying countries, threatened by rising seas, earns money from its ".tv" web domain. Uganda: Black, yellow and red stripes with a grey crowned crane.
+
+Type: explain
+Q: Compare Ukraine and United Arab Emirates. What is each one, and what is the key difference between them?
+Model: Ukraine: Largest country entirely in Europe, a major grain exporter, invaded by Russia in 2022. United Arab Emirates: Seven emirates including Dubai, home of the Burj Khalifa, the tallest building.

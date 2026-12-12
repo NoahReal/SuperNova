@@ -41,55 +41,63 @@ Dirk Nowitzki: German forward with the unblockable fadeaway who won the 2011 tit
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Canadian forward who has played for Minnesota.
+Q: Canadian forward who has played for Minnesota. Which player or legend is this?
 A: Bridget Carleton
 Choices: James Harden ; Paul George
 
 Type: short
-Q: Which players & legend fits this description: Widely considered the greatest ever: six titles, six Finals MVPs, five MVPs with the Chicago Bulls.
+Q: Widely considered the greatest ever: six titles, six Finals MVPs, five MVPs with the Chicago Bulls. Which player or legend is this?
 A: Michael Jordan
 Choices: Dražen Petrović ; Chelsea Gray
 
 Type: short
-Q: Which players & legend fits this description: Lakers icon with five titles and an 81-point game, died in a 2020 helicopter crash.
+Q: Lakers icon with five titles and an 81-point game, died in a 2020 helicopter crash. Which player or legend is this?
 A: Kobe Bryant
 Choices: Tim Duncan ; Tyrese Haliburton
 
 Type: short
-Q: Which players & legend fits this description: 6-foot-9 point guard who won five titles with the "Showtime" Lakers.
+Q: 6-foot-9 point guard who won five titles with the "Showtime" Lakers. Which player or legend is this?
 A: Magic Johnson
 Choices: Toni Kukoč ; Jalen Williams
 
 Type: short
-Q: Which players & legend fits this description: Celtics forward with three titles and three straight MVPs, Magic's great rival.
+Q: Celtics forward with three titles and three straight MVPs, Magic's great rival. Which player or legend is this?
 A: Larry Bird
 Choices: Sheryl Swoopes ; Allen Iverson
 
 Type: short
-Q: Which players & legend fits this description: Won 11 titles in 13 seasons with Boston, the greatest winner in team sports history.
+Q: Won 11 titles in 13 seasons with Boston, the greatest winner in team sports history. Which player or legend is this?
 A: Bill Russell
 Choices: Vassilis Spanoulis ; Chris Paul
 
 Type: short
-Q: Which players & legend fits this description: Scored 100 points in a game and averaged over 50 in a season.
+Q: Scored 100 points in a game and averaged over 50 in a season. Which player or legend is this?
 A: Wilt Chamberlain
 Choices: Nikola Jokić ; Anthony Davis
 
 Type: short
-Q: Which players & legend fits this description: Dominant center who won four titles and became a beloved TV personality.
+Q: Dominant center who won four titles and became a beloved TV personality. Which player or legend is this?
 A: Shaquille O'Neal
 Choices: LeBron James ; Nick Nurse
 
 Type: short
-Q: Which players & legend fits this description: "The Big Fundamental," five-time champion with San Antonio.
+Q: "The Big Fundamental," five-time champion with San Antonio. Which player or legend is this?
 A: Tim Duncan
 Choices: Šarūnas Jasikevičius ; Zach Edey
 
 Type: short
-Q: Which players & legend fits this description: Nigerian-born center famous for the "Dream Shake," back-to-back champion with Houston.
+Q: Nigerian-born center famous for the "Dream Shake," back-to-back champion with Houston. Which player or legend is this?
 A: Hakeem Olajuwon
 Choices: Andrew Wiggins ; Allen Iverson
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bridget Carleton, Michael Jordan, Kobe Bryant, Magic Johnson).
 Model: Bridget Carleton: Canadian forward who has played for Minnesota. Michael Jordan: Widely considered the greatest ever: six titles, six Finals MVPs, five MVPs with the Chicago Bulls. Kobe Bryant: Lakers icon with five titles and an 81-point game, died in a 2020 helicopter crash.
+
+Type: explain
+Q: Compare Bridget Carleton and Michael Jordan. What is each one, and what is the key difference between them?
+Model: Bridget Carleton: Canadian forward who has played for Minnesota. Michael Jordan: Widely considered the greatest ever: six titles, six Finals MVPs, five MVPs with the Chicago Bulls.
+
+Type: explain
+Q: Compare Kobe Bryant and Magic Johnson. What is each one, and what is the key difference between them?
+Model: Kobe Bryant: Lakers icon with five titles and an 81-point game, died in a 2020 helicopter crash. Magic Johnson: 6-foot-9 point guard who won five titles with the "Showtime" Lakers.

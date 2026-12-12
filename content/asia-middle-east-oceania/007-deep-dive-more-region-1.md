@@ -94,3 +94,11 @@ Why: Variable. Floods and drought.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Himalayas, Strait of Hormuz, Persian Gulf states, Indonesia).
 Model: What formed the Himalayas? India colliding with Eurasia. Why is Hormuz important? A fifth of oil passes through it. What do Gulf economies depend on? Oil and gas revenue.
+
+Type: explain
+Q: Compare Himalayas and Strait of Hormuz. What is each one, and what is the key difference between them?
+Model: What formed the Himalayas? India colliding with Eurasia. Why is Hormuz important? A fifth of oil passes through it.
+
+Type: explain
+Q: Compare Persian Gulf states and Indonesia. What is each one, and what is the key difference between them?
+Model: What do Gulf economies depend on? Oil and gas revenue. What is notable about Indonesia? The largest archipelago with the biggest Muslim population.

@@ -33,45 +33,53 @@ Marseille: France's oldest city and Mediterranean port.
 ## Questions
 
 Type: short
-Q: Which city fits this description: Russian capital with the Kremlin and Red Square.
+Q: Russian capital with the Kremlin and Red Square. Which city is this?
 A: Moscow
 Choices: Oslo ; London
 
 Type: short
-Q: Which city fits this description: Russia's imperial former capital with the Hermitage museum.
+Q: Russia's imperial former capital with the Hermitage museum. Which city is this?
 A: Saint Petersburg
 Choices: The Hague ; Berlin
 
 Type: short
-Q: Which city fits this description: Ukraine's capital on the Dnipro River.
+Q: Ukraine's capital on the Dnipro River. Which city is this?
 A: Kyiv
 Choices: Rome ; Liverpool
 
 Type: short
-Q: Which city fits this description: Industrial Revolution city, home of two big football clubs.
+Q: Industrial Revolution city, home of two big football clubs. Which city is this?
 A: Manchester
 Choices: Seville ; Paris
 
 Type: short
-Q: Which city fits this description: Port city, home of the Beatles.
+Q: Port city, home of the Beatles. Which city is this?
 A: Liverpool
 Choices: Frankfurt ; Bucharest
 
 Type: short
-Q: Which city fits this description: Scotland's largest city.
+Q: Scotland's largest city. Which city is this?
 A: Glasgow
 Choices: Frankfurt ; Rome
 
 Type: short
-Q: Which city fits this description: France's gastronomic capital.
+Q: France's gastronomic capital. Which city is this?
 A: Lyon
 Choices: Moscow ; Florence
 
 Type: short
-Q: Which city fits this description: France's oldest city and Mediterranean port.
+Q: France's oldest city and Mediterranean port. Which city is this?
 A: Marseille
 Choices: Frankfurt ; Edinburgh
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Moscow, Saint Petersburg, Kyiv, Manchester).
 Model: Moscow: Russian capital with the Kremlin and Red Square. Saint Petersburg: Russia's imperial former capital with the Hermitage museum. Kyiv: Ukraine's capital on the Dnipro River.
+
+Type: explain
+Q: Compare Moscow and Saint Petersburg. What is each one, and what is the key difference between them?
+Model: Moscow: Russian capital with the Kremlin and Red Square. Saint Petersburg: Russia's imperial former capital with the Hermitage museum.
+
+Type: explain
+Q: Compare Kyiv and Manchester. What is each one, and what is the key difference between them?
+Model: Kyiv: Ukraine's capital on the Dnipro River. Manchester: Industrial Revolution city, home of two big football clubs.

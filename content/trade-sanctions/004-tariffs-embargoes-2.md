@@ -69,3 +69,11 @@ Why: Trusted partners reduce disruption risk. Higher cost than the cheapest supp
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dollar dominance, Free trade agreements, Trade deficit, Supply chain resilience).
 Model: Why does the dollar give the US sanctions power? Most trade and reserves are in dollars, clearing through US banks. What does a free trade agreement do? It cuts tariffs among members while each keeps its own external tariff. Is a trade deficit always bad? Not necessarily, it reflects capital inflows and can be sustained by foreign investment.
+
+Type: explain
+Q: Compare Dollar dominance and Free trade agreements. What is each one, and what is the key difference between them?
+Model: Why does the dollar give the US sanctions power? Most trade and reserves are in dollars, clearing through US banks. What does a free trade agreement do? It cuts tariffs among members while each keeps its own external tariff.
+
+Type: explain
+Q: Compare Trade deficit and Supply chain resilience. What is each one, and what is the key difference between them?
+Model: Is a trade deficit always bad? Not necessarily, it reflects capital inflows and can be sustained by foreign investment. What is friend-shoring? Moving supply chains to allied countries to cut geopolitical risk.

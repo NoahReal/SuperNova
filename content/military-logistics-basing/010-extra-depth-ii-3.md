@@ -117,3 +117,11 @@ Why: Soviet blockade. Naval.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pre-positioning, Fuel, Ammunition, Maintenance).
 Model: What is pre-positioning? Storing equipment near likely theatres. Why is fuel a major logistical burden? Modern forces consume huge amounts. What is the ammunition challenge? Heavy, bulky and quickly consumed.
+
+Type: explain
+Q: Compare Pre-positioning and Fuel. What is each one, and what is the key difference between them?
+Model: What is pre-positioning? Storing equipment near likely theatres. Why is fuel a major logistical burden? Modern forces consume huge amounts.
+
+Type: explain
+Q: Compare Ammunition and Maintenance. What is each one, and what is the key difference between them?
+Model: What is the ammunition challenge? Heavy, bulky and quickly consumed. Why does maintenance matter? Readiness depends on spares and repair.

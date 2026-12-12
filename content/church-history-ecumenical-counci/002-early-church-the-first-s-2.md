@@ -105,3 +105,11 @@ Why: Emperor Constantine IV convened it. Pope Honorius was anathematized, a poin
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Theodosius and state religion, Council of Ephesus (431), Nestorianism, Council of Chalcedon (451)).
 Model: How did Christianity become the Roman state religion? Theodosius I's Edict of Thessalonica in 380 made Nicene Christianity the empire's official faith. What did the Council of Ephesus (431) decide? It condemned Nestorius and affirmed Mary as Theotokos (God-bearer), stressing Christ's single divine person. What is Nestorianism? Teaching associated with Nestorius that stressed the distinction of Christ's two natures, seeming to split him into two persons.
+
+Type: explain
+Q: Compare Theodosius and state religion and Council of Ephesus (431). What is each one, and what is the key difference between them?
+Model: How did Christianity become the Roman state religion? Theodosius I's Edict of Thessalonica in 380 made Nicene Christianity the empire's official faith. What did the Council of Ephesus (431) decide? It condemned Nestorius and affirmed Mary as Theotokos (God-bearer), stressing Christ's single divine person.
+
+Type: explain
+Q: Compare Nestorianism and Council of Chalcedon (451). What is each one, and what is the key difference between them?
+Model: What is Nestorianism? Teaching associated with Nestorius that stressed the distinction of Christ's two natures, seeming to split him into two persons. What did the Council of Chalcedon (451) define? Christ is one person in two natures, fully divine and fully human, without confusion or separation.

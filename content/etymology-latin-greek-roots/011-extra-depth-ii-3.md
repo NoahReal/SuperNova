@@ -117,3 +117,11 @@ Why: Transmit sends across. Using stop.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (dict, scrib, port, rupt).
 Model: What does dict mean? To say. What does scrib mean? To write. What does port mean? To carry.
+
+Type: explain
+Q: Compare dict and scrib. What is each one, and what is the key difference between them?
+Model: What does dict mean? To say. What does scrib mean? To write.
+
+Type: explain
+Q: Compare port and rupt. What is each one, and what is the key difference between them?
+Model: What does port mean? To carry. What does rupt mean? To break.

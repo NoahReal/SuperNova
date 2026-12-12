@@ -81,3 +81,11 @@ Why: A contradiction shows no such fraction exists. Discovered by the Pythagorea
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Trigonometric identity, Vectors, Coordinate geometry, Proof by contradiction).
 Model: What is the Pythagorean trig identity? Sine squared plus cosine squared equals one. What is the dot product measuring? How much two vectors point in the same direction. What does the slope of a line measure? Rise over run, the rate of change in y per unit x.
+
+Type: explain
+Q: Compare Trigonometric identity and Vectors. What is each one, and what is the key difference between them?
+Model: What is the Pythagorean trig identity? Sine squared plus cosine squared equals one. What is the dot product measuring? How much two vectors point in the same direction.
+
+Type: explain
+Q: Compare Coordinate geometry and Proof by contradiction. What is each one, and what is the key difference between them?
+Model: What does the slope of a line measure? Rise over run, the rate of change in y per unit x. How does proof by contradiction work? Assume the opposite of the claim and show it leads to an impossibility.

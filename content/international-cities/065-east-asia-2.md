@@ -97,3 +97,11 @@ Why: Yokohama sits on a coast and as a major port, at about 35.45°N, 139.65°E.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nagoya, Sapporo, Nara, Yokohama).
 Model: Where is Nagoya, and what is it best known for? Japan. Toyota's home and a historic castle. Where is Sapporo, and what is it best known for? Japan. Snow festival and beer in Hokkaido. Where is Nara, and what is it best known for? Japan. Free-roaming deer and a giant Buddha statue.
+
+Type: explain
+Q: Compare Nagoya and Sapporo. What is each one, and what is the key difference between them?
+Model: Where is Nagoya, and what is it best known for? Japan. Toyota's home and a historic castle. Where is Sapporo, and what is it best known for? Japan. Snow festival and beer in Hokkaido.
+
+Type: explain
+Q: Compare Nara and Yokohama. What is each one, and what is the key difference between them?
+Model: Where is Nara, and what is it best known for? Japan. Free-roaming deer and a giant Buddha statue. Where is Yokohama, and what is it best known for? Japan. A major port, Japan's second largest city by population.

@@ -94,3 +94,11 @@ Why: He painted many self-portraits. He went bankrupt despite his fame.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Renaissance (deep dive), Leonardo da Vinci (deep dive), Michelangelo (deep dive), Chiaroscuro).
 Model: What defined Renaissance art? A revival of classical ideals, with realism, perspective and humanism, from the 14th to 16th centuries. Which famous works did Leonardo da Vinci paint? The Mona Lisa and The Last Supper. What did Michelangelo paint in the Vatican? The ceiling of the Sistine Chapel between 1508 and 1512.
+
+Type: explain
+Q: Compare Renaissance (deep dive) and Leonardo da Vinci (deep dive). What is each one, and what is the key difference between them?
+Model: What defined Renaissance art? A revival of classical ideals, with realism, perspective and humanism, from the 14th to 16th centuries. Which famous works did Leonardo da Vinci paint? The Mona Lisa and The Last Supper.
+
+Type: explain
+Q: Compare Michelangelo (deep dive) and Chiaroscuro. What is each one, and what is the key difference between them?
+Model: What did Michelangelo paint in the Vatican? The ceiling of the Sistine Chapel between 1508 and 1512. What is chiaroscuro? Strong contrast between light and dark to create volume and drama.

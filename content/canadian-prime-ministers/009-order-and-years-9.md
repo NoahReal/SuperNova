@@ -105,3 +105,11 @@ Why: Chain learning: link neighbours rather than memorising a bare list. Short r
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (After Turner, After Mulroney, After Campbell, After Chrétien).
 Model: Who became prime minister immediately after John Turner? Brian Mulroney. Who became prime minister immediately after Brian Mulroney? Kim Campbell. Who became prime minister immediately after Kim Campbell? Jean Chrétien.
+
+Type: explain
+Q: Compare After Turner and After Mulroney. What is each one, and what is the key difference between them?
+Model: Who became prime minister immediately after John Turner? Brian Mulroney. Who became prime minister immediately after Brian Mulroney? Kim Campbell.
+
+Type: explain
+Q: Compare After Campbell and After Chrétien. What is each one, and what is the key difference between them?
+Model: Who became prime minister immediately after Kim Campbell? Jean Chrétien. Who became prime minister immediately after Jean Chrétien? Paul Martin.

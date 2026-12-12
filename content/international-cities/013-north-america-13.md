@@ -116,3 +116,11 @@ Why: Baltimore sits on a coast and as a major port, at about 39.3°N, 76.6°W. P
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Savannah, Charleston, Santa Fe, Cleveland).
 Model: Where is Savannah, and what is it best known for? United States. Spanish-moss squares and Southern charm. Where is Charleston, and what is it best known for? United States. Antebellum houses and harbour forts. Where is Santa Fe, and what is it best known for? United States. Adobe architecture and the oldest US state capital.
+
+Type: explain
+Q: Compare Savannah and Charleston. What is each one, and what is the key difference between them?
+Model: Where is Savannah, and what is it best known for? United States. Spanish-moss squares and Southern charm. Where is Charleston, and what is it best known for? United States. Antebellum houses and harbour forts.
+
+Type: explain
+Q: Compare Santa Fe and Cleveland. What is each one, and what is the key difference between them?
+Model: Where is Santa Fe, and what is it best known for? United States. Adobe architecture and the oldest US state capital. Where is Cleveland, and what is it best known for? United States. Rock and Roll Hall of Fame on Lake Erie.

@@ -23,20 +23,24 @@ Billie Eilish: Youngest to win the four main Grammys in one year.
 ## Questions
 
 Type: short
-Q: Which music artist fits this description: Most-streamed artist on Spotify for multiple years, Super Bowl LX halftime show.
+Q: Most-streamed artist on Spotify for multiple years, Super Bowl LX halftime show. Which music artist is this?
 A: Bad Bunny
 Choices: Elvis Presley ; Jay-Z
 
 Type: short
-Q: Which music artist fits this description: Biggest K-pop act worldwide.
+Q: Biggest K-pop act worldwide. Which music artist is this?
 A: BTS
 Choices: Bryan Adams ; Oscar Peterson
 
 Type: short
-Q: Which music artist fits this description: Youngest to win the four main Grammys in one year.
+Q: Youngest to win the four main Grammys in one year. Which music artist is this?
 A: Billie Eilish
 Choices: The Rolling Stones ; Metallica
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bad Bunny, BTS, Billie Eilish).
 Model: Bad Bunny: Most-streamed artist on Spotify for multiple years, Super Bowl LX halftime show. BTS: Biggest K-pop act worldwide. Billie Eilish: Youngest to win the four main Grammys in one year.
+
+Type: explain
+Q: Compare Bad Bunny and BTS. What is each one, and what is the key difference between them?
+Model: Bad Bunny: Most-streamed artist on Spotify for multiple years, Super Bowl LX halftime show. BTS: Biggest K-pop act worldwide.

@@ -117,3 +117,11 @@ Why: It models relationships. Allowing duplicates.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Proof by contradiction, Proof by contrapositive, Strong induction, Relations).
 Model: How does proof by contradiction work? Assume the opposite and derive an impossibility. What is a contrapositive proof? Prove not Q implies not P instead of P implies Q. How does strong induction differ? It assumes all earlier cases hold.
+
+Type: explain
+Q: Compare Proof by contradiction and Proof by contrapositive. What is each one, and what is the key difference between them?
+Model: How does proof by contradiction work? Assume the opposite and derive an impossibility. What is a contrapositive proof? Prove not Q implies not P instead of P implies Q.
+
+Type: explain
+Q: Compare Strong induction and Relations. What is each one, and what is the key difference between them?
+Model: How does strong induction differ? It assumes all earlier cases hold. What is an equivalence relation? A relation that is reflexive, symmetric and transitive.

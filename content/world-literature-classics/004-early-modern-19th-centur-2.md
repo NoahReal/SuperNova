@@ -81,3 +81,11 @@ Why: Digressions on whaling. Underappreciated at the time.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dickens, Dostoevsky, Tolstoy, Flaubert).
 Model: What was Dickens's concern? Poverty and social injustice in Victorian England. What does Crime and Punishment explore? Guilt, conscience and redemption after a murder. What does War and Peace combine? A panorama of Russian society during the Napoleonic wars with reflections on history.
+
+Type: explain
+Q: Compare Dickens and Dostoevsky. What is each one, and what is the key difference between them?
+Model: What was Dickens's concern? Poverty and social injustice in Victorian England. What does Crime and Punishment explore? Guilt, conscience and redemption after a murder.
+
+Type: explain
+Q: Compare Tolstoy and Flaubert. What is each one, and what is the key difference between them?
+Model: What does War and Peace combine? A panorama of Russian society during the Napoleonic wars with reflections on history. What was Madame Bovary's innovation? Realist style with precise, impersonal prose.

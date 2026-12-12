@@ -33,45 +33,53 @@ Sisyphus: Condemned to roll a boulder uphill forever.
 ## Questions
 
 Type: short
-Q: Which greek & roman myth fits this description: Invulnerable except his heel.
+Q: Invulnerable except his heel. Which greek or roman myth is this?
 A: Achilles
 Choices: Oedipus ; Odysseus
 
 Type: short
-Q: Which greek & roman myth fits this description: Devised the Trojan Horse, 10-year voyage home.
+Q: Devised the Trojan Horse, 10-year voyage home. Which greek or roman myth is this?
 A: Odysseus
 Choices: Hera ; Orpheus
 
 Type: short
-Q: Which greek & roman myth fits this description: Unknowingly killed his father and married his mother.
+Q: Unknowingly killed his father and married his mother. Which greek or roman myth is this?
 A: Oedipus
 Choices: Narcissus ; Aphrodite
 
 Type: short
-Q: Which greek & roman myth fits this description: Flew too close to the sun on wax wings and fell.
+Q: Flew too close to the sun on wax wings and fell. Which greek or roman myth is this?
 A: Icarus
 Choices: Aphrodite ; Odysseus
 
 Type: short
-Q: Which greek & roman myth fits this description: Fell in love with his own reflection.
+Q: Fell in love with his own reflection. Which greek or roman myth is this?
 A: Narcissus
 Choices: Theseus ; Ares
 
 Type: short
-Q: Which greek & roman myth fits this description: Everything he touched turned to gold.
+Q: Everything he touched turned to gold. Which greek or roman myth is this?
 A: Midas
 Choices: Hermes ; Theseus
 
 Type: short
-Q: Which greek & roman myth fits this description: Nearly rescued Eurydice from the underworld but looked back.
+Q: Nearly rescued Eurydice from the underworld but looked back. Which greek or roman myth is this?
 A: Orpheus
 Choices: Theseus ; Icarus
 
 Type: short
-Q: Which greek & roman myth fits this description: Condemned to roll a boulder uphill forever.
+Q: Condemned to roll a boulder uphill forever. Which greek or roman myth is this?
 A: Sisyphus
 Choices: Athena ; Theseus
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Achilles, Odysseus, Oedipus, Icarus).
 Model: Achilles: Invulnerable except his heel. Odysseus: Devised the Trojan Horse, 10-year voyage home. Oedipus: Unknowingly killed his father and married his mother.
+
+Type: explain
+Q: Compare Achilles and Odysseus. What is each one, and what is the key difference between them?
+Model: Achilles: Invulnerable except his heel. Odysseus: Devised the Trojan Horse, 10-year voyage home.
+
+Type: explain
+Q: Compare Oedipus and Icarus. What is each one, and what is the key difference between them?
+Model: Oedipus: Unknowingly killed his father and married his mother. Icarus: Flew too close to the sun on wax wings and fell.

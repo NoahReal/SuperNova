@@ -106,3 +106,11 @@ Why: It compares technologies. It ignores system costs like storage.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Oil benchmarks, Upstream midstream downstream, Shale decline, Breakeven price).
 Model: What do WTI and Brent represent? WTI is US crude priced at Cushing, Oklahoma, Brent is a North Sea benchmark used globally. What are upstream, midstream and downstream in oil? Exploration and production, transport and storage, then refining and sales. Why do shale wells decline quickly? Production drops steeply in the first year, requiring constant drilling.
+
+Type: explain
+Q: Compare Oil benchmarks and Upstream midstream downstream. What is each one, and what is the key difference between them?
+Model: What do WTI and Brent represent? WTI is US crude priced at Cushing, Oklahoma, Brent is a North Sea benchmark used globally. What are upstream, midstream and downstream in oil? Exploration and production, transport and storage, then refining and sales.
+
+Type: explain
+Q: Compare Shale decline and Breakeven price. What is each one, and what is the key difference between them?
+Model: Why do shale wells decline quickly? Production drops steeply in the first year, requiring constant drilling. What is a breakeven oil price? The price at which production covers its costs.

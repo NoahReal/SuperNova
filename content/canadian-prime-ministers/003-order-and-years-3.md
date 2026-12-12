@@ -117,3 +117,16 @@ Why: Number 24 on the list, so anchor it between Justin Trudeau and today. Do no
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (John Turner, Brian Mulroney, Kim Campbell, Jean Chrétien).
 Model: When did John Turner serve as prime minister? 1984. When did Brian Mulroney serve as prime minister? 1984-1993. When did Kim Campbell serve as prime minister? 1993.
+
+Type: explain
+Q: Compare John Turner and Brian Mulroney. What is each one, and what is the key difference between them?
+Model: When did John Turner serve as prime minister? 1984. When did Brian Mulroney serve as prime minister? 1984-1993.
+
+Type: explain
+Q: Compare Kim Campbell and Jean Chrétien. What is each one, and what is the key difference between them?
+Model: When did Kim Campbell serve as prime minister? 1993. When did Jean Chrétien serve as prime minister? 1993-2003.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: John Turner ; Kim Campbell ; Paul Martin ; Stephen Harper ; Justin Trudeau
+Why: John Turner: 1984. Kim Campbell: 1993. Paul Martin: 2003. Stephen Harper: 2006. Justin Trudeau: 2015.

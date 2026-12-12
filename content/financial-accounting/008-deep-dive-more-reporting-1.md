@@ -94,3 +94,11 @@ Why: Above one is usually safer. Inventory may be slow to sell.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (IFRS vs ASPE, Revenue recognition, Accrual accounting, FIFO vs LIFO).
 Model: Why do public and private Canadian companies follow different standards? Public companies use IFRS, private companies may use ASPE, which is simpler. When is revenue recognised? When control of goods or services passes to the customer. How does accrual differ from cash accounting? Accrual records when earned or incurred, not when cash moves.
+
+Type: explain
+Q: Compare IFRS vs ASPE and Revenue recognition. What is each one, and what is the key difference between them?
+Model: Why do public and private Canadian companies follow different standards? Public companies use IFRS, private companies may use ASPE, which is simpler. When is revenue recognised? When control of goods or services passes to the customer.
+
+Type: explain
+Q: Compare Accrual accounting and FIFO vs LIFO. What is each one, and what is the key difference between them?
+Model: How does accrual differ from cash accounting? Accrual records when earned or incurred, not when cash moves. How do FIFO and LIFO differ in rising prices? FIFO gives higher profit, LIFO gives lower profit and tax.

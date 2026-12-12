@@ -45,55 +45,63 @@ Atlantic Ocean (Europe): Ocean along Europe's west coast.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Major southern Russian river.
+Q: Major southern Russian river. Which natural wonder or landmark is this?
 A: Don
 Choices: Great Hungarian Plain ; Taiga (Europe)
 
 Type: short
-Q: Which nature & landmark fits this description: River along Moldova's border.
+Q: River along Moldova's border. Which natural wonder or landmark is this?
 A: Dniester
 Choices: Benelux ; Pontic-Caspian Steppe
 
 Type: short
-Q: Which nature & landmark fits this description: River through Ljubljana, Zagreb and Belgrade.
+Q: River through Ljubljana, Zagreb and Belgrade. Which natural wonder or landmark is this?
 A: Sava
 Choices: Rhine ; Ionian Sea
 
 Type: short
-Q: Which nature & landmark fits this description: Lake shared by three countries.
+Q: Lake shared by three countries. Which natural wonder or landmark is this?
 A: Lake Constance (Bodensee)
 Choices: Ben Nevis ; Mid-Atlantic Ridge
 
 Type: short
-Q: Which nature & landmark fits this description: Italy's largest lake.
+Q: Italy's largest lake. Which natural wonder or landmark is this?
 A: Lake Garda
 Choices: Iceland (island) ; Cantabrian Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Largest lake in the EU.
+Q: Largest lake in the EU. Which natural wonder or landmark is this?
 A: Lake Vänern
 Choices: Auschwitz-Birkenau ; Canary Islands
 
 Type: short
-Q: Which nature & landmark fits this description: Europe's second-largest lake.
+Q: Europe's second-largest lake. Which natural wonder or landmark is this?
 A: Lake Onega
 Choices: Iron Curtain ; Arctic Ocean (Europe)
 
 Type: short
-Q: Which nature & landmark fits this description: Finland's largest lake, home of a rare freshwater seal.
+Q: Finland's largest lake, home of a rare freshwater seal. Which natural wonder or landmark is this?
 A: Lake Saimaa
 Choices: Bay of Biscay ; Continental climate
 
 Type: short
-Q: Which nature & landmark fits this description: Deep Scottish lake famous for the Nessie legend.
+Q: Deep Scottish lake famous for the Nessie legend. Which natural wonder or landmark is this?
 A: Loch Ness
 Choices: Geirangerfjord ; Taiga (Europe)
 
 Type: short
-Q: Which nature & landmark fits this description: Alpine lake with a church on a tiny island.
+Q: Alpine lake with a church on a tiny island. Which natural wonder or landmark is this?
 A: Lake Bled
 Choices: Wallonia ; Lake Ladoga
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Don, Dniester, Sava, Lake Balaton).
 Model: Don: Major southern Russian river. Dniester: River along Moldova's border. Sava: River through Ljubljana, Zagreb and Belgrade.
+
+Type: explain
+Q: Compare Don and Dniester. What is each one, and what is the key difference between them?
+Model: Don: Major southern Russian river. Dniester: River along Moldova's border.
+
+Type: explain
+Q: Compare Sava and Lake Balaton. What is each one, and what is the key difference between them?
+Model: Sava: River through Ljubljana, Zagreb and Belgrade. Lake Balaton: Largest lake in Central Europe.

@@ -94,3 +94,11 @@ Why: Two species rarely occupy the same niche long. Niches overlap partially.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ecosystem (deep dive), Trophic levels, Ten percent rule, Keystone species (deep dive)).
 Model: What is an ecosystem? A community of living things interacting with each other and their physical environment. What are trophic levels? The feeding positions in a food chain: producers, primary consumers, secondary consumers and so on. What is the ten percent rule? Only about ten percent of energy passes from one trophic level to the next.
+
+Type: explain
+Q: Compare Ecosystem (deep dive) and Trophic levels. What is each one, and what is the key difference between them?
+Model: What is an ecosystem? A community of living things interacting with each other and their physical environment. What are trophic levels? The feeding positions in a food chain: producers, primary consumers, secondary consumers and so on.
+
+Type: explain
+Q: Compare Ten percent rule and Keystone species (deep dive). What is each one, and what is the key difference between them?
+Model: What is the ten percent rule? Only about ten percent of energy passes from one trophic level to the next. What is a keystone species? One with a disproportionately large effect on its ecosystem, like sea otters controlling urchins.

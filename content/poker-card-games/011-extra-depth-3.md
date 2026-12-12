@@ -117,3 +117,11 @@ Why: It lowers the house edge. Guaranteeing wins.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kicker, Draw, Variance, GTO).
 Model: What is a kicker? The highest unpaired card breaking ties. What is a flush draw? Four cards of one suit needing a fifth. What is variance in poker? The swings in results from luck.
+
+Type: explain
+Q: Compare Kicker and Draw. What is each one, and what is the key difference between them?
+Model: What is a kicker? The highest unpaired card breaking ties. What is a flush draw? Four cards of one suit needing a fifth.
+
+Type: explain
+Q: Compare Variance and GTO. What is each one, and what is the key difference between them?
+Model: What is variance in poker? The swings in results from luck. What is game theory optimal play? A balanced strategy that is hard to exploit.

@@ -119,3 +119,11 @@ Why: It is why normal-based inference works on so many real datasets. Thinking i
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Correlation vs causation, Regression slope, Extrapolation, Sampling bias).
 Model: Why does correlation not prove causation? A third variable or reverse direction could explain the link, only a well-designed experiment shows cause. What does the slope in a simple regression line mean? The predicted change in y for each one-unit increase in x. Why is extrapolating a regression line risky? The linear pattern may not hold outside the range of the data you observed.
+
+Type: explain
+Q: Compare Correlation vs causation and Regression slope. What is each one, and what is the key difference between them?
+Model: Why does correlation not prove causation? A third variable or reverse direction could explain the link, only a well-designed experiment shows cause. What does the slope in a simple regression line mean? The predicted change in y for each one-unit increase in x.
+
+Type: explain
+Q: Compare Extrapolation and Sampling bias. What is each one, and what is the key difference between them?
+Model: Why is extrapolating a regression line risky? The linear pattern may not hold outside the range of the data you observed. What is sampling bias? A sampling method that systematically over- or under-represents part of the population.

@@ -117,3 +117,11 @@ Why: Example: They waged war for a decade. Formal, also wage a campaign.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Meet a deadline, Run a business, Bear in mind, Commit a crime).
 Model: Which verb collocates with “a deadline”: meet or reach? Meet. Which verb collocates with “a business”: run or drive? Run. Which verb completes the expression ___ in mind: bear or keep? Bear.
+
+Type: explain
+Q: Compare Meet a deadline and Run a business. What is each one, and what is the key difference between them?
+Model: Which verb collocates with “a deadline”: meet or reach? Meet. Which verb collocates with “a business”: run or drive? Run.
+
+Type: explain
+Q: Compare Bear in mind and Commit a crime. What is each one, and what is the key difference between them?
+Model: Which verb completes the expression ___ in mind: bear or keep? Bear. Which verb collocates with “a crime”: commit or do? Commit.

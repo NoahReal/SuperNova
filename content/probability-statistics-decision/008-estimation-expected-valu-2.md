@@ -93,3 +93,11 @@ Why: Insurance can price risk but struggles with true uncertainty. Treating unce
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Standard deviation, Normal distribution, Central limit theorem, Standard error).
 Model: What does standard deviation describe? How spread out values are around the mean. Why is the normal distribution so common? The central limit theorem makes sums and averages of many independent effects approximately normal. What does the central limit theorem state? The distribution of sample means approaches a normal distribution as sample size grows, regardless of the original shape.
+
+Type: explain
+Q: Compare Standard deviation and Normal distribution. What is each one, and what is the key difference between them?
+Model: What does standard deviation describe? How spread out values are around the mean. Why is the normal distribution so common? The central limit theorem makes sums and averages of many independent effects approximately normal.
+
+Type: explain
+Q: Compare Central limit theorem and Standard error. What is each one, and what is the key difference between them?
+Model: What does the central limit theorem state? The distribution of sample means approaches a normal distribution as sample size grows, regardless of the original shape. How is standard error different from standard deviation? Standard error measures the variability of a sample statistic, standard deviation measures the variability of the data.

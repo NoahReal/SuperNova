@@ -33,40 +33,48 @@ Atlanta: Capital of the US South, home of Coca-Cola and the busiest airport.
 ## Questions
 
 Type: short
-Q: Which city fits this description: Texas city with the Alamo and River Walk.
+Q: Texas city with the Alamo and River Walk. Which city is this?
 A: San Antonio
 Choices: Cancún ; Mexico City
 
 Type: short
-Q: Which city fits this description: Sunny Pacific city near the Mexican border with a large navy base.
+Q: Sunny Pacific city near the Mexican border with a large navy base. Which city is this?
 A: San Diego
 Choices: Calgary ; New Orleans
 
 Type: short
-Q: Which city fits this description: Hilly Bay Area city with the Golden Gate Bridge, near Silicon Valley.
+Q: Hilly Bay Area city with the Golden Gate Bridge, near Silicon Valley. Which city is this?
 A: San Francisco
 Choices: Guadalajara ; Kitchener-Waterloo
 
 Type: short
-Q: Which city fits this description: Pacific Northwest city, home of Amazon, Starbucks and the Space Needle.
+Q: Pacific Northwest city, home of Amazon, Starbucks and the Space Needle. Which city is this?
 A: Seattle
 Choices: New Orleans ; Havana
 
 Type: short
-Q: Which city fits this description: Historic New England city with Harvard, MIT and the Freedom Trail.
+Q: Historic New England city with Harvard, MIT and the Freedom Trail. Which city is this?
 A: Boston
 Choices: Panama City ; Toronto
 
 Type: short
-Q: Which city fits this description: Latin American-influenced city with beaches and finance.
+Q: Latin American-influenced city with beaches and finance. Which city is this?
 A: Miami
 Choices: Victoria ; Havana
 
 Type: short
-Q: Which city fits this description: Capital of the US South, home of Coca-Cola and the busiest airport.
+Q: Capital of the US South, home of Coca-Cola and the busiest airport. Which city is this?
 A: Atlanta
 Choices: Boston ; Hamilton
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (San Antonio, San Diego, Dallas, San Francisco).
 Model: San Antonio: Texas city with the Alamo and River Walk. San Diego: Sunny Pacific city near the Mexican border with a large navy base. Dallas: Texas business centre, part of the huge Dallas-Fort Worth area.
+
+Type: explain
+Q: Compare San Antonio and San Diego. What is each one, and what is the key difference between them?
+Model: San Antonio: Texas city with the Alamo and River Walk. San Diego: Sunny Pacific city near the Mexican border with a large navy base.
+
+Type: explain
+Q: Compare Dallas and San Francisco. What is each one, and what is the key difference between them?
+Model: Dallas: Texas business centre, part of the huge Dallas-Fort Worth area. San Francisco: Hilly Bay Area city with the Golden Gate Bridge, near Silicon Valley.

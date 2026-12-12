@@ -75,3 +75,11 @@ Choices: A sharp knife is safer than a dull one (less slipping), curl fingertips
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Project scope & deadlines, Basic sewing & mending, Laundry care basics, Knife safety in the kitchen).
 Model: Explain: Project scope & deadlines. Clarify "done" upfront, pad realistic buffers, and flag delays early rather than hiding them. Explain: Basic sewing & mending. Threading a needle, tying a knot, and stitching a popped seam or loose button saves clothes and money. Explain: Laundry care basics. Separate darks/lights/delicates, check care labels, use cold water to prevent shrinking/fading, and don't over-dry wool or delicates.
+
+Type: explain
+Q: Compare Project scope & deadlines and Basic sewing & mending. What is each one, and what is the key difference between them?
+Model: Explain: Project scope & deadlines. Clarify "done" upfront, pad realistic buffers, and flag delays early rather than hiding them. Explain: Basic sewing & mending. Threading a needle, tying a knot, and stitching a popped seam or loose button saves clothes and money.
+
+Type: explain
+Q: Compare Laundry care basics and Knife safety in the kitchen. What is each one, and what is the key difference between them?
+Model: Explain: Laundry care basics. Separate darks/lights/delicates, check care labels, use cold water to prevent shrinking/fading, and don't over-dry wool or delicates. Explain: Knife safety in the kitchen. A sharp knife is safer than a dull one (less slipping), curl fingertips inward ("claw grip") and cut on a stable board.

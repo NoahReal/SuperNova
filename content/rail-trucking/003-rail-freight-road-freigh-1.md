@@ -94,3 +94,11 @@ Why: Electronic logs enforce limits. Rules reduce capacity and encourage paying 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Railroad operating ratio, Intermodal, Class I railroads, Double stacking).
 Model: What is an operating ratio? Operating expenses divided by revenue, showing how much of each dollar is spent running the railway. What is intermodal freight? Containers moved by rail and truck without unloading cargo. Why are US freight railroads highly profitable per mile? They own their track, have scale and face few competitors on many routes.
+
+Type: explain
+Q: Compare Railroad operating ratio and Intermodal. What is each one, and what is the key difference between them?
+Model: What is an operating ratio? Operating expenses divided by revenue, showing how much of each dollar is spent running the railway. What is intermodal freight? Containers moved by rail and truck without unloading cargo.
+
+Type: explain
+Q: Compare Class I railroads and Double stacking. What is each one, and what is the key difference between them?
+Model: Why are US freight railroads highly profitable per mile? They own their track, have scale and face few competitors on many routes. Why does double stacking matter? Stacking containers two high doubles capacity per train.

@@ -117,3 +117,11 @@ Why: Less evaporation. Costs more to install.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Deforestation, Forest fire cycles, Overfishing, Aquaculture).
 Model: What drives tropical deforestation? Clearing for cattle, soy and palm oil. Why do forests need controlled burns? Fire clears fuel and some species depend on it, suppression builds up fuel. What is overfishing? Catching fish faster than populations can replace them.
+
+Type: explain
+Q: Compare Deforestation and Forest fire cycles. What is each one, and what is the key difference between them?
+Model: What drives tropical deforestation? Clearing for cattle, soy and palm oil. Why do forests need controlled burns? Fire clears fuel and some species depend on it, suppression builds up fuel.
+
+Type: explain
+Q: Compare Overfishing and Aquaculture. What is each one, and what is the key difference between them?
+Model: What is overfishing? Catching fish faster than populations can replace them. Why is fish farming growing? Wild catch has plateaued, and farmed fish now supply about half of seafood.

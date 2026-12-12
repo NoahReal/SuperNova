@@ -33,45 +33,53 @@ Walter Payton: "Sweetness"; the NFL's Man of the Year award is named after him.
 ## Questions
 
 Type: short
-Q: Which people fits this description: 2025 Grey Cup MVP with Saskatchewan.
+Q: 2025 Grey Cup MVP with Saskatchewan. Which person is this?
 A: Trevor Harris
 Choices: Kenneth Walker III ; Fred Warner
 
 Type: short
-Q: Which people fits this description: Led Toronto to the 2024 Grey Cup.
+Q: Led Toronto to the 2024 Grey Cup. Which person is this?
 A: Chad Kelly
 Choices: Lamar Jackson ; Sean McVay
 
 Type: short
-Q: Which people fits this description: The greatest quarterback ever by most measures, seven Super Bowls.
+Q: The greatest quarterback ever by most measures, seven Super Bowls. Which person is this?
 A: Tom Brady
 Choices: Sean McVay ; Jalen Hurts
 
 Type: short
-Q: Which people fits this description: Five-time MVP known for pre-snap audibles ("Omaha!").
+Q: Five-time MVP known for pre-snap audibles ("Omaha!"). Which person is this?
 A: Peyton Manning
 Choices: Luke Kuechly ; Drake Maye
 
 Type: short
-Q: Which people fits this description: "Joe Cool," perfect 4-0 in Super Bowls.
+Q: "Joe Cool," perfect 4-0 in Super Bowls. Which person is this?
 A: Joe Montana
 Choices: Johnny Unitas ; Cody Fajardo
 
 Type: short
-Q: Which people fits this description: Greatest receiver ever.
+Q: Greatest receiver ever. Which person is this?
 A: Jerry Rice
 Choices: CeeDee Lamb ; Rob Gronkowski
 
 Type: short
-Q: Which people fits this description: Dominant back who retired at 29 to act.
+Q: Dominant back who retired at 29 to act. Which person is this?
 A: Jim Brown
 Choices: Russ Jackson ; Caleb Williams
 
 Type: short
-Q: Which people fits this description: "Sweetness", the NFL's Man of the Year award is named after him.
+Q: "Sweetness", the NFL's Man of the Year award is named after him. Which person is this?
 A: Walter Payton
 Choices: Sauce Gardner ; Mike Vrabel
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Trevor Harris, Chad Kelly, Tom Brady, Peyton Manning).
 Model: Trevor Harris: 2025 Grey Cup MVP with Saskatchewan. Chad Kelly: Led Toronto to the 2024 Grey Cup. Tom Brady: The greatest quarterback ever by most measures, seven Super Bowls.
+
+Type: explain
+Q: Compare Trevor Harris and Chad Kelly. What is each one, and what is the key difference between them?
+Model: Trevor Harris: 2025 Grey Cup MVP with Saskatchewan. Chad Kelly: Led Toronto to the 2024 Grey Cup.
+
+Type: explain
+Q: Compare Tom Brady and Peyton Manning. What is each one, and what is the key difference between them?
+Model: Tom Brady: The greatest quarterback ever by most measures, seven Super Bowls. Peyton Manning: Five-time MVP known for pre-snap audibles ("Omaha!").

@@ -97,3 +97,11 @@ Why: La Paz sits near mountains and as a national capital, at about 16.5°S, 68.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cartagena, Quito, Guayaquil, La Paz).
 Model: Where is Cartagena, and what is it best known for? Colombia. Walled Caribbean colonial port. Where is Quito, and what is it best known for? Ecuador. A high-altitude capital near the equator with a UNESCO old town. Where is Guayaquil, and what is it best known for? Ecuador. Ecuador's largest city and main port.
+
+Type: explain
+Q: Compare Cartagena and Quito. What is each one, and what is the key difference between them?
+Model: Where is Cartagena, and what is it best known for? Colombia. Walled Caribbean colonial port. Where is Quito, and what is it best known for? Ecuador. A high-altitude capital near the equator with a UNESCO old town.
+
+Type: explain
+Q: Compare Guayaquil and La Paz. What is each one, and what is the key difference between them?
+Model: Where is Guayaquil, and what is it best known for? Ecuador. Ecuador's largest city and main port. Where is La Paz, and what is it best known for? Bolivia. One of the highest capitals, with cable-car transit.

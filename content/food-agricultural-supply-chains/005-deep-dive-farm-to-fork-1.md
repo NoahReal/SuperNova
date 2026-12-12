@@ -106,3 +106,11 @@ Why: Smallholders earn little. Child labour is a concern.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Farm gate price, Supply management, Vertical integration in poultry, Palm oil).
 Model: What is the farm gate price? The price farmers receive before processing and transport. What is supply management in Canadian dairy? Production quotas and set prices keep farm incomes stable. Why is poultry production vertically integrated? Companies own breeding, feed, processing and contract growers.
+
+Type: explain
+Q: Compare Farm gate price and Supply management. What is each one, and what is the key difference between them?
+Model: What is the farm gate price? The price farmers receive before processing and transport. What is supply management in Canadian dairy? Production quotas and set prices keep farm incomes stable.
+
+Type: explain
+Q: Compare Vertical integration in poultry and Palm oil. What is each one, and what is the key difference between them?
+Model: Why is poultry production vertically integrated? Companies own breeding, feed, processing and contract growers. Why is palm oil controversial? It is high-yield but linked to deforestation.

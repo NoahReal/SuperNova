@@ -118,3 +118,11 @@ Why: Temperature dependent. Total water.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Troposphere, Stratosphere, Coriolis, Hadley cell).
 Model: What is the troposphere? The lowest atmospheric layer where weather occurs. What is in the stratosphere? The ozone layer. What is the Coriolis effect? Deflection of moving air or water due to Earth's rotation.
+
+Type: explain
+Q: Compare Troposphere and Stratosphere. What is each one, and what is the key difference between them?
+Model: What is the troposphere? The lowest atmospheric layer where weather occurs. What is in the stratosphere? The ozone layer.
+
+Type: explain
+Q: Compare Coriolis and Hadley cell. What is each one, and what is the key difference between them?
+Model: What is the Coriolis effect? Deflection of moving air or water due to Earth's rotation. What is a Hadley cell? Tropical circulation of rising and sinking air.

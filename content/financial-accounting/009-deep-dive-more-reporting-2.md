@@ -93,3 +93,11 @@ Why: Eliminates intercompany items. Hides segment detail.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Debt-to-equity, Return on equity, Statement of cash flows, Contingent liability).
 Model: What does debt-to-equity measure? Financial leverage. What is ROE? Net income divided by shareholders' equity. What are the three cash flow categories? Operating, investing and financing.
+
+Type: explain
+Q: Compare Debt-to-equity and Return on equity. What is each one, and what is the key difference between them?
+Model: What does debt-to-equity measure? Financial leverage. What is ROE? Net income divided by shareholders' equity.
+
+Type: explain
+Q: Compare Statement of cash flows and Contingent liability. What is each one, and what is the key difference between them?
+Model: What are the three cash flow categories? Operating, investing and financing. When is a contingent liability recorded? When loss is probable and can be estimated.

@@ -309,3 +309,11 @@ Why: A Moorish royal palace. It stands in Seville, Spain (37.4°N, 6°W). Link R
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (St Mark's Basilica, St Mark's Basilica: what it is, Rialto Bridge, Rialto Bridge: what it is).
 Model: In which city would you find St Mark's Basilica? Venice, Italy. What is St Mark's Basilica, and why is it famous? A Byzantine-style basilica on the main square. It is in Venice. In which city would you find Rialto Bridge? Venice, Italy.
+
+Type: explain
+Q: Compare St Mark's Basilica and St Mark's Basilica: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find St Mark's Basilica? Venice, Italy. What is St Mark's Basilica, and why is it famous? A Byzantine-style basilica on the main square. It is in Venice.
+
+Type: explain
+Q: Compare Rialto Bridge and Rialto Bridge: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Rialto Bridge? Venice, Italy. What is Rialto Bridge, and why is it famous? The oldest bridge over the Grand Canal. It is in Venice.

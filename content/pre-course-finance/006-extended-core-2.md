@@ -107,3 +107,11 @@ Why: Higher means more uncertain. Reading it as expected loss.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Index, Liquidity, Diversification, Systematic risk).
 Model: What is a market index? A measure of a group of securities, like the S&P 500. What is liquidity? How easily an asset can be sold without moving its price. Why does diversification reduce risk? Assets do not move together perfectly, so losses offset.
+
+Type: explain
+Q: Compare Index and Liquidity. What is each one, and what is the key difference between them?
+Model: What is a market index? A measure of a group of securities, like the S&P 500. What is liquidity? How easily an asset can be sold without moving its price.
+
+Type: explain
+Q: Compare Diversification and Systematic risk. What is each one, and what is the key difference between them?
+Model: Why does diversification reduce risk? Assets do not move together perfectly, so losses offset. What is systematic risk? Risk affecting the whole market that cannot be diversified away.

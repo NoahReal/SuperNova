@@ -105,3 +105,11 @@ Why: Codes. Profit.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tolerance, CAD, Prototyping, Systems thinking).
 Model: What is tolerance? Allowable variation in a dimension. What is CAD? Computer-aided design. Why prototype? To test and learn before full production.
+
+Type: explain
+Q: Compare Tolerance and CAD. What is each one, and what is the key difference between them?
+Model: What is tolerance? Allowable variation in a dimension. What is CAD? Computer-aided design.
+
+Type: explain
+Q: Compare Prototyping and Systems thinking. What is each one, and what is the key difference between them?
+Model: Why prototype? To test and learn before full production. What is systems engineering? Designing whole systems and interfaces.

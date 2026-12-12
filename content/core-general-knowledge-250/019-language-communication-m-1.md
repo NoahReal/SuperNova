@@ -67,3 +67,11 @@ Choices: Facts are verifiable claims, opinions express judgments, values, tastes
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fact vs. opinion, Source evaluation (lateral reading), Clickbait & outrage incentives, Deepfakes & manipulated media).
 Model: Explain: Fact vs. opinion. Facts are verifiable claims, opinions express judgments, values, tastes, or predictions. Explain: Source evaluation (lateral reading). Check who is behind a claim and what independent, reputable sources say—don't judge a site solely by its polish. Explain: Clickbait & outrage incentives. Headlines engineered for shock or anger often exaggerate or strip context to win clicks.
+
+Type: explain
+Q: Compare Fact vs. opinion and Source evaluation (lateral reading). What is each one, and what is the key difference between them?
+Model: Explain: Fact vs. opinion. Facts are verifiable claims, opinions express judgments, values, tastes, or predictions. Explain: Source evaluation (lateral reading). Check who is behind a claim and what independent, reputable sources say—don't judge a site solely by its polish.
+
+Type: explain
+Q: Compare Clickbait & outrage incentives and Deepfakes & manipulated media. What is each one, and what is the key difference between them?
+Model: Explain: Clickbait & outrage incentives. Headlines engineered for shock or anger often exaggerate or strip context to win clicks. Explain: Deepfakes & manipulated media. Photos, audio, and video can be edited or AI-generated, check metadata, original context, and multiple outlets.

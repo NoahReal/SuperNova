@@ -118,3 +118,11 @@ Why: Rewards tie customers to the store. Discounts cost margin and rivals copy t
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Grocery margins, Everyday low price, Loss leader, Cold chain).
 Model: Why are grocery margins so thin? Net margins are about 1-3% because food is a competitive, low-differentiation product. What is EDLP? A strategy of steady low prices instead of frequent promotions, used by Walmart. What is a loss leader? A product sold at or below cost to attract customers who buy higher-margin items.
+
+Type: explain
+Q: Compare Grocery margins and Everyday low price. What is each one, and what is the key difference between them?
+Model: Why are grocery margins so thin? Net margins are about 1-3% because food is a competitive, low-differentiation product. What is EDLP? A strategy of steady low prices instead of frequent promotions, used by Walmart.
+
+Type: explain
+Q: Compare Loss leader and Cold chain. What is each one, and what is the key difference between them?
+Model: What is a loss leader? A product sold at or below cost to attract customers who buy higher-margin items. Why is the cold chain costly? Perishable foods need refrigeration from farm to store.

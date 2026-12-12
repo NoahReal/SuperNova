@@ -45,55 +45,63 @@ Crater Lake: Deepest lake in the US, in a collapsed volcano in Oregon.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Alberta river through the oil sands region.
+Q: Alberta river through the oil sands region. Which natural wonder or landmark is this?
 A: Athabasca River
 Choices: Nelson River ; Rocky Mountain Trench
 
 Type: short
-Q: Which nature & landmark fits this description: Northern BC and Alberta river.
+Q: Northern BC and Alberta river. Which natural wonder or landmark is this?
 A: Peace River
 Choices: Northumberland Strait ; Missouri River
 
 Type: short
-Q: Which nature & landmark fits this description: Short river between Lakes Erie and Ontario with Niagara Falls.
+Q: Short river between Lakes Erie and Ontario with Niagara Falls. Which natural wonder or landmark is this?
 A: Niagara River
 Choices: Hudson Bay ; L'Anse aux Meadows
 
 Type: short
-Q: Which nature & landmark fits this description: Great Lake containing Manitoulin Island, the world's largest freshwater island.
+Q: Great Lake containing Manitoulin Island, the world's largest freshwater island. Which natural wonder or landmark is this?
 A: Lake Huron
 Choices: Arctic Circle ; Isthmus of Panama
 
 Type: short
-Q: Which nature & landmark fits this description: Shallowest and warmest Great Lake.
+Q: Shallowest and warmest Great Lake. Which natural wonder or landmark is this?
 A: Lake Erie
 Choices: Alaska Range ; Canada-US border
 
 Type: short
-Q: Which nature & landmark fits this description: Deepest lake in North America, in the Northwest Territories.
+Q: Deepest lake in North America, in the Northwest Territories. Which natural wonder or landmark is this?
 A: Great Slave Lake
 Choices: San Andreas Fault ; Okanagan Valley
 
 Type: short
-Q: Which nature & landmark fits this description: Big lake on the Alberta-Saskatchewan border.
+Q: Big lake on the Alberta-Saskatchewan border. Which natural wonder or landmark is this?
 A: Lake Athabasca
 Choices: Fundy National Park ; Laurentian Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Lake between New York, Vermont and Quebec.
+Q: Lake between New York, Vermont and Quebec. Which natural wonder or landmark is this?
 A: Lake Champlain
 Choices: Lake Huron ; Anticosti Island
 
 Type: short
-Q: Which nature & landmark fits this description: Salty lake in Utah, a remnant of an ancient lake.
+Q: Salty lake in Utah, a remnant of an ancient lake. Which natural wonder or landmark is this?
 A: Great Salt Lake
 Choices: Saint Elias Mountains ; Mojave Desert
 
 Type: short
-Q: Which nature & landmark fits this description: Largest lake in Central America, with freshwater sharks.
+Q: Largest lake in Central America, with freshwater sharks. Which natural wonder or landmark is this?
 A: Lake Nicaragua
 Choices: Chihuahuan Desert ; Puget Sound
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Athabasca River, Peace River, Niagara River, Lake Michigan).
 Model: Athabasca River: Alberta river through the oil sands region. Peace River: Northern BC and Alberta river. Niagara River: Short river between Lakes Erie and Ontario with Niagara Falls.
+
+Type: explain
+Q: Compare Athabasca River and Peace River. What is each one, and what is the key difference between them?
+Model: Athabasca River: Alberta river through the oil sands region. Peace River: Northern BC and Alberta river.
+
+Type: explain
+Q: Compare Niagara River and Lake Michigan. What is each one, and what is the key difference between them?
+Model: Niagara River: Short river between Lakes Erie and Ontario with Niagara Falls. Lake Michigan: Only Great Lake entirely within the US.

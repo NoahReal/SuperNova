@@ -117,3 +117,11 @@ Why: Rotations restore balance after changes. Rebalancing adds implementation co
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Recursion, Dynamic programming, Greedy algorithm, Bubble vs merge sort).
 Model: What two parts must a recursive function have? A base case that stops the recursion and a recursive case that moves toward it. What problem property makes dynamic programming useful? Overlapping subproblems with optimal substructure, so each subproblem is solved once and stored. What is a greedy algorithm? One that makes the locally best choice at each step hoping to reach a global optimum.
+
+Type: explain
+Q: Compare Recursion and Dynamic programming. What is each one, and what is the key difference between them?
+Model: What two parts must a recursive function have? A base case that stops the recursion and a recursive case that moves toward it. What problem property makes dynamic programming useful? Overlapping subproblems with optimal substructure, so each subproblem is solved once and stored.
+
+Type: explain
+Q: Compare Greedy algorithm and Bubble vs merge sort. What is each one, and what is the key difference between them?
+Model: What is a greedy algorithm? One that makes the locally best choice at each step hoping to reach a global optimum. Why is merge sort preferred over bubble sort for large inputs? Merge sort runs in O(n log n) while bubble sort runs in O(n^2).

@@ -33,45 +33,53 @@ David Hume: Problem of induction; cause and effect is habit; can't get "ought" f
 ## Questions
 
 Type: short
-Q: Which philosopher fits this description: Leviathan: life without government is "nasty, brutish, and short."
+Q: Leviathan: life without government is "nasty, brutish, and short." Which philosopher is this?
 A: Thomas Hobbes
 Choices: Thomas More ; Marcus Aurelius
 
 Type: short
-Q: Which philosopher fits this description: "I think, therefore I am", mind-body dualism, father of modern philosophy.
+Q: "I think, therefore I am", mind-body dualism, father of modern philosophy. Which philosopher is this?
 A: René Descartes
 Choices: Thomas More ; Simone de Beauvoir
 
 Type: short
-Q: Which philosopher fits this description: Pascal's Wager: betting on God is rational.
+Q: Pascal's Wager: betting on God is rational. Which philosopher is this?
 A: Blaise Pascal
 Choices: Voltaire ; John Rawls
 
 Type: short
-Q: Which philosopher fits this description: God is identical to nature, Ethics.
+Q: God is identical to nature, Ethics. Which philosopher is this?
 A: Baruch Spinoza
 Choices: Peter Singer ; Democritus
 
 Type: short
-Q: Which philosopher fits this description: Mind is a blank slate, natural rights to life, liberty and property, shaped the US founding.
+Q: Mind is a blank slate, natural rights to life, liberty and property, shaped the US founding. Which philosopher is this?
 A: John Locke
 Choices: Diogenes ; Albert Camus
 
 Type: short
-Q: Which philosopher fits this description: Monads, "best of all possible worlds", co-invented calculus.
+Q: Monads, "best of all possible worlds", co-invented calculus. Which philosopher is this?
 A: Gottfried Leibniz
 Choices: Karl Marx ; Niccolò Machiavelli
 
 Type: short
-Q: Which philosopher fits this description: "To be is to be perceived."
+Q: "To be is to be perceived." Which philosopher is this?
 A: George Berkeley
 Choices: Albert Camus ; Immanuel Kant
 
 Type: short
-Q: Which philosopher fits this description: Problem of induction, cause and effect is habit, can't get "ought" from "is."
+Q: Problem of induction, cause and effect is habit, can't get "ought" from "is." Which philosopher is this?
 A: David Hume
 Choices: Augustine of Hippo ; Pythagoras
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Thomas Hobbes, René Descartes, Blaise Pascal, Baruch Spinoza).
 Model: Thomas Hobbes: Leviathan: life without government is "nasty, brutish, and short.". René Descartes: "I think, therefore I am", mind-body dualism, father of modern philosophy. Blaise Pascal: Pascal's Wager: betting on God is rational.
+
+Type: explain
+Q: Compare Thomas Hobbes and René Descartes. What is each one, and what is the key difference between them?
+Model: Thomas Hobbes: Leviathan: life without government is "nasty, brutish, and short.". René Descartes: "I think, therefore I am", mind-body dualism, father of modern philosophy.
+
+Type: explain
+Q: Compare Blaise Pascal and Baruch Spinoza. What is each one, and what is the key difference between them?
+Model: Blaise Pascal: Pascal's Wager: betting on God is rational. Baruch Spinoza: God is identical to nature, Ethics.

@@ -55,55 +55,68 @@ Dynamo Kyiv: Ukraine's most decorated club, won two Cup Winners' Cups under lege
 ## Questions
 
 Type: short
-Q: Which club fits this description: Belgium's most successful club with a record number of titles. Known for a strong academy (Kompany, Lukaku, Tielemans).
+Q: Belgium's most successful club with a record number of titles. Known for a strong academy (Kompany, Lukaku, Tielemans). Which club is this?
 A: Anderlecht
 Choices: Borussia Mönchengladbach ; Beşiktaş
 
 Type: short
-Q: Which club fits this description: Belgian club with an excellent academy that produced Kevin De Bruyne and Thibaut Courtois.
+Q: Belgian club with an excellent academy that produced Kevin De Bruyne and Thibaut Courtois. Which club is this?
 A: Genk
 Choices: Millonarios ; Bordeaux
 
 Type: short
-Q: Which club fits this description: Istanbul club with one of Turkey's largest fanbases and Galatasaray's arch-rivals in the Intercontinental Derby.
+Q: Istanbul club with one of Turkey's largest fanbases and Galatasaray's arch-rivals in the Intercontinental Derby. Which club is this?
 A: Fenerbahçe
 Choices: Juventus ; Getafe
 
 Type: short
-Q: Which club fits this description: Black Sea club that is the main non-Istanbul power in Turkish football.
+Q: Black Sea club that is the main non-Istanbul power in Turkish football. Which club is this?
 A: Trabzonspor
 Choices: Utrecht ; Torino
 
 Type: short
-Q: Which club fits this description: Austria's most successful and supported club, famous for the "Rapid quarter of an hour" at the end of games.
+Q: Austria's most successful and supported club, famous for the "Rapid quarter of an hour" at the end of games. Which club is this?
 A: Rapid Vienna
 Choices: Djurgården ; Lille
 
 Type: short
-Q: Which club fits this description: Piraeus club and Greece's most successful, which won the 2024 Europa Conference League, Greece's first European trophy.
+Q: Piraeus club and Greece's most successful, which won the 2024 Europa Conference League, Greece's first European trophy. Which club is this?
 A: Olympiacos
 Choices: CF Montréal ; LAFC
 
 Type: short
-Q: Which club fits this description: Thessaloniki club with an intense fanbase, the main power in northern Greece.
+Q: Thessaloniki club with an intense fanbase, the main power in northern Greece. Which club is this?
 A: PAOK
 Choices: Ludogorets ; VfB Stuttgart
 
 Type: short
-Q: Which club fits this description: Serbian giant that won the 1991 European Cup with a golden Yugoslav generation.
+Q: Serbian giant that won the 1991 European Cup with a golden Yugoslav generation. Which club is this?
 A: Red Star Belgrade
 Choices: Benfica ; Leicester City
 
 Type: short
-Q: Which club fits this description: Croatia's dominant club, whose academy produced Luka Modrić and Joško Gvardiol.
+Q: Croatia's dominant club, whose academy produced Luka Modrić and Joško Gvardiol. Which club is this?
 A: Dinamo Zagreb
 Choices: Schalke 04 ; Norwich City
 
 Type: short
-Q: Which club fits this description: Ukrainian powerhouse famous for signing Brazilians and winning the 2009 UEFA Cup. Displaced from Donetsk since 2014.
+Q: Ukrainian powerhouse famous for signing Brazilians and winning the 2009 UEFA Cup. Displaced from Donetsk since 2014. Which club is this?
 A: Shakhtar Donetsk
 Choices: Arsenal ; Lech Poznań
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anderlecht, Genk, Galatasaray, Fenerbahçe).
 Model: Anderlecht: Belgium's most successful club with a record number of titles. Known for a strong academy (Kompany, Lukaku, Tielemans). Genk: Belgian club with an excellent academy that produced Kevin De Bruyne and Thibaut Courtois. Galatasaray: Istanbul giant and the only Turkish club to win a major European trophy (2000 UEFA Cup). Known for its intimidating home atmosphere.
+
+Type: explain
+Q: Compare Anderlecht and Genk. What is each one, and what is the key difference between them?
+Model: Anderlecht: Belgium's most successful club with a record number of titles. Known for a strong academy (Kompany, Lukaku, Tielemans). Genk: Belgian club with an excellent academy that produced Kevin De Bruyne and Thibaut Courtois.
+
+Type: explain
+Q: Compare Galatasaray and Fenerbahçe. What is each one, and what is the key difference between them?
+Model: Galatasaray: Istanbul giant and the only Turkish club to win a major European trophy (2000 UEFA Cup). Known for its intimidating home atmosphere. Fenerbahçe: Istanbul club with one of Turkey's largest fanbases and Galatasaray's arch-rivals in the Intercontinental Derby.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Panathinaikos ; Red Star Belgrade ; Galatasaray ; Shakhtar Donetsk ; Sturm Graz
+Why: Panathinaikos: 1971. Red Star Belgrade: 1991. Galatasaray: 2000. Shakhtar Donetsk: 2009. Sturm Graz: 2024.

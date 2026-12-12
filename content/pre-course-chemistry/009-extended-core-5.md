@@ -119,3 +119,11 @@ Why: Large K favours products. Saying K changes with concentration.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Neutralization, Buffer, Titration, Enthalpy).
 Model: What is neutralization? An acid and base reacting to form salt and water. What is a buffer? A solution that resists changes in pH. What does titration find? The concentration of an unknown by reaction with a known solution.
+
+Type: explain
+Q: Compare Neutralization and Buffer. What is each one, and what is the key difference between them?
+Model: What is neutralization? An acid and base reacting to form salt and water. What is a buffer? A solution that resists changes in pH.
+
+Type: explain
+Q: Compare Titration and Enthalpy. What is each one, and what is the key difference between them?
+Model: What does titration find? The concentration of an unknown by reaction with a known solution. What is enthalpy change? Heat change at constant pressure.

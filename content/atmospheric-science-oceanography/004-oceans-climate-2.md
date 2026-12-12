@@ -81,3 +81,11 @@ Why: Feedbacks decide how large the response is. Cloud feedbacks remain the larg
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Albedo feedback, Milankovitch cycles, Climate vs weather, Carbon cycle).
 Model: What is ice-albedo feedback? Melting ice exposes darker surfaces that absorb more sunlight, causing more warming. What are Milankovitch cycles? Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages. What is the difference between weather and climate? Weather is short-term conditions, climate is long-term averages, usually 30 years.
+
+Type: explain
+Q: Compare Albedo feedback and Milankovitch cycles. What is each one, and what is the key difference between them?
+Model: What is ice-albedo feedback? Melting ice exposes darker surfaces that absorb more sunlight, causing more warming. What are Milankovitch cycles? Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages.
+
+Type: explain
+Q: Compare Climate vs weather and Carbon cycle. What is each one, and what is the key difference between them?
+Model: What is the difference between weather and climate? Weather is short-term conditions, climate is long-term averages, usually 30 years. What are the main carbon reservoirs? Oceans, soils and vegetation, rocks, fossil fuels and the atmosphere.

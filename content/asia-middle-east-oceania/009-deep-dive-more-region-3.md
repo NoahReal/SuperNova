@@ -93,3 +93,11 @@ Why: Young workforce. Jobs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aboriginal Australians, Pacific islands, Central Asia, Middle East water).
 Model: How long have Aboriginal peoples lived in Australia? Over 50,000 years. Why are Pacific islands vulnerable to climate? Sea level rise. What defines Central Asia? Landlocked former Soviet republics.
+
+Type: explain
+Q: Compare Aboriginal Australians and Pacific islands. What is each one, and what is the key difference between them?
+Model: How long have Aboriginal peoples lived in Australia? Over 50,000 years. Why are Pacific islands vulnerable to climate? Sea level rise.
+
+Type: explain
+Q: Compare Central Asia and Middle East water. What is each one, and what is the key difference between them?
+Model: What defines Central Asia? Landlocked former Soviet republics. Why is water scarce in the Middle East? Arid climate and growing demand.

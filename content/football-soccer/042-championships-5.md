@@ -83,7 +83,7 @@ A: Bayern Munich
 Choices: Africa Cup of Nations (AFCON) 2019 ; Copa América 2001
 
 Type: recall
-Q: Which championship fits this description: Borussia Mönchengladbach
+Q: Borussia Mönchengladbach. Which championship is this?
 A: European Cup / UEFA Champions League 1977
 Choices: European Cup / UEFA Champions League 1991 ; European Cup / UEFA Champions League 2012
 
@@ -93,7 +93,7 @@ A: Nottingham Forest
 Choices: UEFA Women's Champions League 2022 ; Ballon d'Or (men) 1960
 
 Type: recall
-Q: Which championship fits this description: Hamburger SV
+Q: Hamburger SV. Which championship is this?
 A: European Cup / UEFA Champions League 1983
 Choices: European Cup / UEFA Champions League 1978 ; European Cup / UEFA Champions League 1999
 
@@ -103,12 +103,12 @@ A: Steaua Bucharest
 Choices: Monaco ; Juventus
 
 Type: recall
-Q: Which championship fits this description: 0-0 (6-5 pens)
+Q: 0-0 (6-5 pens). Which championship is this?
 A: European Cup / UEFA Champions League 1988
 Choices: European Cup / UEFA Champions League 1971 ; European Cup / UEFA Champions League 2019
 
 Type: recall
-Q: Which championship fits this description: Red Star Belgrade
+Q: Red Star Belgrade. Which championship is this?
 A: European Cup / UEFA Champions League 1991
 Choices: European Cup / UEFA Champions League 2025 ; European Cup / UEFA Champions League 1967
 
@@ -125,3 +125,16 @@ Choices: Ligue 1 (France) 2011-12 ; Ballon d'Or (men) 2020
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197, European Cup / UEFA Champions League 197).
 Model: Who was the winner of European Cup / UEFA Champions League 1972? Ajax. Who was the winner of European Cup / UEFA Champions League 1973? Ajax. Who was the winner of European Cup / UEFA Champions League 1974? Bayern Munich.
+
+Type: explain
+Q: Compare European Cup / UEFA Champions League 1972 and European Cup / UEFA Champions League 1973. What is each one, and what is the key difference between them?
+Model: Who was the winner of European Cup / UEFA Champions League 1972? Ajax. Who was the winner of European Cup / UEFA Champions League 1973? Ajax.
+
+Type: explain
+Q: Compare European Cup / UEFA Champions League 1974 and European Cup / UEFA Champions League 1975. What is each one, and what is the key difference between them?
+Model: Who was the winner of European Cup / UEFA Champions League 1974? Bayern Munich. Who was the winner of European Cup / UEFA Champions League 1975? Bayern Munich.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: European Cup / UEFA Champions League 1972 ; European Cup / UEFA Champions League 1973 ; European Cup / UEFA Champions League 1974 ; European Cup / UEFA Champions League 1975 ; European Cup / UEFA Champions League 1976
+Why: European Cup / UEFA Champions League 1972: 1972. European Cup / UEFA Champions League 1973: 1973. European Cup / UEFA Champions League 1974: 1974. European Cup / UEFA Champions League 1975: 1975. European Cup / UEFA Champions League 1976: 1976.

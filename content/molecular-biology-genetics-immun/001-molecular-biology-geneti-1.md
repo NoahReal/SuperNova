@@ -106,3 +106,11 @@ Why: Alleles separate during gamete formation. Many traits are polygenic and not
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Central dogma, DNA replication, Transcription, Codon).
 Model: What is the central dogma of molecular biology? DNA is transcribed to RNA, which is translated to protein. Why is DNA replication called semiconservative? Each new double helix keeps one original strand and one new strand. What does RNA polymerase do? It builds an RNA strand from a DNA template.
+
+Type: explain
+Q: Compare Central dogma and DNA replication. What is each one, and what is the key difference between them?
+Model: What is the central dogma of molecular biology? DNA is transcribed to RNA, which is translated to protein. Why is DNA replication called semiconservative? Each new double helix keeps one original strand and one new strand.
+
+Type: explain
+Q: Compare Transcription and Codon. What is each one, and what is the key difference between them?
+Model: What does RNA polymerase do? It builds an RNA strand from a DNA template. What is a codon? A three-nucleotide sequence specifying an amino acid or stop signal.

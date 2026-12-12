@@ -105,3 +105,11 @@ Why: Example: A stoic response to bad news. Admiring.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Diffident, Ebullient, Vindictive, Fastidious).
 Model: What does “diffident” (DIF-ih-dent) mean? Modest or shy because of a lack of confidence. What does “ebullient” (ih-BUL-yent) mean? Cheerful and full of energy. What does “vindictive” (vin-DIK-tiv) mean? Having a strong desire for revenge.
+
+Type: explain
+Q: Compare Diffident and Ebullient. What is each one, and what is the key difference between them?
+Model: What does “diffident” (DIF-ih-dent) mean? Modest or shy because of a lack of confidence. What does “ebullient” (ih-BUL-yent) mean? Cheerful and full of energy.
+
+Type: explain
+Q: Compare Vindictive and Fastidious. What is each one, and what is the key difference between them?
+Model: What does “vindictive” (vin-DIK-tiv) mean? Having a strong desire for revenge. What does “fastidious” (fa-STID-ee-us) mean? Very attentive to accuracy and cleanliness, hard to please.

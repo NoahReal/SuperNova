@@ -33,45 +33,53 @@ Elizabeth I: Golden age; defeated the Spanish Armada.
 ## Questions
 
 Type: short
-Q: Which historical figure fits this description: Teenage heroine of the Hundred Years' War, burned at the stake, later a saint.
+Q: Teenage heroine of the Hundred Years' War, burned at the stake, later a saint. Which historical figure is this?
 A: Joan of Arc
 Choices: Marco Polo ; Augustus
 
 Type: short
-Q: Which historical figure fits this description: Movable-type printing press.
+Q: Movable-type printing press. Which historical figure is this?
 A: Johannes Gutenberg
 Choices: Toussaint Louverture ; Wilfrid Laurier
 
 Type: short
-Q: Which historical figure fits this description: Reached the Americas in 1492, his legacy is controversial due to brutality toward Indigenous people.
+Q: Reached the Americas in 1492, his legacy is controversial due to brutality toward Indigenous people. Which historical figure is this?
 A: Christopher Columbus
 Choices: Lester B. Pearson ; Simón Bolívar
 
 Type: short
-Q: Which historical figure fits this description: Painted the Mona Lisa, Renaissance genius.
+Q: Painted the Mona Lisa, Renaissance genius. Which historical figure is this?
 A: Leonardo da Vinci
 Choices: Mahatma Gandhi ; Mao Zedong
 
 Type: short
-Q: Which historical figure fits this description: Started the Protestant Reformation.
+Q: Started the Protestant Reformation. Which historical figure is this?
 A: Martin Luther
 Choices: Johannes Gutenberg ; Mao Zedong
 
 Type: short
-Q: Which historical figure fits this description: Broke with Rome to found the Church of England, six wives.
+Q: Broke with Rome to found the Church of England, six wives. Which historical figure is this?
 A: Henry VIII
 Choices: Ronald Reagan ; Fidel Castro
 
 Type: short
-Q: Which historical figure fits this description: Ottoman Empire's peak.
+Q: Ottoman Empire's peak. Which historical figure is this?
 A: Suleiman the Magnificent
 Choices: John F. Kennedy ; Johannes Gutenberg
 
 Type: short
-Q: Which historical figure fits this description: Golden age, defeated the Spanish Armada.
+Q: Golden age, defeated the Spanish Armada. Which historical figure is this?
 A: Elizabeth I
 Choices: Hammurabi ; Qin Shi Huang
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Joan of Arc, Johannes Gutenberg, Christopher Columbus, Leonardo da Vinci).
 Model: Joan of Arc: Teenage heroine of the Hundred Years' War, burned at the stake, later a saint. Johannes Gutenberg: Movable-type printing press. Christopher Columbus: Reached the Americas in 1492, his legacy is controversial due to brutality toward Indigenous people.
+
+Type: explain
+Q: Compare Joan of Arc and Johannes Gutenberg. What is each one, and what is the key difference between them?
+Model: Joan of Arc: Teenage heroine of the Hundred Years' War, burned at the stake, later a saint. Johannes Gutenberg: Movable-type printing press.
+
+Type: explain
+Q: Compare Christopher Columbus and Leonardo da Vinci. What is each one, and what is the key difference between them?
+Model: Christopher Columbus: Reached the Americas in 1492, his legacy is controversial due to brutality toward Indigenous people. Leonardo da Vinci: Painted the Mona Lisa, Renaissance genius.

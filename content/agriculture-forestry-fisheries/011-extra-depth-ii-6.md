@@ -93,3 +93,11 @@ Why: Four pillars. Farm size.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Trawling, Cod moratorium, MSC, EEZ).
 Model: What is bottom trawling? Dragging nets along the seabed. What happened to Atlantic cod? The northern stock collapsed and was closed in 1992. What does the MSC label certify? Sustainable wild-caught fisheries.
+
+Type: explain
+Q: Compare Trawling and Cod moratorium. What is each one, and what is the key difference between them?
+Model: What is bottom trawling? Dragging nets along the seabed. What happened to Atlantic cod? The northern stock collapsed and was closed in 1992.
+
+Type: explain
+Q: Compare MSC and EEZ. What is each one, and what is the key difference between them?
+Model: What does the MSC label certify? Sustainable wild-caught fisheries. What is an exclusive economic zone? Waters extending 200 nautical miles where a state controls resources.

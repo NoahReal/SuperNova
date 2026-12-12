@@ -117,3 +117,11 @@ Why: Hyperactive is overactive. Using under.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (intra, sub, super, anti).
 Model: What does intra mean? Within. What does sub mean? Under. What does super mean? Above or beyond.
+
+Type: explain
+Q: Compare intra and sub. What is each one, and what is the key difference between them?
+Model: What does intra mean? Within. What does sub mean? Under.
+
+Type: explain
+Q: Compare super and anti. What is each one, and what is the key difference between them?
+Model: What does super mean? Above or beyond. What does anti mean? Against.

@@ -49,7 +49,7 @@ Who was the winner of EuroLeague 2016? CSKA Moscow.
 ## Questions
 
 Type: short
-Q: Which championship fits this description: Split season: two rival European leagues
+Q: Split season: two rival European leagues. Which championship is this?
 A: EuroLeague 2001
 Choices: Phoenix Mercury ; NBA MVP (regular season) 2006-07
 
@@ -101,3 +101,16 @@ Choices: NBA Finals 2008 ; NCAA women's basketball 2023
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (EuroLeague 2001, EuroLeague 2002, EuroLeague 2003, EuroLeague 2004).
 Model: EuroLeague 2001: Split season: two rival European leagues. Who was the winner of EuroLeague 2002? Panathinaikos. Who was the winner of EuroLeague 2003? Barcelona.
+
+Type: explain
+Q: Compare EuroLeague 2001 and EuroLeague 2002. What is each one, and what is the key difference between them?
+Model: EuroLeague 2001: Split season: two rival European leagues. Who was the winner of EuroLeague 2002? Panathinaikos.
+
+Type: explain
+Q: Compare EuroLeague 2003 and EuroLeague 2004. What is each one, and what is the key difference between them?
+Model: Who was the winner of EuroLeague 2003? Barcelona. Who was the winner of EuroLeague 2004? Maccabi Tel Aviv.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: EuroLeague 2001 ; EuroLeague 2002 ; EuroLeague 2003 ; EuroLeague 2004 ; EuroLeague 2005
+Why: EuroLeague 2001: 2001. EuroLeague 2002: 2002. EuroLeague 2003: 2003. EuroLeague 2004: 2004. EuroLeague 2005: 2005.

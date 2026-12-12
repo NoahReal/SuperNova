@@ -81,3 +81,11 @@ Why: It links vertices, edges and faces. Using addition.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Trig ratios, Unit circle, Triangle inequality, Congruence).
 Model: What is sine in a right triangle? Opposite over hypotenuse. What are cos and sin of 0 degrees? 1 and 0. What does the triangle inequality say? Any side is less than the sum of the other two.
+
+Type: explain
+Q: Compare Trig ratios and Unit circle. What is each one, and what is the key difference between them?
+Model: What is sine in a right triangle? Opposite over hypotenuse. What are cos and sin of 0 degrees? 1 and 0.
+
+Type: explain
+Q: Compare Triangle inequality and Congruence. What is each one, and what is the key difference between them?
+Model: What does the triangle inequality say? Any side is less than the sum of the other two. What is SAS congruence? Two sides and the included angle equal makes triangles congruent.

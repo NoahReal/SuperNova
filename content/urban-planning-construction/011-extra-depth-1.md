@@ -106,3 +106,11 @@ Why: Policy can ease supply. Blaming one factor.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Zoning, Density, Mixed use, Sprawl).
 Model: What is zoning? Rules dividing land by permitted uses and density. Why does density matter for transit? More riders per stop make service viable. What is mixed-use development? Combining homes, shops and offices in one area.
+
+Type: explain
+Q: Compare Zoning and Density. What is each one, and what is the key difference between them?
+Model: What is zoning? Rules dividing land by permitted uses and density. Why does density matter for transit? More riders per stop make service viable.
+
+Type: explain
+Q: Compare Mixed use and Sprawl. What is each one, and what is the key difference between them?
+Model: What is mixed-use development? Combining homes, shops and offices in one area. What is urban sprawl? Low-density development spreading outward.

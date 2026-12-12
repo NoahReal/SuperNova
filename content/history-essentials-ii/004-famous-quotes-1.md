@@ -30,40 +30,48 @@ Which famous quote fits this description: American Revolution. "Give me liberty,
 ## Questions
 
 Type: short
-Q: Which famous quote fits this description: Foundation of modern philosophy.
+Q: Foundation of modern philosophy. Which famous quote is this?
 A: "I think, therefore I am."
 Choices: "Let them eat cake." ; "That's one small step for man..."
 
 Type: recall
-Q: Which famous quote fits this description: Socrates (via Plato)
+Q: Socrates (via Plato). Which famous quote is this?
 A: "The unexamined life is not worth living."
 Choices: "Float like a butterfly, sting like a bee." ; "An eye for an eye leaves the whole world blind."
 
 Type: short
-Q: Which famous quote fits this description: "I came, I saw, I conquered," after a quick victory.
+Q: "I came, I saw, I conquered," after a quick victory. Which famous quote is this?
 A: "Veni, vidi, vici."
 Choices: "The medium is the message." ; "Elementary, my dear Watson."
 
 Type: short
-Q: Which famous quote fits this description: Julius Caesar (in Shakespeare)
+Q: Julius Caesar (in Shakespeare). Which famous quote is this?
 A: "Et tu, Brute?"
 Choices: "I think, therefore I am." ; "Knowledge is power."
 
 Type: short
-Q: Which famous quote fits this description: Famous soliloquy on life and death.
+Q: Famous soliloquy on life and death. Which famous quote is this?
 A: "To be, or not to be."
 Choices: "Stay hungry, stay foolish." ; "The medium is the message."
 
 Type: short
-Q: Which famous quote fits this description: Scientific revolution motto.
+Q: Scientific revolution motto. Which famous quote is this?
 A: "Knowledge is power."
 Choices: "That's one small step for man..." ; "Veni, vidi, vici."
 
 Type: recall
-Q: Which famous quote fits this description: American Revolution.
+Q: American Revolution. Which famous quote is this?
 A: "Give me liberty, or give me death!"
 Choices: "Injustice anywhere is a threat to justice everywhere." ; "Float like a butterfly, sting like a bee."
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson ("I think, therefore I am.", "The unexamined life is not worth living, "Veni, vidi, vici.", "Et tu, Brute?").
 Model: "I think, therefore I am.": Foundation of modern philosophy. Which famous quote fits this description: Socrates (via Plato). "The unexamined life is not worth living.". "Veni, vidi, vici.": "I came, I saw, I conquered," after a quick victory.
+
+Type: explain
+Q: Compare "I think, therefore I am." and "The unexamined life is not worth living.". What is each one, and what is the key difference between them?
+Model: "I think, therefore I am.": Foundation of modern philosophy. Which famous quote fits this description: Socrates (via Plato). "The unexamined life is not worth living.".
+
+Type: explain
+Q: Compare "Veni, vidi, vici." and "Et tu, Brute?". What is each one, and what is the key difference between them?
+Model: "Veni, vidi, vici.": "I came, I saw, I conquered," after a quick victory. "Et tu, Brute?": Julius Caesar (in Shakespeare).

@@ -105,3 +105,11 @@ Why: Example: A team drawn from disparate backgrounds. Don't confuse with desper
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nuanced, Esoteric, Laconic, Pernicious).
 Model: What does “nuanced” (NOO-ahnst) mean? Showing subtle distinctions rather than black-and-white views. What does “esoteric” (es-uh-TER-ik) mean? Understood by only a small, specialized group. What does “laconic” (luh-KON-ik) mean? Using very few words.
+
+Type: explain
+Q: Compare Nuanced and Esoteric. What is each one, and what is the key difference between them?
+Model: What does “nuanced” (NOO-ahnst) mean? Showing subtle distinctions rather than black-and-white views. What does “esoteric” (es-uh-TER-ik) mean? Understood by only a small, specialized group.
+
+Type: explain
+Q: Compare Laconic and Pernicious. What is each one, and what is the key difference between them?
+Model: What does “laconic” (luh-KON-ik) mean? Using very few words. What does “pernicious” (per-NISH-us) mean? Having a harmful effect, especially in a gradual or subtle way.

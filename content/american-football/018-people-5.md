@@ -33,45 +33,58 @@ Cody Fajardo: Two-time Grey Cup MVP; led Edmonton to the 2026 title with four to
 ## Questions
 
 Type: short
-Q: Which people fits this description: 49ers pass rusher, brother of Joey Bosa.
+Q: 49ers pass rusher, brother of Joey Bosa. Which person is this?
 A: Nick Bosa
 Choices: Josh Allen ; Bijan Robinson
 
 Type: short
-Q: Which people fits this description: Most dominant defensive tackle ever, retired 2024.
+Q: Most dominant defensive tackle ever, retired 2024. Which person is this?
 A: Aaron Donald
 Choices: Caleb Williams ; Jason Myers
 
 Type: short
-Q: Which people fits this description: Elite young cornerback.
+Q: Elite young cornerback. Which person is this?
 A: Sauce Gardner
 Choices: John Elway ; Nick Bosa
 
 Type: short
-Q: Which people fits this description: Top coverage linebacker.
+Q: Top coverage linebacker. Which person is this?
 A: Fred Warner
 Choices: Ray Lewis ; Deion Sanders
 
 Type: short
-Q: Which people fits this description: Elite right tackle.
+Q: Elite right tackle. Which person is this?
 A: Lane Johnson
 Choices: Josh Allen ; Adam Vinatieri
 
 Type: short
-Q: Which people fits this description: One of the most accurate kickers ever, 66-yard record field goal (2021).
+Q: One of the most accurate kickers ever, 66-yard record field goal (2021). Which person is this?
 A: Justin Tucker
 Choices: Warren Moon ; Bill Belichick
 
 Type: short
-Q: Which people fits this description: Set the Super Bowl record with five field goals in Super Bowl LX.
+Q: Set the Super Bowl record with five field goals in Super Bowl LX. Which person is this?
 A: Jason Myers
 Choices: Ray Lewis ; Luke Kuechly
 
 Type: short
-Q: Which people fits this description: Two-time Grey Cup MVP, led Edmonton to the 2026 title with four touchdowns.
+Q: Two-time Grey Cup MVP, led Edmonton to the 2026 title with four touchdowns. Which person is this?
 A: Cody Fajardo
 Choices: Calvin Johnson ; Bill Belichick
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nick Bosa, Aaron Donald, Sauce Gardner, Fred Warner).
 Model: Nick Bosa: 49ers pass rusher, brother of Joey Bosa. Aaron Donald: Most dominant defensive tackle ever, retired 2024. Sauce Gardner: Elite young cornerback.
+
+Type: explain
+Q: Compare Nick Bosa and Aaron Donald. What is each one, and what is the key difference between them?
+Model: Nick Bosa: 49ers pass rusher, brother of Joey Bosa. Aaron Donald: Most dominant defensive tackle ever, retired 2024.
+
+Type: explain
+Q: Compare Sauce Gardner and Fred Warner. What is each one, and what is the key difference between them?
+Model: Sauce Gardner: Elite young cornerback. Fred Warner: Top coverage linebacker.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Justin Tucker ; Aaron Donald ; Cody Fajardo
+Why: Justin Tucker: 2021. Aaron Donald: 2024. Cody Fajardo: 2026.

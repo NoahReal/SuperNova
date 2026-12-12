@@ -31,39 +31,47 @@ Which thought experiment fits this description: Whether collective good can just
 ## Questions
 
 Type: short
-Q: Which thought experiment fits this description: Whether we are judged by outcomes beyond our control (Bernard Williams, Thomas Nagel)
+Q: Whether we are judged by outcomes beyond our control (Bernard Williams, Thomas Nagel). Which thought experiment is this?
 A: Moral luck
 Choices: Veil of ignorance ; Gyges versus the just man
 
 Type: short
-Q: Which thought experiment fits this description: Is something good because the gods approve it, or do they approve it because it is good?
+Q: Is something good because the gods approve it, or do they approve it because it is good. Which thought experiment is this?
 A: Euthyphro dilemma
 Choices: Repugnant conclusion ; Transplant surgeon
 
 Type: short
-Q: Which thought experiment fits this description: You cannot derive what ought to be from statements about what is
+Q: You cannot derive what ought to be from statements about what is. Which thought experiment is this?
 A: Is-ought problem
 Choices: Prisoner's dilemma ; Survival lottery
 
 Type: short
-Q: Which thought experiment fits this description: For any definition of "good", you can still ask "but is that good?"
+Q: For any definition of "good", you can still ask "but is that good?" Which thought experiment is this?
 A: Open question argument
 Choices: Transplant surgeon ; The nonidentity problem
 
 Type: short
-Q: Which thought experiment fits this description: A system chooses by lot who will be killed to supply organs for others
+Q: A system chooses by lot who will be killed to supply organs for others. Which thought experiment is this?
 A: Survival lottery
 Choices: Lifeboat ethics ; Footbridge case
 
 Type: short
-Q: Which thought experiment fits this description: A surgeon could kill one healthy patient to save five who need organs
+Q: A surgeon could kill one healthy patient to save five who need organs. Which thought experiment is this?
 A: Transplant surgeon
 Choices: The violinist ; Dirty hands
 
 Type: recall
-Q: Which thought experiment fits this description: Whether collective good can justify individual suffering (Ursula K. Le Guin)
+Q: Whether collective good can justify individual suffering (Ursula K. Le Guin). Which thought experiment is this?
 A: The ones who walk away from Omelas
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Moral luck, Euthyphro dilemma, Is-ought problem, Open question argument).
 Model: Moral luck: Whether we are judged by outcomes beyond our control (Bernard Williams, Thomas Nagel). Euthyphro dilemma: Is something good because the gods approve it, or do they approve it because it is good. Is-ought problem: You cannot derive what ought to be from statements about what is.
+
+Type: explain
+Q: Compare Moral luck and Euthyphro dilemma. What is each one, and what is the key difference between them?
+Model: Moral luck: Whether we are judged by outcomes beyond our control (Bernard Williams, Thomas Nagel). Euthyphro dilemma: Is something good because the gods approve it, or do they approve it because it is good.
+
+Type: explain
+Q: Compare Is-ought problem and Open question argument. What is each one, and what is the key difference between them?
+Model: Is-ought problem: You cannot derive what ought to be from statements about what is. Open question argument: For any definition of "good", you can still ask "but is that good?".

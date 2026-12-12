@@ -44,55 +44,63 @@ Mackenzie River: Canada's longest river, flowing to the Arctic Ocean.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Major mountain range running from northern BC to New Mexico.
+Q: Major mountain range running from northern BC to New Mexico. Which natural wonder or landmark is this?
 A: Rocky Mountains
 Choices: Lake Superior ; Snake River
 
 Type: short
-Q: Which nature & landmark fits this description: Ancient, worn-down range running from Newfoundland to Alabama.
+Q: Ancient, worn-down range running from Newfoundland to Alabama. Which natural wonder or landmark is this?
 A: Appalachian Mountains
 Choices: Strait of Georgia ; Lesser Antilles
 
 Type: short
-Q: Which nature & landmark fits this description: California range with Yosemite and Lake Tahoe.
+Q: California range with Yosemite and Lake Tahoe. Which natural wonder or landmark is this?
 A: Sierra Nevada
 Choices: Potomac River ; Saskatchewan River
 
 Type: short
-Q: Which nature & landmark fits this description: North America's highest peak at 6,190 m, in Alaska.
+Q: North America's highest peak at 6,190 m, in Alaska. Which natural wonder or landmark is this?
 A: Denali
 Choices: Great Bear Lake ; Banff National Park
 
 Type: short
-Q: Which nature & landmark fits this description: Canada's highest mountain in Yukon, at 5,959 m.
+Q: Canada's highest mountain in Yukon, at 5,959 m. Which natural wonder or landmark is this?
 A: Mount Logan
 Choices: Teotihuacan ; Gulf Coastal Plain
 
 Type: short
-Q: Which nature & landmark fits this description: Largest freshwater lake in the world by area.
+Q: Largest freshwater lake in the world by area. Which natural wonder or landmark is this?
 A: Lake Superior
 Choices: Algonquin Provincial Park ; Hudson Bay
 
 Type: short
-Q: Which nature & landmark fits this description: Largest lake entirely within Canada, in the Northwest Territories.
+Q: Largest lake entirely within Canada, in the Northwest Territories. Which natural wonder or landmark is this?
 A: Great Bear Lake
 Choices: Potomac River ; Labrador Sea
 
 Type: short
-Q: Which nature & landmark fits this description: Huge Manitoba lake.
+Q: Huge Manitoba lake. Which natural wonder or landmark is this?
 A: Lake Winnipeg
 Choices: Anticosti Island ; Monument Valley
 
 Type: short
-Q: Which nature & landmark fits this description: Longest river in North America, a Mississippi tributary.
+Q: Longest river in North America, a Mississippi tributary. Which natural wonder or landmark is this?
 A: Missouri River
 Choices: Baffin Island ; Blue Ridge Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Links the Great Lakes to the Atlantic, heart of early New France.
+Q: Links the Great Lakes to the Atlantic, heart of early New France. Which natural wonder or landmark is this?
 A: St. Lawrence River
 Choices: Beaufort Sea ; Tallgrass prairie
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rocky Mountains, Appalachian Mountains, Sierra Nevada, Sierra Madre).
 Model: Rocky Mountains: Major mountain range running from northern BC to New Mexico. Appalachian Mountains: Ancient, worn-down range running from Newfoundland to Alabama. Sierra Nevada: California range with Yosemite and Lake Tahoe.
+
+Type: explain
+Q: Compare Rocky Mountains and Appalachian Mountains. What is each one, and what is the key difference between them?
+Model: Rocky Mountains: Major mountain range running from northern BC to New Mexico. Appalachian Mountains: Ancient, worn-down range running from Newfoundland to Alabama.
+
+Type: explain
+Q: Compare Sierra Nevada and Sierra Madre. What is each one, and what is the key difference between them?
+Model: Sierra Nevada: California range with Yosemite and Lake Tahoe. Sierra Madre: Mexico's main mountain system.

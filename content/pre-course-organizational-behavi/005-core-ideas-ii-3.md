@@ -94,3 +94,11 @@ Why: It guides behaviour when no rules apply. Believing culture is what the miss
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Social loafing, Groupthink, Conflict, Leadership).
 Model: What is social loafing? The tendency to put in less effort in a group than alone. What is groupthink? A group's drive for harmony overrides realistic appraisal of alternatives. What is the difference between task and relationship conflict? Task conflict is about the work and can help decisions, relationship conflict is personal and usually hurts.
+
+Type: explain
+Q: Compare Social loafing and Groupthink. What is each one, and what is the key difference between them?
+Model: What is social loafing? The tendency to put in less effort in a group than alone. What is groupthink? A group's drive for harmony overrides realistic appraisal of alternatives.
+
+Type: explain
+Q: Compare Conflict and Leadership. What is each one, and what is the key difference between them?
+Model: What is the difference between task and relationship conflict? Task conflict is about the work and can help decisions, relationship conflict is personal and usually hurts. What is the difference between transactional and transformational leadership? Transactional uses rewards and corrections, transformational inspires followers around a vision.

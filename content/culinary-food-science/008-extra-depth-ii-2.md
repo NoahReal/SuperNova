@@ -117,3 +117,11 @@ Why: Season. Adds sweetness.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sourdough, Brining, Resting meat, Searing).
 Model: What makes sourdough sour? Lactic acid bacteria in the starter. Why brine meat? Salt helps retain moisture and season. Why rest cooked meat? Juices redistribute.
+
+Type: explain
+Q: Compare Sourdough and Brining. What is each one, and what is the key difference between them?
+Model: What makes sourdough sour? Lactic acid bacteria in the starter. Why brine meat? Salt helps retain moisture and season.
+
+Type: explain
+Q: Compare Resting meat and Searing. What is each one, and what is the key difference between them?
+Model: Why rest cooked meat? Juices redistribute. Does searing seal in juices? No, it creates flavour through browning.

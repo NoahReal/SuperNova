@@ -309,3 +309,11 @@ Why: The island prison where Nelson Mandela was held. It stands in Cape Town, So
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sheikh Zayed Grand Mosque, Sheikh Zayed Grand Mosque: what it is, Museum of Islamic Art, Museum of Islamic Art: what it is).
 Model: In which city would you find Sheikh Zayed Grand Mosque? Abu Dhabi, United Arab Emirates. What is Sheikh Zayed Grand Mosque, and why is it famous? A white mosque with 82 domes. It is in Abu Dhabi. In which city would you find Museum of Islamic Art? Doha, Qatar.
+
+Type: explain
+Q: Compare Sheikh Zayed Grand Mosque and Sheikh Zayed Grand Mosque: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Sheikh Zayed Grand Mosque? Abu Dhabi, United Arab Emirates. What is Sheikh Zayed Grand Mosque, and why is it famous? A white mosque with 82 domes. It is in Abu Dhabi.
+
+Type: explain
+Q: Compare Museum of Islamic Art and Museum of Islamic Art: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Museum of Islamic Art? Doha, Qatar. What is Museum of Islamic Art, and why is it famous? A museum designed by I. M. Pei on the waterfront. It is in Doha.

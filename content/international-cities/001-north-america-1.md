@@ -117,3 +117,11 @@ Why: Washington, D.C. sits on a river and as a national capital, at about 38.9°
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (New York City, Los Angeles, Chicago, San Francisco).
 Model: Where is New York City, and what is it best known for? United States. Wall Street, the Statue of Liberty, five boroughs and Broadway. Where is Los Angeles, and what is it best known for? United States. Hollywood and the film industry, with a sprawling freeway grid. Where is Chicago, and what is it best known for? United States. Birthplace of the skyscraper, on Lake Michigan.
+
+Type: explain
+Q: Compare New York City and Los Angeles. What is each one, and what is the key difference between them?
+Model: Where is New York City, and what is it best known for? United States. Wall Street, the Statue of Liberty, five boroughs and Broadway. Where is Los Angeles, and what is it best known for? United States. Hollywood and the film industry, with a sprawling freeway grid.
+
+Type: explain
+Q: Compare Chicago and San Francisco. What is each one, and what is the key difference between them?
+Model: Where is Chicago, and what is it best known for? United States. Birthplace of the skyscraper, on Lake Michigan. Where is San Francisco, and what is it best known for? United States. The Golden Gate Bridge and the tech world of nearby Silicon Valley.

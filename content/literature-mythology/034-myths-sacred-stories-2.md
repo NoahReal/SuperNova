@@ -75,3 +75,11 @@ Choices: Joseph and his brothers ; Creation in Genesis
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jonah and the whale, Daniel in the lions' den, The Nativity, The Prodigal Son).
 Model: Which story is this: A fleeing prophet is swallowed by a great fish. Jonah and the whale. Which story is this: Daniel prays despite a ban and survives the lions. Daniel in the lions' den. Which story is this: Jesus is born in Bethlehem, shepherds and magi visit. The Nativity.
+
+Type: explain
+Q: Compare Jonah and the whale and Daniel in the lions' den. What is each one, and what is the key difference between them?
+Model: Which story is this: A fleeing prophet is swallowed by a great fish. Jonah and the whale. Which story is this: Daniel prays despite a ban and survives the lions. Daniel in the lions' den.
+
+Type: explain
+Q: Compare The Nativity and The Prodigal Son. What is each one, and what is the key difference between them?
+Model: Which story is this: Jesus is born in Bethlehem, shepherds and magi visit. The Nativity. Which story is this: A father welcomes home a son who wasted his inheritance. The Prodigal Son.

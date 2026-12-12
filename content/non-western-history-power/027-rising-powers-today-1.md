@@ -82,3 +82,16 @@ Why: Commodity booms financed growth and social spending. Dependence on raw mate
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (China's reform era, Shenzhen, India's 1991 reforms, Japan's postwar recovery).
 Model: What did Deng Xiaoping's reforms do from 1978? Opened China to markets, special economic zones and foreign investment, lifting hundreds of millions from poverty. Why was Shenzhen chosen as a special economic zone? Its position next to Hong Kong gave access to capital and shipping. What happened in India in 1991? A balance of payments crisis led to liberalization, ending the License Raj and opening to trade.
+
+Type: explain
+Q: Compare China's reform era and Shenzhen. What is each one, and what is the key difference between them?
+Model: What did Deng Xiaoping's reforms do from 1978? Opened China to markets, special economic zones and foreign investment, lifting hundreds of millions from poverty. Why was Shenzhen chosen as a special economic zone? Its position next to Hong Kong gave access to capital and shipping.
+
+Type: explain
+Q: Compare India's 1991 reforms and Japan's postwar recovery. What is each one, and what is the key difference between them?
+Model: What happened in India in 1991? A balance of payments crisis led to liberalization, ending the License Raj and opening to trade. Why did Japan recover so fast after 1945? US aid, land reform, close government-industry coordination and high savings rebuilt the economy.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Japan's postwar recovery ; China's reform era ; India's 1991 reforms
+Why: Japan's postwar recovery: 1945. China's reform era: 1978. India's 1991 reforms: 1991.

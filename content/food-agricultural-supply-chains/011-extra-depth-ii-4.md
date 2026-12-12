@@ -117,3 +117,11 @@ Why: Indonesia. Healthy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Crop insurance, Food safety, CFIA, Traceability).
 Model: Why have crop insurance? Protects against weather and price loss. What is HACCP? A system identifying and controlling food hazards. What does the CFIA do? Canada's food safety and inspection regulator.
+
+Type: explain
+Q: Compare Crop insurance and Food safety. What is each one, and what is the key difference between them?
+Model: Why have crop insurance? Protects against weather and price loss. What is HACCP? A system identifying and controlling food hazards.
+
+Type: explain
+Q: Compare CFIA and Traceability. What is each one, and what is the key difference between them?
+Model: What does the CFIA do? Canada's food safety and inspection regulator. Why is traceability valuable? It speeds recalls and finds contamination sources.

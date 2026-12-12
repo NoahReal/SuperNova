@@ -106,3 +106,11 @@ Why: Each consonant has an inherent vowel that can be modified by marks. Conjunc
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Latin alphabet, Cyrillic, Greek alphabet, Hangul).
 Model: Which writing system is the most widely used in the world? The Latin alphabet, used for English, Spanish, French, German and hundreds of other languages. Which languages use Cyrillic and who created it? Russian, Ukrainian, Bulgarian, Serbian and others, derived from Greek by disciples of Saints Cyril and Methodius. What is special about the Greek alphabet? It was the first alphabet to write vowels as separate letters.
+
+Type: explain
+Q: Compare Latin alphabet and Cyrillic. What is each one, and what is the key difference between them?
+Model: Which writing system is the most widely used in the world? The Latin alphabet, used for English, Spanish, French, German and hundreds of other languages. Which languages use Cyrillic and who created it? Russian, Ukrainian, Bulgarian, Serbian and others, derived from Greek by disciples of Saints Cyril and Methodius.
+
+Type: explain
+Q: Compare Greek alphabet and Hangul. What is each one, and what is the key difference between them?
+Model: What is special about the Greek alphabet? It was the first alphabet to write vowels as separate letters. Who designed Hangul and why is it special? King Sejong the Great in 1443, its letters are built from shapes of the mouth and tongue.

@@ -69,3 +69,11 @@ Why: Strong check on presidents. Pocket vetoes exist at the end of a session.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Supreme Court US, Bill of Rights, Midterms, Veto).
 Model: How are US Supreme Court justices chosen? Nominated by the president and confirmed by the Senate. What is the Bill of Rights? The first ten amendments to the US Constitution. What are midterm elections? Elections two years into a presidential term for Congress.
+
+Type: explain
+Q: Compare Supreme Court US and Bill of Rights. What is each one, and what is the key difference between them?
+Model: How are US Supreme Court justices chosen? Nominated by the president and confirmed by the Senate. What is the Bill of Rights? The first ten amendments to the US Constitution.
+
+Type: explain
+Q: Compare Midterms and Veto. What is each one, and what is the key difference between them?
+Model: What are midterm elections? Elections two years into a presidential term for Congress. How can Congress override a veto? A two-thirds vote in both houses.

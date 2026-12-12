@@ -309,3 +309,16 @@ Why: A golden angel column on the Paseo de la Reforma. It stands in Mexico City,
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Liberty Bell, Liberty Bell: what it is, Independence Hall, Independence Hall: what it is).
 Model: In which city would you find Liberty Bell? Philadelphia, United States. What is Liberty Bell, and why is it famous? A cracked bell that became a symbol of American independence. It is in Philadelphia. In which city would you find Independence Hall? Philadelphia, United States.
+
+Type: explain
+Q: Compare Liberty Bell and Liberty Bell: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Liberty Bell? Philadelphia, United States. What is Liberty Bell, and why is it famous? A cracked bell that became a symbol of American independence. It is in Philadelphia.
+
+Type: explain
+Q: Compare Independence Hall and Independence Hall: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Independence Hall? Philadelphia, United States. What is Independence Hall, and why is it famous? Where the Declaration of Independence was signed. It is in Philadelphia.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Province House: what it is ; Calgary Tower: what it is ; Olympic Stadium: what it is
+Why: Province House: what it is: 1864. Calgary Tower: what it is: 1968. Olympic Stadium: what it is: 1976.

@@ -69,3 +69,11 @@ Why: It sources long-period comets. Calling it confirmed by images.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Solar system, Asteroid belt, Kuiper belt, Oort cloud).
 Model: What are the gas giants? Jupiter and Saturn, with Uranus and Neptune as ice giants. Where is the asteroid belt? Between Mars and Jupiter. What is the Kuiper belt? A region of icy bodies beyond Neptune including Pluto.
+
+Type: explain
+Q: Compare Solar system and Asteroid belt. What is each one, and what is the key difference between them?
+Model: What are the gas giants? Jupiter and Saturn, with Uranus and Neptune as ice giants. Where is the asteroid belt? Between Mars and Jupiter.
+
+Type: explain
+Q: Compare Kuiper belt and Oort cloud. What is each one, and what is the key difference between them?
+Model: What is the Kuiper belt? A region of icy bodies beyond Neptune including Pluto. What is the Oort cloud? A hypothesized shell of icy bodies far beyond the planets.

@@ -117,3 +117,16 @@ Why: The Great Compromise balanced large and small states. Small states gain dis
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alaska (deep dive), Hawaii (deep dive), Nunavut (deep dive), Border crossing).
 Model: What is notable about Alaska? The largest US state, bought from Russia in 1867, rich in oil and fisheries. Why is Hawaii unique? A volcanic island chain and the only US state in Oceania, with tourism central to its economy. What is Nunavut? A Canadian territory created in 1999 with an Inuit majority.
+
+Type: explain
+Q: Compare Alaska (deep dive) and Hawaii (deep dive). What is each one, and what is the key difference between them?
+Model: What is notable about Alaska? The largest US state, bought from Russia in 1867, rich in oil and fisheries. Why is Hawaii unique? A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
+
+Type: explain
+Q: Compare Nunavut (deep dive) and Border crossing. What is each one, and what is the key difference between them?
+Model: What is Nunavut? A Canadian territory created in 1999 with an Inuit majority. What is the Canada-US border known for? The world's longest international border, about 8,900 km, with large trade flows.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Alaska (deep dive) ; Nunavut (deep dive) ; NAFTA to USMCA
+Why: Alaska (deep dive): 1867. Nunavut (deep dive): 1999. NAFTA to USMCA: 2020.

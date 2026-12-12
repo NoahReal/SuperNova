@@ -93,3 +93,11 @@ Why: Reclamation. Natural.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hoover vs Itaipu, Burj Khalifa, Mega project, Hinkley).
 Model: What is Itaipu? A huge hydro dam on the Brazil-Paraguay border. What is the Burj Khalifa? The world's tallest building, in Dubai. Why do mega projects overrun budgets? Complexity, optimism bias and scope change.
+
+Type: explain
+Q: Compare Hoover vs Itaipu and Burj Khalifa. What is each one, and what is the key difference between them?
+Model: What is Itaipu? A huge hydro dam on the Brazil-Paraguay border. What is the Burj Khalifa? The world's tallest building, in Dubai.
+
+Type: explain
+Q: Compare Mega project and Hinkley. What is each one, and what is the key difference between them?
+Model: Why do mega projects overrun budgets? Complexity, optimism bias and scope change. What is the cost issue with big nuclear builds? Delays and cost overruns are common.

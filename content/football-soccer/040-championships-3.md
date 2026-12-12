@@ -83,12 +83,12 @@ A: Brazil
 Choices: Ballon d'Or (men) 2003 ; Africa Cup of Nations (AFCON) 2013
 
 Type: short
-Q: Which championship fits this description: Chile
+Q: Chile. Which championship is this?
 A: Copa América 2015
 Choices: Michel Platini (France) ; FIFA Women's World Cup 1999
 
 Type: short
-Q: Which championship fits this description: Messi's first major international trophy
+Q: Messi's first major international trophy. Which championship is this?
 A: Copa América 2021
 Choices: Ballon d'Or (men) 1993 ; Copa América 2016
 
@@ -103,7 +103,7 @@ A: Egypt
 Choices: Ajax ; Lille
 
 Type: short
-Q: Which championship fits this description: Zambia
+Q: Zambia. Which championship is this?
 A: Africa Cup of Nations (AFCON) 2012
 Choices: Ballon d'Or (men) 1970 ; Ballon d'Or (men) 2000
 
@@ -113,7 +113,7 @@ A: Cameroon
 Choices: Ballon d'Or (men) 1995 ; Ballon d'Or (men) 1961
 
 Type: short
-Q: Which championship fits this description: Played in 2024 as hosts
+Q: Played in 2024 as hosts. Which championship is this?
 A: Africa Cup of Nations (AFCON) 2023
 Choices: MLS Cup 2021 ; Bundesliga (Germany) 2008-09
 
@@ -125,3 +125,16 @@ Choices: UEFA Women's Champions League 2022 ; Africa Cup of Nations (AFCON) 2015
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Copa América 1999, Copa América 2001, Copa América 2004, Copa América 2007).
 Model: Who was the winner of Copa América 1999? Brazil. Copa América 2001: Colombia. Who was the winner of Copa América 2004? Brazil.
+
+Type: explain
+Q: Compare Copa América 1999 and Copa América 2001. What is each one, and what is the key difference between them?
+Model: Who was the winner of Copa América 1999? Brazil. Copa América 2001: Colombia.
+
+Type: explain
+Q: Compare Copa América 2004 and Copa América 2007. What is each one, and what is the key difference between them?
+Model: Who was the winner of Copa América 2004? Brazil. Who was the winner of Copa América 2007? Brazil.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Copa América 1999 ; Copa América 2001 ; Copa América 2004 ; Copa América 2007 ; Copa América 2011
+Why: Copa América 1999: 1999. Copa América 2001: 2001. Copa América 2004: 2004. Copa América 2007: 2007. Copa América 2011: 2011.

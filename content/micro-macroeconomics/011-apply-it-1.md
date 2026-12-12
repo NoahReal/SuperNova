@@ -82,3 +82,11 @@ Why: Higher rates make credit costlier and attract foreign capital. Expecting im
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Coffee price spike, Rent control, Tax on cigarettes, Fixed cost decision).
 Model: A frost destroys much of the coffee crop. Predict what happens to the price and quantity of coffee, and to the demand for tea. Coffee supply shifts left so its price rises and quantity falls, tea is a substitute, so its demand shifts right. A city caps rents well below the market rate. What happens over time? Quantity demanded exceeds quantity supplied, producing a shortage, and landlords reduce maintenance or supply. A government raises the tax on a good with inelastic demand. Who bears most of the tax, and what happens to revenue? Buyers bear most of the burden, quantity falls little and tax
+
+Type: explain
+Q: Compare Coffee price spike and Rent control. What is each one, and what is the key difference between them?
+Model: A frost destroys much of the coffee crop. Predict what happens to the price and quantity of coffee, and to the demand for tea. Coffee supply shifts left so its price rises and quantity falls, tea is a substitute, so its demand shifts right. A city caps rents well below the market rate. What happens over time? Quantity demanded exceeds quantity supplied, producing a shortage, and landlords reduce maintenance or supply.
+
+Type: explain
+Q: Compare Tax on cigarettes and Fixed cost decision. What is each one, and what is the key difference between them?
+Model: A government raises the tax on a good with inelastic demand. Who bears most of the tax, and what happens to revenue? Buyers bear most of the burden, quantity falls little and tax revenue rises. A cafe has already paid for a year of rent. Should rent affect whether it opens on a quiet Monday? No, rent is a sunk cost, it should open only if revenue exceeds the extra costs of opening that day.

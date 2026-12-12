@@ -49,7 +49,7 @@ Who was the winner of EuroLeague 2000? Panathinaikos.
 ## Questions
 
 Type: short
-Q: Which championship fits this description: Beat hosts France
+Q: Beat hosts France. Which championship is this?
 A: Olympic basketball (men) 2024
 Choices: Golden State Warriors ; WNBA Finals 2024
 
@@ -74,12 +74,12 @@ A: USA
 Choices: NBA MVP (regular season) 2022-23 ; NCAA women's basketball 2011
 
 Type: short
-Q: Which championship fits this description: Eighth straight gold
+Q: Eighth straight gold. Which championship is this?
 A: Olympic basketball (women) 2024
 Choices: NBA MVP (regular season) 2010-11 ; NBA Finals 2007
 
 Type: short
-Q: Which championship fits this description: Yugoslavia
+Q: Yugoslavia. Which championship is this?
 A: FIBA Basketball World Cup (men) 2002
 Choices: NBA Finals 2015 ; NCAA women's basketball 2011
 
@@ -94,10 +94,23 @@ A: USA
 Choices: New York Knicks ; NBA Finals 2014
 
 Type: short
-Q: Which championship fits this description: Canada won bronze, its first medal
+Q: Canada won bronze, its first medal. Which championship is this?
 A: FIBA Basketball World Cup (men) 2023
 Choices: NCAA men's basketball (March Madness) 2012 ; EuroLeague 2001
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Olympic basketball (men) 2024, Olympic basketball (women) 1996, Olympic basketball (women) 2000, Olympic basketball (women) 2004).
 Model: Olympic basketball (men) 2024: Beat hosts France. Who was the winner of Olympic basketball (women) 1996? USA. Who was the winner of Olympic basketball (women) 2000? USA.
+
+Type: explain
+Q: Compare Olympic basketball (men) 2024 and Olympic basketball (women) 1996. What is each one, and what is the key difference between them?
+Model: Olympic basketball (men) 2024: Beat hosts France. Who was the winner of Olympic basketball (women) 1996? USA.
+
+Type: explain
+Q: Compare Olympic basketball (women) 2000 and Olympic basketball (women) 2004. What is each one, and what is the key difference between them?
+Model: Who was the winner of Olympic basketball (women) 2000? USA. Who was the winner of Olympic basketball (women) 2004? USA.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Olympic basketball (women) 1996 ; Olympic basketball (women) 2000 ; Olympic basketball (women) 2004 ; Olympic basketball (women) 2008 ; Olympic basketball (men) 2024
+Why: Olympic basketball (women) 1996: 1996. Olympic basketball (women) 2000: 2000. Olympic basketball (women) 2004: 2004. Olympic basketball (women) 2008: 2008. Olympic basketball (men) 2024: 2024.

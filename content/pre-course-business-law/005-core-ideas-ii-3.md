@@ -107,3 +107,11 @@ Why: Breach can lead to personal liability. Mixing duties to shareholders with d
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Exclusion clauses, Remedies, Mitigation, Agency).
 Model: What must a business do for an exclusion clause to bind? Give reasonable notice before or at contract formation and have the clause cover the loss. What is the usual goal of contract damages? To place the innocent party in the position they would have been in had the contract been performed. What is the duty to mitigate? The injured party must take reasonable steps to limit losses.
+
+Type: explain
+Q: Compare Exclusion clauses and Remedies. What is each one, and what is the key difference between them?
+Model: What must a business do for an exclusion clause to bind? Give reasonable notice before or at contract formation and have the clause cover the loss. What is the usual goal of contract damages? To place the innocent party in the position they would have been in had the contract been performed.
+
+Type: explain
+Q: Compare Mitigation and Agency. What is each one, and what is the key difference between them?
+Model: What is the duty to mitigate? The injured party must take reasonable steps to limit losses. What is an agent's authority? The power to bind a principal, which may be actual or apparent.

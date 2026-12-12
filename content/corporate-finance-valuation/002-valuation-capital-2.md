@@ -116,3 +116,11 @@ Why: Compares risk-adjusted performance. Assumes normal returns.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Modigliani-Miller, Capital structure trade-off, Dividend policy, Real options).
 Model: What does Modigliani-Miller say? In a world without taxes or frictions, capital structure doesn't change firm value. What is the trade-off theory of capital structure? Firms balance the tax benefit of debt against bankruptcy costs. Why do firms pay dividends or buy back shares? To return cash when there are no better investments.
+
+Type: explain
+Q: Compare Modigliani-Miller and Capital structure trade-off. What is each one, and what is the key difference between them?
+Model: What does Modigliani-Miller say? In a world without taxes or frictions, capital structure doesn't change firm value. What is the trade-off theory of capital structure? Firms balance the tax benefit of debt against bankruptcy costs.
+
+Type: explain
+Q: Compare Dividend policy and Real options. What is each one, and what is the key difference between them?
+Model: Why do firms pay dividends or buy back shares? To return cash when there are no better investments. What are real options? The value of flexibility to expand, delay or abandon a project.

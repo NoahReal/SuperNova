@@ -117,3 +117,11 @@ Why: Adhesion decides durability. Painting over dirt peels.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Shutoff valves, Clogged drains, Smoke detectors, Carbon monoxide).
 Model: Where is the main water shutoff? Usually near the meter or where the line enters the home. How do you clear a clogged sink? Use a plunger or drain snake before chemical cleaners. How often should smoke alarms be tested? Monthly, with battery changes yearly and alarm replacement every ten years.
+
+Type: explain
+Q: Compare Shutoff valves and Clogged drains. What is each one, and what is the key difference between them?
+Model: Where is the main water shutoff? Usually near the meter or where the line enters the home. How do you clear a clogged sink? Use a plunger or drain snake before chemical cleaners.
+
+Type: explain
+Q: Compare Smoke detectors and Carbon monoxide. What is each one, and what is the key difference between them?
+Model: How often should smoke alarms be tested? Monthly, with battery changes yearly and alarm replacement every ten years. Why have a CO detector? CO is odorless and deadly from furnaces and cars.

@@ -31,35 +31,43 @@ One Battle After Another: A washed-up ex-revolutionary is forced back into actio
 ## Questions
 
 Type: short
-Q: Which best picture winner fits this description: A poor Seoul family cons its way into working for a wealthy household, until a hidden secret in the house turns the scheme violent.
+Q: A poor Seoul family cons its way into working for a wealthy household, until a hidden secret in the house turns the scheme violent. Which best picture winner is this?
 A: Parasite
 Choices: The Sound of Music ; Ben-Hur
 
 Type: short
-Q: Which best picture winner fits this description: After losing her job and husband, a widow lives in her van and travels the American West among modern-day nomads.
+Q: After losing her job and husband, a widow lives in her van and travels the American West among modern-day nomads. Which best picture winner is this?
 A: Nomadland
 Choices: Argo ; The Godfather
 
 Type: short
-Q: Which best picture winner fits this description: The only hearing member of a deaf fishing family in Massachusetts must choose between helping the family business and pursuing singing.
+Q: The only hearing member of a deaf fishing family in Massachusetts must choose between helping the family business and pursuing singing. Which best picture winner is this?
 A: CODA
 Choices: The Silence of the Lambs ; Green Book
 
 Type: short
-Q: Which best picture winner fits this description: A laundromat owner under a tax audit discovers she can tap into her parallel-universe selves to stop a threat to the multiverse.
+Q: A laundromat owner under a tax audit discovers she can tap into her parallel-universe selves to stop a threat to the multiverse. Which best picture winner is this?
 A: Everything Everywhere All at Once
 Choices: Forrest Gump ; The Godfather
 
 Type: short
-Q: Which best picture winner fits this description: A Brooklyn sex worker impulsively marries the son of a Russian oligarch, and his family sends enforcers to annul the marriage.
+Q: A Brooklyn sex worker impulsively marries the son of a Russian oligarch, and his family sends enforcers to annul the marriage. Which best picture winner is this?
 A: Anora
 Choices: Gladiator ; The Sound of Music
 
 Type: short
-Q: Which best picture winner fits this description: A washed-up ex-revolutionary is forced back into action when an old enemy resurfaces and his daughter goes missing.
+Q: A washed-up ex-revolutionary is forced back into action when an old enemy resurfaces and his daughter goes missing. Which best picture winner is this?
 A: One Battle After Another
 Choices: Argo ; Casablanca
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Parasite, Nomadland, CODA, Everything Everywhere All at Once).
 Model: Parasite: A poor Seoul family cons its way into working for a wealthy household, until a hidden secret in the house turns the scheme violent. Nomadland: After losing her job and husband, a widow lives in her van and travels the American West among modern-day nomads. CODA: The only hearing member of a deaf fishing family in Massachusetts must choose between helping the family business and pursuing singing.
+
+Type: explain
+Q: Compare Parasite and Nomadland. What is each one, and what is the key difference between them?
+Model: Parasite: A poor Seoul family cons its way into working for a wealthy household, until a hidden secret in the house turns the scheme violent. Nomadland: After losing her job and husband, a widow lives in her van and travels the American West among modern-day nomads.
+
+Type: explain
+Q: Compare CODA and Everything Everywhere All at Once. What is each one, and what is the key difference between them?
+Model: CODA: The only hearing member of a deaf fishing family in Massachusetts must choose between helping the family business and pursuing singing. Everything Everywhere All at Once: A laundromat owner under a tax audit discovers she can tap into her parallel-universe selves to stop a threat to the multiverse.

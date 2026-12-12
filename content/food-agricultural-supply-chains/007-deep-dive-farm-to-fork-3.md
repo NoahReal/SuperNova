@@ -81,3 +81,11 @@ Why: Rotating chemicals slows it. Overuse speeds it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Food labelling, Food inflation, Lab-grown meat, Farmers' markets).
 Model: Why do labels use best-before dates? They indicate quality, not safety. Why do food prices rise? Weather, energy, fertiliser costs and supply shocks. What is cultivated meat? Meat grown from animal cells without raising animals.
+
+Type: explain
+Q: Compare Food labelling and Food inflation. What is each one, and what is the key difference between them?
+Model: Why do labels use best-before dates? They indicate quality, not safety. Why do food prices rise? Weather, energy, fertiliser costs and supply shocks.
+
+Type: explain
+Q: Compare Lab-grown meat and Farmers' markets. What is each one, and what is the key difference between them?
+Model: What is cultivated meat? Meat grown from animal cells without raising animals. What is the benefit of farmers' markets? Farmers sell directly and keep a bigger margin.

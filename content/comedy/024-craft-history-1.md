@@ -94,3 +94,11 @@ Why: Exaggeration reveals truth. Misread satire can be taken literally.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rule of three (deep dive), Misdirection (deep dive), Tension and release, Improv yes-and).
 Model: What is the rule of three in comedy? Setup, setup, punchline: two similar items then a surprise third. How does misdirection create jokes? It leads the audience to expect one meaning then reveals another. Why do jokes work as release? Building tension then relieving it triggers laughter.
+
+Type: explain
+Q: Compare Rule of three (deep dive) and Misdirection (deep dive). What is each one, and what is the key difference between them?
+Model: What is the rule of three in comedy? Setup, setup, punchline: two similar items then a surprise third. How does misdirection create jokes? It leads the audience to expect one meaning then reveals another.
+
+Type: explain
+Q: Compare Tension and release and Improv yes-and. What is each one, and what is the key difference between them?
+Model: Why do jokes work as release? Building tension then relieving it triggers laughter. What is yes-and in improv? Accept your partner's idea and add to it.

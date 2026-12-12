@@ -70,3 +70,11 @@ Why: Frequent cause of bugs. Mixing inclusive and exclusive bounds.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Binary search, Sorting trade-offs, Floating point, Off-by-one).
 Model: What does binary search require? A sorted collection, it halves the search space each step. Why can quicksort beat mergesort in practice? Better cache behaviour and in-place operation despite a worse worst case. Why does 0.1 + 0.2 not equal 0.3 exactly? Decimals cannot be represented exactly in binary floating point.
+
+Type: explain
+Q: Compare Binary search and Sorting trade-offs. What is each one, and what is the key difference between them?
+Model: What does binary search require? A sorted collection, it halves the search space each step. Why can quicksort beat mergesort in practice? Better cache behaviour and in-place operation despite a worse worst case.
+
+Type: explain
+Q: Compare Floating point and Off-by-one. What is each one, and what is the key difference between them?
+Model: Why does 0.1 + 0.2 not equal 0.3 exactly? Decimals cannot be represented exactly in binary floating point. What is an off-by-one error? A loop or index that runs one too many or too few times.

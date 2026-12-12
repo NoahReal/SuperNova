@@ -117,3 +117,11 @@ Why: Utilization rises. Slowing.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ancillary, Alliances, Codeshare, Slots).
 Model: What is ancillary revenue? Income from bags, seats and extras. What are airline alliances? Groups like Star Alliance sharing routes and loyalty. What is a codeshare? One airline sells seats on another's flight.
+
+Type: explain
+Q: Compare Ancillary and Alliances. What is each one, and what is the key difference between them?
+Model: What is ancillary revenue? Income from bags, seats and extras. What are airline alliances? Groups like Star Alliance sharing routes and loyalty.
+
+Type: explain
+Q: Compare Codeshare and Slots. What is each one, and what is the key difference between them?
+Model: What is a codeshare? One airline sells seats on another's flight. What are airport slots? Rights to land or take off at set times.

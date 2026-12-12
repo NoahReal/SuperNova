@@ -119,3 +119,11 @@ Why: They extend climate records back hundreds of thousands of years. Believing 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Carbon cycle, Ozone layer, Renewable energy, Fossil fuels).
 Model: What is the carbon cycle? Carbon moves among atmosphere, oceans, land and living things. What does the ozone layer do? Absorbs most harmful ultraviolet radiation. What makes a resource renewable? It is replenished naturally on human time scales.
+
+Type: explain
+Q: Compare Carbon cycle and Ozone layer. What is each one, and what is the key difference between them?
+Model: What is the carbon cycle? Carbon moves among atmosphere, oceans, land and living things. What does the ozone layer do? Absorbs most harmful ultraviolet radiation.
+
+Type: explain
+Q: Compare Renewable energy and Fossil fuels. What is each one, and what is the key difference between them?
+Model: What makes a resource renewable? It is replenished naturally on human time scales. How do fossil fuels form? From buried ancient organisms under heat and pressure over millions of years.

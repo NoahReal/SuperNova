@@ -82,3 +82,11 @@ Why: Collisions. Treating it as a scalar.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Speed and velocity, Newton's second law, Newton's third law, Energy conservation).
 Model: How do speed and velocity differ? Velocity includes direction, speed does not. What is the formula for Newton's second law? Force equals mass times acceleration. What does Newton's third law state? Forces come in equal and opposite pairs acting on different objects.
+
+Type: explain
+Q: Compare Speed and velocity and Newton's second law. What is each one, and what is the key difference between them?
+Model: How do speed and velocity differ? Velocity includes direction, speed does not. What is the formula for Newton's second law? Force equals mass times acceleration.
+
+Type: explain
+Q: Compare Newton's third law and Energy conservation. What is each one, and what is the key difference between them?
+Model: What does Newton's third law state? Forces come in equal and opposite pairs acting on different objects. What does conservation of energy state? Energy changes form but the total remains constant in an isolated system.

@@ -82,3 +82,11 @@ Why: 10th Amendment. Concurrent powers like taxation exist.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (US separation of powers, Congress, Presidential election, President term limit).
 Model: How is US power divided? Between legislative, executive and judicial branches. What are the two houses of Congress? The Senate and the House of Representatives. How is the US president chosen? Through the Electoral College of 538 electors.
+
+Type: explain
+Q: Compare US separation of powers and Congress. What is each one, and what is the key difference between them?
+Model: How is US power divided? Between legislative, executive and judicial branches. What are the two houses of Congress? The Senate and the House of Representatives.
+
+Type: explain
+Q: Compare Presidential election and President term limit. What is each one, and what is the key difference between them?
+Model: How is the US president chosen? Through the Electoral College of 538 electors. How many terms can a president serve? Two elected terms.

@@ -81,3 +81,11 @@ Why: Export-led growth, education and high savings built manufacturing economies
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (VOC Dutch East India Company, Vietnamese resistance, Thailand independence, Vietnam War).
 Model: What was the VOC? A Dutch chartered company, founded 1602, regarded as the first major joint-stock corporation, which monopolized Asian spice trade. How did Vietnam repel Mongol and Chinese invasions? By guerrilla tactics and river ambushes, as at Bach Dang in 1288. How did Siam avoid colonization? Kings Mongkut and Chulalongkorn modernized and balanced British and French rivalry, keeping a buffer state.
+
+Type: explain
+Q: Compare VOC Dutch East India Company and Vietnamese resistance. What is each one, and what is the key difference between them?
+Model: What was the VOC? A Dutch chartered company, founded 1602, regarded as the first major joint-stock corporation, which monopolized Asian spice trade. How did Vietnam repel Mongol and Chinese invasions? By guerrilla tactics and river ambushes, as at Bach Dang in 1288.
+
+Type: explain
+Q: Compare Thailand independence and Vietnam War. What is each one, and what is the key difference between them?
+Model: How did Siam avoid colonization? Kings Mongkut and Chulalongkorn modernized and balanced British and French rivalry, keeping a buffer state. Why did the United States fail in Vietnam? It could not defeat a motivated nationalist movement with deep local support and supply lines through Laos and Cambodia.

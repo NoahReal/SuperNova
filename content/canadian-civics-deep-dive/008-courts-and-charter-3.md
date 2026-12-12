@@ -93,3 +93,16 @@ Why: Passed in 2000 after a Supreme Court reference. It does not define the perc
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Amending formula, Constitution Act, 1867, Patriation, Meech Lake).
 Model: What is the general amending formula? Seven provinces with 50 percent of the population plus Parliament. What did the Constitution Act, 1867 do? Created the Dominion and set up its federal structure. What was patriation? Bringing the constitution home from Britain in 1982.
+
+Type: explain
+Q: Compare Amending formula and Constitution Act, 1867. What is each one, and what is the key difference between them?
+Model: What is the general amending formula? Seven provinces with 50 percent of the population plus Parliament. What did the Constitution Act, 1867 do? Created the Dominion and set up its federal structure.
+
+Type: explain
+Q: Compare Patriation and Meech Lake. What is each one, and what is the key difference between them?
+Model: What was patriation? Bringing the constitution home from Britain in 1982. What was Meech Lake? A 1987 deal to bring Quebec in that failed in 1990.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Constitution Act, 1867 ; Patriation ; Meech Lake ; Charlottetown Accord
+Why: Constitution Act, 1867: 1867. Patriation: 1982. Meech Lake: 1987. Charlottetown Accord: 1992.

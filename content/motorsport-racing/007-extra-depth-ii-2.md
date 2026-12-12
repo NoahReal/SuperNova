@@ -119,3 +119,11 @@ Why: Legend. German.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ground effect, Monaco, Monza, Silverstone).
 Model: What is ground effect? Using underbody airflow to create downforce. What is Monaco known for? A tight street circuit where qualifying is vital. What is Monza known for? High-speed racing and the Italian GP.
+
+Type: explain
+Q: Compare Ground effect and Monaco. What is each one, and what is the key difference between them?
+Model: What is ground effect? Using underbody airflow to create downforce. What is Monaco known for? A tight street circuit where qualifying is vital.
+
+Type: explain
+Q: Compare Monza and Silverstone. What is each one, and what is the key difference between them?
+Model: What is Monza known for? High-speed racing and the Italian GP. Where is the British GP held? Silverstone.

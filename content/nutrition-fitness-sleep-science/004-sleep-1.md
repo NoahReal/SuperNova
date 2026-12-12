@@ -106,3 +106,11 @@ Why: Sleep after studying beats an all-nighter. The exact mechanisms are still r
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sleep stages (deep dive), Circadian rhythm, Melatonin, Caffeine half-life).
 Model: What are the stages of sleep? Light NREM, deep NREM (slow-wave) and REM, cycling about every 90 minutes. What is the circadian rhythm? A roughly 24-hour internal clock regulating sleep and alertness. What does melatonin do? It signals night to the body, rising in the evening in darkness.
+
+Type: explain
+Q: Compare Sleep stages (deep dive) and Circadian rhythm. What is each one, and what is the key difference between them?
+Model: What are the stages of sleep? Light NREM, deep NREM (slow-wave) and REM, cycling about every 90 minutes. What is the circadian rhythm? A roughly 24-hour internal clock regulating sleep and alertness.
+
+Type: explain
+Q: Compare Melatonin and Caffeine half-life. What is each one, and what is the key difference between them?
+Model: What does melatonin do? It signals night to the body, rising in the evening in darkness. How long does caffeine stay in your body? Its half-life is about five hours, so afternoon coffee can disrupt sleep.

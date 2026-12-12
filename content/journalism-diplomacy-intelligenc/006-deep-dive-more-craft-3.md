@@ -94,3 +94,11 @@ Why: Key to trust. Pressure can be subtle.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Five Eyes, Cognitive bias in analysis, Disinformation, Public interest).
 Model: What is Five Eyes? An intelligence-sharing alliance of the US, UK, Canada, Australia and New Zealand. Why does groupthink harm intelligence? It suppresses dissent, leading to flawed conclusions. What is the difference between misinformation and disinformation? Disinformation is false information spread deliberately.
+
+Type: explain
+Q: Compare Five Eyes and Cognitive bias in analysis. What is each one, and what is the key difference between them?
+Model: What is Five Eyes? An intelligence-sharing alliance of the US, UK, Canada, Australia and New Zealand. Why does groupthink harm intelligence? It suppresses dissent, leading to flawed conclusions.
+
+Type: explain
+Q: Compare Disinformation and Public interest. What is each one, and what is the key difference between them?
+Model: What is the difference between misinformation and disinformation? Disinformation is false information spread deliberately. What is the public interest defence? Publishing justified because the information benefits society.

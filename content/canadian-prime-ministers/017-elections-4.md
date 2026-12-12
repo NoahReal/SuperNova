@@ -117,3 +117,16 @@ Why: Link the number of terms to minorities or majorities. Do not assume every w
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (William Lyon Mackenzie King: elections l, William Lyon Mackenzie King: election st, R. B. Bennett: elections won, R. B. Bennett: elections lost).
 Model: In which election did William Lyon Mackenzie King lose power or lose as leader? 1930. What is the key election note on William Lyon Mackenzie King? Longest-serving PM at 21 years and 154 days. In 1925 the Liberals won fewer seats than the Conservatives yet kept power. In which federal elections did R. B. Bennett win government as leader? 1930.
+
+Type: explain
+Q: Compare William Lyon Mackenzie King: elections lost and William Lyon Mackenzie King: election story. What is each one, and what is the key difference between them?
+Model: In which election did William Lyon Mackenzie King lose power or lose as leader? 1930. What is the key election note on William Lyon Mackenzie King? Longest-serving PM at 21 years and 154 days. In 1925 the Liberals won fewer seats than the Conservatives yet kept power.
+
+Type: explain
+Q: Compare R. B. Bennett: elections won and R. B. Bennett: elections lost. What is each one, and what is the key difference between them?
+Model: In which federal elections did R. B. Bennett win government as leader? 1930. In which election did R. B. Bennett lose power or lose as leader? 1935.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: William Lyon Mackenzie King: election story ; William Lyon Mackenzie King: elections lost ; R. B. Bennett: elections lost ; Louis St. Laurent: elections won ; Louis St. Laurent: elections lost
+Why: William Lyon Mackenzie King: election story: 1925. William Lyon Mackenzie King: elections lost: 1930. R. B. Bennett: elections lost: 1935. Louis St. Laurent: elections won: 1949. Louis St. Laurent: elections lost: 1957.

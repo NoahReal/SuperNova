@@ -75,3 +75,11 @@ Choices: Joseph and his brothers ; The Twelve Labours of Heracles
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rama and Sita, Krishna and Arjuna at Kurukshetra, Prometheus, Pandora's box).
 Model: Which story is this: Rama rescues Sita from Ravana with Hanuman's help. Rama and Sita. Which story is this: Krishna teaches Arjuna on the battlefield (the Gita). Krishna and Arjuna at Kurukshetra. Which story is this: The Titan steals fire for humans and is chained to a rock. Prometheus.
+
+Type: explain
+Q: Compare Rama and Sita and Krishna and Arjuna at Kurukshetra. What is each one, and what is the key difference between them?
+Model: Which story is this: Rama rescues Sita from Ravana with Hanuman's help. Rama and Sita. Which story is this: Krishna teaches Arjuna on the battlefield (the Gita). Krishna and Arjuna at Kurukshetra.
+
+Type: explain
+Q: Compare Prometheus and Pandora's box. What is each one, and what is the key difference between them?
+Model: Which story is this: The Titan steals fire for humans and is chained to a rock. Prometheus. Which story is this: Pandora opens a jar releasing evils, hope remains. Pandora's box.

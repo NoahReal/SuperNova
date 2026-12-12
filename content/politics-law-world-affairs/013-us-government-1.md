@@ -28,30 +28,38 @@ Supreme Court: Nine justices appointed for life; judicial review (Marbury v. Mad
 ## Questions
 
 Type: short
-Q: Which us government fits this description: First 10 amendments: speech, religion, guns, due process and more.
+Q: First 10 amendments: speech, religion, guns, due process and more. Which us government is this?
 A: Bill of Rights
 Choices: Federalism ; President
 
 Type: short
-Q: Which us government fits this description: Legislative (Congress), executive (President), judicial (Supreme Court), checks and balances.
+Q: Legislative (Congress), executive (President), judicial (Supreme Court), checks and balances. Which us government is this?
 A: Three branches
 Choices: Impeachment ; Bill of Rights
 
 Type: short
-Q: Which us government fits this description: Senate (100, two per state) and House of Representatives (435 by population).
+Q: Senate (100, two per state) and House of Representatives (435 by population). Which us government is this?
 A: Congress
 Choices: Three branches ; President
 
 Type: short
-Q: Which us government fits this description: Head of state and government, four-year terms, two-term limit (22nd Amendment).
+Q: Head of state and government, four-year terms, two-term limit (22nd Amendment). Which us government is this?
 A: President
 Choices: Impeachment ; Bill of Rights
 
 Type: short
-Q: Which us government fits this description: Nine justices appointed for life, judicial review (Marbury v. Madison).
+Q: Nine justices appointed for life, judicial review (Marbury v. Madison). Which us government is this?
 A: Supreme Court
 Choices: Filibuster ; Constitution
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Constitution, Bill of Rights, Three branches, Congress).
 Model: Constitution: Written in 1787, world's oldest written national constitution still in use, 27 amendments. Bill of Rights: First 10 amendments: speech, religion, guns, due process and more. Three branches: Legislative (Congress), executive (President), judicial (Supreme Court), checks and balances.
+
+Type: explain
+Q: Compare Constitution and Bill of Rights. What is each one, and what is the key difference between them?
+Model: Constitution: Written in 1787, world's oldest written national constitution still in use, 27 amendments. Bill of Rights: First 10 amendments: speech, religion, guns, due process and more.
+
+Type: explain
+Q: Compare Three branches and Congress. What is each one, and what is the key difference between them?
+Model: Three branches: Legislative (Congress), executive (President), judicial (Supreme Court), checks and balances. Congress: Senate (100, two per state) and House of Representatives (435 by population).

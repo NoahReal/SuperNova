@@ -73,32 +73,32 @@ Ballon d'Or (men) 2020: Not awarded (COVID-19).
 ## Questions
 
 Type: short
-Q: Which championship fits this description: Roberto Baggio (Italy)
+Q: Roberto Baggio (Italy). Which championship is this?
 A: Ballon d'Or (men) 1993
 Choices: Ballon d'Or (men) 1994 ; UEFA European Championship (Euros) 2000
 
 Type: short
-Q: Which championship fits this description: George Weah (Liberia)
+Q: George Weah (Liberia). Which championship is this?
 A: Ballon d'Or (men) 1995
 Choices: Johan Cruyff (Netherlands) ; Alexia Putellas (Spain)
 
 Type: short
-Q: Which championship fits this description: Zinedine Zidane (France)
+Q: Zinedine Zidane (France). Which championship is this?
 A: Ballon d'Or (men) 1998
 Choices: Ballon d'Or (men) 1987 ; FIFA World Cup 2006
 
 Type: short
-Q: Which championship fits this description: Michael Owen (England)
+Q: Michael Owen (England). Which championship is this?
 A: Ballon d'Or (men) 2001
 Choices: UEFA Europa League 2025 ; UEFA Women's Euro 2025
 
 Type: short
-Q: Which championship fits this description: Andriy Shevchenko (Ukraine)
+Q: Andriy Shevchenko (Ukraine). Which championship is this?
 A: Ballon d'Or (men) 2004
 Choices: FIFA Club World Cup 2025 ; Ballon d'Or (men) 1962
 
 Type: short
-Q: Which championship fits this description: Kaká (Brazil)
+Q: Kaká (Brazil). Which championship is this?
 A: Ballon d'Or (men) 2007
 Choices: Ballon d'Or (men) 2001 ; UEFA European Championship (Euros) 1996
 
@@ -118,10 +118,23 @@ A: Lionel Messi (Argentina)
 Choices: Ballon d'Or (men) 2026 ; Ballon d'Or (men) 2003
 
 Type: short
-Q: Which championship fits this description: Luka Modrić (Croatia)
+Q: Luka Modrić (Croatia). Which championship is this?
 A: Ballon d'Or (men) 2018
 Choices: Alfredo Di Stéfano (Spain) ; FIFA World Cup 1970
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ballon d'Or (men) 1993, Ballon d'Or (men) 1994, Ballon d'Or (men) 1995, Ballon d'Or (men) 1996).
 Model: Ballon d'Or (men) 1993: Roberto Baggio (Italy). Ballon d'Or (men) 1994: Hristo Stoichkov (Bulgaria). Ballon d'Or (men) 1995: George Weah (Liberia).
+
+Type: explain
+Q: Compare Ballon d'Or (men) 1993 and Ballon d'Or (men) 1994. What is each one, and what is the key difference between them?
+Model: Ballon d'Or (men) 1993: Roberto Baggio (Italy). Ballon d'Or (men) 1994: Hristo Stoichkov (Bulgaria).
+
+Type: explain
+Q: Compare Ballon d'Or (men) 1995 and Ballon d'Or (men) 1996. What is each one, and what is the key difference between them?
+Model: Ballon d'Or (men) 1995: George Weah (Liberia). Ballon d'Or (men) 1996: Matthias Sammer (Germany).
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Ballon d'Or (men) 1993 ; Ballon d'Or (men) 1994 ; Ballon d'Or (men) 1995 ; Ballon d'Or (men) 1996 ; Ballon d'Or (men) 1997
+Why: Ballon d'Or (men) 1993: 1993. Ballon d'Or (men) 1994: 1994. Ballon d'Or (men) 1995: 1995. Ballon d'Or (men) 1996: 1996. Ballon d'Or (men) 1997: 1997.

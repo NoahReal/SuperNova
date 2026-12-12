@@ -117,3 +117,11 @@ Why: Growth feeds on itself, so the larger y gets, the faster it grows. Real sys
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Integration by parts, Improper integral, L'Hopital's rule, Taylor series idea).
 Model: What formula does integration by parts use? The integral of u dv equals uv minus the integral of v du. What makes an integral improper? An infinite limit of integration or an integrand that is unbounded on the interval. When can L'Hopital's rule be applied? To limits of the form 0/0 or infinity/infinity, by differentiating the numerator and denominator separately.
+
+Type: explain
+Q: Compare Integration by parts and Improper integral. What is each one, and what is the key difference between them?
+Model: What formula does integration by parts use? The integral of u dv equals uv minus the integral of v du. What makes an integral improper? An infinite limit of integration or an integrand that is unbounded on the interval.
+
+Type: explain
+Q: Compare L'Hopital's rule and Taylor series idea. What is each one, and what is the key difference between them?
+Model: When can L'Hopital's rule be applied? To limits of the form 0/0 or infinity/infinity, by differentiating the numerator and denominator separately. What does a Taylor series do? It approximates a function near a point as a polynomial built from its derivatives at that point.

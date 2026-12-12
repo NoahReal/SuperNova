@@ -33,45 +33,53 @@ Chicago School / early skyscrapers: Home Insurance Building (1885).
 ## Questions
 
 Type: short
-Q: Which architecture style fits this description: Drama, curves, gilding, grand scale
+Q: Drama, curves, gilding, grand scale. Which architecture style is this?
 A: Baroque
 Choices: Gothic Revival ; Renaissance
 
 Type: short
-Q: Which architecture style fits this description: Return to Greek and Roman forms
+Q: Return to Greek and Roman forms. Which architecture style is this?
 A: Neoclassical
 Choices: Byzantine ; Bauhaus / International Style
 
 Type: short
-Q: Which architecture style fits this description: UK Parliament, Canada's Parliament buildings in Ottawa.
+Q: UK Parliament, Canada's Parliament buildings in Ottawa. Which architecture style is this?
 A: Gothic Revival
 Choices: Gothic ; Victorian
 
 Type: short
-Q: Which architecture style fits this description: Province House in Charlottetown (1847, neoclassical).
+Q: Province House in Charlottetown (1847, neoclassical). Which architecture style is this?
 A: Georgian / Colonial
 Choices: Art Nouveau ; Romanesque
 
 Type: short
-Q: Which architecture style fits this description: Ornate details, gables, bay windows, colourful houses
+Q: Ornate details, gables, bay windows, colourful houses. Which architecture style is this?
 A: Victorian
 Choices: Islamic ; High-tech
 
 Type: short
-Q: Which architecture style fits this description: Grand classical buildings
+Q: Grand classical buildings. Which architecture style is this?
 A: Beaux-Arts
 Choices: Brutalism ; Ancient Egyptian
 
 Type: short
-Q: Which architecture style fits this description: Gaudí's Casa Batlló, Paris Métro entrances.
+Q: Gaudí's Casa Batlló, Paris Métro entrances. Which architecture style is this?
 A: Art Nouveau
 Choices: Bauhaus / International Style ; Gothic
 
 Type: short
-Q: Which architecture style fits this description: Home Insurance Building (1885).
+Q: Home Insurance Building (1885). Which architecture style is this?
 A: Chicago School / early skyscrapers
 Choices: Gothic ; Brutalism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Baroque, Neoclassical, Gothic Revival, Georgian / Colonial).
 Model: Baroque: Drama, curves, gilding, grand scale. Neoclassical: Return to Greek and Roman forms. Gothic Revival: UK Parliament, Canada's Parliament buildings in Ottawa.
+
+Type: explain
+Q: Compare Baroque and Neoclassical. What is each one, and what is the key difference between them?
+Model: Baroque: Drama, curves, gilding, grand scale. Neoclassical: Return to Greek and Roman forms.
+
+Type: explain
+Q: Compare Gothic Revival and Georgian / Colonial. What is each one, and what is the key difference between them?
+Model: Gothic Revival: UK Parliament, Canada's Parliament buildings in Ottawa. Georgian / Colonial: Province House in Charlottetown (1847, neoclassical).

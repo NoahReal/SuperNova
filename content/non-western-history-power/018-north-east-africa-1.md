@@ -82,3 +82,11 @@ Why: A rival caliphate legitimized itself by building a capital and a center of 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ancient Egypt Nile, Kingdom of Kush, Carthage, Aksum).
 Model: Why did Egyptian civilization depend on the Nile? Annual floods deposited fertile silt in an otherwise arid land. Who were the Kushites? A Nubian kingdom south of Egypt whose kings ruled Egypt as the 25th Dynasty around 744-656 BCE. Why did Carthage and Rome clash? Both sought control of Mediterranean trade, Rome won three Punic Wars, ending with Carthage destroyed in 146 BCE.
+
+Type: explain
+Q: Compare Ancient Egypt Nile and Kingdom of Kush. What is each one, and what is the key difference between them?
+Model: Why did Egyptian civilization depend on the Nile? Annual floods deposited fertile silt in an otherwise arid land. Who were the Kushites? A Nubian kingdom south of Egypt whose kings ruled Egypt as the 25th Dynasty around 744-656 BCE.
+
+Type: explain
+Q: Compare Carthage and Aksum. What is each one, and what is the key difference between them?
+Model: Why did Carthage and Rome clash? Both sought control of Mediterranean trade, Rome won three Punic Wars, ending with Carthage destroyed in 146 BCE. What was Aksum? An Ethiopian trading empire that minted coins and adopted Christianity around the 4th century under Ezana.

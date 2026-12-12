@@ -82,3 +82,11 @@ Why: Structure decisions. Forgetting probabilities.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Valid vs sound, Modus ponens, Ad hominem, Expected value).
 Model: What is the difference between a valid and a sound argument? Valid means the conclusion follows, sound also needs true premises. What is modus ponens? If P then Q, P, therefore Q. What is an ad hominem fallacy? Attacking the person rather than their argument.
+
+Type: explain
+Q: Compare Valid vs sound and Modus ponens. What is each one, and what is the key difference between them?
+Model: What is the difference between a valid and a sound argument? Valid means the conclusion follows, sound also needs true premises. What is modus ponens? If P then Q, P, therefore Q.
+
+Type: explain
+Q: Compare Ad hominem and Expected value. What is each one, and what is the key difference between them?
+Model: What is an ad hominem fallacy? Attacking the person rather than their argument. How is expected value computed? Sum of each outcome times its probability.

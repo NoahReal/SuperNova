@@ -93,3 +93,16 @@ Why: Laws classified people by race and controlled land, jobs and movement. Sanc
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Benin and Ife, Zulu kingdom, Scramble for Africa, Congo Free State).
 Model: What are the Benin Bronzes? Brass and bronze plaques and heads from the Kingdom of Benin, many looted by Britain in 1897. How did Shaka transform Zulu warfare? He introduced the short stabbing spear, tight formations and a regimental system around the 1810s. What was the Berlin Conference's role? In 1884-85 European powers set rules for claiming African territory, without African participation.
+
+Type: explain
+Q: Compare Benin and Ife and Zulu kingdom. What is each one, and what is the key difference between them?
+Model: What are the Benin Bronzes? Brass and bronze plaques and heads from the Kingdom of Benin, many looted by Britain in 1897. How did Shaka transform Zulu warfare? He introduced the short stabbing spear, tight formations and a regimental system around the 1810s.
+
+Type: explain
+Q: Compare Scramble for Africa and Congo Free State. What is each one, and what is the key difference between them?
+Model: What was the Berlin Conference's role? In 1884-85 European powers set rules for claiming African territory, without African participation. What was the Congo Free State? King Leopold II's personal colony, notorious for rubber atrocities that killed millions.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Scramble for Africa ; Ethiopia at Adwa ; Benin and Ife ; Apartheid
+Why: Scramble for Africa: 1884. Ethiopia at Adwa: 1896. Benin and Ife: 1897. Apartheid: 1948.

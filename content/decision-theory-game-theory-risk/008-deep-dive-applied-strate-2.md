@@ -68,3 +68,11 @@ Why: It makes complex decisions systematic. Estimating probabilities without che
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sunk cost, Base rate, Minimax, Decision tree).
 Model: What is the sunk cost fallacy? Continuing something because of past costs that cannot be recovered. What is base rate neglect? Ignoring how common something is when judging evidence. What does a minimax strategy do? Minimizes the maximum possible loss.
+
+Type: explain
+Q: Compare Sunk cost and Base rate. What is each one, and what is the key difference between them?
+Model: What is the sunk cost fallacy? Continuing something because of past costs that cannot be recovered. What is base rate neglect? Ignoring how common something is when judging evidence.
+
+Type: explain
+Q: Compare Minimax and Decision tree. What is each one, and what is the key difference between them?
+Model: What does a minimax strategy do? Minimizes the maximum possible loss. What does a decision tree show? Choices, chance events and outcomes with their values, evaluated from the end backward.

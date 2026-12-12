@@ -93,3 +93,11 @@ Why: Efficiency. Privacy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Construction cost, Modular building, Brownfield, Urban sprawl).
 Model: Why are construction costs rising? Labour, materials and regulation. What is modular construction? Building parts in a factory. What is a brownfield site? Previously used, often contaminated land.
+
+Type: explain
+Q: Compare Construction cost and Modular building. What is each one, and what is the key difference between them?
+Model: Why are construction costs rising? Labour, materials and regulation. What is modular construction? Building parts in a factory.
+
+Type: explain
+Q: Compare Brownfield and Urban sprawl. What is each one, and what is the key difference between them?
+Model: What is a brownfield site? Previously used, often contaminated land. What is urban sprawl? Low-density outward growth.

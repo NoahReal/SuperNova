@@ -94,3 +94,11 @@ Why: A queen that covers all squares but not the king itself leaves no moves. Al
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (King and queen mate, Opposition, Lucena position, Philidor position).
 Model: How does the queen deliver mate against a lone king? Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge. What is the opposition? Kings face each other with one square between, the side not to move holds the opposition and can force the other king back. How do you win the Lucena rook ending? Build a bridge: move the rook to the fourth rank, lift the king out and shield from checks.
+
+Type: explain
+Q: Compare King and queen mate and Opposition. What is each one, and what is the key difference between them?
+Model: How does the queen deliver mate against a lone king? Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge. What is the opposition? Kings face each other with one square between, the side not to move holds the opposition and can force the other king back.
+
+Type: explain
+Q: Compare Lucena position and Philidor position. What is each one, and what is the key difference between them?
+Model: How do you win the Lucena rook ending? Build a bridge: move the rook to the fourth rank, lift the king out and shield from checks. How do you draw a rook ending with the defending king in front of the pawn? Keep the rook on the sixth rank until the pawn advances, then check from behind.

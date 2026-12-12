@@ -118,3 +118,11 @@ Why: Plants use it. Blaming pumps.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Boiling point, Freezing, Altitude cooking, Pressure cooker).
 Model: At what temperature does water boil at sea level? 100 degrees Celsius. What happens to water as it freezes? It expands about 9 percent. Why does food cook slower at altitude? Lower pressure lowers boiling point.
+
+Type: explain
+Q: Compare Boiling point and Freezing. What is each one, and what is the key difference between them?
+Model: At what temperature does water boil at sea level? 100 degrees Celsius. What happens to water as it freezes? It expands about 9 percent.
+
+Type: explain
+Q: Compare Altitude cooking and Pressure cooker. What is each one, and what is the key difference between them?
+Model: Why does food cook slower at altitude? Lower pressure lowers boiling point. Why does a pressure cooker cook faster? Higher pressure raises the boiling point.

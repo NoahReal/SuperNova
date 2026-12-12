@@ -118,3 +118,11 @@ Why: Organizations need both. Assuming one person must be both.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Emotional intelligence, Group stages, Social loafing, Groupthink).
 Model: What is emotional intelligence? The ability to perceive, understand and manage emotions in oneself and others. What are Tuckman's stages of group development? Forming, storming, norming and performing, with adjourning later. What is social loafing? Individuals exerting less effort in a group than alone.
+
+Type: explain
+Q: Compare Emotional intelligence and Group stages. What is each one, and what is the key difference between them?
+Model: What is emotional intelligence? The ability to perceive, understand and manage emotions in oneself and others. What are Tuckman's stages of group development? Forming, storming, norming and performing, with adjourning later.
+
+Type: explain
+Q: Compare Social loafing and Groupthink. What is each one, and what is the key difference between them?
+Model: What is social loafing? Individuals exerting less effort in a group than alone. What causes groupthink? High cohesion and pressure for agreement that suppress dissent.

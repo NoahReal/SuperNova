@@ -117,3 +117,16 @@ Why: Constantinople controlled the Bosporus trade. Wars with Persians and Arabs 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (9/11 and aftermath, European Union origins, Brexit (deep dive), Roman Republic to Empire).
 Model: What followed the 11 September 2001 attacks? The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security. How did the EU begin? The 1951 European Coal and Steel Community tied French and German industry to prevent future war. What was Brexit? The UK voted in 2016 to leave the EU and left in 2020.
+
+Type: explain
+Q: Compare 9/11 and aftermath and European Union origins. What is each one, and what is the key difference between them?
+Model: What followed the 11 September 2001 attacks? The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security. How did the EU begin? The 1951 European Coal and Steel Community tied French and German industry to prevent future war.
+
+Type: explain
+Q: Compare Brexit (deep dive) and Roman Republic to Empire. What is each one, and what is the key difference between them?
+Model: What was Brexit? The UK voted in 2016 to leave the EU and left in 2020. How did the Roman Republic become an empire? Civil wars and ambitious generals like Caesar ended republican norms, and Augustus created the principate in 27 BCE.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Byzantine Empire (deep dive) ; European Union origins ; 9/11 and aftermath ; Brexit (deep dive)
+Why: Byzantine Empire (deep dive): 1453. European Union origins: 1951. 9/11 and aftermath: 2001. Brexit (deep dive): 2016.

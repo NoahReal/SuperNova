@@ -117,3 +117,11 @@ Why: Cell-mediated. Antibodies.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (CRISPR, Genome sequencing, Human genome, Cloning).
 Model: What is CRISPR? A gene-editing tool using guided Cas9 cuts. What is genome sequencing? Reading the full DNA sequence. How many base pairs in the human genome? About 3 billion.
+
+Type: explain
+Q: Compare CRISPR and Genome sequencing. What is each one, and what is the key difference between them?
+Model: What is CRISPR? A gene-editing tool using guided Cas9 cuts. What is genome sequencing? Reading the full DNA sequence.
+
+Type: explain
+Q: Compare Human genome and Cloning. What is each one, and what is the key difference between them?
+Model: How many base pairs in the human genome? About 3 billion. What is cloning? Making a genetically identical copy.

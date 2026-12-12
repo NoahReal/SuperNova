@@ -83,3 +83,11 @@ Why: It separates volume effects from efficiency. Comparing actual to a static b
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cash flow statement, Working capital, Standard costing, Variable costing).
 Model: What are the three sections of the cash flow statement? Operating, investing and financing activities. How is working capital calculated? Current assets minus current liabilities. What does a variance show? The difference between actual and budgeted or standard results.
+
+Type: explain
+Q: Compare Cash flow statement and Working capital. What is each one, and what is the key difference between them?
+Model: What are the three sections of the cash flow statement? Operating, investing and financing activities. How is working capital calculated? Current assets minus current liabilities.
+
+Type: explain
+Q: Compare Standard costing and Variable costing. What is each one, and what is the key difference between them?
+Model: What does a variance show? The difference between actual and budgeted or standard results. How does absorption costing treat fixed manufacturing overhead? It includes it in product cost, so it is deferred in inventory until sold.

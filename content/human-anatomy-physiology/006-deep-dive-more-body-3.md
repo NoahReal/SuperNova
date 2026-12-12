@@ -93,3 +93,11 @@ Why: Rods see in dim light, cones see color. Aging stiffens the lens.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bone remodeling, Skin layers, Lymphatic system, Thermoregulation).
 Model: How do bones renew themselves? Osteoclasts break down bone and osteoblasts build it. What are the three layers of skin? Epidermis, dermis and hypodermis. What does the lymphatic system do? Returns fluid to the blood and supports immune defence.
+
+Type: explain
+Q: Compare Bone remodeling and Skin layers. What is each one, and what is the key difference between them?
+Model: How do bones renew themselves? Osteoclasts break down bone and osteoblasts build it. What are the three layers of skin? Epidermis, dermis and hypodermis.
+
+Type: explain
+Q: Compare Lymphatic system and Thermoregulation. What is each one, and what is the key difference between them?
+Model: What does the lymphatic system do? Returns fluid to the blood and supports immune defence. How does the body cool itself? Sweating and widening skin blood vessels.

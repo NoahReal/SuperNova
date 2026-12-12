@@ -31,40 +31,48 @@ Tragic flaw (hamartia): A hero's weakness that causes their downfall.
 ## Questions
 
 Type: short
-Q: Which poetry & form fits this description: Repeated starting consonant sounds.
+Q: Repeated starting consonant sounds. Which poetry or form is this?
 A: Alliteration
 Choices: Protagonist / antagonist ; Allegory
 
 Type: short
-Q: Which poetry & form fits this description: Giving human traits to non-human things.
+Q: Giving human traits to non-human things. Which poetry or form is this?
 A: Personification
 Choices: Dystopia vs utopia ; Irony
 
 Type: short
-Q: Which poetry & form fits this description: Gap between appearance and reality (verbal, situational, dramatic).
+Q: Gap between appearance and reality (verbal, situational, dramatic). Which poetry or form is this?
 A: Irony
 Choices: Unreliable narrator ; Stream of consciousness
 
 Type: short
-Q: Which poetry & form fits this description: Hints of what will happen later.
+Q: Hints of what will happen later. Which poetry or form is this?
 A: Foreshadowing
 Choices: Limerick ; Alliteration
 
 Type: short
-Q: Which poetry & form fits this description: Story with a hidden symbolic meaning (Animal Farm).
+Q: Story with a hidden symbolic meaning (Animal Farm). Which poetry or form is this?
 A: Allegory
 Choices: Magical realism ; Epic
 
 Type: short
-Q: Which poetry & form fits this description: Main character / their opponent.
+Q: Main character / their opponent. Which poetry or form is this?
 A: Protagonist / antagonist
 Choices: Iambic pentameter ; Tragic flaw (hamartia)
 
 Type: short
-Q: Which poetry & form fits this description: A hero's weakness that causes their downfall.
+Q: A hero's weakness that causes their downfall. Which poetry or form is this?
 A: Tragic flaw (hamartia)
 Choices: Bildungsroman ; Free verse
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alliteration, Personification, Irony, Foreshadowing).
 Model: Alliteration: Repeated starting consonant sounds. Personification: Giving human traits to non-human things. Irony: Gap between appearance and reality (verbal, situational, dramatic).
+
+Type: explain
+Q: Compare Alliteration and Personification. What is each one, and what is the key difference between them?
+Model: Alliteration: Repeated starting consonant sounds. Personification: Giving human traits to non-human things.
+
+Type: explain
+Q: Compare Irony and Foreshadowing. What is each one, and what is the key difference between them?
+Model: Irony: Gap between appearance and reality (verbal, situational, dramatic). Foreshadowing: Hints of what will happen later.

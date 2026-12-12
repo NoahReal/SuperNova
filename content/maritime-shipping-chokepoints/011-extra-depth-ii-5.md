@@ -93,3 +93,11 @@ Why: Inventory. Stable.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Insurance, Piracy, Emissions, Green shipping).
 Model: What is war risk insurance? Extra cover for conflict zones. Where is piracy a risk? Gulf of Aden and Gulf of Guinea. What is IMO 2020? A cap on sulphur in marine fuel.
+
+Type: explain
+Q: Compare Insurance and Piracy. What is each one, and what is the key difference between them?
+Model: What is war risk insurance? Extra cover for conflict zones. Where is piracy a risk? Gulf of Aden and Gulf of Guinea.
+
+Type: explain
+Q: Compare Emissions and Green shipping. What is each one, and what is the key difference between them?
+Model: What is IMO 2020? A cap on sulphur in marine fuel. What are alternative marine fuels? LNG, methanol and ammonia.

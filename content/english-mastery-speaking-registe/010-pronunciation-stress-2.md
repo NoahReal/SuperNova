@@ -105,3 +105,11 @@ Why: Example: Quinoa salad. Spanish loan.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Genre, Hierarchy, Epitome, Mischievous).
 Model: How is “genre” pronounced? ZHON-ruh. How is “hierarchy” pronounced? HY-er-ar-kee. How is “epitome” pronounced? Ih-PIT-uh-mee.
+
+Type: explain
+Q: Compare Genre and Hierarchy. What is each one, and what is the key difference between them?
+Model: How is “genre” pronounced? ZHON-ruh. How is “hierarchy” pronounced? HY-er-ar-kee.
+
+Type: explain
+Q: Compare Epitome and Mischievous. What is each one, and what is the key difference between them?
+Model: How is “epitome” pronounced? Ih-PIT-uh-mee. How is “mischievous” pronounced? MIS-chih-vus, three syllables.

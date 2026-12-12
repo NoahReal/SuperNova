@@ -94,3 +94,11 @@ Why: Mary Shelley. Early science fiction.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Don Quixote, Shakespeare's tragedies, Paradise Lost, Moliere).
 Model: Why is Don Quixote called the first modern novel? It parodies romances and explores illusion versus reality with psychological depth. What makes Hamlet enduring? Its exploration of doubt, revenge and mortality. What is Milton's aim in Paradise Lost? To justify the ways of God to man through the Fall.
+
+Type: explain
+Q: Compare Don Quixote and Shakespeare's tragedies. What is each one, and what is the key difference between them?
+Model: Why is Don Quixote called the first modern novel? It parodies romances and explores illusion versus reality with psychological depth. What makes Hamlet enduring? Its exploration of doubt, revenge and mortality.
+
+Type: explain
+Q: Compare Paradise Lost and Moliere. What is each one, and what is the key difference between them?
+Model: What is Milton's aim in Paradise Lost? To justify the ways of God to man through the Fall. What did Moliere satirise? Hypocrisy and social pretension.

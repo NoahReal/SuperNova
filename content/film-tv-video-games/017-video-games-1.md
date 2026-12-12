@@ -30,40 +30,48 @@ Street Fighter II: Fighting game boom.
 ## Questions
 
 Type: short
-Q: Which video game fits this description: First commercially successful arcade game.
+Q: First commercially successful arcade game. Which video game is this?
 A: Pong
 Choices: Fortnite ; Baldur's Gate 3
 
 Type: short
-Q: Which video game fits this description: Arcade boom.
+Q: Arcade boom. Which video game is this?
 A: Space Invaders
 Choices: Super Mario Bros. ; Wii Sports
 
 Type: short
-Q: Which video game fits this description: Most famous arcade game.
+Q: Most famous arcade game. Which video game is this?
 A: Pac-Man
 Choices: The Sims ; Grand Theft Auto III / V
 
 Type: short
-Q: Which video game fits this description: Falling-block puzzle, one of the best-selling games ever.
+Q: Falling-block puzzle, one of the best-selling games ever. Which video game is this?
 A: Tetris
 Choices: Astro Bot ; Pac-Man
 
 Type: short
-Q: Which video game fits this description: Saved the console industry after the 1983 crash.
+Q: Saved the console industry after the 1983 crash. Which video game is this?
 A: Super Mario Bros.
 Choices: The Elder Scrolls V: Skyrim ; Space Invaders
 
 Type: short
-Q: Which video game fits this description: Open-ended adventure.
+Q: Open-ended adventure. Which video game is this?
 A: The Legend of Zelda
 Choices: Street Fighter II ; Super Mario Bros.
 
 Type: short
-Q: Which video game fits this description: Fighting game boom.
+Q: Fighting game boom. Which video game is this?
 A: Street Fighter II
 Choices: Grand Theft Auto VI ; Minecraft
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pong, Space Invaders, Pac-Man, Tetris).
 Model: Pong: First commercially successful arcade game. Space Invaders: Arcade boom. Pac-Man: Most famous arcade game.
+
+Type: explain
+Q: Compare Pong and Space Invaders. What is each one, and what is the key difference between them?
+Model: Pong: First commercially successful arcade game. Space Invaders: Arcade boom.
+
+Type: explain
+Q: Compare Pac-Man and Tetris. What is each one, and what is the key difference between them?
+Model: Pac-Man: Most famous arcade game. Tetris: Falling-block puzzle, one of the best-selling games ever.

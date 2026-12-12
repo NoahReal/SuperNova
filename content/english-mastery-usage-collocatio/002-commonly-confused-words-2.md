@@ -105,3 +105,11 @@ Why: Example: The team comprises ten players. Comprised of is common but often c
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Flaunt vs flout, Continual vs continuous, Eminent vs imminent, Elicit vs illicit).
 Model: What is the difference between flaunt and flout? Flaunt means to show off, flout means to disregard a rule openly. What is the difference between continual and continuous? Continual repeats with breaks, continuous goes on without a break. What is the difference between eminent and imminent? Eminent means distinguished, imminent means about to happen.
+
+Type: explain
+Q: Compare Flaunt vs flout and Continual vs continuous. What is each one, and what is the key difference between them?
+Model: What is the difference between flaunt and flout? Flaunt means to show off, flout means to disregard a rule openly. What is the difference between continual and continuous? Continual repeats with breaks, continuous goes on without a break.
+
+Type: explain
+Q: Compare Eminent vs imminent and Elicit vs illicit. What is each one, and what is the key difference between them?
+Model: What is the difference between eminent and imminent? Eminent means distinguished, imminent means about to happen. What is the difference between elicit and illicit? Elicit means to draw out, illicit means illegal.

@@ -33,45 +33,53 @@ Shopify: Canadian e-commerce platform; one of Canada's most valuable companies.
 ## Questions
 
 Type: short
-Q: Which tech company fits this description: Jack Dorsey, Biz Stone, Evan Williams, Noah Glass
+Q: Jack Dorsey, Biz Stone, Evan Williams, Noah Glass. Which tech company is this?
 A: X (Twitter)
 Choices: TSMC ; Nvidia
 
 Type: short
-Q: Which tech company fits this description: TikTok and Douyin, short-video algorithm leader.
+Q: TikTok and Douyin, short-video algorithm leader. Which tech company is this?
 A: ByteDance (TikTok)
 Choices: Samsung ; TSMC
 
 Type: short
-Q: Which tech company fits this description: WeChat, world's largest video game company.
+Q: WeChat, world's largest video game company. Which tech company is this?
 A: Tencent
 Choices: Palantir ; BlackBerry (RIM)
 
 Type: short
-Q: Which tech company fits this description: E-commerce and cloud in China.
+Q: E-commerce and cloud in China. Which tech company is this?
 A: Alibaba
 Choices: Tencent ; Google DeepMind
 
 Type: short
-Q: Which tech company fits this description: PlayStation, cameras, image sensors, music and films.
+Q: PlayStation, cameras, image sensors, music and films. Which tech company is this?
 A: Sony
 Choices: Broadcom ; Google DeepMind
 
 Type: short
-Q: Which tech company fits this description: Started making playing cards, Mario, Zelda, Switch.
+Q: Started making playing cards, Mario, Zelda, Switch. Which tech company is this?
 A: Nintendo
 Choices: SpaceX ; Cohere
 
 Type: short
-Q: Which tech company fits this description: Music and podcast streaming.
+Q: Music and podcast streaming. Which tech company is this?
 A: Spotify
 Choices: Google DeepMind ; Oracle
 
 Type: short
-Q: Which tech company fits this description: Canadian e-commerce platform, one of Canada's most valuable companies.
+Q: Canadian e-commerce platform, one of Canada's most valuable companies. Which tech company is this?
 A: Shopify
 Choices: Amazon ; X (Twitter)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (X (Twitter), ByteDance (TikTok), Tencent, Alibaba).
 Model: X (Twitter): Jack Dorsey, Biz Stone, Evan Williams, Noah Glass. ByteDance (TikTok): TikTok and Douyin, short-video algorithm leader. Tencent: WeChat, world's largest video game company.
+
+Type: explain
+Q: Compare X (Twitter) and ByteDance (TikTok). What is each one, and what is the key difference between them?
+Model: X (Twitter): Jack Dorsey, Biz Stone, Evan Williams, Noah Glass. ByteDance (TikTok): TikTok and Douyin, short-video algorithm leader.
+
+Type: explain
+Q: Compare Tencent and Alibaba. What is each one, and what is the key difference between them?
+Model: Tencent: WeChat, world's largest video game company. Alibaba: E-commerce and cloud in China.

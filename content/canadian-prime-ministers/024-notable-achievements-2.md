@@ -117,3 +117,11 @@ Why: Pick the two that fit best and repeat them. Remember the context as well as
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alexander Mackenzie: Auditor General, Alexander Mackenzie: signature legacy, John Abbott: Steadying the party, John Abbott: Senate PM).
 Model: Which prime minister is linked to Auditor General (office created in 1878)? Alexander Mackenzie. Name two things Alexander Mackenzie is remembered for. Supreme Court of Canada, Secret ballot. Which prime minister is linked to Steadying the party (held the Conservatives together after Macdonald's death)? John Abbott.
+
+Type: explain
+Q: Compare Alexander Mackenzie: Auditor General and Alexander Mackenzie: signature legacy. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Auditor General (office created in 1878)? Alexander Mackenzie. Name two things Alexander Mackenzie is remembered for. Supreme Court of Canada, Secret ballot.
+
+Type: explain
+Q: Compare John Abbott: Steadying the party and John Abbott: Senate PM. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Steadying the party (held the Conservatives together after Macdonald's death)? John Abbott. Which prime minister is linked to Senate PM (the only PM to sit in the Senate while leading the government)? John Abbott.

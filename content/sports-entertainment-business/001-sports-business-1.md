@@ -82,3 +82,11 @@ Why: Spending shifts from other local entertainment rather than adding new activ
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Media rights, Salary cap, Revenue sharing, Promotion and relegation).
 Model: Why are TV rights the main revenue for big leagues? Live sport is one of the few remaining mass audiences, so broadcasters pay billions for exclusivity. Why do some leagues impose salary caps? Caps limit spending so small-market teams can compete. Why do leagues share revenue? Competitive balance keeps the product attractive, because a league needs rivals.
+
+Type: explain
+Q: Compare Media rights and Salary cap. What is each one, and what is the key difference between them?
+Model: Why are TV rights the main revenue for big leagues? Live sport is one of the few remaining mass audiences, so broadcasters pay billions for exclusivity. Why do some leagues impose salary caps? Caps limit spending so small-market teams can compete.
+
+Type: explain
+Q: Compare Revenue sharing and Promotion and relegation. What is each one, and what is the key difference between them?
+Model: Why do leagues share revenue? Competitive balance keeps the product attractive, because a league needs rivals. How does the European soccer pyramid differ from US leagues? Teams move between divisions based on results, so no one is guaranteed a place.

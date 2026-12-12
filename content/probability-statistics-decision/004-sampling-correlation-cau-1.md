@@ -118,3 +118,11 @@ Why: Randomness spreads unknown factors evenly. Convenience samples and low resp
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Correlation vs causation, Selection bias, Survivorship bias, Randomised controlled trials).
 Model: Why does correlation not prove causation? Two things can move together because of a hidden third factor, reverse causation or coincidence. What is selection bias? The sample is not representative because of how people were chosen or who responded. What is survivorship bias? Drawing conclusions only from the visible survivors while ignoring the failures that vanished.
+
+Type: explain
+Q: Compare Correlation vs causation and Selection bias. What is each one, and what is the key difference between them?
+Model: Why does correlation not prove causation? Two things can move together because of a hidden third factor, reverse causation or coincidence. What is selection bias? The sample is not representative because of how people were chosen or who responded.
+
+Type: explain
+Q: Compare Survivorship bias and Randomised controlled trials. What is each one, and what is the key difference between them?
+Model: What is survivorship bias? Drawing conclusions only from the visible survivors while ignoring the failures that vanished. Why are randomised trials the gold standard? Random assignment balances known and unknown confounders across groups on average.

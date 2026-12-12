@@ -117,3 +117,11 @@ Why: Air resistance causes differences. Saying heavy falls faster.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Speed of sound, Echo, Light colours, Sunsets).
 Model: Is sound faster in air or water? Water. What is an echo? Sound reflected back from a surface. Why is the sky blue? Air scatters blue light more than red.
+
+Type: explain
+Q: Compare Speed of sound and Echo. What is each one, and what is the key difference between them?
+Model: Is sound faster in air or water? Water. What is an echo? Sound reflected back from a surface.
+
+Type: explain
+Q: Compare Light colours and Sunsets. What is each one, and what is the key difference between them?
+Model: Why is the sky blue? Air scatters blue light more than red. Why are sunsets red? Light passes through more atmosphere, scattering blue away.

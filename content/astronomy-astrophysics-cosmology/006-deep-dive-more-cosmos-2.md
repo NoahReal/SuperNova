@@ -105,3 +105,11 @@ Why: Planets accreted from the disk. Details like migration are debated.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Habitable zone, Light year, Nuclear fusion in stars, Supernova).
 Model: What is the habitable zone? The orbital range where liquid water could exist on a surface. What is a light year? The distance light travels in one year, about 9.5 trillion km. How do stars produce energy? By fusing light nuclei into heavier ones, releasing energy.
+
+Type: explain
+Q: Compare Habitable zone and Light year. What is each one, and what is the key difference between them?
+Model: What is the habitable zone? The orbital range where liquid water could exist on a surface. What is a light year? The distance light travels in one year, about 9.5 trillion km.
+
+Type: explain
+Q: Compare Nuclear fusion in stars and Supernova. What is each one, and what is the key difference between them?
+Model: How do stars produce energy? By fusing light nuclei into heavier ones, releasing energy. Why do supernovae matter for life? They forge and scatter heavy elements.

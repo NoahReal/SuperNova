@@ -78,3 +78,7 @@ Why: Kabul sits near mountains and as a national capital, at about 34.5°N, 69.2
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Thimphu, Malé, Kabul).
 Model: Where is Thimphu, and what is it best known for? Bhutan. A capital with no traffic lights in the Himalayan kingdom. Where is Malé, and what is it best known for? Maldives. A dense island capital in the Indian Ocean. Where is Kabul, and what is it best known for? Afghanistan. A high-altitude capital in a valley ringed by mountains.
+
+Type: explain
+Q: Compare Thimphu and Malé. What is each one, and what is the key difference between them?
+Model: Where is Thimphu, and what is it best known for? Bhutan. A capital with no traffic lights in the Himalayan kingdom. Where is Malé, and what is it best known for? Maldives. A dense island capital in the Indian Ocean.

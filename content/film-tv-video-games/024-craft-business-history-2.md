@@ -92,3 +92,11 @@ Why: Digital creatures replaced puppets. Overreliance can look artificial.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Franchises, Streaming wars, Golden age of TV, Box office metrics).
 Model: Why do studios favor franchises? Built-in audiences lower marketing risk. How did streaming change TV? Netflix and others offered on-demand content, shifting from channels to subscriptions. What is the new golden age of television? Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form.
+
+Type: explain
+Q: Compare Franchises and Streaming wars. What is each one, and what is the key difference between them?
+Model: Why do studios favor franchises? Built-in audiences lower marketing risk. How did streaming change TV? Netflix and others offered on-demand content, shifting from channels to subscriptions.
+
+Type: explain
+Q: Compare Golden age of TV and Box office metrics. What is each one, and what is the key difference between them?
+Model: What is the new golden age of television? Prestige serial dramas like The Sopranos and Breaking Bad treating TV as a novelistic form. Why is box office gross misleading? It ignores inflation, marketing costs and theaters' share of revenue.

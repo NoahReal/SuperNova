@@ -105,3 +105,11 @@ Why: Rigorism after Diocletian. Augustine argued sacraments work by Christ, not 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Iconoclasm, Council of Nicaea II (787), Triumph of Orthodoxy, Council of Carthage canon).
 Model: What was the iconoclast controversy? Byzantine emperors from 726 banned veneration of icons, provoking a century-long struggle. What did the Second Council of Nicaea (787) decide? It restored icons, distinguishing veneration (proskynesis) from worship due to God alone. What is the Triumph of Orthodoxy (843)? The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church.
+
+Type: explain
+Q: Compare Iconoclasm and Council of Nicaea II (787). What is each one, and what is the key difference between them?
+Model: What was the iconoclast controversy? Byzantine emperors from 726 banned veneration of icons, provoking a century-long struggle. What did the Second Council of Nicaea (787) decide? It restored icons, distinguishing veneration (proskynesis) from worship due to God alone.
+
+Type: explain
+Q: Compare Triumph of Orthodoxy and Council of Carthage canon. What is each one, and what is the key difference between them?
+Model: What is the Triumph of Orthodoxy (843)? The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church. When was the New Testament canon fixed? Lists matching today's 27 books appear in Athanasius (367) and were affirmed by North African councils at Hippo (393) and Carthage (397).

@@ -118,3 +118,11 @@ Why: Corridors link them. Trade-offs with land use.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Trophic cascade, Invasive species, Nitrogen cycle, Eutrophication).
 Model: What is a trophic cascade? Effects of predators ripple down through lower levels. Why are invasive species harmful? They lack natural enemies and outcompete natives. Why is nitrogen fixation important? It converts atmospheric nitrogen into forms plants can use.
+
+Type: explain
+Q: Compare Trophic cascade and Invasive species. What is each one, and what is the key difference between them?
+Model: What is a trophic cascade? Effects of predators ripple down through lower levels. Why are invasive species harmful? They lack natural enemies and outcompete natives.
+
+Type: explain
+Q: Compare Nitrogen cycle and Eutrophication. What is each one, and what is the key difference between them?
+Model: Why is nitrogen fixation important? It converts atmospheric nitrogen into forms plants can use. What causes eutrophication? Excess nutrients cause algal blooms that deplete oxygen.

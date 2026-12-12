@@ -94,3 +94,11 @@ Why: It feeds roughly half of humanity through fertilizer. It consumes large amo
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Addition polymers, Condensation polymers, Thermoplastic vs thermoset, Vulcanization).
 Model: How do addition polymers form? Monomers with double bonds link without losing atoms, like ethylene to polyethylene. What defines condensation polymerization? Monomers join while releasing small molecules such as water, forming nylon and polyesters. What is the difference between thermoplastics and thermosets? Thermoplastics soften when heated, thermosets cross-link and stay rigid.
+
+Type: explain
+Q: Compare Addition polymers and Condensation polymers. What is each one, and what is the key difference between them?
+Model: How do addition polymers form? Monomers with double bonds link without losing atoms, like ethylene to polyethylene. What defines condensation polymerization? Monomers join while releasing small molecules such as water, forming nylon and polyesters.
+
+Type: explain
+Q: Compare Thermoplastic vs thermoset and Vulcanization. What is each one, and what is the key difference between them?
+Model: What is the difference between thermoplastics and thermosets? Thermoplastics soften when heated, thermosets cross-link and stay rigid. What does vulcanization do to rubber? Sulfur cross-links chains, making it stronger and elastic.

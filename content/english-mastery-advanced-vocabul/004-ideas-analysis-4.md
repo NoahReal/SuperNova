@@ -105,3 +105,11 @@ Why: Example: They circumvented the ban by using a loophole. Often slightly nega
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Substantiate, Corroborate, Juxtapose, Conflate).
 Model: What does “substantiate” (sub-STAN-shee-ayt) mean? To provide evidence supporting a claim. What does “corroborate” (kuh-ROB-uh-rayt) mean? To confirm or support a statement with additional evidence. What does “juxtapose” (JUK-stuh-pohz) mean? To place two things side by side to highlight a contrast.
+
+Type: explain
+Q: Compare Substantiate and Corroborate. What is each one, and what is the key difference between them?
+Model: What does “substantiate” (sub-STAN-shee-ayt) mean? To provide evidence supporting a claim. What does “corroborate” (kuh-ROB-uh-rayt) mean? To confirm or support a statement with additional evidence.
+
+Type: explain
+Q: Compare Juxtapose and Conflate. What is each one, and what is the key difference between them?
+Model: What does “juxtapose” (JUK-stuh-pohz) mean? To place two things side by side to highlight a contrast. What does “conflate” (kun-FLAYT) mean? To combine two separate things into one, wrongly.

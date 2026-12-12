@@ -117,3 +117,11 @@ Why: It differs from Orwell's. Mixing authors.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tolstoy, Dostoevsky, Flaubert, Kafka).
 Model: What is War and Peace? Tolstoy's epic of Russian society during the Napoleonic wars. What is Crime and Punishment about? A student who murders and struggles with guilt. What is Madame Bovary? Flaubert's realist novel about a woman's romantic delusions.
+
+Type: explain
+Q: Compare Tolstoy and Dostoevsky. What is each one, and what is the key difference between them?
+Model: What is War and Peace? Tolstoy's epic of Russian society during the Napoleonic wars. What is Crime and Punishment about? A student who murders and struggles with guilt.
+
+Type: explain
+Q: Compare Flaubert and Kafka. What is each one, and what is the key difference between them?
+Model: What is Madame Bovary? Flaubert's realist novel about a woman's romantic delusions. What is The Trial about? A man arrested and prosecuted without knowing the charge.

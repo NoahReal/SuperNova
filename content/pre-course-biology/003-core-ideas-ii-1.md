@@ -94,3 +94,11 @@ Why: Location explains how gene expression is regulated. Swapping the two terms.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cell theory, Prokaryote vs eukaryote, Mitochondria, DNA vs RNA).
 Model: What are the three tenets of cell theory? All living things are made of cells, the cell is the basic unit of life, and cells come only from existing cells. What is the key structural difference between prokaryotic and eukaryotic cells? Eukaryotes have a membrane-bound nucleus and organelles, prokaryotes do not. What is the main role of mitochondria? They produce most of the cell's ATP through cellular respiration.
+
+Type: explain
+Q: Compare Cell theory and Prokaryote vs eukaryote. What is each one, and what is the key difference between them?
+Model: What are the three tenets of cell theory? All living things are made of cells, the cell is the basic unit of life, and cells come only from existing cells. What is the key structural difference between prokaryotic and eukaryotic cells? Eukaryotes have a membrane-bound nucleus and organelles, prokaryotes do not.
+
+Type: explain
+Q: Compare Mitochondria and DNA vs RNA. What is each one, and what is the key difference between them?
+Model: What is the main role of mitochondria? They produce most of the cell's ATP through cellular respiration. What are two differences between DNA and RNA? DNA is double-stranded with deoxyribose and thymine, RNA is usually single-stranded with ribose and uracil.

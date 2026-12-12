@@ -31,40 +31,48 @@ Pacemaker: John Hopps (Canadian) built an early external one.
 ## Questions
 
 Type: short
-Q: Which item fits this description: Nuclear power and weapons.
+Q: Nuclear power and weapons. Which thing is this?
 A: Nuclear fission
 Choices: X-rays ; Insulin
 
 Type: short
-Q: Which item fits this description: Turing, ENIAC team
+Q: Turing, ENIAC team. Which thing is this?
 A: Computer (electronic)
 Choices: CRISPR gene editing ; Polio vaccine
 
 Type: short
-Q: Which item fits this description: Modern electronics.
+Q: Modern electronics. Which thing is this?
 A: Transistor
 Choices: Pacemaker ; World Wide Web
 
 Type: short
-Q: Which item fits this description: Watson, Crick, Franklin, Wilkins
+Q: Watson, Crick, Franklin, Wilkins. Which thing is this?
 A: DNA structure
 Choices: X-rays ; Polio vaccine
 
 Type: short
-Q: Which item fits this description: Nearly eradicated polio.
+Q: Nearly eradicated polio. Which thing is this?
 A: Polio vaccine
 Choices: Photography ; X-rays
 
 Type: short
-Q: Which item fits this description: Surgery, barcodes, fibre optics.
+Q: Surgery, barcodes, fibre optics. Which thing is this?
 A: Laser
 Choices: CRISPR gene editing ; Steam engine
 
 Type: short
-Q: Which item fits this description: John Hopps (Canadian) built an early external one
+Q: John Hopps (Canadian) built an early external one. Which thing is this?
 A: Pacemaker
 Choices: Writing ; Gunpowder
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nuclear fission, Computer (electronic), Transistor, DNA structure).
 Model: Nuclear fission: Nuclear power and weapons. Computer (electronic): Turing, ENIAC team. Transistor: Modern electronics.
+
+Type: explain
+Q: Compare Nuclear fission and Computer (electronic). What is each one, and what is the key difference between them?
+Model: Nuclear fission: Nuclear power and weapons. Computer (electronic): Turing, ENIAC team.
+
+Type: explain
+Q: Compare Transistor and DNA structure. What is each one, and what is the key difference between them?
+Model: Transistor: Modern electronics. DNA structure: Watson, Crick, Franklin, Wilkins.

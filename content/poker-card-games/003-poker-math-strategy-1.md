@@ -94,3 +94,11 @@ Why: Strong hands (big pairs, suited broadways) win more often and win bigger po
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Outs, Rule of 2 and 4, Pot odds, Implied odds).
 Model: What are outs? Cards that will improve your hand to likely best, such as 9 outs for a flush draw. How do you estimate your chance of hitting a draw? Multiply outs by 2 for one card to come, or by 4 with two cards to come (flop to river). What are pot odds and how do you use them? Compare the cost of a call to the pot, call if your chance of winning exceeds call divided by (pot + call).
+
+Type: explain
+Q: Compare Outs and Rule of 2 and 4. What is each one, and what is the key difference between them?
+Model: What are outs? Cards that will improve your hand to likely best, such as 9 outs for a flush draw. How do you estimate your chance of hitting a draw? Multiply outs by 2 for one card to come, or by 4 with two cards to come (flop to river).
+
+Type: explain
+Q: Compare Pot odds and Implied odds. What is each one, and what is the key difference between them?
+Model: What are pot odds and how do you use them? Compare the cost of a call to the pot, call if your chance of winning exceeds call divided by (pot + call). What are implied odds? Extra money you expect to win on later streets if you hit your draw, making a marginal call profitable.

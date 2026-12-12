@@ -35,50 +35,58 @@ Jake Guentzel: Clutch goal scorer and Cup winner with Pittsburgh.
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Dallas goal scorer.
+Q: Dallas goal scorer. Which player or legend is this?
 A: Jason Robertson
 Choices: Don Cherry ; Lane Hutson
 
 Type: short
-Q: Which players & legend fits this description: Winnipeg sniper.
+Q: Winnipeg sniper. Which player or legend is this?
 A: Kyle Connor
 Choices: Guy Lafleur ; Marie-Philip Poulin
 
 Type: short
-Q: Which players & legend fits this description: Long-time Winnipeg Jets centre.
+Q: Long-time Winnipeg Jets centre. Which player or legend is this?
 A: Mark Scheifele
 Choices: Brad Richards ; Sergei Fedorov
 
 Type: short
-Q: Which players & legend fits this description: Vancouver's skilled Swedish centre.
+Q: Vancouver's skilled Swedish centre. Which player or legend is this?
 A: Elias Pettersson
 Choices: Joe Sakic ; Gordie Howe
 
 Type: short
-Q: Which players & legend fits this description: Fiery two-way forward.
+Q: Fiery two-way forward. Which player or legend is this?
 A: J.T. Miller
 Choices: Nicklas Lidström ; Rod Brind'Amour
 
 Type: short
-Q: Which players & legend fits this description: Halifax-born agitator who won the 2011 Cup with Boston and the 2025 Cup with Florida.
+Q: Halifax-born agitator who won the 2011 Cup with Boston and the 2025 Cup with Florida. Which player or legend is this?
 A: Brad Marchand
 Choices: Jaromír Jágr ; Peter Forsberg
 
 Type: short
-Q: Which players & legend fits this description: German playmaker in Ottawa.
+Q: German playmaker in Ottawa. Which player or legend is this?
 A: Tim Stützle
 Choices: Mike Babcock ; Jon Cooper
 
 Type: short
-Q: Which players & legend fits this description: Young Detroit scorer.
+Q: Young Detroit scorer. Which player or legend is this?
 A: Lucas Raymond
 Choices: Herb Brooks ; Ann-Renée Desbiens
 
 Type: short
-Q: Which players & legend fits this description: Clutch goal scorer and Cup winner with Pittsburgh.
+Q: Clutch goal scorer and Cup winner with Pittsburgh. Which player or legend is this?
 A: Jake Guentzel
 Choices: Chris Pronger ; Zach Werenski
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jason Robertson, Kyle Connor, Mark Scheifele, Elias Pettersson).
 Model: Jason Robertson: Dallas goal scorer. Kyle Connor: Winnipeg sniper. Mark Scheifele: Long-time Winnipeg Jets centre.
+
+Type: explain
+Q: Compare Jason Robertson and Kyle Connor. What is each one, and what is the key difference between them?
+Model: Jason Robertson: Dallas goal scorer. Kyle Connor: Winnipeg sniper.
+
+Type: explain
+Q: Compare Mark Scheifele and Elias Pettersson. What is each one, and what is the key difference between them?
+Model: Mark Scheifele: Long-time Winnipeg Jets centre. Elias Pettersson: Vancouver's skilled Swedish centre.

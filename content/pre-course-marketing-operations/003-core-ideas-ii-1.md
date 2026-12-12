@@ -106,3 +106,11 @@ Why: It justifies spending to acquire and keep customers. Using revenue instead 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marketing mix, Segmentation, Targeting, Positioning).
 Model: What are the 4 Ps of the marketing mix? Product, price, place (distribution) and promotion. What is market segmentation? Dividing a market into groups of customers with similar needs or behaviours. What is the difference between segmentation and targeting? Segmentation divides the market, targeting chooses which segments to serve.
+
+Type: explain
+Q: Compare Marketing mix and Segmentation. What is each one, and what is the key difference between them?
+Model: What are the 4 Ps of the marketing mix? Product, price, place (distribution) and promotion. What is market segmentation? Dividing a market into groups of customers with similar needs or behaviours.
+
+Type: explain
+Q: Compare Targeting and Positioning. What is each one, and what is the key difference between them?
+Model: What is the difference between segmentation and targeting? Segmentation divides the market, targeting chooses which segments to serve. What is positioning? The place a brand occupies in customers' minds relative to competitors.

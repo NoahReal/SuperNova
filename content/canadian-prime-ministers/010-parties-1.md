@@ -106,3 +106,11 @@ Why: Liberal, Conservative and Progressive Conservative are the three big labels
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (John A. Macdonald: party, Alexander Mackenzie: party, John Abbott: party, John Thompson: party).
 Model: Which party did John A. Macdonald lead as prime minister? Liberal-Conservative. Which party did Alexander Mackenzie lead as prime minister? Liberal. Which party did John Abbott lead as prime minister? Conservative.
+
+Type: explain
+Q: Compare John A. Macdonald: party and Alexander Mackenzie: party. What is each one, and what is the key difference between them?
+Model: Which party did John A. Macdonald lead as prime minister? Liberal-Conservative. Which party did Alexander Mackenzie lead as prime minister? Liberal.
+
+Type: explain
+Q: Compare John Abbott: party and John Thompson: party. What is each one, and what is the key difference between them?
+Model: Which party did John Abbott lead as prime minister? Conservative. Which party did John Thompson lead as prime minister? Conservative.

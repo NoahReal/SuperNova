@@ -117,3 +117,11 @@ Why: Catches errors and fraud. Outstanding items cause timing differences.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Notes to statements, Segment reporting, Contingent liabilities, Off-balance-sheet).
 Model: Why read the notes? They disclose accounting policies, contingencies and details behind numbers. Why do firms report segments? To show performance by business line or region. What is a contingent liability? A possible obligation depending on future events, disclosed or accrued by likelihood.
+
+Type: explain
+Q: Compare Notes to statements and Segment reporting. What is each one, and what is the key difference between them?
+Model: Why read the notes? They disclose accounting policies, contingencies and details behind numbers. Why do firms report segments? To show performance by business line or region.
+
+Type: explain
+Q: Compare Contingent liabilities and Off-balance-sheet. What is each one, and what is the key difference between them?
+Model: What is a contingent liability? A possible obligation depending on future events, disclosed or accrued by likelihood. What is off-balance-sheet financing? Obligations kept off the balance sheet via structures like special purpose entities.

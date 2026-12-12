@@ -33,45 +33,53 @@ Italian: Closest major language to Latin.
 ## Questions
 
 Type: short
-Q: Which language fits this description: Indo-European (Slavic)
+Q: Indo-European (Slavic). Which language is this?
 A: Russian
 Choices: Mandarin Chinese ; Italian
 
 Type: short
-Q: Which language fits this description: Pakistan's national language, Perso-Arabic script.
+Q: Pakistan's national language, Perso-Arabic script. Which language is this?
 A: Urdu
 Choices: Cree ; Esperanto
 
 Type: short
-Q: Which language fits this description: Standardised Malay, simple grammar.
+Q: Standardised Malay, simple grammar. Which language is this?
 A: Indonesian
 Choices: Turkish ; Urdu
 
 Type: short
-Q: Which language fits this description: Long compound words, capitalises all nouns.
+Q: Long compound words, capitalises all nouns. Which language is this?
 A: German
 Choices: Inuktitut ; Russian
 
 Type: short
-Q: Which language fits this description: Three scripts: hiragana, katakana and kanji.
+Q: Three scripts: hiragana, katakana and kanji. Which language is this?
 A: Japanese
 Choices: Spanish ; Turkish
 
 Type: short
-Q: Which language fits this description: Lingua franca of East Africa.
+Q: Lingua franca of East Africa. Which language is this?
 A: Swahili
 Choices: Mandarin Chinese ; Russian
 
 Type: short
-Q: Which language fits this description: Hangul alphabet invented in 1443 by King Sejong.
+Q: Hangul alphabet invented in 1443 by King Sejong. Which language is this?
 A: Korean
 Choices: Swahili ; Mandarin Chinese
 
 Type: short
-Q: Which language fits this description: Closest major language to Latin.
+Q: Closest major language to Latin. Which language is this?
 A: Italian
 Choices: Mi'kmaw ; English
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Russian, Urdu, Indonesian, German).
 Model: Russian: Indo-European (Slavic). Urdu: Pakistan's national language, Perso-Arabic script. Indonesian: Standardised Malay, simple grammar.
+
+Type: explain
+Q: Compare Russian and Urdu. What is each one, and what is the key difference between them?
+Model: Russian: Indo-European (Slavic). Urdu: Pakistan's national language, Perso-Arabic script.
+
+Type: explain
+Q: Compare Indonesian and German. What is each one, and what is the key difference between them?
+Model: Indonesian: Standardised Malay, simple grammar. German: Long compound words, capitalises all nouns.

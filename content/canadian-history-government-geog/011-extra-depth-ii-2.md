@@ -117,3 +117,16 @@ Why: It confirmed autonomy. Dating it to 1982.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rebellions 1837, Durham Report, Fathers of Confederation, Railway).
 Model: What were the 1837 rebellions? Uprisings in Upper and Lower Canada demanding responsible government. What did Lord Durham recommend? Responsible government and unification of the Canadas. Who is considered the first Prime Minister? John A. Macdonald.
+
+Type: explain
+Q: Compare Rebellions 1837 and Durham Report. What is each one, and what is the key difference between them?
+Model: What were the 1837 rebellions? Uprisings in Upper and Lower Canada demanding responsible government. What did Lord Durham recommend? Responsible government and unification of the Canadas.
+
+Type: explain
+Q: Compare Fathers of Confederation and Railway. What is each one, and what is the key difference between them?
+Model: Who is considered the first Prime Minister? John A. Macdonald. Why was the Canadian Pacific Railway built? To link British Columbia and bind the country together.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Rebellions 1837 ; Alberta Saskatchewan ; Vimy Ridge ; Statute of Westminster
+Why: Rebellions 1837: 1837. Alberta Saskatchewan: 1905. Vimy Ridge: 1917. Statute of Westminster: 1931.

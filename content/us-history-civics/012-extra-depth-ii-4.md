@@ -117,3 +117,16 @@ Why: Controversial. 1960.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Progressive era, Great Depression, New Deal, Pearl Harbor).
 Model: What was the Progressive Era? Reform of industry, politics and society. When was the Great Depression? 1929 through the 1930s. What was the New Deal? Roosevelt's relief, recovery and reform programs.
+
+Type: explain
+Q: Compare Progressive era and Great Depression. What is each one, and what is the key difference between them?
+Model: What was the Progressive Era? Reform of industry, politics and society. When was the Great Depression? 1929 through the 1930s.
+
+Type: explain
+Q: Compare New Deal and Pearl Harbor. What is each one, and what is the key difference between them?
+Model: What was the New Deal? Roosevelt's relief, recovery and reform programs. When was Pearl Harbor attacked? December 7, 1941.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Great Depression ; Pearl Harbor ; Civil Rights Act ; Voting Rights Act ; Vietnam
+Why: Great Depression: 1929. Pearl Harbor: 1941. Civil Rights Act: 1964. Voting Rights Act: 1965. Vietnam: 1973.

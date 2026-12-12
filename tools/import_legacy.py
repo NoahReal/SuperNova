@@ -49,6 +49,24 @@ def sentence(s):
     if s and s[-1] not in '.?!': s += '.'
     return s[:1].upper() + s[1:] if s else s
 
+KIND = {'people': 'person', 'canada history': 'moment in Canadian history', 'europe history': 'moment in European history', 'us history': 'moment in US history',
+        'nature & landmark': 'natural wonder or landmark', 'item': 'thing', 'us president': 'US president'}
+def sing(w):
+    if w in ('series', 'species', 'chess', 'news', 'physics', 'economics', 'politics', 'bus', 'gas', 'press'): return w
+    if w.endswith('ies'): return w[:-3] + 'y'
+    if w.endswith('ie'): return w[:-2] + 'y'
+    if w.endswith(('che', 'she')): return w[:-1]
+    if w.endswith(('ches', 'shes', 'sses', 'xes')): return w[:-2]
+    if w.endswith('s') and not w.endswith(('ss', 'us', 'is')): return w[:-1]
+    return w
+def natural(q):  # "Which team fits this description: Won the 2013 title." -> "Won the 2013 title. Which team is this?"
+    m = re.match(r'^Which (.+?) fits this description:\s*(.+?)\??$', q)
+    if not m: return q
+    kind = m.group(1).strip().lower()
+    kind = KIND.get(kind) or ' or '.join(' '.join(sing(w) for w in part.split()) for part in kind.split(' & '))
+    desc = m.group(2).strip()
+    desc = desc if desc.endswith(('."', '"', '!', '.')) else desc + '.'
+    return f'{desc[0].upper() + desc[1:]} Which {kind} is this?'
 def field(s):  # one line, no characters that break the question format
     return BADSING.sub(lambda m: m.group(1) + 'y', clean(s).replace(';', ','))
 
@@ -112,7 +130,7 @@ def question(card, pool, rng):
     others = [x for x in pool if x != a and (len(x.split()) <= 6) == short]
     rng.shuffle(others)
     why = ' '.join(sentence(x) for x in (card.get('mechanism'), card.get('commonTrap') or card.get('tradeoff')) if clean(x))
-    lines = [f'Type: {"short" if short else "recall"}', f'Q: {field(untrunc(card["question"]))}', f'A: {a}']
+    lines = [f'Type: {"short" if short else "recall"}', f'Q: {natural(field(untrunc(card["question"])))}', f'A: {a}']
     t = base(card.get('t') or '')
     if short and t and t.lower() != a.lower() and len(t.split()) <= 6 and t.lower() in a.lower(): lines.append(f'Also: {field(t)}')
     if len(others) >= 2: lines.append(f'Choices: {field(others[0])} ; {field(others[1])}')
@@ -161,6 +179,19 @@ def lesson_md(lid, title, unit, pre, cards, primer, deck, course_title, rng, poo
     names = ', '.join(topics[:4])
     qs.append(f'Type: explain\nQ: In two to four sentences of your own, explain the main ideas of this lesson ({field(names)}).\n'
               f'Model: {field(" ".join(basic[:3]))[:600]}')
+    # harder questions, added after the existing ones so review history keeps its place
+    named = [(field(base(c.get('t') or c.get('answer')))[:60], field(fact(c))) for c in uniq if field(base(c.get('t') or c.get('answer')))]
+    for k in range(0, min(len(named) - 1, 4), 2):                             # compare two ideas from the lesson
+        (a1, f1), (a2, f2) = named[k], named[k + 1]
+        qs.append(f'Type: explain\nQ: Compare {a1} and {a2}. What is each one, and what is the key difference between them?\nModel: {f1} {f2}'[:900])
+    dated = []
+    for nm, f in named:                                                       # put dated ideas in order
+        y = re.search(r'\b(1[0-9]{3}|20[0-2][0-9])\b', f)
+        if y and nm and all(int(y.group(1)) != d[0] for d in dated): dated.append((int(y.group(1)), nm))
+    if len(dated) >= 3:
+        dated = sorted(dated[:5])
+        qs.append('Type: order\nQ: Put these in order by the year the lesson gives for each, earliest first.\nItems: ' + ' ; '.join(nm.replace(';', ',') for _, nm in dated)
+                  + '\nWhy: ' + '. '.join(f'{nm}: {y}' for y, nm in dated) + '.')
     out += ['## Questions', '', '\n\n'.join(qs), '']
     return '\n'.join(out)
 

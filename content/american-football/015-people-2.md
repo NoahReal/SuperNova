@@ -33,45 +33,58 @@ Saquon Barkley: Rushed for 2,005 yards in 2024 and won Super Bowl LIX.
 ## Questions
 
 Type: short
-Q: Which people fits this description: 2023 Offensive Rookie of the Year.
+Q: 2023 Offensive Rookie of the Year. Which person is this?
 A: C.J. Stroud
 Choices: Sean McVay ; Jim Brown
 
 Type: short
-Q: Which people fits this description: Led Washington to the 2024 NFC Championship as a rookie.
+Q: Led Washington to the 2024 NFC Championship as a rookie. Which person is this?
 A: Jayden Daniels
 Choices: Adam Vinatieri ; Nathan Rourke
 
 Type: short
-Q: Which people fits this description: Chargers' big-armed star.
+Q: Chargers' big-armed star. Which person is this?
 A: Justin Herbert
 Choices: Jaxon Smith-Njigba ; Drew Brees
 
 Type: short
-Q: Which people fits this description: Four-time MVP with elite accuracy, joined Pittsburgh in 2025.
+Q: Four-time MVP with elite accuracy, joined Pittsburgh in 2025. Which person is this?
 A: Aaron Rodgers
 Choices: Tyreek Hill ; Trevor Harris
 
 Type: short
-Q: Which people fits this description: First overall pick 2024.
+Q: First overall pick 2024. Which person is this?
 A: Caleb Williams
 Choices: Joe Namath ; John Elway
 
 Type: short
-Q: Which people fits this description: "Mr. Irrelevant" (last pick) who became the 49ers' starter.
+Q: "Mr. Irrelevant" (last pick) who became the 49ers' starter. Which person is this?
 A: Brock Purdy
 Choices: Derrick Henry ; Calvin Johnson
 
 Type: short
-Q: Which people fits this description: Versatile back and 2023 Offensive Player of the Year.
+Q: Versatile back and 2023 Offensive Player of the Year. Which person is this?
 A: Christian McCaffrey
 Choices: C.J. Stroud ; Brock Purdy
 
 Type: short
-Q: Which people fits this description: Rushed for 2,005 yards in 2024 and won Super Bowl LIX.
+Q: Rushed for 2,005 yards in 2024 and won Super Bowl LIX. Which person is this?
 A: Saquon Barkley
 Choices: Lamar Jackson ; T.J. Watt
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (C.J. Stroud, Jayden Daniels, Justin Herbert, Aaron Rodgers).
 Model: C.J. Stroud: 2023 Offensive Rookie of the Year. Jayden Daniels: Led Washington to the 2024 NFC Championship as a rookie. Justin Herbert: Chargers' big-armed star.
+
+Type: explain
+Q: Compare C.J. Stroud and Jayden Daniels. What is each one, and what is the key difference between them?
+Model: C.J. Stroud: 2023 Offensive Rookie of the Year. Jayden Daniels: Led Washington to the 2024 NFC Championship as a rookie.
+
+Type: explain
+Q: Compare Justin Herbert and Aaron Rodgers. What is each one, and what is the key difference between them?
+Model: Justin Herbert: Chargers' big-armed star. Aaron Rodgers: Four-time MVP with elite accuracy, joined Pittsburgh in 2025.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: C.J. Stroud ; Jayden Daniels ; Aaron Rodgers
+Why: C.J. Stroud: 2023. Jayden Daniels: 2024. Aaron Rodgers: 2025.

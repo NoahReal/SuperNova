@@ -81,3 +81,16 @@ Why: Peaceful mass political pressure convinced Britain to leave. It inspired a 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Saladin, Ethiopian highlands, Muhammad Ali's Egypt, Algerian War).
 Model: What did Saladin achieve? He united Egypt and Syria and retook Jerusalem from Crusaders in 1187. Why was Ethiopia rarely conquered? Mountain terrain, a strong Christian state identity and capable leadership. How did Muhammad Ali modernize Egypt? He built a conscript army, state factories and cotton exports from 1805.
+
+Type: explain
+Q: Compare Saladin and Ethiopian highlands. What is each one, and what is the key difference between them?
+Model: What did Saladin achieve? He united Egypt and Syria and retook Jerusalem from Crusaders in 1187. Why was Ethiopia rarely conquered? Mountain terrain, a strong Christian state identity and capable leadership.
+
+Type: explain
+Q: Compare Muhammad Ali's Egypt and Algerian War. What is each one, and what is the key difference between them?
+Model: How did Muhammad Ali modernize Egypt? He built a conscript army, state factories and cotton exports from 1805. Why was the Algerian War of independence (1954-62) so brutal? Algeria was legally part of France with about a million settlers, so France fought a long counterinsurgency.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Saladin ; Muhammad Ali's Egypt ; Algerian War ; Ghana independence
+Why: Saladin: 1187. Muhammad Ali's Egypt: 1805. Algerian War: 1954. Ghana independence: 1957.

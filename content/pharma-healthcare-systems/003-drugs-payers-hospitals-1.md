@@ -82,3 +82,11 @@ Why: Fixed payment rewards efficiency. Hospitals may discharge early or avoid co
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Generic drugs, PBM, Single-payer vs multi-payer, Fee-for-service).
 Model: How do generics lower prices? After patents expire, multiple makers sell the same molecule, driving prices toward cost. What do pharmacy benefit managers do? They negotiate drug prices and run formularies for insurers, taking rebates and fees. How do health systems differ in financing? Single-payer pays through one public fund, multi-payer uses many insurers.
+
+Type: explain
+Q: Compare Generic drugs and PBM. What is each one, and what is the key difference between them?
+Model: How do generics lower prices? After patents expire, multiple makers sell the same molecule, driving prices toward cost. What do pharmacy benefit managers do? They negotiate drug prices and run formularies for insurers, taking rebates and fees.
+
+Type: explain
+Q: Compare Single-payer vs multi-payer and Fee-for-service. What is each one, and what is the key difference between them?
+Model: How do health systems differ in financing? Single-payer pays through one public fund, multi-payer uses many insurers. What is the problem with fee-for-service? Paying per procedure rewards volume, not outcomes.

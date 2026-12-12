@@ -30,40 +30,48 @@ Apollo 13: Successful failure; crew returned safely after an explosion.
 ## Questions
 
 Type: short
-Q: Which space exploration fits this description: First artificial satellite.
+Q: First artificial satellite. Which space exploration is this?
 A: Sputnik 1
 Choices: SpaceX reusable rockets ; Apollo 11
 
 Type: short
-Q: Which space exploration fits this description: First animal to orbit Earth.
+Q: First animal to orbit Earth. Which space exploration is this?
 A: Laika
 Choices: Chandrayaan-3 ; Yuri Gagarin (Vostok 1)
 
 Type: short
-Q: Which space exploration fits this description: First human in space.
+Q: First human in space. Which space exploration is this?
 A: Yuri Gagarin (Vostok 1)
 Choices: Alouette 1 ; Canadarm
 
 Type: short
-Q: Which space exploration fits this description: Canada became the third nation with a satellite in orbit.
+Q: Canada became the third nation with a satellite in orbit. Which space exploration is this?
 A: Alouette 1
 Choices: Sputnik 1 ; Laika
 
 Type: short
-Q: Which space exploration fits this description: First woman in space.
+Q: First woman in space. Which space exploration is this?
 A: Valentina Tereshkova
 Choices: Apollo 11 ; Laika
 
 Type: short
-Q: Which space exploration fits this description: First Moon landing: Armstrong and Aldrin.
+Q: First Moon landing: Armstrong and Aldrin. Which space exploration is this?
 A: Apollo 11
 Choices: Marc Garneau ; Artemis II
 
 Type: short
-Q: Which space exploration fits this description: Successful failure, crew returned safely after an explosion.
+Q: Successful failure, crew returned safely after an explosion. Which space exploration is this?
 A: Apollo 13
 Choices: Chris Hadfield ; International Space Station
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sputnik 1, Laika, Yuri Gagarin (Vostok 1), Alouette 1).
 Model: Sputnik 1: First artificial satellite. Laika: First animal to orbit Earth. Yuri Gagarin (Vostok 1): First human in space.
+
+Type: explain
+Q: Compare Sputnik 1 and Laika. What is each one, and what is the key difference between them?
+Model: Sputnik 1: First artificial satellite. Laika: First animal to orbit Earth.
+
+Type: explain
+Q: Compare Yuri Gagarin (Vostok 1) and Alouette 1. What is each one, and what is the key difference between them?
+Model: Yuri Gagarin (Vostok 1): First human in space. Alouette 1: Canada became the third nation with a satellite in orbit.

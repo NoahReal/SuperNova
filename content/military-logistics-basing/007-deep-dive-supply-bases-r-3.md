@@ -93,3 +93,11 @@ Why: Ukraine showed this. Rebuilding takes years.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Conscription, Military alliances, Deterrence by denial, Arsenal of democracy).
 Model: What is conscription? Compulsory military service. What does NATO's Article 5 say? An attack on one member is an attack on all. What is deterrence by denial? Convincing an adversary an attack won't succeed.
+
+Type: explain
+Q: Compare Conscription and Military alliances. What is each one, and what is the key difference between them?
+Model: What is conscription? Compulsory military service. What does NATO's Article 5 say? An attack on one member is an attack on all.
+
+Type: explain
+Q: Compare Deterrence by denial and Arsenal of democracy. What is each one, and what is the key difference between them?
+Model: What is deterrence by denial? Convincing an adversary an attack won't succeed. What did the US industrial buildup do in WWII? It out-produced the Axis in ships, planes and tanks.

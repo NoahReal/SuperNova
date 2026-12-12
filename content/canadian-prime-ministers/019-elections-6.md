@@ -117,3 +117,16 @@ Why: Link the number of terms to minorities or majorities. Do not assume every w
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Joe Clark: elections won, Joe Clark: elections lost, Joe Clark: election story, John Turner: no election wins).
 Model: In which federal elections did Joe Clark win government as leader? 1979. In which election did Joe Clark lose power or lose as leader? 1980. What is the key election note on Joe Clark? Led a minority government and became PM at 39, then lost the 1980 election.
+
+Type: explain
+Q: Compare Joe Clark: elections won and Joe Clark: elections lost. What is each one, and what is the key difference between them?
+Model: In which federal elections did Joe Clark win government as leader? 1979. In which election did Joe Clark lose power or lose as leader? 1980.
+
+Type: explain
+Q: Compare Joe Clark: election story and John Turner: no election wins. What is each one, and what is the key difference between them?
+Model: What is the key election note on Joe Clark? Led a minority government and became PM at 39, then lost the 1980 election. Did John Turner win a federal election as leader? No. Served 79 days and lost the 1984 election.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Joe Clark: elections won ; Joe Clark: elections lost ; John Turner: no election wins
+Why: Joe Clark: elections won: 1979. Joe Clark: elections lost: 1980. John Turner: no election wins: 1984.

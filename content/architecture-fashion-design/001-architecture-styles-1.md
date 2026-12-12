@@ -32,45 +32,53 @@ Renaissance: Florence Cathedral dome (Brunelleschi), St. Peter's.
 ## Questions
 
 Type: short
-Q: Which architecture style fits this description: Massive stone, pyramids, obelisks, columned temples
+Q: Massive stone, pyramids, obelisks, columned temples. Which architecture style is this?
 A: Ancient Egyptian
 Choices: Beaux-Arts ; Baroque
 
 Type: short
-Q: Which architecture style fits this description: Columns in Doric, Ionic and Corinthian orders, symmetry
+Q: Columns in Doric, Ionic and Corinthian orders, symmetry. Which architecture style is this?
 A: Classical Greek
 Choices: Islamic ; Victorian
 
 Type: short
-Q: Which architecture style fits this description: Arches, domes, concrete, aqueducts
+Q: Arches, domes, concrete, aqueducts. Which architecture style is this?
 A: Roman
 Choices: Renaissance ; Art Nouveau
 
 Type: short
-Q: Which architecture style fits this description: Huge domes on pendentives, gold mosaics
+Q: Huge domes on pendentives, gold mosaics. Which architecture style is this?
 A: Byzantine
 Choices: Deconstructivism ; Brutalism
 
 Type: short
-Q: Which architecture style fits this description: Domes, minarets, arches, geometric tilework, courtyards
+Q: Domes, minarets, arches, geometric tilework, courtyards. Which architecture style is this?
 A: Islamic
 Choices: High-tech ; Brutalism
 
 Type: short
-Q: Which architecture style fits this description: Thick walls, round arches, small windows
+Q: Thick walls, round arches, small windows. Which architecture style is this?
 A: Romanesque
 Choices: Baroque ; High-tech
 
 Type: short
-Q: Which architecture style fits this description: Pointed arches, ribbed vaults, flying buttresses, stained glass
+Q: Pointed arches, ribbed vaults, flying buttresses, stained glass. Which architecture style is this?
 A: Gothic
 Choices: Beaux-Arts ; Chicago School / early skyscrapers
 
 Type: short
-Q: Which architecture style fits this description: Florence Cathedral dome (Brunelleschi), St. Peter's.
+Q: Florence Cathedral dome (Brunelleschi), St. Peter's. Which architecture style is this?
 A: Renaissance
 Choices: Deconstructivism ; Art Nouveau
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ancient Egyptian, Classical Greek, Roman, Byzantine).
 Model: Ancient Egyptian: Massive stone, pyramids, obelisks, columned temples. Classical Greek: Columns in Doric, Ionic and Corinthian orders, symmetry. Roman: Arches, domes, concrete, aqueducts.
+
+Type: explain
+Q: Compare Ancient Egyptian and Classical Greek. What is each one, and what is the key difference between them?
+Model: Ancient Egyptian: Massive stone, pyramids, obelisks, columned temples. Classical Greek: Columns in Doric, Ionic and Corinthian orders, symmetry.
+
+Type: explain
+Q: Compare Roman and Byzantine. What is each one, and what is the key difference between them?
+Model: Roman: Arches, domes, concrete, aqueducts. Byzantine: Huge domes on pendentives, gold mosaics.

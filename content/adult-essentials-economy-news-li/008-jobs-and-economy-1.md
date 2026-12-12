@@ -106,3 +106,11 @@ Why: Long-term wage growth depends on it. Hours worked is not the same as produc
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (GDP, Recession, Unemployment rate, Labour force participation).
 Model: What is GDP? The total value of goods and services produced in a country in a period. What is a recession? A significant decline in economic activity across the economy lasting months. How is the unemployment rate calculated? Unemployed people divided by the labour force.
+
+Type: explain
+Q: Compare GDP and Recession. What is each one, and what is the key difference between them?
+Model: What is GDP? The total value of goods and services produced in a country in a period. What is a recession? A significant decline in economic activity across the economy lasting months.
+
+Type: explain
+Q: Compare Unemployment rate and Labour force participation. What is each one, and what is the key difference between them?
+Model: How is the unemployment rate calculated? Unemployed people divided by the labour force. What is the participation rate? Share of working-age people who are working or looking.

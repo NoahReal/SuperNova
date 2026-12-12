@@ -80,3 +80,11 @@ Why: It grows exponentially at the golden ratio. Naive recursion is slow without
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mathematical induction, Proof by contradiction, Set operations, Boolean logic).
 Model: How does induction prove a statement? Prove a base case, then show each case implies the next. How does proof by contradiction work? Assume the opposite and derive an impossibility. What is the union of two sets? All elements in either set.
+
+Type: explain
+Q: Compare Mathematical induction and Proof by contradiction. What is each one, and what is the key difference between them?
+Model: How does induction prove a statement? Prove a base case, then show each case implies the next. How does proof by contradiction work? Assume the opposite and derive an impossibility.
+
+Type: explain
+Q: Compare Set operations and Boolean logic. What is each one, and what is the key difference between them?
+Model: What is the union of two sets? All elements in either set. When is an implication P then Q false? Only when P is true and Q is false.

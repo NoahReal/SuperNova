@@ -32,40 +32,48 @@ Travelling: Moving with the ball without dribbling, such as taking too many step
 ## Questions
 
 Type: short
-Q: Which rule fits this description: Two teams of 5 on court score by shooting the ball through the other team's hoop, 10 feet (3.05 m) high.
+Q: Two teams of 5 on court score by shooting the ball through the other team's hoop, 10 feet (3.05 m) high. Which rule is this?
 A: The aim
 Choices: Goaltending ; Charge vs block
 
 Type: short
-Q: Which rule fits this description: A basket from inside the three-point line is worth 2, from beyond the arc, 3, a free throw, 1.
+Q: A basket from inside the three-point line is worth 2, from beyond the arc, 3, a free throw, 1. Which rule is this?
 A: Points
 Choices: Foul out ; NBA season
 
 Type: short
-Q: Which rule fits this description: About 7.24 m (23 ft 9 in) in the NBA, 6.75 m in FIBA and the WNBA (WNBA uses 22 ft 1.75 in).
+Q: About 7.24 m (23 ft 9 in) in the NBA, 6.75 m in FIBA and the WNBA (WNBA uses 22 ft 1.75 in). Which rule is this?
 A: Three-point line
 Choices: Overtime ; Salary cap
 
 Type: short
-Q: Which rule fits this description: NBA: four 12-minute quarters. FIBA, WNBA and Canadian U Sports: four 10-minute quarters. NCAA men: two 20-minute halves.
+Q: NBA: four 12-minute quarters. FIBA, WNBA and Canadian U Sports: four 10-minute quarters. NCAA men: two 20-minute halves. Which rule is this?
 A: Game length
 Choices: Personal foul ; Team fouls / bonus
 
 Type: short
-Q: Which rule fits this description: A team must shoot within 24 seconds (30 in NCAA men's) and the shot must hit the rim.
+Q: A team must shoot within 24 seconds (30 in NCAA men's) and the shot must hit the rim. Which rule is this?
 A: Shot clock
 Choices: Game length ; Pick-and-roll
 
 Type: short
-Q: Which rule fits this description: A team must bring the ball past half court within 8 seconds (10 in NCAA).
+Q: A team must bring the ball past half court within 8 seconds (10 in NCAA). Which rule is this?
 A: 8-second rule
 Choices: The aim ; Assist
 
 Type: short
-Q: Which rule fits this description: Moving with the ball without dribbling, such as taking too many steps.
+Q: Moving with the ball without dribbling, such as taking too many steps. Which rule is this?
 A: Travelling
 Choices: Personal foul ; Charge vs block
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The aim, Points, Three-point line, Game length).
 Model: The aim: Two teams of 5 on court score by shooting the ball through the other team's hoop, 10 feet (3.05 m) high. Points: A basket from inside the three-point line is worth 2, from beyond the arc, 3, a free throw, 1. Three-point line: About 7.24 m (23 ft 9 in) in the NBA, 6.75 m in FIBA and the WNBA (WNBA uses 22 ft 1.75 in).
+
+Type: explain
+Q: Compare The aim and Points. What is each one, and what is the key difference between them?
+Model: The aim: Two teams of 5 on court score by shooting the ball through the other team's hoop, 10 feet (3.05 m) high. Points: A basket from inside the three-point line is worth 2, from beyond the arc, 3, a free throw, 1.
+
+Type: explain
+Q: Compare Three-point line and Game length. What is each one, and what is the key difference between them?
+Model: Three-point line: About 7.24 m (23 ft 9 in) in the NBA, 6.75 m in FIBA and the WNBA (WNBA uses 22 ft 1.75 in). Game length: NBA: four 12-minute quarters. FIBA, WNBA and Canadian U Sports: four 10-minute quarters. NCAA men: two 20-minute halves.

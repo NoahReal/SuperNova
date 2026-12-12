@@ -69,3 +69,11 @@ Why: Funding and depth in swimming and athletics. Medal counts reflect populatio
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Handicap, Olympic sports added, Paralympics, Olympic medals tally).
 Model: What is a golf handicap? A number allowing players of different skill to compete fairly. How do sports join the Olympics? The IOC decides based on popularity and fit, adding skateboarding, surfing and climbing in 2020. What are the Paralympic Games? The elite games for athletes with disabilities, first held in 1960 in Rome.
+
+Type: explain
+Q: Compare Handicap and Olympic sports added. What is each one, and what is the key difference between them?
+Model: What is a golf handicap? A number allowing players of different skill to compete fairly. How do sports join the Olympics? The IOC decides based on popularity and fit, adding skateboarding, surfing and climbing in 2020.
+
+Type: explain
+Q: Compare Paralympics and Olympic medals tally. What is each one, and what is the key difference between them?
+Model: What are the Paralympic Games? The elite games for athletes with disabilities, first held in 1960 in Rome. Which country has the most Summer Olympic golds? The United States by a wide margin.

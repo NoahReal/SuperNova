@@ -118,3 +118,11 @@ Why: Shorter is better. Longer.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dividends, Buybacks, Signalling, IPO).
 Model: What is the dividend payout ratio? Dividends as a share of earnings. Why do firms repurchase shares? To return cash and raise per-share metrics. What does a dividend cut signal? Possible trouble.
+
+Type: explain
+Q: Compare Dividends and Buybacks. What is each one, and what is the key difference between them?
+Model: What is the dividend payout ratio? Dividends as a share of earnings. Why do firms repurchase shares? To return cash and raise per-share metrics.
+
+Type: explain
+Q: Compare Signalling and IPO. What is each one, and what is the key difference between them?
+Model: What does a dividend cut signal? Possible trouble. What is an IPO? First sale of shares to the public.

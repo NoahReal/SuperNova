@@ -82,3 +82,11 @@ Why: Billions of transistors make logic and memory. Shrinking them is hitting ph
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Internet packet switching, GPS, Lithium-ion battery, Touchscreens).
 Model: How does data travel on the internet? It is split into packets that take independent routes and are reassembled. How does GPS find your position? A receiver measures signal travel time from at least four satellites to calculate location. How does a lithium-ion battery work? Lithium ions move between anode and cathode through electrolyte during charge and discharge.
+
+Type: explain
+Q: Compare Internet packet switching and GPS. What is each one, and what is the key difference between them?
+Model: How does data travel on the internet? It is split into packets that take independent routes and are reassembled. How does GPS find your position? A receiver measures signal travel time from at least four satellites to calculate location.
+
+Type: explain
+Q: Compare Lithium-ion battery and Touchscreens. What is each one, and what is the key difference between them?
+Model: How does a lithium-ion battery work? Lithium ions move between anode and cathode through electrolyte during charge and discharge. How does a capacitive touchscreen work? A finger changes the electric field at a point on the grid, which sensors detect.

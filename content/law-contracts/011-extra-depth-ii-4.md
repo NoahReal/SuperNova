@@ -93,3 +93,11 @@ Why: Mediation is non-binding. Using them interchangeably.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Wills, Intellectual property, Patent, Trademark).
 Model: What makes a will valid? Writing, signature and witnesses. What does copyright protect? Original expression, not ideas. What does a patent grant? A time-limited monopoly on an invention.
+
+Type: explain
+Q: Compare Wills and Intellectual property. What is each one, and what is the key difference between them?
+Model: What makes a will valid? Writing, signature and witnesses. What does copyright protect? Original expression, not ideas.
+
+Type: explain
+Q: Compare Patent and Trademark. What is each one, and what is the key difference between them?
+Model: What does a patent grant? A time-limited monopoly on an invention. What does a trademark protect? Brand identifiers that distinguish goods.

@@ -117,3 +117,11 @@ Why: Military. Culture.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Diplomacy, Embassy, Consulate, Vienna Convention).
 Model: What is diplomacy? Managing relations between states by negotiation. What is an embassy? A state's main diplomatic mission in another country. What does a consulate do? Serves citizens and handles visas.
+
+Type: explain
+Q: Compare Diplomacy and Embassy. What is each one, and what is the key difference between them?
+Model: What is diplomacy? Managing relations between states by negotiation. What is an embassy? A state's main diplomatic mission in another country.
+
+Type: explain
+Q: Compare Consulate and Vienna Convention. What is each one, and what is the key difference between them?
+Model: What does a consulate do? Serves citizens and handles visas. What does the Vienna Convention on Diplomatic Relations protect? Diplomatic immunity and embassy inviolability.

@@ -70,3 +70,11 @@ Why: Each element must be proven, and a wet floor without warning suggests breac
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Shop display, Mail acceptance, Past promise, Spilled coffee).
 Model: A shop displays a jacket marked 20 dollars. A customer offers 20 at the till but the shop says the label was wrong. Is the shop bound? Probably not, because a display is an invitation to treat and the customer's offer is the offer. You mail an acceptance, then phone to say you reject. The rejection arrives first. Is there a contract? Generally yes, because under the postal rule acceptance is effective when posted. After you finish painting a fence, the neighbour promises 200 dollars. Is the promise enforceable? Generally not, because the work was past consideration.
+
+Type: explain
+Q: Compare Shop display and Mail acceptance. What is each one, and what is the key difference between them?
+Model: A shop displays a jacket marked 20 dollars. A customer offers 20 at the till but the shop says the label was wrong. Is the shop bound? Probably not, because a display is an invitation to treat and the customer's offer is the offer. You mail an acceptance, then phone to say you reject. The rejection arrives first. Is there a contract? Generally yes, because under the postal rule acceptance is effective when posted.
+
+Type: explain
+Q: Compare Past promise and Spilled coffee. What is each one, and what is the key difference between them?
+Model: After you finish painting a fence, the neighbour promises 200 dollars. Is the promise enforceable? Generally not, because the work was past consideration. A customer slips on an unmarked wet floor. Which elements must be shown to win in negligence? Duty of care, breach of the standard of care, causation and damage.

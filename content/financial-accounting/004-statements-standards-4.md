@@ -117,3 +117,11 @@ Why: IFRS 15 and ASC 606 use a five-step model. Early recognition inflates curre
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cost of goods sold, Double-entry, Debits and credits, Balance sheet).
 Model: How is cost of goods sold computed? Beginning inventory plus purchases minus ending inventory. What does double-entry bookkeeping require? Every transaction is recorded with equal debits and credits. How do debits and credits affect asset and liability accounts? Debits increase assets and expenses, credits increase liabilities, equity and revenue.
+
+Type: explain
+Q: Compare Cost of goods sold and Double-entry. What is each one, and what is the key difference between them?
+Model: How is cost of goods sold computed? Beginning inventory plus purchases minus ending inventory. What does double-entry bookkeeping require? Every transaction is recorded with equal debits and credits.
+
+Type: explain
+Q: Compare Debits and credits and Balance sheet. What is each one, and what is the key difference between them?
+Model: How do debits and credits affect asset and liability accounts? Debits increase assets and expenses, credits increase liabilities, equity and revenue. What does the balance sheet show? A snapshot of assets, liabilities and equity at a point in time.

@@ -106,3 +106,11 @@ Why: Example: American cultural hegemony. Political, can be critical.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Paramount, Scrutiny, Autonomy, Legitimate).
 Model: What does “paramount” (PAIR-uh-mount) mean? More important than anything else. What does “scrutiny” (SKROO-tih-nee) mean? Critical, careful examination. What does “autonomy” (aw-TON-uh-mee) mean? The right or ability to govern oneself.
+
+Type: explain
+Q: Compare Paramount and Scrutiny. What is each one, and what is the key difference between them?
+Model: What does “paramount” (PAIR-uh-mount) mean? More important than anything else. What does “scrutiny” (SKROO-tih-nee) mean? Critical, careful examination.
+
+Type: explain
+Q: Compare Autonomy and Legitimate. What is each one, and what is the key difference between them?
+Model: What does “autonomy” (aw-TON-uh-mee) mean? The right or ability to govern oneself. What does “legitimate” (lih-JIT-ih-mit) mean? Conforming to law or accepted standards.

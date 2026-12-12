@@ -107,3 +107,11 @@ Why: Shorter cycles free cash. Using only receivable days.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Amortization, APR vs APY, Payback, Profitability index).
 Model: What is loan amortization? Paying a loan down through scheduled payments of interest and principal. How does APY differ from APR? APY includes compounding, APR does not. What is the payback period? Time to recover the initial investment.
+
+Type: explain
+Q: Compare Amortization and APR vs APY. What is each one, and what is the key difference between them?
+Model: What is loan amortization? Paying a loan down through scheduled payments of interest and principal. How does APY differ from APR? APY includes compounding, APR does not.
+
+Type: explain
+Q: Compare Payback and Profitability index. What is each one, and what is the key difference between them?
+Model: What is the payback period? Time to recover the initial investment. What is the profitability index? Present value of future cash flows divided by initial cost.

@@ -45,55 +45,63 @@ Saskatchewan River: Prairie river system flowing into Lake Winnipeg.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Big river flowing from BC through Washington and Oregon, heavily dammed for hydro.
+Q: Big river flowing from BC through Washington and Oregon, heavily dammed for hydro. Which natural wonder or landmark is this?
 A: Columbia River
 Choices: Appalachian Mountains ; Coast Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Major Mississippi tributary from Pittsburgh to Illinois.
+Q: Major Mississippi tributary from Pittsburgh to Illinois. Which natural wonder or landmark is this?
 A: Ohio River
 Choices: Parliament Hill ; White Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Long Mississippi tributary from the Rockies.
+Q: Long Mississippi tributary from the Rockies. Which natural wonder or landmark is this?
 A: Arkansas River
 Choices: Adirondack Mountains ; Cape Spear
 
 Type: short
-Q: Which nature & landmark fits this description: River flowing past New York City.
+Q: River flowing past New York City. Which natural wonder or landmark is this?
 A: Hudson River
 Choices: Saint Elias Mountains ; Mauna Kea
 
 Type: short
-Q: Which nature & landmark fits this description: River flowing through Washington, D.C.
+Q: River flowing through Washington, D.C. Which natural wonder or landmark is this?
 A: Potomac River
 Choices: Hopewell Rocks ; Ozark Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Columbia tributary through Idaho's Hells Canyon.
+Q: Columbia tributary through Idaho's Hells Canyon. Which natural wonder or landmark is this?
 A: Snake River
 Choices: Anticosti Island ; Nelson River
 
 Type: short
-Q: Which nature & landmark fits this description: California's largest river.
+Q: California's largest river. Which natural wonder or landmark is this?
 A: Sacramento River
 Choices: Labrador Current ; San Francisco Bay
 
 Type: short
-Q: Which nature & landmark fits this description: Forms much of the Ontario-Quebec border.
+Q: Forms much of the Ontario-Quebec border. Which natural wonder or landmark is this?
 A: Ottawa River
 Choices: Athabasca River ; Baffin Island
 
 Type: short
-Q: Which nature & landmark fits this description: Manitoba river draining Lake Winnipeg into Hudson Bay.
+Q: Manitoba river draining Lake Winnipeg into Hudson Bay. Which natural wonder or landmark is this?
 A: Nelson River
 Choices: Mount Logan ; Great Basin Desert
 
 Type: short
-Q: Which nature & landmark fits this description: River across the Prairies to Hudson Bay, another in Labrador has huge hydro dams.
+Q: River across the Prairies to Hudson Bay, another in Labrador has huge hydro dams. Which natural wonder or landmark is this?
 A: Churchill River
 Choices: New Madrid Seismic Zone ; Isthmus of Chignecto
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Columbia River, Ohio River, Arkansas River, Tennessee River).
 Model: Columbia River: Big river flowing from BC through Washington and Oregon, heavily dammed for hydro. Ohio River: Major Mississippi tributary from Pittsburgh to Illinois. Arkansas River: Long Mississippi tributary from the Rockies.
+
+Type: explain
+Q: Compare Columbia River and Ohio River. What is each one, and what is the key difference between them?
+Model: Columbia River: Big river flowing from BC through Washington and Oregon, heavily dammed for hydro. Ohio River: Major Mississippi tributary from Pittsburgh to Illinois.
+
+Type: explain
+Q: Compare Arkansas River and Tennessee River. What is each one, and what is the key difference between them?
+Model: Arkansas River: Long Mississippi tributary from the Rockies. Tennessee River: River with a major federal dam system.

@@ -93,3 +93,16 @@ Why: It guides services, courts and Parliament. Thinking all provinces are offic
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Treaties, Confederation, PEI, Constitution Act 1982).
 Model: What are the numbered treaties? Agreements between the Crown and many First Nations, mainly 1871 to 1921, covering large parts of the Prairies and North. Which four provinces formed the original Dominion in 1867? Ontario, Quebec, Nova Scotia and New Brunswick. Why is Charlottetown called the Birthplace of Confederation? The Charlottetown Conference of 1864 began the talks that led to Confederation.
+
+Type: explain
+Q: Compare Treaties and Confederation. What is each one, and what is the key difference between them?
+Model: What are the numbered treaties? Agreements between the Crown and many First Nations, mainly 1871 to 1921, covering large parts of the Prairies and North. Which four provinces formed the original Dominion in 1867? Ontario, Quebec, Nova Scotia and New Brunswick.
+
+Type: explain
+Q: Compare PEI and Constitution Act 1982. What is each one, and what is the key difference between them?
+Model: Why is Charlottetown called the Birthplace of Confederation? The Charlottetown Conference of 1864 began the talks that led to Confederation. What did the Constitution Act, 1982 achieve? It patriated the constitution and added the Charter of Rights and Freedoms.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: PEI ; Confederation ; Treaties ; Official languages ; Constitution Act 1982
+Why: PEI: 1864. Confederation: 1867. Treaties: 1871. Official languages: 1969. Constitution Act 1982: 1982.

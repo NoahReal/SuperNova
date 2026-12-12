@@ -117,3 +117,11 @@ Why: Cheap and fast. Volume and deception complicate verification.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Track two diplomacy, Embassy vs consulate, Summit diplomacy, Shuttle diplomacy).
 Model: What is track-two diplomacy? Unofficial contact between non-government figures to ease official talks. How do embassies and consulates differ? Embassies handle government relations in the capital, consulates serve citizens and visas elsewhere. What is summit diplomacy? Direct meetings between heads of state.
+
+Type: explain
+Q: Compare Track two diplomacy and Embassy vs consulate. What is each one, and what is the key difference between them?
+Model: What is track-two diplomacy? Unofficial contact between non-government figures to ease official talks. How do embassies and consulates differ? Embassies handle government relations in the capital, consulates serve citizens and visas elsewhere.
+
+Type: explain
+Q: Compare Summit diplomacy and Shuttle diplomacy. What is each one, and what is the key difference between them?
+Model: What is summit diplomacy? Direct meetings between heads of state. What is shuttle diplomacy? A mediator moves between parties who won't meet, as Kissinger did in 1973-74.

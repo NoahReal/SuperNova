@@ -73,7 +73,7 @@ Ballon d'Or (men) 1964: Denis Law (Scotland).
 ## Questions
 
 Type: short
-Q: Which championship fits this description: Lyon's seventh straight
+Q: Lyon's seventh straight. Which championship is this?
 A: Ligue 1 (France) 2007-08
 Choices: Ballon d'Or (men) 1963 ; Flamengo
 
@@ -108,7 +108,7 @@ A: Paris Saint-Germain
 Choices: Olympic football (men) 2020 ; Benfica
 
 Type: short
-Q: Which championship fits this description: Stanley Matthews (England)
+Q: Stanley Matthews (England). Which championship is this?
 A: Ballon d'Or (men) 1956
 Choices: Copa América 2011 ; Copa Libertadores 2024
 
@@ -118,10 +118,23 @@ A: Alfredo Di Stéfano (Spain)
 Choices: Ballon d'Or (men) 2000 ; Africa Cup of Nations (AFCON) 2025
 
 Type: short
-Q: Which championship fits this description: Josef Masopust (Czechoslovakia)
+Q: Josef Masopust (Czechoslovakia). Which championship is this?
 A: Ballon d'Or (men) 1962
 Choices: UEFA European Championship (Euros) 2012 ; Bayern Munich
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ligue 1 (France) 2007-08, Ligue 1 (France) 2008-09, Ligue 1 (France) 2009-10, Ligue 1 (France) 2010-11).
 Model: Ligue 1 (France) 2007-08: Lyon's seventh straight. Ligue 1 (France) 2008-09: Bordeaux. Who was the winner of Ligue 1 (France) 2009-10? Marseille.
+
+Type: explain
+Q: Compare Ligue 1 (France) 2007-08 and Ligue 1 (France) 2008-09. What is each one, and what is the key difference between them?
+Model: Ligue 1 (France) 2007-08: Lyon's seventh straight. Ligue 1 (France) 2008-09: Bordeaux.
+
+Type: explain
+Q: Compare Ligue 1 (France) 2009-10 and Ligue 1 (France) 2010-11. What is each one, and what is the key difference between them?
+Model: Who was the winner of Ligue 1 (France) 2009-10? Marseille. Who was the winner of Ligue 1 (France) 2010-11? Lille.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Ligue 1 (France) 2007-08 ; Ligue 1 (France) 2008-09 ; Ligue 1 (France) 2009-10 ; Ligue 1 (France) 2010-11 ; Ligue 1 (France) 2011-12
+Why: Ligue 1 (France) 2007-08: 2007. Ligue 1 (France) 2008-09: 2008. Ligue 1 (France) 2009-10: 2009. Ligue 1 (France) 2010-11: 2010. Ligue 1 (France) 2011-12: 2011.

@@ -117,3 +117,11 @@ Why: Estimate. Holiday.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Halifax, Strait of Hormuz, Arctic, Rare earths).
 Model: Why is Halifax a major port? A deep ice-free natural harbour. Why is Hormuz critical? About a fifth of oil passes through it. Why does Arctic melt matter economically? It opens shipping routes and resources.
+
+Type: explain
+Q: Compare Halifax and Strait of Hormuz. What is each one, and what is the key difference between them?
+Model: Why is Halifax a major port? A deep ice-free natural harbour. Why is Hormuz critical? About a fifth of oil passes through it.
+
+Type: explain
+Q: Compare Arctic and Rare earths. What is each one, and what is the key difference between them?
+Model: Why does Arctic melt matter economically? It opens shipping routes and resources. Why do rare earths matter? They are vital for magnets and electronics.

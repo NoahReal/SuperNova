@@ -31,40 +31,48 @@ Big data: Data sets too large for traditional tools.
 ## Questions
 
 Type: short
-Q: Which tech term fits this description: Tracking code changes, GitHub hosts Git repositories.
+Q: Tracking code changes, GitHub hosts Git repositories. Which tech term is this?
 A: Version control / Git
 Choices: IoT ; Zero-day
 
 Type: short
-Q: Which tech term fits this description: An error in code / finding and fixing it.
+Q: An error in code / finding and fixing it. Which tech term is this?
 A: Bug / debugging
 Choices: Bit / byte ; SaaS
 
 Type: short
-Q: Which tech term fits this description: Software as a Service, rented online by subscription.
+Q: Software as a Service, rented online by subscription. Which tech term is this?
 A: SaaS
 Choices: Front end / back end ; VPN
 
 Type: short
-Q: Which tech term fits this description: Internet of Things: connected everyday devices.
+Q: Internet of Things: connected everyday devices. Which tech term is this?
 A: IoT
 Choices: Silicon Valley ; VPN
 
 Type: short
-Q: Which tech term fits this description: Virtual reality (fully immersive) vs augmented reality (overlays on the real world).
+Q: Virtual reality (fully immersive) vs augmented reality (overlays on the real world). Which tech term is this?
 A: VR / AR
 Choices: Full stack ; Zero-day
 
 Type: short
-Q: Which tech term fits this description: Processing data near where it's created rather than in the cloud.
+Q: Processing data near where it's created rather than in the cloud. Which tech term is this?
 A: Edge computing
 Choices: Zero-day ; Bandwidth
 
 Type: short
-Q: Which tech term fits this description: Data sets too large for traditional tools.
+Q: Data sets too large for traditional tools. Which tech term is this?
 A: Big data
 Choices: Cookies ; Deepfake
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Version control / Git, Bug / debugging, SaaS, IoT).
 Model: Version control / Git: Tracking code changes, GitHub hosts Git repositories. Bug / debugging: An error in code / finding and fixing it. SaaS: Software as a Service, rented online by subscription.
+
+Type: explain
+Q: Compare Version control / Git and Bug / debugging. What is each one, and what is the key difference between them?
+Model: Version control / Git: Tracking code changes, GitHub hosts Git repositories. Bug / debugging: An error in code / finding and fixing it.
+
+Type: explain
+Q: Compare SaaS and IoT. What is each one, and what is the key difference between them?
+Model: SaaS: Software as a Service, rented online by subscription. IoT: Internet of Things: connected everyday devices.

@@ -60,3 +60,11 @@ A: King Arthur and the sword in the stone
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Twelve Labours of Heracles, Narcissus, Romulus and Remus, Osiris and Isis).
 Model: Which story is this: Heracles performs twelve impossible tasks as penance. The Twelve Labours of Heracles. Which story is this: A youth falls in love with his own reflection. Narcissus. Which story is this: Twins raised by a wolf, Romulus founds Rome. Romulus and Remus.
+
+Type: explain
+Q: Compare The Twelve Labours of Heracles and Narcissus. What is each one, and what is the key difference between them?
+Model: Which story is this: Heracles performs twelve impossible tasks as penance. The Twelve Labours of Heracles. Which story is this: A youth falls in love with his own reflection. Narcissus.
+
+Type: explain
+Q: Compare Romulus and Remus and Osiris and Isis. What is each one, and what is the key difference between them?
+Model: Which story is this: Twins raised by a wolf, Romulus founds Rome. Romulus and Remus. Which story is this: Osiris is killed by Set and restored by Isis, Horus avenges him. Osiris and Isis.

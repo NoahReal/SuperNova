@@ -93,3 +93,11 @@ Why: Duty over desire. Commissioned under Augustus.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Epic of Gilgamesh, Homer's Iliad, Odyssey, Greek tragedy).
 Model: Why is the Epic of Gilgamesh significant? It is one of the oldest surviving literary works, from Mesopotamia. What is the Iliad about? The wrath of Achilles during the Trojan War. What is the Odyssey's central journey? Odysseus's ten-year voyage home from Troy.
+
+Type: explain
+Q: Compare Epic of Gilgamesh and Homer's Iliad. What is each one, and what is the key difference between them?
+Model: Why is the Epic of Gilgamesh significant? It is one of the oldest surviving literary works, from Mesopotamia. What is the Iliad about? The wrath of Achilles during the Trojan War.
+
+Type: explain
+Q: Compare Odyssey and Greek tragedy. What is each one, and what is the key difference between them?
+Model: What is the Odyssey's central journey? Odysseus's ten-year voyage home from Troy. What is catharsis in Aristotle's account of tragedy? Purging pity and fear through watching suffering on stage.

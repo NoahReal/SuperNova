@@ -93,3 +93,11 @@ Why: A candidate can win the popular vote and lose the election. Believing the n
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Separation of powers, Checks and balances, Bill of Rights, Federalism).
 Model: How does the US Constitution separate government power? Among legislative, executive and judicial branches, each able to check the others. Give one check Congress has on the president. It can override a veto by a two-thirds vote in both chambers, or refuse to confirm appointments. What is the Bill of Rights? The first ten amendments, ratified in 1791.
+
+Type: explain
+Q: Compare Separation of powers and Checks and balances. What is each one, and what is the key difference between them?
+Model: How does the US Constitution separate government power? Among legislative, executive and judicial branches, each able to check the others. Give one check Congress has on the president. It can override a veto by a two-thirds vote in both chambers, or refuse to confirm appointments.
+
+Type: explain
+Q: Compare Bill of Rights and Federalism. What is each one, and what is the key difference between them?
+Model: What is the Bill of Rights? The first ten amendments, ratified in 1791. What does the Tenth Amendment say in effect? Powers not given to the federal government belong to the states or the people.

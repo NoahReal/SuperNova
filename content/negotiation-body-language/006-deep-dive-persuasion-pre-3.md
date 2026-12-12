@@ -81,3 +81,11 @@ Why: They explain compliance. Use ethically.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Deception cues, Voice tone, Power in negotiation, Conflict styles).
 Model: Are there reliable body-language signs of lying? Research finds few reliable cues. How does voice tone affect persuasion? A calm, slower voice conveys confidence. What gives negotiation power? A good alternative, information and time.
+
+Type: explain
+Q: Compare Deception cues and Voice tone. What is each one, and what is the key difference between them?
+Model: Are there reliable body-language signs of lying? Research finds few reliable cues. How does voice tone affect persuasion? A calm, slower voice conveys confidence.
+
+Type: explain
+Q: Compare Power in negotiation and Conflict styles. What is each one, and what is the key difference between them?
+Model: What gives negotiation power? A good alternative, information and time. What are the Thomas-Kilmann conflict styles? Competing, collaborating, compromising, avoiding and accommodating.

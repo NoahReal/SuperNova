@@ -32,45 +32,53 @@ Esports: Pro gaming leagues: League of Legends Worlds, Dota 2's The Internationa
 ## Questions
 
 Type: short
-Q: Which gaming industry fits this description: Kyoto, Mario, Zelda, Pokémon, Switch 2 launched in 2025.
+Q: Kyoto, Mario, Zelda, Pokémon, Switch 2 launched in 2025. Which gaming industry is this?
 A: Nintendo
 Choices: Faker ; Microtransactions and loot boxes
 
 Type: short
-Q: Which gaming industry fits this description: PS2 is the best-selling console ever (about 160 million).
+Q: PS2 is the best-selling console ever (about 160 million). Which gaming industry is this?
 A: Sony PlayStation
 Choices: Rockstar Toronto / Vancouver studios ; BioWare
 
 Type: short
-Q: Which gaming industry fits this description: Bought Activision Blizzard for $69 billion (2023).
+Q: Bought Activision Blizzard for $69 billion (2023). Which gaming industry is this?
 A: Microsoft Xbox
 Choices: BioWare ; Esports
 
 Type: short
-Q: Which gaming industry fits this description: World's largest game company by revenue.
+Q: World's largest game company by revenue. Which gaming industry is this?
 A: Tencent
 Choices: Faker ; Microsoft Xbox
 
 Type: short
-Q: Which gaming industry fits this description: One of the world's biggest studios (Assassin's Creed).
+Q: One of the world's biggest studios (Assassin's Creed). Which gaming industry is this?
 A: Ubisoft Montreal
 Choices: Microsoft Xbox ; Twitch and streaming
 
 Type: short
-Q: Which gaming industry fits this description: Edmonton studio behind Mass Effect and Dragon Age.
+Q: Edmonton studio behind Mass Effect and Dragon Age. Which gaming industry is this?
 A: BioWare
 Choices: The 1983 crash ; Twitch and streaming
 
 Type: short
-Q: Which gaming industry fits this description: Canada is a top game-development country.
+Q: Canada is a top game-development country. Which gaming industry is this?
 A: Rockstar Toronto / Vancouver studios
 Choices: Game genres ; Sony PlayStation
 
 Type: short
-Q: Which gaming industry fits this description: Pro gaming leagues: League of Legends Worlds, Dota 2's The International, CS2 Majors.
+Q: Pro gaming leagues: League of Legends Worlds, Dota 2's The International, CS2 Majors. Which gaming industry is this?
 A: Esports
 Choices: Game genres ; Twitch and streaming
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nintendo, Sony PlayStation, Microsoft Xbox, Tencent).
 Model: Nintendo: Kyoto, Mario, Zelda, Pokémon, Switch 2 launched in 2025. Sony PlayStation: PS2 is the best-selling console ever (about 160 million). Microsoft Xbox: Bought Activision Blizzard for $69 billion (2023).
+
+Type: explain
+Q: Compare Nintendo and Sony PlayStation. What is each one, and what is the key difference between them?
+Model: Nintendo: Kyoto, Mario, Zelda, Pokémon, Switch 2 launched in 2025. Sony PlayStation: PS2 is the best-selling console ever (about 160 million).
+
+Type: explain
+Q: Compare Microsoft Xbox and Tencent. What is each one, and what is the key difference between them?
+Model: Microsoft Xbox: Bought Activision Blizzard for $69 billion (2023). Tencent: World's largest game company by revenue.

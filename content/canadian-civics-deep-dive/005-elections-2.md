@@ -93,3 +93,11 @@ Why: Votes are concentrated unevenly. This happened in 1979 and 2019.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Party status, Leaders' debates, Political finance, By-election).
 Model: How many seats does a party need for official party status in the House? 12 seats. Who organizes federal leaders' debates? The independent Leaders' Debates Commission since 2019. Who can donate federally? Only Canadian citizens and permanent residents, with annual limits.
+
+Type: explain
+Q: Compare Party status and Leaders' debates. What is each one, and what is the key difference between them?
+Model: How many seats does a party need for official party status in the House? 12 seats. Who organizes federal leaders' debates? The independent Leaders' Debates Commission since 2019.
+
+Type: explain
+Q: Compare Political finance and By-election. What is each one, and what is the key difference between them?
+Model: Who can donate federally? Only Canadian citizens and permanent residents, with annual limits. What is a by-election? An election to fill a vacant seat between general elections.

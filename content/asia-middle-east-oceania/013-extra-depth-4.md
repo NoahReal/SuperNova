@@ -81,3 +81,11 @@ Why: It has a high income. Calling it part of Malaysia.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ring of Fire, Mount Fuji, Hong Kong, Taiwan).
 Model: What is the Ring of Fire? A Pacific zone of intense volcanic and earthquake activity. Where is Mount Fuji? On Honshu, Japan. Who governed Hong Kong before 1997? The United Kingdom.
+
+Type: explain
+Q: Compare Ring of Fire and Mount Fuji. What is each one, and what is the key difference between them?
+Model: What is the Ring of Fire? A Pacific zone of intense volcanic and earthquake activity. Where is Mount Fuji? On Honshu, Japan.
+
+Type: explain
+Q: Compare Hong Kong and Taiwan. What is each one, and what is the key difference between them?
+Model: Who governed Hong Kong before 1997? The United Kingdom. What is Taiwan's capital? Taipei.

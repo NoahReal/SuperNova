@@ -117,3 +117,11 @@ Why: Auckland is the largest city. Naming Auckland.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Saudi Arabia, Iran, Iraq, Israel).
 Model: What is the capital of Saudi Arabia? Riyadh. What is the capital of Iran? Tehran. What is the capital of Iraq? Baghdad.
+
+Type: explain
+Q: Compare Saudi Arabia and Iran. What is each one, and what is the key difference between them?
+Model: What is the capital of Saudi Arabia? Riyadh. What is the capital of Iran? Tehran.
+
+Type: explain
+Q: Compare Iraq and Israel. What is each one, and what is the key difference between them?
+Model: What is the capital of Iraq? Baghdad. What city serves as the seat of government of Israel? Jerusalem, though its status is disputed internationally.

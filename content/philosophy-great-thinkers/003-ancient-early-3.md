@@ -91,3 +91,11 @@ Why: Western philosophy moves from ancient to modern. Ordering by era helps see 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Confucius, Laozi, Presocratics, Sophists).
 Model: What is central to Confucian ethics? Cultivating virtues like ren (benevolence) and li (ritual propriety) within social roles. What does Daoism emphasize? Living in harmony with the Dao, the natural way, through simplicity and non-forcing action. What question did the Presocratics pursue? What the basic substance or principle of the universe is.
+
+Type: explain
+Q: Compare Confucius and Laozi. What is each one, and what is the key difference between them?
+Model: What is central to Confucian ethics? Cultivating virtues like ren (benevolence) and li (ritual propriety) within social roles. What does Daoism emphasize? Living in harmony with the Dao, the natural way, through simplicity and non-forcing action.
+
+Type: explain
+Q: Compare Presocratics and Sophists. What is each one, and what is the key difference between them?
+Model: What question did the Presocratics pursue? What the basic substance or principle of the universe is. Who were the Sophists? Travelling teachers of rhetoric who taught persuasion for pay.

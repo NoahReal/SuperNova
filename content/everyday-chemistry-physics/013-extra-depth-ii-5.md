@@ -93,3 +93,11 @@ Why: Work stays equal. Gaining energy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Friction, Inertia, Momentum, Seatbelt).
 Model: What is friction? A force resisting relative motion between surfaces. What is inertia? An object's resistance to changes in motion. What is momentum? Mass times velocity.
+
+Type: explain
+Q: Compare Friction and Inertia. What is each one, and what is the key difference between them?
+Model: What is friction? A force resisting relative motion between surfaces. What is inertia? An object's resistance to changes in motion.
+
+Type: explain
+Q: Compare Momentum and Seatbelt. What is each one, and what is the key difference between them?
+Model: What is momentum? Mass times velocity. Why do seatbelts save lives? They extend stopping time, reducing force.

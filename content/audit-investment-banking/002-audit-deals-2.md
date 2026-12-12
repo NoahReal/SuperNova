@@ -117,3 +117,11 @@ Why: Provides certainty to issuers. Market moves between pricing and sale can ca
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (IPO process, Discounted cash flow, Comparable companies, EV vs equity value).
 Model: How does an IPO work? A company sells shares to the public via underwriters who price and distribute them. What is a DCF valuation? Value equals the present value of forecast free cash flows. How are comps used? Applying peer multiples like EV/EBITDA to value a target.
+
+Type: explain
+Q: Compare IPO process and Discounted cash flow. What is each one, and what is the key difference between them?
+Model: How does an IPO work? A company sells shares to the public via underwriters who price and distribute them. What is a DCF valuation? Value equals the present value of forecast free cash flows.
+
+Type: explain
+Q: Compare Comparable companies and EV vs equity value. What is each one, and what is the key difference between them?
+Model: How are comps used? Applying peer multiples like EV/EBITDA to value a target. What is enterprise value? Equity value plus debt minus cash, the value of the operating business.

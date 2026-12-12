@@ -83,3 +83,11 @@ Why: It raises intrinsic motivation. Confusing it with job enlargement, which on
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Transformational leadership, Situational leadership, Organizational culture, Organizational structure).
 Model: What do transformational leaders do? Inspire followers through vision, stimulation and individual attention to exceed expectations. What does situational leadership propose? Leaders should adapt their style to followers' readiness. What is organizational culture? Shared assumptions, values and norms that guide behaviour in a firm.
+
+Type: explain
+Q: Compare Transformational leadership and Situational leadership. What is each one, and what is the key difference between them?
+Model: What do transformational leaders do? Inspire followers through vision, stimulation and individual attention to exceed expectations. What does situational leadership propose? Leaders should adapt their style to followers' readiness.
+
+Type: explain
+Q: Compare Organizational culture and Organizational structure. What is each one, and what is the key difference between them?
+Model: What is organizational culture? Shared assumptions, values and norms that guide behaviour in a firm. What distinguishes mechanistic from organic structures? Mechanistic is formal and centralized, organic is flexible and decentralized.

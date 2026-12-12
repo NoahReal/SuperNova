@@ -31,40 +31,48 @@ Dana White: Built the UFC into a global brand after 2001.
 ## Questions
 
 Type: short
-Q: Which fighter fits this description: Judo became an Olympic sport in 1964.
+Q: Judo became an Olympic sport in 1964. Which fighter is this?
 A: Jigoro Kano
 Choices: Khabib Nurmagomedov ; Randy Couture
 
 Type: short
-Q: Which fighter fits this description: Greatest judoka ever.
+Q: Greatest judoka ever. Which fighter is this?
 A: Teddy Riner
 Choices: Dustin Poirier ; Valentina Shevchenko
 
 Type: short
-Q: Which fighter fits this description: Muay Thai icon.
+Q: Muay Thai icon. Which fighter is this?
 A: Buakaw Banchamek
 Choices: Anderson Silva ; Joe Louis
 
 Type: short
-Q: Which fighter fits this description: "King of Kickboxing."
+Q: "King of Kickboxing." Which fighter is this?
 A: Rico Verhoeven
 Choices: Gordon Ryan ; Katie Taylor
 
 Type: short
-Q: Which fighter fits this description: "Mr. Perfect."
+Q: "Mr. Perfect." Which fighter is this?
 A: Ernesto Hoost
 Choices: Julio César Chávez ; Jake Paul
 
 Type: short
-Q: Which fighter fits this description: Legendary cornerman.
+Q: Legendary cornerman. Which fighter is this?
 A: Angelo Dundee
 Choices: Joe Frazier ; Demetrious Johnson
 
 Type: short
-Q: Which fighter fits this description: Built the UFC into a global brand after 2001.
+Q: Built the UFC into a global brand after 2001. Which fighter is this?
 A: Dana White
 Choices: Óscar De La Hoya ; Valentina Shevchenko
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jigoro Kano, Teddy Riner, Buakaw Banchamek, Rico Verhoeven).
 Model: Jigoro Kano: Judo became an Olympic sport in 1964. Teddy Riner: Greatest judoka ever. Buakaw Banchamek: Muay Thai icon.
+
+Type: explain
+Q: Compare Jigoro Kano and Teddy Riner. What is each one, and what is the key difference between them?
+Model: Jigoro Kano: Judo became an Olympic sport in 1964. Teddy Riner: Greatest judoka ever.
+
+Type: explain
+Q: Compare Buakaw Banchamek and Rico Verhoeven. What is each one, and what is the key difference between them?
+Model: Buakaw Banchamek: Muay Thai icon. Rico Verhoeven: "King of Kickboxing.".

@@ -117,3 +117,11 @@ Why: Utilization. Price.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bruce, Chernobyl, Fukushima, Solar).
 Model: What is the Bruce Power station? One of the world's largest nuclear plants, in Ontario. What was Chernobyl? The 1986 nuclear disaster in Ukraine. What caused Fukushima? A 2011 earthquake and tsunami damaging reactors.
+
+Type: explain
+Q: Compare Bruce and Chernobyl. What is each one, and what is the key difference between them?
+Model: What is the Bruce Power station? One of the world's largest nuclear plants, in Ontario. What was Chernobyl? The 1986 nuclear disaster in Ukraine.
+
+Type: explain
+Q: Compare Fukushima and Solar. What is each one, and what is the key difference between them?
+Model: What caused Fukushima? A 2011 earthquake and tsunami damaging reactors. What limits solar power? Intermittency and storage needs.

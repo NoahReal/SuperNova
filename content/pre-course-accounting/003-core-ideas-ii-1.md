@@ -94,3 +94,11 @@ Why: It shows financial position. Reading it as a period measure.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Accounting equation, Accrual accounting, Matching principle, Depreciation).
 Model: What is the accounting equation? Assets equal liabilities plus equity. What does accrual accounting do? Records revenue when earned and expenses when incurred, not when cash moves. What is the matching principle? Expenses are recorded in the same period as the revenues they helped earn.
+
+Type: explain
+Q: Compare Accounting equation and Accrual accounting. What is each one, and what is the key difference between them?
+Model: What is the accounting equation? Assets equal liabilities plus equity. What does accrual accounting do? Records revenue when earned and expenses when incurred, not when cash moves.
+
+Type: explain
+Q: Compare Matching principle and Depreciation. What is each one, and what is the key difference between them?
+Model: What is the matching principle? Expenses are recorded in the same period as the revenues they helped earn. What does depreciation do? It spreads the cost of a long-lived asset over its useful life.

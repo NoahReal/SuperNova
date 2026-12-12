@@ -117,3 +117,11 @@ Why: Standard requests and responses. Changing an API breaks clients.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cybersecurity phishing, Two-factor authentication (deep dive), Data privacy, Automation and jobs).
 Model: What is phishing? Deceptive messages tricking people into revealing credentials. Why is 2FA safer? A second proof, like a code or key, stops attackers who stole a password. What is data minimization? Collecting only the data needed for a purpose.
+
+Type: explain
+Q: Compare Cybersecurity phishing and Two-factor authentication (deep dive). What is each one, and what is the key difference between them?
+Model: What is phishing? Deceptive messages tricking people into revealing credentials. Why is 2FA safer? A second proof, like a code or key, stops attackers who stole a password.
+
+Type: explain
+Q: Compare Data privacy and Automation and jobs. What is each one, and what is the key difference between them?
+Model: What is data minimization? Collecting only the data needed for a purpose. How does automation affect jobs? It replaces some tasks, creates new roles and raises productivity unevenly.

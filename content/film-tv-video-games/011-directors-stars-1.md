@@ -32,45 +32,53 @@ James Cameron: Canadian; Titanic, Avatar, Terminator.
 ## Questions
 
 Type: short
-Q: Which directors & star fits this description: Psycho, Vertigo, Rear Window, "Master of Suspense."
+Q: Psycho, Vertigo, Rear Window, "Master of Suspense." Which director or star is this?
 A: Alfred Hitchcock
 Choices: Akira Kurosawa ; David Cronenberg
 
 Type: short
-Q: Which directors & star fits this description: 2001, The Shining, Dr. Strangelove.
+Q: 2001, The Shining, Dr. Strangelove. Which director or star is this?
 A: Stanley Kubrick
 Choices: Marilyn Monroe ; Steven Spielberg
 
 Type: short
-Q: Which directors & star fits this description: Seven Samurai, Rashomon.
+Q: Seven Samurai, Rashomon. Which director or star is this?
 A: Akira Kurosawa
 Choices: Greta Gerwig ; Stanley Kubrick
 
 Type: short
-Q: Which directors & star fits this description: Highest-grossing director career, Jaws, E.T., Schindler's List.
+Q: Highest-grossing director career, Jaws, E.T., Schindler's List. Which director or star is this?
 A: Steven Spielberg
 Choices: Katharine Hepburn ; Daniel Day-Lewis
 
 Type: short
-Q: Which directors & star fits this description: Taxi Driver, Goodfellas, The Departed.
+Q: Taxi Driver, Goodfellas, The Departed. Which director or star is this?
 A: Martin Scorsese
 Choices: Keanu Reeves ; Quentin Tarantino
 
 Type: short
-Q: Which directors & star fits this description: The Dark Knight, Inception, Oppenheimer.
+Q: The Dark Knight, Inception, Oppenheimer. Which director or star is this?
 A: Christopher Nolan
 Choices: Marilyn Monroe ; Meryl Streep
 
 Type: short
-Q: Which directors & star fits this description: Pulp Fiction, Kill Bill.
+Q: Pulp Fiction, Kill Bill. Which director or star is this?
 A: Quentin Tarantino
 Choices: Leonardo DiCaprio ; Denis Villeneuve
 
 Type: short
-Q: Which directors & star fits this description: Canadian, Titanic, Avatar, Terminator.
+Q: Canadian, Titanic, Avatar, Terminator. Which director or star is this?
 A: James Cameron
 Choices: Meryl Streep ; Christopher Nolan
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alfred Hitchcock, Stanley Kubrick, Akira Kurosawa, Steven Spielberg).
 Model: Alfred Hitchcock: Psycho, Vertigo, Rear Window, "Master of Suspense.". Stanley Kubrick: 2001, The Shining, Dr. Strangelove. Akira Kurosawa: Seven Samurai, Rashomon.
+
+Type: explain
+Q: Compare Alfred Hitchcock and Stanley Kubrick. What is each one, and what is the key difference between them?
+Model: Alfred Hitchcock: Psycho, Vertigo, Rear Window, "Master of Suspense.". Stanley Kubrick: 2001, The Shining, Dr. Strangelove.
+
+Type: explain
+Q: Compare Akira Kurosawa and Steven Spielberg. What is each one, and what is the key difference between them?
+Model: Akira Kurosawa: Seven Samurai, Rashomon. Steven Spielberg: Highest-grossing director career, Jaws, E.T., Schindler's List.

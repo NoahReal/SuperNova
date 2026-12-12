@@ -80,3 +80,11 @@ Why: Team effectiveness topics. Treating any group as a team.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (What OB studies, Personality traits, Attribution, Motivation).
 Model: What does organizational behaviour study? How individuals, groups and structure affect behaviour inside organizations. What are the Big Five? Openness, conscientiousness, extraversion, agreeableness and neuroticism. What is the fundamental attribution error? Overweighting personality and underweighting situation when explaining others' behaviour.
+
+Type: explain
+Q: Compare What OB studies and Personality traits. What is each one, and what is the key difference between them?
+Model: What does organizational behaviour study? How individuals, groups and structure affect behaviour inside organizations. What are the Big Five? Openness, conscientiousness, extraversion, agreeableness and neuroticism.
+
+Type: explain
+Q: Compare Attribution and Motivation. What is each one, and what is the key difference between them?
+Model: What is the fundamental attribution error? Overweighting personality and underweighting situation when explaining others' behaviour. What does motivation consist of? Direction, intensity and persistence of effort.

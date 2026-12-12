@@ -45,55 +45,63 @@ Wallonia: French-speaking southern Belgium.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Treeless grassland of Ukraine and southern Russia.
+Q: Treeless grassland of Ukraine and southern Russia. Which natural wonder or landmark is this?
 A: Steppe
 Choices: Faroe Islands ; Arctic Ocean (Europe)
 
 Type: short
-Q: Which nature & landmark fits this description: Northern coniferous forest of Scandinavia, Finland and Russia.
+Q: Northern coniferous forest of Scandinavia, Finland and Russia. Which natural wonder or landmark is this?
 A: Taiga (Europe)
 Choices: Douro ; Meseta Central
 
 Type: short
-Q: Which nature & landmark fits this description: Treeless Arctic zone of Lapland and northern Russia.
+Q: Treeless Arctic zone of Lapland and northern Russia. Which natural wonder or landmark is this?
 A: Tundra (Europe)
 Choices: Carpathian Mountains ; Hagia Sophia
 
 Type: short
-Q: Which nature & landmark fits this description: Belgium, the Netherlands and Luxembourg.
+Q: Belgium, the Netherlands and Luxembourg. Which natural wonder or landmark is this?
 A: Low Countries
 Choices: Iberia ; Louvre
 
 Type: short
-Q: Which nature & landmark fits this description: Economic union of Belgium, the Netherlands and Luxembourg.
+Q: Economic union of Belgium, the Netherlands and Luxembourg. Which natural wonder or landmark is this?
 A: Benelux
 Choices: Norwegian fjords ; Guadalquivir
 
 Type: short
-Q: Which nature & landmark fits this description: Spain, Portugal, Andorra and Gibraltar.
+Q: Spain, Portugal, Andorra and Gibraltar. Which natural wonder or landmark is this?
 A: Iberia
 Choices: Mid-Atlantic Ridge ; Giant's Causeway
 
 Type: short
-Q: Which nature & landmark fits this description: Mediterranean coast from Nice to Genoa.
+Q: Mediterranean coast from Nice to Genoa. Which natural wonder or landmark is this?
 A: Riviera
 Choices: Pindus Mountains ; Sea of Azov
 
 Type: short
-Q: Which nature & landmark fits this description: Germany's former coal and steel heartland.
+Q: Germany's former coal and steel heartland. Which natural wonder or landmark is this?
 A: Ruhr
 Choices: Ebro ; Riviera
 
 Type: short
-Q: Which nature & landmark fits this description: Region with its own ancient language, Euskara.
+Q: Region with its own ancient language, Euskara. Which natural wonder or landmark is this?
 A: Basque Country
 Choices: Don ; Oder
 
 Type: short
-Q: Which nature & landmark fits this description: Dutch-speaking northern Belgium.
+Q: Dutch-speaking northern Belgium. Which natural wonder or landmark is this?
 A: Flanders
 Choices: Pompeii ; Brittany
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Steppe, Taiga (Europe), Tundra (Europe), Lapland).
 Model: Steppe: Treeless grassland of Ukraine and southern Russia. Taiga (Europe): Northern coniferous forest of Scandinavia, Finland and Russia. Tundra (Europe): Treeless Arctic zone of Lapland and northern Russia.
+
+Type: explain
+Q: Compare Steppe and Taiga (Europe). What is each one, and what is the key difference between them?
+Model: Steppe: Treeless grassland of Ukraine and southern Russia. Taiga (Europe): Northern coniferous forest of Scandinavia, Finland and Russia.
+
+Type: explain
+Q: Compare Tundra (Europe) and Lapland. What is each one, and what is the key difference between them?
+Model: Tundra (Europe): Treeless Arctic zone of Lapland and northern Russia. Lapland: Arctic region of Norway, Sweden, Finland and Russia, homeland of the Sámi.

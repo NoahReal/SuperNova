@@ -117,3 +117,11 @@ Why: Gender often has no logic. Learn nouns with articles.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Italian greeting, Italian double vowels, Italian passato prossimo, Italian gesture).
 Model: What does ciao mean? Hello and goodbye, informal. How are Italian vowels pronounced? Each is pronounced clearly, with no diphthong reduction. What is the passato prossimo? The compound past tense, like ho mangiato.
+
+Type: explain
+Q: Compare Italian greeting and Italian double vowels. What is each one, and what is the key difference between them?
+Model: What does ciao mean? Hello and goodbye, informal. How are Italian vowels pronounced? Each is pronounced clearly, with no diphthong reduction.
+
+Type: explain
+Q: Compare Italian passato prossimo and Italian gesture. What is each one, and what is the key difference between them?
+Model: What is the passato prossimo? The compound past tense, like ho mangiato. Why are gestures important in Italian? They add emphasis and meaning to speech.

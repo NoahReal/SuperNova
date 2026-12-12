@@ -94,3 +94,16 @@ Why: The Napoleonic Code influenced many legal systems. His wars cost millions o
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alexander the Great (deep dive), Julius Caesar (deep dive), Genghis Khan (deep dive), Joan of Arc (deep dive)).
 Model: Who was Alexander the Great? The Macedonian king who conquered the Persian Empire and reached India before dying at 32 in 323 BC. Who was Julius Caesar? A Roman general and dictator whose crossing of the Rubicon in 49 BC started a civil war, assassinated in 44 BC. Who was Genghis Khan? The founder of the Mongol Empire, unified the tribes in 1206.
+
+Type: explain
+Q: Compare Alexander the Great (deep dive) and Julius Caesar (deep dive). What is each one, and what is the key difference between them?
+Model: Who was Alexander the Great? The Macedonian king who conquered the Persian Empire and reached India before dying at 32 in 323 BC. Who was Julius Caesar? A Roman general and dictator whose crossing of the Rubicon in 49 BC started a civil war, assassinated in 44 BC.
+
+Type: explain
+Q: Compare Genghis Khan (deep dive) and Joan of Arc (deep dive). What is each one, and what is the key difference between them?
+Model: Who was Genghis Khan? The founder of the Mongol Empire, unified the tribes in 1206. Who was Joan of Arc? A French peasant girl who led armies in the Hundred Years' War and was burned at the stake in 1431.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Genghis Khan (deep dive) ; Joan of Arc (deep dive) ; Elizabeth I (deep dive) ; Napoleon (deep dive)
+Why: Genghis Khan (deep dive): 1206. Joan of Arc (deep dive): 1431. Elizabeth I (deep dive): 1558. Napoleon (deep dive): 1815.

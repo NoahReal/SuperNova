@@ -106,3 +106,11 @@ Why: Choice depends on demand and competition. Using penetration pricing without
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marketing concept, STP, Segmentation bases, Positioning).
 Model: What is the marketing concept? Achieving organizational goals by understanding and satisfying customer needs better than competitors. What do segmentation, targeting and positioning involve? Divide the market into groups, choose which to serve and define a distinctive place in customers' minds. What are the main bases for segmenting consumer markets? Demographic, geographic, psychographic and behavioural.
+
+Type: explain
+Q: Compare Marketing concept and STP. What is each one, and what is the key difference between them?
+Model: What is the marketing concept? Achieving organizational goals by understanding and satisfying customer needs better than competitors. What do segmentation, targeting and positioning involve? Divide the market into groups, choose which to serve and define a distinctive place in customers' minds.
+
+Type: explain
+Q: Compare Segmentation bases and Positioning. What is each one, and what is the key difference between them?
+Model: What are the main bases for segmenting consumer markets? Demographic, geographic, psychographic and behavioural. What is a positioning statement? A concise description of how a brand serves a target market and how it differs from competitors.

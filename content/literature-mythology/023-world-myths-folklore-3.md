@@ -29,35 +29,43 @@ Tooth Fairy, Santa Claus: Santa evolved from Saint Nicholas and Dutch Sinterklaa
 ## Questions
 
 Type: short
-Q: Which world myths & folklore fits this description: Cannibal spirit of winter hunger.
+Q: Cannibal spirit of winter hunger. Which world myth or folklore is this?
 A: The Wendigo
 Choices: Sun Wukong (Monkey King) ; Cú Chulainn
 
 Type: short
-Q: Which world myths & folklore fits this description: Ape-like creature of the forest, name from Halkomelem.
+Q: Ape-like creature of the forest, name from Halkomelem. Which world myth or folklore is this?
 A: Bigfoot / Sasquatch
 Choices: Quetzalcoatl ; Sky Woman
 
 Type: short
-Q: Which world myths & folklore fits this description: Legendary lake creature.
+Q: Legendary lake creature. Which world myth or folklore is this?
 A: Loch Ness Monster
 Choices: Tooth Fairy, Santa Claus ; Golem
 
 Type: short
-Q: Which world myths & folklore fits this description: Undead blood-drinkers and shape-shifters.
+Q: Undead blood-drinkers and shape-shifters. Which world myth or folklore is this?
 A: Vampires and werewolves
 Choices: Nanabozho ; Tooth Fairy, Santa Claus
 
 Type: short
-Q: Which world myths & folklore fits this description: Clay figure brought to life to protect Prague's Jews.
+Q: Clay figure brought to life to protect Prague's Jews. Which world myth or folklore is this?
 A: Golem
 Choices: Ramayana ; Nanabozho
 
 Type: short
-Q: Which world myths & folklore fits this description: Santa evolved from Saint Nicholas and Dutch Sinterklaas.
+Q: Santa evolved from Saint Nicholas and Dutch Sinterklaas. Which world myth or folklore is this?
 A: Tooth Fairy, Santa Claus
 Choices: Raven ; Sun Wukong (Monkey King)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Wendigo, Bigfoot / Sasquatch, Loch Ness Monster, Vampires and werewolves).
 Model: The Wendigo: Cannibal spirit of winter hunger. Bigfoot / Sasquatch: Ape-like creature of the forest, name from Halkomelem. Loch Ness Monster: Legendary lake creature.
+
+Type: explain
+Q: Compare The Wendigo and Bigfoot / Sasquatch. What is each one, and what is the key difference between them?
+Model: The Wendigo: Cannibal spirit of winter hunger. Bigfoot / Sasquatch: Ape-like creature of the forest, name from Halkomelem.
+
+Type: explain
+Q: Compare Loch Ness Monster and Vampires and werewolves. What is each one, and what is the key difference between them?
+Model: Loch Ness Monster: Legendary lake creature. Vampires and werewolves: Undead blood-drinkers and shape-shifters.

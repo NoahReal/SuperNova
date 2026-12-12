@@ -119,3 +119,11 @@ Why: The speaker carries the message. Reading slides aloud.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rule of three, Storytelling, Business writing, Email).
 Model: Why use groups of three? They feel complete and memorable. How does story help writing? It makes ideas concrete and memorable. What marks effective business writing? Clear purpose, concise structure and a stated action.
+
+Type: explain
+Q: Compare Rule of three and Storytelling. What is each one, and what is the key difference between them?
+Model: Why use groups of three? They feel complete and memorable. How does story help writing? It makes ideas concrete and memorable.
+
+Type: explain
+Q: Compare Business writing and Email. What is each one, and what is the key difference between them?
+Model: What marks effective business writing? Clear purpose, concise structure and a stated action. What belongs in a professional email? A clear subject, brief message and any needed action.

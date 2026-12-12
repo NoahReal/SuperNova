@@ -43,10 +43,20 @@ def explain_from(sections, answer):
     best, score = None, 0
     for s in sections:
         for p in s['p']:
+            if p.startswith('In this lesson:'): continue
             pl = p.lower(); sc = sum(1 for w in words if w in pl)
             if sc > score: best, score = (s['h'], p), sc
     return best
 
+# countries by name, so a question whose answer is a country can show its flag after you answer
+COUNTRY = {}
+try:
+    for x in json.load(open(os.path.join(ROOT, 'tools', 'countries.json'))):
+        if x.get('unMember') or x['cca2'] in ('VA', 'PS', 'XK', 'TW'):
+            for n in [x['name']['common'], x['name']['official']] + x.get('altSpellings', [])[1:]:
+                if len(n) > 3: COUNTRY[n.lower()] = x['cca2'].lower()
+    COUNTRY.update({'usa': 'us', 'united states of america': 'us', 'uk': 'gb', 'britain': 'gb', 'great britain': 'gb', 'england': 'gb', 'turkey': 'tr', 'ivory coast': 'ci', 'czech republic': 'cz', 'burma': 'mm', 'holland': 'nl', 'south korea': 'kr', 'north korea': 'kp', 'dr congo': 'cd', 'russia': 'ru'})
+except Exception: pass
 FLAGS = json.load(open(os.path.join(ROOT, 'data', 'flags.json'))) if os.path.exists(os.path.join(ROOT, 'data', 'flags.json')) else {}
 covers = json.load(open(os.path.join(IMG, 'covers.json'))) if os.path.exists(os.path.join(IMG, 'covers.json')) else {}
 # generators the maths engine knows (js/maths.js); a lesson may only use these
@@ -102,6 +112,8 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
                 if not item['a']: errors.append(f'{name}: question {i+1} has no answer')
                 item['accept'] = [x.strip() for x in q.get('also', '').split(';') if x.strip()]
                 item['choices'] = [x.strip() for x in q.get('choices', '').split(';') if x.strip()]
+            cc = COUNTRY.get(re.sub(r'\s*\(.*?\)|[.]$', '', str(q.get('a', ''))).strip().lower())
+            if cc and q.get('type', 'short') != 'explain': item['acc'] = cc
             for k in ('flag', 'map'):                       # a flag image or a highlighted map shown with the question
                 if q.get(k): item[k] = q[k].strip()
             if item.get('flag') and item['flag'] not in FLAGS: errors.append(f'{name}: no flag image for "{item["flag"]}"')
@@ -137,6 +149,11 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
     rank = {'basic': 0, 'moderate': 1, 'advanced': 2}
     for a, b in zip(lessons, lessons[1:]):
         if rank[b['level']] < rank[a['level']]: errors.append(f'{cid}: lesson {b["id"]} is {b["level"]} but comes after {a["id"]} ({a["level"]}); levels must run basic, moderate, advanced')
+    if course.get('imported'):                                  # past Basic, answer from memory: no multiple-choice fallback
+        for l in lessons:
+            if l['level'] != 'basic':
+                for q in l['questions']:
+                    if q.get('choices'): q['choices'] = []
     for l in lessons:
         l['leads'] = [m['id'] for m in lessons if l['id'] in m['pre']]
     course['lessons'] = lessons

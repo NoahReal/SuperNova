@@ -33,45 +33,53 @@ Metallica: Biggest metal band.
 ## Questions
 
 Type: short
-Q: Which music artist fits this description: "King of Pop", Thriller is the best-selling album ever.
+Q: "King of Pop", Thriller is the best-selling album ever. Which music artist is this?
 A: Michael Jackson
 Choices: Bruno Mars ; Madonna
 
 Type: short
-Q: Which music artist fits this description: "Queen of Pop", constant reinvention.
+Q: "Queen of Pop", constant reinvention. Which music artist is this?
 A: Madonna
 Choices: The Beatles ; Adele
 
 Type: short
-Q: Which music artist fits this description: Purple Rain, multi-instrumental genius.
+Q: Purple Rain, multi-instrumental genius. Which music artist is this?
 A: Prince
 Choices: Oasis ; Bruce Springsteen
 
 Type: short
-Q: Which music artist fits this description: "The Boss", Born to Run, Born in the U.S.A.
+Q: "The Boss", Born to Run, Born in the U.S.A. Which music artist is this?
 A: Bruce Springsteen
 Choices: Kanye West (Ye) ; Ed Sheeran
 
 Type: short
-Q: Which music artist fits this description: "I Will Always Love You."
+Q: "I Will Always Love You." Which music artist is this?
 A: Whitney Houston
 Choices: Drake ; Neil Young
 
 Type: short
-Q: Which music artist fits this description: Bono, The Joshua Tree.
+Q: Bono, The Joshua Tree. Which music artist is this?
 A: U2
 Choices: Leonard Cohen ; Oscar Peterson
 
 Type: short
-Q: Which music artist fits this description: Back in Black.
+Q: Back in Black. Which music artist is this?
 A: AC/DC
 Choices: Taylor Swift ; Fleetwood Mac
 
 Type: short
-Q: Which music artist fits this description: Biggest metal band.
+Q: Biggest metal band. Which music artist is this?
 A: Metallica
 Choices: Michael Jackson ; Frank Sinatra
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Michael Jackson, Madonna, Prince, Bruce Springsteen).
 Model: Michael Jackson: "King of Pop", Thriller is the best-selling album ever. Madonna: "Queen of Pop", constant reinvention. Prince: Purple Rain, multi-instrumental genius.
+
+Type: explain
+Q: Compare Michael Jackson and Madonna. What is each one, and what is the key difference between them?
+Model: Michael Jackson: "King of Pop", Thriller is the best-selling album ever. Madonna: "Queen of Pop", constant reinvention.
+
+Type: explain
+Q: Compare Prince and Bruce Springsteen. What is each one, and what is the key difference between them?
+Model: Prince: Purple Rain, multi-instrumental genius. Bruce Springsteen: "The Boss", Born to Run, Born in the U.S.A.

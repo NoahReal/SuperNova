@@ -117,3 +117,11 @@ Why: Euro membership removed devaluation. Output fell about a quarter.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Russia Europe, Danube (deep dive), Scandinavian geography, Italy's north-south gap).
 Model: Why is Russia treated as European and Asian? Its population lives mostly west of the Urals but it spans to the Pacific. Why is the Danube special? It flows through ten countries, more than any river, from Germany to the Black Sea. How does Norway's coast differ from Denmark's? Norway has deep fjords and mountains, Denmark is flat and low.
+
+Type: explain
+Q: Compare Russia Europe and Danube (deep dive). What is each one, and what is the key difference between them?
+Model: Why is Russia treated as European and Asian? Its population lives mostly west of the Urals but it spans to the Pacific. Why is the Danube special? It flows through ten countries, more than any river, from Germany to the Black Sea.
+
+Type: explain
+Q: Compare Scandinavian geography and Italy's north-south gap. What is each one, and what is the key difference between them?
+Model: How does Norway's coast differ from Denmark's? Norway has deep fjords and mountains, Denmark is flat and low. Why is northern Italy richer than the south? Industrial development, institutions and infrastructure differ historically.

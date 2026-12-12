@@ -117,3 +117,11 @@ Why: Core numbers. Mixing with native counting.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Japanese yes no, Japanese please, Japanese water, Japanese I).
 Model: How do you say yes and no in Japanese? Hai (はい) and iie (いいえ). How do you say please when asking in Japanese? Onegaishimasu (お願いします). How do you say water in Japanese? Mizu (水).
+
+Type: explain
+Q: Compare Japanese yes no and Japanese please. What is each one, and what is the key difference between them?
+Model: How do you say yes and no in Japanese? Hai (はい) and iie (いいえ). How do you say please when asking in Japanese? Onegaishimasu (お願いします).
+
+Type: explain
+Q: Compare Japanese water and Japanese I. What is each one, and what is the key difference between them?
+Model: How do you say water in Japanese? Mizu (水). How do you say I in Japanese? Watashi (私).

@@ -116,3 +116,11 @@ Why: Example: Do not instead of don't. Use them in conversation to sound natural
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Regarding vs about, Sufficient vs enough, Require vs need, Demonstrate vs show).
 Model: What is the formal word for about? Regarding. What is the formal word for enough? Sufficient. What is the formal word for need? Require.
+
+Type: explain
+Q: Compare Regarding vs about and Sufficient vs enough. What is each one, and what is the key difference between them?
+Model: What is the formal word for about? Regarding. What is the formal word for enough? Sufficient.
+
+Type: explain
+Q: Compare Require vs need and Demonstrate vs show. What is each one, and what is the key difference between them?
+Model: What is the formal word for need? Require. What is the formal word for show? Demonstrate.

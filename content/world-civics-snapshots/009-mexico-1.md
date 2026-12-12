@@ -55,3 +55,7 @@ Why: Mix of direct and proportional seats. Both are elected.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mexico system, Mexico term limit, Mexican Congress).
 Model: How is Mexico governed? A federal presidential republic with 31 states and Mexico City. How long is the Mexican president's term? Six years with no re-election. What are the two houses of Mexico's Congress? The Chamber of Deputies and the Senate.
+
+Type: explain
+Q: Compare Mexico system and Mexico term limit. What is each one, and what is the key difference between them?
+Model: How is Mexico governed? A federal presidential republic with 31 states and Mexico City. How long is the Mexican president's term? Six years with no re-election.

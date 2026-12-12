@@ -105,3 +105,11 @@ Why: Urgency and imitation exploit trust. Technical filters miss targeted attack
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Microservices, CI/CD, Containers, Git branching).
 Model: What is the trade-off of microservices? Independent deployable services scale teams but add network and operational complexity. What is CI/CD? Automated build, test and deployment on each change. What do containers provide? Lightweight packaged environments that run the same everywhere.
+
+Type: explain
+Q: Compare Microservices and CI/CD. What is each one, and what is the key difference between them?
+Model: What is the trade-off of microservices? Independent deployable services scale teams but add network and operational complexity. What is CI/CD? Automated build, test and deployment on each change.
+
+Type: explain
+Q: Compare Containers and Git branching. What is each one, and what is the key difference between them?
+Model: What do containers provide? Lightweight packaged environments that run the same everywhere. Why use branches in Git? They let work proceed in parallel and merge later.

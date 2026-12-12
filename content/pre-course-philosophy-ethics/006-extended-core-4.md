@@ -120,3 +120,11 @@ Why: It contrasts rule and outcome thinking. Treating it as a real policy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Social contract, Hobbes, Locke, Rawls).
 Model: What is the social contract? The idea that legitimate government rests on agreement among people. What did Hobbes think of the state of nature? It would be a war of all against all, so strong authority is needed. What did Locke say about natural rights? People have rights to life, liberty and property that governments must respect.
+
+Type: explain
+Q: Compare Social contract and Hobbes. What is each one, and what is the key difference between them?
+Model: What is the social contract? The idea that legitimate government rests on agreement among people. What did Hobbes think of the state of nature? It would be a war of all against all, so strong authority is needed.
+
+Type: explain
+Q: Compare Locke and Rawls. What is each one, and what is the key difference between them?
+Model: What did Locke say about natural rights? People have rights to life, liberty and property that governments must respect. What is Rawls's veil of ignorance? Choosing principles of justice without knowing your place in society.

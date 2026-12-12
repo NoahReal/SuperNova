@@ -119,3 +119,11 @@ Why: It is part of respiration. Saying it makes most ATP directly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lysosome, Chloroplast, Osmosis, Diffusion).
 Model: What do lysosomes do? Break down waste and worn parts with enzymes. What do chloroplasts do? Carry out photosynthesis in plant cells. What is osmosis? Water moving across a membrane toward higher solute concentration.
+
+Type: explain
+Q: Compare Lysosome and Chloroplast. What is each one, and what is the key difference between them?
+Model: What do lysosomes do? Break down waste and worn parts with enzymes. What do chloroplasts do? Carry out photosynthesis in plant cells.
+
+Type: explain
+Q: Compare Osmosis and Diffusion. What is each one, and what is the key difference between them?
+Model: What is osmosis? Water moving across a membrane toward higher solute concentration. What is diffusion? Movement from high to low concentration.

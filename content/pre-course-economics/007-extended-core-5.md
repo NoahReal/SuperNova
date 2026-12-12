@@ -119,3 +119,11 @@ Why: It was used after 2008. Calling it printing cash for citizens.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inflation causes, Cost-push, Deflation, Money).
 Model: What is demand-pull inflation? Prices rise because total demand exceeds supply. What is cost-push inflation? Prices rise because input costs rise. Why is deflation a concern? Falling prices can delay spending and increase real debt burdens.
+
+Type: explain
+Q: Compare Inflation causes and Cost-push. What is each one, and what is the key difference between them?
+Model: What is demand-pull inflation? Prices rise because total demand exceeds supply. What is cost-push inflation? Prices rise because input costs rise.
+
+Type: explain
+Q: Compare Deflation and Money. What is each one, and what is the key difference between them?
+Model: Why is deflation a concern? Falling prices can delay spending and increase real debt burdens. What are the functions of money? Medium of exchange, unit of account and store of value.

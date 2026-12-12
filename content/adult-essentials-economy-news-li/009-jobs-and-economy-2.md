@@ -105,3 +105,11 @@ Why: Shortages push prices up. Supply can rise in response over time.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Business cycle, Stagflation, Gig economy, Labour market tightness).
 Model: What are the stages of the business cycle? Expansion, peak, contraction and trough. What is stagflation? High inflation combined with weak growth and high unemployment. What is the gig economy? Short-term or freelance work arranged through platforms.
+
+Type: explain
+Q: Compare Business cycle and Stagflation. What is each one, and what is the key difference between them?
+Model: What are the stages of the business cycle? Expansion, peak, contraction and trough. What is stagflation? High inflation combined with weak growth and high unemployment.
+
+Type: explain
+Q: Compare Gig economy and Labour market tightness. What is each one, and what is the key difference between them?
+Model: What is the gig economy? Short-term or freelance work arranged through platforms. What does a tight labour market mean? Many job openings relative to job seekers.

@@ -97,3 +97,11 @@ Why: Singapore sits on an island, on a coast, with a big skyline and as a nation
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Luang Prabang, Yangon, Mandalay, Singapore).
 Model: Where is Luang Prabang, and what is it best known for? Laos. A Buddhist town of monks collecting alms. Where is Yangon, and what is it best known for? Myanmar. The Shwedagon Pagoda glowing in gold. Where is Mandalay, and what is it best known for? Myanmar. A royal city with a palace and U Bein Bridge.
+
+Type: explain
+Q: Compare Luang Prabang and Yangon. What is each one, and what is the key difference between them?
+Model: Where is Luang Prabang, and what is it best known for? Laos. A Buddhist town of monks collecting alms. Where is Yangon, and what is it best known for? Myanmar. The Shwedagon Pagoda glowing in gold.
+
+Type: explain
+Q: Compare Mandalay and Singapore. What is each one, and what is the key difference between them?
+Model: Where is Mandalay, and what is it best known for? Myanmar. A royal city with a palace and U Bein Bridge. Where is Singapore, and what is it best known for? Singapore. A city-state with Marina Bay Sands and a major port.

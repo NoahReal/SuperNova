@@ -67,3 +67,11 @@ Choices: Force equals mass times acceleration (F = ma). ; Approximately 300,000 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (States of matter (core), Atoms, Atomic number (core), Isotopes).
 Model: Explain: States of matter. Solid, liquid, gas, and plasma (plus condensates like Bose–Einstein at ultra-low temperatures). Explain: Atoms. Made of protons (positive) and neutrons (neutral) in the nucleus, orbited by electrons (negative). Explain: Atomic number. Equals the number of protons in an atom's nucleus and defines the chemical element.
+
+Type: explain
+Q: Compare States of matter (core) and Atoms. What is each one, and what is the key difference between them?
+Model: Explain: States of matter. Solid, liquid, gas, and plasma (plus condensates like Bose–Einstein at ultra-low temperatures). Explain: Atoms. Made of protons (positive) and neutrons (neutral) in the nucleus, orbited by electrons (negative).
+
+Type: explain
+Q: Compare Atomic number (core) and Isotopes. What is each one, and what is the key difference between them?
+Model: Explain: Atomic number. Equals the number of protons in an atom's nucleus and defines the chemical element. Explain: Isotopes. Variants of the same element with different numbers of neutrons.

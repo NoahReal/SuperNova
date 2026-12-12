@@ -32,45 +32,53 @@ Burden of rejoinder: The duty to respond once the other side has made a reasonab
 ## Questions
 
 Type: short
-Q: Which item fits this description: The statement or proposition that a debate is about
+Q: The statement or proposition that a debate is about. Which thing is this?
 A: Resolution
 Choices: Affirmative ; Dropped argument
 
 Type: short
-Q: Which item fits this description: The statement to be debated in parliamentary formats
+Q: The statement to be debated in parliamentary formats. Which thing is this?
 A: Motion
 Choices: Public Forum debate ; Disadvantage
 
 Type: short
-Q: Which item fits this description: The side that supports the resolution
+Q: The side that supports the resolution. Which thing is this?
 A: Affirmative
 Choices: Dialectic ; Negative
 
 Type: short
-Q: Which item fits this description: Policy, Lincoln-Douglas, Public Forum
+Q: Policy, Lincoln-Douglas, Public Forum. Which thing is this?
 A: Negative
 Choices: Extension ; Dropped argument
 
 Type: short
-Q: Which item fits this description: The side that supports the motion
+Q: The side that supports the motion. Which thing is this?
 A: Proposition (Government)
 Choices: British Parliamentary (BP) ; Value criterion
 
 Type: short
-Q: Which item fits this description: The side that opposes the motion
+Q: The side that opposes the motion. Which thing is this?
 A: Opposition
 Choices: Break ; Topicality
 
 Type: short
-Q: Which item fits this description: The duty of a side to prove its case
+Q: The duty of a side to prove its case. Which thing is this?
 A: Burden of proof
 Choices: Judge paradigm ; Break
 
 Type: short
-Q: Which item fits this description: The duty to respond once the other side has made a reasonable argument
+Q: The duty to respond once the other side has made a reasonable argument. Which thing is this?
 A: Burden of rejoinder
 Choices: Steelmanning ; Burden of proof
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Resolution, Motion, Affirmative, Negative).
 Model: Resolution: The statement or proposition that a debate is about. Motion: The statement to be debated in parliamentary formats. Affirmative: The side that supports the resolution.
+
+Type: explain
+Q: Compare Resolution and Motion. What is each one, and what is the key difference between them?
+Model: Resolution: The statement or proposition that a debate is about. Motion: The statement to be debated in parliamentary formats.
+
+Type: explain
+Q: Compare Affirmative and Negative. What is each one, and what is the key difference between them?
+Model: Affirmative: The side that supports the resolution. Negative: Policy, Lincoln-Douglas, Public Forum.

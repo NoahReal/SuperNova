@@ -97,3 +97,11 @@ Why: Baghdad sits on a river, with a historic old town and as a national capital
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kuwait City, Manama, Muscat, Baghdad).
 Model: Where is Kuwait City, and what is it best known for? Kuwait. The Kuwait Towers on the Gulf. Where is Manama, and what is it best known for? Bahrain. A pearl-diving past and the capital of an island nation. Where is Muscat, and what is it best known for? Oman. A white-walled port capital between mountains and sea.
+
+Type: explain
+Q: Compare Kuwait City and Manama. What is each one, and what is the key difference between them?
+Model: Where is Kuwait City, and what is it best known for? Kuwait. The Kuwait Towers on the Gulf. Where is Manama, and what is it best known for? Bahrain. A pearl-diving past and the capital of an island nation.
+
+Type: explain
+Q: Compare Muscat and Baghdad. What is each one, and what is the key difference between them?
+Model: Where is Muscat, and what is it best known for? Oman. A white-walled port capital between mountains and sea. Where is Baghdad, and what is it best known for? Iraq. The Tigris capital of the Abbasid golden age.

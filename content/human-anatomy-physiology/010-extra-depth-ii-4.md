@@ -118,3 +118,11 @@ Why: ATP. Salt.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hippocampus, Autonomic, Reflex, Skeleton).
 Model: What does the hippocampus do? Forms new memories. What does the sympathetic system do? Triggers fight or flight. What is a reflex? An automatic response bypassing the brain.
+
+Type: explain
+Q: Compare Hippocampus and Autonomic. What is each one, and what is the key difference between them?
+Model: What does the hippocampus do? Forms new memories. What does the sympathetic system do? Triggers fight or flight.
+
+Type: explain
+Q: Compare Reflex and Skeleton. What is each one, and what is the key difference between them?
+Model: What is a reflex? An automatic response bypassing the brain. How many bones does an adult have? 206.

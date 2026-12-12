@@ -67,3 +67,11 @@ Choices: Water can cause violent splattering and spread burning oil, smother it 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Major organ systems, Heart and circulation (core), Breathing basics, Sleep fundamentals).
 Model: Explain: Major organ systems. Nervous, circulatory, respiratory, digestive, musculoskeletal, endocrine, immune, and integumentary (skin). Explain: Heart and circulation. Arteries carry blood away from the heart (usually oxygenated), veins carry blood back to the heart, capillaries exchange gases/nutrients. Explain: Breathing basics. You inhale air containing oxygen and exhale air with higher carbon dioxide, CO₂ buildup strongly drives the urge to breathe.
+
+Type: explain
+Q: Compare Major organ systems and Heart and circulation (core). What is each one, and what is the key difference between them?
+Model: Explain: Major organ systems. Nervous, circulatory, respiratory, digestive, musculoskeletal, endocrine, immune, and integumentary (skin). Explain: Heart and circulation. Arteries carry blood away from the heart (usually oxygenated), veins carry blood back to the heart, capillaries exchange gases/nutrients.
+
+Type: explain
+Q: Compare Breathing basics and Sleep fundamentals. What is each one, and what is the key difference between them?
+Model: Explain: Breathing basics. You inhale air containing oxygen and exhale air with higher carbon dioxide, CO₂ buildup strongly drives the urge to breathe. Explain: Sleep fundamentals. Most adults need roughly 7–9 hours of quality sleep for memory consolidation, immune function, and mood regulation.

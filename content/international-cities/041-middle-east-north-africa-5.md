@@ -97,3 +97,11 @@ Why: Medina sits in or beside a desert and with a historic old town, at about 24
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Riyadh, Jeddah, Mecca, Medina).
 Model: Where is Riyadh, and what is it best known for? Saudi Arabia. A fast-growing desert capital and the Kingdom Tower. Where is Jeddah, and what is it best known for? Saudi Arabia. The Red Sea gateway to Mecca. Where is Mecca, and what is it best known for? Saudi Arabia. Islam's holiest city and the Kaaba.
+
+Type: explain
+Q: Compare Riyadh and Jeddah. What is each one, and what is the key difference between them?
+Model: Where is Riyadh, and what is it best known for? Saudi Arabia. A fast-growing desert capital and the Kingdom Tower. Where is Jeddah, and what is it best known for? Saudi Arabia. The Red Sea gateway to Mecca.
+
+Type: explain
+Q: Compare Mecca and Medina. What is each one, and what is the key difference between them?
+Model: Where is Mecca, and what is it best known for? Saudi Arabia. Islam's holiest city and the Kaaba. Where is Medina, and what is it best known for? Saudi Arabia. The second holiest city in Islam, with the Prophet's Mosque.

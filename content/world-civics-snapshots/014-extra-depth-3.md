@@ -117,3 +117,11 @@ Why: It offers loans. Replacing the IMF.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (G7, G20, UN Security Council, ICJ).
 Model: What is the G7? A group of seven large advanced economies. What is the G20? A forum of major economies including emerging ones. Who are the permanent members of the Security Council? The US, UK, France, Russia and China.
+
+Type: explain
+Q: Compare G7 and G20. What is each one, and what is the key difference between them?
+Model: What is the G7? A group of seven large advanced economies. What is the G20? A forum of major economies including emerging ones.
+
+Type: explain
+Q: Compare UN Security Council and ICJ. What is each one, and what is the key difference between them?
+Model: Who are the permanent members of the Security Council? The US, UK, France, Russia and China. What does the International Court of Justice do? Settles disputes between states.

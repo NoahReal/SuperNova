@@ -94,3 +94,11 @@ Why: Mosses and liverwort-like forms came first. Fungal partnerships helped them
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (First life, Great Oxidation Event, Endosymbiosis, Cambrian explosion).
 Model: When does the earliest evidence of life appear? Around 3.5 billion years ago, as microbial mats and stromatolites. What was the Great Oxidation Event? About 2.4 billion years ago cyanobacteria raised atmospheric oxygen. What is the endosymbiotic theory? Mitochondria and chloroplasts began as free-living bacteria engulfed by ancestral cells.
+
+Type: explain
+Q: Compare First life and Great Oxidation Event. What is each one, and what is the key difference between them?
+Model: When does the earliest evidence of life appear? Around 3.5 billion years ago, as microbial mats and stromatolites. What was the Great Oxidation Event? About 2.4 billion years ago cyanobacteria raised atmospheric oxygen.
+
+Type: explain
+Q: Compare Endosymbiosis and Cambrian explosion. What is each one, and what is the key difference between them?
+Model: What is the endosymbiotic theory? Mitochondria and chloroplasts began as free-living bacteria engulfed by ancestral cells. What was the Cambrian explosion? A rapid diversification of animal body plans about 540 million years ago.

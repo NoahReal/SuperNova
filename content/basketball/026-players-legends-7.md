@@ -41,55 +41,68 @@ Elena Delle Donne: Two-time MVP and 2019 champion with Washington.
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Minnesota Lynx star forward and co-founder of the Unrivaled 3-on-3 league.
+Q: Minnesota Lynx star forward and co-founder of the Unrivaled 3-on-3 league. Which player or legend is this?
 A: Napheesa Collier
 Choices: Angel Reese ; Joel Embiid
 
 Type: short
-Q: Which players & legend fits this description: Liberty guard and 2024 champion who faced Steph Curry in a 2024 All-Star three-point shootout.
+Q: Liberty guard and 2024 champion who faced Steph Curry in a 2024 All-Star three-point shootout. Which player or legend is this?
 A: Sabrina Ionescu
 Choices: LaMelo Ball ; Josh Giddey
 
 Type: short
-Q: Which players & legend fits this description: Rebounding star who won the 2023 NCAA title with LSU.
+Q: Rebounding star who won the 2023 NCAA title with LSU. Which player or legend is this?
 A: Angel Reese
 Choices: Jalen Williams ; Steve Nash
 
 Type: short
-Q: Which players & legend fits this description: UConn champion taken first overall in 2025 and the 2025 Rookie of the Year.
+Q: UConn champion taken first overall in 2025 and the 2025 Rookie of the Year. Which player or legend is this?
 A: Paige Bueckers
 Choices: Dennis Schröder ; Zion Williamson
 
 Type: short
-Q: Which players & legend fits this description: WNBA's all-time leading scorer and six-time Olympic gold medalist, retired in 2025.
+Q: WNBA's all-time leading scorer and six-time Olympic gold medalist, retired in 2025. Which player or legend is this?
 A: Diana Taurasi
 Choices: A'ja Wilson ; Reggie Miller
 
 Type: short
-Q: Which players & legend fits this description: Two-time MVP and champion with three franchises.
+Q: Two-time MVP and champion with three franchises. Which player or legend is this?
 A: Candace Parker
 Choices: Jerry West ; Željko Obradović
 
 Type: short
-Q: Which players & legend fits this description: Four-time champion with Minnesota who left basketball to fight for criminal justice reform.
+Q: Four-time champion with Minnesota who left basketball to fight for criminal justice reform. Which player or legend is this?
 A: Maya Moore
 Choices: Chelsea Gray ; Magic Johnson
 
 Type: short
-Q: Which players & legend fits this description: First player to dunk in a WNBA game, three-time MVP.
+Q: First player to dunk in a WNBA game, three-time MVP. Which player or legend is this?
 A: Lisa Leslie
 Choices: Maya Moore ; De'Aaron Fox
 
 Type: short
-Q: Which players & legend fits this description: First player signed to the WNBA and a three-time MVP.
+Q: First player signed to the WNBA and a three-time MVP. Which player or legend is this?
 A: Sheryl Swoopes
 Choices: Rasheed Wallace ; Jamal Murray
 
 Type: short
-Q: Which players & legend fits this description: Led the Houston Comets to the first four WNBA titles.
+Q: Led the Houston Comets to the first four WNBA titles. Which player or legend is this?
 A: Cynthia Cooper
 Choices: Oscar Robertson ; Jrue Holiday
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Napheesa Collier, Sabrina Ionescu, Angel Reese, Paige Bueckers).
 Model: Napheesa Collier: Minnesota Lynx star forward and co-founder of the Unrivaled 3-on-3 league. Sabrina Ionescu: Liberty guard and 2024 champion who faced Steph Curry in a 2024 All-Star three-point shootout. Angel Reese: Rebounding star who won the 2023 NCAA title with LSU.
+
+Type: explain
+Q: Compare Napheesa Collier and Sabrina Ionescu. What is each one, and what is the key difference between them?
+Model: Napheesa Collier: Minnesota Lynx star forward and co-founder of the Unrivaled 3-on-3 league. Sabrina Ionescu: Liberty guard and 2024 champion who faced Steph Curry in a 2024 All-Star three-point shootout.
+
+Type: explain
+Q: Compare Angel Reese and Paige Bueckers. What is each one, and what is the key difference between them?
+Model: Angel Reese: Rebounding star who won the 2023 NCAA title with LSU. Paige Bueckers: UConn champion taken first overall in 2025 and the 2025 Rookie of the Year.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Elena Delle Donne ; Angel Reese ; Sabrina Ionescu ; Paige Bueckers
+Why: Elena Delle Donne: 2019. Angel Reese: 2023. Sabrina Ionescu: 2024. Paige Bueckers: 2025.

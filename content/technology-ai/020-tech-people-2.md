@@ -33,45 +33,53 @@ Jeff Bezos: Amazon founder; owns The Washington Post.
 ## Questions
 
 Type: short
-Q: Which tech people fits this description: Co-founded Microsoft, now a philanthropist.
+Q: Co-founded Microsoft, now a philanthropist. Which tech people is this?
 A: Bill Gates
 Choices: John von Neumann ; Dario Amodei
 
 Type: short
-Q: Which tech people fits this description: Mac, iPod, iPhone, died 2011.
+Q: Mac, iPod, iPhone, died 2011. Which tech people is this?
 A: Steve Jobs
 Choices: Tobias Lütke ; Linus Torvalds
 
 Type: short
-Q: Which tech people fits this description: Engineered the Apple I and II.
+Q: Engineered the Apple I and II. Which tech people is this?
 A: Steve Wozniak
 Choices: Yann LeCun ; Alan Turing
 
 Type: short
-Q: Which tech people fits this description: CEO since 2011.
+Q: CEO since 2011. Which tech people is this?
 A: Tim Cook
 Choices: Mark Zuckerberg ; Larry Page and Sergey Brin
 
 Type: short
-Q: Which tech people fits this description: CEO since 2014, shifted Microsoft to cloud and AI.
+Q: CEO since 2014, shifted Microsoft to cloud and AI. Which tech people is this?
 A: Satya Nadella
 Choices: Elon Musk ; Sundar Pichai
 
 Type: short
-Q: Which tech people fits this description: Co-founders, PageRank search algorithm.
+Q: Co-founders, PageRank search algorithm. Which tech people is this?
 A: Larry Page and Sergey Brin
 Choices: Mike Lazaridis ; Linus Torvalds
 
 Type: short
-Q: Which tech people fits this description: Google/Alphabet
+Q: Google/Alphabet. Which tech people is this?
 A: Sundar Pichai
 Choices: Jensen Huang ; Linus Torvalds
 
 Type: short
-Q: Which tech people fits this description: Amazon founder, owns The Washington Post.
+Q: Amazon founder, owns The Washington Post. Which tech people is this?
 A: Jeff Bezos
 Choices: Larry Page and Sergey Brin ; Tim Cook
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bill Gates, Steve Jobs, Steve Wozniak, Tim Cook).
 Model: Bill Gates: Co-founded Microsoft, now a philanthropist. Steve Jobs: Mac, iPod, iPhone, died 2011. Steve Wozniak: Engineered the Apple I and II.
+
+Type: explain
+Q: Compare Bill Gates and Steve Jobs. What is each one, and what is the key difference between them?
+Model: Bill Gates: Co-founded Microsoft, now a philanthropist. Steve Jobs: Mac, iPod, iPhone, died 2011.
+
+Type: explain
+Q: Compare Steve Wozniak and Tim Cook. What is each one, and what is the key difference between them?
+Model: Steve Wozniak: Engineered the Apple I and II. Tim Cook: CEO since 2011.

@@ -117,3 +117,11 @@ Why: Habit stacking. Motivation fades.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (VO2 max, Sleep stages, Sleep debt, Ultra-processed foods).
 Model: What is VO2 max? The maximum rate of oxygen use during exercise. What are the main sleep stages? Light, deep and REM sleep. Why is chronic short sleep harmful? It impairs memory, mood and health.
+
+Type: explain
+Q: Compare VO2 max and Sleep stages. What is each one, and what is the key difference between them?
+Model: What is VO2 max? The maximum rate of oxygen use during exercise. What are the main sleep stages? Light, deep and REM sleep.
+
+Type: explain
+Q: Compare Sleep debt and Ultra-processed foods. What is each one, and what is the key difference between them?
+Model: Why is chronic short sleep harmful? It impairs memory, mood and health. Why are ultra-processed foods a concern? They are energy-dense and easy to overeat.

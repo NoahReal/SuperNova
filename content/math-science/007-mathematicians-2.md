@@ -31,35 +31,43 @@ Isaac Newton: Calculus; binomial theorem.
 ## Questions
 
 Type: short
-Q: Which mathematician fits this description: "Father of algebra", the word "algorithm" comes from his name.
+Q: "Father of algebra", the word "algorithm" comes from his name. Which mathematician is this?
 A: Al-Khwarizmi
 Choices: Gottfried Leibniz ; Ada Lovelace
 
 Type: short
-Q: Which mathematician fits this description: Cubic equations, also famous poet (Rubaiyat).
+Q: Cubic equations, also famous poet (Rubaiyat). Which mathematician is this?
 A: Omar Khayyam
 Choices: Pierre de Fermat ; Robert Langlands
 
 Type: short
-Q: Which mathematician fits this description: Cartesian coordinates (x, y graphs).
+Q: Cartesian coordinates (x, y graphs). Which mathematician is this?
 A: René Descartes
 Choices: Hypatia ; Archimedes
 
 Type: short
-Q: Which mathematician fits this description: Number theory, Fermat's Last Theorem, probability with Pascal.
+Q: Number theory, Fermat's Last Theorem, probability with Pascal. Which mathematician is this?
 A: Pierre de Fermat
 Choices: John von Neumann ; Andrew Wiles
 
 Type: short
-Q: Which mathematician fits this description: Pascal's triangle, probability, early calculator.
+Q: Pascal's triangle, probability, early calculator. Which mathematician is this?
 A: Blaise Pascal
 Choices: Alan Turing ; Robert Langlands
 
 Type: short
-Q: Which mathematician fits this description: Calculus, binomial theorem.
+Q: Calculus, binomial theorem. Which mathematician is this?
 A: Isaac Newton
 Choices: Emmy Noether ; Terence Tao
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Al-Khwarizmi, Omar Khayyam, Fibonacci, René Descartes).
 Model: Al-Khwarizmi: "Father of algebra", the word "algorithm" comes from his name. Omar Khayyam: Cubic equations, also famous poet (Rubaiyat). Fibonacci: Brought Hindu-Arabic numerals to Europe, Fibonacci sequence.
+
+Type: explain
+Q: Compare Al-Khwarizmi and Omar Khayyam. What is each one, and what is the key difference between them?
+Model: Al-Khwarizmi: "Father of algebra", the word "algorithm" comes from his name. Omar Khayyam: Cubic equations, also famous poet (Rubaiyat).
+
+Type: explain
+Q: Compare Fibonacci and René Descartes. What is each one, and what is the key difference between them?
+Model: Fibonacci: Brought Hindu-Arabic numerals to Europe, Fibonacci sequence. René Descartes: Cartesian coordinates (x, y graphs).

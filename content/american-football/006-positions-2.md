@@ -31,40 +31,48 @@ Returner (KR/PR): Returns kickoffs and punts.
 ## Questions
 
 Type: short
-Q: Which position fits this description: Stop runs, cover short passes and blitz.
+Q: Stop runs, cover short passes and blitz. Which position is this?
 A: Linebacker (LB)
 Choices: Returner (KR/PR) ; Cornerback (CB)
 
 Type: short
-Q: Which position fits this description: Cover wide receivers one-on-one.
+Q: Cover wide receivers one-on-one. Which position is this?
 A: Cornerback (CB)
 Choices: Fullback (FB) ; Safety (S)
 
 Type: short
-Q: Which position fits this description: Last line of defence, covering deep passes.
+Q: Last line of defence, covering deep passes. Which position is this?
 A: Safety (S)
 Choices: Running back (RB) ; Wide receiver (WR)
 
 Type: short
-Q: Which position fits this description: Kicks field goals, extra points and kickoffs.
+Q: Kicks field goals, extra points and kickoffs. Which position is this?
 A: Kicker (K)
 Choices: Tight end (TE) ; Long snapper (LS)
 
 Type: short
-Q: Which position fits this description: Punts on fourth down.
+Q: Punts on fourth down. Which position is this?
 A: Punter (P)
 Choices: Wide receiver (WR) ; Running back (RB)
 
 Type: short
-Q: Which position fits this description: Snaps for punts and field goals.
+Q: Snaps for punts and field goals. Which position is this?
 A: Long snapper (LS)
 Choices: Returner (KR/PR) ; Safety (S)
 
 Type: short
-Q: Which position fits this description: Returns kickoffs and punts.
+Q: Returns kickoffs and punts. Which position is this?
 A: Returner (KR/PR)
 Choices: Offensive line (C, G, T) ; Kicker (K)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Linebacker (LB), Cornerback (CB), Safety (S), Kicker (K)).
 Model: Linebacker (LB): Stop runs, cover short passes and blitz. Cornerback (CB): Cover wide receivers one-on-one. Safety (S): Last line of defence, covering deep passes.
+
+Type: explain
+Q: Compare Linebacker (LB) and Cornerback (CB). What is each one, and what is the key difference between them?
+Model: Linebacker (LB): Stop runs, cover short passes and blitz. Cornerback (CB): Cover wide receivers one-on-one.
+
+Type: explain
+Q: Compare Safety (S) and Kicker (K). What is each one, and what is the key difference between them?
+Model: Safety (S): Last line of defence, covering deep passes. Kicker (K): Kicks field goals, extra points and kickoffs.

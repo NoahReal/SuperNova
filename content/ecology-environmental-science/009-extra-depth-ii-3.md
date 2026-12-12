@@ -117,3 +117,11 @@ Why: DDT. Dilution.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Exponential growth, Logistic growth, r vs K, Carbon cycle).
 Model: What is exponential growth? Growth proportional to current size. What is logistic growth? Growth levelling off at carrying capacity. What are r-selected species? Many offspring, little care, fast growth.
+
+Type: explain
+Q: Compare Exponential growth and Logistic growth. What is each one, and what is the key difference between them?
+Model: What is exponential growth? Growth proportional to current size. What is logistic growth? Growth levelling off at carrying capacity.
+
+Type: explain
+Q: Compare r vs K and Carbon cycle. What is each one, and what is the key difference between them?
+Model: What are r-selected species? Many offspring, little care, fast growth. What is the carbon cycle? Movement of carbon through air, life, oceans and rocks.

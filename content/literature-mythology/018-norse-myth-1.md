@@ -28,35 +28,43 @@ Baldr: Killed by mistletoe through Loki's trick.
 ## Questions
 
 Type: short
-Q: Which norse myth fits this description: Gave an eye for wisdom, rides the eight-legged horse Sleipnir.
+Q: Gave an eye for wisdom, rides the eight-legged horse Sleipnir. Which norse myth is this?
 A: Odin
 Choices: Frigg ; Baldr
 
 Type: short
-Q: Which norse myth fits this description: Wields the hammer Mjölnir, protector of humans.
+Q: Wields the hammer Mjölnir, protector of humans. Which norse myth is this?
 A: Thor
 Choices: Odin ; Ragnarök
 
 Type: short
-Q: Which norse myth fits this description: Shape-shifter who causes chaos and Baldr's death.
+Q: Shape-shifter who causes chaos and Baldr's death. Which norse myth is this?
 A: Loki
 Choices: Yggdrasil ; Asgard and Valhalla
 
 Type: short
-Q: Which norse myth fits this description: Chooses half the slain for her hall.
+Q: Chooses half the slain for her hall. Which norse myth is this?
 A: Freya
 Choices: Frigg ; Loki
 
 Type: short
-Q: Which norse myth fits this description: Goddess of marriage and foresight.
+Q: Goddess of marriage and foresight. Which norse myth is this?
 A: Frigg
 Choices: Odin ; Ragnarök
 
 Type: short
-Q: Which norse myth fits this description: Killed by mistletoe through Loki's trick.
+Q: Killed by mistletoe through Loki's trick. Which norse myth is this?
 A: Baldr
 Choices: Asgard and Valhalla ; Ragnarök
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Odin, Thor, Loki, Freya).
 Model: Odin: Gave an eye for wisdom, rides the eight-legged horse Sleipnir. Thor: Wields the hammer Mjölnir, protector of humans. Loki: Shape-shifter who causes chaos and Baldr's death.
+
+Type: explain
+Q: Compare Odin and Thor. What is each one, and what is the key difference between them?
+Model: Odin: Gave an eye for wisdom, rides the eight-legged horse Sleipnir. Thor: Wields the hammer Mjölnir, protector of humans.
+
+Type: explain
+Q: Compare Loki and Freya. What is each one, and what is the key difference between them?
+Model: Loki: Shape-shifter who causes chaos and Baldr's death. Freya: Chooses half the slain for her hall.

@@ -82,3 +82,11 @@ Why: Surcharges index to a published average, protecting carriers from volatilit
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hours of service, Last mile cost, Empty miles, Driver shortage).
 Model: Why are truck drivers limited in driving hours? Rules cap daily driving to reduce fatigue crashes. Why is the last mile the most expensive stage of delivery? Dense stops, failed deliveries and low drop sizes spread cost over little cargo. Why do many trucks return empty? Freight flows are imbalanced between regions, so trucks often have no backhaul load.
+
+Type: explain
+Q: Compare Hours of service and Last mile cost. What is each one, and what is the key difference between them?
+Model: Why are truck drivers limited in driving hours? Rules cap daily driving to reduce fatigue crashes. Why is the last mile the most expensive stage of delivery? Dense stops, failed deliveries and low drop sizes spread cost over little cargo.
+
+Type: explain
+Q: Compare Empty miles and Driver shortage. What is each one, and what is the key difference between them?
+Model: Why do many trucks return empty? Freight flows are imbalanced between regions, so trucks often have no backhaul load. Why does trucking report chronic driver shortages? Long hours, time away from home and pay structure drive high turnover.

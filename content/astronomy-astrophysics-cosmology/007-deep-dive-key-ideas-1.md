@@ -117,3 +117,11 @@ Why: It explains opposite seasons in the two hemispheres. Blaming Earth's changi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Light-year, Stellar life, Main sequence, Redshift).
 Model: What is a light-year? The distance light travels in one year, about 9.46 trillion km. What determines how a star ends its life? Its initial mass. What powers a main-sequence star? Hydrogen fusing into helium in the core.
+
+Type: explain
+Q: Compare Light-year and Stellar life. What is each one, and what is the key difference between them?
+Model: What is a light-year? The distance light travels in one year, about 9.46 trillion km. What determines how a star ends its life? Its initial mass.
+
+Type: explain
+Q: Compare Main sequence and Redshift. What is each one, and what is the key difference between them?
+Model: What powers a main-sequence star? Hydrogen fusing into helium in the core. What does redshift of distant galaxies indicate? They are moving away, and the universe is expanding.

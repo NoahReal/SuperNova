@@ -117,3 +117,11 @@ Why: Access replaced ownership. Few top artists get most of the revenue.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Abstract expressionism, Van Gogh, Leonardo da Vinci (deep dive), Beethoven).
 Model: What is abstract expressionism? Postwar New York style using gesture and color, as in Pollock and Rothko. What is Van Gogh known for? Bold color and swirling brushwork, as in The Starry Night, with little success in his lifetime. What are Leonardo's most famous works? The Mona Lisa and The Last Supper.
+
+Type: explain
+Q: Compare Abstract expressionism and Van Gogh. What is each one, and what is the key difference between them?
+Model: What is abstract expressionism? Postwar New York style using gesture and color, as in Pollock and Rothko. What is Van Gogh known for? Bold color and swirling brushwork, as in The Starry Night, with little success in his lifetime.
+
+Type: explain
+Q: Compare Leonardo da Vinci (deep dive) and Beethoven. What is each one, and what is the key difference between them?
+Model: What are Leonardo's most famous works? The Mona Lisa and The Last Supper. Why is Beethoven a bridge figure? He joined Classical form with Romantic emotion, composing even as he went deaf.

@@ -110,3 +110,11 @@ Why: Literally I call myself. Using je suis for names.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bonjour, Bonsoir, Merci, S'il vous plait).
 Model: What does bonjour mean? Hello or good day. What does bonsoir mean? Good evening. How do you say thank you in French? Merci.
+
+Type: explain
+Q: Compare Bonjour and Bonsoir. What is each one, and what is the key difference between them?
+Model: What does bonjour mean? Hello or good day. What does bonsoir mean? Good evening.
+
+Type: explain
+Q: Compare Merci and S'il vous plait. What is each one, and what is the key difference between them?
+Model: How do you say thank you in French? Merci. How do you say please in French? S'il vous plait.

@@ -105,3 +105,11 @@ Why: Used in 2022 between Liberals and NDP. It is not a coalition, so no cabinet
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Whip, Private member's bill, Committee stage, Readings).
 Model: What does a party whip do? Keeps party discipline and organizes attendance and voting. What is a private member's bill? A bill introduced by an MP who is not a cabinet minister. What happens at committee stage? MPs study a bill clause by clause and may amend it.
+
+Type: explain
+Q: Compare Whip and Private member's bill. What is each one, and what is the key difference between them?
+Model: What does a party whip do? Keeps party discipline and organizes attendance and voting. What is a private member's bill? A bill introduced by an MP who is not a cabinet minister.
+
+Type: explain
+Q: Compare Committee stage and Readings. What is each one, and what is the key difference between them?
+Model: What happens at committee stage? MPs study a bill clause by clause and may amend it. How many readings does a bill need in each house? Three.

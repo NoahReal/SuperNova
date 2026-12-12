@@ -105,3 +105,11 @@ Why: It captures peak value. Fans resent surges.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Luxury tax, Draft system, Free agency, Collective bargaining).
 Model: What is a luxury tax in sports? A penalty on teams whose payroll exceeds a threshold. Why do leagues use drafts? They give weak teams first pick to promote balance. What did free agency change in sports? Players can sell their services to the highest bidder, raising salaries.
+
+Type: explain
+Q: Compare Luxury tax and Draft system. What is each one, and what is the key difference between them?
+Model: What is a luxury tax in sports? A penalty on teams whose payroll exceeds a threshold. Why do leagues use drafts? They give weak teams first pick to promote balance.
+
+Type: explain
+Q: Compare Free agency and Collective bargaining. What is each one, and what is the key difference between them?
+Model: What did free agency change in sports? Players can sell their services to the highest bidder, raising salaries. What is collective bargaining in a sports league? Owners and the players' union negotiate pay, salary caps and rules.

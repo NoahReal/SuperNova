@@ -118,3 +118,11 @@ Why: Show behaviour. Hard to link to species.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Law of superposition, End-Permian extinction, K-Pg extinction, Archaeopteryx).
 Model: What is the law of superposition? In undisturbed layers, older strata lie beneath younger ones. What was the Great Dying? The end-Permian extinction killed about 90 percent of marine species. What caused the dinosaurs' extinction? A large asteroid impact, with volcanism as a contributor.
+
+Type: explain
+Q: Compare Law of superposition and End-Permian extinction. What is each one, and what is the key difference between them?
+Model: What is the law of superposition? In undisturbed layers, older strata lie beneath younger ones. What was the Great Dying? The end-Permian extinction killed about 90 percent of marine species.
+
+Type: explain
+Q: Compare K-Pg extinction and Archaeopteryx. What is each one, and what is the key difference between them?
+Model: What caused the dinosaurs' extinction? A large asteroid impact, with volcanism as a contributor. Why is Archaeopteryx significant? It has both reptilian and bird features, linking dinosaurs to birds.

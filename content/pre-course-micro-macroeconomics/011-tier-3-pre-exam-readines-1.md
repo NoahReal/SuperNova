@@ -94,3 +94,11 @@ Why: Used in tax and monopoly analysis. Thinking taxes always shift all burden t
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Comparative advantage, Real vs nominal, Multiplier, Unemployment types).
 Model: What is comparative advantage? Producing at a lower opportunity cost than others. What is the difference between real and nominal values? Real values are adjusted for inflation. What is the fiscal multiplier? The effect of a change in spending on total output.
+
+Type: explain
+Q: Compare Comparative advantage and Real vs nominal. What is each one, and what is the key difference between them?
+Model: What is comparative advantage? Producing at a lower opportunity cost than others. What is the difference between real and nominal values? Real values are adjusted for inflation.
+
+Type: explain
+Q: Compare Multiplier and Unemployment types. What is each one, and what is the key difference between them?
+Model: What is the fiscal multiplier? The effect of a change in spending on total output. What are frictional, structural and cyclical unemployment? Job search, skill mismatch and downturn-related.

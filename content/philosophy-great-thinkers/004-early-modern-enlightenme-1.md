@@ -106,3 +106,11 @@ Why: Treat people as ends, never merely as means. Rigid in conflicts of duties.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cogito, Mind-body dualism, Empiricism, Rationalism).
 Model: What is Descartes' cogito? I think, therefore I am, which he took as indubitable. What is dualism? The view that mind and body are distinct substances. What do empiricists say about knowledge? It comes from sense experience.
+
+Type: explain
+Q: Compare Cogito and Mind-body dualism. What is each one, and what is the key difference between them?
+Model: What is Descartes' cogito? I think, therefore I am, which he took as indubitable. What is dualism? The view that mind and body are distinct substances.
+
+Type: explain
+Q: Compare Empiricism and Rationalism. What is each one, and what is the key difference between them?
+Model: What do empiricists say about knowledge? It comes from sense experience. What do rationalists claim? Reason alone can give substantial knowledge.

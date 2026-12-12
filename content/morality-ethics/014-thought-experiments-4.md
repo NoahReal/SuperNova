@@ -31,40 +31,48 @@ The nonidentity problem: A choice that changes who is born cannot harm those who
 ## Questions
 
 Type: short
-Q: Which thought experiment fits this description: A leader must do something wrong to prevent something worse
+Q: A leader must do something wrong to prevent something worse. Which thought experiment is this?
 A: Dirty hands
 Choices: Veil of ignorance ; Ticking time bomb
 
 Type: short
-Q: Which thought experiment fits this description: Believing in God costs little and may gain infinite reward
+Q: Believing in God costs little and may gain infinite reward. Which thought experiment is this?
 A: Pascal's wager
 Choices: Trolley problem ; Moral luck
 
 Type: short
-Q: Which thought experiment fits this description: Two shipwrecked men and a plank that holds only one
+Q: Two shipwrecked men and a plank that holds only one. Which thought experiment is this?
 A: Plank of Carneades
 Choices: Lifeboat ethics ; Transplant surgeon
 
 Type: short
-Q: Which thought experiment fits this description: A murderer asks where your friend is hiding, must you tell the truth?
+Q: A murderer asks where your friend is hiding, must you tell the truth. Which thought experiment is this?
 A: Kantian murderer at the door
 Choices: The nonidentity problem ; Euthyphro dilemma
 
 Type: short
-Q: Which thought experiment fits this description: If every plank of a ship is replaced, is it still the same ship?
+Q: If every plank of a ship is replaced, is it still the same ship. Which thought experiment is this?
 A: Ship of Theseus
 Choices: Utility monster ; Pascal's wager
 
 Type: short
-Q: Which thought experiment fits this description: Whether justice is worth having for its own sake (Plato, Glaucon)
+Q: Whether justice is worth having for its own sake (Plato, Glaucon). Which thought experiment is this?
 A: Gyges versus the just man
 Choices: Dirty hands ; Tragedy of the commons
 
 Type: short
-Q: Which thought experiment fits this description: A choice that changes who is born cannot harm those who exist because of it
+Q: A choice that changes who is born cannot harm those who exist because of it. Which thought experiment is this?
 A: The nonidentity problem
 Choices: Survival lottery ; Heinz dilemma
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dirty hands, Pascal's wager, Plank of Carneades, Kantian murderer at the door).
 Model: Dirty hands: A leader must do something wrong to prevent something worse. Pascal's wager: Believing in God costs little and may gain infinite reward. Plank of Carneades: Two shipwrecked men and a plank that holds only one.
+
+Type: explain
+Q: Compare Dirty hands and Pascal's wager. What is each one, and what is the key difference between them?
+Model: Dirty hands: A leader must do something wrong to prevent something worse. Pascal's wager: Believing in God costs little and may gain infinite reward.
+
+Type: explain
+Q: Compare Plank of Carneades and Kantian murderer at the door. What is each one, and what is the key difference between them?
+Model: Plank of Carneades: Two shipwrecked men and a plank that holds only one. Kantian murderer at the door: A murderer asks where your friend is hiding, must you tell the truth.

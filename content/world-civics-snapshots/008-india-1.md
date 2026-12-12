@@ -69,3 +69,11 @@ Why: The centre has strong powers. States are not as independent as US states.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (India system, Lok Sabha, Indian elections, Indian federalism).
 Model: How is India governed? A federal parliamentary republic with a president as head of state. What is the Lok Sabha? The directly elected lower house with 543 seats. How are India's national elections run? By the Election Commission using electronic voting in phases.
+
+Type: explain
+Q: Compare India system and Lok Sabha. What is each one, and what is the key difference between them?
+Model: How is India governed? A federal parliamentary republic with a president as head of state. What is the Lok Sabha? The directly elected lower house with 543 seats.
+
+Type: explain
+Q: Compare Indian elections and Indian federalism. What is each one, and what is the key difference between them?
+Model: How are India's national elections run? By the Election Commission using electronic voting in phases. How are powers split in India? Union, state and concurrent lists.

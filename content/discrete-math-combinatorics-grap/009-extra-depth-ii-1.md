@@ -118,3 +118,11 @@ Why: It counts alternatives. Multiplying.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sets, Intersection, Complement, Cardinality).
 Model: What is the union of two sets? All elements in either set. What is a set intersection? Elements in both sets. What is a complement of a set? Everything in the universe not in the set.
+
+Type: explain
+Q: Compare Sets and Intersection. What is each one, and what is the key difference between them?
+Model: What is the union of two sets? All elements in either set. What is a set intersection? Elements in both sets.
+
+Type: explain
+Q: Compare Complement and Cardinality. What is each one, and what is the key difference between them?
+Model: What is a complement of a set? Everything in the universe not in the set. What is cardinality? The number of elements in a set.

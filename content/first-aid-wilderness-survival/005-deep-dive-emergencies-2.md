@@ -105,3 +105,11 @@ Why: Crouching doesn't make you safe. Wait 30 minutes after thunder.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nosebleed, Sprains, Tourniquet, Dehydration signs).
 Model: How do you treat a nosebleed? Lean forward and pinch the soft part of the nose for ten minutes. What is the RICE method? Rest, ice, compression, elevation. When is a tourniquet used? For life-threatening limb bleeding that direct pressure can't stop.
+
+Type: explain
+Q: Compare Nosebleed and Sprains. What is each one, and what is the key difference between them?
+Model: How do you treat a nosebleed? Lean forward and pinch the soft part of the nose for ten minutes. What is the RICE method? Rest, ice, compression, elevation.
+
+Type: explain
+Q: Compare Tourniquet and Dehydration signs. What is each one, and what is the key difference between them?
+Model: When is a tourniquet used? For life-threatening limb bleeding that direct pressure can't stop. What are signs of dehydration? Thirst, dark urine, dizziness and dry mouth.

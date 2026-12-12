@@ -118,3 +118,11 @@ Why: It identifies isotopes. Adding electrons.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Matter, Element, Compound, Mixture).
 Model: What are the three common states of matter? Solid, liquid and gas. What is an element? A pure substance of one type of atom. What is a compound? A substance of two or more elements chemically bonded.
+
+Type: explain
+Q: Compare Matter and Element. What is each one, and what is the key difference between them?
+Model: What are the three common states of matter? Solid, liquid and gas. What is an element? A pure substance of one type of atom.
+
+Type: explain
+Q: Compare Compound and Mixture. What is each one, and what is the key difference between them?
+Model: What is a compound? A substance of two or more elements chemically bonded. How does a mixture differ from a compound? Components are not chemically bonded and can be separated physically.

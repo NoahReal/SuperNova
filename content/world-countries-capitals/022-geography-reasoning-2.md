@@ -105,3 +105,11 @@ Why: Mekong links them. Dams upstream affect fisheries.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Multiple capitals, Island nations, Sahel, Himalayan nations).
 Model: Which country has three capitals? South Africa: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial). What is the largest island country? Indonesia, with over 17,000 islands. What is the Sahel? A semi-arid belt south of the Sahara stretching across Africa from Senegal to Sudan.
+
+Type: explain
+Q: Compare Multiple capitals and Island nations. What is each one, and what is the key difference between them?
+Model: Which country has three capitals? South Africa: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial). What is the largest island country? Indonesia, with over 17,000 islands.
+
+Type: explain
+Q: Compare Sahel and Himalayan nations. What is each one, and what is the key difference between them?
+Model: What is the Sahel? A semi-arid belt south of the Sahara stretching across Africa from Senegal to Sudan. Which countries lie in the Himalayas? Nepal, Bhutan, India, Pakistan and China, with Nepal holding Everest.

@@ -90,3 +90,16 @@ Choices: Hart Trophy (NHL MVP) 2009-10 ; Olympic hockey (men) 1998
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 1941-42, Stanley Cup (NHL) 1942-43, Stanley Cup (NHL) 1943-44, Stanley Cup (NHL) 1944-45).
 Model: Who was the winner of Stanley Cup (NHL) 1941-42? Toronto Maple Leafs. Who was the winner of Stanley Cup (NHL) 1942-43? Detroit Red Wings. Who was the winner of Stanley Cup (NHL) 1943-44? Montreal Canadiens.
+
+Type: explain
+Q: Compare Stanley Cup (NHL) 1941-42 and Stanley Cup (NHL) 1942-43. What is each one, and what is the key difference between them?
+Model: Who was the winner of Stanley Cup (NHL) 1941-42? Toronto Maple Leafs. Who was the winner of Stanley Cup (NHL) 1942-43? Detroit Red Wings.
+
+Type: explain
+Q: Compare Stanley Cup (NHL) 1943-44 and Stanley Cup (NHL) 1944-45. What is each one, and what is the key difference between them?
+Model: Who was the winner of Stanley Cup (NHL) 1943-44? Montreal Canadiens. Who was the winner of Stanley Cup (NHL) 1944-45? Toronto Maple Leafs.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Stanley Cup (NHL) 1941-42 ; Stanley Cup (NHL) 1942-43 ; Stanley Cup (NHL) 1943-44 ; Stanley Cup (NHL) 1944-45 ; Stanley Cup (NHL) 1945-46
+Why: Stanley Cup (NHL) 1941-42: 1941. Stanley Cup (NHL) 1942-43: 1942. Stanley Cup (NHL) 1943-44: 1943. Stanley Cup (NHL) 1944-45: 1944. Stanley Cup (NHL) 1945-46: 1945.

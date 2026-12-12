@@ -69,3 +69,11 @@ Why: It powers route finding. Using it with negative weights.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Degree, Euler path, Tree, Shortest path).
 Model: What is the degree of a vertex? The number of edges attached to it. When does a connected graph have an Euler circuit? When every vertex has even degree. What defines a tree? A connected graph with no cycles.
+
+Type: explain
+Q: Compare Degree and Euler path. What is each one, and what is the key difference between them?
+Model: What is the degree of a vertex? The number of edges attached to it. When does a connected graph have an Euler circuit? When every vertex has even degree.
+
+Type: explain
+Q: Compare Tree and Shortest path. What is each one, and what is the key difference between them?
+Model: What defines a tree? A connected graph with no cycles. What does Dijkstra's algorithm find? The shortest paths from a start vertex in a graph with non-negative edge weights.

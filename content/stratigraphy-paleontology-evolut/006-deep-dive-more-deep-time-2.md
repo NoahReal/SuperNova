@@ -105,3 +105,11 @@ Why: We are in an interglacial. Human emissions may delay the next.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fossilization, Geologic time scale, Snowball Earth, Convergent evolution).
 Model: Why are fossils rare? Rapid burial and mineralization are needed. What are the main eras? Paleozoic, Mesozoic and Cenozoic. What was Snowball Earth? Periods when ice may have covered much of the planet.
+
+Type: explain
+Q: Compare Fossilization and Geologic time scale. What is each one, and what is the key difference between them?
+Model: Why are fossils rare? Rapid burial and mineralization are needed. What are the main eras? Paleozoic, Mesozoic and Cenozoic.
+
+Type: explain
+Q: Compare Snowball Earth and Convergent evolution. What is each one, and what is the key difference between them?
+Model: What was Snowball Earth? Periods when ice may have covered much of the planet. What is convergent evolution? Unrelated species evolve similar traits under similar pressures.

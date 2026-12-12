@@ -106,3 +106,11 @@ Why: Describe motion. Fail at very high speeds and tiny scales.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Exponential growth, Logarithms (deep dive), Pythagorean theorem (deep dive), Derivatives).
 Model: What is exponential growth? Quantity increases by a constant percentage each period, so growth accelerates. What does a logarithm tell you? The exponent needed to reach a number, so log base 10 of 1000 is 3. What does the Pythagorean theorem state? In a right triangle, a squared plus b squared equals c squared.
+
+Type: explain
+Q: Compare Exponential growth and Logarithms (deep dive). What is each one, and what is the key difference between them?
+Model: What is exponential growth? Quantity increases by a constant percentage each period, so growth accelerates. What does a logarithm tell you? The exponent needed to reach a number, so log base 10 of 1000 is 3.
+
+Type: explain
+Q: Compare Pythagorean theorem (deep dive) and Derivatives. What is each one, and what is the key difference between them?
+Model: What does the Pythagorean theorem state? In a right triangle, a squared plus b squared equals c squared. What does a derivative measure? The instantaneous rate of change of a function.

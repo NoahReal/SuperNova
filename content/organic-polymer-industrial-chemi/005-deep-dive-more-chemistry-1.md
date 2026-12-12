@@ -106,3 +106,11 @@ Why: It releases water as chains form. Strong but absorbs moisture.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Functional group, Isomers, Chirality, Esterification).
 Model: What is a functional group? A specific cluster of atoms that gives a molecule characteristic reactions. What are isomers? Molecules with the same formula but different structures. What is chirality? A molecule that cannot be superimposed on its mirror image.
+
+Type: explain
+Q: Compare Functional group and Isomers. What is each one, and what is the key difference between them?
+Model: What is a functional group? A specific cluster of atoms that gives a molecule characteristic reactions. What are isomers? Molecules with the same formula but different structures.
+
+Type: explain
+Q: Compare Chirality and Esterification. What is each one, and what is the key difference between them?
+Model: What is chirality? A molecule that cannot be superimposed on its mirror image. What forms when an acid reacts with an alcohol? An ester and water.

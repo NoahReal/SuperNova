@@ -105,3 +105,11 @@ Why: Auditors assess it. Closing.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Internal controls, Segregation duties, Fraud triangle, Substantive tests).
 Model: What are internal controls? Processes ensuring reliable reporting and asset protection. Why segregate duties? To prevent one person controlling a transaction. What is the fraud triangle? Pressure, opportunity and rationalization.
+
+Type: explain
+Q: Compare Internal controls and Segregation duties. What is each one, and what is the key difference between them?
+Model: What are internal controls? Processes ensuring reliable reporting and asset protection. Why segregate duties? To prevent one person controlling a transaction.
+
+Type: explain
+Q: Compare Fraud triangle and Substantive tests. What is each one, and what is the key difference between them?
+Model: What is the fraud triangle? Pressure, opportunity and rationalization. What are substantive tests? Procedures verifying balances and transactions.

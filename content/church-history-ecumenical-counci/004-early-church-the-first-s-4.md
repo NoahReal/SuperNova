@@ -93,3 +93,11 @@ Why: Authority was shared by five major sees. Rome claimed primacy of jurisdicti
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Monasticism, Rule of Benedict, Gregory the Great, Synod of Whitby).
 Model: How did monasticism begin? Hermits like Anthony in Egypt withdrew to the desert from the 3rd century, then communal life emerged under Pachomius. What is the Rule of Benedict? A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora. Why was Pope Gregory I (590-604) significant? He strengthened papal authority, organized mission to the English and shaped medieval liturgy and administration.
+
+Type: explain
+Q: Compare Monasticism and Rule of Benedict. What is each one, and what is the key difference between them?
+Model: How did monasticism begin? Hermits like Anthony in Egypt withdrew to the desert from the 3rd century, then communal life emerged under Pachomius. What is the Rule of Benedict? A sixth-century guide for monastic life emphasizing prayer, work and community, ora et labora.
+
+Type: explain
+Q: Compare Gregory the Great and Synod of Whitby. What is each one, and what is the key difference between them?
+Model: Why was Pope Gregory I (590-604) significant? He strengthened papal authority, organized mission to the English and shaped medieval liturgy and administration. What was the Synod of Whitby (664)? It settled Northumbria's Easter dating and customs in favor of Rome over Celtic tradition.

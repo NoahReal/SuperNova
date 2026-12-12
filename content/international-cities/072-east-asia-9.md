@@ -102,3 +102,11 @@ Why: Qingdao sits on a coast, at about 36.1°N, 120.4°E. Place it on the map be
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Guilin, Lhasa, Qingdao, Taipei).
 Model: Where is Guilin, and what is it best known for? China. Karst peaks along the Li River. Where is Lhasa, and what is it best known for? China. The Potala Palace on the Tibetan Plateau. Where is Qingdao, and what is it best known for? China. A German-heritage brewery port.
+
+Type: explain
+Q: Compare Guilin and Lhasa. What is each one, and what is the key difference between them?
+Model: Where is Guilin, and what is it best known for? China. Karst peaks along the Li River. Where is Lhasa, and what is it best known for? China. The Potala Palace on the Tibetan Plateau.
+
+Type: explain
+Q: Compare Qingdao and Taipei. What is each one, and what is the key difference between them?
+Model: Where is Qingdao, and what is it best known for? China. A German-heritage brewery port. Where is Taipei, and what is it best known for? Taiwan. Taipei 101, night markets and hot springs.

@@ -118,3 +118,11 @@ Why: Conscientiousness predicts job performance across roles. Treating traits as
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Herzberg, Expectancy theory, Equity theory, Goal-setting theory).
 Model: What does Herzberg's two-factor theory say? Hygiene factors prevent dissatisfaction while motivators create satisfaction. What are the three links of expectancy theory? Effort leads to performance (expectancy), performance to outcomes (instrumentality), and outcomes are valued (valence). What does equity theory propose? People compare their input-outcome ratio with others' and act to reduce perceived unfairness.
+
+Type: explain
+Q: Compare Herzberg and Expectancy theory. What is each one, and what is the key difference between them?
+Model: What does Herzberg's two-factor theory say? Hygiene factors prevent dissatisfaction while motivators create satisfaction. What are the three links of expectancy theory? Effort leads to performance (expectancy), performance to outcomes (instrumentality), and outcomes are valued (valence).
+
+Type: explain
+Q: Compare Equity theory and Goal-setting theory. What is each one, and what is the key difference between them?
+Model: What does equity theory propose? People compare their input-outcome ratio with others' and act to reduce perceived unfairness. What kind of goals improve performance most? Specific, challenging goals with feedback and commitment.

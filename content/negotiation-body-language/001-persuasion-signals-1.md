@@ -119,3 +119,11 @@ Why: Shows respect and uncovers needs. Faking attention is obvious.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (BATNA, ZOPA, Anchoring in negotiation, Interests vs positions).
 Model: What is a BATNA? Your best alternative to a negotiated agreement, setting your walk-away power. What is a ZOPA? The zone of possible agreement where both sides' acceptable ranges overlap. Why make the first offer? It anchors the range around your number.
+
+Type: explain
+Q: Compare BATNA and ZOPA. What is each one, and what is the key difference between them?
+Model: What is a BATNA? Your best alternative to a negotiated agreement, setting your walk-away power. What is a ZOPA? The zone of possible agreement where both sides' acceptable ranges overlap.
+
+Type: explain
+Q: Compare Anchoring in negotiation and Interests vs positions. What is each one, and what is the key difference between them?
+Model: Why make the first offer? It anchors the range around your number. What is the difference between interests and positions? Positions are what people demand, interests are why they want it.

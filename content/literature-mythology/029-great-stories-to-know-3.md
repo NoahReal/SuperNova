@@ -65,3 +65,11 @@ Choices: Hamlet ; Medea
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Le Morte d'Arthur, Journey to the West, Romance of the Three Kingdoms, Don Quixote).
 Model: Which work is this: Arthur, the Round Table, Lancelot and Guinevere, the Grail quest and the fall of Camelot. Le Morte d'Arthur. Which work is this: The monk Xuanzang travels to India for scriptures, protected by the Monkey King Sun Wukong. Journey to the West. Which work is this: The fall of the Han dynasty and wars of Liu Bei, Cao Cao and Sun Quan. Romance of the Three Kingdoms.
+
+Type: explain
+Q: Compare Le Morte d'Arthur and Journey to the West. What is each one, and what is the key difference between them?
+Model: Which work is this: Arthur, the Round Table, Lancelot and Guinevere, the Grail quest and the fall of Camelot. Le Morte d'Arthur. Which work is this: The monk Xuanzang travels to India for scriptures, protected by the Monkey King Sun Wukong. Journey to the West.
+
+Type: explain
+Q: Compare Romance of the Three Kingdoms and Don Quixote. What is each one, and what is the key difference between them?
+Model: Which work is this: The fall of the Han dynasty and wars of Liu Bei, Cao Cao and Sun Quan. Romance of the Three Kingdoms. Which work is this: A gentleman who has read too many romances becomes a knight, tilting at windmills with his squire Sancho Panza. Don Quixote.

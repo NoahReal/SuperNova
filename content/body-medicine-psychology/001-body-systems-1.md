@@ -28,35 +28,43 @@ Nervous: Controls the body with electrical and chemical signals; brain has about
 ## Questions
 
 Type: short
-Q: Which body system fits this description: Support, protection, movement, blood cell production in marrow, the femur is the longest bone, the stapes (ear) the smallest.
+Q: Support, protection, movement, blood cell production in marrow, the femur is the longest bone, the stapes (ear) the smallest. Which body system is this?
 A: Skeletal
 Choices: Integumentary ; Urinary
 
 Type: short
-Q: Which body system fits this description: Movement and posture, skeletal (voluntary), smooth (organs) and cardiac (heart) muscle.
+Q: Movement and posture, skeletal (voluntary), smooth (organs) and cardiac (heart) muscle. Which body system is this?
 A: Muscular
 Choices: Skeletal ; Respiratory
 
 Type: short
-Q: Which body system fits this description: Pumps blood carrying oxygen and nutrients, the heart beats about 100,000 times a day.
+Q: Pumps blood carrying oxygen and nutrients, the heart beats about 100,000 times a day. Which body system is this?
 A: Circulatory
 Choices: Muscular ; Reproductive
 
 Type: short
-Q: Which body system fits this description: Brings in oxygen and removes carbon dioxide, gas exchange in alveoli.
+Q: Brings in oxygen and removes carbon dioxide, gas exchange in alveoli. Which body system is this?
 A: Respiratory
 Choices: Skeletal ; Muscular
 
 Type: short
-Q: Which body system fits this description: Breaks down food and absorbs nutrients, small intestine is about 6 m long.
+Q: Breaks down food and absorbs nutrients, small intestine is about 6 m long. Which body system is this?
 A: Digestive
 Choices: Reproductive ; Skeletal
 
 Type: short
-Q: Which body system fits this description: Controls the body with electrical and chemical signals, brain has about 86 billion neurons.
+Q: Controls the body with electrical and chemical signals, brain has about 86 billion neurons. Which body system is this?
 A: Nervous
 Choices: Urinary ; Circulatory
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Skeletal, Muscular, Circulatory, Respiratory).
 Model: Skeletal: Support, protection, movement, blood cell production in marrow, the femur is the longest bone, the stapes (ear) the smallest. Muscular: Movement and posture, skeletal (voluntary), smooth (organs) and cardiac (heart) muscle. Circulatory: Pumps blood carrying oxygen and nutrients, the heart beats about 100,000 times a day.
+
+Type: explain
+Q: Compare Skeletal and Muscular. What is each one, and what is the key difference between them?
+Model: Skeletal: Support, protection, movement, blood cell production in marrow, the femur is the longest bone, the stapes (ear) the smallest. Muscular: Movement and posture, skeletal (voluntary), smooth (organs) and cardiac (heart) muscle.
+
+Type: explain
+Q: Compare Circulatory and Respiratory. What is each one, and what is the key difference between them?
+Model: Circulatory: Pumps blood carrying oxygen and nutrients, the heart beats about 100,000 times a day. Respiratory: Brings in oxygen and removes carbon dioxide, gas exchange in alveoli.

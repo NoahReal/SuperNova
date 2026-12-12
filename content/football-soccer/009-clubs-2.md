@@ -55,55 +55,68 @@ Real Madrid: The most successful club in European history with a record 15 Europ
 ## Questions
 
 Type: short
-Q: Which club fits this description: Small south-coast club that rose from near-bankruptcy in the lower leagues to the Premier League. Known for attacking football and a tiny stadium.
+Q: Small south-coast club that rose from near-bankruptcy in the lower leagues to the Premier League. Known for attacking football and a tiny stadium. Which club is this?
 A: Bournemouth
 Choices: Dinamo Zagreb ; Enyimba
 
 Type: short
-Q: Which club fits this description: South-coast club famous for its academy, which produced Gareth Bale, Theo Walcott and Alex Oxlade-Chamberlain. Nicknamed the Saints.
+Q: South-coast club famous for its academy, which produced Gareth Bale, Theo Walcott and Alex Oxlade-Chamberlain. Nicknamed the Saints. Which club is this?
 A: Southampton
 Choices: Mamelodi Sundowns ; Independiente del Valle
 
 Type: short
-Q: Which club fits this description: Lancashire town club and a founding member of the Football League, with two English titles. Known for a hard-working, often yo-yo existence between divisions.
+Q: Lancashire town club and a founding member of the Football League, with two English titles. Known for a hard-working, often yo-yo existence between divisions. Which club is this?
 A: Burnley
 Choices: Maccabi Haifa ; São Paulo
 
 Type: short
-Q: Which club fits this description: One of England's oldest clubs, playing at Bramall Lane, among the oldest stadiums in the world still hosting pro football. City rivals of Sheffield Wednesday.
+Q: One of England's oldest clubs, playing at Bramall Lane, among the oldest stadiums in the world still hosting pro football. City rivals of Sheffield Wednesday. Which club is this?
 A: Sheffield United
 Choices: Mainz 05 ; PAOK
 
 Type: short
-Q: Which club fits this description: Won the 1994-95 Premier League title with Alan Shearer's goals and Jack Walker's money. One of the original Football League clubs.
+Q: Won the 1994-95 Premier League title with Alan Shearer's goals and Jack Walker's money. One of the original Football League clubs. Which club is this?
 A: Blackburn Rovers
 Choices: Fortaleza ; Coventry City
 
 Type: short
-Q: Which club fits this description: Norfolk club nicknamed the Canaries, known for frequent promotions and relegations. Once part-owned by celebrity chef Delia Smith.
+Q: Norfolk club nicknamed the Canaries, known for frequent promotions and relegations. Once part-owned by celebrity chef Delia Smith. Which club is this?
 A: Norwich City
 Choices: Lokomotiv Moscow ; Osasuna
 
 Type: short
-Q: Which club fits this description: Two-time English champions in the 1970s under Brian Clough and Dave Mackay. Battled serious financial trouble in the 2020s.
+Q: Two-time English champions in the 1970s under Brian Clough and Dave Mackay. Battled serious financial trouble in the 2020s. Which club is this?
 A: Derby County
 Choices: Basel ; Monaco
 
 Type: short
-Q: Which club fits this description: Hertfordshire club once chaired by Elton John, who helped take them from the fourth tier to the top flight in the 1980s. Known for frequently changing managers.
+Q: Hertfordshire club once chaired by Elton John, who helped take them from the fourth tier to the top flight in the 1980s. Known for frequently changing managers. Which club is this?
 A: Watford
 Choices: Slavia Prague ; Panathinaikos
 
 Type: short
-Q: Which club fits this description: Midlands club that won the 1987 FA Cup and spent 34 straight years in the top flight. Fought through stadium disputes and lower-league years in the 2010s.
+Q: Midlands club that won the 1987 FA Cup and spent 34 straight years in the top flight. Fought through stadium disputes and lower-league years in the 2010s. Which club is this?
 A: Coventry City
 Choices: Spartak Moscow ; Málaga
 
 Type: short
-Q: Which club fits this description: Second-city club and Aston Villa's rivals, winners of the League Cup in 1963 and 2011. Part-owned by NFL legend Tom Brady since 2023.
+Q: Second-city club and Aston Villa's rivals, winners of the League Cup in 1963 and 2011. Part-owned by NFL legend Tom Brady since 2023. Which club is this?
 A: Birmingham City
 Choices: West Ham United ; Red Star Belgrade
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bournemouth, Southampton, Ipswich Town, Burnley).
 Model: Bournemouth: Small south-coast club that rose from near-bankruptcy in the lower leagues to the Premier League. Known for attacking football and a tiny stadium. Southampton: South-coast club famous for its academy, which produced Gareth Bale, Theo Walcott and Alex Oxlade-Chamberlain. Nicknamed the Saints. Ipswich Town: Suffolk club that won the 1962 English title and the 1981 UEFA Cup under Alf Ramsey and Bobby Robson.
+
+Type: explain
+Q: Compare Bournemouth and Southampton. What is each one, and what is the key difference between them?
+Model: Bournemouth: Small south-coast club that rose from near-bankruptcy in the lower leagues to the Premier League. Known for attacking football and a tiny stadium. Southampton: South-coast club famous for its academy, which produced Gareth Bale, Theo Walcott and Alex Oxlade-Chamberlain. Nicknamed the Saints.
+
+Type: explain
+Q: Compare Ipswich Town and Burnley. What is each one, and what is the key difference between them?
+Model: Ipswich Town: Suffolk club that won the 1962 English title and the 1981 UEFA Cup under Alf Ramsey and Bobby Robson. Burnley: Lancashire town club and a founding member of the Football League, with two English titles. Known for a hard-working, often yo-yo existence between divisions.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: West Bromwich Albion ; Ipswich Town ; Blackburn Rovers ; Middlesbrough ; Wrexham
+Why: West Bromwich Albion: 1920. Ipswich Town: 1962. Blackburn Rovers: 1994. Middlesbrough: 2004. Wrexham: 2021.

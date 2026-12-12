@@ -32,30 +32,38 @@ Nicaragua: Largest country in Central America, home to big freshwater Lake Nicar
 ## Questions
 
 Type: short
-Q: Which countries & region fits this description: The world's second-largest country by area, with 10 provinces and 3 territories. Capital is Ottawa, most people live within about 200 km of the US border.
+Q: The world's second-largest country by area, with 10 provinces and 3 territories. Capital is Ottawa, most people live within about 200 km of the US border. Which country or region is this?
 A: Canada
 Choices: West Virginia ; Delaware
 
 Type: short
-Q: Which countries & region fits this description: Federal republic of 50 states and the world's largest economy. Capital is Washington, D.C.
+Q: Federal republic of 50 states and the world's largest economy. Capital is Washington, D.C. Which country or region is this?
 A: United States
 Choices: Utah ; Arizona
 
 Type: short
-Q: Which countries & region fits this description: Only English-official country in Central America, famous for its barrier reef. Capital is Belmopan.
+Q: Only English-official country in Central America, famous for its barrier reef. Capital is Belmopan. Which country or region is this?
 A: Belize
 Choices: Indiana ; Nevada
 
 Type: short
-Q: Which countries & region fits this description: Central American country with Caribbean and Pacific coasts. Capital is Tegucigalpa.
+Q: Central American country with Caribbean and Pacific coasts. Capital is Tegucigalpa. Which country or region is this?
 A: Honduras
 Choices: Ohio ; Puerto Rico
 
 Type: short
-Q: Which countries & region fits this description: Smallest and most densely populated country in Central America. Capital is San Salvador.
+Q: Smallest and most densely populated country in Central America. Capital is San Salvador. Which country or region is this?
 A: El Salvador
 Choices: New Brunswick ; Ontario
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Canada, United States, Mexico, Guatemala).
 Model: Canada: The world's second-largest country by area, with 10 provinces and 3 territories. Capital is Ottawa, most people live within about 200 km of the US border. United States: Federal republic of 50 states and the world's largest economy. Capital is Washington, D.C. Mexico: Spanish-speaking country of 31 states plus Mexico City, its capital and one of the largest cities in the world.
+
+Type: explain
+Q: Compare Canada and United States. What is each one, and what is the key difference between them?
+Model: Canada: The world's second-largest country by area, with 10 provinces and 3 territories. Capital is Ottawa, most people live within about 200 km of the US border. United States: Federal republic of 50 states and the world's largest economy. Capital is Washington, D.C.
+
+Type: explain
+Q: Compare Mexico and Guatemala. What is each one, and what is the key difference between them?
+Model: Mexico: Spanish-speaking country of 31 states plus Mexico City, its capital and one of the largest cities in the world. Guatemala: Central American country with the largest population in the region and many Mayan ruins. Capital is Guatemala City.

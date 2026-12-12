@@ -45,55 +45,63 @@ Eswatini: One of the world's last absolute monarchies, formerly Swaziland.
 ## Questions
 
 Type: short
-Q: Which country fits this description: Landlocked heart of Central Europe, famous for beer and castles.
+Q: Landlocked heart of Central Europe, famous for beer and castles. Which country is this?
 A: Czechia
 Choices: Liberia ; Honduras
 
 Type: short
-Q: Which country fits this description: World's largest cocoa producer, Abidjan is the economic capital.
+Q: World's largest cocoa producer, Abidjan is the economic capital. Which country is this?
 A: Côte d'Ivoire (Ivory Coast)
 Choices: Lesotho ; Ethiopia
 
 Type: short
-Q: Which country fits this description: Africa's second-largest country, with most of the Congo rainforest and huge mineral wealth.
+Q: Africa's second-largest country, with most of the Congo rainforest and huge mineral wealth. Which country is this?
 A: Democratic Republic of the Congo
 Choices: Greece ; Poland
 
 Type: short
-Q: Which country fits this description: Strategic port at the mouth of the Red Sea, hosting several foreign military bases.
+Q: Strategic port at the mouth of the Red Sea, hosting several foreign military bases. Which country is this?
 A: Djibouti
 Choices: Comoros ; Belarus
 
 Type: short
-Q: Which country fits this description: Green with a cross of yellow, black and white and a sisserou parrot
+Q: Green with a cross of yellow, black and white and a sisserou parrot. Which country is this?
 A: Dominica
 Choices: Oman ; Monaco
 
 Type: short
-Q: Which country fits this description: Named after the equator, owns the Galápagos Islands.
+Q: Named after the equator, owns the Galápagos Islands. Which country is this?
 A: Ecuador
 Choices: Sweden ; Samoa
 
 Type: short
-Q: Which country fits this description: Red, white and black stripes with the golden Eagle of Saladin
+Q: Red, white and black stripes with the golden Eagle of Saladin. Which country is this?
 A: Egypt
 Choices: Morocco ; Spain
 
 Type: short
-Q: Which country fits this description: Smallest Central American country, first to make Bitcoin legal tender (2021).
+Q: Smallest Central American country, first to make Bitcoin legal tender (2021). Which country is this?
 A: El Salvador
 Choices: Guinea-Bissau ; Ecuador
 
 Type: short
-Q: Which country fits this description: Red triangle with green and blue triangles and a gold olive wreath
+Q: Red triangle with green and blue triangles and a gold olive wreath. Which country is this?
 A: Eritrea
 Choices: Costa Rica ; Belize
 
 Type: short
-Q: Which country fits this description: One of the most digital societies in the world, birthplace of Skype.
+Q: One of the most digital societies in the world, birthplace of Skype. Which country is this?
 A: Estonia
 Choices: Cyprus ; Suriname
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Czechia, Côte d'Ivoire (Ivory Coast), Democratic Republic of the Congo, Denmark).
 Model: Czechia: Landlocked heart of Central Europe, famous for beer and castles. Côte d'Ivoire (Ivory Coast): World's largest cocoa producer, Abidjan is the economic capital. Democratic Republic of the Congo: Africa's second-largest country, with most of the Congo rainforest and huge mineral wealth.
+
+Type: explain
+Q: Compare Czechia and Côte d'Ivoire (Ivory Coast). What is each one, and what is the key difference between them?
+Model: Czechia: Landlocked heart of Central Europe, famous for beer and castles. Côte d'Ivoire (Ivory Coast): World's largest cocoa producer, Abidjan is the economic capital.
+
+Type: explain
+Q: Compare Democratic Republic of the Congo and Denmark. What is each one, and what is the key difference between them?
+Model: Democratic Republic of the Congo: Africa's second-largest country, with most of the Congo rainforest and huge mineral wealth. Denmark: Its flag, the Dannebrog, is the oldest national flag still in use.

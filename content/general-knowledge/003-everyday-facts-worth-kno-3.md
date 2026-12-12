@@ -93,3 +93,16 @@ Why: Cables carry the load. Wind and quakes drive design.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (National symbols, Famous explorers, Everyday economics, Maps and projections).
 Model: What is the origin of the maple leaf on Canada's flag? The 1965 flag adopted the maple leaf, long a Canadian emblem. Who first reached the South Pole? Roald Amundsen in 1911, beating Scott. Why do prices rise at holidays? Demand surges while supply stays fixed.
+
+Type: explain
+Q: Compare National symbols and Famous explorers. What is each one, and what is the key difference between them?
+Model: What is the origin of the maple leaf on Canada's flag? The 1965 flag adopted the maple leaf, long a Canadian emblem. Who first reached the South Pole? Roald Amundsen in 1911, beating Scott.
+
+Type: explain
+Q: Compare Everyday economics and Maps and projections. What is each one, and what is the key difference between them?
+Model: Why do prices rise at holidays? Demand surges while supply stays fixed. Why does the Mercator map distort size? It preserves angles for navigation but inflates areas near the poles.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Famous explorers ; Human rights ; National symbols
+Why: Famous explorers: 1911. Human rights: 1948. National symbols: 1965.

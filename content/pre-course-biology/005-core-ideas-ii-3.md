@@ -95,3 +95,11 @@ Why: It limits how many predators an area can support. Thinking energy is recycl
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Photosynthesis, Cellular respiration, Enzymes, Homeostasis).
 Model: What are the inputs and outputs of photosynthesis? Light, carbon dioxide and water produce glucose and oxygen. What is the overall purpose of cellular respiration? To release energy from glucose and store it as ATP. How do enzymes speed up reactions? They lower the activation energy without being consumed.
+
+Type: explain
+Q: Compare Photosynthesis and Cellular respiration. What is each one, and what is the key difference between them?
+Model: What are the inputs and outputs of photosynthesis? Light, carbon dioxide and water produce glucose and oxygen. What is the overall purpose of cellular respiration? To release energy from glucose and store it as ATP.
+
+Type: explain
+Q: Compare Enzymes and Homeostasis. What is each one, and what is the key difference between them?
+Model: How do enzymes speed up reactions? They lower the activation energy without being consumed. What is homeostasis? Maintaining a stable internal environment through feedback.

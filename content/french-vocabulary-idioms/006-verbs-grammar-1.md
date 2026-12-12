@@ -82,3 +82,11 @@ Why: It marks events as not yet real or subjective. Forms are tricky for irregul
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Être and avoir, Passé composé with être, Tu vs vous, Gender of nouns).
 Model: Why must you master être and avoir first? They are the two most common verbs and auxiliaries that build compound tenses. Which verbs take être in the passé composé? Verbs of movement and state change (aller, venir, arriver, partir, naître, mourir) and all reflexive verbs. When do you use vous instead of tu? Vous for strangers, elders, formal situations and plural, tu for friends and family.
+
+Type: explain
+Q: Compare Être and avoir and Passé composé with être. What is each one, and what is the key difference between them?
+Model: Why must you master être and avoir first? They are the two most common verbs and auxiliaries that build compound tenses. Which verbs take être in the passé composé? Verbs of movement and state change (aller, venir, arriver, partir, naître, mourir) and all reflexive verbs.
+
+Type: explain
+Q: Compare Tu vs vous and Gender of nouns. What is each one, and what is the key difference between them?
+Model: When do you use vous instead of tu? Vous for strangers, elders, formal situations and plural, tu for friends and family. How do you know whether a French noun is masculine or feminine? Learn the article with the noun, since endings give hints (-tion is feminine, -age masculine).

@@ -31,40 +31,48 @@ Alhambra: Moorish palace with intricate tilework.
 ## Questions
 
 Type: short
-Q: Which world landmark fits this description: Church, then mosque, museum and mosque again.
+Q: Church, then mosque, museum and mosque again. Which world landmark is this?
 A: Hagia Sophia
 Choices: Golden Gate Bridge ; Pantheon
 
 Type: short
-Q: Which world landmark fits this description: Inca citadel in the Andes.
+Q: Inca citadel in the Andes. Which world landmark is this?
 A: Machu Picchu
 Choices: Notre-Dame de Paris ; Statue of Liberty
 
 Type: short
-Q: Which world landmark fits this description: Maya pyramid El Castillo.
+Q: Maya pyramid El Castillo. Which world landmark is this?
 A: Chichén Itzá
 Choices: Château Frontenac ; Golden Gate Bridge
 
 Type: short
-Q: Which world landmark fits this description: Largest religious monument.
+Q: Largest religious monument. Which world landmark is this?
 A: Angkor Wat
 Choices: Colosseum ; Stonehenge
 
 Type: short
-Q: Which world landmark fits this description: Shah Jahan's marble tomb for his wife Mumtaz Mahal.
+Q: Shah Jahan's marble tomb for his wife Mumtaz Mahal. Which world landmark is this?
 A: Taj Mahal
 Choices: Empire State Building ; St. Basil's Cathedral
 
 Type: short
-Q: Which world landmark fits this description: Imperial palace of the Ming and Qing.
+Q: Imperial palace of the Ming and Qing. Which world landmark is this?
 A: Forbidden City
 Choices: Angkor Wat ; Taj Mahal
 
 Type: short
-Q: Which world landmark fits this description: Moorish palace with intricate tilework.
+Q: Moorish palace with intricate tilework. Which world landmark is this?
 A: Alhambra
 Choices: Christ the Redeemer ; Great Pyramid of Giza
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hagia Sophia, Machu Picchu, Chichén Itzá, Angkor Wat).
 Model: Hagia Sophia: Church, then mosque, museum and mosque again. Machu Picchu: Inca citadel in the Andes. Chichén Itzá: Maya pyramid El Castillo.
+
+Type: explain
+Q: Compare Hagia Sophia and Machu Picchu. What is each one, and what is the key difference between them?
+Model: Hagia Sophia: Church, then mosque, museum and mosque again. Machu Picchu: Inca citadel in the Andes.
+
+Type: explain
+Q: Compare Chichén Itzá and Angkor Wat. What is each one, and what is the key difference between them?
+Model: Chichén Itzá: Maya pyramid El Castillo. Angkor Wat: Largest religious monument.

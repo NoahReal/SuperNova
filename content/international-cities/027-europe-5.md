@@ -134,3 +134,11 @@ Why: Bilbao sits on a river and on a coast, at about 43.3°N, 2.9°W. Place it o
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Verona, Madrid, Barcelona, Seville).
 Model: Verona, Italy.: Romeo and Juliet's setting and an ancient arena. Where is Madrid, and what is it best known for? Spain. The royal capital in the centre with the Prado museum. Where is Barcelona, and what is it best known for? Spain. Gaudí's Sagrada Família, beaches and Catalan culture.
+
+Type: explain
+Q: Compare Verona and Madrid. What is each one, and what is the key difference between them?
+Model: Verona, Italy.: Romeo and Juliet's setting and an ancient arena. Where is Madrid, and what is it best known for? Spain. The royal capital in the centre with the Prado museum.
+
+Type: explain
+Q: Compare Barcelona and Seville. What is each one, and what is the key difference between them?
+Model: Where is Barcelona, and what is it best known for? Spain. Gaudí's Sagrada Família, beaches and Catalan culture. Where is Seville, and what is it best known for? Spain. Flamenco, orange trees and the Alcázar.

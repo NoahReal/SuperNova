@@ -33,45 +33,53 @@ Gottlob Frege: Founded modern logic.
 ## Questions
 
 Type: short
-Q: Which philosopher fits this description: History unfolds through dialectic (thesis, antithesis, synthesis), Phenomenology of Spirit.
+Q: History unfolds through dialectic (thesis, antithesis, synthesis), Phenomenology of Spirit. Which philosopher is this?
 A: G. W. F. Hegel
 Choices: Heraclitus ; Ludwig Wittgenstein
 
 Type: short
-Q: Which philosopher fits this description: Life is driven by a blind, restless will that causes suffering.
+Q: Life is driven by a blind, restless will that causes suffering. Which philosopher is this?
 A: Arthur Schopenhauer
 Choices: Francis Bacon ; Adi Shankara
 
 Type: short
-Q: Which philosopher fits this description: On Liberty: the harm principle, The Subjection of Women.
+Q: On Liberty: the harm principle, The Subjection of Women. Which philosopher is this?
 A: John Stuart Mill
 Choices: George Berkeley ; G. W. F. Hegel
 
 Type: short
-Q: Which philosopher fits this description: "Leap of faith", anxiety, the individual before God.
+Q: "Leap of faith", anxiety, the individual before God. Which philosopher is this?
 A: Søren Kierkegaard
 Choices: Michel de Montaigne ; Seneca
 
 Type: short
-Q: Which philosopher fits this description: History is class struggle, capitalism exploits workers, Das Kapital.
+Q: History is class struggle, capitalism exploits workers, Das Kapital. Which philosopher is this?
 A: Karl Marx
 Choices: Epicurus ; Confucius
 
 Type: short
-Q: Which philosopher fits this description: "God is dead", will to power, the Übermensch, Thus Spoke Zarathustra.
+Q: "God is dead", will to power, the Übermensch, Thus Spoke Zarathustra. Which philosopher is this?
 A: Friedrich Nietzsche
 Choices: John Rawls ; Edmund Burke
 
 Type: short
-Q: Which philosopher fits this description: Truth is what works, founder of American psychology.
+Q: Truth is what works, founder of American psychology. Which philosopher is this?
 A: William James
 Choices: Thomas Hobbes ; Mencius
 
 Type: short
-Q: Which philosopher fits this description: Founded modern logic.
+Q: Founded modern logic. Which philosopher is this?
 A: Gottlob Frege
 Choices: Zhuangzi ; Søren Kierkegaard
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (G. W. F. Hegel, Arthur Schopenhauer, John Stuart Mill, Søren Kierkegaard).
 Model: G. W. F. Hegel: History unfolds through dialectic (thesis, antithesis, synthesis), Phenomenology of Spirit. Arthur Schopenhauer: Life is driven by a blind, restless will that causes suffering. John Stuart Mill: On Liberty: the harm principle, The Subjection of Women.
+
+Type: explain
+Q: Compare G. W. F. Hegel and Arthur Schopenhauer. What is each one, and what is the key difference between them?
+Model: G. W. F. Hegel: History unfolds through dialectic (thesis, antithesis, synthesis), Phenomenology of Spirit. Arthur Schopenhauer: Life is driven by a blind, restless will that causes suffering.
+
+Type: explain
+Q: Compare John Stuart Mill and Søren Kierkegaard. What is each one, and what is the key difference between them?
+Model: John Stuart Mill: On Liberty: the harm principle, The Subjection of Women. Søren Kierkegaard: "Leap of faith", anxiety, the individual before God.

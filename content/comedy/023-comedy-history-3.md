@@ -27,30 +27,38 @@ Canadian comedy pipeline: Canadians like Lorne Michaels, Mike Myers, Jim Carrey 
 ## Questions
 
 Type: short
-Q: Which comedy history fits this description: Seinfeld, Friends and The Simpsons dominated.
+Q: Seinfeld, Friends and The Simpsons dominated. Which comedy history is this?
 A: Sitcom golden age
 Choices: Shakespearean comedy ; Podcast and streaming era
 
 Type: short
-Q: Which comedy history fits this description: The Office, Curb and Trailer Park Boys.
+Q: The Office, Curb and Trailer Park Boys. Which comedy history is this?
 A: Cringe and mockumentary
 Choices: Radio comedy ; Stand-up boom
 
 Type: short
-Q: Which comedy history fits this description: YouTube, Vine and Twitter, sketch groups and viral clips.
+Q: YouTube, Vine and Twitter, sketch groups and viral clips. Which comedy history is this?
 A: Internet comedy
 Choices: Cringe and mockumentary ; Canadian comedy pipeline
 
 Type: short
-Q: Which comedy history fits this description: Netflix specials, TikTok crowd work and comedy podcasts, arena tours.
+Q: Netflix specials, TikTok crowd work and comedy podcasts, arena tours. Which comedy history is this?
 A: Podcast and streaming era
 Choices: Commedia dell'arte ; Sketch boom
 
 Type: short
-Q: Which comedy history fits this description: Canadians like Lorne Michaels, Mike Myers, Jim Carrey and Martin Short shaped American comedy, Just for Laughs in Montreal is the world's largest comedy festiva
+Q: Canadians like Lorne Michaels, Mike Myers, Jim Carrey and Martin Short shaped American comedy, Just for Laughs in Montreal is the world's largest comedy festiva. Which comedy history is this?
 A: Canadian comedy pipeline
 Choices: Roman comedy ; Molière
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sitcom golden age, Cringe and mockumentary, Internet comedy, Podcast and streaming era).
 Model: Sitcom golden age: Seinfeld, Friends and The Simpsons dominated. Cringe and mockumentary: The Office, Curb and Trailer Park Boys. Internet comedy: YouTube, Vine and Twitter, sketch groups and viral clips.
+
+Type: explain
+Q: Compare Sitcom golden age and Cringe and mockumentary. What is each one, and what is the key difference between them?
+Model: Sitcom golden age: Seinfeld, Friends and The Simpsons dominated. Cringe and mockumentary: The Office, Curb and Trailer Park Boys.
+
+Type: explain
+Q: Compare Internet comedy and Podcast and streaming era. What is each one, and what is the key difference between them?
+Model: Internet comedy: YouTube, Vine and Twitter, sketch groups and viral clips. Podcast and streaming era: Netflix specials, TikTok crowd work and comedy podcasts, arena tours.

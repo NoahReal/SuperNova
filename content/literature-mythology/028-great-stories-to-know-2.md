@@ -70,3 +70,11 @@ Choices: Les Misérables ; Jane Eyre
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Beowulf, One Thousand and One Nights, Shahnameh, The Tale of Genji).
 Model: Which work is this: Beowulf kills Grendel and Grendel's mother, then as an old king dies killing a dragon. Beowulf. Which work is this: Scheherazade tells a king a story each night to delay her execution: Sinbad, Aladdin and Ali Baba (the last two added by Antoine Galland). One Thousand and One Nights. Which work is this: History of Iran's kings and heroes, including Rostam and the tragedy of Rostam and Sohrab. Shahnameh.
+
+Type: explain
+Q: Compare Beowulf and One Thousand and One Nights. What is each one, and what is the key difference between them?
+Model: Which work is this: Beowulf kills Grendel and Grendel's mother, then as an old king dies killing a dragon. Beowulf. Which work is this: Scheherazade tells a king a story each night to delay her execution: Sinbad, Aladdin and Ali Baba (the last two added by Antoine Galland). One Thousand and One Nights.
+
+Type: explain
+Q: Compare Shahnameh and The Tale of Genji. What is each one, and what is the key difference between them?
+Model: Which work is this: History of Iran's kings and heroes, including Rostam and the tragedy of Rostam and Sohrab. Shahnameh. Which work is this: The loves and life of the "shining prince" Genji. The Tale of Genji.

@@ -93,3 +93,11 @@ Why: Geometry expresses unity and infinity. Climate shaped courtyards and water 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Coco Chanel (deep dive), Typography (deep dive), Color theory, Industrial design (deep dive)).
 Model: What did Chanel change in fashion? She freed women from corsets with simple jersey designs and the little black dress. What is the difference between serif and sans-serif? Serifs have small strokes at letter ends, sans-serif does not. What are complementary colors? Colors opposite on the color wheel, such as blue and orange, creating strong contrast.
+
+Type: explain
+Q: Compare Coco Chanel (deep dive) and Typography (deep dive). What is each one, and what is the key difference between them?
+Model: What did Chanel change in fashion? She freed women from corsets with simple jersey designs and the little black dress. What is the difference between serif and sans-serif? Serifs have small strokes at letter ends, sans-serif does not.
+
+Type: explain
+Q: Compare Color theory and Industrial design (deep dive). What is each one, and what is the key difference between them?
+Model: What are complementary colors? Colors opposite on the color wheel, such as blue and orange, creating strong contrast. What does good industrial design balance? Function, manufacturability, cost and appeal, as in Dieter Rams's principles.

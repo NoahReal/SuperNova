@@ -117,3 +117,11 @@ Why: 1863. Ended all slavery.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Federalist, Marbury, Louisiana Purchase, Monroe Doctrine).
 Model: What were the Federalist Papers? Essays supporting ratification of the Constitution. What did Marbury v Madison establish? Judicial review. What was the Louisiana Purchase? The 1803 acquisition from France doubling US size.
+
+Type: explain
+Q: Compare Federalist and Marbury. What is each one, and what is the key difference between them?
+Model: What were the Federalist Papers? Essays supporting ratification of the Constitution. What did Marbury v Madison establish? Judicial review.
+
+Type: explain
+Q: Compare Louisiana Purchase and Monroe Doctrine. What is each one, and what is the key difference between them?
+Model: What was the Louisiana Purchase? The 1803 acquisition from France doubling US size. What did the Monroe Doctrine declare? European colonization in the Americas was unwelcome.

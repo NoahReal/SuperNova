@@ -117,3 +117,11 @@ Why: Pollination. Pet.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Acid rain, Ozone, Montreal Protocol, Greenhouse effect).
 Model: What causes acid rain? Sulfur and nitrogen oxides from burning fuel. What does the ozone layer do? Absorbs harmful UV radiation. What did the Montreal Protocol do? Phased out ozone-depleting substances.
+
+Type: explain
+Q: Compare Acid rain and Ozone. What is each one, and what is the key difference between them?
+Model: What causes acid rain? Sulfur and nitrogen oxides from burning fuel. What does the ozone layer do? Absorbs harmful UV radiation.
+
+Type: explain
+Q: Compare Montreal Protocol and Greenhouse effect. What is each one, and what is the key difference between them?
+Model: What did the Montreal Protocol do? Phased out ozone-depleting substances. What is the greenhouse effect? Gases trapping heat in the atmosphere.

@@ -33,45 +33,53 @@ Francis of Assisi: Lived in poverty; patron saint of animals and ecology.
 ## Questions
 
 Type: short
-Q: Which religious figure fits this description: Final prophet of Islam.
+Q: Final prophet of Islam. Which religious figure is this?
 A: Muhammad
 Choices: Guru Nanak ; Pope Francis
 
 Type: short
-Q: Which religious figure fits this description: Muhammad's cousin and son-in-law, fourth caliph, first Shia Imam.
+Q: Muhammad's cousin and son-in-law, fourth caliph, first Shia Imam. Which religious figure is this?
 A: Ali ibn Abi Talib
 Choices: Siddhartha Gautama (Buddha) ; Isaiah, Jeremiah, Ezekiel
 
 Type: short
-Q: Which religious figure fits this description: Prince who found enlightenment under the Bodhi tree.
+Q: Prince who found enlightenment under the Bodhi tree. Which religious figure is this?
 A: Siddhartha Gautama (Buddha)
 Choices: Ali ibn Abi Talib ; John Calvin
 
 Type: short
-Q: Which religious figure fits this description: 24th tirthankara (teacher) of Jainism.
+Q: 24th tirthankara (teacher) of Jainism. Which religious figure is this?
 A: Mahavira
 Choices: Francis of Assisi ; Pope Leo XIV
 
 Type: short
-Q: Which religious figure fits this description: Founder of Sikhism.
+Q: Founder of Sikhism. Which religious figure is this?
 A: Guru Nanak
 Choices: Jesus of Nazareth ; Francis of Assisi
 
 Type: short
-Q: Which religious figure fits this description: c. 1500–1000 BCE (debated)
+Q: C. 1500–1000 BCE (debated). Which religious figure is this?
 A: Zoroaster (Zarathustra)
 Choices: Joseph Smith ; Rumi
 
 Type: short
-Q: Which religious figure fits this description: Persian mystic poet, one of the best-selling poets in the US.
+Q: Persian mystic poet, one of the best-selling poets in the US. Which religious figure is this?
 A: Rumi
 Choices: Mary ; Zoroaster (Zarathustra)
 
 Type: short
-Q: Which religious figure fits this description: Lived in poverty, patron saint of animals and ecology.
+Q: Lived in poverty, patron saint of animals and ecology. Which religious figure is this?
 A: Francis of Assisi
 Choices: David and Solomon ; Muhammad
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Muhammad, Ali ibn Abi Talib, Siddhartha Gautama (Buddha), Mahavira).
 Model: Muhammad: Final prophet of Islam. Ali ibn Abi Talib: Muhammad's cousin and son-in-law, fourth caliph, first Shia Imam. Siddhartha Gautama (Buddha): Prince who found enlightenment under the Bodhi tree.
+
+Type: explain
+Q: Compare Muhammad and Ali ibn Abi Talib. What is each one, and what is the key difference between them?
+Model: Muhammad: Final prophet of Islam. Ali ibn Abi Talib: Muhammad's cousin and son-in-law, fourth caliph, first Shia Imam.
+
+Type: explain
+Q: Compare Siddhartha Gautama (Buddha) and Mahavira. What is each one, and what is the key difference between them?
+Model: Siddhartha Gautama (Buddha): Prince who found enlightenment under the Bodhi tree. Mahavira: 24th tirthankara (teacher) of Jainism.

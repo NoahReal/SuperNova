@@ -117,3 +117,11 @@ Why: Plants and olive oil. Fast food.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (REM, Circadian, Melatonin, Sleep hygiene).
 Model: What is REM sleep for? Memory consolidation and emotional processing. What is the circadian rhythm? The roughly 24-hour body clock. What does melatonin do? Signals night to the body.
+
+Type: explain
+Q: Compare REM and Circadian. What is each one, and what is the key difference between them?
+Model: What is REM sleep for? Memory consolidation and emotional processing. What is the circadian rhythm? The roughly 24-hour body clock.
+
+Type: explain
+Q: Compare Melatonin and Sleep hygiene. What is each one, and what is the key difference between them?
+Model: What does melatonin do? Signals night to the body. What helps sleep hygiene? Consistent times, dark cool room, limited screens.

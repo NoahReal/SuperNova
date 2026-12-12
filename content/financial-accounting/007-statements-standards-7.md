@@ -117,3 +117,11 @@ Why: Accrual profit counts revenue when earned, not when cash arrives. Assuming 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Leases, Auditor role, Earnings quality, Free cash flow).
 Model: How do modern lease standards treat leases? Most leases are put on the balance sheet as a right-of-use asset and liability. What does an external auditor do? Provides an independent opinion on whether financial statements are fairly presented. What is earnings quality? How well reported profit reflects sustainable cash-generating performance.
+
+Type: explain
+Q: Compare Leases and Auditor role. What is each one, and what is the key difference between them?
+Model: How do modern lease standards treat leases? Most leases are put on the balance sheet as a right-of-use asset and liability. What does an external auditor do? Provides an independent opinion on whether financial statements are fairly presented.
+
+Type: explain
+Q: Compare Earnings quality and Free cash flow. What is each one, and what is the key difference between them?
+Model: What is earnings quality? How well reported profit reflects sustainable cash-generating performance. What is free cash flow? Operating cash flow minus capital expenditures.

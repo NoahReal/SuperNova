@@ -105,3 +105,11 @@ Why: Therapy. Natural.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (B cells, Antigen, Memory cells, Autoimmune).
 Model: What do B cells do? Make antibodies. What is an antigen? A molecule triggering an immune response. Why do memory cells matter? They enable faster responses on re-exposure.
+
+Type: explain
+Q: Compare B cells and Antigen. What is each one, and what is the key difference between them?
+Model: What do B cells do? Make antibodies. What is an antigen? A molecule triggering an immune response.
+
+Type: explain
+Q: Compare Memory cells and Autoimmune. What is each one, and what is the key difference between them?
+Model: Why do memory cells matter? They enable faster responses on re-exposure. What is an autoimmune disease? The immune system attacks the body's own tissue.

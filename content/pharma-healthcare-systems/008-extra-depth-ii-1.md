@@ -118,3 +118,11 @@ Why: Cheaper. Identical.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Drug development, Phases, FDA, Health Canada).
 Model: How long does drug development usually take? About 10 to 15 years. What are the clinical trial phases? Phase I safety, II efficacy, III large confirmation. What does the FDA do? Approves drugs and devices in the US.
+
+Type: explain
+Q: Compare Drug development and Phases. What is each one, and what is the key difference between them?
+Model: How long does drug development usually take? About 10 to 15 years. What are the clinical trial phases? Phase I safety, II efficacy, III large confirmation.
+
+Type: explain
+Q: Compare FDA and Health Canada. What is each one, and what is the key difference between them?
+Model: What does the FDA do? Approves drugs and devices in the US. What does Health Canada do? Regulates drugs and devices in Canada.

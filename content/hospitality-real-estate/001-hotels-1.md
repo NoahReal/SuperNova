@@ -82,3 +82,11 @@ Why: Hosts have low fixed cost and can switch between short and long-term use. L
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (RevPAR, Asset-light hotel brands, Fixed cost and discounting, Seasonality).
 Model: What is RevPAR and why do hotels track it? Revenue per available room equals occupancy times average daily rate. Why do big hotel chains own few hotels? They franchise or manage properties and collect fees, leaving owners with real estate risk. Why do hotels discount empty rooms last minute? A room's marginal cost is tiny, so any revenue above cleaning cost helps.
+
+Type: explain
+Q: Compare RevPAR and Asset-light hotel brands. What is each one, and what is the key difference between them?
+Model: What is RevPAR and why do hotels track it? Revenue per available room equals occupancy times average daily rate. Why do big hotel chains own few hotels? They franchise or manage properties and collect fees, leaving owners with real estate risk.
+
+Type: explain
+Q: Compare Fixed cost and discounting and Seasonality. What is each one, and what is the key difference between them?
+Model: Why do hotels discount empty rooms last minute? A room's marginal cost is tiny, so any revenue above cleaning cost helps. Why do resort prices swing so much across the year? Demand peaks in season while capacity is fixed.

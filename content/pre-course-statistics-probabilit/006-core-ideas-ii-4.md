@@ -83,3 +83,11 @@ Why: It explains why screening results need base rates. Ignoring the base rate.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Practical significance, Conditional probability, Independence, Mutually exclusive).
 Model: Why can a statistically significant result still be unimportant? With a large sample, tiny effects become significant even if they are too small to matter in practice. What does P(A given B) mean? The probability of A once you know B has happened. When are two events independent? When knowing one occurred does not change the probability of the other.
+
+Type: explain
+Q: Compare Practical significance and Conditional probability. What is each one, and what is the key difference between them?
+Model: Why can a statistically significant result still be unimportant? With a large sample, tiny effects become significant even if they are too small to matter in practice. What does P(A given B) mean? The probability of A once you know B has happened.
+
+Type: explain
+Q: Compare Independence and Mutually exclusive. What is each one, and what is the key difference between them?
+Model: When are two events independent? When knowing one occurred does not change the probability of the other. What does mutually exclusive mean? Two events cannot both happen at the same time.

@@ -71,3 +71,11 @@ Why: It links labour and GDP. Saying they move together.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kinked demand, Phillips curve, Money supply, Okun's law).
 Model: What does kinked demand explain? Price rigidity in oligopoly. What does the Phillips curve suggest? A short-run trade-off between inflation and unemployment. What is M2? A broad measure of money including cash and deposits.
+
+Type: explain
+Q: Compare Kinked demand and Phillips curve. What is each one, and what is the key difference between them?
+Model: What does kinked demand explain? Price rigidity in oligopoly. What does the Phillips curve suggest? A short-run trade-off between inflation and unemployment.
+
+Type: explain
+Q: Compare Money supply and Okun's law. What is each one, and what is the key difference between them?
+Model: What is M2? A broad measure of money including cash and deposits. What does Okun's law relate? Changes in unemployment to changes in output growth.

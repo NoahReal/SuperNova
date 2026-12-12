@@ -105,3 +105,11 @@ Why: Useful with unknown odds. Can be overly cautious.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Monte Carlo simulation, Insurance, Moral hazard, Adverse selection).
 Model: What is Monte Carlo simulation? Using many random trials to estimate outcomes. Why do risk-averse people buy insurance? They accept a small certain cost to avoid a large uncertain loss. What is moral hazard? People take more risk when protected from consequences.
+
+Type: explain
+Q: Compare Monte Carlo simulation and Insurance. What is each one, and what is the key difference between them?
+Model: What is Monte Carlo simulation? Using many random trials to estimate outcomes. Why do risk-averse people buy insurance? They accept a small certain cost to avoid a large uncertain loss.
+
+Type: explain
+Q: Compare Moral hazard and Adverse selection. What is each one, and what is the key difference between them?
+Model: What is moral hazard? People take more risk when protected from consequences. What is adverse selection? Those with the highest risk are most likely to seek coverage.

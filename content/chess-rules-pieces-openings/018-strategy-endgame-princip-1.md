@@ -106,3 +106,11 @@ Why: Isolated and doubled pawns create weaknesses. Pawn breaks can change struct
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Opening principles, Fork, Zugzwang, Passed pawn).
 Model: What are the three core opening principles? Control the center, develop pieces quickly and castle early for king safety. What is a fork? One piece attacks two or more enemy pieces at once, knights are famous for it. What is zugzwang? A position where any legal move worsens your position, so passing would be better.
+
+Type: explain
+Q: Compare Opening principles and Fork. What is each one, and what is the key difference between them?
+Model: What are the three core opening principles? Control the center, develop pieces quickly and castle early for king safety. What is a fork? One piece attacks two or more enemy pieces at once, knights are famous for it.
+
+Type: explain
+Q: Compare Zugzwang and Passed pawn. What is each one, and what is the key difference between them?
+Model: What is zugzwang? A position where any legal move worsens your position, so passing would be better. Why are passed pawns dangerous? No enemy pawns can stop them, so they threaten to promote.

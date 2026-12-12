@@ -118,3 +118,11 @@ Why: Large samples make tiny effects significant. Practical relevance.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sampling bias, Bayes in practice, Outliers, Variance).
 Model: What is sampling bias? A sample that doesn't represent the population. Why can a positive test be mostly false positives? Low prevalence swamps true cases. How do outliers affect the mean and median? They pull the mean but barely move the median.
+
+Type: explain
+Q: Compare Sampling bias and Bayes in practice. What is each one, and what is the key difference between them?
+Model: What is sampling bias? A sample that doesn't represent the population. Why can a positive test be mostly false positives? Low prevalence swamps true cases.
+
+Type: explain
+Q: Compare Outliers and Variance. What is each one, and what is the key difference between them?
+Model: How do outliers affect the mean and median? They pull the mean but barely move the median. What is variance? The average squared deviation from the mean.

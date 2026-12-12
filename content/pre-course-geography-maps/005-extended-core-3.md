@@ -119,3 +119,11 @@ Why: The others border Canada. Saying Ontario.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (International Date Line, Continents, Oceans, Largest country).
 Model: What is the International Date Line? An imaginary line near 180 degrees longitude where the calendar day changes. How many continents are there in the common model? Seven. What are the five oceans? Pacific, Atlantic, Indian, Southern and Arctic.
+
+Type: explain
+Q: Compare International Date Line and Continents. What is each one, and what is the key difference between them?
+Model: What is the International Date Line? An imaginary line near 180 degrees longitude where the calendar day changes. How many continents are there in the common model? Seven.
+
+Type: explain
+Q: Compare Oceans and Largest country. What is each one, and what is the key difference between them?
+Model: What are the five oceans? Pacific, Atlantic, Indian, Southern and Arctic. Which country is the largest by area? Russia.

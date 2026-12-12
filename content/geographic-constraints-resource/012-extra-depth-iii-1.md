@@ -81,3 +81,11 @@ Why: Commodity exporters swing. Saying tariffs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Opportunity cost, Non-renewable, Hotelling, Remoteness).
 Model: What is opportunity cost? The value of the next best alternative given up. What is a non-renewable resource? One that does not replenish on human timescales. What does Hotelling's rule suggest? Owners of exhaustible resources hold them until price rises with interest.
+
+Type: explain
+Q: Compare Opportunity cost and Non-renewable. What is each one, and what is the key difference between them?
+Model: What is opportunity cost? The value of the next best alternative given up. What is a non-renewable resource? One that does not replenish on human timescales.
+
+Type: explain
+Q: Compare Hotelling and Remoteness. What is each one, and what is the key difference between them?
+Model: What does Hotelling's rule suggest? Owners of exhaustible resources hold them until price rises with interest. Why does remoteness raise resource costs? Transport and infrastructure add expense.

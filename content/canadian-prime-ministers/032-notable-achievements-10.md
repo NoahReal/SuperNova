@@ -117,3 +117,16 @@ Why: Tie each achievement to one name and a decade. Many policies span governmen
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Brian Mulroney: GST, Brian Mulroney: Acid Rain Treaty, Brian Mulroney: NAFTA, Brian Mulroney: signature legacy).
 Model: Which prime minister is linked to GST (goods and services tax began in 1991)? Brian Mulroney. Which prime minister is linked to Acid Rain Treaty (signed with the US in 1991)? Brian Mulroney. Which prime minister is linked to NAFTA (negotiated and signed in 1992)? Brian Mulroney.
+
+Type: explain
+Q: Compare Brian Mulroney: GST and Brian Mulroney: Acid Rain Treaty. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to GST (goods and services tax began in 1991)? Brian Mulroney. Which prime minister is linked to Acid Rain Treaty (signed with the US in 1991)? Brian Mulroney.
+
+Type: explain
+Q: Compare Brian Mulroney: NAFTA and Brian Mulroney: signature legacy. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to NAFTA (negotiated and signed in 1992)? Brian Mulroney. Name two things Brian Mulroney is remembered for. Canada-US Free Trade Agreement, GST.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Brian Mulroney: GST ; Brian Mulroney: NAFTA ; Kim Campbell: First woman PM ; Jean Chrétien: Clarity Act
+Why: Brian Mulroney: GST: 1991. Brian Mulroney: NAFTA: 1992. Kim Campbell: First woman PM: 1993. Jean Chrétien: Clarity Act: 2000.

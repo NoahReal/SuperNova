@@ -58,3 +58,7 @@ Why: Adopted in 1947. Self-defence forces exist under it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Japan system, Japanese Diet, Article 9).
 Model: How is Japan governed? A parliamentary system with an emperor as symbolic head of state. What is the Diet? Japan's two-house parliament of House of Representatives and House of Councillors. What is Article 9 of Japan's constitution? A clause renouncing war and limiting military forces.
+
+Type: explain
+Q: Compare Japan system and Japanese Diet. What is each one, and what is the key difference between them?
+Model: How is Japan governed? A parliamentary system with an emperor as symbolic head of state. What is the Diet? Japan's two-house parliament of House of Representatives and House of Councillors.

@@ -119,3 +119,11 @@ Why: Integration reverses differentiation. Forgetting the constant.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Critical point, First derivative test, Concavity, Inflection point).
 Model: What is a critical point? A point where the derivative is zero or undefined. How does the first derivative test work? If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum. What does a positive second derivative mean? The graph is concave up.
+
+Type: explain
+Q: Compare Critical point and First derivative test. What is each one, and what is the key difference between them?
+Model: What is a critical point? A point where the derivative is zero or undefined. How does the first derivative test work? If the derivative changes from positive to negative, it is a local maximum, negative to positive, a minimum.
+
+Type: explain
+Q: Compare Concavity and Inflection point. What is each one, and what is the key difference between them?
+Model: What does a positive second derivative mean? The graph is concave up. What is an inflection point? Where concavity changes.

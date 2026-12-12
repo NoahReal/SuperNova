@@ -119,3 +119,11 @@ Why: Quality varies widely. Trusting the first result.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Public speaking, Active listening, Feedback, Plain language).
 Model: How can you reduce speaking anxiety? Prepare, practise aloud and focus on the message. What is active listening? Giving full attention and checking understanding. What makes feedback useful? Specific, timely and focused on behaviour or work.
+
+Type: explain
+Q: Compare Public speaking and Active listening. What is each one, and what is the key difference between them?
+Model: How can you reduce speaking anxiety? Prepare, practise aloud and focus on the message. What is active listening? Giving full attention and checking understanding.
+
+Type: explain
+Q: Compare Feedback and Plain language. What is each one, and what is the key difference between them?
+Model: What makes feedback useful? Specific, timely and focused on behaviour or work. What is plain language? Writing readers can understand at first reading.

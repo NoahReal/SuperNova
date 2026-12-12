@@ -105,3 +105,11 @@ Why: Each stops prices from reflecting true costs and benefits. Government fixes
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pigouvian tax, Tragedy of the commons, Adverse selection, Moral hazard).
 Model: What does a Pigouvian tax do? It sets a tax equal to the external cost so the producer pays the full social cost. What is the tragedy of the commons? Shared resources get overused because each user bears only a fraction of the cost. What is adverse selection? When one party knows more, causing the worse risks to be the ones who participate, as in insurance.
+
+Type: explain
+Q: Compare Pigouvian tax and Tragedy of the commons. What is each one, and what is the key difference between them?
+Model: What does a Pigouvian tax do? It sets a tax equal to the external cost so the producer pays the full social cost. What is the tragedy of the commons? Shared resources get overused because each user bears only a fraction of the cost.
+
+Type: explain
+Q: Compare Adverse selection and Moral hazard. What is each one, and what is the key difference between them?
+Model: What is adverse selection? When one party knows more, causing the worse risks to be the ones who participate, as in insurance. What is moral hazard? Taking more risk because someone else bears the cost.

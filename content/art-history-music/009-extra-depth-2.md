@@ -105,3 +105,11 @@ Why: Dali and Magritte are known. Calling it abstract only.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Baroque, Rembrandt, Impressionism, Monet).
 Model: What marks Baroque art? Drama, movement and strong contrast. What is Rembrandt known for? Dutch portraits and use of light. What defines Impressionism? Capturing light and fleeting moments with loose brushwork.
+
+Type: explain
+Q: Compare Baroque and Rembrandt. What is each one, and what is the key difference between them?
+Model: What marks Baroque art? Drama, movement and strong contrast. What is Rembrandt known for? Dutch portraits and use of light.
+
+Type: explain
+Q: Compare Impressionism and Monet. What is each one, and what is the key difference between them?
+Model: What defines Impressionism? Capturing light and fleeting moments with loose brushwork. What did Monet paint? Water Lilies and Impression, Sunrise.

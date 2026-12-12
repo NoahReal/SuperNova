@@ -105,3 +105,11 @@ Why: Learning. Running.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (QR code, NFC, Algorithms, Machine learning).
 Model: How do QR codes work? They encode data in a 2D pattern read by cameras. What is NFC? Short-range wireless used for tap payments. What is an algorithm? A step-by-step procedure to solve a problem.
+
+Type: explain
+Q: Compare QR code and NFC. What is each one, and what is the key difference between them?
+Model: How do QR codes work? They encode data in a 2D pattern read by cameras. What is NFC? Short-range wireless used for tap payments.
+
+Type: explain
+Q: Compare Algorithms and Machine learning. What is each one, and what is the key difference between them?
+Model: What is an algorithm? A step-by-step procedure to solve a problem. What is machine learning? Systems that learn patterns from data.

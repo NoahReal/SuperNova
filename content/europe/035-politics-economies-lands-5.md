@@ -93,3 +93,16 @@ Why: Heat from magma supplies power. Eruptions can disrupt air travel.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mediterranean migration, Berlin as capital, Norway's oil fund, Cyprus division).
 Model: Why is the central Mediterranean a migration route? Short sea distance from Libya and Tunisia to Italy, with conflict and poverty driving people. Why did Berlin become the capital again in 1990? Reunification restored it as capital after Cold War division. How does Norway use its oil wealth? A sovereign wealth fund invests abroad and spends only about 3% a year.
+
+Type: explain
+Q: Compare Mediterranean migration and Berlin as capital. What is each one, and what is the key difference between them?
+Model: Why is the central Mediterranean a migration route? Short sea distance from Libya and Tunisia to Italy, with conflict and poverty driving people. Why did Berlin become the capital again in 1990? Reunification restored it as capital after Cold War division.
+
+Type: explain
+Q: Compare Norway's oil fund and Cyprus division. What is each one, and what is the key difference between them?
+Model: How does Norway use its oil wealth? A sovereign wealth fund invests abroad and spends only about 3% a year. Why is Cyprus divided? A 1974 Turkish invasion after a Greek-backed coup split the island, with a UN buffer zone.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Cyprus division ; Berlin as capital ; Northern Ireland (deep dive)
+Why: Cyprus division: 1974. Berlin as capital: 1990. Northern Ireland (deep dive): 1998.

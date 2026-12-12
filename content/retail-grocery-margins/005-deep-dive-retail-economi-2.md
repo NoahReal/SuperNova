@@ -117,3 +117,11 @@ Why: Each tier adds safety stock and delay. Information sharing reduces it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cross-docking, Walmart supply chain, Hard discount model, Self-checkout trade-off).
 Model: What is cross-docking? Moving goods straight from inbound to outbound trucks with almost no storage. What cost advantage did Walmart build from its supply chain? Hub distribution, data sharing and bargaining power gave consistently lower costs. How do Aldi and Lidl keep prices low? Few products, mostly private label, small stores and minimal staffing.
+
+Type: explain
+Q: Compare Cross-docking and Walmart supply chain. What is each one, and what is the key difference between them?
+Model: What is cross-docking? Moving goods straight from inbound to outbound trucks with almost no storage. What cost advantage did Walmart build from its supply chain? Hub distribution, data sharing and bargaining power gave consistently lower costs.
+
+Type: explain
+Q: Compare Hard discount model and Self-checkout trade-off. What is each one, and what is the key difference between them?
+Model: How do Aldi and Lidl keep prices low? Few products, mostly private label, small stores and minimal staffing. What is the trade-off of self-checkout? It saves labour but raises theft risk and some customers dislike it.

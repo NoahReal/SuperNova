@@ -117,3 +117,11 @@ Why: Steel. Cars.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rules of origin, Trade balance, Current account, Protectionism).
 Model: What are rules of origin? Criteria determining a product's nationality. What is a trade deficit? Imports exceed exports. What does the current account include? Trade, income and transfers.
+
+Type: explain
+Q: Compare Rules of origin and Trade balance. What is each one, and what is the key difference between them?
+Model: What are rules of origin? Criteria determining a product's nationality. What is a trade deficit? Imports exceed exports.
+
+Type: explain
+Q: Compare Current account and Protectionism. What is each one, and what is the key difference between them?
+Model: What does the current account include? Trade, income and transfers. What is protectionism? Shielding domestic industry from imports.

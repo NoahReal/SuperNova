@@ -106,3 +106,11 @@ Why: It provides most of the world's grid storage. Needs suitable geography.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Grid frequency, Spinning reserve, Black start, Demand response).
 Model: Why must grid frequency stay near 50 or 60 Hz? Deviations damage equipment and signal supply-demand imbalance. What is spinning reserve? Extra generating capacity kept running to cover sudden outages. What is a black start? Restarting a grid after a total blackout without outside power.
+
+Type: explain
+Q: Compare Grid frequency and Spinning reserve. What is each one, and what is the key difference between them?
+Model: Why must grid frequency stay near 50 or 60 Hz? Deviations damage equipment and signal supply-demand imbalance. What is spinning reserve? Extra generating capacity kept running to cover sudden outages.
+
+Type: explain
+Q: Compare Black start and Demand response. What is each one, and what is the key difference between them?
+Model: What is a black start? Restarting a grid after a total blackout without outside power. What is demand response? Paying users to cut usage during peaks.

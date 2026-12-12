@@ -93,3 +93,11 @@ Why: Example: Granted, it's cheaper, but it's slower. Debate language.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (I take your point, With respect, Pushing back politely, In a nutshell).
 Model: What does I take your point signal? You acknowledge their argument before disagreeing. What does with respect often introduce? A polite disagreement. Which phrase politely challenges an idea: I'd push back on that or That's wrong? I'd push back on that.
+
+Type: explain
+Q: Compare I take your point and With respect. What is each one, and what is the key difference between them?
+Model: What does I take your point signal? You acknowledge their argument before disagreeing. What does with respect often introduce? A polite disagreement.
+
+Type: explain
+Q: Compare Pushing back politely and In a nutshell. What is each one, and what is the key difference between them?
+Model: Which phrase politely challenges an idea: I'd push back on that or That's wrong? I'd push back on that. What does in a nutshell mean? Briefly.

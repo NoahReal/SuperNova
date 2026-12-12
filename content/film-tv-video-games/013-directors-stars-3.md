@@ -33,45 +33,53 @@ Michael B. Jordan: Won Best Actor in 2026 for Sinners.
 ## Questions
 
 Type: short
-Q: Which directors & star fits this description: Forrest Gump, Toy Story.
+Q: Forrest Gump, Toy Story. Which director or star is this?
 A: Tom Hanks
 Choices: Daniel Day-Lewis ; Stanley Kubrick
 
 Type: short
-Q: Which directors & star fits this description: Glory, Training Day.
+Q: Glory, Training Day. Which director or star is this?
 A: Denzel Washington
 Choices: Stanley Kubrick ; Tom Hanks
 
 Type: short
-Q: Which directors & star fits this description: Titanic, The Revenant.
+Q: Titanic, The Revenant. Which director or star is this?
 A: Leonardo DiCaprio
 Choices: Ryan Reynolds and Ryan Gosling ; Quentin Tarantino
 
 Type: short
-Q: Which directors & star fits this description: Canadian stars: Deadpool, La La Land and Barbie's Ken.
+Q: Canadian stars: Deadpool, La La Land and Barbie's Ken. Which director or star is this?
 A: Ryan Reynolds and Ryan Gosling
 Choices: Stanley Kubrick ; Denis Villeneuve
 
 Type: short
-Q: Which directors & star fits this description: Raised in Toronto, The Matrix, John Wick.
+Q: Raised in Toronto, The Matrix, John Wick. Which director or star is this?
 A: Keanu Reeves
 Choices: Greta Gerwig ; Quentin Tarantino
 
 Type: short
-Q: Which directors & star fits this description: Only man with three Best Actor Oscars.
+Q: Only man with three Best Actor Oscars. Which director or star is this?
 A: Daniel Day-Lewis
 Choices: Alfred Hitchcock ; James Cameron
 
 Type: short
-Q: Which directors & star fits this description: Record four Best Actress Oscars.
+Q: Record four Best Actress Oscars. Which director or star is this?
 A: Katharine Hepburn
 Choices: Hayao Miyazaki ; Meryl Streep
 
 Type: short
-Q: Which directors & star fits this description: Won Best Actor in 2026 for Sinners.
+Q: Won Best Actor in 2026 for Sinners. Which director or star is this?
 A: Michael B. Jordan
 Choices: Quentin Tarantino ; Leonardo DiCaprio
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tom Hanks, Denzel Washington, Leonardo DiCaprio, Ryan Reynolds and Ryan Gosling).
 Model: Tom Hanks: Forrest Gump, Toy Story. Denzel Washington: Glory, Training Day. Leonardo DiCaprio: Titanic, The Revenant.
+
+Type: explain
+Q: Compare Tom Hanks and Denzel Washington. What is each one, and what is the key difference between them?
+Model: Tom Hanks: Forrest Gump, Toy Story. Denzel Washington: Glory, Training Day.
+
+Type: explain
+Q: Compare Leonardo DiCaprio and Ryan Reynolds and Ryan Gosling. What is each one, and what is the key difference between them?
+Model: Leonardo DiCaprio: Titanic, The Revenant. Ryan Reynolds and Ryan Gosling: Canadian stars: Deadpool, La La Land and Barbie's Ken.

@@ -117,3 +117,16 @@ Why: Link the number of terms to minorities or majorities. Do not assume every w
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (John Diefenbaker: elections won, John Diefenbaker: elections lost, John Diefenbaker: election story, Lester B. Pearson: elections won).
 Model: In which federal elections did John Diefenbaker win government as leader? 1957, 1958, 1962. In which election did John Diefenbaker lose power or lose as leader? 1963. What is the key election note on John Diefenbaker? Won the biggest majority then recorded in 1958, with 208 of 265 seats, but lost in 1963.
+
+Type: explain
+Q: Compare John Diefenbaker: elections won and John Diefenbaker: elections lost. What is each one, and what is the key difference between them?
+Model: In which federal elections did John Diefenbaker win government as leader? 1957, 1958, 1962. In which election did John Diefenbaker lose power or lose as leader? 1963.
+
+Type: explain
+Q: Compare John Diefenbaker: election story and Lester B. Pearson: elections won. What is each one, and what is the key difference between them?
+Model: What is the key election note on John Diefenbaker? Won the biggest majority then recorded in 1958, with 208 of 265 seats, but lost in 1963. In which federal elections did Lester B. Pearson win government as leader? 1963, 1965.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: John Diefenbaker: elections won ; John Diefenbaker: election story ; John Diefenbaker: elections lost ; Pierre Trudeau: elections won ; Pierre Trudeau: elections lost
+Why: John Diefenbaker: elections won: 1957. John Diefenbaker: election story: 1958. John Diefenbaker: elections lost: 1963. Pierre Trudeau: elections won: 1968. Pierre Trudeau: elections lost: 1979.

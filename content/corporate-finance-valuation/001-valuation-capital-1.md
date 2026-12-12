@@ -117,3 +117,11 @@ Why: Cash, not earnings, funds growth. Accounting choices change earnings, not c
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NPV rule, IRR pitfalls, Payback period, WACC).
 Model: When should a firm accept a project under NPV? When net present value is positive, since it adds value above the cost of capital. When can IRR mislead? With non-conventional cash flows or when ranking mutually exclusive projects of different scale. What is payback period? The time needed to recover the initial investment.
+
+Type: explain
+Q: Compare NPV rule and IRR pitfalls. What is each one, and what is the key difference between them?
+Model: When should a firm accept a project under NPV? When net present value is positive, since it adds value above the cost of capital. When can IRR mislead? With non-conventional cash flows or when ranking mutually exclusive projects of different scale.
+
+Type: explain
+Q: Compare Payback period and WACC. What is each one, and what is the key difference between them?
+Model: What is payback period? The time needed to recover the initial investment. What is WACC? The weighted average of debt and equity costs, the firm's hurdle rate.

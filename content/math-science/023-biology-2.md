@@ -33,45 +33,53 @@ Three domains: Bacteria, Archaea and Eukarya.
 ## Questions
 
 Type: short
-Q: Which biology fits this description: Gene-editing tool (Doudna and Charpentier, Nobel 2020).
+Q: Gene-editing tool (Doudna and Charpentier, Nobel 2020). Which biology is this?
 A: CRISPR
 Choices: Viruses ; Cell theory
 
 Type: short
-Q: Which biology fits this description: Organisms with traits suited to their environment survive and reproduce more (Darwin and Wallace).
+Q: Organisms with traits suited to their environment survive and reproduce more (Darwin and Wallace). Which biology is this?
 A: Evolution by natural selection
 Choices: Viruses ; Bacteria
 
 Type: short
-Q: Which biology fits this description: All life shares a common ancestor, humans and chimps share about 98-99% of DNA.
+Q: All life shares a common ancestor, humans and chimps share about 98-99% of DNA. Which biology is this?
 A: Common ancestry
 Choices: Cell theory ; Classification
 
 Type: short
-Q: Which biology fits this description: Plants use sunlight, CO₂ and water to make sugar and release oxygen.
+Q: Plants use sunlight, CO₂ and water to make sugar and release oxygen. Which biology is this?
 A: Photosynthesis
 Choices: Genes and chromosomes ; Organelles
 
 Type: short
-Q: Which biology fits this description: Cells break down glucose with oxygen to make energy (ATP).
+Q: Cells break down glucose with oxygen to make energy (ATP). Which biology is this?
 A: Cellular respiration
 Choices: Photosynthesis ; Ecosystem
 
 Type: short
-Q: Which biology fits this description: Cell division making identical cells vs sex cells with half the chromosomes.
+Q: Cell division making identical cells vs sex cells with half the chromosomes. Which biology is this?
 A: Mitosis vs meiosis
 Choices: DNA ; Photosynthesis
 
 Type: short
-Q: Which biology fits this description: Domain, kingdom, phylum, class, order, family, genus, species ("Dear King Philip Came Over For Good Soup"), Linnaeus.
+Q: Domain, kingdom, phylum, class, order, family, genus, species ("Dear King Philip Came Over For Good Soup"), Linnaeus. Which biology is this?
 A: Classification
 Choices: Mitosis vs meiosis ; RNA and protein synthesis
 
 Type: short
-Q: Which biology fits this description: Bacteria, Archaea and Eukarya.
+Q: Bacteria, Archaea and Eukarya. Which biology is this?
 A: Three domains
 Choices: Common ancestry ; RNA and protein synthesis
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (CRISPR, Evolution by natural selection, Common ancestry, Photosynthesis).
 Model: CRISPR: Gene-editing tool (Doudna and Charpentier, Nobel 2020). Evolution by natural selection: Organisms with traits suited to their environment survive and reproduce more (Darwin and Wallace). Common ancestry: All life shares a common ancestor, humans and chimps share about 98-99% of DNA.
+
+Type: explain
+Q: Compare CRISPR and Evolution by natural selection. What is each one, and what is the key difference between them?
+Model: CRISPR: Gene-editing tool (Doudna and Charpentier, Nobel 2020). Evolution by natural selection: Organisms with traits suited to their environment survive and reproduce more (Darwin and Wallace).
+
+Type: explain
+Q: Compare Common ancestry and Photosynthesis. What is each one, and what is the key difference between them?
+Model: Common ancestry: All life shares a common ancestor, humans and chimps share about 98-99% of DNA. Photosynthesis: Plants use sunlight, CO₂ and water to make sugar and release oxygen.

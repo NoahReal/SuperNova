@@ -92,3 +92,11 @@ Why: Aristotle called it hamartia. Modern readers debate fate versus choice.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Shakespeare themes, Jane Austen (deep dive), Dystopian fiction, Magical realism (deep dive)).
 Model: What themes recur in Shakespeare? Power, ambition, love, jealousy and fate. What is Jane Austen known for? Social satire of marriage and class in novels like Pride and Prejudice. What do 1984 and Brave New World warn about? Surveillance and control in Orwell, pleasure and conditioning in Huxley.
+
+Type: explain
+Q: Compare Shakespeare themes and Jane Austen (deep dive). What is each one, and what is the key difference between them?
+Model: What themes recur in Shakespeare? Power, ambition, love, jealousy and fate. What is Jane Austen known for? Social satire of marriage and class in novels like Pride and Prejudice.
+
+Type: explain
+Q: Compare Dystopian fiction and Magical realism (deep dive). What is each one, and what is the key difference between them?
+Model: What do 1984 and Brave New World warn about? Surveillance and control in Orwell, pleasure and conditioning in Huxley. What is magical realism? Fiction in which magical events occur matter-of-factly, as in Garcia Marquez's One Hundred Years of Solitude.

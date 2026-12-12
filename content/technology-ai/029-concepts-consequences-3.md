@@ -93,3 +93,11 @@ Why: Cuts latency and bandwidth. Harder to manage many devices.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Python and JavaScript, Recommendation algorithms, Deepfakes, Open vs closed AI models).
 Model: What roles do Python and JavaScript play? Python is common for back end, data and AI, JavaScript runs in browsers and front ends. How do recommendation systems work? They predict what you like from your history and similar users. What are deepfakes? AI-generated or altered media that imitate real people.
+
+Type: explain
+Q: Compare Python and JavaScript and Recommendation algorithms. What is each one, and what is the key difference between them?
+Model: What roles do Python and JavaScript play? Python is common for back end, data and AI, JavaScript runs in browsers and front ends. How do recommendation systems work? They predict what you like from your history and similar users.
+
+Type: explain
+Q: Compare Deepfakes and Open vs closed AI models. What is each one, and what is the key difference between them?
+Model: What are deepfakes? AI-generated or altered media that imitate real people. How do open-weight and closed models differ? Open weights can be run and modified, closed models are accessed only by API.

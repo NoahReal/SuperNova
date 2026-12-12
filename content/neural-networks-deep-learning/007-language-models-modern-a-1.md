@@ -94,3 +94,11 @@ Why: Everything inside the window is visible to attention, anything outside it i
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Large language model (LLM), Token, Next-token prediction, Pretraining vs fine-tuning).
 Model: What is a large language model? A very large transformer trained on huge amounts of text to predict the next token. What is a token? The unit of text a language model reads and writes: often a word or part of a word. What task are most LLMs pretrained on? Predicting the next token, given everything that came before it.
+
+Type: explain
+Q: Compare Large language model (LLM) and Token. What is each one, and what is the key difference between them?
+Model: What is a large language model? A very large transformer trained on huge amounts of text to predict the next token. What is a token? The unit of text a language model reads and writes: often a word or part of a word.
+
+Type: explain
+Q: Compare Next-token prediction and Pretraining vs fine-tuning. What is each one, and what is the key difference between them?
+Model: What task are most LLMs pretrained on? Predicting the next token, given everything that came before it. What is the difference between pretraining and fine-tuning? Pretraining learns general knowledge from huge, broad data, fine-tuning adapts the model to a specific task or style with smaller, targeted data.

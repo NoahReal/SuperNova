@@ -83,3 +83,11 @@ Why: Thermodynamics. Using them interchangeably.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Work, Gravity and mass, Ohm's law, Waves).
 Model: When does a force do no work? When it is perpendicular to the motion. Do heavier objects fall faster in a vacuum? No, all fall with the same acceleration. What does Ohm's law relate? Voltage equals current times resistance.
+
+Type: explain
+Q: Compare Work and Gravity and mass. What is each one, and what is the key difference between them?
+Model: When does a force do no work? When it is perpendicular to the motion. Do heavier objects fall faster in a vacuum? No, all fall with the same acceleration.
+
+Type: explain
+Q: Compare Ohm's law and Waves. What is each one, and what is the key difference between them?
+Model: What does Ohm's law relate? Voltage equals current times resistance. What does frequency measure? How many wave cycles pass a point per second.

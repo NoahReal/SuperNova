@@ -97,3 +97,11 @@ Why: Agra sits on a river and with a historic old town, at about 27.2°N, 78°E.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bengaluru, Hyderabad, Jaipur, Agra).
 Model: Where is Bengaluru, and what is it best known for? India. India's technology capital, a Silicon Valley of India. Where is Hyderabad, and what is it best known for? India. The Charminar, biryani and tech parks. Where is Jaipur, and what is it best known for? India. The Pink City with Hawa Mahal and forts.
+
+Type: explain
+Q: Compare Bengaluru and Hyderabad. What is each one, and what is the key difference between them?
+Model: Where is Bengaluru, and what is it best known for? India. India's technology capital, a Silicon Valley of India. Where is Hyderabad, and what is it best known for? India. The Charminar, biryani and tech parks.
+
+Type: explain
+Q: Compare Jaipur and Agra. What is each one, and what is the key difference between them?
+Model: Where is Jaipur, and what is it best known for? India. The Pink City with Hawa Mahal and forts. Where is Agra, and what is it best known for? India. The Taj Mahal on the Yamuna.

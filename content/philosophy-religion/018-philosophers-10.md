@@ -35,50 +35,58 @@ Marshall McLuhan: "The medium is the message"; "global village.".
 ## Questions
 
 Type: short
-Q: Which philosopher fits this description: Falsifiability: a theory is scientific if it can be proven false.
+Q: Falsifiability: a theory is scientific if it can be proven false. Which philosopher is this?
 A: Karl Popper
 Choices: Epicurus ; Augustine of Hippo
 
 Type: short
-Q: Which philosopher fits this description: Scientific revolutions and "paradigm shifts."
+Q: Scientific revolutions and "paradigm shifts." Which philosopher is this?
 A: Thomas Kuhn
 Choices: Parmenides ; Albert Camus
 
 Type: short
-Q: Which philosopher fits this description: A Theory of Justice: the "veil of ignorance."
+Q: A Theory of Justice: the "veil of ignorance." Which philosopher is this?
 A: John Rawls
 Choices: Mary Wollstonecraft ; Marshall McLuhan
 
 Type: short
-Q: Which philosopher fits this description: Anarchy, State, and Utopia, the experience machine.
+Q: Anarchy, State, and Utopia, the experience machine. Which philosopher is this?
 A: Robert Nozick
 Choices: Bertrand Russell ; Arthur Schopenhauer
 
 Type: short
-Q: Which philosopher fits this description: Power and knowledge, Discipline and Punish.
+Q: Power and knowledge, Discipline and Punish. Which philosopher is this?
 A: Michel Foucault
 Choices: Arthur Schopenhauer ; Thales
 
 Type: short
-Q: Which philosopher fits this description: Texts have unstable meanings.
+Q: Texts have unstable meanings. Which philosopher is this?
 A: Jacques Derrida
 Choices: Pythagoras ; Voltaire
 
 Type: short
-Q: Which philosopher fits this description: Animal Liberation, effective altruism.
+Q: Animal Liberation, effective altruism. Which philosopher is this?
 A: Peter Singer
 Choices: Albert Camus ; Blaise Pascal
 
 Type: short
-Q: Which philosopher fits this description: A Secular Age, identity and multiculturalism.
+Q: A Secular Age, identity and multiculturalism. Which philosopher is this?
 A: Charles Taylor
 Choices: Edmund Husserl ; Gottfried Leibniz
 
 Type: short
-Q: Which philosopher fits this description: "The medium is the message", "global village."
+Q: "The medium is the message", "global village." Which philosopher is this?
 A: Marshall McLuhan
 Choices: Adi Shankara ; Erasmus
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Karl Popper, Thomas Kuhn, John Rawls, Robert Nozick).
 Model: Karl Popper: Falsifiability: a theory is scientific if it can be proven false. Thomas Kuhn: Scientific revolutions and "paradigm shifts.". John Rawls: A Theory of Justice: the "veil of ignorance.".
+
+Type: explain
+Q: Compare Karl Popper and Thomas Kuhn. What is each one, and what is the key difference between them?
+Model: Karl Popper: Falsifiability: a theory is scientific if it can be proven false. Thomas Kuhn: Scientific revolutions and "paradigm shifts.".
+
+Type: explain
+Q: Compare John Rawls and Robert Nozick. What is each one, and what is the key difference between them?
+Model: John Rawls: A Theory of Justice: the "veil of ignorance.". Robert Nozick: Anarchy, State, and Utopia, the experience machine.

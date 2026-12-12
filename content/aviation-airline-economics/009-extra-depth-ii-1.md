@@ -118,3 +118,11 @@ Why: It boosts connections. Point-to-point.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Load factor, ASK, RPK, CASK).
 Model: What is load factor? The share of available seats filled by passengers. What is available seat kilometres? Seats times distance flown, a capacity measure. What is revenue passenger kilometres? Paying passengers times distance flown.
+
+Type: explain
+Q: Compare Load factor and ASK. What is each one, and what is the key difference between them?
+Model: What is load factor? The share of available seats filled by passengers. What is available seat kilometres? Seats times distance flown, a capacity measure.
+
+Type: explain
+Q: Compare RPK and CASK. What is each one, and what is the key difference between them?
+Model: What is revenue passenger kilometres? Paying passengers times distance flown. What is CASK? Cost per available seat kilometre.

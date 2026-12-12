@@ -105,3 +105,11 @@ Why: They reshaped life. Three.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Homo erectus, Neanderthals, Homo sapiens, Natural selection).
 Model: What marks Homo erectus? Upright walking, fire use and spread out of Africa. What are Neanderthals? An extinct human relative in Europe and Asia. When did Homo sapiens appear? About 300,000 years ago in Africa.
+
+Type: explain
+Q: Compare Homo erectus and Neanderthals. What is each one, and what is the key difference between them?
+Model: What marks Homo erectus? Upright walking, fire use and spread out of Africa. What are Neanderthals? An extinct human relative in Europe and Asia.
+
+Type: explain
+Q: Compare Homo sapiens and Natural selection. What is each one, and what is the key difference between them?
+Model: When did Homo sapiens appear? About 300,000 years ago in Africa. How does natural selection work? Heritable traits that aid survival and reproduction become more common.

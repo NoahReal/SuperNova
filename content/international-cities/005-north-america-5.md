@@ -116,3 +116,11 @@ Why: Pittsburgh sits on a river, at about 40.4°N, 80°W. Place it on the map be
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Austin, San Diego, Portland, Salt Lake City).
 Model: Where is Austin, and what is it best known for? United States. Live music capital and a growing tech hub, and the Texas capital. Where is San Diego, and what is it best known for? United States. Mild coast, naval base and the Mexican border next door. Where is Portland, and what is it best known for? United States. Rose city of food carts, bridges and Mount Hood views.
+
+Type: explain
+Q: Compare Austin and San Diego. What is each one, and what is the key difference between them?
+Model: Where is Austin, and what is it best known for? United States. Live music capital and a growing tech hub, and the Texas capital. Where is San Diego, and what is it best known for? United States. Mild coast, naval base and the Mexican border next door.
+
+Type: explain
+Q: Compare Portland and Salt Lake City. What is each one, and what is the key difference between them?
+Model: Where is Portland, and what is it best known for? United States. Rose city of food carts, bridges and Mount Hood views. Where is Salt Lake City, and what is it best known for? United States. Headquarters of the Latter-day Saints, below the Wasatch Range.

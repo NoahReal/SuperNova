@@ -80,3 +80,11 @@ Why: Nitrogen-fixing bacteria feed legumes. Fertilizer overuse disrupts the bala
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Carrying capacity, Symbiosis (deep dive), Succession (deep dive), Biome).
 Model: What is carrying capacity? The maximum population an environment can sustain. What are the three main types of symbiosis? Mutualism, commensalism and parasitism. What is ecological succession? The gradual change of species after a disturbance, from pioneers to a climax community.
+
+Type: explain
+Q: Compare Carrying capacity and Symbiosis (deep dive). What is each one, and what is the key difference between them?
+Model: What is carrying capacity? The maximum population an environment can sustain. What are the three main types of symbiosis? Mutualism, commensalism and parasitism.
+
+Type: explain
+Q: Compare Succession (deep dive) and Biome. What is each one, and what is the key difference between them?
+Model: What is ecological succession? The gradual change of species after a disturbance, from pioneers to a climax community. What is a biome? A large region defined by climate and its characteristic plants and animals.

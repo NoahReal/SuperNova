@@ -32,45 +32,53 @@ Joe Frazier: "Smokin' Joe," famous left hook.
 ## Questions
 
 Type: short
-Q: Which fighter fits this description: "The Greatest", also famous for refusing the Vietnam draft and for his poetry and showmanship.
+Q: "The Greatest", also famous for refusing the Vietnam draft and for his poetry and showmanship. Which fighter is this?
 A: Muhammad Ali
 Choices: Jon Jones ; Demetrious Johnson
 
 Type: short
-Q: Which fighter fits this description: "Iron Mike," feared for explosive knockouts.
+Q: "Iron Mike," feared for explosive knockouts. Which fighter is this?
 A: Mike Tyson
 Choices: George Chuvalo ; Anderson Silva
 
 Type: short
-Q: Which fighter fits this description: "Money," the best defensive boxer of his era and one of the highest-paid athletes ever.
+Q: "Money," the best defensive boxer of his era and one of the highest-paid athletes ever. Which fighter is this?
 A: Floyd Mayweather Jr.
 Choices: Manny Pacquiao ; Óscar De La Hoya
 
 Type: short
-Q: Which fighter fits this description: "Pac-Man," also a Philippine senator.
+Q: "Pac-Man," also a Philippine senator. Which fighter is this?
 A: Manny Pacquiao
 Choices: Ronda Rousey ; Max Holloway
 
 Type: short
-Q: Which fighter fits this description: Often called the greatest pound-for-pound boxer ever.
+Q: Often called the greatest pound-for-pound boxer ever. Which fighter is this?
 A: Sugar Ray Robinson
 Choices: Fedor Emelianenko ; Royce Gracie
 
 Type: short
-Q: Which fighter fits this description: "The Brown Bomber."
+Q: "The Brown Bomber." Which fighter is this?
 A: Joe Louis
 Choices: Fedor Emelianenko ; Ernesto Hoost
 
 Type: short
-Q: Which fighter fits this description: Only heavyweight champion to retire unbeaten.
+Q: Only heavyweight champion to retire unbeaten. Which fighter is this?
 A: Rocky Marciano
 Choices: Óscar De La Hoya ; Dana White
 
 Type: short
-Q: Which fighter fits this description: "Smokin' Joe," famous left hook.
+Q: "Smokin' Joe," famous left hook. Which fighter is this?
 A: Joe Frazier
 Choices: Angelo Dundee ; Bernard Hopkins
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Muhammad Ali, Mike Tyson, Floyd Mayweather Jr., Manny Pacquiao).
 Model: Muhammad Ali: "The Greatest", also famous for refusing the Vietnam draft and for his poetry and showmanship. Mike Tyson: "Iron Mike," feared for explosive knockouts. Floyd Mayweather Jr.: "Money," the best defensive boxer of his era and one of the highest-paid athletes ever.
+
+Type: explain
+Q: Compare Muhammad Ali and Mike Tyson. What is each one, and what is the key difference between them?
+Model: Muhammad Ali: "The Greatest", also famous for refusing the Vietnam draft and for his poetry and showmanship. Mike Tyson: "Iron Mike," feared for explosive knockouts.
+
+Type: explain
+Q: Compare Floyd Mayweather Jr. and Manny Pacquiao. What is each one, and what is the key difference between them?
+Model: Floyd Mayweather Jr.: "Money," the best defensive boxer of his era and one of the highest-paid athletes ever. Manny Pacquiao: "Pac-Man," also a Philippine senator.

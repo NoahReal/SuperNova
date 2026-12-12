@@ -86,3 +86,11 @@ Why: Each stage builds on the last. Real development is more gradual than the st
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hedonic adaptation, Attachment theory, Piaget stages, Zone of proximal development).
 Model: What is hedonic adaptation? People return to a baseline level of happiness after positive or negative events. What does attachment theory say about early relationships? Early bonds with caregivers shape expectations about relationships later in life. What are Piaget's stages of cognitive development? Sensorimotor, preoperational, concrete operational and formal operational.
+
+Type: explain
+Q: Compare Hedonic adaptation and Attachment theory. What is each one, and what is the key difference between them?
+Model: What is hedonic adaptation? People return to a baseline level of happiness after positive or negative events. What does attachment theory say about early relationships? Early bonds with caregivers shape expectations about relationships later in life.
+
+Type: explain
+Q: Compare Piaget stages and Zone of proximal development. What is each one, and what is the key difference between them?
+Model: What are Piaget's stages of cognitive development? Sensorimotor, preoperational, concrete operational and formal operational. What is the zone of proximal development? The range of tasks a learner can do with help but not yet alone.

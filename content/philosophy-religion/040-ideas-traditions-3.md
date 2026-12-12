@@ -117,3 +117,11 @@ Why: Forms explain universals like beauty. Aristotle objected to separate forms.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nietzsche, Kant's categorical imperative, Eastern vs Western philosophy, Utilitarian vs deontological religion).
 Model: What did Nietzsche mean by God is dead? Traditional religious values lost authority, leaving a need to create new meaning. What is the categorical imperative? Act only on principles you could will as universal laws. How do Eastern and Western traditions often differ? Western philosophy stresses analysis and debate, Eastern often stresses harmony and practice.
+
+Type: explain
+Q: Compare Nietzsche and Kant's categorical imperative. What is each one, and what is the key difference between them?
+Model: What did Nietzsche mean by God is dead? Traditional religious values lost authority, leaving a need to create new meaning. What is the categorical imperative? Act only on principles you could will as universal laws.
+
+Type: explain
+Q: Compare Eastern vs Western philosophy and Utilitarian vs deontological religion. What is each one, and what is the key difference between them?
+Model: How do Eastern and Western traditions often differ? Western philosophy stresses analysis and debate, Eastern often stresses harmony and practice. How do religions ground ethics? Many ground ethics in divine command, natural law or compassion and karma.

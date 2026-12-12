@@ -92,3 +92,11 @@ Why: Word order shapes sentence structure. Case marking can free word order.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pidgins and creoles, Grammatical gender, Sapir-Whorf, Lingua franca).
 Model: How do creoles form? Speakers without a shared language develop a pidgin, children raise it into a full creole. Why do some languages assign gender to nouns? Historical classification systems persisted, French and Spanish use two genders, German three. What is the Sapir-Whorf hypothesis? The idea that language shapes thought.
+
+Type: explain
+Q: Compare Pidgins and creoles and Grammatical gender. What is each one, and what is the key difference between them?
+Model: How do creoles form? Speakers without a shared language develop a pidgin, children raise it into a full creole. Why do some languages assign gender to nouns? Historical classification systems persisted, French and Spanish use two genders, German three.
+
+Type: explain
+Q: Compare Sapir-Whorf and Lingua franca. What is each one, and what is the key difference between them?
+Model: What is the Sapir-Whorf hypothesis? The idea that language shapes thought. What is a lingua franca? A shared language between speakers of different native tongues, like English today.

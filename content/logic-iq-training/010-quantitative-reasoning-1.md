@@ -118,3 +118,11 @@ Why: Each flip is 1/2 and the flips are independent: 1/2 x 1/2. Saying 1/2.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Percent of, Ratio split, Speed, Percent up and down).
 Model: What is 20 percent of 150? 30. Split 40 in the ratio 3:5. What are the two parts? 15 and 25. A car travels 60 km in 45 minutes. What is its speed in km/h? 80.
+
+Type: explain
+Q: Compare Percent of and Ratio split. What is each one, and what is the key difference between them?
+Model: What is 20 percent of 150? 30. Split 40 in the ratio 3:5. What are the two parts? 15 and 25.
+
+Type: explain
+Q: Compare Speed and Percent up and down. What is each one, and what is the key difference between them?
+Model: A car travels 60 km in 45 minutes. What is its speed in km/h? 80. A price rises 15 percent then falls 15 percent. What is the net change? Down 2.25 percent.

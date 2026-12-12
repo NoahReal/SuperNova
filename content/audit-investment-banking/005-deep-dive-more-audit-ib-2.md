@@ -105,3 +105,11 @@ Why: Allocates shares. Reputation matters.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (IPO process, M&A advisory, Valuation multiples, Discounted cash flow).
 Model: What does an investment bank do in an IPO? Underwrites, prices and sells new shares to investors. What do M&A bankers do? Advise on buying, selling or merging companies. What is an EV to EBITDA multiple? Enterprise value divided by earnings before interest, tax, depreciation and amortisation.
+
+Type: explain
+Q: Compare IPO process and M&A advisory. What is each one, and what is the key difference between them?
+Model: What does an investment bank do in an IPO? Underwrites, prices and sells new shares to investors. What do M&A bankers do? Advise on buying, selling or merging companies.
+
+Type: explain
+Q: Compare Valuation multiples and Discounted cash flow. What is each one, and what is the key difference between them?
+Model: What is an EV to EBITDA multiple? Enterprise value divided by earnings before interest, tax, depreciation and amortisation. How does a DCF value a firm? It discounts projected cash flows to present value.

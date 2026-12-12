@@ -82,3 +82,11 @@ Why: Marhaba is informal. Culture values greetings.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arabic script, Root system, Modern Standard Arabic, Sounds).
 Model: How is Arabic written? From right to left in a cursive script where letters connect. What is the Arabic root system? Most words come from a three-consonant root with patterns. What is the difference between Modern Standard Arabic and dialects? MSA is the formal written standard, spoken dialects differ widely by region.
+
+Type: explain
+Q: Compare Arabic script and Root system. What is each one, and what is the key difference between them?
+Model: How is Arabic written? From right to left in a cursive script where letters connect. What is the Arabic root system? Most words come from a three-consonant root with patterns.
+
+Type: explain
+Q: Compare Modern Standard Arabic and Sounds. What is each one, and what is the key difference between them?
+Model: What is the difference between Modern Standard Arabic and dialects? MSA is the formal written standard, spoken dialects differ widely by region. What sounds are hard for English speakers in Arabic? Throat sounds like ayn and ha, and emphatic consonants.

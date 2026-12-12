@@ -118,3 +118,11 @@ Why: Grip. Lift.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (F1 champion, F1 points, Pole, DRS).
 Model: Who has won the most F1 world titles? Michael Schumacher and Lewis Hamilton, with seven each. How are F1 points awarded? Top ten finishers score, with 25 for the winner. What is pole position? Starting first on the grid after qualifying.
+
+Type: explain
+Q: Compare F1 champion and F1 points. What is each one, and what is the key difference between them?
+Model: Who has won the most F1 world titles? Michael Schumacher and Lewis Hamilton, with seven each. How are F1 points awarded? Top ten finishers score, with 25 for the winner.
+
+Type: explain
+Q: Compare Pole and DRS. What is each one, and what is the key difference between them?
+Model: What is pole position? Starting first on the grid after qualifying. What is DRS? A drag reduction system letting a following car open its rear wing.

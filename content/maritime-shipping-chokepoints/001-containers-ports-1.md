@@ -94,3 +94,11 @@ Why: New ships take 2-3 years to build, so shocks to demand or capacity change s
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The shipping container, TEU, Economies of scale in ship size, Transshipment hubs).
 Model: Why did the standard container transform global trade? A uniform steel box moves between ship, train and truck without unloading the goods. What does a TEU measure? Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU. Why have container ships grown to over 20,000 TEU? Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes.
+
+Type: explain
+Q: Compare The shipping container and TEU. What is each one, and what is the key difference between them?
+Model: Why did the standard container transform global trade? A uniform steel box moves between ship, train and truck without unloading the goods. What does a TEU measure? Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU.
+
+Type: explain
+Q: Compare Economies of scale in ship size and Transshipment hubs. What is each one, and what is the key difference between them?
+Model: Why have container ships grown to over 20,000 TEU? Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes. Why do ports like Singapore and Rotterdam dominate? They sit on major shipping lanes and transfer containers between big ships and feeder vessels.

@@ -119,3 +119,11 @@ Why: The less elastic side bears more. Assuming the legal payer bears it all.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Complements, Elasticity, Normal goods, Consumer surplus).
 Model: What are complement goods? Goods used together, like printers and ink. What is price elasticity of demand? How sensitive quantity demanded is to a price change. What is a normal good? One whose demand rises as income rises.
+
+Type: explain
+Q: Compare Complements and Elasticity. What is each one, and what is the key difference between them?
+Model: What are complement goods? Goods used together, like printers and ink. What is price elasticity of demand? How sensitive quantity demanded is to a price change.
+
+Type: explain
+Q: Compare Normal goods and Consumer surplus. What is each one, and what is the key difference between them?
+Model: What is a normal good? One whose demand rises as income rises. What is consumer surplus? The gap between what buyers would pay and what they pay.

@@ -117,3 +117,11 @@ Why: Float. Debt.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (E-commerce, Amazon, Pricing, Promotions).
 Model: What is a challenge of online grocery? Delivery cost and thin margins. Why did Amazon buy Whole Foods? To enter grocery with physical stores. What is psychological pricing? Prices like 9.99 to seem lower.
+
+Type: explain
+Q: Compare E-commerce and Amazon. What is each one, and what is the key difference between them?
+Model: What is a challenge of online grocery? Delivery cost and thin margins. Why did Amazon buy Whole Foods? To enter grocery with physical stores.
+
+Type: explain
+Q: Compare Pricing and Promotions. What is each one, and what is the key difference between them?
+Model: What is psychological pricing? Prices like 9.99 to seem lower. What is a promotion's risk? Training customers to wait for sales.

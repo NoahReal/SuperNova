@@ -32,40 +32,48 @@ Peter: Leader of the apostles; considered the first Pope by Catholics.
 ## Questions
 
 Type: short
-Q: Which religious figure fits this description: Received the Ten Commandments, led the Exodus.
+Q: Received the Ten Commandments, led the Exodus. Which religious figure is this?
 A: Moses
 Choices: Rumi ; Mother Teresa
 
 Type: short
-Q: Which religious figure fits this description: Kings of Israel, David wrote Psalms, Solomon built the First Temple.
+Q: Kings of Israel, David wrote Psalms, Solomon built the First Temple. Which religious figure is this?
 A: David and Solomon
 Choices: Dalai Lama (14th, Tenzin Gyatso) ; Bahá'u'lláh
 
 Type: short
-Q: Which religious figure fits this description: Major Hebrew prophets.
+Q: Major Hebrew prophets. Which religious figure is this?
 A: Isaiah, Jeremiah, Ezekiel
 Choices: Dalai Lama (14th, Tenzin Gyatso) ; Mary
 
 Type: short
-Q: Which religious figure fits this description: Christianity (also a prophet in Islam)
+Q: Christianity (also a prophet in Islam). Which religious figure is this?
 A: Jesus of Nazareth
 Choices: Joseph Smith ; Moses
 
 Type: short
-Q: Which religious figure fits this description: Mother of Jesus, honoured in both faiths.
+Q: Mother of Jesus, honoured in both faiths. Which religious figure is this?
 A: Mary
 Choices: Guru Nanak ; Pope Francis
 
 Type: short
-Q: Which religious figure fits this description: Spread Christianity to non-Jews, wrote much of the New Testament.
+Q: Spread Christianity to non-Jews, wrote much of the New Testament. Which religious figure is this?
 A: Paul the Apostle
 Choices: Siddhartha Gautama (Buddha) ; Ali ibn Abi Talib
 
 Type: short
-Q: Which religious figure fits this description: Leader of the apostles, considered the first Pope by Catholics.
+Q: Leader of the apostles, considered the first Pope by Catholics. Which religious figure is this?
 A: Peter
 Choices: Mother Teresa ; Ali ibn Abi Talib
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Abraham, Moses, David and Solomon, Isaiah, Jeremiah, Ezekiel).
 Model: Abraham: Patriarch of all three Abrahamic faiths. Moses: Received the Ten Commandments, led the Exodus. David and Solomon: Kings of Israel, David wrote Psalms, Solomon built the First Temple.
+
+Type: explain
+Q: Compare Abraham and Moses. What is each one, and what is the key difference between them?
+Model: Abraham: Patriarch of all three Abrahamic faiths. Moses: Received the Ten Commandments, led the Exodus.
+
+Type: explain
+Q: Compare David and Solomon and Isaiah, Jeremiah, Ezekiel. What is each one, and what is the key difference between them?
+Model: David and Solomon: Kings of Israel, David wrote Psalms, Solomon built the First Temple. Isaiah, Jeremiah, Ezekiel: Major Hebrew prophets.

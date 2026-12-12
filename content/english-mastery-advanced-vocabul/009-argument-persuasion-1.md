@@ -106,3 +106,11 @@ Why: Example: He disparaged her efforts. Implies unfair belittling.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Refute, Concede, Vindicate, Exonerate).
 Model: What does “refute” (rih-FYOOT) mean? To prove a statement or claim to be wrong. What does “concede” (kun-SEED) mean? To admit something is true after first resisting. What does “vindicate” (VIN-dih-kayt) mean? To clear of blame or show to be right.
+
+Type: explain
+Q: Compare Refute and Concede. What is each one, and what is the key difference between them?
+Model: What does “refute” (rih-FYOOT) mean? To prove a statement or claim to be wrong. What does “concede” (kun-SEED) mean? To admit something is true after first resisting.
+
+Type: explain
+Q: Compare Vindicate and Exonerate. What is each one, and what is the key difference between them?
+Model: What does “vindicate” (VIN-dih-kayt) mean? To clear of blame or show to be right. What does “exonerate” (ig-ZON-uh-rayt) mean? To officially clear someone of blame.

@@ -33,45 +33,53 @@ Canelo Álvarez: Mexico's biggest modern boxing star.
 ## Questions
 
 Type: short
-Q: Which fighter fits this description: Later famous for the Foreman grill.
+Q: Later famous for the Foreman grill. Which fighter is this?
 A: George Foreman
 Choices: Daniel Cormier ; Vasyl Lomachenko
 
 Type: short
-Q: Which fighter fits this description: "The Real Deal."
+Q: "The Real Deal." Which fighter is this?
 A: Evander Holyfield
 Choices: Sugar Ray Robinson ; Conor McGregor
 
 Type: short
-Q: Which fighter fits this description: Last undisputed heavyweight champion of the 20th century.
+Q: Last undisputed heavyweight champion of the 20th century. Which fighter is this?
 A: Lennox Lewis
 Choices: Ernesto Hoost ; Angelo Dundee
 
 Type: short
-Q: Which fighter fits this description: First undisputed heavyweight champion of the four-belt era (2024).
+Q: First undisputed heavyweight champion of the four-belt era (2024). Which fighter is this?
 A: Oleksandr Usyk
 Choices: Terence Crawford ; Buakaw Banchamek
 
 Type: short
-Q: Which fighter fits this description: "The Gypsy King."
+Q: "The Gypsy King." Which fighter is this?
 A: Tyson Fury
 Choices: Stipe Miocic ; Amanda Nunes
 
 Type: short
-Q: Which fighter fits this description: British boxing star.
+Q: British boxing star. Which fighter is this?
 A: Anthony Joshua
 Choices: Royce Gracie ; Daniel Cormier
 
 Type: short
-Q: Which fighter fits this description: Ruled the heavyweight division for nearly a decade with his brother Vitali.
+Q: Ruled the heavyweight division for nearly a decade with his brother Vitali. Which fighter is this?
 A: Wladimir Klitschko
 Choices: Marvin Hagler ; Bruce Lee
 
 Type: short
-Q: Which fighter fits this description: Mexico's biggest modern boxing star.
+Q: Mexico's biggest modern boxing star. Which fighter is this?
 A: Canelo Álvarez
 Choices: Wladimir Klitschko ; Naoya Inoue
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (George Foreman, Evander Holyfield, Lennox Lewis, Oleksandr Usyk).
 Model: George Foreman: Later famous for the Foreman grill. Evander Holyfield: "The Real Deal.". Lennox Lewis: Last undisputed heavyweight champion of the 20th century.
+
+Type: explain
+Q: Compare George Foreman and Evander Holyfield. What is each one, and what is the key difference between them?
+Model: George Foreman: Later famous for the Foreman grill. Evander Holyfield: "The Real Deal.".
+
+Type: explain
+Q: Compare Lennox Lewis and Oleksandr Usyk. What is each one, and what is the key difference between them?
+Model: Lennox Lewis: Last undisputed heavyweight champion of the 20th century. Oleksandr Usyk: First undisputed heavyweight champion of the four-belt era (2024).

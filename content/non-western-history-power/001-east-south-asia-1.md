@@ -94,3 +94,11 @@ Why: Trade rules and railways were designed to serve imperial extraction and tro
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tang and Song China, Silk Road economics, Mongol Empire, Edo Japan).
 Model: Why were the Tang and Song dynasties so economically innovative? Canals, paper money, printing and a merit-based civil service lifted trade and administration. What drove trade across the Silk Road? Silk, spices and paper moved in relay stages because no one traveller covered the whole route. How did the Mongols build the largest contiguous land empire? Superior cavalry mobility, disciplined organization, and exploitation of divided rivals.
+
+Type: explain
+Q: Compare Tang and Song China and Silk Road economics. What is each one, and what is the key difference between them?
+Model: Why were the Tang and Song dynasties so economically innovative? Canals, paper money, printing and a merit-based civil service lifted trade and administration. What drove trade across the Silk Road? Silk, spices and paper moved in relay stages because no one traveller covered the whole route.
+
+Type: explain
+Q: Compare Mongol Empire and Edo Japan. What is each one, and what is the key difference between them?
+Model: How did the Mongols build the largest contiguous land empire? Superior cavalry mobility, disciplined organization, and exploitation of divided rivals. Why did Tokugawa Japan isolate itself for two centuries? Sakoku limited foreign contact to stabilise rule and prevent religious and military threats.

@@ -119,3 +119,11 @@ Why: It builds resilience. Equating it with suppressing emotion.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Moral luck, Medical ethics, Business ethics, Animal ethics).
 Model: What is moral luck? When we judge people for outcomes beyond their control. What are core principles of biomedical ethics? Autonomy, beneficence, non-maleficence and justice. Why does ethics matter in business? Trust, reputation and legal exposure depend on it.
+
+Type: explain
+Q: Compare Moral luck and Medical ethics. What is each one, and what is the key difference between them?
+Model: What is moral luck? When we judge people for outcomes beyond their control. What are core principles of biomedical ethics? Autonomy, beneficence, non-maleficence and justice.
+
+Type: explain
+Q: Compare Business ethics and Animal ethics. What is each one, and what is the key difference between them?
+Model: Why does ethics matter in business? Trust, reputation and legal exposure depend on it. What does Peter Singer argue? That animal suffering deserves equal consideration.

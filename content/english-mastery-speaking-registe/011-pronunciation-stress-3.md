@@ -105,3 +105,11 @@ Why: Example: A knight in armour. Silent k appears in knee and know.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Albeit, Awry, Rhythm, Library).
 Model: How is “albeit” pronounced? Awl-BEE-it. How is “awry” pronounced? Uh-RYE. How is “rhythm” pronounced? RITH-um.
+
+Type: explain
+Q: Compare Albeit and Awry. What is each one, and what is the key difference between them?
+Model: How is “albeit” pronounced? Awl-BEE-it. How is “awry” pronounced? Uh-RYE.
+
+Type: explain
+Q: Compare Rhythm and Library. What is each one, and what is the key difference between them?
+Model: How is “rhythm” pronounced? RITH-um. How is “library” pronounced? LY-brer-ee, not LY-berry.

@@ -117,3 +117,11 @@ Why: Uses natural uranium. Wind.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Texas 2021, Hydro Quebec, James Bay, Three Gorges).
 Model: What happened in Texas in February 2021? A winter storm caused large grid failures. What powers Quebec? Mostly hydroelectricity. What is the James Bay project? A huge hydroelectric development in northern Quebec.
+
+Type: explain
+Q: Compare Texas 2021 and Hydro Quebec. What is each one, and what is the key difference between them?
+Model: What happened in Texas in February 2021? A winter storm caused large grid failures. What powers Quebec? Mostly hydroelectricity.
+
+Type: explain
+Q: Compare James Bay and Three Gorges. What is each one, and what is the key difference between them?
+Model: What is the James Bay project? A huge hydroelectric development in northern Quebec. What is the Three Gorges Dam? The world's largest hydropower station, in China.

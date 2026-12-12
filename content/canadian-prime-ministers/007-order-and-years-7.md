@@ -117,3 +117,11 @@ Why: Chain learning: link neighbours rather than memorising a bare list. Short r
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (After Macdonald, After Mackenzie, After Abbott, After Thompson).
 Model: Who became prime minister immediately after John A. Macdonald? Alexander Mackenzie. Who became prime minister immediately after Alexander Mackenzie? John Abbott. Who became prime minister immediately after John Abbott? John Thompson.
+
+Type: explain
+Q: Compare After Macdonald and After Mackenzie. What is each one, and what is the key difference between them?
+Model: Who became prime minister immediately after John A. Macdonald? Alexander Mackenzie. Who became prime minister immediately after Alexander Mackenzie? John Abbott.
+
+Type: explain
+Q: Compare After Abbott and After Thompson. What is each one, and what is the key difference between them?
+Model: Who became prime minister immediately after John Abbott? John Thompson. Who became prime minister immediately after John Thompson? Mackenzie Bowell.

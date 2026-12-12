@@ -30,35 +30,43 @@ Field goal: Kicking the ball through the goalposts: 3 points.
 ## Questions
 
 Type: short
-Q: Which rule fits this description: Two teams of 11 move the ball down a 100-yard field to score in the opponent's end zone.
+Q: Two teams of 11 move the ball down a 100-yard field to score in the opponent's end zone. Which rule is this?
 A: The aim
 Choices: Hail Mary ; Game length
 
 Type: short
-Q: Which rule fits this description: Four 15-minute quarters with frequent clock stoppages, NFL games take about 3 hours.
+Q: Four 15-minute quarters with frequent clock stoppages, NFL games take about 3 hours. Which rule is this?
 A: Game length
 Choices: Downs ; Punting
 
 Type: short
-Q: Which rule fits this description: On fourth down, teams usually punt (kick) the ball away or try a field goal rather than risk losing it.
+Q: On fourth down, teams usually punt (kick) the ball away or try a field goal rather than risk losing it. Which rule is this?
 A: Punting
 Choices: NFL season ; Roughing the passer
 
 Type: short
-Q: Which rule fits this description: Carrying or catching the ball in the end zone: 6 points.
+Q: Carrying or catching the ball in the end zone: 6 points. Which rule is this?
 A: Touchdown
 Choices: Red zone ; Downs
 
 Type: short
-Q: Which rule fits this description: After a touchdown: kick through the posts for 1 point or run/pass into the end zone again for 2.
+Q: After a touchdown: kick through the posts for 1 point or run/pass into the end zone again for 2. Which rule is this?
 A: Extra point / two-point conversion
 Choices: Safety ; The aim
 
 Type: short
-Q: Which rule fits this description: Kicking the ball through the goalposts: 3 points.
+Q: Kicking the ball through the goalposts: 3 points. Which rule is this?
 A: Field goal
 Choices: NFL season ; Holding
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The aim, Game length, Downs, Punting).
 Model: The aim: Two teams of 11 move the ball down a 100-yard field to score in the opponent's end zone. Game length: Four 15-minute quarters with frequent clock stoppages, NFL games take about 3 hours. Downs: The offence gets four downs (plays) to gain 10 yards. If it does, it gets a new first down, if not, the other team gets the ball.
+
+Type: explain
+Q: Compare The aim and Game length. What is each one, and what is the key difference between them?
+Model: The aim: Two teams of 11 move the ball down a 100-yard field to score in the opponent's end zone. Game length: Four 15-minute quarters with frequent clock stoppages, NFL games take about 3 hours.
+
+Type: explain
+Q: Compare Downs and Punting. What is each one, and what is the key difference between them?
+Model: Downs: The offence gets four downs (plays) to gain 10 yards. If it does, it gets a new first down, if not, the other team gets the ball. Punting: On fourth down, teams usually punt (kick) the ball away or try a field goal rather than risk losing it.

@@ -74,3 +74,11 @@ Choices: Northern and Southern are split by the Equator, Eastern and Western are
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Earth's layers, Plate tectonics (core), Water cycle (core), Cardinal and intermediate directions).
 Model: Explain: Earth's layers. Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel). Explain: Plate tectonics. Earth's lithosphere is broken into plates that move a few centimeters per year, driving earthquakes, volcanoes, and mountain building. Explain: Water cycle. Evaporation, condensation, precipitation, and collection/runoff.
+
+Type: explain
+Q: Compare Earth's layers and Plate tectonics (core). What is each one, and what is the key difference between them?
+Model: Explain: Earth's layers. Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel). Explain: Plate tectonics. Earth's lithosphere is broken into plates that move a few centimeters per year, driving earthquakes, volcanoes, and mountain building.
+
+Type: explain
+Q: Compare Water cycle (core) and Cardinal and intermediate directions. What is each one, and what is the key difference between them?
+Model: Explain: Water cycle. Evaporation, condensation, precipitation, and collection/runoff. Explain: Cardinal and intermediate directions. N, NE, E, SE, S, SW, W, NW (every 45° on a compass).

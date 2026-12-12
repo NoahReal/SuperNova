@@ -119,3 +119,11 @@ Why: It controls confounders. Assuming it proves cause.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Two-sample test, Paired data, Chi-square, ANOVA).
 Model: What does a two-sample t test compare? The means of two groups. When use a paired test? When measurements are linked, like before and after on the same subjects. What does a chi-square test assess? Association between categorical variables.
+
+Type: explain
+Q: Compare Two-sample test and Paired data. What is each one, and what is the key difference between them?
+Model: What does a two-sample t test compare? The means of two groups. When use a paired test? When measurements are linked, like before and after on the same subjects.
+
+Type: explain
+Q: Compare Chi-square and ANOVA. What is each one, and what is the key difference between them?
+Model: What does a chi-square test assess? Association between categorical variables. What does ANOVA test? Whether three or more group means differ.

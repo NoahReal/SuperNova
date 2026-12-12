@@ -81,3 +81,11 @@ Why: Familiarity lowers uncertainty about audience demand. Franchise fatigue and
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Windowing, Blockbuster math, Streaming economics, Music royalties).
 Model: Why do movies appear in cinemas before streaming? Release windows sequence formats to maximise revenue from each audience tier. Why do studios need films to earn about 2.5 times budget? Marketing and the theatre's share consume large parts of box office revenue. Why are streamers pursuing profit after years of losses? Subscriber growth bought scale but content costs and churn pressure margins.
+
+Type: explain
+Q: Compare Windowing and Blockbuster math. What is each one, and what is the key difference between them?
+Model: Why do movies appear in cinemas before streaming? Release windows sequence formats to maximise revenue from each audience tier. Why do studios need films to earn about 2.5 times budget? Marketing and the theatre's share consume large parts of box office revenue.
+
+Type: explain
+Q: Compare Streaming economics and Music royalties. What is each one, and what is the key difference between them?
+Model: Why are streamers pursuing profit after years of losses? Subscriber growth bought scale but content costs and churn pressure margins. How do artists earn from streaming? Each stream pays tiny fractions of a cent, split among labels, publishers and artists.

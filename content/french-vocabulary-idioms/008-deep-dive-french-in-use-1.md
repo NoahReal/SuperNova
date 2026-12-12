@@ -111,3 +111,11 @@ Why: English uses be, French uses have. Avoir tort means to be wrong.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Merci beaucoup, Excusez-moi, Comment allez-vous, Il fait beau).
 Model: How do you say thank you very much in French? Merci beaucoup. How do you politely get attention or say excuse me in French? Excusez-moi, or pardon for a bump. What is the formal way to ask how are you in French? Comment allez-vous?
+
+Type: explain
+Q: Compare Merci beaucoup and Excusez-moi. What is each one, and what is the key difference between them?
+Model: How do you say thank you very much in French? Merci beaucoup. How do you politely get attention or say excuse me in French? Excusez-moi, or pardon for a bump.
+
+Type: explain
+Q: Compare Comment allez-vous and Il fait beau. What is each one, and what is the key difference between them?
+Model: What is the formal way to ask how are you in French? Comment allez-vous? How do you say the weather is nice in French? Il fait beau.

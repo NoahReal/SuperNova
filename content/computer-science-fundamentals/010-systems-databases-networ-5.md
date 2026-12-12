@@ -69,3 +69,11 @@ Why: They guarantee reliable transactions. Strict ACID can limit scale.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Load balancing, Latency vs throughput, Loading a web page, ACID properties).
 Model: What does a load balancer do? It spreads incoming requests across multiple servers. What is the difference between latency and throughput? Latency is time for one operation, throughput is operations completed per unit of time. What is the order of events when you load a web page? DNS lookup, TCP connection, TLS handshake, HTTP request, response, render.
+
+Type: explain
+Q: Compare Load balancing and Latency vs throughput. What is each one, and what is the key difference between them?
+Model: What does a load balancer do? It spreads incoming requests across multiple servers. What is the difference between latency and throughput? Latency is time for one operation, throughput is operations completed per unit of time.
+
+Type: explain
+Q: Compare Loading a web page and ACID properties. What is each one, and what is the key difference between them?
+Model: What is the order of events when you load a web page? DNS lookup, TCP connection, TLS handshake, HTTP request, response, render. Which are the ACID properties? Atomicity, consistency, isolation and durability.

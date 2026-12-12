@@ -131,3 +131,11 @@ Why: It shields life from solar particles. Saying the crust makes it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tsunami, Mid-ocean ridge, Subduction, Mass extinction).
 Model: What causes most tsunamis? Sudden seafloor displacement, usually by undersea earthquakes. What happens at a mid-ocean ridge? New crust forms as plates move apart. What is subduction? One plate sinks beneath another into the mantle.
+
+Type: explain
+Q: Compare Tsunami and Mid-ocean ridge. What is each one, and what is the key difference between them?
+Model: What causes most tsunamis? Sudden seafloor displacement, usually by undersea earthquakes. What happens at a mid-ocean ridge? New crust forms as plates move apart.
+
+Type: explain
+Q: Compare Subduction and Mass extinction. What is each one, and what is the key difference between them?
+Model: What is subduction? One plate sinks beneath another into the mantle. What is a mass extinction? A short period when a large share of species disappear.

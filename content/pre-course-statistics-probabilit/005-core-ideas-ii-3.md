@@ -119,3 +119,11 @@ Why: Underpowered studies miss real effects. Assuming a non-significant result m
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Standard error, Confidence interval, Margin of error, Hypothesis test).
 Model: What is the standard error of the mean? The standard deviation of the sample mean, equal to sigma divided by the square root of n. How should a 95% confidence interval be interpreted? The method captures the true parameter in about 95% of repeated samples. What happens to the margin of error as sample size increases? It shrinks, in proportion to one over the square root of n.
+
+Type: explain
+Q: Compare Standard error and Confidence interval. What is each one, and what is the key difference between them?
+Model: What is the standard error of the mean? The standard deviation of the sample mean, equal to sigma divided by the square root of n. How should a 95% confidence interval be interpreted? The method captures the true parameter in about 95% of repeated samples.
+
+Type: explain
+Q: Compare Margin of error and Hypothesis test. What is each one, and what is the key difference between them?
+Model: What happens to the margin of error as sample size increases? It shrinks, in proportion to one over the square root of n. What is the null hypothesis? The default claim of no effect or no difference, which the test tries to find evidence against.

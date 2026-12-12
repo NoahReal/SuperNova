@@ -63,3 +63,7 @@ Why: They build rapport. Rushing to business.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Learning, Culture).
 Model: How can you learn a new script faster? Practise reading and writing in short daily sessions. Why do tones matter in Mandarin? A wrong tone can change the meaning of a word.
+
+Type: explain
+Q: Compare Learning and Culture. What is each one, and what is the key difference between them?
+Model: How can you learn a new script faster? Practise reading and writing in short daily sessions. Why do tones matter in Mandarin? A wrong tone can change the meaning of a word.

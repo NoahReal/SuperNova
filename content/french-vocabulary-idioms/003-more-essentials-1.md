@@ -94,3 +94,11 @@ Why: Literally present yourselves. Can imply romance in English.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Être de retour, Au revoir, Bon appétit, À la carte).
 Model: How do you say I'll be right back in French? Je reviens tout de suite. What does au revoir mean literally? Until we see again. When do you say bon appétit? Before a meal, to wish enjoyment.
+
+Type: explain
+Q: Compare Être de retour and Au revoir. What is each one, and what is the key difference between them?
+Model: How do you say I'll be right back in French? Je reviens tout de suite. What does au revoir mean literally? Until we see again.
+
+Type: explain
+Q: Compare Bon appétit and À la carte. What is each one, and what is the key difference between them?
+Model: When do you say bon appétit? Before a meal, to wish enjoyment. What does à la carte mean? Ordered individually from a menu.

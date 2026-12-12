@@ -82,3 +82,11 @@ Why: Most money is bank deposits. Banks still face reserve and capital limits.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Federal Reserve, Dual mandate, Lender of last resort, Deposit insurance).
 Model: What is the US central bank called? The Federal Reserve. What is the Fed's dual mandate? Maximum employment and stable prices. What is a lender of last resort? The central bank lends to solvent banks during a crisis.
+
+Type: explain
+Q: Compare Federal Reserve and Dual mandate. What is each one, and what is the key difference between them?
+Model: What is the US central bank called? The Federal Reserve. What is the Fed's dual mandate? Maximum employment and stable prices.
+
+Type: explain
+Q: Compare Lender of last resort and Deposit insurance. What is each one, and what is the key difference between them?
+Model: What is a lender of last resort? The central bank lends to solvent banks during a crisis. What does CDIC do? Insures eligible deposits up to 100,000 dollars per category at member banks.

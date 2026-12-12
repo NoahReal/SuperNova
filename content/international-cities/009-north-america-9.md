@@ -122,3 +122,11 @@ Why: Tijuana sits on a coast, at about 32.5°N, 117°W. Place it on the map befo
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cancún, Puebla, Oaxaca, Mérida).
 Model: Cancún, Mexico.: Caribbean resort strip near Maya ruins. Where is Puebla, and what is it best known for? Mexico. Talavera tiles, mole sauce and volcano views. Where is Oaxaca, and what is it best known for? Mexico. Rich indigenous culture, mezcal and food.
+
+Type: explain
+Q: Compare Cancún and Puebla. What is each one, and what is the key difference between them?
+Model: Cancún, Mexico.: Caribbean resort strip near Maya ruins. Where is Puebla, and what is it best known for? Mexico. Talavera tiles, mole sauce and volcano views.
+
+Type: explain
+Q: Compare Oaxaca and Mérida. What is each one, and what is the key difference between them?
+Model: Where is Oaxaca, and what is it best known for? Mexico. Rich indigenous culture, mezcal and food. Where is Mérida, and what is it best known for? Mexico. Colonial Yucatán capital known as the White City.

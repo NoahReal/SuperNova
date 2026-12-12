@@ -119,3 +119,11 @@ Why: Damages are reduced for losses that could have been avoided. Assuming you m
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Types of misrepresentation, Duress and undue influence, Unconscionability, Express and implied terms).
 Model: What are the types of misrepresentation? Innocent, negligent and fraudulent. How do duress and undue influence differ? Duress is illegitimate pressure or threat, undue influence abuses a relationship of trust. What is an unconscionable contract? One with a grossly unfair bargain made where one party took advantage of inequality of bargaining power.
+
+Type: explain
+Q: Compare Types of misrepresentation and Duress and undue influence. What is each one, and what is the key difference between them?
+Model: What are the types of misrepresentation? Innocent, negligent and fraudulent. How do duress and undue influence differ? Duress is illegitimate pressure or threat, undue influence abuses a relationship of trust.
+
+Type: explain
+Q: Compare Unconscionability and Express and implied terms. What is each one, and what is the key difference between them?
+Model: What is an unconscionable contract? One with a grossly unfair bargain made where one party took advantage of inequality of bargaining power. What is the difference between express and implied terms? Express terms are stated by the parties, implied terms arise from law, custom or necessity.

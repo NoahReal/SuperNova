@@ -93,3 +93,11 @@ Why: A recognizable personal style across works. Collaborators are underplayed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Video game consoles, Video game crash, Open world design, Free-to-play).
 Model: What shaped the console business? Razor and blades: hardware sold cheaply, games make profit. What caused the 1983 video game crash? Oversupply of low-quality games and consoles, like Atari's E.T., collapsed American demand. What defines open world games? Large explorable maps with freedom to choose tasks.
+
+Type: explain
+Q: Compare Video game consoles and Video game crash. What is each one, and what is the key difference between them?
+Model: What shaped the console business? Razor and blades: hardware sold cheaply, games make profit. What caused the 1983 video game crash? Oversupply of low-quality games and consoles, like Atari's E.T., collapsed American demand.
+
+Type: explain
+Q: Compare Open world design and Free-to-play. What is each one, and what is the key difference between them?
+Model: What defines open world games? Large explorable maps with freedom to choose tasks. How do free-to-play games earn money? Microtransactions, mostly from a small share of heavy spenders (whales).

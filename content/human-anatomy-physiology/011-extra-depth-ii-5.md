@@ -106,3 +106,11 @@ Why: Sperm and egg. Mitosis.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Skin, Endocrine, Thyroid, Adrenal).
 Model: What are skin's functions? Protection, temperature control and sensation. What do hormones do? Chemical messengers regulating body functions. What does the thyroid regulate? Metabolism.
+
+Type: explain
+Q: Compare Skin and Endocrine. What is each one, and what is the key difference between them?
+Model: What are skin's functions? Protection, temperature control and sensation. What do hormones do? Chemical messengers regulating body functions.
+
+Type: explain
+Q: Compare Thyroid and Adrenal. What is each one, and what is the key difference between them?
+Model: What does the thyroid regulate? Metabolism. What do adrenal glands release? Adrenaline and cortisol.

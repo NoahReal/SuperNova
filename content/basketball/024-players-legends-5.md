@@ -41,55 +41,68 @@ Stephon Castle: Spurs guard who won the 2025 Rookie of the Year.
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Strong, sharpshooting guard.
+Q: Strong, sharpshooting guard. Which player or legend is this?
 A: Desmond Bane
 Choices: Stephon Castle ; Jaime Jaquez Jr.
 
 Type: short
-Q: Which players & legend fits this description: Shot-blocking big man and 2023 Defensive Player of the Year.
+Q: Shot-blocking big man and 2023 Defensive Player of the Year. Which player or legend is this?
 A: Jaren Jackson Jr.
 Choices: Angel Reese ; Anthony Davis
 
 Type: short
-Q: Which players & legend fits this description: Cameroonian forward who won the 2019 title with Toronto and later led Indiana to the 2025 Finals.
+Q: Cameroonian forward who won the 2019 title with Toronto and later led Indiana to the 2025 Finals. Which player or legend is this?
 A: Pascal Siakam
 Choices: Scottie Barnes ; Zion Williamson
 
 Type: short
-Q: Which players & legend fits this description: French center and four-time Defensive Player of the Year.
+Q: French center and four-time Defensive Player of the Year. Which player or legend is this?
 A: Rudy Gobert
 Choices: Bennedict Mathurin ; Stephen Curry
 
 Type: short
-Q: Which players & legend fits this description: Fiery defensive leader of Golden State's four titles.
+Q: Fiery defensive leader of Golden State's four titles. Which player or legend is this?
 A: Draymond Green
 Choices: Jonquel Jones ; Russell Westbrook
 
 Type: short
-Q: Which players & legend fits this description: Elite defensive guard who won titles with Milwaukee and Boston.
+Q: Elite defensive guard who won titles with Milwaukee and Boston. Which player or legend is this?
 A: Jrue Holiday
 Choices: Mikal Bridges ; Sue Bird
 
 Type: short
-Q: Which players & legend fits this description: Celtics guard famous for blocks and big shots.
+Q: Celtics guard famous for blocks and big shots. Which player or legend is this?
 A: Derrick White
 Choices: Kia Nurse ; Joel Embiid
 
 Type: short
-Q: Which players & legend fits this description: Miami forward and UCLA product.
+Q: Miami forward and UCLA product. Which player or legend is this?
 A: Jaime Jaquez Jr.
 Choices: Geno Auriemma ; Klay Thompson
 
 Type: short
-Q: Which players & legend fits this description: Duke phenom taken first overall by Dallas in 2025.
+Q: Duke phenom taken first overall by Dallas in 2025. Which player or legend is this?
 A: Cooper Flagg
 Choices: Sabrina Ionescu ; Tracy McGrady
 
 Type: short
-Q: Which players & legend fits this description: Second pick in 2025, joined the Spurs alongside Wembanyama.
+Q: Second pick in 2025, joined the Spurs alongside Wembanyama. Which player or legend is this?
 A: Dylan Harper
 Choices: LaMelo Ball ; Maya Moore
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Desmond Bane, Jaren Jackson Jr., Pascal Siakam, Rudy Gobert).
 Model: Desmond Bane: Strong, sharpshooting guard. Jaren Jackson Jr.: Shot-blocking big man and 2023 Defensive Player of the Year. Pascal Siakam: Cameroonian forward who won the 2019 title with Toronto and later led Indiana to the 2025 Finals.
+
+Type: explain
+Q: Compare Desmond Bane and Jaren Jackson Jr.. What is each one, and what is the key difference between them?
+Model: Desmond Bane: Strong, sharpshooting guard. Jaren Jackson Jr.: Shot-blocking big man and 2023 Defensive Player of the Year.
+
+Type: explain
+Q: Compare Pascal Siakam and Rudy Gobert. What is each one, and what is the key difference between them?
+Model: Pascal Siakam: Cameroonian forward who won the 2019 title with Toronto and later led Indiana to the 2025 Finals. Rudy Gobert: French center and four-time Defensive Player of the Year.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Pascal Siakam ; Jaren Jackson Jr. ; Cooper Flagg
+Why: Pascal Siakam: 2019. Jaren Jackson Jr.: 2023. Cooper Flagg: 2025.

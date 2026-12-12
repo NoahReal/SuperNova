@@ -117,3 +117,11 @@ Why: Match weight rating. Never.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Insulation, Attic, Gutters, Roof).
 Model: What is R-value? A measure of thermal resistance. Why ventilate an attic? Reduces heat and moisture buildup. Why clean gutters? Clogs cause water damage and ice dams.
+
+Type: explain
+Q: Compare Insulation and Attic. What is each one, and what is the key difference between them?
+Model: What is R-value? A measure of thermal resistance. Why ventilate an attic? Reduces heat and moisture buildup.
+
+Type: explain
+Q: Compare Gutters and Roof. What is each one, and what is the key difference between them?
+Model: Why clean gutters? Clogs cause water damage and ice dams. What signals roof wear? Missing, curled or cracked shingles.

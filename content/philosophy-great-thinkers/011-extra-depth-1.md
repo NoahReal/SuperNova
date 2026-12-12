@@ -94,3 +94,11 @@ Why: It teaches self-discipline. Calling him Greek.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Confucius, Laozi, Wu wei, Mencius).
 Model: What is central to Confucian ethics? Ren (humaneness), li (ritual propriety) and filial piety. What is the Dao in Daoism? The underlying natural way of the universe. What does wu wei mean? Effortless action in accord with nature.
+
+Type: explain
+Q: Compare Confucius and Laozi. What is each one, and what is the key difference between them?
+Model: What is central to Confucian ethics? Ren (humaneness), li (ritual propriety) and filial piety. What is the Dao in Daoism? The underlying natural way of the universe.
+
+Type: explain
+Q: Compare Wu wei and Mencius. What is each one, and what is the key difference between them?
+Model: What does wu wei mean? Effortless action in accord with nature. What did Mencius believe about human nature? It is basically good.

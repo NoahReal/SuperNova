@@ -105,3 +105,11 @@ Why: Trawling creates it. Targeted.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (FSC, Deforestation, Wildfire, Aquaculture).
 Model: What does FSC certification mean? Wood from responsibly managed forests. What is the top driver of tropical deforestation? Agriculture, like cattle and soy. How does fire suppression affect forests? It can build fuel and worsen later fires.
+
+Type: explain
+Q: Compare FSC and Deforestation. What is each one, and what is the key difference between them?
+Model: What does FSC certification mean? Wood from responsibly managed forests. What is the top driver of tropical deforestation? Agriculture, like cattle and soy.
+
+Type: explain
+Q: Compare Wildfire and Aquaculture. What is each one, and what is the key difference between them?
+Model: How does fire suppression affect forests? It can build fuel and worsen later fires. What is aquaculture? Farming fish and shellfish.

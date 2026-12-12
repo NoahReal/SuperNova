@@ -117,3 +117,11 @@ Why: They share shape. Equal sides.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Midpoint, Pythagoras, Angle sum, Polygon angles).
 Model: What is the midpoint formula? The average of x values and the average of y values. What does the Pythagorean theorem state? In a right triangle, a squared plus b squared equals c squared. What is the sum of interior angles in a triangle? 180 degrees.
+
+Type: explain
+Q: Compare Midpoint and Pythagoras. What is each one, and what is the key difference between them?
+Model: What is the midpoint formula? The average of x values and the average of y values. What does the Pythagorean theorem state? In a right triangle, a squared plus b squared equals c squared.
+
+Type: explain
+Q: Compare Angle sum and Polygon angles. What is each one, and what is the key difference between them?
+Model: What is the sum of interior angles in a triangle? 180 degrees. What is the interior angle sum of a polygon with n sides? (n minus 2) times 180 degrees.

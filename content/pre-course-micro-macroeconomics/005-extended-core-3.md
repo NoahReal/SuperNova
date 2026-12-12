@@ -119,3 +119,11 @@ Why: Firms produce where marginal revenue equals marginal cost. Using average co
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Externalities, Public goods, Free rider, Monopoly).
 Model: What is a negative externality? A cost imposed on others not reflected in the price, like pollution. What are public goods? Goods that are non-excludable and non-rival, like national defence. What is the free rider problem? People benefit without paying, so too little is provided.
+
+Type: explain
+Q: Compare Externalities and Public goods. What is each one, and what is the key difference between them?
+Model: What is a negative externality? A cost imposed on others not reflected in the price, like pollution. What are public goods? Goods that are non-excludable and non-rival, like national defence.
+
+Type: explain
+Q: Compare Free rider and Monopoly. What is each one, and what is the key difference between them?
+Model: What is the free rider problem? People benefit without paying, so too little is provided. Why does a monopoly raise prices? It faces no close rivals and sets price above marginal cost.

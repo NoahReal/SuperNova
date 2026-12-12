@@ -33,45 +33,53 @@ Non sequitur: A conclusion that does not follow from its premises.
 ## Questions
 
 Type: short
-Q: Which logical fallacie fits this description: Inferring something about individuals from group-level data
+Q: Inferring something about individuals from group-level data. Which logical fallacy is this?
 A: Ecological fallacy
 Choices: Special pleading ; Non sequitur
 
 Type: short
-Q: Which logical fallacie fits this description: "My grandfather smoked and lived to 95."
+Q: "My grandfather smoked and lived to 95." Which logical fallacy is this?
 A: Anecdotal fallacy
 Choices: Single cause fallacy ; False cause
 
 Type: short
-Q: Which logical fallacie fits this description: Concluding a claim is false because an argument for it was fallacious
+Q: Concluding a claim is false because an argument for it was fallacious. Which logical fallacy is this?
 A: Argument from fallacy
 Choices: Bandwagon (appeal to popularity) ; Red tape of authority: ipse dixit
 
 Type: short
-Q: Which logical fallacie fits this description: Exempting your own claim from a standard you apply to others without justification
+Q: Exempting your own claim from a standard you apply to others without justification. Which logical fallacy is this?
 A: Special pleading
 Choices: Appeal to consequences ; Argument to moderation (middle ground)
 
 Type: short
-Q: Which logical fallacie fits this description: Discrediting a source in advance so anything they say is dismissed
+Q: Discrediting a source in advance so anything they say is dismissed. Which logical fallacy is this?
 A: Poisoning the well
 Choices: Appeal to tradition ; Appeal to novelty
 
 Type: short
-Q: Which logical fallacie fits this description: "That policy was praised by a villain, so it must be bad."
+Q: "That policy was praised by a villain, so it must be bad." Which logical fallacy is this?
 A: Guilt by association
 Choices: Appeal to tradition ; Appeal to novelty
 
 Type: short
-Q: Which logical fallacie fits this description: Deflecting criticism by raising a different wrong
+Q: Deflecting criticism by raising a different wrong. Which logical fallacy is this?
 A: Whataboutism
 Choices: Non sequitur ; Straw man
 
 Type: short
-Q: Which logical fallacie fits this description: A conclusion that does not follow from its premises
+Q: A conclusion that does not follow from its premises. Which logical fallacy is this?
 A: Non sequitur
 Choices: Guilt by association ; Appeal to nature
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ecological fallacy, Anecdotal fallacy, Argument from fallacy, Special pleading).
 Model: Ecological fallacy: Inferring something about individuals from group-level data. Anecdotal fallacy: "My grandfather smoked and lived to 95.". Argument from fallacy: Concluding a claim is false because an argument for it was fallacious.
+
+Type: explain
+Q: Compare Ecological fallacy and Anecdotal fallacy. What is each one, and what is the key difference between them?
+Model: Ecological fallacy: Inferring something about individuals from group-level data. Anecdotal fallacy: "My grandfather smoked and lived to 95.".
+
+Type: explain
+Q: Compare Argument from fallacy and Special pleading. What is each one, and what is the key difference between them?
+Model: Argument from fallacy: Concluding a claim is false because an argument for it was fallacious. Special pleading: Exempting your own claim from a standard you apply to others without justification.

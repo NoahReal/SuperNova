@@ -117,3 +117,16 @@ Why: Decree Haec Sancta asserted conciliar authority. Popes later rejected conci
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Medieval Inquisition, First Council of Lyon (1245), Second Council of Lyon (1274), Council of Vienne (1311-12)).
 Model: What was the medieval Inquisition? Church courts begun in the 1230s to find and judge heresy, using torture from 1252. What did the First Council of Lyon (1245) do? It deposed Emperor Frederick II and organized a crusade. What did the Second Council of Lyon (1274) attempt? Reunion with the Greek church and the establishment of papal election rules.
+
+Type: explain
+Q: Compare Medieval Inquisition and First Council of Lyon (1245). What is each one, and what is the key difference between them?
+Model: What was the medieval Inquisition? Church courts begun in the 1230s to find and judge heresy, using torture from 1252. What did the First Council of Lyon (1245) do? It deposed Emperor Frederick II and organized a crusade.
+
+Type: explain
+Q: Compare Second Council of Lyon (1274) and Council of Vienne (1311-12). What is each one, and what is the key difference between them?
+Model: What did the Second Council of Lyon (1274) attempt? Reunion with the Greek church and the establishment of papal election rules. What did the Council of Vienne do? It suppressed the Knights Templar at the urging of Philip IV of France.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: First Council of Lyon (1245) ; Medieval Inquisition ; Second Council of Lyon (1274) ; Avignon papacy ; Western Schism
+Why: First Council of Lyon (1245): 1245. Medieval Inquisition: 1252. Second Council of Lyon (1274): 1274. Avignon papacy: 1309. Western Schism: 1378.

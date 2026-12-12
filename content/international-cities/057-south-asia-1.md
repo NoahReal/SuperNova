@@ -98,3 +98,11 @@ Why: Chennai sits on a coast, at about 13.1°N, 80.3°E. Place it on the map bef
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Delhi, Mumbai, Kolkata, Chennai).
 Model: Where is Delhi, and what is it best known for? India. A capital of Mughal monuments, the Red Fort and India Gate. Where is Mumbai, and what is it best known for? India. Bollywood, the Gateway of India and India's financial hub. Where is Kolkata, and what is it best known for? India. The City of Joy, with colonial heritage and literature.
+
+Type: explain
+Q: Compare Delhi and Mumbai. What is each one, and what is the key difference between them?
+Model: Where is Delhi, and what is it best known for? India. A capital of Mughal monuments, the Red Fort and India Gate. Where is Mumbai, and what is it best known for? India. Bollywood, the Gateway of India and India's financial hub.
+
+Type: explain
+Q: Compare Kolkata and Chennai. What is each one, and what is the key difference between them?
+Model: Where is Kolkata, and what is it best known for? India. The City of Joy, with colonial heritage and literature. Where is Chennai, and what is it best known for? India. A Tamil culture hub with the Marina Beach.

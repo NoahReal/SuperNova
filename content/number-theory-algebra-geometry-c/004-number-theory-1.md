@@ -118,3 +118,11 @@ Why: Even ones relate to Mersenne primes. No odd perfect number is known.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prime numbers, Fundamental theorem, GCD, Modular arithmetic).
 Model: What is a prime number? An integer above 1 divisible only by 1 and itself. What does the fundamental theorem of arithmetic state? Every integer above 1 factors uniquely into primes. How does the Euclidean algorithm find the GCD? Repeatedly replace the larger number by its remainder until zero remains.
+
+Type: explain
+Q: Compare Prime numbers and Fundamental theorem. What is each one, and what is the key difference between them?
+Model: What is a prime number? An integer above 1 divisible only by 1 and itself. What does the fundamental theorem of arithmetic state? Every integer above 1 factors uniquely into primes.
+
+Type: explain
+Q: Compare GCD and Modular arithmetic. What is each one, and what is the key difference between them?
+Model: How does the Euclidean algorithm find the GCD? Repeatedly replace the larger number by its remainder until zero remains. What is modular arithmetic? Arithmetic where numbers wrap around after reaching a modulus.

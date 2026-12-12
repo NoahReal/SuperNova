@@ -118,3 +118,11 @@ Why: Win-win. Fixed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (BATNA, ZOPA, Reservation point, Anchoring).
 Model: What is BATNA? Best alternative to a negotiated agreement. What is ZOPA? The overlap between parties' acceptable ranges. What is a reservation point? The worst deal you would accept.
+
+Type: explain
+Q: Compare BATNA and ZOPA. What is each one, and what is the key difference between them?
+Model: What is BATNA? Best alternative to a negotiated agreement. What is ZOPA? The overlap between parties' acceptable ranges.
+
+Type: explain
+Q: Compare Reservation point and Anchoring. What is each one, and what is the key difference between them?
+Model: What is a reservation point? The worst deal you would accept. What is anchoring in negotiation? The first number influences the outcome.

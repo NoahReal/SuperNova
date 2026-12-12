@@ -82,3 +82,11 @@ Why: Tiny sources and long distance meant huge markups. The race to control supp
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Khmer Empire, Srivijaya, Majapahit, Malacca Sultanate).
 Model: How did the Khmer Empire support Angkor? A sophisticated network of reservoirs and canals watered rice and fed a huge city. Why was Srivijaya powerful? It controlled the Strait of Malacca from Sumatra, taxing the sea trade between India and China. What was Majapahit? A Javanese Hindu-Buddhist empire at its height in the 14th century, claiming influence over much of the Indonesian archipelago.
+
+Type: explain
+Q: Compare Khmer Empire and Srivijaya. What is each one, and what is the key difference between them?
+Model: How did the Khmer Empire support Angkor? A sophisticated network of reservoirs and canals watered rice and fed a huge city. Why was Srivijaya powerful? It controlled the Strait of Malacca from Sumatra, taxing the sea trade between India and China.
+
+Type: explain
+Q: Compare Majapahit and Malacca Sultanate. What is each one, and what is the key difference between them?
+Model: What was Majapahit? A Javanese Hindu-Buddhist empire at its height in the 14th century, claiming influence over much of the Indonesian archipelago. Why did Malacca become a major port around 1400? Its location on the strait and a policy of fair port rules attracted Muslim and other traders.

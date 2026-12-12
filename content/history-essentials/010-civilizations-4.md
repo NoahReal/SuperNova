@@ -31,40 +31,48 @@ Ghana, Mali and Songhai empires: Gold- and salt-trading empires; Mali's Mansa Mu
 ## Questions
 
 Type: short
-Q: Which civilization fits this description: Advanced writing, astronomy and the concept of zero, classic period cities like Tikal.
+Q: Advanced writing, astronomy and the concept of zero, classic period cities like Tikal. Which civilization is this?
 A: Maya
 Choices: Carthage ; Holy Roman Empire
 
 Type: short
-Q: Which civilization fits this description: Golden age of Indian science and maths.
+Q: Golden age of Indian science and maths. Which civilization is this?
 A: Gupta Empire
 Choices: Ancient Israel and Judah ; Akkadian Empire
 
 Type: short
-Q: Which civilization fits this description: Eastern Roman Empire centred on Constantinople, fell to the Ottomans.
+Q: Eastern Roman Empire centred on Constantinople, fell to the Ottomans. Which civilization is this?
 A: Byzantine Empire
 Choices: Gupta Empire ; Babylon
 
 Type: short
-Q: Which civilization fits this description: Rashidun, Umayyad and Abbasid caliphates spread Islam and learning.
+Q: Rashidun, Umayyad and Abbasid caliphates spread Islam and learning. Which civilization is this?
 A: Islamic Caliphates
 Choices: Babylon ; Roman Republic
 
 Type: short
-Q: Which civilization fits this description: Cosmopolitan golden age of poetry and trade.
+Q: Cosmopolitan golden age of poetry and trade. Which civilization is this?
 A: Tang Dynasty
 Choices: Inca Empire ; Haudenosaunee (Iroquois) Confederacy
 
 Type: short
-Q: Which civilization fits this description: Major trading power and early Christian state.
+Q: Major trading power and early Christian state. Which civilization is this?
 A: Kingdom of Aksum
 Choices: Qin and Han China ; Ancient Egypt
 
 Type: short
-Q: Which civilization fits this description: Gold- and salt-trading empires, Mali's Mansa Musa was among the richest people in history.
+Q: Gold- and salt-trading empires, Mali's Mansa Musa was among the richest people in history. Which civilization is this?
 A: Ghana, Mali and Songhai empires
 Choices: Maya ; Haudenosaunee (Iroquois) Confederacy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Maya, Gupta Empire, Byzantine Empire, Islamic Caliphates).
 Model: Maya: Advanced writing, astronomy and the concept of zero, classic period cities like Tikal. Gupta Empire: Golden age of Indian science and maths. Byzantine Empire: Eastern Roman Empire centred on Constantinople, fell to the Ottomans.
+
+Type: explain
+Q: Compare Maya and Gupta Empire. What is each one, and what is the key difference between them?
+Model: Maya: Advanced writing, astronomy and the concept of zero, classic period cities like Tikal. Gupta Empire: Golden age of Indian science and maths.
+
+Type: explain
+Q: Compare Byzantine Empire and Islamic Caliphates. What is each one, and what is the key difference between them?
+Model: Byzantine Empire: Eastern Roman Empire centred on Constantinople, fell to the Ottomans. Islamic Caliphates: Rashidun, Umayyad and Abbasid caliphates spread Islam and learning.

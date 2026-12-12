@@ -72,55 +72,68 @@ FIFA Women's World Cup 2007: Beat Brazil.
 ## Questions
 
 Type: short
-Q: Which championship fits this description: Beat Argentina, first World Cup, hosted by Uruguay
+Q: Beat Argentina, first World Cup, hosted by Uruguay. Which championship is this?
 A: FIFA World Cup 1930
 Choices: MLS Cup 2024 ; UEFA European Championship (Euros) 1976
 
 Type: short
-Q: Which championship fits this description: Beat Hungary
+Q: Beat Hungary. Which championship is this?
 A: FIFA World Cup 1938
 Choices: Manchester City ; Michel Platini (France)
 
 Type: short
-Q: Which championship fits this description: Beat Sweden, 17-year-old Pelé starred
+Q: Beat Sweden, 17-year-old Pelé starred. Which championship is this?
 A: FIFA World Cup 1958
 Choices: Karl-Heinz Rummenigge (West Germany) ; UEFA European Championship (Euros) 2004
 
 Type: short
-Q: Which championship fits this description: Beat Italy 4-1, Pelé's third title
+Q: Beat Italy 4-1, Pelé's third title. Which championship is this?
 A: FIFA World Cup 1970
 Choices: Italy ; Bundesliga (Germany) 2006-07
 
 Type: short
-Q: Which championship fits this description: Beat West Germany, Paolo Rossi top scorer
+Q: Beat West Germany, Paolo Rossi top scorer. Which championship is this?
 A: FIFA World Cup 1982
 Choices: Sevilla ; Eintracht Frankfurt
 
 Type: short
-Q: Which championship fits this description: Beat Italy on penalties
+Q: Beat Italy on penalties. Which championship is this?
 A: FIFA World Cup 1994
 Choices: Ballon d'Or (men) 2020 ; FIFA World Cup 2002
 
 Type: short
-Q: Which championship fits this description: Beat Germany, Ronaldo scored twice
+Q: Beat Germany, Ronaldo scored twice. Which championship is this?
 A: FIFA World Cup 2002
 Choices: Portugal ; Juventus
 
 Type: short
-Q: Which championship fits this description: Beat Argentina 1-0 in extra time, Götze goal
+Q: Beat Argentina 1-0 in extra time, Götze goal. Which championship is this?
 A: FIFA World Cup 2014
 Choices: UEFA European Championship (Euros) 1968 ; Kevin Keegan (England)
 
 Type: short
-Q: Which championship fits this description: Beat Argentina 1-0 after extra time in New Jersey, Ferran Torres goal. First 48-team World Cup, hosted by Canada, USA and Mexico
+Q: Beat Argentina 1-0 after extra time in New Jersey, Ferran Torres goal. First 48-team World Cup, hosted by Canada, USA and Mexico. Which championship is this?
 A: FIFA World Cup 2026
 Choices: Premier League (England) 2023-24 ; Copa Libertadores 2018
 
 Type: short
-Q: Which championship fits this description: Beat China on penalties at the Rose Bowl
+Q: Beat China on penalties at the Rose Bowl. Which championship is this?
 A: FIFA Women's World Cup 1999
 Choices: Flamengo ; Serie A (Italy) 2022-23
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (FIFA World Cup 1930, FIFA World Cup 1934, FIFA World Cup 1938, FIFA World Cup 1950).
 Model: FIFA World Cup 1930: Beat Argentina, first World Cup, hosted by Uruguay. Who was the winner of FIFA World Cup 1934? Italy. FIFA World Cup 1938: Beat Hungary.
+
+Type: explain
+Q: Compare FIFA World Cup 1930 and FIFA World Cup 1934. What is each one, and what is the key difference between them?
+Model: FIFA World Cup 1930: Beat Argentina, first World Cup, hosted by Uruguay. Who was the winner of FIFA World Cup 1934? Italy.
+
+Type: explain
+Q: Compare FIFA World Cup 1938 and FIFA World Cup 1950. What is each one, and what is the key difference between them?
+Model: FIFA World Cup 1938: Beat Hungary. FIFA World Cup 1950: Beat Brazil in the 'Maracanazo'.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: FIFA World Cup 1930 ; FIFA World Cup 1934 ; FIFA World Cup 1938 ; FIFA World Cup 1950 ; FIFA World Cup 1954
+Why: FIFA World Cup 1930: 1930. FIFA World Cup 1934: 1934. FIFA World Cup 1938: 1938. FIFA World Cup 1950: 1950. FIFA World Cup 1954: 1954.

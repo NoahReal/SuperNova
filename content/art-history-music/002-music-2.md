@@ -117,3 +117,11 @@ Why: It reshaped modern music. The famous riot story has been exaggerated.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tempo terms, Dynamics, Blues (deep dive), Jazz origins (deep dive)).
 Model: What do allegro and adagio mean? Allegro means fast and lively, adagio means slow. What do piano and forte mean? Soft and loud. What is the 12-bar blues? A repeating 12-measure chord progression that underlies much blues, jazz and rock.
+
+Type: explain
+Q: Compare Tempo terms and Dynamics. What is each one, and what is the key difference between them?
+Model: What do allegro and adagio mean? Allegro means fast and lively, adagio means slow. What do piano and forte mean? Soft and loud.
+
+Type: explain
+Q: Compare Blues (deep dive) and Jazz origins (deep dive). What is each one, and what is the key difference between them?
+Model: What is the 12-bar blues? A repeating 12-measure chord progression that underlies much blues, jazz and rock. Where did jazz begin? New Orleans in the early 1900s, blending African rhythms, blues and ragtime.

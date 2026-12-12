@@ -105,3 +105,11 @@ Why: Liberal, Conservative and Progressive Conservative are the three big labels
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Robert Borden: party, Arthur Meighen: party, William Lyon Mackenzie King: party, R. B. Bennett: party).
 Model: Which party did Robert Borden lead as prime minister? Conservative, later Unionist. Which party did Arthur Meighen lead as prime minister? Conservative. Which party did William Lyon Mackenzie King lead as prime minister? Liberal.
+
+Type: explain
+Q: Compare Robert Borden: party and Arthur Meighen: party. What is each one, and what is the key difference between them?
+Model: Which party did Robert Borden lead as prime minister? Conservative, later Unionist. Which party did Arthur Meighen lead as prime minister? Conservative.
+
+Type: explain
+Q: Compare William Lyon Mackenzie King: party and R. B. Bennett: party. What is each one, and what is the key difference between them?
+Model: Which party did William Lyon Mackenzie King lead as prime minister? Liberal. Which party did R. B. Bennett lead as prime minister? Conservative.

@@ -93,3 +93,11 @@ Why: Each input type is turned into embeddings in a shared space that the transf
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Temperature, Hallucination, Retrieval-augmented generation (RAG), Scaling laws).
 Model: What does the temperature setting change? How random the model's word choices are. What is an AI hallucination? A fluent, confident output that is false or made up. What is RAG? Looking up relevant documents and putting them in the prompt so the model answers from them.
+
+Type: explain
+Q: Compare Temperature and Hallucination. What is each one, and what is the key difference between them?
+Model: What does the temperature setting change? How random the model's word choices are. What is an AI hallucination? A fluent, confident output that is false or made up.
+
+Type: explain
+Q: Compare Retrieval-augmented generation (RAG) and Scaling laws. What is each one, and what is the key difference between them?
+Model: What is RAG? Looking up relevant documents and putting them in the prompt so the model answers from them. What do neural scaling laws describe? Loss falls predictably as model size, data and compute grow together.

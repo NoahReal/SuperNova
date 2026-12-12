@@ -117,3 +117,11 @@ Why: White sacrifices the queen to drag Black's pieces away, then mates with min
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Back-rank mate, Smothered mate, Arabian mate, Anastasia's mate).
 Model: What is a back-rank mate? A rook or queen checks along the back rank while the king is boxed in by its own pawns. What is a smothered mate? A knight checks a king that is surrounded by its own pieces so it cannot move. What is the Arabian mate? A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square.
+
+Type: explain
+Q: Compare Back-rank mate and Smothered mate. What is each one, and what is the key difference between them?
+Model: What is a back-rank mate? A rook or queen checks along the back rank while the king is boxed in by its own pawns. What is a smothered mate? A knight checks a king that is surrounded by its own pieces so it cannot move.
+
+Type: explain
+Q: Compare Arabian mate and Anastasia's mate. What is each one, and what is the key difference between them?
+Model: What is the Arabian mate? A rook and knight mate the king in the corner, the knight guards the rook and covers the escape square. What is Anastasia's mate? A knight and rook mate the king on the h-file with the king's own pawn blocking the escape.

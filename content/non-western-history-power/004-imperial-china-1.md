@@ -94,3 +94,11 @@ Why: Notes made large trade easier to carry and settle. Over-issue to fund wars 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Qin unification, Han dynasty civil service, Grand Canal, Imperial examinations).
 Model: What did Qin Shi Huang standardize after unifying China in 221 BCE? Writing, weights and measures, currency and axle widths, under a centralized bureaucracy. How did the Han dynasty recruit officials? Through recommendation and exams in Confucian classics, creating a scholar-bureaucrat class. Why was the Grand Canal strategically central to China? It linked the rice-rich Yangtze basin to the political north, moving grain to capitals and armies.
+
+Type: explain
+Q: Compare Qin unification and Han dynasty civil service. What is each one, and what is the key difference between them?
+Model: What did Qin Shi Huang standardize after unifying China in 221 BCE? Writing, weights and measures, currency and axle widths, under a centralized bureaucracy. How did the Han dynasty recruit officials? Through recommendation and exams in Confucian classics, creating a scholar-bureaucrat class.
+
+Type: explain
+Q: Compare Grand Canal and Imperial examinations. What is each one, and what is the key difference between them?
+Model: Why was the Grand Canal strategically central to China? It linked the rice-rich Yangtze basin to the political north, moving grain to capitals and armies. What was the imperial examination system? A competitive state exam on Confucian texts, standard from the Song to 1905, for entering the bureaucracy.

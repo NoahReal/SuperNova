@@ -118,3 +118,11 @@ Why: Warmer winters helped it. Affected timber supply.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (No-till farming, Green Revolution, Supply management, Monoculture risk).
 Model: What does no-till farming do? Plants without plowing, preserving soil structure. What was the Green Revolution? Higher-yield crops and fertilisers boosted food output from the 1960s. What is Canadian supply management? Quotas and pricing that stabilise dairy, poultry and eggs.
+
+Type: explain
+Q: Compare No-till farming and Green Revolution. What is each one, and what is the key difference between them?
+Model: What does no-till farming do? Plants without plowing, preserving soil structure. What was the Green Revolution? Higher-yield crops and fertilisers boosted food output from the 1960s.
+
+Type: explain
+Q: Compare Supply management and Monoculture risk. What is each one, and what is the key difference between them?
+Model: What is Canadian supply management? Quotas and pricing that stabilise dairy, poultry and eggs. Why are monocultures risky? One pest or disease can wipe out the crop.

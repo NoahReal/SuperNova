@@ -31,40 +31,48 @@ Halo: Launched Xbox.
 ## Questions
 
 Type: short
-Q: Which video game fits this description: Popularised first-person shooters.
+Q: Popularised first-person shooters. Which video game is this?
 A: Doom
 Choices: World of Warcraft ; Super Mario 64
 
 Type: short
-Q: Which video game fits this description: Highest-grossing media franchise ever.
+Q: Highest-grossing media franchise ever. Which video game is this?
 A: Pokémon Red/Green
 Choices: Grand Theft Auto III / V ; Space Invaders
 
 Type: short
-Q: Which video game fits this description: Defined 3D platforming.
+Q: Defined 3D platforming. Which video game is this?
 A: Super Mario 64
 Choices: Pokémon Red/Green ; Minecraft
 
 Type: short
-Q: Which video game fits this description: Story-driven shooter.
+Q: Story-driven shooter. Which video game is this?
 A: Half-Life
 Choices: The Witcher 3 ; Elden Ring
 
 Type: short
-Q: Which video game fits this description: Best-selling PC franchise for years.
+Q: Best-selling PC franchise for years. Which video game is this?
 A: The Sims
 Choices: Super Mario 64 ; Wii Sports
 
 Type: short
-Q: Which video game fits this description: Open-world crime, GTA V among the best-selling games ever.
+Q: Open-world crime, GTA V among the best-selling games ever. Which video game is this?
 A: Grand Theft Auto III / V
 Choices: World of Warcraft ; Half-Life
 
 Type: short
-Q: Which video game fits this description: Launched Xbox.
+Q: Launched Xbox. Which video game is this?
 A: Halo
 Choices: League of Legends ; Super Mario 64
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Doom, Pokémon Red/Green, Super Mario 64, Half-Life).
 Model: Doom: Popularised first-person shooters. Pokémon Red/Green: Highest-grossing media franchise ever. Super Mario 64: Defined 3D platforming.
+
+Type: explain
+Q: Compare Doom and Pokémon Red/Green. What is each one, and what is the key difference between them?
+Model: Doom: Popularised first-person shooters. Pokémon Red/Green: Highest-grossing media franchise ever.
+
+Type: explain
+Q: Compare Super Mario 64 and Half-Life. What is each one, and what is the key difference between them?
+Model: Super Mario 64: Defined 3D platforming. Half-Life: Story-driven shooter.

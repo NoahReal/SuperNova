@@ -69,3 +69,11 @@ Why: Spoilage between farm and market. Saying retail waste only.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Farmgate price, Middlemen, Vertical coordination, Post-harvest loss).
 Model: What is the farmgate price? The price a farmer receives at the farm before transport and processing. Why do intermediaries exist in food supply chains? They aggregate, store, transport and finance goods between many farms and buyers. Why do processors sign supply contracts with growers? To secure consistent quality and volume.
+
+Type: explain
+Q: Compare Farmgate price and Middlemen. What is each one, and what is the key difference between them?
+Model: What is the farmgate price? The price a farmer receives at the farm before transport and processing. Why do intermediaries exist in food supply chains? They aggregate, store, transport and finance goods between many farms and buyers.
+
+Type: explain
+Q: Compare Vertical coordination and Post-harvest loss. What is each one, and what is the key difference between them?
+Model: Why do processors sign supply contracts with growers? To secure consistent quality and volume. Where is post-harvest loss highest? In developing countries lacking storage and cold chains.

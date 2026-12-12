@@ -106,3 +106,11 @@ Why: Knightian distinction. Many real decisions are uncertain.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Repeated games, Mixed strategies, Commitment, Auctions).
 Model: Why can cooperation emerge in repeated games? Future punishment makes defection costly. Why randomize in rock-paper-scissors? Any pattern can be exploited. How can limiting your options help in a game? It makes threats credible.
+
+Type: explain
+Q: Compare Repeated games and Mixed strategies. What is each one, and what is the key difference between them?
+Model: Why can cooperation emerge in repeated games? Future punishment makes defection costly. Why randomize in rock-paper-scissors? Any pattern can be exploited.
+
+Type: explain
+Q: Compare Commitment and Auctions. What is each one, and what is the key difference between them?
+Model: How can limiting your options help in a game? It makes threats credible. Why does a second-price auction encourage truthful bidding? You pay the second highest bid, so bidding your value is optimal.

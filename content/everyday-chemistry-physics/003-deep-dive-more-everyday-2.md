@@ -93,3 +93,11 @@ Why: Lubricants reduce it. Wear.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Refrigerator, Bleach, Why salt melts ice, Diffusion).
 Model: How does a refrigerator keep food cold? A refrigerant absorbs heat inside and releases it outside. Why shouldn't you mix bleach and ammonia? It releases toxic chloramine gas. Why does salt melt ice? It lowers the freezing point of water.
+
+Type: explain
+Q: Compare Refrigerator and Bleach. What is each one, and what is the key difference between them?
+Model: How does a refrigerator keep food cold? A refrigerant absorbs heat inside and releases it outside. Why shouldn't you mix bleach and ammonia? It releases toxic chloramine gas.
+
+Type: explain
+Q: Compare Why salt melts ice and Diffusion. What is each one, and what is the key difference between them?
+Model: Why does salt melt ice? It lowers the freezing point of water. Why does perfume spread across a room? Molecules move from high to low concentration.

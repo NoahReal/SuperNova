@@ -117,3 +117,11 @@ Why: Fees of 2 and 20 historically. Many fail to beat index funds after fees.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Credit ratings, Chinese walls, Pitch and fees, Sell-side vs buy-side).
 Model: What do credit ratings signal? Likelihood of default, with AAA the safest. What is a Chinese wall? Information barriers between bank divisions to avoid conflicts and insider trading. How do M&A advisers earn fees? A retainer plus a success fee, a percentage of deal value.
+
+Type: explain
+Q: Compare Credit ratings and Chinese walls. What is each one, and what is the key difference between them?
+Model: What do credit ratings signal? Likelihood of default, with AAA the safest. What is a Chinese wall? Information barriers between bank divisions to avoid conflicts and insider trading.
+
+Type: explain
+Q: Compare Pitch and fees and Sell-side vs buy-side. What is each one, and what is the key difference between them?
+Model: How do M&A advisers earn fees? A retainer plus a success fee, a percentage of deal value. How do sell-side and buy-side differ? Sell-side banks create and sell products, buy-side funds invest.

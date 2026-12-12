@@ -91,3 +91,11 @@ Why: Spacing and retrieval practice both strengthen long-term memory. Choosing c
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Misinformation effect, Procedural vs declarative, Illusion of knowing, Effective study strategies).
 Model: What is the misinformation effect? Later misleading information alters the memory of an earlier event. What is the difference between procedural and declarative memory? Procedural is knowing how, like riding a bike, declarative is knowing that, like facts. Why is re-reading a poor study strategy? It builds familiarity, which feels like understanding but does not test recall.
+
+Type: explain
+Q: Compare Misinformation effect and Procedural vs declarative. What is each one, and what is the key difference between them?
+Model: What is the misinformation effect? Later misleading information alters the memory of an earlier event. What is the difference between procedural and declarative memory? Procedural is knowing how, like riding a bike, declarative is knowing that, like facts.
+
+Type: explain
+Q: Compare Illusion of knowing and Effective study strategies. What is each one, and what is the key difference between them?
+Model: Why is re-reading a poor study strategy? It builds familiarity, which feels like understanding but does not test recall. Which study strategies are strongly supported by research? Spaced practice, retrieval practice, interleaving and elaboration.

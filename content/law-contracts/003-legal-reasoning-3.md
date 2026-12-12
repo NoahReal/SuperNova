@@ -105,3 +105,11 @@ Why: Protects privacy. Exceptions include exigent circumstances.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Class actions, Statute of limitations, Defamation, Landlord-tenant).
 Model: Why are class actions used? They let many small claims be pursued together. What is a limitation period? A deadline after which a claim can't be brought. What must be shown for defamation? A false statement of fact, published to others, harming reputation.
+
+Type: explain
+Q: Compare Class actions and Statute of limitations. What is each one, and what is the key difference between them?
+Model: Why are class actions used? They let many small claims be pursued together. What is a limitation period? A deadline after which a claim can't be brought.
+
+Type: explain
+Q: Compare Defamation and Landlord-tenant. What is each one, and what is the key difference between them?
+Model: What must be shown for defamation? A false statement of fact, published to others, harming reputation. What is a typical residential lease issue? Rent, deposits, repairs and notice for termination, governed by statute.

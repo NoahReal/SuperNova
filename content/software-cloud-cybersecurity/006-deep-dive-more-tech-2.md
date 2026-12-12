@@ -117,3 +117,11 @@ Why: Community maintenance. Funding challenges.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Phishing, Multi-factor authentication, Zero trust, Encryption in transit).
 Model: What is phishing? Fraudulent messages that trick people into revealing information. Why does MFA help? A stolen password alone isn't enough. What is the zero trust principle? Never trust, always verify every request.
+
+Type: explain
+Q: Compare Phishing and Multi-factor authentication. What is each one, and what is the key difference between them?
+Model: What is phishing? Fraudulent messages that trick people into revealing information. Why does MFA help? A stolen password alone isn't enough.
+
+Type: explain
+Q: Compare Zero trust and Encryption in transit. What is each one, and what is the key difference between them?
+Model: What is the zero trust principle? Never trust, always verify every request. What does HTTPS provide? Encrypted communication and server authentication.

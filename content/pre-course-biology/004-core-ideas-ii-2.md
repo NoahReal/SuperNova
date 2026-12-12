@@ -94,3 +94,11 @@ Why: It is about passing on genes, not strength. Equating fitness with physical 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mitosis vs meiosis, Allele, Genotype vs phenotype, Dominant allele).
 Model: How do mitosis and meiosis differ in outcome? Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. What is an allele? One version of a gene. What is the difference between genotype and phenotype? Genotype is the genetic makeup, phenotype is the observable trait.
+
+Type: explain
+Q: Compare Mitosis vs meiosis and Allele. What is each one, and what is the key difference between them?
+Model: How do mitosis and meiosis differ in outcome? Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. What is an allele? One version of a gene.
+
+Type: explain
+Q: Compare Genotype vs phenotype and Dominant allele. What is each one, and what is the key difference between them?
+Model: What is the difference between genotype and phenotype? Genotype is the genetic makeup, phenotype is the observable trait. What does a dominant allele do in a heterozygote? It determines the phenotype, masking the recessive allele.

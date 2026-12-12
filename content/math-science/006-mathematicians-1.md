@@ -30,40 +30,48 @@ Brahmagupta: Rules for zero and negative numbers.
 ## Questions
 
 Type: short
-Q: Which mathematician fits this description: Pythagorean theorem, numbers as the essence of reality.
+Q: Pythagorean theorem, numbers as the essence of reality. Which mathematician is this?
 A: Pythagoras
 Choices: Alan Turing ; Benoit Mandelbrot
 
 Type: short
-Q: Which mathematician fits this description: Elements, the most influential maths textbook ever.
+Q: Elements, the most influential maths textbook ever. Which mathematician is this?
 A: Euclid
 Choices: Pythagoras ; Eratosthenes
 
 Type: short
-Q: Which mathematician fits this description: Estimated π, principle of buoyancy ("Eureka!"), levers.
+Q: Estimated π, principle of buoyancy ("Eureka!"), levers. Which mathematician is this?
 A: Archimedes
 Choices: John Nash ; Bernhard Riemann
 
 Type: short
-Q: Which mathematician fits this description: Measured Earth's circumference, prime number sieve.
+Q: Measured Earth's circumference, prime number sieve. Which mathematician is this?
 A: Eratosthenes
 Choices: Pythagoras ; Alan Turing
 
 Type: short
-Q: Which mathematician fits this description: First well-known female mathematician, killed by a mob.
+Q: First well-known female mathematician, killed by a mob. Which mathematician is this?
 A: Hypatia
 Choices: Bernhard Riemann ; Pythagoras
 
 Type: short
-Q: Which mathematician fits this description: Place-value system, approximations of π, astronomy.
+Q: Place-value system, approximations of π, astronomy. Which mathematician is this?
 A: Aryabhata
 Choices: Brahmagupta ; Leonhard Euler
 
 Type: short
-Q: Which mathematician fits this description: Rules for zero and negative numbers.
+Q: Rules for zero and negative numbers. Which mathematician is this?
 A: Brahmagupta
 Choices: Maryam Mirzakhani ; Omar Khayyam
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pythagoras, Euclid, Archimedes, Eratosthenes).
 Model: Pythagoras: Pythagorean theorem, numbers as the essence of reality. Euclid: Elements, the most influential maths textbook ever. Archimedes: Estimated π, principle of buoyancy ("Eureka!"), levers.
+
+Type: explain
+Q: Compare Pythagoras and Euclid. What is each one, and what is the key difference between them?
+Model: Pythagoras: Pythagorean theorem, numbers as the essence of reality. Euclid: Elements, the most influential maths textbook ever.
+
+Type: explain
+Q: Compare Archimedes and Eratosthenes. What is each one, and what is the key difference between them?
+Model: Archimedes: Estimated π, principle of buoyancy ("Eureka!"), levers. Eratosthenes: Measured Earth's circumference, prime number sieve.

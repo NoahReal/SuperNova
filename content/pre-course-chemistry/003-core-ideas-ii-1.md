@@ -106,3 +106,11 @@ Why: Almost every stoichiometry problem starts here. Multiplying instead of divi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Atomic structure, Isotopes, Periodic trends, Ionic vs covalent).
 Model: What are the charges of protons, neutrons and electrons? Protons are positive, neutrons are neutral and electrons are negative. What is an isotope? Atoms of the same element with different numbers of neutrons. How does atomic radius change across a period? It decreases as nuclear charge increases and pulls electrons closer.
+
+Type: explain
+Q: Compare Atomic structure and Isotopes. What is each one, and what is the key difference between them?
+Model: What are the charges of protons, neutrons and electrons? Protons are positive, neutrons are neutral and electrons are negative. What is an isotope? Atoms of the same element with different numbers of neutrons.
+
+Type: explain
+Q: Compare Periodic trends and Ionic vs covalent. What is each one, and what is the key difference between them?
+Model: How does atomic radius change across a period? It decreases as nuclear charge increases and pulls electrons closer. What is the difference between ionic and covalent bonds? Ionic bonds transfer electrons, covalent bonds share them.

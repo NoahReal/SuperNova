@@ -118,3 +118,16 @@ Why: It had huge casualties. The war lasted almost two more years.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Thermopylae, Cannae, Hastings, Agincourt).
 Model: What happened at Thermopylae in 480 BC? A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked. Why is Cannae a classic battle? At Cannae in 216 BC Hannibal encircled and destroyed a larger Roman army. What was the Battle of Hastings? The 1066 battle in which William of Normandy defeated Harold and became king of England.
+
+Type: explain
+Q: Compare Thermopylae and Cannae. What is each one, and what is the key difference between them?
+Model: What happened at Thermopylae in 480 BC? A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked. Why is Cannae a classic battle? At Cannae in 216 BC Hannibal encircled and destroyed a larger Roman army.
+
+Type: explain
+Q: Compare Hastings and Agincourt. What is each one, and what is the key difference between them?
+Model: What was the Battle of Hastings? The 1066 battle in which William of Normandy defeated Harold and became king of England. How did the English win at Agincourt in 1415? Longbowmen cut down French knights stuck in mud on a narrow front.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Hastings ; Agincourt ; Lepanto ; Trafalgar ; Waterloo
+Why: Hastings: 1066. Agincourt: 1415. Lepanto: 1571. Trafalgar: 1805. Waterloo: 1815.

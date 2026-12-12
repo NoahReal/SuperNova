@@ -117,3 +117,11 @@ Why: It specifies requests and responses so callers need not know internals. Bre
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (IP address, DNS, TCP vs UDP, HTTP).
 Model: What does an IP address do? It identifies a device on a network so data can be routed to it. What is DNS? The system that translates domain names into IP addresses. How do TCP and UDP differ? TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees.
+
+Type: explain
+Q: Compare IP address and DNS. What is each one, and what is the key difference between them?
+Model: What does an IP address do? It identifies a device on a network so data can be routed to it. What is DNS? The system that translates domain names into IP addresses.
+
+Type: explain
+Q: Compare TCP vs UDP and HTTP. What is each one, and what is the key difference between them?
+Model: How do TCP and UDP differ? TCP is reliable and ordered with handshakes, UDP is connectionless and faster with no guarantees. What is HTTP? The request-response protocol browsers and servers use to exchange web content.

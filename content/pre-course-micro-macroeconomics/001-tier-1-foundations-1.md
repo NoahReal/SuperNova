@@ -104,3 +104,11 @@ Why: Central to monetary policy. Confusing it with a one-time price rise.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Scarcity, Opportunity cost, Demand, Supply).
 Model: What is scarcity? Unlimited wants meeting limited resources. What is opportunity cost? The value of the next best alternative you give up. What does the law of demand say? As price rises, quantity demanded falls, other things equal.
+
+Type: explain
+Q: Compare Scarcity and Opportunity cost. What is each one, and what is the key difference between them?
+Model: What is scarcity? Unlimited wants meeting limited resources. What is opportunity cost? The value of the next best alternative you give up.
+
+Type: explain
+Q: Compare Demand and Supply. What is each one, and what is the key difference between them?
+Model: What does the law of demand say? As price rises, quantity demanded falls, other things equal. What does the law of supply say? As price rises, quantity supplied rises.

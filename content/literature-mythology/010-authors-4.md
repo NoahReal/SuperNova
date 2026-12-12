@@ -31,40 +31,48 @@ Alice Munro: Short-story master; Nobel 2013.
 ## Questions
 
 Type: short
-Q: Which author fits this description: Things Fall Apart.
+Q: Things Fall Apart. Which author is this?
 A: Chinua Achebe
 Choices: Mark Twain ; Emily Dickinson
 
 Type: short
-Q: Which author fits this description: Surreal novels like Norwegian Wood and Kafka on the Shore.
+Q: Surreal novels like Norwegian Wood and Kafka on the Shore. Which author is this?
 A: Haruki Murakami
 Choices: Chinua Achebe ; Mordecai Richler
 
 Type: short
-Q: Which author fits this description: Horror master: It, The Shining, Carrie.
+Q: Horror master: It, The Shining, Carrie. Which author is this?
 A: Stephen King
 Choices: Toni Morrison ; Gabriel García Márquez
 
 Type: short
-Q: Which author fits this description: Harry Potter.
+Q: Harry Potter. Which author is this?
 A: J. K. Rowling
 Choices: George Orwell ; Virginia Woolf
 
 Type: short
-Q: Which author fits this description: Anne of Green Gables, born in Clifton (New London), PEI, Cavendish inspired Avonlea.
+Q: Anne of Green Gables, born in Clifton (New London), PEI, Cavendish inspired Avonlea. Which author is this?
 A: L. M. Montgomery
 Choices: William Shakespeare ; Charles Dickens
 
 Type: short
-Q: Which author fits this description: The Handmaid's Tale, two Booker Prizes.
+Q: The Handmaid's Tale, two Booker Prizes. Which author is this?
 A: Margaret Atwood
 Choices: Edgar Allan Poe ; Stephen King
 
 Type: short
-Q: Which author fits this description: Short-story master, Nobel 2013.
+Q: Short-story master, Nobel 2013. Which author is this?
 A: Alice Munro
 Choices: Robertson Davies ; James Joyce
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chinua Achebe, Haruki Murakami, Stephen King, J. K. Rowling).
 Model: Chinua Achebe: Things Fall Apart. Haruki Murakami: Surreal novels like Norwegian Wood and Kafka on the Shore. Stephen King: Horror master: It, The Shining, Carrie.
+
+Type: explain
+Q: Compare Chinua Achebe and Haruki Murakami. What is each one, and what is the key difference between them?
+Model: Chinua Achebe: Things Fall Apart. Haruki Murakami: Surreal novels like Norwegian Wood and Kafka on the Shore.
+
+Type: explain
+Q: Compare Stephen King and J. K. Rowling. What is each one, and what is the key difference between them?
+Model: Stephen King: Horror master: It, The Shining, Carrie. J. K. Rowling: Harry Potter.

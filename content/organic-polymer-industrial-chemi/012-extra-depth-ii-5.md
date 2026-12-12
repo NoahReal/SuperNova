@@ -105,3 +105,11 @@ Why: Hydrolysis. Cracking.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chlor-alkali, Catalyst, Le Chatelier, Equilibrium).
 Model: What does the chlor-alkali process make? Chlorine and sodium hydroxide from brine. What does a catalyst do? Speeds a reaction without being consumed. What does Le Chatelier's principle say? A system shifts to counteract imposed change.
+
+Type: explain
+Q: Compare Chlor-alkali and Catalyst. What is each one, and what is the key difference between them?
+Model: What does the chlor-alkali process make? Chlorine and sodium hydroxide from brine. What does a catalyst do? Speeds a reaction without being consumed.
+
+Type: explain
+Q: Compare Le Chatelier and Equilibrium. What is each one, and what is the key difference between them?
+Model: What does Le Chatelier's principle say? A system shifts to counteract imposed change. What is chemical equilibrium? Forward and reverse rates are equal.

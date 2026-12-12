@@ -134,3 +134,11 @@ Why: Bern sits on a river, with a historic old town and as a national capital, a
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Salzburg, Innsbruck, Graz, Zurich).
 Model: Where is Salzburg, and what is it best known for? Austria. Mozart's birthplace under a fortress. Where is Innsbruck, and what is it best known for? Austria. Alpine city that hosted two Winter Olympics. Where is Graz, and what is it best known for? Austria. Old-town Renaissance courtyards and design.
+
+Type: explain
+Q: Compare Salzburg and Innsbruck. What is each one, and what is the key difference between them?
+Model: Where is Salzburg, and what is it best known for? Austria. Mozart's birthplace under a fortress. Where is Innsbruck, and what is it best known for? Austria. Alpine city that hosted two Winter Olympics.
+
+Type: explain
+Q: Compare Graz and Zurich. What is each one, and what is the key difference between them?
+Model: Where is Graz, and what is it best known for? Austria. Old-town Renaissance courtyards and design. Where is Zurich, and what is it best known for? Switzerland. Banking and a lake framed by the Alps.

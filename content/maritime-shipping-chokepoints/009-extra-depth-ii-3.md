@@ -117,3 +117,11 @@ Why: Hub. Remote.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Slow steaming, Shipping share, Freight rates, Alliances).
 Model: What is slow steaming? Running ships slower to save fuel. What share of world trade goes by sea? About 80 percent by volume. What drives container freight rates? Supply, demand and congestion.
+
+Type: explain
+Q: Compare Slow steaming and Shipping share. What is each one, and what is the key difference between them?
+Model: What is slow steaming? Running ships slower to save fuel. What share of world trade goes by sea? About 80 percent by volume.
+
+Type: explain
+Q: Compare Freight rates and Alliances. What is each one, and what is the key difference between them?
+Model: What drives container freight rates? Supply, demand and congestion. What are shipping alliances? Carriers sharing vessels to cut costs.

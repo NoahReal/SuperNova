@@ -120,3 +120,11 @@ Why: It drives philosophy of mind. Assuming the brain obviously explains it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Justified true belief, Empiricism, Rationalism, Skepticism).
 Model: What is the classical definition of knowledge? Justified true belief. What does empiricism claim? Knowledge comes mainly from sensory experience. What does rationalism claim? Reason is a key source of knowledge independent of experience.
+
+Type: explain
+Q: Compare Justified true belief and Empiricism. What is each one, and what is the key difference between them?
+Model: What is the classical definition of knowledge? Justified true belief. What does empiricism claim? Knowledge comes mainly from sensory experience.
+
+Type: explain
+Q: Compare Rationalism and Skepticism. What is each one, and what is the key difference between them?
+Model: What does rationalism claim? Reason is a key source of knowledge independent of experience. What does skepticism question? Whether we can have certain knowledge.

@@ -106,3 +106,11 @@ Why: It stores frequently used data. Cache misses cost time.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Wi-Fi vs cellular, Bluetooth, Operating system role, RAM vs storage).
 Model: How does Wi-Fi differ from cellular data? Wi-Fi is a short-range local network, cellular uses licensed towers over wide areas. What is Bluetooth designed for? Short-range, low-power wireless links between nearby devices. What does an operating system do? It manages hardware and provides services so programs can run.
+
+Type: explain
+Q: Compare Wi-Fi vs cellular and Bluetooth. What is each one, and what is the key difference between them?
+Model: How does Wi-Fi differ from cellular data? Wi-Fi is a short-range local network, cellular uses licensed towers over wide areas. What is Bluetooth designed for? Short-range, low-power wireless links between nearby devices.
+
+Type: explain
+Q: Compare Operating system role and RAM vs storage. What is each one, and what is the key difference between them?
+Model: What does an operating system do? It manages hardware and provides services so programs can run. What is the difference between RAM and storage? RAM is fast temporary working memory, storage keeps data when powered off.

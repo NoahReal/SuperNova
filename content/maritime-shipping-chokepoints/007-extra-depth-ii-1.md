@@ -118,3 +118,11 @@ Why: Turkey. Baltic.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Suez, Ever Given, Panama, Neopanamax).
 Model: Why is Suez important? It links Asia and Europe, saving a trip around Africa. What happened in March 2021? The Ever Given blocked the Suez Canal for six days. What limits Panama Canal capacity? Water levels and lock size.
+
+Type: explain
+Q: Compare Suez and Ever Given. What is each one, and what is the key difference between them?
+Model: Why is Suez important? It links Asia and Europe, saving a trip around Africa. What happened in March 2021? The Ever Given blocked the Suez Canal for six days.
+
+Type: explain
+Q: Compare Panama and Neopanamax. What is each one, and what is the key difference between them?
+Model: What limits Panama Canal capacity? Water levels and lock size. What is a neopanamax ship? A vessel sized for the expanded locks opened in 2016.

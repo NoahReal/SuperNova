@@ -75,3 +75,11 @@ Choices: Countries or individuals gain from specializing in producing goods with
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fiscal vs. monetary policy, GDP (Gross Domestic Product), Comparative advantage (core), Tariffs, quotas, and subsidies).
 Model: Explain: Fiscal vs. monetary policy. Fiscal policy involves government taxing and spending, monetary policy involves money supply and interest rates. Explain: GDP (Gross Domestic Product). Total monetary value of finished goods and services produced within a country's borders in a set period. Explain: Comparative advantage. Countries or individuals gain from specializing in producing goods with lower opportunity cost and trading.
+
+Type: explain
+Q: Compare Fiscal vs. monetary policy and GDP (Gross Domestic Product). What is each one, and what is the key difference between them?
+Model: Explain: Fiscal vs. monetary policy. Fiscal policy involves government taxing and spending, monetary policy involves money supply and interest rates. Explain: GDP (Gross Domestic Product). Total monetary value of finished goods and services produced within a country's borders in a set period.
+
+Type: explain
+Q: Compare Comparative advantage (core) and Tariffs, quotas, and subsidies. What is each one, and what is the key difference between them?
+Model: Explain: Comparative advantage. Countries or individuals gain from specializing in producing goods with lower opportunity cost and trading. Explain: Tariffs, quotas, and subsidies. Tariffs are taxes on imports, quotas cap import quantities, subsidies lower domestic production costs.

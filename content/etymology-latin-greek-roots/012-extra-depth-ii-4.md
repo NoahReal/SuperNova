@@ -117,3 +117,11 @@ Why: International is between nations. Using within.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (vert, tract, cred, vid).
 Model: What does vert mean? To turn. What does tract mean? To pull. What does cred mean? To believe.
+
+Type: explain
+Q: Compare vert and tract. What is each one, and what is the key difference between them?
+Model: What does vert mean? To turn. What does tract mean? To pull.
+
+Type: explain
+Q: Compare cred and vid. What is each one, and what is the key difference between them?
+Model: What does cred mean? To believe. What does vid or vis mean? To see.

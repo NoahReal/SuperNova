@@ -106,3 +106,11 @@ Why: Example: She made a cogent case for reform. Describes arguments, not people
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ephemeral, Ubiquitous, Pragmatic, Meticulous).
 Model: What does “ephemeral” (ih-FEM-er-ul) mean? Lasting a very short time. What does “ubiquitous” (yoo-BIK-wih-tus) mean? Seeming to be everywhere at once. What does “pragmatic” (prag-MAT-ik) mean? Dealing with things sensibly and practically rather than ideally.
+
+Type: explain
+Q: Compare Ephemeral and Ubiquitous. What is each one, and what is the key difference between them?
+Model: What does “ephemeral” (ih-FEM-er-ul) mean? Lasting a very short time. What does “ubiquitous” (yoo-BIK-wih-tus) mean? Seeming to be everywhere at once.
+
+Type: explain
+Q: Compare Pragmatic and Meticulous. What is each one, and what is the key difference between them?
+Model: What does “pragmatic” (prag-MAT-ik) mean? Dealing with things sensibly and practically rather than ideally. What does “meticulous” (muh-TIK-yuh-lus) mean? Showing great attention to detail.

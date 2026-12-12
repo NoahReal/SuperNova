@@ -82,3 +82,11 @@ Why: Traders earn from arbitrage across locations and time using ports and ships
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Yield revolution, Farmer's share, Cold chain, Food waste).
 Model: Why did food production outpace population growth? Fertiliser, hybrid seeds and machines multiplied yield per hectare. Why do farmers receive only a small part of the retail price? Processing, transport, packaging and retail margins add most of the value. How does fresh food travel across the world? A continuous refrigerated chain slows spoilage from harvest to store.
+
+Type: explain
+Q: Compare Yield revolution and Farmer's share. What is each one, and what is the key difference between them?
+Model: Why did food production outpace population growth? Fertiliser, hybrid seeds and machines multiplied yield per hectare. Why do farmers receive only a small part of the retail price? Processing, transport, packaging and retail margins add most of the value.
+
+Type: explain
+Q: Compare Cold chain and Food waste. What is each one, and what is the key difference between them?
+Model: How does fresh food travel across the world? A continuous refrigerated chain slows spoilage from harvest to store. Why is about a third of food wasted? Losses occur at farms, storage, retail and homes due to spoilage, cosmetic standards and over-buying.

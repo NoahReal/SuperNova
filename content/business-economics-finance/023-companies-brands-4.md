@@ -33,45 +33,53 @@ Royal Bank of Canada (RBC): Canada's largest company by market cap for many year
 ## Questions
 
 Type: short
-Q: Which companies & brand fits this description: Dove, Hellmann's, Ben & Jerry's (spun off).
+Q: Dove, Hellmann's, Ben & Jerry's (spun off). Which company or brand is this?
 A: Unilever
 Choices: Hermès ; Samsung
 
 Type: short
-Q: Which companies & brand fits this description: Tide, Gillette, Pampers.
+Q: Tide, Gillette, Pampers. Which company or brand is this?
 A: Procter & Gamble
 Choices: Suncor ; Nike
 
 Type: short
-Q: Which companies & brand fits this description: World's largest food company, Nescafé, KitKat.
+Q: World's largest food company, Nescafé, KitKat. Which company or brand is this?
 A: Nestlé
 Choices: IKEA ; Brookfield
 
 Type: short
-Q: Which companies & brand fits this description: Pixar, Marvel, Star Wars, ESPN.
+Q: Pixar, Marvel, Star Wars, ESPN. Which company or brand is this?
 A: Disney
 Choices: Walmart ; Tim Hortons
 
 Type: short
-Q: Which companies & brand fits this description: Flat-pack furniture, name from founder's initials and hometown.
+Q: Flat-pack furniture, name from founder's initials and hometown. Which company or brand is this?
 A: IKEA
 Choices: Adidas ; PepsiCo
 
 Type: short
-Q: Which companies & brand fits this description: "Leg godt" = "play well."
+Q: "Leg godt" = "play well." Which company or brand is this?
 A: Lego
 Choices: Lululemon ; Louis Vuitton (LVMH)
 
 Type: short
-Q: Which companies & brand fits this description: Chaebol making phones, chips and ships.
+Q: Chaebol making phones, chips and ships. Which company or brand is this?
 A: Samsung
 Choices: Shell and BP ; Volkswagen
 
 Type: short
-Q: Which companies & brand fits this description: Canada's largest company by market cap for many years, founded in Halifax.
+Q: Canada's largest company by market cap for many years, founded in Halifax. Which company or brand is this?
 A: Royal Bank of Canada (RBC)
 Choices: Canada Goose ; Loblaw
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Unilever, Procter & Gamble, Nestlé, Disney).
 Model: Unilever: Dove, Hellmann's, Ben & Jerry's (spun off). Procter & Gamble: Tide, Gillette, Pampers. Nestlé: World's largest food company, Nescafé, KitKat.
+
+Type: explain
+Q: Compare Unilever and Procter & Gamble. What is each one, and what is the key difference between them?
+Model: Unilever: Dove, Hellmann's, Ben & Jerry's (spun off). Procter & Gamble: Tide, Gillette, Pampers.
+
+Type: explain
+Q: Compare Nestlé and Disney. What is each one, and what is the key difference between them?
+Model: Nestlé: World's largest food company, Nescafé, KitKat. Disney: Pixar, Marvel, Star Wars, ESPN.

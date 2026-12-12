@@ -28,35 +28,43 @@ Federalism: Federal powers (defence, currency, criminal law) vs provincial power
 ## Questions
 
 Type: short
-Q: Which canadian government fits this description: King Charles III is head of state, represented by the Governor General federally and Lieutenant Governors provincially.
+Q: King Charles III is head of state, represented by the Governor General federally and Lieutenant Governors provincially. Which canadian government is this?
 A: Constitutional monarchy
 Choices: Constitution Act, 1982 ; Section 33 (notwithstanding clause)
 
 Type: short
-Q: Which canadian government fits this description: The King, the Senate (105 appointed senators) and the House of Commons (343 elected MPs since 2025).
+Q: The King, the Senate (105 appointed senators) and the House of Commons (343 elected MPs since 2025). Which canadian government is this?
 A: Parliament
 Choices: Political parties ; Municipal government
 
 Type: short
-Q: Which canadian government fits this description: Leader of the party that holds the confidence of the House, appoints cabinet. Currently Mark Carney (Liberal).
+Q: Leader of the party that holds the confidence of the House, appoints cabinet. Currently Mark Carney (Liberal). Which canadian government is this?
 A: Prime Minister
 Choices: Political parties ; Municipal government
 
 Type: short
-Q: Which canadian government fits this description: Ministers responsible for departments, collective responsibility.
+Q: Ministers responsible for departments, collective responsibility. Which canadian government is this?
 A: Cabinet
 Choices: Supreme Court of Canada ; Constitutional monarchy
 
 Type: short
-Q: Which canadian government fits this description: Government must keep the confidence of the elected House or resign.
+Q: Government must keep the confidence of the elected House or resign. Which canadian government is this?
 A: Responsible government
 Choices: Political parties ; Parliament
 
 Type: short
-Q: Which canadian government fits this description: Federal powers (defence, currency, criminal law) vs provincial powers (health, education, natural resources) in sections 91 and 92 of the Constitution Act, 1867
+Q: Federal powers (defence, currency, criminal law) vs provincial powers (health, education, natural resources) in sections 91 and 92 of the Constitution Act, 1867. Which canadian government is this?
 A: Federalism
 Choices: Indigenous self-government ; Charter of Rights and Freedoms
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Constitutional monarchy, Parliament, Prime Minister, Cabinet).
 Model: Constitutional monarchy: King Charles III is head of state, represented by the Governor General federally and Lieutenant Governors provincially. Parliament: The King, the Senate (105 appointed senators) and the House of Commons (343 elected MPs since 2025). Prime Minister: Leader of the party that holds the confidence of the House, appoints cabinet. Currently Mark Carney (Liberal).
+
+Type: explain
+Q: Compare Constitutional monarchy and Parliament. What is each one, and what is the key difference between them?
+Model: Constitutional monarchy: King Charles III is head of state, represented by the Governor General federally and Lieutenant Governors provincially. Parliament: The King, the Senate (105 appointed senators) and the House of Commons (343 elected MPs since 2025).
+
+Type: explain
+Q: Compare Prime Minister and Cabinet. What is each one, and what is the key difference between them?
+Model: Prime Minister: Leader of the party that holds the confidence of the House, appoints cabinet. Currently Mark Carney (Liberal). Cabinet: Ministers responsible for departments, collective responsibility.

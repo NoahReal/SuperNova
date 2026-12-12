@@ -39,22 +39,22 @@ World Series (MLB) 2001: Randy Johnson / Curt Schilling.
 ## Questions
 
 Type: short
-Q: Which championship fits this description: Minnesota Twins
+Q: Minnesota Twins. Which championship is this?
 A: World Series (MLB) 1991
 Choices: World Series (MLB) 2024 ; MLB MVP 2018
 
 Type: short
-Q: Which championship fits this description: First title for a team outside the US
+Q: First title for a team outside the US. Which championship is this?
 A: World Series (MLB) 1992
 Choices: Philadelphia Athletics ; MLB MVP 2020
 
 Type: short
-Q: Which championship fits this description: Joe Carter's walk-off homer
+Q: Joe Carter's walk-off homer. Which championship is this?
 A: World Series (MLB) 1993
 Choices: World Series (MLB) 2004 ; St. Louis Cardinals
 
 Type: short
-Q: Which championship fits this description: Players' strike
+Q: Players' strike. Which championship is this?
 A: World Series (MLB) 1994
 Choices: World Baseball Classic 2013 ; AL: Aaron Judge, NL: Shohei Ohtani
 
@@ -91,3 +91,16 @@ Choices: College World Series 2024 ; New York Giants
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1991, World Series (MLB) 1992, World Series (MLB) 1993, World Series (MLB) 1994).
 Model: World Series (MLB) 1991: Minnesota Twins. World Series (MLB) 1992: First title for a team outside the US. World Series (MLB) 1993: Joe Carter's walk-off homer.
+
+Type: explain
+Q: Compare World Series (MLB) 1991 and World Series (MLB) 1992. What is each one, and what is the key difference between them?
+Model: World Series (MLB) 1991: Minnesota Twins. World Series (MLB) 1992: First title for a team outside the US.
+
+Type: explain
+Q: Compare World Series (MLB) 1993 and World Series (MLB) 1994. What is each one, and what is the key difference between them?
+Model: World Series (MLB) 1993: Joe Carter's walk-off homer. World Series (MLB) 1994: Players' strike.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: World Series (MLB) 1991 ; World Series (MLB) 1992 ; World Series (MLB) 1993 ; World Series (MLB) 1994 ; World Series (MLB) 1995
+Why: World Series (MLB) 1991: 1991. World Series (MLB) 1992: 1992. World Series (MLB) 1993: 1993. World Series (MLB) 1994: 1994. World Series (MLB) 1995: 1995.

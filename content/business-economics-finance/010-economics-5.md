@@ -29,35 +29,48 @@ Bretton Woods (1944): Post-war system pegging currencies to the US dollar; creat
 ## Questions
 
 Type: short
-Q: Which economic fits this description: 0 = perfect equality, 1 = one person has everything.
+Q: 0 = perfect equality, 1 = one person has everything. Which economic is this?
 A: Gini coefficient
 Choices: Behavioural economics ; Diminishing returns
 
 Type: short
-Q: Which economic fits this description: Adam Smith's idea that self-interest in markets can benefit society.
+Q: Adam Smith's idea that self-interest in markets can benefit society. Which economic is this?
 A: Invisible hand
 Choices: Business cycle ; Comparative advantage
 
 Type: short
-Q: Which economic fits this description: New innovations destroy old industries (Schumpeter).
+Q: New innovations destroy old industries (Schumpeter). Which economic is this?
 A: Creative destruction
 Choices: Marginal analysis ; Tariffs
 
 Type: short
-Q: Which economic fits this description: 1929–1939 global collapse, led to Keynesian thinking.
+Q: 1929–1939 global collapse, led to Keynesian thinking. Which economic is this?
 A: Great Depression
 Choices: Marxian economics ; Balance of trade
 
 Type: short
-Q: Which economic fits this description: Post-war system pegging currencies to the US dollar, created the IMF and World Bank.
+Q: Post-war system pegging currencies to the US dollar, created the IMF and World Bank. Which economic is this?
 A: Bretton Woods (1944)
 Choices: Monetary policy ; National debt vs deficit
 
 Type: short
-Q: Which economic fits this description: US housing bubble and risky mortgages caused a global crash.
+Q: US housing bubble and risky mortgages caused a global crash. Which economic is this?
 A: 2008 financial crisis
 Choices: Central bank ; GDP per capita
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gini coefficient, Invisible hand, Creative destruction, Great Depression).
 Model: Gini coefficient: 0 = perfect equality, 1 = one person has everything. Invisible hand: Adam Smith's idea that self-interest in markets can benefit society. Creative destruction: New innovations destroy old industries (Schumpeter).
+
+Type: explain
+Q: Compare Gini coefficient and Invisible hand. What is each one, and what is the key difference between them?
+Model: Gini coefficient: 0 = perfect equality, 1 = one person has everything. Invisible hand: Adam Smith's idea that self-interest in markets can benefit society.
+
+Type: explain
+Q: Compare Creative destruction and Great Depression. What is each one, and what is the key difference between them?
+Model: Creative destruction: New innovations destroy old industries (Schumpeter). Great Depression: 1929–1939 global collapse, led to Keynesian thinking.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Great Depression ; Bretton Woods (1944) ; 2008 financial crisis
+Why: Great Depression: 1929. Bretton Woods (1944): 1944. 2008 financial crisis: 2008.

@@ -81,3 +81,11 @@ Why: It develops with tempo against the centre pawn. 2...Bc5 is fine and symmetr
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (After 1.c4, After 1.Nf3, After 1.e4 e5 2.Nf3 Nf6, After 1.e4 d5).
 Model: After 1.c4 (English), what is Black's most direct reply? 1...e5 reversing the Sicilian. After 1.Nf3, how can Black respond? 1...d5, 1...Nf6 or 1...c5. After 2...Nf6 (Petroff), what should White play? 3.Nxe5 d6 4.Nf3 Nxe4 5.d4 (main line).
+
+Type: explain
+Q: Compare After 1.c4 and After 1.Nf3. What is each one, and what is the key difference between them?
+Model: After 1.c4 (English), what is Black's most direct reply? 1...e5 reversing the Sicilian. After 1.Nf3, how can Black respond? 1...d5, 1...Nf6 or 1...c5.
+
+Type: explain
+Q: Compare After 1.e4 e5 2.Nf3 Nf6 and After 1.e4 d5. What is each one, and what is the key difference between them?
+Model: After 2...Nf6 (Petroff), what should White play? 3.Nxe5 d6 4.Nf3 Nxe4 5.d4 (main line). After 1.e4 d5, how should White react? 2.exd5 Qxd5 3.Nc3, gaining time against the queen.

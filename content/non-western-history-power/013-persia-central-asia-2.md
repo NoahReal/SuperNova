@@ -81,3 +81,11 @@ Why: Mass strikes and protests cut off the regime's income and army loyalty. Rev
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pax Mongolica, Timur, Safavid Iran, Great Game).
 Model: What was the Pax Mongolica? A period of safe trade and communication across the Mongol-controlled Eurasian land route. What marks Timur's legacy? A late 14th-century conqueror from Samarkand who built a vast empire but left it unstable. What did the Safavids change in Iran? They made Twelver Shia Islam the state religion from 1501, giving Iran a distinct identity.
+
+Type: explain
+Q: Compare Pax Mongolica and Timur. What is each one, and what is the key difference between them?
+Model: What was the Pax Mongolica? A period of safe trade and communication across the Mongol-controlled Eurasian land route. What marks Timur's legacy? A late 14th-century conqueror from Samarkand who built a vast empire but left it unstable.
+
+Type: explain
+Q: Compare Safavid Iran and Great Game. What is each one, and what is the key difference between them?
+Model: What did the Safavids change in Iran? They made Twelver Shia Islam the state religion from 1501, giving Iran a distinct identity. What was the Great Game? Nineteenth-century rivalry between Britain and Russia for influence in Central Asia and Afghanistan.

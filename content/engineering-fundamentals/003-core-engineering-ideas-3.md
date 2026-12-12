@@ -117,3 +117,11 @@ Why: Fields overlap in mechatronics. Real projects need all.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Heat transfer modes, Power vs energy, Systems thinking, Prototyping).
 Model: What are the three modes of heat transfer? Conduction, convection and radiation. What is the difference between power and energy? Power is the rate of energy use, energy is power times time. Why do complex systems fail unexpectedly? Tight coupling and interactions make small faults cascade, per Perrow's normal accidents.
+
+Type: explain
+Q: Compare Heat transfer modes and Power vs energy. What is each one, and what is the key difference between them?
+Model: What are the three modes of heat transfer? Conduction, convection and radiation. What is the difference between power and energy? Power is the rate of energy use, energy is power times time.
+
+Type: explain
+Q: Compare Systems thinking and Prototyping. What is each one, and what is the key difference between them?
+Model: Why do complex systems fail unexpectedly? Tight coupling and interactions make small faults cascade, per Perrow's normal accidents. Why build prototypes? They reveal problems cheaper than failing in production.

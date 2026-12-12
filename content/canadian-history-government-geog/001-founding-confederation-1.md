@@ -107,3 +107,16 @@ Why: Maritime union talks widened into a bigger union. Prince Edward Island stil
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Champlain, Plains of Abraham (deep dive), Royal Proclamation 1763, Quebec Act 1774).
 Model: Who founded Quebec City and when? Samuel de Champlain in 1608. What happened on the Plains of Abraham in 1759? British forces under Wolfe defeated the French under Montcalm outside Quebec City, and both commanders died. What did the Royal Proclamation of 1763 do? It set rules for British North America, recognizing Indigenous land rights and requiring the Crown to buy land by treaty.
+
+Type: explain
+Q: Compare Champlain and Plains of Abraham (deep dive). What is each one, and what is the key difference between them?
+Model: Who founded Quebec City and when? Samuel de Champlain in 1608. What happened on the Plains of Abraham in 1759? British forces under Wolfe defeated the French under Montcalm outside Quebec City, and both commanders died.
+
+Type: explain
+Q: Compare Royal Proclamation 1763 and Quebec Act 1774. What is each one, and what is the key difference between them?
+Model: What did the Royal Proclamation of 1763 do? It set rules for British North America, recognizing Indigenous land rights and requiring the Crown to buy land by treaty. Why was the Quebec Act of 1774 significant? It let Quebec keep French civil law and Catholic religious freedom.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Champlain ; Acadian expulsion ; Plains of Abraham (deep dive) ; Royal Proclamation 1763 ; Quebec Act 1774
+Why: Champlain: 1608. Acadian expulsion: 1755. Plains of Abraham (deep dive): 1759. Royal Proclamation 1763: 1763. Quebec Act 1774: 1774.

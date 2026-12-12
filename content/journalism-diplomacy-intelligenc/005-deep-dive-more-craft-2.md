@@ -93,3 +93,11 @@ Why: Different strengths. Sources can be deceived.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Persona non grata, Track two diplomacy, Treaty ratification, Soft power).
 Model: What does persona non grata mean? A diplomat the host government declares unwelcome. What is track two diplomacy? Unofficial contacts between non-government actors. What is ratification? Formal approval that makes a country bound by a treaty.
+
+Type: explain
+Q: Compare Persona non grata and Track two diplomacy. What is each one, and what is the key difference between them?
+Model: What does persona non grata mean? A diplomat the host government declares unwelcome. What is track two diplomacy? Unofficial contacts between non-government actors.
+
+Type: explain
+Q: Compare Treaty ratification and Soft power. What is each one, and what is the key difference between them?
+Model: What is ratification? Formal approval that makes a country bound by a treaty. What is soft power? Influence through attraction rather than coercion.

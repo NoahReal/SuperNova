@@ -119,3 +119,11 @@ Why: It is a valid rule. Mixing with affirming the consequent.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Truth tables, Tautology, Contradiction, Deduction).
 Model: What is a truth table? A table listing outputs for every input combination. What is a tautology? A statement always true. What is a contradiction? A statement always false.
+
+Type: explain
+Q: Compare Truth tables and Tautology. What is each one, and what is the key difference between them?
+Model: What is a truth table? A table listing outputs for every input combination. What is a tautology? A statement always true.
+
+Type: explain
+Q: Compare Contradiction and Deduction. What is each one, and what is the key difference between them?
+Model: What is a contradiction? A statement always false. What is deductive reasoning? Moving from general rules to certain conclusions.

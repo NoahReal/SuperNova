@@ -29,35 +29,43 @@ Anchorman: Adam McKay; Will Ferrell.
 ## Questions
 
 Type: short
-Q: Which comedy film fits this description: Ivan Reitman (Canadian), Bill Murray, Dan Aykroyd
+Q: Ivan Reitman (Canadian), Bill Murray, Dan Aykroyd. Which comedy film is this?
 A: Ghostbusters
 Choices: Borat ; Groundhog Day
 
 Type: short
-Q: Which comedy film fits this description: Teen skipping school in style.
+Q: Teen skipping school in style. Which comedy film is this?
 A: Ferris Bueller's Day Off
 Choices: Dr. Strangelove ; Borat
 
 Type: short
-Q: Which comedy film fits this description: Man relives the same day, also a philosophy favourite.
+Q: Man relives the same day, also a philosophy favourite. Which comedy film is this?
 A: Groundhog Day
 Choices: Superbad ; The Hangover
 
 Type: short
-Q: Which comedy film fits this description: Farrelly brothers, Jim Carrey
+Q: Farrelly brothers, Jim Carrey. Which comedy film is this?
 A: Dumb and Dumber
 Choices: The Hangover ; Groundhog Day
 
 Type: short
-Q: Which comedy film fits this description: Cult slacker comedy, "The Dude."
+Q: Cult slacker comedy, "The Dude." Which comedy film is this?
 A: The Big Lebowski
 Choices: Dumb and Dumber ; Ferris Bueller's Day Off
 
 Type: short
-Q: Which comedy film fits this description: Adam McKay, Will Ferrell
+Q: Adam McKay, Will Ferrell. Which comedy film is this?
 A: Anchorman
 Choices: The Gold Rush ; Bridesmaids
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ghostbusters, Ferris Bueller's Day Off, Groundhog Day, Dumb and Dumber).
 Model: Ghostbusters: Ivan Reitman (Canadian), Bill Murray, Dan Aykroyd. Ferris Bueller's Day Off: Teen skipping school in style. Groundhog Day: Man relives the same day, also a philosophy favourite.
+
+Type: explain
+Q: Compare Ghostbusters and Ferris Bueller's Day Off. What is each one, and what is the key difference between them?
+Model: Ghostbusters: Ivan Reitman (Canadian), Bill Murray, Dan Aykroyd. Ferris Bueller's Day Off: Teen skipping school in style.
+
+Type: explain
+Q: Compare Groundhog Day and Dumb and Dumber. What is each one, and what is the key difference between them?
+Model: Groundhog Day: Man relives the same day, also a philosophy favourite. Dumb and Dumber: Farrelly brothers, Jim Carrey.

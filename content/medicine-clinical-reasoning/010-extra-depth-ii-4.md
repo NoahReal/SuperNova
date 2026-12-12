@@ -105,3 +105,11 @@ Why: It misses other causes. Gathering more data.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Correlation, Relative risk, NNT, Evidence hierarchy).
 Model: Why does correlation not imply causation? Confounders or reverse causation may explain it. What is relative risk reduction? The proportional drop in risk with treatment. What is number needed to treat? People treated for one to benefit.
+
+Type: explain
+Q: Compare Correlation and Relative risk. What is each one, and what is the key difference between them?
+Model: Why does correlation not imply causation? Confounders or reverse causation may explain it. What is relative risk reduction? The proportional drop in risk with treatment.
+
+Type: explain
+Q: Compare NNT and Evidence hierarchy. What is each one, and what is the key difference between them?
+Model: What is number needed to treat? People treated for one to benefit. Which sits above an RCT? Systematic reviews and meta-analyses.

@@ -105,3 +105,11 @@ Why: Appointed for life. Twelve.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Watergate, Electoral College, Checks and balances, Veto).
 Model: What was Watergate? A scandal leading to Nixon's 1974 resignation. What is the Electoral College? The system electing the president by state electors. What are checks and balances? Each branch limits the others.
+
+Type: explain
+Q: Compare Watergate and Electoral College. What is each one, and what is the key difference between them?
+Model: What was Watergate? A scandal leading to Nixon's 1974 resignation. What is the Electoral College? The system electing the president by state electors.
+
+Type: explain
+Q: Compare Checks and balances and Veto. What is each one, and what is the key difference between them?
+Model: What are checks and balances? Each branch limits the others. How can Congress override a veto? Two-thirds vote of both houses.

@@ -126,3 +126,11 @@ Why: Calgary sits near mountains and on open plains, at about 51°N, 114.1°W. P
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Toronto, Montreal, Vancouver, Ottawa).
 Model: Where is Toronto, and what is it best known for? Canada. Canada's largest city, the CN Tower and a very diverse population. Where is Montreal, and what is it best known for? Canada. French-speaking island city of festivals and Old Montreal. Where is Vancouver, and what is it best known for? Canada. Mountains meeting the Pacific, a major port and film hub.
+
+Type: explain
+Q: Compare Toronto and Montreal. What is each one, and what is the key difference between them?
+Model: Where is Toronto, and what is it best known for? Canada. Canada's largest city, the CN Tower and a very diverse population. Where is Montreal, and what is it best known for? Canada. French-speaking island city of festivals and Old Montreal.
+
+Type: explain
+Q: Compare Vancouver and Ottawa. What is each one, and what is the key difference between them?
+Model: Where is Vancouver, and what is it best known for? Canada. Mountains meeting the Pacific, a major port and film hub. Where is Ottawa, and what is it best known for? Canada. Capital on the Ottawa River with Parliament Hill and the Rideau Canal.

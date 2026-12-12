@@ -117,3 +117,11 @@ Why: Answered liberalism and nationalism. Interrupted by the capture of Rome, so
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Council of Trent (1545-63), Wars of religion, Edict of Nantes, Puritans and Pilgrims).
 Model: What did the Council of Trent decide? It reaffirmed Catholic doctrine on scripture and tradition, justification and the seven sacraments, and reformed seminaries. What were the Wars of Religion? Conflicts from France's Huguenot wars (1562-98) to the Thirty Years' War (1618-48). What was the Edict of Nantes (1598)? Henry IV granted French Huguenots limited toleration.
+
+Type: explain
+Q: Compare Council of Trent (1545-63) and Wars of religion. What is each one, and what is the key difference between them?
+Model: What did the Council of Trent decide? It reaffirmed Catholic doctrine on scripture and tradition, justification and the seven sacraments, and reformed seminaries. What were the Wars of Religion? Conflicts from France's Huguenot wars (1562-98) to the Thirty Years' War (1618-48).
+
+Type: explain
+Q: Compare Edict of Nantes and Puritans and Pilgrims. What is each one, and what is the key difference between them?
+Model: What was the Edict of Nantes (1598)? Henry IV granted French Huguenots limited toleration. Who were the Puritans? English Protestants who wanted to purify the Church of England and founded colonies in New England.

@@ -118,3 +118,11 @@ Why: It prepares exports. Mixing with the ER.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Biology, Characteristics of life, Cell membrane, Cell wall).
 Model: What is biology? The scientific study of living things. What do all living things share? Cells, metabolism, growth, reproduction, response and homeostasis. What does the cell membrane do? Controls what enters and leaves the cell.
+
+Type: explain
+Q: Compare Biology and Characteristics of life. What is each one, and what is the key difference between them?
+Model: What is biology? The scientific study of living things. What do all living things share? Cells, metabolism, growth, reproduction, response and homeostasis.
+
+Type: explain
+Q: Compare Cell membrane and Cell wall. What is each one, and what is the key difference between them?
+Model: What does the cell membrane do? Controls what enters and leaves the cell. Which cells have cell walls? Plants, fungi and many bacteria.

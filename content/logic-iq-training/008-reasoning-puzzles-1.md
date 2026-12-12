@@ -106,3 +106,11 @@ Why: The hour hand is on 3 and the minute hand on 12, a quarter of the circle. C
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bat and ball, Machines, Lily pads, Race position).
 Model: A bat and a ball cost $1.10 together and the bat costs $1.00 more than the ball. How much is the ball? 5 cents. 5 machines make 5 widgets in 5 minutes. How long do 100 machines take to make 100 widgets? 5 minutes. A patch of lily pads doubles each day and covers the lake in 48 days. On which day is it half covered? Day 47.
+
+Type: explain
+Q: Compare Bat and ball and Machines. What is each one, and what is the key difference between them?
+Model: A bat and a ball cost $1.10 together and the bat costs $1.00 more than the ball. How much is the ball? 5 cents. 5 machines make 5 widgets in 5 minutes. How long do 100 machines take to make 100 widgets? 5 minutes.
+
+Type: explain
+Q: Compare Lily pads and Race position. What is each one, and what is the key difference between them?
+Model: A patch of lily pads doubles each day and covers the lake in 48 days. On which day is it half covered? Day 47. You overtake the person in second place in a race. What position are you now? Second.

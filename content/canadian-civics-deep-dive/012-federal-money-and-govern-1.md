@@ -94,3 +94,11 @@ Why: Passed in 1983. Cabinet confidences are exempt.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Budget, Auditor General, Parliamentary Budget Officer, Crown corporations).
 Model: What is the federal budget? The government's annual plan for taxes and spending. What does the Auditor General do? Audits federal government spending and reports to Parliament. What is the PBO? An independent officer who provides economic and financial analysis to Parliament.
+
+Type: explain
+Q: Compare Budget and Auditor General. What is each one, and what is the key difference between them?
+Model: What is the federal budget? The government's annual plan for taxes and spending. What does the Auditor General do? Audits federal government spending and reports to Parliament.
+
+Type: explain
+Q: Compare Parliamentary Budget Officer and Crown corporations. What is each one, and what is the key difference between them?
+Model: What is the PBO? An independent officer who provides economic and financial analysis to Parliament. What is a Crown corporation? A federal business owned by the government but run at arm's length.

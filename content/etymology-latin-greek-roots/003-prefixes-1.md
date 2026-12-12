@@ -81,3 +81,11 @@ Why: Latin bene means well and male badly. They appear in benevolent and malevol
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prefix anti- and contra-, Prefixes sub- super- trans-, Prefixes pre- post- ante-, Prefix in- (two meanings)).
 Model: What do anti- and contra- mean? Against or opposite (antibiotic, contradict). What do sub-, super- and trans- mean? Under (submarine), above (supervise), across (transport). How do pre-, post- and ante- differ? Before (prefix), after (postpone), before (antecedent).
+
+Type: explain
+Q: Compare Prefix anti- and contra- and Prefixes sub- super- trans-. What is each one, and what is the key difference between them?
+Model: What do anti- and contra- mean? Against or opposite (antibiotic, contradict). What do sub-, super- and trans- mean? Under (submarine), above (supervise), across (transport).
+
+Type: explain
+Q: Compare Prefixes pre- post- ante- and Prefix in- (two meanings). What is each one, and what is the key difference between them?
+Model: How do pre-, post- and ante- differ? Before (prefix), after (postpone), before (antecedent). Why can in- mean both not and in? Latin has two prefixes: in- (not: inactive) and in- (into: include).

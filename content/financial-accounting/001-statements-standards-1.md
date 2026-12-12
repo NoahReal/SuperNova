@@ -118,3 +118,11 @@ Why: Matches bad debt to sales. Estimates can be managed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Balance sheet equation, Income statement, Cash flow statement, Accrual accounting).
 Model: What is the accounting equation? Assets equal liabilities plus equity. What does an income statement show? Revenue minus expenses over a period, giving net income. What are the three sections of the cash flow statement? Operating, investing and financing activities.
+
+Type: explain
+Q: Compare Balance sheet equation and Income statement. What is each one, and what is the key difference between them?
+Model: What is the accounting equation? Assets equal liabilities plus equity. What does an income statement show? Revenue minus expenses over a period, giving net income.
+
+Type: explain
+Q: Compare Cash flow statement and Accrual accounting. What is each one, and what is the key difference between them?
+Model: What are the three sections of the cash flow statement? Operating, investing and financing activities. What is accrual accounting? Recording revenue and expenses when earned or incurred, not when cash moves.

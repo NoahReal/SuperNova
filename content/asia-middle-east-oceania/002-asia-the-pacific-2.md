@@ -105,3 +105,11 @@ Why: Rivers deposit silt. Sea level rise threatens millions.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Three Gorges and Yangtze, Indonesia archipelago, Philippines, Singapore).
 Model: What does the Yangtze provide? China's main inland waterway and hydropower, with the Three Gorges Dam. What makes Indonesia geographically unique? Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes. What shapes the Philippines? An archipelago of more than 7,000 islands in a typhoon belt.
+
+Type: explain
+Q: Compare Three Gorges and Yangtze and Indonesia archipelago. What is each one, and what is the key difference between them?
+Model: What does the Yangtze provide? China's main inland waterway and hydropower, with the Three Gorges Dam. What makes Indonesia geographically unique? Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes.
+
+Type: explain
+Q: Compare Philippines and Singapore. What is each one, and what is the key difference between them?
+Model: What shapes the Philippines? An archipelago of more than 7,000 islands in a typhoon belt. Why is Singapore a hub? A deep port on the Strait of Malacca, low taxes and strong institutions.

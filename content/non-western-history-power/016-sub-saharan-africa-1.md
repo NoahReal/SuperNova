@@ -94,3 +94,11 @@ Why: He sought technology and education in exchange for slaves and ivory. Portug
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bantu expansion, Trans-Saharan trade, Ghana Empire, Songhai and Timbuktu).
 Model: What was the Bantu expansion? A migration beginning around 3000 years ago from West-Central Africa that spread Bantu languages and farming across southern Africa. What moved along the trans-Saharan routes? Gold and slaves went north, salt, cloth and horses went south by camel caravan. What was the Ghana Empire? A West African empire that grew rich taxing the gold-salt trade until the 11th century.
+
+Type: explain
+Q: Compare Bantu expansion and Trans-Saharan trade. What is each one, and what is the key difference between them?
+Model: What was the Bantu expansion? A migration beginning around 3000 years ago from West-Central Africa that spread Bantu languages and farming across southern Africa. What moved along the trans-Saharan routes? Gold and slaves went north, salt, cloth and horses went south by camel caravan.
+
+Type: explain
+Q: Compare Ghana Empire and Songhai and Timbuktu. What is each one, and what is the key difference between them?
+Model: What was the Ghana Empire? A West African empire that grew rich taxing the gold-salt trade until the 11th century. How did Songhai become a major empire? Askia Muhammad and Sunni Ali built a river empire in the 15th-16th centuries with Timbuktu and Gao as centers of trade and Islamic learning.

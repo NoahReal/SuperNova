@@ -117,3 +117,11 @@ Why: Applies only where conflict is real. Provincial law remains valid otherwise
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Section 15, Language rights, Oakes test, Reference case).
 Model: What does section 15 protect? Equality before and under the law without discrimination. What are Canada's official languages? English and French. What is the Oakes test? A test of whether a Charter limit is a reasonable limit.
+
+Type: explain
+Q: Compare Section 15 and Language rights. What is each one, and what is the key difference between them?
+Model: What does section 15 protect? Equality before and under the law without discrimination. What are Canada's official languages? English and French.
+
+Type: explain
+Q: Compare Oakes test and Reference case. What is each one, and what is the key difference between them?
+Model: What is the Oakes test? A test of whether a Charter limit is a reasonable limit. What is a reference case? The government asks a court for an advisory opinion on a legal question.

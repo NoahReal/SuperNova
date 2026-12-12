@@ -104,3 +104,11 @@ Why: Real agencies do not demand gift cards. Scammers can be convincing.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inflation and savings, CPP and OAS, Insurance basics, Deductible).
 Model: Why does cash lose value over time? Inflation erodes purchasing power. What are CPP and OAS? The Canada Pension Plan and Old Age Security. What is insurance? Paying a premium to transfer risk to an insurer.
+
+Type: explain
+Q: Compare Inflation and savings and CPP and OAS. What is each one, and what is the key difference between them?
+Model: Why does cash lose value over time? Inflation erodes purchasing power. What are CPP and OAS? The Canada Pension Plan and Old Age Security.
+
+Type: explain
+Q: Compare Insurance basics and Deductible. What is each one, and what is the key difference between them?
+Model: What is insurance? Paying a premium to transfer risk to an insurer. What is a deductible? The amount you pay before insurance pays.

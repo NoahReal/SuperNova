@@ -106,3 +106,11 @@ Why: It is a liability. Treating it as revenue.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Debits and credits, Journal, Ledger, Adjusting entries).
 Model: How do debits affect assets? Debits increase assets and expenses. What is a journal entry? A record of a transaction with equal debits and credits. What is a general ledger? The collection of all accounts.
+
+Type: explain
+Q: Compare Debits and credits and Journal. What is each one, and what is the key difference between them?
+Model: How do debits affect assets? Debits increase assets and expenses. What is a journal entry? A record of a transaction with equal debits and credits.
+
+Type: explain
+Q: Compare Ledger and Adjusting entries. What is each one, and what is the key difference between them?
+Model: What is a general ledger? The collection of all accounts. Why are adjusting entries needed? To record accruals and deferrals so periods are correct.

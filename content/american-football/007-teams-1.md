@@ -32,45 +32,53 @@ Philadelphia Eagles: Won Super Bowls LII and LIX (beating the Chiefs 40-22).
 ## Questions
 
 Type: short
-Q: Which team fits this description: Patrick Mahomes's team, won Super Bowls after the 2019, 2022 and 2023 seasons and reached five of six.
+Q: Patrick Mahomes's team, won Super Bowls after the 2019, 2022 and 2023 seasons and reached five of six. Which team is this?
 A: Kansas City Chiefs
 Choices: Hamilton Tiger-Cats ; Detroit Lions
 
 Type: short
-Q: Which team fits this description: Six Super Bowls with Tom Brady and Bill Belichick, reached Super Bowl LX under Mike Vrabel and Drake Maye.
+Q: Six Super Bowls with Tom Brady and Bill Belichick, reached Super Bowl LX under Mike Vrabel and Drake Maye. Which team is this?
 A: New England Patriots
 Choices: Minnesota Vikings ; Toronto Argonauts
 
 Type: short
-Q: Which team fits this description: Six Super Bowls, including the 1970s "Steel Curtain" dynasty.
+Q: Six Super Bowls, including the 1970s "Steel Curtain" dynasty. Which team is this?
 A: Pittsburgh Steelers
 Choices: Michigan Wolverines ; Ohio State Buckeyes
 
 Type: short
-Q: Which team fits this description: Five Super Bowls with Joe Montana, Jerry Rice and Steve Young.
+Q: Five Super Bowls with Joe Montana, Jerry Rice and Steve Young. Which team is this?
 A: San Francisco 49ers
 Choices: Indiana Hoosiers ; Penn State Nittany Lions
 
 Type: short
-Q: Which team fits this description: "America's Team," five Super Bowls, the world's most valuable sports franchise.
+Q: "America's Team," five Super Bowls, the world's most valuable sports franchise. Which team is this?
 A: Dallas Cowboys
 Choices: Saskatchewan Roughriders ; Calgary Stampeders
 
 Type: short
-Q: Which team fits this description: Community-owned club from a small city, won the first two Super Bowls under Vince Lombardi.
+Q: Community-owned club from a small city, won the first two Super Bowls under Vince Lombardi. Which team is this?
 A: Green Bay Packers
 Choices: Saskatchewan Roughriders ; Ottawa Redblacks
 
 Type: short
-Q: Which team fits this description: Four Super Bowls, including two upsets of Brady's Patriots.
+Q: Four Super Bowls, including two upsets of Brady's Patriots. Which team is this?
 A: New York Giants
 Choices: Carolina Panthers ; Houston Oilers
 
 Type: short
-Q: Which team fits this description: Won Super Bowls LII and LIX (beating the Chiefs 40-22).
+Q: Won Super Bowls LII and LIX (beating the Chiefs 40-22). Which team is this?
 A: Philadelphia Eagles
 Choices: Alabama Crimson Tide ; Oklahoma Sooners
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kansas City Chiefs, New England Patriots, Pittsburgh Steelers, San Francisco 49ers).
 Model: Kansas City Chiefs: Patrick Mahomes's team, won Super Bowls after the 2019, 2022 and 2023 seasons and reached five of six. New England Patriots: Six Super Bowls with Tom Brady and Bill Belichick, reached Super Bowl LX under Mike Vrabel and Drake Maye. Pittsburgh Steelers: Six Super Bowls, including the 1970s "Steel Curtain" dynasty.
+
+Type: explain
+Q: Compare Kansas City Chiefs and New England Patriots. What is each one, and what is the key difference between them?
+Model: Kansas City Chiefs: Patrick Mahomes's team, won Super Bowls after the 2019, 2022 and 2023 seasons and reached five of six. New England Patriots: Six Super Bowls with Tom Brady and Bill Belichick, reached Super Bowl LX under Mike Vrabel and Drake Maye.
+
+Type: explain
+Q: Compare Pittsburgh Steelers and San Francisco 49ers. What is each one, and what is the key difference between them?
+Model: Pittsburgh Steelers: Six Super Bowls, including the 1970s "Steel Curtain" dynasty. San Francisco 49ers: Five Super Bowls with Joe Montana, Jerry Rice and Steve Young.

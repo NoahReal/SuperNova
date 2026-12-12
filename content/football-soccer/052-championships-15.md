@@ -50,7 +50,7 @@ A: Lionel Messi (Argentina)
 Choices: Egypt ; UEFA Europa League 2023
 
 Type: short
-Q: Which championship fits this description: Karim Benzema (France)
+Q: Karim Benzema (France). Which championship is this?
 A: Ballon d'Or (men) 2022
 Choices: FIFA Women's World Cup 2003 ; Franz Beckenbauer (West Germany)
 
@@ -60,17 +60,17 @@ A: Lionel Messi (Argentina)
 Choices: Ligue 1 (France) 2007-08 ; Ballon d'Or (men) 1964
 
 Type: short
-Q: Which championship fits this description: Ousmane Dembélé (France)
+Q: Ousmane Dembélé (France). Which championship is this?
 A: Ballon d'Or (men) 2025
 Choices: FIFA World Cup 1994 ; Serie A (Italy) 2019-20
 
 Type: short
-Q: Which championship fits this description: First Englishman since Owen in 2001, ceremony held in London
+Q: First Englishman since Owen in 2001, ceremony held in London. Which championship is this?
 A: Ballon d'Or (men) 2026
 Choices: FIFA World Cup 2010 ; Ligue 1 (France) 2008-09
 
 Type: short
-Q: Which championship fits this description: Megan Rapinoe (USA)
+Q: Megan Rapinoe (USA). Which championship is this?
 A: Ballon d'Or Féminin (women) 2019
 Choices: Africa Cup of Nations (AFCON) 2023 ; UEFA European Championship (Euros) 1968
 
@@ -97,3 +97,16 @@ Choices: Borussia Dortmund ; Ballon d'Or (men) 2004
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ballon d'Or (men) 2021, Ballon d'Or (men) 2022, Ballon d'Or (men) 2023, Ballon d'Or (men) 2024).
 Model: Who was the winner of Ballon d'Or (men) 2021? Lionel Messi (Argentina). Ballon d'Or (men) 2022: Karim Benzema (France). Who was the winner of Ballon d'Or (men) 2023? Lionel Messi (Argentina).
+
+Type: explain
+Q: Compare Ballon d'Or (men) 2021 and Ballon d'Or (men) 2022. What is each one, and what is the key difference between them?
+Model: Who was the winner of Ballon d'Or (men) 2021? Lionel Messi (Argentina). Ballon d'Or (men) 2022: Karim Benzema (France).
+
+Type: explain
+Q: Compare Ballon d'Or (men) 2023 and Ballon d'Or (men) 2024. What is each one, and what is the key difference between them?
+Model: Who was the winner of Ballon d'Or (men) 2023? Lionel Messi (Argentina). Ballon d'Or (men) 2024: Rodri (Spain).
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Ballon d'Or (men) 2021 ; Ballon d'Or (men) 2022 ; Ballon d'Or (men) 2023 ; Ballon d'Or (men) 2024 ; Ballon d'Or (men) 2025
+Why: Ballon d'Or (men) 2021: 2021. Ballon d'Or (men) 2022: 2022. Ballon d'Or (men) 2023: 2023. Ballon d'Or (men) 2024: 2024. Ballon d'Or (men) 2025: 2025.

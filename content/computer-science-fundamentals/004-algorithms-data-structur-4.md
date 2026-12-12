@@ -117,3 +117,11 @@ Why: It trades memory for time. Cached values can go stale or grow unbounded wit
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Heap, Graph basics, Dijkstra, NP-complete).
 Model: What is a heap used for? Efficiently getting the minimum or maximum element, as in priority queues. What is a graph in computer science? A set of nodes connected by edges, used to model networks and relationships. What does Dijkstra's algorithm compute and what limitation does it have? Shortest paths from a source to all nodes in a graph with non-negative edge weights.
+
+Type: explain
+Q: Compare Heap and Graph basics. What is each one, and what is the key difference between them?
+Model: What is a heap used for? Efficiently getting the minimum or maximum element, as in priority queues. What is a graph in computer science? A set of nodes connected by edges, used to model networks and relationships.
+
+Type: explain
+Q: Compare Dijkstra and NP-complete. What is each one, and what is the key difference between them?
+Model: What does Dijkstra's algorithm compute and what limitation does it have? Shortest paths from a source to all nodes in a graph with non-negative edge weights. What does it mean for a problem to be NP-complete? It is in NP and every NP problem reduces to it, so a fast solution to one would solve all.

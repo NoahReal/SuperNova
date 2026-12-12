@@ -118,3 +118,11 @@ Why: El agua is feminine but takes el. Saying food.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hola, Gracias, Por favor, Adios).
 Model: What does hola mean? Hello in Spanish. What does gracias mean? Thank you in Spanish. What does por favor mean? Please.
+
+Type: explain
+Q: Compare Hola and Gracias. What is each one, and what is the key difference between them?
+Model: What does hola mean? Hello in Spanish. What does gracias mean? Thank you in Spanish.
+
+Type: explain
+Q: Compare Por favor and Adios. What is each one, and what is the key difference between them?
+Model: What does por favor mean? Please. What does adios mean? Goodbye.

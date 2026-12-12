@@ -105,3 +105,11 @@ Why: Environment. Safety.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Transit passage, Flag state, Flag of convenience, Port state control).
 Model: What is transit passage? Passage through straits used for international navigation. What is a flag state? The country whose flag a ship flies. What is a flag of convenience? Registering ships in countries with light regulation.
+
+Type: explain
+Q: Compare Transit passage and Flag state. What is each one, and what is the key difference between them?
+Model: What is transit passage? Passage through straits used for international navigation. What is a flag state? The country whose flag a ship flies.
+
+Type: explain
+Q: Compare Flag of convenience and Port state control. What is each one, and what is the key difference between them?
+Model: What is a flag of convenience? Registering ships in countries with light regulation. What is port state control? Inspection of foreign ships in a port.

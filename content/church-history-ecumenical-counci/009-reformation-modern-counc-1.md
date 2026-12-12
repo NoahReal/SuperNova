@@ -118,3 +118,16 @@ Why: Education and missions drove the Counter-Reformation. Suppressed in 1773 an
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Luther's 95 Theses, Diet of Worms, Sola scriptura, Zwingli and Calvin).
 Model: What were Luther's 95 Theses (1517)? A challenge to the sale of indulgences, launching the Reformation in Wittenberg. What happened at the Diet of Worms (1521)? Luther refused to recant before Charles V and was outlawed. What are the Protestant solas? Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone.
+
+Type: explain
+Q: Compare Luther's 95 Theses and Diet of Worms. What is each one, and what is the key difference between them?
+Model: What were Luther's 95 Theses (1517)? A challenge to the sale of indulgences, launching the Reformation in Wittenberg. What happened at the Diet of Worms (1521)? Luther refused to recant before Charles V and was outlawed.
+
+Type: explain
+Q: Compare Sola scriptura and Zwingli and Calvin. What is each one, and what is the key difference between them?
+Model: What are the Protestant solas? Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone. How did the Swiss and French reformers differ from Luther? Zwingli saw the Lord's Supper as symbolic, Calvin taught predestination and organized Geneva.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Luther's 95 Theses ; Diet of Worms ; English Reformation ; Society of Jesus ; Peace of Augsburg
+Why: Luther's 95 Theses: 1517. Diet of Worms: 1521. English Reformation: 1534. Society of Jesus: 1540. Peace of Augsburg: 1555.

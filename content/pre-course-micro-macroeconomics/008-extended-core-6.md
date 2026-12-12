@@ -119,3 +119,11 @@ Why: Innovation is central. Crediting only investment.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Deficit and debt, Trade, Tariffs, Exchange rate).
 Model: What is the difference between a deficit and debt? A deficit is a one-year shortfall, debt is accumulated deficits. What is comparative advantage? The ability to produce at a lower opportunity cost than others. What do tariffs do? Raise the price of imports, protecting domestic producers and raising costs for buyers.
+
+Type: explain
+Q: Compare Deficit and debt and Trade. What is each one, and what is the key difference between them?
+Model: What is the difference between a deficit and debt? A deficit is a one-year shortfall, debt is accumulated deficits. What is comparative advantage? The ability to produce at a lower opportunity cost than others.
+
+Type: explain
+Q: Compare Tariffs and Exchange rate. What is each one, and what is the key difference between them?
+Model: What do tariffs do? Raise the price of imports, protecting domestic producers and raising costs for buyers. What is an exchange rate? The price of one currency in terms of another.

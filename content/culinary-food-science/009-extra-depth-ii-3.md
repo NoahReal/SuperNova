@@ -118,3 +118,11 @@ Why: Gelatin. Boiling hard.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Umami, Five tastes, Capsaicin, Acid).
 Model: What is umami? The savoury fifth taste. What are the five basic tastes? Sweet, sour, salty, bitter and umami. What causes chilli heat? Capsaicin triggering pain receptors.
+
+Type: explain
+Q: Compare Umami and Five tastes. What is each one, and what is the key difference between them?
+Model: What is umami? The savoury fifth taste. What are the five basic tastes? Sweet, sour, salty, bitter and umami.
+
+Type: explain
+Q: Compare Capsaicin and Acid. What is each one, and what is the key difference between them?
+Model: What causes chilli heat? Capsaicin triggering pain receptors. Why add acid to dishes? Brightens and balances flavour.

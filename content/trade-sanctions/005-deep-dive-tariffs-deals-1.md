@@ -106,3 +106,11 @@ Why: The appellate body has been stalled. Enforcement is weak.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tariff incidence, Quotas vs tariffs, Rules of origin, Customs unions).
 Model: Who pays a tariff? Mostly domestic consumers and importers, through higher prices. How do quotas differ from tariffs? Quotas cap quantity, tariffs tax price. What are rules of origin? Requirements deciding where a product counts as made.
+
+Type: explain
+Q: Compare Tariff incidence and Quotas vs tariffs. What is each one, and what is the key difference between them?
+Model: Who pays a tariff? Mostly domestic consumers and importers, through higher prices. How do quotas differ from tariffs? Quotas cap quantity, tariffs tax price.
+
+Type: explain
+Q: Compare Rules of origin and Customs unions. What is each one, and what is the key difference between them?
+Model: What are rules of origin? Requirements deciding where a product counts as made. What is a customs union? Members share a common external tariff.

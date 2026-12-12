@@ -106,3 +106,11 @@ Why: Transit. Entry.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (UNCLOS, Territorial sea, Contiguous zone, EEZ).
 Model: What is UNCLOS? The UN Convention on the Law of the Sea. How wide is the territorial sea? 12 nautical miles. What is the contiguous zone? Waters out to 24 nautical miles for limited enforcement.
+
+Type: explain
+Q: Compare UNCLOS and Territorial sea. What is each one, and what is the key difference between them?
+Model: What is UNCLOS? The UN Convention on the Law of the Sea. How wide is the territorial sea? 12 nautical miles.
+
+Type: explain
+Q: Compare Contiguous zone and EEZ. What is each one, and what is the key difference between them?
+Model: What is the contiguous zone? Waters out to 24 nautical miles for limited enforcement. What does the EEZ give a coastal state? Rights to resources out to 200 nautical miles.

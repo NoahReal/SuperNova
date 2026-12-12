@@ -118,3 +118,11 @@ Why: Many pasta names describe shape. Regions use different shapes.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Spanish verb endings, Spanish ¿ and ¡, Spanish rolled r, Tener expressions).
 Model: How do Spanish regular verbs end in the present? -ar, -er and -ir verbs have different endings per person. Why does Spanish use inverted question marks? They mark the start of a question or exclamation. What is special about the Spanish rr? It is a rolled or trilled r.
+
+Type: explain
+Q: Compare Spanish verb endings and Spanish ¿ and ¡. What is each one, and what is the key difference between them?
+Model: How do Spanish regular verbs end in the present? -ar, -er and -ir verbs have different endings per person. Why does Spanish use inverted question marks? They mark the start of a question or exclamation.
+
+Type: explain
+Q: Compare Spanish rolled r and Tener expressions. What is each one, and what is the key difference between them?
+Model: What is special about the Spanish rr? It is a rolled or trilled r. Which Spanish verb expresses age and hunger? Tener: tengo veinte años, tengo hambre.

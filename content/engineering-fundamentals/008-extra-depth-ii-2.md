@@ -118,3 +118,11 @@ Why: Heat and work. Entropy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Beam, Truss, Arch, Suspension bridge).
 Model: What does a beam resist? Bending from loads. Why are trusses strong? Triangles distribute load through tension and compression. How does an arch carry load? Mainly through compression.
+
+Type: explain
+Q: Compare Beam and Truss. What is each one, and what is the key difference between them?
+Model: What does a beam resist? Bending from loads. Why are trusses strong? Triangles distribute load through tension and compression.
+
+Type: explain
+Q: Compare Arch and Suspension bridge. What is each one, and what is the key difference between them?
+Model: How does an arch carry load? Mainly through compression. How does a suspension bridge carry load? Cables in tension hold the deck.

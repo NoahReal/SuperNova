@@ -69,3 +69,11 @@ Why: It covers weaknesses. Using one arm.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Counterinsurgency, Asymmetric war, Logistics, Combined arms).
 Model: What is key in counterinsurgency? Securing and winning over the population. What is asymmetric warfare? Conflict between very unequal forces using unconventional methods. Why is logistics decisive? Armies cannot fight without supplies and transport.
+
+Type: explain
+Q: Compare Counterinsurgency and Asymmetric war. What is each one, and what is the key difference between them?
+Model: What is key in counterinsurgency? Securing and winning over the population. What is asymmetric warfare? Conflict between very unequal forces using unconventional methods.
+
+Type: explain
+Q: Compare Logistics and Combined arms. What is each one, and what is the key difference between them?
+Model: Why is logistics decisive? Armies cannot fight without supplies and transport. What is combined arms? Integrating infantry, armour, artillery and air for mutual support.

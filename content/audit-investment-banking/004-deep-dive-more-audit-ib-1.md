@@ -106,3 +106,11 @@ Why: Passed in 2002. Compliance is costly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Audit opinion, Materiality, Audit risk, Internal controls).
 Model: What does an unqualified audit opinion mean? Statements fairly present the company's position in all material respects. What is materiality in an audit? The size of an error that could influence users' decisions. What are the components of audit risk? Inherent, control and detection risk.
+
+Type: explain
+Q: Compare Audit opinion and Materiality. What is each one, and what is the key difference between them?
+Model: What does an unqualified audit opinion mean? Statements fairly present the company's position in all material respects. What is materiality in an audit? The size of an error that could influence users' decisions.
+
+Type: explain
+Q: Compare Audit risk and Internal controls. What is each one, and what is the key difference between them?
+Model: What are the components of audit risk? Inherent, control and detection risk. Why do internal controls matter? They prevent and detect errors and fraud.

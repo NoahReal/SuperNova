@@ -118,3 +118,11 @@ Why: Example: The campaign raised awareness of diabetes. Also increase awareness
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Make a decision, Do homework, Heavy rain, Take a risk).
 Model: Which verb collocates with “a decision”: make or do? Make. Which verb collocates with “homework”: do or make? Do. Which adjective collocates with “rain”: heavy or strong? Heavy.
+
+Type: explain
+Q: Compare Make a decision and Do homework. What is each one, and what is the key difference between them?
+Model: Which verb collocates with “a decision”: make or do? Make. Which verb collocates with “homework”: do or make? Do.
+
+Type: explain
+Q: Compare Heavy rain and Take a risk. What is each one, and what is the key difference between them?
+Model: Which adjective collocates with “rain”: heavy or strong? Heavy. Which verb collocates with “a risk”: take or do? Take.

@@ -81,3 +81,11 @@ Why: Primary and secondary. Bubbles occur.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fairness opinion, Going concern, Forensic accounting, Auditor independence).
 Model: What is a fairness opinion? A bank's opinion that deal terms are financially fair. What is the going concern assumption? The firm will continue operating for the foreseeable future. What does forensic accounting do? Investigates financial records for fraud and disputes.
+
+Type: explain
+Q: Compare Fairness opinion and Going concern. What is each one, and what is the key difference between them?
+Model: What is a fairness opinion? A bank's opinion that deal terms are financially fair. What is the going concern assumption? The firm will continue operating for the foreseeable future.
+
+Type: explain
+Q: Compare Forensic accounting and Auditor independence. What is each one, and what is the key difference between them?
+Model: What does forensic accounting do? Investigates financial records for fraud and disputes. Why must auditors be independent? So their opinion is trusted.

@@ -80,3 +80,11 @@ Why: Selection pressure plus gene transfer. New drugs are scarce.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Preventive screening, Vaccination schedule, Clinical guidelines, Medical errors).
 Model: Why screen for cancer? Early detection improves treatment for some cancers, like colon and cervical. Why are childhood vaccines given in a schedule? Timing matches when immunity is needed and responds best. What are clinical practice guidelines? Evidence-based recommendations to standardize care.
+
+Type: explain
+Q: Compare Preventive screening and Vaccination schedule. What is each one, and what is the key difference between them?
+Model: Why screen for cancer? Early detection improves treatment for some cancers, like colon and cervical. Why are childhood vaccines given in a schedule? Timing matches when immunity is needed and responds best.
+
+Type: explain
+Q: Compare Clinical guidelines and Medical errors. What is each one, and what is the key difference between them?
+Model: What are clinical practice guidelines? Evidence-based recommendations to standardize care. Why do medical errors happen? System failures like handoffs, fatigue and unclear labels, not just individual blame.

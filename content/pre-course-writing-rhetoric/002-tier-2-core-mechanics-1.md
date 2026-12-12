@@ -106,3 +106,11 @@ Why: Organisation. Repeating the intro in the conclusion.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ethos pathos logos, Counterargument, Evidence, Transitions).
 Model: What are ethos, pathos and logos? Appeals to credibility, emotion and logic. Why include a counterargument? It shows fairness and strengthens your case when answered. What makes evidence strong? Relevant, credible and specific.
+
+Type: explain
+Q: Compare Ethos pathos logos and Counterargument. What is each one, and what is the key difference between them?
+Model: What are ethos, pathos and logos? Appeals to credibility, emotion and logic. Why include a counterargument? It shows fairness and strengthens your case when answered.
+
+Type: explain
+Q: Compare Evidence and Transitions. What is each one, and what is the key difference between them?
+Model: What makes evidence strong? Relevant, credible and specific. What do transitions do? Link ideas and show relationships.

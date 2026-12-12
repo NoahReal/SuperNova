@@ -83,55 +83,68 @@ Achraf Hakimi: Moroccan attacking right-back at PSG, who scored in the 2025 Cham
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Slovak midfielder who controls Napoli's tempo.
+Q: Slovak midfielder who controls Napoli's tempo. Which player or legend is this?
 A: Stanislav Lobotka
 Choices: Yaya Touré ; Dayot Upamecano
 
 Type: short
-Q: Which players & legend fits this description: French midfielder, son of Lilian and brother of Marcus, at Juventus.
+Q: French midfielder, son of Lilian and brother of Marcus, at Juventus. Which player or legend is this?
 A: Khéphren Thuram
 Choices: Roberto Martínez ; Manuel Ugarte
 
 Type: short
-Q: Which players & legend fits this description: Swiss captain who led Leverkusen's unbeaten season after leaving Arsenal, then joined Sunderland.
+Q: Swiss captain who led Leverkusen's unbeaten season after leaving Arsenal, then joined Sunderland. Which player or legend is this?
 A: Granit Xhaka
 Choices: Clint Dempsey ; Didier Drogba
 
 Type: short
-Q: Which players & legend fits this description: English attacker who scored the winning goal in the 2025 FA Cup final for Crystal Palace, then joined Arsenal.
+Q: English attacker who scored the winning goal in the 2025 FA Cup final for Crystal Palace, then joined Arsenal. Which player or legend is this?
 A: Eberechi Eze
 Choices: Ronaldinho ; Fernando Torres
 
 Type: short
-Q: Which players & legend fits this description: French midfielder with a long career at PSG, Juventus and Marseille.
+Q: French midfielder with a long career at PSG, Juventus and Marseille. Which player or legend is this?
 A: Adrien Rabiot
 Choices: Keylor Navas ; Claude Makélélé
 
 Type: short
-Q: Which players & legend fits this description: Croatian midfielder who won four Champions Leagues across Real Madrid and Chelsea.
+Q: Croatian midfielder who won four Champions Leagues across Real Madrid and Chelsea. Which player or legend is this?
 A: Mateo Kovačić
 Choices: Jadon Sancho ; Thiago Silva
 
 Type: short
-Q: Which players & legend fits this description: Brazilian forward-turned-midfielder known for power and energy at Newcastle.
+Q: Brazilian forward-turned-midfielder known for power and energy at Newcastle. Which player or legend is this?
 A: Joelinton
 Choices: Enzo Francescoli ; Mallory Swanson
 
 Type: short
-Q: Which players & legend fits this description: Versatile US midfielder at Juventus.
+Q: Versatile US midfielder at Juventus. Which player or legend is this?
 A: Weston McKennie
 Choices: Xavi Simons ; Grace Geyoro
 
 Type: short
-Q: Which players & legend fits this description: Canadian midfielder who went from Montreal to Europe's top leagues.
+Q: Canadian midfielder who went from Montreal to Europe's top leagues. Which player or legend is this?
 A: Ismaël Koné
 Choices: Yoane Wissa ; Lisandro Martínez
 
 Type: short
-Q: Which players & legend fits this description: French centre-back who forms the core of Arsenal's defence.
+Q: French centre-back who forms the core of Arsenal's defence. Which player or legend is this?
 A: William Saliba
 Choices: Patrick Vieira ; Ewa Pajor
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanislav Lobotka, Teun Koopmeiners, Manuel Locatelli, Khéphren Thuram).
 Model: Stanislav Lobotka: Slovak midfielder who controls Napoli's tempo. Teun Koopmeiners: Dutch midfielder who starred at Atalanta and joined Juventus. Manuel Locatelli: Italian midfielder and Euro 2020 winner at Juventus.
+
+Type: explain
+Q: Compare Stanislav Lobotka and Teun Koopmeiners. What is each one, and what is the key difference between them?
+Model: Stanislav Lobotka: Slovak midfielder who controls Napoli's tempo. Teun Koopmeiners: Dutch midfielder who starred at Atalanta and joined Juventus.
+
+Type: explain
+Q: Compare Manuel Locatelli and Khéphren Thuram. What is each one, and what is the key difference between them?
+Model: Manuel Locatelli: Italian midfielder and Euro 2020 winner at Juventus. Khéphren Thuram: French midfielder, son of Lilian and brother of Marcus, at Juventus.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: N'Golo Kanté ; Manuel Locatelli ; Youri Tielemans ; Tyler Adams ; Eberechi Eze
+Why: N'Golo Kanté: 2018. Manuel Locatelli: 2020. Youri Tielemans: 2021. Tyler Adams: 2022. Eberechi Eze: 2025.

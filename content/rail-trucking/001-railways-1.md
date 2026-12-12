@@ -82,3 +82,11 @@ Why: It increases asset utilisation, cutting operating ratio (costs as a share o
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rail efficiency, Track gauge, Intermodal rail, Double-stack trains).
 Model: Why is rail far more fuel-efficient than trucking for heavy freight? Steel wheels on steel rails have very low rolling resistance, so a locomotive can pull enormous loads. Why does track gauge matter for international rail? Different rail widths force cargo transfers or wheel changes at borders. How do containers ride trains and trucks seamlessly? Cranes lift boxes between ship, train and truck chassis with no handling of the goods inside.
+
+Type: explain
+Q: Compare Rail efficiency and Track gauge. What is each one, and what is the key difference between them?
+Model: Why is rail far more fuel-efficient than trucking for heavy freight? Steel wheels on steel rails have very low rolling resistance, so a locomotive can pull enormous loads. Why does track gauge matter for international rail? Different rail widths force cargo transfers or wheel changes at borders.
+
+Type: explain
+Q: Compare Intermodal rail and Double-stack trains. What is each one, and what is the key difference between them?
+Model: How do containers ride trains and trucks seamlessly? Cranes lift boxes between ship, train and truck chassis with no handling of the goods inside. Why are North American freight trains able to stack containers two high? Tunnels and bridges are tall enough and well cars are lowered to carry two layers.

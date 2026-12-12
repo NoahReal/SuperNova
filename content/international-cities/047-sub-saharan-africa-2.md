@@ -97,3 +97,11 @@ Why: Freetown sits on a coast, in a tropical climate and as a national capital, 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Abidjan, Bamako, Timbuktu, Freetown).
 Model: Where is Abidjan, and what is it best known for? Côte d'Ivoire. West Africa's lagoon metropolis and main port. Where is Bamako, and what is it best known for? Mali. A Niger River capital and music hub. Where is Timbuktu, and what is it best known for? Mali. A legendary Saharan trading and scholarly centre.
+
+Type: explain
+Q: Compare Abidjan and Bamako. What is each one, and what is the key difference between them?
+Model: Where is Abidjan, and what is it best known for? Côte d'Ivoire. West Africa's lagoon metropolis and main port. Where is Bamako, and what is it best known for? Mali. A Niger River capital and music hub.
+
+Type: explain
+Q: Compare Timbuktu and Freetown. What is each one, and what is the key difference between them?
+Model: Where is Timbuktu, and what is it best known for? Mali. A legendary Saharan trading and scholarly centre. Where is Freetown, and what is it best known for? Sierra Leone. A natural harbour founded for freed slaves.

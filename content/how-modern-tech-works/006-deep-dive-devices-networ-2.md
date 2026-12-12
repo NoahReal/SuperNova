@@ -105,3 +105,11 @@ Why: More data improves predictions. They can trap users in filter bubbles.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pixels and displays, Camera sensors, Digital vs analogue, Compression).
 Model: How does an OLED differ from an LCD? OLED pixels emit their own light, LCDs use a backlight. Why do bigger camera sensors give better photos? They gather more light per pixel, lowering noise. What is the difference between digital and analogue signals? Analogue varies continuously, digital uses discrete values.
+
+Type: explain
+Q: Compare Pixels and displays and Camera sensors. What is each one, and what is the key difference between them?
+Model: How does an OLED differ from an LCD? OLED pixels emit their own light, LCDs use a backlight. Why do bigger camera sensors give better photos? They gather more light per pixel, lowering noise.
+
+Type: explain
+Q: Compare Digital vs analogue and Compression. What is each one, and what is the key difference between them?
+Model: What is the difference between digital and analogue signals? Analogue varies continuously, digital uses discrete values. Why does compression matter for streaming? It shrinks files so they send faster.

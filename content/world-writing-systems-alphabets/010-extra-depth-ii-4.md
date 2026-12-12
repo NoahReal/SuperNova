@@ -117,3 +117,11 @@ Why: Distinct. Greek.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Morse, Ogham, Cherokee, Canadian Aboriginal syllabics).
 Model: What is Morse code? Dots and dashes encoding letters. What is Ogham? An early Irish alphabet of notches. What is special about the Cherokee syllabary? Sequoyah invented it around 1821.
+
+Type: explain
+Q: Compare Morse and Ogham. What is each one, and what is the key difference between them?
+Model: What is Morse code? Dots and dashes encoding letters. What is Ogham? An early Irish alphabet of notches.
+
+Type: explain
+Q: Compare Cherokee and Canadian Aboriginal syllabics. What is each one, and what is the key difference between them?
+Model: What is special about the Cherokee syllabary? Sequoyah invented it around 1821. What are Canadian Aboriginal syllabics? A writing system for Cree, Inuktitut and others.

@@ -69,3 +69,16 @@ Why: Remember the cause and the effect together. Scandals shaped many early elec
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tupper roots, Nobel Peace Prize PM, The Pacific Scandal, King-Byng affair).
 Model: Which PM was a premier of Nova Scotia before leading Canada? Charles Tupper. Which PM won the Nobel Peace Prize, and when? Lester Pearson, in 1957. Which scandal forced Macdonald out in 1873? The Pacific Scandal over railway contract campaign donations.
+
+Type: explain
+Q: Compare Tupper roots and Nobel Peace Prize PM. What is each one, and what is the key difference between them?
+Model: Which PM was a premier of Nova Scotia before leading Canada? Charles Tupper. Which PM won the Nobel Peace Prize, and when? Lester Pearson, in 1957.
+
+Type: explain
+Q: Compare The Pacific Scandal and King-Byng affair. What is each one, and what is the key difference between them?
+Model: Which scandal forced Macdonald out in 1873? The Pacific Scandal over railway contract campaign donations. What was the 1926 King-Byng affair about? Governor General Byng refused King's request for dissolution and let Meighen try to govern.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: The Pacific Scandal ; King-Byng affair ; Nobel Peace Prize PM
+Why: The Pacific Scandal: 1873. King-Byng affair: 1926. Nobel Peace Prize PM: 1957.

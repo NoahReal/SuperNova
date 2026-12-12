@@ -93,3 +93,11 @@ Why: Price adjusts so yield matches new rates. Holding to maturity still returns
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Variable vs fixed mortgage, Quantitative easing, Quantitative tightening, Yield curve).
 Model: What is the difference between variable and fixed mortgage rates? Variable moves with prime, fixed stays set for the term. What is quantitative easing? A central bank buys bonds to push down long-term rates and add liquidity. What is quantitative tightening? A central bank lets bonds mature or sells them to shrink its balance sheet.
+
+Type: explain
+Q: Compare Variable vs fixed mortgage and Quantitative easing. What is each one, and what is the key difference between them?
+Model: What is the difference between variable and fixed mortgage rates? Variable moves with prime, fixed stays set for the term. What is quantitative easing? A central bank buys bonds to push down long-term rates and add liquidity.
+
+Type: explain
+Q: Compare Quantitative tightening and Yield curve. What is each one, and what is the key difference between them?
+Model: What is quantitative tightening? A central bank lets bonds mature or sells them to shrink its balance sheet. What does an inverted yield curve signal? Short-term rates are higher than long-term rates, which often precedes recessions.

@@ -119,3 +119,11 @@ Why: It is an incomplete measure. Treating it as welfare.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Antitrust, Regulation, Externalities, Property rights).
 Model: What do competition laws aim to do? Prevent abuse of market power. Why regulate natural monopolies? Duplicate infrastructure is wasteful but unregulated prices would be high. How can a carbon tax address pollution? It makes polluters pay the social cost.
+
+Type: explain
+Q: Compare Antitrust and Regulation. What is each one, and what is the key difference between them?
+Model: What do competition laws aim to do? Prevent abuse of market power. Why regulate natural monopolies? Duplicate infrastructure is wasteful but unregulated prices would be high.
+
+Type: explain
+Q: Compare Externalities and Property rights. What is each one, and what is the key difference between them?
+Model: How can a carbon tax address pollution? It makes polluters pay the social cost. Why do property rights matter? They create incentives to invest and trade.

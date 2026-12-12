@@ -93,3 +93,11 @@ Why: Permeable surfaces help. Retrofits are costly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Building codes, Passive house, Urban sprawl costs, Tax increment financing).
 Model: Why do building codes exist? To protect safety, health and structural integrity. What is a passive house? A very airtight, well-insulated building needing little heating. Why is sprawl costly for cities? Roads and pipes must stretch further per resident.
+
+Type: explain
+Q: Compare Building codes and Passive house. What is each one, and what is the key difference between them?
+Model: Why do building codes exist? To protect safety, health and structural integrity. What is a passive house? A very airtight, well-insulated building needing little heating.
+
+Type: explain
+Q: Compare Urban sprawl costs and Tax increment financing. What is each one, and what is the key difference between them?
+Model: Why is sprawl costly for cities? Roads and pipes must stretch further per resident. What is tax increment financing? Future property tax gains from a project pay for it today.

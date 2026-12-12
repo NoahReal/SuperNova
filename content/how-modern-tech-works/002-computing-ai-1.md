@@ -94,3 +94,11 @@ Why: Lithium ions shuttle between electrodes, storing energy in chemical potenti
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Transistors and Moore's law, GPUs and AI, Large language models, Cloud computing).
 Model: Why did chips get faster for decades? Shrinking transistors fit more on a chip using less power each. Why are GPUs used to train AI? Neural networks rely on massive parallel matrix multiplications that GPUs do well. How does a language model produce text? It predicts the next token from patterns learned over huge text datasets.
+
+Type: explain
+Q: Compare Transistors and Moore's law and GPUs and AI. What is each one, and what is the key difference between them?
+Model: Why did chips get faster for decades? Shrinking transistors fit more on a chip using less power each. Why are GPUs used to train AI? Neural networks rely on massive parallel matrix multiplications that GPUs do well.
+
+Type: explain
+Q: Compare Large language models and Cloud computing. What is each one, and what is the key difference between them?
+Model: How does a language model produce text? It predicts the next token from patterns learned over huge text datasets. Why do companies rent servers instead of owning them? Cloud converts fixed capital costs into variable use-based costs and shares capacity.

@@ -33,45 +33,53 @@ Syria: Former rebel leader who took power after Assad fell in December 2024.
 ## Questions
 
 Type: short
-Q: Which world leader fits this description: Crown Prince and PM Mohammed bin Salman
+Q: Crown Prince and PM Mohammed bin Salman. Which world leader is this?
 A: Saudi Arabia
 Choices: Russia ; Ukraine
 
 Type: short
-Q: Which world leader fits this description: In power since 2003 (as PM, then president).
+Q: In power since 2003 (as PM, then president). Which world leader is this?
 A: Turkey
 Choices: Germany ; Nigeria
 
 Type: short
-Q: Which world leader fits this description: President Abdel Fattah el-Sisi
+Q: President Abdel Fattah el-Sisi. Which world leader is this?
 A: Egypt
 Choices: NATO ; North Korea
 
 Type: short
-Q: Which world leader fits this description: ANC-led unity government since 2024.
+Q: ANC-led unity government since 2024. Which world leader is this?
 A: South Africa
 Choices: Syria ; NATO
 
 Type: short
-Q: Which world leader fits this description: President Bola Tinubu
+Q: President Bola Tinubu. Which world leader is this?
 A: Nigeria
 Choices: Canada ; Hungary
 
 Type: short
-Q: Which world leader fits this description: President Prabowo Subianto
+Q: President Prabowo Subianto. Which world leader is this?
 A: Indonesia
 Choices: Australia ; Ukraine
 
 Type: short
-Q: Which world leader fits this description: Military remains highly influential.
+Q: Military remains highly influential. Which world leader is this?
 A: Pakistan
 Choices: South Africa ; Colombia
 
 Type: short
-Q: Which world leader fits this description: Former rebel leader who took power after Assad fell in December 2024.
+Q: Former rebel leader who took power after Assad fell in December 2024. Which world leader is this?
 A: Syria
 Choices: France ; Poland
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Saudi Arabia, Turkey, Egypt, South Africa).
 Model: Saudi Arabia: Crown Prince and PM Mohammed bin Salman. Turkey: In power since 2003 (as PM, then president). Egypt: President Abdel Fattah el-Sisi.
+
+Type: explain
+Q: Compare Saudi Arabia and Turkey. What is each one, and what is the key difference between them?
+Model: Saudi Arabia: Crown Prince and PM Mohammed bin Salman. Turkey: In power since 2003 (as PM, then president).
+
+Type: explain
+Q: Compare Egypt and South Africa. What is each one, and what is the key difference between them?
+Model: Egypt: President Abdel Fattah el-Sisi. South Africa: ANC-led unity government since 2024.

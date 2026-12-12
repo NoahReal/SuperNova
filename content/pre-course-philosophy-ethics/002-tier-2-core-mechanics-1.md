@@ -106,3 +106,11 @@ Why: Hobbes, Locke and Rousseau. Believing it was a historical event.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Utilitarianism, Deontology, Virtue ethics, Categorical imperative).
 Model: What does utilitarianism say makes an act right? It produces the greatest overall good or happiness. What is deontological ethics? Right action is defined by duties and rules, not just outcomes. What is virtue ethics? It focuses on the character of the agent rather than rules or results.
+
+Type: explain
+Q: Compare Utilitarianism and Deontology. What is each one, and what is the key difference between them?
+Model: What does utilitarianism say makes an act right? It produces the greatest overall good or happiness. What is deontological ethics? Right action is defined by duties and rules, not just outcomes.
+
+Type: explain
+Q: Compare Virtue ethics and Categorical imperative. What is each one, and what is the key difference between them?
+Model: What is virtue ethics? It focuses on the character of the agent rather than rules or results. What is Kant's categorical imperative? Act only on principles you could will as universal law.

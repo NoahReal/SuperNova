@@ -33,45 +33,53 @@ Mark Rothko: Huge blocks of glowing colour.
 ## Questions
 
 Type: short
-Q: Which artist fits this description: The Jack Pine, The West Wind, died mysteriously on Canoe Lake.
+Q: The Jack Pine, The West Wind, died mysteriously on Canoe Lake. Which artist is this?
 A: Tom Thomson
 Choices: Raphael ; Georgia O'Keeffe
 
 Type: short
-Q: Which artist fits this description: Stylised Arctic and Rocky landscapes.
+Q: Stylised Arctic and Rocky landscapes. Which artist is this?
 A: Lawren Harris
 Choices: Georges Seurat ; Paul Gauguin
 
 Type: short
-Q: Which artist fits this description: BC forests and Indigenous villages.
+Q: BC forests and Indigenous villages. Which artist is this?
 A: Emily Carr
 Choices: Jean-Michel Basquiat ; Peter Paul Rubens
 
 Type: short
-Q: Which artist fits this description: Horse and Train, precise, uneasy scenes of Maritime life.
+Q: Horse and Train, precise, uneasy scenes of Maritime life. Which artist is this?
 A: Alex Colville
 Choices: Wassily Kandinsky ; Gian Lorenzo Bernini
 
 Type: short
-Q: Which artist fits this description: Cheerful paintings on her tiny painted house, now in the Art Gallery of Nova Scotia.
+Q: Cheerful paintings on her tiny painted house, now in the Art Gallery of Nova Scotia. Which artist is this?
 A: Maud Lewis
 Choices: Frida Kahlo ; Henri Matisse
 
 Type: short
-Q: Which artist fits this description: Founded the Woodland style of bold lines and colour.
+Q: Founded the Woodland style of bold lines and colour. Which artist is this?
 A: Norval Morrisseau
 Choices: Maud Lewis ; Mary Cassatt
 
 Type: short
-Q: Which artist fits this description: Abstract Expressionism
+Q: Abstract Expressionism. Which artist is this?
 A: Jackson Pollock
 Choices: Michelangelo ; Giotto
 
 Type: short
-Q: Which artist fits this description: Huge blocks of glowing colour.
+Q: Huge blocks of glowing colour. Which artist is this?
 A: Mark Rothko
 Choices: Maud Lewis ; Jackson Pollock
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tom Thomson, Lawren Harris, Emily Carr, Alex Colville).
 Model: Tom Thomson: The Jack Pine, The West Wind, died mysteriously on Canoe Lake. Lawren Harris: Stylised Arctic and Rocky landscapes. Emily Carr: BC forests and Indigenous villages.
+
+Type: explain
+Q: Compare Tom Thomson and Lawren Harris. What is each one, and what is the key difference between them?
+Model: Tom Thomson: The Jack Pine, The West Wind, died mysteriously on Canoe Lake. Lawren Harris: Stylised Arctic and Rocky landscapes.
+
+Type: explain
+Q: Compare Emily Carr and Alex Colville. What is each one, and what is the key difference between them?
+Model: Emily Carr: BC forests and Indigenous villages. Alex Colville: Horse and Train, precise, uneasy scenes of Maritime life.

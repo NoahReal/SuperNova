@@ -119,3 +119,11 @@ Why: It amplifies fiscal policy. Assuming it is always large.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Unemployment, Types of unemployment, Business cycle, Recession).
 Model: What is the unemployment rate? The share of the labour force looking for work but without a job. What is structural unemployment? A mismatch between workers' skills and available jobs. What are the phases of the business cycle? Expansion, peak, contraction and trough.
+
+Type: explain
+Q: Compare Unemployment and Types of unemployment. What is each one, and what is the key difference between them?
+Model: What is the unemployment rate? The share of the labour force looking for work but without a job. What is structural unemployment? A mismatch between workers' skills and available jobs.
+
+Type: explain
+Q: Compare Business cycle and Recession. What is each one, and what is the key difference between them?
+Model: What are the phases of the business cycle? Expansion, peak, contraction and trough. How is a recession often described? A significant, broad decline in economic activity.

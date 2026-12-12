@@ -119,3 +119,11 @@ Why: It frames the decision. Counting tuition only.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inequality, Poverty, Market failure, Government failure).
 Model: How is inequality measured? By tools such as the Gini coefficient. What is relative poverty? Having income well below the typical level in your society. What is market failure? When markets do not allocate resources efficiently.
+
+Type: explain
+Q: Compare Inequality and Poverty. What is each one, and what is the key difference between them?
+Model: How is inequality measured? By tools such as the Gini coefficient. What is relative poverty? Having income well below the typical level in your society.
+
+Type: explain
+Q: Compare Market failure and Government failure. What is each one, and what is the key difference between them?
+Model: What is market failure? When markets do not allocate resources efficiently. What is government failure? When intervention makes outcomes worse.

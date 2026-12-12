@@ -32,45 +32,53 @@ Titian: Venus of Urbino; master of colour.
 ## Questions
 
 Type: short
-Q: Which artist fits this description: Scrovegni Chapel frescoes, brought weight and emotion back to painting.
+Q: Scrovegni Chapel frescoes, brought weight and emotion back to painting. Which artist is this?
 A: Giotto
 Choices: David Hockney ; Leonardo da Vinci
 
 Type: short
-Q: Which artist fits this description: Arnolfini Portrait, pioneer of oil painting.
+Q: Arnolfini Portrait, pioneer of oil painting. Which artist is this?
 A: Jan van Eyck
 Choices: Emily Carr ; Jacques-Louis David
 
 Type: short
-Q: Which artist fits this description: Bronze David, first free-standing nude since antiquity.
+Q: Bronze David, first free-standing nude since antiquity. Which artist is this?
 A: Donatello
 Choices: Titian ; Gustav Klimt
 
 Type: short
-Q: Which artist fits this description: The Birth of Venus, Primavera.
+Q: The Birth of Venus, Primavera. Which artist is this?
 A: Sandro Botticelli
 Choices: J. M. W. Turner ; Salvador Dalí
 
 Type: short
-Q: Which artist fits this description: Mona Lisa, The Last Supper, Vitruvian Man, notebooks of inventions.
+Q: Mona Lisa, The Last Supper, Vitruvian Man, notebooks of inventions. Which artist is this?
 A: Leonardo da Vinci
 Choices: Andy Warhol ; David Hockney
 
 Type: short
-Q: Which artist fits this description: David, Sistine Chapel ceiling, designed St. Peter's dome.
+Q: David, Sistine Chapel ceiling, designed St. Peter's dome. Which artist is this?
 A: Michelangelo
 Choices: Andy Warhol ; Salvador Dalí
 
 Type: short
-Q: Which artist fits this description: The School of Athens, Madonnas.
+Q: The School of Athens, Madonnas. Which artist is this?
 A: Raphael
 Choices: Peter Paul Rubens ; Piet Mondrian
 
 Type: short
-Q: Which artist fits this description: Venus of Urbino, master of colour.
+Q: Venus of Urbino, master of colour. Which artist is this?
 A: Titian
 Choices: Katsushika Hokusai ; Lawren Harris
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Giotto, Jan van Eyck, Donatello, Sandro Botticelli).
 Model: Giotto: Scrovegni Chapel frescoes, brought weight and emotion back to painting. Jan van Eyck: Arnolfini Portrait, pioneer of oil painting. Donatello: Bronze David, first free-standing nude since antiquity.
+
+Type: explain
+Q: Compare Giotto and Jan van Eyck. What is each one, and what is the key difference between them?
+Model: Giotto: Scrovegni Chapel frescoes, brought weight and emotion back to painting. Jan van Eyck: Arnolfini Portrait, pioneer of oil painting.
+
+Type: explain
+Q: Compare Donatello and Sandro Botticelli. What is each one, and what is the key difference between them?
+Model: Donatello: Bronze David, first free-standing nude since antiquity. Sandro Botticelli: The Birth of Venus, Primavera.

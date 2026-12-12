@@ -117,3 +117,11 @@ Why: Corals. Oil.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NAO, Gulf Stream, Labrador Current, Thermohaline).
 Model: What is the North Atlantic Oscillation? A pressure pattern affecting Atlantic weather. What is the Gulf Stream? A warm Atlantic current warming Western Europe. What is the Labrador Current? A cold current flowing south off eastern Canada.
+
+Type: explain
+Q: Compare NAO and Gulf Stream. What is each one, and what is the key difference between them?
+Model: What is the North Atlantic Oscillation? A pressure pattern affecting Atlantic weather. What is the Gulf Stream? A warm Atlantic current warming Western Europe.
+
+Type: explain
+Q: Compare Labrador Current and Thermohaline. What is each one, and what is the key difference between them?
+Model: What is the Labrador Current? A cold current flowing south off eastern Canada. What is thermohaline circulation? Ocean circulation driven by temperature and salinity.

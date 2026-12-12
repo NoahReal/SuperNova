@@ -98,3 +98,11 @@ Why: Pattaya sits on a coast and in a tropical climate, at about 12.9Â°N, 100.9Â
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bangkok, Chiang Mai, Phuket, Pattaya).
 Model: Where is Bangkok, and what is it best known for? Thailand. Temples, tuk-tuks and street food on the Chao Phraya. Where is Chiang Mai, and what is it best known for? Thailand. Old city temples and northern hills. Where is Phuket, and what is it best known for? Thailand. Andaman beaches and the largest island in the country.
+
+Type: explain
+Q: Compare Bangkok and Chiang Mai. What is each one, and what is the key difference between them?
+Model: Where is Bangkok, and what is it best known for? Thailand. Temples, tuk-tuks and street food on the Chao Phraya. Where is Chiang Mai, and what is it best known for? Thailand. Old city temples and northern hills.
+
+Type: explain
+Q: Compare Phuket and Pattaya. What is each one, and what is the key difference between them?
+Model: Where is Phuket, and what is it best known for? Thailand. Andaman beaches and the largest island in the country. Where is Pattaya, and what is it best known for? Thailand. A beach resort south of Bangkok.

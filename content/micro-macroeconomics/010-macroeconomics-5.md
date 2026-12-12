@@ -117,3 +117,11 @@ Why: They shift interest rates and credit. Near zero rates, conventional tools w
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Crowding out, Economic growth sources, Real vs nominal rates, Automatic stabilizers).
 Model: What is crowding out? Government borrowing raising interest rates and reducing private investment. What drives long-run economic growth? Growth in labour, capital and especially productivity from technology and human capital. What is the real interest rate? The nominal interest rate minus expected inflation.
+
+Type: explain
+Q: Compare Crowding out and Economic growth sources. What is each one, and what is the key difference between them?
+Model: What is crowding out? Government borrowing raising interest rates and reducing private investment. What drives long-run economic growth? Growth in labour, capital and especially productivity from technology and human capital.
+
+Type: explain
+Q: Compare Real vs nominal rates and Automatic stabilizers. What is each one, and what is the key difference between them?
+Model: What is the real interest rate? The nominal interest rate minus expected inflation. What are automatic stabilizers? Features like progressive taxes and unemployment insurance that dampen swings without new legislation.

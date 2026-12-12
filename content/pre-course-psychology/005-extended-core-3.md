@@ -119,3 +119,11 @@ Why: Slot machines use it. Saying continuous.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Amygdala, Hippocampus, Sensation vs perception, Attention).
 Model: What is the amygdala known for? Processing fear and emotional salience. What does the hippocampus do? Forms new long-term memories. What is the difference between sensation and perception? Sensation detects stimuli, perception interprets them.
+
+Type: explain
+Q: Compare Amygdala and Hippocampus. What is each one, and what is the key difference between them?
+Model: What is the amygdala known for? Processing fear and emotional salience. What does the hippocampus do? Forms new long-term memories.
+
+Type: explain
+Q: Compare Sensation vs perception and Attention. What is each one, and what is the key difference between them?
+Model: What is the difference between sensation and perception? Sensation detects stimuli, perception interprets them. What is selective attention? Focusing on one stimulus while filtering others.

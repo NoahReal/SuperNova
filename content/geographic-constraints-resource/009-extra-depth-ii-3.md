@@ -117,3 +117,11 @@ Why: Halifax. Costs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arable land, Population density, Urbanization, Agglomeration).
 Model: What share of Earth's land is arable? About 10 percent. Why do people cluster? Fertile land and trade access. What drives urbanization? Jobs and services in cities.
+
+Type: explain
+Q: Compare Arable land and Population density. What is each one, and what is the key difference between them?
+Model: What share of Earth's land is arable? About 10 percent. Why do people cluster? Fertile land and trade access.
+
+Type: explain
+Q: Compare Urbanization and Agglomeration. What is each one, and what is the key difference between them?
+Model: What drives urbanization? Jobs and services in cities. What are agglomeration economies? Benefits from firms clustering together.

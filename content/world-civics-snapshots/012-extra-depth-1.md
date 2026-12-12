@@ -118,3 +118,11 @@ Why: It is the largest democracy. Calling it presidential.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Canada system, US system, UK system, France).
 Model: What system of government does Canada have? A federal parliamentary constitutional monarchy. How does the US differ? It is a presidential republic with separated powers. What is the UK's system? A parliamentary constitutional monarchy.
+
+Type: explain
+Q: Compare Canada system and US system. What is each one, and what is the key difference between them?
+Model: What system of government does Canada have? A federal parliamentary constitutional monarchy. How does the US differ? It is a presidential republic with separated powers.
+
+Type: explain
+Q: Compare UK system and France. What is each one, and what is the key difference between them?
+Model: What is the UK's system? A parliamentary constitutional monarchy. What is France's political system? A semi-presidential republic.

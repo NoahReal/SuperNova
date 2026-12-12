@@ -30,12 +30,12 @@ Lighthouse of Alexandria: Destroyed by earthquakes.
 ## Questions
 
 Type: short
-Q: Which seven wonder fits this description: Only one still standing.
+Q: Only one still standing. Which seven wonder is this?
 A: Great Pyramid of Giza
 Choices: New Seven Wonders ; Hanging Gardens of Babylon
 
 Type: short
-Q: Which seven wonder fits this description: Existence unproven.
+Q: Existence unproven. Which seven wonder is this?
 A: Hanging Gardens of Babylon
 Choices: New Seven Wonders ; Ancient
 
@@ -50,20 +50,28 @@ A: Ancient
 Choices: Colossus of Rhodes ; Mausoleum at Halicarnassus
 
 Type: short
-Q: Which seven wonder fits this description: Destroyed, gave us the word "mausoleum."
+Q: Destroyed, gave us the word "mausoleum." Which seven wonder is this?
 A: Mausoleum at Halicarnassus
 Choices: Colossus of Rhodes ; Great Pyramid of Giza
 
 Type: short
-Q: Which seven wonder fits this description: Toppled by an earthquake.
+Q: Toppled by an earthquake. Which seven wonder is this?
 A: Colossus of Rhodes
 Choices: Great Wall of China ; Lighthouse of Alexandria
 
 Type: short
-Q: Which seven wonder fits this description: Destroyed by earthquakes.
+Q: Destroyed by earthquakes. Which seven wonder is this?
 A: Lighthouse of Alexandria
 Choices: Mausoleum at Halicarnassus ; Great Pyramid of Giza
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Pyramid of Giza, Hanging Gardens of Babylon, Statue of Zeus at Olympia, Temple of Artemis).
 Model: Great Pyramid of Giza: Only one still standing. Hanging Gardens of Babylon: Existence unproven. What is the list for Statue of Zeus at Olympia? Ancient.
+
+Type: explain
+Q: Compare Great Pyramid of Giza and Hanging Gardens of Babylon. What is each one, and what is the key difference between them?
+Model: Great Pyramid of Giza: Only one still standing. Hanging Gardens of Babylon: Existence unproven.
+
+Type: explain
+Q: Compare Statue of Zeus at Olympia and Temple of Artemis. What is each one, and what is the key difference between them?
+Model: What is the list for Statue of Zeus at Olympia? Ancient. What is the list for Temple of Artemis? Ancient.

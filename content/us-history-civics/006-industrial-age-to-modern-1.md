@@ -118,3 +118,11 @@ Why: Abuse of power. Strengthened oversight.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Industrialization, Progressive Era, Great Depression and New Deal, World War II home front).
 Model: How did industrialization change America? Factories, railroads and cities grew rapidly, creating wealth and inequality. What were Progressive reforms? Antitrust, labour protections, food safety and women's suffrage. What was the New Deal? Roosevelt's programs for relief, recovery and reform in the 1930s.
+
+Type: explain
+Q: Compare Industrialization and Progressive Era. What is each one, and what is the key difference between them?
+Model: How did industrialization change America? Factories, railroads and cities grew rapidly, creating wealth and inequality. What were Progressive reforms? Antitrust, labour protections, food safety and women's suffrage.
+
+Type: explain
+Q: Compare Great Depression and New Deal and World War II home front. What is each one, and what is the key difference between them?
+Model: What was the New Deal? Roosevelt's programs for relief, recovery and reform in the 1930s. How did WWII change the US economy? Mobilisation ended the Depression and expanded industry and women's work.

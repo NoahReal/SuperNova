@@ -106,3 +106,11 @@ Why: UK. Two.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Canada flag, Japan flag, Tricolour France, Italy).
 Model: What is on the Canadian flag? A red maple leaf on white between red bars. What is on Japan's flag? A red circle on white. What colours are France's flag? Blue, white and red vertical stripes.
+
+Type: explain
+Q: Compare Canada flag and Japan flag. What is each one, and what is the key difference between them?
+Model: What is on the Canadian flag? A red maple leaf on white between red bars. What is on Japan's flag? A red circle on white.
+
+Type: explain
+Q: Compare Tricolour France and Italy. What is each one, and what is the key difference between them?
+Model: What colours are France's flag? Blue, white and red vertical stripes. How does Italy's flag differ from Ireland's? Italy is green, white, red, Ireland is green, white, orange.

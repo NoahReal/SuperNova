@@ -82,3 +82,11 @@ Why: Lift scales with speed squared and wing area, so to fly slowly the wing mus
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lift and angle of attack, ETOPS, Jet streams, Cruise altitude).
 Model: What actually generates lift on a wing? Wings deflect air downward, and the reaction force pushes the wing up, with lower pressure above and higher pressure below. Why can twin-engine jets cross oceans far from any airport? ETOPS rules certify engines and operators to divert on one engine to an alternate airport within a set time. Why is flying west across the Atlantic slower than flying east? Prevailing high-altitude westerly jet streams give eastbound flights a tailwind and westbound a headwind.
+
+Type: explain
+Q: Compare Lift and angle of attack and ETOPS. What is each one, and what is the key difference between them?
+Model: What actually generates lift on a wing? Wings deflect air downward, and the reaction force pushes the wing up, with lower pressure above and higher pressure below. Why can twin-engine jets cross oceans far from any airport? ETOPS rules certify engines and operators to divert on one engine to an alternate airport within a set time.
+
+Type: explain
+Q: Compare Jet streams and Cruise altitude. What is each one, and what is the key difference between them?
+Model: Why is flying west across the Atlantic slower than flying east? Prevailing high-altitude westerly jet streams give eastbound flights a tailwind and westbound a headwind. Why do airliners cruise at about 35,000 feet? Thin air reduces drag, and jet engines run efficiently at those altitudes and speeds.

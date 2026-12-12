@@ -118,3 +118,11 @@ Why: Truth defends. Spoken.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inverted pyramid, Five Ws, Lede, Sourcing).
 Model: What is the inverted pyramid? Most important facts first, details later. What are the five Ws? Who, what, when, where and why. What is a lede? The opening sentence or paragraph of a news story.
+
+Type: explain
+Q: Compare Inverted pyramid and Five Ws. What is each one, and what is the key difference between them?
+Model: What is the inverted pyramid? Most important facts first, details later. What are the five Ws? Who, what, when, where and why.
+
+Type: explain
+Q: Compare Lede and Sourcing. What is each one, and what is the key difference between them?
+Model: What is a lede? The opening sentence or paragraph of a news story. Why is multiple sourcing important? It corroborates facts.

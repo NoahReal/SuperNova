@@ -105,3 +105,11 @@ Why: It stores carbon and is lighter than concrete. Fire and moisture rules limi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jane Jacobs, Superblocks, Brutalist concrete, Steel frames).
 Model: What did Jane Jacobs argue about cities? Lively mixed-use streets create safe, thriving neighbourhoods. What are superblocks? Groups of city blocks closed to through traffic, as in Barcelona. Why was concrete popular for postwar buildings? It was cheap, strong and moulded into any shape.
+
+Type: explain
+Q: Compare Jane Jacobs and Superblocks. What is each one, and what is the key difference between them?
+Model: What did Jane Jacobs argue about cities? Lively mixed-use streets create safe, thriving neighbourhoods. What are superblocks? Groups of city blocks closed to through traffic, as in Barcelona.
+
+Type: explain
+Q: Compare Brutalist concrete and Steel frames. What is each one, and what is the key difference between them?
+Model: Why was concrete popular for postwar buildings? It was cheap, strong and moulded into any shape. Why did steel frames enable skyscrapers? They carry loads on a skeleton, so walls need not be thick.

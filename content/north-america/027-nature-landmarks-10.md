@@ -45,55 +45,63 @@ Puget Sound: Inlet around Seattle.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Ocean on the east coast, crossed by early European explorers.
+Q: Ocean on the east coast, crossed by early European explorers. Which natural wonder or landmark is this?
 A: Atlantic Ocean
 Choices: Aleutian Islands ; Golden Gate Bridge
 
 Type: short
-Q: Which nature & landmark fits this description: World's largest ocean, on the west coast.
+Q: World's largest ocean, on the west coast. Which natural wonder or landmark is this?
 A: Pacific Ocean
 Choices: Laurentian Mountains ; Gulf of Maine
 
 Type: short
-Q: Which nature & landmark fits this description: Northern ocean, increasingly ice-free in summer.
+Q: Northern ocean, increasingly ice-free in summer. Which natural wonder or landmark is this?
 A: Arctic Ocean
 Choices: Laurentian Mountains ; Death Valley
 
 Type: short
-Q: Which nature & landmark fits this description: Separates Alaska from Russia, a land bridge here let the first people reach the Americas.
+Q: Separates Alaska from Russia, a land bridge here let the first people reach the Americas. Which natural wonder or landmark is this?
 A: Bering Sea and Strait
 Choices: Gaspé Peninsula ; CN Tower
 
 Type: short
-Q: Which nature & landmark fits this description: Sea between Labrador and Greenland.
+Q: Sea between Labrador and Greenland. Which natural wonder or landmark is this?
 A: Labrador Sea
 Choices: San Francisco Bay ; Fraser River
 
 Type: short
-Q: Which nature & landmark fits this description: Gulf bordered by Nova Scotia, New Brunswick and New England.
+Q: Gulf bordered by Nova Scotia, New Brunswick and New England. Which natural wonder or landmark is this?
 A: Gulf of Maine
 Choices: Hawaiian Islands ; Arctic tundra
 
 Type: short
-Q: Which nature & landmark fits this description: Strait between PEI and New Brunswick/Nova Scotia, crossed by the Confederation Bridge.
+Q: Strait between PEI and New Brunswick/Nova Scotia, crossed by the Confederation Bridge. Which natural wonder or landmark is this?
 A: Northumberland Strait
 Choices: Pacific Ocean ; Cape Breton Island
 
 Type: short
-Q: Which nature & landmark fits this description: Strait between Vancouver Island and mainland BC.
+Q: Strait between Vancouver Island and mainland BC. Which natural wonder or landmark is this?
 A: Strait of Georgia
 Choices: Pacific Ocean ; Sierra Madre Occidental
 
 Type: short
-Q: Which nature & landmark fits this description: Large bay with the Golden Gate at its mouth.
+Q: Large bay with the Golden Gate at its mouth. Which natural wonder or landmark is this?
 A: San Francisco Bay
 Choices: Anticosti Island ; Gaspé Peninsula
 
 Type: short
-Q: Which nature & landmark fits this description: Shallow fishing grounds off Newfoundland, once among the richest in the world.
+Q: Shallow fishing grounds off Newfoundland, once among the richest in the world. Which natural wonder or landmark is this?
 A: Grand Banks
 Choices: Great Lakes ; Boreal forest (Taiga)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Atlantic Ocean, Pacific Ocean, Arctic Ocean, Beaufort Sea).
 Model: Atlantic Ocean: Ocean on the east coast, crossed by early European explorers. Pacific Ocean: World's largest ocean, on the west coast. Arctic Ocean: Northern ocean, increasingly ice-free in summer.
+
+Type: explain
+Q: Compare Atlantic Ocean and Pacific Ocean. What is each one, and what is the key difference between them?
+Model: Atlantic Ocean: Ocean on the east coast, crossed by early European explorers. Pacific Ocean: World's largest ocean, on the west coast.
+
+Type: explain
+Q: Compare Arctic Ocean and Beaufort Sea. What is each one, and what is the key difference between them?
+Model: Arctic Ocean: Northern ocean, increasingly ice-free in summer. Beaufort Sea: Arctic sea north of Yukon and Alaska.

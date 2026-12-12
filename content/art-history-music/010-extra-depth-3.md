@@ -105,3 +105,11 @@ Why: Chopin and Brahms wrote it. Calling it restrained.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Abstract, Pop art, Music eras, Bach).
 Model: What is abstract art? Art not depicting recognizable subjects. What did Pop art use? Imagery from mass media and consumer culture. What is the order of Western music eras? Medieval, Renaissance, Baroque, Classical, Romantic, then modern.
+
+Type: explain
+Q: Compare Abstract and Pop art. What is each one, and what is the key difference between them?
+Model: What is abstract art? Art not depicting recognizable subjects. What did Pop art use? Imagery from mass media and consumer culture.
+
+Type: explain
+Q: Compare Music eras and Bach. What is each one, and what is the key difference between them?
+Model: What is the order of Western music eras? Medieval, Renaissance, Baroque, Classical, Romantic, then modern. What is Bach known for? Baroque counterpoint, like the Brandenburg Concertos.

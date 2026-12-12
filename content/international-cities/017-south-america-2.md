@@ -97,3 +97,11 @@ Why: Mendoza sits near mountains and in or beside a desert, at about 32.9°S, 68
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Manaus, Buenos Aires, Córdoba, Mendoza).
 Model: Where is Manaus, and what is it best known for? Brazil. Amazon rainforest city at the meeting of the rivers. Where is Buenos Aires, and what is it best known for? Argentina. Tango, European-style boulevards and steak. Where is Córdoba, and what is it best known for? Argentina. Jesuit blocks and a major university city.
+
+Type: explain
+Q: Compare Manaus and Buenos Aires. What is each one, and what is the key difference between them?
+Model: Where is Manaus, and what is it best known for? Brazil. Amazon rainforest city at the meeting of the rivers. Where is Buenos Aires, and what is it best known for? Argentina. Tango, European-style boulevards and steak.
+
+Type: explain
+Q: Compare Córdoba and Mendoza. What is each one, and what is the key difference between them?
+Model: Where is Córdoba, and what is it best known for? Argentina. Jesuit blocks and a major university city. Where is Mendoza, and what is it best known for? Argentina. Malbec wine country under the Andes.

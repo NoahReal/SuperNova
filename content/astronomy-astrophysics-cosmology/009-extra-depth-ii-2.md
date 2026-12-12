@@ -117,3 +117,11 @@ Why: The event horizon marks the boundary. Calling it a hole in space.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dark energy, Main sequence, Stellar lifespan, Red giant).
 Model: What is dark energy? A mysterious component driving accelerating expansion. What is the main sequence? The stage when stars fuse hydrogen into helium. Which stars live longer, massive or small? Small stars, because massive ones burn fuel fast.
+
+Type: explain
+Q: Compare Dark energy and Main sequence. What is each one, and what is the key difference between them?
+Model: What is dark energy? A mysterious component driving accelerating expansion. What is the main sequence? The stage when stars fuse hydrogen into helium.
+
+Type: explain
+Q: Compare Stellar lifespan and Red giant. What is each one, and what is the key difference between them?
+Model: Which stars live longer, massive or small? Small stars, because massive ones burn fuel fast. What is a red giant? An expanded cooler star after core hydrogen runs out.

@@ -93,3 +93,11 @@ Why: It influenced revolutions. Mixing with Locke.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Augustine, Aquinas, Machiavelli, Spinoza).
 Model: What did Augustine argue about evil? Evil is the absence of good rather than a substance. What did Aquinas try to do? Reconcile Aristotle with Christian faith. What does The Prince advise? Rulers should be effective, even ruthless, to maintain power.
+
+Type: explain
+Q: Compare Augustine and Aquinas. What is each one, and what is the key difference between them?
+Model: What did Augustine argue about evil? Evil is the absence of good rather than a substance. What did Aquinas try to do? Reconcile Aristotle with Christian faith.
+
+Type: explain
+Q: Compare Machiavelli and Spinoza. What is each one, and what is the key difference between them?
+Model: What does The Prince advise? Rulers should be effective, even ruthless, to maintain power. What did Spinoza hold about God? God is identical with nature.

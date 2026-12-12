@@ -31,40 +31,48 @@ Ship of Theseus: If every plank is replaced, is it still the same ship.
 ## Questions
 
 Type: short
-Q: Which branches & concept fits this description: Ideas are judged by their practical results.
+Q: Ideas are judged by their practical results. Which branch or concept is this?
 A: Pragmatism
 Choices: Dualism ; Socratic method
 
 Type: short
-Q: Which branches & concept fits this description: Teaching through probing questions.
+Q: Teaching through probing questions. Which branch or concept is this?
 A: Socratic method
 Choices: Hard problem of consciousness ; Philosophy of mind
 
 Type: short
-Q: Which branches & concept fits this description: Truth through the clash of opposing ideas (Hegel, Marx).
+Q: Truth through the clash of opposing ideas (Hegel, Marx). Which branch or concept is this?
 A: Dialectic
 Choices: Cogito ergo sum ; Free will vs determinism
 
 Type: short
-Q: Which branches & concept fits this description: Prefer the simplest explanation.
+Q: Prefer the simplest explanation. Which branch or concept is this?
 A: Occam's razor
 Choices: Allegory of the Cave ; Political philosophy
 
 Type: short
-Q: Which branches & concept fits this description: Act only by rules you could will to be universal laws (Kant).
+Q: Act only by rules you could will to be universal laws (Kant). Which branch or concept is this?
 A: Categorical imperative
 Choices: Virtue ethics ; Occam's razor
 
 Type: short
-Q: Which branches & concept fits this description: Would you divert a trolley to kill one instead of five?
+Q: Would you divert a trolley to kill one instead of five. Which branch or concept is this?
 A: Trolley problem
 Choices: Existentialism ; Occam's razor
 
 Type: short
-Q: Which branches & concept fits this description: If every plank is replaced, is it still the same ship?
+Q: If every plank is replaced, is it still the same ship. Which branch or concept is this?
 A: Ship of Theseus
 Choices: Allegory of the Cave ; Stoicism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pragmatism, Socratic method, Dialectic, Occam's razor).
 Model: Pragmatism: Ideas are judged by their practical results. Socratic method: Teaching through probing questions. Dialectic: Truth through the clash of opposing ideas (Hegel, Marx).
+
+Type: explain
+Q: Compare Pragmatism and Socratic method. What is each one, and what is the key difference between them?
+Model: Pragmatism: Ideas are judged by their practical results. Socratic method: Teaching through probing questions.
+
+Type: explain
+Q: Compare Dialectic and Occam's razor. What is each one, and what is the key difference between them?
+Model: Dialectic: Truth through the clash of opposing ideas (Hegel, Marx). Occam's razor: Prefer the simplest explanation.

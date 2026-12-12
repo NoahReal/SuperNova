@@ -105,3 +105,11 @@ Why: Empathy feels in. Apathy is without feeling.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Root rupt, Root struct, Root scope, Root phon).
 Model: What does rupt mean? To break, as in rupture and interrupt. What does struct mean? To build, as in structure and construct. What does scope mean in Greek roots? To look at, as in telescope and microscope.
+
+Type: explain
+Q: Compare Root rupt and Root struct. What is each one, and what is the key difference between them?
+Model: What does rupt mean? To break, as in rupture and interrupt. What does struct mean? To build, as in structure and construct.
+
+Type: explain
+Q: Compare Root scope and Root phon. What is each one, and what is the key difference between them?
+Model: What does scope mean in Greek roots? To look at, as in telescope and microscope. What does phon mean? Sound, as in phone and symphony.

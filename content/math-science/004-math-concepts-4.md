@@ -33,45 +33,53 @@ Binary: Base-2 numbers (0 and 1) used by all computers.
 ## Questions
 
 Type: short
-Q: Which math concept fits this description: Updating the probability of a belief given new evidence.
+Q: Updating the probability of a belief given new evidence. Which math concept is this?
 A: Bayes' theorem
 Choices: Chaos theory ; Normal distribution
 
 Type: short
-Q: Which math concept fits this description: Vectors and matrices, core of computer graphics and AI.
+Q: Vectors and matrices, core of computer graphics and AI. Which math concept is this?
 A: Linear algebra
 Choices: Boolean logic ; Fibonacci sequence
 
 Type: short
-Q: Which math concept fits this description: Networks of nodes and edges, started by Euler's Königsberg bridges.
+Q: Networks of nodes and edges, started by Euler's Königsberg bridges. Which math concept is this?
 A: Graph theory
 Choices: Linear algebra ; Gödel's incompleteness theorems
 
 Type: short
-Q: Which math concept fits this description: Strategic decisions, prisoner's dilemma, Nash equilibrium.
+Q: Strategic decisions, prisoner's dilemma, Nash equilibrium. Which math concept is this?
 A: Game theory
 Choices: Set theory ; Calculus
 
 Type: short
-Q: Which math concept fits this description: Properties kept under stretching, a coffee mug equals a donut (one hole).
+Q: Properties kept under stretching, a coffee mug equals a donut (one hole). Which math concept is this?
 A: Topology
 Choices: Zero ; Binary
 
 Type: short
-Q: Which math concept fits this description: Self-similar shapes at every scale, like the Mandelbrot set and coastlines.
+Q: Self-similar shapes at every scale, like the Mandelbrot set and coastlines. Which math concept is this?
 A: Fractals
 Choices: Golden ratio (φ) ; Euclidean geometry
 
 Type: short
-Q: Which math concept fits this description: Tiny changes cause huge effects (the "butterfly effect").
+Q: Tiny changes cause huge effects (the "butterfly effect"). Which math concept is this?
 A: Chaos theory
 Choices: Irrational numbers ; Logarithms
 
 Type: short
-Q: Which math concept fits this description: Base-2 numbers (0 and 1) used by all computers.
+Q: Base-2 numbers (0 and 1) used by all computers. Which math concept is this?
 A: Binary
 Choices: Linear algebra ; Statistics
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bayes' theorem, Linear algebra, Graph theory, Game theory).
 Model: Bayes' theorem: Updating the probability of a belief given new evidence. Linear algebra: Vectors and matrices, core of computer graphics and AI. Graph theory: Networks of nodes and edges, started by Euler's Königsberg bridges.
+
+Type: explain
+Q: Compare Bayes' theorem and Linear algebra. What is each one, and what is the key difference between them?
+Model: Bayes' theorem: Updating the probability of a belief given new evidence. Linear algebra: Vectors and matrices, core of computer graphics and AI.
+
+Type: explain
+Q: Compare Graph theory and Game theory. What is each one, and what is the key difference between them?
+Model: Graph theory: Networks of nodes and edges, started by Euler's Königsberg bridges. Game theory: Strategic decisions, prisoner's dilemma, Nash equilibrium.

@@ -94,3 +94,11 @@ Why: Game theory basics. Assuming cooperation is rational one-shot.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Affirming the consequent, Modus ponens and tollens, Ad hominem, Decision tree).
 Model: Why is if P then Q, Q, therefore P invalid? Q could be caused by something else. What are modus ponens and tollens? If P then Q, P, so Q, If P then Q, not Q, so not P. Why is attacking the arguer a fallacy? The truth of a claim does not depend on who says it.
+
+Type: explain
+Q: Compare Affirming the consequent and Modus ponens and tollens. What is each one, and what is the key difference between them?
+Model: Why is if P then Q, Q, therefore P invalid? Q could be caused by something else. What are modus ponens and tollens? If P then Q, P, so Q, If P then Q, not Q, so not P.
+
+Type: explain
+Q: Compare Ad hominem and Decision tree. What is each one, and what is the key difference between them?
+Model: Why is attacking the arguer a fallacy? The truth of a claim does not depend on who says it. How do you use a decision tree? Multiply branch probabilities by payoffs, then choose the highest expected value.

@@ -106,3 +106,11 @@ Why: Inherent, control and detection. Business risk.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Audit purpose, Unqualified opinion, Qualified opinion, Adverse opinion).
 Model: What is the purpose of an external audit? To give an opinion on whether financials are fairly presented. What is an unqualified opinion? A clean opinion that statements are fairly presented. What is a qualified opinion? Fair except for a specific issue.
+
+Type: explain
+Q: Compare Audit purpose and Unqualified opinion. What is each one, and what is the key difference between them?
+Model: What is the purpose of an external audit? To give an opinion on whether financials are fairly presented. What is an unqualified opinion? A clean opinion that statements are fairly presented.
+
+Type: explain
+Q: Compare Qualified opinion and Adverse opinion. What is each one, and what is the key difference between them?
+Model: What is a qualified opinion? Fair except for a specific issue. What is an adverse opinion? Statements are materially misstated.

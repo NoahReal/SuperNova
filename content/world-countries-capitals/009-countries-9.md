@@ -45,55 +45,68 @@ North Korea: Blue, red and blue stripes with a white circle and red star.
 ## Questions
 
 Type: short
-Q: Which country fits this description: Least densely populated country, Ulaanbaatar is the coldest capital.
+Q: Least densely populated country, Ulaanbaatar is the coldest capital. Which country is this?
 A: Mongolia
 Choices: Marshall Islands ; China
 
 Type: short
-Q: Which country fits this description: Name means "black mountain", independent since 2006.
+Q: Name means "black mountain", independent since 2006. Which country is this?
 A: Montenegro
 Choices: Lithuania ; Bangladesh
 
 Type: short
-Q: Which country fits this description: Has Atlantic and Mediterranean coasts and the Atlas Mountains, reached the 2022 World Cup semi-finals.
+Q: Has Atlantic and Mediterranean coasts and the Atlas Mountains, reached the 2022 World Cup semi-finals. Which country is this?
 A: Morocco
 Choices: Portugal ; Azerbaijan
 
 Type: short
-Q: Which country fits this description: Formerly Burma, known for the golden pagodas of Yangon and Bagan.
+Q: Formerly Burma, known for the golden pagodas of Yangon and Bagan. Which country is this?
 A: Myanmar
 Choices: Honduras ; Guyana
 
 Type: short
-Q: Which country fits this description: Home of the Namib, possibly the world's oldest desert, and huge red dunes.
+Q: Home of the Namib, possibly the world's oldest desert, and huge red dunes. Which country is this?
 A: Namibia
 Choices: South Africa ; Panama
 
 Type: short
-Q: Which country fits this description: Only non-rectangular national flag, has eight of the world's ten highest peaks, including Everest.
+Q: Only non-rectangular national flag, has eight of the world's ten highest peaks, including Everest. Which country is this?
 A: Nepal
 Choices: Montenegro ; Egypt
 
 Type: short
-Q: Which country fits this description: About a quarter lies below sea level, protected by dikes.
+Q: About a quarter lies below sea level, protected by dikes. Which country is this?
 A: Netherlands
 Choices: Tonga ; Sri Lanka
 
 Type: short
-Q: Which country fits this description: Two main islands, first country to give women the vote (1893).
+Q: Two main islands, first country to give women the vote (1893). Which country is this?
 A: New Zealand
 Choices: Djibouti ; Chad
 
 Type: short
-Q: Which country fits this description: Mostly Sahara, with one of the world's fastest-growing populations.
+Q: Mostly Sahara, with one of the world's fastest-growing populations. Which country is this?
 A: Niger
 Choices: Oman ; Panama
 
 Type: short
-Q: Which country fits this description: Africa's most populous country and a top oil producer, Lagos is one of Africa's biggest cities.
+Q: Africa's most populous country and a top oil producer, Lagos is one of Africa's biggest cities. Which country is this?
 A: Nigeria
 Choices: Vanuatu ; Algeria
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mongolia, Montenegro, Morocco, Mozambique).
 Model: Mongolia: Least densely populated country, Ulaanbaatar is the coldest capital. Montenegro: Name means "black mountain", independent since 2006. Morocco: Has Atlantic and Mediterranean coasts and the Atlas Mountains, reached the 2022 World Cup semi-finals.
+
+Type: explain
+Q: Compare Mongolia and Montenegro. What is each one, and what is the key difference between them?
+Model: Mongolia: Least densely populated country, Ulaanbaatar is the coldest capital. Montenegro: Name means "black mountain", independent since 2006.
+
+Type: explain
+Q: Compare Morocco and Mozambique. What is each one, and what is the key difference between them?
+Model: Morocco: Has Atlantic and Mediterranean coasts and the Atlas Mountains, reached the 2022 World Cup semi-finals. Mozambique: Green, black and yellow stripes with a red triangle showing an AK-47 and hoe.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: New Zealand ; Montenegro ; Morocco
+Why: New Zealand: 1893. Montenegro: 2006. Morocco: 2022.

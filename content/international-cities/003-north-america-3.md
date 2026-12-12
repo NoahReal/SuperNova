@@ -116,3 +116,11 @@ Why: Denver sits near mountains, at about 39.7°N, 105°W. Place it on the map b
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Atlanta, Philadelphia, New Orleans, Las Vegas).
 Model: Where is Atlanta, and what is it best known for? United States. Civil rights history, Coca-Cola, CNN and a mega airport hub. Where is Philadelphia, and what is it best known for? United States. Independence Hall and the Liberty Bell. Where is New Orleans, and what is it best known for? United States. Jazz, Mardi Gras and the French Quarter near the Mississippi mouth.
+
+Type: explain
+Q: Compare Atlanta and Philadelphia. What is each one, and what is the key difference between them?
+Model: Where is Atlanta, and what is it best known for? United States. Civil rights history, Coca-Cola, CNN and a mega airport hub. Where is Philadelphia, and what is it best known for? United States. Independence Hall and the Liberty Bell.
+
+Type: explain
+Q: Compare New Orleans and Las Vegas. What is each one, and what is the key difference between them?
+Model: Where is New Orleans, and what is it best known for? United States. Jazz, Mardi Gras and the French Quarter near the Mississippi mouth. Where is Las Vegas, and what is it best known for? United States. Casinos and entertainment in the Mojave Desert.

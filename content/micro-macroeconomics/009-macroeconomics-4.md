@@ -117,3 +117,11 @@ Why: Annual borrowing adds to the debt stock. Debt relative to GDP matters more 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Central bank tools, Money creation, Interest rates and bonds, Phillips curve).
 Model: What tools does a central bank use? Policy interest rate, open market operations, reserve requirements and balance sheet purchases. How do banks create money? By lending out deposits, which become new deposits elsewhere in the system. Why do bond prices fall when interest rates rise? New bonds pay more, so older lower-coupon bonds must sell at a discount.
+
+Type: explain
+Q: Compare Central bank tools and Money creation. What is each one, and what is the key difference between them?
+Model: What tools does a central bank use? Policy interest rate, open market operations, reserve requirements and balance sheet purchases. How do banks create money? By lending out deposits, which become new deposits elsewhere in the system.
+
+Type: explain
+Q: Compare Interest rates and bonds and Phillips curve. What is each one, and what is the key difference between them?
+Model: Why do bond prices fall when interest rates rise? New bonds pay more, so older lower-coupon bonds must sell at a discount. What does the Phillips curve describe? A short-run trade-off between inflation and unemployment.

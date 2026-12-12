@@ -119,3 +119,11 @@ Why: They form molecules. Calling them all gases.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Electron shells, Valence electrons, Periodic groups, Noble gases).
 Model: How do electrons fill shells? Lower energy shells fill first. Why do valence electrons matter? They determine bonding behaviour. What do elements in the same group share? Similar chemical properties from the same valence count.
+
+Type: explain
+Q: Compare Electron shells and Valence electrons. What is each one, and what is the key difference between them?
+Model: How do electrons fill shells? Lower energy shells fill first. Why do valence electrons matter? They determine bonding behaviour.
+
+Type: explain
+Q: Compare Periodic groups and Noble gases. What is each one, and what is the key difference between them?
+Model: What do elements in the same group share? Similar chemical properties from the same valence count. Why are noble gases unreactive? Their valence shells are full.

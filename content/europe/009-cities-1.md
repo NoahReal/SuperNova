@@ -32,40 +32,48 @@ Vienna: Imperial capital of music and coffee houses.
 ## Questions
 
 Type: short
-Q: Which city fits this description: UK capital and global financial centre on the Thames.
+Q: UK capital and global financial centre on the Thames. Which city is this?
 A: London
 Choices: Dublin ; Luxembourg City
 
 Type: short
-Q: Which city fits this description: "City of Light," with the Eiffel Tower and Louvre.
+Q: "City of Light," with the Eiffel Tower and Louvre. Which city is this?
 A: Paris
 Choices: Bucharest ; Moscow
 
 Type: short
-Q: Which city fits this description: Spain's capital and home of the Prado museum.
+Q: Spain's capital and home of the Prado museum. Which city is this?
 A: Madrid
 Choices: Porto ; Kyiv
 
 Type: short
-Q: Which city fits this description: "Eternal City" of the Colosseum and Vatican.
+Q: "Eternal City" of the Colosseum and Vatican. Which city is this?
 A: Rome
 Choices: Frankfurt ; Vilnius
 
 Type: short
-Q: Which city fits this description: Canal city known for bikes and the Anne Frank House.
+Q: Canal city known for bikes and the Anne Frank House. Which city is this?
 A: Amsterdam
 Choices: Geneva ; Madrid
 
 Type: short
-Q: Which city fits this description: Home of the EU institutions and NATO headquarters.
+Q: Home of the EU institutions and NATO headquarters. Which city is this?
 A: Brussels
 Choices: Dublin ; Moscow
 
 Type: short
-Q: Which city fits this description: Imperial capital of music and coffee houses.
+Q: Imperial capital of music and coffee houses. Which city is this?
 A: Vienna
 Choices: Tallinn ; Warsaw
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (London, Paris, Berlin, Madrid).
 Model: London: UK capital and global financial centre on the Thames. Paris: "City of Light," with the Eiffel Tower and Louvre. Berlin: German capital, once divided by the Berlin Wall.
+
+Type: explain
+Q: Compare London and Paris. What is each one, and what is the key difference between them?
+Model: London: UK capital and global financial centre on the Thames. Paris: "City of Light," with the Eiffel Tower and Louvre.
+
+Type: explain
+Q: Compare Berlin and Madrid. What is each one, and what is the key difference between them?
+Model: Berlin: German capital, once divided by the Berlin Wall. Madrid: Spain's capital and home of the Prado museum.

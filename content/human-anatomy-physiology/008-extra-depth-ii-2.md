@@ -117,3 +117,11 @@ Why: Pepsin. Fat.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Red cells, White cells, Platelets, Lungs).
 Model: What do red blood cells carry? Oxygen using hemoglobin. What do white blood cells do? Defend against infection. What are platelets for? Blood clotting.
+
+Type: explain
+Q: Compare Red cells and White cells. What is each one, and what is the key difference between them?
+Model: What do red blood cells carry? Oxygen using hemoglobin. What do white blood cells do? Defend against infection.
+
+Type: explain
+Q: Compare Platelets and Lungs. What is each one, and what is the key difference between them?
+Model: What are platelets for? Blood clotting. Where does gas exchange occur in lungs? Alveoli.

@@ -94,3 +94,11 @@ Why: Growing perpetuity underlies stock valuation. Applying it when the first pa
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NPV rule, IRR, WACC, Diversification).
 Model: When should a firm accept a project using NPV? When NPV is positive: discounted inflows exceed the cost, creating value. What does IRR represent? The discount rate that makes NPV zero. What is WACC and why use after-tax debt cost? The blended cost of debt and equity financing, interest is tax-deductible, so debt costs less after tax.
+
+Type: explain
+Q: Compare NPV rule and IRR. What is each one, and what is the key difference between them?
+Model: When should a firm accept a project using NPV? When NPV is positive: discounted inflows exceed the cost, creating value. What does IRR represent? The discount rate that makes NPV zero.
+
+Type: explain
+Q: Compare WACC and Diversification. What is each one, and what is the key difference between them?
+Model: What is WACC and why use after-tax debt cost? The blended cost of debt and equity financing, interest is tax-deductible, so debt costs less after tax. What type of risk does diversification remove? Firm-specific (unsystematic) risk, not market (systematic) risk.

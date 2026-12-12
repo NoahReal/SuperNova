@@ -118,3 +118,11 @@ Why: It ended the first Persian invasion. Dating it to 480 BC.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sun Tzu, Clausewitz, Fog of war, Friction).
 Model: What is Sun Tzu's central idea? Win without fighting where possible. What did Clausewitz say war is? A continuation of politics by other means. What is the fog of war? Uncertainty in military operations.
+
+Type: explain
+Q: Compare Sun Tzu and Clausewitz. What is each one, and what is the key difference between them?
+Model: What is Sun Tzu's central idea? Win without fighting where possible. What did Clausewitz say war is? A continuation of politics by other means.
+
+Type: explain
+Q: Compare Fog of war and Friction. What is each one, and what is the key difference between them?
+Model: What is the fog of war? Uncertainty in military operations. What is friction in Clausewitz's sense? The many small difficulties that make simple things hard in war.

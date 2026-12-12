@@ -82,3 +82,11 @@ Why: Specialising in tasks lowers costs and speeds innovation. Complex chains ar
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Comparative advantage, Tariffs, Infant industry, Dumping and anti-dumping).
 Model: Why do countries trade even if one is better at everything? Each gains by specialising in what it makes at lower opportunity cost. Who really pays a tariff? Importers pay the duty, and costs are shared among consumers, domestic firms and exporters depending on elasticity. What is the infant-industry argument? Temporary protection lets young industries scale up before facing competition.
+
+Type: explain
+Q: Compare Comparative advantage and Tariffs. What is each one, and what is the key difference between them?
+Model: Why do countries trade even if one is better at everything? Each gains by specialising in what it makes at lower opportunity cost. Who really pays a tariff? Importers pay the duty, and costs are shared among consumers, domestic firms and exporters depending on elasticity.
+
+Type: explain
+Q: Compare Infant industry and Dumping and anti-dumping. What is each one, and what is the key difference between them?
+Model: What is the infant-industry argument? Temporary protection lets young industries scale up before facing competition. What is dumping? Selling abroad below cost or home price, which can drive out rivals.

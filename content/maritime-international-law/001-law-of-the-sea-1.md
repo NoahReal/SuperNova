@@ -82,3 +82,11 @@ Why: Under UNCLOS, rocks that cannot sustain habitation have no EEZ, but feature
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Territorial sea, EEZ, Freedom of navigation, Straits transit passage).
 Model: How far does a coastal state's territorial sea extend? Twelve nautical miles from the baseline, under UNCLOS. What is an Exclusive Economic Zone? A zone up to 200 nautical miles from the coast where the state controls resources. Why do naval powers conduct freedom of navigation operations? They assert rights of passage against excessive claims.
+
+Type: explain
+Q: Compare Territorial sea and EEZ. What is each one, and what is the key difference between them?
+Model: How far does a coastal state's territorial sea extend? Twelve nautical miles from the baseline, under UNCLOS. What is an Exclusive Economic Zone? A zone up to 200 nautical miles from the coast where the state controls resources.
+
+Type: explain
+Q: Compare Freedom of navigation and Straits transit passage. What is each one, and what is the key difference between them?
+Model: Why do naval powers conduct freedom of navigation operations? They assert rights of passage against excessive claims. What is transit passage? A right to pass through international straits, including submerged and overflight.

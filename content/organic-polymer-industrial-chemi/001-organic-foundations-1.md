@@ -82,3 +82,11 @@ Why: Rate depends on both reactants. Bulky substrates block it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Functional groups, Alkane naming, Isomers, Chirality).
 Model: Why do functional groups matter? They determine how an organic molecule reacts. What does the prefix in alkane names show? The number of carbons: meth 1, eth 2, prop 3, but 4. What are structural isomers? Molecules with the same formula but different connectivity.
+
+Type: explain
+Q: Compare Functional groups and Alkane naming. What is each one, and what is the key difference between them?
+Model: Why do functional groups matter? They determine how an organic molecule reacts. What does the prefix in alkane names show? The number of carbons: meth 1, eth 2, prop 3, but 4.
+
+Type: explain
+Q: Compare Isomers and Chirality. What is each one, and what is the key difference between them?
+Model: What are structural isomers? Molecules with the same formula but different connectivity. What makes a molecule chiral? A carbon with four different groups produces non-superimposable mirror images.

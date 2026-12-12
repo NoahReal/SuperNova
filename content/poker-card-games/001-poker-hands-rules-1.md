@@ -94,3 +94,11 @@ Why: Sequence matters, not suit, wraparound straights like Q-K-A-2-3 do not coun
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Royal flush, Straight flush, Four of a kind, Full house).
 Model: What is the best hand in poker? A royal flush: A-K-Q-J-10 all of the same suit. What beats four of a kind in poker? A straight flush: five consecutive cards of the same suit. How rare and strong is four of a kind? Four cards of the same rank, about 1 in 4,165 five-card hands.
+
+Type: explain
+Q: Compare Royal flush and Straight flush. What is each one, and what is the key difference between them?
+Model: What is the best hand in poker? A royal flush: A-K-Q-J-10 all of the same suit. What beats four of a kind in poker? A straight flush: five consecutive cards of the same suit.
+
+Type: explain
+Q: Compare Four of a kind and Full house. What is each one, and what is the key difference between them?
+Model: How rare and strong is four of a kind? Four cards of the same rank, about 1 in 4,165 five-card hands. How is a full house ranked against another full house? Three of a kind plus a pair, the higher three of a kind wins.

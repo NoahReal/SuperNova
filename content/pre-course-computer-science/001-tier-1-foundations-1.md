@@ -82,3 +82,11 @@ Why: Abstraction and decomposition. Duplicating code instead.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Algorithm, Variables and types, Binary, Loops and conditionals).
 Model: What is an algorithm? A finite, step-by-step procedure that solves a problem. Why do data types matter? They determine what values a variable can hold and what operations are valid. Why do computers use binary? Two-state circuits are reliable and simple to build.
+
+Type: explain
+Q: Compare Algorithm and Variables and types. What is each one, and what is the key difference between them?
+Model: What is an algorithm? A finite, step-by-step procedure that solves a problem. Why do data types matter? They determine what values a variable can hold and what operations are valid.
+
+Type: explain
+Q: Compare Binary and Loops and conditionals. What is each one, and what is the key difference between them?
+Model: Why do computers use binary? Two-state circuits are reliable and simple to build. What do loops and conditionals do? Loops repeat code and conditionals choose between paths.

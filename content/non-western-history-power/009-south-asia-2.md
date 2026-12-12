@@ -69,3 +69,11 @@ Why: Light cavalry and forts let them raid and tax rather than hold land. Defeat
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (East India Company rule, Partition of 1947, Green Revolution India, Maratha Empire).
 Model: How did a trading company come to rule much of India? After Plassey (1757) and Buxar (1764) it took Bengal's revenue rights and built a private army. What happened at Partition in 1947? British India split into India and Pakistan, with mass migration and violence killing up to about a million people. How did the Green Revolution change India? High-yield wheat and rice, irrigation and fertilizer from the 1960s ended recurring famine and made India self-sufficient in grain.
+
+Type: explain
+Q: Compare East India Company rule and Partition of 1947. What is each one, and what is the key difference between them?
+Model: How did a trading company come to rule much of India? After Plassey (1757) and Buxar (1764) it took Bengal's revenue rights and built a private army. What happened at Partition in 1947? British India split into India and Pakistan, with mass migration and violence killing up to about a million people.
+
+Type: explain
+Q: Compare Green Revolution India and Maratha Empire. What is each one, and what is the key difference between them?
+Model: How did the Green Revolution change India? High-yield wheat and rice, irrigation and fertilizer from the 1960s ended recurring famine and made India self-sufficient in grain. Who were the Marathas? A Hindu power led first by Shivaji that challenged the Mughals and controlled much of India by the 1700s.

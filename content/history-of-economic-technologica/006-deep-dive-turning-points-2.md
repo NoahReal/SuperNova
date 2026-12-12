@@ -105,3 +105,11 @@ Why: Global labour supply surged. Transitions caused hardship.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mass consumption, Keynesian economics, Marshall Plan, Green Revolution).
 Model: How did mass production create a consumer society? Cheaper goods and rising wages let ordinary people buy more. What did Keynes argue in the Great Depression? Governments should spend to lift demand in downturns. What was the Marshall Plan? US aid that helped rebuild Western Europe after World War II.
+
+Type: explain
+Q: Compare Mass consumption and Keynesian economics. What is each one, and what is the key difference between them?
+Model: How did mass production create a consumer society? Cheaper goods and rising wages let ordinary people buy more. What did Keynes argue in the Great Depression? Governments should spend to lift demand in downturns.
+
+Type: explain
+Q: Compare Marshall Plan and Green Revolution. What is each one, and what is the key difference between them?
+Model: What was the Marshall Plan? US aid that helped rebuild Western Europe after World War II. What was the Green Revolution? New crop varieties and fertiliser raised yields from the 1960s.

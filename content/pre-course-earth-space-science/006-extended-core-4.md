@@ -119,3 +119,11 @@ Why: It shows their life stage. Sorting by size alone.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gas giants, Sun, Moon phases, Eclipses).
 Model: Which planets are gas giants? Jupiter and Saturn, with Uranus and Neptune as ice giants. What powers the Sun? Nuclear fusion of hydrogen into helium in its core. What causes Moon phases? The changing angle from which we see its sunlit half.
+
+Type: explain
+Q: Compare Gas giants and Sun. What is each one, and what is the key difference between them?
+Model: Which planets are gas giants? Jupiter and Saturn, with Uranus and Neptune as ice giants. What powers the Sun? Nuclear fusion of hydrogen into helium in its core.
+
+Type: explain
+Q: Compare Moon phases and Eclipses. What is each one, and what is the key difference between them?
+Model: What causes Moon phases? The changing angle from which we see its sunlit half. What is a solar eclipse? The Moon passes between the Sun and Earth, blocking sunlight.

@@ -118,3 +118,11 @@ Why: Pyrrho started the tradition. Hard to live by consistently.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Socratic method, Plato's cave, Forms, Aristotle's virtue ethics).
 Model: What is the Socratic method? Probing a claim through questions to expose assumptions and contradictions. What does Plato's allegory of the cave suggest? Ordinary perception shows only shadows of reality, philosophers can turn toward truth. What are Plato's Forms? Perfect, unchanging ideals that physical things imitate.
+
+Type: explain
+Q: Compare Socratic method and Plato's cave. What is each one, and what is the key difference between them?
+Model: What is the Socratic method? Probing a claim through questions to expose assumptions and contradictions. What does Plato's allegory of the cave suggest? Ordinary perception shows only shadows of reality, philosophers can turn toward truth.
+
+Type: explain
+Q: Compare Forms and Aristotle's virtue ethics. What is each one, and what is the key difference between them?
+Model: What are Plato's Forms? Perfect, unchanging ideals that physical things imitate. How does Aristotle define virtue? A habit of choosing the mean between extremes.

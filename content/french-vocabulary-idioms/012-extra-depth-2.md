@@ -112,3 +112,11 @@ Why: Used in restaurants. Asking for the check in English.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Comment allez-vous, Excusez-moi, Je ne comprends pas, Parlez-vous anglais).
 Model: How do you ask how are you formally? Comment allez-vous? How do you say excuse me in French? Excusez-moi. How do you say I do not understand? Je ne comprends pas.
+
+Type: explain
+Q: Compare Comment allez-vous and Excusez-moi. What is each one, and what is the key difference between them?
+Model: How do you ask how are you formally? Comment allez-vous? How do you say excuse me in French? Excusez-moi.
+
+Type: explain
+Q: Compare Je ne comprends pas and Parlez-vous anglais. What is each one, and what is the key difference between them?
+Model: How do you say I do not understand? Je ne comprends pas. How do you ask if someone speaks English? Parlez-vous anglais?

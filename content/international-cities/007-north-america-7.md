@@ -122,3 +122,11 @@ Why: St. John's sits on a coast, as a major port and in a cold climate, at about
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Winnipeg, Halifax, Quebec City, Charlottetown).
 Model: Winnipeg, Canada.: Cold prairie crossroads at the Forks where two rivers meet. Where is Halifax, and what is it best known for? Canada. Atlantic port with a hilltop citadel and a famous harbour. Where is Quebec City, and what is it best known for? Canada. Walled old town above the St. Lawrence River and the Château Frontenac.
+
+Type: explain
+Q: Compare Winnipeg and Halifax. What is each one, and what is the key difference between them?
+Model: Winnipeg, Canada.: Cold prairie crossroads at the Forks where two rivers meet. Where is Halifax, and what is it best known for? Canada. Atlantic port with a hilltop citadel and a famous harbour.
+
+Type: explain
+Q: Compare Quebec City and Charlottetown. What is each one, and what is the key difference between them?
+Model: Where is Quebec City, and what is it best known for? Canada. Walled old town above the St. Lawrence River and the Château Frontenac. Where is Charlottetown, and what is it best known for? Canada. Birthplace of Confederation, the capital of Prince Edward Island.

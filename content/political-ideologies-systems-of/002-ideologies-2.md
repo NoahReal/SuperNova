@@ -80,3 +80,11 @@ Why: It appears on both left and right. It can erode institutions and minority p
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Libertarianism (deep dive), Fascism (deep dive), Anarchism (deep dive), Nationalism (deep dive)).
 Model: What do libertarians prioritize? Individual liberty and minimal government. What marks fascism? Authoritarian ultranationalism, a dictator, suppression of opposition and glorified violence. What do anarchists argue? That rule by the state is unnecessary and harmful, favouring voluntary cooperation.
+
+Type: explain
+Q: Compare Libertarianism (deep dive) and Fascism (deep dive). What is each one, and what is the key difference between them?
+Model: What do libertarians prioritize? Individual liberty and minimal government. What marks fascism? Authoritarian ultranationalism, a dictator, suppression of opposition and glorified violence.
+
+Type: explain
+Q: Compare Anarchism (deep dive) and Nationalism (deep dive). What is each one, and what is the key difference between them?
+Model: What do anarchists argue? That rule by the state is unnecessary and harmful, favouring voluntary cooperation. What is nationalism? Loyalty to a nation and the belief it deserves self-rule.

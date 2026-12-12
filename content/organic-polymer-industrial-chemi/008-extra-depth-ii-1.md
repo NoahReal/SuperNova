@@ -106,3 +106,11 @@ Why: Ethanol. Carbonyl.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hydrocarbon, Alkane, Alkene, Alkyne).
 Model: What is a hydrocarbon? A compound of hydrogen and carbon only. What defines alkanes? Saturated hydrocarbons with single bonds. What defines alkenes? Hydrocarbons with a carbon double bond.
+
+Type: explain
+Q: Compare Hydrocarbon and Alkane. What is each one, and what is the key difference between them?
+Model: What is a hydrocarbon? A compound of hydrogen and carbon only. What defines alkanes? Saturated hydrocarbons with single bonds.
+
+Type: explain
+Q: Compare Alkene and Alkyne. What is each one, and what is the key difference between them?
+Model: What defines alkenes? Hydrocarbons with a carbon double bond. What defines alkynes? Hydrocarbons with a triple bond.

@@ -106,3 +106,11 @@ Why: Large volume makes returns predictable. Regulation and high licensing costs
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Franchise vs management, Leverage in real estate, REIT, Zoning).
 Model: How do hotel brands make money? Mostly by fees from owners under franchise or management contracts, not by owning hotels. Why do investors use leverage? Debt amplifies returns on equity when property income exceeds interest. What is a REIT? A company owning income-producing property that must distribute most of its income to shareholders.
+
+Type: explain
+Q: Compare Franchise vs management and Leverage in real estate. What is each one, and what is the key difference between them?
+Model: How do hotel brands make money? Mostly by fees from owners under franchise or management contracts, not by owning hotels. Why do investors use leverage? Debt amplifies returns on equity when property income exceeds interest.
+
+Type: explain
+Q: Compare REIT and Zoning. What is each one, and what is the key difference between them?
+Model: What is a REIT? A company owning income-producing property that must distribute most of its income to shareholders. How does zoning affect housing costs? Restricting density limits supply, raising prices in high-demand cities.

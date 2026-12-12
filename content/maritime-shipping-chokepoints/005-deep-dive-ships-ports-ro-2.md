@@ -104,3 +104,11 @@ Why: Alliances raise capacity use. Regulators watch for collusion.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (LNG shipping, Seafarer conditions, Piracy hotspots, Marine insurance).
 Model: Why is LNG shipping special? Gas is cooled to minus 162 C to cut its volume by about 600 times. Why are seafarers vulnerable? Long contracts at sea and registry under flags with weak enforcement. Where are modern piracy risks highest? Off Somalia, the Gulf of Guinea and parts of Southeast Asia.
+
+Type: explain
+Q: Compare LNG shipping and Seafarer conditions. What is each one, and what is the key difference between them?
+Model: Why is LNG shipping special? Gas is cooled to minus 162 C to cut its volume by about 600 times. Why are seafarers vulnerable? Long contracts at sea and registry under flags with weak enforcement.
+
+Type: explain
+Q: Compare Piracy hotspots and Marine insurance. What is each one, and what is the key difference between them?
+Model: Where are modern piracy risks highest? Off Somalia, the Gulf of Guinea and parts of Southeast Asia. How does war risk insurance affect shipping? Premiums spike in conflict zones and some routes become uneconomic.

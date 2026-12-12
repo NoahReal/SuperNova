@@ -83,55 +83,63 @@ Abdukodir Khusanov: Uzbek centre-back who joined Man City in 2025.
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Portuguese left-back at PSG known for pace and defensive skill.
+Q: Portuguese left-back at PSG known for pace and defensive skill. Which player or legend is this?
 A: Nuno Mendes
 Choices: Gabriel Magalhães ; Gerd Müller
 
 Type: short
-Q: Which players & legend fits this description: Spanish left-back known for his curly hair and grit, a Euro 2024 winner.
+Q: Spanish left-back known for his curly hair and grit, a Euro 2024 winner. Which player or legend is this?
 A: Marc Cucurella
 Choices: Kaká ; Yoane Wissa
 
 Type: short
-Q: Which players & legend fits this description: Croatian defender who became the most expensive defender ever when joining Man City.
+Q: Croatian defender who became the most expensive defender ever when joining Man City. Which player or legend is this?
 A: Joško Gvardiol
 Choices: Kevin De Bruyne ; Alexander Isak
 
 Type: short
-Q: Which players & legend fits this description: French defender at Barcelona, usually a right-back.
+Q: French defender at Barcelona, usually a right-back. Which player or legend is this?
 A: Jules Koundé
 Choices: Romelu Lukaku ; Paolo Maldini
 
 Type: short
-Q: Which players & legend fits this description: Canadian left-back with explosive speed, a Champions League winner with Bayern Munich and Canada's captain.
+Q: Canadian left-back with explosive speed, a Champions League winner with Bayern Munich and Canada's captain. Which player or legend is this?
 A: Alphonso Davies
 Choices: Franck Ribéry ; Marcus Thuram
 
 Type: short
-Q: Which players & legend fits this description: Spanish left-back from Barcelona's academy.
+Q: Spanish left-back from Barcelona's academy. Which player or legend is this?
 A: Alejandro Balde
 Choices: Mariona Caldentey ; Warren Zaïre-Emery
 
 Type: short
-Q: Which players & legend fits this description: French attacking left-back who starred at AC Milan before moving to Saudi Arabia.
+Q: French attacking left-back who starred at AC Milan before moving to Saudi Arabia. Which player or legend is this?
 A: Theo Hernández
 Choices: Javier Zanetti ; Emiliano Martínez
 
 Type: short
-Q: Which players & legend fits this description: Arsenal academy left-back who broke through as a teenager and scored on his England debut.
+Q: Arsenal academy left-back who broke through as a teenager and scored on his England debut. Which player or legend is this?
 A: Myles Lewis-Skelly
 Choices: Andy Robertson ; Luis Suárez
 
 Type: short
-Q: Which players & legend fits this description: Dutch wing-back with speed who starred for Leverkusen and joined Liverpool.
+Q: Dutch wing-back with speed who starred for Leverkusen and joined Liverpool. Which player or legend is this?
 A: Jeremie Frimpong
 Choices: Emma Hayes ; Sergio Agüero
 
 Type: short
-Q: Which players & legend fits this description: English ball-playing centre-back at Man City.
+Q: English ball-playing centre-back at Man City. Which player or legend is this?
 A: John Stones
 Choices: Claude Makélélé ; Gianluigi Donnarumma
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nuno Mendes, Trent Alexander-Arnold, Pau Cubarsí, Marc Cucurella).
 Model: Nuno Mendes: Portuguese left-back at PSG known for pace and defensive skill. Trent Alexander-Arnold: English right-back with elite passing who left boyhood club Liverpool for Real Madrid in 2025. Pau Cubarsí: Teenage Barcelona centre-back with exceptional passing and composure.
+
+Type: explain
+Q: Compare Nuno Mendes and Trent Alexander-Arnold. What is each one, and what is the key difference between them?
+Model: Nuno Mendes: Portuguese left-back at PSG known for pace and defensive skill. Trent Alexander-Arnold: English right-back with elite passing who left boyhood club Liverpool for Real Madrid in 2025.
+
+Type: explain
+Q: Compare Pau Cubarsí and Marc Cucurella. What is each one, and what is the key difference between them?
+Model: Pau Cubarsí: Teenage Barcelona centre-back with exceptional passing and composure. Marc Cucurella: Spanish left-back known for his curly hair and grit, a Euro 2024 winner.

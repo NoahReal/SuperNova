@@ -94,3 +94,11 @@ Why: Florey and Chain made it usable. Resistance followed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Printing press, Steam engine, Electricity, Telephone).
 Model: Why was the printing press revolutionary? Movable type made books cheap and spread ideas fast. What did the steam engine enable? Mechanised factories, railways and ships. Who showed the link between electricity and magnetism? Faraday and Maxwell.
+
+Type: explain
+Q: Compare Printing press and Steam engine. What is each one, and what is the key difference between them?
+Model: Why was the printing press revolutionary? Movable type made books cheap and spread ideas fast. What did the steam engine enable? Mechanised factories, railways and ships.
+
+Type: explain
+Q: Compare Electricity and Telephone. What is each one, and what is the key difference between them?
+Model: Who showed the link between electricity and magnetism? Faraday and Maxwell. Who patented the telephone? Alexander Graham Bell in 1876.

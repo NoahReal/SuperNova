@@ -119,3 +119,11 @@ Why: Mass measures it. Equating it with weight.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Physics, SI units, Speed, Velocity).
 Model: What does physics study? Matter, energy, motion and forces. What are SI base units for length, mass and time? Metre, kilogram and second. How is speed calculated? Distance divided by time.
+
+Type: explain
+Q: Compare Physics and SI units. What is each one, and what is the key difference between them?
+Model: What does physics study? Matter, energy, motion and forces. What are SI base units for length, mass and time? Metre, kilogram and second.
+
+Type: explain
+Q: Compare Speed and Velocity. What is each one, and what is the key difference between them?
+Model: How is speed calculated? Distance divided by time. How does velocity differ from speed? Velocity includes direction.

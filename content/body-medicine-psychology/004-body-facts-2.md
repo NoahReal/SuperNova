@@ -31,30 +31,38 @@ Sleep: Adults need about 7–9 hours; REM sleep is when most dreaming happens.
 ## Questions
 
 Type: short
-Q: Which body fact fits this description: About the size of a fist, four chambers (two atria, two ventricles).
+Q: About the size of a fist, four chambers (two atria, two ventricles). Which body fact is this?
 A: Heart
 Choices: Cells ; Brain energy
 
 Type: short
-Q: Which body fact fits this description: Largest internal organ, can regenerate.
+Q: Largest internal organ, can regenerate. Which body fact is this?
 A: Liver
 Choices: Macronutrients ; Stomach acid
 
 Type: short
-Q: Which body fact fits this description: Hydrochloric acid with pH 1–3.
+Q: Hydrochloric acid with pH 1–3. Which body fact is this?
 A: Stomach acid
 Choices: Macronutrients ; Vitamins
 
 Type: short
-Q: Which body fact fits this description: A (vision), B (energy), C (immunity, scurvy), D (bones, from sunlight), K (clotting).
+Q: A (vision), B (energy), C (immunity, scurvy), D (bones, from sunlight), K (clotting). Which body fact is this?
 A: Vitamins
 Choices: Water ; Heart
 
 Type: short
-Q: Which body fact fits this description: Carbohydrates, proteins and fats.
+Q: Carbohydrates, proteins and fats. Which body fact is this?
 A: Macronutrients
 Choices: DNA length ; Vitamins
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Water, Heart, Liver, Stomach acid).
 Model: Water: The body is about 60% water. Heart: About the size of a fist, four chambers (two atria, two ventricles). Liver: Largest internal organ, can regenerate.
+
+Type: explain
+Q: Compare Water and Heart. What is each one, and what is the key difference between them?
+Model: Water: The body is about 60% water. Heart: About the size of a fist, four chambers (two atria, two ventricles).
+
+Type: explain
+Q: Compare Liver and Stomach acid. What is each one, and what is the key difference between them?
+Model: Liver: Largest internal organ, can regenerate. Stomach acid: Hydrochloric acid with pH 1–3.

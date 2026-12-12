@@ -30,40 +30,48 @@ Callback: Referencing an earlier joke later for a bigger laugh.
 ## Questions
 
 Type: short
-Q: Which why things are funny fits this description: We laugh when expectations are violated in a surprising but harmless way, the most widely accepted theory.
+Q: We laugh when expectations are violated in a surprising but harmless way, the most widely accepted theory. Which why thing are funny is this?
 A: Incongruity theory
 Choices: Tight five ; Setup and punchline
 
 Type: short
-Q: Which why things are funny fits this description: Laughter at others' misfortune or foolishness (Plato, Hobbes).
+Q: Laughter at others' misfortune or foolishness (Plato, Hobbes). Which why thing are funny is this?
 A: Superiority theory
 Choices: Self-deprecation ; Straight man and comic
 
 Type: short
-Q: Which why things are funny fits this description: Laughter releases nervous tension (Freud).
+Q: Laughter releases nervous tension (Freud). Which why thing are funny is this?
 A: Relief theory
 Choices: Slapstick ; Crowd work
 
 Type: short
-Q: Which why things are funny fits this description: Something is funny when it's a violation that also feels okay (McGraw and Warren).
+Q: Something is funny when it's a violation that also feels okay (McGraw and Warren). Which why thing are funny is this?
 A: Benign violation theory
 Choices: Parody ; Superiority theory
 
 Type: short
-Q: Which why things are funny fits this description: The setup creates an expectation, the punchline flips it.
+Q: The setup creates an expectation, the punchline flips it. Which why thing are funny is this?
 A: Setup and punchline
 Choices: Satire ; Dark comedy
 
 Type: short
-Q: Which why things are funny fits this description: Two normal items set a pattern, the third breaks it.
+Q: Two normal items set a pattern, the third breaks it. Which why thing are funny is this?
 A: Rule of three
 Choices: Wordplay and puns ; Observational comedy
 
 Type: short
-Q: Which why things are funny fits this description: Referencing an earlier joke later for a bigger laugh.
+Q: Referencing an earlier joke later for a bigger laugh. Which why thing are funny is this?
 A: Callback
 Choices: Parody ; Deadpan
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Incongruity theory, Superiority theory, Relief theory, Benign violation theory).
 Model: Incongruity theory: We laugh when expectations are violated in a surprising but harmless way, the most widely accepted theory. Superiority theory: Laughter at others' misfortune or foolishness (Plato, Hobbes). Relief theory: Laughter releases nervous tension (Freud).
+
+Type: explain
+Q: Compare Incongruity theory and Superiority theory. What is each one, and what is the key difference between them?
+Model: Incongruity theory: We laugh when expectations are violated in a surprising but harmless way, the most widely accepted theory. Superiority theory: Laughter at others' misfortune or foolishness (Plato, Hobbes).
+
+Type: explain
+Q: Compare Relief theory and Benign violation theory. What is each one, and what is the key difference between them?
+Model: Relief theory: Laughter releases nervous tension (Freud). Benign violation theory: Something is funny when it's a violation that also feels okay (McGraw and Warren).

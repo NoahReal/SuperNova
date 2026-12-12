@@ -33,45 +33,53 @@ Napoleonic Empire: Napoleon dominated Europe until Waterloo.
 ## Questions
 
 Type: short
-Q: Which europe history fits this description: Spain took Granada, Jews expelled the same year.
+Q: Spain took Granada, Jews expelled the same year. Which moment in European history is this?
 A: Reconquista completed
 Choices: Holy Roman Empire ; Treaty of Versailles
 
 Type: short
-Q: Which europe history fits this description: Luther, Calvin and Henry VIII broke with Rome.
+Q: Luther, Calvin and Henry VIII broke with Rome. Which moment in European history is this?
 A: Protestant Reformation
 Choices: Norman Conquest ; Congress of Vienna
 
 Type: short
-Q: Which europe history fits this description: Central European dynasty, Austria-Hungary from 1867.
+Q: Central European dynasty, Austria-Hungary from 1867. Which moment in European history is this?
 A: Habsburg Monarchy (Austria)
 Choices: Russian Empire ; Frankish Empire
 
 Type: short
-Q: Which europe history fits this description: Deadliest religious war, Peace of Westphalia.
+Q: Deadliest religious war, Peace of Westphalia. Which moment in European history is this?
 A: Thirty Years' War
 Choices: Russia's full-scale invasion of Ukraine ; Italian and German unification
 
 Type: short
-Q: Which europe history fits this description: Ottoman advance into Europe halted.
+Q: Ottoman advance into Europe halted. Which moment in European history is this?
 A: Siege of Vienna
 Choices: Habsburg Monarchy (Austria) ; Congress of Vienna
 
 Type: short
-Q: Which europe history fits this description: From Peter the Great to the last tsar Nicholas II.
+Q: From Peter the Great to the last tsar Nicholas II. Which moment in European history is this?
 A: Russian Empire
 Choices: World War II ; Revolutions of 1848
 
 Type: short
-Q: Which europe history fits this description: Monarchy overthrown, Reign of Terror, rise of Napoleon.
+Q: Monarchy overthrown, Reign of Terror, rise of Napoleon. Which moment in European history is this?
 A: French Revolution
 Choices: Yugoslav Wars ; Cold War division
 
 Type: short
-Q: Which europe history fits this description: Napoleon dominated Europe until Waterloo.
+Q: Napoleon dominated Europe until Waterloo. Which moment in European history is this?
 A: Napoleonic Empire
 Choices: Frankish Empire ; Revolutions of 1848
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Reconquista completed, Protestant Reformation, Habsburg Monarchy (Austria), Thirty Years' War).
 Model: Reconquista completed: Spain took Granada, Jews expelled the same year. Protestant Reformation: Luther, Calvin and Henry VIII broke with Rome. Habsburg Monarchy (Austria): Central European dynasty, Austria-Hungary from 1867.
+
+Type: explain
+Q: Compare Reconquista completed and Protestant Reformation. What is each one, and what is the key difference between them?
+Model: Reconquista completed: Spain took Granada, Jews expelled the same year. Protestant Reformation: Luther, Calvin and Henry VIII broke with Rome.
+
+Type: explain
+Q: Compare Habsburg Monarchy (Austria) and Thirty Years' War. What is each one, and what is the key difference between them?
+Model: Habsburg Monarchy (Austria): Central European dynasty, Austria-Hungary from 1867. Thirty Years' War: Deadliest religious war, Peace of Westphalia.

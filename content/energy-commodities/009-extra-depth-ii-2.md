@@ -118,3 +118,11 @@ Why: Enriched. Coal.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fracking, Natural gas, LNG, Pipeline).
 Model: What is hydraulic fracturing? Injecting fluid to crack rock and release oil or gas. Why is natural gas cleaner than coal? It emits about half the CO2 when burned. What is LNG? Natural gas cooled to liquid for shipping.
+
+Type: explain
+Q: Compare Fracking and Natural gas. What is each one, and what is the key difference between them?
+Model: What is hydraulic fracturing? Injecting fluid to crack rock and release oil or gas. Why is natural gas cleaner than coal? It emits about half the CO2 when burned.
+
+Type: explain
+Q: Compare LNG and Pipeline. What is each one, and what is the key difference between them?
+Model: What is LNG? Natural gas cooled to liquid for shipping. Why are pipelines used? They move oil and gas cheaply.

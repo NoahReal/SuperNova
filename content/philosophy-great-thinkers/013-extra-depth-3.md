@@ -93,3 +93,11 @@ Why: She founded existential feminism. Crediting Sartre.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mill, Nietzsche, Kierkegaard, Wittgenstein).
 Model: What is Mill's harm principle? Society may limit liberty only to prevent harm to others. What does God is dead mean? Traditional religious foundations of morality have lost credibility. What is a leap of faith? Committing to belief beyond rational proof.
+
+Type: explain
+Q: Compare Mill and Nietzsche. What is each one, and what is the key difference between them?
+Model: What is Mill's harm principle? Society may limit liberty only to prevent harm to others. What does God is dead mean? Traditional religious foundations of morality have lost credibility.
+
+Type: explain
+Q: Compare Kierkegaard and Wittgenstein. What is each one, and what is the key difference between them?
+Model: What is a leap of faith? Committing to belief beyond rational proof. What did later Wittgenstein say about meaning? Meaning comes from use in language games.

@@ -69,3 +69,11 @@ Why: Example: An altruistic act. Positive.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Scrupulous, Unscrupulous, Benevolent, Altruistic).
 Model: What does “scrupulous” (SKROO-pyuh-lus) mean? Careful to be honest and correct. What does “unscrupulous” (un-SKROO-pyuh-lus) mean? Having no moral principles. What does “benevolent” (buh-NEV-uh-lunt) mean? Well meaning and kind.
+
+Type: explain
+Q: Compare Scrupulous and Unscrupulous. What is each one, and what is the key difference between them?
+Model: What does “scrupulous” (SKROO-pyuh-lus) mean? Careful to be honest and correct. What does “unscrupulous” (un-SKROO-pyuh-lus) mean? Having no moral principles.
+
+Type: explain
+Q: Compare Benevolent and Altruistic. What is each one, and what is the key difference between them?
+Model: What does “benevolent” (buh-NEV-uh-lunt) mean? Well meaning and kind. What does “altruistic” (al-troo-IS-tik) mean? Showing selfless concern for others.

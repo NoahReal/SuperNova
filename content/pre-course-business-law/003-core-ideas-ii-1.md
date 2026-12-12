@@ -106,3 +106,11 @@ Why: It shapes how businesses manage risk. Thinking the employer is liable for a
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sources of law, Public vs private, Stare decisis, Civil standard).
 Model: What are the main sources of Canadian law? Statutes, regulations and judicial decisions (common law), plus the Constitution. What is the difference between public and private law? Public law governs the state and individuals (criminal, constitutional), private law governs relations among individuals. What does stare decisis mean? Courts follow earlier decisions from higher courts in the same jurisdiction.
+
+Type: explain
+Q: Compare Sources of law and Public vs private. What is each one, and what is the key difference between them?
+Model: What are the main sources of Canadian law? Statutes, regulations and judicial decisions (common law), plus the Constitution. What is the difference between public and private law? Public law governs the state and individuals (criminal, constitutional), private law governs relations among individuals.
+
+Type: explain
+Q: Compare Stare decisis and Civil standard. What is each one, and what is the key difference between them?
+Model: What does stare decisis mean? Courts follow earlier decisions from higher courts in the same jurisdiction. What is the standard of proof in a civil case? Balance of probabilities, more likely than not.

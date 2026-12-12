@@ -105,3 +105,11 @@ Why: Articles and adjectives must agree. Guessing from English.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ca va, Idiom: coup de foudre, Idiom: avoir le cafard, Idiom: poser un lapin).
 Model: What does ca va mean? How are you or things are fine. What is un coup de foudre? Love at first sight. What does avoir le cafard mean? To feel down.
+
+Type: explain
+Q: Compare Ca va and Idiom: coup de foudre. What is each one, and what is the key difference between them?
+Model: What does ca va mean? How are you or things are fine. What is un coup de foudre? Love at first sight.
+
+Type: explain
+Q: Compare Idiom: avoir le cafard and Idiom: poser un lapin. What is each one, and what is the key difference between them?
+Model: What does avoir le cafard mean? To feel down. What does poser un lapin mean? To stand someone up.

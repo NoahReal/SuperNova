@@ -82,3 +82,11 @@ Why: It balances court power with parliamentary supremacy. Critics say it weaken
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Parliament (deep dive), Prime minister selection, Federalism (deep dive), Charter).
 Model: What are the parts of Canada's Parliament? The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate. How does someone become prime minister? They lead the party that can command the confidence of the House of Commons. How does Canada divide power? The constitution splits responsibilities between federal and provincial governments.
+
+Type: explain
+Q: Compare Parliament (deep dive) and Prime minister selection. What is each one, and what is the key difference between them?
+Model: What are the parts of Canada's Parliament? The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate. How does someone become prime minister? They lead the party that can command the confidence of the House of Commons.
+
+Type: explain
+Q: Compare Federalism (deep dive) and Charter. What is each one, and what is the key difference between them?
+Model: How does Canada divide power? The constitution splits responsibilities between federal and provincial governments. What does the Canadian Charter of Rights and Freedoms protect? Fundamental freedoms, democratic rights, mobility, legal rights, equality and language rights.

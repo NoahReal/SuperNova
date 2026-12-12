@@ -105,3 +105,11 @@ Why: They earn a percentage. Being the team's staff.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Streaming, Ticket pricing, Sponsorship, Naming rights).
 Model: How has streaming changed sports rights? Tech platforms now bid for exclusive events. What is dynamic pricing? Adjusting prices based on demand. What do sponsors pay for? Brand exposure and association.
+
+Type: explain
+Q: Compare Streaming and Ticket pricing. What is each one, and what is the key difference between them?
+Model: How has streaming changed sports rights? Tech platforms now bid for exclusive events. What is dynamic pricing? Adjusting prices based on demand.
+
+Type: explain
+Q: Compare Sponsorship and Naming rights. What is each one, and what is the key difference between them?
+Model: What do sponsors pay for? Brand exposure and association. What are stadium naming rights? A company pays to name a venue.

@@ -93,3 +93,11 @@ Why: It is cheaper than rail. Calling it ordinary buses.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Project phases, Critical path, Cost overruns, BIM).
 Model: What are phases of a construction project? Design, procurement, construction and handover. What is the critical path? The longest sequence of tasks determining project duration. Why do megaprojects exceed budgets? Optimism bias, scope changes and complexity.
+
+Type: explain
+Q: Compare Project phases and Critical path. What is each one, and what is the key difference between them?
+Model: What are phases of a construction project? Design, procurement, construction and handover. What is the critical path? The longest sequence of tasks determining project duration.
+
+Type: explain
+Q: Compare Cost overruns and BIM. What is each one, and what is the key difference between them?
+Model: Why do megaprojects exceed budgets? Optimism bias, scope changes and complexity. What is BIM? Building information modelling, a shared digital model of a building.

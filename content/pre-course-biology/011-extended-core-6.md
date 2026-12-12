@@ -107,3 +107,11 @@ Why: Loss reduces resilience. Valuing only individual species.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Circulatory, Respiration organs, Digestion, Ecology).
 Model: What does the heart do? Pumps blood around the body. What happens in alveoli? Gas exchange between air and blood. Where does most nutrient absorption occur? In the small intestine.
+
+Type: explain
+Q: Compare Circulatory and Respiration organs. What is each one, and what is the key difference between them?
+Model: What does the heart do? Pumps blood around the body. What happens in alveoli? Gas exchange between air and blood.
+
+Type: explain
+Q: Compare Digestion and Ecology. What is each one, and what is the key difference between them?
+Model: Where does most nutrient absorption occur? In the small intestine. What is a trophic level? A position in a food chain.

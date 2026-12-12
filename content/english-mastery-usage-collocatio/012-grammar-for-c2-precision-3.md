@@ -104,3 +104,11 @@ Why: Example: The investigation of the issue was thorough. Makes writing formal 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Neither nor, Preposition at end, Split infinitive, Future perfect).
 Model: What verb agreement follows neither of them? Typically a singular verb: Neither of them is ready. Is it wrong to end a sentence with a preposition? No, it's acceptable in natural English. What is a split infinitive? Putting a word between to and the verb, as in to boldly go.
+
+Type: explain
+Q: Compare Neither nor and Preposition at end. What is each one, and what is the key difference between them?
+Model: What verb agreement follows neither of them? Typically a singular verb: Neither of them is ready. Is it wrong to end a sentence with a preposition? No, it's acceptable in natural English.
+
+Type: explain
+Q: Compare Split infinitive and Future perfect. What is each one, and what is the key difference between them?
+Model: What is a split infinitive? Putting a word between to and the verb, as in to boldly go. When do you use the future perfect? To say something will be complete by a future time: By May I will have finished.

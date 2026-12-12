@@ -119,3 +119,11 @@ Why: Abjad. Left.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alphabet, Latin, Cyrillic, Greek).
 Model: What is an alphabet? A writing system with letters for consonants and vowels. Which script do English and French use? Latin. Which languages use Cyrillic? Russian, Ukrainian, Bulgarian and others.
+
+Type: explain
+Q: Compare Alphabet and Latin. What is each one, and what is the key difference between them?
+Model: What is an alphabet? A writing system with letters for consonants and vowels. Which script do English and French use? Latin.
+
+Type: explain
+Q: Compare Cyrillic and Greek. What is each one, and what is the key difference between them?
+Model: Which languages use Cyrillic? Russian, Ukrainian, Bulgarian and others. What is special about the Greek alphabet? It added vowel letters.

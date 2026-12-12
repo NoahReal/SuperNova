@@ -107,3 +107,11 @@ Why: They form COGM. Counting selling costs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inventory, Gross margin, Fixed assets, Liabilities).
 Model: How is cost of goods sold computed? Beginning inventory plus purchases minus ending inventory. What is gross margin? Revenue minus cost of goods sold. What is straight-line depreciation? Equal annual expense over useful life after salvage.
+
+Type: explain
+Q: Compare Inventory and Gross margin. What is each one, and what is the key difference between them?
+Model: How is cost of goods sold computed? Beginning inventory plus purchases minus ending inventory. What is gross margin? Revenue minus cost of goods sold.
+
+Type: explain
+Q: Compare Fixed assets and Liabilities. What is each one, and what is the key difference between them?
+Model: What is straight-line depreciation? Equal annual expense over useful life after salvage. What distinguishes current from long-term liabilities? Current are due within a year.

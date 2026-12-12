@@ -93,3 +93,11 @@ Why: Edmund Burke. Defines what to conserve differs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Separation of powers, Social democracy, Neoliberalism, Communism).
 Model: What does the separation of powers aim to do? Divide authority among legislative, executive and judicial branches. What does social democracy combine? Market economy with strong welfare and regulation. What does neoliberalism emphasise? Free markets, deregulation and privatisation.
+
+Type: explain
+Q: Compare Separation of powers and Social democracy. What is each one, and what is the key difference between them?
+Model: What does the separation of powers aim to do? Divide authority among legislative, executive and judicial branches. What does social democracy combine? Market economy with strong welfare and regulation.
+
+Type: explain
+Q: Compare Neoliberalism and Communism. What is each one, and what is the key difference between them?
+Model: What does neoliberalism emphasise? Free markets, deregulation and privatisation. What is the communist ideal? A classless society with shared ownership of production.

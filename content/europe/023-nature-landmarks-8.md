@@ -45,55 +45,63 @@ Neva: River through Saint Petersburg.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: River through Bordeaux.
+Q: River through Bordeaux. Which natural wonder or landmark is this?
 A: Garonne
 Choices: Cliffs of Moher ; Meseta Central
 
 Type: short
-Q: Which nature & landmark fits this description: Longest river in Iberia, ending at Lisbon.
+Q: Longest river in Iberia, ending at Lisbon. Which natural wonder or landmark is this?
 A: Tagus (Tejo)
 Choices: Scandinavian Peninsula ; Ruhr
 
 Type: short
-Q: Which nature & landmark fits this description: Major northeastern Spanish river.
+Q: Major northeastern Spanish river. Which natural wonder or landmark is this?
 A: Ebro
 Choices: Mount Vesuvius ; Matterhorn
 
 Type: short
-Q: Which nature & landmark fits this description: River through Seville.
+Q: River through Seville. Which natural wonder or landmark is this?
 A: Guadalquivir
 Choices: Severn ; Brittany
 
 Type: short
-Q: Which nature & landmark fits this description: River through Rome.
+Q: River through Rome. Which natural wonder or landmark is this?
 A: Tiber
 Choices: Crete ; Peloponnese
 
 Type: short
-Q: Which nature & landmark fits this description: Forms much of the German-Polish border.
+Q: Forms much of the German-Polish border. Which natural wonder or landmark is this?
 A: Oder
 Choices: Iceland (island) ; Mount Etna
 
 Type: short
-Q: Which nature & landmark fits this description: Poland's longest river, through Warsaw and Kraków.
+Q: Poland's longest river, through Warsaw and Kraków. Which natural wonder or landmark is this?
 A: Vistula
 Choices: Mistral ; Dolomites
 
 Type: short
-Q: Which nature & landmark fits this description: Wine river flowing into the Rhine.
+Q: Wine river flowing into the Rhine. Which natural wonder or landmark is this?
 A: Moselle
 Choices: Gibraltar ; Gulf of Bothnia
 
 Type: short
-Q: Which nature & landmark fits this description: Longest river in Ireland and the UK.
+Q: Longest river in Ireland and the UK. Which natural wonder or landmark is this?
 A: Shannon
 Choices: Lake Constance (Bodensee) ; Basque Country
 
 Type: short
-Q: Which nature & landmark fits this description: Longest river in Great Britain.
+Q: Longest river in Great Britain. Which natural wonder or landmark is this?
 A: Severn
 Choices: Lake Saimaa ; Rhine
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Garonne, Tagus (Tejo), Ebro, Douro).
 Model: Garonne: River through Bordeaux. Tagus (Tejo): Longest river in Iberia, ending at Lisbon. Ebro: Major northeastern Spanish river.
+
+Type: explain
+Q: Compare Garonne and Tagus (Tejo). What is each one, and what is the key difference between them?
+Model: Garonne: River through Bordeaux. Tagus (Tejo): Longest river in Iberia, ending at Lisbon.
+
+Type: explain
+Q: Compare Ebro and Douro. What is each one, and what is the key difference between them?
+Model: Ebro: Major northeastern Spanish river. Douro: River through Porto's wine country.

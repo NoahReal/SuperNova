@@ -33,45 +33,53 @@ Marie Curie: Radioactivity; first woman to win a Nobel; only person to win Nobel
 ## Questions
 
 Type: short
-Q: Which scientist fits this description: Laws of heredity from pea plants.
+Q: Laws of heredity from pea plants. Which scientist is this?
 A: Gregor Mendel
 Choices: Aristotle ; Rosalind Franklin
 
 Type: short
-Q: Which scientist fits this description: Germ theory, pasteurisation, rabies vaccine.
+Q: Germ theory, pasteurisation, rabies vaccine. Which scientist is this?
 A: Louis Pasteur
 Choices: Ptolemy ; Niels Bohr
 
 Type: short
-Q: Which scientist fits this description: Equations unifying electricity, magnetism and light.
+Q: Equations unifying electricity, magnetism and light. Which scientist is this?
 A: James Clerk Maxwell
 Choices: Ptolemy ; Ernest Rutherford
 
 Type: short
-Q: Which scientist fits this description: Periodic table, predicting undiscovered elements.
+Q: Periodic table, predicting undiscovered elements. Which scientist is this?
 A: Dmitri Mendeleev
 Choices: Marie Curie ; Frederick Banting and Charles Best
 
 Type: short
-Q: Which scientist fits this description: Telephone, did much work in Brantford and Baddeck, Nova Scotia.
+Q: Telephone, did much work in Brantford and Baddeck, Nova Scotia. Which scientist is this?
 A: Alexander Graham Bell
 Choices: Werner Heisenberg ; Dmitri Mendeleev
 
 Type: short
-Q: Which scientist fits this description: Alternating current (AC) power.
+Q: Alternating current (AC) power. Which scientist is this?
 A: Nikola Tesla
 Choices: Rosalind Franklin ; Charles Darwin
 
 Type: short
-Q: Which scientist fits this description: Light bulb, phonograph, over 1,000 patents.
+Q: Light bulb, phonograph, over 1,000 patents. Which scientist is this?
 A: Thomas Edison
 Choices: Gregor Mendel ; Albert Einstein
 
 Type: short
-Q: Which scientist fits this description: Radioactivity, first woman to win a Nobel, only person to win Nobels in two sciences.
+Q: Radioactivity, first woman to win a Nobel, only person to win Nobels in two sciences. Which scientist is this?
 A: Marie Curie
 Choices: Frederick Banting and Charles Best ; Ernest Rutherford
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gregor Mendel, Louis Pasteur, James Clerk Maxwell, Dmitri Mendeleev).
 Model: Gregor Mendel: Laws of heredity from pea plants. Louis Pasteur: Germ theory, pasteurisation, rabies vaccine. James Clerk Maxwell: Equations unifying electricity, magnetism and light.
+
+Type: explain
+Q: Compare Gregor Mendel and Louis Pasteur. What is each one, and what is the key difference between them?
+Model: Gregor Mendel: Laws of heredity from pea plants. Louis Pasteur: Germ theory, pasteurisation, rabies vaccine.
+
+Type: explain
+Q: Compare James Clerk Maxwell and Dmitri Mendeleev. What is each one, and what is the key difference between them?
+Model: James Clerk Maxwell: Equations unifying electricity, magnetism and light. Dmitri Mendeleev: Periodic table, predicting undiscovered elements.

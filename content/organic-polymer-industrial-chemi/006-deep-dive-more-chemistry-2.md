@@ -105,3 +105,11 @@ Why: Platinum-group metals act as catalysts. Needs hot operation and unleaded fu
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vulcanization, Thermoplastic vs thermoset, Haber-Bosch, Cracking).
 Model: What did vulcanization do to rubber? Sulfur cross-links made it elastic and durable. How do thermoplastics and thermosets differ? Thermoplastics soften when heated, thermosets harden permanently. Why was the Haber-Bosch process transformative? It fixes nitrogen from air into ammonia for fertiliser.
+
+Type: explain
+Q: Compare Vulcanization and Thermoplastic vs thermoset. What is each one, and what is the key difference between them?
+Model: What did vulcanization do to rubber? Sulfur cross-links made it elastic and durable. How do thermoplastics and thermosets differ? Thermoplastics soften when heated, thermosets harden permanently.
+
+Type: explain
+Q: Compare Haber-Bosch and Cracking. What is each one, and what is the key difference between them?
+Model: Why was the Haber-Bosch process transformative? It fixes nitrogen from air into ammonia for fertiliser. What does petroleum cracking do? Breaks large hydrocarbons into smaller, more valuable ones like gasoline.

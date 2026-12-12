@@ -117,3 +117,11 @@ Why: Control e4 with a fianchettoed bishop. Solid, with a safe position. It can 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Scandinavian Defence, Pirc Defence, Alekhine's Defence, Queen's Gambit Declined).
 Model: What are the first five moves of the Scandinavian Defence and what is the main idea? 1.e4 d5 2.exd5 Qxd5 3.Nc3 Qa5 4.d4 Nf6 5.Nf3 c6. What are the first five moves of the Pirc Defence and what is the main idea? 1.e4 d6 2.d4 Nf6 3.Nc3 g6 4.Nf3 Bg7 5.Be2 O-O. What are the first five moves of the Alekhine's Defence and what is the main idea? 1.e4 Nf6 2.e5 Nd5 3.d4 d6 4.Nf3 Bg4 5.Be2 e6.
+
+Type: explain
+Q: Compare Scandinavian Defence and Pirc Defence. What is each one, and what is the key difference between them?
+Model: What are the first five moves of the Scandinavian Defence and what is the main idea? 1.e4 d5 2.exd5 Qxd5 3.Nc3 Qa5 4.d4 Nf6 5.Nf3 c6. What are the first five moves of the Pirc Defence and what is the main idea? 1.e4 d6 2.d4 Nf6 3.Nc3 g6 4.Nf3 Bg7 5.Be2 O-O.
+
+Type: explain
+Q: Compare Alekhine's Defence and Queen's Gambit Declined. What is each one, and what is the key difference between them?
+Model: What are the first five moves of the Alekhine's Defence and what is the main idea? 1.e4 Nf6 2.e5 Nd5 3.d4 d6 4.Nf3 Bg4 5.Be2 e6. What are the first five moves of the Queen's Gambit Declined and what is the main idea? 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Be7 5.e3 O-O.

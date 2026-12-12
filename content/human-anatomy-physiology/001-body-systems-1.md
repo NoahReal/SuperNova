@@ -118,3 +118,11 @@ Why: Voluntary versus involuntary control. Cardiac muscle cannot rest.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Heart chambers, Blood types, Lungs gas exchange, Digestive tract).
 Model: What are the heart's four chambers? Right and left atria receive blood, right and left ventricles pump it out. How do ABO blood types work? Antigens A and B on red cells, antibodies to the missing antigens exist in plasma. Where does gas exchange occur? In alveoli, where oxygen enters blood and carbon dioxide leaves.
+
+Type: explain
+Q: Compare Heart chambers and Blood types. What is each one, and what is the key difference between them?
+Model: What are the heart's four chambers? Right and left atria receive blood, right and left ventricles pump it out. How do ABO blood types work? Antigens A and B on red cells, antibodies to the missing antigens exist in plasma.
+
+Type: explain
+Q: Compare Lungs gas exchange and Digestive tract. What is each one, and what is the key difference between them?
+Model: Where does gas exchange occur? In alveoli, where oxygen enters blood and carbon dioxide leaves. What is the path of food? Mouth, esophagus, stomach, small intestine, large intestine.

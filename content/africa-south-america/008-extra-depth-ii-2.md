@@ -117,3 +117,11 @@ Why: Mandela ended it. Treaty.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Madagascar, Most populous, Largest by area, Lagos).
 Model: What is distinctive about Madagascar? Many endemic species like lemurs. Which African country has the most people? Nigeria. Which African country is largest by area? Algeria.
+
+Type: explain
+Q: Compare Madagascar and Most populous. What is each one, and what is the key difference between them?
+Model: What is distinctive about Madagascar? Many endemic species like lemurs. Which African country has the most people? Nigeria.
+
+Type: explain
+Q: Compare Largest by area and Lagos. What is each one, and what is the key difference between them?
+Model: Which African country is largest by area? Algeria. What is Lagos? Nigeria's largest city and a major port.

@@ -93,3 +93,11 @@ Why: Real versus nominal questions recur. Confusing price level with inflation r
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Elasticity, Price ceiling, Comparative advantage, Externalities).
 Model: If demand is elastic, what happens to revenue when price rises? Revenue falls, since quantity drops proportionally more. What happens when a binding price ceiling is set below equilibrium? Shortage: quantity demanded exceeds supplied. Why do countries gain from trade even if one is better at everything? They specialise where opportunity cost is lowest.
+
+Type: explain
+Q: Compare Elasticity and Price ceiling. What is each one, and what is the key difference between them?
+Model: If demand is elastic, what happens to revenue when price rises? Revenue falls, since quantity drops proportionally more. What happens when a binding price ceiling is set below equilibrium? Shortage: quantity demanded exceeds supplied.
+
+Type: explain
+Q: Compare Comparative advantage and Externalities. What is each one, and what is the key difference between them?
+Model: Why do countries gain from trade even if one is better at everything? They specialise where opportunity cost is lowest. Why does a market overproduce goods with negative externalities? Private costs are less than social costs, so price is too low.

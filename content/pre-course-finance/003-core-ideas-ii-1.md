@@ -94,3 +94,11 @@ Why: Investors are only paid for risk they cannot diversify away. Expecting high
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Time value of money, Compounding, Present value, NPV).
 Model: Why is a dollar today worth more than a dollar tomorrow? It can be invested to earn a return, and inflation and risk reduce future value. What does compounding mean? Earning returns on both the original principal and past returns. How is present value calculated? Future cash flow divided by (1 plus the rate) raised to the number of periods.
+
+Type: explain
+Q: Compare Time value of money and Compounding. What is each one, and what is the key difference between them?
+Model: Why is a dollar today worth more than a dollar tomorrow? It can be invested to earn a return, and inflation and risk reduce future value. What does compounding mean? Earning returns on both the original principal and past returns.
+
+Type: explain
+Q: Compare Present value and NPV. What is each one, and what is the key difference between them?
+Model: How is present value calculated? Future cash flow divided by (1 plus the rate) raised to the number of periods. What does a positive NPV mean for a project? It is expected to earn more than the required return, adding value.

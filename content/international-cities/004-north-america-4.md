@@ -116,3 +116,11 @@ Why: Detroit sits on a river, at about 42.3°N, 83°W. Place it on the map befor
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Phoenix, Honolulu, Anchorage, Nashville).
 Model: Where is Phoenix, and what is it best known for? United States. A desert metropolis among the hottest large US cities. Where is Honolulu, and what is it best known for? United States. Waikiki, Diamond Head and nearby Pearl Harbor on Oahu. Where is Anchorage, and what is it best known for? United States. Alaska's biggest city and the gateway to wilderness.
+
+Type: explain
+Q: Compare Phoenix and Honolulu. What is each one, and what is the key difference between them?
+Model: Where is Phoenix, and what is it best known for? United States. A desert metropolis among the hottest large US cities. Where is Honolulu, and what is it best known for? United States. Waikiki, Diamond Head and nearby Pearl Harbor on Oahu.
+
+Type: explain
+Q: Compare Anchorage and Nashville. What is each one, and what is the key difference between them?
+Model: Where is Anchorage, and what is it best known for? United States. Alaska's biggest city and the gateway to wilderness. Where is Nashville, and what is it best known for? United States. Music City, the home of country music.

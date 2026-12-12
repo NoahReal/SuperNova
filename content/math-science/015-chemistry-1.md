@@ -32,45 +32,53 @@ Covalent bond: Electrons shared between atoms (water).
 ## Questions
 
 Type: short
-Q: Which chemistry fits this description: A substance made of one kind of atom, 118 known.
+Q: A substance made of one kind of atom, 118 known. Which chemistry is this?
 A: Element
 Choices: Chemical reaction ; Oxidation and reduction (redox)
 
 Type: short
-Q: Which chemistry fits this description: Elements arranged by atomic number, rows are periods, columns are groups with similar properties, by Mendeleev (1869).
+Q: Elements arranged by atomic number, rows are periods, columns are groups with similar properties, by Mendeleev (1869). Which chemistry is this?
 A: Periodic table
 Choices: Isotope ; Noble gases
 
 Type: short
-Q: Which chemistry fits this description: Number of protons, defines the element.
+Q: Number of protons, defines the element. Which chemistry is this?
 A: Atomic number
 Choices: Element ; Polymers
 
 Type: short
-Q: Which chemistry fits this description: Same element with different neutron counts (e.g., carbon-12, carbon-14).
+Q: Same element with different neutron counts (e.g., carbon-12, carbon-14). Which chemistry is this?
 A: Isotope
 Choices: Ionic bond ; Transition metals
 
 Type: short
-Q: Which chemistry fits this description: Atom with a charge from gaining or losing electrons.
+Q: Atom with a charge from gaining or losing electrons. Which chemistry is this?
 A: Ion
 Choices: Oxidation and reduction (redox) ; Halogens
 
 Type: short
-Q: Which chemistry fits this description: Atoms bonded together, a compound has different elements (H₂O).
+Q: Atoms bonded together, a compound has different elements (H₂O). Which chemistry is this?
 A: Molecule / compound
 Choices: Ion ; Chemical reaction
 
 Type: short
-Q: Which chemistry fits this description: Electrons transferred between atoms (table salt, NaCl).
+Q: Electrons transferred between atoms (table salt, NaCl). Which chemistry is this?
 A: Ionic bond
 Choices: Chemical reaction ; Covalent bond
 
 Type: short
-Q: Which chemistry fits this description: Electrons shared between atoms (water).
+Q: Electrons shared between atoms (water). Which chemistry is this?
 A: Covalent bond
 Choices: Exothermic vs endothermic ; Halogens
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Element, Periodic table, Atomic number, Isotope).
 Model: Element: A substance made of one kind of atom, 118 known. Periodic table: Elements arranged by atomic number, rows are periods, columns are groups with similar properties, by Mendeleev (1869). Atomic number: Number of protons, defines the element.
+
+Type: explain
+Q: Compare Element and Periodic table. What is each one, and what is the key difference between them?
+Model: Element: A substance made of one kind of atom, 118 known. Periodic table: Elements arranged by atomic number, rows are periods, columns are groups with similar properties, by Mendeleev (1869).
+
+Type: explain
+Q: Compare Atomic number and Isotope. What is each one, and what is the key difference between them?
+Model: Atomic number: Number of protons, defines the element. Isotope: Same element with different neutron counts (e.g., carbon-12, carbon-14).

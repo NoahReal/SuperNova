@@ -69,3 +69,11 @@ Why: Video and remote monitoring replaced simple visits. Licensing rules and the
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Orphan drug, FDA approval, Hospital margins, Telemedicine).
 Model: What is an orphan drug? A drug for a rare disease, given incentives like market exclusivity. What does the FDA review? Safety and effectiveness from clinical trials before a drug can be marketed. Why do hospitals earn thin margins? High fixed costs, labor, and many patients on low-paying public insurance.
+
+Type: explain
+Q: Compare Orphan drug and FDA approval. What is each one, and what is the key difference between them?
+Model: What is an orphan drug? A drug for a rare disease, given incentives like market exclusivity. What does the FDA review? Safety and effectiveness from clinical trials before a drug can be marketed.
+
+Type: explain
+Q: Compare Hospital margins and Telemedicine. What is each one, and what is the key difference between them?
+Model: Why do hospitals earn thin margins? High fixed costs, labor, and many patients on low-paying public insurance. How did telemedicine change care? Remote visits cut travel and wait times, growing quickly after 2020.

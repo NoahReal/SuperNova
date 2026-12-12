@@ -70,3 +70,11 @@ Why: Bayes questions test it. Ignoring the prior probability.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hypothesis test, Type I and II errors, Sample size and error, Base rate fallacy).
 Model: What does a p-value measure? How likely data this extreme are if the null hypothesis is true. What are Type I and Type II errors? Rejecting a true null (false positive) and failing to reject a false null (false negative). How does a larger sample change the margin of error? It shrinks it, proportional to one over the square root of n.
+
+Type: explain
+Q: Compare Hypothesis test and Type I and II errors. What is each one, and what is the key difference between them?
+Model: What does a p-value measure? How likely data this extreme are if the null hypothesis is true. What are Type I and Type II errors? Rejecting a true null (false positive) and failing to reject a false null (false negative).
+
+Type: explain
+Q: Compare Sample size and error and Base rate fallacy. What is each one, and what is the key difference between them?
+Model: How does a larger sample change the margin of error? It shrinks it, proportional to one over the square root of n. Why can a positive test for a rare disease still be probably false? Few people have it, so false positives outnumber true positives.

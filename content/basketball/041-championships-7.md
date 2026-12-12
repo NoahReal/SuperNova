@@ -49,12 +49,12 @@ Who was the winner of WNBA Finals 2002? Los Angeles Sparks.
 ## Questions
 
 Type: short
-Q: Which championship fits this description: Only unanimous MVP
+Q: Only unanimous MVP. Which championship is this?
 A: NBA MVP (regular season) 2015-16
 Choices: Fenerbahçe ; NBA Finals 1976
 
 Type: short
-Q: Which championship fits this description: Russell Westbrook
+Q: Russell Westbrook. Which championship is this?
 A: NBA MVP (regular season) 2016-17
 Choices: NBA MVP (regular season) 2024-25 ; NBA MVP (regular season) 2000-01
 
@@ -79,7 +79,7 @@ A: Nikola Jokić
 Choices: WNBA Finals 2000 ; NCAA women's basketball 2018
 
 Type: short
-Q: Which championship fits this description: Shai Gilgeous-Alexander (Canada)
+Q: Shai Gilgeous-Alexander (Canada). Which championship is this?
 A: NBA MVP (regular season) 2024-25
 Choices: EuroLeague 2026 ; Minnesota Lynx
 
@@ -101,3 +101,16 @@ Choices: NBA MVP (regular season) 2017-18 ; Kansas
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NBA MVP (regular season) 2015-16, NBA MVP (regular season) 2016-17, NBA MVP (regular season) 2017-18, NBA MVP (regular season) 2018-19).
 Model: NBA MVP (regular season) 2015-16: Only unanimous MVP. NBA MVP (regular season) 2016-17: Russell Westbrook. NBA MVP (regular season) 2017-18: James Harden.
+
+Type: explain
+Q: Compare NBA MVP (regular season) 2015-16 and NBA MVP (regular season) 2016-17. What is each one, and what is the key difference between them?
+Model: NBA MVP (regular season) 2015-16: Only unanimous MVP. NBA MVP (regular season) 2016-17: Russell Westbrook.
+
+Type: explain
+Q: Compare NBA MVP (regular season) 2017-18 and NBA MVP (regular season) 2018-19. What is each one, and what is the key difference between them?
+Model: NBA MVP (regular season) 2017-18: James Harden. Who was the winner of NBA MVP (regular season) 2018-19? Giannis Antetokounmpo.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: NBA MVP (regular season) 2015-16 ; NBA MVP (regular season) 2016-17 ; NBA MVP (regular season) 2017-18 ; NBA MVP (regular season) 2018-19 ; NBA MVP (regular season) 2019-20
+Why: NBA MVP (regular season) 2015-16: 2015. NBA MVP (regular season) 2016-17: 2016. NBA MVP (regular season) 2017-18: 2017. NBA MVP (regular season) 2018-19: 2018. NBA MVP (regular season) 2019-20: 2019.

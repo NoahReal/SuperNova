@@ -81,3 +81,11 @@ Why: The velocity 20 - 10t is zero at the peak, and h(2) = 40 - 20. Setting the 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Differentiability checks, Chain rule recognition, Optimization steps, Fence optimization).
 Model: Which conditions stop a function being differentiable at a point? A corner, a vertical tangent, a jump or a cusp. Which of these need the chain rule? Composite functions such as sin(3x) and e^(x^2). What is the order of steps in an optimization problem? Define variables, write the function, use the constraint, differentiate, solve, check the answer.
+
+Type: explain
+Q: Compare Differentiability checks and Chain rule recognition. What is each one, and what is the key difference between them?
+Model: Which conditions stop a function being differentiable at a point? A corner, a vertical tangent, a jump or a cusp. Which of these need the chain rule? Composite functions such as sin(3x) and e^(x^2).
+
+Type: explain
+Q: Compare Optimization steps and Fence optimization. What is each one, and what is the key difference between them?
+Model: What is the order of steps in an optimization problem? Define variables, write the function, use the constraint, differentiate, solve, check the answer. You have 100 m of fence to enclose a rectangle. What dimensions give the largest area, and why? A 25 by 25 square, area 625.

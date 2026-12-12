@@ -106,3 +106,16 @@ Why: Elisha Gray filed a similar patent the same day. Credit remains disputed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Printing press (deep dive), Heliocentrism, Galileo's telescope, Newton's Principia).
 Model: What did Gutenberg's press change? Movable-type printing around 1440 made books cheap and spread literacy and ideas. What did Copernicus propose? The Earth and planets orbit the Sun, in a book of 1543. What did Galileo observe with his telescope in 1609 and 1610? Jupiter's moons, Venus's phases and lunar mountains.
+
+Type: explain
+Q: Compare Printing press (deep dive) and Heliocentrism. What is each one, and what is the key difference between them?
+Model: What did Gutenberg's press change? Movable-type printing around 1440 made books cheap and spread literacy and ideas. What did Copernicus propose? The Earth and planets orbit the Sun, in a book of 1543.
+
+Type: explain
+Q: Compare Galileo's telescope and Newton's Principia. What is each one, and what is the key difference between them?
+Model: What did Galileo observe with his telescope in 1609 and 1610? Jupiter's moons, Venus's phases and lunar mountains. What was published in Newton's Principia of 1687? The laws of motion and universal gravitation.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Printing press (deep dive) ; Heliocentrism ; Galileo's telescope ; Newton's Principia ; Vaccination (deep dive)
+Why: Printing press (deep dive): 1440. Heliocentrism: 1543. Galileo's telescope: 1609. Newton's Principia: 1687. Vaccination (deep dive): 1796.

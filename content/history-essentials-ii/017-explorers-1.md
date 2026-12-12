@@ -30,40 +30,48 @@ Vasco da Gama: First sea route from Europe to India.
 ## Questions
 
 Type: short
-Q: Which explorer fits this description: Reached Newfoundland (Vinland).
+Q: Reached Newfoundland (Vinland). Which explorer is this?
 A: Leif Erikson
 Choices: John Franklin ; Vasco da Gama
 
 Type: short
-Q: Which explorer fits this description: Travelled to Kublai Khan's China.
+Q: Travelled to Kublai Khan's China. Which explorer is this?
 A: Marco Polo
 Choices: Jacques Piccard and Don Walsh ; Yuri Gagarin
 
 Type: short
-Q: Which explorer fits this description: Travelled about 120,000 km across the Islamic world.
+Q: Travelled about 120,000 km across the Islamic world. Which explorer is this?
 A: Ibn Battuta
 Choices: James Cook ; David Livingstone
 
 Type: short
-Q: Which explorer fits this description: Treasure fleets reached East Africa.
+Q: Treasure fleets reached East Africa. Which explorer is this?
 A: Zheng He
 Choices: Jacques Piccard and Don Walsh ; Robert Peary and Matthew Henson
 
 Type: short
-Q: Which explorer fits this description: Reached the Caribbean.
+Q: Reached the Caribbean. Which explorer is this?
 A: Christopher Columbus
 Choices: James Cook ; Vasco da Gama
 
 Type: short
-Q: Which explorer fits this description: Reached Newfoundland.
+Q: Reached Newfoundland. Which explorer is this?
 A: John Cabot
 Choices: Alexander Mackenzie ; Henry Hudson
 
 Type: short
-Q: Which explorer fits this description: First sea route from Europe to India.
+Q: First sea route from Europe to India. Which explorer is this?
 A: Vasco da Gama
 Choices: Chris Hadfield ; Ferdinand Magellan
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Leif Erikson, Marco Polo, Ibn Battuta, Zheng He).
 Model: Leif Erikson: Reached Newfoundland (Vinland). Marco Polo: Travelled to Kublai Khan's China. Ibn Battuta: Travelled about 120,000 km across the Islamic world.
+
+Type: explain
+Q: Compare Leif Erikson and Marco Polo. What is each one, and what is the key difference between them?
+Model: Leif Erikson: Reached Newfoundland (Vinland). Marco Polo: Travelled to Kublai Khan's China.
+
+Type: explain
+Q: Compare Ibn Battuta and Zheng He. What is each one, and what is the key difference between them?
+Model: Ibn Battuta: Travelled about 120,000 km across the Islamic world. Zheng He: Treasure fleets reached East Africa.

@@ -31,40 +31,48 @@ Ernest Buckler and Hugh MacLennan: Maritime novelists: Buckler wrote The Mountai
 ## Questions
 
 Type: short
-Q: Which author fits this description: Poet and novelist before music fame.
+Q: Poet and novelist before music fame. Which author is this?
 A: Leonard Cohen
 Choices: J. R. R. Tolkien ; J. K. Rowling
 
 Type: short
-Q: Which author fits this description: The English Patient (Booker).
+Q: The English Patient (Booker). Which author is this?
 A: Michael Ondaatje
 Choices: L. M. Montgomery ; Haruki Murakami
 
 Type: short
-Q: Which author fits this description: The Deptford Trilogy.
+Q: The Deptford Trilogy. Which author is this?
 A: Robertson Davies
 Choices: Haruki Murakami ; F. Scott Fitzgerald
 
 Type: short
-Q: Which author fits this description: The Apprenticeship of Duddy Kravitz.
+Q: The Apprenticeship of Duddy Kravitz. Which author is this?
 A: Mordecai Richler
 Choices: Ernest Hemingway ; Jane Austen
 
 Type: short
-Q: Which author fits this description: Never Cry Wolf, northern writing.
+Q: Never Cry Wolf, northern writing. Which author is this?
 A: Farley Mowat
 Choices: Arthur Conan Doyle ; Ernest Buckler and Hugh MacLennan
 
 Type: short
-Q: Which author fits this description: Canada (Cape Breton)
+Q: Canada (Cape Breton). Which author is this?
 A: Alistair MacLeod
 Choices: Margaret Atwood ; Chinua Achebe
 
 Type: short
-Q: Which author fits this description: Maritime novelists: Buckler wrote The Mountain and the Valley, MacLennan wrote Barometer Rising, about the Halifax Explosion.
+Q: Maritime novelists: Buckler wrote The Mountain and the Valley, MacLennan wrote Barometer Rising, about the Halifax Explosion. Which author is this?
 A: Ernest Buckler and Hugh MacLennan
 Choices: Emily Dickinson ; Edgar Allan Poe
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Leonard Cohen, Michael Ondaatje, Robertson Davies, Mordecai Richler).
 Model: Leonard Cohen: Poet and novelist before music fame. Michael Ondaatje: The English Patient (Booker). Robertson Davies: The Deptford Trilogy.
+
+Type: explain
+Q: Compare Leonard Cohen and Michael Ondaatje. What is each one, and what is the key difference between them?
+Model: Leonard Cohen: Poet and novelist before music fame. Michael Ondaatje: The English Patient (Booker).
+
+Type: explain
+Q: Compare Robertson Davies and Mordecai Richler. What is each one, and what is the key difference between them?
+Model: Robertson Davies: The Deptford Trilogy. Mordecai Richler: The Apprenticeship of Duddy Kravitz.

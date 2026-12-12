@@ -118,3 +118,11 @@ Why: Cooling speed sets crystal size. Mixing it with sedimentary.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Earth layers, Plate tectonics, Plate boundaries, Earthquakes).
 Model: What are the main layers of Earth? Crust, mantle, outer core and inner core. What drives plate tectonics? Heat from the interior moves the mantle, and plates slide on it. What are the three plate boundary types? Divergent, convergent and transform.
+
+Type: explain
+Q: Compare Earth layers and Plate tectonics. What is each one, and what is the key difference between them?
+Model: What are the main layers of Earth? Crust, mantle, outer core and inner core. What drives plate tectonics? Heat from the interior moves the mantle, and plates slide on it.
+
+Type: explain
+Q: Compare Plate boundaries and Earthquakes. What is each one, and what is the key difference between them?
+Model: What are the three plate boundary types? Divergent, convergent and transform. What is an earthquake's focus versus epicentre? The focus is where rupture starts underground, the epicentre is the surface point above it.

@@ -118,3 +118,11 @@ Why: Columns. Pulling.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stress, Strain, Elastic, Plastic).
 Model: What is stress in materials? Force per unit area. What is strain? Deformation relative to original length. What is elastic deformation? Reversible change that recovers when load is removed.
+
+Type: explain
+Q: Compare Stress and Strain. What is each one, and what is the key difference between them?
+Model: What is stress in materials? Force per unit area. What is strain? Deformation relative to original length.
+
+Type: explain
+Q: Compare Elastic and Plastic. What is each one, and what is the key difference between them?
+Model: What is elastic deformation? Reversible change that recovers when load is removed. What is plastic deformation? Permanent change after yielding.

@@ -82,3 +82,11 @@ Why: Predictable stress aids reading aloud. Final accented words (città, caffè
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Double consonants, Essere and avere, Formal Lei, Coffee etiquette).
 Model: Why do double consonants matter in Italian? They are pronounced longer and change meaning: pena (pain) versus penna (pen). What is the pattern for Italian past tenses? Passato prossimo uses avere or essere plus the participle, movement verbs take essere. What is formal you in Italian? Lei (third person singular) with capital L in writing for formal address.
+
+Type: explain
+Q: Compare Double consonants and Essere and avere. What is each one, and what is the key difference between them?
+Model: Why do double consonants matter in Italian? They are pronounced longer and change meaning: pena (pain) versus penna (pen). What is the pattern for Italian past tenses? Passato prossimo uses avere or essere plus the participle, movement verbs take essere.
+
+Type: explain
+Q: Compare Formal Lei and Coffee etiquette. What is each one, and what is the key difference between them?
+Model: What is formal you in Italian? Lei (third person singular) with capital L in writing for formal address. What do Italians order and when? Cappuccino is a morning drink, after meals espresso, asking cappuccino at dinner marks you as a tourist.

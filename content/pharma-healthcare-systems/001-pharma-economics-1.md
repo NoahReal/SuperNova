@@ -82,3 +82,11 @@ Why: Incentives such as market exclusivity attract developers to rare diseases. 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Drug development funnel, Patent cliff, Biologics and biosimilars, Pharmacy benefit managers).
 Model: Why do new drugs cost billions to develop? Most candidates fail in trials, so successes must pay for many failures. What happens when a drug patent expires? Generics enter and prices fall by 80% or more within a year or two. Why are biosimilars not identical copies? Biologics are made in living cells so each batch has natural variation.
+
+Type: explain
+Q: Compare Drug development funnel and Patent cliff. What is each one, and what is the key difference between them?
+Model: Why do new drugs cost billions to develop? Most candidates fail in trials, so successes must pay for many failures. What happens when a drug patent expires? Generics enter and prices fall by 80% or more within a year or two.
+
+Type: explain
+Q: Compare Biologics and biosimilars and Pharmacy benefit managers. What is each one, and what is the key difference between them?
+Model: Why are biosimilars not identical copies? Biologics are made in living cells so each batch has natural variation. What do PBMs do? They negotiate drug prices with manufacturers and manage formularies for insurers.

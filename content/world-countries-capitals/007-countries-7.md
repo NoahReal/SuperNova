@@ -45,55 +45,63 @@ Lithuania: First Soviet republic to declare independence (1990).
 ## Questions
 
 Type: short
-Q: Which country fits this description: World's largest landlocked country, home of the Baikonur Cosmodrome.
+Q: World's largest landlocked country, home of the Baikonur Cosmodrome. Which country is this?
 A: Kazakhstan
 Choices: Uganda ; United States
 
 Type: short
-Q: Which country fits this description: Known for safaris, the Great Rift Valley and elite distance runners.
+Q: Known for safaris, the Great Rift Valley and elite distance runners. Which country is this?
 A: Kenya
 Choices: Tajikistan ; Timor-Leste
 
 Type: short
-Q: Which country fits this description: Spans all four hemispheres, first country to see each new year.
+Q: Spans all four hemispheres, first country to see each new year. Which country is this?
 A: Kiribati
 Choices: Dominica ; Bolivia
 
 Type: short
-Q: Which country fits this description: Small oil-rich state invaded by Iraq in 1990, triggering the Gulf War.
+Q: Small oil-rich state invaded by Iraq in 1990, triggering the Gulf War. Which country is this?
 A: Kuwait
 Choices: Burkina Faso ; Kyrgyzstan
 
 Type: short
-Q: Which country fits this description: Mountainous country, over 90% covered by the Tian Shan range.
+Q: Mountainous country, over 90% covered by the Tian Shan range. Which country is this?
 A: Kyrgyzstan
 Choices: Germany ; Libya
 
 Type: short
-Q: Which country fits this description: Half covered by forest, with a long Baltic coastline.
+Q: Half covered by forest, with a long Baltic coastline. Which country is this?
 A: Latvia
 Choices: Sweden ; Australia
 
 Type: short
-Q: Which country fits this description: Small Mediterranean country famous for its cedars and diverse religions.
+Q: Small Mediterranean country famous for its cedars and diverse religions. Which country is this?
 A: Lebanon
 Choices: Tonga ; Indonesia
 
 Type: short
-Q: Which country fits this description: Entirely surrounded by South Africa, the lowest point is over 1,400 m above sea level.
+Q: Entirely surrounded by South Africa, the lowest point is over 1,400 m above sea level. Which country is this?
 A: Lesotho
 Choices: Trinidad and Tobago ; Taiwan
 
 Type: short
-Q: Which country fits this description: Red, black and green stripes with a white crescent and star
+Q: Red, black and green stripes with a white crescent and star. Which country is this?
 A: Libya
 Choices: Malawi ; Haiti
 
 Type: short
-Q: Which country fits this description: Double-landlocked Alpine principality.
+Q: Double-landlocked Alpine principality. Which country is this?
 A: Liechtenstein
 Choices: Lebanon ; Albania
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kazakhstan, Kenya, Kiribati, Kosovo).
 Model: Kazakhstan: World's largest landlocked country, home of the Baikonur Cosmodrome. Kenya: Known for safaris, the Great Rift Valley and elite distance runners. Kiribati: Spans all four hemispheres, first country to see each new year.
+
+Type: explain
+Q: Compare Kazakhstan and Kenya. What is each one, and what is the key difference between them?
+Model: Kazakhstan: World's largest landlocked country, home of the Baikonur Cosmodrome. Kenya: Known for safaris, the Great Rift Valley and elite distance runners.
+
+Type: explain
+Q: Compare Kiribati and Kosovo. What is each one, and what is the key difference between them?
+Model: Kiribati: Spans all four hemispheres, first country to see each new year. Kosovo: Declared independence from Serbia in 2008, not recognized by every country.

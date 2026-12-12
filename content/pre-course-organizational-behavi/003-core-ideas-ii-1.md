@@ -105,3 +105,11 @@ Why: It undermines fair performance appraisal. Thinking it only works in positiv
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Levels of OB, Attitudes, Job satisfaction, Personality).
 Model: What are the three levels of analysis in OB? Individual, group and organizational. What are the three components of an attitude? Cognitive (beliefs), affective (feelings) and behavioural (intentions). What is the link between job satisfaction and performance? Only a modest positive link, satisfaction relates more strongly to commitment and turnover.
+
+Type: explain
+Q: Compare Levels of OB and Attitudes. What is each one, and what is the key difference between them?
+Model: What are the three levels of analysis in OB? Individual, group and organizational. What are the three components of an attitude? Cognitive (beliefs), affective (feelings) and behavioural (intentions).
+
+Type: explain
+Q: Compare Job satisfaction and Personality. What is each one, and what is the key difference between them?
+Model: What is the link between job satisfaction and performance? Only a modest positive link, satisfaction relates more strongly to commitment and turnover. What are the Big Five traits? Openness, conscientiousness, extraversion, agreeableness and neuroticism (emotional stability).

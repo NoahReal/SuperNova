@@ -94,3 +94,16 @@ Why: Potatoes and maize fed Europe and Asia while Old World diseases killed many
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mali Empire and Mansa Musa, Great Zimbabwe, Atlantic slave trade, Inca road system).
 Model: Why was Mansa Musa so famous? Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth. What was Great Zimbabwe? A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast. Why did the Atlantic slave trade grow so large? European plantation economies needed cheap labour and African polities sold captives within existing networks.
+
+Type: explain
+Q: Compare Mali Empire and Mansa Musa and Great Zimbabwe. What is each one, and what is the key difference between them?
+Model: Why was Mansa Musa so famous? Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth. What was Great Zimbabwe? A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast.
+
+Type: explain
+Q: Compare Atlantic slave trade and Inca road system. What is each one, and what is the key difference between them?
+Model: Why did the Atlantic slave trade grow so large? European plantation economies needed cheap labour and African polities sold captives within existing networks. How did the Inca govern without writing or wheels? Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Great Zimbabwe ; Mali Empire and Mansa Musa ; Columbian Exchange
+Why: Great Zimbabwe: 1100. Mali Empire and Mansa Musa: 1324. Columbian Exchange: 1492.

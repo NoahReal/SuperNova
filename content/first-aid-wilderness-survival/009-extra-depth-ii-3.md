@@ -117,3 +117,11 @@ Why: Act quickly. Antihistamine only.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (AED, Recovery position, Fracture, Sprain RICE).
 Model: What does an AED do? It delivers a shock to restore a heart rhythm. When is the recovery position used? For unconscious breathing casualties. How do you treat a suspected fracture? Immobilize the limb and seek care.
+
+Type: explain
+Q: Compare AED and Recovery position. What is each one, and what is the key difference between them?
+Model: What does an AED do? It delivers a shock to restore a heart rhythm. When is the recovery position used? For unconscious breathing casualties.
+
+Type: explain
+Q: Compare Fracture and Sprain RICE. What is each one, and what is the key difference between them?
+Model: How do you treat a suspected fracture? Immobilize the limb and seek care. What does RICE stand for? Rest, ice, compression and elevation.

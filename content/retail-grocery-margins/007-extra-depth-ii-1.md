@@ -118,3 +118,11 @@ Why: Retail income. Rebates.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Grocery margin, Gross margin, Markup, Inventory turnover).
 Model: What are typical grocery net margins? About 1 to 3 percent. What is gross margin? Revenue minus cost of goods sold, as a share of revenue. What is markup vs margin? Markup is on cost, margin is on price.
+
+Type: explain
+Q: Compare Grocery margin and Gross margin. What is each one, and what is the key difference between them?
+Model: What are typical grocery net margins? About 1 to 3 percent. What is gross margin? Revenue minus cost of goods sold, as a share of revenue.
+
+Type: explain
+Q: Compare Markup and Inventory turnover. What is each one, and what is the key difference between them?
+Model: What is markup vs margin? Markup is on cost, margin is on price. What is inventory turnover? How often stock is sold and replaced.

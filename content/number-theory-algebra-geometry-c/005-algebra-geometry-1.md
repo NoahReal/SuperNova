@@ -94,3 +94,11 @@ Why: C is the hypotenuse. Only holds for right triangles in flat space.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Quadratic formula, Discriminant, Fundamental theorem of algebra, Logarithm).
 Model: What is the quadratic formula? X equals negative b plus or minus the square root of b squared minus 4ac, all over 2a. What does the discriminant tell you? Positive gives two real roots, zero gives one, negative gives complex roots. What does the fundamental theorem of algebra say? Every nonconstant polynomial has a complex root, so degree n has n roots.
+
+Type: explain
+Q: Compare Quadratic formula and Discriminant. What is each one, and what is the key difference between them?
+Model: What is the quadratic formula? X equals negative b plus or minus the square root of b squared minus 4ac, all over 2a. What does the discriminant tell you? Positive gives two real roots, zero gives one, negative gives complex roots.
+
+Type: explain
+Q: Compare Fundamental theorem of algebra and Logarithm. What is each one, and what is the key difference between them?
+Model: What does the fundamental theorem of algebra say? Every nonconstant polynomial has a complex root, so degree n has n roots. What does a logarithm answer? The exponent needed to reach a number, so log base b of x equals y when b to the y equals x.

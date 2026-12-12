@@ -95,3 +95,11 @@ Why: It is a simple liquidity and risk screen. Ignoring cash flows after payback
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Transfer pricing, Balanced scorecard, Manufacturing cost flow, Absorption vs variable costing).
 Model: What is a transfer price? The price one division charges another for goods or services within the same company. What does a balanced scorecard add to financial measures? Customer, internal process and learning and growth perspectives. What are the three components of product cost in manufacturing? Direct materials, direct labour and manufacturing overhead.
+
+Type: explain
+Q: Compare Transfer pricing and Balanced scorecard. What is each one, and what is the key difference between them?
+Model: What is a transfer price? The price one division charges another for goods or services within the same company. What does a balanced scorecard add to financial measures? Customer, internal process and learning and growth perspectives.
+
+Type: explain
+Q: Compare Manufacturing cost flow and Absorption vs variable costing. What is each one, and what is the key difference between them?
+Model: What are the three components of product cost in manufacturing? Direct materials, direct labour and manufacturing overhead. How does variable costing differ from absorption costing? Variable costing treats fixed manufacturing overhead as a period cost, absorption puts it into inventory.

@@ -107,3 +107,11 @@ Why: It makes industrial chemistry affordable. Thinking a catalyst shifts the eq
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Balancing equations, Limiting reagent, Acids and bases, Equilibrium).
 Model: Why must chemical equations be balanced? Atoms are conserved, so each element must have the same count on both sides. What is the limiting reagent? The reactant that runs out first and caps the amount of product. What does pH measure? The concentration of hydrogen ions on a logarithmic scale.
+
+Type: explain
+Q: Compare Balancing equations and Limiting reagent. What is each one, and what is the key difference between them?
+Model: Why must chemical equations be balanced? Atoms are conserved, so each element must have the same count on both sides. What is the limiting reagent? The reactant that runs out first and caps the amount of product.
+
+Type: explain
+Q: Compare Acids and bases and Equilibrium. What is each one, and what is the key difference between them?
+Model: What does pH measure? The concentration of hydrogen ions on a logarithmic scale. What does it mean when a reaction is at equilibrium? Forward and reverse rates are equal, so concentrations stay constant.

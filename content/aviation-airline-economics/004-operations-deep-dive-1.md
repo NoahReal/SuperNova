@@ -82,3 +82,11 @@ Why: Scarce capacity is rationed by use-it-or-lose-it rules. Slots become valuab
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Point-to-point, Cost per available seat mile, RASM and yield, Aircraft turnaround).
 Model: Why do low-cost carriers favor point-to-point flying? Direct flights avoid connection costs and keep aircraft turning quickly at secondary airports. What is CASM? Airline operating cost divided by available seat miles flown. How do RASM and yield differ? RASM is revenue per available seat mile, yield is revenue per passenger mile actually flown.
+
+Type: explain
+Q: Compare Point-to-point and Cost per available seat mile. What is each one, and what is the key difference between them?
+Model: Why do low-cost carriers favor point-to-point flying? Direct flights avoid connection costs and keep aircraft turning quickly at secondary airports. What is CASM? Airline operating cost divided by available seat miles flown.
+
+Type: explain
+Q: Compare RASM and yield and Aircraft turnaround. What is each one, and what is the key difference between them?
+Model: How do RASM and yield differ? RASM is revenue per available seat mile, yield is revenue per passenger mile actually flown. Why does aircraft turnaround time matter? A plane earns money only when flying, so shorter gate time raises daily utilization.

@@ -98,7 +98,7 @@ A: USA
 Choices: MLS Cup 2022 ; Bundesliga (Germany) 2006-07
 
 Type: recall
-Q: Which championship fits this description: 3-2 (a.e.t.)
+Q: 3-2 (a.e.t.). Which championship is this?
 A: European Cup / UEFA Champions League 1958
 Choices: European Cup / UEFA Champions League 1971 ; European Cup / UEFA Champions League 1991
 
@@ -125,3 +125,16 @@ Choices: Seattle Sounders ; Bundesliga (Germany) 2006-07
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (CONCACAF Gold Cup 2023, CONCACAF Gold Cup 2025, UEFA Nations League 2019, UEFA Nations League 2021).
 Model: Who was the winner of CONCACAF Gold Cup 2023? Mexico. Who was the winner of CONCACAF Gold Cup 2025? Mexico. Who was the winner of UEFA Nations League 2019? Portugal.
+
+Type: explain
+Q: Compare CONCACAF Gold Cup 2023 and CONCACAF Gold Cup 2025. What is each one, and what is the key difference between them?
+Model: Who was the winner of CONCACAF Gold Cup 2023? Mexico. Who was the winner of CONCACAF Gold Cup 2025? Mexico.
+
+Type: explain
+Q: Compare UEFA Nations League 2019 and UEFA Nations League 2021. What is each one, and what is the key difference between them?
+Model: Who was the winner of UEFA Nations League 2019? Portugal. UEFA Nations League 2021: France.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Olympic football (men) 2016 ; UEFA Nations League 2019 ; UEFA Nations League 2021 ; CONCACAF Gold Cup 2023 ; CONCACAF Gold Cup 2025
+Why: Olympic football (men) 2016: 2016. UEFA Nations League 2019: 2019. UEFA Nations League 2021: 2021. CONCACAF Gold Cup 2023: 2023. CONCACAF Gold Cup 2025: 2025.

@@ -118,3 +118,11 @@ Why: It helps learners and typing. Calling it a dialect.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mandarin hello, Mandarin thanks, Mandarin goodbye, Mandarin sorry).
 Model: How do you say hello in Mandarin? Ni hao (你好). How do you say thank you in Mandarin? Xie xie (谢谢). How do you say goodbye in Mandarin? Zai jian (再见).
+
+Type: explain
+Q: Compare Mandarin hello and Mandarin thanks. What is each one, and what is the key difference between them?
+Model: How do you say hello in Mandarin? Ni hao (你好). How do you say thank you in Mandarin? Xie xie (谢谢).
+
+Type: explain
+Q: Compare Mandarin goodbye and Mandarin sorry. What is each one, and what is the key difference between them?
+Model: How do you say goodbye in Mandarin? Zai jian (再见). How do you say sorry in Mandarin? Dui bu qi (对不起).

@@ -117,3 +117,11 @@ Why: Example: It's time to move on. Often emotional.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Give in, Go over, Hold back, Iron out).
 Model: What does the phrasal verb “give in” mean? To surrender or yield. What does the phrasal verb “go over” mean? To review or examine something carefully. What does the phrasal verb “hold back” mean? To restrain yourself or prevent progress.
+
+Type: explain
+Q: Compare Give in and Go over. What is each one, and what is the key difference between them?
+Model: What does the phrasal verb “give in” mean? To surrender or yield. What does the phrasal verb “go over” mean? To review or examine something carefully.
+
+Type: explain
+Q: Compare Hold back and Iron out. What is each one, and what is the key difference between them?
+Model: What does the phrasal verb “hold back” mean? To restrain yourself or prevent progress. What does the phrasal verb “iron out” mean? To resolve small problems or differences.

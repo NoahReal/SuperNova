@@ -105,3 +105,11 @@ Why: Energy management is key. Lower speeds and battery limits.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Michael Schumacher, Lewis Hamilton, Cost cap, Qualifying format).
 Model: What did Schumacher achieve? Seven world titles, five with Ferrari from 2000 to 2004. What records does Hamilton hold? Seven world titles and most wins and poles in F1 history. What is the F1 cost cap? A limit on team spending, introduced in 2021, to level competition.
+
+Type: explain
+Q: Compare Michael Schumacher and Lewis Hamilton. What is each one, and what is the key difference between them?
+Model: What did Schumacher achieve? Seven world titles, five with Ferrari from 2000 to 2004. What records does Hamilton hold? Seven world titles and most wins and poles in F1 history.
+
+Type: explain
+Q: Compare Cost cap and Qualifying format. What is each one, and what is the key difference between them?
+Model: What is the F1 cost cap? A limit on team spending, introduced in 2021, to level competition. How is F1 grid decided? Three knockout qualifying sessions, with fastest lap setting pole.

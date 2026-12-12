@@ -118,3 +118,11 @@ Why: Courts refuse to assist. Enforcing it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Offer, Acceptance rule, Revocation, Option contract).
 Model: What distinguishes an offer from an invitation to treat? An offer shows willingness to be bound once accepted. What is the mirror image rule? Acceptance must match the offer exactly. When can an offer be revoked? Before acceptance, unless an option is bought.
+
+Type: explain
+Q: Compare Offer and Acceptance rule. What is each one, and what is the key difference between them?
+Model: What distinguishes an offer from an invitation to treat? An offer shows willingness to be bound once accepted. What is the mirror image rule? Acceptance must match the offer exactly.
+
+Type: explain
+Q: Compare Revocation and Option contract. What is each one, and what is the key difference between them?
+Model: When can an offer be revoked? Before acceptance, unless an option is bought. What is an option contract? A promise to keep an offer open in exchange for consideration.

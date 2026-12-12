@@ -105,3 +105,11 @@ Why: Narrow-bodies are cheaper per trip. Route demand decides.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Low-cost carriers, Airline alliances, Slot allocation, Airworthiness).
 Model: How do low-cost carriers cut costs? One aircraft type, quick turnarounds and extra fees. What do airline alliances offer? Shared networks, codeshares and loyalty programs. What is a slot at an airport? Permission to land or take off at a set time.
+
+Type: explain
+Q: Compare Low-cost carriers and Airline alliances. What is each one, and what is the key difference between them?
+Model: How do low-cost carriers cut costs? One aircraft type, quick turnarounds and extra fees. What do airline alliances offer? Shared networks, codeshares and loyalty programs.
+
+Type: explain
+Q: Compare Slot allocation and Airworthiness. What is each one, and what is the key difference between them?
+Model: What is a slot at an airport? Permission to land or take off at a set time. What does an airworthiness certificate show? An aircraft meets safety standards and is fit to fly.

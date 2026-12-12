@@ -68,3 +68,11 @@ Choices: A Treatise of Human Nature ; The Social Contract
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Utopia, Essays, Meditations on First Philosophy, Leviathan).
 Model: Which work is this: An island society without private property. Utopia. Which work is this: On cannibals, friendship, experience. Essays. Which work is this: "I think, therefore I am", mind-body dualism. Meditations on First Philosophy.
+
+Type: explain
+Q: Compare Utopia and Essays. What is each one, and what is the key difference between them?
+Model: Which work is this: An island society without private property. Utopia. Which work is this: On cannibals, friendship, experience. Essays.
+
+Type: explain
+Q: Compare Meditations on First Philosophy and Leviathan. What is each one, and what is the key difference between them?
+Model: Which work is this: "I think, therefore I am", mind-body dualism. Meditations on First Philosophy. Which work is this: Life in the state of nature is "nasty, brutish and short". Leviathan.

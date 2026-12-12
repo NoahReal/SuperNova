@@ -116,3 +116,11 @@ Why: Occupancy matters more than rate. Deep discounts can damage the brand.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Debt service coverage, Triple net lease, Gentrification, Rent control trade-off).
 Model: What is the debt service coverage ratio? NOI divided by annual debt payments, lenders want above about 1.25. What is a triple net lease? The tenant pays property taxes, insurance and maintenance on top of rent. What is gentrification? Wealthier residents move into a poorer area, raising prices and changing its character.
+
+Type: explain
+Q: Compare Debt service coverage and Triple net lease. What is each one, and what is the key difference between them?
+Model: What is the debt service coverage ratio? NOI divided by annual debt payments, lenders want above about 1.25. What is a triple net lease? The tenant pays property taxes, insurance and maintenance on top of rent.
+
+Type: explain
+Q: Compare Gentrification and Rent control trade-off. What is each one, and what is the key difference between them?
+Model: What is gentrification? Wealthier residents move into a poorer area, raising prices and changing its character. What is the main criticism of rent control? It can reduce supply and maintenance over time.

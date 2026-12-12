@@ -117,3 +117,11 @@ Why: Most reserves are held in dollars. Dependence gives the US sanctions power.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Flag of Canada, Flag of Japan, Flag of the UK, Pan-African colors).
 Model: What does Canada's flag show? A red maple leaf on a white square between two red bands, adopted in 1965. What does Japan's flag symbolize? A red disc for the sun on white, reflecting the name Land of the Rising Sun. What is the Union Jack made of? The crosses of England (St George), Scotland (St Andrew) and Ireland (St Patrick).
+
+Type: explain
+Q: Compare Flag of Canada and Flag of Japan. What is each one, and what is the key difference between them?
+Model: What does Canada's flag show? A red maple leaf on a white square between two red bands, adopted in 1965. What does Japan's flag symbolize? A red disc for the sun on white, reflecting the name Land of the Rising Sun.
+
+Type: explain
+Q: Compare Flag of the UK and Pan-African colors. What is each one, and what is the key difference between them?
+Model: What is the Union Jack made of? The crosses of England (St George), Scotland (St Andrew) and Ireland (St Patrick). What are the Pan-African colors? Red, gold and green, from Ethiopia's flag, adopted by many African states.

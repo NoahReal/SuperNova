@@ -105,3 +105,11 @@ Why: It is the current period. Age of dinosaurs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Permian, Triassic, Jurassic, Cretaceous).
 Model: What was the Permian extinction? The worst, killing about 90 percent of marine species. What began in the Triassic? Dinosaurs and early mammals. What is the Jurassic known for? Giant dinosaurs and early birds.
+
+Type: explain
+Q: Compare Permian and Triassic. What is each one, and what is the key difference between them?
+Model: What was the Permian extinction? The worst, killing about 90 percent of marine species. What began in the Triassic? Dinosaurs and early mammals.
+
+Type: explain
+Q: Compare Jurassic and Cretaceous. What is each one, and what is the key difference between them?
+Model: What is the Jurassic known for? Giant dinosaurs and early birds. How did the Cretaceous end? With an asteroid impact extinction about 66 million years ago.

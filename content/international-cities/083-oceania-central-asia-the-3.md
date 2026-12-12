@@ -97,3 +97,11 @@ Why: Wellington sits on a coast and as a national capital, at about 41.3°S, 174
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cairns, Alice Springs, Auckland, Wellington).
 Model: Where is Cairns, and what is it best known for? Australia. The base for the Great Barrier Reef. Where is Alice Springs, and what is it best known for? Australia. The outback town near Uluru. Where is Auckland, and what is it best known for? New Zealand. The City of Sails, built across volcanic cones.
+
+Type: explain
+Q: Compare Cairns and Alice Springs. What is each one, and what is the key difference between them?
+Model: Where is Cairns, and what is it best known for? Australia. The base for the Great Barrier Reef. Where is Alice Springs, and what is it best known for? Australia. The outback town near Uluru.
+
+Type: explain
+Q: Compare Auckland and Wellington. What is each one, and what is the key difference between them?
+Model: Where is Auckland, and what is it best known for? New Zealand. The City of Sails, built across volcanic cones. Where is Wellington, and what is it best known for? New Zealand. Windy waterfront capital with a cable car.

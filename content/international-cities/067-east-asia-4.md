@@ -97,3 +97,11 @@ Why: Jeju City sits on an island, on a coast and in a tropical climate, at about
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Seoul, Busan, Incheon, Jeju City).
 Model: Where is Seoul, and what is it best known for? South Korea. Palaces beside skyscrapers on the Han River, plus K-pop culture. Where is Busan, and what is it best known for? South Korea. A port city with beaches and a fish market. Where is Incheon, and what is it best known for? South Korea. Seoul's main airport and port.
+
+Type: explain
+Q: Compare Seoul and Busan. What is each one, and what is the key difference between them?
+Model: Where is Seoul, and what is it best known for? South Korea. Palaces beside skyscrapers on the Han River, plus K-pop culture. Where is Busan, and what is it best known for? South Korea. A port city with beaches and a fish market.
+
+Type: explain
+Q: Compare Incheon and Jeju City. What is each one, and what is the key difference between them?
+Model: Where is Incheon, and what is it best known for? South Korea. Seoul's main airport and port. Where is Jeju City, and what is it best known for? South Korea. Volcanic island known as Korea's Hawaii.

@@ -117,3 +117,11 @@ Why: Large empires struggled to pay for armies. China later reunified, Rome did 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Silk Road exchange, Ancient Mesopotamia, Code of Hammurabi, Phoenician trade).
 Model: What spread along the Silk Road? Silk, spices, religions, technologies and disease. Why did cities appear first in Mesopotamia? Irrigation farming in the Tigris and Euphrates valley produced surpluses. What was the Code of Hammurabi? A Babylonian law code (c. 1754 BCE) with penalties scaled by social class.
+
+Type: explain
+Q: Compare Silk Road exchange and Ancient Mesopotamia. What is each one, and what is the key difference between them?
+Model: What spread along the Silk Road? Silk, spices, religions, technologies and disease. Why did cities appear first in Mesopotamia? Irrigation farming in the Tigris and Euphrates valley produced surpluses.
+
+Type: explain
+Q: Compare Code of Hammurabi and Phoenician trade. What is each one, and what is the key difference between them?
+Model: What was the Code of Hammurabi? A Babylonian law code (c. 1754 BCE) with penalties scaled by social class. What did the Phoenicians contribute? Sea trade networks and an alphabet that spread to Greece.

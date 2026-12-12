@@ -117,3 +117,16 @@ Why: Warming makes it more accessible. Calling it a canal.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Medicare, Quiet Revolution, October Crisis, Referendums).
 Model: When did national medicare begin? The Medical Care Act of 1966 led to nationwide coverage by 1972. What was the Quiet Revolution? Rapid secularization and modernization of Quebec in the 1960s. What was the October Crisis? The 1970 FLQ kidnappings, leading to the War Measures Act.
+
+Type: explain
+Q: Compare Medicare and Quiet Revolution. What is each one, and what is the key difference between them?
+Model: When did national medicare begin? The Medical Care Act of 1966 led to nationwide coverage by 1972. What was the Quiet Revolution? Rapid secularization and modernization of Quebec in the 1960s.
+
+Type: explain
+Q: Compare October Crisis and Referendums. What is each one, and what is the key difference between them?
+Model: What was the October Crisis? The 1970 FLQ kidnappings, leading to the War Measures Act. When were the Quebec sovereignty referendums? 1980 and 1995.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Medicare ; October Crisis ; Referendums ; Meech Lake ; Nunavut
+Why: Medicare: 1966. October Crisis: 1970. Referendums: 1980. Meech Lake: 1987. Nunavut: 1999.

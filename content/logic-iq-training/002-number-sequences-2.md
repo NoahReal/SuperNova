@@ -117,3 +117,11 @@ Why: Each term multiplies by the next integer: 120 x 6 = 720. Reading it as simp
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Increasing gaps, Double plus one, Cubes, Powers of two gaps).
 Model: What comes next: 1, 2, 4, 7, 11, 16, ? 22. What comes next: 2, 5, 11, 23, ? 47. What comes next: 1, 8, 27, 64, ? 125.
+
+Type: explain
+Q: Compare Increasing gaps and Double plus one. What is each one, and what is the key difference between them?
+Model: What comes next: 1, 2, 4, 7, 11, 16, ? 22. What comes next: 2, 5, 11, 23, ? 47.
+
+Type: explain
+Q: Compare Cubes and Powers of two gaps. What is each one, and what is the key difference between them?
+Model: What comes next: 1, 8, 27, 64, ? 125. What comes next: 3, 5, 9, 17, 33, ? 65.

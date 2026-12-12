@@ -93,3 +93,11 @@ Why: Mackinder. None.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Peak oil, Sustainable yield, Externality, Property rights).
 Model: What is peak oil? The point of maximum extraction. What is sustainable yield? The harvest rate a resource can sustain. What is an externality? A cost or benefit falling on third parties.
+
+Type: explain
+Q: Compare Peak oil and Sustainable yield. What is each one, and what is the key difference between them?
+Model: What is peak oil? The point of maximum extraction. What is sustainable yield? The harvest rate a resource can sustain.
+
+Type: explain
+Q: Compare Externality and Property rights. What is each one, and what is the key difference between them?
+Model: What is an externality? A cost or benefit falling on third parties. Why do property rights matter for resources? They prevent overuse.

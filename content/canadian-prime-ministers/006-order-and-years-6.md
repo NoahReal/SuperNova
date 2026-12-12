@@ -117,3 +117,11 @@ Why: Say the order aloud as a chain, each name leading to the next. Canada count
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (PM number 17, PM number 18, PM number 19, PM number 20).
 Model: Who was Canada's 17th prime minister? John Turner. Who was Canada's 18th prime minister? Brian Mulroney. Who was Canada's 19th prime minister? Kim Campbell.
+
+Type: explain
+Q: Compare PM number 17 and PM number 18. What is each one, and what is the key difference between them?
+Model: Who was Canada's 17th prime minister? John Turner. Who was Canada's 18th prime minister? Brian Mulroney.
+
+Type: explain
+Q: Compare PM number 19 and PM number 20. What is each one, and what is the key difference between them?
+Model: Who was Canada's 19th prime minister? Kim Campbell. Who was Canada's 20th prime minister? Jean Chrétien.

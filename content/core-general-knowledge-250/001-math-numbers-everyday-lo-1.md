@@ -74,3 +74,11 @@ Choices: In a right triangle, a² + b² = c², where c is the hypotenuse. ; Two 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Order of operations (PEMDAS / BODMAS), Percentages are reversible, Percentage change asymmetry, Rule of 72 (core)).
 Model: Explain: Order of operations (PEMDAS / BODMAS). Parentheses/brackets, exponents/orders, multiplication/division (left to right), addition/subtraction (left to right). Explain: Percentages are reversible. 8% of 50 equals 50% of 8 (4). Explain: Percentage change asymmetry. A 50% drop followed by a 50% gain does not return to start (100 → 50 → 75).
+
+Type: explain
+Q: Compare Order of operations (PEMDAS / BODMAS) and Percentages are reversible. What is each one, and what is the key difference between them?
+Model: Explain: Order of operations (PEMDAS / BODMAS). Parentheses/brackets, exponents/orders, multiplication/division (left to right), addition/subtraction (left to right). Explain: Percentages are reversible. 8% of 50 equals 50% of 8 (4).
+
+Type: explain
+Q: Compare Percentage change asymmetry and Rule of 72 (core). What is each one, and what is the key difference between them?
+Model: Explain: Percentage change asymmetry. A 50% drop followed by a 50% gain does not return to start (100 → 50 → 75). Explain: Rule of 72. Divide 72 by an annual growth/interest rate to estimate how many years it takes for a value to double.

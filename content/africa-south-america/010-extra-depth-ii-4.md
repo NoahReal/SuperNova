@@ -117,3 +117,11 @@ Why: Beef and grain. Jungle.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mansa Musa, Timbuktu, Great Zimbabwe, Andes).
 Model: Who was Mansa Musa? The wealthy 14th-century ruler of Mali. Why was Timbuktu famous? A trading and learning centre in Mali. What was Great Zimbabwe? A medieval stone city of southern Africa.
+
+Type: explain
+Q: Compare Mansa Musa and Timbuktu. What is each one, and what is the key difference between them?
+Model: Who was Mansa Musa? The wealthy 14th-century ruler of Mali. Why was Timbuktu famous? A trading and learning centre in Mali.
+
+Type: explain
+Q: Compare Great Zimbabwe and Andes. What is each one, and what is the key difference between them?
+Model: What was Great Zimbabwe? A medieval stone city of southern Africa. What are the Andes? The longest continental mountain range, along western South America.

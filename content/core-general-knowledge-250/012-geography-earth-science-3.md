@@ -75,3 +75,11 @@ Choices: Asia, Africa, North America, South America, Antarctica, Europe, and Aus
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Deepest oceanic trench, Largest hot desert (core), Ring of Fire (core), Greenhouse effect (core)).
 Model: Explain: Deepest oceanic trench. Mariana Trench in the western Pacific (Challenger Deep is nearly 11,000 m down). Explain: Largest hot desert. The Sahara in North Africa, largest cold desert is Antarctica. Explain: Ring of Fire. A horseshoe-shaped basin around the Pacific Ocean known for frequent earthquakes and volcanic eruptions.
+
+Type: explain
+Q: Compare Deepest oceanic trench and Largest hot desert (core). What is each one, and what is the key difference between them?
+Model: Explain: Deepest oceanic trench. Mariana Trench in the western Pacific (Challenger Deep is nearly 11,000 m down). Explain: Largest hot desert. The Sahara in North Africa, largest cold desert is Antarctica.
+
+Type: explain
+Q: Compare Ring of Fire (core) and Greenhouse effect (core). What is each one, and what is the key difference between them?
+Model: Explain: Ring of Fire. A horseshoe-shaped basin around the Pacific Ocean known for frequent earthquakes and volcanic eruptions. Explain: Greenhouse effect. Certain atmospheric gases trap outgoing infrared heat, keeping Earth habitable while excess emissions warm the climate.

@@ -94,3 +94,11 @@ Why: Memory allows a faster second response. Some need boosters.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Innate vs adaptive, Antibody, T cells, MHC).
 Model: What is the difference between innate and adaptive immunity? Innate is fast and general, adaptive is slower, specific and remembers. What does an antibody do? It binds a specific antigen, marking it for destruction or neutralizing it. What is the role of helper and cytotoxic T cells? Helper T cells coordinate responses, cytotoxic T cells kill infected cells.
+
+Type: explain
+Q: Compare Innate vs adaptive and Antibody. What is each one, and what is the key difference between them?
+Model: What is the difference between innate and adaptive immunity? Innate is fast and general, adaptive is slower, specific and remembers. What does an antibody do? It binds a specific antigen, marking it for destruction or neutralizing it.
+
+Type: explain
+Q: Compare T cells and MHC. What is each one, and what is the key difference between them?
+Model: What is the role of helper and cytotoxic T cells? Helper T cells coordinate responses, cytotoxic T cells kill infected cells. What is MHC? Proteins that display antigen fragments on cell surfaces to T cells.

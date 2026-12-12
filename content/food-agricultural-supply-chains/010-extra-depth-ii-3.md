@@ -117,3 +117,11 @@ Why: Risk. Gambling.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Spoilage, Food hubs, Wholesale, Distributor).
 Model: How much food is wasted globally? About one third. What is a food hub? A facility aggregating local produce for buyers. What is a wholesaler? A business buying in bulk and selling to retailers.
+
+Type: explain
+Q: Compare Spoilage and Food hubs. What is each one, and what is the key difference between them?
+Model: How much food is wasted globally? About one third. What is a food hub? A facility aggregating local produce for buyers.
+
+Type: explain
+Q: Compare Wholesale and Distributor. What is each one, and what is the key difference between them?
+Model: What is a wholesaler? A business buying in bulk and selling to retailers. What does Sysco do? Distributes food to restaurants and institutions.

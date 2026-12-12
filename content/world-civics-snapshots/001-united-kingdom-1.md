@@ -116,3 +116,11 @@ Why: Moved appellate role out of the House of Lords. It cannot strike down statu
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (UK head of state, UK Parliament, UK voting system, UK PM selection).
 Model: Who is the UK head of state? The monarch, currently King Charles III. What are the two houses of the UK Parliament? The House of Commons and the House of Lords. How are UK MPs elected? First past the post in 650 constituencies.
+
+Type: explain
+Q: Compare UK head of state and UK Parliament. What is each one, and what is the key difference between them?
+Model: Who is the UK head of state? The monarch, currently King Charles III. What are the two houses of the UK Parliament? The House of Commons and the House of Lords.
+
+Type: explain
+Q: Compare UK voting system and UK PM selection. What is each one, and what is the key difference between them?
+Model: How are UK MPs elected? First past the post in 650 constituencies. How does someone become UK PM? By commanding a majority in the Commons, usually as the largest party leader.

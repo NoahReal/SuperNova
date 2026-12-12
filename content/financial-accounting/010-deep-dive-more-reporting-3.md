@@ -81,3 +81,11 @@ Why: Timing differences reverse. Complex to forecast.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lease accounting, Interim reporting, Auditor's report, Inventory turnover).
 Model: How did IFRS 16 change leases? Most leases now appear on the balance sheet. Why do public companies issue quarterly reports? Investors need timely information. What does an auditor's report tell users? Whether statements are fairly presented.
+
+Type: explain
+Q: Compare Lease accounting and Interim reporting. What is each one, and what is the key difference between them?
+Model: How did IFRS 16 change leases? Most leases now appear on the balance sheet. Why do public companies issue quarterly reports? Investors need timely information.
+
+Type: explain
+Q: Compare Auditor's report and Inventory turnover. What is each one, and what is the key difference between them?
+Model: What does an auditor's report tell users? Whether statements are fairly presented. What does inventory turnover show? How often inventory is sold and replaced.

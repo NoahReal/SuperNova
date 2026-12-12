@@ -118,3 +118,11 @@ Why: It portrays French society. Placing it in the 20th century.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Milton, Moliere, Voltaire, Goethe).
 Model: What is Paradise Lost? An epic poem about the fall of Adam and Eve. What did Moliere write? French comedies such as Tartuffe. What is Candide? A satire of optimism by Voltaire.
+
+Type: explain
+Q: Compare Milton and Moliere. What is each one, and what is the key difference between them?
+Model: What is Paradise Lost? An epic poem about the fall of Adam and Eve. What did Moliere write? French comedies such as Tartuffe.
+
+Type: explain
+Q: Compare Voltaire and Goethe. What is each one, and what is the key difference between them?
+Model: What is Candide? A satire of optimism by Voltaire. What is Goethe's Faust about? A scholar who makes a pact with the devil.

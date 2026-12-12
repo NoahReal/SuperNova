@@ -117,3 +117,11 @@ Why: Shape determines movement. Arthritis wears cartilage.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Senses, Hearing, Respiration control, Blood clotting).
 Model: How does vision work? Light enters the cornea and lens, focusing on the retina, where cells signal the brain. How does hearing work? Sound vibrates the eardrum and ossicles, moving fluid in the cochlea that triggers nerve signals. What triggers breathing? Rising carbon dioxide in blood signals the brainstem to breathe.
+
+Type: explain
+Q: Compare Senses and Hearing. What is each one, and what is the key difference between them?
+Model: How does vision work? Light enters the cornea and lens, focusing on the retina, where cells signal the brain. How does hearing work? Sound vibrates the eardrum and ossicles, moving fluid in the cochlea that triggers nerve signals.
+
+Type: explain
+Q: Compare Respiration control and Blood clotting. What is each one, and what is the key difference between them?
+Model: What triggers breathing? Rising carbon dioxide in blood signals the brainstem to breathe. How does blood clot? Platelets plug the wound and fibrin forms a mesh.

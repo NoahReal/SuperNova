@@ -94,3 +94,11 @@ Why: The probability of an event plus the probability of its complement equals 1
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Base rate neglect, Bayes' rule, Prosecutor's fallacy, Regression to the mean).
 Model: Why can a 99% accurate test still mostly give false positives for a rare disease? When the condition is rare, healthy people vastly outnumber sick ones, so even a small false-positive rate produces many false alarms. How should you update a belief when new evidence arrives? Multiply the prior odds by the likelihood ratio of the evidence to get the posterior odds. What is the prosecutor's fallacy? Confusing the probability of the evidence given innocence with the probability of innocence given the evidence.
+
+Type: explain
+Q: Compare Base rate neglect and Bayes' rule. What is each one, and what is the key difference between them?
+Model: Why can a 99% accurate test still mostly give false positives for a rare disease? When the condition is rare, healthy people vastly outnumber sick ones, so even a small false-positive rate produces many false alarms. How should you update a belief when new evidence arrives? Multiply the prior odds by the likelihood ratio of the evidence to get the posterior odds.
+
+Type: explain
+Q: Compare Prosecutor's fallacy and Regression to the mean. What is each one, and what is the key difference between them?
+Model: What is the prosecutor's fallacy? Confusing the probability of the evidence given innocence with the probability of innocence given the evidence. Why do extreme performances tend to be followed by more average ones? Extreme results combine skill and luck, luck does not repeat, so the next result drifts back toward the average.

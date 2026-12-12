@@ -68,3 +68,11 @@ Choices: Equals the number of protons in an atom's nucleus and defines the chemi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (pH scale, Chemical vs. physical change, Conservation of mass and energy, Newton's First Law (Inertia)).
 Model: Explain: pH scale. Runs 0 to 14, below 7 is acidic, 7 is neutral (pure water at 25°C), above 7 is basic/alkaline. Explain: Chemical vs. physical change. Physical changes alter form/state without changing chemical identity, chemical changes form new substances. Explain: Conservation of mass and energy. Mass and energy aren't created or destroyed in closed systems—only transformed.
+
+Type: explain
+Q: Compare pH scale and Chemical vs. physical change. What is each one, and what is the key difference between them?
+Model: Explain: pH scale. Runs 0 to 14, below 7 is acidic, 7 is neutral (pure water at 25°C), above 7 is basic/alkaline. Explain: Chemical vs. physical change. Physical changes alter form/state without changing chemical identity, chemical changes form new substances.
+
+Type: explain
+Q: Compare Conservation of mass and energy and Newton's First Law (Inertia). What is each one, and what is the key difference between them?
+Model: Explain: Conservation of mass and energy. Mass and energy aren't created or destroyed in closed systems—only transformed. Explain: Newton's First Law (Inertia). An object stays at rest or in uniform motion unless acted on by a net external force.

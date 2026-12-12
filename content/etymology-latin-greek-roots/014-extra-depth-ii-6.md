@@ -105,3 +105,11 @@ Why: Pandemic affects all people. Using few.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (hypo, auto, mono, bi).
 Model: What does hypo mean? Under or below. What does auto mean? Self. What does mono mean? One.
+
+Type: explain
+Q: Compare hypo and auto. What is each one, and what is the key difference between them?
+Model: What does hypo mean? Under or below. What does auto mean? Self.
+
+Type: explain
+Q: Compare mono and bi. What is each one, and what is the key difference between them?
+Model: What does mono mean? One. What does bi mean? Two.

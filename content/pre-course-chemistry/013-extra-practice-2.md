@@ -71,3 +71,11 @@ Why: Predicts bonding. Reversing the direction.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Exothermic reaction, Catalyst, Oxidation, Periodic trends).
 Model: What is an exothermic reaction? One that releases heat to the surroundings. What does a catalyst do? Lowers activation energy without being consumed. What is oxidation? Loss of electrons.
+
+Type: explain
+Q: Compare Exothermic reaction and Catalyst. What is each one, and what is the key difference between them?
+Model: What is an exothermic reaction? One that releases heat to the surroundings. What does a catalyst do? Lowers activation energy without being consumed.
+
+Type: explain
+Q: Compare Oxidation and Periodic trends. What is each one, and what is the key difference between them?
+Model: What is oxidation? Loss of electrons. How does electronegativity change across a period? It generally increases from left to right.

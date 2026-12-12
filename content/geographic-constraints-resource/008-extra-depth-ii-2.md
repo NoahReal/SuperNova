@@ -118,3 +118,11 @@ Why: Plains. River.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Navigable rivers, Climate, Latitude, Mountains).
 Model: Why do navigable rivers aid development? Cheap transport inland. How does climate shape agriculture? It limits crops and seasons. Why are tropics economically challenged? Disease and soil issues.
+
+Type: explain
+Q: Compare Navigable rivers and Climate. What is each one, and what is the key difference between them?
+Model: Why do navigable rivers aid development? Cheap transport inland. How does climate shape agriculture? It limits crops and seasons.
+
+Type: explain
+Q: Compare Latitude and Mountains. What is each one, and what is the key difference between them?
+Model: Why are tropics economically challenged? Disease and soil issues. How do mountains affect economies? Raise transport costs and limit land.

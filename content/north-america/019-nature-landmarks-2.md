@@ -45,55 +45,68 @@ Yellowstone National Park: World's first national park (1872), with geysers like
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: River that carved the Grand Canyon and supplies water to the Southwest.
+Q: River that carved the Grand Canyon and supplies water to the Southwest. Which natural wonder or landmark is this?
 A: Colorado River
 Choices: Blue Ridge Mountains ; Percé Rock
 
 Type: short
-Q: Which nature & landmark fits this description: Forms the Texas-Mexico border.
+Q: Forms the Texas-Mexico border. Which natural wonder or landmark is this?
 A: Rio Grande
 Choices: Atlantic Coastal Plain ; Gulf of Maine
 
 Type: short
-Q: Which nature & landmark fits this description: Long river of the Klondike Gold Rush.
+Q: Long river of the Klondike Gold Rush. Which natural wonder or landmark is this?
 A: Yukon River
 Choices: Mount Robson ; Tallgrass prairie
 
 Type: short
-Q: Which nature & landmark fits this description: Huge inland sea in northern Canada.
+Q: Huge inland sea in northern Canada. Which natural wonder or landmark is this?
 A: Hudson Bay
 Choices: Athabasca River ; Columbia River
 
 Type: short
-Q: Which nature & landmark fits this description: Large ocean basin bordered by the US, Mexico and Cuba (called the "Gulf of America" by the US government since 2025).
+Q: Large ocean basin bordered by the US, Mexico and Cuba (called the "Gulf of America" by the US government since 2025). Which natural wonder or landmark is this?
 A: Gulf of Mexico
 Choices: Continental Divide ; Puget Sound
 
 Type: short
-Q: Which nature & landmark fits this description: Between Nova Scotia and New Brunswick, with the world's highest tides.
+Q: Between Nova Scotia and New Brunswick, with the world's highest tides. Which natural wonder or landmark is this?
 A: Bay of Fundy
 Choices: Okanagan Valley ; Ring of Fire
 
 Type: short
-Q: Which nature & landmark fits this description: Tropical sea south of the Greater Antilles.
+Q: Tropical sea south of the Greater Antilles. Which natural wonder or landmark is this?
 A: Caribbean Sea
 Choices: Denali ; PEI National Park
 
 Type: short
-Q: Which nature & landmark fits this description: Arctic sea route through Canada's islands, long sought by explorers.
+Q: Arctic sea route through Canada's islands, long sought by explorers. Which natural wonder or landmark is this?
 A: Northwest Passage
 Choices: Gulf Coastal Plain ; Columbia Icefield
 
 Type: short
-Q: Which nature & landmark fits this description: Famous falls on the Ontario-New York border.
+Q: Famous falls on the Ontario-New York border. Which natural wonder or landmark is this?
 A: Niagara Falls
 Choices: Appalachian Mountains ; Yukon River
 
 Type: short
-Q: Which nature & landmark fits this description: Vast canyon carved by the Colorado River in Arizona.
+Q: Vast canyon carved by the Colorado River in Arizona. Which natural wonder or landmark is this?
 A: Grand Canyon
 Choices: Bay of Fundy ; Permafrost
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Colorado River, Rio Grande, Yukon River, Fraser River).
 Model: Colorado River: River that carved the Grand Canyon and supplies water to the Southwest. Rio Grande: Forms the Texas-Mexico border. Yukon River: Long river of the Klondike Gold Rush.
+
+Type: explain
+Q: Compare Colorado River and Rio Grande. What is each one, and what is the key difference between them?
+Model: Colorado River: River that carved the Grand Canyon and supplies water to the Southwest. Rio Grande: Forms the Texas-Mexico border.
+
+Type: explain
+Q: Compare Yukon River and Fraser River. What is each one, and what is the key difference between them?
+Model: Yukon River: Long river of the Klondike Gold Rush. Fraser River: BC's major river, known for salmon.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Yellowstone National Park ; Panama Canal ; Gulf of Mexico
+Why: Yellowstone National Park: 1872. Panama Canal: 1914. Gulf of Mexico: 2025.

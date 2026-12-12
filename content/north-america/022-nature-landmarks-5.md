@@ -45,55 +45,63 @@ Sierra Madre Occidental: Mountain range along Mexico's western side.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Rugged coastal range along BC and Alaska, rising straight from the Pacific.
+Q: Rugged coastal range along BC and Alaska, rising straight from the Pacific. Which natural wonder or landmark is this?
 A: Coast Mountains
 Choices: Glacier National Park ; Great Slave Lake
 
 Type: short
-Q: Which nature & landmark fits this description: Volcanic range from BC to California, including Mount Rainier and Mount St. Helens.
+Q: Volcanic range from BC to California, including Mount Rainier and Mount St. Helens. Which natural wonder or landmark is this?
 A: Cascade Range
 Choices: Alaska Range ; Columbia Plateau
 
 Type: short
-Q: Which nature & landmark fits this description: Arc of mountains in Alaska containing Denali.
+Q: Arc of mountains in Alaska containing Denali. Which natural wonder or landmark is this?
 A: Alaska Range
 Choices: Ohio River ; Great Basin
 
 Type: short
-Q: Which nature & landmark fits this description: Remote range along the Yukon-Northwest Territories border.
+Q: Remote range along the Yukon-Northwest Territories border. Which natural wonder or landmark is this?
 A: Mackenzie Mountains
 Choices: Nelson River ; Caribbean Sea
 
 Type: short
-Q: Which nature & landmark fits this description: Old, rounded mountains north of Montreal, popular for skiing.
+Q: Old, rounded mountains north of Montreal, popular for skiing. Which natural wonder or landmark is this?
 A: Laurentian Mountains
 Choices: Lake Superior ; Sierra Nevada
 
 Type: short
-Q: Which nature & landmark fits this description: Large forested mountain area in upstate New York.
+Q: Large forested mountain area in upstate New York. Which natural wonder or landmark is this?
 A: Adirondack Mountains
 Choices: Lesser Antilles ; Northumberland Strait
 
 Type: short
-Q: Which nature & landmark fits this description: Part of the Appalachians known for a bluish haze, in Virginia and North Carolina.
+Q: Part of the Appalachians known for a bluish haze, in Virginia and North Carolina. Which natural wonder or landmark is this?
 A: Blue Ridge Mountains
 Choices: Permafrost ; Rocky Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Appalachian range on the Tennessee-North Carolina border, the most visited US national park.
+Q: Appalachian range on the Tennessee-North Carolina border, the most visited US national park. Which natural wonder or landmark is this?
 A: Great Smoky Mountains
 Choices: Latitude 49th parallel ; Old Quebec
 
 Type: short
-Q: Which nature & landmark fits this description: Highland region in Missouri and Arkansas.
+Q: Highland region in Missouri and Arkansas. Which natural wonder or landmark is this?
 A: Ozark Mountains
 Choices: Greater Antilles ; Pico de Orizaba
 
 Type: short
-Q: Which nature & landmark fits this description: Arctic range across northern Alaska.
+Q: Arctic range across northern Alaska. Which natural wonder or landmark is this?
 A: Brooks Range
 Choices: Everglades ; Caribbean Sea
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Coast Mountains, Cascade Range, Alaska Range, Saint Elias Mountains).
 Model: Coast Mountains: Rugged coastal range along BC and Alaska, rising straight from the Pacific. Cascade Range: Volcanic range from BC to California, including Mount Rainier and Mount St. Helens. Alaska Range: Arc of mountains in Alaska containing Denali.
+
+Type: explain
+Q: Compare Coast Mountains and Cascade Range. What is each one, and what is the key difference between them?
+Model: Coast Mountains: Rugged coastal range along BC and Alaska, rising straight from the Pacific. Cascade Range: Volcanic range from BC to California, including Mount Rainier and Mount St. Helens.
+
+Type: explain
+Q: Compare Alaska Range and Saint Elias Mountains. What is each one, and what is the key difference between them?
+Model: Alaska Range: Arc of mountains in Alaska containing Denali. Saint Elias Mountains: Highest coastal range in the world, on the Yukon-Alaska border, home of Mount Logan.

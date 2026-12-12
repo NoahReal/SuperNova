@@ -106,3 +106,11 @@ Why: They are a major revenue source. Underestimating them.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Franchise, Salary cap, Luxury tax, Draft).
 Model: What is a sports franchise? A team licensed to operate within a league. What is a salary cap? A limit on total team payroll. What is a luxury tax? A penalty on payroll above a threshold.
+
+Type: explain
+Q: Compare Franchise and Salary cap. What is each one, and what is the key difference between them?
+Model: What is a sports franchise? A team licensed to operate within a league. What is a salary cap? A limit on total team payroll.
+
+Type: explain
+Q: Compare Luxury tax and Draft. What is each one, and what is the key difference between them?
+Model: What is a luxury tax? A penalty on payroll above a threshold. What is a sports draft? A system where teams select new players in order, often worst record first.

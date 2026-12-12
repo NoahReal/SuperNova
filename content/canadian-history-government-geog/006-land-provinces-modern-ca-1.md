@@ -92,3 +92,11 @@ Why: Newfoundland time runs a half-hour offset. Daylight saving rules vary by pr
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Provinces and territories (deep dive), Smallest and largest, Canadian Shield (deep dive), Bay of Fundy (deep dive)).
 Model: How many provinces and territories does Canada have? Ten provinces and three territories. Which province is smallest and which is largest by area? Prince Edward Island is smallest, Quebec is the largest province by area. What is the Canadian Shield? A huge region of ancient Precambrian rock covering much of eastern and central Canada.
+
+Type: explain
+Q: Compare Provinces and territories (deep dive) and Smallest and largest. What is each one, and what is the key difference between them?
+Model: How many provinces and territories does Canada have? Ten provinces and three territories. Which province is smallest and which is largest by area? Prince Edward Island is smallest, Quebec is the largest province by area.
+
+Type: explain
+Q: Compare Canadian Shield (deep dive) and Bay of Fundy (deep dive). What is each one, and what is the key difference between them?
+Model: What is the Canadian Shield? A huge region of ancient Precambrian rock covering much of eastern and central Canada. What is special about the Bay of Fundy? It has the highest tides in the world.

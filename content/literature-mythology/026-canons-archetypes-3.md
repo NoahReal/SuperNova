@@ -81,3 +81,11 @@ Why: Migration concentrated talent in Harlem. Patrons shaped what was published.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arthurian legend, The Bible as literature, Russian novels, Beowulf (deep dive)).
 Model: Who are key figures in Arthurian legend? King Arthur, Merlin, Guinevere, Lancelot and the Round Table. Why is the Bible influential in literature? Stories and phrases shaped English and Western writing, including the King James Version. What are major Russian novels? Tolstoy's War and Peace and Anna Karenina, Dostoevsky's Crime and Punishment.
+
+Type: explain
+Q: Compare Arthurian legend and The Bible as literature. What is each one, and what is the key difference between them?
+Model: Who are key figures in Arthurian legend? King Arthur, Merlin, Guinevere, Lancelot and the Round Table. Why is the Bible influential in literature? Stories and phrases shaped English and Western writing, including the King James Version.
+
+Type: explain
+Q: Compare Russian novels and Beowulf (deep dive). What is each one, and what is the key difference between them?
+Model: What are major Russian novels? Tolstoy's War and Peace and Anna Karenina, Dostoevsky's Crime and Punishment. What is Beowulf? An Old English epic of a hero fighting Grendel, a dragon and more.

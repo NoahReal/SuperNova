@@ -118,3 +118,11 @@ Why: It reduces bias. Only hiding from participants.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Psychology, Scientific method, Hypothesis, Independent variable).
 Model: What is psychology? The scientific study of behaviour and mental processes. Why is the scientific method used in psychology? It tests ideas against evidence to reduce bias. What makes a hypothesis testable? It makes a specific prediction that could be shown false.
+
+Type: explain
+Q: Compare Psychology and Scientific method. What is each one, and what is the key difference between them?
+Model: What is psychology? The scientific study of behaviour and mental processes. Why is the scientific method used in psychology? It tests ideas against evidence to reduce bias.
+
+Type: explain
+Q: Compare Hypothesis and Independent variable. What is each one, and what is the key difference between them?
+Model: What makes a hypothesis testable? It makes a specific prediction that could be shown false. What is the independent variable? The factor the researcher manipulates.

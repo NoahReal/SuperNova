@@ -117,3 +117,11 @@ Why: It comes from Pythagoras. Adding differences.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Completing square, Exponent rules, Negative exponent, Log rules).
 Model: What is completing the square? Rewriting a quadratic as a perfect square plus a constant. What is a^m times a^n? A to the power m plus n. What is a to the negative n? 1 divided by a^n.
+
+Type: explain
+Q: Compare Completing square and Exponent rules. What is each one, and what is the key difference between them?
+Model: What is completing the square? Rewriting a quadratic as a perfect square plus a constant. What is a^m times a^n? A to the power m plus n.
+
+Type: explain
+Q: Compare Negative exponent and Log rules. What is each one, and what is the key difference between them?
+Model: What is a to the negative n? 1 divided by a^n. What is log of ab? Log a plus log b.

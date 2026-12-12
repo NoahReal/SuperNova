@@ -93,3 +93,11 @@ Why: It shows underlying performance. It can hide shrinking traffic if prices ri
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Retail media networks, Barcode and POS data, Convenience store economics, Slow-moving inventory).
 Model: What are retail media networks? Retailers sell ad space to brands using their shopper data. What did barcode scanners change in retail? Real-time sales data allowed tighter inventory and pricing decisions. Where do convenience stores make most of their profit? On higher-margin items like drinks, snacks and tobacco, not fuel.
+
+Type: explain
+Q: Compare Retail media networks and Barcode and POS data. What is each one, and what is the key difference between them?
+Model: What are retail media networks? Retailers sell ad space to brands using their shopper data. What did barcode scanners change in retail? Real-time sales data allowed tighter inventory and pricing decisions.
+
+Type: explain
+Q: Compare Convenience store economics and Slow-moving inventory. What is each one, and what is the key difference between them?
+Model: Where do convenience stores make most of their profit? On higher-margin items like drinks, snacks and tobacco, not fuel. Why is slow inventory dangerous? It ties up cash, costs storage and may become obsolete.

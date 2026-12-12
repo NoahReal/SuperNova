@@ -134,3 +134,11 @@ Why: Nuremberg sits with a historic old town, at about 49.45°N, 11.1°E. Place 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Frankfurt, Cologne, Stuttgart, Dresden).
 Model: Frankfurt, Germany.: Germany's financial centre with a skyline. Where is Cologne, and what is it best known for? Germany. A giant Gothic cathedral on the Rhine. Where is Stuttgart, and what is it best known for? Germany. Mercedes-Benz and Porsche.
+
+Type: explain
+Q: Compare Frankfurt and Cologne. What is each one, and what is the key difference between them?
+Model: Frankfurt, Germany.: Germany's financial centre with a skyline. Where is Cologne, and what is it best known for? Germany. A giant Gothic cathedral on the Rhine.
+
+Type: explain
+Q: Compare Stuttgart and Dresden. What is each one, and what is the key difference between them?
+Model: Where is Stuttgart, and what is it best known for? Germany. Mercedes-Benz and Porsche. Where is Dresden, and what is it best known for? Germany. Baroque Elbe city rebuilt after the war.

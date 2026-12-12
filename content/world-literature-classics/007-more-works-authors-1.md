@@ -118,3 +118,11 @@ Why: He questioned conventions. Saying he wrote comedies.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Homer, The Iliad, The Odyssey, Virgil).
 Model: What are the two epics attributed to Homer? The Iliad and the Odyssey. What is the Iliad about? The wrath of Achilles during the Trojan War. What is the Odyssey about? Odysseus's ten-year journey home after Troy.
+
+Type: explain
+Q: Compare Homer and The Iliad. What is each one, and what is the key difference between them?
+Model: What are the two epics attributed to Homer? The Iliad and the Odyssey. What is the Iliad about? The wrath of Achilles during the Trojan War.
+
+Type: explain
+Q: Compare The Odyssey and Virgil. What is each one, and what is the key difference between them?
+Model: What is the Odyssey about? Odysseus's ten-year journey home after Troy. What did Virgil write? The Aeneid, Rome's epic about Aeneas.

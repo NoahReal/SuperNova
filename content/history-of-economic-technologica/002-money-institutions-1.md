@@ -82,3 +82,11 @@ Why: Productivity gains raise incomes and demand. Transitions are painful and un
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Joint-stock companies, Gold standard, Bretton Woods, Printing money and inflation).
 Model: Why were joint-stock companies important? They pooled capital from many investors with limited liability to fund risky ventures. Why did the gold standard end? Fixed exchange to gold limited governments' ability to respond to crises. What was Bretton Woods? A 1944 system pegging currencies to the dollar, itself convertible to gold.
+
+Type: explain
+Q: Compare Joint-stock companies and Gold standard. What is each one, and what is the key difference between them?
+Model: Why were joint-stock companies important? They pooled capital from many investors with limited liability to fund risky ventures. Why did the gold standard end? Fixed exchange to gold limited governments' ability to respond to crises.
+
+Type: explain
+Q: Compare Bretton Woods and Printing money and inflation. What is each one, and what is the key difference between them?
+Model: What was Bretton Woods? A 1944 system pegging currencies to the dollar, itself convertible to gold. Why does too much money cause inflation? More money chasing the same goods bids prices up.

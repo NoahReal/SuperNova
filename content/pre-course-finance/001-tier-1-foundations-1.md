@@ -82,3 +82,11 @@ Why: Duration and interest rate risk questions test this inverse relation. Belie
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Time value of money, Present and future value, Risk and return, Stocks vs bonds).
 Model: Why is a dollar today worth more than a dollar next year? It can earn a return, and inflation and risk reduce the value of future money. What do discounting and compounding do? Compounding moves value forward in time, discounting moves it back to today. Why do riskier assets have higher expected returns? Investors demand compensation for bearing risk, so prices adjust until expected returns reflect risk.
+
+Type: explain
+Q: Compare Time value of money and Present and future value. What is each one, and what is the key difference between them?
+Model: Why is a dollar today worth more than a dollar next year? It can earn a return, and inflation and risk reduce the value of future money. What do discounting and compounding do? Compounding moves value forward in time, discounting moves it back to today.
+
+Type: explain
+Q: Compare Risk and return and Stocks vs bonds. What is each one, and what is the key difference between them?
+Model: Why do riskier assets have higher expected returns? Investors demand compensation for bearing risk, so prices adjust until expected returns reflect risk. How do stocks and bonds differ? Stocks are ownership with residual claims, bonds are debt with fixed claims and priority in bankruptcy.

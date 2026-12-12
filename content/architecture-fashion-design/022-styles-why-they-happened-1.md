@@ -94,3 +94,11 @@ Why: Proportion and order replaced vertical height. Strict rules limited inventi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gothic architecture, Bauhaus, Modernism, Brutalism (deep dive)).
 Model: What made Gothic cathedrals possible? Pointed arches, ribbed vaults and flying buttresses carried weight outward, allowing tall walls and large windows. What did the Bauhaus school promote? Form follows function, uniting art, craft and industrial production, founded 1919 in Germany. What defined modernist architecture? Steel, glass and concrete, minimal ornament and open plans, as with Mies van der Rohe.
+
+Type: explain
+Q: Compare Gothic architecture and Bauhaus. What is each one, and what is the key difference between them?
+Model: What made Gothic cathedrals possible? Pointed arches, ribbed vaults and flying buttresses carried weight outward, allowing tall walls and large windows. What did the Bauhaus school promote? Form follows function, uniting art, craft and industrial production, founded 1919 in Germany.
+
+Type: explain
+Q: Compare Modernism and Brutalism (deep dive). What is each one, and what is the key difference between them?
+Model: What defined modernist architecture? Steel, glass and concrete, minimal ornament and open plans, as with Mies van der Rohe. What is Brutalism? A mid-century style using raw concrete (beton brut) in massive geometric forms.

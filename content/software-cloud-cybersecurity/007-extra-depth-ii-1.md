@@ -118,3 +118,11 @@ Why: Reduces latency. Encrypts.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cloud model, Elasticity, Region, Availability zone).
 Model: What are IaaS, PaaS and SaaS? Infrastructure, platform and software as a service. What is cloud elasticity? Scaling resources up or down with demand. What is a cloud region? A geographic area with data centres.
+
+Type: explain
+Q: Compare Cloud model and Elasticity. What is each one, and what is the key difference between them?
+Model: What are IaaS, PaaS and SaaS? Infrastructure, platform and software as a service. What is cloud elasticity? Scaling resources up or down with demand.
+
+Type: explain
+Q: Compare Region and Availability zone. What is each one, and what is the key difference between them?
+Model: What is a cloud region? A geographic area with data centres. What is an availability zone? An isolated data centre within a region.

@@ -97,3 +97,11 @@ Why: Dhaka sits on a river and as a national capital, at about 23.8°N, 90.4°E.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Karachi, Lahore, Islamabad, Dhaka).
 Model: Where is Karachi, and what is it best known for? Pakistan. Pakistan's largest city and main port. Where is Lahore, and what is it best known for? Pakistan. The Badshahi Mosque, food and Mughal gardens. Where is Islamabad, and what is it best known for? Pakistan. A planned capital under the Margalla Hills.
+
+Type: explain
+Q: Compare Karachi and Lahore. What is each one, and what is the key difference between them?
+Model: Where is Karachi, and what is it best known for? Pakistan. Pakistan's largest city and main port. Where is Lahore, and what is it best known for? Pakistan. The Badshahi Mosque, food and Mughal gardens.
+
+Type: explain
+Q: Compare Islamabad and Dhaka. What is each one, and what is the key difference between them?
+Model: Where is Islamabad, and what is it best known for? Pakistan. A planned capital under the Margalla Hills. Where is Dhaka, and what is it best known for? Bangladesh. One of the densest cities, a river capital known for rickshaws.

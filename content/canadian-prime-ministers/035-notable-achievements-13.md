@@ -104,3 +104,11 @@ Why: Pick the two that fit best and repeat them. Remember the context as well as
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Justin Trudeau: Carbon pricing, Justin Trudeau: Dental care and child ca, Justin Trudeau: signature legacy, Mark Carney: Ended consumer carbon price).
 Model: Which prime minister is linked to Carbon pricing (federal backstop from 2018)? Justin Trudeau. Which prime minister is linked to Dental care and child care (national dental plan and ten-dollar-a-day child care)? Justin Trudeau. Name two things Justin Trudeau is remembered for. Canada Child Benefit, Cannabis legalisation.
+
+Type: explain
+Q: Compare Justin Trudeau: Carbon pricing and Justin Trudeau: Dental care and child care. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Carbon pricing (federal backstop from 2018)? Justin Trudeau. Which prime minister is linked to Dental care and child care (national dental plan and ten-dollar-a-day child care)? Justin Trudeau.
+
+Type: explain
+Q: Compare Justin Trudeau: signature legacy and Mark Carney: Ended consumer carbon price. What is each one, and what is the key difference between them?
+Model: Name two things Justin Trudeau is remembered for. Canada Child Benefit, Cannabis legalisation. Which prime minister is linked to Ended consumer carbon price (one of his first acts in 2025)? Mark Carney.

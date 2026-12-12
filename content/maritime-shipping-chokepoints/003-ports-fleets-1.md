@@ -118,3 +118,11 @@ Why: The Baltic Dry Index tracks it. Ship orders lag demand so rates boom and cr
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Containerization, Ultra-large container ships, Flag of convenience, Alliances in liner shipping).
 Model: How did containerization change shipping? Standard steel boxes cut loading time and cost, enabling global supply chains. Why are container ships getting bigger? Larger ships lower cost per box on long routes. What is a flag of convenience? Registering a ship in a country like Panama or Liberia for lower taxes and lighter rules.
+
+Type: explain
+Q: Compare Containerization and Ultra-large container ships. What is each one, and what is the key difference between them?
+Model: How did containerization change shipping? Standard steel boxes cut loading time and cost, enabling global supply chains. Why are container ships getting bigger? Larger ships lower cost per box on long routes.
+
+Type: explain
+Q: Compare Flag of convenience and Alliances in liner shipping. What is each one, and what is the key difference between them?
+Model: What is a flag of convenience? Registering a ship in a country like Panama or Liberia for lower taxes and lighter rules. Why do container lines form alliances? They share ships on routes so each line offers more frequent service.

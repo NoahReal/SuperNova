@@ -112,3 +112,11 @@ Why: Small samples, flexible analysis and publication bias inflated results. It 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Replication crisis, Milgram experiment, Stanford prison experiment, Bystander effect).
 Model: What is the replication crisis in psychology? Many published findings failed to reproduce when repeated. What did Milgram's obedience study show? Most participants gave what they believed were severe shocks when told to by an authority. Why is the Stanford prison experiment doubted? Participants were coached and the design lacked controls.
+
+Type: explain
+Q: Compare Replication crisis and Milgram experiment. What is each one, and what is the key difference between them?
+Model: What is the replication crisis in psychology? Many published findings failed to reproduce when repeated. What did Milgram's obedience study show? Most participants gave what they believed were severe shocks when told to by an authority.
+
+Type: explain
+Q: Compare Stanford prison experiment and Bystander effect. What is each one, and what is the key difference between them?
+Model: Why is the Stanford prison experiment doubted? Participants were coached and the design lacked controls. What is the bystander effect? People are less likely to help when others are present.

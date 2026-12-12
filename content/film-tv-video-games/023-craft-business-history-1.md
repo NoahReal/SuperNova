@@ -93,3 +93,16 @@ Why: Wide release and marketing created events. Studios became reliant on big fr
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Three-act structure, Montage, Cinematography basics, Golden age of Hollywood).
 Model: What is three-act structure? Setup, confrontation and resolution. What is montage? Editing technique combining shots to compress time or create meaning, developed by Eisenstein. What does a wide shot versus close-up do? Wide shots establish setting, close-ups show emotion.
+
+Type: explain
+Q: Compare Three-act structure and Montage. What is each one, and what is the key difference between them?
+Model: What is three-act structure? Setup, confrontation and resolution. What is montage? Editing technique combining shots to compress time or create meaning, developed by Eisenstein.
+
+Type: explain
+Q: Compare Cinematography basics and Golden age of Hollywood. What is each one, and what is the key difference between them?
+Model: What does a wide shot versus close-up do? Wide shots establish setting, close-ups show emotion. What was the studio system? Major studios owned production, distribution and theaters until the 1948 Paramount decision.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Silent to sound ; Golden age of Hollywood ; Blockbuster era
+Why: Silent to sound: 1927. Golden age of Hollywood: 1948. Blockbuster era: 1975.

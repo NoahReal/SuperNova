@@ -117,3 +117,11 @@ Why: Scrutiny. Many.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Walmart, Costco, Aldi, Dollar store).
 Model: Why is Walmart cost-competitive? Scale and logistics. How does Costco make money? Membership fees with low markups. What is Aldi's model? Limited assortment and mostly private label.
+
+Type: explain
+Q: Compare Walmart and Costco. What is each one, and what is the key difference between them?
+Model: Why is Walmart cost-competitive? Scale and logistics. How does Costco make money? Membership fees with low markups.
+
+Type: explain
+Q: Compare Aldi and Dollar store. What is each one, and what is the key difference between them?
+Model: What is Aldi's model? Limited assortment and mostly private label. What drives dollar store economics? Small boxes, low prices and high volume.

@@ -83,7 +83,7 @@ A: Inter Milan
 Choices: Flamengo ; Franz Beckenbauer (West Germany)
 
 Type: short
-Q: Which championship fits this description: VfB Stuttgart
+Q: VfB Stuttgart. Which championship is this?
 A: Bundesliga (Germany) 2006-07
 Choices: Ballon d'Or Féminin (women) 2019 ; Ballon d'Or (men) 1960
 
@@ -113,7 +113,7 @@ A: Bayern Munich
 Choices: Ballon d'Or (men) 2018 ; Africa Cup of Nations (AFCON) 2010
 
 Type: short
-Q: Which championship fits this description: Leverkusen went unbeaten under Xabi Alonso
+Q: Leverkusen went unbeaten under Xabi Alonso. Which championship is this?
 A: Bundesliga (Germany) 2023-24
 Choices: Alfredo Di Stéfano (Spain) ; Ballon d'Or (men) 2007
 
@@ -125,3 +125,16 @@ Choices: Bundesliga (Germany) 2008-09 ; Liverpool
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Serie A (Italy) 2023-24, Serie A (Italy) 2024-25, Serie A (Italy) 2025-26, Bundesliga (Germany) 2004-05).
 Model: Who was the winner of Serie A (Italy) 2023-24? Inter Milan. Serie A (Italy) 2024-25: Napoli. Who was the winner of Serie A (Italy) 2025-26? Inter Milan.
+
+Type: explain
+Q: Compare Serie A (Italy) 2023-24 and Serie A (Italy) 2024-25. What is each one, and what is the key difference between them?
+Model: Who was the winner of Serie A (Italy) 2023-24? Inter Milan. Serie A (Italy) 2024-25: Napoli.
+
+Type: explain
+Q: Compare Serie A (Italy) 2025-26 and Bundesliga (Germany) 2004-05. What is each one, and what is the key difference between them?
+Model: Who was the winner of Serie A (Italy) 2025-26? Inter Milan. Who was the winner of Bundesliga (Germany) 2004-05? Bayern Munich.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Bundesliga (Germany) 2004-05 ; Bundesliga (Germany) 2005-06 ; Serie A (Italy) 2023-24 ; Serie A (Italy) 2024-25 ; Serie A (Italy) 2025-26
+Why: Bundesliga (Germany) 2004-05: 2004. Bundesliga (Germany) 2005-06: 2005. Serie A (Italy) 2023-24: 2023. Serie A (Italy) 2024-25: 2024. Serie A (Italy) 2025-26: 2025.

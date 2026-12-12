@@ -119,3 +119,11 @@ Why: It separates science from pseudoscience. Saying theories can be proven.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Socratic method, Plato, Aristotle, Descartes).
 Model: What is the Socratic method? Asking probing questions to expose assumptions. What are Plato's Forms? Perfect abstract realities of which things are imperfect copies. How did Aristotle differ from Plato on forms? He placed forms in things themselves.
+
+Type: explain
+Q: Compare Socratic method and Plato. What is each one, and what is the key difference between them?
+Model: What is the Socratic method? Asking probing questions to expose assumptions. What are Plato's Forms? Perfect abstract realities of which things are imperfect copies.
+
+Type: explain
+Q: Compare Aristotle and Descartes. What is each one, and what is the key difference between them?
+Model: How did Aristotle differ from Plato on forms? He placed forms in things themselves. What does cogito ergo sum mean? I think, therefore I am.

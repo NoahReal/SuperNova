@@ -95,3 +95,11 @@ Why: It is related to English. Romance.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Numbers Spanish, Numbers Italian, Numbers German, Reflexive).
 Model: What are one, two and three in Spanish? Uno, dos, tres. What are one, two and three in Italian? Uno, due, tre. What are one, two and three in German? Eins, zwei, drei.
+
+Type: explain
+Q: Compare Numbers Spanish and Numbers Italian. What is each one, and what is the key difference between them?
+Model: What are one, two and three in Spanish? Uno, dos, tres. What are one, two and three in Italian? Uno, due, tre.
+
+Type: explain
+Q: Compare Numbers German and Reflexive. What is each one, and what is the key difference between them?
+Model: What are one, two and three in German? Eins, zwei, drei. What is a reflexive verb? A verb whose action returns to the subject.

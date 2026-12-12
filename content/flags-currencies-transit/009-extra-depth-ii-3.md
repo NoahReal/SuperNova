@@ -109,3 +109,11 @@ Why: Bi-metallic. One dollar.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rupee, Franc, Peso, Real).
 Model: Which countries use rupees? India, Pakistan, Sri Lanka and others. Which currency does Switzerland use? The Swiss franc. Which countries use pesos? Mexico, Argentina and others in Latin America.
+
+Type: explain
+Q: Compare Rupee and Franc. What is each one, and what is the key difference between them?
+Model: Which countries use rupees? India, Pakistan, Sri Lanka and others. Which currency does Switzerland use? The Swiss franc.
+
+Type: explain
+Q: Compare Peso and Real. What is each one, and what is the key difference between them?
+Model: Which countries use pesos? Mexico, Argentina and others in Latin America. What is Brazil's currency? The real.

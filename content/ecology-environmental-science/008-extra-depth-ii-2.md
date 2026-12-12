@@ -117,3 +117,11 @@ Why: Limits growth. Birth rate.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Competitive exclusion, Succession, Primary succession, Biodiversity).
 Model: What does competitive exclusion state? Two species cannot occupy the same niche indefinitely. What is ecological succession? Gradual change in community composition over time. What is primary succession? Colonization of bare rock with no soil.
+
+Type: explain
+Q: Compare Competitive exclusion and Succession. What is each one, and what is the key difference between them?
+Model: What does competitive exclusion state? Two species cannot occupy the same niche indefinitely. What is ecological succession? Gradual change in community composition over time.
+
+Type: explain
+Q: Compare Primary succession and Biodiversity. What is each one, and what is the key difference between them?
+Model: What is primary succession? Colonization of bare rock with no soil. What are the levels of biodiversity? Genetic, species and ecosystem diversity.

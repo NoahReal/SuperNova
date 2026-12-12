@@ -31,40 +31,48 @@ Mike Lazaridis: Co-founder; funded the Perimeter Institute in Waterloo.
 ## Questions
 
 Type: short
-Q: Which tech people fits this description: Convolutional neural networks, Turing Award 2018.
+Q: Convolutional neural networks, Turing Award 2018. Which tech people is this?
 A: Yann LeCun
 Choices: Claude Shannon ; Tobias Lütke
 
 Type: short
-Q: Which tech people fits this description: Created ImageNet.
+Q: Created ImageNet. Which tech people is this?
 A: Fei-Fei Li
 Choices: Bill Gates ; Vint Cerf and Bob Kahn
 
 Type: short
-Q: Which tech people fits this description: Popularised machine learning education.
+Q: Popularised machine learning education. Which tech people is this?
 A: Andrew Ng
 Choices: Geoffrey Hinton ; Yann LeCun
 
 Type: short
-Q: Which tech people fits this description: Created Linux and Git.
+Q: Created Linux and Git. Which tech people is this?
 A: Linus Torvalds
 Choices: Steve Wozniak ; Satya Nadella
 
 Type: short
-Q: Which tech people fits this description: Pseudonymous creator of Bitcoin, identity unknown.
+Q: Pseudonymous creator of Bitcoin, identity unknown. Which tech people is this?
 A: Satoshi Nakamoto
 Choices: Dario Amodei ; Claude Shannon
 
 Type: short
-Q: Which tech people fits this description: German-born Canadian founder and CEO.
+Q: German-born Canadian founder and CEO. Which tech people is this?
 A: Tobias Lütke
 Choices: Geoffrey Hinton ; Ada Lovelace
 
 Type: short
-Q: Which tech people fits this description: Co-founder, funded the Perimeter Institute in Waterloo.
+Q: Co-founder, funded the Perimeter Institute in Waterloo. Which tech people is this?
 A: Mike Lazaridis
 Choices: Satoshi Nakamoto ; Yoshua Bengio
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Yann LeCun, Fei-Fei Li, Andrew Ng, Linus Torvalds).
 Model: Yann LeCun: Convolutional neural networks, Turing Award 2018. Fei-Fei Li: Created ImageNet. Andrew Ng: Popularised machine learning education.
+
+Type: explain
+Q: Compare Yann LeCun and Fei-Fei Li. What is each one, and what is the key difference between them?
+Model: Yann LeCun: Convolutional neural networks, Turing Award 2018. Fei-Fei Li: Created ImageNet.
+
+Type: explain
+Q: Compare Andrew Ng and Linus Torvalds. What is each one, and what is the key difference between them?
+Model: Andrew Ng: Popularised machine learning education. Linus Torvalds: Created Linux and Git.

@@ -107,3 +107,11 @@ Why: It measures how far sales can fall before the firm makes a loss. Confusing 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Retained earnings, Cost of goods sold, Standard costing, Cost behaviour).
 Model: What does retained earnings represent? Cumulative profits kept in the business rather than paid as dividends. With beginning inventory 100, purchases 400 and ending inventory 150, what is COGS? 350: 100 + 400 minus 150. What is a standard cost variance? The difference between actual cost and the planned standard cost.
+
+Type: explain
+Q: Compare Retained earnings and Cost of goods sold. What is each one, and what is the key difference between them?
+Model: What does retained earnings represent? Cumulative profits kept in the business rather than paid as dividends. With beginning inventory 100, purchases 400 and ending inventory 150, what is COGS? 350: 100 + 400 minus 150.
+
+Type: explain
+Q: Compare Standard costing and Cost behaviour. What is each one, and what is the key difference between them?
+Model: What is a standard cost variance? The difference between actual cost and the planned standard cost. What is the difference between a fixed cost and a variable cost? A fixed cost stays the same in total as activity changes within a relevant range, a variable cost changes in total in proportion to activity.

@@ -94,3 +94,16 @@ Why: Two networks competing made realistic image generation possible. They were 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (1943 · McCulloch–Pitts neuron, 1958 · Perceptron, 1986 · Backpropagation popularised, 1998 · LeNet-5).
 Model: What did McCulloch and Pitts propose in 1943? A mathematical model of a neuron as a logic unit, the first formal artificial neuron. What was built in 1958? Rosenblatt's perceptron, a machine that learned to classify simple images. Why is 1986 a landmark year? Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks.
+
+Type: explain
+Q: Compare 1943 · McCulloch–Pitts neuron and 1958 · Perceptron. What is each one, and what is the key difference between them?
+Model: What did McCulloch and Pitts propose in 1943? A mathematical model of a neuron as a logic unit, the first formal artificial neuron. What was built in 1958? Rosenblatt's perceptron, a machine that learned to classify simple images.
+
+Type: explain
+Q: Compare 1986 · Backpropagation popularised and 1998 · LeNet-5. What is each one, and what is the key difference between them?
+Model: Why is 1986 a landmark year? Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks. What was LeNet-5? Yann LeCun's convolutional network that read handwritten digits on bank cheques.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: 1943 · McCulloch–Pitts neuron ; 1958 · Perceptron ; 1986 · Backpropagation popularised ; 2012 · AlexNet ; 2014 · GANs
+Why: 1943 · McCulloch–Pitts neuron: 1943. 1958 · Perceptron: 1958. 1986 · Backpropagation popularised: 1986. 2012 · AlexNet: 2012. 2014 · GANs: 2014.

@@ -70,3 +70,11 @@ Why: Decision analysis problems all reduce to relevant costs. Including sunk or 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Accrual vs cash profit, Product vs period costs, Overhead allocation, Relevant costs).
 Model: A firm shows profit but is short of cash. How is that possible? Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit. Is a factory supervisor's salary a product cost or period cost? Product cost, as manufacturing overhead included in inventory until sold. Why use a predetermined overhead rate? Overhead is known only at period end, but products need cost estimates during production.
+
+Type: explain
+Q: Compare Accrual vs cash profit and Product vs period costs. What is each one, and what is the key difference between them?
+Model: A firm shows profit but is short of cash. How is that possible? Profit includes credit sales, non-cash expenses and timing differences, so cash can lag profit. Is a factory supervisor's salary a product cost or period cost? Product cost, as manufacturing overhead included in inventory until sold.
+
+Type: explain
+Q: Compare Overhead allocation and Relevant costs. What is each one, and what is the key difference between them?
+Model: Why use a predetermined overhead rate? Overhead is known only at period end, but products need cost estimates during production. When deciding to accept a special order, which costs matter? Only future costs that differ between alternatives, sunk and unavoidable costs are ignored.

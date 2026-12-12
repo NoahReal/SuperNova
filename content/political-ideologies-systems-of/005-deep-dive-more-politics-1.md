@@ -94,3 +94,11 @@ Why: Encourages coalitions. Smaller parties gain influence.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Federalism, Unitary state, Parliamentary system, Presidential system).
 Model: What is federalism? Power is divided between national and regional governments. What is a unitary state? Central government holds ultimate authority. How does a parliamentary system choose the executive? The legislature selects the government, led by a prime minister.
+
+Type: explain
+Q: Compare Federalism and Unitary state. What is each one, and what is the key difference between them?
+Model: What is federalism? Power is divided between national and regional governments. What is a unitary state? Central government holds ultimate authority.
+
+Type: explain
+Q: Compare Parliamentary system and Presidential system. What is each one, and what is the key difference between them?
+Model: How does a parliamentary system choose the executive? The legislature selects the government, led by a prime minister. How does a presidential system differ? The president is elected separately from the legislature.

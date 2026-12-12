@@ -118,3 +118,11 @@ Why: Drink early. Wait for thirst.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rule of threes, Hypothermia, Shelter, Cotton).
 Model: What is the survival rule of threes? Three minutes without air, three days without water, three weeks without food. What is hypothermia? Dangerously low body temperature. Why prioritize shelter? Exposure kills fastest in cold or wet conditions.
+
+Type: explain
+Q: Compare Rule of threes and Hypothermia. What is each one, and what is the key difference between them?
+Model: What is the survival rule of threes? Three minutes without air, three days without water, three weeks without food. What is hypothermia? Dangerously low body temperature.
+
+Type: explain
+Q: Compare Shelter and Cotton. What is each one, and what is the key difference between them?
+Model: Why prioritize shelter? Exposure kills fastest in cold or wet conditions. Why avoid cotton in cold wet weather? It holds water and loses insulation.

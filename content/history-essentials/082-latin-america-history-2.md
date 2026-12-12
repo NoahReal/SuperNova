@@ -31,40 +31,48 @@ Haiti independence: First independent Latin American nation.
 ## Questions
 
 Type: short
-Q: Which latin america history fits this description: Split new lands between Spain and Portugal, why Brazil speaks Portuguese.
+Q: Split new lands between Spain and Portugal, why Brazil speaks Portuguese. Which latin america history is this?
 A: Treaty of Tordesillas
 Choices: NAFTA and the Zapatista uprising ; Salvadoran Civil War
 
 Type: short
-Q: Which latin america history fits this description: Cortés with Indigenous allies, smallpox devastated the population.
+Q: Cortés with Indigenous allies, smallpox devastated the population. Which latin america history is this?
 A: Conquest of the Aztecs
 Choices: Chilean coup ; Spanish American wars of independence
 
 Type: short
-Q: Which latin america history fits this description: Pizarro captured Atahualpa.
+Q: Pizarro captured Atahualpa. Which latin america history is this?
 A: Conquest of the Incas
 Choices: Panama Canal opens ; Argentina's "Dirty War"
 
 Type: short
-Q: Which latin america history fits this description: Pedro Álvares Cabral.
+Q: Pedro Álvares Cabral. Which latin america history is this?
 A: Portugal reaches Brazil
 Choices: Chilean coup ; Conquest of the Incas
 
 Type: short
-Q: Which latin america history fits this description: Bolivian silver funded the Spanish Empire.
+Q: Bolivian silver funded the Spanish Empire. Which latin america history is this?
 A: Potosí silver discovered
 Choices: Argentina's "Dirty War" ; Cuban independence from Spain
 
 Type: short
-Q: Which latin america history fits this description: Major Indigenous uprising in Peru.
+Q: Major Indigenous uprising in Peru. Which latin america history is this?
 A: Túpac Amaru II rebellion
 Choices: Potosí silver discovered ; Brazil abolishes slavery
 
 Type: short
-Q: Which latin america history fits this description: First independent Latin American nation.
+Q: First independent Latin American nation. Which latin america history is this?
 A: Haiti independence
 Choices: Colombia peace deal with FARC ; Salvadoran Civil War
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Treaty of Tordesillas, Conquest of the Aztecs, Conquest of the Incas, Portugal reaches Brazil).
 Model: Treaty of Tordesillas: Split new lands between Spain and Portugal, why Brazil speaks Portuguese. Conquest of the Aztecs: Cortés with Indigenous allies, smallpox devastated the population. Conquest of the Incas: Pizarro captured Atahualpa.
+
+Type: explain
+Q: Compare Treaty of Tordesillas and Conquest of the Aztecs. What is each one, and what is the key difference between them?
+Model: Treaty of Tordesillas: Split new lands between Spain and Portugal, why Brazil speaks Portuguese. Conquest of the Aztecs: Cortés with Indigenous allies, smallpox devastated the population.
+
+Type: explain
+Q: Compare Conquest of the Incas and Portugal reaches Brazil. What is each one, and what is the key difference between them?
+Model: Conquest of the Incas: Pizarro captured Atahualpa. Portugal reaches Brazil: Pedro Álvares Cabral.

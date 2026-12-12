@@ -105,3 +105,11 @@ Why: Artists earn little per stream. Assuming large payments.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Collective bargaining, Lockout, Relegation, Closed leagues).
 Model: What is a collective bargaining agreement? A contract between a league and players' union on pay and conditions. What is a lockout? Owners stop play during a labour dispute. What is promotion and relegation? Clubs move between divisions based on results.
+
+Type: explain
+Q: Compare Collective bargaining and Lockout. What is each one, and what is the key difference between them?
+Model: What is a collective bargaining agreement? A contract between a league and players' union on pay and conditions. What is a lockout? Owners stop play during a labour dispute.
+
+Type: explain
+Q: Compare Relegation and Closed leagues. What is each one, and what is the key difference between them?
+Model: What is promotion and relegation? Clubs move between divisions based on results. What is a closed league? One with fixed membership and no relegation, as in North American majors.

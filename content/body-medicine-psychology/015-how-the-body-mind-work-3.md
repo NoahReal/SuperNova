@@ -81,3 +81,11 @@ Why: Rewards increase repetition. Punishment can cause fear.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (DNA and genes, Gut microbiome, Stress response, Classical conditioning (deep dive)).
 Model: What is a gene? A DNA segment coding for a protein or function. What does the gut microbiome do? Trillions of microbes aid digestion, train immunity and make vitamins. What is the fight-or-flight response? Adrenaline and cortisol prepare the body for action.
+
+Type: explain
+Q: Compare DNA and genes and Gut microbiome. What is each one, and what is the key difference between them?
+Model: What is a gene? A DNA segment coding for a protein or function. What does the gut microbiome do? Trillions of microbes aid digestion, train immunity and make vitamins.
+
+Type: explain
+Q: Compare Stress response and Classical conditioning (deep dive). What is each one, and what is the key difference between them?
+Model: What is the fight-or-flight response? Adrenaline and cortisol prepare the body for action. What did Pavlov show? A neutral cue paired with food produced salivation alone.

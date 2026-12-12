@@ -119,3 +119,16 @@ Why: It ended the Cold War. Saying 1989.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World War II, Holocaust, United Nations, Cold War).
 Model: When did World War II begin and end? 1939 to 1945. What was the Holocaust? The Nazi genocide of six million Jews, plus other persecuted groups. Why was the UN created? To maintain peace and cooperation after WWII, in 1945.
+
+Type: explain
+Q: Compare World War II and Holocaust. What is each one, and what is the key difference between them?
+Model: When did World War II begin and end? 1939 to 1945. What was the Holocaust? The Nazi genocide of six million Jews, plus other persecuted groups.
+
+Type: explain
+Q: Compare United Nations and Cold War. What is each one, and what is the key difference between them?
+Model: Why was the UN created? To maintain peace and cooperation after WWII, in 1945. What was the Cold War? A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: World War II ; United Nations ; Cold War ; Berlin Wall ; Soviet collapse
+Why: World War II: 1939. United Nations: 1945. Cold War: 1947. Berlin Wall: 1989. Soviet collapse: 1991.

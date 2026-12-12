@@ -117,3 +117,11 @@ Why: Cities left with unused venues. Bidding has declined.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Big Three, The Masters, Par, Handicap).
 Model: Who are tennis's Big Three? Federer, Nadal and Djokovic. What is The Masters? The first golf major of the year, at Augusta National. What does par mean in golf? The expected number of strokes for a hole.
+
+Type: explain
+Q: Compare The Big Three and The Masters. What is each one, and what is the key difference between them?
+Model: Who are tennis's Big Three? Federer, Nadal and Djokovic. What is The Masters? The first golf major of the year, at Augusta National.
+
+Type: explain
+Q: Compare Par and Handicap. What is each one, and what is the key difference between them?
+Model: What does par mean in golf? The expected number of strokes for a hole. What does a golf handicap do? Adjusts scores so players of different ability compete evenly.

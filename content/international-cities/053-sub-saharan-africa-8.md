@@ -97,3 +97,11 @@ Why: Harare sits on open plains and as a national capital, at about 17.8°S, 31.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arusha, Lusaka, Livingstone, Harare).
 Model: Where is Arusha, and what is it best known for? Tanzania. The safari gateway to Serengeti and Kilimanjaro. Where is Lusaka, and what is it best known for? Zambia. The capital of Zambia, with the Victoria Falls to the south. Where is Livingstone, and what is it best known for? Zambia. The town at Victoria Falls on the Zambezi.
+
+Type: explain
+Q: Compare Arusha and Lusaka. What is each one, and what is the key difference between them?
+Model: Where is Arusha, and what is it best known for? Tanzania. The safari gateway to Serengeti and Kilimanjaro. Where is Lusaka, and what is it best known for? Zambia. The capital of Zambia, with the Victoria Falls to the south.
+
+Type: explain
+Q: Compare Livingstone and Harare. What is each one, and what is the key difference between them?
+Model: Where is Livingstone, and what is it best known for? Zambia. The town at Victoria Falls on the Zambezi. Where is Harare, and what is it best known for? Zimbabwe. A tree-lined capital in the highlands.

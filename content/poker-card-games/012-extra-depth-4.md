@@ -93,3 +93,11 @@ Why: Low score wins. Collecting them.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Card counting, House edge, Solitaire, Rummy).
 Model: What is card counting? Tracking high and low cards to estimate advantage. What is the house edge? The casino's average advantage per bet. What is solitaire? A one-player card game.
+
+Type: explain
+Q: Compare Card counting and House edge. What is each one, and what is the key difference between them?
+Model: What is card counting? Tracking high and low cards to estimate advantage. What is the house edge? The casino's average advantage per bet.
+
+Type: explain
+Q: Compare Solitaire and Rummy. What is each one, and what is the key difference between them?
+Model: What is solitaire? A one-player card game. What is the goal in rummy? Form sets and runs.

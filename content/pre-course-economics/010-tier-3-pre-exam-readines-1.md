@@ -69,3 +69,11 @@ Why: Fiscal policy questions rely on it. Using the formula when leakages are lar
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Real vs nominal, Deadweight loss, Monetary policy, Multiplier effect).
 Model: Why do economists adjust for inflation? Nominal changes can hide changes in purchasing power, real values compare actual quantities. Why do taxes create deadweight loss? They stop mutually beneficial trades. How does raising interest rates slow inflation? It makes borrowing costlier, reducing spending and demand.
+
+Type: explain
+Q: Compare Real vs nominal and Deadweight loss. What is each one, and what is the key difference between them?
+Model: Why do economists adjust for inflation? Nominal changes can hide changes in purchasing power, real values compare actual quantities. Why do taxes create deadweight loss? They stop mutually beneficial trades.
+
+Type: explain
+Q: Compare Monetary policy and Multiplier effect. What is each one, and what is the key difference between them?
+Model: How does raising interest rates slow inflation? It makes borrowing costlier, reducing spending and demand. Why can a rise in spending increase GDP by more than the initial amount? One person's spending becomes another's income, repeated through rounds.

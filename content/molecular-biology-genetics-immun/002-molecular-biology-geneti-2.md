@@ -93,3 +93,11 @@ Why: Marks silence or activate genes. Many effects reset between generations.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dominance, Linked genes, Gene regulation, CRISPR).
 Model: What is a dominant allele? One that masks a recessive allele in heterozygotes. Why do linked genes violate independent assortment? Genes close together on a chromosome tend to be inherited together. What does the lac operon show? Bacteria switch genes on only when lactose is present.
+
+Type: explain
+Q: Compare Dominance and Linked genes. What is each one, and what is the key difference between them?
+Model: What is a dominant allele? One that masks a recessive allele in heterozygotes. Why do linked genes violate independent assortment? Genes close together on a chromosome tend to be inherited together.
+
+Type: explain
+Q: Compare Gene regulation and CRISPR. What is each one, and what is the key difference between them?
+Model: What does the lac operon show? Bacteria switch genes on only when lactose is present. How does CRISPR-Cas9 edit genes? A guide RNA directs Cas9 to cut a target DNA sequence.

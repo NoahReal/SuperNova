@@ -105,3 +105,11 @@ Why: At 3 percent prices double in about 24 years. It is an estimate, not exact.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Real vs nominal, Shrinkflation, Core inflation, Wage-price spiral).
 Model: What is the difference between real and nominal values? Nominal is the face amount, real is adjusted for inflation. What is shrinkflation? Products shrink in size while prices stay the same. What is core inflation? Inflation excluding volatile items like food and energy.
+
+Type: explain
+Q: Compare Real vs nominal and Shrinkflation. What is each one, and what is the key difference between them?
+Model: What is the difference between real and nominal values? Nominal is the face amount, real is adjusted for inflation. What is shrinkflation? Products shrink in size while prices stay the same.
+
+Type: explain
+Q: Compare Core inflation and Wage-price spiral. What is each one, and what is the key difference between them?
+Model: What is core inflation? Inflation excluding volatile items like food and energy. What is a wage-price spiral? Higher wages raise costs, leading to higher prices, then higher wage demands.

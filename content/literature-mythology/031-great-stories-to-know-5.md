@@ -89,3 +89,11 @@ Choices: Divine Comedy ; The Decameron
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anna Karenina, Madame Bovary, Adventures of Huckleberry Finn, Alice's Adventures in Wonderland).
 Model: Which work is this: Anna's affair with Vronsky and Levin's search for meaning. Anna Karenina. Which work is this: Emma Bovary's affairs and debts destroy her. Madame Bovary. Which work is this: Huck and the escaped slave Jim raft down the Mississippi. Adventures of Huckleberry Finn.
+
+Type: explain
+Q: Compare Anna Karenina and Madame Bovary. What is each one, and what is the key difference between them?
+Model: Which work is this: Anna's affair with Vronsky and Levin's search for meaning. Anna Karenina. Which work is this: Emma Bovary's affairs and debts destroy her. Madame Bovary.
+
+Type: explain
+Q: Compare Adventures of Huckleberry Finn and Alice's Adventures in Wonderland. What is each one, and what is the key difference between them?
+Model: Which work is this: Huck and the escaped slave Jim raft down the Mississippi. Adventures of Huckleberry Finn. Which work is this: Alice falls down a rabbit hole. Alice's Adventures in Wonderland.

@@ -33,45 +33,53 @@ Amortization: Same idea for intangible assets like patents, or paying down a loa
 ## Questions
 
 Type: short
-Q: Which accounting fits this description: When unsure, don't overstate assets or income.
+Q: When unsure, don't overstate assets or income. Which accounting is this?
 A: Conservatism / prudence
 Choices: Accounts receivable / payable ; Gross margin
 
 Type: short
-Q: Which accounting fits this description: Snapshot of assets, liabilities and equity at a point in time.
+Q: Snapshot of assets, liabilities and equity at a point in time. Which accounting is this?
 A: Balance sheet
 Choices: Debits and credits ; Variance analysis
 
 Type: short
-Q: Which accounting fits this description: Revenue minus expenses over a period = net income (profit).
+Q: Revenue minus expenses over a period = net income (profit). Which accounting is this?
 A: Income statement
 Choices: ROE / ROA ; Double-entry bookkeeping
 
 Type: short
-Q: Which accounting fits this description: Cash from operating, investing and financing activities.
+Q: Cash from operating, investing and financing activities. Which accounting is this?
 A: Cash flow statement
 Choices: Contribution margin ; Job-order vs process costing
 
 Type: short
-Q: Which accounting fits this description: How owners' equity changed (net income, dividends, share issues).
+Q: How owners' equity changed (net income, dividends, share issues). Which accounting is this?
 A: Statement of changes in equity
 Choices: Cash flow statement ; Contribution margin
 
 Type: short
-Q: Which accounting fits this description: Due or used within one year vs longer.
+Q: Due or used within one year vs longer. Which accounting is this?
 A: Current vs non-current
 Choices: Income statement ; Depreciation
 
 Type: short
-Q: Which accounting fits this description: Spreading a long-lived asset's cost over its useful life (straight-line, declining balance).
+Q: Spreading a long-lived asset's cost over its useful life (straight-line, declining balance). Which accounting is this?
 A: Depreciation
 Choices: Managerial accounting ; Inventory methods
 
 Type: short
-Q: Which accounting fits this description: Same idea for intangible assets like patents, or paying down a loan.
+Q: Same idea for intangible assets like patents, or paying down a loan. Which accounting is this?
 A: Amortization
 Choices: Break-even point ; Accrual vs cash basis
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Conservatism / prudence, Balance sheet, Income statement, Cash flow statement).
 Model: Conservatism / prudence: When unsure, don't overstate assets or income. Balance sheet: Snapshot of assets, liabilities and equity at a point in time. Income statement: Revenue minus expenses over a period = net income (profit).
+
+Type: explain
+Q: Compare Conservatism / prudence and Balance sheet. What is each one, and what is the key difference between them?
+Model: Conservatism / prudence: When unsure, don't overstate assets or income. Balance sheet: Snapshot of assets, liabilities and equity at a point in time.
+
+Type: explain
+Q: Compare Income statement and Cash flow statement. What is each one, and what is the key difference between them?
+Model: Income statement: Revenue minus expenses over a period = net income (profit). Cash flow statement: Cash from operating, investing and financing activities.

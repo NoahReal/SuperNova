@@ -93,3 +93,11 @@ Why: Restrict dividends or debt. Violations trigger default.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Terminal value, Dividend policy, Share buybacks, Working capital management).
 Model: Why is terminal value risky? It often makes up most of the valuation and depends on growth assumptions. Why might firms pay dividends? They return surplus cash and signal confidence. What does a buyback do? Reduces shares outstanding, raising earnings per share.
+
+Type: explain
+Q: Compare Terminal value and Dividend policy. What is each one, and what is the key difference between them?
+Model: Why is terminal value risky? It often makes up most of the valuation and depends on growth assumptions. Why might firms pay dividends? They return surplus cash and signal confidence.
+
+Type: explain
+Q: Compare Share buybacks and Working capital management. What is each one, and what is the key difference between them?
+Model: What does a buyback do? Reduces shares outstanding, raising earnings per share. What is the cash conversion cycle? Days to turn inventory and receivables into cash less payables period.

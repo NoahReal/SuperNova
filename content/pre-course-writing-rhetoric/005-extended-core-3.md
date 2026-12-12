@@ -119,3 +119,11 @@ Why: It reads as incomplete. Using one by accident.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Concision, Clarity, Jargon, Tone).
 Model: How can you write concisely? Cut filler words and use strong verbs. What makes writing clear? Specific words, simple structure and logical order. When is jargon acceptable? When the audience shares it and it adds precision.
+
+Type: explain
+Q: Compare Concision and Clarity. What is each one, and what is the key difference between them?
+Model: How can you write concisely? Cut filler words and use strong verbs. What makes writing clear? Specific words, simple structure and logical order.
+
+Type: explain
+Q: Compare Jargon and Tone. What is each one, and what is the key difference between them?
+Model: When is jargon acceptable? When the audience shares it and it adds precision. What is tone? The writer's attitude conveyed through word choice and style.

@@ -117,3 +117,11 @@ Why: Regulations. Tariffs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Most favoured nation, Customs union, Single market, Dumping).
 Model: What is MFN? Giving all members equal tariff treatment. What is a customs union? Members share a common external tariff. What is a single market? Free movement of goods, services, capital and people.
+
+Type: explain
+Q: Compare Most favoured nation and Customs union. What is each one, and what is the key difference between them?
+Model: What is MFN? Giving all members equal tariff treatment. What is a customs union? Members share a common external tariff.
+
+Type: explain
+Q: Compare Single market and Dumping. What is each one, and what is the key difference between them?
+Model: What is a single market? Free movement of goods, services, capital and people. What is dumping? Selling below cost abroad.

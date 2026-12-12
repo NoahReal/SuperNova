@@ -81,3 +81,11 @@ Why: Strikes. Owners bargaining.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Antitrust in sports, Stadium subsidies, Fantasy sports, Sports betting).
 Model: Why do leagues have antitrust exemptions? Baseball has a unique exemption. Why do cities subsidise stadiums? Hoping for economic growth. How did fantasy sports change fandom? Engaged fans with individual players.
+
+Type: explain
+Q: Compare Antitrust in sports and Stadium subsidies. What is each one, and what is the key difference between them?
+Model: Why do leagues have antitrust exemptions? Baseball has a unique exemption. Why do cities subsidise stadiums? Hoping for economic growth.
+
+Type: explain
+Q: Compare Fantasy sports and Sports betting. What is each one, and what is the key difference between them?
+Model: How did fantasy sports change fandom? Engaged fans with individual players. What did legalisation of sports betting change? New revenue and partnerships.

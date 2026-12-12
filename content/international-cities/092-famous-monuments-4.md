@@ -309,3 +309,11 @@ Why: The Vatican's Renaissance church with Michelangelo's dome. It stands in Rom
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Alcázar de Colón, Alcázar de Colón: what it is, Big Ben, Big Ben: what it is).
 Model: In which city would you find Alcázar de Colón? Santo Domingo, Dominican Republic. What is Alcázar de Colón, and why is it famous? A palace built for Columbus's son. It is in Santo Domingo. In which city would you find Big Ben? London, United Kingdom.
+
+Type: explain
+Q: Compare Alcázar de Colón and Alcázar de Colón: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Alcázar de Colón? Santo Domingo, Dominican Republic. What is Alcázar de Colón, and why is it famous? A palace built for Columbus's son. It is in Santo Domingo.
+
+Type: explain
+Q: Compare Big Ben and Big Ben: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Big Ben? London, United Kingdom. What is Big Ben, and why is it famous? The nickname for the bell in the Elizabeth Tower. It is in London.

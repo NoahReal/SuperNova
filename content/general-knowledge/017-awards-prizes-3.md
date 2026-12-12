@@ -29,35 +29,43 @@ Michelin stars: One to three stars for top restaurants; started by a tire compan
 ## Questions
 
 Type: short
-Q: Which awards & prize fits this description: Best footballer, Messi won a record 8.
+Q: Best footballer, Messi won a record 8. Which award or prize is this?
 A: Ballon d'Or
 Choices: Turing Award ; Michelin stars
 
 Type: short
-Q: Which awards & prize fits this description: Canada's highest civilian honour for lifetime achievement.
+Q: Canada's highest civilian honour for lifetime achievement. Which award or prize is this?
 A: Order of Canada
 Choices: Grammy Awards ; Ballon d'Or
 
 Type: short
-Q: Which awards & prize fits this description: Highest award for valour in the Commonwealth.
+Q: Highest award for valour in the Commonwealth. Which award or prize is this?
 A: Victoria Cross
 Choices: Nobel Prizes ; Tony Awards
 
 Type: short
-Q: Which awards & prize fits this description: Time magazine's annual pick since 1927.
+Q: Time magazine's annual pick since 1927. Which award or prize is this?
 A: Time Person of the Year
 Choices: Booker Prize ; Michelin stars
 
 Type: short
-Q: Which awards & prize fits this description: Architecture's top prize.
+Q: Architecture's top prize. Which award or prize is this?
 A: Pritzker Prize
 Choices: Pulitzer Prize ; Turing Award
 
 Type: short
-Q: Which awards & prize fits this description: One to three stars for top restaurants, started by a tire company.
+Q: One to three stars for top restaurants, started by a tire company. Which award or prize is this?
 A: Michelin stars
 Choices: Grammy Awards ; Pritzker Prize
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ballon d'Or, Order of Canada, Victoria Cross, Time Person of the Year).
 Model: Ballon d'Or: Best footballer, Messi won a record 8. Order of Canada: Canada's highest civilian honour for lifetime achievement. Victoria Cross: Highest award for valour in the Commonwealth.
+
+Type: explain
+Q: Compare Ballon d'Or and Order of Canada. What is each one, and what is the key difference between them?
+Model: Ballon d'Or: Best footballer, Messi won a record 8. Order of Canada: Canada's highest civilian honour for lifetime achievement.
+
+Type: explain
+Q: Compare Victoria Cross and Time Person of the Year. What is each one, and what is the key difference between them?
+Model: Victoria Cross: Highest award for valour in the Commonwealth. Time Person of the Year: Time magazine's annual pick since 1927.

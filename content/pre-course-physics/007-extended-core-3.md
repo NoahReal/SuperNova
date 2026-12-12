@@ -119,3 +119,11 @@ Why: It flows hot to cold. Calling it stored.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Equilibrium, Work-energy, Potential energy, Efficiency).
 Model: What are conditions for static equilibrium? Net force and net torque both zero. What does the work-energy theorem say? Net work equals change in kinetic energy. What is gravitational potential energy? Energy of position, mgh.
+
+Type: explain
+Q: Compare Equilibrium and Work-energy. What is each one, and what is the key difference between them?
+Model: What are conditions for static equilibrium? Net force and net torque both zero. What does the work-energy theorem say? Net work equals change in kinetic energy.
+
+Type: explain
+Q: Compare Potential energy and Efficiency. What is each one, and what is the key difference between them?
+Model: What is gravitational potential energy? Energy of position, mgh. What is efficiency? Useful energy output divided by total input.

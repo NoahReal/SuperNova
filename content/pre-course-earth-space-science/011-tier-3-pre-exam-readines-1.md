@@ -93,3 +93,11 @@ Why: Environmental science. Calling nuclear renewable by default.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Geologic time, Universe age, Big Bang, Evidence for tectonics).
 Model: How old is Earth? About 4.5 billion years. How old is the universe? About 13.8 billion years. What does the Big Bang theory describe? The expansion of the universe from an extremely hot, dense early state.
+
+Type: explain
+Q: Compare Geologic time and Universe age. What is each one, and what is the key difference between them?
+Model: How old is Earth? About 4.5 billion years. How old is the universe? About 13.8 billion years.
+
+Type: explain
+Q: Compare Big Bang and Evidence for tectonics. What is each one, and what is the key difference between them?
+Model: What does the Big Bang theory describe? The expansion of the universe from an extremely hot, dense early state. What evidence supports continental drift? Matching fossils, coastlines and sea-floor spreading.

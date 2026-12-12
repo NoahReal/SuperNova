@@ -117,3 +117,11 @@ Why: It follows from the product rule applied to f times 1/g. It is easy to flip
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Exponential growth, Partial derivatives, Gradient descent, Derivative as slope).
 Model: What defines exponential growth? The rate of change is proportional to the current amount. What is a partial derivative? The rate of change in one variable holding others fixed. What does gradient descent do? It moves downhill along the negative gradient to minimise a function.
+
+Type: explain
+Q: Compare Exponential growth and Partial derivatives. What is each one, and what is the key difference between them?
+Model: What defines exponential growth? The rate of change is proportional to the current amount. What is a partial derivative? The rate of change in one variable holding others fixed.
+
+Type: explain
+Q: Compare Gradient descent and Derivative as slope. What is each one, and what is the key difference between them?
+Model: What does gradient descent do? It moves downhill along the negative gradient to minimise a function. What does the derivative of a function at a point measure? The instantaneous rate of change, which is the slope of the tangent line at that point.

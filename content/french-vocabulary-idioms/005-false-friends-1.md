@@ -81,3 +81,11 @@ Why: The word keeps the root of sens (feeling). Calling someone sensible complim
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Actuellement, Librairie, Rester, Demander).
 Model: What does actuellement mean? Currently, not actually (which is en fait). Is a librairie a library? No, it is a bookshop, a library is une bibliothèque. What does rester mean? To stay, not to rest (se reposer).
+
+Type: explain
+Q: Compare Actuellement and Librairie. What is each one, and what is the key difference between them?
+Model: What does actuellement mean? Currently, not actually (which is en fait). Is a librairie a library? No, it is a bookshop, a library is une bibliothèque.
+
+Type: explain
+Q: Compare Rester and Demander. What is each one, and what is the key difference between them?
+Model: What does rester mean? To stay, not to rest (se reposer). What does demander mean? To ask, not to demand (exiger).

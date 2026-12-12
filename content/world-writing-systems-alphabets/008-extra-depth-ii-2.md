@@ -117,3 +117,11 @@ Why: 1950s. Traditional.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Abugida, Devanagari, Thai, Syllabary).
 Model: What is an abugida? A script where consonants carry an inherent vowel. Which languages use Devanagari? Hindi, Sanskrit and Nepali. What is notable about Thai script? It has no spaces between words.
+
+Type: explain
+Q: Compare Abugida and Devanagari. What is each one, and what is the key difference between them?
+Model: What is an abugida? A script where consonants carry an inherent vowel. Which languages use Devanagari? Hindi, Sanskrit and Nepali.
+
+Type: explain
+Q: Compare Thai and Syllabary. What is each one, and what is the key difference between them?
+Model: What is notable about Thai script? It has no spaces between words. What is a syllabary? A script where each symbol represents a syllable.

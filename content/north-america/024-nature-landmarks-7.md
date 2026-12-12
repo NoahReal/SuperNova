@@ -45,55 +45,63 @@ Badlands: Eroded, dinosaur-rich terrain in Alberta (Drumheller) and South Dakota
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Low flat land around the Gulf of Mexico.
+Q: Low flat land around the Gulf of Mexico. Which natural wonder or landmark is this?
 A: Gulf Coastal Plain
 Choices: Florida Keys ; Zion National Park
 
 Type: short
-Q: Which nature & landmark fits this description: One of the world's largest wetlands, around Hudson Bay.
+Q: One of the world's largest wetlands, around Hudson Bay. Which natural wonder or landmark is this?
 A: Hudson Bay Lowlands
 Choices: Great Lakes-St. Lawrence Lowlands ; Great Lakes
 
 Type: short
-Q: Which nature & landmark fits this description: Canada's most populated region, from Windsor to Quebec City, with rich farmland.
+Q: Canada's most populated region, from Windsor to Quebec City, with rich farmland. Which natural wonder or landmark is this?
 A: Great Lakes-St. Lawrence Lowlands
 Choices: Banff National Park ; Everglades
 
 Type: short
-Q: Which nature & landmark fits this description: Fertile, low land where the Mississippi meets the Gulf.
+Q: Fertile, low land where the Mississippi meets the Gulf. Which natural wonder or landmark is this?
 A: Mississippi Delta
 Choices: Lake Erie ; Lake Michigan
 
 Type: short
-Q: Which nature & landmark fits this description: California's farm valley producing a large share of US fruits and vegetables.
+Q: California's farm valley producing a large share of US fruits and vegetables. Which natural wonder or landmark is this?
 A: Central Valley
 Choices: Lake Athabasca ; Florida Peninsula
 
 Type: short
-Q: Which nature & landmark fits this description: Nova Scotia farming valley famous for apples.
+Q: Nova Scotia farming valley famous for apples. Which natural wonder or landmark is this?
 A: Annapolis Valley
 Choices: Badlands ; Mojave Desert
 
 Type: short
-Q: Which nature & landmark fits this description: Tech hub in the San Francisco Bay Area.
+Q: Tech hub in the San Francisco Bay Area. Which natural wonder or landmark is this?
 A: Silicon Valley
 Choices: Mojave Desert ; Cascade Range
 
 Type: short
-Q: Which nature & landmark fits this description: High plateau of red-rock canyons in the Four Corners region.
+Q: High plateau of red-rock canyons in the Four Corners region. Which natural wonder or landmark is this?
 A: Colorado Plateau
 Choices: Lake Tahoe ; Hurricane Alley
 
 Type: short
-Q: Which nature & landmark fits this description: High central plateau where most Mexicans live.
+Q: High central plateau where most Mexicans live. Which natural wonder or landmark is this?
 A: Mexican Plateau
 Choices: Long Island ; Hopewell Rocks
 
 Type: short
-Q: Which nature & landmark fits this description: Desert region in Nevada and Utah where rivers drain to no ocean.
+Q: Desert region in Nevada and Utah where rivers drain to no ocean. Which natural wonder or landmark is this?
 A: Great Basin
 Choices: PEI National Park ; Gulf of St. Lawrence
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gulf Coastal Plain, Hudson Bay Lowlands, Great Lakes-St. Lawrence Lowlands, Arctic Lowlands).
 Model: Gulf Coastal Plain: Low flat land around the Gulf of Mexico. Hudson Bay Lowlands: One of the world's largest wetlands, around Hudson Bay. Great Lakes-St. Lawrence Lowlands: Canada's most populated region, from Windsor to Quebec City, with rich farmland.
+
+Type: explain
+Q: Compare Gulf Coastal Plain and Hudson Bay Lowlands. What is each one, and what is the key difference between them?
+Model: Gulf Coastal Plain: Low flat land around the Gulf of Mexico. Hudson Bay Lowlands: One of the world's largest wetlands, around Hudson Bay.
+
+Type: explain
+Q: Compare Great Lakes-St. Lawrence Lowlands and Arctic Lowlands. What is each one, and what is the key difference between them?
+Model: Great Lakes-St. Lawrence Lowlands: Canada's most populated region, from Windsor to Quebec City, with rich farmland. Arctic Lowlands: Flat, frozen islands of the Arctic Archipelago.

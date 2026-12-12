@@ -117,3 +117,11 @@ Why: Back of brain. Memory.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Liver, Pancreas, Insulin, Kidneys).
 Model: What does the liver do? Detoxifies, makes bile and stores glycogen. What does the pancreas produce? Digestive enzymes and insulin. What does insulin do? Lowers blood glucose by moving it into cells.
+
+Type: explain
+Q: Compare Liver and Pancreas. What is each one, and what is the key difference between them?
+Model: What does the liver do? Detoxifies, makes bile and stores glycogen. What does the pancreas produce? Digestive enzymes and insulin.
+
+Type: explain
+Q: Compare Insulin and Kidneys. What is each one, and what is the key difference between them?
+Model: What does insulin do? Lowers blood glucose by moving it into cells. What do kidneys do? Filter blood and regulate water and salts.

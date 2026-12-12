@@ -117,3 +117,16 @@ Why: Pick the two that fit best and repeat them. Remember the context as well as
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arthur Meighen: Winnipeg General Strike, Arthur Meighen: King-Byng affair, Arthur Meighen: signature legacy, William Lyon Mackenzie King: Old age pen).
 Model: Which prime minister is linked to Winnipeg General Strike (his government helped crush it in 1919 as a minister)? Arthur Meighen. Which prime minister is linked to King-Byng affair (governor general Byng let him form a short government in 1926)? Arthur Meighen. Name two things Arthur Meighen is remembered for. Winnipeg General Strike, King-Byng affair.
+
+Type: explain
+Q: Compare Arthur Meighen: Winnipeg General Strike and Arthur Meighen: King-Byng affair. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Winnipeg General Strike (his government helped crush it in 1919 as a minister)? Arthur Meighen. Which prime minister is linked to King-Byng affair (governor general Byng let him form a short government in 1926)? Arthur Meighen.
+
+Type: explain
+Q: Compare Arthur Meighen: signature legacy and William Lyon Mackenzie King: Old age pensions. What is each one, and what is the key difference between them?
+Model: Name two things Arthur Meighen is remembered for. Winnipeg General Strike, King-Byng affair. Which prime minister is linked to Old age pensions (first national pensions began in 1927)? William Lyon Mackenzie King.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Arthur Meighen: Winnipeg General Strike ; Arthur Meighen: King-Byng affair ; William Lyon Mackenzie King: Old age pensions ; William Lyon Mackenzie King: Unemployment insurance ; William Lyon Mackenzie King: Family allowances
+Why: Arthur Meighen: Winnipeg General Strike: 1919. Arthur Meighen: King-Byng affair: 1926. William Lyon Mackenzie King: Old age pensions: 1927. William Lyon Mackenzie King: Unemployment insurance: 1940. William Lyon Mackenzie King: Family allowances: 1944.

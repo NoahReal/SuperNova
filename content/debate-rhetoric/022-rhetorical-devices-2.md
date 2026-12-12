@@ -31,40 +31,48 @@ Analogy: Explaining one idea by comparing it to another.
 ## Questions
 
 Type: short
-Q: Which rhetorical device fits this description: Reversing the order of words in two parallel clauses
+Q: Reversing the order of words in two parallel clauses. Which rhetorical device is this?
 A: Chiasmus
 Choices: Irony ; Apostrophe
 
 Type: short
-Q: Which rhetorical device fits this description: A series of three parallel words, phrases or clauses
+Q: A series of three parallel words, phrases or clauses. Which rhetorical device is this?
 A: Tricolon
 Choices: Pun (paronomasia) ; Rule of three
 
 Type: short
-Q: Which rhetorical device fits this description: Deliberate exaggeration for emphasis
+Q: Deliberate exaggeration for emphasis. Which rhetorical device is this?
 A: Hyperbole
 Choices: Pun (paronomasia) ; Understatement (meiosis)
 
 Type: short
-Q: Which rhetorical device fits this description: Understatement by negating the opposite
+Q: Understatement by negating the opposite. Which rhetorical device is this?
 A: Litotes
 Choices: Oxymoron ; Zeugma
 
 Type: short
-Q: Which rhetorical device fits this description: Describing one thing as if it were another
+Q: Describing one thing as if it were another. Which rhetorical device is this?
 A: Metaphor
 Choices: Irony ; Pun (paronomasia)
 
 Type: short
-Q: Which rhetorical device fits this description: Comparing two things using "like" or "as"
+Q: Comparing two things using "like" or "as" Which rhetorical device is this?
 A: Simile
 Choices: Asyndeton ; Ad nauseam
 
 Type: short
-Q: Which rhetorical device fits this description: Explaining one idea by comparing it to another
+Q: Explaining one idea by comparing it to another. Which rhetorical device is this?
 A: Analogy
 Choices: Rule of three ; Irony
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chiasmus, Tricolon, Hyperbole, Litotes).
 Model: Chiasmus: Reversing the order of words in two parallel clauses. Tricolon: A series of three parallel words, phrases or clauses. Hyperbole: Deliberate exaggeration for emphasis.
+
+Type: explain
+Q: Compare Chiasmus and Tricolon. What is each one, and what is the key difference between them?
+Model: Chiasmus: Reversing the order of words in two parallel clauses. Tricolon: A series of three parallel words, phrases or clauses.
+
+Type: explain
+Q: Compare Hyperbole and Litotes. What is each one, and what is the key difference between them?
+Model: Hyperbole: Deliberate exaggeration for emphasis. Litotes: Understatement by negating the opposite.

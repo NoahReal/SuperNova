@@ -116,3 +116,11 @@ Why: Dallas sits on open plains, at about 32.8°N, 96.8°W. Place it on the map 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Boston, Miami, Seattle, Houston).
 Model: Where is Boston, and what is it best known for? United States. Revolutionary War history, plus Harvard and MIT across the river. Where is Miami, and what is it best known for? United States. Art deco South Beach and the gateway to Latin America. Where is Seattle, and what is it best known for? United States. The Space Needle, Amazon, Microsoft and coffee culture.
+
+Type: explain
+Q: Compare Boston and Miami. What is each one, and what is the key difference between them?
+Model: Where is Boston, and what is it best known for? United States. Revolutionary War history, plus Harvard and MIT across the river. Where is Miami, and what is it best known for? United States. Art deco South Beach and the gateway to Latin America.
+
+Type: explain
+Q: Compare Seattle and Houston. What is each one, and what is the key difference between them?
+Model: Where is Seattle, and what is it best known for? United States. The Space Needle, Amazon, Microsoft and coffee culture. Where is Houston, and what is it best known for? United States. The energy capital and home of NASA mission control.

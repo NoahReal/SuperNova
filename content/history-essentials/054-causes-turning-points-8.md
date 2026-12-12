@@ -129,3 +129,16 @@ Why: Fear of American expansion and railway needs drove union. Provinces still d
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Imperialism motives, Interwar economy, Lend-Lease, D-Day (deep dive)).
 Model: Why did European powers expand empires? Economic gain, strategic rivalry, national prestige and a belief in civilizing missions. Why did the Weimar Republic suffer hyperinflation? Printing money to pay war debts and reparations collapsed the mark in 1923. What was Lend-Lease? A US program supplying Allies with war materiel from 1941.
+
+Type: explain
+Q: Compare Imperialism motives and Interwar economy. What is each one, and what is the key difference between them?
+Model: Why did European powers expand empires? Economic gain, strategic rivalry, national prestige and a belief in civilizing missions. Why did the Weimar Republic suffer hyperinflation? Printing money to pay war debts and reparations collapsed the mark in 1923.
+
+Type: explain
+Q: Compare Lend-Lease and D-Day (deep dive). What is each one, and what is the key difference between them?
+Model: What was Lend-Lease? A US program supplying Allies with war materiel from 1941. What was D-Day? The Allied invasion of Normandy on 6 June 1944, opening the Western Front.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Treaty of Tordesillas (deep dive) ; Interwar economy ; Lend-Lease ; D-Day (deep dive) ; Decolonization wave
+Why: Treaty of Tordesillas (deep dive): 1494. Interwar economy: 1923. Lend-Lease: 1941. D-Day (deep dive): 1944. Decolonization wave: 1945.

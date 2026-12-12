@@ -68,3 +68,11 @@ Choices: You inhale air containing oxygen and exhale air with higher carbon diox
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ultraprocessed vs. whole foods, Aerobic vs. resistance exercise, Vaccines (core), Antibiotic resistance (core)).
 Model: Explain: Ultraprocessed vs. whole foods. Whole/minimally processed foods generally offer better nutrient density and satiety than calorie-dense ultraprocessed foods. Explain: Aerobic vs. resistance exercise. Aerobic training strengthens heart/lung endurance, resistance training builds/preserves muscle and bone density. Explain: Vaccines. Train the immune system to recognize and fight specific pathogens safely without causing the full disease.
+
+Type: explain
+Q: Compare Ultraprocessed vs. whole foods and Aerobic vs. resistance exercise. What is each one, and what is the key difference between them?
+Model: Explain: Ultraprocessed vs. whole foods. Whole/minimally processed foods generally offer better nutrient density and satiety than calorie-dense ultraprocessed foods. Explain: Aerobic vs. resistance exercise. Aerobic training strengthens heart/lung endurance, resistance training builds/preserves muscle and bone density.
+
+Type: explain
+Q: Compare Vaccines (core) and Antibiotic resistance (core). What is each one, and what is the key difference between them?
+Model: Explain: Vaccines. Train the immune system to recognize and fight specific pathogens safely without causing the full disease. Explain: Antibiotic resistance. Overuse or incomplete courses allow resistant bacteria to survive, making infections harder to treat.

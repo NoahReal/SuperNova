@@ -81,3 +81,11 @@ Why: Viruses use host machinery. Overuse drives resistance.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Herd immunity, Allergy, Autoimmunity, Mutating pathogens).
 Model: What is herd immunity? When enough people are immune that disease spread falters, protecting others. What causes an allergy? Overreaction to harmless antigens via IgE antibodies and mast cell histamine release. What is autoimmune disease? The immune system attacks the body's own tissues.
+
+Type: explain
+Q: Compare Herd immunity and Allergy. What is each one, and what is the key difference between them?
+Model: What is herd immunity? When enough people are immune that disease spread falters, protecting others. What causes an allergy? Overreaction to harmless antigens via IgE antibodies and mast cell histamine release.
+
+Type: explain
+Q: Compare Autoimmunity and Mutating pathogens. What is each one, and what is the key difference between them?
+Model: What is autoimmune disease? The immune system attacks the body's own tissues. Why does flu need a new vaccine yearly? Antigenic drift changes surface proteins so old antibodies fit poorly.

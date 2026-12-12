@@ -93,3 +93,11 @@ Why: Move from simple to complex checks. Skipping the early checks wastes time.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Priming and speed, Far transfer, Fluid vs crystallized, Sleep and testing).
 Model: Why does regular practice improve scores on reasoning tests? You learn the common pattern types and build faster recognition. How much does practising IQ-style puzzles improve general intelligence? Mostly it improves performance on similar tasks, with limited transfer. What is the difference between fluid and crystallized intelligence? Fluid is reasoning with new problems, crystallized is accumulated knowledge.
+
+Type: explain
+Q: Compare Priming and speed and Far transfer. What is each one, and what is the key difference between them?
+Model: Why does regular practice improve scores on reasoning tests? You learn the common pattern types and build faster recognition. How much does practising IQ-style puzzles improve general intelligence? Mostly it improves performance on similar tasks, with limited transfer.
+
+Type: explain
+Q: Compare Fluid vs crystallized and Sleep and testing. What is each one, and what is the key difference between them?
+Model: What is the difference between fluid and crystallized intelligence? Fluid is reasoning with new problems, crystallized is accumulated knowledge. What most reliably helps your reasoning performance on test day? Adequate sleep and a rested mind.

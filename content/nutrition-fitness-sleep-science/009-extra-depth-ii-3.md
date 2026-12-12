@@ -117,3 +117,11 @@ Why: Plus strength twice. 10.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (BMR, TDEE, Energy balance, Deficit).
 Model: What is basal metabolic rate? Calories burned at rest. What is TDEE? Total daily energy expenditure. What determines weight change? Energy in versus energy out.
+
+Type: explain
+Q: Compare BMR and TDEE. What is each one, and what is the key difference between them?
+Model: What is basal metabolic rate? Calories burned at rest. What is TDEE? Total daily energy expenditure.
+
+Type: explain
+Q: Compare Energy balance and Deficit. What is each one, and what is the key difference between them?
+Model: What determines weight change? Energy in versus energy out. How big a deficit supports steady loss? About 300 to 500 calories a day.

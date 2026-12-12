@@ -118,3 +118,11 @@ Why: Athens and Sparta differed sharply. Treating Greece as a single state.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Primary source, Secondary source, Causation, Bias).
 Model: What is a primary source? A first-hand record from the time, such as a letter, diary or photograph. What is a secondary source? An account written later that interprets primary sources. Why do historians separate causes into long-term and short-term? Deep conditions and immediate triggers play different roles.
+
+Type: explain
+Q: Compare Primary source and Secondary source. What is each one, and what is the key difference between them?
+Model: What is a primary source? A first-hand record from the time, such as a letter, diary or photograph. What is a secondary source? An account written later that interprets primary sources.
+
+Type: explain
+Q: Compare Causation and Bias. What is each one, and what is the key difference between them?
+Model: Why do historians separate causes into long-term and short-term? Deep conditions and immediate triggers play different roles. How should you judge a source's bias? Ask who made it, why and for whom.

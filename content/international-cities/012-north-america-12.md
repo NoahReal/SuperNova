@@ -116,3 +116,11 @@ Why: Orlando sits in a tropical climate, at about 28.5°N, 81.4°W. Place it on 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Minneapolis, Kansas City, St. Louis, Charlotte).
 Model: Where is Minneapolis, and what is it best known for? United States. Twin Cities with lakes, bitter winters and a strong arts scene. Where is Kansas City, and what is it best known for? United States. Barbecue and jazz in the middle of the country. Where is St. Louis, and what is it best known for? United States. The Gateway Arch beside the Mississippi.
+
+Type: explain
+Q: Compare Minneapolis and Kansas City. What is each one, and what is the key difference between them?
+Model: Where is Minneapolis, and what is it best known for? United States. Twin Cities with lakes, bitter winters and a strong arts scene. Where is Kansas City, and what is it best known for? United States. Barbecue and jazz in the middle of the country.
+
+Type: explain
+Q: Compare St. Louis and Charlotte. What is each one, and what is the key difference between them?
+Model: Where is St. Louis, and what is it best known for? United States. The Gateway Arch beside the Mississippi. Where is Charlotte, and what is it best known for? United States. A major banking centre in the Carolinas.

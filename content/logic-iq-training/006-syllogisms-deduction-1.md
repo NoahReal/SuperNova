@@ -112,3 +112,11 @@ Why: Snakes sit inside reptiles, which share nothing with mammals. Overlooking t
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chain syllogism, Undistributed middle, Some are, Modus ponens).
 Model: All cats are mammals and all mammals are animals. Must all cats be animals? Yes. All dogs are animals and all cats are animals. Does it follow that all dogs are cats? No. All bananas are fruit. Some fruit is yellow. Must some bananas be yellow? No.
+
+Type: explain
+Q: Compare Chain syllogism and Undistributed middle. What is each one, and what is the key difference between them?
+Model: All cats are mammals and all mammals are animals. Must all cats be animals? Yes. All dogs are animals and all cats are animals. Does it follow that all dogs are cats? No.
+
+Type: explain
+Q: Compare Some are and Modus ponens. What is each one, and what is the key difference between them?
+Model: All bananas are fruit. Some fruit is yellow. Must some bananas be yellow? No. If it rains, the street is wet. It rains. What follows? The street is wet.

@@ -31,40 +31,48 @@ Carthage: Rome's great rival in the Punic Wars; Hannibal's city.
 ## Questions
 
 Type: short
-Q: Which civilization fits this description: Athens' democracy, Sparta, philosophy, theatre and the Olympics.
+Q: Athens' democracy, Sparta, philosophy, theatre and the Olympics. Which civilization is this?
 A: Ancient Greece
 Choices: Ming and Qing China ; Hittites
 
 Type: short
-Q: Which civilization fits this description: Kingdoms that followed Alexander the Great's conquests.
+Q: Kingdoms that followed Alexander the Great's conquests. Which civilization is this?
 A: Hellenistic world
 Choices: Mycenaean Greece ; Hittites
 
 Type: short
-Q: Which civilization fits this description: Elected consuls and a senate, ended with Julius Caesar and Augustus.
+Q: Elected consuls and a senate, ended with Julius Caesar and Augustus. Which civilization is this?
 A: Roman Republic
 Choices: Ancient Greece ; Khmer Empire
 
 Type: short
-Q: Which civilization fits this description: Ruled up to 70 million people, roads, law, Latin and Christianity spread through it.
+Q: Ruled up to 70 million people, roads, law, Latin and Christianity spread through it. Which civilization is this?
 A: Roman Empire
 Choices: Holy Roman Empire ; Minoans
 
 Type: short
-Q: Which civilization fits this description: Emperor Ashoka spread Buddhism after the bloody Kalinga war.
+Q: Emperor Ashoka spread Buddhism after the bloody Kalinga war. Which civilization is this?
 A: Maurya Empire
 Choices: Sumer ; Roman Republic
 
 Type: short
-Q: Which civilization fits this description: First unified empire, Great Wall begun, Han started the Silk Road.
+Q: First unified empire, Great Wall begun, Han started the Silk Road. Which civilization is this?
 A: Qin and Han China
 Choices: Khmer Empire ; British Empire
 
 Type: short
-Q: Which civilization fits this description: Rome's great rival in the Punic Wars, Hannibal's city.
+Q: Rome's great rival in the Punic Wars, Hannibal's city. Which civilization is this?
 A: Carthage
 Choices: Soviet Union (USSR) ; Tang Dynasty
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ancient Greece, Hellenistic world, Roman Republic, Roman Empire).
 Model: Ancient Greece: Athens' democracy, Sparta, philosophy, theatre and the Olympics. Hellenistic world: Kingdoms that followed Alexander the Great's conquests. Roman Republic: Elected consuls and a senate, ended with Julius Caesar and Augustus.
+
+Type: explain
+Q: Compare Ancient Greece and Hellenistic world. What is each one, and what is the key difference between them?
+Model: Ancient Greece: Athens' democracy, Sparta, philosophy, theatre and the Olympics. Hellenistic world: Kingdoms that followed Alexander the Great's conquests.
+
+Type: explain
+Q: Compare Roman Republic and Roman Empire. What is each one, and what is the key difference between them?
+Model: Roman Republic: Elected consuls and a senate, ended with Julius Caesar and Augustus. Roman Empire: Ruled up to 70 million people, roads, law, Latin and Christianity spread through it.

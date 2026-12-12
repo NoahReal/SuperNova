@@ -80,3 +80,11 @@ Why: Metabolism. Thinking plants do not respire.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cell theory, Prokaryote vs eukaryote, DNA to protein, Photosynthesis).
 Model: What does cell theory state? All living things are made of cells, and cells come from existing cells. How do prokaryotes differ from eukaryotes? Prokaryotes lack a membrane-bound nucleus. What is the central dogma? DNA is transcribed to RNA, which is translated to protein.
+
+Type: explain
+Q: Compare Cell theory and Prokaryote vs eukaryote. What is each one, and what is the key difference between them?
+Model: What does cell theory state? All living things are made of cells, and cells come from existing cells. How do prokaryotes differ from eukaryotes? Prokaryotes lack a membrane-bound nucleus.
+
+Type: explain
+Q: Compare DNA to protein and Photosynthesis. What is each one, and what is the key difference between them?
+Model: What is the central dogma? DNA is transcribed to RNA, which is translated to protein. What are the inputs and outputs of photosynthesis? Light, water and CO2 give glucose and oxygen.

@@ -117,3 +117,11 @@ Why: Polymerized oil makes a nonstick coat. Soaking causes rust.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Boiling vs simmering, Stock and braising, Fermentation, Egg science).
 Model: What is the difference between boiling and simmering? Boiling is vigorous bubbling at 100 C, simmering is gentle bubbles just below. Why braise tough cuts? Slow moist heat melts collagen into gelatin. How does fermentation preserve food? Microbes produce acid or alcohol that inhibit spoilage.
+
+Type: explain
+Q: Compare Boiling vs simmering and Stock and braising. What is each one, and what is the key difference between them?
+Model: What is the difference between boiling and simmering? Boiling is vigorous bubbling at 100 C, simmering is gentle bubbles just below. Why braise tough cuts? Slow moist heat melts collagen into gelatin.
+
+Type: explain
+Q: Compare Fermentation and Egg science. What is each one, and what is the key difference between them?
+Model: How does fermentation preserve food? Microbes produce acid or alcohol that inhibit spoilage. Why do eggs firm when heated? Proteins denature and link, setting the egg.

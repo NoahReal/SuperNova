@@ -83,55 +83,68 @@ Sergio Busquets: Spanish holding midfielder at the heart of Barcelona and Spain'
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: German goalkeeper and Barcelona captain, known for footwork.
+Q: German goalkeeper and Barcelona captain, known for footwork. Which player or legend is this?
 A: Marc-André ter Stegen
 Choices: Nico Schlotterbeck ; Mike Maignan
 
 Type: short
-Q: Which players & legend fits this description: Portuguese goalkeeper at Porto, famous for saving three penalties in a Euro 2024 shootout.
+Q: Portuguese goalkeeper at Porto, famous for saving three penalties in a Euro 2024 shootout. Which player or legend is this?
 A: Diogo Costa
 Choices: Casemiro ; Pedri
 
 Type: short
-Q: Which players & legend fits this description: Swiss goalkeeper with great shot-stopping at Inter Milan.
+Q: Swiss goalkeeper with great shot-stopping at Inter Milan. Which player or legend is this?
 A: Yann Sommer
 Choices: Dani Olmo ; Mariona Caldentey
 
 Type: short
-Q: Which players & legend fits this description: Dutch goalkeeper at Brighton and Netherlands number one.
+Q: Dutch goalkeeper at Brighton and Netherlands number one. Which player or legend is this?
 A: Bart Verbruggen
 Choices: Mohamed Aboutrika ; Ryan Giggs
 
 Type: short
-Q: Which players & legend fits this description: Spanish goalkeeper who joined Barcelona from Espanyol in 2025.
+Q: Spanish goalkeeper who joined Barcelona from Espanyol in 2025. Which player or legend is this?
 A: Joan García
 Choices: Lieke Martens ; Bradley Barcola
 
 Type: short
-Q: Which players & legend fits this description: Georgian goalkeeper who starred at Euro 2024 and joined Liverpool.
+Q: Georgian goalkeeper who starred at Euro 2024 and joined Liverpool. Which player or legend is this?
 A: Giorgi Mamardashvili
 Choices: Lucas Hernández ; Matheus Cunha
 
 Type: short
-Q: Which players & legend fits this description: Spanish goalkeeper at Real Sociedad.
+Q: Spanish goalkeeper at Real Sociedad. Which player or legend is this?
 A: Álex Remiro
 Choices: Ada Hegerberg ; Keylor Navas
 
 Type: short
-Q: Which players & legend fits this description: Portuguese forward and the all-time top scorer in men's football, five-time Ballon d'Or winner. Starred at Man United, Real Madrid and Juventus before Al Nassr.
+Q: Portuguese forward and the all-time top scorer in men's football, five-time Ballon d'Or winner. Starred at Man United, Real Madrid and Juventus before Al Nassr. Which player or legend is this?
 A: Cristiano Ronaldo
 Choices: Mohamed Aboutrika ; Javier Zanetti
 
 Type: short
-Q: Which players & legend fits this description: French striker and 2022 Ballon d'Or winner, Real Madrid's second-highest scorer, later with Al Ittihad.
+Q: French striker and 2022 Ballon d'Or winner, Real Madrid's second-highest scorer, later with Al Ittihad. Which player or legend is this?
 A: Karim Benzema
 Choices: Lucas Hernández ; Manuel Neuer
 
 Type: short
-Q: Which players & legend fits this description: Argentine winger who scored in the 2022 World Cup final and the 2021 Copa América final.
+Q: Argentine winger who scored in the 2022 World Cup final and the 2021 Copa América final. Which player or legend is this?
 A: Ángel Di María
 Choices: Sadio Mané ; Grace Geyoro
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marc-André ter Stegen, Mike Maignan, David Raya, Diogo Costa).
 Model: Marc-André ter Stegen: German goalkeeper and Barcelona captain, known for footwork. Mike Maignan: French goalkeeper at AC Milan. David Raya: Spanish goalkeeper at Arsenal, a Premier League Golden Glove winner.
+
+Type: explain
+Q: Compare Marc-André ter Stegen and Mike Maignan. What is each one, and what is the key difference between them?
+Model: Marc-André ter Stegen: German goalkeeper and Barcelona captain, known for footwork. Mike Maignan: French goalkeeper at AC Milan.
+
+Type: explain
+Q: Compare David Raya and Diogo Costa. What is each one, and what is the key difference between them?
+Model: David Raya: Spanish goalkeeper at Arsenal, a Premier League Golden Glove winner. Diogo Costa: Portuguese goalkeeper at Porto, famous for saving three penalties in a Euro 2024 shootout.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Manuel Neuer ; Yassine Bounou ; André Onana ; Diogo Costa ; Joan García
+Why: Manuel Neuer: 2014. Yassine Bounou: 2022. André Onana: 2023. Diogo Costa: 2024. Joan García: 2025.

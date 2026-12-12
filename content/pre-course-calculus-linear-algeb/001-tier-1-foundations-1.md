@@ -106,3 +106,11 @@ Why: Understanding solution types matters. Assuming every system has a solution.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Function, Limit, Derivative, Integral).
 Model: What is a function? A rule that assigns each input exactly one output. What is a limit? The value a function approaches as the input approaches a point. What does a derivative measure? The instantaneous rate of change or slope of a curve at a point.
+
+Type: explain
+Q: Compare Function and Limit. What is each one, and what is the key difference between them?
+Model: What is a function? A rule that assigns each input exactly one output. What is a limit? The value a function approaches as the input approaches a point.
+
+Type: explain
+Q: Compare Derivative and Integral. What is each one, and what is the key difference between them?
+Model: What does a derivative measure? The instantaneous rate of change or slope of a curve at a point. What does a definite integral measure? The accumulated quantity, such as area under a curve.

@@ -119,3 +119,11 @@ Why: It reshaped European thought. Calling it a single event.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Athenian democracy, Roman Republic, Roman Empire, Fall of Rome).
 Model: What was distinctive about Athenian democracy? Eligible citizens voted directly on laws. How was the Roman Republic governed? By elected magistrates, a Senate and assemblies. What ended the Roman Republic? Civil wars and the rise of Augustus as emperor.
+
+Type: explain
+Q: Compare Athenian democracy and Roman Republic. What is each one, and what is the key difference between them?
+Model: What was distinctive about Athenian democracy? Eligible citizens voted directly on laws. How was the Roman Republic governed? By elected magistrates, a Senate and assemblies.
+
+Type: explain
+Q: Compare Roman Empire and Fall of Rome. What is each one, and what is the key difference between them?
+Model: What ended the Roman Republic? Civil wars and the rise of Augustus as emperor. When did the Western Roman Empire fall? In 476 CE.

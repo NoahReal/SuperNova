@@ -118,3 +118,11 @@ Why: Example: Utilize the tools provided. Often unnecessary, use is clearer.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Purchase vs buy, Commence vs start, Ascertain vs find out, Inquire vs ask).
 Model: What is the formal word for buy? Purchase. What is the formal word for start? Commence. What is the formal word for find out? Ascertain.
+
+Type: explain
+Q: Compare Purchase vs buy and Commence vs start. What is each one, and what is the key difference between them?
+Model: What is the formal word for buy? Purchase. What is the formal word for start? Commence.
+
+Type: explain
+Q: Compare Ascertain vs find out and Inquire vs ask. What is each one, and what is the key difference between them?
+Model: What is the formal word for find out? Ascertain. What is the formal word for ask? Inquire.

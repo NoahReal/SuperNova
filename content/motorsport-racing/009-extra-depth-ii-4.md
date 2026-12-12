@@ -117,3 +117,11 @@ Why: Since 2018. Seat.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Le Mans, Triple Crown, Rally, Dakar).
 Model: What is the 24 Hours of Le Mans? An endurance race in France. What is the Triple Crown of Motorsport? Winning Monaco, Indy 500 and Le Mans. What is rallying? Racing on closed public roads against the clock.
+
+Type: explain
+Q: Compare Le Mans and Triple Crown. What is each one, and what is the key difference between them?
+Model: What is the 24 Hours of Le Mans? An endurance race in France. What is the Triple Crown of Motorsport? Winning Monaco, Indy 500 and Le Mans.
+
+Type: explain
+Q: Compare Rally and Dakar. What is each one, and what is the key difference between them?
+Model: What is rallying? Racing on closed public roads against the clock. What is the Dakar Rally? A long off-road endurance event now held in Saudi Arabia.

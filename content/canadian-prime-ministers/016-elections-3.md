@@ -117,3 +117,16 @@ Why: Count them to check you have the right number. Winning after taking over mi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Wilfrid Laurier: elections lost, Wilfrid Laurier: election story, Robert Borden: elections won, Robert Borden: election story).
 Model: In which election did Wilfrid Laurier lose power or lose as leader? 1911. What is the key election note on Wilfrid Laurier? First French-Canadian PM, and he lost in 1911 on the reciprocity issue. In which federal elections did Robert Borden win government as leader? 1911, 1917.
+
+Type: explain
+Q: Compare Wilfrid Laurier: elections lost and Wilfrid Laurier: election story. What is each one, and what is the key difference between them?
+Model: In which election did Wilfrid Laurier lose power or lose as leader? 1911. What is the key election note on Wilfrid Laurier? First French-Canadian PM, and he lost in 1911 on the reciprocity issue.
+
+Type: explain
+Q: Compare Robert Borden: elections won and Robert Borden: election story. What is each one, and what is the key difference between them?
+Model: In which federal elections did Robert Borden win government as leader? 1911, 1917. What is the key election note on Robert Borden? Led a Unionist coalition of Conservatives and pro-conscription Liberals in 1917, he retired in 1920.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Wilfrid Laurier: elections lost ; Robert Borden: election story ; Arthur Meighen: elections lost
+Why: Wilfrid Laurier: elections lost: 1911. Robert Borden: election story: 1917. Arthur Meighen: elections lost: 1921.

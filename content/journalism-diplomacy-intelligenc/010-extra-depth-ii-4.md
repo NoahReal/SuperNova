@@ -117,3 +117,11 @@ Why: Public. Secret.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Track two, Summit, Sanctions, Mediation).
 Model: What is track two diplomacy? Unofficial dialogue between non-government actors. What is a summit? A meeting of heads of state. What are sanctions? Penalties imposed to change behaviour.
+
+Type: explain
+Q: Compare Track two and Summit. What is each one, and what is the key difference between them?
+Model: What is track two diplomacy? Unofficial dialogue between non-government actors. What is a summit? A meeting of heads of state.
+
+Type: explain
+Q: Compare Sanctions and Mediation. What is each one, and what is the key difference between them?
+Model: What are sanctions? Penalties imposed to change behaviour. What does a mediator do in diplomacy? Helps parties reach agreement.

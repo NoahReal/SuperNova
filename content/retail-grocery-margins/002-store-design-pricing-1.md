@@ -82,3 +82,11 @@ Why: Faster turnover means less cash tied up and lower markdown risk. Stock-outs
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Store layout, Psychological pricing, Anchoring and decoys, Dynamic pricing).
 Model: Why are staples at the back of the store? Forcing shoppers to walk past other products increases impulse buying. Why do prices end in .99? Left-digit bias makes $4.99 feel closer to $4 than $5. How can a pricey item make mid-priced items look better? A high anchor or decoy option shifts what customers consider a reasonable price.
+
+Type: explain
+Q: Compare Store layout and Psychological pricing. What is each one, and what is the key difference between them?
+Model: Why are staples at the back of the store? Forcing shoppers to walk past other products increases impulse buying. Why do prices end in .99? Left-digit bias makes $4.99 feel closer to $4 than $5.
+
+Type: explain
+Q: Compare Anchoring and decoys and Dynamic pricing. What is each one, and what is the key difference between them?
+Model: How can a pricey item make mid-priced items look better? A high anchor or decoy option shifts what customers consider a reasonable price. Why do e-commerce prices change by the hour? Algorithms adjust price to demand, stock and competitors' prices.

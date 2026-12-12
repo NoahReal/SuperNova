@@ -55,55 +55,68 @@ Auxerre: Small Burgundy club built by legendary coach Guy Roux, who managed it f
 ## Questions
 
 Type: short
-Q: Which club fits this description: Hamburg cult club famous for its skull-and-crossbones logo and left-wing, punk fan culture.
+Q: Hamburg cult club famous for its skull-and-crossbones logo and left-wing, punk fan culture. Which club is this?
 A: St. Pauli
 Choices: Lech Poznań ; Portland Timbers
 
 Type: short
-Q: Which club fits this description: Bavarian club that has held a Bundesliga place since 2011 on a modest budget.
+Q: Bavarian club that has held a Bundesliga place since 2011 on a modest budget. Which club is this?
 A: FC Augsburg
 Choices: Toulouse ; Mallorca
 
 Type: short
-Q: Which club fits this description: Lower Saxony club, two-time German champions, that has spent recent years in the second tier.
+Q: Lower Saxony club, two-time German champions, that has spent recent years in the second tier. Which club is this?
 A: Hannover 96
 Choices: Atlético Mineiro ; Nantes
 
 Type: short
-Q: Which club fits this description: France's most passionately supported club and the only French side to win the old European Cup (1993). Plays "Le Classique" against PSG.
+Q: France's most passionately supported club and the only French side to win the old European Cup (1993). Plays "Le Classique" against PSG. Which club is this?
 A: Marseille
 Choices: Young Boys ; Monterrey
 
 Type: short
-Q: Which club fits this description: Club from the tiny principality, famous for developing young talent like Mbappé, Henry and Bernardo Silva. Reached the 2004 Champions League final.
+Q: Club from the tiny principality, famous for developing young talent like Mbappé, Henry and Bernardo Silva. Reached the 2004 Champions League final. Which club is this?
 A: Monaco
 Choices: Bournemouth ; Villarreal
 
 Type: short
-Q: Which club fits this description: Riviera club owned by INEOS (also owners of a stake in Man United), four-time French champions from the 1950s.
+Q: Riviera club owned by INEOS (also owners of a stake in Man United), four-time French champions from the 1950s. Which club is this?
 A: Nice
 Choices: Toluca ; Hibernian
 
 Type: short
-Q: Which club fits this description: Ten-time French champions, the joint record, and the "Green" giants of the 1970s.
+Q: Ten-time French champions, the joint record, and the "Green" giants of the 1970s. Which club is this?
 A: Saint-Étienne
 Choices: Athletic Club ; Braga
 
 Type: short
-Q: Which club fits this description: Southern French club that won the 2023 Coupe de France.
+Q: Southern French club that won the 2023 Coupe de France. Which club is this?
 A: Toulouse
 Choices: Brest ; Manchester United
 
 Type: short
-Q: Which club fits this description: Alsace club owned by BlueCo (Chelsea's owners), using it to develop young players.
+Q: Alsace club owned by BlueCo (Chelsea's owners), using it to develop young players. Which club is this?
 A: Strasbourg
 Choices: Al Ahly ; Real Sociedad
 
 Type: short
-Q: Which club fits this description: Won a shock Ligue 1 title in 2012 with Olivier Giroud.
+Q: Won a shock Ligue 1 title in 2012 with Olivier Giroud. Which club is this?
 A: Montpellier
 Choices: Wrexham ; Paris Saint-Germain
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (St. Pauli, FC Augsburg, 1. FC Kaiserslautern, Hannover 96).
 Model: St. Pauli: Hamburg cult club famous for its skull-and-crossbones logo and left-wing, punk fan culture. FC Augsburg: Bavarian club that has held a Bundesliga place since 2011 on a modest budget. 1. FC Kaiserslautern: Won the 1998 Bundesliga as a newly promoted side, a feat never repeated. Fritz Walter's club.
+
+Type: explain
+Q: Compare St. Pauli and FC Augsburg. What is each one, and what is the key difference between them?
+Model: St. Pauli: Hamburg cult club famous for its skull-and-crossbones logo and left-wing, punk fan culture. FC Augsburg: Bavarian club that has held a Bundesliga place since 2011 on a modest budget.
+
+Type: explain
+Q: Compare 1. FC Kaiserslautern and Hannover 96. What is each one, and what is the key difference between them?
+Model: 1. FC Kaiserslautern: Won the 1998 Bundesliga as a newly promoted side, a feat never repeated. Fritz Walter's club. Hannover 96: Lower Saxony club, two-time German champions, that has spent recent years in the second tier.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Marseille ; 1. FC Kaiserslautern ; Lyon ; FC Augsburg ; Paris Saint-Germain
+Why: Marseille: 1993. 1. FC Kaiserslautern: 1998. Lyon: 2002. FC Augsburg: 2011. Paris Saint-Germain: 2025.

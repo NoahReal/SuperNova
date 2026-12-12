@@ -106,3 +106,16 @@ Why: Cold War politics. Athletes lost their chance.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ancient Olympics, Modern Olympics, Olympic rings, Olympic host cities).
 Model: Where did the Olympics begin? Olympia, Greece, in 776 BCE, in honor of Zeus. Who revived the modern Olympics? Pierre de Coubertin, with the first Games in Athens in 1896. What do the Olympic rings represent? The five inhabited continents joined together.
+
+Type: explain
+Q: Compare Ancient Olympics and Modern Olympics. What is each one, and what is the key difference between them?
+Model: Where did the Olympics begin? Olympia, Greece, in 776 BCE, in honor of Zeus. Who revived the modern Olympics? Pierre de Coubertin, with the first Games in Athens in 1896.
+
+Type: explain
+Q: Compare Olympic rings and Olympic host cities. What is each one, and what is the key difference between them?
+Model: What do the Olympic rings represent? The five inhabited continents joined together. Which cities have hosted the Summer Games three times? London, with 1908, 1948 and 2012, Paris joined in 2024.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Modern Olympics ; Olympic host cities ; Winter Olympics ; Berlin 1936 ; Olympic boycotts
+Why: Modern Olympics: 1896. Olympic host cities: 1908. Winter Olympics: 1924. Berlin 1936: 1936. Olympic boycotts: 1980.

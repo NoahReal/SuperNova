@@ -118,3 +118,11 @@ Why: Babies have more that fuse. Counts vary slightly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Days in year, Time zones origin, Metric vs imperial, Nobel Prizes (deep dive)).
 Model: Why do we have leap years? Earth's orbit takes about 365.24 days, so an extra day every four years keeps calendars aligned. Why do we have time zones? Railways needed standard times, and Earth's rotation makes noon vary by longitude. Which countries still use imperial units officially? The US, Liberia and Myanmar are commonly cited.
+
+Type: explain
+Q: Compare Days in year and Time zones origin. What is each one, and what is the key difference between them?
+Model: Why do we have leap years? Earth's orbit takes about 365.24 days, so an extra day every four years keeps calendars aligned. Why do we have time zones? Railways needed standard times, and Earth's rotation makes noon vary by longitude.
+
+Type: explain
+Q: Compare Metric vs imperial and Nobel Prizes (deep dive). What is each one, and what is the key difference between them?
+Model: Which countries still use imperial units officially? The US, Liberia and Myanmar are commonly cited. What are the Nobel Prize categories? Physics, chemistry, medicine, literature, peace and economics (added 1968).

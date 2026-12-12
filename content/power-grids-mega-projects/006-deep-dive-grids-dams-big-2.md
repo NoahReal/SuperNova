@@ -105,3 +105,11 @@ Why: Financing costs dominate. Policy changes can strand assets.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rooftop solar and net metering, Rolling blackouts, 2003 Northeast blackout, Three Gorges Dam).
 Model: What is net metering? Owners get credit for power they send to the grid. Why do rolling blackouts happen? Demand exceeds supply, so utilities cut areas in turn to prevent collapse. What caused the 2003 Northeast blackout? A software failure and overgrown trees triggered a cascade affecting 50 million people.
+
+Type: explain
+Q: Compare Rooftop solar and net metering and Rolling blackouts. What is each one, and what is the key difference between them?
+Model: What is net metering? Owners get credit for power they send to the grid. Why do rolling blackouts happen? Demand exceeds supply, so utilities cut areas in turn to prevent collapse.
+
+Type: explain
+Q: Compare 2003 Northeast blackout and Three Gorges Dam. What is each one, and what is the key difference between them?
+Model: What caused the 2003 Northeast blackout? A software failure and overgrown trees triggered a cascade affecting 50 million people. What is the Three Gorges Dam? The world's largest hydroelectric dam, on China's Yangtze River.

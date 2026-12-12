@@ -33,45 +33,53 @@ Organisational behaviour: Psychology of people at work: motivation, teams, leade
 ## Questions
 
 Type: short
-Q: Which psychology fits this description: Continuing because of what you've already invested.
+Q: Continuing because of what you've already invested. Which psychology is this?
 A: Sunk cost fallacy
 Choices: Availability heuristic ; Cognitive psychology
 
 Type: short
-Q: Which psychology fits this description: Improvement from a treatment with no active ingredient.
+Q: Improvement from a treatment with no active ingredient. Which psychology is this?
 A: Placebo effect
 Choices: Organisational behaviour ; Behaviourism
 
 Type: short
-Q: Which psychology fits this description: Fast, intuitive thinking vs slow, deliberate thinking (Kahneman).
+Q: Fast, intuitive thinking vs slow, deliberate thinking (Kahneman). Which psychology is this?
 A: System 1 vs System 2
 Choices: Maslow's hierarchy of needs ; Attachment theory
 
 Type: short
-Q: Which psychology fits this description: Sensory, short-term (about 7 items), long-term, episodic vs semantic.
+Q: Sensory, short-term (about 7 items), long-term, episodic vs semantic. Which psychology is this?
 A: Memory types
 Choices: Myers-Briggs (MBTI) ; Psychoanalysis
 
 Type: short
-Q: Which psychology fits this description: Recognising and managing emotions (Goleman).
+Q: Recognising and managing emotions (Goleman). Which psychology is this?
 A: Emotional intelligence
 Choices: Memory types ; Attachment theory
 
 Type: short
-Q: Which psychology fits this description: Belief that abilities can be developed (Carol Dweck).
+Q: Belief that abilities can be developed (Carol Dweck). Which psychology is this?
 A: Growth mindset
 Choices: Piaget's stages ; Sunk cost fallacy
 
 Type: short
-Q: Which psychology fits this description: Total absorption in a challenging task (Csikszentmihalyi).
+Q: Total absorption in a challenging task (Csikszentmihalyi). Which psychology is this?
 A: Flow
 Choices: Cognitive dissonance ; Growth mindset
 
 Type: short
-Q: Which psychology fits this description: Psychology of people at work: motivation, teams, leadership.
+Q: Psychology of people at work: motivation, teams, leadership. Which psychology is this?
 A: Organisational behaviour
 Choices: Maslow's hierarchy of needs ; Fundamental attribution error
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sunk cost fallacy, Placebo effect, System 1 vs System 2, Memory types).
 Model: Sunk cost fallacy: Continuing because of what you've already invested. Placebo effect: Improvement from a treatment with no active ingredient. System 1 vs System 2: Fast, intuitive thinking vs slow, deliberate thinking (Kahneman).
+
+Type: explain
+Q: Compare Sunk cost fallacy and Placebo effect. What is each one, and what is the key difference between them?
+Model: Sunk cost fallacy: Continuing because of what you've already invested. Placebo effect: Improvement from a treatment with no active ingredient.
+
+Type: explain
+Q: Compare System 1 vs System 2 and Memory types. What is each one, and what is the key difference between them?
+Model: System 1 vs System 2: Fast, intuitive thinking vs slow, deliberate thinking (Kahneman). Memory types: Sensory, short-term (about 7 items), long-term, episodic vs semantic.

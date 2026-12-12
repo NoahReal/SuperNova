@@ -33,45 +33,53 @@ Copenhagen: Bike-friendly Danish capital with the Little Mermaid statue.
 ## Questions
 
 Type: short
-Q: Which city fits this description: Fairy-tale "City of a Hundred Spires."
+Q: Fairy-tale "City of a Hundred Spires." Which city is this?
 A: Prague
 Choices: Venice ; Seville
 
 Type: short
-Q: Which city fits this description: Capital split by the Danube into Buda and Pest.
+Q: Capital split by the Danube into Buda and Pest. Which city is this?
 A: Budapest
 Choices: Oslo ; The Hague
 
 Type: short
-Q: Which city fits this description: Poland's capital, rebuilt after its destruction in WWII.
+Q: Poland's capital, rebuilt after its destruction in WWII. Which city is this?
 A: Warsaw
 Choices: Vilnius ; Lyon
 
 Type: short
-Q: Which city fits this description: Hilly Atlantic capital with trams and pastel de nata.
+Q: Hilly Atlantic capital with trams and pastel de nata. Which city is this?
 A: Lisbon
 Choices: Brussels ; Munich
 
 Type: short
-Q: Which city fits this description: Ancient city of the Acropolis and Parthenon.
+Q: Ancient city of the Acropolis and Parthenon. Which city is this?
 A: Athens
 Choices: Liverpool ; Naples
 
 Type: short
-Q: Which city fits this description: Irish capital, home of Guinness and many tech companies.
+Q: Irish capital, home of Guinness and many tech companies. Which city is this?
 A: Dublin
 Choices: Frankfurt ; Warsaw
 
 Type: short
-Q: Which city fits this description: Scotland's capital with its castle and summer festival.
+Q: Scotland's capital with its castle and summer festival. Which city is this?
 A: Edinburgh
 Choices: Vilnius ; Paris
 
 Type: short
-Q: Which city fits this description: Bike-friendly Danish capital with the Little Mermaid statue.
+Q: Bike-friendly Danish capital with the Little Mermaid statue. Which city is this?
 A: Copenhagen
 Choices: Florence ; Marseille
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prague, Budapest, Warsaw, Lisbon).
 Model: Prague: Fairy-tale "City of a Hundred Spires.". Budapest: Capital split by the Danube into Buda and Pest. Warsaw: Poland's capital, rebuilt after its destruction in WWII.
+
+Type: explain
+Q: Compare Prague and Budapest. What is each one, and what is the key difference between them?
+Model: Prague: Fairy-tale "City of a Hundred Spires.". Budapest: Capital split by the Danube into Buda and Pest.
+
+Type: explain
+Q: Compare Warsaw and Lisbon. What is each one, and what is the key difference between them?
+Model: Warsaw: Poland's capital, rebuilt after its destruction in WWII. Lisbon: Hilly Atlantic capital with trams and pastel de nata.

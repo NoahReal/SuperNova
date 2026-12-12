@@ -31,40 +31,48 @@ Red Cross / Crescent / Crystal: Protective emblems under the Geneva Conventions.
 ## Questions
 
 Type: short
-Q: Which symbols & flag fits this description: National bird.
+Q: National bird. Which symbol or flag is this?
 A: Bald eagle
 Choices: Rising sun ; Medicine wheel
 
 Type: short
-Q: Which symbols & flag fits this description: Crosses of St George (England), St Andrew (Scotland) and St Patrick (Ireland).
+Q: Crosses of St George (England), St Andrew (Scotland) and St Patrick (Ireland). Which symbol or flag is this?
 A: Union Jack
 Choices: Rising sun ; Canadian flag colours
 
 Type: short
-Q: Which symbols & flag fits this description: Blue, white and red from the Revolution, "Liberty, Equality, Fraternity."
+Q: Blue, white and red from the Revolution, "Liberty, Equality, Fraternity." Which symbol or flag is this?
 A: Tricolore
 Choices: Om ; Canadian flag colours
 
 Type: short
-Q: Which symbols & flag fits this description: Red disc on white (Hinomaru).
+Q: Red disc on white (Hinomaru). Which symbol or flag is this?
 A: Rising sun
 Choices: Union Jack ; Red star and hammer and sickle
 
 Type: short
-Q: Which symbols & flag fits this description: Workers and peasants.
+Q: Workers and peasants. Which symbol or flag is this?
 A: Red star and hammer and sickle
 Choices: Red Cross / Crescent / Crystal ; Tricolore
 
 Type: short
-Q: Which symbols & flag fits this description: Five interlocking rings for five inhabited continents.
+Q: Five interlocking rings for five inhabited continents. Which symbol or flag is this?
 A: Olympic rings
 Choices: Caduceus vs Rod of Asclepius ; Blue jay
 
 Type: short
-Q: Which symbols & flag fits this description: Protective emblems under the Geneva Conventions.
+Q: Protective emblems under the Geneva Conventions. Which symbol or flag is this?
 A: Red Cross / Crescent / Crystal
 Choices: Rising sun ; Blue jay
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bald eagle, Union Jack, Tricolore, Rising sun).
 Model: Bald eagle: National bird. Union Jack: Crosses of St George (England), St Andrew (Scotland) and St Patrick (Ireland). Tricolore: Blue, white and red from the Revolution, "Liberty, Equality, Fraternity.".
+
+Type: explain
+Q: Compare Bald eagle and Union Jack. What is each one, and what is the key difference between them?
+Model: Bald eagle: National bird. Union Jack: Crosses of St George (England), St Andrew (Scotland) and St Patrick (Ireland).
+
+Type: explain
+Q: Compare Tricolore and Rising sun. What is each one, and what is the key difference between them?
+Model: Tricolore: Blue, white and red from the Revolution, "Liberty, Equality, Fraternity.". Rising sun: Red disc on white (Hinomaru).

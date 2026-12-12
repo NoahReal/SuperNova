@@ -104,3 +104,11 @@ Why: Basis for improvement methods. Equating quality with luxury.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marketing mix, Segmentation, Targeting, Positioning).
 Model: What are the four Ps of marketing? Product, price, place and promotion. What is market segmentation? Dividing a market into groups with similar needs. What is a target market? The segment a firm chooses to serve.
+
+Type: explain
+Q: Compare Marketing mix and Segmentation. What is each one, and what is the key difference between them?
+Model: What are the four Ps of marketing? Product, price, place and promotion. What is market segmentation? Dividing a market into groups with similar needs.
+
+Type: explain
+Q: Compare Targeting and Positioning. What is each one, and what is the key difference between them?
+Model: What is a target market? The segment a firm chooses to serve. What is positioning? The place a brand holds in customers' minds relative to competitors.

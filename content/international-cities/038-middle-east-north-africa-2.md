@@ -97,3 +97,11 @@ Why: Fez sits with a historic old town, at about 34°N, 5°W. Place it on the ma
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marrakesh, Casablanca, Rabat, Fez).
 Model: Where is Marrakesh, and what is it best known for? Morocco. Jemaa el-Fnaa square, souks and red walls under the Atlas Mountains. Where is Casablanca, and what is it best known for? Morocco. Morocco's largest city with the huge Hassan II Mosque. Where is Rabat, and what is it best known for? Morocco. The Moroccan capital on the Atlantic.
+
+Type: explain
+Q: Compare Marrakesh and Casablanca. What is each one, and what is the key difference between them?
+Model: Where is Marrakesh, and what is it best known for? Morocco. Jemaa el-Fnaa square, souks and red walls under the Atlas Mountains. Where is Casablanca, and what is it best known for? Morocco. Morocco's largest city with the huge Hassan II Mosque.
+
+Type: explain
+Q: Compare Rabat and Fez. What is each one, and what is the key difference between them?
+Model: Where is Rabat, and what is it best known for? Morocco. The Moroccan capital on the Atlantic. Where is Fez, and what is it best known for? Morocco. The world's largest car-free medieval medina.

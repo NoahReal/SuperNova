@@ -97,3 +97,11 @@ Why: Douala sits on a coast, as a major port and in a tropical climate, at about
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Monrovia, Lomé, Cotonou, Douala).
 Model: Where is Monrovia, and what is it best known for? Liberia. Named for US president James Monroe. Where is Lomé, and what is it best known for? Togo. A beach capital on the border with Ghana. Where is Cotonou, and what is it best known for? Benin. Benin's largest city and a busy port.
+
+Type: explain
+Q: Compare Monrovia and Lomé. What is each one, and what is the key difference between them?
+Model: Where is Monrovia, and what is it best known for? Liberia. Named for US president James Monroe. Where is Lomé, and what is it best known for? Togo. A beach capital on the border with Ghana.
+
+Type: explain
+Q: Compare Cotonou and Douala. What is each one, and what is the key difference between them?
+Model: Where is Cotonou, and what is it best known for? Benin. Benin's largest city and a busy port. Where is Douala, and what is it best known for? Cameroon. Cameroon's main port and commercial hub.

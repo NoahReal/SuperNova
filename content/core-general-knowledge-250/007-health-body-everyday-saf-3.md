@@ -68,3 +68,11 @@ Choices: You inhale air containing oxygen and exhale air with higher carbon diox
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Never put water on a grease/oil fire, Electrical & water hazard, Carbon monoxide danger, Basic first aid for bleeding).
 Model: Explain: Never put water on a grease/oil fire. Water can cause violent splattering and spread burning oil, smother it (lid/blanket) or use a proper extinguisher. Explain: Electrical & water hazard. Water conducts electricity—never touch plugged-in appliances with wet hands or near standing water. Explain: Carbon monoxide danger. Odorless, colorless gas from incomplete fuel combustion, working CO detectors save lives.
+
+Type: explain
+Q: Compare Never put water on a grease/oil fire and Electrical & water hazard. What is each one, and what is the key difference between them?
+Model: Explain: Never put water on a grease/oil fire. Water can cause violent splattering and spread burning oil, smother it (lid/blanket) or use a proper extinguisher. Explain: Electrical & water hazard. Water conducts electricity—never touch plugged-in appliances with wet hands or near standing water.
+
+Type: explain
+Q: Compare Carbon monoxide danger and Basic first aid for bleeding. What is each one, and what is the key difference between them?
+Model: Explain: Carbon monoxide danger. Odorless, colorless gas from incomplete fuel combustion, working CO detectors save lives. Explain: Basic first aid for bleeding. Apply firm, direct pressure with a clean cloth or bandage and seek medical help if severe or uncontrolled.

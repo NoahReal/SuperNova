@@ -117,3 +117,11 @@ Why: Cannon breached walls. Saying it ended knights at once.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Thermopylae, Cannae, Alexander, Legion).
 Model: What happened at Thermopylae? A small Greek force held a pass against Persia in 480 BC. Why is Cannae famous? Hannibal's double envelopment destroyed a larger Roman army in 216 BC. What made Alexander's army effective? Combined arms of phalanx and cavalry with tactical flexibility.
+
+Type: explain
+Q: Compare Thermopylae and Cannae. What is each one, and what is the key difference between them?
+Model: What happened at Thermopylae? A small Greek force held a pass against Persia in 480 BC. Why is Cannae famous? Hannibal's double envelopment destroyed a larger Roman army in 216 BC.
+
+Type: explain
+Q: Compare Alexander and Legion. What is each one, and what is the key difference between them?
+Model: What made Alexander's army effective? Combined arms of phalanx and cavalry with tactical flexibility. Why did Roman legions succeed? Discipline, training, engineering and logistics.

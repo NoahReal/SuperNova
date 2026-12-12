@@ -129,3 +129,11 @@ Why: It treats racial injustice. Crediting Capote.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ramayana, Tale of Two Cities, Frankenstein, Dracula).
 Model: What is the Ramayana about? Prince Rama's rescue of Sita. Who wrote A Tale of Two Cities? Charles Dickens. Who wrote Frankenstein? Mary Shelley.
+
+Type: explain
+Q: Compare Ramayana and Tale of Two Cities. What is each one, and what is the key difference between them?
+Model: What is the Ramayana about? Prince Rama's rescue of Sita. Who wrote A Tale of Two Cities? Charles Dickens.
+
+Type: explain
+Q: Compare Frankenstein and Dracula. What is each one, and what is the key difference between them?
+Model: Who wrote Frankenstein? Mary Shelley. Who wrote Dracula? Bram Stoker.

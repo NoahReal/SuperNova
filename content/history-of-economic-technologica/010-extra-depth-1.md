@@ -106,3 +106,11 @@ Why: It transformed factories and transport. Crediting Watt with inventing it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Agricultural revolution, Bronze Age, Silk Road, Guilds).
 Model: What changed in the Neolithic revolution? People shifted from foraging to farming and settled life. What marked the Bronze Age? Using bronze, an alloy of copper and tin, for tools and weapons. What was the Silk Road? A network of trade routes linking China, Central Asia and the Mediterranean.
+
+Type: explain
+Q: Compare Agricultural revolution and Bronze Age. What is each one, and what is the key difference between them?
+Model: What changed in the Neolithic revolution? People shifted from foraging to farming and settled life. What marked the Bronze Age? Using bronze, an alloy of copper and tin, for tools and weapons.
+
+Type: explain
+Q: Compare Silk Road and Guilds. What is each one, and what is the key difference between them?
+Model: What was the Silk Road? A network of trade routes linking China, Central Asia and the Mediterranean. What were medieval guilds? Associations of craftsmen or merchants regulating trade.

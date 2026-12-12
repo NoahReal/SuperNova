@@ -31,40 +31,48 @@ Jordan Peterson: Canadian clinical psychologist and author; a polarising public 
 ## Questions
 
 Type: short
-Q: Which psychologist fits this description: Client-centred therapy.
+Q: Client-centred therapy. Which psychologist is this?
 A: Carl Rogers
 Choices: Stanley Milgram ; Jean Piaget
 
 Type: short
-Q: Which psychologist fits this description: Canadian, Bobo doll experiment, social learning and self-efficacy.
+Q: Canadian, Bobo doll experiment, social learning and self-efficacy. Which psychologist is this?
 A: Albert Bandura
 Choices: Carl Rogers ; Abraham Maslow
 
 Type: short
-Q: Which psychologist fits this description: Obedience experiments.
+Q: Obedience experiments. Which psychologist is this?
 A: Stanley Milgram
 Choices: Elizabeth Loftus ; Sigmund Freud
 
 Type: short
-Q: Which psychologist fits this description: Behavioural economics, Thinking, Fast and Slow, Nobel 2002.
+Q: Behavioural economics, Thinking, Fast and Slow, Nobel 2002. Which psychologist is this?
 A: Daniel Kahneman
 Choices: Albert Bandura ; Jean Piaget
 
 Type: short
-Q: Which psychologist fits this description: False memories.
+Q: False memories. Which psychologist is this?
 A: Elizabeth Loftus
 Choices: Daniel Kahneman ; Wilhelm Wundt
 
 Type: short
-Q: Which psychologist fits this description: Canadian-born, language and human nature.
+Q: Canadian-born, language and human nature. Which psychologist is this?
 A: Steven Pinker
 Choices: Elizabeth Loftus ; Albert Bandura
 
 Type: short
-Q: Which psychologist fits this description: Canadian clinical psychologist and author, a polarising public figure.
+Q: Canadian clinical psychologist and author, a polarising public figure. Which psychologist is this?
 A: Jordan Peterson
 Choices: Daniel Kahneman ; Steven Pinker
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Carl Rogers, Albert Bandura, Stanley Milgram, Daniel Kahneman).
 Model: Carl Rogers: Client-centred therapy. Albert Bandura: Canadian, Bobo doll experiment, social learning and self-efficacy. Stanley Milgram: Obedience experiments.
+
+Type: explain
+Q: Compare Carl Rogers and Albert Bandura. What is each one, and what is the key difference between them?
+Model: Carl Rogers: Client-centred therapy. Albert Bandura: Canadian, Bobo doll experiment, social learning and self-efficacy.
+
+Type: explain
+Q: Compare Stanley Milgram and Daniel Kahneman. What is each one, and what is the key difference between them?
+Model: Stanley Milgram: Obedience experiments. Daniel Kahneman: Behavioural economics, Thinking, Fast and Slow, Nobel 2002.

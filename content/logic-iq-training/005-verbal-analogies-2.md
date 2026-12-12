@@ -93,3 +93,11 @@ Why: The relationship is a tool to the material it works. Picking thread, a supp
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Degree, Category, Collective, Defining feature).
 Model: Warm is to hot as cool is to ? Cold. Oak is to tree as rose is to ? Flower. Fish is to school as wolf is to ? Pack.
+
+Type: explain
+Q: Compare Degree and Category. What is each one, and what is the key difference between them?
+Model: Warm is to hot as cool is to ? Cold. Oak is to tree as rose is to ? Flower.
+
+Type: explain
+Q: Compare Collective and Defining feature. What is each one, and what is the key difference between them?
+Model: Fish is to school as wolf is to ? Pack. Library is to books as museum is to ? Exhibits.

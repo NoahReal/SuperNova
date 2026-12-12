@@ -107,3 +107,11 @@ Why: It offers high potential returns. Calling it a loan.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Financial statements, Ratios, ROE, Debt ratio).
 Model: Which statement shows profit? The income statement. What does the current ratio show? Current assets divided by current liabilities, showing short-term liquidity. What does return on equity show? Net income divided by shareholders' equity, showing profit on owners' funds.
+
+Type: explain
+Q: Compare Financial statements and Ratios. What is each one, and what is the key difference between them?
+Model: Which statement shows profit? The income statement. What does the current ratio show? Current assets divided by current liabilities, showing short-term liquidity.
+
+Type: explain
+Q: Compare ROE and Debt ratio. What is each one, and what is the key difference between them?
+Model: What does return on equity show? Net income divided by shareholders' equity, showing profit on owners' funds. What does the debt ratio show? Total debt relative to assets.

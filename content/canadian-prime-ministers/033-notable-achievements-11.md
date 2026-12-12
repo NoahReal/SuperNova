@@ -117,3 +117,16 @@ Why: Tie each achievement to one name and a decade. Many policies span governmen
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jean Chrétien: Kyoto Protocol, Jean Chrétien: Nunavut, Jean Chrétien: Iraq War, Jean Chrétien: signature legacy).
 Model: Which prime minister is linked to Kyoto Protocol (ratified in 2002)? Jean Chrétien. Which prime minister is linked to Nunavut (territory created in 1999)? Jean Chrétien. Which prime minister is linked to Iraq War (declined to join the 2003 invasion)? Jean Chrétien.
+
+Type: explain
+Q: Compare Jean Chrétien: Kyoto Protocol and Jean Chrétien: Nunavut. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Kyoto Protocol (ratified in 2002)? Jean Chrétien. Which prime minister is linked to Nunavut (territory created in 1999)? Jean Chrétien.
+
+Type: explain
+Q: Compare Jean Chrétien: Iraq War and Jean Chrétien: signature legacy. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Iraq War (declined to join the 2003 invasion)? Jean Chrétien. Name two things Jean Chrétien is remembered for. Clarity Act, Kyoto Protocol.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Jean Chrétien: Nunavut ; Jean Chrétien: Kyoto Protocol ; Jean Chrétien: Iraq War ; Paul Martin: Health accord ; Paul Martin: Civil Marriage Act
+Why: Jean Chrétien: Nunavut: 1999. Jean Chrétien: Kyoto Protocol: 2002. Jean Chrétien: Iraq War: 2003. Paul Martin: Health accord: 2004. Paul Martin: Civil Marriage Act: 2005.

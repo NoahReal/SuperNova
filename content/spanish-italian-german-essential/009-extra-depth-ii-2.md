@@ -117,3 +117,11 @@ Why: Used in restaurants. Saying wine.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ser vs estar, Ciao, Grazie, Per favore).
 Model: When do you use estar? For states, location and temporary conditions. What does ciao mean in Italian? Hello or goodbye informally. What does grazie mean? Thank you.
+
+Type: explain
+Q: Compare Ser vs estar and Ciao. What is each one, and what is the key difference between them?
+Model: When do you use estar? For states, location and temporary conditions. What does ciao mean in Italian? Hello or goodbye informally.
+
+Type: explain
+Q: Compare Grazie and Per favore. What is each one, and what is the key difference between them?
+Model: What does grazie mean? Thank you. What does per favore mean? Please.

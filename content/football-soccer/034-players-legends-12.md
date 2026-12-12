@@ -83,55 +83,68 @@ Gary Lineker: English striker who won the 1986 World Cup Golden Boot, later a fa
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Brazilian right-back and the only player to play in three World Cup finals, captaining Brazil in 2002.
+Q: Brazilian right-back and the only player to play in three World Cup finals, captaining Brazil in 2002. Which player or legend is this?
 A: Cafu
 Choices: Adrien Rabiot ; Fabián Ruiz
 
 Type: short
-Q: Which players & legend fits this description: French striker who scored 13 goals at the 1958 World Cup, still the record for one tournament.
+Q: French striker who scored 13 goals at the 1958 World Cup, still the record for one tournament. Which player or legend is this?
 A: Just Fontaine
 Choices: Evan Ferguson ; Diogo Dalot
 
 Type: short
-Q: Which players & legend fits this description: German forward and two-time Ballon d'Or winner, later Bayern's long-time CEO.
+Q: German forward and two-time Ballon d'Or winner, later Bayern's long-time CEO. Which player or legend is this?
 A: Karl-Heinz Rummenigge
 Choices: Eddie Howe ; Javier Zanetti
 
 Type: short
-Q: Which players & legend fits this description: German full-back who captained Germany to the 2014 World Cup.
+Q: German full-back who captained Germany to the 2014 World Cup. Which player or legend is this?
 A: Philipp Lahm
 Choices: Vinícius Júnior ; Beth Mead
 
 Type: short
-Q: Which players & legend fits this description: Dutch midfielder in Milan's great side who later coached Barcelona to the 2006 Champions League.
+Q: Dutch midfielder in Milan's great side who later coached Barcelona to the 2006 Champions League. Which player or legend is this?
 A: Frank Rijkaard
 Choices: Rui Costa ; Diego Forlán
 
 Type: short
-Q: Which players & legend fits this description: Dutch striker famous for a diving header against Spain in 2014, won the 2013 title with Man United.
+Q: Dutch striker famous for a diving header against Spain in 2014, won the 2013 title with Man United. Which player or legend is this?
 A: Robin van Persie
 Choices: Kobbie Mainoo ; Wesley Sneijder
 
 Type: short
-Q: Which players & legend fits this description: Italian "Divine Ponytail" and 1993 Ballon d'Or winner, famous for missing the 1994 World Cup final penalty.
+Q: Italian "Divine Ponytail" and 1993 Ballon d'Or winner, famous for missing the 1994 World Cup final penalty. Which player or legend is this?
 A: Roberto Baggio
 Choices: Sergio Busquets ; Alisson
 
 Type: short
-Q: Which players & legend fits this description: Italian centre-back who captained Italy to the 2006 World Cup and won that year's Ballon d'Or.
+Q: Italian centre-back who captained Italy to the 2006 World Cup and won that year's Ballon d'Or. Which player or legend is this?
 A: Fabio Cannavaro
 Choices: Ibrahima Konaté ; Mikel Arteta
 
 Type: short
-Q: Which players & legend fits this description: Portuguese winger and 2000 Ballon d'Or winner, whose transfer from Barcelona to Real Madrid caused fury.
+Q: Portuguese winger and 2000 Ballon d'Or winner, whose transfer from Barcelona to Real Madrid caused fury. Which player or legend is this?
 A: Luís Figo
 Choices: Rose Lavelle ; Pep Guardiola
 
 Type: short
-Q: Which players & legend fits this description: Barcelona's warrior centre-back and captain, scored the winning header in the 2010 World Cup semi-final.
+Q: Barcelona's warrior centre-back and captain, scored the winning header in the 2010 World Cup semi-final. Which player or legend is this?
 A: Carles Puyol
 Choices: Granit Xhaka ; Raúl
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cafu, Sócrates, Michel Platini, Just Fontaine).
 Model: Cafu: Brazilian right-back and the only player to play in three World Cup finals, captaining Brazil in 2002. Sócrates: Brazilian midfielder, qualified doctor and pro-democracy activist, captain of the 1982 team. Michel Platini: French playmaker and three straight Ballon d'Ors (1983-85), later UEFA president.
+
+Type: explain
+Q: Compare Cafu and Sócrates. What is each one, and what is the key difference between them?
+Model: Cafu: Brazilian right-back and the only player to play in three World Cup finals, captaining Brazil in 2002. Sócrates: Brazilian midfielder, qualified doctor and pro-democracy activist, captain of the 1982 team.
+
+Type: explain
+Q: Compare Michel Platini and Just Fontaine. What is each one, and what is the key difference between them?
+Model: Michel Platini: French playmaker and three straight Ballon d'Ors (1983-85), later UEFA president. Just Fontaine: French striker who scored 13 goals at the 1958 World Cup, still the record for one tournament.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Just Fontaine ; Sócrates ; Michel Platini ; Lothar Matthäus ; Cafu
+Why: Just Fontaine: 1958. Sócrates: 1982. Michel Platini: 1983. Lothar Matthäus: 1990. Cafu: 2002.

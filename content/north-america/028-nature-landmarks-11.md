@@ -45,55 +45,63 @@ Columbia Icefield: Largest icefield in the Rockies, with the Athabasca Glacier.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Largest US desert, a cold desert.
+Q: Largest US desert, a cold desert. Which natural wonder or landmark is this?
 A: Great Basin Desert
 Choices: Interior Plains ; Statue of Liberty
 
 Type: short
-Q: Which nature & landmark fits this description: Largest desert in North America.
+Q: Largest desert in North America. Which natural wonder or landmark is this?
 A: Chihuahuan Desert
 Choices: Copper Canyon ; Baffin Island
 
 Type: short
-Q: Which nature & landmark fits this description: Treeless, permafrost region of the far north.
+Q: Treeless, permafrost region of the far north. Which natural wonder or landmark is this?
 A: Arctic tundra
 Choices: Great Lakes ; Percé Rock
 
 Type: short
-Q: Which nature & landmark fits this description: Wet, giant-tree forests of the Pacific coast like the Great Bear Rainforest.
+Q: Wet, giant-tree forests of the Pacific coast like the Great Bear Rainforest. Which natural wonder or landmark is this?
 A: Temperate rainforest
 Choices: Lake Champlain ; Aleutian Islands
 
 Type: short
-Q: Which nature & landmark fits this description: Grassland once covering the Midwest, now mostly farmland.
+Q: Grassland once covering the Midwest, now mostly farmland. Which natural wonder or landmark is this?
 A: Tallgrass prairie
 Choices: Golden Gate Bridge ; Labrador Sea
 
 Type: short
-Q: Which nature & landmark fits this description: Warm Atlantic and Caribbean waters where hurricanes form.
+Q: Warm Atlantic and Caribbean waters where hurricanes form. Which natural wonder or landmark is this?
 A: Hurricane Alley
 Choices: L'Anse aux Meadows ; Long Island
 
 Type: short
-Q: Which nature & landmark fits this description: Warm current from the Gulf of Mexico up the east coast to Europe.
+Q: Warm current from the Gulf of Mexico up the east coast to Europe. Which natural wonder or landmark is this?
 A: Gulf Stream
 Choices: Central Valley ; Temperate rainforest
 
 Type: short
-Q: Which nature & landmark fits this description: Cold Arctic current along Labrador and Newfoundland that brings icebergs.
+Q: Cold Arctic current along Labrador and Newfoundland that brings icebergs. Which natural wonder or landmark is this?
 A: Labrador Current
 Choices: Great Lakes-St. Lawrence Lowlands ; Lake Nicaragua
 
 Type: short
-Q: Which nature & landmark fits this description: The whole western mountain system of North America.
+Q: The whole western mountain system of North America. Which natural wonder or landmark is this?
 A: Cordillera
 Choices: Cape Spear ; Victoria Island
 
 Type: short
-Q: Which nature & landmark fits this description: Long valley running along the west side of the Canadian Rockies.
+Q: Long valley running along the west side of the Canadian Rockies. Which natural wonder or landmark is this?
 A: Rocky Mountain Trench
 Choices: Chichén Itzá ; Lesser Antilles
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Basin Desert, Chihuahuan Desert, Arctic tundra, Boreal forest (Taiga)).
 Model: Great Basin Desert: Largest US desert, a cold desert. Chihuahuan Desert: Largest desert in North America. Arctic tundra: Treeless, permafrost region of the far north.
+
+Type: explain
+Q: Compare Great Basin Desert and Chihuahuan Desert. What is each one, and what is the key difference between them?
+Model: Great Basin Desert: Largest US desert, a cold desert. Chihuahuan Desert: Largest desert in North America.
+
+Type: explain
+Q: Compare Arctic tundra and Boreal forest (Taiga). What is each one, and what is the key difference between them?
+Model: Arctic tundra: Treeless, permafrost region of the far north. Boreal forest (Taiga): Huge coniferous forest belt across Canada and Alaska.

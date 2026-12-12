@@ -117,3 +117,11 @@ Why: Voss. Sympathy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Logrolling, Concessions, Silence, Active listening).
 Model: What is logrolling? Trading concessions on issues valued differently. How should concessions be made? Slowly and reciprocally. Why use silence? It pressures the other side to fill the gap.
+
+Type: explain
+Q: Compare Logrolling and Concessions. What is each one, and what is the key difference between them?
+Model: What is logrolling? Trading concessions on issues valued differently. How should concessions be made? Slowly and reciprocally.
+
+Type: explain
+Q: Compare Silence and Active listening. What is each one, and what is the key difference between them?
+Model: Why use silence? It pressures the other side to fill the gap. What is active listening? Paraphrasing and probing to understand.

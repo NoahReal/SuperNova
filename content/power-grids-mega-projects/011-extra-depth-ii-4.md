@@ -117,3 +117,16 @@ Why: Confederation. Roads.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (LCOE, Smart grid, Suez Canal, Panama Canal).
 Model: What is LCOE? Levelized cost of electricity. What is a smart grid? A grid using digital sensors and controls. What did the Suez Canal open in 1869? A route between the Mediterranean and Red Sea.
+
+Type: explain
+Q: Compare LCOE and Smart grid. What is each one, and what is the key difference between them?
+Model: What is LCOE? Levelized cost of electricity. What is a smart grid? A grid using digital sensors and controls.
+
+Type: explain
+Q: Compare Suez Canal and Panama Canal. What is each one, and what is the key difference between them?
+Model: What did the Suez Canal open in 1869? A route between the Mediterranean and Red Sea. What did the Panama Canal open in 1914? A link between the Atlantic and Pacific.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Suez Canal ; CPR ; Panama Canal ; Channel Tunnel
+Why: Suez Canal: 1869. CPR: 1885. Panama Canal: 1914. Channel Tunnel: 1994.

@@ -106,3 +106,11 @@ Why: Mechanics of the solar system. Saying there is no gravity in space.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Plate tectonics, Weathering and erosion, Greenhouse effect, Ocean currents).
 Model: What are the three plate boundary types? Divergent, convergent and transform. What is the difference between weathering and erosion? Weathering breaks rock down, erosion moves the material. What is the greenhouse effect? Gases trap heat in the atmosphere, warming Earth.
+
+Type: explain
+Q: Compare Plate tectonics and Weathering and erosion. What is each one, and what is the key difference between them?
+Model: What are the three plate boundary types? Divergent, convergent and transform. What is the difference between weathering and erosion? Weathering breaks rock down, erosion moves the material.
+
+Type: explain
+Q: Compare Greenhouse effect and Ocean currents. What is each one, and what is the key difference between them?
+Model: What is the greenhouse effect? Gases trap heat in the atmosphere, warming Earth. How do ocean currents affect climate? They move heat around the globe.

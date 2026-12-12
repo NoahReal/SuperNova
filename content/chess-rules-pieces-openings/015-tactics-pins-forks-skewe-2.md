@@ -69,3 +69,11 @@ Why: The target's protection is only as good as its defenders. Exchanges may hel
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Deflection and decoy, Zwischenzug, Overloading, Removing the defender).
 Model: What is the difference between deflection and decoy? Deflection drags a defender away from its task, decoy lures a piece onto a bad square. What is a zwischenzug (in-between move)? Instead of the expected recapture, you insert a forcing move such as a check first. What does overloading mean? A defender with too many duties is forced to give up one of them.
+
+Type: explain
+Q: Compare Deflection and decoy and Zwischenzug. What is each one, and what is the key difference between them?
+Model: What is the difference between deflection and decoy? Deflection drags a defender away from its task, decoy lures a piece onto a bad square. What is a zwischenzug (in-between move)? Instead of the expected recapture, you insert a forcing move such as a check first.
+
+Type: explain
+Q: Compare Overloading and Removing the defender. What is each one, and what is the key difference between them?
+Model: What does overloading mean? A defender with too many duties is forced to give up one of them. What is removing the defender? Capture or chase away a piece that guards a key target, then take the target.

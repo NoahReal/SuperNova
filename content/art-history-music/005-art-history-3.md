@@ -93,3 +93,11 @@ Why: Brunelleschi developed it in the early 1400s. It assumes one fixed viewpoin
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Surrealism (deep dive), Abstract Expressionism (deep dive), Pop Art (deep dive), Hokusai).
 Model: What did Surrealists explore? The unconscious, dreams and irrational imagery, as in Dali's The Persistence of Memory. What is Abstract Expressionism? Postwar American art stressing spontaneous, emotional abstraction, such as Jackson Pollock's drip paintings. What was Pop Art? A 1950s and 60s movement using mass media and consumer imagery, led by Andy Warhol.
+
+Type: explain
+Q: Compare Surrealism (deep dive) and Abstract Expressionism (deep dive). What is each one, and what is the key difference between them?
+Model: What did Surrealists explore? The unconscious, dreams and irrational imagery, as in Dali's The Persistence of Memory. What is Abstract Expressionism? Postwar American art stressing spontaneous, emotional abstraction, such as Jackson Pollock's drip paintings.
+
+Type: explain
+Q: Compare Pop Art (deep dive) and Hokusai. What is each one, and what is the key difference between them?
+Model: What was Pop Art? A 1950s and 60s movement using mass media and consumer imagery, led by Andy Warhol. What is Hokusai's best-known work? The woodblock print The Great Wave off Kanagawa.

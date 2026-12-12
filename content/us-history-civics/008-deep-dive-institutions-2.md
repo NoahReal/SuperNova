@@ -93,3 +93,11 @@ Why: It reshaped American law and society. Mixing it up with the Voting Rights A
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Amendments, Louisiana Purchase, Civil War, Reconstruction).
 Model: How is the US Constitution amended? Two thirds of both chambers propose, and three fourths of the states ratify. What did the Louisiana Purchase of 1803 do? It roughly doubled US territory by buying land from France. What was the main cause of the American Civil War? Slavery and its expansion into new territories.
+
+Type: explain
+Q: Compare Amendments and Louisiana Purchase. What is each one, and what is the key difference between them?
+Model: How is the US Constitution amended? Two thirds of both chambers propose, and three fourths of the states ratify. What did the Louisiana Purchase of 1803 do? It roughly doubled US territory by buying land from France.
+
+Type: explain
+Q: Compare Civil War and Reconstruction. What is each one, and what is the key difference between them?
+Model: What was the main cause of the American Civil War? Slavery and its expansion into new territories. What did the 14th Amendment establish? Citizenship and equal protection of the laws for all persons born or naturalized in the US.

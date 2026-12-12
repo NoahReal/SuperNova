@@ -105,3 +105,11 @@ Why: South China Sea. Trade.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (CIF, P and I, Limitation, Collision regs).
 Model: What does CIF include? Cost, insurance and freight to destination port. What are P and I clubs? Mutual insurers covering shipowners' liabilities. What is limitation of liability? Shipowners can cap claims by tonnage.
+
+Type: explain
+Q: Compare CIF and P and I. What is each one, and what is the key difference between them?
+Model: What does CIF include? Cost, insurance and freight to destination port. What are P and I clubs? Mutual insurers covering shipowners' liabilities.
+
+Type: explain
+Q: Compare Limitation and Collision regs. What is each one, and what is the key difference between them?
+Model: What is limitation of liability? Shipowners can cap claims by tonnage. What are COLREGS? Rules to prevent collisions at sea.

@@ -68,3 +68,11 @@ Choices: Groundwork of the Metaphysics of Morals ; Fear and Trembling
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (An Essay Concerning Human Understanding, A Treatise of Human Nature, The Social Contract, Candide).
 Model: Which work is this: The mind as a blank slate. An Essay Concerning Human Understanding. Which work is this: Causation and the problem of induction. A Treatise of Human Nature. Which work is this: "Man is born free, and everywhere he is in chains". The Social Contract.
+
+Type: explain
+Q: Compare An Essay Concerning Human Understanding and A Treatise of Human Nature. What is each one, and what is the key difference between them?
+Model: Which work is this: The mind as a blank slate. An Essay Concerning Human Understanding. Which work is this: Causation and the problem of induction. A Treatise of Human Nature.
+
+Type: explain
+Q: Compare The Social Contract and Candide. What is each one, and what is the key difference between them?
+Model: Which work is this: "Man is born free, and everywhere he is in chains". The Social Contract. Which work is this: "We must cultivate our garden". Candide.

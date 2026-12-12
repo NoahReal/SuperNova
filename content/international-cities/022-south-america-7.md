@@ -59,3 +59,7 @@ Why: Paramaribo sits on a river, in a tropical climate and as a national capital
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Georgetown, Paramaribo).
 Model: Where is Georgetown, and what is it best known for? Guyana. Wooden colonial buildings on the Atlantic coast. Where is Paramaribo, and what is it best known for? Suriname. Dutch colonial wooden architecture on the Suriname River.
+
+Type: explain
+Q: Compare Georgetown and Paramaribo. What is each one, and what is the key difference between them?
+Model: Where is Georgetown, and what is it best known for? Guyana. Wooden colonial buildings on the Atlantic coast. Where is Paramaribo, and what is it best known for? Suriname. Dutch colonial wooden architecture on the Suriname River.

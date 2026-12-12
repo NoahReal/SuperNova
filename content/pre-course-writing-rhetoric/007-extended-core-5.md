@@ -119,3 +119,11 @@ Why: Speeches use it. Overusing it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Quotation, Evidence quality, Counterargument, Rebuttal).
 Model: When should you quote? When exact wording matters or is striking. What makes evidence strong? Relevant, credible, current and sufficient. Why address counterarguments? It shows fairness and strengthens your case.
+
+Type: explain
+Q: Compare Quotation and Evidence quality. What is each one, and what is the key difference between them?
+Model: When should you quote? When exact wording matters or is striking. What makes evidence strong? Relevant, credible, current and sufficient.
+
+Type: explain
+Q: Compare Counterargument and Rebuttal. What is each one, and what is the key difference between them?
+Model: Why address counterarguments? It shows fairness and strengthens your case. What is a rebuttal? A response showing why a counterargument fails or matters less.

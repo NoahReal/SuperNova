@@ -131,3 +131,11 @@ Why: It asserts without support. Calling all chain arguments fallacies.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Opportunity cost, Marginal thinking, Probability basics, Independence).
 Model: How does opportunity cost shape decisions? The value of the best alternative should be counted. What is marginal analysis? Comparing the extra gain and cost of a small change. What is the probability of not A? One minus the probability of A.
+
+Type: explain
+Q: Compare Opportunity cost and Marginal thinking. What is each one, and what is the key difference between them?
+Model: How does opportunity cost shape decisions? The value of the best alternative should be counted. What is marginal analysis? Comparing the extra gain and cost of a small change.
+
+Type: explain
+Q: Compare Probability basics and Independence. What is each one, and what is the key difference between them?
+Model: What is the probability of not A? One minus the probability of A. How do you compute the probability of two independent events? Multiply their probabilities.

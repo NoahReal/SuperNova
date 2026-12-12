@@ -94,3 +94,11 @@ Why: Genetics problems. Mixing phenotype and genotype ratios.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mitosis vs meiosis, Enzymes, Natural selection, Genotype vs phenotype).
 Model: How do mitosis and meiosis differ? Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. How do enzymes speed reactions? They lower activation energy without being used up. What is natural selection? Heritable traits that improve survival and reproduction become more common.
+
+Type: explain
+Q: Compare Mitosis vs meiosis and Enzymes. What is each one, and what is the key difference between them?
+Model: How do mitosis and meiosis differ? Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. How do enzymes speed reactions? They lower activation energy without being used up.
+
+Type: explain
+Q: Compare Natural selection and Genotype vs phenotype. What is each one, and what is the key difference between them?
+Model: What is natural selection? Heritable traits that improve survival and reproduction become more common. What is the difference between genotype and phenotype? Genotype is the genetic makeup, phenotype is the observable trait.

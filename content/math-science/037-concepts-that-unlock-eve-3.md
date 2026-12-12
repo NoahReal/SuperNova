@@ -105,3 +105,11 @@ Why: Pi is the circumference-to-diameter ratio. Using diameter by mistake gives 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Evolution evidence, Photosynthesis equation, Greenhouse effect (deep dive), Statistics mean vs median).
 Model: What evidence supports evolution? Fossils, DNA similarity, anatomy and observed changes. What is the photosynthesis equation? Carbon dioxide plus water plus light yields glucose plus oxygen. How does the greenhouse effect warm Earth? Gases like CO2 absorb and re-emit infrared radiation, trapping heat.
+
+Type: explain
+Q: Compare Evolution evidence and Photosynthesis equation. What is each one, and what is the key difference between them?
+Model: What evidence supports evolution? Fossils, DNA similarity, anatomy and observed changes. What is the photosynthesis equation? Carbon dioxide plus water plus light yields glucose plus oxygen.
+
+Type: explain
+Q: Compare Greenhouse effect (deep dive) and Statistics mean vs median. What is each one, and what is the key difference between them?
+Model: How does the greenhouse effect warm Earth? Gases like CO2 absorb and re-emit infrared radiation, trapping heat. When does the mean mislead? With skew or outliers, such as incomes.

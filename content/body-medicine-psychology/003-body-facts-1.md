@@ -32,40 +32,48 @@ Body temperature: Normal is about 37 °C.
 ## Questions
 
 Type: short
-Q: Which body fact fits this description: A, B, AB and O, plus Rh +/−, O− is the universal donor, AB+ the universal recipient.
+Q: A, B, AB and O, plus Rh +/−, O− is the universal donor, AB+ the universal recipient. Which body fact is this?
 A: Blood types
 Choices: DNA length ; Stomach acid
 
 Type: short
-Q: Which body fact fits this description: An adult has about 5 litres.
+Q: An adult has about 5 litres. Which body fact is this?
 A: Blood volume
 Choices: Bones at birth ; Vitamins
 
 Type: short
-Q: Which body fact fits this description: DNA from one cell would stretch about 2 metres.
+Q: DNA from one cell would stretch about 2 metres. Which body fact is this?
 A: DNA length
 Choices: Heart ; Body temperature
 
 Type: short
-Q: Which body fact fits this description: The brain is about 2% of body weight but uses about 20% of its energy.
+Q: The brain is about 2% of body weight but uses about 20% of its energy. Which body fact is this?
 A: Brain energy
 Choices: Sleep ; Body temperature
 
 Type: short
-Q: Which body fact fits this description: Babies have about 300 bones that fuse to 206.
+Q: Babies have about 300 bones that fuse to 206. Which body fact is this?
 A: Bones at birth
 Choices: Blood volume ; Heart
 
 Type: short
-Q: Which body fact fits this description: The masseter (jaw) by force for its size.
+Q: The masseter (jaw) by force for its size. Which body fact is this?
 A: Strongest muscle
 Choices: Macronutrients ; DNA length
 
 Type: short
-Q: Which body fact fits this description: Normal is about 37 °C.
+Q: Normal is about 37 °C. Which body fact is this?
 A: Body temperature
 Choices: Vitamins ; Macronutrients
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Blood types, Blood volume, DNA length, Cells).
 Model: Blood types: A, B, AB and O, plus Rh +/−, O− is the universal donor, AB+ the universal recipient. Blood volume: An adult has about 5 litres. DNA length: DNA from one cell would stretch about 2 metres.
+
+Type: explain
+Q: Compare Blood types and Blood volume. What is each one, and what is the key difference between them?
+Model: Blood types: A, B, AB and O, plus Rh +/−, O− is the universal donor, AB+ the universal recipient. Blood volume: An adult has about 5 litres.
+
+Type: explain
+Q: Compare DNA length and Cells. What is each one, and what is the key difference between them?
+Model: DNA length: DNA from one cell would stretch about 2 metres. Cells: The body has about 30 trillion human cells and a similar number of bacteria.

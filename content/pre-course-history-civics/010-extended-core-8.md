@@ -95,3 +95,11 @@ Why: Democracy needs participation. Thinking voting is the only way.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Indigenous peoples, Residential schools, Treaties, Immigration).
 Model: Who are the Indigenous peoples of Canada? First Nations, Inuit and Metis. What were Canadian residential schools? Government-funded schools that removed Indigenous children from families to assimilate them. What is a treaty? A formal agreement between governments or nations.
+
+Type: explain
+Q: Compare Indigenous peoples and Residential schools. What is each one, and what is the key difference between them?
+Model: Who are the Indigenous peoples of Canada? First Nations, Inuit and Metis. What were Canadian residential schools? Government-funded schools that removed Indigenous children from families to assimilate them.
+
+Type: explain
+Q: Compare Treaties and Immigration. What is each one, and what is the key difference between them?
+Model: What is a treaty? A formal agreement between governments or nations. How has immigration shaped Canada? It has driven population growth, culture and the economy.

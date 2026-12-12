@@ -92,3 +92,11 @@ Why: They need power at sea and ashore. Failures spoil cargo.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cape of Good Hope detour, Great Lakes shipping, Arctic routes, Port automation).
 Model: What happens when ships avoid the Suez Canal? They sail around Africa, adding about 10 to 14 days. Why are the Great Lakes important for shipping? The St. Lawrence Seaway lets ships carry bulk goods deep inland. What is the Northern Sea Route? A route along Russia's Arctic coast cutting Asia-Europe distances.
+
+Type: explain
+Q: Compare Cape of Good Hope detour and Great Lakes shipping. What is each one, and what is the key difference between them?
+Model: What happens when ships avoid the Suez Canal? They sail around Africa, adding about 10 to 14 days. Why are the Great Lakes important for shipping? The St. Lawrence Seaway lets ships carry bulk goods deep inland.
+
+Type: explain
+Q: Compare Arctic routes and Port automation. What is each one, and what is the key difference between them?
+Model: What is the Northern Sea Route? A route along Russia's Arctic coast cutting Asia-Europe distances. How does port automation affect jobs? Automated cranes and trucks raise productivity but cut labour demand.

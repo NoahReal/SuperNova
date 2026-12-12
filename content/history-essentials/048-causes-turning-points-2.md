@@ -117,3 +117,16 @@ Why: The Depression drove voters to extremes. He gained power through legal mean
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Congress of Vienna (deep dive), Industrial Revolution (deep dive), Unification of Germany, Unification of Italy).
 Model: What was the Congress of Vienna? A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power. Why did the Industrial Revolution start in Britain? Coal, capital, colonial markets, stable institutions and inventions like the steam engine. How did Bismarck unify Germany? Through three wars (Denmark, Austria, France) ending in 1871 with the German Empire proclaimed at Versailles.
+
+Type: explain
+Q: Compare Congress of Vienna (deep dive) and Industrial Revolution (deep dive). What is each one, and what is the key difference between them?
+Model: What was the Congress of Vienna? A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power. Why did the Industrial Revolution start in Britain? Coal, capital, colonial markets, stable institutions and inventions like the steam engine.
+
+Type: explain
+Q: Compare Unification of Germany and Unification of Italy. What is each one, and what is the key difference between them?
+Model: How did Bismarck unify Germany? Through three wars (Denmark, Austria, France) ending in 1871 with the German Empire proclaimed at Versailles. Who were the key figures of Italian unification? Cavour, Garibaldi and King Victor Emmanuel II, culminating in 1861.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Congress of Vienna (deep dive) ; Unification of Italy ; Unification of Germany ; Causes of World War I ; Russian Revolution (deep dive)
+Why: Congress of Vienna (deep dive): 1814. Unification of Italy: 1861. Unification of Germany: 1871. Causes of World War I: 1914. Russian Revolution (deep dive): 1917.

@@ -32,43 +32,51 @@ Which famous speeche fits this description: Condemned the hypocrisy of celebrati
 ## Questions
 
 Type: short
-Q: Which famous speeche fits this description: Honoured fallen soldiers while praising Athenian democracy, recorded by Thucydides
+Q: Honoured fallen soldiers while praising Athenian democracy, recorded by Thucydides. Which famous speech is this?
 A: Pericles' Funeral Oration
 Choices: Ask Not Inaugural Address ; I Am Prepared to Die
 
 Type: short
-Q: Which famous speeche fits this description: Exposed a plot against the Roman Republic and made his name as an orator
+Q: Exposed a plot against the Roman Republic and made his name as an orator. Which famous speech is this?
 A: Cicero's Catilinarian Orations
 Choices: Day of Infamy Speech ; Gettysburg Address
 
 Type: short
-Q: Which famous speeche fits this description: Warned Athens against the rising power of Philip II of Macedon
+Q: Warned Athens against the rising power of Philip II of Macedon. Which famous speech is this?
 A: Demosthenes' Philippics
 Choices: Truth and Reconciliation Apology (residential schools) ; The Ballot or the Bullet
 
 Type: short
-Q: Which famous speeche fits this description: Rallied English troops before the expected Spanish Armada invasion
+Q: Rallied English troops before the expected Spanish Armada invasion. Which famous speech is this?
 A: Elizabeth I at Tilbury
 Choices: Lou Gehrig's Farewell ; Day of Infamy Speech
 
 Type: recall
-Q: Which famous speeche fits this description: Urged Virginia to arm against Britain before the American Revolution
+Q: Urged Virginia to arm against Britain before the American Revolution. Which famous speech is this?
 A: Give Me Liberty or Give Me Death
 
 Type: short
-Q: Which famous speeche fits this description: A 272-word speech redefining the Civil War as a fight for equality and democracy
+Q: A 272-word speech redefining the Civil War as a fight for equality and democracy. Which famous speech is this?
 A: Gettysburg Address
 Choices: Ask Not Inaugural Address ; Cicero's Catilinarian Orations
 
 Type: short
-Q: Which famous speeche fits this description: Challenged ideas about race and gender at a women's rights convention in Ohio
+Q: Challenged ideas about race and gender at a women's rights convention in Ohio. Which famous speech is this?
 A: Ain't I a Woman?
 Choices: Elizabeth I at Tilbury ; The Ballot or the Bullet
 
 Type: recall
-Q: Which famous speeche fits this description: Condemned the hypocrisy of celebrating freedom while slavery existed
+Q: Condemned the hypocrisy of celebrating freedom while slavery existed. Which famous speech is this?
 A: What to the Slave Is the Fourth of July?
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pericles' Funeral Oration, Cicero's Catilinarian Orations, Demosthenes' Philippics, Elizabeth I at Tilbury).
 Model: Pericles' Funeral Oration: Honoured fallen soldiers while praising Athenian democracy, recorded by Thucydides. Cicero's Catilinarian Orations: Exposed a plot against the Roman Republic and made his name as an orator. Demosthenes' Philippics: Warned Athens against the rising power of Philip II of Macedon.
+
+Type: explain
+Q: Compare Pericles' Funeral Oration and Cicero's Catilinarian Orations. What is each one, and what is the key difference between them?
+Model: Pericles' Funeral Oration: Honoured fallen soldiers while praising Athenian democracy, recorded by Thucydides. Cicero's Catilinarian Orations: Exposed a plot against the Roman Republic and made his name as an orator.
+
+Type: explain
+Q: Compare Demosthenes' Philippics and Elizabeth I at Tilbury. What is each one, and what is the key difference between them?
+Model: Demosthenes' Philippics: Warned Athens against the rising power of Philip II of Macedon. Elizabeth I at Tilbury: Rallied English troops before the expected Spanish Armada invasion.

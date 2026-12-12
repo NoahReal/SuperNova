@@ -117,3 +117,11 @@ Why: Two threads read and write the same value without coordination. Locks fix i
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (TCP/IP, DNS, HTTP and HTTPS, Public key cryptography).
 Model: What is the role of TCP? It delivers data reliably and in order over an unreliable network. What does DNS do? Translates domain names into IP addresses. What does HTTPS add to HTTP? Encryption and server authentication.
+
+Type: explain
+Q: Compare TCP/IP and DNS. What is each one, and what is the key difference between them?
+Model: What is the role of TCP? It delivers data reliably and in order over an unreliable network. What does DNS do? Translates domain names into IP addresses.
+
+Type: explain
+Q: Compare HTTP and HTTPS and Public key cryptography. What is each one, and what is the key difference between them?
+Model: What does HTTPS add to HTTP? Encryption and server authentication. How does public key cryptography let strangers communicate securely? A public key encrypts and only the matching private key decrypts.

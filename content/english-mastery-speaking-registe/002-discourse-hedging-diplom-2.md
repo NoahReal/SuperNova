@@ -104,3 +104,11 @@ Why: Example: I agree with you to some extent. Diplomatic.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (With regard to, That said, To be fair, Arguably).
 Model: What does with regard to signal? It introduces a topic. What does that said signal? A concession before a contrast. What does to be fair signal? A softening concession before criticism.
+
+Type: explain
+Q: Compare With regard to and That said. What is each one, and what is the key difference between them?
+Model: What does with regard to signal? It introduces a topic. What does that said signal? A concession before a contrast.
+
+Type: explain
+Q: Compare To be fair and Arguably. What is each one, and what is the key difference between them?
+Model: What does to be fair signal? A softening concession before criticism. What does arguably do to a claim? It signals that the claim can be defended but isn't certain.

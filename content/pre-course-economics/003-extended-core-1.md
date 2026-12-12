@@ -118,3 +118,11 @@ Why: It drives trade. Thinking self-sufficiency is efficient.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Economics, Microeconomics, Macroeconomics, Trade-offs).
 Model: What is economics? The study of how people allocate scarce resources. What does microeconomics study? Decisions of individuals, households and firms and their markets. What does macroeconomics study? The economy as a whole, including growth, inflation and unemployment.
+
+Type: explain
+Q: Compare Economics and Microeconomics. What is each one, and what is the key difference between them?
+Model: What is economics? The study of how people allocate scarce resources. What does microeconomics study? Decisions of individuals, households and firms and their markets.
+
+Type: explain
+Q: Compare Macroeconomics and Trade-offs. What is each one, and what is the key difference between them?
+Model: What does macroeconomics study? The economy as a whole, including growth, inflation and unemployment. Why do trade-offs matter? Choosing one thing means giving up another.

@@ -107,3 +107,11 @@ Why: Mixed messages weaken brand trust. Running each channel as a separate campa
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Primary vs secondary data, Quantitative vs qualitative, Price elasticity, Skimming vs penetration).
 Model: What is the difference between primary and secondary data? Primary data are collected for the current question, secondary data already exist from other sources. When is qualitative research most useful? When exploring why customers behave as they do, before measuring with a survey. What does elastic demand mean for pricing? Quantity demanded falls by a larger percentage than price rises, so raising prices lowers revenue.
+
+Type: explain
+Q: Compare Primary vs secondary data and Quantitative vs qualitative. What is each one, and what is the key difference between them?
+Model: What is the difference between primary and secondary data? Primary data are collected for the current question, secondary data already exist from other sources. When is qualitative research most useful? When exploring why customers behave as they do, before measuring with a survey.
+
+Type: explain
+Q: Compare Price elasticity and Skimming vs penetration. What is each one, and what is the key difference between them?
+Model: What does elastic demand mean for pricing? Quantity demanded falls by a larger percentage than price rises, so raising prices lowers revenue. What is the difference between price skimming and penetration pricing? Skimming starts high and lowers later, penetration starts low to win share quickly.

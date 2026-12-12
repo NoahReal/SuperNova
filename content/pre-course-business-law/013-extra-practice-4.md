@@ -119,3 +119,11 @@ Why: Each has different registration and duration rules. Believing an idea itsel
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Negligence elements, Standard of care, Vicarious liability, Agency).
 Model: What are the elements of negligence? Duty of care, breach of the standard of care, causation and damage. What is the standard of care in negligence? What a reasonable person would do in the circumstances. What is vicarious liability? An employer is liable for torts of an employee committed in the course of employment.
+
+Type: explain
+Q: Compare Negligence elements and Standard of care. What is each one, and what is the key difference between them?
+Model: What are the elements of negligence? Duty of care, breach of the standard of care, causation and damage. What is the standard of care in negligence? What a reasonable person would do in the circumstances.
+
+Type: explain
+Q: Compare Vicarious liability and Agency. What is each one, and what is the key difference between them?
+Model: What is vicarious liability? An employer is liable for torts of an employee committed in the course of employment. What is an agent? A person authorized to act for a principal and bind them in contracts with third parties.

@@ -69,3 +69,11 @@ Why: Jackson's policy. Thousands died.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marbury v. Madison, Louisiana Purchase, Manifest Destiny, Indian Removal Act).
 Model: Why is Marbury v. Madison important? It established judicial review, the courts' power to strike down unconstitutional laws. What did the Louisiana Purchase do? It doubled US territory in 1803 by buying land from France. What was Manifest Destiny? The belief that the US was destined to expand across the continent.
+
+Type: explain
+Q: Compare Marbury v. Madison and Louisiana Purchase. What is each one, and what is the key difference between them?
+Model: Why is Marbury v. Madison important? It established judicial review, the courts' power to strike down unconstitutional laws. What did the Louisiana Purchase do? It doubled US territory in 1803 by buying land from France.
+
+Type: explain
+Q: Compare Manifest Destiny and Indian Removal Act. What is each one, and what is the key difference between them?
+Model: What was Manifest Destiny? The belief that the US was destined to expand across the continent. What did the Indian Removal Act of 1830 lead to? Forced relocation of Native nations, including the Trail of Tears.

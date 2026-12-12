@@ -93,3 +93,11 @@ Why: Similar things end up close together in the vector space, so maths on vecto
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Transformer, Residual connection (ResNet), Autoencoder, Generative adversarial network (GAN)).
 Model: What is a transformer, and why did it take over? An architecture built on self-attention instead of recurrence, introduced in 'Attention Is All You Need' (2017). What is a residual or skip connection? Adding a layer's input straight to its output, so the layer only learns the change. What does an autoencoder learn? To compress input into a small code and then rebuild the input from it.
+
+Type: explain
+Q: Compare Transformer and Residual connection (ResNet). What is each one, and what is the key difference between them?
+Model: What is a transformer, and why did it take over? An architecture built on self-attention instead of recurrence, introduced in 'Attention Is All You Need' (2017). What is a residual or skip connection? Adding a layer's input straight to its output, so the layer only learns the change.
+
+Type: explain
+Q: Compare Autoencoder and Generative adversarial network (GAN). What is each one, and what is the key difference between them?
+Model: What does an autoencoder learn? To compress input into a small code and then rebuild the input from it. How does a GAN work? A generator makes fakes and a discriminator tries to spot them, and each improves by competing.

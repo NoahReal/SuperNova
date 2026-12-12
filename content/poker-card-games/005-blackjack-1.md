@@ -118,3 +118,11 @@ Why: Rich decks increase blackjack chances and doubling success, so you raise be
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Blackjack rules, House edge, Basic strategy, Hit or stand 12 vs 2).
 Model: How do you win at blackjack? Beat the dealer by getting closer to 21 without going over, face cards count 10 and aces 1 or 11. Why does the casino win in the long run at blackjack? The player acts first so busts before the dealer plays, basic strategy reduces edge to about 0.5%. What is basic strategy? A mathematically optimal decision table for hit, stand, double or split based on your hand and the dealer's upcard.
+
+Type: explain
+Q: Compare Blackjack rules and House edge. What is each one, and what is the key difference between them?
+Model: How do you win at blackjack? Beat the dealer by getting closer to 21 without going over, face cards count 10 and aces 1 or 11. Why does the casino win in the long run at blackjack? The player acts first so busts before the dealer plays, basic strategy reduces edge to about 0.5%.
+
+Type: explain
+Q: Compare Basic strategy and Hit or stand 12 vs 2. What is each one, and what is the key difference between them?
+Model: What is basic strategy? A mathematically optimal decision table for hit, stand, double or split based on your hand and the dealer's upcard. Should you hit or stand on hard 12 against a dealer 2 or 3? Hit, stand starting against dealer 4 through 6.

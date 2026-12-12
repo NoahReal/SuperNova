@@ -66,3 +66,11 @@ Why: Property explanations. Confusing intermolecular with covalent bonds.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Unit conversion, Significant figures, Oxidation and reduction, Intermolecular forces).
 Model: Why carry units through every calculation? Units catch errors and confirm the answer has the right dimension. How many sig figs does a product carry? The fewest among the factors. What do OIL RIG mean? Oxidation Is Loss, Reduction Is Gain of electrons.
+
+Type: explain
+Q: Compare Unit conversion and Significant figures. What is each one, and what is the key difference between them?
+Model: Why carry units through every calculation? Units catch errors and confirm the answer has the right dimension. How many sig figs does a product carry? The fewest among the factors.
+
+Type: explain
+Q: Compare Oxidation and reduction and Intermolecular forces. What is each one, and what is the key difference between them?
+Model: What do OIL RIG mean? Oxidation Is Loss, Reduction Is Gain of electrons. Why does water have a high boiling point? Hydrogen bonding between molecules.

@@ -32,45 +32,53 @@ Sam Darnold: Revived his career to win Super Bowl LX with Seattle.
 ## Questions
 
 Type: short
-Q: Which people fits this description: Chiefs superstar famous for no-look and sidearm throws, tore his ACL late in 2025.
+Q: Chiefs superstar famous for no-look and sidearm throws, tore his ACL late in 2025. Which person is this?
 A: Patrick Mahomes
 Choices: Chuba Hubbard ; Justin Herbert
 
 Type: short
-Q: Which people fits this description: Bills star with a huge arm and running ability.
+Q: Bills star with a huge arm and running ability. Which person is this?
 A: Josh Allen
 Choices: Barry Sanders ; Lawrence Taylor
 
 Type: short
-Q: Which people fits this description: Electric dual-threat quarterback.
+Q: Electric dual-threat quarterback. Which person is this?
 A: Lamar Jackson
 Choices: Chad Kelly ; Johnny Unitas
 
 Type: short
-Q: Which people fits this description: Led LSU's perfect 2019 season and Cincinnati to a Super Bowl.
+Q: Led LSU's perfect 2019 season and Cincinnati to a Super Bowl. Which person is this?
 A: Joe Burrow
 Choices: Johnny Unitas ; Josh Allen
 
 Type: short
-Q: Which people fits this description: Eagles QB and Super Bowl LIX MVP.
+Q: Eagles QB and Super Bowl LIX MVP. Which person is this?
 A: Jalen Hurts
 Choices: Tyreek Hill ; Justin Herbert
 
 Type: short
-Q: Which people fits this description: Former first overall pick who won the 2025 MVP at 37.
+Q: Former first overall pick who won the 2025 MVP at 37. Which person is this?
 A: Matthew Stafford
 Choices: Mike Macdonald ; Jahmyr Gibbs
 
 Type: short
-Q: Which people fits this description: Patriots QB who finished second in the closest MVP vote in 23 years.
+Q: Patriots QB who finished second in the closest MVP vote in 23 years. Which person is this?
 A: Drake Maye
 Choices: Dan Marino ; Michael Strahan
 
 Type: short
-Q: Which people fits this description: Revived his career to win Super Bowl LX with Seattle.
+Q: Revived his career to win Super Bowl LX with Seattle. Which person is this?
 A: Sam Darnold
 Choices: Anthony Calvillo ; Jayden Daniels
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Patrick Mahomes, Josh Allen, Lamar Jackson, Joe Burrow).
 Model: Patrick Mahomes: Chiefs superstar famous for no-look and sidearm throws, tore his ACL late in 2025. Josh Allen: Bills star with a huge arm and running ability. Lamar Jackson: Electric dual-threat quarterback.
+
+Type: explain
+Q: Compare Patrick Mahomes and Josh Allen. What is each one, and what is the key difference between them?
+Model: Patrick Mahomes: Chiefs superstar famous for no-look and sidearm throws, tore his ACL late in 2025. Josh Allen: Bills star with a huge arm and running ability.
+
+Type: explain
+Q: Compare Lamar Jackson and Joe Burrow. What is each one, and what is the key difference between them?
+Model: Lamar Jackson: Electric dual-threat quarterback. Joe Burrow: Led LSU's perfect 2019 season and Cincinnati to a Super Bowl.

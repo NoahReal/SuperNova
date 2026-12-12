@@ -68,3 +68,11 @@ Choices: Photos, audio, and video can be edited or AI-generated, check metadata,
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Version control concept, AI limitations (hallucinations), Prompt clarity, Public speaking essentials).
 Model: Explain: Version control concept. Tracking changes over time lets you revert mistakes and collaborate cleanly without overwriting work. Explain: AI limitations (hallucinations). Language and generative models predict plausible patterns, not ground truth—always verify critical facts, numbers, and citations. Explain: Prompt clarity. Giving clear context, constraints, and desired format produces far better answers than vague one-liners.
+
+Type: explain
+Q: Compare Version control concept and AI limitations (hallucinations). What is each one, and what is the key difference between them?
+Model: Explain: Version control concept. Tracking changes over time lets you revert mistakes and collaborate cleanly without overwriting work. Explain: AI limitations (hallucinations). Language and generative models predict plausible patterns, not ground truth—always verify critical facts, numbers, and citations.
+
+Type: explain
+Q: Compare Prompt clarity and Public speaking essentials. What is each one, and what is the key difference between them?
+Model: Explain: Prompt clarity. Giving clear context, constraints, and desired format produces far better answers than vague one-liners. Explain: Public speaking essentials. Pace yourself, pause instead of rushing, project clearly, and anchor on 2–3 key takeaways.

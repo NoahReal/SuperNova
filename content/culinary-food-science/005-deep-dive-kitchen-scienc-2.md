@@ -105,3 +105,11 @@ Why: Sharp knives are safer. Dishwashers dull blades.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gluten development, Baking powder vs soda, Cooking oils smoke points, Dry vs moist heat).
 Model: How does kneading affect bread? It aligns gluten proteins to create elasticity. What is the difference between baking soda and baking powder? Soda needs an acid to react, powder already contains one. What is a smoke point? The temperature at which oil starts to smoke and degrade.
+
+Type: explain
+Q: Compare Gluten development and Baking powder vs soda. What is each one, and what is the key difference between them?
+Model: How does kneading affect bread? It aligns gluten proteins to create elasticity. What is the difference between baking soda and baking powder? Soda needs an acid to react, powder already contains one.
+
+Type: explain
+Q: Compare Cooking oils smoke points and Dry vs moist heat. What is each one, and what is the key difference between them?
+Model: What is a smoke point? The temperature at which oil starts to smoke and degrade. When use dry heat versus moist heat cooking? Dry browns and crisps, moist tenderises tough cuts.

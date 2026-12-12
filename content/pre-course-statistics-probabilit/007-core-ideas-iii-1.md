@@ -118,3 +118,11 @@ Why: Many statistics are approximately normal. Assuming all data are normal.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Data types, Histogram, Boxplot, Skewness).
 Model: What is the difference between categorical and quantitative data? Categorical data labels groups, quantitative data are numbers measuring amounts. What does a histogram show? The distribution of quantitative data in bins. What does a boxplot show? Median, quartiles and outliers.
+
+Type: explain
+Q: Compare Data types and Histogram. What is each one, and what is the key difference between them?
+Model: What is the difference between categorical and quantitative data? Categorical data labels groups, quantitative data are numbers measuring amounts. What does a histogram show? The distribution of quantitative data in bins.
+
+Type: explain
+Q: Compare Boxplot and Skewness. What is each one, and what is the key difference between them?
+Model: What does a boxplot show? Median, quartiles and outliers. What is right skew? A long tail on the high side with mean above median.

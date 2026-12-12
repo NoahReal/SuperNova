@@ -33,45 +33,53 @@ Emotivism: Moral statements express feelings and attitudes rather than facts.
 ## Questions
 
 Type: short
-Q: Which ethical theory fits this description: Cultures' moral codes should be understood on their own terms
+Q: Cultures' moral codes should be understood on their own terms. Which ethical theory is this?
 A: Cultural relativism
 Choices: Moral realism ; Natural law theory
 
 Type: short
-Q: Which ethical theory fits this description: There are objective moral facts independent of what anyone believes
+Q: There are objective moral facts independent of what anyone believes. Which ethical theory is this?
 A: Moral realism
 Choices: Land ethic ; Ethics of care
 
 Type: short
-Q: Which ethical theory fits this description: Right and wrong are determined by God's commands
+Q: Right and wrong are determined by God's commands. Which ethical theory is this?
 A: Divine command theory
 Choices: Error theory ; Animal rights theory
 
 Type: short
-Q: Which ethical theory fits this description: Morality derives from human nature and reason, aimed at the human good
+Q: Morality derives from human nature and reason, aimed at the human good. Which ethical theory is this?
 A: Natural law theory
 Choices: Emotivism ; Deontology
 
 Type: short
-Q: Which ethical theory fits this description: Moral life centres on relationships, empathy and responsibility to those who depend on us
+Q: Moral life centres on relationships, empathy and responsibility to those who depend on us. Which ethical theory is this?
 A: Ethics of care
 Choices: Natural law theory ; Preference utilitarianism
 
 Type: short
-Q: Which ethical theory fits this description: There are no moral facts, nothing is truly right or wrong
+Q: There are no moral facts, nothing is truly right or wrong. Which ethical theory is this?
 A: Moral nihilism
 Choices: Particularism ; Moral realism
 
 Type: short
-Q: Which ethical theory fits this description: Moral claims aim at truth but are all false because no moral facts exist
+Q: Moral claims aim at truth but are all false because no moral facts exist. Which ethical theory is this?
 A: Error theory
 Choices: Rule utilitarianism ; Golden mean
 
 Type: short
-Q: Which ethical theory fits this description: Moral statements express feelings and attitudes rather than facts
+Q: Moral statements express feelings and attitudes rather than facts. Which ethical theory is this?
 A: Emotivism
 Choices: Speciesism ; Moral relativism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cultural relativism, Moral realism, Divine command theory, Natural law theory).
 Model: Cultural relativism: Cultures' moral codes should be understood on their own terms. Moral realism: There are objective moral facts independent of what anyone believes. Divine command theory: Right and wrong are determined by God's commands.
+
+Type: explain
+Q: Compare Cultural relativism and Moral realism. What is each one, and what is the key difference between them?
+Model: Cultural relativism: Cultures' moral codes should be understood on their own terms. Moral realism: There are objective moral facts independent of what anyone believes.
+
+Type: explain
+Q: Compare Divine command theory and Natural law theory. What is each one, and what is the key difference between them?
+Model: Divine command theory: Right and wrong are determined by God's commands. Natural law theory: Morality derives from human nature and reason, aimed at the human good.

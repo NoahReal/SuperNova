@@ -117,3 +117,11 @@ Why: Incentive pay aligns interests. Monitoring is costly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Options basics, Black-Scholes, Bond duration, Yield curve).
 Model: What is a call option? The right to buy an asset at a set price before expiry. What does Black-Scholes price? European option values from price, strike, time, volatility and rates. What is bond duration? Sensitivity of a bond's price to interest rate changes.
+
+Type: explain
+Q: Compare Options basics and Black-Scholes. What is each one, and what is the key difference between them?
+Model: What is a call option? The right to buy an asset at a set price before expiry. What does Black-Scholes price? European option values from price, strike, time, volatility and rates.
+
+Type: explain
+Q: Compare Bond duration and Yield curve. What is each one, and what is the key difference between them?
+Model: What is bond duration? Sensitivity of a bond's price to interest rate changes. What does an inverted yield curve signal? Short rates above long rates, often preceding recessions.

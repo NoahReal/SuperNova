@@ -105,3 +105,11 @@ Why: Safety and code. Always DIY.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Paint prep, Tool basics, Energy audit, Thermostat).
 Model: What is key to a good paint job? Cleaning, sanding and priming surfaces. What basic tools suit a home kit? Hammer, screwdrivers, tape measure, level and pliers. How reduce heating costs? Seal drafts and add insulation.
+
+Type: explain
+Q: Compare Paint prep and Tool basics. What is each one, and what is the key difference between them?
+Model: What is key to a good paint job? Cleaning, sanding and priming surfaces. What basic tools suit a home kit? Hammer, screwdrivers, tape measure, level and pliers.
+
+Type: explain
+Q: Compare Energy audit and Thermostat. What is each one, and what is the key difference between them?
+Model: How reduce heating costs? Seal drafts and add insulation. How does a programmable thermostat save energy? It lowers heating when away.

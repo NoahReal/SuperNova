@@ -97,3 +97,11 @@ Why: Tbilisi sits on a river, with a historic old town, near mountains and as a 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Astana, Bishkek, Ashgabat, Tbilisi).
 Model: Where is Astana, and what is it best known for? Kazakhstan. A futuristic capital built on the steppe. Where is Bishkek, and what is it best known for? Kyrgyzstan. A leafy capital in front of the Tian Shan. Where is Ashgabat, and what is it best known for? Turkmenistan. A white-marble capital in the Karakum desert.
+
+Type: explain
+Q: Compare Astana and Bishkek. What is each one, and what is the key difference between them?
+Model: Where is Astana, and what is it best known for? Kazakhstan. A futuristic capital built on the steppe. Where is Bishkek, and what is it best known for? Kyrgyzstan. A leafy capital in front of the Tian Shan.
+
+Type: explain
+Q: Compare Ashgabat and Tbilisi. What is each one, and what is the key difference between them?
+Model: Where is Ashgabat, and what is it best known for? Turkmenistan. A white-marble capital in the Karakum desert. Where is Tbilisi, and what is it best known for? Georgia. Sulphur baths and wooden balconies in a river gorge.

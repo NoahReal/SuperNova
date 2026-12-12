@@ -61,3 +61,11 @@ Choices: A Treatise of Human Nature ; On Liberty
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Phenomenology of Spirit, On Liberty, The Communist Manifesto, Fear and Trembling).
 Model: Which work is this: Master and slave. Phenomenology of Spirit. Which work is this: The harm principle. On Liberty. Which work is this: "Workers of the world, unite!". The Communist Manifesto.
+
+Type: explain
+Q: Compare Phenomenology of Spirit and On Liberty. What is each one, and what is the key difference between them?
+Model: Which work is this: Master and slave. Phenomenology of Spirit. Which work is this: The harm principle. On Liberty.
+
+Type: explain
+Q: Compare The Communist Manifesto and Fear and Trembling. What is each one, and what is the key difference between them?
+Model: Which work is this: "Workers of the world, unite!". The Communist Manifesto. Which work is this: Abraham and Isaac, the leap of faith. Fear and Trembling.

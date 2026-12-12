@@ -117,3 +117,11 @@ Why: Example: An audacious plan to cross the desert. Can be admiring or disappro
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tenacious, Sycophant, Nonchalant, Pensive).
 Model: What does “tenacious” (tih-NAY-shus) mean? Persistent and determined. What does “sycophant” (SIK-uh-fant) mean? A person who flatters important people to gain advantage. What does “nonchalant” (non-shuh-LONT) mean? Appearing calm and unconcerned.
+
+Type: explain
+Q: Compare Tenacious and Sycophant. What is each one, and what is the key difference between them?
+Model: What does “tenacious” (tih-NAY-shus) mean? Persistent and determined. What does “sycophant” (SIK-uh-fant) mean? A person who flatters important people to gain advantage.
+
+Type: explain
+Q: Compare Nonchalant and Pensive. What is each one, and what is the key difference between them?
+Model: What does “nonchalant” (non-shuh-LONT) mean? Appearing calm and unconcerned. What does “pensive” (PEN-siv) mean? Engaged in deep, serious thought.

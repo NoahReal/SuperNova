@@ -93,3 +93,11 @@ Why: Plan ahead. Ignore.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (VPN, Zero trust, Patching, Backups).
 Model: What does a VPN do? Encrypts traffic through a secure tunnel. What is zero trust? Never trust, always verify every access request. Why patch quickly? Attackers exploit known vulnerabilities.
+
+Type: explain
+Q: Compare VPN and Zero trust. What is each one, and what is the key difference between them?
+Model: What does a VPN do? Encrypts traffic through a secure tunnel. What is zero trust? Never trust, always verify every access request.
+
+Type: explain
+Q: Compare Patching and Backups. What is each one, and what is the key difference between them?
+Model: Why patch quickly? Attackers exploit known vulnerabilities. What is the 3-2-1 backup rule? Three copies, two media, one offsite.

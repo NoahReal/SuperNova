@@ -80,3 +80,11 @@ Why: Mental shortcuts produce systematic errors. Awareness alone does not remove
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dunning-Kruger effect, Overconfidence, Fundamental attribution error, Growth mindset).
 Model: What did the Dunning-Kruger research suggest? People with low skill tend to overestimate their ability because they lack the skill to judge it. What is overconfidence bias? Judging one's own accuracy as higher than it is. What is the fundamental attribution error? Overemphasizing personality and underestimating situation when explaining others' behaviour.
+
+Type: explain
+Q: Compare Dunning-Kruger effect and Overconfidence. What is each one, and what is the key difference between them?
+Model: What did the Dunning-Kruger research suggest? People with low skill tend to overestimate their ability because they lack the skill to judge it. What is overconfidence bias? Judging one's own accuracy as higher than it is.
+
+Type: explain
+Q: Compare Fundamental attribution error and Growth mindset. What is each one, and what is the key difference between them?
+Model: What is the fundamental attribution error? Overemphasizing personality and underestimating situation when explaining others' behaviour. What is the idea of a growth mindset? The belief that abilities can be developed through effort and strategy.

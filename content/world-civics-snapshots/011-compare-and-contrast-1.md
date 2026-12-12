@@ -92,3 +92,11 @@ Why: Different ways to represent regions. Do not assume all senates are elected.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Parliament vs presidential, Unitary vs federal, Head of state vs head of government, Proportional representation).
 Model: What is the main difference between parliamentary and presidential systems? In parliamentary systems the executive comes from the legislature, in presidential systems it is separately elected. What is a unitary state? Power is concentrated in a central government. What is the difference between head of state and head of government? Head of state is ceremonial or symbolic, head of government runs the executive.
+
+Type: explain
+Q: Compare Parliament vs presidential and Unitary vs federal. What is each one, and what is the key difference between them?
+Model: What is the main difference between parliamentary and presidential systems? In parliamentary systems the executive comes from the legislature, in presidential systems it is separately elected. What is a unitary state? Power is concentrated in a central government.
+
+Type: explain
+Q: Compare Head of state vs head of government and Proportional representation. What is each one, and what is the key difference between them?
+Model: What is the difference between head of state and head of government? Head of state is ceremonial or symbolic, head of government runs the executive. What is proportional representation? Seats are allocated by vote share.

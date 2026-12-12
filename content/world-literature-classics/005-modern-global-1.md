@@ -82,3 +82,11 @@ Why: Newspeak. Terms entered everyday language.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kafka, Ulysses, Magical realism, Things Fall Apart).
 Model: What does Kafkaesque mean? Bewildering, oppressive bureaucracy and absurd powerlessness. What is Joyce's Ulysses? A novel tracing one day in Dublin, parallel to the Odyssey. What is magical realism? Fantastical events presented as ordinary in a realistic setting.
+
+Type: explain
+Q: Compare Kafka and Ulysses. What is each one, and what is the key difference between them?
+Model: What does Kafkaesque mean? Bewildering, oppressive bureaucracy and absurd powerlessness. What is Joyce's Ulysses? A novel tracing one day in Dublin, parallel to the Odyssey.
+
+Type: explain
+Q: Compare Magical realism and Things Fall Apart. What is each one, and what is the key difference between them?
+Model: What is magical realism? Fantastical events presented as ordinary in a realistic setting. What is Things Fall Apart about? The impact of colonialism on an Igbo community.

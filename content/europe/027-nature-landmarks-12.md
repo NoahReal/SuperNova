@@ -45,55 +45,63 @@ Sirocco: Hot dusty wind from the Sahara.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Mallorca, Menorca and Ibiza in the Mediterranean.
+Q: Mallorca, Menorca and Ibiza in the Mediterranean. Which natural wonder or landmark is this?
 A: Balearic Islands
 Choices: Sierra Nevada (Spain) ; Strait of Dover
 
 Type: short
-Q: Which nature & landmark fits this description: Portuguese islands in the mid-Atlantic.
+Q: Portuguese islands in the mid-Atlantic. Which natural wonder or landmark is this?
 A: Azores
 Choices: Pontic-Caspian Steppe ; Mont-Saint-Michel
 
 Type: short
-Q: Which nature & landmark fits this description: Atlantic island, Cristiano Ronaldo's birthplace.
+Q: Atlantic island, Cristiano Ronaldo's birthplace. Which natural wonder or landmark is this?
 A: Madeira
 Choices: Arno ; Lapland
 
 Type: short
-Q: Which nature & landmark fits this description: Volcanic caldera island with white-washed villages.
+Q: Volcanic caldera island with white-washed villages. Which natural wonder or landmark is this?
 A: Santorini
 Choices: Brittany ; Rhine
 
 Type: short
-Q: Which nature & landmark fits this description: Northern Scottish islands with Norse heritage.
+Q: Northern Scottish islands with Norse heritage. Which natural wonder or landmark is this?
 A: Orkney and Shetland
 Choices: Iberia ; Giant's Causeway
 
 Type: short
-Q: Which nature & landmark fits this description: Largest island in the Baltic.
+Q: Largest island in the Baltic. Which natural wonder or landmark is this?
 A: Gotland
 Choices: Vatnajökull ; Continental climate
 
 Type: short
-Q: Which nature & landmark fits this description: Hot, dry summers and mild, wet winters.
+Q: Hot, dry summers and mild, wet winters. Which natural wonder or landmark is this?
 A: Mediterranean climate
 Choices: Triglav ; Zuiderzee and Dutch polders
 
 Type: short
-Q: Which nature & landmark fits this description: Mild, rainy weather of Britain, Ireland and western France, warmed by the Gulf Stream.
+Q: Mild, rainy weather of Britain, Ireland and western France, warmed by the Gulf Stream. Which natural wonder or landmark is this?
 A: Oceanic climate
 Choices: Elbe ; Iceland (island)
 
 Type: short
-Q: Which nature & landmark fits this description: Extension of the Gulf Stream that keeps northwestern Europe unusually warm.
+Q: Extension of the Gulf Stream that keeps northwestern Europe unusually warm. Which natural wonder or landmark is this?
 A: North Atlantic Drift
 Choices: Celtic Sea ; Eiffel Tower
 
 Type: short
-Q: Which nature & landmark fits this description: Strong cold wind blowing down the Rhône valley.
+Q: Strong cold wind blowing down the Rhône valley. Which natural wonder or landmark is this?
 A: Mistral
 Choices: Cyclades ; Schengen Area
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Balearic Islands, Azores, Madeira, Cyclades).
 Model: Balearic Islands: Mallorca, Menorca and Ibiza in the Mediterranean. Azores: Portuguese islands in the mid-Atlantic. Madeira: Atlantic island, Cristiano Ronaldo's birthplace.
+
+Type: explain
+Q: Compare Balearic Islands and Azores. What is each one, and what is the key difference between them?
+Model: Balearic Islands: Mallorca, Menorca and Ibiza in the Mediterranean. Azores: Portuguese islands in the mid-Atlantic.
+
+Type: explain
+Q: Compare Madeira and Cyclades. What is each one, and what is the key difference between them?
+Model: Madeira: Atlantic island, Cristiano Ronaldo's birthplace. Cyclades: Greek island group with Santorini and Mykonos.

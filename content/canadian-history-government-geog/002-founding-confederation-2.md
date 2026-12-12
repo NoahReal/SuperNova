@@ -93,3 +93,16 @@ Why: It ended British involvement in amendments. Quebec's government never signe
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Confederation (deep dive), John A. Macdonald (deep dive), Provincial entry, Canadian Pacific Railway (deep dive)).
 Model: When did Canada become a country, and with which provinces? July 1, 1867, with Ontario, Quebec, Nova Scotia and New Brunswick. Who was Canada's first prime minister? Sir John A. Macdonald. Which was the last province to join Canada, and when? Newfoundland, in 1949.
+
+Type: explain
+Q: Compare Confederation (deep dive) and John A. Macdonald (deep dive). What is each one, and what is the key difference between them?
+Model: When did Canada become a country, and with which provinces? July 1, 1867, with Ontario, Quebec, Nova Scotia and New Brunswick. Who was Canada's first prime minister? Sir John A. Macdonald.
+
+Type: explain
+Q: Compare Provincial entry and Canadian Pacific Railway (deep dive). What is each one, and what is the key difference between them?
+Model: Which was the last province to join Canada, and when? Newfoundland, in 1949. Why was the Canadian Pacific Railway important? It linked British Columbia to the east, completed in 1885, and made the country physically connected.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Confederation (deep dive) ; Canadian Pacific Railway (deep dive) ; Statute of Westminster (deep dive) ; Provincial entry ; Patriation
+Why: Confederation (deep dive): 1867. Canadian Pacific Railway (deep dive): 1885. Statute of Westminster (deep dive): 1931. Provincial entry: 1949. Patriation: 1982.

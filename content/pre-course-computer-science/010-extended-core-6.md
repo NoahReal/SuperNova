@@ -143,3 +143,11 @@ Why: They support changes. Testing only once.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Encryption, Hashing, Security, Two-factor).
 Model: What is encryption? Scrambling data so only authorized parties can read it. What is hashing? Turning data into a fixed-size fingerprint, one way. What is phishing? Tricking people into revealing information.
+
+Type: explain
+Q: Compare Encryption and Hashing. What is each one, and what is the key difference between them?
+Model: What is encryption? Scrambling data so only authorized parties can read it. What is hashing? Turning data into a fixed-size fingerprint, one way.
+
+Type: explain
+Q: Compare Security and Two-factor. What is each one, and what is the key difference between them?
+Model: What is phishing? Tricking people into revealing information. Why use two-factor authentication? A second proof stops attacks from stolen passwords.

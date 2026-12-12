@@ -81,3 +81,16 @@ Why: Chinese entry pushed UN forces back, producing a stalemate. The war remains
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Meiji modernization, Russo-Japanese War, Joseon dynasty, Hangul).
 Model: How did Meiji Japan modernize so quickly? It abolished feudal domains, built a conscript army, railways, a national school system and state industry. Why did the 1904-05 Russo-Japanese War matter? Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope. What defined Korea's Joseon dynasty (1392-1897)? Neo-Confucian rule with a scholar-official class and a strict social order.
+
+Type: explain
+Q: Compare Meiji modernization and Russo-Japanese War. What is each one, and what is the key difference between them?
+Model: How did Meiji Japan modernize so quickly? It abolished feudal domains, built a conscript army, railways, a national school system and state industry. Why did the 1904-05 Russo-Japanese War matter? Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope.
+
+Type: explain
+Q: Compare Joseon dynasty and Hangul. What is each one, and what is the key difference between them?
+Model: What defined Korea's Joseon dynasty (1392-1897)? Neo-Confucian rule with a scholar-official class and a strict social order. Who created Hangul and why? King Sejong the Great's scholars, in 1443, to give common people an easy way to write Korean.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Joseon dynasty ; Hangul ; Russo-Japanese War ; Korean War
+Why: Joseon dynasty: 1392. Hangul: 1443. Russo-Japanese War: 1904. Korean War: 1950.

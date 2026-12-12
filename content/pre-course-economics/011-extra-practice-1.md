@@ -117,3 +117,11 @@ Why: Frames monetary policy. Ignoring real versus nominal rates.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Supply and demand, Elasticity, Marginal analysis, Sunk costs).
 Model: What happens to price if demand rises and supply is fixed? The price rises. What does a price elasticity above one mean? Demand is elastic: quantity changes proportionally more than price. When should a firm produce another unit? When marginal revenue is at least marginal cost.
+
+Type: explain
+Q: Compare Supply and demand and Elasticity. What is each one, and what is the key difference between them?
+Model: What happens to price if demand rises and supply is fixed? The price rises. What does a price elasticity above one mean? Demand is elastic: quantity changes proportionally more than price.
+
+Type: explain
+Q: Compare Marginal analysis and Sunk costs. What is each one, and what is the key difference between them?
+Model: When should a firm produce another unit? When marginal revenue is at least marginal cost. Why should sunk costs be ignored in decisions? They cannot be recovered whatever you choose.

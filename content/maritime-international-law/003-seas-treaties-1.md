@@ -82,3 +82,11 @@ Why: Ancient law ensures nobody gains by sacrificing others' goods. Ever Given l
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (UNCLOS, Exclusive economic zone, South China Sea ruling, Piracy law).
 Model: What is UNCLOS? The UN Convention on the Law of the Sea, setting territorial seas, EEZs and navigation rights. How far does an EEZ extend? Up to 200 nautical miles from the coast. What did the 2016 Hague tribunal decide? It rejected China's nine-dash line claims, ruling that features like Scarborough Shoal generated no EEZ.
+
+Type: explain
+Q: Compare UNCLOS and Exclusive economic zone. What is each one, and what is the key difference between them?
+Model: What is UNCLOS? The UN Convention on the Law of the Sea, setting territorial seas, EEZs and navigation rights. How far does an EEZ extend? Up to 200 nautical miles from the coast.
+
+Type: explain
+Q: Compare South China Sea ruling and Piracy law. What is each one, and what is the key difference between them?
+Model: What did the 2016 Hague tribunal decide? It rejected China's nine-dash line claims, ruling that features like Scarborough Shoal generated no EEZ. Can any state prosecute pirates? Piracy on the high seas is a universal crime, so any state may seize and try pirates.

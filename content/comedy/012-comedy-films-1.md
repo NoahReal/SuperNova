@@ -28,35 +28,43 @@ Airplane!: Zucker-Abrahams-Zucker; Leslie Nielsen.
 ## Questions
 
 Type: short
-Q: Which comedy film fits this description: Classic silent comedy, famous shoe-eating scene.
+Q: Classic silent comedy, famous shoe-eating scene. Which comedy film is this?
 A: The Gold Rush
 Choices: Anchorman ; The Big Lebowski
 
 Type: short
-Q: Which comedy film fits this description: Billy Wilder, Marilyn Monroe, Jack Lemmon, Tony Curtis
+Q: Billy Wilder, Marilyn Monroe, Jack Lemmon, Tony Curtis. Which comedy film is this?
 A: Some Like It Hot
 Choices: Dr. Strangelove ; Annie Hall
 
 Type: short
-Q: Which comedy film fits this description: Stanley Kubrick, Peter Sellers
+Q: Stanley Kubrick, Peter Sellers. Which comedy film is this?
 A: Dr. Strangelove
 Choices: Barbie ; Superbad
 
 Type: short
-Q: Which comedy film fits this description: Coconut horses and the Black Knight.
+Q: Coconut horses and the Black Knight. Which comedy film is this?
 A: Monty Python and the Holy Grail
 Choices: Barbie ; The Hangover
 
 Type: short
-Q: Which comedy film fits this description: Best Picture-winning romantic comedy.
+Q: Best Picture-winning romantic comedy. Which comedy film is this?
 A: Annie Hall
 Choices: Bridesmaids ; Airplane!
 
 Type: short
-Q: Which comedy film fits this description: Zucker-Abrahams-Zucker, Leslie Nielsen
+Q: Zucker-Abrahams-Zucker, Leslie Nielsen. Which comedy film is this?
 A: Airplane!
 Choices: Ferris Bueller's Day Off ; The Hangover
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (The Gold Rush, Some Like It Hot, Dr. Strangelove, Monty Python and the Holy Grail).
 Model: The Gold Rush: Classic silent comedy, famous shoe-eating scene. Some Like It Hot: Billy Wilder, Marilyn Monroe, Jack Lemmon, Tony Curtis. Dr. Strangelove: Stanley Kubrick, Peter Sellers.
+
+Type: explain
+Q: Compare The Gold Rush and Some Like It Hot. What is each one, and what is the key difference between them?
+Model: The Gold Rush: Classic silent comedy, famous shoe-eating scene. Some Like It Hot: Billy Wilder, Marilyn Monroe, Jack Lemmon, Tony Curtis.
+
+Type: explain
+Q: Compare Dr. Strangelove and Monty Python and the Holy Grail. What is each one, and what is the key difference between them?
+Model: Dr. Strangelove: Stanley Kubrick, Peter Sellers. Monty Python and the Holy Grail: Coconut horses and the Black Knight.

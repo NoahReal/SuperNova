@@ -116,3 +116,11 @@ Why: Master of wet races. His death led to major safety changes.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Le Mans, Indianapolis 500, NASCAR, Drafting).
 Model: What is the 24 Hours of Le Mans? An endurance race in France where teams drive for 24 hours. What is the Indy 500? A 500-mile race at Indianapolis, held since 1911. What is NASCAR? A US stock-car series known for oval tracks and drafting.
+
+Type: explain
+Q: Compare Le Mans and Indianapolis 500. What is each one, and what is the key difference between them?
+Model: What is the 24 Hours of Le Mans? An endurance race in France where teams drive for 24 hours. What is the Indy 500? A 500-mile race at Indianapolis, held since 1911.
+
+Type: explain
+Q: Compare NASCAR and Drafting. What is each one, and what is the key difference between them?
+Model: What is NASCAR? A US stock-car series known for oval tracks and drafting. What is drafting? Following closely to reduce air resistance and gain speed.

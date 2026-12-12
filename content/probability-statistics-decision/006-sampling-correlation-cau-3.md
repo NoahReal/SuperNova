@@ -92,3 +92,11 @@ Why: These rule out confounders and chance. Correlation alone is never enough.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Randomized controlled trial, Placebo and blinding, Simpson's paradox, Regression to the mean).
 Model: Why are randomized controlled trials the strongest evidence for causation? Random assignment makes groups comparable on average, so differences are due to the treatment. Why use placebos and blinding? They prevent expectations of participants and researchers from influencing outcomes. What is Simpson's paradox? A trend in several groups reverses when the groups are combined.
+
+Type: explain
+Q: Compare Randomized controlled trial and Placebo and blinding. What is each one, and what is the key difference between them?
+Model: Why are randomized controlled trials the strongest evidence for causation? Random assignment makes groups comparable on average, so differences are due to the treatment. Why use placebos and blinding? They prevent expectations of participants and researchers from influencing outcomes.
+
+Type: explain
+Q: Compare Simpson's paradox and Regression to the mean. What is each one, and what is the key difference between them?
+Model: What is Simpson's paradox? A trend in several groups reverses when the groups are combined. What is regression to the mean? Extreme outcomes tend to be followed by more average ones.

@@ -117,3 +117,11 @@ Why: Lower rates encourage borrowing and spending. Effects work with long and un
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nominal vs real GDP, Inflation, CPI, Unemployment rate).
 Model: Why use real GDP? It adjusts for price changes so growth reflects output, not inflation. What is inflation? A sustained rise in the general price level, lowering purchasing power. What does the Consumer Price Index track? The cost of a fixed basket of goods and services over time.
+
+Type: explain
+Q: Compare Nominal vs real GDP and Inflation. What is each one, and what is the key difference between them?
+Model: Why use real GDP? It adjusts for price changes so growth reflects output, not inflation. What is inflation? A sustained rise in the general price level, lowering purchasing power.
+
+Type: explain
+Q: Compare CPI and Unemployment rate. What is each one, and what is the key difference between them?
+Model: What does the Consumer Price Index track? The cost of a fixed basket of goods and services over time. How is the unemployment rate calculated? Unemployed people divided by the labour force.

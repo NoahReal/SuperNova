@@ -118,3 +118,11 @@ Why: Thin walls. Pumping.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Homeostasis, Negative feedback, Heart chambers, Heart valves).
 Model: What is homeostasis? Maintaining a stable internal environment. What is negative feedback? A response reversing a change. How many chambers does the heart have? Four.
+
+Type: explain
+Q: Compare Homeostasis and Negative feedback. What is each one, and what is the key difference between them?
+Model: What is homeostasis? Maintaining a stable internal environment. What is negative feedback? A response reversing a change.
+
+Type: explain
+Q: Compare Heart chambers and Heart valves. What is each one, and what is the key difference between them?
+Model: How many chambers does the heart have? Four. What do heart valves do? Keep blood flowing one way.

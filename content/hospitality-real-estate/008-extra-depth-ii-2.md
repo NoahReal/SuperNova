@@ -117,3 +117,11 @@ Why: Wages. None.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (OTA, Airbnb, Food cost, Prime cost).
 Model: What is an OTA? An online travel agency like Booking.com. How does Airbnb affect hotels? Adds supply and competes on price. What is a typical restaurant food cost? About 28 to 35 percent of sales.
+
+Type: explain
+Q: Compare OTA and Airbnb. What is each one, and what is the key difference between them?
+Model: What is an OTA? An online travel agency like Booking.com. How does Airbnb affect hotels? Adds supply and competes on price.
+
+Type: explain
+Q: Compare Food cost and Prime cost. What is each one, and what is the key difference between them?
+Model: What is a typical restaurant food cost? About 28 to 35 percent of sales. What is prime cost? Food plus labour.

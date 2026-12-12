@@ -106,3 +106,11 @@ Why: MRNA degrades quickly. Cold storage needed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mutation, Gel electrophoresis, Innate immunity, Adaptive immunity).
 Model: What are the types of point mutation? Silent, missense and nonsense. How does gel electrophoresis separate DNA? Electric current moves fragments through a gel, smaller ones move farther. What is innate immunity? The fast, nonspecific first line of defense.
+
+Type: explain
+Q: Compare Mutation and Gel electrophoresis. What is each one, and what is the key difference between them?
+Model: What are the types of point mutation? Silent, missense and nonsense. How does gel electrophoresis separate DNA? Electric current moves fragments through a gel, smaller ones move farther.
+
+Type: explain
+Q: Compare Innate immunity and Adaptive immunity. What is each one, and what is the key difference between them?
+Model: What is innate immunity? The fast, nonspecific first line of defense. What is adaptive immunity? A slower, specific response that remembers pathogens.

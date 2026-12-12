@@ -118,3 +118,11 @@ Why: Local. Long.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Intermodal, Container, TEU, Rail efficiency).
 Model: What is intermodal transport? Moving cargo in containers across multiple modes. Why did containers transform shipping? They cut handling costs and time. What is a TEU? A twenty-foot equivalent unit, a container measure.
+
+Type: explain
+Q: Compare Intermodal and Container. What is each one, and what is the key difference between them?
+Model: What is intermodal transport? Moving cargo in containers across multiple modes. Why did containers transform shipping? They cut handling costs and time.
+
+Type: explain
+Q: Compare TEU and Rail efficiency. What is each one, and what is the key difference between them?
+Model: What is a TEU? A twenty-foot equivalent unit, a container measure. Why is rail efficient for bulk freight? Low rolling resistance moves heavy loads cheaply.

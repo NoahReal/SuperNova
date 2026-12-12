@@ -35,50 +35,58 @@ Denis Potvin: Islanders captain during four straight Cups.
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Soviet goalie star of the 1972 Summit Series.
+Q: Soviet goalie star of the 1972 Summit Series. Which player or legend is this?
 A: Vladislav Tretiak
 Choices: Ken Dryden ; Guy Lafleur
 
 Type: short
-Q: Which players & legend fits this description: Soviet captain who helped open the NHL to Russian players.
+Q: Soviet captain who helped open the NHL to Russian players. Which player or legend is this?
 A: Viacheslav Fetisov
 Choices: Pavel Bure ; Patrick Roy
 
 Type: short
-Q: Which players & legend fits this description: Scored 86 goals in one season, scored a famous 1999 Cup winner.
+Q: Scored 86 goals in one season, scored a famous 1999 Cup winner. Which player or legend is this?
 A: Brett Hull
 Choices: Bobby Orr ; Chris Pronger
 
 Type: short
-Q: Which players & legend fits this description: "The Golden Jet," with a famously powerful slapshot.
+Q: "The Golden Jet," with a famously powerful slapshot. Which player or legend is this?
 A: Bobby Hull
 Choices: Jack Eichel ; Bobby Orr
 
 Type: short
-Q: Which players & legend fits this description: Record-breaking scorer and hero of the 1972 Summit Series.
+Q: Record-breaking scorer and hero of the 1972 Summit Series. Which player or legend is this?
 A: Phil Esposito
 Choices: Jarome Iginla ; Igor Shesterkin
 
 Type: short
-Q: Which players & legend fits this description: Scored "the goal of the century" to win the 1972 Summit Series.
+Q: Scored "the goal of the century" to win the 1972 Summit Series. Which player or legend is this?
 A: Paul Henderson
 Choices: Toe Blake ; Roman Josi
 
 Type: short
-Q: Which players & legend fits this description: Islanders sniper with nine straight 50-goal seasons.
+Q: Islanders sniper with nine straight 50-goal seasons. Which player or legend is this?
 A: Mike Bossy
 Choices: Aerin Frankel ; Roman Josi
 
 Type: short
-Q: Which players & legend fits this description: Islanders centre who won six Cups.
+Q: Islanders centre who won six Cups. Which player or legend is this?
 A: Bryan Trottier
 Choices: Adam Fox ; Auston Matthews
 
 Type: short
-Q: Which players & legend fits this description: Islanders captain during four straight Cups.
+Q: Islanders captain during four straight Cups. Which player or legend is this?
 A: Denis Potvin
 Choices: Mike Babcock ; Vladislav Tretiak
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vladislav Tretiak, Viacheslav Fetisov, Brett Hull, Bobby Hull).
 Model: Vladislav Tretiak: Soviet goalie star of the 1972 Summit Series. Viacheslav Fetisov: Soviet captain who helped open the NHL to Russian players. Brett Hull: Scored 86 goals in one season, scored a famous 1999 Cup winner.
+
+Type: explain
+Q: Compare Vladislav Tretiak and Viacheslav Fetisov. What is each one, and what is the key difference between them?
+Model: Vladislav Tretiak: Soviet goalie star of the 1972 Summit Series. Viacheslav Fetisov: Soviet captain who helped open the NHL to Russian players.
+
+Type: explain
+Q: Compare Brett Hull and Bobby Hull. What is each one, and what is the key difference between them?
+Model: Brett Hull: Scored 86 goals in one season, scored a famous 1999 Cup winner. Bobby Hull: "The Golden Jet," with a famously powerful slapshot.

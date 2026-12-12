@@ -105,3 +105,11 @@ Why: Example: A paradigm shift in science. Academic.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rebuke, Specious, Fallacious, Axiomatic).
 Model: What does “rebuke” (rih-BYOOK) mean? To express sharp disapproval. What does “specious” (SPEE-shus) mean? Seeming plausible but actually wrong. What does “fallacious” (fuh-LAY-shus) mean? Based on a mistaken belief or faulty reasoning.
+
+Type: explain
+Q: Compare Rebuke and Specious. What is each one, and what is the key difference between them?
+Model: What does “rebuke” (rih-BYOOK) mean? To express sharp disapproval. What does “specious” (SPEE-shus) mean? Seeming plausible but actually wrong.
+
+Type: explain
+Q: Compare Fallacious and Axiomatic. What is each one, and what is the key difference between them?
+Model: What does “fallacious” (fuh-LAY-shus) mean? Based on a mistaken belief or faulty reasoning. What does “axiomatic” (ak-see-uh-MAT-ik) mean? Self-evident or unquestionable.

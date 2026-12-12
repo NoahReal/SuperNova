@@ -117,3 +117,11 @@ Why: Control. Memory.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Power, Transformer, Resistor, Capacitor).
 Model: What is electrical power? Voltage times current. What does a transformer do? Changes AC voltage levels. What does a resistor do? Limits current flow.
+
+Type: explain
+Q: Compare Power and Transformer. What is each one, and what is the key difference between them?
+Model: What is electrical power? Voltage times current. What does a transformer do? Changes AC voltage levels.
+
+Type: explain
+Q: Compare Resistor and Capacitor. What is each one, and what is the key difference between them?
+Model: What does a resistor do? Limits current flow. What does a capacitor do? Stores electric charge.

@@ -105,3 +105,11 @@ Why: Net prices can be far lower than list prices. Opaque rebates can raise pati
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Clinical trial phases, Cost of drug development, Patent protection, Evergreening).
 Model: What are the clinical trial phases? Phase 1 tests safety, Phase 2 efficacy and dose, Phase 3 confirms in large groups, Phase 4 monitors after approval. Why does a new drug cost billions to develop? Most candidates fail, and trials are long and expensive. How long does a drug patent last? Typically 20 years from filing, though effective market time is shorter.
+
+Type: explain
+Q: Compare Clinical trial phases and Cost of drug development. What is each one, and what is the key difference between them?
+Model: What are the clinical trial phases? Phase 1 tests safety, Phase 2 efficacy and dose, Phase 3 confirms in large groups, Phase 4 monitors after approval. Why does a new drug cost billions to develop? Most candidates fail, and trials are long and expensive.
+
+Type: explain
+Q: Compare Patent protection and Evergreening. What is each one, and what is the key difference between them?
+Model: How long does a drug patent last? Typically 20 years from filing, though effective market time is shorter. What is evergreening? Making minor changes to a drug to extend patent protection.

@@ -105,3 +105,11 @@ Why: Recognised in section 35. Recognition came in the Powley case.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Indigenous governance, Section 35, Treaties, Modern treaties).
 Model: What is the Indian Act? A federal law of 1876 governing First Nations status and bands. What does section 35 recognise? Existing Aboriginal and treaty rights of First Nations, Inuit and Métis. What are the numbered treaties? Eleven treaties signed from 1871 to 1921 across Ontario and the Prairies and north.
+
+Type: explain
+Q: Compare Indigenous governance and Section 35. What is each one, and what is the key difference between them?
+Model: What is the Indian Act? A federal law of 1876 governing First Nations status and bands. What does section 35 recognise? Existing Aboriginal and treaty rights of First Nations, Inuit and Métis.
+
+Type: explain
+Q: Compare Treaties and Modern treaties. What is each one, and what is the key difference between them?
+Model: What are the numbered treaties? Eleven treaties signed from 1871 to 1921 across Ontario and the Prairies and north. What is a modern treaty? A comprehensive land claim agreement like Nunavut's.

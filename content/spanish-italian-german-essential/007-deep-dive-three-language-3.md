@@ -93,3 +93,11 @@ Why: The top 1,000 words cover most speech. Grammar alone doesn't give fluency.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (German compound words, German politeness, Cognates, False friends Spanish).
 Model: How are German compounds made? By joining nouns into one long word. When do you use Sie in German? With strangers and in formal settings. Why are Romance languages easy for English speakers? Many words share Latin roots, like nation and nación.
+
+Type: explain
+Q: Compare German compound words and German politeness. What is each one, and what is the key difference between them?
+Model: How are German compounds made? By joining nouns into one long word. When do you use Sie in German? With strangers and in formal settings.
+
+Type: explain
+Q: Compare Cognates and False friends Spanish. What is each one, and what is the key difference between them?
+Model: Why are Romance languages easy for English speakers? Many words share Latin roots, like nation and nación. What does embarazada mean? Pregnant, not embarrassed.

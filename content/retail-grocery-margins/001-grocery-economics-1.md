@@ -94,3 +94,11 @@ Why: With margins so thin, shrink can consume a large share of profit. Anti-thef
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Thin margins, fast turns, Negative working capital, Slotting fees, Private label).
 Model: Why can grocers survive on net margins around 1-3%? They sell inventory so quickly that capital is reused many times a year. How can a grocer fund growth with its suppliers' money? Customers pay at checkout immediately while suppliers are paid in 30-60 days. Why do brands pay supermarkets to be on the shelf? Shelf space is scarce and valuable, so retailers charge for placement.
+
+Type: explain
+Q: Compare Thin margins, fast turns and Negative working capital. What is each one, and what is the key difference between them?
+Model: Why can grocers survive on net margins around 1-3%? They sell inventory so quickly that capital is reused many times a year. How can a grocer fund growth with its suppliers' money? Customers pay at checkout immediately while suppliers are paid in 30-60 days.
+
+Type: explain
+Q: Compare Slotting fees and Private label. What is each one, and what is the key difference between them?
+Model: Why do brands pay supermarkets to be on the shelf? Shelf space is scarce and valuable, so retailers charge for placement. Why do stores push their own brands? Store brands carry higher margins and build loyalty while shifting bargaining power over suppliers.

@@ -27,30 +27,43 @@ European Union: Commission President Ursula von der Leyen.
 ## Questions
 
 Type: short
-Q: Which world leader fits this description: Third generation of the Kim dynasty.
+Q: Third generation of the Kim dynasty. Which world leader is this?
 A: North Korea
 Choices: Australia ; Japan
 
 Type: short
-Q: Which world leader fits this description: First American-born pope (May 2025).
+Q: First American-born pope (May 2025). Which world leader is this?
 A: Vatican City
 Choices: China ; North Korea
 
 Type: short
-Q: Which world leader fits this description: Term ends December 31, 2026, successor selection under way.
+Q: Term ends December 31, 2026, successor selection under way. Which world leader is this?
 A: United Nations
 Choices: United States ; China
 
 Type: short
-Q: Which world leader fits this description: Former Dutch PM, since October 2024.
+Q: Former Dutch PM, since October 2024. Which world leader is this?
 A: NATO
 Choices: France ; Nigeria
 
 Type: short
-Q: Which world leader fits this description: Commission President Ursula von der Leyen
+Q: Commission President Ursula von der Leyen. Which world leader is this?
 A: European Union
 Choices: Iran ; United Nations
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (North Korea, Vatican City, United Nations, NATO).
 Model: North Korea: Third generation of the Kim dynasty. Vatican City: First American-born pope (May 2025). United Nations: Term ends December 31, 2026, successor selection under way.
+
+Type: explain
+Q: Compare North Korea and Vatican City. What is each one, and what is the key difference between them?
+Model: North Korea: Third generation of the Kim dynasty. Vatican City: First American-born pope (May 2025).
+
+Type: explain
+Q: Compare United Nations and NATO. What is each one, and what is the key difference between them?
+Model: United Nations: Term ends December 31, 2026, successor selection under way. NATO: Former Dutch PM, since October 2024.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: NATO ; Vatican City ; United Nations
+Why: NATO: 2024. Vatican City: 2025. United Nations: 2026.

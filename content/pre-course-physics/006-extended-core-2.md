@@ -119,3 +119,11 @@ Why: It explains levers. Using force only.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mass and weight, Friction, Normal force, Tension).
 Model: How do mass and weight differ? Mass is amount of matter, weight is the gravitational force on it. What does friction do? Opposes motion between surfaces. What is the normal force? The support force perpendicular to a surface.
+
+Type: explain
+Q: Compare Mass and weight and Friction. What is each one, and what is the key difference between them?
+Model: How do mass and weight differ? Mass is amount of matter, weight is the gravitational force on it. What does friction do? Opposes motion between surfaces.
+
+Type: explain
+Q: Compare Normal force and Tension. What is each one, and what is the key difference between them?
+Model: What is the normal force? The support force perpendicular to a surface. What is tension? The pulling force through a rope or string.

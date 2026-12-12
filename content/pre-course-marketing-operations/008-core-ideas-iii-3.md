@@ -95,3 +95,11 @@ Why: Errors cause stock-outs or waste. Treating it as certain.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Operations strategy, Lean, JIT, Six Sigma).
 Model: What are the four operations performance objectives? Cost, quality, speed and flexibility. What is lean operations? Eliminating waste and maximizing value. What is just-in-time? Receiving inputs only as needed.
+
+Type: explain
+Q: Compare Operations strategy and Lean. What is each one, and what is the key difference between them?
+Model: What are the four operations performance objectives? Cost, quality, speed and flexibility. What is lean operations? Eliminating waste and maximizing value.
+
+Type: explain
+Q: Compare JIT and Six Sigma. What is each one, and what is the key difference between them?
+Model: What is just-in-time? Receiving inputs only as needed. What does Six Sigma target? Reducing defects through data-driven process control.

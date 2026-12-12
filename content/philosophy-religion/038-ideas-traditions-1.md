@@ -118,3 +118,11 @@ Why: Cycle of rebirth ends in liberation. Diverse beliefs and practices.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Socratic method (deep dive), Plato's cave, Descartes, Empiricism vs rationalism).
 Model: What is the Socratic method? Teaching through questions that expose contradictions. What does the allegory of the cave mean? People mistake shadows for reality until education turns them to truth. What did Descartes mean by I think, therefore I am? Doubting everything leaves the thinking self as certain.
+
+Type: explain
+Q: Compare Socratic method (deep dive) and Plato's cave. What is each one, and what is the key difference between them?
+Model: What is the Socratic method? Teaching through questions that expose contradictions. What does the allegory of the cave mean? People mistake shadows for reality until education turns them to truth.
+
+Type: explain
+Q: Compare Descartes and Empiricism vs rationalism. What is each one, and what is the key difference between them?
+Model: What did Descartes mean by I think, therefore I am? Doubting everything leaves the thinking self as certain. How do empiricism and rationalism differ? Empiricists say knowledge comes from experience, rationalists from reason.

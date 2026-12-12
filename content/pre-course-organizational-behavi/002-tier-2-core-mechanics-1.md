@@ -93,3 +93,11 @@ Why: Leadership topics. Treating them as mutually exclusive.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Maslow vs Herzberg, Expectancy theory, Equity theory, Tuckman stages).
 Model: How does Herzberg differ from Maslow? Herzberg separates hygiene factors (prevent dissatisfaction) from motivators (create satisfaction). What three beliefs drive effort in expectancy theory? Effort leads to performance, performance leads to rewards, and rewards are valued. What happens when someone feels under-rewarded relative to a peer? They seek to restore balance by reducing effort or seeking more rewards.
+
+Type: explain
+Q: Compare Maslow vs Herzberg and Expectancy theory. What is each one, and what is the key difference between them?
+Model: How does Herzberg differ from Maslow? Herzberg separates hygiene factors (prevent dissatisfaction) from motivators (create satisfaction). What three beliefs drive effort in expectancy theory? Effort leads to performance, performance leads to rewards, and rewards are valued.
+
+Type: explain
+Q: Compare Equity theory and Tuckman stages. What is each one, and what is the key difference between them?
+Model: What happens when someone feels under-rewarded relative to a peer? They seek to restore balance by reducing effort or seeking more rewards. What are the stages of group development? Forming, storming, norming, performing, adjourning.

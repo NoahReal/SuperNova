@@ -117,3 +117,16 @@ Why: It showed stalemate. Calling it a quick win.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Naval power, Trafalgar, Napoleon, Waterloo).
 Model: What is Mahan's thesis? Sea power determines national greatness. What did Trafalgar in 1805 secure? British naval supremacy. Why did Napoleon win early? Speed, concentration of force and corps system.
+
+Type: explain
+Q: Compare Naval power and Trafalgar. What is each one, and what is the key difference between them?
+Model: What is Mahan's thesis? Sea power determines national greatness. What did Trafalgar in 1805 secure? British naval supremacy.
+
+Type: explain
+Q: Compare Napoleon and Waterloo. What is each one, and what is the key difference between them?
+Model: Why did Napoleon win early? Speed, concentration of force and corps system. What ended Napoleon in 1815? Defeat at Waterloo by Wellington and Blucher.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Trafalgar ; Waterloo ; Gettysburg ; Somme
+Why: Trafalgar: 1805. Waterloo: 1815. Gettysburg: 1863. Somme: 1916.

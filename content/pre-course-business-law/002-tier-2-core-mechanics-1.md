@@ -94,3 +94,11 @@ Why: Remedies questions test this principle. Awarding punishment.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Consideration, Acceptance, Negligence test, Vicarious liability).
 Model: Why is a promise to give a gift not enforceable as a contract? There is no consideration (bargained-for exchange) from the recipient. When is a counteroffer made? When the reply changes terms, rejecting the original offer and making a new one. What are the elements of negligence? Duty of care, breach of standard, causation and damage.
+
+Type: explain
+Q: Compare Consideration and Acceptance. What is each one, and what is the key difference between them?
+Model: Why is a promise to give a gift not enforceable as a contract? There is no consideration (bargained-for exchange) from the recipient. When is a counteroffer made? When the reply changes terms, rejecting the original offer and making a new one.
+
+Type: explain
+Q: Compare Negligence test and Vicarious liability. What is each one, and what is the key difference between them?
+Model: What are the elements of negligence? Duty of care, breach of standard, causation and damage. Why can an employer be liable for an employee's tort? Wrongs committed in the course of employment are attributed to the employer.

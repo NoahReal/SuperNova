@@ -106,3 +106,11 @@ Why: Resource economics. Thinking renewable means unlimited.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Map projections, Topography, Climate zones, Plate tectonics).
 Model: Why do map projections distort? A sphere cannot be flattened without distorting area, shape, distance or direction. What do contour lines show? Lines of equal elevation, closer together on steeper slopes. What factors shape climate? Latitude, altitude, ocean currents and distance from the sea.
+
+Type: explain
+Q: Compare Map projections and Topography. What is each one, and what is the key difference between them?
+Model: Why do map projections distort? A sphere cannot be flattened without distorting area, shape, distance or direction. What do contour lines show? Lines of equal elevation, closer together on steeper slopes.
+
+Type: explain
+Q: Compare Climate zones and Plate tectonics. What is each one, and what is the key difference between them?
+Model: What factors shape climate? Latitude, altitude, ocean currents and distance from the sea. Where do earthquakes mostly occur? Along plate boundaries.

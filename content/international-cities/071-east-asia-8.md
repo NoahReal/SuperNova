@@ -97,3 +97,11 @@ Why: Wuhan sits on a river and with a big skyline, at about 30.6°N, 114.3°E. P
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Harbin, Suzhou, Nanjing, Wuhan).
 Model: Where is Harbin, and what is it best known for? China. Ice Festival with giant sculptures. Where is Suzhou, and what is it best known for? China. Classical gardens and canals. Where is Nanjing, and what is it best known for? China. A former capital with a Ming wall.
+
+Type: explain
+Q: Compare Harbin and Suzhou. What is each one, and what is the key difference between them?
+Model: Where is Harbin, and what is it best known for? China. Ice Festival with giant sculptures. Where is Suzhou, and what is it best known for? China. Classical gardens and canals.
+
+Type: explain
+Q: Compare Nanjing and Wuhan. What is each one, and what is the key difference between them?
+Model: Where is Nanjing, and what is it best known for? China. A former capital with a Ming wall. Where is Wuhan, and what is it best known for? China. A Yangtze and Han River hub.

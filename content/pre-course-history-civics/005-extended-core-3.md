@@ -119,3 +119,11 @@ Why: It began in Britain. Calling it only technology.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Printing press, Reformation, Exploration, Columbian Exchange).
 Model: Why did the printing press matter? It made books cheaper and spread ideas faster. What began the Protestant Reformation? Martin Luther's challenge to church practices in 1517. What did European contact with the Americas cause? Trade, conquest, disease and the Columbian Exchange.
+
+Type: explain
+Q: Compare Printing press and Reformation. What is each one, and what is the key difference between them?
+Model: Why did the printing press matter? It made books cheaper and spread ideas faster. What began the Protestant Reformation? Martin Luther's challenge to church practices in 1517.
+
+Type: explain
+Q: Compare Exploration and Columbian Exchange. What is each one, and what is the key difference between them?
+Model: What did European contact with the Americas cause? Trade, conquest, disease and the Columbian Exchange. What was the Columbian Exchange? The transfer of plants, animals, people and diseases between hemispheres.

@@ -117,3 +117,11 @@ Why: It turns into revenue as the service is provided. Fast-growing subscription
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gross margin, Net margin, Return on equity, Weighted average cost).
 Model: What is gross margin? Revenue minus cost of goods sold, divided by revenue. What is net profit margin? Net income divided by revenue. What does ROE measure? Net income divided by shareholders' equity.
+
+Type: explain
+Q: Compare Gross margin and Net margin. What is each one, and what is the key difference between them?
+Model: What is gross margin? Revenue minus cost of goods sold, divided by revenue. What is net profit margin? Net income divided by revenue.
+
+Type: explain
+Q: Compare Return on equity and Weighted average cost. What is each one, and what is the key difference between them?
+Model: What does ROE measure? Net income divided by shareholders' equity. What does the weighted average cost method do for inventory? It averages costs of all units available.

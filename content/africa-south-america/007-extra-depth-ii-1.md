@@ -120,3 +120,11 @@ Why: Central Africa. Sahara.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nile, Amazon, Sahara, Sahel).
 Model: Which is the longest river in Africa? The Nile. Which river carries the most water in the world? The Amazon. What is the Sahara? The world's largest hot desert, across North Africa.
+
+Type: explain
+Q: Compare Nile and Amazon. What is each one, and what is the key difference between them?
+Model: Which is the longest river in Africa? The Nile. Which river carries the most water in the world? The Amazon.
+
+Type: explain
+Q: Compare Sahara and Sahel. What is each one, and what is the key difference between them?
+Model: What is the Sahara? The world's largest hot desert, across North Africa. What is the Sahel? The semi-arid belt south of the Sahara.

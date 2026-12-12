@@ -105,3 +105,11 @@ Why: Developers. Audit.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rent control, Vacancy, Gentrification, Land transfer tax).
 Model: What is a typical effect of strict rent control? Lower supply and quality over time. What does low vacancy imply? Tight market and rising rents. What is gentrification? Wealthier residents moving into lower-income areas.
+
+Type: explain
+Q: Compare Rent control and Vacancy. What is each one, and what is the key difference between them?
+Model: What is a typical effect of strict rent control? Lower supply and quality over time. What does low vacancy imply? Tight market and rising rents.
+
+Type: explain
+Q: Compare Gentrification and Land transfer tax. What is each one, and what is the key difference between them?
+Model: What is gentrification? Wealthier residents moving into lower-income areas. What is land transfer tax? A tax on property purchases.

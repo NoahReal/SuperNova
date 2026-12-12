@@ -117,3 +117,11 @@ Why: Stored results replace repeated computation. Extra memory can cause cache m
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dynamic programming, Recursion, P vs NP, Array vs linked list).
 Model: What is dynamic programming? Solving problems by storing answers to overlapping subproblems. Why does recursion need a base case? Without it the calls never stop. What does P versus NP ask? Whether every problem whose solution is easy to check is also easy to solve.
+
+Type: explain
+Q: Compare Dynamic programming and Recursion. What is each one, and what is the key difference between them?
+Model: What is dynamic programming? Solving problems by storing answers to overlapping subproblems. Why does recursion need a base case? Without it the calls never stop.
+
+Type: explain
+Q: Compare P vs NP and Array vs linked list. What is each one, and what is the key difference between them?
+Model: What does P versus NP ask? Whether every problem whose solution is easy to check is also easy to solve. When is an array better than a linked list? When you need fast random access by index, since an array reads element i in constant time.

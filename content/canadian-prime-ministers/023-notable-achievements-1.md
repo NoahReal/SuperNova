@@ -118,3 +118,16 @@ Why: Tie each achievement to one name and a decade. Many policies span governmen
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (John A. Macdonald: Confederation, John A. Macdonald: Canadian Pacific Rail, John A. Macdonald: National Policy, John A. Macdonald: North-West Mounted Po).
 Model: Which prime minister is linked to Confederation (led the drive to create the Dominion of Canada in 1867)? John A. Macdonald. Which prime minister is linked to Canadian Pacific Railway (drove the transcontinental railway completed in 1885)? John A. Macdonald. Which prime minister is linked to National Policy (1879 protective tariffs to build Canadian industry)? John A. Macdonald.
+
+Type: explain
+Q: Compare John A. Macdonald: Confederation and John A. Macdonald: Canadian Pacific Railway. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Confederation (led the drive to create the Dominion of Canada in 1867)? John A. Macdonald. Which prime minister is linked to Canadian Pacific Railway (drove the transcontinental railway completed in 1885)? John A. Macdonald.
+
+Type: explain
+Q: Compare John A. Macdonald: National Policy and John A. Macdonald: North-West Mounted Police. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to National Policy (1879 protective tariffs to build Canadian industry)? John A. Macdonald. Which prime minister is linked to North-West Mounted Police (founded in 1873 to police the west)? John A. Macdonald.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: John A. Macdonald: Confederation ; John A. Macdonald: North-West Mounted Police ; Alexander Mackenzie: Supreme Court of Canada ; John A. Macdonald: National Policy ; John A. Macdonald: Canadian Pacific Railway
+Why: John A. Macdonald: Confederation: 1867. John A. Macdonald: North-West Mounted Police: 1873. Alexander Mackenzie: Supreme Court of Canada: 1875. John A. Macdonald: National Policy: 1879. John A. Macdonald: Canadian Pacific Railway: 1885.

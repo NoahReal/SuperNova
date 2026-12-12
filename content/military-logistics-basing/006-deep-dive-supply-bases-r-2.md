@@ -105,3 +105,11 @@ Why: They expand capacity cheaply. Readiness varies.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mobilisation timetables, Overseas basing, Status of Forces Agreement, Aircraft carrier strike group).
 Model: Why did mobilisation schedules contribute to WWI? Fixed plans left little time for diplomacy. Why do countries keep bases abroad? To project power, deter rivals and reassure allies. What is a SOFA? An agreement setting legal rules for troops stationed abroad.
+
+Type: explain
+Q: Compare Mobilisation timetables and Overseas basing. What is each one, and what is the key difference between them?
+Model: Why did mobilisation schedules contribute to WWI? Fixed plans left little time for diplomacy. Why do countries keep bases abroad? To project power, deter rivals and reassure allies.
+
+Type: explain
+Q: Compare Status of Forces Agreement and Aircraft carrier strike group. What is each one, and what is the key difference between them?
+Model: What is a SOFA? An agreement setting legal rules for troops stationed abroad. What does a carrier strike group include? A carrier, escort cruisers and destroyers, submarines and supply ships.

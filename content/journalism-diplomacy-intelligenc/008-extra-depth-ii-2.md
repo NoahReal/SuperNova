@@ -117,3 +117,11 @@ Why: Varies. Libel.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Press freedom, Editorial, Fact-checking, Misinformation).
 Model: Why does press freedom matter? It holds power to account. What is an editorial? An opinion piece reflecting a publication's view. What does fact-checking do? Verifies claims before or after publication.
+
+Type: explain
+Q: Compare Press freedom and Editorial. What is each one, and what is the key difference between them?
+Model: Why does press freedom matter? It holds power to account. What is an editorial? An opinion piece reflecting a publication's view.
+
+Type: explain
+Q: Compare Fact-checking and Misinformation. What is each one, and what is the key difference between them?
+Model: What does fact-checking do? Verifies claims before or after publication. What is the difference between misinformation and disinformation? Disinformation is spread deliberately.

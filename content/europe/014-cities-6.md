@@ -33,45 +33,53 @@ Sofia: Bulgarian capital at the foot of Mount Vitosha.
 ## Questions
 
 Type: short
-Q: Which city fits this description: Riviera resort city.
+Q: Riviera resort city. Which city is this?
 A: Nice
 Choices: Frankfurt ; Belgrade
 
 Type: short
-Q: Which city fits this description: Andalusian city of flamenco and the Alcázar.
+Q: Andalusian city of flamenco and the Alcázar. Which city is this?
 A: Seville
 Choices: Berlin ; Strasbourg
 
 Type: short
-Q: Which city fits this description: Riverside city famous for port wine.
+Q: Riverside city famous for port wine. Which city is this?
 A: Porto
 Choices: Berlin ; Vilnius
 
 Type: short
-Q: Which city fits this description: Historic Polish city near Auschwitz.
+Q: Historic Polish city near Auschwitz. Which city is this?
 A: Kraków
 Choices: Geneva ; Tallinn
 
 Type: short
-Q: Which city fits this description: Walled Adriatic city, a Game of Thrones filming location.
+Q: Walled Adriatic city, a Game of Thrones filming location. Which city is this?
 A: Dubrovnik
 Choices: Brussels ; Helsinki
 
 Type: short
-Q: Which city fits this description: Serbian capital at the meeting of the Sava and Danube.
+Q: Serbian capital at the meeting of the Sava and Danube. Which city is this?
 A: Belgrade
 Choices: Porto ; Copenhagen
 
 Type: short
-Q: Which city fits this description: Romanian capital with the enormous Palace of the Parliament.
+Q: Romanian capital with the enormous Palace of the Parliament. Which city is this?
 A: Bucharest
 Choices: Kyiv ; Riga
 
 Type: short
-Q: Which city fits this description: Bulgarian capital at the foot of Mount Vitosha.
+Q: Bulgarian capital at the foot of Mount Vitosha. Which city is this?
 A: Sofia
 Choices: Prague ; Hamburg
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nice, Seville, Porto, Kraków).
 Model: Nice: Riviera resort city. Seville: Andalusian city of flamenco and the Alcázar. Porto: Riverside city famous for port wine.
+
+Type: explain
+Q: Compare Nice and Seville. What is each one, and what is the key difference between them?
+Model: Nice: Riviera resort city. Seville: Andalusian city of flamenco and the Alcázar.
+
+Type: explain
+Q: Compare Porto and Kraków. What is each one, and what is the key difference between them?
+Model: Porto: Riverside city famous for port wine. Kraków: Historic Polish city near Auschwitz.

@@ -593,6 +593,7 @@ function qView(q, st, who) {
   if (st.state === 'judge') fb = `<div class="fb"><p>The answer: <b>${esc(answer)}</b></p>${explanation(q)}${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}<p>Did your answer get the main point?</p><div class="actions"><button class="btn" onclick="SN.self('${who}',true)">Yes</button><button class="btn ghost" onclick="SN.self('${who}',false)">No</button></div></div>`;
   if (st.state === 'done') fb = `<div class="fb ${st.verdict ? 'ok' : 'bad'}"><p><b>${st.verdict ? 'Right.' : 'Not quite.'}</b> ${st.verdict && q.type !== 'explain' ? '' : `The answer: <b>${esc(answer)}</b>`}</p>${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}${explanation(q)}<button class="btn" onclick="SN.next('${who}')">Next</button></div>`;
   if (st.state === 'wait') fb = `<div class="fb"><p class="muted">Checking with the tutor…</p></div>`;
+  if (st.state === 'done' && q.acc && !q.flag) fb = fb.replace('<div class="fb ', `<div class="fb withflag "><img class="aflag" data-flag="${esc(q.acc)}" alt="Flag of ${esc(q.a)}" width="64" height="48"><div class="fb `) + '</div>';
   return `<div class="qbox"><p class="q">${esc(q.q)}</p>${qVisual(q)}${body}${fb}</div>`;
 }
 let PR = null;

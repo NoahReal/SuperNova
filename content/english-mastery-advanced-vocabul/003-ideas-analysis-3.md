@@ -105,3 +105,11 @@ Why: Example: The report obfuscates the real costs. Implies intent to mislead.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ostensible, Innocuous, Conducive, Exacerbate).
 Model: What does “ostensible” (o-STEN-sih-bul) mean? Stated or appearing to be true, but not necessarily so. What does “innocuous” (ih-NOK-yoo-us) mean? Not harmful or offensive. What does “conducive” (kun-DYOO-siv) mean? Making a certain outcome likely or possible.
+
+Type: explain
+Q: Compare Ostensible and Innocuous. What is each one, and what is the key difference between them?
+Model: What does “ostensible” (o-STEN-sih-bul) mean? Stated or appearing to be true, but not necessarily so. What does “innocuous” (ih-NOK-yoo-us) mean? Not harmful or offensive.
+
+Type: explain
+Q: Compare Conducive and Exacerbate. What is each one, and what is the key difference between them?
+Model: What does “conducive” (kun-DYOO-siv) mean? Making a certain outcome likely or possible. What does “exacerbate” (ig-ZAS-er-bayt) mean? To make a problem or bad situation worse.

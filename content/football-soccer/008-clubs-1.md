@@ -54,55 +54,68 @@ Sunderland: North-east club with six English titles from the early era, and Newc
 ## Questions
 
 Type: short
-Q: Which club fits this description: England's most successful club of the Premier League era under Sir Alex Ferguson, with 20 league titles and three European Cups.
+Q: England's most successful club of the Premier League era under Sir Alex Ferguson, with 20 league titles and three European Cups. Which club is this?
 A: Manchester United
 Choices: Espérance de Tunis ; West Bromwich Albion
 
 Type: short
-Q: Which club fits this description: Transformed by Abu Dhabi ownership in 2008 into a juggernaut, under Pep Guardiola they won four straight league titles (2021-2024) and the 2023 treble.
+Q: Transformed by Abu Dhabi ownership in 2008 into a juggernaut, under Pep Guardiola they won four straight league titles (2021-2024) and the 2023 treble. Which club is this?
 A: Manchester City
 Choices: Watford ; Al Ittihad
 
 Type: short
-Q: Which club fits this description: North London club known for the 2003-04 "Invincibles" who went a league season unbeaten under Arsène Wenger.
+Q: North London club known for the 2003-04 "Invincibles" who went a league season unbeaten under Arsène Wenger. Which club is this?
 A: Arsenal
 Choices: Wolverhampton Wanderers ; Leeds United
 
 Type: short
-Q: Which club fits this description: North London club and Arsenal's fierce rival, famous for the first English league-and-cup double of the 20th century (1961).
+Q: North London club and Arsenal's fierce rival, famous for the first English league-and-cup double of the 20th century (1961). Which club is this?
 A: Tottenham Hotspur
 Choices: Lyon ; Lanús
 
 Type: short
-Q: Which club fits this description: Birmingham club that won the 1982 European Cup, one of only a handful of English clubs to do so. Returned to the Champions League under Unai Emery.
+Q: Birmingham club that won the 1982 European Cup, one of only a handful of English clubs to do so. Returned to the Champions League under Unai Emery. Which club is this?
 A: Aston Villa
 Choices: Sydney FC ; Cruzeiro
 
 Type: short
-Q: Which club fits this description: Merseyside club and Liverpool's neighbours, with one of the longest unbroken spells in England's top flight.
+Q: Merseyside club and Liverpool's neighbours, with one of the longest unbroken spells in England's top flight. Which club is this?
 A: Everton
 Choices: Utrecht ; Slavia Prague
 
 Type: short
-Q: Which club fits this description: Won back-to-back European Cups in 1979 and 1980 under Brian Clough, an incredible feat for a provincial club.
+Q: Won back-to-back European Cups in 1979 and 1980 under Brian Clough, an incredible feat for a provincial club. Which club is this?
 A: Nottingham Forest
 Choices: Benfica ; HFX Wanderers
 
 Type: short
-Q: Which club fits this description: South London club that won its first major trophy, the FA Cup, in 2025. Known for a loud, ultras-style fan culture at Selhurst Park.
+Q: South London club that won its first major trophy, the FA Cup, in 2025. Known for a loud, ultras-style fan culture at Selhurst Park. Which club is this?
 A: Crystal Palace
 Choices: Toulouse ; Braga
 
 Type: short
-Q: Which club fits this description: Midlands club that was one of England's best in the 1950s, helping inspire the creation of European club competition.
+Q: Midlands club that was one of England's best in the 1950s, helping inspire the creation of European club competition. Which club is this?
 A: Wolverhampton Wanderers
 Choices: Getafe ; Union Berlin
 
 Type: short
-Q: Which club fits this description: West London club that reached the Premier League in 2021 for the first time in 74 years. Famous for analytics-driven recruitment.
+Q: West London club that reached the Premier League in 2021 for the first time in 74 years. Famous for analytics-driven recruitment. Which club is this?
 A: Brentford
 Choices: Málaga ; Guangzhou FC
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Manchester United, Manchester City, Liverpool, Arsenal).
 Model: Manchester United: England's most successful club of the Premier League era under Sir Alex Ferguson, with 20 league titles and three European Cups. Manchester City: Transformed by Abu Dhabi ownership in 2008 into a juggernaut, under Pep Guardiola they won four straight league titles (2021-2024) and the 2023 treble. Liverpool: Six-time European champions and one of England's most decorated clubs, famed for Anfield and "You'll Never Walk Alone." Won the Premier League in 2020 and 2025.
+
+Type: explain
+Q: Compare Manchester United and Manchester City. What is each one, and what is the key difference between them?
+Model: Manchester United: England's most successful club of the Premier League era under Sir Alex Ferguson, with 20 league titles and three European Cups. Manchester City: Transformed by Abu Dhabi ownership in 2008 into a juggernaut, under Pep Guardiola they won four straight league titles (2021-2024) and the 2023 treble.
+
+Type: explain
+Q: Compare Liverpool and Arsenal. What is each one, and what is the key difference between them?
+Model: Liverpool: Six-time European champions and one of England's most decorated clubs, famed for Anfield and "You'll Never Walk Alone." Won the Premier League in 2020 and 2025. Arsenal: North London club known for the 2003-04 "Invincibles" who went a league season unbeaten under Arsène Wenger.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Tottenham Hotspur ; Arsenal ; Manchester City ; Liverpool ; Newcastle United
+Why: Tottenham Hotspur: 1961. Arsenal: 2003. Manchester City: 2008. Liverpool: 2020. Newcastle United: 2021.

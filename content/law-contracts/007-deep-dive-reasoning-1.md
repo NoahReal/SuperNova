@@ -118,3 +118,11 @@ Why: It sets the line between accident and fault. Using hindsight to judge.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Precedent, Burden of proof, Offer and acceptance, Consideration).
 Model: Why do courts follow precedent? It keeps the law consistent and predictable. Who carries the burden of proof in most civil cases? The plaintiff, who must prove the claim on a balance of probabilities. When does a contract generally form? When an offer is accepted unconditionally and the other elements are present.
+
+Type: explain
+Q: Compare Precedent and Burden of proof. What is each one, and what is the key difference between them?
+Model: Why do courts follow precedent? It keeps the law consistent and predictable. Who carries the burden of proof in most civil cases? The plaintiff, who must prove the claim on a balance of probabilities.
+
+Type: explain
+Q: Compare Offer and acceptance and Consideration. What is each one, and what is the key difference between them?
+Model: When does a contract generally form? When an offer is accepted unconditionally and the other elements are present. Why is a gift promise usually unenforceable as a contract? There is no consideration, nothing is given in exchange.

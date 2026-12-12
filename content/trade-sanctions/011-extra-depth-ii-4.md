@@ -117,3 +117,11 @@ Why: Extraterritorial. Direct.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sanctions, Embargo, Targeted sanctions, SWIFT).
 Model: What are economic sanctions? Restrictions imposed to pressure a state. What is an embargo? A ban on trade with a country. What are smart sanctions? Measures aimed at individuals or sectors.
+
+Type: explain
+Q: Compare Sanctions and Embargo. What is each one, and what is the key difference between them?
+Model: What are economic sanctions? Restrictions imposed to pressure a state. What is an embargo? A ban on trade with a country.
+
+Type: explain
+Q: Compare Targeted sanctions and SWIFT. What is each one, and what is the key difference between them?
+Model: What are smart sanctions? Measures aimed at individuals or sectors. Why is SWIFT cut-off powerful? It limits access to global payments messaging.

@@ -125,3 +125,16 @@ Choices: Ballon d'Or (men) 1996 ; Africa Cup of Nations (AFCON) 2025
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (La Liga (Spain) 2016-17, La Liga (Spain) 2017-18, La Liga (Spain) 2018-19, La Liga (Spain) 2019-20).
 Model: Who was the winner of La Liga (Spain) 2016-17? Real Madrid. Who was the winner of La Liga (Spain) 2017-18? Barcelona. Who was the winner of La Liga (Spain) 2018-19? Barcelona.
+
+Type: explain
+Q: Compare La Liga (Spain) 2016-17 and La Liga (Spain) 2017-18. What is each one, and what is the key difference between them?
+Model: Who was the winner of La Liga (Spain) 2016-17? Real Madrid. Who was the winner of La Liga (Spain) 2017-18? Barcelona.
+
+Type: explain
+Q: Compare La Liga (Spain) 2018-19 and La Liga (Spain) 2019-20. What is each one, and what is the key difference between them?
+Model: Who was the winner of La Liga (Spain) 2018-19? Barcelona. Who was the winner of La Liga (Spain) 2019-20? Real Madrid.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: La Liga (Spain) 2016-17 ; La Liga (Spain) 2017-18 ; La Liga (Spain) 2018-19 ; La Liga (Spain) 2019-20 ; La Liga (Spain) 2020-21
+Why: La Liga (Spain) 2016-17: 2016. La Liga (Spain) 2017-18: 2017. La Liga (Spain) 2018-19: 2018. La Liga (Spain) 2019-20: 2019. La Liga (Spain) 2020-21: 2020.

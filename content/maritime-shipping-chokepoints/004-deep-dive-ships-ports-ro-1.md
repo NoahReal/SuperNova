@@ -106,3 +106,11 @@ Why: Sizes match port limits. Bigger ships need deeper ports.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Panamax and Suezmax, Port congestion, Ship scrapping, Bunker fuel regulation).
 Model: What do Panamax and Suezmax mean? Ship sizes that fit the Panama and Suez Canals. What causes port congestion? Too many ships, limited berths, labour or truck shortages. Why are old ships scrapped in South Asia? Beaching yards offer low costs for steel recovery.
+
+Type: explain
+Q: Compare Panamax and Suezmax and Port congestion. What is each one, and what is the key difference between them?
+Model: What do Panamax and Suezmax mean? Ship sizes that fit the Panama and Suez Canals. What causes port congestion? Too many ships, limited berths, labour or truck shortages.
+
+Type: explain
+Q: Compare Ship scrapping and Bunker fuel regulation. What is each one, and what is the key difference between them?
+Model: Why are old ships scrapped in South Asia? Beaching yards offer low costs for steel recovery. What does IMO 2020 require? A cap on sulphur in marine fuel at 0.5 percent.

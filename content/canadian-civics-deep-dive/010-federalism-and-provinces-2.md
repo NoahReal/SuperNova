@@ -106,3 +106,11 @@ Why: Plus fees and transfers. Cities cannot levy income tax.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Canada Health Act, Canada Health Transfer, Quebec civil law, Municipal governments).
 Model: What are the Canada Health Act principles? Public administration, comprehensiveness, universality, portability and accessibility. What is the Canada Health Transfer? Federal funding for provincial health care. What legal system does Quebec use for private law? Quebec uses civil law, the other provinces common law.
+
+Type: explain
+Q: Compare Canada Health Act and Canada Health Transfer. What is each one, and what is the key difference between them?
+Model: What are the Canada Health Act principles? Public administration, comprehensiveness, universality, portability and accessibility. What is the Canada Health Transfer? Federal funding for provincial health care.
+
+Type: explain
+Q: Compare Quebec civil law and Municipal governments. What is each one, and what is the key difference between them?
+Model: What legal system does Quebec use for private law? Quebec uses civil law, the other provinces common law. Who creates municipalities? Provincial governments.

@@ -93,3 +93,11 @@ Why: Parallel lines can meet or diverge. Reality may follow curved geometry, as 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rings and fields, Quadratic formula, Complex numbers, Pythagorean theorem).
 Model: How does a field differ from a ring? A field lets you divide by every nonzero element, a ring need not. What does the discriminant of a quadratic tell you? Its sign shows whether there are two, one or no real roots. Why were complex numbers introduced? To give solutions to equations like x squared plus 1 equals zero.
+
+Type: explain
+Q: Compare Rings and fields and Quadratic formula. What is each one, and what is the key difference between them?
+Model: How does a field differ from a ring? A field lets you divide by every nonzero element, a ring need not. What does the discriminant of a quadratic tell you? Its sign shows whether there are two, one or no real roots.
+
+Type: explain
+Q: Compare Complex numbers and Pythagorean theorem. What is each one, and what is the key difference between them?
+Model: Why were complex numbers introduced? To give solutions to equations like x squared plus 1 equals zero. What does the Pythagorean theorem say for a right triangle? The square of the hypotenuse equals the sum of the squares of the other two sides.

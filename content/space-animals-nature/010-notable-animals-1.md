@@ -32,45 +32,53 @@ Caribou: On the Canadian quarter; huge Arctic migrations.
 ## Questions
 
 Type: short
-Q: Which notable animal fits this description: Largest animal ever, heart about the size of a small car.
+Q: Largest animal ever, heart about the size of a small car. Which notable animal is this?
 A: Blue whale
 Choices: Komodo dragon ; Caribou
 
 Type: short
-Q: Which notable animal fits this description: Largest land animal.
+Q: Largest land animal. Which notable animal is this?
 A: African elephant
 Choices: Octopus ; Komodo dragon
 
 Type: short
-Q: Which notable animal fits this description: Fastest land animal.
+Q: Fastest land animal. Which notable animal is this?
 A: Cheetah
 Choices: Saltwater crocodile ; Platypus
 
 Type: short
-Q: Which notable animal fits this description: Tallest animal.
+Q: Tallest animal. Which notable animal is this?
 A: Giraffe
 Choices: Komodo dragon ; Dodo
 
 Type: short
-Q: Which notable animal fits this description: Largest land carnivore, Churchill, Manitoba is its "capital."
+Q: Largest land carnivore, Churchill, Manitoba is its "capital." Which notable animal is this?
 A: Polar bear
 Choices: Octopus ; Tardigrade
 
 Type: short
-Q: Which notable animal fits this description: Canada's national animal, builds dams that create wetlands.
+Q: Canada's national animal, builds dams that create wetlands. Which notable animal is this?
 A: Beaver
 Choices: Great white shark ; North Atlantic right whale
 
 Type: short
-Q: Which notable animal fits this description: Largest deer.
+Q: Largest deer. Which notable animal is this?
 A: Moose
 Choices: Monarch butterfly ; Red fox
 
 Type: short
-Q: Which notable animal fits this description: On the Canadian quarter, huge Arctic migrations.
+Q: On the Canadian quarter, huge Arctic migrations. Which notable animal is this?
 A: Caribou
 Choices: Bald eagle ; Common loon
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Blue whale, African elephant, Cheetah, Giraffe).
 Model: Blue whale: Largest animal ever, heart about the size of a small car. African elephant: Largest land animal. Cheetah: Fastest land animal.
+
+Type: explain
+Q: Compare Blue whale and African elephant. What is each one, and what is the key difference between them?
+Model: Blue whale: Largest animal ever, heart about the size of a small car. African elephant: Largest land animal.
+
+Type: explain
+Q: Compare Cheetah and Giraffe. What is each one, and what is the key difference between them?
+Model: Cheetah: Fastest land animal. Giraffe: Tallest animal.

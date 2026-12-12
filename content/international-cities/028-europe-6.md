@@ -133,3 +133,11 @@ Why: Munich sits near mountains and with a historic old town, at about 48.1°N, 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Palma, Santiago de Compostela, Lisbon, Porto).
 Model: Where is Palma, and what is it best known for? Spain. Mallorca's capital with a Gothic cathedral on the bay. Where is Santiago de Compostela, and what is it best known for? Spain. The end of the Camino pilgrimage. Where is Lisbon, and what is it best known for? Portugal. Yellow trams on seven hills above the Tagus.
+
+Type: explain
+Q: Compare Palma and Santiago de Compostela. What is each one, and what is the key difference between them?
+Model: Where is Palma, and what is it best known for? Spain. Mallorca's capital with a Gothic cathedral on the bay. Where is Santiago de Compostela, and what is it best known for? Spain. The end of the Camino pilgrimage.
+
+Type: explain
+Q: Compare Lisbon and Porto. What is each one, and what is the key difference between them?
+Model: Where is Lisbon, and what is it best known for? Portugal. Yellow trams on seven hills above the Tagus. Where is Porto, and what is it best known for? Portugal. Port wine and a tiled riverfront.

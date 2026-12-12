@@ -105,3 +105,11 @@ Why: It opens access to smaller investors. Returns are illiquid and not guarante
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Timeshare economics, Airbnb regulation, Land value, Property depreciation).
 Model: Why are timeshares criticised? High upfront cost, rising fees and poor resale value. Why do cities regulate short-term rentals? They can reduce housing supply and raise rents. Why does location drive land value? Scarce well-located land is bid up by many users.
+
+Type: explain
+Q: Compare Timeshare economics and Airbnb regulation. What is each one, and what is the key difference between them?
+Model: Why are timeshares criticised? High upfront cost, rising fees and poor resale value. Why do cities regulate short-term rentals? They can reduce housing supply and raise rents.
+
+Type: explain
+Q: Compare Land value and Property depreciation. What is each one, and what is the key difference between them?
+Model: Why does location drive land value? Scarce well-located land is bid up by many users. Why is depreciation a tax shield in real estate? Owners deduct a building's wear on paper even if it gains value.

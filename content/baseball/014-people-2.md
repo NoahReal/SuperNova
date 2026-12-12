@@ -33,45 +33,53 @@ Justin Verlander: Durable ace with three no-hitters.
 ## Questions
 
 Type: short
-Q: Which people fits this description: Royals superstar with speed and power.
+Q: Royals superstar with speed and power. Which person is this?
 A: Bobby Witt Jr.
 Choices: Roy Halladay ; Bo Bichette
 
 Type: short
-Q: Which people fits this description: Flame-throwing ace who won the 2024 Rookie of the Year and the 2025 NL Cy Young.
+Q: Flame-throwing ace who won the 2024 Rookie of the Year and the 2025 NL Cy Young. Which person is this?
 A: Paul Skenes
 Choices: Roy Halladay ; Pedro Martínez
 
 Type: short
-Q: Which people fits this description: Tigers ace with back-to-back AL Cy Youngs.
+Q: Tigers ace with back-to-back AL Cy Youngs. Which person is this?
 A: Tarik Skubal
 Choices: Chipper Jones ; Gunnar Henderson
 
 Type: short
-Q: Which people fits this description: Japanese ace who won three games and the 2025 World Series MVP.
+Q: Japanese ace who won three games and the 2025 World Series MVP. Which person is this?
 A: Yoshinobu Yamamoto
 Choices: Derek Jeter ; Willie Mays
 
 Type: short
-Q: Which people fits this description: Yankees ace on a record pitcher contract.
+Q: Yankees ace on a record pitcher contract. Which person is this?
 A: Gerrit Cole
 Choices: Tarik Skubal ; Joey Votto
 
 Type: short
-Q: Which people fits this description: Two-time Cy Young winner with elite velocity.
+Q: Two-time Cy Young winner with elite velocity. Which person is this?
 A: Jacob deGrom
 Choices: Pete Rose ; Max Scherzer
 
 Type: short
-Q: Which people fits this description: Dodgers great, three-time Cy Young, retired after the 2025 title.
+Q: Dodgers great, three-time Cy Young, retired after the 2025 title. Which person is this?
 A: Clayton Kershaw
 Choices: Hank Aaron ; Dave Roberts
 
 Type: short
-Q: Which people fits this description: Durable ace with three no-hitters.
+Q: Durable ace with three no-hitters. Which person is this?
 A: Justin Verlander
 Choices: Cal Ripken Jr. ; Randy Johnson
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bobby Witt Jr., Paul Skenes, Tarik Skubal, Yoshinobu Yamamoto).
 Model: Bobby Witt Jr.: Royals superstar with speed and power. Paul Skenes: Flame-throwing ace who won the 2024 Rookie of the Year and the 2025 NL Cy Young. Tarik Skubal: Tigers ace with back-to-back AL Cy Youngs.
+
+Type: explain
+Q: Compare Bobby Witt Jr. and Paul Skenes. What is each one, and what is the key difference between them?
+Model: Bobby Witt Jr.: Royals superstar with speed and power. Paul Skenes: Flame-throwing ace who won the 2024 Rookie of the Year and the 2025 NL Cy Young.
+
+Type: explain
+Q: Compare Tarik Skubal and Yoshinobu Yamamoto. What is each one, and what is the key difference between them?
+Model: Tarik Skubal: Tigers ace with back-to-back AL Cy Youngs. Yoshinobu Yamamoto: Japanese ace who won three games and the 2025 World Series MVP.

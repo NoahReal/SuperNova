@@ -95,3 +95,11 @@ Why: They explain insulation and climate. Saying heat flows from cold to hot spo
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kinetic energy, Momentum, Power, Circuits: Ohm).
 Model: How does kinetic energy depend on speed? It is proportional to the square of speed. What is momentum and when is it conserved? Mass times velocity, it is conserved in a system with no external net force. What is power? The rate of doing work or transferring energy.
+
+Type: explain
+Q: Compare Kinetic energy and Momentum. What is each one, and what is the key difference between them?
+Model: How does kinetic energy depend on speed? It is proportional to the square of speed. What is momentum and when is it conserved? Mass times velocity, it is conserved in a system with no external net force.
+
+Type: explain
+Q: Compare Power and Circuits: Ohm. What is each one, and what is the key difference between them?
+Model: What is power? The rate of doing work or transferring energy. What does Ohm's law state? Voltage equals current times resistance.

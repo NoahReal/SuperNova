@@ -117,3 +117,11 @@ Why: Emotion outweighs accuracy. Hard to interpret consistently.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Music theory, Harmony and rhythm, Pop art, Photography impact).
 Model: What is a major versus minor scale? Major sounds bright and minor sounds darker due to the third note. What are rhythm, melody and harmony? Rhythm is timing, melody is the tune and harmony is chords supporting it. What is Pop Art? 1950s-60s art using mass-media imagery, such as Warhol's soup cans.
+
+Type: explain
+Q: Compare Music theory and Harmony and rhythm. What is each one, and what is the key difference between them?
+Model: What is a major versus minor scale? Major sounds bright and minor sounds darker due to the third note. What are rhythm, melody and harmony? Rhythm is timing, melody is the tune and harmony is chords supporting it.
+
+Type: explain
+Q: Compare Pop art and Photography impact. What is each one, and what is the key difference between them?
+Model: What is Pop Art? 1950s-60s art using mass-media imagery, such as Warhol's soup cans. How did photography change painting? It took over realism, pushing painters toward impression and abstraction.

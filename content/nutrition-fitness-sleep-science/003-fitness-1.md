@@ -118,3 +118,11 @@ Why: More brings extra benefit. Any movement beats none.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Progressive overload, Aerobic base, HIIT, VO2 max).
 Model: What is progressive overload? Gradually increasing training demand so the body keeps adapting. What is zone 2 training? Easy-effort cardio at a pace where you can still talk, building aerobic endurance. What is high-intensity interval training? Short bursts of hard effort alternated with recovery.
+
+Type: explain
+Q: Compare Progressive overload and Aerobic base. What is each one, and what is the key difference between them?
+Model: What is progressive overload? Gradually increasing training demand so the body keeps adapting. What is zone 2 training? Easy-effort cardio at a pace where you can still talk, building aerobic endurance.
+
+Type: explain
+Q: Compare HIIT and VO2 max. What is each one, and what is the key difference between them?
+Model: What is high-intensity interval training? Short bursts of hard effort alternated with recovery. What does VO2 max measure? The maximum rate the body can use oxygen during exercise.

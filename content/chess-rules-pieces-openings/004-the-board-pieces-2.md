@@ -69,3 +69,11 @@ Why: Values estimate how much material is worth in trades, so you can judge whet
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pawn, Board setup, Algebraic notation, Piece values).
 Model: How does a pawn move and capture? Forward one square (two from its start), but captures one square diagonally forward, worth 1 point. How is the chessboard set up? Eight by eight squares, each player has 16 pieces, white on the right-hand corner is a light square, and each queen starts on her own colour. How are chess moves written? Pieces use letters K, Q, R, B, N and pawns none, followed by the destination square, x marks captures, + check, # checkmate, O-O castling.
+
+Type: explain
+Q: Compare Pawn and Board setup. What is each one, and what is the key difference between them?
+Model: How does a pawn move and capture? Forward one square (two from its start), but captures one square diagonally forward, worth 1 point. How is the chessboard set up? Eight by eight squares, each player has 16 pieces, white on the right-hand corner is a light square, and each queen starts on her own colour.
+
+Type: explain
+Q: Compare Algebraic notation and Piece values. What is each one, and what is the key difference between them?
+Model: How are chess moves written? Pieces use letters K, Q, R, B, N and pawns none, followed by the destination square, x marks captures, + check, # checkmate, O-O castling. What are the standard point values of the chess pieces? Pawn 1, knight 3, bishop 3, rook 5, queen 9, the king is priceless.

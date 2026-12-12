@@ -117,3 +117,11 @@ Why: Example: The CEO stepped down after the scandal. Formal and polite.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Opt out, Phase out, Play down, Rule out).
 Model: What does the phrasal verb “opt out” mean? To choose not to take part. What does the phrasal verb “phase out” mean? To stop using something gradually. What does the phrasal verb “play down” mean? To make something seem less important.
+
+Type: explain
+Q: Compare Opt out and Phase out. What is each one, and what is the key difference between them?
+Model: What does the phrasal verb “opt out” mean? To choose not to take part. What does the phrasal verb “phase out” mean? To stop using something gradually.
+
+Type: explain
+Q: Compare Play down and Rule out. What is each one, and what is the key difference between them?
+Model: What does the phrasal verb “play down” mean? To make something seem less important. What does the phrasal verb “rule out” mean? To decide something is not possible.

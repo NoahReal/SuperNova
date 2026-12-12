@@ -118,3 +118,11 @@ Why: Both come from Latin. False friends exist, such as burro.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Spanish subjunctive, Tu vs usted, Italian articles, German cases).
 Model: When is the Spanish subjunctive used? After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas. When do Spanish speakers use usted? For formal address to strangers or elders. How do Italian articles change? Il, lo, la, l', i, gli, le, depending on gender and the next sound.
+
+Type: explain
+Q: Compare Spanish subjunctive and Tu vs usted. What is each one, and what is the key difference between them?
+Model: When is the Spanish subjunctive used? After expressions of doubt, wishes, emotion and uncertainty, as in espero que vengas. When do Spanish speakers use usted? For formal address to strangers or elders.
+
+Type: explain
+Q: Compare Italian articles and German cases. What is each one, and what is the key difference between them?
+Model: How do Italian articles change? Il, lo, la, l', i, gli, le, depending on gender and the next sound. How many cases does German have? Four: nominative, accusative, dative and genitive.

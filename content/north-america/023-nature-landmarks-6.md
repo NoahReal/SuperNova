@@ -45,55 +45,63 @@ Atlantic Coastal Plain: Low flat land along the US East Coast.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Mountain range along Mexico's eastern side.
+Q: Mountain range along Mexico's eastern side. Which natural wonder or landmark is this?
 A: Sierra Madre Oriental
 Choices: Fraser River ; Gulf of California
 
 Type: short
-Q: Which nature & landmark fits this description: Volcanic belt across central Mexico, including Popocatépetl.
+Q: Volcanic belt across central Mexico, including Popocatépetl. Which natural wonder or landmark is this?
 A: Trans-Mexican Volcanic Belt
 Choices: Lake Champlain ; Anticosti Island
 
 Type: short
-Q: Which nature & landmark fits this description: Highest peak in the lower 48 US states at 4,421 m, in California.
+Q: Highest peak in the lower 48 US states at 4,421 m, in California. Which natural wonder or landmark is this?
 A: Mount Whitney
 Choices: Saskatchewan River ; Ozark Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Washington volcano whose 1980 eruption was the deadliest in US history.
+Q: Washington volcano whose 1980 eruption was the deadliest in US history. Which natural wonder or landmark is this?
 A: Mount St. Helens
 Choices: Gulf Coastal Plain ; Jasper National Park
 
 Type: short
-Q: Which nature & landmark fits this description: Highest peak in the Canadian Rockies at 3,954 m.
+Q: Highest peak in the Canadian Rockies at 3,954 m. Which natural wonder or landmark is this?
 A: Mount Robson
 Choices: Strait of Georgia ; Central Valley
 
 Type: short
-Q: Which nature & landmark fits this description: Mexico's highest peak and the tallest volcano in North America at about 5,636 m.
+Q: Mexico's highest peak and the tallest volcano in North America at about 5,636 m. Which natural wonder or landmark is this?
 A: Pico de Orizaba
 Choices: Great Lakes-St. Lawrence Lowlands ; Rocky Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Active volcano near Mexico City.
+Q: Active volcano near Mexico City. Which natural wonder or landmark is this?
 A: Popocatépetl
 Choices: Sonoran Desert ; Sierra Madre
 
 Type: short
-Q: Which nature & landmark fits this description: One of the world's most active volcanoes, on Hawaii's Big Island.
+Q: One of the world's most active volcanoes, on Hawaii's Big Island. Which natural wonder or landmark is this?
 A: Kīlauea
 Choices: Mount Whitney ; Denali
 
 Type: short
-Q: Which nature & landmark fits this description: Huge flat region in the middle of the continent, covering the Prairies and the US Midwest.
+Q: Huge flat region in the middle of the continent, covering the Prairies and the US Midwest. Which natural wonder or landmark is this?
 A: Interior Plains
 Choices: Banff National Park ; Annapolis Valley
 
 Type: short
-Q: Which nature & landmark fits this description: Grassland region of Alberta, Saskatchewan and Manitoba, Canada's breadbasket.
+Q: Grassland region of Alberta, Saskatchewan and Manitoba, Canada's breadbasket. Which natural wonder or landmark is this?
 A: Canadian Prairies
 Choices: Gulf of Maine ; Province House
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sierra Madre Oriental, Trans-Mexican Volcanic Belt, Mount Whitney, Mount Rainier).
 Model: Sierra Madre Oriental: Mountain range along Mexico's eastern side. Trans-Mexican Volcanic Belt: Volcanic belt across central Mexico, including Popocatépetl. Mount Whitney: Highest peak in the lower 48 US states at 4,421 m, in California.
+
+Type: explain
+Q: Compare Sierra Madre Oriental and Trans-Mexican Volcanic Belt. What is each one, and what is the key difference between them?
+Model: Sierra Madre Oriental: Mountain range along Mexico's eastern side. Trans-Mexican Volcanic Belt: Volcanic belt across central Mexico, including Popocatépetl.
+
+Type: explain
+Q: Compare Mount Whitney and Mount Rainier. What is each one, and what is the key difference between them?
+Model: Mount Whitney: Highest peak in the lower 48 US states at 4,421 m, in California. Mount Rainier: Glaciated volcano towering over Seattle.

@@ -93,3 +93,11 @@ Why: Taiwan. Software.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Camera, Noise cancelling, Wireless charging, Moore's law).
 Model: How does a phone camera sense light? A sensor converts light into electrical signals. How does noise cancelling work? It produces opposite sound waves to cancel noise. How does wireless charging work? Magnetic induction between coils.
+
+Type: explain
+Q: Compare Camera and Noise cancelling. What is each one, and what is the key difference between them?
+Model: How does a phone camera sense light? A sensor converts light into electrical signals. How does noise cancelling work? It produces opposite sound waves to cancel noise.
+
+Type: explain
+Q: Compare Wireless charging and Moore's law. What is each one, and what is the key difference between them?
+Model: How does wireless charging work? Magnetic induction between coils. What is Moore's law? Transistor counts roughly double every two years.

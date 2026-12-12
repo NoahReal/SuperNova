@@ -104,3 +104,16 @@ Why: Funds are set aside during operation. Estimates often rise.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Big dig cost overruns, Channel Tunnel, Reference class forecasting, Optimism bias).
 Model: Why did Boston's Big Dig overrun its budget? Complex tunnelling, scope changes and weak oversight. What is the Channel Tunnel? A rail tunnel linking Britain and France, opened in 1994. What is reference class forecasting? Estimating a project's cost by looking at similar past projects.
+
+Type: explain
+Q: Compare Big dig cost overruns and Channel Tunnel. What is each one, and what is the key difference between them?
+Model: Why did Boston's Big Dig overrun its budget? Complex tunnelling, scope changes and weak oversight. What is the Channel Tunnel? A rail tunnel linking Britain and France, opened in 1994.
+
+Type: explain
+Q: Compare Reference class forecasting and Optimism bias. What is each one, and what is the key difference between them?
+Model: What is reference class forecasting? Estimating a project's cost by looking at similar past projects. What is optimism bias in project planning? Underestimating costs and time while overestimating benefits.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Interprovincial hydro ; Channel Tunnel ; Panama Canal expansion
+Why: Interprovincial hydro: 1969. Channel Tunnel: 1994. Panama Canal expansion: 2016.

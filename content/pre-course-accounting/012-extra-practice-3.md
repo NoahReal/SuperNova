@@ -107,3 +107,11 @@ Why: Flexible budgets make variance analysis fair. Comparing actual results at a
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Operating leverage, Direct vs indirect cost, Overhead allocation, Job vs process costing).
 Model: What does high operating leverage mean? A high proportion of fixed costs, so profit swings more than sales when volume changes. What is the difference between a direct and an indirect cost? A direct cost can be traced to a product or job, an indirect cost is shared and must be allocated. How is a predetermined overhead rate calculated? Estimated total overhead divided by estimated total allocation base such as direct labour hours.
+
+Type: explain
+Q: Compare Operating leverage and Direct vs indirect cost. What is each one, and what is the key difference between them?
+Model: What does high operating leverage mean? A high proportion of fixed costs, so profit swings more than sales when volume changes. What is the difference between a direct and an indirect cost? A direct cost can be traced to a product or job, an indirect cost is shared and must be allocated.
+
+Type: explain
+Q: Compare Overhead allocation and Job vs process costing. What is each one, and what is the key difference between them?
+Model: How is a predetermined overhead rate calculated? Estimated total overhead divided by estimated total allocation base such as direct labour hours. When is process costing used rather than job costing? When many identical units are produced in continuous flow, so costs are averaged per unit.

@@ -33,45 +33,53 @@ Islam Makhachev: Khabib's protégé.
 ## Questions
 
 Type: short
-Q: Which fighter fits this description: "The Golden Boy," later a promoter.
+Q: "The Golden Boy," later a promoter. Which fighter is this?
 A: Óscar De La Hoya
 Choices: Daniel Cormier ; Zhang Weili
 
 Type: short
-Q: Which fighter fits this description: Called the greatest woman boxer ever.
+Q: Called the greatest woman boxer ever. Which fighter is this?
 A: Claressa Shields
 Choices: Rocky Marciano ; Evander Holyfield
 
 Type: short
-Q: Which fighter fits this description: Ireland's boxing icon.
+Q: Ireland's boxing icon. Which fighter is this?
 A: Katie Taylor
 Choices: Dana White ; Francis Ngannou
 
 Type: short
-Q: Which fighter fits this description: Famous for his iron chin.
+Q: Famous for his iron chin. Which fighter is this?
 A: George Chuvalo
 Choices: Amanda Nunes ; Bernard Hopkins
 
 Type: short
-Q: Which fighter fits this description: Widely called the greatest MMA fighter, though controversies followed him, retired in 2025.
+Q: Widely called the greatest MMA fighter, though controversies followed him, retired in 2025. Which fighter is this?
 A: Jon Jones
 Choices: Helio Gracie ; Gordon Ryan
 
 Type: short
-Q: Which fighter fits this description: "GSP," Montreal-area legend and one of the greatest ever.
+Q: "GSP," Montreal-area legend and one of the greatest ever. Which fighter is this?
 A: Georges St-Pierre
 Choices: Islam Makhachev ; Lennox Lewis
 
 Type: short
-Q: Which fighter fits this description: Retired unbeaten, known for relentless wrestling.
+Q: Retired unbeaten, known for relentless wrestling. Which fighter is this?
 A: Khabib Nurmagomedov
 Choices: Royce Gracie ; Valentina Shevchenko
 
 Type: short
-Q: Which fighter fits this description: Khabib's protégé.
+Q: Khabib's protégé. Which fighter is this?
 A: Islam Makhachev
 Choices: Fedor Emelianenko ; Marvin Hagler
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Óscar De La Hoya, Claressa Shields, Katie Taylor, George Chuvalo).
 Model: Óscar De La Hoya: "The Golden Boy," later a promoter. Claressa Shields: Called the greatest woman boxer ever. Katie Taylor: Ireland's boxing icon.
+
+Type: explain
+Q: Compare Óscar De La Hoya and Claressa Shields. What is each one, and what is the key difference between them?
+Model: Óscar De La Hoya: "The Golden Boy," later a promoter. Claressa Shields: Called the greatest woman boxer ever.
+
+Type: explain
+Q: Compare Katie Taylor and George Chuvalo. What is each one, and what is the key difference between them?
+Model: Katie Taylor: Ireland's boxing icon. George Chuvalo: Famous for his iron chin.

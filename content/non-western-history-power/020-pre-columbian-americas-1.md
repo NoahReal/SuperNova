@@ -94,3 +94,11 @@ Why: Reciprocal labor duty replaced money. Civil war after Huayna Capac's death 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Olmec, Maya city-states, Teotihuacan, Aztec Triple Alliance).
 Model: Who were the Olmec? An early Mesoamerican culture (about 1200-400 BCE) known for colossal stone heads, often called the mother culture. What was the Maya political system? Rival city-states such as Tikal and Calakmul with divine kings, writing and a precise calendar. What was Teotihuacan? A massive planned city in the Valley of Mexico, home to perhaps 100,000 people by 500 CE with giant pyramids.
+
+Type: explain
+Q: Compare Olmec and Maya city-states. What is each one, and what is the key difference between them?
+Model: Who were the Olmec? An early Mesoamerican culture (about 1200-400 BCE) known for colossal stone heads, often called the mother culture. What was the Maya political system? Rival city-states such as Tikal and Calakmul with divine kings, writing and a precise calendar.
+
+Type: explain
+Q: Compare Teotihuacan and Aztec Triple Alliance. What is each one, and what is the key difference between them?
+Model: What was Teotihuacan? A massive planned city in the Valley of Mexico, home to perhaps 100,000 people by 500 CE with giant pyramids. How did the Aztec Empire rule? Tenochtitlan, Texcoco and Tlacopan formed an alliance extracting tribute from conquered towns.

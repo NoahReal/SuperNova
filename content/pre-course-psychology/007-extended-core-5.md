@@ -120,3 +120,11 @@ Why: Chronic activation harms health. Believing it only means fighting.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cognitive bias, Heuristics, Anchoring, Intelligence).
 Model: What is confirmation bias? Favouring information that supports existing beliefs. What is the availability heuristic? Judging likelihood by how easily examples come to mind. What is anchoring? Relying too heavily on the first number seen.
+
+Type: explain
+Q: Compare Cognitive bias and Heuristics. What is each one, and what is the key difference between them?
+Model: What is confirmation bias? Favouring information that supports existing beliefs. What is the availability heuristic? Judging likelihood by how easily examples come to mind.
+
+Type: explain
+Q: Compare Anchoring and Intelligence. What is each one, and what is the key difference between them?
+Model: What is anchoring? Relying too heavily on the first number seen. What do IQ tests measure? Certain cognitive abilities, not all of intelligence.

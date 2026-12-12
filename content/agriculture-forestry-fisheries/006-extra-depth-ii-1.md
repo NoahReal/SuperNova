@@ -106,3 +106,11 @@ Why: They reduce erosion. Replace harvest.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Crop rotation, Nitrogen fixation, NPK, Topsoil).
 Model: Why rotate crops? It breaks pest cycles and restores soil nutrients. How do legumes add nitrogen? Root bacteria convert atmospheric nitrogen into usable forms. What do N, P and K stand for in fertilizer? Nitrogen, phosphorus and potassium.
+
+Type: explain
+Q: Compare Crop rotation and Nitrogen fixation. What is each one, and what is the key difference between them?
+Model: Why rotate crops? It breaks pest cycles and restores soil nutrients. How do legumes add nitrogen? Root bacteria convert atmospheric nitrogen into usable forms.
+
+Type: explain
+Q: Compare NPK and Topsoil. What is each one, and what is the key difference between them?
+Model: What do N, P and K stand for in fertilizer? Nitrogen, phosphorus and potassium. Why is topsoil valuable? It holds organic matter and nutrients for crops.

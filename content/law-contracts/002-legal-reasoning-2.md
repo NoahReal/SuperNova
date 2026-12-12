@@ -116,3 +116,11 @@ Why: Faster, confidential. Costs and one-sided clauses draw criticism.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Burden of proof, Corporate veil, Intellectual property, Copyright duration).
 Model: What are civil and criminal standards of proof? Balance of probabilities in civil cases, beyond a reasonable doubt in criminal. What is piercing the corporate veil? Courts hold owners personally liable when the corporation is a sham or fraud. What are the main types of IP? Patents, copyrights, trademarks and trade secrets.
+
+Type: explain
+Q: Compare Burden of proof and Corporate veil. What is each one, and what is the key difference between them?
+Model: What are civil and criminal standards of proof? Balance of probabilities in civil cases, beyond a reasonable doubt in criminal. What is piercing the corporate veil? Courts hold owners personally liable when the corporation is a sham or fraud.
+
+Type: explain
+Q: Compare Intellectual property and Copyright duration. What is each one, and what is the key difference between them?
+Model: What are the main types of IP? Patents, copyrights, trademarks and trade secrets. How long does copyright last? Typically the author's life plus 50 to 70 years, depending on the country.

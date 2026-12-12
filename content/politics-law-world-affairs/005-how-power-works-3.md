@@ -116,3 +116,11 @@ Why: Predictable law enables business and rights. Selective enforcement undermin
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nuclear deterrence, Refugees vs migrants, Sovereign debt, Treaty vs executive agreement).
 Model: What is mutually assured destruction? Both sides can destroy each other, so neither attacks first. What is a refugee? Someone fleeing persecution or conflict, protected under the 1951 Refugee Convention. What happens when a country defaults? Borrowing costs spike and access to markets is lost.
+
+Type: explain
+Q: Compare Nuclear deterrence and Refugees vs migrants. What is each one, and what is the key difference between them?
+Model: What is mutually assured destruction? Both sides can destroy each other, so neither attacks first. What is a refugee? Someone fleeing persecution or conflict, protected under the 1951 Refugee Convention.
+
+Type: explain
+Q: Compare Sovereign debt and Treaty vs executive agreement. What is each one, and what is the key difference between them?
+Model: What happens when a country defaults? Borrowing costs spike and access to markets is lost. How does the US make treaties? The president negotiates, the Senate ratifies by two-thirds vote.

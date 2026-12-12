@@ -82,55 +82,68 @@ Dušan Vlahović: Serbian striker with a powerful left foot, a big-money signing
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: French superstar forward with blistering pace who won the 2018 World Cup as a teenager and scored a hat-trick in the 2022 final.
+Q: French superstar forward with blistering pace who won the 2018 World Cup as a teenager and scored a hat-trick in the 2022 final. Which player or legend is this?
 A: Kylian Mbappé
 Choices: Alejandro Balde ; Enzo Maresca
 
 Type: short
-Q: Which players & legend fits this description: England's all-time top scorer and former Tottenham record scorer.
+Q: England's all-time top scorer and former Tottenham record scorer. Which player or legend is this?
 A: Harry Kane
 Choices: Zlatan Ibrahimović ; Ruben Amorim
 
 Type: short
-Q: Which players & legend fits this description: French winger who reinvented himself as a central forward at PSG and won the 2025 Ballon d'Or after the club's first Champions League title.
+Q: French winger who reinvented himself as a central forward at PSG and won the 2025 Ballon d'Or after the club's first Champions League title. Which player or legend is this?
 A: Ousmane Dembélé
 Choices: Georgia Stanway ; Leandro Trossard
 
 Type: short
-Q: Which players & legend fits this description: Argentine striker and Inter Milan captain, a World Cup and Copa América winner with Argentina.
+Q: Argentine striker and Inter Milan captain, a World Cup and Copa América winner with Argentina. Which player or legend is this?
 A: Lautaro Martínez
 Choices: Vincent Kompany ; Defender
 
 Type: short
-Q: Which players & legend fits this description: French winger with elite left foot and creativity, who starred for Bayern after moving from Crystal Palace.
+Q: French winger with elite left foot and creativity, who starred for Bayern after moving from Crystal Palace. Which player or legend is this?
 A: Michael Olise
 Choices: Pedri ; Randal Kolo Muani
 
 Type: short
-Q: Which players & legend fits this description: Swedish striker with elegant technique who starred at Newcastle and moved to Liverpool in a British-record transfer in 2025.
+Q: Swedish striker with elegant technique who starred at Newcastle and moved to Liverpool in a British-record transfer in 2025. Which player or legend is this?
 A: Alexander Isak
 Choices: Chloe Kelly ; Alessandro Buongiorno
 
 Type: short
-Q: Which players & legend fits this description: South Korean icon and long-time Tottenham captain, who lifted the 2025 Europa League before moving to LAFC.
+Q: South Korean icon and long-time Tottenham captain, who lifted the 2025 Europa League before moving to LAFC. Which player or legend is this?
 A: Son Heung-min
 Choices: Andrea Pirlo ; Pierre-Emerick Aubameyang
 
 Type: short
-Q: Which players & legend fits this description: Brazilian forward at Real Madrid known for big Champions League moments.
+Q: Brazilian forward at Real Madrid known for big Champions League moments. Which player or legend is this?
 A: Rodrygo
 Choices: Jonathan David ; Milos Kerkez
 
 Type: short
-Q: Which players & legend fits this description: Nigerian forward who scored a hat-trick in Atalanta's 2024 Europa League final win, then won African Player of the Year.
+Q: Nigerian forward who scored a hat-trick in Atalanta's 2024 Europa League final win, then won African Player of the Year. Which player or legend is this?
 A: Ademola Lookman
 Choices: Lucas Paquetá ; Alex Ferguson
 
 Type: short
-Q: Which players & legend fits this description: Canada's all-time top scorer, who starred at Lille before moving to Juventus in 2025.
+Q: Canada's all-time top scorer, who starred at Lille before moving to Juventus in 2025. Which player or legend is this?
 A: Jonathan David
 Choices: Unai Simón ; Lucas Hernández
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kylian Mbappé, Erling Haaland, Lamine Yamal, Harry Kane).
 Model: Kylian Mbappé: French superstar forward with blistering pace who won the 2018 World Cup as a teenager and scored a hat-trick in the 2022 final. Erling Haaland: Norwegian goal machine who broke the Premier League single-season scoring record (36) in his first year at Manchester City. Lamine Yamal: Barcelona academy prodigy who starred as Spain won Euro 2024 at 16. Widely seen as the next global superstar.
+
+Type: explain
+Q: Compare Kylian Mbappé and Erling Haaland. What is each one, and what is the key difference between them?
+Model: Kylian Mbappé: French superstar forward with blistering pace who won the 2018 World Cup as a teenager and scored a hat-trick in the 2022 final. Erling Haaland: Norwegian goal machine who broke the Premier League single-season scoring record (36) in his first year at Manchester City.
+
+Type: explain
+Q: Compare Lamine Yamal and Harry Kane. What is each one, and what is the key difference between them?
+Model: Lamine Yamal: Barcelona academy prodigy who starred as Spain won Euro 2024 at 16. Widely seen as the next global superstar. Harry Kane: England's all-time top scorer and former Tottenham record scorer.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Kylian Mbappé ; Julián Álvarez ; Khvicha Kvaratskhelia ; Lamine Yamal ; Ousmane Dembélé
+Why: Kylian Mbappé: 2018. Julián Álvarez: 2022. Khvicha Kvaratskhelia: 2023. Lamine Yamal: 2024. Ousmane Dembélé: 2025.

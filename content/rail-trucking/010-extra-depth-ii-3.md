@@ -117,3 +117,11 @@ Why: Costly. First.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cost per mile, Deadhead, FTL LTL, FTL).
 Model: What is cost per mile in trucking? Total operating cost divided by miles driven. What is deadheading? Driving empty without cargo. What is LTL shipping? Less-than-truckload, sharing trailer space.
+
+Type: explain
+Q: Compare Cost per mile and Deadhead. What is each one, and what is the key difference between them?
+Model: What is cost per mile in trucking? Total operating cost divided by miles driven. What is deadheading? Driving empty without cargo.
+
+Type: explain
+Q: Compare FTL LTL and FTL. What is each one, and what is the key difference between them?
+Model: What is LTL shipping? Less-than-truckload, sharing trailer space. What is FTL? Full truckload moving a whole trailer for one shipper.

@@ -97,3 +97,11 @@ Why: Shanghai sits on a coast, with a big skyline and on a river, at about 31.2Â
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Daegu, Pyongyang, Beijing, Shanghai).
 Model: Where is Daegu, and what is it best known for? South Korea. A textile and apple city in a basin. Where is Pyongyang, and what is it best known for? North Korea. A showpiece capital with monumental architecture. Where is Beijing, and what is it best known for? China. The Forbidden City, Tiananmen Square and the Great Wall nearby.
+
+Type: explain
+Q: Compare Daegu and Pyongyang. What is each one, and what is the key difference between them?
+Model: Where is Daegu, and what is it best known for? South Korea. A textile and apple city in a basin. Where is Pyongyang, and what is it best known for? North Korea. A showpiece capital with monumental architecture.
+
+Type: explain
+Q: Compare Beijing and Shanghai. What is each one, and what is the key difference between them?
+Model: Where is Beijing, and what is it best known for? China. The Forbidden City, Tiananmen Square and the Great Wall nearby. Where is Shanghai, and what is it best known for? China. The Bund and Pudong skyline on the Huangpu River.

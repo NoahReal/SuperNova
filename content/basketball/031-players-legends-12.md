@@ -41,55 +41,68 @@ Dikembe Mutombo: Shot-blocker famous for his finger wag.
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: "Pistol Pete," a showman and college basketball's all-time scoring leader.
+Q: "Pistol Pete," a showman and college basketball's all-time scoring leader. Which player or legend is this?
 A: Pete Maravich
 Choices: Dennis Rodman ; Cooper Flagg
 
 Type: short
-Q: Which players & legend fits this description: Flashy Celtics point guard of the 1950s.
+Q: Flashy Celtics point guard of the 1950s. Which player or legend is this?
 A: Bob Cousy
 Choices: Chris Paul ; Dylan Harper
 
 Type: short
-Q: Which players & legend fits this description: Argentine Euro-step pioneer, four-time champion with the Spurs and 2004 Olympic gold medalist.
+Q: Argentine Euro-step pioneer, four-time champion with the Spurs and 2004 Olympic gold medalist. Which player or legend is this?
 A: Manu Ginóbili
 Choices: Cooper Flagg ; Oscar Robertson
 
 Type: short
-Q: Which players & legend fits this description: French point guard and four-time champion with the Spurs.
+Q: French point guard and four-time champion with the Spurs. Which player or legend is this?
 A: Tony Parker
 Choices: Kawhi Leonard ; Karl Malone
 
 Type: short
-Q: Which players & legend fits this description: Spanish big man who won two titles with Kobe's Lakers.
+Q: Spanish big man who won two titles with Kobe's Lakers. Which player or legend is this?
 A: Pau Gasol
 Choices: Kawhi Leonard ; Giannis Antetokounmpo
 
 Type: short
-Q: Which players & legend fits this description: Croatian shooting star who died in a 1993 car crash at 28.
+Q: Croatian shooting star who died in a 1993 car crash at 28. Which player or legend is this?
 A: Dražen Petrović
 Choices: Darius Garland ; Nikola Jokić
 
 Type: short
-Q: Which players & legend fits this description: Lithuanian giant considered one of the best passing centers ever.
+Q: Lithuanian giant considered one of the best passing centers ever. Which player or legend is this?
 A: Arvydas Sabonis
 Choices: Tracy McGrady ; Kahleah Copper
 
 Type: short
-Q: Which players & legend fits this description: Croatian forward who won three titles with the Bulls.
+Q: Croatian forward who won three titles with the Bulls. Which player or legend is this?
 A: Toni Kukoč
 Choices: Tyrese Maxey ; Evan Mobley
 
 Type: short
-Q: Which players & legend fits this description: Serbian sharpshooter and 2011 Dallas champion.
+Q: Serbian sharpshooter and 2011 Dallas champion. Which player or legend is this?
 A: Peja Stojaković
 Choices: Blake Griffin ; Rudy Gobert
 
 Type: short
-Q: Which players & legend fits this description: Serbian center and Kings icon.
+Q: Serbian center and Kings icon. Which player or legend is this?
 A: Vlade Divac
 Choices: Kyrie Irving ; Amen Thompson
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pete Maravich, Bob Cousy, Manu Ginóbili, Tony Parker).
 Model: Pete Maravich: "Pistol Pete," a showman and college basketball's all-time scoring leader. Bob Cousy: Flashy Celtics point guard of the 1950s. Manu Ginóbili: Argentine Euro-step pioneer, four-time champion with the Spurs and 2004 Olympic gold medalist.
+
+Type: explain
+Q: Compare Pete Maravich and Bob Cousy. What is each one, and what is the key difference between them?
+Model: Pete Maravich: "Pistol Pete," a showman and college basketball's all-time scoring leader. Bob Cousy: Flashy Celtics point guard of the 1950s.
+
+Type: explain
+Q: Compare Manu Ginóbili and Tony Parker. What is each one, and what is the key difference between them?
+Model: Manu Ginóbili: Argentine Euro-step pioneer, four-time champion with the Spurs and 2004 Olympic gold medalist. Tony Parker: French point guard and four-time champion with the Spurs.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Dražen Petrović ; Manu Ginóbili ; Peja Stojaković
+Why: Dražen Petrović: 1993. Manu Ginóbili: 2004. Peja Stojaković: 2011.

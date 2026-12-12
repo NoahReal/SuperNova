@@ -33,45 +33,53 @@ Effective altruism: Use evidence and reason to do as much good as possible.
 ## Questions
 
 Type: short
-Q: Which ethical theory fits this description: Moral statements are universal commands or recommendations
+Q: Moral statements are universal commands or recommendations. Which ethical theory is this?
 A: Prescriptivism
 Choices: Moral relativism ; Error theory
 
 Type: short
-Q: Which ethical theory fits this description: We are free and must create our own values, taking full responsibility
+Q: We are free and must create our own values, taking full responsibility. Which ethical theory is this?
 A: Existentialist ethics
 Choices: Speciesism ; Deontology
 
 Type: short
-Q: Which ethical theory fits this description: Virtue is the only good, live according to reason and accept what you cannot control
+Q: Virtue is the only good, live according to reason and accept what you cannot control. Which ethical theory is this?
 A: Stoic ethics
 Choices: Libertarian ethics ; Prescriptivism
 
 Type: short
-Q: Which ethical theory fits this description: Moral life is built on ren (benevolence), li (ritual propriety) and filial piety
+Q: Moral life is built on ren (benevolence), li (ritual propriety) and filial piety. Which ethical theory is this?
 A: Confucian ethics
 Choices: Ethics of care ; Prima facie duties
 
 Type: short
-Q: Which ethical theory fits this description: Reduce suffering through the Eightfold Path, compassion and non-harm
+Q: Reduce suffering through the Eightfold Path, compassion and non-harm. Which ethical theory is this?
 A: Buddhist ethics
 Choices: Error theory ; Categorical imperative
 
 Type: short
-Q: Which ethical theory fits this description: Pleasure is the only intrinsic good
+Q: Pleasure is the only intrinsic good. Which ethical theory is this?
 A: Hedonism
 Choices: Preference utilitarianism ; Justice as fairness
 
 Type: short
-Q: Which ethical theory fits this description: Justice means ensuring people have real freedom to do and be what they value
+Q: Justice means ensuring people have real freedom to do and be what they value. Which ethical theory is this?
 A: Capabilities approach
 Choices: Moral nihilism ; Stoic ethics
 
 Type: short
-Q: Which ethical theory fits this description: Use evidence and reason to do as much good as possible
+Q: Use evidence and reason to do as much good as possible. Which ethical theory is this?
 A: Effective altruism
 Choices: Consequentialism ; Moral relativism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prescriptivism, Existentialist ethics, Stoic ethics, Confucian ethics).
 Model: Prescriptivism: Moral statements are universal commands or recommendations. Existentialist ethics: We are free and must create our own values, taking full responsibility. Stoic ethics: Virtue is the only good, live according to reason and accept what you cannot control.
+
+Type: explain
+Q: Compare Prescriptivism and Existentialist ethics. What is each one, and what is the key difference between them?
+Model: Prescriptivism: Moral statements are universal commands or recommendations. Existentialist ethics: We are free and must create our own values, taking full responsibility.
+
+Type: explain
+Q: Compare Stoic ethics and Confucian ethics. What is each one, and what is the key difference between them?
+Model: Stoic ethics: Virtue is the only good, live according to reason and accept what you cannot control. Confucian ethics: Moral life is built on ren (benevolence), li (ritual propriety) and filial piety.

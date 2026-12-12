@@ -33,45 +33,53 @@ Ingvar Kamprad: Flat-pack furniture.
 ## Questions
 
 Type: short
-Q: Which business leader fits this description: Long-time PepsiCo CEO.
+Q: Long-time PepsiCo CEO. Which business leader is this?
 A: Indra Nooyi
 Choices: K. C. Irving ; Larry Fink
 
 Type: short
-Q: Which business leader fits this description: First female CEO of a major automaker.
+Q: First female CEO of a major automaker. Which business leader is this?
 A: Mary Barra
 Choices: Frank Stronach ; Bill Gates
 
 Type: short
-Q: Which business leader fits this description: Long-time head of the largest US bank.
+Q: Long-time head of the largest US bank. Which business leader is this?
 A: Jamie Dimon
 Choices: Warren Buffett ; Ratan Tata
 
 Type: short
-Q: Which business leader fits this description: Built the world's largest asset manager.
+Q: Built the world's largest asset manager. Which business leader is this?
 A: Larry Fink
 Choices: Masayoshi Son ; K. C. Irving
 
 Type: short
-Q: Which business leader fits this description: Built the largest hedge fund, Principles.
+Q: Built the largest hedge fund, Principles. Which business leader is this?
 A: Ray Dalio
 Choices: K. C. Irving ; Oprah Winfrey
 
 Type: short
-Q: Which business leader fits this description: E-commerce pioneer.
+Q: E-commerce pioneer. Which business leader is this?
 A: Jack Ma
 Choices: Larry Fink ; Amancio Ortega
 
 Type: short
-Q: Which business leader fits this description: Luxury empire (Louis Vuitton, Dior, Moët), among the richest people.
+Q: Luxury empire (Louis Vuitton, Dior, Moët), among the richest people. Which business leader is this?
 A: Bernard Arnault
 Choices: J. P. Morgan ; Walt Disney
 
 Type: short
-Q: Which business leader fits this description: Flat-pack furniture.
+Q: Flat-pack furniture. Which business leader is this?
 A: Ingvar Kamprad
 Choices: Tobias Lütke ; J. P. Morgan
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Indra Nooyi, Mary Barra, Jamie Dimon, Larry Fink).
 Model: Indra Nooyi: Long-time PepsiCo CEO. Mary Barra: First female CEO of a major automaker. Jamie Dimon: Long-time head of the largest US bank.
+
+Type: explain
+Q: Compare Indra Nooyi and Mary Barra. What is each one, and what is the key difference between them?
+Model: Indra Nooyi: Long-time PepsiCo CEO. Mary Barra: First female CEO of a major automaker.
+
+Type: explain
+Q: Compare Jamie Dimon and Larry Fink. What is each one, and what is the key difference between them?
+Model: Jamie Dimon: Long-time head of the largest US bank. Larry Fink: Built the world's largest asset manager.

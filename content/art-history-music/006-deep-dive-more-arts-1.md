@@ -118,3 +118,11 @@ Why: Blends blues and ragtime. Improvisation central.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Linear perspective, Cubism, Pop art, Gothic cathedrals).
 Model: What did linear perspective change in painting? It created realistic depth on a flat surface. What was Cubism? Showing subjects from multiple viewpoints in fragmented forms. What did Pop Art use? Imagery from advertising and mass culture.
+
+Type: explain
+Q: Compare Linear perspective and Cubism. What is each one, and what is the key difference between them?
+Model: What did linear perspective change in painting? It created realistic depth on a flat surface. What was Cubism? Showing subjects from multiple viewpoints in fragmented forms.
+
+Type: explain
+Q: Compare Pop art and Gothic cathedrals. What is each one, and what is the key difference between them?
+Model: What did Pop Art use? Imagery from advertising and mass culture. What features define Gothic architecture? Pointed arches, ribbed vaults and flying buttresses.

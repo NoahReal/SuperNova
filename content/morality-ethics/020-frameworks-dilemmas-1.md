@@ -118,3 +118,11 @@ Why: They limit government. Disagreement over which rights exist.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Utilitarianism (deep dive), Deontology (deep dive), Virtue ethics (deep dive), Trolley problem (deep dive)).
 Model: What is utilitarianism? The right act produces the greatest good for the greatest number, from Bentham and Mill. What is deontology? Morality is about duties and rules, such as Kant's categorical imperative. What is virtue ethics? Focus on character traits like courage and honesty, from Aristotle.
+
+Type: explain
+Q: Compare Utilitarianism (deep dive) and Deontology (deep dive). What is each one, and what is the key difference between them?
+Model: What is utilitarianism? The right act produces the greatest good for the greatest number, from Bentham and Mill. What is deontology? Morality is about duties and rules, such as Kant's categorical imperative.
+
+Type: explain
+Q: Compare Virtue ethics (deep dive) and Trolley problem (deep dive). What is each one, and what is the key difference between them?
+Model: What is virtue ethics? Focus on character traits like courage and honesty, from Aristotle. What does the trolley problem test? Whether people accept sacrificing one to save five, and how action versus inaction matters.

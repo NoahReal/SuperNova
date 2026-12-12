@@ -81,3 +81,11 @@ Why: Total error combines both plus noise. The best model balances them for the 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Variance and risk, Fat tails, Kelly criterion, Overfitting).
 Model: Why do investors care about variance? It measures how widely outcomes vary, a common proxy for risk. What are fat tails? Distributions where extreme events are far more likely than a normal curve predicts. What does the Kelly criterion suggest? Bet a fraction of your bankroll proportional to your edge to maximize long-run growth.
+
+Type: explain
+Q: Compare Variance and risk and Fat tails. What is each one, and what is the key difference between them?
+Model: Why do investors care about variance? It measures how widely outcomes vary, a common proxy for risk. What are fat tails? Distributions where extreme events are far more likely than a normal curve predicts.
+
+Type: explain
+Q: Compare Kelly criterion and Overfitting. What is each one, and what is the key difference between them?
+Model: What does the Kelly criterion suggest? Bet a fraction of your bankroll proportional to your edge to maximize long-run growth. What is overfitting? A model fits noise in the training data and performs worse on new data.

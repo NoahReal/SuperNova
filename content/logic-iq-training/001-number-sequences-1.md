@@ -118,3 +118,11 @@ Why: These are the prime numbers in order, 15 is divisible by 3 and 5, so the ne
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Doubling, Add three, Squares, Fibonacci).
 Model: What comes next: 2, 4, 8, 16, ? 32. What comes next: 3, 6, 9, 12, ? 15. What comes next: 1, 4, 9, 16, 25, ? 36.
+
+Type: explain
+Q: Compare Doubling and Add three. What is each one, and what is the key difference between them?
+Model: What comes next: 2, 4, 8, 16, ? 32. What comes next: 3, 6, 9, 12, ? 15.
+
+Type: explain
+Q: Compare Squares and Fibonacci. What is each one, and what is the key difference between them?
+Model: What comes next: 1, 4, 9, 16, 25, ? 36. What comes next: 1, 1, 2, 3, 5, 8, ? 13.

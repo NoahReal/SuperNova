@@ -75,3 +75,11 @@ Choices: Our tendency to notice and remember information that confirms existing 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pi (π) (core), Circle formulas, Basic geometry areas, Scientific notation).
 Model: Explain: Pi (π). Ratio of a circle's circumference to its diameter (≈ 3.14159). Explain: Circle formulas. Circumference = 2πr = πd, Area = πr². Explain: Basic geometry areas. Rectangle = length × width, Triangle = 1/2 × base × height.
+
+Type: explain
+Q: Compare Pi (π) (core) and Circle formulas. What is each one, and what is the key difference between them?
+Model: Explain: Pi (π). Ratio of a circle's circumference to its diameter (≈ 3.14159). Explain: Circle formulas. Circumference = 2πr = πd, Area = πr².
+
+Type: explain
+Q: Compare Basic geometry areas and Scientific notation. What is each one, and what is the key difference between them?
+Model: Explain: Basic geometry areas. Rectangle = length × width, Triangle = 1/2 × base × height. Explain: Scientific notation. Compactly expresses very large or small numbers as a × 10ⁿ (e.g., 1,000,000 = 1 × 10⁶).

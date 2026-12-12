@@ -81,3 +81,11 @@ Why: Total internal reflection traps light. Cables on the seabed can be cut by a
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fabs and TSMC, Encryption, Machine learning, 5G).
 Model: Why is TSMC so important? It makes most of the world's most advanced chips for other companies. How does public-key encryption work? A public key encrypts messages that only the matching private key can decrypt. How does machine learning differ from traditional programming? It learns patterns from data rather than following hand-written rules.
+
+Type: explain
+Q: Compare Fabs and TSMC and Encryption. What is each one, and what is the key difference between them?
+Model: Why is TSMC so important? It makes most of the world's most advanced chips for other companies. How does public-key encryption work? A public key encrypts messages that only the matching private key can decrypt.
+
+Type: explain
+Q: Compare Machine learning and 5G. What is each one, and what is the key difference between them?
+Model: How does machine learning differ from traditional programming? It learns patterns from data rather than following hand-written rules. What makes 5G different? Higher frequencies and more cells allow higher speed and lower latency.

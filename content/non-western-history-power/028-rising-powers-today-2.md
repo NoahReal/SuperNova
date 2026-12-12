@@ -81,3 +81,11 @@ Why: More workers and savers per dependent can lift output. Without jobs and edu
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Belt and Road, Africa's growth, ASEAN, Gulf economies).
 Model: What is China's Belt and Road Initiative? A 2013 program financing ports, railways and roads across Asia, Africa and Europe. What drives Africa's recent growth and its challenges? A young population, mobile technology and commodity trade, but weak infrastructure and debt. What is ASEAN? A 10-nation Southeast Asian bloc formed in 1967 promoting trade and consensus diplomacy.
+
+Type: explain
+Q: Compare Belt and Road and Africa's growth. What is each one, and what is the key difference between them?
+Model: What is China's Belt and Road Initiative? A 2013 program financing ports, railways and roads across Asia, Africa and Europe. What drives Africa's recent growth and its challenges? A young population, mobile technology and commodity trade, but weak infrastructure and debt.
+
+Type: explain
+Q: Compare ASEAN and Gulf economies. What is each one, and what is the key difference between them?
+Model: What is ASEAN? A 10-nation Southeast Asian bloc formed in 1967 promoting trade and consensus diplomacy. How are Gulf states diversifying? Saudi Arabia, the UAE and Qatar invest oil income in finance, tourism, logistics and sovereign wealth funds.

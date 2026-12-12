@@ -93,3 +93,11 @@ Why: Houses must meet strict standards. Tiny customer base, supported by perfume
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Baroque (deep dive), Skyscraper steel frame, Frank Lloyd Wright (deep dive), Sustainable building).
 Model: What is Baroque design? Dramatic, ornate style with movement and contrast, used by the Church and kings in the 1600s. How did the steel frame change skyscrapers? A load-bearing steel skeleton let walls hang as curtain walls, enabling height from the 1880s. What was Wright's organic architecture? Buildings harmonized with their sites, as in Fallingwater.
+
+Type: explain
+Q: Compare Baroque (deep dive) and Skyscraper steel frame. What is each one, and what is the key difference between them?
+Model: What is Baroque design? Dramatic, ornate style with movement and contrast, used by the Church and kings in the 1600s. How did the steel frame change skyscrapers? A load-bearing steel skeleton let walls hang as curtain walls, enabling height from the 1880s.
+
+Type: explain
+Q: Compare Frank Lloyd Wright (deep dive) and Sustainable building. What is each one, and what is the key difference between them?
+Model: What was Wright's organic architecture? Buildings harmonized with their sites, as in Fallingwater. What makes a building green? Efficient insulation, passive design, renewable energy and low-carbon materials.

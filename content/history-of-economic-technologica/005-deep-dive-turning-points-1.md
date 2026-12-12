@@ -106,3 +106,11 @@ Why: Workers repeated simple tasks. Monotony and turnover rose.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Enclosure movement, Mercantilism, Adam Smith, Spinning jenny).
 Model: What was the enclosure movement? The fencing off of common land in Britain into private farms. What was mercantilism? A policy of maximising exports and hoarding gold to build national wealth. What did Adam Smith argue in The Wealth of Nations? That specialisation and markets create wealth through the invisible hand.
+
+Type: explain
+Q: Compare Enclosure movement and Mercantilism. What is each one, and what is the key difference between them?
+Model: What was the enclosure movement? The fencing off of common land in Britain into private farms. What was mercantilism? A policy of maximising exports and hoarding gold to build national wealth.
+
+Type: explain
+Q: Compare Adam Smith and Spinning jenny. What is each one, and what is the key difference between them?
+Model: What did Adam Smith argue in The Wealth of Nations? That specialisation and markets create wealth through the invisible hand. Why was the spinning jenny important? It let one worker spin multiple threads, boosting textile output.

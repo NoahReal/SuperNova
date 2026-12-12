@@ -106,3 +106,11 @@ Why: Example: Walking home, I saw an owl. The subject must match the main clause
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Subjunctive, Negative inversion, Cleft sentence, Mixed conditional).
 Model: When is the subjunctive used in formal English? After verbs like suggest or demand, and in wishes: It is essential that he be on time. What happens to word order after Never have I? The auxiliary comes before the subject: Never have I seen such talent. What does a cleft sentence do? It stresses one element: What I need is a holiday.
+
+Type: explain
+Q: Compare Subjunctive and Negative inversion. What is each one, and what is the key difference between them?
+Model: When is the subjunctive used in formal English? After verbs like suggest or demand, and in wishes: It is essential that he be on time. What happens to word order after Never have I? The auxiliary comes before the subject: Never have I seen such talent.
+
+Type: explain
+Q: Compare Cleft sentence and Mixed conditional. What is each one, and what is the key difference between them?
+Model: What does a cleft sentence do? It stresses one element: What I need is a holiday. What does a mixed conditional combine? A past condition with a present result: If I had studied, I would be a doctor now.

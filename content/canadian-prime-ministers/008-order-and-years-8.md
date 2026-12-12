@@ -117,3 +117,11 @@ Why: Chain learning: link neighbours rather than memorising a bare list. Short r
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (After Meighen, After King, After Bennett, After Laurent).
 Model: Who became prime minister immediately after Arthur Meighen? William Lyon Mackenzie King. Who became prime minister immediately after William Lyon Mackenzie King? R. B. Bennett. Who became prime minister immediately after R. B. Bennett? Louis St. Laurent.
+
+Type: explain
+Q: Compare After Meighen and After King. What is each one, and what is the key difference between them?
+Model: Who became prime minister immediately after Arthur Meighen? William Lyon Mackenzie King. Who became prime minister immediately after William Lyon Mackenzie King? R. B. Bennett.
+
+Type: explain
+Q: Compare After Bennett and After Laurent. What is each one, and what is the key difference between them?
+Model: Who became prime minister immediately after R. B. Bennett? Louis St. Laurent. Who became prime minister immediately after Louis St. Laurent? John Diefenbaker.

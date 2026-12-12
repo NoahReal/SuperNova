@@ -93,3 +93,11 @@ Why: Statistical models guide it. Bumping angers passengers.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Boeing vs Airbus, Deregulation, Air traffic control, Cargo flights).
 Model: What is the commercial aircraft duopoly? Boeing and Airbus dominate large aircraft production. What did the 1978 US Airline Deregulation Act do? Ended government control of fares and routes. What does air traffic control do? Keeps aircraft safely separated and sequenced.
+
+Type: explain
+Q: Compare Boeing vs Airbus and Deregulation. What is each one, and what is the key difference between them?
+Model: What is the commercial aircraft duopoly? Boeing and Airbus dominate large aircraft production. What did the 1978 US Airline Deregulation Act do? Ended government control of fares and routes.
+
+Type: explain
+Q: Compare Air traffic control and Cargo flights. What is each one, and what is the key difference between them?
+Model: What does air traffic control do? Keeps aircraft safely separated and sequenced. Why is air cargo valuable? It moves high-value, time-sensitive goods fast.

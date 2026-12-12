@@ -27,30 +27,38 @@ Balkans: Peninsula of southeastern Europe, including the former Yugoslavia, Alba
 ## Questions
 
 Type: short
-Q: Which countries & region fits this description: Italian region of Florence, rolling hills and Chianti wine.
+Q: Italian region of Florence, rolling hills and Chianti wine. Which country or region is this?
 A: Tuscany
 Choices: Hungary ; Portugal
 
 Type: short
-Q: Which countries & region fits this description: Sunny southern French region of lavender fields.
+Q: Sunny southern French region of lavender fields. Which country or region is this?
 A: Provence
 Choices: Belarus ; Croatia
 
 Type: short
-Q: Which countries & region fits this description: Romanian region ringed by the Carpathians, linked to the Dracula legend.
+Q: Romanian region ringed by the Carpathians, linked to the Dracula legend. Which country or region is this?
 A: Transylvania
 Choices: Armenia ; Estonia
 
 Type: short
-Q: Which countries & region fits this description: Denmark, Norway and Sweden, with Finland and Iceland they form the Nordic countries.
+Q: Denmark, Norway and Sweden, with Finland and Iceland they form the Nordic countries. Which country or region is this?
 A: Scandinavia
 Choices: Malta ; Catalonia
 
 Type: short
-Q: Which countries & region fits this description: Peninsula of southeastern Europe, including the former Yugoslavia, Albania, Greece and Bulgaria.
+Q: Peninsula of southeastern Europe, including the former Yugoslavia, Albania, Greece and Bulgaria. Which country or region is this?
 A: Balkans
 Choices: Albania ; Bulgaria
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tuscany, Provence, Transylvania, Scandinavia).
 Model: Tuscany: Italian region of Florence, rolling hills and Chianti wine. Provence: Sunny southern French region of lavender fields. Transylvania: Romanian region ringed by the Carpathians, linked to the Dracula legend.
+
+Type: explain
+Q: Compare Tuscany and Provence. What is each one, and what is the key difference between them?
+Model: Tuscany: Italian region of Florence, rolling hills and Chianti wine. Provence: Sunny southern French region of lavender fields.
+
+Type: explain
+Q: Compare Transylvania and Scandinavia. What is each one, and what is the key difference between them?
+Model: Transylvania: Romanian region ringed by the Carpathians, linked to the Dracula legend. Scandinavia: Denmark, Norway and Sweden, with Finland and Iceland they form the Nordic countries.

@@ -33,45 +33,53 @@ Beowulf: Hero who slays Grendel, its mother and a dragon.
 ## Questions
 
 Type: short
-Q: Which world myths & folklore fits this description: Trickster who released the sun, moon and stars.
+Q: Trickster who released the sun, moon and stars. Which world myth or folklore is this?
 A: Raven
 Choices: Sky Woman ; Anansi
 
 Type: short
-Q: Which world myths & folklore fits this description: Shape-shifting trickster and teacher.
+Q: Shape-shifting trickster and teacher. Which world myth or folklore is this?
 A: Nanabozho
 Choices: Vampires and werewolves ; Sky Woman
 
 Type: short
-Q: Which world myths & folklore fits this description: Fell from the sky and created the world on a turtle's back ("Turtle Island").
+Q: Fell from the sky and created the world on a turtle's back ("Turtle Island"). Which world myth or folklore is this?
 A: Sky Woman
 Choices: Glooscap (Kluskap) ; Nanabozho
 
 Type: short
-Q: Which world myths & folklore fits this description: Spider trickster who owns all stories.
+Q: Spider trickster who owns all stories. Which world myth or folklore is this?
 A: Anansi
 Choices: Quetzalcoatl ; The Wendigo
 
 Type: short
-Q: Which world myths & folklore fits this description: Hero of Ulster's epic tales.
+Q: Hero of Ulster's epic tales. Which world myth or folklore is this?
 A: Cú Chulainn
 Choices: Popol Vuh ; Sun Wukong (Monkey King)
 
 Type: short
-Q: Which world myths & folklore fits this description: Legendary king with Excalibur, Camelot and the Round Table.
+Q: Legendary king with Excalibur, Camelot and the Round Table. Which world myth or folklore is this?
 A: King Arthur
 Choices: Raven ; Ramayana
 
 Type: short
-Q: Which world myths & folklore fits this description: Outlaw who robs from the rich to give to the poor.
+Q: Outlaw who robs from the rich to give to the poor. Which world myth or folklore is this?
 A: Robin Hood
 Choices: Ramayana ; Beowulf
 
 Type: short
-Q: Which world myths & folklore fits this description: Hero who slays Grendel, its mother and a dragon.
+Q: Hero who slays Grendel, its mother and a dragon. Which world myth or folklore is this?
 A: Beowulf
 Choices: The Wendigo ; Amaterasu
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Raven, Nanabozho, Sky Woman, Anansi).
 Model: Raven: Trickster who released the sun, moon and stars. Nanabozho: Shape-shifting trickster and teacher. Sky Woman: Fell from the sky and created the world on a turtle's back ("Turtle Island").
+
+Type: explain
+Q: Compare Raven and Nanabozho. What is each one, and what is the key difference between them?
+Model: Raven: Trickster who released the sun, moon and stars. Nanabozho: Shape-shifting trickster and teacher.
+
+Type: explain
+Q: Compare Sky Woman and Anansi. What is each one, and what is the key difference between them?
+Model: Sky Woman: Fell from the sky and created the world on a turtle's back ("Turtle Island"). Anansi: Spider trickster who owns all stories.

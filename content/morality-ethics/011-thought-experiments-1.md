@@ -30,40 +30,48 @@ Tragedy of the commons: Collective action and shared responsibility (Garrett Har
 ## Questions
 
 Type: short
-Q: Which thought experiment fits this description: Whether it is right to cause harm to save more lives (Philippa Foot, Judith Jarvis Thomson)
+Q: Whether it is right to cause harm to save more lives (Philippa Foot, Judith Jarvis Thomson). Which thought experiment is this?
 A: Trolley problem
 Choices: Plank of Carneades ; Veil of ignorance
 
 Type: short
-Q: Which thought experiment fits this description: You can stop the trolley by pushing a large man off a bridge into its path
+Q: You can stop the trolley by pushing a large man off a bridge into its path. Which thought experiment is this?
 A: Footbridge case
 Choices: Moral luck ; Plank of Carneades
 
 Type: short
-Q: Which thought experiment fits this description: A machine can give you any pleasurable experience you want, but they are not real
+Q: A machine can give you any pleasurable experience you want, but they are not real. Which thought experiment is this?
 A: Experience machine
 Choices: Lifeboat ethics ; Ship of Theseus
 
 Type: short
-Q: Which thought experiment fits this description: You design society without knowing your place in it
+Q: You design society without knowing your place in it. Which thought experiment is this?
 A: Veil of ignorance
 Choices: The nonidentity problem ; Trolley problem
 
 Type: short
-Q: Which thought experiment fits this description: Whether people are just only from fear of punishment (Plato's Republic)
+Q: Whether people are just only from fear of punishment (Plato's Republic). Which thought experiment is this?
 A: Ring of Gyges
 Choices: Lifeboat ethics ; Footbridge case
 
 Type: short
-Q: Which thought experiment fits this description: Two suspects each gain by betraying the other but both lose if both betray
+Q: Two suspects each gain by betraying the other but both lose if both betray. Which thought experiment is this?
 A: Prisoner's dilemma
 Choices: Open question argument ; The nonidentity problem
 
 Type: short
-Q: Which thought experiment fits this description: Collective action and shared responsibility (Garrett Hardin)
+Q: Collective action and shared responsibility (Garrett Hardin). Which thought experiment is this?
 A: Tragedy of the commons
 Choices: Transplant surgeon ; Ticking time bomb
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Trolley problem, Footbridge case, Experience machine, Veil of ignorance).
 Model: Trolley problem: Whether it is right to cause harm to save more lives (Philippa Foot, Judith Jarvis Thomson). Footbridge case: You can stop the trolley by pushing a large man off a bridge into its path. Experience machine: A machine can give you any pleasurable experience you want, but they are not real.
+
+Type: explain
+Q: Compare Trolley problem and Footbridge case. What is each one, and what is the key difference between them?
+Model: Trolley problem: Whether it is right to cause harm to save more lives (Philippa Foot, Judith Jarvis Thomson). Footbridge case: You can stop the trolley by pushing a large man off a bridge into its path.
+
+Type: explain
+Q: Compare Experience machine and Veil of ignorance. What is each one, and what is the key difference between them?
+Model: Experience machine: A machine can give you any pleasurable experience you want, but they are not real. Veil of ignorance: You design society without knowing your place in it.

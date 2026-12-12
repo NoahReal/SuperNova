@@ -82,3 +82,11 @@ Why: Jumping lets it work in closed positions where other pieces are blocked. A 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (King, Queen, Rook, Bishop).
 Model: How does the king move and why is it the most important piece? One square in any direction, if it is checkmated you lose. How does the queen move? Any number of squares along a rank, file or diagonal, worth about 9 points. How does a rook move? Any number of squares along a rank or file, worth about 5 points.
+
+Type: explain
+Q: Compare King and Queen. What is each one, and what is the key difference between them?
+Model: How does the king move and why is it the most important piece? One square in any direction, if it is checkmated you lose. How does the queen move? Any number of squares along a rank, file or diagonal, worth about 9 points.
+
+Type: explain
+Q: Compare Rook and Bishop. What is each one, and what is the key difference between them?
+Model: How does a rook move? Any number of squares along a rank or file, worth about 5 points. How does a bishop move? Any number of squares diagonally, stays on its starting colour, worth about 3 points.

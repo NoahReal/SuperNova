@@ -39,17 +39,17 @@ Who was the winner of Olympic baseball 1996? Cuba.
 ## Questions
 
 Type: short
-Q: Which championship fits this description: Freeman's walk-off grand slam in Game 1, MVP Freddie Freeman
+Q: Freeman's walk-off grand slam in Game 1, MVP Freddie Freeman. Which championship is this?
 A: World Series (MLB) 2024
 Choices: Boston Red Sox ; World Series (MLB) 2025
 
 Type: short
-Q: Which championship fits this description: Beat Toronto in 7, Will Smith's 11th-inning homer, MVP Yoshinobu Yamamoto
+Q: Beat Toronto in 7, Will Smith's 11th-inning homer, MVP Yoshinobu Yamamoto. Which championship is this?
 A: World Series (MLB) 2025
 Choices: Chicago Cubs ; World Series (MLB) 1957
 
 Type: short
-Q: Which championship fits this description: Beat Tampa Bay 4-1, franchise's first title, MVP William Contreras
+Q: Beat Tampa Bay 4-1, franchise's first title, MVP William Contreras. Which championship is this?
 A: World Series (MLB) 2026
 Choices: Oakland Athletics ; World Series (MLB) 1984
 
@@ -64,7 +64,7 @@ A: Japan
 Choices: Minnesota Twins ; MLB MVP 2022
 
 Type: short
-Q: Which championship fits this description: Dominican Republic
+Q: Dominican Republic. Which championship is this?
 A: World Baseball Classic 2013
 Choices: College World Series 2023 ; World Baseball Classic 2023
 
@@ -74,12 +74,12 @@ A: USA
 Choices: Cuba ; World Series (MLB) 1957
 
 Type: short
-Q: Which championship fits this description: Ohtani struck out Trout for the final out
+Q: Ohtani struck out Trout for the final out. Which championship is this?
 A: World Baseball Classic 2023
 Choices: Boston Braves ; Cleveland Indians
 
 Type: short
-Q: Which championship fits this description: Beat USA 3-2 in Miami, MVP Maikel Garcia
+Q: Beat USA 3-2 in Miami, MVP Maikel Garcia. Which championship is this?
 A: World Baseball Classic 2026
 Choices: Los Angeles Dodgers ; AL: Aaron Judge, NL: Shohei Ohtani
 
@@ -91,3 +91,16 @@ Choices: World Series (MLB) 2026 ; Olympic baseball 2008
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 2024, World Series (MLB) 2025, World Series (MLB) 2026, World Baseball Classic 2006).
 Model: World Series (MLB) 2024: Freeman's walk-off grand slam in Game 1, MVP Freddie Freeman. World Series (MLB) 2025: Beat Toronto in 7, Will Smith's 11th-inning homer, MVP Yoshinobu Yamamoto. World Series (MLB) 2026: Beat Tampa Bay 4-1, franchise's first title, MVP William Contreras.
+
+Type: explain
+Q: Compare World Series (MLB) 2024 and World Series (MLB) 2025. What is each one, and what is the key difference between them?
+Model: World Series (MLB) 2024: Freeman's walk-off grand slam in Game 1, MVP Freddie Freeman. World Series (MLB) 2025: Beat Toronto in 7, Will Smith's 11th-inning homer, MVP Yoshinobu Yamamoto.
+
+Type: explain
+Q: Compare World Series (MLB) 2026 and World Baseball Classic 2006. What is each one, and what is the key difference between them?
+Model: World Series (MLB) 2026: Beat Tampa Bay 4-1, franchise's first title, MVP William Contreras. Who was the winner of World Baseball Classic 2006? Japan.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: World Baseball Classic 2006 ; World Baseball Classic 2009 ; World Series (MLB) 2024 ; World Series (MLB) 2025 ; World Series (MLB) 2026
+Why: World Baseball Classic 2006: 2006. World Baseball Classic 2009: 2009. World Series (MLB) 2024: 2024. World Series (MLB) 2025: 2025. World Series (MLB) 2026: 2026.

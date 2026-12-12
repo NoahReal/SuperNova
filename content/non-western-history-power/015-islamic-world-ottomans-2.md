@@ -81,3 +81,16 @@ Why: Cutting supply in a market with few substitutes raises price sharply. High 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Millet system, Tanzimat reforms, Sykes-Picot and mandates, Suez Crisis 1956).
 Model: What was the Ottoman millet system? Religious communities such as Orthodox Christians and Jews governed their own personal law under the sultan. What were the Tanzimat reforms? Ottoman modernization from 1839 aiming for legal equality, modern army and bureaucracy. What was the Sykes-Picot Agreement? A 1916 secret British-French plan to divide Ottoman Arab lands into spheres of influence.
+
+Type: explain
+Q: Compare Millet system and Tanzimat reforms. What is each one, and what is the key difference between them?
+Model: What was the Ottoman millet system? Religious communities such as Orthodox Christians and Jews governed their own personal law under the sultan. What were the Tanzimat reforms? Ottoman modernization from 1839 aiming for legal equality, modern army and bureaucracy.
+
+Type: explain
+Q: Compare Sykes-Picot and mandates and Suez Crisis 1956. What is each one, and what is the key difference between them?
+Model: What was the Sykes-Picot Agreement? A 1916 secret British-French plan to divide Ottoman Arab lands into spheres of influence. What did the Suez Crisis show? When Britain, France and Israel invaded Egypt after nationalization of the canal, US and Soviet pressure forced withdrawal, exposing the end of their great-power status.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Tanzimat reforms ; Sykes-Picot and mandates ; OPEC
+Why: Tanzimat reforms: 1839. Sykes-Picot and mandates: 1916. OPEC: 1973.

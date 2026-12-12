@@ -117,3 +117,11 @@ Why: Risk. Speculate.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Wheat, Corn, Soybeans, Coffee).
 Model: What affects wheat prices? Weather and export policy. What are corn's main uses? Feed, food and ethanol. Which country is the top soybean exporter? Brazil.
+
+Type: explain
+Q: Compare Wheat and Corn. What is each one, and what is the key difference between them?
+Model: What affects wheat prices? Weather and export policy. What are corn's main uses? Feed, food and ethanol.
+
+Type: explain
+Q: Compare Soybeans and Coffee. What is each one, and what is the key difference between them?
+Model: Which country is the top soybean exporter? Brazil. Where is most coffee grown? Brazil leads.

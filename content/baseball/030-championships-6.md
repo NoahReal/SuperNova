@@ -49,7 +49,7 @@ A: Los Angeles Dodgers
 Choices: St. Louis Cardinals ; World Series (MLB) 1916
 
 Type: short
-Q: Which championship fits this description: Mazeroski's walk-off homer in Game 7
+Q: Mazeroski's walk-off homer in Game 7. Which championship is this?
 A: World Series (MLB) 1960
 Choices: World Series (MLB) 1919 ; MLB MVP 2020
 
@@ -91,3 +91,16 @@ Choices: World Series (MLB) 2025 ; World Series (MLB) 1993
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1958, World Series (MLB) 1959, World Series (MLB) 1960, World Series (MLB) 1961).
 Model: Who was the winner of World Series (MLB) 1958? New York Yankees. Who was the winner of World Series (MLB) 1959? Los Angeles Dodgers. World Series (MLB) 1960: Mazeroski's walk-off homer in Game 7.
+
+Type: explain
+Q: Compare World Series (MLB) 1958 and World Series (MLB) 1959. What is each one, and what is the key difference between them?
+Model: Who was the winner of World Series (MLB) 1958? New York Yankees. Who was the winner of World Series (MLB) 1959? Los Angeles Dodgers.
+
+Type: explain
+Q: Compare World Series (MLB) 1960 and World Series (MLB) 1961. What is each one, and what is the key difference between them?
+Model: World Series (MLB) 1960: Mazeroski's walk-off homer in Game 7. Who was the winner of World Series (MLB) 1961? New York Yankees.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: World Series (MLB) 1958 ; World Series (MLB) 1959 ; World Series (MLB) 1960 ; World Series (MLB) 1961 ; World Series (MLB) 1962
+Why: World Series (MLB) 1958: 1958. World Series (MLB) 1959: 1959. World Series (MLB) 1960: 1960. World Series (MLB) 1961: 1961. World Series (MLB) 1962: 1962.

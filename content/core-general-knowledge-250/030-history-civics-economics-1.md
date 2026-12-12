@@ -74,3 +74,11 @@ Choices: Transition from analog and mechanical systems to semiconductors, person
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Separation of powers (core), Rule of law (core), Democracy vs. republic, Constitutionalism).
 Model: Explain: Separation of powers. Dividing government authority among legislative (makes laws), executive (enforces laws), and judicial (interprets laws) branches. Explain: Rule of law. Laws apply equally to everyone, including leaders, and are publicly established and fairly enforced. Explain: Democracy vs. republic. Democracy rests on rule by the people, a republic is a state where power is held by the people/representatives rather than a monarch.
+
+Type: explain
+Q: Compare Separation of powers (core) and Rule of law (core). What is each one, and what is the key difference between them?
+Model: Explain: Separation of powers. Dividing government authority among legislative (makes laws), executive (enforces laws), and judicial (interprets laws) branches. Explain: Rule of law. Laws apply equally to everyone, including leaders, and are publicly established and fairly enforced.
+
+Type: explain
+Q: Compare Democracy vs. republic and Constitutionalism. What is each one, and what is the key difference between them?
+Model: Explain: Democracy vs. republic. Democracy rests on rule by the people, a republic is a state where power is held by the people/representatives rather than a monarch. Explain: Constitutionalism. A constitution defines government powers, procedures, and limits/rights to prevent unchecked authority.

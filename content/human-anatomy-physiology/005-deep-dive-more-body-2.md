@@ -105,3 +105,11 @@ Why: Calcium triggers it. Lack of ATP causes rigor.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Endocrine system, Insulin, Kidney function, Digestive enzymes).
 Model: How do hormones differ from nerve signals? Hormones travel by blood and act slower but longer. What does insulin do? It helps cells take up glucose, lowering blood sugar. What do the kidneys do? Filter blood, remove waste and balance fluids and salts.
+
+Type: explain
+Q: Compare Endocrine system and Insulin. What is each one, and what is the key difference between them?
+Model: How do hormones differ from nerve signals? Hormones travel by blood and act slower but longer. What does insulin do? It helps cells take up glucose, lowering blood sugar.
+
+Type: explain
+Q: Compare Kidney function and Digestive enzymes. What is each one, and what is the key difference between them?
+Model: What do the kidneys do? Filter blood, remove waste and balance fluids and salts. Where does protein digestion begin? In the stomach, with pepsin and acid.

@@ -105,3 +105,11 @@ Why: They can distort markets. Saying no impact.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Organic, Greenhouse, Hydroponics, Livestock).
 Model: What does organic farming limit? Synthetic fertilizers and pesticides. Why use greenhouses? They extend seasons and control climate. What is hydroponics? Growing plants in nutrient solution without soil.
+
+Type: explain
+Q: Compare Organic and Greenhouse. What is each one, and what is the key difference between them?
+Model: What does organic farming limit? Synthetic fertilizers and pesticides. Why use greenhouses? They extend seasons and control climate.
+
+Type: explain
+Q: Compare Hydroponics and Livestock. What is each one, and what is the key difference between them?
+Model: What is hydroponics? Growing plants in nutrient solution without soil. Which livestock produces most methane? Cattle through enteric fermentation.

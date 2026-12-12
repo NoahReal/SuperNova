@@ -117,3 +117,11 @@ Why: Safety. Speed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cross-docking, Drayage, Transit time, Fuel surcharge).
 Model: What is cross-docking? Transferring goods directly from inbound to outbound without storage. What is drayage? Short-haul trucking of containers to or from ports or rail. Which is faster, truck or rail? Truck usually for shorter distances.
+
+Type: explain
+Q: Compare Cross-docking and Drayage. What is each one, and what is the key difference between them?
+Model: What is cross-docking? Transferring goods directly from inbound to outbound without storage. What is drayage? Short-haul trucking of containers to or from ports or rail.
+
+Type: explain
+Q: Compare Transit time and Fuel surcharge. What is each one, and what is the key difference between them?
+Model: Which is faster, truck or rail? Truck usually for shorter distances. What is a fuel surcharge? An added fee tied to diesel prices.

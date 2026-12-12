@@ -117,3 +117,11 @@ Why: It builds the centre and challenges Black's ...d5 break. 2.Nc3 d5 3.Nf3 is 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5, After 1.e4 e5 2.Nf3 Nc6 3.d4, After 1.e4 c5, After 1.e4 c5 2.Nf3).
 Model: After 3...Bc5, what are White's best fourth moves? 4.c3 (preparing d4) or 4.b4 (Evans Gambit) or 4.d3 (slow). After 3.d4 exd4, how should White recapture? 4.Nxd4 reaching the Scotch with an open centre. After 1.e4 c5, what is White's most common second move? 2.Nf3 followed by d4 (Open Sicilian).
+
+Type: explain
+Q: Compare After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 and After 1.e4 e5 2.Nf3 Nc6 3.d4. What is each one, and what is the key difference between them?
+Model: After 3...Bc5, what are White's best fourth moves? 4.c3 (preparing d4) or 4.b4 (Evans Gambit) or 4.d3 (slow). After 3.d4 exd4, how should White recapture? 4.Nxd4 reaching the Scotch with an open centre.
+
+Type: explain
+Q: Compare After 1.e4 c5 and After 1.e4 c5 2.Nf3. What is each one, and what is the key difference between them?
+Model: After 1.e4 c5, what is White's most common second move? 2.Nf3 followed by d4 (Open Sicilian). After 2.Nf3 in the Sicilian, what are Black's main second moves? 2...d6, 2...Nc6 or 2...e6.

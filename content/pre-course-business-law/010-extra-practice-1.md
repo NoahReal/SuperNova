@@ -118,3 +118,11 @@ Why: Applies to directors and agents. Equating it with a duty to maximise profit
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Offer and acceptance, Consideration, Capacity, Misrepresentation).
 Model: What are the first two elements of a valid contract? An offer and its acceptance. What is consideration? Something of value exchanged by each party. Why may a minor escape a contract? The law protects those lacking capacity to contract.
+
+Type: explain
+Q: Compare Offer and acceptance and Consideration. What is each one, and what is the key difference between them?
+Model: What are the first two elements of a valid contract? An offer and its acceptance. What is consideration? Something of value exchanged by each party.
+
+Type: explain
+Q: Compare Capacity and Misrepresentation. What is each one, and what is the key difference between them?
+Model: Why may a minor escape a contract? The law protects those lacking capacity to contract. What is misrepresentation? A false statement of fact that induces a contract.

@@ -97,3 +97,11 @@ Why: Lalibela sits near mountains and with a historic old town, at about 12°N, 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nairobi, Mombasa, Addis Ababa, Lalibela).
 Model: Where is Nairobi, and what is it best known for? Kenya. A capital beside a national park with wild giraffes. Where is Mombasa, and what is it best known for? Kenya. A historic Indian Ocean port with Fort Jesus. Where is Addis Ababa, and what is it best known for? Ethiopia. The African Union capital and coffee culture at high altitude.
+
+Type: explain
+Q: Compare Nairobi and Mombasa. What is each one, and what is the key difference between them?
+Model: Where is Nairobi, and what is it best known for? Kenya. A capital beside a national park with wild giraffes. Where is Mombasa, and what is it best known for? Kenya. A historic Indian Ocean port with Fort Jesus.
+
+Type: explain
+Q: Compare Addis Ababa and Lalibela. What is each one, and what is the key difference between them?
+Model: Where is Addis Ababa, and what is it best known for? Ethiopia. The African Union capital and coffee culture at high altitude. Where is Lalibela, and what is it best known for? Ethiopia. Rock-hewn churches carved from the ground.

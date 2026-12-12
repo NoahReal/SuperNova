@@ -117,3 +117,11 @@ Why: Popularity is not evidence. Consensus among experts is different.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Policy debate (deep dive), Parliamentary debate, Pathos in speeches, Rhetorical devices).
 Model: What are the stock issues in policy debate? Harms, inherency, solvency and topicality. How does parliamentary debate differ? Teams get a motion shortly before and speak without evidence files. How do great speakers use stories? Stories make arguments concrete and memorable.
+
+Type: explain
+Q: Compare Policy debate (deep dive) and Parliamentary debate. What is each one, and what is the key difference between them?
+Model: What are the stock issues in policy debate? Harms, inherency, solvency and topicality. How does parliamentary debate differ? Teams get a motion shortly before and speak without evidence files.
+
+Type: explain
+Q: Compare Pathos in speeches and Rhetorical devices. What is each one, and what is the key difference between them?
+Model: How do great speakers use stories? Stories make arguments concrete and memorable. What are anaphora and tricolon? Repeating opening words and grouping in threes, as in Churchill's speeches.

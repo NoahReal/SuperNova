@@ -94,3 +94,11 @@ Why: Debugging side effects. Assuming a copy is made.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Big-O, Recursion, Array vs linked list, Hash table).
 Model: What does O(n) vs O(n squared) tell you? How running time grows with input size. What two parts must a recursive function have? A base case and a recursive step that moves toward it. When is a linked list better than an array? For frequent insertions and deletions in the middle, arrays give fast random access.
+
+Type: explain
+Q: Compare Big-O and Recursion. What is each one, and what is the key difference between them?
+Model: What does O(n) vs O(n squared) tell you? How running time grows with input size. What two parts must a recursive function have? A base case and a recursive step that moves toward it.
+
+Type: explain
+Q: Compare Array vs linked list and Hash table. What is each one, and what is the key difference between them?
+Model: When is a linked list better than an array? For frequent insertions and deletions in the middle, arrays give fast random access. Why are hash table lookups fast on average? A hash function maps keys directly to positions, giving O(1) average access.

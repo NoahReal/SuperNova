@@ -81,3 +81,11 @@ Why: Hydrogen bonds hold molecules apart. Ponds freeze from the top, protecting 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Baking soda and vinegar, Insulation, Static electricity, Lever and mechanical advantage).
 Model: What happens when baking soda meets vinegar? An acid-base reaction produces carbon dioxide gas. How does insulation work? It traps air or slows heat flow, since air is a poor conductor. Why do you get shocked after walking on a carpet? Friction transfers electrons, building up charge that discharges on touching metal.
+
+Type: explain
+Q: Compare Baking soda and vinegar and Insulation. What is each one, and what is the key difference between them?
+Model: What happens when baking soda meets vinegar? An acid-base reaction produces carbon dioxide gas. How does insulation work? It traps air or slows heat flow, since air is a poor conductor.
+
+Type: explain
+Q: Compare Static electricity and Lever and mechanical advantage. What is each one, and what is the key difference between them?
+Model: Why do you get shocked after walking on a carpet? Friction transfers electrons, building up charge that discharges on touching metal. How does a lever help? It trades distance for force, so a small force over a long distance lifts a big load.

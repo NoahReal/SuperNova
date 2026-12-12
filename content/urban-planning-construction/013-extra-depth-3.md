@@ -105,3 +105,11 @@ Why: They protect occupants. Treating them as optional.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Steel, Foundations, Load paths, Beams).
 Model: Why is steel used in construction? It has high strength and ductility. Why do buildings need foundations? They spread loads into the ground safely. What is a load path? The route forces take from a structure to the ground.
+
+Type: explain
+Q: Compare Steel and Foundations. What is each one, and what is the key difference between them?
+Model: Why is steel used in construction? It has high strength and ductility. Why do buildings need foundations? They spread loads into the ground safely.
+
+Type: explain
+Q: Compare Load paths and Beams. What is each one, and what is the key difference between them?
+Model: What is a load path? The route forces take from a structure to the ground. How does a beam carry load? It resists bending between supports.

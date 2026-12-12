@@ -117,3 +117,11 @@ Why: Strong institutions helped. It's a rare success.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Water wars, Indus Waters Treaty, Arctic resources, Antarctica claims).
 Model: What is the Nile dam dispute? Ethiopia's Grand Renaissance Dam worries downstream Egypt. What is the Indus Waters Treaty? A 1960 agreement sharing the Indus rivers between India and Pakistan. Why is the Arctic strategically important? Melting ice opens routes and resources.
+
+Type: explain
+Q: Compare Water wars and Indus Waters Treaty. What is each one, and what is the key difference between them?
+Model: What is the Nile dam dispute? Ethiopia's Grand Renaissance Dam worries downstream Egypt. What is the Indus Waters Treaty? A 1960 agreement sharing the Indus rivers between India and Pakistan.
+
+Type: explain
+Q: Compare Arctic resources and Antarctica claims. What is each one, and what is the key difference between them?
+Model: Why is the Arctic strategically important? Melting ice opens routes and resources. Why is Antarctica not owned by any country? The Antarctic Treaty freezes claims and bans military use.

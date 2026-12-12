@@ -29,35 +29,43 @@ COVID crash: Fastest bear market ever, followed by a fast rebound.
 ## Questions
 
 Type: short
-Q: Which market crashe fits this description: Currency collapses across East Asia.
+Q: Currency collapses across East Asia. Which market crash is this?
 A: Asian financial crisis
 Choices: 2022 bear market ; Tulip mania
 
 Type: short
-Q: Which market crashe fits this description: Nasdaq fell about 78% as internet stocks collapsed.
+Q: Nasdaq fell about 78% as internet stocks collapsed. Which market crash is this?
 A: Dot-com bust
 Choices: Asian financial crisis ; Tulip mania
 
 Type: short
-Q: Which market crashe fits this description: Lehman Brothers failed, bank bailouts worldwide.
+Q: Lehman Brothers failed, bank bailouts worldwide. Which market crash is this?
 A: Global financial crisis
 Choices: Asian financial crisis ; Japan's bubble
 
 Type: short
-Q: Which market crashe fits this description: Fastest bear market ever, followed by a fast rebound.
+Q: Fastest bear market ever, followed by a fast rebound. Which market crash is this?
 A: COVID crash
 Choices: Panic of 1907 ; 2025 tariff shock
 
 Type: short
-Q: Which market crashe fits this description: Inflation and rate hikes hit stocks, bonds and crypto (FTX collapse).
+Q: Inflation and rate hikes hit stocks, bonds and crypto (FTX collapse). Which market crash is this?
 A: 2022 bear market
 Choices: COVID crash ; Wall Street Crash
 
 Type: short
-Q: Which market crashe fits this description: Sharp sell-off after sweeping US tariffs in April, followed by a rebound.
+Q: Sharp sell-off after sweeping US tariffs in April, followed by a rebound. Which market crash is this?
 A: 2025 tariff shock
 Choices: Tulip mania ; Wall Street Crash
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Asian financial crisis, Dot-com bust, Global financial crisis, COVID crash).
 Model: Asian financial crisis: Currency collapses across East Asia. Dot-com bust: Nasdaq fell about 78% as internet stocks collapsed. Global financial crisis: Lehman Brothers failed, bank bailouts worldwide.
+
+Type: explain
+Q: Compare Asian financial crisis and Dot-com bust. What is each one, and what is the key difference between them?
+Model: Asian financial crisis: Currency collapses across East Asia. Dot-com bust: Nasdaq fell about 78% as internet stocks collapsed.
+
+Type: explain
+Q: Compare Global financial crisis and COVID crash. What is each one, and what is the key difference between them?
+Model: Global financial crisis: Lehman Brothers failed, bank bailouts worldwide. COVID crash: Fastest bear market ever, followed by a fast rebound.

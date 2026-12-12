@@ -105,3 +105,11 @@ Why: Router. Cellular.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Internet, Web, IP address, DNS).
 Model: What is the internet? A global network of networks. How does the web differ from the internet? The web is services like pages running over the internet. What is an IP address? A numeric label identifying a device on a network.
+
+Type: explain
+Q: Compare Internet and Web. What is each one, and what is the key difference between them?
+Model: What is the internet? A global network of networks. How does the web differ from the internet? The web is services like pages running over the internet.
+
+Type: explain
+Q: Compare IP address and DNS. What is each one, and what is the key difference between them?
+Model: What is an IP address? A numeric label identifying a device on a network. What does DNS do? Translates names to IP addresses.

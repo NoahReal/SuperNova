@@ -105,3 +105,11 @@ Why: China dominates processing. Substitutes are limited.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Intermittency, Energy storage, Nuclear economics, Coal decline).
 Model: Why is solar and wind output a challenge for grids? Output varies with weather, so other supply or storage is needed. Why is grid storage important? It stores surplus power for when generation is low. Why is nuclear power expensive to build? High upfront capital, long construction and regulation.
+
+Type: explain
+Q: Compare Intermittency and Energy storage. What is each one, and what is the key difference between them?
+Model: Why is solar and wind output a challenge for grids? Output varies with weather, so other supply or storage is needed. Why is grid storage important? It stores surplus power for when generation is low.
+
+Type: explain
+Q: Compare Nuclear economics and Coal decline. What is each one, and what is the key difference between them?
+Model: Why is nuclear power expensive to build? High upfront capital, long construction and regulation. Why has coal declined in many markets? Cheaper gas and renewables plus carbon policy.

@@ -106,3 +106,11 @@ Why: It dates organic material. Dating dinosaurs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Superposition, Original horizontality, Cross-cutting, Unconformity).
 Model: What is the law of superposition? In undisturbed layers, the oldest are at the bottom. What is original horizontality? Sediment layers are deposited flat. What is the cross-cutting principle? A feature that cuts another is younger.
+
+Type: explain
+Q: Compare Superposition and Original horizontality. What is each one, and what is the key difference between them?
+Model: What is the law of superposition? In undisturbed layers, the oldest are at the bottom. What is original horizontality? Sediment layers are deposited flat.
+
+Type: explain
+Q: Compare Cross-cutting and Unconformity. What is each one, and what is the key difference between them?
+Model: What is the cross-cutting principle? A feature that cuts another is younger. What is an unconformity? A gap in the rock record from erosion or no deposition.

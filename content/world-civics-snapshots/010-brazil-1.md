@@ -55,3 +55,7 @@ Why: Voting is mandatory. Voting is optional for those under 18 and over 70.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Brazil system, Brazilian Congress, Brazil vote).
 Model: How is Brazil governed? A federal presidential republic. What are the two houses of Brazil's Congress? The Chamber of Deputies and the Federal Senate. How is Brazil's president elected? Two-round direct vote with a runoff if no majority.
+
+Type: explain
+Q: Compare Brazil system and Brazilian Congress. What is each one, and what is the key difference between them?
+Model: How is Brazil governed? A federal presidential republic. What are the two houses of Brazil's Congress? The Chamber of Deputies and the Federal Senate.

@@ -117,3 +117,11 @@ Why: Makes polluters pay the social cost. Setting the right level is hard.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Supply and demand, Elasticity, Consumer surplus, Marginal cost).
 Model: What happens to equilibrium price when demand rises and supply is unchanged? Price and quantity both rise. What does price elasticity of demand measure? How strongly quantity demanded responds to a price change. What is consumer surplus? The gap between what buyers would pay and what they actually pay.
+
+Type: explain
+Q: Compare Supply and demand and Elasticity. What is each one, and what is the key difference between them?
+Model: What happens to equilibrium price when demand rises and supply is unchanged? Price and quantity both rise. What does price elasticity of demand measure? How strongly quantity demanded responds to a price change.
+
+Type: explain
+Q: Compare Consumer surplus and Marginal cost. What is each one, and what is the key difference between them?
+Model: What is consumer surplus? The gap between what buyers would pay and what they actually pay. Why do firms set output where marginal revenue equals marginal cost? Producing more adds more revenue than cost until that point.

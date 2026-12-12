@@ -117,3 +117,11 @@ Why: The curvature switches from bending up to bending down or the reverse. F'' 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chain rule, Derivative of e^x, Derivative of ln x, Trig derivatives).
 Model: What does the chain rule say about f(g(x))? Its derivative is f'(g(x)) times g'(x). What is the derivative of e^x? E^x itself. What is the derivative of ln(x)? 1/x.
+
+Type: explain
+Q: Compare Chain rule and Derivative of e^x. What is each one, and what is the key difference between them?
+Model: What does the chain rule say about f(g(x))? Its derivative is f'(g(x)) times g'(x). What is the derivative of e^x? E^x itself.
+
+Type: explain
+Q: Compare Derivative of ln x and Trig derivatives. What is each one, and what is the key difference between them?
+Model: What is the derivative of ln(x)? 1/x. What are the derivatives of sin x and cos x? The derivative of sin x is cos x, and the derivative of cos x is -sin x.

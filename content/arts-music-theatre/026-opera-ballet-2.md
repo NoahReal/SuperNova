@@ -31,35 +31,43 @@ The Rite of Spring: Pagan ritual where a girl dances herself to death; caused a 
 ## Questions
 
 Type: short
-Q: Which opera & ballet fits this description: Poor young artists in Paris, seamstress Mimì dies of illness.
+Q: Poor young artists in Paris, seamstress Mimì dies of illness. Which opera or ballet is this?
 A: La Bohème
 Choices: The Sleeping Beauty ; The Barber of Seville
 
 Type: short
-Q: Which opera & ballet fits this description: Japanese bride abandoned by an American naval officer.
+Q: Japanese bride abandoned by an American naval officer. Which opera or ballet is this?
 A: Madama Butterfly
 Choices: Swan Lake ; The Barber of Seville
 
 Type: short
-Q: Which opera & ballet fits this description: Prince Siegfried loves Odette, a woman cursed to be a swan.
+Q: Prince Siegfried loves Odette, a woman cursed to be a swan. Which opera or ballet is this?
 A: Swan Lake
 Choices: The Marriage of Figaro ; Aida
 
 Type: short
-Q: Which opera & ballet fits this description: Princess Aurora's curse broken by a prince.
+Q: Princess Aurora's curse broken by a prince. Which opera or ballet is this?
 A: The Sleeping Beauty
 Choices: The Ring Cycle ; Swan Lake
 
 Type: short
-Q: Which opera & ballet fits this description: On Christmas Eve, Clara's nutcracker comes alive and takes her to the Land of Sweets.
+Q: On Christmas Eve, Clara's nutcracker comes alive and takes her to the Land of Sweets. Which opera or ballet is this?
 A: The Nutcracker
 Choices: The Marriage of Figaro ; Carmen
 
 Type: short
-Q: Which opera & ballet fits this description: Pagan ritual where a girl dances herself to death, caused a riot at its premiere.
+Q: Pagan ritual where a girl dances herself to death, caused a riot at its premiere. Which opera or ballet is this?
 A: The Rite of Spring
 Choices: Madama Butterfly ; Carmen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (La Bohème, Madama Butterfly, Tosca, Swan Lake).
 Model: La Bohème: Poor young artists in Paris, seamstress Mimì dies of illness. Madama Butterfly: Japanese bride abandoned by an American naval officer. Tosca: Singer Tosca, her painter lover and the cruel police chief Scarpia in Rome.
+
+Type: explain
+Q: Compare La Bohème and Madama Butterfly. What is each one, and what is the key difference between them?
+Model: La Bohème: Poor young artists in Paris, seamstress Mimì dies of illness. Madama Butterfly: Japanese bride abandoned by an American naval officer.
+
+Type: explain
+Q: Compare Tosca and Swan Lake. What is each one, and what is the key difference between them?
+Model: Tosca: Singer Tosca, her painter lover and the cruel police chief Scarpia in Rome. Swan Lake: Prince Siegfried loves Odette, a woman cursed to be a swan.

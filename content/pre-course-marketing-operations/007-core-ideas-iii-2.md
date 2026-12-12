@@ -95,3 +95,11 @@ Why: It harms trust. Treating it as harmless.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pricing methods, Value pricing, Promotion, Digital marketing).
 Model: What is cost-plus pricing? Setting price by adding a markup to cost. What is value-based pricing? Setting price from perceived customer value. What is the promotional mix? Advertising, sales promotion, PR, personal selling and direct marketing.
+
+Type: explain
+Q: Compare Pricing methods and Value pricing. What is each one, and what is the key difference between them?
+Model: What is cost-plus pricing? Setting price by adding a markup to cost. What is value-based pricing? Setting price from perceived customer value.
+
+Type: explain
+Q: Compare Promotion and Digital marketing. What is each one, and what is the key difference between them?
+Model: What is the promotional mix? Advertising, sales promotion, PR, personal selling and direct marketing. What is SEO? Optimizing content to rank in search results.

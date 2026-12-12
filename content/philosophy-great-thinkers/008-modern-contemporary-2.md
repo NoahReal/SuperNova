@@ -104,3 +104,11 @@ Why: Camus advocates revolt and living fully. Rejects both suicide and false hop
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chinese Room, Philosophy of science, Paradigm shift, Free will debate).
 Model: What does Searle's Chinese Room argue? Manipulating symbols by rules is not understanding. What is Popper's falsifiability? A theory is scientific only if it could be refuted by evidence. What is a paradigm shift? A revolution in a field's basic framework, described by Kuhn.
+
+Type: explain
+Q: Compare Chinese Room and Philosophy of science. What is each one, and what is the key difference between them?
+Model: What does Searle's Chinese Room argue? Manipulating symbols by rules is not understanding. What is Popper's falsifiability? A theory is scientific only if it could be refuted by evidence.
+
+Type: explain
+Q: Compare Paradigm shift and Free will debate. What is each one, and what is the key difference between them?
+Model: What is a paradigm shift? A revolution in a field's basic framework, described by Kuhn. What are the main positions on free will? Determinism, libertarianism and compatibilism.

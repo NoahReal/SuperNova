@@ -118,3 +118,11 @@ Why: Public guidelines suggest limits. Thinking natural fruit sugar is the same.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Health definition, Balanced diet, Macronutrients, Micronutrients).
 Model: How does the WHO define health? A state of complete physical, mental and social wellbeing, not merely absence of disease. What makes a balanced diet? A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts. What are the three macronutrients? Carbohydrates, proteins and fats.
+
+Type: explain
+Q: Compare Health definition and Balanced diet. What is each one, and what is the key difference between them?
+Model: How does the WHO define health? A state of complete physical, mental and social wellbeing, not merely absence of disease. What makes a balanced diet? A mix of vegetables, fruit, whole grains, protein and healthy fats in sensible amounts.
+
+Type: explain
+Q: Compare Macronutrients and Micronutrients. What is each one, and what is the key difference between them?
+Model: What are the three macronutrients? Carbohydrates, proteins and fats. What are micronutrients? Vitamins and minerals needed in small amounts.

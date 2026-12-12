@@ -45,55 +45,63 @@ Loire: France's longest river, lined with famous châteaux.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Volcano whose 2010 eruption grounded European flights.
+Q: Volcano whose 2010 eruption grounded European flights. Which natural wonder or landmark is this?
 A: Eyjafjallajökull
 Choices: Neva ; North Sea
 
 Type: short
-Q: Which nature & landmark fits this description: Island volcano that erupts almost constantly.
+Q: Island volcano that erupts almost constantly. Which natural wonder or landmark is this?
 A: Stromboli
 Choices: Iceland (island) ; Lake Lucerne
 
 Type: short
-Q: Which nature & landmark fits this description: Highest peak in Scandinavia.
+Q: Highest peak in Scandinavia. Which natural wonder or landmark is this?
 A: Galdhøpiggen
 Choices: Lapland ; Flanders
 
 Type: short
-Q: Which nature & landmark fits this description: Huge lowland from France through Germany and Poland into Russia, easy invasion route in history.
+Q: Huge lowland from France through Germany and Poland into Russia, easy invasion route in history. Which natural wonder or landmark is this?
 A: North European Plain
 Choices: Orkney and Shetland ; Volga
 
 Type: short
-Q: Which nature & landmark fits this description: Vast flat region of Russia, Ukraine and Belarus.
+Q: Vast flat region of Russia, Ukraine and Belarus. Which natural wonder or landmark is this?
 A: East European Plain
 Choices: Gulf of Bothnia ; Mediterranean Sea
 
 Type: short
-Q: Which nature & landmark fits this description: Fertile northern Italian plain, the country's industrial and farming heartland.
+Q: Fertile northern Italian plain, the country's industrial and farming heartland. Which natural wonder or landmark is this?
 A: Po Valley
 Choices: Aegean Sea ; Scandinavian Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Large low area around Paris.
+Q: Large low area around Paris. Which natural wonder or landmark is this?
 A: Paris Basin
 Choices: Ural Mountains ; Sea of Azov
 
 Type: short
-Q: Which nature & landmark fits this description: Flat farmland along the lower Danube.
+Q: Flat farmland along the lower Danube. Which natural wonder or landmark is this?
 A: Wallachian Plain
 Choices: Tatra Mountains ; Lake Vänern
 
 Type: short
-Q: Which nature & landmark fits this description: Grassland stretching from Ukraine to the Caspian.
+Q: Grassland stretching from Ukraine to the Caspian. Which natural wonder or landmark is this?
 A: Pontic-Caspian Steppe
 Choices: Strait of Dover ; Danube
 
 Type: short
-Q: Which nature & landmark fits this description: River from the Swiss Alps through Lyon to the Mediterranean.
+Q: River from the Swiss Alps through Lyon to the Mediterranean. Which natural wonder or landmark is this?
 A: Rhône
 Choices: Strait of Messina ; Prime Meridian
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Eyjafjallajökull, Stromboli, Galdhøpiggen, Triglav).
 Model: Eyjafjallajökull: Volcano whose 2010 eruption grounded European flights. Stromboli: Island volcano that erupts almost constantly. Galdhøpiggen: Highest peak in Scandinavia.
+
+Type: explain
+Q: Compare Eyjafjallajökull and Stromboli. What is each one, and what is the key difference between them?
+Model: Eyjafjallajökull: Volcano whose 2010 eruption grounded European flights. Stromboli: Island volcano that erupts almost constantly.
+
+Type: explain
+Q: Compare Galdhøpiggen and Triglav. What is each one, and what is the key difference between them?
+Model: Galdhøpiggen: Highest peak in Scandinavia. Triglav: Highest peak in Slovenia, shown on its flag.

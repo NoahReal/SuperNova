@@ -30,40 +30,48 @@ Emily Dickinson: Reclusive poet with unconventional short poems.
 ## Questions
 
 Type: short
-Q: Which author fits this description: Greatest writer in English, 39 plays and 154 sonnets, coined hundreds of words.
+Q: Greatest writer in English, 39 plays and 154 sonnets, coined hundreds of words. Which author is this?
 A: William Shakespeare
 Choices: James Joyce ; Haruki Murakami
 
 Type: short
-Q: Which author fits this description: Witty novels of manners: Pride and Prejudice, Emma.
+Q: Witty novels of manners: Pride and Prejudice, Emma. Which author is this?
 A: Jane Austen
 Choices: Agatha Christie ; Mordecai Richler
 
 Type: short
-Q: Which author fits this description: Social novels: Oliver Twist, A Christmas Carol.
+Q: Social novels: Oliver Twist, A Christmas Carol. Which author is this?
 A: Charles Dickens
 Choices: Fyodor Dostoevsky ; Chinua Achebe
 
 Type: short
-Q: Which author fits this description: War and Peace, Anna Karenina.
+Q: War and Peace, Anna Karenina. Which author is this?
 A: Leo Tolstoy
 Choices: Alice Munro ; Agatha Christie
 
 Type: short
-Q: Which author fits this description: Crime and Punishment, The Brothers Karamazov.
+Q: Crime and Punishment, The Brothers Karamazov. Which author is this?
 A: Fyodor Dostoevsky
 Choices: Ernest Hemingway ; Haruki Murakami
 
 Type: short
-Q: Which author fits this description: Tom Sawyer, Huckleberry Finn, humourist.
+Q: Tom Sawyer, Huckleberry Finn, humourist. Which author is this?
 A: Mark Twain
 Choices: Oscar Wilde ; Alistair MacLeod
 
 Type: short
-Q: Which author fits this description: Reclusive poet with unconventional short poems.
+Q: Reclusive poet with unconventional short poems. Which author is this?
 A: Emily Dickinson
 Choices: Farley Mowat ; Mark Twain
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (William Shakespeare, Jane Austen, Charles Dickens, Leo Tolstoy).
 Model: William Shakespeare: Greatest writer in English, 39 plays and 154 sonnets, coined hundreds of words. Jane Austen: Witty novels of manners: Pride and Prejudice, Emma. Charles Dickens: Social novels: Oliver Twist, A Christmas Carol.
+
+Type: explain
+Q: Compare William Shakespeare and Jane Austen. What is each one, and what is the key difference between them?
+Model: William Shakespeare: Greatest writer in English, 39 plays and 154 sonnets, coined hundreds of words. Jane Austen: Witty novels of manners: Pride and Prejudice, Emma.
+
+Type: explain
+Q: Compare Charles Dickens and Leo Tolstoy. What is each one, and what is the key difference between them?
+Model: Charles Dickens: Social novels: Oliver Twist, A Christmas Carol. Leo Tolstoy: War and Peace, Anna Karenina.

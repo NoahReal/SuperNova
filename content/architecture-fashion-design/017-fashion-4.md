@@ -27,30 +27,38 @@ Met Gala: Fashion's biggest night, raising money for the Met's Costume Institute
 ## Questions
 
 Type: short
-Q: Which fashion fits this description: Toronto leather and casual wear, Olympic outfits.
+Q: Toronto leather and casual wear, Olympic outfits. Which fashion is this?
 A: Roots
 Choices: Canada Goose ; Calvin Klein
 
 Type: short
-Q: Which fashion fits this description: Luxury Arctic parkas.
+Q: Luxury Arctic parkas. Which fashion is this?
 A: Canada Goose
 Choices: Vivienne Westwood ; Lululemon
 
 Type: short
-Q: Which fashion fits this description: Vancouver women's fashion retailer.
+Q: Vancouver women's fashion retailer. Which fashion is this?
 A: Aritzia
 Choices: Met Gala ; Zara (Inditex)
 
 Type: short
-Q: Which fashion fits this description: Paris, Milan, London, New York
+Q: Paris, Milan, London, New York. Which fashion is this?
 A: Fashion weeks
 Choices: Gianni Versace ; Aritzia
 
 Type: short
-Q: Which fashion fits this description: Fashion's biggest night, raising money for the Met's Costume Institute.
+Q: Fashion's biggest night, raising money for the Met's Costume Institute. Which fashion is this?
 A: Met Gala
 Choices: Canada Goose ; Supreme
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Roots, Canada Goose, Aritzia, Fashion weeks).
 Model: Roots: Toronto leather and casual wear, Olympic outfits. Canada Goose: Luxury Arctic parkas. Aritzia: Vancouver women's fashion retailer.
+
+Type: explain
+Q: Compare Roots and Canada Goose. What is each one, and what is the key difference between them?
+Model: Roots: Toronto leather and casual wear, Olympic outfits. Canada Goose: Luxury Arctic parkas.
+
+Type: explain
+Q: Compare Aritzia and Fashion weeks. What is each one, and what is the key difference between them?
+Model: Aritzia: Vancouver women's fashion retailer. Fashion weeks: Paris, Milan, London, New York.

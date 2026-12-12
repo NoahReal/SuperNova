@@ -118,3 +118,11 @@ Why: Markets may not self-correct fast. Debate continues.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (GDP, Inflation, Unemployment types, Fiscal policy).
 Model: What does GDP measure? The market value of final goods and services produced in a country in a period. What causes demand-pull inflation? Spending outpaces the economy's capacity to produce. What are frictional, structural and cyclical unemployment? Frictional is job searching, structural is skills mismatch, cyclical is from recessions.
+
+Type: explain
+Q: Compare GDP and Inflation. What is each one, and what is the key difference between them?
+Model: What does GDP measure? The market value of final goods and services produced in a country in a period. What causes demand-pull inflation? Spending outpaces the economy's capacity to produce.
+
+Type: explain
+Q: Compare Unemployment types and Fiscal policy. What is each one, and what is the key difference between them?
+Model: What are frictional, structural and cyclical unemployment? Frictional is job searching, structural is skills mismatch, cyclical is from recessions. What is fiscal policy? Government spending and taxation to influence the economy.

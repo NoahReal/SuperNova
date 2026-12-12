@@ -104,3 +104,11 @@ Why: Example: Between you and me, among the crowd. Between can also be used for 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dangling modifier, Parallelism, Comma splice, Semicolon).
 Model: What is a dangling modifier? A phrase that doesn't clearly refer to the subject, as in: Walking down the street, the trees were lovely. What is parallel structure? Using the same grammatical form for items in a list: She likes reading, writing and painting. What is a comma splice? Joining two independent clauses with only a comma, which is an error.
+
+Type: explain
+Q: Compare Dangling modifier and Parallelism. What is each one, and what is the key difference between them?
+Model: What is a dangling modifier? A phrase that doesn't clearly refer to the subject, as in: Walking down the street, the trees were lovely. What is parallel structure? Using the same grammatical form for items in a list: She likes reading, writing and painting.
+
+Type: explain
+Q: Compare Comma splice and Semicolon. What is each one, and what is the key difference between them?
+Model: What is a comma splice? Joining two independent clauses with only a comma, which is an error. What does a semicolon do? It links two closely related independent clauses.

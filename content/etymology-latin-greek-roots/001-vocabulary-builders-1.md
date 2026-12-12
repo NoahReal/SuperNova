@@ -94,3 +94,11 @@ Why: Economic and social pressure favors big languages. Revival efforts like Heb
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Language families, Cognates, False friends, Tonal languages).
 Model: What is the Indo-European family? A family including English, Spanish, Hindi and Russian descended from a common ancestor. What are cognates? Words in different languages with common origin, like English night and German Nacht. What is a false friend? A word that looks like one in your language but means something different, like Spanish embarazada meaning pregnant.
+
+Type: explain
+Q: Compare Language families and Cognates. What is each one, and what is the key difference between them?
+Model: What is the Indo-European family? A family including English, Spanish, Hindi and Russian descended from a common ancestor. What are cognates? Words in different languages with common origin, like English night and German Nacht.
+
+Type: explain
+Q: Compare False friends and Tonal languages. What is each one, and what is the key difference between them?
+Model: What is a false friend? A word that looks like one in your language but means something different, like Spanish embarazada meaning pregnant. What is a tonal language? One where pitch changes the meaning of a syllable, such as Mandarin.

@@ -82,3 +82,11 @@ Why: Pursuit must be continuous and begins within the state's jurisdiction. It e
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (How treaties bind, ICJ and ITLOS, Sovereignty and recognition, Piracy and universal jurisdiction).
 Model: Why do states follow treaties without a world police? Reciprocity and reputation make compliance in a state's long-term interest. What do international courts actually do? They settle disputes only between states that consent to their jurisdiction. How does a territory become a state in law? Statehood needs territory, population, government and capacity for relations, with recognition affecting practical standing.
+
+Type: explain
+Q: Compare How treaties bind and ICJ and ITLOS. What is each one, and what is the key difference between them?
+Model: Why do states follow treaties without a world police? Reciprocity and reputation make compliance in a state's long-term interest. What do international courts actually do? They settle disputes only between states that consent to their jurisdiction.
+
+Type: explain
+Q: Compare Sovereignty and recognition and Piracy and universal jurisdiction. What is each one, and what is the key difference between them?
+Model: How does a territory become a state in law? Statehood needs territory, population, government and capacity for relations, with recognition affecting practical standing. Why can any state prosecute pirates? Piracy threatens everyone, so universal jurisdiction lets any navy arrest and try offenders.

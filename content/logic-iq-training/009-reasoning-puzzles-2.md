@@ -104,3 +104,11 @@ Why: Careful setup prevents most mistakes. Skipping the final check misses easy 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Light switches, Sock drawer, River crossing, Heavier ball).
 Model: Three switches control a bulb in another room and you may enter once. How do you find the right switch? Turn one on for a while, switch it off, turn another on, then enter. A drawer has 10 black and 10 white socks in the dark. How many must you take to guarantee a matching pair? 3. A farmer has a wolf, a goat and a cabbage and a boat for himself plus one item. What must he take first? The goat.
+
+Type: explain
+Q: Compare Light switches and Sock drawer. What is each one, and what is the key difference between them?
+Model: Three switches control a bulb in another room and you may enter once. How do you find the right switch? Turn one on for a while, switch it off, turn another on, then enter. A drawer has 10 black and 10 white socks in the dark. How many must you take to guarantee a matching pair? 3.
+
+Type: explain
+Q: Compare River crossing and Heavier ball. What is each one, and what is the key difference between them?
+Model: A farmer has a wolf, a goat and a cabbage and a boat for himself plus one item. What must he take first? The goat. Eight balls look identical but one is heavier. Using a balance scale, what is the minimum number of weighings to find it? 2.

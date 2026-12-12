@@ -118,3 +118,11 @@ Why: It sits on Luzon island. Naming Cebu.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Japan capital, South Korea capital, India capital, Pakistan capital).
 Model: What is the capital of Japan? Tokyo. What is the capital of South Korea? Seoul. What is the capital of India? New Delhi.
+
+Type: explain
+Q: Compare Japan capital and South Korea capital. What is each one, and what is the key difference between them?
+Model: What is the capital of Japan? Tokyo. What is the capital of South Korea? Seoul.
+
+Type: explain
+Q: Compare India capital and Pakistan capital. What is each one, and what is the key difference between them?
+Model: What is the capital of India? New Delhi. What is the capital of Pakistan? Islamabad.

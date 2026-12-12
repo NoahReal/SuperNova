@@ -93,3 +93,11 @@ Why: Children construct understanding actively. Later research shows abilities a
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hierarchy of needs, Self-determination theory, Overjustification effect, Growth mindset).
 Model: What is Maslow's hierarchy of needs? A model ranking needs from physiological and safety up to belonging, esteem and self-actualization. What three needs does self-determination theory say drive motivation? Autonomy, competence and relatedness. What is the overjustification effect? Rewards for an enjoyable activity can reduce intrinsic interest in it.
+
+Type: explain
+Q: Compare Hierarchy of needs and Self-determination theory. What is each one, and what is the key difference between them?
+Model: What is Maslow's hierarchy of needs? A model ranking needs from physiological and safety up to belonging, esteem and self-actualization. What three needs does self-determination theory say drive motivation? Autonomy, competence and relatedness.
+
+Type: explain
+Q: Compare Overjustification effect and Growth mindset. What is each one, and what is the key difference between them?
+Model: What is the overjustification effect? Rewards for an enjoyable activity can reduce intrinsic interest in it. What is a growth mindset? The belief that abilities can be developed through effort.

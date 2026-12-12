@@ -106,3 +106,11 @@ Why: Academic integrity. Thinking paraphrasing needs no citation.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Thesis, Audience, Purpose, Paragraph structure).
 Model: What is a thesis statement? A clear, arguable claim the whole piece supports. Why consider your audience? It shapes tone, evidence and structure. What are common writing purposes? To inform, persuade, entertain or explain.
+
+Type: explain
+Q: Compare Thesis and Audience. What is each one, and what is the key difference between them?
+Model: What is a thesis statement? A clear, arguable claim the whole piece supports. Why consider your audience? It shapes tone, evidence and structure.
+
+Type: explain
+Q: Compare Purpose and Paragraph structure. What is each one, and what is the key difference between them?
+Model: What are common writing purposes? To inform, persuade, entertain or explain. What does a strong paragraph contain? A main point, evidence and explanation.

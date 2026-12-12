@@ -70,3 +70,11 @@ Why: Brackets apply to slices of income, so moving into a higher bracket never r
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (TFSA, RRSP, 401(k) and Roth, Marginal tax rate).
 Model: How does a Canadian TFSA work? Contributions come from after-tax income, growth and withdrawals are tax-free, and withdrawn room returns next year. How does an RRSP work? Contributions reduce taxable income now, growth is sheltered, and withdrawals are taxed as income. What is the difference between traditional and Roth accounts in the US? Traditional contributions are pre-tax and withdrawals taxed, Roth contributions are after-tax and withdrawals tax-free.
+
+Type: explain
+Q: Compare TFSA and RRSP. What is each one, and what is the key difference between them?
+Model: How does a Canadian TFSA work? Contributions come from after-tax income, growth and withdrawals are tax-free, and withdrawn room returns next year. How does an RRSP work? Contributions reduce taxable income now, growth is sheltered, and withdrawals are taxed as income.
+
+Type: explain
+Q: Compare 401(k) and Roth and Marginal tax rate. What is each one, and what is the key difference between them?
+Model: What is the difference between traditional and Roth accounts in the US? Traditional contributions are pre-tax and withdrawals taxed, Roth contributions are after-tax and withdrawals tax-free. What is a marginal tax rate? The tax on your next dollar of income, not on all income.

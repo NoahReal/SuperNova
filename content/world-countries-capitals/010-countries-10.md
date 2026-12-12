@@ -45,55 +45,63 @@ Qatar: Peninsula with very high income per person; hosted the 2022 World Cup.
 ## Questions
 
 Type: short
-Q: Which country fits this description: Landlocked Balkan country renamed in 2019, home of Lake Ohrid.
+Q: Landlocked Balkan country renamed in 2019, home of Lake Ohrid. Which country is this?
 A: North Macedonia
 Choices: Eritrea ; Sri Lanka
 
 Type: short
-Q: Which country fits this description: Famous for fjords, oil wealth and its huge sovereign wealth fund.
+Q: Famous for fjords, oil wealth and its huge sovereign wealth fund. Which country is this?
 A: Norway
 Choices: Saint Kitts and Nevis ; Germany
 
 Type: short
-Q: Which country fits this description: White, red and green stripes with a red vertical band and emblem
+Q: White, red and green stripes with a red vertical band and emblem. Which country is this?
 A: Oman
 Choices: Moldova ; Bangladesh
 
 Type: short
-Q: Which country fits this description: Pacific island country known for Jellyfish Lake.
+Q: Pacific island country known for Jellyfish Lake. Which country is this?
 A: Palau
 Choices: Turkmenistan ; Spain
 
 Type: short
-Q: Which country fits this description: Made up of the West Bank and Gaza, recognized as a state by most UN members.
+Q: Made up of the West Bank and Gaza, recognized as a state by most UN members. Which country is this?
 A: Palestine
 Choices: Bosnia and Herzegovina ; Timor-Leste
 
 Type: short
-Q: Which country fits this description: Red and black halves with a bird of paradise and Southern Cross
+Q: Red and black halves with a bird of paradise and Southern Cross. Which country is this?
 A: Papua New Guinea
 Choices: San Marino ; Peru
 
 Type: short
-Q: Which country fits this description: Landlocked, one of the few flags with a different design on each side.
+Q: Landlocked, one of the few flags with a different design on each side. Which country is this?
 A: Paraguay
 Choices: Republic of the Congo ; Democratic Republic of the Congo
 
 Type: short
-Q: Which country fits this description: Home of Machu Picchu and the source of the Amazon.
+Q: Home of Machu Picchu and the source of the Amazon. Which country is this?
 A: Peru
 Choices: Grenada ; Canada
 
 Type: short
-Q: Which country fits this description: Central European country with one of the fastest-growing EU economies.
+Q: Central European country with one of the fastest-growing EU economies. Which country is this?
 A: Poland
 Choices: The Gambia ; Mauritius
 
 Type: short
-Q: Which country fits this description: Westernmost country in mainland Europe, once ruled a global empire.
+Q: Westernmost country in mainland Europe, once ruled a global empire. Which country is this?
 A: Portugal
 Choices: Comoros ; Sudan
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (North Macedonia, Norway, Oman, Pakistan).
 Model: North Macedonia: Landlocked Balkan country renamed in 2019, home of Lake Ohrid. Norway: Famous for fjords, oil wealth and its huge sovereign wealth fund. Oman: White, red and green stripes with a red vertical band and emblem.
+
+Type: explain
+Q: Compare North Macedonia and Norway. What is each one, and what is the key difference between them?
+Model: North Macedonia: Landlocked Balkan country renamed in 2019, home of Lake Ohrid. Norway: Famous for fjords, oil wealth and its huge sovereign wealth fund.
+
+Type: explain
+Q: Compare Oman and Pakistan. What is each one, and what is the key difference between them?
+Model: Oman: White, red and green stripes with a red vertical band and emblem. Pakistan: Fifth most populous country, home of K2, the second-highest mountain.

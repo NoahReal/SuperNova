@@ -105,3 +105,11 @@ Why: Ticket fees. Costs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Merchandising, Sponsorships, Ticket pricing, Esports).
 Model: How do teams earn from merchandise? Selling apparel and licensed goods. Why do brands sponsor sports? Reach engaged audiences. What is dynamic ticket pricing? Prices change by demand.
+
+Type: explain
+Q: Compare Merchandising and Sponsorships. What is each one, and what is the key difference between them?
+Model: How do teams earn from merchandise? Selling apparel and licensed goods. Why do brands sponsor sports? Reach engaged audiences.
+
+Type: explain
+Q: Compare Ticket pricing and Esports. What is each one, and what is the key difference between them?
+Model: What is dynamic ticket pricing? Prices change by demand. What is esports? Organised competitive video gaming.

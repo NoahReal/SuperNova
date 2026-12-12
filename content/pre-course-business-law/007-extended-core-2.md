@@ -95,3 +95,11 @@ Why: Employees can claim damages. Saying employers need no reason.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Privity, Assignment, Sale of goods, Consumer protection).
 Model: What does privity of contract mean? Only parties to a contract can sue or be sued on it. What is assignment of a contract right? Transferring the benefit of a contract to another. What implied condition applies to goods sold by description? The goods must match the description.
+
+Type: explain
+Q: Compare Privity and Assignment. What is each one, and what is the key difference between them?
+Model: What does privity of contract mean? Only parties to a contract can sue or be sued on it. What is assignment of a contract right? Transferring the benefit of a contract to another.
+
+Type: explain
+Q: Compare Sale of goods and Consumer protection. What is each one, and what is the key difference between them?
+Model: What implied condition applies to goods sold by description? The goods must match the description. Why do consumer laws exist? To correct unequal bargaining power and information.

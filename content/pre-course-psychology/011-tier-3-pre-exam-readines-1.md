@@ -106,3 +106,11 @@ Why: Clinical units use diagnostic manuals with criteria. Treating unusual as di
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Correlation vs causation, Replication crisis, Ethics, Reliability vs validity).
 Model: A study finds ice cream sales and drownings rise together. What is going on? A third factor, hot weather, drives both, it is correlation not causation. What is the replication crisis? Many published findings fail to reproduce when repeated. What is informed consent? Participants agree to take part knowing the risks and purpose, with the right to withdraw.
+
+Type: explain
+Q: Compare Correlation vs causation and Replication crisis. What is each one, and what is the key difference between them?
+Model: A study finds ice cream sales and drownings rise together. What is going on? A third factor, hot weather, drives both, it is correlation not causation. What is the replication crisis? Many published findings fail to reproduce when repeated.
+
+Type: explain
+Q: Compare Ethics and Reliability vs validity. What is each one, and what is the key difference between them?
+Model: What is informed consent? Participants agree to take part knowing the risks and purpose, with the right to withdraw. What is the difference between reliability and validity? Reliability is consistency, validity is measuring what you intend.

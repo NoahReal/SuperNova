@@ -117,3 +117,16 @@ Why: Taped conversations revealed obstruction. It reduced trust in government.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (US Constitution, American Civil War (deep dive), Reconstruction (deep dive), Great Migration).
 Model: What problem did the Constitution solve? The weak Articles of Confederation lacked taxing power and central authority. What caused the American Civil War? Slavery and its expansion into new territories led southern states to secede in 1860-61. What was Reconstruction? The post-Civil War period (1865-77) to rebuild the South and grant rights to freed people.
+
+Type: explain
+Q: Compare US Constitution and American Civil War (deep dive). What is each one, and what is the key difference between them?
+Model: What problem did the Constitution solve? The weak Articles of Confederation lacked taxing power and central authority. What caused the American Civil War? Slavery and its expansion into new territories led southern states to secede in 1860-61.
+
+Type: explain
+Q: Compare Reconstruction (deep dive) and Great Migration. What is each one, and what is the key difference between them?
+Model: What was Reconstruction? The post-Civil War period (1865-77) to rebuild the South and grant rights to freed people. What was the Great Migration? The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: American Civil War (deep dive) ; Reconstruction (deep dive) ; Great Migration ; Watergate (deep dive)
+Why: American Civil War (deep dive): 1860. Reconstruction (deep dive): 1865. Great Migration: 1916. Watergate (deep dive): 1972.

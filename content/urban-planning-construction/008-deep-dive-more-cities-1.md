@@ -94,3 +94,11 @@ Why: Equity of access. Maintenance.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Zoning, Density, Transit-oriented development, Induced demand).
 Model: What does zoning do? Regulates land use. Why does density matter for transit? More riders per stop make transit viable. What is TOD? Dense mixed-use development near transit.
+
+Type: explain
+Q: Compare Zoning and Density. What is each one, and what is the key difference between them?
+Model: What does zoning do? Regulates land use. Why does density matter for transit? More riders per stop make transit viable.
+
+Type: explain
+Q: Compare Transit-oriented development and Induced demand. What is each one, and what is the key difference between them?
+Model: What is TOD? Dense mixed-use development near transit. What is induced demand? Widening roads attracts more traffic.

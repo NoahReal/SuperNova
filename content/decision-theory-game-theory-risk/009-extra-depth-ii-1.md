@@ -118,3 +118,11 @@ Why: It follows from noisy estimates. Calling it bad luck.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dominant strategy, Mixed strategy, Chicken game, Stag hunt).
 Model: What is a dominant strategy? A strategy that is best regardless of what others do. What is a mixed strategy? Randomizing among actions with set probabilities. What is the game of chicken? A conflict where each prefers the other to back down, but mutual stubbornness is worst.
+
+Type: explain
+Q: Compare Dominant strategy and Mixed strategy. What is each one, and what is the key difference between them?
+Model: What is a dominant strategy? A strategy that is best regardless of what others do. What is a mixed strategy? Randomizing among actions with set probabilities.
+
+Type: explain
+Q: Compare Chicken game and Stag hunt. What is each one, and what is the key difference between them?
+Model: What is the game of chicken? A conflict where each prefers the other to back down, but mutual stubbornness is worst. What does the stag hunt show? Cooperation yields the best result but needs trust.

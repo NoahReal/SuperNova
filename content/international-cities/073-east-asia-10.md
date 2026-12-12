@@ -53,3 +53,7 @@ Why: Ulaanbaatar sits near mountains, in a cold climate and as a national capita
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kaohsiung, Ulaanbaatar).
 Model: Kaohsiung, Taiwan.: A southern port and the Dragon and Tiger Pagodas. Where is Ulaanbaatar, and what is it best known for? Mongolia. The world's coldest capital, near nomadic steppe.
+
+Type: explain
+Q: Compare Kaohsiung and Ulaanbaatar. What is each one, and what is the key difference between them?
+Model: Kaohsiung, Taiwan.: A southern port and the Dragon and Tiger Pagodas. Where is Ulaanbaatar, and what is it best known for? Mongolia. The world's coldest capital, near nomadic steppe.

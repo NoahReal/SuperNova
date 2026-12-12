@@ -118,3 +118,11 @@ Why: Reduces origin load. Stale content issues.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Version control, API, REST, Database indexing).
 Model: What does Git do? It tracks changes to code and supports collaboration. What is an API? A defined way for programs to communicate. What is a REST API? A web interface using HTTP methods on resources.
+
+Type: explain
+Q: Compare Version control and API. What is each one, and what is the key difference between them?
+Model: What does Git do? It tracks changes to code and supports collaboration. What is an API? A defined way for programs to communicate.
+
+Type: explain
+Q: Compare REST and Database indexing. What is each one, and what is the key difference between them?
+Model: What is a REST API? A web interface using HTTP methods on resources. What does an index do? It speeds up lookups at the cost of slower writes and extra storage.

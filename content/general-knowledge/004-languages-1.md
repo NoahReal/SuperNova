@@ -32,40 +32,48 @@ Portuguese: Mostly spoken in Brazil.
 ## Questions
 
 Type: short
-Q: Which language fits this description: Most widely spoken overall, global lingua franca, about a third of its words come from French.
+Q: Most widely spoken overall, global lingua franca, about a third of its words come from French. Which language is this?
 A: English
 Choices: Indonesian ; Sign languages
 
 Type: short
-Q: Which language fits this description: Most native speakers, tonal (four tones), characters, not an alphabet.
+Q: Most native speakers, tonal (four tones), characters, not an alphabet. Which language is this?
 A: Mandarin Chinese
 Choices: English ; Arabic
 
 Type: short
-Q: Which language fits this description: Mutually intelligible with Urdu when spoken, written in Devanagari.
+Q: Mutually intelligible with Urdu when spoken, written in Devanagari. Which language is this?
 A: Hindi
 Choices: Portuguese ; Indonesian
 
 Type: short
-Q: Which language fits this description: Second-most native speakers, Mexico has the most speakers.
+Q: Second-most native speakers, Mexico has the most speakers. Which language is this?
 A: Spanish
 Choices: Gaelic (Scottish) ; Urdu
 
 Type: short
-Q: Which language fits this description: Written right to left, language of the Quran, many dialects.
+Q: Written right to left, language of the Quran, many dialects. Which language is this?
 A: Arabic
 Choices: Cree ; English
 
 Type: short
-Q: Which language fits this description: Bangladesh and West Bengal, Language Movement inspired International Mother Language Day.
+Q: Bangladesh and West Bengal, Language Movement inspired International Mother Language Day. Which language is this?
 A: Bengali
 Choices: Turkish ; Portuguese
 
 Type: short
-Q: Which language fits this description: Mostly spoken in Brazil.
+Q: Mostly spoken in Brazil. Which language is this?
 A: Portuguese
 Choices: Urdu ; Japanese
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (English, Mandarin Chinese, Hindi, Spanish).
 Model: English: Most widely spoken overall, global lingua franca, about a third of its words come from French. Mandarin Chinese: Most native speakers, tonal (four tones), characters, not an alphabet. Hindi: Mutually intelligible with Urdu when spoken, written in Devanagari.
+
+Type: explain
+Q: Compare English and Mandarin Chinese. What is each one, and what is the key difference between them?
+Model: English: Most widely spoken overall, global lingua franca, about a third of its words come from French. Mandarin Chinese: Most native speakers, tonal (four tones), characters, not an alphabet.
+
+Type: explain
+Q: Compare Hindi and Spanish. What is each one, and what is the key difference between them?
+Model: Hindi: Mutually intelligible with Urdu when spoken, written in Devanagari. Spanish: Second-most native speakers, Mexico has the most speakers.

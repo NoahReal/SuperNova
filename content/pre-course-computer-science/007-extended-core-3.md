@@ -119,3 +119,11 @@ Why: It delivers results. Printing instead of returning.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Strings, Boolean, Arrays, Index).
 Model: What is a string? A sequence of characters. What is a boolean? A value that is true or false. What is an array or list? An ordered collection of items.
+
+Type: explain
+Q: Compare Strings and Boolean. What is each one, and what is the key difference between them?
+Model: What is a string? A sequence of characters. What is a boolean? A value that is true or false.
+
+Type: explain
+Q: Compare Arrays and Index. What is each one, and what is the key difference between them?
+Model: What is an array or list? An ordered collection of items. How do array indexes start in most languages? At zero.

@@ -82,3 +82,11 @@ Why: Tenth Amendment reserves powers to states. Overlap causes conflict.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Separation of powers, Checks and balances, Bicameral Congress, Electoral College).
 Model: What are the three branches of US government? Legislative, executive and judicial. Give an example of checks and balances. The president can veto bills but Congress can override with two-thirds. Why does the US have a House and Senate? To balance population-based and state-based representation.
+
+Type: explain
+Q: Compare Separation of powers and Checks and balances. What is each one, and what is the key difference between them?
+Model: What are the three branches of US government? Legislative, executive and judicial. Give an example of checks and balances. The president can veto bills but Congress can override with two-thirds.
+
+Type: explain
+Q: Compare Bicameral Congress and Electoral College. What is each one, and what is the key difference between them?
+Model: Why does the US have a House and Senate? To balance population-based and state-based representation. How does the Electoral College work? States cast electors, and a candidate needs 270 to win.

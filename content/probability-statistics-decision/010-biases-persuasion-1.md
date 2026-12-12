@@ -94,3 +94,11 @@ Why: A strong alternative lets you refuse bad deals. Overestimating your BATNA c
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anchoring, Loss aversion, Confirmation bias, Sunk cost fallacy).
 Model: Why does the first number mentioned in a negotiation matter so much? People adjust insufficiently from an initial reference point. Why does losing 100 hurt more than gaining 100 pleases? People weigh losses roughly twice as much as equivalent gains. What is confirmation bias? Seeking, noticing and remembering evidence that supports existing beliefs.
+
+Type: explain
+Q: Compare Anchoring and Loss aversion. What is each one, and what is the key difference between them?
+Model: Why does the first number mentioned in a negotiation matter so much? People adjust insufficiently from an initial reference point. Why does losing 100 hurt more than gaining 100 pleases? People weigh losses roughly twice as much as equivalent gains.
+
+Type: explain
+Q: Compare Confirmation bias and Sunk cost fallacy. What is each one, and what is the key difference between them?
+Model: What is confirmation bias? Seeking, noticing and remembering evidence that supports existing beliefs. Why do people keep investing in failing projects? They treat past irrecoverable costs as a reason to continue.

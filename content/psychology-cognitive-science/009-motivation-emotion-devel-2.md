@@ -93,3 +93,11 @@ Why: Cue, routine and reward loops reinforce it. Disrupted contexts break habits
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Marshmallow test, Flow, Intrinsic vs extrinsic motivation, Maslow hierarchy).
 Model: What did the marshmallow test claim, and what weakened it? Delay of gratification predicted later success, replications found much of the link vanished after controlling for family background. What is flow? A state of full absorption in a challenging task matched to skill. What is the difference between intrinsic and extrinsic motivation? Intrinsic comes from enjoyment of the activity, extrinsic comes from outside rewards or pressures.
+
+Type: explain
+Q: Compare Marshmallow test and Flow. What is each one, and what is the key difference between them?
+Model: What did the marshmallow test claim, and what weakened it? Delay of gratification predicted later success, replications found much of the link vanished after controlling for family background. What is flow? A state of full absorption in a challenging task matched to skill.
+
+Type: explain
+Q: Compare Intrinsic vs extrinsic motivation and Maslow hierarchy. What is each one, and what is the key difference between them?
+Model: What is the difference between intrinsic and extrinsic motivation? Intrinsic comes from enjoyment of the activity, extrinsic comes from outside rewards or pressures. What does Maslow's hierarchy of needs propose? Needs progress from physiological and safety to belonging, esteem and self-actualization.

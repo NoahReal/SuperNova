@@ -105,3 +105,11 @@ Why: Democracy. Secrecy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (IMINT, Counterintelligence, Five Eyes, CSIS).
 Model: What is IMINT? Intelligence from imagery. What is counterintelligence? Efforts to detect and stop enemy spying. What is Five Eyes? Intelligence alliance of the US, UK, Canada, Australia and New Zealand.
+
+Type: explain
+Q: Compare IMINT and Counterintelligence. What is each one, and what is the key difference between them?
+Model: What is IMINT? Intelligence from imagery. What is counterintelligence? Efforts to detect and stop enemy spying.
+
+Type: explain
+Q: Compare Five Eyes and CSIS. What is each one, and what is the key difference between them?
+Model: What is Five Eyes? Intelligence alliance of the US, UK, Canada, Australia and New Zealand. What is CSIS? Canada's civilian security intelligence agency.

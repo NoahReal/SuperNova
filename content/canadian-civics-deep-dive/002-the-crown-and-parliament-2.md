@@ -117,3 +117,11 @@ Why: Holds government to account in Question Period. Third parties need 12 seats
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Speaker, Cabinet, Responsible government, Confidence vote).
 Model: What does the Speaker of the House do? Presides over debates, enforces rules and is chosen by secret ballot of MPs. What is the cabinet? The PM and ministers who direct government policy. What is responsible government? The cabinet must keep the confidence of the House of Commons to govern.
+
+Type: explain
+Q: Compare Speaker and Cabinet. What is each one, and what is the key difference between them?
+Model: What does the Speaker of the House do? Presides over debates, enforces rules and is chosen by secret ballot of MPs. What is the cabinet? The PM and ministers who direct government policy.
+
+Type: explain
+Q: Compare Responsible government and Confidence vote. What is each one, and what is the key difference between them?
+Model: What is responsible government? The cabinet must keep the confidence of the House of Commons to govern. What happens when a government loses a confidence vote? It resigns or asks for an election.

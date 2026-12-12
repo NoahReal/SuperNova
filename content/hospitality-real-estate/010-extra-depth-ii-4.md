@@ -117,3 +117,11 @@ Why: Housing supply. Support.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Amortization, Down payment, CMHC, Stress test).
 Model: What is amortization? Paying a loan down via scheduled payments. Why does a down payment matter? It reduces loan size and risk. What does CMHC do? Provides mortgage insurance and housing research in Canada.
+
+Type: explain
+Q: Compare Amortization and Down payment. What is each one, and what is the key difference between them?
+Model: What is amortization? Paying a loan down via scheduled payments. Why does a down payment matter? It reduces loan size and risk.
+
+Type: explain
+Q: Compare CMHC and Stress test. What is each one, and what is the key difference between them?
+Model: What does CMHC do? Provides mortgage insurance and housing research in Canada. What is the mortgage stress test? Qualifying at a higher rate than the offered one.

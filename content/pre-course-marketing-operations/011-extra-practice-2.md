@@ -107,3 +107,11 @@ Why: Strong brands command price and loyalty. Treating a logo as the brand.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Value-based pricing, Distribution channels, Promotion mix, AIDA).
 Model: What does value-based pricing use as its starting point? The customer's perceived value rather than cost. What does a distribution channel do? Moves products from producer to consumer through intermediaries. What are the elements of the promotion mix? Advertising, sales promotion, personal selling, public relations and direct marketing.
+
+Type: explain
+Q: Compare Value-based pricing and Distribution channels. What is each one, and what is the key difference between them?
+Model: What does value-based pricing use as its starting point? The customer's perceived value rather than cost. What does a distribution channel do? Moves products from producer to consumer through intermediaries.
+
+Type: explain
+Q: Compare Promotion mix and AIDA. What is each one, and what is the key difference between them?
+Model: What are the elements of the promotion mix? Advertising, sales promotion, personal selling, public relations and direct marketing. What does the AIDA model describe? Attention, interest, desire and action stages of persuasion.

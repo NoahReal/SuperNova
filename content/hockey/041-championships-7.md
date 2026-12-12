@@ -39,42 +39,42 @@ Stanley Cup (NHL) 2017-18: Conn Smythe (playoff MVP): Alex Ovechkin.
 ## Questions
 
 Type: short
-Q: Which championship fits this description: Conn Smythe (playoff MVP): Henrik Zetterberg
+Q: Conn Smythe (playoff MVP): Henrik Zetterberg. Which championship is this?
 A: Stanley Cup (NHL) 2007-08
 Choices: Olympic hockey (men) 1992 ; Memorial Cup (CHL) 2024
 
 Type: short
-Q: Which championship fits this description: Conn Smythe (playoff MVP): Evgeni Malkin
+Q: Conn Smythe (playoff MVP): Evgeni Malkin. Which championship is this?
 A: Stanley Cup (NHL) 2008-09
 Choices: Montreal Canadiens ; Stanley Cup (NHL) 1959-60
 
 Type: short
-Q: Which championship fits this description: Conn Smythe (playoff MVP): Jonathan Toews
+Q: Conn Smythe (playoff MVP): Jonathan Toews. Which championship is this?
 A: Stanley Cup (NHL) 2009-10
 Choices: Stanley Cup (NHL) 1995-96 ; Memorial Cup (CHL) 2018
 
 Type: short
-Q: Which championship fits this description: Conn Smythe (playoff MVP): Tim Thomas
+Q: Conn Smythe (playoff MVP): Tim Thomas. Which championship is this?
 A: Stanley Cup (NHL) 2010-11
 Choices: Stanley Cup (NHL) 1977-78 ; Soviet Union
 
 Type: short
-Q: Which championship fits this description: Conn Smythe (playoff MVP): Jonathan Quick
+Q: Conn Smythe (playoff MVP): Jonathan Quick. Which championship is this?
 A: Stanley Cup (NHL) 2011-12
 Choices: Hart Trophy (NHL MVP) 2014-15 ; Stanley Cup (NHL) 2025-26
 
 Type: short
-Q: Which championship fits this description: Conn Smythe (playoff MVP): Patrick Kane
+Q: Conn Smythe (playoff MVP): Patrick Kane. Which championship is this?
 A: Stanley Cup (NHL) 2012-13
 Choices: Stanley Cup (NHL) 1964-65 ; Stanley Cup (NHL) 1993-94
 
 Type: short
-Q: Which championship fits this description: Conn Smythe (playoff MVP): Justin Williams
+Q: Conn Smythe (playoff MVP): Justin Williams. Which championship is this?
 A: Stanley Cup (NHL) 2013-14
 Choices: Hart Trophy (NHL MVP) 2014-15 ; Stanley Cup (NHL) 1980-81
 
 Type: short
-Q: Which championship fits this description: Conn Smythe (playoff MVP): Duncan Keith
+Q: Conn Smythe (playoff MVP): Duncan Keith. Which championship is this?
 A: Stanley Cup (NHL) 2014-15
 Choices: Stanley Cup (NHL) 1997-98 ; Hart Trophy (NHL MVP) 2011-12
 
@@ -91,3 +91,16 @@ Choices: Olympic hockey (men) 2002 ; World Junior Championship (U20) 2025
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 2007-08, Stanley Cup (NHL) 2008-09, Stanley Cup (NHL) 2009-10, Stanley Cup (NHL) 2010-11).
 Model: Stanley Cup (NHL) 2007-08: Conn Smythe (playoff MVP): Henrik Zetterberg. Stanley Cup (NHL) 2008-09: Conn Smythe (playoff MVP): Evgeni Malkin. Stanley Cup (NHL) 2009-10: Conn Smythe (playoff MVP): Jonathan Toews.
+
+Type: explain
+Q: Compare Stanley Cup (NHL) 2007-08 and Stanley Cup (NHL) 2008-09. What is each one, and what is the key difference between them?
+Model: Stanley Cup (NHL) 2007-08: Conn Smythe (playoff MVP): Henrik Zetterberg. Stanley Cup (NHL) 2008-09: Conn Smythe (playoff MVP): Evgeni Malkin.
+
+Type: explain
+Q: Compare Stanley Cup (NHL) 2009-10 and Stanley Cup (NHL) 2010-11. What is each one, and what is the key difference between them?
+Model: Stanley Cup (NHL) 2009-10: Conn Smythe (playoff MVP): Jonathan Toews. Stanley Cup (NHL) 2010-11: Conn Smythe (playoff MVP): Tim Thomas.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Stanley Cup (NHL) 2007-08 ; Stanley Cup (NHL) 2008-09 ; Stanley Cup (NHL) 2009-10 ; Stanley Cup (NHL) 2010-11 ; Stanley Cup (NHL) 2011-12
+Why: Stanley Cup (NHL) 2007-08: 2007. Stanley Cup (NHL) 2008-09: 2008. Stanley Cup (NHL) 2009-10: 2009. Stanley Cup (NHL) 2010-11: 2010. Stanley Cup (NHL) 2011-12: 2011.

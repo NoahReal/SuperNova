@@ -33,45 +33,53 @@ Washington: Pacific Northwest state with Seattle, Microsoft and Amazon. Capital 
 ## Questions
 
 Type: short
-Q: Which countries & region fits this description: Southern state where the Civil War began at Fort Sumter. Capital is Columbia.
+Q: Southern state where the Civil War began at Fort Sumter. Capital is Columbia. Which country or region is this?
 A: South Carolina
 Choices: Colorado ; Costa Rica
 
 Type: short
-Q: Which countries & region fits this description: Home of Mount Rushmore. Capital is Pierre.
+Q: Home of Mount Rushmore. Capital is Pierre. Which country or region is this?
 A: South Dakota
 Choices: Guatemala ; Texas
 
 Type: short
-Q: Which countries & region fits this description: Music state with Nashville (country) and Memphis (blues, Elvis). Capital is Nashville.
+Q: Music state with Nashville (country) and Memphis (blues, Elvis). Capital is Nashville. Which country or region is this?
 A: Tennessee
 Choices: Arctic Archipelago ; New York
 
 Type: short
-Q: Which countries & region fits this description: Second-largest and second-most-populous state, with Houston, Dallas and Austin. Capital is Austin.
+Q: Second-largest and second-most-populous state, with Houston, Dallas and Austin. Capital is Austin. Which country or region is this?
 A: Texas
 Choices: Georgia ; Louisiana
 
 Type: short
-Q: Which countries & region fits this description: Mountain state with five national parks and a large Mormon population. Capital is Salt Lake City.
+Q: Mountain state with five national parks and a large Mormon population. Capital is Salt Lake City. Which country or region is this?
 A: Utah
 Choices: Canadian Shield ; Quebec
 
 Type: short
-Q: Which countries & region fits this description: Rural New England state known for maple syrup. Capital is Montpelier.
+Q: Rural New England state known for maple syrup. Capital is Montpelier. Which country or region is this?
 A: Vermont
 Choices: Minnesota ; Illinois
 
 Type: short
-Q: Which countries & region fits this description: Historic state where many founding fathers were born. Capital is Richmond.
+Q: Historic state where many founding fathers were born. Capital is Richmond. Which country or region is this?
 A: Virginia
 Choices: South Dakota ; Colorado
 
 Type: short
-Q: Which countries & region fits this description: Pacific Northwest state with Seattle, Microsoft and Amazon. Capital is Olympia.
+Q: Pacific Northwest state with Seattle, Microsoft and Amazon. Capital is Olympia. Which country or region is this?
 A: Washington
 Choices: Massachusetts ; South Carolina
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (South Carolina, South Dakota, Tennessee, Texas).
 Model: South Carolina: Southern state where the Civil War began at Fort Sumter. Capital is Columbia. South Dakota: Home of Mount Rushmore. Capital is Pierre. Tennessee: Music state with Nashville (country) and Memphis (blues, Elvis). Capital is Nashville.
+
+Type: explain
+Q: Compare South Carolina and South Dakota. What is each one, and what is the key difference between them?
+Model: South Carolina: Southern state where the Civil War began at Fort Sumter. Capital is Columbia. South Dakota: Home of Mount Rushmore. Capital is Pierre.
+
+Type: explain
+Q: Compare Tennessee and Texas. What is each one, and what is the key difference between them?
+Model: Tennessee: Music state with Nashville (country) and Memphis (blues, Elvis). Capital is Nashville. Texas: Second-largest and second-most-populous state, with Houston, Dallas and Austin. Capital is Austin.

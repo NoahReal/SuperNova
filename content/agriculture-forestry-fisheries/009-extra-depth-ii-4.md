@@ -105,3 +105,11 @@ Why: It is the largest land biome. Tropics.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Supply management, Commodity prices, Forestry, Clearcutting).
 Model: What does supply management do in Canada? Controls production of dairy and poultry to stabilize prices. Why are crop prices volatile? Weather and demand shocks with inelastic supply. What is sustainable forestry? Harvesting so forests regrow and stay healthy.
+
+Type: explain
+Q: Compare Supply management and Commodity prices. What is each one, and what is the key difference between them?
+Model: What does supply management do in Canada? Controls production of dairy and poultry to stabilize prices. Why are crop prices volatile? Weather and demand shocks with inelastic supply.
+
+Type: explain
+Q: Compare Forestry and Clearcutting. What is each one, and what is the key difference between them?
+Model: What is sustainable forestry? Harvesting so forests regrow and stay healthy. What is clearcutting? Removing all trees in an area.

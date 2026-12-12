@@ -118,3 +118,11 @@ Why: Methionine. UAA.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (DNA, Base pairing, RNA, Central dogma).
 Model: What does DNA store? Genetic instructions. Which bases pair in DNA? A with T and C with G. How does RNA differ from DNA? Single-stranded with uracil and ribose.
+
+Type: explain
+Q: Compare DNA and Base pairing. What is each one, and what is the key difference between them?
+Model: What does DNA store? Genetic instructions. Which bases pair in DNA? A with T and C with G.
+
+Type: explain
+Q: Compare RNA and Central dogma. What is each one, and what is the key difference between them?
+Model: How does RNA differ from DNA? Single-stranded with uracil and ribose. What is the central dogma? DNA to RNA to protein.

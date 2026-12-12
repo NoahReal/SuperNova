@@ -74,3 +74,11 @@ Choices: The Exodus ; The Passion and Resurrection
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Creation in Genesis, The Fall, Noah's Ark, Tower of Babel).
 Model: Which story is this: God creates the world in six days and rests on the seventh, Adam and Eve in Eden. Creation in Genesis. Which story is this: Adam and Eve eat the forbidden fruit and are expelled from Eden. The Fall. Which story is this: God floods the earth, Noah saves his family and the animals, the rainbow covenant. Noah's Ark.
+
+Type: explain
+Q: Compare Creation in Genesis and The Fall. What is each one, and what is the key difference between them?
+Model: Which story is this: God creates the world in six days and rests on the seventh, Adam and Eve in Eden. Creation in Genesis. Which story is this: Adam and Eve eat the forbidden fruit and are expelled from Eden. The Fall.
+
+Type: explain
+Q: Compare Noah's Ark and Tower of Babel. What is each one, and what is the key difference between them?
+Model: Which story is this: God floods the earth, Noah saves his family and the animals, the rainbow covenant. Noah's Ark. Which story is this: Humans build a tower to heaven, God confuses their languages. Tower of Babel.

@@ -117,3 +117,11 @@ Why: Value innovation makes rivals irrelevant. Success attracts copycats.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Financial statements, Working capital, Goodwill (deep dive), Moral hazard).
 Model: What does a balance sheet show? Assets, liabilities and equity at a moment in time. What is working capital? Current assets minus current liabilities, showing short-term liquidity. What is goodwill in accounting? The premium paid over fair value of assets in an acquisition.
+
+Type: explain
+Q: Compare Financial statements and Working capital. What is each one, and what is the key difference between them?
+Model: What does a balance sheet show? Assets, liabilities and equity at a moment in time. What is working capital? Current assets minus current liabilities, showing short-term liquidity.
+
+Type: explain
+Q: Compare Goodwill (deep dive) and Moral hazard. What is each one, and what is the key difference between them?
+Model: What is goodwill in accounting? The premium paid over fair value of assets in an acquisition. What is moral hazard? Taking more risk because someone else bears the cost.

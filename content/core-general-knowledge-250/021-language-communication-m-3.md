@@ -68,3 +68,11 @@ Choices: Files and photos can contain hidden details (timestamps, locations, edi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cultural humility, Idioms vs. literal meaning, Grammar basics (subject, verb, object), Active vs. passive voice).
 Model: Explain: Cultural humility. Assuming your norms aren't universal and asking curious questions rather than stereotyping. Explain: Idioms vs. literal meaning. Phrases like "bite the bullet" or "break the ice" carry figurative meanings that trip up literal translators. Explain: Grammar basics (subject, verb, object). Knowing how clauses fit together helps you spot run-on sentences and unclear modifiers.
+
+Type: explain
+Q: Compare Cultural humility and Idioms vs. literal meaning. What is each one, and what is the key difference between them?
+Model: Explain: Cultural humility. Assuming your norms aren't universal and asking curious questions rather than stereotyping. Explain: Idioms vs. literal meaning. Phrases like "bite the bullet" or "break the ice" carry figurative meanings that trip up literal translators.
+
+Type: explain
+Q: Compare Grammar basics (subject, verb, object) and Active vs. passive voice. What is each one, and what is the key difference between them?
+Model: Explain: Grammar basics (subject, verb, object). Knowing how clauses fit together helps you spot run-on sentences and unclear modifiers. Explain: Active vs. passive voice. Active puts the doer first ("The team shipped the update"), passive emphasizes the receiver ("The update was shipped").

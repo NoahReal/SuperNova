@@ -81,3 +81,11 @@ Why: Birthday paradox makes them likelier than expected. Good hashes make them r
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Graph coloring, Bipartite graph, BFS vs DFS, Network flow).
 Model: What does the four color theorem state? Any planar map can be colored with four colors so neighbors differ. What is a bipartite graph? A graph whose vertices split into two sets with edges only between sets. How does BFS differ from DFS? BFS explores level by level, DFS goes deep before backtracking.
+
+Type: explain
+Q: Compare Graph coloring and Bipartite graph. What is each one, and what is the key difference between them?
+Model: What does the four color theorem state? Any planar map can be colored with four colors so neighbors differ. What is a bipartite graph? A graph whose vertices split into two sets with edges only between sets.
+
+Type: explain
+Q: Compare BFS vs DFS and Network flow. What is each one, and what is the key difference between them?
+Model: How does BFS differ from DFS? BFS explores level by level, DFS goes deep before backtracking. What does max-flow min-cut say? The maximum flow equals the capacity of the minimum cut.

@@ -119,3 +119,11 @@ Why: Genes influence traits. Equating it with chromosome.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fermentation, Light reactions, Calvin cycle, DNA structure).
 Model: What is fermentation? Making ATP without oxygen. What do the light reactions of photosynthesis produce? ATP, NADPH and oxygen. What does the Calvin cycle do? Builds sugar from carbon dioxide.
+
+Type: explain
+Q: Compare Fermentation and Light reactions. What is each one, and what is the key difference between them?
+Model: What is fermentation? Making ATP without oxygen. What do the light reactions of photosynthesis produce? ATP, NADPH and oxygen.
+
+Type: explain
+Q: Compare Calvin cycle and DNA structure. What is each one, and what is the key difference between them?
+Model: What does the Calvin cycle do? Builds sugar from carbon dioxide. How is DNA structured? A double helix of two strands with paired bases.

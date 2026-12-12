@@ -105,3 +105,11 @@ Why: Wagner's leitmotif idea is borrowed. Overbearing music tells viewers how to
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Musical notation, Ballet, Musical theatre, Sculpture techniques).
 Model: What does a time signature tell you? How many beats per measure and which note gets a beat. What is ballet? A formal dance form from Renaissance courts, codified in France, with positions and pointe work. How did musicals evolve? From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943.
+
+Type: explain
+Q: Compare Musical notation and Ballet. What is each one, and what is the key difference between them?
+Model: What does a time signature tell you? How many beats per measure and which note gets a beat. What is ballet? A formal dance form from Renaissance courts, codified in France, with positions and pointe work.
+
+Type: explain
+Q: Compare Musical theatre and Sculpture techniques. What is each one, and what is the key difference between them?
+Model: How did musicals evolve? From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943. How does lost-wax casting work? A wax model is coated in mold, melted out and replaced by molten metal.

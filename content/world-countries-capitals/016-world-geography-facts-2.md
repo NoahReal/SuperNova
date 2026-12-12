@@ -33,45 +33,53 @@ Longest river: About 6,650 km; some measurements make the Amazon slightly longer
 ## Questions
 
 Type: short
-Q: Which world geography fact fits this description: Africa, Antarctica, Asia, Australia/Oceania, Europe, North America, South America.
+Q: Africa, Antarctica, Asia, Australia/Oceania, Europe, North America, South America. Which world geography fact is this?
 A: Number of continents
 Choices: Largest archipelago country ; Largest island
 
 Type: short
-Q: Which world geography fact fits this description: Pacific (largest and deepest), Atlantic, Indian, Southern, Arctic (smallest).
+Q: Pacific (largest and deepest), Atlantic, Indian, Southern, Arctic (smallest). Which world geography fact is this?
 A: Number of oceans
 Choices: Second-highest mountain ; Largest lake
 
 Type: short
-Q: Which world geography fact fits this description: 8,849 m above sea level.
+Q: 8,849 m above sea level. Which world geography fact is this?
 A: Highest mountain
 Choices: Largest continent ; Highest waterfall
 
 Type: short
-Q: Which world geography fact fits this description: 8,611 m, much harder and deadlier to climb than Everest.
+Q: 8,611 m, much harder and deadlier to climb than Everest. Which world geography fact is this?
 A: Second-highest mountain
 Choices: Largest continent ; Country in the most time zones
 
 Type: short
-Q: Which world geography fact fits this description: Climbing all seven is a famous mountaineering challenge.
+Q: Climbing all seven is a famous mountaineering challenge. Which world geography fact is this?
 A: Highest peaks by continent (Seven Summits)
 Choices: Longest mountain range ; Lowest point on land
 
 Type: short
-Q: Which world geography fact fits this description: About 10,935 m below sea level in the western Pacific.
+Q: About 10,935 m below sea level in the western Pacific. Which world geography fact is this?
 A: Deepest point in the ocean
 Choices: Largest hot desert ; Largest river by volume
 
 Type: short
-Q: Which world geography fact fits this description: About 430 m below sea level.
+Q: About 430 m below sea level. Which world geography fact is this?
 A: Lowest point on land
 Choices: Second-highest mountain ; Least populous country
 
 Type: short
-Q: Which world geography fact fits this description: About 6,650 km, some measurements make the Amazon slightly longer.
+Q: About 6,650 km, some measurements make the Amazon slightly longer. Which world geography fact is this?
 A: Longest river
 Choices: Number of continents ; Longest international border
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Number of continents, Number of oceans, Highest mountain, Second-highest mountain).
 Model: Number of continents: Africa, Antarctica, Asia, Australia/Oceania, Europe, North America, South America. Number of oceans: Pacific (largest and deepest), Atlantic, Indian, Southern, Arctic (smallest). Highest mountain: 8,849 m above sea level.
+
+Type: explain
+Q: Compare Number of continents and Number of oceans. What is each one, and what is the key difference between them?
+Model: Number of continents: Africa, Antarctica, Asia, Australia/Oceania, Europe, North America, South America. Number of oceans: Pacific (largest and deepest), Atlantic, Indian, Southern, Arctic (smallest).
+
+Type: explain
+Q: Compare Highest mountain and Second-highest mountain. What is each one, and what is the key difference between them?
+Model: Highest mountain: 8,849 m above sea level. Second-highest mountain: 8,611 m, much harder and deadlier to climb than Everest.

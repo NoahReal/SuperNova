@@ -94,3 +94,11 @@ Why: Commitment and credibility matter. Brinkmanship risks disaster.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prisoner's dilemma, Nash equilibrium, Dominant strategy, Zero-sum game).
 Model: What is the prisoner's dilemma? Each player's best choice is to defect, though mutual cooperation gives a better outcome. What is a Nash equilibrium? A set of strategies where no player gains by changing alone. What is a dominant strategy? One that is best regardless of what opponents do.
+
+Type: explain
+Q: Compare Prisoner's dilemma and Nash equilibrium. What is each one, and what is the key difference between them?
+Model: What is the prisoner's dilemma? Each player's best choice is to defect, though mutual cooperation gives a better outcome. What is a Nash equilibrium? A set of strategies where no player gains by changing alone.
+
+Type: explain
+Q: Compare Dominant strategy and Zero-sum game. What is each one, and what is the key difference between them?
+Model: What is a dominant strategy? One that is best regardless of what opponents do. What is a zero-sum game? One where gains for one player equal losses for others.

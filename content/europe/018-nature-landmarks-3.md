@@ -45,55 +45,63 @@ Lake Como: Famous Italian lake at the foot of the Alps.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Narrow strait connecting the Mediterranean and Atlantic.
+Q: Narrow strait connecting the Mediterranean and Atlantic. Which natural wonder or landmark is this?
 A: Strait of Gibraltar
 Choices: Wallonia ; Alps
 
 Type: short
-Q: Which nature & landmark fits this description: Strait through Istanbul linking the Black Sea to the Mediterranean.
+Q: Strait through Istanbul linking the Black Sea to the Mediterranean. Which natural wonder or landmark is this?
 A: Bosphorus
 Choices: Baltic states ; Seine
 
 Type: short
-Q: Which nature & landmark fits this description: Southwestern peninsula of Spain and Portugal.
+Q: Southwestern peninsula of Spain and Portugal. Which natural wonder or landmark is this?
 A: Iberian Peninsula
 Choices: Crimea ; Jungfrau-Aletsch
 
 Type: short
-Q: Which nature & landmark fits this description: Boot-shaped peninsula.
+Q: Boot-shaped peninsula. Which natural wonder or landmark is this?
 A: Italian Peninsula
 Choices: European Union ; Ben Nevis
 
 Type: short
-Q: Which nature & landmark fits this description: Southeastern peninsula, see Balkans.
+Q: Southeastern peninsula, see Balkans. Which natural wonder or landmark is this?
 A: Balkan Peninsula
 Choices: Steppe ; Corsica
 
 Type: short
-Q: Which nature & landmark fits this description: Large Italian island with beaches.
+Q: Large Italian island with beaches. Which natural wonder or landmark is this?
 A: Sardinia
 Choices: Balearic Islands ; Lake Ladoga
 
 Type: short
-Q: Which nature & landmark fits this description: French Mediterranean island, Napoleon's birthplace.
+Q: French Mediterranean island, Napoleon's birthplace. Which natural wonder or landmark is this?
 A: Corsica
 Choices: Volga ; Svalbard
 
 Type: short
-Q: Which nature & landmark fits this description: Largest Greek island, home of the Minoan civilization.
+Q: Largest Greek island, home of the Minoan civilization. Which natural wonder or landmark is this?
 A: Crete
 Choices: Mount Vesuvius ; Ionian Sea
 
 Type: short
-Q: Which nature & landmark fits this description: Deep glacier-carved inlets along Norway's coast.
+Q: Deep glacier-carved inlets along Norway's coast. Which natural wonder or landmark is this?
 A: Norwegian fjords
 Choices: Po Valley ; Benelux
 
 Type: short
-Q: Which nature & landmark fits this description: Large Alpine lake shared by Switzerland and France.
+Q: Large Alpine lake shared by Switzerland and France. Which natural wonder or landmark is this?
 A: Lake Geneva
 Choices: Orkney and Shetland ; Leaning Tower of Pisa
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Strait of Gibraltar, Bosphorus, Iberian Peninsula, Scandinavian Peninsula).
 Model: Strait of Gibraltar: Narrow strait connecting the Mediterranean and Atlantic. Bosphorus: Strait through Istanbul linking the Black Sea to the Mediterranean. Iberian Peninsula: Southwestern peninsula of Spain and Portugal.
+
+Type: explain
+Q: Compare Strait of Gibraltar and Bosphorus. What is each one, and what is the key difference between them?
+Model: Strait of Gibraltar: Narrow strait connecting the Mediterranean and Atlantic. Bosphorus: Strait through Istanbul linking the Black Sea to the Mediterranean.
+
+Type: explain
+Q: Compare Iberian Peninsula and Scandinavian Peninsula. What is each one, and what is the key difference between them?
+Model: Iberian Peninsula: Southwestern peninsula of Spain and Portugal. Scandinavian Peninsula: Large northern peninsula.

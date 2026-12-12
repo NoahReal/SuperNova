@@ -105,3 +105,11 @@ Why: Example: To whom did you speak? Whom sounds formal, many speakers drop it i
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Farther vs further, Historic vs historical, Practice vs practise, Then vs than).
 Model: When is farther used rather than further? Farther for physical distance, further for degree or extra. What is the difference between historic and historical? Historic means important in history, historical means related to the past. In British English, which is the verb: practice or practise? Practise.
+
+Type: explain
+Q: Compare Farther vs further and Historic vs historical. What is each one, and what is the key difference between them?
+Model: When is farther used rather than further? Farther for physical distance, further for degree or extra. What is the difference between historic and historical? Historic means important in history, historical means related to the past.
+
+Type: explain
+Q: Compare Practice vs practise and Then vs than. What is each one, and what is the key difference between them?
+Model: In British English, which is the verb: practice or practise? Practise. When do you use than instead of then? Than for comparisons, then for time or sequence.

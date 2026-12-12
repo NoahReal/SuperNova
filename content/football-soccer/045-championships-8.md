@@ -78,17 +78,17 @@ A: Seattle Sounders
 Choices: Ballon d'Or (men) 2004 ; Africa Cup of Nations (AFCON) 2010
 
 Type: short
-Q: Which championship fits this description: Atlanta United
+Q: Atlanta United. Which championship is this?
 A: MLS Cup 2018
 Choices: Barcelona ; Mexico
 
 Type: short
-Q: Which championship fits this description: New York City FC
+Q: New York City FC. Which championship is this?
 A: MLS Cup 2021
 Choices: Ballon d'Or (men) 1982 ; Bundesliga (Germany) 2006-07
 
 Type: short
-Q: Which championship fits this description: LA Galaxy
+Q: LA Galaxy. Which championship is this?
 A: MLS Cup 2024
 Choices: Africa Cup of Nations (AFCON) 2015 ; FIFA World Cup 1950
 
@@ -125,3 +125,16 @@ Choices: UEFA European Championship (Euros) 2016 ; Porto
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (MLS Cup 2016, MLS Cup 2017, MLS Cup 2018, MLS Cup 2019).
 Model: Who was the winner of MLS Cup 2016? Seattle Sounders. MLS Cup 2017: Toronto's treble season. MLS Cup 2018: Atlanta United.
+
+Type: explain
+Q: Compare MLS Cup 2016 and MLS Cup 2017. What is each one, and what is the key difference between them?
+Model: Who was the winner of MLS Cup 2016? Seattle Sounders. MLS Cup 2017: Toronto's treble season.
+
+Type: explain
+Q: Compare MLS Cup 2018 and MLS Cup 2019. What is each one, and what is the key difference between them?
+Model: MLS Cup 2018: Atlanta United. Who was the winner of MLS Cup 2019? Seattle Sounders.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: MLS Cup 2016 ; MLS Cup 2017 ; MLS Cup 2018 ; MLS Cup 2019 ; MLS Cup 2020
+Why: MLS Cup 2016: 2016. MLS Cup 2017: 2017. MLS Cup 2018: 2018. MLS Cup 2019: 2019. MLS Cup 2020: 2020.

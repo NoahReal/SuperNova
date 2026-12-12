@@ -106,3 +106,11 @@ Why: The relationship is covering to the body part covered. Picking shoe, which 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Opposites, Home, Tool and action, Part and whole).
 Model: Hot is to cold as up is to ? Down. Bird is to nest as bee is to ? Hive. Pen is to write as knife is to ? Cut.
+
+Type: explain
+Q: Compare Opposites and Home. What is each one, and what is the key difference between them?
+Model: Hot is to cold as up is to ? Down. Bird is to nest as bee is to ? Hive.
+
+Type: explain
+Q: Compare Tool and action and Part and whole. What is each one, and what is the key difference between them?
+Model: Pen is to write as knife is to ? Cut. Finger is to hand as toe is to ? Foot.

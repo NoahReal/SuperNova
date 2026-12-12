@@ -117,3 +117,11 @@ Why: Control e5 with the f-pawn. Unusual so opponents are out of book. Weakens t
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (King's Indian Defence, Grünfeld Defence, Dutch Defence (Leningrad), London System).
 Model: What are the first five moves of the King's Indian Defence and what is the main idea? 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Nf3 O-O. What are the first five moves of the Grünfeld Defence and what is the main idea? 1.d4 Nf6 2.c4 g6 3.Nc3 d5 4.cxd5 Nxd5 5.e4 Nxc3. What are the first five moves of the Dutch Defence (Leningrad) and what is the main idea? 1.d4 f5 2.g3 Nf6 3.Bg2 g6 4.Nf3 Bg7 5.O-O O-O.
+
+Type: explain
+Q: Compare King's Indian Defence and Grünfeld Defence. What is each one, and what is the key difference between them?
+Model: What are the first five moves of the King's Indian Defence and what is the main idea? 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Nf3 O-O. What are the first five moves of the Grünfeld Defence and what is the main idea? 1.d4 Nf6 2.c4 g6 3.Nc3 d5 4.cxd5 Nxd5 5.e4 Nxc3.
+
+Type: explain
+Q: Compare Dutch Defence (Leningrad) and London System. What is each one, and what is the key difference between them?
+Model: What are the first five moves of the Dutch Defence (Leningrad) and what is the main idea? 1.d4 f5 2.g3 Nf6 3.Bg2 g6 4.Nf3 Bg7 5.O-O O-O. What are the first five moves of the London System and what is the main idea? 1.d4 d5 2.Bf4 Nf6 3.e3 c5 4.c3 Nc6 5.Nd2 e6.

@@ -69,3 +69,11 @@ Why: Example: Paris, which I love, is crowded. Use which, not that.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fronting, Articles, Ellipsis, Non-defining clause).
 Model: What does fronting do? Moves an element to the front for emphasis: Some things I will never forget. When do you omit the article with abstract nouns? When speaking in general: Life is short. What is grammatical ellipsis? Omitting repeated words: She can sing and I can dance becomes She can sing and I dance.
+
+Type: explain
+Q: Compare Fronting and Articles. What is each one, and what is the key difference between them?
+Model: What does fronting do? Moves an element to the front for emphasis: Some things I will never forget. When do you omit the article with abstract nouns? When speaking in general: Life is short.
+
+Type: explain
+Q: Compare Ellipsis and Non-defining clause. What is each one, and what is the key difference between them?
+Model: What is grammatical ellipsis? Omitting repeated words: She can sing and I can dance becomes She can sing and I dance. What is a non-defining relative clause? One that adds extra information, set off with commas: My brother, who lives abroad, is visiting.

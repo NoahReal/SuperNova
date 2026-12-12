@@ -97,3 +97,11 @@ Why: Zanzibar City sits on an island, on a coast, with a historic old town and i
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Entebbe, Kigali, Dar es Salaam, Zanzibar City).
 Model: Where is Entebbe, and what is it best known for? Uganda. An airport city on Lake Victoria. Where is Kigali, and what is it best known for? Rwanda. One of Africa's cleanest cities, in the hills. Where is Dar es Salaam, and what is it best known for? Tanzania. Tanzania's largest city and port.
+
+Type: explain
+Q: Compare Entebbe and Kigali. What is each one, and what is the key difference between them?
+Model: Where is Entebbe, and what is it best known for? Uganda. An airport city on Lake Victoria. Where is Kigali, and what is it best known for? Rwanda. One of Africa's cleanest cities, in the hills.
+
+Type: explain
+Q: Compare Dar es Salaam and Zanzibar City. What is each one, and what is the key difference between them?
+Model: Where is Dar es Salaam, and what is it best known for? Tanzania. Tanzania's largest city and port. Where is Zanzibar City, and what is it best known for? Tanzania. Stone Town's spice trade and Swahili heritage.

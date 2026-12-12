@@ -106,3 +106,11 @@ Why: It was used widely in WWII. Effectiveness was disputed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Forward operating bases, Logistics tail, Pipelines and fuel, Rail in war).
 Model: What is a forward operating base? A small base close to the front for supply and operations. What does a long logistics tail mean? A large share of personnel and equipment is needed to support combat forces. Why is fuel the biggest bulk load in modern war? Vehicles, aircraft and generators consume vast amounts.
+
+Type: explain
+Q: Compare Forward operating bases and Logistics tail. What is each one, and what is the key difference between them?
+Model: What is a forward operating base? A small base close to the front for supply and operations. What does a long logistics tail mean? A large share of personnel and equipment is needed to support combat forces.
+
+Type: explain
+Q: Compare Pipelines and fuel and Rail in war. What is each one, and what is the key difference between them?
+Model: Why is fuel the biggest bulk load in modern war? Vehicles, aircraft and generators consume vast amounts. Why were railways crucial in the World Wars? They moved troops and supplies far faster than horses.

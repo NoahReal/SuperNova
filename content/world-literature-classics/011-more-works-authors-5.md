@@ -117,3 +117,11 @@ Why: It is a pillar of African literature. Crediting Ngugi.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hemingway, Fitzgerald, Faulkner, Steinbeck).
 Model: What style is Hemingway known for? Spare, direct prose. What is The Great Gatsby about? Jay Gatsby's pursuit of wealth and love in the 1920s. What is Faulkner known for? Southern novels like The Sound and the Fury.
+
+Type: explain
+Q: Compare Hemingway and Fitzgerald. What is each one, and what is the key difference between them?
+Model: What style is Hemingway known for? Spare, direct prose. What is The Great Gatsby about? Jay Gatsby's pursuit of wealth and love in the 1920s.
+
+Type: explain
+Q: Compare Faulkner and Steinbeck. What is each one, and what is the key difference between them?
+Model: What is Faulkner known for? Southern novels like The Sound and the Fury. What is The Grapes of Wrath? A novel of a family displaced during the Depression.

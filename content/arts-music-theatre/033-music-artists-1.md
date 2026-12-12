@@ -32,45 +32,53 @@ Chuck Berry: Rock's guitar architect; "Johnny B. Goode.".
 ## Questions
 
 Type: short
-Q: Which music artist fits this description: Trumpet genius who shaped jazz, "What a Wonderful World."
+Q: Trumpet genius who shaped jazz, "What a Wonderful World." Which music artist is this?
 A: Louis Armstrong
 Choices: Lady Gaga ; Madonna
 
 Type: short
-Q: Which music artist fits this description: Greatest jazz composer and bandleader.
+Q: Greatest jazz composer and bandleader. Which music artist is this?
 A: Duke Ellington
 Choices: Shania Twain ; ABBA
 
 Type: short
-Q: Which music artist fits this description: Iconic jazz voice, "Strange Fruit."
+Q: Iconic jazz voice, "Strange Fruit." Which music artist is this?
 A: Billie Holiday
 Choices: Duke Ellington ; Nirvana
 
 Type: short
-Q: Which music artist fits this description: "Ol' Blue Eyes", "My Way", "Fly Me to the Moon."
+Q: "Ol' Blue Eyes", "My Way", "Fly Me to the Moon." Which music artist is this?
 A: Frank Sinatra
 Choices: Eminem ; Tupac Shakur
 
 Type: short
-Q: Which music artist fits this description: Kind of Blue, the best-selling jazz album.
+Q: Kind of Blue, the best-selling jazz album. Which music artist is this?
 A: Miles Davis
 Choices: ABBA ; Lady Gaga
 
 Type: short
-Q: Which music artist fits this description: Montreal-born piano virtuoso.
+Q: Montreal-born piano virtuoso. Which music artist is this?
 A: Oscar Peterson
 Choices: Stan Rogers ; Beyoncé
 
 Type: short
-Q: Which music artist fits this description: "The King of Rock and Roll."
+Q: "The King of Rock and Roll." Which music artist is this?
 A: Elvis Presley
 Choices: Bob Marley ; Gordon Lightfoot
 
 Type: short
-Q: Which music artist fits this description: Rock's guitar architect, "Johnny B. Goode."
+Q: Rock's guitar architect, "Johnny B. Goode." Which music artist is this?
 A: Chuck Berry
 Choices: Pink Floyd ; Bruce Springsteen
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Louis Armstrong, Duke Ellington, Billie Holiday, Frank Sinatra).
 Model: Louis Armstrong: Trumpet genius who shaped jazz, "What a Wonderful World.". Duke Ellington: Greatest jazz composer and bandleader. Billie Holiday: Iconic jazz voice, "Strange Fruit.".
+
+Type: explain
+Q: Compare Louis Armstrong and Duke Ellington. What is each one, and what is the key difference between them?
+Model: Louis Armstrong: Trumpet genius who shaped jazz, "What a Wonderful World.". Duke Ellington: Greatest jazz composer and bandleader.
+
+Type: explain
+Q: Compare Billie Holiday and Frank Sinatra. What is each one, and what is the key difference between them?
+Model: Billie Holiday: Iconic jazz voice, "Strange Fruit.". Frank Sinatra: "Ol' Blue Eyes", "My Way", "Fly Me to the Moon.".

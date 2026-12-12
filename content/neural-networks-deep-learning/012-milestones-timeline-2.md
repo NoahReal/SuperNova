@@ -81,3 +81,16 @@ Why: It recognised neural networks as a foundation of modern science, not just o
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (2016 · AlphaGo, 2017 · Transformer, 2020 · GPT-3, 2022 · ChatGPT).
 Model: What did AlphaGo achieve in 2016? It beat Go champion Lee Sedol 4–1, combining deep networks with tree search and self-play. What did the 2017 paper 'Attention Is All You Need' introduce? The transformer architecture, built entirely on attention. Why did GPT-3 (2020) matter? At 175 billion parameters, it showed that scale alone unlocks few-shot, in-context learning.
+
+Type: explain
+Q: Compare 2016 · AlphaGo and 2017 · Transformer. What is each one, and what is the key difference between them?
+Model: What did AlphaGo achieve in 2016? It beat Go champion Lee Sedol 4–1, combining deep networks with tree search and self-play. What did the 2017 paper 'Attention Is All You Need' introduce? The transformer architecture, built entirely on attention.
+
+Type: explain
+Q: Compare 2020 · GPT-3 and 2022 · ChatGPT. What is each one, and what is the key difference between them?
+Model: Why did GPT-3 (2020) matter? At 175 billion parameters, it showed that scale alone unlocks few-shot, in-context learning. What changed when ChatGPT launched in November 2022? A chat interface on an RLHF-tuned model brought LLMs to the mass public.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: 2016 · AlphaGo ; 2017 · Transformer ; 2020 · GPT-3 ; 2022 · ChatGPT ; 2024 · Nobel Prizes for neural networks
+Why: 2016 · AlphaGo: 2016. 2017 · Transformer: 2017. 2020 · GPT-3: 2020. 2022 · ChatGPT: 2022. 2024 · Nobel Prizes for neural networks: 2024.

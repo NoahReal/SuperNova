@@ -81,3 +81,11 @@ Why: Reduces fragmentation. Can exclude small groups.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Liberalism, Theocracy, Authoritarianism, Direct democracy).
 Model: What does classical liberalism protect? Individual rights, liberty and limited government. What is a theocracy? Government based on religious authority. How do authoritarian states keep power? Limit opposition, control media and use coercion.
+
+Type: explain
+Q: Compare Liberalism and Theocracy. What is each one, and what is the key difference between them?
+Model: What does classical liberalism protect? Individual rights, liberty and limited government. What is a theocracy? Government based on religious authority.
+
+Type: explain
+Q: Compare Authoritarianism and Direct democracy. What is each one, and what is the key difference between them?
+Model: How do authoritarian states keep power? Limit opposition, control media and use coercion. What is direct democracy? Citizens vote on laws themselves.

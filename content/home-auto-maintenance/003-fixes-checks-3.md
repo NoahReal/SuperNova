@@ -117,3 +117,11 @@ Why: Negotiation leverage. Inspectors don't see inside walls.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stud finder, Basic tools, Furnace filters, Fuel economy habits).
 Model: How do you find a wall stud? Use a stud finder or knock and mark spacing at 16 inches. Which tools belong in a starter kit? Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench. Why change furnace filters? Clogged filters strain the fan and reduce air quality.
+
+Type: explain
+Q: Compare Stud finder and Basic tools. What is each one, and what is the key difference between them?
+Model: How do you find a wall stud? Use a stud finder or knock and mark spacing at 16 inches. Which tools belong in a starter kit? Hammer, screwdrivers, pliers, tape measure, level and adjustable wrench.
+
+Type: explain
+Q: Compare Furnace filters and Fuel economy habits. What is each one, and what is the key difference between them?
+Model: Why change furnace filters? Clogged filters strain the fan and reduce air quality. How do you save fuel? Steady speed, proper tires, less idling and remove excess weight.

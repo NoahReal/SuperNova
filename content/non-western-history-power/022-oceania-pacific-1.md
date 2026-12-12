@@ -118,3 +118,16 @@ Why: Sugar interests wanted tariff-free access to the US market. Native Hawaiian
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Polynesian navigation, Polynesian triangle, Rapa Nui, Maori and Treaty of Waitangi).
 Model: How did Polynesians settle remote islands? They used stars, swells, birds and clouds and double-hulled canoes to cross thousands of kilometers. What is the Polynesian triangle? The area bounded by Hawaii, New Zealand and Easter Island that Polynesians settled by about 1300 CE. What happened on Easter Island? Islanders built moai statues, deforestation and other stresses reduced the population, with later contact worsening it.
+
+Type: explain
+Q: Compare Polynesian navigation and Polynesian triangle. What is each one, and what is the key difference between them?
+Model: How did Polynesians settle remote islands? They used stars, swells, birds and clouds and double-hulled canoes to cross thousands of kilometers. What is the Polynesian triangle? The area bounded by Hawaii, New Zealand and Easter Island that Polynesians settled by about 1300 CE.
+
+Type: explain
+Q: Compare Rapa Nui and Maori and Treaty of Waitangi. What is each one, and what is the key difference between them?
+Model: What happened on Easter Island? Islanders built moai statues, deforestation and other stresses reduced the population, with later contact worsening it. What was the Treaty of Waitangi? A 1840 treaty between the British Crown and many Maori chiefs, with English and Maori versions that differ.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Polynesian triangle ; Captain Cook ; Maori and Treaty of Waitangi ; Hawaii annexation
+Why: Polynesian triangle: 1300. Captain Cook: 1770. Maori and Treaty of Waitangi: 1840. Hawaii annexation: 1893.

@@ -120,3 +120,16 @@ Why: It led to dictatorship and war. Blaming one leader alone.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Imperialism, Slavery, Abolition, Confederation Canada).
 Model: What drove European imperialism? Resources, markets, strategic rivalry and ideology. What was the transatlantic slave trade? The forced transport of millions of Africans to the Americas. What ended slavery in the British Empire? The Slavery Abolition Act of 1833.
+
+Type: explain
+Q: Compare Imperialism and Slavery. What is each one, and what is the key difference between them?
+Model: What drove European imperialism? Resources, markets, strategic rivalry and ideology. What was the transatlantic slave trade? The forced transport of millions of Africans to the Americas.
+
+Type: explain
+Q: Compare Abolition and Confederation Canada. What is each one, and what is the key difference between them?
+Model: What ended slavery in the British Empire? The Slavery Abolition Act of 1833. When did Canada become a country? In 1867, with Confederation.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Abolition ; Confederation Canada ; World War I ; Treaty of Versailles ; Great Depression
+Why: Abolition: 1833. Confederation Canada: 1867. World War I: 1914. Treaty of Versailles: 1919. Great Depression: 1929.

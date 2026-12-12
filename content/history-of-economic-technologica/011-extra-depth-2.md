@@ -105,3 +105,11 @@ Why: It shaped postwar finance. Dating it to 1971.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Textile mills, Railways, Telegraph, Electricity).
 Model: How did mechanization change cloth production? Machines raised output and moved work to factories. How did railways affect economies? They cut transport costs and integrated markets. What did the telegraph change? It sent messages across distances in minutes.
+
+Type: explain
+Q: Compare Textile mills and Railways. What is each one, and what is the key difference between them?
+Model: How did mechanization change cloth production? Machines raised output and moved work to factories. How did railways affect economies? They cut transport costs and integrated markets.
+
+Type: explain
+Q: Compare Telegraph and Electricity. What is each one, and what is the key difference between them?
+Model: What did the telegraph change? It sent messages across distances in minutes. What did electrification enable? Factory redesign, lighting and new appliances.

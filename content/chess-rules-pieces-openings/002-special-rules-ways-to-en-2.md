@@ -69,3 +69,11 @@ Why: Time control turns thinking into a resource to be budgeted. Playing too slo
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stalemate, Draw rules, Touch-move rule, Chess clock).
 Model: What is stalemate? The player to move is not in check but has no legal move, which is a draw. In what ways can a chess game be drawn? By agreement, stalemate, threefold repetition, the fifty-move rule, insufficient material or perpetual check. What does touch-move mean? If you touch a piece you must move it, and once you release it on a square the move stands.
+
+Type: explain
+Q: Compare Stalemate and Draw rules. What is each one, and what is the key difference between them?
+Model: What is stalemate? The player to move is not in check but has no legal move, which is a draw. In what ways can a chess game be drawn? By agreement, stalemate, threefold repetition, the fifty-move rule, insufficient material or perpetual check.
+
+Type: explain
+Q: Compare Touch-move rule and Chess clock. What is each one, and what is the key difference between them?
+Model: What does touch-move mean? If you touch a piece you must move it, and once you release it on a square the move stands. How do chess clocks work? Each player has a set time bank, often with an increment added per move, running out of time loses unless the opponent cannot mate.

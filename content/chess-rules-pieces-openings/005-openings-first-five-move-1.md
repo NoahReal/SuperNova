@@ -118,3 +118,11 @@ Why: Sacrifice the f-pawn to open the f-file and build a big centre. Wild, tacti
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ruy Lopez, Italian Game (Giuoco Piano), Evans Gambit, Two Knights Defence).
 Model: What are the first five moves of the Ruy Lopez and what is the main idea? 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.O-O Be7. What are the first five moves of the Italian Game (Giuoco Piano) and what is the main idea? 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6. What are the first five moves of the Evans Gambit and what is the main idea? 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4 Bxb4 5.c3 Ba5.
+
+Type: explain
+Q: Compare Ruy Lopez and Italian Game (Giuoco Piano). What is each one, and what is the key difference between them?
+Model: What are the first five moves of the Ruy Lopez and what is the main idea? 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.O-O Be7. What are the first five moves of the Italian Game (Giuoco Piano) and what is the main idea? 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3 d6.
+
+Type: explain
+Q: Compare Evans Gambit and Two Knights Defence. What is each one, and what is the key difference between them?
+Model: What are the first five moves of the Evans Gambit and what is the main idea? 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4 Bxb4 5.c3 Ba5. What are the first five moves of the Two Knights Defence and what is the main idea? 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5.

@@ -31,40 +31,53 @@ Toni Morrison: Beloved; Nobel 1993.
 ## Questions
 
 Type: short
-Q: Which author fits this description: Spare style, The Old Man and the Sea, Nobel 1954.
+Q: Spare style, The Old Man and the Sea, Nobel 1954. Which author is this?
 A: Ernest Hemingway
 Choices: Haruki Murakami ; Alice Munro
 
 Type: short
-Q: Which author fits this description: The Great Gatsby, Jazz Age chronicler.
+Q: The Great Gatsby, Jazz Age chronicler. Which author is this?
 A: F. Scott Fitzgerald
 Choices: Alistair MacLeod ; Jane Austen
 
 Type: short
-Q: Which author fits this description: 1984 and Animal Farm, "Orwellian."
+Q: 1984 and Animal Farm, "Orwellian." Which author is this?
 A: George Orwell
 Choices: Agatha Christie ; J. K. Rowling
 
 Type: short
-Q: Which author fits this description: The Hobbit and The Lord of the Rings.
+Q: The Hobbit and The Lord of the Rings. Which author is this?
 A: J. R. R. Tolkien
 Choices: Leo Tolstoy ; Chinua Achebe
 
 Type: short
-Q: Which author fits this description: The Chronicles of Narnia.
+Q: The Chronicles of Narnia. Which author is this?
 A: C. S. Lewis
 Choices: James Joyce ; Leonard Cohen
 
 Type: short
-Q: Which author fits this description: Magical realism, Nobel 1982.
+Q: Magical realism, Nobel 1982. Which author is this?
 A: Gabriel García Márquez
 Choices: Ernest Hemingway ; Chinua Achebe
 
 Type: short
-Q: Which author fits this description: Beloved, Nobel 1993.
+Q: Beloved, Nobel 1993. Which author is this?
 A: Toni Morrison
 Choices: Mark Twain ; Gabriel García Márquez
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ernest Hemingway, F. Scott Fitzgerald, George Orwell, J. R. R. Tolkien).
 Model: Ernest Hemingway: Spare style, The Old Man and the Sea, Nobel 1954. F. Scott Fitzgerald: The Great Gatsby, Jazz Age chronicler. George Orwell: 1984 and Animal Farm, "Orwellian.".
+
+Type: explain
+Q: Compare Ernest Hemingway and F. Scott Fitzgerald. What is each one, and what is the key difference between them?
+Model: Ernest Hemingway: Spare style, The Old Man and the Sea, Nobel 1954. F. Scott Fitzgerald: The Great Gatsby, Jazz Age chronicler.
+
+Type: explain
+Q: Compare George Orwell and J. R. R. Tolkien. What is each one, and what is the key difference between them?
+Model: George Orwell: 1984 and Animal Farm, "Orwellian.". J. R. R. Tolkien: The Hobbit and The Lord of the Rings.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Ernest Hemingway ; Gabriel García Márquez ; George Orwell ; Toni Morrison
+Why: Ernest Hemingway: 1954. Gabriel García Márquez: 1982. George Orwell: 1984. Toni Morrison: 1993.

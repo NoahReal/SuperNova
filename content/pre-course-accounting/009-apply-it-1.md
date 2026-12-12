@@ -69,3 +69,11 @@ Why: Fixed overhead that continues is not relevant. Comparing 11 to make against
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Break-even scenario, Accept special order, Variance meaning, Make or buy).
 Model: A product sells for 20 with variable cost 12 and fixed costs of 4,000. How many units reach break-even? 500 units. A firm with spare capacity can sell 100 units for 15 each. Variable cost is 12, fixed costs are already covered. Should it accept? Yes, each unit adds 3 of contribution, so profit rises by 300. Actual direct materials cost 52,000 against a flexible budget of 50,000. What does this variance tell you and what must you check? It is a 2,000 unfavourable variance, check whether price paid or quantity used caused it.
+
+Type: explain
+Q: Compare Break-even scenario and Accept special order. What is each one, and what is the key difference between them?
+Model: A product sells for 20 with variable cost 12 and fixed costs of 4,000. How many units reach break-even? 500 units. A firm with spare capacity can sell 100 units for 15 each. Variable cost is 12, fixed costs are already covered. Should it accept? Yes, each unit adds 3 of contribution, so profit rises by 300.
+
+Type: explain
+Q: Compare Variance meaning and Make or buy. What is each one, and what is the key difference between them?
+Model: Actual direct materials cost 52,000 against a flexible budget of 50,000. What does this variance tell you and what must you check? It is a 2,000 unfavourable variance, check whether price paid or quantity used caused it. A part costs 8 to make in variable cost and 10 to buy. Making it uses fixed overhead of 3 per unit that would continue anyway. Make or buy? Make it, because the relevant cost is 8 against 10.

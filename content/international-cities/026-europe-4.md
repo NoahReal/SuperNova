@@ -133,3 +133,11 @@ Why: Palermo sits on a coast, on an island and with a historic old town, at abou
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Venice, Florence, Naples, Turin).
 Model: Where is Venice, and what is it best known for? Italy. A city built on canals in a lagoon. Where is Florence, and what is it best known for? Italy. The Renaissance cradle with the Duomo and the Uffizi. Where is Naples, and what is it best known for? Italy. Pizza's birthplace beneath Mount Vesuvius.
+
+Type: explain
+Q: Compare Venice and Florence. What is each one, and what is the key difference between them?
+Model: Where is Venice, and what is it best known for? Italy. A city built on canals in a lagoon. Where is Florence, and what is it best known for? Italy. The Renaissance cradle with the Duomo and the Uffizi.
+
+Type: explain
+Q: Compare Naples and Turin. What is each one, and what is the key difference between them?
+Model: Where is Naples, and what is it best known for? Italy. Pizza's birthplace beneath Mount Vesuvius. Where is Turin, and what is it best known for? Italy. Car-making history and the Alps on the horizon.

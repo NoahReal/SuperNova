@@ -118,3 +118,11 @@ Why: It guides readers. Burying it at the end.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Thesis, Audience, Purpose, Ethos).
 Model: What is a thesis statement? A clear claim that the whole piece argues for. Why identify your audience? It shapes tone, evidence and detail. What are common writing purposes? To inform, persuade, explain or entertain.
+
+Type: explain
+Q: Compare Thesis and Audience. What is each one, and what is the key difference between them?
+Model: What is a thesis statement? A clear claim that the whole piece argues for. Why identify your audience? It shapes tone, evidence and detail.
+
+Type: explain
+Q: Compare Purpose and Ethos. What is each one, and what is the key difference between them?
+Model: What are common writing purposes? To inform, persuade, explain or entertain. What is ethos? An appeal to the speaker's credibility.

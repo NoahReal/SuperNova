@@ -309,3 +309,11 @@ Why: A forested Shinto shrine. It stands in Tokyo, Japan (35.7°N, 139.7°E). Li
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Temple of Heaven, Temple of Heaven: what it is, Tiananmen Square, Tiananmen Square: what it is).
 Model: In which city would you find Temple of Heaven? Beijing, China. What is Temple of Heaven, and why is it famous? A round blue-roofed temple of imperial ceremonies. It is in Beijing. In which city would you find Tiananmen Square? Beijing, China.
+
+Type: explain
+Q: Compare Temple of Heaven and Temple of Heaven: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Temple of Heaven? Beijing, China. What is Temple of Heaven, and why is it famous? A round blue-roofed temple of imperial ceremonies. It is in Beijing.
+
+Type: explain
+Q: Compare Tiananmen Square and Tiananmen Square: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Tiananmen Square? Beijing, China. What is Tiananmen Square, and why is it famous? One of the largest public squares in the world. It is in Beijing.

@@ -119,3 +119,11 @@ Why: It affects eyewitness testimony. Trusting vivid memories.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Observational learning, Memory stages, Working memory, Encoding).
 Model: What did Bandura's Bobo doll study show? Children imitate observed aggression. What are the three memory stages? Sensory, short-term (working) and long-term. How much can working memory hold? Roughly four to seven chunks briefly.
+
+Type: explain
+Q: Compare Observational learning and Memory stages. What is each one, and what is the key difference between them?
+Model: What did Bandura's Bobo doll study show? Children imitate observed aggression. What are the three memory stages? Sensory, short-term (working) and long-term.
+
+Type: explain
+Q: Compare Working memory and Encoding. What is each one, and what is the key difference between them?
+Model: How much can working memory hold? Roughly four to seven chunks briefly. What strengthens encoding? Meaningful processing and elaboration.

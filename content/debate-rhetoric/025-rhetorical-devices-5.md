@@ -31,40 +31,48 @@ Rule of three: The idea that groups of three are more memorable and satisfying.
 ## Questions
 
 Type: short
-Q: Which rhetorical device fits this description: Using a part to stand for the whole, or the reverse
+Q: Using a part to stand for the whole, or the reverse. Which rhetorical device is this?
 A: Synecdoche
 Choices: Paradox ; Irony
 
 Type: short
-Q: Which rhetorical device fits this description: Asking a question and immediately answering it
+Q: Asking a question and immediately answering it. Which rhetorical device is this?
 A: Hypophora
 Choices: Analogy ; Parallelism
 
 Type: short
-Q: Which rhetorical device fits this description: Breaking off mid-sentence for dramatic effect
+Q: Breaking off mid-sentence for dramatic effect. Which rhetorical device is this?
 A: Aposiopesis
 Choices: Litotes ; Understatement (meiosis)
 
 Type: short
-Q: Which rhetorical device fits this description: One word governing two others in different senses
+Q: One word governing two others in different senses. Which rhetorical device is this?
 A: Zeugma
 Choices: Hyperbole ; Ethos
 
 Type: short
-Q: Which rhetorical device fits this description: Using more words than necessary for emphasis
+Q: Using more words than necessary for emphasis. Which rhetorical device is this?
 A: Pleonasm
 Choices: Antithesis ; Rhetorical question
 
 Type: short
-Q: Which rhetorical device fits this description: Political slogans repeated endlessly
+Q: Political slogans repeated endlessly. Which rhetorical device is this?
 A: Ad nauseam
 Choices: Antithesis ; Alliteration
 
 Type: short
-Q: Which rhetorical device fits this description: The idea that groups of three are more memorable and satisfying
+Q: The idea that groups of three are more memorable and satisfying. Which rhetorical device is this?
 A: Rule of three
 Choices: Euphemism ; Understatement (meiosis)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Synecdoche, Hypophora, Aposiopesis, Zeugma).
 Model: Synecdoche: Using a part to stand for the whole, or the reverse. Hypophora: Asking a question and immediately answering it. Aposiopesis: Breaking off mid-sentence for dramatic effect.
+
+Type: explain
+Q: Compare Synecdoche and Hypophora. What is each one, and what is the key difference between them?
+Model: Synecdoche: Using a part to stand for the whole, or the reverse. Hypophora: Asking a question and immediately answering it.
+
+Type: explain
+Q: Compare Aposiopesis and Zeugma. What is each one, and what is the key difference between them?
+Model: Aposiopesis: Breaking off mid-sentence for dramatic effect. Zeugma: One word governing two others in different senses.

@@ -117,3 +117,11 @@ Why: Checks and balances. Two.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Absolute monarchy, Theocracy, Oligarchy, Authoritarian).
 Model: What is an absolute monarchy? The monarch holds ultimate power. What is a theocracy? Government by religious authority. What is oligarchy? Rule by a small elite.
+
+Type: explain
+Q: Compare Absolute monarchy and Theocracy. What is each one, and what is the key difference between them?
+Model: What is an absolute monarchy? The monarch holds ultimate power. What is a theocracy? Government by religious authority.
+
+Type: explain
+Q: Compare Oligarchy and Authoritarian. What is each one, and what is the key difference between them?
+Model: What is oligarchy? Rule by a small elite. What is authoritarianism? Concentrated power with limited freedoms.

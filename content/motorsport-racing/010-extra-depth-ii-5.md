@@ -117,3 +117,11 @@ Why: Overtaking hard. Helps.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Safety car, Red flag, Black flag, Blue flag).
 Model: What does the safety car do? Slows the field after an incident. What does a red flag mean? The race is stopped. What does a black flag mean? Disqualification of a driver.
+
+Type: explain
+Q: Compare Safety car and Red flag. What is each one, and what is the key difference between them?
+Model: What does the safety car do? Slows the field after an incident. What does a red flag mean? The race is stopped.
+
+Type: explain
+Q: Compare Black flag and Blue flag. What is each one, and what is the key difference between them?
+Model: What does a black flag mean? Disqualification of a driver. What does a blue flag mean? Let a faster car pass.

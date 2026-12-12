@@ -38,12 +38,12 @@ Who was the winner of World Series (MLB) 1913? Philadelphia Athletics.
 ## Questions
 
 Type: short
-Q: Which championship fits this description: First modern World Series
+Q: First modern World Series. Which championship is this?
 A: World Series (MLB) 1903
 Choices: World Series (MLB) 2020 ; Cleveland Indians
 
 Type: short
-Q: Which championship fits this description: Giants refused to play
+Q: Giants refused to play. Which championship is this?
 A: World Series (MLB) 1904
 Choices: New York Mets ; Cuba
 
@@ -83,10 +83,23 @@ A: Philadelphia Athletics
 Choices: World Baseball Classic 2023 ; World Series (MLB) 2004
 
 Type: short
-Q: Which championship fits this description: New York Giants
+Q: New York Giants. Which championship is this?
 A: World Series (MLB) 1912
 Choices: World Series (MLB) 1994 ; Houston Astros
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1903, World Series (MLB) 1904, World Series (MLB) 1905, World Series (MLB) 1906).
 Model: World Series (MLB) 1903: First modern World Series. World Series (MLB) 1904: Giants refused to play. Who was the winner of World Series (MLB) 1905? New York Giants.
+
+Type: explain
+Q: Compare World Series (MLB) 1903 and World Series (MLB) 1904. What is each one, and what is the key difference between them?
+Model: World Series (MLB) 1903: First modern World Series. World Series (MLB) 1904: Giants refused to play.
+
+Type: explain
+Q: Compare World Series (MLB) 1905 and World Series (MLB) 1906. What is each one, and what is the key difference between them?
+Model: Who was the winner of World Series (MLB) 1905? New York Giants. Who was the winner of World Series (MLB) 1906? Chicago White Sox.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: World Series (MLB) 1903 ; World Series (MLB) 1904 ; World Series (MLB) 1905 ; World Series (MLB) 1906 ; World Series (MLB) 1907
+Why: World Series (MLB) 1903: 1903. World Series (MLB) 1904: 1904. World Series (MLB) 1905: 1905. World Series (MLB) 1906: 1906. World Series (MLB) 1907: 1907.

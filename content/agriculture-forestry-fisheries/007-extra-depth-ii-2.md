@@ -105,3 +105,11 @@ Why: It reduces resistance. Spraying weekly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Irrigation, Green Revolution, Monoculture, Yield).
 Model: What is drip irrigation? Delivering water slowly to plant roots. What was the Green Revolution? Mid-century high-yield crops, fertilizer and irrigation boosting output. What is the risk of monoculture? Disease or pests can wipe out a uniform crop.
+
+Type: explain
+Q: Compare Irrigation and Green Revolution. What is each one, and what is the key difference between them?
+Model: What is drip irrigation? Delivering water slowly to plant roots. What was the Green Revolution? Mid-century high-yield crops, fertilizer and irrigation boosting output.
+
+Type: explain
+Q: Compare Monoculture and Yield. What is each one, and what is the key difference between them?
+Model: What is the risk of monoculture? Disease or pests can wipe out a uniform crop. What is crop yield? Output per unit of land.

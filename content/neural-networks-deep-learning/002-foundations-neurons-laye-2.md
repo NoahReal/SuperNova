@@ -93,3 +93,11 @@ Why: Images, batches and weights are all stored as tensors, and GPUs process ten
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Layers: input, hidden, output, Multilayer perceptron (MLP), Forward pass, Universal approximation theorem).
 Model: What are the three kinds of layers in a basic network? The input layer takes in the data, hidden layers transform it, and the output layer gives the prediction. What is a multilayer perceptron? A fully connected feed-forward network with one or more hidden layers. What happens in a forward pass? Input data flows through the layers to produce a prediction.
+
+Type: explain
+Q: Compare Layers: input, hidden, output and Multilayer perceptron (MLP). What is each one, and what is the key difference between them?
+Model: What are the three kinds of layers in a basic network? The input layer takes in the data, hidden layers transform it, and the output layer gives the prediction. What is a multilayer perceptron? A fully connected feed-forward network with one or more hidden layers.
+
+Type: explain
+Q: Compare Forward pass and Universal approximation theorem. What is each one, and what is the key difference between them?
+Model: What happens in a forward pass? Input data flows through the layers to produce a prediction. What does the universal approximation theorem say? A network with even one wide enough hidden layer can approximate any continuous function to any accuracy.

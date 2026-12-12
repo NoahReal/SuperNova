@@ -105,3 +105,11 @@ Why: Penalty. Fuel.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Highway, Border, Port rail, Double stack).
 Model: Why is the Trans-Canada important to trucking? It links regions for goods. What is the Ambassador Bridge? A key trade crossing between Windsor and Detroit. Why do ports connect to rail? To move containers inland efficiently.
+
+Type: explain
+Q: Compare Highway and Border. What is each one, and what is the key difference between them?
+Model: Why is the Trans-Canada important to trucking? It links regions for goods. What is the Ambassador Bridge? A key trade crossing between Windsor and Detroit.
+
+Type: explain
+Q: Compare Port rail and Double stack. What is each one, and what is the key difference between them?
+Model: Why do ports connect to rail? To move containers inland efficiently. What is double-stack rail? Containers stacked two high on rail cars.

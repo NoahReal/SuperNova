@@ -94,3 +94,11 @@ Why: Poles attract opposites. Heat destroys magnetism.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Why ice floats, Surface tension, Rust, Soap vs detergent).
 Model: Why does ice float on water? Frozen water forms a lattice that is less dense than liquid water. Why can some insects walk on water? Surface tension makes the water surface act like a skin. What is rust? Iron reacting with oxygen and water.
+
+Type: explain
+Q: Compare Why ice floats and Surface tension. What is each one, and what is the key difference between them?
+Model: Why does ice float on water? Frozen water forms a lattice that is less dense than liquid water. Why can some insects walk on water? Surface tension makes the water surface act like a skin.
+
+Type: explain
+Q: Compare Rust and Soap vs detergent. What is each one, and what is the key difference between them?
+Model: What is rust? Iron reacting with oxygen and water. Why does detergent work in hard water? It doesn't form scum with calcium and magnesium.

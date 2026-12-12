@@ -119,3 +119,11 @@ Why: It matures into the twenties. Saying it controls emotion alone.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Correlation, Sampling, Replication, Ethics in research).
 Model: Why is correlation not causation in psychology? A third variable or reverse direction may explain the link. Why does sampling matter? Results generalize only to groups the sample represents. What is the replication crisis? Many studies fail to reproduce when repeated.
+
+Type: explain
+Q: Compare Correlation and Sampling. What is each one, and what is the key difference between them?
+Model: Why is correlation not causation in psychology? A third variable or reverse direction may explain the link. Why does sampling matter? Results generalize only to groups the sample represents.
+
+Type: explain
+Q: Compare Replication and Ethics in research. What is each one, and what is the key difference between them?
+Model: What is the replication crisis? Many studies fail to reproduce when repeated. What principles protect participants? Informed consent, confidentiality and minimizing harm.

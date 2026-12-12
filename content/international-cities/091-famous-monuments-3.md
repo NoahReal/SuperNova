@@ -309,3 +309,11 @@ Why: The tallest tower in Latin America. It stands in Santiago, Chile (33.4°S, 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chichén Itzá, Chichén Itzá: what it is, El Capitolio, El Capitolio: what it is).
 Model: In which city would you find Chichén Itzá? Mérida, Mexico. What is Chichén Itzá, and why is it famous? A Maya city with the pyramid El Castillo. It is in Mérida. In which city would you find El Capitolio? Havana, Cuba.
+
+Type: explain
+Q: Compare Chichén Itzá and Chichén Itzá: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Chichén Itzá? Mérida, Mexico. What is Chichén Itzá, and why is it famous? A Maya city with the pyramid El Castillo. It is in Mérida.
+
+Type: explain
+Q: Compare El Capitolio and El Capitolio: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find El Capitolio? Havana, Cuba. What is El Capitolio, and why is it famous? A grand domed building that echoes the US Capitol. It is in Havana.

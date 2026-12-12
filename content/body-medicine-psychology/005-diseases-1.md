@@ -32,45 +32,53 @@ COVID-19: Coronavirus pandemic from 2020.
 ## Questions
 
 Type: short
-Q: Which disease fits this description: Leading cause of death worldwide, risks include smoking, high blood pressure and inactivity.
+Q: Leading cause of death worldwide, risks include smoking, high blood pressure and inactivity. Which disease is this?
 A: Cardiovascular disease
 Choices: Diabetes ; Cholera
 
 Type: short
-Q: Which disease fits this description: Uncontrolled cell growth, second leading cause of death in many countries, leading cause in Canada.
+Q: Uncontrolled cell growth, second leading cause of death in many countries, leading cause in Canada. Which disease is this?
 A: Cancer
 Choices: Polio ; Measles
 
 Type: short
-Q: Which disease fits this description: Blocked or burst blood vessel in the brain, FAST signs: face, arms, speech, time.
+Q: Blocked or burst blood vessel in the brain, FAST signs: face, arms, speech, time. Which disease is this?
 A: Stroke
 Choices: Antibiotic resistance ; Cancer
 
 Type: short
-Q: Which disease fits this description: Type 1 (no insulin made) and type 2 (insulin resistance).
+Q: Type 1 (no insulin made) and type 2 (insulin resistance). Which disease is this?
 A: Diabetes
 Choices: Measles ; COVID-19
 
 Type: short
-Q: Which disease fits this description: Most common cause of dementia.
+Q: Most common cause of dementia. Which disease is this?
 A: Alzheimer's disease
 Choices: Cholera ; Measles
 
 Type: short
-Q: Which disease fits this description: Inflamed airways.
+Q: Inflamed airways. Which disease is this?
 A: Asthma
 Choices: Cancer ; Antibiotic resistance
 
 Type: short
-Q: Which disease fits this description: Seasonal flu, vaccines updated yearly.
+Q: Seasonal flu, vaccines updated yearly. Which disease is this?
 A: Influenza
 Choices: HIV/AIDS ; Stroke
 
 Type: short
-Q: Which disease fits this description: Coronavirus pandemic from 2020.
+Q: Coronavirus pandemic from 2020. Which disease is this?
 A: COVID-19
 Choices: Cardiovascular disease ; Tuberculosis
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cardiovascular disease, Cancer, Stroke, Diabetes).
 Model: Cardiovascular disease: Leading cause of death worldwide, risks include smoking, high blood pressure and inactivity. Cancer: Uncontrolled cell growth, second leading cause of death in many countries, leading cause in Canada. Stroke: Blocked or burst blood vessel in the brain, FAST signs: face, arms, speech, time.
+
+Type: explain
+Q: Compare Cardiovascular disease and Cancer. What is each one, and what is the key difference between them?
+Model: Cardiovascular disease: Leading cause of death worldwide, risks include smoking, high blood pressure and inactivity. Cancer: Uncontrolled cell growth, second leading cause of death in many countries, leading cause in Canada.
+
+Type: explain
+Q: Compare Stroke and Diabetes. What is each one, and what is the key difference between them?
+Model: Stroke: Blocked or burst blood vessel in the brain, FAST signs: face, arms, speech, time. Diabetes: Type 1 (no insulin made) and type 2 (insulin resistance).

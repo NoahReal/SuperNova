@@ -94,3 +94,11 @@ Why: Simple liquidity measure. Can reject valuable projects.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Capital structure, Modigliani-Miller, Beta, CAPM).
 Model: What is the trade-off between debt and equity? Debt is cheaper and tax-deductible but raises distress risk. What does Modigliani-Miller say in perfect markets? Capital structure does not affect firm value. What does beta measure? A stock's sensitivity to market movements.
+
+Type: explain
+Q: Compare Capital structure and Modigliani-Miller. What is each one, and what is the key difference between them?
+Model: What is the trade-off between debt and equity? Debt is cheaper and tax-deductible but raises distress risk. What does Modigliani-Miller say in perfect markets? Capital structure does not affect firm value.
+
+Type: explain
+Q: Compare Beta and CAPM. What is each one, and what is the key difference between them?
+Model: What does beta measure? A stock's sensitivity to market movements. What does the CAPM say? Expected return equals the risk-free rate plus beta times the market premium.

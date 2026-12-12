@@ -54,7 +54,7 @@ A: Houston Rockets
 Choices: NCAA men's basketball (March Madness) 2018 ; NBA Finals 1983
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Michael Jordan, 72-10 season
+Q: Finals MVP: Michael Jordan, 72-10 season. Which championship is this?
 A: NBA Finals 1996
 Choices: NBA Finals 2025 ; NCAA women's basketball 2018
 
@@ -79,17 +79,17 @@ A: San Antonio Spurs
 Choices: NBA Finals 1988 ; Los Angeles Sparks
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Chauncey Billups
+Q: Finals MVP: Chauncey Billups. Which championship is this?
 A: NBA Finals 2004
 Choices: WNBA Finals 2000 ; USA
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Dwyane Wade
+Q: Finals MVP: Dwyane Wade. Which championship is this?
 A: NBA Finals 2006
 Choices: Olympiacos ; NBA Finals 1969
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Tony Parker
+Q: Finals MVP: Tony Parker. Which championship is this?
 A: NBA Finals 2007
 Choices: NBA MVP (regular season) 2016-17 ; WNBA Finals 2025
 
@@ -101,3 +101,16 @@ Choices: NBA Finals 2021 ; NBA Finals 2026
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NBA Finals 1995, NBA Finals 1996, NBA Finals 1997, NBA Finals 1998).
 Model: Who was the winner of NBA Finals 1995? Houston Rockets. NBA Finals 1996: Finals MVP: Michael Jordan, 72-10 season. Who was the winner of NBA Finals 1997? Chicago Bulls.
+
+Type: explain
+Q: Compare NBA Finals 1995 and NBA Finals 1996. What is each one, and what is the key difference between them?
+Model: Who was the winner of NBA Finals 1995? Houston Rockets. NBA Finals 1996: Finals MVP: Michael Jordan, 72-10 season.
+
+Type: explain
+Q: Compare NBA Finals 1997 and NBA Finals 1998. What is each one, and what is the key difference between them?
+Model: Who was the winner of NBA Finals 1997? Chicago Bulls. Who was the winner of NBA Finals 1998? Chicago Bulls.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: NBA Finals 1995 ; NBA Finals 1996 ; NBA Finals 1997 ; NBA Finals 1998 ; NBA Finals 1999
+Why: NBA Finals 1995: 1995. NBA Finals 1996: 1996. NBA Finals 1997: 1997. NBA Finals 1998: 1998. NBA Finals 1999: 1999.

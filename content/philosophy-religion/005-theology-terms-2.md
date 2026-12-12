@@ -31,40 +31,48 @@ Sharia: Islamic law derived from the Quran and Hadith.
 ## Questions
 
 Type: short
-Q: Which theology term fits this description: Jesus rose from the dead, celebrated at Easter.
+Q: Jesus rose from the dead, celebrated at Easter. Which theology term is this?
 A: Resurrection
 Choices: Samsara ; Trinity
 
 Type: short
-Q: Which theology term fits this description: Being saved from sin through God's unearned favour.
+Q: Being saved from sin through God's unearned favour. Which theology term is this?
 A: Salvation / grace
 Choices: Atman and Brahman ; Incarnation
 
 Type: short
-Q: Which theology term fits this description: Rites like baptism and communion (the Eucharist).
+Q: Rites like baptism and communion (the Eucharist). Which theology term is this?
 A: Sacraments
 Choices: Incarnation ; Trinity
 
 Type: short
-Q: Which theology term fits this description: Humanity's fallen state from Adam and Eve.
+Q: Humanity's fallen state from Adam and Eve. Which theology term is this?
 A: Original sin
 Choices: Polytheism ; Sharia
 
 Type: short
-Q: Which theology term fits this description: The absolute oneness of God.
+Q: The absolute oneness of God. Which theology term is this?
 A: Tawhid
 Choices: Samsara ; Sharia
 
 Type: short
-Q: Which theology term fits this description: Shahada (faith), salat (prayer 5x daily), zakat (charity), sawm (Ramadan fasting), hajj (pilgrimage to Mecca).
+Q: Shahada (faith), salat (prayer 5x daily), zakat (charity), sawm (Ramadan fasting), hajj (pilgrimage to Mecca). Which theology term is this?
 A: Five Pillars
 Choices: Eschatology ; Sacraments
 
 Type: short
-Q: Which theology term fits this description: Islamic law derived from the Quran and Hadith.
+Q: Islamic law derived from the Quran and Hadith. Which theology term is this?
 A: Sharia
 Choices: Polytheism ; Karma
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Resurrection, Salvation / grace, Sacraments, Original sin).
 Model: Resurrection: Jesus rose from the dead, celebrated at Easter. Salvation / grace: Being saved from sin through God's unearned favour. Sacraments: Rites like baptism and communion (the Eucharist).
+
+Type: explain
+Q: Compare Resurrection and Salvation / grace. What is each one, and what is the key difference between them?
+Model: Resurrection: Jesus rose from the dead, celebrated at Easter. Salvation / grace: Being saved from sin through God's unearned favour.
+
+Type: explain
+Q: Compare Sacraments and Original sin. What is each one, and what is the key difference between them?
+Model: Sacraments: Rites like baptism and communion (the Eucharist). Original sin: Humanity's fallen state from Adam and Eve.

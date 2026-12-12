@@ -82,3 +82,11 @@ Why: Predicts reaction shifts. Thinking it cancels the disturbance fully.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Atomic number, Ionic bond, Covalent bond, pH scale).
 Model: What does the atomic number tell you? The number of protons, which defines the element. How does an ionic bond form? One atom transfers electrons to another, creating attracted ions. How does a covalent bond form? Atoms share electrons.
+
+Type: explain
+Q: Compare Atomic number and Ionic bond. What is each one, and what is the key difference between them?
+Model: What does the atomic number tell you? The number of protons, which defines the element. How does an ionic bond form? One atom transfers electrons to another, creating attracted ions.
+
+Type: explain
+Q: Compare Covalent bond and pH scale. What is each one, and what is the key difference between them?
+Model: How does a covalent bond form? Atoms share electrons. What is the pH of a neutral solution at 25 C? Seven.

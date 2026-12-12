@@ -93,3 +93,11 @@ Why: Don't force people to talk. Refer to professionals if needed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Wildfire evacuation, Carbon monoxide poisoning, Insect stings, Ticks and Lyme).
 Model: What are wildfire evacuation basics? Leave early and have a go-bag ready. What are signs of carbon monoxide poisoning? Headache, dizziness, nausea and confusion. How do you treat a bee sting? Remove the stinger, wash and apply cold.
+
+Type: explain
+Q: Compare Wildfire evacuation and Carbon monoxide poisoning. What is each one, and what is the key difference between them?
+Model: What are wildfire evacuation basics? Leave early and have a go-bag ready. What are signs of carbon monoxide poisoning? Headache, dizziness, nausea and confusion.
+
+Type: explain
+Q: Compare Insect stings and Ticks and Lyme. What is each one, and what is the key difference between them?
+Model: How do you treat a bee sting? Remove the stinger, wash and apply cold. How do you remove a tick? Pull steadily with tweezers close to the skin.

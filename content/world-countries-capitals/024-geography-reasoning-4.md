@@ -93,3 +93,11 @@ Why: Nigeria moved its capital from Lagos in 1991. Many guess the largest city.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Population leaders, Highest and lowest points, Borders count, Largest cities vs capitals).
 Model: Which are the most populous countries? India and China, each over 1.4 billion, then the US and Indonesia. What are Earth's highest and lowest land points? Everest at about 8,849 m and the shores of the Dead Sea at about 430 m below sea level. Which countries border the most neighbors? China and Russia border 14 each.
+
+Type: explain
+Q: Compare Population leaders and Highest and lowest points. What is each one, and what is the key difference between them?
+Model: Which are the most populous countries? India and China, each over 1.4 billion, then the US and Indonesia. What are Earth's highest and lowest land points? Everest at about 8,849 m and the shores of the Dead Sea at about 430 m below sea level.
+
+Type: explain
+Q: Compare Borders count and Largest cities vs capitals. What is each one, and what is the key difference between them?
+Model: Which countries border the most neighbors? China and Russia border 14 each. Name three countries whose capital is not the largest city. Australia (Canberra), Canada (Ottawa), Brazil (Brasilia), Turkey (Ankara) or the US (Washington).

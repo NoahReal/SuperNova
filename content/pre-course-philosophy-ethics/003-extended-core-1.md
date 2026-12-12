@@ -118,3 +118,11 @@ Why: It asks how we know. Mixing it with metaphysics.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Philosophy, Argument, Valid argument, Sound argument).
 Model: What is philosophy? The study of fundamental questions about knowledge, reality, values and reasoning. What is an argument in philosophy? A set of premises offered to support a conclusion. What makes an argument valid? If the premises were true, the conclusion would have to be true.
+
+Type: explain
+Q: Compare Philosophy and Argument. What is each one, and what is the key difference between them?
+Model: What is philosophy? The study of fundamental questions about knowledge, reality, values and reasoning. What is an argument in philosophy? A set of premises offered to support a conclusion.
+
+Type: explain
+Q: Compare Valid argument and Sound argument. What is each one, and what is the key difference between them?
+Model: What makes an argument valid? If the premises were true, the conclusion would have to be true. What is a sound argument? A valid argument with true premises.

@@ -140,3 +140,11 @@ Why: Paris sits on a river, with a big skyline, with a historic old town and as 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cardiff, Oxford, York, Bath).
 Model: Cardiff, United Kingdom.: Wales's capital with a castle in the city centre. Where is Oxford, and what is it best known for? United Kingdom. The oldest university in the English-speaking world. Where is York, and what is it best known for? United Kingdom. Medieval walls and a vast Gothic minster.
+
+Type: explain
+Q: Compare Cardiff and Oxford. What is each one, and what is the key difference between them?
+Model: Cardiff, United Kingdom.: Wales's capital with a castle in the city centre. Where is Oxford, and what is it best known for? United Kingdom. The oldest university in the English-speaking world.
+
+Type: explain
+Q: Compare York and Bath. What is each one, and what is the key difference between them?
+Model: Where is York, and what is it best known for? United Kingdom. Medieval walls and a vast Gothic minster. Where is Bath, and what is it best known for? United Kingdom. Roman baths and Georgian crescents.

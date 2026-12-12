@@ -118,3 +118,11 @@ Why: Prairies. Ongoing.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Farm to fork, Farm share, Processors, Meatpacking).
 Model: What is the food supply chain? Production, processing, distribution, retail and consumption. How much of the food dollar goes to farmers? Roughly 15 percent. Why are food processors concentrated? Scale economies.
+
+Type: explain
+Q: Compare Farm to fork and Farm share. What is each one, and what is the key difference between them?
+Model: What is the food supply chain? Production, processing, distribution, retail and consumption. How much of the food dollar goes to farmers? Roughly 15 percent.
+
+Type: explain
+Q: Compare Processors and Meatpacking. What is each one, and what is the key difference between them?
+Model: Why are food processors concentrated? Scale economies. What is meatpacking concentration? A few firms process most beef.

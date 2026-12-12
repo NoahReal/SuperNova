@@ -98,3 +98,11 @@ Why: Hiroshima sits on a coast and on a river, at about 34.4°N, 132.45°E. Plac
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tokyo, Kyoto, Osaka, Hiroshima).
 Model: Where is Tokyo, and what is it best known for? Japan. The world's largest metro, with Shibuya Crossing and Mount Fuji views. Where is Kyoto, and what is it best known for? Japan. Thousands of temples and shrines, and the former imperial capital. Where is Osaka, and what is it best known for? Japan. Street food and the Castle, a merchant city.
+
+Type: explain
+Q: Compare Tokyo and Kyoto. What is each one, and what is the key difference between them?
+Model: Where is Tokyo, and what is it best known for? Japan. The world's largest metro, with Shibuya Crossing and Mount Fuji views. Where is Kyoto, and what is it best known for? Japan. Thousands of temples and shrines, and the former imperial capital.
+
+Type: explain
+Q: Compare Osaka and Hiroshima. What is each one, and what is the key difference between them?
+Model: Where is Osaka, and what is it best known for? Japan. Street food and the Castle, a merchant city. Where is Hiroshima, and what is it best known for? Japan. The first city hit by an atomic bomb and a peace memorial.

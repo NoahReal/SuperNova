@@ -94,3 +94,11 @@ Why: Substitutes for missing consideration. Usually a shield, not a sword.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mens rea, Burden of proof, Parol evidence rule, Force majeure).
 Model: What is mens rea in criminal law? The guilty mind, or intent required for a crime. How do criminal and civil standards of proof differ? Criminal needs beyond a reasonable doubt, civil needs balance of probabilities. What does the parol evidence rule do? It blocks outside evidence that contradicts a complete written contract.
+
+Type: explain
+Q: Compare Mens rea and Burden of proof. What is each one, and what is the key difference between them?
+Model: What is mens rea in criminal law? The guilty mind, or intent required for a crime. How do criminal and civil standards of proof differ? Criminal needs beyond a reasonable doubt, civil needs balance of probabilities.
+
+Type: explain
+Q: Compare Parol evidence rule and Force majeure. What is each one, and what is the key difference between them?
+Model: What does the parol evidence rule do? It blocks outside evidence that contradicts a complete written contract. What does a force majeure clause do? It excuses performance when extraordinary events outside control occur.

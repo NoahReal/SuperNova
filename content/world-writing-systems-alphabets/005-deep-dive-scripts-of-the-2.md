@@ -105,3 +105,11 @@ Why: One of the earliest writing systems. Used for accounts and law.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tamil script, Cherokee syllabary, Canadian Aboriginal syllabics, Mayan glyphs).
 Model: What is special about Tamil? One of the oldest living scripts, with 12 vowels and 18 consonants. Who created the Cherokee syllabary? Sequoyah in the 1820s. What are Canadian Aboriginal syllabics? A writing system for Cree, Inuktitut and other languages.
+
+Type: explain
+Q: Compare Tamil script and Cherokee syllabary. What is each one, and what is the key difference between them?
+Model: What is special about Tamil? One of the oldest living scripts, with 12 vowels and 18 consonants. Who created the Cherokee syllabary? Sequoyah in the 1820s.
+
+Type: explain
+Q: Compare Canadian Aboriginal syllabics and Mayan glyphs. What is each one, and what is the key difference between them?
+Model: What are Canadian Aboriginal syllabics? A writing system for Cree, Inuktitut and other languages. How did Maya writing work? It combined logograms and syllable signs.

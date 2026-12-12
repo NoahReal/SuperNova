@@ -105,3 +105,11 @@ Why: Reintroduce keystone species. Conflicts with local land use.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Carbon sinks, Wetlands, Sustainable yield, Ecological footprint).
 Model: Why are forests and peatlands important? They store large amounts of carbon. What do wetlands do? Filter water, absorb floods and shelter wildlife. What is maximum sustainable yield? The largest harvest that can be taken without depleting the stock.
+
+Type: explain
+Q: Compare Carbon sinks and Wetlands. What is each one, and what is the key difference between them?
+Model: Why are forests and peatlands important? They store large amounts of carbon. What do wetlands do? Filter water, absorb floods and shelter wildlife.
+
+Type: explain
+Q: Compare Sustainable yield and Ecological footprint. What is each one, and what is the key difference between them?
+Model: What is maximum sustainable yield? The largest harvest that can be taken without depleting the stock. What does the ecological footprint measure? Human demand on nature in land area needed.

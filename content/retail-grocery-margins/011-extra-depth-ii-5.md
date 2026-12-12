@@ -106,3 +106,11 @@ Why: Seamless. One.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rent, Labour, Self checkout, Food waste).
 Model: Why is rent a big retail cost? Location drives sales. What is retail's biggest operating expense? Labour. Why use self-checkout? Reduce labour costs, but shrink can rise.
+
+Type: explain
+Q: Compare Rent and Labour. What is each one, and what is the key difference between them?
+Model: Why is rent a big retail cost? Location drives sales. What is retail's biggest operating expense? Labour.
+
+Type: explain
+Q: Compare Self checkout and Food waste. What is each one, and what is the key difference between them?
+Model: Why use self-checkout? Reduce labour costs, but shrink can rise. How can retailers reduce food waste? Better forecasting and markdowns.

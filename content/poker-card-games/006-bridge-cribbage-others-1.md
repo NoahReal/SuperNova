@@ -94,3 +94,11 @@ Why: Points accumulate from pegging, hands and the crib. The skunk line at 91 do
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bridge: high card points, Bridge: the contract, Bridge: 1NT opening, Cribbage: counting 15).
 Model: How do you value a bridge hand? Count A=4, K=3, Q=2, J=1, 12-13 points typically opens bidding. How does a bridge contract work? Partnerships bid how many tricks above six they will take and in what trump suit (or notrump), the highest bidder tries to make it. What does a 1NT opening bid show? A balanced hand with 15-17 high-card points.
+
+Type: explain
+Q: Compare Bridge: high card points and Bridge: the contract. What is each one, and what is the key difference between them?
+Model: How do you value a bridge hand? Count A=4, K=3, Q=2, J=1, 12-13 points typically opens bidding. How does a bridge contract work? Partnerships bid how many tricks above six they will take and in what trump suit (or notrump), the highest bidder tries to make it.
+
+Type: explain
+Q: Compare Bridge: 1NT opening and Cribbage: counting 15. What is each one, and what is the key difference between them?
+Model: What does a 1NT opening bid show? A balanced hand with 15-17 high-card points. How do you score in cribbage hands? 2 points for each combination totalling 15, 2 for each pair, 1 per card in a run (3+), 4-5 for a flush, 1 for nobs.

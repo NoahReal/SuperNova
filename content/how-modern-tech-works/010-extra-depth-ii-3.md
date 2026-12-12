@@ -105,3 +105,11 @@ Why: Privacy. Provider reads.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (5G, GPS, Bluetooth, Touchscreen).
 Model: What does 5G offer? Faster speeds and lower latency. How does GPS find your position? By timing signals from several satellites. What is Bluetooth for? Short-range wireless connections.
+
+Type: explain
+Q: Compare 5G and GPS. What is each one, and what is the key difference between them?
+Model: What does 5G offer? Faster speeds and lower latency. How does GPS find your position? By timing signals from several satellites.
+
+Type: explain
+Q: Compare Bluetooth and Touchscreen. What is each one, and what is the key difference between them?
+Model: What is Bluetooth for? Short-range wireless connections. How do capacitive touchscreens work? They sense the finger's electrical charge.

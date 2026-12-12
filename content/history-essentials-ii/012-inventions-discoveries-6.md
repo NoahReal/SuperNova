@@ -29,35 +29,43 @@ Canadian inventions: Basketball (Naismith), snowmobile, IMAX, Wonderbra, insulin
 ## Questions
 
 Type: short
-Q: Which item fits this description: ARPANET, Cerf and Kahn
+Q: ARPANET, Cerf and Kahn. Which thing is this?
 A: Internet
 Choices: Photography ; Wheel
 
 Type: short
-Q: Which item fits this description: Tim Berners-Lee
+Q: Tim Berners-Lee. Which thing is this?
 A: World Wide Web
 Choices: Television ; Fire control
 
 Type: short
-Q: Which item fits this description: Computers in every pocket.
+Q: Computers in every pocket. Which thing is this?
 A: Smartphone
 Choices: Nuclear fission ; Television
 
 Type: short
-Q: Which item fits this description: Doudna and Charpentier
+Q: Doudna and Charpentier. Which thing is this?
 A: CRISPR gene editing
 Choices: Jet engine ; Microscope
 
 Type: short
-Q: Which item fits this description: Fast COVID-19 vaccines, Nobel 2023.
+Q: Fast COVID-19 vaccines, Nobel 2023. Which thing is this?
 A: mRNA vaccines
 Choices: Writing ; Dynamite
 
 Type: short
-Q: Which item fits this description: Basketball (Naismith), snowmobile, IMAX, Wonderbra, insulin, the paint roller, Java (James Gosling), Canadarm.
+Q: Basketball (Naismith), snowmobile, IMAX, Wonderbra, insulin, the paint roller, Java (James Gosling), Canadarm. Which thing is this?
 A: Canadian inventions
 Choices: Paper ; Compass
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Internet, World Wide Web, Smartphone, CRISPR gene editing).
 Model: Internet: ARPANET, Cerf and Kahn. World Wide Web: Tim Berners-Lee. Smartphone: Computers in every pocket.
+
+Type: explain
+Q: Compare Internet and World Wide Web. What is each one, and what is the key difference between them?
+Model: Internet: ARPANET, Cerf and Kahn. World Wide Web: Tim Berners-Lee.
+
+Type: explain
+Q: Compare Smartphone and CRISPR gene editing. What is each one, and what is the key difference between them?
+Model: Smartphone: Computers in every pocket. CRISPR gene editing: Doudna and Charpentier.

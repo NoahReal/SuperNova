@@ -97,3 +97,11 @@ Why: Lima sits on a coast, in or beside a desert and as a national capital, at a
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ushuaia, Santiago, Valparaíso, Lima).
 Model: Where is Ushuaia, and what is it best known for? Argentina. The southernmost city, the gateway to Antarctica. Where is Santiago, and what is it best known for? Chile. Capital framed by the snowy Andes. Where is Valparaíso, and what is it best known for? Chile. Hillside port with painted houses and street art.
+
+Type: explain
+Q: Compare Ushuaia and Santiago. What is each one, and what is the key difference between them?
+Model: Where is Ushuaia, and what is it best known for? Argentina. The southernmost city, the gateway to Antarctica. Where is Santiago, and what is it best known for? Chile. Capital framed by the snowy Andes.
+
+Type: explain
+Q: Compare Valparaíso and Lima. What is each one, and what is the key difference between them?
+Model: Where is Valparaíso, and what is it best known for? Chile. Hillside port with painted houses and street art. Where is Lima, and what is it best known for? Peru. Peru's capital on the Pacific, famed for ceviche.

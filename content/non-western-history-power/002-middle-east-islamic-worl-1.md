@@ -70,3 +70,11 @@ Why: Concessions to Western firms later gave way to nationalisation and OPEC. Oi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Early caliphates, House of Wisdom, Ottoman Empire, Oil and the modern Middle East).
 Model: How did the Islamic caliphates expand so fast in the 7th century? Exhausted Byzantine and Persian empires, unified Arab armies and tolerant tax policy for conquered peoples. What was the Abbasid House of Wisdom? A Baghdad centre that translated Greek, Persian and Indian works and advanced algebra, optics and medicine. How did the Ottomans rule a diverse empire for 600 years? The millet system gave religious communities self-governance, and the devshirme and Janissaries built a loyal military.
+
+Type: explain
+Q: Compare Early caliphates and House of Wisdom. What is each one, and what is the key difference between them?
+Model: How did the Islamic caliphates expand so fast in the 7th century? Exhausted Byzantine and Persian empires, unified Arab armies and tolerant tax policy for conquered peoples. What was the Abbasid House of Wisdom? A Baghdad centre that translated Greek, Persian and Indian works and advanced algebra, optics and medicine.
+
+Type: explain
+Q: Compare Ottoman Empire and Oil and the modern Middle East. What is each one, and what is the key difference between them?
+Model: How did the Ottomans rule a diverse empire for 600 years? The millet system gave religious communities self-governance, and the devshirme and Janissaries built a loyal military. Why did oil reshape Middle East politics? Huge reserves gave rulers revenue independent of taxation and made the region a strategic prize.

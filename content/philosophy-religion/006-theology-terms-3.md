@@ -31,35 +31,43 @@ Karma: Actions shape future consequences and rebirths.
 ## Questions
 
 Type: short
-Q: Which theology term fits this description: "Striving", mainly inner struggle for faith, also defensive war.
+Q: "Striving", mainly inner struggle for faith, also defensive war. Which theology term is this?
 A: Jihad
 Choices: Ummah ; Tawhid
 
 Type: short
-Q: Which theology term fits this description: The global Muslim community.
+Q: The global Muslim community. Which theology term is this?
 A: Ummah
 Choices: Atheism ; Samsara
 
 Type: short
-Q: Which theology term fits this description: God's agreement with Abraham and Israel.
+Q: God's agreement with Abraham and Israel. Which theology term is this?
 A: Covenant
 Choices: Salvation / grace ; Resurrection
 
 Type: short
-Q: Which theology term fits this description: Day of rest from Friday sunset to Saturday night.
+Q: Day of rest from Friday sunset to Saturday night. Which theology term is this?
 A: Shabbat
 Choices: Kami ; Atman and Brahman
 
 Type: short
-Q: Which theology term fits this description: Dietary laws (pork forbidden in both).
+Q: Dietary laws (pork forbidden in both). Which theology term is this?
 A: Kosher / halal
 Choices: Tawhid ; Yin and yang
 
 Type: short
-Q: Which theology term fits this description: Actions shape future consequences and rebirths.
+Q: Actions shape future consequences and rebirths. Which theology term is this?
 A: Karma
 Choices: Apologetics ; Atman and Brahman
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jihad, Ummah, Covenant, Shabbat).
 Model: Jihad: "Striving", mainly inner struggle for faith, also defensive war. Ummah: The global Muslim community. Covenant: God's agreement with Abraham and Israel.
+
+Type: explain
+Q: Compare Jihad and Ummah. What is each one, and what is the key difference between them?
+Model: Jihad: "Striving", mainly inner struggle for faith, also defensive war. Ummah: The global Muslim community.
+
+Type: explain
+Q: Compare Covenant and Shabbat. What is each one, and what is the key difference between them?
+Model: Covenant: God's agreement with Abraham and Israel. Shabbat: Day of rest from Friday sunset to Saturday night.

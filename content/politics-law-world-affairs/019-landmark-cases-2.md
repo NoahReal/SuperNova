@@ -31,40 +31,48 @@ Citizens United v. FEC: Allowed unlimited independent political spending by corp
 ## Questions
 
 Type: short
-Q: Which landmark case fits this description: Recognised a constitutional right to abortion, overturned in 2022.
+Q: Recognised a constitutional right to abortion, overturned in 2022. Which landmark case is this?
 A: Roe v. Wade
 Choices: Plessy v. Ferguson ; Brown v. Board of Education
 
 Type: short
-Q: Which landmark case fits this description: Created the test for when Charter rights can be reasonably limited (section 1).
+Q: Created the test for when Charter rights can be reasonably limited (section 1). Which landmark case is this?
 A: R. v. Oakes
 Choices: Trump v. United States ; Citizens United v. FEC
 
 Type: short
-Q: Which landmark case fits this description: Struck down Canada's abortion law.
+Q: Struck down Canada's abortion law. Which landmark case is this?
 A: R. v. Morgentaler
 Choices: Citizens United v. FEC ; Obergefell v. Hodges
 
 Type: short
-Q: Which landmark case fits this description: Defined Aboriginal title and allowed oral history as evidence.
+Q: Defined Aboriginal title and allowed oral history as evidence. Which landmark case is this?
 A: Delgamuukw v. British Columbia
 Choices: Dred Scott v. Sandford ; Dobbs v. Jackson
 
 Type: short
-Q: Which landmark case fits this description: Quebec cannot secede unilaterally, but a clear vote would require negotiation.
+Q: Quebec cannot secede unilaterally, but a clear vote would require negotiation. Which landmark case is this?
 A: Reference re Secession of Quebec
 Choices: Edwards v. Canada (Persons Case) ; Tsilhqot'in Nation v. BC
 
 Type: short
-Q: Which landmark case fits this description: Ended the Florida recount, deciding the 2000 election.
+Q: Ended the Florida recount, deciding the 2000 election. Which landmark case is this?
 A: Bush v. Gore
 Choices: Dred Scott v. Sandford ; Roe v. Wade
 
 Type: short
-Q: Which landmark case fits this description: Allowed unlimited independent political spending by corporations and unions.
+Q: Allowed unlimited independent political spending by corporations and unions. Which landmark case is this?
 A: Citizens United v. FEC
 Choices: Dobbs v. Jackson ; Obergefell v. Hodges
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Roe v. Wade, R. v. Oakes, R. v. Morgentaler, Delgamuukw v. British Columbia).
 Model: Roe v. Wade: Recognised a constitutional right to abortion, overturned in 2022. R. v. Oakes: Created the test for when Charter rights can be reasonably limited (section 1). R. v. Morgentaler: Struck down Canada's abortion law.
+
+Type: explain
+Q: Compare Roe v. Wade and R. v. Oakes. What is each one, and what is the key difference between them?
+Model: Roe v. Wade: Recognised a constitutional right to abortion, overturned in 2022. R. v. Oakes: Created the test for when Charter rights can be reasonably limited (section 1).
+
+Type: explain
+Q: Compare R. v. Morgentaler and Delgamuukw v. British Columbia. What is each one, and what is the key difference between them?
+Model: R. v. Morgentaler: Struck down Canada's abortion law. Delgamuukw v. British Columbia: Defined Aboriginal title and allowed oral history as evidence.

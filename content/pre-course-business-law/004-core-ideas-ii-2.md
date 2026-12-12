@@ -107,3 +107,11 @@ Why: Breaching a condition allows termination. Calling every term a condition.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Contract formation, Offer vs invitation, Acceptance, Consideration).
 Model: What are the essentials of a valid contract? Offer, acceptance, consideration, intention to create legal relations and capacity. What is an invitation to treat? An invitation to make offers, such as a store display or advertisement, not an offer itself. When does acceptance generally take effect by mail? When it is posted, under the postal rule, though instantaneous communication differs.
+
+Type: explain
+Q: Compare Contract formation and Offer vs invitation. What is each one, and what is the key difference between them?
+Model: What are the essentials of a valid contract? Offer, acceptance, consideration, intention to create legal relations and capacity. What is an invitation to treat? An invitation to make offers, such as a store display or advertisement, not an offer itself.
+
+Type: explain
+Q: Compare Acceptance and Consideration. What is each one, and what is the key difference between them?
+Model: When does acceptance generally take effect by mail? When it is posted, under the postal rule, though instantaneous communication differs. What is consideration? Something of value exchanged by each party.

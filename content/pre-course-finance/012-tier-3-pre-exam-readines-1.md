@@ -70,3 +70,11 @@ Why: Informs investing strategy questions. Confusing efficient with always corre
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cash flows not earnings, Sunk costs, Leverage effect, Efficient markets).
 Model: Why do NPV analyses use cash flows rather than accounting profit? Cash is what can be reinvested, accounting profit includes non-cash and allocated items. Should money already spent on a project affect the decision to continue? No, only future incremental cash flows matter. How does debt affect risk to shareholders? It magnifies returns up and down, raising equity risk and required return.
+
+Type: explain
+Q: Compare Cash flows not earnings and Sunk costs. What is each one, and what is the key difference between them?
+Model: Why do NPV analyses use cash flows rather than accounting profit? Cash is what can be reinvested, accounting profit includes non-cash and allocated items. Should money already spent on a project affect the decision to continue? No, only future incremental cash flows matter.
+
+Type: explain
+Q: Compare Leverage effect and Efficient markets. What is each one, and what is the key difference between them?
+Model: How does debt affect risk to shareholders? It magnifies returns up and down, raising equity risk and required return. What does the weak-form efficient market hypothesis claim? Past prices cannot be used to earn abnormal returns.

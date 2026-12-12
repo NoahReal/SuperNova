@@ -94,3 +94,11 @@ Why: Helps catch errors in applied problems. Dropping units mid-way.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Optimisation, Critical points, Eigenvalue, Linear independence).
 Model: How do you find a maximum of a function? Set the derivative to zero and check the second derivative or endpoints. What is a critical point? A point where the derivative is zero or undefined. What is an eigenvector? A vector whose direction stays the same under a transformation, scaled by its eigenvalue.
+
+Type: explain
+Q: Compare Optimisation and Critical points. What is each one, and what is the key difference between them?
+Model: How do you find a maximum of a function? Set the derivative to zero and check the second derivative or endpoints. What is a critical point? A point where the derivative is zero or undefined.
+
+Type: explain
+Q: Compare Eigenvalue and Linear independence. What is each one, and what is the key difference between them?
+Model: What is an eigenvector? A vector whose direction stays the same under a transformation, scaled by its eigenvalue. What does linear independence mean? No vector in the set can be built from the others.

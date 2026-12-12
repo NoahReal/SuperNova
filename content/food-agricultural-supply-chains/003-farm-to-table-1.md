@@ -94,3 +94,11 @@ Why: Pumping exceeds recharge. When wells run dry, farmland goes out of producti
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Commodity grain trading, Fertilizer dependence, Crop yields, Meatpacking concentration).
 Model: Who dominates world grain trade? A few merchants such as ADM, Bunge, Cargill and Louis Dreyfus (the ABCD firms). Why does fertilizer matter for food supply? Nitrogen fertilizer from the Haber-Bosch process supports about half the world's food. What drove the rise in crop yields? Improved seeds, fertilizer, irrigation and machinery in the Green Revolution.
+
+Type: explain
+Q: Compare Commodity grain trading and Fertilizer dependence. What is each one, and what is the key difference between them?
+Model: Who dominates world grain trade? A few merchants such as ADM, Bunge, Cargill and Louis Dreyfus (the ABCD firms). Why does fertilizer matter for food supply? Nitrogen fertilizer from the Haber-Bosch process supports about half the world's food.
+
+Type: explain
+Q: Compare Crop yields and Meatpacking concentration. What is each one, and what is the key difference between them?
+Model: What drove the rise in crop yields? Improved seeds, fertilizer, irrigation and machinery in the Green Revolution. Why is meatpacking concentrated? Economies of scale favor a few large plants, with four firms processing most US beef.

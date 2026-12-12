@@ -116,3 +116,11 @@ Why: Slow water and trap sediment. Drained for farming and development.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fertilizer runoff, Organic farming, GMO crops, Farm subsidies).
 Model: What does fertilizer runoff cause? Nutrient pollution produces algal blooms and dead zones. What defines organic farming? It avoids synthetic pesticides and fertilizers, using rotation and compost. What are GMO crops? Plants with genes altered, for traits like pest resistance.
+
+Type: explain
+Q: Compare Fertilizer runoff and Organic farming. What is each one, and what is the key difference between them?
+Model: What does fertilizer runoff cause? Nutrient pollution produces algal blooms and dead zones. What defines organic farming? It avoids synthetic pesticides and fertilizers, using rotation and compost.
+
+Type: explain
+Q: Compare GMO crops and Farm subsidies. What is each one, and what is the key difference between them?
+Model: What are GMO crops? Plants with genes altered, for traits like pest resistance. Why do governments subsidize farmers? To stabilize income and secure food supply.

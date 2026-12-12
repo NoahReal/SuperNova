@@ -118,3 +118,11 @@ Why: Japan and Italy are examples. Immigration and automation help.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Plains and Steppe, Chokepoints and power, Rivers and civilization, Island nations).
 Model: Why is Russia vulnerable to invasion? Flat open plains offer few natural barriers. Why do chokepoints matter in geopolitics? A few narrow passages carry much of the world's trade and energy. Why did early civilisations rise on rivers? Rivers gave water, fertile soil and transport.
+
+Type: explain
+Q: Compare Great Plains and Steppe and Chokepoints and power. What is each one, and what is the key difference between them?
+Model: Why is Russia vulnerable to invasion? Flat open plains offer few natural barriers. Why do chokepoints matter in geopolitics? A few narrow passages carry much of the world's trade and energy.
+
+Type: explain
+Q: Compare Rivers and civilization and Island nations. What is each one, and what is the key difference between them?
+Model: Why did early civilisations rise on rivers? Rivers gave water, fertile soil and transport. How does geography shape island nations? Surrounding seas give natural defence but limit land and resources.

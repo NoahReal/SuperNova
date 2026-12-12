@@ -106,3 +106,11 @@ Why: The Hu Line splits the country. Water shortage in the north drove the South
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mekong River, Ganges plain, Monsoon, Himalaya-Tibet water).
 Model: Why is the Mekong important? It runs through six countries, feeding rice deltas and fisheries for about 60 million people. Why is the Indo-Gangetic plain so densely populated? Fertile alluvial soil and monsoon rain support intensive farming. What is the monsoon? A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
+
+Type: explain
+Q: Compare Mekong River and Ganges plain. What is each one, and what is the key difference between them?
+Model: Why is the Mekong important? It runs through six countries, feeding rice deltas and fisheries for about 60 million people. Why is the Indo-Gangetic plain so densely populated? Fertile alluvial soil and monsoon rain support intensive farming.
+
+Type: explain
+Q: Compare Monsoon and Himalaya-Tibet water. What is each one, and what is the key difference between them?
+Model: What is the monsoon? A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia. Why is the Tibetan Plateau called the Third Pole? Its glaciers feed rivers like the Indus, Ganges, Yangtze and Mekong used by about a billion people.

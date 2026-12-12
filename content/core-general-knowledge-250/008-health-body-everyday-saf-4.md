@@ -68,3 +68,11 @@ Choices: Keep cold foods cold, cook meats to safe internal temperatures, and pre
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Emergency numbers, UV protection, Ergonomics & posture, Stress vs. burnout).
 Model: Explain: Emergency numbers. Know local emergency numbers (e.g., 911 in North America, 999/112 in the UK/Europe) and state location clearly first. Explain: UV protection. Prolonged UV exposure damages skin DNA and increases skin cancer risk—sunscreen, shade, and hats help. Explain: Ergonomics & posture. Adjusting screen height, chair support, and taking movement breaks prevents repetitive strain.
+
+Type: explain
+Q: Compare Emergency numbers and UV protection. What is each one, and what is the key difference between them?
+Model: Explain: Emergency numbers. Know local emergency numbers (e.g., 911 in North America, 999/112 in the UK/Europe) and state location clearly first. Explain: UV protection. Prolonged UV exposure damages skin DNA and increases skin cancer risk—sunscreen, shade, and hats help.
+
+Type: explain
+Q: Compare Ergonomics & posture and Stress vs. burnout. What is each one, and what is the key difference between them?
+Model: Explain: Ergonomics & posture. Adjusting screen height, chair support, and taking movement breaks prevents repetitive strain. Explain: Stress vs. burnout. Acute stress mobilizes energy, chronic unaddressed stress can lead to emotional, physical, and mental exhaustion.

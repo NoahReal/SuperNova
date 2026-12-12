@@ -106,3 +106,11 @@ Why: Windows, macOS. App.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Binary, Bit byte, CPU, GPU).
 Model: Why do computers use binary? Two states are easy to represent electronically. How many bits are in a byte? Eight. What does a CPU do? Executes program instructions.
+
+Type: explain
+Q: Compare Binary and Bit byte. What is each one, and what is the key difference between them?
+Model: Why do computers use binary? Two states are easy to represent electronically. How many bits are in a byte? Eight.
+
+Type: explain
+Q: Compare CPU and GPU. What is each one, and what is the key difference between them?
+Model: What does a CPU do? Executes program instructions. What are GPUs good at? Many parallel calculations, like graphics and AI.

@@ -82,3 +82,11 @@ Why: Low-GI foods raise it more slowly. It ignores portion size and food combina
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Macronutrient energy, Protein function, Essential nutrients, Fibre).
 Model: How many calories per gram do carbs, protein and fat provide? Carbohydrate and protein 4 calories per gram, fat 9. What is protein needed for? Building and repairing tissue, enzymes and hormones. What does essential nutrient mean? The body cannot make it, so it must come from food.
+
+Type: explain
+Q: Compare Macronutrient energy and Protein function. What is each one, and what is the key difference between them?
+Model: How many calories per gram do carbs, protein and fat provide? Carbohydrate and protein 4 calories per gram, fat 9. What is protein needed for? Building and repairing tissue, enzymes and hormones.
+
+Type: explain
+Q: Compare Essential nutrients and Fibre. What is each one, and what is the key difference between them?
+Model: What does essential nutrient mean? The body cannot make it, so it must come from food. What does dietary fibre do? It aids digestion, helps control blood sugar and cholesterol, and feeds gut bacteria.

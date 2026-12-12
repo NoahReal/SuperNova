@@ -118,3 +118,11 @@ Why: Deuce at 40-40. 1,2,3.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (French Open, Nadal, Federer, Djokovic).
 Model: What surface is the French Open? Clay. How many French Opens did Nadal win? 14. How many Wimbledon titles did Federer win? Eight.
+
+Type: explain
+Q: Compare French Open and Nadal. What is each one, and what is the key difference between them?
+Model: What surface is the French Open? Clay. How many French Opens did Nadal win? 14.
+
+Type: explain
+Q: Compare Federer and Djokovic. What is each one, and what is the key difference between them?
+Model: How many Wimbledon titles did Federer win? Eight. Who holds the men's record for Grand Slam singles titles? Novak Djokovic.

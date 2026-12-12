@@ -117,3 +117,11 @@ Why: Article 5 covers collective defence. Calling it the UN.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Russia, Japan, Brazil, Mexico).
 Model: What is Russia's system? A federation with a strong presidency. What is Japan's system? A parliamentary constitutional monarchy with an emperor as symbol. What is Brazil's system? A federal presidential republic.
+
+Type: explain
+Q: Compare Russia and Japan. What is each one, and what is the key difference between them?
+Model: What is Russia's system? A federation with a strong presidency. What is Japan's system? A parliamentary constitutional monarchy with an emperor as symbol.
+
+Type: explain
+Q: Compare Brazil and Mexico. What is each one, and what is the key difference between them?
+Model: What is Brazil's system? A federal presidential republic. What is Mexico's system? A federal presidential republic.

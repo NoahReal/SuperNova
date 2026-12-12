@@ -33,45 +33,53 @@ Istanbul: Former Constantinople, straddling Europe and Asia on the Bosphorus.
 ## Questions
 
 Type: short
-Q: Which city fits this description: Southern Italian city near Pompeii, the birthplace of pizza.
+Q: Southern Italian city near Pompeii, the birthplace of pizza. Which city is this?
 A: Naples
 Choices: Seville ; Marseille
 
 Type: short
-Q: Which city fits this description: Bavarian capital, home of Oktoberfest and BMW.
+Q: Bavarian capital, home of Oktoberfest and BMW. Which city is this?
 A: Munich
 Choices: Cologne ; Milan
 
 Type: short
-Q: Which city fits this description: Germany's second city and biggest port.
+Q: Germany's second city and biggest port. Which city is this?
 A: Hamburg
 Choices: Berlin ; Cologne
 
 Type: short
-Q: Which city fits this description: Financial centre and seat of the European Central Bank.
+Q: Financial centre and seat of the European Central Bank. Which city is this?
 A: Frankfurt
 Choices: Naples ; Madrid
 
 Type: short
-Q: Which city fits this description: Rhine city with a giant Gothic cathedral.
+Q: Rhine city with a giant Gothic cathedral. Which city is this?
 A: Cologne
 Choices: Vilnius ; Madrid
 
 Type: short
-Q: Which city fits this description: Switzerland's largest city and banking centre.
+Q: Switzerland's largest city and banking centre. Which city is this?
 A: Zurich
 Choices: Strasbourg ; Frankfurt
 
 Type: short
-Q: Which city fits this description: Home of the UN's European office and the Red Cross.
+Q: Home of the UN's European office and the Red Cross. Which city is this?
 A: Geneva
 Choices: Manchester ; Moscow
 
 Type: short
-Q: Which city fits this description: Former Constantinople, straddling Europe and Asia on the Bosphorus.
+Q: Former Constantinople, straddling Europe and Asia on the Bosphorus. Which city is this?
 A: Istanbul
 Choices: London ; Strasbourg
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Naples, Munich, Hamburg, Frankfurt).
 Model: Naples: Southern Italian city near Pompeii, the birthplace of pizza. Munich: Bavarian capital, home of Oktoberfest and BMW. Hamburg: Germany's second city and biggest port.
+
+Type: explain
+Q: Compare Naples and Munich. What is each one, and what is the key difference between them?
+Model: Naples: Southern Italian city near Pompeii, the birthplace of pizza. Munich: Bavarian capital, home of Oktoberfest and BMW.
+
+Type: explain
+Q: Compare Hamburg and Frankfurt. What is each one, and what is the key difference between them?
+Model: Hamburg: Germany's second city and biggest port. Frankfurt: Financial centre and seat of the European Central Bank.

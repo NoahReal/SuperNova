@@ -105,3 +105,11 @@ Why: True black. Backlit.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inference, Blockchain, Cookies, Compression).
 Model: What is inference? Using a trained model to make predictions. What is a blockchain? A shared ledger of linked, tamper-resistant records. What are cookies? Small files that sites store to remember you.
+
+Type: explain
+Q: Compare Inference and Blockchain. What is each one, and what is the key difference between them?
+Model: What is inference? Using a trained model to make predictions. What is a blockchain? A shared ledger of linked, tamper-resistant records.
+
+Type: explain
+Q: Compare Cookies and Compression. What is each one, and what is the key difference between them?
+Model: What are cookies? Small files that sites store to remember you. What is data compression? Reducing file size by removing redundancy.

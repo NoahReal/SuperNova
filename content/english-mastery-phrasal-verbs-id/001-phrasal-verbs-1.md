@@ -118,3 +118,11 @@ Why: Example: The argument doesn't hold up under scrutiny. Also means to rob at 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Carry out, Put off, Call off, Bring up).
 Model: What does the phrasal verb “carry out” mean? To perform or complete a task, plan or investigation. What does the phrasal verb “put off” mean? To postpone something, or to discourage someone. What does the phrasal verb “call off” mean? To cancel something that was planned.
+
+Type: explain
+Q: Compare Carry out and Put off. What is each one, and what is the key difference between them?
+Model: What does the phrasal verb “carry out” mean? To perform or complete a task, plan or investigation. What does the phrasal verb “put off” mean? To postpone something, or to discourage someone.
+
+Type: explain
+Q: Compare Call off and Bring up. What is each one, and what is the key difference between them?
+Model: What does the phrasal verb “call off” mean? To cancel something that was planned. What does the phrasal verb “bring up” mean? To mention a topic, or to raise a child.

@@ -117,3 +117,16 @@ Why: Tie each achievement to one name and a decade. Many policies span governmen
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pierre Trudeau: signature legacy, Joe Clark: Petro-Canada plan, Joe Clark: Budget defeat, Joe Clark: signature legacy).
 Model: Name two things Pierre Trudeau is remembered for. Official Languages Act, Constitution Act 1982. Which prime minister is linked to Petro-Canada plan (promised to sell Petro-Canada and cut taxes on mortgage interest)? Joe Clark. Which prime minister is linked to Budget defeat (lost a confidence vote on the December 1979 budget)? Joe Clark.
+
+Type: explain
+Q: Compare Pierre Trudeau: signature legacy and Joe Clark: Petro-Canada plan. What is each one, and what is the key difference between them?
+Model: Name two things Pierre Trudeau is remembered for. Official Languages Act, Constitution Act 1982. Which prime minister is linked to Petro-Canada plan (promised to sell Petro-Canada and cut taxes on mortgage interest)? Joe Clark.
+
+Type: explain
+Q: Compare Joe Clark: Budget defeat and Joe Clark: signature legacy. What is each one, and what is the key difference between them?
+Model: Which prime minister is linked to Budget defeat (lost a confidence vote on the December 1979 budget)? Joe Clark. Name two things Joe Clark is remembered for. Petro-Canada plan, Budget defeat.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Joe Clark: Budget defeat ; Pierre Trudeau: signature legacy ; John Turner: Free trade debate
+Why: Joe Clark: Budget defeat: 1979. Pierre Trudeau: signature legacy: 1982. John Turner: Free trade debate: 1988.

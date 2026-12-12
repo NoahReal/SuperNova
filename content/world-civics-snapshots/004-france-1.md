@@ -80,3 +80,11 @@ Why: Separation of church and state in 1905. Different from religious hostility.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (French Fifth Republic, French president, French parliament, Cohabitation).
 Model: Which system governs France? The Fifth Republic, established in 1958. How is the French president elected? By two-round direct vote for five-year terms. What are the two houses of the French Parliament? The National Assembly and the Senate.
+
+Type: explain
+Q: Compare French Fifth Republic and French president. What is each one, and what is the key difference between them?
+Model: Which system governs France? The Fifth Republic, established in 1958. How is the French president elected? By two-round direct vote for five-year terms.
+
+Type: explain
+Q: Compare French parliament and Cohabitation. What is each one, and what is the key difference between them?
+Model: What are the two houses of the French Parliament? The National Assembly and the Senate. What is cohabitation in France? President and PM come from opposing camps.

@@ -106,3 +106,11 @@ Why: If it satisfies every condition it is right. Trusting a first impression.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (First check, Second check, Interleaving, Time management).
 Model: What should you check first in a number sequence? The differences between terms. If the differences are not constant in a sequence, what should you try next? Ratios, then differences of differences. What if a sequence looks random? Check whether two sequences alternate.
+
+Type: explain
+Q: Compare First check and Second check. What is each one, and what is the key difference between them?
+Model: What should you check first in a number sequence? The differences between terms. If the differences are not constant in a sequence, what should you try next? Ratios, then differences of differences.
+
+Type: explain
+Q: Compare Interleaving and Time management. What is each one, and what is the key difference between them?
+Model: What if a sequence looks random? Check whether two sequences alternate. How should you handle a very hard question on a timed test? Mark it, move on and return later.

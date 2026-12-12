@@ -97,3 +97,11 @@ Why: Kelowna sits near mountains, at about 49.9°N, 119.5°W. Place it on the ma
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fredericton, Whitehorse, Banff, Kelowna).
 Model: Where is Fredericton, and what is it best known for? Canada. The capital of New Brunswick on the Saint John River. Where is Whitehorse, and what is it best known for? Canada. Yukon's capital on the Alaska Highway. Where is Banff, and what is it best known for? Canada. Mountain resort town in the Rocky Mountain national park.
+
+Type: explain
+Q: Compare Fredericton and Whitehorse. What is each one, and what is the key difference between them?
+Model: Where is Fredericton, and what is it best known for? Canada. The capital of New Brunswick on the Saint John River. Where is Whitehorse, and what is it best known for? Canada. Yukon's capital on the Alaska Highway.
+
+Type: explain
+Q: Compare Banff and Kelowna. What is each one, and what is the key difference between them?
+Model: Where is Banff, and what is it best known for? Canada. Mountain resort town in the Rocky Mountain national park. Where is Kelowna, and what is it best known for? Canada. Lake Okanagan wine and orchard country.

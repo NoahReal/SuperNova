@@ -93,3 +93,11 @@ Why: Forced bets give players something to fight for, rotating position keeps it
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Three of a kind, Two pair and one pair, High card, Texas Hold'em basics).
 Model: What is a set versus trips? A set uses a pocket pair plus one on board (hidden), trips use one in hand plus a pair on board (visible). How do two pair hands compare? Compare the highest pair, then the second pair, then the kicker. What wins when no one has a pair or better? The highest card, then the next highest until a difference is found.
+
+Type: explain
+Q: Compare Three of a kind and Two pair and one pair. What is each one, and what is the key difference between them?
+Model: What is a set versus trips? A set uses a pocket pair plus one on board (hidden), trips use one in hand plus a pair on board (visible). How do two pair hands compare? Compare the highest pair, then the second pair, then the kicker.
+
+Type: explain
+Q: Compare High card and Texas Hold'em basics. What is each one, and what is the key difference between them?
+Model: What wins when no one has a pair or better? The highest card, then the next highest until a difference is found. How is a hand of Texas Hold'em played? Each player gets two private cards, and five community cards are dealt (flop of three, turn, river), best five-card hand wins.

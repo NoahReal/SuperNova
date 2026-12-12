@@ -32,45 +32,53 @@ Gothic: Pointed arches, flying buttresses, stained glass; Notre-Dame and Chartre
 ## Questions
 
 Type: short
-Q: Which art movement fits this description: Cave paintings of animals, hand stencils and carved figurines.
+Q: Cave paintings of animals, hand stencils and carved figurines. Which art movement is this?
 A: Prehistoric art
 Choices: Ancient Egyptian art ; Realism
 
 Type: short
-Q: Which art movement fits this description: Strict rules: figures shown with head in profile and torso facing forward, made for the afterlife.
+Q: Strict rules: figures shown with head in profile and torso facing forward, made for the afterlife. Which art movement is this?
 A: Ancient Egyptian art
 Choices: Art Deco ; Classical Greek art
 
 Type: short
-Q: Which art movement fits this description: Idealised human bodies, balance and proportion, Parthenon sculptures.
+Q: Idealised human bodies, balance and proportion, Parthenon sculptures. Which art movement is this?
 A: Classical Greek art
 Choices: De Stijl / Bauhaus ; Street art
 
 Type: short
-Q: Which art movement fits this description: Realistic portrait busts, mosaics, frescoes (Pompeii) and engineering like the Pantheon.
+Q: Realistic portrait busts, mosaics, frescoes (Pompeii) and engineering like the Pantheon. Which art movement is this?
 A: Roman art
 Choices: Fauvism ; Art Nouveau
 
 Type: short
-Q: Which art movement fits this description: Gold backgrounds, mosaics and religious icons, Hagia Sophia.
+Q: Gold backgrounds, mosaics and religious icons, Hagia Sophia. Which art movement is this?
 A: Byzantine art
 Choices: Futurism ; High Renaissance
 
 Type: short
-Q: Which art movement fits this description: Geometric patterns, arabesques and calligraphy, Alhambra, Taj Mahal.
+Q: Geometric patterns, arabesques and calligraphy, Alhambra, Taj Mahal. Which art movement is this?
 A: Islamic art
 Choices: Contemporary art ; Northern Renaissance
 
 Type: short
-Q: Which art movement fits this description: Thick walls, round arches, carved church portals.
+Q: Thick walls, round arches, carved church portals. Which art movement is this?
 A: Romanesque
 Choices: Dada ; Contemporary art
 
 Type: short
-Q: Which art movement fits this description: Pointed arches, flying buttresses, stained glass, Notre-Dame and Chartres.
+Q: Pointed arches, flying buttresses, stained glass, Notre-Dame and Chartres. Which art movement is this?
 A: Gothic
 Choices: Fauvism ; Dutch Golden Age
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prehistoric art, Ancient Egyptian art, Classical Greek art, Roman art).
 Model: Prehistoric art: Cave paintings of animals, hand stencils and carved figurines. Ancient Egyptian art: Strict rules: figures shown with head in profile and torso facing forward, made for the afterlife. Classical Greek art: Idealised human bodies, balance and proportion, Parthenon sculptures.
+
+Type: explain
+Q: Compare Prehistoric art and Ancient Egyptian art. What is each one, and what is the key difference between them?
+Model: Prehistoric art: Cave paintings of animals, hand stencils and carved figurines. Ancient Egyptian art: Strict rules: figures shown with head in profile and torso facing forward, made for the afterlife.
+
+Type: explain
+Q: Compare Classical Greek art and Roman art. What is each one, and what is the key difference between them?
+Model: Classical Greek art: Idealised human bodies, balance and proportion, Parthenon sculptures. Roman art: Realistic portrait busts, mosaics, frescoes (Pompeii) and engineering like the Pantheon.

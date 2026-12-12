@@ -117,3 +117,11 @@ Why: V=IR. P=IV.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Second law, Efficiency, Heat exchanger, Bernoulli).
 Model: What does the second law say? Entropy of an isolated system tends to increase. What limits heat engine efficiency? The temperatures of hot and cold reservoirs. What does a heat exchanger do? Transfers heat between fluids.
+
+Type: explain
+Q: Compare Second law and Efficiency. What is each one, and what is the key difference between them?
+Model: What does the second law say? Entropy of an isolated system tends to increase. What limits heat engine efficiency? The temperatures of hot and cold reservoirs.
+
+Type: explain
+Q: Compare Heat exchanger and Bernoulli. What is each one, and what is the key difference between them?
+Model: What does a heat exchanger do? Transfers heat between fluids. What does Bernoulli's principle say? Faster fluid flow means lower pressure.

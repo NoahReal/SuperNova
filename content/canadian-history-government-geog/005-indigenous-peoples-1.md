@@ -118,3 +118,16 @@ Why: It lasted 78 days. It highlighted unresolved land disputes.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Treaties, Indian Act (deep dive), Residential schools (deep dive), Truth and Reconciliation).
 Model: What were the Numbered Treaties? Eleven treaties between 1871 and 1921 between the Crown and First Nations across much of the west and north. What is the Indian Act of 1876? A federal law controlling many aspects of First Nations life, status and reserves. What were Indian residential schools? Government-funded, church-run boarding schools that removed Indigenous children from families to assimilate them.
+
+Type: explain
+Q: Compare Treaties and Indian Act (deep dive). What is each one, and what is the key difference between them?
+Model: What were the Numbered Treaties? Eleven treaties between 1871 and 1921 between the Crown and First Nations across much of the west and north. What is the Indian Act of 1876? A federal law controlling many aspects of First Nations life, status and reserves.
+
+Type: explain
+Q: Compare Residential schools (deep dive) and Truth and Reconciliation. What is each one, and what is the key difference between them?
+Model: What were Indian residential schools? Government-funded, church-run boarding schools that removed Indigenous children from families to assimilate them. What did the Truth and Reconciliation Commission produce? A 2015 final report and 94 Calls to Action.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Louis Riel (deep dive) ; Treaties ; Indian Act (deep dive) ; Section 35 ; Truth and Reconciliation
+Why: Louis Riel (deep dive): 1869. Treaties: 1871. Indian Act (deep dive): 1876. Section 35: 1982. Truth and Reconciliation: 2015.

@@ -45,50 +45,58 @@ Canary Islands: Spanish volcanic islands off Africa.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Strait between Sicily and mainland Italy.
+Q: Strait between Sicily and mainland Italy. Which natural wonder or landmark is this?
 A: Strait of Messina
 Choices: English Channel ; Pompeii
 
 Type: short
-Q: Which nature & landmark fits this description: Straits linking the North Sea to the Baltic.
+Q: Straits linking the North Sea to the Baltic. Which natural wonder or landmark is this?
 A: Skagerrak and Kattegat
 Choices: Barents Sea ; Neuschwanstein Castle
 
 Type: short
-Q: Which nature & landmark fits this description: Black Sea peninsula annexed by Russia in 2014.
+Q: Black Sea peninsula annexed by Russia in 2014. Which natural wonder or landmark is this?
 A: Crimea
 Choices: Rock of Gibraltar ; Lake Ohrid
 
 Type: short
-Q: Which nature & landmark fits this description: Arctic peninsula with Murmansk.
+Q: Arctic peninsula with Murmansk. Which natural wonder or landmark is this?
 A: Kola Peninsula
 Choices: Cliffs of Moher ; Strait of Messina
 
 Type: short
-Q: Which nature & landmark fits this description: Celtic western French peninsula.
+Q: Celtic western French peninsula. Which natural wonder or landmark is this?
 A: Brittany
 Choices: Balkan Peninsula ; Carpathian Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Southwestern tip of England.
+Q: Southwestern tip of England. Which natural wonder or landmark is this?
 A: Cornwall
 Choices: Giant's Causeway ; Eurozone
 
 Type: short
-Q: Which nature & landmark fits this description: Island shared by the Republic of Ireland and Northern Ireland.
+Q: Island shared by the Republic of Ireland and Northern Ireland. Which natural wonder or landmark is this?
 A: Ireland (island)
 Choices: Thames ; Lake Lucerne
 
 Type: short
-Q: Which nature & landmark fits this description: Arctic archipelago with polar bears and the Global Seed Vault.
+Q: Arctic archipelago with polar bears and the Global Seed Vault. Which natural wonder or landmark is this?
 A: Svalbard
 Choices: Council of Europe ; Zuiderzee and Dutch polders
 
 Type: short
-Q: Which nature & landmark fits this description: Self-governing North Atlantic islands.
+Q: Self-governing North Atlantic islands. Which natural wonder or landmark is this?
 A: Faroe Islands
 Choices: Severn ; Strait of Gibraltar
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Strait of Messina, Øresund, Skagerrak and Kattegat, Jutland).
 Model: Strait of Messina: Strait between Sicily and mainland Italy. Øresund: Strait crossed by the Øresund Bridge between Copenhagen and Malmö. Skagerrak and Kattegat: Straits linking the North Sea to the Baltic.
+
+Type: explain
+Q: Compare Strait of Messina and Øresund. What is each one, and what is the key difference between them?
+Model: Strait of Messina: Strait between Sicily and mainland Italy. Øresund: Strait crossed by the Øresund Bridge between Copenhagen and Malmö.
+
+Type: explain
+Q: Compare Skagerrak and Kattegat and Jutland. What is each one, and what is the key difference between them?
+Model: Skagerrak and Kattegat: Straits linking the North Sea to the Baltic. Jutland: Peninsula forming mainland Denmark.

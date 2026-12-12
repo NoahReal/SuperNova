@@ -105,3 +105,11 @@ Why: Civics basics. Thinking rights have no duties.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Primary source, Secondary source, Chronology, Causation).
 Model: What is a primary source? Evidence created at the time, such as letters or records. What is a secondary source? An account written later that interprets evidence. Why does chronology matter? Order of events shows cause and effect.
+
+Type: explain
+Q: Compare Primary source and Secondary source. What is each one, and what is the key difference between them?
+Model: What is a primary source? Evidence created at the time, such as letters or records. What is a secondary source? An account written later that interprets evidence.
+
+Type: explain
+Q: Compare Chronology and Causation. What is each one, and what is the key difference between them?
+Model: Why does chronology matter? Order of events shows cause and effect. What is the difference between short-term and long-term causes? Triggers versus underlying conditions.

@@ -93,3 +93,11 @@ Why: Smog is smoke and fog. Many are informal.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Root cogn, Prefix un and in, Word borrowing, Latin plurals).
 Model: What does cogn mean? To know, as in recognise and cognition. How do negative prefixes differ? Un attaches to Germanic words, in to Latin ones. Why does English have so many French words? The Norman Conquest of 1066 made French the language of power.
+
+Type: explain
+Q: Compare Root cogn and Prefix un and in. What is each one, and what is the key difference between them?
+Model: What does cogn mean? To know, as in recognise and cognition. How do negative prefixes differ? Un attaches to Germanic words, in to Latin ones.
+
+Type: explain
+Q: Compare Word borrowing and Latin plurals. What is each one, and what is the key difference between them?
+Model: Why does English have so many French words? The Norman Conquest of 1066 made French the language of power. What are the plurals of datum and criterion? Data and criteria.

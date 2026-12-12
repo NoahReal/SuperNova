@@ -82,3 +82,11 @@ Why: Evolution core. Thinking individuals evolve in their lifetime.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cell membrane, Mitochondria, DNA replication, Transcription).
 Model: What is the main role of the cell membrane? It controls what enters and leaves the cell. What do mitochondria do? Produce most of the cell's ATP. Why is DNA replication called semi-conservative? Each new molecule has one old strand and one new strand.
+
+Type: explain
+Q: Compare Cell membrane and Mitochondria. What is each one, and what is the key difference between them?
+Model: What is the main role of the cell membrane? It controls what enters and leaves the cell. What do mitochondria do? Produce most of the cell's ATP.
+
+Type: explain
+Q: Compare DNA replication and Transcription. What is each one, and what is the key difference between them?
+Model: Why is DNA replication called semi-conservative? Each new molecule has one old strand and one new strand. What does transcription produce? An mRNA copy of a gene.

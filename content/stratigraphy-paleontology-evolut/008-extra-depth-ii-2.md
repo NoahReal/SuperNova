@@ -105,3 +105,11 @@ Why: Oxygen was high. Desert.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Half-life, Uranium lead, Geologic time, Cambrian).
 Model: What is a half-life? The time for half a radioactive sample to decay. What is uranium-lead dating good for? Very old rocks, millions to billions of years. What are the eras of the Phanerozoic? Paleozoic, Mesozoic and Cenozoic.
+
+Type: explain
+Q: Compare Half-life and Uranium lead. What is each one, and what is the key difference between them?
+Model: What is a half-life? The time for half a radioactive sample to decay. What is uranium-lead dating good for? Very old rocks, millions to billions of years.
+
+Type: explain
+Q: Compare Geologic time and Cambrian. What is each one, and what is the key difference between them?
+Model: What are the eras of the Phanerozoic? Paleozoic, Mesozoic and Cenozoic. What was the Cambrian explosion? A rapid diversification of animal life about 540 million years ago.

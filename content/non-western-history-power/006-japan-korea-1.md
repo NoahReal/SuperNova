@@ -94,3 +94,16 @@ Why: Unequal treaties angered samurai, who toppled the shogunate to modernize. R
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Heian court culture, Shogunate system, Sengoku unification, Sankin-kotai).
 Model: What marks the Heian period (794-1185)? Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji. What is a shogunate? Military government led by a shogun ruling in the emperor's name, beginning with Kamakura in 1185. How did Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu end Japan's warring states? Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603.
+
+Type: explain
+Q: Compare Heian court culture and Shogunate system. What is each one, and what is the key difference between them?
+Model: What marks the Heian period (794-1185)? Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji. What is a shogunate? Military government led by a shogun ruling in the emperor's name, beginning with Kamakura in 1185.
+
+Type: explain
+Q: Compare Sengoku unification and Sankin-kotai. What is each one, and what is the key difference between them?
+Model: How did Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu end Japan's warring states? Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603. How did the Tokugawa keep daimyo in check? Sankin-kotai required lords to spend alternate years in Edo and leave family there as hostages.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Heian court culture ; Sengoku unification ; Perry and Meiji Restoration
+Why: Heian court culture: 1185. Sengoku unification: 1603. Perry and Meiji Restoration: 1853.

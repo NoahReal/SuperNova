@@ -29,35 +29,43 @@ Kevin O'Leary: Canadian investor on Shark Tank and Dragons' Den.
 ## Questions
 
 Type: short
-Q: Which investor fits this description: Bridgewater, "All Weather" portfolio.
+Q: Bridgewater, "All Weather" portfolio. Which investor is this?
 A: Ray Dalio
 Choices: John Bogle ; George Soros
 
 Type: short
-Q: Which investor fits this description: Activist investor.
+Q: Activist investor. Which investor is this?
 A: Carl Icahn
 Choices: Warren Buffett ; Prem Watsa
 
 Type: short
-Q: Which investor fits this description: ARK Invest, disruptive-tech bets.
+Q: ARK Invest, disruptive-tech bets. Which investor is this?
 A: Cathie Wood
 Choices: Michael Burry ; Kevin O'Leary
 
 Type: short
-Q: Which investor fits this description: Bet against US housing before 2008 (The Big Short).
+Q: Bet against US housing before 2008 (The Big Short). Which investor is this?
 A: Michael Burry
 Choices: John Bogle ; Cathie Wood
 
 Type: short
-Q: Which investor fits this description: Fairfax Financial, "Canada's Warren Buffett."
+Q: Fairfax Financial, "Canada's Warren Buffett." Which investor is this?
 A: Prem Watsa
 Choices: Peter Lynch ; Michael Burry
 
 Type: short
-Q: Which investor fits this description: Canadian investor on Shark Tank and Dragons' Den.
+Q: Canadian investor on Shark Tank and Dragons' Den. Which investor is this?
 A: Kevin O'Leary
 Choices: George Soros ; Jim Simons
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ray Dalio, Carl Icahn, Cathie Wood, Michael Burry).
 Model: Ray Dalio: Bridgewater, "All Weather" portfolio. Carl Icahn: Activist investor. Cathie Wood: ARK Invest, disruptive-tech bets.
+
+Type: explain
+Q: Compare Ray Dalio and Carl Icahn. What is each one, and what is the key difference between them?
+Model: Ray Dalio: Bridgewater, "All Weather" portfolio. Carl Icahn: Activist investor.
+
+Type: explain
+Q: Compare Cathie Wood and Michael Burry. What is each one, and what is the key difference between them?
+Model: Cathie Wood: ARK Invest, disruptive-tech bets. Michael Burry: Bet against US housing before 2008 (The Big Short).

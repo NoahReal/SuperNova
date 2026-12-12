@@ -81,3 +81,11 @@ Why: Brine evaporates to concentrate lithium. Water use affects communities.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Andean altitude, Lake Titicaca, Panama to Patagonia, Colonial borders in Africa).
 Model: How do people adapt to high altitude? Larger lung capacity and more red blood cells in long-resident populations. What is Lake Titicaca? The highest navigable large lake, shared by Peru and Bolivia at about 3,800 m. What is the Pan-American Highway? A road network from Alaska to Argentina, broken by the Darien Gap.
+
+Type: explain
+Q: Compare Andean altitude and Lake Titicaca. What is each one, and what is the key difference between them?
+Model: How do people adapt to high altitude? Larger lung capacity and more red blood cells in long-resident populations. What is Lake Titicaca? The highest navigable large lake, shared by Peru and Bolivia at about 3,800 m.
+
+Type: explain
+Q: Compare Panama to Patagonia and Colonial borders in Africa. What is each one, and what is the key difference between them?
+Model: What is the Pan-American Highway? A road network from Alaska to Argentina, broken by the Darien Gap. Why are African borders often straight lines? European powers drew them at the Berlin Conference without regard to peoples.

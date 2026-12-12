@@ -119,3 +119,11 @@ Why: Inside it is waste. Calling any point efficient.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Division of labour, Invisible hand, Market economy, Command economy).
 Model: Who highlighted the division of labour? Adam Smith. What is the invisible hand? Self-interest in competitive markets can promote broader benefit. What marks a market economy? Private ownership and decisions through prices.
+
+Type: explain
+Q: Compare Division of labour and Invisible hand. What is each one, and what is the key difference between them?
+Model: Who highlighted the division of labour? Adam Smith. What is the invisible hand? Self-interest in competitive markets can promote broader benefit.
+
+Type: explain
+Q: Compare Market economy and Command economy. What is each one, and what is the key difference between them?
+Model: What marks a market economy? Private ownership and decisions through prices. What marks a command economy? Central planning of production and prices.

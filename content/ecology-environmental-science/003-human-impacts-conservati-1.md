@@ -94,3 +94,11 @@ Why: They have large economic value. They are often unpriced.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Biodiversity hotspot, Invasive species (deep dive), Habitat fragmentation, Eutrophication).
 Model: What is a biodiversity hotspot? A region with exceptional numbers of endemic species that is losing habitat. What makes invasive species harmful? They outcompete native species without natural predators or controls. What is habitat fragmentation? Breaking continuous habitat into isolated patches, reducing populations and gene flow.
+
+Type: explain
+Q: Compare Biodiversity hotspot and Invasive species (deep dive). What is each one, and what is the key difference between them?
+Model: What is a biodiversity hotspot? A region with exceptional numbers of endemic species that is losing habitat. What makes invasive species harmful? They outcompete native species without natural predators or controls.
+
+Type: explain
+Q: Compare Habitat fragmentation and Eutrophication. What is each one, and what is the key difference between them?
+Model: What is habitat fragmentation? Breaking continuous habitat into isolated patches, reducing populations and gene flow. What is eutrophication? Nutrient runoff triggers algal blooms that deplete oxygen and kill aquatic life.

@@ -69,3 +69,11 @@ Why: Damages calculation questions. Ignoring the duty and claiming full damages.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Misrepresentation, Exclusion clauses, Duty of care, Mitigation).
 Model: How does misrepresentation differ from a term of the contract? A pre-contract statement inducing agreement, with remedies like rescission, versus a promise forming part of the contract. Can a party always rely on an exclusion clause? No: it must be properly incorporated and not unconscionable or against public policy. How is a duty of care found? By proximity and foreseeable harm, subject to policy limits.
+
+Type: explain
+Q: Compare Misrepresentation and Exclusion clauses. What is each one, and what is the key difference between them?
+Model: How does misrepresentation differ from a term of the contract? A pre-contract statement inducing agreement, with remedies like rescission, versus a promise forming part of the contract. Can a party always rely on an exclusion clause? No: it must be properly incorporated and not unconscionable or against public policy.
+
+Type: explain
+Q: Compare Duty of care and Mitigation. What is each one, and what is the key difference between them?
+Model: How is a duty of care found? By proximity and foreseeable harm, subject to policy limits. What must a plaintiff do after a breach? Take reasonable steps to reduce loss.

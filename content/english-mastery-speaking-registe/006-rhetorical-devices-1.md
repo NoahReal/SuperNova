@@ -118,3 +118,11 @@ Why: Example: Peter Piper picked. Makes phrases memorable.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Metaphor, Simile, Hyperbole, Understatement).
 Model: What is a metaphor? A figure of speech that describes something as being something else. What is a simile? A comparison using like or as. What is hyperbole (hy-PER-buh-lee)? Deliberate exaggeration for effect.
+
+Type: explain
+Q: Compare Metaphor and Simile. What is each one, and what is the key difference between them?
+Model: What is a metaphor? A figure of speech that describes something as being something else. What is a simile? A comparison using like or as.
+
+Type: explain
+Q: Compare Hyperbole and Understatement. What is each one, and what is the key difference between them?
+Model: What is hyperbole (hy-PER-buh-lee)? Deliberate exaggeration for effect. What is understatement? Presenting something as less important than it is.

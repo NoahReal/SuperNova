@@ -97,3 +97,11 @@ Why: Hue sits on a river and with a historic old town, at about 16.45Â°N, 107.6Â
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hanoi, Ho Chi Minh City, Hoi An, Hue).
 Model: Where is Hanoi, and what is it best known for? Vietnam. An Old Quarter and French-colonial boulevards. Where is Ho Chi Minh City, and what is it best known for? Vietnam. Motorbikes and markets in the former Saigon. Where is Hoi An, and what is it best known for? Vietnam. Lantern-lit merchant houses.
+
+Type: explain
+Q: Compare Hanoi and Ho Chi Minh City. What is each one, and what is the key difference between them?
+Model: Where is Hanoi, and what is it best known for? Vietnam. An Old Quarter and French-colonial boulevards. Where is Ho Chi Minh City, and what is it best known for? Vietnam. Motorbikes and markets in the former Saigon.
+
+Type: explain
+Q: Compare Hoi An and Hue. What is each one, and what is the key difference between them?
+Model: Where is Hoi An, and what is it best known for? Vietnam. Lantern-lit merchant houses. Where is Hue, and what is it best known for? Vietnam. The imperial citadel on the Perfume River.

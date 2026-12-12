@@ -93,3 +93,11 @@ Why: Long hours. Signs deals.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Syndicated loan, Bridge loan, Sales and trading, Research).
 Model: What is a syndicated loan? A loan shared among several lenders. What is a bridge loan? Short-term financing until long-term funds arrive. What do traders do? Make markets and execute client orders.
+
+Type: explain
+Q: Compare Syndicated loan and Bridge loan. What is each one, and what is the key difference between them?
+Model: What is a syndicated loan? A loan shared among several lenders. What is a bridge loan? Short-term financing until long-term funds arrive.
+
+Type: explain
+Q: Compare Sales and trading and Research. What is each one, and what is the key difference between them?
+Model: What do traders do? Make markets and execute client orders. What does equity research do? Analyzes companies and issues recommendations.

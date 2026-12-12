@@ -118,3 +118,11 @@ Why: It favours debt. A penalty.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NPV, IRR, Payback, WACC).
 Model: What is net present value? Present value of cash inflows minus outflows. What is IRR? The discount rate making NPV zero. What is the payback period? Time to recover the initial investment.
+
+Type: explain
+Q: Compare NPV and IRR. What is each one, and what is the key difference between them?
+Model: What is net present value? Present value of cash inflows minus outflows. What is IRR? The discount rate making NPV zero.
+
+Type: explain
+Q: Compare Payback and WACC. What is each one, and what is the key difference between them?
+Model: What is the payback period? Time to recover the initial investment. What is WACC? The weighted average cost of debt and equity.

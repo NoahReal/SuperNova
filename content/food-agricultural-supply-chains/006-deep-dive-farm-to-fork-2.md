@@ -105,3 +105,11 @@ Why: WTO talks sought limits. Small fishers also rely on aid.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Food miles, Seasonal labour, Greenhouse farming, Vertical farming).
 Model: Does lower food miles always mean lower emissions? No, production methods often matter more than transport. Why does farming depend on seasonal workers? Harvests need many hands for short periods. Why are greenhouses efficient? They control climate, boosting yields per hectare.
+
+Type: explain
+Q: Compare Food miles and Seasonal labour. What is each one, and what is the key difference between them?
+Model: Does lower food miles always mean lower emissions? No, production methods often matter more than transport. Why does farming depend on seasonal workers? Harvests need many hands for short periods.
+
+Type: explain
+Q: Compare Greenhouse farming and Vertical farming. What is each one, and what is the key difference between them?
+Model: Why are greenhouses efficient? They control climate, boosting yields per hectare. What is vertical farming? Growing crops in stacked indoor layers under artificial light.

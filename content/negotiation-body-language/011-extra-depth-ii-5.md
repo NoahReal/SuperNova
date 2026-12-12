@@ -105,3 +105,11 @@ Why: Kahneman. Facts.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mehrabian, Proxemics, Handshake, Voice).
 Model: What does the Mehrabian 7-38-55 claim misrepresent? It applied only to feelings in ambiguous messages. What is proxemics? Use of personal space. What does a firm handshake convey? Confidence in many cultures.
+
+Type: explain
+Q: Compare Mehrabian and Proxemics. What is each one, and what is the key difference between them?
+Model: What does the Mehrabian 7-38-55 claim misrepresent? It applied only to feelings in ambiguous messages. What is proxemics? Use of personal space.
+
+Type: explain
+Q: Compare Handshake and Voice. What is each one, and what is the key difference between them?
+Model: What does a firm handshake convey? Confidence in many cultures. How does tone affect persuasion? Calm, slower speech signals authority.

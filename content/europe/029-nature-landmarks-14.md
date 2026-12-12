@@ -45,50 +45,58 @@ Pompeii: Roman city preserved by Vesuvius's eruption.
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Russian exclave between Poland and Lithuania.
+Q: Russian exclave between Poland and Lithuania. Which natural wonder or landmark is this?
 A: Kaliningrad
 Choices: Taiga (Europe) ; Madeira
 
 Type: short
-Q: Which nature & landmark fits this description: Land reclaimed from the sea using dikes and pumps.
+Q: Land reclaimed from the sea using dikes and pumps. Which natural wonder or landmark is this?
 A: Zuiderzee and Dutch polders
 Choices: Wallonia ; Wadden Sea
 
 Type: short
-Q: Which nature & landmark fits this description: Dramatic Atlantic sea cliffs.
+Q: Dramatic Atlantic sea cliffs. Which natural wonder or landmark is this?
 A: Cliffs of Moher
 Choices: Moselle ; Crimea
 
 Type: short
-Q: Which nature & landmark fits this description: Basalt column coastline in Northern Ireland.
+Q: Basalt column coastline in Northern Ireland. Which natural wonder or landmark is this?
 A: Giant's Causeway
 Choices: Apennines ; Po
 
 Type: short
-Q: Which nature & landmark fits this description: Chain of turquoise lakes and waterfalls.
+Q: Chain of turquoise lakes and waterfalls. Which natural wonder or landmark is this?
 A: Plitvice Lakes
 Choices: Great Hungarian Plain ; Crimea
 
 Type: short
-Q: Which nature & landmark fits this description: Largest glacier in the Alps.
+Q: Largest glacier in the Alps. Which natural wonder or landmark is this?
 A: Jungfrau-Aletsch
 Choices: Douro ; North Atlantic Drift
 
 Type: short
-Q: Which nature & landmark fits this description: Largest glacier in Europe by volume.
+Q: Largest glacier in Europe by volume. Which natural wonder or landmark is this?
 A: Vatnajökull
 Choices: Scandinavian Peninsula ; Scandinavian Mountains
 
 Type: short
-Q: Which nature & landmark fits this description: Limestone rock guarding the Strait of Gibraltar.
+Q: Limestone rock guarding the Strait of Gibraltar. Which natural wonder or landmark is this?
 A: Rock of Gibraltar
 Choices: Channel Tunnel ; Mediterranean climate
 
 Type: short
-Q: Which nature & landmark fits this description: Island abbey cut off by tides.
+Q: Island abbey cut off by tides. Which natural wonder or landmark is this?
 A: Mont-Saint-Michel
 Choices: Italian Peninsula ; North Atlantic Drift
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gibraltar, Kaliningrad, Zuiderzee and Dutch polders, Wadden Sea).
 Model: Gibraltar: British territory on Spain's southern tip, with the Rock of Gibraltar. Kaliningrad: Russian exclave between Poland and Lithuania. Zuiderzee and Dutch polders: Land reclaimed from the sea using dikes and pumps.
+
+Type: explain
+Q: Compare Gibraltar and Kaliningrad. What is each one, and what is the key difference between them?
+Model: Gibraltar: British territory on Spain's southern tip, with the Rock of Gibraltar. Kaliningrad: Russian exclave between Poland and Lithuania.
+
+Type: explain
+Q: Compare Zuiderzee and Dutch polders and Wadden Sea. What is each one, and what is the key difference between them?
+Model: Zuiderzee and Dutch polders: Land reclaimed from the sea using dikes and pumps. Wadden Sea: Tidal flats, the world's largest, a UNESCO site.

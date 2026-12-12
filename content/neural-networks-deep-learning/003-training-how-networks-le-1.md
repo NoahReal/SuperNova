@@ -106,3 +106,11 @@ Why: With 10,000 examples and batches of 100, one epoch is 100 iterations. Too m
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Loss function, Gradient descent, Backpropagation, Learning rate).
 Model: What is a loss function? A number measuring how wrong the network's predictions are, training tries to make it smaller. How does gradient descent work? It repeatedly moves each weight a small step in the direction that lowers the loss fastest. What is backpropagation? The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus.
+
+Type: explain
+Q: Compare Loss function and Gradient descent. What is each one, and what is the key difference between them?
+Model: What is a loss function? A number measuring how wrong the network's predictions are, training tries to make it smaller. How does gradient descent work? It repeatedly moves each weight a small step in the direction that lowers the loss fastest.
+
+Type: explain
+Q: Compare Backpropagation and Learning rate. What is each one, and what is the key difference between them?
+Model: What is backpropagation? The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus. What does the learning rate control? How big a step the optimiser takes on each update.

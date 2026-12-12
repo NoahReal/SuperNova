@@ -80,3 +80,11 @@ Why: Price risk. Saying utility owned.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Spot price, Strategic reserve, Heating oil, Capacity).
 Model: What is a spot price? The current price for immediate delivery. What is a strategic petroleum reserve? Government-held oil stocks for emergencies. What distinguishes crude oil from refined products? Crude is the raw input, refined products like gasoline are processed outputs.
+
+Type: explain
+Q: Compare Spot price and Strategic reserve. What is each one, and what is the key difference between them?
+Model: What is a spot price? The current price for immediate delivery. What is a strategic petroleum reserve? Government-held oil stocks for emergencies.
+
+Type: explain
+Q: Compare Heating oil and Capacity. What is each one, and what is the key difference between them?
+Model: What distinguishes crude oil from refined products? Crude is the raw input, refined products like gasoline are processed outputs. What is spare production capacity? Output that can be quickly added when needed.

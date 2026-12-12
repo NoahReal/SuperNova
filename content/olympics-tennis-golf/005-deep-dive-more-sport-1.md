@@ -118,3 +118,16 @@ Why: Dominant power game. Retired in 2022.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Modern Olympics, Olympic motto, Winter Olympics, Boycotts).
 Model: Who founded the modern Olympics? Pierre de Coubertin, with the first Games in Athens in 1896. What does the Olympic motto say? Citius, Altius, Fortius, meaning Faster, Higher, Stronger. When did the Winter Olympics begin? 1924 in Chamonix.
+
+Type: explain
+Q: Compare Modern Olympics and Olympic motto. What is each one, and what is the key difference between them?
+Model: Who founded the modern Olympics? Pierre de Coubertin, with the first Games in Athens in 1896. What does the Olympic motto say? Citius, Altius, Fortius, meaning Faster, Higher, Stronger.
+
+Type: explain
+Q: Compare Winter Olympics and Boycotts. What is each one, and what is the key difference between them?
+Model: When did the Winter Olympics begin? 1924 in Chamonix. Which Olympics were affected by Cold War boycotts? Moscow 1980 and Los Angeles 1984.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Modern Olympics ; Winter Olympics ; Boycotts
+Why: Modern Olympics: 1896. Winter Olympics: 1924. Boycotts: 1980.

@@ -97,3 +97,11 @@ Why: Sendai sits on open plains, at about 38.25°N, 140.9°E. Place it on the ma
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fukuoka, Nagasaki, Naha, Sendai).
 Model: Where is Fukuoka, and what is it best known for? Japan. Kyushu's hub with ramen stalls. Where is Nagasaki, and what is it best known for? Japan. The second atomic bomb city, once Japan's window on the West. Where is Naha, and what is it best known for? Japan. Okinawa's capital, with a Ryukyu kingdom castle.
+
+Type: explain
+Q: Compare Fukuoka and Nagasaki. What is each one, and what is the key difference between them?
+Model: Where is Fukuoka, and what is it best known for? Japan. Kyushu's hub with ramen stalls. Where is Nagasaki, and what is it best known for? Japan. The second atomic bomb city, once Japan's window on the West.
+
+Type: explain
+Q: Compare Naha and Sendai. What is each one, and what is the key difference between them?
+Model: Where is Naha, and what is it best known for? Japan. Okinawa's capital, with a Ryukyu kingdom castle. Where is Sendai, and what is it best known for? Japan. The City of Trees in northern Japan.

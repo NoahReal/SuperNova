@@ -81,3 +81,11 @@ Why: Rushdie, Adichie. Language choice.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lu Xun, Haruki Murakami, Toni Morrison, Existential novel).
 Model: Why is Lu Xun important? A pioneer of modern Chinese literature critiquing society. What marks Murakami's fiction? Surreal, dreamlike elements in everyday Japanese life. What does Beloved explore? The legacy of slavery and memory.
+
+Type: explain
+Q: Compare Lu Xun and Haruki Murakami. What is each one, and what is the key difference between them?
+Model: Why is Lu Xun important? A pioneer of modern Chinese literature critiquing society. What marks Murakami's fiction? Surreal, dreamlike elements in everyday Japanese life.
+
+Type: explain
+Q: Compare Toni Morrison and Existential novel. What is each one, and what is the key difference between them?
+Model: What does Beloved explore? The legacy of slavery and memory. What is Camus's The Stranger about? An indifferent man tried for murder in Algeria.

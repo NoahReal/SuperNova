@@ -75,3 +75,11 @@ Choices: Focused, uninterrupted blocks tackle hard thinking, shallow tasks (emai
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Reading a lease or contract, Compound vs. simple personal habits, Tire pressure & basic car awareness, Public transit etiquette).
 Model: Explain: Reading a lease or contract. Check total cost, renewal/termination terms, hidden fees, and liability before signing anything. Explain: Compound vs. simple personal habits. Small daily routines compound over years—reading a few pages, walking daily, or saving a set amount. Explain: Tire pressure & basic car awareness. Proper tire pressure improves safety, handling, and fuel economy, know how to check fluids and read warning lights.
+
+Type: explain
+Q: Compare Reading a lease or contract and Compound vs. simple personal habits. What is each one, and what is the key difference between them?
+Model: Explain: Reading a lease or contract. Check total cost, renewal/termination terms, hidden fees, and liability before signing anything. Explain: Compound vs. simple personal habits. Small daily routines compound over years—reading a few pages, walking daily, or saving a set amount.
+
+Type: explain
+Q: Compare Tire pressure & basic car awareness and Public transit etiquette. What is each one, and what is the key difference between them?
+Model: Explain: Tire pressure & basic car awareness. Proper tire pressure improves safety, handling, and fuel economy, know how to check fluids and read warning lights. Explain: Public transit etiquette. Let people exit before boarding, move into the aisle/center, keep volume reasonable, and offer seats when appropriate.

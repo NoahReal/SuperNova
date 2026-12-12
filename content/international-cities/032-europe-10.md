@@ -134,3 +134,11 @@ Why: Tallinn sits on a coast, with a historic old town and as a national capital
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stockholm, Gothenburg, Oslo, Bergen).
 Model: Stockholm, Sweden.: Fourteen islands, the Nobel prizes and Gamla Stan. Where is Gothenburg, and what is it best known for? Sweden. Sweden's west-coast port with canals. Where is Oslo, and what is it best known for? Norway. Fjord capital with the Nobel Peace Prize ceremony.
+
+Type: explain
+Q: Compare Stockholm and Gothenburg. What is each one, and what is the key difference between them?
+Model: Stockholm, Sweden.: Fourteen islands, the Nobel prizes and Gamla Stan. Where is Gothenburg, and what is it best known for? Sweden. Sweden's west-coast port with canals.
+
+Type: explain
+Q: Compare Oslo and Bergen. What is each one, and what is the key difference between them?
+Model: Where is Oslo, and what is it best known for? Norway. Fjord capital with the Nobel Peace Prize ceremony. Where is Bergen, and what is it best known for? Norway. Colourful Bryggen wharf and fjord gateway.

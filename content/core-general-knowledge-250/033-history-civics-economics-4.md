@@ -75,3 +75,11 @@ Choices: State or institutional manipulation of information to shape public opin
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Decolonization, Universal Declaration of Human Rights (1, Information Revolution, Propaganda & censorship).
 Model: Explain: Decolonization. Mid-20th-century wave in which numerous colonies across Asia, Africa, and the Caribbean gained independence. Explain: Universal Declaration of Human Rights (1948). Foundational UN milestone outlining basic civil, political, economic, and social rights. Explain: Information Revolution. Transition from analog and mechanical systems to semiconductors, personal computing, the internet, and smartphones.
+
+Type: explain
+Q: Compare Decolonization and Universal Declaration of Human Rights (1948). What is each one, and what is the key difference between them?
+Model: Explain: Decolonization. Mid-20th-century wave in which numerous colonies across Asia, Africa, and the Caribbean gained independence. Explain: Universal Declaration of Human Rights (1948). Foundational UN milestone outlining basic civil, political, economic, and social rights.
+
+Type: explain
+Q: Compare Information Revolution and Propaganda & censorship. What is each one, and what is the key difference between them?
+Model: Explain: Information Revolution. Transition from analog and mechanical systems to semiconductors, personal computing, the internet, and smartphones. Explain: Propaganda & censorship. State or institutional manipulation of information to shape public opinion or suppress dissent.

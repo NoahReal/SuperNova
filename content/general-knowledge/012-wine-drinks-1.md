@@ -30,40 +30,48 @@ Sauvignon Blanc: Crisp, zesty white.
 ## Questions
 
 Type: short
-Q: Which wine & drink fits this description: Bold red with blackcurrant and firm tannins.
+Q: Bold red with blackcurrant and firm tannins. Which wine or drink is this?
 A: Cabernet Sauvignon
 Choices: Sauvignon Blanc ; Prosecco
 
 Type: short
-Q: Which wine & drink fits this description: Light, delicate red.
+Q: Light, delicate red. Which wine or drink is this?
 A: Pinot Noir
 Choices: Beer styles ; Cabernet Sauvignon
 
 Type: short
-Q: Which wine & drink fits this description: Soft, plummy red.
+Q: Soft, plummy red. Which wine or drink is this?
 A: Merlot
 Choices: Pinot Noir ; Gin
 
 Type: short
-Q: Which wine & drink fits this description: Spicy, dark red.
+Q: Spicy, dark red. Which wine or drink is this?
 A: Syrah / Shiraz
 Choices: Whisky ; Sake
 
 Type: short
-Q: Which wine & drink fits this description: Rich, plummy red.
+Q: Rich, plummy red. Which wine or drink is this?
 A: Malbec
 Choices: Pinot Noir ; Merlot
 
 Type: short
-Q: Which wine & drink fits this description: Most popular white, oaked or unoaked.
+Q: Most popular white, oaked or unoaked. Which wine or drink is this?
 A: Chardonnay
 Choices: Pinot Noir ; Merlot
 
 Type: short
-Q: Which wine & drink fits this description: Crisp, zesty white.
+Q: Crisp, zesty white. Which wine or drink is this?
 A: Sauvignon Blanc
 Choices: Chardonnay ; Champagne
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cabernet Sauvignon, Pinot Noir, Merlot, Syrah / Shiraz).
 Model: Cabernet Sauvignon: Bold red with blackcurrant and firm tannins. Pinot Noir: Light, delicate red. Merlot: Soft, plummy red.
+
+Type: explain
+Q: Compare Cabernet Sauvignon and Pinot Noir. What is each one, and what is the key difference between them?
+Model: Cabernet Sauvignon: Bold red with blackcurrant and firm tannins. Pinot Noir: Light, delicate red.
+
+Type: explain
+Q: Compare Merlot and Syrah / Shiraz. What is each one, and what is the key difference between them?
+Model: Merlot: Soft, plummy red. Syrah / Shiraz: Spicy, dark red.

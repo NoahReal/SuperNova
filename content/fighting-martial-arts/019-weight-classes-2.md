@@ -27,30 +27,38 @@ Heavyweight: No limit in boxing; 265 lb in MMA.
 ## Questions
 
 Type: short
-Q: Which weight classe fits this description: 160 lb boxing, 185 lb MMA
+Q: 160 lb boxing, 185 lb MMA. Which weight classe is this?
 A: Middleweight
 Choices: Super middleweight ; Light heavyweight
 
 Type: short
-Q: Which weight classe fits this description: Canelo's main division.
+Q: Canelo's main division. Which weight classe is this?
 A: Super middleweight
 Choices: Light heavyweight ; Featherweight
 
 Type: short
-Q: Which weight classe fits this description: 175 lb boxing, 205 lb MMA
+Q: 175 lb boxing, 205 lb MMA. Which weight classe is this?
 A: Light heavyweight
 Choices: Bantamweight ; Heavyweight
 
 Type: short
-Q: Which weight classe fits this description: 200 lb (WBC "bridgerweight" sits above it)
+Q: 200 lb (WBC "bridgerweight" sits above it). Which weight classe is this?
 A: Cruiserweight
 Choices: Strawweight ; Heavyweight
 
 Type: short
-Q: Which weight classe fits this description: No limit in boxing, 265 lb in MMA
+Q: No limit in boxing, 265 lb in MMA. Which weight classe is this?
 A: Heavyweight
 Choices: Cruiserweight ; Welterweight
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Middleweight, Super middleweight, Light heavyweight, Cruiserweight).
 Model: Middleweight: 160 lb boxing, 185 lb MMA. Super middleweight: Canelo's main division. Light heavyweight: 175 lb boxing, 205 lb MMA.
+
+Type: explain
+Q: Compare Middleweight and Super middleweight. What is each one, and what is the key difference between them?
+Model: Middleweight: 160 lb boxing, 185 lb MMA. Super middleweight: Canelo's main division.
+
+Type: explain
+Q: Compare Light heavyweight and Cruiserweight. What is each one, and what is the key difference between them?
+Model: Light heavyweight: 175 lb boxing, 205 lb MMA. Cruiserweight: 200 lb (WBC "bridgerweight" sits above it).

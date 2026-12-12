@@ -117,3 +117,16 @@ Why: It displayed British manufacturing power. It celebrated empire while hiding
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Carolingian Empire, Medieval universities, Hanseatic League, Medici banking).
 Model: Who was Charlemagne? A Frankish king crowned emperor in 800, unifying much of Western Europe. How did universities emerge? Guilds of scholars formed in Bologna, Paris and Oxford around 1100-1200. What was the Hanseatic League? A medieval alliance of northern European trading cities.
+
+Type: explain
+Q: Compare Carolingian Empire and Medieval universities. What is each one, and what is the key difference between them?
+Model: Who was Charlemagne? A Frankish king crowned emperor in 800, unifying much of Western Europe. How did universities emerge? Guilds of scholars formed in Bologna, Paris and Oxford around 1100-1200.
+
+Type: explain
+Q: Compare Hanseatic League and Medici banking. What is each one, and what is the key difference between them?
+Model: What was the Hanseatic League? A medieval alliance of northern European trading cities. How did the Medici become powerful? They ran a banking network and used wealth to dominate Florence.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Medieval universities ; Slavery abolition ; Great Exhibition
+Why: Medieval universities: 1100. Slavery abolition: 1833. Great Exhibition: 1851.

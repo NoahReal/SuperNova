@@ -117,3 +117,11 @@ Why: Example: I bit off more than I could chew with three jobs. Gentle warning.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Red herring, The last straw, Devil's advocate, In the loop).
 Model: What does the idiom “a red herring” mean? Something that distracts from the real issue. What does the idiom “the last straw” mean? The final problem that makes you lose patience. What does the idiom “play devil's advocate” mean? To argue the opposing view to test an idea.
+
+Type: explain
+Q: Compare Red herring and The last straw. What is each one, and what is the key difference between them?
+Model: What does the idiom “a red herring” mean? Something that distracts from the real issue. What does the idiom “the last straw” mean? The final problem that makes you lose patience.
+
+Type: explain
+Q: Compare Devil's advocate and In the loop. What is each one, and what is the key difference between them?
+Model: What does the idiom “play devil's advocate” mean? To argue the opposing view to test an idea. What does the idiom “in the loop” mean? Informed about what is happening.

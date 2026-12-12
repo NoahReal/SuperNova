@@ -105,3 +105,11 @@ Why: Electronic logs enforce them. Limits reduce driver earnings.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Owner-operators, Detention time, Autonomous trucks, Freight brokers).
 Model: Who are owner-operators in trucking? Independent drivers who own their trucks. What is detention time for truckers? Time spent waiting at docks, often unpaid or underpaid. Why are autonomous trucks attractive? They could run longer hours and cut labour costs.
+
+Type: explain
+Q: Compare Owner-operators and Detention time. What is each one, and what is the key difference between them?
+Model: Who are owner-operators in trucking? Independent drivers who own their trucks. What is detention time for truckers? Time spent waiting at docks, often unpaid or underpaid.
+
+Type: explain
+Q: Compare Autonomous trucks and Freight brokers. What is each one, and what is the key difference between them?
+Model: Why are autonomous trucks attractive? They could run longer hours and cut labour costs. What do freight brokers do? Match shippers with carriers for a fee.

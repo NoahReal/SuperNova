@@ -117,3 +117,11 @@ Why: Four pillars: availability, access, use, stability. Conflict drives hunger.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aquaculture, Cod moratorium, Quotas, Soil salinity).
 Model: What is aquaculture? Farming fish and shellfish. What happened to Newfoundland cod? Stocks collapsed and a 1992 moratorium ended the fishery. How do fishing quotas work? They cap catch per boat or fleet.
+
+Type: explain
+Q: Compare Aquaculture and Cod moratorium. What is each one, and what is the key difference between them?
+Model: What is aquaculture? Farming fish and shellfish. What happened to Newfoundland cod? Stocks collapsed and a 1992 moratorium ended the fishery.
+
+Type: explain
+Q: Compare Quotas and Soil salinity. What is each one, and what is the key difference between them?
+Model: How do fishing quotas work? They cap catch per boat or fleet. Why does irrigation harm soil? Evaporation leaves salts that reduce fertility.

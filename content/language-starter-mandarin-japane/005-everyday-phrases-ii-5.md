@@ -117,3 +117,11 @@ Why: Basic politeness. Mispronouncing the first letter.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Japanese politeness, Japanese good bye, Japanese delicious, Japanese eat).
 Model: Why does Japanese have formal and casual forms? Social relationships shape speech levels. How do you say goodbye in Japanese? Sayonara (さようなら) or ja ne (じゃあね) for friends. How do you say delicious in Japanese? Oishii (おいしい).
+
+Type: explain
+Q: Compare Japanese politeness and Japanese good bye. What is each one, and what is the key difference between them?
+Model: Why does Japanese have formal and casual forms? Social relationships shape speech levels. How do you say goodbye in Japanese? Sayonara (さようなら) or ja ne (じゃあね) for friends.
+
+Type: explain
+Q: Compare Japanese delicious and Japanese eat. What is each one, and what is the key difference between them?
+Model: How do you say delicious in Japanese? Oishii (おいしい). What do people say before eating in Japan? Itadakimasu (いただきます).

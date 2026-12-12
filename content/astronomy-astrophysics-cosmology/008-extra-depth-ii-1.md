@@ -118,3 +118,11 @@ Why: It explains galaxy rotation. Calling it black holes.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Light-year, Parsec, Parallax, Redshift).
 Model: What is a light-year? The distance light travels in one year, about 9.46 trillion km. What is a parsec? About 3.26 light-years, the distance at which a star shows one arcsecond of parallax. How does parallax measure distance? By the apparent shift of a star as Earth orbits the Sun.
+
+Type: explain
+Q: Compare Light-year and Parsec. What is each one, and what is the key difference between them?
+Model: What is a light-year? The distance light travels in one year, about 9.46 trillion km. What is a parsec? About 3.26 light-years, the distance at which a star shows one arcsecond of parallax.
+
+Type: explain
+Q: Compare Parallax and Redshift. What is each one, and what is the key difference between them?
+Model: How does parallax measure distance? By the apparent shift of a star as Earth orbits the Sun. What does redshift indicate? An object moving away, stretching its light to longer wavelengths.

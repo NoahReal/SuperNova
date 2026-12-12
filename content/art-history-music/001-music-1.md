@@ -118,3 +118,11 @@ Why: It helps with key changes and chord progressions. Memorizing without unders
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Musical eras, Bach, Mozart and Beethoven, Symphony structure).
 Model: What are the main Western classical eras in order? Baroque, Classical, Romantic, then Modern. What is Bach known for? Baroque counterpoint, including the Brandenburg Concertos and The Well-Tempered Clavier. How do Mozart and Beethoven differ historically? Mozart epitomized the Classical style, Beethoven bridged it to Romanticism.
+
+Type: explain
+Q: Compare Musical eras and Bach. What is each one, and what is the key difference between them?
+Model: What are the main Western classical eras in order? Baroque, Classical, Romantic, then Modern. What is Bach known for? Baroque counterpoint, including the Brandenburg Concertos and The Well-Tempered Clavier.
+
+Type: explain
+Q: Compare Mozart and Beethoven and Symphony structure. What is each one, and what is the key difference between them?
+Model: How do Mozart and Beethoven differ historically? Mozart epitomized the Classical style, Beethoven bridged it to Romanticism. What is the usual structure of a symphony? Four movements: fast, slow, minuet or scherzo, and fast finale.

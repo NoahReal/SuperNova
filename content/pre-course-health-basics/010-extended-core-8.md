@@ -119,3 +119,11 @@ Why: Less is safer. Saving drinks for one day.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vaccination schedule, Fitness components, Warm-up, RICE).
 Model: Why do vaccines need boosters? Immunity can wane or pathogens can change. What are components of fitness? Cardio endurance, strength, flexibility and body composition. Why warm up before exercise? It raises blood flow and reduces injury risk.
+
+Type: explain
+Q: Compare Vaccination schedule and Fitness components. What is each one, and what is the key difference between them?
+Model: Why do vaccines need boosters? Immunity can wane or pathogens can change. What are components of fitness? Cardio endurance, strength, flexibility and body composition.
+
+Type: explain
+Q: Compare Warm-up and RICE. What is each one, and what is the key difference between them?
+Model: Why warm up before exercise? It raises blood flow and reduces injury risk. What does RICE stand for in injury care? Rest, ice, compression and elevation.

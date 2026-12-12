@@ -32,25 +32,38 @@ A: South Carolina
 Choices: Baylor ; NBA Finals 1980
 
 Type: short
-Q: Which championship fits this description: Angel Reese
+Q: Angel Reese. Which championship is this?
 A: NCAA women's basketball 2023
 Choices: WNBA Finals 2000 ; New York Knicks
 
 Type: short
-Q: Which championship fits this description: Unbeaten season
+Q: Unbeaten season. Which championship is this?
 A: NCAA women's basketball 2024
 Choices: NBA MVP (regular season) 2015-16 ; NBA Finals 2022
 
 Type: short
-Q: Which championship fits this description: Paige Bueckers
+Q: Paige Bueckers. Which championship is this?
 A: NCAA women's basketball 2025
 Choices: CSKA Moscow ; NBA Finals 1996
 
 Type: short
-Q: Which championship fits this description: Beat South Carolina 79-51, UCLA's first title
+Q: Beat South Carolina 79-51, UCLA's first title. Which championship is this?
 A: NCAA women's basketball 2026
 Choices: WNBA Finals 2026 ; Olympiacos
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NCAA women's basketball 2022, NCAA women's basketball 2023, NCAA women's basketball 2024, NCAA women's basketball 2025).
 Model: Who was the winner of NCAA women's basketball 2022? South Carolina. NCAA women's basketball 2023: Angel Reese. NCAA women's basketball 2024: Unbeaten season.
+
+Type: explain
+Q: Compare NCAA women's basketball 2022 and NCAA women's basketball 2023. What is each one, and what is the key difference between them?
+Model: Who was the winner of NCAA women's basketball 2022? South Carolina. NCAA women's basketball 2023: Angel Reese.
+
+Type: explain
+Q: Compare NCAA women's basketball 2024 and NCAA women's basketball 2025. What is each one, and what is the key difference between them?
+Model: NCAA women's basketball 2024: Unbeaten season. NCAA women's basketball 2025: Paige Bueckers.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: NCAA women's basketball 2022 ; NCAA women's basketball 2023 ; NCAA women's basketball 2024 ; NCAA women's basketball 2025 ; NCAA women's basketball 2026
+Why: NCAA women's basketball 2022: 2022. NCAA women's basketball 2023: 2023. NCAA women's basketball 2024: 2024. NCAA women's basketball 2025: 2025. NCAA women's basketball 2026: 2026.

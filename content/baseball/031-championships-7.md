@@ -91,3 +91,16 @@ Choices: World Series (MLB) 1960 ; Boston Red Sox
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1969, World Series (MLB) 1970, World Series (MLB) 1971, World Series (MLB) 1972).
 Model: Who was the winner of World Series (MLB) 1969? New York Mets. Who was the winner of World Series (MLB) 1970? Baltimore Orioles. Who was the winner of World Series (MLB) 1971? Pittsburgh Pirates.
+
+Type: explain
+Q: Compare World Series (MLB) 1969 and World Series (MLB) 1970. What is each one, and what is the key difference between them?
+Model: Who was the winner of World Series (MLB) 1969? New York Mets. Who was the winner of World Series (MLB) 1970? Baltimore Orioles.
+
+Type: explain
+Q: Compare World Series (MLB) 1971 and World Series (MLB) 1972. What is each one, and what is the key difference between them?
+Model: Who was the winner of World Series (MLB) 1971? Pittsburgh Pirates. Who was the winner of World Series (MLB) 1972? Oakland Athletics.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: World Series (MLB) 1969 ; World Series (MLB) 1970 ; World Series (MLB) 1971 ; World Series (MLB) 1972 ; World Series (MLB) 1973
+Why: World Series (MLB) 1969: 1969. World Series (MLB) 1970: 1970. World Series (MLB) 1971: 1971. World Series (MLB) 1972: 1972. World Series (MLB) 1973: 1973.

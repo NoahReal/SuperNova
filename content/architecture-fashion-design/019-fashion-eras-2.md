@@ -29,35 +29,43 @@ Quiet luxury and resale: Understated logos, thrifting and resale apps.
 ## Questions
 
 Type: short
-Q: Which fashion era fits this description: Bell-bottoms, tie-dye, platform shoes.
+Q: Bell-bottoms, tie-dye, platform shoes. Which fashion era is this?
 A: Hippie and disco
 Choices: Grunge and minimalism ; Roaring Twenties
 
 Type: short
-Q: Which fashion era fits this description: Shoulder pads, neon, big hair.
+Q: Shoulder pads, neon, big hair. Which fashion era is this?
 A: Power dressing
 Choices: 1930s–40s ; New Look
 
 Type: short
-Q: Which fashion era fits this description: Flannel, slip dresses, Calvin Klein minimalism.
+Q: Flannel, slip dresses, Calvin Klein minimalism. Which fashion era is this?
 A: Grunge and minimalism
 Choices: Swinging Sixties ; Hippie and disco
 
 Type: short
-Q: Which fashion era fits this description: Low-rise jeans, velour tracksuits.
+Q: Low-rise jeans, velour tracksuits. Which fashion era is this?
 A: Y2K
 Choices: Swinging Sixties ; New Look
 
 Type: short
-Q: Which fashion era fits this description: Leggings as pants, sneakers, hype drops.
+Q: Leggings as pants, sneakers, hype drops. Which fashion era is this?
 A: Athleisure and streetwear
 Choices: Edwardian ; Swinging Sixties
 
 Type: short
-Q: Which fashion era fits this description: Understated logos, thrifting and resale apps.
+Q: Understated logos, thrifting and resale apps. Which fashion era is this?
 A: Quiet luxury and resale
 Choices: Swinging Sixties ; New Look
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hippie and disco, Power dressing, Grunge and minimalism, Y2K).
 Model: Hippie and disco: Bell-bottoms, tie-dye, platform shoes. Power dressing: Shoulder pads, neon, big hair. Grunge and minimalism: Flannel, slip dresses, Calvin Klein minimalism.
+
+Type: explain
+Q: Compare Hippie and disco and Power dressing. What is each one, and what is the key difference between them?
+Model: Hippie and disco: Bell-bottoms, tie-dye, platform shoes. Power dressing: Shoulder pads, neon, big hair.
+
+Type: explain
+Q: Compare Grunge and minimalism and Y2K. What is each one, and what is the key difference between them?
+Model: Grunge and minimalism: Flannel, slip dresses, Calvin Klein minimalism. Y2K: Low-rise jeans, velour tracksuits.

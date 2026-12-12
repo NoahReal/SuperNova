@@ -105,3 +105,11 @@ Why: It powered industry. Saying he invented it.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Periodic table, Radioactivity, Computer, Turing).
 Model: Who published the first widely accepted periodic table? Dmitri Mendeleev. Who studied radioactivity and won two Nobel Prizes in science? Marie Curie. Who is considered an early pioneer of programmable computing? Charles Babbage, with Ada Lovelace's programs.
+
+Type: explain
+Q: Compare Periodic table and Radioactivity. What is each one, and what is the key difference between them?
+Model: Who published the first widely accepted periodic table? Dmitri Mendeleev. Who studied radioactivity and won two Nobel Prizes in science? Marie Curie.
+
+Type: explain
+Q: Compare Computer and Turing. What is each one, and what is the key difference between them?
+Model: Who is considered an early pioneer of programmable computing? Charles Babbage, with Ada Lovelace's programs. What did Alan Turing contribute? The theory of computation and codebreaking in WWII.

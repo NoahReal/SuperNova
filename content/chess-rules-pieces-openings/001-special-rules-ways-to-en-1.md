@@ -82,3 +82,11 @@ Why: The three defences (move, capture, block) are all unavailable. Overlooking 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Castling, En passant, Promotion, Check).
 Model: What is castling and what are its conditions? King moves two squares toward a rook and the rook hops over it, allowed only if neither has moved, squares between are empty, and the king is not in check or crossing an attacked square. What is en passant? If a pawn advances two squares and lands beside an enemy pawn, that pawn may capture it as though it moved one square, but only on the very next move. What happens when a pawn reaches the far rank? It must promote to a queen, rook, bishop or knight, usually a queen.
+
+Type: explain
+Q: Compare Castling and En passant. What is each one, and what is the key difference between them?
+Model: What is castling and what are its conditions? King moves two squares toward a rook and the rook hops over it, allowed only if neither has moved, squares between are empty, and the king is not in check or crossing an attacked square. What is en passant? If a pawn advances two squares and lands beside an enemy pawn, that pawn may capture it as though it moved one square, but only on the very next move.
+
+Type: explain
+Q: Compare Promotion and Check. What is each one, and what is the key difference between them?
+Model: What happens when a pawn reaches the far rank? It must promote to a queen, rook, bishop or knight, usually a queen. What must you do when your king is in check? Move the king, capture the checking piece or block the line of attack, a move that leaves the king in check is illegal.

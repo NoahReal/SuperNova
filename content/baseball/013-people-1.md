@@ -32,45 +32,53 @@ Vladimir Guerrero Jr.: Montreal-born Blue Jays star, son of a Hall of Famer; sig
 ## Questions
 
 Type: short
-Q: Which people fits this description: Two-way superstar who hits and pitches, widely seen as the best player in the world.
+Q: Two-way superstar who hits and pitches, widely seen as the best player in the world. Which person is this?
 A: Shohei Ohtani
 Choices: Bobby Witt Jr. ; Bo Bichette
 
 Type: short
-Q: Which people fits this description: Yankees captain and AL home-run record holder.
+Q: Yankees captain and AL home-run record holder. Which person is this?
 A: Aaron Judge
 Choices: Jackson Chourio ; Shohei Ohtani
 
 Type: short
-Q: Which people fits this description: Patient, powerful hitter who signed a record $765 million contract.
+Q: Patient, powerful hitter who signed a record $765 million contract. Which person is this?
 A: Juan Soto
 Choices: Sadaharu Oh ; Cal Raleigh
 
 Type: short
-Q: Which people fits this description: Do-everything star who won titles with two teams.
+Q: Do-everything star who won titles with two teams. Which person is this?
 A: Mookie Betts
 Choices: Ted Williams ; Jackie Robinson
 
 Type: short
-Q: Which people fits this description: Hit the first walk-off grand slam in World Series history (2024), plays for Canada internationally.
+Q: Hit the first walk-off grand slam in World Series history (2024), plays for Canada internationally. Which person is this?
 A: Freddie Freeman
 Choices: Dave Roberts ; Justin Morneau
 
 Type: short
-Q: Which people fits this description: Considered the best player of the 2010s, injuries slowed him later.
+Q: Considered the best player of the 2010s, injuries slowed him later. Which person is this?
 A: Mike Trout
 Choices: Pete Alonso ; Vladimir Guerrero
 
 Type: short
-Q: Which people fits this description: Two-time MVP and Phillies leader.
+Q: Two-time MVP and Phillies leader. Which person is this?
 A: Bryce Harper
 Choices: Josh Naylor ; Dave Roberts
 
 Type: short
-Q: Which people fits this description: Montreal-born Blue Jays star, son of a Hall of Famer, signed a $500 million extension in 2025.
+Q: Montreal-born Blue Jays star, son of a Hall of Famer, signed a $500 million extension in 2025. Which person is this?
 A: Vladimir Guerrero Jr.
 Choices: Tarik Skubal ; Josh Naylor
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Shohei Ohtani, Aaron Judge, Juan Soto, Mookie Betts).
 Model: Shohei Ohtani: Two-way superstar who hits and pitches, widely seen as the best player in the world. Aaron Judge: Yankees captain and AL home-run record holder. Juan Soto: Patient, powerful hitter who signed a record $765 million contract.
+
+Type: explain
+Q: Compare Shohei Ohtani and Aaron Judge. What is each one, and what is the key difference between them?
+Model: Shohei Ohtani: Two-way superstar who hits and pitches, widely seen as the best player in the world. Aaron Judge: Yankees captain and AL home-run record holder.
+
+Type: explain
+Q: Compare Juan Soto and Mookie Betts. What is each one, and what is the key difference between them?
+Model: Juan Soto: Patient, powerful hitter who signed a record $765 million contract. Mookie Betts: Do-everything star who won titles with two teams.

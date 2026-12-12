@@ -99,3 +99,11 @@ Why: Ben b, Ann 2b: 2b - 5 = 3(b - 5), so b = 10. Forgetting to subtract from bo
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (At least one head, Dice sum, Percent change, Percent drop).
 Model: What is the probability of at least one head in two fair flips? 3/4. What is the probability that two dice sum to 7? 1/6. What percent increase takes 80 to 100? 25 percent.
+
+Type: explain
+Q: Compare At least one head and Dice sum. What is each one, and what is the key difference between them?
+Model: What is the probability of at least one head in two fair flips? 3/4. What is the probability that two dice sum to 7? 1/6.
+
+Type: explain
+Q: Compare Percent change and Percent drop. What is each one, and what is the key difference between them?
+Model: What percent increase takes 80 to 100? 25 percent. What percent decrease takes 100 to 80? 20 percent.

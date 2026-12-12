@@ -82,3 +82,11 @@ Why: Losses scale with the square of current. High voltage needs expensive lines
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Baseload vs peaking, Merit order, Frequency balance, Capacity factor).
 Model: What is the difference between baseload and peaking plants? Baseload plants run continuously at low cost, peaking plants start fast for demand spikes at high cost. What is the merit order? Dispatching generation from cheapest marginal cost upward until demand is met. Why must grid frequency stay at 50 or 60 Hz? Supply and demand must match every second, a mismatch changes frequency and can damage equipment.
+
+Type: explain
+Q: Compare Baseload vs peaking and Merit order. What is each one, and what is the key difference between them?
+Model: What is the difference between baseload and peaking plants? Baseload plants run continuously at low cost, peaking plants start fast for demand spikes at high cost. What is the merit order? Dispatching generation from cheapest marginal cost upward until demand is met.
+
+Type: explain
+Q: Compare Frequency balance and Capacity factor. What is each one, and what is the key difference between them?
+Model: Why must grid frequency stay at 50 or 60 Hz? Supply and demand must match every second, a mismatch changes frequency and can damage equipment. What is capacity factor? Actual output divided by maximum possible output over time.

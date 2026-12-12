@@ -32,45 +32,53 @@ Ghana Empire: Gold trade in West Africa (in modern Mali/Mauritania).
 ## Questions
 
 Type: short
-Q: Which africa history fits this description: Earliest modern humans are from Africa (e.g., Jebel Irhoud, Morocco).
+Q: Earliest modern humans are from Africa (e.g., Jebel Irhoud, Morocco). Which africa history is this?
 A: Homo sapiens emerges
 Choices: Cape Colony founded ; Arab Spring and South Sudan
 
 Type: short
-Q: Which africa history fits this description: Pharaohs, pyramids and hieroglyphs.
+Q: Pharaohs, pyramids and hieroglyphs. Which africa history is this?
 A: Ancient Egypt
 Choices: Angola and Mozambique independent ; Second Boer War
 
 Type: short
-Q: Which africa history fits this description: Sudan, ruled Egypt as the 25th Dynasty, Meroë's pyramids.
+Q: Sudan, ruled Egypt as the 25th Dynasty, Meroë's pyramids. Which africa history is this?
 A: Kingdom of Kush (Nubia)
 Choices: Carthage ; Sudan civil war
 
 Type: short
-Q: Which africa history fits this description: Phoenician city in Tunisia, rival of Rome.
+Q: Phoenician city in Tunisia, rival of Rome. Which africa history is this?
 A: Carthage
 Choices: Homo sapiens emerges ; Kingdom of Kongo
 
 Type: short
-Q: Which africa history fits this description: Ethiopia/Eritrea, adopted Christianity in the 300s.
+Q: Ethiopia/Eritrea, adopted Christianity in the 300s. Which africa history is this?
 A: Aksum
 Choices: Kingdom of Kush (Nubia) ; Great Zimbabwe
 
 Type: short
-Q: Which africa history fits this description: Spread of Bantu-speaking peoples and iron working across central and southern Africa.
+Q: Spread of Bantu-speaking peoples and iron working across central and southern Africa. Which africa history is this?
 A: Bantu migrations
 Choices: Year of Africa ; Ghana independence
 
 Type: short
-Q: Which africa history fits this description: Spread of Islam and Arabic.
+Q: Spread of Islam and Arabic. Which africa history is this?
 A: Arab conquest of North Africa
 Choices: Berlin Conference ; Organisation of African Unity
 
 Type: short
-Q: Which africa history fits this description: Gold trade in West Africa (in modern Mali/Mauritania).
+Q: Gold trade in West Africa (in modern Mali/Mauritania). Which africa history is this?
 A: Ghana Empire
 Choices: Angola and Mozambique independent ; Great Zimbabwe
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Homo sapiens emerges, Ancient Egypt, Kingdom of Kush (Nubia), Carthage).
 Model: Homo sapiens emerges: Earliest modern humans are from Africa (e.g., Jebel Irhoud, Morocco). Ancient Egypt: Pharaohs, pyramids and hieroglyphs. Kingdom of Kush (Nubia): Sudan, ruled Egypt as the 25th Dynasty, Meroë's pyramids.
+
+Type: explain
+Q: Compare Homo sapiens emerges and Ancient Egypt. What is each one, and what is the key difference between them?
+Model: Homo sapiens emerges: Earliest modern humans are from Africa (e.g., Jebel Irhoud, Morocco). Ancient Egypt: Pharaohs, pyramids and hieroglyphs.
+
+Type: explain
+Q: Compare Kingdom of Kush (Nubia) and Carthage. What is each one, and what is the key difference between them?
+Model: Kingdom of Kush (Nubia): Sudan, ruled Egypt as the 25th Dynasty, Meroë's pyramids. Carthage: Phoenician city in Tunisia, rival of Rome.

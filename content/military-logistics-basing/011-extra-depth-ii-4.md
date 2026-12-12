@@ -117,3 +117,11 @@ Why: Warning. Navy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Napoleon, Hump, Anti-access, NATO).
 Model: Why did Napoleon's Russian campaign fail logistically? Supply could not sustain the army. What was the Hump? Air route supplying China over the Himalayas in WWII. What is A2/AD? Anti-access area denial to keep forces out.
+
+Type: explain
+Q: Compare Napoleon and Hump. What is each one, and what is the key difference between them?
+Model: Why did Napoleon's Russian campaign fail logistically? Supply could not sustain the army. What was the Hump? Air route supplying China over the Himalayas in WWII.
+
+Type: explain
+Q: Compare Anti-access and NATO. What is each one, and what is the key difference between them?
+Model: What is A2/AD? Anti-access area denial to keep forces out. What is NATO's key base network for? Collective defence in Europe.

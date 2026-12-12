@@ -93,3 +93,11 @@ Why: Vietnam and Afghanistan. Political will falters.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Trench warfare, Stalingrad, Naval power, Nuclear deterrence).
 Model: Why did WWI become static? Machine guns and artillery favoured defense. Why was Stalingrad a turning point? The Soviet victory destroyed a German army and shifted initiative. What did Mahan argue about sea power? Control of the seas determines national power.
+
+Type: explain
+Q: Compare Trench warfare and Stalingrad. What is each one, and what is the key difference between them?
+Model: Why did WWI become static? Machine guns and artillery favoured defense. Why was Stalingrad a turning point? The Soviet victory destroyed a German army and shifted initiative.
+
+Type: explain
+Q: Compare Naval power and Nuclear deterrence. What is each one, and what is the key difference between them?
+Model: What did Mahan argue about sea power? Control of the seas determines national power. What is deterrence? Preventing attack by threatening unacceptable retaliation.

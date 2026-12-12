@@ -31,40 +31,48 @@ Bernhard Riemann: Riemann geometry and the Riemann Hypothesis.
 ## Questions
 
 Type: short
-Q: Which mathematician fits this description: Calculus notation still used today, binary.
+Q: Calculus notation still used today, binary. Which mathematician is this?
 A: Gottfried Leibniz
 Choices: John von Neumann ; Emmy Noether
 
 Type: short
-Q: Which mathematician fits this description: Most prolific mathematician ever, e, i, f(x) and π notation, graph theory.
+Q: Most prolific mathematician ever, e, i, f(x) and π notation, graph theory. Which mathematician is this?
 A: Leonhard Euler
 Choices: Henri Poincaré ; Georg Cantor
 
 Type: short
-Q: Which mathematician fits this description: "Prince of Mathematicians", number theory, statistics (Gaussian curve).
+Q: "Prince of Mathematicians", number theory, statistics (Gaussian curve). Which mathematician is this?
 A: Carl Friedrich Gauss
 Choices: John Nash ; Maryam Mirzakhani
 
 Type: short
-Q: Which mathematician fits this description: Group theory, died in a duel at 20.
+Q: Group theory, died in a duel at 20. Which mathematician is this?
 A: Évariste Galois
 Choices: Gottfried Leibniz ; Al-Khwarizmi
 
 Type: short
-Q: Which mathematician fits this description: Wrote the first computer program for Babbage's Analytical Engine.
+Q: Wrote the first computer program for Babbage's Analytical Engine. Which mathematician is this?
 A: Ada Lovelace
 Choices: Eratosthenes ; John Nash
 
 Type: short
-Q: Which mathematician fits this description: Boolean logic.
+Q: Boolean logic. Which mathematician is this?
 A: George Boole
 Choices: René Descartes ; Al-Khwarizmi
 
 Type: short
-Q: Which mathematician fits this description: Riemann geometry and the Riemann Hypothesis.
+Q: Riemann geometry and the Riemann Hypothesis. Which mathematician is this?
 A: Bernhard Riemann
 Choices: Gottfried Leibniz ; George Boole
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gottfried Leibniz, Leonhard Euler, Carl Friedrich Gauss, Évariste Galois).
 Model: Gottfried Leibniz: Calculus notation still used today, binary. Leonhard Euler: Most prolific mathematician ever, e, i, f(x) and π notation, graph theory. Carl Friedrich Gauss: "Prince of Mathematicians", number theory, statistics (Gaussian curve).
+
+Type: explain
+Q: Compare Gottfried Leibniz and Leonhard Euler. What is each one, and what is the key difference between them?
+Model: Gottfried Leibniz: Calculus notation still used today, binary. Leonhard Euler: Most prolific mathematician ever, e, i, f(x) and π notation, graph theory.
+
+Type: explain
+Q: Compare Carl Friedrich Gauss and Évariste Galois. What is each one, and what is the key difference between them?
+Model: Carl Friedrich Gauss: "Prince of Mathematicians", number theory, statistics (Gaussian curve). Évariste Galois: Group theory, died in a duel at 20.

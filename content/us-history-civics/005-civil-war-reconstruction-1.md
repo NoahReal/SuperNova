@@ -106,3 +106,11 @@ Why: Plessy v. Ferguson allowed separate but equal. Overturned by Brown and civi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Missouri Compromise, Dred Scott, Emancipation Proclamation, Gettysburg).
 Model: What did the Missouri Compromise do? It admitted Missouri as a slave state and Maine as free, limiting slavery north of a line. What did Dred Scott v. Sandford decide? Black Americans could not be citizens and Congress could not ban slavery in territories. What did the Emancipation Proclamation do? It declared enslaved people in rebel states free in 1863.
+
+Type: explain
+Q: Compare Missouri Compromise and Dred Scott. What is each one, and what is the key difference between them?
+Model: What did the Missouri Compromise do? It admitted Missouri as a slave state and Maine as free, limiting slavery north of a line. What did Dred Scott v. Sandford decide? Black Americans could not be citizens and Congress could not ban slavery in territories.
+
+Type: explain
+Q: Compare Emancipation Proclamation and Gettysburg. What is each one, and what is the key difference between them?
+Model: What did the Emancipation Proclamation do? It declared enslaved people in rebel states free in 1863. Why was Gettysburg a turning point? Union victory in 1863 ended Lee's invasion of the North.

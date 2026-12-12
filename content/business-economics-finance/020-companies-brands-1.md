@@ -32,45 +32,53 @@ Adidas: Founded by Adi Dassler; brother Rudolf founded Puma.
 ## Questions
 
 Type: short
-Q: Which companies & brand fits this description: Invented by pharmacist John Pemberton, one of the world's most recognised brands.
+Q: Invented by pharmacist John Pemberton, one of the world's most recognised brands. Which company or brand is this?
 A: Coca-Cola
 Choices: Cavendish Farms ; Ford
 
 Type: short
-Q: Which companies & brand fits this description: Pepsi, Lay's, Gatorade, Quaker.
+Q: Pepsi, Lay's, Gatorade, Quaker. Which company or brand is this?
 A: PepsiCo
 Choices: Boeing and Airbus ; Scotiabank
 
 Type: short
-Q: Which companies & brand fits this description: World's largest restaurant chain by revenue, really a real-estate business.
+Q: World's largest restaurant chain by revenue, really a real-estate business. Which company or brand is this?
 A: McDonald's
 Choices: Sobeys (Empire) ; Unilever
 
 Type: short
-Q: Which companies & brand fits this description: Seattle coffee chain with about 40,000 stores.
+Q: Seattle coffee chain with about 40,000 stores. Which company or brand is this?
 A: Starbucks
 Choices: ExxonMobil ; Cavendish Farms
 
 Type: short
-Q: Which companies & brand fits this description: World's largest company by revenue.
+Q: World's largest company by revenue. Which company or brand is this?
 A: Walmart
 Choices: Louis Vuitton (LVMH) ; Adidas
 
 Type: short
-Q: Which companies & brand fits this description: Membership warehouse, famous $1.50 hot dog.
+Q: Membership warehouse, famous $1.50 hot dog. Which company or brand is this?
 A: Costco
 Choices: Enbridge ; Volkswagen
 
 Type: short
-Q: Which companies & brand fits this description: "Just Do It", swoosh designed for $35.
+Q: "Just Do It", swoosh designed for $35. Which company or brand is this?
 A: Nike
 Choices: Sobeys (Empire) ; Royal Bank of Canada (RBC)
 
 Type: short
-Q: Which companies & brand fits this description: Founded by Adi Dassler, brother Rudolf founded Puma.
+Q: Founded by Adi Dassler, brother Rudolf founded Puma. Which company or brand is this?
 A: Adidas
 Choices: Cavendish Farms ; Nike
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Coca-Cola, PepsiCo, McDonald's, Starbucks).
 Model: Coca-Cola: Invented by pharmacist John Pemberton, one of the world's most recognised brands. PepsiCo: Pepsi, Lay's, Gatorade, Quaker. McDonald's: World's largest restaurant chain by revenue, really a real-estate business.
+
+Type: explain
+Q: Compare Coca-Cola and PepsiCo. What is each one, and what is the key difference between them?
+Model: Coca-Cola: Invented by pharmacist John Pemberton, one of the world's most recognised brands. PepsiCo: Pepsi, Lay's, Gatorade, Quaker.
+
+Type: explain
+Q: Compare McDonald's and Starbucks. What is each one, and what is the key difference between them?
+Model: McDonald's: World's largest restaurant chain by revenue, really a real-estate business. Starbucks: Seattle coffee chain with about 40,000 stores.

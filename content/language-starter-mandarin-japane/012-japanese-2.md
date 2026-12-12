@@ -69,3 +69,11 @@ Why: Neutral respect. Other suffixes show closeness.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hello and thanks, Kanji readings, Dropped subjects, Honorifics).
 Model: How do you say thank you in Japanese? Arigato, or arigato gozaimasu politely. Why are kanji hard? Each can have several readings, native and Chinese-derived. Why are subjects often omitted in Japanese? Context makes them clear.
+
+Type: explain
+Q: Compare Hello and thanks and Kanji readings. What is each one, and what is the key difference between them?
+Model: How do you say thank you in Japanese? Arigato, or arigato gozaimasu politely. Why are kanji hard? Each can have several readings, native and Chinese-derived.
+
+Type: explain
+Q: Compare Dropped subjects and Honorifics. What is each one, and what is the key difference between them?
+Model: Why are subjects often omitted in Japanese? Context makes them clear. What does san mean? A polite title added after names.

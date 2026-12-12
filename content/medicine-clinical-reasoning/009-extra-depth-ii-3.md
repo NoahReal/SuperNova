@@ -105,3 +105,11 @@ Why: It prevents bias. Single blind.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Antibiotics, Resistance, Vaccines, Herd immunity).
 Model: What do antibiotics treat? Bacterial infections, not viruses. Why does antibiotic resistance rise? Overuse selects for resistant bacteria. How do vaccines work? They train the immune system to recognize a pathogen.
+
+Type: explain
+Q: Compare Antibiotics and Resistance. What is each one, and what is the key difference between them?
+Model: What do antibiotics treat? Bacterial infections, not viruses. Why does antibiotic resistance rise? Overuse selects for resistant bacteria.
+
+Type: explain
+Q: Compare Vaccines and Herd immunity. What is each one, and what is the key difference between them?
+Model: How do vaccines work? They train the immune system to recognize a pathogen. What is herd immunity? Indirect protection when enough people are immune.

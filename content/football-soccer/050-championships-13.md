@@ -73,17 +73,17 @@ Who was the winner of Ballon d'Or (men) 1992? Marco van Basten (Netherlands).
 ## Questions
 
 Type: short
-Q: Which championship fits this description: Eusébio (Portugal)
+Q: Eusébio (Portugal). Which championship is this?
 A: Ballon d'Or (men) 1965
 Choices: Michel Platini (France) ; MLS Cup 2021
 
 Type: short
-Q: Which championship fits this description: Flórián Albert (Hungary)
+Q: Flórián Albert (Hungary). Which championship is this?
 A: Ballon d'Or (men) 1967
 Choices: Bundesliga (Germany) 2006-07 ; Arsenal
 
 Type: short
-Q: Which championship fits this description: Gerd Müller (West Germany)
+Q: Gerd Müller (West Germany). Which championship is this?
 A: Ballon d'Or (men) 1970
 Choices: Copa América 2001 ; Ballon d'Or (men) 1975
 
@@ -113,15 +113,28 @@ A: Michel Platini (France)
 Choices: UEFA Europa League 2023 ; Flamengo
 
 Type: short
-Q: Which championship fits this description: Ruud Gullit (Netherlands)
+Q: Ruud Gullit (Netherlands). Which championship is this?
 A: Ballon d'Or (men) 1987
 Choices: UEFA European Championship (Euros) 2008 ; Ballon d'Or Féminin (women) 2018
 
 Type: short
-Q: Which championship fits this description: Lothar Matthäus (West Germany)
+Q: Lothar Matthäus (West Germany). Which championship is this?
 A: Ballon d'Or (men) 1990
 Choices: Bundesliga (Germany) 2008-09 ; Italy
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ballon d'Or (men) 1965, Ballon d'Or (men) 1966, Ballon d'Or (men) 1967, Ballon d'Or (men) 1968).
 Model: Ballon d'Or (men) 1965: Eusébio (Portugal). Ballon d'Or (men) 1966: Bobby Charlton (England). Ballon d'Or (men) 1967: Flórián Albert (Hungary).
+
+Type: explain
+Q: Compare Ballon d'Or (men) 1965 and Ballon d'Or (men) 1966. What is each one, and what is the key difference between them?
+Model: Ballon d'Or (men) 1965: Eusébio (Portugal). Ballon d'Or (men) 1966: Bobby Charlton (England).
+
+Type: explain
+Q: Compare Ballon d'Or (men) 1967 and Ballon d'Or (men) 1968. What is each one, and what is the key difference between them?
+Model: Ballon d'Or (men) 1967: Flórián Albert (Hungary). Ballon d'Or (men) 1968: George Best (Northern Ireland).
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Ballon d'Or (men) 1965 ; Ballon d'Or (men) 1966 ; Ballon d'Or (men) 1967 ; Ballon d'Or (men) 1968 ; Ballon d'Or (men) 1969
+Why: Ballon d'Or (men) 1965: 1965. Ballon d'Or (men) 1966: 1966. Ballon d'Or (men) 1967: 1967. Ballon d'Or (men) 1968: 1968. Ballon d'Or (men) 1969: 1969.

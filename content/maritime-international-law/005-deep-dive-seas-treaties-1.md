@@ -106,3 +106,11 @@ Why: Open registries compete for fees. Weak enforcement allows abuse.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Innocent passage, Contiguous zone, High seas freedoms, Archipelagic waters).
 Model: What is innocent passage? A ship's right to cross another state's territorial sea if not harmful. What is the contiguous zone? An area up to 24 nautical miles where a state can enforce customs and immigration laws. What are the freedoms of the high seas? Navigation, overflight, laying cables and fishing.
+
+Type: explain
+Q: Compare Innocent passage and Contiguous zone. What is each one, and what is the key difference between them?
+Model: What is innocent passage? A ship's right to cross another state's territorial sea if not harmful. What is the contiguous zone? An area up to 24 nautical miles where a state can enforce customs and immigration laws.
+
+Type: explain
+Q: Compare High seas freedoms and Archipelagic waters. What is each one, and what is the key difference between them?
+Model: What are the freedoms of the high seas? Navigation, overflight, laying cables and fishing. What are archipelagic waters? Waters enclosed by an island chain, under the state's sovereignty.

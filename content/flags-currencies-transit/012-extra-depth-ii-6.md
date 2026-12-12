@@ -105,3 +105,11 @@ Why: Hub for Delta. Heathrow.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fare box, Presto, Oyster, TOD).
 Model: What is the farebox recovery ratio? Share of operating costs covered by fares. What is Presto in Ontario? A fare card used across transit agencies. What is the Oyster card? London's smart travel card.
+
+Type: explain
+Q: Compare Fare box and Presto. What is each one, and what is the key difference between them?
+Model: What is the farebox recovery ratio? Share of operating costs covered by fares. What is Presto in Ontario? A fare card used across transit agencies.
+
+Type: explain
+Q: Compare Oyster and TOD. What is each one, and what is the key difference between them?
+Model: What is the Oyster card? London's smart travel card. What is transit-oriented development? Dense mixed-use development near stations.

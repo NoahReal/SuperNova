@@ -119,3 +119,11 @@ Why: It creates new species. Saying it is sudden.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Chromosomes, Karyotype, Punnett, Incomplete dominance).
 Model: How many chromosomes do humans have? 46 in 23 pairs. What does a karyotype show? The chromosomes of a cell. What does a Punnett square predict? Probabilities of offspring genotypes.
+
+Type: explain
+Q: Compare Chromosomes and Karyotype. What is each one, and what is the key difference between them?
+Model: How many chromosomes do humans have? 46 in 23 pairs. What does a karyotype show? The chromosomes of a cell.
+
+Type: explain
+Q: Compare Punnett and Incomplete dominance. What is each one, and what is the key difference between them?
+Model: What does a Punnett square predict? Probabilities of offspring genotypes. What is incomplete dominance? Heterozygotes show a blend of traits.

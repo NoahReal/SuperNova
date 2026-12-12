@@ -117,3 +117,16 @@ Why: Mass protest, such as Birmingham and Selma, built pressure. Enforcement and
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Holocaust, Why Allies won WWII, Atomic bomb, Marshall Plan).
 Model: What was the Holocaust? The Nazi genocide of about six million Jews, along with Roma, disabled people and others. Why did the Allies win World War II? Industrial capacity, resources, manpower and Soviet fighting on the Eastern Front. Why were atomic bombs used in 1945? The US sought to end the war without invasion of Japan.
+
+Type: explain
+Q: Compare Holocaust and Why Allies won WWII. What is each one, and what is the key difference between them?
+Model: What was the Holocaust? The Nazi genocide of about six million Jews, along with Roma, disabled people and others. Why did the Allies win World War II? Industrial capacity, resources, manpower and Soviet fighting on the Eastern Front.
+
+Type: explain
+Q: Compare Atomic bomb and Marshall Plan. What is each one, and what is the key difference between them?
+Model: Why were atomic bombs used in 1945? The US sought to end the war without invasion of Japan. What did the Marshall Plan do? It gave about 13 billion dollars to rebuild Western Europe after 1947.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Atomic bomb ; Marshall Plan ; Civil Rights Movement ; Fall of Berlin Wall ; Collapse of USSR
+Why: Atomic bomb: 1945. Marshall Plan: 1947. Civil Rights Movement: 1964. Fall of Berlin Wall: 1989. Collapse of USSR: 1991.

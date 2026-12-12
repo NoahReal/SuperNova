@@ -119,3 +119,11 @@ Why: It raises pH. Calling all bases harmless.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kelvin, Stoichiometry, Percent yield, Reaction types).
 Model: Why use Kelvin in gas laws? It starts at absolute zero, so ratios work. What is a mole ratio? The ratio of coefficients in a balanced equation. How is percent yield calculated? Actual yield divided by theoretical yield times 100.
+
+Type: explain
+Q: Compare Kelvin and Stoichiometry. What is each one, and what is the key difference between them?
+Model: Why use Kelvin in gas laws? It starts at absolute zero, so ratios work. What is a mole ratio? The ratio of coefficients in a balanced equation.
+
+Type: explain
+Q: Compare Percent yield and Reaction types. What is each one, and what is the key difference between them?
+Model: How is percent yield calculated? Actual yield divided by theoretical yield times 100. What is a combustion reaction? A substance reacts with oxygen releasing heat and light.

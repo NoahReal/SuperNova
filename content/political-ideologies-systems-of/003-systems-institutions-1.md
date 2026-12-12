@@ -105,3 +105,11 @@ Why: Voters avoid wasting votes on small parties. It is a tendency, not a rule.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Social contract (deep dive), Separation of powers (deep dive), Presidential vs parliamentary, Federal vs unitary).
 Model: What is the social contract? The idea that people give up some freedom to the state in return for order and protection. Who proposed dividing government into three branches? Montesquieu, influencing the US Constitution. How do presidential and parliamentary systems differ? In presidential systems the executive is separately elected, in parliamentary ones it comes from the legislature.
+
+Type: explain
+Q: Compare Social contract (deep dive) and Separation of powers (deep dive). What is each one, and what is the key difference between them?
+Model: What is the social contract? The idea that people give up some freedom to the state in return for order and protection. Who proposed dividing government into three branches? Montesquieu, influencing the US Constitution.
+
+Type: explain
+Q: Compare Presidential vs parliamentary and Federal vs unitary. What is each one, and what is the key difference between them?
+Model: How do presidential and parliamentary systems differ? In presidential systems the executive is separately elected, in parliamentary ones it comes from the legislature. What is the difference between federal and unitary states? Federal states divide power constitutionally between levels, unitary states concentrate it centrally.

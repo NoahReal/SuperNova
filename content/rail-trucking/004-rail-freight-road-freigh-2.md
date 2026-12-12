@@ -81,3 +81,11 @@ Why: Gauge was chosen locally before networks linked. Retrofitting standard gaug
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Driver turnover, Last-mile delivery, Cabotage, High-speed rail economics).
 Model: Why is trucking driver turnover so high? Long hours away from home and pay by the mile lead many to quit within a year. Why is last-mile delivery expensive? Delivering to individual addresses requires many stops per route. What is cabotage? Rules reserving domestic transport, such as the Jones Act, for local operators.
+
+Type: explain
+Q: Compare Driver turnover and Last-mile delivery. What is each one, and what is the key difference between them?
+Model: Why is trucking driver turnover so high? Long hours away from home and pay by the mile lead many to quit within a year. Why is last-mile delivery expensive? Delivering to individual addresses requires many stops per route.
+
+Type: explain
+Q: Compare Cabotage and High-speed rail economics. What is each one, and what is the key difference between them?
+Model: What is cabotage? Rules reserving domestic transport, such as the Jones Act, for local operators. When does high-speed rail pay off? Between large cities 200-800 km apart with high density and steady demand.

@@ -118,3 +118,11 @@ Why: Compare to the best alternative. Ignoring it hides real costs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (SWOT, Porter's five forces, Economies of scale, Network effects).
 Model: What does SWOT stand for? Strengths, weaknesses, opportunities and threats. What are Porter's five forces? Rivalry, new entrants, substitutes, buyer power and supplier power. What are economies of scale? Average cost falls as output rises because fixed costs are spread.
+
+Type: explain
+Q: Compare SWOT and Porter's five forces. What is each one, and what is the key difference between them?
+Model: What does SWOT stand for? Strengths, weaknesses, opportunities and threats. What are Porter's five forces? Rivalry, new entrants, substitutes, buyer power and supplier power.
+
+Type: explain
+Q: Compare Economies of scale and Network effects. What is each one, and what is the key difference between them?
+Model: What are economies of scale? Average cost falls as output rises because fixed costs are spread. What are network effects? A product becomes more valuable as more people use it.

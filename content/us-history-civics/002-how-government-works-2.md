@@ -69,3 +69,11 @@ Why: Applies to government action. Limits exist, such as incitement.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Judicial review, Filibuster, Amendment process, First Amendment).
 Model: How can the Supreme Court check Congress? By ruling laws unconstitutional. What is the filibuster? A Senate tactic to delay a vote, ended by 60 votes. How is the Constitution amended? Two-thirds of Congress and three-quarters of states ratify.
+
+Type: explain
+Q: Compare Judicial review and Filibuster. What is each one, and what is the key difference between them?
+Model: How can the Supreme Court check Congress? By ruling laws unconstitutional. What is the filibuster? A Senate tactic to delay a vote, ended by 60 votes.
+
+Type: explain
+Q: Compare Amendment process and First Amendment. What is each one, and what is the key difference between them?
+Model: How is the Constitution amended? Two-thirds of Congress and three-quarters of states ratify. What does the First Amendment protect? Religion, speech, press, assembly and petition.

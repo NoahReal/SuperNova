@@ -118,3 +118,11 @@ Why: No simple test exists. Finding one is computationally hard.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Permutations, Combinations, Pigeonhole principle, Inclusion-exclusion).
 Model: How many ways can 4 distinct items be ordered? 24, which is 4 factorial. How many ways can you choose 2 items from 5? 10. What does the pigeonhole principle say? If more items than boxes, some box holds at least two.
+
+Type: explain
+Q: Compare Permutations and Combinations. What is each one, and what is the key difference between them?
+Model: How many ways can 4 distinct items be ordered? 24, which is 4 factorial. How many ways can you choose 2 items from 5? 10.
+
+Type: explain
+Q: Compare Pigeonhole principle and Inclusion-exclusion. What is each one, and what is the key difference between them?
+Model: What does the pigeonhole principle say? If more items than boxes, some box holds at least two. Why use inclusion-exclusion when counting a union? Adding sets double counts overlaps, so you subtract them.

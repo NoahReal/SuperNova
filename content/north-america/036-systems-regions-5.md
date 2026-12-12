@@ -117,3 +117,16 @@ Why: The Great Expulsion scattered them. Language and culture are fading.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prairie provinces water, Canada's immigration, Quebec Act and French rights, Louisiana Purchase).
 Model: Why does drought matter on the Canadian Prairies? Rain-fed farming means dry years sharply cut grain output. Why does Canada rely on immigration? Low birth rates and an aging population mean immigration drives labour growth. Why was the Quebec Act of 1774 important? It let French Canadians keep their language, religion and civil law.
+
+Type: explain
+Q: Compare Prairie provinces water and Canada's immigration. What is each one, and what is the key difference between them?
+Model: Why does drought matter on the Canadian Prairies? Rain-fed farming means dry years sharply cut grain output. Why does Canada rely on immigration? Low birth rates and an aging population mean immigration drives labour growth.
+
+Type: explain
+Q: Compare Quebec Act and French rights and Louisiana Purchase. What is each one, and what is the key difference between them?
+Model: Why was the Quebec Act of 1774 important? It let French Canadians keep their language, religion and civil law. What was the Louisiana Purchase? In 1803 the US bought about 2.1 million square kilometres from France for 15 million dollars, doubling its size.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Quebec Act and French rights ; Louisiana Purchase ; Mexican Revolution ; Panama Canal handover
+Why: Quebec Act and French rights: 1774. Louisiana Purchase: 1803. Mexican Revolution: 1910. Panama Canal handover: 1999.

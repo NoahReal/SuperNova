@@ -118,3 +118,11 @@ Why: Example: The builders cut corners on safety. Critical.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Break the ice, Bite the bullet, Hit the nail on the head, Elephant in the room).
 Model: What does the idiom “break the ice” mean? To ease tension at the start of a social situation. What does the idiom “bite the bullet” mean? To face a difficult situation with courage. What does the idiom “hit the nail on the head” mean? To describe exactly what is true.
+
+Type: explain
+Q: Compare Break the ice and Bite the bullet. What is each one, and what is the key difference between them?
+Model: What does the idiom “break the ice” mean? To ease tension at the start of a social situation. What does the idiom “bite the bullet” mean? To face a difficult situation with courage.
+
+Type: explain
+Q: Compare Hit the nail on the head and Elephant in the room. What is each one, and what is the key difference between them?
+Model: What does the idiom “hit the nail on the head” mean? To describe exactly what is true. What does the idiom “the elephant in the room” mean? An obvious problem that everyone avoids discussing.

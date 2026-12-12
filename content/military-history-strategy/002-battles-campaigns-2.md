@@ -105,3 +105,16 @@ Why: Overwhelming force and logistics dominated. Saddam Hussein stayed in power.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Somme, Stalingrad, Midway, D-Day (deep dive)).
 Model: What is the Battle of the Somme known for? A 1916 World War I offensive with over a million casualties and little territorial gain. Why was Stalingrad decisive? The Soviet victory in early 1943 destroyed a German army and shifted the Eastern Front. What happened at Midway in 1942? US forces sank four Japanese carriers, turning the Pacific War.
+
+Type: explain
+Q: Compare Somme and Stalingrad. What is each one, and what is the key difference between them?
+Model: What is the Battle of the Somme known for? A 1916 World War I offensive with over a million casualties and little territorial gain. Why was Stalingrad decisive? The Soviet victory in early 1943 destroyed a German army and shifted the Eastern Front.
+
+Type: explain
+Q: Compare Midway and D-Day (deep dive). What is each one, and what is the key difference between them?
+Model: What happened at Midway in 1942? US forces sank four Japanese carriers, turning the Pacific War. What was D-Day? The June 6, 1944 Allied landing in Normandy, including Canadians at Juno Beach.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Somme ; Midway ; Stalingrad ; D-Day (deep dive) ; Tet Offensive
+Why: Somme: 1916. Midway: 1942. Stalingrad: 1943. D-Day (deep dive): 1944. Tet Offensive: 1968.

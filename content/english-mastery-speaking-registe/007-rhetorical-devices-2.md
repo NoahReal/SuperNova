@@ -117,3 +117,11 @@ Why: Example: All hands on deck. A special kind of metonymy.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anaphora, Antithesis, Chiasmus, Tricolon).
 Model: What is anaphora (uh-NAF-uh-ruh)? Repeating a word at the start of successive clauses. What is antithesis? Putting contrasting ideas in balanced phrases. What is chiasmus (ky-AZ-mus)? A reversal of grammatical structure in successive phrases.
+
+Type: explain
+Q: Compare Anaphora and Antithesis. What is each one, and what is the key difference between them?
+Model: What is anaphora (uh-NAF-uh-ruh)? Repeating a word at the start of successive clauses. What is antithesis? Putting contrasting ideas in balanced phrases.
+
+Type: explain
+Q: Compare Chiasmus and Tricolon. What is each one, and what is the key difference between them?
+Model: What is chiasmus (ky-AZ-mus)? A reversal of grammatical structure in successive phrases. What is a tricolon? A series of three parallel items.

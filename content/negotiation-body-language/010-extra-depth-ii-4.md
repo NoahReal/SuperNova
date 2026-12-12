@@ -117,3 +117,11 @@ Why: Myths. Perfect.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (High context, Eye contact, Posture, Crossed arms).
 Model: What is a high-context culture? Meaning relies on context and implicit cues. What does steady eye contact generally signal? Confidence and attention, varying by culture. What does open posture signal? Receptiveness.
+
+Type: explain
+Q: Compare High context and Eye contact. What is each one, and what is the key difference between them?
+Model: What is a high-context culture? Meaning relies on context and implicit cues. What does steady eye contact generally signal? Confidence and attention, varying by culture.
+
+Type: explain
+Q: Compare Posture and Crossed arms. What is each one, and what is the key difference between them?
+Model: What does open posture signal? Receptiveness. What can crossed arms mean? Defensiveness or just comfort.

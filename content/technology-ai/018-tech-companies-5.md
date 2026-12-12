@@ -25,25 +25,33 @@ Broadcom: Networking chips and custom AI chips.
 ## Questions
 
 Type: short
-Q: Which tech company fits this description: Iconic Canadian smartphone maker, now security software.
+Q: Iconic Canadian smartphone maker, now security software. Which tech company is this?
 A: BlackBerry (RIM)
 Choices: ByteDance (TikTok) ; Airbnb
 
 Type: short
-Q: Which tech company fits this description: Aidan Gomez, Ivan Zhang, Nick Frosst
+Q: Aidan Gomez, Ivan Zhang, Nick Frosst. Which tech company is this?
 A: Cohere
 Choices: Nvidia ; Spotify
 
 Type: short
-Q: Which tech company fits this description: Data analytics for governments and companies.
+Q: Data analytics for governments and companies. Which tech company is this?
 A: Palantir
 Choices: Broadcom ; Meta (Facebook)
 
 Type: short
-Q: Which tech company fits this description: Networking chips and custom AI chips.
+Q: Networking chips and custom AI chips. Which tech company is this?
 A: Broadcom
 Choices: Palantir ; ByteDance (TikTok)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (BlackBerry (RIM), Cohere, Palantir, Broadcom).
 Model: BlackBerry (RIM): Iconic Canadian smartphone maker, now security software. Cohere: Aidan Gomez, Ivan Zhang, Nick Frosst. Palantir: Data analytics for governments and companies.
+
+Type: explain
+Q: Compare BlackBerry (RIM) and Cohere. What is each one, and what is the key difference between them?
+Model: BlackBerry (RIM): Iconic Canadian smartphone maker, now security software. Cohere: Aidan Gomez, Ivan Zhang, Nick Frosst.
+
+Type: explain
+Q: Compare Palantir and Broadcom. What is each one, and what is the key difference between them?
+Model: Palantir: Data analytics for governments and companies. Broadcom: Networking chips and custom AI chips.

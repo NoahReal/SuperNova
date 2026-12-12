@@ -117,3 +117,11 @@ Why: Turnover. Surplus.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Precision railroading, Operating ratio, Unit train, Rail gauge).
 Model: What is precision scheduled railroading? Running fewer longer trains on fixed schedules to cut costs. What is the operating ratio? Operating expenses divided by revenue. What is a unit train? A train carrying one commodity from one origin to one destination.
+
+Type: explain
+Q: Compare Precision railroading and Operating ratio. What is each one, and what is the key difference between them?
+Model: What is precision scheduled railroading? Running fewer longer trains on fixed schedules to cut costs. What is the operating ratio? Operating expenses divided by revenue.
+
+Type: explain
+Q: Compare Unit train and Rail gauge. What is each one, and what is the key difference between them?
+Model: What is a unit train? A train carrying one commodity from one origin to one destination. What is standard gauge? 1,435 millimetres.

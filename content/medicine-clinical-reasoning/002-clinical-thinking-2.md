@@ -105,3 +105,11 @@ Why: Respects autonomy. Rushed or unclear explanations void its value.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Randomized evidence, Number needed to treat, Antibiotic stewardship, Diagnostic imaging).
 Model: Why trust a randomized trial over a case report? Random assignment balances hidden factors so differences reflect the treatment. What is number needed to treat? How many patients must be treated for one to benefit. Why avoid antibiotics for viral infections? They don't work and push bacteria toward resistance.
+
+Type: explain
+Q: Compare Randomized evidence and Number needed to treat. What is each one, and what is the key difference between them?
+Model: Why trust a randomized trial over a case report? Random assignment balances hidden factors so differences reflect the treatment. What is number needed to treat? How many patients must be treated for one to benefit.
+
+Type: explain
+Q: Compare Antibiotic stewardship and Diagnostic imaging. What is each one, and what is the key difference between them?
+Model: Why avoid antibiotics for viral infections? They don't work and push bacteria toward resistance. When is MRI better than CT? For soft tissue such as brain and ligaments without radiation, CT is faster and better for bone and emergencies.

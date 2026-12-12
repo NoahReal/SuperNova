@@ -81,3 +81,11 @@ Why: It supports low-cost index investing. Saying prices are always correct.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Diversification, Beta, Bonds, Inflation).
 Model: What does diversification reduce? Company-specific risk, but not market risk. What does beta measure? A stock's sensitivity to market movements. What happens to a bond's price when interest rates rise? The price falls, because new bonds pay more.
+
+Type: explain
+Q: Compare Diversification and Beta. What is each one, and what is the key difference between them?
+Model: What does diversification reduce? Company-specific risk, but not market risk. What does beta measure? A stock's sensitivity to market movements.
+
+Type: explain
+Q: Compare Bonds and Inflation. What is each one, and what is the key difference between them?
+Model: What happens to a bond's price when interest rates rise? The price falls, because new bonds pay more. What is the difference between real and nominal return? Real return adjusts the nominal return for inflation.

@@ -117,3 +117,11 @@ Why: Push hard and fast. 60 per minute.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Heat exhaustion, Heatstroke, Frostbite, Bleeding).
 Model: What are signs of heat exhaustion? Heavy sweating, weakness, nausea and a fast pulse. What is heatstroke? A life-threatening high body temperature with confusion. What is frostbite? Freezing of body tissue, often fingers and toes.
+
+Type: explain
+Q: Compare Heat exhaustion and Heatstroke. What is each one, and what is the key difference between them?
+Model: What are signs of heat exhaustion? Heavy sweating, weakness, nausea and a fast pulse. What is heatstroke? A life-threatening high body temperature with confusion.
+
+Type: explain
+Q: Compare Frostbite and Bleeding. What is each one, and what is the key difference between them?
+Model: What is frostbite? Freezing of body tissue, often fingers and toes. How do you control severe bleeding? Apply firm direct pressure.

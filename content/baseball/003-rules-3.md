@@ -31,35 +31,43 @@ ERA: Earned runs a pitcher allows per nine innings; under 3.00 is excellent.
 ## Questions
 
 Type: short
-Q: Which rule fits this description: A runner can advance while the pitcher delivers the ball.
+Q: A runner can advance while the pitcher delivers the ball. Which rule is this?
 A: Stolen base
 Choices: Triple Crown ; The aim
 
 Type: short
-Q: Which rule fits this description: An illegal motion by the pitcher, runners advance one base.
+Q: An illegal motion by the pitcher, runners advance one base. Which rule is this?
 A: Balk
 Choices: Designated hitter ; MLB season
 
 Type: short
-Q: Which rule fits this description: Since 2023 MLB pitchers have 15 seconds (18 with runners on) to throw, which shortened games.
+Q: Since 2023 MLB pitchers have 15 seconds (18 with runners on) to throw, which shortened games. Which rule is this?
 A: Pitch clock
 Choices: Stolen base ; Force play
 
 Type: short
-Q: Which rule fits this description: A player who bats instead of the pitcher, universal in MLB since 2022 (the 'Ohtani rule' lets a two-way player stay as DH after leaving the mound).
+Q: A player who bats instead of the pitcher, universal in MLB since 2022 (the 'Ohtani rule' lets a two-way player stay as DH after leaving the mound). Which rule is this?
 A: Designated hitter
 Choices: Pitch clock ; Cycle
 
 Type: short
-Q: Which rule fits this description: Hits divided by at-bats, .300 is excellent.
+Q: Hits divided by at-bats, .300 is excellent. Which rule is this?
 A: Batting average
 Choices: Save ; The aim
 
 Type: short
-Q: Which rule fits this description: Earned runs a pitcher allows per nine innings, under 3.00 is excellent.
+Q: Earned runs a pitcher allows per nine innings, under 3.00 is excellent. Which rule is this?
 A: ERA
 Choices: Ways to get out ; No-hitter / perfect game
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stolen base, Balk, Pitch clock, Designated hitter).
 Model: Stolen base: A runner can advance while the pitcher delivers the ball. Balk: An illegal motion by the pitcher, runners advance one base. Pitch clock: Since 2023 MLB pitchers have 15 seconds (18 with runners on) to throw, which shortened games.
+
+Type: explain
+Q: Compare Stolen base and Balk. What is each one, and what is the key difference between them?
+Model: Stolen base: A runner can advance while the pitcher delivers the ball. Balk: An illegal motion by the pitcher, runners advance one base.
+
+Type: explain
+Q: Compare Pitch clock and Designated hitter. What is each one, and what is the key difference between them?
+Model: Pitch clock: Since 2023 MLB pitchers have 15 seconds (18 with runners on) to throw, which shortened games. Designated hitter: A player who bats instead of the pitcher, universal in MLB since 2022 (the 'Ohtani rule' lets a two-way player stay as DH after leaving the mound).

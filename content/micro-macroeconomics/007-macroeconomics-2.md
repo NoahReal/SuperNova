@@ -117,3 +117,11 @@ Why: Every unit produced is bought by one of these groups. Imports are subtracte
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Monetarism, Phillips curve, Exchange rates, Trade deficit).
 Model: What did Friedman argue about money? Inflation is always a monetary phenomenon driven by money supply growth. What does the Phillips curve suggest? A trade-off between inflation and unemployment. Why does a country's currency usually fall when its inflation is high? Its goods lose value, reducing foreign demand.
+
+Type: explain
+Q: Compare Monetarism and Phillips curve. What is each one, and what is the key difference between them?
+Model: What did Friedman argue about money? Inflation is always a monetary phenomenon driven by money supply growth. What does the Phillips curve suggest? A trade-off between inflation and unemployment.
+
+Type: explain
+Q: Compare Exchange rates and Trade deficit. What is each one, and what is the key difference between them?
+Model: Why does a country's currency usually fall when its inflation is high? Its goods lose value, reducing foreign demand. Is a trade deficit always bad? No, it can reflect strong investment inflows or consumption.

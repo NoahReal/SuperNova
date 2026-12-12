@@ -94,3 +94,11 @@ Why: Explains holding losing investments. Reframing can shift choices.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Confirmation bias, Anchoring, Availability heuristic, Dunning-Kruger effect).
 Model: What is confirmation bias? Favouring evidence that supports what you already believe. What is anchoring? Judgments are pulled toward an initial number or idea, even if irrelevant. What is the availability heuristic? Judging how common something is by how easily examples come to mind.
+
+Type: explain
+Q: Compare Confirmation bias and Anchoring. What is each one, and what is the key difference between them?
+Model: What is confirmation bias? Favouring evidence that supports what you already believe. What is anchoring? Judgments are pulled toward an initial number or idea, even if irrelevant.
+
+Type: explain
+Q: Compare Availability heuristic and Dunning-Kruger effect. What is each one, and what is the key difference between them?
+Model: What is the availability heuristic? Judging how common something is by how easily examples come to mind. What does the Dunning-Kruger effect describe? Low skill can come with overestimating one's ability because the skill to judge is missing.

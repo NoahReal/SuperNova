@@ -117,3 +117,11 @@ Why: They explore ambition and doubt. Including Romeo and Juliet as the only one
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aristophanes, Plato, Dante, Boccaccio).
 Model: What did Aristophanes write? Comedies such as Lysistrata and The Frogs. What is Plato's Republic about? Justice and the ideal state. What is Dante's Divine Comedy? A poem journeying through Hell, Purgatory and Paradise.
+
+Type: explain
+Q: Compare Aristophanes and Plato. What is each one, and what is the key difference between them?
+Model: What did Aristophanes write? Comedies such as Lysistrata and The Frogs. What is Plato's Republic about? Justice and the ideal state.
+
+Type: explain
+Q: Compare Dante and Boccaccio. What is each one, and what is the key difference between them?
+Model: What is Dante's Divine Comedy? A poem journeying through Hell, Purgatory and Paradise. What is the Decameron? A collection of tales told by people avoiding the plague.

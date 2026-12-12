@@ -94,3 +94,11 @@ Why: Longer voyages mean each ship completes fewer round trips per year, tighten
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Suez Canal, Panama Canal locks, Strait of Hormuz, Strait of Malacca).
 Model: Why does the Suez Canal matter so much? It links the Mediterranean and Red Sea, saving roughly 7,000 km versus sailing around Africa. How does the Panama Canal move ships over land? Locks raise ships to Gatun Lake and lower them again using gravity-fed fresh water. Why is the Strait of Hormuz a global energy chokepoint? About a fifth of the world's oil flows through a channel only about 33 km wide at its narrowest.
+
+Type: explain
+Q: Compare Suez Canal and Panama Canal locks. What is each one, and what is the key difference between them?
+Model: Why does the Suez Canal matter so much? It links the Mediterranean and Red Sea, saving roughly 7,000 km versus sailing around Africa. How does the Panama Canal move ships over land? Locks raise ships to Gatun Lake and lower them again using gravity-fed fresh water.
+
+Type: explain
+Q: Compare Strait of Hormuz and Strait of Malacca. What is each one, and what is the key difference between them?
+Model: Why is the Strait of Hormuz a global energy chokepoint? About a fifth of the world's oil flows through a channel only about 33 km wide at its narrowest. Why is the Malacca Strait critical to Asia? It is the shortest route between the Indian and Pacific Oceans, carrying much of China's oil imports.

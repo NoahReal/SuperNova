@@ -117,3 +117,11 @@ Why: Rising. 280.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sea level, Tide Bay of Fundy, Waves, Tsunami).
 Model: What drives sea level rise? Thermal expansion and melting ice. Why are Fundy tides high? The bay's shape resonates with tidal timing. What generates ocean waves? Wind blowing over water.
+
+Type: explain
+Q: Compare Sea level and Tide Bay of Fundy. What is each one, and what is the key difference between them?
+Model: What drives sea level rise? Thermal expansion and melting ice. Why are Fundy tides high? The bay's shape resonates with tidal timing.
+
+Type: explain
+Q: Compare Waves and Tsunami. What is each one, and what is the key difference between them?
+Model: What generates ocean waves? Wind blowing over water. What causes a tsunami? Sudden seafloor displacement from quakes.

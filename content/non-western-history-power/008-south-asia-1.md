@@ -82,3 +82,11 @@ Why: Paid ranks tied nobles to the emperor rather than to land. Later emperors' 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Indus Valley urbanism, Mauryan Empire, Gupta golden age, Delhi Sultanate).
 Model: What was remarkable about Indus Valley cities such as Mohenjo-daro? Planned grids, standard bricks, drainage and baths, around 2600-1900 BCE. Who was Ashoka and why is he famous? A Mauryan emperor who, after the brutal Kalinga war, promoted Buddhism and moral rule around 260 BCE. What is the Gupta period known for? Advances in mathematics including the concept of zero, astronomy and Sanskrit literature, around 320-550 CE.
+
+Type: explain
+Q: Compare Indus Valley urbanism and Mauryan Empire. What is each one, and what is the key difference between them?
+Model: What was remarkable about Indus Valley cities such as Mohenjo-daro? Planned grids, standard bricks, drainage and baths, around 2600-1900 BCE. Who was Ashoka and why is he famous? A Mauryan emperor who, after the brutal Kalinga war, promoted Buddhism and moral rule around 260 BCE.
+
+Type: explain
+Q: Compare Gupta golden age and Delhi Sultanate. What is each one, and what is the key difference between them?
+Model: What is the Gupta period known for? Advances in mathematics including the concept of zero, astronomy and Sanskrit literature, around 320-550 CE. What was the Delhi Sultanate? A series of Muslim dynasties ruling north India from 1206 to 1526.

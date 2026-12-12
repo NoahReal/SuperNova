@@ -75,3 +75,11 @@ Choices: A monopoly has a single dominant seller with little competition, often 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Credit score basics, Fixed vs. variable expenses, Emergency fund purpose, Tax brackets (marginal vs. effective)).
 Model: Explain: Credit score basics. Reflects borrowing and repayment habits (on-time payments, credit utilization, account history)—paying on time and keeping balances low matters most. Explain: Fixed vs. variable expenses. Fixed costs stay predictable (rent), variable costs fluctuate with usage or season (groceries, utilities). Explain: Emergency fund purpose. Liquid cash set aside for unexpected expenses or income gaps so emergencies don't force high-interest debt.
+
+Type: explain
+Q: Compare Credit score basics and Fixed vs. variable expenses. What is each one, and what is the key difference between them?
+Model: Explain: Credit score basics. Reflects borrowing and repayment habits (on-time payments, credit utilization, account history)—paying on time and keeping balances low matters most. Explain: Fixed vs. variable expenses. Fixed costs stay predictable (rent), variable costs fluctuate with usage or season (groceries, utilities).
+
+Type: explain
+Q: Compare Emergency fund purpose and Tax brackets (marginal vs. effective). What is each one, and what is the key difference between them?
+Model: Explain: Emergency fund purpose. Liquid cash set aside for unexpected expenses or income gaps so emergencies don't force high-interest debt. Explain: Tax brackets (marginal vs. effective). In progressive systems, higher tax rates apply only to income within that top slice, not your entire income.

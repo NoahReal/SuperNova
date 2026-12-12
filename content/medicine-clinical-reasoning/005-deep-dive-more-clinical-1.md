@@ -118,3 +118,11 @@ Why: Misuse drives resistance. Patients often expect them.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sensitivity, Specificity, Positive predictive value, Randomised trial).
 Model: What does sensitivity measure? The share of people with a disease the test correctly detects. What does specificity measure? The share of healthy people correctly identified as negative. Why does disease prevalence affect predictive value? Rare diseases produce many false positives even with good tests.
+
+Type: explain
+Q: Compare Sensitivity and Specificity. What is each one, and what is the key difference between them?
+Model: What does sensitivity measure? The share of people with a disease the test correctly detects. What does specificity measure? The share of healthy people correctly identified as negative.
+
+Type: explain
+Q: Compare Positive predictive value and Randomised trial. What is each one, and what is the key difference between them?
+Model: Why does disease prevalence affect predictive value? Rare diseases produce many false positives even with good tests. Why randomise in a clinical trial? It balances unknown factors between groups.

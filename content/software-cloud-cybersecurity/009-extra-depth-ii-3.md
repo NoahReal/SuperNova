@@ -117,3 +117,11 @@ Why: Check senders and links. Hardware.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Symmetric, Asymmetric, Hashing, TLS).
 Model: What is symmetric encryption? One shared key encrypts and decrypts. What is asymmetric encryption? A public key encrypts and a private key decrypts. What is a hash? A fixed-length fingerprint of data.
+
+Type: explain
+Q: Compare Symmetric and Asymmetric. What is each one, and what is the key difference between them?
+Model: What is symmetric encryption? One shared key encrypts and decrypts. What is asymmetric encryption? A public key encrypts and a private key decrypts.
+
+Type: explain
+Q: Compare Hashing and TLS. What is each one, and what is the key difference between them?
+Model: What is a hash? A fixed-length fingerprint of data. What does TLS provide? Encrypted, authenticated connections.

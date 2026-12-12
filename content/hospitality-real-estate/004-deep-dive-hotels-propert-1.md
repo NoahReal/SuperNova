@@ -117,3 +117,11 @@ Why: Lower LTV means lower lender risk. High LTV magnifies losses if prices fall
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (ADR and occupancy, Hotel management contracts, Franchise fees, Online travel agencies).
 Model: How do you calculate RevPAR from ADR and occupancy? RevPAR equals average daily rate multiplied by occupancy rate. What is a hotel management contract? An owner pays a brand to run the hotel for a fee while owning the property. What do hotel franchisees pay? Royalty, marketing and reservation fees, often 10 to 15 percent of room revenue.
+
+Type: explain
+Q: Compare ADR and occupancy and Hotel management contracts. What is each one, and what is the key difference between them?
+Model: How do you calculate RevPAR from ADR and occupancy? RevPAR equals average daily rate multiplied by occupancy rate. What is a hotel management contract? An owner pays a brand to run the hotel for a fee while owning the property.
+
+Type: explain
+Q: Compare Franchise fees and Online travel agencies. What is each one, and what is the key difference between them?
+Model: What do hotel franchisees pay? Royalty, marketing and reservation fees, often 10 to 15 percent of room revenue. Why do hotels dislike online travel agencies? They charge commissions of 15 to 25 percent.

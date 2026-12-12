@@ -104,3 +104,11 @@ Why: Used in logistics. Thinking they follow borders exactly.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Latitude and longitude, Map scale, Hemispheres, Continents).
 Model: How do latitude and longitude work? Latitude measures north or south of the equator, longitude measures east or west of the prime meridian. What does map scale tell you? The relationship between map distance and real distance. What are the four hemispheres? Northern, southern, eastern and western.
+
+Type: explain
+Q: Compare Latitude and longitude and Map scale. What is each one, and what is the key difference between them?
+Model: How do latitude and longitude work? Latitude measures north or south of the equator, longitude measures east or west of the prime meridian. What does map scale tell you? The relationship between map distance and real distance.
+
+Type: explain
+Q: Compare Hemispheres and Continents. What is each one, and what is the key difference between them?
+Model: What are the four hemispheres? Northern, southern, eastern and western. How many continents are conventionally recognised? Seven.

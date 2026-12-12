@@ -33,40 +33,48 @@ Alberta: Prairie and Rocky Mountain province with Canada's oil sands. Capital is
 ## Questions
 
 Type: short
-Q: Which countries & region fits this description: Easternmost Caribbean island, Rihanna's home. Capital is Bridgetown.
+Q: Easternmost Caribbean island, Rihanna's home. Capital is Bridgetown. Which country or region is this?
 A: Barbados
 Choices: Hawaii ; Tornado Alley
 
 Type: short
-Q: Which countries & region fits this description: Self-governing US territory whose residents are US citizens. Capital is San Juan.
+Q: Self-governing US territory whose residents are US citizens. Capital is San Juan. Which country or region is this?
 A: Puerto Rico
 Choices: Delaware ; Panama
 
 Type: short
-Q: Which countries & region fits this description: World's largest island, an autonomous territory of Denmark. Capital is Nuuk.
+Q: World's largest island, an autonomous territory of Denmark. Capital is Nuuk. Which country or region is this?
 A: Greenland
 Choices: Mississippi ; Wisconsin
 
 Type: short
-Q: Which countries & region fits this description: Tiny French islands off the coast of Newfoundland, the last piece of New France.
+Q: Tiny French islands off the coast of Newfoundland, the last piece of New France. Which country or region is this?
 A: Saint Pierre and Miquelon
 Choices: Northwest Territories ; British Columbia
 
 Type: short
-Q: Which countries & region fits this description: Canada's most populous province, home to Toronto and Ottawa.
+Q: Canada's most populous province, home to Toronto and Ottawa. Which country or region is this?
 A: Ontario
 Choices: Oklahoma ; California
 
 Type: short
-Q: Which countries & region fits this description: Pacific province with mountains and rainforest. Capital is Victoria, largest city is Vancouver.
+Q: Pacific province with mountains and rainforest. Capital is Victoria, largest city is Vancouver. Which country or region is this?
 A: British Columbia
 Choices: Ohio ; Canadian Shield
 
 Type: short
-Q: Which countries & region fits this description: Prairie and Rocky Mountain province with Canada's oil sands. Capital is Edmonton, largest city is Calgary.
+Q: Prairie and Rocky Mountain province with Canada's oil sands. Capital is Edmonton, largest city is Calgary. Which country or region is this?
 A: Alberta
 Choices: Georgia ; Northwest Territories
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Barbados, Puerto Rico, Greenland, Saint Pierre and Miquelon).
 Model: Barbados: Easternmost Caribbean island, Rihanna's home. Capital is Bridgetown. Puerto Rico: Self-governing US territory whose residents are US citizens. Capital is San Juan. Greenland: World's largest island, an autonomous territory of Denmark. Capital is Nuuk.
+
+Type: explain
+Q: Compare Barbados and Puerto Rico. What is each one, and what is the key difference between them?
+Model: Barbados: Easternmost Caribbean island, Rihanna's home. Capital is Bridgetown. Puerto Rico: Self-governing US territory whose residents are US citizens. Capital is San Juan.
+
+Type: explain
+Q: Compare Greenland and Saint Pierre and Miquelon. What is each one, and what is the key difference between them?
+Model: Greenland: World's largest island, an autonomous territory of Denmark. Capital is Nuuk. Saint Pierre and Miquelon: Tiny French islands off the coast of Newfoundland, the last piece of New France.

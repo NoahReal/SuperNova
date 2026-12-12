@@ -93,3 +93,11 @@ Why: En fait is actually. Mixing them causes confusion.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mille-feuille, Avoir un chat dans la gorge, Coûter les yeux de la tête, Passer du coq à l'âne).
 Model: What does mille-feuille literally mean? A thousand leaves, a pastry with many layers. What does avoir un chat dans la gorge mean? To have a frog in your throat. What does coûter les yeux de la tête mean? To cost an arm and a leg.
+
+Type: explain
+Q: Compare Mille-feuille and Avoir un chat dans la gorge. What is each one, and what is the key difference between them?
+Model: What does mille-feuille literally mean? A thousand leaves, a pastry with many layers. What does avoir un chat dans la gorge mean? To have a frog in your throat.
+
+Type: explain
+Q: Compare Coûter les yeux de la tête and Passer du coq à l'âne. What is each one, and what is the key difference between them?
+Model: What does coûter les yeux de la tête mean? To cost an arm and a leg. What does passer du coq à l'âne mean? To jump from one subject to another.

@@ -105,3 +105,11 @@ Why: Randomisation reduces it. Observational studies prone.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Evidence hierarchy, Diagnostic error, Screening harms, Chronic vs acute).
 Model: Where do systematic reviews sit in evidence? At the top, pooling many studies. What is anchoring bias in diagnosis? Sticking to an early impression despite new data. What is overdiagnosis? Finding disease that would never cause harm.
+
+Type: explain
+Q: Compare Evidence hierarchy and Diagnostic error. What is each one, and what is the key difference between them?
+Model: Where do systematic reviews sit in evidence? At the top, pooling many studies. What is anchoring bias in diagnosis? Sticking to an early impression despite new data.
+
+Type: explain
+Q: Compare Screening harms and Chronic vs acute. What is each one, and what is the key difference between them?
+Model: What is overdiagnosis? Finding disease that would never cause harm. How do acute and chronic conditions differ? Acute starts suddenly and is short, chronic lasts long.

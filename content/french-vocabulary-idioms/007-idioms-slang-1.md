@@ -70,3 +70,11 @@ Why: Reversal creates in-group speech that is hard for outsiders to follow. It c
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Avoir le cafard, Poser un lapin, Bouquin and boulot, Verlan).
 Model: What does avoir le cafard mean? To feel down (literally to have the cockroach). What does poser un lapin mean? To stand someone up (literally to put down a rabbit). What do bouquin and boulot mean in slang? Bouquin is book and boulot is work or job.
+
+Type: explain
+Q: Compare Avoir le cafard and Poser un lapin. What is each one, and what is the key difference between them?
+Model: What does avoir le cafard mean? To feel down (literally to have the cockroach). What does poser un lapin mean? To stand someone up (literally to put down a rabbit).
+
+Type: explain
+Q: Compare Bouquin and boulot and Verlan. What is each one, and what is the key difference between them?
+Model: What do bouquin and boulot mean in slang? Bouquin is book and boulot is work or job. What is verlan? French slang that inverts syllables, such as femme to meuf and arabe to beur.

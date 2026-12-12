@@ -103,3 +103,11 @@ Why: Impact winter collapsed food chains. Volcanism's exact role is debated.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Geologic time scale, Age of Earth, Fossilization, Lagerstatten).
 Model: What are the eras of the Phanerozoic in order? Paleozoic, Mesozoic, Cenozoic. About how old is the Earth? Roughly 4.54 billion years. What conditions favor fossilization? Rapid burial of hard parts in low-oxygen sediment away from scavengers and decay.
+
+Type: explain
+Q: Compare Geologic time scale and Age of Earth. What is each one, and what is the key difference between them?
+Model: What are the eras of the Phanerozoic in order? Paleozoic, Mesozoic, Cenozoic. About how old is the Earth? Roughly 4.54 billion years.
+
+Type: explain
+Q: Compare Fossilization and Lagerstatten. What is each one, and what is the key difference between them?
+Model: What conditions favor fossilization? Rapid burial of hard parts in low-oxygen sediment away from scavengers and decay. What is a Lagerstatte? A fossil site with exceptional preservation, often including soft tissue.

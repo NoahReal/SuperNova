@@ -106,3 +106,11 @@ Why: It solves problems without tracking every detail. Ignoring friction losses 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vectors vs scalars, Newton's first law, Newton's second law, Newton's third law).
 Model: What is the difference between a vector and a scalar? A vector has magnitude and direction, a scalar has magnitude only. What does Newton's first law say? An object keeps its state of motion unless a net force acts on it. What is Newton's second law? Net force equals mass times acceleration.
+
+Type: explain
+Q: Compare Vectors vs scalars and Newton's first law. What is each one, and what is the key difference between them?
+Model: What is the difference between a vector and a scalar? A vector has magnitude and direction, a scalar has magnitude only. What does Newton's first law say? An object keeps its state of motion unless a net force acts on it.
+
+Type: explain
+Q: Compare Newton's second law and Newton's third law. What is each one, and what is the key difference between them?
+Model: What is Newton's second law? Net force equals mass times acceleration. What does Newton's third law say? Forces come in equal and opposite pairs acting on different objects.

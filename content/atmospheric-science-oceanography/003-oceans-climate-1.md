@@ -82,3 +82,11 @@ Why: Sea ice melt adds little because it already floats. Local rise differs due 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Thermohaline circulation, Gulf Stream, Upwelling, Ocean acidification).
 Model: What drives thermohaline circulation? Differences in water density from temperature and salinity. What does the Gulf Stream do? It carries warm water from the Gulf of Mexico north across the Atlantic, warming northwest Europe. What is upwelling? Deep cold nutrient-rich water rises to the surface, supporting fisheries.
+
+Type: explain
+Q: Compare Thermohaline circulation and Gulf Stream. What is each one, and what is the key difference between them?
+Model: What drives thermohaline circulation? Differences in water density from temperature and salinity. What does the Gulf Stream do? It carries warm water from the Gulf of Mexico north across the Atlantic, warming northwest Europe.
+
+Type: explain
+Q: Compare Upwelling and Ocean acidification. What is each one, and what is the key difference between them?
+Model: What is upwelling? Deep cold nutrient-rich water rises to the surface, supporting fisheries. Why are oceans acidifying? They absorb CO2, forming carbonic acid that lowers pH and carbonate ions.

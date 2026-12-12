@@ -69,3 +69,11 @@ Why: Concrete absorbs and re-emits heat. Trees and reflective roofs cool cities 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Construction cost disease, Transit-oriented development, Public housing, Heat islands).
 Model: Why are US construction costs high? Low productivity growth, regulation and labor costs. What is transit-oriented development? Dense housing and shops built around stations to boost ridership. How did high-rise public housing go wrong? Poor maintenance and isolation, as with Pruitt-Igoe, led to decay.
+
+Type: explain
+Q: Compare Construction cost disease and Transit-oriented development. What is each one, and what is the key difference between them?
+Model: Why are US construction costs high? Low productivity growth, regulation and labor costs. What is transit-oriented development? Dense housing and shops built around stations to boost ridership.
+
+Type: explain
+Q: Compare Public housing and Heat islands. What is each one, and what is the key difference between them?
+Model: How did high-rise public housing go wrong? Poor maintenance and isolation, as with Pruitt-Igoe, led to decay. What is an urban heat island? Cities are hotter than surroundings because of dark surfaces and few trees.

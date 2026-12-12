@@ -118,3 +118,16 @@ Why: Byzantine appeals and religious zeal drove it. It brought massacres, includ
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Charlemagne crowned, Filioque, Photian schism, Council of Constantinople IV (869-70)).
 Model: Why did Charlemagne's coronation in 800 matter? Pope Leo III crowned him emperor of the Romans, reviving the western empire and linking papacy and Frankish power. What is the filioque dispute? The West added and the Son to the Creed's statement on the Spirit's procession, which the East rejects. What was the Photian schism? A 9th-century conflict between Pope Nicholas I and Patriarch Photius over jurisdiction and the filioque.
+
+Type: explain
+Q: Compare Charlemagne crowned and Filioque. What is each one, and what is the key difference between them?
+Model: Why did Charlemagne's coronation in 800 matter? Pope Leo III crowned him emperor of the Romans, reviving the western empire and linking papacy and Frankish power. What is the filioque dispute? The West added and the Son to the Creed's statement on the Spirit's procession, which the East rejects.
+
+Type: explain
+Q: Compare Photian schism and Council of Constantinople IV (869-70). What is each one, and what is the key difference between them?
+Model: What was the Photian schism? A 9th-century conflict between Pope Nicholas I and Patriarch Photius over jurisdiction and the filioque. What did the Fourth Council of Constantinople do? It deposed Photius, Catholics count it as the eighth ecumenical council, while Orthodox reject it.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Great Schism of 1054 ; Investiture Controversy ; First Crusade
+Why: Great Schism of 1054: 1054. Investiture Controversy: 1077. First Crusade: 1095.

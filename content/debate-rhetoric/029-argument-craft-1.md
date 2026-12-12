@@ -118,3 +118,11 @@ Why: Closed questions control answers. Aggressive questioning can alienate judge
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ethos pathos logos, Burden of proof (deep dive), Rebuttal structure, Steelmanning (deep dive)).
 Model: What are ethos, pathos and logos? Aristotle's appeals to credibility, emotion and logic. Who bears the burden of proof? The side making the claim, especially one challenging the status quo. What is a good rebuttal structure? Signpost, restate the opponent's claim, respond with evidence, then explain impact.
+
+Type: explain
+Q: Compare Ethos pathos logos and Burden of proof (deep dive). What is each one, and what is the key difference between them?
+Model: What are ethos, pathos and logos? Aristotle's appeals to credibility, emotion and logic. Who bears the burden of proof? The side making the claim, especially one challenging the status quo.
+
+Type: explain
+Q: Compare Rebuttal structure and Steelmanning (deep dive). What is each one, and what is the key difference between them?
+Model: What is a good rebuttal structure? Signpost, restate the opponent's claim, respond with evidence, then explain impact. What is steelmanning? Arguing against the strongest version of the opponent's position.

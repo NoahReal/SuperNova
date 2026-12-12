@@ -82,3 +82,11 @@ Why: Elevator capacity limits floor counts. Core space reduces rentable area.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Zoning and mixed use, Concrete and rebar, Cement and emissions, Skyscraper economics).
 Model: Why does mixed-use zoning help cities? It puts homes, jobs and shops close, cutting travel. Why is reinforced concrete so common? Concrete is strong in compression and steel rebar handles tension. Why is cement a climate problem? Making it releases CO2 from limestone and fuel, about 8% of global emissions.
+
+Type: explain
+Q: Compare Zoning and mixed use and Concrete and rebar. What is each one, and what is the key difference between them?
+Model: Why does mixed-use zoning help cities? It puts homes, jobs and shops close, cutting travel. Why is reinforced concrete so common? Concrete is strong in compression and steel rebar handles tension.
+
+Type: explain
+Q: Compare Cement and emissions and Skyscraper economics. What is each one, and what is the key difference between them?
+Model: Why is cement a climate problem? Making it releases CO2 from limestone and fuel, about 8% of global emissions. Why do skyscrapers cost more per square foot? Elevators, structure and wind loads take space and money as height increases.

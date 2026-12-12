@@ -93,3 +93,11 @@ Why: They are properties of the test. Neither alone tells you how likely a posit
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Independent events, Conditional probability, Bayes theorem, Base rate neglect).
 Model: When are two events independent? When knowing one occurred does not change the probability of the other, so P(A and B) = P(A) times P(B). What does P(A given B) mean? The probability of A once B is known to have occurred. What does Bayes' theorem do? It updates a prior probability using new evidence: P(H given E) = P(E given H) P(H) / P(E).
+
+Type: explain
+Q: Compare Independent events and Conditional probability. What is each one, and what is the key difference between them?
+Model: When are two events independent? When knowing one occurred does not change the probability of the other, so P(A and B) = P(A) times P(B). What does P(A given B) mean? The probability of A once B is known to have occurred.
+
+Type: explain
+Q: Compare Bayes theorem and Base rate neglect. What is each one, and what is the key difference between them?
+Model: What does Bayes' theorem do? It updates a prior probability using new evidence: P(H given E) = P(E given H) P(H) / P(E). What is base rate neglect? Ignoring how common something is when judging probability from specific evidence.

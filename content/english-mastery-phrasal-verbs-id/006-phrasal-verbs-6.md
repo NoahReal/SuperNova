@@ -69,3 +69,11 @@ Why: Example: Investigators zeroed in on one suspect. Informal.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Take on, Wear off, Weigh up, Zero in on).
 Model: What does the phrasal verb “take on” mean? To accept responsibility, or to hire. What does the phrasal verb “wear off” mean? To gradually disappear. What does the phrasal verb “weigh up” mean? To consider the pros and cons.
+
+Type: explain
+Q: Compare Take on and Wear off. What is each one, and what is the key difference between them?
+Model: What does the phrasal verb “take on” mean? To accept responsibility, or to hire. What does the phrasal verb “wear off” mean? To gradually disappear.
+
+Type: explain
+Q: Compare Weigh up and Zero in on. What is each one, and what is the key difference between them?
+Model: What does the phrasal verb “weigh up” mean? To consider the pros and cons. What does the phrasal verb “zero in on” mean? To focus attention precisely on something.

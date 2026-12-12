@@ -94,3 +94,11 @@ Why: A forward contract fixes the buy price, converting an unpredictable variabl
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Load factor, Yield management, Hub-and-spoke, Ancillary revenue).
 Model: Why do airlines obsess over load factor rather than just ticket price? It is the share of seats sold, profit swings on a few percentage points because the flight costs almost the same whether seats are full or empty. Why do two passengers on the same flight pay wildly different fares? Airlines sell the same seat at many price points to separate price-sensitive leisure travellers from price-insensitive business travellers. Why do most big airlines route trips through a few hub airports? Funnelling passengers through hubs lets one flight carry people to many destinations, filling planes on thin 
+
+Type: explain
+Q: Compare Load factor and Yield management. What is each one, and what is the key difference between them?
+Model: Why do airlines obsess over load factor rather than just ticket price? It is the share of seats sold, profit swings on a few percentage points because the flight costs almost the same whether seats are full or empty. Why do two passengers on the same flight pay wildly different fares? Airlines sell the same seat at many price points to separate price-sensitive leisure travellers from price-insensitive business travellers.
+
+Type: explain
+Q: Compare Hub-and-spoke and Ancillary revenue. What is each one, and what is the key difference between them?
+Model: Why do most big airlines route trips through a few hub airports? Funnelling passengers through hubs lets one flight carry people to many destinations, filling planes on thin routes. Why do airlines unbundle bags, seats and meals into extra fees? Low headline fares win comparison-site clicks while add-ons capture revenue from people who value them.

@@ -45,55 +45,63 @@ Dardanelles: Strait linking the Aegean to the Sea of Marmara, site of the Gallip
 ## Questions
 
 Type: short
-Q: Which nature & landmark fits this description: Ocean north of Norway and Russia.
+Q: Ocean north of Norway and Russia. Which natural wonder or landmark is this?
 A: Arctic Ocean (Europe)
 Choices: Snowdonia (Eryri) ; Adriatic Sea
 
 Type: short
-Q: Which nature & landmark fits this description: Sea between Norway and Iceland.
+Q: Sea between Norway and Iceland. Which natural wonder or landmark is this?
 A: Norwegian Sea
 Choices: Mistral ; Lake Lucerne
 
 Type: short
-Q: Which nature & landmark fits this description: Arctic sea north of Norway and Russia.
+Q: Arctic sea north of Norway and Russia. Which natural wonder or landmark is this?
 A: Barents Sea
 Choices: Isle of Skye ; Alhambra
 
 Type: short
-Q: Which nature & landmark fits this description: Sea south of Ireland.
+Q: Sea south of Ireland. Which natural wonder or landmark is this?
 A: Celtic Sea
 Choices: Arctic Ocean (Europe) ; Rhine
 
 Type: short
-Q: Which nature & landmark fits this description: Rough bay between France and Spain.
+Q: Rough bay between France and Spain. Which natural wonder or landmark is this?
 A: Bay of Biscay
 Choices: Mid-Atlantic Ridge ; Galdhøpiggen
 
 Type: short
-Q: Which nature & landmark fits this description: Sea between southern Italy and Greece.
+Q: Sea between southern Italy and Greece. Which natural wonder or landmark is this?
 A: Ionian Sea
 Choices: Geirangerfjord ; East European Plain
 
 Type: short
-Q: Which nature & landmark fits this description: Sea off Genoa and the Riviera.
+Q: Sea off Genoa and the Riviera. Which natural wonder or landmark is this?
 A: Ligurian Sea
 Choices: Leaning Tower of Pisa ; Mulhacén
 
 Type: short
-Q: Which nature & landmark fits this description: Shallow sea north of the Black Sea.
+Q: Shallow sea north of the Black Sea. Which natural wonder or landmark is this?
 A: Sea of Azov
 Choices: Hagia Sophia ; Tagus (Tejo)
 
 Type: short
-Q: Which nature & landmark fits this description: Eastern arm of the Baltic.
+Q: Eastern arm of the Baltic. Which natural wonder or landmark is this?
 A: Gulf of Finland
 Choices: Low Countries ; Guadalquivir
 
 Type: short
-Q: Which nature & landmark fits this description: Narrowest point of the English Channel, about 33 km.
+Q: Narrowest point of the English Channel, about 33 km. Which natural wonder or landmark is this?
 A: Strait of Dover
 Choices: Stonehenge ; Colosseum
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arctic Ocean (Europe), Norwegian Sea, Barents Sea, Irish Sea).
 Model: Arctic Ocean (Europe): Ocean north of Norway and Russia. Norwegian Sea: Sea between Norway and Iceland. Barents Sea: Arctic sea north of Norway and Russia.
+
+Type: explain
+Q: Compare Arctic Ocean (Europe) and Norwegian Sea. What is each one, and what is the key difference between them?
+Model: Arctic Ocean (Europe): Ocean north of Norway and Russia. Norwegian Sea: Sea between Norway and Iceland.
+
+Type: explain
+Q: Compare Barents Sea and Irish Sea. What is each one, and what is the key difference between them?
+Model: Barents Sea: Arctic sea north of Norway and Russia. Irish Sea: Sea between Great Britain and Ireland.

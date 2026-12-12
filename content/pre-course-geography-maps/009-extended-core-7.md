@@ -113,3 +113,11 @@ Why: It was purpose-built in 1960. Saying Rio de Janeiro.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Monsoon, Tundra, Biodiversity, Natural resources).
 Model: What is a monsoon? A seasonal wind shift bringing wet and dry seasons. Where is tundra found? In cold regions near the poles and high mountains with permafrost. Where is biodiversity highest? In tropical regions, especially rainforests and reefs.
+
+Type: explain
+Q: Compare Monsoon and Tundra. What is each one, and what is the key difference between them?
+Model: What is a monsoon? A seasonal wind shift bringing wet and dry seasons. Where is tundra found? In cold regions near the poles and high mountains with permafrost.
+
+Type: explain
+Q: Compare Biodiversity and Natural resources. What is each one, and what is the key difference between them?
+Model: Where is biodiversity highest? In tropical regions, especially rainforests and reefs. What are renewable resources? Resources that replenish naturally, such as forests and fisheries.

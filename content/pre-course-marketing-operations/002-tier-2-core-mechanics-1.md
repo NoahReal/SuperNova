@@ -104,3 +104,11 @@ Why: Toyota-style systems. Treating it as just cutting costs.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Customer lifetime value, Pricing methods, Branding, Channels).
 Model: What is customer lifetime value? The total profit expected from a customer over the relationship. What is cost-plus pricing? Adding a markup to cost. What does brand equity mean? The value a brand adds beyond the product itself.
+
+Type: explain
+Q: Compare Customer lifetime value and Pricing methods. What is each one, and what is the key difference between them?
+Model: What is customer lifetime value? The total profit expected from a customer over the relationship. What is cost-plus pricing? Adding a markup to cost.
+
+Type: explain
+Q: Compare Branding and Channels. What is each one, and what is the key difference between them?
+Model: What does brand equity mean? The value a brand adds beyond the product itself. What is a distribution channel? The route from producer to consumer.

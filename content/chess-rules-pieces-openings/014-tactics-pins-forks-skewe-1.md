@@ -82,3 +82,11 @@ Why: Blocking or capturing can address only one checking piece. It requires a pr
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Knight fork, Pin, Skewer, Discovered attack).
 Model: What is a fork and how does a knight deliver one? One piece attacks two or more enemy pieces at once so the opponent can save only one. What is a pin? A piece cannot move without exposing a more valuable piece (or the king) behind it. What is a skewer? An attack on a valuable piece that must move, exposing a less valuable piece behind it to capture.
+
+Type: explain
+Q: Compare Knight fork and Pin. What is each one, and what is the key difference between them?
+Model: What is a fork and how does a knight deliver one? One piece attacks two or more enemy pieces at once so the opponent can save only one. What is a pin? A piece cannot move without exposing a more valuable piece (or the king) behind it.
+
+Type: explain
+Q: Compare Skewer and Discovered attack. What is each one, and what is the key difference between them?
+Model: What is a skewer? An attack on a valuable piece that must move, exposing a less valuable piece behind it to capture. What is a discovered attack? Moving one piece reveals an attack by another piece behind it, often creating two threats at once.

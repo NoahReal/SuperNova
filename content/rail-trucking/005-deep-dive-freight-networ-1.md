@@ -106,3 +106,11 @@ Why: Entry became easy. Wages and margins fell.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rail vs truck cost, Unit trains, Rail gauge break, Rail yards).
 Model: When is rail cheaper than trucking? For heavy bulk goods over long distances. What is a unit train? A train carrying one commodity from one origin to one destination. Why do gauge differences hinder rail trade? Cargo must be transferred or wheels changed at borders.
+
+Type: explain
+Q: Compare Rail vs truck cost and Unit trains. What is each one, and what is the key difference between them?
+Model: When is rail cheaper than trucking? For heavy bulk goods over long distances. What is a unit train? A train carrying one commodity from one origin to one destination.
+
+Type: explain
+Q: Compare Rail gauge break and Rail yards. What is each one, and what is the key difference between them?
+Model: Why do gauge differences hinder rail trade? Cargo must be transferred or wheels changed at borders. What does a classification yard do? It sorts railcars into new trains.

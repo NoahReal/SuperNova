@@ -32,45 +32,53 @@ Abraham Maslow: Hierarchy of needs.
 ## Questions
 
 Type: short
-Q: Which psychologist fits this description: Founded the first psychology lab (1879).
+Q: Founded the first psychology lab (1879). Which psychologist is this?
 A: Wilhelm Wundt
 Choices: Stanley Milgram ; Jordan Peterson
 
 Type: short
-Q: Which psychologist fits this description: Father of American psychology.
+Q: Father of American psychology. Which psychologist is this?
 A: William James
 Choices: Elizabeth Loftus ; Carl Jung
 
 Type: short
-Q: Which psychologist fits this description: Psychoanalysis, the unconscious.
+Q: Psychoanalysis, the unconscious. Which psychologist is this?
 A: Sigmund Freud
 Choices: B. F. Skinner ; Albert Bandura
 
 Type: short
-Q: Which psychologist fits this description: Archetypes, collective unconscious, introvert/extrovert.
+Q: Archetypes, collective unconscious, introvert/extrovert. Which psychologist is this?
 A: Carl Jung
 Choices: Albert Bandura ; Jean Piaget
 
 Type: short
-Q: Which psychologist fits this description: Classical conditioning.
+Q: Classical conditioning. Which psychologist is this?
 A: Ivan Pavlov
 Choices: Daniel Kahneman ; B. F. Skinner
 
 Type: short
-Q: Which psychologist fits this description: Operant conditioning.
+Q: Operant conditioning. Which psychologist is this?
 A: B. F. Skinner
 Choices: Sigmund Freud ; Stanley Milgram
 
 Type: short
-Q: Which psychologist fits this description: Child cognitive development.
+Q: Child cognitive development. Which psychologist is this?
 A: Jean Piaget
 Choices: Ivan Pavlov ; Stanley Milgram
 
 Type: short
-Q: Which psychologist fits this description: Hierarchy of needs.
+Q: Hierarchy of needs. Which psychologist is this?
 A: Abraham Maslow
 Choices: Albert Bandura ; Jean Piaget
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Wilhelm Wundt, William James, Sigmund Freud, Carl Jung).
 Model: Wilhelm Wundt: Founded the first psychology lab (1879). William James: Father of American psychology. Sigmund Freud: Psychoanalysis, the unconscious.
+
+Type: explain
+Q: Compare Wilhelm Wundt and William James. What is each one, and what is the key difference between them?
+Model: Wilhelm Wundt: Founded the first psychology lab (1879). William James: Father of American psychology.
+
+Type: explain
+Q: Compare Sigmund Freud and Carl Jung. What is each one, and what is the key difference between them?
+Model: Sigmund Freud: Psychoanalysis, the unconscious. Carl Jung: Archetypes, collective unconscious, introvert/extrovert.

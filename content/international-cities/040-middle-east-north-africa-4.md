@@ -97,3 +97,11 @@ Why: Doha sits in or beside a desert, on a coast, with a big skyline and as a na
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Khartoum, Dubai, Abu Dhabi, Doha).
 Model: Where is Khartoum, and what is it best known for? Sudan. Where the Blue and White Nile meet. Where is Dubai, and what is it best known for? United Arab Emirates. The Burj Khalifa, the world's tallest building, and artificial islands. Where is Abu Dhabi, and what is it best known for? United Arab Emirates. The UAE capital with Sheikh Zayed Grand Mosque.
+
+Type: explain
+Q: Compare Khartoum and Dubai. What is each one, and what is the key difference between them?
+Model: Where is Khartoum, and what is it best known for? Sudan. Where the Blue and White Nile meet. Where is Dubai, and what is it best known for? United Arab Emirates. The Burj Khalifa, the world's tallest building, and artificial islands.
+
+Type: explain
+Q: Compare Abu Dhabi and Doha. What is each one, and what is the key difference between them?
+Model: Where is Abu Dhabi, and what is it best known for? United Arab Emirates. The UAE capital with Sheikh Zayed Grand Mosque. Where is Doha, and what is it best known for? Qatar. The 2022 World Cup host with a Museum of Islamic Art.

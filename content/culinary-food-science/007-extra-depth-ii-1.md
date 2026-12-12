@@ -118,3 +118,11 @@ Why: Bread, yogurt. Spoilage.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Maillard, Caramelization, Emulsion, Lecithin).
 Model: What is the Maillard reaction? Browning from amino acids reacting with sugars under heat. What is caramelization? Browning of sugar from heat. What is an emulsion? A mixture of oil and water held together by an emulsifier.
+
+Type: explain
+Q: Compare Maillard and Caramelization. What is each one, and what is the key difference between them?
+Model: What is the Maillard reaction? Browning from amino acids reacting with sugars under heat. What is caramelization? Browning of sugar from heat.
+
+Type: explain
+Q: Compare Emulsion and Lecithin. What is each one, and what is the key difference between them?
+Model: What is an emulsion? A mixture of oil and water held together by an emulsifier. What does lecithin do in mayo? Acts as an emulsifier from egg yolk.

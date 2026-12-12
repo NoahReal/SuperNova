@@ -82,3 +82,11 @@ Why: Less sea ice lengthens the navigable season. Harsh conditions, insurance co
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Water scarcity and rivers, Monsoons, Breadbaskets, Demographics and geography).
 Model: Why do upstream dams spark conflict? Upstream countries control flow that downstream neighbours need. Why does so much of South Asia depend on the monsoon? Seasonal winds bring most annual rainfall in a few months. Why are a few regions responsible for most grain exports? Fertile soil, flat land and suitable climate give high yields at low cost.
+
+Type: explain
+Q: Compare Water scarcity and rivers and Monsoons. What is each one, and what is the key difference between them?
+Model: Why do upstream dams spark conflict? Upstream countries control flow that downstream neighbours need. Why does so much of South Asia depend on the monsoon? Seasonal winds bring most annual rainfall in a few months.
+
+Type: explain
+Q: Compare Breadbaskets and Demographics and geography. What is each one, and what is the key difference between them?
+Model: Why are a few regions responsible for most grain exports? Fertile soil, flat land and suitable climate give high yields at low cost. Why do population centres cluster along coasts and rivers? Access to trade, water and fertile land lowers living cost.

@@ -82,3 +82,11 @@ Why: Concrete stores heat and releases at night. Trees and cool roofs help but n
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Induced demand, Density and transit, Parking minimums, Sewers and water).
 Model: Why does widening a highway rarely fix congestion? More capacity attracts more driving until congestion returns. Why does transit need density? Fixed lines serve many riders only if homes and jobs cluster near stations. How do parking minimums shape cities? Mandated spaces spread buildings apart and subsidise driving.
+
+Type: explain
+Q: Compare Induced demand and Density and transit. What is each one, and what is the key difference between them?
+Model: Why does widening a highway rarely fix congestion? More capacity attracts more driving until congestion returns. Why does transit need density? Fixed lines serve many riders only if homes and jobs cluster near stations.
+
+Type: explain
+Q: Compare Parking minimums and Sewers and water. What is each one, and what is the key difference between them?
+Model: How do parking minimums shape cities? Mandated spaces spread buildings apart and subsidise driving. Why is sanitation a bigger public health step than medicine? Separating sewage from drinking water prevents cholera and typhoid.

@@ -72,3 +72,11 @@ Why: It explains nuclear energy. Saying mass is converted fully always.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Photon, Atom, Radioactivity, Relativity).
 Model: What is a photon? A packet of light energy. What did Rutherford show? Atoms have a small dense nucleus. What are alpha, beta and gamma radiation? Helium nuclei, electrons and high-energy photons.
+
+Type: explain
+Q: Compare Photon and Atom. What is each one, and what is the key difference between them?
+Model: What is a photon? A packet of light energy. What did Rutherford show? Atoms have a small dense nucleus.
+
+Type: explain
+Q: Compare Radioactivity and Relativity. What is each one, and what is the key difference between them?
+Model: What are alpha, beta and gamma radiation? Helium nuclei, electrons and high-energy photons. What does E = mc^2 mean? Mass and energy are equivalent.

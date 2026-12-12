@@ -97,3 +97,11 @@ Why: Asunción sits on a river and as a national capital, at about 25.3°S, 57.6
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sucre, Caracas, Montevideo, Asunción).
 Model: Where is Sucre, and what is it best known for? Bolivia. Bolivia's constitutional capital with whitewashed colonial buildings. Where is Caracas, and what is it best known for? Venezuela. Capital in a valley below Mount Ávila. Where is Montevideo, and what is it best known for? Uruguay. A relaxed rambla coastline on the Río de la Plata.
+
+Type: explain
+Q: Compare Sucre and Caracas. What is each one, and what is the key difference between them?
+Model: Where is Sucre, and what is it best known for? Bolivia. Bolivia's constitutional capital with whitewashed colonial buildings. Where is Caracas, and what is it best known for? Venezuela. Capital in a valley below Mount Ávila.
+
+Type: explain
+Q: Compare Montevideo and Asunción. What is each one, and what is the key difference between them?
+Model: Where is Montevideo, and what is it best known for? Uruguay. A relaxed rambla coastline on the Río de la Plata. Where is Asunción, and what is it best known for? Paraguay. Capital on the Paraguay River, one of South America's oldest.

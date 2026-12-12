@@ -69,3 +69,11 @@ Why: Row operations do not change the solution set. An inconsistent row means th
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Change of basis, Null space, Invertibility conditions, Solving a linear system).
 Model: Why change basis? A problem often becomes simpler in a better coordinate system, such as an eigenbasis where the matrix is diagonal. What is the null space of A? The set of all vectors x with Ax = 0. Which statements are equivalent to a square matrix being invertible? Nonzero determinant, full rank, independent columns and trivial null space.
+
+Type: explain
+Q: Compare Change of basis and Null space. What is each one, and what is the key difference between them?
+Model: Why change basis? A problem often becomes simpler in a better coordinate system, such as an eigenbasis where the matrix is diagonal. What is the null space of A? The set of all vectors x with Ax = 0.
+
+Type: explain
+Q: Compare Invertibility conditions and Solving a linear system. What is each one, and what is the key difference between them?
+Model: Which statements are equivalent to a square matrix being invertible? Nonzero determinant, full rank, independent columns and trivial null space. What is the usual order for solving Ax = b by elimination? Write the augmented matrix, row reduce, check consistency, back-substitute.

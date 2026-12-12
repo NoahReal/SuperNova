@@ -104,3 +104,11 @@ Why: Took effect in 2020. It is subject to periodic review.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Capital gains, RRSP, TFSA, Tax credit vs deduction).
 Model: What is a capital gain? Profit from selling an asset for more than you paid. What is an RRSP? A registered retirement account where contributions are tax deductible and growth is tax deferred. What is a TFSA? A registered account where growth and withdrawals are tax free.
+
+Type: explain
+Q: Compare Capital gains and RRSP. What is each one, and what is the key difference between them?
+Model: What is a capital gain? Profit from selling an asset for more than you paid. What is an RRSP? A registered retirement account where contributions are tax deductible and growth is tax deferred.
+
+Type: explain
+Q: Compare TFSA and Tax credit vs deduction. What is each one, and what is the key difference between them?
+Model: What is a TFSA? A registered account where growth and withdrawals are tax free. What is the difference between a credit and a deduction? A credit reduces tax owed dollar for dollar, a deduction reduces taxable income.

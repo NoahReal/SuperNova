@@ -105,3 +105,16 @@ Why: Need to win by two. Love means zero.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Olympic doping, Tennis Grand Slams, Surfaces, Wimbledon).
 Model: Why is doping a persistent problem? High rewards and hard detection, Russia's state-run program was exposed in 2014 Sochi. What are the four Grand Slams? Australian Open, French Open, Wimbledon and US Open. How do tennis surfaces differ? Clay is slow, grass is fast and hard courts are in between.
+
+Type: explain
+Q: Compare Olympic doping and Tennis Grand Slams. What is each one, and what is the key difference between them?
+Model: Why is doping a persistent problem? High rewards and hard detection, Russia's state-run program was exposed in 2014 Sochi. What are the four Grand Slams? Australian Open, French Open, Wimbledon and US Open.
+
+Type: explain
+Q: Compare Surfaces and Wimbledon. What is each one, and what is the key difference between them?
+Model: How do tennis surfaces differ? Clay is slow, grass is fast and hard courts are in between. What is special about Wimbledon? The oldest tournament, played on grass since 1877, with an all-white dress code.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Wimbledon ; Federer Nadal Djokovic ; Olympic doping
+Why: Wimbledon: 1877. Federer Nadal Djokovic: 2003. Olympic doping: 2014.

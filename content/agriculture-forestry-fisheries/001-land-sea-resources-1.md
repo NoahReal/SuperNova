@@ -117,3 +117,11 @@ Why: Keeps canopy and soil. Slower and costlier.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Crop rotation, Soil health, No-till farming, Dust Bowl).
 Model: Why rotate crops? It breaks pest cycles and restores nutrients, as legumes fix nitrogen. What makes soil healthy? Organic matter, microbes and structure that hold water and nutrients. What is no-till? Planting without plowing, to keep soil structure and cut erosion.
+
+Type: explain
+Q: Compare Crop rotation and Soil health. What is each one, and what is the key difference between them?
+Model: Why rotate crops? It breaks pest cycles and restores nutrients, as legumes fix nitrogen. What makes soil healthy? Organic matter, microbes and structure that hold water and nutrients.
+
+Type: explain
+Q: Compare No-till farming and Dust Bowl. What is each one, and what is the key difference between them?
+Model: What is no-till? Planting without plowing, to keep soil structure and cut erosion. What caused the Dust Bowl? Drought plus plowing of prairie grass left soil to blow away in the 1930s.

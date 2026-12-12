@@ -33,45 +33,53 @@ Evita: Rise of Eva Perón in Argentina.
 ## Questions
 
 Type: short
-Q: Which theatre & musical fits this description: Romeo and Juliet among rival gangs, the Jets and Sharks, in New York.
+Q: Romeo and Juliet among rival gangs, the Jets and Sharks, in New York. Which theatre or musical is this?
 A: West Side Story
 Choices: Tartuffe ; Jesus Christ Superstar
 
 Type: short
-Q: Which theatre & musical fits this description: Professor Higgins transforms Eliza Doolittle (from Pygmalion).
+Q: Professor Higgins transforms Eliza Doolittle (from Pygmalion). Which theatre or musical is this?
 A: My Fair Lady
 Choices: Romeo and Juliet ; The Phantom of the Opera
 
 Type: short
-Q: Which theatre & musical fits this description: Tevye, a Jewish milkman, struggles with tradition as his daughters marry and his village faces expulsion.
+Q: Tevye, a Jewish milkman, struggles with tradition as his daughters marry and his village faces expulsion. Which theatre or musical is this?
 A: Fiddler on the Roof
 Choices: Medea ; A Midsummer Night's Dream
 
 Type: short
-Q: Which theatre & musical fits this description: An American writer and singer Sally Bowles in a Berlin nightclub as the Nazis rise.
+Q: An American writer and singer Sally Bowles in a Berlin nightclub as the Nazis rise. Which theatre or musical is this?
 A: Cabaret
 Choices: My Fair Lady ; A Midsummer Night's Dream
 
 Type: short
-Q: Which theatre & musical fits this description: The last week of Jesus' life, told partly through Judas.
+Q: The last week of Jesus' life, told partly through Judas. Which theatre or musical is this?
 A: Jesus Christ Superstar
 Choices: The Producers ; A Chorus Line
 
 Type: short
-Q: Which theatre & musical fits this description: Murderesses Roxie Hart and Velma Kelly turn their trials into fame.
+Q: Murderesses Roxie Hart and Velma Kelly turn their trials into fame. Which theatre or musical is this?
 A: Chicago
 Choices: Othello ; Les Misérables
 
 Type: short
-Q: Which theatre & musical fits this description: Dancers audition and reveal their lives.
+Q: Dancers audition and reveal their lives. Which theatre or musical is this?
 A: A Chorus Line
 Choices: A Doll's House ; Les Misérables
 
 Type: short
-Q: Which theatre & musical fits this description: Rise of Eva Perón in Argentina.
+Q: Rise of Eva Perón in Argentina. Which theatre or musical is this?
 A: Evita
 Choices: Pygmalion ; Waiting for Godot
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (West Side Story, My Fair Lady, Fiddler on the Roof, Cabaret).
 Model: West Side Story: Romeo and Juliet among rival gangs, the Jets and Sharks, in New York. My Fair Lady: Professor Higgins transforms Eliza Doolittle (from Pygmalion). Fiddler on the Roof: Tevye, a Jewish milkman, struggles with tradition as his daughters marry and his village faces expulsion.
+
+Type: explain
+Q: Compare West Side Story and My Fair Lady. What is each one, and what is the key difference between them?
+Model: West Side Story: Romeo and Juliet among rival gangs, the Jets and Sharks, in New York. My Fair Lady: Professor Higgins transforms Eliza Doolittle (from Pygmalion).
+
+Type: explain
+Q: Compare Fiddler on the Roof and Cabaret. What is each one, and what is the key difference between them?
+Model: Fiddler on the Roof: Tevye, a Jewish milkman, struggles with tradition as his daughters marry and his village faces expulsion. Cabaret: An American writer and singer Sally Bowles in a Berlin nightclub as the Nazis rise.

@@ -93,3 +93,11 @@ Why: Mixed evidence. Politics.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Heat island, Stormwater, Mixed-use, 15-minute city).
 Model: What is the urban heat island? Cities are warmer due to heat-absorbing surfaces. How can cities manage floods? Permeable surfaces and retention areas. What is mixed-use development? Combines homes, shops and offices.
+
+Type: explain
+Q: Compare Heat island and Stormwater. What is each one, and what is the key difference between them?
+Model: What is the urban heat island? Cities are warmer due to heat-absorbing surfaces. How can cities manage floods? Permeable surfaces and retention areas.
+
+Type: explain
+Q: Compare Mixed-use and 15-minute city. What is each one, and what is the key difference between them?
+Model: What is mixed-use development? Combines homes, shops and offices. What is the 15-minute city idea? Daily needs within a short walk or bike.

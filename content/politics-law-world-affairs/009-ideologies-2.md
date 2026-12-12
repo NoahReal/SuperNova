@@ -31,40 +31,48 @@ Centrism: Balancing left and right ideas pragmatically.
 ## Questions
 
 Type: short
-Q: Which ideologie fits this description: Abolishing the state and coercive hierarchy.
+Q: Abolishing the state and coercive hierarchy. Which ideology is this?
 A: Anarchism
 Choices: Feminism ; Populism
 
 Type: short
-Q: Which ideologie fits this description: "The people" vs a corrupt elite, strong leader appeals.
+Q: "The people" vs a corrupt elite, strong leader appeals. Which ideology is this?
 A: Populism
 Choices: Fascism ; Feminism
 
 Type: short
-Q: Which ideologie fits this description: Loyalty to the nation, self-rule for national groups.
+Q: Loyalty to the nation, self-rule for national groups. Which ideology is this?
 A: Nationalism
 Choices: Feminism ; Libertarianism
 
 Type: short
-Q: Which ideologie fits this description: Authoritarian ultranationalism, suppression of opposition, cult of the leader.
+Q: Authoritarian ultranationalism, suppression of opposition, cult of the leader. Which ideology is this?
 A: Fascism
 Choices: Conservatism ; Liberalism (classical)
 
 Type: short
-Q: Which ideologie fits this description: Environmental protection, sustainability, social justice.
+Q: Environmental protection, sustainability, social justice. Which ideology is this?
 A: Green politics
 Choices: Conservatism ; Social democracy
 
 Type: short
-Q: Which ideologie fits this description: Equal rights and opportunities for women.
+Q: Equal rights and opportunities for women. Which ideology is this?
 A: Feminism
 Choices: Libertarianism ; Anarchism
 
 Type: short
-Q: Which ideologie fits this description: Balancing left and right ideas pragmatically.
+Q: Balancing left and right ideas pragmatically. Which ideology is this?
 A: Centrism
 Choices: Modern liberalism / social liberalism ; Anarchism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Anarchism, Populism, Nationalism, Fascism).
 Model: Anarchism: Abolishing the state and coercive hierarchy. Populism: "The people" vs a corrupt elite, strong leader appeals. Nationalism: Loyalty to the nation, self-rule for national groups.
+
+Type: explain
+Q: Compare Anarchism and Populism. What is each one, and what is the key difference between them?
+Model: Anarchism: Abolishing the state and coercive hierarchy. Populism: "The people" vs a corrupt elite, strong leader appeals.
+
+Type: explain
+Q: Compare Nationalism and Fascism. What is each one, and what is the key difference between them?
+Model: Nationalism: Loyalty to the nation, self-rule for national groups. Fascism: Authoritarian ultranationalism, suppression of opposition, cult of the leader.

@@ -33,45 +33,53 @@ Debt-to-equity: Total debt ÷ equity: leverage.
 ## Questions
 
 Type: short
-Q: Which accounting fits this description: FIFO (first in, first out), weighted average, LIFO is banned under IFRS.
+Q: FIFO (first in, first out), weighted average, LIFO is banned under IFRS. Which accounting is this?
 A: Inventory methods
 Choices: Depreciation ; Matching principle
 
 Type: short
-Q: Which accounting fits this description: Money customers owe you / money you owe suppliers.
+Q: Money customers owe you / money you owe suppliers. Which accounting is this?
 A: Accounts receivable / payable
 Choices: Cash flow statement ; Net margin
 
 Type: short
-Q: Which accounting fits this description: Accumulated profits kept in the business rather than paid as dividends.
+Q: Accumulated profits kept in the business rather than paid as dividends. Which accounting is this?
 A: Retained earnings
 Choices: EBITDA ; Debits and credits
 
 Type: short
-Q: Which accounting fits this description: Extra paid in an acquisition above the fair value of net assets.
+Q: Extra paid in an acquisition above the fair value of net assets. Which accounting is this?
 A: Goodwill
 Choices: Statement of changes in equity ; Job-order vs process costing
 
 Type: short
-Q: Which accounting fits this description: (Revenue − cost of goods sold) ÷ revenue.
+Q: (Revenue − cost of goods sold) ÷ revenue. Which accounting is this?
 A: Gross margin
 Choices: Accounts receivable / payable ; Debits and credits
 
 Type: short
-Q: Which accounting fits this description: Net income ÷ revenue.
+Q: Net income ÷ revenue. Which accounting is this?
 A: Net margin
 Choices: Audit ; GAAP / IFRS / ASPE
 
 Type: short
-Q: Which accounting fits this description: Current assets ÷ current liabilities: short-term liquidity.
+Q: Current assets ÷ current liabilities: short-term liquidity. Which accounting is this?
 A: Current ratio
 Choices: Amortization ; Accrual vs cash basis
 
 Type: short
-Q: Which accounting fits this description: Total debt ÷ equity: leverage.
+Q: Total debt ÷ equity: leverage. Which accounting is this?
 A: Debt-to-equity
 Choices: Inventory methods ; Activity-based costing (ABC)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Inventory methods, Accounts receivable / payable, Retained earnings, Goodwill).
 Model: Inventory methods: FIFO (first in, first out), weighted average, LIFO is banned under IFRS. Accounts receivable / payable: Money customers owe you / money you owe suppliers. Retained earnings: Accumulated profits kept in the business rather than paid as dividends.
+
+Type: explain
+Q: Compare Inventory methods and Accounts receivable / payable. What is each one, and what is the key difference between them?
+Model: Inventory methods: FIFO (first in, first out), weighted average, LIFO is banned under IFRS. Accounts receivable / payable: Money customers owe you / money you owe suppliers.
+
+Type: explain
+Q: Compare Retained earnings and Goodwill. What is each one, and what is the key difference between them?
+Model: Retained earnings: Accumulated profits kept in the business rather than paid as dividends. Goodwill: Extra paid in an acquisition above the fair value of net assets.

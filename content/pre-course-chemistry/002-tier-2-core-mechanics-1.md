@@ -93,3 +93,11 @@ Why: Thermochemistry. Reversing the sign convention.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Balancing equations, Limiting reagent, Molarity, pH).
 Model: Why must chemical equations be balanced? Atoms are conserved, so each element must match on both sides. What is the limiting reagent? The reactant that runs out first and caps the product. What is molarity? Moles of solute per litre of solution.
+
+Type: explain
+Q: Compare Balancing equations and Limiting reagent. What is each one, and what is the key difference between them?
+Model: Why must chemical equations be balanced? Atoms are conserved, so each element must match on both sides. What is the limiting reagent? The reactant that runs out first and caps the product.
+
+Type: explain
+Q: Compare Molarity and pH. What is each one, and what is the key difference between them?
+Model: What is molarity? Moles of solute per litre of solution. What does a pH change of 1 mean? A tenfold change in hydrogen ion concentration.

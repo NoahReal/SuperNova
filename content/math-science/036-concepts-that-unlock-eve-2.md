@@ -105,3 +105,11 @@ Why: Strain builds until slip. Predicting timing is not possible.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Energy conservation, Entropy (deep dive), Speed of light (deep dive), Relativity).
 Model: What does conservation of energy say? Energy cannot be created or destroyed, only transformed. What is entropy? A measure of disorder, isolated systems tend to increase entropy. Why is the speed of light special? Nothing with mass can reach it, and it is the same for all observers.
+
+Type: explain
+Q: Compare Energy conservation and Entropy (deep dive). What is each one, and what is the key difference between them?
+Model: What does conservation of energy say? Energy cannot be created or destroyed, only transformed. What is entropy? A measure of disorder, isolated systems tend to increase entropy.
+
+Type: explain
+Q: Compare Speed of light (deep dive) and Relativity. What is each one, and what is the key difference between them?
+Model: Why is the speed of light special? Nothing with mass can reach it, and it is the same for all observers. What does E equals mc squared mean? Mass and energy are equivalent, a little mass is a huge energy.

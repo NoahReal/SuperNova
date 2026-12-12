@@ -118,3 +118,11 @@ Why: Both develop a piece and fight for the centre. 3...Nf6 allows 4.Ng5 aggress
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (After the start, After 1.e4, After 1.e4 e5, After 1.e4 e5 2.Nf3).
 Model: What are the best first moves for White? 1.e4 or 1.d4 (also 1.Nf3 and 1.c4). After 1.e4, what is Black's most solid reply? 1...e5 (also 1...c5 Sicilian, 1...e6 French, 1...c6 Caro-Kann). After 1.e4 e5, what is White's best second move? 2.Nf3 attacking e5 while developing.
+
+Type: explain
+Q: Compare After the start and After 1.e4. What is each one, and what is the key difference between them?
+Model: What are the best first moves for White? 1.e4 or 1.d4 (also 1.Nf3 and 1.c4). After 1.e4, what is Black's most solid reply? 1...e5 (also 1...c5 Sicilian, 1...e6 French, 1...c6 Caro-Kann).
+
+Type: explain
+Q: Compare After 1.e4 e5 and After 1.e4 e5 2.Nf3. What is each one, and what is the key difference between them?
+Model: After 1.e4 e5, what is White's best second move? 2.Nf3 attacking e5 while developing. After 1.e4 e5 2.Nf3, how should Black defend the e5 pawn? 2...Nc6 (also 2...Nf6 Petroff).

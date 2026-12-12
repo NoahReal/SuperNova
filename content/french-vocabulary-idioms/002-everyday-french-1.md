@@ -117,3 +117,11 @@ Why: A vigesimal remnant of Gaulish counting. Belgium and Switzerland use septan
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bonjour vs bonsoir, Faux amis, Passe compose, Gender articles).
 Model: When do you use bonsoir? In the evening, instead of bonjour used in the day. What does the French word librairie mean? A bookstore, not a library, which is bibliotheque. How do you form the passe compose? Auxiliary avoir or etre plus the past participle.
+
+Type: explain
+Q: Compare Bonjour vs bonsoir and Faux amis. What is each one, and what is the key difference between them?
+Model: When do you use bonsoir? In the evening, instead of bonjour used in the day. What does the French word librairie mean? A bookstore, not a library, which is bibliotheque.
+
+Type: explain
+Q: Compare Passe compose and Gender articles. What is each one, and what is the key difference between them?
+Model: How do you form the passe compose? Auxiliary avoir or etre plus the past participle. What are the French articles for a and the? Un/une for a, le/la/les for the.

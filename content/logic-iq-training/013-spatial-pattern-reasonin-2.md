@@ -99,3 +99,11 @@ Why: It is the hypotenuse of a 3-4-5 right triangle. Adding 3 and 4.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mirror letter, Rotation, Double rotation, Paper folding).
 Model: What letter do you get by reflecting a lowercase b left to right? D. An arrow points up. After a 90 degree clockwise rotation, where does it point? Right. An arrow points up. It rotates 90 degrees clockwise, then 180 degrees. Where does it point? Left.
+
+Type: explain
+Q: Compare Mirror letter and Rotation. What is each one, and what is the key difference between them?
+Model: What letter do you get by reflecting a lowercase b left to right? D. An arrow points up. After a 90 degree clockwise rotation, where does it point? Right.
+
+Type: explain
+Q: Compare Double rotation and Paper folding. What is each one, and what is the key difference between them?
+Model: An arrow points up. It rotates 90 degrees clockwise, then 180 degrees. Where does it point? Left. Fold a sheet in half twice, making four layers, then punch one hole. How many holes when unfolded? 4.

@@ -309,3 +309,11 @@ Why: An imperial palace complex with nearly 1,000 buildings. It stands in Beijin
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hawa Mahal, Hawa Mahal: what it is, Amber Fort, Amber Fort: what it is).
 Model: In which city would you find Hawa Mahal? Jaipur, India. What is Hawa Mahal, and why is it famous? The Palace of Winds with 953 windows. It is in Jaipur. In which city would you find Amber Fort? Jaipur, India.
+
+Type: explain
+Q: Compare Hawa Mahal and Hawa Mahal: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Hawa Mahal? Jaipur, India. What is Hawa Mahal, and why is it famous? The Palace of Winds with 953 windows. It is in Jaipur.
+
+Type: explain
+Q: Compare Amber Fort and Amber Fort: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Amber Fort? Jaipur, India. What is Amber Fort, and why is it famous? A hilltop fortress of sandstone and marble. It is in Jaipur.

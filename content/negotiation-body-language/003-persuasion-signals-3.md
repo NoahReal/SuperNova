@@ -117,3 +117,11 @@ Why: Contrast makes the offer seem generous. Recognized tactics lose effect.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Microexpressions, Baselining, Power posing, Handshake).
 Model: Can microexpressions reliably detect lies? No: evidence shows people are poor lie detectors, and cues are weak. What is baselining? Observing normal behavior first so deviations stand out. Do power poses change outcomes? Posture may affect feelings but hormone claims failed replication.
+
+Type: explain
+Q: Compare Microexpressions and Baselining. What is each one, and what is the key difference between them?
+Model: Can microexpressions reliably detect lies? No: evidence shows people are poor lie detectors, and cues are weak. What is baselining? Observing normal behavior first so deviations stand out.
+
+Type: explain
+Q: Compare Power posing and Handshake. What is each one, and what is the key difference between them?
+Model: Do power poses change outcomes? Posture may affect feelings but hormone claims failed replication. What makes a good handshake? Firm, brief, with eye contact.

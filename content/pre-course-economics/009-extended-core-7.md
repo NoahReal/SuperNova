@@ -107,3 +107,11 @@ Why: Insurance can cause it. Calling it only dishonesty.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Institutions, Innovation, Sustainability, Cost-benefit).
 Model: Why do institutions matter for growth? Secure rights and rule of law encourage investment. How does innovation drive growth? New ideas raise productivity. What is sustainable development? Meeting present needs without compromising future generations.
+
+Type: explain
+Q: Compare Institutions and Innovation. What is each one, and what is the key difference between them?
+Model: Why do institutions matter for growth? Secure rights and rule of law encourage investment. How does innovation drive growth? New ideas raise productivity.
+
+Type: explain
+Q: Compare Sustainability and Cost-benefit. What is each one, and what is the key difference between them?
+Model: What is sustainable development? Meeting present needs without compromising future generations. What is cost-benefit analysis? Comparing total expected costs and benefits of a decision.

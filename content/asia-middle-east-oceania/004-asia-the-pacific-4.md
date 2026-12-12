@@ -104,3 +104,11 @@ Why: Most oil and trade flow through them. Closure risks global shocks.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Barrier Reef, New Zealand, Papua New Guinea, Ring of Fire).
 Model: What is the Great Barrier Reef? The world's largest coral system off Queensland, about 2,300 km long. What defines New Zealand's geography? Two main islands on the Pacific Ring of Fire with mountains and volcanoes. Why is Papua New Guinea so diverse? Rugged terrain isolated groups, giving over 800 languages.
+
+Type: explain
+Q: Compare Great Barrier Reef and New Zealand. What is each one, and what is the key difference between them?
+Model: What is the Great Barrier Reef? The world's largest coral system off Queensland, about 2,300 km long. What defines New Zealand's geography? Two main islands on the Pacific Ring of Fire with mountains and volcanoes.
+
+Type: explain
+Q: Compare Papua New Guinea and Ring of Fire. What is each one, and what is the key difference between them?
+Model: Why is Papua New Guinea so diverse? Rugged terrain isolated groups, giving over 800 languages. What is the Ring of Fire? A Pacific belt of volcanoes and earthquakes where plates collide.

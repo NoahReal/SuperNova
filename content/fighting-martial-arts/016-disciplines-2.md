@@ -29,35 +29,43 @@ Krav Maga: Military self-defence system.
 ## Questions
 
 Type: short
-Q: Which discipline fits this description: Kicks, punches and blocks, Olympic only in 2020.
+Q: Kicks, punches and blocks, Olympic only in 2020. Which discipline is this?
 A: Karate
 Choices: Pro wrestling ; Brazilian jiu-jitsu (BJJ)
 
 Type: short
-Q: Which discipline fits this description: Known for high, spinning kicks, Olympic sport.
+Q: Known for high, spinning kicks, Olympic sport. Which discipline is this?
 A: Taekwondo
 Choices: Fencing ; Mixed martial arts (MMA)
 
 Type: short
-Q: Which discipline fits this description: Throws and pins, "the gentle way", Olympic sport since 1964.
+Q: Throws and pins, "the gentle way", Olympic sport since 1964. Which discipline is this?
 A: Judo
 Choices: Brazilian jiu-jitsu (BJJ) ; Sambo
 
 Type: short
-Q: Which discipline fits this description: Many Chinese martial arts styles, including Shaolin and Wing Chun.
+Q: Many Chinese martial arts styles, including Shaolin and Wing Chun. Which discipline is this?
 A: Kung fu / Wushu
 Choices: Muay Thai ; Fencing
 
 Type: short
-Q: Which discipline fits this description: Russian mix of judo and wrestling, trained Khabib and Fedor.
+Q: Russian mix of judo and wrestling, trained Khabib and Fedor. Which discipline is this?
 A: Sambo
 Choices: Muay Thai ; Kung fu / Wushu
 
 Type: short
-Q: Which discipline fits this description: Military self-defence system.
+Q: Military self-defence system. Which discipline is this?
 A: Krav Maga
 Choices: Capoeira ; Mixed martial arts (MMA)
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Karate, Taekwondo, Judo, Kung fu / Wushu).
 Model: Karate: Kicks, punches and blocks, Olympic only in 2020. Taekwondo: Known for high, spinning kicks, Olympic sport. Judo: Throws and pins, "the gentle way", Olympic sport since 1964.
+
+Type: explain
+Q: Compare Karate and Taekwondo. What is each one, and what is the key difference between them?
+Model: Karate: Kicks, punches and blocks, Olympic only in 2020. Taekwondo: Known for high, spinning kicks, Olympic sport.
+
+Type: explain
+Q: Compare Judo and Kung fu / Wushu. What is each one, and what is the key difference between them?
+Model: Judo: Throws and pins, "the gentle way", Olympic sport since 1964. Kung fu / Wushu: Many Chinese martial arts styles, including Shaolin and Wing Chun.

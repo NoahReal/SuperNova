@@ -117,3 +117,16 @@ Why: Link the number of terms to minorities or majorities. Do not assume every w
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kim Campbell: no election wins, Kim Campbell: elections lost, Kim Campbell: election story, Jean Chrétien: elections won).
 Model: Did Kim Campbell win a federal election as leader? No. Her party fell from a majority to two seats in the 1993 election. In which election did Kim Campbell lose power or lose as leader? 1993. What is the key election note on Kim Campbell? Her party fell from a majority to two seats in the 1993 election.
+
+Type: explain
+Q: Compare Kim Campbell: no election wins and Kim Campbell: elections lost. What is each one, and what is the key difference between them?
+Model: Did Kim Campbell win a federal election as leader? No. Her party fell from a majority to two seats in the 1993 election. In which election did Kim Campbell lose power or lose as leader? 1993.
+
+Type: explain
+Q: Compare Kim Campbell: election story and Jean Chrétien: elections won. What is each one, and what is the key difference between them?
+Model: What is the key election note on Kim Campbell? Her party fell from a majority to two seats in the 1993 election. In which federal elections did Jean Chrétien win government as leader? 1993, 1997, 2000.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Kim Campbell: no election wins ; Paul Martin: elections won ; Paul Martin: elections lost
+Why: Kim Campbell: no election wins: 1993. Paul Martin: elections won: 2004. Paul Martin: elections lost: 2006.

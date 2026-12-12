@@ -117,3 +117,11 @@ Why: Mendel. Certainty.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Replication, Polymerase, Mutation, Point mutation).
 Model: What is DNA replication? Copying DNA before cell division. What does DNA polymerase do? Builds new DNA strands. What is a mutation? A change in DNA sequence.
+
+Type: explain
+Q: Compare Replication and Polymerase. What is each one, and what is the key difference between them?
+Model: What is DNA replication? Copying DNA before cell division. What does DNA polymerase do? Builds new DNA strands.
+
+Type: explain
+Q: Compare Mutation and Point mutation. What is each one, and what is the key difference between them?
+Model: What is a mutation? A change in DNA sequence. What is a point mutation? A change of a single base.

@@ -117,3 +117,11 @@ Why: One is about knowledge, the other belief. People mix the labels.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mind-body problem, Rene Descartes vs Locke, Christian denominations, Islam sects).
 Model: What is the mind-body problem? How mental states relate to physical brain states. How did Locke view the mind at birth? As a blank slate (tabula rasa) filled by experience. What distinguishes Catholicism and Protestantism? Catholics recognize papal authority and seven sacraments, Protestants stress scripture alone.
+
+Type: explain
+Q: Compare Mind-body problem and Rene Descartes vs Locke. What is each one, and what is the key difference between them?
+Model: What is the mind-body problem? How mental states relate to physical brain states. How did Locke view the mind at birth? As a blank slate (tabula rasa) filled by experience.
+
+Type: explain
+Q: Compare Christian denominations and Islam sects. What is each one, and what is the key difference between them?
+Model: What distinguishes Catholicism and Protestantism? Catholics recognize papal authority and seven sacraments, Protestants stress scripture alone. What is the Sunni-Shia split? It began as a dispute over Muhammad's successor, with Sunnis backing elected caliphs and Shia backing Ali's line.

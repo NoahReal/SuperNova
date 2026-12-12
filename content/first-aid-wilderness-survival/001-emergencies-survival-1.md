@@ -118,3 +118,11 @@ Why: Prevents further injury. Don't straighten bones.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rule of threes, CPR basics, AED, Choking).
 Model: What is the survival rule of threes? About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food. How do you perform adult CPR? Call emergency services, push hard and fast in the center of the chest at 100-120 per minute. What does an AED do? Analyzes heart rhythm and delivers a shock if needed.
+
+Type: explain
+Q: Compare Rule of threes and CPR basics. What is each one, and what is the key difference between them?
+Model: What is the survival rule of threes? About 3 minutes without air, 3 hours without shelter in harsh conditions, 3 days without water and 3 weeks without food. How do you perform adult CPR? Call emergency services, push hard and fast in the center of the chest at 100-120 per minute.
+
+Type: explain
+Q: Compare AED and Choking. What is each one, and what is the key difference between them?
+Model: What does an AED do? Analyzes heart rhythm and delivers a shock if needed. How do you help a choking adult? Give back blows then abdominal thrusts until the object clears.

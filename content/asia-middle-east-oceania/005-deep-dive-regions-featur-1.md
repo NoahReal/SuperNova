@@ -94,3 +94,11 @@ Why: It has caused several wars. Water and security issues complicate talks.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gobi Desert, Tibetan Plateau, Strait of Malacca, Dead Sea).
 Model: Where is the Gobi Desert? Across southern Mongolia and northern China. Why is the Tibetan Plateau called the roof of the world? It averages over 4,500 metres, the highest large plateau. Why is the Strait of Malacca crucial? It's the shortest sea route between the Indian and Pacific Oceans.
+
+Type: explain
+Q: Compare Gobi Desert and Tibetan Plateau. What is each one, and what is the key difference between them?
+Model: Where is the Gobi Desert? Across southern Mongolia and northern China. Why is the Tibetan Plateau called the roof of the world? It averages over 4,500 metres, the highest large plateau.
+
+Type: explain
+Q: Compare Strait of Malacca and Dead Sea. What is each one, and what is the key difference between them?
+Model: Why is the Strait of Malacca crucial? It's the shortest sea route between the Indian and Pacific Oceans. What is special about the Dead Sea? It's the lowest land point on Earth, about 430 metres below sea level.

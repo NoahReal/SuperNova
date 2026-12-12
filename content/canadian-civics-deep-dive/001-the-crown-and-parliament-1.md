@@ -118,3 +118,11 @@ Why: Only the elected house can introduce taxation and spending. The Senate can 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Constitutional monarchy, Governor General role, Royal assent, House of Commons).
 Model: What kind of government does Canada have? A constitutional monarchy with a parliamentary democracy and a federal system. What is the Governor General's main role? To represent the Crown, give royal assent, open Parliament and swear in governments. What is royal assent? The final step that turns a bill passed by both houses into law.
+
+Type: explain
+Q: Compare Constitutional monarchy and Governor General role. What is each one, and what is the key difference between them?
+Model: What kind of government does Canada have? A constitutional monarchy with a parliamentary democracy and a federal system. What is the Governor General's main role? To represent the Crown, give royal assent, open Parliament and swear in governments.
+
+Type: explain
+Q: Compare Royal assent and House of Commons. What is each one, and what is the key difference between them?
+Model: What is royal assent? The final step that turns a bill passed by both houses into law. How many seats are in the House of Commons since 2025? 343 seats.

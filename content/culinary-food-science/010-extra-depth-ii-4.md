@@ -118,3 +118,11 @@ Why: Crystals. Melting.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Knife skills, Mise en place, Sous vide, Blanching).
 Model: Why keep knives sharp? Sharp knives are safer and cleaner. What is mise en place? Having ingredients prepared before cooking. What is sous vide? Cooking vacuum-sealed food in precise water baths.
+
+Type: explain
+Q: Compare Knife skills and Mise en place. What is each one, and what is the key difference between them?
+Model: Why keep knives sharp? Sharp knives are safer and cleaner. What is mise en place? Having ingredients prepared before cooking.
+
+Type: explain
+Q: Compare Sous vide and Blanching. What is each one, and what is the key difference between them?
+Model: What is sous vide? Cooking vacuum-sealed food in precise water baths. What is blanching? Briefly boiling then chilling vegetables.

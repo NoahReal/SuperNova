@@ -31,35 +31,43 @@ CT and MRI: Hounsfield; Damadian, Lauterbur, Mansfield.
 ## Questions
 
 Type: short
-Q: Which medicine history fits this description: Banting, Best, Collip, Macleod (Toronto)
+Q: Banting, Best, Collip, Macleod (Toronto). Which medicine history is this?
 A: Insulin
 Choices: Polio vaccine ; Norman Bethune
 
 Type: short
-Q: Which medicine history fits this description: Alexander Fleming
+Q: Alexander Fleming. Which medicine history is this?
 A: Penicillin
 Choices: Heart transplant ; Insulin
 
 Type: short
-Q: Which medicine history fits this description: Mobile blood transfusion units, hero in China.
+Q: Mobile blood transfusion units, hero in China. Which medicine history is this?
 A: Norman Bethune
 Choices: Blood circulation ; Antiseptic surgery
 
 Type: short
-Q: Which medicine history fits this description: Ended epidemics.
+Q: Ended epidemics. Which medicine history is this?
 A: Polio vaccine
 Choices: Antiseptic surgery ; Penicillin
 
 Type: short
-Q: Which medicine history fits this description: Universal public health insurance, "Father of Medicare."
+Q: Universal public health insurance, "Father of Medicare." Which medicine history is this?
 A: Medicare in Canada
 Choices: Human Genome Project ; Hippocratic Oath
 
 Type: short
-Q: Which medicine history fits this description: Hounsfield, Damadian, Lauterbur, Mansfield
+Q: Hounsfield, Damadian, Lauterbur, Mansfield. Which medicine history is this?
 A: CT and MRI
 Choices: GLP-1 drugs ; Penicillin
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Insulin, Penicillin, Norman Bethune, Polio vaccine).
 Model: Insulin: Banting, Best, Collip, Macleod (Toronto). Penicillin: Alexander Fleming. Norman Bethune: Mobile blood transfusion units, hero in China.
+
+Type: explain
+Q: Compare Insulin and Penicillin. What is each one, and what is the key difference between them?
+Model: Insulin: Banting, Best, Collip, Macleod (Toronto). Penicillin: Alexander Fleming.
+
+Type: explain
+Q: Compare Norman Bethune and Polio vaccine. What is each one, and what is the key difference between them?
+Model: Norman Bethune: Mobile blood transfusion units, hero in China. Polio vaccine: Ended epidemics.

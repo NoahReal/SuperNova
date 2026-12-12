@@ -33,45 +33,53 @@ Meryl Streep: Record 21 Oscar nominations.
 ## Questions
 
 Type: short
-Q: Which directors & star fits this description: Québécois, Arrival, Blade Runner 2049, Dune.
+Q: Québécois, Arrival, Blade Runner 2049, Dune. Which director or star is this?
 A: Denis Villeneuve
 Choices: Quentin Tarantino ; Akira Kurosawa
 
 Type: short
-Q: Which directors & star fits this description: Canadian body-horror pioneer.
+Q: Canadian body-horror pioneer. Which director or star is this?
 A: David Cronenberg
 Choices: Steven Spielberg ; Stanley Kubrick
 
 Type: short
-Q: Which directors & star fits this description: Studio Ghibli, Spirited Away.
+Q: Studio Ghibli, Spirited Away. Which director or star is this?
 A: Hayao Miyazaki
 Choices: Keanu Reeves ; Alfred Hitchcock
 
 Type: short
-Q: Which directors & star fits this description: Lady Bird, Little Women, Barbie.
+Q: Lady Bird, Little Women, Barbie. Which director or star is this?
 A: Greta Gerwig
 Choices: Denzel Washington ; Leonardo DiCaprio
 
 Type: short
-Q: Which directors & star fits this description: Silent film icon.
+Q: Silent film icon. Which director or star is this?
 A: Charlie Chaplin
 Choices: Denis Villeneuve ; Leonardo DiCaprio
 
 Type: short
-Q: Which directors & star fits this description: 1950s icon.
+Q: 1950s icon. Which director or star is this?
 A: Marilyn Monroe
 Choices: Quentin Tarantino ; Daniel Day-Lewis
 
 Type: short
-Q: Which directors & star fits this description: Method acting, The Godfather.
+Q: Method acting, The Godfather. Which director or star is this?
 A: Marlon Brando
 Choices: Keanu Reeves ; Meryl Streep
 
 Type: short
-Q: Which directors & star fits this description: Record 21 Oscar nominations.
+Q: Record 21 Oscar nominations. Which director or star is this?
 A: Meryl Streep
 Choices: Akira Kurosawa ; Marlon Brando
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Denis Villeneuve, David Cronenberg, Hayao Miyazaki, Greta Gerwig).
 Model: Denis Villeneuve: Québécois, Arrival, Blade Runner 2049, Dune. David Cronenberg: Canadian body-horror pioneer. Hayao Miyazaki: Studio Ghibli, Spirited Away.
+
+Type: explain
+Q: Compare Denis Villeneuve and David Cronenberg. What is each one, and what is the key difference between them?
+Model: Denis Villeneuve: Québécois, Arrival, Blade Runner 2049, Dune. David Cronenberg: Canadian body-horror pioneer.
+
+Type: explain
+Q: Compare Hayao Miyazaki and Greta Gerwig. What is each one, and what is the key difference between them?
+Model: Hayao Miyazaki: Studio Ghibli, Spirited Away. Greta Gerwig: Lady Bird, Little Women, Barbie.

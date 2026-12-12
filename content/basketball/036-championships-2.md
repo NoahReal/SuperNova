@@ -59,7 +59,7 @@ A: Boston Celtics
 Choices: NBA Finals 1989 ; Steve Nash (Canada)
 
 Type: short
-Q: Which championship fits this description: Eight straight titles 1959-66
+Q: Eight straight titles 1959-66. Which championship is this?
 A: NBA Finals 1966
 Choices: Los Angeles Lakers ; WNBA Finals 2005
 
@@ -69,7 +69,7 @@ A: Philadelphia 76ers
 Choices: NBA Finals 1989 ; Cancelled
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Jerry West (on the losing Lakers)
+Q: Finals MVP: Jerry West (on the losing Lakers). Which championship is this?
 A: NBA Finals 1969
 Choices: FIBA Basketball World Cup (men) 2002 ; Las Vegas Aces
 
@@ -79,25 +79,38 @@ A: Milwaukee Bucks
 Choices: Golden State Warriors ; NBA Finals 1957
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Wilt Chamberlain
+Q: Finals MVP: Wilt Chamberlain. Which championship is this?
 A: NBA Finals 1972
 Choices: NBA Finals 2008 ; NCAA men's basketball (March Madness) 2019
 
 Type: short
-Q: Which championship fits this description: Finals MVP: John Havlicek
+Q: Finals MVP: John Havlicek. Which championship is this?
 A: NBA Finals 1974
 Choices: NBA MVP (regular season) 2017-18 ; Houston Comets
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Rick Barry
+Q: Finals MVP: Rick Barry. Which championship is this?
 A: NBA Finals 1975
 Choices: Nikola Jokić ; NBA Finals 1955
 
 Type: short
-Q: Which championship fits this description: Finals MVP: Bill Walton
+Q: Finals MVP: Bill Walton. Which championship is this?
 A: NBA Finals 1977
 Choices: NBA Finals 2019 ; NBA Finals 1989
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (NBA Finals 1963, NBA Finals 1964, NBA Finals 1965, NBA Finals 1966).
 Model: Who was the winner of NBA Finals 1963? Boston Celtics. Who was the winner of NBA Finals 1964? Boston Celtics. Who was the winner of NBA Finals 1965? Boston Celtics.
+
+Type: explain
+Q: Compare NBA Finals 1963 and NBA Finals 1964. What is each one, and what is the key difference between them?
+Model: Who was the winner of NBA Finals 1963? Boston Celtics. Who was the winner of NBA Finals 1964? Boston Celtics.
+
+Type: explain
+Q: Compare NBA Finals 1965 and NBA Finals 1966. What is each one, and what is the key difference between them?
+Model: Who was the winner of NBA Finals 1965? Boston Celtics. NBA Finals 1966: Eight straight titles 1959-66.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: NBA Finals 1963 ; NBA Finals 1964 ; NBA Finals 1965 ; NBA Finals 1966 ; NBA Finals 1967
+Why: NBA Finals 1963: 1963. NBA Finals 1964: 1964. NBA Finals 1965: 1965. NBA Finals 1966: 1966. NBA Finals 1967: 1967.

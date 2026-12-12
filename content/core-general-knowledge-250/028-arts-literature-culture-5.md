@@ -75,3 +75,11 @@ Choices: Check total cost, renewal/termination terms, hidden fees, and liability
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Redundancy in critical tasks, Boundary setting, Listening to disagree, Spotting bad incentives).
 Model: Explain: Redundancy in critical tasks. Never rely on a single point of failure (one alarm, one password, one file copy) for high-stakes events. Explain: Boundary setting. Saying "no" clearly and politely protects your time and energy for what genuinely matters. Explain: Listening to disagree. You don't have to agree with someone's conclusion to understand the premise they're starting from.
+
+Type: explain
+Q: Compare Redundancy in critical tasks and Boundary setting. What is each one, and what is the key difference between them?
+Model: Explain: Redundancy in critical tasks. Never rely on a single point of failure (one alarm, one password, one file copy) for high-stakes events. Explain: Boundary setting. Saying "no" clearly and politely protects your time and energy for what genuinely matters.
+
+Type: explain
+Q: Compare Listening to disagree and Spotting bad incentives. What is each one, and what is the key difference between them?
+Model: Explain: Listening to disagree. You don't have to agree with someone's conclusion to understand the premise they're starting from. Explain: Spotting bad incentives. People usually respond to how they are measured and rewarded—check incentives when behavior seems odd.

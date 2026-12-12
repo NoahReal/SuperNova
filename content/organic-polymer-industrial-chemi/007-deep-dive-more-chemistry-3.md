@@ -81,3 +81,11 @@ Why: Charging pushes ions back. Heat can cause failure.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aspirin, Green chemistry, Plastic recycling, Biofuels).
 Model: What is aspirin derived from? Salicylic acid, originally from willow bark. What is the aim of green chemistry? Design processes that reduce waste and hazard. Why is plastic recycling hard? Mixed types and contamination reduce quality.
+
+Type: explain
+Q: Compare Aspirin and Green chemistry. What is each one, and what is the key difference between them?
+Model: What is aspirin derived from? Salicylic acid, originally from willow bark. What is the aim of green chemistry? Design processes that reduce waste and hazard.
+
+Type: explain
+Q: Compare Plastic recycling and Biofuels. What is each one, and what is the key difference between them?
+Model: Why is plastic recycling hard? Mixed types and contamination reduce quality. What is the main trade-off of biofuels? They cut fossil carbon but can compete with food and land.

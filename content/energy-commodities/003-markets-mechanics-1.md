@@ -82,3 +82,11 @@ Why: Releases ease supply shocks. Using it for price control can leave less for 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Brent vs WTI, Natural gas LNG, OPEC+ quotas, Resource curse).
 Model: What are Brent and WTI? Benchmark crude oil prices: Brent from the North Sea, WTI from the US inland. Why is LNG important? Cooling gas to liquid allows shipping across oceans, linking regional gas markets. How does OPEC+ influence oil prices? Members agree production quotas, and cuts tighten supply.
+
+Type: explain
+Q: Compare Brent vs WTI and Natural gas LNG. What is each one, and what is the key difference between them?
+Model: What are Brent and WTI? Benchmark crude oil prices: Brent from the North Sea, WTI from the US inland. Why is LNG important? Cooling gas to liquid allows shipping across oceans, linking regional gas markets.
+
+Type: explain
+Q: Compare OPEC+ quotas and Resource curse. What is each one, and what is the key difference between them?
+Model: How does OPEC+ influence oil prices? Members agree production quotas, and cuts tighten supply. What is the resource curse? Resource-rich countries often grow slowly due to dependence, corruption and currency effects.

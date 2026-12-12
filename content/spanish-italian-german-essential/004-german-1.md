@@ -82,3 +82,11 @@ Why: The prefix carries part of the meaning and moves to the end. In subordinate
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Three genders and cases, Verb second rule, Compound nouns, Du vs Sie).
 Model: What makes German noun grammar hard? Nouns are masculine, feminine or neuter and decline in four cases: nominative, accusative, dative, genitive. Where does the verb go in a German main clause? In second position, even if another element comes first. How does German make long words? It glues nouns together: Handschuh (hand shoe) means glove.
+
+Type: explain
+Q: Compare Three genders and cases and Verb second rule. What is each one, and what is the key difference between them?
+Model: What makes German noun grammar hard? Nouns are masculine, feminine or neuter and decline in four cases: nominative, accusative, dative, genitive. Where does the verb go in a German main clause? In second position, even if another element comes first.
+
+Type: explain
+Q: Compare Compound nouns and Du vs Sie. What is each one, and what is the key difference between them?
+Model: How does German make long words? It glues nouns together: Handschuh (hand shoe) means glove. When do you use Sie rather than du? Sie for strangers and formal settings, du for friends, family, children and peers.

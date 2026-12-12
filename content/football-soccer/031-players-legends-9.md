@@ -83,55 +83,68 @@ Lindsey Horan: US midfielder and captain, a World Cup and Olympic champion.
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Spanish left-back from Barcelona's golden era who retired after winning the 2025 MLS Cup with Inter Miami.
+Q: Spanish left-back from Barcelona's golden era who retired after winning the 2025 MLS Cup with Inter Miami. Which player or legend is this?
 A: Jordi Alba
 Choices: Nicolò Barella ; Scott McTominay
 
 Type: short
-Q: Which players & legend fits this description: France's all-time top scorer and 2018 World Cup winner.
+Q: France's all-time top scorer and 2018 World Cup winner. Which player or legend is this?
 A: Olivier Giroud
 Choices: Destiny Udogie ; Kevin Keegan
 
 Type: short
-Q: Which players & legend fits this description: Costa Rican goalkeeper who won three straight Champions Leagues with Real Madrid.
+Q: Costa Rican goalkeeper who won three straight Champions Leagues with Real Madrid. Which player or legend is this?
 A: Keylor Navas
 Choices: Defender ; Giulia Gwinn
 
 Type: short
-Q: Which players & legend fits this description: Argentine centre-back and World Cup winner, long-time Benfica captain.
+Q: Argentine centre-back and World Cup winner, long-time Benfica captain. Which player or legend is this?
 A: Nicolás Otamendi
 Choices: Alfredo Di Stéfano ; Yassine Bounou
 
 Type: short
-Q: Which players & legend fits this description: English attacker at Chelsea known for dribbling and flair.
+Q: English attacker at Chelsea known for dribbling and flair. Which player or legend is this?
 A: Lauren James
 Choices: Iker Casillas ; Alistair Johnston
 
 Type: short
-Q: Which players & legend fits this description: Zambian striker known for explosive goals, who won the 2024 NWSL Championship with Orlando Pride.
+Q: Zambian striker known for explosive goals, who won the 2024 NWSL Championship with Orlando Pride. Which player or legend is this?
 A: Barbra Banda
 Choices: Scott McTominay ; Romário
 
 Type: short
-Q: Which players & legend fits this description: English right-back and one of the most decorated players ever, with multiple Champions League titles.
+Q: English right-back and one of the most decorated players ever, with multiple Champions League titles. Which player or legend is this?
 A: Lucy Bronze
 Choices: Robin van Persie ; Achraf Hakimi
 
 Type: short
-Q: Which players & legend fits this description: English goalkeeper and hero of England's Euro 2025 win.
+Q: English goalkeeper and hero of England's Euro 2025 win. Which player or legend is this?
 A: Hannah Hampton
 Choices: Alphonso Davies ; Jordi Alba
 
 Type: short
-Q: Which players & legend fits this description: English midfielder known for long-range shooting.
+Q: English midfielder known for long-range shooting. Which player or legend is this?
 A: Georgia Stanway
 Choices: Rúben Dias ; Marc Guéhi
 
 Type: short
-Q: Which players & legend fits this description: English winger with speed at Man City.
+Q: English winger with speed at Man City. Which player or legend is this?
 A: Lauren Hemp
 Choices: Pau Torres ; Bobby Moore
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Jordi Alba, Marco Reus, Edin Džeko, Olivier Giroud).
 Model: Jordi Alba: Spanish left-back from Barcelona's golden era who retired after winning the 2025 MLS Cup with Inter Miami. Marco Reus: Borussia Dortmund legend and one-club icon in Germany, who later moved to LA Galaxy. Edin Džeko: Bosnia's all-time top scorer, a title winner with Wolfsburg and Man City.
+
+Type: explain
+Q: Compare Jordi Alba and Marco Reus. What is each one, and what is the key difference between them?
+Model: Jordi Alba: Spanish left-back from Barcelona's golden era who retired after winning the 2025 MLS Cup with Inter Miami. Marco Reus: Borussia Dortmund legend and one-club icon in Germany, who later moved to LA Galaxy.
+
+Type: explain
+Q: Compare Edin Džeko and Olivier Giroud. What is each one, and what is the key difference between them?
+Model: Edin Džeko: Bosnia's all-time top scorer, a title winner with Wolfsburg and Man City. Olivier Giroud: France's all-time top scorer and 2018 World Cup winner.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Olivier Giroud ; Alexia Putellas ; Alessia Russo ; Aitana Bonmatí ; Jordi Alba
+Why: Olivier Giroud: 2018. Alexia Putellas: 2021. Alessia Russo: 2022. Aitana Bonmatí: 2023. Jordi Alba: 2025.

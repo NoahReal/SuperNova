@@ -83,55 +83,68 @@ Scott McTominay: Scottish midfielder who left Man United for Napoli and was name
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: German playmaker who led Leverkusen's unbeaten 2024 double, then joined Liverpool in a British-record deal in 2025.
+Q: German playmaker who led Leverkusen's unbeaten 2024 double, then joined Liverpool in a British-record deal in 2025. Which player or legend is this?
 A: Florian Wirtz
 Choices: Rivaldo ; Gianluigi Donnarumma
 
 Type: short
-Q: Which players & legend fits this description: Ecuadorian ball-winning midfielder who became Chelsea's key player after a record transfer.
+Q: Ecuadorian ball-winning midfielder who became Chelsea's key player after a record transfer. Which player or legend is this?
 A: Moisés Caicedo
 Choices: Giorgi Mamardashvili ; Keira Walsh
 
 Type: short
-Q: Which players & legend fits this description: Italian midfielder with energy and skill, central to Inter Milan's success.
+Q: Italian midfielder with energy and skill, central to Inter Milan's success. Which player or legend is this?
 A: Nicolò Barella
 Choices: Robert Sánchez ; Moise Kean
 
 Type: short
-Q: Which players & legend fits this description: English attacking midfielder with ice-cool finishing, who became Chelsea's talisman after leaving Man City and starred in the 2025 Club World Cup final.
+Q: English attacking midfielder with ice-cool finishing, who became Chelsea's talisman after leaving Man City and starred in the 2025 Club World Cup final. Which player or legend is this?
 A: Cole Palmer
 Choices: Frank Rijkaard ; Marc-André ter Stegen
 
 Type: short
-Q: Which players & legend fits this description: Turkish playmaker with a gifted left foot, signed by Real Madrid from Fenerbahçe.
+Q: Turkish playmaker with a gifted left foot, signed by Real Madrid from Fenerbahçe. Which player or legend is this?
 A: Arda Güler
 Choices: Yui Hasegawa ; Franco Baresi
 
 Type: short
-Q: Which players & legend fits this description: Spanish attacking midfielder and Euro 2024 joint top scorer, who returned to Barcelona from Leipzig.
+Q: Spanish attacking midfielder and Euro 2024 joint top scorer, who returned to Barcelona from Leipzig. Which player or legend is this?
 A: Dani Olmo
 Choices: Federico Valverde ; Pau Torres
 
 Type: short
-Q: Which players & legend fits this description: Brazilian midfielder and Newcastle captain, who lifted the 2025 League Cup.
+Q: Brazilian midfielder and Newcastle captain, who lifted the 2025 League Cup. Which player or legend is this?
 A: Bruno Guimarães
 Choices: Rafael Márquez ; Millie Bright
 
 Type: short
-Q: Which players & legend fits this description: Man United academy midfielder who scored in the 2024 FA Cup final and played for England at Euro 2024.
+Q: Man United academy midfielder who scored in the 2024 FA Cup final and played for England at Euro 2024. Which player or legend is this?
 A: Kobbie Mainoo
 Choices: Simone Inzaghi ; Ivan Toney
 
 Type: short
-Q: Which players & legend fits this description: Uruguayan ball-winning midfielder at Man United.
+Q: Uruguayan ball-winning midfielder at Man United. Which player or legend is this?
 A: Manuel Ugarte
 Choices: Fermín López ; Gheorghe Hagi
 
 Type: short
-Q: Which players & legend fits this description: Young Atlético Madrid academy midfielder seen as a future leader.
+Q: Young Atlético Madrid academy midfielder seen as a future leader. Which player or legend is this?
 A: Pablo Barrios
 Choices: Declan Rice ; Atiba Hutchinson
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Florian Wirtz, Kevin De Bruyne, Bernardo Silva, Moisés Caicedo).
 Model: Florian Wirtz: German playmaker who led Leverkusen's unbeaten 2024 double, then joined Liverpool in a British-record deal in 2025. Kevin De Bruyne: Belgian playmaker and one of the best passers in history, a Man City legend who moved to Napoli in 2025. Bernardo Silva: Portuguese midfielder with great technique and work rate, a long-time Man City star.
+
+Type: explain
+Q: Compare Florian Wirtz and Kevin De Bruyne. What is each one, and what is the key difference between them?
+Model: Florian Wirtz: German playmaker who led Leverkusen's unbeaten 2024 double, then joined Liverpool in a British-record deal in 2025. Kevin De Bruyne: Belgian playmaker and one of the best passers in history, a Man City legend who moved to Napoli in 2025.
+
+Type: explain
+Q: Compare Bernardo Silva and Moisés Caicedo. What is each one, and what is the key difference between them?
+Model: Bernardo Silva: Portuguese midfielder with great technique and work rate, a long-time Man City star. Moisés Caicedo: Ecuadorian ball-winning midfielder who became Chelsea's key player after a record transfer.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Enzo Fernández ; Florian Wirtz ; Kevin De Bruyne
+Why: Enzo Fernández: 2022. Florian Wirtz: 2024. Kevin De Bruyne: 2025.

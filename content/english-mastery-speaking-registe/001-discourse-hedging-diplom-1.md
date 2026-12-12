@@ -105,3 +105,11 @@ Why: Example: He cut costs, thereby increasing profit. Formal.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (However vs nevertheless, Moreover, Consequently, Whereas).
 Model: How do however and nevertheless differ in strength? Both contrast, nevertheless is more formal and emphatic. What does moreover do in a sentence? Adds a further, usually stronger point. What does consequently signal? A result or consequence.
+
+Type: explain
+Q: Compare However vs nevertheless and Moreover. What is each one, and what is the key difference between them?
+Model: How do however and nevertheless differ in strength? Both contrast, nevertheless is more formal and emphatic. What does moreover do in a sentence? Adds a further, usually stronger point.
+
+Type: explain
+Q: Compare Consequently and Whereas. What is each one, and what is the key difference between them?
+Model: What does consequently signal? A result or consequence. What does whereas express? A contrast between two facts.

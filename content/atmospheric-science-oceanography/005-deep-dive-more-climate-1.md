@@ -105,3 +105,11 @@ Why: Floating sea ice melting adds little. Local rise varies with land movement.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Coriolis effect, Hadley cell, Thermohaline circulation, Albedo).
 Model: Why do winds in the Northern Hemisphere curve to the right? Earth's rotation deflects moving air. What is a Hadley cell? A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees. What drives the thermohaline circulation? Differences in water density from temperature and salinity.
+
+Type: explain
+Q: Compare Coriolis effect and Hadley cell. What is each one, and what is the key difference between them?
+Model: Why do winds in the Northern Hemisphere curve to the right? Earth's rotation deflects moving air. What is a Hadley cell? A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees.
+
+Type: explain
+Q: Compare Thermohaline circulation and Albedo. What is each one, and what is the key difference between them?
+Model: What drives the thermohaline circulation? Differences in water density from temperature and salinity. What is albedo and why does it matter for ice? The fraction of sunlight reflected, ice reflects a lot.

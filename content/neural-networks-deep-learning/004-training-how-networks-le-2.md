@@ -105,3 +105,11 @@ Why: You keep the weights from the best validation point, before the model start
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Overfitting, Underfitting, Regularization (L2 / weight decay), Dropout).
 Model: What is overfitting? The model memorises the training data, noise included, and does worse on new data. What is underfitting? The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data. How does L2 regularization reduce overfitting? It adds a penalty for large weights, pushing the model toward simpler, smoother functions.
+
+Type: explain
+Q: Compare Overfitting and Underfitting. What is each one, and what is the key difference between them?
+Model: What is overfitting? The model memorises the training data, noise included, and does worse on new data. What is underfitting? The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data.
+
+Type: explain
+Q: Compare Regularization (L2 / weight decay) and Dropout. What is each one, and what is the key difference between them?
+Model: How does L2 regularization reduce overfitting? It adds a penalty for large weights, pushing the model toward simpler, smoother functions. What is dropout? Randomly switching off a share of neurons on each training step.

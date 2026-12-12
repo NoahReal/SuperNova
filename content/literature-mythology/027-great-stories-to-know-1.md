@@ -64,3 +64,11 @@ Choices: The Canterbury Tales ; The Brothers Karamazov
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Epic of Gilgamesh, The Iliad, The Odyssey, Oedipus Rex).
 Model: Which work is this: Gilgamesh, king of Uruk, and his friend Enkidu defeat monsters, Enkidu dies, Gilgamesh seeks immortality from Utnapishtim (who survived a flood) and learns he must accept death. Epic of Gilgamesh. Which work is this: Achilles' wrath during the Trojan War: his quarrel with Agamemnon, the death of Patroclus, the killing of Hector and Priam's plea for his son's body. The Iliad. Which work is this: Odysseus takes ten years to sail home from Troy past the Cyclops, Circe, the Sirens and Scylla, disguised, he kills the suitors besieging his wife Penelope. The Odyssey.
+
+Type: explain
+Q: Compare Epic of Gilgamesh and The Iliad. What is each one, and what is the key difference between them?
+Model: Which work is this: Gilgamesh, king of Uruk, and his friend Enkidu defeat monsters, Enkidu dies, Gilgamesh seeks immortality from Utnapishtim (who survived a flood) and learns he must accept death. Epic of Gilgamesh. Which work is this: Achilles' wrath during the Trojan War: his quarrel with Agamemnon, the death of Patroclus, the killing of Hector and Priam's plea for his son's body. The Iliad.
+
+Type: explain
+Q: Compare The Odyssey and Oedipus Rex. What is each one, and what is the key difference between them?
+Model: Which work is this: Odysseus takes ten years to sail home from Troy past the Cyclops, Circe, the Sirens and Scylla, disguised, he kills the suitors besieging his wife Penelope. The Odyssey. Which work is this: Oedipus, king of Thebes, hunts the cause of a plague and discovers he has killed his father and married his mother. Oedipus Rex.

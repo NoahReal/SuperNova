@@ -117,3 +117,11 @@ Why: Employers control risk and can insure. Personal frolics are outside.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (IRAC method, Precedent, Contract elements, Breach and remedies).
 Model: What is IRAC? Issue, Rule, Application, Conclusion: a structure for legal analysis. What is stare decisis? Courts follow earlier decisions on similar facts for consistency. What makes a contract enforceable? Offer, acceptance, consideration, intention and capacity.
+
+Type: explain
+Q: Compare IRAC method and Precedent. What is each one, and what is the key difference between them?
+Model: What is IRAC? Issue, Rule, Application, Conclusion: a structure for legal analysis. What is stare decisis? Courts follow earlier decisions on similar facts for consistency.
+
+Type: explain
+Q: Compare Contract elements and Breach and remedies. What is each one, and what is the key difference between them?
+Model: What makes a contract enforceable? Offer, acceptance, consideration, intention and capacity. What is the usual remedy for breach of contract? Damages that put the innocent party where performance would have left them.

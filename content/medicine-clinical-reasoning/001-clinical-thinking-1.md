@@ -106,3 +106,11 @@ Why: Changes warn of deterioration early. One value in isolation misleads, trend
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Differential diagnosis, History taking, Sensitivity and specificity, Positive predictive value).
 Model: What is a differential diagnosis? A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests. Why is the patient history so important? It yields the diagnosis in most cases before any test is ordered. What do sensitivity and specificity measure? Sensitivity is the share of sick people a test catches, specificity is the share of healthy people it correctly clears.
+
+Type: explain
+Q: Compare Differential diagnosis and History taking. What is each one, and what is the key difference between them?
+Model: What is a differential diagnosis? A ranked list of possible causes for a patient's symptoms, narrowed by history, exam and tests. Why is the patient history so important? It yields the diagnosis in most cases before any test is ordered.
+
+Type: explain
+Q: Compare Sensitivity and specificity and Positive predictive value. What is each one, and what is the key difference between them?
+Model: What do sensitivity and specificity measure? Sensitivity is the share of sick people a test catches, specificity is the share of healthy people it correctly clears. Why does a positive test often mean little for a rare disease? PPV falls when prevalence is low, so most positives are false.

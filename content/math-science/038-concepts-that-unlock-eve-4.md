@@ -69,3 +69,11 @@ Why: Computers use on and off. Long strings are hard for humans.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fibonacci and golden ratio, Algebra and variables, Probability of independent events, Binary numbers).
 Model: What is the Fibonacci sequence? Each number is the sum of the two before, and ratios approach about 1.618. Why use variables? They represent unknowns so one rule fits many cases. How do you compute the probability of two independent events? Multiply their probabilities.
+
+Type: explain
+Q: Compare Fibonacci and golden ratio and Algebra and variables. What is each one, and what is the key difference between them?
+Model: What is the Fibonacci sequence? Each number is the sum of the two before, and ratios approach about 1.618. Why use variables? They represent unknowns so one rule fits many cases.
+
+Type: explain
+Q: Compare Probability of independent events and Binary numbers. What is each one, and what is the key difference between them?
+Model: How do you compute the probability of two independent events? Multiply their probabilities. How do binary numbers work? Each digit is a power of two, 1011 equals 11.

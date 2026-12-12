@@ -31,40 +31,48 @@ Zoroastrianism: Founded by Zoroaster; good (Ahura Mazda) vs evil; influenced Abr
 ## Questions
 
 Type: short
-Q: Which religions overview fits this description: Four Noble Truths and Eightfold Path to end suffering and reach nirvana.
+Q: Four Noble Truths and Eightfold Path to end suffering and reach nirvana. Which religion overview is this?
 A: Buddhism
 Choices: Judaism ; Islam
 
 Type: short
-Q: Which religions overview fits this description: Founded by Guru Nanak, one God, equality, service, Guru Granth Sahib.
+Q: Founded by Guru Nanak, one God, equality, service, Guru Granth Sahib. Which religion overview is this?
 A: Sikhism
 Choices: Zoroastrianism ; Samaritanism
 
 Type: short
-Q: Which religions overview fits this description: Ahimsa (non-violence) to all living beings, liberation of the soul.
+Q: Ahimsa (non-violence) to all living beings, liberation of the soul. Which religion overview is this?
 A: Jainism
 Choices: Mormonism (LDS) ; Judaism
 
 Type: short
-Q: Which religions overview fits this description: Harmony with the Tao, simplicity, yin and yang.
+Q: Harmony with the Tao, simplicity, yin and yang. Which religion overview is this?
 A: Taoism (Daoism)
 Choices: Bahá'í Faith ; Rastafari
 
 Type: short
-Q: Which religions overview fits this description: Moral and social philosophy, family, ritual and virtue.
+Q: Moral and social philosophy, family, ritual and virtue. Which religion overview is this?
 A: Confucianism
 Choices: Hinduism ; Unaffiliated / Atheism / Agnosticism
 
 Type: short
-Q: Which religions overview fits this description: Worship of kami (spirits) in nature, shrines and purity.
+Q: Worship of kami (spirits) in nature, shrines and purity. Which religion overview is this?
 A: Shinto
 Choices: Druze ; Samaritanism
 
 Type: short
-Q: Which religions overview fits this description: Founded by Zoroaster, good (Ahura Mazda) vs evil, influenced Abrahamic ideas of heaven, hell and judgement.
+Q: Founded by Zoroaster, good (Ahura Mazda) vs evil, influenced Abrahamic ideas of heaven, hell and judgement. Which religion overview is this?
 A: Zoroastrianism
 Choices: Indigenous spiritualities ; Hinduism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Buddhism, Sikhism, Jainism, Taoism (Daoism)).
 Model: Buddhism: Four Noble Truths and Eightfold Path to end suffering and reach nirvana. Sikhism: Founded by Guru Nanak, one God, equality, service, Guru Granth Sahib. Jainism: Ahimsa (non-violence) to all living beings, liberation of the soul.
+
+Type: explain
+Q: Compare Buddhism and Sikhism. What is each one, and what is the key difference between them?
+Model: Buddhism: Four Noble Truths and Eightfold Path to end suffering and reach nirvana. Sikhism: Founded by Guru Nanak, one God, equality, service, Guru Granth Sahib.
+
+Type: explain
+Q: Compare Jainism and Taoism (Daoism). What is each one, and what is the key difference between them?
+Model: Jainism: Ahimsa (non-violence) to all living beings, liberation of the soul. Taoism (Daoism): Harmony with the Tao, simplicity, yin and yang.

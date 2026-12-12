@@ -98,3 +98,11 @@ Why: Aswan sits on a river and in or beside a desert, at about 24.1°N, 32.9°E.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cairo, Alexandria, Luxor, Aswan).
 Model: Where is Cairo, and what is it best known for? Egypt. The Nile capital beside the Giza pyramids and Sphinx. Where is Alexandria, and what is it best known for? Egypt. A Mediterranean port founded by Alexander the Great, once home to a famous lighthouse and library. Where is Luxor, and what is it best known for? Egypt. The Valley of the Kings and Karnak Temple on the Nile.
+
+Type: explain
+Q: Compare Cairo and Alexandria. What is each one, and what is the key difference between them?
+Model: Where is Cairo, and what is it best known for? Egypt. The Nile capital beside the Giza pyramids and Sphinx. Where is Alexandria, and what is it best known for? Egypt. A Mediterranean port founded by Alexander the Great, once home to a famous lighthouse and library.
+
+Type: explain
+Q: Compare Luxor and Aswan. What is each one, and what is the key difference between them?
+Model: Where is Luxor, and what is it best known for? Egypt. The Valley of the Kings and Karnak Temple on the Nile. Where is Aswan, and what is it best known for? Egypt. A Nile city near the High Dam and Abu Simbel.

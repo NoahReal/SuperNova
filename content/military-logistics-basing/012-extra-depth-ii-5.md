@@ -117,3 +117,11 @@ Why: Survive. Concentrate.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arctic bases, Alert, Host nation, SOFA).
 Model: Why does Canada invest in northern infrastructure? Sovereignty and surveillance. What is CFS Alert? The northernmost permanently inhabited place, a Canadian station. What is host-nation support? The local government provides facilities and services.
+
+Type: explain
+Q: Compare Arctic bases and Alert. What is each one, and what is the key difference between them?
+Model: Why does Canada invest in northern infrastructure? Sovereignty and surveillance. What is CFS Alert? The northernmost permanently inhabited place, a Canadian station.
+
+Type: explain
+Q: Compare Host nation and SOFA. What is each one, and what is the key difference between them?
+Model: What is host-nation support? The local government provides facilities and services. What is a SOFA? A status of forces agreement defining legal status of troops.

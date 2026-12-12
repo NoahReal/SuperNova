@@ -31,40 +31,48 @@ Deforestation: Loss of forests, especially the Amazon.
 ## Questions
 
 Type: short
-Q: Which environment fits this description: Banned ozone-destroying CFCs, most successful environmental treaty, signed in Montreal.
+Q: Banned ozone-destroying CFCs, most successful environmental treaty, signed in Montreal. Which environment is this?
 A: Montreal Protocol (1987)
 Choices: Air pollution ; Sustainability
 
 Type: short
-Q: Which environment fits this description: Shields Earth from UV, the "ozone hole" over Antarctica is slowly healing.
+Q: Shields Earth from UV, the "ozone hole" over Antarctica is slowly healing. Which environment is this?
 A: Ozone layer
 Choices: Ocean acidification ; Nuclear power
 
 Type: short
-Q: Which environment fits this description: Solar, wind, hydro, geothermal, tidal, Canada gets about 60% of its electricity from hydro.
+Q: Solar, wind, hydro, geothermal, tidal, Canada gets about 60% of its electricity from hydro. Which environment is this?
 A: Renewable energy
 Choices: Deforestation ; Ozone layer
 
 Type: short
-Q: Which environment fits this description: Coal, oil and natural gas, Alberta's oil sands are among the largest reserves.
+Q: Coal, oil and natural gas, Alberta's oil sands are among the largest reserves. Which environment is this?
 A: Fossil fuels
 Choices: Deforestation ; Coral bleaching
 
 Type: short
-Q: Which environment fits this description: Low-carbon power, Ontario's CANDU reactors.
+Q: Low-carbon power, Ontario's CANDU reactors. Which environment is this?
 A: Nuclear power
 Choices: Ozone layer ; Paris Agreement (2015)
 
 Type: short
-Q: Which environment fits this description: Taxing emissions to cut them, Canada dropped its consumer carbon tax in 2025.
+Q: Taxing emissions to cut them, Canada dropped its consumer carbon tax in 2025. Which environment is this?
 A: Carbon pricing
 Choices: Plastic pollution ; Renewable energy
 
 Type: short
-Q: Which environment fits this description: Loss of forests, especially the Amazon.
+Q: Loss of forests, especially the Amazon. Which environment is this?
 A: Deforestation
 Choices: Wildfires ; Sustainability
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Montreal Protocol (1987), Ozone layer, Renewable energy, Fossil fuels).
 Model: Montreal Protocol (1987): Banned ozone-destroying CFCs, most successful environmental treaty, signed in Montreal. Ozone layer: Shields Earth from UV, the "ozone hole" over Antarctica is slowly healing. Renewable energy: Solar, wind, hydro, geothermal, tidal, Canada gets about 60% of its electricity from hydro.
+
+Type: explain
+Q: Compare Montreal Protocol (1987) and Ozone layer. What is each one, and what is the key difference between them?
+Model: Montreal Protocol (1987): Banned ozone-destroying CFCs, most successful environmental treaty, signed in Montreal. Ozone layer: Shields Earth from UV, the "ozone hole" over Antarctica is slowly healing.
+
+Type: explain
+Q: Compare Renewable energy and Fossil fuels. What is each one, and what is the key difference between them?
+Model: Renewable energy: Solar, wind, hydro, geothermal, tidal, Canada gets about 60% of its electricity from hydro. Fossil fuels: Coal, oil and natural gas, Alberta's oil sands are among the largest reserves.

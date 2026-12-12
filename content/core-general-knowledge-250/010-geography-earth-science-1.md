@@ -73,3 +73,11 @@ Choices: Earth is divided into 24 main time zones roughly 15° of longitude apar
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Seven continents, Five oceans, Largest ocean and continent, Equator vs. Prime Meridian).
 Model: Explain: Seven continents. Asia, Africa, North America, South America, Antarctica, Europe, and Australia. Explain: Five oceans. Pacific, Atlantic, Indian, Southern, and Arctic. Explain: Largest ocean and continent. The Pacific is the largest ocean, Asia is the largest continent by both area and population.
+
+Type: explain
+Q: Compare Seven continents and Five oceans. What is each one, and what is the key difference between them?
+Model: Explain: Seven continents. Asia, Africa, North America, South America, Antarctica, Europe, and Australia. Explain: Five oceans. Pacific, Atlantic, Indian, Southern, and Arctic.
+
+Type: explain
+Q: Compare Largest ocean and continent and Equator vs. Prime Meridian. What is each one, and what is the key difference between them?
+Model: Explain: Largest ocean and continent. The Pacific is the largest ocean, Asia is the largest continent by both area and population. Explain: Equator vs. Prime Meridian. The Equator runs east–west at 0° latitude, the Prime Meridian runs north–south through Greenwich at 0° longitude.

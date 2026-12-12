@@ -33,45 +33,53 @@ Demetrious Johnson: "Mighty Mouse.".
 ## Questions
 
 Type: short
-Q: Which fighter fits this description: Rose from homelessness to champion.
+Q: Rose from homelessness to champion. Which fighter is this?
 A: Francis Ngannou
 Choices: Teddy Riner ; Demetrious Johnson
 
 Type: short
-Q: Which fighter fits this description: "The Last Emperor."
+Q: "The Last Emperor." Which fighter is this?
 A: Fedor Emelianenko
 Choices: Naoya Inoue ; Ronda Rousey
 
 Type: short
-Q: Which fighter fits this description: Launched modern MMA.
+Q: Launched modern MMA. Which fighter is this?
 A: Royce Gracie
 Choices: Chuck Liddell ; Zhang Weili
 
 Type: short
-Q: Which fighter fits this description: Brought women's MMA into the mainstream.
+Q: Brought women's MMA into the mainstream. Which fighter is this?
 A: Ronda Rousey
 Choices: Teddy Riner ; Islam Makhachev
 
 Type: short
-Q: Which fighter fits this description: Greatest women's MMA fighter.
+Q: Greatest women's MMA fighter. Which fighter is this?
 A: Amanda Nunes
 Choices: Zhang Weili ; Daniel Cormier
 
 Type: short
-Q: Which fighter fits this description: "Bullet."
+Q: "Bullet." Which fighter is this?
 A: Valentina Shevchenko
 Choices: Canelo Álvarez ; Anthony Joshua
 
 Type: short
-Q: Which fighter fits this description: China's MMA star.
+Q: China's MMA star. Which fighter is this?
 A: Zhang Weili
 Choices: Amanda Nunes ; Royce Gracie
 
 Type: short
-Q: Which fighter fits this description: "Mighty Mouse."
+Q: "Mighty Mouse." Which fighter is this?
 A: Demetrious Johnson
 Choices: Valentina Shevchenko ; Islam Makhachev
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Francis Ngannou, Fedor Emelianenko, Royce Gracie, Ronda Rousey).
 Model: Francis Ngannou: Rose from homelessness to champion. Fedor Emelianenko: "The Last Emperor.". Royce Gracie: Launched modern MMA.
+
+Type: explain
+Q: Compare Francis Ngannou and Fedor Emelianenko. What is each one, and what is the key difference between them?
+Model: Francis Ngannou: Rose from homelessness to champion. Fedor Emelianenko: "The Last Emperor.".
+
+Type: explain
+Q: Compare Royce Gracie and Ronda Rousey. What is each one, and what is the key difference between them?
+Model: Royce Gracie: Launched modern MMA. Ronda Rousey: Brought women's MMA into the mainstream.

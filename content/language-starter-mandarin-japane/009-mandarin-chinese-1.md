@@ -81,3 +81,11 @@ Why: Required when counting. Each noun prefers certain ones.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mandarin tones, Hanzi characters, Simplified vs traditional, Word order Mandarin).
 Model: How many tones does Mandarin have and why do they matter? Four, plus a neutral tone, pitch changes the meaning of a syllable. What are Chinese characters? Written symbols representing morphemes, often combining a meaning part and a sound part. What is the difference between simplified and traditional characters? Simplified characters have fewer strokes and are used in mainland China, traditional are used in Taiwan and Hong Kong.
+
+Type: explain
+Q: Compare Mandarin tones and Hanzi characters. What is each one, and what is the key difference between them?
+Model: How many tones does Mandarin have and why do they matter? Four, plus a neutral tone, pitch changes the meaning of a syllable. What are Chinese characters? Written symbols representing morphemes, often combining a meaning part and a sound part.
+
+Type: explain
+Q: Compare Simplified vs traditional and Word order Mandarin. What is each one, and what is the key difference between them?
+Model: What is the difference between simplified and traditional characters? Simplified characters have fewer strokes and are used in mainland China, traditional are used in Taiwan and Hong Kong. What is basic Mandarin word order? Subject, verb, object, like English.

@@ -111,3 +111,11 @@ Why: They are valid because the conclusion must follow if the premises are true.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Some overlap, Contrapositive, Ordering deduction, Hidden contradiction).
 Model: Some doctors are runners. All runners are healthy. Must some doctors be healthy? Yes. If a number is a multiple of 6, it is even. Which is equivalent: if a number is not even, then ... ? It is not a multiple of 6. Ann is taller than Ben. Ben is taller than Cara. Who is shortest? Cara.
+
+Type: explain
+Q: Compare Some overlap and Contrapositive. What is each one, and what is the key difference between them?
+Model: Some doctors are runners. All runners are healthy. Must some doctors be healthy? Yes. If a number is a multiple of 6, it is even. Which is equivalent: if a number is not even, then ... ? It is not a multiple of 6.
+
+Type: explain
+Q: Compare Ordering deduction and Hidden contradiction. What is each one, and what is the key difference between them?
+Model: Ann is taller than Ben. Ben is taller than Cara. Who is shortest? Cara. All birds can fly. Penguins are birds. Penguins cannot fly. What does this show? The first statement is false.

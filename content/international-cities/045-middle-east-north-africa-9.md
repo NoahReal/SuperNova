@@ -78,3 +78,7 @@ Why: Baku sits on a coast, as a national capital and with a historic old town, a
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Aleppo, Sana'a, Baku).
 Model: Where is Aleppo, and what is it best known for? Syria. A citadel city and an ancient trading hub. Where is Sana'a, and what is it best known for? Yemen. Multi-storey mud-brick towers in the highlands. Where is Baku, and what is it best known for? Azerbaijan. A Caspian port with the Flame Towers and an old walled city.
+
+Type: explain
+Q: Compare Aleppo and Sana'a. What is each one, and what is the key difference between them?
+Model: Where is Aleppo, and what is it best known for? Syria. A citadel city and an ancient trading hub. Where is Sana'a, and what is it best known for? Yemen. Multi-storey mud-brick towers in the highlands.

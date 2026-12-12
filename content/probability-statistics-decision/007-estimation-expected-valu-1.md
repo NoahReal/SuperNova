@@ -94,3 +94,11 @@ Why: The median is the middle value, the mean is the arithmetic average. The mea
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Expected value, Fermi estimation, Law of large numbers, Kelly criterion).
 Model: How do you compute expected value? Multiply each outcome by its probability and sum. How does Fermi estimation work? Break a question into factors you can roughly estimate and multiply them, errors tend to cancel. Why does the average of many trials converge to the expected value? Random fluctuations average out as sample size grows.
+
+Type: explain
+Q: Compare Expected value and Fermi estimation. What is each one, and what is the key difference between them?
+Model: How do you compute expected value? Multiply each outcome by its probability and sum. How does Fermi estimation work? Break a question into factors you can roughly estimate and multiply them, errors tend to cancel.
+
+Type: explain
+Q: Compare Law of large numbers and Kelly criterion. What is each one, and what is the key difference between them?
+Model: Why does the average of many trials converge to the expected value? Random fluctuations average out as sample size grows. How much should you bet when you have an edge? Bet the fraction of bankroll equal to edge divided by odds, maximising long-run growth.

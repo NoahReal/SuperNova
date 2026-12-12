@@ -116,3 +116,11 @@ Why: Climate gives year-round tourism. Hurricanes and debt threaten stability.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Atlantic Canada, Prince Edward Island (deep dive), Bay of Fundy (deep dive), Canada's Prairies).
 Model: What provinces make up Atlantic Canada? Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador. What is PEI known for? Canada's smallest province, famous for potatoes, Confederation history and Anne of Green Gables. What is special about the Bay of Fundy? It has the world's highest tides, up to about 16 metres.
+
+Type: explain
+Q: Compare Atlantic Canada and Prince Edward Island (deep dive). What is each one, and what is the key difference between them?
+Model: What provinces make up Atlantic Canada? Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador. What is PEI known for? Canada's smallest province, famous for potatoes, Confederation history and Anne of Green Gables.
+
+Type: explain
+Q: Compare Bay of Fundy (deep dive) and Canada's Prairies. What is each one, and what is the key difference between them?
+Model: What is special about the Bay of Fundy? It has the world's highest tides, up to about 16 metres. What drives the Prairie economy? Wheat, canola, oil and gas in Alberta, Saskatchewan and Manitoba.

@@ -117,3 +117,11 @@ Why: Cycles. Fixed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Port Vancouver, Churchill, Black Sea grain, Fertilizer supply).
 Model: Why is Vancouver key for grain? It exports prairie grain to Asia. What is the Port of Churchill? A Hudson Bay port used for grain. Why is Black Sea grain important? Ukraine and Russia export much of the world's wheat.
+
+Type: explain
+Q: Compare Port Vancouver and Churchill. What is each one, and what is the key difference between them?
+Model: Why is Vancouver key for grain? It exports prairie grain to Asia. What is the Port of Churchill? A Hudson Bay port used for grain.
+
+Type: explain
+Q: Compare Black Sea grain and Fertilizer supply. What is each one, and what is the key difference between them?
+Model: Why is Black Sea grain important? Ukraine and Russia export much of the world's wheat. What drives fertilizer prices? Natural gas and trade disruptions.

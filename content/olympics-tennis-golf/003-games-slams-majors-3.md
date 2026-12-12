@@ -105,3 +105,11 @@ Why: Matchplay formats create drama. Players are paid nothing.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Golf majors, The Masters, St Andrews, Golf scoring).
 Model: What are golf's four men's majors? The Masters, PGA Championship, US Open and the Open Championship. What defines The Masters? Held at Augusta National each April, with the green jacket for the winner. Why is St Andrews important? The home of golf, with the Old Course dating to the 15th century.
+
+Type: explain
+Q: Compare Golf majors and The Masters. What is each one, and what is the key difference between them?
+Model: What are golf's four men's majors? The Masters, PGA Championship, US Open and the Open Championship. What defines The Masters? Held at Augusta National each April, with the green jacket for the winner.
+
+Type: explain
+Q: Compare St Andrews and Golf scoring. What is each one, and what is the key difference between them?
+Model: Why is St Andrews important? The home of golf, with the Old Course dating to the 15th century. What do birdie, eagle and par mean? One under par, two under par and the standard strokes for a hole.

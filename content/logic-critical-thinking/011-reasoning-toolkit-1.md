@@ -94,3 +94,11 @@ Why: Fewer assumptions mean fewer chances to be wrong. Simple is not always true
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Truth tables, Conditional logic, De Morgan's laws (deep dive), Syllogism (deep dive)).
 Model: What does a truth table show? The truth value of a compound statement for all combinations of inputs. When is if P then Q false? Only when P is true and Q is false. What do De Morgan's laws say? Not (A and B) equals (not A) or (not B), and similarly for or.
+
+Type: explain
+Q: Compare Truth tables and Conditional logic. What is each one, and what is the key difference between them?
+Model: What does a truth table show? The truth value of a compound statement for all combinations of inputs. When is if P then Q false? Only when P is true and Q is false.
+
+Type: explain
+Q: Compare De Morgan's laws (deep dive) and Syllogism (deep dive). What is each one, and what is the key difference between them?
+Model: What do De Morgan's laws say? Not (A and B) equals (not A) or (not B), and similarly for or. What is a syllogism? A deduction from two premises, such as all men are mortal, Socrates is a man, so Socrates is mortal.

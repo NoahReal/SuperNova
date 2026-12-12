@@ -118,3 +118,11 @@ Why: A price rise in one raises demand for the other. Calling complements substi
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Scarcity, Opportunity cost, Marginal analysis, Demand).
 Model: What is scarcity? Limited resources against unlimited wants. What is opportunity cost? The value of the next best alternative given up. What is marginal thinking? Comparing the extra benefit and extra cost of one more unit.
+
+Type: explain
+Q: Compare Scarcity and Opportunity cost. What is each one, and what is the key difference between them?
+Model: What is scarcity? Limited resources against unlimited wants. What is opportunity cost? The value of the next best alternative given up.
+
+Type: explain
+Q: Compare Marginal analysis and Demand. What is each one, and what is the key difference between them?
+Model: What is marginal thinking? Comparing the extra benefit and extra cost of one more unit. What does the law of demand say? Quantity demanded falls as price rises, other things equal.

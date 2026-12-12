@@ -117,3 +117,11 @@ Why: Each extra unit is made as long as it adds more revenue than cost. It assum
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Elasticity and revenue, Determinants of elasticity, Producer surplus, Price ceiling).
 Model: If demand is elastic and a firm raises price, what happens to revenue? Revenue falls, because the quantity lost outweighs the higher price. What makes demand more elastic? Many close substitutes, luxury status, a large share of income and a long time horizon. What is producer surplus? The difference between the price sellers receive and their minimum acceptable price.
+
+Type: explain
+Q: Compare Elasticity and revenue and Determinants of elasticity. What is each one, and what is the key difference between them?
+Model: If demand is elastic and a firm raises price, what happens to revenue? Revenue falls, because the quantity lost outweighs the higher price. What makes demand more elastic? Many close substitutes, luxury status, a large share of income and a long time horizon.
+
+Type: explain
+Q: Compare Producer surplus and Price ceiling. What is each one, and what is the key difference between them?
+Model: What is producer surplus? The difference between the price sellers receive and their minimum acceptable price. What does a binding price ceiling cause? A shortage, because quantity demanded exceeds quantity supplied.

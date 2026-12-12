@@ -105,3 +105,11 @@ Why: It explains adaptation. Crediting Lamarck.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Flight, Penicillin, Vaccination, Germ theory).
 Model: Who made the first powered airplane flight? The Wright brothers, in 1903. Who discovered penicillin? Alexander Fleming, in 1928. Who developed the first smallpox vaccine? Edward Jenner.
+
+Type: explain
+Q: Compare Flight and Penicillin. What is each one, and what is the key difference between them?
+Model: Who made the first powered airplane flight? The Wright brothers, in 1903. Who discovered penicillin? Alexander Fleming, in 1928.
+
+Type: explain
+Q: Compare Vaccination and Germ theory. What is each one, and what is the key difference between them?
+Model: Who developed the first smallpox vaccine? Edward Jenner. Who is associated with germ theory? Louis Pasteur and Robert Koch.

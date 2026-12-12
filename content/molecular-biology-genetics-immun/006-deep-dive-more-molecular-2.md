@@ -105,3 +105,11 @@ Why: Cause mad cow disease. No nucleic acid.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Autoimmune disease, Antibiotic resistance, Stem cells, Gene expression).
 Model: What is an autoimmune disease? The immune system attacks the body's own tissues. Why does antibiotic resistance arise? Resistant bacteria survive treatment and multiply. What makes stem cells special? They can self-renew and differentiate.
+
+Type: explain
+Q: Compare Autoimmune disease and Antibiotic resistance. What is each one, and what is the key difference between them?
+Model: What is an autoimmune disease? The immune system attacks the body's own tissues. Why does antibiotic resistance arise? Resistant bacteria survive treatment and multiply.
+
+Type: explain
+Q: Compare Stem cells and Gene expression. What is each one, and what is the key difference between them?
+Model: What makes stem cells special? They can self-renew and differentiate. What controls whether a gene is expressed? Regulatory proteins binding promoters and enhancers.

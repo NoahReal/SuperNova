@@ -61,3 +61,11 @@ Choices: Circumference = 2πr = πd, Area = πr². ; Know common equivalents (1/
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sampling bias, Survivorship bias (core), Margin of error, Exponential vs. linear growth).
 Model: Explain: Sampling bias. If your sample isn't representative of the population, your conclusions will be skewed regardless of sample size. Explain: Survivorship bias. Drawing conclusions only from "winners" or survivors while overlooking failures that dropped out of view. Explain: Margin of error. Surveys are estimates with uncertainty, a small sample or non-random poll can be far wider off than advertised.
+
+Type: explain
+Q: Compare Sampling bias and Survivorship bias (core). What is each one, and what is the key difference between them?
+Model: Explain: Sampling bias. If your sample isn't representative of the population, your conclusions will be skewed regardless of sample size. Explain: Survivorship bias. Drawing conclusions only from "winners" or survivors while overlooking failures that dropped out of view.
+
+Type: explain
+Q: Compare Margin of error and Exponential vs. linear growth. What is each one, and what is the key difference between them?
+Model: Explain: Margin of error. Surveys are estimates with uncertainty, a small sample or non-random poll can be far wider off than advertised. Explain: Exponential vs. linear growth. Linear adds a constant amount per step, exponential multiplies by a constant factor and explodes rapidly.

@@ -82,3 +82,11 @@ Why: Food is a necessity, and exporters may impose export bans. Price spikes hur
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Futures markets, Contango and backwardation, Copper as indicator, Critical minerals concentration).
 Model: Why do futures exist for crops and metals? They let producers and users lock in prices and shift risk to speculators. What do futures curve shapes signal? Contango means future prices exceed spot, indicating storage and ample supply, backwardation signals scarcity. Why is copper called Dr. Copper? It is used in construction, electronics and wiring so demand tracks economic activity.
+
+Type: explain
+Q: Compare Futures markets and Contango and backwardation. What is each one, and what is the key difference between them?
+Model: Why do futures exist for crops and metals? They let producers and users lock in prices and shift risk to speculators. What do futures curve shapes signal? Contango means future prices exceed spot, indicating storage and ample supply, backwardation signals scarcity.
+
+Type: explain
+Q: Compare Copper as indicator and Critical minerals concentration. What is each one, and what is the key difference between them?
+Model: Why is copper called Dr. Copper? It is used in construction, electronics and wiring so demand tracks economic activity. Why do rare earths and lithium create geopolitical risk? Processing is concentrated in a few countries, so supply can be restricted.

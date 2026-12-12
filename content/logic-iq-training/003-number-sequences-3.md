@@ -103,3 +103,11 @@ Why: A constant ratio means each term is the previous times the same factor. Che
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Halving, Doubling gaps, Letter jump, Reverse letters).
 Model: What comes next: 64, 32, 16, 8, ? 4. What comes next: 2, 3, 5, 9, 17, ? 33. What letter comes next: A, C, E, G, ? I.
+
+Type: explain
+Q: Compare Halving and Doubling gaps. What is each one, and what is the key difference between them?
+Model: What comes next: 64, 32, 16, 8, ? 4. What comes next: 2, 3, 5, 9, 17, ? 33.
+
+Type: explain
+Q: Compare Letter jump and Reverse letters. What is each one, and what is the key difference between them?
+Model: What letter comes next: A, C, E, G, ? I. What letter comes next: Z, X, V, T, ? R.

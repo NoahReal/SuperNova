@@ -119,3 +119,11 @@ Why: Prevention targets the route. Believing cold weather alone causes illness.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Depression, Help seeking, Substance use, Tobacco).
 Model: What are signs of depression? Persistent low mood, loss of interest, and changes in sleep or appetite. Who can help with a mental health concern? A doctor, counsellor, helpline or trusted person. Why is alcohol risky? It affects judgement, harms organs and can cause dependence.
+
+Type: explain
+Q: Compare Depression and Help seeking. What is each one, and what is the key difference between them?
+Model: What are signs of depression? Persistent low mood, loss of interest, and changes in sleep or appetite. Who can help with a mental health concern? A doctor, counsellor, helpline or trusted person.
+
+Type: explain
+Q: Compare Substance use and Tobacco. What is each one, and what is the key difference between them?
+Model: Why is alcohol risky? It affects judgement, harms organs and can cause dependence. What is the main harm of smoking? It causes cancer, heart disease and lung disease.

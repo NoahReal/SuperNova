@@ -81,3 +81,11 @@ Why: Oral origin. Christian and pagan elements.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mahabharata, Arabian Nights, Dante's Inferno, The Tale of Genji).
 Model: What is the Mahabharata? A vast Indian epic about a dynastic war, containing the Bhagavad Gita. What is the frame of One Thousand and One Nights? Scheherazade tells stories to delay her execution. How is Dante's Inferno structured? Nine circles of Hell, with sinners placed by sin.
+
+Type: explain
+Q: Compare Mahabharata and Arabian Nights. What is each one, and what is the key difference between them?
+Model: What is the Mahabharata? A vast Indian epic about a dynastic war, containing the Bhagavad Gita. What is the frame of One Thousand and One Nights? Scheherazade tells stories to delay her execution.
+
+Type: explain
+Q: Compare Dante's Inferno and The Tale of Genji. What is each one, and what is the key difference between them?
+Model: How is Dante's Inferno structured? Nine circles of Hell, with sinners placed by sin. Why is The Tale of Genji important? Often called the first novel, written by Murasaki Shikibu in Heian Japan.

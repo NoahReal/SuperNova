@@ -117,3 +117,11 @@ Why: Oil money and low taxes attracted firms. Grid reliability and weather risk 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Hurricane belt, Tornado Alley (deep dive), Appalachia, Sun Belt).
 Model: Why do hurricanes hit the Gulf and Atlantic coasts? Warm ocean water fuels storms between June and November. Why do tornadoes concentrate in the Great Plains? Warm moist Gulf air collides with cold dry air from Canada. What is Appalachia known for? Coal mining, mountain communities and economic hardship.
+
+Type: explain
+Q: Compare Hurricane belt and Tornado Alley (deep dive). What is each one, and what is the key difference between them?
+Model: Why do hurricanes hit the Gulf and Atlantic coasts? Warm ocean water fuels storms between June and November. Why do tornadoes concentrate in the Great Plains? Warm moist Gulf air collides with cold dry air from Canada.
+
+Type: explain
+Q: Compare Appalachia and Sun Belt. What is each one, and what is the key difference between them?
+Model: What is Appalachia known for? Coal mining, mountain communities and economic hardship. What is the Sun Belt? The warm southern and western US, which has grown quickly since the 1950s.

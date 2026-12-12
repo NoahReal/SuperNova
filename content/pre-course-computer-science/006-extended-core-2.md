@@ -119,3 +119,11 @@ Why: It prevents mistakes. Calling it a variable.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Compiler, Interpreter, Debugging, Syntax error).
 Model: What does a compiler do? Translates source code into machine code before running. What does an interpreter do? Runs code line by line. What is debugging? Finding and fixing errors in code.
+
+Type: explain
+Q: Compare Compiler and Interpreter. What is each one, and what is the key difference between them?
+Model: What does a compiler do? Translates source code into machine code before running. What does an interpreter do? Runs code line by line.
+
+Type: explain
+Q: Compare Debugging and Syntax error. What is each one, and what is the key difference between them?
+Model: What is debugging? Finding and fixing errors in code. What is a syntax error? Code that breaks the language's rules.

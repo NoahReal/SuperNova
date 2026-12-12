@@ -93,3 +93,11 @@ Why: The bishop eyes the center. Weakens squares if the bishop is traded.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Knight outposts, Bishop pair, Open files, Tempo).
 Model: What is a knight outpost? A square in enemy territory that cannot be attacked by pawns, ideal for a knight. Why is the bishop pair an advantage? Two bishops cover both colors and are strong in open positions. Why put rooks on open files? Rooks gain power on files without pawns and can invade the seventh rank.
+
+Type: explain
+Q: Compare Knight outposts and Bishop pair. What is each one, and what is the key difference between them?
+Model: What is a knight outpost? A square in enemy territory that cannot be attacked by pawns, ideal for a knight. Why is the bishop pair an advantage? Two bishops cover both colors and are strong in open positions.
+
+Type: explain
+Q: Compare Open files and Tempo. What is each one, and what is the key difference between them?
+Model: Why put rooks on open files? Rooks gain power on files without pawns and can invade the seventh rank. What is a tempo in chess? One move of development or time, gaining tempo means forcing the opponent to waste moves.

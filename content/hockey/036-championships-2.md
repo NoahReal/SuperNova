@@ -74,7 +74,7 @@ A: Montreal Canadiens
 Choices: Stanley Cup (NHL) 1993-94 ; Soviet Union
 
 Type: short
-Q: Which championship fits this description: Montreal's record five straight
+Q: Montreal's record five straight. Which championship is this?
 A: Stanley Cup (NHL) 1959-60
 Choices: Finland ; Olympic hockey (women) 2014
 
@@ -91,3 +91,16 @@ Choices: Olympic hockey (men) 2010 ; World Junior Championship (U20) 2025
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 1952-53, Stanley Cup (NHL) 1953-54, Stanley Cup (NHL) 1954-55, Stanley Cup (NHL) 1955-56).
 Model: Who was the winner of Stanley Cup (NHL) 1952-53? Montreal Canadiens. Who was the winner of Stanley Cup (NHL) 1953-54? Detroit Red Wings. Who was the winner of Stanley Cup (NHL) 1954-55? Detroit Red Wings.
+
+Type: explain
+Q: Compare Stanley Cup (NHL) 1952-53 and Stanley Cup (NHL) 1953-54. What is each one, and what is the key difference between them?
+Model: Who was the winner of Stanley Cup (NHL) 1952-53? Montreal Canadiens. Who was the winner of Stanley Cup (NHL) 1953-54? Detroit Red Wings.
+
+Type: explain
+Q: Compare Stanley Cup (NHL) 1954-55 and Stanley Cup (NHL) 1955-56. What is each one, and what is the key difference between them?
+Model: Who was the winner of Stanley Cup (NHL) 1954-55? Detroit Red Wings. Who was the winner of Stanley Cup (NHL) 1955-56? Montreal Canadiens.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Stanley Cup (NHL) 1952-53 ; Stanley Cup (NHL) 1953-54 ; Stanley Cup (NHL) 1954-55 ; Stanley Cup (NHL) 1955-56 ; Stanley Cup (NHL) 1956-57
+Why: Stanley Cup (NHL) 1952-53: 1952. Stanley Cup (NHL) 1953-54: 1953. Stanley Cup (NHL) 1954-55: 1954. Stanley Cup (NHL) 1955-56: 1955. Stanley Cup (NHL) 1956-57: 1956.

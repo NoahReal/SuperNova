@@ -70,3 +70,11 @@ Why: Markets are competitive, so excess returns are hard to keep. Index funds fo
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Compound interest, Rule of 72, Diversification, Index funds and fees).
 Model: Why does money grow faster the longer you invest? Interest earns interest, so growth accelerates exponentially. How do you estimate how long money takes to double? Divide 72 by the annual percentage return. Why do investors spread money across assets? Assets that do not move together reduce portfolio risk without lowering expected return as much.
+
+Type: explain
+Q: Compare Compound interest and Rule of 72. What is each one, and what is the key difference between them?
+Model: Why does money grow faster the longer you invest? Interest earns interest, so growth accelerates exponentially. How do you estimate how long money takes to double? Divide 72 by the annual percentage return.
+
+Type: explain
+Q: Compare Diversification and Index funds and fees. What is each one, and what is the key difference between them?
+Model: Why do investors spread money across assets? Assets that do not move together reduce portfolio risk without lowering expected return as much. Why do low-cost index funds beat most active managers? Fees compound against you, and most managers fail to beat the market after costs.

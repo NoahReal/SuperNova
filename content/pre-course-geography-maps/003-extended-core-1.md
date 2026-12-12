@@ -118,3 +118,11 @@ Why: It exaggerates the size of areas near the poles. Judging country sizes by i
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Latitude, Longitude, Equator, Prime meridian).
 Model: What does latitude measure? Distance north or south of the equator, in degrees. What does longitude measure? Distance east or west of the prime meridian, in degrees. What is the equator? The line at 0 degrees latitude dividing Earth into northern and southern hemispheres.
+
+Type: explain
+Q: Compare Latitude and Longitude. What is each one, and what is the key difference between them?
+Model: What does latitude measure? Distance north or south of the equator, in degrees. What does longitude measure? Distance east or west of the prime meridian, in degrees.
+
+Type: explain
+Q: Compare Equator and Prime meridian. What is each one, and what is the key difference between them?
+Model: What is the equator? The line at 0 degrees latitude dividing Earth into northern and southern hemispheres. Where does the prime meridian run? Through Greenwich, England, at 0 degrees longitude.

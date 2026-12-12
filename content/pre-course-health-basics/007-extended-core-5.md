@@ -119,3 +119,11 @@ Why: Canadian winters limit sun-based supply. Assuming food covers it fully.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sun safety, First aid basics, CPR, Choking).
 Model: How do you reduce skin cancer risk? Limit sun exposure, wear sunscreen and protective clothing. What is the first step in an emergency? Check that the scene is safe, then call for help. What does CPR do? Circulates blood by chest compressions when the heart has stopped.
+
+Type: explain
+Q: Compare Sun safety and First aid basics. What is each one, and what is the key difference between them?
+Model: How do you reduce skin cancer risk? Limit sun exposure, wear sunscreen and protective clothing. What is the first step in an emergency? Check that the scene is safe, then call for help.
+
+Type: explain
+Q: Compare CPR and Choking. What is each one, and what is the key difference between them?
+Model: What does CPR do? Circulates blood by chest compressions when the heart has stopped. What is the response to a choking adult? Encourage coughing, then give back blows and abdominal thrusts.

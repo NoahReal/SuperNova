@@ -117,3 +117,11 @@ Why: Empire fell to Pizarro. Lima.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Amazon rainforest, Brazil, Brasilia, Sao Paulo).
 Model: Which country holds most of the Amazon? Brazil. What language is spoken in Brazil? Portuguese. What is Brasilia? Brazil's planned capital.
+
+Type: explain
+Q: Compare Amazon rainforest and Brazil. What is each one, and what is the key difference between them?
+Model: Which country holds most of the Amazon? Brazil. What language is spoken in Brazil? Portuguese.
+
+Type: explain
+Q: Compare Brasilia and Sao Paulo. What is each one, and what is the key difference between them?
+Model: What is Brasilia? Brazil's planned capital. What is Sao Paulo? Brazil's largest city and economic hub.

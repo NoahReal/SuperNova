@@ -29,35 +29,43 @@ Theodicy: Explaining why God permits evil.
 ## Questions
 
 Type: short
-Q: Which theology term fits this description: Earthly incarnation of a deity, such as Krishna as Vishnu.
+Q: Earthly incarnation of a deity, such as Krishna as Vishnu. Which theology term is this?
 A: Avatar
 Choices: Karma ; Moksha
 
 Type: short
-Q: Which theology term fits this description: Complementary opposing forces.
+Q: Complementary opposing forces. Which theology term is this?
 A: Yin and yang
 Choices: Atheism ; Moksha
 
 Type: short
-Q: Which theology term fits this description: Spirits or divine presences in nature.
+Q: Spirits or divine presences in nature. Which theology term is this?
 A: Kami
 Choices: Atman and Brahman ; Agnosticism
 
 Type: short
-Q: Which theology term fits this description: Beliefs about the end times and final judgement.
+Q: Beliefs about the end times and final judgement. Which theology term is this?
 A: Eschatology
 Choices: Atman and Brahman ; Agnosticism
 
 Type: short
-Q: Which theology term fits this description: Rational defence of a faith.
+Q: Rational defence of a faith. Which theology term is this?
 A: Apologetics
 Choices: Ahimsa ; Original sin
 
 Type: short
-Q: Which theology term fits this description: Explaining why God permits evil.
+Q: Explaining why God permits evil. Which theology term is this?
 A: Theodicy
 Choices: Atman and Brahman ; Incarnation
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Avatar, Yin and yang, Kami, Eschatology).
 Model: Avatar: Earthly incarnation of a deity, such as Krishna as Vishnu. Yin and yang: Complementary opposing forces. Kami: Spirits or divine presences in nature.
+
+Type: explain
+Q: Compare Avatar and Yin and yang. What is each one, and what is the key difference between them?
+Model: Avatar: Earthly incarnation of a deity, such as Krishna as Vishnu. Yin and yang: Complementary opposing forces.
+
+Type: explain
+Q: Compare Kami and Eschatology. What is each one, and what is the key difference between them?
+Model: Kami: Spirits or divine presences in nature. Eschatology: Beliefs about the end times and final judgement.

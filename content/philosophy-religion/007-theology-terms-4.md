@@ -31,40 +31,48 @@ Atman and Brahman: The individual self and ultimate reality.
 ## Questions
 
 Type: short
-Q: Which theology term fits this description: Duty, cosmic order, or the Buddha's teaching.
+Q: Duty, cosmic order, or the Buddha's teaching. Which theology term is this?
 A: Dharma
 Choices: Polytheism ; Samsara
 
 Type: short
-Q: Which theology term fits this description: The cycle of birth, death and rebirth.
+Q: The cycle of birth, death and rebirth. Which theology term is this?
 A: Samsara
 Choices: Resurrection ; Yin and yang
 
 Type: short
-Q: Which theology term fits this description: Liberation from samsara.
+Q: Liberation from samsara. Which theology term is this?
 A: Moksha
 Choices: Apologetics ; Polytheism
 
 Type: short
-Q: Which theology term fits this description: Extinguishing of desire and suffering, end of rebirth.
+Q: Extinguishing of desire and suffering, end of rebirth. Which theology term is this?
 A: Nirvana
 Choices: Eschatology ; Salvation / grace
 
 Type: short
-Q: Which theology term fits this description: Life involves suffering, suffering comes from craving, it can end, the Eightfold Path ends it.
+Q: Life involves suffering, suffering comes from craving, it can end, the Eightfold Path ends it. Which theology term is this?
 A: Four Noble Truths
 Choices: Avatar ; Shabbat
 
 Type: short
-Q: Which theology term fits this description: Non-violence toward all living things.
+Q: Non-violence toward all living things. Which theology term is this?
 A: Ahimsa
 Choices: Yin and yang ; Samsara
 
 Type: short
-Q: Which theology term fits this description: The individual self and ultimate reality.
+Q: The individual self and ultimate reality. Which theology term is this?
 A: Atman and Brahman
 Choices: Trinity ; Pantheism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dharma, Samsara, Moksha, Nirvana).
 Model: Dharma: Duty, cosmic order, or the Buddha's teaching. Samsara: The cycle of birth, death and rebirth. Moksha: Liberation from samsara.
+
+Type: explain
+Q: Compare Dharma and Samsara. What is each one, and what is the key difference between them?
+Model: Dharma: Duty, cosmic order, or the Buddha's teaching. Samsara: The cycle of birth, death and rebirth.
+
+Type: explain
+Q: Compare Moksha and Nirvana. What is each one, and what is the key difference between them?
+Model: Moksha: Liberation from samsara. Nirvana: Extinguishing of desire and suffering, end of rebirth.

@@ -117,3 +117,11 @@ Why: It cuts lifecycle emissions. Hydrogen.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (MRO, Cargo, Chapter 11, Profit margin).
 Model: What does MRO stand for? Maintenance, repair and overhaul. Why is belly cargo useful? It adds revenue using spare capacity on passenger flights. Why do airlines often go bankrupt? High fixed costs, volatility and thin margins.
+
+Type: explain
+Q: Compare MRO and Cargo. What is each one, and what is the key difference between them?
+Model: What does MRO stand for? Maintenance, repair and overhaul. Why is belly cargo useful? It adds revenue using spare capacity on passenger flights.
+
+Type: explain
+Q: Compare Chapter 11 and Profit margin. What is each one, and what is the key difference between them?
+Model: Why do airlines often go bankrupt? High fixed costs, volatility and thin margins. What is a typical airline margin? Low single digits.

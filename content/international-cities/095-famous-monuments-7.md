@@ -309,3 +309,11 @@ Why: A museum in the Winter Palace. It stands in Saint Petersburg, Russia (59.9Â
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Grand Place, Grand Place: what it is, Belfry of Bruges, Belfry of Bruges: what it is).
 Model: In which city would you find Grand Place? Brussels, Belgium. What is Grand Place, and why is it famous? A guild-hall square ranked among Europe's finest. It is in Brussels. In which city would you find Belfry of Bruges? Bruges, Belgium.
+
+Type: explain
+Q: Compare Grand Place and Grand Place: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Grand Place? Brussels, Belgium. What is Grand Place, and why is it famous? A guild-hall square ranked among Europe's finest. It is in Brussels.
+
+Type: explain
+Q: Compare Belfry of Bruges and Belfry of Bruges: what it is. What is each one, and what is the key difference between them?
+Model: In which city would you find Belfry of Bruges? Bruges, Belgium. What is Belfry of Bruges, and why is it famous? A 83-metre medieval bell tower. It is in Bruges.

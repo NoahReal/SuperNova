@@ -105,3 +105,11 @@ Why: They shifted work and commerce. Treating them as only phones.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nixon shock, Container shipping, Computers, Internet).
 Model: What happened in 1971? The US ended dollar convertibility to gold. Why did containers transform trade? Standard boxes cut loading costs and time. How did computing change business? Automated calculation and data handling, raising productivity.
+
+Type: explain
+Q: Compare Nixon shock and Container shipping. What is each one, and what is the key difference between them?
+Model: What happened in 1971? The US ended dollar convertibility to gold. Why did containers transform trade? Standard boxes cut loading costs and time.
+
+Type: explain
+Q: Compare Computers and Internet. What is each one, and what is the key difference between them?
+Model: How did computing change business? Automated calculation and data handling, raising productivity. What did the commercial internet enable? Instant communication and e-commerce.

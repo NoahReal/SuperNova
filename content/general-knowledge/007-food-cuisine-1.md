@@ -30,40 +30,48 @@ Dim sum: Small dishes like dumplings served with tea.
 ## Questions
 
 Type: short
-Q: Which food & cuisine fits this description: Flatbread with tomato and cheese, Margherita named for Queen Margherita (1889).
+Q: Flatbread with tomato and cheese, Margherita named for Queen Margherita (1889). Which food or cuisine is this?
 A: Pizza
 Choices: Montreal smoked meat ; Poutine
 
 Type: short
-Q: Which food & cuisine fits this description: Hundreds of shapes, carbonara, bolognese, lasagna.
+Q: Hundreds of shapes, carbonara, bolognese, lasagna. Which food or cuisine is this?
 A: Pasta
 Choices: Fish and chips ; Maple syrup
 
 Type: short
-Q: Which food & cuisine fits this description: Vinegared rice with fish or vegetables, started as a way to preserve fish.
+Q: Vinegared rice with fish or vegetables, started as a way to preserve fish. Which food or cuisine is this?
 A: Sushi
 Choices: Jollof rice ; Ceviche
 
 Type: short
-Q: Which food & cuisine fits this description: Wheat noodles in broth: shoyu, miso, shio, tonkotsu.
+Q: Wheat noodles in broth: shoyu, miso, shio, tonkotsu. Which food or cuisine is this?
 A: Ramen
 Choices: Tacos ; Ceviche
 
 Type: short
-Q: Which food & cuisine fits this description: Corn tortillas with fillings, al pastor shows Lebanese influence.
+Q: Corn tortillas with fillings, al pastor shows Lebanese influence. Which food or cuisine is this?
 A: Tacos
 Choices: Malpeque oysters ; Croissant
 
 Type: short
-Q: Which food & cuisine fits this description: Spiced sauces, chicken tikka masala popularised in Britain.
+Q: Spiced sauces, chicken tikka masala popularised in Britain. Which food or cuisine is this?
 A: Curry
 Choices: Poutine ; Malpeque oysters
 
 Type: short
-Q: Which food & cuisine fits this description: Small dishes like dumplings served with tea.
+Q: Small dishes like dumplings served with tea. Which food or cuisine is this?
 A: Dim sum
 Choices: Barbecue ; Hamburger
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pizza, Pasta, Sushi, Ramen).
 Model: Pizza: Flatbread with tomato and cheese, Margherita named for Queen Margherita (1889). Pasta: Hundreds of shapes, carbonara, bolognese, lasagna. Sushi: Vinegared rice with fish or vegetables, started as a way to preserve fish.
+
+Type: explain
+Q: Compare Pizza and Pasta. What is each one, and what is the key difference between them?
+Model: Pizza: Flatbread with tomato and cheese, Margherita named for Queen Margherita (1889). Pasta: Hundreds of shapes, carbonara, bolognese, lasagna.
+
+Type: explain
+Q: Compare Sushi and Ramen. What is each one, and what is the key difference between them?
+Model: Sushi: Vinegared rice with fish or vegetables, started as a way to preserve fish. Ramen: Wheat noodles in broth: shoyu, miso, shio, tonkotsu.

@@ -94,3 +94,11 @@ Why: Current splits in parallel. One failure breaks series.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Stress and strain, Fatigue failure, Thermodynamic efficiency, Torque and power).
 Model: What do stress and strain describe? Stress is force per area, strain is relative deformation. What is fatigue failure? Cracks grow from repeated loading below ultimate strength. Why is no heat engine perfectly efficient? The second law means some heat must be rejected.
+
+Type: explain
+Q: Compare Stress and strain and Fatigue failure. What is each one, and what is the key difference between them?
+Model: What do stress and strain describe? Stress is force per area, strain is relative deformation. What is fatigue failure? Cracks grow from repeated loading below ultimate strength.
+
+Type: explain
+Q: Compare Thermodynamic efficiency and Torque and power. What is each one, and what is the key difference between them?
+Model: Why is no heat engine perfectly efficient? The second law means some heat must be rejected. How are torque and power related? Power equals torque times rotational speed.

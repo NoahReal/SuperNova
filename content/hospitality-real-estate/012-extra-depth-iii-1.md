@@ -70,3 +70,11 @@ Why: High values favour renting. Saying mortgage rate.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (GOP, Break-even occupancy, Absorption rate, Price to rent).
 Model: What is gross operating profit in hotels? Revenue minus departmental and undistributed operating expenses before fixed charges. What is break-even occupancy in a hotel? The occupancy at which revenue covers costs. What is the absorption rate in real estate? The pace at which available units are sold or leased.
+
+Type: explain
+Q: Compare GOP and Break-even occupancy. What is each one, and what is the key difference between them?
+Model: What is gross operating profit in hotels? Revenue minus departmental and undistributed operating expenses before fixed charges. What is break-even occupancy in a hotel? The occupancy at which revenue covers costs.
+
+Type: explain
+Q: Compare Absorption rate and Price to rent. What is each one, and what is the key difference between them?
+Model: What is the absorption rate in real estate? The pace at which available units are sold or leased. What does the price-to-rent ratio compare? Purchase price against annual rent for similar homes.

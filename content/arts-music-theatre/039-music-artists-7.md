@@ -33,45 +33,53 @@ Lady Gaga: "Poker Face"; also an Oscar-winning songwriter.
 ## Questions
 
 Type: short
-Q: Which music artist fits this description: Best-selling rapper, "Lose Yourself."
+Q: Best-selling rapper, "Lose Yourself." Which music artist is this?
 A: Eminem
 Choices: Beyoncé ; Madonna
 
 Type: short
-Q: Which music artist fits this description: Alternative rock
+Q: Alternative rock. Which music artist is this?
 A: Radiohead
 Choices: Rihanna ; Jimi Hendrix
 
 Type: short
-Q: Which music artist fits this description: "Wonderwall", reunion tour 2025.
+Q: "Wonderwall", reunion tour 2025. Which music artist is this?
 A: Oasis
 Choices: Billie Holiday ; Stan Rogers
 
 Type: short
-Q: Which music artist fits this description: Among the highest-grossing touring acts.
+Q: Among the highest-grossing touring acts. Which music artist is this?
 A: Coldplay
 Choices: Whitney Houston ; Chuck Berry
 
 Type: short
-Q: Which music artist fits this description: Most Grammy wins of anyone.
+Q: Most Grammy wins of anyone. Which music artist is this?
 A: Beyoncé
 Choices: Elvis Presley ; Anne Murray
 
 Type: short
-Q: Which music artist fits this description: Influential producer and rapper, also widely criticised for antisemitic statements.
+Q: Influential producer and rapper, also widely criticised for antisemitic statements. Which music artist is this?
 A: Kanye West (Ye)
 Choices: The Beach Boys ; Jay-Z
 
 Type: short
-Q: Which music artist fits this description: "Umbrella", Fenty business empire.
+Q: "Umbrella", Fenty business empire. Which music artist is this?
 A: Rihanna
 Choices: Kendrick Lamar ; Jimi Hendrix
 
 Type: short
-Q: Which music artist fits this description: "Poker Face", also an Oscar-winning songwriter.
+Q: "Poker Face", also an Oscar-winning songwriter. Which music artist is this?
 A: Lady Gaga
 Choices: Bad Bunny ; Duke Ellington
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Eminem, Radiohead, Oasis, Coldplay).
 Model: Eminem: Best-selling rapper, "Lose Yourself.". Radiohead: Alternative rock. Oasis: "Wonderwall", reunion tour 2025.
+
+Type: explain
+Q: Compare Eminem and Radiohead. What is each one, and what is the key difference between them?
+Model: Eminem: Best-selling rapper, "Lose Yourself.". Radiohead: Alternative rock.
+
+Type: explain
+Q: Compare Oasis and Coldplay. What is each one, and what is the key difference between them?
+Model: Oasis: "Wonderwall", reunion tour 2025. Coldplay: Among the highest-grossing touring acts.

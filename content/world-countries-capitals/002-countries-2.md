@@ -45,55 +45,63 @@ Burundi: White diagonal cross with red and green, three red stars in a circle.
 ## Questions
 
 Type: short
-Q: Which country fits this description: Became a republic in 2021, replacing the British monarch.
+Q: Became a republic in 2021, replacing the British monarch. Which country is this?
 A: Barbados
 Choices: Mali ; Belarus
 
 Type: short
-Q: Which country fits this description: Landlocked, flat and heavily forested, closely tied to Russia.
+Q: Landlocked, flat and heavily forested, closely tied to Russia. Which country is this?
 A: Belarus
 Choices: Germany ; Ethiopia
 
 Type: short
-Q: Which country fits this description: Home of the EU and NATO headquarters, famous for chocolate, waffles and fries.
+Q: Home of the EU and NATO headquarters, famous for chocolate, waffles and fries. Which country is this?
 A: Belgium
 Choices: Barbados ; Denmark
 
 Type: short
-Q: Which country fits this description: Birthplace of the Vodun (voodoo) religion, Cotonou is the largest city.
+Q: Birthplace of the Vodun (voodoo) religion, Cotonou is the largest city. Which country is this?
 A: Benin
 Choices: United Arab Emirates ; Bangladesh
 
 Type: short
-Q: Which country fits this description: Himalayan kingdom that measures "Gross National Happiness" and is carbon-negative.
+Q: Himalayan kingdom that measures "Gross National Happiness" and is carbon-negative. Which country is this?
 A: Bhutan
 Choices: Nicaragua ; Malaysia
 
 Type: short
-Q: Which country fits this description: Mountainous Balkan country rebuilt after the 1990s war.
+Q: Mountainous Balkan country rebuilt after the 1990s war. Which country is this?
 A: Bosnia and Herzegovina
 Choices: Mongolia ; Maldives
 
 Type: short
-Q: Which country fits this description: Home to the Okavango Delta and one of the world's biggest diamond producers.
+Q: Home to the Okavango Delta and one of the world's biggest diamond producers. Which country is this?
 A: Botswana
 Choices: Zimbabwe ; Ecuador
 
 Type: short
-Q: Which country fits this description: Fifth-largest country, with most of the Amazon rainforest, five-time World Cup winners.
+Q: Fifth-largest country, with most of the Amazon rainforest, five-time World Cup winners. Which country is this?
 A: Brazil
 Choices: Zambia ; Slovenia
 
 Type: short
-Q: Which country fits this description: Black Sea country where the Cyrillic alphabet developed.
+Q: Black Sea country where the Cyrillic alphabet developed. Which country is this?
 A: Bulgaria
 Choices: Bangladesh ; Honduras
 
 Type: short
-Q: Which country fits this description: Landlocked Sahel country whose name means "land of upright people."
+Q: Landlocked Sahel country whose name means "land of upright people." Which country is this?
 A: Burkina Faso
 Choices: Mauritius ; Guinea
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Barbados, Belarus, Belgium, Belize).
 Model: Barbados: Became a republic in 2021, replacing the British monarch. Belarus: Landlocked, flat and heavily forested, closely tied to Russia. Belgium: Home of the EU and NATO headquarters, famous for chocolate, waffles and fries.
+
+Type: explain
+Q: Compare Barbados and Belarus. What is each one, and what is the key difference between them?
+Model: Barbados: Became a republic in 2021, replacing the British monarch. Belarus: Landlocked, flat and heavily forested, closely tied to Russia.
+
+Type: explain
+Q: Compare Belgium and Belize. What is each one, and what is the key difference between them?
+Model: Belgium: Home of the EU and NATO headquarters, famous for chocolate, waffles and fries. Belize: Only English-official country in Central America, with the Great Blue Hole.

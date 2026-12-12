@@ -41,55 +41,68 @@ Moses Malone: Three-time MVP who led the 1983 76ers ("Fo', fo', fo'").
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: NBA's all-time leader in assists and steals.
+Q: NBA's all-time leader in assists and steals. Which player or legend is this?
 A: John Stockton
 Choices: Napheesa Collier ; Kevin McHale
 
 Type: short
-Q: Which players & legend fits this description: Jordan's partner in all six Bulls titles.
+Q: Jordan's partner in all six Bulls titles. Which player or legend is this?
 A: Scottie Pippen
 Choices: Jayson Tatum ; Jalen Brunson
 
 Type: short
-Q: Which players & legend fits this description: Colourful rebounding and defensive specialist.
+Q: Colourful rebounding and defensive specialist. Which player or legend is this?
 A: Dennis Rodman
 Choices: Rudy Gobert ; Charles Barkley
 
 Type: short
-Q: Which players & legend fits this description: Knicks icon of the 1990s and Georgetown legend.
+Q: Knicks icon of the 1990s and Georgetown legend. Which player or legend is this?
 A: Patrick Ewing
 Choices: Paolo Banchero ; Draymond Green
 
 Type: short
-Q: Which players & legend fits this description: "The Admiral," Spurs center and 1995 MVP.
+Q: "The Admiral," Spurs center and 1995 MVP. Which player or legend is this?
 A: David Robinson
 Choices: Cade Cunningham ; Devin Booker
 
 Type: short
-Q: Which players & legend fits this description: "Dr. J," the high-flying star who popularized the dunk.
+Q: "Dr. J," the high-flying star who popularized the dunk. Which player or legend is this?
 A: Julius Erving
 Choices: Kevin Garnett ; Dillon Brooks
 
 Type: short
-Q: Which players & legend fits this description: "The Big O," averaged a triple-double for a whole season in 1962.
+Q: "The Big O," averaged a triple-double for a whole season in 1962. Which player or legend is this?
 A: Oscar Robertson
 Choices: Peja Stojaković ; Diana Taurasi
 
 Type: short
-Q: Which players & legend fits this description: "Mr. Clutch," the player whose silhouette is the NBA logo.
+Q: "Mr. Clutch," the player whose silhouette is the NBA logo. Which player or legend is this?
 A: Jerry West
 Choices: Josh Hart ; David Robinson
 
 Type: short
-Q: Which players & legend fits this description: Acrobatic Lakers forward who pioneered above-the-rim play.
+Q: Acrobatic Lakers forward who pioneered above-the-rim play. Which player or legend is this?
 A: Elgin Baylor
 Choices: Vassilis Spanoulis ; Toni Kukoč
 
 Type: short
-Q: Which players & legend fits this description: The NBA's first dominant big man.
+Q: The NBA's first dominant big man. Which player or legend is this?
 A: George Mikan
 Choices: Dwyane Wade ; Cade Cunningham
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (John Stockton, Scottie Pippen, Dennis Rodman, Patrick Ewing).
 Model: John Stockton: NBA's all-time leader in assists and steals. Scottie Pippen: Jordan's partner in all six Bulls titles. Dennis Rodman: Colourful rebounding and defensive specialist.
+
+Type: explain
+Q: Compare John Stockton and Scottie Pippen. What is each one, and what is the key difference between them?
+Model: John Stockton: NBA's all-time leader in assists and steals. Scottie Pippen: Jordan's partner in all six Bulls titles.
+
+Type: explain
+Q: Compare Dennis Rodman and Patrick Ewing. What is each one, and what is the key difference between them?
+Model: Dennis Rodman: Colourful rebounding and defensive specialist. Patrick Ewing: Knicks icon of the 1990s and Georgetown legend.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Oscar Robertson ; Moses Malone ; David Robinson
+Why: Oscar Robertson: 1962. Moses Malone: 1983. David Robinson: 1995.

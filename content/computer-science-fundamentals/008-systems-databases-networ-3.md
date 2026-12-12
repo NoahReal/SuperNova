@@ -117,3 +117,11 @@ Why: Data is stored as documents, key-value pairs or graphs. You often lose join
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Deadlock, Virtual memory, Compiler vs interpreter, Relational database).
 Model: What is deadlock? Two or more tasks each wait for a resource the other holds, so none can continue. What is virtual memory? A technique giving each process its own address space, mapped to physical RAM or disk by the OS. How does a compiler differ from an interpreter? A compiler translates a whole program to machine code ahead of time, an interpreter runs it step by step.
+
+Type: explain
+Q: Compare Deadlock and Virtual memory. What is each one, and what is the key difference between them?
+Model: What is deadlock? Two or more tasks each wait for a resource the other holds, so none can continue. What is virtual memory? A technique giving each process its own address space, mapped to physical RAM or disk by the OS.
+
+Type: explain
+Q: Compare Compiler vs interpreter and Relational database. What is each one, and what is the key difference between them?
+Model: How does a compiler differ from an interpreter? A compiler translates a whole program to machine code ahead of time, an interpreter runs it step by step. What is a relational database? One that stores data in tables with rows and columns linked by keys.

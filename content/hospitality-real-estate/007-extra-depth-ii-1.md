@@ -118,3 +118,11 @@ Why: Revenue. Fixed.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (RevPAR, ADR, Occupancy, Brand vs owner).
 Model: What is RevPAR? Revenue per available room. What is ADR? Average daily rate per occupied room. What is occupancy rate? Share of rooms sold.
+
+Type: explain
+Q: Compare RevPAR and ADR. What is each one, and what is the key difference between them?
+Model: What is RevPAR? Revenue per available room. What is ADR? Average daily rate per occupied room.
+
+Type: explain
+Q: Compare Occupancy and Brand vs owner. What is each one, and what is the key difference between them?
+Model: What is occupancy rate? Share of rooms sold. How do hotel brands often operate? Franchise or manage hotels owned by others.

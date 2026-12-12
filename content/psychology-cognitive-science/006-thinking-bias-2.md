@@ -93,3 +93,11 @@ Why: Abandoning feels like admitting loss. Only future costs and benefits should
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (System 1 and System 2, Cognitive dissonance, Hindsight bias, Framing effect).
 Model: What are Kahneman's two thinking systems? System 1 is fast and intuitive, System 2 is slow and deliberate. What is cognitive dissonance? Discomfort from holding conflicting beliefs or acting against beliefs, prompting us to rationalise. What is hindsight bias? Feeling after the fact that an outcome was predictable.
+
+Type: explain
+Q: Compare System 1 and System 2 and Cognitive dissonance. What is each one, and what is the key difference between them?
+Model: What are Kahneman's two thinking systems? System 1 is fast and intuitive, System 2 is slow and deliberate. What is cognitive dissonance? Discomfort from holding conflicting beliefs or acting against beliefs, prompting us to rationalise.
+
+Type: explain
+Q: Compare Hindsight bias and Framing effect. What is each one, and what is the key difference between them?
+Model: What is hindsight bias? Feeling after the fact that an outcome was predictable. What is the framing effect? The same facts lead to different choices depending on how they are presented.

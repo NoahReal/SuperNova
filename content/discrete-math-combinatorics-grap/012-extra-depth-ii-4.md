@@ -105,3 +105,11 @@ Why: It lowers network cost. Finding shortest paths.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Handshake, Complete graph, Bipartite, Planar graph).
 Model: What does the handshake lemma say? The sum of degrees equals twice the number of edges. How many edges are in a complete graph on n vertices? N choose 2. What is a bipartite graph? One whose vertices split into two sets with edges only between them.
+
+Type: explain
+Q: Compare Handshake and Complete graph. What is each one, and what is the key difference between them?
+Model: What does the handshake lemma say? The sum of degrees equals twice the number of edges. How many edges are in a complete graph on n vertices? N choose 2.
+
+Type: explain
+Q: Compare Bipartite and Planar graph. What is each one, and what is the key difference between them?
+Model: What is a bipartite graph? One whose vertices split into two sets with edges only between them. What is a planar graph? One drawable without crossing edges.

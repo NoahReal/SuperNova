@@ -119,3 +119,11 @@ Why: Courts will not enforce unlawful bargains. Ignoring statutes that make term
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Intellectual property, Remedies, Offer, Acceptance).
 Model: How do patents and copyright differ? Patents protect inventions, copyright protects expression of ideas. What is the usual aim of contract damages? To put the innocent party in the position as if performed. What makes a valid offer in contract law? A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree.
+
+Type: explain
+Q: Compare Intellectual property and Remedies. What is each one, and what is the key difference between them?
+Model: How do patents and copyright differ? Patents protect inventions, copyright protects expression of ideas. What is the usual aim of contract damages? To put the innocent party in the position as if performed.
+
+Type: explain
+Q: Compare Offer and Acceptance. What is each one, and what is the key difference between them?
+Model: What makes a valid offer in contract law? A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree. When is acceptance effective? When unconditional agreement to the offer is communicated, with the postal rule applying to mail acceptance.

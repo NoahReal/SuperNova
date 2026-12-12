@@ -117,3 +117,11 @@ Why: Du is informal. Using ihr.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Italian gender, German gender, German cases, Verb final).
 Model: Do Italian nouns have gender? Yes, masculine or feminine. How many genders does German have? Three, masculine, feminine and neuter. How many cases does German have? Four: nominative, accusative, dative and genitive.
+
+Type: explain
+Q: Compare Italian gender and German gender. What is each one, and what is the key difference between them?
+Model: Do Italian nouns have gender? Yes, masculine or feminine. How many genders does German have? Three, masculine, feminine and neuter.
+
+Type: explain
+Q: Compare German cases and Verb final. What is each one, and what is the key difference between them?
+Model: How many cases does German have? Four: nominative, accusative, dative and genitive. Where does the verb go in a German subordinate clause? At the end.

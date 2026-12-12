@@ -98,3 +98,11 @@ Why: Salvador sits on a coast, with a historic old town and in a tropical climat
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (São Paulo, Rio de Janeiro, Brasília, Salvador).
 Model: Where is São Paulo, and what is it best known for? Brazil. South America's largest city and economic engine. Where is Rio de Janeiro, and what is it best known for? Brazil. Christ the Redeemer, Sugarloaf Mountain, Copacabana and Carnival. Where is Brasília, and what is it best known for? Brazil. A planned capital built in the 1950s with modernist architecture.
+
+Type: explain
+Q: Compare São Paulo and Rio de Janeiro. What is each one, and what is the key difference between them?
+Model: Where is São Paulo, and what is it best known for? Brazil. South America's largest city and economic engine. Where is Rio de Janeiro, and what is it best known for? Brazil. Christ the Redeemer, Sugarloaf Mountain, Copacabana and Carnival.
+
+Type: explain
+Q: Compare Brasília and Salvador. What is each one, and what is the key difference between them?
+Model: Where is Brasília, and what is it best known for? Brazil. A planned capital built in the 1950s with modernist architecture. Where is Salvador, and what is it best known for? Brazil. Afro-Brazilian culture, a colourful old town and Brazil's first capital.

@@ -29,35 +29,43 @@ Venezuela crisis: Economic collapse; about 7.9 million+ emigrated.
 ## Questions
 
 Type: short
-Q: Which latin america history fits this description: Sandinistas vs US-backed Contras.
+Q: Sandinistas vs US-backed Contras. Which latin america history is this?
 A: Nicaraguan Revolution and Contra War
 Choices: Túpac Amaru II rebellion ; Colombia peace deal with FARC
 
 Type: short
-Q: Which latin america history fits this description: About 75,000 killed.
+Q: About 75,000 killed. Which latin america history is this?
 A: Salvadoran Civil War
 Choices: Paraguayan War ; Classic Maya
 
 Type: short
-Q: Which latin america history fits this description: Britain defeated Argentina.
+Q: Britain defeated Argentina. Which latin america history is this?
 A: Falklands War
 Choices: Conquest of the Incas ; Cuban independence from Spain
 
 Type: short
-Q: Which latin america history fits this description: Mexico joined free trade, Indigenous revolt in Chiapas.
+Q: Mexico joined free trade, Indigenous revolt in Chiapas. Which latin america history is this?
 A: NAFTA and the Zapatista uprising
 Choices: Cuban Revolution ; Chilean coup
 
 Type: short
-Q: Which latin america history fits this description: Ended a 50-year conflict.
+Q: Ended a 50-year conflict. Which latin america history is this?
 A: Colombia peace deal with FARC
 Choices: Portugal reaches Brazil ; NAFTA and the Zapatista uprising
 
 Type: short
-Q: Which latin america history fits this description: Economic collapse, about 7.9 million+ emigrated.
+Q: Economic collapse, about 7.9 million+ emigrated. Which latin america history is this?
 A: Venezuela crisis
 Choices: Colombia peace deal with FARC ; Portugal reaches Brazil
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nicaraguan Revolution and Contra War, Salvadoran Civil War, Falklands War, NAFTA and the Zapatista uprising).
 Model: Nicaraguan Revolution and Contra War: Sandinistas vs US-backed Contras. Salvadoran Civil War: About 75,000 killed. Falklands War: Britain defeated Argentina.
+
+Type: explain
+Q: Compare Nicaraguan Revolution and Contra War and Salvadoran Civil War. What is each one, and what is the key difference between them?
+Model: Nicaraguan Revolution and Contra War: Sandinistas vs US-backed Contras. Salvadoran Civil War: About 75,000 killed.
+
+Type: explain
+Q: Compare Falklands War and NAFTA and the Zapatista uprising. What is each one, and what is the key difference between them?
+Model: Falklands War: Britain defeated Argentina. NAFTA and the Zapatista uprising: Mexico joined free trade, Indigenous revolt in Chiapas.

@@ -117,3 +117,11 @@ Why: Including rulers. Rule by decree.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Parliamentary, Presidential, FPTP, Proportional).
 Model: How does parliamentary government differ? The executive comes from and answers to the legislature. How does presidential government differ? The executive is elected separately. What is first-past-the-post? The candidate with most votes wins the seat.
+
+Type: explain
+Q: Compare Parliamentary and Presidential. What is each one, and what is the key difference between them?
+Model: How does parliamentary government differ? The executive comes from and answers to the legislature. How does presidential government differ? The executive is elected separately.
+
+Type: explain
+Q: Compare FPTP and Proportional. What is each one, and what is the key difference between them?
+Model: What is first-past-the-post? The candidate with most votes wins the seat. What does proportional representation do? Allocates seats by vote share.

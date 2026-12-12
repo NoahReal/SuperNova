@@ -33,45 +33,58 @@ CeeDee Lamb: Cowboys' top receiver.
 ## Questions
 
 Type: short
-Q: Which people fits this description: Bruising back who rushed for 2,027 yards in 2020.
+Q: Bruising back who rushed for 2,027 yards in 2020. Which person is this?
 A: Derrick Henry
 Choices: Christian McCaffrey ; Jaxon Smith-Njigba
 
 Type: short
-Q: Which people fits this description: Super Bowl LX MVP, the first running back to win it since 1998.
+Q: Super Bowl LX MVP, the first running back to win it since 1998. Which person is this?
 A: Kenneth Walker III
 Choices: Aaron Donald ; Joe Burrow
 
 Type: short
-Q: Which people fits this description: Falcons star with elite moves.
+Q: Falcons star with elite moves. Which person is this?
 A: Bijan Robinson
 Choices: Joe Namath ; Nathan Rourke
 
 Type: short
-Q: Which people fits this description: Explosive Lions back.
+Q: Explosive Lions back. Which person is this?
 A: Jahmyr Gibbs
 Choices: Mike Vrabel ; Saquon Barkley
 
 Type: short
-Q: Which people fits this description: Vikings star with record early-career receiving yards.
+Q: Vikings star with record early-career receiving yards. Which person is this?
 A: Justin Jefferson
 Choices: Drake Maye ; Cody Fajardo
 
 Type: short
-Q: Which people fits this description: 2024 receiving Triple Crown winner.
+Q: 2024 receiving Triple Crown winner. Which person is this?
 A: Ja'Marr Chase
 Choices: Ed Reed ; Bill Belichick
 
 Type: short
-Q: Which people fits this description: "Cheetah," fastest receiver of his era.
+Q: "Cheetah," fastest receiver of his era. Which person is this?
 A: Tyreek Hill
 Choices: Johnny Unitas ; Deion Sanders
 
 Type: short
-Q: Which people fits this description: Cowboys' top receiver.
+Q: Cowboys' top receiver. Which person is this?
 A: CeeDee Lamb
 Choices: Derrick Henry ; Ray Lewis
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Derrick Henry, Kenneth Walker III, Bijan Robinson, Jahmyr Gibbs).
 Model: Derrick Henry: Bruising back who rushed for 2,027 yards in 2020. Kenneth Walker III: Super Bowl LX MVP, the first running back to win it since 1998. Bijan Robinson: Falcons star with elite moves.
+
+Type: explain
+Q: Compare Derrick Henry and Kenneth Walker III. What is each one, and what is the key difference between them?
+Model: Derrick Henry: Bruising back who rushed for 2,027 yards in 2020. Kenneth Walker III: Super Bowl LX MVP, the first running back to win it since 1998.
+
+Type: explain
+Q: Compare Bijan Robinson and Jahmyr Gibbs. What is each one, and what is the key difference between them?
+Model: Bijan Robinson: Falcons star with elite moves. Jahmyr Gibbs: Explosive Lions back.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Kenneth Walker III ; Derrick Henry ; Ja'Marr Chase
+Why: Kenneth Walker III: 1998. Derrick Henry: 2020. Ja'Marr Chase: 2024.

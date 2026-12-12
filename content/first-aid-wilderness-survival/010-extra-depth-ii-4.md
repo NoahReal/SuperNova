@@ -117,3 +117,11 @@ Why: Seek low safe shelter. Under trees.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Snake bite, Tick, Bear safety, Navigation).
 Model: How should you manage a snake bite? Keep calm and still, immobilize and seek help. How do you remove a tick? Pull steadily with fine tweezers near the skin. What should you do with a bear encounter? Stay calm, back away slowly and make yourself large.
+
+Type: explain
+Q: Compare Snake bite and Tick. What is each one, and what is the key difference between them?
+Model: How should you manage a snake bite? Keep calm and still, immobilize and seek help. How do you remove a tick? Pull steadily with fine tweezers near the skin.
+
+Type: explain
+Q: Compare Bear safety and Navigation. What is each one, and what is the key difference between them?
+Model: What should you do with a bear encounter? Stay calm, back away slowly and make yourself large. What is a map and compass for? Navigating without electronics.

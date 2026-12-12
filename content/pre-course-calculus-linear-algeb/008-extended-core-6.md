@@ -119,3 +119,11 @@ Why: Only convergent series have well-defined sums. Believing small terms guaran
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Indefinite integral, Definite integral, FTC part 2, Substitution).
 Model: Why add +C to an indefinite integral? Constants vanish when differentiated, so many antiderivatives exist. What does the definite integral from a to b represent? The net signed area under the curve. What does the FTC say about evaluation? The integral from a to b of f equals F(b) minus F(a).
+
+Type: explain
+Q: Compare Indefinite integral and Definite integral. What is each one, and what is the key difference between them?
+Model: Why add +C to an indefinite integral? Constants vanish when differentiated, so many antiderivatives exist. What does the definite integral from a to b represent? The net signed area under the curve.
+
+Type: explain
+Q: Compare FTC part 2 and Substitution. What is each one, and what is the key difference between them?
+Model: What does the FTC say about evaluation? The integral from a to b of f equals F(b) minus F(a). What is u-substitution? Replacing an inner function with u to simplify an integral.

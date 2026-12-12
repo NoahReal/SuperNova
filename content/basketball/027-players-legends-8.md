@@ -41,55 +41,63 @@ Natalie Achonwa: Long-time Canadian national team captain.
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: Prolific scorer and two-time champion with Las Vegas.
+Q: Prolific scorer and two-time champion with Las Vegas. Which player or legend is this?
 A: Kelsey Plum
 Choices: Chet Holmgren ; Jonquel Jones
 
 Type: short
-Q: Which players & legend fits this description: Two-time champion with Seattle.
+Q: Two-time champion with Seattle. Which player or legend is this?
 A: Jewell Loyd
 Choices: Kelsey Plum ; Franz Wagner
 
 Type: short
-Q: Which players & legend fits this description: High-scoring Dallas guard who hit two famous Final Four game-winners at Notre Dame.
+Q: High-scoring Dallas guard who hit two famous Final Four game-winners at Notre Dame. Which player or legend is this?
 A: Arike Ogunbowale
 Choices: Aliyah Boston ; Kia Nurse
 
 Type: short
-Q: Which players & legend fits this description: Two-way guard for Las Vegas.
+Q: Two-way guard for Las Vegas. Which player or legend is this?
 A: Jackie Young
 Choices: Patrick Ewing ; Chet Holmgren
 
 Type: short
-Q: Which players & legend fits this description: Triple-double machine known for toughness.
+Q: Triple-double machine known for toughness. Which player or legend is this?
 A: Alyssa Thomas
 Choices: Wilt Chamberlain ; Bob Cousy
 
 Type: short
-Q: Which players & legend fits this description: 2021 Finals MVP with Chicago.
+Q: 2021 Finals MVP with Chicago. Which player or legend is this?
 A: Kahleah Copper
 Choices: Mark Daigneault ; Zion Williamson
 
 Type: short
-Q: Which players & legend fits this description: 2021 MVP and 2024 Finals MVP with New York.
+Q: 2021 MVP and 2024 Finals MVP with New York. Which player or legend is this?
 A: Jonquel Jones
 Choices: Vassilis Spanoulis ; David Robinson
 
 Type: short
-Q: Which players & legend fits this description: "Point Gawd," a clutch passer with titles in LA and Las Vegas.
+Q: "Point Gawd," a clutch passer with titles in LA and Las Vegas. Which player or legend is this?
 A: Chelsea Gray
 Choices: Franz Wagner ; Dylan Harper
 
 Type: short
-Q: Which players & legend fits this description: USC scoring star seen as the next face of women's college basketball.
+Q: USC scoring star seen as the next face of women's college basketball. Which player or legend is this?
 A: Juju Watkins
 Choices: Derrick White ; Ann Meyers
 
 Type: short
-Q: Which players & legend fits this description: Canadian guard from Hamilton, a two-time NCAA champion at UConn.
+Q: Canadian guard from Hamilton, a two-time NCAA champion at UConn. Which player or legend is this?
 A: Kia Nurse
 Choices: Steve Nash ; Gregg Popovich
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Kelsey Plum, Jewell Loyd, Arike Ogunbowale, Jackie Young).
 Model: Kelsey Plum: Prolific scorer and two-time champion with Las Vegas. Jewell Loyd: Two-time champion with Seattle. Arike Ogunbowale: High-scoring Dallas guard who hit two famous Final Four game-winners at Notre Dame.
+
+Type: explain
+Q: Compare Kelsey Plum and Jewell Loyd. What is each one, and what is the key difference between them?
+Model: Kelsey Plum: Prolific scorer and two-time champion with Las Vegas. Jewell Loyd: Two-time champion with Seattle.
+
+Type: explain
+Q: Compare Arike Ogunbowale and Jackie Young. What is each one, and what is the key difference between them?
+Model: Arike Ogunbowale: High-scoring Dallas guard who hit two famous Final Four game-winners at Notre Dame. Jackie Young: Two-way guard for Las Vegas.

@@ -106,3 +106,11 @@ Why: Gold and platinum built it. Inequality and power shortages hold it back.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sahara, Congo Basin, Nile basin states, Great Rift Valley).
 Model: How large is the Sahara? About the size of the United States, the largest hot desert. Why does the Congo Basin matter? It holds the world's second-largest rainforest and vast mineral wealth, including cobalt. Which countries share the Nile? Eleven, including Egypt, Sudan, Ethiopia and Uganda.
+
+Type: explain
+Q: Compare Sahara and Congo Basin. What is each one, and what is the key difference between them?
+Model: How large is the Sahara? About the size of the United States, the largest hot desert. Why does the Congo Basin matter? It holds the world's second-largest rainforest and vast mineral wealth, including cobalt.
+
+Type: explain
+Q: Compare Nile basin states and Great Rift Valley. What is each one, and what is the key difference between them?
+Model: Which countries share the Nile? Eleven, including Egypt, Sudan, Ethiopia and Uganda. What is the East African Rift? A tectonic split forming lakes and volcanoes from Ethiopia to Mozambique.

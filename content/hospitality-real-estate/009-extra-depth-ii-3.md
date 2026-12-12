@@ -117,3 +117,11 @@ Why: Amortized. Unsecured.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Labour shortage, Real estate cycle, Location, Cap rate).
 Model: Why is hospitality labour hard to retain? Low pay and irregular hours. What drives the real estate cycle? Interest rates, credit and supply lags. What does location mean in real estate? It strongly drives value.
+
+Type: explain
+Q: Compare Labour shortage and Real estate cycle. What is each one, and what is the key difference between them?
+Model: Why is hospitality labour hard to retain? Low pay and irregular hours. What drives the real estate cycle? Interest rates, credit and supply lags.
+
+Type: explain
+Q: Compare Location and Cap rate. What is each one, and what is the key difference between them?
+Model: What does location mean in real estate? It strongly drives value. What is a cap rate? Net operating income divided by property value.

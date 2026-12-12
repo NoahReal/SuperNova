@@ -83,55 +83,68 @@ Sergio Agüero: Argentine striker who scored Man City's last-second title winner
 ## Questions
 
 Type: short
-Q: Which players & legend fits this description: England captain who lifted the 1966 World Cup, known for classy defending.
+Q: England captain who lifted the 1966 World Cup, known for classy defending. Which player or legend is this?
 A: Bobby Moore
 Choices: Victor Boniface ; Kobbie Mainoo
 
 Type: short
-Q: Which players & legend fits this description: English forward who won two Ballon d'Ors in the late 1970s at Hamburg.
+Q: English forward who won two Ballon d'Ors in the late 1970s at Hamburg. Which player or legend is this?
 A: Kevin Keegan
 Choices: Phil Foden ; Beth Mead
 
 Type: short
-Q: Which players & legend fits this description: English midfielder "Gazza" with huge talent, famous for tears at Italia '90 and a goal against Scotland at Euro '96.
+Q: English midfielder "Gazza" with huge talent, famous for tears at Italia '90 and a goal against Scotland at Euro '96. Which player or legend is this?
 A: Paul Gascoigne
 Choices: Mikel Arteta ; Franz Beckenbauer
 
 Type: short
-Q: Which players & legend fits this description: Chelsea's long-time captain and defensive leader.
+Q: Chelsea's long-time captain and defensive leader. Which player or legend is this?
 A: John Terry
 Choices: Cody Gakpo ; Claude Makélélé
 
 Type: short
-Q: Which players & legend fits this description: French midfielder and Arsenal Invincibles captain, a World Cup winner.
+Q: French midfielder and Arsenal Invincibles captain, a World Cup winner. Which player or legend is this?
 A: Patrick Vieira
 Choices: Gregor Kobel ; Weston McKennie
 
 Type: short
-Q: Which players & legend fits this description: French winger and Bayern Munich legend, 2013 treble winner.
+Q: French winger and Bayern Munich legend, 2013 treble winner. Which player or legend is this?
 A: Franck Ribéry
 Choices: Manuel Locatelli ; Hakan Çalhanoğlu
 
 Type: short
-Q: Which players & legend fits this description: Serbian centre-back and Man United captain, Rio Ferdinand's partner.
+Q: Serbian centre-back and Man United captain, Rio Ferdinand's partner. Which player or legend is this?
 A: Nemanja Vidić
 Choices: Lucas Paquetá ; Bryan Mbeumo
 
 Type: short
-Q: Which players & legend fits this description: Liberian striker who won the 1995 Ballon d'Or, the only African winner, and later became President of Liberia.
+Q: Liberian striker who won the 1995 Ballon d'Or, the only African winner, and later became President of Liberia. Which player or legend is this?
 A: George Weah
 Choices: Thomas Müller ; Serge Gnabry
 
 Type: short
-Q: Which players & legend fits this description: Ivorian striker and Chelsea's 2012 Champions League final hero, who helped promote peace in Ivory Coast.
+Q: Ivorian striker and Chelsea's 2012 Champions League final hero, who helped promote peace in Ivory Coast. Which player or legend is this?
 A: Didier Drogba
 Choices: Unai Simón ; Karim Adeyemi
 
 Type: short
-Q: Which players & legend fits this description: Argentine striker "Batigol," Fiorentina's legendary scorer.
+Q: Argentine striker "Batigol," Fiorentina's legendary scorer. Which player or legend is this?
 A: Gabriel Batistuta
 Choices: Sam Kerr ; Gabriel Martinelli
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bobby Moore, Gordon Banks, Stanley Matthews, Kevin Keegan).
 Model: Bobby Moore: England captain who lifted the 1966 World Cup, known for classy defending. Gordon Banks: England's 1966 goalkeeper, famous for "the save of the century" against Pelé in 1970. Stanley Matthews: English winger who won the first-ever Ballon d'Or in 1956 and played top-flight football past age 50.
+
+Type: explain
+Q: Compare Bobby Moore and Gordon Banks. What is each one, and what is the key difference between them?
+Model: Bobby Moore: England captain who lifted the 1966 World Cup, known for classy defending. Gordon Banks: England's 1966 goalkeeper, famous for "the save of the century" against Pelé in 1970.
+
+Type: explain
+Q: Compare Stanley Matthews and Kevin Keegan. What is each one, and what is the key difference between them?
+Model: Stanley Matthews: English winger who won the first-ever Ballon d'Or in 1956 and played top-flight football past age 50. Kevin Keegan: English forward who won two Ballon d'Ors in the late 1970s at Hamburg.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Stanley Matthews ; Bobby Moore ; Lilian Thuram ; Michael Owen ; Rio Ferdinand
+Why: Stanley Matthews: 1956. Bobby Moore: 1966. Lilian Thuram: 1998. Michael Owen: 2001. Rio Ferdinand: 2008.

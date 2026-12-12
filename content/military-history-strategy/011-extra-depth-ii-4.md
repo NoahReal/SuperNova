@@ -117,3 +117,16 @@ Why: It targets will and supply. Calling it conventional.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Verdun, Midway, Stalingrad, D-Day).
 Model: What was the idea at Verdun? Bleed France white through attrition. Why was Midway decisive? It destroyed four Japanese carriers in 1942. Why was Stalingrad a turning point? The German Sixth Army was lost in 1943.
+
+Type: explain
+Q: Compare Verdun and Midway. What is each one, and what is the key difference between them?
+Model: What was the idea at Verdun? Bleed France white through attrition. Why was Midway decisive? It destroyed four Japanese carriers in 1942.
+
+Type: explain
+Q: Compare Stalingrad and D-Day. What is each one, and what is the key difference between them?
+Model: Why was Stalingrad a turning point? The German Sixth Army was lost in 1943. What was D-Day? The June 1944 Allied landing in Normandy.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Midway ; Stalingrad ; D-Day ; Atomic bomb
+Why: Midway: 1942. Stalingrad: 1943. D-Day: 1944. Atomic bomb: 1945.

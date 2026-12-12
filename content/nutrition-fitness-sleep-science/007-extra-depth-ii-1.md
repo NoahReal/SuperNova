@@ -118,3 +118,11 @@ Why: High GI spikes. Calories.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Macronutrients, Calories per gram, Alcohol energy, Fibre).
 Model: What are the macronutrients? Carbohydrates, protein and fat. How many calories per gram do protein, carbs and fat have? 4, 4 and 9. How many calories per gram in alcohol? About 7.
+
+Type: explain
+Q: Compare Macronutrients and Calories per gram. What is each one, and what is the key difference between them?
+Model: What are the macronutrients? Carbohydrates, protein and fat. How many calories per gram do protein, carbs and fat have? 4, 4 and 9.
+
+Type: explain
+Q: Compare Alcohol energy and Fibre. What is each one, and what is the key difference between them?
+Model: How many calories per gram in alcohol? About 7. Why is fibre beneficial? Supports digestion, fullness and heart health.

@@ -97,3 +97,11 @@ Why: Medellín sits near mountains, at about 6.2°N, 75.6°W. Place it on the ma
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cusco, Arequipa, Bogotá, Medellín).
 Model: Where is Cusco, and what is it best known for? Peru. Former Inca capital and the gateway to Machu Picchu. Where is Arequipa, and what is it best known for? Peru. White volcanic stone city beneath El Misti. Where is Bogotá, and what is it best known for? Colombia. High-altitude capital with a historic La Candelaria district.
+
+Type: explain
+Q: Compare Cusco and Arequipa. What is each one, and what is the key difference between them?
+Model: Where is Cusco, and what is it best known for? Peru. Former Inca capital and the gateway to Machu Picchu. Where is Arequipa, and what is it best known for? Peru. White volcanic stone city beneath El Misti.
+
+Type: explain
+Q: Compare Bogotá and Medellín. What is each one, and what is the key difference between them?
+Model: Where is Bogotá, and what is it best known for? Colombia. High-altitude capital with a historic La Candelaria district. Where is Medellín, and what is it best known for? Colombia. The city of eternal spring with a striking urban transformation.

@@ -108,3 +108,11 @@ Why: Controlled. Won.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (US flag, Pan-Arab colours, Dollar, Euro).
 Model: What do the US stars and stripes represent? 50 states and the 13 original colonies. What are the Pan-Arab colours? Red, black, white and green. Which currency is the world's main reserve currency? The US dollar.
+
+Type: explain
+Q: Compare US flag and Pan-Arab colours. What is each one, and what is the key difference between them?
+Model: What do the US stars and stripes represent? 50 states and the 13 original colonies. What are the Pan-Arab colours? Red, black, white and green.
+
+Type: explain
+Q: Compare Dollar and Euro. What is each one, and what is the key difference between them?
+Model: Which currency is the world's main reserve currency? The US dollar. How many countries use the euro? 20 as of 2023.

@@ -58,3 +58,7 @@ Why: Rules. Wars.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Supply chain, Reshoring, WTO disputes).
 Model: What is friend-shoring? Relocating supply chains to allies. What is reshoring? Bringing production back home. How does WTO dispute settlement work? Panels and an appellate process.
+
+Type: explain
+Q: Compare Supply chain and Reshoring. What is each one, and what is the key difference between them?
+Model: What is friend-shoring? Relocating supply chains to allies. What is reshoring? Bringing production back home.

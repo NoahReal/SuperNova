@@ -93,3 +93,11 @@ Why: Winner's curse. Integration costs surprise.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Weighted cost of debt, Enterprise value, Sensitivity analysis, Hurdle rate).
 Model: Why is after-tax cost of debt lower? Interest is tax-deductible. How is enterprise value calculated? Market cap plus debt minus cash. What does sensitivity analysis show? How results change when key assumptions change.
+
+Type: explain
+Q: Compare Weighted cost of debt and Enterprise value. What is each one, and what is the key difference between them?
+Model: Why is after-tax cost of debt lower? Interest is tax-deductible. How is enterprise value calculated? Market cap plus debt minus cash.
+
+Type: explain
+Q: Compare Sensitivity analysis and Hurdle rate. What is each one, and what is the key difference between them?
+Model: What does sensitivity analysis show? How results change when key assumptions change. What is a hurdle rate? The minimum return a project must earn.

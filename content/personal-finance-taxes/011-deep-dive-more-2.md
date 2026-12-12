@@ -105,3 +105,11 @@ Why: It smooths entry prices. Timing the market.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Student loans, RESP, FHSA, CPP).
 Model: What is the difference between subsidized and unsubsidized loans? Subsidized loans do not accrue interest while in school. What is an RESP? A Canadian registered education savings plan with government grants. What is the FHSA? A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals.
+
+Type: explain
+Q: Compare Student loans and RESP. What is each one, and what is the key difference between them?
+Model: What is the difference between subsidized and unsubsidized loans? Subsidized loans do not accrue interest while in school. What is an RESP? A Canadian registered education savings plan with government grants.
+
+Type: explain
+Q: Compare FHSA and CPP. What is each one, and what is the key difference between them?
+Model: What is the FHSA? A Canadian First Home Savings Account allowing tax-deductible contributions and tax-free qualifying withdrawals. What is the Canada Pension Plan? A public pension funded by workers and employers.

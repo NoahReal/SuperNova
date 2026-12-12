@@ -105,3 +105,16 @@ Why: It transformed diabetes from fatal to manageable. Banting and Macleod got t
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Light bulb, War of the currents, Powered flight, Radioactivity (deep dive)).
 Model: Who developed the practical incandescent light bulb? Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others. What was the War of the Currents? A late 1880s contest between Edison's direct current and Tesla and Westinghouse's alternating current. When did the Wright brothers fly? December 17, 1903, at Kitty Hawk, North Carolina.
+
+Type: explain
+Q: Compare Light bulb and War of the currents. What is each one, and what is the key difference between them?
+Model: Who developed the practical incandescent light bulb? Thomas Edison's team produced a long-lasting one around 1879, after earlier work by Joseph Swan and others. What was the War of the Currents? A late 1880s contest between Edison's direct current and Tesla and Westinghouse's alternating current.
+
+Type: explain
+Q: Compare Powered flight and Radioactivity (deep dive). What is each one, and what is the key difference between them?
+Model: When did the Wright brothers fly? December 17, 1903, at Kitty Hawk, North Carolina. Who discovered radioactivity and radium? Henri Becquerel found radioactivity, Marie and Pierre Curie discovered polonium and radium.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Light bulb ; Powered flight ; Relativity (deep dive) ; Insulin (deep dive) ; Penicillin (deep dive)
+Why: Light bulb: 1879. Powered flight: 1903. Relativity (deep dive): 1905. Insulin (deep dive): 1921. Penicillin (deep dive): 1928.

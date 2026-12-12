@@ -119,3 +119,11 @@ Why: It supports persistence. Equating it with effort alone.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Bystander effect, Attribution, Prejudice, Cognitive dissonance).
 Model: What is the bystander effect? People are less likely to help when others are present. What is the fundamental attribution error? Overestimating personality and underestimating situation in others' behaviour. How do stereotypes form? The mind categorizes groups to save effort, creating generalizations.
+
+Type: explain
+Q: Compare Bystander effect and Attribution. What is each one, and what is the key difference between them?
+Model: What is the bystander effect? People are less likely to help when others are present. What is the fundamental attribution error? Overestimating personality and underestimating situation in others' behaviour.
+
+Type: explain
+Q: Compare Prejudice and Cognitive dissonance. What is each one, and what is the key difference between them?
+Model: How do stereotypes form? The mind categorizes groups to save effort, creating generalizations. What is cognitive dissonance? The discomfort of holding conflicting beliefs or actions.

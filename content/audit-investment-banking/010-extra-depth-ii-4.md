@@ -105,3 +105,11 @@ Why: Board uses it. Legal ruling.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (M&A advisory, Underwriting, Bookbuilding, Greenshoe).
 Model: What does an M&A advisor do? Helps buyers or sellers structure and negotiate deals. What is underwriting? Buying securities from issuers to resell to investors. What is bookbuilding? Collecting investor orders to set an IPO price.
+
+Type: explain
+Q: Compare M&A advisory and Underwriting. What is each one, and what is the key difference between them?
+Model: What does an M&A advisor do? Helps buyers or sellers structure and negotiate deals. What is underwriting? Buying securities from issuers to resell to investors.
+
+Type: explain
+Q: Compare Bookbuilding and Greenshoe. What is each one, and what is the key difference between them?
+Model: What is bookbuilding? Collecting investor orders to set an IPO price. What is a greenshoe? An option to sell extra shares to stabilize IPO prices.

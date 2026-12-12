@@ -82,3 +82,16 @@ Why: Remember the cause and the effect together. Scandals shaped many early elec
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Founding era leaders, Laurier to King leaders, Postwar governments leaders, Modern era leaders).
 Model: Who served between Confederation and 1896? Macdonald through Tupper: six names. Who led Canada from 1896 to the start of the postwar era? Laurier, Borden, Meighen, King, Bennett. Who were the leaders from 1948 to 1984? St. Laurent, Diefenbaker, Pearson, Trudeau, Clark, Turner.
+
+Type: explain
+Q: Compare Founding era leaders and Laurier to King leaders. What is each one, and what is the key difference between them?
+Model: Who served between Confederation and 1896? Macdonald through Tupper: six names. Who led Canada from 1896 to the start of the postwar era? Laurier, Borden, Meighen, King, Bennett.
+
+Type: explain
+Q: Compare Postwar governments leaders and Modern era leaders. What is each one, and what is the key difference between them?
+Model: Who were the leaders from 1948 to 1984? St. Laurent, Diefenbaker, Pearson, Trudeau, Clark, Turner. Who has led since 1984? Mulroney, Campbell, Chrétien, Martin, Harper, J. Trudeau, Carney.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Founding era leaders ; Postwar governments leaders ; Modern era leaders
+Why: Founding era leaders: 1896. Postwar governments leaders: 1948. Modern era leaders: 1984.

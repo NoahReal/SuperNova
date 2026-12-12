@@ -118,3 +118,11 @@ Why: Barriers leave no error margin. Modern cars strain the layout.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Formula 1 basics, Points system, Aerodynamic downforce, DRS).
 Model: What is Formula 1? The top single-seater racing series with constructors and drivers championships. How are F1 points awarded? 25 to the winner, then 18, 15, 12, 10, 8, 6, 4, 2, 1 for tenth. What is downforce? Aerodynamic force pushing the car onto the track, increasing cornering grip.
+
+Type: explain
+Q: Compare Formula 1 basics and Points system. What is each one, and what is the key difference between them?
+Model: What is Formula 1? The top single-seater racing series with constructors and drivers championships. How are F1 points awarded? 25 to the winner, then 18, 15, 12, 10, 8, 6, 4, 2, 1 for tenth.
+
+Type: explain
+Q: Compare Aerodynamic downforce and DRS. What is each one, and what is the key difference between them?
+Model: What is downforce? Aerodynamic force pushing the car onto the track, increasing cornering grip. What is DRS? Drag Reduction System opens the rear wing flap to ease overtaking on straights.

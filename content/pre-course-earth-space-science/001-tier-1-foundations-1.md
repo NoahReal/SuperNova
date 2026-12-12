@@ -104,3 +104,11 @@ Why: Basics. Saying oxygen.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Earth layers, Rock cycle, Seasons, Moon phases).
 Model: What are Earth's main layers? Crust, mantle, outer core and inner core. What are the three rock types? Igneous, sedimentary and metamorphic. What causes the seasons? Earth's axial tilt, not distance from the Sun.
+
+Type: explain
+Q: Compare Earth layers and Rock cycle. What is each one, and what is the key difference between them?
+Model: What are Earth's main layers? Crust, mantle, outer core and inner core. What are the three rock types? Igneous, sedimentary and metamorphic.
+
+Type: explain
+Q: Compare Seasons and Moon phases. What is each one, and what is the key difference between them?
+Model: What causes the seasons? Earth's axial tilt, not distance from the Sun. What causes moon phases? The changing view of the Moon's sunlit half as it orbits Earth.

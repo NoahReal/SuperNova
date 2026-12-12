@@ -94,3 +94,11 @@ Why: Vienna Convention 1961. Can be waived or lead to expulsion.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Attribution, Libel, Fact-checking, Press freedom).
 Model: Why attribute information to sources? It lets readers judge reliability. What is libel? Publishing a false statement that harms reputation. What does lateral reading mean? Checking other sources to verify a claim.
+
+Type: explain
+Q: Compare Attribution and Libel. What is each one, and what is the key difference between them?
+Model: Why attribute information to sources? It lets readers judge reliability. What is libel? Publishing a false statement that harms reputation.
+
+Type: explain
+Q: Compare Fact-checking and Press freedom. What is each one, and what is the key difference between them?
+Model: What does lateral reading mean? Checking other sources to verify a claim. Why does press freedom matter? It enables accountability of the powerful.

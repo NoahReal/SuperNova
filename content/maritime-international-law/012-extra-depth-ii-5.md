@@ -105,3 +105,16 @@ Why: Split. Ongoing.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (South China Sea, Arbitration 2016, Northwest Passage, Maritime boundary).
 Model: Why is the South China Sea disputed? Overlapping claims, resources and shipping lanes. What did the 2016 tribunal find? China's nine-dash line claims had no legal basis. Why is the Northwest Passage disputed? Canada claims internal waters, others say international strait.
+
+Type: explain
+Q: Compare South China Sea and Arbitration 2016. What is each one, and what is the key difference between them?
+Model: Why is the South China Sea disputed? Overlapping claims, resources and shipping lanes. What did the 2016 tribunal find? China's nine-dash line claims had no legal basis.
+
+Type: explain
+Q: Compare Northwest Passage and Maritime boundary. What is each one, and what is the key difference between them?
+Model: Why is the Northwest Passage disputed? Canada claims internal waters, others say international strait. How are maritime boundaries settled? By agreement or courts using equidistance and equity.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Gulf of Maine ; Arbitration 2016 ; Hans Island
+Why: Gulf of Maine: 1984. Arbitration 2016: 2016. Hans Island: 2022.

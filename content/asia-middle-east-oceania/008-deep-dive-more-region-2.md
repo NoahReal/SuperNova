@@ -93,3 +93,11 @@ Why: Treaty of Waitangi. Language revival.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Silk Road, Japan geography, Singapore, Suez Canal).
 Model: What was the Silk Road? Trade routes linking China and the Mediterranean. Why is Japan prone to disasters? It sits on several plate boundaries. How did Singapore become rich? Port location, trade and policy.
+
+Type: explain
+Q: Compare Silk Road and Japan geography. What is each one, and what is the key difference between them?
+Model: What was the Silk Road? Trade routes linking China and the Mediterranean. Why is Japan prone to disasters? It sits on several plate boundaries.
+
+Type: explain
+Q: Compare Singapore and Suez Canal. What is each one, and what is the key difference between them?
+Model: How did Singapore become rich? Port location, trade and policy. What does the Suez Canal link? The Mediterranean and Red Sea.

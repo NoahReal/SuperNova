@@ -117,3 +117,11 @@ Why: Place near bedrooms. Smell.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Check engine, Winter tires, Jump start, Fuses).
 Model: What does a check engine light mean? The system detected a fault. Why use winter tires? Soft rubber grips cold, icy roads better. What is the safe cable order? Positive to positive, then negative to metal ground on the dead car.
+
+Type: explain
+Q: Compare Check engine and Winter tires. What is each one, and what is the key difference between them?
+Model: What does a check engine light mean? The system detected a fault. Why use winter tires? Soft rubber grips cold, icy roads better.
+
+Type: explain
+Q: Compare Jump start and Fuses. What is each one, and what is the key difference between them?
+Model: What is the safe cable order? Positive to positive, then negative to metal ground on the dead car. What does a fuse do? Protects circuits by breaking on overload.

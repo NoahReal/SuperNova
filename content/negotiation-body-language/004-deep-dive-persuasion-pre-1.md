@@ -106,3 +106,11 @@ Why: How can we make this work? Avoid why, which sounds accusatory.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Reservation point, Silence as a tool, Framing, Logrolling).
 Model: What is a reservation point? Your walk-away limit in a negotiation. Why use silence in negotiation? It pressures the other side to fill the gap. How does framing influence negotiation? The way a choice is described changes how it's valued.
+
+Type: explain
+Q: Compare Reservation point and Silence as a tool. What is each one, and what is the key difference between them?
+Model: What is a reservation point? Your walk-away limit in a negotiation. Why use silence in negotiation? It pressures the other side to fill the gap.
+
+Type: explain
+Q: Compare Framing and Logrolling. What is each one, and what is the key difference between them?
+Model: How does framing influence negotiation? The way a choice is described changes how it's valued. What is logrolling? Trading things you value less for ones you value more.

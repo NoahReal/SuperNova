@@ -69,3 +69,11 @@ Why: Set up a solid pyramid and aim for the e4 break. Easy-to-learn plan. Black 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Benoni Defence, Trompowsky Attack, Budapest Gambit, Colle System).
 Model: What are the first five moves of the Benoni Defence and what is the main idea? 1.d4 Nf6 2.c4 c5 3.d5 e6 4.Nc3 exd5 5.cxd5 d6. What are the first five moves of the Trompowsky Attack and what is the main idea? 1.d4 Nf6 2.Bg5 Ne4 3.Bf4 c5 4.f3 Qa5+ 5.c3 Nf6. What are the first five moves of the Budapest Gambit and what is the main idea? 1.d4 Nf6 2.c4 e5 3.dxe5 Ng4 4.Bf4 Nc6 5.Nf3 Bb4+.
+
+Type: explain
+Q: Compare Benoni Defence and Trompowsky Attack. What is each one, and what is the key difference between them?
+Model: What are the first five moves of the Benoni Defence and what is the main idea? 1.d4 Nf6 2.c4 c5 3.d5 e6 4.Nc3 exd5 5.cxd5 d6. What are the first five moves of the Trompowsky Attack and what is the main idea? 1.d4 Nf6 2.Bg5 Ne4 3.Bf4 c5 4.f3 Qa5+ 5.c3 Nf6.
+
+Type: explain
+Q: Compare Budapest Gambit and Colle System. What is each one, and what is the key difference between them?
+Model: What are the first five moves of the Budapest Gambit and what is the main idea? 1.d4 Nf6 2.c4 e5 3.dxe5 Ng4 4.Bf4 Nc6 5.Nf3 Bb4+. What are the first five moves of the Colle System and what is the main idea? 1.d4 d5 2.Nf3 Nf6 3.e3 e6 4.Bd3 c5 5.c3 Nc6.

@@ -117,3 +117,11 @@ Why: A decision-theory argument. Many objections, such as which god to bet on.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Islam five pillars, Judaism (deep dive), Christianity (deep dive), Confucianism (deep dive)).
 Model: What are the Five Pillars of Islam? Shahada, prayer, almsgiving, fasting in Ramadan and Hajj. What are central texts of Judaism? The Torah and the Talmud. What are main branches of Christianity? Catholic, Orthodox and Protestant.
+
+Type: explain
+Q: Compare Islam five pillars and Judaism (deep dive). What is each one, and what is the key difference between them?
+Model: What are the Five Pillars of Islam? Shahada, prayer, almsgiving, fasting in Ramadan and Hajj. What are central texts of Judaism? The Torah and the Talmud.
+
+Type: explain
+Q: Compare Christianity (deep dive) and Confucianism (deep dive). What is each one, and what is the key difference between them?
+Model: What are main branches of Christianity? Catholic, Orthodox and Protestant. What does Confucius emphasize? Filial piety, social harmony and moral cultivation.

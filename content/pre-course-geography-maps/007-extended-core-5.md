@@ -121,3 +121,11 @@ Why: Deltas are fertile and populous. Placing it at the source.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mount Everest, Mediterranean, Suez Canal, Panama Canal).
 Model: What is the highest mountain above sea level? Mount Everest. Which sea separates Europe from Africa? The Mediterranean. What does the Suez Canal connect? The Mediterranean and the Red Sea.
+
+Type: explain
+Q: Compare Mount Everest and Mediterranean. What is each one, and what is the key difference between them?
+Model: What is the highest mountain above sea level? Mount Everest. Which sea separates Europe from Africa? The Mediterranean.
+
+Type: explain
+Q: Compare Suez Canal and Panama Canal. What is each one, and what is the key difference between them?
+Model: What does the Suez Canal connect? The Mediterranean and the Red Sea. What does the Panama Canal connect? The Atlantic and Pacific oceans.

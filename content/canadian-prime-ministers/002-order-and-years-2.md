@@ -117,3 +117,16 @@ Why: Number 16 on the list, so anchor it between Pierre Trudeau and John Turner.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arthur Meighen, William Lyon Mackenzie King, R. B. Bennett, Louis St. Laurent).
 Model: When did Arthur Meighen serve as prime minister? 1920-1921 and 1926. When did William Lyon Mackenzie King serve as prime minister? 1921-1926, 1926-1930, 1935-1948. When did R. B. Bennett serve as prime minister? 1930-1935.
+
+Type: explain
+Q: Compare Arthur Meighen and William Lyon Mackenzie King. What is each one, and what is the key difference between them?
+Model: When did Arthur Meighen serve as prime minister? 1920-1921 and 1926. When did William Lyon Mackenzie King serve as prime minister? 1921-1926, 1926-1930, 1935-1948.
+
+Type: explain
+Q: Compare R. B. Bennett and Louis St. Laurent. What is each one, and what is the key difference between them?
+Model: When did R. B. Bennett serve as prime minister? 1930-1935. When did Louis St. Laurent serve as prime minister? 1948-1957.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: Arthur Meighen ; William Lyon Mackenzie King ; R. B. Bennett ; Louis St. Laurent ; John Diefenbaker
+Why: Arthur Meighen: 1920. William Lyon Mackenzie King: 1921. R. B. Bennett: 1930. Louis St. Laurent: 1948. John Diefenbaker: 1957.

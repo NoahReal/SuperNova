@@ -93,3 +93,11 @@ Why: It uses monochrome to evoke horror. Its symbolism is open to interpretation
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Vermeer, Romanticism (deep dive), Impressionism (deep dive), Post-Impressionism (deep dive)).
 Model: What is Vermeer known for? Quiet domestic scenes such as Girl with a Pearl Earring, with luminous light. What did Romantic art emphasize? Emotion, nature and the sublime over reason. What did the Impressionists try to capture? Fleeting light and atmosphere using visible brushstrokes, often painted outdoors.
+
+Type: explain
+Q: Compare Vermeer and Romanticism (deep dive). What is each one, and what is the key difference between them?
+Model: What is Vermeer known for? Quiet domestic scenes such as Girl with a Pearl Earring, with luminous light. What did Romantic art emphasize? Emotion, nature and the sublime over reason.
+
+Type: explain
+Q: Compare Impressionism (deep dive) and Post-Impressionism (deep dive). What is each one, and what is the key difference between them?
+Model: What did the Impressionists try to capture? Fleeting light and atmosphere using visible brushstrokes, often painted outdoors. How did Van Gogh and Cezanne differ from Impressionists? They used colour and form more expressively or structurally rather than just recording light.

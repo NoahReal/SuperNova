@@ -94,3 +94,11 @@ Why: Set about 2.2 points above the policy rate in Canada. It follows the policy
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Central bank, Policy rate, Raising rates, Lowering rates).
 Model: What does a central bank do? Sets monetary policy, supports the financial system and issues currency. What is the policy interest rate? The Bank of Canada's target for the overnight rate. What happens when central banks raise rates? Borrowing costs rise, spending slows and inflation tends to fall.
+
+Type: explain
+Q: Compare Central bank and Policy rate. What is each one, and what is the key difference between them?
+Model: What does a central bank do? Sets monetary policy, supports the financial system and issues currency. What is the policy interest rate? The Bank of Canada's target for the overnight rate.
+
+Type: explain
+Q: Compare Raising rates and Lowering rates. What is each one, and what is the key difference between them?
+Model: What happens when central banks raise rates? Borrowing costs rise, spending slows and inflation tends to fall. What happens when central banks cut rates? Borrowing gets cheaper, boosting spending and growth.

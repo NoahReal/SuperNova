@@ -118,3 +118,11 @@ Why: Pipelines and barges serve industry. Climate policy challenges oil dependen
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Schengen Area (deep dive), Eurozone (deep dive), Rhine corridor, Alps (deep dive)).
 Model: What is the Schengen Area? A zone of 29 European countries with no routine border checks between them. What is the eurozone? The group of EU countries that use the euro, with monetary policy set by the ECB. Why is the Rhine economically vital? It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo.
+
+Type: explain
+Q: Compare Schengen Area (deep dive) and Eurozone (deep dive). What is each one, and what is the key difference between them?
+Model: What is the Schengen Area? A zone of 29 European countries with no routine border checks between them. What is the eurozone? The group of EU countries that use the euro, with monetary policy set by the ECB.
+
+Type: explain
+Q: Compare Rhine corridor and Alps (deep dive). What is each one, and what is the key difference between them?
+Model: Why is the Rhine economically vital? It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo. Why do the Alps matter to Europe? They shape climate, water supply, tourism and transport corridors like the Gotthard tunnel.

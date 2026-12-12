@@ -106,3 +106,11 @@ Why: Dielectric heating of polar molecules at 2.45 GHz. Heating is uneven and do
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Refrigeration, Lithium battery, Lenses, Sound and speakers).
 Model: How does a refrigerator make things cold? A refrigerant evaporates inside absorbing heat, then is compressed and releases that heat outside. Why do lithium-ion batteries degrade? Each cycle grows a surface layer and traps some lithium, reducing capacity. How does a lens focus light? Curved glass bends (refracts) light because light slows in glass, directing rays to a point.
+
+Type: explain
+Q: Compare Refrigeration and Lithium battery. What is each one, and what is the key difference between them?
+Model: How does a refrigerator make things cold? A refrigerant evaporates inside absorbing heat, then is compressed and releases that heat outside. Why do lithium-ion batteries degrade? Each cycle grows a surface layer and traps some lithium, reducing capacity.
+
+Type: explain
+Q: Compare Lenses and Sound and speakers. What is each one, and what is the key difference between them?
+Model: How does a lens focus light? Curved glass bends (refracts) light because light slows in glass, directing rays to a point. How does a speaker make sound? A coil in a magnetic field moves a cone back and forth, creating pressure waves in air.

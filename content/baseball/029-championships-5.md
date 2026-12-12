@@ -79,7 +79,7 @@ A: New York Giants
 Choices: Florida Marlins ; Olympic baseball 2008
 
 Type: short
-Q: Which championship fits this description: Brooklyn's only title
+Q: Brooklyn's only title. Which championship is this?
 A: World Series (MLB) 1955
 Choices: San Francisco Giants ; MLB MVP 2021
 
@@ -91,3 +91,16 @@ Choices: Philadelphia Athletics ; College World Series 2022
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1947, World Series (MLB) 1948, World Series (MLB) 1949, World Series (MLB) 1950).
 Model: Who was the winner of World Series (MLB) 1947? New York Yankees. Who was the winner of World Series (MLB) 1948? Cleveland Indians. Who was the winner of World Series (MLB) 1949? New York Yankees.
+
+Type: explain
+Q: Compare World Series (MLB) 1947 and World Series (MLB) 1948. What is each one, and what is the key difference between them?
+Model: Who was the winner of World Series (MLB) 1947? New York Yankees. Who was the winner of World Series (MLB) 1948? Cleveland Indians.
+
+Type: explain
+Q: Compare World Series (MLB) 1949 and World Series (MLB) 1950. What is each one, and what is the key difference between them?
+Model: Who was the winner of World Series (MLB) 1949? New York Yankees. Who was the winner of World Series (MLB) 1950? New York Yankees.
+
+Type: order
+Q: Put these in order by the year the lesson gives for each, earliest first.
+Items: World Series (MLB) 1947 ; World Series (MLB) 1948 ; World Series (MLB) 1949 ; World Series (MLB) 1950 ; World Series (MLB) 1951
+Why: World Series (MLB) 1947: 1947. World Series (MLB) 1948: 1948. World Series (MLB) 1949: 1949. World Series (MLB) 1950: 1950. World Series (MLB) 1951: 1951.

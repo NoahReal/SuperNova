@@ -105,3 +105,11 @@ Why: Defaults exploit inertia. Effects vary and can be small outside the origina
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Operational definition, Reliability and validity, Conformity, Obedience).
 Model: What is an operational definition? A precise description of how a concept is measured in a study. How do reliability and validity differ? Reliability is consistency, validity is whether a measure captures what it should. What did Asch's experiments show? Many people give an obviously wrong answer to match a group.
+
+Type: explain
+Q: Compare Operational definition and Reliability and validity. What is each one, and what is the key difference between them?
+Model: What is an operational definition? A precise description of how a concept is measured in a study. How do reliability and validity differ? Reliability is consistency, validity is whether a measure captures what it should.
+
+Type: explain
+Q: Compare Conformity and Obedience. What is each one, and what is the key difference between them?
+Model: What did Asch's experiments show? Many people give an obviously wrong answer to match a group. What did Milgram's study suggest? Most participants obeyed authority even when told to give painful shocks.

@@ -31,40 +31,48 @@ Social contract: Government legitimacy comes from people's agreement (Hobbes, Lo
 ## Questions
 
 Type: short
-Q: Which branches & concept fits this description: What makes science work and what counts as science.
+Q: What makes science work and what counts as science. Which branch or concept is this?
 A: Philosophy of science
 Choices: Logic ; Epistemology
 
 Type: short
-Q: Which branches & concept fits this description: Individuals create meaning through choices in a meaningless universe.
+Q: Individuals create meaning through choices in a meaningless universe. Which branch or concept is this?
 A: Existentialism
 Choices: Utilitarianism ; Pragmatism
 
 Type: short
-Q: Which branches & concept fits this description: Virtue and calm acceptance of what you can't control.
+Q: Virtue and calm acceptance of what you can't control. Which branch or concept is this?
 A: Stoicism
 Choices: Ship of Theseus ; Problem of evil
 
 Type: short
-Q: Which branches & concept fits this description: The right act produces the most overall happiness.
+Q: The right act produces the most overall happiness. Which branch or concept is this?
 A: Utilitarianism
 Choices: Philosophy of science ; Rationalism vs empiricism
 
 Type: short
-Q: Which branches & concept fits this description: Some acts are right or wrong regardless of consequences (Kant).
+Q: Some acts are right or wrong regardless of consequences (Kant). Which branch or concept is this?
 A: Deontology
 Choices: Occam's razor ; Rationalism vs empiricism
 
 Type: short
-Q: Which branches & concept fits this description: Focus on good character rather than rules or results (Aristotle).
+Q: Focus on good character rather than rules or results (Aristotle). Which branch or concept is this?
 A: Virtue ethics
 Choices: Idealism ; Political philosophy
 
 Type: short
-Q: Which branches & concept fits this description: Government legitimacy comes from people's agreement (Hobbes, Locke, Rousseau).
+Q: Government legitimacy comes from people's agreement (Hobbes, Locke, Rousseau). Which branch or concept is this?
 A: Social contract
 Choices: Idealism ; Nihilism
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Philosophy of science, Existentialism, Stoicism, Utilitarianism).
 Model: Philosophy of science: What makes science work and what counts as science. Existentialism: Individuals create meaning through choices in a meaningless universe. Stoicism: Virtue and calm acceptance of what you can't control.
+
+Type: explain
+Q: Compare Philosophy of science and Existentialism. What is each one, and what is the key difference between them?
+Model: Philosophy of science: What makes science work and what counts as science. Existentialism: Individuals create meaning through choices in a meaningless universe.
+
+Type: explain
+Q: Compare Stoicism and Utilitarianism. What is each one, and what is the key difference between them?
+Model: Stoicism: Virtue and calm acceptance of what you can't control. Utilitarianism: The right act produces the most overall happiness.

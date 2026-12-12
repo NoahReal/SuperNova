@@ -119,3 +119,11 @@ Why: Screening has benefits and limits. Assuming it prevents all cancers.
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Antibiotics, Antibiotic resistance, Chronic disease, Blood pressure).
 Model: What do antibiotics treat? Bacterial infections, not viral ones. Why is antibiotic resistance a problem? Bacteria evolve to survive drugs, making infections harder to treat. What are common chronic diseases? Heart disease, diabetes, cancer and respiratory disease.
+
+Type: explain
+Q: Compare Antibiotics and Antibiotic resistance. What is each one, and what is the key difference between them?
+Model: What do antibiotics treat? Bacterial infections, not viral ones. Why is antibiotic resistance a problem? Bacteria evolve to survive drugs, making infections harder to treat.
+
+Type: explain
+Q: Compare Chronic disease and Blood pressure. What is each one, and what is the key difference between them?
+Model: What are common chronic diseases? Heart disease, diabetes, cancer and respiratory disease. What do the two blood pressure numbers mean? Systolic is pressure when the heart beats, diastolic is pressure between beats.

@@ -93,3 +93,11 @@ Why: Drawing rules are fixed so no decisions are left to players. The banker bet
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Euchre: the bowers, Hearts: avoiding points, Spades: bidding, Rummy and gin: melds).
 Model: What are the bowers in euchre? The right bower is the jack of the trump suit, the left bower is the jack of the same colour, counted as trump. How do you score in hearts? Each heart is 1 point and the queen of spades 13, lowest score wins. How does bidding in spades work? Partners bid tricks they expect to take, making the bid scores 10 per trick and extra tricks (bags) cost penalties.
+
+Type: explain
+Q: Compare Euchre: the bowers and Hearts: avoiding points. What is each one, and what is the key difference between them?
+Model: What are the bowers in euchre? The right bower is the jack of the trump suit, the left bower is the jack of the same colour, counted as trump. How do you score in hearts? Each heart is 1 point and the queen of spades 13, lowest score wins.
+
+Type: explain
+Q: Compare Spades: bidding and Rummy and gin: melds. What is each one, and what is the key difference between them?
+Model: How does bidding in spades work? Partners bid tricks they expect to take, making the bid scores 10 per trick and extra tricks (bags) cost penalties. What is a meld in rummy? A set of three or four same-rank cards or a run of three or more in the same suit.
