@@ -44,18 +44,24 @@ const asSpoken = el => el.tagName === 'H2' ? (TRANSITION[el.textContent.trim().t
 export function audioBar() {
   if (!synth) return '';
   return `<div class="audiobar" role="group" aria-label="Listen to this lesson">
-    <button class="linkbtn listen" id="au-play" onclick="SN.listen()" hidden>Listen</button>
-    <button class="linkbtn" id="au-stop" onclick="SN.listenStop()" hidden>Stop</button>
-    <label class="muted" hidden>Speed <select onchange="SN.listenRate(this.value)">${[0.8, 0.9, 1, 1.15, 1.3, 1.5].map(r => `<option value="${r}" ${Number(S.settings.rate || 1) === r ? 'selected' : ''}>${r}×</option>`).join('')}</select></label>
-    <label class="muted" hidden>Voice <select id="au-voice" onchange="SN.listenVoice(this.value)"></select></label><p class="muted small" id="au-note"></p></div>`;
+    <button class="au-btn" id="au-play" onclick="SN.listen()" hidden><span class="au-ic play" aria-hidden="true"></span><span class="au-txt"><b>Listen</b><span class="au-min" id="au-min"></span></span></button>
+    <button class="au-btn on" id="au-stop" onclick="SN.listenStop()" hidden><span class="au-ic stop" aria-hidden="true"></span><span class="au-txt"><b>Stop</b><span class="au-min">Reading aloud</span></span></button>
+    <span class="au-sep" hidden></span>
+    <label class="au-field" hidden><span>Speed</span><select aria-label="Speed" onchange="SN.listenRate(this.value)">${[0.8, 0.9, 1, 1.15, 1.3, 1.5].map(r => `<option value="${r}" ${Number(S.settings.rate || 1) === r ? 'selected' : ''}>${r}×</option>`).join('')}</select></label>
+    <span class="au-sep" hidden></span>
+    <label class="au-field" hidden><span>Voice</span><select id="au-voice" aria-label="Voice" onchange="SN.listenVoice(this.value)"></select></label>
+    <p class="au-note" id="au-note"></p></div>`;
 }
 function fillVoices() {
   const sel = document.getElementById('au-voice'); if (!sel) return;
   const cur = pickVoice();
-  const nice = n => n.replace(/[<>&"]/g, '').replace(/^Microsoft /, '').replace(/ Online \(Natural\)/, '').replace(/\s*-\s*English.*$/, '');
+  const nice = n => n.replace(/[<>&"]/g, '').replace(/^(Microsoft|Google) /, '').replace(/ Online \(Natural\)/, '').replace(/\s*-\s*English.*$/, '');
   sel.innerHTML = rankedVoices().map(v => `<option value="${v.name.replace(/[<>&"]/g, '')}" ${cur && v.name === cur.name ? 'selected' : ''}>${nice(v.name)}</option>`).join('');
   const bar = sel.closest('.audiobar'), note = document.getElementById('au-note');
-  bar.querySelectorAll('button, label').forEach(el => { el.hidden = !cur || el.id === 'au-stop'; });
+  const playing = synth.speaking && !document.getElementById('au-stop').hidden;
+  bar.querySelectorAll('button, label, .au-sep').forEach(el => { el.hidden = !cur || (el.id === 'au-stop' ? !playing : el.id === 'au-play' ? playing : false); });
+  const words = (document.querySelector('.lesson') || document.body).innerText.split(/\s+/).length, mins = Math.max(1, Math.round(words / 150 / Number(S.settings.rate || 1)));
+  const m = document.getElementById('au-min'); if (m) m.textContent = `About ${mins} min`;
   if (note) note.textContent = cur ? '' : (synth.getVoices().length ? 'Listening needs a human-sounding voice, and this device has only robotic ones. Open Supernova in Microsoft Edge, which has free natural voices, or in Safari after adding an Enhanced or Premium English voice in your device settings.' : '');
 }
 if (synth) { synth.onvoiceschanged = fillVoices; new MutationObserver(() => { const el = document.getElementById('au-voice'); if (el && !el.dataset.filled) { el.dataset.filled = '1'; fillVoices(); } }).observe(document.body, { childList: true, subtree: true }); }

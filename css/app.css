@@ -287,10 +287,6 @@ header.top nav{display:flex;gap:4px;flex-wrap:wrap}
 /* path */
 .unit.year.cur h2{color:var(--accent)}
 /* audio */
-.audiobar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 16px;font-size:14px}
-.audiobar .listen{color:var(--accent);font-weight:600;font-size:15px}
-.audiobar select{font:inherit;font-size:14px;max-width:220px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:2px 6px}
-.audiobar .small{flex-basis:100%;margin:0}
 .speaking{background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:4px}
 /* maths */
 .qbox.gen .mathq{font-size:1.35rem;font-family:var(--serif)}
@@ -360,3 +356,27 @@ dl.flist .fact:not(:has(img)){grid-template-columns:1fr}
 .fb.withflag{display:flex;gap:14px;align-items:flex-start;border:0;padding:0;background:none}
 .fb.withflag>.fb{flex:1;margin:0}
 .fb .aflag,.withflag .aflag{flex:none;width:64px;height:48px;object-fit:cover;border:1px solid var(--line);border-radius:3px;margin-top:12px}
+
+/* listen bar: one quiet player control */
+.audiobar{display:inline-flex;flex-wrap:wrap;align-items:center;gap:0;margin:4px 0 20px;padding:6px 14px 6px 6px;border:1px solid var(--line);border-radius:999px;font-family:var(--sans);font-size:14px;max-width:100%}
+.audiobar:has(#au-play[hidden]):has(#au-stop[hidden]){border:0;padding:0}
+.au-btn{display:flex;align-items:center;gap:10px;background:none;border:0;padding:0 4px 0 0;cursor:pointer;color:var(--ink);font:inherit;text-align:left}
+.au-ic{width:34px;height:34px;border-radius:50%;background:var(--accent);flex:none;position:relative}
+.au-ic.play::after{content:'';position:absolute;left:13px;top:10px;border-style:solid;border-width:7px 0 7px 11px;border-color:transparent transparent transparent #fff}
+.au-ic.stop::after{content:'';position:absolute;left:12px;top:12px;width:10px;height:10px;background:#fff;border-radius:2px}
+.au-btn:hover .au-ic{filter:brightness(1.1)}
+.au-txt{display:flex;flex-direction:column;line-height:1.15}.au-txt b{font-weight:600;font-size:14px}
+.au-min{font-size:12px;color:var(--mute)}
+.au-sep{width:1px;height:22px;background:var(--line);margin:0 14px}
+.au-field{display:flex;align-items:center;gap:6px;color:var(--mute);font-size:13px;position:relative}
+.au-field select{appearance:none;-webkit-appearance:none;background:transparent;border:0;color:var(--ink);font:inherit;font-size:14px;font-weight:500;padding:4px 16px 4px 2px;cursor:pointer;max-width:170px;text-overflow:ellipsis}
+.au-field::after{content:'';position:absolute;right:3px;top:50%;margin-top:-3px;width:6px;height:6px;border-right:1.5px solid var(--mute);border-bottom:1.5px solid var(--mute);transform:rotate(45deg) translateY(-2px);pointer-events:none}
+.au-field select:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.au-field select option{background:var(--bg);color:var(--ink)}
+.au-note{flex-basis:100%;margin:0;font-size:13px;color:var(--mute)}.au-note:empty{display:none}
+@media(max-width:600px){.audiobar{border-radius:14px;padding:8px 12px 8px 8px}.au-sep{margin:0 10px}}
+/* date line under lesson titles */
+p.when{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin:-4px 0 14px;font-family:var(--sans);font-size:13px}
+.when-date{text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--mute);font-size:12px}
+.when-link{color:var(--accent);text-decoration:none;font-weight:500}.when-link:hover{text-decoration:underline}
+.audiobar [hidden]{display:none!important}
