@@ -164,6 +164,16 @@ for cdir in DIRS:
     rank = {'basic': 0, 'moderate': 1, 'advanced': 2}
     for a, b in zip(lessons, lessons[1:]):
         if rank[b['level']] < rank[a['level']]: errors.append(f'{cid}: lesson {b["id"]} is {b["level"]} but comes after {a["id"]} ({a["level"]}); levels must run basic, moderate, advanced')
+    for l in lessons:                                           # picture questions: name what the lesson's photo shows
+        ph = next((v for v in l['visuals'] if v['kind'] == 'photo'), None)
+        m = ph and re.search(r'In this lesson: (.+?)\.(?:"|$)', json.dumps(l['sections'], ensure_ascii=False))
+        if not m: continue
+        topics = [t.strip() for t in re.split(r', | and ', m.group(1)) if t.strip()]
+        hit = next((t for t in topics if t.lower() == ph['alt'].lower()), None)
+        if hit and len(topics) >= 3:
+            others = [t for t in topics if t != hit][:3]
+            l['questions'].insert(0, {'type': 'short', 'q': 'The picture shows one of the ideas from this lesson. Which one?', 'a': hit, 'accept': [], 'choices': others,
+                                      'why': f'The photo is {ph["alt"]}.', 'img': ph['src']})
     if course.get('imported'):                                  # past Basic, answer from memory: no multiple-choice fallback
         for l in lessons:
             if l['level'] != 'basic':

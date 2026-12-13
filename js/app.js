@@ -6,6 +6,7 @@ import { addXP, checkAchievements, achievementsHTML, levelHTML, toast } from './
 import { syncInfo, configure, sendCode, verifyCode, signOut, syncNow } from './sync.js';
 import { GEN, mathVisual } from './maths.js';
 import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, worldNow, flagsGrid, flagImg, coverArt, nova } from './visuals.js';
+import { PREMIUM } from './config.js';
 import { tutorReady, grade, reexplain, setKey } from './tutor.js';
 import { refPage, refHub, drillPage, drillAPI } from './reference.js';
 
@@ -28,7 +29,7 @@ function nav(active) {
   return `<header class="top"><div class="wrap"><a class="brand" href="#/">Supernova</a><nav>${a('#/', 'Home', 'today')}${a('#/path', 'Path', 'path')}${a('#/library', 'Library', 'library')}${a('#/courses', 'My courses', 'courses')}${a('#/progress', 'Progress', 'progress')}${a('#/settings', 'Settings', 'settings')}</nav></div></header>`;
 }
 function page(active, inner, cls = '') {
-  app.innerHTML = nav(active) + `<main class="wrap ${cls}">${inner}</main><footer class="wrap foot"><a href="https://noahreal.github.io/SuperNova/legacy/">Old version of Supernova</a> · <a href="https://github.com/NoahReal/SuperNova">Source on GitHub</a> · <a href="#/credits">Photo credits</a></footer>`;
+  app.innerHTML = `<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>` + nav(active) + `<main id="main" tabindex="-1" class="wrap ${cls}">${inner}</main><footer class="wrap foot"><a href="https://noahreal.github.io/SuperNova/legacy/">Old version of Supernova</a> · <a href="https://github.com/NoahReal/SuperNova">Source on GitHub</a> · <a href="#/credits">Photo credits</a> · <a href="#/premium">Premium</a> · <a href="#/cards">Your flashcards</a> · <a href="#/weak">Weak spots</a></footer>`;
   window.scrollTo(0, 0);
 }
 const course = id => INDEX.find(c => c.id === id);
@@ -56,7 +57,7 @@ const minutes = (rev, les) => Math.max(5, Math.round(rev * 0.6 + (les ? 14 : 0))
 async function route() {
   INDEX = await getIndex(); mergeOld();
   const h = location.hash.replace(/^#\/?/, ''), p = h.split('/').map(decodeURIComponent);
-  if (!S.enrolled.length && !['welcome', 'settings', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
+  if (!S.enrolled.length && !['welcome', 'settings', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes', 'weak', 'cards', 'cert', 'premium'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
   try {
     if (!p[0]) return todayView();
     if (p[0] === 'welcome') return welcome();
@@ -68,6 +69,10 @@ async function route() {
     if (p[0] === 'credits') return creditsView();
     if (p[0] === 'quick') return quickQuiz();
     if (p[0] === 'mistakes') return mistakesReview();
+    if (p[0] === 'weak') return weakView();
+    if (p[0] === 'cards') return cardsView(p[1]);
+    if (p[0] === 'cert') return certView(p[1]);
+    if (p[0] === 'premium') return premiumView();
     if (p[0] === 'day') return dayFlow();
     if (p[0] === 'path') return pathView();
     if (p[0] === 'place') return placeTest(p[1], p[2]);
@@ -113,7 +118,7 @@ const STATUS = { taking: 'Taking', paused: 'Paused', done: 'Completed', started:
 function libCard(c, mode) {
   const st = courseStats(c), s = status(c), pct = st.total ? Math.round(st.done / st.total * 100) : 0, g = c.imported ? c.group : 'Deep courses';
   const inner = `<span class="lcover">${cover(c, g)}</span>
-    <span class="lbody"><b>${esc(c.title)}</b><span class="muted">${c.imported ? 'Starter · ' : ''}${c.lessons.length} lessons · ${c.units.length} units</span>
+    <span class="lbody"><b>${esc(c.title)}</b>${isPremium(c) ? premTag() : ''}<span class="muted">${c.imported ? 'Starter · ' : ''}${c.lessons.length} lessons · ${c.units.length} units</span>
     ${st.done ? `<span class="lbar"><i style="width:${pct}%"></i></span>` : ''}${s ? `<span class="lstat ${s}">${STATUS[s]}${st.done && s !== 'done' ? ' · ' + pct + '%' : ''}</span>` : ''}</span>`;
   const data = `data-id="${c.id}" data-title="${esc((c.title + ' ' + g).toLowerCase())}" data-group="${esc(g)}" style="--accent:${c.accent}"`;
   if (mode === 'pick') return `<button class="lcard ${PICK.has(c.id) ? 'sel' : ''}" ${data} aria-pressed="${PICK.has(c.id)}" onclick="SN.pick('${c.id}',this)">${inner}<span class="box" aria-hidden="true"></span></button>`;
@@ -125,14 +130,17 @@ function library(list, mode) {
   list = list.filter(c => !c.merged || S.enrolled.includes(c.id));
   const gs = groups(list);
   if (!gs.some(([g]) => g === LIBG)) LIBG = 'All';
-  return `<div class="lib"><div class="finder"><input type="search" id="find" placeholder="Search ${list.length} courses" oninput="SN.find(this.value)" aria-label="Search courses"></div>
+  return `<div class="lib"><div class="finder"><input type="search" id="find" placeholder="Search ${list.length} courses and every lesson" oninput="SN.find(this.value)" aria-label="Search courses"></div>
   <div class="chips" role="group" aria-label="Subjects">${[['All', list], ...gs].map(([g, cs]) => `<button class="chip ${g === LIBG ? 'on' : ''}" data-g="${esc(g)}" aria-pressed="${g === LIBG}" onclick="SN.libGroup(this,'${esc(g)}')">${esc(g)} <span>${cs.length}</span></button>`).join('')}</div>
   <div class="shelves">${gs.map(([g, cs]) => `<section class="shelf"><div class="shelfhead"><h3>${esc(g)}</h3><button class="linkbtn" onclick="SN.libGroup(document.querySelector('.chip[data-g=&quot;${esc(g)}&quot;]'),'${esc(g)}')">See all ${cs.length}</button></div><div class="lrow">${cs.map(c => libCard(c, mode)).join('')}</div></section>`).join('')}</div>
-  <div class="lgrid">${list.map(c => libCard(c, mode)).join('')}</div><p class="muted lnone" hidden>No course matches that search.</p></div>`;
+  <div class="lgrid">${list.map(c => libCard(c, mode)).join('')}</div><p class="muted lnone" hidden>No course matches that search.</p><div class="lhits"></div></div>`;
 }
 SN.libGroup = (btn, g) => { LIBG = g; document.querySelectorAll('.chips .chip').forEach(b => { b.classList.toggle('on', b === btn); b.setAttribute('aria-pressed', b === btn); }); SN.find(document.getElementById('find').value); };
 SN.find = v => {
   const q = v.trim().toLowerCase(); let n = 0;
+  const hits = document.querySelector('.lhits');
+  if (hits) { const L2 = q.length < 3 ? [] : INDEX.filter(c => !c.merged).flatMap(c => c.lessons.filter(l => l.title.toLowerCase().includes(q)).map(l => ({ c, l }))).slice(0, 40);
+    hits.innerHTML = L2.length ? `<h3 class="sub">Lessons (${L2.length}${L2.length === 40 ? '+' : ''})</h3><ol class="lessons">${L2.map(({ c, l }) => `<li><a href="#/c/${c.id}/${l.id}">${esc(l.title)}</a><span class="st">${esc(c.title)}</span></li>`).join('')}</ol>` : ''; }
   const shelves = LIBG === 'All' && !q, sh = document.querySelector('.shelves'), gr = document.querySelector('.lgrid');
   if (sh) sh.hidden = !shelves; if (gr) gr.hidden = shelves;
   if (shelves) { const none = document.querySelector('.lnone'); if (none) none.hidden = true; return; }
@@ -260,13 +268,15 @@ SN.oneMore = async () => { const fulls = await enrolledFull(), c = fulls.find(x 
 async function todayView() {
   if (!S.setup) { location.hash = '#/setup'; return; }
   const { fulls, gp, due, plan, catchUp } = await planDay();
+  { const s0 = streak(); S.frMark = S.frMark || 0; if (s0 < S.frMark) S.frMark = s0 - (s0 % 7);
+    if (s0 >= S.frMark + 7) { S.frMark = s0 - (s0 % 7); if ((S.freezes || 0) < 2) { S.freezes = (S.freezes || 0) + 1; toast('Streak freeze earned: one missed day will not break your streak.'); } save(); } }
   const D = S.day && S.day.date === today() ? S.day : null, m = minutesOn(today()), g = S.goal.min, pct = Math.min(100, Math.round(m / g * 100));
   const newPlan = D ? D.plan : plan, revN = Math.min(gp.rev, due.items.length), est = Math.round(revN * 0.6 + newPlan.length * 14 + 2);
   const first = course(newPlan[0] || S.enrolled[0]);
   const hr = new Date().getHours(), greet = hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening';
   const done = D && D.step === 'done';
   page('today', `<p class="eyebrow">${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</p><h1>${greet}.</h1>
-  <p class="muted">${streak()} day streak · ${m} of ${g} minutes today</p><div class="bar"><div style="width:${pct}%"></div></div>
+  <p class="muted">${streak()} day streak${S.freezes ? ` · <span title="Each freeze covers one missed study day. You earn one for every 7 days of streak, up to 2.">${S.freezes} streak freeze${S.freezes > 1 ? 's' : ''}</span>` : ''} · ${m} of ${g} minutes today</p><div class="bar"><div style="width:${pct}%"></div></div>
   ${levelHTML()}
   <section class="session ${done ? 'done' : ''}" style="--accent:${first.accent}">
     <p class="eyebrow" style="margin-top:0">Today's session</p>
@@ -301,6 +311,8 @@ async function extrasHTML(fulls) {
   const rows = [
     nx ? `<a class="row" href="#/c/${last.id}/${nx.id}"><div><b>Pick up where you left off</b><p class="muted">${esc(nx.title)} · ${esc(last.title)}</p></div><span class="go">Resume</span></a>` : '',
     anyPassed ? `<a class="row" href="#/quick"><div><b>Daily quiz</b><p class="muted">${quizDone ? `Done today: ${quizDone} of 5. Play again for fun.` : '5 quick questions from everything you know. About 2 minutes, +20 XP bonus.'}</p></div><span class="go">${quizDone ? 'Again' : 'Play'}</span></a>` : '',
+    weakUnits().length ? `<a class="row" href="#/weak"><div><b>Weak spots</b><p class="muted">${weakUnits().length} unit${weakUnits().length > 1 ? 's' : ''} where you get under 70% right</p></div><span class="go">Drill</span></a>` : '',
+    `<a class="row" href="#/cards"><div><b>Your flashcards</b><p class="muted">${(S.cards || []).length ? `${cardsDue().length} due of ${(S.cards || []).length}` : 'Add your own cards and review them with everything else'}</p></div><span class="go">${cardsDue().length ? 'Review' : 'Open'}</span></a>`,
     mist ? `<a class="row" href="#/mistakes"><div><b>Fix your mistakes</b><p class="muted">${mist} question${mist > 1 ? 's' : ''} you got wrong recently</p></div><span class="go">Fix</span></a>` : ''
   ].join('');
   return rows ? `<h2 class="sub">Quick wins</h2><div class="rows extras">${rows}</div>` : '';
@@ -454,6 +466,7 @@ async function progressView() {
   page('progress', `<p class="eyebrow">Your record</p><h1>Progress</h1>
   <section class="progress"><div><b>${streakDays()}</b><span>day streak</span></div><div><b>${passedN}</b><span>lessons understood</span></div><div><b>${kept}</b><span>ideas you can still explain</span></div><div><b>${qN}</b><span>questions in review</span></div></section>
   <h2 class="sub">The last two weeks</h2>${minutesChart()}
+  ${weakUnits().length ? `<p><a class="btn ghost" href="#/weak">See your weak spots (${weakUnits().length})</a></p>` : ''}
   <h2 class="sub">Level and XP</h2>${levelHTML()}
   <h2 class="sub">Achievements</h2>${achievementsHTML()}
   <h2 class="sub">Your goal this week</h2>${weekGoal()}
@@ -478,9 +491,9 @@ function unitBlock(c, u, st) {
 async function courseView(cid) {
   const c = await getCourse(cid), st = courseStats(c);
   const unitHTML = levelBands(c, st);
-  page('courses', `<div class="chead${course(cid) && course(cid).cover ? ' withcover' : ''}" style="--accent:${c.accent}">${course(cid) && course(cid).cover ? `<div class="chcover">${cthumb(cid, 'chimg')}</div>` : ''}<div class="chtext">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.promise)}</p>
+  page('courses', `<div class="chead${course(cid) && course(cid).cover ? ' withcover' : ''}" style="--accent:${c.accent}">${course(cid) && course(cid).cover ? `<div class="chcover">${cthumb(cid, 'chimg')}</div>` : ''}<div class="chtext">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${esc(c.title)}${isPremium(course(cid)) ? ' ' + premTag() : ''}</h1><p class="lead">${esc(c.promise)}</p>${isPremium(course(cid)) && PREMIUM.locked ? `<p class="note">This is a Premium course. <a href="#/premium">See what Premium includes</a>.</p>` : ''}
   <div class="bar"><div style="width:${st.done / st.total * 100}%"></div></div><p class="muted">${st.done} of ${st.total} lessons understood</p>
-  ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}</div></div>
+  ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}${(S.units[cid + '/final'] || {}).best >= 80 ? ` <a class="btn ghost" href="#/cert/${cid}">Your certificate</a>` : ''}</div></div>
   ${cid === 'religions' ? `<section class="refbox"><h2>Reference</h2><p class="muted">Go deeper alongside the lessons.</p><div class="refgrid">
     <a href="#/ref/religions">Religions in depth</a><a href="#/ref/scripture">Scriptures in order: drills</a><a href="#/ref/trees">Denomination trees</a><a href="#/ref/timeline">Timeline</a><a href="#/ref/figures">407 figures</a><a href="#/ref/texts">Texts in context</a></div></section>` : ''}
   <nav class="tabs">${c.timeline !== false ? `<a href="#/timeline/${cid}">Course timeline</a>` : ''}${(c.people || []).length ? `<a href="#/people/${cid}">People (${c.people.length})</a>` : ''}${allDone(c) ? `<a href="#/final/${cid}">Final exam${S.units[cid + '/final'] ? ' (best ' + S.units[cid + '/final'].best + '%)' : ''}</a>` : `<span class="muted">Final exam opens when every unit is done</span>`}</nav>
@@ -644,6 +657,7 @@ const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { c
 // A flag image or a highlighted map shown with a question. The world map loads once, the first time it is needed.
 function qVisual(q) {
   let out = q.flag ? flagImg(q.flag) : '';
+  if (q.img) out += `<figure class="qimg"><img src="${esc(q.img)}" alt="A photo from the lesson" onerror="SN.unpack(this)"></figure>`;
   if (q.map) {
     const w = worldNow();
     if (w) out += worldMap(w, q.map, true);
@@ -898,3 +912,82 @@ document.addEventListener('click', async e => { const g = e.target.closest('.tn'
 drillAPI(SN);
 route();
 if ('serviceWorker' in navigator && /github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+
+// ================= Premium label =================
+function isPremium(c) { return !!c && (PREMIUM.groups.includes(c.group) || PREMIUM.courses.includes(c.id)); }
+const premTag = () => `<span class="prem" title="Premium. Free for now while Supernova is being built.">Premium</span>`;
+function premiumView() {
+  const cs = INDEX.filter(c => !c.merged && isPremium(c));
+  page('', `<p class="eyebrow">Supernova</p><h1>Premium ${premTag()}</h1>
+  <p class="lead">${PREMIUM.locked ? 'Premium unlocks the courses and tools below.' : 'Everything marked Premium is open to everyone for now. It will move behind a plan later; your progress in it is kept either way.'}</p>
+  <h2 class="sub">Premium tools</h2><div class="rows extras"><a class="row" href="#/cards"><div><b>Your own flashcards</b><p class="muted">Write cards and review them on the same schedule as your lessons</p></div></a>
+  <a class="row" href="#/weak"><div><b>Weak-spots drill</b><p class="muted">Find the units you get wrong most and drill just those</p></div></a>
+  <div class="row"><div><b>Certificates</b><p class="muted">A printable certificate for every course final you pass at 80% or more</p></div></div></div>
+  <h2 class="sub">Premium courses (${cs.length})</h2><div class="lgrid">${cs.map(c => libCard(c, 'browse')).join('')}</div>`);
+}
+
+// ================= Weak spots =================
+function weakUnits() {
+  return Object.entries((S.prof || {}).unit || {}).filter(([, v]) => v.n >= 4 && v.ok / v.n < 0.7)
+    .map(([k, v]) => { const [cid, uid] = k.split('/'), c = course(cid), u = c && c.units.find(x => x.id === uid); return u ? { cid, uid, c, u, pct: Math.round(v.ok / v.n * 100), n: v.n } : null; })
+    .filter(Boolean).sort((a, b) => a.pct - b.pct);
+}
+async function weakView(arg) {
+  const ws = weakUnits(), all = Object.entries((S.prof || {}).unit || {}).filter(([, v]) => v.n >= 4);
+  const hard = Object.entries(S.q).filter(([, v]) => (v.lapses || 0) >= 1 || v.failedLast).sort((a, b) => (b[1].lapses || 0) - (a[1].lapses || 0)).slice(0, 12);
+  const fulls = await Promise.all([...new Set(hard.map(([k]) => k.split('/')[0]))].map(getCourse));
+  const qOf = k => { const [cid, lid, i] = k.split('/'), f = fulls.find(x => x.id === cid), l = f && f.lessons.find(x => x.id === lid); return l && l.questions[+i] ? { l, q: l.questions[+i], cid } : null; };
+  page('progress', `<p class="eyebrow">Your record ${premTag()}</p><h1>Weak spots</h1>
+  <p class="lead">Units where you get fewer than 7 in 10 questions right, worst first. Drill one: ten questions from the lessons you have passed there.</p>
+  ${ws.length ? `<div class="rows weak">${ws.map(w => `<div class="row"><div><b>${esc(w.u.title)}</b><p class="muted">${esc(w.c.title)} · ${w.n} answers</p><span class="lbar wk"><i style="width:${w.pct}%"></i></span></div><span class="wpct">${w.pct}%</span><button class="btn ghost" onclick="SN.drillUnit('${w.cid}','${esc(w.uid)}')">Drill</button></div>`).join('')}</div>`
+    : `<p class="note">${all.length ? 'No weak spots: every unit you have answered at least four questions in is at 70% or better.' : 'Answer a few more questions first. A unit shows up here once you have answered four or more questions in it.'}</p>`}
+  ${hard.length ? `<h2 class="sub">Questions that keep tripping you up</h2><ol class="missed">${hard.map(([k, v]) => { const x = qOf(k); return x ? `<li><p>${esc(x.q.q)}</p><p class="muted">Missed ${v.lapses || 1} time${(v.lapses || 1) > 1 ? 's' : ''} · <a href="#/c/${x.cid}/${x.l.id}">${esc(x.l.title)}</a></p></li>` : ''; }).join('')}</ol>` : ''}`);
+}
+SN.drillUnit = async (cid, uid) => {
+  const c = await getCourse(cid), ls = c.lessons.filter(l => l.unit === uid && passed(cid, l.id));
+  const items = shuffle(ls.flatMap(l => l.questions.map((q, i) => ({ lesson: l, q, i, key: `${cid}/${l.id}/${i}`, c, cid })).filter(x => !['explain', 'gen'].includes(x.q.type)))).slice(0, 10);
+  if (!items.length) return alert('Pass a lesson in this unit first.');
+  startTest(c, `Drill: ${c.units.find(u => u.id === uid).title}`, `${cid}/drill-${uid}`, items);
+};
+
+// ================= Your own flashcards =================
+const cardsDue = () => (S.cards || []).filter(x => !x.st || x.st.due <= Date.now());
+let CD = null;
+function cardsView(mode) {
+  S.cards = S.cards || [];
+  if (mode === 'review') { CD = { list: shuffle(cardsDue()).slice(0, 30), i: 0, shown: false }; return renderCard(); }
+  const due = cardsDue().length;
+  page('', `<p class="eyebrow">Study ${premTag()}</p><h1>Your flashcards</h1>
+  <p class="lead">Cards you write yourself, scheduled like your lessons: the ones you find hard come back sooner.</p>
+  ${S.cards.length ? `<p>${due ? `<a class="btn big" href="#/cards/review">Review ${due} due card${due > 1 ? 's' : ''}</a>` : '<span class="muted">Nothing due. Cards come back when you are about to forget them.</span>'}</p>` : ''}
+  <section class="cardform"><h2 class="sub">Add a card</h2>
+  <label>Front (question)<textarea id="cq" rows="2" placeholder="What is the capital of Australia?"></textarea></label>
+  <label>Back (answer)<textarea id="ca" rows="2" placeholder="Canberra"></textarea></label>
+  <label>Topic (optional)<input id="ct" placeholder="Geography"></label>
+  <button class="btn" onclick="SN.addCard()">Add card</button></section>
+  ${S.cards.length ? `<h2 class="sub">All cards (${S.cards.length})</h2><div class="rows cards">${S.cards.map((x, i) => `<div class="row"><div><b>${esc(x.q)}</b><p class="muted">${esc(x.a)}${x.t ? ' · ' + esc(x.t) : ''}${x.st ? ' · next ' + new Date(x.st.due).toLocaleDateString() : ' · new'}</p></div><button class="linkbtn" onclick="SN.delCard(${i})">Delete</button></div>`).join('')}</div>` : ''}`);
+}
+SN.addCard = () => { const q = document.getElementById('cq').value.trim(), a = document.getElementById('ca').value.trim(), t = document.getElementById('ct').value.trim();
+  if (!q || !a) return alert('Write both a front and a back.'); S.cards = S.cards || []; S.cards.unshift({ id: Date.now().toString(36), q, a, t, st: null }); save(); cardsView(); };
+SN.delCard = i => { if (!confirm('Delete this card?')) return; S.cards.splice(i, 1); save(); cardsView(); };
+function renderCard() {
+  const x = CD.list[CD.i];
+  if (!x) { page('', `<h1>Cards done</h1><p class="lead">You reviewed ${CD.list.length} card${CD.list.length === 1 ? '' : 's'}.</p><a class="btn" href="#/cards">Back to your cards</a>`); return; }
+  page('', `<p class="eyebrow">Your flashcards · ${CD.i + 1} of ${CD.list.length}</p><div class="flash"><p class="q">${esc(x.q)}</p>
+  ${CD.shown ? `<p class="fa">${esc(x.a)}</p><div class="actions grades">${[[1, 'Forgot'], [2, 'Hard'], [3, 'Good'], [4, 'Easy']].map(([g, n]) => `<button class="btn ${g === 3 ? '' : 'ghost'}" onclick="SN.gradeCard(${g})">${n}</button>`).join('')}</div>`
+    : `<button class="btn" onclick="SN.showCard()">Show the answer</button>`}</div>`, 'narrow');
+}
+SN.showCard = () => { CD.shown = true; renderCard(); };
+SN.gradeCard = g => { const x = CD.list[CD.i]; x.st = schedule(x.st, g); if (g > 1) addXP(5, 'flashcard'); save(); CD.i++; CD.shown = false; renderCard(); };
+
+// ================= Certificates =================
+function certView(cid) {
+  const c = course(cid), r = S.units[cid + '/final'];
+  if (!c || !r || r.best < 80) { page('', `<h1>No certificate yet</h1><p class="lead">Pass ${c ? esc(c.title) + "'s" : 'a course'} final exam with 80% or more and your certificate appears here.</p>${c ? `<a class="btn" href="#/c/${cid}">Back to the course</a>` : ''}`); return; }
+  const nm = S.certName || '';
+  page('', `<div class="noprint"><p class="eyebrow">Certificate ${premTag()}</p><label>Name on the certificate <input id="certn" value="${esc(nm)}" oninput="SN.certName(this.value)" placeholder="Your name"></label> <button class="btn ghost" onclick="print()">Print or save as PDF</button></div>
+  <div class="cert" style="--accent:${c.accent}"><p class="eyebrow">Supernova · Certificate of completion</p><p class="cn" id="certshow">${esc(nm || 'Your name')}</p><p>has completed every lesson of</p><h1>${esc(c.title)}</h1>
+  <p>${c.lessons.length} lessons across ${c.units.length} units, and passed the final exam with <b>${r.best}%</b>.</p><p class="muted">${new Date(r.date + 'T12:00').toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' })}</p>${nova ? `<div class="cmark">${nova(48)}</div>` : ''}</div>`, 'narrow');
+}
+SN.certName = v => { S.certName = v; save(); const el = document.getElementById('certshow'); if (el) el.textContent = v || 'Your name'; };

@@ -154,13 +154,14 @@ export function dayStatus(d) {
 }
 // The streak counts days met or partly met. Rest days and one missed day per week are forgiven.
 export function streak() {
-  let n = 0, free = 1, week = null;
+  let n = 0, free = 1, week = null, spare = S.freezes || 0;   // freezes: earned one per 7 days of streak, at most 2
   for (let i = 0; i < 3650; i++) {
     const t = Date.now() - i * 864e5, d = dstr(t), st = dayStatus(d), wk = Math.floor((t / 864e5 + 4) / 7);
     if (wk !== week) { week = wk; free = 1; }
     if (st === 'met' || st === 'part') n++;
     else if (st === 'open' || st === 'rest') continue;
     else if (st === 'miss' && free && n) { free = 0; continue; }
+    else if (st === 'miss' && spare && n) { spare--; continue; }
     else break;
   }
   return n;

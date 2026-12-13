@@ -46,6 +46,8 @@ export function mergeState(local, remote) {
     journal: eachKey(local.journal, remote.journal, (a, b) => String(a).length >= String(b).length ? a : b),
     levels: { ...remote.levels, ...local.levels }, units: { ...remote.units, ...local.units }, mergedDone: { ...remote.mergedDone, ...local.mergedDone },
     feedback: [...(remote.feedback || []), ...(local.feedback || [])].filter((f, i, all) => all.findIndex(g => JSON.stringify(g) === JSON.stringify(f)) === i),
+    cards: [...new Map([...(remote.cards || []), ...(local.cards || [])].map(c => [c.id, c])).values()],
+    freezes: Math.max(local.freezes || 0, remote.freezes || 0),
     mod: Math.max(local.mod || 0, remote.mod || 0) };
 }
 const forServer = s => ({ ...s, settings: { ...s.settings, tutorKey: undefined } });
