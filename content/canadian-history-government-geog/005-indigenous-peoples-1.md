@@ -2,7 +2,7 @@
 id: indigenous-peoples-1
 title: Treaties, Indian Act (deep dive) and Residential schools (deep dive)
 unit: indigenous-peoples
-visuals: cmap:Treaties ; Indian Act (deep dive) ; Residential schools (deep dive) ; Truth and Reconciliation ; Louis Riel (deep dive) ; Section 35 ; Haudenosaunee ; Oka Crisis (deep dive) | links
+visuals: photo:Treaty | links
 ---
 
 ## Why it matters

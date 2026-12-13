@@ -2,7 +2,7 @@
 id: world-landmarks-1
 title: Great Pyramid of Giza, Stonehenge and Great Wall of China
 unit: world-landmarks
-visuals: cmap:Great Pyramid of Giza ; Stonehenge ; Great Wall of China ; Parthenon ; Petra ; Colosseum ; Pantheon | map:Greece ; China | links
+visuals: photo:Great Pyramid of Giza | map:Greece ; China | links
 ---
 
 ## Why it matters

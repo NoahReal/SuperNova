@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Sourdough, Brining and Resting meat
 unit: extra-depth-ii
-visuals: cmap:Sourdough ; Brining ; Resting meat ; Searing ; Doneness ; Danger zone ; Cross-contamination ; Salt | links
+visuals: photo:Sourdough | links
 builds_on: extra-depth-ii-1
 ---
 

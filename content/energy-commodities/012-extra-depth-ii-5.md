@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Speculators, Negative oil price and Renewable
 unit: extra-depth-ii
-visuals: cmap:Speculators ; Negative oil price ; Renewable ; EV demand ; Energy transition ; Carbon price | links
+visuals: photo:Speculation | links
 builds_on: extra-depth-ii-4
 ---
 

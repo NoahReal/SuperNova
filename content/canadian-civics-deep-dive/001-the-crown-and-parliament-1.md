@@ -2,7 +2,7 @@
 id: the-crown-and-parliament-1
 title: Constitutional monarchy, Governor General role and Royal assent
 unit: the-crown-and-parliament
-visuals: cmap:Constitutional monarchy ; Governor General role ; Royal assent ; House of Commons ; Senate ; Senate regions ; Sober second thought ; Money bills | map:Canada | links
+visuals: photo:Constitutional monarchy | map:Canada | links
 ---
 
 ## Why it matters

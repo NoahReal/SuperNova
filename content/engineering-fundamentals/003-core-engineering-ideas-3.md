@@ -2,7 +2,7 @@
 id: core-engineering-ideas-3
 title: Heat transfer modes, Power vs energy and Systems thinking
 unit: core-engineering-ideas
-visuals: cmap:Heat transfer modes ; Power vs energy ; Systems thinking ; Prototyping ; Reliability bathtub ; Tolerances ; Sustainability lifecycle ; Civil vs mechanical vs electrical | links
+visuals: photo:Systems thinking | links
 builds_on: core-engineering-ideas-2
 ---
 

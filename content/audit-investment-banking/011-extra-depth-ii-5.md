@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Due diligence, Merger model and Accretive
 unit: extra-depth-ii
-visuals: cmap:Due diligence ; Merger model ; Accretive ; Hostile takeover ; Divestiture ; Spin-off ; Leveraged finance | links
+visuals: photo:Due diligence | links
 builds_on: extra-depth-ii-4
 ---
 

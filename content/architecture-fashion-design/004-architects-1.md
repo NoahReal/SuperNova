@@ -2,7 +2,7 @@
 id: architects-1
 title: Imhotep, Vitruvius and Filippo Brunelleschi
 unit: architects
-visuals: cmap:Imhotep ; Vitruvius ; Filippo Brunelleschi ; Andrea Palladio ; Christopher Wren ; Antoni Gaudí ; Louis Sullivan | links
+visuals: photo:Imhotep | links
 ---
 
 ## Why it matters

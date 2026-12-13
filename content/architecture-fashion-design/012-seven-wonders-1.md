@@ -2,7 +2,7 @@
 id: seven-wonders-1
 title: Great Pyramid of Giza, Hanging Gardens of Babylon and Statue of Zeus at Olympia
 unit: seven-wonders
-visuals: cmap:Great Pyramid of Giza ; Hanging Gardens of Babylon ; Statue of Zeus at Olympia ; Temple of Artemis ; Mausoleum at Halicarnassus ; Colossus of Rhodes ; Lighthouse of Alexandria | links
+visuals: photo:Hanging Gardens of Babylon | links
 ---
 
 ## Why it matters

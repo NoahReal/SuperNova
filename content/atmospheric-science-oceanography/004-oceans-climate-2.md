@@ -2,7 +2,7 @@
 id: oceans-climate-2
 title: Albedo feedback, Milankovitch cycles and Climate vs weather
 unit: oceans-climate
-visuals: cmap:Albedo feedback ; Milankovitch cycles ; Climate vs weather ; Carbon cycle ; Climate sensitivity | links
+visuals: photo:Milankovitch cycles | links
 builds_on: oceans-climate-1
 ---
 

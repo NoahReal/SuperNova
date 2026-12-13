@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Solar system, Asteroid belt and Kuiper belt
 unit: extra-depth-ii
-visuals: cmap:Solar system ; Asteroid belt ; Kuiper belt ; Oort cloud | links
+visuals: photo:Solar System | links
 builds_on: extra-depth-ii-4
 ---
 

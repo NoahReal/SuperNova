@@ -2,7 +2,7 @@
 id: atmosphere-weather-2
 title: Fronts, Hurricane formation and El Nino
 unit: atmosphere-weather
-visuals: cmap:Fronts ; Hurricane formation ; El Nino ; Adiabatic cooling ; Ozone layer | links
+visuals: photo:Tropical cyclogenesis | links
 builds_on: atmosphere-weather-1
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: FSC, Deforestation and Wildfire
 unit: extra-depth-ii
-visuals: cmap:FSC ; Deforestation ; Wildfire ; Aquaculture ; Overfishing ; Fish quota ; Bycatch | links
+visuals: photo:Overfishing | links
 builds_on: extra-depth-ii-4
 ---
 

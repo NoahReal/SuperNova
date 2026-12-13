@@ -2,7 +2,7 @@
 id: cities-5
 title: Moscow, Saint Petersburg and Kyiv
 unit: cities
-visuals: cmap:Moscow ; Saint Petersburg ; Kyiv ; Manchester ; Liverpool ; Glasgow ; Lyon ; Marseille | map:Ukraine ; Russia ; France | links
+visuals: photo:Moscow | map:Ukraine ; Russia ; France | links
 builds_on: cities-4
 ---
 

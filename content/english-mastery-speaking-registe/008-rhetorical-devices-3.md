@@ -2,7 +2,7 @@
 id: rhetorical-devices-3
 title: Personification, Paradox and Ethos pathos logos
 unit: rhetorical-devices
-visuals: cmap:Personification ; Paradox ; Ethos pathos logos ; Zeugma ; Asyndeton ; Allusion ; Pun ; Bathos | links
+visuals: photo:Personification | links
 builds_on: rhetorical-devices-2
 ---
 

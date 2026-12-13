@@ -2,7 +2,7 @@
 id: argument-craft-1
 title: Ethos pathos logos, Burden of proof (deep dive) and Rebuttal structure
 unit: argument-craft
-visuals: cmap:Ethos pathos logos ; Burden of proof (deep dive) ; Rebuttal structure ; Steelmanning (deep dive) ; Slippery slope (deep dive) ; False dilemma ; Red herring (deep dive) ; Cross-examination (deep dive) | links
+visuals: photo:Modes of persuasion | links
 ---
 
 ## Why it matters

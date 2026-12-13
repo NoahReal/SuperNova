@@ -2,7 +2,7 @@
 id: deep-dive-more-engineeri-2
 title: Transformers, Beam design and Concrete and steel
 unit: deep-dive-more-engineeri
-visuals: cmap:Transformers ; Beam design ; Concrete and steel ; Material selection ; Reliability and redundancy ; Systems engineering | links
+visuals: photo:Concrete | links
 builds_on: deep-dive-more-engineeri-1
 ---
 

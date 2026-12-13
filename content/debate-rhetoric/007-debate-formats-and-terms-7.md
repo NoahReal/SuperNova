@@ -2,7 +2,7 @@
 id: debate-formats-and-terms-7
 title: Policy debate, British Parliamentary (BP) and World Schools Debate
 unit: debate-formats-and-terms
-visuals: cmap:Policy debate ; British Parliamentary (BP) ; World Schools Debate ; Oxford-style debate ; Lincoln-Douglas debates (1858) ; Cicero's rhetoric ; Socratic method ; Dialectic | links
+visuals: photo:Socratic method | links
 builds_on: debate-formats-and-terms-6
 ---
 

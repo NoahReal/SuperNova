@@ -2,7 +2,7 @@
 id: logical-fallacies-2
 title: Appeal to nature, Appeal to emotion and Appeal to ignorance
 unit: logical-fallacies
-visuals: cmap:Appeal to nature ; Appeal to emotion ; Appeal to ignorance ; Appeal to fear ; Appeal to pity ; False dilemma (false dichotomy) ; Begging the question (circular reasoning ; Hasty generalization | links
+visuals: photo:Argument from ignorance | links
 builds_on: logical-fallacies-1
 ---
 

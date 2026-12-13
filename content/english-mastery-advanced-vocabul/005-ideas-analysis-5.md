@@ -2,7 +2,7 @@
 id: ideas-analysis-5
 title: Preclude, Engender and Perpetuate
 unit: ideas-analysis
-visuals: cmap:Preclude ; Engender ; Perpetuate ; Abate ; Proliferate | links
+visuals: photo:Matching preclusion | links
 builds_on: ideas-analysis-4
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Irrigation, Green Revolution and Monoculture
 unit: extra-depth-ii
-visuals: cmap:Irrigation ; Green Revolution ; Monoculture ; Yield ; Hybrid seeds ; GMO ; Pesticides | links
+visuals: photo:Irrigation | links
 builds_on: extra-depth-ii-1
 ---
 

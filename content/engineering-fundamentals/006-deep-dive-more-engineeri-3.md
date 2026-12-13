@@ -2,7 +2,7 @@
 id: deep-dive-more-engineeri-3
 title: Failure analysis, Hydraulics and Lean manufacturing
 unit: deep-dive-more-engineeri
-visuals: cmap:Failure analysis ; Hydraulics ; Lean manufacturing ; Six Sigma ; CAD | links
+visuals: photo:Hydraulics | links
 builds_on: deep-dive-more-engineeri-2
 ---
 

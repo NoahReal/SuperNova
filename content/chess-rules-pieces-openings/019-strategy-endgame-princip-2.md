@@ -2,7 +2,7 @@
 id: strategy-endgame-princip-2
 title: Knight outposts, Bishop pair and Open files
 unit: strategy-endgame-princip
-visuals: cmap:Knight outposts ; Bishop pair ; Open files ; Tempo ; Prophylaxis ; Fianchetto | links
+visuals: photo:Tempo | links
 builds_on: strategy-endgame-princip-1
 ---
 

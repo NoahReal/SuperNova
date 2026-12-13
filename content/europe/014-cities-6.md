@@ -2,7 +2,7 @@
 id: cities-6
 title: Nice, Seville and Porto
 unit: cities
-visuals: cmap:Nice ; Seville ; Porto ; Kraków ; Dubrovnik ; Belgrade ; Bucharest ; Sofia | links
+visuals: photo:Nice | links
 builds_on: cities-5
 ---
 

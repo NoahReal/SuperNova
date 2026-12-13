@@ -2,7 +2,7 @@
 id: debate-formats-and-terms-1
 title: Resolution, Motion and Affirmative
 unit: debate-formats-and-terms
-visuals: cmap:Resolution ; Motion ; Affirmative ; Negative ; Proposition (Government) ; Opposition ; Burden of proof ; Burden of rejoinder | links
+visuals: photo:Motion | links
 ---
 
 ## Why it matters

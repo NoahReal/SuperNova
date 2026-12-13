@@ -2,7 +2,7 @@
 id: early-church-the-first-s-4
 title: Monasticism, Rule of Benedict and Gregory the Great
 unit: early-church-the-first-s
-visuals: cmap:Monasticism ; Rule of Benedict ; Gregory the Great ; Synod of Whitby ; Rise of Islam and the church ; Pentarchy | map:Syria ; Egypt | links
+visuals: photo:Rule of Saint Benedict | map:Syria ; Egypt | links
 builds_on: early-church-the-first-s-3
 ---
 

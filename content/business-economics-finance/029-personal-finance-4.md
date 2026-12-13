@@ -2,7 +2,7 @@
 id: personal-finance-4
 title: Dividend investing, Taxes (Canada) and Marginal vs average tax rate
 unit: personal-finance
-visuals: cmap:Dividend investing ; Taxes (Canada) ; Marginal vs average tax rate ; Insurance ; Net worth ; FIRE ; Scams | map:Canada | links
+visuals: photo:Insurance | map:Canada | links
 builds_on: personal-finance-3
 ---
 

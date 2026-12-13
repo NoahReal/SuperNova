@@ -2,7 +2,7 @@
 id: deep-dive-oil-gas-power-3
 title: Cobalt supply, Wheat and food prices and Hedging with futures
 unit: deep-dive-oil-gas-power
-visuals: cmap:Cobalt supply ; Wheat and food prices ; Hedging with futures ; Carbon credits ; Hydrogen economy ; Energy transition minerals | map:Democratic Republic of the Congo ; Ukraine ; Russia | links
+visuals: photo:Wheat | map:Democratic Republic of the Congo ; Ukraine ; Russia | links
 builds_on: deep-dive-oil-gas-power-2
 ---
 

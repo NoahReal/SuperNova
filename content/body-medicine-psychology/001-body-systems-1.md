@@ -2,7 +2,7 @@
 id: body-systems-1
 title: Skeletal, Muscular and Circulatory
 unit: body-systems
-visuals: cmap:Skeletal ; Muscular ; Circulatory ; Respiratory ; Digestive ; Nervous | links
+visuals: photo:Skeleton | links
 ---
 
 ## Why it matters

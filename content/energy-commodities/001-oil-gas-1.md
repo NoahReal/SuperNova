@@ -2,7 +2,7 @@
 id: oil-gas-1
 title: Inelastic demand, OPEC and spare capacity and Shale economics
 unit: oil-gas
-visuals: cmap:Inelastic demand ; OPEC and spare capacity ; Shale economics ; LNG ; Refining crack spread | map:Saudi Arabia | links
+visuals: photo:Liquefied natural gas | map:Saudi Arabia | links
 ---
 
 ## Why it matters

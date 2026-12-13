@@ -2,7 +2,7 @@
 id: cities-1
 title: London, Paris and Berlin
 unit: cities
-visuals: cmap:London ; Paris ; Berlin ; Madrid ; Rome ; Amsterdam ; Brussels ; Vienna | map:Spain | links
+visuals: photo:London | map:Spain | links
 ---
 
 ## Why it matters

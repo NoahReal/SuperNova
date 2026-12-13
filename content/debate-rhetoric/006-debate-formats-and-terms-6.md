@@ -2,7 +2,7 @@
 id: debate-formats-and-terms-6
 title: Signposting, Prep time and Ballot
 unit: debate-formats-and-terms
-visuals: cmap:Signposting ; Prep time ; Ballot ; Reason for decision (RFD) ; Judge paradigm ; Break ; Lincoln-Douglas debate ; Public Forum debate | links
+visuals: photo:Traffic sign | links
 builds_on: debate-formats-and-terms-5
 ---
 

@@ -2,7 +2,7 @@
 id: inflation-and-prices-2
 title: Real vs nominal, Shrinkflation and Core inflation
 unit: inflation-and-prices
-visuals: cmap:Real vs nominal ; Shrinkflation ; Core inflation ; Wage-price spiral ; Hyperinflation ; Indexing ; Rule of 72 | map:Zimbabwe ; Germany | links
+visuals: photo:Shrinkflation | map:Zimbabwe ; Germany | links
 builds_on: inflation-and-prices-1
 ---
 

@@ -2,7 +2,7 @@
 id: finance-4
 title: Venture capital, Investment banking and Big Five Canadian banks
 unit: finance
-visuals: cmap:Venture capital ; Investment banking ; Big Five Canadian banks ; Hedge funds ; Wealth management ; Credit rating ; Interest rates and the yield curve ; Cryptocurrency | links
+visuals: photo:Investment banking | links
 builds_on: finance-3
 ---
 

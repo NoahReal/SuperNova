@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Independence, SOX and PCAOB
 unit: extra-depth-ii
-visuals: cmap:Independence ; SOX ; PCAOB ; Big Four ; Forensic ; Investment banking ; Glass-Steagall | links
+visuals: photo:Independence | links
 builds_on: extra-depth-ii-2
 ---
 

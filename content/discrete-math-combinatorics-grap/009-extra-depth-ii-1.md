@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Sets, Intersection and Complement
 unit: extra-depth-ii
-visuals: cmap:Sets ; Intersection ; Complement ; Cardinality ; Power set ; Inclusion-exclusion ; Rule of product ; Rule of sum | links
+visuals: photo:Intersection | links
 ---
 
 ## Why it matters

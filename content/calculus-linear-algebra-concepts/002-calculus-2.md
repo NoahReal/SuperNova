@@ -2,7 +2,7 @@
 id: calculus-2
 title: Exponential growth, Partial derivatives and Gradient descent
 unit: calculus
-visuals: cmap:Exponential growth ; Partial derivatives ; Gradient descent ; Derivative as slope ; Derivative notation ; Power rule ; Product rule ; Quotient rule | links
+visuals: photo:Exponential growth | links
 builds_on: calculus-1
 ---
 

@@ -2,7 +2,7 @@
 id: architecture-styles-3
 title: Art Deco, Bauhaus / International Style and Brutalism
 unit: architecture-styles
-visuals: cmap:Art Deco ; Bauhaus / International Style ; Brutalism ; Postmodernism ; Deconstructivism ; High-tech ; Sustainable / green | links
+visuals: photo:Art Deco | links
 builds_on: architecture-styles-2
 ---
 

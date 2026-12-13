@@ -2,7 +2,7 @@
 id: extra-depth-iii-1
 title: Spot price, Strategic reserve and Heating oil
 unit: extra-depth-iii
-visuals: cmap:Spot price ; Strategic reserve ; Heating oil ; Capacity ; Merchant | links
+visuals: photo:Strategic reserve | links
 ---
 
 ## Why it matters

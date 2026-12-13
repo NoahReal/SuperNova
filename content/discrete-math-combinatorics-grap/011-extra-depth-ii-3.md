@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Proof by contradiction, Proof by contrapositive and Strong induction
 unit: extra-depth-ii
-visuals: cmap:Proof by contradiction ; Proof by contrapositive ; Strong induction ; Relations ; Functions ; Bijection ; Modular ; Graph basics | links
+visuals: photo:Reductio ad absurdum | links
 builds_on: extra-depth-ii-2
 ---
 

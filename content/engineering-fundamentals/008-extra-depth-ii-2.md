@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Beam, Truss and Arch
 unit: extra-depth-ii
-visuals: cmap:Beam ; Truss ; Arch ; Suspension bridge ; Concrete ; Steel ; Corrosion ; Thermodynamics | links
+visuals: photo:Truss | links
 builds_on: extra-depth-ii-1
 ---
 

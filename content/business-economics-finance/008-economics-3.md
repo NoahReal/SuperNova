@@ -2,7 +2,7 @@
 id: economics-3
 title: Business cycle, Recession and Fiscal policy
 unit: economics
-visuals: cmap:Business cycle ; Recession ; Fiscal policy ; Monetary policy ; Central bank ; Quantitative easing ; Exchange rates ; Balance of trade | map:Canada | links
+visuals: photo:Fiscal policy | map:Canada | links
 builds_on: economics-2
 ---
 

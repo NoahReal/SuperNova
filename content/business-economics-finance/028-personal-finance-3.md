@@ -2,7 +2,7 @@
 id: personal-finance-3
 title: Mortgages, Student loans and Index investing
 unit: personal-finance
-visuals: cmap:Mortgages ; Student loans ; Index investing ; Asset allocation ; Dollar-cost averaging ; MER / fees ; Robo-advisors | map:Canada | links
+visuals: photo:Mortgage | map:Canada | links
 builds_on: personal-finance-2
 ---
 

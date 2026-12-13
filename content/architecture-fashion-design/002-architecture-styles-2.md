@@ -2,7 +2,7 @@
 id: architecture-styles-2
 title: Baroque, Neoclassical and Gothic Revival
 unit: architecture-styles
-visuals: cmap:Baroque ; Neoclassical ; Gothic Revival ; Georgian / Colonial ; Victorian ; Beaux-Arts ; Art Nouveau ; Chicago School / early skyscrapers | map:Canada | links
+visuals: photo:Baroque | map:Canada | links
 builds_on: architecture-styles-1
 ---
 

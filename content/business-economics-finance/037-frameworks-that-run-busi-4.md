@@ -2,7 +2,7 @@
 id: frameworks-that-run-busi-4
 title: Disruptive innovation, Break-even analysis and Debt vs equity financing
 unit: frameworks-that-run-busi
-visuals: cmap:Disruptive innovation ; Break-even analysis ; Debt vs equity financing ; Compound annual growth rate ; Brand equity | links
+visuals: photo:Disruptive innovation | links
 builds_on: frameworks-that-run-busi-3
 ---
 

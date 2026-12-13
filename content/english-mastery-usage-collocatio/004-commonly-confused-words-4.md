@@ -2,7 +2,7 @@
 id: commonly-confused-words-4
 title: Literally, Bring vs take and Borrow vs lend
 unit: commonly-confused-words
-visuals: cmap:Literally ; Bring vs take ; Borrow vs lend ; Sceptical vs cynical ; Ironic ; Compliment vs flatter ; Anxious vs eager | links
+visuals: photo:Irony | links
 builds_on: commonly-confused-words-3
 ---
 

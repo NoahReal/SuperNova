@@ -2,7 +2,7 @@
 id: housing-and-mortgages-1
 title: Mortgage basics, Amortization and Mortgage term
 unit: housing-and-mortgages
-visuals: cmap:Mortgage basics ; Amortization ; Mortgage term ; Down payment ; Mortgage insurance ; Stress test | map:Canada | links
+visuals: photo:Mortgage | map:Canada | links
 ---
 
 ## Why it matters

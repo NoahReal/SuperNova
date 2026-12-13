@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Dew point, Cloud formation and Hurricane
 unit: extra-depth-ii
-visuals: cmap:Dew point ; Cloud formation ; Hurricane ; Saffir-Simpson ; Tornado ; Monsoon ; ENSO ; La Nina | links
+visuals: photo:Dew point | links
 builds_on: extra-depth-ii-1
 ---
 

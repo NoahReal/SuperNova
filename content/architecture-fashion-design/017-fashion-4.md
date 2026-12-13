@@ -2,7 +2,7 @@
 id: fashion-4
 title: Roots, Canada Goose and Aritzia
 unit: fashion
-visuals: cmap:Roots ; Canada Goose ; Aritzia ; Fashion weeks ; Met Gala | map:Canada | links
+visuals: photo:Canada goose | map:Canada | links
 builds_on: fashion-3
 ---
 

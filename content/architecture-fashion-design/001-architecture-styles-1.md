@@ -2,7 +2,7 @@
 id: architecture-styles-1
 title: Ancient Egyptian, Classical Greek and Roman
 unit: architecture-styles
-visuals: cmap:Ancient Egyptian ; Classical Greek ; Roman ; Byzantine ; Islamic ; Romanesque ; Gothic ; Renaissance | links
+visuals: photo:Ancient Egypt | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: systems-databases-networ-2
 title: TCP/IP, DNS and HTTP and HTTPS
 unit: systems-databases-networ
-visuals: cmap:TCP/IP ; DNS ; HTTP and HTTPS ; Public key cryptography ; CPU, RAM, disk ; Caching hierarchy ; Process vs thread ; Race condition | links
+visuals: photo:Public-key cryptography | links
 builds_on: systems-databases-networ-1
 ---
 

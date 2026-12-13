@@ -2,7 +2,7 @@
 id: endgames-1
 title: King and queen mate, Opposition and Lucena position
 unit: endgames
-visuals: cmap:King and queen mate ; Opposition ; Lucena position ; Philidor position ; King and pawn vs king ; Stalemate trap | links
+visuals: photo:Philidor position | links
 ---
 
 ## Why it matters

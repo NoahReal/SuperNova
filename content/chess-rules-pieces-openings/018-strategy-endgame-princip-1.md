@@ -2,7 +2,7 @@
 id: strategy-endgame-princip-1
 title: Opening principles, Fork and Zugzwang
 unit: strategy-endgame-princip
-visuals: cmap:Opening principles ; Fork ; Zugzwang ; Passed pawn ; Rook endgames ; Castling rules ; Pawn structure | links
+visuals: photo:Fork | links
 ---
 
 ## Why it matters

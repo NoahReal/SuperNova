@@ -2,7 +2,7 @@
 id: metals-crops-markets-1
 title: Futures markets, Contango and backwardation and Copper as indicator
 unit: metals-crops-markets
-visuals: cmap:Futures markets ; Contango and backwardation ; Copper as indicator ; Critical minerals concentration ; Crop price shocks | map:China | links
+visuals: photo:Contango | map:China | links
 ---
 
 ## Why it matters

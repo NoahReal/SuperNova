@@ -2,7 +2,7 @@
 id: deep-dive-more-valuation-1
 title: Capital structure, Modigliani-Miller and Beta
 unit: deep-dive-more-valuation
-visuals: cmap:Capital structure ; Modigliani-Miller ; Beta ; CAPM ; IRR ; Payback period | links
+visuals: photo:Capital structure | links
 ---
 
 ## Why it matters

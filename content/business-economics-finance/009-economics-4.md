@@ -2,7 +2,7 @@
 id: economics-4
 title: National debt vs deficit, Keynesian economics and Monetarism
 unit: economics
-visuals: cmap:National debt vs deficit ; Keynesian economics ; Monetarism ; Austrian school ; Marxian economics ; Classical economics ; Behavioural economics ; Game theory | links
+visuals: photo:Monetarism | links
 builds_on: economics-3
 ---
 

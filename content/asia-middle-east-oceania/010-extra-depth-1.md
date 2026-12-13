@@ -2,7 +2,7 @@
 id: extra-depth-1
 title: Japan capital, South Korea capital and India capital
 unit: extra-depth
-visuals: cmap:Japan capital ; South Korea capital ; India capital ; Pakistan capital ; Indonesia capital ; Thailand ; Vietnam ; Philippines | map:South Korea ; Philippines ; Indonesia ; Thailand ; Pakistan ; Vietnam ; Japan ; India | links
+visuals: photo:New Delhi | map:South Korea ; Philippines ; Indonesia ; Thailand ; Pakistan ; Vietnam ; Japan ; India | links
 ---
 
 ## Why it matters

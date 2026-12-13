@@ -2,7 +2,7 @@
 id: core-engineering-ideas-1
 title: Factor of safety, Stress and strain and Tension vs compression
 unit: core-engineering-ideas
-visuals: cmap:Factor of safety ; Stress and strain ; Tension vs compression ; Fatigue failure ; Tacoma Narrows ; Redundancy ; Thermodynamics efficiency ; Control feedback | links
+visuals: photo:Fatigue (material) | links
 ---
 
 ## Why it matters

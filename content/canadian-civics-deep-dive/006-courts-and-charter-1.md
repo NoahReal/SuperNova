@@ -2,7 +2,7 @@
 id: courts-and-charter-1
 title: Supreme Court size, Judicial appointment and Retirement age
 unit: courts-and-charter
-visuals: cmap:Supreme Court size ; Judicial appointment ; Retirement age ; Charter of Rights and Freedoms ; Section 1 ; Notwithstanding clause ; Fundamental freedoms ; Section 7 | map:Canada | links
+visuals: photo:Retirement age | map:Canada | links
 ---
 
 ## Why it matters

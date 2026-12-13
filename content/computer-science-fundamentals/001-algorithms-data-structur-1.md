@@ -2,7 +2,7 @@
 id: algorithms-data-structur-1
 title: Big O, Binary search and Sorting
 unit: algorithms-data-structur
-visuals: cmap:Big O ; Binary search ; Sorting ; Hash table ; Linked list vs array ; Stack and queue ; Tree ; Graph traversal | links
+visuals: photo:Binary search | links
 ---
 
 ## Why it matters

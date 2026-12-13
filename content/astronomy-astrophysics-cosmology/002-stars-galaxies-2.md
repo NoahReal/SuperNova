@@ -2,7 +2,7 @@
 id: stars-galaxies-2
 title: Parallax, Cepheids and Type Ia supernova
 unit: stars-galaxies
-visuals: cmap:Parallax ; Cepheids ; Type Ia supernova ; Milky Way ; Exoplanet detection | links
+visuals: photo:Parallax | links
 builds_on: stars-galaxies-1
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Light-year, Parsec and Parallax
 unit: extra-depth-ii
-visuals: cmap:Light-year ; Parsec ; Parallax ; Redshift ; Hubble law ; Big Bang ; CMB ; Dark matter | links
+visuals: photo:Parsec | links
 ---
 
 ## Why it matters

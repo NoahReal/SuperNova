@@ -2,7 +2,7 @@
 id: deep-dive-kitchen-scienc-3
 title: Emulsifier in mayo, Spices vs herbs and Pressure cooking
 unit: deep-dive-kitchen-scienc
-visuals: cmap:Emulsifier in mayo ; Spices vs herbs ; Pressure cooking ; Cooking rice ; Food pairing ; Meal prep | links
+visuals: photo:Pressure cooker | links
 builds_on: deep-dive-kitchen-scienc-2
 ---
 

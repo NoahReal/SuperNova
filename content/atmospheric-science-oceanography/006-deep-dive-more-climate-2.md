@@ -2,7 +2,7 @@
 id: deep-dive-more-climate-2
 title: Hurricanes, Monsoon and Ozone layer
 unit: deep-dive-more-climate
-visuals: cmap:Hurricanes ; Monsoon ; Ozone layer ; Climate vs weather ; Aerosols ; Tides ; Cloud feedback | links
+visuals: photo:Tropical cyclone | links
 builds_on: deep-dive-more-climate-1
 ---
 

@@ -2,7 +2,7 @@
 id: federalism-and-provinces-3
 title: Indigenous governance, Section 35 and Treaties
 unit: federalism-and-provinces
-visuals: cmap:Indigenous governance ; Section 35 ; Treaties ; Modern treaties ; Duty to consult ; Truth and Reconciliation ; Métis | links
+visuals: photo:Indigenous law | links
 builds_on: federalism-and-provinces-2
 ---
 

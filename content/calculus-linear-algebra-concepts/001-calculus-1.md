@@ -2,7 +2,7 @@
 id: calculus-1
 title: Limit, Derivative and Chain rule
 unit: calculus
-visuals: cmap:Limit ; Derivative ; Chain rule ; Optimization ; Integral ; Fundamental theorem of calculus ; Taylor series ; Differential equation | links
+visuals: photo:Derivative | links
 ---
 
 ## Why it matters

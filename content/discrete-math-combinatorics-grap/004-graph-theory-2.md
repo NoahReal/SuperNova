@@ -2,7 +2,7 @@
 id: graph-theory-2
 title: Graph coloring, Bipartite graph and BFS vs DFS
 unit: graph-theory
-visuals: cmap:Graph coloring ; Bipartite graph ; BFS vs DFS ; Network flow ; Hash collision | links
+visuals: photo:Graph coloring | links
 builds_on: graph-theory-1
 ---
 

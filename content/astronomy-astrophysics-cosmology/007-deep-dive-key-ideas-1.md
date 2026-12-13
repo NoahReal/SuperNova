@@ -2,7 +2,7 @@
 id: deep-dive-key-ideas-1
 title: Light-year, Stellar life and Main sequence
 unit: deep-dive-key-ideas
-visuals: cmap:Light-year ; Stellar life ; Main sequence ; Redshift ; Big Bang ; Dark matter ; Exoplanets ; Seasons | links
+visuals: photo:Stellar evolution | links
 ---
 
 ## Why it matters

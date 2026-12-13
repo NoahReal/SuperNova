@@ -2,7 +2,7 @@
 id: counting-logic-1
 title: Multiplication principle, Permutations and Combinations
 unit: counting-logic
-visuals: cmap:Multiplication principle ; Permutations ; Combinations ; Pigeonhole principle ; Inclusion-exclusion ; Binomial theorem | links
+visuals: photo:Rule of product | links
 ---
 
 ## Why it matters

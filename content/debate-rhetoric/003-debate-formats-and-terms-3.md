@@ -2,7 +2,7 @@
 id: debate-formats-and-terms-3
 title: Flow, Contention and Warrant
 unit: debate-formats-and-terms
-visuals: cmap:Flow ; Contention ; Warrant ; Impact ; Link ; Weighing ; Clash ; Framework | links
+visuals: photo:Weight | links
 builds_on: debate-formats-and-terms-2
 ---
 

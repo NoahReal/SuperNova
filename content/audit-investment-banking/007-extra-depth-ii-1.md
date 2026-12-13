@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Audit purpose, Unqualified opinion and Qualified opinion
 unit: extra-depth-ii
-visuals: cmap:Audit purpose ; Unqualified opinion ; Qualified opinion ; Adverse opinion ; Disclaimer ; Materiality ; Audit risk | links
+visuals: photo:Disclaimer | links
 ---
 
 ## Why it matters

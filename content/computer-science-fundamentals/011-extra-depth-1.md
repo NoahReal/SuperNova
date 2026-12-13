@@ -2,7 +2,7 @@
 id: extra-depth-1
 title: Recursion, Stack vs heap and Big-O
 unit: extra-depth
-visuals: cmap:Recursion ; Stack vs heap ; Big-O ; Hash collision ; Graph traversal ; Dynamic programming ; Concurrency | links
+visuals: photo:Hash collision | links
 ---
 
 ## Why it matters

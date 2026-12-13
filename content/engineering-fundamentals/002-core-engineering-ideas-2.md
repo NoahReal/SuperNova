@@ -2,7 +2,7 @@
 id: core-engineering-ideas-2
 title: Challenger disaster, Unit analysis and Materials selection
 unit: core-engineering-ideas
-visuals: cmap:Challenger disaster ; Unit analysis ; Materials selection ; Load paths ; Failure modes analysis ; Resonance ; Welding vs bolting ; Concrete curing | links
+visuals: photo:Space Shuttle Challenger disaster | links
 builds_on: core-engineering-ideas-1
 ---
 

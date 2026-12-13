@@ -2,7 +2,7 @@
 id: calculus-3
 title: Chain rule, Derivative of e^x and Derivative of ln x
 unit: calculus
-visuals: cmap:Chain rule ; Derivative of e^x ; Derivative of ln x ; Trig derivatives ; Critical points ; First derivative test ; Second derivative test ; Concavity and inflection | links
+visuals: photo:Derivative test | links
 builds_on: calculus-2
 ---
 

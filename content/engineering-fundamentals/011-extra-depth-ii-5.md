@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Tolerance, CAD and Prototyping
 unit: extra-depth-ii
-visuals: cmap:Tolerance ; CAD ; Prototyping ; Systems thinking ; Reliability ; Safety ; Ethics | links
+visuals: photo:Computer-aided design | links
 builds_on: extra-depth-ii-4
 ---
 

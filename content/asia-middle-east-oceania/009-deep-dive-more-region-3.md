@@ -2,7 +2,7 @@
 id: deep-dive-more-region-3
 title: Aboriginal Australians, Pacific islands and Central Asia
 unit: deep-dive-more-region
-visuals: cmap:Aboriginal Australians ; Pacific islands ; Central Asia ; Middle East water ; Taiwan ; India's demography | map:Australia ; Taiwan ; India | links
+visuals: photo:List of islands in the Pacific Ocean | map:Australia ; Taiwan ; India | links
 builds_on: deep-dive-more-region-2
 ---
 

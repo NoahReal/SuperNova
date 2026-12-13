@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Organic, Greenhouse and Hydroponics
 unit: extra-depth-ii
-visuals: cmap:Organic ; Greenhouse ; Hydroponics ; Livestock ; Feed conversion ; Dairy ; Farm subsidies | links
+visuals: photo:Greenhouse | links
 builds_on: extra-depth-ii-2
 ---
 

@@ -2,7 +2,7 @@
 id: society-law-business-1
 title: Paramount, Scrutiny and Autonomy
 unit: society-law-business
-visuals: cmap:Paramount ; Scrutiny ; Autonomy ; Legitimate ; Ostracize ; Egalitarian ; Hegemony | links
+visuals: photo:Ostracism | links
 ---
 
 ## Why it matters

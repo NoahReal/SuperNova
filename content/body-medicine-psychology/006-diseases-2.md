@@ -2,7 +2,7 @@
 id: diseases-2
 title: HIV/AIDS, Malaria and Tuberculosis
 unit: diseases
-visuals: cmap:HIV/AIDS ; Malaria ; Tuberculosis ; Measles ; Polio ; Ebola ; Cholera ; Antibiotic resistance | links
+visuals: photo:HIV/AIDS | links
 builds_on: diseases-1
 ---
 

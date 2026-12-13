@@ -2,7 +2,7 @@
 id: world-landmarks-3
 title: Notre-Dame de Paris, Mont-Saint-Michel and Versailles
 unit: world-landmarks
-visuals: cmap:Notre-Dame de Paris ; Mont-Saint-Michel ; Versailles ; St. Basil's Cathedral ; Neuschwanstein Castle ; Eiffel Tower ; Statue of Liberty | map:France | links
+visuals: photo:Notre-Dame de Paris | map:France | links
 builds_on: world-landmarks-2
 ---
 

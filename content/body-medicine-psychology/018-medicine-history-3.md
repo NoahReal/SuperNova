@@ -2,7 +2,7 @@
 id: medicine-history-3
 title: Insulin, Penicillin and Norman Bethune
 unit: medicine-history
-visuals: cmap:Insulin ; Penicillin ; Norman Bethune ; Polio vaccine ; Medicare in Canada ; Heart transplant ; CT and MRI | map:Canada ; China | links
+visuals: photo:Insulin | map:Canada ; China | links
 builds_on: medicine-history-2
 ---
 

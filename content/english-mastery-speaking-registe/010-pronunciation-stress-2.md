@@ -2,7 +2,7 @@
 id: pronunciation-stress-2
 title: Genre, Hierarchy and Epitome
 unit: pronunciation-stress
-visuals: cmap:Genre ; Hierarchy ; Epitome ; Mischievous ; Nuclear ; Segue ; Quinoa | links
+visuals: photo:Hierarchy | links
 builds_on: pronunciation-stress-1
 ---
 

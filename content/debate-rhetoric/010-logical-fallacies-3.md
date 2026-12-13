@@ -2,7 +2,7 @@
 id: logical-fallacies-3
 title: Post hoc ergo propter hoc, Correlation implies causation and Cherry picking
 unit: logical-fallacies
-visuals: cmap:Post hoc ergo propter hoc ; Correlation implies causation ; Cherry picking ; Texas sharpshooter ; Equivocation ; Fallacy of composition ; Fallacy of division ; Tu quoque ("you too") | links
+visuals: photo:Cherry picking | links
 builds_on: logical-fallacies-2
 ---
 

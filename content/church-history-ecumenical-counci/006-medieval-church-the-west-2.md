@@ -2,7 +2,7 @@
 id: medieval-church-the-west-2
 title: First Lateran Council (1123), Second Lateran Council (1139) and Third Lateran Council (1179)
 unit: medieval-church-the-west
-visuals: cmap:First Lateran Council (1123) ; Second Lateran Council (1139) ; Third Lateran Council (1179) ; Fourth Lateran Council (1215) ; Magna Carta and church ; Francis of Assisi ; Dominic and preaching orders ; Thomas Aquinas | links
+visuals: photo:Fourth Council of the Lateran | links
 builds_on: medieval-church-the-west-1
 ---
 

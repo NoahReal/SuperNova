@@ -2,7 +2,7 @@
 id: special-rules-ways-to-en-1
 title: Castling, En passant and Promotion
 unit: special-rules-ways-to-en
-visuals: cmap:Castling ; En passant ; Promotion ; Check ; Checkmate | links
+visuals: photo:En passant | links
 ---
 
 ## Why it matters

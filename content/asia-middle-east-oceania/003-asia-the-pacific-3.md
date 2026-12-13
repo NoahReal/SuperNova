@@ -2,7 +2,7 @@
 id: asia-the-pacific-3
 title: Saudi Arabia, Iran and Iraq's rivers
 unit: asia-the-pacific
-visuals: cmap:Saudi Arabia ; Iran ; Iraq's rivers ; Israel and Palestine ; Turkey bridge ; Egypt's Nile ; Australia geography | map:Saudi Arabia ; Palestine ; Australia ; Jordan ; Israel ; Syria ; Egypt ; Iraq ; Iran | links
+visuals: photo:Geography of Australia | map:Saudi Arabia ; Palestine ; Australia ; Jordan ; Israel ; Syria ; Egypt ; Iraq ; Iran | links
 builds_on: asia-the-pacific-2
 ---
 

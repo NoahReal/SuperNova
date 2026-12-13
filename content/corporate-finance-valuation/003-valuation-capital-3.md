@@ -2,7 +2,7 @@
 id: valuation-capital-3
 title: Options basics, Black-Scholes and Bond duration
 unit: valuation-capital
-visuals: cmap:Options basics ; Black-Scholes ; Bond duration ; Yield curve ; Valuation multiples ; Mergers valuation ; Working capital management ; Agency problems | links
+visuals: photo:Yield curve | links
 builds_on: valuation-capital-2
 ---
 

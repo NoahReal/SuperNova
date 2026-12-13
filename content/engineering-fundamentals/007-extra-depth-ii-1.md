@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Stress, Strain and Elastic
 unit: extra-depth-ii
-visuals: cmap:Stress ; Strain ; Elastic ; Plastic ; Yield strength ; Fatigue ; Factor of safety ; Tension compression | links
+visuals: photo:Plastic | links
 ---
 
 ## Why it matters

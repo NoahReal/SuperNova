@@ -2,7 +2,7 @@
 id: algorithms-data-structur-3
 title: Recursion, Dynamic programming and Greedy algorithm
 unit: algorithms-data-structur
-visuals: cmap:Recursion ; Dynamic programming ; Greedy algorithm ; Bubble vs merge sort ; Quicksort ; Stable sort ; Binary tree ; Balanced trees | links
+visuals: photo:Recursion | links
 builds_on: algorithms-data-structur-2
 ---
 

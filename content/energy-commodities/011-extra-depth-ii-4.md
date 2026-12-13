@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Wheat, Corn and Soybeans
 unit: extra-depth-ii
-visuals: cmap:Wheat ; Corn ; Soybeans ; Coffee ; Futures ; Contango ; Backwardation ; Hedging | map:Brazil ; China | links
+visuals: photo:Maize | map:Brazil ; China | links
 builds_on: extra-depth-ii-3
 ---
 

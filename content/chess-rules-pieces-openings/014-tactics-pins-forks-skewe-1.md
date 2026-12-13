@@ -2,7 +2,7 @@
 id: tactics-pins-forks-skewe-1
 title: Knight fork, Pin and Skewer
 unit: tactics-pins-forks-skewe
-visuals: cmap:Knight fork ; Pin ; Skewer ; Discovered attack ; Double check | links
+visuals: photo:Pin | links
 ---
 
 ## Why it matters

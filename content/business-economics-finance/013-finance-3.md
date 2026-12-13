@@ -2,7 +2,7 @@
 id: finance-3
 title: Bull and bear markets, Efficient market hypothesis and CAPM and beta
 unit: finance
-visuals: cmap:Bull and bear markets ; Efficient market hypothesis ; CAPM and beta ; Capital structure ; WACC ; Dividends and buybacks ; Mergers and acquisitions ; Leveraged buyout | links
+visuals: photo:Bull | links
 builds_on: finance-2
 ---
 

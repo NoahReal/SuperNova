@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Acid rain, Ozone and Montreal Protocol
 unit: extra-depth-ii
-visuals: cmap:Acid rain ; Ozone ; Montreal Protocol ; Greenhouse effect ; Climate vs weather ; Carbon footprint ; Renewables ; Ecosystem services | links
+visuals: photo:Acid rain | links
 builds_on: extra-depth-ii-3
 ---
 

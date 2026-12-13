@@ -2,7 +2,7 @@
 id: famous-speeches-1
 title: Pericles' Funeral Oration, Cicero's Catilinarian Orations and Demosthenes' Philippics
 unit: famous-speeches
-visuals: cmap:Pericles' Funeral Oration ; Cicero's Catilinarian Orations ; Demosthenes' Philippics ; Elizabeth I at Tilbury ; Give Me Liberty or Give Me Death ; Gettysburg Address ; Ain't I a Woman? ; What to the Slave Is the Fourth of July? | links
+visuals: photo:Pericles's Funeral Oration | links
 ---
 
 ## Why it matters

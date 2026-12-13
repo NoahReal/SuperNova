@@ -2,7 +2,7 @@
 id: body-facts-1
 title: Blood types, Blood volume and DNA length
 unit: body-facts
-visuals: cmap:Blood types ; Blood volume ; DNA length ; Cells ; Brain energy ; Bones at birth ; Strongest muscle ; Body temperature | links
+visuals: photo:Blood type | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: body-systems-2
 title: Endocrine, Immune / lymphatic and Urinary
 unit: body-systems
-visuals: cmap:Endocrine ; Immune / lymphatic ; Urinary ; Integumentary ; Reproductive ; Senses | links
+visuals: photo:Endocrine system | links
 builds_on: body-systems-1
 ---
 

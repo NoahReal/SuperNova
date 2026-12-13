@@ -2,7 +2,7 @@
 id: diseases-1
 title: Cardiovascular disease, Cancer and Stroke
 unit: diseases
-visuals: cmap:Cardiovascular disease ; Cancer ; Stroke ; Diabetes ; Alzheimer's disease ; Asthma ; Influenza ; COVID-19 | map:Canada | links
+visuals: photo:Cardiovascular disease | map:Canada | links
 ---
 
 ## Why it matters

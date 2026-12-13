@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Cameco, Copper and Gold
 unit: extra-depth-ii
-visuals: cmap:Cameco ; Copper ; Gold ; Silver ; Lithium ; Nickel ; Iron ore ; Potash | map:Indonesia ; Australia ; Canada ; Brazil | links
+visuals: photo:Copper | map:Indonesia ; Australia ; Canada ; Brazil | links
 builds_on: extra-depth-ii-2
 ---
 

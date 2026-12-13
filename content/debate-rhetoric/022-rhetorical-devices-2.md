@@ -2,7 +2,7 @@
 id: rhetorical-devices-2
 title: Chiasmus, Tricolon and Hyperbole
 unit: rhetorical-devices
-visuals: cmap:Chiasmus ; Tricolon ; Hyperbole ; Litotes ; Metaphor ; Simile ; Analogy | links
+visuals: photo:Isocolon | links
 builds_on: rhetorical-devices-1
 ---
 

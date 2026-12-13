@@ -2,7 +2,7 @@
 id: medicine-history-1
 title: Hippocratic Oath, Galen and Canon of Medicine
 unit: medicine-history
-visuals: cmap:Hippocratic Oath ; Galen ; Canon of Medicine ; Human anatomy ; Blood circulation ; Smallpox vaccine ; Stethoscope | links
+visuals: photo:The Canon of Medicine | links
 ---
 
 ## Why it matters

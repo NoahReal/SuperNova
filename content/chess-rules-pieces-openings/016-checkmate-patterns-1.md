@@ -2,7 +2,7 @@
 id: checkmate-patterns-1
 title: Back-rank mate, Smothered mate and Arabian mate
 unit: checkmate-patterns
-visuals: cmap:Back-rank mate ; Smothered mate ; Arabian mate ; Anastasia's mate ; Ladder mate ; Fool's mate ; Scholar's mate ; Legal's mate | links
+visuals: photo:Smothered mate | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Dominant strategy, Mixed strategy and Chicken game
 unit: extra-depth-ii
-visuals: cmap:Dominant strategy ; Mixed strategy ; Chicken game ; Stag hunt ; Ultimatum game ; Dictator game ; Auction ; Winner's curse | links
+visuals: photo:Ultimatum game | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: how-the-body-mind-work-1
 title: Immune system, Vaccines and Antibiotics
 unit: how-the-body-mind-work
-visuals: cmap:Immune system ; Vaccines ; Antibiotics ; Heart and circulation ; Insulin and glucose ; Neurons | links
+visuals: photo:Immune system | links
 ---
 
 ## Why it matters

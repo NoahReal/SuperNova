@@ -2,7 +2,7 @@
 id: reading-news-and-numbers-1
 title: Mean vs median, Percentage vs percentage point and Correlation vs causation
 unit: reading-news-and-numbers
-visuals: cmap:Mean vs median ; Percentage vs percentage point ; Correlation vs causation ; Sample size and margin of error ; Poll bias ; Relative vs absolute risk ; Base rates | links
+visuals: photo:Correlation does not imply causation | links
 ---
 
 ## Why it matters

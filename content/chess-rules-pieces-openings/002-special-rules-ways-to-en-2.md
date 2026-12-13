@@ -2,7 +2,7 @@
 id: special-rules-ways-to-en-2
 title: Stalemate, Draw rules and Touch-move rule
 unit: special-rules-ways-to-en
-visuals: cmap:Stalemate ; Draw rules ; Touch-move rule ; Chess clock | links
+visuals: photo:Chess clock | links
 builds_on: special-rules-ways-to-en-1
 ---
 

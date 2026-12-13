@@ -2,7 +2,7 @@
 id: jobs-and-economy-1
 title: GDP, Recession and Unemployment rate
 unit: jobs-and-economy
-visuals: cmap:GDP ; Recession ; Unemployment rate ; Labour force participation ; Employment insurance ; Minimum wage ; Productivity | map:Canada | links
+visuals: photo:Gross domestic product | map:Canada | links
 ---
 
 ## Why it matters

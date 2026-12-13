@@ -2,7 +2,7 @@
 id: atmosphere-weather-1
 title: Atmospheric layers, Greenhouse effect and Coriolis effect
 unit: atmosphere-weather
-visuals: cmap:Atmospheric layers ; Greenhouse effect ; Coriolis effect ; Hadley cell ; ITCZ ; Jet stream | links
+visuals: photo:Atmosphere of Earth | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Jacques Cartier, Champlain and New France
 unit: extra-depth-ii
-visuals: cmap:Jacques Cartier ; Champlain ; New France ; Plains of Abraham ; Treaty of Paris ; Quebec Act ; Loyalists ; War of 1812 | map:France ; Canada | links
+visuals: photo:Loyalism | map:France ; Canada | links
 ---
 
 ## Why it matters

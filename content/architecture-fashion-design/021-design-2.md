@@ -2,7 +2,7 @@
 id: design-2
 title: Expo 67 and the CBC "exploding…, Industrial design and Dieter Rams
 unit: design
-visuals: cmap:Expo 67 and the CBC "exploding pizza" ; Industrial design ; Dieter Rams ; Jony Ive ; Eames chair ; UX / UI design ; Design thinking ; Accessibility | links
+visuals: photo:Industrial design | links
 builds_on: design-1
 ---
 

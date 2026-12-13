@@ -2,7 +2,7 @@
 id: society-law-business-3
 title: Mandate, Ratify and Moratorium
 unit: society-law-business
-visuals: cmap:Mandate ; Ratify ; Moratorium ; Nepotism ; Clemency ; Precedent ; Jurisdiction | links
+visuals: photo:Nepotism | links
 builds_on: society-law-business-2
 ---
 

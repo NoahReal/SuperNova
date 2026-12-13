@@ -2,7 +2,7 @@
 id: deep-dive-more-cosmos-2
 title: Habitable zone, Light year and Nuclear fusion in stars
 unit: deep-dive-more-cosmos
-visuals: cmap:Habitable zone ; Light year ; Nuclear fusion in stars ; Supernova ; Gravitational waves ; Kepler's laws ; Solar system formation | links
+visuals: photo:Habitable zone | links
 builds_on: deep-dive-more-cosmos-1
 ---
 

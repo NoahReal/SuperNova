@@ -12,10 +12,12 @@ GENERIC = re.compile(r'^(terms?|rules?|basics?|overview|introduction|summary|key
 def person(desc):
     d = desc or ''
     return fp.person_desc(d) or (bool(fp.ROLE.search(d)) and not fp.NOTPERSON.search(d)) or bool(re.search(r'\b(born|people|family|band|duo|group of|team roster)\b', d, re.I) and fp.ROLE.search(d))
+# courses whose Wikipedia lead images are mostly people or logos: photos are chosen by hand instead
+RISKY = ('american-football','baseball','basketball','hockey','football-soccer','olympics-tennis-golf','motorsport-racing','fighting-martial-arts','comedy','film-tv-video-games','arts-music-theatre','art-history-music','sports-entertainment-business','canadian-prime-ministers','us-history-civics')
 lessons = []
 for path in sorted(glob.glob(os.path.join(ROOT, 'content', '*', '*.md'))):
     cdir = os.path.dirname(path)
-    if not os.path.exists(os.path.join(cdir, '.imported')): continue
+    if not os.path.exists(os.path.join(cdir, '.imported')) or os.path.basename(cdir) in RISKY: continue
     t = open(path, encoding='utf-8').read()
     lid = re.search(r'^id: (.+)$', t, re.M).group(1).strip()
     key = f'{os.path.basename(cdir)}/{lid}'

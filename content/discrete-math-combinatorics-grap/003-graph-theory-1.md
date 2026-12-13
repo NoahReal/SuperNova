@@ -2,7 +2,7 @@
 id: graph-theory-1
 title: Graph basics, Degree sum and Euler path
 unit: graph-theory
-visuals: cmap:Graph basics ; Degree sum ; Euler path ; Tree ; Spanning tree ; Shortest path | links
+visuals: photo:Eulerian path | links
 ---
 
 ## Why it matters

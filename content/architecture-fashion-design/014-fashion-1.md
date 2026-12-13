@@ -2,7 +2,7 @@
 id: fashion-1
 title: Charles Frederick Worth, Louis Vuitton and Hermès
 unit: fashion
-visuals: cmap:Charles Frederick Worth ; Louis Vuitton ; Hermès ; Coco Chanel ; Gucci ; Prada ; Christian Dior | links
+visuals: photo:Louis Vuitton | links
 ---
 
 ## Why it matters

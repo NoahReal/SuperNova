@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Event horizon, Hawking radiation and Exoplanet
 unit: extra-depth-ii
-visuals: cmap:Event horizon ; Hawking radiation ; Exoplanet ; Habitable zone ; HR diagram ; Spectral class ; Galaxy types ; Milky Way | links
+visuals: photo:Event horizon | links
 builds_on: extra-depth-ii-2
 ---
 

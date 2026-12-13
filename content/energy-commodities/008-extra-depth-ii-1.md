@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Brent, WTI and WCS
 unit: extra-depth-ii
-visuals: cmap:Brent ; WTI ; WCS ; Oil sands ; Refining ; Crack spread ; OPEC+ ; Shale | map:Russia | links
+visuals: photo:Oil sands | map:Russia | links
 ---
 
 ## Why it matters

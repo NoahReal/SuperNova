@@ -2,7 +2,7 @@
 id: extra-depth-ii-6
 title: Trawling, Cod moratorium and MSC
 unit: extra-depth-ii
-visuals: cmap:Trawling ; Cod moratorium ; MSC ; EEZ ; Salmon ; Food security | links
+visuals: photo:Trawling | links
 builds_on: extra-depth-ii-5
 ---
 

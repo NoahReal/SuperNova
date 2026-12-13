@@ -2,7 +2,7 @@
 id: phrasal-verbs-4
 title: Give in, Go over and Hold back
 unit: phrasal-verbs
-visuals: cmap:Give in ; Go over ; Hold back ; Iron out ; Kick off ; Lay off ; Live up to ; Move on | links
+visuals: photo:Glossary of card game terms | links
 builds_on: phrasal-verbs-3
 ---
 

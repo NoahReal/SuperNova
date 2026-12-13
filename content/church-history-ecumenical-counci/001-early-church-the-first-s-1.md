@@ -2,7 +2,7 @@
 id: early-church-the-first-s-1
 title: Council of Jerusalem, Edict of Milan and Diocletian persecution
 unit: early-church-the-first-s
-visuals: cmap:Council of Jerusalem ; Edict of Milan ; Diocletian persecution ; Council of Nicaea I (325) ; Arianism ; Athanasius ; Council of Constantinople I (381) | links
+visuals: photo:Council of Jerusalem | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: taxes-budgets-and-debt-1
 title: Progressive tax, Marginal tax rate and GST and HST
 unit: taxes-budgets-and-debt
-visuals: cmap:Progressive tax ; Marginal tax rate ; GST and HST ; Deficit and debt ; Debt to GDP ; Debt servicing ; Income vs sales tax | links
+visuals: photo:Progressive tax | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: companies-brands-5
 title: Hudson's Bay Company, Loblaw and Sobeys (Empire)
 unit: companies-brands
-visuals: cmap:Hudson's Bay Company ; Loblaw ; Sobeys (Empire) ; Tim Hortons ; Lululemon ; Canada Goose ; Couche-Tard ; Bombardier | map:Canada | links
+visuals: photo:Tim Hortons | map:Canada | links
 builds_on: companies-brands-4
 ---
 

@@ -2,7 +2,7 @@
 id: deep-dive-more-discrete-2
 title: Graph coloring, Boolean algebra and Sets
 unit: deep-dive-more-discrete
-visuals: cmap:Graph coloring ; Boolean algebra ; Sets ; Relations ; Recurrence ; Probability basics ; Cryptographic hashing ; Counting principle | links
+visuals: photo:Cryptographic hash function | links
 builds_on: deep-dive-more-discrete-1
 ---
 

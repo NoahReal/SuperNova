@@ -2,7 +2,7 @@
 id: stars-galaxies-1
 title: Stellar fusion, Main sequence and HR diagram
 unit: stars-galaxies
-visuals: cmap:Stellar fusion ; Main sequence ; HR diagram ; Stellar death ; Neutron star ; Black hole | links
+visuals: photo:Stellar nucleosynthesis | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: economics-2
 title: Public goods, Comparative advantage and Tariffs
 unit: economics
-visuals: cmap:Public goods ; Comparative advantage ; Tariffs ; GDP ; GDP per capita ; Inflation ; Deflation and stagflation ; Unemployment | map:Canada | links
+visuals: photo:Public good | map:Canada | links
 builds_on: economics-1
 ---
 

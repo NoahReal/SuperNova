@@ -2,7 +2,7 @@
 id: deep-dive-regions-featur-2
 title: Sri Lanka, Uluru and Pacific islands
 unit: deep-dive-regions-featur
-visuals: cmap:Sri Lanka ; Uluru ; Pacific islands ; Himalayan mountain peaks ; Mekong delta | map:Sri Lanka ; Australia ; Kiribati ; Vietnam ; Tuvalu ; Nepal ; India | links
+visuals: photo:Uluru | map:Sri Lanka ; Australia ; Kiribati ; Vietnam ; Tuvalu ; Nepal ; India | links
 builds_on: deep-dive-regions-featur-1
 ---
 

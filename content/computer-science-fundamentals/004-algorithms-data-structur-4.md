@@ -2,7 +2,7 @@
 id: algorithms-data-structur-4
 title: Heap, Graph basics and Dijkstra
 unit: algorithms-data-structur
-visuals: cmap:Heap ; Graph basics ; Dijkstra ; NP-complete ; P vs NP ; Abstraction ; Amortized cost ; Memoization | links
+visuals: photo:NP-completeness | links
 builds_on: algorithms-data-structur-3
 ---
 

@@ -2,7 +2,7 @@
 id: idioms-fixed-expressions-4
 title: Read between the lines, Steal the show and Turn a blind eye
 unit: idioms-fixed-expressions
-visuals: cmap:Read between the lines ; Steal the show ; Turn a blind eye ; Up in the air ; Tip of the iceberg ; Double-edged sword ; Face the music ; Jump the gun | links
+visuals: photo:Turning a blind eye | links
 builds_on: idioms-fixed-expressions-3
 ---
 

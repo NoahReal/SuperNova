@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Umami, Five tastes and Capsaicin
 unit: extra-depth-ii
-visuals: cmap:Umami ; Five tastes ; Capsaicin ; Acid ; Mirepoix ; Roux ; Mother sauces ; Stock | links
+visuals: photo:Umami | links
 builds_on: extra-depth-ii-2
 ---
 

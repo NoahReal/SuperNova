@@ -2,7 +2,7 @@
 id: deep-dive-more-cosmos-1
 title: Stellar lifecycle, Red giant and White dwarf
 unit: deep-dive-more-cosmos
-visuals: cmap:Stellar lifecycle ; Red giant ; White dwarf ; Black hole ; Hubble's law ; Redshift ; Dark energy ; Exoplanets | links
+visuals: photo:Red giant | links
 ---
 
 ## Why it matters

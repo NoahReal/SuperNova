@@ -2,7 +2,7 @@
 id: deep-dive-techniques-2
 title: Degree, Euler path and Tree
 unit: deep-dive-techniques
-visuals: cmap:Degree ; Euler path ; Tree ; Shortest path | links
+visuals: photo:Shortest path problem | links
 builds_on: deep-dive-techniques-1
 ---
 

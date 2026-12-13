@@ -2,7 +2,7 @@
 id: the-crown-and-parliament-3
 title: Whip, Private member's bill and Committee stage
 unit: the-crown-and-parliament
-visuals: cmap:Whip ; Private member's bill ; Committee stage ; Readings ; Minority government ; Coalition ; Supply and confidence | links
+visuals: photo:Whip | links
 builds_on: the-crown-and-parliament-2
 ---
 

@@ -2,7 +2,7 @@
 id: character-emotion-3
 title: Diffident, Ebullient and Vindictive
 unit: character-emotion
-visuals: cmap:Diffident ; Ebullient ; Vindictive ; Fastidious ; Equanimity ; Lethargic ; Stoic | links
+visuals: photo:Shyness | links
 builds_on: character-emotion-2
 ---
 

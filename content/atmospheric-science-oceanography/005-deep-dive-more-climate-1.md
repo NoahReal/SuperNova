@@ -2,7 +2,7 @@
 id: deep-dive-more-climate-1
 title: Coriolis effect, Hadley cell and Thermohaline circulation
 unit: deep-dive-more-climate
-visuals: cmap:Coriolis effect ; Hadley cell ; Thermohaline circulation ; Albedo ; Greenhouse effect ; Ocean acidification ; Sea level rise | links
+visuals: photo:Coriolis force | links
 ---
 
 ## Why it matters

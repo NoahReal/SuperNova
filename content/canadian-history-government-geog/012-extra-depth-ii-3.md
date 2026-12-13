@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Medicare, Quiet Revolution and October Crisis
 unit: extra-depth-ii
-visuals: cmap:Medicare ; Quiet Revolution ; October Crisis ; Referendums ; Meech Lake ; Nunavut ; Time zones ; Northwest Passage | map:Canada | links
+visuals: photo:Quiet Revolution | map:Canada | links
 builds_on: extra-depth-ii-2
 ---
 

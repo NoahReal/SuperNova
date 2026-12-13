@@ -2,7 +2,7 @@
 id: accounting-5
 title: Activity-based costing (ABC), Variance analysis and Audit
 unit: accounting
-visuals: cmap:Activity-based costing (ABC) ; Variance analysis ; Audit ; CPA ; Enron scandal (2001) | map:Canada | links
+visuals: photo:Audit | map:Canada | links
 builds_on: accounting-4
 ---
 

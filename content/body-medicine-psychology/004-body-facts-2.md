@@ -2,7 +2,7 @@
 id: body-facts-2
 title: Water, Heart and Liver
 unit: body-facts
-visuals: cmap:Water ; Heart ; Liver ; Stomach acid ; Vitamins ; Macronutrients ; Sleep | links
+visuals: photo:Water | links
 builds_on: body-facts-1
 ---
 

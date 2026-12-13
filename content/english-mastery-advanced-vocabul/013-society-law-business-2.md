@@ -2,7 +2,7 @@
 id: society-law-business-2
 title: Austerity, Solvent and Remuneration
 unit: society-law-business
-visuals: cmap:Austerity ; Solvent ; Remuneration ; Lucrative ; Exorbitant ; Frugal ; Affluent | links
+visuals: photo:Solvent | links
 builds_on: society-law-business-1
 ---
 

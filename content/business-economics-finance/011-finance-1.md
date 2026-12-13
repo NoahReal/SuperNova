@@ -2,7 +2,7 @@
 id: finance-1
 title: Time value of money, Compound interest and Present / future value
 unit: finance
-visuals: cmap:Time value of money ; Compound interest ; Present / future value ; NPV and IRR ; Discounted cash flow (DCF) ; Risk and return ; Diversification ; Stocks (equities) | links
+visuals: photo:Time value of money | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: deep-dive-more-discrete-1
 title: Permutations, Combinations and Pigeonhole principle
 unit: deep-dive-more-discrete
-visuals: cmap:Permutations ; Combinations ; Pigeonhole principle ; Inclusion-exclusion ; Induction ; Graph ; Euler path ; Hamiltonian path | links
+visuals: photo:Permutation | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: grammar-for-c2-precision-1
 title: Subjunctive, Negative inversion and Cleft sentence
 unit: grammar-for-c2-precision
-visuals: cmap:Subjunctive ; Negative inversion ; Cleft sentence ; Mixed conditional ; Wish and if only ; Passive reporting verbs ; Participle clauses | links
+visuals: photo:English conditional sentences | links
 ---
 
 ## Why it matters

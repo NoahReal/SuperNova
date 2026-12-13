@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Capital structure, Modigliani Miller and Leverage
 unit: extra-depth-ii
-visuals: cmap:Capital structure ; Modigliani Miller ; Leverage ; Trade-off theory ; Pecking order ; Free cash flow ; DCF ; Terminal value | links
+visuals: photo:Trade-off theory of capital structure | links
 builds_on: extra-depth-ii-1
 ---
 

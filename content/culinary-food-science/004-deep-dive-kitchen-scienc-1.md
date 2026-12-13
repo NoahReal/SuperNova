@@ -2,7 +2,7 @@
 id: deep-dive-kitchen-scienc-1
 title: Searing and browning, Salt and flavour and Deglazing
 unit: deep-dive-kitchen-scienc
-visuals: cmap:Searing and browning ; Salt and flavour ; Deglazing ; Roux ; Blanching ; Braising ; Yeast fermentation | links
+visuals: photo:Searing | links
 ---
 
 ## Why it matters

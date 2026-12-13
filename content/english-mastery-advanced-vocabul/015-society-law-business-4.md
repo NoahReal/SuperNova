@@ -2,7 +2,7 @@
 id: society-law-business-4
 title: Scrupulous, Unscrupulous and Benevolent
 unit: society-law-business
-visuals: cmap:Scrupulous ; Unscrupulous ; Benevolent ; Altruistic | links
+visuals: photo:Conscience | links
 builds_on: society-law-business-3
 ---
 

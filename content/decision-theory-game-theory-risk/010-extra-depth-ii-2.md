@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Signalling, Screening and Commitment
 unit: extra-depth-ii
-visuals: cmap:Signalling ; Screening ; Commitment ; Tragedy of commons ; Coordination ; Pareto ; Risk and return ; Prospect theory | links
+visuals: photo:Tragedy of the commons | links
 builds_on: extra-depth-ii-1
 ---
 

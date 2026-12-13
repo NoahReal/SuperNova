@@ -2,7 +2,7 @@
 id: counting-logic-2
 title: Mathematical induction, Proof by contradiction and Set operations
 unit: counting-logic
-visuals: cmap:Mathematical induction ; Proof by contradiction ; Set operations ; Boolean logic ; Recurrence relations | links
+visuals: photo:Mathematical induction | links
 builds_on: counting-logic-1
 ---
 

@@ -2,7 +2,7 @@
 id: countries-regions-8
 title: Tuscany, Provence and Transylvania
 unit: countries-regions
-visuals: cmap:Tuscany ; Provence ; Transylvania ; Scandinavia ; Balkans | map:Bulgaria ; Iceland ; Finland ; Denmark ; Albania ; Sweden ; Norway ; Greece | links
+visuals: photo:Tuscany | map:Bulgaria ; Iceland ; Finland ; Denmark ; Albania ; Sweden ; Norway ; Greece | links
 builds_on: countries-regions-7
 ---
 

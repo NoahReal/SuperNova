@@ -2,7 +2,7 @@
 id: cities-3
 title: Stockholm, Oslo and Helsinki
 unit: cities
-visuals: cmap:Stockholm ; Oslo ; Helsinki ; Reykjavík ; Barcelona ; Milan ; Venice ; Florence | map:Italy | links
+visuals: photo:Stockholm | map:Italy | links
 builds_on: cities-2
 ---
 

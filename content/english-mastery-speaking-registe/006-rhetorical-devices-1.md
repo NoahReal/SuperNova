@@ -2,7 +2,7 @@
 id: rhetorical-devices-1
 title: Metaphor, Simile and Hyperbole
 unit: rhetorical-devices
-visuals: cmap:Metaphor ; Simile ; Hyperbole ; Understatement ; Litotes ; Irony ; Oxymoron ; Alliteration | links
+visuals: photo:Metaphor | links
 ---
 
 ## Why it matters

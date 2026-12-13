@@ -2,7 +2,7 @@
 id: deep-dive-oil-gas-power-1
 title: Oil benchmarks, Upstream midstream downstream and Shale decline
 unit: deep-dive-oil-gas-power
-visuals: cmap:Oil benchmarks ; Upstream midstream downstream ; Shale decline ; Breakeven price ; Natural gas pricing ; Power purchase agreements ; Levelized cost of energy | links
+visuals: photo:Natural gas prices | links
 ---
 
 ## Why it matters

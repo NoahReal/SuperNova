@@ -2,7 +2,7 @@
 id: cities-2
 title: Prague, Budapest and Warsaw
 unit: cities
-visuals: cmap:Prague ; Budapest ; Warsaw ; Lisbon ; Athens ; Dublin ; Edinburgh ; Copenhagen | map:Poland | links
+visuals: photo:Prague | map:Poland | links
 builds_on: cities-1
 ---
 

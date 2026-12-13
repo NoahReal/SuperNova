@@ -2,7 +2,7 @@
 id: character-emotion-2
 title: Tenacious, Sycophant and Nonchalant
 unit: character-emotion
-visuals: cmap:Tenacious ; Sycophant ; Nonchalant ; Pensive ; Jubilant ; Cantankerous ; Affable ; Audacious | links
+visuals: photo:Sycophancy | links
 builds_on: character-emotion-1
 ---
 

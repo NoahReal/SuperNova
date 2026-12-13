@@ -2,7 +2,7 @@
 id: calculus-4
 title: Optimization, Related rates and Mean Value Theorem
 unit: calculus
-visuals: cmap:Optimization ; Related rates ; Mean Value Theorem ; Definite integral meaning ; Antiderivative ; Fundamental Theorem of Calculus ; Integral of x^n ; Substitution | links
+visuals: photo:Mathematical optimization | links
 builds_on: calculus-3
 ---
 

@@ -2,7 +2,7 @@
 id: land-sea-resources-2
 title: Deforestation, Forest fire cycles and Overfishing
 unit: land-sea-resources
-visuals: cmap:Deforestation ; Forest fire cycles ; Overfishing ; Aquaculture ; Fishing quotas ; Marine protected areas ; Livestock methane ; Irrigation methods | links
+visuals: photo:Deforestation | links
 builds_on: land-sea-resources-1
 ---
 

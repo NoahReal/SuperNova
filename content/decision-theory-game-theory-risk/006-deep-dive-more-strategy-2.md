@@ -2,7 +2,7 @@
 id: deep-dive-more-strategy-2
 title: Monte Carlo simulation, Insurance and Moral hazard
 unit: deep-dive-more-strategy
-visuals: cmap:Monte Carlo simulation ; Insurance ; Moral hazard ; Adverse selection ; Bayes' rule ; Heuristics ; Regret minimization | links
+visuals: photo:Monte Carlo method | links
 builds_on: deep-dive-more-strategy-1
 ---
 

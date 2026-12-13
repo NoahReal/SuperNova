@@ -2,7 +2,7 @@
 id: companies-brands-1
 title: Coca-Cola, PepsiCo and McDonald's
 unit: companies-brands
-visuals: cmap:Coca-Cola ; PepsiCo ; McDonald's ; Starbucks ; Walmart ; Costco ; Nike ; Adidas | links
+visuals: photo:Coca-Cola | links
 ---
 
 ## Why it matters

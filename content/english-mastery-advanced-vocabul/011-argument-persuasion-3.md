@@ -2,7 +2,7 @@
 id: argument-persuasion-3
 title: Contentious, Dogmatic and Pedantic
 unit: argument-persuasion
-visuals: cmap:Contentious ; Dogmatic ; Pedantic ; Platitude ; Tantamount ; Rationalize | links
+visuals: photo:Pedantry | links
 builds_on: argument-persuasion-2
 ---
 

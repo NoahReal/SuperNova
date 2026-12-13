@@ -2,7 +2,7 @@
 id: psychology-1
 title: Psychology, Psychoanalysis and Behaviourism
 unit: psychology
-visuals: cmap:Psychology ; Psychoanalysis ; Behaviourism ; Classical conditioning ; Operant conditioning ; Cognitive psychology ; Humanistic psychology ; Maslow's hierarchy of needs | links
+visuals: photo:Psychology | links
 ---
 
 ## Why it matters

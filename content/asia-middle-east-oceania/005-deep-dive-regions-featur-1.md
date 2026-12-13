@@ -2,7 +2,7 @@
 id: deep-dive-regions-featur-1
 title: Gobi Desert, Tibetan Plateau and Strait of Malacca
 unit: deep-dive-regions-featur
-visuals: cmap:Gobi Desert ; Tibetan Plateau ; Strait of Malacca ; Dead Sea ; Persian Gulf states ; Kashmir | map:Saudi Arabia ; Pakistan ; Mongolia ; Bahrain ; Kuwait ; Qatar ; India ; China ; Oman ; Iraq ; Iran | links
+visuals: photo:Tibetan Plateau | map:Saudi Arabia ; Pakistan ; Mongolia ; Bahrain ; Kuwait ; Qatar ; India ; China ; Oman ; Iraq ; Iran | links
 ---
 
 ## Why it matters

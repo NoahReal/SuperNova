@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Second law, Efficiency and Heat exchanger
 unit: extra-depth-ii
-visuals: cmap:Second law ; Efficiency ; Heat exchanger ; Bernoulli ; Lift ; Drag ; Pump ; Ohm's law | links
+visuals: photo:Heat exchanger | links
 builds_on: extra-depth-ii-2
 ---
 

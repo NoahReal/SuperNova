@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Crop rotation, Nitrogen fixation and NPK
 unit: extra-depth-ii
-visuals: cmap:Crop rotation ; Nitrogen fixation ; NPK ; Topsoil ; Erosion ; No-till ; Cover crops | links
+visuals: photo:Topsoil | links
 ---
 
 ## Why it matters

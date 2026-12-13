@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Factorial, Permutations with repeats and Combinations
 unit: extra-depth-ii
-visuals: cmap:Factorial ; Permutations with repeats ; Combinations ; Binomial theorem ; Pascal's triangle ; Stars and bars ; Recurrence ; Fibonacci | links
+visuals: photo:Star | links
 builds_on: extra-depth-ii-1
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Coffee, Wine and Spice
 unit: extra-depth-ii
-visuals: cmap:Coffee ; Wine ; Spice ; Food preservation ; Shelf life ; Sugar | links
+visuals: photo:Coffee | links
 builds_on: extra-depth-ii-4
 ---
 

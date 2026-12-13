@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Power, Transformer and Resistor
 unit: extra-depth-ii
-visuals: cmap:Power ; Transformer ; Resistor ; Capacitor ; Diode ; Transistor ; Control systems ; PID | links
+visuals: photo:Transformer | links
 builds_on: extra-depth-ii-3
 ---
 

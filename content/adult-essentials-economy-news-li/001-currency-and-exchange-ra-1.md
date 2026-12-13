@@ -2,7 +2,7 @@
 id: currency-and-exchange-ra-1
 title: Exchange rate, Weaker Canadian dollar and Stronger dollar and travel
 unit: currency-and-exchange-ra
-visuals: cmap:Exchange rate ; Weaker Canadian dollar ; Stronger dollar and travel ; Exporters and the dollar ; Commodity currency ; Interest rate differentials ; Purchasing power | links
+visuals: photo:Travel | links
 ---
 
 ## Why it matters

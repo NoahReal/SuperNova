@@ -2,7 +2,7 @@
 id: extra-depth-ii-6
 title: Syndicated loan, Bridge loan and Sales and trading
 unit: extra-depth-ii
-visuals: cmap:Syndicated loan ; Bridge loan ; Sales and trading ; Research ; Chinese wall ; Analyst | links
+visuals: photo:Trade | links
 builds_on: extra-depth-ii-5
 ---
 

@@ -2,7 +2,7 @@
 id: business-leaders-4
 title: Amancio Ortega, Richard Branson and Mukesh Ambani
 unit: business-leaders
-visuals: cmap:Amancio Ortega ; Richard Branson ; Mukesh Ambani ; Ratan Tata ; Masayoshi Son ; Lord Thomson of Fleet ; K. C. Irving ; Ted Rogers | links
+visuals: photo:Amancio Ortega | links
 builds_on: business-leaders-3
 ---
 

@@ -2,7 +2,7 @@
 id: interest-rates-and-centr-2
 title: Variable vs fixed mortgage, Quantitative easing and Quantitative tightening
 unit: interest-rates-and-centr
-visuals: cmap:Variable vs fixed mortgage ; Quantitative easing ; Quantitative tightening ; Yield curve ; Government bonds ; Bond price and yield | links
+visuals: photo:Quantitative tightening | links
 builds_on: interest-rates-and-centr-1
 ---
 

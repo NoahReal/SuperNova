@@ -2,7 +2,7 @@
 id: linear-algebra-3
 title: Matrix as transformation, Matrix multiplication order and Identity and inverse
 unit: linear-algebra
-visuals: cmap:Matrix as transformation ; Matrix multiplication order ; Identity and inverse ; Determinant ; Solving linear systems ; Rank ; Eigenvectors ; Eigenvalue use | links
+visuals: photo:Determinant | links
 builds_on: linear-algebra-2
 ---
 

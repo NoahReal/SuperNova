@@ -2,7 +2,7 @@
 id: character-emotion-1
 title: Magnanimous, Taciturn and Loquacious
 unit: character-emotion
-visuals: cmap:Magnanimous ; Taciturn ; Loquacious ; Gregarious ; Sanguine ; Phlegmatic ; Irascible ; Obstinate | links
+visuals: photo:Sociality | links
 ---
 
 ## Why it matters

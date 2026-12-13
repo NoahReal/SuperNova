@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Handshake, Complete graph and Bipartite
 unit: extra-depth-ii
-visuals: cmap:Handshake ; Complete graph ; Bipartite ; Planar graph ; Four colour ; Spanning tree ; Minimum spanning tree | links
+visuals: photo:Complete graph | links
 builds_on: extra-depth-ii-3
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: NAO, Gulf Stream and Labrador Current
 unit: extra-depth-ii
-visuals: cmap:NAO ; Gulf Stream ; Labrador Current ; Thermohaline ; AMOC ; Upwelling ; Salinity ; Ocean acidification | map:Canada | links
+visuals: photo:Labrador Current | map:Canada | links
 builds_on: extra-depth-ii-2
 ---
 

@@ -2,7 +2,7 @@
 id: cognitive-biases-1
 title: Confirmation bias, Anchoring bias and Availability heuristic
 unit: cognitive-biases
-visuals: cmap:Confirmation bias ; Anchoring bias ; Availability heuristic ; Dunning-Kruger effect ; Hindsight bias ; Survivorship bias ; Framing effect ; Halo effect | links
+visuals: photo:Dunning–Kruger effect | links
 ---
 
 ## Why it matters

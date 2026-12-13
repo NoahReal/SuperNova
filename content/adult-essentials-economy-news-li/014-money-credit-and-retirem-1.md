@@ -2,7 +2,7 @@
 id: money-credit-and-retirem-1
 title: Credit score, Credit utilization and Compound interest
 unit: money-credit-and-retirem
-visuals: cmap:Credit score ; Credit utilization ; Compound interest ; APR ; Emergency fund ; Diversification ; Index fund ; Stocks vs bonds | links
+visuals: photo:Compound interest | links
 ---
 
 ## Why it matters

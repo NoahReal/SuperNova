@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Ecosystem, Trophic level and Ten percent rule
 unit: extra-depth-ii
-visuals: cmap:Ecosystem ; Trophic level ; Ten percent rule ; Producer ; Decomposer ; Keystone species ; Trophic cascade ; Niche | links
+visuals: photo:Decomposer | links
 ---
 
 ## Why it matters

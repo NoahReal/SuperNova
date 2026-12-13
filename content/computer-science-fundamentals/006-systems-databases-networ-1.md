@@ -2,7 +2,7 @@
 id: systems-databases-networ-1
 title: CPU cycle, Memory hierarchy and Operating system
 unit: systems-databases-networ
-visuals: cmap:CPU cycle ; Memory hierarchy ; Operating system ; Process vs thread ; Compiler vs interpreter ; Relational database ; ACID ; CAP theorem | links
+visuals: photo:Instruction cycle | links
 ---
 
 ## Why it matters

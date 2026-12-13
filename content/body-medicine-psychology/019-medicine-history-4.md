@@ -2,7 +2,7 @@
 id: medicine-history-4
 title: Smallpox eradicated, Human Genome Project and mRNA vaccines
 unit: medicine-history
-visuals: cmap:Smallpox eradicated ; Human Genome Project ; mRNA vaccines ; GLP-1 drugs | links
+visuals: photo:MRNA vaccine | links
 builds_on: medicine-history-3
 ---
 

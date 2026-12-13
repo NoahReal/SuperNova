@@ -2,7 +2,7 @@
 id: fashion-3
 title: Miuccia Prada, Karl Lagerfeld and Virgil Abloh
 unit: fashion
-visuals: cmap:Miuccia Prada ; Karl Lagerfeld ; Virgil Abloh ; Supreme ; Zara (Inditex) ; H&M, Shein, Uniqlo ; Lululemon | links
+visuals: photo:Uniqlo | links
 builds_on: fashion-2
 ---
 

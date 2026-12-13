@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Andromeda, Local Group and Observable universe
 unit: extra-depth-ii
-visuals: cmap:Andromeda ; Local Group ; Observable universe ; Kepler laws ; Escape velocity ; Tides ; Eclipses ; Seasons | links
+visuals: photo:Local Group | links
 builds_on: extra-depth-ii-3
 ---
 

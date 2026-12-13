@@ -2,7 +2,7 @@
 id: history-civics-economics-1
 title: Separation of powers (core), Rule of law (core) and Democracy vs. republic
 unit: history-civics-economics
-visuals: cmap:Separation of powers (core) ; Rule of law (core) ; Democracy vs. republic ; Constitutionalism ; Supply and demand (core) ; Inflation (core) ; Deflation vs. disinflation ; Central banks | map:Canada | links
+visuals: photo:Rule of law | map:Canada | links
 ---
 
 ## Why it matters

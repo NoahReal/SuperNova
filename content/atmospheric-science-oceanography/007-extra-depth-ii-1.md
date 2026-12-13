@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Troposphere, Stratosphere and Coriolis
 unit: extra-depth-ii
-visuals: cmap:Troposphere ; Stratosphere ; Coriolis ; Hadley cell ; Trade winds ; Jet stream ; Front ; Humidity | links
+visuals: photo:Troposphere | links
 ---
 
 ## Why it matters

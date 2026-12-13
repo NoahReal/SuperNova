@@ -2,7 +2,7 @@
 id: personal-finance-2
 title: FHSA, RESP and Non-registered account
 unit: personal-finance
-visuals: cmap:FHSA ; RESP ; Non-registered account ; CPP and OAS ; Credit score ; Credit cards ; Good vs bad debt | map:Canada | links
+visuals: photo:Credit card | map:Canada | links
 builds_on: personal-finance-1
 ---
 

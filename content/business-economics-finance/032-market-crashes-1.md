@@ -2,7 +2,7 @@
 id: market-crashes-1
 title: Tulip mania, South Sea Bubble and Panic of 1907
 unit: market-crashes
-visuals: cmap:Tulip mania ; South Sea Bubble ; Panic of 1907 ; Wall Street Crash ; Black Monday ; Japan's bubble | map:Japan | links
+visuals: photo:Tulip mania | map:Japan | links
 ---
 
 ## Why it matters

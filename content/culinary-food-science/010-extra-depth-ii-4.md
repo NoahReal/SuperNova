@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Knife skills, Mise en place and Sous vide
 unit: extra-depth-ii
-visuals: cmap:Knife skills ; Mise en place ; Sous vide ; Blanching ; Braising ; Collagen ; Cheese ; Chocolate | links
+visuals: photo:Mise en place | links
 builds_on: extra-depth-ii-3
 ---
 

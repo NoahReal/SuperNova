@@ -2,7 +2,7 @@
 id: linear-algebra-4
 title: Orthogonality, Projection and Least squares
 unit: linear-algebra
-visuals: cmap:Orthogonality ; Projection ; Least squares ; PCA idea ; Transpose ; Symmetric matrix ; Singular matrix ; SVD idea | links
+visuals: photo:Orthogonality | links
 builds_on: linear-algebra-3
 ---
 

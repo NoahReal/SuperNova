@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Maillard, Caramelization and Emulsion
 unit: extra-depth-ii
-visuals: cmap:Maillard ; Caramelization ; Emulsion ; Lecithin ; Gluten ; Leavening ; Baking powder ; Fermentation | links
+visuals: photo:Caramelization | links
 ---
 
 ## Why it matters

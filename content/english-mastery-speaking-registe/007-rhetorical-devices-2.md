@@ -2,7 +2,7 @@
 id: rhetorical-devices-2
 title: Anaphora, Antithesis and Chiasmus
 unit: rhetorical-devices
-visuals: cmap:Anaphora ; Antithesis ; Chiasmus ; Tricolon ; Rhetorical question ; Euphemism ; Metonymy ; Synecdoche | links
+visuals: photo:Antithesis | links
 builds_on: rhetorical-devices-1
 ---
 

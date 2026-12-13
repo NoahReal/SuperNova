@@ -2,7 +2,7 @@
 id: cosmology-1
 title: Hubble expansion, Big Bang and CMB
 unit: cosmology
-visuals: cmap:Hubble expansion ; Big Bang ; CMB ; Dark matter ; Dark energy ; Nucleosynthesis | links
+visuals: photo:Big Bang | links
 ---
 
 ## Why it matters

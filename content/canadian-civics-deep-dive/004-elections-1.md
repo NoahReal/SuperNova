@@ -2,7 +2,7 @@
 id: elections-1
 title: First past the post, Riding and Fixed election date
 unit: elections
-visuals: cmap:First past the post ; Riding ; Fixed election date ; Writ of election ; Minimum campaign length ; Elections Canada ; Voting age | map:Canada | links
+visuals: photo:Writ of election | map:Canada | links
 ---
 
 ## Why it matters

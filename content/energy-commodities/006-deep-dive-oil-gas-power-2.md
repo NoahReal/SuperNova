@@ -2,7 +2,7 @@
 id: deep-dive-oil-gas-power-2
 title: Intermittency, Energy storage and Nuclear economics
 unit: deep-dive-oil-gas-power
-visuals: cmap:Intermittency ; Energy storage ; Nuclear economics ; Coal decline ; Gold as store of value ; Silver dual role ; Rare earths | map:China | links
+visuals: photo:Intermittency | map:China | links
 builds_on: deep-dive-oil-gas-power-1
 ---
 

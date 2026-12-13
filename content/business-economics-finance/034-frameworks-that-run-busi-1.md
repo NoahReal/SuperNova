@@ -2,7 +2,7 @@
 id: frameworks-that-run-busi-1
 title: SWOT, Porter's five forces and Economies of scale
 unit: frameworks-that-run-busi
-visuals: cmap:SWOT ; Porter's five forces ; Economies of scale ; Network effects ; Gross vs net margin ; Time value ; Supply chain bullwhip ; Opportunity cost business | links
+visuals: photo:Porter's five forces analysis | links
 ---
 
 ## Why it matters

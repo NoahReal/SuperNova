@@ -2,7 +2,7 @@
 id: cosmology-2
 title: Inflation, Gravitational waves and Redshift
 unit: cosmology
-visuals: cmap:Inflation ; Gravitational waves ; Redshift ; Fermi paradox ; Light-year | links
+visuals: photo:Inflation | links
 builds_on: cosmology-1
 ---
 

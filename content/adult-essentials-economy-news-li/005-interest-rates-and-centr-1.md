@@ -2,7 +2,7 @@
 id: interest-rates-and-centr-1
 title: Central bank, Policy rate and Raising rates
 unit: interest-rates-and-centr
-visuals: cmap:Central bank ; Policy rate ; Raising rates ; Lowering rates ; Transmission lag ; Prime rate | map:Canada | links
+visuals: photo:Central bank | map:Canada | links
 ---
 
 ## Why it matters

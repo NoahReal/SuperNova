@@ -2,7 +2,7 @@
 id: cities-4
 title: Naples, Munich and Hamburg
 unit: cities
-visuals: cmap:Naples ; Munich ; Hamburg ; Frankfurt ; Cologne ; Zurich ; Geneva ; Istanbul | map:Switzerland ; Germany | links
+visuals: photo:Munich | map:Switzerland ; Germany | links
 builds_on: cities-3
 ---
 

@@ -2,7 +2,7 @@
 id: government-law-1
 title: Parliament (deep dive), Prime minister selection and Federalism (deep dive)
 unit: government-law
-visuals: cmap:Parliament (deep dive) ; Prime minister selection ; Federalism (deep dive) ; Charter ; Notwithstanding clause | map:Canada | links
+visuals: photo:Parliament | map:Canada | links
 ---
 
 ## Why it matters

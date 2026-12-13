@@ -2,7 +2,7 @@
 id: game-theory-2
 title: Mixed strategy, Tragedy of the commons and Auction types
 unit: game-theory
-visuals: cmap:Mixed strategy ; Tragedy of the commons ; Auction types ; Backward induction ; Signaling | links
+visuals: photo:Signal | links
 builds_on: game-theory-1
 ---
 

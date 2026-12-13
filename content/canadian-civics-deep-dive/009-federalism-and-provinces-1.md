@@ -2,7 +2,7 @@
 id: federalism-and-provinces-1
 title: Provinces and territories, Premier and Lieutenant governor
 unit: federalism-and-provinces
-visuals: cmap:Provinces and territories ; Premier ; Lieutenant governor ; Unicameral legislatures ; Territorial governments ; Consensus government ; Equalization | map:Canada | links
+visuals: photo:Territory | map:Canada | links
 ---
 
 ## Why it matters

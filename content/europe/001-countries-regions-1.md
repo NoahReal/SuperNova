@@ -2,7 +2,7 @@
 id: countries-regions-1
 title: United Kingdom, Ireland and France
 unit: countries-regions
-visuals: cmap:United Kingdom ; Ireland ; France ; Germany ; Netherlands ; Belgium ; Luxembourg ; Switzerland | map:United Kingdom ; Switzerland ; Netherlands ; Luxembourg ; Ireland ; Germany ; Belgium ; France | links
+visuals: photo:Ireland | map:United Kingdom ; Switzerland ; Netherlands ; Luxembourg ; Ireland ; Germany ; Belgium ; France | links
 ---
 
 ## Why it matters

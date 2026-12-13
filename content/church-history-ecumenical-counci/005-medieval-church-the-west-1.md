@@ -2,7 +2,7 @@
 id: medieval-church-the-west-1
 title: Charlemagne crowned, Filioque and Photian schism
 unit: medieval-church-the-west
-visuals: cmap:Charlemagne crowned ; Filioque ; Photian schism ; Council of Constantinople IV (869-70) ; Cluniac reform ; Great Schism of 1054 ; Investiture Controversy ; First Crusade | map:Bulgaria ; Spain | links
+visuals: photo:Filioque | map:Bulgaria ; Spain | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: kitchen-science-3
 title: Boiling vs simmering, Stock and braising and Fermentation
 unit: kitchen-science
-visuals: cmap:Boiling vs simmering ; Stock and braising ; Fermentation ; Egg science ; Chocolate tempering ; Spice blooming ; Altitude baking ; Cast iron care | links
+visuals: photo:Stock | links
 builds_on: kitchen-science-2
 ---
 

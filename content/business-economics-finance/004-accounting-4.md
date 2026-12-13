@@ -2,7 +2,7 @@
 id: accounting-4
 title: ROE / ROA, EBITDA and Managerial accounting
 unit: accounting
-visuals: cmap:ROE / ROA ; EBITDA ; Managerial accounting ; Cost behaviour ; Contribution margin ; Break-even point ; CVP analysis ; Job-order vs process costing | links
+visuals: photo:Contribution margin | links
 builds_on: accounting-3
 ---
 

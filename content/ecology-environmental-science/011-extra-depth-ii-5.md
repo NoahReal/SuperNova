@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Pollinators, Wetlands and Coral reefs
 unit: extra-depth-ii
-visuals: cmap:Pollinators ; Wetlands ; Coral reefs ; Mangroves ; Conservation ; Sustainability ; Tragedy commons | links
+visuals: photo:Pollinator | links
 builds_on: extra-depth-ii-4
 ---
 

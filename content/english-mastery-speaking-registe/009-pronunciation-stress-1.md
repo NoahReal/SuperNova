@@ -2,7 +2,7 @@
 id: pronunciation-stress-1
 title: Noun verb stress, Schwa and Comfortable
 unit: pronunciation-stress
-visuals: cmap:Noun verb stress ; Schwa ; Comfortable ; Wednesday ; February ; Colonel ; Subtle | links
+visuals: photo:Mid central vowel | links
 ---
 
 ## Why it matters

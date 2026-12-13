@@ -2,7 +2,7 @@
 id: deep-dive-more-engineeri-1
 title: Stress and strain, Fatigue failure and Thermodynamic efficiency
 unit: deep-dive-more-engineeri
-visuals: cmap:Stress and strain ; Fatigue failure ; Thermodynamic efficiency ; Torque and power ; Signal and noise ; Circuits series and parallel | links
+visuals: photo:Thermal efficiency | links
 ---
 
 ## Why it matters

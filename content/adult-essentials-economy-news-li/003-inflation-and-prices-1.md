@@ -2,7 +2,7 @@
 id: inflation-and-prices-1
 title: Inflation, CPI and Bank of Canada target
 unit: inflation-and-prices
-visuals: cmap:Inflation ; CPI ; Bank of Canada target ; Cost-push inflation ; Demand-pull inflation ; Deflation ; Disinflation | map:Canada | links
+visuals: photo:Inflation | map:Canada | links
 ---
 
 ## Why it matters

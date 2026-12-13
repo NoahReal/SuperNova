@@ -2,7 +2,7 @@
 id: linear-algebra-1
 title: Vector, Dot product and Matrix
 unit: linear-algebra
-visuals: cmap:Vector ; Dot product ; Matrix ; Matrix multiplication ; Determinant ; Inverse ; Eigenvector ; Linear independence | links
+visuals: photo:Matrix multiplication | links
 ---
 
 ## Why it matters

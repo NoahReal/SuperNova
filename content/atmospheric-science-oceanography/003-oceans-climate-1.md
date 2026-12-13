@@ -2,7 +2,7 @@
 id: oceans-climate-1
 title: Thermohaline circulation, Gulf Stream and Upwelling
 unit: oceans-climate
-visuals: cmap:Thermohaline circulation ; Gulf Stream ; Upwelling ; Ocean acidification ; Sea level rise | map:Mexico | links
+visuals: photo:Gulf Stream | map:Mexico | links
 ---
 
 ## Why it matters

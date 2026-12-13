@@ -2,7 +2,7 @@
 id: calculus-5
 title: Integration by parts, Improper integral and L'Hopital's rule
 unit: calculus
-visuals: cmap:Integration by parts ; Improper integral ; L'Hopital's rule ; Taylor series idea ; Continuity ; Gradient ; Gradient descent ; Exponential growth | links
+visuals: photo:Improper integral | links
 builds_on: calculus-4
 ---
 

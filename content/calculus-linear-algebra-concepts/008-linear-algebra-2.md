@@ -2,7 +2,7 @@
 id: linear-algebra-2
 title: Systems of equations, Principal component analysis and Vector
 unit: linear-algebra
-visuals: cmap:Systems of equations ; Principal component analysis ; Vector ; Dot product ; Linear combination ; Linear independence ; Span ; Basis and dimension | links
+visuals: photo:Principal component analysis | links
 builds_on: linear-algebra-1
 ---
 

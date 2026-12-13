@@ -2,7 +2,7 @@
 id: housing-and-mortgages-2
 title: Home equity, Rent vs buy and Housing supply
 unit: housing-and-mortgages
-visuals: cmap:Home equity ; Rent vs buy ; Housing supply ; Property taxes ; Zoning | links
+visuals: photo:Real estate economics | links
 builds_on: housing-and-mortgages-1
 ---
 

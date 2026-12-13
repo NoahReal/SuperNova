@@ -2,7 +2,7 @@
 id: deep-dive-more-primary-i-1
 title: No-till farming, Green Revolution and Supply management
 unit: deep-dive-more-primary-i
-visuals: cmap:No-till farming ; Green Revolution ; Supply management ; Monoculture risk ; Selective logging ; Sustainable forestry ; Boreal forest ; Mountain pine beetle | map:Canada | links
+visuals: photo:Green Revolution | map:Canada | links
 ---
 
 ## Why it matters

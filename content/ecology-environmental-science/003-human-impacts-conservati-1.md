@@ -2,7 +2,7 @@
 id: human-impacts-conservati-1
 title: Biodiversity hotspot, Invasive species (deep dive) and Habitat fragmentation
 unit: human-impacts-conservati
-visuals: cmap:Biodiversity hotspot ; Invasive species (deep dive) ; Habitat fragmentation ; Eutrophication ; Biomagnification ; Ecosystem services | map:Madagascar | links
+visuals: photo:Invasive species | map:Madagascar | links
 ---
 
 ## Why it matters

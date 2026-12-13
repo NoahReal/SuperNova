@@ -2,7 +2,7 @@
 id: land-sea-resources-1
 title: Crop rotation, Soil health and No-till farming
 unit: land-sea-resources
-visuals: cmap:Crop rotation ; Soil health ; No-till farming ; Dust Bowl ; Precision agriculture ; Pollination ; Integrated pest management ; Sustainable forestry | links
+visuals: photo:Crop rotation | links
 ---
 
 ## Why it matters

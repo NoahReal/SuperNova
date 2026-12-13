@@ -2,7 +2,7 @@
 id: systems-databases-networ-3
 title: Deadlock, Virtual memory and Compiler vs interpreter
 unit: systems-databases-networ
-visuals: cmap:Deadlock ; Virtual memory ; Compiler vs interpreter ; Relational database ; Primary and foreign key ; Normalization ; Database index ; SQL vs NoSQL | links
+visuals: photo:Virtual memory | links
 builds_on: systems-databases-networ-2
 ---
 
