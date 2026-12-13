@@ -298,12 +298,17 @@ def move(src, dst, units=None, label=None):
         ren[u['id']] = nu; have.add(nu)
         t = label(u['title']) if label else u['title'] if u['title'] not in [x['title'] for x in dc['units']] else f"{u['title']} ({sc['title']})"
         dc['units'].append({**u, 'id': nu, 'title': t})
-    n = len([f for f in os.listdir(dd) if f.endswith('.md')])
+    n = len([f for f in os.listdir(dd) if f.endswith('.md')]); seen_sigs = set()
     for f in sorted(f for f in os.listdir(sd) if f.endswith('.md')):
         md = open(os.path.join(sd, f), encoding='utf-8').read()
         head, body = md.split('\n---\n', 1)
         uid = re.search(r'^unit: *(.+)$', head, re.M).group(1).strip()
         if uid not in ren: continue
+        sig = (re.search(r'^title: *(.+)$', head, re.M).group(1).strip(), re.search(r'^In this lesson: (.+)$', body, re.M).group(1) if re.search(r'^In this lesson: (.+)$', body, re.M) else '')
+        if sig in seen_sigs:                                           # the old flashcards sometimes repeat a whole lesson
+            if units is not None: os.remove(os.path.join(sd, f))
+            continue
+        seen_sigs.add(sig)
         def fix(m):
             k, v = m.group(1), m.group(2)
             if k == 'unit': return f'{k}: {ren.get(v, v)}'

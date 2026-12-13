@@ -1,6 +1,6 @@
 ---
 id: europe-4
-title: Venice, Florence and Naples
+title: The cities of Italy: city-states, ports and the south
 unit: europe
 visuals: cmap:Venice ; Florence ; Naples ; Turin ; Bologna ; Palermo ; Genoa ; Verona | map:Italy | links
 builds_on: europe-3
@@ -11,134 +11,54 @@ photo_from: international-cities/europe-4
 
 In this lesson: Venice, Florence, Naples, Turin, Bologna, Palermo, Genoa and Verona.
 
+Italy was a patchwork of independent states for over a thousand years, and every city here was once the capital of one. That is why Italian cities are so different from each other, and why Italians often identify first with their city.
+
 ## The basic idea
 
-Where is Venice, and what is it best known for? Italy. A city built on canals in a lagoon.
+The north had the great trading and banking republics. Venice dominated trade with the eastern Mediterranean for centuries. Genoa, its rival on the west coast, was a sea power too, and the birthplace of Columbus. Florence ran on banking and cloth and gave the world the Renaissance. Verona, between them, has a Roman arena still used for opera, and Shakespeare set Romeo and Juliet there.
 
-Where is Florence, and what is it best known for? Italy. The Renaissance cradle with the Duomo and the Uffizi.
-
-Where is Naples, and what is it best known for? Italy. Pizza's birthplace beneath Mount Vesuvius.
-
-Where is Turin, and what is it best known for? Italy. Car-making history and the Alps on the horizon.
-
-Where is Bologna, and what is it best known for? Italy. Porticoes, the oldest university and rich cuisine.
-
-Where is Palermo, and what is it best known for? Italy. Sicily's capital with Arab-Norman architecture.
-
-Where is Genoa, and what is it best known for? Italy. An old maritime republic and the birthplace of Columbus.
-
-Where is Verona, and what is it best known for? Italy. Romeo and Juliet's setting and an ancient arena.
+Turin was the capital of the House of Savoy, the kingdom of Piedmont-Sardinia that unified Italy, and it became Italy's first capital in 1861. Later it became the home of Fiat and the Italian car industry. Bologna has the oldest university in the Western world, founded in 1088, and is famous for its food.
 
 ## How it works
 
-Venice: Venice sits on a coast, on an island and with a historic old town, at about 45.4°N, 12.3°E. Place it on the map before you recall the country.
+The south followed a different path. Naples was capital of the Kingdom of Naples, later the Kingdom of the Two Sicilies, for centuries the largest state in Italy. Palermo, in Sicily, was ruled by Arabs and Normans, and its buildings mix Arab, Byzantine and Norman styles in a way found nowhere else.
 
-Florence: Florence sits on a river and with a historic old town, at about 43.8°N, 11.25°E. Place it on the map before you recall the country.
+When Italy was unified, the southern kingdom was absorbed by the north. Industry and investment concentrated in the triangle of Milan, Turin and Genoa, while the south fell behind; the gap has never closed.
 
-Naples: Naples sits on a coast and as a major port, at about 40.85°N, 14.25°E. Place it on the map before you recall the country.
-
-Turin: Turin sits near mountains and on open plains, at about 45.1°N, 7.7°E. Place it on the map before you recall the country.
-
-Bologna: Bologna sits with a historic old town and on open plains, at about 44.5°N, 11.3°E. Place it on the map before you recall the country.
-
-Palermo: Palermo sits on a coast, on an island and with a historic old town, at about 38.1°N, 13.4°E. Place it on the map before you recall the country.
-
-Genoa: Genoa sits on a coast and as a major port, at about 44.4°N, 8.9°E. Place it on the map before you recall the country.
-
-Verona: Verona sits on a river and with a historic old town, at about 45.4°N, 11°E. Place it on the map before you recall the country.
+A good way to remember Italian cities: ask what kind of state each once was. Trading republic, banking republic, royal capital or southern kingdom, the answer explains its character.
 
 ## Watch out for
 
-Venice: Anchor Venice to Italy first, then to St Mark's Basilica.
-
-Florence: Anchor Florence to Italy first, then to Florence Cathedral.
-
-Naples: Anchor Naples to Italy first, then to Mount Vesuvius.
-
-Turin: Anchor Turin to Italy first, then to what it is known for.
-
-Bologna: Anchor Bologna to Italy first, then to what it is known for.
-
-Palermo: Anchor Palermo to Italy first, then to what it is known for.
-
-Genoa: Anchor Genoa to Italy first, then to what it is known for.
-
-Verona: Anchor Verona to Italy first, then to what it is known for.
+Bologna's university, not Oxford's, is the oldest in continuous operation in the Western world. Turin was Italy's first capital, before Florence and then Rome. Genoa, not Venice, was Columbus's birthplace.
 
 ## Questions
 
-Type: recall
-Q: Where is Venice, and what is it best known for?
-A: Italy. A city built on canals in a lagoon.
-Choices: United Kingdom. The oldest university in the English-speaking world. ; Spain. The end of the Camino pilgrimage.
-Why: Venice sits on a coast, on an island and with a historic old town, at about 45.4°N, 12.3°E. Place it on the map before you recall the country. Anchor Venice to Italy first, then to St Mark's Basilica.
-
-Type: recall
-Q: Where is Florence, and what is it best known for?
-A: Italy. The Renaissance cradle with the Duomo and the Uffizi.
-Choices: Belgium. A medieval canal town of lace and chocolate. ; Turkey. Straddles Europe and Asia with Hagia Sophia and the Bosphorus.
-Why: Florence sits on a river and with a historic old town, at about 43.8°N, 11.25°E. Place it on the map before you recall the country. Anchor Florence to Italy first, then to Florence Cathedral.
-
-Type: recall
-Q: Where is Turin, and what is it best known for?
-A: Italy. Car-making history and the Alps on the horizon.
-Choices: Moldova. The Moldovan capital in wine country. ; Czechia. The Charles Bridge and a castle on the Vltava.
-Why: Turin sits near mountains and on open plains, at about 45.1°N, 7.7°E. Place it on the map before you recall the country. Anchor Turin to Italy first, then to what it is known for.
-
-Type: recall
-Q: Where is Bologna, and what is it best known for?
-A: Italy. Porticoes, the oldest university and rich cuisine.
-Choices: Spain. Paella's birthplace and the City of Arts and Sciences. ; Russia. The Kremlin, Red Square and St. Basil's.
-Why: Bologna sits with a historic old town and on open plains, at about 44.5°N, 11.3°E. Place it on the map before you recall the country. Anchor Bologna to Italy first, then to what it is known for.
-
-Type: recall
-Q: Where is Genoa, and what is it best known for?
-A: Italy. An old maritime republic and the birthplace of Columbus.
-Choices: Austria. Alpine city that hosted two Winter Olympics. ; United Kingdom. Big Ben, the Thames, the Tower and a global financial centre.
-Why: Genoa sits on a coast and as a major port, at about 44.4°N, 8.9°E. Place it on the map before you recall the country. Anchor Genoa to Italy first, then to what it is known for.
-
-Type: recall
-Q: Where is Verona, and what is it best known for?
-A: Italy. Romeo and Juliet's setting and an ancient arena.
-Choices: Spain. The end of the Camino pilgrimage. ; Germany. Oktoberfest, beer halls and the Bavarian Alps.
-Why: Verona sits on a river and with a historic old town, at about 45.4°N, 11°E. Place it on the map before you recall the country. Anchor Verona to Italy first, then to what it is known for.
+Type: short
+Q: Which city has the oldest university in continuous operation in the Western world?
+A: Bologna.
+Why: Its university dates from 1088.
 
 Type: short
-Q: Which city is known for this: the Renaissance cradle with the Duomo and the Uffizi?
-A: Florence, Italy.
-Also: Florence
-Choices: Berlin, Germany. ; Paris, France.
-Why: Florence sits on a river and with a historic old town, at about 43.8°N, 11.25°E. Place it on the map before you recall the country. Anchor Florence to Italy first, then to Florence Cathedral.
+Q: Which city was the capital of the kingdom that unified Italy, and Italy's first capital in 1861?
+A: Turin.
+Why: The House of Savoy ruled Piedmont-Sardinia from Turin.
+
+Type: recall
+Q: Why do Palermo's buildings mix Arab, Byzantine and Norman styles?
+A: Sicily was ruled in turn by Byzantines, Arabs and Normans, and each left its mark on Palermo's architecture.
+Why: The Norman kings kept and blended the cultures they found.
 
 Type: short
-Q: Which city is known for this: pizza's birthplace beneath Mount Vesuvius?
-A: Naples, Italy.
-Also: Naples
-Choices: Prague, Czechia. ; Rome, Italy.
-Why: Naples sits on a coast and as a major port, at about 40.85°N, 14.25°E. Place it on the map before you recall the country. Anchor Naples to Italy first, then to Mount Vesuvius.
+Q: Which two rival maritime republics dominated Italian sea trade, one on each coast?
+A: Venice and Genoa.
+Also: Genoa and Venice
+Why: Venice faced the Adriatic, Genoa the Ligurian Sea.
 
 Type: short
-Q: Which city is known for this: porticoes, the oldest university and rich cuisine?
-A: Bologna, Italy.
-Also: Bologna
-Choices: Cardiff, United Kingdom. ; Istanbul, Turkey.
-Why: Bologna sits with a historic old town and on open plains, at about 44.5°N, 11.3°E. Place it on the map before you recall the country. Anchor Bologna to Italy first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: sicily's capital with Arab-Norman architecture?
-A: Palermo, Italy.
-Also: Palermo
-Choices: Belgrade, Serbia. ; Nuremberg, Germany.
-Why: Palermo sits on a coast, on an island and with a historic old town, at about 38.1°N, 13.4°E. Place it on the map before you recall the country. Anchor Palermo to Italy first, then to what it is known for.
+Q: Which city's Roman arena is still used for opera?
+A: Verona.
+Why: The Arena di Verona hosts a famous summer opera festival.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Venice, Florence, Naples, Turin).
-Model: Where is Venice, and what is it best known for? Italy. A city built on canals in a lagoon. Where is Florence, and what is it best known for? Italy. The Renaissance cradle with the Duomo and the Uffizi. Where is Naples, and what is it best known for? Italy. Pizza's birthplace beneath Mount Vesuvius.
-
-Type: explain
-Q: Compare Venice and Florence. What is each one, and what is the key difference between them?
-Model: Where is Venice, and what is it best known for? Italy. A city built on canals in a lagoon. Where is Florence, and what is it best known for? Italy. The Renaissance cradle with the Duomo and the Uffizi.
-
-Type: explain
-Q: Compare Naples and Turin. What is each one, and what is the key difference between them?
-Model: Where is Naples, and what is it best known for? Italy. Pizza's birthplace beneath Mount Vesuvius. Where is Turin, and what is it best known for? Italy. Car-making history and the Alps on the horizon.
+Q: In two to four sentences of your own, explain why Italian cities are so different from each other.
+Model: Italy was divided into independent states for over a thousand years, and each city was once a capital. Venice and Genoa were trading republics, Florence a banking republic, Naples a southern kingdom. Their different histories gave them different architecture, economies and identities.

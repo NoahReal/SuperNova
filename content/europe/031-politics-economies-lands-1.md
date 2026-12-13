@@ -1,6 +1,6 @@
 ---
 id: politics-economies-lands-1
-title: Schengen Area (deep dive), Eurozone (deep dive) and Rhine corridor
+title: How Europe's economy really works
 unit: politics-economies-lands
 visuals: cmap:Schengen Area (deep dive) ; Eurozone (deep dive) ; Rhine corridor ; Alps (deep dive) ; Mediterranean climate (deep dive) ; Nordic model ; Germany's Mittelstand ; Rotterdam port | map:Germany | links
 ---
@@ -9,120 +9,55 @@ visuals: cmap:Schengen Area (deep dive) ; Eurozone (deep dive) ; Rhine corridor 
 
 In this lesson: Schengen Area (deep dive), Eurozone (deep dive), Rhine corridor, Alps (deep dive), Mediterranean climate (deep dive), Nordic model, Germany's Mittelstand and Rotterdam port.
 
-A crowded continent of about 45 countries. Learn the countries and capitals, the great cities, then the Alps, rivers like the Danube and Rhine, and the peninsulas and seas that shaped its history.
+Europe is one of the richest regions on earth, but its wealth is built in specific places and systems. This lesson connects the pieces: open borders, a shared currency, a river highway, a giant port and two very different ideas about how to run an economy.
 
 ## The basic idea
 
-What is the Schengen Area? A zone of 29 European countries with no routine border checks between them.
+Two agreements remove friction. The Schengen Area lets people cross most internal borders without passport checks, so a worker can live in one country and commute to another. The eurozone gives 21 countries one currency, run by the European Central Bank in Frankfurt, so there is no cost or risk in changing money between them. The catch: countries in the euro cannot set their own interest rates or devalue their currency when times are hard.
 
-What is the eurozone? The group of EU countries that use the euro, with monetary policy set by the ECB.
-
-Why is the Rhine economically vital? It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo.
-
-Why do the Alps matter to Europe? They shape climate, water supply, tourism and transport corridors like the Gotthard tunnel.
-
-What defines the Mediterranean climate? Hot, dry summers and mild, wet winters.
-
-What is the Nordic model? High taxes funding universal welfare, with flexible labor markets and strong unions.
-
-What is the Mittelstand? Small and medium family firms, often global leaders in niche manufacturing.
-
-Why is Rotterdam Europe's largest port? Deep water, Rhine access and large hinterland.
+Goods move along a backbone. The Rhine corridor, from the Swiss Alps through Germany to the Dutch coast, is Europe's industrial spine, and Rotterdam at its mouth is Europe's largest port: containers from Asia arrive there and travel up the Rhine by barge, rail and truck.
 
 ## How it works
 
-Schengen Area (deep dive): Common external borders allow free movement inside.
+Two economic models stand out. Germany's strength comes partly from the Mittelstand: thousands of mid-sized, often family-owned firms that make specialised machines and parts and sell them worldwide. They train workers through apprenticeships and think in decades rather than quarters.
 
-Eurozone (deep dive): One currency removes exchange costs.
+The Nordic model, in Denmark, Sweden, Norway and Finland, combines open, competitive markets and free trade with high taxes, a generous welfare state and strong unions. It tends to produce high trust, high employment and low inequality.
 
-Rhine corridor: Barges are cheap for bulk goods.
-
-Alps (deep dive): Alpine rivers feed major basins.
-
-Mediterranean climate (deep dive): Fits olives, grapes and citrus.
-
-Nordic model: Trust and high employment support funding.
-
-Germany's Mittelstand: Specialization and apprenticeships build skill.
-
-Rotterdam port: Pipelines and barges serve industry.
+Geography still sets limits. The Alps are a barrier that trade must tunnel through, and their passes and tunnels are some of the most important routes in Europe. The Mediterranean climate gives the south its olive oil, wine and tourism, but also droughts and fires that are getting worse with climate change.
 
 ## Watch out for
 
-Schengen Area (deep dive): Crises can bring back internal checks.
-
-Eurozone (deep dive): Members cannot devalue independently, as Greece found.
-
-Rhine corridor: Low water in droughts limits shipping.
-
-Alps (deep dive): Glacier melt threatens water and tourism.
-
-Mediterranean climate (deep dive): Wildfires and water stress are growing.
-
-Nordic model: Costs and immigration pose pressures.
-
-Germany's Mittelstand: Dependence on exports exposes them to shocks.
-
-Rotterdam port: Climate policy challenges oil dependence.
+Not every EU country uses the euro: Sweden, Poland and Hungary, for example, keep their own currencies. Schengen and the eurozone are separate: Switzerland is in Schengen but not the euro. Rotterdam, not Hamburg or Antwerp, is Europe's largest port.
 
 ## Questions
 
 Type: recall
-Q: What is the Schengen Area?
-A: A zone of 29 European countries with no routine border checks between them.
-Choices: It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo. ; It sits on the Mid-Atlantic Ridge where plates pull apart, with volcanoes and geothermal energy.
-Why: Common external borders allow free movement inside. Crises can bring back internal checks.
+Q: When an economic crisis hits, why can Greece not simply lower its interest rates or weaken its currency the way it could before 2001?
+A: Greece uses the euro, so interest rates are set by the European Central Bank for the whole eurozone and there is no Greek currency to devalue.
+Why: This was at the heart of the Greek debt crisis.
+
+Type: short
+Q: A container ship from Shanghai is bound for factories in Germany. At which port is it most likely to unload?
+A: Rotterdam.
+Why: Rotterdam, at the mouth of the Rhine, is Europe's largest port and the gateway to Germany's industrial heartland.
+
+Type: short
+Q: What is Germany's Mittelstand?
+A: Its thousands of mid-sized, often family-owned firms, many of them world leaders in specialised machinery and parts.
+Also: mid-sized companies ; small and medium-sized firms
+Why: They are a backbone of German exports.
 
 Type: recall
-Q: What is the eurozone?
-A: The group of EU countries that use the euro, with monetary policy set by the ECB.
-Choices: Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s. ; It hosts the European Commission, Council and NATO headquarters.
-Why: One currency removes exchange costs. Members cannot devalue independently, as Greece found.
+Q: What combination of policies defines the Nordic model?
+A: Open, competitive markets and free trade, combined with high taxes, a generous welfare state and strong unions.
+Why: The aim is a dynamic economy with high equality and trust.
 
-Type: recall
-Q: Why is the Rhine economically vital?
-A: It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo.
-Choices: The group of EU countries that use the euro, with monetary policy set by the ECB. ; Citizens of each EU country elect MEPs every five years, with seats roughly allocated by population.
-Why: Barges are cheap for bulk goods. Low water in droughts limits shipping.
-
-Type: recall
-Q: Why do the Alps matter to Europe?
-A: They shape climate, water supply, tourism and transport corridors like the Gotthard tunnel.
-Choices: Small and medium family firms, often global leaders in niche manufacturing. ; High income and consumption taxes with broad participation, including women in the workforce.
-Why: Alpine rivers feed major basins. Glacier melt threatens water and tourism.
-
-Type: recall
-Q: What defines the Mediterranean climate?
-A: Hot, dry summers and mild, wet winters.
-Choices: It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo. ; Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s.
-Why: Fits olives, grapes and citrus. Wildfires and water stress are growing.
-
-Type: recall
-Q: What is the Nordic model?
-A: High taxes funding universal welfare, with flexible labor markets and strong unions.
-Choices: Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s. ; A zone of 29 European countries with no routine border checks between them.
-Why: Trust and high employment support funding. Costs and immigration pose pressures.
-
-Type: recall
-Q: What is the Mittelstand?
-A: Small and medium family firms, often global leaders in niche manufacturing.
-Choices: Built on lagoon islands, it sinks and faces rising seas, protected by the MOSE barrier. ; Neutrality since 1815, backed by armed defense, mountains and consensus politics.
-Why: Specialization and apprenticeships build skill. Dependence on exports exposes them to shocks.
-
-Type: recall
-Q: Why is Rotterdam Europe's largest port?
-A: Deep water, Rhine access and large hinterland.
-Choices: It sits on the Mid-Atlantic Ridge where plates pull apart, with volcanoes and geothermal energy. ; Reunification restored it as capital after Cold War division.
-Why: Pipelines and barges serve industry. Climate policy challenges oil dependence.
+Type: short
+Q: Name a country that is in the Schengen Area but does not use the euro.
+A: Switzerland, Norway, Iceland, Sweden, Denmark, Poland, Czechia or Hungary, for example.
+Also: Switzerland ; Norway ; Sweden ; Poland ; Denmark ; Iceland ; Hungary ; Czechia
+Why: Schengen and the euro are separate agreements.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Schengen Area (deep dive), Eurozone (deep dive), Rhine corridor, Alps (deep dive)).
-Model: What is the Schengen Area? A zone of 29 European countries with no routine border checks between them. What is the eurozone? The group of EU countries that use the euro, with monetary policy set by the ECB. Why is the Rhine economically vital? It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo.
-
-Type: explain
-Q: Compare Schengen Area (deep dive) and Eurozone (deep dive). What is each one, and what is the key difference between them?
-Model: What is the Schengen Area? A zone of 29 European countries with no routine border checks between them. What is the eurozone? The group of EU countries that use the euro, with monetary policy set by the ECB.
-
-Type: explain
-Q: Compare Rhine corridor and Alps (deep dive). What is each one, and what is the key difference between them?
-Model: Why is the Rhine economically vital? It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo. Why do the Alps matter to Europe? They shape climate, water supply, tourism and transport corridors like the Gotthard tunnel.
+Q: In two to four sentences of your own, explain the trade-off a country makes when it adopts the euro.
+Model: The euro removes exchange costs and risks, which makes trade and travel easier within the eurozone. But the country gives up control of its own interest rates and cannot devalue its currency in a crisis. It gains stability and markets but loses a tool for handling bad times.

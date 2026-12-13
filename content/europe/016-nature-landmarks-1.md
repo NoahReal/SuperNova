@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-1
-title: Alps, Pyrenees and Carpathian Mountains
+title: Europe's mountains and its two great rivers
 unit: nature-landmarks
 visuals: cmap:Alps ; Pyrenees ; Carpathian Mountains ; Apennines ; Ural Mountains ; Caucasus Mountains ; Scandinavian Mountains ; Mont Blanc | map:Slovakia ; Ukraine ; Romania ; Germany ; Poland ; Italy | links
 ---
@@ -9,98 +9,64 @@ visuals: cmap:Alps ; Pyrenees ; Carpathian Mountains ; Apennines ; Ural Mountain
 
 In this lesson: Alps, Pyrenees, Carpathian Mountains, Apennines, Ural Mountains, Caucasus Mountains, Scandinavian Mountains, Mont Blanc, Mount Elbrus, Matterhorn, Mount Etna, Mount Vesuvius, Danube and Rhine.
 
-A crowded continent of about 45 countries. Learn the countries and capitals, the great cities, then the Alps, rivers like the Danube and Rhine, and the peninsulas and seas that shaped its history.
+Mountains decide where Europe's borders run, where its languages split and where its people could travel. Rivers decide where its cities and trade grew. Learn the main ranges and the two great rivers and the rest of the map falls into place around them.
 
 ## The basic idea
 
-Alps: Europe's great mountain range across eight countries, home of Mont Blanc and the Matterhorn.
+Picture a mountain wall across the south. The Pyrenees seal Spain off from France. The Alps arc across France, Switzerland, Italy, Austria and Slovenia; their highest peak, Mont Blanc, reaches about 4,800 metres on the French-Italian border, and the sharp Matterhorn rises on the Swiss-Italian border. The Apennines run down the spine of Italy. The Carpathians curve in a great arc through Slovakia, Ukraine and Romania.
 
-Pyrenees: Range forming the French-Spanish border.
+At the edges are three more. The Scandinavian Mountains form the backbone of Norway and Sweden. The Ural Mountains, old and worn down, mark Europe's conventional eastern edge with Asia. The Caucasus, between the Black and Caspian Seas, holds Mount Elbrus, at about 5,640 metres usually counted as Europe's highest peak.
 
-Carpathian Mountains: Long arc of mountains through Slovakia, Poland, Ukraine and Romania.
+Two volcanoes complete the picture: Etna on Sicily, Europe's most active large volcano, and Vesuvius above Naples, which buried Pompeii in 79 AD.
 
-Apennines: Range running down the length of Italy.
+## How it works
 
-Ural Mountains: Traditional boundary between Europe and Asia.
+Rivers carry what mountains block. The Rhine rises in the Swiss Alps and flows north about 1,230 km to the North Sea in the Netherlands, through the heart of German industry; it is Europe's busiest commercial waterway.
 
-Caucasus Mountains: Range between the Black and Caspian seas, with Mount Elbrus.
+The Danube rises in Germany's Black Forest and flows east about 2,850 km to the Black Sea, through or along ten countries, more than any other river in the world, and four capitals: Vienna, Bratislava, Budapest and Belgrade. For the Romans the Rhine and Danube together formed the empire's northern frontier.
 
-Scandinavian Mountains: Range running down the Scandinavian Peninsula.
+The pattern to remember: the Alps send water north to the North Sea through the Rhine, and the lands north of the Alps send it east to the Black Sea through the Danube. Between them they tie western and eastern Europe together.
 
-Mont Blanc: Highest peak in the Alps at about 4,806 m.
+## Watch out for
 
-Mount Elbrus: Europe's highest mountain at 5,642 m, in the Caucasus.
-
-Matterhorn: Iconic pyramid-shaped Alpine peak.
-
-Mount Etna: Europe's most active volcano, on Sicily.
-
-Mount Vesuvius: Volcano that buried Pompeii in 79 AD.
-
-Danube: Flows through 10 countries and four capitals, from Germany to the Black Sea.
-
-Rhine: Major commercial river from the Swiss Alps to the North Sea.
+Whether Elbrus or Mont Blanc is Europe's highest peak depends on whether you count the Caucasus as Europe; most geographers do. The Volga, not the Danube, is Europe's longest river. The Urals are a low range, not a high wall.
 
 ## Questions
 
 Type: short
-Q: Europe's great mountain range across eight countries, home of Mont Blanc and the Matterhorn. Which natural wonder or landmark is this?
-A: Alps
-Choices: Wadden Sea ; Great Britain
+Q: Which river flows through more countries than any other in the world, and into which sea?
+A: The Danube, into the Black Sea.
+Also: Danube ; the Danube
+Why: It flows through or along ten countries, from Germany to Romania and Ukraine.
 
 Type: short
-Q: Range forming the French-Spanish border. Which natural wonder or landmark is this?
-A: Pyrenees
-Choices: Oceanic climate ; Alps
+Q: Which mountain range seals Spain and Portugal off from France?
+A: The Pyrenees.
+Also: Pyrenees
+Why: The Pyrenees made Iberia a world apart, with its own languages and history.
 
 Type: short
-Q: Long arc of mountains through Slovakia, Poland, Ukraine and Romania. Which natural wonder or landmark is this?
-A: Carpathian Mountains
-Choices: Crete ; Lapland
+Q: Which four capital cities stand on the Danube?
+A: Vienna, Bratislava, Budapest and Belgrade.
+Also: Vienna Bratislava Budapest Belgrade
+Why: No other river links so many capitals.
+
+Type: recall
+Q: Why is Mount Elbrus usually called Europe's highest mountain, rather than Mont Blanc?
+A: Elbrus, in the Caucasus, is higher, at about 5,640 metres, and most geographers count the Caucasus as part of Europe; Mont Blanc is the highest in the Alps.
+Why: The answer depends on where you draw Europe's south-eastern edge.
 
 Type: short
-Q: Traditional boundary between Europe and Asia. Which natural wonder or landmark is this?
-A: Ural Mountains
-Choices: Tiber ; Atlantic Ocean (Europe)
+Q: Which low mountain range marks the conventional boundary between Europe and Asia?
+A: The Ural Mountains.
+Also: Urals ; Ural
+Why: The Urals run north to south through Russia.
 
-Type: short
-Q: Range between the Black and Caspian seas, with Mount Elbrus. Which natural wonder or landmark is this?
-A: Caucasus Mountains
-Choices: Wadden Sea ; Lake Onega
-
-Type: short
-Q: Highest peak in the Alps at about 4,806 m. Which natural wonder or landmark is this?
-A: Mont Blanc
-Choices: Riviera ; Dinaric Alps
-
-Type: short
-Q: Europe's highest mountain at 5,642 m, in the Caucasus. Which natural wonder or landmark is this?
-A: Mount Elbrus
-Choices: Lapland ; Barents Sea
-
-Type: short
-Q: Iconic pyramid-shaped Alpine peak. Which natural wonder or landmark is this?
-A: Matterhorn
-Choices: Corsica ; Faroe Islands
-
-Type: short
-Q: Volcano that buried Pompeii in 79 AD. Which natural wonder or landmark is this?
-A: Mount Vesuvius
-Choices: Tiber ; Loch Ness
-
-Type: short
-Q: Flows through 10 countries and four capitals, from Germany to the Black Sea. Which natural wonder or landmark is this?
-A: Danube
-Choices: Severn ; Neva
+Type: recall
+Q: A barge carries goods from the Swiss Alps toward the open sea. Which river does it use, and why is that river so busy?
+A: The Rhine; it runs from Switzerland through Germany's industrial heartland to the North Sea ports of the Netherlands.
+Why: It is Europe's busiest commercial waterway.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Alps, Pyrenees, Carpathian Mountains, Apennines).
-Model: Alps: Europe's great mountain range across eight countries, home of Mont Blanc and the Matterhorn. Pyrenees: Range forming the French-Spanish border. Carpathian Mountains: Long arc of mountains through Slovakia, Poland, Ukraine and Romania.
-
-Type: explain
-Q: Compare Alps and Pyrenees. What is each one, and what is the key difference between them?
-Model: Alps: Europe's great mountain range across eight countries, home of Mont Blanc and the Matterhorn. Pyrenees: Range forming the French-Spanish border.
-
-Type: explain
-Q: Compare Carpathian Mountains and Apennines. What is each one, and what is the key difference between them?
-Model: Carpathian Mountains: Long arc of mountains through Slovakia, Poland, Ukraine and Romania. Apennines: Range running down the length of Italy.
+Q: In two to four sentences of your own, explain how Europe's mountains and rivers shaped where people lived and traded.
+Model: Mountain ranges like the Alps and Pyrenees formed barriers that became borders and separated languages. Rivers like the Rhine and Danube were highways for trade, so cities and capitals grew along them. Together they explain much of Europe's political map.

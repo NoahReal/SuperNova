@@ -5006,5 +5006,61 @@
   "link": "https://commons.wikimedia.org/wiki/File:Extrapolation_example.svg",
   "w": 500,
   "h": 400
+ },
+ "africa-south-america/more-cities-1": {
+  "src": "img/africa-south-america/more-cities-1.webp",
+  "alt": "Belo Horizonte",
+  "credit": "Marina Campos Vinhal · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Praca_do_Papa%2C_Belo_Horizonte_%28cropped%292.jpg",
+  "w": 500,
+  "h": 283
+ },
+ "asia-middle-east-oceania/more-cities-1": {
+  "src": "img/asia-middle-east-oceania/more-cities-1.webp",
+  "alt": "Tianjin",
+  "credit": "KangTyngrwey · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Tianjin_Eye_and_Tianjin.jpg",
+  "w": 500,
+  "h": 317
+ },
+ "asia-middle-east-oceania/more-cities-2": {
+  "src": "img/asia-middle-east-oceania/more-cities-2.webp",
+  "alt": "Dongguan",
+  "credit": "CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E8%8E%9E%E5%B8%82%2C_%E4%B8%AD%E5%9B%BD_Jul_18%2C_2019_15-38-32.jpeg",
+  "w": 500,
+  "h": 375
+ },
+ "asia-middle-east-oceania/more-cities-3": {
+  "src": "img/asia-middle-east-oceania/more-cities-3.webp",
+  "alt": "Ahmedabad",
+  "credit": "Tarun802 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Sabarmati_riverside.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "church-history-ecumenical-counci/reformation-modern-counc-3": {
+  "src": "img/church-history-ecumenical-counci/reformation-modern-counc-3.webp",
+  "alt": "Ecumenism",
+  "credit": "Rechtfertigungslehre_St.-Anna_Augsburg.jpg: Emkaer\nderivative work: ARvєδuι + · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ecumenism_symbol.jpg",
+  "w": 500,
+  "h": 505
+ },
+ "energy-commodities/extra-depth-ii-2": {
+  "src": "img/energy-commodities/extra-depth-ii-2.webp",
+  "alt": "Natural gas",
+  "credit": "CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Cooking_with_gas.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "english-mastery-phrasal-verbs-id/idioms-fixed-expressions-3": {
+  "src": "img/english-mastery-phrasal-verbs-id/idioms-fixed-expressions-3.webp",
+  "alt": "Par (score)",
+  "credit": "danperry.com · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Wisconsin_golf_hole_sign.jpg",
+  "w": 330,
+  "h": 247
  }
 }

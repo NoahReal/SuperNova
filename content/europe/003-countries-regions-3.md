@@ -1,6 +1,6 @@
 ---
 id: countries-regions-3
-title: Monaco, San Marino and Vatican City
+title: Microstates and the Nordic countries
 unit: countries-regions
 visuals: cmap:Monaco ; San Marino ; Vatican City ; Andorra ; Denmark ; Norway ; Sweden ; Finland | map:Vatican City ; San Marino ; Finland ; Denmark ; Andorra ; Sweden ; Norway ; Monaco ; France ; Spain ; Italy | links
 builds_on: countries-regions-2
@@ -10,71 +10,59 @@ builds_on: countries-regions-2
 
 In this lesson: Monaco, San Marino, Vatican City, Andorra, Denmark, Norway, Sweden and Finland.
 
+Europe has the world's smallest countries and some of its most admired ones. The microstates show how odd history can be: a few old principalities and city republics simply never got absorbed. The Nordic countries show a different story: small populations that became some of the richest, most trusted societies on earth.
+
 ## The basic idea
 
-Monaco: Tiny, ultra-rich city-state on the French Riviera, ruled by the Grimaldi family.
+Four microstates survive inside or between larger neighbours. Vatican City, inside Rome, is the smallest country in the world, run by the Pope as head of the Catholic Church. Monaco, a city on the French Riviera ruled by the Grimaldi family, is the second smallest and the most densely populated. San Marino, a hilltop republic surrounded by Italy, claims to be the oldest republic still in existence, founded by tradition in 301. Andorra sits high in the Pyrenees between France and Spain, and has two co-princes: the President of France and the Bishop of Urgell in Spain.
 
-San Marino: One of the world's oldest republics, surrounded by Italy.
+In the north are the Nordic countries. Strictly, Scandinavia means Denmark, Norway and Sweden, whose languages are close enough to understand each other. Finland is Nordic too, but Finnish is a completely different language family, related to Estonian and Hungarian.
 
-Vatican City: World's smallest country, seat of the Pope and the Catholic Church, inside Rome.
+## How it works
 
-Andorra: Small Pyrenees principality between France and Spain. Capital is Andorra la Vella.
+Each Nordic country took its own path. Denmark is the flat one: the Jutland peninsula plus hundreds of islands, with Copenhagen on the island of Zealand. It still oversees Greenland and the Faroe Islands, which govern themselves. Norway is the long mountainous one, carved by fjords; North Sea oil made it rich, and it voted twice to stay out of the EU. Sweden is the largest by population, with Stockholm spread across islands on the Baltic. Finland, ruled by Sweden and then by Russia, became independent in 1917.
 
-## More to know
+The microstates survive by being useful or protected. Monaco is a tax haven and a playground of casinos and Grand Prix racing. The Vatican's independence was settled with Italy in the Lateran Treaty of 1929. None of the four is in the EU, but all use the euro by agreement.
 
-Denmark: Scandinavian country of the Jutland peninsula and islands; Greenland and the Faroes are part of its kingdom. Capital is Copenhagen.
+Security divides the region less than it used to. Denmark and Norway were founding members of NATO in 1949. Finland and Sweden stayed neutral through the Cold War, but after Russia's full invasion of Ukraine both joined NATO: Finland in 2023 and Sweden in 2024.
 
-Norway: Fjord-filled country made rich by oil, outside the EU. Capital is Oslo.
+## Watch out for
 
-Sweden: Largest Nordic country by population, joined NATO in 2024. Capital is Stockholm.
-
-Finland: Land of lakes and forests that joined NATO in 2023. Capital is Helsinki.
+Finland is not part of Scandinavia in the strict sense, but it is Nordic. Norway is not in the EU, while Denmark, Sweden and Finland are. Monaco is a country, not a part of France, even though France handles its defence.
 
 ## Questions
 
 Type: short
-Q: Tiny, ultra-rich city-state on the French Riviera, ruled by the Grimaldi family. Which country or region is this?
-A: Monaco
-Choices: Italy ; Kosovo
+Q: Which is the smallest country in the world, and inside which city does it lie?
+A: Vatican City, inside Rome.
+Also: Vatican City ; the Vatican ; Vatican
+Why: The Vatican covers less than half a square kilometre and is ruled by the Pope.
+
+Type: recall
+Q: Andorra has two heads of state who are not Andorran. Who are they?
+A: The President of France and the Bishop of Urgell in Spain, as co-princes.
+Why: The arrangement dates back to a medieval agreement between a French count and the Spanish bishop.
 
 Type: short
-Q: One of the world's oldest republics, surrounded by Italy. Which country or region is this?
-A: San Marino
-Choices: Belarus ; Vatican City
+Q: Which Nordic country speaks a language unrelated to Swedish, Danish and Norwegian?
+A: Finland.
+Why: Finnish is a Uralic language, related to Estonian and Hungarian, not a Germanic one.
 
 Type: short
-Q: World's smallest country, seat of the Pope and the Catholic Church, inside Rome. Which country or region is this?
-A: Vatican City
-Choices: Serbia ; Finland
+Q: Which Scandinavian country has twice voted to stay out of the European Union?
+A: Norway.
+Why: Norwegians rejected membership in 1972 and 1994; its oil wealth made the single market less tempting.
 
-Type: short
-Q: Scandinavian country of the Jutland peninsula and islands, Greenland and the Faroes are part of its kingdom. Capital is Copenhagen. Which country or region is this?
-A: Denmark
-Choices: Provence ; Portugal
+Type: order
+Q: Put these in order, earliest first.
+Items: Finland becomes independent from Russia ; The Lateran Treaty settles the Vatican's independence ; Denmark and Norway help found NATO ; Sweden joins NATO
+Why: 1917, 1929, 1949, 2024.
 
-Type: short
-Q: Fjord-filled country made rich by oil, outside the EU. Capital is Oslo. Which country or region is this?
-A: Norway
-Choices: Catalonia ; Iceland
-
-Type: short
-Q: Largest Nordic country by population, joined NATO in 2024. Capital is Stockholm. Which country or region is this?
-A: Sweden
-Choices: Germany ; Wales
-
-Type: short
-Q: Land of lakes and forests that joined NATO in 2023. Capital is Helsinki. Which country or region is this?
-A: Finland
-Choices: Montenegro ; Northern Ireland
+Type: recall
+Q: Why did Finland and Sweden give up decades of neutrality in 2023 and 2024?
+A: Russia's full-scale invasion of Ukraine in 2022 convinced them that joining NATO's defence guarantee was safer than staying neutral.
+Why: Both had stayed out of military alliances through the Cold War.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Monaco, San Marino, Vatican City, Andorra).
-Model: Monaco: Tiny, ultra-rich city-state on the French Riviera, ruled by the Grimaldi family. San Marino: One of the world's oldest republics, surrounded by Italy. Vatican City: World's smallest country, seat of the Pope and the Catholic Church, inside Rome.
-
-Type: explain
-Q: Compare Monaco and San Marino. What is each one, and what is the key difference between them?
-Model: Monaco: Tiny, ultra-rich city-state on the French Riviera, ruled by the Grimaldi family. San Marino: One of the world's oldest republics, surrounded by Italy.
-
-Type: explain
-Q: Compare Vatican City and Andorra. What is each one, and what is the key difference between them?
-Model: Vatican City: World's smallest country, seat of the Pope and the Catholic Church, inside Rome. Andorra: Small Pyrenees principality between France and Spain. Capital is Andorra la Vella.
+Q: In two to four sentences of your own, explain how Europe's microstates have managed to survive as independent countries.
+Model: They are tiny states that were never absorbed by their neighbours, often because of old treaties or special roles. The Vatican is the seat of the Catholic Church, Monaco and Andorra live from tourism and low taxes, and San Marino kept its ancient republic. Larger neighbours protect them and let them use the euro.

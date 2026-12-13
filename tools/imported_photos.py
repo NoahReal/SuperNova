@@ -48,6 +48,7 @@ for i in range(0, len(todo), 50):
     if i % 1000 == 0:
         print(i, flush=True); json.dump(done, open(os.path.join(ROOT, 'cache', 'imported_pageprops.json'), 'w'))
 json.dump(done, open(os.path.join(ROOT, 'cache', 'imported_pageprops.json'), 'w'))
+BLOCKF = {l.strip() for l in open(os.path.join(ROOT, 'tools', 'photo_block_files.txt')) if l.strip() and not l.startswith('#')} if os.path.exists(os.path.join(ROOT, 'tools', 'photo_block_files.txt')) else set()
 BLOCK = set(open(os.path.join(ROOT, 'tools', 'photo_block.txt')).read().split('\n')) if os.path.exists(os.path.join(ROOT, 'tools', 'photo_block.txt')) else set()   # checked by eye: shows real people
 # every photo once on the whole site: hand-made courses' photos and course covers are taken first
 HAVE = json.load(open(os.path.join(ROOT, 'img', 'photos.json')))
@@ -61,7 +62,7 @@ n = 0
 for key, ts in lessons:
     for t in ts:
         r = done.get(t)
-        if r and r[1].replace('_', ' ') not in u and r[0] not in BLOCK and t not in BLOCK:
+        if r and r[1].replace('_', ' ') not in u and r[0] not in BLOCK and r[1] not in BLOCKF and t not in BLOCK:
             pick[key] = r[0]; u.add(r[1].replace('_', ' ')); n += 1; break
 json.dump(pick, open(OUT, 'w'), ensure_ascii=False, indent=0)
 print(f'{n} of {len(lessons)} lessons have a photo')

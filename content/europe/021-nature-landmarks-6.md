@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-6
-title: Vosges, Harz Mountains and Sudetes
+title: Highlands and high points of each country
 unit: nature-landmarks
 visuals: cmap:Vosges ; Harz Mountains ; Sudetes ; Tatra Mountains ; Dolomites ; Scottish Highlands ; Pennines ; Snowdonia (Eryri) | map:Germany ; Greece ; France ; Spain ; Italy | links
 builds_on: nature-landmarks-5
@@ -10,98 +10,62 @@ builds_on: nature-landmarks-5
 
 In this lesson: Vosges, Harz Mountains, Sudetes, Tatra Mountains, Dolomites, Scottish Highlands, Pennines, Snowdonia (Eryri), Kjölen, Ben Nevis, Zugspitze, Mount Olympus, Mulhacén and Mount Teide.
 
+Every country has its own mountains, and they matter for borders, tourism, myth and even weather. This lesson takes you round Europe by its national high points and the ranges people actually hike, ski and live in.
+
 ## The basic idea
 
-Vosges: Low range in eastern France facing the Black Forest.
+Start with borders. The Vosges in eastern France face the Black Forest across the Rhine valley. The Sudetes run along the Czech-Polish border; the German-speaking border areas of Czechoslovakia were called the Sudetenland, which Hitler seized in 1938. The Tatras, the highest part of the Carpathians, divide Poland and Slovakia. The Harz in central Germany is the setting of the Brocken, where legend says witches gather.
 
-Harz Mountains: Highest range in northern Germany, tied to witch legends.
+In the Alps, the Dolomites of north-eastern Italy are famous for pale, jagged limestone peaks. Germany's highest point, the Zugspitze at about 2,960 metres, sits on its Alpine border with Austria.
 
-Sudetes: Range along the Czech-Polish border.
+## How it works
 
-Tatra Mountains: Highest part of the Carpathians.
+Britain's uplands are lower but shaped its history. The Scottish Highlands are a thinly populated mountain land; Ben Nevis, at about 1,345 metres, is the highest peak in the British Isles. The Pennines, the backbone of England, fed the fast streams that powered the first cotton mills of the Industrial Revolution. Snowdonia, now officially Eryri, holds the highest mountain in Wales.
 
-Dolomites: Dramatic pale limestone peaks in northern Italy, a UNESCO site.
+In the far north, the Kjölen range (another name for the Scandinavian Mountains) runs along the Norway-Sweden border. In the south, Mount Olympus, at about 2,917 metres the highest mountain in Greece, was the home of the Greek gods in myth. Mulhacén, in the Sierra Nevada, is the highest point of mainland Spain, but Spain's real summit is Mount Teide, a volcano on Tenerife in the Canary Islands, at about 3,715 metres.
 
-Scottish Highlands: Mountainous region of northern Scotland with Ben Nevis.
+The pattern: a country's highest point is often at its edge or on an island, which is a good clue when guessing.
 
-Pennines: "Backbone of England," a chain of hills in northern England.
+## Watch out for
 
-## More to know
-
-Snowdonia (Eryri): Mountainous national park in north Wales.
-
-Kjölen: Another name for the Scandinavian Mountains.
-
-Ben Nevis: Highest mountain in the UK at 1,345 m.
-
-Zugspitze: Germany's highest peak at 2,962 m.
-
-Mount Olympus: Greece's highest peak, mythical home of the gods.
-
-Mulhacén: Highest peak in mainland Spain.
-
-Mount Teide: Volcano on Tenerife, the highest point in Spain.
+Spain's highest mountain is Teide on Tenerife, not Mulhacén on the mainland. Ben Nevis is in Scotland, not England; England's highest is Scafell Pike. The Sudetenland was a border region, not a separate country.
 
 ## Questions
 
 Type: short
-Q: Low range in eastern France facing the Black Forest. Which natural wonder or landmark is this?
-A: Vosges
-Choices: Thames ; Central European Time
+Q: What is the highest mountain in Spain, and where is it?
+A: Mount Teide, on Tenerife in the Canary Islands.
+Also: Teide ; Mount Teide
+Why: Mulhacén is the highest on the mainland, but Teide is higher.
+
+Type: recall
+Q: Why did the Pennines matter to the Industrial Revolution?
+A: Their fast-flowing streams powered the first water-driven cotton mills, and the hills held coal nearby.
+Why: Lancashire and Yorkshire, on either side of the Pennines, became the first industrial regions.
 
 Type: short
-Q: Highest range in northern Germany, tied to witch legends. Which natural wonder or landmark is this?
-A: Harz Mountains
-Choices: Loch Ness ; Tatra Mountains
+Q: Which mountain range along the Czech-Polish border gave its name to the region Hitler seized in 1938?
+A: The Sudetes, giving the Sudetenland.
+Also: Sudetes ; Sudetenland
+Why: The Munich Agreement of 1938 handed the Sudetenland to Germany.
 
 Type: short
-Q: Range along the Czech-Polish border. Which natural wonder or landmark is this?
-A: Sudetes
-Choices: Celtic Sea ; Svalbard
+Q: Which is the highest mountain in the British Isles?
+A: Ben Nevis.
+Why: It rises about 1,345 metres in the Scottish Highlands.
 
 Type: short
-Q: Dramatic pale limestone peaks in northern Italy, a UNESCO site. Which natural wonder or landmark is this?
-A: Dolomites
-Choices: Peloponnese ; Mount Teide
+Q: Which Greek mountain was believed to be the home of the gods?
+A: Mount Olympus.
+Also: Olympus
+Why: It is also Greece's highest mountain.
 
 Type: short
-Q: Mountainous region of northern Scotland with Ben Nevis. Which natural wonder or landmark is this?
-A: Scottish Highlands
-Choices: Paris Basin ; Baltic states
-
-Type: short
-Q: Mountainous national park in north Wales. Which natural wonder or landmark is this?
-A: Snowdonia (Eryri)
-Choices: Kaliningrad ; Balkan Peninsula
-
-Type: short
-Q: Another name for the Scandinavian Mountains. Which natural wonder or landmark is this?
-A: Kjölen
-Choices: Gibraltar ; Ruhr
-
-Type: short
-Q: Highest mountain in the UK at 1,345 m. Which natural wonder or landmark is this?
-A: Ben Nevis
-Choices: Eurozone ; Carpathian Mountains
-
-Type: short
-Q: Greece's highest peak, mythical home of the gods. Which natural wonder or landmark is this?
-A: Mount Olympus
-Choices: Scandinavian Mountains ; Great Hungarian Plain
-
-Type: short
-Q: Highest peak in mainland Spain. Which natural wonder or landmark is this?
-A: Mulhacén
-Choices: Main ; Louvre
+Q: Which is Germany's highest mountain?
+A: The Zugspitze.
+Also: Zugspitze
+Why: It lies in the Alps on the border with Austria.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Vosges, Harz Mountains, Sudetes, Tatra Mountains).
-Model: Vosges: Low range in eastern France facing the Black Forest. Harz Mountains: Highest range in northern Germany, tied to witch legends. Sudetes: Range along the Czech-Polish border.
-
-Type: explain
-Q: Compare Vosges and Harz Mountains. What is each one, and what is the key difference between them?
-Model: Vosges: Low range in eastern France facing the Black Forest. Harz Mountains: Highest range in northern Germany, tied to witch legends.
-
-Type: explain
-Q: Compare Sudetes and Tatra Mountains. What is each one, and what is the key difference between them?
-Model: Sudetes: Range along the Czech-Polish border. Tatra Mountains: Highest part of the Carpathians.
+Q: In two to four sentences of your own, explain why a country's highest point is often found on its border or on an island.
+Model: Many borders follow mountain ridges, because mountains made natural frontiers. So the highest ground often lies right on the edge of a country, as with the Zugspitze. Volcanic islands can also rise higher than the mainland, which is why Spain's highest peak is Teide in the Canaries.

@@ -1,6 +1,6 @@
 ---
 id: politics-economies-lands-4
-title: Luxembourg (deep dive), Medieval city layouts and European Parliament
+title: Who decides in Europe, and how countries power themselves
 unit: politics-economies-lands
 visuals: cmap:Luxembourg (deep dive) ; Medieval city layouts ; European Parliament ; Common Agricultural Policy ; Dutch gas and energy ; Germany's car industry ; French nuclear power ; Scandinavia welfare funding | map:Luxembourg ; Germany ; France | links
 builds_on: politics-economies-lands-3
@@ -10,118 +10,64 @@ builds_on: politics-economies-lands-3
 
 In this lesson: Luxembourg (deep dive), Medieval city layouts, European Parliament, Common Agricultural Policy, Dutch gas and energy, Germany's car industry, French nuclear power and Scandinavia welfare funding.
 
+Europe's choices about farming, energy and cars affect prices and jobs worldwide. This lesson explains who makes those decisions and how different countries made very different bets, especially on energy.
+
 ## The basic idea
 
-Why is Luxembourg wealthy? Financial services, low taxes and EU institutions.
+The EU has its own parliament. The European Parliament is directly elected every five years by citizens of all member countries, and it shares law-making with the Council, where national governments sit. The European Commission proposes the laws and runs the day-to-day business.
 
-How can you spot a medieval city plan? Winding streets around a cathedral and old walls, unlike planned grids.
+The EU's oldest big policy is the Common Agricultural Policy, started in 1962 to secure food after the war. It pays farmers subsidies and still takes about a third of the EU budget, which is why farmers' protests can stop EU decisions.
 
-How is the European Parliament chosen? Citizens of each EU country elect MEPs every five years, with seats roughly allocated by population.
-
-What is the Common Agricultural Policy? EU subsidies to farmers, historically the largest share of the EU budget.
-
-How did Europe become dependent on Russian gas? Pipelines from Siberia gave cheap supply from the 1970s, and Germany leaned on it after phasing out nuclear.
-
-Why is the car industry so important to Germany? Firms like Volkswagen, BMW and Mercedes employ hundreds of thousands and drive exports.
-
-Why does France rely on nuclear power? After the 1970s oil shocks it built reactors, now producing about 65-70% of its electricity.
-
-How do Nordic countries pay for welfare? High income and consumption taxes with broad participation, including women in the workforce.
+Small countries can punch above their weight. Luxembourg, with fewer than 700,000 people, became one of the richest countries in the world per person by turning from steel to banking, investment funds and EU institutions.
 
 ## How it works
 
-Luxembourg (deep dive): Banking and investment funds dominate.
+Energy is where countries diverged most. France bet on nuclear power after the 1973 oil shock and now gets around two thirds of its electricity from it, giving it cheap, low-carbon power. The Netherlands grew rich on the Groningen gas field, one of Europe's largest, but drilling caused earthquakes and it was shut down for good in 2024. Germany relied heavily on Russian gas, a bet that collapsed after Russia invaded Ukraine in 2022.
 
-Medieval city layouts: Growth was organic.
+Germany's car industry, with Volkswagen, BMW and Mercedes-Benz, is the backbone of its manufacturing, now under pressure to switch to electric cars and compete with China. The Scandinavian welfare states are funded by high income and consumption taxes that citizens largely accept because services are visible and trusted.
 
-European Parliament: Direct election gives the EU democratic legitimacy.
-
-Common Agricultural Policy: Payments support incomes and guarantee food supply.
-
-Dutch gas and energy: Fixed pipelines tie buyer and seller.
-
-Germany's car industry: Engineering strength and supply clusters.
-
-French nuclear power: Energy independence guided policy.
-
-Scandinavia welfare funding: Wide tax base keeps rates workable.
+Even the street plan of old cities reflects history: medieval towns grew in tight, winding lanes around a church, castle and market square, inside defensive walls, which is why European old towns are so walkable.
 
 ## Watch out for
 
-Luxembourg (deep dive): Dependent on foreign cross-border workers.
-
-Medieval city layouts: Narrow streets limit modern traffic.
-
-European Parliament: Turnout is low and most voters focus on national issues.
-
-Common Agricultural Policy: Subsidies distort trade and favor large farms.
-
-Dutch gas and energy: After 2022 Europe scrambled for LNG at high prices.
-
-Germany's car industry: The shift to electric vehicles threatens jobs.
-
-French nuclear power: Aging reactors and cooling water limit output in heat waves.
-
-Scandinavia welfare funding: Aging populations strain budgets.
+The European Parliament is elected; the Commission is appointed. France's high share of nuclear power is unusual: Germany shut down its last nuclear plants in 2023. Luxembourg's wealth comes mainly from finance, not steel, today.
 
 ## Questions
 
 Type: recall
-Q: Why is Luxembourg wealthy?
-A: Financial services, low taxes and EU institutions.
-Choices: It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo. ; Low corporate taxes, English-speaking workers and EU access drew multinationals.
-Why: Banking and investment funds dominate. Dependent on foreign cross-border workers.
+Q: France and Germany made opposite bets on nuclear power. What were they?
+A: France built a large nuclear fleet after the 1973 oil shock and gets around two thirds of its electricity from it; Germany phased nuclear out, closing its last plants in 2023, and relied more on gas and renewables.
+Why: The difference shaped each country's energy security when Russian gas was cut.
+
+Type: short
+Q: Which EU body is directly elected by citizens?
+A: The European Parliament.
+Also: European Parliament ; Parliament
+Why: Elections are held every five years across all member countries.
+
+Type: short
+Q: Which long-running EU policy pays subsidies to farmers and still takes about a third of the EU budget?
+A: The Common Agricultural Policy.
+Also: CAP ; Common Agricultural Policy
+Why: It began in 1962 to secure Europe's food supply.
+
+Type: short
+Q: Why did the Netherlands shut down its huge Groningen gas field?
+A: Drilling caused earthquakes that damaged homes in the region.
+Also: earthquakes
+Why: Production ended for good in 2024.
 
 Type: recall
-Q: How can you spot a medieval city plan?
-A: Winding streets around a cathedral and old walls, unlike planned grids.
-Choices: Short sea distance from Libya and Tunisia to Italy, with conflict and poverty driving people. ; Dikes and pumps drained polders, with about a quarter of the country below sea level.
-Why: Growth was organic. Narrow streets limit modern traffic.
+Q: Why did Germany's reliance on Russian gas become a crisis in 2022?
+A: After Russia invaded Ukraine, gas supplies were cut and sanctions followed, so Germany had to find new suppliers fast and energy prices soared.
+Why: Germany had relied on pipelines like Nord Stream.
 
-Type: recall
-Q: How is the European Parliament chosen?
-A: Citizens of each EU country elect MEPs every five years, with seats roughly allocated by population.
-Choices: High income and consumption taxes with broad participation, including women in the workforce. ; It flows through ten countries, more than any river, from Germany to the Black Sea.
-Why: Direct election gives the EU democratic legitimacy. Turnout is low and most voters focus on national issues.
-
-Type: recall
-Q: What is the Common Agricultural Policy?
-A: EU subsidies to farmers, historically the largest share of the EU budget.
-Choices: Neutrality since 1815, backed by armed defense, mountains and consensus politics. ; A 1998 peace deal ending The Troubles with power-sharing between unionists and nationalists.
-Why: Payments support incomes and guarantee food supply. Subsidies distort trade and favor large farms.
-
-Type: recall
-Q: How did Europe become dependent on Russian gas?
-A: Pipelines from Siberia gave cheap supply from the 1970s, and Germany leaned on it after phasing out nuclear.
-Choices: Reunification restored it as capital after Cold War division. ; Winding streets around a cathedral and old walls, unlike planned grids.
-Why: Fixed pipelines tie buyer and seller. After 2022 Europe scrambled for LNG at high prices.
-
-Type: recall
-Q: Why is the car industry so important to Germany?
-A: Firms like Volkswagen, BMW and Mercedes employ hundreds of thousands and drive exports.
-Choices: Industrial development, institutions and infrastructure differ historically. ; EU subsidies to farmers, historically the largest share of the EU budget.
-Why: Engineering strength and supply clusters. The shift to electric vehicles threatens jobs.
-
-Type: recall
-Q: Why does France rely on nuclear power?
-A: After the 1970s oil shocks it built reactors, now producing about 65-70% of its electricity.
-Choices: They moved from communism to markets and joined NATO and the EU. ; Neutrality since 1815, backed by armed defense, mountains and consensus politics.
-Why: Energy independence guided policy. Aging reactors and cooling water limit output in heat waves.
-
-Type: recall
-Q: How do Nordic countries pay for welfare?
-A: High income and consumption taxes with broad participation, including women in the workforce.
-Choices: Firms like Volkswagen, BMW and Mercedes employ hundreds of thousands and drive exports. ; They shape climate, water supply, tourism and transport corridors like the Gotthard tunnel.
-Why: Wide tax base keeps rates workable. Aging populations strain budgets.
+Type: short
+Q: How did tiny Luxembourg become one of the richest countries per person?
+A: By shifting from steel to banking, investment funds and hosting EU institutions.
+Also: banking ; finance
+Why: Financial services now dominate its economy.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Luxembourg (deep dive), Medieval city layouts, European Parliament, Common Agricultural Policy).
-Model: Why is Luxembourg wealthy? Financial services, low taxes and EU institutions. How can you spot a medieval city plan? Winding streets around a cathedral and old walls, unlike planned grids. How is the European Parliament chosen? Citizens of each EU country elect MEPs every five years, with seats roughly allocated by population.
-
-Type: explain
-Q: Compare Luxembourg (deep dive) and Medieval city layouts. What is each one, and what is the key difference between them?
-Model: Why is Luxembourg wealthy? Financial services, low taxes and EU institutions. How can you spot a medieval city plan? Winding streets around a cathedral and old walls, unlike planned grids.
-
-Type: explain
-Q: Compare European Parliament and Common Agricultural Policy. What is each one, and what is the key difference between them?
-Model: How is the European Parliament chosen? Citizens of each EU country elect MEPs every five years, with seats roughly allocated by population. What is the Common Agricultural Policy? EU subsidies to farmers, historically the largest share of the EU budget.
+Q: In two to four sentences of your own, explain why European countries ended up with such different energy systems.
+Model: Each country made its own bet based on its resources and politics. France chose nuclear power after the 1973 oil shock, the Netherlands used its own gas, and Germany relied on Russian gas while phasing out nuclear. The war in Ukraine showed how risky depending on one supplier can be.

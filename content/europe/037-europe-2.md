@@ -1,6 +1,6 @@
 ---
 id: europe-2
-title: Cardiff, Oxford and York
+title: Historic towns of Britain and Ireland, and the cities of France
 unit: europe
 visuals: cmap:Cardiff ; Oxford ; York ; Bath ; Dublin ; Cork ; Paris ; Lyon | map:United Kingdom ; Ireland ; France | links
 builds_on: europe-1
@@ -11,141 +11,53 @@ photo_from: international-cities/europe-2
 
 In this lesson: Cardiff, Oxford, York, Bath, Dublin, Cork, Paris, Lyon and Marseille.
 
+Some cities matter because of their size; others because of what they preserve. This lesson pairs Britain and Ireland's historic towns with France's three biggest cities, and shows a contrast: France is centred on one capital even more than Britain is.
+
 ## The basic idea
 
-Cardiff, United Kingdom.: Wales's capital with a castle in the city centre.
+England's historic towns are each a layer of history. York was a Roman fortress, then the Viking town of Jorvik, and its medieval walls and Minster still stand. Bath is named after its Roman baths, built around hot springs, and was rebuilt in elegant Georgian stone in the 1700s. Oxford has the oldest university in the English-speaking world, teaching by the 1090s.
 
-Where is Oxford, and what is it best known for? United Kingdom. The oldest university in the English-speaking world.
-
-Where is York, and what is it best known for? United Kingdom. Medieval walls and a vast Gothic minster.
-
-Where is Bath, and what is it best known for? United Kingdom. Roman baths and Georgian crescents.
-
-Where is Dublin, and what is it best known for? Ireland. Guinness, literary heritage and Georgian doors.
-
-Where is Cork, and what is it best known for? Ireland. Ireland's second city and food capital.
-
-Where is Paris, and what is it best known for? France. The Eiffel Tower, the Louvre and the Seine.
-
-Where is Lyon, and what is it best known for? France. The gastronomic capital at the Rhône and Saône.
-
-Where is Marseille, and what is it best known for? France. France's oldest city and a major Mediterranean port.
+Ireland's two biggest cities face different seas. Dublin, the capital, sits on the Irish Sea and has become a European tech hub. Cork, on the south coast, is the second city, with one of the largest natural harbours in the world. Cardiff, Wales's capital, completes the set across the water.
 
 ## How it works
 
-Cardiff: Cardiff sits on a coast and as a national capital, at about 51.5°N, 3.2°W. Place it on the map before you recall the country.
+France is the most centralised big country in Europe. Paris is the capital of almost everything: government, business, culture, universities and transport, with all major railways radiating from it. Its metropolitan area holds about one in six French people.
 
-Oxford: Oxford sits on a river and with a historic old town, at about 51.8°N, 1.3°W. Place it on the map before you recall the country.
+The next two cities have their own roles. Lyon, where the Rhône and Saône meet, grew rich on silk weaving and is called the gastronomic capital of France. Marseille, founded by Greeks around 600 BC, is France's great Mediterranean port and its second-largest city by population, a gateway to North Africa with a mixed, cosmopolitan population.
 
-York: York sits with a historic old town, at about 53.96°N, 1.08°W. Place it on the map before you recall the country.
-
-Bath: Bath sits with a historic old town, at about 51.4°N, 2.4°W. Place it on the map before you recall the country.
-
-Dublin: Dublin sits on a river, on a coast and as a national capital, at about 53.3°N, 6.3°W. Place it on the map before you recall the country.
-
-Cork: Cork sits on a river and on a coast, at about 51.9°N, 8.5°W. Place it on the map before you recall the country.
-
-Paris: Paris sits on a river, with a big skyline, with a historic old town and as a national capital, at about 48.9°N, 2.35°E. Place it on the map before you recall the country.
-
-Lyon: Lyon sits on a river and with a historic old town, at about 45.8°N, 4.8°E. Place it on the map before you recall the country.
-
-Marseille: Marseille sits on a coast and as a major port, at about 43.3°N, 5.4°E. Place it on the map before you recall the country.
+The contrast with Germany is useful: Germany has many strong cities and no dominant one, while France concentrates on Paris, a result of centuries of kings and then republics running the country from the centre.
 
 ## Watch out for
 
-Cardiff: Anchor Cardiff to United Kingdom first, then to what it is known for.
-
-Oxford: Anchor Oxford to United Kingdom first, then to what it is known for.
-
-York: Anchor York to United Kingdom first, then to what it is known for.
-
-Bath: Anchor Bath to United Kingdom first, then to what it is known for.
-
-Dublin: Anchor Dublin to Ireland first, then to Trinity College Library.
-
-Cork: Anchor Cork to Ireland first, then to what it is known for.
-
-Paris: Anchor Paris to France first, then to Eiffel Tower.
-
-Lyon: Anchor Lyon to France first, then to what it is known for.
-
-Marseille: Anchor Marseille to France first, then to what it is known for.
+Marseille has more people within its city limits, but Lyon has the larger metropolitan area. Oxford and Cambridge are different universities; Oxford is older. Cork is in the Republic of Ireland.
 
 ## Questions
 
-Type: short
-Q: Which city is known for this: wales's capital with a castle in the city centre?
-A: Cardiff, United Kingdom.
-Also: Cardiff
-Choices: Stockholm, Sweden. ; Santiago de Compostela, Spain.
-Why: Cardiff sits on a coast and as a national capital, at about 51.5°N, 3.2°W. Place it on the map before you recall the country. Anchor Cardiff to United Kingdom first, then to what it is known for.
-
 Type: recall
-Q: Where is Oxford, and what is it best known for?
-A: United Kingdom. The oldest university in the English-speaking world.
-Choices: Spain. The Alhambra under the Sierra Nevada. ; United Kingdom. Roman baths and Georgian crescents.
-Why: Oxford sits on a river and with a historic old town, at about 51.8°N, 1.3°W. Place it on the map before you recall the country. Anchor Oxford to United Kingdom first, then to what it is known for.
-
-Type: recall
-Q: Where is Bath, and what is it best known for?
-A: United Kingdom. Roman baths and Georgian crescents.
-Choices: United Kingdom. A castle on an extinct volcano and the Scottish capital. ; Spain. Paella's birthplace and the City of Arts and Sciences.
-Why: Bath sits with a historic old town, at about 51.4°N, 2.4°W. Place it on the map before you recall the country. Anchor Bath to United Kingdom first, then to what it is known for.
-
-Type: recall
-Q: Where is Dublin, and what is it best known for?
-A: Ireland. Guinness, literary heritage and Georgian doors.
-Choices: Estonia. A medieval walled old town and a digital society. ; Monaco. A tiny city-state famous for a Grand Prix and a casino.
-Why: Dublin sits on a river, on a coast and as a national capital, at about 53.3°N, 6.3°W. Place it on the map before you recall the country. Anchor Dublin to Ireland first, then to Trinity College Library.
-
-Type: recall
-Q: Where is Paris, and what is it best known for?
-A: France. The Eiffel Tower, the Louvre and the Seine.
-Choices: Germany. A huge river port with canals and warehouses. ; Spain. Picasso's birthplace on the Costa del Sol.
-Why: Paris sits on a river, with a big skyline, with a historic old town and as a national capital, at about 48.9°N, 2.35°E. Place it on the map before you recall the country. Anchor Paris to France first, then to Eiffel Tower.
-
-Type: recall
-Q: Where is Lyon, and what is it best known for?
-A: France. The gastronomic capital at the Rhône and Saône.
-Choices: Austria. Imperial palaces, classical music and coffeehouses. ; Norway. Fjord capital with the Nobel Peace Prize ceremony.
-Why: Lyon sits on a river and with a historic old town, at about 45.8°N, 4.8°E. Place it on the map before you recall the country. Anchor Lyon to France first, then to what it is known for.
+Q: Why is France described as more centralised than Germany?
+A: Paris dominates government, business, culture and transport, with railways radiating from it, while Germany has many strong regional cities and no single dominant one.
+Why: Centuries of rule from Paris built that concentration.
 
 Type: short
-Q: Which city is known for this: the oldest university in the English-speaking world?
-A: Oxford, United Kingdom.
-Also: Oxford
-Choices: Lviv, Ukraine. ; Sweden. Sweden's west-coast port with canals.
-Why: Oxford sits on a river and with a historic old town, at about 51.8°N, 1.3°W. Place it on the map before you recall the country. Anchor Oxford to United Kingdom first, then to what it is known for.
+Q: Which English city was a Roman fortress, then the Viking town of Jorvik?
+A: York.
+Why: Its walls and Minster reflect its long history.
 
 Type: short
-Q: Which city is known for this: medieval walls and a vast Gothic minster?
-A: York, United Kingdom.
-Also: York
-Choices: Switzerland. Chapel Bridge and Lake Lucerne. ; Verona, Italy.
-Why: York sits with a historic old town, at about 53.96°N, 1.08°W. Place it on the map before you recall the country. Anchor York to United Kingdom first, then to what it is known for.
+Q: Which English city is named after its Roman baths?
+A: Bath.
+Why: The Romans built baths around its natural hot springs.
 
 Type: short
-Q: Which city is known for this: ireland's second city and food capital?
-A: Cork, Ireland.
-Also: Cork
-Choices: Helsinki, Finland. ; Valletta, Malta.
-Why: Cork sits on a river and on a coast, at about 51.9°N, 8.5°W. Place it on the map before you recall the country. Anchor Cork to Ireland first, then to what it is known for.
+Q: Which French city is called the gastronomic capital of France, where two rivers meet?
+A: Lyon.
+Why: The Rhône and the Saône meet there.
 
 Type: short
-Q: Which city is known for this: the Eiffel Tower, the Louvre and the Seine?
-A: Paris, France.
-Also: Paris
-Choices: Palermo, Italy. ; Valletta, Malta.
-Why: Paris sits on a river, with a big skyline, with a historic old town and as a national capital, at about 48.9°N, 2.35°E. Place it on the map before you recall the country. Anchor Paris to France first, then to Eiffel Tower.
+Q: Which is Ireland's second city, on the south coast?
+A: Cork.
+Why: It has one of the largest natural harbours in the world.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cardiff, Oxford, York, Bath).
-Model: Cardiff, United Kingdom.: Wales's capital with a castle in the city centre. Where is Oxford, and what is it best known for? United Kingdom. The oldest university in the English-speaking world. Where is York, and what is it best known for? United Kingdom. Medieval walls and a vast Gothic minster.
-
-Type: explain
-Q: Compare Cardiff and Oxford. What is each one, and what is the key difference between them?
-Model: Cardiff, United Kingdom.: Wales's capital with a castle in the city centre. Where is Oxford, and what is it best known for? United Kingdom. The oldest university in the English-speaking world.
-
-Type: explain
-Q: Compare York and Bath. What is each one, and what is the key difference between them?
-Model: Where is York, and what is it best known for? United Kingdom. Medieval walls and a vast Gothic minster. Where is Bath, and what is it best known for? United Kingdom. Roman baths and Georgian crescents.
+Q: In two to four sentences of your own, explain what makes a small town like York or Oxford important.
+Model: Their importance comes from history rather than size. York preserves Roman, Viking and medieval layers, and Oxford has the oldest university in the English-speaking world. They draw scholars and visitors and help tell the story of the country.

@@ -43,7 +43,7 @@ for k, (pt, f) in files.items():
     cid, lid = k.split('/'); os.makedirs(os.path.join(IMG, cid), exist_ok=True)
     dest = os.path.join(IMG, cid, f'{lid}.webp')
     small = os.path.exists(os.path.join(ROOT, 'content', cid, '.imported'))   # Starter courses: smaller photos
-    if os.path.exists(dest) and os.path.getmtime(dest) > time.time() - 7 * 864e2 * 10:   # downloaded in an earlier, interrupted run
+    if False:   # never reuse a file on disk: the lesson's pick may have changed since it was saved
         b = open(dest, 'rb').read()
     else:
         b = commons_fetch(f, sizes=(640, 500, 330) if small else (960, 500, 330))

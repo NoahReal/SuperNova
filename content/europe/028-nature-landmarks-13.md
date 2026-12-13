@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-13
-title: Steppe, Taiga (Europe) and Tundra (Europe)
+title: Landscapes and regional names you hear in the news
 unit: nature-landmarks
 visuals: cmap:Steppe ; Taiga (Europe) ; Tundra (Europe) ; Lapland ; Low Countries ; Benelux ; Baltic states ; Iberia | map:Netherlands ; Luxembourg ; Lithuania ; Portugal ; Ukraine ; Germany ; Finland ; Estonia ; Belgium ; Andorra ; Sweden ; Russia | links
 builds_on: nature-landmarks-12
@@ -10,98 +10,62 @@ builds_on: nature-landmarks-12
 
 In this lesson: Steppe, Taiga (Europe), Tundra (Europe), Lapland, Low Countries, Benelux, Baltic states, Iberia, Riviera, Ruhr, Andalusia, Basque Country, Flanders and Wallonia.
 
+Reporters and writers use regional names as shorthand all the time: the Ruhr, the Riviera, the Low Countries, Flanders. This lesson pins each one to a place and a meaning, and shows how Europe's natural zones run from tundra in the north to steppe in the south-east.
+
 ## The basic idea
 
-Steppe: Treeless grassland of Ukraine and southern Russia.
+Start with the natural zones, running north to south. Tundra is the treeless, frozen land of the far north, where only mosses and shrubs survive. South of it lies the taiga, the vast belt of conifer forest across Scandinavia, Finland and northern Russia. In the south-east, the steppe is open grassland stretching from Ukraine toward Central Asia. Lapland, the far north of Norway, Sweden, Finland and Russia, spans tundra and taiga, and is home of the Sámi people.
 
-Taiga (Europe): Northern coniferous forest of Scandinavia, Finland and Russia.
+Now the group names. The Low Countries are Belgium, the Netherlands and Luxembourg, so called because so much of the land is low and flat. Benelux is the same three, as a political union formed after the Second World War. The Baltic states are Estonia, Latvia and Lithuania. Iberia means Spain and Portugal together.
 
-Tundra (Europe): Treeless Arctic zone of Lapland and northern Russia.
+## How it works
 
-Lapland: Arctic region of Norway, Sweden, Finland and Russia, homeland of the Sámi.
+The regional names each carry a story. The Ruhr, in western Germany, was Europe's biggest coal and steel region and powered German industry through two world wars; today it has turned to services and culture. The Riviera is the Mediterranean coast from southern France into Italy, with Nice, Cannes and Monaco, playground of the wealthy since the 1800s.
 
-Low Countries: Belgium, the Netherlands and Luxembourg.
+Andalusia, in southern Spain, with Seville and Granada, bears the deepest mark of nearly 800 years of Muslim rule. The Basque Country, straddling the Spanish-French border, speaks Basque, a language unrelated to any other in the world.
 
-Benelux: Economic union of Belgium, the Netherlands and Luxembourg.
+Belgium's two halves explain its politics. Flanders, in the north, speaks Dutch and is now the wealthier region. Wallonia, in the south, speaks French and was once rich from coal and steel before those industries declined. The two communities run much of their affairs separately.
 
-Baltic states: Estonia, Latvia and Lithuania.
+## Watch out for
 
-## More to know
-
-Iberia: Spain, Portugal, Andorra and Gibraltar.
-
-Riviera: Mediterranean coast from Nice to Genoa.
-
-Ruhr: Germany's former coal and steel heartland.
-
-Andalusia: Southern Spanish region of flamenco and Moorish palaces.
-
-Basque Country: Region with its own ancient language, Euskara.
-
-Flanders: Dutch-speaking northern Belgium.
-
-Wallonia: French-speaking southern Belgium.
+The Low Countries and Benelux are the same three countries, one geographic, one political. Basque is a language isolate, not related to Spanish. Lapland is a region across four countries, not a country.
 
 ## Questions
 
 Type: short
-Q: Treeless grassland of Ukraine and southern Russia. Which natural wonder or landmark is this?
-A: Steppe
-Choices: Faroe Islands ; Arctic Ocean (Europe)
+Q: Which language is spoken in the Basque Country, and what makes it unusual?
+A: Basque, which is unrelated to any other known language.
+Also: Basque ; a language isolate
+Why: It predates the arrival of the Indo-European languages in western Europe.
+
+Type: recall
+Q: Belgium's Flanders and Wallonia have swapped economic positions over time. How?
+A: Wallonia was richer when coal and steel boomed, but those industries declined, and Dutch-speaking Flanders became the wealthier region.
+Why: That shift fuels Belgium's political tensions.
 
 Type: short
-Q: Northern coniferous forest of Scandinavia, Finland and Russia. Which natural wonder or landmark is this?
-A: Taiga (Europe)
-Choices: Douro ; Meseta Central
+Q: Which German region was Europe's biggest coal and steel area?
+A: The Ruhr.
+Also: Ruhr
+Why: It powered German industry in both world wars.
 
 Type: short
-Q: Treeless Arctic zone of Lapland and northern Russia. Which natural wonder or landmark is this?
-A: Tundra (Europe)
-Choices: Carpathian Mountains ; Hagia Sophia
+Q: Which three countries are the Low Countries?
+A: Belgium, the Netherlands and Luxembourg.
+Also: Belgium Netherlands Luxembourg ; Benelux
+Why: Much of their land is low and flat.
+
+Type: order
+Q: Put these natural zones in order from north to south across Europe.
+Items: Tundra ; Taiga ; Steppe
+Why: Treeless tundra gives way to conifer forest, then to southern grassland.
 
 Type: short
-Q: Belgium, the Netherlands and Luxembourg. Which natural wonder or landmark is this?
-A: Low Countries
-Choices: Iberia ; Louvre
-
-Type: short
-Q: Economic union of Belgium, the Netherlands and Luxembourg. Which natural wonder or landmark is this?
-A: Benelux
-Choices: Norwegian fjords ; Guadalquivir
-
-Type: short
-Q: Spain, Portugal, Andorra and Gibraltar. Which natural wonder or landmark is this?
-A: Iberia
-Choices: Mid-Atlantic Ridge ; Giant's Causeway
-
-Type: short
-Q: Mediterranean coast from Nice to Genoa. Which natural wonder or landmark is this?
-A: Riviera
-Choices: Pindus Mountains ; Sea of Azov
-
-Type: short
-Q: Germany's former coal and steel heartland. Which natural wonder or landmark is this?
-A: Ruhr
-Choices: Ebro ; Riviera
-
-Type: short
-Q: Region with its own ancient language, Euskara. Which natural wonder or landmark is this?
-A: Basque Country
-Choices: Don ; Oder
-
-Type: short
-Q: Dutch-speaking northern Belgium. Which natural wonder or landmark is this?
-A: Flanders
-Choices: Pompeii ; Brittany
+Q: Which region of southern Spain bears the deepest mark of nearly 800 years of Muslim rule?
+A: Andalusia.
+Also: Andalucía
+Why: Its name comes from al-Andalus, the Arabic name for Muslim Iberia.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Steppe, Taiga (Europe), Tundra (Europe), Lapland).
-Model: Steppe: Treeless grassland of Ukraine and southern Russia. Taiga (Europe): Northern coniferous forest of Scandinavia, Finland and Russia. Tundra (Europe): Treeless Arctic zone of Lapland and northern Russia.
-
-Type: explain
-Q: Compare Steppe and Taiga (Europe). What is each one, and what is the key difference between them?
-Model: Steppe: Treeless grassland of Ukraine and southern Russia. Taiga (Europe): Northern coniferous forest of Scandinavia, Finland and Russia.
-
-Type: explain
-Q: Compare Tundra (Europe) and Lapland. What is each one, and what is the key difference between them?
-Model: Tundra (Europe): Treeless Arctic zone of Lapland and northern Russia. Lapland: Arctic region of Norway, Sweden, Finland and Russia, homeland of the Sámi.
+Q: In two to four sentences of your own, explain how a regional name can carry more meaning than a country name.
+Model: Regions like the Ruhr, the Riviera or Andalusia each have their own economy, history and identity. Saying the Ruhr tells you about coal and industry; saying Andalusia tells you about Muslim Spain. Group names like the Low Countries or the Baltic states also link countries that share geography or history.

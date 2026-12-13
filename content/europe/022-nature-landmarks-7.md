@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-7
-title: Eyjafjallajökull, Stromboli and Galdhøpiggen
+title: Volcanoes, plains and the breadbaskets of Europe
 unit: nature-landmarks
 visuals: cmap:Eyjafjallajökull ; Stromboli ; Galdhøpiggen ; Triglav ; North European Plain ; East European Plain ; Great Hungarian Plain ; Po Valley | map:Slovenia ; Ukraine ; Hungary ; Germany ; Belarus ; Russia ; Poland ; France ; Spain | links
 builds_on: nature-landmarks-6
@@ -10,98 +10,63 @@ builds_on: nature-landmarks-6
 
 In this lesson: Eyjafjallajökull, Stromboli, Galdhøpiggen, Triglav, North European Plain, East European Plain, Great Hungarian Plain, Po Valley, Paris Basin, Wallachian Plain, Meseta Central, Pontic-Caspian Steppe, Rhône and Loire.
 
+Mountains get the attention, but Europe's flat lands fed its people and carried its armies. Its plains are where most food is grown and where most great land wars were fought. A few volcanoes and peaks complete the picture of a continent still being shaped.
+
 ## The basic idea
 
-Eyjafjallajökull: Volcano whose 2010 eruption grounded European flights.
+The biggest feature is a vast lowland. The North European Plain sweeps from France through the Low Countries, Germany and Poland. It continues as the East European Plain across Belarus, Ukraine and Russia to the Urals. With almost no natural barriers, it has been the road for invasions in both directions, from Napoleon's march on Moscow to Hitler's attack on the Soviet Union.
 
-Stromboli: Island volcano that erupts almost constantly.
+Smaller plains are the breadbaskets. The Paris Basin feeds France and holds its capital. The Po Valley is Italy's richest farmland and industrial heart. The Great Hungarian Plain covers much of Hungary. The Wallachian Plain in southern Romania grows grain along the Danube. The Pontic-Caspian Steppe, the grassland north of the Black Sea, was home to nomadic horse peoples for thousands of years and is now some of the world's most fertile farmland in Ukraine and Russia.
 
-Galdhøpiggen: Highest peak in Scandinavia.
+Spain is different: its centre, the Meseta Central, is a high, dry plateau with Madrid in the middle.
 
-Triglav: Highest peak in Slovenia, shown on its flag.
+## How it works
 
-North European Plain: Huge lowland from France through Germany and Poland into Russia; easy invasion route in history.
+Rivers drain the French plains: the Loire, France's longest river, flows west past its famous châteaux to the Atlantic, and the Rhône flows south from Switzerland through Lyon to the Mediterranean.
 
-East European Plain: Vast flat region of Russia, Ukraine and Belarus.
+Then the volcanoes, reminders that Europe is still active. In 2010 Iceland's Eyjafjallajökull erupted and its ash cloud closed much of Europe's airspace for days. Stromboli, off Sicily, has erupted almost continuously for thousands of years and is called the Lighthouse of the Mediterranean.
 
-Great Hungarian Plain: Flat grassland (puszta) covering half of Hungary.
+Two peaks round it off: Galdhøpiggen, at about 2,470 metres the highest in Norway and northern Europe, and Triglav, the highest in Slovenia, so beloved that it appears on the national flag.
 
-## More to know
+## Watch out for
 
-Po Valley: Fertile northern Italian plain, the country's industrial and farming heartland.
-
-Paris Basin: Large low area around Paris.
-
-Wallachian Plain: Flat farmland along the lower Danube.
-
-Meseta Central: High central plateau covering much of Spain.
-
-Pontic-Caspian Steppe: Grassland stretching from Ukraine to the Caspian.
-
-Rhône: River from the Swiss Alps through Lyon to the Mediterranean.
-
-Loire: France's longest river, lined with famous châteaux.
+The Loire is longer than the Seine. The Meseta is a high plateau, not a lowland. Eyjafjallajökull is the volcano that grounded flights in 2010, not the larger Vatnajökull ice cap.
 
 ## Questions
 
-Type: short
-Q: Volcano whose 2010 eruption grounded European flights. Which natural wonder or landmark is this?
-A: Eyjafjallajökull
-Choices: Neva ; North Sea
+Type: recall
+Q: Why have so many invasions of Russia, and from Russia, crossed the North and East European Plains?
+A: The plains stretch from France to the Urals with almost no mountains or other natural barriers, so armies could march across them.
+Why: Napoleon in 1812 and Hitler in 1941 both used this route.
 
 Type: short
-Q: Island volcano that erupts almost constantly. Which natural wonder or landmark is this?
-A: Stromboli
-Choices: Iceland (island) ; Lake Lucerne
+Q: Which Icelandic volcano erupted in 2010 and closed much of Europe's airspace with its ash?
+A: Eyjafjallajökull.
+Also: Eyjafjallajokull
+Why: Airlines grounded thousands of flights for about a week.
 
 Type: short
-Q: Highest peak in Scandinavia. Which natural wonder or landmark is this?
-A: Galdhøpiggen
-Choices: Lapland ; Flanders
+Q: Which plain is Italy's richest farmland and industrial heart?
+A: The Po Valley.
+Also: Po Valley ; Po
+Why: Milan and Turin lie at its edges.
 
 Type: short
-Q: Huge lowland from France through Germany and Poland into Russia, easy invasion route in history. Which natural wonder or landmark is this?
-A: North European Plain
-Choices: Orkney and Shetland ; Volga
+Q: Which grassland north of the Black Sea was home to nomadic horse peoples and is now prime farmland?
+A: The Pontic-Caspian Steppe.
+Also: the steppe ; Pontic steppe
+Why: Its rich black soil makes Ukraine and southern Russia major grain exporters.
 
 Type: short
-Q: Vast flat region of Russia, Ukraine and Belarus. Which natural wonder or landmark is this?
-A: East European Plain
-Choices: Gulf of Bothnia ; Mediterranean Sea
+Q: Which volcano off Sicily is called the Lighthouse of the Mediterranean?
+A: Stromboli.
+Why: It has erupted in small bursts almost continuously for thousands of years.
 
 Type: short
-Q: Fertile northern Italian plain, the country's industrial and farming heartland. Which natural wonder or landmark is this?
-A: Po Valley
-Choices: Aegean Sea ; Scandinavian Mountains
-
-Type: short
-Q: Large low area around Paris. Which natural wonder or landmark is this?
-A: Paris Basin
-Choices: Ural Mountains ; Sea of Azov
-
-Type: short
-Q: Flat farmland along the lower Danube. Which natural wonder or landmark is this?
-A: Wallachian Plain
-Choices: Tatra Mountains ; Lake Vänern
-
-Type: short
-Q: Grassland stretching from Ukraine to the Caspian. Which natural wonder or landmark is this?
-A: Pontic-Caspian Steppe
-Choices: Strait of Dover ; Danube
-
-Type: short
-Q: River from the Swiss Alps through Lyon to the Mediterranean. Which natural wonder or landmark is this?
-A: Rhône
-Choices: Strait of Messina ; Prime Meridian
+Q: Which mountain appears on Slovenia's national flag?
+A: Triglav.
+Why: Triglav is Slovenia's highest peak and national symbol.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Eyjafjallajökull, Stromboli, Galdhøpiggen, Triglav).
-Model: Eyjafjallajökull: Volcano whose 2010 eruption grounded European flights. Stromboli: Island volcano that erupts almost constantly. Galdhøpiggen: Highest peak in Scandinavia.
-
-Type: explain
-Q: Compare Eyjafjallajökull and Stromboli. What is each one, and what is the key difference between them?
-Model: Eyjafjallajökull: Volcano whose 2010 eruption grounded European flights. Stromboli: Island volcano that erupts almost constantly.
-
-Type: explain
-Q: Compare Galdhøpiggen and Triglav. What is each one, and what is the key difference between them?
-Model: Galdhøpiggen: Highest peak in Scandinavia. Triglav: Highest peak in Slovenia, shown on its flag.
+Q: In two to four sentences of your own, explain why Europe's plains mattered so much for food and for war.
+Model: The plains have deep, fertile soils and flat land, so they became Europe's breadbaskets, from the Paris Basin to the Ukrainian steppe. Their flatness also left them open, so armies could cross them easily. That is why the great land wars of Europe were fought across them.

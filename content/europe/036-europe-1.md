@@ -1,6 +1,6 @@
 ---
 id: europe-1
-title: London, Edinburgh and Glasgow
+title: The cities of the United Kingdom
 unit: europe
 visuals: cmap:London ; Edinburgh ; Glasgow ; Manchester ; Liverpool ; Birmingham ; Belfast ; Cardiff | map:United Kingdom ; Ireland | links
 photo_from: international-cities/europe-1
@@ -10,136 +10,51 @@ photo_from: international-cities/europe-1
 
 In this lesson: London, Edinburgh, Glasgow, Manchester, Liverpool, Birmingham, Belfast and Cardiff.
 
-More than 400 cities across every continent: where each is, what it is known for, and its famous monuments.
+The United Kingdom has one giant city and a ring of smaller ones, each with its own story. Knowing them explains British politics, football rivalries and the long debate over the north-south divide.
 
 ## The basic idea
 
-Where is London, and what is it best known for? United Kingdom. Big Ben, the Thames, the Tower and a global financial centre.
+London dwarfs everything else: about 9 million people in the city and far more in its region, with Parliament, the monarchy, the biggest financial centre in Europe and most national media. No other British city comes close.
 
-Where is Edinburgh, and what is it best known for? United Kingdom. A castle on an extinct volcano and the Scottish capital.
-
-Where is Glasgow, and what is it best known for? United Kingdom. Scotland's largest city, Victorian architecture and music.
-
-Where is Manchester, and what is it best known for? United Kingdom. Industrial Revolution cotton city and football giants.
-
-Where is Liverpool, and what is it best known for? United Kingdom. The Beatles and a famous waterfront.
-
-Where is Birmingham, and what is it best known for? United Kingdom. England's second city and canal network.
-
-Where is Belfast, and what is it best known for? United Kingdom. Titanic Quarter and the capital of Northern Ireland.
-
-Where is Cardiff, and what is it best known for? United Kingdom. Wales's capital with a castle in the city centre.
+Each nation has its own capital. Edinburgh, Scotland's capital, is the seat of the Scottish Parliament and hosts the world's largest arts festival every August. Cardiff, capital of Wales, grew in the 1800s as the world's busiest coal-exporting port. Belfast, capital of Northern Ireland, built ships, including the Titanic, launched there in 1911.
 
 ## How it works
 
-London: London sits on a river, with a big skyline, with a historic old town and as a national capital, at about 51.5°N, 0.1°W. Place it on the map before you recall the country.
+The great cities of the north and the Midlands were made by the Industrial Revolution. Manchester, built on cotton, was the first industrial city. Liverpool was the port that served it, and later the city of the Beatles. Birmingham, in the Midlands, was the city of a thousand trades, full of workshops making metal goods; it is now Britain's second-largest city. Glasgow, Scotland's largest city, built ships on the Clyde.
 
-Edinburgh: Edinburgh sits with a historic old town, near mountains and as a national capital, at about 55.9°N, 3.2°W. Place it on the map before you recall the country.
-
-Glasgow: Glasgow sits on a river, at about 55.9°N, 4.3°W. Place it on the map before you recall the country.
-
-Manchester: Manchester sits on open plains, at about 53.5°N, 2.2°W. Place it on the map before you recall the country.
-
-Liverpool: Liverpool sits on a coast and as a major port, at about 53.4°N, 3°W. Place it on the map before you recall the country.
-
-Birmingham: Birmingham sits on open plains, at about 52.5°N, 1.9°W. Place it on the map before you recall the country.
-
-Belfast: Belfast sits on a coast and as a major port, at about 54.6°N, 5.9°W. Place it on the map before you recall the country.
-
-Cardiff: Cardiff sits on a coast and as a national capital, at about 51.5°N, 3.2°W. Place it on the map before you recall the country.
+When heavy industry declined from the 1960s to the 1980s, these cities lost jobs and people, while London grew richer from finance and services. This north-south divide is one of the biggest themes of British politics, and governments keep promising to level it up with new rail lines and investment.
 
 ## Watch out for
 
-London: Anchor London to United Kingdom first, then to Big Ben.
-
-Edinburgh: Anchor Edinburgh to United Kingdom first, then to Edinburgh Castle.
-
-Glasgow: Not Scotland's capital, which is Edinburgh.
-
-Manchester: Anchor Manchester to United Kingdom first, then to what it is known for.
-
-Liverpool: Anchor Liverpool to United Kingdom first, then to what it is known for.
-
-Birmingham: Anchor Birmingham to United Kingdom first, then to what it is known for.
-
-Belfast: Anchor Belfast to United Kingdom first, then to what it is known for.
-
-Cardiff: Anchor Cardiff to United Kingdom first, then to what it is known for.
+Edinburgh is Scotland's capital, but Glasgow is larger. Birmingham, not Manchester, is usually counted as the UK's second city by population. Belfast is in the UK; Dublin is the capital of the Republic of Ireland.
 
 ## Questions
 
-Type: recall
-Q: Where is London, and what is it best known for?
-A: United Kingdom. Big Ben, the Thames, the Tower and a global financial centre.
-Choices: Germany. A giant Gothic cathedral on the Rhine. ; Belgium. Diamond trade and a major port.
-Why: London sits on a river, with a big skyline, with a historic old town and as a national capital, at about 51.5°N, 0.1°W. Place it on the map before you recall the country. Anchor London to United Kingdom first, then to Big Ben.
+Type: short
+Q: In which city was the Titanic built?
+A: Belfast.
+Why: Belfast's Harland and Wolff shipyard launched it in 1911.
 
 Type: recall
-Q: Where is Edinburgh, and what is it best known for?
-A: United Kingdom. A castle on an extinct volcano and the Scottish capital.
-Choices: Croatia. A palace-city built within Roman Diocletian's walls. ; United Kingdom. The Beatles and a famous waterfront.
-Why: Edinburgh sits with a historic old town, near mountains and as a national capital, at about 55.9°N, 3.2°W. Place it on the map before you recall the country. Anchor Edinburgh to United Kingdom first, then to Edinburgh Castle.
-
-Type: recall
-Q: Where is Manchester, and what is it best known for?
-A: United Kingdom. Industrial Revolution cotton city and football giants.
-Choices: Switzerland. The capital with a medieval centre in a river loop. ; Germany. Bach's city and a centre of the 1989 peaceful revolution.
-Why: Manchester sits on open plains, at about 53.5°N, 2.2°W. Place it on the map before you recall the country. Anchor Manchester to United Kingdom first, then to what it is known for.
-
-Type: recall
-Q: Where is Liverpool, and what is it best known for?
-A: United Kingdom. The Beatles and a famous waterfront.
-Choices: Germany. Brandenburg Gate, the Wall's history and creative energy. ; France. The world's wine capital on the Garonne.
-Why: Liverpool sits on a coast and as a major port, at about 53.4°N, 3°W. Place it on the map before you recall the country. Anchor Liverpool to United Kingdom first, then to what it is known for.
-
-Type: recall
-Q: Where is Belfast, and what is it best known for?
-A: United Kingdom. Titanic Quarter and the capital of Northern Ireland.
-Choices: United Kingdom. Scotland's largest city, Victorian architecture and music. ; Italy. Porticoes, the oldest university and rich cuisine.
-Why: Belfast sits on a coast and as a major port, at about 54.6°N, 5.9°W. Place it on the map before you recall the country. Anchor Belfast to United Kingdom first, then to what it is known for.
-
-Type: recall
-Q: Where is Cardiff, and what is it best known for?
-A: United Kingdom. Wales's capital with a castle in the city centre.
-Choices: Switzerland. Banking and a lake framed by the Alps. ; France. The world's wine capital on the Garonne.
-Why: Cardiff sits on a coast and as a national capital, at about 51.5°N, 3.2°W. Place it on the map before you recall the country. Anchor Cardiff to United Kingdom first, then to what it is known for.
+Q: What is Britain's north-south divide, and where did it come from?
+A: The gap between a richer London and south-east and poorer former industrial cities in the north and Midlands; it grew as heavy industry declined while London's finance and services boomed.
+Why: It is a central theme in British politics.
 
 Type: short
-Q: Which city is known for this: a castle on an extinct volcano and the Scottish capital?
-A: Edinburgh, United Kingdom.
-Also: Edinburgh
-Choices: Innsbruck, Austria. ; Verona, Italy.
-Why: Edinburgh sits with a historic old town, near mountains and as a national capital, at about 55.9°N, 3.2°W. Place it on the map before you recall the country. Anchor Edinburgh to United Kingdom first, then to Edinburgh Castle.
+Q: Which city is usually counted as the UK's second-largest, once the city of a thousand trades?
+A: Birmingham.
+Why: Its workshops made metal goods of every kind.
 
 Type: short
-Q: Which city is known for this: scotland's largest city, Victorian architecture and music?
-A: Glasgow, United Kingdom.
-Also: Glasgow
-Choices: Palermo, Italy. ; Strasbourg, France.
-Why: Glasgow sits on a river, at about 55.9°N, 4.3°W. Place it on the map before you recall the country. Not Scotland's capital, which is Edinburgh.
+Q: Which Welsh city grew in the 1800s as the world's busiest coal-exporting port?
+A: Cardiff.
+Why: Coal from the South Wales valleys was shipped through it.
 
 Type: short
-Q: Which city is known for this: the Beatles and a famous waterfront?
-A: Liverpool, United Kingdom.
-Also: Liverpool
-Choices: Düsseldorf, Germany. ; Italy. Sicily's capital with Arab-Norman architecture.
-Why: Liverpool sits on a coast and as a major port, at about 53.4°N, 3°W. Place it on the map before you recall the country. Anchor Liverpool to United Kingdom first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: england's second city and canal network?
-A: Birmingham, United Kingdom.
-Also: Birmingham
-Choices: York, United Kingdom. ; Glasgow, United Kingdom.
-Why: Birmingham sits on open plains, at about 52.5°N, 1.9°W. Place it on the map before you recall the country. Anchor Birmingham to United Kingdom first, then to what it is known for.
+Q: Which is Scotland's largest city?
+A: Glasgow.
+Why: Edinburgh is the capital, but Glasgow has more people.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (London, Edinburgh, Glasgow, Manchester).
-Model: Where is London, and what is it best known for? United Kingdom. Big Ben, the Thames, the Tower and a global financial centre. Where is Edinburgh, and what is it best known for? United Kingdom. A castle on an extinct volcano and the Scottish capital. Where is Glasgow, and what is it best known for? United Kingdom. Scotland's largest city, Victorian architecture and music.
-
-Type: explain
-Q: Compare London and Edinburgh. What is each one, and what is the key difference between them?
-Model: Where is London, and what is it best known for? United Kingdom. Big Ben, the Thames, the Tower and a global financial centre. Where is Edinburgh, and what is it best known for? United Kingdom. A castle on an extinct volcano and the Scottish capital.
-
-Type: explain
-Q: Compare Glasgow and Manchester. What is each one, and what is the key difference between them?
-Model: Where is Glasgow, and what is it best known for? United Kingdom. Scotland's largest city, Victorian architecture and music. Where is Manchester, and what is it best known for? United Kingdom. Industrial Revolution cotton city and football giants.
+Q: In two to four sentences of your own, explain why London is so much bigger and richer than other British cities.
+Model: London combines the government, the monarchy, the media and Europe's largest financial centre. As heavy industry declined in northern cities, London's service economy kept growing. That concentration of power and money keeps drawing people and investment.

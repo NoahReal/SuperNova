@@ -1,6 +1,6 @@
 ---
 id: europe-8
-title: Salzburg, Innsbruck and Graz
+title: Alpine cities of Austria and Switzerland, and Amsterdam
 unit: europe
 visuals: cmap:Salzburg ; Innsbruck ; Graz ; Zurich ; Geneva ; Bern ; Lucerne ; Amsterdam | map:Switzerland ; Netherlands ; Austria | links
 builds_on: europe-7
@@ -11,135 +11,51 @@ photo_from: international-cities/europe-8
 
 In this lesson: Salzburg, Innsbruck, Graz, Zurich, Geneva, Bern, Lucerne and Amsterdam.
 
+The Alpine countries are small but famously wealthy and well run, and their cities show how. Each Swiss city has a distinct role, and Austria's smaller cities each have a claim to fame. Amsterdam, at the end, shows a very different way to get rich: trade.
+
 ## The basic idea
 
-Where is Salzburg, and what is it best known for? Austria. Mozart's birthplace under a fortress.
+Austria beyond Vienna: Salzburg, near the German border, was ruled for centuries by prince-archbishops, is the birthplace of Mozart and hosts a famous summer music festival. Innsbruck, in a deep Alpine valley in Tyrol, has hosted the Winter Olympics twice, in 1964 and 1976. Graz is Austria's second-largest city, with a well-preserved old town and big universities.
 
-Where is Innsbruck, and what is it best known for? Austria. Alpine city that hosted two Winter Olympics.
-
-Where is Graz, and what is it best known for? Austria. Old-town Renaissance courtyards and design.
-
-Where is Zurich, and what is it best known for? Switzerland. Banking and a lake framed by the Alps.
-
-Where is Geneva, and what is it best known for? Switzerland. Home of many UN agencies on a lake.
-
-Where is Bern, and what is it best known for? Switzerland. The capital with a medieval centre in a river loop.
-
-Where is Lucerne, and what is it best known for? Switzerland. Chapel Bridge and Lake Lucerne.
-
-Where is Amsterdam, and what is it best known for? Netherlands. Canals, bicycles and the Rijksmuseum.
+Switzerland divides its roles deliberately. Bern is the federal city, where parliament and government sit; the Swiss avoided naming a formal capital. Zurich is the largest city and the financial centre, home of major banks and the stock exchange. Geneva, on the French-speaking shore of its lake, hosts the UN's European headquarters, the Red Cross and the World Health Organization. Lucerne, on its lake beneath the mountains, is a centre of tourism and Swiss legend.
 
 ## How it works
 
-Salzburg: Salzburg sits near mountains and with a historic old town, at about 47.8°N, 13°E. Place it on the map before you recall the country.
+Why is Switzerland so rich? It has almost no natural resources, but it has stability, neutrality, a highly skilled workforce, strong banking secrecy in the past, and world-leading companies in pharmaceuticals, watches and machinery. Its federal system gives cantons and cities real power, and citizens vote directly on many laws in referendums.
 
-Innsbruck: Innsbruck sits near mountains, at about 47.3°N, 11.4°E. Place it on the map before you recall the country.
-
-Graz: Graz sits with a historic old town, at about 47.1°N, 15.4°E. Place it on the map before you recall the country.
-
-Zurich: Zurich sits on a river and near mountains, at about 47.4°N, 8.5°E. Place it on the map before you recall the country.
-
-Geneva: Geneva sits on a river and near mountains, at about 46.2°N, 6.15°E. Place it on the map before you recall the country.
-
-Bern: Bern sits on a river, with a historic old town and as a national capital, at about 46.95°N, 7.45°E. Place it on the map before you recall the country.
-
-Lucerne: Lucerne sits near mountains and on a river, at about 47.05°N, 8.3°E. Place it on the map before you recall the country.
-
-Amsterdam: Amsterdam sits on a river, with a historic old town and as a national capital, at about 52.4°N, 4.9°E. Place it on the map before you recall the country.
+Amsterdam got rich another way. In the 1600s, the Dutch Golden Age, it was the hub of world trade: the Dutch East India Company, founded in 1602, was the first company to issue shares to the public, and Amsterdam had the world's first modern stock exchange. Its ring of canals, now a World Heritage site, was built for the merchants of that age.
 
 ## Watch out for
 
-Salzburg: Anchor Salzburg to Austria first, then to Hohensalzburg Fortress.
-
-Innsbruck: Anchor Innsbruck to Austria first, then to what it is known for.
-
-Graz: Anchor Graz to Austria first, then to what it is known for.
-
-Zurich: Not Switzerland's capital, which is Bern.
-
-Geneva: Anchor Geneva to Switzerland first, then to what it is known for.
-
-Bern: Anchor Bern to Switzerland first, then to what it is known for.
-
-Lucerne: Anchor Lucerne to Switzerland first, then to what it is known for.
-
-Amsterdam: Not the seat of government, which is The Hague.
+Bern, not Zurich or Geneva, is where Switzerland's government sits. Innsbruck is in Austria, not Switzerland. Amsterdam is the Dutch capital, but the government sits in The Hague.
 
 ## Questions
 
 Type: short
-Q: Where is Salzburg, and what is it best known for?
-A: Austria. Mozart's birthplace under a fortress.
-Choices: Liverpool, United Kingdom. ; Nuremberg, Germany.
-Why: Salzburg sits near mountains and with a historic old town, at about 47.8°N, 13°E. Place it on the map before you recall the country. Anchor Salzburg to Austria first, then to Hohensalzburg Fortress.
+Q: Which city is the birthplace of Mozart?
+A: Salzburg.
+Why: Its summer festival celebrates his music.
 
 Type: recall
-Q: Where is Innsbruck, and what is it best known for?
-A: Austria. Alpine city that hosted two Winter Olympics.
-Choices: Hungary. Thermal baths and the Danube-split twin cities. ; Germany. Bach's city and a centre of the 1989 peaceful revolution.
-Why: Innsbruck sits near mountains, at about 47.3°N, 11.4°E. Place it on the map before you recall the country. Anchor Innsbruck to Austria first, then to what it is known for.
+Q: Switzerland has almost no natural resources. What makes it so wealthy?
+A: Political stability and neutrality, a highly skilled workforce, strong finance, and world-leading firms in pharmaceuticals, watches and machinery.
+Why: Its federal system and direct democracy also keep government close to citizens.
+
+Type: short
+Q: Which Austrian city has hosted the Winter Olympics twice?
+A: Innsbruck.
+Why: It hosted them in 1964 and 1976.
 
 Type: recall
-Q: Where is Zurich, and what is it best known for?
-A: Switzerland. Banking and a lake framed by the Alps.
-Choices: Poland. A Gothic old town, Wawel Castle and a huge market square. ; France. The French Riviera and the Promenade des Anglais.
-Why: Zurich sits on a river and near mountains, at about 47.4°N, 8.5°E. Place it on the map before you recall the country. Not Switzerland's capital, which is Bern.
-
-Type: recall
-Q: Where is Geneva, and what is it best known for?
-A: Switzerland. Home of many UN agencies on a lake.
-Choices: Germany. Germany's financial centre with a skyline. ; United Kingdom. Roman baths and Georgian crescents.
-Why: Geneva sits on a river and near mountains, at about 46.2°N, 6.15°E. Place it on the map before you recall the country. Anchor Geneva to Switzerland first, then to what it is known for.
+Q: What was special about the Dutch East India Company, founded in Amsterdam in 1602?
+A: It was the first company to issue shares to the public, traded on the world's first modern stock exchange in Amsterdam.
+Why: It made Amsterdam the financial hub of the 1600s.
 
 Type: short
-Q: Where is Lucerne, and what is it best known for?
-A: Switzerland. Chapel Bridge and Lake Lucerne.
-Also: Lucerne
-Choices: Kyiv, Ukraine. ; Geneva, Switzerland.
-Why: Lucerne sits near mountains and on a river, at about 47.05°N, 8.3°E. Place it on the map before you recall the country. Anchor Lucerne to Switzerland first, then to what it is known for.
-
-Type: short
-Q: Where is Amsterdam, and what is it best known for?
-A: Netherlands. Canals, bicycles and the Rijksmuseum.
-Choices: Sarajevo, Bosnia and Herzegovina. ; Munich, Germany.
-Why: Amsterdam sits on a river, with a historic old town and as a national capital, at about 52.4°N, 4.9°E. Place it on the map before you recall the country. Not the seat of government, which is The Hague.
-
-Type: short
-Q: Which city is known for this: alpine city that hosted two Winter Olympics?
-A: Innsbruck, Austria.
-Also: Innsbruck
-Choices: Antwerp, Belgium. ; Copenhagen, Denmark.
-Why: Innsbruck sits near mountains, at about 47.3°N, 11.4°E. Place it on the map before you recall the country. Anchor Innsbruck to Austria first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: old-town Renaissance courtyards and design?
-A: Graz, Austria.
-Also: Graz
-Choices: York, United Kingdom. ; Strasbourg, France.
-Why: Graz sits with a historic old town, at about 47.1°N, 15.4°E. Place it on the map before you recall the country. Anchor Graz to Austria first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: home of many UN agencies on a lake?
-A: Geneva, Switzerland.
-Also: Geneva
-Choices: Hamburg, Germany. ; Palma, Spain.
-Why: Geneva sits on a river and near mountains, at about 46.2°N, 6.15°E. Place it on the map before you recall the country. Anchor Geneva to Switzerland first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: the capital with a medieval centre in a river loop?
-A: Bern, Switzerland.
-Also: Bern
-Choices: Frankfurt, Germany. ; Lyon, France.
-Why: Bern sits on a river, with a historic old town and as a national capital, at about 46.95°N, 7.45°E. Place it on the map before you recall the country. Anchor Bern to Switzerland first, then to what it is known for.
+Q: Where in Switzerland do the parliament and government sit?
+A: Bern.
+Why: The Swiss call it the federal city rather than a capital.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Salzburg, Innsbruck, Graz, Zurich).
-Model: Where is Salzburg, and what is it best known for? Austria. Mozart's birthplace under a fortress. Where is Innsbruck, and what is it best known for? Austria. Alpine city that hosted two Winter Olympics. Where is Graz, and what is it best known for? Austria. Old-town Renaissance courtyards and design.
-
-Type: explain
-Q: Compare Salzburg and Innsbruck. What is each one, and what is the key difference between them?
-Model: Where is Salzburg, and what is it best known for? Austria. Mozart's birthplace under a fortress. Where is Innsbruck, and what is it best known for? Austria. Alpine city that hosted two Winter Olympics.
-
-Type: explain
-Q: Compare Graz and Zurich. What is each one, and what is the key difference between them?
-Model: Where is Graz, and what is it best known for? Austria. Old-town Renaissance courtyards and design. Where is Zurich, and what is it best known for? Switzerland. Banking and a lake framed by the Alps.
+Q: In two to four sentences of your own, explain how Switzerland spreads important roles among its cities.
+Model: Bern hosts the federal government, Zurich is the financial centre, and Geneva hosts international organisations like the UN and the Red Cross. Spreading roles reflects Switzerland's federal system and its mix of languages. No single city dominates the country.

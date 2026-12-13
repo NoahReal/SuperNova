@@ -1,6 +1,6 @@
 ---
 id: europe-6
-title: Palma, Santiago de Compostela and Lisbon
+title: Portugal's cities and Germany's big four
 unit: europe
 visuals: cmap:Palma ; Santiago de Compostela ; Lisbon ; Porto ; Berlin ; Munich ; Hamburg ; Frankfurt | map:Portugal ; Germany ; Spain | links
 builds_on: europe-5
@@ -11,134 +11,52 @@ photo_from: international-cities/europe-6
 
 In this lesson: Palma, Santiago de Compostela, Lisbon, Porto, Berlin, Munich, Hamburg and Frankfurt.
 
+This lesson crosses from the Atlantic edge of Iberia to the heart of Germany. Portugal's cities faced the ocean and built an empire; Germany's big four each lead in a different field. Learning them as a set shows how differently countries can spread out their power.
+
 ## The basic idea
 
-Where is Palma, and what is it best known for? Spain. Mallorca's capital with a Gothic cathedral on the bay.
+Portugal has two main cities. Lisbon, the capital, sits on the wide Tagus estuary, from which explorers like Vasco da Gama sailed in the 1400s and 1500s, opening the sea route to India. Porto, in the north, gave its name to port wine and to Portugal itself.
 
-Where is Santiago de Compostela, and what is it best known for? Spain. The end of the Camino pilgrimage.
-
-Where is Lisbon, and what is it best known for? Portugal. Yellow trams on seven hills above the Tagus.
-
-Where is Porto, and what is it best known for? Portugal. Port wine and a tiled riverfront.
-
-Where is Berlin, and what is it best known for? Germany. Brandenburg Gate, the Wall's history and creative energy.
-
-Where is Munich, and what is it best known for? Germany. Oktoberfest, beer halls and the Bavarian Alps.
-
-Where is Hamburg, and what is it best known for? Germany. A huge river port with canals and warehouses.
-
-Where is Frankfurt, and what is it best known for? Germany. Germany's financial centre with a skyline.
+Two Spanish places nearby have special roles. Santiago de Compostela, in Galicia, is the end of the Camino de Santiago, the pilgrimage route to the tomb said to hold the apostle St James, walked by hundreds of thousands of people each year. Palma is the capital of Mallorca in the Balearic Islands, a major Mediterranean holiday destination.
 
 ## How it works
 
-Palma: Palma sits on an island and on a coast, at about 39.6°N, 2.65°E. Place it on the map before you recall the country.
+Germany is a federation, and its biggest cities share national roles. Berlin is the capital and political centre, home of the Bundestag and the chancellor. Hamburg, on the Elbe, is Germany's biggest port and its media capital. Munich, capital of Bavaria, is a hub of industry and technology, with BMW and Siemens. Frankfurt is the financial centre, home of the European Central Bank and Germany's stock exchange, with Europe's busiest airport hub among them.
 
-Santiago de Compostela: Santiago de Compostela sits with a historic old town, at about 42.9°N, 8.5°W. Place it on the map before you recall the country.
-
-Lisbon: Lisbon sits on a river, on a coast, with a historic old town and as a national capital, at about 38.7°N, 9.1°W. Place it on the map before you recall the country.
-
-Porto: Porto sits on a river and with a historic old town, at about 41.15°N, 8.6°W. Place it on the map before you recall the country.
-
-Berlin: Berlin sits on a river, with a historic old town and as a national capital, at about 52.5°N, 13.4°E. Place it on the map before you recall the country.
-
-Munich: Munich sits near mountains and with a historic old town, at about 48.1°N, 11.6°E. Place it on the map before you recall the country.
-
-Hamburg: Hamburg sits on a river and as a major port, at about 53.55°N, 10°E. Place it on the map before you recall the country.
-
-Frankfurt: Frankfurt sits on a river and with a big skyline, at about 50.1°N, 8.7°E. Place it on the map before you recall the country.
+No single city dominates Germany the way Paris dominates France or London the UK. That is partly deliberate: after the Second World War, West Germany was built as a federation to prevent power gathering in one place, and its states have real powers over schools, police and culture.
 
 ## Watch out for
 
-Palma: Anchor Palma to Spain first, then to what it is known for.
-
-Santiago de Compostela: Anchor Santiago de Compostela to Spain first, then to what it is known for.
-
-Lisbon: Anchor Lisbon to Portugal first, then to Belém Tower.
-
-Porto: Anchor Porto to Portugal first, then to Dom Luís I Bridge.
-
-Berlin: Anchor Berlin to Germany first, then to Brandenburg Gate.
-
-Munich: Anchor Munich to Germany first, then to Neues Rathaus.
-
-Hamburg: Anchor Hamburg to Germany first, then to what it is known for.
-
-Frankfurt: Anchor Frankfurt to Germany first, then to what it is known for.
+Santiago de Compostela and Palma are in Spain, not Portugal. Bonn, not Berlin, was West Germany's capital from 1949 to 1990. Frankfurt am Main is the financial centre; there is another, smaller Frankfurt on the Oder.
 
 ## Questions
 
-Type: recall
-Q: Where is Palma, and what is it best known for?
-A: Spain. Mallorca's capital with a Gothic cathedral on the bay.
-Choices: Turkey. Straddles Europe and Asia with Hagia Sophia and the Bosphorus. ; Moldova. The Moldovan capital in wine country.
-Why: Palma sits on an island and on a coast, at about 39.6°N, 2.65°E. Place it on the map before you recall the country. Anchor Palma to Spain first, then to what it is known for.
-
-Type: recall
-Q: Where is Santiago de Compostela, and what is it best known for?
-A: Spain. The end of the Camino pilgrimage.
-Choices: Switzerland. Home of many UN agencies on a lake. ; United Kingdom. A castle on an extinct volcano and the Scottish capital.
-Why: Santiago de Compostela sits with a historic old town, at about 42.9°N, 8.5°W. Place it on the map before you recall the country. Anchor Santiago de Compostela to Spain first, then to what it is known for.
-
-Type: recall
-Q: Where is Porto, and what is it best known for?
-A: Portugal. Port wine and a tiled riverfront.
-Choices: United Kingdom. Medieval walls and a vast Gothic minster. ; France. Seat of the European Parliament on the German border.
-Why: Porto sits on a river and with a historic old town, at about 41.15°N, 8.6°W. Place it on the map before you recall the country. Anchor Porto to Portugal first, then to Dom Luís I Bridge.
-
-Type: recall
-Q: Where is Berlin, and what is it best known for?
-A: Germany. Brandenburg Gate, the Wall's history and creative energy.
-Choices: Switzerland. Banking and a lake framed by the Alps. ; Sweden. Fourteen islands, the Nobel prizes and Gamla Stan.
-Why: Berlin sits on a river, with a historic old town and as a national capital, at about 52.5°N, 13.4°E. Place it on the map before you recall the country. Anchor Berlin to Germany first, then to Brandenburg Gate.
-
-Type: recall
-Q: Where is Hamburg, and what is it best known for?
-A: Germany. A huge river port with canals and warehouses.
-Choices: Spain. Paella's birthplace and the City of Arts and Sciences. ; Austria. Imperial palaces, classical music and coffeehouses.
-Why: Hamburg sits on a river and as a major port, at about 53.55°N, 10°E. Place it on the map before you recall the country. Anchor Hamburg to Germany first, then to what it is known for.
-
-Type: recall
-Q: Where is Frankfurt, and what is it best known for?
-A: Germany. Germany's financial centre with a skyline.
-Choices: Denmark. Cycling culture, Nyhavn and the Little Mermaid. ; United Kingdom. Medieval walls and a vast Gothic minster.
-Why: Frankfurt sits on a river and with a big skyline, at about 50.1°N, 8.7°E. Place it on the map before you recall the country. Anchor Frankfurt to Germany first, then to what it is known for.
+Type: short
+Q: From which city did Portuguese explorers like Vasco da Gama set sail to find the sea route to India?
+A: Lisbon.
+Why: Its wide Tagus estuary made it a great Atlantic port.
 
 Type: short
-Q: Which city is known for this: the end of the Camino pilgrimage?
-A: Santiago de Compostela, Spain.
-Also: Santiago de Compostela
-Choices: Cologne, Germany. ; Belgrade, Serbia.
-Why: Santiago de Compostela sits with a historic old town, at about 42.9°N, 8.5°W. Place it on the map before you recall the country. Anchor Santiago de Compostela to Spain first, then to what it is known for.
+Q: Which Spanish city is the end of the Camino, the pilgrimage route to the tomb of St James?
+A: Santiago de Compostela.
+Also: Santiago ; Santiago de Compostela
+Why: Pilgrims have walked to it since the Middle Ages.
+
+Type: recall
+Q: Why does no single city dominate Germany the way Paris dominates France?
+A: Germany is a federation; after 1945 West Germany deliberately spread power among its states, and different cities lead in politics, finance, media and industry.
+Why: Its states have real powers over schools, police and culture.
 
 Type: short
-Q: Which city is known for this: yellow trams on seven hills above the Tagus?
-A: Lisbon, Portugal.
-Also: Lisbon
-Choices: Austria. Mozart's birthplace under a fortress. ; Italy. Sicily's capital with Arab-Norman architecture.
-Why: Lisbon sits on a river, on a coast, with a historic old town and as a national capital, at about 38.7°N, 9.1°W. Place it on the map before you recall the country. Anchor Lisbon to Portugal first, then to Belém Tower.
+Q: Which German city is the country's biggest port and media capital?
+A: Hamburg.
+Why: It lies on the Elbe and hosts major newspapers and broadcasters.
 
 Type: short
-Q: Which city is known for this: brandenburg Gate, the Wall's history and creative energy?
-A: Berlin, Germany.
-Also: Berlin
-Choices: Nantes, France. ; Hamburg, Germany.
-Why: Berlin sits on a river, with a historic old town and as a national capital, at about 52.5°N, 13.4°E. Place it on the map before you recall the country. Anchor Berlin to Germany first, then to Brandenburg Gate.
-
-Type: short
-Q: Which city is known for this: oktoberfest, beer halls and the Bavarian Alps?
-A: Munich, Germany.
-Also: Munich
-Choices: Rome, Italy. ; Barcelona, Spain.
-Why: Munich sits near mountains and with a historic old town, at about 48.1°N, 11.6°E. Place it on the map before you recall the country. Anchor Munich to Germany first, then to Neues Rathaus.
+Q: Which city was West Germany's capital from 1949 to 1990?
+A: Bonn.
+Why: Berlin was divided, and Bonn was meant as a temporary capital.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Palma, Santiago de Compostela, Lisbon, Porto).
-Model: Where is Palma, and what is it best known for? Spain. Mallorca's capital with a Gothic cathedral on the bay. Where is Santiago de Compostela, and what is it best known for? Spain. The end of the Camino pilgrimage. Where is Lisbon, and what is it best known for? Portugal. Yellow trams on seven hills above the Tagus.
-
-Type: explain
-Q: Compare Palma and Santiago de Compostela. What is each one, and what is the key difference between them?
-Model: Where is Palma, and what is it best known for? Spain. Mallorca's capital with a Gothic cathedral on the bay. Where is Santiago de Compostela, and what is it best known for? Spain. The end of the Camino pilgrimage.
-
-Type: explain
-Q: Compare Lisbon and Porto. What is each one, and what is the key difference between them?
-Model: Where is Lisbon, and what is it best known for? Portugal. Yellow trams on seven hills above the Tagus. Where is Porto, and what is it best known for? Portugal. Port wine and a tiled riverfront.
+Q: In two to four sentences of your own, explain how Germany shares national roles among its biggest cities.
+Model: Berlin is the political capital, Frankfurt the financial centre, Hamburg the port and media hub, and Munich a centre of industry and technology. This spread reflects Germany's federal system, built after 1945 to avoid concentrating power. As a result no single city dominates.

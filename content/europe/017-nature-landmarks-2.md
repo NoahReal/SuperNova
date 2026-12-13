@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-2
-title: Volga, Thames and Seine
+title: The rivers and seas that hold Europe together
 unit: nature-landmarks
 visuals: cmap:Volga ; Thames ; Seine ; Elbe ; Dnipro ; Po ; Mediterranean Sea ; North Sea | map:Bulgaria ; Ukraine ; Romania ; Germany ; Georgia ; Czechia ; Russia ; France ; Italy | links
 builds_on: nature-landmarks-1
@@ -10,98 +10,62 @@ builds_on: nature-landmarks-1
 
 In this lesson: Volga, Thames, Seine, Elbe, Dnipro, Po, Mediterranean Sea, North Sea, Baltic Sea, Black Sea, Adriatic Sea, Aegean Sea, Caspian Sea and English Channel.
 
+Europe is a peninsula of peninsulas, wrapped in seas. Almost no part of it is far from water, and that is a big reason it traded, explored and fought so much. Learn its rivers and seas and you can follow most of its history on a map.
+
 ## The basic idea
 
-Volga: Europe's longest river.
+The seas come in a ring. To the south is the Mediterranean, the sea of Greece, Rome and Venice. Two arms reach north from it: the Adriatic between Italy and the Balkans, and the Aegean between Greece and Turkey, scattered with islands. Through the Turkish straits lies the Black Sea, and east of the Caucasus the Caspian, which is really the world's largest lake.
 
-Thames: River flowing through London.
+To the north are the North Sea, between Britain, Norway and the Low Countries, rich in fish, oil and gas, and the Baltic Sea, almost enclosed, with low salt and long winters. The English Channel separates Britain from France; at its narrowest it is only about 33 km wide.
 
-Seine: River flowing through Paris.
+## How it works
 
-Elbe: River through Czechia and Germany to Hamburg.
+Rivers connect the coasts to the interior. The Volga, about 3,500 km, is Europe's longest river and flows entirely within Russia into the Caspian. The Dnipro runs through Ukraine, past Kyiv, to the Black Sea. The Elbe flows from Czechia through Germany to Hamburg and the North Sea. The Po waters Italy's richest farmland in the north. The Seine carries Paris to the Channel, and the Thames carries London to the North Sea.
 
-Dnipro: Major river through Kyiv to the Black Sea.
+Water shaped power. Control of the Channel let Britain resist invasion from Napoleon and Hitler. The Baltic and North Sea carried the medieval Hanseatic trade. Venice and Genoa grew rich on the Mediterranean, and Russia spent centuries trying to secure ports on the Baltic and Black Seas that would not freeze or be blocked.
 
-Po: Italy's longest river, across the northern plains.
+A useful habit: when a city or war comes up, ask which sea or river it depends on. The answer usually explains why it mattered.
 
-Mediterranean Sea: Sea between Europe, Africa and Asia, the cradle of Western civilization.
+## Watch out for
 
-## More to know
-
-North Sea: Sea between Britain and Scandinavia, rich in oil and gas.
-
-Baltic Sea: Brackish sea surrounded by Nordic, Baltic, German, Polish and Russian coasts.
-
-Black Sea: Inland sea bordered by Ukraine, Russia, Turkey, Romania, Bulgaria and Georgia.
-
-Adriatic Sea: Arm of the Mediterranean between Italy and the Balkans.
-
-Aegean Sea: Sea dotted with Greek islands.
-
-Caspian Sea: World's largest inland body of water.
-
-English Channel: Strait between England and France, crossed by the Channel Tunnel.
+The Caspian is called a sea but is a lake with no outlet to the ocean. The Volga is longer than the Danube. The Dnipro was long written Dnieper in English, from Russian.
 
 ## Questions
 
 Type: short
-Q: Europe's longest river. Which natural wonder or landmark is this?
-A: Volga
-Choices: Plitvice Lakes ; Strait of Dover
+Q: Which is Europe's longest river, and where does it end?
+A: The Volga, which flows into the Caspian Sea.
+Also: Volga ; the Volga
+Why: It is about 3,500 km long and lies entirely in Russia.
 
 Type: short
-Q: River flowing through London. Which natural wonder or landmark is this?
-A: Thames
-Choices: Caspian Sea ; Iberia
+Q: Which two arms of the Mediterranean lie on either side of Greece and the Balkans?
+A: The Adriatic and the Aegean.
+Also: Adriatic and Aegean ; Aegean and Adriatic
+Why: The Adriatic separates Italy from the Balkans; the Aegean separates Greece from Turkey.
+
+Type: recall
+Q: Why has the English Channel mattered so much in European history?
+A: It separates Britain from the continent, so a strong navy could stop invasions, as against Napoleon and Hitler.
+Why: Narrow but dangerous, it protected Britain for centuries.
 
 Type: short
-Q: River flowing through Paris. Which natural wonder or landmark is this?
-A: Seine
-Choices: Harz Mountains ; Auschwitz-Birkenau
+Q: The Caspian Sea is called a sea. What is it really?
+A: The world's largest lake, with no outlet to the ocean.
+Also: a lake ; the largest lake
+Why: The Volga flows into it, but nothing flows out.
 
 Type: short
-Q: Major river through Kyiv to the Black Sea. Which natural wonder or landmark is this?
-A: Dnipro
-Choices: Geirangerfjord ; Europe-Asia boundary
+Q: Which river carries London to the North Sea?
+A: The Thames.
+Also: Thames
+Why: The Thames estuary made London a great port.
 
-Type: short
-Q: Italy's longest river, across the northern plains. Which natural wonder or landmark is this?
-A: Po
-Choices: Tyrrhenian Sea ; Apennines
-
-Type: short
-Q: Sea between Britain and Scandinavia, rich in oil and gas. Which natural wonder or landmark is this?
-A: North Sea
-Choices: Bosphorus ; Mont Blanc
-
-Type: short
-Q: Brackish sea surrounded by Nordic, Baltic, German, Polish and Russian coasts. Which natural wonder or landmark is this?
-A: Baltic Sea
-Choices: Arno ; Italian Peninsula
-
-Type: short
-Q: Inland sea bordered by Ukraine, Russia, Turkey, Romania, Bulgaria and Georgia. Which natural wonder or landmark is this?
-A: Black Sea
-Choices: Lake Vänern ; Paris Basin
-
-Type: short
-Q: Sea dotted with Greek islands. Which natural wonder or landmark is this?
-A: Aegean Sea
-Choices: Lake Bled ; Eyjafjallajökull
-
-Type: short
-Q: World's largest inland body of water. Which natural wonder or landmark is this?
-A: Caspian Sea
-Choices: Lake Saimaa ; Great Hungarian Plain
+Type: recall
+Q: Why did Russia spend centuries trying to secure ports on the Baltic and Black Seas?
+A: Its northern ports froze in winter, and it needed sea routes for trade and its navy that could not easily be blocked.
+Why: Saint Petersburg and Crimea were both part of that search.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Volga, Thames, Seine, Elbe).
-Model: Volga: Europe's longest river. Thames: River flowing through London. Seine: River flowing through Paris.
-
-Type: explain
-Q: Compare Volga and Thames. What is each one, and what is the key difference between them?
-Model: Volga: Europe's longest river. Thames: River flowing through London.
-
-Type: explain
-Q: Compare Seine and Elbe. What is each one, and what is the key difference between them?
-Model: Seine: River flowing through Paris. Elbe: River through Czechia and Germany to Hamburg.
+Q: In two to four sentences of your own, explain why being surrounded by seas helped Europe trade and grow powerful.
+Model: Almost all of Europe is close to a sea or a navigable river. That made it easy to move goods, people and ideas by water. Seas like the Mediterranean and Baltic became trade networks, and countries that controlled them grew rich.

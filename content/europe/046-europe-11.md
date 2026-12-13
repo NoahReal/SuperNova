@@ -1,6 +1,6 @@
 ---
 id: europe-11
-title: Vilnius, Warsaw and Kraków
+title: Cities of central Europe: Poland, Czechia, Slovakia and Hungary
 unit: europe
 visuals: cmap:Vilnius ; Warsaw ; Kraków ; Gdańsk ; Prague ; Brno ; Bratislava ; Budapest | map:Lithuania ; Slovakia ; Hungary ; Czechia ; Austria ; Poland | links
 builds_on: europe-10
@@ -11,134 +11,54 @@ photo_from: international-cities/europe-11
 
 In this lesson: Vilnius, Warsaw, Kraków, Gdańsk, Prague, Brno, Bratislava and Budapest.
 
+These cities sit in the part of Europe that changed hands most often in the 20th century. One started the Second World War, one started the end of communism, and several were royal capitals before they were provincial towns. Their stories are a compact history of central Europe.
+
 ## The basic idea
 
-Where is Vilnius, and what is it best known for? Lithuania. A baroque old town and the capital of Lithuania.
+Poland's cities each mark a chapter. Kraków was the royal capital until 1596 and kept its old centre. Warsaw became the capital, was destroyed in 1944 and rebuilt. Gdańsk, on the Baltic, was the German Danzig, a free city between the wars; the Second World War began there on 1 September 1939, when German forces attacked. Forty years later its shipyard gave birth to Solidarity, the trade union led by Lech Wałęsa that helped bring communism down.
 
-Where is Warsaw, and what is it best known for? Poland. Rebuilt after World War II, a lively capital on the Vistula.
-
-Where is Kraków, and what is it best known for? Poland. A Gothic old town, Wawel Castle and a huge market square.
-
-Where is Gdańsk, and what is it best known for? Poland. The Solidarity movement's birthplace on the Baltic.
-
-Where is Prague, and what is it best known for? Czechia. The Charles Bridge and a castle on the Vltava.
-
-Where is Brno, and what is it best known for? Czechia. Moravia's capital, with functionalist architecture.
-
-Where is Bratislava, and what is it best known for? Slovakia. A small capital on the Danube beside Austria.
-
-Where is Budapest, and what is it best known for? Hungary. Thermal baths and the Danube-split twin cities.
+Vilnius, Lithuania's capital, was once part of the great Polish-Lithuanian Commonwealth and a major centre of Jewish learning, sometimes called the Jerusalem of the North.
 
 ## How it works
 
-Vilnius: Vilnius sits with a historic old town and as a national capital, at about 54.7°N, 25.3°E. Place it on the map before you recall the country.
+The Czech lands have two main cities. Prague, the capital, on the Vltava, was the seat of the Holy Roman Emperors at times and survived the war largely intact. Brno, the second city, in Moravia, is where Gregor Mendel did the pea experiments that founded genetics.
 
-Warsaw: Warsaw sits on a river and as a national capital, at about 52.2°N, 21°E. Place it on the map before you recall the country.
+Bratislava, Slovakia's capital, sits on the Danube right at the borders of Austria and Hungary, only about 55 km from Vienna, making them the two closest capitals in Europe apart from Rome and the Vatican. It was also the coronation city of Hungarian kings while the Ottomans held most of Hungary.
 
-Kraków: Kraków sits on a river and with a historic old town, at about 50.05°N, 19.9°E. Place it on the map before you recall the country.
-
-Gdańsk: Gdańsk sits on a coast, as a major port and with a historic old town, at about 54.35°N, 18.65°E. Place it on the map before you recall the country.
-
-Prague: Prague sits on a river, with a historic old town and as a national capital, at about 50.1°N, 14.4°E. Place it on the map before you recall the country.
-
-Brno: Brno sits with a historic old town, at about 49.2°N, 16.6°E. Place it on the map before you recall the country.
-
-Bratislava: Bratislava sits on a river, with a historic old town and as a national capital, at about 48.15°N, 17.1°E. Place it on the map before you recall the country.
-
-Budapest: Budapest sits on a river, with a historic old town and as a national capital, at about 47.5°N, 19.05°E. Place it on the map before you recall the country.
+Budapest, Hungary's capital, is the grandest city of the region, the joint capital of Austria-Hungary with Vienna. Its parliament building on the Danube is one of the largest in Europe.
 
 ## Watch out for
 
-Vilnius: Anchor Vilnius to Lithuania first, then to what it is known for.
-
-Warsaw: Anchor Warsaw to Poland first, then to Palace of Culture and Science.
-
-Kraków: Not Poland's capital, which is Warsaw.
-
-Gdańsk: Anchor Gdańsk to Poland first, then to what it is known for.
-
-Prague: Anchor Prague to Czechia first, then to Charles Bridge.
-
-Brno: Anchor Brno to Czechia first, then to what it is known for.
-
-Bratislava: Anchor Bratislava to Slovakia first, then to what it is known for.
-
-Budapest: Anchor Budapest to Hungary first, then to Hungarian Parliament Building.
+Gdańsk and Danzig are the same city, under its Polish and German names. Brno is in Czechia, Bratislava in Slovakia. Vilnius is Lithuania's capital, though it was part of Poland between the world wars.
 
 ## Questions
 
-Type: recall
-Q: Where is Vilnius, and what is it best known for?
-A: Lithuania. A baroque old town and the capital of Lithuania.
-Choices: Spain. The royal capital in the centre with the Prado museum. ; Switzerland. Banking and a lake framed by the Alps.
-Why: Vilnius sits with a historic old town and as a national capital, at about 54.7°N, 25.3°E. Place it on the map before you recall the country. Anchor Vilnius to Lithuania first, then to what it is known for.
-
-Type: recall
-Q: Where is Warsaw, and what is it best known for?
-A: Poland. Rebuilt after World War II, a lively capital on the Vistula.
-Choices: Netherlands. Seat of government and the International Court of Justice. ; Greece. The Acropolis, the Parthenon and democracy's birthplace.
-Why: Warsaw sits on a river and as a national capital, at about 52.2°N, 21°E. Place it on the map before you recall the country. Anchor Warsaw to Poland first, then to Palace of Culture and Science.
-
-Type: recall
-Q: Where is Gdańsk, and what is it best known for?
-A: Poland. The Solidarity movement's birthplace on the Baltic.
-Choices: France. The Eiffel Tower, the Louvre and the Seine. ; Germany. Baroque Elbe city rebuilt after the war.
-Why: Gdańsk sits on a coast, as a major port and with a historic old town, at about 54.35°N, 18.65°E. Place it on the map before you recall the country. Anchor Gdańsk to Poland first, then to what it is known for.
-
-Type: recall
-Q: Where is Prague, and what is it best known for?
-A: Czechia. The Charles Bridge and a castle on the Vltava.
-Choices: Albania. Colourfully painted buildings, the capital of Albania. ; United Kingdom. A castle on an extinct volcano and the Scottish capital.
-Why: Prague sits on a river, with a historic old town and as a national capital, at about 50.1°N, 14.4°E. Place it on the map before you recall the country. Anchor Prague to Czechia first, then to Charles Bridge.
-
-Type: recall
-Q: Where is Bratislava, and what is it best known for?
-A: Slovakia. A small capital on the Danube beside Austria.
-Choices: France. France's oldest city and a major Mediterranean port. ; Germany. Oktoberfest, beer halls and the Bavarian Alps.
-Why: Bratislava sits on a river, with a historic old town and as a national capital, at about 48.15°N, 17.1°E. Place it on the map before you recall the country. Anchor Bratislava to Slovakia first, then to what it is known for.
-
-Type: recall
-Q: Where is Budapest, and what is it best known for?
-A: Hungary. Thermal baths and the Danube-split twin cities.
-Choices: Ireland. Ireland's second city and food capital. ; United Kingdom. The Beatles and a famous waterfront.
-Why: Budapest sits on a river, with a historic old town and as a national capital, at about 47.5°N, 19.05°E. Place it on the map before you recall the country. Anchor Budapest to Hungary first, then to Hungarian Parliament Building.
+Type: short
+Q: In which city did the Second World War begin, and where did Solidarity start forty years later?
+A: Gdańsk (Danzig).
+Also: Gdańsk ; Gdansk ; Danzig
+Why: Germany attacked there on 1 September 1939; Solidarity was born in its shipyard in 1980.
 
 Type: short
-Q: Which city is known for this: rebuilt after World War II, a lively capital on the Vistula?
-A: Warsaw, Poland.
-Also: Warsaw
-Choices: Sarajevo, Bosnia and Herzegovina. ; Dublin, Ireland.
-Why: Warsaw sits on a river and as a national capital, at about 52.2°N, 21°E. Place it on the map before you recall the country. Anchor Warsaw to Poland first, then to Palace of Culture and Science.
+Q: In which city did Gregor Mendel do the pea experiments that founded genetics?
+A: Brno.
+Why: Mendel was a monk at the Augustinian abbey in Brno.
+
+Type: recall
+Q: Why is Bratislava's location unusual among European capitals?
+A: It sits on the Danube right at the borders of Austria and Hungary, only about 55 km from Vienna, so two capitals are very close together.
+Why: It was also the coronation city of Hungary's kings during Ottoman rule.
 
 Type: short
-Q: Which city is known for this: a Gothic old town, Wawel Castle and a huge market square?
-A: Kraków, Poland.
-Also: Kraków
-Choices: Chișinău, Moldova. ; Belfast, United Kingdom.
-Why: Kraków sits on a river and with a historic old town, at about 50.05°N, 19.9°E. Place it on the map before you recall the country. Not Poland's capital, which is Warsaw.
+Q: Which city was nicknamed the Jerusalem of the North for its Jewish learning?
+A: Vilnius.
+Why: It was a major centre of Jewish culture before the Holocaust.
 
 Type: short
-Q: Which city is known for this: the Charles Bridge and a castle on the Vltava?
-A: Prague, Czechia.
-Also: Prague
-Choices: Moscow, Russia. ; Switzerland. Chapel Bridge and Lake Lucerne.
-Why: Prague sits on a river, with a historic old town and as a national capital, at about 50.1°N, 14.4°E. Place it on the map before you recall the country. Anchor Prague to Czechia first, then to Charles Bridge.
-
-Type: short
-Q: Which city is known for this: moravia's capital, with functionalist architecture?
-A: Brno, Czechia.
-Also: Brno
-Choices: Reykjavík, Iceland. ; Cork, Ireland.
-Why: Brno sits with a historic old town, at about 49.2°N, 16.6°E. Place it on the map before you recall the country. Anchor Brno to Czechia first, then to what it is known for.
+Q: Which city was the joint capital of Austria-Hungary alongside Vienna?
+A: Budapest.
+Why: The empire had two capitals after the compromise of 1867.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Vilnius, Warsaw, Kraków, Gdańsk).
-Model: Where is Vilnius, and what is it best known for? Lithuania. A baroque old town and the capital of Lithuania. Where is Warsaw, and what is it best known for? Poland. Rebuilt after World War II, a lively capital on the Vistula. Where is Kraków, and what is it best known for? Poland. A Gothic old town, Wawel Castle and a huge market square.
-
-Type: explain
-Q: Compare Vilnius and Warsaw. What is each one, and what is the key difference between them?
-Model: Where is Vilnius, and what is it best known for? Lithuania. A baroque old town and the capital of Lithuania. Where is Warsaw, and what is it best known for? Poland. Rebuilt after World War II, a lively capital on the Vistula.
-
-Type: explain
-Q: Compare Kraków and Gdańsk. What is each one, and what is the key difference between them?
-Model: Where is Kraków, and what is it best known for? Poland. A Gothic old town, Wawel Castle and a huge market square. Where is Gdańsk, and what is it best known for? Poland. The Solidarity movement's birthplace on the Baltic.
+Q: In two to four sentences of your own, explain how the cities of central Europe reflect the region's 20th-century history.
+Model: Gdańsk saw the first shots of the Second World War and later the birth of Solidarity. Warsaw was destroyed and rebuilt, while Prague survived intact. These cities moved between empires and regimes, and helped end communism in 1989.

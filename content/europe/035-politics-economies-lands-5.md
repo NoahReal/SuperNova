@@ -1,6 +1,6 @@
 ---
 id: politics-economies-lands-5
-title: Mediterranean migration, Berlin as capital and Norway's oil fund
+title: Europe's open questions
 unit: politics-economies-lands
 visuals: cmap:Mediterranean migration ; Berlin as capital ; Norway's oil fund ; Cyprus division ; Northern Ireland (deep dive) ; Iceland geology | map:Tunisia ; Ireland ; Iceland ; Norway ; Cyprus ; Libya ; Italy | links
 builds_on: politics-economies-lands-4
@@ -10,99 +10,61 @@ builds_on: politics-economies-lands-4
 
 In this lesson: Mediterranean migration, Berlin as capital, Norway's oil fund, Cyprus division, Northern Ireland (deep dive) and Iceland geology.
 
+Some European stories are finished; these ones are still running. Migration, divided islands, oil money and volcanoes will all be in the news this year. Understanding their background lets you follow the next headline instead of starting from scratch.
+
 ## The basic idea
 
-Why is the central Mediterranean a migration route? Short sea distance from Libya and Tunisia to Italy, with conflict and poverty driving people.
+Migration across the Mediterranean is the most contested. People from Africa and the Middle East, fleeing war or poverty, cross by boat to Italy, Greece, Spain and Malta; thousands have died at sea. In 2015 over a million people arrived, many fleeing Syria's war. The rules say asylum is usually handled by the first EU country a person reaches, which puts heavy pressure on the southern countries and fuels arguments over sharing responsibility.
 
-Why did Berlin become the capital again in 1990? Reunification restored it as capital after Cold War division.
-
-How does Norway use its oil wealth? A sovereign wealth fund invests abroad and spends only about 3% a year.
-
-Why is Cyprus divided? A 1974 Turkish invasion after a Greek-backed coup split the island, with a UN buffer zone.
-
-What was the Good Friday Agreement? A 1998 peace deal ending The Troubles with power-sharing between unionists and nationalists.
-
-Why is Iceland geologically active? It sits on the Mid-Atlantic Ridge where plates pull apart, with volcanoes and geothermal energy.
+Two islands remain divided. Cyprus has been split since 1974 between the Greek Cypriot south and a Turkish Cypriot north recognised only by Turkey, with a UN buffer zone through Nicosia. Northern Ireland has had peace since 1998, but Brexit reopened the question of its border, settled for now by trade checks in the Irish Sea.
 
 ## How it works
 
-Mediterranean migration: Smuggling networks exploit instability.
+Norway shows what to do with sudden wealth. Since it set up the fund in 1990, it has put its oil and gas revenues into a sovereign wealth fund, now the largest in the world, worth well over a trillion US dollars. The government may spend only a small share each year, so the oil money will benefit future generations long after the oil runs out.
 
-Berlin as capital: The Bundestag moved there in 1999.
+Berlin shows how a capital can be rebuilt as a symbol. After reunification, the Bundestag returned to the restored Reichstag building in 1999, its new glass dome open to visitors as a sign of transparent democracy.
 
-Norway's oil fund: It shields the economy from oil swings.
-
-Cyprus division: Ethnic tension fed partition.
-
-Northern Ireland (deep dive): Compromise on identity and governance.
-
-Iceland geology: Heat from magma supplies power.
+Iceland shows the earth itself is unfinished. It sits on the Mid-Atlantic Ridge and a volcanic hotspot, so eruptions are frequent; since 2021 a series of eruptions on the Reykjanes Peninsula has threatened the town of Grindavík. The same heat gives Iceland almost all its electricity and home heating from renewable geothermal and hydro power.
 
 ## Watch out for
 
-Mediterranean migration: Deaths at sea and disputes over responsibility continue.
-
-Berlin as capital: Bonn kept some ministries.
-
-Norway's oil fund: Political pressure to spend more is constant.
-
-Cyprus division: The north is recognized only by Turkey.
-
-Northern Ireland (deep dive): Brexit reopened border tensions.
-
-Iceland geology: Eruptions can disrupt air travel.
+Norway's fund invests abroad, not in Norway, to avoid overheating its own economy. Cyprus is an EU member as a whole, but EU law is suspended in the north. The Reichstag is the building; the Bundestag is the parliament that meets in it.
 
 ## Questions
 
 Type: recall
-Q: Why is the central Mediterranean a migration route?
-A: Short sea distance from Libya and Tunisia to Italy, with conflict and poverty driving people.
-Choices: Reunification restored it as capital after Cold War division. ; The group of EU countries that use the euro, with monetary policy set by the ECB.
-Why: Smuggling networks exploit instability. Deaths at sea and disputes over responsibility continue.
+Q: Why does Norway put its oil revenues into a fund and spend only a small share each year?
+A: So the wealth lasts after the oil runs out and benefits future generations, and to avoid overheating Norway's economy with a flood of money.
+Why: The fund is now the largest sovereign wealth fund in the world.
 
 Type: recall
-Q: Why did Berlin become the capital again in 1990?
-A: Reunification restored it as capital after Cold War division.
-Choices: A 1998 peace deal ending The Troubles with power-sharing between unionists and nationalists. ; High taxes funding universal welfare, with flexible labor markets and strong unions.
-Why: The Bundestag moved there in 1999. Bonn kept some ministries.
+Q: Why do Italy and Greece feel EU asylum rules are unfair to them?
+A: The rules usually make the first EU country a migrant reaches responsible for the asylum claim, and most Mediterranean arrivals land in southern countries like Italy and Greece.
+Why: That is why sharing responsibility is a constant EU argument.
 
-Type: recall
-Q: How does Norway use its oil wealth?
-A: A sovereign wealth fund invests abroad and spends only about 3% a year.
-Choices: It links Swiss industry to the North Sea via Germany and Rotterdam, carrying heavy cargo. ; Romance, Germanic and Slavic, with Uralic (Finnish, Hungarian) and Basque as outliers.
-Why: It shields the economy from oil swings. Political pressure to spend more is constant.
+Type: short
+Q: Where were trade checks placed after Brexit to keep the land border in Ireland open?
+A: Between Great Britain and Northern Ireland, at ports on the Irish Sea.
+Also: the Irish Sea ; Irish Sea ports
+Why: Keeping the land border open protects the Good Friday Agreement.
 
-Type: recall
-Q: Why is Cyprus divided?
-A: A 1974 Turkish invasion after a Greek-backed coup split the island, with a UN buffer zone.
-Choices: High taxes funding universal welfare, with flexible labor markets and strong unions. ; Its population lives mostly west of the Urals but it spans to the Pacific.
-Why: Ethnic tension fed partition. The north is recognized only by Turkey.
+Type: short
+Q: What divides the capital of Cyprus, Nicosia?
+A: A UN-patrolled buffer zone between the Greek Cypriot south and the Turkish Cypriot north.
+Also: a UN buffer zone ; the Green Line
+Why: The island has been divided since 1974.
 
-Type: recall
-Q: What was the Good Friday Agreement?
-A: A 1998 peace deal ending The Troubles with power-sharing between unionists and nationalists.
-Choices: Small and medium family firms, often global leaders in niche manufacturing. ; A sovereign wealth fund invests abroad and spends only about 3% a year.
-Why: Compromise on identity and governance. Brexit reopened border tensions.
-
-Type: recall
-Q: Why is Iceland geologically active?
-A: It sits on the Mid-Atlantic Ridge where plates pull apart, with volcanoes and geothermal energy.
-Choices: Its population lives mostly west of the Urals but it spans to the Pacific. ; It flows through ten countries, more than any river, from Germany to the Black Sea.
-Why: Heat from magma supplies power. Eruptions can disrupt air travel.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mediterranean migration, Berlin as capital, Norway's oil fund, Cyprus division).
-Model: Why is the central Mediterranean a migration route? Short sea distance from Libya and Tunisia to Italy, with conflict and poverty driving people. Why did Berlin become the capital again in 1990? Reunification restored it as capital after Cold War division. How does Norway use its oil wealth? A sovereign wealth fund invests abroad and spends only about 3% a year.
-
-Type: explain
-Q: Compare Mediterranean migration and Berlin as capital. What is each one, and what is the key difference between them?
-Model: Why is the central Mediterranean a migration route? Short sea distance from Libya and Tunisia to Italy, with conflict and poverty driving people. Why did Berlin become the capital again in 1990? Reunification restored it as capital after Cold War division.
-
-Type: explain
-Q: Compare Norway's oil fund and Cyprus division. What is each one, and what is the key difference between them?
-Model: How does Norway use its oil wealth? A sovereign wealth fund invests abroad and spends only about 3% a year. Why is Cyprus divided? A 1974 Turkish invasion after a Greek-backed coup split the island, with a UN buffer zone.
+Type: short
+Q: Where does Iceland get almost all its electricity and heating?
+A: From renewable geothermal and hydroelectric power.
+Also: geothermal ; geothermal and hydro
+Why: Its volcanic geology gives it abundant underground heat.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Cyprus division ; Berlin as capital ; Northern Ireland (deep dive)
-Why: Cyprus division: 1974. Berlin as capital: 1990. Northern Ireland (deep dive): 1998.
+Q: Put these in order, earliest first.
+Items: Cyprus is divided ; Norway starts its oil fund ; The Bundestag returns to the Reichstag in Berlin ; Over a million migrants reach Europe in one year
+Why: 1974, 1990, 1999, 2015.
+
+Type: explain
+Q: In two to four sentences of your own, explain why migration across the Mediterranean is such a difficult issue for the EU.
+Model: Many people fleeing war and poverty reach Europe by sea, mostly landing in southern countries like Italy and Greece. EU rules make those first countries responsible for asylum claims, which strains them. Northern and eastern countries disagree about how to share the burden, so the issue keeps dividing the EU.

@@ -1,6 +1,6 @@
 ---
 id: europe-13
-title: Ankara, Moscow and Saint Petersburg
+title: Cities of Europe's eastern edge
 unit: europe
 visuals: cmap:Ankara ; Moscow ; Saint Petersburg ; Kyiv ; Lviv ; Minsk ; Chișinău ; Monaco | map:Ukraine ; Moldova ; Belarus ; Russia ; Monaco ; Italy | links
 builds_on: europe-12
@@ -11,141 +11,57 @@ photo_from: international-cities/europe-13
 
 In this lesson: Ankara, Moscow, Saint Petersburg, Kyiv, Lviv, Minsk, Chișinău, Monaco and Pisa.
 
+The cities of Europe's east are capitals of the countries at the centre of today's biggest conflict. Knowing which city leads which country, and how each was shaped by empires, makes the daily news from the region much easier to follow.
+
 ## The basic idea
 
-Ankara, Turkey.: Atatürk's mausoleum and the republic's capital.
+Russia has two great cities. Moscow, with the Kremlin and Red Square, is the capital and the centre of power. Saint Petersburg, built by Peter the Great in 1703, was the capital until 1918 and is Russia's window on Europe.
 
-Where is Moscow, and what is it best known for? Russia. The Kremlin, Red Square and St. Basil's.
+Ukraine's two most important cities face different directions. Kyiv, the capital on the Dnipro, was the centre of medieval Kyivan Rus' and is the seat of the government that has resisted Russia's invasion since 2022. Lviv, in the far west near Poland, was part of Poland and of Austria-Hungary for centuries; its Central European old town is a World Heritage site, and it became a refuge for people fleeing the war in the east.
 
-Where is Saint Petersburg, and what is it best known for? Russia. Peter the Great's canal-laced capital and the Hermitage.
-
-Where is Kyiv, and what is it best known for? Ukraine. Golden-domed monasteries on the Dnieper.
-
-Where is Lviv, and what is it best known for? Ukraine. A cobbled old town of cafés in western Ukraine.
-
-Where is Minsk, and what is it best known for? Belarus. A broad Soviet-planned capital.
-
-Where is Chișinău, and what is it best known for? Moldova. The Moldovan capital in wine country.
-
-Where is Monaco, and what is it best known for? Monaco. A tiny city-state famous for a Grand Prix and a casino.
-
-Where is Pisa, and what is it best known for? Italy. The Leaning Tower in the Piazza dei Miracoli.
+Belarus and Moldova sit on either side. Minsk, Belarus's capital, was almost completely destroyed in the Second World War and rebuilt in Soviet style. Chișinău is the capital of Moldova, one of Europe's poorest countries, now an EU candidate.
 
 ## How it works
 
-Ankara: Ankara sits on open plains and as a national capital, at about 39.9°N, 32.85°E. Place it on the map before you recall the country.
+Ankara is the capital of Turkey, chosen in 1923 by Atatürk, the founder of the modern republic, partly because it lay in the heart of Anatolia, far from the old imperial capital Istanbul and safe from naval attack.
 
-Moscow: Moscow sits on a river, with a big skyline, with a historic old town and as a national capital, at about 55.75°N, 37.6°E. Place it on the map before you recall the country.
+Two smaller cities round out the lesson. Monaco is a city-state on the French Riviera, the world's second-smallest country. Pisa, in Tuscany, was once a powerful sea republic; its famous leaning tower began to tilt during construction in the 1170s, and Galileo was born in the city in 1564.
 
-Saint Petersburg: Saint Petersburg sits on a river, on a coast and with a historic old town, at about 59.9°N, 30.3°E. Place it on the map before you recall the country.
-
-Kyiv: Kyiv sits on a river, with a historic old town and as a national capital, at about 50.45°N, 30.5°E. Place it on the map before you recall the country.
-
-Lviv: Lviv sits with a historic old town, at about 49.8°N, 24°E. Place it on the map before you recall the country.
-
-Minsk: Minsk sits on open plains and as a national capital, at about 53.9°N, 27.55°E. Place it on the map before you recall the country.
-
-Chișinău: Chișinău sits on open plains and as a national capital, at about 47°N, 28.85°E. Place it on the map before you recall the country.
-
-Monaco: Monaco sits on a coast, with a big skyline and as a national capital, at about 43.7°N, 7.4°E. Place it on the map before you recall the country.
-
-Pisa: Pisa sits with a historic old town and on a river, at about 43.7°N, 10.4°E. Place it on the map before you recall the country.
+The useful habit for the east: always ask which empire a city belonged to. Lviv's Austrian past, Minsk's Soviet rebuilding and Ankara's republican founding explain each one's character.
 
 ## Watch out for
 
-Ankara: Anchor Ankara to Turkey first, then to what it is known for.
-
-Moscow: Anchor Moscow to Russia first, then to Saint Basil's Cathedral.
-
-Saint Petersburg: Anchor Saint Petersburg to Russia first, then to Hermitage Museum.
-
-Kyiv: Anchor Kyiv to Ukraine first, then to Saint Sophia Cathedral.
-
-Lviv: Anchor Lviv to Ukraine first, then to what it is known for.
-
-Minsk: Anchor Minsk to Belarus first, then to what it is known for.
-
-Chișinău: Anchor Chișinău to Moldova first, then to what it is known for.
-
-Monaco: Anchor Monaco to Monaco first, then to what it is known for.
-
-Pisa: Anchor Pisa to Italy first, then to Leaning Tower of Pisa.
+Ankara, not Istanbul, is Turkey's capital. Lviv was called Lemberg in German and Lwów in Polish. Kyiv is the capital of Ukraine; Minsk is the capital of Belarus.
 
 ## Questions
 
-Type: short
-Q: Which city is known for this: atatürk's mausoleum and the republic's capital?
-A: Ankara, Turkey.
-Also: Ankara
-Choices: Athens, Greece. ; Italy. Fashion, finance and the Duomo.
-Why: Ankara sits on open plains and as a national capital, at about 39.9°N, 32.85°E. Place it on the map before you recall the country. Anchor Ankara to Turkey first, then to what it is known for.
+Type: recall
+Q: Why did Atatürk move Turkey's capital to Ankara in 1923?
+A: To make a clean break with the Ottoman past in Istanbul and to place the capital in the heart of Anatolia, far from the sea and safe from naval attack.
+Why: Ankara symbolised the new republic.
 
 Type: recall
-Q: Where is Moscow, and what is it best known for?
-A: Russia. The Kremlin, Red Square and St. Basil's.
-Choices: Italy. Romeo and Juliet's setting and an ancient arena. ; Greece. A seaside city with a White Tower.
-Why: Moscow sits on a river, with a big skyline, with a historic old town and as a national capital, at about 55.75°N, 37.6°E. Place it on the map before you recall the country. Anchor Moscow to Russia first, then to Saint Basil's Cathedral.
+Q: Why does Lviv look so different from Kyiv?
+A: Lviv, in western Ukraine, was part of Poland and Austria-Hungary for centuries, so its old town looks central European, while Kyiv grew under Kyivan Rus' and the Russian Empire.
+Why: The city was called Lwów and Lemberg in earlier times.
 
 Type: short
-Q: Where is Kyiv, and what is it best known for?
-A: Ukraine. Golden-domed monasteries on the Dnieper.
-Choices: Liverpool, United Kingdom. ; Bologna, Italy.
-Why: Kyiv sits on a river, with a historic old town and as a national capital, at about 50.45°N, 30.5°E. Place it on the map before you recall the country. Anchor Kyiv to Ukraine first, then to Saint Sophia Cathedral.
+Q: Which capital was almost completely destroyed in the Second World War and rebuilt in Soviet style?
+A: Minsk.
+Why: Belarus suffered some of the war's heaviest losses.
 
 Type: short
-Q: Where is Minsk, and what is it best known for?
-A: Belarus. A broad Soviet-planned capital.
-Choices: Glasgow, United Kingdom. ; Lisbon, Portugal.
-Why: Minsk sits on open plains and as a national capital, at about 53.9°N, 27.55°E. Place it on the map before you recall the country. Anchor Minsk to Belarus first, then to what it is known for.
-
-Type: recall
-Q: Where is Chișinău, and what is it best known for?
-A: Moldova. The Moldovan capital in wine country.
-Choices: Netherlands. Europe's largest port and modern architecture. ; France. The pink city and centre of European aerospace.
-Why: Chișinău sits on open plains and as a national capital, at about 47°N, 28.85°E. Place it on the map before you recall the country. Anchor Chișinău to Moldova first, then to what it is known for.
-
-Type: recall
-Q: Where is Pisa, and what is it best known for?
-A: Italy. The Leaning Tower in the Piazza dei Miracoli.
-Choices: France. Seat of the European Parliament on the German border. ; Malta. A tiny fortified capital built by the Knights.
-Why: Pisa sits with a historic old town and on a river, at about 43.7°N, 10.4°E. Place it on the map before you recall the country. Anchor Pisa to Italy first, then to Leaning Tower of Pisa.
+Q: Which scientist was born in Pisa in 1564?
+A: Galileo Galilei.
+Also: Galileo
+Why: Legend says he dropped weights from the Leaning Tower.
 
 Type: short
-Q: Which city is known for this: peter the Great's canal-laced capital and the Hermitage?
-A: Saint Petersburg, Russia.
-Also: Saint Petersburg
-Choices: Paris, France. ; London, United Kingdom.
-Why: Saint Petersburg sits on a river, on a coast and with a historic old town, at about 59.9°N, 30.3°E. Place it on the map before you recall the country. Anchor Saint Petersburg to Russia first, then to Hermitage Museum.
-
-Type: short
-Q: Which city is known for this: golden-domed monasteries on the Dnieper?
-A: Kyiv, Ukraine.
-Also: Kyiv
-Choices: Bruges, Belgium. ; Palma, Spain.
-Why: Kyiv sits on a river, with a historic old town and as a national capital, at about 50.45°N, 30.5°E. Place it on the map before you recall the country. Anchor Kyiv to Ukraine first, then to Saint Sophia Cathedral.
-
-Type: short
-Q: Which city is known for this: a broad Soviet-planned capital?
-A: Minsk, Belarus.
-Also: Minsk
-Choices: Paris, France. ; Marseille, France.
-Why: Minsk sits on open plains and as a national capital, at about 53.9°N, 27.55°E. Place it on the map before you recall the country. Anchor Minsk to Belarus first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: a tiny city-state famous for a Grand Prix and a casino?
-A: Monaco, Monaco.
-Also: Monaco
-Choices: Riga, Latvia. ; Brno, Czechia.
-Why: Monaco sits on a coast, with a big skyline and as a national capital, at about 43.7°N, 7.4°E. Place it on the map before you recall the country. Anchor Monaco to Monaco first, then to what it is known for.
+Q: What is the capital of Moldova?
+A: Chișinău.
+Also: Chisinau
+Why: Moldova lies between Romania and Ukraine.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ankara, Moscow, Saint Petersburg, Kyiv).
-Model: Ankara, Turkey.: Atatürk's mausoleum and the republic's capital. Where is Moscow, and what is it best known for? Russia. The Kremlin, Red Square and St. Basil's. Where is Saint Petersburg, and what is it best known for? Russia. Peter the Great's canal-laced capital and the Hermitage.
-
-Type: explain
-Q: Compare Ankara and Moscow. What is each one, and what is the key difference between them?
-Model: Ankara, Turkey.: Atatürk's mausoleum and the republic's capital. Where is Moscow, and what is it best known for? Russia. The Kremlin, Red Square and St. Basil's.
-
-Type: explain
-Q: Compare Saint Petersburg and Kyiv. What is each one, and what is the key difference between them?
-Model: Where is Saint Petersburg, and what is it best known for? Russia. Peter the Great's canal-laced capital and the Hermitage. Where is Kyiv, and what is it best known for? Ukraine. Golden-domed monasteries on the Dnieper.
+Q: In two to four sentences of your own, explain how asking which empire a city belonged to helps you understand it.
+Model: Cities in eastern Europe were ruled by different empires, and each left its mark. Lviv's Austrian and Polish past gives it a central European look, while Minsk was rebuilt in Soviet style after the war. Knowing the empire explains a city's architecture, language and politics.

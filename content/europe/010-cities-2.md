@@ -1,6 +1,6 @@
 ---
 id: cities-2
-title: Prague, Budapest and Warsaw
+title: Capitals that survived: destruction, rebuilding and rivers
 unit: cities
 visuals: photo:Prague | map:Poland | links
 builds_on: cities-1
@@ -10,76 +10,62 @@ builds_on: cities-1
 
 In this lesson: Prague, Budapest, Warsaw, Lisbon, Athens, Dublin, Edinburgh and Copenhagen.
 
+Each of these capitals carries a scar or a lucky escape. One was flattened and rebuilt brick by brick, one was shaken apart by an earthquake, one was spared by war almost untouched. Their stories explain what visitors see today, and why some old towns look older than others.
+
 ## The basic idea
 
-Prague: Fairy-tale "City of a Hundred Spires.".
+Warsaw is the most dramatic. After the Warsaw Uprising of 1944, German forces deliberately destroyed most of the city. After the war Poles rebuilt the Old Town using old paintings and drawings, so faithfully that it is now a UNESCO World Heritage site.
 
-Budapest: Capital split by the Danube into Buda and Pest.
+Prague had the opposite luck. It came through the Second World War with little damage, so its castle, its Charles Bridge over the Vltava and its old squares are genuinely centuries old.
 
-Warsaw: Poland's capital, rebuilt after its destruction in WWII.
+Lisbon was struck by a huge earthquake, tsunami and fire in 1755 that killed tens of thousands. The city was rebuilt with straight, planned streets in the Baixa district, an early example of earthquake-aware town planning.
 
-Lisbon: Hilly Atlantic capital with trams and pastel de nata.
+## How it works
 
-## More to know
+Rivers and rock shaped the others. Budapest is really two cities: hilly Buda and flat Pest, facing each other across the Danube, joined with Óbuda into one city in 1873. Dublin grew where the Liffey meets the Irish Sea; the Vikings founded a trading town there in the 800s. Copenhagen, whose name means merchants' harbour, controls the narrow Øresund strait; since 2000 a bridge and tunnel link it to Malmö in Sweden.
 
-Athens: Ancient city of the Acropolis and Parthenon.
+Athens and Edinburgh are built around rocks. In Athens, the Acropolis, with the Parthenon on top, rises over the city where democracy was first practised around 500 BC. Edinburgh's castle stands on the plug of an extinct volcano, and the city became the capital of a devolved Scotland again when its parliament reopened in 1999.
 
-Dublin: Irish capital, home of Guinness and many tech companies.
+The lesson runs through all of them: what a city looks like now depends on what it survived. A medieval-looking street may be 700 years old, as in Prague, or 70, as in Warsaw.
 
-Edinburgh: Scotland's capital with its castle and summer festival.
+## Watch out for
 
-Copenhagen: Bike-friendly Danish capital with the Little Mermaid statue.
+Budapest's two halves are Buda on the hills (west bank) and Pest on the plain (east bank). Edinburgh is Scotland's capital, but Glasgow is its largest city. Athens' Acropolis is the hill; the Parthenon is the temple on top of it.
 
 ## Questions
 
-Type: short
-Q: Fairy-tale "City of a Hundred Spires." Which city is this?
-A: Prague
-Choices: Venice ; Seville
+Type: recall
+Q: Warsaw's Old Town looks medieval but is a World Heritage site partly because it is not. Why?
+A: The city was deliberately destroyed in 1944, and after the war Poles rebuilt the Old Town faithfully from old paintings and plans.
+Why: UNESCO listed it as an outstanding example of reconstruction.
 
 Type: short
-Q: Capital split by the Danube into Buda and Pest. Which city is this?
-A: Budapest
-Choices: Oslo ; The Hague
+Q: Which two cities on opposite banks of the Danube joined in 1873 to form one capital?
+A: Buda and Pest, forming Budapest.
+Also: Buda and Pest ; Budapest
+Why: Óbuda joined them too.
 
 Type: short
-Q: Poland's capital, rebuilt after its destruction in WWII. Which city is this?
-A: Warsaw
-Choices: Vilnius ; Lyon
+Q: What disaster struck Lisbon in 1755?
+A: A huge earthquake, followed by a tsunami and fires.
+Also: an earthquake ; earthquake
+Why: The rebuilt Baixa district has the straight streets of a planned city.
 
 Type: short
-Q: Hilly Atlantic capital with trams and pastel de nata. Which city is this?
-A: Lisbon
-Choices: Brussels ; Munich
+Q: Which capital's old centre survived the Second World War largely undamaged, so its bridges and squares are truly centuries old?
+A: Prague.
+Why: Prague escaped the heavy bombing that destroyed much of central Europe.
 
 Type: short
-Q: Ancient city of the Acropolis and Parthenon. Which city is this?
-A: Athens
-Choices: Liverpool ; Naples
+Q: Which city controls the Øresund strait and is linked by bridge to Malmö in Sweden?
+A: Copenhagen.
+Why: The Øresund Bridge and tunnel opened in 2000.
 
-Type: short
-Q: Irish capital, home of Guinness and many tech companies. Which city is this?
-A: Dublin
-Choices: Frankfurt ; Warsaw
-
-Type: short
-Q: Scotland's capital with its castle and summer festival. Which city is this?
-A: Edinburgh
-Choices: Vilnius ; Paris
-
-Type: short
-Q: Bike-friendly Danish capital with the Little Mermaid statue. Which city is this?
-A: Copenhagen
-Choices: Florence ; Marseille
+Type: order
+Q: Put these in order, earliest first.
+Items: Athenians begin practising democracy ; Vikings found a trading town at Dublin ; An earthquake destroys much of Lisbon ; Buda and Pest unite
+Why: About 500 BC, the 800s, 1755, 1873.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Prague, Budapest, Warsaw, Lisbon).
-Model: Prague: Fairy-tale "City of a Hundred Spires.". Budapest: Capital split by the Danube into Buda and Pest. Warsaw: Poland's capital, rebuilt after its destruction in WWII.
-
-Type: explain
-Q: Compare Prague and Budapest. What is each one, and what is the key difference between them?
-Model: Prague: Fairy-tale "City of a Hundred Spires.". Budapest: Capital split by the Danube into Buda and Pest.
-
-Type: explain
-Q: Compare Warsaw and Lisbon. What is each one, and what is the key difference between them?
-Model: Warsaw: Poland's capital, rebuilt after its destruction in WWII. Lisbon: Hilly Atlantic capital with trams and pastel de nata.
+Q: In two to four sentences of your own, explain how a city's history of disaster or survival shapes what you see there today.
+Model: Cities like Prague escaped war damage, so their old buildings are original. Others, like Warsaw and Lisbon, were destroyed and rebuilt, sometimes as faithful copies and sometimes with new planned streets. So the age and layout of a city's centre is a record of what it survived.

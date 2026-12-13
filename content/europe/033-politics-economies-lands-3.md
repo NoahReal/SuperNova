@@ -1,6 +1,6 @@
 ---
 id: politics-economies-lands-3
-title: Russia Europe, Danube (deep dive) and Scandinavian geography
+title: Divides inside Europe: north and south, languages and debt
 unit: politics-economies-lands
 visuals: cmap:Russia Europe ; Danube (deep dive) ; Scandinavian geography ; Italy's north-south gap ; European languages ; Catalonia (deep dive) ; Venice and flooding ; Greece debt crisis | map:Germany ; Denmark ; Russia ; Norway ; Greece ; Italy | links
 builds_on: politics-economies-lands-2
@@ -10,118 +10,62 @@ builds_on: politics-economies-lands-2
 
 In this lesson: Russia Europe, Danube (deep dive), Scandinavian geography, Italy's north-south gap, European languages, Catalonia (deep dive), Venice and flooding and Greece debt crisis.
 
+Europe looks like a single bloc from far away, but it is full of divides: rich north and poorer south, dozens of languages, regions that want to leave. Knowing these divides helps you understand almost every European argument, from budgets to referendums.
+
 ## The basic idea
 
-Why is Russia treated as European and Asian? Its population lives mostly west of the Urals but it spans to the Pacific.
+Language is the first divide. Most Europeans speak languages from three big branches of the Indo-European family: Romance (Spanish, French, Italian, Portuguese, Romanian), Germanic (German, English, Dutch, the Scandinavian languages) and Slavic (Russian, Polish, Ukrainian, Czech, Serbian and others). A few stand apart: Greek, Albanian, Basque, and the Uralic languages Finnish, Estonian and Hungarian. The EU has 24 official languages.
 
-Why is the Danube special? It flows through ten countries, more than any river, from Germany to the Black Sea.
-
-How does Norway's coast differ from Denmark's? Norway has deep fjords and mountains; Denmark is flat and low.
-
-Why is northern Italy richer than the south? Industrial development, institutions and infrastructure differ historically.
-
-What are the main language families in Europe? Romance, Germanic and Slavic, with Uralic (Finnish, Hungarian) and Basque as outliers.
-
-Why is Catalonia seeking independence? Distinct language, culture and fiscal grievances fuel a movement; the 2017 referendum was ruled illegal.
-
-Why is Venice at risk? Built on lagoon islands, it sinks and faces rising seas, protected by the MOSE barrier.
-
-What caused the Greek debt crisis? Excess borrowing and hidden deficits exposed in 2009 led to bailouts with austerity.
+Wealth is the second. Italy shows it within one country: the industrial north around Milan and Turin is among Europe's richest regions, while the south, the Mezzogiorno, has much lower incomes and higher unemployment, a gap that has lasted since unification in 1861.
 
 ## How it works
 
-Russia Europe: The Urals mark the traditional boundary.
+Debt divided the eurozone after 2008. Greece had borrowed heavily and understated its deficit; when the global financial crisis hit, markets stopped lending. Between 2010 and 2018 it received three bailouts from the EU and IMF in return for harsh spending cuts, and its economy shrank by about a quarter. Northern countries like Germany saw lenders' risk; southern countries saw austerity imposed from outside. That argument still shapes EU budget debates.
 
-Danube (deep dive): The river links Central Europe to the sea.
+Catalonia shows a divide of identity and money together: a wealthy region that feels it pays more to Madrid than it gets back, with its own language, it pushed for independence in 2017.
 
-Scandinavian geography: Glaciers carved fjords.
-
-Italy's north-south gap: Northern cities developed manufacturing earlier.
-
-European languages: Latin, Germanic and Slavic roots diverged.
-
-Catalonia (deep dive): Regional identity and economy motivate it.
-
-Venice and flooding: Subsidence and sea level rise combine.
-
-Greece debt crisis: Euro membership removed devaluation.
+Geography adds its own divides. European Russia, west of the Urals, holds most of Russia's people. Scandinavia's mountains split Norway's Atlantic coast from Sweden's Baltic side. The Danube links central and eastern Europe. And Venice faces a physical threat: rising seas and sinking ground flood the city, now defended by the MOSE barriers.
 
 ## Watch out for
 
-Russia Europe: Political identity is contested.
-
-Danube (deep dive): Pollution and dams affect the river.
-
-Scandinavian geography: Terrain shapes where people live.
-
-Italy's north-south gap: Subsidies have not closed the gap.
-
-European languages: Basque is unrelated to its neighbors.
-
-Catalonia (deep dive): Spain's constitution forbids secession.
-
-Venice and flooding: Cruise tourism strains the city.
-
-Greece debt crisis: Output fell about a quarter.
+English is a Germanic language, though half its vocabulary comes from French and Latin. Hungarian and Finnish are distant relatives, not related to their neighbours' languages. Greece's crisis was about public debt, not mainly about its banks.
 
 ## Questions
 
-Type: recall
-Q: Why is Russia treated as European and Asian?
-A: Its population lives mostly west of the Urals but it spans to the Pacific.
-Choices: High income and consumption taxes with broad participation, including women in the workforce. ; Pipelines from Siberia gave cheap supply from the 1970s, and Germany leaned on it after phasing out nuclear.
-Why: The Urals mark the traditional boundary. Political identity is contested.
+Type: short
+Q: Which three big branches of languages do most Europeans speak?
+A: Romance, Germanic and Slavic.
+Also: Romance Germanic Slavic ; Germanic, Romance and Slavic
+Why: All three are branches of the Indo-European family.
 
 Type: recall
-Q: Why is the Danube special?
-A: It flows through ten countries, more than any river, from Germany to the Black Sea.
-Choices: Short sea distance from Libya and Tunisia to Italy, with conflict and poverty driving people. ; Pipelines from Siberia gave cheap supply from the 1970s, and Germany leaned on it after phasing out nuclear.
-Why: The river links Central Europe to the sea. Pollution and dams affect the river.
+Q: Why did the Greek debt crisis split opinion between northern and southern eurozone countries?
+A: Lenders in the north, like Germany, saw Greece's overspending as a risk to be corrected with strict conditions; many in the south saw harsh austerity being imposed from outside that deepened the recession.
+Why: Greece's economy shrank by about a quarter during the crisis.
+
+Type: short
+Q: What is Italy's Mezzogiorno?
+A: Its poorer south, with much lower incomes than the industrial north.
+Also: southern Italy ; the south
+Why: The north-south gap has lasted since unification.
+
+Type: short
+Q: Which three European languages belong to the Uralic family rather than the Indo-European one?
+A: Finnish, Estonian and Hungarian.
+Also: Finnish Estonian Hungarian ; Hungarian, Finnish and Estonian
+Why: They descend from a language spoken near the Ural Mountains.
 
 Type: recall
-Q: How does Norway's coast differ from Denmark's?
-A: Norway has deep fjords and mountains, Denmark is flat and low.
-Choices: Distinct language, culture and fiscal grievances fuel a movement, the 2017 referendum was ruled illegal. ; Deep water, Rhine access and large hinterland.
-Why: Glaciers carved fjords. Terrain shapes where people live.
+Q: Why did many Catalans support independence even though Catalonia is one of Spain's richest regions?
+A: Because of its distinct language and identity, and a feeling that it pays more in taxes to Madrid than it gets back.
+Why: Identity and money reinforced each other.
 
-Type: recall
-Q: Why is northern Italy richer than the south?
-A: Industrial development, institutions and infrastructure differ historically.
-Choices: Financial services, low taxes and EU institutions. ; Dikes and pumps drained polders, with about a quarter of the country below sea level.
-Why: Northern cities developed manufacturing earlier. Subsidies have not closed the gap.
-
-Type: recall
-Q: What are the main language families in Europe?
-A: Romance, Germanic and Slavic, with Uralic (Finnish, Hungarian) and Basque as outliers.
-Choices: A sovereign wealth fund invests abroad and spends only about 3% a year. ; They shape climate, water supply, tourism and transport corridors like the Gotthard tunnel.
-Why: Latin, Germanic and Slavic roots diverged. Basque is unrelated to its neighbors.
-
-Type: recall
-Q: Why is Catalonia seeking independence?
-A: Distinct language, culture and fiscal grievances fuel a movement, the 2017 referendum was ruled illegal.
-Choices: Its population lives mostly west of the Urals but it spans to the Pacific. ; A 1974 Turkish invasion after a Greek-backed coup split the island, with a UN buffer zone.
-Why: Regional identity and economy motivate it. Spain's constitution forbids secession.
-
-Type: recall
-Q: Why is Venice at risk?
-A: Built on lagoon islands, it sinks and faces rising seas, protected by the MOSE barrier.
-Choices: Small and medium family firms, often global leaders in niche manufacturing. ; EU subsidies to farmers, historically the largest share of the EU budget.
-Why: Subsidence and sea level rise combine. Cruise tourism strains the city.
-
-Type: recall
-Q: What caused the Greek debt crisis?
-A: Excess borrowing and hidden deficits exposed in 2009 led to bailouts with austerity.
-Choices: Distinct language, culture and fiscal grievances fuel a movement, the 2017 referendum was ruled illegal. ; Small and medium family firms, often global leaders in niche manufacturing.
-Why: Euro membership removed devaluation. Output fell about a quarter.
+Type: short
+Q: How many official languages does the European Union have?
+A: 24.
+Also: twenty-four
+Why: Documents are translated into all of them.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Russia Europe, Danube (deep dive), Scandinavian geography, Italy's north-south gap).
-Model: Why is Russia treated as European and Asian? Its population lives mostly west of the Urals but it spans to the Pacific. Why is the Danube special? It flows through ten countries, more than any river, from Germany to the Black Sea. How does Norway's coast differ from Denmark's? Norway has deep fjords and mountains, Denmark is flat and low.
-
-Type: explain
-Q: Compare Russia Europe and Danube (deep dive). What is each one, and what is the key difference between them?
-Model: Why is Russia treated as European and Asian? Its population lives mostly west of the Urals but it spans to the Pacific. Why is the Danube special? It flows through ten countries, more than any river, from Germany to the Black Sea.
-
-Type: explain
-Q: Compare Scandinavian geography and Italy's north-south gap. What is each one, and what is the key difference between them?
-Model: How does Norway's coast differ from Denmark's? Norway has deep fjords and mountains, Denmark is flat and low. Why is northern Italy richer than the south? Industrial development, institutions and infrastructure differ historically.
+Q: In two to four sentences of your own, explain one major divide within Europe and why it causes political arguments.
+Model: The north-south economic divide is one example. Richer northern countries like Germany worry about lending to indebted southern ones, while southern countries like Greece felt austerity was forced on them during the debt crisis. Because they share the euro, these differences turn into arguments over budgets, rules and bailouts.

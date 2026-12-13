@@ -1,6 +1,6 @@
 ---
 id: cities-7
-title: Tallinn, Riga and Vilnius
+title: Baltic capitals and the cities of European law
 unit: cities
 visuals: cmap:Tallinn ; Riga ; Vilnius ; Luxembourg City ; Strasbourg ; The Hague | map:Luxembourg | links
 builds_on: cities-6
@@ -10,62 +10,63 @@ builds_on: cities-6
 
 In this lesson: Tallinn, Riga, Vilnius, Luxembourg City, Strasbourg and The Hague.
 
+Six smaller cities, two big ideas. The three Baltic capitals are medieval trading towns that became capitals of free countries only in the 20th century. The other three are where Europe goes to court: the cities that host the courts and assemblies that hold governments to account.
+
 ## The basic idea
 
-Tallinn: Medieval Baltic old town.
+The Baltic capitals each have a distinct character. Tallinn, in Estonia, has one of the best-preserved medieval old towns in northern Europe, built by German merchants of the Hanseatic League. Riga, in Latvia, is the largest city in the Baltic states and is famous for its streets of Art Nouveau buildings from around 1900. Vilnius, in Lithuania, has a large baroque old town, a legacy of the union of Poland and Lithuania, once one of the biggest states in Europe.
 
-Riga: Largest Baltic city, known for Art Nouveau.
+All three were capitals of independent countries between the world wars, then Soviet cities, and capitals again from 1991.
 
-Vilnius: Lithuanian capital with a baroque old town.
+## How it works
 
-## More to know
+The legal cities each do a different job, and they are easy to mix up.
 
-Luxembourg City: Fortified capital and EU institution host.
+Strasbourg, on France's border with Germany, hosts the European Parliament's main plenary sessions. It also hosts the Council of Europe, a separate organisation of 46 countries, and its European Court of Human Rights, where people can take their own governments to court. Strasbourg was chosen partly as a symbol of reconciliation, having passed between France and Germany several times.
 
-Strasbourg: Seat of the European Parliament.
+Luxembourg City hosts the Court of Justice of the European Union, which rules on EU law, along with the European Investment Bank.
 
-The Hague: Seat of the Dutch government and international courts.
+The Hague, the Dutch seat of government, is the world's city of international justice. It hosts the International Court of Justice, the UN's court for disputes between countries, and the International Criminal Court, which tries individuals for genocide and war crimes.
+
+## Watch out for
+
+The Council of Europe is not part of the EU; it is a separate, larger body. The International Court of Justice judges countries; the International Criminal Court judges people. The Hague is not the Dutch capital; Amsterdam is.
 
 ## Questions
 
 Type: short
-Q: Medieval Baltic old town. Which city is this?
-A: Tallinn
-Choices: Manchester ; Hamburg
+Q: A citizen believes her government has violated her human rights and wants to take it to a European court. In which city will her case be heard?
+A: Strasbourg, at the European Court of Human Rights.
+Also: Strasbourg
+Why: The court belongs to the Council of Europe, not the EU.
 
 Type: short
-Q: Largest Baltic city, known for Art Nouveau. Which city is this?
-A: Riga
-Choices: Berlin ; Dublin
+Q: A war crimes suspect is put on trial before an international court. In which city?
+A: The Hague, at the International Criminal Court.
+Also: The Hague ; Hague
+Why: The ICC tries individuals; the ICJ, also in The Hague, judges disputes between countries.
 
 Type: short
-Q: Lithuanian capital with a baroque old town. Which city is this?
-A: Vilnius
-Choices: Nice ; Budapest
+Q: Which city hosts the Court of Justice of the European Union?
+A: Luxembourg City.
+Also: Luxembourg
+Why: It rules on how EU law should be interpreted.
 
 Type: short
-Q: Fortified capital and EU institution host. Which city is this?
-A: Luxembourg City
-Choices: Berlin ; Vienna
+Q: Which is the largest city in the Baltic states, known for its Art Nouveau streets?
+A: Riga.
+Why: Riga, Latvia's capital, has hundreds of Art Nouveau buildings.
+
+Type: recall
+Q: What is the difference between the International Court of Justice and the International Criminal Court?
+A: The ICJ settles disputes between countries; the ICC prosecutes individual people for crimes such as genocide and war crimes.
+Why: Both sit in The Hague, which makes them easy to mix up.
 
 Type: short
-Q: Seat of the European Parliament. Which city is this?
-A: Strasbourg
-Choices: Paris ; Zurich
-
-Type: short
-Q: Seat of the Dutch government and international courts. Which city is this?
-A: The Hague
-Choices: Rome ; Stockholm
+Q: Which Baltic capital's old town was built by German merchants of the Hanseatic League?
+A: Tallinn.
+Why: Tallinn was a Hanseatic trading town, called Reval in German.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Tallinn, Riga, Vilnius, Luxembourg City).
-Model: Tallinn: Medieval Baltic old town. Riga: Largest Baltic city, known for Art Nouveau. Vilnius: Lithuanian capital with a baroque old town.
-
-Type: explain
-Q: Compare Tallinn and Riga. What is each one, and what is the key difference between them?
-Model: Tallinn: Medieval Baltic old town. Riga: Largest Baltic city, known for Art Nouveau.
-
-Type: explain
-Q: Compare Vilnius and Luxembourg City. What is each one, and what is the key difference between them?
-Model: Vilnius: Lithuanian capital with a baroque old town. Luxembourg City: Fortified capital and EU institution host.
+Q: In two to four sentences of your own, explain why Europe spread its courts and assemblies across Strasbourg, Luxembourg and The Hague.
+Model: Each city hosts a different body with a different job: human rights in Strasbourg, EU law in Luxembourg, and international justice in The Hague. Some locations are symbolic, like Strasbourg on the French-German border. Spreading institutions also shares prestige and jobs among smaller countries.

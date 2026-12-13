@@ -1,6 +1,6 @@
 ---
 id: politics-economies-lands-2
-title: Iberian peninsula, Balkans (deep dive) and Poland and Baltics
+title: How geography shaped Europe's countries
 unit: politics-economies-lands
 visuals: cmap:Iberian peninsula ; Balkans (deep dive) ; Poland and Baltics ; Switzerland neutrality ; Dutch land reclamation ; Ireland's economy ; Brussels as capital ; UK nations | map:Switzerland ; Netherlands ; Portugal ; Ireland ; Poland ; France ; Spain | links
 builds_on: politics-economies-lands-1
@@ -10,122 +10,56 @@ builds_on: politics-economies-lands-1
 
 In this lesson: Iberian peninsula, Balkans (deep dive), Poland and Baltics, Switzerland neutrality, Dutch land reclamation, Ireland's economy, Brussels as capital and UK nations.
 
+Why is Switzerland neutral? Why has Poland been invaded so often? Why is Ireland, a small island, home to the European headquarters of tech giants? Each answer starts with geography. This lesson shows how land and position turn into politics and economics.
+
 ## The basic idea
 
-What do Spain and Portugal share? The Iberian Peninsula separated from France by the Pyrenees, with a Moorish heritage and colonial empires.
+Mountains and plains are destiny. Switzerland is surrounded by bigger powers but protected by the Alps, which made it costly to invade; neutrality, recognised internationally in 1815, let it stay out of both world wars. Poland and the Baltic states have the opposite geography: flat plains between Germany and Russia with no natural defences. Poland was partitioned out of existence from 1795 to 1918, and invaded from both sides in 1939. That history explains why these countries are among the strongest supporters of NATO today.
 
-Why is the Balkans called a powder keg? Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s.
-
-How did Poland and the Baltics change after 1989? They moved from communism to markets and joined NATO and the EU.
-
-Why is Switzerland neutral? Neutrality since 1815, backed by armed defense, mountains and consensus politics.
-
-How did the Netherlands reclaim land? Dikes and pumps drained polders, with about a quarter of the country below sea level.
-
-Why did Ireland grow so quickly? Low corporate taxes, English-speaking workers and EU access drew multinationals.
-
-Why is Brussels important? It hosts the European Commission, Council and NATO headquarters.
-
-What are the four nations of the UK? England, Scotland, Wales and Northern Ireland.
+Iberia's mountains made it a world apart, open to the Atlantic, which is why Spain and Portugal led the age of ocean exploration. The Balkans' rugged mountains kept communities in separate valleys, preserving many languages and religions side by side.
 
 ## How it works
 
-Iberian peninsula: Geography isolated them from Europe.
+Some countries changed their geography or used it cleverly. The Netherlands literally made land: about a quarter of the country lies below sea level, reclaimed from sea and lakes with dikes, pumps and windmills, and protected after the 1953 flood by the vast Delta Works.
 
-Balkans (deep dive): Borders did not match peoples.
+Ireland turned a small, peripheral island into one of Europe's richest countries per person by offering a low corporate tax rate, an English-speaking, educated workforce and access to the EU market. Google, Apple and Meta run their European headquarters from there.
 
-Poland and Baltics: Western integration offered security.
-
-Switzerland neutrality: Neutrality kept it out of world wars.
-
-Dutch land reclamation: Windmills and later engines pumped water out.
-
-Ireland's economy: Foreign firms boosted output.
-
-Brussels as capital: A small neutral country was a compromise site.
-
-UK nations: Each has distinct institutions, with devolved governments.
+Brussels became Europe's capital partly through compromise: Belgium was small, central, founding member and neither France nor Germany. The United Kingdom remains a union of four nations whose relationship, through devolution and debates over Scottish independence, is still being worked out.
 
 ## Watch out for
 
-Iberian peninsula: Language and culture diverged.
-
-Balkans (deep dive): Yugoslav breakup led to wars.
-
-Poland and Baltics: Energy dependence on Russia remained.
-
-Switzerland neutrality: It trades with all but pays reputational costs.
-
-Dutch land reclamation: Sea level rise raises costs.
-
-Ireland's economy: Profit shifting inflates figures.
-
-Brussels as capital: Many institutions are also in Strasbourg and Luxembourg.
-
-UK nations: The UK has no single written constitution.
+Switzerland's neutrality does not mean it has no army; it has a strong citizen army. Ireland's low tax rate has been raised for the largest firms under a 2021 global minimum tax agreement. Poland's partitions were by Russia, Prussia and Austria.
 
 ## Questions
 
 Type: recall
-Q: What do Spain and Portugal share?
-A: The Iberian Peninsula separated from France by the Pyrenees, with a Moorish heritage and colonial empires.
-Choices: It flows through ten countries, more than any river, from Germany to the Black Sea. ; Neutrality since 1815, backed by armed defense, mountains and consensus politics.
-Why: Geography isolated them from Europe. Language and culture diverged.
-
-Type: recall
-Q: Why is the Balkans called a powder keg?
-A: Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s.
-Choices: They shape climate, water supply, tourism and transport corridors like the Gotthard tunnel. ; Hot, dry summers and mild, wet winters.
-Why: Borders did not match peoples. Yugoslav breakup led to wars.
-
-Type: recall
-Q: How did Poland and the Baltics change after 1989?
-A: They moved from communism to markets and joined NATO and the EU.
-Choices: Distinct language, culture and fiscal grievances fuel a movement, the 2017 referendum was ruled illegal. ; A zone of 29 European countries with no routine border checks between them.
-Why: Western integration offered security. Energy dependence on Russia remained.
-
-Type: recall
-Q: Why is Switzerland neutral?
-A: Neutrality since 1815, backed by armed defense, mountains and consensus politics.
-Choices: Built on lagoon islands, it sinks and faces rising seas, protected by the MOSE barrier. ; The Iberian Peninsula separated from France by the Pyrenees, with a Moorish heritage and colonial empires.
-Why: Neutrality kept it out of world wars. It trades with all but pays reputational costs.
-
-Type: recall
-Q: How did the Netherlands reclaim land?
-A: Dikes and pumps drained polders, with about a quarter of the country below sea level.
-Choices: Romance, Germanic and Slavic, with Uralic (Finnish, Hungarian) and Basque as outliers. ; Low corporate taxes, English-speaking workers and EU access drew multinationals.
-Why: Windmills and later engines pumped water out. Sea level rise raises costs.
-
-Type: recall
-Q: Why did Ireland grow so quickly?
-A: Low corporate taxes, English-speaking workers and EU access drew multinationals.
-Choices: Distinct language, culture and fiscal grievances fuel a movement, the 2017 referendum was ruled illegal. ; A sovereign wealth fund invests abroad and spends only about 3% a year.
-Why: Foreign firms boosted output. Profit shifting inflates figures.
-
-Type: recall
-Q: Why is Brussels important?
-A: It hosts the European Commission, Council and NATO headquarters.
-Choices: Winding streets around a cathedral and old walls, unlike planned grids. ; A sovereign wealth fund invests abroad and spends only about 3% a year.
-Why: A small neutral country was a compromise site. Many institutions are also in Strasbourg and Luxembourg.
+Q: Why have Poland and the Baltic states been invaded so often, and how does that shape their policies today?
+A: They lie on flat plains between Germany and Russia with no natural barriers; that history makes them strong supporters of NATO and wary of Russia.
+Why: Poland disappeared from the map from 1795 to 1918.
 
 Type: short
-Q: What are the four nations of the UK?
-A: England, Scotland, Wales and Northern Ireland.
-Why: Each has distinct institutions, with devolved governments. The UK has no single written constitution.
+Q: How did Ireland become home to the European headquarters of companies like Google and Apple?
+A: By offering low corporate taxes, an English-speaking educated workforce and access to the EU single market.
+Also: low corporate tax ; low taxes
+Why: This turned Ireland into one of Europe's richest countries per person.
+
+Type: recall
+Q: How has the Alps' geography helped Switzerland stay neutral?
+A: The mountains made Switzerland hard and costly to invade, so it could stay out of the conflicts around it; its neutrality was recognised internationally in 1815.
+Why: It stayed out of both world wars.
+
+Type: short
+Q: What did the Netherlands build after the disastrous flood of 1953?
+A: The Delta Works, a vast system of dams and storm barriers.
+Also: Delta Works
+Why: They protect the low-lying south-west from the North Sea.
+
+Type: short
+Q: Why was Brussels a convenient choice as the home of EU institutions?
+A: Belgium was small, central and a founding member, and choosing it avoided favouring France or Germany.
+Also: compromise ; neutral choice
+Why: A small country's capital was less threatening to the big powers.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Iberian peninsula, Balkans (deep dive), Poland and Baltics, Switzerland neutrality).
-Model: What do Spain and Portugal share? The Iberian Peninsula separated from France by the Pyrenees, with a Moorish heritage and colonial empires. Why is the Balkans called a powder keg? Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s. How did Poland and the Baltics change after 1989? They moved from communism to markets and joined NATO and the EU.
-
-Type: explain
-Q: Compare Iberian peninsula and Balkans (deep dive). What is each one, and what is the key difference between them?
-Model: What do Spain and Portugal share? The Iberian Peninsula separated from France by the Pyrenees, with a Moorish heritage and colonial empires. Why is the Balkans called a powder keg? Mixed ethnic and religious groups, fragile states and great-power rivalry, as in 1914 and the 1990s.
-
-Type: explain
-Q: Compare Poland and Baltics and Switzerland neutrality. What is each one, and what is the key difference between them?
-Model: How did Poland and the Baltics change after 1989? They moved from communism to markets and joined NATO and the EU. Why is Switzerland neutral? Neutrality since 1815, backed by armed defense, mountains and consensus politics.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Switzerland neutrality ; Balkans (deep dive) ; Poland and Baltics
-Why: Switzerland neutrality: 1815. Balkans (deep dive): 1914. Poland and Baltics: 1989.
+Q: In two to four sentences of your own, explain how geography can make a country either safe or vulnerable, using two examples.
+Model: Switzerland's Alps made it hard to invade, which helped it stay neutral and independent. Poland lies on open plains between Germany and Russia, so armies could easily cross it, and it was invaded and partitioned many times. Geography does not decide everything, but it sets the risks a country faces.

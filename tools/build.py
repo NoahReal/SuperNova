@@ -4,7 +4,7 @@ Run:  python3 tools/build.py
 The build fails (exit code 1) if any lesson is missing a title, a unit, a visual, or a question
 without an answer, or if a lesson builds on one that does not come before it.
 """
-import hashlib, json, os, re, sys, glob
+import urllib.parse, hashlib, json, os, re, sys, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, 'content')
@@ -71,6 +71,9 @@ def _cj(d):
     except Exception: return {}
 DIRS = sorted(glob.glob(os.path.join(CONTENT, '*/')), key=lambda d: (bool(_cj(d).get('imported')), bool(_cj(d).get('merged')), _cj(d).get('order', 99), d))
 USED = set()
+_bf = os.path.join(ROOT, 'tools', 'photo_block_files.txt'); _bh = os.path.join(ROOT, 'tools', 'photo_block_hash.txt')
+USED |= {l.strip() for l in open(_bh)} if os.path.exists(_bh) else set()          # checked by eye: people or logos
+BLOCK_FILES = {l.strip() for l in open(_bf) if l.strip() and not l.startswith('#')} if os.path.exists(_bf) else set()
 for d in DIRS:
     k = os.path.basename(d.rstrip('/'))
     if k in covers and not _cj(d).get('merged'):
@@ -100,7 +103,7 @@ for cdir in DIRS:
             if kind == 'photo':
                 ph = photos.get(meta.get('photo_from') or f'{cid}/{lid}')
                 hsh = hashlib.md5(open(os.path.join(ROOT, ph['src']), 'rb').read()).hexdigest() if ph and os.path.exists(os.path.join(ROOT, ph['src'])) else None
-                if ph and (ph['link'] in USED or hsh in USED) and not course.get('merged'):
+                if ph and (ph['link'] in USED or hsh in USED or urllib.parse.unquote(ph['link'].rsplit('File:', 1)[-1]) in BLOCK_FILES) and not course.get('merged'):
                     m = re.search(r'In this lesson: (.+?)\.\s*$', open(path, encoding='utf-8').read(), re.M)
                     if m: visuals.append({'kind': 'cmap', 'arg': ' ; '.join(t.strip() for t in re.split(r', | and ', m.group(1)) if t.strip())})
                 elif ph:

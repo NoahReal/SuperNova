@@ -1,6 +1,6 @@
 ---
 id: europe-9
-title: Rotterdam, The Hague and Brussels
+title: The Low Countries' cities and the Nordic capitals
 unit: europe
 visuals: cmap:Rotterdam ; The Hague ; Brussels ; Bruges ; Antwerp ; Luxembourg City ; Copenhagen ; Stockholm | map:Netherlands ; Luxembourg ; Denmark ; Belgium ; Sweden | links
 builds_on: europe-8
@@ -11,134 +11,54 @@ photo_from: international-cities/europe-9
 
 In this lesson: Rotterdam, The Hague, Brussels, Bruges, Antwerp, Luxembourg City, Copenhagen and Stockholm.
 
+The cities of the Low Countries are packed close together and have traded for a thousand years. Some are global ports, some are capitals of Europe's institutions, and one is a medieval town frozen in time. Copenhagen and Stockholm close the lesson with two Nordic capitals that look to the sea.
+
 ## The basic idea
 
-Where is Rotterdam, and what is it best known for? Netherlands. Europe's largest port and modern architecture.
+The Netherlands splits its big roles. Rotterdam is Europe's largest port; its old centre was destroyed by German bombing in 1940, so it rebuilt with bold modern architecture. The Hague is the seat of the Dutch government and of international courts, while Amsterdam is the capital.
 
-Where is The Hague, and what is it best known for? Netherlands. Seat of government and the International Court of Justice.
-
-Where is Brussels, and what is it best known for? Belgium. The EU's main hub, chocolate and the Grand Place.
-
-Where is Bruges, and what is it best known for? Belgium. A medieval canal town of lace and chocolate.
-
-Where is Antwerp, and what is it best known for? Belgium. Diamond trade and a major port.
-
-Where is Luxembourg City, and what is it best known for? Luxembourg. A fortress-capital and a banking centre.
-
-Where is Copenhagen, and what is it best known for? Denmark. Cycling culture, Nyhavn and the Little Mermaid.
-
-Where is Stockholm, and what is it best known for? Sweden. Fourteen islands, the Nobel prizes and Gamla Stan.
+Belgium's cities follow trade history. Bruges was one of the richest trading cities of medieval Europe until its waterway to the sea silted up in the 1400s; trade moved away, and Bruges was left almost untouched, which is why its old centre looks medieval today. Antwerp took over as the great port, and today it is Europe's second-largest port and the world's leading diamond-trading centre. Brussels is Belgium's capital and the home of the EU institutions and NATO.
 
 ## How it works
 
-Rotterdam: Rotterdam sits as a major port and on a river, at about 51.9°N, 4.5°E. Place it on the map before you recall the country.
+Luxembourg City, capital of the grand duchy, sits on a rocky fortress site above deep valleys; it hosts the EU's Court of Justice and is a major centre for banking and investment funds.
 
-The Hague: The Hague sits on a coast, at about 52.1°N, 4.3°E. Place it on the map before you recall the country.
+Copenhagen, Denmark's capital, controls the Øresund strait between the Baltic and the North Sea; for centuries Denmark charged ships a toll to pass, which made the crown rich. It is now known for cycling, design and the bridge to Malmö in Sweden. Stockholm, Sweden's capital, is spread over 14 islands and is one of Europe's leading tech hubs, birthplace of companies like Spotify.
 
-Brussels: Brussels sits with a historic old town, on open plains and as a national capital, at about 50.85°N, 4.35°E. Place it on the map before you recall the country.
-
-Bruges: Bruges sits with a historic old town, at about 51.2°N, 3.2°E. Place it on the map before you recall the country.
-
-Antwerp: Antwerp sits on a river and as a major port, at about 51.2°N, 4.4°E. Place it on the map before you recall the country.
-
-Luxembourg City: Luxembourg City sits with a historic old town and as a national capital, at about 49.6°N, 6.1°E. Place it on the map before you recall the country.
-
-Copenhagen: Copenhagen sits on a coast, with a historic old town and as a national capital, at about 55.7°N, 12.6°E. Place it on the map before you recall the country.
-
-Stockholm: Stockholm sits on an island, on a coast, with a historic old town and as a national capital, at about 59.3°N, 18.1°E. Place it on the map before you recall the country.
+The pattern across the lesson: ports rise and fall with their waterways. When Bruges's channel silted up, Antwerp rose; when war destroyed Rotterdam, it rebuilt bigger.
 
 ## Watch out for
 
-Rotterdam: Anchor Rotterdam to Netherlands first, then to what it is known for.
-
-The Hague: Anchor The Hague to Netherlands first, then to what it is known for.
-
-Brussels: Anchor Brussels to Belgium first, then to Atomium.
-
-Bruges: Anchor Bruges to Belgium first, then to Belfry of Bruges.
-
-Antwerp: Anchor Antwerp to Belgium first, then to what it is known for.
-
-Luxembourg City: Anchor Luxembourg City to Luxembourg first, then to what it is known for.
-
-Copenhagen: Anchor Copenhagen to Denmark first, then to The Little Mermaid.
-
-Stockholm: Anchor Stockholm to Sweden first, then to Vasa Museum.
+Antwerp is in Belgium, Rotterdam in the Netherlands. Bruges is Belgian, not Dutch. Luxembourg City is the capital of Luxembourg; Luxembourg is also the name of a Belgian province.
 
 ## Questions
 
 Type: recall
-Q: Where is Rotterdam, and what is it best known for?
-A: Netherlands. Europe's largest port and modern architecture.
-Choices: Spain. The Alhambra under the Sierra Nevada. ; United Kingdom. A castle on an extinct volcano and the Scottish capital.
-Why: Rotterdam sits as a major port and on a river, at about 51.9°N, 4.5°E. Place it on the map before you recall the country. Anchor Rotterdam to Netherlands first, then to what it is known for.
-
-Type: recall
-Q: Where is The Hague, and what is it best known for?
-A: Netherlands. Seat of government and the International Court of Justice.
-Choices: Italy. A city built on canals in a lagoon. ; Ireland. Ireland's second city and food capital.
-Why: The Hague sits on a coast, at about 52.1°N, 4.3°E. Place it on the map before you recall the country. Anchor The Hague to Netherlands first, then to what it is known for.
-
-Type: recall
-Q: Where is Bruges, and what is it best known for?
-A: Belgium. A medieval canal town of lace and chocolate.
-Choices: Spain. The end of the Camino pilgrimage. ; Hungary. Thermal baths and the Danube-split twin cities.
-Why: Bruges sits with a historic old town, at about 51.2°N, 3.2°E. Place it on the map before you recall the country. Anchor Bruges to Belgium first, then to Belfry of Bruges.
-
-Type: recall
-Q: Where is Antwerp, and what is it best known for?
-A: Belgium. Diamond trade and a major port.
-Choices: Albania. Colourfully painted buildings, the capital of Albania. ; France. The gastronomic capital at the Rhône and Saône.
-Why: Antwerp sits on a river and as a major port, at about 51.2°N, 4.4°E. Place it on the map before you recall the country. Anchor Antwerp to Belgium first, then to what it is known for.
-
-Type: recall
-Q: Where is Copenhagen, and what is it best known for?
-A: Denmark. Cycling culture, Nyhavn and the Little Mermaid.
-Choices: Germany. Brandenburg Gate, the Wall's history and creative energy. ; Serbia. Where the Sava meets the Danube.
-Why: Copenhagen sits on a coast, with a historic old town and as a national capital, at about 55.7°N, 12.6°E. Place it on the map before you recall the country. Anchor Copenhagen to Denmark first, then to The Little Mermaid.
-
-Type: recall
-Q: Where is Stockholm, and what is it best known for?
-A: Sweden. Fourteen islands, the Nobel prizes and Gamla Stan.
-Choices: Germany. Bach's city and a centre of the 1989 peaceful revolution. ; Spain. Gaudí's Sagrada Família, beaches and Catalan culture.
-Why: Stockholm sits on an island, on a coast, with a historic old town and as a national capital, at about 59.3°N, 18.1°E. Place it on the map before you recall the country. Anchor Stockholm to Sweden first, then to Vasa Museum.
+Q: Why does Bruges look so medieval today?
+A: Its waterway to the sea silted up in the 1400s, trade moved to Antwerp, and Bruges was left poor and largely unchanged, preserving its medieval centre.
+Why: Decline saved it from later rebuilding.
 
 Type: short
-Q: Which city is known for this: seat of government and the International Court of Justice?
-A: The Hague, Netherlands.
-Also: The Hague
-Choices: Kyiv, Ukraine. ; Liverpool, United Kingdom.
-Why: The Hague sits on a coast, at about 52.1°N, 4.3°E. Place it on the map before you recall the country. Anchor The Hague to Netherlands first, then to what it is known for.
+Q: Which Belgian city is Europe's second-largest port and the world's leading diamond-trading centre?
+A: Antwerp.
+Why: It replaced Bruges as the region's great port.
 
 Type: short
-Q: Which city is known for this: the EU's main hub, chocolate and the Grand Place?
-A: Brussels, Belgium.
-Also: Brussels
-Choices: Bucharest, Romania. ; Gothenburg, Sweden.
-Why: Brussels sits with a historic old town, on open plains and as a national capital, at about 50.85°N, 4.35°E. Place it on the map before you recall the country. Anchor Brussels to Belgium first, then to Atomium.
+Q: Why does Rotterdam have such modern architecture in its centre?
+A: Its old centre was destroyed by German bombing in 1940, so it was rebuilt in a modern style.
+Also: it was bombed in 1940 ; bombing
+Why: Rotterdam became a showcase for bold modern buildings.
+
+Type: recall
+Q: How did controlling the Øresund make the Danish crown rich?
+A: Denmark charged a toll on every ship passing through the strait between the North Sea and the Baltic.
+Why: The Sound Toll lasted from the 1400s until 1857.
 
 Type: short
-Q: Which city is known for this: diamond trade and a major port?
-A: Antwerp, Belgium.
-Also: Antwerp
-Choices: Minsk, Belarus. ; Ankara, Turkey.
-Why: Antwerp sits on a river and as a major port, at about 51.2°N, 4.4°E. Place it on the map before you recall the country. Anchor Antwerp to Belgium first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: a fortress-capital and a banking centre?
-A: Luxembourg City, Luxembourg.
-Also: Luxembourg City
-Choices: Valletta, Malta. ; Brussels, Belgium.
-Why: Luxembourg City sits with a historic old town and as a national capital, at about 49.6°N, 6.1°E. Place it on the map before you recall the country. Anchor Luxembourg City to Luxembourg first, then to what it is known for.
+Q: Which Nordic capital is spread over 14 islands and is a leading tech hub?
+A: Stockholm.
+Why: It is the birthplace of companies like Spotify.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Rotterdam, The Hague, Brussels, Bruges).
-Model: Where is Rotterdam, and what is it best known for? Netherlands. Europe's largest port and modern architecture. Where is The Hague, and what is it best known for? Netherlands. Seat of government and the International Court of Justice. Where is Brussels, and what is it best known for? Belgium. The EU's main hub, chocolate and the Grand Place.
-
-Type: explain
-Q: Compare Rotterdam and The Hague. What is each one, and what is the key difference between them?
-Model: Where is Rotterdam, and what is it best known for? Netherlands. Europe's largest port and modern architecture. Where is The Hague, and what is it best known for? Netherlands. Seat of government and the International Court of Justice.
-
-Type: explain
-Q: Compare Brussels and Bruges. What is each one, and what is the key difference between them?
-Model: Where is Brussels, and what is it best known for? Belgium. The EU's main hub, chocolate and the Grand Place. Where is Bruges, and what is it best known for? Belgium. A medieval canal town of lace and chocolate.
+Q: In two to four sentences of your own, explain how ports rise and fall, using the cities in this lesson.
+Model: Ports depend on access to the sea. When Bruges's channel silted up, its trade moved to Antwerp, which grew into a great port. Rotterdam was destroyed in 1940 but rebuilt and became Europe's largest port.
