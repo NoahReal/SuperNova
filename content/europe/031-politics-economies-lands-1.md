@@ -2,7 +2,7 @@
 id: politics-economies-lands-1
 title: How Europe's economy really works
 unit: politics-economies-lands
-visuals: cmap:Schengen Area (deep dive) ; Eurozone (deep dive) ; Rhine corridor ; Alps (deep dive) ; Mediterranean climate (deep dive) ; Nordic model ; Germany's Mittelstand ; Rotterdam port | map:Germany | links
+visuals: photo:Schengen Area | map:Germany | links
 ---
 
 ## Why it matters

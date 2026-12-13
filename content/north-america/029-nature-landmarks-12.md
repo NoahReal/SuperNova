@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-12
-title: Hubbard Glacier, Ellesmere Island and Victoria Island
+title: The islands of North America and the Caribbean
 unit: nature-landmarks
 visuals: cmap:Hubbard Glacier ; Ellesmere Island ; Victoria Island ; Manitoulin Island ; Anticosti Island ; Prince Edward Island (island) ; Sable Island ; Haida Gwaii | map:Jamaica ; Russia ; Canada ; Cuba | links
 builds_on: nature-landmarks-11
@@ -10,98 +10,55 @@ builds_on: nature-landmarks-11
 
 In this lesson: Hubbard Glacier, Ellesmere Island, Victoria Island, Manitoulin Island, Anticosti Island, Prince Edward Island (island), Sable Island, Haida Gwaii, Long Island, Hawaiian Islands, Aleutian Islands, Greater Antilles, Lesser Antilles and Labrador Peninsula.
 
+From the frozen Arctic to the tropical Caribbean, North America's islands are some of the most varied places on earth. They hold record-breaking lakes, wild horses, ancient cultures and some of the most crowded suburbs in the world.
+
 ## The basic idea
 
-Hubbard Glacier: Huge tidewater glacier in Alaska.
+The Arctic islands are huge and nearly empty. Ellesmere Island, the most northerly in Canada, lies only about 800 km from the North Pole. Victoria Island is one of the largest islands in the world. The Labrador Peninsula, shared by Quebec and Newfoundland and Labrador, is a vast, thinly populated wilderness.
 
-Ellesmere Island: Northernmost island in Canada, with Canada's northernmost point.
+In the St. Lawrence and Great Lakes, Manitoulin Island in Lake Huron is the largest island in a freshwater lake anywhere; it even has lakes of its own. Anticosti Island, in the Gulf of St. Lawrence, is bigger than Prince Edward Island but has only a couple of hundred residents. Prince Edward Island itself is Canada's smallest province, famous for red soil and potatoes. Sable Island, off Nova Scotia, is a thin sand bar known for its wild horses and hundreds of shipwrecks.
 
-Victoria Island: Large Arctic island in Nunavut and NWT.
+## How it works
 
-Manitoulin Island: Largest freshwater lake island in the world, in Lake Huron.
+The Pacific has two island arcs and a hotspot chain. Haida Gwaii, off British Columbia, is the homeland of the Haida people, known for their carved poles. The Aleutian Islands curve west from Alaska toward Russia, a chain of volcanoes on the Ring of Fire. The Hawaiian Islands formed one by one as the Pacific plate moved over a hotspot. Near Alaska's coast, the Hubbard Glacier is one of the largest tidewater glaciers, still advancing toward the sea.
 
-Anticosti Island: Large island in the Gulf of St. Lawrence.
+In the Caribbean, the islands come in two groups. The Greater Antilles are the big ones: Cuba, Hispaniola, Jamaica and Puerto Rico. The Lesser Antilles are the smaller arc from the Virgin Islands to near Venezuela, many of them volcanic.
 
-Prince Edward Island (island): Island province in the Gulf of St. Lawrence, linked by the 12.9-km Confederation Bridge.
+Long Island, on the Atlantic, shows the other extreme: home to Brooklyn, Queens and millions of suburban residents east of Manhattan.
 
-Sable Island: Sandbar island off Nova Scotia famous for wild horses and shipwrecks.
+## Watch out for
 
-## More to know
-
-Haida Gwaii: BC archipelago, homeland of the Haida Nation.
-
-Long Island: Island east of Manhattan.
-
-Hawaiian Islands: Volcanic Pacific island chain.
-
-Aleutian Islands: Volcanic island chain arcing from Alaska toward Russia.
-
-Greater Antilles: Large Caribbean islands: Cuba, Hispaniola, Jamaica and Puerto Rico.
-
-Lesser Antilles: Chain of smaller islands in the eastern Caribbean.
-
-Labrador Peninsula: Large peninsula of Quebec and Labrador.
+Brooklyn and Queens are on Long Island, geographically. Manitoulin is in Lake Huron, not Lake Superior. The Greater Antilles are the big Caribbean islands; the Lesser Antilles are the small ones.
 
 ## Questions
 
 Type: short
-Q: Huge tidewater glacier in Alaska. Which natural wonder or landmark is this?
-A: Hubbard Glacier
-Choices: Cape Breton Island ; Golden Gate Bridge
+Q: Which is the largest island in a freshwater lake in the world?
+A: Manitoulin Island, in Lake Huron.
+Also: Manitoulin
+Why: It has lakes of its own, some with islands.
 
 Type: short
-Q: Northernmost island in Canada, with Canada's northernmost point. Which natural wonder or landmark is this?
-A: Ellesmere Island
-Choices: Everglades ; Yucatán Peninsula
+Q: Which four big islands make up the Greater Antilles?
+A: Cuba, Hispaniola, Jamaica and Puerto Rico.
+Also: Cuba Hispaniola Jamaica Puerto Rico
+Why: The Lesser Antilles are the smaller islands to the south-east.
 
 Type: short
-Q: Large Arctic island in Nunavut and NWT. Which natural wonder or landmark is this?
-A: Victoria Island
-Choices: Ellesmere Island ; L'Anse aux Meadows
+Q: Which sandy island off Nova Scotia is famous for wild horses and shipwrecks?
+A: Sable Island.
+Why: It is called the Graveyard of the Atlantic.
+
+Type: recall
+Q: How did the Hawaiian Islands form one after another?
+A: The Pacific plate moved slowly over a stationary hotspot, so new volcanoes formed in turn, creating a chain with the youngest islands in the south-east.
+Why: The Big Island is the youngest and still active.
 
 Type: short
-Q: Large island in the Gulf of St. Lawrence. Which natural wonder or landmark is this?
-A: Anticosti Island
-Choices: Cape Spear ; Province House
-
-Type: short
-Q: Island province in the Gulf of St. Lawrence, linked by the 12.9-km Confederation Bridge. Which natural wonder or landmark is this?
-A: Prince Edward Island (island)
-Choices: Gaspé Peninsula ; Lake Tahoe
-
-Type: short
-Q: BC archipelago, homeland of the Haida Nation. Which natural wonder or landmark is this?
-A: Haida Gwaii
-Choices: Bay of Fundy ; Jasper National Park
-
-Type: short
-Q: Island east of Manhattan. Which natural wonder or landmark is this?
-A: Long Island
-Choices: Gros Morne National Park ; Torngat Mountains
-
-Type: short
-Q: Volcanic Pacific island chain. Which natural wonder or landmark is this?
-A: Hawaiian Islands
-Choices: Mexican Plateau ; Cabot Trail
-
-Type: short
-Q: Large Caribbean islands: Cuba, Hispaniola, Jamaica and Puerto Rico. Which natural wonder or landmark is this?
-A: Greater Antilles
-Choices: Copper Canyon ; Interior Plains
-
-Type: short
-Q: Chain of smaller islands in the eastern Caribbean. Which natural wonder or landmark is this?
-A: Lesser Antilles
-Choices: Cascadia Subduction Zone ; Arkansas River
+Q: Which islands off British Columbia are the homeland of the Haida people?
+A: Haida Gwaii.
+Why: The Haida are known for their carved poles.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hubbard Glacier, Ellesmere Island, Victoria Island, Manitoulin Island).
-Model: Hubbard Glacier: Huge tidewater glacier in Alaska. Ellesmere Island: Northernmost island in Canada, with Canada's northernmost point. Victoria Island: Large Arctic island in Nunavut and NWT.
-
-Type: explain
-Q: Compare Hubbard Glacier and Ellesmere Island. What is each one, and what is the key difference between them?
-Model: Hubbard Glacier: Huge tidewater glacier in Alaska. Ellesmere Island: Northernmost island in Canada, with Canada's northernmost point.
-
-Type: explain
-Q: Compare Victoria Island and Manitoulin Island. What is each one, and what is the key difference between them?
-Model: Victoria Island: Large Arctic island in Nunavut and NWT. Manitoulin Island: Largest freshwater lake island in the world, in Lake Huron.
+Q: In two to four sentences of your own, compare the Arctic islands with the Caribbean islands.
+Model: The Arctic islands, like Ellesmere and Victoria, are huge, frozen and almost empty. The Caribbean islands are warm, often volcanic and densely populated, shaped by colonial history. Both are part of North America but could hardly be more different.

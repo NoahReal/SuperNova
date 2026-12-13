@@ -2,7 +2,7 @@
 id: politics-economies-lands-3
 title: Divides inside Europe: north and south, languages and debt
 unit: politics-economies-lands
-visuals: cmap:Russia Europe ; Danube (deep dive) ; Scandinavian geography ; Italy's north-south gap ; European languages ; Catalonia (deep dive) ; Venice and flooding ; Greece debt crisis | map:Germany ; Denmark ; Russia ; Norway ; Greece ; Italy | links
+visuals: photo:Danube | map:Germany ; Denmark ; Russia ; Norway ; Greece ; Italy | links
 builds_on: politics-economies-lands-2
 ---
 

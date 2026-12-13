@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-2
-title: Colorado River, Rio Grande and Yukon River
+title: Rivers, gulfs and wonders of North America
 unit: nature-landmarks
 visuals: cmap:Colorado River ; Rio Grande ; Yukon River ; Fraser River ; Hudson Bay ; Gulf of Mexico ; Gulf of St. Lawrence ; Bay of Fundy | map:Panama ; Mexico ; Canada ; Cuba | links
 builds_on: nature-landmarks-1
@@ -10,103 +10,59 @@ builds_on: nature-landmarks-1
 
 In this lesson: Colorado River, Rio Grande, Yukon River, Fraser River, Hudson Bay, Gulf of Mexico, Gulf of St. Lawrence, Bay of Fundy, Caribbean Sea, Northwest Passage, Panama Canal, Niagara Falls, Grand Canyon and Yellowstone National Park.
 
+Water carved North America's most famous sights, and it still decides who gets to farm, ship and build. This lesson covers the continent's big waters and wonders, from a canyon a mile deep to tides higher than a house.
+
 ## The basic idea
 
-Colorado River: River that carved the Grand Canyon and supplies water to the Southwest.
+Western rivers are precious. The Colorado River carved the Grand Canyon, about 1.8 kilometres deep, over millions of years; today it supplies water to around 40 million people in seven US states and Mexico, and it is so heavily used that it often fails to reach the sea. The Rio Grande forms the border between Texas and Mexico. The Yukon flows across Alaska to the Bering Sea, and the Fraser runs through British Columbia to Vancouver.
 
-Rio Grande: Forms the Texas-Mexico border.
+The coasts have great inlets. Hudson Bay is a huge inland sea in northern Canada. The Gulf of Mexico is warm and shallow, rich in oil and a breeding ground for hurricanes. The Gulf of St. Lawrence opens Canada's great river to the Atlantic. The Caribbean Sea lies south of Cuba and north of South America.
 
-Yukon River: Long river of the Klondike Gold Rush.
+## How it works
 
-Fraser River: BC's major river, known for salmon.
+Some sights show the power of water and heat. The Bay of Fundy, between Nova Scotia and New Brunswick, has the highest tides in the world, up to about 16 metres, because its funnel shape and size make the water slosh in time with the ocean tide. Niagara Falls, on the Canada-US border, carries the outflow of four Great Lakes and is used for hydroelectric power. Yellowstone, the world's first national park, sits on a volcanic hotspot that powers its geysers, including Old Faithful.
 
-Hudson Bay: Huge inland sea in northern Canada.
+Two routes connect oceans. The Panama Canal, opened in 1914, cut thousands of kilometres off voyages between the Atlantic and Pacific. The Northwest Passage, through Canada's Arctic islands, was sought by explorers for centuries; melting sea ice is now opening it for summer shipping, raising questions about whether it is Canadian internal water or an international strait.
 
-Gulf of Mexico: Large ocean basin bordered by the US, Mexico and Cuba (called the "Gulf of America" by the US government since 2025).
+## Watch out for
 
-Gulf of St. Lawrence: Body of water around PEI and the Magdalen Islands.
-
-## More to know
-
-Bay of Fundy: Between Nova Scotia and New Brunswick, with the world's highest tides.
-
-Caribbean Sea: Tropical sea south of the Greater Antilles.
-
-Northwest Passage: Arctic sea route through Canada's islands, long sought by explorers.
-
-Panama Canal: 82-km canal linking the Atlantic and Pacific, opened in 1914.
-
-Niagara Falls: Famous falls on the Ontario-New York border.
-
-Grand Canyon: Vast canyon carved by the Colorado River in Arizona.
-
-Yellowstone National Park: World's first national park (1872), with geysers like Old Faithful.
+The Bay of Fundy has the highest tides in the world. Niagara Falls is three falls: Horseshoe, American and Bridal Veil. The Grand Canyon is in Arizona, carved by the Colorado.
 
 ## Questions
 
-Type: short
-Q: River that carved the Grand Canyon and supplies water to the Southwest. Which natural wonder or landmark is this?
-A: Colorado River
-Choices: Blue Ridge Mountains ; Percé Rock
+Type: recall
+Q: Why does the Bay of Fundy have the highest tides in the world?
+A: Its funnel shape and length make the water slosh back and forth in time with the ocean tide, amplifying it to as much as about 16 metres.
+Why: This is called resonance.
+
+Type: recall
+Q: Why does the Colorado River often fail to reach the sea?
+A: So much of its water is taken for cities and farms in seven US states and Mexico that little is left by the time it reaches its delta.
+Why: It supplies around 40 million people.
 
 Type: short
-Q: Forms the Texas-Mexico border. Which natural wonder or landmark is this?
-A: Rio Grande
-Choices: Atlantic Coastal Plain ; Gulf of Maine
+Q: Which river forms the border between Texas and Mexico?
+A: The Rio Grande.
+Also: Rio Grande ; Río Bravo
+Why: Mexicans call it the Río Bravo.
+
+Type: recall
+Q: Why does the Northwest Passage matter more now than in the past, and what is disputed about it?
+A: Melting sea ice is opening it for summer shipping; Canada says it is Canadian internal water, while others, including the US, say it is an international strait.
+Why: Explorers sought it for centuries.
 
 Type: short
-Q: Long river of the Klondike Gold Rush. Which natural wonder or landmark is this?
-A: Yukon River
-Choices: Mount Robson ; Tallgrass prairie
+Q: What powers Yellowstone's geysers?
+A: A volcanic hotspot beneath the park.
+Also: a volcanic hotspot ; volcano ; magma
+Why: Heat from below boils underground water.
 
 Type: short
-Q: Huge inland sea in northern Canada. Which natural wonder or landmark is this?
-A: Hudson Bay
-Choices: Athabasca River ; Columbia River
-
-Type: short
-Q: Large ocean basin bordered by the US, Mexico and Cuba (called the "Gulf of America" by the US government since 2025). Which natural wonder or landmark is this?
-A: Gulf of Mexico
-Choices: Continental Divide ; Puget Sound
-
-Type: short
-Q: Between Nova Scotia and New Brunswick, with the world's highest tides. Which natural wonder or landmark is this?
-A: Bay of Fundy
-Choices: Okanagan Valley ; Ring of Fire
-
-Type: short
-Q: Tropical sea south of the Greater Antilles. Which natural wonder or landmark is this?
-A: Caribbean Sea
-Choices: Denali ; PEI National Park
-
-Type: short
-Q: Arctic sea route through Canada's islands, long sought by explorers. Which natural wonder or landmark is this?
-A: Northwest Passage
-Choices: Gulf Coastal Plain ; Columbia Icefield
-
-Type: short
-Q: Famous falls on the Ontario-New York border. Which natural wonder or landmark is this?
-A: Niagara Falls
-Choices: Appalachian Mountains ; Yukon River
-
-Type: short
-Q: Vast canyon carved by the Colorado River in Arizona. Which natural wonder or landmark is this?
-A: Grand Canyon
-Choices: Bay of Fundy ; Permafrost
+Q: Which warm, shallow body of water is rich in oil and breeds hurricanes?
+A: The Gulf of Mexico.
+Also: Gulf of Mexico ; Gulf of America
+Why: Its warm water fuels storms each summer.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Colorado River, Rio Grande, Yukon River, Fraser River).
-Model: Colorado River: River that carved the Grand Canyon and supplies water to the Southwest. Rio Grande: Forms the Texas-Mexico border. Yukon River: Long river of the Klondike Gold Rush.
-
-Type: explain
-Q: Compare Colorado River and Rio Grande. What is each one, and what is the key difference between them?
-Model: Colorado River: River that carved the Grand Canyon and supplies water to the Southwest. Rio Grande: Forms the Texas-Mexico border.
-
-Type: explain
-Q: Compare Yukon River and Fraser River. What is each one, and what is the key difference between them?
-Model: Yukon River: Long river of the Klondike Gold Rush. Fraser River: BC's major river, known for salmon.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Yellowstone National Park ; Panama Canal ; Gulf of Mexico
-Why: Yellowstone National Park: 1872. Panama Canal: 1914. Gulf of Mexico: 2025.
+Q: In two to four sentences of your own, explain why water is such a contested resource in western North America.
+Model: The West is dry, and rivers like the Colorado must supply huge cities and farms. Several states and Mexico share the river under agreements that promise more water than it now carries. Drought makes the competition fiercer each year.

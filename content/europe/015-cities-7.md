@@ -2,7 +2,7 @@
 id: cities-7
 title: Baltic capitals and the cities of European law
 unit: cities
-visuals: cmap:Tallinn ; Riga ; Vilnius ; Luxembourg City ; Strasbourg ; The Hague | map:Luxembourg | links
+visuals: photo:Tallinn | map:Luxembourg | links
 builds_on: cities-6
 ---
 

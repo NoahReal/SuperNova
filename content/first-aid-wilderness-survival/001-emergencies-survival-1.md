@@ -2,7 +2,7 @@
 id: emergencies-survival-1
 title: Rule of threes, CPR basics and AED
 unit: emergencies-survival
-visuals: cmap:Rule of threes ; CPR basics ; AED ; Choking ; Severe bleeding ; Shock ; Burns ; Fractures | links
+visuals: photo:Choking | links
 ---
 
 ## Why it matters

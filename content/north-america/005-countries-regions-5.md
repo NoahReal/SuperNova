@@ -1,6 +1,6 @@
 ---
 id: countries-regions-5
-title: Nunavut, Alabama and Alaska
+title: Nunavut, and US states from Alabama to Connecticut
 unit: countries-regions
 visuals: cmap:Nunavut ; Alabama ; Alaska ; Arizona ; Arkansas ; California ; Colorado ; Connecticut | map:Russia ; Canada | links
 builds_on: countries-regions-4
@@ -10,76 +10,54 @@ builds_on: countries-regions-4
 
 In this lesson: Nunavut, Alabama, Alaska, Arizona, Arkansas, California, Colorado and Connecticut.
 
+The fifty US states are not just names on a list: each has a reason it matters, whether it is oil, tech, history or politics. This lesson starts the tour, and adds Nunavut, Canada's newest and largest territory, as a reminder that self-government in North America has many forms.
+
 ## The basic idea
 
-Nunavut: Created in 1999 as a mostly Inuit territory, Canada's largest. Capital is Iqaluit.
+Start with the giants. California has the most people of any state, nearly 40 million, and an economy that would rank among the five largest in the world if it were a country, built on technology in Silicon Valley, entertainment in Hollywood and farming in the Central Valley. Alaska is the largest state by area, more than twice the size of Texas; the US bought it from Russia in 1867 for 7.2 million dollars, and its oil and fish now fund an annual dividend paid to every resident.
 
-Alabama: Deep South state, central to the civil rights movement. Capital is Montgomery.
+The South has two states here. Alabama was at the centre of the civil rights movement: the Montgomery bus boycott of 1955 and the Selma marches of 1965. Arkansas, in the Mississippi valley, was the scene of the Little Rock Nine, Black students who integrated a high school in 1957 under army protection.
 
-Alaska: Largest US state, bought from Russia in 1867. Capital is Juneau.
+## How it works
 
-Arizona: Desert state with the Grand Canyon. Capital is Phoenix.
+The West brings mountains and deserts. Colorado holds the highest part of the Rocky Mountains, with dozens of peaks over 14,000 feet. Arizona contains the Grand Canyon and fast-growing desert cities like Phoenix, which depend on water from the shrinking Colorado River.
 
-## More to know
+Connecticut, in New England, is one of the original thirteen colonies, a wealthy state between New York and Boston, home of Yale University and long a centre of the insurance industry.
 
-Arkansas: Southern state, home of Walmart's headquarters. Capital is Little Rock.
+Nunavut was carved out of the Northwest Territories in 1999 as a homeland for the Inuit, who make up most of its roughly 40,000 people. It is Canada's largest territory, about a fifth of the country's area, and has no roads connecting it to the rest of Canada.
 
-California: Most populous state, with Hollywood, Silicon Valley and the world's fourth-largest economy if it were a country. Capital is Sacramento.
+## Watch out for
 
-Colorado: Rocky Mountain state known for skiing. Capital is Denver.
-
-Connecticut: Small, wealthy New England state. Capital is Hartford.
+Alaska, not Texas, is the largest US state by area. Nunavut is a territory, not a province. Connecticut was one of the thirteen original colonies; Colorado joined in 1876.
 
 ## Questions
 
 Type: short
-Q: Created in 1999 as a mostly Inuit territory, Canada's largest. Capital is Iqaluit. Which country or region is this?
-A: Nunavut
-Choices: Alberta ; Greenland
+Q: Which is the largest US state by area, and from which country did the US buy it?
+A: Alaska, bought from Russia in 1867.
+Also: Alaska
+Why: The price was 7.2 million dollars, about two cents an acre.
 
 Type: short
-Q: Deep South state, central to the civil rights movement. Capital is Montgomery. Which country or region is this?
-A: Alabama
-Choices: Alberta ; Michigan
+Q: Which state has the most people and an economy among the largest in the world?
+A: California.
+Why: Technology, entertainment and farming drive its economy.
 
 Type: short
-Q: Largest US state, bought from Russia in 1867. Capital is Juneau. Which country or region is this?
-A: Alaska
-Choices: Connecticut ; British Columbia
+Q: Which Canadian territory was created in 1999 as a homeland for the Inuit?
+A: Nunavut.
+Why: It is Canada's largest territory, with no road links south.
+
+Type: recall
+Q: Why does Arizona's growth depend on the Colorado River?
+A: Its desert cities like Phoenix get much of their water from the Colorado, whose flow has been shrinking through drought and overuse.
+Why: Several states share the river under strict agreements.
 
 Type: short
-Q: Desert state with the Grand Canyon. Capital is Phoenix. Which country or region is this?
-A: Arizona
-Choices: Bahamas ; Ohio
-
-Type: short
-Q: Southern state, home of Walmart's headquarters. Capital is Little Rock. Which country or region is this?
-A: Arkansas
-Choices: Maine ; Costa Rica
-
-Type: short
-Q: Most populous state, with Hollywood, Silicon Valley and the world's fourth-largest economy if it were a country. Capital is Sacramento. Which country or region is this?
-A: California
-Choices: Delaware ; Mississippi
-
-Type: short
-Q: Rocky Mountain state known for skiing. Capital is Denver. Which country or region is this?
-A: Colorado
-Choices: Belize ; Texas
-
-Type: short
-Q: Small, wealthy New England state. Capital is Hartford. Which country or region is this?
-A: Connecticut
-Choices: Guatemala ; Georgia
+Q: In which state did the Montgomery bus boycott and the Selma marches take place?
+A: Alabama.
+Why: Both were milestones of the civil rights movement.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Nunavut, Alabama, Alaska, Arizona).
-Model: Nunavut: Created in 1999 as a mostly Inuit territory, Canada's largest. Capital is Iqaluit. Alabama: Deep South state, central to the civil rights movement. Capital is Montgomery. Alaska: Largest US state, bought from Russia in 1867. Capital is Juneau.
-
-Type: explain
-Q: Compare Nunavut and Alabama. What is each one, and what is the key difference between them?
-Model: Nunavut: Created in 1999 as a mostly Inuit territory, Canada's largest. Capital is Iqaluit. Alabama: Deep South state, central to the civil rights movement. Capital is Montgomery.
-
-Type: explain
-Q: Compare Alaska and Arizona. What is each one, and what is the key difference between them?
-Model: Alaska: Largest US state, bought from Russia in 1867. Capital is Juneau. Arizona: Desert state with the Grand Canyon. Capital is Phoenix.
+Q: In two to four sentences of your own, explain why each US state is worth knowing for more than its name.
+Model: States differ hugely in size, economy and history. California is an economic superpower, Alaska is vast and resource-rich, and Alabama was central to the civil rights movement. Knowing what each is known for makes news, elections and history easier to follow.

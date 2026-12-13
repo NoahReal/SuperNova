@@ -2,7 +2,7 @@
 id: reformation-modern-counc-2
 title: Council of Trent (1545-63), Wars of religion and Edict of Nantes
 unit: reformation-modern-counc
-visuals: cmap:Council of Trent (1545-63) ; Wars of religion ; Edict of Nantes ; Puritans and Pilgrims ; Great Awakening ; Wesley and Methodism ; Enlightenment and secularization ; Vatican I (1869-70) | map:France | links
+visuals: photo:Pilgrimage | map:France | links
 builds_on: reformation-modern-counc-1
 photo_from: church-history-ecumenical-counci/reformation-modern-counc-2
 ---

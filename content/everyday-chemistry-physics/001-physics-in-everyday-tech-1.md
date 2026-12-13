@@ -2,7 +2,7 @@
 id: physics-in-everyday-tech-1
 title: Refrigeration, Lithium battery and Lenses
 unit: physics-in-everyday-tech
-visuals: cmap:Refrigeration ; Lithium battery ; Lenses ; Sound and speakers ; Fibre optics ; Heat pumps ; Microwave oven | links
+visuals: photo:Refrigeration | links
 ---
 
 ## Why it matters

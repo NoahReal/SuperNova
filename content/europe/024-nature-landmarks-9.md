@@ -2,7 +2,7 @@
 id: nature-landmarks-9
 title: Lakes of the Alps and the North, and the Atlantic edge
 unit: nature-landmarks
-visuals: cmap:Don ; Dniester ; Sava ; Lake Balaton ; Lake Constance (Bodensee) ; Lake Garda ; Lake Lucerne ; Lake Vänern | map:Moldova ; Finland ; Italy | links
+visuals: photo:Dniester | map:Moldova ; Finland ; Italy | links
 builds_on: nature-landmarks-8
 ---
 

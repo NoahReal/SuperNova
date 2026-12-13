@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Acids, Bleach mixing and Static
 unit: extra-depth-ii
-visuals: cmap:Acids ; Bleach mixing ; Static ; Battery ; AC vs DC ; Circuit ; Magnets ; Sound | links
+visuals: photo:Acid | links
 builds_on: extra-depth-ii-2
 ---
 

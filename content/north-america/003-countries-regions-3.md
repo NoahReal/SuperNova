@@ -1,6 +1,6 @@
 ---
 id: countries-regions-3
-title: Barbados, Puerto Rico and Greenland
+title: Territories, and Canada's four biggest provinces
 unit: countries-regions
 visuals: cmap:Barbados ; Puerto Rico ; Greenland ; Saint Pierre and Miquelon ; Ontario ; Quebec ; British Columbia ; Alberta | map:Barbados ; Denmark ; France ; Canada | links
 builds_on: countries-regions-2
@@ -10,71 +10,52 @@ builds_on: countries-regions-2
 
 In this lesson: Barbados, Puerto Rico, Greenland, Saint Pierre and Miquelon, Ontario, Quebec, British Columbia and Alberta.
 
+Not every place in North America is an independent country, and not every province is equal. This lesson covers some odd political leftovers of empire, then Canada's four biggest provinces, which hold most of its people, money and political arguments.
+
 ## The basic idea
 
-Barbados: Easternmost Caribbean island, Rihanna's home. Capital is Bridgetown.
+Some places belong to faraway countries. Greenland, the world's largest island, is part of the Kingdom of Denmark but governs itself; its ice sheet holds about a tenth of the world's fresh water, and its location makes it strategically important to the United States. Saint Pierre and Miquelon, two tiny islands off Newfoundland, are the last scrap of France's old North American empire. Puerto Rico is a US territory: its people are US citizens but cannot vote for president and have no voting member of Congress. Barbados, by contrast, is a fully independent country; it became a republic in 2021, removing the British monarch as head of state.
 
-Puerto Rico: Self-governing US territory whose residents are US citizens. Capital is San Juan.
+## How it works
 
-Greenland: World's largest island, an autonomous territory of Denmark. Capital is Nuuk.
+Canada's four biggest provinces each have a different character. Ontario is the most populous, with about four in ten Canadians, and holds both Toronto, the financial capital, and Ottawa, the national capital. Quebec is the French-speaking province, with its own civil law tradition and a strong sense of nationhood; it held referendums on sovereignty in 1980 and 1995, and the second failed by less than one percentage point.
 
-Saint Pierre and Miquelon: Tiny French islands off the coast of Newfoundland, the last piece of New France.
+The west has its own identity. Alberta is the oil province: the oil sands around Fort McMurray hold one of the largest oil reserves in the world, which makes Alberta rich and politically suspicious of policies made in Ottawa. British Columbia, on the Pacific, is mountainous, with Vancouver as its hub and strong trade links to Asia.
 
-## More to know
+A common thread in Canadian politics: tension between the central provinces, where most voters live, and the west and Quebec, which often feel their interests are overlooked.
 
-Ontario: Canada's most populous province, home to Toronto and Ottawa.
+## Watch out for
 
-Quebec: Largest province by area and the heart of French Canada. Capital is Quebec City; largest city is Montreal.
-
-British Columbia: Pacific province with mountains and rainforest. Capital is Victoria; largest city is Vancouver.
-
-Alberta: Prairie and Rocky Mountain province with Canada's oil sands. Capital is Edmonton; largest city is Calgary.
+Puerto Ricans are US citizens. Greenland is part of the Kingdom of Denmark but not part of the EU. Quebec's 1995 referendum was lost by about 50.6 to 49.4 percent.
 
 ## Questions
 
-Type: short
-Q: Easternmost Caribbean island, Rihanna's home. Capital is Bridgetown. Which country or region is this?
-A: Barbados
-Choices: Hawaii ; Tornado Alley
+Type: recall
+Q: Puerto Ricans are US citizens. What political right do they lack compared with people in US states?
+A: They cannot vote for president in general elections and have no voting member of Congress.
+Why: Puerto Rico is a territory, not a state.
 
 Type: short
-Q: Self-governing US territory whose residents are US citizens. Capital is San Juan. Which country or region is this?
-A: Puerto Rico
-Choices: Delaware ; Panama
+Q: How close was Quebec's 1995 sovereignty referendum?
+A: Very close: about 50.6 percent voted No and 49.4 percent Yes.
+Also: less than one percentage point ; very close
+Why: It nearly led Quebec toward leaving Canada.
 
 Type: short
-Q: World's largest island, an autonomous territory of Denmark. Capital is Nuuk. Which country or region is this?
-A: Greenland
-Choices: Mississippi ; Wisconsin
+Q: Which Canadian province holds the oil sands, one of the world's largest oil reserves?
+A: Alberta.
+Why: The oil sands around Fort McMurray drive Alberta's economy.
 
 Type: short
-Q: Tiny French islands off the coast of Newfoundland, the last piece of New France. Which country or region is this?
-A: Saint Pierre and Miquelon
-Choices: Northwest Territories ; British Columbia
+Q: Which two small islands off Newfoundland still belong to France?
+A: Saint Pierre and Miquelon.
+Why: They are the last remnant of New France.
 
 Type: short
-Q: Canada's most populous province, home to Toronto and Ottawa. Which country or region is this?
-A: Ontario
-Choices: Oklahoma ; California
-
-Type: short
-Q: Pacific province with mountains and rainforest. Capital is Victoria, largest city is Vancouver. Which country or region is this?
-A: British Columbia
-Choices: Ohio ; Canadian Shield
-
-Type: short
-Q: Prairie and Rocky Mountain province with Canada's oil sands. Capital is Edmonton, largest city is Calgary. Which country or region is this?
-A: Alberta
-Choices: Georgia ; Northwest Territories
+Q: Which Caribbean country became a republic in 2021, replacing the British monarch as head of state?
+A: Barbados.
+Why: It remains in the Commonwealth.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Barbados, Puerto Rico, Greenland, Saint Pierre and Miquelon).
-Model: Barbados: Easternmost Caribbean island, Rihanna's home. Capital is Bridgetown. Puerto Rico: Self-governing US territory whose residents are US citizens. Capital is San Juan. Greenland: World's largest island, an autonomous territory of Denmark. Capital is Nuuk.
-
-Type: explain
-Q: Compare Barbados and Puerto Rico. What is each one, and what is the key difference between them?
-Model: Barbados: Easternmost Caribbean island, Rihanna's home. Capital is Bridgetown. Puerto Rico: Self-governing US territory whose residents are US citizens. Capital is San Juan.
-
-Type: explain
-Q: Compare Greenland and Saint Pierre and Miquelon. What is each one, and what is the key difference between them?
-Model: Greenland: World's largest island, an autonomous territory of Denmark. Capital is Nuuk. Saint Pierre and Miquelon: Tiny French islands off the coast of Newfoundland, the last piece of New France.
+Q: In two to four sentences of your own, explain a recurring tension in Canadian politics.
+Model: Ontario and Quebec hold most of Canada's voters, so national politics often focuses on them. Alberta and the west, rich from oil, feel their interests are overlooked by Ottawa. Quebec has its own French-speaking identity and has twice voted on sovereignty.

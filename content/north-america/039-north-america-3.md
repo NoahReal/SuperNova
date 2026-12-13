@@ -1,6 +1,6 @@
 ---
 id: north-america-3
-title: Atlanta, Philadelphia and New Orleans
+title: Atlanta, Philadelphia, New Orleans, Las Vegas and Denver
 unit: north-america
 visuals: cmap:Atlanta ; Philadelphia ; New Orleans ; Las Vegas ; Denver | map:United States | links
 builds_on: north-america-2
@@ -11,117 +11,57 @@ photo_from: international-cities/north-america-3
 
 In this lesson: Atlanta, Philadelphia, New Orleans, Las Vegas and Denver.
 
+These five cities show how American places reinvent themselves: from civil rights capital to airline hub, from colonial capital to medical centre, from flooded city to festival capital, from desert stop to entertainment capital, from gold rush to outdoor boomtown.
+
 ## The basic idea
 
-Where is Atlanta, and what is it best known for? United States. Civil rights history, Coca-Cola, CNN and a mega airport hub.
+Atlanta began as a railway junction, was burned by Union troops in 1864, and rose again as the capital of the New South. It was the home base of Martin Luther King Jr. and the civil rights movement, and today it hosts the world's busiest airport and companies like Coca-Cola and Delta.
 
-Where is Philadelphia, and what is it best known for? United States. Independence Hall and the Liberty Bell.
+Philadelphia was the first great American city: the Declaration of Independence and the Constitution were signed there, and it was briefly the capital. Today its economy rests on universities and hospitals, often called eds and meds.
 
-Where is New Orleans, and what is it best known for? United States. Jazz, Mardi Gras and the French Quarter near the Mississippi mouth.
-
-Where is Las Vegas, and what is it best known for? United States. Casinos and entertainment in the Mojave Desert.
-
-Where is Denver, and what is it best known for? United States. The Mile High City at the foot of the Rocky Mountains.
+New Orleans was French, then Spanish, then American; its mix of African, Caribbean and European cultures gave birth to jazz, Creole food and Mardi Gras. After Hurricane Katrina in 2005 it lost a large share of its people and has rebuilt only partly.
 
 ## How it works
 
-Atlanta: Atlanta sits on open plains and with a historic old town, at about 33.7°N, 84.4°W. Place it on the map before you recall the country.
+Two western cities grew from the desert and the mountains. Las Vegas was a railway water stop until gambling was legalised in 1931 and the Hoover Dam brought water and power; it became the entertainment capital of the US, though it depends on a shrinking Colorado River and Lake Mead. Denver was founded in the 1858 gold rush at the foot of the Rockies, exactly a mile above sea level; it now grows on energy, aerospace and an outdoor lifestyle.
 
-Philadelphia: Philadelphia sits on a river and with a historic old town, at about 40°N, 75.2°W. Place it on the map before you recall the country.
-
-New Orleans: New Orleans sits on a river, on a coast and in a tropical climate, at about 30°N, 90.1°W. Place it on the map before you recall the country.
-
-Las Vegas: Las Vegas sits in or beside a desert and with a big skyline, at about 36.2°N, 115.1°W. Place it on the map before you recall the country.
-
-Denver: Denver sits near mountains, at about 39.7°N, 105°W. Place it on the map before you recall the country.
+The common lesson: a city's first reason for existing, a railway, a river mouth, gold, rarely stays its reason. Successful cities find new ones.
 
 ## Watch out for
 
-Atlanta: Anchor Atlanta to United States first, then to what it is known for.
-
-Philadelphia: Anchor Philadelphia to United States first, then to Liberty Bell.
-
-New Orleans: Anchor New Orleans to United States first, then to St. Louis Cathedral.
-
-Las Vegas: Anchor Las Vegas to United States first, then to STRAT Tower.
-
-Denver: Anchor Denver to United States first, then to what it is known for.
+Philadelphia was the capital for a decade, from 1790 to 1800. Las Vegas gets most of its water from Lake Mead, a reservoir on the Colorado River. Denver is called the Mile High City.
 
 ## Questions
 
 Type: recall
-Q: Where is Atlanta, and what is it best known for?
-A: United States. Civil rights history, Coca-Cola, CNN and a mega airport hub.
-Choices: United States. Wall Street, the Statue of Liberty, five boroughs and Broadway. ; United States. Jazz, Mardi Gras and the French Quarter near the Mississippi mouth.
-Why: Atlanta sits on open plains and with a historic old town, at about 33.7°N, 84.4°W. Place it on the map before you recall the country. Anchor Atlanta to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is Philadelphia, and what is it best known for?
-A: United States. Independence Hall and the Liberty Bell.
-Choices: Mexico. Colourful hillside colonial town with tunnels and silver history. ; Canada. Capital on the Ottawa River with Parliament Hill and the Rideau Canal.
-Why: Philadelphia sits on a river and with a historic old town, at about 40°N, 75.2°W. Place it on the map before you recall the country. Anchor Philadelphia to United States first, then to Liberty Bell.
-
-Type: recall
-Q: Where is New Orleans, and what is it best known for?
-A: United States. Jazz, Mardi Gras and the French Quarter near the Mississippi mouth.
-Choices: Mexico. Rich indigenous culture, mezcal and food. ; Canada. Newfoundland's colourful harbour city and one of North America's oldest.
-Why: New Orleans sits on a river, on a coast and in a tropical climate, at about 30°N, 90.1°W. Place it on the map before you recall the country. Anchor New Orleans to United States first, then to St. Louis Cathedral.
-
-Type: recall
-Q: Where is Las Vegas, and what is it best known for?
-A: United States. Casinos and entertainment in the Mojave Desert.
-Choices: United States. The Alamo and the River Walk. ; Mexico. Talavera tiles, mole sauce and volcano views.
-Why: Las Vegas sits in or beside a desert and with a big skyline, at about 36.2°N, 115.1°W. Place it on the map before you recall the country. Anchor Las Vegas to United States first, then to STRAT Tower.
-
-Type: recall
-Q: Where is Denver, and what is it best known for?
-A: United States. The Mile High City at the foot of the Rocky Mountains.
-Choices: Canada. French-speaking island city of festivals and Old Montreal. ; Canada. The capital of New Brunswick on the Saint John River.
-Why: Denver sits near mountains, at about 39.7°N, 105°W. Place it on the map before you recall the country. Anchor Denver to United States first, then to what it is known for.
+Q: Atlanta was burned in 1864. How did it become one of the South's leading cities again?
+A: It rebuilt as a railway and business hub of the New South, became the centre of the civil rights movement, and later grew around the world's busiest airport and companies like Coca-Cola and Delta.
+Why: Transport has always been its advantage.
 
 Type: short
-Q: Which city is known for this: civil rights history, Coca-Cola, CNN and a mega airport hub?
-A: Atlanta, United States.
-Also: Atlanta
-Choices: Minneapolis, United States. ; Miami, United States.
-Why: Atlanta sits on open plains and with a historic old town, at about 33.7°N, 84.4°W. Place it on the map before you recall the country. Anchor Atlanta to United States first, then to what it is known for.
+Q: What are eds and meds, the base of Philadelphia's modern economy?
+A: Universities and hospitals.
+Also: education and medicine ; universities and hospitals
+Why: They replaced much of its old manufacturing.
 
 Type: short
-Q: Which city is known for this: independence Hall and the Liberty Bell?
-A: Philadelphia, United States.
-Also: Philadelphia
-Choices: Fredericton, Canada. ; Calgary, Canada.
-Why: Philadelphia sits on a river and with a historic old town, at about 40°N, 75.2°W. Place it on the map before you recall the country. Anchor Philadelphia to United States first, then to Liberty Bell.
+Q: Which three cultures mixed in New Orleans to produce jazz and Creole food?
+A: African, Caribbean and European, especially French and Spanish.
+Also: African, Caribbean and European
+Why: Its port connected all three worlds.
 
 Type: short
-Q: Which city is known for this: jazz, Mardi Gras and the French Quarter near the Mississippi mouth?
-A: New Orleans, United States.
-Also: New Orleans
-Choices: Kansas City, United States. ; Kelowna, Canada.
-Why: New Orleans sits on a river, on a coast and in a tropical climate, at about 30°N, 90.1°W. Place it on the map before you recall the country. Anchor New Orleans to United States first, then to St. Louis Cathedral.
+Q: Which reservoir supplies most of Las Vegas's water?
+A: Lake Mead, on the Colorado River.
+Also: Lake Mead
+Why: It was created by the Hoover Dam.
 
 Type: short
-Q: Which city is known for this: casinos and entertainment in the Mojave Desert?
-A: Las Vegas, United States.
-Also: Las Vegas
-Choices: Houston, United States. ; Phoenix, United States.
-Why: Las Vegas sits in or beside a desert and with a big skyline, at about 36.2°N, 115.1°W. Place it on the map before you recall the country. Anchor Las Vegas to United States first, then to STRAT Tower.
-
-Type: short
-Q: Which city is known for this: the Mile High City at the foot of the Rocky Mountains?
-A: Denver, United States.
-Also: Denver
-Choices: Detroit, United States. ; Yellowknife, Canada.
-Why: Denver sits near mountains, at about 39.7°N, 105°W. Place it on the map before you recall the country. Anchor Denver to United States first, then to what it is known for.
+Q: Why is Denver called the Mile High City?
+A: It sits about one mile, roughly 1,600 metres, above sea level.
+Also: it is one mile above sea level
+Why: It lies at the foot of the Rockies.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Atlanta, Philadelphia, New Orleans, Las Vegas).
-Model: Where is Atlanta, and what is it best known for? United States. Civil rights history, Coca-Cola, CNN and a mega airport hub. Where is Philadelphia, and what is it best known for? United States. Independence Hall and the Liberty Bell. Where is New Orleans, and what is it best known for? United States. Jazz, Mardi Gras and the French Quarter near the Mississippi mouth.
-
-Type: explain
-Q: Compare Atlanta and Philadelphia. What is each one, and what is the key difference between them?
-Model: Where is Atlanta, and what is it best known for? United States. Civil rights history, Coca-Cola, CNN and a mega airport hub. Where is Philadelphia, and what is it best known for? United States. Independence Hall and the Liberty Bell.
-
-Type: explain
-Q: Compare New Orleans and Las Vegas. What is each one, and what is the key difference between them?
-Model: Where is New Orleans, and what is it best known for? United States. Jazz, Mardi Gras and the French Quarter near the Mississippi mouth. Where is Las Vegas, and what is it best known for? United States. Casinos and entertainment in the Mojave Desert.
+Q: In two to four sentences of your own, explain why successful cities often outgrow their first reason for existing.
+Model: Many cities began for one reason, like a railway or a gold rush. As that reason fades, successful cities find new industries, like Atlanta's airport or Philadelphia's universities and hospitals. Cities that fail to reinvent themselves decline.

@@ -30,6 +30,7 @@
 "calculus-linear-algebra-concepts": "g-science",
 "business-economics-finance": "g-society",
 "corporate-finance-valuation": "g-society",
+"financial-accounting": "g-society",
 "canadian-civics-deep-dive": "g-society",
 "arts-music-theatre": "g-culture",
 "comedy": "g-culture",
@@ -37,6 +38,7 @@
 "core-general-knowledge-250": "g-culture",
 "chess-rules-pieces-openings": "g-strategy-games",
 "culinary-food-science": "g-life-skills",
+"first-aid-wilderness-survival": "g-life-skills",
 "adult-essentials-economy-news-li": "g-life-skills",
 "medicine-clinical-reasoning": "g-professions-trade-craft",
 "law-contracts": "g-professions-trade-craft",
@@ -46,5 +48,6 @@
 "pre-course-biology": "g-pre-course-foundations",
 "pre-course-philosophy-ethics": "g-pre-course-foundations",
 "aviation-airline-economics": "g-logistics-infrastructure",
-"energy-commodities": "g-hidden-industry-economics"
+"energy-commodities": "g-hidden-industry-economics",
+"food-agricultural-supply-chains": "g-everyday-systems"
 }

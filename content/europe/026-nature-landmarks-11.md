@@ -2,7 +2,7 @@
 id: nature-landmarks-11
 title: Europe's edges: peninsulas, islands and narrow seas
 unit: nature-landmarks
-visuals: cmap:Strait of Messina ; Øresund ; Skagerrak and Kattegat ; Jutland ; Crimea ; Kola Peninsula ; Peloponnese ; Brittany | map:Ireland ; Iceland ; Denmark ; Russia ; Italy | links
+visuals: photo:Strait of Messina | map:Ireland ; Iceland ; Denmark ; Russia ; Italy | links
 builds_on: nature-landmarks-10
 ---
 

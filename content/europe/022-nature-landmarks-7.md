@@ -2,7 +2,7 @@
 id: nature-landmarks-7
 title: Volcanoes, plains and the breadbaskets of Europe
 unit: nature-landmarks
-visuals: cmap:Eyjafjallajökull ; Stromboli ; Galdhøpiggen ; Triglav ; North European Plain ; East European Plain ; Great Hungarian Plain ; Po Valley | map:Slovenia ; Ukraine ; Hungary ; Germany ; Belarus ; Russia ; Poland ; France ; Spain | links
+visuals: photo:Eyjafjallajökull | map:Slovenia ; Ukraine ; Hungary ; Germany ; Belarus ; Russia ; Poland ; France ; Spain | links
 builds_on: nature-landmarks-6
 ---
 

@@ -2,7 +2,7 @@
 id: seven-wonders-2
 title: Great Wall of China, Petra and Colosseum
 unit: seven-wonders
-visuals: cmap:Great Wall of China ; Petra ; Colosseum ; Chichén Itzá ; Machu Picchu ; Taj Mahal ; Christ the Redeemer | map:China | links
+visuals: photo:Petra | map:China | links
 builds_on: seven-wonders-1
 ---
 

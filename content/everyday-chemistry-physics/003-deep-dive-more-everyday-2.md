@@ -2,7 +2,7 @@
 id: deep-dive-more-everyday-2
 title: Refrigerator, Bleach and Why salt melts ice
 unit: deep-dive-more-everyday
-visuals: cmap:Refrigerator ; Bleach ; Why salt melts ice ; Diffusion ; Buoyancy ; Friction | links
+visuals: photo:Refrigerator | links
 builds_on: deep-dive-more-everyday-1
 ---
 

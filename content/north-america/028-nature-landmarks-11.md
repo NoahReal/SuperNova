@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-11
-title: Great Basin Desert, Chihuahuan Desert and Arctic tundra
+title: Climate zones, currents and the continental divide
 unit: nature-landmarks
 visuals: cmap:Great Basin Desert ; Chihuahuan Desert ; Arctic tundra ; Boreal forest (Taiga) ; Temperate rainforest ; Tallgrass prairie ; Permafrost ; Hurricane Alley | map:Mexico ; Canada | links
 builds_on: nature-landmarks-10
@@ -10,98 +10,54 @@ builds_on: nature-landmarks-10
 
 In this lesson: Great Basin Desert, Chihuahuan Desert, Arctic tundra, Boreal forest (Taiga), Temperate rainforest, Tallgrass prairie, Permafrost, Hurricane Alley, Gulf Stream, Labrador Current, Continental Divide, Cordillera, Rocky Mountain Trench and Columbia Icefield.
 
+Why is Halifax so much colder than Bordeaux at the same latitude? Why does the Gulf coast get hurricanes? Why does a raindrop in the Rockies end up in one ocean or another? This lesson explains North America's climates through its winds, currents and mountains.
+
 ## The basic idea
 
-Great Basin Desert: Largest US desert, a cold desert.
+The continent has bands of natural zones. In the far north is Arctic tundra, treeless, with permafrost, ground that stays frozen all year; thawing permafrost now damages roads and buildings and releases greenhouse gases. South of it is the boreal forest, or taiga, a vast belt of conifers across Canada and Alaska, the largest intact forest on earth. On the Pacific coast, heavy rain produces temperate rainforest with giant trees. In the middle, the tallgrass prairie once covered the Plains; almost all of it has been ploughed into farmland. In the south-west are the deserts: the Great Basin, cold and high, and the Chihuahuan, the largest in North America, across the US-Mexico border.
 
-Chihuahuan Desert: Largest desert in North America.
+## How it works
 
-Arctic tundra: Treeless, permafrost region of the far north.
+Ocean currents explain the coastal climates. The Gulf Stream carries warm water up the US east coast and across to Europe. The Labrador Current carries cold Arctic water south past Newfoundland and Nova Scotia, which is why Atlantic Canada is much colder than western Europe at the same latitude, and why the meeting of the two currents off Newfoundland produces thick fog.
 
-Boreal forest (Taiga): Huge coniferous forest belt across Canada and Alaska.
+Hurricane Alley, the warm Atlantic and Gulf of Mexico, breeds hurricanes from June to November; warm water is their fuel.
 
-Temperate rainforest: Wet, giant-tree forests of the Pacific coast like the Great Bear Rainforest.
+The mountains divide the continent's water. The Cordillera is the whole western mountain system. Along its crest runs the Continental Divide: rain falling west of it flows to the Pacific, east of it to the Atlantic or Gulf. The Columbia Icefield, in the Canadian Rockies, sends water to three oceans: the Pacific, Atlantic via Hudson Bay, and Arctic. The Rocky Mountain Trench is a long, straight valley along the west side of the Canadian Rockies.
 
-Tallgrass prairie: Grassland once covering the Midwest, now mostly farmland.
+## Watch out for
 
-Permafrost: Permanently frozen ground across much of the Arctic, now thawing with climate change.
-
-## More to know
-
-Hurricane Alley: Warm Atlantic and Caribbean waters where hurricanes form.
-
-Gulf Stream: Warm current from the Gulf of Mexico up the east coast to Europe.
-
-Labrador Current: Cold Arctic current along Labrador and Newfoundland that brings icebergs.
-
-Continental Divide: Line along the Rockies separating rivers flowing to the Pacific from those flowing east.
-
-Cordillera: The whole western mountain system of North America.
-
-Rocky Mountain Trench: Long valley running along the west side of the Canadian Rockies.
-
-Columbia Icefield: Largest icefield in the Rockies, with the Athabasca Glacier.
+Permafrost is permanently frozen ground, not just snow. The Labrador Current is cold; the Gulf Stream is warm. The Chihuahuan, not the Mojave, is the largest North American desert.
 
 ## Questions
 
-Type: short
-Q: Largest US desert, a cold desert. Which natural wonder or landmark is this?
-A: Great Basin Desert
-Choices: Interior Plains ; Statue of Liberty
+Type: recall
+Q: Why is Atlantic Canada much colder than western Europe at the same latitude?
+A: The cold Labrador Current flows south past it, while western Europe is warmed by the Gulf Stream and North Atlantic Drift.
+Why: Ocean currents matter as much as latitude.
 
 Type: short
-Q: Largest desert in North America. Which natural wonder or landmark is this?
-A: Chihuahuan Desert
-Choices: Copper Canyon ; Baffin Island
+Q: What is the Continental Divide?
+A: The line along the crest of the western mountains that separates rivers flowing to the Pacific from those flowing to the Atlantic or Gulf.
+Also: the divide between Pacific and Atlantic drainage
+Why: A raindrop's side of the divide decides its ocean.
 
 Type: short
-Q: Treeless, permafrost region of the far north. Which natural wonder or landmark is this?
-A: Arctic tundra
-Choices: Great Lakes ; Percé Rock
+Q: Which icefield sends water to three oceans?
+A: The Columbia Icefield.
+Also: Columbia Icefield
+Why: Its meltwater flows to the Pacific, Hudson Bay and the Arctic.
+
+Type: recall
+Q: Why is thawing permafrost a problem?
+A: Roads and buildings built on frozen ground sink and crack, and thawing soil releases carbon dioxide and methane that add to warming.
+Why: Much of Canada's and Alaska's north sits on permafrost.
 
 Type: short
-Q: Wet, giant-tree forests of the Pacific coast like the Great Bear Rainforest. Which natural wonder or landmark is this?
-A: Temperate rainforest
-Choices: Lake Champlain ; Aleutian Islands
-
-Type: short
-Q: Grassland once covering the Midwest, now mostly farmland. Which natural wonder or landmark is this?
-A: Tallgrass prairie
-Choices: Golden Gate Bridge ; Labrador Sea
-
-Type: short
-Q: Warm Atlantic and Caribbean waters where hurricanes form. Which natural wonder or landmark is this?
-A: Hurricane Alley
-Choices: L'Anse aux Meadows ; Long Island
-
-Type: short
-Q: Warm current from the Gulf of Mexico up the east coast to Europe. Which natural wonder or landmark is this?
-A: Gulf Stream
-Choices: Central Valley ; Temperate rainforest
-
-Type: short
-Q: Cold Arctic current along Labrador and Newfoundland that brings icebergs. Which natural wonder or landmark is this?
-A: Labrador Current
-Choices: Great Lakes-St. Lawrence Lowlands ; Lake Nicaragua
-
-Type: short
-Q: The whole western mountain system of North America. Which natural wonder or landmark is this?
-A: Cordillera
-Choices: Cape Spear ; Victoria Island
-
-Type: short
-Q: Long valley running along the west side of the Canadian Rockies. Which natural wonder or landmark is this?
-A: Rocky Mountain Trench
-Choices: Chichén Itzá ; Lesser Antilles
+Q: What fuels hurricanes in Hurricane Alley?
+A: Warm ocean water.
+Also: warm water
+Why: The Atlantic and Gulf are warmest from June to November.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Basin Desert, Chihuahuan Desert, Arctic tundra, Boreal forest (Taiga)).
-Model: Great Basin Desert: Largest US desert, a cold desert. Chihuahuan Desert: Largest desert in North America. Arctic tundra: Treeless, permafrost region of the far north.
-
-Type: explain
-Q: Compare Great Basin Desert and Chihuahuan Desert. What is each one, and what is the key difference between them?
-Model: Great Basin Desert: Largest US desert, a cold desert. Chihuahuan Desert: Largest desert in North America.
-
-Type: explain
-Q: Compare Arctic tundra and Boreal forest (Taiga). What is each one, and what is the key difference between them?
-Model: Arctic tundra: Treeless, permafrost region of the far north. Boreal forest (Taiga): Huge coniferous forest belt across Canada and Alaska.
+Q: In two to four sentences of your own, explain how ocean currents shape North America's coastal climates.
+Model: The warm Gulf Stream keeps the south-east coast mild and carries heat toward Europe. The cold Labrador Current chills Atlantic Canada and brings fog where it meets warm water. So places at the same latitude can have very different climates.

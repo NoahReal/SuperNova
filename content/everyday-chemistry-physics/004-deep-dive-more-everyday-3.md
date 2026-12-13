@@ -2,7 +2,7 @@
 id: deep-dive-more-everyday-3
 title: Insulation, Light bulbs and Sound
 unit: deep-dive-more-everyday
-visuals: cmap:Insulation ; Light bulbs ; Sound ; Combustion ; pH of foods | links
+visuals: photo:Combustion | links
 builds_on: deep-dive-more-everyday-2
 ---
 

@@ -1,6 +1,6 @@
 ---
 id: north-america-5
-title: Austin, San Diego and Portland
+title: Austin, San Diego, Portland, Salt Lake City and Pittsburgh
 unit: north-america
 visuals: cmap:Austin ; San Diego ; Portland ; Salt Lake City ; Pittsburgh | map:United States | links
 builds_on: north-america-4
@@ -11,117 +11,58 @@ photo_from: international-cities/north-america-5
 
 In this lesson: Austin, San Diego, Portland, Salt Lake City and Pittsburgh.
 
+These five mid-sized cities are often held up as models, each for a different reason: tech growth, military and biotech, urban planning, a religious founding and an industrial turnaround. Together they show the different ways American cities succeed.
+
 ## The basic idea
 
-Where is Austin, and what is it best known for? United States. Live music capital and a growing tech hub, and the Texas capital.
+Austin, the capital of Texas, grew from a government and university town into one of the hottest tech hubs in the country, with Tesla, Apple and Dell facilities. Its fast growth has also brought high housing costs and traffic, the typical price of success.
 
-Where is San Diego, and what is it best known for? United States. Mild coast, naval base and the Mexican border next door.
+San Diego, beside the Mexican border, combines one of the largest US Navy concentrations, a large biotech and research cluster and a cross-border economy with Tijuana.
 
-Where is Portland, and what is it best known for? United States. Rose city of food carts, bridges and Mount Hood views.
-
-Where is Salt Lake City, and what is it best known for? United States. Headquarters of the Latter-day Saints, below the Wasatch Range.
-
-Where is Pittsburgh, and what is it best known for? United States. The steel city of rivers and more than 400 bridges.
+Portland, Oregon, is known for its urban growth boundary, set in the 1970s to stop sprawl and protect farmland and forests, along with light rail and bike lanes. It is a test case for planning, with debates about housing costs and homelessness.
 
 ## How it works
 
-Austin: Austin sits on open plains, at about 30.3°N, 97.7°W. Place it on the map before you recall the country.
+Salt Lake City was founded in 1847 by Mormon pioneers led by Brigham Young, and it is still the headquarters of the Church of Jesus Christ of Latter-day Saints. It hosted the 2002 Winter Olympics and will host them again in 2034, and it has a growing tech sector nicknamed Silicon Slopes.
 
-San Diego: San Diego sits on a coast, at about 32.7°N, 117.2°W. Place it on the map before you recall the country.
+Pittsburgh is the classic comeback. It was the steel capital of the world, where the Monongahela and Allegheny rivers form the Ohio. When the steel mills closed in the 1980s it lost huge numbers of jobs, but its universities, Carnegie Mellon and the University of Pittsburgh, turned it into a centre for robotics, AI and medicine.
 
-Portland: Portland sits on a river and near mountains, at about 45.5°N, 122.7°W. Place it on the map before you recall the country.
-
-Salt Lake City: Salt Lake City sits near mountains, at about 40.8°N, 111.9°W. Place it on the map before you recall the country.
-
-Pittsburgh: Pittsburgh sits on a river, at about 40.4°N, 80°W. Place it on the map before you recall the country.
+The lesson: universities and research often anchor a city's second life after its first industry fades.
 
 ## Watch out for
 
-Austin: Anchor Austin to United States first, then to what it is known for.
-
-San Diego: Anchor San Diego to United States first, then to what it is known for.
-
-Portland: Anchor Portland to United States first, then to what it is known for.
-
-Salt Lake City: Anchor Salt Lake City to United States first, then to what it is known for.
-
-Pittsburgh: Anchor Pittsburgh to United States first, then to what it is known for.
+Portland, Oregon is different from Portland, Maine. Austin is the capital of Texas, not Houston or Dallas. Pittsburgh's three rivers are the Allegheny, the Monongahela and the Ohio they form.
 
 ## Questions
 
 Type: recall
-Q: Where is Austin, and what is it best known for?
-A: United States. Live music capital and a growing tech hub, and the Texas capital.
-Choices: United States. Music City, the home of country music. ; Canada. Newfoundland's colourful harbour city and one of North America's oldest.
-Why: Austin sits on open plains, at about 30.3°N, 97.7°W. Place it on the map before you recall the country. Anchor Austin to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is San Diego, and what is it best known for?
-A: United States. Mild coast, naval base and the Mexican border next door.
-Choices: United States. A major banking centre in the Carolinas. ; Canada. The capital of New Brunswick on the Saint John River.
-Why: San Diego sits on a coast, at about 32.7°N, 117.2°W. Place it on the map before you recall the country. Anchor San Diego to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is Portland, and what is it best known for?
-A: United States. Rose city of food carts, bridges and Mount Hood views.
-Choices: Canada. Alberta's capital, with the huge West Edmonton Mall. ; United States. Civil rights history, Coca-Cola, CNN and a mega airport hub.
-Why: Portland sits on a river and near mountains, at about 45.5°N, 122.7°W. Place it on the map before you recall the country. Anchor Portland to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is Salt Lake City, and what is it best known for?
-A: United States. Headquarters of the Latter-day Saints, below the Wasatch Range.
-Choices: Canada. Birthplace of Confederation, the capital of Prince Edward Island. ; Canada. Alberta's capital, with the huge West Edmonton Mall.
-Why: Salt Lake City sits near mountains, at about 40.8°N, 111.9°W. Place it on the map before you recall the country. Anchor Salt Lake City to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is Pittsburgh, and what is it best known for?
-A: United States. The steel city of rivers and more than 400 bridges.
-Choices: United States. Mild coast, naval base and the Mexican border next door. ; United States. Hot-air balloon fiesta and desert mountains.
-Why: Pittsburgh sits on a river, at about 40.4°N, 80°W. Place it on the map before you recall the country. Anchor Pittsburgh to United States first, then to what it is known for.
+Q: How did Pittsburgh recover after its steel mills closed?
+A: Its universities, especially Carnegie Mellon and the University of Pittsburgh, built new industries in robotics, AI and medicine.
+Why: Research replaced steel as its engine.
 
 Type: short
-Q: Which city is known for this: live music capital and a growing tech hub, and the Texas capital?
-A: Austin, United States.
-Also: Austin
-Choices: Charlotte, United States. ; Cleveland, United States.
-Why: Austin sits on open plains, at about 30.3°N, 97.7°W. Place it on the map before you recall the country. Anchor Austin to United States first, then to what it is known for.
+Q: What is Portland's urban growth boundary for?
+A: To limit sprawl and protect the surrounding farmland and forests.
+Also: to stop sprawl ; limit sprawl
+Why: It was set up in the 1970s.
 
 Type: short
-Q: Which city is known for this: mild coast, naval base and the Mexican border next door?
-A: San Diego, United States.
-Also: San Diego
-Choices: Yellowknife, Canada. ; Guanajuato, Mexico.
-Why: San Diego sits on a coast, at about 32.7°N, 117.2°W. Place it on the map before you recall the country. Anchor San Diego to United States first, then to what it is known for.
+Q: Who founded Salt Lake City in 1847?
+A: Mormon pioneers led by Brigham Young.
+Also: Mormon pioneers ; Brigham Young ; Latter-day Saints
+Why: It is still the church's headquarters.
 
 Type: short
-Q: Which city is known for this: rose city of food carts, bridges and Mount Hood views?
-A: Portland, United States.
-Also: Portland
-Choices: Denver, United States. ; Guatemala City, Guatemala.
-Why: Portland sits on a river and near mountains, at about 45.5°N, 122.7°W. Place it on the map before you recall the country. Anchor Portland to United States first, then to what it is known for.
+Q: Which Texas city grew from a capital and university town into a major tech hub?
+A: Austin.
+Why: Tesla, Apple and Dell have major facilities there.
 
 Type: short
-Q: Which city is known for this: headquarters of the Latter-day Saints, below the Wasatch Range?
-A: Salt Lake City, United States.
-Also: Salt Lake City
-Choices: Halifax, Canada. ; San José, Costa Rica.
-Why: Salt Lake City sits near mountains, at about 40.8°N, 111.9°W. Place it on the map before you recall the country. Anchor Salt Lake City to United States first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: the steel city of rivers and more than 400 bridges?
-A: Pittsburgh, United States.
-Also: Pittsburgh
-Choices: Quebec City, Canada. ; Mérida, Mexico.
-Why: Pittsburgh sits on a river, at about 40.4°N, 80°W. Place it on the map before you recall the country. Anchor Pittsburgh to United States first, then to what it is known for.
+Q: Which two rivers meet at Pittsburgh to form the Ohio?
+A: The Allegheny and the Monongahela.
+Also: Allegheny and Monongahela ; Monongahela and Allegheny
+Why: The meeting point is called the Point.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Austin, San Diego, Portland, Salt Lake City).
-Model: Where is Austin, and what is it best known for? United States. Live music capital and a growing tech hub, and the Texas capital. Where is San Diego, and what is it best known for? United States. Mild coast, naval base and the Mexican border next door. Where is Portland, and what is it best known for? United States. Rose city of food carts, bridges and Mount Hood views.
-
-Type: explain
-Q: Compare Austin and San Diego. What is each one, and what is the key difference between them?
-Model: Where is Austin, and what is it best known for? United States. Live music capital and a growing tech hub, and the Texas capital. Where is San Diego, and what is it best known for? United States. Mild coast, naval base and the Mexican border next door.
-
-Type: explain
-Q: Compare Portland and Salt Lake City. What is each one, and what is the key difference between them?
-Model: Where is Portland, and what is it best known for? United States. Rose city of food carts, bridges and Mount Hood views. Where is Salt Lake City, and what is it best known for? United States. Headquarters of the Latter-day Saints, below the Wasatch Range.
+Q: In two to four sentences of your own, explain why universities often help a city recover after its main industry declines.
+Model: Universities train skilled workers and produce research that new companies can use. When an old industry like steel fades, they can seed new fields like robotics and medicine. Pittsburgh is a clear example of this second life.

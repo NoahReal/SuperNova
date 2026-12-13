@@ -2,7 +2,7 @@
 id: nature-landmarks-4
 title: Europe's landmarks and the stories behind them
 unit: nature-landmarks
-visuals: cmap:Lake Ladoga ; Black Forest ; Eiffel Tower ; Colosseum ; Acropolis ; Sagrada Família ; Big Ben ; Stonehenge | map:Germany | links
+visuals: photo:Lake Ladoga | map:Germany | links
 builds_on: nature-landmarks-3
 ---
 

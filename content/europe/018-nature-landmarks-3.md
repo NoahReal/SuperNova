@@ -2,7 +2,7 @@
 id: nature-landmarks-3
 title: Straits, peninsulas, islands and lakes
 unit: nature-landmarks
-visuals: cmap:Strait of Gibraltar ; Bosphorus ; Iberian Peninsula ; Scandinavian Peninsula ; Italian Peninsula ; Balkan Peninsula ; Sicily ; Sardinia | map:Switzerland ; Portugal ; Norway ; France ; Spain | links
+visuals: photo:Strait of Gibraltar | map:Switzerland ; Portugal ; Norway ; France ; Spain | links
 builds_on: nature-landmarks-2
 ---
 

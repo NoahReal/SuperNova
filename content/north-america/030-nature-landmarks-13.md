@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-13
-title: Glacier National Park, Jasper National Park and Wood Buffalo National Park
+title: Parks, fault lines and the lines on the map
 unit: nature-landmarks
 visuals: cmap:Glacier National Park ; Jasper National Park ; Wood Buffalo National Park ; Fundy National Park ; PEI National Park ; Algonquin Provincial Park ; Cenotes ; Copper Canyon | map:Switzerland ; Bahamas ; Mexico ; Canada ; Belize | links
 builds_on: nature-landmarks-12
@@ -10,102 +10,55 @@ builds_on: nature-landmarks-12
 
 In this lesson: Glacier National Park, Jasper National Park, Wood Buffalo National Park, Fundy National Park, PEI National Park, Algonquin Provincial Park, Cenotes, Copper Canyon, Mesoamerican Barrier Reef, New Madrid Seismic Zone, Cascadia Subduction Zone, Latitude 49th parallel, Canada-US border, Time zones of North America, Arctic Circle and Tropic of Cancer.
 
+This lesson ties together protected places, hidden dangers and invisible lines. Some parks protect whole ecosystems; some fault lines threaten whole regions; and some lines on the map, like the 49th parallel, were decided by treaty rather than nature.
+
 ## The basic idea
 
-Glacier National Park: Montana park joined with Canada's Waterton Lakes as an International Peace Park.
+North America's great parks protect very different worlds. Wood Buffalo, across Alberta and the Northwest Territories, is Canada's largest national park, bigger than Switzerland, and home to the last wild herds of wood bison and the only nesting site of whooping cranes. Jasper, in the Rockies, is the largest park in the Canadian Rockies. Glacier National Park in Montana is losing its glaciers fast as the climate warms. Fundy National Park shows the world's highest tides; PEI National Park protects red sand dunes and beaches. Algonquin, in Ontario, is a provincial park of lakes and canoe routes.
 
-Jasper National Park: Largest national park in the Canadian Rockies.
+Mexico and Central America add three wonders: the cenotes of the Yucatán, sinkholes that were the Maya's water supply and sacred places; the Copper Canyon in northern Mexico, a system of canyons larger and deeper in places than the Grand Canyon; and the Mesoamerican Barrier Reef, the largest reef in the Western Hemisphere, along Mexico, Belize, Guatemala and Honduras.
 
-Wood Buffalo National Park: Canada's largest national park, bigger than Switzerland.
+## How it works
 
-Fundy National Park: New Brunswick park on the Bay of Fundy.
+Two fault zones are quiet threats. The Cascadia Subduction Zone, off the coast from Vancouver Island to northern California, last produced a massive earthquake and tsunami in January 1700; it could produce another of magnitude 9. The New Madrid Seismic Zone in the central US caused powerful earthquakes in 1811 and 1812 that briefly made the Mississippi seem to run backwards.
 
-PEI National Park: Beaches and dunes on PEI's north shore, including Green Gables.
+The lines on the map are mostly treaties. The Canada-US border, the longest international border in the world at about 8,900 km, follows the 49th parallel from Lake of the Woods to the Pacific, set by treaties in 1818 and 1846. The Arctic Circle crosses northern Canada and Alaska; the Tropic of Cancer passes through Mexico. North America has six main time zones, from Newfoundland's unusual half-hour zone to Hawaii's.
 
-Algonquin Provincial Park: Ontario's famous lake-and-forest canoe park.
+## Watch out for
 
-Cenotes: Sinkholes filled with water across the Yucatán.
-
-Copper Canyon: Group of canyons in northern Mexico bigger than the Grand Canyon.
-
-## More to know
-
-Mesoamerican Barrier Reef: Second-largest barrier reef in the world, off Belize and Mexico.
-
-New Madrid Seismic Zone: Earthquake zone in the central US.
-
-Cascadia Subduction Zone: Fault off the Pacific Northwest capable of a giant earthquake.
-
-Latitude 49th parallel: Line forming much of the western Canada-US border.
-
-Canada-US border: World's longest international land border at about 8,890 km.
-
-Time zones of North America: From Newfoundland Time (UTC-3:30) to Hawaii; Atlantic Time covers the Maritimes.
-
-Arctic Circle: Latitude 66.5°N, above which the sun doesn't set on the summer solstice.
-
-Tropic of Cancer: Latitude 23.4°N, passing through Mexico and the Bahamas.
+Newfoundland's time zone is offset by half an hour. Wood Buffalo is in Alberta and the Northwest Territories. The 49th parallel is the border only in the west; in the east the border follows rivers and the Great Lakes.
 
 ## Questions
 
-Type: short
-Q: Montana park joined with Canada's Waterton Lakes as an International Peace Park. Which natural wonder or landmark is this?
-A: Glacier National Park
-Choices: Labrador Sea ; Chihuahuan Desert
+Type: recall
+Q: Why do scientists worry about the Cascadia Subduction Zone?
+A: It could produce a magnitude 9 earthquake and tsunami along the Pacific Northwest coast; the last one struck in 1700, and cities like Vancouver, Seattle and Portland have grown since.
+Why: The 1700 tsunami reached Japan.
 
 Type: short
-Q: Largest national park in the Canadian Rockies. Which natural wonder or landmark is this?
-A: Jasper National Park
-Choices: Ellesmere Island ; Zion National Park
+Q: Which line forms the Canada-US border from Lake of the Woods to the Pacific?
+A: The 49th parallel.
+Also: 49th parallel ; 49 degrees north
+Why: It was set by treaties in 1818 and 1846.
 
 Type: short
-Q: New Brunswick park on the Bay of Fundy. Which natural wonder or landmark is this?
-A: Fundy National Park
-Choices: Wood Buffalo National Park ; Alaska Range
+Q: Which is Canada's largest national park?
+A: Wood Buffalo National Park.
+Also: Wood Buffalo
+Why: It is bigger than Switzerland.
 
 Type: short
-Q: Beaches and dunes on PEI's north shore, including Green Gables. Which natural wonder or landmark is this?
-A: PEI National Park
-Choices: Northwest Passage ; Bering Sea and Strait
+Q: What were the cenotes of the Yucatán to the Maya?
+A: Sinkholes that gave them fresh water and were sacred places.
+Also: water sources ; sacred wells
+Why: The Yucatán has no surface rivers.
 
 Type: short
-Q: Sinkholes filled with water across the Yucatán. Which natural wonder or landmark is this?
-A: Cenotes
-Choices: Long Island ; Florida Peninsula
-
-Type: short
-Q: Second-largest barrier reef in the world, off Belize and Mexico. Which natural wonder or landmark is this?
-A: Mesoamerican Barrier Reef
-Choices: Hudson Bay Lowlands ; Colorado Plateau
-
-Type: short
-Q: Earthquake zone in the central US. Which natural wonder or landmark is this?
-A: New Madrid Seismic Zone
-Choices: PEI National Park ; Hurricane Alley
-
-Type: short
-Q: Line forming much of the western Canada-US border. Which natural wonder or landmark is this?
-A: Latitude 49th parallel
-Choices: Lake Louise ; Mount Logan
-
-Type: short
-Q: World's longest international land border at about 8,890 km. Which natural wonder or landmark is this?
-A: Canada-US border
-Choices: Bering Sea and Strait ; Newfoundland
-
-Type: short
-Q: Latitude 66.5°N, above which the sun doesn't set on the summer solstice. Which natural wonder or landmark is this?
-A: Arctic Circle
-Choices: Mount Logan ; St. Lawrence River
+Q: Which is the largest reef in the Western Hemisphere?
+A: The Mesoamerican Barrier Reef.
+Also: Mesoamerican Barrier Reef ; Belize Barrier Reef
+Why: It runs along Mexico, Belize, Guatemala and Honduras.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Glacier National Park, Jasper National Park, Wood Buffalo National Park, Fundy National Park).
-Model: Glacier National Park: Montana park joined with Canada's Waterton Lakes as an International Peace Park. Jasper National Park: Largest national park in the Canadian Rockies. Wood Buffalo National Park: Canada's largest national park, bigger than Switzerland.
-
-Type: explain
-Q: Compare Glacier National Park and Jasper National Park. What is each one, and what is the key difference between them?
-Model: Glacier National Park: Montana park joined with Canada's Waterton Lakes as an International Peace Park. Jasper National Park: Largest national park in the Canadian Rockies.
-
-Type: explain
-Q: Compare Wood Buffalo National Park and Fundy National Park. What is each one, and what is the key difference between them?
-Model: Wood Buffalo National Park: Canada's largest national park, bigger than Switzerland. Fundy National Park: New Brunswick park on the Bay of Fundy.
+Q: In two to four sentences of your own, explain why many borders in North America are straight lines.
+Model: Much of the West was divided by treaty before it was settled, so negotiators used lines of latitude, like the 49th parallel. Straight lines were easy to agree on paper. In the east, older borders follow rivers and lakes instead.

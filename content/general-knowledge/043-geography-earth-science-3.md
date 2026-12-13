@@ -2,7 +2,7 @@
 id: geography-earth-science-3
 title: Deepest oceanic trench, Largest hot desert (core) and Ring of Fire (core)
 unit: geography-earth-science
-visuals: cmap:Deepest oceanic trench ; Largest hot desert (core) ; Ring of Fire (core) ; Greenhouse effect (core) ; Weather vs. climate ; Solstices and equinoxes ; Tides (core) ; Freshwater vs. saltwater | links
+visuals: photo:Greenhouse effect | links
 builds_on: geography-earth-science-2
 photo_from: core-general-knowledge-250/geography-earth-science-3
 ---

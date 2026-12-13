@@ -1,6 +1,6 @@
 ---
 id: north-america-9
-title: Cancún, Puebla and Oaxaca
+title: Mexico's historic and border cities
 unit: north-america
 visuals: cmap:Cancún ; Puebla ; Oaxaca ; Mérida ; Tijuana ; Guanajuato | map:Mexico | links
 builds_on: north-america-8
@@ -11,123 +11,50 @@ photo_from: international-cities/north-america-9
 
 In this lesson: Cancún, Puebla, Oaxaca, Mérida, Tijuana and Guanajuato.
 
+Mexico's smaller cities hold its deepest history: colonial silver towns, Indigenous cultures and a border city that has become a metropolis. Each shows a different side of the country beyond the capital.
+
 ## The basic idea
 
-Cancún, Mexico.: Caribbean resort strip near Maya ruins.
+The colonial cities grew rich on silver and faith. Guanajuato, in the central highlands, was one of the world's greatest silver-mining towns in the 1700s; its colourful streets and tunnels are a World Heritage site, and the first battles of Mexico's War of Independence were fought there in 1810. Puebla, east of Mexico City, was founded by the Spanish in 1531 and is famous for its painted tiles and for mole poblano sauce; it also gave its name to the battle of 5 May 1862, Cinco de Mayo, when Mexican forces defeated a French army.
 
-Where is Puebla, and what is it best known for? Mexico. Talavera tiles, mole sauce and volcano views.
-
-Where is Oaxaca, and what is it best known for? Mexico. Rich indigenous culture, mezcal and food.
-
-Where is Mérida, and what is it best known for? Mexico. Colonial Yucatán capital known as the White City.
-
-Where is Tijuana, and what is it best known for? Mexico. One of the world's busiest border crossings, beside San Diego.
-
-Where is Guanajuato, and what is it best known for? Mexico. Colourful hillside colonial town with tunnels and silver history.
+Oaxaca, in the south, is the heart of Indigenous Mexico, with Zapotec and Mixtec peoples, the ancient city of Monte Albán nearby, and a famous food culture. Mérida, in the Yucatán, is the capital of a region with a strong Maya heritage and a gateway to Maya ruins like Chichén Itzá and Uxmal.
 
 ## How it works
 
-Cancún: Cancún sits on a coast and in a tropical climate, at about 21.2°N, 86.8°W. Place it on the map before you recall the country.
-
-Puebla: Puebla sits with a historic old town and near mountains, at about 19°N, 98.2°W. Place it on the map before you recall the country.
-
-Oaxaca: Oaxaca sits with a historic old town and near mountains, at about 17.1°N, 96.7°W. Place it on the map before you recall the country.
-
-Mérida: Mérida sits in a tropical climate and with a historic old town, at about 21°N, 89.6°W. Place it on the map before you recall the country.
-
-Tijuana: Tijuana sits on a coast, at about 32.5°N, 117°W. Place it on the map before you recall the country.
-
-Guanajuato: Guanajuato sits with a historic old town and near mountains, at about 21°N, 101.3°W. Place it on the map before you recall the country.
+Two coastal cities show Mexico's modern economy. Cancún, built as a resort from the 1970s, draws millions of tourists to the Caribbean. Tijuana, across the border from San Diego, grew from a small town into a city of over two million, with factories making medical devices and electronics for the US market and one of the busiest border crossings in the world.
 
 ## Watch out for
 
-Cancún: Anchor Cancún to Mexico first, then to what it is known for.
-
-Puebla: Anchor Puebla to Mexico first, then to what it is known for.
-
-Oaxaca: Anchor Oaxaca to Mexico first, then to what it is known for.
-
-Mérida: Anchor Mérida to Mexico first, then to Chichén Itzá.
-
-Tijuana: Anchor Tijuana to Mexico first, then to what it is known for.
-
-Guanajuato: Anchor Guanajuato to Mexico first, then to what it is known for.
+Cinco de Mayo marks the battle of Puebla, not Mexico's independence, which is celebrated on 16 September. Mérida is in the Yucatán, not Oaxaca. Guanajuato is both a city and a state.
 
 ## Questions
 
 Type: short
-Q: Which city is known for this: caribbean resort strip near Maya ruins?
-A: Cancún, Mexico.
-Also: Cancún
-Choices: Anchorage, United States. ; Dallas, United States.
-Why: Cancún sits on a coast and in a tropical climate, at about 21.2°N, 86.8°W. Place it on the map before you recall the country. Anchor Cancún to Mexico first, then to what it is known for.
-
-Type: recall
-Q: Where is Puebla, and what is it best known for?
-A: Mexico. Talavera tiles, mole sauce and volcano views.
-Choices: Mexico. Birthplace of tequila and mariachi music. ; United States. The Mile High City at the foot of the Rocky Mountains.
-Why: Puebla sits with a historic old town and near mountains, at about 19°N, 98.2°W. Place it on the map before you recall the country. Anchor Puebla to Mexico first, then to what it is known for.
-
-Type: recall
-Q: Where is Oaxaca, and what is it best known for?
-A: Mexico. Rich indigenous culture, mezcal and food.
-Choices: United States. Hot-air balloon fiesta and desert mountains. ; Canada. Birthplace of Confederation, the capital of Prince Edward Island.
-Why: Oaxaca sits with a historic old town and near mountains, at about 17.1°N, 96.7°W. Place it on the map before you recall the country. Anchor Oaxaca to Mexico first, then to what it is known for.
-
-Type: recall
-Q: Where is Mérida, and what is it best known for?
-A: Mexico. Colonial Yucatán capital known as the White City.
-Choices: United States. Birthplace of the skyscraper, on Lake Michigan. ; United States. Headquarters of the Latter-day Saints, below the Wasatch Range.
-Why: Mérida sits in a tropical climate and with a historic old town, at about 21°N, 89.6°W. Place it on the map before you recall the country. Anchor Mérida to Mexico first, then to Chichén Itzá.
-
-Type: recall
-Q: Where is Tijuana, and what is it best known for?
-A: Mexico. One of the world's busiest border crossings, beside San Diego.
-Choices: United States. Hollywood and the film industry, with a sprawling freeway grid. ; United States. A desert metropolis among the hottest large US cities.
-Why: Tijuana sits on a coast, at about 32.5°N, 117°W. Place it on the map before you recall the country. Anchor Tijuana to Mexico first, then to what it is known for.
-
-Type: recall
-Q: Where is Guanajuato, and what is it best known for?
-A: Mexico. Colourful hillside colonial town with tunnels and silver history.
-Choices: Mexico. Birthplace of tequila and mariachi music. ; Mexico. Built on the Aztec capital Tenochtitlan at high altitude, one of the world's largest cities.
-Why: Guanajuato sits with a historic old town and near mountains, at about 21°N, 101.3°W. Place it on the map before you recall the country. Anchor Guanajuato to Mexico first, then to what it is known for.
+Q: What does Cinco de Mayo commemorate?
+A: The Mexican victory over a French army at the Battle of Puebla on 5 May 1862.
+Also: Battle of Puebla ; the battle of Puebla
+Why: Mexico's Independence Day is 16 September.
 
 Type: short
-Q: Which city is known for this: talavera tiles, mole sauce and volcano views?
-A: Puebla, Mexico.
-Also: Puebla
-Choices: Baltimore, United States. ; St. John's, Canada.
-Why: Puebla sits with a historic old town and near mountains, at about 19°N, 98.2°W. Place it on the map before you recall the country. Anchor Puebla to Mexico first, then to what it is known for.
+Q: Which Mexican city was one of the world's greatest silver-mining towns in the 1700s?
+A: Guanajuato.
+Why: The War of Independence's first battles were fought there in 1810.
 
 Type: short
-Q: Which city is known for this: rich indigenous culture, mezcal and food?
-A: Oaxaca, Mexico.
-Also: Oaxaca
-Choices: Toronto, Canada. ; Portland, United States.
-Why: Oaxaca sits with a historic old town and near mountains, at about 17.1°N, 96.7°W. Place it on the map before you recall the country. Anchor Oaxaca to Mexico first, then to what it is known for.
+Q: Which southern city is the heart of Indigenous Mexico, near the ancient site of Monte Albán?
+A: Oaxaca.
+Why: Zapotec and Mixtec peoples live in the region.
 
 Type: short
-Q: Which city is known for this: colonial Yucatán capital known as the White City?
-A: Mérida, Mexico.
-Also: Mérida
-Choices: Pittsburgh, United States. ; Charleston, United States.
-Why: Mérida sits in a tropical climate and with a historic old town, at about 21°N, 89.6°W. Place it on the map before you recall the country. Anchor Mérida to Mexico first, then to Chichén Itzá.
+Q: Which Mexican city lies across the border from San Diego?
+A: Tijuana.
+Why: It has one of the busiest border crossings in the world.
 
-Type: short
-Q: Which city is known for this: one of the world's busiest border crossings, beside San Diego?
-A: Tijuana, Mexico.
-Also: Tijuana
-Choices: Mexico City, Mexico. ; Los Angeles, United States.
-Why: Tijuana sits on a coast, at about 32.5°N, 117°W. Place it on the map before you recall the country. Anchor Tijuana to Mexico first, then to what it is known for.
+Type: recall
+Q: Why did Mexico's colonial cities like Guanajuato grow so rich?
+A: They sat on huge silver deposits that Spain mined and shipped across its empire.
+Why: Mexican silver flowed to Europe and Asia.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cancún, Puebla, Oaxaca, Mérida).
-Model: Cancún, Mexico.: Caribbean resort strip near Maya ruins. Where is Puebla, and what is it best known for? Mexico. Talavera tiles, mole sauce and volcano views. Where is Oaxaca, and what is it best known for? Mexico. Rich indigenous culture, mezcal and food.
-
-Type: explain
-Q: Compare Cancún and Puebla. What is each one, and what is the key difference between them?
-Model: Cancún, Mexico.: Caribbean resort strip near Maya ruins. Where is Puebla, and what is it best known for? Mexico. Talavera tiles, mole sauce and volcano views.
-
-Type: explain
-Q: Compare Oaxaca and Mérida. What is each one, and what is the key difference between them?
-Model: Where is Oaxaca, and what is it best known for? Mexico. Rich indigenous culture, mezcal and food. Where is Mérida, and what is it best known for? Mexico. Colonial Yucatán capital known as the White City.
+Q: In two to four sentences of your own, explain how Mexico's smaller cities show different sides of the country.
+Model: Colonial cities like Guanajuato and Puebla show Spanish wealth from silver and faith. Oaxaca and Mérida show Mexico's living Indigenous and Maya cultures. Tijuana and Cancún show the modern economy of border factories and tourism.

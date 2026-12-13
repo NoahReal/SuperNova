@@ -2,7 +2,7 @@
 id: nature-landmarks-5
 title: Unions, memory and the lesser mountain ranges
 unit: nature-landmarks
-visuals: cmap:Alhambra ; Channel Tunnel ; Auschwitz-Birkenau ; European Union ; Schengen Area ; NATO ; Dinaric Alps ; Balkan Mountains | map:Slovenia ; Bulgaria ; Albania ; Greece ; France ; Canada ; Spain | links
+visuals: photo:Alhambra | map:Slovenia ; Bulgaria ; Albania ; Greece ; France ; Canada ; Spain | links
 builds_on: nature-landmarks-4
 ---
 

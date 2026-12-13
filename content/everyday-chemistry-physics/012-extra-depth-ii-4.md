@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Speed of sound, Echo and Light colours
 unit: extra-depth-ii
-visuals: cmap:Speed of sound ; Echo ; Light colours ; Sunsets ; Rainbow ; Mirror ; Lens ; Gravity | links
+visuals: photo:Speed of sound | links
 builds_on: extra-depth-ii-3
 ---
 

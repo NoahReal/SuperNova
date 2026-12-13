@@ -2,7 +2,7 @@
 id: nature-landmarks-15
 title: Lines on the map: boundaries, time and the Iron Curtain
 unit: nature-landmarks
-visuals: cmap:Lake District ; Danube Delta ; Camargue ; Alpine passes ; Mid-Atlantic Ridge ; Prime Meridian ; Central European Time ; Europe-Asia boundary | map:Iceland | links
+visuals: photo:Lake District | map:Iceland | links
 builds_on: nature-landmarks-14
 ---
 

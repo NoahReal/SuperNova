@@ -1,6 +1,6 @@
 ---
 id: systems-regions-4
-title: Alaska (deep dive), Hawaii (deep dive) and Nunavut (deep dive)
+title: Borders, trade, Indigenous nations and how the courts and Congress work
 unit: systems-regions
 visuals: cmap:Alaska (deep dive) ; Hawaii (deep dive) ; Nunavut (deep dive) ; Border crossing ; NAFTA to USMCA ; Native nations ; Supreme Court of Canada ; US Senate vs House | map:Russia ; Canada | links
 builds_on: systems-regions-3
@@ -10,123 +10,55 @@ builds_on: systems-regions-3
 
 In this lesson: Alaska (deep dive), Hawaii (deep dive), Nunavut (deep dive), Border crossing, NAFTA to USMCA, Native nations, Supreme Court of Canada and US Senate vs House.
 
+This lesson covers how North America's countries relate to each other and to the Indigenous nations within them, and how their highest institutions make decisions. These are the rules behind most of the region's political news.
+
 ## The basic idea
 
-What is notable about Alaska? The largest US state, bought from Russia in 1867, rich in oil and fisheries.
+Trade binds the three countries. NAFTA, in force from 1994, removed most tariffs between Canada, the US and Mexico; it was replaced in 2020 by the USMCA, which updated rules on cars, dairy and digital trade and requires a joint review every six years. The Canada-US border is the longest in the world, and billions of dollars' worth of goods and services cross it every day. Crossings like the Ambassador Bridge between Detroit and Windsor are some of the busiest trade links on earth.
 
-Why is Hawaii unique? A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
-
-What is Nunavut? A Canadian territory created in 1999 with an Inuit majority.
-
-What is the Canada-US border known for? The world's longest international border, about 8,900 km, with large trade flows.
-
-What replaced NAFTA? The USMCA, in force in 2020, with tighter auto rules of origin.
-
-What are tribal nations in the US? Governments with inherent sovereignty recognized by treaties and federal law.
-
-How are Canadian Supreme Court judges chosen? The prime minister appoints nine judges, with regional representation required by law.
-
-How do the US Senate and House differ? The Senate has two members per state; the House is apportioned by population.
+Indigenous nations are self-governing peoples with treaty rights. In the US, about 570 federally recognised tribes have their own governments and land. In Canada, First Nations, Inuit and Métis have rights recognised in the Constitution since 1982. Nunavut, created in 1999, is the largest example of Indigenous self-government in Canada.
 
 ## How it works
 
-Alaska (deep dive): Resource wealth funds a dividend.
+Congress has two chambers. The House of Representatives has 435 members, divided by population, elected every two years. The Senate has 100 members, two per state regardless of size, elected for six years; it confirms judges and approves treaties. So Wyoming and California have the same number of senators.
 
-Hawaii (deep dive): Isolation shapes costs and ecology.
+Canada's highest court, the Supreme Court of Canada, has nine judges; by law three must come from Quebec, because of its civil-law system. It has made major rulings on Indigenous rights and on whether Quebec could secede.
 
-Nunavut (deep dive): It reflects land claim agreements.
-
-Border crossing: Trade flows over a few bridges, like Ambassador.
-
-NAFTA to USMCA: Rules push more regional content.
-
-Native nations: Treaties created a nation-to-nation relationship.
-
-Supreme Court of Canada: Regional seats reflect federal balance.
-
-US Senate vs House: The Great Compromise balanced large and small states.
+Alaska and Hawaii, the two non-contiguous states, both became states in 1959 and both have large Indigenous populations: Alaska Natives and Native Hawaiians.
 
 ## Watch out for
 
-Alaska (deep dive): Remote and harsh climate raises costs.
-
-Hawaii (deep dive): Housing costs and land use are tense.
-
-Nunavut (deep dive): Remote, with high costs of living.
-
-Border crossing: Disruptions at crossings cost billions.
-
-NAFTA to USMCA: Compliance costs vary by sector.
-
-Native nations: Federal control and land loss still shape life.
-
-Supreme Court of Canada: Appointments are less public than in the US.
-
-US Senate vs House: Small states gain disproportionate power.
+The US Senate gives every state equal weight; the House is based on population. Three of the nine Supreme Court of Canada judges must be from Quebec. USMCA is called CUSMA in Canada and T-MEC in Mexico.
 
 ## Questions
 
 Type: recall
-Q: What is notable about Alaska?
-A: The largest US state, bought from Russia in 1867, rich in oil and fisheries.
-Choices: A Canadian territory created in 1999 with an Inuit majority. ; States get electors equal to their senators plus representatives, and most award all to the state winner.
-Why: Resource wealth funds a dividend. Remote and harsh climate raises costs.
+Q: What is the key difference between how the US House and Senate are made up?
+A: The House has 435 members divided by population and elected every two years; the Senate has two senators per state regardless of size, elected for six years.
+Why: This balances big and small states.
 
-Type: recall
-Q: Why is Hawaii unique?
-A: A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
-Choices: Coal mining, mountain communities and economic hardship. ; States get electors equal to their senators plus representatives, and most award all to the state winner.
-Why: Isolation shapes costs and ecology. Housing costs and land use are tense.
+Type: short
+Q: Why must three of the nine Supreme Court of Canada judges come from Quebec?
+A: Because Quebec uses a civil-law system, and the court needs judges trained in it.
+Also: civil law ; Quebec's civil law
+Why: The rest of Canada uses common law.
 
-Type: recall
-Q: What is Nunavut?
-A: A Canadian territory created in 1999 with an Inuit majority.
-Choices: Manufacturing exports to the US under USMCA, oil and remittances. ; A mountain range running from Canada to New Mexico forming the continental divide.
-Why: It reflects land claim agreements. Remote, with high costs of living.
+Type: short
+Q: Roughly how much trade crosses the Canada-US border each day: millions, billions or trillions of dollars?
+A: Billions of dollars' worth.
+Also: billions ; billions of dollars
+Why: It is one of the largest trading relationships in the world.
 
-Type: recall
-Q: What is the Canada-US border known for?
-A: The world's longest international border, about 8,900 km, with large trade flows.
-Choices: Sunny weather, varied terrain and distance from Edison's patent enforcers. ; Wheat, canola, oil and gas in Alberta, Saskatchewan and Manitoba.
-Why: Trade flows over a few bridges, like Ambassador. Disruptions at crossings cost billions.
-
-Type: recall
-Q: What replaced NAFTA?
-A: The USMCA, in force in 2020, with tighter auto rules of origin.
-Choices: Superior, Michigan, Huron, Erie and Ontario, holding about a fifth of the world's fresh surface water. ; The federal government has delegated powers, states hold the rest, per the Tenth Amendment.
-Why: Rules push more regional content. Compliance costs vary by sector.
-
-Type: recall
-Q: What are tribal nations in the US?
-A: Governments with inherent sovereignty recognized by treaties and federal law.
-Choices: In 1803 the US bought about 2.1 million square kilometres from France for 15 million dollars, doubling its size. ; A planned economy and US embargo limit trade and investment.
-Why: Treaties created a nation-to-nation relationship. Federal control and land loss still shape life.
-
-Type: recall
-Q: How are Canadian Supreme Court judges chosen?
-A: The prime minister appoints nine judges, with regional representation required by law.
-Choices: It let French Canadians keep their language, religion and civil law. ; A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
-Why: Regional seats reflect federal balance. Appointments are less public than in the US.
-
-Type: recall
-Q: How do the US Senate and House differ?
-A: The Senate has two members per state, the House is apportioned by population.
-Choices: Warm moist Gulf air collides with cold dry air from Canada. ; Canada's smallest province, famous for potatoes, Confederation history and Anne of Green Gables.
-Why: The Great Compromise balanced large and small states. Small states gain disproportionate power.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Alaska (deep dive), Hawaii (deep dive), Nunavut (deep dive), Border crossing).
-Model: What is notable about Alaska? The largest US state, bought from Russia in 1867, rich in oil and fisheries. Why is Hawaii unique? A volcanic island chain and the only US state in Oceania, with tourism central to its economy. What is Nunavut? A Canadian territory created in 1999 with an Inuit majority.
-
-Type: explain
-Q: Compare Alaska (deep dive) and Hawaii (deep dive). What is each one, and what is the key difference between them?
-Model: What is notable about Alaska? The largest US state, bought from Russia in 1867, rich in oil and fisheries. Why is Hawaii unique? A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
-
-Type: explain
-Q: Compare Nunavut (deep dive) and Border crossing. What is each one, and what is the key difference between them?
-Model: What is Nunavut? A Canadian territory created in 1999 with an Inuit majority. What is the Canada-US border known for? The world's longest international border, about 8,900 km, with large trade flows.
+Type: short
+Q: Since which year have Indigenous rights been recognised in Canada's Constitution?
+A: 1982.
+Why: Section 35 recognises Aboriginal and treaty rights.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Alaska (deep dive) ; Nunavut (deep dive) ; NAFTA to USMCA
-Why: Alaska (deep dive): 1867. Nunavut (deep dive): 1999. NAFTA to USMCA: 2020.
+Q: Put these in order, earliest first.
+Items: Alaska and Hawaii become states ; Indigenous rights enter Canada's Constitution ; NAFTA comes into force ; Nunavut is created ; USMCA replaces NAFTA
+Why: 1959, 1982, 1994, 1999, 2020.
+
+Type: explain
+Q: In two to four sentences of your own, explain why the US Senate gives small states so much power.
+Model: Every state has two senators regardless of population. So Wyoming, with few people, has the same Senate weight as California. This was a compromise when the Constitution was written, to persuade small states to join the union.

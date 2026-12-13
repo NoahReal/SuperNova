@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-1
-title: Rocky Mountains, Appalachian Mountains and Sierra Nevada
+title: North America's mountains, lakes and great rivers
 unit: nature-landmarks
 visuals: cmap:Rocky Mountains ; Appalachian Mountains ; Sierra Nevada ; Sierra Madre ; Denali ; Mount Logan ; Great Lakes ; Lake Superior | map:Mexico ; France ; Canada | links
 ---
@@ -9,98 +9,62 @@ visuals: cmap:Rocky Mountains ; Appalachian Mountains ; Sierra Nevada ; Sierra M
 
 In this lesson: Rocky Mountains, Appalachian Mountains, Sierra Nevada, Sierra Madre, Denali, Mount Logan, Great Lakes, Lake Superior, Great Bear Lake, Lake Winnipeg, Mississippi River, Missouri River, St. Lawrence River and Mackenzie River.
 
-Canada, the United States, Mexico, Central America and the Caribbean. Learn the countries, provinces and states, major cities, then the physical geography: the Rockies, Canadian Shield, Great Lakes, Mississippi and coastlines.
+North America's shape is simple once you see it: young, high mountains in the west, old, worn mountains in the east, and a huge low basin between them drained by great rivers. That shape explains where people settled, how they travelled and where the continent's food is grown.
 
 ## The basic idea
 
-Rocky Mountains: Major mountain range running from northern BC to New Mexico.
+In the west rises the Cordillera, a band of young mountains. The Rocky Mountains run from Canada to New Mexico. Closer to the Pacific are the Sierra Nevada in California and, in Mexico, the Sierra Madre ranges. The highest peaks are in the north-west: Denali in Alaska, at about 6,190 metres the highest in North America, and Mount Logan in Yukon, Canada's highest.
 
-Appalachian Mountains: Ancient, worn-down range running from Newfoundland to Alabama.
+In the east are the Appalachians, running from Alabama to Newfoundland. They are very old and worn down, once as high as the Alps, and for early British colonists they were the barrier that kept settlement near the Atlantic coast.
 
-Sierra Nevada: California range with Yosemite and Lake Tahoe.
+## How it works
 
-Sierra Madre: Mexico's main mountain system.
+Between the mountains is the interior, drained by great rivers. The Mississippi, with its long tributary the Missouri, drains about 40 percent of the continental US into the Gulf of Mexico; together they form one of the longest river systems in the world, and the Mississippi has been a highway for trade since before Europeans arrived. In the north, the Mackenzie is Canada's longest river, flowing north into the Arctic Ocean.
 
-Denali: North America's highest peak at 6,190 m, in Alaska.
+The Great Lakes, Superior, Michigan, Huron, Erie and Ontario, hold about a fifth of the world's surface fresh water. Lake Superior is the largest freshwater lake by area on earth. They drain through the St. Lawrence River to the Atlantic, a route that carried French explorers inland and that, with the St. Lawrence Seaway opened in 1959, lets ocean ships reach the heart of the continent.
 
-Mount Logan: Canada's highest mountain in Yukon, at 5,959 m.
+Further north lie huge lakes left by the ice sheets: Great Bear Lake, the largest lake entirely in Canada, and Lake Winnipeg.
 
-Great Lakes: Five connected lakes (Superior, Michigan, Huron, Erie, Ontario) holding about a fifth of the world's surface fresh water.
+## Watch out for
 
-Lake Superior: Largest freshwater lake in the world by area.
-
-Great Bear Lake: Largest lake entirely within Canada, in the Northwest Territories.
-
-Lake Winnipeg: Huge Manitoba lake.
-
-Mississippi River: Main river of the US, flowing from Minnesota to the Gulf of Mexico.
-
-Missouri River: Longest river in North America, a Mississippi tributary.
-
-St. Lawrence River: Links the Great Lakes to the Atlantic; heart of early New France.
-
-Mackenzie River: Canada's longest river, flowing to the Arctic Ocean.
+Denali was called Mount McKinley for many years; the US officially renamed it in 2015, then reverted the federal name to McKinley in 2025, though Alaska and many people still say Denali. The Missouri is actually slightly longer than the Mississippi. Lake Superior is the largest freshwater lake by area; Lake Baikal in Russia holds more water.
 
 ## Questions
 
-Type: short
-Q: Major mountain range running from northern BC to New Mexico. Which natural wonder or landmark is this?
-A: Rocky Mountains
-Choices: Lake Superior ; Snake River
+Type: recall
+Q: Why are the Appalachians so much lower and rounder than the Rockies?
+A: They are far older, and hundreds of millions of years of erosion have worn them down, while the Rockies are much younger.
+Why: The Appalachians were once as high as the Alps.
 
 Type: short
-Q: Ancient, worn-down range running from Newfoundland to Alabama. Which natural wonder or landmark is this?
-A: Appalachian Mountains
-Choices: Strait of Georgia ; Lesser Antilles
+Q: Which river system drains about 40 percent of the continental US into the Gulf of Mexico?
+A: The Mississippi, with the Missouri.
+Also: Mississippi ; Mississippi-Missouri
+Why: It has been a trade highway for centuries.
 
 Type: short
-Q: California range with Yosemite and Lake Tahoe. Which natural wonder or landmark is this?
-A: Sierra Nevada
-Choices: Potomac River ; Saskatchewan River
+Q: About what share of the world's surface fresh water do the Great Lakes hold?
+A: About a fifth.
+Also: 20 percent ; one fifth ; a fifth
+Why: Lake Superior alone is the largest freshwater lake by area.
+
+Type: recall
+Q: How do ocean-going ships reach cities on the Great Lakes?
+A: Through the St. Lawrence River and the St. Lawrence Seaway, opened in 1959, with locks that lift ships around rapids and Niagara Falls.
+Why: The Welland Canal bypasses Niagara Falls.
 
 Type: short
-Q: North America's highest peak at 6,190 m, in Alaska. Which natural wonder or landmark is this?
-A: Denali
-Choices: Great Bear Lake ; Banff National Park
+Q: Which is the highest mountain in North America?
+A: Denali, in Alaska.
+Also: Denali ; Mount McKinley
+Why: It rises about 6,190 metres.
 
 Type: short
-Q: Canada's highest mountain in Yukon, at 5,959 m. Which natural wonder or landmark is this?
-A: Mount Logan
-Choices: Teotihuacan ; Gulf Coastal Plain
-
-Type: short
-Q: Largest freshwater lake in the world by area. Which natural wonder or landmark is this?
-A: Lake Superior
-Choices: Algonquin Provincial Park ; Hudson Bay
-
-Type: short
-Q: Largest lake entirely within Canada, in the Northwest Territories. Which natural wonder or landmark is this?
-A: Great Bear Lake
-Choices: Potomac River ; Labrador Sea
-
-Type: short
-Q: Huge Manitoba lake. Which natural wonder or landmark is this?
-A: Lake Winnipeg
-Choices: Anticosti Island ; Monument Valley
-
-Type: short
-Q: Longest river in North America, a Mississippi tributary. Which natural wonder or landmark is this?
-A: Missouri River
-Choices: Baffin Island ; Blue Ridge Mountains
-
-Type: short
-Q: Links the Great Lakes to the Atlantic, heart of early New France. Which natural wonder or landmark is this?
-A: St. Lawrence River
-Choices: Beaufort Sea ; Tallgrass prairie
+Q: Which is Canada's longest river, and which ocean does it flow into?
+A: The Mackenzie, into the Arctic Ocean.
+Also: Mackenzie
+Why: It drains a vast area of the north-west.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Rocky Mountains, Appalachian Mountains, Sierra Nevada, Sierra Madre).
-Model: Rocky Mountains: Major mountain range running from northern BC to New Mexico. Appalachian Mountains: Ancient, worn-down range running from Newfoundland to Alabama. Sierra Nevada: California range with Yosemite and Lake Tahoe.
-
-Type: explain
-Q: Compare Rocky Mountains and Appalachian Mountains. What is each one, and what is the key difference between them?
-Model: Rocky Mountains: Major mountain range running from northern BC to New Mexico. Appalachian Mountains: Ancient, worn-down range running from Newfoundland to Alabama.
-
-Type: explain
-Q: Compare Sierra Nevada and Sierra Madre. What is each one, and what is the key difference between them?
-Model: Sierra Nevada: California range with Yosemite and Lake Tahoe. Sierra Madre: Mexico's main mountain system.
+Q: In two to four sentences of your own, describe the basic shape of North America and why it matters.
+Model: Young, high mountains run down the west, and old, worn mountains run down the east. Between them lies a huge low interior drained by the Mississippi system and the Great Lakes. That shape guided settlement, trade routes and farming across the continent.

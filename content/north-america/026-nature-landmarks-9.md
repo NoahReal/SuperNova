@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-9
-title: Athabasca River, Peace River and Niagara River
+title: The Great Lakes and North America's other lakes
 unit: nature-landmarks
 visuals: cmap:Athabasca River ; Peace River ; Niagara River ; Lake Michigan ; Lake Huron ; Lake Erie ; Lake Ontario ; Great Slave Lake | map:Nicaragua | links
 builds_on: nature-landmarks-8
@@ -10,98 +10,53 @@ builds_on: nature-landmarks-8
 
 In this lesson: Athabasca River, Peace River, Niagara River, Lake Michigan, Lake Huron, Lake Erie, Lake Ontario, Great Slave Lake, Lake Athabasca, Lake Champlain, Lake Tahoe, Great Salt Lake, Lake Nicaragua and Crater Lake.
 
+North America has more lakes than any other continent, left behind mostly by the ice sheets. The Great Lakes are the most important freshwater system on earth, and some of the others hold records or lessons about pollution and drought.
+
 ## The basic idea
 
-Athabasca River: Alberta river through the oil sands region.
+Here are four of the five Great Lakes. Lake Michigan is the only one entirely within the US, with Chicago on its shore. Lake Huron, connected to Michigan by a narrow strait, is so closely linked that scientists sometimes treat them as one lake. Lake Erie is the shallowest and warmest; in the 1960s pollution was so bad that it was called dead, and cleanup laws brought it back. Lake Ontario is the last in the chain, with Toronto on its shore.
 
-Peace River: Northern BC and Alberta river.
+The Niagara River links Erie to Ontario, dropping over Niagara Falls on the way, which is why ships must use the Welland Canal.
 
-Niagara River: Short river between Lakes Erie and Ontario with Niagara Falls.
+## How it works
 
-Lake Michigan: Only Great Lake entirely within the US.
+In the north, lakes and rivers drain toward the Arctic. Great Slave Lake, in the Northwest Territories, is the deepest lake in North America, over 600 metres. Lake Athabasca is fed by the Athabasca River, which flows past the Alberta oil sands, and the Peace River, which flows from British Columbia's mountains.
 
-Lake Huron: Great Lake containing Manitoulin Island, the world's largest freshwater island.
+Other lakes each teach something. Lake Champlain lies between New York and Vermont, a route of colonial wars. Lake Tahoe, on the California-Nevada border, is famous for its clear water. Crater Lake in Oregon fills the collapsed crater of a volcano and is the deepest lake in the US. Great Salt Lake in Utah has no outlet, so it is saltier than the sea, and it is shrinking as its rivers are diverted, exposing dusty lakebed. Lake Nicaragua, in Central America, is the largest lake in the region and is home to bull sharks that swim up from the sea.
 
-Lake Erie: Shallowest and warmest Great Lake.
+## Watch out for
 
-Lake Ontario: Smallest Great Lake, bordered by Toronto.
-
-## More to know
-
-Great Slave Lake: Deepest lake in North America, in the Northwest Territories.
-
-Lake Athabasca: Big lake on the Alberta-Saskatchewan border.
-
-Lake Champlain: Lake between New York, Vermont and Quebec.
-
-Lake Tahoe: Clear Alpine lake on the California-Nevada border.
-
-Great Salt Lake: Salty lake in Utah, a remnant of an ancient lake.
-
-Lake Nicaragua: Largest lake in Central America, with freshwater sharks.
-
-Crater Lake: Deepest lake in the US, in a collapsed volcano in Oregon.
+Lake Michigan is the only Great Lake wholly in the US. Great Slave Lake is the deepest in North America; Crater Lake is the deepest in the US. Lake Erie, not Superior, is the shallowest Great Lake.
 
 ## Questions
 
 Type: short
-Q: Alberta river through the oil sands region. Which natural wonder or landmark is this?
-A: Athabasca River
-Choices: Nelson River ; Rocky Mountain Trench
+Q: Which Great Lake lies entirely within the United States?
+A: Lake Michigan.
+Why: The other four are shared with Canada.
+
+Type: recall
+Q: Lake Erie was called dead in the 1960s. What happened, and how did it recover?
+A: Pollution from cities, farms and industry caused algae blooms and killed fish; cleanup laws, including limits on phosphates, brought it back.
+Why: Its shallowness made it especially vulnerable.
+
+Type: recall
+Q: Why is Great Salt Lake saltier than the sea, and why is it shrinking?
+A: It has no outlet, so salts left by evaporation build up; it is shrinking because the rivers feeding it are diverted for farms and cities.
+Why: Exposed lakebed releases dust.
 
 Type: short
-Q: Northern BC and Alberta river. Which natural wonder or landmark is this?
-A: Peace River
-Choices: Northumberland Strait ; Missouri River
+Q: Which is the deepest lake in North America?
+A: Great Slave Lake.
+Also: Great Slave
+Why: It is over 600 metres deep.
 
 Type: short
-Q: Short river between Lakes Erie and Ontario with Niagara Falls. Which natural wonder or landmark is this?
-A: Niagara River
-Choices: Hudson Bay ; L'Anse aux Meadows
-
-Type: short
-Q: Great Lake containing Manitoulin Island, the world's largest freshwater island. Which natural wonder or landmark is this?
-A: Lake Huron
-Choices: Arctic Circle ; Isthmus of Panama
-
-Type: short
-Q: Shallowest and warmest Great Lake. Which natural wonder or landmark is this?
-A: Lake Erie
-Choices: Alaska Range ; Canada-US border
-
-Type: short
-Q: Deepest lake in North America, in the Northwest Territories. Which natural wonder or landmark is this?
-A: Great Slave Lake
-Choices: San Andreas Fault ; Okanagan Valley
-
-Type: short
-Q: Big lake on the Alberta-Saskatchewan border. Which natural wonder or landmark is this?
-A: Lake Athabasca
-Choices: Fundy National Park ; Laurentian Mountains
-
-Type: short
-Q: Lake between New York, Vermont and Quebec. Which natural wonder or landmark is this?
-A: Lake Champlain
-Choices: Lake Huron ; Anticosti Island
-
-Type: short
-Q: Salty lake in Utah, a remnant of an ancient lake. Which natural wonder or landmark is this?
-A: Great Salt Lake
-Choices: Saint Elias Mountains ; Mojave Desert
-
-Type: short
-Q: Largest lake in Central America, with freshwater sharks. Which natural wonder or landmark is this?
-A: Lake Nicaragua
-Choices: Chihuahuan Desert ; Puget Sound
+Q: Which river links Lake Erie and Lake Ontario, and what forces ships around it?
+A: The Niagara River, whose falls force ships to use the Welland Canal.
+Also: Niagara ; the Niagara River
+Why: The canal lifts ships around the falls.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Athabasca River, Peace River, Niagara River, Lake Michigan).
-Model: Athabasca River: Alberta river through the oil sands region. Peace River: Northern BC and Alberta river. Niagara River: Short river between Lakes Erie and Ontario with Niagara Falls.
-
-Type: explain
-Q: Compare Athabasca River and Peace River. What is each one, and what is the key difference between them?
-Model: Athabasca River: Alberta river through the oil sands region. Peace River: Northern BC and Alberta river.
-
-Type: explain
-Q: Compare Niagara River and Lake Michigan. What is each one, and what is the key difference between them?
-Model: Niagara River: Short river between Lakes Erie and Ontario with Niagara Falls. Lake Michigan: Only Great Lake entirely within the US.
+Q: In two to four sentences of your own, explain why North America's lakes need protecting, using two examples.
+Model: Lakes can be damaged by pollution and overuse. Lake Erie nearly died from pollution in the 1960s before cleanup laws saved it. Great Salt Lake is shrinking because the rivers feeding it are diverted, leaving dusty lakebed.

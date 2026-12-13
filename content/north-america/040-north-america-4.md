@@ -1,6 +1,6 @@
 ---
 id: north-america-4
-title: Phoenix, Honolulu and Anchorage
+title: Phoenix, Honolulu, Anchorage, Nashville and Detroit
 unit: north-america
 visuals: cmap:Phoenix ; Honolulu ; Anchorage ; Nashville ; Detroit | map:United States | links
 builds_on: north-america-3
@@ -11,117 +11,56 @@ photo_from: international-cities/north-america-4
 
 In this lesson: Phoenix, Honolulu, Anchorage, Nashville and Detroit.
 
+These five cities sit at the extremes of American life: the hottest big city, the most remote, the northernmost, a music boomtown and the most famous industrial comeback story. Each shows how geography and industry shape a city's fortunes.
+
 ## The basic idea
 
-Where is Phoenix, and what is it best known for? United States. A desert metropolis among the hottest large US cities.
+Phoenix is the hottest large city in the US, with summer days above 43 °C. It grew from a small desert town into one of the five largest US cities thanks to air conditioning, cheap land and water from the Colorado River. Its future depends on that water as drought shrinks the river.
 
-Where is Honolulu, and what is it best known for? United States. Waikiki, Diamond Head and nearby Pearl Harbor on Oahu.
+Honolulu, on the island of Oahu, is the most isolated major city in the world, thousands of kilometres from any continent. It is the capital of Hawaii, a hub for Pacific tourism and the US military, home of Pearl Harbor.
 
-Where is Anchorage, and what is it best known for? United States. Alaska's biggest city and the gateway to wilderness.
-
-Where is Nashville, and what is it best known for? United States. Music City, the home of country music.
-
-Where is Detroit, and what is it best known for? United States. Motor City, the heart of the US auto industry.
+Anchorage is Alaska's largest city, holding about four in ten Alaskans. It is a crucial air-cargo hub: planes flying between Asia and North America stop there because it lies roughly equidistant on the great-circle route.
 
 ## How it works
 
-Phoenix: Phoenix sits in or beside a desert, at about 33.4°N, 112.1°W. Place it on the map before you recall the country.
+Nashville is Music City, the centre of country music since the radio show the Grand Ole Opry began in 1925. It has also become one of the fastest-growing cities in the US, with health care companies and a booming tourism industry.
 
-Honolulu: Honolulu sits on an island, in a tropical climate and on a coast, at about 21.3°N, 157.9°W. Place it on the map before you recall the country.
+Detroit is the Motor City. It led the world in car-making in the 20th century, then lost more than half its population as the industry shrank and moved, going bankrupt in 2013. Since then its downtown has revived, though many neighbourhoods are still struggling.
 
-Anchorage: Anchorage sits near mountains, in a cold climate and on a coast, at about 61.2°N, 149.9°W. Place it on the map before you recall the country.
-
-Nashville: Nashville sits on open plains, at about 36.2°N, 86.8°W. Place it on the map before you recall the country.
-
-Detroit: Detroit sits on a river, at about 42.3°N, 83°W. Place it on the map before you recall the country.
+The pattern: location can be a gift, like Anchorage's position on air routes, or a risk, like Phoenix's dependence on desert water.
 
 ## Watch out for
 
-Phoenix: Anchor Phoenix to United States first, then to what it is known for.
-
-Honolulu: Anchor Honolulu to United States first, then to Diamond Head.
-
-Anchorage: Not Alaska's capital, which is Juneau.
-
-Nashville: Anchor Nashville to United States first, then to what it is known for.
-
-Detroit: Anchor Detroit to United States first, then to what it is known for.
+Anchorage is not Alaska's capital; Juneau is. Honolulu is on Oahu, not the Big Island. Phoenix is the capital of Arizona.
 
 ## Questions
 
 Type: recall
-Q: Where is Phoenix, and what is it best known for?
-A: United States. A desert metropolis among the hottest large US cities.
-Choices: Jamaica. The birthplace of reggae and the home of Bob Marley's legacy. ; Canada. Atlantic port with a hilltop citadel and a famous harbour.
-Why: Phoenix sits in or beside a desert, at about 33.4°N, 112.1°W. Place it on the map before you recall the country. Anchor Phoenix to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is Honolulu, and what is it best known for?
-A: United States. Waikiki, Diamond Head and nearby Pearl Harbor on Oahu.
-Choices: Canada. Mountain resort town in the Rocky Mountain national park. ; United States. A capital reachable only by sea or air, beside glaciers.
-Why: Honolulu sits on an island, in a tropical climate and on a coast, at about 21.3°N, 157.9°W. Place it on the map before you recall the country. Anchor Honolulu to United States first, then to Diamond Head.
-
-Type: recall
-Q: Where is Anchorage, and what is it best known for?
-A: United States. Alaska's biggest city and the gateway to wilderness.
-Choices: United States. Independence Hall and the Liberty Bell. ; United States. Mild coast, naval base and the Mexican border next door.
-Why: Anchorage sits near mountains, in a cold climate and on a coast, at about 61.2°N, 149.9°W. Place it on the map before you recall the country. Not Alaska's capital, which is Juneau.
-
-Type: recall
-Q: Where is Nashville, and what is it best known for?
-A: United States. Music City, the home of country music.
-Choices: Bahamas. Pastel colonial streets and cruise-ship harbour. ; United States. Wall Street, the Statue of Liberty, five boroughs and Broadway.
-Why: Nashville sits on open plains, at about 36.2°N, 86.8°W. Place it on the map before you recall the country. Anchor Nashville to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is Detroit, and what is it best known for?
-A: United States. Motor City, the heart of the US auto industry.
-Choices: Canada. Capital on the Ottawa River with Parliament Hill and the Rideau Canal. ; United States. Live music capital and a growing tech hub, and the Texas capital.
-Why: Detroit sits on a river, at about 42.3°N, 83°W. Place it on the map before you recall the country. Anchor Detroit to United States first, then to what it is known for.
+Q: Why do so many cargo planes flying between Asia and North America stop in Anchorage?
+A: It lies on the shortest great-circle route between the two, so it is a convenient refuelling and cargo hub.
+Why: It is one of the busiest cargo airports in the world.
 
 Type: short
-Q: Which city is known for this: a desert metropolis among the hottest large US cities?
-A: Phoenix, United States.
-Also: Phoenix
-Choices: Juneau, United States. ; Pittsburgh, United States.
-Why: Phoenix sits in or beside a desert, at about 33.4°N, 112.1°W. Place it on the map before you recall the country. Anchor Phoenix to United States first, then to what it is known for.
+Q: Which large US city depends on the shrinking Colorado River and is the hottest big city in the country?
+A: Phoenix.
+Why: Summer days often exceed 43 °C.
 
 Type: short
-Q: Which city is known for this: waikiki, Diamond Head and nearby Pearl Harbor on Oahu?
-A: Honolulu, United States.
-Also: Honolulu
-Choices: San Francisco, United States. ; Portland, United States.
-Why: Honolulu sits on an island, in a tropical climate and on a coast, at about 21.3°N, 157.9°W. Place it on the map before you recall the country. Anchor Honolulu to United States first, then to Diamond Head.
+Q: Which is Alaska's capital?
+A: Juneau.
+Why: Anchorage is larger, but Juneau is the capital.
 
 Type: short
-Q: Which city is known for this: alaska's biggest city and the gateway to wilderness?
-A: Anchorage, United States.
-Also: Anchorage
-Choices: New York City, United States. ; Charlottetown, Canada.
-Why: Anchorage sits near mountains, in a cold climate and on a coast, at about 61.2°N, 149.9°W. Place it on the map before you recall the country. Not Alaska's capital, which is Juneau.
+Q: Which radio show, started in 1925, made Nashville the home of country music?
+A: The Grand Ole Opry.
+Also: Grand Ole Opry
+Why: It is still broadcast today.
 
 Type: short
-Q: Which city is known for this: music City, the home of country music?
-A: Nashville, United States.
-Also: Nashville
-Choices: Kelowna, Canada. ; Puebla, Mexico.
-Why: Nashville sits on open plains, at about 36.2°N, 86.8°W. Place it on the map before you recall the country. Anchor Nashville to United States first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: motor City, the heart of the US auto industry?
-A: Detroit, United States.
-Also: Detroit
-Choices: Cleveland, United States. ; Mexico City, Mexico.
-Why: Detroit sits on a river, at about 42.3°N, 83°W. Place it on the map before you recall the country. Anchor Detroit to United States first, then to what it is known for.
+Q: Which city is often called the most isolated major city in the world?
+A: Honolulu.
+Why: It lies thousands of kilometres from any continent.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Phoenix, Honolulu, Anchorage, Nashville).
-Model: Where is Phoenix, and what is it best known for? United States. A desert metropolis among the hottest large US cities. Where is Honolulu, and what is it best known for? United States. Waikiki, Diamond Head and nearby Pearl Harbor on Oahu. Where is Anchorage, and what is it best known for? United States. Alaska's biggest city and the gateway to wilderness.
-
-Type: explain
-Q: Compare Phoenix and Honolulu. What is each one, and what is the key difference between them?
-Model: Where is Phoenix, and what is it best known for? United States. A desert metropolis among the hottest large US cities. Where is Honolulu, and what is it best known for? United States. Waikiki, Diamond Head and nearby Pearl Harbor on Oahu.
-
-Type: explain
-Q: Compare Anchorage and Nashville. What is each one, and what is the key difference between them?
-Model: Where is Anchorage, and what is it best known for? United States. Alaska's biggest city and the gateway to wilderness. Where is Nashville, and what is it best known for? United States. Music City, the home of country music.
+Q: In two to four sentences of your own, explain how location can be both a gift and a risk for a city, using two examples.
+Model: Anchorage's location on the air route between Asia and North America makes it a major cargo hub. Phoenix grew fast in the desert but depends on water from the shrinking Colorado River. The same geography that helps a city can also threaten it.

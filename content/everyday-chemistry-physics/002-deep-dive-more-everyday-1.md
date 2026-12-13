@@ -2,7 +2,7 @@
 id: deep-dive-more-everyday-1
 title: Why ice floats, Surface tension and Rust
 unit: deep-dive-more-everyday
-visuals: cmap:Why ice floats ; Surface tension ; Rust ; Soap vs detergent ; Static electricity ; Magnets | links
+visuals: photo:Surface tension | links
 ---
 
 ## Why it matters

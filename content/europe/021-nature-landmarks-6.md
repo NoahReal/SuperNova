@@ -2,7 +2,7 @@
 id: nature-landmarks-6
 title: Highlands and high points of each country
 unit: nature-landmarks
-visuals: cmap:Vosges ; Harz Mountains ; Sudetes ; Tatra Mountains ; Dolomites ; Scottish Highlands ; Pennines ; Snowdonia (Eryri) | map:Germany ; Greece ; France ; Spain ; Italy | links
+visuals: photo:Vosges | map:Germany ; Greece ; France ; Spain ; Italy | links
 builds_on: nature-landmarks-5
 ---
 

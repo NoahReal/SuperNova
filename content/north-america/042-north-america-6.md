@@ -1,6 +1,6 @@
 ---
 id: north-america-6
-title: Toronto, Montreal and Vancouver
+title: Canada's urban system: three metros and the rest
 unit: north-america
 visuals: cmap:Toronto ; Montreal ; Vancouver ; Ottawa ; Calgary ; Edmonton ; Winnipeg | map:Canada | links
 builds_on: north-america-5
@@ -11,127 +11,52 @@ photo_from: international-cities/north-america-6
 
 In this lesson: Toronto, Montreal, Vancouver, Ottawa, Calgary, Edmonton and Winnipeg.
 
+Over a third of Canadians live in just three metro areas, Toronto, Montreal and Vancouver, and the country's politics, housing debates and immigration all revolve around them. This lesson looks at Canada's cities as a system: who leads, who follows and why.
+
 ## The basic idea
 
-Where is Toronto, and what is it best known for? Canada. Canada's largest city, the CN Tower and a very diverse population.
+Toronto is the economic centre: banks, the stock exchange, media and the largest share of new immigrants. Its metro area holds about 7 million people. Montreal is the cultural and French-speaking centre, strong in aerospace, video games and AI research. Vancouver is the Pacific gateway, with Canada's largest port; mountains and sea limit its space, which is one reason it has some of the most expensive housing in North America.
 
-Where is Montreal, and what is it best known for? Canada. French-speaking island city of festivals and Old Montreal.
-
-Where is Vancouver, and what is it best known for? Canada. Mountains meeting the Pacific, a major port and film hub.
-
-Where is Ottawa, and what is it best known for? Canada. Capital on the Ottawa River with Parliament Hill and the Rideau Canal.
-
-Where is Calgary, and what is it best known for? Canada. The Stampede and an oil-industry hub near the Rockies.
-
-Where is Edmonton, and what is it best known for? Canada. Alberta's capital, with the huge West Edmonton Mall.
-
-Where is Winnipeg, and what is it best known for? Canada. Cold prairie crossroads at the Forks where two rivers meet.
+Ottawa is the capital, a government town with a growing tech sector, sitting right on the Ontario-Quebec border, with Gatineau across the river in Quebec.
 
 ## How it works
 
-Toronto: Toronto sits on a coast and with a big skyline, at about 43.7°N, 79.4°W. Place it on the map before you recall the country.
+The Prairie cities form a second tier. Calgary and Edmonton, in Alberta, each have over a million people; Calgary is the corporate centre of the oil and gas industry, Edmonton is the provincial capital and the service base for the oil sands. Their fortunes rise and fall with oil prices. Winnipeg, in Manitoba, is the old gateway to the West, a railway and grain-trading city with a large Indigenous population.
 
-Montreal: Montreal sits on a river and with a historic old town, at about 45.5°N, 73.6°W. Place it on the map before you recall the country.
-
-Vancouver: Vancouver sits on a coast and near mountains, at about 49.3°N, 123.1°W. Place it on the map before you recall the country.
-
-Ottawa: Ottawa sits on a river and as a national capital, at about 45.4°N, 75.7°W. Place it on the map before you recall the country.
-
-Calgary: Calgary sits near mountains and on open plains, at about 51°N, 114.1°W. Place it on the map before you recall the country.
-
-Edmonton: Edmonton sits on a river and in a cold climate, at about 53.5°N, 113.5°W. Place it on the map before you recall the country.
-
-Winnipeg: Winnipeg sits on open plains and in a cold climate, at about 49.9°N, 97.1°W. Place it on the map before you recall the country.
+Canada's growth is fast and uneven. High immigration has pushed up demand for housing in the biggest cities, so prices and rents have soared, and many people now move from Toronto and Vancouver to cheaper cities like Calgary and Halifax.
 
 ## Watch out for
 
-Toronto: Not the capital, which is Ottawa.
-
-Montreal: Anchor Montreal to Canada first, then to Notre-Dame Basilica.
-
-Vancouver: Anchor Vancouver to Canada first, then to Stanley Park.
-
-Ottawa: Anchor Ottawa to Canada first, then to Peace Tower.
-
-Calgary: Anchor Calgary to Canada first, then to Calgary Tower.
-
-Edmonton: Anchor Edmonton to Canada first, then to what it is known for.
-
-Winnipeg: Anchor Winnipeg to Canada first, then to what it is known for.
+Ottawa sits on the Ontario side of the Ottawa River; Gatineau is on the Quebec side. Calgary is larger than Edmonton, though Edmonton is the capital. Vancouver is in British Columbia, not on Vancouver Island.
 
 ## Questions
 
 Type: recall
-Q: Where is Toronto, and what is it best known for?
-A: Canada. Canada's largest city, the CN Tower and a very diverse population.
-Choices: Haiti. Capital of the first free Black republic, with vibrant art. ; Canada. Mountain resort town in the Rocky Mountain national park.
-Why: Toronto sits on a coast and with a big skyline, at about 43.7°N, 79.4°W. Place it on the map before you recall the country. Not the capital, which is Ottawa.
-
-Type: recall
-Q: Where is Montreal, and what is it best known for?
-A: Canada. French-speaking island city of festivals and Old Montreal.
-Choices: Canada. Yukon's capital on the Alaska Highway. ; Jamaica. The birthplace of reggae and the home of Bob Marley's legacy.
-Why: Montreal sits on a river and with a historic old town, at about 45.5°N, 73.6°W. Place it on the map before you recall the country. Anchor Montreal to Canada first, then to Notre-Dame Basilica.
-
-Type: recall
-Q: Where is Vancouver, and what is it best known for?
-A: Canada. Mountains meeting the Pacific, a major port and film hub.
-Choices: United States. Casinos and entertainment in the Mojave Desert. ; United States. Motor City, the heart of the US auto industry.
-Why: Vancouver sits on a coast and near mountains, at about 49.3°N, 123.1°W. Place it on the map before you recall the country. Anchor Vancouver to Canada first, then to Stanley Park.
-
-Type: recall
-Q: Where is Ottawa, and what is it best known for?
-A: Canada. Capital on the Ottawa River with Parliament Hill and the Rideau Canal.
-Choices: Canada. Atlantic port with a hilltop citadel and a famous harbour. ; United States. The Golden Gate Bridge and the tech world of nearby Silicon Valley.
-Why: Ottawa sits on a river and as a national capital, at about 45.4°N, 75.7°W. Place it on the map before you recall the country. Anchor Ottawa to Canada first, then to Peace Tower.
-
-Type: recall
-Q: Where is Calgary, and what is it best known for?
-A: Canada. The Stampede and an oil-industry hub near the Rockies.
-Choices: United States. Music City, the home of country music. ; Costa Rica. Gateway to rainforests and volcanoes in a green country.
-Why: Calgary sits near mountains and on open plains, at about 51°N, 114.1°W. Place it on the map before you recall the country. Anchor Calgary to Canada first, then to Calgary Tower.
-
-Type: recall
-Q: Where is Edmonton, and what is it best known for?
-A: Canada. Alberta's capital, with the huge West Edmonton Mall.
-Choices: Canada. Capital on the Ottawa River with Parliament Hill and the Rideau Canal. ; Canada. Cold prairie crossroads at the Forks where two rivers meet.
-Why: Edmonton sits on a river and in a cold climate, at about 53.5°N, 113.5°W. Place it on the map before you recall the country. Anchor Edmonton to Canada first, then to what it is known for.
-
-Type: recall
-Q: Where is Winnipeg, and what is it best known for?
-A: Canada. Cold prairie crossroads at the Forks where two rivers meet.
-Choices: Canada. Mountain resort town in the Rocky Mountain national park. ; Canada. Alberta's capital, with the huge West Edmonton Mall.
-Why: Winnipeg sits on open plains and in a cold climate, at about 49.9°N, 97.1°W. Place it on the map before you recall the country. Anchor Winnipeg to Canada first, then to what it is known for.
+Q: Why does Vancouver have some of the most expensive housing in North America?
+A: Mountains and sea limit the land it can grow onto, while demand from immigration, investment and its role as a Pacific gateway is high.
+Why: Limited supply and high demand push prices up.
 
 Type: short
-Q: Which city is known for this: canada's largest city, the CN Tower and a very diverse population?
-A: Toronto, Canada.
-Also: Toronto
-Choices: Chicago, United States. ; Seattle, United States.
-Why: Toronto sits on a coast and with a big skyline, at about 43.7°N, 79.4°W. Place it on the map before you recall the country. Not the capital, which is Ottawa.
+Q: Which Canadian city is the corporate centre of the oil and gas industry?
+A: Calgary.
+Why: Energy company headquarters cluster there.
 
 Type: short
-Q: Which city is known for this: mountains meeting the Pacific, a major port and film hub?
-A: Vancouver, Canada.
-Also: Vancouver
-Choices: Halifax, Canada. ; Victoria, Canada.
-Why: Vancouver sits on a coast and near mountains, at about 49.3°N, 123.1°W. Place it on the map before you recall the country. Anchor Vancouver to Canada first, then to Stanley Park.
+Q: Which Quebec city lies across the river from Ottawa?
+A: Gatineau.
+Why: Together they form Canada's national capital region.
 
 Type: short
-Q: Which city is known for this: the Stampede and an oil-industry hub near the Rockies?
-A: Calgary, Canada.
-Also: Calgary
-Choices: Atlanta, United States. ; Port-au-Prince, Haiti.
-Why: Calgary sits near mountains and on open plains, at about 51°N, 114.1°W. Place it on the map before you recall the country. Anchor Calgary to Canada first, then to Calgary Tower.
+Q: Roughly what share of Canadians live in the Toronto, Montreal and Vancouver metro areas combined?
+A: Over a third.
+Also: about a third ; more than a third
+Why: They dominate Canada's economy and immigration.
+
+Type: recall
+Q: Why are many Canadians moving from Toronto and Vancouver to cities like Calgary and Halifax?
+A: Housing in the biggest cities has become very expensive, so people move to cheaper cities where they can afford a home.
+Why: Fast population growth has outpaced housing construction.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Toronto, Montreal, Vancouver, Ottawa).
-Model: Where is Toronto, and what is it best known for? Canada. Canada's largest city, the CN Tower and a very diverse population. Where is Montreal, and what is it best known for? Canada. French-speaking island city of festivals and Old Montreal. Where is Vancouver, and what is it best known for? Canada. Mountains meeting the Pacific, a major port and film hub.
-
-Type: explain
-Q: Compare Toronto and Montreal. What is each one, and what is the key difference between them?
-Model: Where is Toronto, and what is it best known for? Canada. Canada's largest city, the CN Tower and a very diverse population. Where is Montreal, and what is it best known for? Canada. French-speaking island city of festivals and Old Montreal.
-
-Type: explain
-Q: Compare Vancouver and Ottawa. What is each one, and what is the key difference between them?
-Model: Where is Vancouver, and what is it best known for? Canada. Mountains meeting the Pacific, a major port and film hub. Where is Ottawa, and what is it best known for? Canada. Capital on the Ottawa River with Parliament Hill and the Rideau Canal.
+Q: In two to four sentences of your own, describe how Canada's cities form a system with different roles.
+Model: Toronto leads in finance and immigration, Montreal in French culture and creative industries, and Vancouver in Pacific trade. Ottawa is the capital, and Calgary and Edmonton follow the oil economy. High demand in the biggest cities pushes people toward cheaper ones.

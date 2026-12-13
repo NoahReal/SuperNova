@@ -2,7 +2,7 @@
 id: idioms-fixed-expressions-1
 title: Break the ice, Bite the bullet and Hit the nail on the head
 unit: idioms-fixed-expressions
-visuals: cmap:Break the ice ; Bite the bullet ; Hit the nail on the head ; Elephant in the room ; Blessing in disguise ; Once in a blue moon ; Ball is in your court ; Cut corners | links
+visuals: photo:Blessing in disguise | links
 photo_from: english-mastery-phrasal-verbs-id/idioms-fixed-expressions-1
 ---
 

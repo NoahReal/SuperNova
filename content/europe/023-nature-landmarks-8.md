@@ -2,7 +2,7 @@
 id: nature-landmarks-8
 title: The rivers that made Europe's cities
 unit: nature-landmarks
-visuals: cmap:Garonne ; Tagus (Tejo) ; Ebro ; Douro ; Guadalquivir ; Tiber ; Arno ; Oder | map:Ireland ; Poland | links
+visuals: photo:Garonne | map:Ireland ; Poland | links
 builds_on: nature-landmarks-7
 ---
 

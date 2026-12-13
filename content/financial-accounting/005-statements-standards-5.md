@@ -2,7 +2,7 @@
 id: statements-standards-5
 title: Matching principle, Depreciation and Straight-line vs declining
 unit: statements-standards
-visuals: cmap:Matching principle ; Depreciation ; Straight-line vs declining ; Current vs non-current ; Working capital ; Current ratio ; Quick ratio ; Debt-to-equity | links
+visuals: photo:Depreciation | links
 builds_on: statements-standards-4
 ---
 

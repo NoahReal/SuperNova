@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Boiling point, Freezing and Altitude cooking
 unit: extra-depth-ii
-visuals: cmap:Boiling point ; Freezing ; Altitude cooking ; Pressure cooker ; Salt on roads ; Soap ; Surface tension ; Capillary action | links
+visuals: photo:Boiling point | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: nature-landmarks-14
 title: Natural wonders, and places countries fight over
 unit: nature-landmarks
-visuals: cmap:Gibraltar ; Kaliningrad ; Zuiderzee and Dutch polders ; Wadden Sea ; Cliffs of Moher ; Giant's Causeway ; White Cliffs of Dover ; Plitvice Lakes | map:Lithuania ; Ireland ; Poland ; France ; Spain | links
+visuals: photo:Kaliningrad | map:Lithuania ; Ireland ; Poland ; France ; Spain | links
 builds_on: nature-landmarks-13
 ---
 

@@ -2,7 +2,7 @@
 id: nature-landmarks-13
 title: Landscapes and regional names you hear in the news
 unit: nature-landmarks
-visuals: cmap:Steppe ; Taiga (Europe) ; Tundra (Europe) ; Lapland ; Low Countries ; Benelux ; Baltic states ; Iberia | map:Netherlands ; Luxembourg ; Lithuania ; Portugal ; Ukraine ; Germany ; Finland ; Estonia ; Belgium ; Andorra ; Sweden ; Russia | links
+visuals: photo:Steppe | map:Netherlands ; Luxembourg ; Lithuania ; Portugal ; Ukraine ; Germany ; Finland ; Estonia ; Belgium ; Andorra ; Sweden ; Russia | links
 builds_on: nature-landmarks-12
 ---
 

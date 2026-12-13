@@ -1,6 +1,6 @@
 ---
 id: systems-regions-2
-title: Atlantic Canada, Prince Edward Island (deep dive) and Bay of Fundy (deep dive)
+title: Regional economies: Atlantic Canada, the Prairies, Mexico and the Caribbean
 unit: systems-regions
 visuals: cmap:Atlantic Canada ; Prince Edward Island (deep dive) ; Bay of Fundy (deep dive) ; Canada's Prairies ; Oil sands ; Mexico's economy ; Panama and Central America ; Caribbean economies | map:Panama ; Mexico ; Canada | links
 builds_on: systems-regions-1
@@ -10,117 +10,53 @@ builds_on: systems-regions-1
 
 In this lesson: Atlantic Canada, Prince Edward Island (deep dive), Bay of Fundy (deep dive), Canada's Prairies, Oil sands, Mexico's economy, Panama and Central America and Caribbean economies.
 
+How do different regions of North America earn their living? The answer varies enormously, from lobster and tidal power to oil sands and car factories. Each region's economy follows from its geography, and each faces its own risks.
+
 ## The basic idea
 
-What provinces make up Atlantic Canada? Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador.
+Atlantic Canada lives from the sea and from services. Fishing, especially lobster and snow crab, is worth more than ever since the cod collapse of 1992. Prince Edward Island grows about a quarter of Canada's potatoes in its red, iron-rich soil, and lives from farming, fishing and tourism. The Bay of Fundy's enormous tides carry more water in and out each day than all the world's rivers combined, which makes it a target for tidal-power projects.
 
-What is PEI known for? Canada's smallest province, famous for potatoes, Confederation history and Anne of Green Gables.
-
-What is special about the Bay of Fundy? It has the world's highest tides, up to about 16 metres.
-
-What drives the Prairie economy? Wheat, canola, oil and gas in Alberta, Saskatchewan and Manitoba.
-
-What are Alberta's oil sands? Deposits of bitumen mined or heated to produce crude, among the world's largest reserves.
-
-What drives Mexico's economy? Manufacturing exports to the US under USMCA, oil and remittances.
-
-What links the Americas at Panama? An isthmus where the canal connects oceans.
-
-What do many Caribbean nations rely on? Tourism, remittances and small-scale exports.
+The Prairies grow grain and canola and mine potash, a fertiliser ingredient; Saskatchewan has the world's largest potash reserves. Alberta's oil sands hold one of the largest oil reserves on earth, but extracting the heavy bitumen is costly and produces more emissions than conventional oil, which makes it central to Canada's climate debates.
 
 ## How it works
 
-Atlantic Canada: Fishing, shipping and tourism shape the region.
+Mexico has one of the largest economies in Latin America, built on manufacturing for the US market: cars, electronics and aerospace parts, many made in factories called maquiladoras near the border. As companies move production out of China, Mexico has become the largest trading partner of the United States.
 
-Prince Edward Island (deep dive): Agriculture and tourism dominate.
-
-Bay of Fundy (deep dive): Funnel shape amplifies tidal rise.
-
-Canada's Prairies: Flat fertile land suits large farms.
-
-Oil sands: Steam injection frees heavy oil.
-
-Mexico's economy: Proximity and trade deals integrate it with the US.
-
-Panama and Central America: The canal shortens routes.
-
-Caribbean economies: Climate gives year-round tourism.
+Further south, Panama earns heavily from its canal and banking. Many Central American countries depend on coffee, bananas and money sent home by relatives working in the US. The Caribbean economies rely heavily on tourism, which makes them vulnerable to hurricanes and global downturns; a few, like Trinidad and Tobago, earn from oil and gas, and Guyana's new offshore oil, just south of the region, is growing faster than almost any economy on earth.
 
 ## Watch out for
 
-Atlantic Canada: Out-migration and an aging population challenge it.
-
-Prince Edward Island (deep dive): The Confederation Bridge links it to New Brunswick.
-
-Bay of Fundy (deep dive): Tidal power is hard to harness.
-
-Canada's Prairies: Commodity price swings hit hard.
-
-Oil sands: High emissions and costs affect profit.
-
-Mexico's economy: Dependence on the US and security problems limit growth.
-
-Panama and Central America: Control was disputed until 1999.
-
-Caribbean economies: Hurricanes and debt threaten stability.
+PEI's soil is red because of iron oxide. The oil sands are mined or heated to extract bitumen, a heavy, tar-like oil. Money sent home by migrants, called remittances, is a large share of the economy in countries like Honduras and El Salvador.
 
 ## Questions
 
 Type: recall
-Q: What provinces make up Atlantic Canada?
-A: Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador.
-Choices: Midwest industrial region that lost manufacturing from the 1970s. ; A volcanic island chain and the only US state in Oceania, with tourism central to its economy.
-Why: Fishing, shipping and tourism shape the region. Out-migration and an aging population challenge it.
-
-Type: recall
-Q: What is PEI known for?
-A: Canada's smallest province, famous for potatoes, Confederation history and Anne of Green Gables.
-Choices: The world's longest international border, about 8,900 km, with large trade flows. ; A mountain range running from Canada to New Mexico forming the continental divide.
-Why: Agriculture and tourism dominate. The Confederation Bridge links it to New Brunswick.
-
-Type: recall
-Q: What is special about the Bay of Fundy?
-A: It has the world's highest tides, up to about 16 metres.
-Choices: A mountain range running from Canada to New Mexico forming the continental divide. ; It drains much of the continent, carrying grain and goods to New Orleans.
-Why: Funnel shape amplifies tidal rise. Tidal power is hard to harness.
-
-Type: recall
-Q: What drives the Prairie economy?
-A: Wheat, canola, oil and gas in Alberta, Saskatchewan and Manitoba.
-Choices: States get electors equal to their senators plus representatives, and most award all to the state winner. ; Manufacturing exports to the US under USMCA, oil and remittances.
-Why: Flat fertile land suits large farms. Commodity price swings hit hard.
-
-Type: recall
-Q: What are Alberta's oil sands?
-A: Deposits of bitumen mined or heated to produce crude, among the world's largest reserves.
-Choices: The largest US state, bought from Russia in 1867, rich in oil and fisheries. ; Stanford, venture capital, talent mobility and a culture of startups.
-Why: Steam injection frees heavy oil. High emissions and costs affect profit.
-
-Type: recall
-Q: What drives Mexico's economy?
-A: Manufacturing exports to the US under USMCA, oil and remittances.
-Choices: States get electors equal to their senators plus representatives, and most award all to the state winner. ; A 1910-20 civil war that overthrew Diaz and produced the 1917 constitution with land reform.
-Why: Proximity and trade deals integrate it with the US. Dependence on the US and security problems limit growth.
-
-Type: recall
-Q: What links the Americas at Panama?
-A: An isthmus where the canal connects oceans.
-Choices: Deposits of bitumen mined or heated to produce crude, among the world's largest reserves. ; A mountain range running from Canada to New Mexico forming the continental divide.
-Why: The canal shortens routes. Control was disputed until 1999.
+Q: Why are Alberta's oil sands controversial even though they are so valuable?
+A: Extracting heavy bitumen is costly and produces more greenhouse gas emissions than conventional oil, putting them at the centre of Canada's climate debates.
+Why: They are one of the largest oil reserves on earth.
 
 Type: short
-Q: What do many Caribbean nations rely on?
-A: Tourism, remittances and small-scale exports.
-Why: Climate gives year-round tourism. Hurricanes and debt threaten stability.
+Q: Which country has become the largest trading partner of the United States?
+A: Mexico.
+Why: Manufacturing has shifted there from China.
+
+Type: short
+Q: What makes Prince Edward Island's soil red?
+A: Iron oxide.
+Also: iron ; iron oxide
+Why: That soil grows about a quarter of Canada's potatoes.
+
+Type: short
+Q: What are remittances, and why do they matter in Central America?
+A: Money sent home by migrants working abroad, mostly in the US; it is a large share of the economy in countries like Honduras and El Salvador.
+Also: money sent home by migrants
+Why: Families depend on it for daily needs.
+
+Type: recall
+Q: Why are Caribbean economies so vulnerable?
+A: Many depend heavily on tourism, which is hit hard by hurricanes and global downturns.
+Why: A single storm can wreck a season's income.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Atlantic Canada, Prince Edward Island (deep dive), Bay of Fundy (deep dive), Canada's Prairies).
-Model: What provinces make up Atlantic Canada? Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador. What is PEI known for? Canada's smallest province, famous for potatoes, Confederation history and Anne of Green Gables. What is special about the Bay of Fundy? It has the world's highest tides, up to about 16 metres.
-
-Type: explain
-Q: Compare Atlantic Canada and Prince Edward Island (deep dive). What is each one, and what is the key difference between them?
-Model: What provinces make up Atlantic Canada? Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador. What is PEI known for? Canada's smallest province, famous for potatoes, Confederation history and Anne of Green Gables.
-
-Type: explain
-Q: Compare Bay of Fundy (deep dive) and Canada's Prairies. What is each one, and what is the key difference between them?
-Model: What is special about the Bay of Fundy? It has the world's highest tides, up to about 16 metres. What drives the Prairie economy? Wheat, canola, oil and gas in Alberta, Saskatchewan and Manitoba.
+Q: In two to four sentences of your own, explain how geography shapes two regional economies in this lesson.
+Model: Atlantic Canada sits beside rich seas, so lobster and seafood drive its economy, while PEI's red soil grows potatoes. Alberta sits on huge oil sands, so energy dominates its economy. Each region's living comes from its land and water.

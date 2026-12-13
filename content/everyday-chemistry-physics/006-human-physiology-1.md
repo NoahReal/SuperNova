@@ -2,7 +2,7 @@
 id: human-physiology-1
 title: Heart pumping, Insulin and blood sugar and Immune memory
 unit: human-physiology
-visuals: cmap:Heart pumping ; Insulin and blood sugar ; Immune memory ; Sleep and memory ; Antibiotic resistance | links
+visuals: photo:Blood sugar level | links
 ---
 
 ## Why it matters

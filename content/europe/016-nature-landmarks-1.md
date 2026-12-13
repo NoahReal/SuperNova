@@ -2,7 +2,7 @@
 id: nature-landmarks-1
 title: Europe's mountains and its two great rivers
 unit: nature-landmarks
-visuals: cmap:Alps ; Pyrenees ; Carpathian Mountains ; Apennines ; Ural Mountains ; Caucasus Mountains ; Scandinavian Mountains ; Mont Blanc | map:Slovakia ; Ukraine ; Romania ; Germany ; Poland ; Italy | links
+visuals: photo:Alps | map:Slovakia ; Ukraine ; Romania ; Germany ; Poland ; Italy | links
 ---
 
 ## Why it matters

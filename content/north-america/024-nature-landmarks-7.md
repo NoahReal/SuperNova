@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-7
-title: Gulf Coastal Plain, Hudson Bay Lowlands and Great Lakes-St. Lawrence Lowlands
+title: Lowlands, valleys and plateaus
 unit: nature-landmarks
 visuals: cmap:Gulf Coastal Plain ; Hudson Bay Lowlands ; Great Lakes-St. Lawrence Lowlands ; Arctic Lowlands ; Mississippi Delta ; Central Valley ; Okanagan Valley ; Annapolis Valley | map:Mexico ; Canada | links
 builds_on: nature-landmarks-6
@@ -10,98 +10,55 @@ builds_on: nature-landmarks-6
 
 In this lesson: Gulf Coastal Plain, Hudson Bay Lowlands, Great Lakes-St. Lawrence Lowlands, Arctic Lowlands, Mississippi Delta, Central Valley, Okanagan Valley, Annapolis Valley, Silicon Valley, Colorado Plateau, Columbia Plateau, Mexican Plateau, Great Basin and Badlands.
 
+Where are North America's people, food and money concentrated? Mostly in its lowlands and valleys. Where is the land empty and strange? Often on its plateaus. This lesson maps both.
+
 ## The basic idea
 
-Gulf Coastal Plain: Low flat land around the Gulf of Mexico.
+The lowlands hold the people. The Great Lakes-St. Lawrence Lowlands, from Windsor to Quebec City, are Canada's most densely populated region, home to over half of Canadians and most of its industry. The Gulf Coastal Plain, around the Gulf of Mexico, holds Houston, New Orleans and the oil and petrochemical industry. The Mississippi Delta, where the river reaches the sea, is fertile but sinking and losing land to the Gulf.
 
-Hudson Bay Lowlands: One of the world's largest wetlands, around Hudson Bay.
+Other lowlands are almost empty. The Hudson Bay Lowlands are one of the world's largest wetlands, frozen peat and muskeg. The Arctic Lowlands cover many of Canada's Arctic islands.
 
-Great Lakes-St. Lawrence Lowlands: Canada's most populated region, from Windsor to Quebec City, with rich farmland.
+## How it works
 
-Arctic Lowlands: Flat, frozen islands of the Arctic Archipelago.
+The valleys hold the specialised wealth. California's Central Valley grows a large share of America's fruit, nuts and vegetables, watered by irrigation. Silicon Valley, south of San Francisco, is the world centre of technology, named for the silicon in computer chips. In Canada, the Okanagan Valley in British Columbia grows fruit and wine in a surprisingly dry, warm climate, and Nova Scotia's Annapolis Valley is famous for apples.
 
-Mississippi Delta: Fertile, low land where the Mississippi meets the Gulf.
+The plateaus are high, dry and dramatic. The Colorado Plateau, cut by the Colorado River, holds the Grand Canyon and the red rock of Utah's parks. The Columbia Plateau in the north-west is made of ancient lava flows. The Mexican Plateau, between Mexico's two Sierra Madres, holds most of Mexico's people, including Mexico City. The Great Basin, mostly Nevada, has no outlet to the sea: its rivers end in salt lakes or desert. The Badlands of South Dakota are eroded clay and rock, rich in fossils.
 
-Central Valley: California's farm valley producing a large share of US fruits and vegetables.
+## Watch out for
 
-Okanagan Valley: BC valley known for wine and fruit.
-
-## More to know
-
-Annapolis Valley: Nova Scotia farming valley famous for apples.
-
-Silicon Valley: Tech hub in the San Francisco Bay Area.
-
-Colorado Plateau: High plateau of red-rock canyons in the Four Corners region.
-
-Columbia Plateau: Large lava plateau in Washington and Oregon.
-
-Mexican Plateau: High central plateau where most Mexicans live.
-
-Great Basin: Desert region in Nevada and Utah where rivers drain to no ocean.
-
-Badlands: Eroded, dinosaur-rich terrain in Alberta (Drumheller) and South Dakota.
+Silicon Valley is a nickname, not a natural valley name on maps; it lies in the Santa Clara Valley. The Great Basin drains inward, not to the ocean. Most Mexicans live on the high central plateau, not on the coasts.
 
 ## Questions
 
 Type: short
-Q: Low flat land around the Gulf of Mexico. Which natural wonder or landmark is this?
-A: Gulf Coastal Plain
-Choices: Florida Keys ; Zion National Park
+Q: Which region is home to over half of Canada's people?
+A: The Great Lakes-St. Lawrence Lowlands.
+Also: Great Lakes-St. Lawrence Lowlands ; the Windsor-Quebec corridor
+Why: Toronto, Montreal and Ottawa all lie there.
+
+Type: recall
+Q: What is unusual about the Great Basin's rivers?
+A: They never reach the sea; they end in salt lakes or dry up in the desert, because the basin has no outlet.
+Why: Great Salt Lake is one of its endpoints.
 
 Type: short
-Q: One of the world's largest wetlands, around Hudson Bay. Which natural wonder or landmark is this?
-A: Hudson Bay Lowlands
-Choices: Great Lakes-St. Lawrence Lowlands ; Great Lakes
+Q: Where do most of Mexico's people live?
+A: On the Mexican Plateau, the high central plateau between the Sierra Madres.
+Also: the Mexican Plateau ; central plateau
+Why: Its cooler climate suited settlement and the Aztec capital.
 
 Type: short
-Q: Canada's most populated region, from Windsor to Quebec City, with rich farmland. Which natural wonder or landmark is this?
-A: Great Lakes-St. Lawrence Lowlands
-Choices: Banff National Park ; Everglades
+Q: Which Californian valley grows a large share of America's fruit, nuts and vegetables?
+A: The Central Valley.
+Also: Central Valley
+Why: Irrigation turns its dry summers into a long growing season.
 
 Type: short
-Q: Fertile, low land where the Mississippi meets the Gulf. Which natural wonder or landmark is this?
-A: Mississippi Delta
-Choices: Lake Erie ; Lake Michigan
-
-Type: short
-Q: California's farm valley producing a large share of US fruits and vegetables. Which natural wonder or landmark is this?
-A: Central Valley
-Choices: Lake Athabasca ; Florida Peninsula
-
-Type: short
-Q: Nova Scotia farming valley famous for apples. Which natural wonder or landmark is this?
-A: Annapolis Valley
-Choices: Badlands ; Mojave Desert
-
-Type: short
-Q: Tech hub in the San Francisco Bay Area. Which natural wonder or landmark is this?
-A: Silicon Valley
-Choices: Mojave Desert ; Cascade Range
-
-Type: short
-Q: High plateau of red-rock canyons in the Four Corners region. Which natural wonder or landmark is this?
-A: Colorado Plateau
-Choices: Lake Tahoe ; Hurricane Alley
-
-Type: short
-Q: High central plateau where most Mexicans live. Which natural wonder or landmark is this?
-A: Mexican Plateau
-Choices: Long Island ; Hopewell Rocks
-
-Type: short
-Q: Desert region in Nevada and Utah where rivers drain to no ocean. Which natural wonder or landmark is this?
-A: Great Basin
-Choices: PEI National Park ; Gulf of St. Lawrence
+Q: Which plateau holds the Grand Canyon and Utah's red rock parks?
+A: The Colorado Plateau.
+Also: Colorado Plateau
+Why: The Colorado River cut down through it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Gulf Coastal Plain, Hudson Bay Lowlands, Great Lakes-St. Lawrence Lowlands, Arctic Lowlands).
-Model: Gulf Coastal Plain: Low flat land around the Gulf of Mexico. Hudson Bay Lowlands: One of the world's largest wetlands, around Hudson Bay. Great Lakes-St. Lawrence Lowlands: Canada's most populated region, from Windsor to Quebec City, with rich farmland.
-
-Type: explain
-Q: Compare Gulf Coastal Plain and Hudson Bay Lowlands. What is each one, and what is the key difference between them?
-Model: Gulf Coastal Plain: Low flat land around the Gulf of Mexico. Hudson Bay Lowlands: One of the world's largest wetlands, around Hudson Bay.
-
-Type: explain
-Q: Compare Great Lakes-St. Lawrence Lowlands and Arctic Lowlands. What is each one, and what is the key difference between them?
-Model: Great Lakes-St. Lawrence Lowlands: Canada's most populated region, from Windsor to Quebec City, with rich farmland. Arctic Lowlands: Flat, frozen islands of the Arctic Archipelago.
+Q: In two to four sentences of your own, explain why lowlands and valleys hold most of North America's people and wealth.
+Model: Lowlands and valleys have flatter land, better soil, water and easy transport. Cities, farms and industry cluster there, like in the Great Lakes-St. Lawrence Lowlands or California's Central Valley. Plateaus and wetlands are harder to farm and travel, so they stay emptier.

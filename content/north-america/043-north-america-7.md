@@ -1,6 +1,6 @@
 ---
 id: north-america-7
-title: Winnipeg, Halifax and Quebec City
+title: Canada's historic capitals: Winnipeg to Victoria
 unit: north-america
 visuals: cmap:Winnipeg ; Halifax ; Quebec City ; Charlottetown ; St. John's ; Victoria | map:Canada | links
 builds_on: north-america-6
@@ -11,123 +11,54 @@ photo_from: international-cities/north-america-7
 
 In this lesson: Winnipeg, Halifax, Quebec City, Charlottetown, St. John's and Victoria.
 
+Canada's provincial capitals are older and smaller than its big metros, but they hold the country's history: the first French settlements, the conference that created Canada and the ports that defended it. Each has a moment that made it famous.
+
 ## The basic idea
 
-Winnipeg, Canada.: Cold prairie crossroads at the Forks where two rivers meet.
+The oldest are in the east. Quebec City, founded by Samuel de Champlain in 1608, was the capital of New France; on the Plains of Abraham just outside its walls, the British defeated the French in 1759, deciding that most of North America would be British. St. John's, Newfoundland, grew as a fishing port used by Europeans since the 1500s; on Signal Hill nearby, Marconi received the first transatlantic radio signal in 1901.
 
-Where is Halifax, and what is it best known for? Canada. Atlantic port with a hilltop citadel and a famous harbour.
-
-Where is Quebec City, and what is it best known for? Canada. Walled old town above the St. Lawrence River and the Château Frontenac.
-
-Where is Charlottetown, and what is it best known for? Canada. Birthplace of Confederation, the capital of Prince Edward Island.
-
-Where is St. John's, and what is it best known for? Canada. Newfoundland's colourful harbour city and one of North America's oldest.
-
-Where is Victoria, and what is it best known for? Canada. British Columbia's capital with gardens and a British feel on Vancouver Island.
+Halifax, founded in 1749 as a British naval base, guarded the Atlantic; it was the last port of call for convoys in both world wars and the city that recovered the Titanic's victims in 1912. Charlottetown hosted the 1864 conference where the idea of uniting the colonies took shape.
 
 ## How it works
 
-Winnipeg: Winnipeg sits on open plains and in a cold climate, at about 49.9°N, 97.1°W. Place it on the map before you recall the country.
+The western capitals came with the fur trade and the railway. Winnipeg, at the forks of the Red and Assiniboine rivers, was a meeting place for Indigenous peoples for thousands of years and a fur-trade post; it was also the centre of the Red River Resistance of 1869 to 1870, led by the Métis leader Louis Riel, which led to Manitoba joining Canada. Victoria, on Vancouver Island, began as a Hudson's Bay Company fort in 1843 and boomed in the Fraser River gold rush of 1858.
 
-Halifax: Halifax sits on a coast, as a major port and with a historic old town, at about 44.6°N, 63.6°W. Place it on the map before you recall the country.
-
-Quebec City: Quebec City sits on a river and with a historic old town, at about 46.8°N, 71.2°W. Place it on the map before you recall the country.
-
-Charlottetown: Charlottetown sits on an island, on a coast and with a historic old town, at about 46.2°N, 63.1°W. Place it on the map before you recall the country.
-
-St. John's: St. John's sits on a coast, as a major port and in a cold climate, at about 47.6°N, 52.7°W. Place it on the map before you recall the country.
-
-Victoria: Victoria sits on an island and on a coast, at about 48.4°N, 123.4°W. Place it on the map before you recall the country.
+The pattern: these capitals were chosen early, when Canada was a network of ports and trading posts, which is why they are often smaller than the big commercial cities that grew later.
 
 ## Watch out for
 
-Winnipeg: Anchor Winnipeg to Canada first, then to what it is known for.
-
-Halifax: Anchor Halifax to Canada first, then to Citadel Hill.
-
-Quebec City: Not the capital of Canada, though it is the provincial capital.
-
-Charlottetown: Anchor Charlottetown to Canada first, then to Province House.
-
-St. John's: Not Saint John, New Brunswick.
-
-Victoria: Not Vancouver, which is on the mainland.
+The Plains of Abraham battle was in 1759. Louis Riel led the Métis, and is now recognised as a founder of Manitoba. Signal Hill is in St. John's, not Halifax.
 
 ## Questions
 
-Type: short
-Q: Which city is known for this: cold prairie crossroads at the Forks where two rivers meet?
-A: Winnipeg, Canada.
-Also: Winnipeg
-Choices: Mérida, Mexico. ; Banff, Canada.
-Why: Winnipeg sits on open plains and in a cold climate, at about 49.9°N, 97.1°W. Place it on the map before you recall the country. Anchor Winnipeg to Canada first, then to what it is known for.
-
 Type: recall
-Q: Where is Halifax, and what is it best known for?
-A: Canada. Atlantic port with a hilltop citadel and a famous harbour.
-Choices: Puerto Rico. Old San Juan fortresses and Caribbean colour. ; United States. Rock and Roll Hall of Fame on Lake Erie.
-Why: Halifax sits on a coast, as a major port and with a historic old town, at about 44.6°N, 63.6°W. Place it on the map before you recall the country. Anchor Halifax to Canada first, then to Citadel Hill.
-
-Type: recall
-Q: Where is Quebec City, and what is it best known for?
-A: Canada. Walled old town above the St. Lawrence River and the Château Frontenac.
-Choices: United States. Revolutionary War history, plus Harvard and MIT across the river. ; Canada. Alberta's capital, with the huge West Edmonton Mall.
-Why: Quebec City sits on a river and with a historic old town, at about 46.8°N, 71.2°W. Place it on the map before you recall the country. Not the capital of Canada, though it is the provincial capital.
-
-Type: recall
-Q: Where is Charlottetown, and what is it best known for?
-A: Canada. Birthplace of Confederation, the capital of Prince Edward Island.
-Choices: Cuba. Classic American cars and colonial architecture on the Malecón. ; Canada. Cold prairie crossroads at the Forks where two rivers meet.
-Why: Charlottetown sits on an island, on a coast and with a historic old town, at about 46.2°N, 63.1°W. Place it on the map before you recall the country. Anchor Charlottetown to Canada first, then to Province House.
-
-Type: recall
-Q: Where is St. John's, and what is it best known for?
-A: Canada. Newfoundland's colourful harbour city and one of North America's oldest.
-Choices: United States. Waikiki, Diamond Head and nearby Pearl Harbor on Oahu. ; United States. Mild coast, naval base and the Mexican border next door.
-Why: St. John's sits on a coast, as a major port and in a cold climate, at about 47.6°N, 52.7°W. Place it on the map before you recall the country. Not Saint John, New Brunswick.
-
-Type: recall
-Q: Where is Victoria, and what is it best known for?
-A: Canada. British Columbia's capital with gardens and a British feel on Vancouver Island.
-Choices: Dominican Republic. The oldest European colonial city in the Americas. ; United States. The Golden Gate Bridge and the tech world of nearby Silicon Valley.
-Why: Victoria sits on an island and on a coast, at about 48.4°N, 123.4°W. Place it on the map before you recall the country. Not Vancouver, which is on the mainland.
+Q: Why does the 1759 battle on the Plains of Abraham matter so much?
+A: The British defeated the French outside Quebec City, leading to Britain taking New France and deciding that most of North America would be British.
+Why: The Treaty of Paris confirmed it in 1763.
 
 Type: short
-Q: Which city is known for this: atlantic port with a hilltop citadel and a famous harbour?
-A: Halifax, Canada.
-Also: Halifax
-Choices: Vancouver, Canada. ; Antigua Guatemala, Guatemala.
-Why: Halifax sits on a coast, as a major port and with a historic old town, at about 44.6°N, 63.6°W. Place it on the map before you recall the country. Anchor Halifax to Canada first, then to Citadel Hill.
+Q: Who led the Red River Resistance that led to Manitoba joining Canada?
+A: Louis Riel, the Métis leader.
+Also: Louis Riel ; Riel
+Why: Manitoba joined Canada in 1870.
 
 Type: short
-Q: Which city is known for this: walled old town above the St. Lawrence River and the Château Frontenac?
-A: Quebec City, Canada.
-Also: Quebec City
-Choices: San José, Costa Rica. ; Austin, United States.
-Why: Quebec City sits on a river and with a historic old town, at about 46.8°N, 71.2°W. Place it on the map before you recall the country. Not the capital of Canada, though it is the provincial capital.
+Q: Where did Marconi receive the first transatlantic radio signal in 1901?
+A: Signal Hill, in St. John's.
+Also: St. John's ; Signal Hill
+Why: The signal was sent from Cornwall in England.
 
 Type: short
-Q: Which city is known for this: birthplace of Confederation, the capital of Prince Edward Island?
-A: Charlottetown, Canada.
-Also: Charlottetown
-Choices: Orlando, United States. ; Los Angeles, United States.
-Why: Charlottetown sits on an island, on a coast and with a historic old town, at about 46.2°N, 63.1°W. Place it on the map before you recall the country. Anchor Charlottetown to Canada first, then to Province House.
+Q: Which city recovered the Titanic's victims in 1912 and was the last port for wartime convoys?
+A: Halifax.
+Why: Many victims are buried there.
 
 Type: short
-Q: Which city is known for this: newfoundland's colourful harbour city and one of North America's oldest?
-A: St. John's, Canada.
-Also: St. John's
-Choices: Boston, United States. ; Savannah, United States.
-Why: St. John's sits on a coast, as a major port and in a cold climate, at about 47.6°N, 52.7°W. Place it on the map before you recall the country. Not Saint John, New Brunswick.
+Q: Victoria boomed during which gold rush?
+A: The Fraser River gold rush of 1858.
+Also: Fraser River gold rush ; Fraser gold rush
+Why: Miners passed through on their way to the mainland.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Winnipeg, Halifax, Quebec City, Charlottetown).
-Model: Winnipeg, Canada.: Cold prairie crossroads at the Forks where two rivers meet. Where is Halifax, and what is it best known for? Canada. Atlantic port with a hilltop citadel and a famous harbour. Where is Quebec City, and what is it best known for? Canada. Walled old town above the St. Lawrence River and the Château Frontenac.
-
-Type: explain
-Q: Compare Winnipeg and Halifax. What is each one, and what is the key difference between them?
-Model: Winnipeg, Canada.: Cold prairie crossroads at the Forks where two rivers meet. Where is Halifax, and what is it best known for? Canada. Atlantic port with a hilltop citadel and a famous harbour.
-
-Type: explain
-Q: Compare Quebec City and Charlottetown. What is each one, and what is the key difference between them?
-Model: Where is Quebec City, and what is it best known for? Canada. Walled old town above the St. Lawrence River and the Château Frontenac. Where is Charlottetown, and what is it best known for? Canada. Birthplace of Confederation, the capital of Prince Edward Island.
+Q: In two to four sentences of your own, explain why many Canadian provincial capitals are smaller than the country's biggest cities.
+Model: Capitals like Quebec City, Halifax and Victoria were chosen early, when Canada was a network of ports, forts and trading posts. Later, railways, industry and immigration made other cities like Toronto and Vancouver grow much larger. The capitals kept their political role but not their economic lead.

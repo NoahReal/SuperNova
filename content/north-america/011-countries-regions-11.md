@@ -1,6 +1,6 @@
 ---
 id: countries-regions-11
-title: West Virginia, Wisconsin and Wyoming
+title: The last states, the capital, and the shape of the land
 unit: countries-regions
 visuals: cmap:West Virginia ; Wisconsin ; Wyoming ; Washington, D.C. ; Canadian Shield ; Great Plains ; Arctic Archipelago ; Tornado Alley | map:Canada | links
 builds_on: countries-regions-10
@@ -10,76 +10,56 @@ builds_on: countries-regions-10
 
 In this lesson: West Virginia, Wisconsin, Wyoming, Washington, D.C., Canadian Shield, Great Plains, Arctic Archipelago and Tornado Alley.
 
+This lesson finishes the states and steps back to see the big landforms they sit on. The Canadian Shield, the Great Plains and Tornado Alley explain where North Americans farm, mine and live, and why some places face storms that others never see.
+
 ## The basic idea
 
-West Virginia: Appalachian mountain state with coal-mining heritage. Capital is Charleston.
+West Virginia split from Virginia during the Civil War, in 1863, siding with the Union; it is mountainous Appalachian coal country. Wisconsin, on the Great Lakes, is America's Dairyland, famous for cheese. Wyoming has the fewest people of any state and contains most of Yellowstone, the world's first national park, created in 1872. It was also the first territory to give women the vote, in 1869.
 
-Wisconsin: Dairy state known for cheese and the Green Bay Packers. Capital is Madison.
+Washington, D.C. is not a state but a federal district, created so the capital would not belong to any one state. Its roughly 700,000 residents pay federal taxes but have no voting representation in Congress, which is why its licence plates once read Taxation Without Representation.
 
-Wyoming: Least populous state, with Yellowstone National Park. Capital is Cheyenne.
+## How it works
 
-Washington, D.C.: US capital, home of the White House, Congress and Supreme Court; not part of any state.
+Now the land. The Canadian Shield is a vast region of ancient rock, worn flat by glaciers, that covers about half of Canada around Hudson Bay. Its thin soils are poor for farming but rich in minerals like nickel, gold and iron, and dotted with countless lakes.
 
-## More to know
+The Great Plains stretch from Canada's Prairies down to Texas: flat, dry grassland that became the world's great wheat and cattle region. In the 1930s, drought and poor farming turned parts of it into the Dust Bowl.
 
-Canadian Shield: Huge area of ancient rock, lakes and forest covering about half of Canada.
+Tornado Alley covers the southern Plains, roughly from Texas through Oklahoma and Kansas to Nebraska. In spring, warm, wet air from the Gulf of Mexico collides with cold, dry air from Canada and the Rockies, producing more violent tornadoes than anywhere else on earth.
 
-Great Plains: Flat grassland stretching from the Prairies to Texas; major farming region.
+In the far north, the Arctic Archipelago is a huge group of islands in Canada's Arctic, including Baffin and Ellesmere, mostly treeless and frozen.
 
-Arctic Archipelago: Thousands of Arctic islands in northern Canada, including Baffin and Ellesmere islands.
+## Watch out for
 
-Tornado Alley: Central US area with the world's most frequent tornadoes.
+Washington, D.C. is not in any state. The Canadian Shield is rock, not farmland. Wyoming, not Alaska, has the smallest population of any state.
 
 ## Questions
 
-Type: short
-Q: Appalachian mountain state with coal-mining heritage. Capital is Charleston. Which country or region is this?
-A: West Virginia
-Choices: Pennsylvania ; Missouri
+Type: recall
+Q: Why does Tornado Alley get more violent tornadoes than anywhere else on earth?
+A: Warm, moist air from the Gulf of Mexico collides with cold, dry air from Canada and the Rockies over the flat Plains, creating huge thunderstorms.
+Why: The flat land lets the air masses meet freely.
+
+Type: recall
+Q: Washington, D.C. residents pay federal taxes. What political right do they lack?
+A: Voting representation in Congress, because D.C. is a federal district, not a state.
+Why: This led to the slogan Taxation Without Representation.
 
 Type: short
-Q: Dairy state known for cheese and the Green Bay Packers. Capital is Madison. Which country or region is this?
-A: Wisconsin
-Choices: Panama ; Jamaica
+Q: Why is the Canadian Shield poor for farming but valuable for mining?
+A: Its ancient rock has thin soils scraped by glaciers but holds rich deposits of metals like nickel, gold and iron.
+Also: thin soil ; poor soil, rich minerals
+Why: It covers about half of Canada.
 
 Type: short
-Q: Least populous state, with Yellowstone National Park. Capital is Cheyenne. Which country or region is this?
-A: Wyoming
-Choices: Nevada ; Honduras
+Q: Which state split from Virginia during the Civil War to side with the Union?
+A: West Virginia.
+Why: It became a state in 1863.
 
 Type: short
-Q: US capital, home of the White House, Congress and Supreme Court, not part of any state. Which country or region is this?
-A: Washington, D.C.
-Choices: Minnesota ; Kansas
-
-Type: short
-Q: Huge area of ancient rock, lakes and forest covering about half of Canada. Which country or region is this?
-A: Canadian Shield
-Choices: Bahamas ; Nunavut
-
-Type: short
-Q: Flat grassland stretching from the Prairies to Texas, major farming region. Which country or region is this?
-A: Great Plains
-Choices: Indiana ; Delaware
-
-Type: short
-Q: Thousands of Arctic islands in northern Canada, including Baffin and Ellesmere islands. Which country or region is this?
-A: Arctic Archipelago
-Choices: Montana ; Dominican Republic
-
-Type: short
-Q: Central US area with the world's most frequent tornadoes. Which country or region is this?
-A: Tornado Alley
-Choices: North Dakota ; Jamaica
+Q: Which state has the fewest people and contains most of the world's first national park?
+A: Wyoming.
+Why: Yellowstone was created in 1872.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (West Virginia, Wisconsin, Wyoming, Washington, D.C.).
-Model: West Virginia: Appalachian mountain state with coal-mining heritage. Capital is Charleston. Wisconsin: Dairy state known for cheese and the Green Bay Packers. Capital is Madison. Wyoming: Least populous state, with Yellowstone National Park. Capital is Cheyenne.
-
-Type: explain
-Q: Compare West Virginia and Wisconsin. What is each one, and what is the key difference between them?
-Model: West Virginia: Appalachian mountain state with coal-mining heritage. Capital is Charleston. Wisconsin: Dairy state known for cheese and the Green Bay Packers. Capital is Madison.
-
-Type: explain
-Q: Compare Wyoming and Washington, D.C.. What is each one, and what is the key difference between them?
-Model: Wyoming: Least populous state, with Yellowstone National Park. Capital is Cheyenne. Washington, D.C.: US capital, home of the White House, Congress and Supreme Court, not part of any state.
+Q: In two to four sentences of your own, explain how the Great Plains have shaped American farming and history.
+Model: The Great Plains are flat, dry grassland stretching from Canada to Texas. They became the world's great wheat and cattle region. But drought and poor farming caused the Dust Bowl of the 1930s, and the area also suffers violent storms in Tornado Alley.

@@ -1,6 +1,6 @@
 ---
 id: cities-1
-title: Toronto, Montreal and Vancouver
+title: Canada's big cities and how they grew
 unit: cities
 visuals: cmap:Toronto ; Montreal ; Vancouver ; Calgary ; Edmonton ; Ottawa ; Quebec City ; Winnipeg | map:Canada | links
 ---
@@ -9,66 +9,53 @@ visuals: cmap:Toronto ; Montreal ; Vancouver ; Calgary ; Edmonton ; Ottawa ; Que
 
 In this lesson: Toronto, Montreal, Vancouver, Calgary, Edmonton, Ottawa, Quebec City and Winnipeg.
 
-Canada, the United States, Mexico, Central America and the Caribbean. Learn the countries, provinces and states, major cities, then the physical geography: the Rockies, Canadian Shield, Great Lakes, Mississippi and coastlines.
+Canada's cities line up along the southern edge of the country, and each one grew from a clear reason: a river, a railway, a fur trade post or a political compromise. Knowing those reasons explains the country's economy and its old rivalries.
 
 ## The basic idea
 
-Toronto: Canada's largest city and financial centre, one of the most multicultural cities on Earth.
+Three cities lead. Toronto, on Lake Ontario, is Canada's largest city and financial capital, home to the big banks and the stock exchange, and one of the most multicultural cities in the world: about half its people were born outside Canada. Montreal, on an island in the St. Lawrence, was Canada's largest city until the 1970s; it is the second-largest French-speaking city in the world after Paris. Vancouver, on the Pacific, is Canada's gateway to Asia, with its busiest port, ringed by mountains.
 
-Montreal: Quebec's largest city and one of the world's biggest French-speaking cities.
+## How it works
 
-Vancouver: Pacific port city between mountains and ocean, regularly ranked among the most liveable.
+Two capitals came from history and compromise. Quebec City, founded by Samuel de Champlain in 1608, is one of the oldest European cities in North America and the only walled city north of Mexico. Ottawa was chosen as capital by Queen Victoria in 1857, partly as a compromise between English Toronto and French Montreal, and partly because it lay further from the US border.
 
-Calgary: Alberta's oil and business hub, host of the Calgary Stampede.
+The western cities grew with the railway. Winnipeg, where the Red and Assiniboine rivers meet, became the gateway to the West when the Canadian Pacific Railway arrived in the 1880s. Calgary and Edmonton, in Alberta, boomed with oil: Calgary is the business centre of the energy industry and hosts the Stampede, while Edmonton, further north, is Alberta's capital and the supply base for the oil sands.
 
-Edmonton: Alberta's capital and the gateway to the north, with one of the largest malls in North America.
+The thread: Canadian cities are strung east to west along transport routes, the St. Lawrence first and then the railway, because the land further north was too harsh.
 
-Ottawa: Canada's capital on the Ottawa River, with Parliament Hill and the Rideau Canal.
+## Watch out for
 
-Quebec City: Walled old city, the cradle of French North America, founded in 1608.
-
-Winnipeg: Manitoba's capital at the junction of the Red and Assiniboine rivers.
+Ottawa, not Toronto, is Canada's capital. Edmonton, not Calgary, is Alberta's capital. Montreal is in Quebec but is not its capital; Quebec City is.
 
 ## Questions
 
-Type: short
-Q: Canada's largest city and financial centre, one of the most multicultural cities on Earth. Which city is this?
-A: Toronto
-Choices: Kitchener-Waterloo ; San Antonio
+Type: recall
+Q: Why was Ottawa chosen as Canada's capital?
+A: As a compromise between English-speaking Toronto and French-speaking Montreal, and because it lay further from the US border, safer from attack.
+Why: Queen Victoria chose it in 1857.
 
 Type: short
-Q: Quebec's largest city and one of the world's biggest French-speaking cities. Which city is this?
-A: Montreal
-Choices: Hamilton ; Minneapolis
+Q: Which is the only walled city north of Mexico, founded in 1608?
+A: Quebec City.
+Also: Quebec ; Québec
+Why: Samuel de Champlain founded it on the St. Lawrence.
 
 Type: short
-Q: Pacific port city between mountains and ocean, regularly ranked among the most liveable. Which city is this?
-A: Vancouver
-Choices: Miami ; Chicago
+Q: Which is Alberta's capital?
+A: Edmonton.
+Why: Calgary is larger and the business centre, but Edmonton is the capital.
 
 Type: short
-Q: Alberta's capital and the gateway to the north, with one of the largest malls in North America. Which city is this?
-A: Edmonton
-Choices: Ottawa ; Saskatoon
+Q: Which city became the gateway to the Canadian West when the railway arrived in the 1880s?
+A: Winnipeg.
+Why: It sits where the Red and Assiniboine rivers meet.
 
 Type: short
-Q: Walled old city, the cradle of French North America, founded in 1608. Which city is this?
-A: Quebec City
-Choices: Vancouver ; St. John's
-
-Type: short
-Q: Manitoba's capital at the junction of the Red and Assiniboine rivers. Which city is this?
-A: Winnipeg
-Choices: Honolulu ; Los Angeles
+Q: Which Canadian city is the second-largest French-speaking city in the world?
+A: Montreal.
+Also: Montréal
+Why: Only Paris has more French speakers among cities.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Toronto, Montreal, Vancouver, Calgary).
-Model: Toronto: Canada's largest city and financial centre, one of the most multicultural cities on Earth. Montreal: Quebec's largest city and one of the world's biggest French-speaking cities. Vancouver: Pacific port city between mountains and ocean, regularly ranked among the most liveable.
-
-Type: explain
-Q: Compare Toronto and Montreal. What is each one, and what is the key difference between them?
-Model: Toronto: Canada's largest city and financial centre, one of the most multicultural cities on Earth. Montreal: Quebec's largest city and one of the world's biggest French-speaking cities.
-
-Type: explain
-Q: Compare Vancouver and Calgary. What is each one, and what is the key difference between them?
-Model: Vancouver: Pacific port city between mountains and ocean, regularly ranked among the most liveable. Calgary: Alberta's oil and business hub, host of the Calgary Stampede.
+Q: In two to four sentences of your own, explain why Canada's major cities are strung along its southern edge from east to west.
+Model: Settlement followed transport routes: first the St. Lawrence River, then the transcontinental railway. The south also has a milder climate and better farmland than the harsh north. So cities grew in a long line close to the US border.

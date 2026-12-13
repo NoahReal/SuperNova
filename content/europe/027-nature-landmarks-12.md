@@ -2,7 +2,7 @@
 id: nature-landmarks-12
 title: Islands and the climates that shape Europe
 unit: nature-landmarks
-visuals: cmap:Balearic Islands ; Azores ; Madeira ; Cyclades ; Santorini ; Orkney and Shetland ; Isle of Skye ; Gotland | map:Ireland ; France | links
+visuals: photo:Cyclades | map:Ireland ; France | links
 builds_on: nature-landmarks-11
 ---
 

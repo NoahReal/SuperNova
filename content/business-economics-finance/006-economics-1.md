@@ -2,7 +2,7 @@
 id: economics-1
 title: Scarcity, Opportunity cost and Supply and demand
 unit: economics
-visuals: cmap:Scarcity ; Opportunity cost ; Supply and demand ; Elasticity ; Marginal analysis ; Diminishing returns ; Perfect competition / monopoly / oligopo ; Externalities | links
+visuals: photo:Diminishing returns | links
 ---
 
 ## Why it matters

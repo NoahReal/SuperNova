@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-6
-title: Sierra Madre Oriental, Trans-Mexican Volcanic Belt and Mount Whitney
+title: Volcanoes, high peaks and the great plains
 unit: nature-landmarks
 visuals: cmap:Sierra Madre Oriental ; Trans-Mexican Volcanic Belt ; Mount Whitney ; Mount Rainier ; Mount St. Helens ; Mount Robson ; Mount Washington ; Pico de Orizaba | map:Mexico ; Canada | links
 builds_on: nature-landmarks-5
@@ -10,98 +10,53 @@ builds_on: nature-landmarks-5
 
 In this lesson: Sierra Madre Oriental, Trans-Mexican Volcanic Belt, Mount Whitney, Mount Rainier, Mount St. Helens, Mount Robson, Mount Washington, Pico de Orizaba, Popocatépetl, Kīlauea, Mauna Kea, Interior Plains, Canadian Prairies and Atlantic Coastal Plain.
 
+North America has active volcanoes in four countries' worth of territory and some of the flattest farmland on earth. Knowing the peaks tells you where danger lies; knowing the plains tells you where the food comes from.
+
 ## The basic idea
 
-Sierra Madre Oriental: Mountain range along Mexico's eastern side.
+Mexico's volcanoes run across its middle. The Trans-Mexican Volcanic Belt crosses the country from west to east, just south of Mexico City. Pico de Orizaba is the highest mountain in Mexico, at about 5,640 metres. Popocatépetl, within sight of Mexico City, is one of the most active volcanoes in the world, and millions of people live within reach of its ash. The Sierra Madre Oriental runs along Mexico's eastern side.
 
-Trans-Mexican Volcanic Belt: Volcanic belt across central Mexico, including Popocatépetl.
+The US north-west has the Cascade volcanoes. Mount St. Helens erupted in 1980, blowing off its top and killing 57 people. Mount Rainier, near Seattle, is considered one of the most dangerous volcanoes in the US because of its glaciers, which could create huge mudflows.
 
-Mount Whitney: Highest peak in the lower 48 US states at 4,421 m, in California.
+## How it works
 
-Mount Rainier: Glaciated volcano towering over Seattle.
+Other peaks hold records. Mount Whitney in California is the highest point in the contiguous US, while Death Valley, the lowest, is less than 150 km away. Mount Robson is the highest peak in the Canadian Rockies. Mount Washington in New Hampshire is small but once recorded a wind gust of 372 km/h, a world record for decades.
 
-Mount St. Helens: Washington volcano whose 1980 eruption was the deadliest in US history.
+Hawaii's volcanoes are a different kind: they sit over a hotspot in the middle of the Pacific plate. Kīlauea is one of the most active volcanoes on earth. Mauna Kea, measured from its base on the sea floor, is taller than Everest, and its summit hosts major telescopes, a site sacred to Native Hawaiians.
 
-Mount Robson: Highest peak in the Canadian Rockies at 3,954 m.
+The plains complete the picture. The Interior Plains stretch from the Arctic to the Gulf; their Canadian part, the Prairies, grows wheat and canola. The Atlantic Coastal Plain, low and flat along the east coast, holds cities from New York to Florida.
 
-Mount Washington: New Hampshire peak that once recorded a 372 km/h wind gust.
+## Watch out for
 
-## More to know
-
-Pico de Orizaba: Mexico's highest peak and the tallest volcano in North America at about 5,636 m.
-
-Popocatépetl: Active volcano near Mexico City.
-
-Kīlauea: One of the world's most active volcanoes, on Hawaii's Big Island.
-
-Mauna Kea: Hawaiian volcano that is the tallest mountain on Earth measured from its base on the sea floor.
-
-Interior Plains: Huge flat region in the middle of the continent, covering the Prairies and the US Midwest.
-
-Canadian Prairies: Grassland region of Alberta, Saskatchewan and Manitoba, Canada's breadbasket.
-
-Atlantic Coastal Plain: Low flat land along the US East Coast.
+Mauna Kea is taller than Everest only if you measure from its base under the sea. Mount Whitney is the highest in the lower 48 states, not in all the US. Popocatépetl is active today.
 
 ## Questions
 
 Type: short
-Q: Mountain range along Mexico's eastern side. Which natural wonder or landmark is this?
-A: Sierra Madre Oriental
-Choices: Fraser River ; Gulf of California
+Q: Which volcano near Seattle is considered one of the most dangerous in the US because of its glaciers?
+A: Mount Rainier.
+Why: Its melting ice could create huge mudflows called lahars.
+
+Type: recall
+Q: Why are Hawaii's volcanoes different from the Cascades?
+A: Hawaii's volcanoes sit over a hotspot in the middle of the Pacific plate, while the Cascades form where one plate dives beneath another at the edge of the continent.
+Why: Hotspot volcanoes tend to erupt runny lava; subduction volcanoes erupt explosively.
 
 Type: short
-Q: Volcanic belt across central Mexico, including Popocatépetl. Which natural wonder or landmark is this?
-A: Trans-Mexican Volcanic Belt
-Choices: Lake Champlain ; Anticosti Island
+Q: Which volcano within sight of Mexico City is one of the most active in the world?
+A: Popocatépetl.
+Why: Millions of people live within reach of its ash.
 
 Type: short
-Q: Highest peak in the lower 48 US states at 4,421 m, in California. Which natural wonder or landmark is this?
-A: Mount Whitney
-Choices: Saskatchewan River ; Ozark Mountains
+Q: When did Mount St. Helens erupt, killing 57 people?
+A: 1980.
+Why: The blast removed the top of the mountain.
 
 Type: short
-Q: Washington volcano whose 1980 eruption was the deadliest in US history. Which natural wonder or landmark is this?
-A: Mount St. Helens
-Choices: Gulf Coastal Plain ; Jasper National Park
-
-Type: short
-Q: Highest peak in the Canadian Rockies at 3,954 m. Which natural wonder or landmark is this?
-A: Mount Robson
-Choices: Strait of Georgia ; Central Valley
-
-Type: short
-Q: Mexico's highest peak and the tallest volcano in North America at about 5,636 m. Which natural wonder or landmark is this?
-A: Pico de Orizaba
-Choices: Great Lakes-St. Lawrence Lowlands ; Rocky Mountains
-
-Type: short
-Q: Active volcano near Mexico City. Which natural wonder or landmark is this?
-A: Popocatépetl
-Choices: Sonoran Desert ; Sierra Madre
-
-Type: short
-Q: One of the world's most active volcanoes, on Hawaii's Big Island. Which natural wonder or landmark is this?
-A: Kīlauea
-Choices: Mount Whitney ; Denali
-
-Type: short
-Q: Huge flat region in the middle of the continent, covering the Prairies and the US Midwest. Which natural wonder or landmark is this?
-A: Interior Plains
-Choices: Banff National Park ; Annapolis Valley
-
-Type: short
-Q: Grassland region of Alberta, Saskatchewan and Manitoba, Canada's breadbasket. Which natural wonder or landmark is this?
-A: Canadian Prairies
-Choices: Gulf of Maine ; Province House
+Q: Measured from its base on the sea floor, which mountain is taller than Everest?
+A: Mauna Kea.
+Why: Most of it is underwater.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Sierra Madre Oriental, Trans-Mexican Volcanic Belt, Mount Whitney, Mount Rainier).
-Model: Sierra Madre Oriental: Mountain range along Mexico's eastern side. Trans-Mexican Volcanic Belt: Volcanic belt across central Mexico, including Popocatépetl. Mount Whitney: Highest peak in the lower 48 US states at 4,421 m, in California.
-
-Type: explain
-Q: Compare Sierra Madre Oriental and Trans-Mexican Volcanic Belt. What is each one, and what is the key difference between them?
-Model: Sierra Madre Oriental: Mountain range along Mexico's eastern side. Trans-Mexican Volcanic Belt: Volcanic belt across central Mexico, including Popocatépetl.
-
-Type: explain
-Q: Compare Mount Whitney and Mount Rainier. What is each one, and what is the key difference between them?
-Model: Mount Whitney: Highest peak in the lower 48 US states at 4,421 m, in California. Mount Rainier: Glaciated volcano towering over Seattle.
+Q: In two to four sentences of your own, explain why some North American volcanoes are especially dangerous to people.
+Model: Volcanoes like Popocatépetl and Mount Rainier sit close to large cities. Explosive eruptions can spread ash, and glaciers on peaks like Rainier can melt into deadly mudflows. The closer people live, the greater the risk.

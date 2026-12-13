@@ -1,6 +1,6 @@
 ---
 id: nature-landmarks-5
-title: Coast Mountains, Cascade Range and Alaska Range
+title: The mountain ranges of North America, west to east
 unit: nature-landmarks
 visuals: cmap:Coast Mountains ; Cascade Range ; Alaska Range ; Saint Elias Mountains ; Mackenzie Mountains ; Laurentian Mountains ; Torngat Mountains ; Adirondack Mountains | map:Mexico ; Canada | links
 builds_on: nature-landmarks-4
@@ -10,98 +10,53 @@ builds_on: nature-landmarks-4
 
 In this lesson: Coast Mountains, Cascade Range, Alaska Range, Saint Elias Mountains, Mackenzie Mountains, Laurentian Mountains, Torngat Mountains, Adirondack Mountains, Blue Ridge Mountains, Great Smoky Mountains, White Mountains, Ozark Mountains, Brooks Range and Sierra Madre Occidental.
 
+Beyond the Rockies and Appalachians, North America has dozens of smaller ranges, and each one shapes the weather, wildlife and people around it. This lesson sorts them into the western Cordillera and the old eastern highlands.
+
 ## The basic idea
 
-Coast Mountains: Rugged coastal range along BC and Alaska, rising straight from the Pacific.
+The western ranges are young and active. The Coast Mountains rise straight out of the sea along British Columbia, catching Pacific rain. The Cascade Range, in Washington and Oregon, is a chain of volcanoes, including Mount Rainier and Mount St. Helens. Further north, the Alaska Range holds Denali, and the Saint Elias Mountains on the Alaska-Yukon border have huge icefields and Mount Logan. The Mackenzie Mountains run through the Northwest Territories, and the Brooks Range crosses northern Alaska above the Arctic Circle. In Mexico, the Sierra Madre Occidental runs down the west, rich in silver.
 
-Cascade Range: Volcanic range from BC to California, including Mount Rainier and Mount St. Helens.
+## How it works
 
-Alaska Range: Arc of mountains in Alaska containing Denali.
+The eastern ranges are old and worn. The Laurentians, north of Montreal, are part of the ancient Canadian Shield and a ski and cottage country. The Torngat Mountains, in northern Labrador, are among the oldest rocks on earth and have no trees. The Adirondacks in upstate New York are a huge protected park. Within the Appalachians, the Blue Ridge and the Great Smoky Mountains, on the Tennessee-North Carolina border, form the most visited national park in the US, while the White Mountains of New Hampshire hold Mount Washington, famous for extreme weather. The Ozarks in Missouri and Arkansas are a worn plateau of forests and caves.
 
-Saint Elias Mountains: Highest coastal range in the world, on the Yukon-Alaska border, home of Mount Logan.
+Mountains also decide where it rains. Pacific storms drop rain on the west side of the Coast and Cascade ranges, producing temperate rainforest, while the east side lies in a rain shadow and is much drier.
 
-Mackenzie Mountains: Remote range along the Yukon-Northwest Territories border.
+## Watch out for
 
-Laurentian Mountains: Old, rounded mountains north of Montreal, popular for skiing.
-
-Torngat Mountains: Highest peaks in eastern mainland Canada, in northern Labrador.
-
-## More to know
-
-Adirondack Mountains: Large forested mountain area in upstate New York.
-
-Blue Ridge Mountains: Part of the Appalachians known for a bluish haze, in Virginia and North Carolina.
-
-Great Smoky Mountains: Appalachian range on the Tennessee-North Carolina border, the most visited US national park.
-
-White Mountains: New Hampshire range with Mount Washington, known for extreme weather.
-
-Ozark Mountains: Highland region in Missouri and Arkansas.
-
-Brooks Range: Arctic range across northern Alaska.
-
-Sierra Madre Occidental: Mountain range along Mexico's western side.
+The Cascades are volcanic; the Coast Mountains are mostly granite. The Great Smoky Mountains are part of the Appalachians. The Laurentians in Quebec are different from the Laurentian Great Lakes lowlands.
 
 ## Questions
 
-Type: short
-Q: Rugged coastal range along BC and Alaska, rising straight from the Pacific. Which natural wonder or landmark is this?
-A: Coast Mountains
-Choices: Glacier National Park ; Great Slave Lake
+Type: recall
+Q: Why is the west side of the Cascade Range wet and the east side dry?
+A: Pacific storms rise over the mountains and drop their rain on the western slopes, leaving a dry rain shadow to the east.
+Why: Seattle is rainy, eastern Washington is semi-arid.
 
 Type: short
-Q: Volcanic range from BC to California, including Mount Rainier and Mount St. Helens. Which natural wonder or landmark is this?
-A: Cascade Range
-Choices: Alaska Range ; Columbia Plateau
+Q: Which mountain range in Washington and Oregon is a chain of volcanoes?
+A: The Cascade Range.
+Also: Cascades ; Cascade Range
+Why: Mount Rainier and Mount St. Helens are part of it.
 
 Type: short
-Q: Arc of mountains in Alaska containing Denali. Which natural wonder or landmark is this?
-A: Alaska Range
-Choices: Ohio River ; Great Basin
+Q: Which is the most visited national park in the United States?
+A: Great Smoky Mountains National Park.
+Also: Great Smoky Mountains ; the Smokies
+Why: It sits within easy reach of many eastern cities.
 
 Type: short
-Q: Remote range along the Yukon-Northwest Territories border. Which natural wonder or landmark is this?
-A: Mackenzie Mountains
-Choices: Nelson River ; Caribbean Sea
+Q: Which range in northern Labrador holds some of the oldest rocks on earth?
+A: The Torngat Mountains.
+Also: Torngats ; Torngat
+Why: They are part of the ancient Canadian Shield.
 
 Type: short
-Q: Old, rounded mountains north of Montreal, popular for skiing. Which natural wonder or landmark is this?
-A: Laurentian Mountains
-Choices: Lake Superior ; Sierra Nevada
-
-Type: short
-Q: Large forested mountain area in upstate New York. Which natural wonder or landmark is this?
-A: Adirondack Mountains
-Choices: Lesser Antilles ; Northumberland Strait
-
-Type: short
-Q: Part of the Appalachians known for a bluish haze, in Virginia and North Carolina. Which natural wonder or landmark is this?
-A: Blue Ridge Mountains
-Choices: Permafrost ; Rocky Mountains
-
-Type: short
-Q: Appalachian range on the Tennessee-North Carolina border, the most visited US national park. Which natural wonder or landmark is this?
-A: Great Smoky Mountains
-Choices: Latitude 49th parallel ; Old Quebec
-
-Type: short
-Q: Highland region in Missouri and Arkansas. Which natural wonder or landmark is this?
-A: Ozark Mountains
-Choices: Greater Antilles ; Pico de Orizaba
-
-Type: short
-Q: Arctic range across northern Alaska. Which natural wonder or landmark is this?
-A: Brooks Range
-Choices: Everglades ; Caribbean Sea
+Q: Which range crosses northern Alaska above the Arctic Circle?
+A: The Brooks Range.
+Also: Brooks Range
+Why: North of it lies the Arctic coastal plain.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Coast Mountains, Cascade Range, Alaska Range, Saint Elias Mountains).
-Model: Coast Mountains: Rugged coastal range along BC and Alaska, rising straight from the Pacific. Cascade Range: Volcanic range from BC to California, including Mount Rainier and Mount St. Helens. Alaska Range: Arc of mountains in Alaska containing Denali.
-
-Type: explain
-Q: Compare Coast Mountains and Cascade Range. What is each one, and what is the key difference between them?
-Model: Coast Mountains: Rugged coastal range along BC and Alaska, rising straight from the Pacific. Cascade Range: Volcanic range from BC to California, including Mount Rainier and Mount St. Helens.
-
-Type: explain
-Q: Compare Alaska Range and Saint Elias Mountains. What is each one, and what is the key difference between them?
-Model: Alaska Range: Arc of mountains in Alaska containing Denali. Saint Elias Mountains: Highest coastal range in the world, on the Yukon-Alaska border, home of Mount Logan.
+Q: In two to four sentences of your own, explain the difference between North America's western and eastern mountains.
+Model: The western ranges, like the Cascades and Coast Mountains, are young, high and still active, with volcanoes and earthquakes. The eastern ranges, like the Appalachians and Laurentians, are very old and worn down. That age difference explains their height and shape.

@@ -2,7 +2,7 @@
 id: nature-landmarks-10
 title: Europe's northern and southern seas, and their gateways
 unit: nature-landmarks
-visuals: cmap:Arctic Ocean (Europe) ; Norwegian Sea ; Barents Sea ; Irish Sea ; Celtic Sea ; Bay of Biscay ; Tyrrhenian Sea ; Ionian Sea | map:Ireland ; Iceland ; Finland ; Russia ; Norway ; Greece ; France ; Spain ; Italy | links
+visuals: photo:Arctic Ocean | map:Ireland ; Iceland ; Finland ; Russia ; Norway ; Greece ; France ; Spain ; Italy | links
 builds_on: nature-landmarks-9
 ---
 

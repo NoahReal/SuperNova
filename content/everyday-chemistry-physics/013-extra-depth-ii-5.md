@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Friction, Inertia and Momentum
 unit: extra-depth-ii
-visuals: cmap:Friction ; Inertia ; Momentum ; Seatbelt ; Levers ; Pulley | links
+visuals: photo:Friction | links
 builds_on: extra-depth-ii-4
 ---
 

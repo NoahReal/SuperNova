@@ -2,7 +2,7 @@
 id: reformation-modern-counc-1
 title: Luther's 95 Theses, Diet of Worms and Sola scriptura
 unit: reformation-modern-counc
-visuals: cmap:Luther's 95 Theses ; Diet of Worms ; Sola scriptura ; Zwingli and Calvin ; English Reformation ; Anabaptists ; Peace of Augsburg ; Society of Jesus | map:Germany | links
+visuals: photo:Diet of Worms | map:Germany | links
 ---
 
 ## Why it matters

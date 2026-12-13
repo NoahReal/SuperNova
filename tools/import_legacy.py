@@ -281,7 +281,7 @@ def main():
                    'timeline': False, 'imported': True, 'units': units, **({'merged': MERGED[cid]} if cid in MERGED else {})},
                   open(os.path.join(cdir, 'course.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         made += 1; lessons_total += n
-    combine(); extra_cities(); tidy_cities(); rewrites()
+    dedupe_all(); combine(); extra_cities(); tidy_cities(); rewrites()
     print(f'made {made} courses, {lessons_total} lessons')
 
 def move(src, dst, units=None, label=None):
@@ -298,7 +298,7 @@ def move(src, dst, units=None, label=None):
         ren[u['id']] = nu; have.add(nu)
         t = label(u['title']) if label else u['title'] if u['title'] not in [x['title'] for x in dc['units']] else f"{u['title']} ({sc['title']})"
         dc['units'].append({**u, 'id': nu, 'title': t})
-    n = len([f for f in os.listdir(dd) if f.endswith('.md')]); seen_sigs = set()
+    n = max([int(f[:3]) for f in os.listdir(dd) if f.endswith('.md') and f[:3].isdigit()] or [0]); seen_sigs = set()
     for f in sorted(f for f in os.listdir(sd) if f.endswith('.md')):
         md = open(os.path.join(sd, f), encoding='utf-8').read()
         head, body = md.split('\n---\n', 1)
@@ -360,7 +360,7 @@ def extra_cities():
         d = os.path.join(CONTENT, cid); p = os.path.join(d, 'course.json'); c = json.load(open(p))
         c['units'].append({'id': 'more-cities', 'title': 'Major cities: more of the biggest', 'question': 'Which big cities complete the top 100?'})
         json.dump(c, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        n = len([f for f in os.listdir(d) if f.endswith('.md')])
+        n = max([int(f[:3]) for f in os.listdir(d) if f.endswith('.md') and f[:3].isdigit()] or [0])
         pool = [x for _, _, cs in groups for x in cs]
         for k, (country, title, cs) in enumerate(groups):
             lid = f'more-cities-{k + 1}'; names = [x[0] for x in cs]
@@ -399,6 +399,18 @@ def tidy_cities():
         t = open(f, encoding='utf-8').read()
         u = t.replace(' Each card shows a drawn scene and a map with the city marked. Add your own photos in Subjects > Add logos & photos, named after the city.', '')
         if u != t: open(f, 'w', encoding='utf-8').write(u)
+
+def dedupe_all():
+    """The old flashcards sometimes repeat a whole lesson inside one course: keep the first copy."""
+    for d in glob.glob(os.path.join(CONTENT, '*')):
+        if not os.path.exists(os.path.join(d, '.imported')): continue
+        seen = set()
+        for f in sorted(glob.glob(os.path.join(d, '*.md'))):
+            t = open(f, encoding='utf-8').read()
+            m = re.search(r'^In this lesson: (.+)$', t, re.M)
+            sig = (re.search(r'^title: *(.+)$', t, re.M).group(1), m.group(1) if m else f)
+            if sig in seen: os.remove(f)
+            else: seen.add(sig)
 
 def rewrites():
     """Hand-written lessons in tools/rewrites/<course>/<lesson id>.md replace the converted text of that lesson,
