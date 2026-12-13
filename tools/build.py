@@ -64,7 +64,19 @@ GENS = set(re.findall(r"^\s*'([a-z0-9-]+)': *\(", open(os.path.join(ROOT, 'js', 
 photos = json.load(open(os.path.join(IMG, 'photos.json'))) if os.path.exists(os.path.join(IMG, 'photos.json')) else {}
 os.makedirs(OUT, exist_ok=True)
 index = []
-for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
+# Every picture is used once on the whole site. Hand-made courses claim theirs first, then course covers,
+# then Starter lessons in order; a later lesson whose photo is taken gets a concept map instead.
+def _cj(d):
+    try: return json.load(open(os.path.join(d, 'course.json'), encoding='utf-8'))
+    except Exception: return {}
+DIRS = sorted(glob.glob(os.path.join(CONTENT, '*/')), key=lambda d: (bool(_cj(d).get('imported')), bool(_cj(d).get('merged')), _cj(d).get('order', 99), d))
+USED = set()
+for d in DIRS:
+    k = os.path.basename(d.rstrip('/'))
+    if k in covers and not _cj(d).get('merged'):
+        if covers[k]['link'] in USED: covers.pop(k)
+        else: USED.add(covers[k]['link'])
+for cdir in DIRS:
     cid = os.path.basename(cdir.rstrip('/'))
     if not os.path.exists(os.path.join(cdir, 'course.json')): continue
     course = json.load(open(os.path.join(cdir, 'course.json'), encoding='utf-8'))
@@ -86,8 +98,11 @@ for cdir in sorted(glob.glob(os.path.join(CONTENT, '*/'))):
         for v in [x.strip() for x in meta.get('visuals', '').split('|') if x.strip()]:
             kind, _, arg = v.partition(':')
             if kind == 'photo':
-                ph = photos.get(f'{cid}/{lid}')
-                if ph: visuals.append({'kind': 'photo', **ph})
+                ph = photos.get(meta.get('photo_from') or f'{cid}/{lid}')
+                if ph and ph['link'] in USED and not course.get('merged'):
+                    m = re.search(r'In this lesson: (.+?)\.\s*$', open(path, encoding='utf-8').read(), re.M)
+                    if m: visuals.append({'kind': 'cmap', 'arg': ' ; '.join(t.strip() for t in re.split(r', | and ', m.group(1)) if t.strip())})
+                elif ph: visuals.append({'kind': 'photo', **ph}); USED.add(ph['link']) if not course.get('merged') else None
                 else: warnings.append(f'{name}: no free photo found for "{arg}"')
             else:
                 visuals.append({'kind': kind, 'arg': arg})

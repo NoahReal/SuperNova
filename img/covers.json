@@ -632,11 +632,11 @@
  "europe": {
   "kind": "photo",
   "src": "img/covers/europe.webp",
-  "alt": "Alps",
-  "credit": "Terra (EOS AM-1) satellite · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Alps_2007-03-13_10.10UTC_1px-250m.jpg",
+  "alt": "Satellite map of Europe",
+  "credit": "NASA Blue Marble · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Europe_satellite_orthographic.jpg",
   "w": 500,
-  "h": 389
+  "h": 393
  },
  "canadian-civics-deep-dive": {
   "kind": "photo",

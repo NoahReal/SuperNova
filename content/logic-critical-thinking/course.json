@@ -1,7 +1,7 @@
 {
  "id": "logic-critical-thinking",
- "title": "Logic & Critical Thinking",
- "promise": "The toolkit for thinking clearly: argument structure, formal logic, the razors that cut away weak explanations, and how to judge scientific evidence.",
+ "title": "Logic, Reasoning & IQ",
+ "promise": "The toolkit for thinking clearly: argument structure, formal logic, the razors that cut away weak explanations, and how to judge scientific evidence. Now includes Logic & IQ Training.",
  "accent": "#5b4a7a",
  "group": "Humanities",
  "order": 3126,
@@ -22,6 +22,41 @@
    "id": "reasoning-toolkit",
    "title": "Reasoning Toolkit",
    "question": "What should you know about reasoning toolkit?"
+  },
+  {
+   "id": "number-sequences",
+   "title": "Number Sequences",
+   "question": "What should you know about number sequences?"
+  },
+  {
+   "id": "verbal-analogies",
+   "title": "Verbal Analogies",
+   "question": "What should you know about verbal analogies?"
+  },
+  {
+   "id": "syllogisms-deduction",
+   "title": "Syllogisms & Deduction",
+   "question": "What should you know about syllogisms & deduction?"
+  },
+  {
+   "id": "reasoning-puzzles",
+   "title": "Reasoning Puzzles",
+   "question": "What should you know about reasoning puzzles?"
+  },
+  {
+   "id": "quantitative-reasoning",
+   "title": "Quantitative Reasoning",
+   "question": "What should you know about quantitative reasoning?"
+  },
+  {
+   "id": "spatial-pattern-reasonin",
+   "title": "Spatial & Pattern Reasoning",
+   "question": "What should you know about spatial & pattern reasoning?"
+  },
+  {
+   "id": "iq-test-strategy",
+   "title": "IQ Test Strategy",
+   "question": "What should you know about iq test strategy?"
   }
  ]
 }

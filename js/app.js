@@ -505,7 +505,7 @@ async function lessonView(cid, lid) {
   const flagsInFacts = l.sections.some(s => s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; }));
   const sec = (s, i) => `<section class="lsec" id="sec-${i}"><h2>${esc(s.h)}</h2>${body(s)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
-  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : course(cid) && course(cid).cover && !vis('flags').length && !vis('map').length ? photo({ ...course(cid).cover, alt: course(cid).cover.alt || c.title }) : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
+  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${c.accent}"><p class="eyebrow"><a href="#/c/${cid}">${esc(c.title)}</a> · ${esc(unit.title)} · Lesson ${idx + 1} of ${c.lessons.length}</p>
@@ -526,16 +526,15 @@ SN.reex = async (i, btn) => {
 // ---------- pictures for lists: a lesson's photo, else its course cover ----------
 const lphoto = l => (l && l.visuals || []).find(v => v.kind === 'photo');
 function thumb(l, cid, cls = 'lthumb') {
-  const p = lphoto(l), cv = !p && course(cid) && course(cid).cover;
-  const src = p ? p.src : cv ? cv.src : '';
+  const p = lphoto(l), src = p ? p.src : '';   // never fall back to another picture: each photo appears once
   return src ? `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : `<span class="${cls} blank" aria-hidden="true">${esc((l && l.title || '?')[0])}</span>`;
 }
 const cthumb = (cid, cls = 'cthumb') => { const c = course(cid); return c && c.cover ? `<img class="${cls}" src="${esc(c.cover.src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : `<span class="${cls} blank" style="--accent:${c ? c.accent : '#888'}"></span>`; };
 const unitFlags = ls => [...new Set(ls.flatMap(l => (l.visuals || []).filter(v => v.kind === 'flags').flatMap(v => v.arg.split(';').map(x => x.split('=')[0].trim()))))].filter(Boolean).slice(0, 4);
 // a picture card for each unit: a mosaic of its lesson photos, its level and progress
 function unitCards(c) {
-  return `<div class="ucards">${c.units.map((u, k) => { const ls = c.lessons.filter(l => l.unit === u.id), done = ls.filter(l => passed(c.id, l.id)).length, pics = ls.filter(lphoto).slice(0, 4), nf = unitFlags(ls).length, lv = (ls[0] && ls[0].level) || 'basic';
-    return `<button class="ucard" onclick="document.getElementById('u-${esc(u.id)}').scrollIntoView({behavior:'smooth'})"><span class="mosaic m${Math.max(1, pics.length || nf)}">${pics.length ? pics.map(l => thumb(l, c.id, 'mimg')).join('') : unitFlags(ls).length ? unitFlags(ls).map(cc => `<img class="mimg flagm" data-flag="${esc(cc)}" alt="">`).join('') : course(c.id) && course(c.id).cover ? cthumb(c.id, 'mimg') : `<span class="mimg blank big" style="--accent:${c.accent}">${k + 1}</span>`}</span>
+  return `<div class="ucards">${c.units.map((u, k) => { const ls = c.lessons.filter(l => l.unit === u.id), done = ls.filter(l => passed(c.id, l.id)).length, pics = ls.filter(l => lphoto(l) && lphoto(l).src !== ((course(c.id) || {}).cover || {}).src).slice(0, 4), nf = unitFlags(ls).length, lv = (ls[0] && ls[0].level) || 'basic';
+    return `<button class="ucard" onclick="document.getElementById('u-${esc(u.id)}').scrollIntoView({behavior:'smooth'})"><span class="mosaic m${Math.max(1, pics.length || nf)}">${pics.length ? pics.map(l => thumb(l, c.id, 'mimg')).join('') : unitFlags(ls).length ? unitFlags(ls).map(cc => `<img class="mimg flagm" data-flag="${esc(cc)}" alt="">`).join('') : `<span class="mimg ttile" style="--accent:${c.accent}"><span class="tn">${k + 1}</span>${ls.slice(0, 3).map(l => `<span class="tc">${esc(l.title.length > 34 ? l.title.slice(0, 32) + '…' : l.title)}</span>`).join('')}</span>`}</span>
       <span class="ub"><span class="eyebrow">Unit ${k + 1} · ${LEVEL_NAME[lv] || ''}</span><b>${esc(u.title)}</b><span class="muted">${done} of ${ls.length} lessons</span><span class="lbar"><i style="width:${ls.length ? done / ls.length * 100 : 0}%"></i></span></span></button>`; }).join('')}</div>`;
 }
 

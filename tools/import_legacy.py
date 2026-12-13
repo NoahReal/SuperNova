@@ -29,6 +29,17 @@ ACCENTS = {'Sports': '#2f6f4f', 'Geography': '#2f5d7c', 'History': '#7a4f2a', 'H
            'Pre-Course Foundations': '#5a5f2a', 'Logistics & Infrastructure': '#2f4f6f', 'Hidden Industry Economics': '#6f4f2f',
            'Geopolitics, Geography & Law': '#2f5f5f', 'Everyday Systems': '#5f4f6f'}
 MAX_LESSONS_PER_UNIT, MAX_Q = 15, 10
+# Starter courses folded into another Starter course: the target gains the source's units and lessons,
+# and the source stays only so old progress still opens (marked merged).
+COMBINE = {'logic-iq-training': 'logic-critical-thinking', 'human-anatomy-physiology': 'body-medicine-psychology',
+           'world-literature-classics': 'literature-mythology', 'canadian-civics-deep-dive': 'canadian-history-government-geog',
+           'political-ideologies-systems-of': 'politics-law-world-affairs', 'philosophy-great-thinkers': 'philosophy-religion',
+           'how-modern-tech-works': 'technology-ai', 'core-general-knowledge-250': 'general-knowledge',
+           'pre-course-micro-macroeconomics': 'pre-course-economics'}
+RETITLE = {'logic-critical-thinking': 'Logic, Reasoning & IQ', 'body-medicine-psychology': 'Body, Medicine & Anatomy',
+           'literature-mythology': 'Literature, Classics & Mythology', 'canadian-history-government-geog': 'Canada: History, Government & Civics',
+           'politics-law-world-affairs': 'Politics, Ideologies & World Affairs', 'philosophy-religion': 'Philosophy, Religion & Great Thinkers',
+           'technology-ai': 'Technology, AI & How Tech Works', 'pre-course-economics': 'Pre-Course: Economics (Micro & Macro)'}
 MERGED = {'history-essentials': 'history', 'history-essentials-ii': 'history', 'world-countries-capitals': 'world-geography'}
 # a real photo for each lesson, chosen by tools/imported_photos.py (Wikipedia article whose free lead image fits the lesson)
 PICK = json.load(open(os.path.join(os.path.dirname(__file__), 'imported_photo_pick.json'))) if os.path.exists(os.path.join(os.path.dirname(__file__), 'imported_photo_pick.json')) else {}
@@ -241,7 +252,38 @@ def main():
                    'timeline': False, 'imported': True, 'units': units, **({'merged': MERGED[cid]} if cid in MERGED else {})},
                   open(os.path.join(cdir, 'course.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         made += 1; lessons_total += n
+    combine()
     print(f'made {made} courses, {lessons_total} lessons')
+
+def combine():
+    for src, dst in COMBINE.items():
+        sd, dd = os.path.join(CONTENT, src), os.path.join(CONTENT, dst)
+        if not (os.path.isdir(sd) and os.path.isdir(dd)): print('combine: missing', src, dst); continue
+        sc, dc = json.load(open(os.path.join(sd, 'course.json'))), json.load(open(os.path.join(dd, 'course.json')))
+        have = {u['id'] for u in dc['units']}
+        ren = {}
+        for u in sc['units']:
+            nu = u['id']
+            while nu in have: nu += 'x'
+            ren[u['id']] = nu; have.add(nu); t = u['title'] if u['title'] not in [x['title'] for x in dc['units']] else f"{u['title']} ({sc['title']})"; dc['units'].append({**u, 'id': nu, 'title': t})
+        files = sorted(f for f in os.listdir(dd) if f.endswith('.md')); n = len(files)
+        for f in sorted(f for f in os.listdir(sd) if f.endswith('.md')):
+            md = open(os.path.join(sd, f), encoding='utf-8').read()
+            head, body = md.split('\n---\n', 1)
+            def fix(m):
+                k, v = m.group(1), m.group(2)
+                if k == 'unit': return f'{k}: {ren.get(v, v)}'
+                return f'{k}: ' + ' , '.join(ren.get(x.strip().rsplit('-', 1)[0], x.strip().rsplit('-', 1)[0]) + '-' + x.strip().rsplit('-', 1)[1] for x in v.split(','))
+            head = re.sub(r'^(id|unit|pre): *(.+)$', fix, head, flags=re.M)
+            old_lid = re.search(r'^id: *(.+)$', md, re.M).group(1).strip()
+            lid = re.search(r'^id: *(.+)$', head, re.M).group(1).strip()
+            head += f'\nphoto_from: {src}/{old_lid}'
+            n += 1; open(os.path.join(dd, f'{n:03d}-{lid}.md'), 'w', encoding='utf-8').write(head + '\n---\n' + body)
+        dc['title'] = RETITLE.get(dst, dc['title'])
+        dc['promise'] = dc['promise'].rstrip('.') + '. Now includes ' + sc['title'] + '.'
+        json.dump(dc, open(os.path.join(dd, 'course.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        sc['merged'] = dst
+        json.dump(sc, open(os.path.join(sd, 'course.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 if __name__ == '__main__':
     main()

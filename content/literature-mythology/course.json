@@ -1,7 +1,7 @@
 {
  "id": "literature-mythology",
- "title": "Literature & Mythology",
- "promise": "The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.",
+ "title": "Literature, Classics & Mythology",
+ "promise": "The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today. Now includes World Literature & Classics.",
  "accent": "#5b4a7a",
  "group": "Humanities",
  "order": 3112,
@@ -57,6 +57,26 @@
    "id": "myths-sacred-stories",
    "title": "Myths & Sacred Stories",
    "question": "What should you know about myths & sacred stories?"
+  },
+  {
+   "id": "ancient-medieval",
+   "title": "Ancient & Medieval",
+   "question": "What should you know about ancient & medieval?"
+  },
+  {
+   "id": "early-modern-19th-centur",
+   "title": "Early Modern & 19th Century",
+   "question": "What should you know about early modern & 19th century?"
+  },
+  {
+   "id": "modern-global",
+   "title": "Modern & Global",
+   "question": "What should you know about modern & global?"
+  },
+  {
+   "id": "more-works-authors",
+   "title": "More Works & Authors",
+   "question": "What should you know about more works & authors?"
   }
  ]
 }

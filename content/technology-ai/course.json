@@ -1,7 +1,7 @@
 {
  "id": "technology-ai",
- "title": "Technology & AI",
- "promise": "How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.",
+ "title": "Technology, AI & How Tech Works",
+ "promise": "How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones. Now includes How Modern Tech Works.",
  "accent": "#2a6b73",
  "group": "Science",
  "order": 6116,
@@ -42,6 +42,31 @@
    "id": "concepts-consequences",
    "title": "Concepts & Consequences",
    "question": "What should you know about concepts & consequences?"
+  },
+  {
+   "id": "internet-phones",
+   "title": "Internet & Phones",
+   "question": "What should you know about internet & phones?"
+  },
+  {
+   "id": "computing-ai",
+   "title": "Computing & AI",
+   "question": "What should you know about computing & ai?"
+  },
+  {
+   "id": "under-the-hood",
+   "title": "Under the Hood",
+   "question": "What should you know about under the hood?"
+  },
+  {
+   "id": "deep-dive-devices-networ",
+   "title": "Deep Dive: Devices & Networks",
+   "question": "What should you know about deep dive: devices & networks?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
   }
  ]
 }

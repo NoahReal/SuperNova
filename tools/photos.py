@@ -13,7 +13,7 @@ for path in glob.glob(os.path.join(ROOT, 'content', '*', '*.md')):
     cid = os.path.basename(os.path.dirname(path)); t = open(path, encoding='utf-8').read()
     lid = re.search(r'^id: (.+)$', t, re.M).group(1).strip()
     m = re.search(r'photo:([^|\n]+)', t)
-    if m: want[f'{cid}/{lid}'] = m.group(1).strip()
+    if m and 'photo_from:' not in t: want[f'{cid}/{lid}'] = m.group(1).strip()
 PICK = os.path.join(ROOT, 'tools', 'imported_photo_pick.json')      # Starter course photos chosen by tools/imported_photos.py
 if os.path.exists(PICK):
     for k, t in json.load(open(PICK)).items(): want.setdefault(k, t)

@@ -1,7 +1,7 @@
 {
  "id": "politics-law-world-affairs",
- "title": "Politics, Law & World Affairs",
- "promise": "How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.",
+ "title": "Politics, Ideologies & World Affairs",
+ "promise": "How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news. Now includes Political Ideologies & Systems of Government.",
  "accent": "#6b5a2a",
  "group": "Society",
  "order": 7118,
@@ -62,6 +62,26 @@
    "id": "global-conflicts",
    "title": "Global Conflicts",
    "question": "What should you know about global conflicts?"
+  },
+  {
+   "id": "ideologiesx",
+   "title": "Ideologies (Political Ideologies & Systems of Government)",
+   "question": "What should you know about ideologies?"
+  },
+  {
+   "id": "systems-institutions",
+   "title": "Systems & Institutions",
+   "question": "What should you know about systems & institutions?"
+  },
+  {
+   "id": "deep-dive-more-politics",
+   "title": "Deep Dive: More Politics",
+   "question": "What should you know about deep dive: more politics?"
+  },
+  {
+   "id": "extra-depth-ii",
+   "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "id": "canadian-history-government-geog",
- "title": "Canadian History, Government & Geography",
- "promise": "How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.",
+ "title": "Canada: History, Government & Civics",
+ "promise": "How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today. Now includes Canadian Civics Deep Dive.",
  "accent": "#7a4f2a",
  "group": "History",
  "order": 2194,
@@ -37,6 +37,31 @@
    "id": "extra-depth-ii",
    "title": "Extra Depth II",
    "question": "What should you know about extra depth ii?"
+  },
+  {
+   "id": "the-crown-and-parliament",
+   "title": "The Crown and Parliament",
+   "question": "What should you know about the crown and parliament?"
+  },
+  {
+   "id": "elections",
+   "title": "Elections",
+   "question": "What should you know about elections?"
+  },
+  {
+   "id": "courts-and-charter",
+   "title": "Courts and Charter",
+   "question": "What should you know about courts and charter?"
+  },
+  {
+   "id": "federalism-and-provinces",
+   "title": "Federalism and Provinces",
+   "question": "What should you know about federalism and provinces?"
+  },
+  {
+   "id": "federal-money-and-govern",
+   "title": "Federal Money and Government",
+   "question": "What should you know about federal money and government?"
   }
  ]
 }
