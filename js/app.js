@@ -273,7 +273,7 @@ async function todayView() {
     <h1>${done ? 'Done for today' : catchUp && !D ? 'Catching up on reviews' : 'Your plan'}</h1>
     ${done ? `<p>${dayStatus(today()) === 'met' ? 'Goal met. ' : `${Math.max(0, g - m)} minutes left to meet your goal. `}See you tomorrow.</p>` : `<div class="rows plan">
       ${due.items.length ? `<div class="row"><div><b>Warm-up</b><p class="muted">${Math.min(5, due.items.length)} quick reviews</p></div></div>` : ''}
-      ${newPlan.map(id => { const c = fulls.find(x => x.id === id), nx = c && courseStats(c).next; return nx ? `<div class="row"><div><b>New lesson: ${esc(nx.title)}</b><p class="muted">${esc(c.title)}</p></div></div>` : ''; }).join('')}
+      ${newPlan.map(id => { const c = fulls.find(x => x.id === id), nx = c && courseStats(c).next; return nx ? `<div class="row withthumb">${thumb(nx, c.id, 'pthumb')}<div><b>New lesson: ${esc(nx.title)}</b><p class="muted">${esc(c.title)}</p></div></div>` : ''; }).join('')}
       ${revN > 5 ? `<div class="row"><div><b>Reviews</b><p class="muted">${revN - Math.min(5, revN)} more, mixed across your courses</p></div></div>` : ''}
       <div class="row"><div><b>Close</b><p class="muted">One line on what you learned</p></div></div></div>
       ${catchUp ? '<p class="muted">Reviews have piled up, so new lessons wait until you catch up. Nothing is lost.</p>' : ''}
@@ -394,7 +394,7 @@ function pathView() {
   page('path', `<section><p class="eyebrow">The five-year path</p><h1>Year ${cur.y}: ${esc(cur.name)}</h1><p class="lead">${esc(cur.goal)}. ${doneAll} of ${total} path lessons done. At ${S.goal.min} minutes a day, ${S.goal.days.length} days a week, the rest takes about ${weeks > 104 ? Math.round(weeks / 52) + ' years' : weeks + ' weeks'}.</p>
     ${nx ? `<p>Next on the path: <b>${esc(nx.c.title)}</b>, ${LEVEL_NAME[nx.lv]} level. ${S.enrolled.includes(nx.c.id) ? `<a class="btn" href="#/c/${nx.c.id}">Continue</a>` : `<button class="btn" onclick="SN.toggle('${nx.c.id}')">Take this course</button>`}</p>` : ''}</section>
   ${years.map(Y => `<section class="unit year ${Y === cur ? 'cur' : ''}"><p class="eyebrow">Year ${Y.y}${Y === cur ? ' · you are here' : Y.n >= Y.t && Y.t ? ' · complete' : ''}</p><h2>${esc(Y.name)}</h2><p class="muted">${esc(Y.goal)} · ${Y.n} of ${Y.t} lessons</p><div class="bar"><div style="width:${Y.t ? Y.n / Y.t * 100 : 0}%"></div></div>
-    <ol class="lessons">${Y.it.map((x, k) => `<li class="${x.n >= x.t ? 'ok' : x === nx ? 'nx' : ''}"><span class="num">${k + 1}</span><a href="#/c/${x.c.id}">${esc(x.c.title)}</a><span class="st">${LEVEL_NAME[x.lv]} · ${x.n} of ${x.t}</span></li>`).join('')}</ol></section>`).join('')}
+    <ol class="lessons">${Y.it.map((x, k) => `<li class="${x.n >= x.t ? 'ok' : x === nx ? 'nx' : ''} withthumb">${cthumb(x.c.id, 'lthumb')}<span class="num">${k + 1}</span><a href="#/c/${x.c.id}">${esc(x.c.title)}</a><span class="st">${LEVEL_NAME[x.lv]} · ${x.n} of ${x.t}</span></li>`).join('')}</ol></section>`).join('')}
   <p class="muted">You can take any course at any time. The path just keeps the order that builds best: basics first, then depth.</p>`);
 }
 
@@ -439,6 +439,13 @@ function heat(weeks = 12) {
   const g = S.goal.min, lvl = v => v === 0 ? 0 : v * 2 < g ? 1 : v < g ? 2 : v < g * 2 ? 3 : 4;
   return `<div class="heat" role="img" aria-label="Study activity over the last ${weeks} weeks">${days.map(x => `<i class="h${lvl(x.v)}" title="${x.d}: ${x.v} minutes"></i>`).join('')}</div>`;
 }
+function minutesChart() {
+  const days = [...Array(14)].map((_, k) => { const d = new Date(Date.now() - (13 - k) * 864e5); return { d, m: minutesOn(d.toISOString().slice(0, 10)) || 0 }; });
+  const g = S.goal.min || 30, top = Math.max(g, ...days.map(x => x.m)) * 1.15, W = 640, H = 170, bw = W / 14;
+  const bars = days.map((x, k) => { const h = x.m / top * (H - 28); return `<rect x="${k * bw + 6}" y="${H - 22 - h}" width="${bw - 12}" height="${Math.max(h, x.m ? 2 : 0)}" rx="3" class="${x.m >= g ? 'met' : x.m ? 'part' : ''}"><title>${x.d.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' })}: ${Math.round(x.m)} min</title></rect><text x="${k * bw + bw / 2}" y="${H - 6}" text-anchor="middle">${x.d.toLocaleDateString(undefined, { weekday: 'narrow' })}</text>`; }).join('');
+  const gy = H - 22 - g / top * (H - 28);
+  return `<figure class="mchart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Minutes studied per day for the last 14 days"><line x1="0" x2="${W}" y1="${gy}" y2="${gy}" class="goal"/><text x="${W - 4}" y="${gy - 5}" text-anchor="end" class="gl">Goal ${g} min</text>${bars}</svg><figcaption>${Math.round(days.reduce((s, x) => s + x.m, 0))} minutes in two weeks · ${days.filter(x => x.m >= g).length} days at goal</figcaption></figure>`;
+}
 async function progressView() {
   const taken = INDEX.filter(c => S.enrolled.includes(c.id) || (S.paused || []).includes(c.id) || courseStats(c).done);
   const passedN = Object.values(S.lessons).filter(x => x.passed).length, qN = Object.keys(S.q).length;
@@ -446,6 +453,7 @@ async function progressView() {
   const kept = fulls.reduce((n, f) => n + retained(f).n, 0);
   page('progress', `<p class="eyebrow">Your record</p><h1>Progress</h1>
   <section class="progress"><div><b>${streakDays()}</b><span>day streak</span></div><div><b>${passedN}</b><span>lessons understood</span></div><div><b>${kept}</b><span>ideas you can still explain</span></div><div><b>${qN}</b><span>questions in review</span></div></section>
+  <h2 class="sub">The last two weeks</h2>${minutesChart()}
   <h2 class="sub">Level and XP</h2>${levelHTML()}
   <h2 class="sub">Achievements</h2>${achievementsHTML()}
   <h2 class="sub">Your goal this week</h2>${weekGoal()}
@@ -462,21 +470,21 @@ SN.toggle = id => { S.paused = (S.paused || []).filter(x => x !== id); const i =
 // ---------- Course page ----------
 function unitBlock(c, u, st) {
   const cid = c.id, ui = c.units.indexOf(u), ls = c.lessons.map((l, i) => ({ l, i })).filter(x => x.l.unit === u.id);
-  return `<section class="unit"><p class="eyebrow">Unit ${ui + 1}</p><h3>${esc(u.title)}</h3><p class="muted">${esc(u.question)}</p><ol class="lessons">${ls.map(({ l, i }) => {
+  return `<section class="unit" id="u-${esc(u.id)}"><p class="eyebrow">Unit ${ui + 1}</p><h3>${esc(u.title)}</h3><p class="muted">${esc(u.question)}</p><ol class="lessons">${ls.map(({ l, i }) => {
       const ok = passed(cid, l.id), open = isOpen(c, i), nx = st.next && st.next.id === l.id;
-      return `<li class="${ok ? 'ok' : nx ? 'nx' : open ? '' : 'lock'}"><span class="num">${i + 1}</span>${open || ok ? `<a href="#/c/${cid}/${l.id}">${esc(l.title)}</a>` : `<span>${esc(l.title)}</span>`}<span class="st">${ok ? 'Understood' : nx ? 'Next' : open ? '' : 'Locked'}</span></li>`; }).join('')}</ol>
+      return `<li class="${ok ? 'ok' : nx ? 'nx' : open ? '' : 'lock'} withthumb">${thumb(l, cid)}<span class="num">${i + 1}</span>${open || ok ? `<a href="#/c/${cid}/${l.id}">${esc(l.title)}</a>` : `<span>${esc(l.title)}</span>`}<span class="st">${ok ? 'Understood' : nx ? 'Next' : open ? '' : 'Locked'}</span></li>`; }).join('')}</ol>
     ${unitDone(c, u.id) ? `<p><a class="btn ghost" href="#/unit/${cid}/${u.id}">${S.units[cid + '/' + u.id] ? 'Retake the unit review (best ' + S.units[cid + '/' + u.id].best + '%)' : 'Take the unit review'}</a></p>` : ''}</section>`;
 }
 async function courseView(cid) {
   const c = await getCourse(cid), st = courseStats(c);
   const unitHTML = levelBands(c, st);
-  page('courses', `<div class="chead" style="--accent:${c.accent}">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.promise)}</p>
+  page('courses', `<div class="chead${course(cid) && course(cid).cover ? ' withcover' : ''}" style="--accent:${c.accent}">${course(cid) && course(cid).cover ? `<div class="chcover">${cthumb(cid, 'chimg')}</div>` : ''}<div class="chtext">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${esc(c.title)}</h1><p class="lead">${esc(c.promise)}</p>
   <div class="bar"><div style="width:${st.done / st.total * 100}%"></div></div><p class="muted">${st.done} of ${st.total} lessons understood</p>
-  ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}</div>
+  ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}</div></div>
   ${cid === 'religions' ? `<section class="refbox"><h2>Reference</h2><p class="muted">Go deeper alongside the lessons.</p><div class="refgrid">
     <a href="#/ref/religions">Religions in depth</a><a href="#/ref/scripture">Scriptures in order: drills</a><a href="#/ref/trees">Denomination trees</a><a href="#/ref/timeline">Timeline</a><a href="#/ref/figures">407 figures</a><a href="#/ref/texts">Texts in context</a></div></section>` : ''}
   <nav class="tabs">${c.timeline !== false ? `<a href="#/timeline/${cid}">Course timeline</a>` : ''}${(c.people || []).length ? `<a href="#/people/${cid}">People (${c.people.length})</a>` : ''}${allDone(c) ? `<a href="#/final/${cid}">Final exam${S.units[cid + '/final'] ? ' (best ' + S.units[cid + '/final'].best + '%)' : ''}</a>` : `<span class="muted">Final exam opens when every unit is done</span>`}</nav>
-  <h2 class="sub">Course map</h2>${courseMap(c)}${unitHTML}`);
+  <h2 class="sub">Units</h2>${unitCards(c)}${c.lessons.some(l => (l.pre || []).length) && !(course(cid) || {}).imported ? `<h2 class="sub">Course map</h2>${courseMap(c)}` : ''}${unitHTML}`);
 }
 
 // ---------- Lesson ----------
@@ -497,7 +505,7 @@ async function lessonView(cid, lid) {
   const flagsInFacts = l.sections.some(s => s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; }));
   const sec = (s, i) => `<section class="lsec" id="sec-${i}"><h2>${esc(s.h)}</h2>${body(s)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
-  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? vis('photo').map(photo).join('') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
+  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : course(cid) && course(cid).cover && !vis('flags').length && !vis('map').length ? photo({ ...course(cid).cover, alt: course(cid).cover.alt || c.title }) : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${c.accent}"><p class="eyebrow"><a href="#/c/${cid}">${esc(c.title)}</a> · ${esc(unit.title)} · Lesson ${idx + 1} of ${c.lessons.length}</p>
@@ -514,6 +522,22 @@ SN.reex = async (i, btn) => {
   const box = btn.nextElementSibling; box.textContent = 'Thinking…';
   try { const t = await reexplain(L.l, L.l.sections[i]); box.innerHTML = t ? `<p>${esc(t)}</p>` : `<p class="muted">Add an Anthropic API key in Settings to use the tutor (it works without one inside Claude).</p>`; } catch (e) { box.textContent = e.message; }
 };
+
+// ---------- pictures for lists: a lesson's photo, else its course cover ----------
+const lphoto = l => (l && l.visuals || []).find(v => v.kind === 'photo');
+function thumb(l, cid, cls = 'lthumb') {
+  const p = lphoto(l), cv = !p && course(cid) && course(cid).cover;
+  const src = p ? p.src : cv ? cv.src : '';
+  return src ? `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : `<span class="${cls} blank" aria-hidden="true">${esc((l && l.title || '?')[0])}</span>`;
+}
+const cthumb = (cid, cls = 'cthumb') => { const c = course(cid); return c && c.cover ? `<img class="${cls}" src="${esc(c.cover.src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : `<span class="${cls} blank" style="--accent:${c ? c.accent : '#888'}"></span>`; };
+const unitFlags = ls => [...new Set(ls.flatMap(l => (l.visuals || []).filter(v => v.kind === 'flags').flatMap(v => v.arg.split(';').map(x => x.split('=')[0].trim()))))].filter(Boolean).slice(0, 4);
+// a picture card for each unit: a mosaic of its lesson photos, its level and progress
+function unitCards(c) {
+  return `<div class="ucards">${c.units.map((u, k) => { const ls = c.lessons.filter(l => l.unit === u.id), done = ls.filter(l => passed(c.id, l.id)).length, pics = ls.filter(lphoto).slice(0, 4), nf = unitFlags(ls).length, lv = (ls[0] && ls[0].level) || 'basic';
+    return `<button class="ucard" onclick="document.getElementById('u-${esc(u.id)}').scrollIntoView({behavior:'smooth'})"><span class="mosaic m${Math.max(1, pics.length || nf)}">${pics.length ? pics.map(l => thumb(l, c.id, 'mimg')).join('') : unitFlags(ls).length ? unitFlags(ls).map(cc => `<img class="mimg flagm" data-flag="${esc(cc)}" alt="">`).join('') : course(c.id) && course(c.id).cover ? cthumb(c.id, 'mimg') : `<span class="mimg blank big" style="--accent:${c.accent}">${k + 1}</span>`}</span>
+      <span class="ub"><span class="eyebrow">Unit ${k + 1} · ${LEVEL_NAME[lv] || ''}</span><b>${esc(u.title)}</b><span class="muted">${done} of ${ls.length} lessons</span><span class="lbar"><i style="width:${ls.length ? done / ls.length * 100 : 0}%"></i></span></span></button>`; }).join('')}</div>`;
+}
 
 // ---------- Lesson quiz ----------
 // A real assessment: the lesson's questions in a mixed order, one or two from earlier lessons, an explain-it-back
@@ -533,31 +557,33 @@ function quizItems() {
   const ex = own.filter(x => x.q.type === 'explain'), rest = shuffle(own.filter(x => x.q.type !== 'explain'));
   // retrieval from earlier lessons in the course: keeps older material alive
   const earlier = L.c.lessons.filter(x => x.id !== L.lid && passed(L.cid, x.id));
-  const extra = shuffle(earlier.flatMap(x => x.questions.map((q, i) => ({ q, i, lesson: x, key: `${L.cid}/${x.id}/${i}`, extra: true, section: 'From ' + x.title })).filter(y => !['explain', 'gen'].includes(y.q.type)))).slice(0, earlier.length >= 5 ? 2 : earlier.length ? 1 : 0);
+  const extra = shuffle(earlier.flatMap(x => x.questions.map((q, i) => ({ q, i, lesson: x, key: `${L.cid}/${x.id}/${i}`, extra: true, section: 'From ' + x.title })).filter(y => !['explain', 'gen'].includes(y.q.type)))).slice(0, earlier.length >= 3 ? 2 : earlier.length ? 1 : 0);
   return [...rest.slice(0, Math.ceil(rest.length / 2)), ...extra.slice(0, 1), ...rest.slice(Math.ceil(rest.length / 2)), ...extra.slice(1), ...ex];
 }
 function quizBrief() {
-  const items = quizItems(), own = items.filter(x => !x.extra), secs = [...new Set(own.map(x => x.section).filter(s => s !== 'Explaining it' && s !== 'The lesson'))];
+  const items = quizItems(), own = items, secs = [...new Set(own.map(x => x.section).filter(s => s !== 'Explaining it' && s !== 'The lesson'))];
   const mins = Math.max(2, Math.round(own.length * 0.6 + 1.5));
   return `<div class="quizbrief"><p class="eyebrow">Lesson quiz</p><h2>Show what you know</h2>
   <dl class="qfacts"><div><dt>${own.length}</dt><dd>questions</dd></div><div><dt>${mins} min</dt><dd>about</dd></div><div><dt>${Math.round(PASS * 100)}%</dt><dd>to pass</dd></div></dl>
-  <p class="muted">Mixed question types, from memory first${items.some(x => x.extra) ? ', plus a question from an earlier lesson to keep it fresh' : ''}. You finish by explaining the idea in your own words, marked against its key points. Rate how sure you are as you go: confident mistakes are the ones worth fixing first.${secs.length ? ` Covers ${secs.map(s => esc(s.toLowerCase())).join(', ')}.` : ''}</p>
+  <p class="muted">Everything is answered from memory: the lesson is hidden while you are quizzed, and there are no multiple-choice hints. ${items.some(x => x.extra) ? 'Questions from earlier lessons are mixed in and count toward your score. ' : ''}You finish by explaining the idea in your own words, marked against its key points; you need most of them to pass. Rate how sure you are as you go: confident mistakes are the ones worth fixing first.${secs.length ? ` Covers ${secs.map(s => esc(s.toLowerCase())).join(', ')}.` : ''}</p>
   <button class="btn big" onclick="SN.begin()">Start the quiz</button></div>`;
 }
 function renderCheck() {
   const el = document.getElementById('check'); if (!el) return;
   if (L.step === 'read') { el.innerHTML = quizBrief(); return; }
+  const art = el.closest('article') || document.querySelector('article'); if (art) art.classList.toggle('quizzing', L.step === 'q');
   if (L.step === 'q') {
     const it = L.items[L.order[L.pos]], n = L.order.length;
-    el.innerHTML = `<div class="qprog"><span>${L.retry ? 'Retake' : 'Question'} ${L.pos + 1} of ${n}${it.extra ? ' · <b>from an earlier lesson</b>' : ''}</span><span class="bar"><span style="width:${Math.round(L.pos / n * 100)}%"></span></span></div>` + qView(it.q, L.cur, 'L');
+    el.innerHTML = `<p class="hidden-note">The lesson is hidden while you are quizzed, so every answer comes from memory. It comes back with your results.</p><div class="qprog"><span>${L.retry ? 'Retake' : 'Question'} ${L.pos + 1} of ${n}${it.extra ? ' · <b>from an earlier lesson</b>' : ''}</span><span class="bar"><span style="width:${Math.round(L.pos / n * 100)}%"></span></span></div>` + qView(it.q, L.cur, 'L');
     focusInput(); return;
   }
   if (L.step === 'result') return renderResult(el);
 }
 function quizScore() {
-  const own = L.items.map((x, k) => [x, k]).filter(([x]) => !x.extra);
+  const own = L.items.map((x, k) => [x, k]);
   const credit = own.reduce((s, [, k]) => s + (L.best[k] || 0), 0);
-  return { pct: own.length ? credit / own.length : 1, own };
+  const ek = own.find(([x]) => x.q.type === 'explain'), explainOk = !ek || (L.best[ek[1]] || 0) >= 0.6 - 1e-9;
+  return { pct: own.length ? credit / own.length : 1, own, explainOk };
 }
 function renderResult(el) {
   const { pct, own } = quizScore(), passedNow = pct >= PASS - 1e-9, firstAll = own.every(([, k]) => L.first[k] === 1);
@@ -604,6 +630,10 @@ function lDone(ok) {
 }
 SN.conf = (who, v) => { CUR(who).conf = v; document.querySelectorAll('.conf button').forEach(b => b.classList.toggle('on', b.dataset.v === v)); };
 // key points of a model answer: its sentences (up to four)
+const STOP = new Set('the a an and or of to in on for with by at from as is are was were be been it its this that these those which who what how why their there they them than then into over under also more most such can could would will not but about after before during because while'.split(' '));
+const cwords = t => new Set(String(t).toLowerCase().match(/[a-z0-9]{4,}/g)?.filter(w => !STOP.has(w)).map(w => w.slice(0, 6)) || []);
+// a key point counts as covered when at least half of its content words appear in the answer
+const covers = (typed, p) => { const k = [...cwords(p)], t = cwords(typed); return k.length && k.filter(w => t.has(w)).length / k.length >= 0.5; };
 const keyPoints = m => (String(m).match(/[^.!?]+[.!?]+/g) || [String(m)]).map(s => s.trim()).filter(s => s.length > 12).slice(0, 4);
 SN.rubric = who => {
   const st = CUR(who), pts = keyPoints(st.q.model), got = [...document.querySelectorAll('.rubric input:checked')].length;
@@ -648,10 +678,10 @@ function qView(q, st, who) {
     const big = q.type === 'explain' || q.type === 'recall';
     body = big ? `<textarea rows="${q.type === 'explain' ? 5 : 3}" ${st.state !== 'ask' ? 'disabled' : ''} placeholder="${q.type === 'explain' ? 'Two to four sentences in your own words' : 'Your answer, from memory'}">${esc(st.typed)}</textarea>`
       : `<input autocomplete="off" ${st.state !== 'ask' ? 'disabled' : ''} placeholder="Type your answer from memory" value="${esc(st.typed)}" onkeydown="if(event.key==='Enter')SN.submit('${who}')">`;
-    if (st.state === 'ask') body += `<div class="actions"><button class="btn" onclick="SN.submit('${who}')">Check</button>${q.choices && q.choices.length ? `<button class="linkbtn" onclick="SN.hint('${who}')">Show choices instead</button>` : ''}<button class="linkbtn" onclick="SN.dunno('${who}')">I don't know</button></div>`;
+    if (st.state === 'ask') body += `<div class="actions"><button class="btn" onclick="SN.submit('${who}')">Check</button>${q.choices && q.choices.length && who !== 'L' ? `<button class="linkbtn" onclick="SN.hint('${who}')">Show choices instead</button>` : ''}<button class="linkbtn" onclick="SN.dunno('${who}')">I don't know</button></div>`;
   }
   let fb = '';
-  if (st.state === 'judge' && q.type === 'explain' && keyPoints(q.model).length > 1) fb = `<div class="fb"><p><b>Mark your answer.</b> Tick each key point your explanation covered, in your own words.</p><div class="rubric">${keyPoints(q.model).map((p, n) => `<label><input type="checkbox"> <span>${esc(p)}</span></label>`).join('')}</div>${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}<div class="actions"><button class="btn" onclick="SN.rubric('${who}')">Done marking</button></div></div>`;
+  if (st.state === 'judge' && q.type === 'explain' && keyPoints(q.model).length > 1) fb = `<div class="fb"><p><b>Mark your answer.</b> Points your answer appears to cover are ticked already. Untick any you did not really explain, and tick any you put in other words.</p><div class="rubric">${keyPoints(q.model).map((p, n) => `<label><input type="checkbox"${covers(st.typed, p) ? ' checked' : ''}> <span>${esc(p)}</span></label>`).join('')}</div>${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}<div class="actions"><button class="btn" onclick="SN.rubric('${who}')">Done marking</button></div></div>`;
   else if (st.state === 'judge') fb = `<div class="fb"><p>The answer: <b>${esc(answer)}</b></p>${explanation(q)}${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}<p>Did your answer get the main point?</p><div class="actions"><button class="btn" onclick="SN.self('${who}',true)">Yes</button><button class="btn ghost" onclick="SN.self('${who}',false)">No</button></div></div>`;
   if (st.state === 'done') fb = `<div class="fb ${st.verdict ? 'ok' : 'bad'}"><p><b>${st.verdict ? 'Right.' : 'Not quite.'}</b> ${st.verdict && q.type !== 'explain' ? '' : `The answer: <b>${esc(answer)}</b>`}</p>${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}${explanation(q)}<button class="btn" onclick="SN.next('${who}')">Next</button></div>`;
   if (st.state === 'wait') fb = `<div class="fb"><p class="muted">Checking with the tutor…</p></div>`;
@@ -669,7 +699,7 @@ SN.submit = async who => {
   const st = CUR(who), q = st.q, el = document.querySelector('.qbox textarea, .qbox input');
   st.typed = el ? el.value.trim() : '';
   if (q.type === 'gen' && st.g) { if (!st.typed) return alert('Type an answer, or choose "Show me how".'); return finishQ(who, !!st.g.check(st.typed)); }
-  if (q.type === 'explain' && st.typed.split(/\s+/).filter(Boolean).length < 8) return alert('Write at least a couple of sentences.');
+  if (q.type === 'explain' && st.typed.split(/\s+/).filter(Boolean).length < (who === 'L' ? 20 : 8)) return alert(who === 'L' ? 'Write at least 20 words: two to four full sentences.' : 'Write at least a couple of sentences.');
   if (!st.typed) return alert('Type an answer, or choose "I don\'t know".');
   if (q.type === 'short') { const m = match(st.typed, [q.a, ...(q.accept || [])]); if (m !== -1) return finishQ(who, m === 1); }
   if (await tutorReady()) { st.state = 'wait'; rerenderQ(who); try { const g = await grade(lessonOf(who), q.q, q.type === 'explain' ? q.model : q.a, st.typed); if (g && g.ok !== null) { st.fb = g.feedback; return finishQ(who, g.ok); } if (g) st.fb = g.feedback; } catch (e) { st.fb = e.message; } }
@@ -712,7 +742,7 @@ function renderReview() {
   }
   const item = RV.list[RV.i];
   el.innerHTML = `<p class="eyebrow">${esc(RV.label || item.c.title)} · ${esc(item.c.title)} · ${RV.i + 1} of ${RV.list.length}</p><div class="bar thin"><div style="width:${RV.i / RV.list.length * 100}%"></div></div>
-  <p class="muted">${item.conn ? 'Connection question: ' : 'From: '}<a href="#/c/${item.cid}/${item.lesson.id}">${esc(item.lesson.title)}</a></p>${qView(item.q, RV.cur, 'R')}`;
+  <p class="muted fromline">${thumb(item.lesson, item.cid, 'fthumb')}<span>${item.conn ? 'Connection question: ' : 'From: '}<a href="#/c/${item.cid}/${item.lesson.id}">${esc(item.lesson.title)}</a></span></p>${qView(item.q, RV.cur, 'R')}`;
   focusInput();
 }
 function rvDone(ok) {
@@ -835,7 +865,7 @@ SN.flag = (i, kind, btn) => {
 async function timelineView(cid) {
   const c = await getCourse(cid), ref = cid === 'religions' ? await getRef() : null;
   const fmt = y => y < 0 ? `${-y} BCE` : `${y}`;
-  const rows = c.lessons.map(l => ({ y: l.when.y, html: `<li class="lessonrow ${passed(cid, l.id) ? 'ok' : ''}"><span class="y">${esc(l.when.label)}</span><div><a href="#/c/${cid}/${l.id}"><b>${esc(l.title)}</b></a><span class="muted"> · ${esc(c.units.find(u => u.id === l.unit).title)}</span></div></li>` }));
+  const rows = c.lessons.map(l => ({ y: l.when.y, html: `<li class="lessonrow ${passed(cid, l.id) ? 'ok' : ''}">${thumb(l, cid, 'tthumb')}<span class="y">${esc(l.when.label)}</span><div><a href="#/c/${cid}/${l.id}"><b>${esc(l.title)}</b></a><span class="muted"> · ${esc(c.units.find(u => u.id === l.unit).title)}</span></div></li>` }));
   if (ref) ref.events.forEach(e => rows.push({ y: e.y, html: `<li class="ev"><span class="y">${esc(e.l)}</span><div>${esc(e.n)} <span class="muted">${esc(e.rel)}</span></div></li>` }));
   rows.sort((a, b) => a.y - b.y);
   const eras = [[-99999, -1000, `Before 1000 ${cid === 'religions' ? 'BCE' : 'BC'}`], [-1000, 0, `1000 ${cid === 'religions' ? 'BCE' : 'BC'} to year 1`], [0, 600, '1 to 600'], [600, 1500, '600 to 1500'], [1500, 1800, '1500 to 1800'], [1800, 1945, '1800 to 1945'], [1945, 99999, '1945 to today']];

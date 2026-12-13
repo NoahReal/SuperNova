@@ -53,7 +53,7 @@ ol.lessons{list-style:none;padding:0;margin:10px 0;border-top:1px solid var(--li
 ol.lessons li{display:flex;align-items:center;gap:12px;padding:10px 2px;border-bottom:1px solid var(--line)}
 ol.lessons .num{width:28px;height:28px;border-radius:50%;background:var(--soft);display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;flex:none}
 ol.lessons li.ok .num{background:var(--accent);color:var(--bg)}ol.lessons li.nx .num{outline:2px solid var(--accent)}
-ol.lessons li.lock{color:var(--mute)}ol.lessons a{color:var(--ink);text-decoration:none;flex:1}ol.lessons li>span:nth-child(2){flex:1}
+ol.lessons li.lock{color:var(--mute)}ol.lessons a{color:var(--ink);text-decoration:none;flex:1}ol.lessons li>span:not(.num):not(.st):not(.blank){flex:1}ol.lessons .lthumb{margin-right:0}
 ol.lessons .st{font-size:13px;color:var(--mute)}
 .refbox{background:var(--soft);border-radius:12px;padding:16px 18px;margin:20px 0}.refbox h2{margin-top:0}
 .refgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}.refgrid a{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;text-decoration:none;color:var(--ink)}
@@ -421,3 +421,42 @@ ol.missed{padding-left:1.2rem}ol.missed li{margin:.7rem 0;padding-bottom:.6rem;b
 .rubric input[type=checkbox]{width:18px;height:18px;padding:0;margin:3px 0 0;flex:none}
 .rubric label span{flex:1}
 ul.kp{margin:.3rem 0 0;padding-left:1.1rem;font-size:15px}ul.kp li{border:0;margin:.2rem 0;padding:0}
+
+/* ---- visual pass: thumbnails, unit cards, course hero, charts ---- */
+.lthumb,.tthumb,.fthumb,.pthumb,.cthumb{object-fit:cover;border-radius:6px;flex:none;background:var(--line,#e6e1d8);display:inline-block}
+.lthumb{width:44px;height:32px;margin-right:.7rem}
+.tthumb{width:52px;height:36px;margin-right:.6rem}
+.fthumb{width:40px;height:40px;margin-right:.6rem;border-radius:50%}
+.pthumb{width:64px;height:48px;margin-right:.9rem}
+.blank{display:inline-flex;align-items:center;justify-content:center;color:#fff;font:600 .9rem Georgia,serif;background:var(--accent,#8a7a66)}
+li.withthumb,.row.withthumb{display:flex;align-items:center}
+li.withthumb .num{margin-right:.5rem}
+li.lock .lthumb{filter:grayscale(1);opacity:.45}
+.lessonrow{display:flex;align-items:center}
+.fromline{display:flex;align-items:center}
+.chead.withcover{display:grid;grid-template-columns:180px 1fr;gap:1.4rem;align-items:start}
+.chcover .chimg{width:180px;height:180px;object-fit:cover;border-radius:10px;display:block;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+@media(max-width:640px){.chead.withcover{grid-template-columns:1fr}.chcover .chimg{width:100%;height:150px}}
+.ucards{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.9rem;margin:.6rem 0 1.6rem}
+.ucard{all:unset;cursor:pointer;display:flex;flex-direction:column;border:1px solid var(--line,#e6e1d8);border-radius:10px;overflow:hidden;background:var(--card,#fff);transition:transform .15s,box-shadow .15s}
+.ucard:hover,.ucard:focus-visible{transform:translateY(-2px);box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.mosaic{display:grid;height:110px;gap:2px;background:var(--line,#e6e1d8)}
+.mosaic.m2{grid-template-columns:1fr 1fr}.mosaic.m3{grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr}.mosaic.m3 .mimg:first-child{grid-row:1/3}
+.mosaic.m4{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.mimg{width:100%;height:100%;object-fit:cover;display:block;min-height:0}
+.ub{padding:.65rem .8rem .8rem;display:flex;flex-direction:column;gap:.2rem}
+.ub b{font-family:Georgia,serif;font-size:1rem;line-height:1.25}
+.ub .eyebrow{margin:0}
+.lbar{display:block;height:4px;background:var(--line,#e6e1d8);border-radius:2px;overflow:hidden;margin-top:.3rem}
+.lbar i{display:block;height:100%;background:var(--accent,#6b5a2e)}
+.mchart{margin:.4rem 0 1.4rem}
+.mchart svg{width:100%;height:auto;display:block}
+.mchart rect{fill:var(--line,#e6e1d8)}.mchart rect.part{fill:#c9b88f}.mchart rect.met{fill:#6b5a2e}
+.mchart text{font:11px system-ui,sans-serif;fill:#8a8478}
+.mchart .goal{stroke:#b04a2f;stroke-dasharray:4 4;stroke-width:1}.mchart .gl{fill:#b04a2f}
+.mchart figcaption{color:#8a8478;font-size:.85rem;margin-top:.3rem}
+/* quiz: the lesson is hidden while answering */
+article.quizzing>*:not(.check):not(h1):not(.eyebrow){display:none!important}
+.hidden-note{font-size:.85rem;color:#8a8478;border-left:3px solid var(--accent,#6b5a2e);padding:.3rem .7rem;margin:0 0 1rem}
+.mimg.flagm{object-fit:cover;background:#fff}
+.mimg.big{font-size:2.4rem;height:110px;display:flex}
