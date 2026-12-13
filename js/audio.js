@@ -1,8 +1,10 @@
-// Audio: any lesson can be read aloud with the browser's built-in voices. No downloads, works offline.
+// Audio: any lesson can be read aloud.
+// Natural voices: Kokoro, an open-source neural voice that runs inside the browser (downloads about 90 MB once,
+// then cached). Device voices: the browser's built-in ones, used when the natural voice can't load.
 import { S, save } from './core.js';
 
 const synth = window.speechSynthesis;
-let queue = [], pos = 0, playing = false, gen = 0, current = null;
+let queue = [], pos = 0, playing = false, paused = false, gen = 0, current = null, audio = null;
 
 const voices = () => (synth ? synth.getVoices() : []).filter(v => /^en/i.test(v.lang));
 // Voices are ranked by how human they sound. Neural voices (Edge "Online (Natural)", Safari "Premium"/"Enhanced",
@@ -29,6 +31,34 @@ function pickVoice() {
   const vs = rankedVoices(); if (!vs.length) return null;
   return vs.find(v => v.name === S.settings.voice) || vs[0];
 }
+// ---------- natural (neural) voices ----------
+const NATURAL = [['n:am_michael', 'Michael · natural (US)'], ['n:bm_george', 'George · natural (UK)'], ['n:am_adam', 'Adam · natural (US)'], ['n:af_heart', 'Heart · natural (US)'], ['n:bf_emma', 'Emma · natural (UK)']];
+const canNatural = typeof WebAssembly === 'object' && !S.settings.noNatural;
+const natural = () => canNatural && String(S.settings.voice || 'n:am_michael').startsWith('n:');
+const naturalId = () => (String(S.settings.voice || '').startsWith('n:') ? S.settings.voice : 'n:am_michael').slice(2);
+let TTS = null, ttsLoading = null;
+function loadTTS() {
+  if (TTS) return Promise.resolve(TTS);
+  if (!ttsLoading) ttsLoading = import('https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/dist/kokoro.web.js')
+    .then(({ KokoroTTS }) => KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { dtype: 'q8', device: 'wasm',
+      progress_callback: p => { if (p && p.status === 'progress' && /onnx/.test(p.file || '')) note(`Loading the natural voice: ${Math.round(p.progress || 0)}% (about 90 MB, first time only)`); } }))
+    .then(t => { TTS = t; note(''); return t; })
+    .catch(e => { ttsLoading = null; throw e; });
+  return ttsLoading;
+}
+const note = t => { const n = document.getElementById('au-note'); if (n) n.textContent = t; };
+// Long paragraphs are read sentence group by sentence group, so the voice can start quickly and never cuts off.
+function chunks(text) {
+  const out = []; let cur = '';
+  for (const s of text.match(/[^.!?]+[.!?]+["')\]]*\s*|[^.!?]+$/g) || [text]) { if ((cur + s).length > 300 && cur) { out.push(cur.trim()); cur = ''; } cur += s; }
+  if (cur.trim()) out.push(cur.trim()); return out;
+}
+const made = new Map();
+function render(i) {
+  if (!made.has(i)) made.set(i, TTS.generate(queue[i].text, { voice: naturalId(), speed: Number(S.settings.rate || 1) })
+    .then(a => URL.createObjectURL(a.toBlob ? a.toBlob() : new Blob([a.toWav()], { type: 'audio/wav' }))));
+  return made.get(i);
+}
 export const voiceQuality = v => !v ? 'none' : 'natural';
 
 // Text written for the eye, rewritten for the ear: no symbols or abbreviations read letter by letter.
@@ -42,7 +72,7 @@ const TRANSITION = { 'why it matters': 'First, why this matters.', 'the basic id
 const asSpoken = el => el.tagName === 'H2' ? (TRANSITION[el.textContent.trim().toLowerCase()] || el.textContent.trim() + '.') : el.tagName === 'H1' ? `Today's lesson: ${el.textContent.trim()}.` : speakable(el.textContent);
 
 export function audioBar() {
-  if (!synth) return '';
+  if (!synth && !canNatural) return '';
   return `<div class="audiobar" role="group" aria-label="Listen to this lesson">
     <button class="au-btn" id="au-play" onclick="SN.listen()" hidden><span class="au-ic play" aria-hidden="true"></span><span class="au-txt"><b>Listen</b><span class="au-min" id="au-min"></span></span></button>
     <button class="au-btn on" id="au-stop" onclick="SN.listenStop()" hidden><span class="au-ic stop" aria-hidden="true"></span><span class="au-txt"><b>Stop</b><span class="au-min">Reading aloud</span></span></button>
@@ -56,46 +86,79 @@ function fillVoices() {
   const sel = document.getElementById('au-voice'); if (!sel) return;
   const cur = pickVoice();
   const nice = n => n.replace(/[<>&"]/g, '').replace(/^(Microsoft|Google) /, '').replace(/ Online \(Natural\)/, '').replace(/\s*-\s*English.*$/, '');
-  sel.innerHTML = rankedVoices().map(v => `<option value="${v.name.replace(/[<>&"]/g, '')}" ${cur && v.name === cur.name ? 'selected' : ''}>${nice(v.name)}</option>`).join('');
-  const bar = sel.closest('.audiobar'), note = document.getElementById('au-note');
-  const playing = synth.speaking && !document.getElementById('au-stop').hidden;
-  bar.querySelectorAll('button, label, .au-sep').forEach(el => { el.hidden = !cur || (el.id === 'au-stop' ? !playing : el.id === 'au-play' ? playing : false); });
+  const saved = S.settings.voice || (canNatural ? 'n:am_michael' : cur && cur.name);
+  sel.innerHTML = (canNatural ? `<optgroup label="Natural voices">${NATURAL.map(([id, n]) => `<option value="${id}" ${saved === id ? 'selected' : ''}>${n}</option>`).join('')}</optgroup>` : '')
+    + (rankedVoices().length ? `<optgroup label="This device">${rankedVoices().map(v => `<option value="${v.name.replace(/[<>&"]/g, '')}" ${saved === v.name ? 'selected' : ''}>${nice(v.name)}</option>`).join('')}</optgroup>` : '');
+  const ok = canNatural || cur, bar = sel.closest('.audiobar');
+  bar.querySelectorAll('label, .au-sep').forEach(el => { el.hidden = !ok; });
+  setState(playing ? (paused ? 'paused' : 'playing') : 'idle', ok);
   const words = (document.querySelector('.lesson') || document.body).innerText.split(/\s+/).length, mins = Math.max(1, Math.round(words / 150 / Number(S.settings.rate || 1)));
-  const m = document.getElementById('au-min'); if (m) m.textContent = `About ${mins} min`;
-  if (note) note.textContent = cur ? '' : (synth.getVoices().length ? 'Listening needs a human-sounding voice, and this device has only robotic ones. Open Supernova in Microsoft Edge, which has free natural voices, or in Safari after adding an Enhanced or Premium English voice in your device settings.' : '');
+  const m = document.getElementById('au-min'); if (m && !playing) m.textContent = `About ${mins} min`;
+  if (!ok) note(synth && synth.getVoices().length ? 'Listening needs a human-sounding voice, and this browser has only robotic ones. Try Microsoft Edge or Safari.' : '');
 }
-if (synth) { synth.onvoiceschanged = fillVoices; new MutationObserver(() => { const el = document.getElementById('au-voice'); if (el && !el.dataset.filled) { el.dataset.filled = '1'; fillVoices(); } }).observe(document.body, { childList: true, subtree: true }); }
+// One button: Listen, then Pause / Resume while reading; Stop beside it.
+function setState(st, show = true) {
+  const p = document.getElementById('au-play'), s = document.getElementById('au-stop'); if (!p) return;
+  p.hidden = !show; s.hidden = st === 'idle';
+  const label = { idle: 'Listen', playing: 'Pause', paused: 'Resume', loading: 'Loading' }[st];
+  p.querySelector('b').textContent = label;
+  p.querySelector('.au-ic').className = 'au-ic ' + (st === 'playing' ? 'pause' : st === 'loading' ? 'wait' : 'play');
+  if (st !== 'idle') p.querySelector('.au-min').textContent = st === 'loading' ? 'Preparing the voice' : natural() ? 'Natural voice' : 'Reading aloud';
+}
+if (synth) synth.onvoiceschanged = fillVoices;
+new MutationObserver(() => { const el = document.getElementById('au-voice'); if (el && !el.dataset.filled) { el.dataset.filled = '1'; fillVoices(); } }).observe(document.body, { childList: true, subtree: true });
 
-function blocks() { return [...document.querySelectorAll('.lesson > h1, .lesson .lsec h2, .lesson .lsec > p, .lesson figure figcaption')]; }
-function speakNext() {
+function blocks() { return [...document.querySelectorAll('.lesson > h1, .lesson .lsec h2, .lesson .lsec > p, .lesson .lsec .fact, .lesson figure figcaption')]; }
+function build() {   // what will be read, in order: each block, long ones split into parts
+  const q = []; blocks().forEach(el => { const t = el.tagName === 'H1' || el.tagName === 'H2' ? asSpoken(el) : speakable(el.textContent); (natural() ? chunks(t) : [t]).forEach((text, k, all) => q.push({ el, text, last: k === all.length - 1 })); }); return q;
+}
+const pauseAfter = it => !it.last ? 120 : it.el.tagName === 'H1' || it.el.tagName === 'H2' ? 600 : 350;   // breaths between paragraphs and after headings
+function mark(it) {
   document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking'));
+  if (it) { it.el.classList.add('speaking'); if (!it.el.dataset.seen) { it.el.dataset.seen = 1; it.el.scrollIntoView({ behavior: 'smooth', block: 'center' }); } }
+}
+async function speakNext() {
   if (!playing || pos >= queue.length) { stop(); return; }
-  const el = queue[pos], u = new SpeechSynthesisUtterance(asSpoken(el));
-  const v = pickVoice(); if (!v) { stop(); return; } u.voice = v; u.lang = v.lang;
-  u.rate = 0.95 * Number(S.settings.rate || 1);                     // a teacher's pace, a touch slower than default
-  u.pitch = 1;
-  const g = ++gen;
-  // short pauses between paragraphs, longer after a heading, like a person taking a breath
-  u.onend = () => { if (g !== gen) return; pos++; setTimeout(() => { if (g === gen) speakNext(); }, el.tagName === 'P' ? 350 : 600); };
+  const it = queue[pos], g = gen; mark(it);
+  if (natural()) {
+    let url;
+    try { url = await render(pos); } catch (e) { if (g === gen) { pos++; speakNext(); } return; }
+    if (g !== gen) return;
+    if (pos + 1 < queue.length) render(pos + 1).catch(() => {});          // prepare the next part while this one plays
+    setState('playing');
+    audio = new Audio(url);
+    audio.onended = () => { if (g !== gen) return; pos++; setTimeout(() => { if (g === gen) speakNext(); }, pauseAfter(it)); };
+    audio.play().catch(() => stop());
+    return;
+  }
+  const u = new SpeechSynthesisUtterance(it.text), v = pickVoice(); if (!v) { stop(); return; }
+  u.voice = v; u.lang = v.lang; u.rate = 0.95 * Number(S.settings.rate || 1); u.pitch = 1;
+  u.onend = () => { if (g !== gen) return; pos++; setTimeout(() => { if (g === gen) speakNext(); }, pauseAfter(it)); };
   u.onerror = () => { if (g !== gen) return; pos++; speakNext(); };
-  el.classList.add('speaking'); el.scrollIntoView({ behavior: 'smooth', block: 'center' });
   current = u; if (synth.paused) synth.resume(); synth.speak(u);
 }
 function stop() {
-  playing = false; gen++; synth.cancel(); queue = []; pos = 0;
-  document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking'));
-  const p = document.getElementById('au-play'), s = document.getElementById('au-stop');
-  if (p) p.textContent = 'Listen'; if (s) s.hidden = true;
+  playing = false; paused = false; gen++; if (synth) synth.cancel(); if (audio) { audio.pause(); audio = null; }
+  made.forEach(p => p.then(u => URL.revokeObjectURL(u)).catch(() => {})); made.clear();
+  queue = []; pos = 0; mark(null); document.querySelectorAll('[data-seen]').forEach(e => delete e.dataset.seen);
+  setState('idle'); fillVoices();
 }
 const SN = window.SN = window.SN || {};
-SN.listen = () => {
-  const p = document.getElementById('au-play'), s = document.getElementById('au-stop');
-  if (playing && !synth.paused) { synth.pause(); p.textContent = 'Resume'; return; }
-  if (playing && synth.paused) { synth.resume(); p.textContent = 'Pause'; return; }
-  if (!pickVoice()) { fillVoices(); return; }                         // never fall back to a robotic voice
-  synth.cancel(); queue = blocks(); pos = 0; playing = true; p.textContent = 'Pause'; s.hidden = false; speakNext();
+SN.listen = async () => {
+  if (playing && !paused) { paused = true; if (audio) audio.pause(); else synth.pause(); setState('paused'); return; }
+  if (playing && paused) { paused = false; if (audio) audio.play(); else synth.resume(); setState('playing'); return; }
+  if (natural()) {
+    setState('loading');
+    try { await loadTTS(); }
+    catch (e) {                                                       // natural voice unavailable here: use the best device voice
+      if (pickVoice()) { S.settings.voice = pickVoice().name; save(); note('The natural voice could not load here, so a device voice is reading instead.'); fillVoices(); }
+      else { note('The natural voice could not load here. Check your connection and try again.'); setState('idle'); return; }
+    }
+  } else if (!pickVoice()) { fillVoices(); return; }
+  if (synth) synth.cancel(); queue = build(); pos = 0; playing = true; paused = false; gen++; setState('playing'); speakNext();
 };
 SN.listenStop = stop;
-SN.listenRate = r => { S.settings.rate = Number(r); save(); if (playing) { gen++; synth.cancel(); speakNext(); } };
-SN.listenVoice = n => { S.settings.voice = n; save(); if (playing) { gen++; synth.cancel(); speakNext(); } };
+const restart = () => { if (!playing) return; const at = queue[pos] && queue[pos].el; stop(); };
+SN.listenRate = r => { S.settings.rate = Number(r); save(); made.clear(); if (playing) { restart(); SN.listen(); } };
+SN.listenVoice = n => { S.settings.voice = n; save(); made.clear(); note(''); if (playing) { restart(); SN.listen(); } };
 addEventListener('hashchange', stop);
