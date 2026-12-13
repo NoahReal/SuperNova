@@ -1,7 +1,7 @@
 {
  "id": "technology-ai",
- "title": "Technology, AI & How Tech Works",
- "promise": "How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones. Now includes How Modern Tech Works.",
+ "title": "Technology, AI & Deep Learning",
+ "promise": "How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones. Now includes How Modern Tech Works and Neural Networks & Deep Learning.",
  "accent": "#2a6b73",
  "group": "Science",
  "order": 6116,
@@ -67,6 +67,36 @@
    "id": "extra-depth-ii",
    "title": "Extra Depth II",
    "question": "What should you know about extra depth ii?"
+  },
+  {
+   "id": "foundations-neurons-laye",
+   "title": "Foundations: Neurons & Layers",
+   "question": "What should you know about foundations: neurons & layers?"
+  },
+  {
+   "id": "training-how-networks-le",
+   "title": "Training: How Networks Learn",
+   "question": "What should you know about training: how networks learn?"
+  },
+  {
+   "id": "architectures",
+   "title": "Architectures",
+   "question": "What should you know about architectures?"
+  },
+  {
+   "id": "language-models-modern-a",
+   "title": "Language Models & Modern AI",
+   "question": "What should you know about language models & modern ai?"
+  },
+  {
+   "id": "evaluation-practice",
+   "title": "Evaluation & Practice",
+   "question": "What should you know about evaluation & practice?"
+  },
+  {
+   "id": "milestones-timeline",
+   "title": "Milestones & Timeline",
+   "question": "What should you know about milestones & timeline?"
   }
  ]
 }

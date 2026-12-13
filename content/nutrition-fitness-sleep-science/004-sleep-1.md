@@ -2,7 +2,7 @@
 id: sleep-1
 title: Sleep stages (deep dive), Circadian rhythm and Melatonin
 unit: sleep
-visuals: photo:Sleep | links
+visuals: cmap:Sleep stages (deep dive) ; Circadian rhythm ; Melatonin ; Caffeine half-life ; Sleep debt ; Sleep hygiene ; Memory and sleep | links
 ---
 
 ## Why it matters

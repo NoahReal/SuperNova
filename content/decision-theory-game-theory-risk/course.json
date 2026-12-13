@@ -1,7 +1,7 @@
 {
  "id": "decision-theory-game-theory-risk",
- "title": "Decision Theory, Game Theory & Risk",
- "promise": "How to choose well under uncertainty and how rational players behave in strategic situations.",
+ "title": "Decision Theory, Game Theory & Logic",
+ "promise": "How to choose well under uncertainty and how rational players behave in strategic situations. Now includes Pre-Course: Logic & Decision Theory.",
  "accent": "#2a6b73",
  "group": "Science",
  "order": 6192,
@@ -32,6 +32,31 @@
    "id": "extra-depth-ii",
    "title": "Extra Depth II",
    "question": "What should you know about extra depth ii?"
+  },
+  {
+   "id": "tier-1-foundations",
+   "title": "Tier 1 · Foundations",
+   "question": "What should you know about tier 1 · foundations?"
+  },
+  {
+   "id": "tier-2-core-mechanics",
+   "title": "Tier 2 · Core Mechanics",
+   "question": "What should you know about tier 2 · core mechanics?"
+  },
+  {
+   "id": "extended-core",
+   "title": "Extended Core",
+   "question": "What should you know about extended core?"
+  },
+  {
+   "id": "tier-3-pre-exam-readines",
+   "title": "Tier 3 · Pre-Exam Readiness",
+   "question": "What should you know about tier 3 · pre-exam readiness?"
+  },
+  {
+   "id": "extra-practice",
+   "title": "Extra Practice",
+   "question": "What should you know about extra practice?"
   }
  ]
 }

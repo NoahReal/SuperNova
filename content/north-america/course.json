@@ -27,6 +27,11 @@
    "id": "systems-regions",
    "title": "Systems & Regions",
    "question": "What should you know about systems & regions?"
+  },
+  {
+   "id": "north-america",
+   "title": "Major cities: North America",
+   "question": "What should you know about north america?"
   }
  ]
 }

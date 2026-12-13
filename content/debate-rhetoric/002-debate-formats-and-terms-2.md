@@ -2,7 +2,7 @@
 id: debate-formats-and-terms-2
 title: Constructive speech, Rebuttal and Cross-examination
 unit: debate-formats-and-terms
-visuals: cmap:Constructive speech ; Rebuttal ; Cross-examination ; Crossfire ; Point of information (POI) ; Whip speech ; Prime Minister ; Leader of the Opposition | links
+visuals: photo:Crossfire | links
 builds_on: debate-formats-and-terms-1
 ---
 

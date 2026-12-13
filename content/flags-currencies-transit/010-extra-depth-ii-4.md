@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Exchange rate, Floating rate and Peg
 unit: extra-depth-ii
-visuals: photo:Inflation | map:Canada | links
+visuals: cmap:Exchange rate ; Floating rate ; Peg ; Inflation ; Petrodollar ; Bitcoin ; Metro oldest | map:Canada | links
 builds_on: extra-depth-ii-3
 ---
 

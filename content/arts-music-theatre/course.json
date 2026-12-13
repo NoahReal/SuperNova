@@ -1,7 +1,7 @@
 {
  "id": "arts-music-theatre",
- "title": "Arts, Music & Theatre",
- "promise": "Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.",
+ "title": "Arts, Music, Theatre & Art History",
+ "promise": "Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres. Now includes Art History & Music.",
  "accent": "#8a3f5a",
  "group": "Culture",
  "order": 8120,
@@ -57,6 +57,26 @@
    "id": "movements-craft",
    "title": "Movements & Craft",
    "question": "What should you know about movements & craft?"
+  },
+  {
+   "id": "music",
+   "title": "Music",
+   "question": "What should you know about music?"
+  },
+  {
+   "id": "art-history",
+   "title": "Art History",
+   "question": "What should you know about art history?"
+  },
+  {
+   "id": "deep-dive-more-arts",
+   "title": "Deep Dive: More Arts",
+   "question": "What should you know about deep dive: more arts?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
   }
  ]
 }

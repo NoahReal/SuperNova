@@ -1,7 +1,7 @@
 {
  "id": "debate-rhetoric",
- "title": "Debate & Rhetoric",
- "promise": "How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them.",
+ "title": "Writing, Debate & Rhetoric",
+ "promise": "How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them. Now includes Pre-Course: Writing & Rhetoric.",
  "accent": "#5b4a7a",
  "group": "Humanities",
  "order": 3124,
@@ -37,6 +37,26 @@
    "id": "argument-craft",
    "title": "Argument Craft",
    "question": "What should you know about argument craft?"
+  },
+  {
+   "id": "tier-1-foundations",
+   "title": "Tier 1 · Foundations",
+   "question": "What should you know about tier 1 · foundations?"
+  },
+  {
+   "id": "tier-2-core-mechanics",
+   "title": "Tier 2 · Core Mechanics",
+   "question": "What should you know about tier 2 · core mechanics?"
+  },
+  {
+   "id": "extended-core",
+   "title": "Extended Core",
+   "question": "What should you know about extended core?"
+  },
+  {
+   "id": "tier-3-pre-exam-readines",
+   "title": "Tier 3 · Pre-Exam Readiness",
+   "question": "What should you know about tier 3 · pre-exam readiness?"
   }
  ]
 }

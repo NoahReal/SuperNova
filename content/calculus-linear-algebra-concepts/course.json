@@ -1,7 +1,7 @@
 {
  "id": "calculus-linear-algebra-concepts",
- "title": "Calculus & Linear Algebra Concepts",
- "promise": "The ideas behind change and structure: limits, derivatives, integrals, vectors and matrices, explained for understanding rather than calculation.",
+ "title": "Calculus & Linear Algebra",
+ "promise": "The ideas behind change and structure: limits, derivatives, integrals, vectors and matrices, explained for understanding rather than calculation. Now includes Pre-Course: Calculus & Linear Algebra.",
  "accent": "#2a6b73",
  "group": "Science",
  "order": 6209,
@@ -17,6 +17,26 @@
    "id": "linear-algebra",
    "title": "Linear Algebra",
    "question": "What should you know about linear algebra?"
+  },
+  {
+   "id": "tier-1-foundations",
+   "title": "Tier 1 · Foundations",
+   "question": "What should you know about tier 1 · foundations?"
+  },
+  {
+   "id": "tier-2-core-mechanics",
+   "title": "Tier 2 · Core Mechanics",
+   "question": "What should you know about tier 2 · core mechanics?"
+  },
+  {
+   "id": "extended-core",
+   "title": "Extended Core",
+   "question": "What should you know about extended core?"
+  },
+  {
+   "id": "tier-3-pre-exam-readines",
+   "title": "Tier 3 · Pre-Exam Readiness",
+   "question": "What should you know about tier 3 · pre-exam readiness?"
   }
  ]
 }

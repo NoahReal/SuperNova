@@ -2,7 +2,7 @@
 id: ideas-analysis-1
 title: Ephemeral, Ubiquitous and Pragmatic
 unit: ideas-analysis
-visuals: cmap:Ephemeral ; Ubiquitous ; Pragmatic ; Meticulous ; Equivocal ; Ambivalent ; Cogent | links
+visuals: photo:Ephemerality | links
 ---
 
 ## Why it matters

@@ -1,7 +1,7 @@
 {
  "id": "philosophy-religion",
- "title": "Philosophy, Religion & Great Thinkers",
- "promise": "Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days. Now includes Philosophy & Great Thinkers.",
+ "title": "Philosophy, Religion & Church History",
+ "promise": "Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days. Now includes Philosophy & Great Thinkers and Church History & Ecumenical Councils.",
  "accent": "#5b4a7a",
  "group": "Humanities",
  "order": 3111,
@@ -86,6 +86,26 @@
   {
    "id": "extra-depth",
    "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  },
+  {
+   "id": "early-church-the-first-s",
+   "title": "Early Church & the First Seven Councils",
+   "question": "What should you know about early church & the first seven councils?"
+  },
+  {
+   "id": "medieval-church-the-west",
+   "title": "Medieval Church & the Western Councils",
+   "question": "What should you know about medieval church & the western councils?"
+  },
+  {
+   "id": "reformation-modern-counc",
+   "title": "Reformation & Modern Councils",
+   "question": "What should you know about reformation & modern councils?"
+  },
+  {
+   "id": "extra-depthx",
+   "title": "Extra Depth (Church History & Ecumenical Councils)",
    "question": "What should you know about extra depth?"
   }
  ]

@@ -2,7 +2,7 @@
 id: ideas-analysis-4
 title: Substantiate, Corroborate and Juxtapose
 unit: ideas-analysis
-visuals: cmap:Substantiate ; Corroborate ; Juxtapose ; Conflate ; Delineate ; Extrapolate ; Circumvent | links
+visuals: photo:Extrapolation | links
 builds_on: ideas-analysis-3
 ---
 

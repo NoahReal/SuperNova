@@ -27,6 +27,11 @@
    "id": "politics-economies-lands",
    "title": "Politics, Economies & Landscapes",
    "question": "What should you know about politics, economies & landscapes?"
+  },
+  {
+   "id": "europe",
+   "title": "Major cities: Europe",
+   "question": "What should you know about europe?"
   }
  ]
 }

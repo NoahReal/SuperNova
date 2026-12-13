@@ -2,7 +2,7 @@
 id: deep-dive-more-ecology-2
 title: Carbon sinks, Wetlands and Sustainable yield
 unit: deep-dive-more-ecology
-visuals: cmap:Carbon sinks ; Wetlands ; Sustainable yield ; Ecological footprint ; Pollinator decline ; Soil health ; Rewilding | links
+visuals: photo:Carbon sink | links
 builds_on: deep-dive-more-ecology-1
 ---
 

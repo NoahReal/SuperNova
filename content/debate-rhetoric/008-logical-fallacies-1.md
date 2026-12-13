@@ -2,7 +2,7 @@
 id: logical-fallacies-1
 title: Ad hominem, Straw man and Red herring
 unit: logical-fallacies
-visuals: cmap:Ad hominem ; Straw man ; Red herring ; Slippery slope ; Appeal to authority ; Bandwagon (appeal to popularity) ; Appeal to tradition ; Appeal to novelty | links
+visuals: photo:Slippery slope | links
 ---
 
 ## Why it matters

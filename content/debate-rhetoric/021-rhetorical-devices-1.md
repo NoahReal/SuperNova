@@ -2,7 +2,7 @@
 id: rhetorical-devices-1
 title: Ethos, Pathos and Logos
 unit: rhetorical-devices
-visuals: cmap:Ethos ; Pathos ; Logos ; Kairos ; Anaphora ; Epistrophe ; Antithesis | links
+visuals: photo:Kairos | links
 ---
 
 ## Why it matters

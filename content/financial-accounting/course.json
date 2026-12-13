@@ -1,7 +1,7 @@
 {
  "id": "financial-accounting",
- "title": "Financial Accounting",
- "promise": "How the statements are built and read.",
+ "title": "Accounting",
+ "promise": "How the statements are built and read. Now includes Pre-Course: Accounting.",
  "accent": "#6b5a2a",
  "group": "Society",
  "order": 7182,
@@ -22,6 +22,41 @@
    "id": "extra-depth",
    "title": "Extra Depth",
    "question": "What should you know about extra depth?"
+  },
+  {
+   "id": "tier-1-foundations",
+   "title": "Tier 1 · Foundations",
+   "question": "What should you know about tier 1 · foundations?"
+  },
+  {
+   "id": "tier-2-core-mechanics",
+   "title": "Tier 2 · Core Mechanics",
+   "question": "What should you know about tier 2 · core mechanics?"
+  },
+  {
+   "id": "core-ideas-ii",
+   "title": "Core Ideas II",
+   "question": "What should you know about core ideas ii?"
+  },
+  {
+   "id": "core-ideas-iii",
+   "title": "Core Ideas III",
+   "question": "What should you know about core ideas iii?"
+  },
+  {
+   "id": "tier-3-pre-exam-readines",
+   "title": "Tier 3 · Pre-Exam Readiness",
+   "question": "What should you know about tier 3 · pre-exam readiness?"
+  },
+  {
+   "id": "apply-it",
+   "title": "Apply it",
+   "question": "What should you know about apply it?"
+  },
+  {
+   "id": "extra-practice",
+   "title": "Extra Practice",
+   "question": "What should you know about extra practice?"
   }
  ]
 }

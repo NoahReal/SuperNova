@@ -3,7 +3,7 @@ id: ideologiesx-2
 title: Libertarianism (deep dive), Fascism (deep dive) and Anarchism (deep dive)
 unit: ideologiesx
 visuals: cmap:Libertarianism (deep dive) ; Fascism (deep dive) ; Anarchism (deep dive) ; Nationalism (deep dive) ; Populism (deep dive) | map:Italy | links
-builds_on: ideologies-1
+builds_on: ideologiesx-1
 photo_from: political-ideologies-systems-of/ideologies-2
 ---
 

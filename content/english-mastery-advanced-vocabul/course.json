@@ -1,7 +1,7 @@
 {
  "id": "english-mastery-advanced-vocabul",
- "title": "English Mastery: Advanced Vocabulary (C1-C2)",
- "promise": "Precise, sophisticated words used by articulate native speakers, each with a pronunciation guide, a model sentence and a note on register or nuance. Say each word aloud before you check the answer.",
+ "title": "English Mastery",
+ "promise": "Precise, sophisticated words used by articulate native speakers, each with a pronunciation guide, a model sentence and a note on register or nuance. Say each word aloud before you check the answer. Now includes English Mastery: Phrasal Verbs & Idioms and English Mastery: Usage, Collocations & Grammar Precision and English Mastery: Speaking, Register & Rhetoric.",
  "accent": "#4a6a2f",
  "group": "English Mastery",
  "order": 5201,
@@ -27,6 +27,51 @@
    "id": "society-law-business",
    "title": "Society, Law & Business",
    "question": "What should you know about society, law & business?"
+  },
+  {
+   "id": "phrasal-verbs",
+   "title": "Phrasal Verbs",
+   "question": "What should you know about phrasal verbs?"
+  },
+  {
+   "id": "idioms-fixed-expressions",
+   "title": "Idioms & Fixed Expressions",
+   "question": "What should you know about idioms & fixed expressions?"
+  },
+  {
+   "id": "commonly-confused-words",
+   "title": "Commonly Confused Words",
+   "question": "What should you know about commonly confused words?"
+  },
+  {
+   "id": "collocations-word-partne",
+   "title": "Collocations & Word Partnerships",
+   "question": "What should you know about collocations & word partnerships?"
+  },
+  {
+   "id": "grammar-for-c2-precision",
+   "title": "Grammar for C2 Precision",
+   "question": "What should you know about grammar for c2 precision?"
+  },
+  {
+   "id": "discourse-hedging-diplom",
+   "title": "Discourse, Hedging & Diplomacy",
+   "question": "What should you know about discourse, hedging & diplomacy?"
+  },
+  {
+   "id": "formal-vs-informal-regis",
+   "title": "Formal vs Informal Register",
+   "question": "What should you know about formal vs informal register?"
+  },
+  {
+   "id": "rhetorical-devices",
+   "title": "Rhetorical Devices",
+   "question": "What should you know about rhetorical devices?"
+  },
+  {
+   "id": "pronunciation-stress",
+   "title": "Pronunciation & Stress",
+   "question": "What should you know about pronunciation & stress?"
   }
  ]
 }

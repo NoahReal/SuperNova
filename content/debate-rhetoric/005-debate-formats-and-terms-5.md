@@ -2,7 +2,7 @@
 id: debate-formats-and-terms-5
 title: Counterplan, Topicality and Kritik
 unit: debate-formats-and-terms
-visuals: photo:Straw man | links
+visuals: cmap:Counterplan ; Topicality ; Kritik ; Spreading ; Dropped argument ; Extension ; Concession ; Steelmanning | links
 builds_on: debate-formats-and-terms-4
 ---
 

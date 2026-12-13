@@ -19,6 +19,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'content', '*', '*.md'))):
     cdir = os.path.dirname(path)
     if not os.path.exists(os.path.join(cdir, '.imported')) or os.path.basename(cdir) in RISKY: continue
     t = open(path, encoding='utf-8').read()
+    if 'photo_from:' in t: continue                        # a copy inside a combined course: its original is picked
     lid = re.search(r'^id: (.+)$', t, re.M).group(1).strip()
     key = f'{os.path.basename(cdir)}/{lid}'
     m = re.search(r'^In this lesson: (.+)\.$', t, re.M)
@@ -48,13 +49,19 @@ for i in range(0, len(todo), 50):
         print(i, flush=True); json.dump(done, open(os.path.join(ROOT, 'cache', 'imported_pageprops.json'), 'w'))
 json.dump(done, open(os.path.join(ROOT, 'cache', 'imported_pageprops.json'), 'w'))
 BLOCK = set(open(os.path.join(ROOT, 'tools', 'photo_block.txt')).read().split('\n')) if os.path.exists(os.path.join(ROOT, 'tools', 'photo_block.txt')) else set()   # checked by eye: shows real people
-used = {}
+# every photo once on the whole site: hand-made courses' photos and course covers are taken first
+HAVE = json.load(open(os.path.join(ROOT, 'img', 'photos.json')))
+COV = json.load(open(os.path.join(ROOT, 'img', 'covers.json')))
+fname = lambda link: link.rsplit('File:', 1)[-1].replace('_', ' ') if link else ''
+import urllib.parse
+u = {urllib.parse.unquote(fname(v.get('link'))) for k, v in HAVE.items() if not os.path.exists(os.path.join(ROOT, 'content', k.split('/')[0], '.imported'))}
+u |= {urllib.parse.unquote(fname(v.get('link'))) for v in COV.values()}
+pick = {}
 n = 0
 for key, ts in lessons:
-    cid = key.split('/')[0]; u = used.setdefault(cid, set())
     for t in ts:
         r = done.get(t)
-        if r and r[1] not in u and r[0] not in BLOCK and t not in BLOCK:
-            pick[key] = r[0]; u.add(r[1]); n += 1; break
+        if r and r[1].replace('_', ' ') not in u and r[0] not in BLOCK and t not in BLOCK:
+            pick[key] = r[0]; u.add(r[1].replace('_', ' ')); n += 1; break
 json.dump(pick, open(OUT, 'w'), ensure_ascii=False, indent=0)
 print(f'{n} of {len(lessons)} lessons have a photo')

@@ -1,7 +1,7 @@
 {
  "id": "atmospheric-science-oceanography",
- "title": "Atmospheric Science, Oceanography & Climate Dynamics",
- "promise": "How air and water move energy around the planet and what drives weather, ocean currents and climate change.",
+ "title": "Earth, Space, Climate & Oceans",
+ "promise": "How air and water move energy around the planet and what drives weather, ocean currents and climate change. Now includes Pre-Course: Earth & Space Science.",
  "accent": "#2a6b73",
  "group": "Science",
  "order": 6186,
@@ -27,6 +27,26 @@
    "id": "extra-depth-ii",
    "title": "Extra Depth II",
    "question": "What should you know about extra depth ii?"
+  },
+  {
+   "id": "tier-1-foundations",
+   "title": "Tier 1 · Foundations",
+   "question": "What should you know about tier 1 · foundations?"
+  },
+  {
+   "id": "tier-2-core-mechanics",
+   "title": "Tier 2 · Core Mechanics",
+   "question": "What should you know about tier 2 · core mechanics?"
+  },
+  {
+   "id": "extended-core",
+   "title": "Extended Core",
+   "question": "What should you know about extended core?"
+  },
+  {
+   "id": "tier-3-pre-exam-readines",
+   "title": "Tier 3 · Pre-Exam Readiness",
+   "question": "What should you know about tier 3 · pre-exam readiness?"
   }
  ]
 }

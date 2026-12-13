@@ -2,7 +2,7 @@
 id: markets-mechanics-2
 title: Coal to gas switching, Commodity cycles and Lithium and critical minerals
 unit: markets-mechanics
-visuals: photo:Lithium | map:Indonesia ; Australia ; Chile | links
+visuals: cmap:Coal to gas switching ; Commodity cycles ; Lithium and critical minerals ; Carbon pricing | map:Indonesia ; Australia ; Chile | links
 builds_on: markets-mechanics-1
 ---
 

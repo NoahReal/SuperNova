@@ -2,7 +2,7 @@
 id: elections-2
 title: Party status, Leaders' debates and Political finance
 unit: elections
-visuals: cmap:Party status ; Leaders' debates ; Political finance ; By-election ; Floor crossing ; Popular vote vs seats | links
+visuals: photo:Crossing the floor | links
 builds_on: elections-1
 ---
 

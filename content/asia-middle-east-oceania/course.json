@@ -1,6 +1,6 @@
 {
  "id": "asia-middle-east-oceania",
- "title": "Asia, Middle East & Oceania",
+ "title": "Asia, the Middle East, North Africa & Oceania",
  "promise": "Regions, economies, chokepoints and cultures of Asia and the Pacific.",
  "accent": "#2f5d7c",
  "group": "Geography",
@@ -27,6 +27,36 @@
    "id": "extra-depth",
    "title": "Extra Depth",
    "question": "What should you know about extra depth?"
+  },
+  {
+   "id": "middle-east-north-africa",
+   "title": "Major cities: Middle East & North Africa",
+   "question": "What should you know about middle east & north africa?"
+  },
+  {
+   "id": "south-asia",
+   "title": "Major cities: South Asia",
+   "question": "What should you know about south asia?"
+  },
+  {
+   "id": "east-asia",
+   "title": "Major cities: East Asia",
+   "question": "What should you know about east asia?"
+  },
+  {
+   "id": "southeast-asia",
+   "title": "Major cities: Southeast Asia",
+   "question": "What should you know about southeast asia?"
+  },
+  {
+   "id": "oceania-central-asia-the",
+   "title": "Major cities: Oceania, Central Asia & the Caucasus",
+   "question": "What should you know about oceania, central asia & the caucasus?"
+  },
+  {
+   "id": "more-cities",
+   "title": "Major cities: more of the biggest",
+   "question": "Which big cities complete the top 100?"
   }
  ]
 }

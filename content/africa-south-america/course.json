@@ -22,6 +22,21 @@
    "id": "extra-depth-ii",
    "title": "Extra Depth II",
    "question": "What should you know about extra depth ii?"
+  },
+  {
+   "id": "south-america",
+   "title": "Major cities: South America",
+   "question": "What should you know about south america?"
+  },
+  {
+   "id": "sub-saharan-africa",
+   "title": "Major cities: Sub-Saharan Africa",
+   "question": "What should you know about sub-saharan africa?"
+  },
+  {
+   "id": "more-cities",
+   "title": "Major cities: more of the biggest",
+   "question": "Which big cities complete the top 100?"
   }
  ]
 }

@@ -2,7 +2,7 @@
 id: logical-fallacies-6
 title: Single cause fallacy, Bulverism and Nirvana fallacy
 unit: logical-fallacies
-visuals: cmap:Single cause fallacy ; Bulverism ; Nirvana fallacy ; Appeal to consequences ; Appeal to the stone ; False cause ; Fallacy of accident ; Slothful induction | links
+visuals: photo:Nirvana fallacy | links
 builds_on: logical-fallacies-5
 ---
 

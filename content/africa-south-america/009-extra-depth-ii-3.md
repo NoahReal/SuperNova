@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Mandela, Colonial borders and Berlin Conference
 unit: extra-depth-ii
-visuals: cmap:Mandela ; Colonial borders ; Berlin Conference ; Ethiopia ; Cocoa ; Resources ; Oil Nigeria ; African Union | map:Ethiopia ; Nigeria ; Italy ; Ghana | links
+visuals: photo:Resource | map:Ethiopia ; Nigeria ; Italy ; Ghana | links
 builds_on: extra-depth-ii-2
 ---
 

@@ -2,7 +2,7 @@
 id: design-1
 title: Graphic design, Typography and Helvetica
 unit: design
-visuals: cmap:Graphic design ; Typography ; Helvetica ; Colour theory ; Grid systems ; Swiss / International Style ; Logos ; Canada's 1965 flag design | map:Canada | links
+visuals: photo:Typography | map:Canada | links
 ---
 
 ## Why it matters

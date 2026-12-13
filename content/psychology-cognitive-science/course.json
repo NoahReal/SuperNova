@@ -1,7 +1,7 @@
 {
  "id": "psychology-cognitive-science",
  "title": "Psychology & Cognitive Science",
- "promise": "How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom.",
+ "promise": "How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom. Now includes Pre-Course: Psychology.",
  "accent": "#5b4a7a",
  "group": "Humanities",
  "order": 3205,
@@ -32,6 +32,26 @@
    "id": "extra-depth",
    "title": "Extra Depth",
    "question": "What should you know about extra depth?"
+  },
+  {
+   "id": "tier-1-foundations",
+   "title": "Tier 1 · Foundations",
+   "question": "What should you know about tier 1 · foundations?"
+  },
+  {
+   "id": "tier-2-core-mechanics",
+   "title": "Tier 2 · Core Mechanics",
+   "question": "What should you know about tier 2 · core mechanics?"
+  },
+  {
+   "id": "extended-core",
+   "title": "Extended Core",
+   "question": "What should you know about extended core?"
+  },
+  {
+   "id": "tier-3-pre-exam-readines",
+   "title": "Tier 3 · Pre-Exam Readiness",
+   "question": "What should you know about tier 3 · pre-exam readiness?"
   }
  ]
 }

@@ -4,7 +4,7 @@ Run:  python3 tools/build.py
 The build fails (exit code 1) if any lesson is missing a title, a unit, a visual, or a question
 without an answer, or if a lesson builds on one that does not come before it.
 """
-import json, os, re, sys, glob
+import hashlib, json, os, re, sys, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, 'content')
@@ -99,10 +99,13 @@ for cdir in DIRS:
             kind, _, arg = v.partition(':')
             if kind == 'photo':
                 ph = photos.get(meta.get('photo_from') or f'{cid}/{lid}')
-                if ph and ph['link'] in USED and not course.get('merged'):
+                hsh = hashlib.md5(open(os.path.join(ROOT, ph['src']), 'rb').read()).hexdigest() if ph and os.path.exists(os.path.join(ROOT, ph['src'])) else None
+                if ph and (ph['link'] in USED or hsh in USED) and not course.get('merged'):
                     m = re.search(r'In this lesson: (.+?)\.\s*$', open(path, encoding='utf-8').read(), re.M)
                     if m: visuals.append({'kind': 'cmap', 'arg': ' ; '.join(t.strip() for t in re.split(r', | and ', m.group(1)) if t.strip())})
-                elif ph: visuals.append({'kind': 'photo', **ph}); USED.add(ph['link']) if not course.get('merged') else None
+                elif ph:
+                    visuals.append({'kind': 'photo', **ph})
+                    if not course.get('merged'): USED.update({ph['link'], hsh})
                 else: warnings.append(f'{name}: no free photo found for "{arg}"')
             else:
                 visuals.append({'kind': kind, 'arg': arg})

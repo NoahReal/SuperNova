@@ -2,7 +2,7 @@
 id: deep-dive-symbols-money-1
 title: Flag of Switzerland, Flag of Nepal and Union Jack
 unit: deep-dive-symbols-money
-visuals: photo:Star | map:United Kingdom ; Vatican City ; Switzerland ; Ireland ; Canada ; Nepal | links
+visuals: cmap:Flag of Switzerland ; Flag of Nepal ; Union Jack ; Stars and Stripes ; Pan-Arab colours ; Vexillology ; Flag of Canada | map:United Kingdom ; Vatican City ; Switzerland ; Ireland ; Canada ; Nepal | links
 ---
 
 ## Why it matters

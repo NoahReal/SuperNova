@@ -2,7 +2,7 @@
 id: argument-persuasion-2
 title: Rebuke, Specious and Fallacious
 unit: argument-persuasion
-visuals: photo:Fallacy | links
+visuals: cmap:Rebuke ; Specious ; Fallacious ; Axiomatic ; Tautology ; Dichotomy ; Paradigm | links
 builds_on: argument-persuasion-1
 ---
 

@@ -1,7 +1,7 @@
 {
  "id": "politics-law-world-affairs",
  "title": "Politics, Ideologies & World Affairs",
- "promise": "How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news. Now includes Political Ideologies & Systems of Government.",
+ "promise": "How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news. Now includes Political Ideologies & Systems of Government and World Civics Snapshots.",
  "accent": "#6b5a2a",
  "group": "Society",
  "order": 7118,
@@ -82,6 +82,61 @@
    "id": "extra-depth-ii",
    "title": "Extra Depth II",
    "question": "What should you know about extra depth ii?"
+  },
+  {
+   "id": "united-kingdom",
+   "title": "United Kingdom",
+   "question": "What should you know about united kingdom?"
+  },
+  {
+   "id": "united-states",
+   "title": "United States",
+   "question": "What should you know about united states?"
+  },
+  {
+   "id": "france",
+   "title": "France",
+   "question": "What should you know about france?"
+  },
+  {
+   "id": "germany",
+   "title": "Germany",
+   "question": "What should you know about germany?"
+  },
+  {
+   "id": "australia",
+   "title": "Australia",
+   "question": "What should you know about australia?"
+  },
+  {
+   "id": "japan",
+   "title": "Japan",
+   "question": "What should you know about japan?"
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "question": "What should you know about india?"
+  },
+  {
+   "id": "mexico",
+   "title": "Mexico",
+   "question": "What should you know about mexico?"
+  },
+  {
+   "id": "brazil",
+   "title": "Brazil",
+   "question": "What should you know about brazil?"
+  },
+  {
+   "id": "compare-and-contrast",
+   "title": "Compare and Contrast",
+   "question": "What should you know about compare and contrast?"
+  },
+  {
+   "id": "extra-depth",
+   "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
   }
  ]
 }

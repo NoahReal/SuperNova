@@ -1,7 +1,7 @@
 {
  "id": "military-history-strategy",
- "title": "Military History & Strategy",
- "promise": "Famous battles, the ideas behind warfare, and how armies and navies have changed.",
+ "title": "Military History, Strategy & Logistics",
+ "promise": "Famous battles, the ideas behind warfare, and how armies and navies have changed. Now includes Military Logistics & Basing.",
  "accent": "#7a4f2a",
  "group": "History",
  "order": 2200,
@@ -26,6 +26,31 @@
   {
    "id": "extra-depth-ii",
    "title": "Extra Depth II",
+   "question": "What should you know about extra depth ii?"
+  },
+  {
+   "id": "logistics",
+   "title": "Logistics",
+   "question": "What should you know about logistics?"
+  },
+  {
+   "id": "basing-power-projection",
+   "title": "Basing & Power Projection",
+   "question": "What should you know about basing & power projection?"
+  },
+  {
+   "id": "supply-reach",
+   "title": "Supply & Reach",
+   "question": "What should you know about supply & reach?"
+  },
+  {
+   "id": "deep-dive-supply-bases-r",
+   "title": "Deep Dive: Supply, Bases & Reach",
+   "question": "What should you know about deep dive: supply, bases & reach?"
+  },
+  {
+   "id": "extra-depth-iix",
+   "title": "Extra Depth II (Military Logistics & Basing)",
    "question": "What should you know about extra depth ii?"
   }
  ]

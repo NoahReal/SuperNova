@@ -2,7 +2,7 @@
 id: land-provinces-modern-ca-1
 title: Provinces and territories (deep…, Smallest and largest and Canadian Shield (deep dive)
 unit: land-provinces-modern-ca
-visuals: photo:Territory | map:Canada | links
+visuals: cmap:Provinces and territories (deep dive) ; Smallest and largest ; Canadian Shield (deep dive) ; Bay of Fundy (deep dive) ; Great Lakes and St. Lawrence ; Time zones (deep dive) | map:Canada | links
 ---
 
 ## Why it matters

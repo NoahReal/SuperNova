@@ -1975,14 +1975,6 @@
   "w": 330,
   "h": 270
  },
- "law-contracts/legal-reasoning-2": {
-  "src": "img/law-contracts/legal-reasoning-2.webp",
-  "alt": "Piercing the corporate veil",
-  "credit": "Original:  MisterMatt Vector:  MesserWoland · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Society.svg",
-  "w": 500,
-  "h": 198
- },
  "law-contracts/extra-depth-ii-2": {
   "src": "img/law-contracts/extra-depth-ii-2.webp",
   "alt": "Duty of care",
@@ -1990,14 +1982,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:031_Sidewalk_environmental_damage_-_dangerous_sidewalk_with_concrete_paving_tiles%2C_Bytom%2C_Poland.jpg",
   "w": 500,
   "h": 375
- },
- "law-contracts/extra-depth-ii-4": {
-  "src": "img/law-contracts/extra-depth-ii-4.webp",
-  "alt": "Intellectual property",
-  "credit": "Stephen Woolverton · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Nike%2C_McDonald%E2%80%99s_copyright_infringing_sandals_in_China.jpg",
-  "w": 500,
-  "h": 620
  },
  "etymology-latin-greek-roots/etymology-stories-1": {
   "src": "img/etymology-latin-greek-roots/etymology-stories-1.webp",
@@ -2071,14 +2055,6 @@
   "w": 500,
   "h": 245
  },
- "flags-currencies-transit/extra-depth-ii-4": {
-  "src": "img/flags-currencies-transit/extra-depth-ii-4.webp",
-  "alt": "Inflation",
-  "credit": "Justin Liu (JJLiu112) · CC0",
-  "link": "https://commons.wikimedia.org/wiki/File:World_inflation_rate.png",
-  "w": 500,
-  "h": 319
- },
  "flags-currencies-transit/symbols-money-movement-2": {
   "src": "img/flags-currencies-transit/symbols-money-movement-2.webp",
   "alt": "Swiss franc",
@@ -2108,14 +2084,6 @@
   "alt": "Canadian dollar",
   "credit": "Moxy · CC BY-SA 4.0",
   "link": "https://commons.wikimedia.org/wiki/File:Transparenteconomycanada.png",
-  "w": 500,
-  "h": 500
- },
- "flags-currencies-transit/deep-dive-symbols-money-1": {
-  "src": "img/flags-currencies-transit/deep-dive-symbols-money-1.webp",
-  "alt": "Star",
-  "credit": "Matúš Motlo · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg",
   "w": 500,
   "h": 500
  },
@@ -2238,14 +2206,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Walhalla_%281896%29_by_Max_Br%C3%BCckner.jpg",
   "w": 500,
   "h": 371
- },
- "literature-mythology/poetry-forms-2": {
-  "src": "img/literature-mythology/poetry-forms-2.webp",
-  "alt": "Alliteration",
-  "credit": "Vysotsky · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:GlasgowViaVeritasVita.jpg",
-  "w": 500,
-  "h": 446
  },
  "literature-mythology/myths-sacred-stories-4": {
   "src": "img/literature-mythology/myths-sacred-stories-4.webp",
@@ -2591,14 +2551,6 @@
   "w": 500,
   "h": 343
  },
- "pre-course-biology/extended-core-1": {
-  "src": "img/pre-course-biology/extended-core-1.webp",
-  "alt": "Biology",
-  "credit": "Leyo · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:DNA_simple_horizontal.svg",
-  "w": 330,
-  "h": 125
- },
  "pre-course-biology/core-ideas-ii-2": {
   "src": "img/pre-course-biology/core-ideas-ii-2.webp",
   "alt": "Dominance (genetics)",
@@ -2606,14 +2558,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Autosomal_dominant_and_recessive.svg",
   "w": 500,
   "h": 421
- },
- "pre-course-biology/core-ideas-ii-3": {
-  "src": "img/pre-course-biology/core-ideas-ii-3.webp",
-  "alt": "Photosynthesis",
-  "credit": "At09kg, Wattcle, Nefronus\n\nAt09kg: original\nWattcle: vector graphics\nNefronus: r · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Photosynthesis_en.svg",
-  "w": 500,
-  "h": 501
  },
  "pre-course-biology/extended-core-3": {
   "src": "img/pre-course-biology/extended-core-3.webp",
@@ -2630,14 +2574,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Cell_membrane_detailed_diagram_4.svg",
   "w": 500,
   "h": 587
- },
- "pre-course-biology/tier-1-foundations-1": {
-  "src": "img/pre-course-biology/tier-1-foundations-1.webp",
-  "alt": "Cell theory",
-  "credit": "TenOfAllTrades at English Wikipedia · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:HeLa_cells_stained_with_Hoechst_33258.jpg",
-  "w": 500,
-  "h": 381
  },
  "pre-course-biology/extended-core-2": {
   "src": "img/pre-course-biology/extended-core-2.webp",
@@ -2678,14 +2614,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:0307_Osmosis.jpg",
   "w": 330,
   "h": 187
- },
- "pre-course-biology/extended-core-4": {
-  "src": "img/pre-course-biology/extended-core-4.webp",
-  "alt": "Chromosome",
-  "credit": "Thomas Shafee · CC BY 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Chromosome_DNA_Gene_unannotated.svg",
-  "w": 500,
-  "h": 275
  },
  "nutrition-fitness-sleep-science/extra-depth-ii-2": {
   "src": "img/nutrition-fitness-sleep-science/extra-depth-ii-2.webp",
@@ -2735,14 +2663,6 @@
   "w": 330,
   "h": 233
  },
- "nutrition-fitness-sleep-science/sleep-1": {
-  "src": "img/nutrition-fitness-sleep-science/sleep-1.webp",
-  "alt": "Sleep",
-  "credit": "Domenico Fetti · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_Sleeping_Girl_-_WGA7863.jpg",
-  "w": 500,
-  "h": 437
- },
  "nutrition-fitness-sleep-science/nutrition-1": {
   "src": "img/nutrition-fitness-sleep-science/nutrition-1.webp",
   "alt": "Protein",
@@ -2750,22 +2670,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Myoglobin.png",
   "w": 330,
   "h": 334
- },
- "core-general-knowledge-250/geography-earth-science-3": {
-  "src": "img/core-general-knowledge-250/geography-earth-science-3.webp",
-  "alt": "Ring of Fire",
-  "credit": "Gringer (talk) 23:52, 10 February 2009 (UTC) · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Pacific_Ring_of_Fire.svg",
-  "w": 500,
-  "h": 303
- },
- "core-general-knowledge-250/history-civics-economics-5": {
-  "src": "img/core-general-knowledge-250/history-civics-economics-5.webp",
-  "alt": "Public good",
-  "credit": "PtrQs · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:PhareDeLaVieille_DSC08079_PtrQs.jpg",
-  "w": 427,
-  "h": 640
  },
  "core-general-knowledge-250/geography-earth-science-4": {
   "src": "img/core-general-knowledge-250/geography-earth-science-4.webp",
@@ -2799,22 +2703,6 @@
   "w": 435,
   "h": 640
  },
- "core-general-knowledge-250/health-body-everyday-saf-2": {
-  "src": "img/core-general-knowledge-250/health-body-everyday-saf-2.webp",
-  "alt": "Vaccine",
-  "credit": "Photo Credit: James Gathany\nContent Providers(s): CDC · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg",
-  "w": 500,
-  "h": 331
- },
- "core-general-knowledge-250/language-communication-m-1": {
-  "src": "img/core-general-knowledge-250/language-communication-m-1.webp",
-  "alt": "Straw man",
-  "credit": "William Allen Rogers; scanned by Bob Burkhardt · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:McKinley_Destroys_Imperialism_Straw_Man.jpg",
-  "w": 500,
-  "h": 538
- },
  "core-general-knowledge-250/health-body-everyday-saf-4": {
   "src": "img/core-general-knowledge-250/health-body-everyday-saf-4.webp",
   "alt": "Emergency telephone number",
@@ -2822,14 +2710,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Emergency_telephone_numbers_in_the_world.svg",
   "w": 330,
   "h": 168
- },
- "core-general-knowledge-250/history-civics-economics-3": {
-  "src": "img/core-general-knowledge-250/history-civics-economics-3.webp",
-  "alt": "Industrial Revolution",
-  "credit": "Illustrator T. Allom, Engraver J. Tingle · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Powerloom_weaving_in_1835.jpg",
-  "w": 500,
-  "h": 323
  },
  "core-general-knowledge-250/geography-earth-science-2": {
   "src": "img/core-general-knowledge-250/geography-earth-science-2.webp",
@@ -2903,14 +2783,6 @@
   "w": 500,
   "h": 333
  },
- "core-general-knowledge-250/history-civics-economics-2": {
-  "src": "img/core-general-knowledge-250/history-civics-economics-2.webp",
-  "alt": "Gross domestic product",
-  "credit": "Infographic: Our World in DataData: Eurostat, OECD, IMF, and World Bank (2026) – · CC BY 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Gdp-worldbank.svg",
-  "w": 330,
-  "h": 233
- },
  "core-general-knowledge-250/science-physics-chemistr-3": {
   "src": "img/core-general-knowledge-250/science-physics-chemistr-3.webp",
   "alt": "Speed of light",
@@ -2942,14 +2814,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Young_America%27s_dilemma_-_Dalrymple._LCCN2010651418.jpg",
   "w": 330,
   "h": 207
- },
- "pre-course-philosophy-ethics/tier-3-pre-exam-readines-1": {
-  "src": "img/pre-course-philosophy-ethics/tier-3-pre-exam-readines-1.webp",
-  "alt": "Trolley problem",
-  "credit": "Original:  McGeddon Vector:  Zapyon · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Trolley_Problem.svg",
-  "w": 330,
-  "h": 113
  },
  "adult-essentials-economy-news-li/currency-and-exchange-ra-1": {
   "src": "img/adult-essentials-economy-news-li/currency-and-exchange-ra-1.webp",
@@ -3183,14 +3047,6 @@
   "w": 330,
   "h": 186
  },
- "architecture-fashion-design/world-landmarks-2": {
-  "src": "img/architecture-fashion-design/world-landmarks-2.webp",
-  "alt": "Hagia Sophia",
-  "credit": "Adli Wahid · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_%28228968325%29.jpeg",
-  "w": 330,
-  "h": 199
- },
  "architecture-fashion-design/world-landmarks-3": {
   "src": "img/architecture-fashion-design/world-landmarks-3.webp",
   "alt": "Notre-Dame de Paris",
@@ -3198,14 +3054,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris%2C_4_October_2017.jpg",
   "w": 500,
   "h": 330
- },
- "architecture-fashion-design/world-landmarks-4": {
-  "src": "img/architecture-fashion-design/world-landmarks-4.webp",
-  "alt": "Golden Gate Bridge",
-  "credit": "Frank Schulenburg · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
-  "w": 500,
-  "h": 313
  },
  "architecture-fashion-design/world-landmarks-5": {
   "src": "img/architecture-fashion-design/world-landmarks-5.webp",
@@ -3222,14 +3070,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Hanging_Gardens_of_Babylon.jpg",
   "w": 500,
   "h": 346
- },
- "architecture-fashion-design/seven-wonders-2": {
-  "src": "img/architecture-fashion-design/seven-wonders-2.webp",
-  "alt": "Great Wall of China",
-  "credit": "Severin.stalder · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
-  "w": 500,
-  "h": 332
  },
  "architecture-fashion-design/fashion-1": {
   "src": "img/architecture-fashion-design/fashion-1.webp",
@@ -3278,14 +3118,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:U.S._EPA_Kansas_City_Science_and_Technology_Center.jpg",
   "w": 500,
   "h": 365
- },
- "architecture-fashion-design/styles-why-they-happened-3": {
-  "src": "img/architecture-fashion-design/styles-why-they-happened-3.webp",
-  "alt": "Typography",
-  "credit": "GearedBull at English Wikimedia Commons · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Trajan_typeface_specimen.svg",
-  "w": 330,
-  "h": 390
  },
  "asia-middle-east-oceania/asia-the-pacific-1": {
   "src": "img/asia-middle-east-oceania/asia-the-pacific-1.webp",
@@ -3343,14 +3175,6 @@
   "w": 330,
   "h": 220
  },
- "asia-middle-east-oceania/deep-dive-more-region-2": {
-  "src": "img/asia-middle-east-oceania/deep-dive-more-region-2.webp",
-  "alt": "Silk Road",
-  "credit": "User:Kelvin Case\nUser:Turkish Flame\n\nUser:SmallJarsWithGreenLabels · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Silk_road_Kazakhstan.svg",
-  "w": 500,
-  "h": 500
- },
  "asia-middle-east-oceania/deep-dive-more-region-3": {
   "src": "img/asia-middle-east-oceania/deep-dive-more-region-3.webp",
   "alt": "List of islands in the Pacific Ocean",
@@ -3366,14 +3190,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
   "w": 500,
   "h": 333
- },
- "asia-middle-east-oceania/extra-depth-3": {
-  "src": "img/asia-middle-east-oceania/extra-depth-3.webp",
-  "alt": "Ganges",
-  "credit": "Babasteve · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Varanasiganga.jpg",
-  "w": 500,
-  "h": 329
  },
  "asia-middle-east-oceania/extra-depth-4": {
   "src": "img/asia-middle-east-oceania/extra-depth-4.webp",
@@ -3406,14 +3222,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:CMB_Timeline300_no_WMAP.jpg",
   "w": 500,
   "h": 330
- },
- "astronomy-astrophysics-cosmology/cosmology-2": {
-  "src": "img/astronomy-astrophysics-cosmology/cosmology-2.webp",
-  "alt": "Inflation",
-  "credit": "Justin Liu (JJLiu112) · CC0",
-  "link": "https://commons.wikimedia.org/wiki/File:World_inflation_rate.png",
-  "w": 330,
-  "h": 210
  },
  "astronomy-astrophysics-cosmology/deep-dive-more-cosmos-1": {
   "src": "img/astronomy-astrophysics-cosmology/deep-dive-more-cosmos-1.webp",
@@ -3599,14 +3407,6 @@
   "w": 500,
   "h": 198
  },
- "audit-investment-banking/extra-depth-ii-6": {
-  "src": "img/audit-investment-banking/extra-depth-ii-6.webp",
-  "alt": "Trade",
-  "credit": "Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Kaufmann-1568.png",
-  "w": 487,
-  "h": 640
- },
  "body-medicine-psychology/body-systems-1": {
   "src": "img/body-medicine-psychology/body-systems-1.webp",
   "alt": "Skeleton",
@@ -3695,14 +3495,6 @@
   "w": 330,
   "h": 288
  },
- "body-medicine-psychology/how-the-body-mind-work-3": {
-  "src": "img/body-medicine-psychology/how-the-body-mind-work-3.webp",
-  "alt": "DNA",
-  "credit": "Zephyris · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:DNA_Structure%2BKey%2BLabelled.pn_NoBB.png",
-  "w": 500,
-  "h": 496
- },
  "body-medicine-psychology/medicine-history-1": {
   "src": "img/body-medicine-psychology/medicine-history-1.webp",
   "alt": "The Canon of Medicine",
@@ -3759,14 +3551,6 @@
   "w": 330,
   "h": 495
  },
- "business-economics-finance/economics-3": {
-  "src": "img/business-economics-finance/economics-3.webp",
-  "alt": "Fiscal policy",
-  "credit": "Artist is Elihu Vedder (1836–1923). Photographed 2007 by Carol Highsmith (1946–) · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Government-Vedder-Highsmith-detail-1.jpeg",
-  "w": 500,
-  "h": 317
- },
  "business-economics-finance/economics-4": {
   "src": "img/business-economics-finance/economics-4.webp",
   "alt": "Monetarism",
@@ -3775,14 +3559,6 @@
   "w": 500,
   "h": 240
  },
- "business-economics-finance/economics-5": {
-  "src": "img/business-economics-finance/economics-5.webp",
-  "alt": "Gini coefficient",
-  "credit": "World Bank,  Poverty and Inequality Platform (PIP) · CC BY 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Global_map_of_high_inequality_countries%2C_2022.png",
-  "w": 500,
-  "h": 253
- },
  "business-economics-finance/finance-1": {
   "src": "img/business-economics-finance/finance-1.webp",
   "alt": "Time value of money",
@@ -3790,14 +3566,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Economics_of_climate_change_chapter3_discounting_curves.png",
   "w": 500,
   "h": 371
- },
- "business-economics-finance/finance-2": {
-  "src": "img/business-economics-finance/finance-2.webp",
-  "alt": "Stock exchange",
-  "credit": "TomasEE · CC BY 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_-_panoramio_%282%29.jpg",
-  "w": 330,
-  "h": 219
  },
  "business-economics-finance/finance-3": {
   "src": "img/business-economics-finance/finance-3.webp",
@@ -3831,14 +3599,6 @@
   "w": 427,
   "h": 640
  },
- "business-economics-finance/companies-brands-2": {
-  "src": "img/business-economics-finance/companies-brands-2.webp",
-  "alt": "Louis Vuitton",
-  "credit": "Gecina · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Gecina_-101_champs_elysees.jpg",
-  "w": 500,
-  "h": 375
- },
  "business-economics-finance/companies-brands-3": {
   "src": "img/business-economics-finance/companies-brands-3.webp",
   "alt": "JPMorgan Chase",
@@ -3863,14 +3623,6 @@
   "w": 330,
   "h": 181
  },
- "business-economics-finance/companies-brands-6": {
-  "src": "img/business-economics-finance/companies-brands-6.webp",
-  "alt": "Canada goose",
-  "credit": "USFWS Mountain-Prairie · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Canada_goose_on_Seedskadee_NWR_%2827826185489%29.jpg",
-  "w": 500,
-  "h": 380
- },
  "business-economics-finance/personal-finance-2": {
   "src": "img/business-economics-finance/personal-finance-2.webp",
   "alt": "Credit card",
@@ -3878,14 +3630,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Credit-cards.jpg",
   "w": 500,
   "h": 375
- },
- "business-economics-finance/personal-finance-3": {
-  "src": "img/business-economics-finance/personal-finance-3.webp",
-  "alt": "Mortgage",
-  "credit": "Wikideas1 · CC0",
-  "link": "https://commons.wikimedia.org/wiki/File:30_year_mortgage_calculator.webp",
-  "w": 500,
-  "h": 304
  },
  "business-economics-finance/personal-finance-4": {
   "src": "img/business-economics-finance/personal-finance-4.webp",
@@ -3918,14 +3662,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:MIT_15.902_Strategic_Management_I%2C_Fall_2005_-_Porter%27s_Five_Forces_Model.jpg",
   "w": 500,
   "h": 388
- },
- "business-economics-finance/frameworks-that-run-busi-2": {
-  "src": "img/business-economics-finance/frameworks-that-run-busi-2.webp",
-  "alt": "Inflation",
-  "credit": "Justin Liu (JJLiu112) · CC0",
-  "link": "https://commons.wikimedia.org/wiki/File:World_inflation_rate.png",
-  "w": 500,
-  "h": 319
  },
  "business-economics-finance/frameworks-that-run-busi-3": {
   "src": "img/business-economics-finance/frameworks-that-run-busi-3.webp",
@@ -4071,14 +3807,6 @@
   "w": 330,
   "h": 220
  },
- "canadian-civics-deep-dive/federalism-and-provinces-2": {
-  "src": "img/canadian-civics-deep-dive/federalism-and-provinces-2.webp",
-  "alt": "Canada Health Act",
-  "credit": "Saffron Blaze · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Centre_Block_-_Parliament_Hill.jpg",
-  "w": 500,
-  "h": 376
- },
  "canadian-civics-deep-dive/federalism-and-provinces-3": {
   "src": "img/canadian-civics-deep-dive/federalism-and-provinces-3.webp",
   "alt": "Indigenous law",
@@ -4095,14 +3823,6 @@
   "w": 500,
   "h": 317
  },
- "canadian-history-government-geog/founding-confederation-1": {
-  "src": "img/canadian-history-government-geog/founding-confederation-1.webp",
-  "alt": "Plains of Abraham",
-  "credit": "Hayden Soloviev · CC BY 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Plains_of_Abraham_3.jpg",
-  "w": 500,
-  "h": 374
- },
  "canadian-history-government-geog/founding-confederation-2": {
   "src": "img/canadian-history-government-geog/founding-confederation-2.webp",
   "alt": "Canadian Pacific Railway",
@@ -4111,22 +3831,6 @@
   "w": 500,
   "h": 497
  },
- "canadian-history-government-geog/government-law-1": {
-  "src": "img/canadian-history-government-geog/government-law-1.webp",
-  "alt": "Parliament",
-  "credit": "UK government · OGL 3",
-  "link": "https://commons.wikimedia.org/wiki/File:House_of_Commons_2010.jpg",
-  "w": 330,
-  "h": 220
- },
- "canadian-history-government-geog/government-law-2": {
-  "src": "img/canadian-history-government-geog/government-law-2.webp",
-  "alt": "Supreme court",
-  "credit": "Joe Ravi · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
-  "w": 500,
-  "h": 258
- },
  "canadian-history-government-geog/indigenous-peoples-1": {
   "src": "img/canadian-history-government-geog/indigenous-peoples-1.webp",
   "alt": "Treaty",
@@ -4134,14 +3838,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Treaty_of_Kadesh.jpg",
   "w": 381,
   "h": 640
- },
- "canadian-history-government-geog/land-provinces-modern-ca-1": {
-  "src": "img/canadian-history-government-geog/land-provinces-modern-ca-1.webp",
-  "alt": "Territory",
-  "credit": "Norppa · CC BY 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:View_from_saana.JPG",
-  "w": 500,
-  "h": 333
  },
  "canadian-history-government-geog/land-provinces-modern-ca-2": {
   "src": "img/canadian-history-government-geog/land-provinces-modern-ca-2.webp",
@@ -4295,22 +3991,6 @@
   "w": 330,
   "h": 488
  },
- "church-history-ecumenical-counci/reformation-modern-counc-1": {
-  "src": "img/church-history-ecumenical-counci/reformation-modern-counc-1.webp",
-  "alt": "Ninety-five Theses",
-  "credit": "Martin Luther · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Luther_95_Thesen.png",
-  "w": 330,
-  "h": 471
- },
- "church-history-ecumenical-counci/reformation-modern-counc-2": {
-  "src": "img/church-history-ecumenical-counci/reformation-modern-counc-2.webp",
-  "alt": "Council of Trent",
-  "credit": "Laurom · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Concilio_Trento_Museo_Buonconsiglio.jpg",
-  "w": 500,
-  "h": 412
- },
  "computer-science-fundamentals/algorithms-data-structur-1": {
   "src": "img/computer-science-fundamentals/algorithms-data-structur-1.webp",
   "alt": "Binary search",
@@ -4407,14 +4087,6 @@
   "w": 500,
   "h": 363
  },
- "corporate-finance-valuation/deep-dive-more-valuation-1": {
-  "src": "img/corporate-finance-valuation/deep-dive-more-valuation-1.webp",
-  "alt": "Capital structure",
-  "credit": "CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Photos_NewYork1_032.jpg",
-  "w": 330,
-  "h": 247
- },
  "corporate-finance-valuation/extra-depth-ii-2": {
   "src": "img/corporate-finance-valuation/extra-depth-ii-2.webp",
   "alt": "Trade-off theory of capital structure",
@@ -4438,14 +4110,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Sous_Vide_Cooking.jpg",
   "w": 330,
   "h": 247
- },
- "culinary-food-science/kitchen-science-3": {
-  "src": "img/culinary-food-science/kitchen-science-3.webp",
-  "alt": "Stock",
-  "credit": "Jacob Cornelisz. van Neck (Necq) · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Vereinigte_Ostindische_Compagnie_bond_-_Middelburg_-_Amsterdam_-_1622.jpg",
-  "w": 330,
-  "h": 272
  },
  "culinary-food-science/deep-dive-kitchen-scienc-1": {
   "src": "img/culinary-food-science/deep-dive-kitchen-scienc-1.webp",
@@ -4519,14 +4183,6 @@
   "w": 500,
   "h": 489
  },
- "debate-rhetoric/debate-formats-and-terms-5": {
-  "src": "img/debate-rhetoric/debate-formats-and-terms-5.webp",
-  "alt": "Straw man",
-  "credit": "William Allen Rogers; scanned by Bob Burkhardt · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:McKinley_Destroys_Imperialism_Straw_Man.jpg",
-  "w": 500,
-  "h": 538
- },
  "debate-rhetoric/debate-formats-and-terms-6": {
   "src": "img/debate-rhetoric/debate-formats-and-terms-6.webp",
   "alt": "Traffic sign",
@@ -4550,14 +4206,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:John_Locke_by_John_Greenhill.jpg",
   "w": 500,
   "h": 608
- },
- "debate-rhetoric/logical-fallacies-3": {
-  "src": "img/debate-rhetoric/logical-fallacies-3.webp",
-  "alt": "Cherry picking",
-  "credit": "Physikinger · CC0",
-  "link": "https://commons.wikimedia.org/wiki/File:Global_warming_hiatus.gif",
-  "w": 330,
-  "h": 240
  },
  "debate-rhetoric/cognitive-biases-1": {
   "src": "img/debate-rhetoric/cognitive-biases-1.webp",
@@ -4607,14 +4255,6 @@
   "w": 480,
   "h": 640
  },
- "debate-rhetoric/argument-craft-1": {
-  "src": "img/debate-rhetoric/argument-craft-1.webp",
-  "alt": "Modes of persuasion",
-  "credit": "Cesare Maccari · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
-  "w": 500,
-  "h": 326
- },
  "debate-rhetoric/argument-craft-3": {
   "src": "img/debate-rhetoric/argument-craft-3.webp",
   "alt": "Circular reasoning",
@@ -4622,14 +4262,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Circular_reasoning.svg",
   "w": 500,
   "h": 440
- },
- "decision-theory-game-theory-risk/decisions-under-uncertai-1": {
-  "src": "img/decision-theory-game-theory-risk/decisions-under-uncertai-1.webp",
-  "alt": "Expected value",
-  "credit": "Ainali · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Standard_deviation_diagram_micro.svg",
-  "w": 500,
-  "h": 250
  },
  "decision-theory-game-theory-risk/decisions-under-uncertai-2": {
   "src": "img/decision-theory-game-theory-risk/decisions-under-uncertai-2.webp",
@@ -4678,14 +4310,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:13-02-27-spielbank-wiesbaden-by-RalfR-093.jpg",
   "w": 500,
   "h": 332
- },
- "decision-theory-game-theory-risk/extra-depth-ii-4": {
-  "src": "img/decision-theory-game-theory-risk/extra-depth-ii-4.webp",
-  "alt": "Monte Carlo",
-  "credit": "Tobi 87 · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Panorama_von_Monaco-La_Turbie.jpg",
-  "w": 500,
-  "h": 256
  },
  "discrete-math-combinatorics-grap/counting-logic-1": {
   "src": "img/discrete-math-combinatorics-grap/counting-logic-1.webp",
@@ -4775,14 +4399,6 @@
   "w": 500,
   "h": 491
  },
- "ecology-environmental-science/ecosystems-populations-1": {
-  "src": "img/ecology-environmental-science/ecosystems-populations-1.webp",
-  "alt": "Ecosystem",
-  "credit": "Richard Ling · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Blue_Linckia_Starfish.JPG",
-  "w": 480,
-  "h": 640
- },
  "ecology-environmental-science/ecosystems-populations-2": {
   "src": "img/ecology-environmental-science/ecosystems-populations-2.webp",
   "alt": "Symbiosis",
@@ -4831,14 +4447,6 @@
   "w": 330,
   "h": 249
  },
- "ecology-environmental-science/extra-depth-ii-3": {
-  "src": "img/ecology-environmental-science/extra-depth-ii-3.webp",
-  "alt": "Exponential growth",
-  "credit": "Exponential.png: Lunkwill / derivative work: McSush · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Exponential.svg",
-  "w": 500,
-  "h": 416
- },
  "ecology-environmental-science/extra-depth-ii-4": {
   "src": "img/ecology-environmental-science/extra-depth-ii-4.webp",
   "alt": "Acid rain",
@@ -4870,14 +4478,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Contangobackwardation.png",
   "w": 330,
   "h": 244
- },
- "energy-commodities/markets-mechanics-2": {
-  "src": "img/energy-commodities/markets-mechanics-2.webp",
-  "alt": "Lithium",
-  "credit": "AdvancedTinkering · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Purified_lithium_in_an_ampoule_under_argon%2C_dark_background.png",
-  "w": 500,
-  "h": 281
  },
  "energy-commodities/deep-dive-oil-gas-power-1": {
   "src": "img/energy-commodities/deep-dive-oil-gas-power-1.webp",
@@ -5063,14 +4663,6 @@
   "w": 500,
   "h": 230
  },
- "english-mastery-advanced-vocabul/argument-persuasion-2": {
-  "src": "img/english-mastery-advanced-vocabul/argument-persuasion-2.webp",
-  "alt": "Fallacy",
-  "credit": "Cesare Maccari · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
-  "w": 500,
-  "h": 326
- },
  "english-mastery-advanced-vocabul/argument-persuasion-3": {
   "src": "img/english-mastery-advanced-vocabul/argument-persuasion-3.webp",
   "alt": "Pedantry",
@@ -5254,5 +4846,165 @@
   "link": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_Nice_IMG_1255.jpg",
   "w": 330,
   "h": 220
+ },
+ "adult-essentials-economy-news-li/taxes-budgets-and-debt-2": {
+  "src": "img/adult-essentials-economy-news-li/taxes-budgets-and-debt-2.webp",
+  "alt": "Capital gain",
+  "credit": "kschneider2991 · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Money-2180330_1920.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "africa-south-america/extra-depth-ii-3": {
+  "src": "img/africa-south-america/extra-depth-ii-3.webp",
+  "alt": "Resource",
+  "credit": "ShnapThat! · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Singapore_Ship_Docks_%28PSA%29_%286464681311%29.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "agriculture-forestry-fisheries/extra-depth-ii-4": {
+  "src": "img/agriculture-forestry-fisheries/extra-depth-ii-4.webp",
+  "alt": "Forestry",
+  "credit": "Heikki Valve (user 16valve) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:TJ_harvesteri.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "architecture-fashion-design/fashion-eras-2": {
+  "src": "img/architecture-fashion-design/fashion-eras-2.webp",
+  "alt": "Disco",
+  "credit": "John Vance · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Disco_TGI_Bar_by_John_Vance.jpg",
+  "w": 500,
+  "h": 331
+ },
+ "architecture-fashion-design/design-1": {
+  "src": "img/architecture-fashion-design/design-1.webp",
+  "alt": "Typography",
+  "credit": "GearedBull at English Wikimedia Commons · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Trajan_typeface_specimen.svg",
+  "w": 330,
+  "h": 390
+ },
+ "body-medicine-psychology/psychology-2": {
+  "src": "img/body-medicine-psychology/psychology-2.webp",
+  "alt": "Myers–Briggs Type Indicator",
+  "credit": "User:JakeBeech · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:MyersBriggsTypes.svg",
+  "w": 500,
+  "h": 283
+ },
+ "body-medicine-psychology/medicine-history-2": {
+  "src": "img/body-medicine-psychology/medicine-history-2.webp",
+  "alt": "Hand washing",
+  "credit": "Lars Klintwall Malmqvist (Larsklintwallmalmqvist) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:OCD_handwash.jpg",
+  "w": 500,
+  "h": 521
+ },
+ "canadian-civics-deep-dive/elections-2": {
+  "src": "img/canadian-civics-deep-dive/elections-2.webp",
+  "alt": "Crossing the floor",
+  "credit": "JJ Harrison (https://www.jjharrison.com.au/) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Australian_Senate_-_Parliament_of_Australia.jpg",
+  "w": 500,
+  "h": 312
+ },
+ "debate-rhetoric/debate-formats-and-terms-2": {
+  "src": "img/debate-rhetoric/debate-formats-and-terms-2.webp",
+  "alt": "Crossfire",
+  "credit": "No machine-readable author provided. Camaro96 assumed (based on copyright claims · CC BY-SA 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Crossfireguns.svg",
+  "w": 330,
+  "h": 194
+ },
+ "debate-rhetoric/logical-fallacies-1": {
+  "src": "img/debate-rhetoric/logical-fallacies-1.webp",
+  "alt": "Slippery slope",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Standard18950427int08-large.jpg",
+  "w": 470,
+  "h": 640
+ },
+ "debate-rhetoric/logical-fallacies-6": {
+  "src": "img/debate-rhetoric/logical-fallacies-6.webp",
+  "alt": "Nirvana fallacy",
+  "credit": "Alessandra Imbellone · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Buddha_in_parinirvana.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "debate-rhetoric/cognitive-biases-2": {
+  "src": "img/debate-rhetoric/cognitive-biases-2.webp",
+  "alt": "Fundamental attribution error",
+  "credit": "Belbury · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Fundamental_attribution_error.svg",
+  "w": 500,
+  "h": 513
+ },
+ "debate-rhetoric/rhetorical-devices-1": {
+  "src": "img/debate-rhetoric/rhetorical-devices-1.webp",
+  "alt": "Kairos",
+  "credit": "Agnostizi · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Kairos-Relief_von_Lysippos%2C_Kopie_in_Trogir.jpg",
+  "w": 489,
+  "h": 640
+ },
+ "debate-rhetoric/rhetorical-devices-3": {
+  "src": "img/debate-rhetoric/rhetorical-devices-3.webp",
+  "alt": "Alliteration",
+  "credit": "Vysotsky · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:GlasgowViaVeritasVita.jpg",
+  "w": 500,
+  "h": 446
+ },
+ "debate-rhetoric/rhetorical-devices-4": {
+  "src": "img/debate-rhetoric/rhetorical-devices-4.webp",
+  "alt": "Pun",
+  "credit": "A.T. Smith · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Jamaica_her_own_idea.png",
+  "w": 330,
+  "h": 468
+ },
+ "decision-theory-game-theory-risk/game-theory-1": {
+  "src": "img/decision-theory-game-theory-risk/game-theory-1.webp",
+  "alt": "Tit for tat",
+  "credit": "Tobias Wolter · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Handshake_%28Workshop_Cologne_%2706%29.jpeg",
+  "w": 330,
+  "h": 329
+ },
+ "decision-theory-game-theory-risk/deep-dive-more-strategy-1": {
+  "src": "img/decision-theory-game-theory-risk/deep-dive-more-strategy-1.webp",
+  "alt": "Winner's curse",
+  "credit": "Jennifer462 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Winner%27s_Curse.png",
+  "w": 500,
+  "h": 324
+ },
+ "ecology-environmental-science/deep-dive-more-ecology-2": {
+  "src": "img/ecology-environmental-science/deep-dive-more-ecology-2.webp",
+  "alt": "Carbon sink",
+  "credit": "RCraig09 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:1850-_Global_carbon_budget_-_Global_Carbon_Project_-_offset-stacked_bar_chart.svg",
+  "w": 500,
+  "h": 282
+ },
+ "english-mastery-advanced-vocabul/ideas-analysis-1": {
+  "src": "img/english-mastery-advanced-vocabul/ideas-analysis-1.webp",
+  "alt": "Ephemerality",
+  "credit": "Stephen Reynolds User:Tophonic · CC BY-SA 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:MawsonPlateau-04.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "english-mastery-advanced-vocabul/ideas-analysis-4": {
+  "src": "img/english-mastery-advanced-vocabul/ideas-analysis-4.webp",
+  "alt": "Extrapolation",
+  "credit": "Berland · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Extrapolation_example.svg",
+  "w": 500,
+  "h": 400
  }
 }

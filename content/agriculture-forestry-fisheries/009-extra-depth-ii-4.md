@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Supply management, Commodity prices and Forestry
 unit: extra-depth-ii
-visuals: cmap:Supply management ; Commodity prices ; Forestry ; Clearcutting ; Selective logging ; Old growth ; Boreal forest | map:Russia ; Canada | links
+visuals: photo:Forestry | map:Russia ; Canada | links
 builds_on: extra-depth-ii-3
 ---
 

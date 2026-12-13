@@ -2,7 +2,7 @@
 id: taxes-budgets-and-debt-2
 title: Capital gains, RRSP and TFSA
 unit: taxes-budgets-and-debt
-visuals: cmap:Capital gains ; RRSP ; TFSA ; Tax credit vs deduction ; Tariffs ; Subsidies ; Free trade agreement | map:Mexico ; Canada | links
+visuals: photo:Capital gain | map:Mexico ; Canada | links
 builds_on: taxes-budgets-and-debt-1
 ---
 

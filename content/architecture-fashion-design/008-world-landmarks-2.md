@@ -2,7 +2,7 @@
 id: world-landmarks-2
 title: Hagia Sophia, Machu Picchu and Chichén Itzá
 unit: world-landmarks
-visuals: photo:Hagia Sophia | links
+visuals: cmap:Hagia Sophia ; Machu Picchu ; Chichén Itzá ; Angkor Wat ; Taj Mahal ; Forbidden City ; Alhambra | links
 builds_on: world-landmarks-1
 ---
 

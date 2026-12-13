@@ -1,7 +1,7 @@
 {
  "id": "morality-ethics",
- "title": "Morality & Ethics",
- "promise": "How people have reasoned about right and wrong: the major ethical theories, famous thought experiments, live moral debates (with each side's strongest case) and the vocabulary of moral philosophy.",
+ "title": "Ethics & Moral Philosophy",
+ "promise": "How people have reasoned about right and wrong: the major ethical theories, famous thought experiments, live moral debates (with each side's strongest case) and the vocabulary of moral philosophy. Now includes Pre-Course: Philosophy & Ethics.",
  "accent": "#5b4a7a",
  "group": "Humanities",
  "order": 3125,
@@ -32,6 +32,26 @@
    "id": "frameworks-dilemmas",
    "title": "Frameworks & Dilemmas",
    "question": "What should you know about frameworks & dilemmas?"
+  },
+  {
+   "id": "tier-1-foundations",
+   "title": "Tier 1 · Foundations",
+   "question": "What should you know about tier 1 · foundations?"
+  },
+  {
+   "id": "tier-2-core-mechanics",
+   "title": "Tier 2 · Core Mechanics",
+   "question": "What should you know about tier 2 · core mechanics?"
+  },
+  {
+   "id": "extended-core",
+   "title": "Extended Core",
+   "question": "What should you know about extended core?"
+  },
+  {
+   "id": "tier-3-pre-exam-readines",
+   "title": "Tier 3 · Pre-Exam Readiness",
+   "question": "What should you know about tier 3 · pre-exam readiness?"
   }
  ]
 }

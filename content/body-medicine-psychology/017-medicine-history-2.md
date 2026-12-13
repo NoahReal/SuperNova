@@ -2,7 +2,7 @@
 id: medicine-history-2
 title: Anesthesia, Handwashing and Nursing reform
 unit: medicine-history
-visuals: cmap:Anesthesia ; Handwashing ; Nursing reform ; Germ theory ; Antiseptic surgery ; X-rays ; Aspirin | links
+visuals: photo:Hand washing | links
 builds_on: medicine-history-1
 ---
 

@@ -10,7 +10,7 @@ what it covers, and lessons that name countries also get a map.
 Hand-written courses (religions, history, philosophy) are never touched: only folders this
 script made (they hold a .imported marker) are rewritten.
 """
-import json, math, os, re, shutil, sys, unicodedata, random
+import glob, json, math, os, re, shutil, sys, unicodedata, random
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, 'content')
@@ -31,15 +31,44 @@ ACCENTS = {'Sports': '#2f6f4f', 'Geography': '#2f5d7c', 'History': '#7a4f2a', 'H
 MAX_LESSONS_PER_UNIT, MAX_Q = 15, 10
 # Starter courses folded into another Starter course: the target gains the source's units and lessons,
 # and the source stays only so old progress still opens (marked merged).
-COMBINE = {'logic-iq-training': 'logic-critical-thinking', 'human-anatomy-physiology': 'body-medicine-psychology',
-           'world-literature-classics': 'literature-mythology', 'canadian-civics-deep-dive': 'canadian-history-government-geog',
-           'political-ideologies-systems-of': 'politics-law-world-affairs', 'philosophy-great-thinkers': 'philosophy-religion',
-           'how-modern-tech-works': 'technology-ai', 'core-general-knowledge-250': 'general-knowledge',
-           'pre-course-micro-macroeconomics': 'pre-course-economics'}
-RETITLE = {'logic-critical-thinking': 'Logic, Reasoning & IQ', 'body-medicine-psychology': 'Body, Medicine & Anatomy',
-           'literature-mythology': 'Literature, Classics & Mythology', 'canadian-history-government-geog': 'Canada: History, Government & Civics',
-           'politics-law-world-affairs': 'Politics, Ideologies & World Affairs', 'philosophy-religion': 'Philosophy, Religion & Great Thinkers',
-           'technology-ai': 'Technology, AI & How Tech Works', 'pre-course-economics': 'Pre-Course: Economics (Micro & Macro)'}
+COMBINE = {
+    # overlapping Starter courses
+    'logic-iq-training': 'logic-critical-thinking', 'pre-course-logic-decision-theory': 'decision-theory-game-theory-risk',
+    'human-anatomy-physiology': 'body-medicine-psychology', 'pre-course-health-basics': 'nutrition-fitness-sleep-science',
+    'world-literature-classics': 'literature-mythology',
+    'canadian-civics-deep-dive': 'canadian-history-government-geog', 'canadian-prime-ministers': 'canadian-history-government-geog',
+    'political-ideologies-systems-of': 'politics-law-world-affairs', 'world-civics-snapshots': 'politics-law-world-affairs',
+    'philosophy-great-thinkers': 'philosophy-religion', 'church-history-ecumenical-counci': 'philosophy-religion',
+    'pre-course-philosophy-ethics': 'morality-ethics',
+    'how-modern-tech-works': 'technology-ai', 'neural-networks-deep-learning': 'technology-ai',
+    'software-cloud-cybersecurity': 'computer-science-fundamentals', 'pre-course-computer-science': 'computer-science-fundamentals',
+    'core-general-knowledge-250': 'general-knowledge',
+    'pre-course-economics': 'micro-macroeconomics', 'pre-course-micro-macroeconomics': 'micro-macroeconomics',
+    'pre-course-accounting': 'financial-accounting', 'pre-course-finance': 'corporate-finance-valuation',
+    'pre-course-statistics-probabilit': 'probability-statistics-decision', 'pre-course-calculus-linear-algeb': 'calculus-linear-algebra-concepts',
+    'pre-course-psychology': 'psychology-cognitive-science', 'pre-course-business-law': 'law-contracts',
+    'pre-course-chemistry': 'everyday-chemistry-physics', 'pre-course-physics': 'everyday-chemistry-physics',
+    'pre-course-biology': 'molecular-biology-genetics-immun', 'pre-course-earth-space-science': 'atmospheric-science-oceanography',
+    'pre-course-writing-rhetoric': 'debate-rhetoric',
+    'english-mastery-phrasal-verbs-id': 'english-mastery-advanced-vocabul', 'english-mastery-usage-collocatio': 'english-mastery-advanced-vocabul',
+    'english-mastery-speaking-registe': 'english-mastery-advanced-vocabul',
+    'art-history-music': 'arts-music-theatre', 'maritime-international-law': 'maritime-shipping-chokepoints',
+    'military-logistics-basing': 'military-history-strategy', 'great-inventions-discoveries-bio': 'history-of-economic-technologica',
+}
+RETITLE = {'asia-middle-east-oceania': 'Asia, the Middle East, North Africa & Oceania', 'africa-south-america': 'Africa & South America', 'logic-critical-thinking': 'Logic, Reasoning & IQ', 'decision-theory-game-theory-risk': 'Decision Theory, Game Theory & Logic',
+           'body-medicine-psychology': 'Body, Medicine & Anatomy', 'nutrition-fitness-sleep-science': 'Health, Nutrition, Fitness & Sleep',
+           'literature-mythology': 'Literature, Classics & Mythology', 'canadian-history-government-geog': 'Canada: History, Government & Prime Ministers',
+           'politics-law-world-affairs': 'Politics, Ideologies & World Affairs', 'philosophy-religion': 'Philosophy, Religion & Church History',
+           'morality-ethics': 'Ethics & Moral Philosophy', 'technology-ai': 'Technology, AI & Deep Learning',
+           'computer-science-fundamentals': 'Computer Science, Software & Security', 'micro-macroeconomics': 'Economics: Micro & Macro',
+           'financial-accounting': 'Accounting', 'corporate-finance-valuation': 'Finance & Valuation',
+           'probability-statistics-decision': 'Probability & Statistics', 'calculus-linear-algebra-concepts': 'Calculus & Linear Algebra',
+           'psychology-cognitive-science': 'Psychology & Cognitive Science', 'law-contracts': 'Business Law & Contracts',
+           'everyday-chemistry-physics': 'Chemistry & Physics', 'molecular-biology-genetics-immun': 'Biology, Genetics & Immunology',
+           'atmospheric-science-oceanography': 'Earth, Space, Climate & Oceans', 'debate-rhetoric': 'Writing, Debate & Rhetoric',
+           'english-mastery-advanced-vocabul': 'English Mastery', 'arts-music-theatre': 'Arts, Music, Theatre & Art History',
+           'maritime-shipping-chokepoints': 'Maritime Shipping & the Law of the Sea', 'military-history-strategy': 'Military History, Strategy & Logistics',
+           'history-of-economic-technologica': 'Inventions, Discoveries & Economic Shifts'}
 MERGED = {'history-essentials': 'history', 'history-essentials-ii': 'history', 'world-countries-capitals': 'world-geography'}
 # a real photo for each lesson, chosen by tools/imported_photos.py (Wikipedia article whose free lead image fits the lesson)
 PICK = json.load(open(os.path.join(os.path.dirname(__file__), 'imported_photo_pick.json'))) if os.path.exists(os.path.join(os.path.dirname(__file__), 'imported_photo_pick.json')) else {}
@@ -252,38 +281,147 @@ def main():
                    'timeline': False, 'imported': True, 'units': units, **({'merged': MERGED[cid]} if cid in MERGED else {})},
                   open(os.path.join(cdir, 'course.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         made += 1; lessons_total += n
-    combine()
+    combine(); extra_cities(); tidy_cities(); rewrites()
     print(f'made {made} courses, {lessons_total} lessons')
 
-def combine():
-    for src, dst in COMBINE.items():
-        sd, dd = os.path.join(CONTENT, src), os.path.join(CONTENT, dst)
-        if not (os.path.isdir(sd) and os.path.isdir(dd)): print('combine: missing', src, dst); continue
-        sc, dc = json.load(open(os.path.join(sd, 'course.json'))), json.load(open(os.path.join(dd, 'course.json')))
-        have = {u['id'] for u in dc['units']}
-        ren = {}
-        for u in sc['units']:
-            nu = u['id']
-            while nu in have: nu += 'x'
-            ren[u['id']] = nu; have.add(nu); t = u['title'] if u['title'] not in [x['title'] for x in dc['units']] else f"{u['title']} ({sc['title']})"; dc['units'].append({**u, 'id': nu, 'title': t})
-        files = sorted(f for f in os.listdir(dd) if f.endswith('.md')); n = len(files)
-        for f in sorted(f for f in os.listdir(sd) if f.endswith('.md')):
-            md = open(os.path.join(sd, f), encoding='utf-8').read()
-            head, body = md.split('\n---\n', 1)
-            def fix(m):
-                k, v = m.group(1), m.group(2)
-                if k == 'unit': return f'{k}: {ren.get(v, v)}'
-                return f'{k}: ' + ' , '.join(ren.get(x.strip().rsplit('-', 1)[0], x.strip().rsplit('-', 1)[0]) + '-' + x.strip().rsplit('-', 1)[1] for x in v.split(','))
-            head = re.sub(r'^(id|unit|pre): *(.+)$', fix, head, flags=re.M)
-            old_lid = re.search(r'^id: *(.+)$', md, re.M).group(1).strip()
-            lid = re.search(r'^id: *(.+)$', head, re.M).group(1).strip()
-            head += f'\nphoto_from: {src}/{old_lid}'
-            n += 1; open(os.path.join(dd, f'{n:03d}-{lid}.md'), 'w', encoding='utf-8').write(head + '\n---\n' + body)
-        dc['title'] = RETITLE.get(dst, dc['title'])
-        dc['promise'] = dc['promise'].rstrip('.') + '. Now includes ' + sc['title'] + '.'
-        json.dump(dc, open(os.path.join(dd, 'course.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        sc['merged'] = dst
+def move(src, dst, units=None, label=None):
+    """Copy units (all, or the listed ids) and their lessons from course src into dst."""
+    sd, dd = os.path.join(CONTENT, src), os.path.join(CONTENT, dst)
+    if not (os.path.isdir(sd) and os.path.isdir(dd)): print('combine: missing', src, dst); return None, None
+    sc, dc = json.load(open(os.path.join(sd, 'course.json'))), json.load(open(os.path.join(dd, 'course.json')))
+    have = {u['id'] for u in dc['units']}
+    ren = {}
+    for u in sc['units']:
+        if units is not None and u['id'] not in units: continue
+        nu = u['id']
+        while nu in have: nu += 'x'
+        ren[u['id']] = nu; have.add(nu)
+        t = label(u['title']) if label else u['title'] if u['title'] not in [x['title'] for x in dc['units']] else f"{u['title']} ({sc['title']})"
+        dc['units'].append({**u, 'id': nu, 'title': t})
+    n = len([f for f in os.listdir(dd) if f.endswith('.md')])
+    for f in sorted(f for f in os.listdir(sd) if f.endswith('.md')):
+        md = open(os.path.join(sd, f), encoding='utf-8').read()
+        head, body = md.split('\n---\n', 1)
+        uid = re.search(r'^unit: *(.+)$', head, re.M).group(1).strip()
+        if uid not in ren: continue
+        def fix(m):
+            k, v = m.group(1), m.group(2)
+            if k == 'unit': return f'{k}: {ren.get(v, v)}'
+            return f'{k}: ' + ' , '.join(ren.get(x.strip().rsplit('-', 1)[0], x.strip().rsplit('-', 1)[0]) + '-' + x.strip().rsplit('-', 1)[1] for x in v.split(','))
+        head = re.sub(r'^(id|unit|pre|builds_on): *(.+)$', fix, head, flags=re.M)
+        old_lid = re.search(r'^id: *(.+)$', md, re.M).group(1).strip()
+        lid = re.search(r'^id: *(.+)$', head, re.M).group(1).strip()
+        if 'photo_from:' not in head: head += f'\nphoto_from: {src}/{old_lid}'
+        n += 1; open(os.path.join(dd, f'{n:03d}-{lid}.md'), 'w', encoding='utf-8').write(head + '\n---\n' + body)
+        if units is not None: os.remove(os.path.join(sd, f))
+    if units is not None:
+        sc['units'] = [u for u in sc['units'] if u['id'] not in ren]
         json.dump(sc, open(os.path.join(sd, 'course.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    dc['title'] = RETITLE.get(dst, dc['title'])
+    json.dump(dc, open(os.path.join(dd, 'course.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return sc, dc
+
+# a course whose units belong in several other courses: unit id -> course id
+SPLIT = {'international-cities': {'north-america': 'north-america', 'south-america': 'africa-south-america', 'sub-saharan-africa': 'africa-south-america',
+                                  'europe': 'europe', 'middle-east-north-africa': 'asia-middle-east-oceania', 'south-asia': 'asia-middle-east-oceania',
+                                  'east-asia': 'asia-middle-east-oceania', 'southeast-asia': 'asia-middle-east-oceania',
+                                  'oceania-central-asia-the': 'asia-middle-east-oceania'}}
+SPLIT_KEEP = {'international-cities': ('Famous Monuments of the World', 'The landmarks every traveller should recognise: what each one is, where it stands and why it matters.')}
+
+
+# The world's biggest and most important cities that the old flashcards missed, so every continent course covers the top 100.
+EXTRA_CITIES = {
+ 'asia-middle-east-oceania': [
+  ('China', 'Tianjin, Shenyang, Dalian and Jinan', [
+   ('Tianjin', 'China', 'A giant port city next to Beijing on the Bohai Sea, with old foreign-concession streets', '39.1°N, 117.2°E', 'the Haihe River'),
+   ('Shenyang', 'China', 'The industrial capital of the northeast and the early Qing dynasty capital, with the Mukden Palace', '41.8°N, 123.4°E', 'the Mukden Palace'),
+   ('Dalian', 'China', 'A seaside port on the Liaodong Peninsula, known for shipbuilding and its beaches', '38.9°N, 121.6°E', 'Xinghai Square'),
+   ('Jinan', 'China', 'The capital of Shandong, called the City of Springs', '36.7°N, 117.0°E', 'Baotu Spring')]),
+  ('China', 'Dongguan and Foshan', [
+   ('Dongguan', 'China', 'A manufacturing hub of the Pearl River Delta, between Guangzhou and Shenzhen', '23.0°N, 113.7°E', 'the factories of the Pearl River Delta'),
+   ('Foshan', 'China', 'A Pearl River Delta city beside Guangzhou, famous for ceramics, lion dance and Wing Chun kung fu', '23.0°N, 113.1°E', 'the Ancestral Temple')]),
+  ('India', 'Ahmedabad, Surat and Pune', [
+   ('Ahmedabad', 'India', "Gujarat's largest city on the Sabarmati River, home of Gandhi's Sabarmati Ashram and India's first World Heritage City", '23.0°N, 72.6°E', 'the Sabarmati Ashram'),
+   ('Surat', 'India', 'A Gujarat port where most of the world\'s diamonds are cut and polished', '21.2°N, 72.8°E', 'its diamond and textile trade'),
+   ('Pune', 'India', 'A hill city near Mumbai, once the seat of the Maratha Peshwas and now an education and IT hub', '18.5°N, 73.9°E', 'Shaniwar Wada')])],
+ 'africa-south-america': [
+  ('Brazil', 'Belo Horizonte, Salvador and Fortaleza', [
+   ('Belo Horizonte', 'Brazil', 'The planned capital of Minas Gerais, founded in 1897, with Oscar Niemeyer\'s modernist Pampulha buildings', '19.9°S, 43.9°W', 'the Pampulha complex'),
+   ('Salvador', 'Brazil', "Brazil's first capital, on the Bay of All Saints, a centre of Afro-Brazilian culture", '13.0°S, 38.5°W', 'the Pelourinho old town'),
+   ('Fortaleza', 'Brazil', 'A large Atlantic beach city and the capital of Ceará in the northeast', '3.7°S, 38.5°W', 'Iracema Beach')])]}
+
+def extra_cities():
+    for cid, groups in EXTRA_CITIES.items():
+        d = os.path.join(CONTENT, cid); p = os.path.join(d, 'course.json'); c = json.load(open(p))
+        c['units'].append({'id': 'more-cities', 'title': 'Major cities: more of the biggest', 'question': 'Which big cities complete the top 100?'})
+        json.dump(c, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        n = len([f for f in os.listdir(d) if f.endswith('.md')])
+        pool = [x for _, _, cs in groups for x in cs]
+        for k, (country, title, cs) in enumerate(groups):
+            lid = f'more-cities-{k + 1}'; names = [x[0] for x in cs]
+            topics = ', '.join(names[:-1]) + ' and ' + names[-1]
+            qs = []
+            for i, (nm, co, what, ll, anchor) in enumerate(cs):
+                oth = [x for x in pool if x[0] != nm]
+                ch = [oth[(i + 1) % len(oth)], oth[(i + 3) % len(oth)]]
+                qs.append(f"Type: recall\nQ: Where is {nm}, and what is it best known for?\nA: {co}. {what}.\nChoices: {ch[0][1]}. {ch[0][2]}. ; {ch[1][1]}. {ch[1][2]}.\nWhy: {nm} is at about {ll}. Anchor it to {co} first, then to {anchor}.")
+                qs.append(f"Type: short\nQ: Which city is known for this: {what[0].lower() + what[1:]}?\nA: {nm}, {co}.\nAlso: {nm}\nChoices: {ch[0][0]}, {ch[0][1]}. ; {ch[1][0]}, {ch[1][1]}.\nWhy: {nm} is at about {ll}.")
+            qs.append(f"Type: explain\nQ: In two to four sentences of your own, explain what makes {topics} important.\nModel: " + ' '.join(f'{x[0]}, in {x[1]}: {x[2][0].lower() + x[2][1:]}.' for x in cs[:3]))
+            md = f"""---
+id: {lid}
+title: {title}
+unit: more-cities
+visuals: cmap:{' ; '.join(names)} | map:{country} | links
+---
+
+## Why it matters
+
+In this lesson: {topics}.
+
+These are among the world's largest cities by population, or among the most important to their country's economy and history. Knowing where they are makes news, trade and travel easier to follow.
+
+## The basic idea
+
+""" + '\n\n'.join(f'{nm} ({co}): {what}.' for nm, co, what, _, _ in cs) + """
+
+## How it works
+
+""" + '\n\n'.join(f'{nm}: about {ll}. Anchor it to {co} first, then to {anchor}.' for nm, co, _, ll, anchor in cs) + "\n\n## Questions\n\n" + '\n\n'.join(qs) + '\n'
+            n += 1; open(os.path.join(d, f'{n:03d}-{lid}.md'), 'w', encoding='utf-8').write(md)
+
+def tidy_cities():
+    for f in glob.glob(os.path.join(CONTENT, '*', '*.md')):
+        t = open(f, encoding='utf-8').read()
+        u = t.replace(' Each card shows a drawn scene and a map with the city marked. Add your own photos in Subjects > Add logos & photos, named after the city.', '')
+        if u != t: open(f, 'w', encoding='utf-8').write(u)
+
+def rewrites():
+    """Hand-written lessons in tools/rewrites/<course>/<lesson id>.md replace the converted text of that lesson,
+    keeping its id, unit and pictures."""
+    base = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'rewrites')
+    for f in glob.glob(os.path.join(base, '*', '*.md')):
+        cid, lid = os.path.basename(os.path.dirname(f)), os.path.basename(f)[:-3]
+        hits = glob.glob(os.path.join(CONTENT, cid, f'*-{lid}.md'))
+        if not hits: print('rewrite: no lesson', cid, lid); continue
+        new = open(f, encoding='utf-8').read(); nh, nb = new.split('\n---\n', 1)
+        old = open(hits[0], encoding='utf-8').read(); oh, ob = old.split('\n---\n', 1)
+        t = re.search(r'^title: *(.+)$', nh, re.M)
+        if t: oh = re.sub(r'^title: *.+$', 'title: ' + t.group(1).replace('\\', ''), oh, flags=re.M)
+        open(hits[0], 'w', encoding='utf-8').write(oh + '\n---\n' + nb)
+
+def combine():
+    for src, m in SPLIT.items():
+        for dst in sorted(set(m.values())):
+            move(src, dst, [u for u, d in m.items() if d == dst], label=lambda t: f'Major cities: {t}')
+        p = os.path.join(CONTENT, src, 'course.json'); sc = json.load(open(p))
+        sc['title'], sc['promise'] = SPLIT_KEEP[src]; json.dump(sc, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    for src, dst in COMBINE.items():
+        sc, dc = move(src, dst)
+        if not sc: continue
+        dc['promise'] = dc['promise'].rstrip('.') + ('. Now includes ' if 'Now includes' not in dc['promise'] else ' and ') + sc['title'] + '.'
+        json.dump(dc, open(os.path.join(CONTENT, dst, 'course.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        sc['merged'] = dst
+        json.dump(sc, open(os.path.join(CONTENT, src, 'course.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 if __name__ == '__main__':
     main()

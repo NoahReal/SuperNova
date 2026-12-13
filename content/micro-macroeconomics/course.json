@@ -1,7 +1,7 @@
 {
  "id": "micro-macroeconomics",
- "title": "Micro & Macroeconomics",
- "promise": "The core toolkit of economics: how prices form, how firms behave, why markets fail, and how whole economies grow, cycle and are managed.",
+ "title": "Economics: Micro & Macro",
+ "promise": "The core toolkit of economics: how prices form, how firms behave, why markets fail, and how whole economies grow, cycle and are managed. Now includes Pre-Course: Economics and Pre-Course: Micro & Macroeconomics.",
  "accent": "#6b5a2a",
  "group": "Society",
  "order": 7207,
@@ -22,6 +22,51 @@
    "id": "apply-it",
    "title": "Apply it",
    "question": "What should you know about apply it?"
+  },
+  {
+   "id": "tier-1-foundations",
+   "title": "Tier 1 · Foundations",
+   "question": "What should you know about tier 1 · foundations?"
+  },
+  {
+   "id": "tier-2-core-mechanics",
+   "title": "Tier 2 · Core Mechanics",
+   "question": "What should you know about tier 2 · core mechanics?"
+  },
+  {
+   "id": "extended-core",
+   "title": "Extended Core",
+   "question": "What should you know about extended core?"
+  },
+  {
+   "id": "tier-3-pre-exam-readines",
+   "title": "Tier 3 · Pre-Exam Readiness",
+   "question": "What should you know about tier 3 · pre-exam readiness?"
+  },
+  {
+   "id": "extra-practice",
+   "title": "Extra Practice",
+   "question": "What should you know about extra practice?"
+  },
+  {
+   "id": "tier-1-foundationsx",
+   "title": "Tier 1 · Foundations (Pre-Course: Micro & Macroeconomics)",
+   "question": "What should you know about tier 1 · foundations?"
+  },
+  {
+   "id": "tier-2-core-mechanicsx",
+   "title": "Tier 2 · Core Mechanics (Pre-Course: Micro & Macroeconomics)",
+   "question": "What should you know about tier 2 · core mechanics?"
+  },
+  {
+   "id": "extended-corex",
+   "title": "Extended Core (Pre-Course: Micro & Macroeconomics)",
+   "question": "What should you know about extended core?"
+  },
+  {
+   "id": "tier-3-pre-exam-readinesx",
+   "title": "Tier 3 · Pre-Exam Readiness (Pre-Course: Micro & Macroeconomics)",
+   "question": "What should you know about tier 3 · pre-exam readiness?"
   }
  ]
 }

@@ -2,7 +2,7 @@
 id: deep-dive-more-strategy-1
 title: Repeated games, Mixed strategies and Commitment
 unit: deep-dive-more-strategy
-visuals: cmap:Repeated games ; Mixed strategies ; Commitment ; Auctions ; Winner's curse ; Expected utility ; Risk vs uncertainty | links
+visuals: photo:Winner's curse | links
 ---
 
 ## Why it matters

@@ -1,7 +1,7 @@
 {
  "id": "canadian-history-government-geog",
- "title": "Canada: History, Government & Civics",
- "promise": "How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today. Now includes Canadian Civics Deep Dive.",
+ "title": "Canada: History, Government & Prime Ministers",
+ "promise": "How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today. Now includes Canadian Civics Deep Dive and Canadian Prime Ministers.",
  "accent": "#7a4f2a",
  "group": "History",
  "order": 2194,
@@ -62,6 +62,31 @@
    "id": "federal-money-and-govern",
    "title": "Federal Money and Government",
    "question": "What should you know about federal money and government?"
+  },
+  {
+   "id": "order-and-years",
+   "title": "Order and Years",
+   "question": "What should you know about order and years?"
+  },
+  {
+   "id": "parties",
+   "title": "Parties",
+   "question": "What should you know about parties?"
+  },
+  {
+   "id": "electionsx",
+   "title": "Elections (Canadian Prime Ministers)",
+   "question": "What should you know about elections?"
+  },
+  {
+   "id": "notable-achievements",
+   "title": "Notable Achievements",
+   "question": "What should you know about notable achievements?"
+  },
+  {
+   "id": "eras-and-patterns",
+   "title": "Eras and Patterns",
+   "question": "What should you know about eras and patterns?"
   }
  ]
 }

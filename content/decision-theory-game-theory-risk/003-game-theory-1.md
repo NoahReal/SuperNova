@@ -2,7 +2,7 @@
 id: game-theory-1
 title: Prisoner's dilemma, Nash equilibrium and Dominant strategy
 unit: game-theory
-visuals: cmap:Prisoner's dilemma ; Nash equilibrium ; Dominant strategy ; Zero-sum game ; Tit for tat ; Chicken game | links
+visuals: photo:Tit for tat | links
 ---
 
 ## Why it matters

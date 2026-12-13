@@ -2,7 +2,7 @@
 id: companies-brands-2
 title: Louis Vuitton (LVMH), Hermès and Toyota
 unit: companies-brands
-visuals: photo:Louis Vuitton | links
+visuals: cmap:Louis Vuitton (LVMH) ; Hermès ; Toyota ; Volkswagen ; Ford ; General Motors ; Boeing and Airbus ; Berkshire Hathaway | links
 builds_on: companies-brands-1
 ---
 

@@ -1,7 +1,7 @@
 {
  "id": "pre-course-economics",
- "title": "Pre-Course: Economics (Micro & Macro)",
- "promise": "Core economic thinking and the mistakes students make early on. Now includes Pre-Course: Micro & Macroeconomics.",
+ "title": "Pre-Course: Economics",
+ "promise": "Core economic thinking and the mistakes students make early on.",
  "accent": "#5a5f2a",
  "group": "Pre-Course Foundations",
  "order": 12157,
@@ -32,26 +32,7 @@
    "id": "extra-practice",
    "title": "Extra Practice",
    "question": "What should you know about extra practice?"
-  },
-  {
-   "id": "tier-1-foundationsx",
-   "title": "Tier 1 · Foundations (Pre-Course: Micro & Macroeconomics)",
-   "question": "What should you know about tier 1 · foundations?"
-  },
-  {
-   "id": "tier-2-core-mechanicsx",
-   "title": "Tier 2 · Core Mechanics (Pre-Course: Micro & Macroeconomics)",
-   "question": "What should you know about tier 2 · core mechanics?"
-  },
-  {
-   "id": "extended-corex",
-   "title": "Extended Core (Pre-Course: Micro & Macroeconomics)",
-   "question": "What should you know about extended core?"
-  },
-  {
-   "id": "tier-3-pre-exam-readinesx",
-   "title": "Tier 3 · Pre-Exam Readiness (Pre-Course: Micro & Macroeconomics)",
-   "question": "What should you know about tier 3 · pre-exam readiness?"
   }
- ]
+ ],
+ "merged": "micro-macroeconomics"
 }

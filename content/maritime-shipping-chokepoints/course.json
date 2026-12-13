@@ -1,7 +1,7 @@
 {
  "id": "maritime-shipping-chokepoints",
- "title": "Maritime Shipping & Chokepoints",
- "promise": "About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.",
+ "title": "Maritime Shipping & the Law of the Sea",
+ "promise": "About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through. Now includes Maritime & International Law.",
  "accent": "#2f4f6f",
  "group": "Logistics & Infrastructure",
  "order": 13128,
@@ -37,6 +37,31 @@
    "id": "extra-depth-iii",
    "title": "Extra Depth III",
    "question": "What should you know about extra depth iii?"
+  },
+  {
+   "id": "law-of-the-sea",
+   "title": "Law of the Sea",
+   "question": "What should you know about law of the sea?"
+  },
+  {
+   "id": "treaties-courts",
+   "title": "Treaties & Courts",
+   "question": "What should you know about treaties & courts?"
+  },
+  {
+   "id": "seas-treaties",
+   "title": "Seas & Treaties",
+   "question": "What should you know about seas & treaties?"
+  },
+  {
+   "id": "deep-dive-seas-treaties",
+   "title": "Deep Dive: Seas, Treaties & Courts",
+   "question": "What should you know about deep dive: seas, treaties & courts?"
+  },
+  {
+   "id": "extra-depth-iix",
+   "title": "Extra Depth II (Maritime & International Law)",
+   "question": "What should you know about extra depth ii?"
   }
  ]
 }

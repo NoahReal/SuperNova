@@ -1,7 +1,7 @@
 {
  "id": "history-of-economic-technologica",
- "title": "History of Economic & Technological Shifts",
- "promise": "How a few inventions and institutions rewired the economy, and what each cost.",
+ "title": "Inventions, Discoveries & Economic Shifts",
+ "promise": "How a few inventions and institutions rewired the economy, and what each cost. Now includes Great Inventions, Discoveries & Biographies.",
  "accent": "#5f4f6f",
  "group": "Everyday Systems",
  "order": 16143,
@@ -36,6 +36,26 @@
   {
    "id": "extra-depth",
    "title": "Extra Depth",
+   "question": "What should you know about extra depth?"
+  },
+  {
+   "id": "inventions-discoveries",
+   "title": "Inventions & Discoveries",
+   "question": "What should you know about inventions & discoveries?"
+  },
+  {
+   "id": "biographies",
+   "title": "Biographies",
+   "question": "What should you know about biographies?"
+  },
+  {
+   "id": "deep-dive-more-innovator",
+   "title": "Deep Dive: More Innovators",
+   "question": "What should you know about deep dive: more innovators?"
+  },
+  {
+   "id": "extra-depthx",
+   "title": "Extra Depth (Great Inventions, Discoveries & Biographies)",
    "question": "What should you know about extra depth?"
   }
  ]

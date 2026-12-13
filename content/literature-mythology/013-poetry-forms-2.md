@@ -2,7 +2,7 @@
 id: poetry-forms-2
 title: Alliteration, Personification and Irony
 unit: poetry-forms
-visuals: photo:Alliteration | links
+visuals: cmap:Alliteration ; Personification ; Irony ; Foreshadowing ; Allegory ; Protagonist / antagonist ; Tragic flaw (hamartia) | links
 builds_on: poetry-forms-1
 ---
 
