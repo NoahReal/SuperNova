@@ -66,27 +66,38 @@ async def main():
         cid, lid = (await pg.evaluate("location.hash")).split('/')[2:4]
         course = json.loads(await pg.evaluate(f"fetch('data/{cid}.json').then(r=>r.text())"))
         L = next(l for l in course['lessons'] if l['id'] == lid)
-        await pg.click('text=Start the check'); await pg.wait_for_timeout(100)
+        check(await pg.locator('.qfacts').count() == 1, 'the lesson quiz explains what it covers before you start')
+        await pg.click('text=Start the quiz'); await pg.wait_for_timeout(100)
+        byq = {q['q']: q for q in L['questions']}
         async def answer(q, right=True):
             if q['type'] == 'order':
                 for it in q['items']: await pg.click(f".order button:has-text({json.dumps(it)})")
             elif not right:
-                await pg.click("text=I don't know")
+                await pg.click("#check >> text=I don't know")
             else:
                 text = q.get('model') or q.get('a')
                 if q['type'] == 'explain': text = text + ' This is my explanation in my own words.'
                 await pg.fill('.qbox input, .qbox textarea', text); await pg.click('.qbox >> text=Check')
             await pg.wait_for_timeout(80)
+            if await pg.locator('.rubric').count():
+                for box in await pg.locator('.rubric input').all(): await box.check()
+                await pg.click('text=Done marking')
             if await pg.locator('.fb >> text=Did your answer').count(): await pg.click('.fb >> text=Yes')
             await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(80)
-        qs = L['questions']; ei = next(i for i, q in enumerate(qs) if q['type'] == 'explain')
-        order = [ei] + [i for i in range(len(qs)) if i != ei]
-        for n, i in enumerate(order): await answer(qs[i], right=(n != 1))
-        check(await pg.locator('.retry').count() == 1, 'a missed question asks you to re-read and try again')
-        await pg.click('.retry button'); await pg.wait_for_timeout(80)
-        await answer(qs[order[1]])
+        async def run_quiz(wrong):
+            n = 0
+            while await pg.locator('#check .qbox').count():
+                text = await pg.inner_text('#check .qbox p.q'); q = byq.get(text)
+                if q is None:  # a question from an earlier lesson: just skip it
+                    await pg.click("#check >> text=I don't know"); await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(80); continue
+                await answer(q, right=not (q['type'] not in ('explain', 'order') and n < wrong)); n += q['type'] not in ('explain', 'order')
+        await run_quiz(wrong=2)
+        check(await pg.locator('.result.bad').count() == 1 and await pg.locator('ol.missed li').count() >= 2, 'a failed quiz shows a score, results by section and what to fix')
+        await pg.click('text=Retake the'); await pg.wait_for_timeout(80)
+        await run_quiz(wrong=0)
+        check(await pg.locator('.result.ok').count() == 1 and await pg.locator('.ring').count() == 1, 'retaking only the missed questions can pass the lesson')
         st = json.loads(await pg.evaluate("localStorage.getItem('supernova-v2')"))
-        check(f'{cid}/{lid}' in st['lessons'] and len([k for k in st['q'] if k.startswith(f'{cid}/{lid}/')]) == len(qs), 'passing a lesson schedules all its questions for review')
+        check(f'{cid}/{lid}' in st['lessons'] and len([k for k in st['q'] if k.startswith(f'{cid}/{lid}/')]) == len(L['questions']), 'passing a lesson schedules all its questions for review')
 
         # 4. reviews come only from the course you are in
         await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));for(const k in s.q)s.q[k].due=Date.now()-1000;s.sess=null;s.day=null;localStorage.setItem('supernova-v2',JSON.stringify(s))")
@@ -218,7 +229,7 @@ async def main():
         await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=['world-geography'];localStorage.setItem('supernova-v2',JSON.stringify(s))")
         await pg.goto(base + '#/c/world-geography/north-america'); await pg.reload(); await pg.wait_for_timeout(600)
         check(await pg.locator('.flist img[data-flag]').count() == 3 and await pg.locator('.wmap').count() == 1, 'geography lessons show real flags and a map')
-        await pg.click('text=Start the check'); await pg.wait_for_timeout(400); seen = 0
+        await pg.click('text=Start the quiz'); await pg.wait_for_timeout(400); seen = 0
         for _ in range(6):
             seen += await pg.locator('.qflag, .wmap.quiz').count()
             if seen: break

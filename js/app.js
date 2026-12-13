@@ -495,7 +495,7 @@ async function lessonView(cid, lid) {
     ? `<dl class="flist">${s.p.map(p => { const m = p.match(FACT); return m ? `<div class="fact">${flagOf[m[1]] ? `<img data-flag="${esc(flagOf[m[1]])}" alt="Flag of ${esc(m[1])}" width="60" height="45">` : ''}<dt>${esc(m[1])}</dt><dd>${esc(m[2])}</dd></div>` : `<div class="fact"><dd>${esc(p)}</dd></div>`; }).join('')}</dl>`
     : s.p.map(p => p.startsWith('```') ? `<pre class="code"><code>${esc(p.replace(/^```[a-z]*\n?/, '').replace(/\n?```$/, ''))}</code></pre>` : `<p>${esc(p).replace(/`([^`]+)`/g, '<code>$1</code>')}</p>`).join('');
   const flagsInFacts = l.sections.some(s => s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; }));
-  const sec = (s, i) => `<section class="lsec"><h2>${esc(s.h)}</h2>${body(s)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
+  const sec = (s, i) => `<section class="lsec" id="sec-${i}"><h2>${esc(s.h)}</h2>${body(s)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
   const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? vis('photo').map(photo).join('') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
@@ -515,39 +515,100 @@ SN.reex = async (i, btn) => {
   try { const t = await reexplain(L.l, L.l.sections[i]); box.innerHTML = t ? `<p>${esc(t)}</p>` : `<p class="muted">Add an Anthropic API key in Settings to use the tutor (it works without one inside Claude).</p>`; } catch (e) { box.textContent = e.message; }
 };
 
-// Check flow: explain it back first, then each question, then result. Wrong answers are retried after re-reading.
+// ---------- Lesson quiz ----------
+// A real assessment: the lesson's questions in a mixed order, one or two from earlier lessons, an explain-it-back
+// question graded against key points, a confidence rating, then a score with a breakdown and targeted review.
+const PASS = 0.8;
+// which part of the lesson a question tests: the section sharing the most words with its answer and explanation
+function secOf(lesson, q) {
+  if ((q.from || {}).section) return q.from.section;
+  if (q.type === 'explain') return 'Explaining it';
+  const words = new Set(`${q.a || ''} ${(q.items || []).join(' ')} ${q.why || ''}`.toLowerCase().match(/[a-z0-9]{4,}/g) || []);
+  let best = null, top = 0;
+  lesson.sections.forEach(s => { const t = s.p.join(' ').toLowerCase(); let n = 0; words.forEach(w => { if (t.includes(w)) n++; }); if (n > top) { top = n; best = s.h; } });
+  return best || 'The lesson';
+}
+function quizItems() {
+  const qs = L.l.questions, own = qs.map((q, i) => ({ q, i, lesson: L.l, key: `${L.cid}/${L.lid}/${i}`, section: secOf(L.l, q) }));
+  const ex = own.filter(x => x.q.type === 'explain'), rest = shuffle(own.filter(x => x.q.type !== 'explain'));
+  // retrieval from earlier lessons in the course: keeps older material alive
+  const earlier = L.c.lessons.filter(x => x.id !== L.lid && passed(L.cid, x.id));
+  const extra = shuffle(earlier.flatMap(x => x.questions.map((q, i) => ({ q, i, lesson: x, key: `${L.cid}/${x.id}/${i}`, extra: true, section: 'From ' + x.title })).filter(y => !['explain', 'gen'].includes(y.q.type)))).slice(0, earlier.length >= 5 ? 2 : earlier.length ? 1 : 0);
+  return [...rest.slice(0, Math.ceil(rest.length / 2)), ...extra.slice(0, 1), ...rest.slice(Math.ceil(rest.length / 2)), ...extra.slice(1), ...ex];
+}
+function quizBrief() {
+  const items = quizItems(), own = items.filter(x => !x.extra), secs = [...new Set(own.map(x => x.section).filter(s => s !== 'Explaining it' && s !== 'The lesson'))];
+  const mins = Math.max(2, Math.round(own.length * 0.6 + 1.5));
+  return `<div class="quizbrief"><p class="eyebrow">Lesson quiz</p><h2>Show what you know</h2>
+  <dl class="qfacts"><div><dt>${own.length}</dt><dd>questions</dd></div><div><dt>${mins} min</dt><dd>about</dd></div><div><dt>${Math.round(PASS * 100)}%</dt><dd>to pass</dd></div></dl>
+  <p class="muted">Mixed question types, from memory first${items.some(x => x.extra) ? ', plus a question from an earlier lesson to keep it fresh' : ''}. You finish by explaining the idea in your own words, marked against its key points. Rate how sure you are as you go: confident mistakes are the ones worth fixing first.${secs.length ? ` Covers ${secs.map(s => esc(s.toLowerCase())).join(', ')}.` : ''}</p>
+  <button class="btn big" onclick="SN.begin()">Start the quiz</button></div>`;
+}
 function renderCheck() {
   const el = document.getElementById('check'); if (!el) return;
-  const qs = L.l.questions, ei = qs.findIndex(q => q.type === 'explain');
-  if (L.step === 'read') { el.innerHTML = `<h2>Check your understanding</h2><p class="muted">First explain the idea in your own words, then answer ${qs.length - 1} questions from memory. You pass when every answer is right; anything you miss, you re-read and try again.</p><button class="btn big" onclick="SN.begin()">Start the check</button>`; return; }
+  if (L.step === 'read') { el.innerHTML = quizBrief(); return; }
   if (L.step === 'q') {
-    const i = L.order[L.pos], q = qs[i];
-    el.innerHTML = `<p class="muted">${L.retry ? 'Second try' : 'Question'} ${L.pos + 1} of ${L.order.length}</p>` + qView(q, L.cur, 'L');
+    const it = L.items[L.order[L.pos]], n = L.order.length;
+    el.innerHTML = `<div class="qprog"><span>${L.retry ? 'Retake' : 'Question'} ${L.pos + 1} of ${n}${it.extra ? ' · <b>from an earlier lesson</b>' : ''}</span><span class="bar"><span style="width:${Math.round(L.pos / n * 100)}%"></span></span></div>` + qView(it.q, L.cur, 'L');
     focusInput(); return;
   }
-  if (L.step === 'result') {
-    const wrong = L.order.filter(i => !L.ok[i]);
-    if (!wrong.length) {
-      const key = lessonKey(L.cid, L.lid), first = !passed(L.cid, L.lid);
-      S.lessons[key] = { ...(S.lessons[key] || {}), passed: (S.lessons[key] || {}).passed || Date.now(), tries: ((S.lessons[key] || {}).tries || 0) + 1 };
-      if (first) qs.forEach((q, i) => { S.q[`${L.cid}/${L.lid}/${i}`] = schedule(null, L.firstTry[i] ? 3 : 1); });
+  if (L.step === 'result') return renderResult(el);
+}
+function quizScore() {
+  const own = L.items.map((x, k) => [x, k]).filter(([x]) => !x.extra);
+  const credit = own.reduce((s, [, k]) => s + (L.best[k] || 0), 0);
+  return { pct: own.length ? credit / own.length : 1, own };
+}
+function renderResult(el) {
+  const { pct, own } = quizScore(), passedNow = pct >= PASS - 1e-9, firstAll = own.every(([, k]) => L.first[k] === 1);
+  const secs = {}; own.forEach(([x, k]) => { const s = secs[x.section] = secs[x.section] || { n: 0, got: 0 }; s.n++; s.got += L.best[k] || 0; });
+  const missed = L.items.map((x, k) => [x, k]).filter(([, k]) => (L.best[k] || 0) < 1);
+  const confWrong = L.items.filter((x, k) => L.conf[k] === 'sure' && !(L.first[k] > 0));
+  const secs2 = Object.entries(secs), secIdx = name => L.l.sections.findIndex(s => s.h === name);
+  const t = Math.round((Date.now() - L.t0) / 1000), tm = t < 60 ? `${t} s` : `${Math.floor(t / 60)} min ${t % 60} s`;
+  let actions = '';
+  if (passedNow) {
+    const key = lessonKey(L.cid, L.lid), first = !passed(L.cid, L.lid);
+    if (!L.saved) {
+      L.saved = true;
+      S.lessons[key] = { ...(S.lessons[key] || {}), passed: (S.lessons[key] || {}).passed || Date.now(), tries: ((S.lessons[key] || {}).tries || 0) + 1, best: Math.max(Math.round(pct * 100), (S.lessons[key] || {}).best || 0), mastered: (S.lessons[key] || {}).mastered || firstAll };
+      // first-try results set the review schedule: confident mistakes come back soonest
+      if (first) L.items.forEach((x, k) => { if (!x.extra) S.q[x.key] = schedule(null, L.first[k] === 1 ? (L.conf[k] === 'sure' ? 4 : 3) : L.first[k] > 0 ? 2 : 1); });
       if (first) { logToday('lessons'); addXP(50, 'Lesson passed'); }
+      if (firstAll) addXP(25, 'Mastered');
       const inSess = S.sess && S.sess.date === today() && S.sess.cid === L.cid; if (inSess && first) S.sess.newDone = true;
       const inDay = S.day && S.day.date === today() && S.day.step === 'learn'; if (inDay && first) S.day.newDone = (S.day.newDone || 0) + 1;
-      save(); checkAchievements();
-      const nx = courseStats(L.c).next;
-      el.innerHTML = `<div class="pass"><h2>Lesson passed</h2><p>${Object.values(L.firstTry).filter(Boolean).length} of ${qs.length} right the first time. These questions will come back in your reviews over the next days and weeks, which is what makes them stick.</p>
-      <div class="actions">${inDay && first ? `<a class="btn big" href="#/day">Continue today’s session</a>` : inSess && first ? `<a class="btn" href="#/">Finish today’s session</a>` : nx ? `<a class="btn" href="#/c/${L.cid}/${nx.id}">Next lesson: ${esc(nx.title)}</a>` : ''}<a class="btn ghost" href="#/c/${L.cid}">Back to the course</a></div></div>`;
-      return;
+      L.ctx = { first, inSess, inDay }; save(); checkAchievements();
     }
-    const srcs = [...new Set(wrong.map(i => (qs[i].from || {}).section).filter(Boolean))];
-    el.innerHTML = `<div class="retry"><h2>Almost: ${wrong.length} to try again</h2><p>Re-read ${srcs.length ? srcs.map(s => `<b>${esc(s)}</b>`).join(' and ') : 'the lesson above'}, then answer ${wrong.length > 1 ? 'those questions' : 'that question'} again.</p><button class="btn" onclick="SN.retry()">Try ${wrong.length > 1 ? 'them' : 'it'} again</button></div>`;
-  }
+    const nx = courseStats(L.c).next, cx = L.ctx;
+    actions = `${cx.inDay && cx.first ? `<a class="btn big" href="#/day">Continue today’s session</a>` : cx.inSess && cx.first ? `<a class="btn" href="#/">Finish today’s session</a>` : nx ? `<a class="btn" href="#/c/${L.cid}/${nx.id}">Next lesson: ${esc(nx.title)}</a>` : ''}${missed.length ? `<button class="btn ghost" onclick="SN.retry()">Practise the ${missed.length} I missed</button>` : ''}<a class="btn ghost" href="#/c/${L.cid}">Back to the course</a>`;
+  } else actions = `<button class="btn" onclick="SN.retry()">Retake the ${missed.length} I missed</button><button class="btn ghost" onclick="SN.begin()">Start over</button>`;
+  const band = firstAll ? 'Mastered' : passedNow ? 'Passed' : 'Not yet';
+  el.innerHTML = `<div class="result ${passedNow ? 'ok' : 'bad'}">
+    <div class="scorehead"><div class="ring" style="--p:${Math.round(pct * 100)}"><span>${Math.round(pct * 100)}%</span></div>
+      <div><p class="eyebrow">Lesson quiz</p><h2>${band}</h2><p class="muted">${own.filter(([, k]) => L.first[k] === 1).length} of ${own.length} right first time · ${tm}${passedNow ? '' : ` · ${Math.round(PASS * 100)}% passes`}</p></div></div>
+    <h3>By section</h3><div class="rows bysec">${secs2.map(([name, s]) => { const i = secIdx(name); return `<div class="row"><span>${i >= 0 ? `<a href="javascript:void 0" onclick="document.getElementById('sec-${i}').scrollIntoView({behavior:'smooth'})">${esc(name)}</a>` : esc(name)}</span><span class="bar"><span style="width:${Math.round(s.got / s.n * 100)}%"></span></span><span class="muted">${Math.round(s.got / s.n * 100)}%</span></div>`; }).join('')}</div>
+    ${confWrong.length ? `<p class="callout"><b>${confWrong.length === 1 ? 'One confident mistake' : `${confWrong.length} confident mistakes`}.</b> You were sure, but the answer was different. These are misconceptions, the most useful thing to fix, so they come back in your reviews soonest.</p>` : ''}
+    ${missed.length ? `<h3>${passedNow ? 'Worth another look' : 'What to fix'}</h3><ol class="missed">${missed.map(([x, k]) => { const i = secIdx(x.section); if (x.q.type === 'explain') return `<li><p>${esc(x.q.q)}</p><p class="muted">Key points a full answer covers:</p><ul class="kp">${keyPoints(x.q.model).map(p => `<li>${esc(p)}</li>`).join('')}</ul></li>`;
+      const ans = x.q.type === 'order' ? x.q.items.join(' → ') : x.q.a; return `<li><p>${esc(x.q.q)}</p><p class="muted">${L.typed[k] ? `You said: ${esc(L.typed[k])} · ` : ''}Answer: <b>${esc(ans)}</b>${(L.best[k] || 0) > 0 ? ` · half credit` : ''}</p>${i >= 0 ? `<button class="linkbtn" onclick="document.getElementById('sec-${i}').scrollIntoView({behavior:'smooth'})">Re-read ${esc(x.section)}</button>` : ''}</li>`; }).join('')}</ol>` : `<p>Every answer right first time. These questions will still come back in your reviews over the next weeks: that's what makes them stick.</p>`}
+    <div class="actions">${actions}</div></div>`;
 }
-SN.begin = () => { const qs = L.l.questions, ei = qs.findIndex(q => q.type === 'explain'); L.order = [ei, ...qs.map((_, i) => i).filter(i => i !== ei)].filter(i => i >= 0); L.pos = 0; L.ok = {}; L.firstTry = {}; L.retry = false; L.step = 'q'; L.cur = fresh(qs[L.order[0]]); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth' }); };
-SN.retry = () => { L.order = L.order.filter(i => !L.ok[i]); L.pos = 0; L.retry = true; L.step = 'q'; L.cur = fresh(L.l.questions[L.order[0]]); renderCheck(); };
-function lNext() { L.pos++; if (L.pos >= L.order.length) { L.step = 'result'; } else L.cur = fresh(L.l.questions[L.order[L.pos]]); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-function lDone(ok) { const i = L.order[L.pos]; L.ok[i] = ok; if (!L.retry) L.firstTry[i] = ok; }
+SN.begin = () => { L.items = quizItems(); L.order = L.items.map((_, k) => k); L.pos = 0; L.best = {}; L.first = {}; L.conf = {}; L.typed = {}; L.retry = false; L.saved = false; L.t0 = Date.now(); L.step = 'q'; L.cur = fresh(L.items[0].q); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth' }); };
+SN.retry = () => { L.order = L.items.map((_, k) => k).filter(k => (L.best[k] || 0) < 1); if (!L.order.length) return; L.pos = 0; L.retry = true; L.step = 'q'; L.cur = fresh(L.items[L.order[0]].q); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth' }); };
+function lNext() { L.pos++; if (L.pos >= L.order.length) L.step = 'result'; else L.cur = fresh(L.items[L.order[L.pos]].q); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+function lDone(ok) {
+  const k = L.order[L.pos], it = L.items[k], st = L.cur;
+  const credit = st.credit != null ? st.credit : ok ? (st.hinted ? 0.5 : 1) : 0;    // choices shown = half credit; explain = key points ticked
+  L.best[k] = Math.max(L.best[k] || 0, credit); if (!L.retry) { L.first[k] = credit; L.conf[k] = st.conf; L.typed[k] = st.typed; }
+  if (it.extra && !L.retry) { S.q[it.key] = schedule(S.q[it.key] || null, ok ? 3 : 1); save(); }
+}
+SN.conf = (who, v) => { CUR(who).conf = v; document.querySelectorAll('.conf button').forEach(b => b.classList.toggle('on', b.dataset.v === v)); };
+// key points of a model answer: its sentences (up to four)
+const keyPoints = m => (String(m).match(/[^.!?]+[.!?]+/g) || [String(m)]).map(s => s.trim()).filter(s => s.length > 12).slice(0, 4);
+SN.rubric = who => {
+  const st = CUR(who), pts = keyPoints(st.q.model), got = [...document.querySelectorAll('.rubric input:checked')].length;
+  st.credit = pts.length ? got / pts.length : 0; finishQ(who, got >= Math.ceil(pts.length * 0.6));
+};
 
 // ---------- one question (shared by lessons and reviews) ----------
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -590,18 +651,20 @@ function qView(q, st, who) {
     if (st.state === 'ask') body += `<div class="actions"><button class="btn" onclick="SN.submit('${who}')">Check</button>${q.choices && q.choices.length ? `<button class="linkbtn" onclick="SN.hint('${who}')">Show choices instead</button>` : ''}<button class="linkbtn" onclick="SN.dunno('${who}')">I don't know</button></div>`;
   }
   let fb = '';
-  if (st.state === 'judge') fb = `<div class="fb"><p>The answer: <b>${esc(answer)}</b></p>${explanation(q)}${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}<p>Did your answer get the main point?</p><div class="actions"><button class="btn" onclick="SN.self('${who}',true)">Yes</button><button class="btn ghost" onclick="SN.self('${who}',false)">No</button></div></div>`;
+  if (st.state === 'judge' && q.type === 'explain' && keyPoints(q.model).length > 1) fb = `<div class="fb"><p><b>Mark your answer.</b> Tick each key point your explanation covered, in your own words.</p><div class="rubric">${keyPoints(q.model).map((p, n) => `<label><input type="checkbox"> <span>${esc(p)}</span></label>`).join('')}</div>${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}<div class="actions"><button class="btn" onclick="SN.rubric('${who}')">Done marking</button></div></div>`;
+  else if (st.state === 'judge') fb = `<div class="fb"><p>The answer: <b>${esc(answer)}</b></p>${explanation(q)}${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}<p>Did your answer get the main point?</p><div class="actions"><button class="btn" onclick="SN.self('${who}',true)">Yes</button><button class="btn ghost" onclick="SN.self('${who}',false)">No</button></div></div>`;
   if (st.state === 'done') fb = `<div class="fb ${st.verdict ? 'ok' : 'bad'}"><p><b>${st.verdict ? 'Right.' : 'Not quite.'}</b> ${st.verdict && q.type !== 'explain' ? '' : `The answer: <b>${esc(answer)}</b>`}</p>${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}${explanation(q)}<button class="btn" onclick="SN.next('${who}')">Next</button></div>`;
   if (st.state === 'wait') fb = `<div class="fb"><p class="muted">Checking with the tutor…</p></div>`;
   if (st.state === 'done' && q.acc && !q.flag) fb = fb.replace('<div class="fb ', `<div class="fb withflag "><img class="aflag" data-flag="${esc(q.acc)}" alt="Flag of ${esc(q.a)}" width="64" height="48"><div class="fb `) + '</div>';
-  return `<div class="qbox"><p class="q">${esc(q.q)}</p>${qVisual(q)}${body}${fb}</div>`;
+  const conf = who === 'L' && st.state === 'ask' && q.type !== 'explain' ? `<div class="conf"><span class="muted">How sure are you?</span>${['sure', 'unsure', 'guessing'].map(v => `<button class="${st.conf === v ? 'on' : ''}" data-v="${v}" onclick="SN.conf('${who}','${v}')">${v[0].toUpperCase() + v.slice(1)}</button>`).join('')}</div>` : '';
+  return `<div class="qbox"><p class="q">${esc(q.q)}</p>${qVisual(q)}${conf}${body}${fb}</div>`;
 }
 let PR = null;
 SN.practice = () => { const gq = L.l.questions.filter(q => q.type === 'gen'); PR = PR && PR.lid === L.lid ? PR : { lid: L.lid, n: 0, right: 0 }; PR.cur = fresh(gq[PR.n % gq.length]); renderPractice(); };
 function renderPractice() { const el = document.getElementById('practice'); if (!el) return; el.innerHTML = `<h2>Practice</h2><p class="muted">${PR.right} of ${PR.n} right so far</p>${qView(PR.cur.q, PR.cur, 'P')}`; focusInput(); }
 const CUR = who => who === 'P' ? PR.cur : who === 'L' ? L.cur : who === 'T' ? TS.cur : RV.cur;
 const rerenderQ = who => who === 'P' ? renderPractice() : who === 'L' ? renderCheck() : who === 'T' ? renderTest() : renderReview();
-const lessonOf = who => who === 'L' ? L.l : who === 'T' ? TS.items[TS.i].lesson : RV.list[RV.i].lesson;
+const lessonOf = who => who === 'L' ? (L.items ? L.items[L.order[L.pos]].lesson : L.l) : who === 'T' ? TS.items[TS.i].lesson : RV.list[RV.i].lesson;
 SN.submit = async who => {
   const st = CUR(who), q = st.q, el = document.querySelector('.qbox textarea, .qbox input');
   st.typed = el ? el.value.trim() : '';
