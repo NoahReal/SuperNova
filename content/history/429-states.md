@@ -21,7 +21,7 @@ States grew by taxing to pay for armies and officials, by keeping records, build
 
 ## Going deeper
 
-Some historians argue Westphalia's importance is exaggerated, since empires remained dominant until the 1900s. Political scientists debate why some states became effective and accountable while others remained weak or predatory. After decolonisation the number of states grew from about 50 in 1945 to 193 UN members today.
+Some historians argue Westphalia's importance is exaggerated, since empires remained dominant until the 1900s. Political scientists debate why some states became effective and accountable while others remained weak or predatory. After decolonisation the number of states grew from about 70 in 1945 to 193 UN members today.
 
 ## In context
 
@@ -44,8 +44,8 @@ Why: It ended the Thirty Years' War.
 
 Type: short
 Q: About how many states were there in 1945, compared with today's 193 UN members?
-A: About 50
-Also: 50 ; fifty
+A: About 70
+Also: 70 ; seventy
 Choices: About 150 ; About 10
 Why: Decolonisation created most of today's states.
 

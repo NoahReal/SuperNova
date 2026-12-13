@@ -21,7 +21,7 @@ The regime declared 'Year Zero' and targeted anyone seen as a threat: officials 
 
 ## Going deeper
 
-Vietnam invaded in late 1978 and drove the Khmer Rouge from power in January 1979. Because of Cold War politics, the Khmer Rouge kept Cambodia's UN seat until 1982. A UN-backed tribunal convicted surviving leaders of genocide and crimes against humanity in 2018.
+Vietnam invaded in late 1978 and drove the Khmer Rouge from power in January 1979. Because of Cold War politics, the Khmer Rouge kept Cambodia's seat at the UN, alone and then in a coalition, until the early 1990s. A UN-backed tribunal convicted surviving leaders of genocide and crimes against humanity in 2018.
 
 ## In context
 

@@ -19,7 +19,12 @@ if os.path.exists(PICK):
     for k, t in json.load(open(PICK)).items(): want.setdefault(k, t)
 out = json.load(open(os.path.join(IMG, 'photos.json'))) if os.path.exists(os.path.join(IMG, 'photos.json')) else {}
 todo = {k: v for k, v in want.items() if k not in out}
-titles = sorted(set(todo.values())); info = {}
+info = {}
+CACHE = os.path.join(ROOT, 'cache', 'imported_pageprops.json')        # lookups already made by tools/imported_photos.py
+if os.path.exists(CACHE):
+    for t, r in json.load(open(CACHE)).items():
+        if r: info[t] = tuple(r); info[r[0]] = tuple(r)
+titles = sorted(set(t for t in todo.values() if t not in info))
 for i in range(0, len(titles), 50):
     b = titles[i:i + 50]
     d = fp.get(fp.WP, {'action': 'query', 'format': 'json', 'titles': '|'.join(b), 'prop': 'pageprops', 'ppprop': 'page_image_free|wikibase-shortdesc', 'redirects': 1})

@@ -25,7 +25,7 @@ Numbers need caution: who did the counting, who was left out, and what the categ
 
 ## In context
 
-Canada has held a census every five years since 1971, and every ten years before that from 1871. Further reading: Robert Allen, Global Economic History: A Very Short Introduction.
+Canada held a census every ten years from 1871, and every five years since 1956. Further reading: Robert Allen, Global Economic History: A Very Short Introduction.
 
 ## Questions
 Type: recall
