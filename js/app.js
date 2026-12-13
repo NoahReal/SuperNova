@@ -380,7 +380,7 @@ function profileHTML(names) {
 // ---------- the five-year path ----------
 const PATH = [
   { y: 1, name: 'Foundations', goal: 'A map of the world and of knowledge', items: [['history', 'basic'], ['world-countries-capitals', 'basic'], ['maths-foundations', 'basic'], ['micro-macroeconomics', 'basic'], ['canadian-history-government-geog', 'basic'], ['everyday-chemistry-physics', 'basic'], ['football-soccer', 'basic']] },
-  { y: 2, name: 'How things work', goal: 'Causes and mechanisms', items: [['empires', 'basic'], ['religions', 'basic'], ['philosophy', 'basic'], ['history', 'moderate'], ['micro-macroeconomics', 'moderate'], ['computer-science-fundamentals', 'basic'], ['maths-foundations', 'moderate']] },
+  { y: 2, name: 'How things work', goal: 'Causes and mechanisms', items: [['empires', 'basic'], ['religions', 'basic'], ['philosophy', 'basic'], ['history', 'moderate'], ['micro-macroeconomics', 'moderate'], ['how-software-works', 'basic'], ['computer-science-fundamentals', 'basic'], ['maths-foundations', 'moderate']] },
   { y: 3, name: 'Depth', goal: 'Names, dates, debates and comparisons', items: [['empires', 'moderate'], ['religions', 'moderate'], ['philosophy', 'moderate'], ['molecular-biology-genetics-immun', 'basic'], ['maths-foundations', 'advanced'], ['probability-statistics-decision', 'basic'], ['english-mastery-advanced-vocabul', 'basic'], ['world-literature-classics', 'basic']] },
   { y: 4, name: 'Mastery', goal: 'Thinking like an expert', items: [['history', 'advanced'], ['empires', 'advanced'], ['religions', 'advanced'], ['philosophy', 'advanced'], ['micro-macroeconomics', 'advanced'], ['calculus-linear-algebra-concepts', 'basic'], ['psychology-cognitive-science', 'basic']] },
   { y: 5, name: 'Synthesis', goal: 'Connecting everything', items: [['calculus-linear-algebra-concepts', 'moderate'], ['astronomy-astrophysics-cosmology', 'basic'], ['political-ideologies-systems-of', 'basic'], ['art-history-music', 'basic'], ['military-history-strategy', 'basic'], ['debate-rhetoric', 'basic']] },
@@ -493,7 +493,7 @@ async function lessonView(cid, lid) {
   const FACT = /^([^:]{2,60}): (.+)$/;
   const body = s => (s.p.length >= 3 && s.p.filter(p => FACT.test(p)).length >= s.p.length * 0.6) || s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; })
     ? `<dl class="flist">${s.p.map(p => { const m = p.match(FACT); return m ? `<div class="fact">${flagOf[m[1]] ? `<img data-flag="${esc(flagOf[m[1]])}" alt="Flag of ${esc(m[1])}" width="60" height="45">` : ''}<dt>${esc(m[1])}</dt><dd>${esc(m[2])}</dd></div>` : `<div class="fact"><dd>${esc(p)}</dd></div>`; }).join('')}</dl>`
-    : s.p.map(p => `<p>${esc(p)}</p>`).join('');
+    : s.p.map(p => p.startsWith('```') ? `<pre class="code"><code>${esc(p.replace(/^```[a-z]*\n?/, '').replace(/\n?```$/, ''))}</code></pre>` : `<p>${esc(p).replace(/`([^`]+)`/g, '<code>$1</code>')}</p>`).join('');
   const flagsInFacts = l.sections.some(s => s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; }));
   const sec = (s, i) => `<section class="lsec"><h2>${esc(s.h)}</h2>${body(s)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));

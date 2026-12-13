@@ -43,7 +43,7 @@ def explain_from(sections, answer):
     best, score = None, 0
     for s in sections:
         for p in s['p']:
-            if p.startswith('In this lesson:'): continue
+            if p.startswith('In this lesson:') or p.startswith('```'): continue
             pl = p.lower(); sc = sum(1 for w in words if w in pl)
             if sc > score: best, score = (s['h'], p), sc
     return best

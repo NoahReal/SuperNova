@@ -1,0 +1,47 @@
+{
+ "id": "how-software-works",
+ "title": "How Software Works: Your App, Explained",
+ "promise": "How real apps are built, from frontend and backend to Git, DNS, security and deployment, explained through a working full-stack app.",
+ "accent": "#2f5d7c",
+ "group": "Science",
+ "order": 7,
+ "timeline": false,
+ "units": [
+  {
+   "id": "picture",
+   "title": "The big picture",
+   "question": "What are the parts of a web app, and how do they fit together?",
+   "level": "basic"
+  },
+  {
+   "id": "tools",
+   "title": "The tools developers use",
+   "question": "How do the command line, packages, Git and GitHub work?",
+   "level": "basic"
+  },
+  {
+   "id": "web",
+   "title": "How the web works",
+   "question": "How do DNS, HTTP, HTTPS, hosting and containers get an app to people?",
+   "level": "moderate"
+  },
+  {
+   "id": "inside",
+   "title": "Inside the app",
+   "question": "How do sign-in, permissions, data and React actually work?",
+   "level": "moderate"
+  },
+  {
+   "id": "quality",
+   "title": "Building it well",
+   "question": "How do tests, CI, AI, privacy and accessibility make software trustworthy?",
+   "level": "advanced"
+  },
+  {
+   "id": "together",
+   "title": "Putting it together",
+   "question": "What happens when you tap a button, and where next?",
+   "level": "advanced"
+  }
+ ]
+}
