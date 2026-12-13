@@ -37,13 +37,15 @@ const canNatural = typeof WebAssembly === 'object' && !S.settings.noNatural;
 const natural = () => canNatural && String(S.settings.voice || 'n:am_michael').startsWith('n:');
 const naturalId = () => (String(S.settings.voice || '').startsWith('n:') ? S.settings.voice : 'n:am_michael').slice(2);
 let TTS = null, ttsLoading = null;
+// Full-quality model on computers with WebGPU (about 300 MB once); a smaller one elsewhere (about 90 MB).
+let GPU = typeof navigator !== 'undefined' && !!navigator.gpu && !/Android|iPhone|iPad/i.test(navigator.userAgent);
 function loadTTS() {
   if (TTS) return Promise.resolve(TTS);
   if (!ttsLoading) ttsLoading = import('https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/dist/kokoro.web.js')
-    .then(({ KokoroTTS }) => KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { dtype: 'q8', device: 'wasm',
-      progress_callback: p => { if (p && p.status === 'progress' && /onnx/.test(p.file || '')) note(`Loading the natural voice: ${Math.round(p.progress || 0)}% (about 90 MB, first time only)`); } }))
+    .then(({ KokoroTTS }) => KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { ...(GPU ? { dtype: 'fp32', device: 'webgpu' } : { dtype: 'q8', device: 'wasm' }),
+      progress_callback: p => { if (p && p.status === 'progress' && /onnx/.test(p.file || '')) note(`Loading the natural voice: ${Math.round(p.progress || 0)}% (${GPU ? 'about 300' : 'about 90'} MB, first time only)`); } }))
     .then(t => { TTS = t; note(''); return t; })
-    .catch(e => { ttsLoading = null; throw e; });
+    .catch(e => { ttsLoading = null; if (GPU) { GPU = false; return loadTTS(); } throw e; });   // WebGPU failed: try the smaller model
   return ttsLoading;
 }
 const note = t => { const n = document.getElementById('au-note'); if (n) n.textContent = t; };
