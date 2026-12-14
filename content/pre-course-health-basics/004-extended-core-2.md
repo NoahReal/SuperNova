@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Sodium, Physical activity and Strength training
 unit: extended-core
-visuals: cmap:Sodium ; Physical activity ; Strength training ; Sleep ; Sleep hygiene ; Stress ; Mental health ; Anxiety | links
+visuals: photo:Physical activity | links
 builds_on: extended-core-1
 ---
 

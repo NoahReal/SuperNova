@@ -2,7 +2,7 @@
 id: extended-core-3
 title: Metallic bonding, Intermolecular forces and Polarity
 unit: extended-core
-visuals: cmap:Metallic bonding ; Intermolecular forces ; Polarity ; Solubility ; Molarity ; Dilution ; Gas laws ; Ideal gas | links
+visuals: photo:Intermolecular force | links
 builds_on: extended-core-2
 ---
 

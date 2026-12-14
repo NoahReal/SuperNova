@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Watershed, Population and Urbanization
 unit: extended-core
-visuals: cmap:Watershed ; Population ; Urbanization ; Megacity ; Migration ; Developing vs developed ; Climate zones ; Rain shadow | links
+visuals: photo:Megacity | links
 builds_on: extended-core-5
 ---
 

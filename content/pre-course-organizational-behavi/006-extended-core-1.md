@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Emotional intelligence, Organizational citizenship and Job design
 unit: extended-core
-visuals: cmap:Emotional intelligence ; Organizational citizenship ; Job design ; Teams ; Team roles ; Decision making ; Negotiation | links
+visuals: photo:Team | links
 ---
 
 ## Why it matters

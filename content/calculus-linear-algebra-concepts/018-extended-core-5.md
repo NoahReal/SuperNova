@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Critical point, First derivative test and Concavity
 unit: extended-core
-visuals: cmap:Critical point ; First derivative test ; Concavity ; Inflection point ; Mean value theorem ; L'Hopital ; Linearization ; Antiderivative | links
+visuals: photo:Second derivative | links
 builds_on: extended-core-4
 photo_from: pre-course-calculus-linear-algeb/extended-core-5
 ---

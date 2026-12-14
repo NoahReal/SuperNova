@@ -2,7 +2,7 @@
 id: extended-core-7
 title: Institutions, Innovation and Sustainability
 unit: extended-core
-visuals: cmap:Institutions ; Innovation ; Sustainability ; Cost-benefit ; Discounting ; Information asymmetry ; Moral hazard | links
+visuals: photo:Institution | links
 builds_on: extended-core-6
 ---
 

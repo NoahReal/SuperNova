@@ -2,7 +2,7 @@
 id: extended-core-7
 title: Tsunami, Mid-ocean ridge and Subduction
 unit: extended-core
-visuals: cmap:Tsunami ; Mid-ocean ridge ; Subduction ; Mass extinction ; Evolution timeline ; Dinosaurs ; Solar wind ; Aurora | links
+visuals: photo:Tsunami | links
 builds_on: extended-core-6
 ---
 

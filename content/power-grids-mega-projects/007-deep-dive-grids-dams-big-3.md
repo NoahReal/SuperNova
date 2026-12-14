@@ -2,7 +2,7 @@
 id: deep-dive-grids-dams-big-3
 title: Big dig cost overruns, Channel Tunnel and Reference class forecasting
 unit: deep-dive-grids-dams-big
-visuals: cmap:Big dig cost overruns ; Channel Tunnel ; Reference class forecasting ; Optimism bias ; Panama Canal expansion ; Interprovincial hydro ; Decommissioning costs | map:Panama ; France | links
+visuals: photo:Channel Tunnel | map:Panama ; France | links
 builds_on: deep-dive-grids-dams-big-2
 ---
 

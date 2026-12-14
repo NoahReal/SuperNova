@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Moral luck, Medical ethics and Business ethics
 unit: extended-core
-visuals: cmap:Moral luck ; Medical ethics ; Business ethics ; Animal ethics ; Environmental ethics ; Existentialism ; Nihilism ; Stoicism | links
+visuals: photo:Nihilism | links
 builds_on: extended-core-4
 ---
 

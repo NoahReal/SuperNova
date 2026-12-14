@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Finance, Stocks and Bonds
 unit: extended-core
-visuals: cmap:Finance ; Stocks ; Bonds ; Coupon ; Yield ; Mutual funds ; ETF | links
+visuals: photo:Stocks | links
 ---
 
 ## Why it matters

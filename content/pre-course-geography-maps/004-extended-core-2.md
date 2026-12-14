@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Compass rose, Legend and Contour lines
 unit: extended-core
-visuals: cmap:Compass rose ; Legend ; Contour lines ; Thematic map ; Choropleth ; GIS ; GPS ; Time zones | links
+visuals: photo:Compass rose | links
 builds_on: extended-core-1
 ---
 

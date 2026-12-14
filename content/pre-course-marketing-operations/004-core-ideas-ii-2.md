@@ -2,7 +2,7 @@
 id: core-ideas-ii-2
 title: Primary vs secondary data, Quantitative vs qualitative and Price elasticity
 unit: core-ideas-ii
-visuals: cmap:Primary vs secondary data ; Quantitative vs qualitative ; Price elasticity ; Skimming vs penetration ; Product life cycle ; Distribution channels ; Integrated marketing | links
+visuals: photo:Product lifecycle | links
 builds_on: core-ideas-ii-1
 ---
 

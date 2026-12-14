@@ -2,7 +2,7 @@
 id: extended-core-4
 title: Scope, Objects and Class
 unit: extended-core
-visuals: cmap:Scope ; Objects ; Class ; Inheritance ; API ; JSON ; HTML ; CSS | links
+visuals: photo:Inheritance | links
 builds_on: extended-core-3
 photo_from: pre-course-computer-science/extended-core-4
 ---

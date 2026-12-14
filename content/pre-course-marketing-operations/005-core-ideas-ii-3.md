@@ -2,7 +2,7 @@
 id: core-ideas-ii-3
 title: Brand equity, Throughput and Little's Law
 unit: core-ideas-ii
-visuals: cmap:Brand equity ; Throughput ; Little's Law ; Capacity utilization ; Quality ; Inventory trade-off ; Bullwhip effect | links
+visuals: photo:Bullwhip effect | links
 builds_on: core-ideas-ii-2
 ---
 

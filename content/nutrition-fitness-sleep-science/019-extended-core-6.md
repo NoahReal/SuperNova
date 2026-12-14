@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Iron, Eating disorders and Body image
 unit: extended-core
-visuals: cmap:Iron ; Eating disorders ; Body image ; Healthy relationships ; Consent ; Safe sex ; Screen time ; Posture and ergonomics | links
+visuals: photo:Iron | links
 builds_on: extended-core-5
 photo_from: pre-course-health-basics/extended-core-6
 ---

@@ -2,7 +2,7 @@
 id: extended-core-4
 title: Antitrust, Regulation and Externalities
 unit: extended-core
-visuals: cmap:Antitrust ; Regulation ; Externalities ; Property rights ; Labour supply ; Unemployment ; GDP components ; GDP limits | links
+visuals: photo:Labour supply | links
 builds_on: extended-core-3
 ---
 

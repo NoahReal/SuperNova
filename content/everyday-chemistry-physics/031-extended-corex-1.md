@@ -2,7 +2,7 @@
 id: extended-corex-1
 title: Physics, SI units and Speed
 unit: extended-corex
-visuals: cmap:Physics ; SI units ; Speed ; Velocity ; Acceleration ; Free fall ; Projectile ; Inertia | links
+visuals: photo:International System of Units | links
 photo_from: pre-course-physics/extended-core-1
 ---
 

@@ -2,7 +2,7 @@
 id: extended-core-8
 title: Indigenous peoples, Residential schools and Treaties
 unit: extended-core
-visuals: cmap:Indigenous peoples ; Residential schools ; Treaties ; Immigration ; Multiculturalism ; Civic engagement | map:Canada | links
+visuals: photo:Indigenous peoples | map:Canada | links
 builds_on: extended-core-7
 ---
 

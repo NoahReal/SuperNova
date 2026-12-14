@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Indefinite integral, Definite integral and FTC part 2
 unit: extended-core
-visuals: cmap:Indefinite integral ; Definite integral ; FTC part 2 ; Substitution ; Integration by parts ; Area between curves ; Sequences and series ; Convergence | links
+visuals: photo:Antiderivative | links
 builds_on: extended-core-5
 ---
 

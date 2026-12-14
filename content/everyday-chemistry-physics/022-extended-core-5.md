@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Neutralization, Buffer and Titration
 unit: extended-core
-visuals: cmap:Neutralization ; Buffer ; Titration ; Enthalpy ; Endothermic ; Activation energy ; Reaction rate ; Equilibrium constant | links
+visuals: photo:Titration | links
 builds_on: extended-core-4
 photo_from: pre-course-chemistry/extended-core-5
 ---

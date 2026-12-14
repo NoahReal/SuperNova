@@ -2,7 +2,7 @@
 id: extra-practice-1
 title: Time value of money, Compounding and Present value
 unit: extra-practice
-visuals: cmap:Time value of money ; Compounding ; Present value ; NPV rule ; Risk and return | links
+visuals: photo:Risk | links
 photo_from: pre-course-finance/extra-practice-1
 ---
 

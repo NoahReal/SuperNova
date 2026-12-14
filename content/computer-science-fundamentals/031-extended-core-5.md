@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Encryption, Hashing and Security
 unit: extended-core
-visuals: cmap:Encryption ; Hashing ; Security ; Two-factor ; Cloud ; AI ; Algorithms ; Stack | links
+visuals: photo:Security | links
 builds_on: extended-core-4
 photo_from: pre-course-computer-science/extended-core-5
 ---

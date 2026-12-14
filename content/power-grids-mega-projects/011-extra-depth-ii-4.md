@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: LCOE, Smart grid and Suez Canal
 unit: extra-depth-ii
-visuals: cmap:LCOE ; Smart grid ; Suez Canal ; Panama Canal ; Channel Tunnel ; Seaway ; Trans-Canada ; CPR | map:Panama ; France ; Canada | links
+visuals: photo:Levelized cost of electricity | map:Panama ; France ; Canada | links
 builds_on: extra-depth-ii-3
 ---
 

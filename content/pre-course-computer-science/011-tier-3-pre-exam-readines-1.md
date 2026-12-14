@@ -2,7 +2,7 @@
 id: tier-3-pre-exam-readines-1
 title: Binary search, Sorting trade-offs and Floating point
 unit: tier-3-pre-exam-readines
-visuals: cmap:Binary search ; Sorting trade-offs ; Floating point ; Off-by-one | links
+visuals: photo:Floating-point arithmetic | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Index, Liquidity and Diversification
 unit: extended-core
-visuals: cmap:Index ; Liquidity ; Diversification ; Systematic risk ; Unsystematic risk ; Risk premium ; Standard deviation | links
+visuals: photo:Risk premium | links
 builds_on: extended-core-1
 photo_from: pre-course-finance/extended-core-2
 ---

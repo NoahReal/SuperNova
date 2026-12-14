@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Compiler, Interpreter and Debugging
 unit: extended-core
-visuals: cmap:Compiler ; Interpreter ; Debugging ; Syntax error ; Logic error ; Pseudocode ; Flowchart ; Variables | links
+visuals: photo:Syntax error | links
 builds_on: extended-core-1
 photo_from: pre-course-computer-science/extended-core-2
 ---

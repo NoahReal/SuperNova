@@ -2,7 +2,7 @@
 id: canadian-government-1
 title: Constitutional monarchy, Parliament and Prime Minister
 unit: canadian-government
-visuals: cmap:Constitutional monarchy ; Parliament ; Prime Minister ; Cabinet ; Responsible government ; Federalism | links
+visuals: photo:Prime minister | links
 ---
 
 ## Why it matters

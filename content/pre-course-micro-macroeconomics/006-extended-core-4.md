@@ -2,7 +2,7 @@
 id: extended-core-4
 title: Economies of scale, Profit and Labour market
 unit: extended-core
-visuals: cmap:Economies of scale ; Profit ; Labour market ; Minimum wage ; GDP ; Nominal vs real ; Inflation ; CPI | links
+visuals: photo:Economies of scale | links
 builds_on: extended-core-3
 ---
 

@@ -2,7 +2,7 @@
 id: extra-practice-2
 title: Base rate neglect, Framing effect and Prisoner's dilemma
 unit: extra-practice
-visuals: cmap:Base rate neglect ; Framing effect ; Prisoner's dilemma ; Opportunity framing | links
+visuals: photo:Base rate fallacy | links
 builds_on: extra-practice-1
 photo_from: pre-course-logic-decision-theory/extra-practice-2
 ---

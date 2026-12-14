@@ -2,7 +2,7 @@
 id: extended-core-7
 title: Citizenship, Voting systems and Proportional representation
 unit: extended-core
-visuals: cmap:Citizenship ; Voting systems ; Proportional representation ; Political parties ; Interest groups ; Media ; Human rights ; Charter | links
+visuals: photo:Political party | links
 builds_on: extended-core-6
 ---
 

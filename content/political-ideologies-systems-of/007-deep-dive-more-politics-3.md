@@ -2,7 +2,7 @@
 id: deep-dive-more-politics-3
 title: Liberalism, Theocracy and Authoritarianism
 unit: deep-dive-more-politics
-visuals: cmap:Liberalism ; Theocracy ; Authoritarianism ; Direct democracy ; Electoral threshold | map:Iran | links
+visuals: photo:Direct democracy | map:Iran | links
 builds_on: deep-dive-more-politics-2
 ---
 

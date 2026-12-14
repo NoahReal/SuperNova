@@ -2,7 +2,7 @@
 id: tier-2-core-mechanics-1
 title: Continuity and change, Perspective and Revolution
 unit: tier-2-core-mechanics
-visuals: cmap:Continuity and change ; Perspective ; Revolution ; Industrialisation ; Constitution ; Separation of powers ; Rule of law | links
+visuals: photo:Revolution | links
 ---
 
 ## Why it matters

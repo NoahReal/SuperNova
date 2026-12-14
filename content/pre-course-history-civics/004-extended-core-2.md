@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Athenian democracy, Roman Republic and Roman Empire
 unit: extended-core
-visuals: cmap:Athenian democracy ; Roman Republic ; Roman Empire ; Fall of Rome ; Feudalism ; Magna Carta ; Black Death ; Renaissance | map:Italy | links
+visuals: photo:Roman Republic | map:Italy | links
 builds_on: extended-core-1
 ---
 

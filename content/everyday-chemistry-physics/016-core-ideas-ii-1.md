@@ -2,7 +2,7 @@
 id: core-ideas-ii-1
 title: Atomic structure, Isotopes and Periodic trends
 unit: core-ideas-ii
-visuals: cmap:Atomic structure ; Isotopes ; Periodic trends ; Ionic vs covalent ; Electronegativity ; The mole ; Molar mass | links
+visuals: photo:Atom | links
 photo_from: pre-course-chemistry/core-ideas-ii-1
 ---
 

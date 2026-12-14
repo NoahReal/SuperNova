@@ -2,7 +2,7 @@
 id: the-grid-1
 title: Real-time balance, High-voltage transmission and AC versus DC
 unit: the-grid
-visuals: cmap:Real-time balance ; High-voltage transmission ; AC versus DC ; Baseload and peakers ; Duck curve ; Cascading blackout | links
+visuals: photo:Electric power transmission | links
 ---
 
 ## Why it matters

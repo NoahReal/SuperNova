@@ -2,7 +2,7 @@
 id: core-ideas-iii-2
 title: Pricing methods, Value pricing and Promotion
 unit: core-ideas-iii
-visuals: cmap:Pricing methods ; Value pricing ; Promotion ; Digital marketing ; CRM ; Ethics | links
+visuals: photo:Digital marketing | links
 builds_on: core-ideas-iii-1
 ---
 

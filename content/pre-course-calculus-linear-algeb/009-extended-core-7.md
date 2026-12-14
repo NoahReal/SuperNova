@@ -2,7 +2,7 @@
 id: extended-core-7
 title: Vector, Dot product and Matrix
 unit: extended-core
-visuals: cmap:Vector ; Dot product ; Matrix ; Matrix multiplication ; System of equations ; Gaussian elimination ; Determinant ; Inverse matrix | links
+visuals: photo:Gaussian elimination | links
 builds_on: extended-core-6
 ---
 

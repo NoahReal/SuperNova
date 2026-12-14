@@ -2,7 +2,7 @@
 id: extended-core-7
 title: Mindfulness, Social connection and Public health
 unit: extended-core
-visuals: cmap:Mindfulness ; Social connection ; Public health ; Health literacy ; Allergies ; Anaphylaxis ; Concussion ; Hydration | links
+visuals: photo:Health literacy | links
 builds_on: extended-core-6
 ---
 

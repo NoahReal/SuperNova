@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Judicial review, Civil liberties and Social contract
 unit: extra-depth-ii
-visuals: cmap:Judicial review ; Civil liberties ; Social contract ; Divine right ; Mixed economy ; Technocracy | links
+visuals: photo:Judicial review | links
 builds_on: extra-depth-ii-4
 ---
 

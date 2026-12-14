@@ -2,7 +2,7 @@
 id: extended-core-8
 title: Capital cities, European Union and Prime meridian time
 unit: extended-core
-visuals: cmap:Capital cities ; European Union ; Prime meridian time ; Spatial thinking | links
+visuals: photo:Capital city | links
 builds_on: extended-core-7
 ---
 

@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Logarithm, Log rules and Trig basics
 unit: extended-core
-visuals: cmap:Logarithm ; Log rules ; Trig basics ; Radians ; Pythagorean identity ; Limit idea ; One-sided limits ; Continuity | links
+visuals: photo:Radian | links
 builds_on: extended-core-1
 photo_from: pre-course-calculus-linear-algeb/extended-core-2
 ---

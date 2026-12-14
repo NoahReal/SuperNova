@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Grid, Baseload and Peaker
 unit: extra-depth-ii
-visuals: cmap:Grid ; Baseload ; Peaker ; Frequency ; Transmission ; Interconnector ; Load balancing ; Blackout 2003 | links
+visuals: photo:Base load | links
 ---
 
 ## Why it matters

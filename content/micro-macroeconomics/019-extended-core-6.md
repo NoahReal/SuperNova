@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Fiscal stimulus, Automatic stabilizers and Crowding out
 unit: extended-core
-visuals: cmap:Fiscal stimulus ; Automatic stabilizers ; Crowding out ; Trade gains ; Protectionism ; Exchange rates ; WTO ; Development | links
+visuals: photo:Stimulus (economics) | links
 builds_on: extended-core-5
 photo_from: pre-course-economics/extended-core-6
 ---

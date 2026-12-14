@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Contract: intention, Contract: certainty and Unconscionability
 unit: extended-core
-visuals: cmap:Contract: intention ; Contract: certainty ; Unconscionability ; Duress ; Undue influence ; Frustration | links
+visuals: photo:Frustration | links
 ---
 
 ## Why it matters

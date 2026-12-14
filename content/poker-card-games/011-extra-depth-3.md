@@ -2,7 +2,7 @@
 id: extra-depth-3
 title: Kicker, Draw and Variance
 unit: extra-depth
-visuals: cmap:Kicker ; Draw ; Variance ; GTO ; Exploitative ; Bridge ; Blackjack ; Basic strategy | links
+visuals: photo:Variance | links
 builds_on: extra-depth-2
 ---
 

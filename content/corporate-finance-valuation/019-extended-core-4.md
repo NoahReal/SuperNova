@@ -2,7 +2,7 @@
 id: extended-core-4
 title: P/E ratio, Market cap and Enterprise value
 unit: extended-core
-visuals: cmap:P/E ratio ; Market cap ; Enterprise value ; DCF ; Terminal value ; Annuity ; Perpetuity | links
+visuals: photo:Price–earnings ratio | links
 builds_on: extended-core-3
 photo_from: pre-course-finance/extended-core-4
 ---

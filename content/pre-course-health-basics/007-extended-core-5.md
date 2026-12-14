@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Sun safety, First aid basics and CPR
 unit: extended-core
-visuals: cmap:Sun safety ; First aid basics ; CPR ; Choking ; Burns ; Nutrition labels ; Protein ; Vitamin D | links
+visuals: photo:Cardiopulmonary resuscitation | links
 builds_on: extended-core-4
 ---
 

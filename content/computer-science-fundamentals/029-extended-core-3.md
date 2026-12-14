@@ -2,7 +2,7 @@
 id: extended-core-3
 title: Strings, Boolean and Arrays
 unit: extended-core
-visuals: cmap:Strings ; Boolean ; Arrays ; Index ; Loops ; Conditionals ; Functions ; Return value | links
+visuals: photo:String | links
 builds_on: extended-core-2
 photo_from: pre-course-computer-science/extended-core-3
 ---

@@ -2,7 +2,7 @@
 id: extra-practice-1
 title: Atomic number, Ionic bond and Covalent bond
 unit: extra-practice
-visuals: cmap:Atomic number ; Ionic bond ; Covalent bond ; pH scale ; Le Chatelier | links
+visuals: photo:Ionic bonding | links
 ---
 
 ## Why it matters

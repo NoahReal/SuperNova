@@ -2,7 +2,7 @@
 id: tier-1-foundationsx-1
 title: Vectors vs scalars, Acceleration and Newton's first law
 unit: tier-1-foundationsx
-visuals: cmap:Vectors vs scalars ; Acceleration ; Newton's first law ; Newton's second law ; Weight vs mass | links
+visuals: photo:Acceleration | links
 photo_from: pre-course-physics/tier-1-foundations-1
 ---
 

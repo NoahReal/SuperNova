@@ -2,7 +2,7 @@
 id: tier-1-foundations-1
 title: Homeostasis, Organ systems and Cells
 unit: tier-1-foundations
-visuals: cmap:Homeostasis ; Organ systems ; Cells ; Macronutrients ; Sleep ; Exercise ; Hygiene | links
+visuals: photo:Exercise | links
 ---
 
 ## Why it matters

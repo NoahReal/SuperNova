@@ -2,7 +2,7 @@
 id: landmark-cases-2
 title: Roe v. Wade, R. v. Oakes and R. v. Morgentaler
 unit: landmark-cases
-visuals: cmap:Roe v. Wade ; R. v. Oakes ; R. v. Morgentaler ; Delgamuukw v. British Columbia ; Reference re Secession of Quebec ; Bush v. Gore ; Citizens United v. FEC | map:Canada | links
+visuals: photo:R v Oakes | map:Canada | links
 builds_on: landmark-cases-1
 ---
 

@@ -2,7 +2,7 @@
 id: core-ideas-ii-2
 title: Cash flow statement, Working capital and Standard costing
 unit: core-ideas-ii
-visuals: cmap:Cash flow statement ; Working capital ; Standard costing ; Variable costing ; Budgeting | links
+visuals: photo:Variable costing | links
 builds_on: core-ideas-ii-1
 ---
 

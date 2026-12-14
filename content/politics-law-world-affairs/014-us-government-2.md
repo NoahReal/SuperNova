@@ -2,7 +2,7 @@
 id: us-government-2
 title: Federalism, Impeachment and Veto and override
 unit: us-government
-visuals: cmap:Federalism ; Impeachment ; Veto and override ; Filibuster ; Midterm elections | links
+visuals: photo:Impeachment | links
 builds_on: us-government-1
 ---
 

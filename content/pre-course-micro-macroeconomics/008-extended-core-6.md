@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Deficit and debt, Trade and Tariffs
 unit: extended-core
-visuals: cmap:Deficit and debt ; Trade ; Tariffs ; Exchange rate ; Balance of payments ; Productivity ; Human capital ; Economic growth | links
+visuals: photo:Debt | links
 builds_on: extended-core-5
 ---
 

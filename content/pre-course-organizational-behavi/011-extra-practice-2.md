@@ -2,7 +2,7 @@
 id: extra-practice-2
 title: Herzberg, Expectancy theory and Equity theory
 unit: extra-practice
-visuals: cmap:Herzberg ; Expectancy theory ; Equity theory ; Goal-setting theory ; Reinforcement ; Perception ; Halo effect ; Big Five | links
+visuals: photo:Perception | links
 builds_on: extra-practice-1
 ---
 

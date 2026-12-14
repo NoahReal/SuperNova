@@ -2,7 +2,7 @@
 id: intl-organizations-1
 title: United Nations (UN), UN Security Council and UN General Assembly
 unit: intl-organizations
-visuals: cmap:United Nations (UN) ; UN Security Council ; UN General Assembly ; International Court of Justice ; International Criminal Court ; WHO ; UNESCO | map:Russia ; France ; China | links
+visuals: photo:United Nations General Assembly | map:Russia ; France ; China | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Opportunity cost, Marginal thinking and Probability basics
 unit: extended-core
-visuals: cmap:Opportunity cost ; Marginal thinking ; Probability basics ; Independence ; At least one ; Inference to best explanation ; Ceteris paribus ; Equivocation | links
+visuals: photo:Abductive reasoning | links
 builds_on: extended-core-5
 photo_from: pre-course-logic-decision-theory/extended-core-6
 ---

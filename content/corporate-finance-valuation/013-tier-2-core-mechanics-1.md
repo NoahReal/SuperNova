@@ -2,7 +2,7 @@
 id: tier-2-core-mechanics-1
 title: NPV rule, IRR and WACC
 unit: tier-2-core-mechanics
-visuals: cmap:NPV rule ; IRR ; WACC ; Diversification ; CAPM ; Perpetuity | links
+visuals: photo:Perpetuity | links
 photo_from: pre-course-finance/tier-2-core-mechanics-1
 ---
 

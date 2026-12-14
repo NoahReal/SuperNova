@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Financial statements, Ratios and ROE
 unit: extended-core
-visuals: cmap:Financial statements ; Ratios ; ROE ; Debt ratio ; Interest coverage ; IPO ; Venture capital | links
+visuals: photo:Ratio | links
 builds_on: extended-core-5
 photo_from: pre-course-finance/extended-core-6
 ---

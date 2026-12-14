@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Organic, Hydrocarbons and Functional groups
 unit: extended-core
-visuals: cmap:Organic ; Hydrocarbons ; Functional groups ; Polymers ; Nuclear ; Lab safety | links
+visuals: photo:Hydrocarbon | links
 builds_on: extended-core-5
 ---
 

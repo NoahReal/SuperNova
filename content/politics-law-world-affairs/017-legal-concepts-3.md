@@ -2,7 +2,7 @@
 id: legal-concepts-3
 title: Intellectual property, Jurisdiction and Appeal
 unit: legal-concepts
-visuals: cmap:Intellectual property ; Jurisdiction ; Appeal ; Plea bargain ; Statute vs regulation ; International law | links
+visuals: photo:International law | links
 builds_on: legal-concepts-2
 ---
 

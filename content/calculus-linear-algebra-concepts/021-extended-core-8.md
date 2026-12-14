@@ -2,7 +2,7 @@
 id: extended-core-8
 title: Eigenvalue, Linear independence and Span
 unit: extended-core
-visuals: cmap:Eigenvalue ; Linear independence ; Span ; Basis ; Rank ; Linear transformation | links
+visuals: photo:Rank | links
 builds_on: extended-core-7
 photo_from: pre-course-calculus-linear-algeb/extended-core-8
 ---

@@ -2,7 +2,7 @@
 id: systems-institutions-1
 title: Social contract (deep dive), Separation of powers (deep dive) and Presidential vs parliamentary
 unit: systems-institutions
-visuals: cmap:Social contract (deep dive) ; Separation of powers (deep dive) ; Presidential vs parliamentary ; Federal vs unitary ; First past the post ; Proportional representation (deep dive) ; Duverger's law | map:France ; Canada | links
+visuals: photo:Proportional representation | map:France ; Canada | links
 ---
 
 ## Why it matters

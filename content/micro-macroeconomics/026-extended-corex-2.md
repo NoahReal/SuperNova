@@ -2,7 +2,7 @@
 id: extended-corex-2
 title: Complements, Elasticity and Normal goods
 unit: extended-corex
-visuals: cmap:Complements ; Elasticity ; Normal goods ; Consumer surplus ; Producer surplus ; Price ceiling ; Price floor ; Tax incidence | links
+visuals: photo:Normal good | links
 builds_on: extended-corex-1
 photo_from: pre-course-micro-macroeconomics/extended-core-2
 ---

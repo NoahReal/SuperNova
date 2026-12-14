@@ -2,7 +2,7 @@
 id: extended-core-7
 title: Inequality, Poverty and Market failure
 unit: extended-core
-visuals: cmap:Inequality ; Poverty ; Market failure ; Government failure ; Behavioural economics ; Game theory ; Central bank ; Opportunity cost of college | map:Canada | links
+visuals: photo:Poverty | map:Canada | links
 builds_on: extended-core-6
 ---
 

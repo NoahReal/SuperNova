@@ -2,7 +2,7 @@
 id: extended-core-3
 title: Depression, Help seeking and Substance use
 unit: extended-core
-visuals: cmap:Depression ; Help seeking ; Substance use ; Tobacco ; Vaccines ; Herd immunity ; Hand washing ; Infection | links
+visuals: photo:Tobacco | links
 builds_on: extended-core-2
 photo_from: pre-course-health-basics/extended-core-3
 ---

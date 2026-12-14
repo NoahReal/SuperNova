@@ -2,7 +2,7 @@
 id: extended-core-8
 title: Vaccination schedule, Fitness components and Warm-up
 unit: extended-core
-visuals: cmap:Vaccination schedule ; Fitness components ; Warm-up ; RICE ; Mental health crisis ; Health screening ; Drug safety ; Alcohol guidance | links
+visuals: photo:Screening (medicine) | links
 builds_on: extended-core-7
 ---
 

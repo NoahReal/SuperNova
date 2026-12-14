@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Justified true belief, Empiricism and Rationalism
 unit: extended-core
-visuals: cmap:Justified true belief ; Empiricism ; Rationalism ; Skepticism ; Metaphysics ; Free will ; Determinism ; Mind-body | links
+visuals: photo:Free will | links
 builds_on: extended-core-1
 photo_from: pre-course-philosophy-ethics/extended-core-2
 ---

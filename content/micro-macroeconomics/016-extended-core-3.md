@@ -2,7 +2,7 @@
 id: extended-core-3
 title: Price system, Surplus and Shortage
 unit: extended-core
-visuals: cmap:Price system ; Surplus ; Shortage ; Elasticity ; Revenue ; Production costs ; Competition ; Barriers to entry | links
+visuals: photo:Competition | links
 builds_on: extended-core-2
 photo_from: pre-course-economics/extended-core-3
 ---

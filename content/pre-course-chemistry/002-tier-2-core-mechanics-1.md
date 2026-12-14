@@ -2,7 +2,7 @@
 id: tier-2-core-mechanics-1
 title: Balancing equations, Limiting reagent and Molarity
 unit: tier-2-core-mechanics
-visuals: cmap:Balancing equations ; Limiting reagent ; Molarity ; pH ; Le Chatelier ; Enthalpy | links
+visuals: photo:Limiting reagent | links
 ---
 
 ## Why it matters

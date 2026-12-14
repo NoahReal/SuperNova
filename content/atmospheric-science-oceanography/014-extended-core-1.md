@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Earth layers, Plate tectonics and Plate boundaries
 unit: extended-core
-visuals: cmap:Earth layers ; Plate tectonics ; Plate boundaries ; Earthquakes ; Richter scale ; Volcano types ; Rock cycle ; Igneous rock | links
+visuals: photo:Plate tectonics | links
 photo_from: pre-course-earth-space-science/extended-core-1
 ---
 

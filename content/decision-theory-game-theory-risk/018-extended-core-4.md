@@ -2,7 +2,7 @@
 id: extended-core-4
 title: Expected value, Decision tree and Utility
 unit: extended-core
-visuals: cmap:Expected value ; Decision tree ; Utility ; Risk attitude ; Framing ; Loss aversion ; Overconfidence ; Planning fallacy | links
+visuals: photo:Risk aversion | links
 builds_on: extended-core-3
 photo_from: pre-course-logic-decision-theory/extended-core-4
 ---

@@ -2,7 +2,7 @@
 id: extended-core-4
 title: Imperialism, Slavery and Abolition
 unit: extended-core
-visuals: cmap:Imperialism ; Slavery ; Abolition ; Confederation Canada ; World War I ; Treaty of Versailles ; Great Depression ; Rise of fascism | map:Germany ; Canada | links
+visuals: photo:Imperialism | map:Germany ; Canada | links
 builds_on: extended-core-3
 ---
 

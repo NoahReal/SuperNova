@@ -2,7 +2,7 @@
 id: tier-3-pre-exam-readines-1
 title: Real vs nominal, Deadweight loss and Monetary policy
 unit: tier-3-pre-exam-readines
-visuals: cmap:Real vs nominal ; Deadweight loss ; Monetary policy ; Multiplier effect | links
+visuals: photo:Deadweight loss | links
 ---
 
 ## Why it matters

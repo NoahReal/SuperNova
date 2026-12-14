@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Inflation causes, Cost-push and Deflation
 unit: extended-core
-visuals: cmap:Inflation causes ; Cost-push ; Deflation ; Money ; Banks ; Interest ; Central bank tools ; Quantitative easing | links
+visuals: photo:Money | links
 builds_on: extended-core-4
 ---
 

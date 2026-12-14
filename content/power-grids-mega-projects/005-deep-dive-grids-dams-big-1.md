@@ -2,7 +2,7 @@
 id: deep-dive-grids-dams-big-1
 title: Grid frequency, Spinning reserve and Black start
 unit: deep-dive-grids-dams-big
-visuals: cmap:Grid frequency ; Spinning reserve ; Black start ; Demand response ; Smart grid ; Transmission siting ; Pumped hydro | links
+visuals: photo:Operating reserve | links
 ---
 
 ## Why it matters

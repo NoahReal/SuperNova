@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Health definition, Balanced diet and Macronutrients
 unit: extended-core
-visuals: cmap:Health definition ; Balanced diet ; Macronutrients ; Micronutrients ; Calories ; Fibre ; Hydration ; Sugar | links
+visuals: photo:Healthy diet | links
 photo_from: pre-course-health-basics/extended-core-1
 ---
 

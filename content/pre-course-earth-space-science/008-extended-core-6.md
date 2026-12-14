@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Carbon cycle, Ozone layer and Renewable energy
 unit: extended-core
-visuals: cmap:Carbon cycle ; Ozone layer ; Renewable energy ; Fossil fuels ; Soil ; Groundwater ; Glaciers ; Ice cores | links
+visuals: photo:Carbon cycle | links
 builds_on: extended-core-5
 ---
 

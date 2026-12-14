@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Economics, Microeconomics and Macroeconomics
 unit: extended-core
-visuals: cmap:Economics ; Microeconomics ; Macroeconomics ; Trade-offs ; Incentives ; Rational choice ; Sunk costs ; Specialization | links
+visuals: photo:Microeconomics | links
 photo_from: pre-course-economics/extended-core-1
 ---
 

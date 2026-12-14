@@ -2,7 +2,7 @@
 id: core-ideas-iix-2
 title: Kinetic energy, Momentum and Power
 unit: core-ideas-iix
-visuals: cmap:Kinetic energy ; Momentum ; Power ; Circuits: Ohm ; Waves ; Heat transfer | links
+visuals: photo:Kinetic energy | links
 builds_on: core-ideas-iix-1
 photo_from: pre-course-physics/core-ideas-ii-2
 ---

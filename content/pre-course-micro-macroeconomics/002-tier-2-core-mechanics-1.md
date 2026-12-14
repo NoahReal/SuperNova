@@ -2,7 +2,7 @@
 id: tier-2-core-mechanics-1
 title: Elasticity, Shifts of demand and Marginal analysis
 unit: tier-2-core-mechanics
-visuals: cmap:Elasticity ; Shifts of demand ; Marginal analysis ; Market structures ; Externalities ; Fiscal policy ; Monetary policy | links
+visuals: photo:Market structure | links
 ---
 
 ## Why it matters

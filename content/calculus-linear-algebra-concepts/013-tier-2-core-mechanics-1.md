@@ -2,7 +2,7 @@
 id: tier-2-core-mechanics-1
 title: Power rule, Chain rule and Product rule
 unit: tier-2-core-mechanics
-visuals: cmap:Power rule ; Chain rule ; Product rule ; Fundamental theorem ; Dot product ; Matrix multiplication ; Determinant | links
+visuals: photo:Product rule | links
 photo_from: pre-course-calculus-linear-algeb/tier-2-core-mechanics-1
 ---
 

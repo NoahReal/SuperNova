@@ -2,7 +2,7 @@
 id: core-ideas-ii-3
 title: Social loafing, Groupthink and Conflict
 unit: core-ideas-ii
-visuals: cmap:Social loafing ; Groupthink ; Conflict ; Leadership ; Power ; Organizational culture | links
+visuals: photo:Leadership | links
 builds_on: core-ideas-ii-2
 ---
 

@@ -2,7 +2,7 @@
 id: tier-2-core-mechanics-1
 title: Plate tectonics, Weathering and erosion and Greenhouse effect
 unit: tier-2-core-mechanics
-visuals: cmap:Plate tectonics ; Weathering and erosion ; Greenhouse effect ; Ocean currents ; Stars ; Light-years ; Gravity | links
+visuals: photo:Weathering | links
 ---
 
 ## Why it matters

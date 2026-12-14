@@ -2,7 +2,7 @@
 id: grid-mechanics-2
 title: HVDC, Interconnection queues and Capacity markets
 unit: grid-mechanics
-visuals: cmap:HVDC ; Interconnection queues ; Capacity markets ; Texas ERCOT ; Mega-project overruns | links
+visuals: photo:High-voltage direct current | links
 builds_on: grid-mechanics-1
 ---
 

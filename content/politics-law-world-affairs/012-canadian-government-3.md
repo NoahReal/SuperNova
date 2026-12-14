@@ -2,7 +2,7 @@
 id: canadian-government-3
 title: Elections, Minority government and Provinces and territories
 unit: canadian-government
-visuals: cmap:Elections ; Minority government ; Provinces and territories ; PEI government ; Municipal government ; Indigenous self-government | links
+visuals: photo:Election | links
 builds_on: canadian-government-2
 ---
 

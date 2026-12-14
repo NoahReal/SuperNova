@@ -2,7 +2,7 @@
 id: intl-organizations-2
 title: UNICEF, UNHCR and World Food Programme
 unit: intl-organizations
-visuals: cmap:UNICEF ; UNHCR ; World Food Programme ; IMF ; World Bank ; WTO ; NATO | map:Canada | links
+visuals: photo:International Monetary Fund | map:Canada | links
 builds_on: intl-organizations-1
 ---
 

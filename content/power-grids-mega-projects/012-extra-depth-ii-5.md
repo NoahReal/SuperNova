@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Hoover vs Itaipu, Burj Khalifa and Mega project
 unit: extra-depth-ii
-visuals: cmap:Hoover vs Itaipu ; Burj Khalifa ; Mega project ; Hinkley ; Gotthard ; Palm Islands | map:Switzerland ; Paraguay ; Brazil | links
+visuals: photo:Burj Khalifa | map:Switzerland ; Paraguay ; Brazil | links
 builds_on: extra-depth-ii-4
 ---
 

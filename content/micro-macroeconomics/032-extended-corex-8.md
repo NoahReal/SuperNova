@@ -2,7 +2,7 @@
 id: extended-corex-8
 title: Kinked demand, Phillips curve and Money supply
 unit: extended-corex
-visuals: cmap:Kinked demand ; Phillips curve ; Money supply ; Okun's law | links
+visuals: photo:Okun's law | links
 builds_on: extended-corex-7
 photo_from: pre-course-micro-macroeconomics/extended-core-8
 ---

@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Division of labour, Invisible hand and Market economy
 unit: extended-core
-visuals: cmap:Division of labour ; Invisible hand ; Market economy ; Command economy ; Mixed economy ; Circular flow ; Production possibilities ; Efficiency | links
+visuals: photo:Division of labour | links
 builds_on: extended-core-1
 photo_from: pre-course-economics/extended-core-2
 ---

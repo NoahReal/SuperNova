@@ -2,7 +2,7 @@
 id: ideologies-2
 title: Anarchism, Populism and Nationalism
 unit: ideologies
-visuals: cmap:Anarchism ; Populism ; Nationalism ; Fascism ; Green politics ; Feminism ; Centrism | links
+visuals: photo:Green politics | links
 builds_on: ideologies-1
 ---
 

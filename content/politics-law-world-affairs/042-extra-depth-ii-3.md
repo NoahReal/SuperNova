@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Absolute monarchy, Theocracy and Oligarchy
 unit: extra-depth-ii
-visuals: cmap:Absolute monarchy ; Theocracy ; Oligarchy ; Authoritarian ; Totalitarian ; Federalism ; Unitary state ; Separation powers | map:Saudi Arabia ; France ; Iran | links
+visuals: photo:Absolute monarchy | map:Saudi Arabia ; France ; Iran | links
 builds_on: extra-depth-ii-2
 photo_from: political-ideologies-systems-of/extra-depth-ii-3
 ---

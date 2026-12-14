@@ -2,7 +2,7 @@
 id: tier-1-foundations-1
 title: Earth layers, Rock cycle and Seasons
 unit: tier-1-foundations
-visuals: cmap:Earth layers ; Rock cycle ; Seasons ; Moon phases ; Solar system ; Water cycle ; Atmosphere | links
+visuals: photo:Rock cycle | links
 photo_from: pre-course-earth-space-science/tier-1-foundations-1
 ---
 

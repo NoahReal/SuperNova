@@ -2,7 +2,7 @@
 id: extra-practice-1
 title: Marketing concept, STP and Segmentation bases
 unit: extra-practice
-visuals: cmap:Marketing concept ; STP ; Segmentation bases ; Positioning ; Product levels ; Product life cycle ; Pricing strategies | links
+visuals: photo:Pricing strategy | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: tier-3-pre-exam-readines-1
 title: Geologic time, Universe age and Big Bang
 unit: tier-3-pre-exam-readines
-visuals: cmap:Geologic time ; Universe age ; Big Bang ; Evidence for tectonics ; Climate vs weather ; Renewable energy | links
+visuals: photo:Geologic time scale | links
 photo_from: pre-course-earth-space-science/tier-3-pre-exam-readines-1
 ---
 

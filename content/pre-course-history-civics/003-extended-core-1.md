@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Primary source, Secondary source and Causation
 unit: extended-core
-visuals: cmap:Primary source ; Secondary source ; Causation ; Bias ; Chronology ; Ancient Egypt ; Mesopotamia ; Greece | map:Greece ; Egypt | links
+visuals: photo:Secondary source | map:Greece ; Egypt | links
 ---
 
 ## Why it matters

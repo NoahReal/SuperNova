@@ -2,7 +2,7 @@
 id: extended-core-7
 title: Occam's razor, Thought experiment and Applied ethics
 unit: extended-core
-visuals: cmap:Occam's razor ; Thought experiment ; Applied ethics ; Consequentialism ; Doctrine of double effect ; Whistleblowing ; Privacy ; AI ethics | links
+visuals: photo:Thought experiment | links
 builds_on: extended-core-6
 ---
 

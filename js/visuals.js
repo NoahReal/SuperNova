@@ -160,6 +160,9 @@ const ECON = {
   elastic: ['Elastic and inelastic demand', 'A flat curve (elastic) means quantity reacts strongly to price; a steep one (inelastic) barely moves.'],
   ppf: ['The production possibilities frontier', 'Points on the curve use all resources; moving along it means giving up some of one good to get more of the other.'],
   cost: ['Cost curves', 'Marginal cost rises and cuts average total cost at its lowest point.'],
+  pitch: ['The pitch', 'About 105 by 68 metres. Fouls by defenders inside their own penalty area give a penalty kick from the spot, 11 metres out.'],
+  f433: ['A 4-3-3 formation', 'Four defenders, three midfielders and three forwards, with the team attacking to the right. Numbers are counted from the back, never including the goalkeeper.'],
+  offside: ['Offside', 'The attacker (blue) is offside: when the ball is played, he is in the opponents\' half and closer to their goal line than both the ball and the second-last defender (red).'],
   cycle: ['The business cycle', 'Economies grow along a rising trend but move through expansions, peaks, recessions and troughs.'],
   adas: ['Aggregate demand and supply', 'When total demand rises, output and the price level rise together, at least in the short run.'],
   phillips: ['The Phillips curve', 'In the short run, lower unemployment has tended to come with higher inflation.'],
@@ -199,6 +202,22 @@ export function econChart(kind) {
     g = ax('Real output', 'Price level') + line(80, 40, 280, 180, 'd faint', 'AD1') + line(120, 40, 300, 166, 'd', 'AD2') + line(80, 180, 280, 60, 's', 'SRAS') + dot(188, 115) + dot(209, 102) + `<path d="M150 70 l26 0" class="arrow" marker-end="url(#ah)"/>`;
   } else if (kind === 'phillips') {
     g = ax('Unemployment', 'Inflation') + `<path d="M70 40 Q 110 160 300 180" class="d" fill="none"/>` + dot(92, 84) + dot(200, 159) + `<text x="100" y="76" class="lab">Low jobless, high inflation</text><text x="186" y="144" class="lab">High jobless, low inflation</text>`;
+  } else if (kind === 'pitch' || kind === 'f433' || kind === 'offside') {
+    const X = m => 20 + m / 105 * 300, Yc = 110, Y = m => Yc + m / 68 * 190;     // metres to drawing units
+    const box = (d, w) => `<rect x="${X(0)}" y="${Y(-w / 2)}" width="${X(d) - X(0)}" height="${Y(w / 2) - Y(-w / 2)}" class="pl"/><rect x="${X(105 - d)}" y="${Y(-w / 2)}" width="${X(105) - X(105 - d)}" height="${Y(w / 2) - Y(-w / 2)}" class="pl"/>`;
+    g = `<rect x="${X(0)}" y="${Y(-34)}" width="300" height="190" class="pitch"/><rect x="${X(0)}" y="${Y(-34)}" width="300" height="190" class="pl"/><line x1="${X(52.5)}" y1="${Y(-34)}" x2="${X(52.5)}" y2="${Y(34)}" class="pl"/><circle cx="${X(52.5)}" cy="${Yc}" r="${9.15 / 105 * 300}" class="pl"/>`
+      + box(16.5, 40.3) + box(5.5, 18.3) + `<circle cx="${X(11)}" cy="${Yc}" r="1.8" class="pt"/><circle cx="${X(94)}" cy="${Yc}" r="1.8" class="pt"/><rect x="${X(0) - 5}" y="${Y(-3.66)}" width="5" height="${Y(3.66) - Y(-3.66)}" class="pl"/><rect x="${X(105)}" y="${Y(-3.66)}" width="5" height="${Y(3.66) - Y(-3.66)}" class="pl"/>`;
+    if (kind === 'pitch') g += `<text x="${X(8)}" y="${Y(-22)}" class="lab">Penalty area</text><text x="${X(6.5)}" y="${Y(-11)}" class="lab al">Goal area</text><text x="${X(12.5)}" y="${Yc + 4}" class="lab al">Penalty spot</text><text x="${X(52.5) + 4}" y="${Y(-30)}" class="lab">Halfway line</text><text x="${X(52.5)}" y="${Yc + 46}" text-anchor="middle" class="lab">Centre circle</text>`;
+    if (kind === 'f433') {
+      const P = [[5, 0, 'GK'], [20, 24, 'RB'], [17, 8, 'CB'], [17, -8, 'CB'], [20, -24, 'LB'], [36, 15, 'CM'], [32, 0, 'DM'], [36, -15, 'CM'], [50, 24, 'RW'], [54, 0, 'ST'], [50, -24, 'LW']];
+      g += P.map(([x, y, t]) => `<circle cx="${X(x)}" cy="${Y(y)}" r="8.5" class="dot d"/><text x="${X(x)}" y="${Y(y) + 2.6}" text-anchor="middle" class="pin">${t}</text>`).join('') + `<path d="M${X(62)} ${Yc} l26 0" class="arrow" marker-end="url(#ah)"/><text x="${X(62)}" y="${Yc - 6}" class="lab al">Attacking</text>`;
+    }
+    if (kind === 'offside') {
+      const dl = X(84);
+      g += `<line x1="${dl}" y1="${Y(-34)}" x2="${dl}" y2="${Y(34)}" class="dash"/><text x="${dl - 4}" y="${Y(-30)}" text-anchor="end" class="lab al">second-last defender</text>`
+        + `<circle cx="${X(102)}" cy="${Yc}" r="6" class="dot s"/><circle cx="${dl}" cy="${Y(10)}" r="6" class="dot s"/><circle cx="${X(80)}" cy="${Y(-14)}" r="6" class="dot s"/>`
+        + `<circle cx="${X(60)}" cy="${Y(-6)}" r="6" class="dot d"/><circle cx="${X(89)}" cy="${Y(-6)}" r="6" class="dot d"/><path d="M${X(61.5)} ${Y(-6)} L${X(86)} ${Y(-6)}" class="arrow" marker-end="url(#ah)"/><text x="${X(60)}" y="${Y(-6) + 18}" text-anchor="middle" class="lab al">passer</text><text x="${X(89)}" y="${Y(-6) - 10}" text-anchor="middle" class="lab">Offside</text>`;
+    }
   } else if (kind === 'flow') {
     g = `<rect x="20" y="85" width="100" height="50" rx="10" class="box"/><text x="70" y="115" text-anchor="middle" class="lab">Households</text><rect x="220" y="85" width="100" height="50" rx="10" class="box"/><text x="270" y="115" text-anchor="middle" class="lab">Firms</text>`
       + `<path d="M120 95 C 160 40, 180 40, 220 95" class="d" fill="none" marker-end="url(#ah)"/><text x="170" y="46" text-anchor="middle" class="lab d">Spending</text><path d="M220 125 C 180 180, 160 180, 120 125" class="s" fill="none" marker-end="url(#ah)"/><text x="170" y="192" text-anchor="middle" class="lab s">Wages</text>`

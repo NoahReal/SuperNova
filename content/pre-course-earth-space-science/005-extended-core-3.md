@@ -2,7 +2,7 @@
 id: extended-core-3
 title: Ocean currents, Tides and El Nino
 unit: extended-core
-visuals: cmap:Ocean currents ; Tides ; El Nino ; Fossils ; Geologic time ; Radiometric dating ; Half-life ; Solar system | links
+visuals: photo:Ocean current | links
 builds_on: extended-core-2
 ---
 

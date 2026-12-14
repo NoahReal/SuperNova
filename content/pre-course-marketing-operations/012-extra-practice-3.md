@@ -2,7 +2,7 @@
 id: extra-practice-3
 title: Marketing research, SWOT and Ansoff matrix
 unit: extra-practice
-visuals: cmap:Marketing research ; SWOT ; Ansoff matrix ; Customer lifetime value ; Operations basics ; Capacity utilization ; Bottleneck | links
+visuals: photo:Ansoff matrix | links
 builds_on: extra-practice-2
 ---
 

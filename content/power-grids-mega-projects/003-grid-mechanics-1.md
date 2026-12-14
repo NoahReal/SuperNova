@@ -2,7 +2,7 @@
 id: grid-mechanics-1
 title: Baseload vs peaking, Merit order and Frequency balance
 unit: grid-mechanics
-visuals: cmap:Baseload vs peaking ; Merit order ; Frequency balance ; Capacity factor ; Transmission losses | links
+visuals: photo:Merit order | links
 ---
 
 ## Why it matters

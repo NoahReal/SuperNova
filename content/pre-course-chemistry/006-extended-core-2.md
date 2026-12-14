@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Electron shells, Valence electrons and Periodic groups
 unit: extended-core
-visuals: cmap:Electron shells ; Valence electrons ; Periodic groups ; Noble gases ; Metals ; Ions ; Ionic compounds ; Covalent compounds | links
+visuals: photo:Valence electron | links
 builds_on: extended-core-1
 ---
 

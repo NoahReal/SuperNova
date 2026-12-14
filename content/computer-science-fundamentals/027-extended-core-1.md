@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Computer, CPU and RAM
 unit: extended-core
-visuals: cmap:Computer ; CPU ; RAM ; Storage ; Operating system ; Binary ; Bit and byte ; Source code | links
+visuals: photo:Random-access memory | links
 photo_from: pre-course-computer-science/extended-core-1
 ---
 

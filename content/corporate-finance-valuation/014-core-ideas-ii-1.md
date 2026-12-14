@@ -2,7 +2,7 @@
 id: core-ideas-ii-1
 title: Time value of money, Compounding and Present value
 unit: core-ideas-ii
-visuals: cmap:Time value of money ; Compounding ; Present value ; NPV ; IRR ; Risk and return | links
+visuals: photo:Compounding | links
 photo_from: pre-course-finance/core-ideas-ii-1
 ---
 

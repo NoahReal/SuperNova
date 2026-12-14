@@ -2,7 +2,7 @@
 id: tier-1-foundations-1
 title: Primary source, Secondary source and Chronology
 unit: tier-1-foundations
-visuals: cmap:Primary source ; Secondary source ; Chronology ; Causation ; Bias ; Government types ; Rights and responsibilities | links
+visuals: photo:Primary source | links
 ---
 
 ## Why it matters

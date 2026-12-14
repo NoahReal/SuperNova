@@ -2,7 +2,7 @@
 id: us-government-1
 title: Constitution, Bill of Rights and Three branches
 unit: us-government
-visuals: cmap:Constitution ; Bill of Rights ; Three branches ; Congress ; President ; Supreme Court | links
+visuals: photo:Constitution | links
 ---
 
 ## Why it matters

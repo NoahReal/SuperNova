@@ -2,7 +2,7 @@
 id: tier-1-foundations-1
 title: Latitude and longitude, Map scale and Hemispheres
 unit: tier-1-foundations
-visuals: cmap:Latitude and longitude ; Map scale ; Hemispheres ; Continents ; Climate vs weather ; Physical vs human geography ; Time zones | links
+visuals: photo:Latitude | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: global-conflicts-1
 title: Russia-Ukraine war, Iran war and Israel-Gaza war
 unit: global-conflicts
-visuals: cmap:Russia-Ukraine war ; Iran war ; Israel-Gaza war ; Israel-Lebanon (Hezbollah) ; Sudan civil war ; Myanmar civil war | map:Ukraine ; Lebanon ; Myanmar ; Russia ; Israel ; Sudan ; Iran | links
+visuals: photo:Russo-Ukrainian war | map:Ukraine ; Lebanon ; Myanmar ; Russia ; Israel ; Sudan ; Iran | links
 ---
 
 ## Why it matters

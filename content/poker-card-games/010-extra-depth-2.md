@@ -2,7 +2,7 @@
 id: extra-depth-2
 title: Bankroll, Tilt and Texas Holdem
 unit: extra-depth
-visuals: cmap:Bankroll ; Tilt ; Texas Holdem ; Betting rounds ; Blinds ; Ante ; Check-raise ; Showdown | links
+visuals: photo:Coin wrapper | links
 builds_on: extra-depth-1
 ---
 

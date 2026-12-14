@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Physics, SI units and Speed
 unit: extended-core
-visuals: cmap:Physics ; SI units ; Speed ; Velocity ; Acceleration ; Free fall ; Projectile ; Inertia | links
+visuals: photo:International System of Units | links
 ---
 
 ## Why it matters

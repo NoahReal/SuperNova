@@ -2,7 +2,7 @@
 id: extended-core-4
 title: Gas giants, Sun and Moon phases
 unit: extended-core
-visuals: cmap:Gas giants ; Sun ; Moon phases ; Eclipses ; Orbits ; Gravity ; Light-year ; Stars | links
+visuals: photo:Gas giant | links
 builds_on: extended-core-3
 photo_from: pre-course-earth-space-science/extended-core-4
 ---

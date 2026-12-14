@@ -2,7 +2,7 @@
 id: strategy-odds-1
 title: Hand rankings, Bluffing and Expected value in poker
 unit: strategy-odds
-visuals: cmap:Hand rankings ; Bluffing ; Expected value in poker ; Blackjack basic strategy ; Card counting ; Bridge bidding ; Trick-taking | links
+visuals: photo:Card counting | links
 ---
 
 ## Why it matters

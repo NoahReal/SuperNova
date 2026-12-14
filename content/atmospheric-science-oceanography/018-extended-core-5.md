@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Galaxy, Big Bang and Expansion
 unit: extended-core
-visuals: cmap:Galaxy ; Big Bang ; Expansion ; Black hole ; Asteroids and comets ; Meteor ; Satellites ; Climate change | links
+visuals: photo:Galaxy | links
 builds_on: extended-core-4
 photo_from: pre-course-earth-space-science/extended-core-5
 ---

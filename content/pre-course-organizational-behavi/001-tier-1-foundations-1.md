@@ -2,7 +2,7 @@
 id: tier-1-foundations-1
 title: What OB studies, Personality traits and Attribution
 unit: tier-1-foundations
-visuals: cmap:What OB studies ; Personality traits ; Attribution ; Motivation ; Group vs team | links
+visuals: photo:Motivation | links
 ---
 
 ## Why it matters

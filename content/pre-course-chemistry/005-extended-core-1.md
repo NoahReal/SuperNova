@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Matter, Element and Compound
 unit: extended-core
-visuals: cmap:Matter ; Element ; Compound ; Mixture ; Physical change ; Chemical change ; Atomic number ; Mass number | links
+visuals: photo:Chemical reaction | links
 ---
 
 ## Why it matters

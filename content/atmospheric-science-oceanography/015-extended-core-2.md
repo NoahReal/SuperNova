@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Sedimentary rock, Metamorphic rock and Weathering
 unit: extended-core
-visuals: cmap:Sedimentary rock ; Metamorphic rock ; Weathering ; Water cycle ; Atmosphere ; Greenhouse effect ; Climate vs weather ; Seasons | links
+visuals: photo:Sedimentary rock | links
 builds_on: extended-core-1
 photo_from: pre-course-earth-space-science/extended-core-2
 ---

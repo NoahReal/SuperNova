@@ -1168,5 +1168,41 @@
   "link": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
   "w": 500,
   "h": 313
+ },
+ "economics": {
+  "kind": "photo",
+  "src": "img/covers/micro-macroeconomics.webp",
+  "alt": "Bazaar",
+  "credit": "Antonio Cristofaro · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Turkey_%2868742801%29.jpeg",
+  "w": 330,
+  "h": 221
+ },
+ "canada": {
+  "kind": "photo",
+  "src": "img/covers/canadian-history-government-geog.webp",
+  "alt": "Parliament Hill",
+  "credit": "Wladyslaw · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ottawa_-_ON_-_Stadtansicht.jpg",
+  "w": 500,
+  "h": 240
+ },
+ "chemistry-physics": {
+  "kind": "photo",
+  "src": "img/covers/everyday-chemistry-physics.webp",
+  "alt": "Laboratory glassware",
+  "credit": "Tweenk · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Lab_glassware.jpg",
+  "w": 330,
+  "h": 258
+ },
+ "football": {
+  "kind": "photo",
+  "src": "img/covers/football-soccer.webp",
+  "alt": "Wembley Stadium",
+  "credit": "Arne Müseler · CC BY-SA 3.0 de",
+  "link": "https://commons.wikimedia.org/wiki/File:London_Wembley.jpg",
+  "w": 640,
+  "h": 479
  }
 }

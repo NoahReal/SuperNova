@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Texas 2021, Hydro Quebec and James Bay
 unit: extra-depth-ii
-visuals: cmap:Texas 2021 ; Hydro Quebec ; James Bay ; Three Gorges ; Hoover Dam ; Churchill Falls ; Nuclear ; CANDU | map:China | links
+visuals: photo:James Bay | map:China | links
 builds_on: extra-depth-ii-1
 ---
 

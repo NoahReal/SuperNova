@@ -2,7 +2,7 @@
 id: extended-core-3
 title: International Date Line, Continents and Oceans
 unit: extended-core
-visuals: cmap:International Date Line ; Continents ; Oceans ; Largest country ; Canada provinces ; Canada capital ; Atlantic Canada ; Great Lakes | map:Russia ; Canada | links
+visuals: photo:International Date Line | map:Russia ; Canada | links
 builds_on: extended-core-2
 ---
 

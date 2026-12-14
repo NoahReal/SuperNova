@@ -2,7 +2,7 @@
 id: tier-1-foundations-1
 title: Atom structure, Periodic trends and Ionic vs covalent
 unit: tier-1-foundations
-visuals: cmap:Atom structure ; Periodic trends ; Ionic vs covalent ; Mole ; States of matter | links
+visuals: photo:Periodic trends | links
 photo_from: pre-course-chemistry/tier-1-foundations-1
 ---
 

@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Privity, Assignment and Sale of goods
 unit: extended-core
-visuals: cmap:Privity ; Assignment ; Sale of goods ; Consumer protection ; Employment law ; Wrongful dismissal | links
+visuals: photo:Sales | links
 builds_on: extended-core-1
 photo_from: pre-course-business-law/extended-core-2
 ---

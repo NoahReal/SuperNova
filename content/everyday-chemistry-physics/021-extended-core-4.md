@@ -2,7 +2,7 @@
 id: extended-core-4
 title: Kelvin, Stoichiometry and Percent yield
 unit: extended-core
-visuals: cmap:Kelvin ; Stoichiometry ; Percent yield ; Reaction types ; Redox ; Electrochemistry ; Acid ; Base | links
+visuals: photo:Kelvin | links
 builds_on: extended-core-3
 photo_from: pre-course-chemistry/extended-core-4
 ---

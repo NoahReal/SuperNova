@@ -2,7 +2,7 @@
 id: extended-core-7
 title: Monsoon, Tundra and Biodiversity
 unit: extended-core
-visuals: cmap:Monsoon ; Tundra ; Biodiversity ; Natural resources ; Borders ; Landlocked ; Capital cities | map:Australia | links
+visuals: photo:Tundra | map:Australia | links
 builds_on: extended-core-6
 ---
 

@@ -2,7 +2,7 @@
 id: legal-concepts-2
 title: Due process, Mens rea and actus reus and Contract
 unit: legal-concepts
-visuals: cmap:Due process ; Mens rea and actus reus ; Contract ; Tort ; Negligence ; Corporation ; Agency | links
+visuals: photo:Corporation | links
 builds_on: legal-concepts-1
 ---
 

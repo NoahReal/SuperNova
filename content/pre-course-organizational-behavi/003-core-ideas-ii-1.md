@@ -2,7 +2,7 @@
 id: core-ideas-ii-1
 title: Levels of OB, Attitudes and Job satisfaction
 unit: core-ideas-ii
-visuals: cmap:Levels of OB ; Attitudes ; Job satisfaction ; Personality ; Perception ; Self-serving bias ; Halo effect | links
+visuals: photo:Job satisfaction | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Latitude, Longitude and Equator
 unit: extended-core
-visuals: cmap:Latitude ; Longitude ; Equator ; Prime meridian ; Hemispheres ; Map scale ; Projection ; Mercator | map:Canada | links
+visuals: photo:Longitude | map:Canada | links
 ---
 
 ## Why it matters

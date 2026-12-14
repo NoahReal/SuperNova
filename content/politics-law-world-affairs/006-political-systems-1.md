@@ -2,7 +2,7 @@
 id: political-systems-1
 title: Parliamentary democracy, Presidential democracy and Semi-presidential
 unit: political-systems
-visuals: cmap:Parliamentary democracy ; Presidential democracy ; Semi-presidential ; Constitutional monarchy ; Absolute monarchy ; Federal system ; Unitary system ; One-party state | map:Vatican City ; Saudi Arabia ; North Korea ; Eswatini ; Vietnam ; Brunei ; China ; Cuba | links
+visuals: photo:Federalism | map:Vatican City ; Saudi Arabia ; North Korea ; Eswatini ; Vietnam ; Brunei ; China ; Cuba | links
 ---
 
 ## Why it matters

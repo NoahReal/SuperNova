@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Function, Domain and range and Slope
 unit: extended-core
-visuals: cmap:Function ; Domain and range ; Slope ; Linear function ; Quadratic ; Composition ; Inverse function ; Exponential | links
+visuals: photo:Slope | links
 photo_from: pre-course-calculus-linear-algeb/extended-core-1
 ---
 

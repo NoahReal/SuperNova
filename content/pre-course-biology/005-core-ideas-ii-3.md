@@ -2,7 +2,7 @@
 id: core-ideas-ii-3
 title: Photosynthesis, Cellular respiration and Enzymes
 unit: core-ideas-ii
-visuals: cmap:Photosynthesis ; Cellular respiration ; Enzymes ; Homeostasis ; Negative feedback ; Ecosystem energy | links
+visuals: photo:Negative feedback | links
 builds_on: core-ideas-ii-2
 ---
 

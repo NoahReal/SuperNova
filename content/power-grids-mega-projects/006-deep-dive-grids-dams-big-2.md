@@ -2,7 +2,7 @@
 id: deep-dive-grids-dams-big-2
 title: Rooftop solar and net metering, Rolling blackouts and 2003 Northeast blackout
 unit: deep-dive-grids-dams-big
-visuals: cmap:Rooftop solar and net metering ; Rolling blackouts ; 2003 Northeast blackout ; Three Gorges Dam ; Hydro vs thermal ; Offshore wind ; Capital intensity | map:China | links
+visuals: photo:Rooftop solar power | map:China | links
 builds_on: deep-dive-grids-dams-big-1
 ---
 

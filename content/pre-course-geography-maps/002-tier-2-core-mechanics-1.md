@@ -2,7 +2,7 @@
 id: tier-2-core-mechanics-1
 title: Map projections, Topography and Climate zones
 unit: tier-2-core-mechanics
-visuals: cmap:Map projections ; Topography ; Climate zones ; Plate tectonics ; Population distribution ; Urbanisation ; Resources | links
+visuals: photo:Map projection | links
 ---
 
 ## Why it matters

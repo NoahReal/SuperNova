@@ -2,7 +2,7 @@
 id: how-power-works-1
 title: Separation of powers (deep dive), Parliamentary vs presidential and Judicial review
 unit: how-power-works
-visuals: cmap:Separation of powers (deep dive) ; Parliamentary vs presidential ; Judicial review ; First-past-the-post (deep dive) ; Proportional representation (deep dive) ; NATO (deep dive) ; UN Security Council (deep dive) ; International Criminal Court (deep dive) | map:Russia ; France ; China | links
+visuals: photo:International Criminal Court | map:Russia ; France ; China | links
 ---
 
 ## Why it matters

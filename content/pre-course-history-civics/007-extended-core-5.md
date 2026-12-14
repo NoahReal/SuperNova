@@ -2,7 +2,7 @@
 id: extended-core-5
 title: World War II, Holocaust and United Nations
 unit: extended-core
-visuals: cmap:World War II ; Holocaust ; United Nations ; Cold War ; Decolonization ; Civil rights ; Berlin Wall ; Soviet collapse | links
+visuals: photo:Cold War | links
 builds_on: extended-core-4
 ---
 

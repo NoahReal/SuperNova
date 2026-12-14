@@ -2,7 +2,7 @@
 id: core-ideas-iii-1
 title: Marketing research, Survey and Brand
 unit: core-ideas-iii
-visuals: cmap:Marketing research ; Survey ; Brand ; Packaging ; Services ; B2B | links
+visuals: photo:Brand | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Change, Resistance and Structure
 unit: extended-core
-visuals: cmap:Change ; Resistance ; Structure ; Culture ; Diversity ; Communication | links
+visuals: photo:Structure | links
 builds_on: extended-core-1
 ---
 

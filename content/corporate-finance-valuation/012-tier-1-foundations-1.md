@@ -2,7 +2,7 @@
 id: tier-1-foundations-1
 title: Time value of money, Present and future value and Risk and return
 unit: tier-1-foundations
-visuals: cmap:Time value of money ; Present and future value ; Risk and return ; Stocks vs bonds ; Interest rate effect | links
+visuals: photo:Present | links
 photo_from: pre-course-finance/tier-1-foundations-1
 ---
 

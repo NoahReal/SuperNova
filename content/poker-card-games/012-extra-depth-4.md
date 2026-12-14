@@ -2,7 +2,7 @@
 id: extra-depth-4
 title: Card counting, House edge and Solitaire
 unit: extra-depth
-visuals: cmap:Card counting ; House edge ; Solitaire ; Rummy ; Cribbage ; Hearts | links
+visuals: photo:Casino game | links
 builds_on: extra-depth-3
 ---
 

@@ -2,7 +2,7 @@
 id: core-ideas-ii-2
 title: Array vs linked list, Hash tables and Recursion
 unit: core-ideas-ii
-visuals: cmap:Array vs linked list ; Hash tables ; Recursion ; Git ; HTTP ; Databases | links
+visuals: photo:Hash table | links
 builds_on: core-ideas-ii-1
 photo_from: pre-course-computer-science/core-ideas-ii-2
 ---

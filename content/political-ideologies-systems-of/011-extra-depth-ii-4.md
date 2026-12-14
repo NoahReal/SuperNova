@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Parliamentary, Presidential and FPTP
 unit: extra-depth-ii
-visuals: cmap:Parliamentary ; Presidential ; FPTP ; Proportional ; Duverger ; Left right ; Welfare state ; Rule of law | links
+visuals: photo:First-past-the-post voting | links
 builds_on: extra-depth-ii-3
 ---
 

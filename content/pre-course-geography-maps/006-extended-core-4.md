@@ -2,7 +2,7 @@
 id: extended-core-4
 title: Rocky Mountains, Canadian Shield and Prairies
 unit: extended-core
-visuals: cmap:Rocky Mountains ; Canadian Shield ; Prairies ; Amazon ; Nile ; Sahara ; Antarctica ; Himalayas | map:United States ; Canada ; Egypt | links
+visuals: photo:Prairie | map:United States ; Canada ; Egypt | links
 builds_on: extended-core-3
 ---
 

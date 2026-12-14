@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Gambler's fallacy, Hot hand and Survivorship bias
 unit: extended-core
-visuals: cmap:Gambler's fallacy ; Hot hand ; Survivorship bias ; Correlation vs cause ; Occam ; Game theory ; Nash equilibrium ; Zero-sum | links
+visuals: photo:Survivorship bias | links
 builds_on: extended-core-4
 photo_from: pre-course-logic-decision-theory/extended-core-5
 ---

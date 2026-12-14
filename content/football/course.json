@@ -1,0 +1,53 @@
+{
+ "id": "football",
+ "title": "Football (Soccer)",
+ "promise": "The world's most popular sport from the ground up: the rules and offside, positions and tactics, how leagues and cups work, the great clubs and players, and the history of the World Cup through Spain's win in 2026.",
+ "accent": "#2f6f4f",
+ "group": "Sports",
+ "order": 100,
+ "timeline": false,
+ "units": [
+  {
+   "id": "game",
+   "title": "How the game works",
+   "question": "What are the rules, and why do they matter?",
+   "level": "basic"
+  },
+  {
+   "id": "positions",
+   "title": "Positions and tactics",
+   "question": "What does each player do, and how do teams line up?",
+   "level": "basic"
+  },
+  {
+   "id": "world",
+   "title": "How football is organised",
+   "question": "Who runs football, and how do leagues and cups fit together?",
+   "level": "basic"
+  },
+  {
+   "id": "clubs",
+   "title": "The great clubs and rivalries",
+   "question": "Which clubs matter most, and why do their fans hate each other?",
+   "level": "moderate"
+  },
+  {
+   "id": "legends",
+   "title": "The greatest players",
+   "question": "Who are the players every fan argues about?",
+   "level": "moderate"
+  },
+  {
+   "id": "history",
+   "title": "Trophies and history",
+   "question": "How did the game grow, and who has won what?",
+   "level": "advanced"
+  },
+  {
+   "id": "business",
+   "title": "Money, managers and the modern game",
+   "question": "How have money, coaching and data changed football?",
+   "level": "advanced"
+  }
+ ]
+}

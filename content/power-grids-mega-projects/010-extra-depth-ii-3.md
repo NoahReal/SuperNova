@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Bruce, Chernobyl and Fukushima
 unit: extra-depth-ii
-visuals: cmap:Bruce ; Chernobyl ; Fukushima ; Solar ; Wind ; Storage ; Pumped hydro ; Capacity factor | map:Ukraine ; Japan | links
+visuals: photo:Bruce | map:Ukraine ; Japan | links
 builds_on: extra-depth-ii-2
 ---
 
