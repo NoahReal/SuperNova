@@ -2,7 +2,7 @@
 id: blackjack-1
 title: Blackjack rules, House edge and Basic strategy
 unit: blackjack
-visuals: cmap:Blackjack rules ; House edge ; Basic strategy ; Hit or stand 12 vs 2 ; Soft totals ; Always split aces and eights ; Never take insurance ; Hi-Lo card counting | links
+visuals: photo:Blackjack | links
 ---
 
 ## Why it matters

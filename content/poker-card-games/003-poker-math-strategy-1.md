@@ -2,7 +2,7 @@
 id: poker-math-strategy-1
 title: Outs, Rule of 2 and 4 and Pot odds
 unit: poker-math-strategy
-visuals: cmap:Outs ; Rule of 2 and 4 ; Pot odds ; Implied odds ; Position ; Starting hand selection | links
+visuals: photo:Out (baseball) | links
 ---
 
 ## Why it matters

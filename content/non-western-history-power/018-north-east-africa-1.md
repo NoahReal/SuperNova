@@ -2,7 +2,7 @@
 id: north-east-africa-1
 title: Ancient Egypt Nile, Kingdom of Kush and Carthage
 unit: north-east-africa
-visuals: cmap:Ancient Egypt Nile ; Kingdom of Kush ; Carthage ; Aksum ; Fatimids and Cairo | map:India ; Egypt | links
+visuals: photo:Carthage | map:India ; Egypt | links
 ---
 
 ## Why it matters

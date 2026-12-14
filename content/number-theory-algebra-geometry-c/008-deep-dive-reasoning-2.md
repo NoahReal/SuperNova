@@ -2,7 +2,7 @@
 id: deep-dive-reasoning-2
 title: Pythagorean theorem, Exponents and Logarithms
 unit: deep-dive-reasoning
-visuals: cmap:Pythagorean theorem ; Exponents ; Logarithms ; Area and perimeter | links
+visuals: photo:Pythagorean theorem | links
 builds_on: deep-dive-reasoning-1
 ---
 

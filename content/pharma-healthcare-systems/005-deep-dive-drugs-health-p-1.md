@@ -2,7 +2,7 @@
 id: deep-dive-drugs-health-p-1
 title: Clinical trial phases, Cost of drug development and Patent protection
 unit: deep-dive-drugs-health-p
-visuals: cmap:Clinical trial phases ; Cost of drug development ; Patent protection ; Evergreening ; Generic substitution ; Drug pricing in the US ; Rebates | links
+visuals: photo:Patent | links
 ---
 
 ## Why it matters

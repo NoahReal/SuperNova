@@ -2,7 +2,7 @@
 id: architectures-1
 title: Convolutional neural network (CNN), Convolution and filters and Pooling
 unit: architectures
-visuals: cmap:Convolutional neural network (CNN) ; Convolution and filters ; Pooling ; Recurrent neural network (RNN) ; LSTM ; Attention mechanism | links
+visuals: photo:Convolution | links
 photo_from: neural-networks-deep-learning/architectures-1
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Rubber, Biodegradable and Microplastics
 unit: extra-depth-ii
-visuals: cmap:Rubber ; Biodegradable ; Microplastics ; Cracking ; Distillation ; Haber ; Contact process | links
+visuals: photo:Natural rubber | links
 builds_on: extra-depth-ii-3
 ---
 

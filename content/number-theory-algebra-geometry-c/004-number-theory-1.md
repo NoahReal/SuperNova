@@ -2,7 +2,7 @@
 id: number-theory-1
 title: Prime numbers, Fundamental theorem and GCD
 unit: number-theory
-visuals: cmap:Prime numbers ; Fundamental theorem ; GCD ; Modular arithmetic ; Fermat's little theorem ; RSA ; Infinite primes ; Perfect numbers | links
+visuals: photo:Modular arithmetic | links
 ---
 
 ## Why it matters

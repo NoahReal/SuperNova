@@ -2,7 +2,7 @@
 id: great-works-of-philosoph-1
 title: The Republic, Apology and Nicomachean Ethics
 unit: great-works-of-philosoph
-visuals: cmap:The Republic ; Apology ; Nicomachean Ethics ; Politics ; Meditations ; Consolation of Philosophy ; The Prince | links
+visuals: photo:Politics | links
 ---
 
 ## Why it matters

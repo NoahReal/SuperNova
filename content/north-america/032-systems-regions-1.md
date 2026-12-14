@@ -2,7 +2,7 @@
 id: systems-regions-1
 title: How the US and Canada govern themselves
 unit: systems-regions
-visuals: cmap:US federalism ; Electoral College ; Great Lakes (deep dive) ; Mississippi basin ; Rocky Mountains (deep dive) ; Silicon Valley (deep dive) ; Canadian provinces ; Quebec (deep dive) | map:Mexico ; Canada | links
+visuals: photo:Great Lakes | map:Mexico ; Canada | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: algebra-geometry-1
 title: Quadratic formula, Discriminant and Fundamental theorem of algebra
 unit: algebra-geometry
-visuals: cmap:Quadratic formula ; Discriminant ; Fundamental theorem of algebra ; Logarithm ; Linear independence ; Pythagorean theorem | links
+visuals: photo:Linear independence | links
 ---
 
 ## Why it matters

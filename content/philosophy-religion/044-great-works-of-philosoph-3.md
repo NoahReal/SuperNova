@@ -2,7 +2,7 @@
 id: great-works-of-philosoph-3
 title: An Essay Concerning Human…, A Treatise of Human Nature and The Social Contract
 unit: great-works-of-philosoph
-visuals: cmap:An Essay Concerning Human Understanding ; A Treatise of Human Nature ; The Social Contract ; Candide ; Critique of Pure Reason ; Groundwork of the Metaphysics of Morals ; The Wealth of Nations | links
+visuals: photo:A Treatise of Human Nature | links
 builds_on: great-works-of-philosoph-2
 ---
 

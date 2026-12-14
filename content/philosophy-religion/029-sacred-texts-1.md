@@ -2,7 +2,7 @@
 id: sacred-texts-1
 title: Torah, Tanakh (Hebrew Bible) and Talmud
 unit: sacred-texts
-visuals: cmap:Torah ; Tanakh (Hebrew Bible) ; Talmud ; Bible (Old and New Testaments) ; Quran ; Hadith | links
+visuals: photo:Torah | links
 ---
 
 ## Why it matters

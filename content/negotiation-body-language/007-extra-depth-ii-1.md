@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: BATNA, ZOPA and Reservation point
 unit: extra-depth-ii
-visuals: cmap:BATNA ; ZOPA ; Reservation point ; Anchoring ; Interests vs positions ; Principled ; Distributive ; Integrative | links
+visuals: photo:Anchor | links
 ---
 
 ## Why it matters

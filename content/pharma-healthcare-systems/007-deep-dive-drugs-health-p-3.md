@@ -2,7 +2,7 @@
 id: deep-dive-drugs-health-p-3
 title: Preventive care economics, Hospital pricing and Biotech funding
 unit: deep-dive-drugs-health-p
-visuals: cmap:Preventive care economics ; Hospital pricing ; Biotech funding ; Orphan drug incentives ; Medical device regulation ; Global drug access ; Nurse and doctor shortages | links
+visuals: photo:Nursing | links
 builds_on: deep-dive-drugs-health-p-2
 ---
 

@@ -2,7 +2,7 @@
 id: cities-4
 title: American cities of tech, trade and the South
 unit: cities
-visuals: cmap:San Antonio ; San Diego ; Dallas ; San Francisco ; Seattle ; Boston ; Miami ; Atlanta | links
+visuals: photo:San Antonio | links
 builds_on: cities-3
 ---
 

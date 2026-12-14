@@ -2,7 +2,7 @@
 id: theology-terms-4
 title: Dharma, Samsara and Moksha
 unit: theology-terms
-visuals: cmap:Dharma ; Samsara ; Moksha ; Nirvana ; Four Noble Truths ; Ahimsa ; Atman and Brahman | links
+visuals: photo:Saṃsāra | links
 builds_on: theology-terms-3
 ---
 

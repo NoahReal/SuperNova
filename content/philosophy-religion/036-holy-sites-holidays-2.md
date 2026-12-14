@@ -2,7 +2,7 @@
 id: holy-sites-holidays-2
 title: Christmas, Easter and Ramadan
 unit: holy-sites-holidays
-visuals: cmap:Christmas ; Easter ; Ramadan ; Eid al-Adha ; Passover (Pesach) ; Yom Kippur ; Rosh Hashanah ; Hanukkah | map:Egypt | links
+visuals: photo:Christmas | map:Egypt | links
 builds_on: holy-sites-holidays-1
 ---
 

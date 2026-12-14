@@ -2,7 +2,7 @@
 id: deep-dive-more-chemistry-2
 title: Vulcanization, Thermoplastic vs thermoset and Haber-Bosch
 unit: deep-dive-more-chemistry
-visuals: cmap:Vulcanization ; Thermoplastic vs thermoset ; Haber-Bosch ; Cracking ; Fractional distillation ; Soap chemistry ; Catalytic converter | links
+visuals: photo:Haber–Bosch process | links
 builds_on: deep-dive-more-chemistry-1
 ---
 

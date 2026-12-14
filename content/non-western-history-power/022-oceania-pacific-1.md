@@ -2,7 +2,7 @@
 id: oceania-pacific-1
 title: Polynesian navigation, Polynesian triangle and Rapa Nui
 unit: oceania-pacific
-visuals: cmap:Polynesian navigation ; Polynesian triangle ; Rapa Nui ; Maori and Treaty of Waitangi ; Aboriginal Australia ; Captain Cook ; Pacific nuclear testing ; Hawaii annexation | map:New Zealand ; Australia | links
+visuals: photo:Polynesian navigation | map:New Zealand ; Australia | links
 ---
 
 ## Why it matters

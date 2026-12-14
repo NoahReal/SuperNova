@@ -2,7 +2,7 @@
 id: sacred-texts-3
 title: Guru Granth Sahib, Tao Te Ching and Analects
 unit: sacred-texts
-visuals: cmap:Guru Granth Sahib ; Tao Te Ching ; Analects ; Avesta ; Kojiki ; Book of Mormon | map:Japan | links
+visuals: photo:Guru Granth Sahib | map:Japan | links
 builds_on: sacred-texts-2
 ---
 

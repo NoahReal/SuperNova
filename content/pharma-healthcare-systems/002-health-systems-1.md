@@ -2,7 +2,7 @@
 id: health-systems-1
 title: Single payer vs multi payer, Insurance and adverse selection and Fee for service vs capitation
 unit: health-systems
-visuals: cmap:Single payer vs multi payer ; Insurance and adverse selection ; Fee for service vs capitation ; Emergency room economics ; Cost disease | links
+visuals: photo:Baumol effect | links
 ---
 
 ## Why it matters

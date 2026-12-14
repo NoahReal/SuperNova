@@ -2,7 +2,7 @@
 id: ancient-early-3
 title: Confucius, Laozi and Presocratics
 unit: ancient-early
-visuals: cmap:Confucius ; Laozi ; Presocratics ; Sophists ; Ancient Greek philosophers ; Philosophy eras | links
+visuals: photo:Pre-Socratic philosophy | links
 builds_on: ancient-early-2
 photo_from: philosophy-great-thinkers/ancient-early-3
 ---

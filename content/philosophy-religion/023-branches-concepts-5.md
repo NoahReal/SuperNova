@@ -2,7 +2,7 @@
 id: branches-concepts-5
 title: Brain in a vat, Allegory of the Cave and Veil of ignorance
 unit: branches-concepts
-visuals: cmap:Brain in a vat ; Allegory of the Cave ; Veil of ignorance ; Hard problem of consciousness ; Problem of evil ; Cogito ergo sum | links
+visuals: photo:Brain in a vat | links
 builds_on: branches-concepts-4
 ---
 

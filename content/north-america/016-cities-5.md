@@ -2,7 +2,7 @@
 id: cities-5
 title: Music cities, motor cities and boomtowns
 unit: cities
-visuals: cmap:Las Vegas ; New Orleans ; Nashville ; Denver ; Detroit ; Austin ; Minneapolis ; Portland (Oregon) | links
+visuals: photo:Las Vegas | links
 builds_on: cities-4
 ---
 

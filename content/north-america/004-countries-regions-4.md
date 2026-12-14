@@ -2,7 +2,7 @@
 id: countries-regions-4
 title: The Prairies, Atlantic Canada and the North
 unit: countries-regions
-visuals: cmap:Manitoba ; Saskatchewan ; Nova Scotia ; New Brunswick ; Prince Edward Island ; Newfoundland and Labrador ; Yukon ; Northwest Territories | map:Canada | links
+visuals: photo:Labrador | map:Canada | links
 builds_on: countries-regions-3
 ---
 

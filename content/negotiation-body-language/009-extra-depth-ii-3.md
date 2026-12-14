@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Deadline, Good cop and Nibble
 unit: extra-depth-ii
-visuals: cmap:Deadline ; Good cop ; Nibble ; Walk away ; Preparation ; Multi-issue ; Ethics ; Cross-cultural | links
+visuals: photo:Nibble | links
 builds_on: extra-depth-ii-2
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Carboxylic acid, Ester and Amine
 unit: extra-depth-ii
-visuals: cmap:Carboxylic acid ; Ester ; Amine ; Isomers ; Chirality ; Thalidomide ; Polymerization | links
+visuals: photo:Carboxylic acid | links
 builds_on: extra-depth-ii-1
 ---
 

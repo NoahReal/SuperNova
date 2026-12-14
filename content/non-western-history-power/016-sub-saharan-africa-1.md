@@ -2,7 +2,7 @@
 id: sub-saharan-africa-1
 title: Bantu expansion, Trans-Saharan trade and Ghana Empire
 unit: sub-saharan-africa
-visuals: cmap:Bantu expansion ; Trans-Saharan trade ; Ghana Empire ; Songhai and Timbuktu ; Swahili Coast ; Kingdom of Kongo | map:Portugal ; Niger ; India ; Ghana | links
+visuals: photo:Trans-Saharan trade | map:Portugal ; Niger ; India ; Ghana | links
 ---
 
 ## Why it matters

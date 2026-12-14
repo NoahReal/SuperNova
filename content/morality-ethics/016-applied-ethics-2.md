@@ -2,7 +2,7 @@
 id: applied-ethics-2
 title: Autonomous vehicles, Privacy versus security and Whistleblowing
 unit: applied-ethics
-visuals: cmap:Autonomous vehicles ; Privacy versus security ; Whistleblowing ; White lies ; Global poverty and aid ; Immigration and borders ; Just war | links
+visuals: photo:Self-driving car | links
 builds_on: applied-ethics-1
 ---
 

@@ -2,7 +2,7 @@
 id: modern-contemporary-1
 title: Existentialism, Absurdism and Nietzsche
 unit: modern-contemporary
-visuals: cmap:Existentialism ; Absurdism ; Nietzsche ; Pragmatism ; Veil of ignorance ; Trolley problem ; Turing test | links
+visuals: photo:Absurdism | links
 ---
 
 ## Why it matters

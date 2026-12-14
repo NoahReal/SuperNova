@@ -2,7 +2,7 @@
 id: theology-terms-3
 title: Jihad, Ummah and Covenant
 unit: theology-terms
-visuals: cmap:Jihad ; Ummah ; Covenant ; Shabbat ; Kosher / halal ; Messiah ; Karma | map:Israel | links
+visuals: photo:Jihad | map:Israel | links
 builds_on: theology-terms-2
 ---
 

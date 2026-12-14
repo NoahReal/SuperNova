@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Drug development, Phases and FDA
 unit: extra-depth-ii
-visuals: cmap:Drug development ; Phases ; FDA ; Health Canada ; Generic ; Patent cliff ; Biologics ; Biosimilar | map:Canada | links
+visuals: photo:Drug development | map:Canada | links
 ---
 
 ## Why it matters

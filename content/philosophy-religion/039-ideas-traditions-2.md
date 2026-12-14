@@ -2,7 +2,7 @@
 id: ideas-traditions-2
 title: Islam five pillars, Judaism (deep dive) and Christianity (deep dive)
 unit: ideas-traditions
-visuals: cmap:Islam five pillars ; Judaism (deep dive) ; Christianity (deep dive) ; Confucianism (deep dive) ; Taoism ; Sikhism (deep dive) ; Problem of evil (deep dive) ; Pascal's wager | links
+visuals: photo:Judaism | links
 builds_on: ideas-traditions-1
 ---
 

@@ -2,7 +2,7 @@
 id: religions-overview-2
 title: Buddhism, Sikhism and Jainism
 unit: religions-overview
-visuals: cmap:Buddhism ; Sikhism ; Jainism ; Taoism (Daoism) ; Confucianism ; Shinto ; Zoroastrianism | links
+visuals: photo:Buddhism | links
 builds_on: religions-overview-1
 ---
 

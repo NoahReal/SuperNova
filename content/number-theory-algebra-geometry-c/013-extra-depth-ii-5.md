@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Trig ratios, Unit circle and Triangle inequality
 unit: extra-depth-ii
-visuals: cmap:Trig ratios ; Unit circle ; Triangle inequality ; Congruence ; Euler | links
+visuals: photo:Trigonometric functions | links
 builds_on: extra-depth-ii-4
 ---
 

@@ -2,7 +2,7 @@
 id: countries-regions-11
 title: The last states, the capital, and the shape of the land
 unit: countries-regions
-visuals: cmap:West Virginia ; Wisconsin ; Wyoming ; Washington, D.C. ; Canadian Shield ; Great Plains ; Arctic Archipelago ; Tornado Alley | map:Canada | links
+visuals: photo:Arctic Archipelago | map:Canada | links
 builds_on: countries-regions-10
 ---
 

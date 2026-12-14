@@ -2,7 +2,7 @@
 id: systems-regions-3
 title: America's regions: belts, storms and economic engines
 unit: systems-regions
-visuals: cmap:Hurricane belt ; Tornado Alley (deep dive) ; Appalachia ; Sun Belt ; Rust Belt ; New York City economy ; Hollywood ; Texas economy | map:Canada | links
+visuals: photo:Tornado Alley | map:Canada | links
 builds_on: systems-regions-2
 ---
 

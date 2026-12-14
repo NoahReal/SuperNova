@@ -2,7 +2,7 @@
 id: decolonization-cold-war-1
 title: Bandung Conference, Indian independence and Indonesian independence
 unit: decolonization-cold-war
-visuals: cmap:Bandung Conference ; Indian independence ; Indonesian independence ; Vietnam from Dien Bien Phu ; Mau Mau | map:Indonesia ; Vietnam ; France ; India | links
+visuals: photo:Bandung Conference | map:Indonesia ; Vietnam ; France ; India | links
 ---
 
 ## Why it matters

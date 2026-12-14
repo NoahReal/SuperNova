@@ -2,7 +2,7 @@
 id: africa-the-americas-1
 title: Mali Empire and Mansa Musa, Great Zimbabwe and Atlantic slave trade
 unit: africa-the-americas
-visuals: cmap:Mali Empire and Mansa Musa ; Great Zimbabwe ; Atlantic slave trade ; Inca road system ; Aztec Tenochtitlan ; Columbian Exchange | map:Zimbabwe ; Mali | links
+visuals: photo:Great Zimbabwe | map:Zimbabwe ; Mali | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: early-modern-enlightenme-1
 title: Cogito, Mind-body dualism and Empiricism
 unit: early-modern-enlightenme
-visuals: cmap:Cogito ; Mind-body dualism ; Empiricism ; Rationalism ; Hume's problem of induction ; Kant ; Categorical imperative | links
+visuals: photo:Problem of induction | links
 photo_from: philosophy-great-thinkers/early-modern-enlightenme-1
 ---
 

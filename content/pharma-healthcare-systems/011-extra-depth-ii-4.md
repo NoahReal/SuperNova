@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Capitation, Value-based and PBM
 unit: extra-depth-ii
-visuals: cmap:Capitation ; Value-based ; PBM ; Formulary ; Insurance ; Moral hazard ; Public health ; Epidemiology | links
+visuals: photo:Public health | links
 builds_on: extra-depth-ii-3
 ---
 

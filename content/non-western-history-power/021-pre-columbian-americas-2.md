@@ -2,7 +2,7 @@
 id: pre-columbian-americas-2
 title: Conquest of Peru, Cahokia and Haudenosaunee Confederacy
 unit: pre-columbian-americas
-visuals: cmap:Conquest of Peru ; Cahokia ; Haudenosaunee Confederacy ; Mesoamerican chinampas ; Haitian Revolution | map:Peru | links
+visuals: photo:Spanish conquest of the Inca Empire | map:Peru | links
 builds_on: pre-columbian-americas-1
 ---
 

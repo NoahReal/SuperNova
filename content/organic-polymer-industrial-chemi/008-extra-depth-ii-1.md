@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Hydrocarbon, Alkane and Alkene
 unit: extra-depth-ii
-visuals: cmap:Hydrocarbon ; Alkane ; Alkene ; Alkyne ; Aromatic ; Functional group ; Alcohol | links
+visuals: photo:Alkane | links
 ---
 
 ## Why it matters

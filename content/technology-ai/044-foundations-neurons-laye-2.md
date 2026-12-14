@@ -2,7 +2,7 @@
 id: foundations-neurons-laye-2
 title: Layers: input, hidden, output, Multilayer perceptron (MLP) and Forward pass
 unit: foundations-neurons-laye
-visuals: cmap:Layers: input, hidden, output ; Multilayer perceptron (MLP) ; Forward pass ; Universal approximation theorem ; Neural network vs the brain ; Tensor | links
+visuals: photo:Forward pass | links
 builds_on: foundations-neurons-laye-1
 photo_from: neural-networks-deep-learning/foundations-neurons-laye-2
 ---

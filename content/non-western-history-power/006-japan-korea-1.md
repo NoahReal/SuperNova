@@ -2,7 +2,7 @@
 id: japan-korea-1
 title: Heian court culture, Shogunate system and Sengoku unification
 unit: japan-korea
-visuals: cmap:Heian court culture ; Shogunate system ; Sengoku unification ; Sankin-kotai ; Sakoku ; Perry and Meiji Restoration | map:Japan | links
+visuals: photo:Sankin-kōtai | map:Japan | links
 ---
 
 ## Why it matters

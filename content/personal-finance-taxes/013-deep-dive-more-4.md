@@ -2,7 +2,7 @@
 id: deep-dive-more-4
 title: Insurance, Disability insurance and Identity theft
 unit: deep-dive-more
-visuals: cmap:Insurance ; Disability insurance ; Identity theft ; Scams ; Compound growth ; Fees | links
+visuals: photo:Identity theft | links
 builds_on: deep-dive-more-3
 ---
 

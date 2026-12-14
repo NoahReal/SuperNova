@@ -2,7 +2,7 @@
 id: training-how-networks-le-1
 title: Loss function, Gradient descent and Backpropagation
 unit: training-how-networks-le
-visuals: cmap:Loss function ; Gradient descent ; Backpropagation ; Learning rate ; Stochastic gradient descent (SGD) ; Adam optimizer ; Epoch, batch and iteration | links
+visuals: photo:Loss function | links
 ---
 
 ## Why it matters

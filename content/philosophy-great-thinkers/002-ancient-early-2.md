@@ -2,7 +2,7 @@
 id: ancient-early-2
 title: Confucius, Taoism and Plato's Forms
 unit: ancient-early
-visuals: cmap:Confucius ; Taoism ; Plato's Forms ; Allegory of the cave ; Aristotle's virtue ; Stoicism ; Epicureanism ; Skepticism | links
+visuals: photo:Taoism | links
 builds_on: ancient-early-1
 ---
 

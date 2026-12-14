@@ -2,7 +2,7 @@
 id: abrahamic-branches-2
 title: Methodism, Pentecostalism and Oriental Orthodoxy
 unit: abrahamic-branches
-visuals: cmap:Methodism ; Pentecostalism ; Oriental Orthodoxy ; Jehovah's Witnesses ; Sunni Islam ; Shia Islam ; Sufism | map:Canada ; Iraq ; Iran | links
+visuals: photo:Oriental Orthodox Churches | map:Canada ; Iraq ; Iran | links
 builds_on: abrahamic-branches-1
 ---
 

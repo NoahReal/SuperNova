@@ -2,7 +2,7 @@
 id: holy-sites-holidays-1
 title: Jerusalem, Mecca and Medina
 unit: holy-sites-holidays
-visuals: cmap:Jerusalem ; Mecca ; Medina ; Vatican City ; Bethlehem ; Bodh Gaya ; Varanasi ; Amritsar (Golden Temple) | map:Vatican City | links
+visuals: photo:Mecca | map:Vatican City | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: nature-landmarks-13
 title: Parks, fault lines and the lines on the map
 unit: nature-landmarks
-visuals: cmap:Glacier National Park ; Jasper National Park ; Wood Buffalo National Park ; Fundy National Park ; PEI National Park ; Algonquin Provincial Park ; Cenotes ; Copper Canyon | map:Switzerland ; Bahamas ; Mexico ; Canada ; Belize | links
+visuals: photo:Jasper National Park | map:Switzerland ; Bahamas ; Mexico ; Canada ; Belize | links
 builds_on: nature-landmarks-12
 ---
 

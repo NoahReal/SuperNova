@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Midpoint, Pythagoras and Angle sum
 unit: extra-depth-ii
-visuals: cmap:Midpoint ; Pythagoras ; Angle sum ; Polygon angles ; Circle area ; Circumference ; Sphere volume ; Similar triangles | links
+visuals: photo:Midpoint | links
 builds_on: extra-depth-ii-3
 ---
 

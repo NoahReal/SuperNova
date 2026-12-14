@@ -2,7 +2,7 @@
 id: nature-landmarks-1
 title: North America's mountains, lakes and great rivers
 unit: nature-landmarks
-visuals: cmap:Rocky Mountains ; Appalachian Mountains ; Sierra Nevada ; Sierra Madre ; Denali ; Mount Logan ; Great Lakes ; Lake Superior | map:Mexico ; France ; Canada | links
+visuals: photo:Appalachian Mountains | map:Mexico ; France ; Canada | links
 ---
 
 ## Why it matters

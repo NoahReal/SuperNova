@@ -2,7 +2,7 @@
 id: rising-powers-today-1
 title: China's reform era, Shenzhen and India's 1991 reforms
 unit: rising-powers-today
-visuals: cmap:China's reform era ; Shenzhen ; India's 1991 reforms ; Japan's postwar recovery ; Brazil's rise | map:Brazil ; Japan ; India ; China | links
+visuals: photo:Reform and opening up | map:Brazil ; Japan ; India ; China | links
 ---
 
 ## Why it matters

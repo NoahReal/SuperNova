@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Prime, Composite and FTA
 unit: extra-depth-ii
-visuals: cmap:Prime ; Composite ; FTA ; GCD ; LCM ; Euclid ; Divisibility 3 ; Divisibility 9 | links
+visuals: photo:Prime number | links
 ---
 
 ## Why it matters

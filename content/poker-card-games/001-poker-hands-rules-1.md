@@ -2,7 +2,7 @@
 id: poker-hands-rules-1
 title: Royal flush, Straight flush and Four of a kind
 unit: poker-hands-rules
-visuals: cmap:Royal flush ; Straight flush ; Four of a kind ; Full house ; Flush ; Straight | links
+visuals: photo:List of poker hands | links
 ---
 
 ## Why it matters

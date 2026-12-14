@@ -2,7 +2,7 @@
 id: south-asia-2
 title: East India Company rule, Partition of 1947 and Green Revolution India
 unit: south-asia
-visuals: cmap:East India Company rule ; Partition of 1947 ; Green Revolution India ; Maratha Empire | map:Pakistan ; India | links
+visuals: photo:Company rule in India | map:Pakistan ; India | links
 builds_on: south-asia-1
 ---
 

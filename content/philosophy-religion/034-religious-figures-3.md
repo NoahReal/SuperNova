@@ -2,7 +2,7 @@
 id: religious-figures-3
 title: Martin Luther, John Calvin and Mother Teresa
 unit: religious-figures
-visuals: cmap:Martin Luther ; John Calvin ; Mother Teresa ; Pope Francis ; Pope Leo XIV ; Dalai Lama (14th, Tenzin Gyatso) ; Bahá'u'lláh ; Joseph Smith | links
+visuals: photo:Pope Francis | links
 builds_on: religious-figures-2
 ---
 

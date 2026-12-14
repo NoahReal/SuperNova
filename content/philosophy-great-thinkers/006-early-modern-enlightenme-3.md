@@ -2,7 +2,7 @@
 id: early-modern-enlightenme-3
 title: Utilitarianism, Mill and Spinoza
 unit: early-modern-enlightenme
-visuals: cmap:Utilitarianism ; Mill ; Spinoza ; Leibniz ; Empiricists | links
+visuals: photo:Empiricism | links
 builds_on: early-modern-enlightenme-2
 ---
 

@@ -2,7 +2,7 @@
 id: persia-central-asia-2
 title: Pax Mongolica, Timur and Safavid Iran
 unit: persia-central-asia
-visuals: cmap:Pax Mongolica ; Timur ; Safavid Iran ; Great Game ; Iran 1953 and 1979 | map:Afghanistan ; Russia ; India ; Iran | links
+visuals: photo:Pax Mongolica | map:Afghanistan ; Russia ; India ; Iran | links
 builds_on: persia-central-asia-1
 ---
 

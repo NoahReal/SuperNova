@@ -2,7 +2,7 @@
 id: branches-concepts-1
 title: Metaphysics, Epistemology and Ethics
 unit: branches-concepts
-visuals: cmap:Metaphysics ; Epistemology ; Ethics ; Logic ; Aesthetics ; Political philosophy ; Philosophy of mind | links
+visuals: photo:Metaphysics | links
 ---
 
 ## Why it matters

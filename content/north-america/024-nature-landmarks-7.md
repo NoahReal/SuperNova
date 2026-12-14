@@ -2,7 +2,7 @@
 id: nature-landmarks-7
 title: Lowlands, valleys and plateaus
 unit: nature-landmarks
-visuals: cmap:Gulf Coastal Plain ; Hudson Bay Lowlands ; Great Lakes-St. Lawrence Lowlands ; Arctic Lowlands ; Mississippi Delta ; Central Valley ; Okanagan Valley ; Annapolis Valley | map:Mexico ; Canada | links
+visuals: photo:Gulf Coastal Plain | map:Mexico ; Canada | links
 builds_on: nature-landmarks-6
 ---
 

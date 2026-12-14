@@ -2,7 +2,7 @@
 id: great-works-of-theology-1
 title: Masnavi, Ihya Ulum al-Din and Zohar
 unit: great-works-of-theology
-visuals: cmap:Masnavi ; Ihya Ulum al-Din ; Zohar ; Guide for the Perplexed ; Confessions ; City of God ; Summa Theologica ; Institutes of the Christian Religion | links
+visuals: photo:Masnavi | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: sub-saharan-africa-2
 title: Benin and Ife, Zulu kingdom and Scramble for Africa
 unit: sub-saharan-africa
-visuals: cmap:Benin and Ife ; Zulu kingdom ; Scramble for Africa ; Congo Free State ; Ethiopia at Adwa ; Apartheid | map:Ethiopia ; Italy ; Benin | links
+visuals: photo:Ifẹ | map:Ethiopia ; Italy ; Benin | links
 builds_on: sub-saharan-africa-1
 ---
 

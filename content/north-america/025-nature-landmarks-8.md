@@ -2,7 +2,7 @@
 id: nature-landmarks-8
 title: The working rivers of North America
 unit: nature-landmarks
-visuals: cmap:Columbia River ; Ohio River ; Arkansas River ; Tennessee River ; Hudson River ; Potomac River ; Delaware River ; Snake River | links
+visuals: photo:Columbia River | links
 builds_on: nature-landmarks-7
 ---
 

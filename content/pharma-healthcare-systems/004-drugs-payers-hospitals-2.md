@@ -2,7 +2,7 @@
 id: drugs-payers-hospitals-2
 title: Orphan drug, FDA approval and Hospital margins
 unit: drugs-payers-hospitals
-visuals: cmap:Orphan drug ; FDA approval ; Hospital margins ; Telemedicine | links
+visuals: photo:Telehealth | links
 builds_on: drugs-payers-hospitals-1
 ---
 

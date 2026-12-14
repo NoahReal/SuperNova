@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: HIIT, VO2 max and Recovery
 unit: extra-depth-ii
-visuals: cmap:HIIT ; VO2 max ; Recovery ; Warm-up ; Stretching ; Sleep need ; Sleep stages ; Deep sleep | links
+visuals: photo:Sleep debt | links
 builds_on: extra-depth-ii-3
 ---
 

@@ -2,7 +2,7 @@
 id: imperial-china-2
 title: Ming treasure fleets, Qing Qianlong and Canton System and Opium Wars
 unit: imperial-china
-visuals: cmap:Ming treasure fleets ; Qing Qianlong and Canton System ; Opium Wars ; Taiping Rebellion ; Xinhai Revolution | map:India ; China | links
+visuals: photo:Taiping Rebellion | map:India ; China | links
 builds_on: imperial-china-1
 ---
 

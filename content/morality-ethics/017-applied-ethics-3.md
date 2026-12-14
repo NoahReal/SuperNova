@@ -2,7 +2,7 @@
 id: applied-ethics-3
 title: Torture, Free speech limits and Climate justice
 unit: applied-ethics
-visuals: cmap:Torture ; Free speech limits ; Climate justice ; Organ markets ; Surrogacy ; Drug decriminalization ; Affirmative action | links
+visuals: photo:Torture | links
 builds_on: applied-ethics-2
 ---
 

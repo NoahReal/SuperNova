@@ -8798,5 +8798,1445 @@
   "link": "https://commons.wikimedia.org/wiki/File:Accuracy_and_precision.svg",
   "w": 330,
   "h": 178
+ },
+ "non-western-history-power/east-south-asia-1": {
+  "src": "img/non-western-history-power/east-south-asia-1.webp",
+  "alt": "Song dynasty",
+  "credit": "China - Song Dynasty - cs.svg: User:Mozzan\n\nderivative work: Kanguole · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:China_-_Song_Dynasty-en.svg",
+  "w": 330,
+  "h": 325
+ },
+ "non-western-history-power/africa-the-americas-1": {
+  "src": "img/non-western-history-power/africa-the-americas-1.webp",
+  "alt": "Great Zimbabwe",
+  "credit": "Andrew Moore from Johannesburg, South Africa · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_III_%2833736918448%29.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "non-western-history-power/imperial-china-1": {
+  "src": "img/non-western-history-power/imperial-china-1.webp",
+  "alt": "Qin's wars of unification",
+  "credit": "Benedetta blair · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hou_Xuanxuan_The_situation_map_of_Qin%27s_war.gif",
+  "w": 330,
+  "h": 289
+ },
+ "non-western-history-power/imperial-china-2": {
+  "src": "img/non-western-history-power/imperial-china-2.webp",
+  "alt": "Taiping Rebellion",
+  "credit": "Wu Youru · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Regaining_the_Provincial_City_Anqing2.jpg",
+  "w": 500,
+  "h": 291
+ },
+ "non-western-history-power/japan-korea-1": {
+  "src": "img/non-western-history-power/japan-korea-1.webp",
+  "alt": "Sankin-kōtai",
+  "credit": "a former retainer · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Tokugawa_Seiseiroku_001.jpg",
+  "w": 330,
+  "h": 163
+ },
+ "non-western-history-power/japan-korea-2": {
+  "src": "img/non-western-history-power/japan-korea-2.webp",
+  "alt": "Russo-Japanese War",
+  "credit": "Original uploader and author was Dustandshadow at en.wikipedia · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:RUSSOJAPANESEWARIMAGE.jpg",
+  "w": 458,
+  "h": 640
+ },
+ "non-western-history-power/south-asia-1": {
+  "src": "img/non-western-history-power/south-asia-1.webp",
+  "alt": "Maurya Empire",
+  "credit": "Joshua Jonathan · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Maurya_Empire%2C_c.250_BCE_network_model_v01.png",
+  "w": 500,
+  "h": 467
+ },
+ "non-western-history-power/south-asia-2": {
+  "src": "img/non-western-history-power/south-asia-2.webp",
+  "alt": "Company rule in India",
+  "credit": "Unknown · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:India_british_expansion_1805a.jpg",
+  "w": 330,
+  "h": 430
+ },
+ "non-western-history-power/southeast-asia-1": {
+  "src": "img/non-western-history-power/southeast-asia-1.webp",
+  "alt": "Khmer Empire",
+  "credit": "Jembezmamy · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Map-of-southeast-asia_900_CE.svg",
+  "w": 454,
+  "h": 640
+ },
+ "non-western-history-power/southeast-asia-2": {
+  "src": "img/non-western-history-power/southeast-asia-2.webp",
+  "alt": "Vietnam War",
+  "credit": "U.S. Air Force (Operation Holly 1970 (Folder 13 of 15), sheet 182) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg",
+  "w": 500,
+  "h": 306
+ },
+ "non-western-history-power/persia-central-asia-1": {
+  "src": "img/non-western-history-power/persia-central-asia-1.webp",
+  "alt": "Achaemenid Empire",
+  "credit": "Cattette · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Achaemenid_Empire_500_BCE.jpg",
+  "w": 330,
+  "h": 176
+ },
+ "non-western-history-power/persia-central-asia-2": {
+  "src": "img/non-western-history-power/persia-central-asia-2.webp",
+  "alt": "Pax Mongolica",
+  "credit": "Abraham Cresques, Atlas catalan · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Caravane_Marco_Polo.jpg",
+  "w": 500,
+  "h": 361
+ },
+ "non-western-history-power/islamic-world-ottomans-1": {
+  "src": "img/non-western-history-power/islamic-world-ottomans-1.webp",
+  "alt": "Mamluk Sultanate",
+  "credit": "Ro4444 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Mamluk_Sultanate_of_Cairo_1317_AD.jpg",
+  "w": 500,
+  "h": 472
+ },
+ "non-western-history-power/sub-saharan-africa-1": {
+  "src": "img/non-western-history-power/sub-saharan-africa-1.webp",
+  "alt": "Trans-Saharan trade",
+  "credit": "Pierre Trémaux · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:French_language_map_of_Central_and_Eastern_Africa_1862.jpg",
+  "w": 330,
+  "h": 385
+ },
+ "non-western-history-power/sub-saharan-africa-2": {
+  "src": "img/non-western-history-power/sub-saharan-africa-2.webp",
+  "alt": "Ifẹ",
+  "credit": "Oramfe · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ile_Ife_aerial_scape.jpg",
+  "w": 500,
+  "h": 269
+ },
+ "non-western-history-power/north-east-africa-1": {
+  "src": "img/non-western-history-power/north-east-africa-1.webp",
+  "alt": "Carthage",
+  "credit": "ELEL09, montage · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Montage_ville_de_Carthage.png",
+  "w": 330,
+  "h": 386
+ },
+ "non-western-history-power/north-east-africa-2": {
+  "src": "img/non-western-history-power/north-east-africa-2.webp",
+  "alt": "Ethiopian Highlands",
+  "credit": "Hulivili · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Semien_Mountains_13.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "non-western-history-power/pre-columbian-americas-1": {
+  "src": "img/non-western-history-power/pre-columbian-americas-1.webp",
+  "alt": "Teotihuacan",
+  "credit": "Hdlrosa · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg",
+  "w": 500,
+  "h": 332
+ },
+ "non-western-history-power/pre-columbian-americas-2": {
+  "src": "img/non-western-history-power/pre-columbian-americas-2.webp",
+  "alt": "Spanish conquest of the Inca Empire",
+  "credit": "Juan Lepiani · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:La_Captura_de_Atahualpa_-_Juan_Lepiani_1920s.png",
+  "w": 330,
+  "h": 235
+ },
+ "non-western-history-power/oceania-pacific-1": {
+  "src": "img/non-western-history-power/oceania-pacific-1.webp",
+  "alt": "Polynesian navigation",
+  "credit": "HongKongHuey · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hokule%27aSailing2009.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "non-western-history-power/colonial-economics-1": {
+  "src": "img/non-western-history-power/colonial-economics-1.webp",
+  "alt": "Triangular trade",
+  "credit": "SimonP at en.wikipedia · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Triangle_trade2.png",
+  "w": 500,
+  "h": 365
+ },
+ "non-western-history-power/colonial-economics-2": {
+  "src": "img/non-western-history-power/colonial-economics-2.webp",
+  "alt": "Opium",
+  "credit": "KGM007 · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Opium_pod_cut_to_demonstrate_fluid_extraction1.jpg",
+  "w": 480,
+  "h": 640
+ },
+ "non-western-history-power/decolonization-cold-war-1": {
+  "src": "img/non-western-history-power/decolonization-cold-war-1.webp",
+  "alt": "Bandung Conference",
+  "credit": "Foreign Ministry of the Republic of Indonesia · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Plenary_session_during_the_Bandung_Conference.png",
+  "w": 500,
+  "h": 321
+ },
+ "non-western-history-power/decolonization-cold-war-2": {
+  "src": "img/non-western-history-power/decolonization-cold-war-2.webp",
+  "alt": "Congo Crisis",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:UN_Baluba_camp.jpg",
+  "w": 500,
+  "h": 445
+ },
+ "non-western-history-power/rising-powers-today-1": {
+  "src": "img/non-western-history-power/rising-powers-today-1.webp",
+  "alt": "Reform and opening up",
+  "credit": "张元柏 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2011_%E6%B7%B1%E5%9C%B3_%E8%8E%B2%E8%8A%B1%E5%B1%B1%E9%A1%B6%EF%BC%8D%E9%82%93%E5%B0%8F%E5%B9%B3%E5%A4%B4%E5%83%8F_-_panoramio.jpg",
+  "w": 427,
+  "h": 640
+ },
+ "non-western-history-power/rising-powers-today-2": {
+  "src": "img/non-western-history-power/rising-powers-today-2.webp",
+  "alt": "Road",
+  "credit": "Ermell · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Erlangen_Bundesautobahn_73_Auffahrt_Luftbild-20230422-RM-165734.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "north-america/countries-regions-2": {
+  "src": "img/north-america/countries-regions-2.webp",
+  "alt": "Trinidad",
+  "credit": "CIA · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Td-map.png",
+  "w": 500,
+  "h": 537
+ },
+ "north-america/countries-regions-4": {
+  "src": "img/north-america/countries-regions-4.webp",
+  "alt": "Labrador",
+  "credit": "No machine-readable author provided. Joseph B~commonswiki assumed (based on copy · CC BY-SA 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Labrador-Region.PNG",
+  "w": 330,
+  "h": 280
+ },
+ "north-america/countries-regions-11": {
+  "src": "img/north-america/countries-regions-11.webp",
+  "alt": "Arctic Archipelago",
+  "credit": "Merikanto~commonswiki · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Arcticisl.png",
+  "w": 330,
+  "h": 266
+ },
+ "north-america/cities-1": {
+  "src": "img/north-america/cities-1.webp",
+  "alt": "Toronto",
+  "credit": "Dillan Payne · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg",
+  "w": 500,
+  "h": 300
+ },
+ "north-america/cities-2": {
+  "src": "img/north-america/cities-2.webp",
+  "alt": "Saskatoon",
+  "credit": "Quintin Soloviev · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Saskatoon%2C_Saskatchewan.jpg",
+  "w": 500,
+  "h": 300
+ },
+ "north-america/cities-3": {
+  "src": "img/north-america/cities-3.webp",
+  "alt": "Regional Municipality of Waterloo",
+  "credit": "Illustratedjc · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:KitchenerCityHall.JPG",
+  "w": 500,
+  "h": 332
+ },
+ "north-america/cities-4": {
+  "src": "img/north-america/cities-4.webp",
+  "alt": "San Antonio",
+  "credit": "Jouaienttoi · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:San_Antonio_Botanical_Garden_Overlook_View.jpg",
+  "w": 500,
+  "h": 300
+ },
+ "north-america/cities-5": {
+  "src": "img/north-america/cities-5.webp",
+  "alt": "Las Vegas",
+  "credit": "Eric Kilby · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Center_Strip_Before_Sunrise.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "north-america/cities-6": {
+  "src": "img/north-america/cities-6.webp",
+  "alt": "Honolulu",
+  "credit": "Farragutful · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2022_Views_from_Diamond_Head_02.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "north-america/nature-landmarks-1": {
+  "src": "img/north-america/nature-landmarks-1.webp",
+  "alt": "Appalachian Mountains",
+  "credit": "J Guth · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Blue_Ridge_Parkway_Sunset_%2843691100%29.jpeg",
+  "w": 330,
+  "h": 186
+ },
+ "north-america/nature-landmarks-2": {
+  "src": "img/north-america/nature-landmarks-2.webp",
+  "alt": "Colorado River",
+  "credit": "Charles Wang · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Horseshoe_Bend_13_February_2023.jpg",
+  "w": 330,
+  "h": 186
+ },
+ "north-america/nature-landmarks-3": {
+  "src": "img/north-america/nature-landmarks-3.webp",
+  "alt": "Banff National Park",
+  "credit": "Gorgo · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "north-america/nature-landmarks-4": {
+  "src": "img/north-america/nature-landmarks-4.webp",
+  "alt": "Baffin Island",
+  "credit": "created by Online Map Creation: http://www.aquarius.geomar.de/omc/omc_intro.html · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Baffin.png",
+  "w": 330,
+  "h": 360
+ },
+ "north-america/nature-landmarks-5": {
+  "src": "img/north-america/nature-landmarks-5.webp",
+  "alt": "Coast Mountains",
+  "credit": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space  · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:ISS046-E-3699.JPG",
+  "w": 500,
+  "h": 333
+ },
+ "north-america/nature-landmarks-6": {
+  "src": "img/north-america/nature-landmarks-6.webp",
+  "alt": "Sierra Madre Oriental",
+  "credit": "ゴスロリ · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Cerros_Sierra_Madre_Oriental.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "north-america/nature-landmarks-7": {
+  "src": "img/north-america/nature-landmarks-7.webp",
+  "alt": "Gulf Coastal Plain",
+  "credit": "NOAA · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Fixed_gulf_map.png",
+  "w": 330,
+  "h": 270
+ },
+ "north-america/nature-landmarks-8": {
+  "src": "img/north-america/nature-landmarks-8.webp",
+  "alt": "Columbia River",
+  "credit": "Steven Pavlov · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Columbia_River_from_Rowena_Crest_Viewpoint_looking_east.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "north-america/nature-landmarks-9": {
+  "src": "img/north-america/nature-landmarks-9.webp",
+  "alt": "Athabasca River",
+  "credit": "Ethan Sahagun · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Meltwater_at_the_terminus_of_the_Athabasca_Glacier%2C_Jasper_National_Park%2C_Alberta%2C_Canada.jpg",
+  "w": 330,
+  "h": 226
+ },
+ "north-america/nature-landmarks-10": {
+  "src": "img/north-america/nature-landmarks-10.webp",
+  "alt": "Atlantic Ocean",
+  "credit": "CIA · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Atlantic_Ocean_-_en.png",
+  "w": 330,
+  "h": 330
+ },
+ "north-america/nature-landmarks-11": {
+  "src": "img/north-america/nature-landmarks-11.webp",
+  "alt": "Great Basin Desert",
+  "credit": "NASA · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Basin_range_province.jpg",
+  "w": 330,
+  "h": 264
+ },
+ "north-america/nature-landmarks-12": {
+  "src": "img/north-america/nature-landmarks-12.webp",
+  "alt": "Hubbard Glacier",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Hubbard_landsat-tn.jpg",
+  "w": 330,
+  "h": 238
+ },
+ "north-america/nature-landmarks-13": {
+  "src": "img/north-america/nature-landmarks-13.webp",
+  "alt": "Jasper National Park",
+  "credit": "Ethan Sahagun · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Mount_Andromeda_at_dusk%2C_Jasper_National_Park%2C_Alberta%2C_Canada.jpg",
+  "w": 500,
+  "h": 336
+ },
+ "north-america/nature-landmarks-14": {
+  "src": "img/north-america/nature-landmarks-14.webp",
+  "alt": "Wood Buffalo National Park",
+  "credit": "Ansgar Walk · CC BY-SA 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Wood-Buffalo-NP_Gros_Beak_Lake_2_98-07-02.jpg",
+  "w": 500,
+  "h": 329
+ },
+ "north-america/systems-regions-1": {
+  "src": "img/north-america/systems-regions-1.webp",
+  "alt": "Great Lakes",
+  "credit": "NASA · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Great_Lakes%2C_No_Clouds_%284968915002%29_Brighter.jpg",
+  "w": 500,
+  "h": 385
+ },
+ "north-america/systems-regions-2": {
+  "src": "img/north-america/systems-regions-2.webp",
+  "alt": "Atlantic Canada",
+  "credit": "Allice Hunter · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Atlantic_provinces_in_Canada.svg",
+  "w": 330,
+  "h": 281
+ },
+ "north-america/systems-regions-3": {
+  "src": "img/north-america/systems-regions-3.webp",
+  "alt": "Tornado Alley",
+  "credit": "Dan Craggs · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Tornado_Alley_Diagram.svg",
+  "w": 330,
+  "h": 212
+ },
+ "north-america/systems-regions-4": {
+  "src": "img/north-america/systems-regions-4.webp",
+  "alt": "Border control",
+  "credit": "Afifa Afrin · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Bhutan_gate_in_Phuentsoling_0.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "number-theory-algebra-geometry-c/deep-dive-more-foundatio-1": {
+  "src": "img/number-theory-algebra-geometry-c/deep-dive-more-foundatio-1.webp",
+  "alt": "Euclidean algorithm",
+  "credit": "user:Wvbailey, converted to SVG by hand by user:brighterorange · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Euclid%27s_algorithm_Book_VII_Proposition_2_3.svg",
+  "w": 470,
+  "h": 640
+ },
+ "number-theory-algebra-geometry-c/deep-dive-more-foundatio-2": {
+  "src": "img/number-theory-algebra-geometry-c/deep-dive-more-foundatio-2.webp",
+  "alt": "Quadratic formula",
+  "credit": "Jacob Rus · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Roots_of_a_quadratic_function_via_the_quadratic_formula.png",
+  "w": 500,
+  "h": 438
+ },
+ "number-theory-algebra-geometry-c/deep-dive-more-foundatio-3": {
+  "src": "img/number-theory-algebra-geometry-c/deep-dive-more-foundatio-3.webp",
+  "alt": "List of trigonometric identities",
+  "credit": "Chasetaylor1 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Trig_Functions.svg",
+  "w": 500,
+  "h": 500
+ },
+ "number-theory-algebra-geometry-c/number-theory-1": {
+  "src": "img/number-theory-algebra-geometry-c/number-theory-1.webp",
+  "alt": "Modular arithmetic",
+  "credit": "The original uploader was Spindled at English Wikipedia. · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Clock_group.svg",
+  "w": 500,
+  "h": 219
+ },
+ "number-theory-algebra-geometry-c/algebra-geometry-1": {
+  "src": "img/number-theory-algebra-geometry-c/algebra-geometry-1.webp",
+  "alt": "Linear independence",
+  "credit": "Schnelliboy · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Vec-indep.png",
+  "w": 500,
+  "h": 500
+ },
+ "number-theory-algebra-geometry-c/algebra-geometry-2": {
+  "src": "img/number-theory-algebra-geometry-c/algebra-geometry-2.webp",
+  "alt": "Parallel postulate",
+  "credit": "Dickdock · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Parallel_postulate_en.svg",
+  "w": 500,
+  "h": 375
+ },
+ "number-theory-algebra-geometry-c/deep-dive-reasoning-2": {
+  "src": "img/number-theory-algebra-geometry-c/deep-dive-reasoning-2.webp",
+  "alt": "Pythagorean theorem",
+  "credit": "en:User:Wapcaplet · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Pythagorean.svg",
+  "w": 330,
+  "h": 301
+ },
+ "number-theory-algebra-geometry-c/extra-depth-ii-1": {
+  "src": "img/number-theory-algebra-geometry-c/extra-depth-ii-1.webp",
+  "alt": "Prime number",
+  "credit": "David Eppstein · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Primes-vs-composites.svg",
+  "w": 455,
+  "h": 640
+ },
+ "number-theory-algebra-geometry-c/extra-depth-ii-3": {
+  "src": "img/number-theory-algebra-geometry-c/extra-depth-ii-3.webp",
+  "alt": "Exponentiation",
+  "credit": "Jollykk · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Exponential_Functions.svg",
+  "w": 500,
+  "h": 492
+ },
+ "number-theory-algebra-geometry-c/extra-depth-ii-4": {
+  "src": "img/number-theory-algebra-geometry-c/extra-depth-ii-4.webp",
+  "alt": "Midpoint",
+  "credit": "CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Midpoint.svg",
+  "w": 330,
+  "h": 135
+ },
+ "number-theory-algebra-geometry-c/extra-depth-ii-5": {
+  "src": "img/number-theory-algebra-geometry-c/extra-depth-ii-5.webp",
+  "alt": "Trigonometric functions",
+  "credit": "Baelde · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Academ_Base_of_trigonometry.svg",
+  "w": 500,
+  "h": 500
+ },
+ "nutrition-fitness-sleep-science/fitness-1": {
+  "src": "img/nutrition-fitness-sleep-science/fitness-1.webp",
+  "alt": "Stretching",
+  "credit": "Malene Thyssen · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Siberian_Tiger_by_Malene_Th.jpg",
+  "w": 330,
+  "h": 507
+ },
+ "nutrition-fitness-sleep-science/sleep-1": {
+  "src": "img/nutrition-fitness-sleep-science/sleep-1.webp",
+  "alt": "Melatonin",
+  "credit": "Lukáš Mižoch · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Melatonin.svg",
+  "w": 500,
+  "h": 366
+ },
+ "nutrition-fitness-sleep-science/deep-dive-more-wellness-2": {
+  "src": "img/nutrition-fitness-sleep-science/deep-dive-more-wellness-2.webp",
+  "alt": "Ultra-processed food",
+  "credit": "Evan-Amos · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Froot-Loops-Cereal-Bowl.jpg",
+  "w": 330,
+  "h": 253
+ },
+ "nutrition-fitness-sleep-science/extra-depth-ii-4": {
+  "src": "img/nutrition-fitness-sleep-science/extra-depth-ii-4.webp",
+  "alt": "Sleep debt",
+  "credit": "Mikael Häggström.\nWhen using this image in external works, it may be cited as:\n\n · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Effects_of_sleep_deprivation.svg",
+  "w": 500,
+  "h": 369
+ },
+ "organic-polymer-industrial-chemi/organic-foundations-1": {
+  "src": "img/organic-polymer-industrial-chemi/organic-foundations-1.webp",
+  "alt": "Functional group",
+  "credit": "Jonatan Svensson Glad · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Benzyl_acetate_-_functional_groups_and_moieties.svg",
+  "w": 500,
+  "h": 332
+ },
+ "organic-polymer-industrial-chemi/organic-foundations-2": {
+  "src": "img/organic-polymer-industrial-chemi/organic-foundations-2.webp",
+  "alt": "Ester",
+  "credit": "Sakurambo · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Ester-general.svg",
+  "w": 330,
+  "h": 254
+ },
+ "organic-polymer-industrial-chemi/polymers-industry-1": {
+  "src": "img/organic-polymer-industrial-chemi/polymers-industry-1.webp",
+  "alt": "Vulcanization",
+  "credit": "Alfred T. Palmer · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:VulcanizationMold1941.jpg",
+  "w": 330,
+  "h": 262
+ },
+ "organic-polymer-industrial-chemi/deep-dive-more-chemistry-1": {
+  "src": "img/organic-polymer-industrial-chemi/deep-dive-more-chemistry-1.webp",
+  "alt": "Isomer",
+  "credit": "Smokefoot · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:IsomerOverview.svg",
+  "w": 330,
+  "h": 165
+ },
+ "organic-polymer-industrial-chemi/deep-dive-more-chemistry-2": {
+  "src": "img/organic-polymer-industrial-chemi/deep-dive-more-chemistry-2.webp",
+  "alt": "Haber–Bosch process",
+  "credit": "The Nobel Foundation · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Fritz_Haber.png",
+  "w": 330,
+  "h": 467
+ },
+ "organic-polymer-industrial-chemi/deep-dive-more-chemistry-3": {
+  "src": "img/organic-polymer-industrial-chemi/deep-dive-more-chemistry-3.webp",
+  "alt": "Aspirin",
+  "credit": "Oxetane lacx · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Acetylsalicylic_acid.jpg",
+  "w": 330,
+  "h": 300
+ },
+ "organic-polymer-industrial-chemi/extra-depth-ii-1": {
+  "src": "img/organic-polymer-industrial-chemi/extra-depth-ii-1.webp",
+  "alt": "Alkane",
+  "credit": "SVG version by Patricia.fidi · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Methane-2D-stereo.svg",
+  "w": 500,
+  "h": 565
+ },
+ "organic-polymer-industrial-chemi/extra-depth-ii-2": {
+  "src": "img/organic-polymer-industrial-chemi/extra-depth-ii-2.webp",
+  "alt": "Carboxylic acid",
+  "credit": "De.Nobelium · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Carboxylic-acid.svg",
+  "w": 330,
+  "h": 265
+ },
+ "organic-polymer-industrial-chemi/extra-depth-ii-3": {
+  "src": "img/organic-polymer-industrial-chemi/extra-depth-ii-3.webp",
+  "alt": "Condensation polymer",
+  "credit": "ljfa-ag Diskussion · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:PET.svg",
+  "w": 500,
+  "h": 279
+ },
+ "organic-polymer-industrial-chemi/extra-depth-ii-4": {
+  "src": "img/organic-polymer-industrial-chemi/extra-depth-ii-4.webp",
+  "alt": "Natural rubber",
+  "credit": "Gradstudentscholar · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Caoutchouc_naturel.jpg",
+  "w": 480,
+  "h": 640
+ },
+ "organic-polymer-industrial-chemi/extra-depth-ii-5": {
+  "src": "img/organic-polymer-industrial-chemi/extra-depth-ii-5.webp",
+  "alt": "Soap",
+  "credit": "Malene Thyssen, simplified by HLHJ · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Handmade_soap_cropped_and_simplified.jpg",
+  "w": 500,
+  "h": 430
+ },
+ "organic-polymer-industrial-chemi/extra-depth-ii-6": {
+  "src": "img/organic-polymer-industrial-chemi/extra-depth-ii-6.webp",
+  "alt": "Spectroscopy",
+  "credit": "D-Kuru · CC BY-SA 3.0 at",
+  "link": "https://commons.wikimedia.org/wiki/File:Light_dispersion_of_a_mercury-vapor_lamp_with_a_flint_glass_prism_IPNr%C2%B00125.jpg",
+  "w": 500,
+  "h": 610
+ },
+ "personal-finance-taxes/registered-accounts-1": {
+  "src": "img/personal-finance-taxes/registered-accounts-1.webp",
+  "alt": "401",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Alarich_steel_engraving.jpg",
+  "w": 493,
+  "h": 640
+ },
+ "personal-finance-taxes/credit-debt-insurance-1": {
+  "src": "img/personal-finance-taxes/credit-debt-insurance-1.webp",
+  "alt": "Price",
+  "credit": "Lorie A. Wagner, Daniel E. Sullivan, and John L. Sznopek · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:The_competitive_price_system_adapted_from_Samuelson%2C_1961.jpg",
+  "w": 500,
+  "h": 377
+ },
+ "personal-finance-taxes/deep-dive-money-skills-3": {
+  "src": "img/personal-finance-taxes/deep-dive-money-skills-3.webp",
+  "alt": "Cash",
+  "credit": "Nic McPhee from Morris, Minnesota, USA · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Flickr_-_Nic%27s_events_-_London_-_14-15_Dec_2007_-_034.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "personal-finance-taxes/deep-dive-more-2": {
+  "src": "img/personal-finance-taxes/deep-dive-more-2.webp",
+  "alt": "Dollar-cost averaging",
+  "credit": "CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:WikiGraphic.PNG",
+  "w": 500,
+  "h": 299
+ },
+ "personal-finance-taxes/deep-dive-more-4": {
+  "src": "img/personal-finance-taxes/deep-dive-more-4.webp",
+  "alt": "Identity theft",
+  "credit": "U.S. Government Accountability Office from Washington, DC, United States · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Figure_2_Example_of_a_Successful_Identity_Theft_Refund_Fraud_Attempt_%2828356288536%29.jpg",
+  "w": 500,
+  "h": 357
+ },
+ "pharma-healthcare-systems/health-systems-1": {
+  "src": "img/pharma-healthcare-systems/health-systems-1.webp",
+  "alt": "Baumol effect",
+  "credit": "HowMuch.net, a financial literacy website · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Price_changes_in_US_1998%E2%80%932018.jpg",
+  "w": 330,
+  "h": 307
+ },
+ "pharma-healthcare-systems/drugs-payers-hospitals-1": {
+  "src": "img/pharma-healthcare-systems/drugs-payers-hospitals-1.webp",
+  "alt": "Generic drug",
+  "credit": "Wilfredo Rodríguez (Wilfredor) · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Pharmacie_in_Paulista_Avenue.jpg",
+  "w": 500,
+  "h": 326
+ },
+ "pharma-healthcare-systems/drugs-payers-hospitals-2": {
+  "src": "img/pharma-healthcare-systems/drugs-payers-hospitals-2.webp",
+  "alt": "Telehealth",
+  "credit": "Ceibos · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Doctor_attending_by_teleconsultation.jpg",
+  "w": 500,
+  "h": 281
+ },
+ "pharma-healthcare-systems/deep-dive-drugs-health-p-1": {
+  "src": "img/pharma-healthcare-systems/deep-dive-drugs-health-p-1.webp",
+  "alt": "Patent",
+  "credit": "USPTO · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:US_Patent_cover_%28US_Patent_5%2C860%2C492%29.jpg",
+  "w": 330,
+  "h": 490
+ },
+ "pharma-healthcare-systems/deep-dive-drugs-health-p-2": {
+  "src": "img/pharma-healthcare-systems/deep-dive-drugs-health-p-2.webp",
+  "alt": "Quality-adjusted life year",
+  "credit": "Jmarchn · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:QALY_graph-en.svg",
+  "w": 500,
+  "h": 354
+ },
+ "pharma-healthcare-systems/deep-dive-drugs-health-p-3": {
+  "src": "img/pharma-healthcare-systems/deep-dive-drugs-health-p-3.webp",
+  "alt": "Nursing",
+  "credit": "Linda Bartlett (Photographer) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Nurse_checks_blood_pressure.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "pharma-healthcare-systems/extra-depth-ii-1": {
+  "src": "img/pharma-healthcare-systems/extra-depth-ii-1.webp",
+  "alt": "Drug development",
+  "credit": "Boghog · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Drug_discovery_cycle.svg",
+  "w": 500,
+  "h": 375
+ },
+ "pharma-healthcare-systems/extra-depth-ii-3": {
+  "src": "img/pharma-healthcare-systems/extra-depth-ii-3.webp",
+  "alt": "Primary care",
+  "credit": "Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Biddulph_Primary_Care_Centre_2018_02.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "pharma-healthcare-systems/extra-depth-ii-4": {
+  "src": "img/pharma-healthcare-systems/extra-depth-ii-4.webp",
+  "alt": "Public health",
+  "credit": "President's Malaria Initiative · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Community_Health_Worker_treats_child_%2819165929668%29.jpg",
+  "w": 330,
+  "h": 227
+ },
+ "pharma-healthcare-systems/extra-depth-ii-5": {
+  "src": "img/pharma-healthcare-systems/extra-depth-ii-5.webp",
+  "alt": "Privacy",
+  "credit": "Banksy · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Bansky_one_nation_under_cctv.jpg",
+  "w": 500,
+  "h": 334
+ },
+ "philosophy-great-thinkers/ancient-early-1": {
+  "src": "img/philosophy-great-thinkers/ancient-early-1.webp",
+  "alt": "Stoicism",
+  "credit": "Paolo Monti · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_%28Napoli%2C_1969%29_-_BEIC_6353768.jpg",
+  "w": 434,
+  "h": 640
+ },
+ "philosophy-great-thinkers/ancient-early-2": {
+  "src": "img/philosophy-great-thinkers/ancient-early-2.webp",
+  "alt": "Taoism",
+  "credit": "liuzr99 · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E5%BD%93%E5%B1%B1%E7%B4%AB%E9%9C%84%E5%AE%AB_%2814739990839%29.jpg",
+  "w": 500,
+  "h": 317
+ },
+ "philosophy-great-thinkers/ancient-early-3": {
+  "src": "img/philosophy-great-thinkers/ancient-early-3.webp",
+  "alt": "Pre-Socratic philosophy",
+  "credit": "see filename or category · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Scuola_di_atene_16_pitagora.jpg",
+  "w": 500,
+  "h": 581
+ },
+ "philosophy-great-thinkers/early-modern-enlightenme-1": {
+  "src": "img/philosophy-great-thinkers/early-modern-enlightenme-1.webp",
+  "alt": "Problem of induction",
+  "credit": "John Schanlaub from Lafayette,IN, USA · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Buck_Creek_IN_-_sunrise.jpg",
+  "w": 500,
+  "h": 322
+ },
+ "philosophy-great-thinkers/early-modern-enlightenme-3": {
+  "src": "img/philosophy-great-thinkers/early-modern-enlightenme-3.webp",
+  "alt": "Empiricism",
+  "credit": "Paul van Somer I / Formerly attributed to Frans Pourbus the Younger · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Somer_Francis_Bacon.jpg",
+  "w": 500,
+  "h": 614
+ },
+ "philosophy-great-thinkers/modern-contemporary-1": {
+  "src": "img/philosophy-great-thinkers/modern-contemporary-1.webp",
+  "alt": "Absurdism",
+  "credit": "Franz von Stuck · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Sisyphus_by_von_Stuck.jpg",
+  "w": 330,
+  "h": 381
+ },
+ "philosophy-great-thinkers/modern-contemporary-3": {
+  "src": "img/philosophy-great-thinkers/modern-contemporary-3.webp",
+  "alt": "Pragmatism",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Charles_Sanders_Peirce_theb3558.jpg",
+  "w": 469,
+  "h": 640
+ },
+ "philosophy-religion/religions-overview-1": {
+  "src": "img/philosophy-religion/religions-overview-1.webp",
+  "alt": "Christianity",
+  "credit": "Berthold Werner · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Jerusalem_Holy_Sepulchre_BW_22.JPG",
+  "w": 330,
+  "h": 495
+ },
+ "philosophy-religion/religions-overview-2": {
+  "src": "img/philosophy-religion/religions-overview-2.webp",
+  "alt": "Buddhism",
+  "credit": "Dirk Beyer · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Kamakura_Budda_Daibutsu_front_1885.jpg",
+  "w": 330,
+  "h": 440
+ },
+ "philosophy-religion/religions-overview-3": {
+  "src": "img/philosophy-religion/religions-overview-3.webp",
+  "alt": "Chinese folk religion",
+  "credit": "Jackma01 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Numerous_deities_of_Fujian_wandering_gods_during_the_Chinese_New_Year.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "philosophy-religion/theology-terms-1": {
+  "src": "img/philosophy-religion/theology-terms-1.webp",
+  "alt": "Polytheism",
+  "credit": "Nancystodd · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Icon-religion.svg",
+  "w": 330,
+  "h": 193
+ },
+ "philosophy-religion/theology-terms-2": {
+  "src": "img/philosophy-religion/theology-terms-2.webp",
+  "alt": "Resurrection",
+  "credit": "CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Plaque_resurrection_dead_VandA_M.104-1945.jpg",
+  "w": 500,
+  "h": 286
+ },
+ "philosophy-religion/theology-terms-3": {
+  "src": "img/philosophy-religion/theology-terms-3.webp",
+  "alt": "Jihad",
+  "credit": "Mdktb · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:ALFiqh.png",
+  "w": 500,
+  "h": 500
+ },
+ "philosophy-religion/theology-terms-4": {
+  "src": "img/philosophy-religion/theology-terms-4.webp",
+  "alt": "Saṃsāra",
+  "credit": "Nagarjun Kandukuru from Bangalore, India · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_wheel_of_life%2C_Buddhism_Bhavachakra.jpg",
+  "w": 500,
+  "h": 312
+ },
+ "philosophy-religion/theology-terms-5": {
+  "src": "img/philosophy-religion/theology-terms-5.webp",
+  "alt": "Avatar",
+  "credit": "Raja Ravi Varma · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Vishnu_Avatars.jpg",
+  "w": 330,
+  "h": 466
+ },
+ "philosophy-religion/philosophers-3": {
+  "src": "img/philosophy-religion/philosophers-3.webp",
+  "alt": "Adi Shankara",
+  "credit": "Raja Ravi Varma · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg",
+  "w": 330,
+  "h": 466
+ },
+ "philosophy-religion/philosophers-5": {
+  "src": "img/philosophy-religion/philosophers-5.webp",
+  "alt": "Anselm of Canterbury",
+  "credit": "Anselm_of_Canterbury,_seal.jpg: The original uploader was Srnec at English Wikip · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Anselm_of_Canterbury%2C_seal.svg",
+  "w": 500,
+  "h": 597
+ },
+ "philosophy-religion/branches-concepts-1": {
+  "src": "img/philosophy-religion/branches-concepts-1.webp",
+  "alt": "Metaphysics",
+  "credit": "Aristotle · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Aristotle%2C_Metaphysics%2C_Incunabulum.jpg",
+  "w": 330,
+  "h": 495
+ },
+ "philosophy-religion/branches-concepts-3": {
+  "src": "img/philosophy-religion/branches-concepts-3.webp",
+  "alt": "Dualism",
+  "credit": "Phlsph7 · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Dualism.svg",
+  "w": 330,
+  "h": 349
+ },
+ "philosophy-religion/branches-concepts-4": {
+  "src": "img/philosophy-religion/branches-concepts-4.webp",
+  "alt": "Ship of Theseus",
+  "credit": "Ship outline by Yosemite, edited and coloured by Belbury · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ship_of_Theseus.svg",
+  "w": 500,
+  "h": 359
+ },
+ "philosophy-religion/branches-concepts-5": {
+  "src": "img/philosophy-religion/branches-concepts-5.webp",
+  "alt": "Brain in a vat",
+  "credit": "Original:  Alexander Wivel Vector:  Pduive23 · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Braininvat.svg",
+  "w": 500,
+  "h": 404
+ },
+ "philosophy-religion/abrahamic-branches-1": {
+  "src": "img/philosophy-religion/abrahamic-branches-1.webp",
+  "alt": "Catholic Church",
+  "credit": "Jebulon · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "philosophy-religion/abrahamic-branches-2": {
+  "src": "img/philosophy-religion/abrahamic-branches-2.webp",
+  "alt": "Oriental Orthodox Churches",
+  "credit": "Yerevantsi · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Etchmiadzin_2025-3.jpg",
+  "w": 330,
+  "h": 248
+ },
+ "philosophy-religion/dharmic-eastern-1": {
+  "src": "img/philosophy-religion/dharmic-eastern-1.webp",
+  "alt": "Mahayana",
+  "credit": "Homare21 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Shishoin_temple_shibamata_Five_Tathagatas_2020.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "philosophy-religion/dharmic-eastern-2": {
+  "src": "img/philosophy-religion/dharmic-eastern-2.webp",
+  "alt": "Shaktism",
+  "credit": "Nomu420 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Statues_of_Vaishnavi%2C_Varahi%2C_Indrani_and_Camunda%2C_National_Museum%2C_New_Delhi.jpg",
+  "w": 330,
+  "h": 226
+ },
+ "philosophy-religion/sacred-texts-1": {
+  "src": "img/philosophy-religion/sacred-texts-1.webp",
+  "alt": "Torah",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%BE%D1%80%D0%B0._%D0%9D%D0%B0%D1%86%D1%8B%D1%8F%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B1%D1%96%D0%B1%D0%BB%D1%96%D1%8F%D1%82%D1%8D%D0%BA%D0%B0_%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%96.jpg",
+  "w": 500,
+  "h": 420
+ },
+ "philosophy-religion/sacred-texts-2": {
+  "src": "img/philosophy-religion/sacred-texts-2.webp",
+  "alt": "Vedas",
+  "credit": "Ms Sarah Welch · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:1500-1200_BCE_Rigveda%2C_manuscript_page_sample_i%2C_Mandala_1%2C_Hymn_1_%28Sukta_1%29%2C_Adhyaya_1%2C_lines_1.1.1_to_1.1.9%2C_Sanskrit%2C_Devanagari.jpg",
+  "w": 500,
+  "h": 206
+ },
+ "philosophy-religion/sacred-texts-3": {
+  "src": "img/philosophy-religion/sacred-texts-3.webp",
+  "alt": "Guru Granth Sahib",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Sri_Guru_Granth_Sahib_Nishan.jpg",
+  "w": 330,
+  "h": 471
+ },
+ "philosophy-religion/religious-figures-1": {
+  "src": "img/philosophy-religion/religious-figures-1.webp",
+  "alt": "Abraham",
+  "credit": "Guercino · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Guercino_Abramo_ripudia_Agar_%28cropped_2%29.jpg",
+  "w": 330,
+  "h": 413
+ },
+ "philosophy-religion/religious-figures-3": {
+  "src": "img/philosophy-religion/religious-figures-3.webp",
+  "alt": "Pope Francis",
+  "credit": "Korea.net / Korean Culture and Information Service (Jeon Han) · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Pope_Francis_Korea_Haemi_Castle_19_%284x5_cropped%29.jpg",
+  "w": 500,
+  "h": 627
+ },
+ "philosophy-religion/holy-sites-holidays-1": {
+  "src": "img/philosophy-religion/holy-sites-holidays-1.webp",
+  "alt": "Mecca",
+  "credit": "Saudipics.com · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Mecca1.jpg",
+  "w": 330,
+  "h": 222
+ },
+ "philosophy-religion/holy-sites-holidays-2": {
+  "src": "img/philosophy-religion/holy-sites-holidays-2.webp",
+  "alt": "Christmas",
+  "credit": "File:NativityChristmasLights.jpg:\nderivative work: Crumpled Fire · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:NativityChristmasLights2.jpg",
+  "w": 500,
+  "h": 357
+ },
+ "philosophy-religion/holy-sites-holidays-3": {
+  "src": "img/philosophy-religion/holy-sites-holidays-3.webp",
+  "alt": "Diwali",
+  "credit": "Subharnab Majumdar · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg",
+  "w": 500,
+  "h": 394
+ },
+ "philosophy-religion/ideas-traditions-2": {
+  "src": "img/philosophy-religion/ideas-traditions-2.webp",
+  "alt": "Judaism",
+  "credit": "The original uploader was Gilabrand at English Wikipedia. · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Judaica.jpg",
+  "w": 500,
+  "h": 566
+ },
+ "philosophy-religion/ideas-traditions-4": {
+  "src": "img/philosophy-religion/ideas-traditions-4.webp",
+  "alt": "Schools of Buddhism",
+  "credit": "Javierfv1212 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Buddhist_sects.png",
+  "w": 500,
+  "h": 458
+ },
+ "philosophy-religion/great-works-of-philosoph-1": {
+  "src": "img/philosophy-religion/great-works-of-philosoph-1.webp",
+  "alt": "Politics",
+  "credit": "Lula Oficial · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:24.09.2024_-_Abertura_do_Debate_Geral_da_79%C2%AA_Sess%C3%A3o_da_Assembleia_Geral_das_Na%C3%A7%C3%B5es_Unidas_%2854018866744%29.jpg",
+  "w": 330,
+  "h": 193
+ },
+ "philosophy-religion/great-works-of-philosoph-2": {
+  "src": "img/philosophy-religion/great-works-of-philosoph-2.webp",
+  "alt": "Utopia",
+  "credit": "CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Thomas_More_Utopia_1516_VTOPIAE_INSVLAE_FIGVRA_%28Biblioth%C3%A8que_Nationale_de_France%29.jpg",
+  "w": 458,
+  "h": 640
+ },
+ "philosophy-religion/great-works-of-philosoph-3": {
+  "src": "img/philosophy-religion/great-works-of-philosoph-3.webp",
+  "alt": "A Treatise of Human Nature",
+  "credit": "David Hume · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:A_Treatise_of_Human_Nature_by_David_Hume.jpg",
+  "w": 362,
+  "h": 640
+ },
+ "philosophy-religion/great-works-of-philosoph-4": {
+  "src": "img/philosophy-religion/great-works-of-philosoph-4.webp",
+  "alt": "The Phenomenology of Spirit",
+  "credit": "The original uploader was Nihil Kainer at German Wikipedia. · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Ph%C3%A4nomenologie_des_Geistes.jpg",
+  "w": 433,
+  "h": 640
+ },
+ "philosophy-religion/great-works-of-theology-1": {
+  "src": "img/philosophy-religion/great-works-of-theology-1.webp",
+  "alt": "Masnavi",
+  "credit": "Georges Jansoone (JoJan) · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Turkey.Konya049.jpg",
+  "w": 500,
+  "h": 258
+ },
+ "poker-card-games/poker-hands-rules-1": {
+  "src": "img/poker-card-games/poker-hands-rules-1.webp",
+  "alt": "List of poker hands",
+  "credit": "Graeme Main · OGL v1.0",
+  "link": "https://commons.wikimedia.org/wiki/File:A_studio_image_of_a_hand_of_playing_cards._MOD_45148377.jpg",
+  "w": 500,
+  "h": 401
+ },
+ "poker-card-games/poker-hands-rules-2": {
+  "src": "img/poker-card-games/poker-hands-rules-2.webp",
+  "alt": "Window blind",
+  "credit": "Chuck Marean · CC BY 3.0 us",
+  "link": "https://commons.wikimedia.org/wiki/File:Some_window_blinds.JPG",
+  "w": 481,
+  "h": 640
+ },
+ "poker-card-games/poker-math-strategy-1": {
+  "src": "img/poker-card-games/poker-math-strategy-1.webp",
+  "alt": "Out (baseball)",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:1911_out_at_third_card_restored.jpg",
+  "w": 500,
+  "h": 359
+ },
+ "poker-card-games/blackjack-1": {
+  "src": "img/poker-card-games/blackjack-1.webp",
+  "alt": "Blackjack",
+  "credit": "Rickyar (talk) Rickyar · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:BlackJackGame.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "poker-card-games/bridge-cribbage-others-2": {
+  "src": "img/poker-card-games/bridge-cribbage-others-2.webp",
+  "alt": "Rummy",
+  "credit": "David Lazich · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:A_Game_of_Rummy.JPG",
+  "w": 330,
+  "h": 219
+ },
+ "poker-card-games/strategy-odds-1": {
+  "src": "img/poker-card-games/strategy-odds-1.webp",
+  "alt": "Card counting",
+  "credit": "No machine-readable author provided. Ppntori assumed (based on copyright claims) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Blackjack_board.JPG",
+  "w": 500,
+  "h": 375
+ },
+ "poker-card-games/extra-depth-2": {
+  "src": "img/poker-card-games/extra-depth-2.webp",
+  "alt": "Coin wrapper",
+  "credit": "Siddharth Patil · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Coin_wrappers.JPG",
+  "w": 330,
+  "h": 440
+ },
+ "poker-card-games/extra-depth-3": {
+  "src": "img/poker-card-games/extra-depth-3.webp",
+  "alt": "Variance",
+  "credit": "JRBrown · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Comparison_standard_deviations.svg",
+  "w": 500,
+  "h": 370
+ },
+ "poker-card-games/extra-depth-4": {
+  "src": "img/poker-card-games/extra-depth-4.webp",
+  "alt": "Casino game",
+  "credit": "Craig Howell from San Carlos, CA, USA · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Imperial_Palace%2C_Las_Vegas_%283191539085%29.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "political-ideologies-systems-of/ideologies-1": {
+  "src": "img/political-ideologies-systems-of/ideologies-1.webp",
+  "alt": "Social democracy",
+  "credit": "SPÖ Presse und Kommunikation · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:FVZ3808_%287131387613%29.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "political-ideologies-systems-of/ideologies-2": {
+  "src": "img/political-ideologies-systems-of/ideologies-2.webp",
+  "alt": "Populism",
+  "credit": "Ralph Eleaser Whiteside Earl · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Andrew_jackson_head.jpg",
+  "w": 330,
+  "h": 400
+ },
+ "political-ideologies-systems-of/systems-institutions-1": {
+  "src": "img/political-ideologies-systems-of/systems-institutions-1.webp",
+  "alt": "Proportional representation",
+  "credit": "Catboy69 · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:FPTP_vs_PR.png",
+  "w": 500,
+  "h": 218
+ },
+ "political-ideologies-systems-of/systems-institutions-2": {
+  "src": "img/political-ideologies-systems-of/systems-institutions-2.webp",
+  "alt": "Gerrymandering",
+  "credit": "M.boli · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:DifferingApportionment.svg",
+  "w": 339,
+  "h": 640
+ },
+ "political-ideologies-systems-of/deep-dive-more-politics-3": {
+  "src": "img/political-ideologies-systems-of/deep-dive-more-politics-3.webp",
+  "alt": "Direct democracy",
+  "credit": "Adrian Sulc · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Landsgemeinde_Glarus_2006.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "political-ideologies-systems-of/extra-depth-ii-3": {
+  "src": "img/political-ideologies-systems-of/extra-depth-ii-3.webp",
+  "alt": "Absolute monarchy",
+  "credit": "Saudi Press Agency (SPA) · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9_%D9%84%D8%AE%D8%A7%D8%AF%D9%85_%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81%D9%8A%D9%86_%D8%A7%D9%84%D9%85%D9%84%D9%83_%D8%B3%D9%84%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF.jpg",
+  "w": 330,
+  "h": 409
+ },
+ "political-ideologies-systems-of/extra-depth-ii-4": {
+  "src": "img/political-ideologies-systems-of/extra-depth-ii-4.webp",
+  "alt": "First-past-the-post voting",
+  "credit": "Specialgst · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:FPTP_countries.png",
+  "w": 500,
+  "h": 252
+ },
+ "political-ideologies-systems-of/extra-depth-ii-5": {
+  "src": "img/political-ideologies-systems-of/extra-depth-ii-5.webp",
+  "alt": "Judicial review",
+  "credit": "Alex Proimos from Sydney, Australia · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:High_Court_of_Australia_%286769096715%29.jpg",
+  "w": 500,
+  "h": 223
+ },
+ "politics-law-world-affairs/political-terms-2": {
+  "src": "img/politics-law-world-affairs/political-terms-2.webp",
+  "alt": "Geopolitics",
+  "credit": "Abraham Ortelius · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Theatrum_Orbis_Terrarum%2C_by_Abraham_Ortelius%2C_World%2C_1572.jpg",
+  "w": 500,
+  "h": 340
+ },
+ "politics-law-world-affairs/how-power-works-1": {
+  "src": "img/politics-law-world-affairs/how-power-works-1.webp",
+  "alt": "International Criminal Court",
+  "credit": "Nice4What · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:International_Criminal_Court_%E2%80%93_State_Parties.svg",
+  "w": 500,
+  "h": 257
+ },
+ "politics-law-world-affairs/how-power-works-2": {
+  "src": "img/politics-law-world-affairs/how-power-works-2.webp",
+  "alt": "Bill of rights",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg",
+  "w": 500,
+  "h": 634
+ },
+ "politics-law-world-affairs/political-systems-1": {
+  "src": "img/politics-law-world-affairs/political-systems-1.webp",
+  "alt": "Federalism",
+  "credit": "Lokal_Profil · CC BY-SA 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Map_of_unitary_and_federal_states.svg",
+  "w": 500,
+  "h": 254
+ },
+ "politics-law-world-affairs/political-systems-2": {
+  "src": "img/politics-law-world-affairs/political-systems-2.webp",
+  "alt": "Military junta",
+  "credit": "Biblioteca del Congreso Nacional de Chile · CC BY 3.0 cl",
+  "link": "https://commons.wikimedia.org/wiki/File:Junta_Militar_de_Pinochet.JPG",
+  "w": 330,
+  "h": 219
+ },
+ "politics-law-world-affairs/ideologies-2": {
+  "src": "img/politics-law-world-affairs/ideologies-2.webp",
+  "alt": "Green politics",
+  "credit": "The original uploader was Rs3 at English Wikipedia. · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Sunflower10094.jpg",
+  "w": 500,
+  "h": 358
+ },
+ "politics-law-world-affairs/canadian-government-1": {
+  "src": "img/politics-law-world-affairs/canadian-government-1.webp",
+  "alt": "Prime minister",
+  "credit": "Frankie Fouganthin · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Prime_Ministers_of_the_Nordic_Council_in_October_2014_-_09.jpg",
+  "w": 500,
+  "h": 349
+ },
+ "politics-law-world-affairs/canadian-government-2": {
+  "src": "img/politics-law-world-affairs/canadian-government-2.webp",
+  "alt": "1982",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:After_Hama_Massacre_11.jpg",
+  "w": 330,
+  "h": 232
+ },
+ "politics-law-world-affairs/canadian-government-3": {
+  "src": "img/politics-law-world-affairs/canadian-government-3.webp",
+  "alt": "Election",
+  "credit": "Rama · CC BY-SA 2.0 fr",
+  "link": "https://commons.wikimedia.org/wiki/File:Election_MG_3455.JPG",
+  "w": 500,
+  "h": 333
+ },
+ "politics-law-world-affairs/us-government-1": {
+  "src": "img/politics-law-world-affairs/us-government-1.webp",
+  "alt": "Constitution",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Constitution_de_l%27an_XII._Page_1_-_Archives_Nationales_-_AE-II-1512.jpg",
+  "w": 330,
+  "h": 491
+ },
+ "politics-law-world-affairs/us-government-2": {
+  "src": "img/politics-law-world-affairs/us-government-2.webp",
+  "alt": "Impeachment",
+  "credit": "United States House of Representatives · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:House_of_Representatives_Votes_to_Adopt_the_Articles_of_Impeachment_Against_Donald_Trump.jpg",
+  "w": 500,
+  "h": 281
+ },
+ "politics-law-world-affairs/legal-concepts-2": {
+  "src": "img/politics-law-world-affairs/legal-concepts-2.webp",
+  "alt": "Corporation",
+  "credit": "https://www.flickr.com/photos/nnecapa/ · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:New_McDonald%27s_restaurant_in_Mount_Pleasant%2C_Iowa.jpg",
+  "w": 500,
+  "h": 363
+ },
+ "politics-law-world-affairs/legal-concepts-3": {
+  "src": "img/politics-law-world-affairs/legal-concepts-3.webp",
+  "alt": "International law",
+  "credit": "J.-H. Janßen · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Muenster_Juridicum_ZRB_American_Journal_of_International_Law_01.jpg",
+  "w": 330,
+  "h": 182
+ },
+ "politics-law-world-affairs/landmark-cases-2": {
+  "src": "img/politics-law-world-affairs/landmark-cases-2.webp",
+  "alt": "R v Oakes",
+  "credit": "Dig deeper · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Supreme_court_of_Canada_in_summer.jpg",
+  "w": 330,
+  "h": 195
+ },
+ "politics-law-world-affairs/intl-organizations-1": {
+  "src": "img/politics-law-world-affairs/intl-organizations-1.webp",
+  "alt": "United Nations General Assembly",
+  "credit": "Nils Huenerfuerst · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_in_2026.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "politics-law-world-affairs/intl-organizations-2": {
+  "src": "img/politics-law-world-affairs/intl-organizations-2.webp",
+  "alt": "International Monetary Fund",
+  "credit": "US Dept of Treasury. Note that while the IMF is independent, at its creation in  · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:IMF-Seal_ENG_RGB.svg",
+  "w": 500,
+  "h": 500
+ },
+ "politics-law-world-affairs/intl-organizations-3": {
+  "src": "img/politics-law-world-affairs/intl-organizations-3.webp",
+  "alt": "G20",
+  "credit": "Dati Bendo / European Communities, 2025 / EC - Audiovisual Service · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2025_G20_Johannesburg_summit_Family_Photo.jpg",
+  "w": 500,
+  "h": 290
+ },
+ "politics-law-world-affairs/intl-organizations-4": {
+  "src": "img/politics-law-world-affairs/intl-organizations-4.webp",
+  "alt": "BRICS",
+  "credit": "Government of India · GODL-India",
+  "link": "https://commons.wikimedia.org/wiki/File:18%C2%AA_BRICS_Summit_2026%2C_New_Delhi%2C_India.png",
+  "w": 500,
+  "h": 355
+ },
+ "politics-law-world-affairs/global-conflicts-1": {
+  "src": "img/politics-law-world-affairs/global-conflicts-1.webp",
+  "alt": "Russo-Ukrainian war",
+  "credit": "Ministry of Defense of Ukraine · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Anti-terrorist_operation_in_eastern_Ukraine_%28War_Ukraine%29_%2827843153986%29.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "power-grids-mega-projects/the-grid-1": {
+  "src": "img/power-grids-mega-projects/the-grid-1.webp",
+  "alt": "Electric power transmission",
+  "credit": "Varistor60 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:500kV_3-Phase_Transmission_Lines.png",
+  "w": 500,
+  "h": 281
+ },
+ "power-grids-mega-projects/grid-mechanics-1": {
+  "src": "img/power-grids-mega-projects/grid-mechanics-1.webp",
+  "alt": "Merit order",
+  "credit": "Copyright held by Bundesnetzagentur (BNetzA), Bonn, Germany. The site terms of u · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:German-electricity-production-mid-dec-2017-bnetza-smard-portal.png",
+  "w": 500,
+  "h": 250
+ },
+ "power-grids-mega-projects/grid-mechanics-2": {
+  "src": "img/power-grids-mega-projects/grid-mechanics-2.webp",
+  "alt": "High-voltage direct current",
+  "credit": "J. Lindsay · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Nelson_River_Bipoles_1_and_2_Terminus_at_Rosser.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "power-grids-mega-projects/deep-dive-grids-dams-big-1": {
+  "src": "img/power-grids-mega-projects/deep-dive-grids-dams-big-1.webp",
+  "alt": "Operating reserve",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Reservepower.png",
+  "w": 500,
+  "h": 337
+ },
+ "power-grids-mega-projects/deep-dive-grids-dams-big-2": {
+  "src": "img/power-grids-mega-projects/deep-dive-grids-dams-big-2.webp",
+  "alt": "Rooftop solar power",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Photovoltaikanlage.jpg",
+  "w": 479,
+  "h": 640
+ },
+ "power-grids-mega-projects/deep-dive-grids-dams-big-3": {
+  "src": "img/power-grids-mega-projects/deep-dive-grids-dams-big-3.webp",
+  "alt": "Channel Tunnel",
+  "credit": "Billy69150 (voir les conditions d'utilisation / see licensing below) · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_%C3%A0_Coquelles.jpg",
+  "w": 500,
+  "h": 320
+ },
+ "power-grids-mega-projects/extra-depth-ii-1": {
+  "src": "img/power-grids-mega-projects/extra-depth-ii-1.webp",
+  "alt": "Base load",
+  "credit": "original work by User:Stratocles; facelift by ChNPP · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Metsamor_NPP_aerial_view_1_cropped.jpg",
+  "w": 330,
+  "h": 206
+ },
+ "power-grids-mega-projects/extra-depth-ii-2": {
+  "src": "img/power-grids-mega-projects/extra-depth-ii-2.webp",
+  "alt": "James Bay",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:James_bay_in_summer.jpg",
+  "w": 330,
+  "h": 390
+ },
+ "power-grids-mega-projects/extra-depth-ii-3": {
+  "src": "img/power-grids-mega-projects/extra-depth-ii-3.webp",
+  "alt": "Bruce",
+  "credit": "L E X commons · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Robert_The_Bruce_Marischal_College.JPG",
+  "w": 500,
+  "h": 375
  }
 }

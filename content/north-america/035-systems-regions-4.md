@@ -2,7 +2,7 @@
 id: systems-regions-4
 title: Borders, trade, Indigenous nations and how the courts and Congress work
 unit: systems-regions
-visuals: cmap:Alaska (deep dive) ; Hawaii (deep dive) ; Nunavut (deep dive) ; Border crossing ; NAFTA to USMCA ; Native nations ; Supreme Court of Canada ; US Senate vs House | map:Russia ; Canada | links
+visuals: photo:Border control | map:Russia ; Canada | links
 builds_on: systems-regions-3
 ---
 

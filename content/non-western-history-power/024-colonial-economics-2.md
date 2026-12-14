@@ -2,7 +2,7 @@
 id: colonial-economics-2
 title: Opium and silver, Suez Canal and Famine and colonial policy
 unit: colonial-economics
-visuals: cmap:Opium and silver ; Suez Canal ; Famine and colonial policy ; Rubber and Congo ; Cash crops and dependence | map:India ; Egypt ; China | links
+visuals: photo:Opium | map:India ; Egypt ; China | links
 builds_on: colonial-economics-1
 ---
 

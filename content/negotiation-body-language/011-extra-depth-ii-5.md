@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Mehrabian, Proxemics and Handshake
 unit: extra-depth-ii
-visuals: cmap:Mehrabian ; Proxemics ; Handshake ; Voice ; Rapport ; Reciprocity ; Framing | links
+visuals: photo:Human voice | links
 builds_on: extra-depth-ii-4
 ---
 

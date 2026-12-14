@@ -2,7 +2,7 @@
 id: great-works-of-philosoph-2
 title: Utopia, Essays and Meditations on First Philosophy
 unit: great-works-of-philosoph
-visuals: cmap:Utopia ; Essays ; Meditations on First Philosophy ; Leviathan ; Pensées ; Ethics ; Two Treatises of Government | links
+visuals: photo:Utopia | links
 builds_on: great-works-of-philosoph-1
 ---
 

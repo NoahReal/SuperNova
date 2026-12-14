@@ -2,7 +2,7 @@
 id: dharmic-eastern-1
 title: Theravada, Mahayana and Vajrayana (Tibetan)
 unit: dharmic-eastern
-visuals: cmap:Theravada ; Mahayana ; Vajrayana (Tibetan) ; Zen ; Pure Land ; Vaishnavism ; Shaivism | map:Sri Lanka ; Thailand ; Vietnam ; Myanmar ; Japan ; China | links
+visuals: photo:Mahayana | map:Sri Lanka ; Thailand ; Vietnam ; Myanmar ; Japan ; China | links
 ---
 
 ## Why it matters

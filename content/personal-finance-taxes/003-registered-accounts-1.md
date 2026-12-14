@@ -2,7 +2,7 @@
 id: registered-accounts-1
 title: TFSA, RRSP and 401(k) and Roth
 unit: registered-accounts
-visuals: cmap:TFSA ; RRSP ; 401(k) and Roth ; Marginal tax rate | links
+visuals: photo:401 | links
 ---
 
 ## Why it matters

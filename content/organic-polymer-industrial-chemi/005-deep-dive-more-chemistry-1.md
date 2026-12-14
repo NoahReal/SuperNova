@@ -2,7 +2,7 @@
 id: deep-dive-more-chemistry-1
 title: Functional group, Isomers and Chirality
 unit: deep-dive-more-chemistry
-visuals: cmap:Functional group ; Isomers ; Chirality ; Esterification ; Polymerization ; Polyethylene ; Nylon | links
+visuals: photo:Isomer | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: dharmic-eastern-2
 title: Shaktism, Smartism and Trimurti
 unit: dharmic-eastern
-visuals: cmap:Shaktism ; Smartism ; Trimurti ; Varanasi and the Ganges ; Digambara and Svetambara ; Five Ks ; Golden Temple (Harmandir Sahib) | links
+visuals: photo:Shaktism | links
 builds_on: dharmic-eastern-1
 ---
 

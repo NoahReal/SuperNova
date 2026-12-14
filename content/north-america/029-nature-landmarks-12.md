@@ -2,7 +2,7 @@
 id: nature-landmarks-12
 title: The islands of North America and the Caribbean
 unit: nature-landmarks
-visuals: cmap:Hubbard Glacier ; Ellesmere Island ; Victoria Island ; Manitoulin Island ; Anticosti Island ; Prince Edward Island (island) ; Sable Island ; Haida Gwaii | map:Jamaica ; Russia ; Canada ; Cuba | links
+visuals: photo:Hubbard Glacier | map:Jamaica ; Russia ; Canada ; Cuba | links
 builds_on: nature-landmarks-11
 ---
 

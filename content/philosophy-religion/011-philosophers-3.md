@@ -2,7 +2,7 @@
 id: philosophers-3
 title: Confucius, Mencius and Zhuangzi
 unit: philosophers
-visuals: cmap:Confucius ; Mencius ; Zhuangzi ; Xunzi ; Sun Tzu ; Nagarjuna ; Adi Shankara ; Plotinus | links
+visuals: photo:Adi Shankara | links
 builds_on: philosophers-2
 ---
 

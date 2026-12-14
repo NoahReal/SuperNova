@@ -2,7 +2,7 @@
 id: evaluation-practice-1
 title: Train / validation / test split, Accuracy, precision and recall and Confusion matrix
 unit: evaluation-practice
-visuals: cmap:Train / validation / test split ; Accuracy, precision and recall ; Confusion matrix ; Cross-entropy loss ; Hyperparameters ; Transfer learning | links
+visuals: photo:Accuracy and precision | links
 ---
 
 ## Why it matters

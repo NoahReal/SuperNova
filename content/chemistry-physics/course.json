@@ -1,0 +1,71 @@
+{
+ "id": "chemistry-physics",
+ "title": "Chemistry & Physics",
+ "promise": "How atoms bond, why reactions happen, how forces, energy, electricity and light work, explained through batteries, rust, fridges, lenses and the rest of everyday life.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6152,
+ "timeline": false,
+ "units": [
+  {
+   "id": "matter",
+   "title": "What everything is made of",
+   "question": "What are atoms, elements and the states of matter?",
+   "level": "basic"
+  },
+  {
+   "id": "motion",
+   "title": "Forces and motion",
+   "question": "Why do things move, speed up, slow down and fall?",
+   "level": "basic"
+  },
+  {
+   "id": "energy",
+   "title": "Energy and heat",
+   "question": "What is energy, where does it go, and why does heat flow?",
+   "level": "basic"
+  },
+  {
+   "id": "bonds",
+   "title": "How atoms join",
+   "question": "Why do atoms stick together, and why does it matter for water, salt and metal?",
+   "level": "moderate"
+  },
+  {
+   "id": "reactions",
+   "title": "Chemical reactions",
+   "question": "How do substances change into new ones, and what controls how fast?",
+   "level": "moderate"
+  },
+  {
+   "id": "kitchen",
+   "title": "Acids, rust and fire",
+   "question": "What chemistry is happening in your kitchen, garage and fireplace?",
+   "level": "moderate"
+  },
+  {
+   "id": "machines",
+   "title": "Momentum, pressure and machines",
+   "question": "How do collisions, fluids and simple machines work?",
+   "level": "moderate"
+  },
+  {
+   "id": "electricity",
+   "title": "Electricity and magnetism",
+   "question": "What is electricity, and how do motors and power stations work?",
+   "level": "advanced"
+  },
+  {
+   "id": "waves",
+   "title": "Waves, sound and light",
+   "question": "How do sound and light travel, bend and carry information?",
+   "level": "advanced"
+  },
+  {
+   "id": "frontiers",
+   "title": "Heat engines, gases and the atom",
+   "question": "How do fridges, pressure cookers, nuclear power and relativity work?",
+   "level": "advanced"
+  }
+ ]
+}

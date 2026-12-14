@@ -2,7 +2,7 @@
 id: language-models-modern-a-1
 title: Large language model (LLM), Token and Next-token prediction
 unit: language-models-modern-a
-visuals: cmap:Large language model (LLM) ; Token ; Next-token prediction ; Pretraining vs fine-tuning ; RLHF ; Context window | links
+visuals: photo:Reinforcement learning from human feedback | links
 ---
 
 ## Why it matters

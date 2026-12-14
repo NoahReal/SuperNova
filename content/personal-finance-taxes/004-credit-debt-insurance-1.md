@@ -2,7 +2,7 @@
 id: credit-debt-insurance-1
 title: Credit score, Mortgage amortisation and Interest rates and prices
 unit: credit-debt-insurance
-visuals: cmap:Credit score ; Mortgage amortisation ; Interest rates and prices ; Insurance principle ; Emergency fund | links
+visuals: photo:Price | links
 ---
 
 ## Why it matters

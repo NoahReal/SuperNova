@@ -2,7 +2,7 @@
 id: cities-3
 title: Ontario's tech corridor and America's biggest cities
 unit: cities
-visuals: cmap:Hamilton ; Kitchener-Waterloo ; New York City ; Los Angeles ; Chicago ; Houston ; Phoenix ; Philadelphia | links
+visuals: photo:Regional Municipality of Waterloo | links
 builds_on: cities-2
 ---
 

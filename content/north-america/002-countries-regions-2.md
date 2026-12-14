@@ -2,7 +2,7 @@
 id: countries-regions-2
 title: Panama, Costa Rica and the islands of the Caribbean
 unit: countries-regions
-visuals: cmap:Costa Rica ; Panama ; Cuba ; Jamaica ; Haiti ; Dominican Republic ; Bahamas ; Trinidad and Tobago | map:Trinidad and Tobago ; Dominican Republic ; Costa Rica ; Venezuela ; Jamaica ; Bahamas ; Panama ; Spain ; Haiti ; Cuba | links
+visuals: photo:Trinidad | map:Trinidad and Tobago ; Dominican Republic ; Costa Rica ; Venezuela ; Jamaica ; Bahamas ; Panama ; Spain ; Haiti ; Cuba | links
 builds_on: countries-regions-1
 ---
 

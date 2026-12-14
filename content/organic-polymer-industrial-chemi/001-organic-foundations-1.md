@@ -2,7 +2,7 @@
 id: organic-foundations-1
 title: Functional groups, Alkane naming and Isomers
 unit: organic-foundations
-visuals: cmap:Functional groups ; Alkane naming ; Isomers ; Chirality ; SN2 reaction | links
+visuals: photo:Functional group | links
 ---
 
 ## Why it matters

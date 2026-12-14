@@ -2,7 +2,7 @@
 id: systems-regions-2
 title: Regional economies: Atlantic Canada, the Prairies, Mexico and the Caribbean
 unit: systems-regions
-visuals: cmap:Atlantic Canada ; Prince Edward Island (deep dive) ; Bay of Fundy (deep dive) ; Canada's Prairies ; Oil sands ; Mexico's economy ; Panama and Central America ; Caribbean economies | map:Panama ; Mexico ; Canada | links
+visuals: photo:Atlantic Canada | map:Panama ; Mexico ; Canada | links
 builds_on: systems-regions-1
 ---
 

@@ -2,7 +2,7 @@
 id: nature-landmarks-3
 title: National parks, deserts, peninsulas and islands
 unit: nature-landmarks
-visuals: cmap:Banff National Park ; Yosemite National Park ; Gros Morne National Park ; Cabot Trail ; Death Valley ; Mojave Desert ; Sonoran Desert ; Everglades | map:Canada | links
+visuals: photo:Banff National Park | map:Canada | links
 builds_on: nature-landmarks-2
 ---
 

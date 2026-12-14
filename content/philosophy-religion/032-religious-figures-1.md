@@ -2,7 +2,7 @@
 id: religious-figures-1
 title: Abraham, Moses and David and Solomon
 unit: religious-figures
-visuals: cmap:Abraham ; Moses ; David and Solomon ; Isaiah, Jeremiah, Ezekiel ; Jesus of Nazareth ; Mary ; Paul the Apostle ; Peter | map:Israel | links
+visuals: photo:Abraham | map:Israel | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: cities-2
 title: Canada's provincial capitals and smaller cities
 unit: cities
-visuals: cmap:Halifax ; Charlottetown ; St. John's ; Victoria ; Saskatoon ; Regina ; Moncton ; Fredericton | map:Canada | links
+visuals: photo:Saskatoon | map:Canada | links
 builds_on: cities-1
 ---
 

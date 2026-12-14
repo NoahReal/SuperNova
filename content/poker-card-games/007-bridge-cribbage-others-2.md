@@ -2,7 +2,7 @@
 id: bridge-cribbage-others-2
 title: Euchre: the bowers, Hearts: avoiding points and Spades: bidding
 unit: bridge-cribbage-others
-visuals: cmap:Euchre: the bowers ; Hearts: avoiding points ; Spades: bidding ; Rummy and gin: melds ; Klondike solitaire ; Baccarat | links
+visuals: photo:Rummy | links
 builds_on: bridge-cribbage-others-1
 ---
 

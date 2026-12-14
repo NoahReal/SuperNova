@@ -2,7 +2,7 @@
 id: colonial-economics-1
 title: Mercantilism, Triangular trade and Plantation economics
 unit: colonial-economics
-visuals: cmap:Mercantilism ; Triangular trade ; Plantation economics ; Silver and Potosi ; Indian textiles | map:Bolivia ; Spain ; China | links
+visuals: photo:Triangular trade | map:Bolivia ; Spain ; China | links
 ---
 
 ## Why it matters

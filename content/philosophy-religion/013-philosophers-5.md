@@ -2,7 +2,7 @@
 id: philosophers-5
 title: Anselm of Canterbury, Thomas Aquinas and William of Ockham
 unit: philosophers
-visuals: cmap:Anselm of Canterbury ; Thomas Aquinas ; William of Ockham ; Niccolò Machiavelli ; Thomas More ; Erasmus ; Michel de Montaigne ; Francis Bacon | links
+visuals: photo:Anselm of Canterbury | links
 builds_on: philosophers-4
 ---
 

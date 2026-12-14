@@ -2,7 +2,7 @@
 id: nature-landmarks-10
 title: Three oceans and the bays that shaped settlement
 unit: nature-landmarks
-visuals: cmap:Atlantic Ocean ; Pacific Ocean ; Arctic Ocean ; Beaufort Sea ; Bering Sea and Strait ; Labrador Sea ; Gulf of California ; Gulf of Maine | map:Georgia ; Russia ; Mexico | links
+visuals: photo:Atlantic Ocean | map:Georgia ; Russia ; Mexico | links
 builds_on: nature-landmarks-9
 ---
 

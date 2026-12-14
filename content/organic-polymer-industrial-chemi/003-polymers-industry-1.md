@@ -2,7 +2,7 @@
 id: polymers-industry-1
 title: Addition polymers, Condensation polymers and Thermoplastic vs thermoset
 unit: polymers-industry
-visuals: cmap:Addition polymers ; Condensation polymers ; Thermoplastic vs thermoset ; Vulcanization ; Plastic recycling codes ; Haber-Bosch | links
+visuals: photo:Vulcanization | links
 ---
 
 ## Why it matters

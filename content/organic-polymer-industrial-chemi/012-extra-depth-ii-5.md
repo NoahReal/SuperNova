@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Chlor-alkali, Catalyst and Le Chatelier
 unit: extra-depth-ii
-visuals: cmap:Chlor-alkali ; Catalyst ; Le Chatelier ; Equilibrium ; Yield ; Green chemistry ; Soap | links
+visuals: photo:Soap | links
 builds_on: extra-depth-ii-4
 ---
 

@@ -2,7 +2,7 @@
 id: islamic-world-ottomans-1
 title: Abbasid Baghdad, Islamic Golden Age science and Fall of Baghdad
 unit: islamic-world-ottomans
-visuals: cmap:Abbasid Baghdad ; Islamic Golden Age science ; Fall of Baghdad ; Mamluk Egypt ; Ottoman rise ; Devshirme and Janissaries | map:Egypt | links
+visuals: photo:Mamluk Sultanate | map:Egypt | links
 ---
 
 ## Why it matters

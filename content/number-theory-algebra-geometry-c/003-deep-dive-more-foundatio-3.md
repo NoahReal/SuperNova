@@ -2,7 +2,7 @@
 id: deep-dive-more-foundatio-3
 title: Trigonometric identity, Vectors and Coordinate geometry
 unit: deep-dive-more-foundatio
-visuals: cmap:Trigonometric identity ; Vectors ; Coordinate geometry ; Proof by contradiction ; Irrational root of two | links
+visuals: photo:List of trigonometric identities | links
 builds_on: deep-dive-more-foundatio-2
 ---
 

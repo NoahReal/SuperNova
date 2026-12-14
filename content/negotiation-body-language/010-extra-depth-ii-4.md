@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: High context, Eye contact and Posture
 unit: extra-depth-ii
-visuals: cmap:High context ; Eye contact ; Posture ; Crossed arms ; Baseline ; Clusters ; Microexpressions ; Lie detection | map:Japan | links
+visuals: photo:Eye contact | map:Japan | links
 builds_on: extra-depth-ii-3
 ---
 

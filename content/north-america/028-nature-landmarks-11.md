@@ -2,7 +2,7 @@
 id: nature-landmarks-11
 title: Climate zones, currents and the continental divide
 unit: nature-landmarks
-visuals: cmap:Great Basin Desert ; Chihuahuan Desert ; Arctic tundra ; Boreal forest (Taiga) ; Temperate rainforest ; Tallgrass prairie ; Permafrost ; Hurricane Alley | map:Mexico ; Canada | links
+visuals: photo:Great Basin Desert | map:Mexico ; Canada | links
 builds_on: nature-landmarks-10
 ---
 

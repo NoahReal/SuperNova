@@ -2,7 +2,7 @@
 id: nature-landmarks-4
 title: Landmarks of North America, ancient to modern
 unit: nature-landmarks
-visuals: cmap:Baffin Island ; Chichén Itzá ; Teotihuacan ; Statue of Liberty ; Golden Gate Bridge ; Mount Rushmore ; CN Tower ; Parliament Hill | map:Mexico ; France ; Canada | links
+visuals: photo:Baffin Island | map:Mexico ; France ; Canada | links
 builds_on: nature-landmarks-3
 ---
 

@@ -2,7 +2,7 @@
 id: theology-terms-1
 title: Monotheism, Polytheism and Pantheism
 unit: theology-terms
-visuals: cmap:Monotheism ; Polytheism ; Pantheism ; Agnosticism ; Atheism ; Trinity ; Incarnation | links
+visuals: photo:Polytheism | links
 ---
 
 ## Why it matters

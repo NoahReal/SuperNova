@@ -2,7 +2,7 @@
 id: nature-landmarks-2
 title: Rivers, gulfs and wonders of North America
 unit: nature-landmarks
-visuals: cmap:Colorado River ; Rio Grande ; Yukon River ; Fraser River ; Hudson Bay ; Gulf of Mexico ; Gulf of St. Lawrence ; Bay of Fundy | map:Panama ; Mexico ; Canada ; Cuba | links
+visuals: photo:Colorado River | map:Panama ; Mexico ; Canada ; Cuba | links
 builds_on: nature-landmarks-1
 ---
 

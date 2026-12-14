@@ -2,7 +2,7 @@
 id: pre-columbian-americas-1
 title: Olmec, Maya city-states and Teotihuacan
 unit: pre-columbian-americas
-visuals: cmap:Olmec ; Maya city-states ; Teotihuacan ; Aztec Triple Alliance ; Conquest of Mexico ; Inca Empire | map:Mexico | links
+visuals: photo:Teotihuacan | map:Mexico | links
 ---
 
 ## Why it matters

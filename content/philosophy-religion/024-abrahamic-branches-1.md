@@ -2,7 +2,7 @@
 id: abrahamic-branches-1
 title: Catholicism, Eastern Orthodoxy and Protestantism
 unit: abrahamic-branches
-visuals: cmap:Catholicism ; Eastern Orthodoxy ; Protestantism ; Lutheranism ; Anglicanism ; Calvinism / Reformed / Presbyterian ; Baptists | map:Netherlands ; Germany ; Russia ; Greece ; Canada | links
+visuals: photo:Catholic Church | map:Netherlands ; Germany ; Russia ; Greece ; Canada | links
 ---
 
 ## Why it matters

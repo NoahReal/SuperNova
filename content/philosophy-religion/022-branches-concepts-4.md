@@ -2,7 +2,7 @@
 id: branches-concepts-4
 title: Pragmatism, Socratic method and Dialectic
 unit: branches-concepts
-visuals: cmap:Pragmatism ; Socratic method ; Dialectic ; Occam's razor ; Categorical imperative ; Trolley problem ; Ship of Theseus | links
+visuals: photo:Ship of Theseus | links
 builds_on: branches-concepts-3
 ---
 

@@ -2,7 +2,7 @@
 id: deep-dive-more-foundatio-2
 title: Rings and fields, Quadratic formula and Complex numbers
 unit: deep-dive-more-foundatio
-visuals: cmap:Rings and fields ; Quadratic formula ; Complex numbers ; Pythagorean theorem ; Similar triangles ; Euclid's parallel postulate | links
+visuals: photo:Quadratic formula | links
 builds_on: deep-dive-more-foundatio-1
 ---
 

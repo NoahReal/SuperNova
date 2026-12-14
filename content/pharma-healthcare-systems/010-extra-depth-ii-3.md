@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: US system, Medicare US and Medicaid
 unit: extra-depth-ii
-visuals: cmap:US system ; Medicare US ; Medicaid ; Cost drivers ; Wait times ; Primary care ; Gatekeeper ; Fee for service | links
+visuals: photo:Primary care | links
 builds_on: extra-depth-ii-2
 ---
 

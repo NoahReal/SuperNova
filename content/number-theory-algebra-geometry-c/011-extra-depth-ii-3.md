@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Completing square, Exponent rules and Negative exponent
 unit: extra-depth-ii
-visuals: cmap:Completing square ; Exponent rules ; Negative exponent ; Log rules ; Slope ; Line forms ; Parallel lines ; Distance formula | links
+visuals: photo:Exponentiation | links
 builds_on: extra-depth-ii-2
 ---
 

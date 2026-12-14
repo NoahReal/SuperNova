@@ -2,7 +2,7 @@
 id: persuasion-signals-2
 title: Mirroring, Deadlines and Reciprocity
 unit: persuasion-signals
-visuals: cmap:Mirroring ; Deadlines ; Reciprocity ; Social proof ; Scarcity ; Authority bias ; Open posture ; Eye contact | links
+visuals: photo:Mirroring | links
 builds_on: persuasion-signals-1
 ---
 

@@ -2,7 +2,7 @@
 id: cities-1
 title: Canada's big cities and how they grew
 unit: cities
-visuals: cmap:Toronto ; Montreal ; Vancouver ; Calgary ; Edmonton ; Ottawa ; Quebec City ; Winnipeg | map:Canada | links
+visuals: photo:Toronto | map:Canada | links
 ---
 
 ## Why it matters

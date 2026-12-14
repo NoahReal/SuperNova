@@ -2,7 +2,7 @@
 id: algebra-geometry-2
 title: Euclid's fifth postulate, Pi and Euler's identity
 unit: algebra-geometry
-visuals: cmap:Euclid's fifth postulate ; Pi ; Euler's identity ; Similar triangles ; Area and scale | links
+visuals: photo:Parallel postulate | links
 builds_on: algebra-geometry-1
 ---
 

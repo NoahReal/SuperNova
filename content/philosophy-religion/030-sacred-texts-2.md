@@ -2,7 +2,7 @@
 id: sacred-texts-2
 title: Vedas, Upanishads and Bhagavad Gita
 unit: sacred-texts
-visuals: cmap:Vedas ; Upanishads ; Bhagavad Gita ; Ramayana and Mahabharata ; Tripitaka (Pali Canon) ; Lotus Sutra / Heart Sutra | links
+visuals: photo:Vedas | links
 builds_on: sacred-texts-1
 ---
 

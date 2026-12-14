@@ -2,7 +2,7 @@
 id: southeast-asia-1
 title: Khmer Empire, Srivijaya and Majapahit
 unit: southeast-asia
-visuals: cmap:Khmer Empire ; Srivijaya ; Majapahit ; Malacca Sultanate ; Spice Trade | map:India ; China | links
+visuals: photo:Khmer Empire | map:India ; China | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: ancient-early-1
 title: Socratic method, Plato's cave and Forms
 unit: ancient-early
-visuals: cmap:Socratic method ; Plato's cave ; Forms ; Aristotle's virtue ethics ; Eudaimonia ; Stoicism ; Epicureanism ; Skepticism | links
+visuals: photo:Stoicism | links
 photo_from: philosophy-great-thinkers/ancient-early-1
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-6
 title: Pharma synthesis, Spectroscopy and Mass spec
 unit: extra-depth-ii
-visuals: cmap:Pharma synthesis ; Spectroscopy ; Mass spec ; Petrochemicals ; Ethylene ; Fertilizer ; Concrete chemistry | links
+visuals: photo:Spectroscopy | links
 builds_on: extra-depth-ii-5
 ---
 

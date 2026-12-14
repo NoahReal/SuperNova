@@ -2,7 +2,7 @@
 id: foundations-neurons-laye-1
 title: Artificial neuron, Weights and biases and Activation function
 unit: foundations-neurons-laye
-visuals: cmap:Artificial neuron ; Weights and biases ; Activation function ; ReLU ; Sigmoid and softmax ; Perceptron | links
+visuals: photo:Rectified linear unit | links
 photo_from: neural-networks-deep-learning/foundations-neurons-laye-1
 ---
 

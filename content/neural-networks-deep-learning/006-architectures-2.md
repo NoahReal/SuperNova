@@ -2,7 +2,7 @@
 id: architectures-2
 title: Transformer, Residual connection (ResNet) and Autoencoder
 unit: architectures
-visuals: cmap:Transformer ; Residual connection (ResNet) ; Autoencoder ; Generative adversarial network (GAN) ; Diffusion model ; Embedding | links
+visuals: photo:Residual neural network | links
 builds_on: architectures-1
 ---
 

@@ -2,7 +2,7 @@
 id: nature-landmarks-6
 title: Volcanoes, high peaks and the great plains
 unit: nature-landmarks
-visuals: cmap:Sierra Madre Oriental ; Trans-Mexican Volcanic Belt ; Mount Whitney ; Mount Rainier ; Mount St. Helens ; Mount Robson ; Mount Washington ; Pico de Orizaba | map:Mexico ; Canada | links
+visuals: photo:Sierra Madre Oriental | map:Mexico ; Canada | links
 builds_on: nature-landmarks-5
 ---
 

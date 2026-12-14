@@ -2,7 +2,7 @@
 id: religions-overview-1
 title: Christianity, Islam and Judaism
 unit: religions-overview
-visuals: cmap:Christianity ; Islam ; Judaism ; Bahá'í Faith ; Druze ; Samaritanism ; Hinduism | map:Lebanon ; Israel ; Syria | links
+visuals: photo:Christianity | map:Lebanon ; Israel ; Syria | links
 ---
 
 ## Why it matters

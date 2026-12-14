@@ -2,7 +2,7 @@
 id: great-works-of-philosoph-4
 title: Phenomenology of Spirit, On Liberty and The Communist Manifesto
 unit: great-works-of-philosoph
-visuals: cmap:Phenomenology of Spirit ; On Liberty ; The Communist Manifesto ; Fear and Trembling ; Thus Spoke Zarathustra ; Beyond Good and Evil | links
+visuals: photo:The Phenomenology of Spirit | links
 builds_on: great-works-of-philosoph-3
 ---
 

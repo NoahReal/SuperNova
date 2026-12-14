@@ -2,7 +2,7 @@
 id: theology-terms-2
 title: Resurrection, Salvation / grace and Sacraments
 unit: theology-terms
-visuals: cmap:Resurrection ; Salvation / grace ; Sacraments ; Original sin ; Tawhid ; Five Pillars ; Sharia | links
+visuals: photo:Resurrection | links
 builds_on: theology-terms-1
 ---
 

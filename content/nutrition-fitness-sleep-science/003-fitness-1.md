@@ -2,7 +2,7 @@
 id: fitness-1
 title: Progressive overload, Aerobic base and HIIT
 unit: fitness
-visuals: cmap:Progressive overload ; Aerobic base ; HIIT ; VO2 max ; Muscle recovery ; Resistance training benefits ; Stretching ; Exercise guidelines | links
+visuals: photo:Stretching | links
 ---
 
 ## Why it matters

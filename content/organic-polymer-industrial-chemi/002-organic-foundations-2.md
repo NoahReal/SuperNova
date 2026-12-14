@@ -2,7 +2,7 @@
 id: organic-foundations-2
 title: Esterification, Aromaticity and Fractional distillation
 unit: organic-foundations
-visuals: cmap:Esterification ; Aromaticity ; Fractional distillation ; Cracking ; Octane rating | links
+visuals: photo:Ester | links
 builds_on: organic-foundations-1
 ---
 

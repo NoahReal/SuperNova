@@ -2,7 +2,7 @@
 id: applied-ethics-5
 title: Human cloning, Deepfakes and misinformation and Data ownership
 unit: applied-ethics
-visuals: cmap:Human cloning ; Deepfakes and misinformation ; Data ownership ; Social media and well-being ; Nuclear deterrence ; Psychedelic therapy | links
+visuals: photo:Human cloning | links
 builds_on: applied-ethics-4
 ---
 

@@ -2,7 +2,7 @@
 id: nature-landmarks-5
 title: The mountain ranges of North America, west to east
 unit: nature-landmarks
-visuals: cmap:Coast Mountains ; Cascade Range ; Alaska Range ; Saint Elias Mountains ; Mackenzie Mountains ; Laurentian Mountains ; Torngat Mountains ; Adirondack Mountains | map:Mexico ; Canada | links
+visuals: photo:Coast Mountains | map:Mexico ; Canada | links
 builds_on: nature-landmarks-4
 ---
 

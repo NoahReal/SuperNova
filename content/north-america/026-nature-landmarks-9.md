@@ -2,7 +2,7 @@
 id: nature-landmarks-9
 title: The Great Lakes and North America's other lakes
 unit: nature-landmarks
-visuals: cmap:Athabasca River ; Peace River ; Niagara River ; Lake Michigan ; Lake Huron ; Lake Erie ; Lake Ontario ; Great Slave Lake | map:Nicaragua | links
+visuals: photo:Athabasca River | map:Nicaragua | links
 builds_on: nature-landmarks-8
 ---
 

@@ -2,7 +2,7 @@
 id: deep-dive-drugs-health-p-2
 title: Formularies, Prior authorization and Adverse selection
 unit: deep-dive-drugs-health-p
-visuals: cmap:Formularies ; Prior authorization ; Adverse selection ; Moral hazard ; Quality adjusted life year ; Health technology assessment ; Public vs private spending | links
+visuals: photo:Quality-adjusted life year | links
 builds_on: deep-dive-drugs-health-p-1
 ---
 

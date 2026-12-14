@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Addition polymer, Condensation polymer and Thermoplastic
 unit: extra-depth-ii
-visuals: cmap:Addition polymer ; Condensation polymer ; Thermoplastic ; Thermoset ; PET ; PVC ; Nylon | links
+visuals: photo:Condensation polymer | links
 builds_on: extra-depth-ii-2
 ---
 

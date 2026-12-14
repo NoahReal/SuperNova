@@ -2,7 +2,7 @@
 id: deep-dive-more-foundatio-1
 title: Euclidean algorithm, Fundamental theorem of arithmetic and Modular arithmetic
 unit: deep-dive-more-foundatio
-visuals: cmap:Euclidean algorithm ; Fundamental theorem of arithmetic ; Modular arithmetic ; Fermat's little theorem ; RSA idea ; Group | links
+visuals: photo:Euclidean algorithm | links
 ---
 
 ## Why it matters

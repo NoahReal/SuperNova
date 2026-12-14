@@ -2,7 +2,7 @@
 id: drugs-payers-hospitals-1
 title: Generic drugs, PBM and Single-payer vs multi-payer
 unit: drugs-payers-hospitals
-visuals: cmap:Generic drugs ; PBM ; Single-payer vs multi-payer ; Fee-for-service ; DRG payment | links
+visuals: photo:Generic drug | links
 ---
 
 ## Why it matters

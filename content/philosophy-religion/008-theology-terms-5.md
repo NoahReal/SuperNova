@@ -2,7 +2,7 @@
 id: theology-terms-5
 title: Avatar, Yin and yang and Kami
 unit: theology-terms
-visuals: cmap:Avatar ; Yin and yang ; Kami ; Eschatology ; Apologetics ; Theodicy | links
+visuals: photo:Avatar | links
 builds_on: theology-terms-4
 ---
 

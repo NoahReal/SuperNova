@@ -2,7 +2,7 @@
 id: persia-central-asia-1
 title: Achaemenid Persia, Royal Road and Parthians and Sasanians
 unit: persia-central-asia
-visuals: cmap:Achaemenid Persia ; Royal Road ; Parthians and Sasanians ; Silk Road cities ; Mongol conquest of Khwarazm | links
+visuals: photo:Achaemenid Empire | links
 ---
 
 ## Why it matters
