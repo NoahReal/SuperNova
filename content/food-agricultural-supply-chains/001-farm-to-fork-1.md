@@ -2,7 +2,7 @@
 id: farm-to-fork-1
 title: Yield revolution, Farmer's share and Cold chain
 unit: farm-to-fork
-visuals: cmap:Yield revolution ; Farmer's share ; Cold chain ; Food waste ; Commodity grain trade | links
+visuals: photo:Cold chain | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Rule of threes, Hypothermia and Shelter
 unit: extra-depth-ii
-visuals: cmap:Rule of threes ; Hypothermia ; Shelter ; Cotton ; Fire ; Water purification ; Boiling ; Dehydration | links
+visuals: photo:Cotton | links
 ---
 
 ## Why it matters

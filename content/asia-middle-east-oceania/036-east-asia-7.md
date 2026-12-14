@@ -1,6 +1,6 @@
 ---
 id: east-asia-7
-title: Chengdu, Xi'an and Hangzhou
+title: China's inland giants and the old capital Xi'an
 unit: east-asia
 visuals: cmap:Chengdu ; Xi'an ; Hangzhou ; Chongqing | map:China | links
 builds_on: east-asia-6
@@ -11,98 +11,54 @@ photo_from: international-cities/east-asia-7
 
 In this lesson: Chengdu, Xi'an, Hangzhou and Chongqing.
 
+China's growth has spread far inland from the coast. These cities show the range: an ancient capital at the start of the Silk Road, a mountain megacity, the home of pandas and spicy food, and a lakeside city that became home to one of China's tech giants.
+
 ## The basic idea
 
-Where is Chengdu, and what is it best known for? China. Giant pandas and fiery Sichuan food.
+Xi'an, in the north-west, was China's capital under several great dynasties, including the Han and Tang, for over a thousand years, and was the eastern starting point of the Silk Road. Nearby lies the Terracotta Army, thousands of life-size clay soldiers buried around 210 BC to guard the tomb of Qin Shi Huang, the first emperor to unify China. Farmers digging a well discovered them in 1974.
 
-Where is Xi'an, and what is it best known for? China. Terracotta Army and the Silk Road start.
-
-Where is Hangzhou, and what is it best known for? China. West Lake and a tech giant's hometown.
-
-Where is Chongqing, and what is it best known for? China. A mountain megacity with multilevel roads.
+Chongqing, on the Yangtze in the south-west, is one of the largest cities in China by administrative area, a hilly river city of skyscrapers and bridges. It was China's wartime capital during the Second World War and is now a manufacturing and transport hub.
 
 ## How it works
 
-Chengdu: Chengdu sits on open plains, at about 30.65°N, 104.05°E. Place it on the map before you recall the country.
+Chengdu, capital of Sichuan province, is famous for giant pandas, bred and protected in research centres nearby, and for fiery Sichuan cooking with its numbing peppercorns. It has grown into a major tech and finance centre of western China.
 
-Xi'an: Xi'an sits with a historic old town and on open plains, at about 34.3°N, 108.95°E. Place it on the map before you recall the country.
+Hangzhou, near Shanghai, was praised by Marco Polo as one of the finest cities in the world and is famous for West Lake. It is home to Alibaba, China's e-commerce giant, and has become a centre of the digital economy.
 
-Hangzhou: Hangzhou sits on a coast and with a historic old town, at about 30.25°N, 120.15°E. Place it on the map before you recall the country.
-
-Chongqing: Chongqing sits on a river, near mountains and with a big skyline, at about 29.55°N, 106.55°E. Place it on the map before you recall the country.
+The pattern: China's government has pushed growth inland to cities like Chengdu and Chongqing to spread wealth beyond the coast.
 
 ## Watch out for
 
-Chengdu: Anchor Chengdu to China first, then to what it is known for.
-
-Xi'an: Anchor Xi'an to China first, then to Terracotta Army.
-
-Hangzhou: Anchor Hangzhou to China first, then to what it is known for.
-
-Chongqing: Anchor Chongqing to China first, then to Hongyadong.
+Xi'an, not Beijing, was the capital of the Tang dynasty. The Terracotta Army was found in 1974. Chongqing's official city area includes a huge rural region, so its population figures can be misleading.
 
 ## Questions
 
-Type: recall
-Q: Where is Chengdu, and what is it best known for?
-A: China. Giant pandas and fiery Sichuan food.
-Choices: Mongolia. The world's coldest capital, near nomadic steppe. ; Japan. The City of Trees in northern Japan.
-Why: Chengdu sits on open plains, at about 30.65°N, 104.05°E. Place it on the map before you recall the country. Anchor Chengdu to China first, then to what it is known for.
-
-Type: recall
-Q: Where is Xi'an, and what is it best known for?
-A: China. Terracotta Army and the Silk Road start.
-Choices: Japan. The second atomic bomb city, once Japan's window on the West. ; Japan. Thousands of temples and shrines, and the former imperial capital.
-Why: Xi'an sits with a historic old town and on open plains, at about 34.3°N, 108.95°E. Place it on the map before you recall the country. Anchor Xi'an to China first, then to Terracotta Army.
-
-Type: recall
-Q: Where is Hangzhou, and what is it best known for?
-A: China. West Lake and a tech giant's hometown.
-Choices: Japan. The first city hit by an atomic bomb and a peace memorial. ; China. A former capital with a Ming wall.
-Why: Hangzhou sits on a coast and with a historic old town, at about 30.25°N, 120.15°E. Place it on the map before you recall the country. Anchor Hangzhou to China first, then to what it is known for.
-
-Type: recall
-Q: Where is Chongqing, and what is it best known for?
-A: China. A mountain megacity with multilevel roads.
-Choices: Japan. Toyota's home and a historic castle. ; Taiwan. Taipei 101, night markets and hot springs.
-Why: Chongqing sits on a river, near mountains and with a big skyline, at about 29.55°N, 106.55°E. Place it on the map before you recall the country. Anchor Chongqing to China first, then to Hongyadong.
+Type: short
+Q: What is the Terracotta Army, and whose tomb does it guard?
+A: Thousands of life-size clay soldiers buried around 210 BC to guard the tomb of Qin Shi Huang, the first emperor of a unified China.
+Also: clay soldiers ; Qin Shi Huang
+Why: Farmers found them in 1974.
 
 Type: short
-Q: Which city is known for this: giant pandas and fiery Sichuan food?
-A: Chengdu, China.
-Also: Chengdu
-Choices: Busan, South Korea. ; Nagoya, Japan.
-Why: Chengdu sits on open plains, at about 30.65°N, 104.05°E. Place it on the map before you recall the country. Anchor Chengdu to China first, then to what it is known for.
+Q: Which city was the eastern starting point of the Silk Road?
+A: Xi'an.
+Why: It was capital under the Han and Tang dynasties.
 
 Type: short
-Q: Which city is known for this: terracotta Army and the Silk Road start?
-A: Xi'an, China.
-Also: Xi'an
-Choices: Guilin, China. ; Shanghai, China.
-Why: Xi'an sits with a historic old town and on open plains, at about 34.3°N, 108.95°E. Place it on the map before you recall the country. Anchor Xi'an to China first, then to Terracotta Army.
+Q: Which Hangzhou-based company is China's e-commerce giant?
+A: Alibaba.
+Why: Hangzhou has become a digital economy centre.
 
 Type: short
-Q: Which city is known for this: west Lake and a tech giant's hometown?
-A: Hangzhou, China.
-Also: Hangzhou
-Choices: Yokohama, Japan. ; Osaka, Japan.
-Why: Hangzhou sits on a coast and with a historic old town, at about 30.25°N, 120.15°E. Place it on the map before you recall the country. Anchor Hangzhou to China first, then to what it is known for.
+Q: Which city was China's capital during the Second World War?
+A: Chongqing.
+Why: It was far inland and hard for Japanese forces to reach.
 
-Type: short
-Q: Which city is known for this: a mountain megacity with multilevel roads?
-A: Chongqing, China.
-Also: Chongqing
-Choices: Fukuoka, Japan. ; China. Casinos and Portuguese-influenced streets.
-Why: Chongqing sits on a river, near mountains and with a big skyline, at about 29.55°N, 106.55°E. Place it on the map before you recall the country. Anchor Chongqing to China first, then to Hongyadong.
+Type: recall
+Q: Why has China's government pushed growth to inland cities like Chengdu and Chongqing?
+A: To spread wealth and jobs beyond the richer coast and develop the interior.
+Why: This is part of its Western Development strategy.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Chengdu, Xi'an, Hangzhou, Chongqing).
-Model: Where is Chengdu, and what is it best known for? China. Giant pandas and fiery Sichuan food. Where is Xi'an, and what is it best known for? China. Terracotta Army and the Silk Road start. Where is Hangzhou, and what is it best known for? China. West Lake and a tech giant's hometown.
-
-Type: explain
-Q: Compare Chengdu and Xi'an. What is each one, and what is the key difference between them?
-Model: Where is Chengdu, and what is it best known for? China. Giant pandas and fiery Sichuan food. Where is Xi'an, and what is it best known for? China. Terracotta Army and the Silk Road start.
-
-Type: explain
-Q: Compare Hangzhou and Chongqing. What is each one, and what is the key difference between them?
-Model: Where is Hangzhou, and what is it best known for? China. West Lake and a tech giant's hometown. Where is Chongqing, and what is it best known for? China. A mountain megacity with multilevel roads.
+Q: In two to four sentences of your own, explain how these cities show both ancient and modern China.
+Model: Xi'an preserves China's imperial past, including the Terracotta Army and its role as the Silk Road's starting point. Chongqing, Chengdu and Hangzhou show modern China's growth, from manufacturing to tech giants like Alibaba. Growth has spread inland from the coast.

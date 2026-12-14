@@ -1,6 +1,6 @@
 ---
 id: asia-the-pacific-2
-title: Three Gorges and Yangtze, Indonesia archipelago and Philippines
+title: Rivers, islands and the giants of South Asia
 unit: asia-the-pacific
 visuals: photo:Three Gorges | map:Philippines ; Bangladesh ; Singapore ; Indonesia ; Pakistan ; India ; China | links
 builds_on: asia-the-pacific-1
@@ -10,106 +10,56 @@ builds_on: asia-the-pacific-1
 
 In this lesson: Three Gorges and Yangtze, Indonesia archipelago, Philippines, Singapore, India's states, Pakistan and the Indus and Bangladesh delta.
 
+This lesson covers some of the most populous places on earth: India, Indonesia, Pakistan, Bangladesh and the Philippines together hold well over two billion people. Rivers and islands decide how they live, trade and govern themselves.
+
 ## The basic idea
 
-What does the Yangtze provide? China's main inland waterway and hydropower, with the Three Gorges Dam.
+China's Yangtze is Asia's longest river and the backbone of its economy, flowing past Chongqing, Wuhan and Shanghai. The Three Gorges Dam, completed in the 2000s, is the largest power station in the world by capacity; it controls floods and lets ships travel far inland, but it displaced over a million people.
 
-What makes Indonesia geographically unique? Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes.
+South Asia's rivers are just as vital. Pakistan is essentially the Indus valley: most of its farmland is irrigated from the Indus and its tributaries, shared with India under a 1960 treaty. Bangladesh sits on the delta where the Ganges and Brahmaputra meet the sea, one of the largest and most fertile deltas in the world, but also one of the most exposed to floods, cyclones and rising seas.
 
-What shapes the Philippines? An archipelago of more than 7,000 islands in a typhoon belt.
-
-Why is Singapore a hub? A deep port on the Strait of Malacca, low taxes and strong institutions.
-
-How is India organized? A federal union of 28 states and 8 union territories.
-
-Why is the Indus vital to Pakistan? Irrigation from the Indus basin supports most of its agriculture.
-
-Why is Bangladesh vulnerable? A low-lying delta prone to floods and cyclones, with huge population density.
+India is a union of 28 states and 8 union territories, many drawn along language lines; it has 22 official languages listed in its constitution, with Hindi and English used by the central government.
 
 ## How it works
 
-Three Gorges and Yangtze: Barge transport and flood control.
+The islands are a different world. Indonesia is the largest archipelago country, with over 17,000 islands stretching about 5,000 km; Java, one of them, holds more than half its people. The Philippines has over 7,000 islands, and its location makes it one of the most disaster-prone countries, hit by many typhoons each year.
 
-Indonesia archipelago: Volcanic soil boosts farming.
-
-Philippines: Islands fragment markets and governance.
-
-Singapore: Location plus governance attract trade.
-
-India's states: States are drawn largely by language.
-
-Pakistan and the Indus: The 1960 Indus Waters Treaty shares rivers with India.
-
-Bangladesh delta: Rivers deposit silt.
+Singapore shows what location can do. A tiny island at the tip of the Malay Peninsula, on the Strait of Malacca, it became independent in 1965 with no resources and turned itself into one of the richest countries in the world through trade, finance and a world-class port.
 
 ## Watch out for
 
-Three Gorges and Yangtze: Resettled over a million people.
-
-Indonesia archipelago: Eruptions and tsunamis threaten.
-
-Philippines: Remittances and BPO drive income.
-
-Singapore: Land is scarce, so it reclaims sea.
-
-India's states: Wealth gaps between north and south persist.
-
-Pakistan and the Indus: Dependence creates tension.
-
-Bangladesh delta: Sea level rise threatens millions.
+The Yangtze is Asia's longest river; the Yellow River is China's second. Bangladesh was East Pakistan until 1971. Indonesia's capital is being moved from Jakarta to a new city, Nusantara, on Borneo.
 
 ## Questions
 
 Type: recall
-Q: What does the Yangtze provide?
-A: China's main inland waterway and hydropower, with the Three Gorges Dam.
-Choices: Fertile plains and rivers in the east, deserts and plateaus dominate the west. ; A Pacific belt of volcanoes and earthquakes where plates collide.
-Why: Barge transport and flood control. Resettled over a million people.
+Q: Why is Bangladesh both fertile and dangerous to live in?
+A: It sits on the vast delta of the Ganges and Brahmaputra, whose silt makes rich farmland, but the low land is exposed to floods, cyclones and rising seas.
+Why: Most of the country is only a few metres above sea level.
+
+Type: short
+Q: Which dam on the Yangtze is the largest power station in the world?
+A: The Three Gorges Dam.
+Also: Three Gorges
+Why: It also displaced over a million people.
+
+Type: short
+Q: About how many islands make up Indonesia?
+A: Over 17,000.
+Also: more than 17,000 ; 17,000
+Why: Java holds more than half its people.
 
 Type: recall
-Q: What makes Indonesia geographically unique?
-A: Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes.
-Choices: A low-lying delta prone to floods and cyclones, with huge population density. ; A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
-Why: Volcanic soil boosts farming. Eruptions and tsunamis threaten.
+Q: How did Singapore become rich without natural resources?
+A: Its location on the Strait of Malacca let it build a world-class port and become a centre of trade and finance after independence in 1965.
+Why: Good government and openness to investment helped.
 
-Type: recall
-Q: What shapes the Philippines?
-A: An archipelago of more than 7,000 islands in a typhoon belt.
-Choices: Fertile alluvial soil and monsoon rain support intensive farming. ; A low-lying delta prone to floods and cyclones, with huge population density.
-Why: Islands fragment markets and governance. Remittances and BPO drive income.
-
-Type: recall
-Q: Why is Singapore a hub?
-A: A deep port on the Strait of Malacca, low taxes and strong institutions.
-Choices: The Demilitarized Zone near the 38th parallel set by the 1953 armistice. ; The world's largest coral system off Queensland, about 2,300 km long.
-Why: Location plus governance attract trade. Land is scarce, so it reclaims sea.
-
-Type: recall
-Q: How is India organized?
-A: A federal union of 28 states and 8 union territories.
-Choices: An archipelago of more than 7,000 islands in a typhoon belt. ; The Kyzylkum and Karakum deserts and the shrunken Aral Sea.
-Why: States are drawn largely by language. Wealth gaps between north and south persist.
-
-Type: recall
-Q: Why is the Indus vital to Pakistan?
-A: Irrigation from the Indus basin supports most of its agriculture.
-Choices: Rugged terrain isolated groups, giving over 800 languages. ; A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
-Why: The 1960 Indus Waters Treaty shares rivers with India. Dependence creates tension.
-
-Type: recall
-Q: Why is Bangladesh vulnerable?
-A: A low-lying delta prone to floods and cyclones, with huge population density.
-Choices: A small territory with Jerusalem, the West Bank and Gaza, the Jordan River and limited water. ; A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
-Why: Rivers deposit silt. Sea level rise threatens millions.
+Type: short
+Q: Which river and its tributaries irrigate most of Pakistan's farmland?
+A: The Indus.
+Also: Indus
+Why: India and Pakistan share it under the 1960 Indus Waters Treaty.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Three Gorges and Yangtze, Indonesia archipelago, Philippines, Singapore).
-Model: What does the Yangtze provide? China's main inland waterway and hydropower, with the Three Gorges Dam. What makes Indonesia geographically unique? Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes. What shapes the Philippines? An archipelago of more than 7,000 islands in a typhoon belt.
-
-Type: explain
-Q: Compare Three Gorges and Yangtze and Indonesia archipelago. What is each one, and what is the key difference between them?
-Model: What does the Yangtze provide? China's main inland waterway and hydropower, with the Three Gorges Dam. What makes Indonesia geographically unique? Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes.
-
-Type: explain
-Q: Compare Philippines and Singapore. What is each one, and what is the key difference between them?
-Model: What shapes the Philippines? An archipelago of more than 7,000 islands in a typhoon belt. Why is Singapore a hub? A deep port on the Strait of Malacca, low taxes and strong institutions.
+Q: In two to four sentences of your own, explain how rivers and islands shape life in South and Southeast Asia.
+Model: Rivers like the Indus and Ganges water the farmland that feeds huge populations, but their deltas flood. Island countries like Indonesia and the Philippines are spread across thousands of islands, which makes them hard to govern and exposed to typhoons and earthquakes. Location can also create wealth, as Singapore shows.

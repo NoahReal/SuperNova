@@ -2,7 +2,7 @@
 id: deep-dive-emergencies-1
 title: Primary survey, Stroke signs and Heart attack signs
 unit: deep-dive-emergencies
-visuals: cmap:Primary survey ; Stroke signs ; Heart attack signs ; Seizure response ; Epinephrine ; Opioid overdose ; Spinal injury | links
+visuals: photo:Adrenaline | links
 ---
 
 ## Why it matters

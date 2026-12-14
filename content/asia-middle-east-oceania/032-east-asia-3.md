@@ -1,6 +1,6 @@
 ---
 id: east-asia-3
-title: Fukuoka, Nagasaki and Naha
+title: Japan's southern gateways and northern rebuild
 unit: east-asia
 visuals: cmap:Fukuoka ; Nagasaki ; Naha ; Sendai | map:Japan | links
 builds_on: east-asia-2
@@ -11,98 +11,52 @@ photo_from: international-cities/east-asia-3
 
 In this lesson: Fukuoka, Nagasaki, Naha and Sendai.
 
+These four cities sit at Japan's edges, and each has been shaped by contact with the outside world: trade with China and Europe, an atomic bomb, an American occupation and a tsunami.
+
 ## The basic idea
 
-Where is Fukuoka, and what is it best known for? Japan. Kyushu's hub with ramen stalls.
+Nagasaki, on the island of Kyushu, was Japan's only window to Europe during more than two centuries of isolation from the 1630s to the 1850s: Dutch traders were allowed to stay on Dejima, a small artificial island in its harbour. It was also the centre of Japanese Christianity, which was banned and practised in secret. On 9 August 1945 it was hit by the second atomic bomb.
 
-Where is Nagasaki, and what is it best known for? Japan. The second atomic bomb city, once Japan's window on the West.
-
-Where is Naha, and what is it best known for? Japan. Okinawa's capital, with a Ryukyu kingdom castle.
-
-Where is Sendai, and what is it best known for? Japan. The City of Trees in northern Japan.
+Fukuoka, also on Kyushu, is Japan's closest big city to the Asian mainland, nearer to Seoul than to Tokyo. It has long been a gateway to Korea and China and today is one of Japan's fastest-growing cities, a start-up hub.
 
 ## How it works
 
-Fukuoka: Fukuoka sits on a coast and as a major port, at about 33.6°N, 130.4°E. Place it on the map before you recall the country.
+Naha is the capital of Okinawa, in the Ryukyu Islands far to the south-west. These islands were an independent kingdom, Ryukyu, until Japan annexed them in 1879. The Battle of Okinawa in 1945 was one of the bloodiest of the Pacific War, and the US occupied Okinawa until 1972; it still hosts most of the US military bases in Japan, a cause of local protest.
 
-Nagasaki: Nagasaki sits on a coast, as a major port, with a historic old town and near mountains, at about 32.75°N, 129.9°E. Place it on the map before you recall the country.
-
-Naha: Naha sits on an island, on a coast and in a tropical climate, at about 26.2°N, 127.7°E. Place it on the map before you recall the country.
-
-Sendai: Sendai sits on open plains, at about 38.25°N, 140.9°E. Place it on the map before you recall the country.
+Sendai, in the north-east, is the largest city of the Tohoku region. The 2011 earthquake and tsunami devastated the coast around it, and the region has spent years rebuilding sea walls, towns and railways.
 
 ## Watch out for
 
-Fukuoka: Anchor Fukuoka to Japan first, then to what it is known for.
-
-Nagasaki: Anchor Nagasaki to Japan first, then to what it is known for.
-
-Naha: Anchor Naha to Japan first, then to what it is known for.
-
-Sendai: Anchor Sendai to Japan first, then to what it is known for.
+Nagasaki, not Hiroshima, was Japan's window to Europe. Okinawa was a separate kingdom, Ryukyu, until 1879. Fukuoka is closer to Seoul than to Tokyo.
 
 ## Questions
 
-Type: short
-Q: Where is Fukuoka, and what is it best known for?
-A: Japan. Kyushu's hub with ramen stalls.
-Choices: Hong Kong, China. ; Seoul, South Korea.
-Why: Fukuoka sits on a coast and as a major port, at about 33.6°N, 130.4°E. Place it on the map before you recall the country. Anchor Fukuoka to Japan first, then to what it is known for.
+Type: recall
+Q: What was special about Nagasaki during Japan's long period of isolation?
+A: It was Japan's only window to Europe: Dutch traders were allowed to stay on Dejima, a small island in its harbour.
+Why: Japan restricted foreign contact from the 1630s to the 1850s.
 
 Type: recall
-Q: Where is Nagasaki, and what is it best known for?
-A: Japan. The second atomic bomb city, once Japan's window on the West.
-Choices: Japan. Street food and the Castle, a merchant city. ; South Korea. A textile and apple city in a basin.
-Why: Nagasaki sits on a coast, as a major port, with a historic old town and near mountains, at about 32.75°N, 129.9°E. Place it on the map before you recall the country. Anchor Nagasaki to Japan first, then to what it is known for.
-
-Type: recall
-Q: Where is Naha, and what is it best known for?
-A: Japan. Okinawa's capital, with a Ryukyu kingdom castle.
-Choices: Taiwan. Taipei 101, night markets and hot springs. ; China. The Bund and Pudong skyline on the Huangpu River.
-Why: Naha sits on an island, on a coast and in a tropical climate, at about 26.2°N, 127.7°E. Place it on the map before you recall the country. Anchor Naha to Japan first, then to what it is known for.
-
-Type: recall
-Q: Where is Sendai, and what is it best known for?
-A: Japan. The City of Trees in northern Japan.
-Choices: South Korea. A port city with beaches and a fish market. ; China. Terracotta Army and the Silk Road start.
-Why: Sendai sits on open plains, at about 38.25°N, 140.9°E. Place it on the map before you recall the country. Anchor Sendai to Japan first, then to what it is known for.
+Q: Why do many Okinawans protest against US military bases?
+A: Okinawa hosts most of the US bases in Japan, a burden from the war and the US occupation until 1972, bringing noise, crime concerns and land use disputes.
+Why: Okinawa is a small part of Japan's territory.
 
 Type: short
-Q: Which city is known for this: kyushu's hub with ramen stalls?
-A: Fukuoka, Japan.
-Also: Fukuoka
-Choices: Ulaanbaatar, Mongolia. ; China. Casinos and Portuguese-influenced streets.
-Why: Fukuoka sits on a coast and as a major port, at about 33.6°N, 130.4°E. Place it on the map before you recall the country. Anchor Fukuoka to Japan first, then to what it is known for.
+Q: Which Japanese city is closer to Seoul than to Tokyo?
+A: Fukuoka.
+Why: It has long been a gateway to Korea and China.
 
 Type: short
-Q: Which city is known for this: the second atomic bomb city, once Japan's window on the West?
-A: Nagasaki, Japan.
-Also: Nagasaki
-Choices: China. Casinos and Portuguese-influenced streets. ; Japan. Kyushu's hub with ramen stalls.
-Why: Nagasaki sits on a coast, as a major port, with a historic old town and near mountains, at about 32.75°N, 129.9°E. Place it on the map before you recall the country. Anchor Nagasaki to Japan first, then to what it is known for.
+Q: Which independent kingdom did Japan annex in 1879?
+A: The Ryukyu Kingdom, now Okinawa.
+Also: Ryukyu ; Okinawa
+Why: Its capital was at Shuri, now part of Naha.
 
 Type: short
-Q: Which city is known for this: okinawa's capital, with a Ryukyu kingdom castle?
-A: Naha, Japan.
-Also: Naha
-Choices: Hangzhou, China. ; Pyongyang, North Korea.
-Why: Naha sits on an island, on a coast and in a tropical climate, at about 26.2°N, 127.7°E. Place it on the map before you recall the country. Anchor Naha to Japan first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: the City of Trees in northern Japan?
-A: Sendai, Japan.
-Also: Sendai
-Choices: Daegu, South Korea. ; Sapporo, Japan.
-Why: Sendai sits on open plains, at about 38.25°N, 140.9°E. Place it on the map before you recall the country. Anchor Sendai to Japan first, then to what it is known for.
+Q: Which city is the largest in the Tohoku region, hit hard by the 2011 tsunami?
+A: Sendai.
+Why: The region has spent years rebuilding.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Fukuoka, Nagasaki, Naha, Sendai).
-Model: Where is Fukuoka, and what is it best known for? Japan. Kyushu's hub with ramen stalls. Where is Nagasaki, and what is it best known for? Japan. The second atomic bomb city, once Japan's window on the West. Where is Naha, and what is it best known for? Japan. Okinawa's capital, with a Ryukyu kingdom castle.
-
-Type: explain
-Q: Compare Fukuoka and Nagasaki. What is each one, and what is the key difference between them?
-Model: Where is Fukuoka, and what is it best known for? Japan. Kyushu's hub with ramen stalls. Where is Nagasaki, and what is it best known for? Japan. The second atomic bomb city, once Japan's window on the West.
-
-Type: explain
-Q: Compare Naha and Sendai. What is each one, and what is the key difference between them?
-Model: Where is Naha, and what is it best known for? Japan. Okinawa's capital, with a Ryukyu kingdom castle. Where is Sendai, and what is it best known for? Japan. The City of Trees in northern Japan.
+Q: In two to four sentences of your own, explain how contact with the outside world shaped Japan's edge cities.
+Model: Nagasaki was Japan's only window to Europe through Dutch traders. Okinawa was a separate kingdom, then a battlefield and US-occupied territory, and it still hosts American bases. Fukuoka's closeness to Korea and China made it a long-standing gateway.

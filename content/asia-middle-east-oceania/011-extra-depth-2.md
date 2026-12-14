@@ -1,6 +1,6 @@
 ---
 id: extra-depth-2
-title: Saudi Arabia, Iran and Iraq
+title: Middle Eastern powers, Dubai and Australasia compared
 unit: extra-depth
 visuals: cmap:Saudi Arabia ; Iran ; Iraq ; Israel ; Turkey ; Dubai ; Australia ; New Zealand | map:United Arab Emirates ; Saudi Arabia ; New Zealand ; Australia ; Israel ; Iraq ; Iran | links
 builds_on: extra-depth-1
@@ -10,118 +10,53 @@ builds_on: extra-depth-1
 
 In this lesson: Saudi Arabia, Iran, Iraq, Israel, Turkey, Dubai, Australia and New Zealand.
 
+This lesson compares how different countries in the region turned their history and resources into power: oil kingdoms, a revolutionary republic, a high-tech democracy, a regional bridge, a city built on trade and two stable democracies far to the south.
+
 ## The basic idea
 
-What is the capital of Saudi Arabia? Riyadh.
+Saudi Arabia was founded in 1932 by Ibn Saud; oil was discovered in 1938, and the country became the world's leading oil exporter, the leader of OPEC and guardian of Islam's holiest places. Iran had a monarchy until the 1979 Islamic Revolution, which created a theocracy under a Supreme Leader; under heavy sanctions, it backs allied groups across the region. Iraq, home of ancient Mesopotamia, was ruled by Saddam Hussein until the US-led invasion of 2003; it now has a fragile democracy with a Shia majority and a self-governing Kurdish region in the north.
 
-What is the capital of Iran? Tehran.
-
-What is the capital of Iraq? Baghdad.
-
-What city serves as the seat of government of Israel? Jerusalem, though its status is disputed internationally.
-
-What strait divides European and Asian Istanbul? The Bosphorus.
-
-Which country is Dubai in? The United Arab Emirates.
-
-What is Australia's largest city? Sydney.
-
-What is the capital of New Zealand? Wellington.
+Israel, founded in 1948, became a high-tech economy and a strong military power, while its conflict with the Palestinians remains unresolved. Turkey, a NATO member since 1952, bridges Europe and Asia and plays both sides in many conflicts.
 
 ## How it works
 
-Saudi Arabia: It is the political and economic centre.
+Dubai, one of the seven emirates of the UAE, had little oil, so it built a different model: a global hub for flights, shipping, finance and tourism, with the world's tallest building, the Burj Khalifa, and one of the busiest international airports.
 
-Iran: It lies near the Alborz mountains.
-
-Iraq: It sits on the Tigris.
-
-Israel: Many embassies are in Tel Aviv.
-
-Turkey: It links the Black Sea to the Sea of Marmara.
-
-Dubai: It is one of seven emirates.
-
-Australia: Canberra is the capital.
-
-New Zealand: Auckland is the largest city.
+Australia and New Zealand show stability. Both are wealthy democracies with British origins, close allies of the US, and both are increasingly tied to Asia through trade, especially with China, their largest trading partner. Australia exports iron ore, coal, gas and education; New Zealand exports dairy, meat and tourism.
 
 ## Watch out for
 
-Saudi Arabia: Naming Jeddah.
-
-Iran: Naming Isfahan.
-
-Iraq: Naming Basra.
-
-Israel: Treating the status as settled.
-
-Turkey: Naming the Dardanelles.
-
-Dubai: Calling it a country.
-
-Australia: Naming Canberra.
-
-New Zealand: Naming Auckland.
+Dubai is a city and emirate within the UAE; Abu Dhabi is the capital. Iran is not an Arab country; most Iranians speak Persian. Australia's biggest trading partner is China, though its main security ally is the US.
 
 ## Questions
 
-Type: short
-Q: What is the capital of Saudi Arabia?
-A: Riyadh.
-Choices: Hanoi. ; Sydney.
-Why: It is the political and economic centre. Naming Jeddah.
-
-Type: short
-Q: What is the capital of Iran?
-A: Tehran.
-Choices: Wellington. ; Riyadh.
-Why: It lies near the Alborz mountains. Naming Isfahan.
-
-Type: short
-Q: What is the capital of Iraq?
-A: Baghdad.
-Choices: Islamabad. ; New Delhi.
-Why: It sits on the Tigris. Naming Basra.
-
 Type: recall
-Q: What city serves as the seat of government of Israel?
-A: Jerusalem, though its status is disputed internationally.
-Choices: Jakarta, with Nusantara being developed as the new capital. ; A large share of the world's oil exports pass through it.
-Why: Many embassies are in Tel Aviv. Treating the status as settled.
+Q: Dubai had little oil. How did it become so rich?
+A: By building itself into a global hub for flights, shipping, finance and tourism.
+Why: Its airport is one of the busiest for international passengers.
 
 Type: short
-Q: What strait divides European and Asian Istanbul?
-A: The Bosphorus.
-Choices: Hanoi. ; On Honshu, Japan.
-Why: It links the Black Sea to the Sea of Marmara. Naming the Dardanelles.
+Q: What happened in Iran in 1979?
+A: The Islamic Revolution overthrew the monarchy and created a theocracy led by a Supreme Leader.
+Also: the Islamic Revolution ; a revolution
+Why: It reshaped the Middle East's politics.
 
 Type: short
-Q: Which country is Dubai in?
-A: The United Arab Emirates.
-Choices: Wellington. ; Baghdad.
-Why: It is one of seven emirates. Calling it a country.
+Q: Which country is the largest trading partner of both Australia and New Zealand?
+A: China.
+Why: It buys their iron ore, coal, dairy and other exports.
 
 Type: short
-Q: What is Australia's largest city?
-A: Sydney.
-Choices: On Honshu, Japan. ; Baghdad.
-Why: Canberra is the capital. Naming Canberra.
+Q: Which language do most Iranians speak?
+A: Persian, also called Farsi.
+Also: Persian ; Farsi
+Why: Iran is not an Arab country.
 
-Type: short
-Q: What is the capital of New Zealand?
-A: Wellington.
-Choices: Hanoi. ; The United Arab Emirates.
-Why: Auckland is the largest city. Naming Auckland.
+Type: order
+Q: Put these in order, earliest first.
+Items: Saudi Arabia is founded ; Israel is founded ; The Iranian revolution ; The US-led invasion of Iraq
+Why: 1932, 1948, 1979, 2003.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Saudi Arabia, Iran, Iraq, Israel).
-Model: What is the capital of Saudi Arabia? Riyadh. What is the capital of Iran? Tehran. What is the capital of Iraq? Baghdad.
-
-Type: explain
-Q: Compare Saudi Arabia and Iran. What is each one, and what is the key difference between them?
-Model: What is the capital of Saudi Arabia? Riyadh. What is the capital of Iran? Tehran.
-
-Type: explain
-Q: Compare Iraq and Israel. What is each one, and what is the key difference between them?
-Model: What is the capital of Iraq? Baghdad. What city serves as the seat of government of Israel? Jerusalem, though its status is disputed internationally.
+Q: In two to four sentences of your own, compare how two countries in this lesson built their power.
+Model: Saudi Arabia built its power on oil and its role as guardian of Islam's holiest cities. Dubai, with little oil, built a hub for trade, flights and tourism. Both used their location and resources, but in very different ways.

@@ -1,6 +1,6 @@
 ---
 id: southeast-asia-3
-title: Da Nang, Siem Reap and Phnom Penh
+title: Angkor, Phnom Penh, Vientiane and Da Nang
 unit: southeast-asia
 visuals: cmap:Da Nang ; Siem Reap ; Phnom Penh ; Vientiane | map:Cambodia ; Vietnam ; Laos | links
 builds_on: southeast-asia-2
@@ -11,98 +11,54 @@ photo_from: international-cities/southeast-asia-3
 
 In this lesson: Da Nang, Siem Reap, Phnom Penh and Vientiane.
 
+These cities lie along and near the Mekong, in the heart of mainland Southeast Asia. They include the gateway to the greatest temple complex on earth, a capital that survived genocide, the quietest capital in Asia and a beach city transformed by tourism.
+
 ## The basic idea
 
-Where is Da Nang, and what is it best known for? Vietnam. Beaches and the Dragon Bridge.
+Siem Reap, in Cambodia, is the gateway to Angkor, the capital of the Khmer Empire, which dominated mainland Southeast Asia from the 800s to the 1400s. Angkor Wat, built in the early 1100s as a Hindu temple and later Buddhist, is the largest religious monument in the world and appears on Cambodia's flag. Angkor was one of the largest cities of its time, supported by a vast system of canals and reservoirs.
 
-Where is Siem Reap, and what is it best known for? Cambodia. The gateway to Angkor Wat.
-
-Where is Phnom Penh, and what is it best known for? Cambodia. Capital at the confluence of the Mekong and Tonlé Sap rivers.
-
-Where is Vientiane, and what is it best known for? Laos. A quiet capital on the Mekong.
+Phnom Penh, Cambodia's capital, sits where the Mekong and the Tonlé Sap rivers meet. In 1975 the Khmer Rouge emptied the city, forcing its people into the countryside; their regime killed about 1.5 to 2 million Cambodians by 1979. The Tuol Sleng prison and the Choeung Ek killing fields are now memorials.
 
 ## How it works
 
-Da Nang: Da Nang sits on a coast, at about 16.05°N, 108.2°E. Place it on the map before you recall the country.
+Vientiane, capital of Laos, lies on the Mekong facing Thailand. It is one of the smallest and calmest capitals in Asia. Laos is landlocked, a one-party communist state, and the most heavily bombed country per person in history from US bombing during the Vietnam War; unexploded bombs still kill and injure people. China has built a high-speed railway from its border to Vientiane.
 
-Siem Reap: Siem Reap sits in a tropical climate and with a historic old town, at about 13.35°N, 103.85°E. Place it on the map before you recall the country.
-
-Phnom Penh: Phnom Penh sits on a river and as a national capital, at about 11.55°N, 104.9°E. Place it on the map before you recall the country.
-
-Vientiane: Vientiane sits on a river and as a national capital, at about 17.95°N, 102.6°E. Place it on the map before you recall the country.
+Da Nang, on Vietnam's central coast, was a major US base during the Vietnam War and has become one of Vietnam's best-planned and fastest-growing cities, with beaches and bridges that draw tourists.
 
 ## Watch out for
 
-Da Nang: Anchor Da Nang to Vietnam first, then to what it is known for.
-
-Siem Reap: Anchor Siem Reap to Cambodia first, then to Angkor Wat.
-
-Phnom Penh: Anchor Phnom Penh to Cambodia first, then to Royal Palace.
-
-Vientiane: Anchor Vientiane to Laos first, then to what it is known for.
+Angkor Wat is in Cambodia, not Thailand. Laos is landlocked; Cambodia and Vietnam have coasts. The Khmer Rouge ruled Cambodia from 1975 to 1979.
 
 ## Questions
 
 Type: short
-Q: Where is Da Nang, and what is it best known for?
-A: Vietnam. Beaches and the Dragon Bridge.
-Choices: Phnom Penh, Cambodia. ; Cambodia. The gateway to Angkor Wat.
-Why: Da Nang sits on a coast, at about 16.05°N, 108.2°E. Place it on the map before you recall the country. Anchor Da Nang to Vietnam first, then to what it is known for.
+Q: Which is the largest religious monument in the world, near Siem Reap?
+A: Angkor Wat.
+Why: It appears on Cambodia's flag.
 
 Type: short
-Q: Where is Siem Reap, and what is it best known for?
-A: Cambodia. The gateway to Angkor Wat.
-Choices: Siem Reap, Cambodia. ; Manila, Philippines.
-Why: Siem Reap sits in a tropical climate and with a historic old town, at about 13.35°N, 103.85°E. Place it on the map before you recall the country. Anchor Siem Reap to Cambodia first, then to Angkor Wat.
+Q: What did the Khmer Rouge do to Phnom Penh in 1975?
+A: They emptied the city and forced its people into the countryside; their regime killed about 1.5 to 2 million Cambodians.
+Also: they emptied it
+Why: They ruled until 1979.
 
 Type: recall
-Q: Where is Phnom Penh, and what is it best known for?
-A: Cambodia. Capital at the confluence of the Mekong and Tonlé Sap rivers.
-Choices: Singapore. A city-state with Marina Bay Sands and a major port. ; Myanmar. A royal city with a palace and U Bein Bridge.
-Why: Phnom Penh sits on a river and as a national capital, at about 11.55°N, 104.9°E. Place it on the map before you recall the country. Anchor Phnom Penh to Cambodia first, then to Royal Palace.
-
-Type: recall
-Q: Where is Vientiane, and what is it best known for?
-A: Laos. A quiet capital on the Mekong.
-Choices: Indonesia. A huge, sinking capital on Java. ; Malaysia. The Petronas Towers in a green capital.
-Why: Vientiane sits on a river and as a national capital, at about 17.95°N, 102.6°E. Place it on the map before you recall the country. Anchor Vientiane to Laos first, then to what it is known for.
+Q: Why do unexploded bombs still harm people in Laos?
+A: Laos was the most heavily bombed country per person in history during the Vietnam War, and many bombs never exploded.
+Why: Clearing them will take decades.
 
 Type: short
-Q: Which city is known for this: beaches and the Dragon Bridge?
-A: Da Nang, Vietnam.
-Also: Da Nang
-Choices: Yogyakarta, Indonesia. ; Cebu City, Philippines.
-Why: Da Nang sits on a coast, at about 16.05°N, 108.2°E. Place it on the map before you recall the country. Anchor Da Nang to Vietnam first, then to what it is known for.
+Q: Which empire built Angkor?
+A: The Khmer Empire.
+Also: Khmer
+Why: It dominated mainland Southeast Asia from the 800s to the 1400s.
 
 Type: short
-Q: Which city is known for this: the gateway to Angkor Wat?
-A: Siem Reap, Cambodia.
-Also: Siem Reap
-Choices: Dili, Timor-Leste. ; Luang Prabang, Laos.
-Why: Siem Reap sits in a tropical climate and with a historic old town, at about 13.35°N, 103.85°E. Place it on the map before you recall the country. Anchor Siem Reap to Cambodia first, then to Angkor Wat.
-
-Type: short
-Q: Which city is known for this: capital at the confluence of the Mekong and Tonlé Sap rivers?
-A: Phnom Penh, Cambodia.
-Also: Phnom Penh
-Choices: Singapore, Singapore. ; Mandalay, Myanmar.
-Why: Phnom Penh sits on a river and as a national capital, at about 11.55°N, 104.9°E. Place it on the map before you recall the country. Anchor Phnom Penh to Cambodia first, then to Royal Palace.
-
-Type: short
-Q: Which city is known for this: a quiet capital on the Mekong?
-A: Vientiane, Laos.
-Also: Vientiane
-Choices: Vietnam. Lantern-lit merchant houses. ; Mandalay, Myanmar.
-Why: Vientiane sits on a river and as a national capital, at about 17.95°N, 102.6°E. Place it on the map before you recall the country. Anchor Vientiane to Laos first, then to what it is known for.
+Q: Which two rivers meet at Phnom Penh?
+A: The Mekong and the Tonlé Sap.
+Also: Mekong and Tonle Sap
+Why: The Tonlé Sap reverses its flow each wet season.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Da Nang, Siem Reap, Phnom Penh, Vientiane).
-Model: Where is Da Nang, and what is it best known for? Vietnam. Beaches and the Dragon Bridge. Where is Siem Reap, and what is it best known for? Cambodia. The gateway to Angkor Wat. Where is Phnom Penh, and what is it best known for? Cambodia. Capital at the confluence of the Mekong and Tonlé Sap rivers.
-
-Type: explain
-Q: Compare Da Nang and Siem Reap. What is each one, and what is the key difference between them?
-Model: Where is Da Nang, and what is it best known for? Vietnam. Beaches and the Dragon Bridge. Where is Siem Reap, and what is it best known for? Cambodia. The gateway to Angkor Wat.
-
-Type: explain
-Q: Compare Phnom Penh and Vientiane. What is each one, and what is the key difference between them?
-Model: Where is Phnom Penh, and what is it best known for? Cambodia. Capital at the confluence of the Mekong and Tonlé Sap rivers. Where is Vientiane, and what is it best known for? Laos. A quiet capital on the Mekong.
+Q: In two to four sentences of your own, explain how history has marked the cities of Cambodia and Laos.
+Model: Angkor near Siem Reap shows the past glory of the Khmer Empire. Phnom Penh carries the memory of the Khmer Rouge genocide, and Laos still suffers from unexploded bombs from the Vietnam War. Both countries are rebuilding with tourism and new investment.

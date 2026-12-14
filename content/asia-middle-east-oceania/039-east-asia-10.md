@@ -1,6 +1,6 @@
 ---
 id: east-asia-10
-title: Kaohsiung and Ulaanbaatar
+title: Kaohsiung and Ulaanbaatar: a port and a steppe capital
 unit: east-asia
 visuals: cmap:Kaohsiung ; Ulaanbaatar | map:Mongolia ; Taiwan | links
 builds_on: east-asia-9
@@ -11,50 +11,53 @@ photo_from: international-cities/east-asia-10
 
 In this lesson: Kaohsiung and Ulaanbaatar.
 
+This short lesson pairs two very different cities: a busy Pacific port in Taiwan and the coldest national capital in the world, on the open steppe of Mongolia. Together they show how geography sets a city's possibilities.
+
 ## The basic idea
 
-Kaohsiung, Taiwan.: A southern port and the Dragon and Tiger Pagodas.
+Kaohsiung, in southern Taiwan, grew around one of the deepest natural harbours in East Asia. It is Taiwan's largest port and its centre of steel, petrochemicals and shipbuilding. In recent years it has cleaned up its once-polluted Love River and converted old warehouses into arts districts, a common path for industrial ports.
 
-Where is Ulaanbaatar, and what is it best known for? Mongolia. The world's coldest capital, near nomadic steppe.
+Ulaanbaatar, the capital of Mongolia, is the coldest national capital on earth, with winter temperatures often below -30 °C. It holds nearly half of Mongolia's 3.5 million people; many live in gers, traditional felt tents, on the edge of the city, and coal stoves make its winter air among the most polluted in the world.
 
 ## How it works
 
-Kaohsiung: Kaohsiung sits on a coast and as a major port, at about 22.6°N, 120.3°E. Place it on the map before you recall the country.
+Mongolia was the heart of the largest land empire in history, created by Genghis Khan in the 1200s, which stretched from Korea to Eastern Europe. In the 20th century it became a Soviet-aligned communist state, then a democracy in 1990. Today it is squeezed between two giants, Russia and China, and lives largely from exporting coal and copper, much of it to China.
 
-Ulaanbaatar: Ulaanbaatar sits near mountains, in a cold climate and as a national capital, at about 47.9°N, 106.9°E. Place it on the map before you recall the country.
+The contrast: Kaohsiung uses its sea access to trade with the world; Ulaanbaatar, landlocked between two powers, depends on whoever lets its minerals pass.
 
 ## Watch out for
 
-Kaohsiung: Anchor Kaohsiung to Taiwan first, then to what it is known for.
-
-Ulaanbaatar: Anchor Ulaanbaatar to Mongolia first, then to Genghis Khan Equestrian Statue.
+Ulaanbaatar is the coldest national capital, colder than Moscow or Ottawa. Mongolia is a democracy, independent of China; Inner Mongolia is a region of China. Genghis Khan's empire was the largest contiguous land empire in history.
 
 ## Questions
 
 Type: short
-Q: Which city is known for this: a southern port and the Dragon and Tiger Pagodas?
-A: Kaohsiung, Taiwan.
-Also: Kaohsiung
-Choices: Macau, China. ; Hong Kong, China.
-Why: Kaohsiung sits on a coast and as a major port, at about 22.6°N, 120.3°E. Place it on the map before you recall the country. Anchor Kaohsiung to Taiwan first, then to what it is known for.
+Q: Which is the coldest national capital in the world?
+A: Ulaanbaatar.
+Also: Ulan Bator
+Why: Winter temperatures often fall below -30 °C.
 
 Type: recall
-Q: Where is Ulaanbaatar, and what is it best known for?
-A: Mongolia. The world's coldest capital, near nomadic steppe.
-Choices: China. Karst peaks along the Li River. ; Japan. Snow festival and beer in Hokkaido.
-Why: Ulaanbaatar sits near mountains, in a cold climate and as a national capital, at about 47.9°N, 106.9°E. Place it on the map before you recall the country. Anchor Ulaanbaatar to Mongolia first, then to Genghis Khan Equestrian Statue.
+Q: Why is Ulaanbaatar's winter air among the most polluted in the world?
+A: Many residents live in gers on the city's edge and burn coal in stoves for heat during the long, bitter winters.
+Why: Cold air traps the smoke over the city.
 
 Type: short
-Q: Which city is known for this: the world's coldest capital, near nomadic steppe?
-A: Ulaanbaatar, Mongolia.
-Also: Ulaanbaatar
-Choices: Japan. Kyushu's hub with ramen stalls. ; Sendai, Japan.
-Why: Ulaanbaatar sits near mountains, in a cold climate and as a national capital, at about 47.9°N, 106.9°E. Place it on the map before you recall the country. Anchor Ulaanbaatar to Mongolia first, then to Genghis Khan Equestrian Statue.
+Q: Who founded the largest contiguous land empire in history?
+A: Genghis Khan.
+Also: Chinggis Khan
+Why: In the 1200s it stretched from Korea to Eastern Europe.
+
+Type: recall
+Q: How does being landlocked between Russia and China shape Mongolia's economy?
+A: It depends on its neighbours, especially China, to buy and transport its main exports, coal and copper.
+Why: It has no sea access of its own.
+
+Type: short
+Q: Which Taiwanese port is the centre of its steel and shipbuilding industries?
+A: Kaohsiung.
+Why: It has one of the deepest natural harbours in East Asia.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Kaohsiung, Ulaanbaatar).
-Model: Kaohsiung, Taiwan.: A southern port and the Dragon and Tiger Pagodas. Where is Ulaanbaatar, and what is it best known for? Mongolia. The world's coldest capital, near nomadic steppe.
-
-Type: explain
-Q: Compare Kaohsiung and Ulaanbaatar. What is each one, and what is the key difference between them?
-Model: Kaohsiung, Taiwan.: A southern port and the Dragon and Tiger Pagodas. Where is Ulaanbaatar, and what is it best known for? Mongolia. The world's coldest capital, near nomadic steppe.
+Q: In two to four sentences of your own, explain how geography sets the possibilities of Kaohsiung and Ulaanbaatar.
+Model: Kaohsiung has a deep harbour, so it trades with the whole world and built heavy industry. Ulaanbaatar is landlocked and extremely cold, depending on Russia and China to export its minerals. Sea access and climate shape what each city can do.

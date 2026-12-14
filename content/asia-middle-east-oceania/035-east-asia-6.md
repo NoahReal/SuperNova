@@ -1,6 +1,6 @@
 ---
 id: east-asia-6
-title: Guangzhou, Shenzhen and Hong Kong
+title: The Pearl River Delta: the world's factory
 unit: east-asia
 visuals: cmap:Guangzhou ; Shenzhen ; Hong Kong ; Macau | map:China | links
 builds_on: east-asia-5
@@ -11,98 +11,53 @@ photo_from: international-cities/east-asia-6
 
 In this lesson: Guangzhou, Shenzhen, Hong Kong and Macau.
 
+The Pearl River Delta in southern China holds one of the largest urban areas on earth and makes a huge share of the world's electronics and goods. Its four cities show how China opened to the world, from an old trading port to a city that did not exist fifty years ago.
+
 ## The basic idea
 
-Where is Guangzhou, and what is it best known for? China. A Pearl River Delta trade city with Cantonese cuisine.
+Guangzhou, formerly Canton, was for centuries China's main port for foreign trade; under the Canton System from 1757, Western traders could do business only there. Today it hosts the Canton Fair, China's largest trade fair.
 
-Where is Shenzhen, and what is it best known for? China. A tech hub that grew from a fishing village.
-
-Where is Hong Kong, and what is it best known for? China. Victoria Harbour and a vertical skyline.
-
-Where is Macau, and what is it best known for? China. Casinos and Portuguese-influenced streets.
+Shenzhen was a small fishing town of about 30,000 people in 1979; in 1980 Deng Xiaoping made it one of China's first Special Economic Zones, opening it to foreign investment and market rules. It grew into a city of over 17 million, home of Huawei, Tencent and BYD, and the hardware capital of the world.
 
 ## How it works
 
-Guangzhou: Guangzhou sits on a river and as a major port, at about 23.1°N, 113.3°E. Place it on the map before you recall the country.
+Hong Kong was a British colony from 1842 until 1997, when it returned to China under the one country, two systems arrangement. Its laws, courts and free markets made it a world financial hub and the gateway for investment into China; the 2020 National Security Law has since curbed its freedoms. Macau, across the delta, was a Portuguese colony for over 400 years until 1999; it is now the only part of China where casino gambling is legal, and its casinos earn more than those of Las Vegas.
 
-Shenzhen: Shenzhen sits on a coast and with a big skyline, at about 22.55°N, 114.05°E. Place it on the map before you recall the country.
-
-Hong Kong: Hong Kong sits on a coast, with a big skyline, near mountains and as a major port, at about 22.3°N, 114.2°E. Place it on the map before you recall the country.
-
-Macau: Macau sits on a coast and on an island, at about 22.2°N, 113.55°E. Place it on the map before you recall the country.
+Together, these cities and others nearby, linked by the world's longest sea bridge system, the Hong Kong-Zhuhai-Macau Bridge, form the Greater Bay Area.
 
 ## Watch out for
 
-Guangzhou: Anchor Guangzhou to China first, then to what it is known for.
-
-Shenzhen: Anchor Shenzhen to China first, then to what it is known for.
-
-Hong Kong: Anchor Hong Kong to China first, then to Victoria Peak.
-
-Macau: Anchor Macau to China first, then to Ruins of St. Paul's.
+Guangzhou was called Canton in English. Macau was Portuguese, Hong Kong British. Shenzhen is a recent city; Guangzhou is ancient.
 
 ## Questions
 
 Type: recall
-Q: Where is Guangzhou, and what is it best known for?
-A: China. A Pearl River Delta trade city with Cantonese cuisine.
-Choices: China. Karst peaks along the Li River. ; China. Terracotta Army and the Silk Road start.
-Why: Guangzhou sits on a river and as a major port, at about 23.1°N, 113.3°E. Place it on the map before you recall the country. Anchor Guangzhou to China first, then to what it is known for.
-
-Type: recall
-Q: Where is Shenzhen, and what is it best known for?
-A: China. A tech hub that grew from a fishing village.
-Choices: China. Karst peaks along the Li River. ; Japan. Street food and the Castle, a merchant city.
-Why: Shenzhen sits on a coast and with a big skyline, at about 22.55°N, 114.05°E. Place it on the map before you recall the country. Anchor Shenzhen to China first, then to what it is known for.
-
-Type: recall
-Q: Where is Hong Kong, and what is it best known for?
-A: China. Victoria Harbour and a vertical skyline.
-Choices: China. A Yangtze and Han River hub. ; China. The Potala Palace on the Tibetan Plateau.
-Why: Hong Kong sits on a coast, with a big skyline, near mountains and as a major port, at about 22.3°N, 114.2°E. Place it on the map before you recall the country. Anchor Hong Kong to China first, then to Victoria Peak.
+Q: How did Shenzhen grow from a fishing town into a city of over 17 million?
+A: In 1980 it became one of China's first Special Economic Zones, open to foreign investment and market rules, drawing factories and workers.
+Why: It is now home to Huawei, Tencent and BYD.
 
 Type: short
-Q: Where is Macau, and what is it best known for?
-A: China. Casinos and Portuguese-influenced streets.
-Choices: Sapporo, Japan. ; Hangzhou, China.
-Why: Macau sits on a coast and on an island, at about 22.2°N, 113.55°E. Place it on the map before you recall the country. Anchor Macau to China first, then to Ruins of St. Paul's.
+Q: Which is the only part of China where casino gambling is legal?
+A: Macau.
+Also: Macao
+Why: Its casinos earn more than those of Las Vegas.
 
 Type: short
-Q: Which city is known for this: a Pearl River Delta trade city with Cantonese cuisine?
-A: Guangzhou, China.
-Also: Guangzhou
-Choices: Nagasaki, Japan. ; Incheon, South Korea.
-Why: Guangzhou sits on a river and as a major port, at about 23.1°N, 113.3°E. Place it on the map before you recall the country. Anchor Guangzhou to China first, then to what it is known for.
+Q: Under the Canton System from 1757, where could Western traders do business in China?
+A: Only in Guangzhou, then called Canton.
+Also: Canton ; Guangzhou
+Why: China tightly controlled foreign trade.
+
+Type: order
+Q: Put these in order, earliest first.
+Items: The Canton System restricts foreign trade to Guangzhou ; Hong Kong becomes a British colony ; Shenzhen becomes a Special Economic Zone ; Hong Kong returns to China ; Macau returns to China
+Why: 1757, 1842, 1980, 1997, 1999.
 
 Type: short
-Q: Which city is known for this: a tech hub that grew from a fishing village?
-A: Shenzhen, China.
-Also: Shenzhen
-Choices: Beijing, China. ; Fukuoka, Japan.
-Why: Shenzhen sits on a coast and with a big skyline, at about 22.55°N, 114.05°E. Place it on the map before you recall the country. Anchor Shenzhen to China first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: victoria Harbour and a vertical skyline?
-A: Hong Kong, China.
-Also: Hong Kong
-Choices: Chengdu, China. ; Jeju City, South Korea.
-Why: Hong Kong sits on a coast, with a big skyline, near mountains and as a major port, at about 22.3°N, 114.2°E. Place it on the map before you recall the country. Anchor Hong Kong to China first, then to Victoria Peak.
-
-Type: short
-Q: Which city is known for this: casinos and Portuguese-influenced streets?
-A: Macau, China.
-Also: Macau
-Choices: Jeju City, South Korea. ; Nara, Japan.
-Why: Macau sits on a coast and on an island, at about 22.2°N, 113.55°E. Place it on the map before you recall the country. Anchor Macau to China first, then to Ruins of St. Paul's.
+Q: Which European country ruled Macau until 1999?
+A: Portugal.
+Why: Its rule lasted over 400 years.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Guangzhou, Shenzhen, Hong Kong, Macau).
-Model: Where is Guangzhou, and what is it best known for? China. A Pearl River Delta trade city with Cantonese cuisine. Where is Shenzhen, and what is it best known for? China. A tech hub that grew from a fishing village. Where is Hong Kong, and what is it best known for? China. Victoria Harbour and a vertical skyline.
-
-Type: explain
-Q: Compare Guangzhou and Shenzhen. What is each one, and what is the key difference between them?
-Model: Where is Guangzhou, and what is it best known for? China. A Pearl River Delta trade city with Cantonese cuisine. Where is Shenzhen, and what is it best known for? China. A tech hub that grew from a fishing village.
-
-Type: explain
-Q: Compare Hong Kong and Macau. What is each one, and what is the key difference between them?
-Model: Where is Hong Kong, and what is it best known for? China. Victoria Harbour and a vertical skyline. Where is Macau, and what is it best known for? China. Casinos and Portuguese-influenced streets.
+Q: In two to four sentences of your own, explain how the Pearl River Delta shows China's opening to the world.
+Model: Guangzhou was the only port open to Western traders for a time, and Hong Kong and Macau were European colonies. From 1980 Shenzhen became an experiment in market economics that grew into a huge city. Today the delta is one of the world's biggest manufacturing regions.

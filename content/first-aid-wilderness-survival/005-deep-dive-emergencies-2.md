@@ -2,7 +2,7 @@
 id: deep-dive-emergencies-2
 title: Nosebleed, Sprains and Tourniquet
 unit: deep-dive-emergencies
-visuals: cmap:Nosebleed ; Sprains ; Tourniquet ; Dehydration signs ; Survival priorities ; Hypothermia prevention ; Lightning in the open | links
+visuals: photo:Nosebleed | links
 builds_on: deep-dive-emergencies-1
 ---
 

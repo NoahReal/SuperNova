@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Farm to fork, Farm share and Processors
 unit: extra-depth-ii
-visuals: cmap:Farm to fork ; Farm share ; Processors ; Meatpacking ; Cold chain ; Reefer ; Grain elevator ; Canadian Wheat Board | links
+visuals: photo:Farm-to-table | links
 ---
 
 ## Why it matters

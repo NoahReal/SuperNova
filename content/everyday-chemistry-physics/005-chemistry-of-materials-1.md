@@ -2,7 +2,7 @@
 id: chemistry-of-materials-1
 title: Corrosion and rust, Polymers and Combustion
 unit: chemistry-of-materials
-visuals: cmap:Corrosion and rust ; Polymers ; Combustion ; Acids and bases ; Soap ; Catalysts | links
+visuals: photo:Corrosion | links
 ---
 
 ## Why it matters

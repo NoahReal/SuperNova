@@ -1,6 +1,6 @@
 ---
 id: east-asia-1
-title: Tokyo, Kyoto and Osaka
+title: Japan's great cities: capitals old and new, and Hiroshima
 unit: east-asia
 visuals: cmap:Tokyo ; Kyoto ; Osaka ; Hiroshima | map:Japan | links
 photo_from: international-cities/east-asia-1
@@ -10,100 +10,53 @@ photo_from: international-cities/east-asia-1
 
 In this lesson: Tokyo, Kyoto, Osaka and Hiroshima.
 
-More than 400 cities across every continent: where each is, what it is known for, and its famous monuments.
+Japan's four most famous cities tell its story in order: the ancient imperial capital, the merchant city, the modern capital and the city that became a symbol of nuclear war and peace.
 
 ## The basic idea
 
-Where is Tokyo, and what is it best known for? Japan. The world's largest metro, with Shibuya Crossing and Mount Fuji views.
+Kyoto was Japan's imperial capital for over a thousand years, from 794 to 1868. It was spared heavy bombing in the Second World War, so it keeps around 1,600 Buddhist temples and hundreds of Shinto shrines, with 17 sites on the World Heritage list. Osaka, nearby, was the merchant capital: in the Edo period it was called the nation's kitchen, because rice and goods from across Japan were traded there. Today it is Japan's second great city, known for street food and humour.
 
-Where is Kyoto, and what is it best known for? Japan. Thousands of temples and shrines, and the former imperial capital.
-
-Where is Osaka, and what is it best known for? Japan. Street food and the Castle, a merchant city.
-
-Where is Hiroshima, and what is it best known for? Japan. The first city hit by an atomic bomb and a peace memorial.
+Tokyo, formerly Edo, was the seat of the shoguns from 1603 and became the imperial capital in 1868. It was destroyed twice in the 20th century, by the 1923 earthquake and the 1945 firebombing, and rebuilt both times. Greater Tokyo, with Yokohama and surrounding cities, is the largest metropolitan area in the world.
 
 ## How it works
 
-Tokyo: Tokyo sits on a coast, with a big skyline and as a national capital, at about 35.7°N, 139.7°E. Place it on the map before you recall the country.
+Hiroshima was destroyed by the first atomic bomb used in war on 6 August 1945; around 140,000 people had died by the end of that year. The ruined dome of a hall near the blast centre has been preserved as the Peace Memorial, and the city has become a global symbol of the call for nuclear disarmament. It has been rebuilt as a busy industrial city, home of the carmaker Mazda.
 
-Kyoto: Kyoto sits with a historic old town and near mountains, at about 35°N, 135.75°E. Place it on the map before you recall the country.
-
-Osaka: Osaka sits on a coast, with a big skyline and as a major port, at about 34.7°N, 135.5°E. Place it on the map before you recall the country.
-
-Hiroshima: Hiroshima sits on a coast and on a river, at about 34.4°N, 132.45°E. Place it on the map before you recall the country.
+The thread: Japan's cities show a country that has rebuilt again and again after catastrophes, from earthquakes to war.
 
 ## Watch out for
 
-Tokyo: Anchor Tokyo to Japan first, then to Tokyo Tower.
-
-Kyoto: Anchor Kyoto to Japan first, then to Fushimi Inari Shrine.
-
-Osaka: Anchor Osaka to Japan first, then to Osaka Castle.
-
-Hiroshima: Anchor Hiroshima to Japan first, then to Atomic Bomb Dome.
+Kyoto was the capital before Tokyo; their names use the same characters reversed. Nagasaki was the second city hit by an atomic bomb, three days after Hiroshima. Osaka is not Japan's capital.
 
 ## Questions
 
 Type: recall
-Q: Where is Tokyo, and what is it best known for?
-A: Japan. The world's largest metro, with Shibuya Crossing and Mount Fuji views.
-Choices: Japan. Toyota's home and a historic castle. ; Japan. Snow festival and beer in Hokkaido.
-Why: Tokyo sits on a coast, with a big skyline and as a national capital, at about 35.7°N, 139.7°E. Place it on the map before you recall the country. Anchor Tokyo to Japan first, then to Tokyo Tower.
-
-Type: recall
-Q: Where is Kyoto, and what is it best known for?
-A: Japan. Thousands of temples and shrines, and the former imperial capital.
-Choices: Japan. The world's largest metro, with Shibuya Crossing and Mount Fuji views. ; Taiwan. Taipei 101, night markets and hot springs.
-Why: Kyoto sits with a historic old town and near mountains, at about 35°N, 135.75°E. Place it on the map before you recall the country. Anchor Kyoto to Japan first, then to Fushimi Inari Shrine.
-
-Type: recall
-Q: Where is Osaka, and what is it best known for?
-A: Japan. Street food and the Castle, a merchant city.
-Choices: China. West Lake and a tech giant's hometown. ; China. A Pearl River Delta trade city with Cantonese cuisine.
-Why: Osaka sits on a coast, with a big skyline and as a major port, at about 34.7°N, 135.5°E. Place it on the map before you recall the country. Anchor Osaka to Japan first, then to Osaka Castle.
-
-Type: recall
-Q: Where is Hiroshima, and what is it best known for?
-A: Japan. The first city hit by an atomic bomb and a peace memorial.
-Choices: Mongolia. The world's coldest capital, near nomadic steppe. ; China. Giant pandas and fiery Sichuan food.
-Why: Hiroshima sits on a coast and on a river, at about 34.4°N, 132.45°E. Place it on the map before you recall the country. Anchor Hiroshima to Japan first, then to Atomic Bomb Dome.
+Q: Why does Kyoto still have so many old temples when most Japanese cities were bombed in the Second World War?
+A: It was deliberately spared from heavy bombing, so its temples, shrines and old districts survived.
+Why: It has 17 World Heritage sites.
 
 Type: short
-Q: Which city is known for this: the world's largest metro, with Shibuya Crossing and Mount Fuji views?
-A: Tokyo, Japan.
-Also: Tokyo
-Choices: Ulaanbaatar, Mongolia. ; Naha, Japan.
-Why: Tokyo sits on a coast, with a big skyline and as a national capital, at about 35.7°N, 139.7°E. Place it on the map before you recall the country. Anchor Tokyo to Japan first, then to Tokyo Tower.
+Q: On which date was Hiroshima destroyed by an atomic bomb?
+A: 6 August 1945.
+Also: August 6, 1945 ; 1945
+Why: Nagasaki was bombed three days later.
 
 Type: short
-Q: Which city is known for this: thousands of temples and shrines, and the former imperial capital?
-A: Kyoto, Japan.
-Also: Kyoto
-Choices: Lhasa, China. ; Naha, Japan.
-Why: Kyoto sits with a historic old town and near mountains, at about 35°N, 135.75°E. Place it on the map before you recall the country. Anchor Kyoto to Japan first, then to Fushimi Inari Shrine.
+Q: Which Japanese city was called the nation's kitchen in the Edo period?
+A: Osaka.
+Why: Rice and goods from across Japan were traded there.
+
+Type: order
+Q: Put these in order, earliest first.
+Items: Kyoto becomes the imperial capital ; Edo becomes the shoguns' seat ; Tokyo becomes the imperial capital ; The Great Kanto earthquake destroys Tokyo
+Why: 794, 1603, 1868, 1923.
 
 Type: short
-Q: Which city is known for this: street food and the Castle, a merchant city?
-A: Osaka, Japan.
-Also: Osaka
-Choices: Suzhou, China. ; Pyongyang, North Korea.
-Why: Osaka sits on a coast, with a big skyline and as a major port, at about 34.7°N, 135.5°E. Place it on the map before you recall the country. Anchor Osaka to Japan first, then to Osaka Castle.
-
-Type: short
-Q: Which city is known for this: the first city hit by an atomic bomb and a peace memorial?
-A: Hiroshima, Japan.
-Also: Hiroshima
-Choices: Hong Kong, China. ; China. Classical gardens and canals.
-Why: Hiroshima sits on a coast and on a river, at about 34.4°N, 132.45°E. Place it on the map before you recall the country. Anchor Hiroshima to Japan first, then to Atomic Bomb Dome.
+Q: What is Hiroshima's ruined dome now preserved as?
+A: The Hiroshima Peace Memorial.
+Also: Peace Memorial ; the Atomic Bomb Dome
+Why: It is a symbol of the call for nuclear disarmament.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Tokyo, Kyoto, Osaka, Hiroshima).
-Model: Where is Tokyo, and what is it best known for? Japan. The world's largest metro, with Shibuya Crossing and Mount Fuji views. Where is Kyoto, and what is it best known for? Japan. Thousands of temples and shrines, and the former imperial capital. Where is Osaka, and what is it best known for? Japan. Street food and the Castle, a merchant city.
-
-Type: explain
-Q: Compare Tokyo and Kyoto. What is each one, and what is the key difference between them?
-Model: Where is Tokyo, and what is it best known for? Japan. The world's largest metro, with Shibuya Crossing and Mount Fuji views. Where is Kyoto, and what is it best known for? Japan. Thousands of temples and shrines, and the former imperial capital.
-
-Type: explain
-Q: Compare Osaka and Hiroshima. What is each one, and what is the key difference between them?
-Model: Where is Osaka, and what is it best known for? Japan. Street food and the Castle, a merchant city. Where is Hiroshima, and what is it best known for? Japan. The first city hit by an atomic bomb and a peace memorial.
+Q: In two to four sentences of your own, explain how Japan's cities reflect a history of rebuilding.
+Model: Tokyo was destroyed by the 1923 earthquake and the 1945 bombing and rebuilt both times. Hiroshima rose again as an industrial city after the atomic bomb. Kyoto shows what was preserved when a city was spared.

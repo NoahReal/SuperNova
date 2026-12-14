@@ -1,6 +1,6 @@
 ---
 id: oceania-central-asia-the-8
-title: Yerevan, Novosibirsk and Vladivostok
+title: Yerevan and the cities of Siberia
 unit: oceania-central-asia-the
 visuals: cmap:Yerevan ; Novosibirsk ; Vladivostok | map:Armenia ; Russia | links
 builds_on: oceania-central-asia-the-7
@@ -11,75 +11,54 @@ photo_from: international-cities/oceania-central-asia-the-8
 
 In this lesson: Yerevan, Novosibirsk and Vladivostok.
 
+These three cities show the vast reach of the former Russian Empire, from an ancient capital in the Caucasus to a Siberian science city and a Pacific naval port almost 9,300 km from Moscow by rail.
+
 ## The basic idea
 
-Where is Yerevan, and what is it best known for? Armenia. A pink-tuff city beneath Mount Ararat.
-
-Where is Novosibirsk, and what is it best known for? Russia. Siberia's largest city on the Ob River.
-
-Where is Vladivostok, and what is it best known for? Russia. The Trans-Siberian railway's Pacific terminus.
+Yerevan, Armenia's capital, is one of the oldest continuously inhabited cities in the world, founded as the fortress of Erebuni in 782 BC. It is built largely of pink volcanic stone and looks toward Mount Ararat, the national symbol of Armenia, which now lies across the border in Turkey. Armenia was the first country to adopt Christianity as its state religion, in 301.
 
 ## How it works
 
-Yerevan: Yerevan sits near mountains, with a historic old town and as a national capital, at about 40.2°N, 44.5°E. Place it on the map before you recall the country.
+Novosibirsk is Siberia's largest city and Russia's third largest. It grew from nothing in the 1890s where the Trans-Siberian Railway crossed the Ob River. In the Soviet era its science town, Akademgorodok, became one of the leading research centres of the USSR.
 
-Novosibirsk: Novosibirsk sits on a river, in a cold climate and on open plains, at about 55°N, 82.9°E. Place it on the map before you recall the country.
+Vladivostok, whose name means ruler of the east, is Russia's main Pacific port and the home of its Pacific Fleet, at the eastern end of the Trans-Siberian Railway, the longest railway line in the world, completed in 1916. It lies close to China and North Korea and is Russia's gateway to Asian trade.
 
-Vladivostok: Vladivostok sits on a coast, as a major port and in a cold climate, at about 43.1°N, 131.9°E. Place it on the map before you recall the country.
+The thread: Russia's railway built its Asian cities, and its Pacific coast gives it a role in Asia as well as Europe.
 
 ## Watch out for
 
-Yerevan: Anchor Yerevan to Armenia first, then to Cascade Complex.
-
-Novosibirsk: Anchor Novosibirsk to Russia first, then to Novosibirsk Opera and Ballet Theatre.
-
-Vladivostok: Anchor Vladivostok to Russia first, then to Russky Island Bridge.
+Mount Ararat is visible from Yerevan but lies in Turkey. The Trans-Siberian runs from Moscow to Vladivostok, about 9,300 km. Novosibirsk is Russia's third-largest city after Moscow and Saint Petersburg.
 
 ## Questions
 
+Type: short
+Q: Which mountain, the national symbol of Armenia, lies across the border in Turkey?
+A: Mount Ararat.
+Also: Ararat
+Why: It is visible from Yerevan.
+
+Type: short
+Q: What does the name Vladivostok mean?
+A: Ruler of the east.
+Also: rule the east
+Why: It is Russia's main Pacific port.
+
 Type: recall
-Q: Where is Yerevan, and what is it best known for?
-A: Armenia. A pink-tuff city beneath Mount Ararat.
-Choices: Kazakhstan. A former capital below the snow-capped Tian Shan mountains. ; New Zealand. Windy waterfront capital with a cable car.
-Why: Yerevan sits near mountains, with a historic old town and as a national capital, at about 40.2°N, 44.5°E. Place it on the map before you recall the country. Anchor Yerevan to Armenia first, then to Cascade Complex.
-
-Type: recall
-Q: Where is Novosibirsk, and what is it best known for?
-A: Russia. Siberia's largest city on the Ob River.
-Choices: New Zealand. Geothermal geysers and Māori culture. ; Turkmenistan. A white-marble capital in the Karakum desert.
-Why: Novosibirsk sits on a river, in a cold climate and on open plains, at about 55°N, 82.9°E. Place it on the map before you recall the country. Anchor Novosibirsk to Russia first, then to Novosibirsk Opera and Ballet Theatre.
+Q: Why did Novosibirsk grow from nothing in the 1890s?
+A: It was founded where the Trans-Siberian Railway crossed the Ob River, and the railway brought trade and settlers.
+Why: It is now Siberia's largest city.
 
 Type: short
-Q: Where is Vladivostok, and what is it best known for?
-A: Russia. The Trans-Siberian railway's Pacific terminus.
-Choices: Papeete, French Polynesia. ; Tbilisi, Georgia.
-Why: Vladivostok sits on a coast, as a major port and in a cold climate, at about 43.1°N, 131.9°E. Place it on the map before you recall the country. Anchor Vladivostok to Russia first, then to Russky Island Bridge.
+Q: About how long is the Trans-Siberian Railway from Moscow to Vladivostok?
+A: About 9,300 km.
+Also: 9,300 km ; over 9,000 km
+Why: It is the longest railway line in the world.
 
 Type: short
-Q: Which city is known for this: a pink-tuff city beneath Mount Ararat?
-A: Yerevan, Armenia.
-Also: Yerevan
-Choices: Brisbane, Australia. ; Suva, Fiji.
-Why: Yerevan sits near mountains, with a historic old town and as a national capital, at about 40.2°N, 44.5°E. Place it on the map before you recall the country. Anchor Yerevan to Armenia first, then to Cascade Complex.
-
-Type: short
-Q: Which city is known for this: siberia's largest city on the Ob River?
-A: Novosibirsk, Russia.
-Also: Novosibirsk
-Choices: Tashkent, Uzbekistan. ; Cairns, Australia.
-Why: Novosibirsk sits on a river, in a cold climate and on open plains, at about 55°N, 82.9°E. Place it on the map before you recall the country. Anchor Novosibirsk to Russia first, then to Novosibirsk Opera and Ballet Theatre.
-
-Type: short
-Q: Which city is known for this: the Trans-Siberian railway's Pacific terminus?
-A: Vladivostok, Russia.
-Also: Vladivostok
-Choices: Sydney, Australia. ; Nouméa, New Caledonia.
-Why: Vladivostok sits on a coast, as a major port and in a cold climate, at about 43.1°N, 131.9°E. Place it on the map before you recall the country. Anchor Vladivostok to Russia first, then to Russky Island Bridge.
+Q: When was Yerevan founded as the fortress of Erebuni?
+A: 782 BC.
+Why: It is one of the oldest continuously inhabited cities.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Yerevan, Novosibirsk, Vladivostok).
-Model: Where is Yerevan, and what is it best known for? Armenia. A pink-tuff city beneath Mount Ararat. Where is Novosibirsk, and what is it best known for? Russia. Siberia's largest city on the Ob River. Where is Vladivostok, and what is it best known for? Russia. The Trans-Siberian railway's Pacific terminus.
-
-Type: explain
-Q: Compare Yerevan and Novosibirsk. What is each one, and what is the key difference between them?
-Model: Where is Yerevan, and what is it best known for? Armenia. A pink-tuff city beneath Mount Ararat. Where is Novosibirsk, and what is it best known for? Russia. Siberia's largest city on the Ob River.
+Q: In two to four sentences of your own, explain how the Trans-Siberian Railway shaped Russia's Asian cities.
+Model: The railway, completed in 1916, linked Moscow to the Pacific. Cities like Novosibirsk grew where it crossed rivers, and Vladivostok became Russia's Pacific port at its eastern end. Without it, Siberia would have stayed almost empty.

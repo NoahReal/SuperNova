@@ -1,6 +1,6 @@
 ---
 id: east-asia-5
-title: Daegu, Pyongyang and Beijing
+title: Two Koreas and China's two great cities
 unit: east-asia
 visuals: cmap:Daegu ; Pyongyang ; Beijing ; Shanghai | map:South Korea ; North Korea ; China | links
 builds_on: east-asia-4
@@ -11,98 +11,50 @@ photo_from: international-cities/east-asia-5
 
 In this lesson: Daegu, Pyongyang, Beijing and Shanghai.
 
+This lesson pairs two contrasts. On the Korean Peninsula, Daegu and Pyongyang show how differently one people developed under two systems. In China, Beijing and Shanghai show the split between political power and commercial energy.
+
 ## The basic idea
 
-Where is Daegu, and what is it best known for? South Korea. A textile and apple city in a basin.
-
-Where is Pyongyang, and what is it best known for? North Korea. A showpiece capital with monumental architecture.
-
-Where is Beijing, and what is it best known for? China. The Forbidden City, Tiananmen Square and the Great Wall nearby.
-
-Where is Shanghai, and what is it best known for? China. The Bund and Pudong skyline on the Huangpu River.
+Daegu is South Korea's fourth-largest city, a centre of textiles, then of machinery and car parts. Pyongyang, North Korea's capital, is a showcase city of grand monuments and wide avenues where only trusted citizens may live. North Korea is ruled by the Kim family dynasty since 1948 and is one of the most closed countries in the world, with nuclear weapons. Seen from space at night, North Korea is almost dark while the South is ablaze with light, a vivid picture of two systems.
 
 ## How it works
 
-Daegu: Daegu sits near mountains, at about 35.85°N, 128.6°E. Place it on the map before you recall the country.
+Beijing has been China's capital for most of the last 700 years. At its heart is the Forbidden City, the palace of the Ming and Qing emperors, and Tiananmen Square, where the People's Republic was proclaimed in 1949 and where pro-democracy protests were crushed in 1989. It is the seat of the Communist Party and the government, and hosted both the Summer Olympics in 2008 and the Winter Olympics in 2022.
 
-Pyongyang: Pyongyang sits on a river and as a national capital, at about 39°N, 125.75°E. Place it on the map before you recall the country.
-
-Beijing: Beijing sits on open plains, with a big skyline, with a historic old town and as a national capital, at about 39.9°N, 116.4°E. Place it on the map before you recall the country.
-
-Shanghai: Shanghai sits on a coast, with a big skyline and on a river, at about 31.2°N, 121.5°E. Place it on the map before you recall the country.
+Shanghai, at the mouth of the Yangtze, is China's financial and commercial capital. Forced open as a treaty port after the Opium War in 1842, it grew into a cosmopolitan city with foreign concessions. Since the 1990s, the Pudong district, farmland until then, has become a forest of skyscrapers, and Shanghai's port is the busiest container port in the world.
 
 ## Watch out for
 
-Daegu: Anchor Daegu to South Korea first, then to what it is known for.
-
-Pyongyang: Anchor Pyongyang to North Korea first, then to Juche Tower.
-
-Beijing: Anchor Beijing to China first, then to Forbidden City.
-
-Shanghai: Not China's capital, which is Beijing.
+Pyongyang is North Korea's capital; Seoul is South Korea's. Beijing was formerly written Peking. Shanghai's port is the world's busiest by containers.
 
 ## Questions
 
 Type: recall
-Q: Where is Daegu, and what is it best known for?
-A: South Korea. A textile and apple city in a basin.
-Choices: Japan. The City of Trees in northern Japan. ; China. Karst peaks along the Li River.
-Why: Daegu sits near mountains, at about 35.85°N, 128.6°E. Place it on the map before you recall the country. Anchor Daegu to South Korea first, then to what it is known for.
+Q: What does the view of the Korean Peninsula from space at night show?
+A: North Korea is almost dark while South Korea is brightly lit, showing the huge gap in development between the two systems.
+Why: The North suffers chronic power shortages.
+
+Type: short
+Q: In which square was the People's Republic of China proclaimed in 1949?
+A: Tiananmen Square, in Beijing.
+Also: Tiananmen
+Why: Protests there were crushed in 1989.
+
+Type: short
+Q: Which city has the busiest container port in the world?
+A: Shanghai.
+Why: It sits at the mouth of the Yangtze.
 
 Type: recall
-Q: Where is Pyongyang, and what is it best known for?
-A: North Korea. A showpiece capital with monumental architecture.
-Choices: Taiwan. Taipei 101, night markets and hot springs. ; Japan. The second atomic bomb city, once Japan's window on the West.
-Why: Pyongyang sits on a river and as a national capital, at about 39°N, 125.75°E. Place it on the map before you recall the country. Anchor Pyongyang to North Korea first, then to Juche Tower.
-
-Type: recall
-Q: Where is Beijing, and what is it best known for?
-A: China. The Forbidden City, Tiananmen Square and the Great Wall nearby.
-Choices: Japan. The world's largest metro, with Shibuya Crossing and Mount Fuji views. ; Japan. A major port, Japan's second largest city by population.
-Why: Beijing sits on open plains, with a big skyline, with a historic old town and as a national capital, at about 39.9°N, 116.4°E. Place it on the map before you recall the country. Anchor Beijing to China first, then to Forbidden City.
-
-Type: recall
-Q: Where is Shanghai, and what is it best known for?
-A: China. The Bund and Pudong skyline on the Huangpu River.
-Choices: Japan. The second atomic bomb city, once Japan's window on the West. ; China. Karst peaks along the Li River.
-Why: Shanghai sits on a coast, with a big skyline and on a river, at about 31.2°N, 121.5°E. Place it on the map before you recall the country. Not China's capital, which is Beijing.
+Q: How did Shanghai become a cosmopolitan city in the 1800s?
+A: After the Opium War it was forced open as a treaty port in 1842, and foreign powers set up concessions where trade boomed.
+Why: It mixed Chinese and Western influences.
 
 Type: short
-Q: Which city is known for this: a textile and apple city in a basin?
-A: Daegu, South Korea.
-Also: Daegu
-Choices: Nara, Japan. ; Harbin, China.
-Why: Daegu sits near mountains, at about 35.85°N, 128.6°E. Place it on the map before you recall the country. Anchor Daegu to South Korea first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: a showpiece capital with monumental architecture?
-A: Pyongyang, North Korea.
-Also: Pyongyang
-Choices: Lhasa, China. ; China. Classical gardens and canals.
-Why: Pyongyang sits on a river and as a national capital, at about 39°N, 125.75°E. Place it on the map before you recall the country. Anchor Pyongyang to North Korea first, then to Juche Tower.
-
-Type: short
-Q: Which city is known for this: the Forbidden City, Tiananmen Square and the Great Wall nearby?
-A: Beijing, China.
-Also: Beijing
-Choices: Jeju City, South Korea. ; China. Casinos and Portuguese-influenced streets.
-Why: Beijing sits on open plains, with a big skyline, with a historic old town and as a national capital, at about 39.9°N, 116.4°E. Place it on the map before you recall the country. Anchor Beijing to China first, then to Forbidden City.
-
-Type: short
-Q: Which city is known for this: the Bund and Pudong skyline on the Huangpu River?
-A: Shanghai, China.
-Also: Shanghai
-Choices: Incheon, South Korea. ; Qingdao, China.
-Why: Shanghai sits on a coast, with a big skyline and on a river, at about 31.2°N, 121.5°E. Place it on the map before you recall the country. Not China's capital, which is Beijing.
+Q: Which palace in Beijing was home to the Ming and Qing emperors?
+A: The Forbidden City.
+Why: It is now the Palace Museum.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Daegu, Pyongyang, Beijing, Shanghai).
-Model: Where is Daegu, and what is it best known for? South Korea. A textile and apple city in a basin. Where is Pyongyang, and what is it best known for? North Korea. A showpiece capital with monumental architecture. Where is Beijing, and what is it best known for? China. The Forbidden City, Tiananmen Square and the Great Wall nearby.
-
-Type: explain
-Q: Compare Daegu and Pyongyang. What is each one, and what is the key difference between them?
-Model: Where is Daegu, and what is it best known for? South Korea. A textile and apple city in a basin. Where is Pyongyang, and what is it best known for? North Korea. A showpiece capital with monumental architecture.
-
-Type: explain
-Q: Compare Beijing and Shanghai. What is each one, and what is the key difference between them?
-Model: Where is Beijing, and what is it best known for? China. The Forbidden City, Tiananmen Square and the Great Wall nearby. Where is Shanghai, and what is it best known for? China. The Bund and Pudong skyline on the Huangpu River.
+Q: In two to four sentences of your own, explain the different roles of Beijing and Shanghai.
+Model: Beijing is the political capital, seat of the Communist Party and government, with the Forbidden City at its heart. Shanghai is the financial and commercial capital, with the world's busiest port and a skyline built since the 1990s. China splits power between them much as the US does between Washington and New York.

@@ -1,6 +1,6 @@
 ---
 id: east-asia-2
-title: Nagoya, Sapporo and Nara
+title: Japan's industrial and historic cities
 unit: east-asia
 visuals: cmap:Nagoya ; Sapporo ; Nara ; Yokohama | map:Japan | links
 builds_on: east-asia-1
@@ -11,98 +11,53 @@ photo_from: international-cities/east-asia-2
 
 In this lesson: Nagoya, Sapporo, Nara and Yokohama.
 
+Japan's second-tier cities each have a clear role: the first capital, the port that opened Japan to the world, the city of Toyota and the capital of the snowy north. Together they fill in the map of how Japan works.
+
 ## The basic idea
 
-Where is Nagoya, and what is it best known for? Japan. Toyota's home and a historic castle.
+Nara was Japan's first permanent capital, from 710 to 784. It holds Todai-ji, a temple housing one of the largest bronze statues of the Buddha in the world, and its park is famous for over a thousand free-roaming deer, considered sacred messengers.
 
-Where is Sapporo, and what is it best known for? Japan. Snow festival and beer in Hokkaido.
-
-Where is Nara, and what is it best known for? Japan. Free-roaming deer and a giant Buddha statue.
-
-Where is Yokohama, and what is it best known for? Japan. A major port, Japan's second largest city by population.
+Yokohama, just south of Tokyo, was a small fishing village until 1859, when it became one of the first ports opened to foreign trade after Japan ended more than two centuries of near isolation. It grew into Japan's busiest port and second most populous city, with a large Chinatown.
 
 ## How it works
 
-Nagoya: Nagoya sits on open plains, at about 35.2°N, 136.9°E. Place it on the map before you recall the country.
+Nagoya, between Tokyo and Osaka, is the heart of Japan's manufacturing; Toyota's headquarters are in nearby Toyota City, and the region builds cars, aircraft parts and machines. Its castle, topped with golden dolphin-like ornaments, symbolises the city.
 
-Sapporo: Sapporo sits in a cold climate and near mountains, at about 43.1°N, 141.35°E. Place it on the map before you recall the country.
+Sapporo is the capital of Hokkaido, Japan's northern island, settled by Japanese only from the late 1800s; before that it was home mainly to the Indigenous Ainu people. Sapporo was laid out on a grid with American advisers, hosted the 1972 Winter Olympics and holds a famous snow festival every February.
 
-Nara: Nara sits with a historic old town, at about 34.7°N, 135.8°E. Place it on the map before you recall the country.
-
-Yokohama: Yokohama sits on a coast and as a major port, at about 35.45°N, 139.65°E. Place it on the map before you recall the country.
+The pattern: Japan's cities split the work. Political power sits in Tokyo, trade in Yokohama and Osaka, industry in Nagoya, while Hokkaido is the newest frontier.
 
 ## Watch out for
 
-Nagoya: Anchor Nagoya to Japan first, then to what it is known for.
-
-Sapporo: Anchor Sapporo to Japan first, then to what it is known for.
-
-Nara: Anchor Nara to Japan first, then to Tōdai-ji.
-
-Yokohama: Anchor Yokohama to Japan first, then to what it is known for.
+Nara came before Kyoto as capital. Yokohama is a separate city, though part of greater Tokyo. The Ainu are the Indigenous people of Hokkaido.
 
 ## Questions
 
-Type: recall
-Q: Where is Nagoya, and what is it best known for?
-A: Japan. Toyota's home and a historic castle.
-Choices: China. A former capital with a Ming wall. ; Japan. Street food and the Castle, a merchant city.
-Why: Nagoya sits on open plains, at about 35.2°N, 136.9°E. Place it on the map before you recall the country. Anchor Nagoya to Japan first, then to what it is known for.
-
-Type: recall
-Q: Where is Sapporo, and what is it best known for?
-A: Japan. Snow festival and beer in Hokkaido.
-Choices: China. Karst peaks along the Li River. ; China. The Forbidden City, Tiananmen Square and the Great Wall nearby.
-Why: Sapporo sits in a cold climate and near mountains, at about 43.1°N, 141.35°E. Place it on the map before you recall the country. Anchor Sapporo to Japan first, then to what it is known for.
+Type: short
+Q: Which city was Japan's first permanent capital, from 710?
+A: Nara.
+Why: Kyoto replaced it in 794.
 
 Type: recall
-Q: Where is Nara, and what is it best known for?
-A: Japan. Free-roaming deer and a giant Buddha statue.
-Choices: South Korea. A textile and apple city in a basin. ; China. The Forbidden City, Tiananmen Square and the Great Wall nearby.
-Why: Nara sits with a historic old town, at about 34.7°N, 135.8°E. Place it on the map before you recall the country. Anchor Nara to Japan first, then to Tōdai-ji.
-
-Type: recall
-Q: Where is Yokohama, and what is it best known for?
-A: Japan. A major port, Japan's second largest city by population.
-Choices: South Korea. A port city with beaches and a fish market. ; Japan. The second atomic bomb city, once Japan's window on the West.
-Why: Yokohama sits on a coast and as a major port, at about 35.45°N, 139.65°E. Place it on the map before you recall the country. Anchor Yokohama to Japan first, then to what it is known for.
+Q: Why did Yokohama grow from a fishing village into Japan's busiest port?
+A: In 1859 it became one of the first ports opened to foreign trade after Japan ended its long isolation.
+Why: Its location near Tokyo helped.
 
 Type: short
-Q: Which city is known for this: toyota's home and a historic castle?
-A: Nagoya, Japan.
-Also: Nagoya
-Choices: Jeju City, South Korea. ; Ulaanbaatar, Mongolia.
-Why: Nagoya sits on open plains, at about 35.2°N, 136.9°E. Place it on the map before you recall the country. Anchor Nagoya to Japan first, then to what it is known for.
+Q: Which company's headquarters lie near Nagoya, the centre of Japanese manufacturing?
+A: Toyota.
+Why: The region builds cars and aircraft parts.
 
 Type: short
-Q: Which city is known for this: snow festival and beer in Hokkaido?
-A: Sapporo, Japan.
-Also: Sapporo
-Choices: Wuhan, China. ; Suzhou, China.
-Why: Sapporo sits in a cold climate and near mountains, at about 43.1°N, 141.35°E. Place it on the map before you recall the country. Anchor Sapporo to Japan first, then to what it is known for.
+Q: Who are the Indigenous people of Hokkaido?
+A: The Ainu.
+Why: Japanese settlement of Hokkaido grew only from the late 1800s.
 
 Type: short
-Q: Which city is known for this: free-roaming deer and a giant Buddha statue?
-A: Nara, Japan.
-Also: Nara
-Choices: Naha, Japan. ; China. Casinos and Portuguese-influenced streets.
-Why: Nara sits with a historic old town, at about 34.7°N, 135.8°E. Place it on the map before you recall the country. Anchor Nara to Japan first, then to Tōdai-ji.
-
-Type: short
-Q: Which city is known for this: a major port, Japan's second largest city by population?
-A: Yokohama, Japan.
-Also: Yokohama
-Choices: Pyongyang, North Korea. ; Guilin, China.
-Why: Yokohama sits on a coast and as a major port, at about 35.45°N, 139.65°E. Place it on the map before you recall the country. Anchor Yokohama to Japan first, then to what it is known for.
+Q: Which city hosted the 1972 Winter Olympics and holds a famous snow festival?
+A: Sapporo.
+Why: It is the capital of Hokkaido.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Nagoya, Sapporo, Nara, Yokohama).
-Model: Where is Nagoya, and what is it best known for? Japan. Toyota's home and a historic castle. Where is Sapporo, and what is it best known for? Japan. Snow festival and beer in Hokkaido. Where is Nara, and what is it best known for? Japan. Free-roaming deer and a giant Buddha statue.
-
-Type: explain
-Q: Compare Nagoya and Sapporo. What is each one, and what is the key difference between them?
-Model: Where is Nagoya, and what is it best known for? Japan. Toyota's home and a historic castle. Where is Sapporo, and what is it best known for? Japan. Snow festival and beer in Hokkaido.
-
-Type: explain
-Q: Compare Nara and Yokohama. What is each one, and what is the key difference between them?
-Model: Where is Nara, and what is it best known for? Japan. Free-roaming deer and a giant Buddha statue. Where is Yokohama, and what is it best known for? Japan. A major port, Japan's second largest city by population.
+Q: In two to four sentences of your own, explain how Japan's cities divide roles.
+Model: Tokyo holds political and corporate power, while Yokohama and Osaka are major trading ports. Nagoya is the centre of manufacturing, with Toyota nearby. Nara and Kyoto preserve the old capitals, and Sapporo leads the northern frontier of Hokkaido.

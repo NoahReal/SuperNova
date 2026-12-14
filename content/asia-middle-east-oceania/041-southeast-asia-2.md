@@ -1,6 +1,6 @@
 ---
 id: southeast-asia-2
-title: Hanoi, Ho Chi Minh City and Hoi An
+title: The cities of Vietnam
 unit: southeast-asia
 visuals: cmap:Hanoi ; Ho Chi Minh City ; Hoi An ; Hue | map:Vietnam | links
 builds_on: southeast-asia-1
@@ -11,98 +11,53 @@ photo_from: international-cities/southeast-asia-2
 
 In this lesson: Hanoi, Ho Chi Minh City, Hoi An and Hue.
 
+Vietnam is long and thin, about 1,650 km from north to south, and its cities follow that line. Their stories run through Chinese rule, an imperial dynasty, French colonialism, the Vietnam War and one of the fastest-growing economies in Asia today.
+
 ## The basic idea
 
-Where is Hanoi, and what is it best known for? Vietnam. An Old Quarter and French-colonial boulevards.
+Hanoi, in the north on the Red River, has been the capital for most of the last thousand years and again since reunification in 1976. Its Old Quarter of 36 trade streets, its French colonial buildings and Ho Chi Minh's mausoleum layer its history. Hue, in the centre, was the imperial capital of the Nguyen dynasty from 1802 to 1945, with a walled citadel modelled on Beijing's Forbidden City; it was badly damaged in the 1968 Tet Offensive.
 
-Where is Ho Chi Minh City, and what is it best known for? Vietnam. Motorbikes and markets in the former Saigon.
-
-Where is Hoi An, and what is it best known for? Vietnam. Lantern-lit merchant houses.
-
-Where is Hue, and what is it best known for? Vietnam. The imperial citadel on the Perfume River.
+Hoi An, a well-preserved trading port on the central coast, was a meeting place of Chinese, Japanese and European merchants from the 1500s to the 1700s; its Japanese bridge and lantern-lit old town are a World Heritage site.
 
 ## How it works
 
-Hanoi: Hanoi sits on a river, with a historic old town and as a national capital, at about 21°N, 105.85°E. Place it on the map before you recall the country.
+Ho Chi Minh City, still widely called Saigon, is in the south on the Saigon River near the Mekong Delta. It was the capital of South Vietnam until North Vietnamese forces took it on 30 April 1975, ending the Vietnam War, and was renamed after the revolutionary leader. It is now Vietnam's largest city and economic engine.
 
-Ho Chi Minh City: Ho Chi Minh City sits on a river and with a big skyline, at about 10.8°N, 106.65°E. Place it on the map before you recall the country.
-
-Hoi An: Hoi An sits on a coast and with a historic old town, at about 15.9°N, 108.3°E. Place it on the map before you recall the country.
-
-Hue: Hue sits on a river and with a historic old town, at about 16.45°N, 107.6°E. Place it on the map before you recall the country.
+Since the Doi Moi reforms of 1986, which opened the economy to markets while keeping one-party communist rule, Vietnam has become a major manufacturing country, making phones, electronics and clothes for the world, especially as companies move production out of China.
 
 ## Watch out for
 
-Hanoi: Anchor Hanoi to Vietnam first, then to Temple of Literature.
-
-Ho Chi Minh City: Anchor Ho Chi Minh City to Vietnam first, then to what it is known for.
-
-Hoi An: Anchor Hoi An to Vietnam first, then to Japanese Covered Bridge.
-
-Hue: Anchor Hue to Vietnam first, then to Imperial City.
+Hanoi is the capital; Ho Chi Minh City is the largest city. Saigon fell on 30 April 1975. Hue was the last imperial capital.
 
 ## Questions
 
-Type: recall
-Q: Where is Hanoi, and what is it best known for?
-A: Vietnam. An Old Quarter and French-colonial boulevards.
-Choices: Timor-Leste. A small seaside capital in one of Asia's newest countries. ; Thailand. Temples, tuk-tuks and street food on the Chao Phraya.
-Why: Hanoi sits on a river, with a historic old town and as a national capital, at about 21°N, 105.85°E. Place it on the map before you recall the country. Anchor Hanoi to Vietnam first, then to Temple of Literature.
-
-Type: recall
-Q: Where is Ho Chi Minh City, and what is it best known for?
-A: Vietnam. Motorbikes and markets in the former Saigon.
-Choices: Malaysia. The Petronas Towers in a green capital. ; Malaysia. Gateway to Mount Kinabalu in Borneo.
-Why: Ho Chi Minh City sits on a river and with a big skyline, at about 10.8°N, 106.65°E. Place it on the map before you recall the country. Anchor Ho Chi Minh City to Vietnam first, then to what it is known for.
-
 Type: short
-Q: Where is Hoi An, and what is it best known for?
-A: Vietnam. Lantern-lit merchant houses.
-Choices: Dili, Timor-Leste. ; Manila, Philippines.
-Why: Hoi An sits on a coast and with a historic old town, at about 15.9°N, 108.3°E. Place it on the map before you recall the country. Anchor Hoi An to Vietnam first, then to Japanese Covered Bridge.
+Q: What happened in Saigon on 30 April 1975?
+A: North Vietnamese forces took the city, ending the Vietnam War.
+Also: the fall of Saigon ; the war ended
+Why: It was then renamed Ho Chi Minh City.
 
 Type: recall
-Q: Where is Hue, and what is it best known for?
-A: Vietnam. The imperial citadel on the Perfume River.
-Choices: Indonesia. A huge, sinking capital on Java. ; Singapore. A city-state with Marina Bay Sands and a major port.
-Why: Hue sits on a river and with a historic old town, at about 16.45°N, 107.6°E. Place it on the map before you recall the country. Anchor Hue to Vietnam first, then to Imperial City.
+Q: What were the Doi Moi reforms of 1986, and what did they do?
+A: Reforms that opened Vietnam's economy to markets and foreign investment while keeping one-party communist rule, turning it into a major manufacturing exporter.
+Why: Vietnam is now one of Asia's fastest-growing economies.
 
 Type: short
-Q: Which city is known for this: an Old Quarter and French-colonial boulevards?
-A: Hanoi, Vietnam.
-Also: Hanoi
-Choices: Indonesia. Borobudur and Prambanan temples nearby. ; Hue, Vietnam.
-Why: Hanoi sits on a river, with a historic old town and as a national capital, at about 21°N, 105.85°E. Place it on the map before you recall the country. Anchor Hanoi to Vietnam first, then to Temple of Literature.
+Q: Which city was the imperial capital of the Nguyen dynasty?
+A: Hue.
+Why: Its citadel was modelled on the Forbidden City.
 
 Type: short
-Q: Which city is known for this: motorbikes and markets in the former Saigon?
-A: Ho Chi Minh City, Vietnam.
-Also: Ho Chi Minh City
-Choices: Phnom Penh, Cambodia. ; Phuket, Thailand.
-Why: Ho Chi Minh City sits on a river and with a big skyline, at about 10.8°N, 106.65°E. Place it on the map before you recall the country. Anchor Ho Chi Minh City to Vietnam first, then to what it is known for.
+Q: Which central Vietnamese trading port was a meeting place for Chinese, Japanese and European merchants?
+A: Hoi An.
+Why: Its old town is a World Heritage site.
 
 Type: short
-Q: Which city is known for this: lantern-lit merchant houses?
-A: Hoi An, Vietnam.
-Also: Hoi An
-Choices: Bandar Seri Begawan, Brunei. ; Vietnam. Lantern-lit merchant houses.
-Why: Hoi An sits on a coast and with a historic old town, at about 15.9°N, 108.3°E. Place it on the map before you recall the country. Anchor Hoi An to Vietnam first, then to Japanese Covered Bridge.
-
-Type: short
-Q: Which city is known for this: the imperial citadel on the Perfume River?
-A: Hue, Vietnam.
-Also: Hue
-Choices: Chiang Mai, Thailand. ; Phnom Penh, Cambodia.
-Why: Hue sits on a river and with a historic old town, at about 16.45°N, 107.6°E. Place it on the map before you recall the country. Anchor Hue to Vietnam first, then to Imperial City.
+Q: Which is Vietnam's capital, and which its largest city?
+A: Hanoi is the capital; Ho Chi Minh City is the largest.
+Also: Hanoi ; Hanoi and Ho Chi Minh City
+Why: The north and south have different histories.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hanoi, Ho Chi Minh City, Hoi An, Hue).
-Model: Where is Hanoi, and what is it best known for? Vietnam. An Old Quarter and French-colonial boulevards. Where is Ho Chi Minh City, and what is it best known for? Vietnam. Motorbikes and markets in the former Saigon. Where is Hoi An, and what is it best known for? Vietnam. Lantern-lit merchant houses.
-
-Type: explain
-Q: Compare Hanoi and Ho Chi Minh City. What is each one, and what is the key difference between them?
-Model: Where is Hanoi, and what is it best known for? Vietnam. An Old Quarter and French-colonial boulevards. Where is Ho Chi Minh City, and what is it best known for? Vietnam. Motorbikes and markets in the former Saigon.
-
-Type: explain
-Q: Compare Hoi An and Hue. What is each one, and what is the key difference between them?
-Model: Where is Hoi An, and what is it best known for? Vietnam. Lantern-lit merchant houses. Where is Hue, and what is it best known for? Vietnam. The imperial citadel on the Perfume River.
+Q: In two to four sentences of your own, explain how Vietnam's cities reflect its history from north to south.
+Model: Hanoi in the north has been the capital for most of a thousand years. Hue in the centre was the last imperial capital, and Hoi An a trading port for foreign merchants. Ho Chi Minh City in the south was the capital of South Vietnam until 1975 and is now the economic engine.

@@ -1,6 +1,6 @@
 ---
 id: middle-east-north-africa-1
-title: Cairo, Alexandria and Luxor
+title: The cities of the Nile
 unit: middle-east-north-africa
 visuals: cmap:Cairo ; Alexandria ; Luxor ; Aswan | map:Egypt | links
 photo_from: international-cities/middle-east-north-africa-1
@@ -10,100 +10,53 @@ photo_from: international-cities/middle-east-north-africa-1
 
 In this lesson: Cairo, Alexandria, Luxor and Aswan.
 
-More than 400 cities across every continent: where each is, what it is known for, and its famous monuments.
+Egypt's four great cities all sit on the Nile or its mouth, and together they span five thousand years: pharaohs, Greeks, Romans, Arabs and the modern state. Following the river from south to north is the easiest way to remember them.
 
 ## The basic idea
 
-Where is Cairo, and what is it best known for? Egypt. The Nile capital beside the Giza pyramids and Sphinx.
+Start upstream in the south. Aswan sits at the first cataract, the rapids that marked ancient Egypt's southern frontier. The Aswan High Dam, completed in 1970, ended the Nile's yearly flood, generates electricity and created Lake Nasser; the temples of Abu Simbel were moved to higher ground to save them from the rising water.
 
-Where is Alexandria, and what is it best known for? Egypt. A Mediterranean port founded by Alexander the Great, once home to a famous lighthouse and library.
-
-Where is Luxor, and what is it best known for? Egypt. The Valley of the Kings and Karnak Temple on the Nile.
-
-Where is Aswan, and what is it best known for? Egypt. A Nile city near the High Dam and Abu Simbel.
+Downstream, Luxor stands on the site of ancient Thebes, the capital of Egypt's New Kingdom around 1500 to 1000 BC. Its east bank has the vast temples of Karnak and Luxor; its west bank has the Valley of the Kings, where Tutankhamun's tomb was found almost intact in 1922.
 
 ## How it works
 
-Cairo: Cairo sits on a river, in or beside a desert, with a historic old town and as a national capital, at about 30°N, 31.2°E. Place it on the map before you recall the country.
+Cairo, near where the Nile splits into its delta, is the largest city in the Arab world and in Africa, with over 20 million people in its metro area. The pyramids of Giza stand at its western edge; the medieval Islamic city, with hundreds of mosques, lies at its heart; and the government is building a new administrative capital in the desert to the east to relieve the congestion.
 
-Alexandria: Alexandria sits on a coast, with a historic old town and as a major port, at about 31.2°N, 29.9°E. Place it on the map before you recall the country.
-
-Luxor: Luxor sits on a river, in or beside a desert and with a historic old town, at about 25.7°N, 32.65°E. Place it on the map before you recall the country.
-
-Aswan: Aswan sits on a river and in or beside a desert, at about 24.1°N, 32.9°E. Place it on the map before you recall the country.
+Alexandria, on the Mediterranean, was founded by Alexander the Great in 331 BC and became the greatest city of the Greek world, home of the Great Library and the Lighthouse of Pharos, one of the Seven Wonders. Cleopatra ruled from there. Today it is Egypt's main port and second city.
 
 ## Watch out for
 
-Cairo: Anchor Cairo to Egypt first, then to Great Pyramid of Giza.
-
-Alexandria: Anchor Alexandria to Egypt first, then to Qaitbay Citadel.
-
-Luxor: Anchor Luxor to Egypt first, then to Karnak Temple.
-
-Aswan: Anchor Aswan to Egypt first, then to Abu Simbel.
+The pyramids are at Giza, on Cairo's edge, not in Luxor. Luxor is ancient Thebes. The Nile flows north, so upstream is south.
 
 ## Questions
 
 Type: recall
-Q: Where is Cairo, and what is it best known for?
-A: Egypt. The Nile capital beside the Giza pyramids and Sphinx.
-Choices: Oman. A white-walled port capital between mountains and sea. ; Syria. A citadel city and an ancient trading hub.
-Why: Cairo sits on a river, in or beside a desert, with a historic old town and as a national capital, at about 30°N, 31.2°E. Place it on the map before you recall the country. Anchor Cairo to Egypt first, then to Great Pyramid of Giza.
-
-Type: recall
-Q: Where is Alexandria, and what is it best known for?
-A: Egypt. A Mediterranean port founded by Alexander the Great, once home to a famous lighthouse and library.
-Choices: Israel. Sacred to three faiths, with the Western Wall, the Dome of the Rock and the Holy Sepulchre. ; Morocco. The Moroccan capital on the Atlantic.
-Why: Alexandria sits on a coast, with a historic old town and as a major port, at about 31.2°N, 29.9°E. Place it on the map before you recall the country. Anchor Alexandria to Egypt first, then to Qaitbay Citadel.
-
-Type: recall
-Q: Where is Luxor, and what is it best known for?
-A: Egypt. The Valley of the Kings and Karnak Temple on the Nile.
-Choices: Syria. One of the world's oldest continuously inhabited cities. ; Tunisia. Near ancient Carthage, with a historic medina.
-Why: Luxor sits on a river, in or beside a desert and with a historic old town, at about 25.7°N, 32.65°E. Place it on the map before you recall the country. Anchor Luxor to Egypt first, then to Karnak Temple.
-
-Type: recall
-Q: Where is Aswan, and what is it best known for?
-A: Egypt. A Nile city near the High Dam and Abu Simbel.
-Choices: Saudi Arabia. A fast-growing desert capital and the Kingdom Tower. ; Saudi Arabia. Islam's holiest city and the Kaaba.
-Why: Aswan sits on a river and in or beside a desert, at about 24.1°N, 32.9°E. Place it on the map before you recall the country. Anchor Aswan to Egypt first, then to Abu Simbel.
+Q: What did the Aswan High Dam change about the Nile?
+A: It ended the yearly flood, gave Egypt year-round irrigation and electricity, and created Lake Nasser; it also stopped the fertile silt reaching the fields.
+Why: Abu Simbel had to be moved above the new lake.
 
 Type: short
-Q: Which city is known for this: the Nile capital beside the Giza pyramids and Sphinx?
-A: Cairo, Egypt.
-Also: Cairo
-Choices: Khartoum, Sudan. ; Rabat, Morocco.
-Why: Cairo sits on a river, in or beside a desert, with a historic old town and as a national capital, at about 30°N, 31.2°E. Place it on the map before you recall the country. Anchor Cairo to Egypt first, then to Great Pyramid of Giza.
+Q: Which ancient capital is now the city of Luxor?
+A: Thebes.
+Why: It was the capital of the New Kingdom.
 
 Type: short
-Q: Which city is known for this: a Mediterranean port founded by Alexander the Great, once home to a famous lighthouse and library?
-A: Alexandria, Egypt.
-Also: Alexandria
-Choices: Riyadh, Saudi Arabia. ; Tehran, Iran.
-Why: Alexandria sits on a coast, with a historic old town and as a major port, at about 31.2°N, 29.9°E. Place it on the map before you recall the country. Anchor Alexandria to Egypt first, then to Qaitbay Citadel.
+Q: Who founded Alexandria, and when?
+A: Alexander the Great, in 331 BC.
+Also: Alexander the Great
+Why: It became the greatest city of the Greek world.
 
 Type: short
-Q: Which city is known for this: the Valley of the Kings and Karnak Temple on the Nile?
-A: Luxor, Egypt.
-Also: Luxor
-Choices: Amman, Jordan. ; Tripoli, Libya.
-Why: Luxor sits on a river, in or beside a desert and with a historic old town, at about 25.7°N, 32.65°E. Place it on the map before you recall the country. Anchor Luxor to Egypt first, then to Karnak Temple.
+Q: In which valley was Tutankhamun's tomb found in 1922?
+A: The Valley of the Kings, near Luxor.
+Also: Valley of the Kings
+Why: It lies on the west bank of the Nile.
 
 Type: short
-Q: Which city is known for this: a Nile city near the High Dam and Abu Simbel?
-A: Aswan, Egypt.
-Also: Aswan
-Choices: Sana'a, Yemen. ; Jerusalem, Israel.
-Why: Aswan sits on a river and in or beside a desert, at about 24.1°N, 32.9°E. Place it on the map before you recall the country. Anchor Aswan to Egypt first, then to Abu Simbel.
+Q: Which is the largest city in Africa and the Arab world?
+A: Cairo.
+Why: Over 20 million people live in its metro area.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cairo, Alexandria, Luxor, Aswan).
-Model: Where is Cairo, and what is it best known for? Egypt. The Nile capital beside the Giza pyramids and Sphinx. Where is Alexandria, and what is it best known for? Egypt. A Mediterranean port founded by Alexander the Great, once home to a famous lighthouse and library. Where is Luxor, and what is it best known for? Egypt. The Valley of the Kings and Karnak Temple on the Nile.
-
-Type: explain
-Q: Compare Cairo and Alexandria. What is each one, and what is the key difference between them?
-Model: Where is Cairo, and what is it best known for? Egypt. The Nile capital beside the Giza pyramids and Sphinx. Where is Alexandria, and what is it best known for? Egypt. A Mediterranean port founded by Alexander the Great, once home to a famous lighthouse and library.
-
-Type: explain
-Q: Compare Luxor and Aswan. What is each one, and what is the key difference between them?
-Model: Where is Luxor, and what is it best known for? Egypt. The Valley of the Kings and Karnak Temple on the Nile. Where is Aswan, and what is it best known for? Egypt. A Nile city near the High Dam and Abu Simbel.
+Q: In two to four sentences of your own, explain why all of Egypt's great cities lie on the Nile.
+Model: Egypt is almost all desert, and the Nile is its only reliable water. People farmed and built cities along its valley and delta for thousands of years. From Aswan in the south to Alexandria on the coast, the river links every major city.

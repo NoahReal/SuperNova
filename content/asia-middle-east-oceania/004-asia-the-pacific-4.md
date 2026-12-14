@@ -1,6 +1,6 @@
 ---
 id: asia-the-pacific-4
-title: Great Barrier Reef, New Zealand and Papua New Guinea
+title: Reefs, volcanoes, deserts and chokepoints
 unit: asia-the-pacific
 visuals: photo:Great Barrier Reef | map:Papua New Guinea ; New Zealand ; Taiwan | links
 builds_on: asia-the-pacific-3
@@ -10,105 +10,56 @@ builds_on: asia-the-pacific-3
 
 In this lesson: Great Barrier Reef, New Zealand, Papua New Guinea, Ring of Fire, Central Asia deserts, Siberia and Strait chokepoints in Asia.
 
+Asia and the Pacific contain the world's largest reef, its most active volcanic belt, its biggest forest and some of its emptiest deserts. They also contain the narrow sea lanes that most of the world's trade must pass through. This lesson links the natural wonders to the strategic ones.
+
 ## The basic idea
 
-What is the Great Barrier Reef? The world's largest coral system off Queensland, about 2,300 km long.
+The Ring of Fire is a horseshoe of volcanoes and earthquake zones around the Pacific, where ocean plates dive beneath other plates. Japan, the Philippines, Indonesia, Papua New Guinea and New Zealand all sit on it. About three quarters of the world's active volcanoes and most large earthquakes occur there.
 
-What defines New Zealand's geography? Two main islands on the Pacific Ring of Fire with mountains and volcanoes.
+New Zealand is two main islands on the boundary of the Pacific and Australian plates, which explains its mountains, volcanoes and geothermal areas. Papua New Guinea, north of Australia, is mountainous and rugged, home to over 800 languages, more than any other country, because rugged valleys kept communities apart.
 
-Why is Papua New Guinea so diverse? Rugged terrain isolated groups, giving over 800 languages.
-
-What is the Ring of Fire? A Pacific belt of volcanoes and earthquakes where plates collide.
-
-What are major Central Asian features? The Kyzylkum and Karakum deserts and the shrunken Aral Sea.
-
-Why is Siberia economically important but sparse? Huge oil, gas and mineral reserves but harsh cold and distance.
-
-Which Asian straits are critical? Malacca, Hormuz, Lombok and Taiwan Strait.
+The Great Barrier Reef, off Queensland, is the largest coral reef system on earth, about 2,300 km long. Warming seas have caused repeated mass bleaching, where corals expel the algae they need and may die.
 
 ## How it works
 
-Great Barrier Reef: Warm shallow water supports corals.
+Inland Asia is vast and empty. Siberia, Russia's huge Asian region, is mostly taiga and permafrost, rich in oil, gas and minerals but thinly populated. Central Asia has great deserts, the Karakum and Kyzylkum, crossed by the old Silk Road.
 
-New Zealand: Isolation produced unique birds.
-
-Papua New Guinea: Mountains block contact.
-
-Ring of Fire: About 75% of volcanoes lie along it.
-
-Central Asia deserts: Irrigation diverted rivers.
-
-Siberia: Permafrost complicates building.
-
-Strait chokepoints in Asia: Most oil and trade flow through them.
+At sea, a few narrow straits control trade. The Strait of Malacca, between Malaysia and Sumatra, carries a large share of the world's seaborne trade, including much of China's and Japan's oil. The Strait of Hormuz, at the mouth of the Persian Gulf, carries about a fifth of the world's oil. A blockage at either would shake the world economy.
 
 ## Watch out for
 
-Great Barrier Reef: Bleaching events threaten it.
-
-New Zealand: Earthquakes strike often.
-
-Papua New Guinea: Poor roads limit development.
-
-Ring of Fire: Many major cities sit on it.
-
-Central Asia deserts: Aral Sea disaster killed fishing.
-
-Siberia: Population is scarce.
-
-Strait chokepoints in Asia: Closure risks global shocks.
+The Ring of Fire surrounds the whole Pacific, including the Americas. Papua New Guinea shares the island of New Guinea with Indonesia. Coral bleaching does not always kill coral, but repeated bleaching often does.
 
 ## Questions
 
 Type: recall
-Q: What is the Great Barrier Reef?
-A: The world's largest coral system off Queensland, about 2,300 km long.
-Choices: Huge oil, gas and mineral reserves but harsh cold and distance. ; A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz.
-Why: Warm shallow water supports corals. Bleaching events threaten it.
-
-Type: recall
-Q: What defines New Zealand's geography?
-A: Two main islands on the Pacific Ring of Fire with mountains and volcanoes.
-Choices: They created Mesopotamian farming and still supply Iraq and Syria. ; Huge oil, gas and mineral reserves but harsh cold and distance.
-Why: Isolation produced unique birds. Earthquakes strike often.
-
-Type: recall
-Q: Why is Papua New Guinea so diverse?
-A: Rugged terrain isolated groups, giving over 800 languages.
-Choices: It spans Europe and Asia, controlling the Bosporus and Dardanelles. ; It runs through six countries, feeding rice deltas and fisheries for about 60 million people.
-Why: Mountains block contact. Poor roads limit development.
-
-Type: recall
-Q: What is the Ring of Fire?
-A: A Pacific belt of volcanoes and earthquakes where plates collide.
-Choices: A small territory with Jerusalem, the West Bank and Gaza, the Jordan River and limited water. ; Fertile alluvial soil and monsoon rain support intensive farming.
-Why: About 75% of volcanoes lie along it. Many major cities sit on it.
-
-Type: recall
-Q: What are major Central Asian features?
-A: The Kyzylkum and Karakum deserts and the shrunken Aral Sea.
-Choices: Fertile plains and rivers in the east, deserts and plateaus dominate the west. ; It spans Europe and Asia, controlling the Bosporus and Dardanelles.
-Why: Irrigation diverted rivers. Aral Sea disaster killed fishing.
-
-Type: recall
-Q: Why is Siberia economically important but sparse?
-A: Huge oil, gas and mineral reserves but harsh cold and distance.
-Choices: About 95% of the population lives on the Nile's banks within the desert. ; The Kyzylkum and Karakum deserts and the shrunken Aral Sea.
-Why: Permafrost complicates building. Population is scarce.
+Q: Why does Papua New Guinea have over 800 languages?
+A: Its rugged mountains and deep valleys kept communities isolated from each other for thousands of years, so their languages developed separately.
+Why: It has more languages than any other country.
 
 Type: short
-Q: Which Asian straits are critical?
-A: Malacca, Hormuz, Lombok and Taiwan Strait.
-Why: Most oil and trade flow through them. Closure risks global shocks.
+Q: Through which strait does about a fifth of the world's oil pass?
+A: The Strait of Hormuz.
+Also: Hormuz
+Why: It is the only sea exit from the Persian Gulf.
+
+Type: recall
+Q: What is coral bleaching, and what causes it on the Great Barrier Reef?
+A: Corals expel the algae that feed them and give them colour, turning white; it is caused mainly by unusually warm seas.
+Why: Repeated bleaching can kill large areas of reef.
+
+Type: short
+Q: Why are there so many volcanoes and earthquakes around the Pacific?
+A: Ocean plates dive beneath other plates around its edges, forming the Ring of Fire.
+Also: the Ring of Fire ; subduction
+Why: About three quarters of active volcanoes are there.
+
+Type: short
+Q: Which narrow strait between Malaysia and Sumatra carries much of China's and Japan's oil?
+A: The Strait of Malacca.
+Also: Malacca
+Why: It links the Indian Ocean and the Pacific.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Great Barrier Reef, New Zealand, Papua New Guinea, Ring of Fire).
-Model: What is the Great Barrier Reef? The world's largest coral system off Queensland, about 2,300 km long. What defines New Zealand's geography? Two main islands on the Pacific Ring of Fire with mountains and volcanoes. Why is Papua New Guinea so diverse? Rugged terrain isolated groups, giving over 800 languages.
-
-Type: explain
-Q: Compare Great Barrier Reef and New Zealand. What is each one, and what is the key difference between them?
-Model: What is the Great Barrier Reef? The world's largest coral system off Queensland, about 2,300 km long. What defines New Zealand's geography? Two main islands on the Pacific Ring of Fire with mountains and volcanoes.
-
-Type: explain
-Q: Compare Papua New Guinea and Ring of Fire. What is each one, and what is the key difference between them?
-Model: Why is Papua New Guinea so diverse? Rugged terrain isolated groups, giving over 800 languages. What is the Ring of Fire? A Pacific belt of volcanoes and earthquakes where plates collide.
+Q: In two to four sentences of your own, explain why a few narrow straits matter so much to the world economy.
+Model: Most trade moves by sea, and some routes must pass through narrow straits like Malacca and Hormuz. A blockage there, from war or accident, would cut off oil and goods to huge economies. That is why navies guard them and countries worry about who controls them.

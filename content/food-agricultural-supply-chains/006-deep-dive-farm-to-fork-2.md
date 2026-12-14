@@ -2,7 +2,7 @@
 id: deep-dive-farm-to-fork-2
 title: Food miles, Seasonal labour and Greenhouse farming
 unit: deep-dive-farm-to-fork
-visuals: cmap:Food miles ; Seasonal labour ; Greenhouse farming ; Vertical farming ; Soybean trade ; Rice and food security ; Fishing industry subsidies | map:Brazil ; China | links
+visuals: photo:Food miles | map:Brazil ; China | links
 builds_on: deep-dive-farm-to-fork-1
 ---
 

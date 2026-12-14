@@ -1,6 +1,6 @@
 ---
 id: north-america-14
-title: San Antonio, Albuquerque and Juneau
+title: Capitals and crossroads of the West: San Antonio to Saskatoon
 unit: north-america
 visuals: cmap:San Antonio ; Albuquerque ; Juneau ; Regina ; Saskatoon | map:United States ; Canada | links
 builds_on: north-america-13
@@ -11,117 +11,53 @@ photo_from: international-cities/north-america-14
 
 In this lesson: San Antonio, Albuquerque, Juneau, Regina and Saskatoon.
 
+These five cities sit far from the coasts' big metros, but each plays a key role: a Spanish mission city, a desert tech hub, a capital you can't drive to, and two Prairie cities that feed the world. They show how the western interior of the continent actually works.
+
 ## The basic idea
 
-Where is San Antonio, and what is it best known for? United States. The Alamo and the River Walk.
+San Antonio, in Texas, began as a Spanish mission settlement in 1718; its missions, including the Alamo, are a World Heritage site. Today it is one of the largest US cities, with a strong military presence and a majority Hispanic population. Albuquerque, in New Mexico, sits on the Rio Grande and the old Route 66; it hosts major federal research laboratories and the world's biggest hot-air balloon festival.
 
-Where is Albuquerque, and what is it best known for? United States. Hot-air balloon fiesta and desert mountains.
-
-Where is Juneau, and what is it best known for? United States. A capital reachable only by sea or air, beside glaciers.
-
-Where is Regina, and what is it best known for? Canada. Saskatchewan's capital on the open prairie.
-
-Where is Saskatoon, and what is it best known for? Canada. The city of bridges over the South Saskatchewan River.
+Juneau, Alaska's capital, cannot be reached by road from the rest of North America: steep mountains and icefields surround it, so people arrive by plane or ferry.
 
 ## How it works
 
-San Antonio: San Antonio sits on a river and with a historic old town, at about 29.4°N, 98.5°W. Place it on the map before you recall the country.
+Saskatchewan's two cities split the province's roles. Regina, the capital, was planned in 1882 as the capital of the North-West Territories beside the new railway, and is the training home of the RCMP. Saskatoon, the largest city, is the centre of the province's farming and potash industries, with the University of Saskatchewan and a major research synchrotron. Saskatchewan produces much of Canada's wheat, canola and lentils, and is the world's largest potash producer, a key fertiliser.
 
-Albuquerque: Albuquerque sits in or beside a desert and near mountains, at about 35.1°N, 106.7°W. Place it on the map before you recall the country.
-
-Juneau: Juneau sits on a coast, near mountains and in a cold climate, at about 58.3°N, 134.4°W. Place it on the map before you recall the country.
-
-Regina: Regina sits on open plains and in a cold climate, at about 50.4°N, 104.6°W. Place it on the map before you recall the country.
-
-Saskatoon: Saskatoon sits on a river, on open plains and in a cold climate, at about 52.1°N, 106.7°W. Place it on the map before you recall the country.
+The pattern: in the interior West, capitals were often chosen for railways or administration, and economies depend on land: farming, mining and research tied to them.
 
 ## Watch out for
 
-San Antonio: Anchor San Antonio to United States first, then to what it is known for.
-
-Albuquerque: Anchor Albuquerque to United States first, then to what it is known for.
-
-Juneau: Anchor Juneau to United States first, then to what it is known for.
-
-Regina: Anchor Regina to Canada first, then to what it is known for.
-
-Saskatoon: Anchor Saskatoon to Canada first, then to what it is known for.
+Juneau is Alaska's capital but not its largest city; Anchorage is. Regina is Saskatchewan's capital; Saskatoon is larger. Albuquerque is New Mexico's largest city; Santa Fe is the capital.
 
 ## Questions
 
-Type: recall
-Q: Where is San Antonio, and what is it best known for?
-A: United States. The Alamo and the River Walk.
-Choices: United States. Mild coast, naval base and the Mexican border next door. ; United States. The Mile High City at the foot of the Rocky Mountains.
-Why: San Antonio sits on a river and with a historic old town, at about 29.4°N, 98.5°W. Place it on the map before you recall the country. Anchor San Antonio to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is Albuquerque, and what is it best known for?
-A: United States. Hot-air balloon fiesta and desert mountains.
-Choices: United States. Motor City, the heart of the US auto industry. ; Mexico. Colourful hillside colonial town with tunnels and silver history.
-Why: Albuquerque sits in or beside a desert and near mountains, at about 35.1°N, 106.7°W. Place it on the map before you recall the country. Anchor Albuquerque to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is Juneau, and what is it best known for?
-A: United States. A capital reachable only by sea or air, beside glaciers.
-Choices: United States. Antebellum houses and harbour forts. ; Canada. The Stampede and an oil-industry hub near the Rockies.
-Why: Juneau sits on a coast, near mountains and in a cold climate, at about 58.3°N, 134.4°W. Place it on the map before you recall the country. Anchor Juneau to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is Regina, and what is it best known for?
-A: Canada. Saskatchewan's capital on the open prairie.
-Choices: United States. The Golden Gate Bridge and the tech world of nearby Silicon Valley. ; United States. Inner Harbor, Fort McHenry and the Star-Spangled Banner.
-Why: Regina sits on open plains and in a cold climate, at about 50.4°N, 104.6°W. Place it on the map before you recall the country. Anchor Regina to Canada first, then to what it is known for.
-
-Type: recall
-Q: Where is Saskatoon, and what is it best known for?
-A: Canada. The city of bridges over the South Saskatchewan River.
-Choices: United States. Revolutionary War history, plus Harvard and MIT across the river. ; Mexico. Colonial Yucatán capital known as the White City.
-Why: Saskatoon sits on a river, on open plains and in a cold climate, at about 52.1°N, 106.7°W. Place it on the map before you recall the country. Anchor Saskatoon to Canada first, then to what it is known for.
-
 Type: short
-Q: Which city is known for this: the Alamo and the River Walk?
-A: San Antonio, United States.
-Also: San Antonio
-Choices: Savannah, United States. ; St. John's, Canada.
-Why: San Antonio sits on a river and with a historic old town, at about 29.4°N, 98.5°W. Place it on the map before you recall the country. Anchor San Antonio to United States first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: hot-air balloon fiesta and desert mountains?
-A: Albuquerque, United States.
-Also: Albuquerque
-Choices: Winnipeg, Canada. ; Baltimore, United States.
-Why: Albuquerque sits in or beside a desert and near mountains, at about 35.1°N, 106.7°W. Place it on the map before you recall the country. Anchor Albuquerque to United States first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: a capital reachable only by sea or air, beside glaciers?
-A: Juneau, United States.
+Q: Which US state capital cannot be reached by road from the rest of North America?
+A: Juneau, Alaska.
 Also: Juneau
-Choices: Charleston, United States. ; Tijuana, Mexico.
-Why: Juneau sits on a coast, near mountains and in a cold climate, at about 58.3°N, 134.4°W. Place it on the map before you recall the country. Anchor Juneau to United States first, then to what it is known for.
+Why: Mountains and icefields surround it.
 
 Type: short
-Q: Which city is known for this: saskatchewan's capital on the open prairie?
-A: Regina, Canada.
-Also: Regina
-Choices: Charlotte, United States. ; New Orleans, United States.
-Why: Regina sits on open plains and in a cold climate, at about 50.4°N, 104.6°W. Place it on the map before you recall the country. Anchor Regina to Canada first, then to what it is known for.
+Q: Which province is the world's largest producer of potash, a key fertiliser?
+A: Saskatchewan.
+Why: Saskatoon is the centre of the industry.
+
+Type: recall
+Q: Why was Regina chosen as a capital in 1882?
+A: It was planned beside the new Canadian Pacific Railway as the administrative capital of the North-West Territories.
+Why: It later became Saskatchewan's capital in 1905.
 
 Type: short
-Q: Which city is known for this: the city of bridges over the South Saskatchewan River?
-A: Saskatoon, Canada.
-Also: Saskatoon
-Choices: Savannah, United States. ; Honolulu, United States.
-Why: Saskatoon sits on a river, on open plains and in a cold climate, at about 52.1°N, 106.7°W. Place it on the map before you recall the country. Anchor Saskatoon to Canada first, then to what it is known for.
+Q: San Antonio's missions, including the Alamo, are protected as what?
+A: A UNESCO World Heritage site.
+Also: World Heritage site
+Why: They date from the Spanish colonial 1700s.
+
+Type: short
+Q: Which New Mexico city on the Rio Grande hosts the world's biggest hot-air balloon festival?
+A: Albuquerque.
+Why: It is New Mexico's largest city.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (San Antonio, Albuquerque, Juneau, Regina).
-Model: Where is San Antonio, and what is it best known for? United States. The Alamo and the River Walk. Where is Albuquerque, and what is it best known for? United States. Hot-air balloon fiesta and desert mountains. Where is Juneau, and what is it best known for? United States. A capital reachable only by sea or air, beside glaciers.
-
-Type: explain
-Q: Compare San Antonio and Albuquerque. What is each one, and what is the key difference between them?
-Model: Where is San Antonio, and what is it best known for? United States. The Alamo and the River Walk. Where is Albuquerque, and what is it best known for? United States. Hot-air balloon fiesta and desert mountains.
-
-Type: explain
-Q: Compare Juneau and Regina. What is each one, and what is the key difference between them?
-Model: Where is Juneau, and what is it best known for? United States. A capital reachable only by sea or air, beside glaciers. Where is Regina, and what is it best known for? Canada. Saskatchewan's capital on the open prairie.
+Q: In two to four sentences of your own, explain how the economies of the interior West depend on the land.
+Model: Places like Saskatchewan live from farming wheat, canola and lentils and from mining potash. Cities like Saskatoon grew as service and research centres for those industries. Even capitals like Regina were placed along railways built to move crops to market.

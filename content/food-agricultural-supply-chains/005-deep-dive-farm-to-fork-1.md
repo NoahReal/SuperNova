@@ -2,7 +2,7 @@
 id: deep-dive-farm-to-fork-1
 title: Farm gate price, Supply management and Vertical integration in poultry
 unit: deep-dive-farm-to-fork
-visuals: cmap:Farm gate price ; Supply management ; Vertical integration in poultry ; Palm oil ; Fair trade ; Coffee supply chain ; Cocoa and chocolate | map:Ghana | links
+visuals: photo:Palm oil | map:Ghana | links
 ---
 
 ## Why it matters

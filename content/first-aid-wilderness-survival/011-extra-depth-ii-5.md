@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Avalanche, River crossing and Foraging
 unit: extra-depth-ii
-visuals: cmap:Avalanche ; River crossing ; Foraging ; Leave No Trace ; First aid kit ; Trip plan | links
+visuals: photo:Avalanche | links
 builds_on: extra-depth-ii-4
 ---
 

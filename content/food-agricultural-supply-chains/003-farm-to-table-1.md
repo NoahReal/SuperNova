@@ -2,7 +2,7 @@
 id: farm-to-table-1
 title: Commodity grain trading, Fertilizer dependence and Crop yields
 unit: farm-to-table
-visuals: cmap:Commodity grain trading ; Fertilizer dependence ; Crop yields ; Meatpacking concentration ; Futures hedging for farmers ; Water and irrigation | links
+visuals: photo:Crop yield | links
 ---
 
 ## Why it matters

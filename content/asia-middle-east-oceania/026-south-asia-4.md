@@ -1,6 +1,6 @@
 ---
 id: south-asia-4
-title: Kochi, Panaji and Srinagar
+title: India's coasts and mountains: Kochi, Goa, Srinagar and Leh
 unit: south-asia
 visuals: cmap:Kochi ; Panaji ; Srinagar ; Leh | map:India | links
 builds_on: south-asia-3
@@ -11,98 +11,53 @@ photo_from: international-cities/south-asia-4
 
 In this lesson: Kochi, Panaji, Srinagar and Leh.
 
+India stretches from tropical coasts to the high Himalayas. Two of these cities were gateways for traders and colonisers from the sea; two sit in the mountains of a disputed region. Their stories show how India's edges connect it to the world.
+
 ## The basic idea
 
-Where is Kochi, and what is it best known for? India. Chinese fishing nets and spice-trade heritage.
+Kochi, in Kerala on the south-west coast, was a centre of the spice trade for centuries; pepper drew Arab, Chinese and then European traders. The Portuguese arrived in 1500, followed by the Dutch and British, and the old town still has Chinese fishing nets, a Jewish synagogue built in 1568 and colonial churches.
 
-Where is Panaji, and what is it best known for? India. Goa's capital with Portuguese-era houses and beaches.
-
-Where is Srinagar, and what is it best known for? India. Dal Lake houseboats in a Himalayan valley.
-
-Where is Leh, and what is it best known for? India. A high-altitude Ladakh town of Buddhist monasteries.
+Panaji is the capital of Goa, which was a Portuguese colony for about 450 years, from 1510 until India took it in 1961. That history left Catholic churches, Portuguese-style houses and a distinct culture; today Goa is India's smallest state by area and a major beach destination.
 
 ## How it works
 
-Kochi: Kochi sits on a coast, in a tropical climate and with a historic old town, at about 9.95°N, 76.25°E. Place it on the map before you recall the country.
+Srinagar is the summer capital of Jammu and Kashmir, famous for its houseboats on Dal Lake and Mughal gardens. Kashmir is claimed by both India and Pakistan, and in 2019 India removed the region's special constitutional status and split it into two union territories. Leh is the main town of Ladakh, a high-altitude desert at about 3,500 metres with Tibetan Buddhist monasteries, close to the disputed border with China, where troops clashed in 2020.
 
-Panaji: Panaji sits on a coast and in a tropical climate, at about 15.5°N, 73.85°E. Place it on the map before you recall the country.
-
-Srinagar: Srinagar sits near mountains and in a cold climate, at about 34.1°N, 74.8°E. Place it on the map before you recall the country.
-
-Leh: Leh sits near mountains, in a cold climate and in or beside a desert, at about 34.15°N, 77.6°E. Place it on the map before you recall the country.
+The thread: India's coasts brought trade and colonisers, while its northern mountains bring disputed borders with two neighbours.
 
 ## Watch out for
 
-Kochi: Anchor Kochi to India first, then to Chinese Fishing Nets.
-
-Panaji: Anchor Panaji to India first, then to what it is known for.
-
-Srinagar: Anchor Srinagar to India first, then to what it is known for.
-
-Leh: Anchor Leh to India first, then to what it is known for.
+Goa was Portuguese, not British, until 1961. Leh is in Ladakh, which is a union territory separate from Jammu and Kashmir since 2019. Kochi was formerly called Cochin.
 
 ## Questions
 
-Type: recall
-Q: Where is Kochi, and what is it best known for?
-A: India. Chinese fishing nets and spice-trade heritage.
-Choices: India. India's technology capital, a Silicon Valley of India. ; India. The Taj Mahal on the Yamuna.
-Why: Kochi sits on a coast, in a tropical climate and with a historic old town, at about 9.95°N, 76.25°E. Place it on the map before you recall the country. Anchor Kochi to India first, then to Chinese Fishing Nets.
-
-Type: recall
-Q: Where is Panaji, and what is it best known for?
-A: India. Goa's capital with Portuguese-era houses and beaches.
-Choices: Bangladesh. One of the densest cities, a river capital known for rickshaws. ; India. A high-altitude Ladakh town of Buddhist monasteries.
-Why: Panaji sits on a coast and in a tropical climate, at about 15.5°N, 73.85°E. Place it on the map before you recall the country. Anchor Panaji to India first, then to what it is known for.
+Type: short
+Q: Which European power ruled Goa until 1961?
+A: Portugal.
+Why: Its rule lasted about 450 years.
 
 Type: recall
-Q: Where is Srinagar, and what is it best known for?
-A: India. Dal Lake houseboats in a Himalayan valley.
-Choices: Pakistan. Pakistan's largest city and main port. ; India. The Golden Temple, the holiest Sikh shrine.
-Why: Srinagar sits near mountains and in a cold climate, at about 34.1°N, 74.8°E. Place it on the map before you recall the country. Anchor Srinagar to India first, then to what it is known for.
-
-Type: recall
-Q: Where is Leh, and what is it best known for?
-A: India. A high-altitude Ladakh town of Buddhist monasteries.
-Choices: Pakistan. The Badshahi Mosque, food and Mughal gardens. ; India. The Taj Mahal on the Yamuna.
-Why: Leh sits near mountains, in a cold climate and in or beside a desert, at about 34.15°N, 77.6°E. Place it on the map before you recall the country. Anchor Leh to India first, then to what it is known for.
+Q: Why did traders from Arabia, China and Europe come to Kochi?
+A: For spices, especially pepper, grown in Kerala.
+Why: Its old town reflects all these visitors.
 
 Type: short
-Q: Which city is known for this: chinese fishing nets and spice-trade heritage?
-A: Kochi, India.
-Also: Kochi
-Choices: Srinagar, India. ; Delhi, India.
-Why: Kochi sits on a coast, in a tropical climate and with a historic old town, at about 9.95°N, 76.25°E. Place it on the map before you recall the country. Anchor Kochi to India first, then to Chinese Fishing Nets.
+Q: What did India change about Kashmir's status in 2019?
+A: It removed the region's special constitutional status and split it into two union territories.
+Also: it removed its special status
+Why: Ladakh became a separate union territory.
 
 Type: short
-Q: Which city is known for this: goa's capital with Portuguese-era houses and beaches?
-A: Panaji, India.
-Also: Panaji
-Choices: Chennai, India. ; Colombo, Sri Lanka.
-Why: Panaji sits on a coast and in a tropical climate, at about 15.5°N, 73.85°E. Place it on the map before you recall the country. Anchor Panaji to India first, then to what it is known for.
+Q: Near which neighbour's disputed border did troops clash near Ladakh in 2020?
+A: China.
+Why: Leh lies close to that border.
 
 Type: short
-Q: Which city is known for this: dal Lake houseboats in a Himalayan valley?
-A: Srinagar, India.
-Also: Srinagar
-Choices: Lahore, Pakistan. ; Malé, Maldives.
-Why: Srinagar sits near mountains and in a cold climate, at about 34.1°N, 74.8°E. Place it on the map before you recall the country. Anchor Srinagar to India first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: a high-altitude Ladakh town of Buddhist monasteries?
-A: Leh, India.
-Also: Leh
-Choices: Chittagong, Bangladesh. ; Colombo, Sri Lanka.
-Why: Leh sits near mountains, in a cold climate and in or beside a desert, at about 34.15°N, 77.6°E. Place it on the map before you recall the country. Anchor Leh to India first, then to what it is known for.
+Q: For what is Srinagar's Dal Lake famous?
+A: Its houseboats.
+Also: houseboats
+Why: Mughal gardens line its shores too.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Kochi, Panaji, Srinagar, Leh).
-Model: Where is Kochi, and what is it best known for? India. Chinese fishing nets and spice-trade heritage. Where is Panaji, and what is it best known for? India. Goa's capital with Portuguese-era houses and beaches. Where is Srinagar, and what is it best known for? India. Dal Lake houseboats in a Himalayan valley.
-
-Type: explain
-Q: Compare Kochi and Panaji. What is each one, and what is the key difference between them?
-Model: Where is Kochi, and what is it best known for? India. Chinese fishing nets and spice-trade heritage. Where is Panaji, and what is it best known for? India. Goa's capital with Portuguese-era houses and beaches.
-
-Type: explain
-Q: Compare Srinagar and Leh. What is each one, and what is the key difference between them?
-Model: Where is Srinagar, and what is it best known for? India. Dal Lake houseboats in a Himalayan valley. Where is Leh, and what is it best known for? India. A high-altitude Ladakh town of Buddhist monasteries.
+Q: In two to four sentences of your own, explain how India's coasts and mountains connect it to the wider world differently.
+Model: India's coasts, like Kochi and Goa, brought spice traders and European colonisers, leaving mixed cultures. Its northern mountains, around Srinagar and Leh, border Pakistan and China, with disputed boundaries. The coasts brought trade; the mountains bring security worries.

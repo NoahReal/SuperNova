@@ -1,6 +1,6 @@
 ---
 id: middle-east-north-africa-2
-title: Marrakesh, Casablanca and Rabat
+title: The imperial cities of Morocco
 unit: middle-east-north-africa
 visuals: cmap:Marrakesh ; Casablanca ; Rabat ; Fez | map:Morocco | links
 builds_on: middle-east-north-africa-1
@@ -11,98 +11,53 @@ photo_from: international-cities/middle-east-north-africa-2
 
 In this lesson: Marrakesh, Casablanca, Rabat and Fez.
 
+Morocco's cities each served as the capital of a dynasty, so the country has several imperial cities instead of one. Today they split the jobs: one is the capital, one the business hub, and two are cultural treasures. Together they explain Morocco's mix of Arab, Berber and European influences.
+
 ## The basic idea
 
-Where is Marrakesh, and what is it best known for? Morocco. Jemaa el-Fnaa square, souks and red walls under the Atlas Mountains.
+Fez is the oldest. Founded in the 800s, its medina, Fes el Bali, is one of the largest car-free urban areas in the world, a maze of thousands of alleys. It is home to al-Qarawiyyin, founded in 859 and often described as the oldest continuously operating university in the world.
 
-Where is Casablanca, and what is it best known for? Morocco. Morocco's largest city with the huge Hassan II Mosque.
-
-Where is Rabat, and what is it best known for? Morocco. The Moroccan capital on the Atlantic.
-
-Where is Fez, and what is it best known for? Morocco. The world's largest car-free medieval medina.
+Marrakesh, at the foot of the Atlas Mountains, was founded in 1070 by the Almoravid dynasty and gave its name to the whole country in many languages. Its great square, Jemaa el-Fnaa, fills each evening with storytellers, musicians and food stalls, and its red walls give it the name the Red City.
 
 ## How it works
 
-Marrakesh: Marrakesh sits in or beside a desert, with a historic old town and near mountains, at about 31.6°N, 8°W. Place it on the map before you recall the country.
+Rabat is the political capital, chosen by the French when they ruled Morocco as a protectorate from 1912 to 1956, and kept by the monarchy after independence. Casablanca is the economic capital: Morocco's largest city and port, its financial centre, and home of the Hassan II Mosque, whose minaret is among the tallest in the world.
 
-Casablanca: Casablanca sits on a coast and as a major port, at about 33.6°N, 7.6°W. Place it on the map before you recall the country.
-
-Rabat: Rabat sits on a coast and as a national capital, at about 34°N, 6.85°W. Place it on the map before you recall the country.
-
-Fez: Fez sits with a historic old town, at about 34°N, 5°W. Place it on the map before you recall the country.
+The split is a common pattern in former colonies: the colonial power picked an administrative capital, while trade concentrated in the best port.
 
 ## Watch out for
 
-Marrakesh: Not Morocco's capital, which is Rabat.
-
-Casablanca: Not Morocco's capital, which is Rabat.
-
-Rabat: Anchor Rabat to Morocco first, then to what it is known for.
-
-Fez: Anchor Fez to Morocco first, then to Al-Qarawiyyin.
+Rabat, not Casablanca or Marrakesh, is Morocco's capital. Fez is also spelled Fès. Morocco is a monarchy; the king holds great power.
 
 ## Questions
 
-Type: recall
-Q: Where is Marrakesh, and what is it best known for?
-A: Morocco. Jemaa el-Fnaa square, souks and red walls under the Atlas Mountains.
-Choices: Egypt. The Valley of the Kings and Karnak Temple on the Nile. ; Algeria. The white city rising from the Mediterranean to the Casbah.
-Why: Marrakesh sits in or beside a desert, with a historic old town and near mountains, at about 31.6°N, 8°W. Place it on the map before you recall the country. Not Morocco's capital, which is Rabat.
-
-Type: recall
-Q: Where is Casablanca, and what is it best known for?
-A: Morocco. Morocco's largest city with the huge Hassan II Mosque.
-Choices: Saudi Arabia. The second holiest city in Islam, with the Prophet's Mosque. ; United Arab Emirates. The Burj Khalifa, the world's tallest building, and artificial islands.
-Why: Casablanca sits on a coast and as a major port, at about 33.6°N, 7.6°W. Place it on the map before you recall the country. Not Morocco's capital, which is Rabat.
-
-Type: recall
-Q: Where is Rabat, and what is it best known for?
-A: Morocco. The Moroccan capital on the Atlantic.
-Choices: United Arab Emirates. The Burj Khalifa, the world's tallest building, and artificial islands. ; Bahrain. A pearl-diving past and the capital of an island nation.
-Why: Rabat sits on a coast and as a national capital, at about 34°N, 6.85°W. Place it on the map before you recall the country. Anchor Rabat to Morocco first, then to what it is known for.
-
-Type: recall
-Q: Where is Fez, and what is it best known for?
-A: Morocco. The world's largest car-free medieval medina.
-Choices: United Arab Emirates. The UAE capital with Sheikh Zayed Grand Mosque. ; Saudi Arabia. Islam's holiest city and the Kaaba.
-Why: Fez sits with a historic old town, at about 34°N, 5°W. Place it on the map before you recall the country. Anchor Fez to Morocco first, then to Al-Qarawiyyin.
+Type: short
+Q: Which is Morocco's capital?
+A: Rabat.
+Why: The French chose it as their administrative capital.
 
 Type: short
-Q: Which city is known for this: jemaa el-Fnaa square, souks and red walls under the Atlas Mountains?
-A: Marrakesh, Morocco.
-Also: Marrakesh
-Choices: Riyadh, Saudi Arabia. ; Alexandria, Egypt.
-Why: Marrakesh sits in or beside a desert, with a historic old town and near mountains, at about 31.6°N, 8°W. Place it on the map before you recall the country. Not Morocco's capital, which is Rabat.
+Q: Which Moroccan city has one of the oldest continuously operating universities in the world, founded in 859?
+A: Fez.
+Also: Fès
+Why: The university is al-Qarawiyyin.
 
 Type: short
-Q: Which city is known for this: morocco's largest city with the huge Hassan II Mosque?
-A: Casablanca, Morocco.
-Also: Casablanca
-Choices: Abu Dhabi, United Arab Emirates. ; Baku, Azerbaijan.
-Why: Casablanca sits on a coast and as a major port, at about 33.6°N, 7.6°W. Place it on the map before you recall the country. Not Morocco's capital, which is Rabat.
+Q: Which is Morocco's largest city and economic capital?
+A: Casablanca.
+Why: It is the country's main port and financial centre.
 
 Type: short
-Q: Which city is known for this: the Moroccan capital on the Atlantic?
-A: Rabat, Morocco.
-Also: Rabat
-Choices: Kuwait City, Kuwait. ; Isfahan, Iran.
-Why: Rabat sits on a coast and as a national capital, at about 34°N, 6.85°W. Place it on the map before you recall the country. Anchor Rabat to Morocco first, then to what it is known for.
+Q: Which city at the foot of the Atlas gave its name to Morocco in many languages?
+A: Marrakesh.
+Also: Marrakech
+Why: It was founded in 1070.
 
-Type: short
-Q: Which city is known for this: the world's largest car-free medieval medina?
-A: Fez, Morocco.
-Also: Fez
-Choices: Sana'a, Yemen. ; Aswan, Egypt.
-Why: Fez sits with a historic old town, at about 34°N, 5°W. Place it on the map before you recall the country. Anchor Fez to Morocco first, then to Al-Qarawiyyin.
+Type: recall
+Q: Why do many former colonies have a capital in one city and their business centre in another?
+A: The colonial power often chose an administrative capital, while trade and money concentrated in the best port.
+Why: Rabat and Casablanca are an example.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Marrakesh, Casablanca, Rabat, Fez).
-Model: Where is Marrakesh, and what is it best known for? Morocco. Jemaa el-Fnaa square, souks and red walls under the Atlas Mountains. Where is Casablanca, and what is it best known for? Morocco. Morocco's largest city with the huge Hassan II Mosque. Where is Rabat, and what is it best known for? Morocco. The Moroccan capital on the Atlantic.
-
-Type: explain
-Q: Compare Marrakesh and Casablanca. What is each one, and what is the key difference between them?
-Model: Where is Marrakesh, and what is it best known for? Morocco. Jemaa el-Fnaa square, souks and red walls under the Atlas Mountains. Where is Casablanca, and what is it best known for? Morocco. Morocco's largest city with the huge Hassan II Mosque.
-
-Type: explain
-Q: Compare Rabat and Fez. What is each one, and what is the key difference between them?
-Model: Where is Rabat, and what is it best known for? Morocco. The Moroccan capital on the Atlantic. Where is Fez, and what is it best known for? Morocco. The world's largest car-free medieval medina.
+Q: In two to four sentences of your own, explain why Morocco has several imperial cities.
+Model: Different dynasties ruled Morocco over the centuries, and each chose or built its own capital. Fez, Marrakesh and others served as capitals at different times. Today Rabat is the capital, Casablanca the business hub, and the older cities are cultural treasures.

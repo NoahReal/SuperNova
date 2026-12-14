@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Heat exhaustion, Heatstroke and Frostbite
 unit: extra-depth-ii
-visuals: cmap:Heat exhaustion ; Heatstroke ; Frostbite ; Bleeding ; Tourniquet ; Burns ; Choking adult ; CPR | links
+visuals: photo:Heat stroke | links
 builds_on: extra-depth-ii-1
 ---
 

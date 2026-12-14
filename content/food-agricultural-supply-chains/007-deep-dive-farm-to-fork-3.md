@@ -2,7 +2,7 @@
 id: deep-dive-farm-to-fork-3
 title: Food labelling, Food inflation and Lab-grown meat
 unit: deep-dive-farm-to-fork
-visuals: cmap:Food labelling ; Food inflation ; Lab-grown meat ; Farmers' markets ; Pesticide resistance | links
+visuals: photo:List of food labeling regulations | links
 builds_on: deep-dive-farm-to-fork-2
 ---
 

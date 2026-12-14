@@ -1,6 +1,6 @@
 ---
 id: deep-dive-more-region-3
-title: Aboriginal Australians, Pacific islands and Central Asia
+title: Peoples, water and the future of Asia
 unit: deep-dive-more-region
 visuals: photo:List of islands in the Pacific Ocean | map:Australia ; Taiwan ; India | links
 builds_on: deep-dive-more-region-2
@@ -10,94 +10,55 @@ builds_on: deep-dive-more-region-2
 
 In this lesson: Aboriginal Australians, Pacific islands, Central Asia, Middle East water, Taiwan and India's demography.
 
+This lesson looks at the people side of the region: the oldest continuous cultures on earth, young and old populations, scarce water and a contested island at the centre of the world's chip industry.
+
 ## The basic idea
 
-How long have Aboriginal peoples lived in Australia? Over 50,000 years.
+Aboriginal and Torres Strait Islander peoples have lived in Australia for at least 50,000 years, making theirs among the oldest continuous cultures on earth. British colonisation from 1788 took their land and devastated their communities. The High Court's Mabo decision of 1992 recognised native title, overturning the idea that Australia had belonged to no one; in 2023, Australians voted against creating an Indigenous Voice to Parliament.
 
-Why are Pacific islands vulnerable to climate? Sea level rise.
-
-What defines Central Asia? Landlocked former Soviet republics.
-
-Why is water scarce in the Middle East? Arid climate and growing demand.
-
-Why is Taiwan strategically important? It produces most advanced chips.
-
-Why is India's population significant? It is now the world's most populous country.
+India became the world's most populous country in 2023, overtaking China, with over 1.4 billion people. Its population is young, with a median age under 30, which can drive growth if enough jobs are created. China's population, by contrast, is shrinking and aging.
 
 ## How it works
 
-Aboriginal Australians: Oldest continuous cultures.
+Water is the Middle East's scarcest resource. Much of the region gets very little rain, so countries depend on shared rivers, like the Tigris, Euphrates and Jordan, on underground water that is being pumped faster than it refills, and on desalination of seawater, which supplies most of the drinking water in Gulf states like Saudi Arabia, Kuwait and the UAE.
 
-Pacific islands: Low-lying atolls.
+Central Asia, Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan, became independent when the Soviet Union broke up in 1991; it is rich in oil, gas and minerals and courted by Russia, China and the West.
 
-Central Asia: Resources.
-
-Middle East water: Desalination.
-
-Taiwan: Disputed status.
-
-India's demography: Young workforce.
+Taiwan governs itself as a democracy but is claimed by China. It makes most of the world's most advanced computer chips, mainly at TSMC, which makes any conflict over it a danger to the whole world economy. The Pacific islands, meanwhile, are courted by China, Australia and the US for their strategic position.
 
 ## Watch out for
 
-Aboriginal Australians: Land rights.
-
-Pacific islands: Relocation.
-
-Central Asia: Geopolitics.
-
-Middle East water: Conflict.
-
-Taiwan: Flashpoint.
-
-India's demography: Jobs.
+India overtook China in population in 2023. Native title was recognised in Australia by the Mabo decision of 1992. Taiwan's official name is the Republic of China.
 
 ## Questions
 
-Type: short
-Q: How long have Aboriginal peoples lived in Australia?
-A: Over 50,000 years.
-Choices: Arid climate and growing demand. ; Oil and gas revenue.
-Why: Oldest continuous cultures. Land rights.
+Type: recall
+Q: Why does the world economy depend so much on Taiwan?
+A: It makes most of the world's most advanced computer chips, mainly at TSMC, used in phones, cars and AI systems.
+Why: A conflict there would disrupt chip supplies worldwide.
 
 Type: short
-Q: Why are Pacific islands vulnerable to climate?
-A: Sea level rise.
-Choices: Over 50,000 years. ; It sits on several plate boundaries.
-Why: Low-lying atolls. Relocation.
+Q: Which country became the world's most populous in 2023?
+A: India.
+Why: It overtook China, whose population is shrinking.
 
 Type: short
-Q: What defines Central Asia?
-A: Landlocked former Soviet republics.
-Choices: The Mediterranean and Red Sea. ; Oil and gas revenue.
-Why: Resources. Geopolitics.
+Q: What did Australia's Mabo decision of 1992 recognise?
+A: Native title: that Indigenous Australians held rights to land before colonisation.
+Also: native title ; land rights
+Why: It overturned the idea that the land belonged to no one.
 
 Type: short
-Q: Why is water scarce in the Middle East?
-A: Arid climate and growing demand.
-Choices: Off Queensland, Australia. ; It produces most advanced chips.
-Why: Desalination. Conflict.
-
-Type: short
-Q: Why is Taiwan strategically important?
-A: It produces most advanced chips.
-Choices: The Mediterranean and Red Sea. ; Indigenous Polynesian people of New Zealand.
-Why: Disputed status. Flashpoint.
+Q: How do Gulf states like Saudi Arabia and Kuwait get most of their drinking water?
+A: From desalination of seawater.
+Also: desalination
+Why: They have almost no rivers or rain.
 
 Type: recall
-Q: Why is India's population significant?
-A: It is now the world's most populous country.
-Choices: A fifth of oil passes through it. ; Trade routes linking China and the Mediterranean.
-Why: Young workforce. Jobs.
+Q: What advantage, and what risk, comes with India's young population?
+A: Many young workers can drive fast economic growth, but only if enough jobs are created; otherwise unemployment can rise.
+Why: Its median age is under 30.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Aboriginal Australians, Pacific islands, Central Asia, Middle East water).
-Model: How long have Aboriginal peoples lived in Australia? Over 50,000 years. Why are Pacific islands vulnerable to climate? Sea level rise. What defines Central Asia? Landlocked former Soviet republics.
-
-Type: explain
-Q: Compare Aboriginal Australians and Pacific islands. What is each one, and what is the key difference between them?
-Model: How long have Aboriginal peoples lived in Australia? Over 50,000 years. Why are Pacific islands vulnerable to climate? Sea level rise.
-
-Type: explain
-Q: Compare Central Asia and Middle East water. What is each one, and what is the key difference between them?
-Model: What defines Central Asia? Landlocked former Soviet republics. Why is water scarce in the Middle East? Arid climate and growing demand.
+Q: In two to four sentences of your own, explain why water is a source of tension in the Middle East.
+Model: The region gets very little rain, so countries share a few rivers like the Tigris, Euphrates and Jordan. Upstream dams or heavy use reduce water for countries downstream, and underground water is running down. Rich Gulf states can desalinate seawater, but poorer countries cannot easily afford it.

@@ -1,6 +1,6 @@
 ---
 id: north-america-12
-title: Minneapolis, Kansas City and St. Louis
+title: Heartland hubs: Minneapolis, Kansas City, St. Louis, Charlotte and Orlando
 unit: north-america
 visuals: cmap:Minneapolis ; Kansas City ; St. Louis ; Charlotte ; Orlando | map:United States | links
 builds_on: north-america-11
@@ -11,117 +11,52 @@ photo_from: international-cities/north-america-12
 
 In this lesson: Minneapolis, Kansas City, St. Louis, Charlotte and Orlando.
 
+None of these cities is famous worldwide, yet each one runs a part of the American economy: flour and retail, cattle and railways, the gateway west, banking and tourism. They show how much of the US is organised around regional hubs rather than a single capital.
+
 ## The basic idea
 
-Where is Minneapolis, and what is it best known for? United States. Twin Cities with lakes, bitter winters and a strong arts scene.
-
-Where is Kansas City, and what is it best known for? United States. Barbecue and jazz in the middle of the country.
-
-Where is St. Louis, and what is it best known for? United States. The Gateway Arch beside the Mississippi.
-
-Where is Charlotte, and what is it best known for? United States. A major banking centre in the Carolinas.
-
-Where is Orlando, and what is it best known for? United States. Theme parks including Walt Disney World.
+Three sit on the great rivers of the interior. Minneapolis grew at St. Anthony Falls, the only waterfall on the Mississippi, which powered flour mills; General Mills and Pillsbury started there, and today it is home to Target and other big companies. St. Louis, where the Missouri meets the Mississippi, was the gateway to the West, marked by the Gateway Arch, finished in 1965. Kansas City, on the Missouri, grew as a railway and cattle hub where herds from the Plains were shipped east; it is also known for jazz and barbecue.
 
 ## How it works
 
-Minneapolis: Minneapolis sits on a river and in a cold climate, at about 45°N, 93.3°W. Place it on the map before you recall the country.
+Two southern cities show newer kinds of growth. Charlotte, in North Carolina, became the second-largest banking centre in the US after New York, home of Bank of America's headquarters, thanks partly to state laws in the 1980s that let its banks expand across state lines early. Orlando was a quiet citrus town until Walt Disney World opened nearby in 1971; it is now one of the most visited places on earth, with theme parks driving its whole economy.
 
-Kansas City: Kansas City sits on open plains, at about 39.1°N, 94.6°W. Place it on the map before you recall the country.
-
-St. Louis: St. Louis sits on a river, at about 38.6°N, 90.2°W. Place it on the map before you recall the country.
-
-Charlotte: Charlotte sits on open plains, at about 35.2°N, 80.8°W. Place it on the map before you recall the country.
-
-Orlando: Orlando sits in a tropical climate, at about 28.5°N, 81.4°W. Place it on the map before you recall the country.
+The pattern: each city found one engine, a waterfall, a river junction, a railway, a banking law or a theme park, and built a regional economy around it.
 
 ## Watch out for
 
-Minneapolis: Anchor Minneapolis to United States first, then to what it is known for.
-
-Kansas City: Anchor Kansas City to United States first, then to what it is known for.
-
-St. Louis: Anchor St. Louis to United States first, then to Gateway Arch.
-
-Charlotte: Anchor Charlotte to United States first, then to what it is known for.
-
-Orlando: Anchor Orlando to United States first, then to what it is known for.
+Kansas City is mostly in Missouri, with a smaller Kansas City across the state line in Kansas. Minneapolis and St. Paul are twin cities; St. Paul is Minnesota's capital. Charlotte is in North Carolina, not South Carolina.
 
 ## Questions
 
-Type: recall
-Q: Where is Minneapolis, and what is it best known for?
-A: United States. Twin Cities with lakes, bitter winters and a strong arts scene.
-Choices: United States. Mild coast, naval base and the Mexican border next door. ; United States. Jazz, Mardi Gras and the French Quarter near the Mississippi mouth.
-Why: Minneapolis sits on a river and in a cold climate, at about 45°N, 93.3°W. Place it on the map before you recall the country. Anchor Minneapolis to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is Kansas City, and what is it best known for?
-A: United States. Barbecue and jazz in the middle of the country.
-Choices: Canada. Walled old town above the St. Lawrence River and the Château Frontenac. ; United States. The energy capital and home of NASA mission control.
-Why: Kansas City sits on open plains, at about 39.1°N, 94.6°W. Place it on the map before you recall the country. Anchor Kansas City to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is St. Louis, and what is it best known for?
-A: United States. The Gateway Arch beside the Mississippi.
-Choices: United States. Motor City, the heart of the US auto industry. ; Guatemala. Cobbled colonial town beneath three volcanoes.
-Why: St. Louis sits on a river, at about 38.6°N, 90.2°W. Place it on the map before you recall the country. Anchor St. Louis to United States first, then to Gateway Arch.
-
-Type: recall
-Q: Where is Charlotte, and what is it best known for?
-A: United States. A major banking centre in the Carolinas.
-Choices: United States. Jazz, Mardi Gras and the French Quarter near the Mississippi mouth. ; Panama. Skyscrapers at the Pacific entrance to the Panama Canal.
-Why: Charlotte sits on open plains, at about 35.2°N, 80.8°W. Place it on the map before you recall the country. Anchor Charlotte to United States first, then to what it is known for.
-
-Type: recall
-Q: Where is Orlando, and what is it best known for?
-A: United States. Theme parks including Walt Disney World.
-Choices: United States. Rock and Roll Hall of Fame on Lake Erie. ; United States. Music City, the home of country music.
-Why: Orlando sits in a tropical climate, at about 28.5°N, 81.4°W. Place it on the map before you recall the country. Anchor Orlando to United States first, then to what it is known for.
-
 Type: short
-Q: Which city is known for this: twin Cities with lakes, bitter winters and a strong arts scene?
-A: Minneapolis, United States.
-Also: Minneapolis
-Choices: Winnipeg, Canada. ; San Francisco, United States.
-Why: Minneapolis sits on a river and in a cold climate, at about 45°N, 93.3°W. Place it on the map before you recall the country. Anchor Minneapolis to United States first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: barbecue and jazz in the middle of the country?
-A: Kansas City, United States.
-Also: Kansas City
-Choices: Guatemala City, Guatemala. ; Santo Domingo, Dominican Republic.
-Why: Kansas City sits on open plains, at about 39.1°N, 94.6°W. Place it on the map before you recall the country. Anchor Kansas City to United States first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: the Gateway Arch beside the Mississippi?
-A: St. Louis, United States.
-Also: St. Louis
-Choices: Kelowna, Canada. ; Regina, Canada.
-Why: St. Louis sits on a river, at about 38.6°N, 90.2°W. Place it on the map before you recall the country. Anchor St. Louis to United States first, then to Gateway Arch.
-
-Type: short
-Q: Which city is known for this: a major banking centre in the Carolinas?
-A: Charlotte, United States.
+Q: Which is the second-largest banking centre in the US after New York?
+A: Charlotte, North Carolina.
 Also: Charlotte
-Choices: Regina, Canada. ; Guadalajara, Mexico.
-Why: Charlotte sits on open plains, at about 35.2°N, 80.8°W. Place it on the map before you recall the country. Anchor Charlotte to United States first, then to what it is known for.
+Why: Bank of America has its headquarters there.
+
+Type: recall
+Q: Why did Minneapolis become a flour-milling capital?
+A: St. Anthony Falls, the only waterfall on the Mississippi, provided power for mills grinding the wheat of the northern plains.
+Why: General Mills and Pillsbury began there.
 
 Type: short
-Q: Which city is known for this: theme parks including Walt Disney World?
-A: Orlando, United States.
-Also: Orlando
-Choices: Havana, Cuba. ; Cleveland, United States.
-Why: Orlando sits in a tropical climate, at about 28.5°N, 81.4°W. Place it on the map before you recall the country. Anchor Orlando to United States first, then to what it is known for.
+Q: What changed Orlando from a citrus town into one of the most visited places on earth?
+A: Walt Disney World, which opened nearby in 1971.
+Also: Disney World ; theme parks
+Why: Other theme parks followed.
+
+Type: short
+Q: Which landmark in St. Louis marks the city's role as the gateway to the West?
+A: The Gateway Arch.
+Also: Gateway Arch
+Why: It was completed in 1965.
+
+Type: short
+Q: In which state is most of Kansas City?
+A: Missouri.
+Why: A smaller Kansas City lies across the line in Kansas.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Minneapolis, Kansas City, St. Louis, Charlotte).
-Model: Where is Minneapolis, and what is it best known for? United States. Twin Cities with lakes, bitter winters and a strong arts scene. Where is Kansas City, and what is it best known for? United States. Barbecue and jazz in the middle of the country. Where is St. Louis, and what is it best known for? United States. The Gateway Arch beside the Mississippi.
-
-Type: explain
-Q: Compare Minneapolis and Kansas City. What is each one, and what is the key difference between them?
-Model: Where is Minneapolis, and what is it best known for? United States. Twin Cities with lakes, bitter winters and a strong arts scene. Where is Kansas City, and what is it best known for? United States. Barbecue and jazz in the middle of the country.
-
-Type: explain
-Q: Compare St. Louis and Charlotte. What is each one, and what is the key difference between them?
-Model: Where is St. Louis, and what is it best known for? United States. The Gateway Arch beside the Mississippi. Where is Charlotte, and what is it best known for? United States. A major banking centre in the Carolinas.
+Q: In two to four sentences of your own, explain how each of these cities built its economy on one main engine.
+Model: Minneapolis used river power for flour mills, St. Louis and Kansas City used river and railway junctions, Charlotte used early banking laws, and Orlando used Disney World. Each engine drew businesses and people. Over time each city became a hub for its region.

@@ -1,6 +1,6 @@
 ---
 id: deep-dive-regions-featur-1
-title: Gobi Desert, Tibetan Plateau and Strait of Malacca
+title: High plateaus, salty seas and disputed borders
 unit: deep-dive-regions-featur
 visuals: photo:Tibetan Plateau | map:Saudi Arabia ; Pakistan ; Mongolia ; Bahrain ; Kuwait ; Qatar ; India ; China ; Oman ; Iraq ; Iran | links
 ---
@@ -9,96 +9,58 @@ visuals: photo:Tibetan Plateau | map:Saudi Arabia ; Pakistan ; Mongolia ; Bahrai
 
 In this lesson: Gobi Desert, Tibetan Plateau, Strait of Malacca, Dead Sea, Persian Gulf states and Kashmir.
 
-Regions, economies, chokepoints and cultures of Asia and the Pacific.
+This lesson looks closely at six places that appear in news about climate, trade and conflict. Each one is extreme in some way: the highest plateau, the lowest land, the coldest desert, the busiest strait, the richest small states and one of the most dangerous borders.
 
 ## The basic idea
 
-Where is the Gobi Desert? Across southern Mongolia and northern China.
+Start high. The Tibetan Plateau averages over 4,500 metres, the highest and largest plateau on earth, sometimes called the Third Pole because of its ice. China has controlled Tibet since 1950, a source of ongoing tension over Tibetan culture and the Dalai Lama, who lives in exile in India.
 
-Why is the Tibetan Plateau called the roof of the world? It averages over 4,500 metres, the highest large plateau.
+North of it, the Gobi Desert, across Mongolia and northern China, is a cold desert: rain is blocked by the Himalayas, and winters drop far below freezing. It is famous for dinosaur fossils and is spreading as grasslands degrade.
 
-Why is the Strait of Malacca crucial? It's the shortest sea route between the Indian and Pacific Oceans.
-
-What is special about the Dead Sea? It's the lowest land point on Earth, about 430 metres below sea level.
-
-Which countries sit on the Persian Gulf? Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman.
-
-Why is Kashmir disputed? India, Pakistan and China each control parts and claim all.
+Now the lowest. The Dead Sea, between Israel, the West Bank and Jordan, is the lowest land on earth, over 400 metres below sea level, and so salty that people float easily. It is shrinking by about a metre a year because the Jordan River that feeds it is diverted for farming.
 
 ## How it works
 
-Gobi Desert: A cold desert with large temperature swings.
+The Persian Gulf states, Kuwait, Bahrain, Qatar, the United Arab Emirates and Oman along with Saudi Arabia, turned oil and gas into enormous wealth; small populations and huge reserves make Qatar and the UAE among the richest countries per person.
 
-Tibetan Plateau: It feeds major Asian rivers.
+The Strait of Malacca is the busiest shipping lane between the Indian and Pacific Oceans, a chokepoint for China's oil imports.
 
-Strait of Malacca: A large share of world trade passes through.
-
-Dead Sea: Its high salinity makes swimmers float.
-
-Persian Gulf states: Oil and gas dominate their economies.
-
-Kashmir: It has caused several wars.
+Kashmir is a mountain region claimed by both India and Pakistan since 1947, with China holding a part too; three countries with nuclear weapons meet there, and it has caused several wars.
 
 ## Watch out for
 
-Gobi Desert: It's expanding through desertification.
-
-Tibetan Plateau: Climate change is melting glaciers.
-
-Strait of Malacca: Congestion and piracy are risks.
-
-Dead Sea: It's shrinking quickly.
-
-Persian Gulf states: Water scarcity is acute.
-
-Kashmir: Water and security issues complicate talks.
+The Gobi is a cold desert, not a hot one. The Dead Sea is a salt lake, not a sea. Kashmir is divided by a Line of Control, not an agreed border.
 
 ## Questions
 
+Type: recall
+Q: Why is the Dead Sea shrinking?
+A: The Jordan River, which feeds it, is heavily diverted for farming and drinking water, and evaporation is high.
+Why: Its level falls by about a metre a year.
+
 Type: short
-Q: Where is the Gobi Desert?
-A: Across southern Mongolia and northern China.
-Choices: Mount Everest, about 8,849 metres. ; Rising seas threaten low-lying atolls.
-Why: A cold desert with large temperature swings. It's expanding through desertification.
+Q: Why is the Gobi a cold desert?
+A: It lies far inland on a high plateau, with rain blocked by the Himalayas, so winters are bitterly cold.
+Also: it is high and inland ; it is far from the sea
+Why: Deserts are defined by dryness, not heat.
 
 Type: recall
-Q: Why is the Tibetan Plateau called the roof of the world?
-A: It averages over 4,500 metres, the highest large plateau.
-Choices: It is a major rice-growing region in southern Vietnam. ; It's the shortest sea route between the Indian and Pacific Oceans.
-Why: It feeds major Asian rivers. Climate change is melting glaciers.
+Q: Why is Kashmir considered one of the most dangerous borders in the world?
+A: It is claimed by both India and Pakistan since 1947, with China holding part, so three nuclear-armed countries meet in a disputed region that has caused several wars.
+Why: It is divided by a ceasefire line, the Line of Control.
 
-Type: recall
-Q: Why is the Strait of Malacca crucial?
-A: It's the shortest sea route between the Indian and Pacific Oceans.
-Choices: An island south of India known for tea and spices. ; It's the lowest land point on Earth, about 430 metres below sea level.
-Why: A large share of world trade passes through. Congestion and piracy are risks.
+Type: short
+Q: Why is the Tibetan Plateau called the Third Pole?
+A: It holds more ice than anywhere except the Arctic and Antarctic.
+Also: its ice ; it has so much ice
+Why: Its glaciers feed Asia's great rivers.
 
-Type: recall
-Q: What is special about the Dead Sea?
-A: It's the lowest land point on Earth, about 430 metres below sea level.
-Choices: It averages over 4,500 metres, the highest large plateau. ; It's the shortest sea route between the Indian and Pacific Oceans.
-Why: Its high salinity makes swimmers float. It's shrinking quickly.
-
-Type: recall
-Q: Which countries sit on the Persian Gulf?
-A: Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman.
-Choices: It is a major rice-growing region in southern Vietnam. ; A giant sandstone monolith in central Australia sacred to the Anangu.
-Why: Oil and gas dominate their economies. Water scarcity is acute.
-
-Type: recall
-Q: Why is Kashmir disputed?
-A: India, Pakistan and China each control parts and claim all.
-Choices: It's the lowest land point on Earth, about 430 metres below sea level. ; Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman.
-Why: It has caused several wars. Water and security issues complicate talks.
+Type: short
+Q: Name two Persian Gulf states that are among the richest countries per person.
+A: Qatar and the United Arab Emirates.
+Also: Qatar and UAE ; UAE and Qatar ; Kuwait
+Why: Small populations share huge oil and gas reserves.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Gobi Desert, Tibetan Plateau, Strait of Malacca, Dead Sea).
-Model: Where is the Gobi Desert? Across southern Mongolia and northern China. Why is the Tibetan Plateau called the roof of the world? It averages over 4,500 metres, the highest large plateau. Why is the Strait of Malacca crucial? It's the shortest sea route between the Indian and Pacific Oceans.
-
-Type: explain
-Q: Compare Gobi Desert and Tibetan Plateau. What is each one, and what is the key difference between them?
-Model: Where is the Gobi Desert? Across southern Mongolia and northern China. Why is the Tibetan Plateau called the roof of the world? It averages over 4,500 metres, the highest large plateau.
-
-Type: explain
-Q: Compare Strait of Malacca and Dead Sea. What is each one, and what is the key difference between them?
-Model: Why is the Strait of Malacca crucial? It's the shortest sea route between the Indian and Pacific Oceans. What is special about the Dead Sea? It's the lowest land point on Earth, about 430 metres below sea level.
+Q: In two to four sentences of your own, explain how extreme geography creates political and environmental problems, using two examples.
+Model: The Dead Sea is shrinking because the river feeding it is diverted, showing how scarce water is in the region. Kashmir's high mountains became a border that India and Pakistan both claim, causing wars. Extreme places often become flashpoints because resources and borders there are hard to share.

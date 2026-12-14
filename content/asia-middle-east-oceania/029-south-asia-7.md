@@ -11,75 +11,51 @@ photo_from: international-cities/south-asia-7
 
 In this lesson: Thimphu, Malé and Kabul.
 
+Three small capitals with very different fates: a Himalayan kingdom that measures happiness, an island nation threatened by the sea and a city at the crossroads of empires that has known decades of war.
+
 ## The basic idea
 
-Where is Thimphu, and what is it best known for? Bhutan. A capital with no traffic lights in the Himalayan kingdom.
+Thimphu is the capital of Bhutan, a small Buddhist kingdom in the Himalayas. Bhutan is famous for measuring progress by Gross National Happiness, not just economic output, and for limiting tourism with a high daily fee to protect its culture and environment. It is one of the only capitals in the world without traffic lights.
 
-Where is Malé, and what is it best known for? Maldives. A dense island capital in the Indian Ocean.
-
-Where is Kabul, and what is it best known for? Afghanistan. A high-altitude capital in a valley ringed by mountains.
+Malé, capital of the Maldives, is one of the most densely populated cities on earth, packed onto a tiny island. The Maldives is a chain of about 1,200 coral islands, most only a metre or so above sea level, making it the lowest country on earth and one of the most threatened by rising seas. It lives largely from luxury tourism; the government has built an artificial island, Hulhumalé, raised higher, to house its people.
 
 ## How it works
 
-Thimphu: Thimphu sits near mountains and as a national capital, at about 27.5°N, 89.65°E. Place it on the map before you recall the country.
-
-Malé: Malé sits on an island, on a coast, in a tropical climate and as a national capital, at about 4.2°N, 73.5°E. Place it on the map before you recall the country.
-
-Kabul: Kabul sits near mountains and as a national capital, at about 34.5°N, 69.2°E. Place it on the map before you recall the country.
+Kabul, Afghanistan's capital, lies in a high valley in the Hindu Kush at the crossroads of Central and South Asia, which is why so many empires have fought over it. The Soviet invasion of 1979, civil war, the first Taliban government, the US-led war from 2001 and the Taliban's return in August 2021 have shaped its recent history. Since 2021 the Taliban have barred girls from secondary school and university, restrictions condemned around the world.
 
 ## Watch out for
 
-Thimphu: Anchor Thimphu to Bhutan first, then to Tashichho Dzong.
-
-Malé: Anchor Malé to Maldives first, then to what it is known for.
-
-Kabul: Anchor Kabul to Afghanistan first, then to what it is known for.
+Bhutan is a kingdom; Nepal next door is a republic. The Maldives is in the Indian Ocean, south-west of India. The Taliban returned to power in Kabul in August 2021.
 
 ## Questions
 
-Type: recall
-Q: Where is Thimphu, and what is it best known for?
-A: Bhutan. A capital with no traffic lights in the Himalayan kingdom.
-Choices: India. The Golden Temple, the holiest Sikh shrine. ; Afghanistan. A high-altitude capital in a valley ringed by mountains.
-Why: Thimphu sits near mountains and as a national capital, at about 27.5°N, 89.65°E. Place it on the map before you recall the country. Anchor Thimphu to Bhutan first, then to Tashichho Dzong.
-
-Type: recall
-Q: Where is Malé, and what is it best known for?
-A: Maldives. A dense island capital in the Indian Ocean.
-Choices: India. The City of Lakes and a floating palace. ; India. Chinese fishing nets and spice-trade heritage.
-Why: Malé sits on an island, on a coast, in a tropical climate and as a national capital, at about 4.2°N, 73.5°E. Place it on the map before you recall the country. Anchor Malé to Maldives first, then to what it is known for.
+Type: short
+Q: Which country measures progress by Gross National Happiness?
+A: Bhutan.
+Why: Its capital is Thimphu.
 
 Type: recall
-Q: Where is Kabul, and what is it best known for?
-A: Afghanistan. A high-altitude capital in a valley ringed by mountains.
-Choices: India. Dal Lake houseboats in a Himalayan valley. ; Pakistan. A planned capital under the Margalla Hills.
-Why: Kabul sits near mountains and as a national capital, at about 34.5°N, 69.2°E. Place it on the map before you recall the country. Anchor Kabul to Afghanistan first, then to what it is known for.
+Q: Why is the Maldives one of the most threatened countries on earth?
+A: Most of its coral islands are only about a metre above sea level, so rising seas could flood them.
+Why: It is the lowest country in the world.
+
+Type: recall
+Q: Why have so many powers fought over Kabul and Afghanistan?
+A: It sits at the crossroads of Central and South Asia, on routes between empires, so whoever controls it can influence the whole region.
+Why: Britain, the Soviet Union and the US all fought there.
 
 Type: short
-Q: Which city is known for this: a capital with no traffic lights in the Himalayan kingdom?
-A: Thimphu, Bhutan.
-Also: Thimphu
-Choices: Chennai, India. ; Chittagong, Bangladesh.
-Why: Thimphu sits near mountains and as a national capital, at about 27.5°N, 89.65°E. Place it on the map before you recall the country. Anchor Thimphu to Bhutan first, then to Tashichho Dzong.
+Q: When did the Taliban return to power in Kabul?
+A: August 2021.
+Also: 2021
+Why: They took over as US forces withdrew.
 
 Type: short
-Q: Which city is known for this: a dense island capital in the Indian Ocean?
-A: Malé, Maldives.
-Also: Malé
-Choices: Jaipur, India. ; Kolkata, India.
-Why: Malé sits on an island, on a coast, in a tropical climate and as a national capital, at about 4.2°N, 73.5°E. Place it on the map before you recall the country. Anchor Malé to Maldives first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: a high-altitude capital in a valley ringed by mountains?
-A: Kabul, Afghanistan.
-Also: Kabul
-Choices: Kandy, Sri Lanka. ; Hyderabad, India.
-Why: Kabul sits near mountains and as a national capital, at about 34.5°N, 69.2°E. Place it on the map before you recall the country. Anchor Kabul to Afghanistan first, then to what it is known for.
+Q: Why has the Maldives built a raised artificial island, Hulhumalé?
+A: To house its people on higher ground as seas rise and Malé is overcrowded.
+Also: to escape rising seas ; for housing
+Why: Malé is one of the densest cities on earth.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Thimphu, Malé, Kabul).
-Model: Where is Thimphu, and what is it best known for? Bhutan. A capital with no traffic lights in the Himalayan kingdom. Where is Malé, and what is it best known for? Maldives. A dense island capital in the Indian Ocean. Where is Kabul, and what is it best known for? Afghanistan. A high-altitude capital in a valley ringed by mountains.
-
-Type: explain
-Q: Compare Thimphu and Malé. What is each one, and what is the key difference between them?
-Model: Where is Thimphu, and what is it best known for? Bhutan. A capital with no traffic lights in the Himalayan kingdom. Where is Malé, and what is it best known for? Maldives. A dense island capital in the Indian Ocean.
+Q: In two to four sentences of your own, compare the challenges facing these three capitals.
+Model: Thimphu leads a stable kingdom that tries to protect its culture and environment. Malé faces rising seas that threaten the whole country. Kabul has suffered decades of war and now lives under Taliban rule with severe restrictions on women.

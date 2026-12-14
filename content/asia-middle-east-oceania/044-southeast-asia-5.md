@@ -1,6 +1,6 @@
 ---
 id: southeast-asia-5
-title: Kuala Lumpur, George Town and Malacca
+title: Malaysia's cities and Jakarta
 unit: southeast-asia
 visuals: cmap:Kuala Lumpur ; George Town ; Malacca ; Kota Kinabalu ; Jakarta | map:Indonesia ; Malaysia | links
 builds_on: southeast-asia-4
@@ -11,103 +11,53 @@ photo_from: international-cities/southeast-asia-5
 
 In this lesson: Kuala Lumpur, George Town, Malacca, Kota Kinabalu and Jakarta.
 
+The Strait of Malacca made the cities on its shores rich and fought over for centuries. This lesson follows them from a medieval sultanate to colonial ports to modern capitals, ending in Jakarta, the giant capital of Indonesia that is sinking.
+
 ## The basic idea
 
-Where is Kuala Lumpur, and what is it best known for? Malaysia. The Petronas Towers in a green capital.
+Malacca was a great trading sultanate in the 1400s, controlling the strait between the Indian Ocean and the South China Sea. The Portuguese captured it in 1511, the Dutch in 1641 and the British in the 1800s, and its old town reflects all of them. George Town, on the island of Penang, was founded by the British in 1786 as a trading port; its streets of shophouses, temples, mosques and churches, along with famous street food, make it a World Heritage site with Malacca.
 
-Where is George Town, and what is it best known for? Malaysia. Penang's street art and heritage shophouses.
-
-Where is Malacca, and what is it best known for? Malaysia. A Strait of Malacca trading port with Portuguese and Dutch history.
-
-Where is Kota Kinabalu, and what is it best known for? Malaysia. Gateway to Mount Kinabalu in Borneo.
-
-Where is Jakarta, and what is it best known for? Indonesia. A huge, sinking capital on Java.
+Kuala Lumpur, Malaysia's capital, began in the 1850s as a tin-mining settlement where two rivers meet; its name means muddy confluence. It is known for the Petronas Twin Towers, the tallest buildings in the world from 1998 to 2004.
 
 ## How it works
 
-Kuala Lumpur: Kuala Lumpur sits in a tropical climate, with a big skyline and as a national capital, at about 3.15°N, 101.7°E. Place it on the map before you recall the country.
+Kota Kinabalu, on the island of Borneo, is the capital of the Malaysian state of Sabah, gateway to Mount Kinabalu and to rainforest wildlife like orangutans. Malaysia is a federation split between the Malay Peninsula and northern Borneo, with Malay, Chinese and Indian communities.
 
-George Town: George Town sits on an island, on a coast and with a historic old town, at about 5.4°N, 100.3°E. Place it on the map before you recall the country.
-
-Malacca: Malacca sits on a coast and with a historic old town, at about 2.2°N, 102.25°E. Place it on the map before you recall the country.
-
-Kota Kinabalu: Kota Kinabalu sits on a coast, near mountains and in a tropical climate, at about 5.95°N, 116.05°E. Place it on the map before you recall the country.
-
-Jakarta: Jakarta sits on a coast, in a tropical climate and with a big skyline, at about 6.2°S, 106.8°E. Place it on the map before you recall the country.
+Jakarta, Indonesia's capital on Java, is one of the largest urban areas in the world, with over 30 million people in its metro area. Heavy pumping of groundwater has made parts of it sink by over 20 cm a year, and it floods often, which is why Indonesia is building a new capital, Nusantara, on Borneo.
 
 ## Watch out for
 
-Kuala Lumpur: Anchor Kuala Lumpur to Malaysia first, then to Petronas Towers.
-
-George Town: Anchor George Town to Malaysia first, then to what it is known for.
-
-Malacca: Anchor Malacca to Malaysia first, then to A Famosa.
-
-Kota Kinabalu: Anchor Kota Kinabalu to Malaysia first, then to what it is known for.
-
-Jakarta: Anchor Jakarta to Indonesia first, then to National Monument (Monas).
+Kuala Lumpur is Malaysia's capital, though the government administration moved to nearby Putrajaya. George Town is on Penang island. Jakarta was called Batavia under Dutch rule.
 
 ## Questions
 
 Type: recall
-Q: Where is Kuala Lumpur, and what is it best known for?
-A: Malaysia. The Petronas Towers in a green capital.
-Choices: Myanmar. A royal city with a palace and U Bein Bridge. ; Laos. A Buddhist town of monks collecting alms.
-Why: Kuala Lumpur sits in a tropical climate, with a big skyline and as a national capital, at about 3.15°N, 101.7°E. Place it on the map before you recall the country. Anchor Kuala Lumpur to Malaysia first, then to Petronas Towers.
-
-Type: recall
-Q: Where is George Town, and what is it best known for?
-A: Malaysia. Penang's street art and heritage shophouses.
-Choices: Philippines. The oldest Spanish city in the Philippines. ; Thailand. Old city temples and northern hills.
-Why: George Town sits on an island, on a coast and with a historic old town, at about 5.4°N, 100.3°E. Place it on the map before you recall the country. Anchor George Town to Malaysia first, then to what it is known for.
-
-Type: recall
-Q: Where is Malacca, and what is it best known for?
-A: Malaysia. A Strait of Malacca trading port with Portuguese and Dutch history.
-Choices: Malaysia. Gateway to Mount Kinabalu in Borneo. ; Myanmar. The Shwedagon Pagoda glowing in gold.
-Why: Malacca sits on a coast and with a historic old town, at about 2.2°N, 102.25°E. Place it on the map before you recall the country. Anchor Malacca to Malaysia first, then to A Famosa.
-
-Type: recall
-Q: Where is Kota Kinabalu, and what is it best known for?
-A: Malaysia. Gateway to Mount Kinabalu in Borneo.
-Choices: Philippines. Historic Intramuros and a dense bay metro. ; Vietnam. An Old Quarter and French-colonial boulevards.
-Why: Kota Kinabalu sits on a coast, near mountains and in a tropical climate, at about 5.95°N, 116.05°E. Place it on the map before you recall the country. Anchor Kota Kinabalu to Malaysia first, then to what it is known for.
-
-Type: recall
-Q: Where is Jakarta, and what is it best known for?
-A: Indonesia. A huge, sinking capital on Java.
-Choices: Indonesia. The capital of Bali, with temples and rice terraces. ; Philippines. The oldest Spanish city in the Philippines.
-Why: Jakarta sits on a coast, in a tropical climate and with a big skyline, at about 6.2°S, 106.8°E. Place it on the map before you recall the country. Anchor Jakarta to Indonesia first, then to National Monument (Monas).
+Q: Why was Malacca captured by the Portuguese, Dutch and British in turn?
+A: It controlled the Strait of Malacca, the key trade route between the Indian Ocean and the South China Sea.
+Why: Whoever held it controlled much of Asian sea trade.
 
 Type: short
-Q: Which city is known for this: the Petronas Towers in a green capital?
-A: Kuala Lumpur, Malaysia.
-Also: Kuala Lumpur
-Choices: Cebu City, Philippines. ; Singapore, Singapore.
-Why: Kuala Lumpur sits in a tropical climate, with a big skyline and as a national capital, at about 3.15°N, 101.7°E. Place it on the map before you recall the country. Anchor Kuala Lumpur to Malaysia first, then to Petronas Towers.
+Q: What does Kuala Lumpur's name mean?
+A: Muddy confluence.
+Also: muddy river mouth ; muddy confluence
+Why: It began as a tin-mining settlement where two rivers meet.
 
 Type: short
-Q: Which city is known for this: penang's street art and heritage shophouses?
-A: George Town, Malaysia.
-Also: George Town
-Choices: Medan, Indonesia. ; Yangon, Myanmar.
-Why: George Town sits on an island, on a coast and with a historic old town, at about 5.4°N, 100.3°E. Place it on the map before you recall the country. Anchor George Town to Malaysia first, then to what it is known for.
+Q: Which towers in Kuala Lumpur were the tallest buildings in the world from 1998 to 2004?
+A: The Petronas Twin Towers.
+Also: Petronas Towers
+Why: Taipei 101 then overtook them.
 
 Type: short
-Q: Which city is known for this: gateway to Mount Kinabalu in Borneo?
-A: Kota Kinabalu, Malaysia.
-Also: Kota Kinabalu
-Choices: Phuket, Thailand. ; Mandalay, Myanmar.
-Why: Kota Kinabalu sits on a coast, near mountains and in a tropical climate, at about 5.95°N, 116.05°E. Place it on the map before you recall the country. Anchor Kota Kinabalu to Malaysia first, then to what it is known for.
+Q: What was Jakarta called under Dutch rule?
+A: Batavia.
+Why: It was the centre of the Dutch East Indies.
+
+Type: short
+Q: On which island is Kota Kinabalu, capital of Sabah?
+A: Borneo.
+Why: Malaysia includes part of northern Borneo.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Kuala Lumpur, George Town, Malacca, Kota Kinabalu).
-Model: Where is Kuala Lumpur, and what is it best known for? Malaysia. The Petronas Towers in a green capital. Where is George Town, and what is it best known for? Malaysia. Penang's street art and heritage shophouses. Where is Malacca, and what is it best known for? Malaysia. A Strait of Malacca trading port with Portuguese and Dutch history.
-
-Type: explain
-Q: Compare Kuala Lumpur and George Town. What is each one, and what is the key difference between them?
-Model: Where is Kuala Lumpur, and what is it best known for? Malaysia. The Petronas Towers in a green capital. Where is George Town, and what is it best known for? Malaysia. Penang's street art and heritage shophouses.
-
-Type: explain
-Q: Compare Malacca and Kota Kinabalu. What is each one, and what is the key difference between them?
-Model: Where is Malacca, and what is it best known for? Malaysia. A Strait of Malacca trading port with Portuguese and Dutch history. Where is Kota Kinabalu, and what is it best known for? Malaysia. Gateway to Mount Kinabalu in Borneo.
+Q: In two to four sentences of your own, explain how the Strait of Malacca shaped the cities in this lesson.
+Model: The strait is the main sea route between the Indian Ocean and East Asia. Malacca grew rich controlling it and was seized by the Portuguese, Dutch and British, who also founded ports like George Town. Their mixed histories still show in the cities' architecture and peoples.

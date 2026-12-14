@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Snake bite, Tick and Bear safety
 unit: extra-depth-ii
-visuals: cmap:Snake bite ; Tick ; Bear safety ; Navigation ; Declination ; Signal ; Stay put ; Lightning | links
+visuals: photo:Navigation | links
 builds_on: extra-depth-ii-3
 ---
 

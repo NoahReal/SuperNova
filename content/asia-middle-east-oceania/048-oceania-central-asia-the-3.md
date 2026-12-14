@@ -1,6 +1,6 @@
 ---
 id: oceania-central-asia-the-3
-title: Cairns, Alice Springs and Auckland
+title: Outback, reef and the cities of New Zealand
 unit: oceania-central-asia-the
 visuals: cmap:Cairns ; Alice Springs ; Auckland ; Wellington | map:New Zealand ; Australia | links
 builds_on: oceania-central-asia-the-2
@@ -11,98 +11,54 @@ photo_from: international-cities/oceania-central-asia-the-3
 
 In this lesson: Cairns, Alice Springs, Auckland and Wellington.
 
+From the Great Barrier Reef to the red centre of Australia and across the Tasman Sea to New Zealand, these four cities show how differently people live in Oceania: by the reef, in the desert, in a harbour megacity and in a windy capital on a fault line.
+
 ## The basic idea
 
-Where is Cairns, and what is it best known for? Australia. The base for the Great Barrier Reef.
+Cairns, in tropical north Queensland, is the main gateway to the Great Barrier Reef and the Daintree Rainforest, one of the oldest rainforests on earth. Tourism drives the city, which ties its economy to the health of the reef.
 
-Where is Alice Springs, and what is it best known for? Australia. The outback town near Uluru.
-
-Where is Auckland, and what is it best known for? New Zealand. The City of Sails, built across volcanic cones.
-
-Where is Wellington, and what is it best known for? New Zealand. Windy waterfront capital with a cable car.
+Alice Springs sits almost in the middle of the Australian continent, the main town of the Outback, about 1,500 km from the nearest big city. It began as a station on the Overland Telegraph Line in the 1870s and is the base for visiting Uluru and the surrounding Aboriginal lands; Aboriginal Australians make up a large share of its population.
 
 ## How it works
 
-Cairns: Cairns sits on a coast and in a tropical climate, at about 16.9°S, 145.75°E. Place it on the map before you recall the country.
+Across the Tasman Sea, Auckland is New Zealand's largest city, home to about a third of the country's people, built on a narrow isthmus between two harbours and on top of a field of around 50 small volcanoes. It has one of the largest Polynesian populations of any city in the world.
 
-Alice Springs: Alice Springs sits in or beside a desert, at about 23.7°S, 133.9°E. Place it on the map before you recall the country.
-
-Auckland: Auckland sits on a coast, on an island and as a major port, at about 36.85°S, 174.75°E. Place it on the map before you recall the country.
-
-Wellington: Wellington sits on a coast and as a national capital, at about 41.3°S, 174.8°E. Place it on the map before you recall the country.
+Wellington, at the southern tip of the North Island, has been the capital since 1865, chosen for its central position between the two main islands. It is famously windy, sitting in the gap of Cook Strait, and it lies on active fault lines, so its buildings are designed for earthquakes.
 
 ## Watch out for
 
-Cairns: Anchor Cairns to Australia first, then to what it is known for.
-
-Alice Springs: Anchor Alice Springs to Australia first, then to Uluru.
-
-Auckland: Not New Zealand's capital, which is Wellington.
-
-Wellington: Anchor Wellington to New Zealand first, then to Te Papa.
+Wellington, not Auckland, is New Zealand's capital. Alice Springs is in the Northern Territory. Cairns is in Queensland, far north of Brisbane.
 
 ## Questions
 
-Type: recall
-Q: Where is Cairns, and what is it best known for?
-A: Australia. The base for the Great Barrier Reef.
-Choices: Papua New Guinea. The capital of a very linguistically diverse country. ; Kazakhstan. A former capital below the snow-capped Tian Shan mountains.
-Why: Cairns sits on a coast and in a tropical climate, at about 16.9°S, 145.75°E. Place it on the map before you recall the country. Anchor Cairns to Australia first, then to what it is known for.
-
 Type: short
-Q: Where is Alice Springs, and what is it best known for?
-A: Australia. The outback town near Uluru.
-Choices: Almaty, Kazakhstan. ; Samarkand, Uzbekistan.
-Why: Alice Springs sits in or beside a desert, at about 23.7°S, 133.9°E. Place it on the map before you recall the country. Anchor Alice Springs to Australia first, then to Uluru.
-
-Type: recall
-Q: Where is Auckland, and what is it best known for?
-A: New Zealand. The City of Sails, built across volcanic cones.
-Choices: Australia. The Opera House and Harbour Bridge. ; Australia. A planned capital designed by Walter Burley Griffin.
-Why: Auckland sits on a coast, on an island and as a major port, at about 36.85°S, 174.75°E. Place it on the map before you recall the country. Not New Zealand's capital, which is Wellington.
-
-Type: recall
-Q: Where is Wellington, and what is it best known for?
-A: New Zealand. Windy waterfront capital with a cable car.
-Choices: New Zealand. The City of Sails, built across volcanic cones. ; Uzbekistan. A medieval trading city with minarets.
-Why: Wellington sits on a coast and as a national capital, at about 41.3°S, 174.8°E. Place it on the map before you recall the country. Anchor Wellington to New Zealand first, then to Te Papa.
-
-Type: short
-Q: Which city is known for this: the base for the Great Barrier Reef?
-A: Cairns, Australia.
-Also: Cairns
-Choices: Tbilisi, Georgia. ; Auckland, New Zealand.
-Why: Cairns sits on a coast and in a tropical climate, at about 16.9°S, 145.75°E. Place it on the map before you recall the country. Anchor Cairns to Australia first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: the outback town near Uluru?
-A: Alice Springs, Australia.
-Also: Alice Springs
-Choices: Port Moresby, Papua New Guinea. ; Nouméa, New Caledonia.
-Why: Alice Springs sits in or beside a desert, at about 23.7°S, 133.9°E. Place it on the map before you recall the country. Anchor Alice Springs to Australia first, then to Uluru.
-
-Type: short
-Q: Which city is known for this: the City of Sails, built across volcanic cones?
-A: Auckland, New Zealand.
-Also: Auckland
-Choices: Yerevan, Armenia. ; Ashgabat, Turkmenistan.
-Why: Auckland sits on a coast, on an island and as a major port, at about 36.85°S, 174.75°E. Place it on the map before you recall the country. Not New Zealand's capital, which is Wellington.
-
-Type: short
-Q: Which city is known for this: windy waterfront capital with a cable car?
-A: Wellington, New Zealand.
+Q: Which is New Zealand's capital, and why was it chosen?
+A: Wellington, chosen in 1865 for its central position between the North and South Islands.
 Also: Wellington
-Choices: Hobart, Australia. ; Russia. The Trans-Siberian railway's Pacific terminus.
-Why: Wellington sits on a coast and as a national capital, at about 41.3°S, 174.8°E. Place it on the map before you recall the country. Anchor Wellington to New Zealand first, then to Te Papa.
+Why: Auckland is larger but less central.
+
+Type: recall
+Q: Why is Alice Springs so isolated?
+A: It sits in the middle of the Australian continent, in the Outback, about 1,500 km from the nearest big city.
+Why: It began as a telegraph station in the 1870s.
+
+Type: short
+Q: About what share of New Zealanders live in Auckland?
+A: About a third.
+Also: a third ; one third
+Why: It is the country's economic centre.
+
+Type: short
+Q: Which city is the main gateway to the Great Barrier Reef?
+A: Cairns.
+Why: Its economy depends on reef tourism.
+
+Type: short
+Q: What is Auckland built on top of?
+A: A field of around 50 small volcanoes.
+Also: volcanoes ; a volcanic field
+Why: Its hills are old volcanic cones.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cairns, Alice Springs, Auckland, Wellington).
-Model: Where is Cairns, and what is it best known for? Australia. The base for the Great Barrier Reef. Where is Alice Springs, and what is it best known for? Australia. The outback town near Uluru. Where is Auckland, and what is it best known for? New Zealand. The City of Sails, built across volcanic cones.
-
-Type: explain
-Q: Compare Cairns and Alice Springs. What is each one, and what is the key difference between them?
-Model: Where is Cairns, and what is it best known for? Australia. The base for the Great Barrier Reef. Where is Alice Springs, and what is it best known for? Australia. The outback town near Uluru.
-
-Type: explain
-Q: Compare Auckland and Wellington. What is each one, and what is the key difference between them?
-Model: Where is Auckland, and what is it best known for? New Zealand. The City of Sails, built across volcanic cones. Where is Wellington, and what is it best known for? New Zealand. Windy waterfront capital with a cable car.
+Q: In two to four sentences of your own, explain how nature shapes life in these four cities.
+Model: Cairns depends on the Great Barrier Reef and rainforest for tourism. Alice Springs is shaped by the isolation and dryness of the Outback. Auckland sits on volcanoes and Wellington on fault lines, so both must plan for natural hazards.

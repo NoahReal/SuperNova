@@ -1,6 +1,6 @@
 ---
 id: east-asia-4
-title: Seoul, Busan and Incheon
+title: The cities of South Korea
 unit: east-asia
 visuals: cmap:Seoul ; Busan ; Incheon ; Jeju City | map:South Korea | links
 builds_on: east-asia-3
@@ -11,98 +11,53 @@ photo_from: international-cities/east-asia-4
 
 In this lesson: Seoul, Busan, Incheon and Jeju City.
 
+South Korea went from one of the poorest countries in the world after the Korean War to one of the richest in a single lifetime, a change often called the Miracle on the Han River. Its cities show how it was done and what it cost.
+
 ## The basic idea
 
-Where is Seoul, and what is it best known for? South Korea. Palaces beside skyscrapers on the Han River, plus K-pop culture.
+Seoul, on the Han River, has been Korea's capital for over 600 years, since 1394. Almost half of South Korea's 51 million people live in its metro area, home of giants like Samsung, Hyundai and LG and the centre of K-pop and Korean film and television that have spread worldwide. It lies only about 50 km from the North Korean border.
 
-Where is Busan, and what is it best known for? South Korea. A port city with beaches and a fish market.
-
-Where is Incheon, and what is it best known for? South Korea. Seoul's main airport and port.
-
-Where is Jeju City, and what is it best known for? South Korea. Volcanic island known as Korea's Hawaii.
+Busan, on the south-east coast, is the second city and the country's largest port, among the busiest container ports in the world. During the Korean War, from 1950 to 1953, it was one of the only parts of the South never captured by the North and briefly served as the temporary capital.
 
 ## How it works
 
-Seoul: Seoul sits on a river, with a big skyline, near mountains and as a national capital, at about 37.55°N, 127°E. Place it on the map before you recall the country.
+Incheon, west of Seoul, is the site of the main international airport and a major port. In 1950 a surprise landing there by UN forces under General MacArthur turned the tide of the Korean War. Jeju City is the capital of Jeju Island, a volcanic island off the south coast with Korea's highest mountain, Hallasan, and a popular holiday destination.
 
-Busan: Busan sits on a coast and as a major port, at about 35.15°N, 129.05°E. Place it on the map before you recall the country.
-
-Incheon: Incheon sits on a coast and as a major port, at about 37.45°N, 126.7°E. Place it on the map before you recall the country.
-
-Jeju City: Jeju City sits on an island, on a coast and in a tropical climate, at about 33.5°N, 126.5°E. Place it on the map before you recall the country.
+How did growth happen? From the 1960s the government directed money to export industries like steel, ships, cars and electronics, built by huge family-run conglomerates called chaebol, and invested heavily in education. The costs include long working hours, intense competition and now one of the lowest birth rates in the world.
 
 ## Watch out for
 
-Seoul: Anchor Seoul to South Korea first, then to Gyeongbokgung Palace.
-
-Busan: Anchor Busan to South Korea first, then to what it is known for.
-
-Incheon: Anchor Incheon to South Korea first, then to what it is known for.
-
-Jeju City: Anchor Jeju City to South Korea first, then to what it is known for.
+Seoul's metro holds about half the population. The Korean War ended in an armistice in 1953, not a peace treaty. Chaebol are family-controlled business groups like Samsung and Hyundai.
 
 ## Questions
 
 Type: recall
-Q: Where is Seoul, and what is it best known for?
-A: South Korea. Palaces beside skyscrapers on the Han River, plus K-pop culture.
-Choices: China. A former capital with a Ming wall. ; Japan. A major port, Japan's second largest city by population.
-Why: Seoul sits on a river, with a big skyline, near mountains and as a national capital, at about 37.55°N, 127°E. Place it on the map before you recall the country. Anchor Seoul to South Korea first, then to Gyeongbokgung Palace.
+Q: How did South Korea grow so fast from the 1960s?
+A: The government steered money into export industries like steel, ships, cars and electronics, built by large family-run chaebol, and invested heavily in education.
+Why: It is called the Miracle on the Han River.
+
+Type: short
+Q: Which landing in 1950 turned the tide of the Korean War?
+A: The Incheon landing by UN forces under General MacArthur.
+Also: Incheon ; the Incheon landing
+Why: It cut off North Korean forces in the south.
+
+Type: short
+Q: Which city was one of the only parts of South Korea never captured in the Korean War?
+A: Busan.
+Why: It briefly served as the temporary capital.
+
+Type: short
+Q: About what share of South Koreans live in the Seoul metro area?
+A: About half.
+Also: half ; almost half
+Why: It dominates the country's economy and culture.
 
 Type: recall
-Q: Where is Busan, and what is it best known for?
-A: South Korea. A port city with beaches and a fish market.
-Choices: China. The Bund and Pudong skyline on the Huangpu River. ; Japan. A major port, Japan's second largest city by population.
-Why: Busan sits on a coast and as a major port, at about 35.15°N, 129.05°E. Place it on the map before you recall the country. Anchor Busan to South Korea first, then to what it is known for.
-
-Type: recall
-Q: Where is Incheon, and what is it best known for?
-A: South Korea. Seoul's main airport and port.
-Choices: China. The Bund and Pudong skyline on the Huangpu River. ; Taiwan. Taipei 101, night markets and hot springs.
-Why: Incheon sits on a coast and as a major port, at about 37.45°N, 126.7°E. Place it on the map before you recall the country. Anchor Incheon to South Korea first, then to what it is known for.
-
-Type: recall
-Q: Where is Jeju City, and what is it best known for?
-A: South Korea. Volcanic island known as Korea's Hawaii.
-Choices: Japan. Thousands of temples and shrines, and the former imperial capital. ; Japan. Free-roaming deer and a giant Buddha statue.
-Why: Jeju City sits on an island, on a coast and in a tropical climate, at about 33.5°N, 126.5°E. Place it on the map before you recall the country. Anchor Jeju City to South Korea first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: palaces beside skyscrapers on the Han River, plus K-pop culture?
-A: Seoul, South Korea.
-Also: Seoul
-Choices: Busan, South Korea. ; Guilin, China.
-Why: Seoul sits on a river, with a big skyline, near mountains and as a national capital, at about 37.55°N, 127°E. Place it on the map before you recall the country. Anchor Seoul to South Korea first, then to Gyeongbokgung Palace.
-
-Type: short
-Q: Which city is known for this: a port city with beaches and a fish market?
-A: Busan, South Korea.
-Also: Busan
-Choices: Macau, China. ; Jeju City, South Korea.
-Why: Busan sits on a coast and as a major port, at about 35.15°N, 129.05°E. Place it on the map before you recall the country. Anchor Busan to South Korea first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: seoul's main airport and port?
-A: Incheon, South Korea.
-Also: Incheon
-Choices: Guilin, China. ; Jeju City, South Korea.
-Why: Incheon sits on a coast and as a major port, at about 37.45°N, 126.7°E. Place it on the map before you recall the country. Anchor Incheon to South Korea first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: volcanic island known as Korea's Hawaii?
-A: Jeju City, South Korea.
-Also: Jeju City
-Choices: Daegu, South Korea. ; Xi'an, China.
-Why: Jeju City sits on an island, on a coast and in a tropical climate, at about 33.5°N, 126.5°E. Place it on the map before you recall the country. Anchor Jeju City to South Korea first, then to what it is known for.
+Q: Name one cost of South Korea's rapid growth.
+A: Long working hours, intense competition in education and work, and one of the lowest birth rates in the world.
+Why: The low birth rate threatens its future population.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Seoul, Busan, Incheon, Jeju City).
-Model: Where is Seoul, and what is it best known for? South Korea. Palaces beside skyscrapers on the Han River, plus K-pop culture. Where is Busan, and what is it best known for? South Korea. A port city with beaches and a fish market. Where is Incheon, and what is it best known for? South Korea. Seoul's main airport and port.
-
-Type: explain
-Q: Compare Seoul and Busan. What is each one, and what is the key difference between them?
-Model: Where is Seoul, and what is it best known for? South Korea. Palaces beside skyscrapers on the Han River, plus K-pop culture. Where is Busan, and what is it best known for? South Korea. A port city with beaches and a fish market.
-
-Type: explain
-Q: Compare Incheon and Jeju City. What is each one, and what is the key difference between them?
-Model: Where is Incheon, and what is it best known for? South Korea. Seoul's main airport and port. Where is Jeju City, and what is it best known for? South Korea. Volcanic island known as Korea's Hawaii.
+Q: In two to four sentences of your own, explain how South Korea's cities reflect its rise.
+Model: Seoul grew into a giant metropolis that holds half the population, big companies and a world-famous pop culture. Busan and Incheon became major ports and transport hubs for exports. Together they show how a war-shattered country became an industrial and cultural power.

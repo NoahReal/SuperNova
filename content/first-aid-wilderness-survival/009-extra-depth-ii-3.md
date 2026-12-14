@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: AED, Recovery position and Fracture
 unit: extra-depth-ii
-visuals: cmap:AED ; Recovery position ; Fracture ; Sprain RICE ; Shock ; Stroke FAST ; Heart attack ; Anaphylaxis | links
+visuals: photo:Myocardial infarction | links
 builds_on: extra-depth-ii-2
 ---
 

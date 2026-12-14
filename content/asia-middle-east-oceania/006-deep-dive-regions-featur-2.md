@@ -1,6 +1,6 @@
 ---
 id: deep-dive-regions-featur-2
-title: Sri Lanka, Uluru and Pacific islands
+title: Islands, sacred rock and the world's highest mountains
 unit: deep-dive-regions-featur
 visuals: photo:Uluru | map:Sri Lanka ; Australia ; Kiribati ; Vietnam ; Tuvalu ; Nepal ; India | links
 builds_on: deep-dive-regions-featur-1
@@ -10,82 +10,56 @@ builds_on: deep-dive-regions-featur-1
 
 In this lesson: Sri Lanka, Uluru, Pacific islands, Himalayan mountain peaks and Mekong delta.
 
+From the highest point on earth to low coral islands that may vanish under rising seas, this lesson shows the extremes of Asia and the Pacific, and the people whose lives depend on them.
+
 ## The basic idea
 
-What is Sri Lanka known for geographically? An island south of India known for tea and spices.
+The Himalayas hold all of the world's mountains over 8,000 metres, along with the nearby Karakoram. Mount Everest, at about 8,849 metres on the border of Nepal and China, is the highest; K2, on the Pakistan-China border, is the second highest and far more dangerous to climb. The range is still rising, because India keeps pushing north into Asia, a collision that began about 50 million years ago.
 
-What is Uluru? A giant sandstone monolith in central Australia sacred to the Anangu.
-
-Why are Pacific island nations at risk? Rising seas threaten low-lying atolls.
-
-Which mountain is the highest above sea level? Mount Everest, about 8,849 metres.
-
-Why is the Mekong delta important? It is a major rice-growing region in southern Vietnam.
+Sri Lanka, the teardrop island off India's southern tip, is mostly Buddhist and Sinhalese, with a large Tamil minority in the north and east; a civil war between the government and Tamil separatists lasted from 1983 to 2009. It is famous for tea, grown in its cool central hills since British times.
 
 ## How it works
 
-Sri Lanka: It lies on Indian Ocean shipping routes.
+Uluru, in the middle of Australia, is a huge sandstone monolith, sacred to the Anangu, its Aboriginal owners. Since 2019 climbing it has been banned out of respect for its cultural significance.
 
-Uluru: Climbing was banned in 2019.
+The Pacific islands, Melanesia, Micronesia and Polynesia, are scattered over a third of the earth's surface. Many are low coral atolls just a few metres above the sea. For countries like Tuvalu and Kiribati, rising seas threaten their very existence; Tuvalu has signed a treaty with Australia that lets some of its citizens migrate there.
 
-Pacific islands: Tuvalu and Kiribati are vulnerable.
-
-Himalayan mountain peaks: It sits on the Nepal-Tibet border.
-
-Mekong delta: Dams upstream reduce sediment.
+The Mekong Delta, in southern Vietnam, is one of the world's great rice bowls, producing about half of Vietnam's rice; it is sinking and being invaded by salt water as dams upstream trap sediment and seas rise.
 
 ## Watch out for
 
-Sri Lanka: It has faced ethnic conflict and debt crisis.
-
-Uluru: Tourism and heritage clash.
-
-Pacific islands: Relocation raises sovereignty questions.
-
-Himalayan mountain peaks: Overcrowding causes deaths.
-
-Mekong delta: Sea level rise threatens it.
+K2 is second highest but considered harder than Everest. Uluru was long called Ayers Rock. The Mekong Delta is in Vietnam, though the river starts in Tibet.
 
 ## Questions
 
 Type: recall
-Q: What is Sri Lanka known for geographically?
-A: An island south of India known for tea and spices.
-Choices: It's the shortest sea route between the Indian and Pacific Oceans. ; It is a major rice-growing region in southern Vietnam.
-Why: It lies on Indian Ocean shipping routes. It has faced ethnic conflict and debt crisis.
+Q: Why are the Himalayas still getting higher?
+A: The Indian plate is still pushing north into the Eurasian plate, crumpling and lifting the land.
+Why: The collision began about 50 million years ago.
 
 Type: recall
-Q: What is Uluru?
-A: A giant sandstone monolith in central Australia sacred to the Anangu.
-Choices: Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman. ; It averages over 4,500 metres, the highest large plateau.
-Why: Climbing was banned in 2019. Tourism and heritage clash.
+Q: Why do low Pacific nations like Tuvalu and Kiribati fear rising seas more than most countries?
+A: Many of their islands are coral atolls only a few metres above sea level, so rising seas could flood or make them uninhabitable.
+Why: Tuvalu has a migration treaty with Australia.
 
 Type: short
-Q: Why are Pacific island nations at risk?
-A: Rising seas threaten low-lying atolls.
-Choices: Mount Everest, about 8,849 metres. ; Across southern Mongolia and northern China.
-Why: Tuvalu and Kiribati are vulnerable. Relocation raises sovereignty questions.
+Q: Why was climbing Uluru banned in 2019?
+A: Out of respect for its sacred meaning to the Anangu, its Aboriginal owners.
+Also: it is sacred ; respect for the Anangu
+Why: It was long called Ayers Rock.
 
 Type: short
-Q: Which mountain is the highest above sea level?
-A: Mount Everest, about 8,849 metres.
-Choices: Rising seas threaten low-lying atolls. ; Across southern Mongolia and northern China.
-Why: It sits on the Nepal-Tibet border. Overcrowding causes deaths.
+Q: Which civil war ended in Sri Lanka in 2009?
+A: The war between the government and Tamil separatists.
+Also: the Tamil war ; civil war with Tamil separatists
+Why: It began in 1983.
 
-Type: recall
-Q: Why is the Mekong delta important?
-A: It is a major rice-growing region in southern Vietnam.
-Choices: Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE and Oman. ; India, Pakistan and China each control parts and claim all.
-Why: Dams upstream reduce sediment. Sea level rise threatens it.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Sri Lanka, Uluru, Pacific islands, Himalayan mountain peaks).
-Model: What is Sri Lanka known for geographically? An island south of India known for tea and spices. What is Uluru? A giant sandstone monolith in central Australia sacred to the Anangu. Why are Pacific island nations at risk? Rising seas threaten low-lying atolls.
+Type: short
+Q: Why is the Mekong Delta losing land and facing salt water?
+A: Dams upstream trap the sediment that built it, it is sinking, and sea levels are rising.
+Also: dams and rising seas
+Why: It grows about half of Vietnam's rice.
 
 Type: explain
-Q: Compare Sri Lanka and Uluru. What is each one, and what is the key difference between them?
-Model: What is Sri Lanka known for geographically? An island south of India known for tea and spices. What is Uluru? A giant sandstone monolith in central Australia sacred to the Anangu.
-
-Type: explain
-Q: Compare Pacific islands and Himalayan mountain peaks. What is each one, and what is the key difference between them?
-Model: Why are Pacific island nations at risk? Rising seas threaten low-lying atolls. Which mountain is the highest above sea level? Mount Everest, about 8,849 metres.
+Q: In two to four sentences of your own, explain how forces far away can threaten places like the Mekong Delta and Tuvalu.
+Model: The Mekong Delta depends on sediment carried from far upstream, which dams in other countries now trap. Tuvalu's islands are threatened by sea-level rise caused by global warming from emissions elsewhere. Neither place can solve the problem alone.

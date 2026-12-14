@@ -1,6 +1,6 @@
 ---
 id: oceania-central-asia-the-6
-title: Tashkent, Samarkand and Bukhara
+title: The Silk Road cities of Central Asia
 unit: oceania-central-asia-the
 visuals: cmap:Tashkent ; Samarkand ; Bukhara ; Almaty | map:Uzbekistan ; Kazakhstan | links
 builds_on: oceania-central-asia-the-5
@@ -11,98 +11,52 @@ photo_from: international-cities/oceania-central-asia-the-6
 
 In this lesson: Tashkent, Samarkand, Bukhara and Almaty.
 
+Central Asia was the crossroads of the Silk Road, and its cities were among the richest and most learned in the world. After centuries of decline and Soviet rule, they are rising again as China, Russia and the West compete for influence and resources.
+
 ## The basic idea
 
-Where is Tashkent, and what is it best known for? Uzbekistan. The Silk Road capital rebuilt after a 1966 earthquake.
-
-Where is Samarkand, and what is it best known for? Uzbekistan. Registan Square's blue domes, a Silk Road jewel.
-
-Where is Bukhara, and what is it best known for? Uzbekistan. A medieval trading city with minarets.
-
-Where is Almaty, and what is it best known for? Kazakhstan. A former capital below the snow-capped Tian Shan mountains.
+Samarkand, in Uzbekistan, is one of the oldest cities in Central Asia, conquered by Alexander the Great in 329 BC. In the late 1300s Timur, also known as Tamerlane, made it the capital of his empire and filled it with blue-tiled mosques and madrasas; its Registan square is one of the great sights of the Islamic world. Bukhara, nearby, was a holy city of Islam and a great centre of learning; the scholar Ibn Sina, known in Europe as Avicenna, whose medical textbook was used for centuries, came from there.
 
 ## How it works
 
-Tashkent: Tashkent sits on open plains and as a national capital, at about 41.3°N, 69.25°E. Place it on the map before you recall the country.
+The modern capitals grew under Russian and Soviet rule. Tashkent, Uzbekistan's capital and the largest city in Central Asia, was largely rebuilt in Soviet style after a 1966 earthquake. Almaty, at the foot of the Tian Shan mountains, was Kazakhstan's capital until 1997 and remains its biggest city and business centre.
 
-Samarkand: Samarkand sits with a historic old town and in or beside a desert, at about 39.65°N, 66.95°E. Place it on the map before you recall the country.
-
-Bukhara: Bukhara sits with a historic old town and in or beside a desert, at about 39.75°N, 64.4°E. Place it on the map before you recall the country.
-
-Almaty: Almaty sits near mountains, at about 43.25°N, 76.95°E. Place it on the map before you recall the country.
+Central Asia's five countries, Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan, became independent in 1991 when the Soviet Union broke up. Kazakhstan is the largest landlocked country in the world and rich in oil, gas and uranium. China's Belt and Road Initiative has revived the old idea of the Silk Road, with railways and pipelines crossing the region.
 
 ## Watch out for
 
-Tashkent: Anchor Tashkent to Uzbekistan first, then to Hast Imam Complex.
-
-Samarkand: Anchor Samarkand to Uzbekistan first, then to Registan.
-
-Bukhara: Anchor Bukhara to Uzbekistan first, then to Kalyan Minaret.
-
-Almaty: Anchor Almaty to Kazakhstan first, then to what it is known for.
+Almaty is no longer Kazakhstan's capital; Astana is. Samarkand and Bukhara are in Uzbekistan. Timur and Tamerlane are the same ruler.
 
 ## Questions
 
-Type: recall
-Q: Where is Tashkent, and what is it best known for?
-A: Uzbekistan. The Silk Road capital rebuilt after a 1966 earthquake.
-Choices: Russia. Siberia's largest city on the Ob River. ; Kazakhstan. A futuristic capital built on the steppe.
-Why: Tashkent sits on open plains and as a national capital, at about 41.3°N, 69.25°E. Place it on the map before you recall the country. Anchor Tashkent to Uzbekistan first, then to Hast Imam Complex.
-
-Type: recall
-Q: Where is Samarkand, and what is it best known for?
-A: Uzbekistan. Registan Square's blue domes, a Silk Road jewel.
-Choices: New Zealand. Windy waterfront capital with a cable car. ; Australia. The base for the Great Barrier Reef.
-Why: Samarkand sits with a historic old town and in or beside a desert, at about 39.65°N, 66.95°E. Place it on the map before you recall the country. Anchor Samarkand to Uzbekistan first, then to Registan.
-
-Type: recall
-Q: Where is Bukhara, and what is it best known for?
-A: Uzbekistan. A medieval trading city with minarets.
-Choices: Australia. Laneway cafés, trams and sport culture. ; Australia. Festivals and the Barossa wine region.
-Why: Bukhara sits with a historic old town and in or beside a desert, at about 39.75°N, 64.4°E. Place it on the map before you recall the country. Anchor Bukhara to Uzbekistan first, then to Kalyan Minaret.
-
-Type: recall
-Q: Where is Almaty, and what is it best known for?
-A: Kazakhstan. A former capital below the snow-capped Tian Shan mountains.
-Choices: Uzbekistan. A medieval trading city with minarets. ; Russia. Siberia's largest city on the Ob River.
-Why: Almaty sits near mountains, at about 43.25°N, 76.95°E. Place it on the map before you recall the country. Anchor Almaty to Kazakhstan first, then to what it is known for.
+Type: short
+Q: Which ruler made Samarkand the capital of his empire in the late 1300s?
+A: Timur, also called Tamerlane.
+Also: Timur ; Tamerlane
+Why: He filled it with blue-tiled mosques and madrasas.
 
 Type: short
-Q: Which city is known for this: the Silk Road capital rebuilt after a 1966 earthquake?
-A: Tashkent, Uzbekistan.
-Also: Tashkent
-Choices: Alice Springs, Australia. ; Yerevan, Armenia.
-Why: Tashkent sits on open plains and as a national capital, at about 41.3°N, 69.25°E. Place it on the map before you recall the country. Anchor Tashkent to Uzbekistan first, then to Hast Imam Complex.
+Q: Which famous scholar of medicine, known in Europe as Avicenna, came from Bukhara?
+A: Ibn Sina.
+Also: Avicenna ; Ibn Sina
+Why: His medical textbook was used for centuries.
 
 Type: short
-Q: Which city is known for this: registan Square's blue domes, a Silk Road jewel?
-A: Samarkand, Uzbekistan.
-Also: Samarkand
-Choices: Australia. The outback town near Uluru. ; Russia. The Trans-Siberian railway's Pacific terminus.
-Why: Samarkand sits with a historic old town and in or beside a desert, at about 39.65°N, 66.95°E. Place it on the map before you recall the country. Anchor Samarkand to Uzbekistan first, then to Registan.
+Q: Which is the largest landlocked country in the world?
+A: Kazakhstan.
+Why: It is rich in oil, gas and uranium.
+
+Type: recall
+Q: Why were Central Asia's cities so rich in the Middle Ages?
+A: They sat at the crossroads of the Silk Road, trading goods between China, India, Persia and Europe, and became centres of learning.
+Why: Samarkand and Bukhara flourished as a result.
 
 Type: short
-Q: Which city is known for this: a medieval trading city with minarets?
-A: Bukhara, Uzbekistan.
-Also: Bukhara
-Choices: Hobart, Australia. ; Darwin, Australia.
-Why: Bukhara sits with a historic old town and in or beside a desert, at about 39.75°N, 64.4°E. Place it on the map before you recall the country. Anchor Bukhara to Uzbekistan first, then to Kalyan Minaret.
-
-Type: short
-Q: Which city is known for this: a former capital below the snow-capped Tian Shan mountains?
-A: Almaty, Kazakhstan.
-Also: Almaty
-Choices: Ashgabat, Turkmenistan. ; Cairns, Australia.
-Why: Almaty sits near mountains, at about 43.25°N, 76.95°E. Place it on the map before you recall the country. Anchor Almaty to Kazakhstan first, then to what it is known for.
+Q: What happened to Tashkent in 1966 that led to its Soviet-style rebuilding?
+A: An earthquake destroyed much of the city.
+Also: an earthquake
+Why: It is now the largest city in Central Asia.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Tashkent, Samarkand, Bukhara, Almaty).
-Model: Where is Tashkent, and what is it best known for? Uzbekistan. The Silk Road capital rebuilt after a 1966 earthquake. Where is Samarkand, and what is it best known for? Uzbekistan. Registan Square's blue domes, a Silk Road jewel. Where is Bukhara, and what is it best known for? Uzbekistan. A medieval trading city with minarets.
-
-Type: explain
-Q: Compare Tashkent and Samarkand. What is each one, and what is the key difference between them?
-Model: Where is Tashkent, and what is it best known for? Uzbekistan. The Silk Road capital rebuilt after a 1966 earthquake. Where is Samarkand, and what is it best known for? Uzbekistan. Registan Square's blue domes, a Silk Road jewel.
-
-Type: explain
-Q: Compare Bukhara and Almaty. What is each one, and what is the key difference between them?
-Model: Where is Bukhara, and what is it best known for? Uzbekistan. A medieval trading city with minarets. Where is Almaty, and what is it best known for? Kazakhstan. A former capital below the snow-capped Tian Shan mountains.
+Q: In two to four sentences of your own, explain how Central Asia has gone from Silk Road crossroads to modern crossroads.
+Model: In the Middle Ages, cities like Samarkand and Bukhara grew rich from Silk Road trade and learning. After centuries of decline and Soviet rule, the region became independent in 1991. Today China, Russia and the West compete there again for oil, gas and transport routes.

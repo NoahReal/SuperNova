@@ -1,6 +1,6 @@
 ---
 id: asia-the-pacific-1
-title: Mekong River, Ganges plain and Monsoon
+title: Monsoon Asia: water from the roof of the world
 unit: asia-the-pacific
 visuals: photo:Mekong | map:South Korea ; Japan ; China | links
 ---
@@ -9,108 +9,54 @@ visuals: photo:Mekong | map:South Korea ; Japan ; China | links
 
 In this lesson: Mekong River, Ganges plain, Monsoon, Himalaya-Tibet water, Japan's geography, Korean peninsula and China regions.
 
-Regions, economies, chokepoints and cultures of Asia and the Pacific.
+More than half of humanity lives in Asia, and most of them depend on two things: the monsoon rains and the rivers that flow from the Himalayas and Tibet. Understanding that water system explains where Asians live, what they eat and what their governments argue about.
 
 ## The basic idea
 
-Why is the Mekong important? It runs through six countries, feeding rice deltas and fisheries for about 60 million people.
+The monsoon is a seasonal reversal of winds. In summer, the land heats up faster than the ocean, drawing moist air in from the Indian Ocean and Pacific, which brings heavy rain to South and East Asia; in winter the winds reverse and blow dry air out. Farmers plant rice by the monsoon, and a late or weak one can cause drought and hunger.
 
-Why is the Indo-Gangetic plain so densely populated? Fertile alluvial soil and monsoon rain support intensive farming.
-
-What is the monsoon? A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
-
-Why is the Tibetan Plateau called the Third Pole? Its glaciers feed rivers like the Indus, Ganges, Yangtze and Mekong used by about a billion people.
-
-What constrains Japan's land use? About 70% is mountainous, so people crowd onto coastal plains.
-
-What divides North and South Korea? The Demilitarized Zone near the 38th parallel set by the 1953 armistice.
-
-Why is China's population concentrated in the east? Fertile plains and rivers in the east; deserts and plateaus dominate the west.
+The Himalayas and the Tibetan Plateau are called Asia's water tower. Their snow and glaciers feed the Indus, Ganges, Brahmaputra, Yangtze, Yellow River and Mekong, rivers that supply water to well over a billion people. The Ganges plain of northern India and Bangladesh is one of the most densely populated places on earth. The Mekong flows from Tibet through China, Myanmar, Laos, Thailand, Cambodia and Vietnam, feeding huge fisheries and rice fields, and dams upstream in China now worry the countries downstream.
 
 ## How it works
 
-Mekong River: Seasonal floods fertilize farmland.
+East Asia's geography shapes its countries. Japan is a chain of mountainous islands, about three quarters mountains, so its people crowd onto narrow coastal plains, especially the corridor from Tokyo to Osaka; it sits on four tectonic plates and suffers frequent earthquakes and tsunamis. The Korean Peninsula has been divided since 1945 along roughly the 38th parallel, between a communist North and a democratic, rich South.
 
-Ganges plain: Rivers supply water and silt.
-
-Monsoon: Land heats faster than ocean, drawing moist air.
-
-Himalaya-Tibet water: Meltwater supports dry-season flow.
-
-Japan's geography: Few flat areas for farming and cities.
-
-Korean peninsula: Cold War division.
-
-China regions: The Hu Line splits the country.
+China has two halves. The east, with its river plains and coasts, holds most of the people, the farmland and the great cities. The west, with Tibet, the deserts of Xinjiang and Inner Mongolia, is high or dry and thinly populated but rich in minerals and of strategic importance.
 
 ## Watch out for
 
-Mekong River: Upstream dams cut sediment and fish.
-
-Ganges plain: Flooding and pollution are constant risks.
-
-Monsoon: Delayed monsoons threaten harvests.
-
-Himalaya-Tibet water: Glacier retreat endangers supplies.
-
-Japan's geography: Earthquakes and tsunamis add risk.
-
-Korean peninsula: Seoul lies within artillery range.
-
-China regions: Water shortage in the north drove the South-North diversion.
+The monsoon is the seasonal wind and rain pattern, not just a storm. The Mekong rises in Tibet, in China, not in Southeast Asia. Korea's border is near, but not exactly on, the 38th parallel.
 
 ## Questions
 
 Type: recall
-Q: Why is the Mekong important?
-A: It runs through six countries, feeding rice deltas and fisheries for about 60 million people.
-Choices: China's main inland waterway and hydropower, with the Three Gorges Dam. ; Irrigation from the Indus basin supports most of its agriculture.
-Why: Seasonal floods fertilize farmland. Upstream dams cut sediment and fish.
+Q: What causes the summer monsoon in South and East Asia?
+A: In summer the land heats faster than the ocean, so warm moist air is drawn in from the sea and drops heavy rain over the land.
+Why: In winter the pattern reverses and the winds blow out to sea.
+
+Type: short
+Q: Why are the Himalayas and Tibet called Asia's water tower?
+A: Their snow and glaciers feed the great rivers, like the Ganges, Indus, Yangtze and Mekong, that supply well over a billion people.
+Also: they feed Asia's great rivers
+Why: Melting glaciers threaten that supply.
 
 Type: recall
-Q: Why is the Indo-Gangetic plain so densely populated?
-A: Fertile alluvial soil and monsoon rain support intensive farming.
-Choices: An archipelago of more than 7,000 islands in a typhoon belt. ; Two main islands on the Pacific Ring of Fire with mountains and volcanoes.
-Why: Rivers supply water and silt. Flooding and pollution are constant risks.
+Q: Why do countries along the lower Mekong worry about dams in China?
+A: The Mekong rises in China, so dams upstream can control and reduce the water and sediment reaching fisheries and rice farms in Laos, Thailand, Cambodia and Vietnam.
+Why: Millions depend on the river's annual flood.
 
-Type: recall
-Q: What is the monsoon?
-A: A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
-Choices: An archipelago of more than 7,000 islands in a typhoon belt. ; A federal union of 28 states and 8 union territories.
-Why: Land heats faster than ocean, drawing moist air. Delayed monsoons threaten harvests.
+Type: short
+Q: Why do most Japanese live on narrow coastal plains?
+A: About three quarters of Japan is mountainous.
+Also: Japan is mostly mountains ; mountains
+Why: The Tokyo-Osaka corridor holds most of the population.
 
-Type: recall
-Q: Why is the Tibetan Plateau called the Third Pole?
-A: Its glaciers feed rivers like the Indus, Ganges, Yangtze and Mekong used by about a billion people.
-Choices: A low-lying delta prone to floods and cyclones, with huge population density. ; Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes.
-Why: Meltwater supports dry-season flow. Glacier retreat endangers supplies.
-
-Type: recall
-Q: What constrains Japan's land use?
-A: About 70% is mountainous, so people crowd onto coastal plains.
-Choices: A low-lying delta prone to floods and cyclones, with huge population density. ; An archipelago of more than 7,000 islands in a typhoon belt.
-Why: Few flat areas for farming and cities. Earthquakes and tsunamis add risk.
-
-Type: recall
-Q: What divides North and South Korea?
-A: The Demilitarized Zone near the 38th parallel set by the 1953 armistice.
-Choices: Its glaciers feed rivers like the Indus, Ganges, Yangtze and Mekong used by about a billion people. ; It runs through six countries, feeding rice deltas and fisheries for about 60 million people.
-Why: Cold War division. Seoul lies within artillery range.
-
-Type: recall
-Q: Why is China's population concentrated in the east?
-A: Fertile plains and rivers in the east, deserts and plateaus dominate the west.
-Choices: On the coast, mainly the southeast, because the interior is arid. ; The world's largest coral system off Queensland, about 2,300 km long.
-Why: The Hu Line splits the country. Water shortage in the north drove the South-North diversion.
+Type: short
+Q: Which half of China holds most of its people and cities?
+A: The east.
+Also: the eastern half ; eastern China
+Why: The west is high plateau and desert.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mekong River, Ganges plain, Monsoon, Himalaya-Tibet water).
-Model: Why is the Mekong important? It runs through six countries, feeding rice deltas and fisheries for about 60 million people. Why is the Indo-Gangetic plain so densely populated? Fertile alluvial soil and monsoon rain support intensive farming. What is the monsoon? A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia.
-
-Type: explain
-Q: Compare Mekong River and Ganges plain. What is each one, and what is the key difference between them?
-Model: Why is the Mekong important? It runs through six countries, feeding rice deltas and fisheries for about 60 million people. Why is the Indo-Gangetic plain so densely populated? Fertile alluvial soil and monsoon rain support intensive farming.
-
-Type: explain
-Q: Compare Monsoon and Himalaya-Tibet water. What is each one, and what is the key difference between them?
-Model: What is the monsoon? A seasonal wind reversal bringing heavy summer rain to South and Southeast Asia. Why is the Tibetan Plateau called the Third Pole? Its glaciers feed rivers like the Indus, Ganges, Yangtze and Mekong used by about a billion people.
+Q: In two to four sentences of your own, explain how water shapes life across Asia.
+Model: The monsoon brings the summer rain that rice farming depends on. The Himalayas and Tibet feed great rivers like the Ganges and Mekong, which support huge populations on their plains. Because rivers cross borders, dams and droughts can create tensions between countries.

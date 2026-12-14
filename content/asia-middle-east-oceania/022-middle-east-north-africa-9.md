@@ -11,75 +11,54 @@ photo_from: international-cities/middle-east-north-africa-9
 
 In this lesson: Aleppo, Sana'a and Baku.
 
+Three ancient cities at the edges of the Middle East: two devastated by war, one rebuilt by oil. Their stories show how much a city's fate depends on peace and resources.
+
 ## The basic idea
 
-Where is Aleppo, and what is it best known for? Syria. A citadel city and an ancient trading hub.
+Aleppo, in northern Syria, was for centuries one of the great trading cities of the Silk Road, with a huge covered market and a medieval citadel on a hill. It was Syria's largest city and industrial centre until the civil war; from 2012 to 2016 it was split between government and rebel forces, and much of the old city was destroyed before government forces retook it.
 
-Where is Sana'a, and what is it best known for? Yemen. Multi-storey mud-brick towers in the highlands.
-
-Where is Baku, and what is it best known for? Azerbaijan. A Caspian port with the Flame Towers and an old walled city.
+Sana'a, Yemen's capital, sits high in the mountains and has an old city of tall mud-brick tower houses decorated with white patterns, a World Heritage site. Since 2014 it has been held by the Houthi movement, and the war in Yemen has caused one of the world's worst humanitarian crises.
 
 ## How it works
 
-Aleppo: Aleppo sits with a historic old town, at about 36.2°N, 37.15°E. Place it on the map before you recall the country.
+Baku, Azerbaijan's capital, lies on the Caspian Sea, where oil has been drilled since the 1800s; around 1900 it produced about half the world's oil. Since the 1990s, Caspian oil and gas revenue have rebuilt it with glittering towers, while its walled old city survives. Pipelines from Baku carry oil and gas west through Georgia to Turkey, avoiding Russia.
 
-Sana'a: Sana'a sits near mountains, with a historic old town and as a national capital, at about 15.35°N, 44.2°E. Place it on the map before you recall the country.
-
-Baku: Baku sits on a coast, as a national capital and with a historic old town, at about 40.4°N, 49.85°E. Place it on the map before you recall the country.
+The contrast in this lesson is stark: Aleppo and Sana'a, both treasures of history, were wrecked by war; Baku, with peace at home and oil to sell, was transformed.
 
 ## Watch out for
 
-Aleppo: Anchor Aleppo to Syria first, then to what it is known for.
-
-Sana'a: Anchor Sana'a to Yemen first, then to what it is known for.
-
-Baku: Anchor Baku to Azerbaijan first, then to Flame Towers.
+Baku is in Azerbaijan, in the South Caucasus, not in the Arab world. Sana'a is held by the Houthis, not by Yemen's internationally recognised government. Aleppo's citadel survived the war.
 
 ## Questions
 
 Type: recall
-Q: Where is Aleppo, and what is it best known for?
-A: Syria. A citadel city and an ancient trading hub.
-Choices: Syria. One of the world's oldest continuously inhabited cities. ; Saudi Arabia. A fast-growing desert capital and the Kingdom Tower.
-Why: Aleppo sits with a historic old town, at about 36.2°N, 37.15°E. Place it on the map before you recall the country. Anchor Aleppo to Syria first, then to what it is known for.
+Q: Why was Aleppo important long before the civil war?
+A: It was a great trading city on the Silk Road, with a huge covered market, and later Syria's largest city and industrial centre.
+Why: Its citadel dominated the old city.
+
+Type: short
+Q: Which group has held Yemen's capital, Sana'a, since 2014?
+A: The Houthis.
+Also: Houthi movement ; Ansar Allah
+Why: The war has caused a severe humanitarian crisis.
+
+Type: short
+Q: Around 1900, about what share of the world's oil came from Baku?
+A: About half.
+Also: half ; 50 percent
+Why: It was the world's leading oil centre at the time.
 
 Type: recall
-Q: Where is Sana'a, and what is it best known for?
-A: Yemen. Multi-storey mud-brick towers in the highlands.
-Choices: United Arab Emirates. The UAE capital with Sheikh Zayed Grand Mosque. ; Iran. The city of poets, gardens and nearby Persepolis.
-Why: Sana'a sits near mountains, with a historic old town and as a national capital, at about 15.35°N, 44.2°E. Place it on the map before you recall the country. Anchor Sana'a to Yemen first, then to what it is known for.
-
-Type: recall
-Q: Where is Baku, and what is it best known for?
-A: Azerbaijan. A Caspian port with the Flame Towers and an old walled city.
-Choices: Saudi Arabia. A fast-growing desert capital and the Kingdom Tower. ; Syria. One of the world's oldest continuously inhabited cities.
-Why: Baku sits on a coast, as a national capital and with a historic old town, at about 40.4°N, 49.85°E. Place it on the map before you recall the country. Anchor Baku to Azerbaijan first, then to Flame Towers.
+Q: Why do pipelines from Baku run through Georgia and Turkey instead of Russia?
+A: To let Azerbaijan sell its oil and gas to the West without depending on Russian routes.
+Why: The Baku-Tbilisi-Ceyhan pipeline opened in 2006.
 
 Type: short
-Q: Which city is known for this: a citadel city and an ancient trading hub?
-A: Aleppo, Syria.
-Also: Aleppo
-Choices: Kuwait City, Kuwait. ; Doha, Qatar.
-Why: Aleppo sits with a historic old town, at about 36.2°N, 37.15°E. Place it on the map before you recall the country. Anchor Aleppo to Syria first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: multi-storey mud-brick towers in the highlands?
-A: Sana'a, Yemen.
-Also: Sana'a
-Choices: Casablanca, Morocco. ; Jeddah, Saudi Arabia.
-Why: Sana'a sits near mountains, with a historic old town and as a national capital, at about 15.35°N, 44.2°E. Place it on the map before you recall the country. Anchor Sana'a to Yemen first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: a Caspian port with the Flame Towers and an old walled city?
-A: Baku, Azerbaijan.
-Also: Baku
-Choices: Sana'a, Yemen. ; Damascus, Syria.
-Why: Baku sits on a coast, as a national capital and with a historic old town, at about 40.4°N, 49.85°E. Place it on the map before you recall the country. Anchor Baku to Azerbaijan first, then to Flame Towers.
+Q: What is distinctive about Sana'a's old city?
+A: Its tall mud-brick tower houses decorated with white patterns.
+Also: tower houses
+Why: It is a World Heritage site.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Aleppo, Sana'a, Baku).
-Model: Where is Aleppo, and what is it best known for? Syria. A citadel city and an ancient trading hub. Where is Sana'a, and what is it best known for? Yemen. Multi-storey mud-brick towers in the highlands. Where is Baku, and what is it best known for? Azerbaijan. A Caspian port with the Flame Towers and an old walled city.
-
-Type: explain
-Q: Compare Aleppo and Sana'a. What is each one, and what is the key difference between them?
-Model: Where is Aleppo, and what is it best known for? Syria. A citadel city and an ancient trading hub. Where is Sana'a, and what is it best known for? Yemen. Multi-storey mud-brick towers in the highlands.
+Q: In two to four sentences of your own, explain how peace and resources decided the fates of these three cities.
+Model: Aleppo and Sana'a are ancient cities whose treasures were damaged by long wars. Baku, with peace at home and oil and gas to export, used the money to rebuild itself. The same history can lead to ruin or renewal depending on stability.

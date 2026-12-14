@@ -1,6 +1,6 @@
 ---
 id: oceania-central-asia-the-2
-title: Adelaide, Canberra and Darwin
+title: Australia's other capitals
 unit: oceania-central-asia-the
 visuals: cmap:Adelaide ; Canberra ; Darwin ; Hobart | map:Australia | links
 builds_on: oceania-central-asia-the-1
@@ -11,98 +11,54 @@ photo_from: international-cities/oceania-central-asia-the-2
 
 In this lesson: Adelaide, Canberra, Darwin and Hobart.
 
+Australia's smaller capitals show different sides of the country: a planned national capital, a free settler city, a tropical frontier town facing Asia and a historic island port. Each began for a different reason.
+
 ## The basic idea
 
-Where is Adelaide, and what is it best known for? Australia. Festivals and the Barossa wine region.
+Canberra was chosen as the federal capital in 1908 and designed after an international competition won by the American architects Walter Burley Griffin and Marion Mahony Griffin, who planned it around an artificial lake. Parliament moved there in 1927. It is home to the national government and institutions but is much smaller than Sydney or Melbourne.
 
-Where is Canberra, and what is it best known for? Australia. A planned capital designed by Walter Burley Griffin.
-
-Where is Darwin, and what is it best known for? Australia. A tropical northern gateway to Asia.
-
-Where is Hobart, and what is it best known for? Australia. Tasmania's capital under Mount Wellington.
+Adelaide, capital of South Australia, was founded in 1836 as a planned city for free settlers, never a convict colony, and was known for religious tolerance, hence its nickname the City of Churches. It is now known for wine regions like the Barossa Valley and for festivals.
 
 ## How it works
 
-Adelaide: Adelaide sits on a coast and on open plains, at about 34.9°S, 138.6°E. Place it on the map before you recall the country.
+Darwin, capital of the Northern Territory, is Australia's tropical northern outpost, closer to Indonesia than to most Australian cities. Japanese air raids struck it in 1942, the largest attacks ever on Australian soil, and Cyclone Tracy destroyed most of it on Christmas Day in 1974. It is now a gateway to Asia and to Kakadu National Park, and has a large Aboriginal population.
 
-Canberra: Canberra sits on open plains and as a national capital, at about 35.3°S, 149.1°E. Place it on the map before you recall the country.
-
-Darwin: Darwin sits on a coast and in a tropical climate, at about 12.45°S, 130.85°E. Place it on the map before you recall the country.
-
-Hobart: Hobart sits on a coast and near mountains, at about 42.9°S, 147.3°E. Place it on the map before you recall the country.
+Hobart, capital of the island state of Tasmania, was founded in 1804 as Australia's second-oldest city and a harsh convict settlement. Today it is a gateway to Antarctica for research ships and known for its wilderness, food and the MONA art museum.
 
 ## Watch out for
 
-Adelaide: Anchor Adelaide to Australia first, then to what it is known for.
-
-Canberra: Anchor Canberra to Australia first, then to Parliament House.
-
-Darwin: Anchor Darwin to Australia first, then to what it is known for.
-
-Hobart: Anchor Hobart to Australia first, then to what it is known for.
+Canberra, not Sydney, is the capital. Adelaide was never a convict colony. Darwin was destroyed by Cyclone Tracy in 1974.
 
 ## Questions
 
-Type: recall
-Q: Where is Adelaide, and what is it best known for?
-A: Australia. Festivals and the Barossa wine region.
-Choices: Australia. A tropical northern gateway to Asia. ; Kazakhstan. A former capital below the snow-capped Tian Shan mountains.
-Why: Adelaide sits on a coast and on open plains, at about 34.9°S, 138.6°E. Place it on the map before you recall the country. Anchor Adelaide to Australia first, then to what it is known for.
-
-Type: recall
-Q: Where is Canberra, and what is it best known for?
-A: Australia. A planned capital designed by Walter Burley Griffin.
-Choices: Australia. A tropical northern gateway to Asia. ; Turkmenistan. A white-marble capital in the Karakum desert.
-Why: Canberra sits on open plains and as a national capital, at about 35.3°S, 149.1°E. Place it on the map before you recall the country. Anchor Canberra to Australia first, then to Parliament House.
-
-Type: recall
-Q: Where is Darwin, and what is it best known for?
-A: Australia. A tropical northern gateway to Asia.
-Choices: New Zealand. Geothermal geysers and Māori culture. ; New Caledonia. A French Pacific city beside a huge lagoon.
-Why: Darwin sits on a coast and in a tropical climate, at about 12.45°S, 130.85°E. Place it on the map before you recall the country. Anchor Darwin to Australia first, then to what it is known for.
+Type: short
+Q: Who designed Canberra?
+A: Walter Burley Griffin and Marion Mahony Griffin.
+Also: the Griffins ; Walter Burley Griffin
+Why: They won an international design competition.
 
 Type: short
-Q: Where is Hobart, and what is it best known for?
-A: Australia. Tasmania's capital under Mount Wellington.
-Choices: Almaty, Kazakhstan. ; Adelaide, Australia.
-Why: Hobart sits on a coast and near mountains, at about 42.9°S, 147.3°E. Place it on the map before you recall the country. Anchor Hobart to Australia first, then to what it is known for.
+Q: How was Adelaide different from Sydney and Hobart at its founding?
+A: It was founded for free settlers and was never a convict colony.
+Also: it had no convicts ; free settlers
+Why: It was founded in 1836.
 
 Type: short
-Q: Which city is known for this: festivals and the Barossa wine region?
-A: Adelaide, Australia.
-Also: Adelaide
-Choices: Tashkent, Uzbekistan. ; Yerevan, Armenia.
-Why: Adelaide sits on a coast and on open plains, at about 34.9°S, 138.6°E. Place it on the map before you recall the country. Anchor Adelaide to Australia first, then to what it is known for.
+Q: What destroyed most of Darwin on Christmas Day in 1974?
+A: Cyclone Tracy.
+Also: a cyclone
+Why: The city was rebuilt with stronger building codes.
 
 Type: short
-Q: Which city is known for this: a planned capital designed by Walter Burley Griffin?
-A: Canberra, Australia.
-Also: Canberra
-Choices: Melbourne, Australia. ; Adelaide, Australia.
-Why: Canberra sits on open plains and as a national capital, at about 35.3°S, 149.1°E. Place it on the map before you recall the country. Anchor Canberra to Australia first, then to Parliament House.
+Q: Which city is a gateway for research ships heading to Antarctica?
+A: Hobart.
+Why: It is the capital of Tasmania.
 
 Type: short
-Q: Which city is known for this: a tropical northern gateway to Asia?
-A: Darwin, Australia.
-Also: Darwin
-Choices: Ashgabat, Turkmenistan. ; Tashkent, Uzbekistan.
-Why: Darwin sits on a coast and in a tropical climate, at about 12.45°S, 130.85°E. Place it on the map before you recall the country. Anchor Darwin to Australia first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: tasmania's capital under Mount Wellington?
-A: Hobart, Australia.
-Also: Hobart
-Choices: Samarkand, Uzbekistan. ; Brisbane, Australia.
-Why: Hobart sits on a coast and near mountains, at about 42.9°S, 147.3°E. Place it on the map before you recall the country. Anchor Hobart to Australia first, then to what it is known for.
+Q: Which Australian city was bombed by Japan in 1942?
+A: Darwin.
+Why: It was the largest attack ever on Australian soil.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Adelaide, Canberra, Darwin, Hobart).
-Model: Where is Adelaide, and what is it best known for? Australia. Festivals and the Barossa wine region. Where is Canberra, and what is it best known for? Australia. A planned capital designed by Walter Burley Griffin. Where is Darwin, and what is it best known for? Australia. A tropical northern gateway to Asia.
-
-Type: explain
-Q: Compare Adelaide and Canberra. What is each one, and what is the key difference between them?
-Model: Where is Adelaide, and what is it best known for? Australia. Festivals and the Barossa wine region. Where is Canberra, and what is it best known for? Australia. A planned capital designed by Walter Burley Griffin.
-
-Type: explain
-Q: Compare Darwin and Hobart. What is each one, and what is the key difference between them?
-Model: Where is Darwin, and what is it best known for? Australia. A tropical northern gateway to Asia. Where is Hobart, and what is it best known for? Australia. Tasmania's capital under Mount Wellington.
+Q: In two to four sentences of your own, explain how Australia's smaller capitals began for different reasons.
+Model: Canberra was built as a compromise national capital. Adelaide was planned for free settlers, while Hobart began as a convict settlement. Darwin grew as a northern outpost facing Asia, shaped by war and a cyclone.

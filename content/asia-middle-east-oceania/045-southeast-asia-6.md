@@ -1,6 +1,6 @@
 ---
 id: southeast-asia-6
-title: Makassar, Manila and Cebu City
+title: Island capitals: Manila to Dili
 unit: southeast-asia
 visuals: cmap:Makassar ; Manila ; Cebu City ; Bandar Seri Begawan ; Dili | map:Timor-Leste ; Philippines ; Indonesia ; Brunei | links
 builds_on: southeast-asia-5
@@ -11,111 +11,53 @@ photo_from: international-cities/southeast-asia-6
 
 In this lesson: Makassar, Manila, Cebu City, Bandar Seri Begawan and Dili.
 
+Maritime Southeast Asia is a world of islands, and its cities show very different fortunes: a crowded megacity, a historic Spanish port, an oil-rich sultanate, Asia's youngest country and a spice-trade gateway.
+
 ## The basic idea
 
-Makassar, Indonesia.: A Sulawesi port with historic spice trading.
-
-Where is Manila, and what is it best known for? Philippines. Historic Intramuros and a dense bay metro.
-
-Where is Cebu City, and what is it best known for? Philippines. The oldest Spanish city in the Philippines.
-
-Where is Bandar Seri Begawan, and what is it best known for? Brunei. The Omar Ali Saifuddien Mosque in a wealthy sultanate.
-
-Where is Dili, and what is it best known for? Timor-Leste. A small seaside capital in one of Asia's newest countries.
+The Philippines was a Spanish colony for over 300 years, which is why most Filipinos are Catholic. Cebu City is where Ferdinand Magellan's expedition landed in 1521 and where he was killed in battle on nearby Mactan island by Lapu-Lapu, now a national hero. Manila became the capital of the Spanish Philippines in 1571 and was the Asian end of the Manila galleons, which carried Chinese silk and porcelain across the Pacific to Mexico in exchange for silver. Today Metro Manila is one of the most densely populated urban areas in the world.
 
 ## How it works
 
-Makassar: Makassar sits on a coast and as a major port, at about 5.15°S, 119.4°E. Place it on the map before you recall the country.
+Bandar Seri Begawan is the capital of Brunei, a tiny sultanate on Borneo that is rich from oil and gas; its people pay no income tax, and the sultan rules as an absolute monarch.
 
-Manila: Manila sits on a coast, with a big skyline and as a national capital, at about 14.6°N, 121°E. Place it on the map before you recall the country.
+Dili is the capital of Timor-Leste, Asia's youngest country. It was a Portuguese colony, was invaded by Indonesia in 1975, and after a long and deadly occupation voted for independence in 1999, becoming fully independent in 2002. In 2025 it became the eleventh member of ASEAN, the Southeast Asian regional bloc.
 
-Cebu City: Cebu City sits on an island, on a coast and in a tropical climate, at about 10.3°N, 123.9°E. Place it on the map before you recall the country.
-
-Bandar Seri Begawan: Bandar Seri Begawan sits on a river, in a tropical climate and as a national capital, at about 4.9°N, 114.95°E. Place it on the map before you recall the country.
-
-Dili: Dili sits on a coast, in a tropical climate and as a national capital, at about 8.55°S, 125.6°E. Place it on the map before you recall the country.
+Makassar, on Sulawesi in Indonesia, was once a powerful sultanate and a hub of the spice trade, and its sailors traded as far as northern Australia.
 
 ## Watch out for
 
-Makassar: Anchor Makassar to Indonesia first, then to what it is known for.
-
-Manila: Anchor Manila to Philippines first, then to Intramuros.
-
-Cebu City: Anchor Cebu City to Philippines first, then to what it is known for.
-
-Bandar Seri Begawan: Anchor Bandar Seri Begawan to Brunei first, then to Omar Ali Saifuddien Mosque.
-
-Dili: Anchor Dili to Timor-Leste first, then to what it is known for.
+Magellan was killed in the Philippines, so he did not complete the voyage around the world himself. Timor-Leste is also called East Timor. Brunei shares Borneo with Malaysia and Indonesia.
 
 ## Questions
 
+Type: recall
+Q: What were the Manila galleons, and why did they matter?
+A: Spanish ships that sailed between Manila and Mexico, carrying Chinese silk and porcelain east and silver west, linking Asia and the Americas in one of the first global trade routes.
+Why: They sailed from 1565 to 1815.
+
 Type: short
-Q: Which city is known for this: a Sulawesi port with historic spice trading?
-A: Makassar, Indonesia.
-Also: Makassar
-Choices: Denpasar, Indonesia. ; Ho Chi Minh City, Vietnam.
-Why: Makassar sits on a coast and as a major port, at about 5.15°S, 119.4°E. Place it on the map before you recall the country. Anchor Makassar to Indonesia first, then to what it is known for.
+Q: Where was Ferdinand Magellan killed in 1521?
+A: On Mactan island, near Cebu, in the Philippines.
+Also: Mactan ; Cebu ; the Philippines
+Why: He fell in battle against Lapu-Lapu.
+
+Type: short
+Q: Which is Asia's youngest country, fully independent since 2002?
+A: Timor-Leste.
+Also: East Timor
+Why: It voted for independence from Indonesia in 1999.
+
+Type: short
+Q: What makes Brunei so rich that its people pay no income tax?
+A: Oil and gas.
+Why: It is ruled by an absolute sultan.
 
 Type: recall
-Q: Where is Manila, and what is it best known for?
-A: Philippines. Historic Intramuros and a dense bay metro.
-Choices: Vietnam. An Old Quarter and French-colonial boulevards. ; Brunei. The Omar Ali Saifuddien Mosque in a wealthy sultanate.
-Why: Manila sits on a coast, with a big skyline and as a national capital, at about 14.6°N, 121°E. Place it on the map before you recall the country. Anchor Manila to Philippines first, then to Intramuros.
-
-Type: recall
-Q: Where is Cebu City, and what is it best known for?
-A: Philippines. The oldest Spanish city in the Philippines.
-Choices: Malaysia. A Strait of Malacca trading port with Portuguese and Dutch history. ; Vietnam. Motorbikes and markets in the former Saigon.
-Why: Cebu City sits on an island, on a coast and in a tropical climate, at about 10.3°N, 123.9°E. Place it on the map before you recall the country. Anchor Cebu City to Philippines first, then to what it is known for.
-
-Type: recall
-Q: Where is Bandar Seri Begawan, and what is it best known for?
-A: Brunei. The Omar Ali Saifuddien Mosque in a wealthy sultanate.
-Choices: Indonesia. A huge, sinking capital on Java. ; Laos. A quiet capital on the Mekong.
-Why: Bandar Seri Begawan sits on a river, in a tropical climate and as a national capital, at about 4.9°N, 114.95°E. Place it on the map before you recall the country. Anchor Bandar Seri Begawan to Brunei first, then to Omar Ali Saifuddien Mosque.
-
-Type: recall
-Q: Where is Dili, and what is it best known for?
-A: Timor-Leste. A small seaside capital in one of Asia's newest countries.
-Choices: Indonesia. A huge, sinking capital on Java. ; Laos. A Buddhist town of monks collecting alms.
-Why: Dili sits on a coast, in a tropical climate and as a national capital, at about 8.55°S, 125.6°E. Place it on the map before you recall the country. Anchor Dili to Timor-Leste first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: historic Intramuros and a dense bay metro?
-A: Manila, Philippines.
-Also: Manila
-Choices: Phuket, Thailand. ; Jakarta, Indonesia.
-Why: Manila sits on a coast, with a big skyline and as a national capital, at about 14.6°N, 121°E. Place it on the map before you recall the country. Anchor Manila to Philippines first, then to Intramuros.
-
-Type: short
-Q: Which city is known for this: the oldest Spanish city in the Philippines?
-A: Cebu City, Philippines.
-Also: Cebu City
-Choices: Medan, Indonesia. ; Yogyakarta, Indonesia.
-Why: Cebu City sits on an island, on a coast and in a tropical climate, at about 10.3°N, 123.9°E. Place it on the map before you recall the country. Anchor Cebu City to Philippines first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: the Omar Ali Saifuddien Mosque in a wealthy sultanate?
-A: Bandar Seri Begawan, Brunei.
-Also: Bandar Seri Begawan
-Choices: Hue, Vietnam. ; Makassar, Indonesia.
-Why: Bandar Seri Begawan sits on a river, in a tropical climate and as a national capital, at about 4.9°N, 114.95°E. Place it on the map before you recall the country. Anchor Bandar Seri Begawan to Brunei first, then to Omar Ali Saifuddien Mosque.
-
-Type: short
-Q: Which city is known for this: a small seaside capital in one of Asia's newest countries?
-A: Dili, Timor-Leste.
-Also: Dili
-Choices: Vietnam. Beaches and the Dragon Bridge. ; Yangon, Myanmar.
-Why: Dili sits on a coast, in a tropical climate and as a national capital, at about 8.55°S, 125.6°E. Place it on the map before you recall the country. Anchor Dili to Timor-Leste first, then to what it is known for.
+Q: Why are most Filipinos Catholic, unlike their neighbours?
+A: The Philippines was a Spanish colony for over 300 years, and Spain spread Catholicism.
+Why: Neighbouring countries were mostly Muslim or Buddhist.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Makassar, Manila, Cebu City, Bandar Seri Begawan).
-Model: Makassar, Indonesia.: A Sulawesi port with historic spice trading. Where is Manila, and what is it best known for? Philippines. Historic Intramuros and a dense bay metro. Where is Cebu City, and what is it best known for? Philippines. The oldest Spanish city in the Philippines.
-
-Type: explain
-Q: Compare Makassar and Manila. What is each one, and what is the key difference between them?
-Model: Makassar, Indonesia.: A Sulawesi port with historic spice trading. Where is Manila, and what is it best known for? Philippines. Historic Intramuros and a dense bay metro.
-
-Type: explain
-Q: Compare Cebu City and Bandar Seri Begawan. What is each one, and what is the key difference between them?
-Model: Where is Cebu City, and what is it best known for? Philippines. The oldest Spanish city in the Philippines. Where is Bandar Seri Begawan, and what is it best known for? Brunei. The Omar Ali Saifuddien Mosque in a wealthy sultanate.
+Q: In two to four sentences of your own, explain how colonial history shaped the island countries in this lesson.
+Model: Spain ruled the Philippines for over 300 years, making it mostly Catholic and linking Manila to Mexico by galleon. Portugal colonised Timor-Leste, which later fought Indonesia's occupation to win independence. Each country's language, religion and borders reflect its colonial past.

@@ -1,6 +1,6 @@
 ---
 id: oceania-central-asia-the-4
-title: Christchurch, Queenstown and Rotorua
+title: New Zealand's South Island, Rotorua and Fiji
 unit: oceania-central-asia-the
 visuals: cmap:Christchurch ; Queenstown ; Rotorua ; Suva | map:New Zealand ; Fiji | links
 builds_on: oceania-central-asia-the-3
@@ -11,98 +11,52 @@ photo_from: international-cities/oceania-central-asia-the-4
 
 In this lesson: Christchurch, Queenstown, Rotorua and Suva.
 
+New Zealand's landscapes are shaped by plates, ice and fire, and its towns have learned to live with them. Fiji, to the north, shows the hub of the South Pacific. This lesson covers earthquakes, adventure tourism, geothermal power and island politics.
+
 ## The basic idea
 
-Where is Christchurch, and what is it best known for? New Zealand. The Garden City rebuilt after earthquakes.
+Christchurch is the largest city on the South Island, planned by English settlers in the 1850s. In February 2011 a powerful earthquake killed 185 people and destroyed much of the city centre, including its cathedral; it has been rebuilding ever since. In 2019 it suffered a terrorist attack on two mosques that killed 51 people, after which New Zealand quickly tightened its gun laws.
 
-Where is Queenstown, and what is it best known for? New Zealand. Adventure capital on Lake Wakatipu.
-
-Where is Rotorua, and what is it best known for? New Zealand. Geothermal geysers and Māori culture.
-
-Where is Suva, and what is it best known for? Fiji. The Pacific's largest city, on Viti Levu.
+Queenstown, on Lake Wakatipu among mountains carved by glaciers, calls itself the adventure capital of the world: commercial bungee jumping began nearby in 1988, alongside skiing and jet-boating.
 
 ## How it works
 
-Christchurch: Christchurch sits on open plains, at about 43.55°S, 172.65°E. Place it on the map before you recall the country.
+Rotorua, on the North Island, sits on an active geothermal field: geysers, boiling mud pools and the smell of sulphur. It is also a centre of Maori culture, where visitors learn about carving, the haka and traditional cooking in hot pools. New Zealand uses geothermal energy for a significant share of its electricity.
 
-Queenstown: Queenstown sits near mountains, at about 45°S, 168.65°E. Place it on the map before you recall the country.
-
-Rotorua: Rotorua sits in a tropical climate, at about 38.15°S, 176.25°E. Place it on the map before you recall the country.
-
-Suva: Suva sits on an island, on a coast, in a tropical climate and as a national capital, at about 18.15°S, 178.45°E. Place it on the map before you recall the country.
+Suva is the capital of Fiji and the largest city in the South Pacific islands, home to regional bodies and the University of the South Pacific. Fiji's population includes Indigenous Fijians and Indo-Fijians, descendants of workers brought by the British to the sugar plantations; tension between the two groups has played a role in several coups since 1987.
 
 ## Watch out for
 
-Christchurch: Anchor Christchurch to New Zealand first, then to what it is known for.
-
-Queenstown: Anchor Queenstown to New Zealand first, then to what it is known for.
-
-Rotorua: Anchor Rotorua to New Zealand first, then to what it is known for.
-
-Suva: Anchor Suva to Fiji first, then to what it is known for.
+Christchurch is on the South Island; Rotorua on the North Island. Fiji's capital is Suva, not Nadi, where the main airport is. Queenstown is in New Zealand, not Australia.
 
 ## Questions
 
-Type: recall
-Q: Where is Christchurch, and what is it best known for?
-A: New Zealand. The Garden City rebuilt after earthquakes.
-Choices: New Caledonia. A French Pacific city beside a huge lagoon. ; New Zealand. Windy waterfront capital with a cable car.
-Why: Christchurch sits on open plains, at about 43.55°S, 172.65°E. Place it on the map before you recall the country. Anchor Christchurch to New Zealand first, then to what it is known for.
-
-Type: recall
-Q: Where is Queenstown, and what is it best known for?
-A: New Zealand. Adventure capital on Lake Wakatipu.
-Choices: New Zealand. Windy waterfront capital with a cable car. ; Turkmenistan. A white-marble capital in the Karakum desert.
-Why: Queenstown sits near mountains, at about 45°S, 168.65°E. Place it on the map before you recall the country. Anchor Queenstown to New Zealand first, then to what it is known for.
+Type: short
+Q: What happened in Christchurch in February 2011?
+A: A powerful earthquake killed 185 people and destroyed much of the city centre.
+Also: an earthquake
+Why: The city has been rebuilding ever since.
 
 Type: recall
-Q: Where is Rotorua, and what is it best known for?
-A: New Zealand. Geothermal geysers and Māori culture.
-Choices: Uzbekistan. A medieval trading city with minarets. ; Australia. The base for the Great Barrier Reef.
-Why: Rotorua sits in a tropical climate, at about 38.15°S, 176.25°E. Place it on the map before you recall the country. Anchor Rotorua to New Zealand first, then to what it is known for.
+Q: Why does Rotorua have geysers and boiling mud pools?
+A: It sits on an active geothermal field, where heat from volcanic activity below warms underground water.
+Why: New Zealand uses geothermal energy for a significant share of its electricity.
+
+Type: short
+Q: Which New Zealand town calls itself the adventure capital of the world?
+A: Queenstown.
+Why: Commercial bungee jumping began nearby in 1988.
 
 Type: recall
-Q: Where is Suva, and what is it best known for?
-A: Fiji. The Pacific's largest city, on Viti Levu.
-Choices: Solomon Islands. A Pacific capital on Guadalcanal, site of a major WWII campaign. ; New Zealand. The Garden City rebuilt after earthquakes.
-Why: Suva sits on an island, on a coast, in a tropical climate and as a national capital, at about 18.15°S, 178.45°E. Place it on the map before you recall the country. Anchor Suva to Fiji first, then to what it is known for.
+Q: Who are the Indo-Fijians, and why does their history matter in Fiji?
+A: Descendants of workers the British brought from India to Fiji's sugar plantations; tension between them and Indigenous Fijians has played a role in several coups.
+Why: The first coup was in 1987.
 
 Type: short
-Q: Which city is known for this: the Garden City rebuilt after earthquakes?
-A: Christchurch, New Zealand.
-Also: Christchurch
-Choices: Rotorua, New Zealand. ; Canberra, Australia.
-Why: Christchurch sits on open plains, at about 43.55°S, 172.65°E. Place it on the map before you recall the country. Anchor Christchurch to New Zealand first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: adventure capital on Lake Wakatipu?
-A: Queenstown, New Zealand.
-Also: Queenstown
-Choices: Tbilisi, Georgia. ; Cairns, Australia.
-Why: Queenstown sits near mountains, at about 45°S, 168.65°E. Place it on the map before you recall the country. Anchor Queenstown to New Zealand first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: geothermal geysers and Māori culture?
-A: Rotorua, New Zealand.
-Also: Rotorua
-Choices: Tashkent, Uzbekistan. ; Auckland, New Zealand.
-Why: Rotorua sits in a tropical climate, at about 38.15°S, 176.25°E. Place it on the map before you recall the country. Anchor Rotorua to New Zealand first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: the Pacific's largest city, on Viti Levu?
-A: Suva, Fiji.
-Also: Suva
-Choices: Tashkent, Uzbekistan. ; Auckland, New Zealand.
-Why: Suva sits on an island, on a coast, in a tropical climate and as a national capital, at about 18.15°S, 178.45°E. Place it on the map before you recall the country. Anchor Suva to Fiji first, then to what it is known for.
+Q: Which is Fiji's capital?
+A: Suva.
+Why: It is the largest city in the South Pacific islands.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Christchurch, Queenstown, Rotorua, Suva).
-Model: Where is Christchurch, and what is it best known for? New Zealand. The Garden City rebuilt after earthquakes. Where is Queenstown, and what is it best known for? New Zealand. Adventure capital on Lake Wakatipu. Where is Rotorua, and what is it best known for? New Zealand. Geothermal geysers and Māori culture.
-
-Type: explain
-Q: Compare Christchurch and Queenstown. What is each one, and what is the key difference between them?
-Model: Where is Christchurch, and what is it best known for? New Zealand. The Garden City rebuilt after earthquakes. Where is Queenstown, and what is it best known for? New Zealand. Adventure capital on Lake Wakatipu.
-
-Type: explain
-Q: Compare Rotorua and Suva. What is each one, and what is the key difference between them?
-Model: Where is Rotorua, and what is it best known for? New Zealand. Geothermal geysers and Māori culture. Where is Suva, and what is it best known for? Fiji. The Pacific's largest city, on Viti Levu.
+Q: In two to four sentences of your own, explain how New Zealand lives with its restless land.
+Model: New Zealand sits on the boundary of two tectonic plates, so it has earthquakes, volcanoes and geothermal areas. Christchurch was devastated by an earthquake and is rebuilding, while Rotorua uses geothermal heat for tourism and energy. Mountains carved by ice draw adventure tourism to places like Queenstown.

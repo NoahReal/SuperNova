@@ -1,6 +1,6 @@
 ---
 id: south-asia-2
-title: Bengaluru, Hyderabad and Jaipur
+title: India's tech cities and the Mughal heartland
 unit: south-asia
 visuals: cmap:Bengaluru ; Hyderabad ; Jaipur ; Agra | map:India | links
 builds_on: south-asia-1
@@ -11,98 +11,52 @@ photo_from: international-cities/south-asia-2
 
 In this lesson: Bengaluru, Hyderabad, Jaipur and Agra.
 
+Two of these cities run India's software boom; two preserve the grandeur of its Mughal and Rajput past. Seeing them side by side shows India's modern and historic faces.
+
 ## The basic idea
 
-Where is Bengaluru, and what is it best known for? India. India's technology capital, a Silicon Valley of India.
-
-Where is Hyderabad, and what is it best known for? India. The Charminar, biryani and tech parks.
-
-Where is Jaipur, and what is it best known for? India. The Pink City with Hawa Mahal and forts.
-
-Where is Agra, and what is it best known for? India. The Taj Mahal on the Yamuna.
+Bengaluru, formerly Bangalore, on the cool Deccan Plateau in the south, is India's Silicon Valley. Its pleasant climate, research institutes and engineering talent drew companies like Infosys and Wipro and the offices of global tech firms; it is also known for traffic jams as it has grown faster than its roads. Hyderabad, further north, rivals it, with Microsoft, Google and Amazon campuses in its HITEC City and a long history as the seat of the Nizams, once among the richest rulers in the world.
 
 ## How it works
 
-Bengaluru: Bengaluru sits on open plains and with a big skyline, at about 13°N, 77.6°E. Place it on the map before you recall the country.
+Jaipur and Agra belong to the north's royal past. Jaipur, the capital of Rajasthan, was founded in 1727 as a planned city by Maharaja Jai Singh II, with a grid of streets and an astronomical observatory, the Jantar Mantar; its buildings were painted pink in 1876 to welcome a British prince, earning it the name the Pink City.
 
-Hyderabad: Hyderabad sits on open plains and with a historic old town, at about 17.4°N, 78.5°E. Place it on the map before you recall the country.
-
-Jaipur: Jaipur sits in or beside a desert and with a historic old town, at about 26.9°N, 75.8°E. Place it on the map before you recall the country.
-
-Agra: Agra sits on a river and with a historic old town, at about 27.2°N, 78°E. Place it on the map before you recall the country.
+Agra was a capital of the Mughal Empire. The Taj Mahal, built by the emperor Shah Jahan from about 1632 as a tomb for his wife Mumtaz Mahal, is the most famous building in India; Agra Fort and nearby Fatehpur Sikri add to its Mughal heritage. Together with Delhi, Jaipur and Agra form the Golden Triangle tourist route.
 
 ## Watch out for
 
-Bengaluru: Anchor Bengaluru to India first, then to what it is known for.
-
-Hyderabad: Anchor Hyderabad to India first, then to Charminar.
-
-Jaipur: Anchor Jaipur to India first, then to Hawa Mahal.
-
-Agra: Anchor Agra to India first, then to Taj Mahal.
+Bengaluru was officially renamed from Bangalore in 2014. The Taj Mahal is a tomb, not a palace. Jaipur, Delhi and Agra make up the Golden Triangle.
 
 ## Questions
 
 Type: recall
-Q: Where is Bengaluru, and what is it best known for?
-A: India. India's technology capital, a Silicon Valley of India.
-Choices: India. Bollywood, the Gateway of India and India's financial hub. ; Bangladesh. A hilly port city on the Bay of Bengal.
-Why: Bengaluru sits on open plains and with a big skyline, at about 13°N, 77.6°E. Place it on the map before you recall the country. Anchor Bengaluru to India first, then to what it is known for.
-
-Type: recall
-Q: Where is Hyderabad, and what is it best known for?
-A: India. The Charminar, biryani and tech parks.
-Choices: Pakistan. The Badshahi Mosque, food and Mughal gardens. ; India. The Golden Temple, the holiest Sikh shrine.
-Why: Hyderabad sits on open plains and with a historic old town, at about 17.4°N, 78.5°E. Place it on the map before you recall the country. Anchor Hyderabad to India first, then to Charminar.
-
-Type: recall
-Q: Where is Jaipur, and what is it best known for?
-A: India. The Pink City with Hawa Mahal and forts.
-Choices: Pakistan. Pakistan's largest city and main port. ; Bangladesh. A hilly port city on the Bay of Bengal.
-Why: Jaipur sits in or beside a desert and with a historic old town, at about 26.9°N, 75.8°E. Place it on the map before you recall the country. Anchor Jaipur to India first, then to Hawa Mahal.
-
-Type: recall
-Q: Where is Agra, and what is it best known for?
-A: India. The Taj Mahal on the Yamuna.
-Choices: Pakistan. The Badshahi Mosque, food and Mughal gardens. ; India. A high-altitude Ladakh town of Buddhist monasteries.
-Why: Agra sits on a river and with a historic old town, at about 27.2°N, 78°E. Place it on the map before you recall the country. Anchor Agra to India first, then to Taj Mahal.
+Q: What drew tech companies to Bengaluru?
+A: Its cool climate on the Deccan Plateau, research institutes and a large supply of engineering talent.
+Why: It became known as India's Silicon Valley.
 
 Type: short
-Q: Which city is known for this: india's technology capital, a Silicon Valley of India?
-A: Bengaluru, India.
-Also: Bengaluru
-Choices: Islamabad, Pakistan. ; Delhi, India.
-Why: Bengaluru sits on open plains and with a big skyline, at about 13°N, 77.6°E. Place it on the map before you recall the country. Anchor Bengaluru to India first, then to what it is known for.
+Q: Who built the Taj Mahal, and for whom?
+A: The Mughal emperor Shah Jahan, as a tomb for his wife Mumtaz Mahal.
+Also: Shah Jahan
+Why: Construction began around 1632.
 
 Type: short
-Q: Which city is known for this: the Charminar, biryani and tech parks?
-A: Hyderabad, India.
-Also: Hyderabad
-Choices: Varanasi, India. ; Jodhpur, India.
-Why: Hyderabad sits on open plains and with a historic old town, at about 17.4°N, 78.5°E. Place it on the map before you recall the country. Anchor Hyderabad to India first, then to Charminar.
+Q: Why is Jaipur called the Pink City?
+A: Its buildings were painted pink in 1876 to welcome a British prince.
+Also: its buildings are painted pink
+Why: It was founded as a planned city in 1727.
 
 Type: short
-Q: Which city is known for this: the Pink City with Hawa Mahal and forts?
-A: Jaipur, India.
-Also: Jaipur
-Choices: Panaji, India. ; Kolkata, India.
-Why: Jaipur sits in or beside a desert and with a historic old town, at about 26.9°N, 75.8°E. Place it on the map before you recall the country. Anchor Jaipur to India first, then to Hawa Mahal.
+Q: Which three cities form India's Golden Triangle tourist route?
+A: Delhi, Agra and Jaipur.
+Also: Delhi Agra Jaipur ; Jaipur, Agra and Delhi
+Why: They hold many of India's most famous monuments.
 
 Type: short
-Q: Which city is known for this: the Taj Mahal on the Yamuna?
-A: Agra, India.
-Also: Agra
-Choices: Hyderabad, India. ; Kabul, Afghanistan.
-Why: Agra sits on a river and with a historic old town, at about 27.2°N, 78°E. Place it on the map before you recall the country. Anchor Agra to India first, then to Taj Mahal.
+Q: Which city's HITEC City hosts campuses of Microsoft, Google and Amazon?
+A: Hyderabad.
+Why: It rivals Bengaluru as a tech hub.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Bengaluru, Hyderabad, Jaipur, Agra).
-Model: Where is Bengaluru, and what is it best known for? India. India's technology capital, a Silicon Valley of India. Where is Hyderabad, and what is it best known for? India. The Charminar, biryani and tech parks. Where is Jaipur, and what is it best known for? India. The Pink City with Hawa Mahal and forts.
-
-Type: explain
-Q: Compare Bengaluru and Hyderabad. What is each one, and what is the key difference between them?
-Model: Where is Bengaluru, and what is it best known for? India. India's technology capital, a Silicon Valley of India. Where is Hyderabad, and what is it best known for? India. The Charminar, biryani and tech parks.
-
-Type: explain
-Q: Compare Jaipur and Agra. What is each one, and what is the key difference between them?
-Model: Where is Jaipur, and what is it best known for? India. The Pink City with Hawa Mahal and forts. Where is Agra, and what is it best known for? India. The Taj Mahal on the Yamuna.
+Q: In two to four sentences of your own, compare India's tech cities with its royal cities.
+Model: Bengaluru and Hyderabad grew fast from software and outsourcing, drawing talent from across India. Jaipur and Agra preserve palaces, forts and the Taj Mahal from the Rajput and Mughal past. Tourism and tech are both major sources of jobs, but they come from very different kinds of city.

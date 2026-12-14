@@ -2,7 +2,7 @@
 id: systems-risks-1
 title: Monoculture risk, Fertiliser geopolitics and Aquifer depletion
 unit: systems-risks
-visuals: cmap:Monoculture risk ; Fertiliser geopolitics ; Aquifer depletion ; Meat's land and feed cost ; Supermarket just-in-time | links
+visuals: photo:Groundwater depletion | links
 ---
 
 ## Why it matters

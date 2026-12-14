@@ -5598,5 +5598,325 @@
   "link": "https://commons.wikimedia.org/wiki/File:Napoleons_retreat_from_Moscow_by_Adolph_Northen.jpg",
   "w": 330,
   "h": 251
+ },
+ "business-economics-finance/finance-2": {
+  "src": "img/business-economics-finance/finance-2.webp",
+  "alt": "Market capitalization",
+  "credit": "Arild Vågen · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg",
+  "w": 500,
+  "h": 334
+ },
+ "everyday-chemistry-physics/chemistry-of-materials-1": {
+  "src": "img/everyday-chemistry-physics/chemistry-of-materials-1.webp",
+  "alt": "Corrosion",
+  "credit": "Thester11 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Rust_Bolt.JPG",
+  "w": 330,
+  "h": 247
+ },
+ "first-aid-wilderness-survival/emergencies-survival-3": {
+  "src": "img/first-aid-wilderness-survival/emergencies-survival-3.webp",
+  "alt": "Bear danger",
+  "credit": "Beeblebrox at en.wikipedia) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Beardanger.JPG",
+  "w": 500,
+  "h": 375
+ },
+ "first-aid-wilderness-survival/deep-dive-emergencies-1": {
+  "src": "img/first-aid-wilderness-survival/deep-dive-emergencies-1.webp",
+  "alt": "Adrenaline",
+  "credit": "AlyInWikiWonderland · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Epinephrine_chemical_structure.svg",
+  "w": 330,
+  "h": 180
+ },
+ "first-aid-wilderness-survival/deep-dive-emergencies-2": {
+  "src": "img/first-aid-wilderness-survival/deep-dive-emergencies-2.webp",
+  "alt": "Nosebleed",
+  "credit": "User:Ragesoss · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Young_child_with_nosebleed%2C_smiling_cropped.jpg",
+  "w": 500,
+  "h": 604
+ },
+ "first-aid-wilderness-survival/deep-dive-emergencies-3": {
+  "src": "img/first-aid-wilderness-survival/deep-dive-emergencies-3.webp",
+  "alt": "Carbon monoxide poisoning",
+  "credit": "Benjah-bmm27 · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Carbon-monoxide-3D-balls.png",
+  "w": 500,
+  "h": 253
+ },
+ "first-aid-wilderness-survival/extra-depth-ii-1": {
+  "src": "img/first-aid-wilderness-survival/extra-depth-ii-1.webp",
+  "alt": "Cotton",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:CottonPlant.JPG",
+  "w": 500,
+  "h": 357
+ },
+ "first-aid-wilderness-survival/extra-depth-ii-2": {
+  "src": "img/first-aid-wilderness-survival/extra-depth-ii-2.webp",
+  "alt": "Heat stroke",
+  "credit": "Neill (Sgt), No 1 Army Film & Photographic Unit · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:The_British_Army_in_the_Middle_East_1943_E26027.jpg",
+  "w": 330,
+  "h": 327
+ },
+ "first-aid-wilderness-survival/extra-depth-ii-3": {
+  "src": "img/first-aid-wilderness-survival/extra-depth-ii-3.webp",
+  "alt": "Myocardial infarction",
+  "credit": "Blausen Medical Communications, Inc. · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Blausen_0463_HeartAttack.png",
+  "w": 480,
+  "h": 640
+ },
+ "first-aid-wilderness-survival/extra-depth-ii-4": {
+  "src": "img/first-aid-wilderness-survival/extra-depth-ii-4.webp",
+  "alt": "Navigation",
+  "credit": "Deerpeter · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Kaart_Lezen.jpg",
+  "w": 500,
+  "h": 281
+ },
+ "first-aid-wilderness-survival/extra-depth-ii-5": {
+  "src": "img/first-aid-wilderness-survival/extra-depth-ii-5.webp",
+  "alt": "Avalanche",
+  "credit": "Chagai at English Wikipedia · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Avalanche_on_Everest.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "flags-currencies-transit/extra-depth-ii-4": {
+  "src": "img/flags-currencies-transit/extra-depth-ii-4.webp",
+  "alt": "Petrodollar recycling",
+  "credit": "U.S. Energy Information Administration (edited by Patrug) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Opecrev.gif",
+  "w": 330,
+  "h": 256
+ },
+ "food-agricultural-supply-chains/farm-to-fork-1": {
+  "src": "img/food-agricultural-supply-chains/farm-to-fork-1.webp",
+  "alt": "Cold chain",
+  "credit": "GiveWell · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:VillageReach_vaccine_cold_chain.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "food-agricultural-supply-chains/systems-risks-1": {
+  "src": "img/food-agricultural-supply-chains/systems-risks-1.webp",
+  "alt": "Groundwater depletion",
+  "credit": "RCraig09 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:1960-_Groundwater_loss_-_depletion_-_Central_Valley_of_California.svg",
+  "w": 500,
+  "h": 282
+ },
+ "food-agricultural-supply-chains/farm-to-table-1": {
+  "src": "img/food-agricultural-supply-chains/farm-to-table-1.webp",
+  "alt": "Crop yield",
+  "credit": "Our World In Data · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Agricultural_yields_in_key_crops_per_hectare_since_1961%2C_OWID.svg",
+  "w": 330,
+  "h": 233
+ },
+ "food-agricultural-supply-chains/farm-to-table-2": {
+  "src": "img/food-agricultural-supply-chains/farm-to-table-2.webp",
+  "alt": "Ripening",
+  "credit": "Dominique Hessel · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Veraison_Cabernet_Sauvignon.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "food-agricultural-supply-chains/deep-dive-farm-to-fork-1": {
+  "src": "img/food-agricultural-supply-chains/deep-dive-farm-to-fork-1.webp",
+  "alt": "Palm oil",
+  "credit": "Achim Raschka · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Palm_oil.jpg",
+  "w": 500,
+  "h": 462
+ },
+ "food-agricultural-supply-chains/deep-dive-farm-to-fork-2": {
+  "src": "img/food-agricultural-supply-chains/deep-dive-farm-to-fork-2.webp",
+  "alt": "Food miles",
+  "credit": "Caroline Tandy · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Food_miles_-_geograph.org.uk_-_339222.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "food-agricultural-supply-chains/deep-dive-farm-to-fork-3": {
+  "src": "img/food-agricultural-supply-chains/deep-dive-farm-to-fork-3.webp",
+  "alt": "List of food labeling regulations",
+  "credit": "Whoisjohngalt · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Fuji_apple_with_PLU_code.jpg",
+  "w": 480,
+  "h": 640
+ },
+ "food-agricultural-supply-chains/extra-depth-ii-1": {
+  "src": "img/food-agricultural-supply-chains/extra-depth-ii-1.webp",
+  "alt": "Farm-to-table",
+  "credit": "Sarah Stierch · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Kendall-Jackson_May_Farm-To-Table_Dinner_-_Stierch_08.jpg",
+  "w": 427,
+  "h": 640
+ },
+ "food-agricultural-supply-chains/extra-depth-ii-2": {
+  "src": "img/food-agricultural-supply-chains/extra-depth-ii-2.webp",
+  "alt": "Local food",
+  "credit": "CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Marylebone_Farmers_Market_2005.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "food-agricultural-supply-chains/extra-depth-ii-3": {
+  "src": "img/food-agricultural-supply-chains/extra-depth-ii-3.webp",
+  "alt": "Food hubs",
+  "credit": "Scoid · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Food_hub_concept.svg",
+  "w": 500,
+  "h": 354
+ },
+ "food-agricultural-supply-chains/extra-depth-ii-4": {
+  "src": "img/food-agricultural-supply-chains/extra-depth-ii-4.webp",
+  "alt": "Fortification",
+  "credit": "John Scofield · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Castillo_San_Felipe_del_Morro_%2810_of_1%29.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "food-agricultural-supply-chains/extra-depth-ii-5": {
+  "src": "img/food-agricultural-supply-chains/extra-depth-ii-5.webp",
+  "alt": "Rice",
+  "credit": "China News Service · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg",
+  "w": 330,
+  "h": 186
+ },
+ "french-vocabulary-idioms/everyday-expressions-1": {
+  "src": "img/french-vocabulary-idioms/everyday-expressions-1.webp",
+  "alt": "Please",
+  "credit": "Les Chatfield from Brighton, England · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Southdown_bus_199_%28KUF_199F%29%2C_2009_Amberley_Bus_Day.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "french-vocabulary-idioms/everyday-french-1": {
+  "src": "img/french-vocabulary-idioms/everyday-french-1.webp",
+  "alt": "False friend",
+  "credit": "Google, cmglee · Apache License 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:False_friends%2C_who_and_where.svg",
+  "w": 500,
+  "h": 375
+ },
+ "french-vocabulary-idioms/more-essentials-1": {
+  "src": "img/french-vocabulary-idioms/more-essentials-1.webp",
+  "alt": "À la carte",
+  "credit": "Sphilbrick · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Steak_%C3%A0_la_carte.jpg",
+  "w": 500,
+  "h": 266
+ },
+ "french-vocabulary-idioms/more-essentials-2": {
+  "src": "img/french-vocabulary-idioms/more-essentials-2.webp",
+  "alt": "Nasal vowel",
+  "credit": "Kwamikagami · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:IPA_Unicode_0x0303.svg",
+  "w": 330,
+  "h": 330
+ },
+ "french-vocabulary-idioms/idioms-slang-1": {
+  "src": "img/french-vocabulary-idioms/idioms-slang-1.webp",
+  "alt": "Boulot",
+  "credit": "JGS25 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Boulot%2C_le_lavoir-abreuvoir_et_l%27%C3%A9glise.jpg",
+  "w": 330,
+  "h": 248
+ },
+ "french-vocabulary-idioms/deep-dive-french-in-use-3": {
+  "src": "img/french-vocabulary-idioms/deep-dive-french-in-use-3.webp",
+  "alt": "Mille-feuille",
+  "credit": "Zantastik · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Mille-feuille_fran%C3%A7ais_1.jpg",
+  "w": 330,
+  "h": 173
+ },
+ "french-vocabulary-idioms/extra-depth-4": {
+  "src": "img/french-vocabulary-idioms/extra-depth-4.webp",
+  "alt": "Negation",
+  "credit": "WatchduckYou can name the author as \"T. Piesk\", \"Tilman Piesk\" or \"Watchduck\". · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Venn10.svg",
+  "w": 330,
+  "h": 330
+ },
+ "general-knowledge/everyday-facts-worth-kno-2": {
+  "src": "img/general-knowledge/everyday-facts-worth-kno-2.webp",
+  "alt": "List of river systems by length",
+  "credit": "CC BY 1.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Nile.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "general-knowledge/languages-1": {
+  "src": "img/general-knowledge/languages-1.webp",
+  "alt": "Mandarin Chinese",
+  "credit": "LiliCharlie (user name) · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Guanhua_swapped.svg",
+  "w": 500,
+  "h": 450
+ },
+ "general-knowledge/languages-2": {
+  "src": "img/general-knowledge/languages-2.webp",
+  "alt": "Urdu",
+  "credit": "Syed Wamiq Ahmed Hashmi · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Urdu_example.svg",
+  "w": 500,
+  "h": 499
+ },
+ "general-knowledge/languages-3": {
+  "src": "img/general-knowledge/languages-3.webp",
+  "alt": "Cree",
+  "credit": "Noahedits · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Cree_map.svg",
+  "w": 500,
+  "h": 252
+ },
+ "general-knowledge/food-cuisine-1": {
+  "src": "img/general-knowledge/food-cuisine-1.webp",
+  "alt": "Pizza",
+  "credit": "igorovsyannykov · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg",
+  "w": 500,
+  "h": 334
+ },
+ "general-knowledge/food-cuisine-2": {
+  "src": "img/general-knowledge/food-cuisine-2.webp",
+  "alt": "Peking duck",
+  "credit": "City Foodsters · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Peking_Duck%2C_2014_%2802%29.jpg",
+  "w": 330,
+  "h": 231
+ },
+ "general-knowledge/food-cuisine-3": {
+  "src": "img/general-knowledge/food-cuisine-3.webp",
+  "alt": "Hamburger",
+  "credit": "Hongreddotbrewhouse · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "general-knowledge/food-cuisine-4": {
+  "src": "img/general-knowledge/food-cuisine-4.webp",
+  "alt": "Donair",
+  "credit": "Paulo O from Halifax, Canada · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Donair_and_Poutine_%2843774635500%29.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "general-knowledge/food-cuisine-5": {
+  "src": "img/general-knowledge/food-cuisine-5.webp",
+  "alt": "Tagine",
+  "credit": "BBouchra00 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Tajine-marocain-un-plat-varie-et-sain_%28cropped%29.jpg",
+  "w": 500,
+  "h": 543
  }
 }

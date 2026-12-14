@@ -1,6 +1,6 @@
 ---
 id: asia-the-pacific-3
-title: Saudi Arabia, Iran and Iraq's rivers
+title: The Middle East's powers and Australia's empty heart
 unit: asia-the-pacific
 visuals: photo:Geography of Australia | map:Saudi Arabia ; Palestine ; Australia ; Jordan ; Israel ; Syria ; Egypt ; Iraq ; Iran | links
 builds_on: asia-the-pacific-2
@@ -10,106 +10,53 @@ builds_on: asia-the-pacific-2
 
 In this lesson: Saudi Arabia, Iran, Iraq's rivers, Israel and Palestine, Turkey bridge, Egypt's Nile and Australia geography.
 
+The Middle East holds the world's largest oil reserves, three of its great religions and some of its most persistent conflicts. Australia, at the other end of this course, is a whole continent whose geography explains why almost everyone lives on the coast.
+
 ## The basic idea
 
-What shapes Saudi Arabia's economy? Oil reserves and the holy cities of Mecca and Medina.
+Five countries dominate the Middle East. Saudi Arabia holds some of the world's largest oil reserves and the two holiest cities of Islam, Mecca and Medina; it is a Sunni monarchy. Iran, across the Persian Gulf, is a large, mostly Shia country with a long Persian history, ruled by clerics since the 1979 revolution; rivalry between Saudi Arabia and Iran shapes conflicts across the region. Turkey bridges Europe and Asia and controls the straits to the Black Sea.
 
-What is notable about Iran's geography? A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz.
+Rivers made the oldest civilisations. Iraq is ancient Mesopotamia, the land between the Tigris and Euphrates, where writing and cities first appeared. Egypt is the gift of the Nile: about 95 percent of Egyptians live along its narrow valley and delta, surrounded by desert.
 
-Why are the Tigris and Euphrates crucial? They created Mesopotamian farming and still supply Iraq and Syria.
-
-What are the main geographic features of the dispute? A small territory with Jerusalem, the West Bank and Gaza, the Jordan River and limited water.
-
-Why is Turkey strategically located? It spans Europe and Asia, controlling the Bosporus and Dardanelles.
-
-Why does Egypt depend on the Nile? About 95% of the population lives on the Nile's banks within the desert.
-
-Where do most Australians live? On the coast, mainly the southeast, because the interior is arid.
+Israel and Palestine are at the centre of the region's longest conflict: two peoples claim the same land between the Jordan River and the Mediterranean, including Jerusalem, holy to Jews, Christians and Muslims.
 
 ## How it works
 
-Saudi Arabia: Hajj brings millions yearly.
-
-Iran: Mountains protected it historically.
-
-Iraq's rivers: Turkish dams cut flow.
-
-Israel and Palestine: Holy sites and borders overlap.
-
-Turkey bridge: Montreux Convention governs warships.
-
-Egypt's Nile: Aswan Dam regulates flow.
-
-Australia geography: Water and climate set settlement.
+Australia is the driest inhabited continent. Its interior, the Outback, is desert and dry grassland, so about 85 percent of Australians live within 50 km of the coast, mostly in the south-east from Brisbane through Sydney to Melbourne and Adelaide, plus Perth in the far west. It is very old, flat and isolated, which is why it has unique animals like kangaroos and koalas.
 
 ## Watch out for
 
-Saudi Arabia: Vision 2030 seeks diversification.
-
-Iran: Water scarcity affects cities.
-
-Iraq's rivers: Water disputes rise.
-
-Israel and Palestine: Settlements and security shape talks.
-
-Turkey bridge: Straits are chokepoints.
-
-Egypt's Nile: Ethiopian upstream dams worry Cairo.
-
-Australia geography: Droughts and bushfires are frequent.
+Saudi Arabia is mostly Sunni; Iran is mostly Shia. Mesopotamia means between the rivers. Australia's capital is Canberra, not Sydney.
 
 ## Questions
 
-Type: recall
-Q: What shapes Saudi Arabia's economy?
-A: Oil reserves and the holy cities of Mecca and Medina.
-Choices: Rugged terrain isolated groups, giving over 800 languages. ; Its glaciers feed rivers like the Indus, Ganges, Yangtze and Mekong used by about a billion people.
-Why: Hajj brings millions yearly. Vision 2030 seeks diversification.
+Type: short
+Q: Why is Egypt called the gift of the Nile?
+A: Almost all Egyptians live and farm along the Nile's narrow valley and delta, surrounded by desert.
+Also: most Egyptians live along the Nile
+Why: About 95 percent of its people live there.
 
 Type: recall
-Q: What is notable about Iran's geography?
-A: A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz.
-Choices: Irrigation from the Indus basin supports most of its agriculture. ; Huge oil, gas and mineral reserves but harsh cold and distance.
-Why: Mountains protected it historically. Water scarcity affects cities.
+Q: Why do about 85 percent of Australians live near the coast?
+A: The interior is desert and dry grassland with little water, while the coasts, especially the south-east, have better rainfall and climate.
+Why: Australia is the driest inhabited continent.
+
+Type: short
+Q: Which ancient region, the land between two rivers, is now mostly Iraq?
+A: Mesopotamia, between the Tigris and Euphrates.
+Also: Mesopotamia
+Why: Writing and the first cities appeared there.
 
 Type: recall
-Q: Why are the Tigris and Euphrates crucial?
-A: They created Mesopotamian farming and still supply Iraq and Syria.
-Choices: An archipelago of more than 7,000 islands in a typhoon belt. ; Oil reserves and the holy cities of Mecca and Medina.
-Why: Turkish dams cut flow. Water disputes rise.
+Q: Why does the rivalry between Saudi Arabia and Iran matter across the Middle East?
+A: They are the leading Sunni and Shia powers, and they back opposing sides in conflicts in countries like Yemen, Syria, Iraq and Lebanon.
+Why: Religion, oil and power combine in the rivalry.
 
-Type: recall
-Q: What are the main geographic features of the dispute?
-A: A small territory with Jerusalem, the West Bank and Gaza, the Jordan River and limited water.
-Choices: The world's largest coral system off Queensland, about 2,300 km long. ; A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz.
-Why: Holy sites and borders overlap. Settlements and security shape talks.
-
-Type: recall
-Q: Why is Turkey strategically located?
-A: It spans Europe and Asia, controlling the Bosporus and Dardanelles.
-Choices: Over 17,000 islands on the Pacific Ring of Fire, with many volcanoes. ; Fertile alluvial soil and monsoon rain support intensive farming.
-Why: Montreux Convention governs warships. Straits are chokepoints.
-
-Type: recall
-Q: Why does Egypt depend on the Nile?
-A: About 95% of the population lives on the Nile's banks within the desert.
-Choices: Oil reserves and the holy cities of Mecca and Medina. ; Irrigation from the Indus basin supports most of its agriculture.
-Why: Aswan Dam regulates flow. Ethiopian upstream dams worry Cairo.
-
-Type: recall
-Q: Where do most Australians live?
-A: On the coast, mainly the southeast, because the interior is arid.
-Choices: A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz. ; It runs through six countries, feeding rice deltas and fisheries for about 60 million people.
-Why: Water and climate set settlement. Droughts and bushfires are frequent.
+Type: short
+Q: Which city is holy to Jews, Christians and Muslims and claimed by both Israelis and Palestinians?
+A: Jerusalem.
+Why: It holds the Western Wall, the Church of the Holy Sepulchre and Al-Aqsa Mosque.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Saudi Arabia, Iran, Iraq's rivers, Israel and Palestine).
-Model: What shapes Saudi Arabia's economy? Oil reserves and the holy cities of Mecca and Medina. What is notable about Iran's geography? A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz. Why are the Tigris and Euphrates crucial? They created Mesopotamian farming and still supply Iraq and Syria.
-
-Type: explain
-Q: Compare Saudi Arabia and Iran. What is each one, and what is the key difference between them?
-Model: What shapes Saudi Arabia's economy? Oil reserves and the holy cities of Mecca and Medina. What is notable about Iran's geography? A high plateau ringed by mountains, controlling the northern Persian Gulf and Hormuz.
-
-Type: explain
-Q: Compare Iraq's rivers and Israel and Palestine. What is each one, and what is the key difference between them?
-Model: Why are the Tigris and Euphrates crucial? They created Mesopotamian farming and still supply Iraq and Syria. What are the main geographic features of the dispute? A small territory with Jerusalem, the West Bank and Gaza, the Jordan River and limited water.
+Q: In two to four sentences of your own, explain how water shaped the earliest civilisations of the Middle East.
+Model: In a dry region, rivers were the only reliable water. The Tigris and Euphrates in Mesopotamia and the Nile in Egypt let people farm, so cities, writing and states first appeared there. Even today most Egyptians and Iraqis live near those rivers.
