@@ -4,9 +4,13 @@
   python3 tools/pack_images.py starter     -> data/pack-g-<group>.json for Starter course photos, and data/packs.json"""
 import base64, glob, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+import hashlib
+_bh = os.path.join(ROOT, 'tools', 'photo_block_hash.txt')
+BLOCK = {l.strip() for l in open(_bh) if l.strip()} if os.path.exists(_bh) else set()
+ok = lambda f: hashlib.md5(open(f, 'rb').read()).hexdigest() not in BLOCK   # photos turned down by eye never ship
 def b64(f): return 'data:image/webp;base64,' + base64.b64encode(open(f, 'rb').read()).decode()
 def write(name, files):
-    out = {os.path.relpath(f, ROOT): b64(f) for f in files}
+    out = {os.path.relpath(f, ROOT): b64(f) for f in files if ok(f)}
     p = os.path.join(ROOT, 'data', f'pack-{name}.json'); json.dump(out, open(p, 'w'), separators=(',', ':'))
     print(name, len(out), os.path.getsize(p) // 1024, 'KB')
 def starter():
