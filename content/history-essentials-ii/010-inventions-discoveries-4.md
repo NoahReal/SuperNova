@@ -2,7 +2,7 @@
 id: inventions-discoveries-4
 title: X-rays, Airplane and Theory of relativity
 unit: inventions-discoveries
-visuals: cmap:X-rays ; Airplane ; Theory of relativity ; Insulin ; Television ; Penicillin ; Jet engine | links
+visuals: photo:X-ray | links
 builds_on: inventions-discoveries-3
 ---
 

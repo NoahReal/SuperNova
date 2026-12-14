@@ -2,7 +2,7 @@
 id: civilizations-4
 title: Maya, Gupta Empire and Byzantine Empire
 unit: civilizations
-visuals: cmap:Maya ; Gupta Empire ; Byzantine Empire ; Islamic Caliphates ; Tang Dynasty ; Kingdom of Aksum ; Ghana, Mali and Songhai empires | map:Ghana ; Mali | links
+visuals: photo:Gupta Empire | map:Ghana ; Mali | links
 builds_on: civilizations-3
 ---
 

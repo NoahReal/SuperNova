@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Spoilage, Food hubs and Wholesale
 unit: extra-depth-ii
-visuals: cmap:Spoilage ; Food hubs ; Wholesale ; Distributor ; Contract farming ; Cooperatives ; Price takers ; Futures hedging | links
+visuals: photo:Food hubs | links
 builds_on: extra-depth-ii-2
 ---
 

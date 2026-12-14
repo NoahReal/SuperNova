@@ -2,7 +2,7 @@
 id: everyday-expressions-1
 title: Bonjour vs Salut, S'il vous plaît and Je voudrais
 unit: everyday-expressions
-visuals: cmap:Bonjour vs Salut ; S'il vous plaît ; Je voudrais ; Avoir faim and froid ; Il y a | links
+visuals: photo:Please | links
 ---
 
 ## Why it matters

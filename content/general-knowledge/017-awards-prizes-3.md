@@ -2,7 +2,7 @@
 id: awards-prizes-3
 title: Ballon d'Or, Order of Canada and Victoria Cross
 unit: awards-prizes
-visuals: cmap:Ballon d'Or ; Order of Canada ; Victoria Cross ; Time Person of the Year ; Pritzker Prize ; Michelin stars | map:Canada | links
+visuals: photo:Ballon d'Or | map:Canada | links
 builds_on: awards-prizes-2
 ---
 

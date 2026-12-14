@@ -2,7 +2,7 @@
 id: languages-3
 title: Turkish, Latin and Mi'kmaw
 unit: languages
-visuals: cmap:Turkish ; Latin ; Mi'kmaw ; Cree ; Inuktitut ; Gaelic (Scottish) ; Esperanto ; Sign languages | map:Canada | links
+visuals: photo:Cree | map:Canada | links
 builds_on: languages-2
 ---
 

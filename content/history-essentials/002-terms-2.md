@@ -2,7 +2,7 @@
 id: terms-2
 title: Constitutional monarchy, Republic and Fascism
 unit: terms
-visuals: cmap:Constitutional monarchy ; Republic ; Fascism ; Communism ; Cold War ; Iron Curtain | map:Germany ; Canada ; Italy | links
+visuals: photo:Fascism | map:Germany ; Canada ; Italy | links
 builds_on: terms-1
 ---
 

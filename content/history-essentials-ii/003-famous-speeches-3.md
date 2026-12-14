@@ -2,7 +2,7 @@
 id: famous-speeches-3
 title: Just Watch Me, Tear Down This Wall and Terry Fox's Marathon of Hope…
 unit: famous-speeches
-visuals: cmap:Just Watch Me ; Tear Down This Wall ; Terry Fox's Marathon of Hope remarks ; Apology for residential schools ; Yes We Can ; Malala at the UN | map:Canada | links
+visuals: photo:Just watch me | map:Canada | links
 builds_on: famous-speeches-2
 ---
 

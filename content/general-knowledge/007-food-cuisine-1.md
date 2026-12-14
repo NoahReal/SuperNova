@@ -2,7 +2,7 @@
 id: food-cuisine-1
 title: Pizza, Pasta and Sushi
 unit: food-cuisine
-visuals: cmap:Pizza ; Pasta ; Sushi ; Ramen ; Tacos ; Curry ; Dim sum | links
+visuals: photo:Pizza | links
 ---
 
 ## Why it matters

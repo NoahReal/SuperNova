@@ -1,6 +1,6 @@
 ---
 id: sub-saharan-africa-9
-title: Bulawayo, Maputo and Antananarivo
+title: Southern Africa's ports and islands
 unit: sub-saharan-africa
 visuals: cmap:Bulawayo ; Maputo ; Antananarivo ; Port Louis | map:Mozambique ; Madagascar ; Mauritius ; Zimbabwe | links
 builds_on: sub-saharan-africa-8
@@ -11,98 +11,53 @@ photo_from: international-cities/sub-saharan-africa-9
 
 In this lesson: Bulawayo, Maputo, Antananarivo and Port Louis.
 
+This lesson covers four very different cities in southern Africa and the Indian Ocean: an industrial city, a Portuguese-built port, the capital of a unique island and the capital of one of Africa's richest countries.
+
 ## The basic idea
 
-Where is Bulawayo, and what is it best known for? Zimbabwe. A city of grand colonial buildings near Matobo hills.
+Bulawayo, Zimbabwe's second city, was the capital of the Ndebele kingdom before colonial rule and later an industrial and railway hub; it suffered heavily in the country's economic crisis.
 
-Where is Maputo, and what is it best known for? Mozambique. An Art Deco Indian Ocean capital.
-
-Where is Antananarivo, and what is it best known for? Madagascar. A hillside capital on an island with unique wildlife.
-
-Where is Port Louis, and what is it best known for? Mauritius. A harbour capital in an island nation.
+Maputo, Mozambique's capital, was built by the Portuguese as Lourenço Marques and has a large natural bay. After independence in 1975, a civil war lasted until 1992. Its port is a key outlet for South Africa's mining region, and Mozambique has large offshore gas reserves, though an insurgency in the north has delayed projects.
 
 ## How it works
 
-Bulawayo: Bulawayo sits on open plains, at about 20.15°S, 28.6°E. Place it on the map before you recall the country.
+Antananarivo, the capital of Madagascar, sits in the island's central highlands. Madagascar split from other land masses so long ago that about 90 percent of its wildlife, including all lemurs, lives nowhere else. Its people descend from both Africans and Austronesian settlers from today's Indonesia, who crossed the Indian Ocean around 1,500 years ago, which is why the Malagasy language is related to languages of Borneo. Deforestation threatens its unique forests.
 
-Maputo: Maputo sits on a coast, as a major port and as a national capital, at about 25.95°S, 32.6°E. Place it on the map before you recall the country.
-
-Antananarivo: Antananarivo sits near mountains and as a national capital, at about 18.9°S, 47.5°E. Place it on the map before you recall the country.
-
-Port Louis: Port Louis sits on an island, on a coast, as a major port and as a national capital, at about 20.15°S, 57.5°E. Place it on the map before you recall the country.
+Port Louis, capital of Mauritius, leads one of Africa's success stories. Mauritius, an island with no original inhabitants, was settled by the Dutch, French and British, with enslaved Africans and indentured workers from India; it is now a stable democracy with one of Africa's highest incomes, built on sugar, textiles, tourism and finance. It was the only home of the dodo, extinct by the late 1600s.
 
 ## Watch out for
 
-Bulawayo: Anchor Bulawayo to Zimbabwe first, then to what it is known for.
-
-Maputo: Anchor Maputo to Mozambique first, then to what it is known for.
-
-Antananarivo: Anchor Antananarivo to Madagascar first, then to what it is known for.
-
-Port Louis: Anchor Port Louis to Mauritius first, then to what it is known for.
+Maputo was called Lourenço Marques. The Malagasy language is related to languages of Indonesia, not mainland Africa. The dodo lived only on Mauritius.
 
 ## Questions
 
 Type: recall
-Q: Where is Bulawayo, and what is it best known for?
-A: Zimbabwe. A city of grand colonial buildings near Matobo hills.
-Choices: Mali. A legendary Saharan trading and scholarly centre. ; Uganda. An airport city on Lake Victoria.
-Why: Bulawayo sits on open plains, at about 20.15°S, 28.6°E. Place it on the map before you recall the country. Anchor Bulawayo to Zimbabwe first, then to what it is known for.
+Q: Why is the Malagasy language related to languages of Borneo rather than of mainland Africa?
+A: Madagascar was settled partly by Austronesian people from today's Indonesia who crossed the Indian Ocean around 1,500 years ago.
+Why: Africans also settled there, so the people descend from both.
+
+Type: short
+Q: On which island did the dodo live?
+A: Mauritius.
+Why: It was extinct by the late 1600s.
 
 Type: recall
-Q: Where is Maputo, and what is it best known for?
-A: Mozambique. An Art Deco Indian Ocean capital.
-Choices: Liberia. Named for US president James Monroe. ; Somalia. A long-standing Indian Ocean port and capital.
-Why: Maputo sits on a coast, as a major port and as a national capital, at about 25.95°S, 32.6°E. Place it on the map before you recall the country. Anchor Maputo to Mozambique first, then to what it is known for.
-
-Type: recall
-Q: Where is Antananarivo, and what is it best known for?
-A: Madagascar. A hillside capital on an island with unique wildlife.
-Choices: South Africa. Cape Dutch architecture and wine estates. ; Ethiopia. The African Union capital and coffee culture at high altitude.
-Why: Antananarivo sits near mountains and as a national capital, at about 18.9°S, 47.5°E. Place it on the map before you recall the country. Anchor Antananarivo to Madagascar first, then to what it is known for.
-
-Type: recall
-Q: Where is Port Louis, and what is it best known for?
-A: Mauritius. A harbour capital in an island nation.
-Choices: Kenya. A capital beside a national park with wild giraffes. ; Uganda. A hill city near Lake Victoria.
-Why: Port Louis sits on an island, on a coast, as a major port and as a national capital, at about 20.15°S, 57.5°E. Place it on the map before you recall the country. Anchor Port Louis to Mauritius first, then to what it is known for.
+Q: How did Mauritius become one of Africa's richest countries?
+A: Through stable democracy and a mix of sugar, textiles, tourism and finance.
+Why: It had no original inhabitants before European settlement.
 
 Type: short
-Q: Which city is known for this: a city of grand colonial buildings near Matobo hills?
-A: Bulawayo, Zimbabwe.
-Also: Bulawayo
-Choices: Entebbe, Uganda. ; Kigali, Rwanda.
-Why: Bulawayo sits on open plains, at about 20.15°S, 28.6°E. Place it on the map before you recall the country. Anchor Bulawayo to Zimbabwe first, then to what it is known for.
+Q: What was Maputo called under Portuguese rule?
+A: Lourenço Marques.
+Also: Lourenco Marques
+Why: Mozambique became independent in 1975.
 
 Type: short
-Q: Which city is known for this: an Art Deco Indian Ocean capital?
-A: Maputo, Mozambique.
-Also: Maputo
-Choices: Mombasa, Kenya. ; Livingstone, Zambia.
-Why: Maputo sits on a coast, as a major port and as a national capital, at about 25.95°S, 32.6°E. Place it on the map before you recall the country. Anchor Maputo to Mozambique first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: a hillside capital on an island with unique wildlife?
-A: Antananarivo, Madagascar.
-Also: Antananarivo
-Choices: Timbuktu, Mali. ; Bamako, Mali.
-Why: Antananarivo sits near mountains and as a national capital, at about 18.9°S, 47.5°E. Place it on the map before you recall the country. Anchor Antananarivo to Madagascar first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: a harbour capital in an island nation?
-A: Port Louis, Mauritius.
-Also: Port Louis
-Choices: Kinshasa, Democratic Republic of the Congo. ; Freetown, Sierra Leone.
-Why: Port Louis sits on an island, on a coast, as a major port and as a national capital, at about 20.15°S, 57.5°E. Place it on the map before you recall the country. Anchor Port Louis to Mauritius first, then to what it is known for.
+Q: About what share of Madagascar's wildlife lives nowhere else?
+A: About 90 percent.
+Also: 90 percent ; most
+Why: It evolved in isolation for millions of years.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Bulawayo, Maputo, Antananarivo, Port Louis).
-Model: Where is Bulawayo, and what is it best known for? Zimbabwe. A city of grand colonial buildings near Matobo hills. Where is Maputo, and what is it best known for? Mozambique. An Art Deco Indian Ocean capital. Where is Antananarivo, and what is it best known for? Madagascar. A hillside capital on an island with unique wildlife.
-
-Type: explain
-Q: Compare Bulawayo and Maputo. What is each one, and what is the key difference between them?
-Model: Where is Bulawayo, and what is it best known for? Zimbabwe. A city of grand colonial buildings near Matobo hills. Where is Maputo, and what is it best known for? Mozambique. An Art Deco Indian Ocean capital.
-
-Type: explain
-Q: Compare Antananarivo and Port Louis. What is each one, and what is the key difference between them?
-Model: Where is Antananarivo, and what is it best known for? Madagascar. A hillside capital on an island with unique wildlife. Where is Port Louis, and what is it best known for? Mauritius. A harbour capital in an island nation.
+Q: In two to four sentences of your own, explain why islands like Madagascar and Mauritius are so distinctive.
+Model: Long isolation let unique plants and animals evolve, like Madagascar's lemurs and Mauritius's dodo. Their peoples arrived by sea from different places, mixing African, Asian and European origins. As a result their cultures, languages and wildlife are unlike anywhere else.

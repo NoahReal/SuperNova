@@ -2,7 +2,7 @@
 id: units-measures-2
 title: Pound vs kilogram, Litre vs gallon and Light-year
 unit: units-measures
-visuals: cmap:Pound vs kilogram ; Litre vs gallon ; Light-year ; Nautical mile and knot ; Byte ; Metrication in Canada | map:Canada | links
+visuals: photo:Nautical mile | map:Canada | links
 builds_on: units-measures-1
 ---
 

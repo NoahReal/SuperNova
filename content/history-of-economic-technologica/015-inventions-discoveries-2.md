@@ -2,7 +2,7 @@
 id: inventions-discoveries-2
 title: Light bulb, War of the currents and Powered flight
 unit: inventions-discoveries
-visuals: cmap:Light bulb ; War of the currents ; Powered flight ; Radioactivity (deep dive) ; Relativity (deep dive) ; Penicillin (deep dive) ; Insulin (deep dive) | links
+visuals: photo:Electric light | links
 builds_on: inventions-discoveries-1
 photo_from: great-inventions-discoveries-bio/inventions-discoveries-2
 ---

@@ -2,7 +2,7 @@
 id: deep-dive-french-in-use-3
 title: Mille-feuille, Avoir un chat dans la gorge and Coûter les yeux de la tête
 unit: deep-dive-french-in-use
-visuals: cmap:Mille-feuille ; Avoir un chat dans la gorge ; Coûter les yeux de la tête ; Passer du coq à l'âne ; Tomber dans les pommes ; Les faux amis | links
+visuals: photo:Mille-feuille | links
 builds_on: deep-dive-french-in-use-2
 ---
 

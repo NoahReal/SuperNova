@@ -2,7 +2,7 @@
 id: inventions-discoveries-3
 title: Anesthesia, Pasteurisation and germ theory and Dynamite
 unit: inventions-discoveries
-visuals: cmap:Anesthesia ; Pasteurisation and germ theory ; Dynamite ; Telephone ; Light bulb (practical) ; Automobile ; Radio | links
+visuals: photo:Pasteurization | links
 builds_on: inventions-discoveries-2
 ---
 

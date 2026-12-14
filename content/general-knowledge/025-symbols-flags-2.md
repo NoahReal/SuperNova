@@ -2,7 +2,7 @@
 id: symbols-flags-2
 title: Bald eagle, Union Jack and Tricolore
 unit: symbols-flags
-visuals: cmap:Bald eagle ; Union Jack ; Tricolore ; Rising sun ; Red star and hammer and sickle ; Olympic rings ; Red Cross / Crescent / Crystal | map:Ireland | links
+visuals: photo:Bald eagle | map:Ireland | links
 builds_on: symbols-flags-1
 ---
 

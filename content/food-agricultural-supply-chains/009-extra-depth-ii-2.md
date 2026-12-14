@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Port Vancouver, Churchill and Black Sea grain
 unit: extra-depth-ii
-visuals: cmap:Port Vancouver ; Churchill ; Black Sea grain ; Fertilizer supply ; Food miles ; Local food ; Imports Canada ; Seasonality | map:Ukraine ; Russia ; Mexico ; Canada | links
+visuals: photo:Local food | map:Ukraine ; Russia ; Mexico ; Canada | links
 builds_on: extra-depth-ii-1
 ---
 

@@ -2,7 +2,7 @@
 id: events-6
 title: Napoleonic Wars, War of 1812 and British abolition of slavery
 unit: events
-visuals: cmap:Napoleonic Wars ; War of 1812 ; British abolition of slavery ; Revolutions of 1848 ; American Civil War ; Charlottetown Conference ; Canadian Confederation ; Meiji Restoration | map:Canada ; Japan | links
+visuals: photo:War of 1812 | map:Canada ; Japan | links
 builds_on: events-5
 ---
 

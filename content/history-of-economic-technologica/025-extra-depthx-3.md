@@ -2,7 +2,7 @@
 id: extra-depthx-3
 title: Periodic table, Radioactivity and Computer
 unit: extra-depthx
-visuals: cmap:Periodic table ; Radioactivity ; Computer ; Turing ; Internet ; Transistor ; Steam | links
+visuals: photo:Periodic table | links
 builds_on: extra-depthx-2
 photo_from: great-inventions-discoveries-bio/extra-depth-3
 ---

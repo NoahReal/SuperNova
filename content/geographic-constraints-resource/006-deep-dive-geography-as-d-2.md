@@ -2,7 +2,7 @@
 id: deep-dive-geography-as-d-2
 title: Water wars, Indus Waters Treaty and Arctic resources
 unit: deep-dive-geography-as-d
-visuals: cmap:Water wars ; Indus Waters Treaty ; Arctic resources ; Antarctica claims ; Fertile crescent ; Dutch disease ; Rentier states ; Norway oil fund | map:Pakistan ; Ethiopia ; Norway ; India ; Egypt | links
+visuals: photo:Water conflict | map:Pakistan ; Ethiopia ; Norway ; India ; Egypt | links
 builds_on: deep-dive-geography-as-d-1
 ---
 

@@ -1,6 +1,6 @@
 ---
 id: sub-saharan-africa-4
-title: Yaoundé, Libreville and Kinshasa
+title: Central Africa's capitals: rainforest, oil and the Congo
 unit: sub-saharan-africa
 visuals: cmap:Yaoundé ; Libreville ; Kinshasa ; Luanda | map:Democratic Republic of the Congo ; Cameroon ; Guinea ; Angola ; Gabon | links
 builds_on: sub-saharan-africa-3
@@ -11,98 +11,53 @@ photo_from: international-cities/sub-saharan-africa-4
 
 In this lesson: Yaoundé, Libreville, Kinshasa and Luanda.
 
+Central Africa holds the world's second-largest rainforest and vast mineral wealth, yet many of its people are poor. Its capitals show why: oil and minerals concentrated in a few hands, and a history of brutal colonial rule.
+
 ## The basic idea
 
-Where is Yaoundé, and what is it best known for? Cameroon. The hilly capital of Cameroon.
-
-Where is Libreville, and what is it best known for? Gabon. A rainforest-edged capital on the Gulf of Guinea.
-
-Where is Kinshasa, and what is it best known for? Democratic Republic of the Congo. One of Africa's largest cities, facing Brazzaville across the Congo River.
-
-Where is Luanda, and what is it best known for? Angola. An oil-rich Atlantic capital.
+Kinshasa, capital of the Democratic Republic of the Congo, faces Brazzaville, capital of the Republic of the Congo, across the Congo River, the closest pair of capitals in the world apart from Rome and the Vatican. Kinshasa is one of the largest French-speaking cities in the world, with over 15 million people. The DRC was the private property of Belgium's King Leopold II from 1885 to 1908, when forced labour for rubber killed millions; today its cobalt, mined in the south-east, is essential for the world's batteries, while conflict continues in the east.
 
 ## How it works
 
-Yaoundé: Yaoundé sits in a tropical climate and as a national capital, at about 3.85°N, 11.5°E. Place it on the map before you recall the country.
+Luanda, Angola's capital, was a Portuguese colonial port and slave-trading hub for centuries. After independence in 1975, a civil war lasted until 2002; then an oil boom made Luanda briefly one of the most expensive cities in the world, while many residents lived in poverty.
 
-Libreville: Libreville sits on a coast, as a national capital and in a tropical climate, at about 0.4°N, 9.45°E. Place it on the map before you recall the country.
+Libreville, capital of Gabon, was founded in 1849 by freed slaves; its name means free town in French. Gabon is rich in oil and covered mostly by rainforest, and it protects a large share of Africa's forest elephants. The Bongo family ruled it from 1967 until a coup in 2023.
 
-Kinshasa: Kinshasa sits on a river, as a national capital and in a tropical climate, at about 4.3°S, 15.3°E. Place it on the map before you recall the country.
-
-Luanda: Luanda sits on a coast, as a major port and as a national capital, at about 8.85°S, 13.25°E. Place it on the map before you recall the country.
+Yaoundé, Cameroon's capital, sits on hills inland, while the economic centre is the port of Douala.
 
 ## Watch out for
 
-Yaoundé: Anchor Yaoundé to Cameroon first, then to what it is known for.
-
-Libreville: Anchor Libreville to Gabon first, then to what it is known for.
-
-Kinshasa: Anchor Kinshasa to Democratic Republic of the Congo first, then to what it is known for.
-
-Luanda: Anchor Luanda to Angola first, then to what it is known for.
+There are two Congos: the DRC, capital Kinshasa, and the Republic of the Congo, capital Brazzaville. Libreville means free town. Luanda is in Angola.
 
 ## Questions
 
+Type: recall
+Q: What happened in the Congo under King Leopold II from 1885 to 1908?
+A: It was his private property, and forced labour for rubber, with terrible violence, killed millions of people.
+Why: International outrage forced Belgium to take it over.
+
 Type: short
-Q: Where is Yaoundé, and what is it best known for?
-A: Cameroon. The hilly capital of Cameroon.
-Choices: Luanda, Angola. ; Kigali, Rwanda.
-Why: Yaoundé sits in a tropical climate and as a national capital, at about 3.85°N, 11.5°E. Place it on the map before you recall the country. Anchor Yaoundé to Cameroon first, then to what it is known for.
+Q: Which two capitals face each other across the Congo River?
+A: Kinshasa and Brazzaville.
+Also: Brazzaville and Kinshasa
+Why: They are the closest pair of capitals apart from Rome and the Vatican.
+
+Type: short
+Q: Which mineral from the DRC is essential for batteries?
+A: Cobalt.
+Why: The DRC produces most of the world's supply.
+
+Type: short
+Q: What does the name Libreville mean?
+A: Free town.
+Also: free town ; free city
+Why: Freed slaves founded it in 1849.
 
 Type: recall
-Q: Where is Libreville, and what is it best known for?
-A: Gabon. A rainforest-edged capital on the Gulf of Guinea.
-Choices: Mali. A Niger River capital and music hub. ; Eritrea. An Art Deco and modernist highland capital.
-Why: Libreville sits on a coast, as a national capital and in a tropical climate, at about 0.4°N, 9.45°E. Place it on the map before you recall the country. Anchor Libreville to Gabon first, then to what it is known for.
-
-Type: recall
-Q: Where is Kinshasa, and what is it best known for?
-A: Democratic Republic of the Congo. One of Africa's largest cities, facing Brazzaville across the Congo River.
-Choices: Zambia. The town at Victoria Falls on the Zambezi. ; Mali. A legendary Saharan trading and scholarly centre.
-Why: Kinshasa sits on a river, as a national capital and in a tropical climate, at about 4.3°S, 15.3°E. Place it on the map before you recall the country. Anchor Kinshasa to Democratic Republic of the Congo first, then to what it is known for.
-
-Type: short
-Q: Where is Luanda, and what is it best known for?
-A: Angola. An oil-rich Atlantic capital.
-Choices: Namibia. Desert dunes meeting the Atlantic. ; Addis Ababa, Ethiopia.
-Why: Luanda sits on a coast, as a major port and as a national capital, at about 8.85°S, 13.25°E. Place it on the map before you recall the country. Anchor Luanda to Angola first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: the hilly capital of Cameroon?
-A: Yaoundé, Cameroon.
-Also: Yaoundé
-Choices: Cape Town, South Africa. ; Cameroon. The hilly capital of Cameroon.
-Why: Yaoundé sits in a tropical climate and as a national capital, at about 3.85°N, 11.5°E. Place it on the map before you recall the country. Anchor Yaoundé to Cameroon first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: a rainforest-edged capital on the Gulf of Guinea?
-A: Libreville, Gabon.
-Also: Libreville
-Choices: Asmara, Eritrea. ; Gqeberha, South Africa.
-Why: Libreville sits on a coast, as a national capital and in a tropical climate, at about 0.4°N, 9.45°E. Place it on the map before you recall the country. Anchor Libreville to Gabon first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: one of Africa's largest cities, facing Brazzaville across the Congo River?
-A: Kinshasa, Democratic Republic of the Congo.
-Also: Kinshasa
-Choices: Freetown, Sierra Leone. ; Kampala, Uganda.
-Why: Kinshasa sits on a river, as a national capital and in a tropical climate, at about 4.3°S, 15.3°E. Place it on the map before you recall the country. Anchor Kinshasa to Democratic Republic of the Congo first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: an oil-rich Atlantic capital?
-A: Luanda, Angola.
-Also: Luanda
-Choices: Nairobi, Kenya. ; Antananarivo, Madagascar.
-Why: Luanda sits on a coast, as a major port and as a national capital, at about 8.85°S, 13.25°E. Place it on the map before you recall the country. Anchor Luanda to Angola first, then to what it is known for.
+Q: Why was Luanda briefly one of the most expensive cities in the world while many residents lived in poverty?
+A: An oil boom after the civil war brought huge wealth concentrated among a small elite and foreign workers, pushing up prices, while most people did not share in it.
+Why: This is an example of the resource curse.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Yaoundé, Libreville, Kinshasa, Luanda).
-Model: Where is Yaoundé, and what is it best known for? Cameroon. The hilly capital of Cameroon. Where is Libreville, and what is it best known for? Gabon. A rainforest-edged capital on the Gulf of Guinea. Where is Kinshasa, and what is it best known for? Democratic Republic of the Congo. One of Africa's largest cities, facing Brazzaville across the Congo River.
-
-Type: explain
-Q: Compare Yaoundé and Libreville. What is each one, and what is the key difference between them?
-Model: Where is Yaoundé, and what is it best known for? Cameroon. The hilly capital of Cameroon. Where is Libreville, and what is it best known for? Gabon. A rainforest-edged capital on the Gulf of Guinea.
-
-Type: explain
-Q: Compare Kinshasa and Luanda. What is each one, and what is the key difference between them?
-Model: Where is Kinshasa, and what is it best known for? Democratic Republic of the Congo. One of Africa's largest cities, facing Brazzaville across the Congo River. Where is Luanda, and what is it best known for? Angola. An oil-rich Atlantic capital.
+Q: In two to four sentences of your own, explain why resource-rich Central African countries often remain poor.
+Model: Oil and minerals like cobalt bring wealth, but it is often captured by elites or foreign companies. Colonial exploitation, civil wars and weak institutions have made it hard to spread the benefits. So capitals like Luanda and Kinshasa show great wealth beside deep poverty.

@@ -2,7 +2,7 @@
 id: explorers-3
 title: Alexander Mackenzie, Lewis and Clark and John Franklin
 unit: explorers
-visuals: cmap:Alexander Mackenzie ; Lewis and Clark ; John Franklin ; David Livingstone ; Roald Amundsen ; Robert Peary and Matthew Henson ; Ernest Shackleton | map:Mexico | links
+visuals: photo:Clark | map:Mexico | links
 builds_on: explorers-2
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Peak oil, Sustainable yield and Externality
 unit: extra-depth-ii
-visuals: cmap:Peak oil ; Sustainable yield ; Externality ; Property rights ; Subsidies ; Geopolitics | links
+visuals: photo:Peak oil | links
 builds_on: extra-depth-ii-4
 ---
 

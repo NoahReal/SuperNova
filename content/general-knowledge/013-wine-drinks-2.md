@@ -2,7 +2,7 @@
 id: wine-drinks-2
 title: Riesling, Champagne and Prosecco
 unit: wine-drinks
-visuals: cmap:Riesling ; Champagne ; Prosecco ; Icewine ; Nova Scotia Tidal Bay ; Port and sherry ; Wine terms | map:Canada | links
+visuals: photo:Riesling | map:Canada | links
 builds_on: wine-drinks-1
 ---
 

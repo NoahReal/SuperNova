@@ -2,7 +2,7 @@
 id: geography-shapes-power-1
 title: Navigable rivers, Landlocked penalty and Mountains and unity
 unit: geography-shapes-power
-visuals: cmap:Navigable rivers ; Landlocked penalty ; Mountains and unity ; Russia's open plains ; Ice-free ports ; Resource curse ; Sovereign wealth funds | map:Russia | links
+visuals: photo:Waterway | map:Russia | links
 ---
 
 ## Why it matters

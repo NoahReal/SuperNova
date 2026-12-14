@@ -2,7 +2,7 @@
 id: idioms-slang-1
 title: Avoir le cafard, Poser un lapin and Bouquin and boulot
 unit: idioms-slang
-visuals: cmap:Avoir le cafard ; Poser un lapin ; Bouquin and boulot ; Verlan | links
+visuals: photo:Boulot | links
 ---
 
 ## Why it matters

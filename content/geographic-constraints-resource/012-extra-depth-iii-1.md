@@ -2,7 +2,7 @@
 id: extra-depth-iii-1
 title: Opportunity cost, Non-renewable and Hotelling
 unit: extra-depth-iii
-visuals: cmap:Opportunity cost ; Non-renewable ; Hotelling ; Remoteness ; Terms of trade | links
+visuals: photo:Non-renewable resource | links
 ---
 
 ## Why it matters

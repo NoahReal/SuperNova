@@ -1,6 +1,6 @@
 ---
 id: south-america-1
-title: São Paulo, Rio de Janeiro and Brasília
+title: Brazil's four great cities
 unit: south-america
 visuals: cmap:São Paulo ; Rio de Janeiro ; Brasília ; Salvador | map:Brazil | links
 photo_from: international-cities/south-america-1
@@ -10,100 +10,54 @@ photo_from: international-cities/south-america-1
 
 In this lesson: São Paulo, Rio de Janeiro, Brasília and Salvador.
 
-More than 400 cities across every continent: where each is, what it is known for, and its famous monuments.
+Brazil's history can be told through four cities: the first capital, built on sugar and slavery; the second, the glamorous Rio; the planned capital of the future; and São Paulo, the industrial giant. Each one shows a chapter of the country.
 
 ## The basic idea
 
-Where is São Paulo, and what is it best known for? Brazil. South America's largest city and economic engine.
+Salvador, on the Bay of All Saints, was Brazil's first capital, from 1549 to 1763. It was the centre of the sugar economy and the slave trade; Brazil received more enslaved Africans than any other country, about 4 to 5 million, and Salvador remains the heart of Afro-Brazilian culture, with capoeira, Candomblé and its colourful old town, the Pelourinho.
 
-Where is Rio de Janeiro, and what is it best known for? Brazil. Christ the Redeemer, Sugarloaf Mountain, Copacabana and Carnival.
-
-Where is Brasília, and what is it best known for? Brazil. A planned capital built in the 1950s with modernist architecture.
-
-Where is Salvador, and what is it best known for? Brazil. Afro-Brazilian culture, a colourful old town and Brazil's first capital.
+Rio de Janeiro was the capital from 1763 to 1960. When Napoleon invaded Portugal in 1808, the Portuguese royal court fled to Rio, making it the capital of the whole Portuguese Empire, the only time a European empire was ruled from the Americas. Rio is famous for Sugarloaf Mountain, the Christ the Redeemer statue, Copacabana and Carnival, and for the contrast between wealthy neighbourhoods and its hillside favelas.
 
 ## How it works
 
-São Paulo: São Paulo sits with a big skyline and on open plains, at about 23.6°S, 46.6°W. Place it on the map before you recall the country.
+Brasília replaced Rio as capital in 1960, built in about four years on an empty plateau to draw development into the interior.
 
-Rio de Janeiro: Rio de Janeiro sits on a coast, near mountains and in a tropical climate, at about 22.9°S, 43.2°W. Place it on the map before you recall the country.
+São Paulo grew from a small town into the largest city in the Southern Hemisphere, with over 20 million people in its metro area. Coffee money in the 1800s and waves of immigrants from Italy, Japan, Portugal and the Middle East built its industries; it is now Brazil's financial and business capital.
 
-Brasília: Brasília sits on open plains and as a national capital, at about 15.8°S, 47.9°W. Place it on the map before you recall the country.
-
-Salvador: Salvador sits on a coast, with a historic old town and in a tropical climate, at about 13°S, 38.5°W. Place it on the map before you recall the country.
+The thread: Brazil's centre of gravity moved over time, from the sugar coast of the north-east to Rio, then inland to Brasília, while money shifted to São Paulo.
 
 ## Watch out for
 
-São Paulo: Not Brazil's capital, which is Brasília.
-
-Rio de Janeiro: Not Brazil's capital, which is Brasília.
-
-Brasília: Anchor Brasília to Brazil first, then to Cathedral of Brasília.
-
-Salvador: Anchor Salvador to Brazil first, then to what it is known for.
+Brasília, not Rio, is Brazil's capital. Salvador was the first capital. The Portuguese court ruled its empire from Rio from 1808 to 1821.
 
 ## Questions
 
 Type: recall
-Q: Where is São Paulo, and what is it best known for?
-A: Brazil. South America's largest city and economic engine.
-Choices: Colombia. High-altitude capital with a historic La Candelaria district. ; Peru. Peru's capital on the Pacific, famed for ceviche.
-Why: São Paulo sits with a big skyline and on open plains, at about 23.6°S, 46.6°W. Place it on the map before you recall the country. Not Brazil's capital, which is Brasília.
-
-Type: recall
-Q: Where is Rio de Janeiro, and what is it best known for?
-A: Brazil. Christ the Redeemer, Sugarloaf Mountain, Copacabana and Carnival.
-Choices: Brazil. South America's largest city and economic engine. ; Paraguay. Capital on the Paraguay River, one of South America's oldest.
-Why: Rio de Janeiro sits on a coast, near mountains and in a tropical climate, at about 22.9°S, 43.2°W. Place it on the map before you recall the country. Not Brazil's capital, which is Brasília.
-
-Type: recall
-Q: Where is Brasília, and what is it best known for?
-A: Brazil. A planned capital built in the 1950s with modernist architecture.
-Choices: Colombia. The city of eternal spring with a striking urban transformation. ; Paraguay. Capital on the Paraguay River, one of South America's oldest.
-Why: Brasília sits on open plains and as a national capital, at about 15.8°S, 47.9°W. Place it on the map before you recall the country. Anchor Brasília to Brazil first, then to Cathedral of Brasília.
-
-Type: recall
-Q: Where is Salvador, and what is it best known for?
-A: Brazil. Afro-Brazilian culture, a colourful old town and Brazil's first capital.
-Choices: Peru. White volcanic stone city beneath El Misti. ; Ecuador. Ecuador's largest city and main port.
-Why: Salvador sits on a coast, with a historic old town and in a tropical climate, at about 13°S, 38.5°W. Place it on the map before you recall the country. Anchor Salvador to Brazil first, then to what it is known for.
+Q: What was unique about Rio de Janeiro from 1808 to 1821?
+A: The Portuguese royal court, fleeing Napoleon, ruled the whole Portuguese Empire from Rio, the only time a European empire was ruled from the Americas.
+Why: Brazil became independent in 1822.
 
 Type: short
-Q: Which city is known for this: south America's largest city and economic engine?
-A: São Paulo, Brazil.
-Also: São Paulo
-Choices: Rio de Janeiro, Brazil. ; Santiago, Chile.
-Why: São Paulo sits with a big skyline and on open plains, at about 23.6°S, 46.6°W. Place it on the map before you recall the country. Not Brazil's capital, which is Brasília.
+Q: Which city was Brazil's first capital and is the heart of Afro-Brazilian culture?
+A: Salvador.
+Why: It was capital from 1549 to 1763.
 
 Type: short
-Q: Which city is known for this: christ the Redeemer, Sugarloaf Mountain, Copacabana and Carnival?
-A: Rio de Janeiro, Brazil.
-Also: Rio de Janeiro
-Choices: Brasília, Brazil. ; São Paulo, Brazil.
-Why: Rio de Janeiro sits on a coast, near mountains and in a tropical climate, at about 22.9°S, 43.2°W. Place it on the map before you recall the country. Not Brazil's capital, which is Brasília.
+Q: About how many enslaved Africans were brought to Brazil?
+A: About 4 to 5 million.
+Also: 4 to 5 million ; about 4 million ; about 5 million
+Why: More than any other country.
 
 Type: short
-Q: Which city is known for this: a planned capital built in the 1950s with modernist architecture?
-A: Brasília, Brazil.
-Also: Brasília
-Choices: Quito, Ecuador. ; Georgetown, Guyana.
-Why: Brasília sits on open plains and as a national capital, at about 15.8°S, 47.9°W. Place it on the map before you recall the country. Anchor Brasília to Brazil first, then to Cathedral of Brasília.
+Q: What built São Paulo's early wealth in the 1800s?
+A: Coffee.
+Why: Immigrants then built its industries.
 
-Type: short
-Q: Which city is known for this: afro-Brazilian culture, a colourful old town and Brazil's first capital?
-A: Salvador, Brazil.
-Also: Salvador
-Choices: Buenos Aires, Argentina. ; Brasília, Brazil.
-Why: Salvador sits on a coast, with a historic old town and in a tropical climate, at about 13°S, 38.5°W. Place it on the map before you recall the country. Anchor Salvador to Brazil first, then to what it is known for.
+Type: order
+Q: Put Brazil's capitals in order, earliest first.
+Items: Salvador ; Rio de Janeiro ; Brasília
+Why: 1549, 1763, 1960.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (São Paulo, Rio de Janeiro, Brasília, Salvador).
-Model: Where is São Paulo, and what is it best known for? Brazil. South America's largest city and economic engine. Where is Rio de Janeiro, and what is it best known for? Brazil. Christ the Redeemer, Sugarloaf Mountain, Copacabana and Carnival. Where is Brasília, and what is it best known for? Brazil. A planned capital built in the 1950s with modernist architecture.
-
-Type: explain
-Q: Compare São Paulo and Rio de Janeiro. What is each one, and what is the key difference between them?
-Model: Where is São Paulo, and what is it best known for? Brazil. South America's largest city and economic engine. Where is Rio de Janeiro, and what is it best known for? Brazil. Christ the Redeemer, Sugarloaf Mountain, Copacabana and Carnival.
-
-Type: explain
-Q: Compare Brasília and Salvador. What is each one, and what is the key difference between them?
-Model: Where is Brasília, and what is it best known for? Brazil. A planned capital built in the 1950s with modernist architecture. Where is Salvador, and what is it best known for? Brazil. Afro-Brazilian culture, a colourful old town and Brazil's first capital.
+Q: In two to four sentences of your own, explain how Brazil's centre of gravity has moved over time.
+Model: Brazil began on the sugar coast of the north-east with Salvador as capital. The capital moved to Rio in 1763 as gold and coffee shifted wealth south. In 1960 it moved inland to Brasília, while São Paulo became the economic centre.

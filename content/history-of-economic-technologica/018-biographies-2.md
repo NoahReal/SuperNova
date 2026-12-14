@@ -2,7 +2,7 @@
 id: biographies-2
 title: Abraham Lincoln (deep dive), Mahatma Gandhi (deep dive) and Nelson Mandela (deep dive)
 unit: biographies
-visuals: cmap:Abraham Lincoln (deep dive) ; Mahatma Gandhi (deep dive) ; Nelson Mandela (deep dive) ; Martin Luther King Jr. (deep dive) ; Churchill ; Ada Lovelace (deep dive) | map:South Africa ; India | links
+visuals: photo:Abraham Lincoln | map:South Africa ; India | links
 builds_on: biographies-1
 photo_from: great-inventions-discoveries-bio/biographies-2
 ---

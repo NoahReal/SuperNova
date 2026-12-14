@@ -2,7 +2,7 @@
 id: deep-dive-more-innovator-2
 title: Germ theory, X-rays and Radioactivity
 unit: deep-dive-more-innovator
-visuals: cmap:Germ theory ; X-rays ; Radioactivity ; Relativity ; Wright brothers ; Internet | links
+visuals: photo:Germ theory of disease | links
 builds_on: deep-dive-more-innovator-1
 ---
 

@@ -1,6 +1,6 @@
 ---
 id: africa-latin-america-3
-title: Andes, Atacama and Patagonia
+title: South America's mountains, deserts and plains
 unit: africa-latin-america
 visuals: photo:Andes | map:Venezuela ; Argentina ; Uruguay ; Brazil ; Chile | links
 builds_on: africa-latin-america-2
@@ -10,106 +10,53 @@ builds_on: africa-latin-america-2
 
 In this lesson: Andes, Atacama, Patagonia, Pampas, Brazil regions, Venezuela oil and Chile model.
 
+South America's shape is simple: a long mountain wall down the west, a vast rainforest in the north, rich plains in the south and a giant, Brazil, filling half the continent. That shape explains why its countries are so different.
+
 ## The basic idea
 
-What are the Andes? The longest continental mountain range, running 7,000 km along South America's west coast.
+The Andes are the longest mountain range in the world, about 7,000 km down the western edge, with many active volcanoes. They held the Inca Empire and still house big highland cities like Bogotá, Quito and La Paz. On their western side, the Atacama Desert in northern Chile is the driest non-polar desert on earth; some weather stations have almost never recorded rain. Its clear, dry skies make it home to some of the world's biggest telescopes.
 
-What is special about the Atacama? One of the driest places on Earth, rich in copper and lithium.
-
-What is Patagonia? The southern region of Argentina and Chile with glaciers, steppe and wind.
-
-Why are the Pampas important? Fertile grasslands of Argentina and Uruguay producing grain and beef.
-
-What are Brazil's main regions? North (Amazon), Northeast (sugar, drought), Southeast (industry), South and Center-West (farming).
-
-Why did Venezuela's economy collapse? Heavy dependence on oil, mismanagement and sanctions led to hyperinflation and mass emigration.
-
-What is notable about Chile's economy? Copper exports and market reforms made it among Latin America's richest.
+In the south, the Pampas of Argentina and Uruguay are flat, fertile grasslands, among the best farmland in the world, famous for beef and soybeans. Patagonia, at the southern tip shared by Argentina and Chile, is windswept steppe, glaciers and mountains.
 
 ## How it works
 
-Andes: Plate collision uplifted them.
+Brazil, about half of South America by area and population, has distinct regions: the industrial south-east around São Paulo and Rio, the farming centre-west, the Amazon north and the poorer north-east.
 
-Atacama: Rain shadow and cold current.
-
-Patagonia: Sparse population, sheep and tourism.
-
-Pampas: Deep soils and flat land.
-
-Brazil regions: Wealth is concentrated in the southeast.
-
-Venezuela oil: Oil price falls exposed weak policy.
-
-Chile model: Free trade deals.
+Two countries show opposite resource stories. Venezuela has the largest proven oil reserves in the world, yet its economy collapsed in the 2010s through mismanagement, price controls and falling oil output, causing hyperinflation and about 8 million people to leave. Chile, by contrast, used copper wealth and open-market policies to become one of the richest countries in Latin America, though protests in 2019 showed anger over inequality, and efforts to write a new constitution failed twice.
 
 ## Watch out for
 
-Andes: Mining and altitude shape life.
-
-Atacama: Water for mining is scarce.
-
-Patagonia: Climate change retreats glaciers.
-
-Pampas: Commodity swings affect the economy.
-
-Brazil regions: Regional inequality persists.
-
-Venezuela oil: Millions left the country.
-
-Chile model: Inequality sparked protests in 2019.
+The Atacama is the driest non-polar desert, not the hottest. Venezuela's oil reserves are the world's largest but mostly heavy oil. The Pampas are grassland, not rainforest.
 
 ## Questions
 
 Type: recall
-Q: What are the Andes?
-A: The longest continental mountain range, running 7,000 km along South America's west coast.
-Choices: Mining, finance and manufacturing, the continent's most industrialized economy. ; Eleven, including Egypt, Sudan, Ethiopia and Uganda.
-Why: Plate collision uplifted them. Mining and altitude shape life.
+Q: Venezuela has the world's largest oil reserves. Why did its economy collapse?
+A: Mismanagement, price controls, corruption and falling oil output, combined with a drop in oil prices, led to hyperinflation and shortages.
+Why: About 8 million Venezuelans have left.
+
+Type: short
+Q: Which is the driest non-polar desert on earth?
+A: The Atacama, in northern Chile.
+Also: Atacama
+Why: Its dry, clear skies host major telescopes.
+
+Type: short
+Q: What are the Pampas best known for?
+A: Fertile grassland farming: beef and soybeans.
+Also: beef ; farming ; grassland
+Why: They cover much of Argentina and Uruguay.
+
+Type: short
+Q: Which is the longest mountain range in the world?
+A: The Andes.
+Why: They run about 7,000 km down South America's west.
 
 Type: recall
-Q: What is special about the Atacama?
-A: One of the driest places on Earth, rich in copper and lithium.
-Choices: A high plateau, never colonized, with the source of the Blue Nile and coffee origin. ; It lies next to Bab el-Mandeb and the Red Sea route.
-Why: Rain shadow and cold current. Water for mining is scarce.
-
-Type: recall
-Q: What is Patagonia?
-A: The southern region of Argentina and Chile with glaciers, steppe and wind.
-Choices: Copper exports and market reforms made it among Latin America's richest. ; A road network from Alaska to Argentina, broken by the Darien Gap.
-Why: Sparse population, sheep and tourism. Climate change retreats glaciers.
-
-Type: recall
-Q: Why are the Pampas important?
-A: Fertile grasslands of Argentina and Uruguay producing grain and beef.
-Choices: Eleven, including Egypt, Sudan, Ethiopia and Uganda. ; It holds the largest tropical rainforest, huge biodiversity and major carbon storage.
-Why: Deep soils and flat land. Commodity swings affect the economy.
-
-Type: recall
-Q: What are Brazil's main regions?
-A: North (Amazon), Northeast (sugar, drought), Southeast (industry), South and Center-West (farming).
-Choices: Chile, Argentina and Bolivia hold much of the world's lithium in salt flats. ; The highest navigable large lake, shared by Peru and Bolivia at about 3,800 m.
-Why: Wealth is concentrated in the southeast. Regional inequality persists.
-
-Type: recall
-Q: Why did Venezuela's economy collapse?
-A: Heavy dependence on oil, mismanagement and sanctions led to hyperinflation and mass emigration.
-Choices: Africa's most populous country and a major oil producer. ; Chile, Argentina and Bolivia hold much of the world's lithium in salt flats.
-Why: Oil price falls exposed weak policy. Millions left the country.
-
-Type: recall
-Q: What is notable about Chile's economy?
-A: Copper exports and market reforms made it among Latin America's richest.
-Choices: A tectonic split forming lakes and volcanoes from Ethiopia to Mozambique. ; One of the driest places on Earth, rich in copper and lithium.
-Why: Free trade deals. Inequality sparked protests in 2019.
+Q: How did Chile become one of Latin America's richest countries, and what problem did the 2019 protests reveal?
+A: It used copper wealth and open-market policies to grow; the protests revealed deep anger over inequality.
+Why: Two attempts at a new constitution then failed.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Andes, Atacama, Patagonia, Pampas).
-Model: What are the Andes? The longest continental mountain range, running 7,000 km along South America's west coast. What is special about the Atacama? One of the driest places on Earth, rich in copper and lithium. What is Patagonia? The southern region of Argentina and Chile with glaciers, steppe and wind.
-
-Type: explain
-Q: Compare Andes and Atacama. What is each one, and what is the key difference between them?
-Model: What are the Andes? The longest continental mountain range, running 7,000 km along South America's west coast. What is special about the Atacama? One of the driest places on Earth, rich in copper and lithium.
-
-Type: explain
-Q: Compare Patagonia and Pampas. What is each one, and what is the key difference between them?
-Model: What is Patagonia? The southern region of Argentina and Chile with glaciers, steppe and wind. Why are the Pampas important? Fertile grasslands of Argentina and Uruguay producing grain and beef.
+Q: In two to four sentences of your own, explain how South America's geography shapes its countries.
+Model: The Andes run down the west, so countries like Peru and Bolivia have highland cities and mining. The Amazon fills the north, while the Pampas in the south are rich farmland. Brazil, covering half the continent, contains several of these regions.

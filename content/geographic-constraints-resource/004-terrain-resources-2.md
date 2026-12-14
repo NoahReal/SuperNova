@@ -2,7 +2,7 @@
 id: terrain-resources-2
 title: Island chains, Natural harbors and Permafrost and Arctic routes
 unit: terrain-resources
-visuals: cmap:Island chains ; Natural harbors ; Permafrost and Arctic routes ; Rare earths ; Sea level and delta cities | map:Philippines ; Taiwan ; Japan ; China | links
+visuals: photo:Archipelago | map:Philippines ; Taiwan ; Japan ; China | links
 builds_on: terrain-resources-1
 ---
 

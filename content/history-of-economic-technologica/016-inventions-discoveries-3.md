@@ -2,7 +2,7 @@
 id: inventions-discoveries-3
 title: Transistor (deep dive), DNA structure (deep dive) and Turing and computing
 unit: inventions-discoveries
-visuals: cmap:Transistor (deep dive) ; DNA structure (deep dive) ; Turing and computing ; World Wide Web (deep dive) ; GPS (deep dive) | links
+visuals: photo:Nucleic acid structure | links
 builds_on: inventions-discoveries-2
 photo_from: great-inventions-discoveries-bio/inventions-discoveries-3
 ---

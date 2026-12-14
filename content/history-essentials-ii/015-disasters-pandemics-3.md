@@ -2,7 +2,7 @@
 id: disasters-pandemics-3
 title: Ocean Ranger, Swissair Flight 111 and HIV/AIDS pandemic
 unit: disasters-pandemics
-visuals: cmap:Ocean Ranger ; Swissair Flight 111 ; HIV/AIDS pandemic ; Indian Ocean tsunami ; Hurricane Katrina ; Haiti earthquake ; Fukushima | map:Haiti | links
+visuals: photo:Ocean Ranger | map:Haiti | links
 builds_on: disasters-pandemics-2
 ---
 

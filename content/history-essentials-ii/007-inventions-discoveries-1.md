@@ -2,7 +2,7 @@
 id: inventions-discoveries-1
 title: Fire control, Wheel and Writing
 unit: inventions-discoveries
-visuals: cmap:Fire control ; Wheel ; Writing ; Paper ; Compass ; Gunpowder ; Printing press | links
+visuals: photo:Wheel | links
 ---
 
 ## Why it matters

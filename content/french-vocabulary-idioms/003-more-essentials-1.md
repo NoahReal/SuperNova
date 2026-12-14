@@ -2,7 +2,7 @@
 id: more-essentials-1
 title: Être de retour, Au revoir and Bon appétit
 unit: more-essentials
-visuals: cmap:Être de retour ; Au revoir ; Bon appétit ; À la carte ; Déjà vu ; Rendez-vous | links
+visuals: photo:À la carte | links
 ---
 
 ## Why it matters

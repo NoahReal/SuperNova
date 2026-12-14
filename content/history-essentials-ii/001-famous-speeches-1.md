@@ -2,7 +2,7 @@
 id: famous-speeches-1
 title: Funeral Oration, Sermon on the Mount and Speech to the troops at Tilbury
 unit: famous-speeches
-visuals: cmap:Funeral Oration ; Sermon on the Mount ; Speech to the troops at Tilbury ; Give Me Liberty or Give Me Death ; Gettysburg Address ; Ain't I a Woman? ; Blood, Toil, Tears and Sweat / We Shall  ; Day of Infamy | links
+visuals: photo:Sermon on the Mount | links
 ---
 
 ## Why it matters

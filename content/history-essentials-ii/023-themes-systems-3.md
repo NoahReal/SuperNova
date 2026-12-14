@@ -2,7 +2,7 @@
 id: themes-systems-3
 title: Meiji vs China response, Spanish Civil War and Nuremberg Trials
 unit: themes-systems
-visuals: cmap:Meiji vs China response ; Spanish Civil War ; Nuremberg Trials ; Korean and Vietnam wars compared ; Space Race ; Oil and Gulf Wars | map:Vietnam ; Germany ; Kuwait ; Japan ; Italy ; China ; Iraq | links
+visuals: photo:Spanish Civil War | map:Vietnam ; Germany ; Kuwait ; Japan ; Italy ; China ; Iraq | links
 builds_on: themes-systems-2
 ---
 

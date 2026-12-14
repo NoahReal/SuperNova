@@ -2,7 +2,7 @@
 id: themes-systems-1
 title: Silk Road exchange, Ancient Mesopotamia and Code of Hammurabi
 unit: themes-systems
-visuals: cmap:Silk Road exchange ; Ancient Mesopotamia ; Code of Hammurabi ; Phoenician trade ; Ancient Greece democracy ; Punic Wars ; Pax Romana ; Decline of Han and Rome | map:Greece ; China | links
+visuals: photo:History of Mesopotamia | map:Greece ; China | links
 ---
 
 ## Why it matters

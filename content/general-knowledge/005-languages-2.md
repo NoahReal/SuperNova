@@ -2,7 +2,7 @@
 id: languages-2
 title: Russian, Urdu and Indonesian
 unit: languages
-visuals: cmap:Russian ; Urdu ; Indonesian ; German ; Japanese ; Swahili ; Korean ; Italian | map:Pakistan | links
+visuals: photo:Urdu | map:Pakistan | links
 builds_on: languages-1
 ---
 

@@ -1,6 +1,6 @@
 ---
 id: extra-depth-ii-3
-title: Mandela, Colonial borders and Berlin Conference
+title: How Africa was divided, and how it is rising
 unit: extra-depth-ii
 visuals: photo:Resource | map:Ethiopia ; Nigeria ; Italy ; Ghana | links
 builds_on: extra-depth-ii-2
@@ -10,123 +10,53 @@ builds_on: extra-depth-ii-2
 
 In this lesson: Mandela, Colonial borders, Berlin Conference, Ethiopia, Cocoa, Resources, Oil Nigeria and African Union.
 
+Africa's present was shaped by a meeting in Berlin to which no African was invited. This lesson follows the story from the scramble for Africa to independence, and explains why resource wealth has not always brought prosperity.
+
 ## The basic idea
 
-When did Nelson Mandela become president? 1994.
+At the Berlin Conference of 1884 to 1885, European powers set the rules for dividing Africa among themselves. By 1914, only Ethiopia and Liberia were independent. Borders were drawn for European convenience, often splitting peoples or joining rivals. Ethiopia stood out by defeating an Italian army at Adwa in 1896, which made it a symbol of African independence; the African Union's headquarters are in Addis Ababa.
 
-How were many African borders drawn? By European powers at the Berlin Conference.
-
-When was the Berlin Conference? 1884 to 1885.
-
-What is special about Ethiopia's history? It resisted colonization, defeating Italy at Adwa in 1896.
-
-Which country is the top cocoa producer? Cote d'Ivoire.
-
-What is the DRC rich in? Cobalt, copper and coltan.
-
-What does Nigeria export most? Crude oil.
-
-Where is the African Union headquartered? Addis Ababa, Ethiopia.
+Independence came mostly from 1957, when Ghana was first south of the Sahara, to the 1970s; South Africa's majority rule came in 1994 under Nelson Mandela, who became a global symbol of reconciliation.
 
 ## How it works
 
-Mandela: After 27 years of imprisonment.
+Many African economies still depend on exporting raw materials, a pattern set in colonial times. Côte d'Ivoire and Ghana grow about 60 percent of the world's cocoa, but most of the profit from chocolate is made elsewhere. Nigeria is one of Africa's largest oil producers, yet oil money has fed corruption, conflict in the Niger Delta and pollution, a pattern called the resource curse.
 
-Colonial borders: Ignored ethnic lines.
-
-Berlin Conference: Scramble for Africa.
-
-Ethiopia: Independent.
-
-Cocoa: Ghana second.
-
-Resources: Battery metals.
-
-Oil Nigeria: Niger Delta.
-
-African Union: 55 members.
+The resource curse means that countries rich in one resource often grow slower, with more corruption and conflict, because the wealth goes to whoever controls it rather than building other industries. The African Union and its free-trade area aim to help African countries trade more with each other and process more of their own resources.
 
 ## Watch out for
 
-Mandela: 1980.
-
-Colonial borders: By locals.
-
-Berlin Conference: 1914.
-
-Ethiopia: Colonized.
-
-Cocoa: Brazil.
-
-Resources: Oil only.
-
-Oil Nigeria: Cocoa.
-
-African Union: Nairobi.
+Ghana, in 1957, was the first sub-Saharan colony to gain independence. Liberia was never colonised; it was founded by freed American slaves. The resource curse is a tendency, not a rule: Botswana used diamonds well.
 
 ## Questions
 
-Type: short
-Q: When did Nelson Mandela become president?
-A: 1994.
-Choices: Nigeria. ; The Nile.
-Why: After 27 years of imprisonment. 1980.
-
 Type: recall
-Q: How were many African borders drawn?
-A: By European powers at the Berlin Conference.
-Choices: The longest continental mountain range, along western South America. ; A trading and learning centre in Mali.
-Why: Ignored ethnic lines. By locals.
+Q: What is the resource curse, and how does Nigeria illustrate it?
+A: The tendency for countries rich in one resource to grow slower, with more corruption and conflict, because control of the wealth matters more than building other industries; Nigeria's oil has fed corruption, conflict and pollution.
+Why: Botswana is an exception that used diamonds well.
 
 Type: short
-Q: When was the Berlin Conference?
-A: 1884 to 1885.
-Choices: Copper. ; A 15th-century Inca site in Peru.
-Why: Scramble for Africa. 1914.
-
-Type: recall
-Q: What is special about Ethiopia's history?
-A: It resisted colonization, defeating Italy at Adwa in 1896.
-Choices: A medieval stone city of southern Africa. ; A tectonic zone where Africa is splitting.
-Why: Independent. Colonized.
+Q: Which two African countries were independent in 1914?
+A: Ethiopia and Liberia.
+Also: Liberia and Ethiopia
+Why: All others were colonised.
 
 Type: short
-Q: Which country is the top cocoa producer?
-A: Cote d'Ivoire.
-Choices: The capital of Kenya. ; 1994.
-Why: Ghana second. Brazil.
+Q: Which was the first sub-Saharan colony to become independent, in 1957?
+A: Ghana.
+Why: Kwame Nkrumah led it to independence.
 
 Type: short
-Q: What is the DRC rich in?
-A: Cobalt, copper and coltan.
-Choices: Copper. ; The capital of Kenya.
-Why: Battery metals. Oil only.
-
-Type: short
-Q: What does Nigeria export most?
-A: Crude oil.
-Choices: 1994. ; A 15th-century Inca site in Peru.
-Why: Niger Delta. Cocoa.
-
-Type: short
-Q: Where is the African Union headquartered?
-A: Addis Ababa, Ethiopia.
-Choices: Brazil. ; Cusco.
-Why: 55 members. Nairobi.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mandela, Colonial borders, Berlin Conference, Ethiopia).
-Model: When did Nelson Mandela become president? 1994. How were many African borders drawn? By European powers at the Berlin Conference. When was the Berlin Conference? 1884 to 1885.
-
-Type: explain
-Q: Compare Mandela and Colonial borders. What is each one, and what is the key difference between them?
-Model: When did Nelson Mandela become president? 1994. How were many African borders drawn? By European powers at the Berlin Conference.
-
-Type: explain
-Q: Compare Berlin Conference and Ethiopia. What is each one, and what is the key difference between them?
-Model: When was the Berlin Conference? 1884 to 1885. What is special about Ethiopia's history? It resisted colonization, defeating Italy at Adwa in 1896.
+Q: Which two countries grow about 60 percent of the world's cocoa?
+A: Côte d'Ivoire and Ghana.
+Also: Ivory Coast and Ghana ; Ghana and Côte d'Ivoire
+Why: Most chocolate profits are made elsewhere.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Berlin Conference ; Ethiopia ; Mandela
-Why: Berlin Conference: 1884. Ethiopia: 1896. Mandela: 1994.
+Q: Put these in order, earliest first.
+Items: The Berlin Conference divides Africa ; Ethiopia defeats Italy at Adwa ; Ghana becomes independent ; Mandela becomes president of South Africa
+Why: 1884 to 1885, 1896, 1957, 1994.
+
+Type: explain
+Q: In two to four sentences of your own, explain how colonial history still affects African economies.
+Model: Colonial powers set up economies to export raw materials like cocoa, minerals and oil. Many African countries still depend on those exports, while most of the profit from processing happens elsewhere. Borders drawn in Berlin also left divisions that can fuel conflict.

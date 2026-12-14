@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Rice, Tariffs and Export bans
 unit: extra-depth-ii
-visuals: cmap:Rice ; Tariffs ; Export bans ; Food prices index ; Vertical integration ; Fishing supply ; Climate risk | links
+visuals: photo:Rice | links
 builds_on: extra-depth-ii-4
 ---
 

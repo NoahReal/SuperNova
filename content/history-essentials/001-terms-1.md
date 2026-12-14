@@ -2,7 +2,7 @@
 id: terms-1
 title: BCE / CE, Feudalism and Colonialism
 unit: terms
-visuals: cmap:BCE / CE ; Feudalism ; Colonialism ; Imperialism ; Mercantilism ; Absolute monarchy | links
+visuals: photo:Feudalism | links
 ---
 
 ## Why it matters

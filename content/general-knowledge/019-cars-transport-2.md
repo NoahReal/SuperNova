@@ -2,7 +2,7 @@
 id: cars-transport-2
 title: Rolls-Royce and Bentley, BYD and Internal combustion engine
 unit: cars-transport
-visuals: cmap:Rolls-Royce and Bentley ; BYD ; Internal combustion engine ; Hybrid vs EV ; Wright brothers ; Silver Dart ; Boeing 747 | map:Canada | links
+visuals: photo:Internal combustion engine | map:Canada | links
 builds_on: cars-transport-1
 ---
 

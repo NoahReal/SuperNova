@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Scarcity, Comparative advantage and Resource curse
 unit: extra-depth-ii
-visuals: cmap:Scarcity ; Comparative advantage ; Resource curse ; Dutch disease ; Rent ; Chokepoint ; Landlocked ; Port access | links
+visuals: photo:Dutch disease | links
 ---
 
 ## Why it matters

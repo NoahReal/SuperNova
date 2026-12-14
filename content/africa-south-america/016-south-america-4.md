@@ -1,6 +1,6 @@
 ---
 id: south-america-4
-title: Cusco, Arequipa and Bogotá
+title: Andean cities of Peru and Colombia
 unit: south-america
 visuals: cmap:Cusco ; Arequipa ; Bogotá ; Medellín | map:Colombia ; Peru | links
 builds_on: south-america-3
@@ -11,98 +11,51 @@ photo_from: international-cities/south-america-4
 
 In this lesson: Cusco, Arequipa, Bogotá and Medellín.
 
+These four cities sit high in the Andes, and two of them are famous for transformations: an Inca capital rebuilt by Spain, and a city that went from the world's most dangerous to a model of urban renewal.
+
 ## The basic idea
 
-Where is Cusco, and what is it best known for? Peru. Former Inca capital and the gateway to Machu Picchu.
-
-Where is Arequipa, and what is it best known for? Peru. White volcanic stone city beneath El Misti.
-
-Where is Bogotá, and what is it best known for? Colombia. High-altitude capital with a historic La Candelaria district.
-
-Where is Medellín, and what is it best known for? Colombia. The city of eternal spring with a striking urban transformation.
+Cusco, at about 3,400 metres, was the capital of the Inca Empire, its name meaning navel of the world. The Spanish built churches and mansions directly on top of Inca stone walls, which were so well fitted that they survived earthquakes that toppled the Spanish buildings. It is the gateway to Machu Picchu. Arequipa, Peru's second city, is built of white volcanic stone, sillar, beneath the snow-capped volcano El Misti, earning it the name the White City.
 
 ## How it works
 
-Cusco: Cusco sits near mountains and with a historic old town, at about 13.5°S, 72°W. Place it on the map before you recall the country.
+Bogotá, Colombia's capital, sits on a plateau at about 2,600 metres, one of the highest capitals in the world. It is known for TransMilenio, a bus rapid transit system copied by cities worldwide, and for closing streets to cars every Sunday so millions can cycle.
 
-Arequipa: Arequipa sits near mountains, with a historic old town and in or beside a desert, at about 16.4°S, 71.5°W. Place it on the map before you recall the country.
-
-Bogotá: Bogotá sits near mountains and as a national capital, at about 4.7°N, 74.1°W. Place it on the map before you recall the country.
-
-Medellín: Medellín sits near mountains, at about 6.2°N, 75.6°W. Place it on the map before you recall the country.
+Medellín, in a valley to the north-west, was in the early 1990s one of the most violent cities in the world, home of Pablo Escobar's drug cartel. Since then it has become a model of renewal: cable cars and outdoor escalators connected poor hillside neighbourhoods to the city, alongside libraries, parks and schools in the poorest areas. In 2013 it was named the most innovative city of the year in a global competition.
 
 ## Watch out for
 
-Cusco: Anchor Cusco to Peru first, then to Machu Picchu.
-
-Arequipa: Anchor Arequipa to Peru first, then to what it is known for.
-
-Bogotá: Anchor Bogotá to Colombia first, then to Monserrate.
-
-Medellín: Anchor Medellín to Colombia first, then to what it is known for.
+Cusco was the Inca capital; Lima was the Spanish capital. Bogotá, not Medellín, is Colombia's capital. Arequipa is called the White City for its volcanic stone.
 
 ## Questions
 
 Type: recall
-Q: Where is Cusco, and what is it best known for?
-A: Peru. Former Inca capital and the gateway to Machu Picchu.
-Choices: Argentina. The southernmost city, the gateway to Antarctica. ; Peru. White volcanic stone city beneath El Misti.
-Why: Cusco sits near mountains and with a historic old town, at about 13.5°S, 72°W. Place it on the map before you recall the country. Anchor Cusco to Peru first, then to Machu Picchu.
+Q: How did Medellín transform itself after the violence of the early 1990s?
+A: It built cable cars and escalators linking poor hillside neighbourhoods to the city, along with libraries, parks and schools there.
+Why: It became a model of urban renewal.
 
 Type: recall
-Q: Where is Arequipa, and what is it best known for?
-A: Peru. White volcanic stone city beneath El Misti.
-Choices: Venezuela. Capital in a valley below Mount Ávila. ; Peru. Former Inca capital and the gateway to Machu Picchu.
-Why: Arequipa sits near mountains, with a historic old town and in or beside a desert, at about 16.4°S, 71.5°W. Place it on the map before you recall the country. Anchor Arequipa to Peru first, then to what it is known for.
-
-Type: recall
-Q: Where is Bogotá, and what is it best known for?
-A: Colombia. High-altitude capital with a historic La Candelaria district.
-Choices: Brazil. Afro-Brazilian culture, a colourful old town and Brazil's first capital. ; Brazil. South America's largest city and economic engine.
-Why: Bogotá sits near mountains and as a national capital, at about 4.7°N, 74.1°W. Place it on the map before you recall the country. Anchor Bogotá to Colombia first, then to Monserrate.
-
-Type: recall
-Q: Where is Medellín, and what is it best known for?
-A: Colombia. The city of eternal spring with a striking urban transformation.
-Choices: Argentina. Malbec wine country under the Andes. ; Ecuador. Ecuador's largest city and main port.
-Why: Medellín sits near mountains, at about 6.2°N, 75.6°W. Place it on the map before you recall the country. Anchor Medellín to Colombia first, then to what it is known for.
+Q: Why have Inca walls in Cusco survived earthquakes that destroyed Spanish buildings?
+A: The Inca fitted their stones so precisely, without mortar, that the walls could shift and settle back during earthquakes.
+Why: The Spanish built on top of them.
 
 Type: short
-Q: Which city is known for this: former Inca capital and the gateway to Machu Picchu?
-A: Cusco, Peru.
-Also: Cusco
-Choices: Santiago, Chile. ; Valparaíso, Chile.
-Why: Cusco sits near mountains and with a historic old town, at about 13.5°S, 72°W. Place it on the map before you recall the country. Anchor Cusco to Peru first, then to Machu Picchu.
+Q: Which bus rapid transit system in Bogotá has been copied by cities worldwide?
+A: TransMilenio.
+Why: It moves huge numbers of people cheaply.
 
 Type: short
-Q: Which city is known for this: white volcanic stone city beneath El Misti?
-A: Arequipa, Peru.
-Also: Arequipa
-Choices: Manaus, Brazil. ; Cusco, Peru.
-Why: Arequipa sits near mountains, with a historic old town and in or beside a desert, at about 16.4°S, 71.5°W. Place it on the map before you recall the country. Anchor Arequipa to Peru first, then to what it is known for.
+Q: What does Cusco's name mean?
+A: Navel of the world.
+Also: navel of the world ; centre of the world
+Why: It was the Inca capital.
 
 Type: short
-Q: Which city is known for this: high-altitude capital with a historic La Candelaria district?
-A: Bogotá, Colombia.
-Also: Bogotá
-Choices: Cartagena, Colombia. ; Santiago, Chile.
-Why: Bogotá sits near mountains and as a national capital, at about 4.7°N, 74.1°W. Place it on the map before you recall the country. Anchor Bogotá to Colombia first, then to Monserrate.
-
-Type: short
-Q: Which city is known for this: the city of eternal spring with a striking urban transformation?
-A: Medellín, Colombia.
-Also: Medellín
-Choices: Georgetown, Guyana. ; Rio de Janeiro, Brazil.
-Why: Medellín sits near mountains, at about 6.2°N, 75.6°W. Place it on the map before you recall the country. Anchor Medellín to Colombia first, then to what it is known for.
+Q: Why is Arequipa called the White City?
+A: It is built of white volcanic stone called sillar.
+Also: white volcanic stone ; sillar
+Why: The volcano El Misti looms above it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cusco, Arequipa, Bogotá, Medellín).
-Model: Where is Cusco, and what is it best known for? Peru. Former Inca capital and the gateway to Machu Picchu. Where is Arequipa, and what is it best known for? Peru. White volcanic stone city beneath El Misti. Where is Bogotá, and what is it best known for? Colombia. High-altitude capital with a historic La Candelaria district.
-
-Type: explain
-Q: Compare Cusco and Arequipa. What is each one, and what is the key difference between them?
-Model: Where is Cusco, and what is it best known for? Peru. Former Inca capital and the gateway to Machu Picchu. Where is Arequipa, and what is it best known for? Peru. White volcanic stone city beneath El Misti.
-
-Type: explain
-Q: Compare Bogotá and Medellín. What is each one, and what is the key difference between them?
-Model: Where is Bogotá, and what is it best known for? Colombia. High-altitude capital with a historic La Candelaria district. Where is Medellín, and what is it best known for? Colombia. The city of eternal spring with a striking urban transformation.
+Q: In two to four sentences of your own, explain how these Andean cities show the region's history.
+Model: Cusco shows the Inca Empire and Spanish conquest layered on top of each other. Arequipa and Bogotá show colonial cities adapted to high mountains. Medellín shows how a city recovered from drug violence through investment in transport and public spaces.

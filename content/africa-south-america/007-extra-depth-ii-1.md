@@ -1,6 +1,6 @@
 ---
 id: extra-depth-ii-1
-title: Nile, Amazon and Sahara
+title: Africa's rivers, deserts and lakes compared
 unit: extra-depth-ii
 visuals: photo:Nile | map:Tanzania ; Uganda ; Kenya | links
 ---
@@ -9,122 +9,53 @@ visuals: photo:Nile | map:Tanzania ; Uganda ; Kenya | links
 
 In this lesson: Nile, Amazon, Sahara, Sahel, Kilimanjaro, Rift Valley, Lake Victoria and Congo Basin.
 
-Regions, resources, rivers and economies of Africa and South America.
+Comparing places side by side makes them stick. This lesson sets the world's two greatest rivers against each other, then the Sahara against the Sahel, and the Rift Valley against the Congo Basin, so you can see what makes each one distinct.
 
 ## The basic idea
 
-Which is the longest river in Africa? The Nile.
+The Nile and the Amazon are the two greatest rivers on earth, but in different ways. The Nile is usually measured as the longest, about 6,650 km, flowing north through desert, so a narrow strip of farmland along it has fed civilisations for 5,000 years. The Amazon carries by far the most water, about a fifth of all the fresh water rivers pour into the oceans, flowing east through rainforest; some researchers argue it is also slightly longer, depending on where its source is measured.
 
-Which river carries the most water in the world? The Amazon.
-
-What is the Sahara? The world's largest hot desert, across North Africa.
-
-What is the Sahel? The semi-arid belt south of the Sahara.
-
-Where is Mount Kilimanjaro? Tanzania, Africa's highest peak.
-
-What is the East African Rift? A tectonic zone where Africa is splitting.
-
-What is Lake Victoria? Africa's largest lake, shared by Uganda, Kenya and Tanzania.
-
-What is the Congo Basin? The world's second-largest rainforest.
+The Sahara and the Sahel differ by rain. The Sahara gets almost none; the Sahel, the strip along its southern edge, gets a short rainy season that supports grazing and millet, but droughts and land degradation make it fragile.
 
 ## How it works
 
-Nile: It flows north to the Mediterranean.
+The Rift Valley and the Congo Basin are opposites. The Rift is high, dry in places and volcanic, with Kilimanjaro, deep lakes and open savanna where early humans evolved. The Congo Basin is low, wet and covered in rainforest, so dense that roads are few and the river itself is the main highway.
 
-Amazon: It drains much of South America.
-
-Sahara: Roughly the size of the US.
-
-Sahel: Drought-prone.
-
-Kilimanjaro: About 5,895 m.
-
-Rift Valley: Lakes and volcanoes.
-
-Lake Victoria: Source of the White Nile.
-
-Congo Basin: Central Africa.
+Lake Victoria sits between the two arms of the Rift. Its fisheries feed millions, but the introduced Nile perch, water hyacinth and pollution have damaged its ecosystem, a lesson in how one change can ripple through a whole lake.
 
 ## Watch out for
 
-Nile: Naming the Congo.
-
-Amazon: Naming the Nile.
-
-Sahara: Saying it covers all Africa.
-
-Sahel: The coast.
-
-Kilimanjaro: Kenya.
-
-Rift Valley: A river.
-
-Lake Victoria: Congo.
-
-Congo Basin: Sahara.
+The Nile is longest in most measurements; the Amazon carries the most water. The Sahel is south of the Sahara, not part of it. Lake Victoria is shared by three countries.
 
 ## Questions
 
-Type: short
-Q: Which is the longest river in Africa?
-A: The Nile.
-Also: Nile
-Choices: Egypt's capital on the Nile. ; Nigeria.
-Why: It flows north to the Mediterranean. Naming the Congo.
+Type: recall
+Q: In what way is the Amazon greater than the Nile, and in what way is the Nile usually considered greater?
+A: The Amazon carries far more water, about a fifth of all river water reaching the oceans; the Nile is usually measured as the longest.
+Why: Some researchers argue the Amazon is also slightly longer.
 
 Type: short
-Q: Which river carries the most water in the world?
-A: The Amazon.
-Also: Amazon
-Choices: A leader of independence from Spain. ; Brazil.
-Why: It drains much of South America. Naming the Nile.
+Q: What separates the Sahel from the Sahara?
+A: Rain: the Sahel gets a short rainy season, while the Sahara gets almost none.
+Also: rainfall ; the Sahel gets some rain
+Why: The Sahel supports grazing and millet.
 
 Type: recall
-Q: What is the Sahara?
-A: The world's largest hot desert, across North Africa.
-Choices: South Africa's system of racial segregation until the 1990s. ; The highest peak in the Americas, in Argentina.
-Why: Roughly the size of the US. Saying it covers all Africa.
-
-Type: recall
-Q: What is the Sahel?
-A: The semi-arid belt south of the Sahara.
-Choices: By European powers at the Berlin Conference. ; One of the driest deserts, in Chile.
-Why: Drought-prone. The coast.
+Q: Why is the Congo River the main highway of the Congo Basin?
+A: The rainforest is so dense and wet that roads are few, so people and goods travel by river.
+Why: The basin is low and wet, unlike the Rift.
 
 Type: short
-Q: Where is Mount Kilimanjaro?
-A: Tanzania, Africa's highest peak.
-Choices: Pretoria, Cape Town and Bloemfontein. ; Cote d'Ivoire.
-Why: About 5,895 m. Kenya.
-
-Type: recall
-Q: What is the East African Rift?
-A: A tectonic zone where Africa is splitting.
-Choices: It resisted colonization, defeating Italy at Adwa in 1896. ; Africa's largest lake, shared by Uganda, Kenya and Tanzania.
-Why: Lakes and volcanoes. A river.
-
-Type: recall
-Q: What is Lake Victoria?
-A: Africa's largest lake, shared by Uganda, Kenya and Tanzania.
-Choices: The highest peak in the Americas, in Argentina. ; It resisted colonization, defeating Italy at Adwa in 1896.
-Why: Source of the White Nile. Congo.
+Q: Name one cause of damage to Lake Victoria's ecosystem.
+A: The introduced Nile perch, water hyacinth or pollution.
+Also: Nile perch ; water hyacinth ; pollution
+Why: One change can ripple through a whole lake.
 
 Type: short
-Q: What is the Congo Basin?
-A: The world's second-largest rainforest.
-Choices: 1994. ; Cusco.
-Why: Central Africa. Sahara.
+Q: In which landscape did early humans evolve: the Rift Valley or the Congo Basin?
+A: The Rift Valley.
+Why: Its fossils include some of the oldest human ancestors.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Nile, Amazon, Sahara, Sahel).
-Model: Which is the longest river in Africa? The Nile. Which river carries the most water in the world? The Amazon. What is the Sahara? The world's largest hot desert, across North Africa.
-
-Type: explain
-Q: Compare Nile and Amazon. What is each one, and what is the key difference between them?
-Model: Which is the longest river in Africa? The Nile. Which river carries the most water in the world? The Amazon.
-
-Type: explain
-Q: Compare Sahara and Sahel. What is each one, and what is the key difference between them?
-Model: What is the Sahara? The world's largest hot desert, across North Africa. What is the Sahel? The semi-arid belt south of the Sahara.
+Q: In two to four sentences of your own, compare the Rift Valley and the Congo Basin.
+Model: The Rift Valley is high, volcanic and partly dry, with open savanna and deep lakes. The Congo Basin is low, wet and covered with dense rainforest, where the river is the main route. Their differences shape wildlife, farming and travel in each.

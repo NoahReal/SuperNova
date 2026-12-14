@@ -1,6 +1,6 @@
 ---
 id: sub-saharan-africa-10
-title: Pretoria, Cape Town and Durban
+title: The cities of South Africa
 unit: sub-saharan-africa
 visuals: cmap:Pretoria ; Cape Town ; Durban ; Stellenbosch ; Gqeberha | map:South Africa | links
 builds_on: sub-saharan-africa-9
@@ -11,117 +11,52 @@ photo_from: international-cities/sub-saharan-africa-10
 
 In this lesson: Pretoria, Cape Town, Durban, Stellenbosch and Gqeberha.
 
+South Africa is unusual in having three capitals, a legacy of the compromises that created the country. Its cities also show the long shadow of apartheid, and the economic and cultural strength that make it Africa's most industrialised nation.
+
 ## The basic idea
 
-Where is Pretoria, and what is it best known for? South Africa. The administrative capital with blooming jacarandas.
+South Africa splits its capital three ways: Pretoria is the administrative capital, seat of the president and government; Cape Town is the legislative capital, where Parliament meets; and Bloemfontein is the judicial capital. The arrangement dates from 1910, when four colonies joined to form the Union of South Africa and none would give up its claim.
 
-Where is Cape Town, and what is it best known for? South Africa. Table Mountain, the Cape of Good Hope and vineyards.
-
-Where is Durban, and what is it best known for? South Africa. Indian Ocean beaches and the largest African port.
-
-Where is Stellenbosch, and what is it best known for? South Africa. Cape Dutch architecture and wine estates.
-
-Where is Gqeberha, and what is it best known for? South Africa. The Windy City of the Eastern Cape.
+Cape Town, founded by the Dutch East India Company in 1652 as a supply station for ships sailing to Asia, lies beneath Table Mountain near the Cape of Good Hope. Robben Island, in its bay, held Nelson Mandela for 18 of his 27 years in prison. The city nearly ran out of water in 2018 during a severe drought.
 
 ## How it works
 
-Pretoria: Pretoria sits on open plains and as a national capital, at about 25.75°S, 28.2°E. Place it on the map before you recall the country.
+Stellenbosch, near Cape Town, is the heart of South Africa's wine industry and home to a leading Afrikaans-medium university. Durban, on the Indian Ocean, has one of Africa's busiest container ports and the largest population of Indian descent outside Asia, descended from workers brought for sugar plantations from 1860; Gandhi developed his methods of non-violent protest while living in South Africa. Gqeberha, formerly Port Elizabeth, is a port and car-making centre on the south coast.
 
-Cape Town: Cape Town sits on a coast, near mountains and as a national capital, at about 33.9°S, 18.4°E. Place it on the map before you recall the country.
-
-Durban: Durban sits on a coast, as a major port and in a tropical climate, at about 29.85°S, 31°E. Place it on the map before you recall the country.
-
-Stellenbosch: Stellenbosch sits near mountains, at about 33.95°S, 18.85°E. Place it on the map before you recall the country.
-
-Gqeberha: Gqeberha sits on a coast, at about 33.95°S, 25.6°E. Place it on the map before you recall the country.
+The legacy of apartheid still shapes these cities: many Black South Africans live in townships far from jobs and city centres, a pattern deliberately created by apartheid planning.
 
 ## Watch out for
 
-Pretoria: Anchor Pretoria to South Africa first, then to Union Buildings.
-
-Cape Town: Anchor Cape Town to South Africa first, then to Table Mountain.
-
-Durban: Anchor Durban to South Africa first, then to what it is known for.
-
-Stellenbosch: Anchor Stellenbosch to South Africa first, then to what it is known for.
-
-Gqeberha: Anchor Gqeberha to South Africa first, then to what it is known for.
+South Africa has three capitals. Johannesburg, the largest city and economic centre, is not a capital. Gqeberha was renamed from Port Elizabeth in 2021.
 
 ## Questions
 
 Type: recall
-Q: Where is Pretoria, and what is it best known for?
-A: South Africa. The administrative capital with blooming jacarandas.
-Choices: Liberia. Named for US president James Monroe. ; Rwanda. One of Africa's cleanest cities, in the hills.
-Why: Pretoria sits on open plains and as a national capital, at about 25.75°S, 28.2°E. Place it on the map before you recall the country. Anchor Pretoria to South Africa first, then to Union Buildings.
+Q: Why does South Africa have three capitals?
+A: When four colonies united in 1910, none would give up its claim, so the roles were split: Pretoria administrative, Cape Town legislative and Bloemfontein judicial.
+Why: Johannesburg is the largest city but not a capital.
+
+Type: short
+Q: On which island near Cape Town was Nelson Mandela imprisoned for 18 years?
+A: Robben Island.
+Why: It is now a museum and World Heritage site.
+
+Type: short
+Q: Which South African city has the largest population of Indian descent outside Asia?
+A: Durban.
+Why: Workers were brought for sugar plantations from 1860.
+
+Type: short
+Q: Why did the Dutch found Cape Town in 1652?
+A: As a supply station for ships sailing between Europe and Asia.
+Also: as a supply station ; to supply ships
+Why: The Dutch East India Company needed fresh food and water.
 
 Type: recall
-Q: Where is Cape Town, and what is it best known for?
-A: South Africa. Table Mountain, the Cape of Good Hope and vineyards.
-Choices: Mauritius. A harbour capital in an island nation. ; Kenya. A capital beside a national park with wild giraffes.
-Why: Cape Town sits on a coast, near mountains and as a national capital, at about 33.9°S, 18.4°E. Place it on the map before you recall the country. Anchor Cape Town to South Africa first, then to Table Mountain.
-
-Type: recall
-Q: Where is Durban, and what is it best known for?
-A: South Africa. Indian Ocean beaches and the largest African port.
-Choices: Zimbabwe. A tree-lined capital in the highlands. ; South Africa. The administrative capital with blooming jacarandas.
-Why: Durban sits on a coast, as a major port and in a tropical climate, at about 29.85°S, 31°E. Place it on the map before you recall the country. Anchor Durban to South Africa first, then to what it is known for.
-
-Type: recall
-Q: Where is Stellenbosch, and what is it best known for?
-A: South Africa. Cape Dutch architecture and wine estates.
-Choices: Ethiopia. Rock-hewn churches carved from the ground. ; Mozambique. An Art Deco Indian Ocean capital.
-Why: Stellenbosch sits near mountains, at about 33.95°S, 18.85°E. Place it on the map before you recall the country. Anchor Stellenbosch to South Africa first, then to what it is known for.
-
-Type: recall
-Q: Where is Gqeberha, and what is it best known for?
-A: South Africa. The Windy City of the Eastern Cape.
-Choices: Botswana. A fast-growing capital near the Kalahari. ; Kenya. A historic Indian Ocean port with Fort Jesus.
-Why: Gqeberha sits on a coast, at about 33.95°S, 25.6°E. Place it on the map before you recall the country. Anchor Gqeberha to South Africa first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: the administrative capital with blooming jacarandas?
-A: Pretoria, South Africa.
-Also: Pretoria
-Choices: Maputo, Mozambique. ; Mombasa, Kenya.
-Why: Pretoria sits on open plains and as a national capital, at about 25.75°S, 28.2°E. Place it on the map before you recall the country. Anchor Pretoria to South Africa first, then to Union Buildings.
-
-Type: short
-Q: Which city is known for this: table Mountain, the Cape of Good Hope and vineyards?
-A: Cape Town, South Africa.
-Also: Cape Town
-Choices: Lomé, Togo. ; Mombasa, Kenya.
-Why: Cape Town sits on a coast, near mountains and as a national capital, at about 33.9°S, 18.4°E. Place it on the map before you recall the country. Anchor Cape Town to South Africa first, then to Table Mountain.
-
-Type: short
-Q: Which city is known for this: indian Ocean beaches and the largest African port?
-A: Durban, South Africa.
-Also: Durban
-Choices: Kigali, Rwanda. ; Stellenbosch, South Africa.
-Why: Durban sits on a coast, as a major port and in a tropical climate, at about 29.85°S, 31°E. Place it on the map before you recall the country. Anchor Durban to South Africa first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: cape Dutch architecture and wine estates?
-A: Stellenbosch, South Africa.
-Also: Stellenbosch
-Choices: Kigali, Rwanda. ; Cameroon. The hilly capital of Cameroon.
-Why: Stellenbosch sits near mountains, at about 33.95°S, 18.85°E. Place it on the map before you recall the country. Anchor Stellenbosch to South Africa first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: the Windy City of the Eastern Cape?
-A: Gqeberha, South Africa.
-Also: Gqeberha
-Choices: Windhoek, Namibia. ; Gaborone, Botswana.
-Why: Gqeberha sits on a coast, at about 33.95°S, 25.6°E. Place it on the map before you recall the country. Anchor Gqeberha to South Africa first, then to what it is known for.
+Q: How does apartheid planning still shape South African cities?
+A: It deliberately placed Black South Africans in townships far from city centres and jobs, so many still live far from work today.
+Why: Apartheid ended in the early 1990s but the city layouts remain.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Pretoria, Cape Town, Durban, Stellenbosch).
-Model: Where is Pretoria, and what is it best known for? South Africa. The administrative capital with blooming jacarandas. Where is Cape Town, and what is it best known for? South Africa. Table Mountain, the Cape of Good Hope and vineyards. Where is Durban, and what is it best known for? South Africa. Indian Ocean beaches and the largest African port.
-
-Type: explain
-Q: Compare Pretoria and Cape Town. What is each one, and what is the key difference between them?
-Model: Where is Pretoria, and what is it best known for? South Africa. The administrative capital with blooming jacarandas. Where is Cape Town, and what is it best known for? South Africa. Table Mountain, the Cape of Good Hope and vineyards.
-
-Type: explain
-Q: Compare Durban and Stellenbosch. What is each one, and what is the key difference between them?
-Model: Where is Durban, and what is it best known for? South Africa. Indian Ocean beaches and the largest African port. Where is Stellenbosch, and what is it best known for? South Africa. Cape Dutch architecture and wine estates.
+Q: In two to four sentences of your own, explain how history shapes South Africa's cities today.
+Model: Cape Town began as a Dutch supply station, and Durban's Indian community came through plantation labour. Apartheid deliberately separated people by race, pushing Black South Africans into distant townships. Those patterns of inequality are still visible in the cities today.

@@ -2,7 +2,7 @@
 id: terms-3
 title: Genocide, Primary source and Columbian Exchange
 unit: terms
-visuals: cmap:Genocide ; Primary source ; Columbian Exchange ; Silk Road ; Residential schools ; Truth and Reconciliation Commission | map:Canada ; China | links
+visuals: photo:Genocide | map:Canada ; China | links
 builds_on: terms-2
 ---
 

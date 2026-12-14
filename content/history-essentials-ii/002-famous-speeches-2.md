@@ -2,7 +2,7 @@
 id: famous-speeches-2
 title: The Four Freedoms, Tryst with Destiny and Ask Not
 unit: famous-speeches
-visuals: cmap:The Four Freedoms ; Tryst with Destiny ; Ask Not ; I Have a Dream ; Ich bin ein Berliner ; I Am Prepared to Die ; We Choose to Go to the Moon ; Vive le Québec libre | map:India | links
+visuals: photo:Four Freedoms | map:India | links
 builds_on: famous-speeches-1
 ---
 

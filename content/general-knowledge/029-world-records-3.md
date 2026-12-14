@@ -2,7 +2,7 @@
 id: world-records-3
 title: Fastest animal, Tallest tree and Oldest individual tree
 unit: world-records
-visuals: cmap:Fastest animal ; Tallest tree ; Oldest individual tree ; Tallest person ; Oldest verified person ; Fastest human ; Tallest building ; Longest wall | map:France ; China | links
+visuals: photo:List of tallest people | map:France ; China | links
 builds_on: world-records-2
 ---
 

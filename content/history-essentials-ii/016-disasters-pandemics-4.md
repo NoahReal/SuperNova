@@ -2,7 +2,7 @@
 id: disasters-pandemics-4
 title: Lac-Mégantic, COVID-19 and Hurricane Fiona
 unit: disasters-pandemics
-visuals: cmap:Lac-Mégantic ; COVID-19 ; Hurricane Fiona ; Turkey-Syria earthquake ; Canada's 2023 wildfires | map:Canada ; Syria | links
+visuals: photo:Lac-Mégantic, Quebec | map:Canada ; Syria | links
 builds_on: disasters-pandemics-3
 ---
 

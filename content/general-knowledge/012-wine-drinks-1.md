@@ -2,7 +2,7 @@
 id: wine-drinks-1
 title: Cabernet Sauvignon, Pinot Noir and Merlot
 unit: wine-drinks
-visuals: cmap:Cabernet Sauvignon ; Pinot Noir ; Merlot ; Syrah / Shiraz ; Malbec ; Chardonnay ; Sauvignon Blanc | links
+visuals: photo:Cabernet Sauvignon | links
 ---
 
 ## Why it matters

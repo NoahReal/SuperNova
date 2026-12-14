@@ -2,7 +2,7 @@
 id: civilizations-1
 title: Sumer, Ancient Egypt and Indus Valley Civilization
 unit: civilizations
-visuals: cmap:Sumer ; Ancient Egypt ; Indus Valley Civilization ; Akkadian Empire ; Babylon ; Minoans ; Mycenaean Greece | map:Greece ; Egypt | links
+visuals: photo:Sumer | map:Greece ; Egypt | links
 ---
 
 ## Why it matters

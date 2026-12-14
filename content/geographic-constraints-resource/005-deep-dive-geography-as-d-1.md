@@ -2,7 +2,7 @@
 id: deep-dive-geography-as-d-1
 title: Great Plains and Steppe, Chokepoints and power and Rivers and civilization
 unit: deep-dive-geography-as-d
-visuals: cmap:Great Plains and Steppe ; Chokepoints and power ; Rivers and civilization ; Island nations ; Mountain barriers ; Desert states ; Demographic dividend ; Aging societies | map:Russia ; Japan ; Italy ; India ; Egypt ; China | links
+visuals: photo:Great Plains | map:Russia ; Japan ; Italy ; India ; Egypt ; China | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: disasters-pandemics-1
 title: Eruption of Vesuvius, Plague of Justinian and Black Death
 unit: disasters-pandemics
-visuals: cmap:Eruption of Vesuvius ; Plague of Justinian ; Black Death ; Lisbon earthquake ; Tambora eruption ; Irish Great Famine ; Krakatoa | map:Canada | links
+visuals: photo:Eruption of Mount Vesuvius in 79 AD | map:Canada | links
 ---
 
 ## Why it matters

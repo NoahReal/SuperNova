@@ -2,7 +2,7 @@
 id: everyday-french-1
 title: Bonjour vs bonsoir, Faux amis and Passe compose
 unit: everyday-french
-visuals: cmap:Bonjour vs bonsoir ; Faux amis ; Passe compose ; Gender articles ; Idiom: coup de foudre ; Liaison ; Negation ; Numbers 70-99 | links
+visuals: photo:False friend | links
 ---
 
 ## Why it matters

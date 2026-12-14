@@ -2,7 +2,7 @@
 id: extra-depth-1
 title: Printing press, Telescope and Calculus
 unit: extra-depth
-visuals: cmap:Printing press ; Telescope ; Calculus ; Electricity ; Telephone ; Light bulb ; Radio | map:Canada | links
+visuals: photo:Telescope | map:Canada | links
 ---
 
 ## Why it matters

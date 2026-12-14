@@ -2,7 +2,7 @@
 id: extra-depth-4
 title: Articles, Verbs and Negation
 unit: extra-depth
-visuals: cmap:Articles ; Verbs ; Negation ; Numbers ; Quebec French ; Silent letters | links
+visuals: photo:Negation | links
 builds_on: extra-depth-3
 ---
 

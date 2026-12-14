@@ -2,7 +2,7 @@
 id: units-measures-1
 title: Metre, Kilogram and Second
 unit: units-measures
-visuals: cmap:Metre ; Kilogram ; Second ; Celsius vs Fahrenheit ; Kelvin ; Mile vs kilometre | links
+visuals: photo:Metre | links
 ---
 
 ## Why it matters

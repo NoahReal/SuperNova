@@ -1,6 +1,6 @@
 ---
 id: sub-saharan-africa-7
-title: Entebbe, Kigali and Dar es Salaam
+title: Lake Victoria to the Swahili coast
 unit: sub-saharan-africa
 visuals: cmap:Entebbe ; Kigali ; Dar es Salaam ; Zanzibar City | map:Tanzania ; Uganda ; Rwanda | links
 builds_on: sub-saharan-africa-6
@@ -11,98 +11,52 @@ photo_from: international-cities/sub-saharan-africa-7
 
 In this lesson: Entebbe, Kigali, Dar es Salaam and Zanzibar City.
 
+From the shores of Lake Victoria to the spice islands of the Indian Ocean, these four cities show East Africa's mix of recovery, rapid growth and old trading cultures.
+
 ## The basic idea
 
-Where is Entebbe, and what is it best known for? Uganda. An airport city on Lake Victoria.
-
-Where is Kigali, and what is it best known for? Rwanda. One of Africa's cleanest cities, in the hills.
-
-Where is Dar es Salaam, and what is it best known for? Tanzania. Tanzania's largest city and port.
-
-Where is Zanzibar City, and what is it best known for? Tanzania. Stone Town's spice trade and Swahili heritage.
+Entebbe, on Lake Victoria, was Uganda's colonial capital and is home to its international airport, famous for a dramatic Israeli rescue of hostages from a hijacked plane in 1976. Kigali, capital of Rwanda, has rebuilt since the 1994 genocide into one of the cleanest and most orderly cities in Africa; plastic bags have been banned since 2008, and once a month residents take part in community clean-up work called umuganda. Critics point out that this order comes with tight control over politics and the press.
 
 ## How it works
 
-Entebbe: Entebbe sits on a coast, at about 0.05°N, 32.45°E. Place it on the map before you recall the country.
+Dar es Salaam, whose name means harbour of peace, is Tanzania's largest city and main port, serving landlocked neighbours like Zambia, Malawi and Rwanda; the official capital was moved inland to Dodoma, a long process. Tanzania promoted Swahili as a national language, which helped unite over 120 ethnic groups.
 
-Kigali: Kigali sits near mountains and as a national capital, at about 1.95°S, 30.05°E. Place it on the map before you recall the country.
-
-Dar es Salaam: Dar es Salaam sits on a coast, as a major port and in a tropical climate, at about 6.8°S, 39.3°E. Place it on the map before you recall the country.
-
-Zanzibar City: Zanzibar City sits on an island, on a coast, with a historic old town and in a tropical climate, at about 6.15°S, 39.2°E. Place it on the map before you recall the country.
+Zanzibar City's old quarter, Stone Town, was the capital of the Sultanate of Zanzibar, ruled from Oman, a hub of the Indian Ocean trade in spices, especially cloves, and in enslaved people, until Britain forced the slave market to close in 1873. Zanzibar joined Tanganyika in 1964 to form Tanzania. It also holds a record: the Anglo-Zanzibar War of 1896 is often called the shortest war in history, lasting under 45 minutes.
 
 ## Watch out for
 
-Entebbe: Anchor Entebbe to Uganda first, then to what it is known for.
-
-Kigali: Anchor Kigali to Rwanda first, then to Kigali Genocide Memorial.
-
-Dar es Salaam: Not Tanzania's official capital, which is Dodoma.
-
-Zanzibar City: Anchor Zanzibar City to Tanzania first, then to House of Wonders.
+Tanzania's official capital is Dodoma; Dar es Salaam is the largest city. Zanzibar is part of Tanzania but has its own government. Kigali is Rwanda's capital.
 
 ## Questions
 
-Type: recall
-Q: Where is Entebbe, and what is it best known for?
-A: Uganda. An airport city on Lake Victoria.
-Choices: Sierra Leone. A natural harbour founded for freed slaves. ; Mozambique. An Art Deco Indian Ocean capital.
-Why: Entebbe sits on a coast, at about 0.05°N, 32.45°E. Place it on the map before you recall the country. Anchor Entebbe to Uganda first, then to what it is known for.
-
-Type: recall
-Q: Where is Kigali, and what is it best known for?
-A: Rwanda. One of Africa's cleanest cities, in the hills.
-Choices: Côte d'Ivoire. West Africa's lagoon metropolis and main port. ; Senegal. The westernmost city of mainland Africa.
-Why: Kigali sits near mountains and as a national capital, at about 1.95°S, 30.05°E. Place it on the map before you recall the country. Anchor Kigali to Rwanda first, then to Kigali Genocide Memorial.
+Type: short
+Q: What is umuganda in Rwanda?
+A: A monthly community clean-up and work day in which residents take part.
+Also: community work ; community clean-up
+Why: Kigali is known for being clean and orderly.
 
 Type: short
-Q: Where is Dar es Salaam, and what is it best known for?
-A: Tanzania. Tanzania's largest city and port.
-Choices: Addis Ababa, Ethiopia. ; Asmara, Eritrea.
-Why: Dar es Salaam sits on a coast, as a major port and in a tropical climate, at about 6.8°S, 39.3°E. Place it on the map before you recall the country. Not Tanzania's official capital, which is Dodoma.
+Q: How was Tanzania formed in 1964?
+A: Tanganyika and Zanzibar united.
+Also: Tanganyika and Zanzibar merged
+Why: The name combines the two.
 
 Type: recall
-Q: Where is Zanzibar City, and what is it best known for?
-A: Tanzania. Stone Town's spice trade and Swahili heritage.
-Choices: South Africa. Indian Ocean beaches and the largest African port. ; Botswana. A fast-growing capital near the Kalahari.
-Why: Zanzibar City sits on an island, on a coast, with a historic old town and in a tropical climate, at about 6.15°S, 39.2°E. Place it on the map before you recall the country. Anchor Zanzibar City to Tanzania first, then to House of Wonders.
+Q: What made Zanzibar a hub of the Indian Ocean trade?
+A: Under the Omani sultans it traded spices, especially cloves, and enslaved people across the Indian Ocean.
+Why: Britain forced its slave market to close in 1873.
 
 Type: short
-Q: Which city is known for this: an airport city on Lake Victoria?
-A: Entebbe, Uganda.
-Also: Entebbe
-Choices: Asmara, Eritrea. ; Stellenbosch, South Africa.
-Why: Entebbe sits on a coast, at about 0.05°N, 32.45°E. Place it on the map before you recall the country. Anchor Entebbe to Uganda first, then to what it is known for.
+Q: Which war, in 1896, is often called the shortest in history?
+A: The Anglo-Zanzibar War.
+Also: Anglo-Zanzibar War
+Why: It lasted under 45 minutes.
 
-Type: short
-Q: Which city is known for this: one of Africa's cleanest cities, in the hills?
-A: Kigali, Rwanda.
-Also: Kigali
-Choices: Namibia. Desert dunes meeting the Atlantic. ; Abidjan, Côte d'Ivoire.
-Why: Kigali sits near mountains and as a national capital, at about 1.95°S, 30.05°E. Place it on the map before you recall the country. Anchor Kigali to Rwanda first, then to Kigali Genocide Memorial.
-
-Type: short
-Q: Which city is known for this: tanzania's largest city and port?
-A: Dar es Salaam, Tanzania.
-Also: Dar es Salaam
-Choices: Arusha, Tanzania. ; Johannesburg, South Africa.
-Why: Dar es Salaam sits on a coast, as a major port and in a tropical climate, at about 6.8°S, 39.3°E. Place it on the map before you recall the country. Not Tanzania's official capital, which is Dodoma.
-
-Type: short
-Q: Which city is known for this: stone Town's spice trade and Swahili heritage?
-A: Zanzibar City, Tanzania.
-Also: Zanzibar City
-Choices: Antananarivo, Madagascar. ; Kigali, Rwanda.
-Why: Zanzibar City sits on an island, on a coast, with a historic old town and in a tropical climate, at about 6.15°S, 39.2°E. Place it on the map before you recall the country. Anchor Zanzibar City to Tanzania first, then to House of Wonders.
+Type: recall
+Q: How did promoting Swahili help Tanzania?
+A: Making Swahili a shared national language helped unite over 120 ethnic groups and reduced ethnic division.
+Why: Tanzania has been more peaceful than many neighbours.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Entebbe, Kigali, Dar es Salaam, Zanzibar City).
-Model: Where is Entebbe, and what is it best known for? Uganda. An airport city on Lake Victoria. Where is Kigali, and what is it best known for? Rwanda. One of Africa's cleanest cities, in the hills. Where is Dar es Salaam, and what is it best known for? Tanzania. Tanzania's largest city and port.
-
-Type: explain
-Q: Compare Entebbe and Kigali. What is each one, and what is the key difference between them?
-Model: Where is Entebbe, and what is it best known for? Uganda. An airport city on Lake Victoria. Where is Kigali, and what is it best known for? Rwanda. One of Africa's cleanest cities, in the hills.
-
-Type: explain
-Q: Compare Dar es Salaam and Zanzibar City. What is each one, and what is the key difference between them?
-Model: Where is Dar es Salaam, and what is it best known for? Tanzania. Tanzania's largest city and port. Where is Zanzibar City, and what is it best known for? Tanzania. Stone Town's spice trade and Swahili heritage.
+Q: In two to four sentences of your own, explain how these cities show different paths in East Africa.
+Model: Kigali shows a city rebuilt after genocide into an orderly capital, though under tight control. Dar es Salaam is a growing port serving landlocked neighbours. Zanzibar's Stone Town preserves the history of the Indian Ocean spice and slave trade.

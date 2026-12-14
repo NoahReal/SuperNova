@@ -2,7 +2,7 @@
 id: wine-drinks-3
 title: Whisky, Beer styles and Sake
 unit: wine-drinks
-visuals: cmap:Whisky ; Beer styles ; Sake ; Tequila and mezcal ; Rum ; Gin | links
+visuals: photo:Whisky | links
 builds_on: wine-drinks-2
 ---
 

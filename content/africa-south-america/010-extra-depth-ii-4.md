@@ -1,6 +1,6 @@
 ---
 id: extra-depth-ii-4
-title: Mansa Musa, Timbuktu and Great Zimbabwe
+title: Africa's great kingdoms and South America's extremes
 unit: extra-depth-ii
 visuals: photo:Timbuktu | map:Argentina ; Zimbabwe ; Chile ; Mali | links
 builds_on: extra-depth-ii-3
@@ -10,118 +10,52 @@ builds_on: extra-depth-ii-3
 
 In this lesson: Mansa Musa, Timbuktu, Great Zimbabwe, Andes, Aconcagua, Atacama, Patagonia and Pampas.
 
+Long before European colonies, Africa had rich empires and great stone cities. This lesson tells their story, then crosses to South America's physical extremes, from the highest peak outside Asia to the driest desert.
+
 ## The basic idea
 
-Who was Mansa Musa? The wealthy 14th-century ruler of Mali.
+The Mali Empire, in West Africa, grew rich in the 1300s from gold and the trade across the Sahara. Its ruler Mansa Musa made a pilgrimage to Mecca in 1324 with so much gold that he lowered its price in Cairo for years; he is often called one of the richest people in history. Timbuktu, on the Niger River at the edge of the Sahara, became a centre of Islamic learning, with mosques and tens of thousands of manuscripts, many now at risk from conflict.
 
-Why was Timbuktu famous? A trading and learning centre in Mali.
-
-What was Great Zimbabwe? A medieval stone city of southern Africa.
-
-What are the Andes? The longest continental mountain range, along western South America.
-
-What is Aconcagua? The highest peak in the Americas, in Argentina.
-
-What is the Atacama? One of the driest deserts, in Chile.
-
-Where is Patagonia? The southern tip of Argentina and Chile.
-
-What are the Pampas? Fertile grasslands of Argentina.
+Great Zimbabwe, in southern Africa, was the capital of a trading kingdom from about the 1000s to the 1400s, built of massive stone walls without mortar. European colonists long refused to believe Africans had built it; the modern country of Zimbabwe took its name from it.
 
 ## How it works
 
-Mansa Musa: Pilgrimage to Mecca.
-
-Timbuktu: Manuscripts.
-
-Great Zimbabwe: Trade hub.
-
-Andes: 7,000 km.
-
-Aconcagua: About 6,960 m.
-
-Atacama: Mines.
-
-Patagonia: Wind and glaciers.
-
-Pampas: Beef and grain.
+South America's extremes come from the Andes. Aconcagua, in Argentina near the Chilean border, at about 6,960 metres, is the highest mountain outside Asia. The Andes block moist air, so the Atacama on their western side is the driest non-polar desert, while the Pampas to the east are fertile grassland. Patagonia, at the southern tip, is cold, windy steppe and glaciers, thinly populated, with sheep farming and tourism.
 
 ## Watch out for
 
-Mansa Musa: Egypt.
-
-Timbuktu: Port.
-
-Great Zimbabwe: Egypt.
-
-Andes: Rockies.
-
-Aconcagua: Everest.
-
-Atacama: Wet.
-
-Patagonia: North.
-
-Pampas: Jungle.
+Timbuktu is a real city in Mali, not a mythical place. Aconcagua is in Argentina. Great Zimbabwe was built by Africans, the ancestors of the Shona.
 
 ## Questions
 
-Type: short
-Q: Who was Mansa Musa?
-A: The wealthy 14th-century ruler of Mali.
-Choices: Egypt's capital on the Nile. ; The world's second-largest rainforest.
-Why: Pilgrimage to Mecca. Egypt.
-
 Type: recall
-Q: Why was Timbuktu famous?
-A: A trading and learning centre in Mali.
-Choices: Nigeria's largest city and a major port. ; South Africa's system of racial segregation until the 1990s.
-Why: Manuscripts. Port.
-
-Type: recall
-Q: What was Great Zimbabwe?
-A: A medieval stone city of southern Africa.
-Choices: The longest continental mountain range, along western South America. ; A trading and learning centre in Mali.
-Why: Trade hub. Egypt.
-
-Type: recall
-Q: What are the Andes?
-A: The longest continental mountain range, along western South America.
-Choices: South Africa's system of racial segregation until the 1990s. ; The world's largest hot desert, across North Africa.
-Why: 7,000 km. Rockies.
-
-Type: recall
-Q: What is Aconcagua?
-A: The highest peak in the Americas, in Argentina.
-Choices: A medieval stone city of southern Africa. ; It resisted colonization, defeating Italy at Adwa in 1896.
-Why: About 6,960 m. Everest.
-
-Type: recall
-Q: What is the Atacama?
-A: One of the driest deserts, in Chile.
-Choices: South Africa's system of racial segregation until the 1990s. ; A medieval stone city of southern Africa.
-Why: Mines. Wet.
-
-Type: recall
-Q: Where is Patagonia?
-A: The southern tip of Argentina and Chile.
-Choices: A tectonic zone where Africa is splitting. ; The semi-arid belt south of the Sahara.
-Why: Wind and glaciers. North.
+Q: Why is Mansa Musa often called one of the richest people in history?
+A: He ruled the Mali Empire, rich from gold and Saharan trade, and on his 1324 pilgrimage to Mecca he spent so much gold that he lowered its price in Cairo for years.
+Why: His wealth made Mali famous in Europe.
 
 Type: short
-Q: What are the Pampas?
-A: Fertile grasslands of Argentina.
-Choices: The world's second-largest rainforest. ; Brazil's largest city and economic hub.
-Why: Beef and grain. Jungle.
+Q: For what was Timbuktu famous in the Middle Ages?
+A: Islamic learning, with mosques and tens of thousands of manuscripts.
+Also: learning ; manuscripts ; scholarship
+Why: It stood on trade routes across the Sahara.
+
+Type: recall
+Q: Why does Great Zimbabwe matter beyond its ruins?
+A: It proves a powerful African trading kingdom built great stone cities, which colonists had refused to believe; the modern country took its name from it.
+Why: It flourished from about the 1000s to the 1400s.
+
+Type: short
+Q: Which is the highest mountain outside Asia?
+A: Aconcagua, in Argentina.
+Also: Aconcagua
+Why: It rises about 6,960 metres.
+
+Type: short
+Q: Why is the Atacama so dry while the Pampas are fertile?
+A: The Andes block moist air, leaving the Atacama dry on the west, while the Pampas to the east get enough rain.
+Also: the Andes block the rain ; rain shadow
+Why: Cold ocean currents also dry the Atacama.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mansa Musa, Timbuktu, Great Zimbabwe, Andes).
-Model: Who was Mansa Musa? The wealthy 14th-century ruler of Mali. Why was Timbuktu famous? A trading and learning centre in Mali. What was Great Zimbabwe? A medieval stone city of southern Africa.
-
-Type: explain
-Q: Compare Mansa Musa and Timbuktu. What is each one, and what is the key difference between them?
-Model: Who was Mansa Musa? The wealthy 14th-century ruler of Mali. Why was Timbuktu famous? A trading and learning centre in Mali.
-
-Type: explain
-Q: Compare Great Zimbabwe and Andes. What is each one, and what is the key difference between them?
-Model: What was Great Zimbabwe? A medieval stone city of southern Africa. What are the Andes? The longest continental mountain range, along western South America.
+Q: In two to four sentences of your own, explain why Africa's pre-colonial kingdoms matter for understanding its history.
+Model: Kingdoms like Mali and Great Zimbabwe show that Africa had rich, organised states with trade, learning and great buildings long before colonisation. Colonial accounts often ignored or denied this. Knowing them gives a fuller, truer picture of African history.

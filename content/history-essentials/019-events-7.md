@@ -2,7 +2,7 @@
 id: events-7
 title: PEI joins Canada, Last spike of the Canadian… and Berlin Conference
 unit: events
-visuals: cmap:PEI joins Canada ; Last spike of the Canadian Pacific Railw ; Berlin Conference ; World War I ; Russian Revolution ; Spanish flu pandemic ; Wall Street Crash ; Hitler becomes German chancellor | map:Canada | links
+visuals: photo:Russian Revolution | map:Canada | links
 builds_on: events-6
 ---
 

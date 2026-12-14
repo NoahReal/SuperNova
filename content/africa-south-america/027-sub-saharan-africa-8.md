@@ -1,6 +1,6 @@
 ---
 id: sub-saharan-africa-8
-title: Arusha, Lusaka and Livingstone
+title: Safari towns and the capitals of Zambia and Zimbabwe
 unit: sub-saharan-africa
 visuals: cmap:Arusha ; Lusaka ; Livingstone ; Harare | map:Zimbabwe ; Tanzania ; Zambia | links
 builds_on: sub-saharan-africa-7
@@ -11,98 +11,52 @@ photo_from: international-cities/sub-saharan-africa-8
 
 In this lesson: Arusha, Lusaka, Livingstone and Harare.
 
+These cities sit near some of Africa's greatest natural sights, from the Serengeti to Victoria Falls, and in countries shaped by copper, colonial settlers and economic crisis.
+
 ## The basic idea
 
-Where is Arusha, and what is it best known for? Tanzania. The safari gateway to Serengeti and Kilimanjaro.
+Arusha, in northern Tanzania near Kilimanjaro and Mount Meru, is the safari capital of East Africa, the starting point for trips to the Serengeti and the Ngorongoro Crater. It hosted the international tribunal for the Rwandan genocide and is the headquarters of the East African Community.
 
-Where is Lusaka, and what is it best known for? Zambia. The capital of Zambia, with the Victoria Falls to the south.
-
-Where is Livingstone, and what is it best known for? Zambia. The town at Victoria Falls on the Zambezi.
-
-Where is Harare, and what is it best known for? Zimbabwe. A tree-lined capital in the highlands.
+Livingstone, in Zambia, is named after the Scottish missionary-explorer David Livingstone, the first European to see Victoria Falls, in 1855, which he named after Queen Victoria. It is the gateway to the falls, shared with Zimbabwe across the Zambezi.
 
 ## How it works
 
-Arusha: Arusha sits near mountains, at about 3.4°S, 36.7°E. Place it on the map before you recall the country.
+Lusaka is the capital of Zambia, which depends heavily on copper from its Copperbelt region; copper is essential for electric wiring and the energy transition, so prices strongly affect Zambia's economy. Zambia was one of the first African countries to default on its debts during the Covid pandemic.
 
-Lusaka: Lusaka sits on open plains and as a national capital, at about 15.4°S, 28.3°E. Place it on the map before you recall the country.
-
-Livingstone: Livingstone sits on a river and in a tropical climate, at about 17.85°S, 25.85°E. Place it on the map before you recall the country.
-
-Harare: Harare sits on open plains and as a national capital, at about 17.8°S, 31.05°E. Place it on the map before you recall the country.
+Harare, capital of Zimbabwe, was called Salisbury under white-minority rule in Rhodesia, which declared independence from Britain in 1965 to avoid majority rule. Zimbabwe gained majority-ruled independence in 1980. Under Robert Mugabe, land seizures from 2000 and economic mismanagement caused hyperinflation that peaked in 2008 at one of the highest rates ever recorded, with banknotes of 100 trillion Zimbabwe dollars.
 
 ## Watch out for
 
-Arusha: Anchor Arusha to Tanzania first, then to what it is known for.
-
-Lusaka: Anchor Lusaka to Zambia first, then to what it is known for.
-
-Livingstone: Anchor Livingstone to Zambia first, then to Victoria Falls.
-
-Harare: Anchor Harare to Zimbabwe first, then to what it is known for.
+Victoria Falls lies between Zambia and Zimbabwe. Harare was called Salisbury. Arusha is in Tanzania, not Kenya.
 
 ## Questions
 
 Type: recall
-Q: Where is Arusha, and what is it best known for?
-A: Tanzania. The safari gateway to Serengeti and Kilimanjaro.
-Choices: Eritrea. An Art Deco and modernist highland capital. ; Ethiopia. The African Union capital and coffee culture at high altitude.
-Why: Arusha sits near mountains, at about 3.4°S, 36.7°E. Place it on the map before you recall the country. Anchor Arusha to Tanzania first, then to what it is known for.
-
-Type: recall
-Q: Where is Lusaka, and what is it best known for?
-A: Zambia. The capital of Zambia, with the Victoria Falls to the south.
-Choices: Ethiopia. Rock-hewn churches carved from the ground. ; Botswana. A fast-growing capital near the Kalahari.
-Why: Lusaka sits on open plains and as a national capital, at about 15.4°S, 28.3°E. Place it on the map before you recall the country. Anchor Lusaka to Zambia first, then to what it is known for.
-
-Type: recall
-Q: Where is Livingstone, and what is it best known for?
-A: Zambia. The town at Victoria Falls on the Zambezi.
-Choices: Ghana. A coastal capital with independence landmarks. ; Togo. A beach capital on the border with Ghana.
-Why: Livingstone sits on a river and in a tropical climate, at about 17.85°S, 25.85°E. Place it on the map before you recall the country. Anchor Livingstone to Zambia first, then to Victoria Falls.
-
-Type: recall
-Q: Where is Harare, and what is it best known for?
-A: Zimbabwe. A tree-lined capital in the highlands.
-Choices: Ethiopia. The African Union capital and coffee culture at high altitude. ; Mozambique. An Art Deco Indian Ocean capital.
-Why: Harare sits on open plains and as a national capital, at about 17.8°S, 31.05°E. Place it on the map before you recall the country. Anchor Harare to Zimbabwe first, then to what it is known for.
+Q: What caused Zimbabwe's hyperinflation, which peaked in 2008?
+A: Land seizures from 2000 collapsed farm output, and the government printed money to cover spending, causing prices to soar.
+Why: Banknotes reached 100 trillion Zimbabwe dollars.
 
 Type: short
-Q: Which city is known for this: the safari gateway to Serengeti and Kilimanjaro?
-A: Arusha, Tanzania.
-Also: Arusha
-Choices: Cape Town, South Africa. ; Maputo, Mozambique.
-Why: Arusha sits near mountains, at about 3.4°S, 36.7°E. Place it on the map before you recall the country. Anchor Arusha to Tanzania first, then to what it is known for.
+Q: What was Harare called under white-minority rule?
+A: Salisbury.
+Why: Zimbabwe became independent with majority rule in 1980.
 
 Type: short
-Q: Which city is known for this: the capital of Zambia, with the Victoria Falls to the south?
-A: Lusaka, Zambia.
-Also: Lusaka
-Choices: Durban, South Africa. ; Cameroon. The hilly capital of Cameroon.
-Why: Lusaka sits on open plains and as a national capital, at about 15.4°S, 28.3°E. Place it on the map before you recall the country. Anchor Lusaka to Zambia first, then to what it is known for.
+Q: Which metal does Zambia's economy depend on?
+A: Copper.
+Why: Its Copperbelt is one of the world's major copper regions.
 
 Type: short
-Q: Which city is known for this: the town at Victoria Falls on the Zambezi?
-A: Livingstone, Zambia.
+Q: Who was the first European to see Victoria Falls, in 1855?
+A: David Livingstone.
 Also: Livingstone
-Choices: Bamako, Mali. ; Durban, South Africa.
-Why: Livingstone sits on a river and in a tropical climate, at about 17.85°S, 25.85°E. Place it on the map before you recall the country. Anchor Livingstone to Zambia first, then to Victoria Falls.
+Why: The town of Livingstone is named after him.
 
 Type: short
-Q: Which city is known for this: a tree-lined capital in the highlands?
-A: Harare, Zimbabwe.
-Also: Harare
-Choices: Libreville, Gabon. ; Dar es Salaam, Tanzania.
-Why: Harare sits on open plains and as a national capital, at about 17.8°S, 31.05°E. Place it on the map before you recall the country. Anchor Harare to Zimbabwe first, then to what it is known for.
+Q: Which town in northern Tanzania is the starting point for safaris to the Serengeti?
+A: Arusha.
+Why: It is near Kilimanjaro and Mount Meru.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Arusha, Lusaka, Livingstone, Harare).
-Model: Where is Arusha, and what is it best known for? Tanzania. The safari gateway to Serengeti and Kilimanjaro. Where is Lusaka, and what is it best known for? Zambia. The capital of Zambia, with the Victoria Falls to the south. Where is Livingstone, and what is it best known for? Zambia. The town at Victoria Falls on the Zambezi.
-
-Type: explain
-Q: Compare Arusha and Lusaka. What is each one, and what is the key difference between them?
-Model: Where is Arusha, and what is it best known for? Tanzania. The safari gateway to Serengeti and Kilimanjaro. Where is Lusaka, and what is it best known for? Zambia. The capital of Zambia, with the Victoria Falls to the south.
-
-Type: explain
-Q: Compare Livingstone and Harare. What is each one, and what is the key difference between them?
-Model: Where is Livingstone, and what is it best known for? Zambia. The town at Victoria Falls on the Zambezi. Where is Harare, and what is it best known for? Zimbabwe. A tree-lined capital in the highlands.
+Q: In two to four sentences of your own, explain how economic choices shaped Zambia and Zimbabwe.
+Model: Zambia depends heavily on copper, so its fortunes rise and fall with copper prices and it has struggled with debt. Zimbabwe's land seizures and money printing under Mugabe caused hyperinflation and economic collapse. Both show how policy and resources decide a country's prosperity.

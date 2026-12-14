@@ -2,7 +2,7 @@
 id: everyday-facts-worth-kno-2
 title: Currencies, Calendar systems and Famous inventors
 unit: everyday-facts-worth-kno
-visuals: cmap:Currencies ; Calendar systems ; Famous inventors ; Longest river (deep dive) ; Highest mountain ; Speed of sound ; Languages spoken ; World religions | map:Japan ; China | links
+visuals: photo:List of river systems by length | map:Japan ; China | links
 builds_on: everyday-facts-worth-kno-1
 ---
 

@@ -71,6 +71,8 @@ def _cj(d):
     except Exception: return {}
 DIRS = sorted(glob.glob(os.path.join(CONTENT, '*/')), key=lambda d: (bool(_cj(d).get('imported')), bool(_cj(d).get('merged')), _cj(d).get('order', 99), d))
 USED = set()
+_ck = os.path.join(ROOT, 'tools', 'photos_checked.json')
+CHECKED = set(json.load(open(_ck))) if os.path.exists(_ck) else set(photos)
 _bf = os.path.join(ROOT, 'tools', 'photo_block_files.txt'); _bh = os.path.join(ROOT, 'tools', 'photo_block_hash.txt')
 USED |= {l.strip() for l in open(_bh)} if os.path.exists(_bh) else set()          # checked by eye: people or logos
 BLOCK_FILES = {l.strip() for l in open(_bf) if l.strip() and not l.startswith('#')} if os.path.exists(_bf) else set()
@@ -101,7 +103,8 @@ for cdir in DIRS:
         for v in [x.strip() for x in meta.get('visuals', '').split('|') if x.strip()]:
             kind, _, arg = v.partition(':')
             if kind == 'photo':
-                ph = photos.get(meta.get('photo_from') or f'{cid}/{lid}')
+                pkey = meta.get('photo_from') or f'{cid}/{lid}'
+                ph = photos.get(pkey) if pkey in CHECKED else None      # only photos checked by eye for people and logos
                 hsh = hashlib.md5(open(os.path.join(ROOT, ph['src']), 'rb').read()).hexdigest() if ph and os.path.exists(os.path.join(ROOT, ph['src'])) else None
                 if ph and (ph['link'] in USED or hsh in USED or urllib.parse.unquote(ph['link'].rsplit('File:', 1)[-1]) in BLOCK_FILES) and not course.get('merged'):
                     m = re.search(r'In this lesson: (.+?)\.\s*$', open(path, encoding='utf-8').read(), re.M)

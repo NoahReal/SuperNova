@@ -2,7 +2,7 @@
 id: more-essentials-2
 title: Savoir vs connaître, Tutoiement and Nasal vowels
 unit: more-essentials
-visuals: cmap:Savoir vs connaître ; Tutoiement ; Nasal vowels ; Silent letters ; Articles and gender ; Quebec French | links
+visuals: photo:Nasal vowel | links
 builds_on: more-essentials-1
 ---
 

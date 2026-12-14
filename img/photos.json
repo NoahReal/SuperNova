@@ -5918,5 +5918,965 @@
   "link": "https://commons.wikimedia.org/wiki/File:Tajine-marocain-un-plat-varie-et-sain_%28cropped%29.jpg",
   "w": 500,
   "h": 543
+ },
+ "general-knowledge/wine-drinks-1": {
+  "src": "img/general-knowledge/wine-drinks-1.webp",
+  "alt": "Cabernet Sauvignon",
+  "credit": "Agne27 at English Wikipedia · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Red_Mountain_Cabernet_Sauvignon_grapes_from_Hedge_Vineyards.jpg",
+  "w": 330,
+  "h": 542
+ },
+ "general-knowledge/wine-drinks-2": {
+  "src": "img/general-knowledge/wine-drinks-2.webp",
+  "alt": "Riesling",
+  "credit": "No machine-readable author provided. T.o.m.~commonswiki assumed (based on copyri · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Riesling_grapes_leaves.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "general-knowledge/wine-drinks-3": {
+  "src": "img/general-knowledge/wine-drinks-3.webp",
+  "alt": "Whisky",
+  "credit": "Guinnog · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Whiskyhogmanay2010.jpg",
+  "w": 500,
+  "h": 602
+ },
+ "general-knowledge/awards-prizes-1": {
+  "src": "img/general-knowledge/awards-prizes-1.webp",
+  "alt": "Fields Medal",
+  "credit": "Stefan Zachow for the International Mathematical Union; retouched by King of Hea · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:FieldsMedalFront.jpg",
+  "w": 330,
+  "h": 317
+ },
+ "general-knowledge/awards-prizes-2": {
+  "src": "img/general-knowledge/awards-prizes-2.webp",
+  "alt": "Tony Awards",
+  "credit": "PhilipRomanoPhoto · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:TonyAward-byPhilipRomano.jpg",
+  "w": 426,
+  "h": 640
+ },
+ "general-knowledge/awards-prizes-3": {
+  "src": "img/general-knowledge/awards-prizes-3.webp",
+  "alt": "Ballon d'Or",
+  "credit": "Tkotw12 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2016_Ballon_dOr_CR7Museum.jpg",
+  "w": 330,
+  "h": 484
+ },
+ "general-knowledge/cars-transport-1": {
+  "src": "img/general-knowledge/cars-transport-1.webp",
+  "alt": "Toyota Corolla",
+  "credit": "Alexander Migl · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Hybrid_%28E210%29_IMG_4338.jpg",
+  "w": 500,
+  "h": 253
+ },
+ "general-knowledge/cars-transport-2": {
+  "src": "img/general-knowledge/cars-transport-2.webp",
+  "alt": "Internal combustion engine",
+  "credit": "User:Wapcaplet · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Four_stroke_engine_diagram.jpg",
+  "w": 500,
+  "h": 563
+ },
+ "general-knowledge/cars-transport-3": {
+  "src": "img/general-knowledge/cars-transport-3.webp",
+  "alt": "Concorde",
+  "credit": "Eduard Marmet · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg",
+  "w": 330,
+  "h": 219
+ },
+ "general-knowledge/cars-transport-4": {
+  "src": "img/general-knowledge/cars-transport-4.webp",
+  "alt": "Titanic",
+  "credit": "Francis Godolphin Osbourne Stuart · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_%28cropped_to_ship%29.jpg",
+  "w": 330,
+  "h": 202
+ },
+ "general-knowledge/units-measures-1": {
+  "src": "img/general-knowledge/units-measures-1.webp",
+  "alt": "Metre",
+  "credit": "Yerpo · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Metric_standards_Rijksmuseum.jpg",
+  "w": 500,
+  "h": 257
+ },
+ "general-knowledge/units-measures-2": {
+  "src": "img/general-knowledge/units-measures-2.webp",
+  "alt": "Nautical mile",
+  "credit": "Original: Nautic_mile_definition_v2.png: Lidingo\nOriginal SVG: Nautic mile defin · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Nautic_mile_definition_v2_English.svg",
+  "w": 500,
+  "h": 512
+ },
+ "general-knowledge/symbols-flags-1": {
+  "src": "img/general-knowledge/symbols-flags-1.webp",
+  "alt": "Maple leaf",
+  "credit": "Willow · CC BY-SA 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_002.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "general-knowledge/symbols-flags-2": {
+  "src": "img/general-knowledge/symbols-flags-2.webp",
+  "alt": "Bald eagle",
+  "credit": "Andy Morffew from Itchen Abbas, Hampshire, UK · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg",
+  "w": 500,
+  "h": 400
+ },
+ "general-knowledge/symbols-flags-3": {
+  "src": "img/general-knowledge/symbols-flags-3.webp",
+  "alt": "Peace symbols",
+  "credit": "Gerald Holtom (DW: https://github.com/emojione/emojione/graphs/contributors) · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Emojione_BW_262E.svg",
+  "w": 500,
+  "h": 500
+ },
+ "general-knowledge/world-records-3": {
+  "src": "img/general-knowledge/world-records-3.webp",
+  "alt": "List of tallest people",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Robert_Wadlow_postcard.jpg",
+  "w": 390,
+  "h": 640
+ },
+ "general-knowledge/world-records-4": {
+  "src": "img/general-knowledge/world-records-4.webp",
+  "alt": "Lists of the busiest airports",
+  "credit": "Matthew Groh · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:ATL_Terminal_T_and_A_2018.jpg",
+  "w": 330,
+  "h": 330
+ },
+ "geographic-constraints-resource/geography-shapes-power-1": {
+  "src": "img/geographic-constraints-resource/geography-shapes-power-1.webp",
+  "alt": "Waterway",
+  "credit": "Gareth James · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Waterway_in_Atlantic_Wharf_-_geograph.org.uk_-_1470942.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "geographic-constraints-resource/water-food-climate-1": {
+  "src": "img/geographic-constraints-resource/water-food-climate-1.webp",
+  "alt": "Water scarcity",
+  "credit": "Genetics4good · GFDL",
+  "link": "https://commons.wikimedia.org/wiki/File:Water_stress_2019_WRI.png",
+  "w": 500,
+  "h": 219
+ },
+ "geographic-constraints-resource/terrain-resources-1": {
+  "src": "img/geographic-constraints-resource/terrain-resources-1.webp",
+  "alt": "Mountain",
+  "credit": "David Herrera from Albuquerque, NM, Bernalillo · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Mount_Elbert_and_horses.jpg",
+  "w": 500,
+  "h": 262
+ },
+ "geographic-constraints-resource/terrain-resources-2": {
+  "src": "img/geographic-constraints-resource/terrain-resources-2.webp",
+  "alt": "Archipelago",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Aegeansea.jpg",
+  "w": 330,
+  "h": 443
+ },
+ "geographic-constraints-resource/deep-dive-geography-as-d-1": {
+  "src": "img/geographic-constraints-resource/deep-dive-geography-as-d-1.webp",
+  "alt": "Great Plains",
+  "credit": "Christian Collins · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Great_plains_storm_-_Great_Sand_Dunes_National_Park.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "geographic-constraints-resource/deep-dive-geography-as-d-2": {
+  "src": "img/geographic-constraints-resource/deep-dive-geography-as-d-2.webp",
+  "alt": "Water conflict",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Vallee_fertile_du_Nil_a_Louxor.jpg",
+  "w": 500,
+  "h": 329
+ },
+ "geographic-constraints-resource/extra-depth-ii-1": {
+  "src": "img/geographic-constraints-resource/extra-depth-ii-1.webp",
+  "alt": "Dutch disease",
+  "credit": "Joop van Bilsen for Anefo · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Gasbel_te_Slochteren_Nederlandse_Gas_Unie_werkzaamheden%2C_Bestanddeelnr_915-2654.jpg",
+  "w": 500,
+  "h": 398
+ },
+ "geographic-constraints-resource/extra-depth-ii-3": {
+  "src": "img/geographic-constraints-resource/extra-depth-ii-3.webp",
+  "alt": "Arable land",
+  "credit": "Interstate295revisited at English Wikipedia · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:040719_172_dorset_marnhull2.jpg",
+  "w": 330,
+  "h": 206
+ },
+ "geographic-constraints-resource/extra-depth-ii-4": {
+  "src": "img/geographic-constraints-resource/extra-depth-ii-4.webp",
+  "alt": "Arctic",
+  "credit": "Heraldry, Isochrone · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Arctic_%28orthographic_projection_with_highlights%29.svg",
+  "w": 330,
+  "h": 330
+ },
+ "geographic-constraints-resource/extra-depth-ii-5": {
+  "src": "img/geographic-constraints-resource/extra-depth-ii-5.webp",
+  "alt": "Peak oil",
+  "credit": "Plazak · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hubbert_Upper-Bound_Peak_1956.png",
+  "w": 500,
+  "h": 365
+ },
+ "geographic-constraints-resource/extra-depth-iii-1": {
+  "src": "img/geographic-constraints-resource/extra-depth-iii-1.webp",
+  "alt": "Non-renewable resource",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Coal_mine_Wyoming.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "great-inventions-discoveries-bio/inventions-discoveries-1": {
+  "src": "img/great-inventions-discoveries-bio/inventions-discoveries-1.webp",
+  "alt": "Refracting telescope",
+  "credit": "Bori64 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Zeiss2.jpg",
+  "w": 330,
+  "h": 488
+ },
+ "great-inventions-discoveries-bio/inventions-discoveries-2": {
+  "src": "img/great-inventions-discoveries-bio/inventions-discoveries-2.webp",
+  "alt": "Electric light",
+  "credit": "Hidalgo944 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Light-bulbs.jpg",
+  "w": 500,
+  "h": 480
+ },
+ "great-inventions-discoveries-bio/inventions-discoveries-3": {
+  "src": "img/great-inventions-discoveries-bio/inventions-discoveries-3.webp",
+  "alt": "Nucleic acid structure",
+  "credit": "Thomas Shafee · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:DNA_RNA_structure_%28full%29.png",
+  "w": 330,
+  "h": 524
+ },
+ "great-inventions-discoveries-bio/biographies-1": {
+  "src": "img/great-inventions-discoveries-bio/biographies-1.webp",
+  "alt": "Genghis Khan",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg",
+  "w": 500,
+  "h": 635
+ },
+ "great-inventions-discoveries-bio/biographies-2": {
+  "src": "img/great-inventions-discoveries-bio/biographies-2.webp",
+  "alt": "Abraham Lincoln",
+  "credit": "Alexander Gardner · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+  "w": 497,
+  "h": 640
+ },
+ "great-inventions-discoveries-bio/deep-dive-more-innovator-1": {
+  "src": "img/great-inventions-discoveries-bio/deep-dive-more-innovator-1.webp",
+  "alt": "Electricity",
+  "credit": "mattbuck (category) · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:London_MMB_%C2%BB1E6_Lightning.jpg",
+  "w": 500,
+  "h": 587
+ },
+ "great-inventions-discoveries-bio/deep-dive-more-innovator-2": {
+  "src": "img/great-inventions-discoveries-bio/deep-dive-more-innovator-2.webp",
+  "alt": "Germ theory of disease",
+  "credit": "Copyrighted free use",
+  "link": "https://commons.wikimedia.org/wiki/File:Cholera_bacteria_SEM.jpg",
+  "w": 500,
+  "h": 391
+ },
+ "great-inventions-discoveries-bio/deep-dive-more-innovator-3": {
+  "src": "img/great-inventions-discoveries-bio/deep-dive-more-innovator-3.webp",
+  "alt": "Compass",
+  "credit": "Jacek Halicki · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2016_Busola.JPG",
+  "w": 500,
+  "h": 450
+ },
+ "great-inventions-discoveries-bio/extra-depth-1": {
+  "src": "img/great-inventions-discoveries-bio/extra-depth-1.webp",
+  "alt": "Telescope",
+  "credit": "Andrew Dunn · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:100inchHooker.jpg",
+  "w": 392,
+  "h": 640
+ },
+ "great-inventions-discoveries-bio/extra-depth-2": {
+  "src": "img/great-inventions-discoveries-bio/extra-depth-2.webp",
+  "alt": "Flight",
+  "credit": "Frank Schulenburg · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Juvenile_pelecanus_occidentalis_in_flight.jpg",
+  "w": 330,
+  "h": 206
+ },
+ "great-inventions-discoveries-bio/extra-depth-3": {
+  "src": "img/great-inventions-discoveries-bio/extra-depth-3.webp",
+  "alt": "Periodic table",
+  "credit": "Lekritz · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Colour_18-col_PT_with_labels.svg",
+  "w": 500,
+  "h": 293
+ },
+ "great-inventions-discoveries-bio/extra-depth-4": {
+  "src": "img/great-inventions-discoveries-bio/extra-depth-4.webp",
+  "alt": "Basketball",
+  "credit": "kris krüg from Vancouver, Canada · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:USA_vs._China_Mens_Basketball_-_Beijing_2008_Olympic_Games_%282751923597%29.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "history-essentials-ii/famous-speeches-1": {
+  "src": "img/history-essentials-ii/famous-speeches-1.webp",
+  "alt": "Sermon on the Mount",
+  "credit": "Carl Bloch · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Bloch-SermonOnTheMount.jpg",
+  "w": 330,
+  "h": 370
+ },
+ "history-essentials-ii/famous-speeches-2": {
+  "src": "img/history-essentials-ii/famous-speeches-2.webp",
+  "alt": "Four Freedoms",
+  "credit": "Douglas Chandor · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Franklin_Delano_Roosevelt.jpg",
+  "w": 500,
+  "h": 634
+ },
+ "history-essentials-ii/famous-speeches-3": {
+  "src": "img/history-essentials-ii/famous-speeches-3.webp",
+  "alt": "Just watch me",
+  "credit": "White House Staff Photographers. (01/20/1977 - 01/20/1981 · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Pierre_Trudeau_1977.jpg",
+  "w": 330,
+  "h": 475
+ },
+ "history-essentials-ii/inventions-discoveries-1": {
+  "src": "img/history-essentials-ii/inventions-discoveries-1.webp",
+  "alt": "Wheel",
+  "credit": "Bybbisch94, Christian Gebhardt · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Landesmuseum_W%C3%BCrttemberg_Kelten_011.4.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "history-essentials-ii/inventions-discoveries-2": {
+  "src": "img/history-essentials-ii/inventions-discoveries-2.webp",
+  "alt": "Photography",
+  "credit": "Noah Wulf · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Photographer_Photographing_Nevada_Mountains.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "history-essentials-ii/inventions-discoveries-3": {
+  "src": "img/history-essentials-ii/inventions-discoveries-3.webp",
+  "alt": "Pasteurization",
+  "credit": "Chicago Department of Health artist · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Give_The_Bottle-Fed_Baby_a_Chance_For_It%27s_Life_poster.jpg",
+  "w": 500,
+  "h": 629
+ },
+ "history-essentials-ii/inventions-discoveries-4": {
+  "src": "img/history-essentials-ii/inventions-discoveries-4.webp",
+  "alt": "X-ray",
+  "credit": "NickSpiker · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Color_X-ray_photogram.jpg",
+  "w": 500,
+  "h": 327
+ },
+ "history-essentials-ii/inventions-discoveries-5": {
+  "src": "img/history-essentials-ii/inventions-discoveries-5.webp",
+  "alt": "Nuclear fission",
+  "credit": "Created by Fastfission in Illustrator.\n\n The SVG code is valid. This  vector ima · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Nuclear_fission.svg",
+  "w": 410,
+  "h": 640
+ },
+ "history-essentials-ii/inventions-discoveries-6": {
+  "src": "img/history-essentials-ii/inventions-discoveries-6.webp",
+  "alt": "Internet",
+  "credit": "The Opte Project · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent%2C_inverted.png",
+  "w": 330,
+  "h": 330
+ },
+ "history-essentials-ii/disasters-pandemics-1": {
+  "src": "img/history-essentials-ii/disasters-pandemics-1.webp",
+  "alt": "Eruption of Mount Vesuvius in 79 AD",
+  "credit": "John Martin · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Destruction_of_Pompeii_and_Herculaneum.jpg",
+  "w": 330,
+  "h": 205
+ },
+ "history-essentials-ii/disasters-pandemics-2": {
+  "src": "img/history-essentials-ii/disasters-pandemics-2.webp",
+  "alt": "Halifax Explosion",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Halifax_Explosion_blast_cloud_restored.jpg",
+  "w": 403,
+  "h": 640
+ },
+ "history-essentials-ii/disasters-pandemics-3": {
+  "src": "img/history-essentials-ii/disasters-pandemics-3.webp",
+  "alt": "Ocean Ranger",
+  "credit": "US Department of the Interior · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Ocean_Ranger_in_Cook_Inlet.jpg",
+  "w": 463,
+  "h": 640
+ },
+ "history-essentials-ii/disasters-pandemics-4": {
+  "src": "img/history-essentials-ii/disasters-pandemics-4.webp",
+  "alt": "Lac-Mégantic, Quebec",
+  "credit": "Hayden Soloviev · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Lac-M%C3%A9gantic%2C_QC.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "history-essentials-ii/explorers-3": {
+  "src": "img/history-essentials-ii/explorers-3.webp",
+  "alt": "Clark",
+  "credit": "Jean Le Tavernier · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Tavernier_Jean_Mielot.jpg",
+  "w": 330,
+  "h": 277
+ },
+ "history-essentials-ii/themes-systems-1": {
+  "src": "img/history-essentials-ii/themes-systems-1.webp",
+  "alt": "History of Mesopotamia",
+  "credit": "Goran tek-en · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:N-Mesopotamia_and_Syria_english.svg",
+  "w": 330,
+  "h": 234
+ },
+ "history-essentials-ii/themes-systems-2": {
+  "src": "img/history-essentials-ii/themes-systems-2.webp",
+  "alt": "Carolingian Empire",
+  "credit": "Blank map of Europe.svg: maix¿?\nderivative work: Alphathon · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Francia_814.svg",
+  "w": 330,
+  "h": 251
+ },
+ "history-essentials-ii/themes-systems-3": {
+  "src": "img/history-essentials-ii/themes-systems-3.webp",
+  "alt": "Spanish Civil War",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_11_%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B1%D1%80%D0%B8%D0%B3%D0%B0%D0%B4%D0%B0_%D0%B2_%D0%B1%D0%BE%D1%8E_%D0%BF%D0%BE%D0%B4_%D0%91%D0%B5%D0%BB%D1%8C%D1%87%D0%B8%D1%82%D0%B5._1937-edit.jpg",
+  "w": 330,
+  "h": 256
+ },
+ "history-essentials-ii/military-history-1": {
+  "src": "img/history-essentials-ii/military-history-1.webp",
+  "alt": "Phalanx",
+  "credit": "Ernest de Sarzec - Choquin de Sarzec, Ernest (1832-1901) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Stele_of_the_vultures_%28phalanx%29.jpg",
+  "w": 500,
+  "h": 337
+ },
+ "history-essentials-ii/military-history-2": {
+  "src": "img/history-essentials-ii/military-history-2.webp",
+  "alt": "Blitzkrieg",
+  "credit": "Dieck · CC BY-SA 3.0 de",
+  "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-218-0504-36%2C_Russland-S%C3%BCd%2C_Panzer_III%2C_Sch%C3%BCtzenpanzer%2C_24.Pz.Div._%28cropped%29.jpg",
+  "w": 500,
+  "h": 200
+ },
+ "history-essentials-ii/military-history-3": {
+  "src": "img/history-essentials-ii/military-history-3.webp",
+  "alt": "Deterrence theory",
+  "credit": "Frank Trevino; Department of Defense. American Forces Information Service. Defen · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Pershing_II_missiles_%28single_stage_versions%29_at_McGregor_Range.jpg",
+  "w": 500,
+  "h": 400
+ },
+ "history-essentials/terms-1": {
+  "src": "img/history-essentials/terms-1.webp",
+  "alt": "Feudalism",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:BNF_Fr_4274_8v_knight_detail.jpg",
+  "w": 477,
+  "h": 640
+ },
+ "history-essentials/terms-2": {
+  "src": "img/history-essentials/terms-2.webp",
+  "alt": "Fascism",
+  "credit": "Unidentified photographer · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Mussolini_and_Hitler_1940_%28retouched%29_%28cropped_b%29.jpg",
+  "w": 500,
+  "h": 491
+ },
+ "history-essentials/terms-3": {
+  "src": "img/history-essentials/terms-3.webp",
+  "alt": "Genocide",
+  "credit": "Unknown authorUnknown author (Franz Konrad confessed to taking some of the photo · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_BW.jpg",
+  "w": 500,
+  "h": 355
+ },
+ "history-essentials/eras-1": {
+  "src": "img/history-essentials/eras-1.webp",
+  "alt": "Paleolithic",
+  "credit": "Heinrich Harder (1858-1935) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Glyptodon_old_drawing.jpg",
+  "w": 500,
+  "h": 315
+ },
+ "history-essentials/eras-2": {
+  "src": "img/history-essentials/eras-2.webp",
+  "alt": "Islamic Golden Age",
+  "credit": "Konrad Miller · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Tabula_Rogeriana_1929_copy_by_Konrad_Miller.jpg",
+  "w": 500,
+  "h": 229
+ },
+ "history-essentials/eras-3": {
+  "src": "img/history-essentials/eras-3.webp",
+  "alt": "Age of Revolution",
+  "credit": "Jacques Bertaux · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Jacques_Bertaux_-_Der_Tuileriensturm_am_10._August_1792.jpg",
+  "w": 330,
+  "h": 215
+ },
+ "history-essentials/civilizations-1": {
+  "src": "img/history-essentials/civilizations-1.webp",
+  "alt": "Sumer",
+  "credit": "NASA\n\nOverlay: पाटलिपुत्र (talk) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Sumer_satellite_map.jpg",
+  "w": 500,
+  "h": 341
+ },
+ "history-essentials/civilizations-2": {
+  "src": "img/history-essentials/civilizations-2.webp",
+  "alt": "Hittites",
+  "credit": "Ennomus · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Empire_of_the_Hitties.png",
+  "w": 330,
+  "h": 204
+ },
+ "history-essentials/civilizations-3": {
+  "src": "img/history-essentials/civilizations-3.webp",
+  "alt": "Ancient Greece",
+  "credit": "Phanatic · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Parthenon_%2830276156187%29.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "history-essentials/civilizations-4": {
+  "src": "img/history-essentials/civilizations-4.webp",
+  "alt": "Gupta Empire",
+  "credit": "Woudloper · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:South_Asia_historical_AD375_EN.svg",
+  "w": 330,
+  "h": 320
+ },
+ "history-essentials/civilizations-5": {
+  "src": "img/history-essentials/civilizations-5.webp",
+  "alt": "Holy Roman Empire",
+  "credit": "David Liuzzo, eagle by N3MO · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg",
+  "w": 500,
+  "h": 334
+ },
+ "history-essentials/civilizations-6": {
+  "src": "img/history-essentials/civilizations-6.webp",
+  "alt": "Ming dynasty",
+  "credit": "Albert Herrmann Creator:Q1509115 & Georg Westermann · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Map_of_Ming_Chinese_empire_1415_%28cropped_2%29.jpg",
+  "w": 500,
+  "h": 598
+ },
+ "history-essentials/events-1": {
+  "src": "img/history-essentials/events-1.webp",
+  "alt": "History of writing",
+  "credit": "Ian Remsen · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Writing_system_survey.svg",
+  "w": 500,
+  "h": 313
+ },
+ "history-essentials/events-2": {
+  "src": "img/history-essentials/events-2.webp",
+  "alt": "Assassination of Julius Caesar",
+  "credit": "Vincenzo Camuccini · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Vincenzo_Camuccini_-_La_morte_di_Cesare_%28cropped_3-2%29.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "history-essentials/events-4": {
+  "src": "img/history-essentials/events-4.webp",
+  "alt": "Defeat of the Spanish Armada",
+  "credit": "Philip James de Loutherbourg · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Loutherbourg-Spanish_Armada.jpg",
+  "w": 500,
+  "h": 385
+ },
+ "history-essentials/events-5": {
+  "src": "img/history-essentials/events-5.webp",
+  "alt": "Glorious Revolution",
+  "credit": "Johan Herman Isings · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:William_of_Orange_III_and_his_Dutch_army_land_in_Brixham%2C_1688.jpg",
+  "w": 500,
+  "h": 347
+ },
+ "history-essentials/events-6": {
+  "src": "img/history-essentials/events-6.webp",
+  "alt": "War of 1812",
+  "credit": "Clockwise, from top: George Munger, John David Kelly, Anton Otto Fischer, Willia · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:War_of_1812_Montage.jpg",
+  "w": 431,
+  "h": 640
+ },
+ "history-essentials/events-7": {
+  "src": "img/history-essentials/events-7.webp",
+  "alt": "Russian Revolution",
+  "credit": "unknown; photo retake by George Shuklin · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%82%D0%B8%D0%BD%D0%B3_%D0%BD%D0%B0_%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%BC_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B5_%281917%29.jpg",
+  "w": 330,
+  "h": 213
+ },
+ "history-essentials/events-8": {
+  "src": "img/history-essentials/events-8.webp",
+  "alt": "The Holocaust",
+  "credit": "Bernhard Walter · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau%2C_1944_%28Auschwitz_Album%29_1b.jpg",
+  "w": 500,
+  "h": 335
+ },
+ "history-essentials/events-9": {
+  "src": "img/history-essentials/events-9.webp",
+  "alt": "Korean War",
+  "credit": "Photo by Corporal Peter McDonald, USMC · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Chosin.jpg",
+  "w": 500,
+  "h": 401
+ },
+ "history-essentials/events-10": {
+  "src": "img/history-essentials/events-10.webp",
+  "alt": "Dissolution of the Soviet Union",
+  "credit": "Special:Contributions/Saul ip. Derivative work by Σ (talk) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Map_of_USSR_with_SSR_names.svg",
+  "w": 500,
+  "h": 310
+ },
+ "history-essentials/historical-figures-1": {
+  "src": "img/history-essentials/historical-figures-1.webp",
+  "alt": "Cyrus the Great",
+  "credit": "Surenae · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Cyrus_II_%28The_Great%29_%28cropped%29.jpg",
+  "w": 330,
+  "h": 531
+ },
+ "history-essentials/historical-figures-4": {
+  "src": "img/history-essentials/historical-figures-4.webp",
+  "alt": "Suleiman the Magnificent",
+  "credit": "Circle of Titian · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:EmperorSuleiman.jpg",
+  "w": 500,
+  "h": 585
+ },
+ "history-essentials/historical-figures-6": {
+  "src": "img/history-essentials/historical-figures-6.webp",
+  "alt": "Laura Secord",
+  "credit": "AnonymousUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Mrs_James_Secord.jpg",
+  "w": 377,
+  "h": 640
+ },
+ "history-essentials/historical-figures-7": {
+  "src": "img/history-essentials/historical-figures-7.webp",
+  "alt": "Otto von Bismarck",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_%28cropped%29.jpg",
+  "w": 330,
+  "h": 445
+ },
+ "history-essentials/historical-figures-8": {
+  "src": "img/history-essentials/historical-figures-8.webp",
+  "alt": "Vladimir Lenin",
+  "credit": "Unknown, presumably official · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Lenin_in_1920_%28cropped%29.jpg",
+  "w": 330,
+  "h": 440
+ },
+ "history-essentials/historical-figures-9": {
+  "src": "img/history-essentials/historical-figures-9.webp",
+  "alt": "Benito Mussolini",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg",
+  "w": 330,
+  "h": 447
+ },
+ "history-essentials/historical-figures-10": {
+  "src": "img/history-essentials/historical-figures-10.webp",
+  "alt": "Mikhail Gorbachev",
+  "credit": "RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev.jpg: Vladimir  · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg",
+  "w": 480,
+  "h": 640
+ },
+ "history-essentials/historical-figures-11": {
+  "src": "img/history-essentials/historical-figures-11.webp",
+  "alt": "Elizabeth II",
+  "credit": "Donald McKague · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg",
+  "w": 480,
+  "h": 640
+ },
+ "history-essentials/wars-1": {
+  "src": "img/history-essentials/wars-1.webp",
+  "alt": "Trojan War",
+  "credit": "Sosias (potter, signed). Painting attributed to the Sosias Painter (name piece f · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Akhilleus_Patroklos_Antikensammlung_Berlin_F2278.jpg",
+  "w": 330,
+  "h": 326
+ },
+ "history-essentials/wars-2": {
+  "src": "img/history-essentials/wars-2.webp",
+  "alt": "Seven Years' War",
+  "credit": "Blaue Max · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Seven_Years%27_War_Collage.jpg",
+  "w": 500,
+  "h": 500
+ },
+ "history-essentials/wars-3": {
+  "src": "img/history-essentials/wars-3.webp",
+  "alt": "Russian Civil War",
+  "credit": "User:Yanachka · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:CWRArticleImage.jpg",
+  "w": 330,
+  "h": 420
+ },
+ "history-essentials/wars-4": {
+  "src": "img/history-essentials/wars-4.webp",
+  "alt": "Iran–Iraq War",
+  "credit": "Mahmoud Badrfar · GFDL",
+  "link": "https://commons.wikimedia.org/wiki/File:Chemical_weapon1.jpg",
+  "w": 500,
+  "h": 344
+ },
+ "history-essentials/us-presidents-1": {
+  "src": "img/history-essentials/us-presidents-1.webp",
+  "alt": "John Quincy Adams",
+  "credit": "Mathew Brady · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:JQA_Photo_Crop_%28cropped%29.jpg",
+  "w": 330,
+  "h": 423
+ },
+ "history-essentials/us-presidents-2": {
+  "src": "img/history-essentials/us-presidents-2.webp",
+  "alt": "William Henry Harrison",
+  "credit": "Albert Gallatin Hoit · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:William_Henry_Harrison_crop.jpg",
+  "w": 330,
+  "h": 415
+ },
+ "history-essentials/us-presidents-3": {
+  "src": "img/history-essentials/us-presidents-3.webp",
+  "alt": "Andrew Johnson",
+  "credit": "Mathew Benjamin Brady · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Andrew_Johnson_photo_portrait_head_and_shoulders%2C_c1870-1880-Edit1.jpg",
+  "w": 498,
+  "h": 640
+ },
+ "history-essentials/us-presidents-4": {
+  "src": "img/history-essentials/us-presidents-4.webp",
+  "alt": "William McKinley",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:McKinley_%28cropped%29.jpg",
+  "w": 500,
+  "h": 638
+ },
+ "history-essentials/us-presidents-5": {
+  "src": "img/history-essentials/us-presidents-5.webp",
+  "alt": "Harry S. Truman",
+  "credit": "National Archives and Records Administration. Office of Presidential Libraries.  · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_%28cropped%29.jpg",
+  "w": 474,
+  "h": 640
+ },
+ "history-essentials/us-presidents-6": {
+  "src": "img/history-essentials/us-presidents-6.webp",
+  "alt": "George H. W. Bush",
+  "credit": "David Valdez · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_%28cropped_5%29.jpg",
+  "w": 468,
+  "h": 640
+ },
+ "history-essentials/causes-turning-points-1": {
+  "src": "img/history-essentials/causes-turning-points-1.webp",
+  "alt": "Fall of the Western Roman Empire",
+  "credit": "Roke (d) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Roman_Republic_Empire_map.gif",
+  "w": 500,
+  "h": 475
+ },
+ "history-essentials/causes-turning-points-2": {
+  "src": "img/history-essentials/causes-turning-points-2.webp",
+  "alt": "Congress of Vienna",
+  "credit": "Alexander Altenhof · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Europe_1815_map_en.png",
+  "w": 500,
+  "h": 329
+ },
+ "history-essentials/causes-turning-points-3": {
+  "src": "img/history-essentials/causes-turning-points-3.webp",
+  "alt": "Nuclear weapon",
+  "credit": "US government DOD and/or DOE photograph · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:W87_MIRV.jpg",
+  "w": 330,
+  "h": 259
+ },
+ "history-essentials/causes-turning-points-4": {
+  "src": "img/history-essentials/causes-turning-points-4.webp",
+  "alt": "Women's suffrage",
+  "credit": "Lexical Index (2026) – processed by Our World in Data · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Universal_suffrage_women_lexical%2C_World%2C_2025_%28cropped%29.svg",
+  "w": 500,
+  "h": 329
+ },
+ "history-essentials/causes-turning-points-5": {
+  "src": "img/history-essentials/causes-turning-points-5.webp",
+  "alt": "Constitution of the United States",
+  "credit": "Constitutional Convention · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg",
+  "w": 500,
+  "h": 605
+ },
+ "history-essentials/causes-turning-points-6": {
+  "src": "img/history-essentials/causes-turning-points-6.webp",
+  "alt": "September 11 attacks",
+  "credit": "Flickr user Michael Foran · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:WTC_smoking_on_9-11.jpeg",
+  "w": 500,
+  "h": 375
+ },
+ "history-essentials/causes-turning-points-7": {
+  "src": "img/history-essentials/causes-turning-points-7.webp",
+  "alt": "Normandy landings",
+  "credit": "Chief Photographer's Mate (CPHoM) Robert F. Sargent · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+  "w": 500,
+  "h": 402
+ },
+ "history-essentials/causes-turning-points-8": {
+  "src": "img/history-essentials/causes-turning-points-8.webp",
+  "alt": "Treaty of Tordesillas",
+  "credit": "Original: Biblioteca Nacional de Lisboa\nPhoto: User:Joserebelo · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Treaty_of_Tordesillas.jpg",
+  "w": 330,
+  "h": 453
+ },
+ "history-essentials/canada-history-1": {
+  "src": "img/history-essentials/canada-history-1.webp",
+  "alt": "L'Anse aux Meadows",
+  "credit": "Dylan Kereluk from White Rock, Canada · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Authentic_Viking_recreation.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "history-essentials/canada-history-2": {
+  "src": "img/history-essentials/canada-history-2.webp",
+  "alt": "Proclamation",
+  "credit": "Signed by William III (photographer unspecified) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Proclamation_of_William_III.jpg",
+  "w": 500,
+  "h": 611
+ },
+ "history-essentials/canada-history-3": {
+  "src": "img/history-essentials/canada-history-3.webp",
+  "alt": "Invasion of Quebec (1775)",
+  "credit": "John Trumbull · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Death_of_General_Montgomery_in_the_Attack_on_Quebec_December_31_1775.jpeg",
+  "w": 500,
+  "h": 333
+ },
+ "history-essentials/canada-history-4": {
+  "src": "img/history-essentials/canada-history-4.webp",
+  "alt": "Charlottetown",
+  "credit": "Quintin Soloviev · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Charlottetown%2C_PEI_skyline.jpg",
+  "w": 500,
+  "h": 300
+ },
+ "history-essentials/canada-history-5": {
+  "src": "img/history-essentials/canada-history-5.webp",
+  "alt": "Indian Act",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Original_Canadian_parliament.jpg",
+  "w": 500,
+  "h": 363
+ },
+ "history-essentials/canada-history-6": {
+  "src": "img/history-essentials/canada-history-6.webp",
+  "alt": "Edwards v Canada (AG)",
+  "credit": "Eugene M. Finn / National Film Board of Canada · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:WLMK_unveiling_plaque_to_Valiant_Five.jpg",
+  "w": 500,
+  "h": 396
+ },
+ "history-essentials/canada-history-8": {
+  "src": "img/history-essentials/canada-history-8.webp",
+  "alt": "Oka Crisis",
+  "credit": "SamuelFreli · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Crise_d%27Oka_-_SQ_et_forces_canadiennes.jpg",
+  "w": 500,
+  "h": 229
+ },
+ "history-essentials/us-history-1": {
+  "src": "img/history-essentials/us-history-1.webp",
+  "alt": "Mayflower",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Copyrighted_and_Published_by_A_S_Burbank%2C_The_Mayflower_at_Sea_%28NBY_21340%29.jpg",
+  "w": 500,
+  "h": 323
+ },
+ "history-essentials/us-history-2": {
+  "src": "img/history-essentials/us-history-2.webp",
+  "alt": "Louisiana Purchase",
+  "credit": "William Morris · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Louisiana_Purchase.png",
+  "w": 330,
+  "h": 232
+ },
+ "history-essentials/us-history-3": {
+  "src": "img/history-essentials/us-history-3.webp",
+  "alt": "Transcontinental railroad",
+  "credit": "United States Pacific Railway Commission. Digital image reconstruction and resto · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:US_Pacific_Railroads_1887.jpg",
+  "w": 330,
+  "h": 297
+ },
+ "history-essentials/us-history-4": {
+  "src": "img/history-essentials/us-history-4.webp",
+  "alt": "Spanish–American War",
+  "credit": "Barbudo Barbudo and TEP · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Collage_infobox_for_Spanish-American_War.jpg",
+  "w": 500,
+  "h": 582
+ },
+ "history-essentials/us-history-5": {
+  "src": "img/history-essentials/us-history-5.webp",
+  "alt": "Manhattan Project",
+  "credit": "Unknown authorUnknown author or not provided · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Time%2C_3-22_p.m%2C_December_2%2C_1942._Place%2C_Racquets_Court_under_West_Stands_of_Stagg_Field%2C_University_of_Chicago...._-_NARA_-_542144.tif",
+  "w": 330,
+  "h": 179
+ },
+ "history-essentials/us-history-6": {
+  "src": "img/history-essentials/us-history-6.webp",
+  "alt": "January 6 United States Capitol attack",
+  "credit": "Tyler Merbler from USA · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg",
+  "w": 500,
+  "h": 307
  }
 }

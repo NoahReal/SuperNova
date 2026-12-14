@@ -2,7 +2,7 @@
 id: events-9
 title: Korean War, Vietnam War and Sputnik launched
 unit: events
-visuals: cmap:Korean War ; Vietnam War ; Sputnik launched ; Cuban Missile Crisis ; US Civil Rights Movement ; Moon landing ; Canada's Constitution patriated ; Fall of the Berlin Wall | map:Vietnam ; Canada | links
+visuals: photo:Korean War | map:Vietnam ; Canada | links
 builds_on: events-8
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depthx-2
 title: Flight, Penicillin and Vaccination
 unit: extra-depthx
-visuals: cmap:Flight ; Penicillin ; Vaccination ; Germ theory ; DNA structure ; Relativity ; Evolution | links
+visuals: photo:Flight | links
 builds_on: extra-depthx-1
 photo_from: great-inventions-discoveries-bio/extra-depth-2
 ---

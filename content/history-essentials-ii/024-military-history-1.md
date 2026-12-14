@@ -2,7 +2,7 @@
 id: military-history-1
 title: Phalanx, Roman legion and Sun Tzu's Art of War
 unit: military-history
-visuals: cmap:Phalanx ; Roman legion ; Sun Tzu's Art of War ; Mongol cavalry ; Longbow at Agincourt ; Gunpowder revolution ; Napoleonic warfare ; Trench warfare | links
+visuals: photo:Phalanx | links
 ---
 
 ## Why it matters

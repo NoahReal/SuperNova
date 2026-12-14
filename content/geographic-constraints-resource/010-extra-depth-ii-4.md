@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Halifax, Strait of Hormuz and Arctic
 unit: extra-depth-ii
-visuals: cmap:Halifax ; Strait of Hormuz ; Arctic ; Rare earths ; Cobalt ; Oil reserves ; Energy security ; Overshoot | map:Saudi Arabia ; Venezuela ; China | links
+visuals: photo:Arctic | map:Saudi Arabia ; Venezuela ; China | links
 builds_on: extra-depth-ii-3
 ---
 

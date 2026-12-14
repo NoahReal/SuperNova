@@ -2,7 +2,7 @@
 id: cars-transport-4
 title: Titanic, Bluenose and Panama and Suez canals
 unit: cars-transport
-visuals: cmap:Titanic ; Bluenose ; Panama and Suez canals ; Container ship ; Hyperloop | map:Panama | links
+visuals: photo:Titanic | map:Panama | links
 builds_on: cars-transport-3
 ---
 

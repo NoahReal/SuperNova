@@ -1,6 +1,6 @@
 ---
 id: sub-saharan-africa-1
-title: Lagos, Abuja and Accra
+title: West Africa's great cities: Lagos, Abuja, Accra and Dakar
 unit: sub-saharan-africa
 visuals: cmap:Lagos ; Abuja ; Accra ; Dakar | map:Senegal ; Nigeria ; Ghana | links
 photo_from: international-cities/sub-saharan-africa-1
@@ -10,100 +10,52 @@ photo_from: international-cities/sub-saharan-africa-1
 
 In this lesson: Lagos, Abuja, Accra and Dakar.
 
-More than 400 cities across every continent: where each is, what it is known for, and its famous monuments.
+West Africa is one of the fastest-growing regions on earth, and its cities are where that growth is most visible: a megacity of trade and culture, a planned capital, a stable democratic hub and a gateway on Africa's westernmost point.
 
 ## The basic idea
 
-Where is Lagos, and what is it best known for? Nigeria. Nigeria's biggest city and a huge commercial and cultural engine.
+Lagos, on Nigeria's Atlantic coast, is one of the largest cities in Africa, with perhaps 15 to 20 million people, and among the fastest-growing in the world. It is Nigeria's commercial capital: its port, banks, tech start-ups, Nollywood films and Afrobeats music reach the whole world. Traffic jams, flooding and housing shortages are daily challenges.
 
-Where is Abuja, and what is it best known for? Nigeria. A planned capital moved from Lagos in 1991.
-
-Where is Accra, and what is it best known for? Ghana. A coastal capital with independence landmarks.
-
-Where is Dakar, and what is it best known for? Senegal. The westernmost city of mainland Africa.
+Abuja replaced Lagos as Nigeria's capital in 1991. It was built in the centre of the country, on neutral ground between the mainly Muslim north and the mainly Christian south, to symbolise national unity.
 
 ## How it works
 
-Lagos: Lagos sits on a coast, as a major port and with a big skyline, at about 6.5°N, 3.4°E. Place it on the map before you recall the country.
+Accra is the capital of Ghana, which in 1957 became the first sub-Saharan colony to gain independence, under Kwame Nkrumah. Ghana is known as one of Africa's most stable democracies, with peaceful changes of government, and Accra hosts the secretariat of the African Continental Free Trade Area. It also draws members of the African diaspora tracing their roots.
 
-Abuja: Abuja sits on open plains and as a national capital, at about 9.1°N, 7.5°E. Place it on the map before you recall the country.
-
-Accra: Accra sits on a coast and as a national capital, at about 5.6°N, 0.2°W. Place it on the map before you recall the country.
-
-Dakar: Dakar sits on a coast and as a national capital, at about 14.7°N, 17.45°W. Place it on the map before you recall the country.
+Dakar, Senegal's capital, sits on the Cap-Vert peninsula, the westernmost point of mainland Africa. Off its coast lies Gorée Island, a memorial to the Atlantic slave trade. Senegal is one of the few West African countries never to have had a military coup.
 
 ## Watch out for
 
-Lagos: Not Nigeria's capital, which is Abuja.
-
-Abuja: Anchor Abuja to Nigeria first, then to Aso Rock.
-
-Accra: Anchor Accra to Ghana first, then to Independence Arch.
-
-Dakar: Anchor Dakar to Senegal first, then to African Renaissance Monument.
+Abuja, not Lagos, is Nigeria's capital. Accra is Ghana's capital; Abidjan is the commercial centre of Côte d'Ivoire. Dakar is the westernmost point of mainland Africa.
 
 ## Questions
 
 Type: recall
-Q: Where is Lagos, and what is it best known for?
-A: Nigeria. Nigeria's biggest city and a huge commercial and cultural engine.
-Choices: Ethiopia. The African Union capital and coffee culture at high altitude. ; Ghana. A coastal capital with independence landmarks.
-Why: Lagos sits on a coast, as a major port and with a big skyline, at about 6.5°N, 3.4°E. Place it on the map before you recall the country. Not Nigeria's capital, which is Abuja.
-
-Type: recall
-Q: Where is Abuja, and what is it best known for?
-A: Nigeria. A planned capital moved from Lagos in 1991.
-Choices: Djibouti. A strategic Red Sea port at the Horn of Africa. ; Mauritius. A harbour capital in an island nation.
-Why: Abuja sits on open plains and as a national capital, at about 9.1°N, 7.5°E. Place it on the map before you recall the country. Anchor Abuja to Nigeria first, then to Aso Rock.
-
-Type: recall
-Q: Where is Accra, and what is it best known for?
-A: Ghana. A coastal capital with independence landmarks.
-Choices: Sierra Leone. A natural harbour founded for freed slaves. ; Botswana. A fast-growing capital near the Kalahari.
-Why: Accra sits on a coast and as a national capital, at about 5.6°N, 0.2°W. Place it on the map before you recall the country. Anchor Accra to Ghana first, then to Independence Arch.
-
-Type: recall
-Q: Where is Dakar, and what is it best known for?
-A: Senegal. The westernmost city of mainland Africa.
-Choices: Côte d'Ivoire. West Africa's lagoon metropolis and main port. ; Ghana. A coastal capital with independence landmarks.
-Why: Dakar sits on a coast and as a national capital, at about 14.7°N, 17.45°W. Place it on the map before you recall the country. Anchor Dakar to Senegal first, then to African Renaissance Monument.
+Q: Why was Abuja chosen to replace Lagos as Nigeria's capital?
+A: It lies in the centre of the country, on neutral ground between the mainly Muslim north and mainly Christian south, symbolising national unity, and Lagos was overcrowded.
+Why: The move happened in 1991.
 
 Type: short
-Q: Which city is known for this: nigeria's biggest city and a huge commercial and cultural engine?
-A: Lagos, Nigeria.
-Also: Lagos
-Choices: Libreville, Gabon. ; Johannesburg, South Africa.
-Why: Lagos sits on a coast, as a major port and with a big skyline, at about 6.5°N, 3.4°E. Place it on the map before you recall the country. Not Nigeria's capital, which is Abuja.
+Q: Which country, with Accra as its capital, became the first sub-Saharan colony to gain independence?
+A: Ghana.
+Why: Kwame Nkrumah led it to independence in 1957.
 
 Type: short
-Q: Which city is known for this: a planned capital moved from Lagos in 1991?
-A: Abuja, Nigeria.
-Also: Abuja
-Choices: Cotonou, Benin. ; Timbuktu, Mali.
-Why: Abuja sits on open plains and as a national capital, at about 9.1°N, 7.5°E. Place it on the map before you recall the country. Anchor Abuja to Nigeria first, then to Aso Rock.
+Q: Which city stands on the westernmost point of mainland Africa?
+A: Dakar.
+Why: It sits on the Cap-Vert peninsula.
 
 Type: short
-Q: Which city is known for this: a coastal capital with independence landmarks?
-A: Accra, Ghana.
-Also: Accra
-Choices: Port Louis, Mauritius. ; Lalibela, Ethiopia.
-Why: Accra sits on a coast and as a national capital, at about 5.6°N, 0.2°W. Place it on the map before you recall the country. Anchor Accra to Ghana first, then to Independence Arch.
+Q: Which island off Dakar is a memorial to the Atlantic slave trade?
+A: Gorée Island.
+Also: Gorée ; Goree
+Why: It is a World Heritage site.
 
 Type: short
-Q: Which city is known for this: the westernmost city of mainland Africa?
-A: Dakar, Senegal.
-Also: Dakar
-Choices: Gaborone, Botswana. ; Luanda, Angola.
-Why: Dakar sits on a coast and as a national capital, at about 14.7°N, 17.45°W. Place it on the map before you recall the country. Anchor Dakar to Senegal first, then to African Renaissance Monument.
+Q: Which city hosts the secretariat of the African Continental Free Trade Area?
+A: Accra.
+Why: Ghana is one of Africa's most stable democracies.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Lagos, Abuja, Accra, Dakar).
-Model: Where is Lagos, and what is it best known for? Nigeria. Nigeria's biggest city and a huge commercial and cultural engine. Where is Abuja, and what is it best known for? Nigeria. A planned capital moved from Lagos in 1991. Where is Accra, and what is it best known for? Ghana. A coastal capital with independence landmarks.
-
-Type: explain
-Q: Compare Lagos and Abuja. What is each one, and what is the key difference between them?
-Model: Where is Lagos, and what is it best known for? Nigeria. Nigeria's biggest city and a huge commercial and cultural engine. Where is Abuja, and what is it best known for? Nigeria. A planned capital moved from Lagos in 1991.
-
-Type: explain
-Q: Compare Accra and Dakar. What is each one, and what is the key difference between them?
-Model: Where is Accra, and what is it best known for? Ghana. A coastal capital with independence landmarks. Where is Dakar, and what is it best known for? Senegal. The westernmost city of mainland Africa.
+Q: In two to four sentences of your own, explain why Lagos matters to Africa and the world.
+Model: Lagos is one of Africa's largest and fastest-growing cities and Nigeria's commercial capital. Its port, banks and tech firms drive the economy, and its films and music spread worldwide. Its challenges, like traffic and flooding, show the pressures of fast urban growth.

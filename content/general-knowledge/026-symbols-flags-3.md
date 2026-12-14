@@ -2,7 +2,7 @@
 id: symbols-flags-3
 title: Peace sign, Caduceus vs Rod of Asclepius and Scales of justice
 unit: symbols-flags
-visuals: cmap:Peace sign ; Caduceus vs Rod of Asclepius ; Scales of justice ; Yin-yang ; Om ; Cross, crescent and star, Star of David ; Medicine wheel | links
+visuals: photo:Peace symbols | links
 builds_on: symbols-flags-2
 ---
 

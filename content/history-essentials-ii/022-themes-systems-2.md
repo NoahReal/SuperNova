@@ -2,7 +2,7 @@
 id: themes-systems-2
 title: Carolingian Empire, Medieval universities and Hanseatic League
 unit: themes-systems
-visuals: cmap:Carolingian Empire ; Medieval universities ; Hanseatic League ; Medici banking ; Ottoman-Habsburg rivalry ; Seven Years' War ; Slavery abolition ; Great Exhibition | map:India | links
+visuals: photo:Carolingian Empire | map:India | links
 builds_on: themes-systems-1
 ---
 

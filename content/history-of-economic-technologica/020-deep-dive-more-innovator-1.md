@@ -2,7 +2,7 @@
 id: deep-dive-more-innovator-1
 title: Printing press, Steam engine and Electricity
 unit: deep-dive-more-innovator
-visuals: cmap:Printing press ; Steam engine ; Electricity ; Telephone ; Light bulb ; Penicillin | links
+visuals: photo:Electricity | links
 photo_from: great-inventions-discoveries-bio/deep-dive-more-innovator-1
 ---
 

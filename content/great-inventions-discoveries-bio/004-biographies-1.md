@@ -2,7 +2,7 @@
 id: biographies-1
 title: Alexander the Great (deep dive), Julius Caesar (deep dive) and Genghis Khan (deep dive)
 unit: biographies
-visuals: cmap:Alexander the Great (deep dive) ; Julius Caesar (deep dive) ; Genghis Khan (deep dive) ; Joan of Arc (deep dive) ; Elizabeth I (deep dive) ; Napoleon (deep dive) | map:India | links
+visuals: photo:Genghis Khan | map:India | links
 ---
 
 ## Why it matters

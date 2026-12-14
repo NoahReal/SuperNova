@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Arable land, Population density and Urbanization
 unit: extra-depth-ii
-visuals: cmap:Arable land ; Population density ; Urbanization ; Agglomeration ; Core periphery ; Gravity model ; Distance ; Natural harbour | links
+visuals: photo:Arable land | links
 builds_on: extra-depth-ii-2
 ---
 

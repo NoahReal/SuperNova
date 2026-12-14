@@ -1,6 +1,6 @@
 ---
 id: deep-dive-peoples-places-1
-title: Lake Victoria, Victoria Falls and Madagascar
+title: Southern and eastern Africa: wonders and hard histories
 unit: deep-dive-peoples-places
 visuals: photo:Lake Victoria | map:South Africa ; Madagascar ; Zimbabwe ; Tanzania ; Portugal ; Botswana ; Germany ; Belgium ; Zambia ; Uganda ; Rwanda ; France | links
 ---
@@ -9,120 +9,56 @@ visuals: photo:Lake Victoria | map:South Africa ; Madagascar ; Zimbabwe ; Tanzan
 
 In this lesson: Lake Victoria, Victoria Falls, Madagascar, Okavango Delta, Suez Canal Egypt, Dutch and Portuguese colonies, Apartheid and Rwanda.
 
-Regions, resources, rivers and economies of Africa and South America.
+This lesson pairs Africa's natural wonders with two of its hardest histories: apartheid in South Africa and the genocide in Rwanda. Both histories still shape the region, and both countries show remarkable recovery.
 
 ## The basic idea
 
-Why is Lake Victoria important? Africa's largest lake feeds the White Nile and supports fisheries.
-
-Where is Victoria Falls? On the Zambezi River between Zambia and Zimbabwe.
-
-What makes Madagascar's wildlife unique? Long isolation produced many species found nowhere else, such as lemurs.
-
-What is the Okavango Delta? An inland delta in Botswana that floods seasonally.
-
-Why is the Suez Canal vital to Egypt? It earns billions in tolls and links Europe and Asia.
-
-Which European powers colonised much of Africa? Britain, France, Portugal, Belgium, Germany, Spain and Italy.
-
-What was apartheid? South Africa's system of racial segregation from 1948 to the early 1990s.
-
-What happened in Rwanda in 1994? A genocide killed about 800,000 Tutsi and moderate Hutu.
+Lake Victoria, shared by Uganda, Kenya and Tanzania, is Africa's largest lake and the main source of the White Nile. Victoria Falls, on the Zambezi between Zambia and Zimbabwe, is one of the largest waterfalls in the world; its local name means the smoke that thunders. The Okavango Delta in Botswana is a river that never reaches the sea: it spreads into a huge inland swamp in the Kalahari Desert, rich in wildlife. Madagascar, the fourth-largest island in the world, split from Africa and India so long ago that most of its plants and animals, like lemurs, are found nowhere else.
 
 ## How it works
 
-Lake Victoria: Shared by Uganda, Kenya and Tanzania.
+European colonies shaped southern Africa. The Dutch founded Cape Town in 1652, and their descendants, the Afrikaners, later moved inland. Portugal ruled Angola and Mozambique until 1975, after long wars of independence.
 
-Victoria Falls: One of the world's largest waterfalls.
+Apartheid, from 1948 to the early 1990s, was South Africa's system of laws separating people by race and denying the Black majority votes, land and equal rights. International sanctions and resistance led to Nelson Mandela's release in 1990 and the first democratic election in 1994.
 
-Madagascar: It split from Africa millions of years ago.
+In Rwanda in 1994, Hutu extremists killed about 800,000 people, mostly Tutsi, in about 100 days, while the world failed to intervene. Rwanda has since rebuilt to become one of Africa's fastest-growing and most orderly countries, though under tight government control.
 
-Okavango Delta: It supports large wildlife.
-
-Suez Canal Egypt: Egypt depends on the revenue.
-
-Dutch and Portuguese colonies: The Berlin Conference of 1884 to 1885 divided it.
-
-Apartheid: It was dismantled after Mandela's release.
-
-Rwanda: The world largely failed to intervene.
+The Suez Canal, in Egypt, links the Mediterranean and the Red Sea and earns Egypt billions of dollars a year.
 
 ## Watch out for
 
-Lake Victoria: Pollution and invasive fish are issues.
-
-Victoria Falls: Spray forms a rainforest.
-
-Madagascar: Deforestation threatens it.
-
-Okavango Delta: Upstream use may affect flow.
-
-Suez Canal Egypt: Blockages disrupt trade.
-
-Dutch and Portuguese colonies: Borders ignored ethnic lines.
-
-Apartheid: Inequality persists.
-
-Rwanda: Rwanda has since rebuilt.
+The Okavango is a delta that ends inland, not at the sea. Mandela was freed in 1990 and became president in 1994. Madagascar's lemurs live nowhere else in the wild.
 
 ## Questions
 
-Type: recall
-Q: Why is Lake Victoria important?
-A: Africa's largest lake feeds the White Nile and supports fisheries.
-Choices: A 2018 drought nearly cut off the city's water. ; A genocide killed about 800,000 Tutsi and moderate Hutu.
-Why: Shared by Uganda, Kenya and Tanzania. Pollution and invasive fish are issues.
-
-Type: recall
-Q: Where is Victoria Falls?
-A: On the Zambezi River between Zambia and Zimbabwe.
-Choices: A South American trade bloc including Brazil and Argentina. ; Nigeria's film industry, one of the world's largest by output.
-Why: One of the world's largest waterfalls. Spray forms a rainforest.
-
-Type: recall
-Q: What makes Madagascar's wildlife unique?
-A: Long isolation produced many species found nowhere else, such as lemurs.
-Choices: Nigeria's film industry, one of the world's largest by output. ; South Africa's system of racial segregation from 1948 to the early 1990s.
-Why: It split from Africa millions of years ago. Deforestation threatens it.
-
-Type: recall
-Q: What is the Okavango Delta?
-A: An inland delta in Botswana that floods seasonally.
-Choices: Africa's largest lake feeds the White Nile and supports fisheries. ; A genocide killed about 800,000 Tutsi and moderate Hutu.
-Why: It supports large wildlife. Upstream use may affect flow.
-
-Type: recall
-Q: Why is the Suez Canal vital to Egypt?
-A: It earns billions in tolls and links Europe and Asia.
-Choices: Nigeria's largest city and a major commercial hub. ; Agriculture, mining, oil and a large domestic market.
-Why: Egypt depends on the revenue. Blockages disrupt trade.
-
-Type: recall
-Q: Which European powers colonised much of Africa?
-A: Britain, France, Portugal, Belgium, Germany, Spain and Italy.
-Choices: Nigeria's largest city and a major commercial hub. ; Nigeria's film industry, one of the world's largest by output.
-Why: The Berlin Conference of 1884 to 1885 divided it. Borders ignored ethnic lines.
-
-Type: recall
+Type: short
 Q: What was apartheid?
-A: South Africa's system of racial segregation from 1948 to the early 1990s.
-Choices: A genocide killed about 800,000 Tutsi and moderate Hutu. ; A South American trade bloc including Brazil and Argentina.
-Why: It was dismantled after Mandela's release. Inequality persists.
+A: South Africa's system of laws, from 1948 to the early 1990s, that separated people by race and denied the Black majority equal rights.
+Also: racial segregation laws
+Why: It ended with the 1994 election.
+
+Type: short
+Q: What happened in Rwanda in 1994?
+A: A genocide in which Hutu extremists killed about 800,000 people, mostly Tutsi, in about 100 days.
+Also: a genocide
+Why: The world failed to intervene.
 
 Type: recall
-Q: What happened in Rwanda in 1994?
-A: A genocide killed about 800,000 Tutsi and moderate Hutu.
-Choices: Agriculture, mining, oil and a large domestic market. ; Argentina claims islands Britain governs, leading to the 1982 war.
-Why: The world largely failed to intervene. Rwanda has since rebuilt.
+Q: Why are most of Madagascar's animals, like lemurs, found nowhere else?
+A: The island split from Africa and India so long ago that its species evolved in isolation.
+Why: It is the fourth-largest island in the world.
+
+Type: short
+Q: What is unusual about the Okavango Delta?
+A: The river never reaches the sea; it spreads into an inland swamp in the Kalahari Desert.
+Also: it ends inland ; it is an inland delta
+Why: It is rich in wildlife.
+
+Type: short
+Q: Which European country ruled Angola and Mozambique until 1975?
+A: Portugal.
+Why: Long wars of independence preceded their freedom.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Lake Victoria, Victoria Falls, Madagascar, Okavango Delta).
-Model: Why is Lake Victoria important? Africa's largest lake feeds the White Nile and supports fisheries. Where is Victoria Falls? On the Zambezi River between Zambia and Zimbabwe. What makes Madagascar's wildlife unique? Long isolation produced many species found nowhere else, such as lemurs.
-
-Type: explain
-Q: Compare Lake Victoria and Victoria Falls. What is each one, and what is the key difference between them?
-Model: Why is Lake Victoria important? Africa's largest lake feeds the White Nile and supports fisheries. Where is Victoria Falls? On the Zambezi River between Zambia and Zimbabwe.
-
-Type: explain
-Q: Compare Madagascar and Okavango Delta. What is each one, and what is the key difference between them?
-Model: What makes Madagascar's wildlife unique? Long isolation produced many species found nowhere else, such as lemurs. What is the Okavango Delta? An inland delta in Botswana that floods seasonally.
+Q: In two to four sentences of your own, explain how South Africa and Rwanda have tried to recover from their hard histories.
+Model: South Africa ended apartheid with Mandela's release and the 1994 election, then set up a Truth and Reconciliation Commission. Rwanda rebuilt after the 1994 genocide into one of Africa's fastest-growing countries, though under tight control. Both still live with the legacies of those histories.

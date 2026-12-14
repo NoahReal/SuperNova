@@ -2,7 +2,7 @@
 id: terrain-resources-1
 title: Landlocked disadvantage, Russia's warm-water ports and Mountains and borders
 unit: terrain-resources
-visuals: cmap:Landlocked disadvantage ; Russia's warm-water ports ; Mountains and borders ; Deserts and oases ; Arable land ; Water scarcity | map:Ukraine ; Russia | links
+visuals: photo:Mountain | map:Ukraine ; Russia | links
 ---
 
 ## Why it matters

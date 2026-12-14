@@ -1,6 +1,6 @@
 ---
 id: sub-saharan-africa-2
-title: Abidjan, Bamako and Timbuktu
+title: Cocoa, the Niger and a city of learning
 unit: sub-saharan-africa
 visuals: cmap:Abidjan ; Bamako ; Timbuktu ; Freetown | map:Sierra Leone ; Niger ; Mali | links
 builds_on: sub-saharan-africa-1
@@ -11,98 +11,54 @@ photo_from: international-cities/sub-saharan-africa-2
 
 In this lesson: Abidjan, Bamako, Timbuktu and Freetown.
 
+These cities stretch from the Atlantic coast inland to the edge of the Sahara. They tell stories of cocoa wealth, a great river, a legendary centre of learning and a city founded for freed slaves.
+
 ## The basic idea
 
-Where is Abidjan, and what is it best known for? Côte d'Ivoire. West Africa's lagoon metropolis and main port.
+Abidjan is the economic capital of Côte d'Ivoire, the world's largest cocoa producer, and one of the biggest cities in French-speaking Africa, with a modern skyline on a lagoon. The official capital is Yamoussoukro, which has a basilica modelled on St Peter's in Rome. After civil conflicts ending in 2011, Côte d'Ivoire has become one of Africa's fastest-growing economies.
 
-Where is Bamako, and what is it best known for? Mali. A Niger River capital and music hub.
-
-Where is Timbuktu, and what is it best known for? Mali. A legendary Saharan trading and scholarly centre.
-
-Where is Freetown, and what is it best known for? Sierra Leone. A natural harbour founded for freed slaves.
+Bamako, Mali's capital, lies on the Niger River, which curves in a great arc through the Sahel. The river feeds farms and fisheries along its inland delta, one of the largest wetlands in Africa.
 
 ## How it works
 
-Abidjan: Abidjan sits on a coast, in a tropical climate and as a major port, at about 5.35°N, 4°W. Place it on the map before you recall the country.
+Timbuktu, on the edge of the Sahara near the Niger, was a centre of trade and Islamic scholarship in the 1400s and 1500s, with famous mud-brick mosques and libraries of manuscripts. When jihadists occupied it in 2012, they destroyed shrines, and residents smuggled hundreds of thousands of manuscripts to safety. Since then Mali has suffered coups and insurgency.
 
-Bamako: Bamako sits on a river and as a national capital, at about 12.65°N, 8°W. Place it on the map before you recall the country.
-
-Timbuktu: Timbuktu sits in or beside a desert and with a historic old town, at about 16.8°N, 3°W. Place it on the map before you recall the country.
-
-Freetown: Freetown sits on a coast, in a tropical climate and as a national capital, at about 8.5°N, 13.2°W. Place it on the map before you recall the country.
+Freetown, Sierra Leone's capital, was founded in 1792 by Britain as a home for freed slaves, including Black Loyalists who had fought for Britain in the American Revolution and had been resettled in Nova Scotia. Sierra Leone suffered a brutal civil war from 1991 to 2002, partly fuelled by so-called blood diamonds, and the Ebola epidemic of 2014 to 2016.
 
 ## Watch out for
 
-Abidjan: Not the political capital, which is Yamoussoukro.
-
-Bamako: Anchor Bamako to Mali first, then to what it is known for.
-
-Timbuktu: Anchor Timbuktu to Mali first, then to Djinguereber Mosque.
-
-Freetown: Anchor Freetown to Sierra Leone first, then to what it is known for.
+Yamoussoukro is Côte d'Ivoire's official capital; Abidjan is the largest city. Timbuktu is in Mali. Freetown's founders included Black Loyalists resettled from Nova Scotia.
 
 ## Questions
 
 Type: recall
-Q: Where is Abidjan, and what is it best known for?
-A: Côte d'Ivoire. West Africa's lagoon metropolis and main port.
-Choices: Kenya. A capital beside a national park with wild giraffes. ; Botswana. A fast-growing capital near the Kalahari.
-Why: Abidjan sits on a coast, in a tropical climate and as a major port, at about 5.35°N, 4°W. Place it on the map before you recall the country. Not the political capital, which is Yamoussoukro.
+Q: Who founded Freetown, and for whom?
+A: Britain founded it in 1792 as a home for freed slaves, including Black Loyalists who had been resettled in Nova Scotia after the American Revolution.
+Why: Its name reflects that purpose.
+
+Type: short
+Q: Which country is the world's largest cocoa producer?
+A: Côte d'Ivoire.
+Also: Ivory Coast ; Cote d'Ivoire
+Why: Abidjan is its economic capital.
 
 Type: recall
-Q: Where is Bamako, and what is it best known for?
-A: Mali. A Niger River capital and music hub.
-Choices: Zambia. The town at Victoria Falls on the Zambezi. ; Gabon. A rainforest-edged capital on the Gulf of Guinea.
-Why: Bamako sits on a river and as a national capital, at about 12.65°N, 8°W. Place it on the map before you recall the country. Anchor Bamako to Mali first, then to what it is known for.
-
-Type: recall
-Q: Where is Timbuktu, and what is it best known for?
-A: Mali. A legendary Saharan trading and scholarly centre.
-Choices: Zambia. The capital of Zambia, with the Victoria Falls to the south. ; South Africa. Cape Dutch architecture and wine estates.
-Why: Timbuktu sits in or beside a desert and with a historic old town, at about 16.8°N, 3°W. Place it on the map before you recall the country. Anchor Timbuktu to Mali first, then to Djinguereber Mosque.
-
-Type: recall
-Q: Where is Freetown, and what is it best known for?
-A: Sierra Leone. A natural harbour founded for freed slaves.
-Choices: Nigeria. A planned capital moved from Lagos in 1991. ; Gabon. A rainforest-edged capital on the Gulf of Guinea.
-Why: Freetown sits on a coast, in a tropical climate and as a national capital, at about 8.5°N, 13.2°W. Place it on the map before you recall the country. Anchor Freetown to Sierra Leone first, then to what it is known for.
+Q: What happened to Timbuktu's manuscripts when jihadists occupied it in 2012?
+A: Residents smuggled hundreds of thousands of them to safety, though the jihadists destroyed shrines.
+Why: The manuscripts record centuries of scholarship.
 
 Type: short
-Q: Which city is known for this: west Africa's lagoon metropolis and main port?
-A: Abidjan, Côte d'Ivoire.
-Also: Abidjan
-Choices: Namibia. Desert dunes meeting the Atlantic. ; Addis Ababa, Ethiopia.
-Why: Abidjan sits on a coast, in a tropical climate and as a major port, at about 5.35°N, 4°W. Place it on the map before you recall the country. Not the political capital, which is Yamoussoukro.
+Q: What are blood diamonds?
+A: Diamonds mined in war zones and sold to fund armed conflict.
+Also: conflict diamonds
+Why: They fuelled Sierra Leone's civil war.
 
 Type: short
-Q: Which city is known for this: a Niger River capital and music hub?
-A: Bamako, Mali.
-Also: Bamako
-Choices: Pretoria, South Africa. ; Swakopmund, Namibia.
-Why: Bamako sits on a river and as a national capital, at about 12.65°N, 8°W. Place it on the map before you recall the country. Anchor Bamako to Mali first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: a legendary Saharan trading and scholarly centre?
-A: Timbuktu, Mali.
-Also: Timbuktu
-Choices: Zanzibar City, Tanzania. ; Cotonou, Benin.
-Why: Timbuktu sits in or beside a desert and with a historic old town, at about 16.8°N, 3°W. Place it on the map before you recall the country. Anchor Timbuktu to Mali first, then to Djinguereber Mosque.
-
-Type: short
-Q: Which city is known for this: a natural harbour founded for freed slaves?
-A: Freetown, Sierra Leone.
-Also: Freetown
-Choices: Dar es Salaam, Tanzania. ; Nairobi, Kenya.
-Why: Freetown sits on a coast, in a tropical climate and as a national capital, at about 8.5°N, 13.2°W. Place it on the map before you recall the country. Anchor Freetown to Sierra Leone first, then to what it is known for.
+Q: On which great river does Bamako lie?
+A: The Niger.
+Also: Niger River
+Why: It curves in an arc through the Sahel.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Abidjan, Bamako, Timbuktu, Freetown).
-Model: Where is Abidjan, and what is it best known for? Côte d'Ivoire. West Africa's lagoon metropolis and main port. Where is Bamako, and what is it best known for? Mali. A Niger River capital and music hub. Where is Timbuktu, and what is it best known for? Mali. A legendary Saharan trading and scholarly centre.
-
-Type: explain
-Q: Compare Abidjan and Bamako. What is each one, and what is the key difference between them?
-Model: Where is Abidjan, and what is it best known for? Côte d'Ivoire. West Africa's lagoon metropolis and main port. Where is Bamako, and what is it best known for? Mali. A Niger River capital and music hub.
-
-Type: explain
-Q: Compare Timbuktu and Freetown. What is each one, and what is the key difference between them?
-Model: Where is Timbuktu, and what is it best known for? Mali. A legendary Saharan trading and scholarly centre. Where is Freetown, and what is it best known for? Sierra Leone. A natural harbour founded for freed slaves.
+Q: In two to four sentences of your own, explain how resources and conflict have shaped these West African cities.
+Model: Abidjan grew rich from cocoa and recovered after civil conflict. Sierra Leone's diamonds fuelled a brutal civil war. Timbuktu's heritage was threatened by jihadist occupation, showing how insecurity in the Sahel endangers both people and history.

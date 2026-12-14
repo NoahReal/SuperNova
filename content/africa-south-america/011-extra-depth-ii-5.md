@@ -1,6 +1,6 @@
 ---
 id: extra-depth-ii-5
-title: Amazon rainforest, Brazil and Brasilia
+title: Brazil, its capitals and the Inca
 unit: extra-depth-ii
 visuals: photo:Amazon rainforest | map:Argentina ; Portugal ; Brazil ; Peru | links
 builds_on: extra-depth-ii-4
@@ -10,118 +10,54 @@ builds_on: extra-depth-ii-4
 
 In this lesson: Amazon rainforest, Brazil, Brasilia, Sao Paulo, Buenos Aires, Lima, Machu Picchu and Inca.
 
+South America's biggest country, its biggest cities and its most famous ancient site tell the story of the continent: a giant rainforest, a planned capital, megacities built on European migration and an empire in the clouds.
+
 ## The basic idea
 
-Which country holds most of the Amazon? Brazil.
+Brazil is the fifth-largest country in the world by area and the only Portuguese-speaking country in the Americas, a legacy of the 1494 Treaty of Tordesillas, which split the New World between Spain and Portugal. It holds most of the Amazon rainforest, which recycles so much moisture that it helps make rain for farms far to the south.
 
-What language is spoken in Brazil? Portuguese.
-
-What is Brasilia? Brazil's planned capital.
-
-What is Sao Paulo? Brazil's largest city and economic hub.
-
-What is Buenos Aires? Argentina's capital and largest city.
-
-What is Lima? Peru's capital on the Pacific coast.
-
-What is Machu Picchu? A 15th-century Inca site in Peru.
-
-What was the Inca capital? Cusco.
+Brasília was built from scratch on an empty plateau and opened in 1960 to move the capital inland from Rio de Janeiro and develop the interior. Planned by Lúcio Costa with buildings by Oscar Niemeyer, its layout is shaped like an aeroplane or bird. São Paulo, the largest city in the Southern Hemisphere, is Brazil's economic engine, built by waves of immigrants from Italy, Portugal, Japan and the Middle East; it has the largest Japanese community outside Japan.
 
 ## How it works
 
-Amazon rainforest: About 60 percent.
+Buenos Aires, Argentina's capital on the Río de la Plata, grew rich from beef and grain exports and immigration from Italy and Spain around 1900; it is the birthplace of the tango. Lima, Peru's capital, was founded by Pizarro in 1535 as the capital of Spain's South American empire and is now home to about a third of Peruvians.
 
-Brazil: Colonized by Portugal.
-
-Brasilia: Built in 1960.
-
-Sao Paulo: Southern hemisphere's largest.
-
-Buenos Aires: Tango.
-
-Lima: Gastronomy.
-
-Machu Picchu: Cusco region.
-
-Inca: Empire fell to Pizarro.
+Machu Picchu, built by the Inca around 1450 high in the Andes above the Urubamba valley, was never found by the Spanish conquerors. It became world famous after Hiram Bingham publicised it in 1911, though local farmers knew it all along.
 
 ## Watch out for
 
-Amazon rainforest: Peru.
-
-Brazil: Spanish.
-
-Brasilia: Rio.
-
-Sao Paulo: Capital.
-
-Buenos Aires: Chile.
-
-Lima: Bolivia.
-
-Machu Picchu: Aztec.
-
-Inca: Lima.
+Brazil speaks Portuguese, not Spanish. Brasília, not Rio or São Paulo, is Brazil's capital. Machu Picchu was not discovered in 1911; it was brought to world attention then.
 
 ## Questions
 
-Type: short
-Q: Which country holds most of the Amazon?
-A: Brazil.
-Choices: Tanzania, Africa's highest peak. ; Crude oil.
-Why: About 60 percent. Peru.
+Type: recall
+Q: Why is Brazil the only Portuguese-speaking country in the Americas?
+A: The 1494 Treaty of Tordesillas split the New World between Spain and Portugal, giving Portugal the eastern bulge that became Brazil.
+Why: The rest of South America was Spanish.
 
 Type: short
-Q: What language is spoken in Brazil?
-A: Portuguese.
-Choices: Chile, Argentina and Bolivia. ; 1994.
-Why: Colonized by Portugal. Spanish.
+Q: Why was Brasília built?
+A: To move the capital inland from Rio de Janeiro and develop Brazil's interior.
+Also: to develop the interior ; to move the capital inland
+Why: It opened in 1960.
 
 Type: short
-Q: What is Brasilia?
-A: Brazil's planned capital.
-Choices: 1994. ; A leader of independence from Spain.
-Why: Built in 1960. Rio.
+Q: Which city has the largest Japanese community outside Japan?
+A: São Paulo.
+Also: Sao Paulo
+Why: Japanese immigrants arrived from 1908.
 
 Type: short
-Q: What is Sao Paulo?
-A: Brazil's largest city and economic hub.
-Choices: 1994. ; The wealthy 14th-century ruler of Mali.
-Why: Southern hemisphere's largest. Capital.
+Q: Which dance was born in Buenos Aires?
+A: The tango.
+Also: tango
+Why: It grew among immigrant neighbourhoods around 1900.
 
-Type: short
-Q: What is Buenos Aires?
-A: Argentina's capital and largest city.
-Choices: Tanzania, Africa's highest peak. ; Pretoria, Cape Town and Bloemfontein.
-Why: Tango. Chile.
-
-Type: short
-Q: What is Lima?
-A: Peru's capital on the Pacific coast.
-Choices: The world's largest proven oil reserves. ; Brazil.
-Why: Gastronomy. Bolivia.
-
-Type: short
-Q: What is Machu Picchu?
-A: A 15th-century Inca site in Peru.
-Choices: Peru's capital on the Pacific coast. ; 1884 to 1885.
-Why: Cusco region. Aztec.
-
-Type: short
-Q: What was the Inca capital?
-A: Cusco.
-Choices: A 15th-century Inca site in Peru. ; Nigeria.
-Why: Empire fell to Pizarro. Lima.
+Type: recall
+Q: Was Machu Picchu discovered in 1911? Explain.
+A: Not really: local farmers knew it all along; Hiram Bingham publicised it to the world in 1911.
+Why: The Spanish never found it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Amazon rainforest, Brazil, Brasilia, Sao Paulo).
-Model: Which country holds most of the Amazon? Brazil. What language is spoken in Brazil? Portuguese. What is Brasilia? Brazil's planned capital.
-
-Type: explain
-Q: Compare Amazon rainforest and Brazil. What is each one, and what is the key difference between them?
-Model: Which country holds most of the Amazon? Brazil. What language is spoken in Brazil? Portuguese.
-
-Type: explain
-Q: Compare Brasilia and Sao Paulo. What is each one, and what is the key difference between them?
-Model: What is Brasilia? Brazil's planned capital. What is Sao Paulo? Brazil's largest city and economic hub.
+Q: In two to four sentences of your own, explain how immigration shaped South America's great cities.
+Model: Around 1900, millions of immigrants from Italy, Spain, Portugal, Japan and the Middle East arrived. They built São Paulo and Buenos Aires into huge cities with diverse cultures, from tango to large Japanese communities. Their influence still shows in food, language and architecture.

@@ -1,6 +1,6 @@
 ---
 id: africa-latin-america-1
-title: Sahara, Congo Basin and Nile basin states
+title: Africa's great landscapes and its biggest economy
 unit: africa-latin-america
 visuals: photo:Sahara | map:United States ; South Africa ; Mozambique ; Tanzania ; Ethiopia ; Uganda ; Sudan ; Egypt | links
 ---
@@ -9,108 +9,54 @@ visuals: photo:Sahara | map:United States ; South Africa ; Mozambique ; Tanzania
 
 In this lesson: Sahara, Congo Basin, Nile basin states, Great Rift Valley, Serengeti migration, Kilimanjaro and South Africa economy.
 
-Regions, resources, rivers and economies of Africa and South America.
+Africa is huge: China, India, the US and most of Europe would fit inside it. Its landscapes, from the world's largest hot desert to its second-largest rainforest, decide where its 1.5 billion people live and how they make a living.
 
 ## The basic idea
 
-How large is the Sahara? About the size of the United States, the largest hot desert.
+The Sahara covers most of North Africa, about the size of the United States, the largest hot desert on earth. It was green with lakes and grassland only about 6,000 to 10,000 years ago, before the climate dried. South of it, the Congo Basin holds the second-largest rainforest after the Amazon, drained by the Congo River, the deepest river in the world.
 
-Why does the Congo Basin matter? It holds the world's second-largest rainforest and vast mineral wealth, including cobalt.
-
-Which countries share the Nile? Eleven, including Egypt, Sudan, Ethiopia and Uganda.
-
-What is the East African Rift? A tectonic split forming lakes and volcanoes from Ethiopia to Mozambique.
-
-What is the Great Migration? Over a million wildebeest and zebra circle the Serengeti-Mara following rain.
-
-What is notable about Kilimanjaro? Africa's highest peak at 5,895 m in Tanzania, a volcano with shrinking glaciers.
-
-What drives South Africa's economy? Mining, finance and manufacturing, the continent's most industrialized economy.
+The Great Rift Valley runs from the Red Sea down through Ethiopia, Kenya and Tanzania toward Mozambique, where the African plate is slowly splitting apart; it holds deep lakes, volcanoes like Kilimanjaro, Africa's highest mountain at about 5,895 metres, and some of the oldest fossils of human ancestors. On the Serengeti plains of Tanzania and Kenya, over a million wildebeest move in a great circle each year following the rains, the largest land migration on earth.
 
 ## How it works
 
-Sahara: Spread across 11 countries.
+The Nile basin is shared by eleven countries. Egypt depends on the Nile almost entirely, while Ethiopia, where the Blue Nile rises, has built the Grand Ethiopian Renaissance Dam, the largest in Africa, completed in 2025; Egypt fears it could reduce its water, making the river a source of tension.
 
-Congo Basin: Carbon storage and biodiversity.
-
-Nile basin states: Upstream use affects downstream.
-
-Great Rift Valley: Africa is slowly dividing.
-
-Serengeti migration: Grass growth drives timing.
-
-Kilimanjaro: Snow near the equator.
-
-South Africa economy: Gold and platinum built it.
+South Africa has the most industrialised economy in Africa, built on gold, platinum, coal and diamonds, with Johannesburg as its financial centre. But it also has one of the highest levels of inequality and unemployment in the world, a legacy of apartheid, and frequent power cuts have held its growth back.
 
 ## Watch out for
 
-Sahara: Expanding desert threatens the Sahel.
-
-Congo Basin: Conflict and logging threaten it.
-
-Nile basin states: The GERD dam raised tensions.
-
-Great Rift Valley: Fertile soil and fossils like Lucy are found there.
-
-Serengeti migration: Fences and farms block routes.
-
-Kilimanjaro: Glaciers may vanish soon.
-
-South Africa economy: Inequality and power shortages hold it back.
+The Sahara is the largest hot desert; Antarctica is the largest desert overall. Kilimanjaro is in Tanzania, near the Kenyan border. The Congo River is the deepest in the world, over 200 metres in places.
 
 ## Questions
 
 Type: recall
-Q: How large is the Sahara?
-A: About the size of the United States, the largest hot desert.
-Choices: A tectonic split forming lakes and volcanoes from Ethiopia to Mozambique. ; Mining, finance and manufacturing, the continent's most industrialized economy.
-Why: Spread across 11 countries. Expanding desert threatens the Sahel.
+Q: Why is the Grand Ethiopian Renaissance Dam a source of tension between Ethiopia and Egypt?
+A: It sits on the Blue Nile, which provides most of the Nile's water, and Egypt, which depends almost entirely on the Nile, fears the dam could reduce its supply.
+Why: Ethiopia sees it as essential for electricity and development.
+
+Type: short
+Q: What is happening to Africa along the Great Rift Valley?
+A: The African plate is slowly splitting apart.
+Also: it is splitting ; the continent is pulling apart
+Why: This creates the valley's lakes and volcanoes.
+
+Type: short
+Q: Which is Africa's highest mountain?
+A: Kilimanjaro, in Tanzania.
+Also: Kilimanjaro
+Why: It rises about 5,895 metres.
+
+Type: short
+Q: What is the largest land migration on earth?
+A: The Serengeti migration of over a million wildebeest, with zebras and gazelles.
+Also: the wildebeest migration ; Serengeti migration
+Why: The herds follow the rains in a yearly circle.
 
 Type: recall
-Q: Why does the Congo Basin matter?
-A: It holds the world's second-largest rainforest and vast mineral wealth, including cobalt.
-Choices: A high plateau, never colonized, with the source of the Blue Nile and coffee origin. ; Over a million wildebeest and zebra circle the Serengeti-Mara following rain.
-Why: Carbon storage and biodiversity. Conflict and logging threaten it.
-
-Type: recall
-Q: Which countries share the Nile?
-A: Eleven, including Egypt, Sudan, Ethiopia and Uganda.
-Choices: The southern region of Argentina and Chile with glaciers, steppe and wind. ; It lies next to Bab el-Mandeb and the Red Sea route.
-Why: Upstream use affects downstream. The GERD dam raised tensions.
-
-Type: recall
-Q: What is the East African Rift?
-A: A tectonic split forming lakes and volcanoes from Ethiopia to Mozambique.
-Choices: It holds the world's second-largest rainforest and vast mineral wealth, including cobalt. ; A 55-member continental body formed in 2002, succeeding the OAU.
-Why: Africa is slowly dividing. Fertile soil and fossils like Lucy are found there.
-
-Type: recall
-Q: What is the Great Migration?
-A: Over a million wildebeest and zebra circle the Serengeti-Mara following rain.
-Choices: A high plateau, never colonized, with the source of the Blue Nile and coffee origin. ; A 55-member continental body formed in 2002, succeeding the OAU.
-Why: Grass growth drives timing. Fences and farms block routes.
-
-Type: recall
-Q: What is notable about Kilimanjaro?
-A: Africa's highest peak at 5,895 m in Tanzania, a volcano with shrinking glaciers.
-Choices: A high plateau, never colonized, with the source of the Blue Nile and coffee origin. ; Mining, finance and manufacturing, the continent's most industrialized economy.
-Why: Snow near the equator. Glaciers may vanish soon.
-
-Type: recall
-Q: What drives South Africa's economy?
-A: Mining, finance and manufacturing, the continent's most industrialized economy.
-Choices: The longest continental mountain range, running 7,000 km along South America's west coast. ; Eleven, including Egypt, Sudan, Ethiopia and Uganda.
-Why: Gold and platinum built it. Inequality and power shortages hold it back.
+Q: South Africa has Africa's most industrialised economy. Name two problems that hold it back.
+A: Very high inequality and unemployment, a legacy of apartheid, and frequent power cuts.
+Why: Its economy is built on mining and finance.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Sahara, Congo Basin, Nile basin states, Great Rift Valley).
-Model: How large is the Sahara? About the size of the United States, the largest hot desert. Why does the Congo Basin matter? It holds the world's second-largest rainforest and vast mineral wealth, including cobalt. Which countries share the Nile? Eleven, including Egypt, Sudan, Ethiopia and Uganda.
-
-Type: explain
-Q: Compare Sahara and Congo Basin. What is each one, and what is the key difference between them?
-Model: How large is the Sahara? About the size of the United States, the largest hot desert. Why does the Congo Basin matter? It holds the world's second-largest rainforest and vast mineral wealth, including cobalt.
-
-Type: explain
-Q: Compare Nile basin states and Great Rift Valley. What is each one, and what is the key difference between them?
-Model: Which countries share the Nile? Eleven, including Egypt, Sudan, Ethiopia and Uganda. What is the East African Rift? A tectonic split forming lakes and volcanoes from Ethiopia to Mozambique.
+Q: In two to four sentences of your own, explain how Africa's landscapes shape where people live.
+Model: The Sahara and other deserts are too dry for most people, so populations cluster along the Nile, the coasts and in fertile highlands. The Congo rainforest is dense and hard to cross. Rift Valley highlands and river valleys with good rain and soils hold large populations.

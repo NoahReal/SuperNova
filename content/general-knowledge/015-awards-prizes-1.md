@@ -2,7 +2,7 @@
 id: awards-prizes-1
 title: Nobel Prizes, Fields Medal and Abel Prize
 unit: awards-prizes
-visuals: cmap:Nobel Prizes ; Fields Medal ; Abel Prize ; Turing Award ; Pulitzer Prize ; Booker Prize ; Giller Prize | map:Canada | links
+visuals: photo:Fields Medal | map:Canada | links
 ---
 
 ## Why it matters

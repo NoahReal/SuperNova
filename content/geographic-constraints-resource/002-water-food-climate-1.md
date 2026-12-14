@@ -2,7 +2,7 @@
 id: water-food-climate-1
 title: Water scarcity and rivers, Monsoons and Breadbaskets
 unit: water-food-climate
-visuals: cmap:Water scarcity and rivers ; Monsoons ; Breadbaskets ; Demographics and geography ; Arctic opening | links
+visuals: photo:Water scarcity | links
 ---
 
 ## Why it matters

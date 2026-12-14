@@ -2,7 +2,7 @@
 id: food-cuisine-3
 title: Hamburger, Barbecue and Poutine
 unit: food-cuisine
-visuals: cmap:Hamburger ; Barbecue ; Poutine ; Butter tart ; Nanaimo bar ; Montreal smoked meat ; Lobster supper | links
+visuals: photo:Hamburger | links
 builds_on: food-cuisine-2
 ---
 

@@ -2,7 +2,7 @@
 id: events-1
 title: Invention of writing, Great Pyramid of Giza built and Code of Hammurabi
 unit: events
-visuals: cmap:Invention of writing ; Great Pyramid of Giza built ; Code of Hammurabi ; First recorded Olympic Games ; Traditional founding of Rome ; Athenian democracy founded ; Battles of Marathon, Thermopylae and Sal ; Conquests of Alexander the Great | links
+visuals: photo:History of writing | links
 ---
 
 ## Why it matters

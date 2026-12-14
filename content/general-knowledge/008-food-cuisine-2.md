@@ -2,7 +2,7 @@
 id: food-cuisine-2
 title: Peking duck, Pho and Pad thai
 unit: food-cuisine
-visuals: cmap:Peking duck ; Pho ; Pad thai ; Kimchi ; Paella ; Croissant ; Fish and chips | links
+visuals: photo:Peking duck | links
 builds_on: food-cuisine-1
 ---
 

@@ -2,7 +2,7 @@
 id: awards-prizes-2
 title: Governor General's Literary Awards, Academy Awards (Oscars) and Emmy Awards
 unit: awards-prizes
-visuals: cmap:Governor General's Literary Awards ; Academy Awards (Oscars) ; Emmy Awards ; Grammy Awards ; Tony Awards ; Juno Awards ; Palme d'Or | map:Canada | links
+visuals: photo:Tony Awards | map:Canada | links
 builds_on: awards-prizes-1
 ---
 

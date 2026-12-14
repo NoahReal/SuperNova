@@ -2,7 +2,7 @@
 id: cars-transport-3
 title: Concorde, Avro Arrow and Steam locomotive
 unit: cars-transport
-visuals: cmap:Concorde ; Avro Arrow ; Steam locomotive ; Bullet train (Shinkansen) ; Canadian Pacific Railway ; London Underground ; Best transit systems | map:Singapore ; Canada ; Japan | links
+visuals: photo:Concorde | map:Singapore ; Canada ; Japan | links
 builds_on: cars-transport-2
 ---
 

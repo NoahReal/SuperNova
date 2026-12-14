@@ -1,6 +1,6 @@
 ---
 id: south-america-6
-title: Sucre, Caracas and Montevideo
+title: Sucre, Caracas, Montevideo and Asunción
 unit: south-america
 visuals: cmap:Sucre ; Caracas ; Montevideo ; Asunción | map:Venezuela ; Paraguay ; Uruguay ; Bolivia | links
 builds_on: south-america-5
@@ -11,98 +11,54 @@ photo_from: international-cities/south-america-6
 
 In this lesson: Sucre, Caracas, Montevideo and Asunción.
 
+These four capitals show how varied South America is: an elegant colonial capital, a troubled oil capital, one of the most stable cities on the continent and the capital of a landlocked country with two official languages.
+
 ## The basic idea
 
-Where is Sucre, and what is it best known for? Bolivia. Bolivia's constitutional capital with whitewashed colonial buildings.
+Sucre is Bolivia's constitutional capital, where independence was declared in 1825; its whitewashed colonial centre is a World Heritage site. Nearby Potosí was once one of the largest and richest cities in the world, thanks to its silver mountain, Cerro Rico, which funded the Spanish Empire and cost the lives of many Indigenous miners.
 
-Where is Caracas, and what is it best known for? Venezuela. Capital in a valley below Mount Ávila.
-
-Where is Montevideo, and what is it best known for? Uruguay. A relaxed rambla coastline on the Río de la Plata.
-
-Where is Asunción, and what is it best known for? Paraguay. Capital on the Paraguay River, one of South America's oldest.
+Caracas, Venezuela's capital, is the birthplace of Simón Bolívar. Oil money made it one of the most modern cities in Latin America in the mid-1900s, but economic collapse, shortages and violence in the 2010s drove millions to leave Venezuela.
 
 ## How it works
 
-Sucre: Sucre sits with a historic old town and near mountains, at about 19°S, 65.3°W. Place it on the map before you recall the country.
+Montevideo, Uruguay's capital on the Río de la Plata, holds about half the country's people. Uruguay is one of the most stable democracies in Latin America, a pioneer of social reforms, and in 2013 it became the first country to legalise the cannabis market nationwide. It also won the first football World Cup, which it hosted in 1930.
 
-Caracas: Caracas sits near mountains and as a national capital, at about 10.5°N, 66.9°W. Place it on the map before you recall the country.
-
-Montevideo: Montevideo sits on a coast and as a national capital, at about 34.9°S, 56.2°W. Place it on the map before you recall the country.
-
-Asunción: Asunción sits on a river and as a national capital, at about 25.3°S, 57.6°W. Place it on the map before you recall the country.
+Asunción, Paraguay's capital, is one of the oldest cities in South America, founded in 1537. Paraguay is landlocked and officially bilingual: most people speak Guaraní, an Indigenous language, as well as Spanish. The War of the Triple Alliance from 1864 to 1870, against Brazil, Argentina and Uruguay, killed a huge share of its population, one of the deadliest wars in modern history relative to population.
 
 ## Watch out for
 
-Sucre: Anchor Sucre to Bolivia first, then to what it is known for.
-
-Caracas: Anchor Caracas to Venezuela first, then to what it is known for.
-
-Montevideo: Anchor Montevideo to Uruguay first, then to what it is known for.
-
-Asunción: Anchor Asunción to Paraguay first, then to what it is known for.
+Bolivia has two capitals, Sucre and La Paz. Paraguay and Bolivia are South America's two landlocked countries. Uruguay hosted and won the first World Cup in 1930.
 
 ## Questions
 
 Type: recall
-Q: Where is Sucre, and what is it best known for?
-A: Bolivia. Bolivia's constitutional capital with whitewashed colonial buildings.
-Choices: Argentina. The southernmost city, the gateway to Antarctica. ; Paraguay. Capital on the Paraguay River, one of South America's oldest.
-Why: Sucre sits with a historic old town and near mountains, at about 19°S, 65.3°W. Place it on the map before you recall the country. Anchor Sucre to Bolivia first, then to what it is known for.
-
-Type: recall
-Q: Where is Caracas, and what is it best known for?
-A: Venezuela. Capital in a valley below Mount Ávila.
-Choices: Suriname. Dutch colonial wooden architecture on the Suriname River. ; Bolivia. One of the highest capitals, with cable-car transit.
-Why: Caracas sits near mountains and as a national capital, at about 10.5°N, 66.9°W. Place it on the map before you recall the country. Anchor Caracas to Venezuela first, then to what it is known for.
-
-Type: recall
-Q: Where is Montevideo, and what is it best known for?
-A: Uruguay. A relaxed rambla coastline on the Río de la Plata.
-Choices: Chile. Hillside port with painted houses and street art. ; Argentina. Malbec wine country under the Andes.
-Why: Montevideo sits on a coast and as a national capital, at about 34.9°S, 56.2°W. Place it on the map before you recall the country. Anchor Montevideo to Uruguay first, then to what it is known for.
-
-Type: recall
-Q: Where is Asunción, and what is it best known for?
-A: Paraguay. Capital on the Paraguay River, one of South America's oldest.
-Choices: Colombia. High-altitude capital with a historic La Candelaria district. ; Brazil. A planned capital built in the 1950s with modernist architecture.
-Why: Asunción sits on a river and as a national capital, at about 25.3°S, 57.6°W. Place it on the map before you recall the country. Anchor Asunción to Paraguay first, then to what it is known for.
+Q: Why was Potosí once one of the richest cities in the world?
+A: Its silver mountain, Cerro Rico, produced enormous amounts of silver that funded the Spanish Empire.
+Why: Many Indigenous miners died working there.
 
 Type: short
-Q: Which city is known for this: bolivia's constitutional capital with whitewashed colonial buildings?
-A: Sucre, Bolivia.
-Also: Sucre
-Choices: Cartagena, Colombia. ; Caracas, Venezuela.
-Why: Sucre sits with a historic old town and near mountains, at about 19°S, 65.3°W. Place it on the map before you recall the country. Anchor Sucre to Bolivia first, then to what it is known for.
+Q: Which two languages are official in Paraguay?
+A: Spanish and Guaraní.
+Also: Guaraní and Spanish ; Spanish and Guarani
+Why: Most Paraguayans speak Guaraní.
 
 Type: short
-Q: Which city is known for this: capital in a valley below Mount Ávila?
-A: Caracas, Venezuela.
-Also: Caracas
-Choices: Colombia. Walled Caribbean colonial port. ; Manaus, Brazil.
-Why: Caracas sits near mountains and as a national capital, at about 10.5°N, 66.9°W. Place it on the map before you recall the country. Anchor Caracas to Venezuela first, then to what it is known for.
+Q: Which country hosted and won the first football World Cup in 1930?
+A: Uruguay.
+Why: Its capital is Montevideo.
 
 Type: short
-Q: Which city is known for this: a relaxed rambla coastline on the Río de la Plata?
-A: Montevideo, Uruguay.
-Also: Montevideo
-Choices: Ushuaia, Argentina. ; La Paz, Bolivia.
-Why: Montevideo sits on a coast and as a national capital, at about 34.9°S, 56.2°W. Place it on the map before you recall the country. Anchor Montevideo to Uruguay first, then to what it is known for.
+Q: Which are South America's two landlocked countries?
+A: Bolivia and Paraguay.
+Also: Paraguay and Bolivia
+Why: Bolivia lost its coast to Chile in 1884.
 
 Type: short
-Q: Which city is known for this: capital on the Paraguay River, one of South America's oldest?
-A: Asunción, Paraguay.
-Also: Asunción
-Choices: Buenos Aires, Argentina. ; Rio de Janeiro, Brazil.
-Why: Asunción sits on a river and as a national capital, at about 25.3°S, 57.6°W. Place it on the map before you recall the country. Anchor Asunción to Paraguay first, then to what it is known for.
+Q: Which war from 1864 to 1870 killed a huge share of Paraguay's population?
+A: The War of the Triple Alliance.
+Also: Triple Alliance ; Paraguayan War
+Why: Paraguay fought Brazil, Argentina and Uruguay.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Sucre, Caracas, Montevideo, Asunción).
-Model: Where is Sucre, and what is it best known for? Bolivia. Bolivia's constitutional capital with whitewashed colonial buildings. Where is Caracas, and what is it best known for? Venezuela. Capital in a valley below Mount Ávila. Where is Montevideo, and what is it best known for? Uruguay. A relaxed rambla coastline on the Río de la Plata.
-
-Type: explain
-Q: Compare Sucre and Caracas. What is each one, and what is the key difference between them?
-Model: Where is Sucre, and what is it best known for? Bolivia. Bolivia's constitutional capital with whitewashed colonial buildings. Where is Caracas, and what is it best known for? Venezuela. Capital in a valley below Mount Ávila.
-
-Type: explain
-Q: Compare Montevideo and Asunción. What is each one, and what is the key difference between them?
-Model: Where is Montevideo, and what is it best known for? Uruguay. A relaxed rambla coastline on the Río de la Plata. Where is Asunción, and what is it best known for? Paraguay. Capital on the Paraguay River, one of South America's oldest.
+Q: In two to four sentences of your own, compare Uruguay and Venezuela.
+Model: Uruguay is small but one of the most stable democracies in Latin America, with steady reforms. Venezuela has huge oil reserves but suffered economic collapse, shortages and mass emigration. Stability and good government mattered more than resources.

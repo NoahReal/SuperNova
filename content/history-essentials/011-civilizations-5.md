@@ -2,7 +2,7 @@
 id: civilizations-5
 title: Holy Roman Empire, Vikings and Khmer Empire
 unit: civilizations
-visuals: cmap:Holy Roman Empire ; Vikings ; Khmer Empire ; Mongol Empire ; Aztec Empire ; Inca Empire ; Ottoman Empire | map:Iceland | links
+visuals: photo:Holy Roman Empire | map:Iceland | links
 builds_on: civilizations-4
 ---
 

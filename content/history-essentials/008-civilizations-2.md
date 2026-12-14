@@ -2,7 +2,7 @@
 id: civilizations-2
 title: Hittites, Shang and Zhou China and Olmec
 unit: civilizations
-visuals: cmap:Hittites ; Shang and Zhou China ; Olmec ; Phoenicians ; Assyria ; Ancient Israel and Judah ; Persian (Achaemenid) Empire | map:Israel ; Egypt ; China | links
+visuals: photo:Hittites | map:Israel ; Egypt ; China | links
 builds_on: civilizations-1
 ---
 

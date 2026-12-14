@@ -2,7 +2,7 @@
 id: inventions-discoveries-2
 title: Telescope, Microscope and Steam engine
 unit: inventions-discoveries
-visuals: cmap:Telescope ; Microscope ; Steam engine ; Vaccine ; Battery ; Photography ; Telegraph and Morse code | links
+visuals: photo:Photography | links
 builds_on: inventions-discoveries-1
 ---
 

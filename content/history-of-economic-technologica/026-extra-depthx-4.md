@@ -2,7 +2,7 @@
 id: extra-depthx-4
 title: Ford, Nikola Tesla and Insulin
 unit: extra-depthx
-visuals: cmap:Ford ; Nikola Tesla ; Insulin ; Basketball ; Zipper and more | map:Canada | links
+visuals: photo:Basketball | map:Canada | links
 builds_on: extra-depthx-3
 photo_from: great-inventions-discoveries-bio/extra-depth-4
 ---

@@ -2,7 +2,7 @@
 id: languages-1
 title: English, Mandarin Chinese and Hindi
 unit: languages
-visuals: cmap:English ; Mandarin Chinese ; Hindi ; Spanish ; French ; Arabic ; Bengali ; Portuguese | map:Bangladesh ; Mexico ; Canada ; Brazil | links
+visuals: photo:Mandarin Chinese | map:Bangladesh ; Mexico ; Canada ; Brazil | links
 ---
 
 ## Why it matters

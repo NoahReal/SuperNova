@@ -1,6 +1,6 @@
 ---
 id: south-america-2
-title: Manaus, Buenos Aires and Córdoba
+title: An Amazon boomtown and the cities of Argentina
 unit: south-america
 visuals: cmap:Manaus ; Buenos Aires ; Córdoba ; Mendoza | map:Argentina ; Brazil | links
 builds_on: south-america-1
@@ -11,98 +11,53 @@ photo_from: international-cities/south-america-2
 
 In this lesson: Manaus, Buenos Aires, Córdoba and Mendoza.
 
+This lesson moves from the heart of the Amazon to Argentina's capital and two of its regional cities. Each grew from a different resource: rubber, beef and grain, learning and wine.
+
 ## The basic idea
 
-Where is Manaus, and what is it best known for? Brazil. Amazon rainforest city at the meeting of the rivers.
+Manaus sits in the middle of the Amazon rainforest, near where the dark Rio Negro meets the muddy Amazon; the two rivers flow side by side for kilometres without mixing. In the rubber boom around 1900 it became one of the richest cities in South America, building a grand opera house with materials shipped from Europe. When rubber plantations in Asia took over the trade, it declined; today it is a free-trade zone where factories assemble electronics and motorcycles.
 
-Where is Buenos Aires, and what is it best known for? Argentina. Tango, European-style boulevards and steak.
-
-Where is Córdoba, and what is it best known for? Argentina. Jesuit blocks and a major university city.
-
-Where is Mendoza, and what is it best known for? Argentina. Malbec wine country under the Andes.
+Buenos Aires, Argentina's capital on the Río de la Plata, grew rich from exporting beef and grain from the Pampas around 1900 and filled with Italian and Spanish immigrants. Its wide avenues and cafés earned it the name the Paris of South America.
 
 ## How it works
 
-Manaus: Manaus sits on a river and in a tropical climate, at about 3.1°S, 60°W. Place it on the map before you recall the country.
+Córdoba, in the centre of Argentina, is home to one of the oldest universities in the Americas, founded by the Jesuits in 1613, and is a major industrial and student city. Mendoza, at the foot of the Andes near Aconcagua, irrigates its desert with Andean snowmelt and produces most of Argentina's wine, especially Malbec.
 
-Buenos Aires: Buenos Aires sits on a river, as a national capital and with a historic old town, at about 34.6°S, 58.4°W. Place it on the map before you recall the country.
-
-Córdoba: Córdoba sits with a historic old town and on open plains, at about 31.4°S, 64.2°W. Place it on the map before you recall the country.
-
-Mendoza: Mendoza sits near mountains and in or beside a desert, at about 32.9°S, 68.8°W. Place it on the map before you recall the country.
+The pattern: each of these cities rose on a single resource, and their fortunes follow its price.
 
 ## Watch out for
 
-Manaus: Anchor Manaus to Brazil first, then to what it is known for.
-
-Buenos Aires: Anchor Buenos Aires to Argentina first, then to Obelisco.
-
-Córdoba: Anchor Córdoba to Argentina first, then to what it is known for.
-
-Mendoza: Anchor Mendoza to Argentina first, then to what it is known for.
+The Meeting of the Waters is where the Rio Negro and the Amazon join near Manaus. Mendoza's wine depends on irrigation from the Andes. Buenos Aires is on the Río de la Plata, not the Amazon.
 
 ## Questions
 
 Type: recall
-Q: Where is Manaus, and what is it best known for?
-A: Brazil. Amazon rainforest city at the meeting of the rivers.
-Choices: Brazil. A planned capital built in the 1950s with modernist architecture. ; Peru. Former Inca capital and the gateway to Machu Picchu.
-Why: Manaus sits on a river and in a tropical climate, at about 3.1°S, 60°W. Place it on the map before you recall the country. Anchor Manaus to Brazil first, then to what it is known for.
+Q: Why did Manaus become rich around 1900, and why did it decline?
+A: It was the centre of the Amazon rubber boom; it declined when rubber plantations in Asia took over the trade.
+Why: Its grand opera house dates from the boom.
 
 Type: short
-Q: Where is Buenos Aires, and what is it best known for?
-A: Argentina. Tango, European-style boulevards and steak.
-Choices: Manaus, Brazil. ; Guayaquil, Ecuador.
-Why: Buenos Aires sits on a river, as a national capital and with a historic old town, at about 34.6°S, 58.4°W. Place it on the map before you recall the country. Anchor Buenos Aires to Argentina first, then to Obelisco.
-
-Type: recall
-Q: Where is Córdoba, and what is it best known for?
-A: Argentina. Jesuit blocks and a major university city.
-Choices: Peru. Former Inca capital and the gateway to Machu Picchu. ; Guyana. Wooden colonial buildings on the Atlantic coast.
-Why: Córdoba sits with a historic old town and on open plains, at about 31.4°S, 64.2°W. Place it on the map before you recall the country. Anchor Córdoba to Argentina first, then to what it is known for.
-
-Type: recall
-Q: Where is Mendoza, and what is it best known for?
-A: Argentina. Malbec wine country under the Andes.
-Choices: Brazil. A planned capital built in the 1950s with modernist architecture. ; Bolivia. Bolivia's constitutional capital with whitewashed colonial buildings.
-Why: Mendoza sits near mountains and in or beside a desert, at about 32.9°S, 68.8°W. Place it on the map before you recall the country. Anchor Mendoza to Argentina first, then to what it is known for.
+Q: What happens at the Meeting of the Waters near Manaus?
+A: The dark Rio Negro and the muddy Amazon flow side by side for kilometres without mixing.
+Also: two rivers flow without mixing
+Why: They differ in temperature, speed and sediment.
 
 Type: short
-Q: Which city is known for this: amazon rainforest city at the meeting of the rivers?
-A: Manaus, Brazil.
-Also: Manaus
-Choices: Guayaquil, Ecuador. ; Sucre, Bolivia.
-Why: Manaus sits on a river and in a tropical climate, at about 3.1°S, 60°W. Place it on the map before you recall the country. Anchor Manaus to Brazil first, then to what it is known for.
+Q: Which Argentine city produces most of the country's wine, especially Malbec?
+A: Mendoza.
+Why: It irrigates with Andean snowmelt.
 
 Type: short
-Q: Which city is known for this: tango, European-style boulevards and steak?
-A: Buenos Aires, Argentina.
-Also: Buenos Aires
-Choices: Georgetown, Guyana. ; Bogotá, Colombia.
-Why: Buenos Aires sits on a river, as a national capital and with a historic old town, at about 34.6°S, 58.4°W. Place it on the map before you recall the country. Anchor Buenos Aires to Argentina first, then to Obelisco.
+Q: Which city was called the Paris of South America?
+A: Buenos Aires.
+Why: Its wide avenues and cafés were built in its boom years.
 
 Type: short
-Q: Which city is known for this: jesuit blocks and a major university city?
-A: Córdoba, Argentina.
-Also: Córdoba
-Choices: Argentina. Tango, European-style boulevards and steak. ; La Paz, Bolivia.
-Why: Córdoba sits with a historic old town and on open plains, at about 31.4°S, 64.2°W. Place it on the map before you recall the country. Anchor Córdoba to Argentina first, then to what it is known for.
-
-Type: short
-Q: Which city is known for this: malbec wine country under the Andes?
-A: Mendoza, Argentina.
-Also: Mendoza
-Choices: Arequipa, Peru. ; Argentina. Tango, European-style boulevards and steak.
-Why: Mendoza sits near mountains and in or beside a desert, at about 32.9°S, 68.8°W. Place it on the map before you recall the country. Anchor Mendoza to Argentina first, then to what it is known for.
+Q: Which Argentine city has one of the oldest universities in the Americas, founded in 1613?
+A: Córdoba.
+Also: Cordoba
+Why: Jesuits founded it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Manaus, Buenos Aires, Córdoba, Mendoza).
-Model: Where is Manaus, and what is it best known for? Brazil. Amazon rainforest city at the meeting of the rivers. Where is Buenos Aires, and what is it best known for? Argentina. Tango, European-style boulevards and steak. Where is Córdoba, and what is it best known for? Argentina. Jesuit blocks and a major university city.
-
-Type: explain
-Q: Compare Manaus and Buenos Aires. What is each one, and what is the key difference between them?
-Model: Where is Manaus, and what is it best known for? Brazil. Amazon rainforest city at the meeting of the rivers. Where is Buenos Aires, and what is it best known for? Argentina. Tango, European-style boulevards and steak.
-
-Type: explain
-Q: Compare Córdoba and Mendoza. What is each one, and what is the key difference between them?
-Model: Where is Córdoba, and what is it best known for? Argentina. Jesuit blocks and a major university city. Where is Mendoza, and what is it best known for? Argentina. Malbec wine country under the Andes.
+Q: In two to four sentences of your own, explain how depending on one resource can make a city rise and fall.
+Model: Manaus grew rich from rubber, then declined when Asian plantations took over. A single resource can bring a boom, but if its price falls or production moves elsewhere, the city suffers. Diversifying industries makes a city more stable.
