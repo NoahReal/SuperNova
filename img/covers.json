@@ -1249,5 +1249,32 @@
   "link": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
   "w": 500,
   "h": 351
+ },
+ "calculus": {
+  "kind": "photo",
+  "src": "img/covers/calculus-linear-algebra-concepts.webp",
+  "alt": "Slide rule",
+  "credit": "ArnoldReinhold · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Sliderule.PickettN902T.agr.jpg",
+  "w": 640,
+  "h": 359
+ },
+ "psychology": {
+  "kind": "photo",
+  "src": "img/covers/psychology-cognitive-science.webp",
+  "alt": "Human brain",
+  "credit": "Jensflorian · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "astronomy": {
+  "kind": "photo",
+  "src": "img/covers/astronomy-astrophysics-cosmology.webp",
+  "alt": "Milky Way",
+  "credit": "ESO/Y. Beletsky · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg",
+  "w": 500,
+  "h": 332
  }
 }

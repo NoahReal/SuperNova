@@ -1,0 +1,47 @@
+{
+ "id": "calculus",
+ "title": "Calculus & Linear Algebra",
+ "group": "Science",
+ "order": 6209,
+ "accent": "#2a6b73",
+ "promise": "The two pillars of university maths, explained through ideas before formulas: rates of change, derivatives and optimisation, areas and integrals, then vectors, matrices and the linear algebra behind graphics, data science and AI.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "change",
+   "title": "Rates of change and limits",
+   "question": "How do we measure change at an instant?",
+   "level": "basic"
+  },
+  {
+   "id": "derivatives",
+   "title": "Derivatives",
+   "question": "How do you find the slope of any curve?",
+   "level": "basic"
+  },
+  {
+   "id": "applications",
+   "title": "Using derivatives",
+   "question": "How do derivatives find the best answer and model the world?",
+   "level": "moderate"
+  },
+  {
+   "id": "integrals",
+   "title": "Integrals",
+   "question": "How do we add up infinitely many tiny pieces?",
+   "level": "moderate"
+  },
+  {
+   "id": "vectors",
+   "title": "Vectors and matrices",
+   "question": "How do we describe many numbers at once?",
+   "level": "advanced"
+  },
+  {
+   "id": "linear",
+   "title": "Linear algebra at work",
+   "question": "How do matrices power graphics, data and AI?",
+   "level": "advanced"
+  }
+ ]
+}

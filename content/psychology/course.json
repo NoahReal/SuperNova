@@ -1,0 +1,47 @@
+{
+ "id": "psychology",
+ "title": "Psychology & Cognitive Science",
+ "group": "Humanities",
+ "order": 3205,
+ "accent": "#5b4a7a",
+ "promise": "How the brain and mind work: neurons, perception, memory and learning, the shortcuts and biases of thinking, motivation, emotion and development, the power of social situations, personality and mental health, with the famous experiments and their flaws.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "foundations",
+   "title": "Brain and method",
+   "question": "How do psychologists study the mind, and what is the brain doing?",
+   "level": "basic"
+  },
+  {
+   "id": "mind",
+   "title": "Perception, memory and learning",
+   "question": "How do we take in the world, remember it and learn?",
+   "level": "basic"
+  },
+  {
+   "id": "thinking",
+   "title": "Thinking and intelligence",
+   "question": "How do we reason, and where does it go wrong?",
+   "level": "moderate"
+  },
+  {
+   "id": "feeling",
+   "title": "Motivation, emotion and development",
+   "question": "What drives us, what are emotions, and how do we grow?",
+   "level": "moderate"
+  },
+  {
+   "id": "social",
+   "title": "The social mind",
+   "question": "How do other people and situations shape what we do?",
+   "level": "advanced"
+  },
+  {
+   "id": "health",
+   "title": "Personality and mental health",
+   "question": "What makes people different, and what helps when the mind struggles?",
+   "level": "advanced"
+  }
+ ]
+}

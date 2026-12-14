@@ -1,0 +1,47 @@
+{
+ "id": "astronomy",
+ "title": "Astronomy, Astrophysics & Cosmology",
+ "group": "Science",
+ "order": 6189,
+ "accent": "#2a6b73",
+ "promise": "From the night sky to the edge of the observable universe: how the sky moves, the planets of our solar system, how stars are born and die, galaxies and black holes, the Big Bang and dark energy, and the search for life and the return to the Moon.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "sky",
+   "title": "The night sky",
+   "question": "Why does the sky change through the night and the year?",
+   "level": "basic"
+  },
+  {
+   "id": "solar",
+   "title": "Our solar system",
+   "question": "What is out there among the planets?",
+   "level": "basic"
+  },
+  {
+   "id": "stars",
+   "title": "Stars",
+   "question": "How do stars shine, and what happens when they die?",
+   "level": "moderate"
+  },
+  {
+   "id": "galaxies",
+   "title": "Galaxies and black holes",
+   "question": "How is the universe organised on the largest scales?",
+   "level": "moderate"
+  },
+  {
+   "id": "cosmos",
+   "title": "Cosmology",
+   "question": "How did the universe begin, and how will it end?",
+   "level": "advanced"
+  },
+  {
+   "id": "exploring",
+   "title": "Exploring and searching for life",
+   "question": "How do we explore space, and are we alone?",
+   "level": "advanced"
+  }
+ ]
+}
