@@ -2,7 +2,7 @@
 id: trucking-1
 title: Hours of service, Last mile cost and Empty miles
 unit: trucking
-visuals: cmap:Hours of service ; Last mile cost ; Empty miles ; Driver shortage ; Diesel and fuel surcharge | links
+visuals: photo:Hours of service | links
 ---
 
 ## Why it matters

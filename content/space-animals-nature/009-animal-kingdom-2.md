@@ -2,7 +2,7 @@
 id: animal-kingdom-2
 title: Insects, Arachnids and Crustaceans
 unit: animal-kingdom
-visuals: cmap:Insects ; Arachnids ; Crustaceans ; Molluscs ; Cnidarians | links
+visuals: photo:Insect | links
 builds_on: animal-kingdom-1
 ---
 

@@ -2,7 +2,7 @@
 id: core-ideas-ii-1
 title: Population vs sample, Parameter vs statistic and Mean vs median
 unit: core-ideas-ii
-visuals: cmap:Population vs sample ; Parameter vs statistic ; Mean vs median ; Standard deviation ; Variance ; Z-score ; Empirical rule ; Correlation | links
+visuals: photo:68–95–99.7 rule | links
 photo_from: pre-course-statistics-probabilit/core-ideas-ii-1
 ---
 

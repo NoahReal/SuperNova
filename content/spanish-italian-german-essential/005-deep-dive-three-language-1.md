@@ -2,7 +2,7 @@
 id: deep-dive-three-language-1
 title: Spanish verb endings, Spanish ¿ and ¡ and Spanish rolled r
 unit: deep-dive-three-language
-visuals: cmap:Spanish verb endings ; Spanish ¿ and ¡ ; Spanish rolled r ; Tener expressions ; Gustar ; Spanish dialects ; Italian pronunciation ; Italian pasta names | map:Spain | links
+visuals: photo:Spanish dialects and varieties | map:Spain | links
 ---
 
 ## Why it matters

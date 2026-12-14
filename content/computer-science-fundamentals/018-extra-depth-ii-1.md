@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Cloud model, Elasticity and Region
 unit: extra-depth-ii
-visuals: cmap:Cloud model ; Elasticity ; Region ; Availability zone ; Container ; Kubernetes ; Serverless ; CDN | links
+visuals: photo:Region | links
 photo_from: software-cloud-cybersecurity/extra-depth-ii-1
 ---
 

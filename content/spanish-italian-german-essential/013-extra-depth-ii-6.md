@@ -2,7 +2,7 @@
 id: extra-depth-ii-6
 title: Numbers Spanish, Numbers Italian and Numbers German
 unit: extra-depth-ii
-visuals: cmap:Numbers Spanish ; Numbers Italian ; Numbers German ; Reflexive ; Romance ; Germanic | links
+visuals: photo:Romance | links
 builds_on: extra-depth-ii-5
 ---
 

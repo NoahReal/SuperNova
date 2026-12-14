@@ -2,7 +2,7 @@
 id: space-exploration-3
 title: Chris Hadfield, SpaceX reusable rockets and James Webb Space Telescope
 unit: space-exploration
-visuals: cmap:Chris Hadfield ; SpaceX reusable rockets ; James Webb Space Telescope ; Chandrayaan-3 ; Artemis II ; Starship | map:Canada | links
+visuals: photo:James Webb Space Telescope | map:Canada | links
 builds_on: space-exploration-2
 ---
 

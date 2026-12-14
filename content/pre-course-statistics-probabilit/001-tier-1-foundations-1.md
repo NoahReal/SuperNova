@@ -2,7 +2,7 @@
 id: tier-1-foundations-1
 title: Mean median mode, Standard deviation and Population vs sample
 unit: tier-1-foundations
-visuals: cmap:Mean median mode ; Standard deviation ; Population vs sample ; Probability basics ; Independence | links
+visuals: photo:Standard deviation | links
 ---
 
 ## Why it matters

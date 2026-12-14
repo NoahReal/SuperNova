@@ -2,7 +2,7 @@
 id: core-ideas-iii-3
 title: Two-sample test, Paired data and Chi-square
 unit: core-ideas-iii
-visuals: cmap:Two-sample test ; Paired data ; Chi-square ; ANOVA ; Regression output ; Residuals ; Least squares ; Multiple regression | links
+visuals: photo:Least squares | links
 builds_on: core-ideas-iii-2
 ---
 

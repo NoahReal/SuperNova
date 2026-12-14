@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: VPN, Zero trust and Patching
 unit: extra-depth-ii
-visuals: cmap:VPN ; Zero trust ; Patching ; Backups ; Social engineering ; Incident response | links
+visuals: photo:Virtual private network | links
 builds_on: extra-depth-ii-4
 photo_from: software-cloud-cybersecurity/extra-depth-ii-5
 ---

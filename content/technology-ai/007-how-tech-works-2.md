@@ -2,7 +2,7 @@
 id: how-tech-works-2
 title: Algorithm, Internet and World Wide Web
 unit: how-tech-works
-visuals: cmap:Algorithm ; Internet ; World Wide Web ; IP address ; DNS ; HTTP/HTTPS ; Router and modem ; Wi-Fi | links
+visuals: photo:World Wide Web | links
 builds_on: how-tech-works-1
 ---
 

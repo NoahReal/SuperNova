@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Permian, Triassic and Jurassic
 unit: extra-depth-ii
-visuals: cmap:Permian ; Triassic ; Jurassic ; Cretaceous ; Chicxulub ; Cenozoic ; Quaternary | map:Mexico | links
+visuals: photo:Permian | map:Mexico | links
 builds_on: extra-depth-ii-2
 ---
 

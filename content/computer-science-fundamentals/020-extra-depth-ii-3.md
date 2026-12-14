@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Symmetric, Asymmetric and Hashing
 unit: extra-depth-ii
-visuals: cmap:Symmetric ; Asymmetric ; Hashing ; TLS ; Certificate ; MFA ; Password manager ; Phishing | links
+visuals: photo:Symmetry | links
 builds_on: extra-depth-ii-2
 photo_from: software-cloud-cybersecurity/extra-depth-ii-3
 ---

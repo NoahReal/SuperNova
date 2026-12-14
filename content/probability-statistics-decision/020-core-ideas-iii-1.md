@@ -2,7 +2,7 @@
 id: core-ideas-iii-1
 title: Data types, Histogram and Boxplot
 unit: core-ideas-iii
-visuals: cmap:Data types ; Histogram ; Boxplot ; Skewness ; Outlier ; IQR ; Percentile ; Normal curve | links
+visuals: photo:Data type | links
 photo_from: pre-course-statistics-probabilit/core-ideas-iii-1
 ---
 

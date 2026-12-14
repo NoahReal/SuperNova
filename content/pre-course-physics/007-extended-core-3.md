@@ -2,7 +2,7 @@
 id: extended-core-3
 title: Equilibrium, Work-energy and Potential energy
 unit: extended-core
-visuals: cmap:Equilibrium ; Work-energy ; Potential energy ; Efficiency ; Impulse ; Collisions ; Temperature ; Heat | links
+visuals: photo:Potential energy | links
 builds_on: extended-core-2
 ---
 

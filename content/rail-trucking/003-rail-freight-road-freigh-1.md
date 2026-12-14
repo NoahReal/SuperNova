@@ -2,7 +2,7 @@
 id: rail-freight-road-freigh-1
 title: Railroad operating ratio, Intermodal and Class I railroads
 unit: rail-freight-road-freigh
-visuals: cmap:Railroad operating ratio ; Intermodal ; Class I railroads ; Double stacking ; Truckload vs LTL ; Trucker hours of service | links
+visuals: photo:Railroad classes | links
 ---
 
 ## Why it matters

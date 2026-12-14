@@ -2,7 +2,7 @@
 id: biases-persuasion-1
 title: Anchoring, Loss aversion and Confirmation bias
 unit: biases-persuasion
-visuals: cmap:Anchoring ; Loss aversion ; Confirmation bias ; Sunk cost fallacy ; Reciprocity and labeling ; BATNA | links
+visuals: photo:Loss aversion | links
 ---
 
 ## Why it matters

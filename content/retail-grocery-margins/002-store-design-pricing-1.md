@@ -2,7 +2,7 @@
 id: store-design-pricing-1
 title: Store layout, Psychological pricing and Anchoring and decoys
 unit: store-design-pricing
-visuals: cmap:Store layout ; Psychological pricing ; Anchoring and decoys ; Dynamic pricing ; Inventory turnover | links
+visuals: photo:Psychological pricing | links
 ---
 
 ## Why it matters

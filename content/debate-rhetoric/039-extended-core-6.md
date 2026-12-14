@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Rule of three, Storytelling and Business writing
 unit: extended-core
-visuals: cmap:Rule of three ; Storytelling ; Business writing ; Email ; Memo ; Executive summary ; Report structure ; Presentation | links
+visuals: photo:Storytelling | links
 builds_on: extended-core-5
 photo_from: pre-course-writing-rhetoric/extended-core-6
 ---

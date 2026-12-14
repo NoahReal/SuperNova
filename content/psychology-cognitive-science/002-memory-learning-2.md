@@ -2,7 +2,7 @@
 id: memory-learning-2
 title: Interference, Procedural memory and Sleep and memory
 unit: memory-learning
-visuals: cmap:Interference ; Procedural memory ; Sleep and memory ; Working memory ; Encoding, storage, retrieval ; Forgetting curve ; Spacing effect | links
+visuals: photo:Memory | links
 builds_on: memory-learning-1
 ---
 

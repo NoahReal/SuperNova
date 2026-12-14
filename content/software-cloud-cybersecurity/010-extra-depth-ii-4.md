@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Ransomware, Zero day and SQL injection
 unit: extra-depth-ii
-visuals: cmap:Ransomware ; Zero day ; SQL injection ; XSS ; CIA triad ; Least privilege ; Defense in depth ; Firewall | links
+visuals: photo:Ransomware | links
 builds_on: extra-depth-ii-3
 ---
 

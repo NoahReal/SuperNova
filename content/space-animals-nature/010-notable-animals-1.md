@@ -2,7 +2,7 @@
 id: notable-animals-1
 title: Blue whale, African elephant and Cheetah
 unit: notable-animals
-visuals: cmap:Blue whale ; African elephant ; Cheetah ; Giraffe ; Polar bear ; Beaver ; Moose ; Caribou | map:Canada | links
+visuals: photo:Blue whale | map:Canada | links
 ---
 
 ## Why it matters

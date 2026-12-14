@@ -2,7 +2,7 @@
 id: extra-practice-1
 title: Speed and velocity, Newton's second law and Newton's third law
 unit: extra-practice
-visuals: cmap:Speed and velocity ; Newton's second law ; Newton's third law ; Energy conservation ; Momentum | links
+visuals: photo:Velocity | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: cosmos-1
 title: Light-year, Galaxy and Andromeda
 unit: cosmos
-visuals: cmap:Light-year ; Galaxy ; Andromeda ; Observable universe ; Star life cycle ; Supernova ; Neutron star ; Black hole | links
+visuals: photo:Observable universe | links
 ---
 
 ## Why it matters

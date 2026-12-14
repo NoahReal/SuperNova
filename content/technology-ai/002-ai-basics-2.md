@@ -2,7 +2,7 @@
 id: ai-basics-2
 title: Supervised learning, Unsupervised learning and Reinforcement learning
 unit: ai-basics
-visuals: cmap:Supervised learning ; Unsupervised learning ; Reinforcement learning ; Training vs inference ; Large language model (LLM) ; Token ; Transformer ; Attention | links
+visuals: photo:Supervised learning | links
 builds_on: ai-basics-1
 ---
 

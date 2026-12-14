@@ -2,7 +2,7 @@
 id: core-ideas-iii-2
 title: Standard normal, Probability rules and Binomial
 unit: core-ideas-iii
-visuals: cmap:Standard normal ; Probability rules ; Binomial ; Expected value ; Sampling methods ; Confidence level ; t distribution ; One-sample test | links
+visuals: photo:Normal distribution | links
 builds_on: core-ideas-iii-1
 ---
 

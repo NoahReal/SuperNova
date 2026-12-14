@@ -2,7 +2,7 @@
 id: stores-supply-margins-1
 title: Grocery margins, Everyday low price and Loss leader
 unit: stores-supply-margins
-visuals: cmap:Grocery margins ; Everyday low price ; Loss leader ; Cold chain ; Sales per square foot ; Amazon marketplace ; Dollar stores ; Loyalty programs | links
+visuals: photo:Everyday low price | links
 ---
 
 ## Why it matters

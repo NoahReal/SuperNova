@@ -2,7 +2,7 @@
 id: extended-core-2
 title: Correlation, Sampling and Replication
 unit: extended-core
-visuals: cmap:Correlation ; Sampling ; Replication ; Ethics in research ; Neuron ; Synapse ; Neurotransmitter ; Brain regions | links
+visuals: photo:Synapse | links
 builds_on: extended-core-1
 ---
 

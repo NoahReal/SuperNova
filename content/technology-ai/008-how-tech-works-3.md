@@ -2,7 +2,7 @@
 id: how-tech-works-3
 title: Bluetooth, Fibre optics and Cellular networks (4G/5G)
 unit: how-tech-works
-visuals: cmap:Bluetooth ; Fibre optics ; Cellular networks (4G/5G) ; GPS ; Cloud computing ; Data centre ; Database ; API | links
+visuals: photo:Optical fiber | links
 builds_on: how-tech-works-2
 ---
 

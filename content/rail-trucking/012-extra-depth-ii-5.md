@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Highway, Border and Port rail
 unit: extra-depth-ii
-visuals: cmap:Highway ; Border ; Port rail ; Double stack ; Intermodal share ; Positive train control ; Demurrage | map:Canada | links
+visuals: photo:Highway | map:Canada | links
 builds_on: extra-depth-ii-4
 ---
 

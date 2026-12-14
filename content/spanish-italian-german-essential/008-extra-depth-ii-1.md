@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Hola, Gracias and Por favor
 unit: extra-depth-ii
-visuals: cmap:Hola ; Gracias ; Por favor ; Adios ; Buenos dias ; Donde esta ; Cuanto cuesta ; Agua | links
+visuals: photo:Gracias | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: estimation-expected-valu-1
 title: Expected value, Fermi estimation and Law of large numbers
 unit: estimation-expected-valu
-visuals: cmap:Expected value ; Fermi estimation ; Law of large numbers ; Kelly criterion ; Birthday paradox ; Mean, median, mode | links
+visuals: photo:Kelly criterion | links
 ---
 
 ## Why it matters

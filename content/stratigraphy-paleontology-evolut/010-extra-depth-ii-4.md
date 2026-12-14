@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Plate tectonics, Pangaea and Tiktaalik
 unit: extra-depth-ii
-visuals: cmap:Plate tectonics ; Pangaea ; Tiktaalik ; Archaeopteryx ; Mammal origin ; Primates ; Lucy | links
+visuals: photo:Pangaea | links
 builds_on: extra-depth-ii-3
 ---
 

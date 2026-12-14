@@ -2,7 +2,7 @@
 id: deep-dive-retail-economi-1
 title: Gross margin vs net margin, Markup vs margin and Cost of goods sold
 unit: deep-dive-retail-economi
-visuals: cmap:Gross margin vs net margin ; Markup vs margin ; Cost of goods sold ; Inventory shrink causes ; Planogram ; Category management ; Halo effect of loss leaders ; Basket size | links
+visuals: photo:Planogram | links
 ---
 
 ## Why it matters

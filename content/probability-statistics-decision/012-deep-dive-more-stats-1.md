@@ -2,7 +2,7 @@
 id: deep-dive-more-stats-1
 title: Sampling bias, Bayes in practice and Outliers
 unit: deep-dive-more-stats
-visuals: cmap:Sampling bias ; Bayes in practice ; Outliers ; Variance ; Sample size ; Hypothesis testing ; Multiple comparisons ; Effect size | links
+visuals: photo:Outlier | links
 ---
 
 ## Why it matters

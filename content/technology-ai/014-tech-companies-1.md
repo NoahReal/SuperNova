@@ -2,7 +2,7 @@
 id: tech-companies-1
 title: Apple, Microsoft and Alphabet (Google)
 unit: tech-companies
-visuals: cmap:Apple ; Microsoft ; Alphabet (Google) ; Amazon ; Meta (Facebook) ; Nvidia ; Tesla ; SpaceX | links
+visuals: photo:Apple | links
 ---
 
 ## Why it matters

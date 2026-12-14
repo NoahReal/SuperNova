@@ -2,7 +2,7 @@
 id: railways-1
 title: Rail efficiency, Track gauge and Intermodal rail
 unit: railways
-visuals: cmap:Rail efficiency ; Track gauge ; Intermodal rail ; Double-stack trains ; Precision scheduled railroading | map:Russia ; Spain | links
+visuals: photo:Track gauge | map:Russia ; Spain | links
 ---
 
 ## Why it matters

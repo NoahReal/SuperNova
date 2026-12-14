@@ -2,7 +2,7 @@
 id: tech-terms-2
 title: Version control / Git, Bug / debugging and SaaS
 unit: tech-terms
-visuals: cmap:Version control / Git ; Bug / debugging ; SaaS ; IoT ; VR / AR ; Edge computing ; Big data | links
+visuals: photo:Edge computing | links
 builds_on: tech-terms-1
 ---
 

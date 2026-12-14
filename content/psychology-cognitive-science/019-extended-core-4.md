@@ -2,7 +2,7 @@
 id: extended-core-4
 title: Observational learning, Memory stages and Working memory
 unit: extended-core
-visuals: cmap:Observational learning ; Memory stages ; Working memory ; Encoding ; Retrieval ; Spacing effect ; Forgetting curve ; Misinformation effect | links
+visuals: photo:Observational learning | links
 builds_on: extended-core-3
 photo_from: pre-course-psychology/extended-core-4
 ---

@@ -2,7 +2,7 @@
 id: tier-1-foundations-1
 title: Thesis, Audience and Purpose
 unit: tier-1-foundations
-visuals: cmap:Thesis ; Audience ; Purpose ; Paragraph structure ; Clarity ; Revision ; Plagiarism | links
+visuals: photo:Thesis | links
 photo_from: pre-course-writing-rhetoric/tier-1-foundations-1
 ---
 

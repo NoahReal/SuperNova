@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Coping, Development and Attachment
 unit: extended-core
-visuals: cmap:Coping ; Development ; Attachment ; Adolescence ; Personality ; Nature and nurture ; Social influence ; Obedience | links
+visuals: photo:Adolescence | links
 builds_on: extended-core-5
 photo_from: pre-course-psychology/extended-core-6
 ---

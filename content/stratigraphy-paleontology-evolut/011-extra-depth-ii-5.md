@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Homo erectus, Neanderthals and Homo sapiens
 unit: extra-depth-ii
-visuals: cmap:Homo erectus ; Neanderthals ; Homo sapiens ; Natural selection ; Speciation ; Fossilization ; Mass extinctions | links
+visuals: photo:Homo erectus | links
 builds_on: extra-depth-ii-4
 ---
 

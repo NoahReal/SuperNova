@@ -2,7 +2,7 @@
 id: cosmos-life-1
 title: Big Bang (deep dive), Black holes and Life cycle of stars
 unit: cosmos-life
-visuals: cmap:Big Bang (deep dive) ; Black holes ; Life cycle of stars ; Exoplanets (deep dive) ; Goldilocks zone ; Moon formation ; Mars exploration ; Tides | links
+visuals: photo:Black hole | links
 ---
 
 ## Why it matters

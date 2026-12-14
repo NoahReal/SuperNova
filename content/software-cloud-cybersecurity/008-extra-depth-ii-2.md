@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: API, REST and Microservices
 unit: extra-depth-ii
-visuals: cmap:API ; REST ; Microservices ; CI/CD ; Version control ; Agile ; DevOps ; Encryption | links
+visuals: photo:DevOps | links
 builds_on: extra-depth-ii-1
 ---
 

@@ -2,7 +2,7 @@
 id: sampling-correlation-cau-1
 title: Correlation vs causation, Selection bias and Survivorship bias
 unit: sampling-correlation-cau
-visuals: cmap:Correlation vs causation ; Selection bias ; Survivorship bias ; Randomised controlled trials ; P-values ; Simpson's paradox ; Population and sample ; Random sampling | links
+visuals: photo:Simpson's paradox | links
 ---
 
 ## Why it matters

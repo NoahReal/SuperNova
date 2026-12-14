@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Thesis, Audience and Purpose
 unit: extended-core
-visuals: cmap:Thesis ; Audience ; Purpose ; Ethos ; Pathos ; Logos ; Claim and evidence ; Topic sentence | links
+visuals: photo:Audience | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: solar-system-1
 title: Sun, Mercury and Venus
 unit: solar-system
-visuals: cmap:Sun ; Mercury ; Venus ; Earth ; Moon ; Mars ; Asteroid belt | links
+visuals: photo:Venus | links
 ---
 
 ## Why it matters

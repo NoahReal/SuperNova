@@ -2,7 +2,7 @@
 id: extended-corex-4
 title: Specific heat, Phase change and Thermodynamics
 unit: extended-corex
-visuals: cmap:Specific heat ; Phase change ; Thermodynamics ; Entropy ; Pressure ; Buoyancy ; Fluids ; Electric charge | links
+visuals: photo:Pressure | links
 builds_on: extended-corex-3
 photo_from: pre-course-physics/extended-core-4
 ---

@@ -2,7 +2,7 @@
 id: extended-corex-2
 title: Mass and weight, Friction and Normal force
 unit: extended-corex
-visuals: cmap:Mass and weight ; Friction ; Normal force ; Tension ; Net force ; Circular motion ; Gravitation ; Torque | links
+visuals: photo:Mass | links
 builds_on: extended-corex-1
 photo_from: pre-course-physics/extended-core-2
 ---

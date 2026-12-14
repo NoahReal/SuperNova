@@ -2,7 +2,7 @@
 id: extended-corex-7
 title: Photon, Atom and Radioactivity
 unit: extended-corex
-visuals: cmap:Photon ; Atom ; Radioactivity ; Relativity | links
+visuals: photo:Radioactive decay | links
 builds_on: extended-corex-6
 photo_from: pre-course-physics/extended-core-7
 ---

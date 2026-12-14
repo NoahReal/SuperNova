@@ -2,7 +2,7 @@
 id: space-exploration-1
 title: Sputnik 1, Laika and Yuri Gagarin (Vostok 1)
 unit: space-exploration
-visuals: cmap:Sputnik 1 ; Laika ; Yuri Gagarin (Vostok 1) ; Alouette 1 ; Valentina Tereshkova ; Apollo 11 ; Apollo 13 | map:Canada | links
+visuals: photo:Sputnik 1 | map:Canada | links
 ---
 
 ## Why it matters

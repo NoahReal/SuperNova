@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Coulomb, Electric field and Current
 unit: extended-core
-visuals: cmap:Coulomb ; Electric field ; Current ; Voltage ; Resistance ; Power ; Series circuit ; Parallel circuit | links
+visuals: photo:Coulomb | links
 builds_on: extended-core-4
 ---
 

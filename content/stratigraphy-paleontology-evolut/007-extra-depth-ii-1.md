@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Superposition, Original horizontality and Cross-cutting
 unit: extra-depth-ii
-visuals: cmap:Superposition ; Original horizontality ; Cross-cutting ; Unconformity ; Index fossil ; Radiometric ; Carbon dating | links
+visuals: photo:Linear combination | links
 ---
 
 ## Why it matters

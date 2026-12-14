@@ -2,7 +2,7 @@
 id: tier-3-pre-exam-readinesx-1
 title: Free-body diagrams, Units and dimensions and Projectile motion
 unit: tier-3-pre-exam-readinesx
-visuals: cmap:Free-body diagrams ; Units and dimensions ; Projectile motion ; Centripetal force | links
+visuals: photo:Dimension | links
 photo_from: pre-course-physics/tier-3-pre-exam-readines-1
 ---
 

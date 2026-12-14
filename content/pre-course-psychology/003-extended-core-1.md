@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Psychology, Scientific method and Hypothesis
 unit: extended-core
-visuals: cmap:Psychology ; Scientific method ; Hypothesis ; Independent variable ; Dependent variable ; Control group ; Placebo ; Double blind | links
+visuals: photo:Hypothesis | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: grocery-economics-1
 title: Thin margins, fast turns, Negative working capital and Slotting fees
 unit: grocery-economics
-visuals: cmap:Thin margins, fast turns ; Negative working capital ; Slotting fees ; Private label ; Loss leaders ; Shrink | links
+visuals: photo:Private label | links
 ---
 
 ## Why it matters

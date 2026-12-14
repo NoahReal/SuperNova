@@ -2,7 +2,7 @@
 id: extended-core-7
 title: Public speaking, Active listening and Feedback
 unit: extended-core
-visuals: cmap:Public speaking ; Active listening ; Feedback ; Plain language ; Bias in language ; Fact vs opinion ; Logical fallacies ; Source evaluation | links
+visuals: photo:Public speaking | links
 builds_on: extended-core-6
 ---
 

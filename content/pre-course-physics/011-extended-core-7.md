@@ -2,7 +2,7 @@
 id: extended-core-7
 title: Photon, Atom and Radioactivity
 unit: extended-core
-visuals: cmap:Photon ; Atom ; Radioactivity ; Relativity | links
+visuals: photo:Radioactive decay | links
 builds_on: extended-core-6
 ---
 

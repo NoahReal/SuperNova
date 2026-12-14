@@ -2,7 +2,7 @@
 id: core-ideas-ii-2
 title: Correlation vs causation, Regression slope and Extrapolation
 unit: core-ideas-ii
-visuals: cmap:Correlation vs causation ; Regression slope ; Extrapolation ; Sampling bias ; Random sampling ; Random assignment ; Sampling distribution ; Central limit theorem | links
+visuals: photo:Linear regression | links
 builds_on: core-ideas-ii-1
 ---
 

@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Quotation, Evidence quality and Counterargument
 unit: extended-core
-visuals: cmap:Quotation ; Evidence quality ; Counterargument ; Rebuttal ; Rhetorical situation ; Metaphor ; Analogy ; Repetition | links
+visuals: photo:Analogy | links
 builds_on: extended-core-4
 photo_from: pre-course-writing-rhetoric/extended-core-5
 ---

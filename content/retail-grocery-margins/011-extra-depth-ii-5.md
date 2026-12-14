@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Rent, Labour and Self checkout
 unit: extra-depth-ii
-visuals: cmap:Rent ; Labour ; Self checkout ; Food waste ; Inflation ; Retail apocalypse ; Omnichannel | links
+visuals: photo:Self-checkout | links
 builds_on: extra-depth-ii-4
 ---
 

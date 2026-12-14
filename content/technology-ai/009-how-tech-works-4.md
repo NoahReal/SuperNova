@@ -2,7 +2,7 @@
 id: how-tech-works-4
 title: Encryption, Password hashing and Two-factor authentication
 unit: how-tech-works
-visuals: cmap:Encryption ; Password hashing ; Two-factor authentication ; Malware, phishing and ransomware ; Blockchain ; Bitcoin ; Touchscreen ; Lithium-ion battery | links
+visuals: photo:Key derivation function | links
 builds_on: how-tech-works-3
 ---
 

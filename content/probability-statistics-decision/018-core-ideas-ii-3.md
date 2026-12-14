@@ -2,7 +2,7 @@
 id: core-ideas-ii-3
 title: Standard error, Confidence interval and Margin of error
 unit: core-ideas-ii
-visuals: cmap:Standard error ; Confidence interval ; Margin of error ; Hypothesis test ; P-value ; Significance level ; Type I and II errors ; Statistical power | links
+visuals: photo:Margin of error | links
 builds_on: core-ideas-ii-2
 photo_from: pre-course-statistics-probabilit/core-ideas-ii-3
 ---

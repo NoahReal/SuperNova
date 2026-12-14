@@ -2,7 +2,7 @@
 id: build-run-defend-3
 title: SQL injection, XSS and Hashing passwords
 unit: build-run-defend
-visuals: cmap:SQL injection ; XSS ; Hashing passwords ; Least privilege ; Zero trust ; Ransomware ; DDoS | links
+visuals: photo:SQL injection | links
 builds_on: build-run-defend-2
 photo_from: software-cloud-cybersecurity/build-run-defend-3
 ---

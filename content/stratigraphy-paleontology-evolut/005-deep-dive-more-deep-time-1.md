@@ -2,7 +2,7 @@
 id: deep-dive-more-deep-time-1
 title: Law of superposition, End-Permian extinction and K-Pg extinction
 unit: deep-dive-more-deep-time
-visuals: cmap:Law of superposition ; End-Permian extinction ; K-Pg extinction ; Archaeopteryx ; Hominin evolution ; Plate tectonics ; Mass extinctions ; Trace fossils | map:Ethiopia | links
+visuals: photo:Permian–Triassic extinction event | map:Ethiopia | links
 ---
 
 ## Why it matters

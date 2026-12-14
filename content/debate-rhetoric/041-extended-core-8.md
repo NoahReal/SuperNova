@@ -2,7 +2,7 @@
 id: extended-core-8
 title: Revision strategy, Voice and Show vs tell
 unit: extended-core
-visuals: cmap:Revision strategy ; Voice ; Show vs tell ; Hook ; Signposting ; Editing | links
+visuals: photo:Hook | links
 builds_on: extended-core-7
 photo_from: pre-course-writing-rhetoric/extended-core-8
 ---

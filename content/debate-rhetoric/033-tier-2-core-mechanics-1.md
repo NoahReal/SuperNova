@@ -2,7 +2,7 @@
 id: tier-2-core-mechanics-1
 title: Ethos pathos logos, Counterargument and Evidence
 unit: tier-2-core-mechanics
-visuals: cmap:Ethos pathos logos ; Counterargument ; Evidence ; Transitions ; Active voice ; Tone ; Structure | links
+visuals: photo:Counterargument | links
 photo_from: pre-course-writing-rhetoric/tier-2-core-mechanics-1
 ---
 

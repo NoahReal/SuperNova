@@ -2,7 +2,7 @@
 id: deep-dive-three-language-3
 title: German compound words, German politeness and Cognates
 unit: deep-dive-three-language
-visuals: cmap:German compound words ; German politeness ; Cognates ; False friends Spanish ; Accent marks ; Learning order | links
+visuals: photo:Cognate | links
 builds_on: deep-dive-three-language-2
 ---
 

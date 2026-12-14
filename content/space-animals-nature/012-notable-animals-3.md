@@ -2,7 +2,7 @@
 id: notable-animals-3
 title: Emperor penguin, Komodo dragon and Saltwater crocodile
 unit: notable-animals
-visuals: cmap:Emperor penguin ; Komodo dragon ; Saltwater crocodile ; Great white shark ; Atlantic cod ; Atlantic salmon ; Honeybee ; Monarch butterfly | map:Mexico | links
+visuals: photo:Emperor penguin | map:Mexico | links
 builds_on: notable-animals-2
 ---
 

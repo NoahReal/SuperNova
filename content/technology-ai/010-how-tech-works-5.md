@@ -2,7 +2,7 @@
 id: how-tech-works-5
 title: Digital camera sensor, Microwave oven and Electric car
 unit: how-tech-works
-visuals: cmap:Digital camera sensor ; Microwave oven ; Electric car ; 3D printing ; Semiconductor fab ; Moore's law ; Quantum computer | links
+visuals: photo:Microwave oven | links
 builds_on: how-tech-works-4
 ---
 

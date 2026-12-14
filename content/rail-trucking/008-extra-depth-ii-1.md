@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Intermodal, Container and TEU
 unit: extra-depth-ii
-visuals: cmap:Intermodal ; Container ; TEU ; Rail efficiency ; Class I ; CN ; CPKC ; Short line | map:Mexico ; Canada | links
+visuals: photo:Canadian Pacific Kansas City | map:Mexico ; Canada | links
 ---
 
 ## Why it matters

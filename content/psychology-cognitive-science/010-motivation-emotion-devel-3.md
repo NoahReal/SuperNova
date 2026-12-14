@@ -2,7 +2,7 @@
 id: motivation-emotion-devel-3
 title: Hedonic adaptation, Attachment theory and Piaget stages
 unit: motivation-emotion-devel
-visuals: cmap:Hedonic adaptation ; Attachment theory ; Piaget stages ; Zone of proximal development ; Emotion regulation | links
+visuals: photo:Hedonic treadmill | links
 builds_on: motivation-emotion-devel-2
 ---
 

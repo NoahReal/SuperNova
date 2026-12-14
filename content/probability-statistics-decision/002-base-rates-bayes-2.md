@@ -2,7 +2,7 @@
 id: base-rates-bayes-2
 title: Independent events, Conditional probability and Bayes theorem
 unit: base-rates-bayes
-visuals: cmap:Independent events ; Conditional probability ; Bayes theorem ; Base rate neglect ; False positives ; Sensitivity vs specificity | links
+visuals: photo:False positives and false negatives | links
 builds_on: base-rates-bayes-1
 ---
 

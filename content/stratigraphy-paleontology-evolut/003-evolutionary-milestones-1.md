@@ -2,7 +2,7 @@
 id: evolutionary-milestones-1
 title: First life, Great Oxidation Event and Endosymbiosis
 unit: evolutionary-milestones
-visuals: cmap:First life ; Great Oxidation Event ; Endosymbiosis ; Cambrian explosion ; Tiktaalik ; Land plants | links
+visuals: photo:Great Oxidation Event | links
 ---
 
 ## Why it matters

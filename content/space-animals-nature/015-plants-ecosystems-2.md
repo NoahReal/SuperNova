@@ -2,7 +2,7 @@
 id: plants-ecosystems-2
 title: Boreal forest (taiga), Tundra and Grassland / prairie
 unit: plants-ecosystems
-visuals: cmap:Boreal forest (taiga) ; Tundra ; Grassland / prairie ; Desert ; Temperate forest ; Wetlands | map:Canada | links
+visuals: photo:Taiga | map:Canada | links
 builds_on: plants-ecosystems-1
 ---
 

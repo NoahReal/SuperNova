@@ -2,7 +2,7 @@
 id: animal-kingdom-1
 title: Mammals, Birds and Reptiles
 unit: animal-kingdom
-visuals: cmap:Mammals ; Birds ; Reptiles ; Amphibians ; Fish | links
+visuals: photo:Mammal | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: motivation-emotion-devel-1
 title: Hierarchy of needs, Self-determination theory and Overjustification effect
 unit: motivation-emotion-devel
-visuals: cmap:Hierarchy of needs ; Self-determination theory ; Overjustification effect ; Growth mindset ; Attachment theory ; Piaget stages | links
+visuals: photo:Maslow's hierarchy of needs | links
 ---
 
 ## Why it matters

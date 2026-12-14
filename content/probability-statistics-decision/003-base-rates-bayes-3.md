@@ -2,7 +2,7 @@
 id: base-rates-bayes-3
 title: Law of large numbers, Birthday problem and Bayesian updating
 unit: base-rates-bayes
-visuals: cmap:Law of large numbers ; Birthday problem ; Bayesian updating ; Medical test ; Streak reasoning | links
+visuals: photo:Law of large numbers | links
 builds_on: base-rates-bayes-2
 ---
 

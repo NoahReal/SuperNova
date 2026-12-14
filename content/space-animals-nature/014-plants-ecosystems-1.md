@@ -2,7 +2,7 @@
 id: plants-ecosystems-1
 title: Photosynthesis, Trees and Sugar maple
 unit: plants-ecosystems
-visuals: cmap:Photosynthesis ; Trees ; Sugar maple ; Red oak ; Fungi ; Tropical rainforest | map:Canada | links
+visuals: photo:Tree | map:Canada | links
 ---
 
 ## Why it matters

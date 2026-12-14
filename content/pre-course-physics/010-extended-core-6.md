@@ -2,7 +2,7 @@
 id: extended-core-6
 title: Magnetism, Induction and Waves
 unit: extended-core
-visuals: cmap:Magnetism ; Induction ; Waves ; Frequency ; Light ; Reflection ; Refraction ; Doppler | links
+visuals: photo:Magnetism | links
 builds_on: extended-core-5
 ---
 

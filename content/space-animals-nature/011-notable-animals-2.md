@@ -2,7 +2,7 @@
 id: notable-animals-2
 title: Red fox, Dolphin and Bat
 unit: notable-animals
-visuals: cmap:Red fox ; Dolphin ; Bat ; Platypus ; Peregrine falcon ; Bald eagle ; Common loon ; Arctic tern | links
+visuals: photo:Red fox | links
 builds_on: notable-animals-1
 ---
 

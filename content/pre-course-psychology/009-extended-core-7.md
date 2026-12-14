@@ -2,7 +2,7 @@
 id: extended-core-7
 title: Bystander effect, Attribution and Prejudice
 unit: extended-core
-visuals: cmap:Bystander effect ; Attribution ; Prejudice ; Cognitive dissonance ; Psychological disorders ; Therapy ; Resilience ; Growth mindset | links
+visuals: photo:Prejudice | links
 builds_on: extended-core-6
 ---
 

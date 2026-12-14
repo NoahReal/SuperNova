@@ -2,7 +2,7 @@
 id: ai-basics-1
 title: Artificial intelligence (AI), Machine learning (ML) and Deep learning
 unit: ai-basics
-visuals: cmap:Artificial intelligence (AI) ; Machine learning (ML) ; Deep learning ; Neural network ; Parameters / weights ; Training ; Backpropagation ; Gradient descent | links
+visuals: photo:Training | links
 ---
 
 ## Why it matters

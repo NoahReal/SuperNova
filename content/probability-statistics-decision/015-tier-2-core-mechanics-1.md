@@ -2,7 +2,7 @@
 id: tier-2-core-mechanics-1
 title: Normal distribution, Z-score and Conditional probability
 unit: tier-2-core-mechanics
-visuals: cmap:Normal distribution ; Z-score ; Conditional probability ; Central limit theorem ; Confidence interval ; Correlation | links
+visuals: photo:Standard score | links
 photo_from: pre-course-statistics-probabilit/tier-2-core-mechanics-1
 ---
 

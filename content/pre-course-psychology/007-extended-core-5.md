@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Cognitive bias, Heuristics and Anchoring
 unit: extended-core
-visuals: cmap:Cognitive bias ; Heuristics ; Anchoring ; Intelligence ; Motivation ; Self-determination ; Emotion ; Stress response | links
+visuals: photo:Self-determination | links
 builds_on: extended-core-4
 ---
 

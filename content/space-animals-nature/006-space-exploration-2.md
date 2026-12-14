@@ -2,7 +2,7 @@
 id: space-exploration-2
 title: Voyager 1 and 2, Space Shuttle and Canadarm
 unit: space-exploration
-visuals: cmap:Voyager 1 and 2 ; Space Shuttle ; Canadarm ; Marc Garneau ; Hubble Space Telescope ; International Space Station ; Mars rovers | links
+visuals: photo:Voyager 1 | links
 builds_on: space-exploration-1
 ---
 

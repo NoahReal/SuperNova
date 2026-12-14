@@ -2,7 +2,7 @@
 id: extra-practicex-2
 title: Work, Gravity and mass and Ohm's law
 unit: extra-practicex
-visuals: cmap:Work ; Gravity and mass ; Ohm's law ; Waves ; Heat and temperature | links
+visuals: photo:Ohm's law | links
 builds_on: extra-practicex-1
 photo_from: pre-course-physics/extra-practice-2
 ---

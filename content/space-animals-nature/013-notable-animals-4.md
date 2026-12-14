@@ -2,7 +2,7 @@
 id: notable-animals-4
 title: Tardigrade, Octopus and North Atlantic right whale
 unit: notable-animals
-visuals: cmap:Tardigrade ; Octopus ; North Atlantic right whale ; Dodo ; Passenger pigeon ; Dinosaurs | map:Mauritius | links
+visuals: photo:Tardigrade | map:Mauritius | links
 builds_on: notable-animals-3
 ---
 

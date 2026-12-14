@@ -1,0 +1,53 @@
+{
+ "id": "computer-science",
+ "title": "Computer Science, Software & Security",
+ "promise": "How computers run code, the building blocks of programming, algorithms and data structures, how the internet and the cloud work, how systems are attacked and defended, and what computers can never do.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6208,
+ "timeline": false,
+ "units": [
+  {
+   "id": "machine",
+   "title": "Inside the machine",
+   "question": "What actually happens inside a computer when it runs code?",
+   "level": "basic"
+  },
+  {
+   "id": "programming",
+   "title": "Thinking in programs",
+   "question": "What are the building blocks every programming language shares?",
+   "level": "basic"
+  },
+  {
+   "id": "algorithms",
+   "title": "Algorithms and efficiency",
+   "question": "How do we solve problems step by step, and how do we know if a solution is fast?",
+   "level": "moderate"
+  },
+  {
+   "id": "data",
+   "title": "Data structures and databases",
+   "question": "How should data be organised so programs can use it quickly?",
+   "level": "moderate"
+  },
+  {
+   "id": "networks",
+   "title": "Networks, the web and the cloud",
+   "question": "How does information travel across the internet to your screen?",
+   "level": "moderate"
+  },
+  {
+   "id": "security",
+   "title": "Security",
+   "question": "How are systems attacked, and how are they defended?",
+   "level": "advanced"
+  },
+  {
+   "id": "limits",
+   "title": "Limits and frontiers",
+   "question": "What can computers never do, and what is AI actually doing?",
+   "level": "advanced"
+  }
+ ]
+}

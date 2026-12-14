@@ -2,7 +2,7 @@
 id: deep-dive-three-language-2
 title: Italian greeting, Italian double vowels and Italian passato prossimo
 unit: deep-dive-three-language
-visuals: cmap:Italian greeting ; Italian double vowels ; Italian passato prossimo ; Italian gesture ; German umlauts ; German sharp s ; German sentence bracket ; German noun gender | links
+visuals: photo:ß | links
 builds_on: deep-dive-three-language-1
 ---
 

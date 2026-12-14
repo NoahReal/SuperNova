@@ -2,7 +2,7 @@
 id: how-tech-works-1
 title: Computer, Transistor and CPU
 unit: how-tech-works
-visuals: cmap:Computer ; Transistor ; CPU ; GPU ; RAM ; Storage (SSD/HDD) ; Operating system ; Programming language | links
+visuals: photo:Operating system | links
 ---
 
 ## Why it matters

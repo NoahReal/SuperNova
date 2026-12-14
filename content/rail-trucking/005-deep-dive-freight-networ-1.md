@@ -2,7 +2,7 @@
 id: deep-dive-freight-networ-1
 title: Rail vs truck cost, Unit trains and Rail gauge break
 unit: deep-dive-freight-networ
-visuals: cmap:Rail vs truck cost ; Unit trains ; Rail gauge break ; Rail yards ; Common carrier obligation ; Passenger vs freight conflict ; Trucking deregulation | map:Russia ; China | links
+visuals: photo:Unit train | map:Russia ; China | links
 ---
 
 ## Why it matters

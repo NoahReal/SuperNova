@@ -2,7 +2,7 @@
 id: extended-core-3
 title: Amygdala, Hippocampus and Sensation vs perception
 unit: extended-core
-visuals: cmap:Amygdala ; Hippocampus ; Sensation vs perception ; Attention ; Sleep stages ; Learning ; Operant conditioning ; Reinforcement schedule | links
+visuals: photo:Amygdala | links
 builds_on: extended-core-2
 photo_from: pre-course-psychology/extended-core-3
 ---

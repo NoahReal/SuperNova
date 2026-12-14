@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Precision railroading, Operating ratio and Unit train
 unit: extra-depth-ii
-visuals: cmap:Precision railroading ; Operating ratio ; Unit train ; Rail gauge ; Marshalling yard ; Hours of service ; ELD ; Driver shortage | links
+visuals: photo:Classification yard | links
 builds_on: extra-depth-ii-1
 ---
 

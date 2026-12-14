@@ -2,7 +2,7 @@
 id: build-run-defend-2
 title: Microservices, CI/CD and Containers
 unit: build-run-defend
-visuals: cmap:Microservices ; CI/CD ; Containers ; Git branching ; Code review ; Technical debt ; Phishing | links
+visuals: photo:Container | links
 builds_on: build-run-defend-1
 photo_from: software-cloud-cybersecurity/build-run-defend-2
 ---
