@@ -2,7 +2,7 @@
 id: deep-dive-supply-bases-r-1
 title: Forward operating bases, Logistics tail and Pipelines and fuel
 unit: deep-dive-supply-bases-r
-visuals: cmap:Forward operating bases ; Logistics tail ; Pipelines and fuel ; Rail in war ; Naval blockade ; Convoy system ; Strategic bombing | links
+visuals: photo:Pipeline | links
 ---
 
 ## Why it matters

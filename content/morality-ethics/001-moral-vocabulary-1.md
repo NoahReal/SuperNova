@@ -2,7 +2,7 @@
 id: moral-vocabulary-1
 title: Autonomy, Beneficence and Non-maleficence
 unit: moral-vocabulary
-visuals: cmap:Autonomy ; Beneficence ; Non-maleficence ; Justice (biomedical) ; Virtue ; Vice ; Cardinal virtues | links
+visuals: photo:Justice | links
 ---
 
 ## Why it matters

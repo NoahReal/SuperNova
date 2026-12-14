@@ -2,7 +2,7 @@
 id: extra-depth-iix-2
 title: Diego Garcia, Guam and Okinawa
 unit: extra-depth-iix
-visuals: cmap:Diego Garcia ; Guam ; Okinawa ; Djibouti ; String of pearls ; Airlift ; Sealift ; Aerial refuelling | map:Djibouti ; Japan ; China | links
+visuals: photo:Airlift | map:Djibouti ; Japan ; China | links
 builds_on: extra-depth-iix-1
 photo_from: military-logistics-basing/extra-depth-ii-2
 ---

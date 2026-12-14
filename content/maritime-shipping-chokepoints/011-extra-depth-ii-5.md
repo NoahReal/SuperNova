@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Insurance, Piracy and Emissions
 unit: extra-depth-ii
-visuals: cmap:Insurance ; Piracy ; Emissions ; Green shipping ; Dwell time ; Supply chain | map:Somalia ; Guinea | links
+visuals: photo:Supply chain | map:Somalia ; Guinea | links
 builds_on: extra-depth-ii-4
 ---
 

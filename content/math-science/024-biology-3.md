@@ -2,7 +2,7 @@
 id: biology-3
 title: Viruses, Bacteria and Immune system
 unit: biology
-visuals: cmap:Viruses ; Bacteria ; Immune system ; Homeostasis ; Ecosystem ; Food chain / web ; Biodiversity ; Symbiosis | links
+visuals: photo:Virus | links
 builds_on: biology-2
 ---
 

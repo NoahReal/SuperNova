@@ -2,7 +2,7 @@
 id: verbal-analogies-1
 title: Opposites, Home and Tool and action
 unit: verbal-analogies
-visuals: cmap:Opposites ; Home ; Tool and action ; Part and whole ; Person and place ; Growth ; Covering | links
+visuals: photo:Home | links
 ---
 
 ## Why it matters

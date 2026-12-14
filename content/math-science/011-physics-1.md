@@ -2,7 +2,7 @@
 id: physics-1
 title: Newton's 1st law, Newton's 2nd law and Newton's 3rd law
 unit: physics
-visuals: cmap:Newton's 1st law ; Newton's 2nd law ; Newton's 3rd law ; Universal gravitation ; Energy ; Conservation of energy ; Momentum ; Laws of thermodynamics | links
+visuals: photo:Momentum | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: logistics-1
 title: Tooth-to-tail, Supply lines and Railheads and ports
 unit: logistics
-visuals: cmap:Tooth-to-tail ; Supply lines ; Railheads and ports ; Strategic airlift ; Ammunition consumption | links
+visuals: photo:Port | links
 photo_from: military-logistics-basing/logistics-1
 ---
 

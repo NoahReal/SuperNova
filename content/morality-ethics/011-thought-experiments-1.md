@@ -2,7 +2,7 @@
 id: thought-experiments-1
 title: Trolley problem, Footbridge case and Experience machine
 unit: thought-experiments
-visuals: cmap:Trolley problem ; Footbridge case ; Experience machine ; Veil of ignorance ; Ring of Gyges ; Prisoner's dilemma ; Tragedy of the commons | links
+visuals: photo:Original position | links
 ---
 
 ## Why it matters

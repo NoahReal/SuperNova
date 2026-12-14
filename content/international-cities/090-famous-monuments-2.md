@@ -2,7 +2,7 @@
 id: famous-monuments-2
 title: Liberty Bell, Liberty Bell: what it is and Independence Hall
 unit: famous-monuments
-visuals: cmap:Liberty Bell ; Liberty Bell: what it is ; Independence Hall ; Independence Hall: what it is ; Gateway Arch ; Gateway Arch: what it is ; Diamond Head ; Diamond Head: what it is | map:United States ; Mexico ; Canada | links
+visuals: photo:Liberty Bell | map:United States ; Mexico ; Canada | links
 builds_on: famous-monuments-1
 ---
 

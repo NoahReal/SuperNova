@@ -2,7 +2,7 @@
 id: microeconomics-3
 title: Elasticity and revenue, Determinants of elasticity and Producer surplus
 unit: microeconomics
-visuals: cmap:Elasticity and revenue ; Determinants of elasticity ; Producer surplus ; Price ceiling ; Price floor ; Tax incidence ; Deadweight loss ; Marginal cost and revenue | links
+visuals: photo:Price floor | links
 builds_on: microeconomics-2
 ---
 

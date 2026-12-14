@@ -2,7 +2,7 @@
 id: strategy-concepts-1
 title: Sun Tzu (deep dive), Clausewitz and Combined arms
 unit: strategy-concepts
-visuals: cmap:Sun Tzu (deep dive) ; Clausewitz ; Combined arms ; Blitzkrieg (deep dive) ; Attrition ; Logistics ; Guerrilla warfare (deep dive) | map:Germany | links
+visuals: photo:Combined arms | map:Germany | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: biology-2
 title: CRISPR, Evolution by natural selection and Common ancestry
 unit: biology
-visuals: cmap:CRISPR ; Evolution by natural selection ; Common ancestry ; Photosynthesis ; Cellular respiration ; Mitosis vs meiosis ; Classification ; Three domains | links
+visuals: photo:CRISPR | links
 builds_on: biology-1
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-iix-6
 title: ITLOS, Deep seabed and ISA
 unit: extra-depth-iix
-visuals: cmap:ITLOS ; Deep seabed ; ISA ; Fisheries ; Illegal fishing ; Customary law | map:Jamaica | links
+visuals: photo:Fishery | map:Jamaica | links
 builds_on: extra-depth-iix-5
 photo_from: maritime-international-law/extra-depth-ii-6
 ---

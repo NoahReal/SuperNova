@@ -2,7 +2,7 @@
 id: deep-dive-seas-treaties-3
 title: Hague Convention, Law of armed conflict and Sovereign immunity
 unit: deep-dive-seas-treaties
-visuals: cmap:Hague Convention ; Law of armed conflict ; Sovereign immunity ; Extradition ; Jus cogens ; Maritime terrorism ; Environmental treaties | links
+visuals: photo:Law of war | links
 builds_on: deep-dive-seas-treaties-2
 ---
 

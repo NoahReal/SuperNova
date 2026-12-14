@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: CRISPR, Genome sequencing and Human genome
 unit: extra-depth-ii
-visuals: cmap:CRISPR ; Genome sequencing ; Human genome ; Cloning ; Stem cells ; Innate immunity ; Adaptive immunity ; T cells | links
+visuals: photo:Whole genome sequencing | links
 builds_on: extra-depth-ii-3
 ---
 

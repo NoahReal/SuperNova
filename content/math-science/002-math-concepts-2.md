@@ -2,7 +2,7 @@
 id: math-concepts-2
 title: Fibonacci sequence, Pythagorean theorem and Euclidean geometry
 unit: math-concepts
-visuals: cmap:Fibonacci sequence ; Pythagorean theorem ; Euclidean geometry ; Non-Euclidean geometry ; Algebra ; Functions ; Logarithms ; Trigonometry | links
+visuals: photo:Fibonacci sequence | links
 builds_on: math-concepts-1
 ---
 

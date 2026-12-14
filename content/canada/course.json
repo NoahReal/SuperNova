@@ -1,0 +1,71 @@
+{
+ "id": "canada",
+ "title": "Canada: History, Government & Prime Ministers",
+ "promise": "The land and its first peoples, how colonies became a country, how Parliament, the courts and federalism work, and the prime ministers who led Canada from Macdonald to today.",
+ "accent": "#7a4f2a",
+ "group": "History",
+ "order": 2194,
+ "timeline": false,
+ "units": [
+  {
+   "id": "land",
+   "title": "The land",
+   "question": "What is Canada made of, from coast to coast to coast?",
+   "level": "basic"
+  },
+  {
+   "id": "first",
+   "title": "First peoples",
+   "question": "Who lived here first, and how did they live?",
+   "level": "basic"
+  },
+  {
+   "id": "colony",
+   "title": "New France and British North America",
+   "question": "How did France and Britain fight over the northern half of a continent?",
+   "level": "basic"
+  },
+  {
+   "id": "confed",
+   "title": "Building a country",
+   "question": "How did scattered colonies become one country stretching to the Pacific?",
+   "level": "basic"
+  },
+  {
+   "id": "nation",
+   "title": "From colony to nation",
+   "question": "How did wars, depression and new social programs turn Canada into an independent nation?",
+   "level": "moderate"
+  },
+  {
+   "id": "modern",
+   "title": "Modern Canada",
+   "question": "How did Quebec, the constitution and a changing population reshape Canada after 1960?",
+   "level": "moderate"
+  },
+  {
+   "id": "pms",
+   "title": "The prime ministers",
+   "question": "Who has led Canada, and what did each leave behind?",
+   "level": "moderate"
+  },
+  {
+   "id": "govt",
+   "title": "How Parliament works",
+   "question": "Who holds power in Ottawa, and how does a bill become law?",
+   "level": "advanced"
+  },
+  {
+   "id": "courts",
+   "title": "The constitution and the courts",
+   "question": "What rights does the Charter protect, and who decides what it means?",
+   "level": "advanced"
+  },
+  {
+   "id": "feds",
+   "title": "Federalism and accountability",
+   "question": "How is power shared between Ottawa, the provinces and Indigenous governments?",
+   "level": "advanced"
+  }
+ ]
+}

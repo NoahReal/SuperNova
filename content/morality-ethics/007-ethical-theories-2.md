@@ -2,7 +2,7 @@
 id: ethical-theories-2
 title: Virtue ethics, Golden mean and Eudaimonia
 unit: ethical-theories
-visuals: cmap:Virtue ethics ; Golden mean ; Eudaimonia ; Social contract theory ; Justice as fairness ; Contractualism ; Ethical egoism ; Moral relativism | links
+visuals: photo:Social contract | links
 builds_on: ethical-theories-1
 ---
 

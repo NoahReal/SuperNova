@@ -2,7 +2,7 @@
 id: environment-1
 title: Climate change, Greenhouse effect and Carbon cycle
 unit: environment
-visuals: cmap:Climate change ; Greenhouse effect ; Carbon cycle ; Water cycle ; Nitrogen cycle ; Paris Agreement (2015) ; Kyoto Protocol (1997) | links
+visuals: photo:Climate change | links
 ---
 
 ## Why it matters

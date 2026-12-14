@@ -2,7 +2,7 @@
 id: key-elements-4
 title: Platinum, Gold and Mercury
 unit: key-elements
-visuals: cmap:Platinum ; Gold ; Mercury ; Lead ; Uranium ; Plutonium | map:Canada | links
+visuals: photo:Platinum | map:Canada | links
 builds_on: key-elements-3
 ---
 

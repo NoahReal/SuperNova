@@ -2,7 +2,7 @@
 id: macroeconomics-2
 title: Monetarism, Phillips curve and Exchange rates
 unit: macroeconomics
-visuals: cmap:Monetarism ; Phillips curve ; Exchange rates ; Trade deficit ; Economic growth ; Quantitative easing ; Public debt ; GDP formula | links
+visuals: photo:Economic growth | links
 builds_on: macroeconomics-1
 ---
 

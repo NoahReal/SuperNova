@@ -2,7 +2,7 @@
 id: math-concepts-4
 title: Bayes' theorem, Linear algebra and Graph theory
 unit: math-concepts
-visuals: cmap:Bayes' theorem ; Linear algebra ; Graph theory ; Game theory ; Topology ; Fractals ; Chaos theory ; Binary | links
+visuals: photo:Linear algebra | links
 builds_on: math-concepts-3
 ---
 

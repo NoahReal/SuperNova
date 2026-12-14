@@ -2,7 +2,7 @@
 id: concepts-that-unlock-eve-1
 title: Exponential growth, Logarithms (deep dive) and Pythagorean theorem (deep dive)
 unit: concepts-that-unlock-eve
-visuals: cmap:Exponential growth ; Logarithms (deep dive) ; Pythagorean theorem (deep dive) ; Derivatives ; Integrals ; Prime numbers (deep dive) ; Newton's laws | links
+visuals: photo:Logarithm | links
 ---
 
 ## Why it matters

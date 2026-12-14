@@ -2,7 +2,7 @@
 id: law-of-the-sea-1
 title: Territorial sea, EEZ and Freedom of navigation
 unit: law-of-the-sea
-visuals: cmap:Territorial sea ; EEZ ; Freedom of navigation ; Straits transit passage ; South China Sea | map:China | links
+visuals: photo:Territorial waters | map:China | links
 photo_from: maritime-international-law/law-of-the-sea-1
 ---
 

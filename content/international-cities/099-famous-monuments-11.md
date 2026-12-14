@@ -2,7 +2,7 @@
 id: famous-monuments-11
 title: Hawa Mahal, Hawa Mahal: what it is and Amber Fort
 unit: famous-monuments
-visuals: cmap:Hawa Mahal ; Hawa Mahal: what it is ; Amber Fort ; Amber Fort: what it is ; Dashashwamedh Ghat ; Dashashwamedh Ghat: what it is ; Golden Temple ; Golden Temple: what it is | map:Bangladesh ; Sri Lanka ; Pakistan ; Bhutan ; Nepal ; India ; China | links
+visuals: photo:Hawa Mahal | map:Bangladesh ; Sri Lanka ; Pakistan ; Bhutan ; Nepal ; India ; China | links
 builds_on: famous-monuments-10
 ---
 

@@ -2,7 +2,7 @@
 id: famous-monuments-12
 title: Temple of Heaven, Temple of Heaven: what it is and Tiananmen Square
 unit: famous-monuments
-visuals: cmap:Temple of Heaven ; Temple of Heaven: what it is ; Tiananmen Square ; Tiananmen Square: what it is ; Summer Palace ; Summer Palace: what it is ; Oriental Pearl Tower ; Oriental Pearl Tower: what it is | map:Taiwan ; Japan ; China | links
+visuals: photo:Tiananmen Square | map:Taiwan ; Japan ; China | links
 builds_on: famous-monuments-11
 ---
 

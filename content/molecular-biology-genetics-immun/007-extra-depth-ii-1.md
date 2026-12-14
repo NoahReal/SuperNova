@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: DNA, Base pairing and RNA
 unit: extra-depth-ii
-visuals: cmap:DNA ; Base pairing ; RNA ; Central dogma ; Transcription ; Translation ; Codon ; Start codon | links
+visuals: photo:Base pair | links
 ---
 
 ## Why it matters

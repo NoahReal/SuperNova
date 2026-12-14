@@ -2,7 +2,7 @@
 id: macroeconomics-1
 title: GDP, Inflation and Unemployment types
 unit: macroeconomics
-visuals: cmap:GDP ; Inflation ; Unemployment types ; Fiscal policy ; Monetary policy ; Multiplier effect ; Business cycle ; Keynes vs classical | links
+visuals: photo:Unemployment | links
 ---
 
 ## Why it matters

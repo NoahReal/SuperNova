@@ -2,7 +2,7 @@
 id: argument-and-logic-vocab-4
 title: Truth table, Conjunction and Disjunction
 unit: argument-and-logic-vocab
-visuals: cmap:Truth table ; Conjunction ; Disjunction ; Conditional ; Biconditional ; Universal quantifier ; Existential quantifier ; Reductio ad absurdum | links
+visuals: photo:Logical disjunction | links
 builds_on: argument-and-logic-vocab-3
 ---
 

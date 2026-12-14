@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Gibraltar, Danish straits and Cape route
 unit: extra-depth-ii
-visuals: cmap:Gibraltar ; Danish straits ; Cape route ; Container ship ; Bulk carrier ; Tanker ; LNG carrier ; Ro-ro | map:Russia | links
+visuals: photo:Danish Straits | map:Russia | links
 builds_on: extra-depth-ii-1
 ---
 

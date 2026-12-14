@@ -2,7 +2,7 @@
 id: deep-dive-seas-treaties-2
 title: Port state control, Refugees at sea and Fisheries management
 unit: deep-dive-seas-treaties
-visuals: cmap:Port state control ; Refugees at sea ; Fisheries management ; Illegal fishing ; Submarine cables law ; Arctic boundaries ; Territorial disputes | map:Denmark ; Taiwan ; Russia ; Canada ; Japan ; China | links
+visuals: photo:Port state control | map:Denmark ; Taiwan ; Russia ; Canada ; Japan ; China | links
 builds_on: deep-dive-seas-treaties-1
 ---
 

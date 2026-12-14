@@ -2,7 +2,7 @@
 id: treaties-courts-1
 title: How treaties bind, ICJ and ITLOS and Sovereignty and recognition
 unit: treaties-courts
-visuals: cmap:How treaties bind ; ICJ and ITLOS ; Sovereignty and recognition ; Piracy and universal jurisdiction ; Right of hot pursuit | links
+visuals: photo:International Court of Justice | links
 photo_from: maritime-international-law/treaties-courts-1
 ---
 

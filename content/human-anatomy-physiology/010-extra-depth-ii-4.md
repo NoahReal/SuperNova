@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Hippocampus, Autonomic and Reflex
 unit: extra-depth-ii
-visuals: cmap:Hippocampus ; Autonomic ; Reflex ; Skeleton ; Bone ; Joints ; Muscle types ; Muscle contraction | links
+visuals: photo:Hippocampus | links
 builds_on: extra-depth-ii-3
 ---
 

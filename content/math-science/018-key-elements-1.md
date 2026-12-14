@@ -2,7 +2,7 @@
 id: key-elements-1
 title: Hydrogen, Helium and Lithium
 unit: key-elements
-visuals: cmap:Hydrogen ; Helium ; Lithium ; Carbon ; Nitrogen ; Oxygen ; Neon | links
+visuals: photo:Hydrogen | links
 ---
 
 ## Why it matters

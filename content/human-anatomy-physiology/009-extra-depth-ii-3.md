@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Liver, Pancreas and Insulin
 unit: extra-depth-ii
-visuals: cmap:Liver ; Pancreas ; Insulin ; Kidneys ; Nephron ; Neuron ; Synapse ; Brain regions | links
+visuals: photo:Liver | links
 builds_on: extra-depth-ii-2
 ---
 

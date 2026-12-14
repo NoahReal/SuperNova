@@ -2,7 +2,7 @@
 id: reasoning-puzzles-2
 title: Light switches, Sock drawer and River crossing
 unit: reasoning-puzzles
-visuals: cmap:Light switches ; Sock drawer ; River crossing ; Heavier ball ; Truth in numbers ; Age puzzle ; Solving puzzles | links
+visuals: photo:Light switch | links
 builds_on: reasoning-puzzles-1
 ---
 

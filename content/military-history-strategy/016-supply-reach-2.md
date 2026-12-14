@@ -2,7 +2,7 @@
 id: supply-reach-2
 title: Napoleon's Russian campaign, Berlin Airlift and Logistics of drones
 unit: supply-reach
-visuals: cmap:Napoleon's Russian campaign ; Berlin Airlift ; Logistics of drones ; Anti-access area denial | links
+visuals: photo:French invasion of Russia | links
 builds_on: supply-reach-1
 photo_from: military-logistics-basing/supply-reach-2
 ---

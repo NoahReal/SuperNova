@@ -2,7 +2,7 @@
 id: seas-treaties-1
 title: UNCLOS, Exclusive economic zone and South China Sea ruling
 unit: seas-treaties
-visuals: cmap:UNCLOS ; Exclusive economic zone ; South China Sea ruling ; Piracy law ; Salvage and general average | map:China | links
+visuals: photo:Exclusive economic zone | map:China | links
 photo_from: maritime-international-law/seas-treaties-1
 ---
 

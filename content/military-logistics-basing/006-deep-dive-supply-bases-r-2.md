@@ -2,7 +2,7 @@
 id: deep-dive-supply-bases-r-2
 title: Mobilisation timetables, Overseas basing and Status of Forces Agreement
 unit: deep-dive-supply-bases-r
-visuals: cmap:Mobilisation timetables ; Overseas basing ; Status of Forces Agreement ; Aircraft carrier strike group ; Cyber and logistics ; Space assets ; Mobilisation and reserves | links
+visuals: photo:Logistics | links
 builds_on: deep-dive-supply-bases-r-1
 ---
 

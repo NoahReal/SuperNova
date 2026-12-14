@@ -2,7 +2,7 @@
 id: famous-monuments-8
 title: Saint Sophia Cathedral, Saint Sophia Cathedral: what it is and City Walls
 unit: famous-monuments
-visuals: cmap:Saint Sophia Cathedral ; Saint Sophia Cathedral: what it is ; City Walls ; City Walls: what it is ; Alexander Nevsky Cathedral ; Alexander Nevsky Cathedral: what it is ; Palace of Culture and Science ; Palace of Culture and Science: what it i | map:United Arab Emirates ; Ukraine ; Morocco ; Estonia ; Croatia ; Poland ; Egypt | links
+visuals: photo:Defensive wall | map:United Arab Emirates ; Ukraine ; Morocco ; Estonia ; Croatia ; Poland ; Egypt | links
 builds_on: famous-monuments-7
 ---
 

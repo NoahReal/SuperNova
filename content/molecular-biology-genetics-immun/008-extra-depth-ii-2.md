@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Replication, Polymerase and Mutation
 unit: extra-depth-ii
-visuals: cmap:Replication ; Polymerase ; Mutation ; Point mutation ; Allele ; Dominant ; Genotype ; Punnett | links
+visuals: photo:Polymerase | links
 builds_on: extra-depth-ii-1
 ---
 

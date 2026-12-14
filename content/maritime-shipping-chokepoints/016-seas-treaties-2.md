@@ -2,7 +2,7 @@
 id: seas-treaties-2
 title: Flag state jurisdiction, Antarctic Treaty and Continental shelf
 unit: seas-treaties
-visuals: cmap:Flag state jurisdiction ; Antarctic Treaty ; Continental shelf ; Deep seabed mining | links
+visuals: photo:Flag state | links
 builds_on: seas-treaties-1
 photo_from: maritime-international-law/seas-treaties-2
 ---

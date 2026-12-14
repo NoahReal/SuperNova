@@ -2,7 +2,7 @@
 id: iq-test-strategy-1
 title: First check, Second check and Interleaving
 unit: iq-test-strategy
-visuals: cmap:First check ; Second check ; Interleaving ; Time management ; Elimination ; Working memory ; Check answers | links
+visuals: photo:Time management | links
 ---
 
 ## Why it matters

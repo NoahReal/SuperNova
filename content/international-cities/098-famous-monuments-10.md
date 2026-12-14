@@ -2,7 +2,7 @@
 id: famous-monuments-10
 title: Apartheid Museum, Apartheid Museum: what it is and Union Buildings
 unit: famous-monuments
-visuals: cmap:Apartheid Museum ; Apartheid Museum: what it is ; Union Buildings ; Union Buildings: what it is ; House of Wonders ; House of Wonders: what it is ; Church of St. George ; Church of St. George: what it is | map:South Africa ; Tanzania ; Ethiopia ; Senegal ; Nigeria ; Zambia ; Rwanda ; Kenya ; India ; Ghana ; Mali | links
+visuals: photo:Apartheid Museum | map:South Africa ; Tanzania ; Ethiopia ; Senegal ; Nigeria ; Zambia ; Rwanda ; Kenya ; India ; Ghana ; Mali | links
 builds_on: famous-monuments-9
 ---
 

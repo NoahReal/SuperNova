@@ -2,7 +2,7 @@
 id: math-concepts-1
 title: Natural, integer, rational,…, Irrational numbers and Imaginary and complex numbers
 unit: math-concepts
-visuals: cmap:Natural, integer, rational, real numbers ; Irrational numbers ; Imaginary and complex numbers ; Prime numbers ; Zero ; Pi (π) ; Euler's number (e) ; Golden ratio (φ) | map:India | links
+visuals: photo:Real number | map:India | links
 ---
 
 ## Why it matters

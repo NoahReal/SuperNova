@@ -2,7 +2,7 @@
 id: microeconomics-2
 title: Public goods, Asymmetric information and Comparative advantage
 unit: microeconomics
-visuals: cmap:Public goods ; Asymmetric information ; Comparative advantage ; Game theory in markets ; Opportunity cost ; Demand curve ; Supply curve ; Shift vs movement | links
+visuals: photo:Information asymmetry | links
 builds_on: microeconomics-1
 ---
 

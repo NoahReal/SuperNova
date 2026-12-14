@@ -2,7 +2,7 @@
 id: famous-monuments-3
 title: Chichén Itzá, Chichén Itzá: what it is and El Capitolio
 unit: famous-monuments
-visuals: cmap:Chichén Itzá ; Chichén Itzá: what it is ; El Capitolio ; El Capitolio: what it is ; Morro Castle ; Morro Castle: what it is ; Panama Canal ; Panama Canal: what it is | map:Argentina ; Colombia ; Ecuador ; Bolivia ; Panama ; Mexico ; Brazil ; Chile ; Peru ; Cuba | links
+visuals: photo:Panama Canal | map:Argentina ; Colombia ; Ecuador ; Bolivia ; Panama ; Mexico ; Brazil ; Chile ; Peru ; Cuba | links
 builds_on: famous-monuments-2
 ---
 

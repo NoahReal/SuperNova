@@ -2,7 +2,7 @@
 id: microeconomics-4
 title: Fixed vs variable cost, Sunk cost and Diminishing returns
 unit: microeconomics
-visuals: cmap:Fixed vs variable cost ; Sunk cost ; Diminishing returns ; Perfect competition ; Monopoly ; Oligopoly ; Price discrimination ; Externality | links
+visuals: photo:Price discrimination | links
 builds_on: microeconomics-3
 ---
 

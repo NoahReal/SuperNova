@@ -2,7 +2,7 @@
 id: basing-power-projection-1
 title: Aircraft carriers, Overseas bases and Island chains
 unit: basing-power-projection
-visuals: cmap:Aircraft carriers ; Overseas bases ; Island chains ; A2/AD ; Logistics of nuclear deterrence | map:Philippines ; Taiwan ; Japan | links
+visuals: photo:Aircraft carrier | map:Philippines ; Taiwan ; Japan | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Pre-positioning, Fuel and Ammunition
 unit: extra-depth-ii
-visuals: cmap:Pre-positioning ; Fuel ; Ammunition ; Maintenance ; Medical ; Contractors ; Red Ball Express ; Berlin Airlift | links
+visuals: photo:Ammunition | links
 builds_on: extra-depth-ii-2
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Sun Tzu, Clausewitz and Fog of war
 unit: extra-depth-ii
-visuals: cmap:Sun Tzu ; Clausewitz ; Fog of war ; Friction ; Center of gravity ; Blitzkrieg ; Trench warfare ; Marathon | map:Germany | links
+visuals: photo:Center of mass | map:Germany | links
 ---
 
 ## Why it matters

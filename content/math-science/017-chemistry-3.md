@@ -2,7 +2,7 @@
 id: chemistry-3
 title: Combustion, Organic chemistry and Polymers
 unit: chemistry
-visuals: cmap:Combustion ; Organic chemistry ; Polymers ; Noble gases ; Alkali metals ; Halogens ; Transition metals | links
+visuals: photo:Organic chemistry | links
 builds_on: chemistry-2
 ---
 

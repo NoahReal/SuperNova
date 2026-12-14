@@ -2,7 +2,7 @@
 id: microeconomics-5
 title: Pigouvian tax, Tragedy of the commons and Adverse selection
 unit: microeconomics
-visuals: cmap:Pigouvian tax ; Tragedy of the commons ; Adverse selection ; Moral hazard ; Nash equilibrium ; Shifters of demand ; Market failures | links
+visuals: photo:Adverse selection | links
 builds_on: microeconomics-4
 ---
 

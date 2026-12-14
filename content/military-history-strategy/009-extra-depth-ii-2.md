@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Thermopylae, Cannae and Alexander
 unit: extra-depth-ii
-visuals: cmap:Thermopylae ; Cannae ; Alexander ; Legion ; Mongols ; Hastings ; Agincourt ; Gunpowder | links
+visuals: photo:Cannae | links
 builds_on: extra-depth-ii-1
 ---
 

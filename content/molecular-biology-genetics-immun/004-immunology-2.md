@@ -2,7 +2,7 @@
 id: immunology-2
 title: Herd immunity, Allergy and Autoimmunity
 unit: immunology
-visuals: cmap:Herd immunity ; Allergy ; Autoimmunity ; Mutating pathogens ; Antibiotics | links
+visuals: photo:Herd immunity | links
 builds_on: immunology-1
 ---
 

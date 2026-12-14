@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Red cells, White cells and Platelets
 unit: extra-depth-ii
-visuals: cmap:Red cells ; White cells ; Platelets ; Lungs ; Diaphragm ; Breathing control ; Digestion ; Stomach | links
+visuals: photo:Red blood cell | links
 builds_on: extra-depth-ii-1
 photo_from: human-anatomy-physiology/extra-depth-ii-2
 ---

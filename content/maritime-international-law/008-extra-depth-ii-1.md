@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: UNCLOS, Territorial sea and Contiguous zone
 unit: extra-depth-ii
-visuals: cmap:UNCLOS ; Territorial sea ; Contiguous zone ; EEZ ; Continental shelf ; High seas ; Innocent passage | links
+visuals: photo:Continental shelf | links
 ---
 
 ## Why it matters

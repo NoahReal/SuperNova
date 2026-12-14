@@ -2,7 +2,7 @@
 id: famous-monuments-6
 title: Belém Tower, Belém Tower: what it is and Jerónimos Monastery
 unit: famous-monuments
-visuals: cmap:Belém Tower ; Belém Tower: what it is ; Jerónimos Monastery ; Jerónimos Monastery: what it is ; Dom Luís I Bridge ; Dom Luís I Bridge: what it is ; Brandenburg Gate ; Brandenburg Gate: what it is | map:Netherlands ; Portugal ; Hungary ; Germany ; Czechia ; Belgium ; Austria | links
+visuals: photo:Jerónimos Monastery | map:Netherlands ; Portugal ; Hungary ; Germany ; Czechia ; Belgium ; Austria | links
 builds_on: famous-monuments-5
 ---
 

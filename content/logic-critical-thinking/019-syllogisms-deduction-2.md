@@ -2,7 +2,7 @@
 id: syllogisms-deduction-2
 title: Some overlap, Contrapositive and Ordering deduction
 unit: syllogisms-deduction
-visuals: cmap:Some overlap ; Contrapositive ; Ordering deduction ; Hidden contradiction ; Knights and knaves ; Three boxes ; Truth teller ; Valid argument forms | links
+visuals: photo:Knight | links
 builds_on: syllogisms-deduction-1
 photo_from: logic-iq-training/syllogisms-deduction-2
 ---

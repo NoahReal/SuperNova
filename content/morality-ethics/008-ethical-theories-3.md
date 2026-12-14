@@ -2,7 +2,7 @@
 id: ethical-theories-3
 title: Cultural relativism, Moral realism and Divine command theory
 unit: ethical-theories
-visuals: cmap:Cultural relativism ; Moral realism ; Divine command theory ; Natural law theory ; Ethics of care ; Moral nihilism ; Error theory ; Emotivism | links
+visuals: photo:Divine command theory | links
 builds_on: ethical-theories-2
 ---
 

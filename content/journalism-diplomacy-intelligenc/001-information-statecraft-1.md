@@ -2,7 +2,7 @@
 id: information-statecraft-1
 title: Inverted pyramid, Source verification and Anonymous sources
 unit: information-statecraft
-visuals: cmap:Inverted pyramid ; Source verification ; Anonymous sources ; Media bias ; Press freedom ; Disinformation ; Media literacy ; Diplomatic immunity | links
+visuals: photo:Freedom of the press | links
 ---
 
 ## Why it matters

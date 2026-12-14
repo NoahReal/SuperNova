@@ -2,7 +2,7 @@
 id: number-sequences-2
 title: Increasing gaps, Double plus one and Cubes
 unit: number-sequences
-visuals: cmap:Increasing gaps ; Double plus one ; Cubes ; Powers of two gaps ; Interleaved ; Tribonacci ; Double minus one ; Factorials | links
+visuals: photo:Cube | links
 builds_on: number-sequences-1
 photo_from: logic-iq-training/number-sequences-2
 ---

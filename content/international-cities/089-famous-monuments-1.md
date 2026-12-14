@@ -2,7 +2,7 @@
 id: famous-monuments-1
 title: Statue of Liberty, Statue of Liberty: what it is and Empire State Building
 unit: famous-monuments
-visuals: cmap:Statue of Liberty ; Statue of Liberty: what it is ; Empire State Building ; Empire State Building: what it is ; Brooklyn Bridge ; Brooklyn Bridge: what it is ; One World Trade Center ; One World Trade Center: what it is | map:United States ; France | links
+visuals: photo:Brooklyn Bridge | map:United States ; France | links
 ---
 
 ## Why it matters

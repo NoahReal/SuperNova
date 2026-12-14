@@ -2,7 +2,7 @@
 id: molecular-biology-geneti-1
 title: Central dogma, DNA replication and Transcription
 unit: molecular-biology-geneti
-visuals: cmap:Central dogma ; DNA replication ; Transcription ; Codon ; Translation ; Mutation types ; Mendelian inheritance | links
+visuals: photo:DNA replication | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: verbal-analogies-2
 title: Degree, Category and Collective
 unit: verbal-analogies
-visuals: cmap:Degree ; Category ; Collective ; Defining feature ; Intensity ; Tool and material | links
+visuals: photo:Collective | links
 builds_on: verbal-analogies-1
 ---
 

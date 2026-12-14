@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Inverted pyramid, Five Ws and Lede
 unit: extra-depth-ii
-visuals: cmap:Inverted pyramid ; Five Ws ; Lede ; Sourcing ; On the record ; Off the record ; Background ; Libel | links
+visuals: photo:Five Ws | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: concepts-that-unlock-eve-3
 title: Evolution evidence, Photosynthesis equation and Greenhouse effect (deep dive)
 unit: concepts-that-unlock-eve
-visuals: cmap:Evolution evidence ; Photosynthesis equation ; Greenhouse effect (deep dive) ; Statistics mean vs median ; Scientific method ; Scale of numbers ; Geometry of circles | links
+visuals: photo:Photosynthesis | links
 builds_on: concepts-that-unlock-eve-2
 ---
 

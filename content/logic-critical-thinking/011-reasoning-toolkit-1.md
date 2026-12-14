@@ -2,7 +2,7 @@
 id: reasoning-toolkit-1
 title: Truth tables, Conditional logic and De Morgan's laws (deep dive)
 unit: reasoning-toolkit
-visuals: cmap:Truth tables ; Conditional logic ; De Morgan's laws (deep dive) ; Syllogism (deep dive) ; Inductive strength ; Occam's razor (deep dive) | links
+visuals: photo:De Morgan's laws | links
 ---
 
 ## Why it matters

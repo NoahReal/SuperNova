@@ -2,7 +2,7 @@
 id: scientific-reasoning-1
 title: Correlation versus causation, Confounding variable and Randomized controlled trial
 unit: scientific-reasoning
-visuals: cmap:Correlation versus causation ; Confounding variable ; Randomized controlled trial ; Double-blind study ; Placebo effect ; Control group ; Statistical significance ; p-value | links
+visuals: photo:Confounding | links
 ---
 
 ## Why it matters

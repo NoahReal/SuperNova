@@ -7678,5 +7678,1125 @@
   "link": "https://commons.wikimedia.org/wiki/File:Venn0111.svg",
   "w": 500,
   "h": 369
+ },
+ "logic-critical-thinking/argument-and-logic-vocab-5": {
+  "src": "img/logic-critical-thinking/argument-and-logic-vocab-5.webp",
+  "alt": "Occam's razor",
+  "credit": "self-created (Moscarlop) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:William_of_Ockham.png",
+  "w": 330,
+  "h": 440
+ },
+ "logic-critical-thinking/scientific-reasoning-1": {
+  "src": "img/logic-critical-thinking/scientific-reasoning-1.webp",
+  "alt": "Confounding",
+  "credit": "Cmglee · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Comparison_confounder_mediator.svg",
+  "w": 500,
+  "h": 267
+ },
+ "logic-critical-thinking/scientific-reasoning-3": {
+  "src": "img/logic-critical-thinking/scientific-reasoning-3.webp",
+  "alt": "Regression toward the mean",
+  "credit": "w: Francis Galton · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Quincunx_%28Galton_Box%29_-_Galton_1889_diagram.png",
+  "w": 330,
+  "h": 256
+ },
+ "logic-critical-thinking/scientific-reasoning-4": {
+  "src": "img/logic-critical-thinking/scientific-reasoning-4.webp",
+  "alt": "Pseudoscience",
+  "credit": "CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Phrenological_organs%2C_1887_Wellcome_L0001965.jpg",
+  "w": 330,
+  "h": 355
+ },
+ "logic-critical-thinking/reasoning-toolkit-1": {
+  "src": "img/logic-critical-thinking/reasoning-toolkit-1.webp",
+  "alt": "De Morgan's laws",
+  "credit": "Teknad · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Demorganlaws.svg",
+  "w": 480,
+  "h": 640
+ },
+ "logic-critical-thinking/reasoning-toolkit-2": {
+  "src": "img/logic-critical-thinking/reasoning-toolkit-2.webp",
+  "alt": "Falsifiability",
+  "credit": "CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Black_Swans.jpg",
+  "w": 500,
+  "h": 437
+ },
+ "logic-iq-training/number-sequences-1": {
+  "src": "img/logic-iq-training/number-sequences-1.webp",
+  "alt": "Square",
+  "credit": "David Eppstein · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Square_with_offset_tick_marks.svg",
+  "w": 500,
+  "h": 500
+ },
+ "logic-iq-training/number-sequences-2": {
+  "src": "img/logic-iq-training/number-sequences-2.webp",
+  "alt": "Cube",
+  "credit": "MikeRun · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Cube-h.svg",
+  "w": 500,
+  "h": 544
+ },
+ "logic-iq-training/number-sequences-3": {
+  "src": "img/logic-iq-training/number-sequences-3.webp",
+  "alt": "Division by two",
+  "credit": "Christine Majul from Washington State, USA · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Orange_sliced_in_half.jpg",
+  "w": 500,
+  "h": 369
+ },
+ "logic-iq-training/verbal-analogies-1": {
+  "src": "img/logic-iq-training/verbal-analogies-1.webp",
+  "alt": "Home",
+  "credit": "The original uploader was Brian0918 at English Wikipedia. · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:SearsHouse115.jpg",
+  "w": 330,
+  "h": 358
+ },
+ "logic-iq-training/verbal-analogies-2": {
+  "src": "img/logic-iq-training/verbal-analogies-2.webp",
+  "alt": "Collective",
+  "credit": "MailariX · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Collective_agreement_negotiations_by_Tehy_and_Super_in_Finnish_healthcare_in_2022_1.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "logic-iq-training/syllogisms-deduction-2": {
+  "src": "img/logic-iq-training/syllogisms-deduction-2.webp",
+  "alt": "Knight",
+  "credit": "Meister des Codex Manesse · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_Hartmann_von_Aue.jpg",
+  "w": 434,
+  "h": 640
+ },
+ "logic-iq-training/reasoning-puzzles-1": {
+  "src": "img/logic-iq-training/reasoning-puzzles-1.webp",
+  "alt": "Bat",
+  "credit": "PD-USGov, exact author unknown · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Big-eared-townsend-fledermaus.jpg",
+  "w": 500,
+  "h": 304
+ },
+ "logic-iq-training/reasoning-puzzles-2": {
+  "src": "img/logic-iq-training/reasoning-puzzles-2.webp",
+  "alt": "Light switch",
+  "credit": "Oleg Alexandrov · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Opened_light_switch.JPG",
+  "w": 480,
+  "h": 640
+ },
+ "logic-iq-training/quantitative-reasoning-1": {
+  "src": "img/logic-iq-training/quantitative-reasoning-1.webp",
+  "alt": "Speed",
+  "credit": "Frank Schulenburg · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Motorcyclist_in_Midtown_Manhattan-L1002704.jpg",
+  "w": 500,
+  "h": 332
+ },
+ "logic-iq-training/spatial-pattern-reasonin-2": {
+  "src": "img/logic-iq-training/spatial-pattern-reasonin-2.webp",
+  "alt": "Rotation",
+  "credit": "BorisFromStockdale at English Wikipedia · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Rotating_Sphere.gif",
+  "w": 500,
+  "h": 605
+ },
+ "logic-iq-training/iq-test-strategy-1": {
+  "src": "img/logic-iq-training/iq-test-strategy-1.webp",
+  "alt": "Time management",
+  "credit": "The Atlantic · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_%28cropped%29.jpg",
+  "w": 330,
+  "h": 493
+ },
+ "maritime-international-law/law-of-the-sea-1": {
+  "src": "img/maritime-international-law/law-of-the-sea-1.webp",
+  "alt": "Territorial waters",
+  "credit": "U.S. Department of State as modified by NOAA to add Three Nautical Mile Line · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Maritime_Zones_under_International_Law.png",
+  "w": 500,
+  "h": 238
+ },
+ "maritime-international-law/treaties-courts-1": {
+  "src": "img/maritime-international-law/treaties-courts-1.webp",
+  "alt": "International Court of Justice",
+  "credit": "Original: public domain; vectorised by FOX 52 · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:International_Court_of_Justice_Seal.svg",
+  "w": 500,
+  "h": 500
+ },
+ "maritime-international-law/seas-treaties-1": {
+  "src": "img/maritime-international-law/seas-treaties-1.webp",
+  "alt": "Exclusive economic zone",
+  "credit": "Dr. Jean-Paul Rodrigue · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Exclusive_Economic_Zones_by_boundary_type.png",
+  "w": 330,
+  "h": 180
+ },
+ "maritime-international-law/seas-treaties-2": {
+  "src": "img/maritime-international-law/seas-treaties-2.webp",
+  "alt": "Flag state",
+  "credit": "Saberwyn · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Nord_Independence_stern.JPG",
+  "w": 500,
+  "h": 375
+ },
+ "maritime-international-law/deep-dive-seas-treaties-2": {
+  "src": "img/maritime-international-law/deep-dive-seas-treaties-2.webp",
+  "alt": "Port state control",
+  "credit": "Kristofferjay · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Portstatecontrol.svg",
+  "w": 330,
+  "h": 168
+ },
+ "maritime-international-law/deep-dive-seas-treaties-3": {
+  "src": "img/maritime-international-law/deep-dive-seas-treaties-3.webp",
+  "alt": "Law of war",
+  "credit": "Kevin Quinn, Ohio, US · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg",
+  "w": 500,
+  "h": 408
+ },
+ "maritime-international-law/extra-depth-ii-1": {
+  "src": "img/maritime-international-law/extra-depth-ii-1.webp",
+  "alt": "Continental shelf",
+  "credit": "National Oceanic and Atmospheric Administration · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Southeastern_United_States_continental_shelf.jpg",
+  "w": 500,
+  "h": 405
+ },
+ "maritime-international-law/extra-depth-ii-2": {
+  "src": "img/maritime-international-law/extra-depth-ii-2.webp",
+  "alt": "MARPOL 73/78",
+  "credit": "Raimond Spekking · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Power_plant_Burshtyn_TES%2C_Ukraine-6057a.jpg",
+  "w": 500,
+  "h": 283
+ },
+ "maritime-international-law/extra-depth-ii-3": {
+  "src": "img/maritime-international-law/extra-depth-ii-3.webp",
+  "alt": "General average",
+  "credit": "Jean-Philippe Boulet · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hanjin_Osaka_on_Gatun_Lake.JPG",
+  "w": 500,
+  "h": 375
+ },
+ "maritime-international-law/extra-depth-ii-4": {
+  "src": "img/maritime-international-law/extra-depth-ii-4.webp",
+  "alt": "Blockade",
+  "credit": "Thomas Buttersworth · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Inshore_Blockading_Squadron_at_Cadiz%2C_July_1797.jpg",
+  "w": 330,
+  "h": 208
+ },
+ "maritime-international-law/extra-depth-ii-5": {
+  "src": "img/maritime-international-law/extra-depth-ii-5.webp",
+  "alt": "South China Sea",
+  "credit": "Serg!o · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Mar_de_China_Meridional_-_BM_WMS_2004.jpg",
+  "w": 330,
+  "h": 308
+ },
+ "maritime-international-law/extra-depth-ii-6": {
+  "src": "img/maritime-international-law/extra-depth-ii-6.webp",
+  "alt": "Fishery",
+  "credit": "U.S. Fish and Wildlife Service · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Becharof_Wilderness_Salmon.jpg",
+  "w": 330,
+  "h": 218
+ },
+ "maritime-shipping-chokepoints/chokepoints-1": {
+  "src": "img/maritime-shipping-chokepoints/chokepoints-1.webp",
+  "alt": "Panama Canal locks",
+  "credit": "Thoroe · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Panama_Canal_Map_EN.png",
+  "w": 330,
+  "h": 341
+ },
+ "maritime-shipping-chokepoints/ports-fleets-1": {
+  "src": "img/maritime-shipping-chokepoints/ports-fleets-1.webp",
+  "alt": "Heavy fuel oil",
+  "credit": "Glasbruch2007 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Residual_fuel_oil.JPG",
+  "w": 431,
+  "h": 640
+ },
+ "maritime-shipping-chokepoints/deep-dive-ships-ports-ro-2": {
+  "src": "img/maritime-shipping-chokepoints/deep-dive-ships-ports-ro-2.webp",
+  "alt": "Dredging",
+  "credit": "Pearson Scott Foresman · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Dredge_%28PSF%29.png",
+  "w": 500,
+  "h": 488
+ },
+ "maritime-shipping-chokepoints/deep-dive-ships-ports-ro-3": {
+  "src": "img/maritime-shipping-chokepoints/deep-dive-ships-ports-ro-3.webp",
+  "alt": "Lake freighter",
+  "credit": "Zars · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:AMAnderson.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "maritime-shipping-chokepoints/extra-depth-ii-1": {
+  "src": "img/maritime-shipping-chokepoints/extra-depth-ii-1.webp",
+  "alt": "Suez",
+  "credit": "Balou46 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:EG-suez-20-bg-suez.jpg",
+  "w": 500,
+  "h": 331
+ },
+ "maritime-shipping-chokepoints/extra-depth-ii-2": {
+  "src": "img/maritime-shipping-chokepoints/extra-depth-ii-2.webp",
+  "alt": "Danish Straits",
+  "credit": "Ulamm 18:32, 26 January 2008 (UTC) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Belte_inter.png",
+  "w": 330,
+  "h": 350
+ },
+ "maritime-shipping-chokepoints/extra-depth-ii-3": {
+  "src": "img/maritime-shipping-chokepoints/extra-depth-ii-3.webp",
+  "alt": "Maersk",
+  "credit": "Bahnfrend · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Maersk_headquarters%2C_2019_%2801%29.jpg",
+  "w": 330,
+  "h": 186
+ },
+ "maritime-shipping-chokepoints/extra-depth-ii-4": {
+  "src": "img/maritime-shipping-chokepoints/extra-depth-ii-4.webp",
+  "alt": "Shanghai",
+  "credit": "xiquinhosilva · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Huangpu_Park_20124-Shanghai_%2832208802494%29.jpg",
+  "w": 500,
+  "h": 334
+ },
+ "maritime-shipping-chokepoints/extra-depth-ii-5": {
+  "src": "img/maritime-shipping-chokepoints/extra-depth-ii-5.webp",
+  "alt": "Supply chain",
+  "credit": "FlippyFlink · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Supply_and_demand-stacked4.png",
+  "w": 500,
+  "h": 388
+ },
+ "maritime-shipping-chokepoints/extra-depth-iii-1": {
+  "src": "img/maritime-shipping-chokepoints/extra-depth-iii-1.webp",
+  "alt": "Suezmax",
+  "credit": "No machine-readable author provided. Clipper assumed (based on copyright claims) · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:SuezCanal_ElBallah.JPG",
+  "w": 500,
+  "h": 272
+ },
+ "math-science/math-concepts-1": {
+  "src": "img/math-science/math-concepts-1.webp",
+  "alt": "Real number",
+  "credit": "User:Phrood~commonswiki · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Real_number_line.svg",
+  "w": 500,
+  "h": 164
+ },
+ "math-science/math-concepts-2": {
+  "src": "img/math-science/math-concepts-2.webp",
+  "alt": "Fibonacci sequence",
+  "credit": "Romain · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Fibonacci_Squares.svg",
+  "w": 330,
+  "h": 205
+ },
+ "math-science/math-concepts-3": {
+  "src": "img/math-science/math-concepts-3.webp",
+  "alt": "Infinity",
+  "credit": "PiAndWhippedCream · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:SierpinskiTriangle.svg",
+  "w": 500,
+  "h": 429
+ },
+ "math-science/math-concepts-4": {
+  "src": "img/math-science/math-concepts-4.webp",
+  "alt": "Linear algebra",
+  "credit": "Alksentrs at en.wikipedia · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Linear_subspaces_with_shading.svg",
+  "w": 500,
+  "h": 363
+ },
+ "math-science/math-concepts-5": {
+  "src": "img/math-science/math-concepts-5.webp",
+  "alt": "Euler's identity",
+  "credit": "Original:  GuntherDerivative work:  Wereon · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Euler%27s_formula.svg",
+  "w": 500,
+  "h": 515
+ },
+ "math-science/physics-1": {
+  "src": "img/math-science/physics-1.webp",
+  "alt": "Momentum",
+  "credit": "No-w-ay in collaboration with H. Caps · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Billard.JPG",
+  "w": 500,
+  "h": 333
+ },
+ "math-science/physics-2": {
+  "src": "img/math-science/physics-2.webp",
+  "alt": "Wave",
+  "credit": "Roger McLassus · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2006-01-14_Surface_waves.jpg",
+  "w": 500,
+  "h": 344
+ },
+ "math-science/physics-3": {
+  "src": "img/math-science/physics-3.webp",
+  "alt": "Quantum mechanics",
+  "credit": "PoorLeno (talk) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Hydrogen_Density_Plots.png",
+  "w": 500,
+  "h": 455
+ },
+ "math-science/physics-4": {
+  "src": "img/math-science/physics-4.webp",
+  "alt": "Nuclear fusion",
+  "credit": "Xiang Gao, Yao Yang, Tao Zhang, Haiqing Liu, Guoqiang Li, Tingfeng Ming, Zixi Li · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:EAST_Tokamak_plasma_image3.jpg",
+  "w": 500,
+  "h": 587
+ },
+ "math-science/chemistry-1": {
+  "src": "img/math-science/chemistry-1.webp",
+  "alt": "Ion",
+  "credit": "EliseEtc / vectorised from Ionic bonding.png · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ionic_bonding.svg",
+  "w": 500,
+  "h": 222
+ },
+ "math-science/chemistry-2": {
+  "src": "img/math-science/chemistry-2.webp",
+  "alt": "Metallic bonding",
+  "credit": "JackFromReedsburg · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Metallic_Bonding_Example.svg",
+  "w": 500,
+  "h": 412
+ },
+ "math-science/chemistry-3": {
+  "src": "img/math-science/chemistry-3.webp",
+  "alt": "Organic chemistry",
+  "credit": "Edgar181 · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:5-alpha-dihydroprogesterone.png",
+  "w": 500,
+  "h": 392
+ },
+ "math-science/key-elements-1": {
+  "src": "img/math-science/key-elements-1.webp",
+  "alt": "Hydrogen",
+  "credit": "Alchemist-hp (talk) (www.pse-mendelejew.de) · FAL",
+  "link": "https://commons.wikimedia.org/wiki/File:Hydrogen_discharge_tube.jpg",
+  "w": 500,
+  "h": 167
+ },
+ "math-science/key-elements-2": {
+  "src": "img/math-science/key-elements-2.webp",
+  "alt": "Sodium",
+  "credit": "The original uploader was Dnn87 at English Wikipedia. · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Na_%28Sodium%29.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "math-science/key-elements-3": {
+  "src": "img/math-science/key-elements-3.webp",
+  "alt": "Calcium",
+  "credit": "Original upload by 范皓程 · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Calcium_crystals_in_ampoule_cropped.jpg",
+  "w": 330,
+  "h": 216
+ },
+ "math-science/key-elements-4": {
+  "src": "img/math-science/key-elements-4.webp",
+  "alt": "Platinum",
+  "credit": "Periodictableru · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Platinum_crystals.jpg",
+  "w": 500,
+  "h": 350
+ },
+ "math-science/biology-1": {
+  "src": "img/math-science/biology-1.webp",
+  "alt": "Cell theory",
+  "credit": "TenOfAllTrades at English Wikipedia · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:HeLa_cells_stained_with_Hoechst_33258.jpg",
+  "w": 500,
+  "h": 381
+ },
+ "math-science/biology-2": {
+  "src": "img/math-science/biology-2.webp",
+  "alt": "CRISPR",
+  "credit": "Boghog · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:4QYZ.png",
+  "w": 500,
+  "h": 333
+ },
+ "math-science/biology-3": {
+  "src": "img/math-science/biology-3.webp",
+  "alt": "Virus",
+  "credit": "Alexey Solodovnikov (Idea, Producer, CG, Editor), Valeria Arkhipova (Scientific  · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Coronavirus._SARS-CoV-2.png",
+  "w": 330,
+  "h": 330
+ },
+ "math-science/environment-1": {
+  "src": "img/math-science/environment-1.webp",
+  "alt": "Climate change",
+  "credit": "NASA’s Scientific Visualization Studio, Key and Title by uploader (Eric Fisk) · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Change_in_Average_Temperature_With_Fahrenheit.svg",
+  "w": 500,
+  "h": 450
+ },
+ "math-science/environment-2": {
+  "src": "img/math-science/environment-2.webp",
+  "alt": "Montreal Protocol",
+  "credit": "NASA · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Ozone_Hole_2024_Update.webp",
+  "w": 500,
+  "h": 514
+ },
+ "math-science/environment-3": {
+  "src": "img/math-science/environment-3.webp",
+  "alt": "Ocean acidification",
+  "credit": "University of Hawaii, included in Ritchie, Roser, Mispy, Ortiz-Ospina. \"Measurin · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Mean-seawater-ph.png",
+  "w": 500,
+  "h": 353
+ },
+ "math-science/environment-4": {
+  "src": "img/math-science/environment-4.webp",
+  "alt": "Sustainability",
+  "credit": "Dietmar Rabich · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Beech_Forest_%28AU%29%2C_Great_Otway_National_Park%2C_Beauchamp_Falls_--_2019_--_1271.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "math-science/concepts-that-unlock-eve-1": {
+  "src": "img/math-science/concepts-that-unlock-eve-1.webp",
+  "alt": "Logarithm",
+  "credit": "Richard F. Lyon; 2021 raster redraw by Jacobolus; SVG reconstruction: PJ Geest ( · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Logarithm_plots_-_vector_reconstruction.svg",
+  "w": 330,
+  "h": 251
+ },
+ "math-science/concepts-that-unlock-eve-2": {
+  "src": "img/math-science/concepts-that-unlock-eve-2.webp",
+  "alt": "Energy conservation",
+  "credit": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com] · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:El-v-01_ubt.jpeg",
+  "w": 500,
+  "h": 208
+ },
+ "math-science/concepts-that-unlock-eve-3": {
+  "src": "img/math-science/concepts-that-unlock-eve-3.webp",
+  "alt": "Photosynthesis",
+  "credit": "At09kg, Wattcle, Nefronus\n\nAt09kg: original\nWattcle: vector graphics\nNefronus: r · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Photosynthesis_en.svg",
+  "w": 330,
+  "h": 330
+ },
+ "math-science/concepts-that-unlock-eve-4": {
+  "src": "img/math-science/concepts-that-unlock-eve-4.webp",
+  "alt": "Golden ratio",
+  "credit": "Traced by Stannered · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Golden_ratio_line.svg",
+  "w": 500,
+  "h": 289
+ },
+ "micro-macroeconomics/microeconomics-1": {
+  "src": "img/micro-macroeconomics/microeconomics-1.webp",
+  "alt": "Economic surplus",
+  "credit": "User:SilverStar · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Economic-surpluses.svg",
+  "w": 500,
+  "h": 500
+ },
+ "micro-macroeconomics/microeconomics-2": {
+  "src": "img/micro-macroeconomics/microeconomics-2.webp",
+  "alt": "Information asymmetry",
+  "credit": "Belbury · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Information_asymmetry.svg",
+  "w": 330,
+  "h": 337
+ },
+ "micro-macroeconomics/microeconomics-3": {
+  "src": "img/micro-macroeconomics/microeconomics-3.webp",
+  "alt": "Price floor",
+  "credit": "The All-Nite Images from NY, NY, USA · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Fight_for_%2415_on_4-15_%2817161520871%29.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "micro-macroeconomics/microeconomics-4": {
+  "src": "img/micro-macroeconomics/microeconomics-4.webp",
+  "alt": "Price discrimination",
+  "credit": "Dr. Chinchu C. · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Note_from_Restaurant_Owner_Offering_free_meals_to_thosewho_can%27t_pay.jpg",
+  "w": 330,
+  "h": 402
+ },
+ "micro-macroeconomics/microeconomics-5": {
+  "src": "img/micro-macroeconomics/microeconomics-5.webp",
+  "alt": "Adverse selection",
+  "credit": "Kyleisbidayuh · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Cycle_of_market_breakdown_from_adverse_selection.png",
+  "w": 500,
+  "h": 377
+ },
+ "micro-macroeconomics/macroeconomics-1": {
+  "src": "img/micro-macroeconomics/macroeconomics-1.webp",
+  "alt": "Unemployment",
+  "credit": "ILO Modelled Estimates, via World Bank (2026) – processed by Our World in Data · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Unemployment_rate%2C_World%2C_2025_%28cropped%29.svg",
+  "w": 500,
+  "h": 308
+ },
+ "micro-macroeconomics/macroeconomics-2": {
+  "src": "img/micro-macroeconomics/macroeconomics-2.webp",
+  "alt": "Economic growth",
+  "credit": "Ben Moore · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Historic_world_GDP_per_capita.svg",
+  "w": 330,
+  "h": 275
+ },
+ "micro-macroeconomics/macroeconomics-3": {
+  "src": "img/micro-macroeconomics/macroeconomics-3.webp",
+  "alt": "Consumer price index",
+  "credit": "HudecEmil · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Consumer_price_index_2024_relative_to_2010.svg",
+  "w": 500,
+  "h": 254
+ },
+ "micro-macroeconomics/macroeconomics-4": {
+  "src": "img/micro-macroeconomics/macroeconomics-4.webp",
+  "alt": "Money creation",
+  "credit": "Iain Hector · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Community_Noun_project_39956.svg",
+  "w": 500,
+  "h": 527
+ },
+ "military-history-strategy/battles-campaigns-1": {
+  "src": "img/military-history-strategy/battles-campaigns-1.webp",
+  "alt": "Thermopylae",
+  "credit": "Fkerasar · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Thermopylae_ancient_coastline_large.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "military-history-strategy/strategy-concepts-1": {
+  "src": "img/military-history-strategy/strategy-concepts-1.webp",
+  "alt": "Combined arms",
+  "credit": "Photo by Spc. Jensen Guillory · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:M2_Bradley_Infantry_Fighting_Vehicles_in_Northeast_Syria_2020.jpg",
+  "w": 500,
+  "h": 358
+ },
+ "military-history-strategy/strategy-concepts-2": {
+  "src": "img/military-history-strategy/strategy-concepts-2.webp",
+  "alt": "Dreadnought",
+  "credit": "Adam Cuerden · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:HMS_Dreadnought_1906_H61017.jpg",
+  "w": 500,
+  "h": 376
+ },
+ "military-history-strategy/deep-dive-more-war-1": {
+  "src": "img/military-history-strategy/deep-dive-more-war-1.webp",
+  "alt": "Roman legion",
+  "credit": "User:Andrein · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Roman_Empire_125.png",
+  "w": 500,
+  "h": 416
+ },
+ "military-history-strategy/deep-dive-more-war-2": {
+  "src": "img/military-history-strategy/deep-dive-more-war-2.webp",
+  "alt": "Navy",
+  "credit": "U.S. Navy/Mass Communication Specialist 1st Class Michael Sandberg · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Hermione_being_escorted_by_the_USS_Mitscher_%28DDG-57%29_%281%29.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "military-history-strategy/deep-dive-more-war-3": {
+  "src": "img/military-history-strategy/deep-dive-more-war-3.webp",
+  "alt": "Airpower",
+  "credit": "Dropping k · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_Andrews_Air-force_Base.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "military-history-strategy/extra-depth-ii-1": {
+  "src": "img/military-history-strategy/extra-depth-ii-1.webp",
+  "alt": "Center of mass",
+  "credit": "APN MJM · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Bird_toy_showing_center_of_gravity.jpg",
+  "w": 330,
+  "h": 330
+ },
+ "military-history-strategy/extra-depth-ii-2": {
+  "src": "img/military-history-strategy/extra-depth-ii-2.webp",
+  "alt": "Cannae",
+  "credit": "Luigi Capozzi (Habemusluigi at Italian Wikipedia) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Canne2.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "military-history-strategy/extra-depth-ii-3": {
+  "src": "img/military-history-strategy/extra-depth-ii-3.webp",
+  "alt": "Total war",
+  "credit": "Creator:Tadeusz Cyprian · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Cyprian_War.jpg",
+  "w": 330,
+  "h": 430
+ },
+ "military-history-strategy/extra-depth-ii-4": {
+  "src": "img/military-history-strategy/extra-depth-ii-4.webp",
+  "alt": "Verdun",
+  "credit": "Aimelaime · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Porte_Verdun.JPG",
+  "w": 500,
+  "h": 210
+ },
+ "military-history-strategy/extra-depth-ii-5": {
+  "src": "img/military-history-strategy/extra-depth-ii-5.webp",
+  "alt": "Counterinsurgency",
+  "credit": "LCpl. Tommy Bellegarde; cropped by Beyond My Ken (talk) 14:22, 14 April 2010 (UT · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:6th_Marine_Rgt._on_patrol_in_Marja_2010-02-22_crop.jpg",
+  "w": 500,
+  "h": 463
+ },
+ "military-logistics-basing/logistics-1": {
+  "src": "img/military-logistics-basing/logistics-1.webp",
+  "alt": "Port",
+  "credit": "cezzie901 · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:View_of_Nam_Harbor_from_Busan_Tower.jpg",
+  "w": 500,
+  "h": 298
+ },
+ "military-logistics-basing/basing-power-projection-1": {
+  "src": "img/military-logistics-basing/basing-power-projection-1.webp",
+  "alt": "Aircraft carrier",
+  "credit": "U.S. Navy/PH3 Alta I. Cutler · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Fleet_5_nations.jpg",
+  "w": 500,
+  "h": 305
+ },
+ "military-logistics-basing/supply-reach-1": {
+  "src": "img/military-logistics-basing/supply-reach-1.webp",
+  "alt": "Diego Garcia",
+  "credit": "European Space Agency / CNES · Attribution",
+  "link": "https://commons.wikimedia.org/wiki/File:Diego_Garcia_photographi%C3%A9_par_le_satellite_Sentinel_2.jpg",
+  "w": 500,
+  "h": 508
+ },
+ "military-logistics-basing/supply-reach-2": {
+  "src": "img/military-logistics-basing/supply-reach-2.webp",
+  "alt": "French invasion of Russia",
+  "credit": "Albrecht Adam · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:IV_corpo_durante_la_campagna_di_Russia.jpg",
+  "w": 500,
+  "h": 351
+ },
+ "military-logistics-basing/deep-dive-supply-bases-r-1": {
+  "src": "img/military-logistics-basing/deep-dive-supply-bases-r-1.webp",
+  "alt": "Pipeline",
+  "credit": "GordonJ86 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:HDPE_Pipeline_in_a_harsh_Australian_environment.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "military-logistics-basing/deep-dive-supply-bases-r-2": {
+  "src": "img/military-logistics-basing/deep-dive-supply-bases-r-2.webp",
+  "alt": "Logistics",
+  "credit": "Tomwsulcer · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "military-logistics-basing/deep-dive-supply-bases-r-3": {
+  "src": "img/military-logistics-basing/deep-dive-supply-bases-r-3.webp",
+  "alt": "Conscription",
+  "credit": "Mysid · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Conscription_map_of_the_world.svg",
+  "w": 500,
+  "h": 222
+ },
+ "military-logistics-basing/extra-depth-ii-1": {
+  "src": "img/military-logistics-basing/extra-depth-ii-1.webp",
+  "alt": "Forward operating base",
+  "credit": "author not given · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Forward_Operating_Base_Logar%2C_Afghanistan.jpg",
+  "w": 500,
+  "h": 335
+ },
+ "military-logistics-basing/extra-depth-ii-2": {
+  "src": "img/military-logistics-basing/extra-depth-ii-2.webp",
+  "alt": "Airlift",
+  "credit": "U.S. Air Force photo by Tech. Sgt. Charlie Miller · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:C5_galaxy.jpg",
+  "w": 500,
+  "h": 332
+ },
+ "military-logistics-basing/extra-depth-ii-3": {
+  "src": "img/military-logistics-basing/extra-depth-ii-3.webp",
+  "alt": "Ammunition",
+  "credit": "SSgt Jeremy Lock, USAF · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:A_close_up_of_0.50_Caliber_%2812.7_mm%29_Browning_Ball_M33_Ammunition_loaded_onto_a_Browning_M2_HB_0.50_caliber_heavy_machine.JPEG",
+  "w": 420,
+  "h": 640
+ },
+ "military-logistics-basing/extra-depth-ii-4": {
+  "src": "img/military-logistics-basing/extra-depth-ii-4.webp",
+  "alt": "CFB Halifax",
+  "credit": "RoskovaQc · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:CFB_Halifax_Dockyard_view_from_Darthmouth.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "molecular-biology-genetics-immun/molecular-biology-geneti-1": {
+  "src": "img/molecular-biology-genetics-immun/molecular-biology-geneti-1.webp",
+  "alt": "DNA replication",
+  "credit": "Madprime · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:DNA_replication_split.svg",
+  "w": 317,
+  "h": 640
+ },
+ "molecular-biology-genetics-immun/molecular-biology-geneti-2": {
+  "src": "img/molecular-biology-genetics-immun/molecular-biology-geneti-2.webp",
+  "alt": "Regulation of gene expression",
+  "credit": "Ali Zifan 03:07, 10 July 2016 (UTC) · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Regulation_of_gene_expression_by_steroid_hormone_receptor.svg",
+  "w": 500,
+  "h": 625
+ },
+ "molecular-biology-genetics-immun/immunology-1": {
+  "src": "img/molecular-biology-genetics-immun/immunology-1.webp",
+  "alt": "T cell",
+  "credit": "Otosakanum2 · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:T-cell_and_microvillus.png",
+  "w": 500,
+  "h": 478
+ },
+ "molecular-biology-genetics-immun/immunology-2": {
+  "src": "img/molecular-biology-genetics-immun/immunology-2.webp",
+  "alt": "Herd immunity",
+  "credit": "Tkarcher · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Herd_immunity.svg",
+  "w": 330,
+  "h": 406
+ },
+ "molecular-biology-genetics-immun/deep-dive-more-molecular-1": {
+  "src": "img/molecular-biology-genetics-immun/deep-dive-more-molecular-1.webp",
+  "alt": "Gel electrophoresis",
+  "credit": "Jeffrey M. Vinocur · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Gel_electrophoresis_apparatus.JPG",
+  "w": 500,
+  "h": 639
+ },
+ "molecular-biology-genetics-immun/deep-dive-more-molecular-2": {
+  "src": "img/molecular-biology-genetics-immun/deep-dive-more-molecular-2.webp",
+  "alt": "Autoimmune disease",
+  "credit": "Doktorinternet · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Lupusfoto.jpg",
+  "w": 500,
+  "h": 500
+ },
+ "molecular-biology-genetics-immun/extra-depth-ii-1": {
+  "src": "img/molecular-biology-genetics-immun/extra-depth-ii-1.webp",
+  "alt": "Base pair",
+  "credit": "Darryl Leja for the National Human Genome Research Institute · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:DNA_base-pair_diagram.jpg",
+  "w": 500,
+  "h": 281
+ },
+ "molecular-biology-genetics-immun/extra-depth-ii-2": {
+  "src": "img/molecular-biology-genetics-immun/extra-depth-ii-2.webp",
+  "alt": "Polymerase",
+  "credit": "Lijealso · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Taq_polimerase.png",
+  "w": 330,
+  "h": 247
+ },
+ "molecular-biology-genetics-immun/extra-depth-ii-3": {
+  "src": "img/molecular-biology-genetics-immun/extra-depth-ii-3.webp",
+  "alt": "Sex chromosome",
+  "credit": "Janice Y Ahn, Jeannie T Lee · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Mice_X_Y_chromosomes.jpg",
+  "w": 500,
+  "h": 275
+ },
+ "molecular-biology-genetics-immun/extra-depth-ii-4": {
+  "src": "img/molecular-biology-genetics-immun/extra-depth-ii-4.webp",
+  "alt": "Whole genome sequencing",
+  "credit": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  Non · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Human_karyotype_with_bands_and_sub-bands.png",
+  "w": 387,
+  "h": 640
+ },
+ "molecular-biology-genetics-immun/extra-depth-ii-5": {
+  "src": "img/molecular-biology-genetics-immun/extra-depth-ii-5.webp",
+  "alt": "B cell",
+  "credit": "Blausen Medical · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Blausen_0624_Lymphocyte_B_cell_%28crop%29.png",
+  "w": 330,
+  "h": 320
+ },
+ "morality-ethics/moral-vocabulary-1": {
+  "src": "img/morality-ethics/moral-vocabulary-1.webp",
+  "alt": "Justice",
+  "credit": "Ing.Arch.Stanislav Sůva - Sculptor: Lajoš Biró · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Justice_Statue_Iran.jpg",
+  "w": 330,
+  "h": 456
+ },
+ "morality-ethics/moral-vocabulary-2": {
+  "src": "img/morality-ethics/moral-vocabulary-2.webp",
+  "alt": "Duty",
+  "credit": "Edmund Blair Leighton · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Leighton-Duty-1883.jpg",
+  "w": 435,
+  "h": 640
+ },
+ "morality-ethics/moral-vocabulary-5": {
+  "src": "img/morality-ethics/moral-vocabulary-5.webp",
+  "alt": "Normative ethics",
+  "credit": "John Stuart Mill · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Utilitarism.jpg",
+  "w": 358,
+  "h": 640
+ },
+ "morality-ethics/ethical-theories-2": {
+  "src": "img/morality-ethics/ethical-theories-2.webp",
+  "alt": "Social contract",
+  "credit": "Abraham Bosse · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg",
+  "w": 402,
+  "h": 640
+ },
+ "morality-ethics/ethical-theories-3": {
+  "src": "img/morality-ethics/ethical-theories-3.webp",
+  "alt": "Divine command theory",
+  "credit": "Philippe de Champaigne · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg",
+  "w": 330,
+  "h": 421
+ },
+ "morality-ethics/ethical-theories-4": {
+  "src": "img/morality-ethics/ethical-theories-4.webp",
+  "alt": "Confucianism",
+  "credit": "Aethelwolf Emsworth. · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:%E6%9C%A8%E9%90%B8_---_Confucian_wooden-clapper_bell.svg",
+  "w": 330,
+  "h": 330
+ },
+ "morality-ethics/ethical-theories-5": {
+  "src": "img/morality-ethics/ethical-theories-5.webp",
+  "alt": "Speciesism",
+  "credit": "DALIBRI · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hof_-_Oberviechtach_006.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "morality-ethics/thought-experiments-1": {
+  "src": "img/morality-ethics/thought-experiments-1.webp",
+  "alt": "Original position",
+  "credit": "Belbury · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Veil_of_Ignorance.svg",
+  "w": 330,
+  "h": 252
+ },
+ "morality-ethics/thought-experiments-2": {
+  "src": "img/morality-ethics/thought-experiments-2.webp",
+  "alt": "Lifeboat ethics",
+  "credit": "Louis Ogden · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Titanic_lifeboat.jpg",
+  "w": 500,
+  "h": 339
+ },
+ "morality-ethics/thought-experiments-3": {
+  "src": "img/morality-ethics/thought-experiments-3.webp",
+  "alt": "Euthyphro dilemma",
+  "credit": "Leonidas Drosis · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:%CE%A3%CF%89%CE%BA%CF%81%CE%AC%CF%84%CE%B7%CF%82%2C_%CE%91%CE%BA%CE%B1%CE%B4%CE%B7%CE%BC%CE%AF%CE%B1_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD_6616.jpg",
+  "w": 491,
+  "h": 640
+ },
+ "morality-ethics/thought-experiments-4": {
+  "src": "img/morality-ethics/thought-experiments-4.webp",
+  "alt": "Pascal's wager",
+  "credit": "unknown; a copy of the painting of François II Quesnel, which was made for Gérar · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG",
+  "w": 500,
+  "h": 596
+ },
+ "morality-ethics/applied-ethics-1": {
+  "src": "img/morality-ethics/applied-ethics-1.webp",
+  "alt": "Assisted suicide",
+  "credit": "Vgonzalez630 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Legality_of_assisted_suicide.svg",
+  "w": 500,
+  "h": 257
+ },
+ "morality-ethics/applied-ethics-2": {
+  "src": "img/morality-ethics/applied-ethics-2.webp",
+  "alt": "Self-driving car",
+  "credit": "Phillip Pessar · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell%2C_Miami_April_2026.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "morality-ethics/applied-ethics-3": {
+  "src": "img/morality-ethics/applied-ethics-3.webp",
+  "alt": "Torture",
+  "credit": "Unknown authorUnknown author or not provided · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Thuong_Duc%2C_Vietnam_-_A_Viet_Cong_prisoner_awaits_interrogation_at_the_A-109_Special_Forces_Detachment_in_Thuong_-_NARA_-_531447.jpg",
+  "w": 500,
+  "h": 335
+ },
+ "morality-ethics/applied-ethics-5": {
+  "src": "img/morality-ethics/applied-ethics-5.webp",
+  "alt": "Human cloning",
+  "credit": "Kaidor · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_development_and_the_ways_to_rejuvenate_cells_-_en.svg",
+  "w": 500,
+  "h": 349
+ },
+ "negotiation-body-language/persuasion-signals-1": {
+  "src": "img/negotiation-body-language/persuasion-signals-1.webp",
+  "alt": "Silence",
+  "credit": "Anonymous (Faras)Unknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Faras_Saint_Anne_%28detail%29.jpg",
+  "w": 330,
+  "h": 509
+ },
+ "negotiation-body-language/persuasion-signals-2": {
+  "src": "img/negotiation-body-language/persuasion-signals-2.webp",
+  "alt": "Mirroring",
+  "credit": "Unknown authorUnknown author or not provided · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Matera%2C_Italy._Still_unaware_of_despair%2C_a_small_boy_of_Matera%2C_Italy%2C_unconsciously_repeats_the_gesture_of_his..._-_NARA_-_541739.tif",
+  "w": 330,
+  "h": 403
+ },
+ "negotiation-body-language/persuasion-signals-3": {
+  "src": "img/negotiation-body-language/persuasion-signals-3.webp",
+  "alt": "Microexpression",
+  "credit": "Dixy52 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Emotions_microexpressions.svg",
+  "w": 330,
+  "h": 319
+ },
+ "negotiation-body-language/extra-depth-ii-1": {
+  "src": "img/negotiation-body-language/extra-depth-ii-1.webp",
+  "alt": "Anchor",
+  "credit": "Radomil · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Kotwica_SS_Pozna%C5%84.JPG",
+  "w": 330,
+  "h": 269
+ },
+ "negotiation-body-language/extra-depth-ii-2": {
+  "src": "img/negotiation-body-language/extra-depth-ii-2.webp",
+  "alt": "Active listening",
+  "credit": "U3213549 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Active_listening.png",
+  "w": 330,
+  "h": 233
+ },
+ "negotiation-body-language/extra-depth-ii-3": {
+  "src": "img/negotiation-body-language/extra-depth-ii-3.webp",
+  "alt": "Nibble",
+  "credit": "Incnis Mrsi · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Octets_in_CP866_ordered_by_nibbles.png",
+  "w": 500,
+  "h": 500
+ },
+ "negotiation-body-language/extra-depth-ii-4": {
+  "src": "img/negotiation-body-language/extra-depth-ii-4.webp",
+  "alt": "Eye contact",
+  "credit": "Coyau · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:La_Diseuse_de_bonne_aventure%2C_Caravaggio_%28Louvre_INV_55%29_02.jpg",
+  "w": 500,
+  "h": 364
+ },
+ "negotiation-body-language/extra-depth-ii-5": {
+  "src": "img/negotiation-body-language/extra-depth-ii-5.webp",
+  "alt": "Human voice",
+  "credit": "Dvortygirl, Mysid · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Human_voice_spectrogram.jpg",
+  "w": 500,
+  "h": 332
+ },
+ "neural-networks-deep-learning/foundations-neurons-laye-1": {
+  "src": "img/neural-networks-deep-learning/foundations-neurons-laye-1.webp",
+  "alt": "Rectified linear unit",
+  "credit": "Ringdongdang · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:ReLU_and_GELU.svg",
+  "w": 500,
+  "h": 416
+ },
+ "neural-networks-deep-learning/foundations-neurons-laye-2": {
+  "src": "img/neural-networks-deep-learning/foundations-neurons-laye-2.webp",
+  "alt": "Forward pass",
+  "credit": "Pierre-Yves Beaudouin · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:20130310_-_Molosses_vs_Spartiates_-_024.jpg",
+  "w": 330,
+  "h": 495
+ },
+ "neural-networks-deep-learning/training-how-networks-le-1": {
+  "src": "img/neural-networks-deep-learning/training-how-networks-le-1.webp",
+  "alt": "Loss function",
+  "credit": "M.Zkuba · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Comparison_of_loss_functions.png",
+  "w": 500,
+  "h": 262
+ },
+ "neural-networks-deep-learning/training-how-networks-le-2": {
+  "src": "img/neural-networks-deep-learning/training-how-networks-le-2.webp",
+  "alt": "Overfitting",
+  "credit": "Chabacano · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Overfitting.svg",
+  "w": 500,
+  "h": 500
+ },
+ "neural-networks-deep-learning/architectures-1": {
+  "src": "img/neural-networks-deep-learning/architectures-1.webp",
+  "alt": "Convolution",
+  "credit": "Cmglee · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Comparison_convolution_correlation.svg",
+  "w": 330,
+  "h": 248
+ },
+ "neural-networks-deep-learning/architectures-2": {
+  "src": "img/neural-networks-deep-learning/architectures-2.webp",
+  "alt": "Residual neural network",
+  "credit": "Cosmia Nebula · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:ResBlock-stream.svg",
+  "w": 492,
+  "h": 640
+ },
+ "neural-networks-deep-learning/language-models-modern-a-1": {
+  "src": "img/neural-networks-deep-learning/language-models-modern-a-1.webp",
+  "alt": "Reinforcement learning from human feedback",
+  "credit": "PopoDameron · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:RLHF_diagram.svg",
+  "w": 330,
+  "h": 236
+ },
+ "neural-networks-deep-learning/language-models-modern-a-2": {
+  "src": "img/neural-networks-deep-learning/language-models-modern-a-2.webp",
+  "alt": "Temperature",
+  "credit": "User:Greg_L on English wikipedia, uploaded to commons by User:Frokor · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Thermally_Agitated_Molecule.gif",
+  "w": 330,
+  "h": 330
+ },
+ "neural-networks-deep-learning/evaluation-practice-1": {
+  "src": "img/neural-networks-deep-learning/evaluation-practice-1.webp",
+  "alt": "Accuracy and precision",
+  "credit": "Pekaje at English Wikipedia · GFDL",
+  "link": "https://commons.wikimedia.org/wiki/File:Accuracy_and_precision.svg",
+  "w": 330,
+  "h": 178
  }
 }

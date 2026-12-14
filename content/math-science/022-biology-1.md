@@ -2,7 +2,7 @@
 id: biology-1
 title: Cell theory, Prokaryotes vs eukaryotes and Organelles
 unit: biology
-visuals: cmap:Cell theory ; Prokaryotes vs eukaryotes ; Organelles ; DNA ; Genes and chromosomes ; RNA and protein synthesis ; Mendelian inheritance ; Mutation | links
+visuals: photo:Cell theory | links
 ---
 
 ## Why it matters

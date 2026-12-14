@@ -2,7 +2,7 @@
 id: deep-dive-more-body-1
 title: Cardiac cycle, Blood pressure and Pulmonary circulation
 unit: deep-dive-more-body
-visuals: cmap:Cardiac cycle ; Blood pressure ; Pulmonary circulation ; Gas exchange ; Neuron ; Synapse ; Reflex arc | links
+visuals: photo:Cardiac cycle | links
 photo_from: human-anatomy-physiology/deep-dive-more-body-1
 ---
 

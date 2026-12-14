@@ -2,7 +2,7 @@
 id: argument-and-logic-vocab-1
 title: Argument, Premise and Conclusion
 unit: argument-and-logic-vocab
-visuals: cmap:Argument ; Premise ; Conclusion ; Deductive argument ; Inductive argument ; Abductive reasoning ; Valid argument ; Sound argument | links
+visuals: photo:Argument | links
 ---
 
 ## Why it matters

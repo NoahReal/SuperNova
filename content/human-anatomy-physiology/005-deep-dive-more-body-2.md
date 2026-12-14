@@ -2,7 +2,7 @@
 id: deep-dive-more-body-2
 title: Endocrine system, Insulin and Kidney function
 unit: deep-dive-more-body
-visuals: cmap:Endocrine system ; Insulin ; Kidney function ; Digestive enzymes ; Small intestine ; Liver ; Skeletal muscle | links
+visuals: photo:Assessment of kidney function | links
 builds_on: deep-dive-more-body-1
 ---
 

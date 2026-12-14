@@ -2,7 +2,7 @@
 id: environment-4
 title: Sustainability, Carbon footprint and Circular economy
 unit: environment
-visuals: cmap:Sustainability ; Carbon footprint ; Circular economy ; Wildfires ; Post-tropical storms (Fiona 2022) | map:Canada | links
+visuals: photo:Sustainability | map:Canada | links
 builds_on: environment-3
 ---
 

@@ -2,7 +2,7 @@
 id: key-elements-2
 title: Sodium, Aluminum and Silicon
 unit: key-elements
-visuals: cmap:Sodium ; Aluminum ; Silicon ; Phosphorus ; Sulfur ; Chlorine ; Potassium | links
+visuals: photo:Sodium | links
 builds_on: key-elements-1
 ---
 

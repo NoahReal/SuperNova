@@ -2,7 +2,7 @@
 id: argument-and-logic-vocab-5
 title: Counterexample, Occam's razor and Hanlon's razor
 unit: argument-and-logic-vocab
-visuals: cmap:Counterexample ; Occam's razor ; Hanlon's razor ; Hitchens's razor ; Sagan standard ; Falsifiability ; Argument from analogy ; Inference to the best explanation | links
+visuals: photo:Occam's razor | links
 builds_on: argument-and-logic-vocab-4
 ---
 

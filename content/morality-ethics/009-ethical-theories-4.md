@@ -2,7 +2,7 @@
 id: ethical-theories-4
 title: Prescriptivism, Existentialist ethics and Stoic ethics
 unit: ethical-theories
-visuals: cmap:Prescriptivism ; Existentialist ethics ; Stoic ethics ; Confucian ethics ; Buddhist ethics ; Hedonism ; Capabilities approach ; Effective altruism | links
+visuals: photo:Confucianism | links
 builds_on: ethical-theories-3
 ---
 

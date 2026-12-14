@@ -2,7 +2,7 @@
 id: math-concepts-3
 title: Calculus, Limits and Infinity
 unit: math-concepts
-visuals: cmap:Calculus ; Limits ; Infinity ; Set theory ; Probability ; Statistics ; Normal distribution ; Correlation vs causation | links
+visuals: photo:Infinity | links
 builds_on: math-concepts-2
 ---
 

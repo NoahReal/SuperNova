@@ -2,7 +2,7 @@
 id: famous-monuments-13
 title: Fushimi Inari Shrine, Fushimi Inari Shrine: what it is and Kinkaku-ji
 unit: famous-monuments
-visuals: cmap:Fushimi Inari Shrine ; Fushimi Inari Shrine: what it is ; Kinkaku-ji ; Kinkaku-ji: what it is ; Kiyomizu-dera ; Kiyomizu-dera: what it is ; Osaka Castle ; Osaka Castle: what it is | map:South Korea ; North Korea ; Thailand ; Mongolia ; Cambodia ; Vietnam ; Japan ; China | links
+visuals: photo:Fushimi Inari-taisha | map:South Korea ; North Korea ; Thailand ; Mongolia ; Cambodia ; Vietnam ; Japan ; China | links
 builds_on: famous-monuments-12
 ---
 

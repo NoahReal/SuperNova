@@ -2,7 +2,7 @@
 id: argument-and-logic-vocab-3
 title: Tautology, Contradiction and Necessary condition
 unit: argument-and-logic-vocab
-visuals: cmap:Tautology ; Contradiction ; Necessary condition ; Sufficient condition ; Law of non-contradiction ; Law of excluded middle ; Law of identity ; De Morgan's laws | links
+visuals: photo:Contradiction | links
 builds_on: argument-and-logic-vocab-2
 ---
 

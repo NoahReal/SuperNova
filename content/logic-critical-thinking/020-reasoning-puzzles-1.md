@@ -2,7 +2,7 @@
 id: reasoning-puzzles-1
 title: Bat and ball, Machines and Lily pads
 unit: reasoning-puzzles
-visuals: cmap:Bat and ball ; Machines ; Lily pads ; Race position ; Handshakes ; Day puzzle ; Monty Hall ; Clock angle | links
+visuals: photo:Bat | links
 photo_from: logic-iq-training/reasoning-puzzles-1
 ---
 

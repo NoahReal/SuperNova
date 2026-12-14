@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Diplomacy, Embassy and Consulate
 unit: extra-depth-ii
-visuals: cmap:Diplomacy ; Embassy ; Consulate ; Vienna Convention ; Persona non grata ; Treaty ; Soft power ; Hard power | links
+visuals: photo:Diplomacy | links
 builds_on: extra-depth-ii-2
 ---
 

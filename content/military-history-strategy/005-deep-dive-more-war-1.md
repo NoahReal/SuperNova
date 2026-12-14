@@ -2,7 +2,7 @@
 id: deep-dive-more-war-1
 title: Clausewitz, Sun Tzu and Phalanx
 unit: deep-dive-more-war
-visuals: cmap:Clausewitz ; Sun Tzu ; Phalanx ; Roman legion ; Gunpowder ; Napoleonic warfare | links
+visuals: photo:Roman legion | links
 ---
 
 ## Why it matters

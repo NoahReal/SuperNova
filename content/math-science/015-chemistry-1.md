@@ -2,7 +2,7 @@
 id: chemistry-1
 title: Element, Periodic table and Atomic number
 unit: chemistry
-visuals: cmap:Element ; Periodic table ; Atomic number ; Isotope ; Ion ; Molecule / compound ; Ionic bond ; Covalent bond | links
+visuals: photo:Ion | links
 ---
 
 ## Why it matters

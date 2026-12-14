@@ -2,7 +2,7 @@
 id: immunology-1
 title: Innate vs adaptive, Antibody and T cells
 unit: immunology
-visuals: cmap:Innate vs adaptive ; Antibody ; T cells ; MHC ; Clonal selection ; Vaccination | links
+visuals: photo:T cell | links
 ---
 
 ## Why it matters

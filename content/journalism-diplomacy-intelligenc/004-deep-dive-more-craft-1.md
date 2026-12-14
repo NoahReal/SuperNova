@@ -2,7 +2,7 @@
 id: deep-dive-more-craft-1
 title: Attribution, Libel and Fact-checking
 unit: deep-dive-more-craft
-visuals: cmap:Attribution ; Libel ; Fact-checking ; Press freedom ; Embargo ; Diplomatic immunity | links
+visuals: photo:Diplomatic immunity | links
 ---
 
 ## Why it matters

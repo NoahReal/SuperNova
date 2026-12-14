@@ -2,7 +2,7 @@
 id: ports-fleets-1
 title: Containerization, Ultra-large container ships and Flag of convenience
 unit: ports-fleets
-visuals: cmap:Containerization ; Ultra-large container ships ; Flag of convenience ; Alliances in liner shipping ; Panama Canal ; Bab el-Mandeb ; Bunker fuel ; Dry bulk shipping | map:Liberia ; Panama | links
+visuals: photo:Heavy fuel oil | map:Liberia ; Panama | links
 ---
 
 ## Why it matters

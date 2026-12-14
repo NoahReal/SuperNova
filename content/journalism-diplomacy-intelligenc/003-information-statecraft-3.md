@@ -2,7 +2,7 @@
 id: information-statecraft-3
 title: Intelligence failures, Counterintelligence and Propaganda
 unit: information-statecraft
-visuals: cmap:Intelligence failures ; Counterintelligence ; Propaganda ; Press conference tactics ; Leak dynamics ; Treaty ratification ; International mediation ; Soft power diplomacy | map:Iraq | links
+visuals: photo:Counterintelligence | map:Iraq | links
 builds_on: information-statecraft-2
 ---
 

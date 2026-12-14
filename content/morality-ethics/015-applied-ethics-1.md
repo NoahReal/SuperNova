@@ -2,7 +2,7 @@
 id: applied-ethics-1
 title: Medical assistance in dying (MAID), Abortion and Capital punishment
 unit: applied-ethics
-visuals: cmap:Medical assistance in dying (MAID) ; Abortion ; Capital punishment ; Animal testing ; Eating meat ; Gene editing (CRISPR) ; AI and automation ethics | map:Canada | links
+visuals: photo:Assisted suicide | map:Canada | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Track two, Summit and Sanctions
 unit: extra-depth-ii
-visuals: cmap:Track two ; Summit ; Sanctions ; Mediation ; Intelligence cycle ; HUMINT ; SIGINT ; OSINT | links
+visuals: photo:Summit | links
 builds_on: extra-depth-ii-3
 ---
 

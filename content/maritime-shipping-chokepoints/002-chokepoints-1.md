@@ -2,7 +2,7 @@
 id: chokepoints-1
 title: Suez Canal, Panama Canal locks and Strait of Hormuz
 unit: chokepoints
-visuals: cmap:Suez Canal ; Panama Canal locks ; Strait of Hormuz ; Strait of Malacca ; Bab-el-Mandeb ; Cape route and rerouting | map:Malaysia ; Panama ; Yemen ; China | links
+visuals: photo:Panama Canal locks | map:Malaysia ; Panama ; Yemen ; China | links
 ---
 
 ## Why it matters

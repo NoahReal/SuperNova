@@ -2,7 +2,7 @@
 id: everyday-phrases-ii-8
 title: Learning and Culture
 unit: everyday-phrases-ii
-visuals: cmap:Learning ; Culture | links
+visuals: photo:Culture | links
 builds_on: everyday-phrases-ii-7
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Homeostasis, Negative feedback and Heart chambers
 unit: extra-depth-ii
-visuals: cmap:Homeostasis ; Negative feedback ; Heart chambers ; Heart valves ; Systemic ; Pulmonary ; Arteries veins ; Capillaries | links
+visuals: photo:Homeostasis | links
 photo_from: human-anatomy-physiology/extra-depth-ii-1
 ---
 

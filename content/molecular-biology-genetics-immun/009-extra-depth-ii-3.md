@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Mendel, Linked genes and Sex chromosomes
 unit: extra-depth-ii
-visuals: cmap:Mendel ; Linked genes ; Sex chromosomes ; Sex-linked ; Epigenetics ; Gene regulation ; PCR ; Gel electrophoresis | links
+visuals: photo:Sex chromosome | links
 builds_on: extra-depth-ii-2
 ---
 

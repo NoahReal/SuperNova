@@ -2,7 +2,7 @@
 id: number-sequences-3
 title: Halving, Doubling gaps and Letter jump
 unit: number-sequences
-visuals: cmap:Halving ; Doubling gaps ; Letter jump ; Reverse letters ; Growing letter gaps ; Arithmetic sequences ; Geometric sequences | links
+visuals: photo:Division by two | links
 builds_on: number-sequences-2
 ---
 

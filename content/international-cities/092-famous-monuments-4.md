@@ -2,7 +2,7 @@
 id: famous-monuments-4
 title: Alcázar de Colón, Alcázar de Colón: what it is and Big Ben
 unit: famous-monuments
-visuals: cmap:Alcázar de Colón ; Alcázar de Colón: what it is ; Big Ben ; Big Ben: what it is ; Tower Bridge ; Tower Bridge: what it is ; London Eye ; London Eye: what it is | map:Dominican Republic ; United Kingdom ; France ; Italy | links
+visuals: photo:Alcázar de Colón | map:Dominican Republic ; United Kingdom ; France ; Italy | links
 builds_on: famous-monuments-3
 ---
 

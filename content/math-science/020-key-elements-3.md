@@ -2,7 +2,7 @@
 id: key-elements-3
 title: Calcium, Iron and Copper
 unit: key-elements
-visuals: cmap:Calcium ; Iron ; Copper ; Zinc ; Silver ; Tin ; Iodine | links
+visuals: photo:Calcium | links
 builds_on: key-elements-2
 ---
 

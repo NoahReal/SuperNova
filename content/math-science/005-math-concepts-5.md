@@ -2,7 +2,7 @@
 id: math-concepts-5
 title: Boolean logic, Gödel's incompleteness theorems and Euler's identity
 unit: math-concepts
-visuals: cmap:Boolean logic ; Gödel's incompleteness theorems ; Euler's identity ; P vs NP ; Riemann Hypothesis ; Fermat's Last Theorem ; Poincaré conjecture | links
+visuals: photo:Euler's identity | links
 builds_on: math-concepts-4
 ---
 

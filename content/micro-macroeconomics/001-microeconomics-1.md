@@ -2,7 +2,7 @@
 id: microeconomics-1
 title: Supply and demand, Elasticity and Consumer surplus
 unit: microeconomics
-visuals: cmap:Supply and demand ; Elasticity ; Consumer surplus ; Marginal cost ; Perfect competition ; Monopoly ; Oligopoly ; Externality | links
+visuals: photo:Economic surplus | links
 ---
 
 ## Why it matters

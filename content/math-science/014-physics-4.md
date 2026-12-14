@@ -2,7 +2,7 @@
 id: physics-4
 title: Atom structure, Nuclear fission and Nuclear fusion
 unit: physics
-visuals: cmap:Atom structure ; Nuclear fission ; Nuclear fusion ; Radioactivity ; Big Bang ; Black holes ; Dark matter and dark energy ; Absolute zero | links
+visuals: photo:Nuclear fusion | links
 builds_on: physics-3
 ---
 

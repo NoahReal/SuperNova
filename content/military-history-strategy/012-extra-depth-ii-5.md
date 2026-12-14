@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Counterinsurgency, Asymmetric war and Logistics
 unit: extra-depth-ii
-visuals: cmap:Counterinsurgency ; Asymmetric war ; Logistics ; Combined arms | links
+visuals: photo:Counterinsurgency | links
 builds_on: extra-depth-ii-4
 ---
 

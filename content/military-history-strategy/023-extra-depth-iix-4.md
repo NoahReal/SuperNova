@@ -2,7 +2,7 @@
 id: extra-depth-iix-4
 title: Napoleon, Hump and Anti-access
 unit: extra-depth-iix
-visuals: cmap:Napoleon ; Hump ; Anti-access ; NATO ; CFB Halifax ; Esquimalt ; Gagetown ; NORAD | map:Canada ; China | links
+visuals: photo:CFB Halifax | map:Canada ; China | links
 builds_on: extra-depth-iix-3
 photo_from: military-logistics-basing/extra-depth-ii-4
 ---

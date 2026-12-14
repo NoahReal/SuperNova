@@ -2,7 +2,7 @@
 id: concepts-that-unlock-eve-2
 title: Energy conservation, Entropy (deep dive) and Speed of light (deep dive)
 unit: concepts-that-unlock-eve
-visuals: cmap:Energy conservation ; Entropy (deep dive) ; Speed of light (deep dive) ; Relativity ; Quantum uncertainty ; Periodic table logic ; Plate tectonics | links
+visuals: photo:Energy conservation | links
 builds_on: concepts-that-unlock-eve-1
 ---
 

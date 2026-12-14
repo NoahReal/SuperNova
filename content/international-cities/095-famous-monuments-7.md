@@ -2,7 +2,7 @@
 id: famous-monuments-7
 title: Grand Place, Grand Place: what it is and Belfry of Bruges
 unit: famous-monuments
-visuals: cmap:Grand Place ; Grand Place: what it is ; Belfry of Bruges ; Belfry of Bruges: what it is ; The Little Mermaid ; The Little Mermaid: what it is ; Tivoli Gardens ; Tivoli Gardens: what it is | map:United Kingdom ; Ireland ; Iceland ; Finland ; Denmark ; Belgium ; Sweden ; Russia ; Norway | links
+visuals: photo:Grand-Place | map:United Kingdom ; Ireland ; Iceland ; Finland ; Denmark ; Belgium ; Sweden ; Russia ; Norway | links
 builds_on: famous-monuments-6
 ---
 

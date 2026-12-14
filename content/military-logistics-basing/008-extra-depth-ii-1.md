@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Logistics, Tooth to tail and Supply line
 unit: extra-depth-ii
-visuals: cmap:Logistics ; Tooth to tail ; Supply line ; Forward base ; Power projection ; Aircraft carrier ; Overseas bases ; Ramstein | map:Germany | links
+visuals: photo:Forward operating base | map:Germany | links
 ---
 
 ## Why it matters

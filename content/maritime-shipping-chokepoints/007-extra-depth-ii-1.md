@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Suez, Ever Given and Panama
 unit: extra-depth-ii
-visuals: cmap:Suez ; Ever Given ; Panama ; Neopanamax ; Malacca ; Hormuz ; Bab-el-Mandeb ; Bosphorus | map:Panama ; China ; Iran | links
+visuals: photo:Suez | map:Panama ; China ; Iran | links
 ---
 
 ## Why it matters

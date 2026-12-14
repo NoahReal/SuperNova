@@ -2,7 +2,7 @@
 id: deep-dive-supply-bases-r-3
 title: Conscription, Military alliances and Deterrence by denial
 unit: deep-dive-supply-bases-r
-visuals: cmap:Conscription ; Military alliances ; Deterrence by denial ; Arsenal of democracy ; Berlin airlift ; Ammunition stockpiles | map:Ukraine | links
+visuals: photo:Conscription | map:Ukraine | links
 builds_on: deep-dive-supply-bases-r-2
 photo_from: military-logistics-basing/deep-dive-supply-bases-r-3
 ---

@@ -2,7 +2,7 @@
 id: battles-campaigns-1
 title: Thermopylae, Cannae and Hastings
 unit: battles-campaigns
-visuals: cmap:Thermopylae ; Cannae ; Hastings ; Agincourt ; Lepanto ; Trafalgar ; Waterloo ; Gettysburg | links
+visuals: photo:Thermopylae | links
 ---
 
 ## Why it matters

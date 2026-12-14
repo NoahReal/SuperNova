@@ -2,7 +2,7 @@
 id: famous-monuments-14
 title: Imperial City, Imperial City: what it is and Marina Bay Sands
 unit: famous-monuments
-visuals: cmap:Imperial City ; Imperial City: what it is ; Marina Bay Sands ; Marina Bay Sands: what it is ; Merlion ; Merlion: what it is ; Gardens by the Bay ; Gardens by the Bay: what it is | map:Philippines ; Singapore ; Indonesia ; Australia ; Malaysia ; Cambodia ; Vietnam ; Myanmar ; Brunei ; Laos | links
+visuals: photo:Marina Bay Sands | map:Philippines ; Singapore ; Indonesia ; Australia ; Malaysia ; Cambodia ; Vietnam ; Myanmar ; Brunei ; Laos | links
 builds_on: famous-monuments-13
 ---
 

@@ -2,7 +2,7 @@
 id: number-sequences-1
 title: Doubling, Add three and Squares
 unit: number-sequences
-visuals: cmap:Doubling ; Add three ; Squares ; Fibonacci ; Growing gaps ; Triangular numbers ; Divide by three ; Primes | links
+visuals: photo:Square | links
 ---
 
 ## Why it matters

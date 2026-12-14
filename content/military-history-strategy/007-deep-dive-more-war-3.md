@@ -2,7 +2,7 @@
 id: deep-dive-more-war-3
 title: Air power, Logistics and Intelligence in war
 unit: deep-dive-more-war
-visuals: cmap:Air power ; Logistics ; Intelligence in war ; Cyber warfare ; Drones ; Hybrid warfare | links
+visuals: photo:Airpower | links
 builds_on: deep-dive-more-war-2
 ---
 

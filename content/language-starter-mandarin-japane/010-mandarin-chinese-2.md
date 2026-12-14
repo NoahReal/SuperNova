@@ -2,7 +2,7 @@
 id: mandarin-chinese-2
 title: Hello and thanks, Particles and Pinyin
 unit: mandarin-chinese
-visuals: cmap:Hello and thanks ; Particles ; Pinyin ; Chinese numbers | links
+visuals: photo:Particle | links
 builds_on: mandarin-chinese-1
 ---
 

@@ -2,7 +2,7 @@
 id: ethical-theories-5
 title: Libertarian ethics, Communitarianism and Land ethic
 unit: ethical-theories
-visuals: cmap:Libertarian ethics ; Communitarianism ; Land ethic ; Animal rights theory ; Speciesism ; Doctrine of double effect ; Particularism | links
+visuals: photo:Speciesism | links
 builds_on: ethical-theories-4
 ---
 

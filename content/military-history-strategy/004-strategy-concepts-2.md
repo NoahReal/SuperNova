@@ -2,7 +2,7 @@
 id: strategy-concepts-2
 title: Nuclear deterrence (deep dive), Dreadnought and Aircraft carriers (deep dive)
 unit: strategy-concepts
-visuals: cmap:Nuclear deterrence (deep dive) ; Dreadnought ; Aircraft carriers (deep dive) ; Siege warfare ; Asymmetric warfare ; Drones | map:Ukraine | links
+visuals: photo:Dreadnought | map:Ukraine | links
 builds_on: strategy-concepts-1
 ---
 

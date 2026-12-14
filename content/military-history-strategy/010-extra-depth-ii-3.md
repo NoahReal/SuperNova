@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Naval power, Trafalgar and Napoleon
 unit: extra-depth-ii
-visuals: cmap:Naval power ; Trafalgar ; Napoleon ; Waterloo ; Moscow 1812 ; Gettysburg ; Total war ; Somme | map:Russia | links
+visuals: photo:Total war | map:Russia | links
 builds_on: extra-depth-ii-2
 ---
 

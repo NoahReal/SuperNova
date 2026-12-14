@@ -2,7 +2,7 @@
 id: physics-2
 title: Entropy, Waves and Electromagnetic spectrum
 unit: physics
-visuals: cmap:Entropy ; Waves ; Electromagnetic spectrum ; Speed of light ; Electricity ; Magnetism ; Special relativity ; General relativity | links
+visuals: photo:Wave | links
 builds_on: physics-1
 ---
 

@@ -2,7 +2,7 @@
 id: environment-3
 title: Ocean acidification, Coral bleaching and Plastic pollution
 unit: environment
-visuals: cmap:Ocean acidification ; Coral bleaching ; Plastic pollution ; Air pollution ; Sea level rise ; Extinction and the sixth mass extinction ; Endangered species | links
+visuals: photo:Ocean acidification | links
 builds_on: environment-2
 ---
 

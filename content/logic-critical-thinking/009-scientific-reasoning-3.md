@@ -2,7 +2,7 @@
 id: scientific-reasoning-3
 title: Type I error, Type II error and Confidence interval
 unit: scientific-reasoning
-visuals: cmap:Type I error ; Type II error ; Confidence interval ; Regression to the mean ; Simpson's paradox ; Law of large numbers ; Hawthorne effect ; Null hypothesis | links
+visuals: photo:Regression toward the mean | links
 builds_on: scientific-reasoning-2
 ---
 

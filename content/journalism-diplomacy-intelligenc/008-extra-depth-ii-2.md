@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Press freedom, Editorial and Fact-checking
 unit: extra-depth-ii
-visuals: cmap:Press freedom ; Editorial ; Fact-checking ; Misinformation ; Media bias ; Wire service ; Embargo ; Shield law | links
+visuals: photo:Editorial | links
 builds_on: extra-depth-ii-1
 ---
 

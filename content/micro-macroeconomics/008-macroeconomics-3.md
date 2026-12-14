@@ -2,7 +2,7 @@
 id: macroeconomics-3
 title: Nominal vs real GDP, Inflation and CPI
 unit: macroeconomics
-visuals: cmap:Nominal vs real GDP ; Inflation ; CPI ; Unemployment rate ; Aggregate demand ; Aggregate supply ; Multiplier ; Monetary policy | links
+visuals: photo:Consumer price index | links
 builds_on: macroeconomics-2
 ---
 

@@ -2,7 +2,7 @@
 id: famous-monuments-15
 title: Parliament House, Parliament House: what it is and Uluru
 unit: famous-monuments
-visuals: cmap:Parliament House ; Parliament House: what it is ; Uluru ; Uluru: what it is ; Sky Tower ; Sky Tower: what it is ; Te Papa ; Te Papa: what it is | map:New Zealand ; Uzbekistan ; Kazakhstan ; Australia ; Georgia ; Armenia ; Russia | links
+visuals: photo:Te Papa | map:New Zealand ; Uzbekistan ; Kazakhstan ; Australia ; Georgia ; Armenia ; Russia | links
 builds_on: famous-monuments-14
 ---
 

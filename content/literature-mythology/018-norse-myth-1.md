@@ -2,7 +2,7 @@
 id: norse-myth-1
 title: Odin, Thor and Loki
 unit: norse-myth
-visuals: cmap:Odin ; Thor ; Loki ; Freya ; Frigg ; Baldr | links
+visuals: photo:Thor | links
 ---
 
 ## Why it matters

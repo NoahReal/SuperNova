@@ -2,7 +2,7 @@
 id: supply-reach-1
 title: Aerial refueling, Diego Garcia and Sealift and airlift
 unit: supply-reach
-visuals: cmap:Aerial refueling ; Diego Garcia ; Sealift and airlift ; Prepositioning ; Fuel logistics | links
+visuals: photo:Diego Garcia | links
 photo_from: military-logistics-basing/supply-reach-1
 ---
 

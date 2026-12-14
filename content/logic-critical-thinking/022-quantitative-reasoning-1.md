@@ -2,7 +2,7 @@
 id: quantitative-reasoning-1
 title: Percent of, Ratio split and Speed
 unit: quantitative-reasoning
-visuals: cmap:Percent of ; Ratio split ; Speed ; Percent up and down ; Work rate ; Average speed ; Compound interest ; Coin flips | links
+visuals: photo:Speed | links
 photo_from: logic-iq-training/quantitative-reasoning-1
 ---
 

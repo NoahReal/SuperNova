@@ -2,7 +2,7 @@
 id: famous-monuments-5
 title: St Mark's Basilica, St Mark's Basilica: what it is and Rialto Bridge
 unit: famous-monuments
-visuals: cmap:St Mark's Basilica ; St Mark's Basilica: what it is ; Rialto Bridge ; Rialto Bridge: what it is ; Doge's Palace ; Doge's Palace: what it is ; Florence Cathedral ; Florence Cathedral: what it is | map:Greece ; Spain ; Italy | links
+visuals: photo:St Mark's Basilica | map:Greece ; Spain ; Italy | links
 builds_on: famous-monuments-4
 ---
 

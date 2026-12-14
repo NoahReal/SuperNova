@@ -2,7 +2,7 @@
 id: extra-depth-iix-3
 title: Piracy, Salvage and General average
 unit: extra-depth-iix
-visuals: cmap:Piracy ; Salvage ; General average ; Bill of lading ; Charter party ; Incoterms ; FOB | links
+visuals: photo:General average | links
 builds_on: extra-depth-iix-2
 photo_from: maritime-international-law/extra-depth-ii-3
 ---
