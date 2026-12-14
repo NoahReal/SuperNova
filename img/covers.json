@@ -1222,5 +1222,32 @@
   "link": "https://commons.wikimedia.org/wiki/File:DNA_Structure%2BKey%2BLabelled.pn_NoBB.png",
   "w": 330,
   "h": 327
+ },
+ "statistics": {
+  "kind": "photo",
+  "src": "img/covers/probability-statistics-decision.webp",
+  "alt": "Dice",
+  "credit": "Diacritica · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:6sided_dice_%28cropped%29.jpg",
+  "w": 330,
+  "h": 287
+ },
+ "english": {
+  "kind": "photo",
+  "src": "img/covers/english-mastery-advanced-vocabul.webp",
+  "alt": "Dictionary",
+  "credit": "Langenscheidt · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Woerterbuchstapel_Langenscheidt.jpg",
+  "w": 500,
+  "h": 503
+ },
+ "literature": {
+  "kind": "photo",
+  "src": "img/covers/literature-mythology.webp",
+  "alt": "Parthenon",
+  "credit": "Steve Swayne · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+  "w": 500,
+  "h": 351
  }
 }

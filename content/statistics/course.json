@@ -1,0 +1,47 @@
+{
+ "id": "statistics",
+ "title": "Probability & Statistics",
+ "group": "Science",
+ "order": 6150,
+ "accent": "#2a6b73",
+ "promise": "How to summarise data, think in probabilities, read polls and studies, tell correlation from causation, and make better decisions under uncertainty, with Bayes, base rates and expected value.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "data",
+   "title": "Describing data",
+   "question": "How do we summarise a pile of numbers honestly?",
+   "level": "basic"
+  },
+  {
+   "id": "probability",
+   "title": "Probability",
+   "question": "How do we put numbers on chance?",
+   "level": "basic"
+  },
+  {
+   "id": "distributions",
+   "title": "Distributions",
+   "question": "What shapes does data take, and what do they tell us?",
+   "level": "moderate"
+  },
+  {
+   "id": "inference",
+   "title": "From samples to conclusions",
+   "question": "How can a sample of 1,000 tell us about millions?",
+   "level": "moderate"
+  },
+  {
+   "id": "relationships",
+   "title": "Relationships and causes",
+   "question": "When does one thing really cause another?",
+   "level": "advanced"
+  },
+  {
+   "id": "decisions",
+   "title": "Deciding under uncertainty",
+   "question": "How do we update beliefs and make good bets?",
+   "level": "advanced"
+  }
+ ]
+}

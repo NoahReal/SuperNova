@@ -1,0 +1,41 @@
+{
+ "id": "literature",
+ "title": "Literature, Classics & Mythology",
+ "group": "Humanities",
+ "order": 3112,
+ "accent": "#5b4a7a",
+ "promise": "The myths of Greece, Rome, Scandinavia, Egypt and beyond; the great epics and plays of the ancient world; the novels and poems everyone references; and the craft of reading them: narrators, forms, archetypes and devices.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "myth",
+   "title": "Myths of the world",
+   "question": "Which stories did ancient peoples tell to explain the world?",
+   "level": "basic"
+  },
+  {
+   "id": "ancient",
+   "title": "Epics and ancient classics",
+   "question": "What are the oldest great stories, and why do they still matter?",
+   "level": "basic"
+  },
+  {
+   "id": "classics",
+   "title": "The great books",
+   "question": "Which works and writers shaped modern literature?",
+   "level": "moderate"
+  },
+  {
+   "id": "modern",
+   "title": "Modern and global literature",
+   "question": "How did writing change in the last 150 years, and who are its key voices?",
+   "level": "moderate"
+  },
+  {
+   "id": "craft",
+   "title": "How literature works",
+   "question": "What tools do writers use, and how do you read them closely?",
+   "level": "advanced"
+  }
+ ]
+}

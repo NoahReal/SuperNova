@@ -1,0 +1,41 @@
+{
+ "id": "english",
+ "title": "English Mastery",
+ "group": "English Mastery",
+ "order": 5201,
+ "accent": "#4a6a2f",
+ "promise": "The words, usage, grammar and style of articulate English: precise vocabulary with pronunciation, commonly confused words, phrasal verbs and idioms, register and diplomacy, punctuation, and the rhetorical devices of great speakers and writers.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "words",
+   "title": "Precise words",
+   "question": "Which words let you say exactly what you mean?",
+   "level": "basic"
+  },
+  {
+   "id": "usage",
+   "title": "Usage traps and everyday expressions",
+   "question": "Which words do even native speakers mix up, and what do idioms really mean?",
+   "level": "basic"
+  },
+  {
+   "id": "precision",
+   "title": "Sounding natural and professional",
+   "question": "How do skilled speakers pick words that fit the situation?",
+   "level": "moderate"
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar for precision",
+   "question": "Which grammar points separate careful writers from careless ones?",
+   "level": "moderate"
+  },
+  {
+   "id": "style",
+   "title": "Style, rhetoric and speech",
+   "question": "How do great writers and speakers make words land?",
+   "level": "advanced"
+  }
+ ]
+}
