@@ -2,7 +2,7 @@
 id: world-geography-facts-4
 title: Largest island, Largest archipelago country and Highest waterfall
 unit: world-geography-facts
-visuals: cmap:Largest island ; Largest archipelago country ; Highest waterfall ; Largest waterfall (single sheet of water ; Longest mountain range ; Largest country with no coastline ; Double-landlocked countries ; Countries with the most neighbours | map:Australia | links
+visuals: photo:List of islands by area | map:Australia | links
 builds_on: world-geography-facts-3
 ---
 

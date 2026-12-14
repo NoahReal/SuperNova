@@ -2,7 +2,7 @@
 id: early-modern-19th-centur-1
 title: Don Quixote, Shakespeare's tragedies and Paradise Lost
 unit: early-modern-19th-centur
-visuals: cmap:Don Quixote ; Shakespeare's tragedies ; Paradise Lost ; Moliere ; Jane Austen ; Frankenstein | links
+visuals: photo:Don Quixote | links
 ---
 
 ## Why it matters

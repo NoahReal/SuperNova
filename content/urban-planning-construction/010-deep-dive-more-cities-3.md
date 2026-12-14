@@ -2,7 +2,7 @@
 id: deep-dive-more-cities-3
 title: Construction cost, Modular building and Brownfield
 unit: deep-dive-more-cities
-visuals: cmap:Construction cost ; Modular building ; Brownfield ; Urban sprawl ; Public squares ; Smart cities | links
+visuals: photo:Modular building | links
 builds_on: deep-dive-more-cities-2
 ---
 

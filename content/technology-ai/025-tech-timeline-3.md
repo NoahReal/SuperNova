@@ -2,7 +2,7 @@
 id: tech-timeline-3
 title: Google founded, BlackBerry email pager and Facebook
 unit: tech-timeline
-visuals: cmap:Google founded ; BlackBerry email pager ; Facebook ; YouTube ; iPhone ; Android and App Store ; AlexNet ; AlphaGo | links
+visuals: photo:YouTube | links
 builds_on: tech-timeline-2
 ---
 

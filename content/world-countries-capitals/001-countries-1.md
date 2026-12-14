@@ -2,7 +2,7 @@
 id: countries-1
 title: Afghanistan, Albania and Algeria
 unit: countries
-visuals: cmap:Afghanistan ; Albania ; Algeria ; Andorra ; Angola ; Antigua and Barbuda ; Argentina ; Armenia | map:Antigua and Barbuda ; Saudi Arabia ; Afghanistan ; Bangladesh ; Azerbaijan ; Australia ; Argentina ; Bahrain ; Bahamas ; Austria ; Armenia ; Andorra | links
+visuals: photo:Antigua | map:Antigua and Barbuda ; Saudi Arabia ; Afghanistan ; Bangladesh ; Azerbaijan ; Australia ; Argentina ; Bahrain ; Bahamas ; Austria ; Armenia ; Andorra | links
 ---
 
 ## Why it matters

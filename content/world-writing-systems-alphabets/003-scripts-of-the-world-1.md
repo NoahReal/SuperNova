@@ -2,7 +2,7 @@
 id: scripts-of-the-world-1
 title: Alphabets vs abjads, Abugida and Japanese scripts
 unit: scripts-of-the-world
-visuals: cmap:Alphabets vs abjads ; Abugida ; Japanese scripts ; Latin alphabet spread ; Cuneiform ; Hieroglyphs and Rosetta Stone ; Korean Hangul design ; Right-to-left scripts | links
+visuals: photo:Cuneiform | links
 ---
 
 ## Why it matters

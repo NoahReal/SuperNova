@@ -2,7 +2,7 @@
 id: ancient-medieval-2
 title: Mahabharata, Arabian Nights and Dante's Inferno
 unit: ancient-medieval
-visuals: cmap:Mahabharata ; Arabian Nights ; Dante's Inferno ; The Tale of Genji ; Beowulf | map:Japan | links
+visuals: photo:Mahabharata | map:Japan | links
 builds_on: ancient-medieval-1
 photo_from: world-literature-classics/ancient-medieval-2
 ---

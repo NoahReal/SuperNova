@@ -2,7 +2,7 @@
 id: tech-timeline-2
 title: Microprocessor, Mobile phone call and Apple founded
 unit: tech-timeline
-visuals: cmap:Microprocessor ; Mobile phone call ; Apple founded ; IBM PC ; Internet (TCP/IP) goes live ; Macintosh ; World Wide Web ; Windows 95, Amazon, eBay | links
+visuals: photo:Microprocessor | links
 builds_on: tech-timeline-1
 ---
 

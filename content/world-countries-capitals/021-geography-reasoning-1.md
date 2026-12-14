@@ -2,7 +2,7 @@
 id: geography-reasoning-1
 title: Largest countries, Smallest countries and Landlocked count
 unit: geography-reasoning
-visuals: cmap:Largest countries ; Smallest countries ; Landlocked count ; Equator countries ; Capitals confusion ; Capitals confusion Brazil ; Turkey's capital | map:United States ; Vatican City ; Indonesia ; Australia ; Maldives ; Colombia ; Somalia ; Ecuador ; Uganda ; Russia ; Monaco ; Canada | links
+visuals: photo:List of countries and dependencies by area | map:United States ; Vatican City ; Indonesia ; Australia ; Maldives ; Colombia ; Somalia ; Ecuador ; Uganda ; Russia ; Monaco ; Canada | links
 ---
 
 ## Why it matters

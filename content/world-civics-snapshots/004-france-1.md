@@ -2,7 +2,7 @@
 id: france-1
 title: French Fifth Republic, French president and French parliament
 unit: france
-visuals: cmap:French Fifth Republic ; French president ; French parliament ; Cohabitation ; Laïcité | map:France | links
+visuals: photo:President of France | map:France | links
 ---
 
 ## Why it matters

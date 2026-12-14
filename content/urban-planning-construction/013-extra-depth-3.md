@@ -2,7 +2,7 @@
 id: extra-depth-3
 title: Steel, Foundations and Load paths
 unit: extra-depth
-visuals: cmap:Steel ; Foundations ; Load paths ; Beams ; Arches ; Skyscrapers ; Building codes | links
+visuals: photo:Steel | links
 builds_on: extra-depth-2
 ---
 

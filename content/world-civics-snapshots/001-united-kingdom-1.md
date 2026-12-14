@@ -2,7 +2,7 @@
 id: united-kingdom-1
 title: UK head of state, UK Parliament and UK voting system
 unit: united-kingdom
-visuals: cmap:UK head of state ; UK Parliament ; UK voting system ; UK PM selection ; Devolution ; Unwritten constitution ; Parliamentary sovereignty ; UK Supreme Court | map:Ireland ; Canada | links
+visuals: photo:Parliament of the United Kingdom | map:Ireland ; Canada | links
 ---
 
 ## Why it matters

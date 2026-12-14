@@ -2,7 +2,7 @@
 id: countries-2
 title: Barbados, Belarus and Belgium
 unit: countries
-visuals: cmap:Barbados ; Belarus ; Belgium ; Belize ; Benin ; Bhutan ; Bolivia ; Bosnia and Herzegovina | map:Bosnia and Herzegovina ; Burkina Faso ; Bulgaria ; Botswana ; Barbados ; Burundi ; Bolivia ; Belgium ; Belarus ; Russia ; Brunei ; Brazil | links
+visuals: photo:Bolivia | map:Bosnia and Herzegovina ; Burkina Faso ; Bulgaria ; Botswana ; Barbados ; Burundi ; Bolivia ; Belgium ; Belarus ; Russia ; Brunei ; Brazil | links
 builds_on: countries-1
 ---
 

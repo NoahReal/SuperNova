@@ -2,7 +2,7 @@
 id: tech-companies-4
 title: X (Twitter), ByteDance (TikTok) and Tencent
 unit: tech-companies
-visuals: cmap:X (Twitter) ; ByteDance (TikTok) ; Tencent ; Alibaba ; Sony ; Nintendo ; Spotify ; Shopify | map:Canada ; China | links
+visuals: photo:ByteDance | map:Canada ; China | links
 builds_on: tech-companies-3
 ---
 

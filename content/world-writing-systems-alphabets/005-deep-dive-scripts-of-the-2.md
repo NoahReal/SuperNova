@@ -2,7 +2,7 @@
 id: deep-dive-scripts-of-the-2
 title: Tamil script, Cherokee syllabary and Canadian Aboriginal syllabics
 unit: deep-dive-scripts-of-the
-visuals: cmap:Tamil script ; Cherokee syllabary ; Canadian Aboriginal syllabics ; Mayan glyphs ; Linear B ; Rosetta Stone decipherment ; Cuneiform | map:Sri Lanka ; India | links
+visuals: photo:Tamil script | map:Sri Lanka ; India | links
 builds_on: deep-dive-scripts-of-the-1
 ---
 

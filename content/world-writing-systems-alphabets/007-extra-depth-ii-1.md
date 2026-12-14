@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Alphabet, Latin and Cyrillic
 unit: extra-depth-ii
-visuals: cmap:Alphabet ; Latin ; Cyrillic ; Greek ; Phoenician ; Abjad ; Arabic ; Hebrew | links
+visuals: photo:Alphabet | links
 ---
 
 ## Why it matters

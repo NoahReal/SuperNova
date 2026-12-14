@@ -2,7 +2,7 @@
 id: ancient-medieval-1
 title: Epic of Gilgamesh, Homer's Iliad and Odyssey
 unit: ancient-medieval
-visuals: cmap:Epic of Gilgamesh ; Homer's Iliad ; Odyssey ; Greek tragedy ; Sophocles' Oedipus ; Virgil's Aeneid | links
+visuals: photo:Odyssey | links
 photo_from: world-literature-classics/ancient-medieval-1
 ---
 

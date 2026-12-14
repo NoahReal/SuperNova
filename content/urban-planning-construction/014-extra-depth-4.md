@@ -2,7 +2,7 @@
 id: extra-depth-4
 title: Project phases, Critical path and Cost overruns
 unit: extra-depth
-visuals: cmap:Project phases ; Critical path ; Cost overruns ; BIM ; Sustainability ; Public transit | links
+visuals: photo:Building information modeling | links
 builds_on: extra-depth-3
 ---
 

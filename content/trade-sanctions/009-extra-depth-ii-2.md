@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Most favoured nation, Customs union and Single market
 unit: extra-depth-ii
-visuals: cmap:Most favoured nation ; Customs union ; Single market ; Dumping ; Countervailing ; Softwood lumber ; Supply management ; Non-tariff barriers | map:Canada | links
+visuals: photo:Softwood | map:Canada | links
 builds_on: extra-depth-ii-1
 ---
 

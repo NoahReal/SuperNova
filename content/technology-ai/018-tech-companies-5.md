@@ -2,7 +2,7 @@
 id: tech-companies-5
 title: BlackBerry (RIM), Cohere and Palantir
 unit: tech-companies
-visuals: cmap:BlackBerry (RIM) ; Cohere ; Palantir ; Broadcom | links
+visuals: photo:BlackBerry | links
 builds_on: tech-companies-4
 ---
 

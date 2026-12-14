@@ -2,7 +2,7 @@
 id: extra-depth-4
 title: Commonwealth, ASEAN and African Union
 unit: extra-depth
-visuals: cmap:Commonwealth ; ASEAN ; African Union ; OPEC ; Federal vs unitary ; Electoral systems ; Corruption | map:New Zealand ; Germany | links
+visuals: photo:Corruption | map:New Zealand ; Germany | links
 builds_on: extra-depth-3
 photo_from: world-civics-snapshots/extra-depth-4
 ---

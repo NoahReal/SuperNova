@@ -2,7 +2,7 @@
 id: concepts-consequences-1
 title: Moore's law (deep dive), Algorithms bias and Neural networks
 unit: concepts-consequences
-visuals: cmap:Moore's law (deep dive) ; Algorithms bias ; Neural networks ; Large language models ; Transformers ; GPUs and AI ; Open source (deep dive) ; Blockchain (deep dive) | links
+visuals: photo:Moore's law | links
 ---
 
 ## Why it matters

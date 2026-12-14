@@ -2,7 +2,7 @@
 id: extra-depth-ii-6
 title: Supply chain, Reshoring and WTO disputes
 unit: extra-depth-ii
-visuals: cmap:Supply chain ; Reshoring ; WTO disputes | links
+visuals: photo:Offshoring | links
 builds_on: extra-depth-ii-5
 ---
 

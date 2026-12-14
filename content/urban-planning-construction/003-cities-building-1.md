@@ -2,7 +2,7 @@
 id: cities-building-1
 title: Zoning and mixed use, Concrete and rebar and Cement and emissions
 unit: cities-building
-visuals: cmap:Zoning and mixed use ; Concrete and rebar ; Cement and emissions ; Skyscraper economics ; Elevators | links
+visuals: photo:Mixed-use development | links
 ---
 
 ## Why it matters

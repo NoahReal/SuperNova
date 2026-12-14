@@ -2,7 +2,7 @@
 id: geography-reasoning-3
 title: South American capitals, Africa largest countries and Archipelago nations
 unit: geography-reasoning
-visuals: cmap:South American capitals ; Africa largest countries ; Archipelago nations ; Rivers and borders ; Dependent territories ; Former Soviet states ; Time zones | map:Kazakhstan ; Indonesia ; Colombia ; Ukraine ; Nigeria ; Algeria ; Sweden ; Russia ; Mexico ; France ; Sudan ; Chile | links
+visuals: photo:River | map:Kazakhstan ; Indonesia ; Colombia ; Ukraine ; Nigeria ; Algeria ; Sweden ; Russia ; Mexico ; France ; Sudan ; Chile | links
 builds_on: geography-reasoning-2
 ---
 

@@ -2,7 +2,7 @@
 id: tech-timeline-1
 title: Analytical Engine designed, Telephone and Radio
 unit: tech-timeline
-visuals: cmap:Analytical Engine designed ; Telephone ; Radio ; Television ; ENIAC ; Transistor ; Integrated circuit ; ARPANET and Moon landing | links
+visuals: photo:Telephone | links
 ---
 
 ## Why it matters

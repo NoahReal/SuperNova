@@ -2,7 +2,7 @@
 id: characters-syllabaries-1
 title: Kanji, Hiragana and katakana and Chinese characters
 unit: characters-syllabaries
-visuals: cmap:Kanji ; Hiragana and katakana ; Chinese characters ; Simplified vs traditional ; Abjad, abugida, alphabet ; Braille | map:Singapore ; Taiwan ; China | links
+visuals: photo:Abugida | map:Singapore ; Taiwan ; China | links
 ---
 
 ## Why it matters

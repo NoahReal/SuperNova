@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Pinyin, Hangul and Cuneiform
 unit: extra-depth-ii
-visuals: cmap:Pinyin ; Hangul ; Cuneiform ; Hieroglyphs ; Rosetta Stone ; Linear B ; Runes ; Braille | links
+visuals: photo:Hangul | links
 builds_on: extra-depth-ii-2
 ---
 

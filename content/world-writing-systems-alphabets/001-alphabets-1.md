@@ -2,7 +2,7 @@
 id: alphabets-1
 title: Latin alphabet, Cyrillic and Greek alphabet
 unit: alphabets
-visuals: cmap:Latin alphabet ; Cyrillic ; Greek alphabet ; Hangul ; Arabic script ; Hebrew script ; Devanagari | links
+visuals: photo:Latin alphabet | links
 ---
 
 ## Why it matters

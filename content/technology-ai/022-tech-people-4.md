@@ -2,7 +2,7 @@
 id: tech-people-4
 title: Yann LeCun, Fei-Fei Li and Andrew Ng
 unit: tech-people
-visuals: cmap:Yann LeCun ; Fei-Fei Li ; Andrew Ng ; Linus Torvalds ; Satoshi Nakamoto ; Tobias Lütke ; Mike Lazaridis | links
+visuals: photo:Andrew Ng | links
 builds_on: tech-people-3
 ---
 

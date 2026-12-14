@@ -2,7 +2,7 @@
 id: concepts-consequences-2
 title: Cybersecurity phishing, Two-factor authentication (deep… and Data privacy
 unit: concepts-consequences
-visuals: cmap:Cybersecurity phishing ; Two-factor authentication (deep dive) ; Data privacy ; Automation and jobs ; Internet of Things ; Quantum computing ; Version control ; APIs | links
+visuals: photo:Automation | links
 builds_on: concepts-consequences-1
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Ethiopic, Tifinagh and Writing direction
 unit: extra-depth-ii
-visuals: cmap:Ethiopic ; Tifinagh ; Writing direction ; Orthography ; Digraph ; Diacritics ; Printing ; Unicode | map:Ethiopia | links
+visuals: photo:Geʽez | map:Ethiopia | links
 builds_on: extra-depth-ii-4
 ---
 

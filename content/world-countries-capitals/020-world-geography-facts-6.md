@@ -2,7 +2,7 @@
 id: world-geography-facts-6
 title: Hemispheres, World population and Number of countries
 unit: world-geography-facts
-visuals: cmap:Hemispheres ; World population ; Number of countries | map:Vatican City ; Palestine ; Taiwan ; Kosovo | links
+visuals: photo:World population | map:Vatican City ; Palestine ; Taiwan ; Kosovo | links
 builds_on: world-geography-facts-5
 ---
 

@@ -2,7 +2,7 @@
 id: tech-companies-3
 title: ASML, IBM and Oracle
 unit: tech-companies
-visuals: cmap:ASML ; IBM ; Oracle ; Salesforce ; Adobe ; Netflix ; Uber ; Airbnb | links
+visuals: photo:ASML | links
 builds_on: tech-companies-2
 ---
 

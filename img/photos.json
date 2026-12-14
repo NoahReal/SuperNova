@@ -12478,5 +12478,213 @@
   "link": "https://commons.wikimedia.org/wiki/File:Antigua.JPG",
   "w": 330,
   "h": 244
+ },
+ "world-countries-capitals/countries-2": {
+  "src": "img/world-countries-capitals/countries-2.webp",
+  "alt": "Bolivia",
+  "credit": "See File history, below, for details. · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Bandera_de_Bolivia_%28Estado%29.svg",
+  "w": 330,
+  "h": 225
+ },
+ "world-countries-capitals/countries-11": {
+  "src": "img/world-countries-capitals/countries-11.webp",
+  "alt": "Saint Kitts",
+  "credit": "Burmesedays · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Saint_Kitts_and_Nevis_Regions_map.png",
+  "w": 500,
+  "h": 616
+ },
+ "world-countries-capitals/world-geography-facts-4": {
+  "src": "img/world-countries-capitals/world-geography-facts-4.webp",
+  "alt": "List of islands by area",
+  "credit": "cmglee, Justin Kunimune · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Fuller_projection_with_largest_islands.svg",
+  "w": 330,
+  "h": 186
+ },
+ "world-countries-capitals/world-geography-facts-5": {
+  "src": "img/world-countries-capitals/world-geography-facts-5.webp",
+  "alt": "Equator",
+  "credit": "Earthmap1000x500.jpg: jimht at shaw dot ca\nderivative work: Joost 99 (talk) · Copyrighted free use",
+  "link": "https://commons.wikimedia.org/wiki/File:Solstice_revolving_earth.gif",
+  "w": 330,
+  "h": 330
+ },
+ "world-countries-capitals/world-geography-facts-6": {
+  "src": "img/world-countries-capitals/world-geography-facts-6.webp",
+  "alt": "World population",
+  "credit": "United Nations, DESA, Population Division · CC BY 3.0 igo",
+  "link": "https://commons.wikimedia.org/wiki/File:World_Population_Prospects.svg",
+  "w": 500,
+  "h": 376
+ },
+ "world-countries-capitals/geography-reasoning-1": {
+  "src": "img/world-countries-capitals/geography-reasoning-1.webp",
+  "alt": "List of countries and dependencies by area",
+  "credit": "cmglee, Philippe Rivière · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Fuller_projection_with_largest_countries.svg",
+  "w": 500,
+  "h": 334
+ },
+ "world-countries-capitals/geography-reasoning-2": {
+  "src": "img/world-countries-capitals/geography-reasoning-2.webp",
+  "alt": "Island country",
+  "credit": "cmglee, Canuckguy and many others · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Island_nations.svg",
+  "w": 500,
+  "h": 257
+ },
+ "world-countries-capitals/geography-reasoning-3": {
+  "src": "img/world-countries-capitals/geography-reasoning-3.webp",
+  "alt": "River",
+  "credit": "Basile Morin · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Pirogue_running_on_the_Mekong_at_golden_hour_between_Don_Det_and_Don_Khon_Laos.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "world-countries-capitals/geography-reasoning-4": {
+  "src": "img/world-countries-capitals/geography-reasoning-4.webp",
+  "alt": "List of elevation extremes by country",
+  "credit": "CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Countries_by_highest_point_map.PNG",
+  "w": 330,
+  "h": 156
+ },
+ "world-literature-classics/ancient-medieval-1": {
+  "src": "img/world-literature-classics/ancient-medieval-1.webp",
+  "alt": "Odyssey",
+  "credit": "Zunkir · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Fragment_Odyssee_2245_2.jpg",
+  "w": 330,
+  "h": 508
+ },
+ "world-literature-classics/ancient-medieval-2": {
+  "src": "img/world-literature-classics/ancient-medieval-2.webp",
+  "alt": "Mahabharata",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Kurukshetra.jpg",
+  "w": 500,
+  "h": 349
+ },
+ "world-literature-classics/early-modern-19th-centur-1": {
+  "src": "img/world-literature-classics/early-modern-19th-centur-1.webp",
+  "alt": "Don Quixote",
+  "credit": "Juan de la Cuesta · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Title_page_first_edition_Don_Quijote.jpg",
+  "w": 399,
+  "h": 640
+ },
+ "world-literature-classics/more-works-authors-1": {
+  "src": "img/world-literature-classics/more-works-authors-1.webp",
+  "alt": "Aeschylus",
+  "credit": "Zde · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Herma_of_Aeschylus%2C_Klas08.jpg",
+  "w": 432,
+  "h": 640
+ },
+ "world-literature-classics/more-works-authors-6": {
+  "src": "img/world-literature-classics/more-works-authors-6.webp",
+  "alt": "Ramayana",
+  "credit": "Scribes and painters employed by the Kingdom of Mewar. · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:R%C4%81ma_slays_R%C4%81va%E1%B9%87a.png",
+  "w": 500,
+  "h": 579
+ },
+ "world-literature-classics/more-works-authors-7": {
+  "src": "img/world-literature-classics/more-works-authors-7.webp",
+  "alt": "A Tale of Two Cities",
+  "credit": "Chapman & Hall · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Tales_serial.jpg",
+  "w": 410,
+  "h": 640
+ },
+ "world-writing-systems-alphabets/alphabets-1": {
+  "src": "img/world-writing-systems-alphabets/alphabets-1.webp",
+  "alt": "Latin alphabet",
+  "credit": "Kwamikagami · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Abecedarium_latinum_clasicum.svg",
+  "w": 330,
+  "h": 127
+ },
+ "world-writing-systems-alphabets/characters-syllabaries-1": {
+  "src": "img/world-writing-systems-alphabets/characters-syllabaries-1.webp",
+  "alt": "Abugida",
+  "credit": "Msasag · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Phrase_in_sanskrit.svg",
+  "w": 330,
+  "h": 385
+ },
+ "world-writing-systems-alphabets/scripts-of-the-world-1": {
+  "src": "img/world-writing-systems-alphabets/scripts-of-the-world-1.webp",
+  "alt": "Cuneiform",
+  "credit": "Bjørn Christian Tørrissen · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Xerxes_Cuneiform_Van.JPG",
+  "w": 330,
+  "h": 247
+ },
+ "world-writing-systems-alphabets/deep-dive-scripts-of-the-1": {
+  "src": "img/world-writing-systems-alphabets/deep-dive-scripts-of-the-1.webp",
+  "alt": "Runes",
+  "credit": "Template:Asztalos Gyula · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:CodexRunicus.jpeg",
+  "w": 437,
+  "h": 640
+ },
+ "world-writing-systems-alphabets/deep-dive-scripts-of-the-2": {
+  "src": "img/world-writing-systems-alphabets/deep-dive-scripts-of-the-2.webp",
+  "alt": "Tamil script",
+  "credit": "Symphonicallyu · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Tamil_ariccuva%E1%B9%ADi.png",
+  "w": 398,
+  "h": 640
+ },
+ "world-writing-systems-alphabets/deep-dive-scripts-of-the-3": {
+  "src": "img/world-writing-systems-alphabets/deep-dive-scripts-of-the-3.webp",
+  "alt": "Chinese character radicals",
+  "credit": "Asoer · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:%E5%AA%BD%E9%83%A8%E9%A6%96.svg",
+  "w": 500,
+  "h": 471
+ },
+ "world-writing-systems-alphabets/extra-depth-ii-1": {
+  "src": "img/world-writing-systems-alphabets/extra-depth-ii-1.webp",
+  "alt": "Alphabet",
+  "credit": "Luca. · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Phoenician_alphabet.svg",
+  "w": 500,
+  "h": 450
+ },
+ "world-writing-systems-alphabets/extra-depth-ii-2": {
+  "src": "img/world-writing-systems-alphabets/extra-depth-ii-2.webp",
+  "alt": "Devanagari",
+  "credit": "Symphonicallyu · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Devanagari_Varnamala.png",
+  "w": 324,
+  "h": 640
+ },
+ "world-writing-systems-alphabets/extra-depth-ii-3": {
+  "src": "img/world-writing-systems-alphabets/extra-depth-ii-3.webp",
+  "alt": "Hangul",
+  "credit": "metalslick · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hangul_chosongul_fontembed.svg",
+  "w": 330,
+  "h": 283
+ },
+ "world-writing-systems-alphabets/extra-depth-ii-4": {
+  "src": "img/world-writing-systems-alphabets/extra-depth-ii-4.webp",
+  "alt": "Ogham",
+  "credit": "Jaqian · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ogham_Stone_Rathass_Church_Tralee_Kerry.jpg",
+  "w": 330,
+  "h": 542
+ },
+ "world-writing-systems-alphabets/extra-depth-ii-5": {
+  "src": "img/world-writing-systems-alphabets/extra-depth-ii-5.webp",
+  "alt": "Geʽez",
+  "credit": "Sailko · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Aksum%2C_iscrizione_di_re_ezana%2C_in_greco%2C_sabeo_e_ge%27ez%2C_330-350_dc_ca._11.jpg",
+  "w": 500,
+  "h": 340
  }
 }

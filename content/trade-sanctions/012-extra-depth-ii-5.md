@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Effectiveness, Russia 2022 and Iran
 unit: extra-depth-ii
-visuals: cmap:Effectiveness ; Russia 2022 ; Iran ; Cuba ; Export controls ; Dual use ; Customs ; De minimis | map:Russia ; Iran ; Cuba | links
+visuals: photo:Dual-use technology | map:Russia ; Iran ; Cuba | links
 builds_on: extra-depth-ii-4
 ---
 

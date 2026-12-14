@@ -2,7 +2,7 @@
 id: deep-dive-scripts-of-the-3
 title: Chinese radicals, Pinyin and Arabic ligatures
 unit: deep-dive-scripts-of-the
-visuals: cmap:Chinese radicals ; Pinyin ; Arabic ligatures ; Cyrillic origins ; Emoji as writing ; Script direction | links
+visuals: photo:Chinese character radicals | links
 builds_on: deep-dive-scripts-of-the-2
 ---
 

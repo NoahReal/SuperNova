@@ -2,7 +2,7 @@
 id: germany-1
 title: German federalism, Chancellor and Mixed-member proportional
 unit: germany
-visuals: cmap:German federalism ; Chancellor ; Mixed-member proportional ; Constructive no confidence ; Bundesrat | map:Germany | links
+visuals: photo:Federalism in Germany | map:Germany | links
 ---
 
 ## Why it matters

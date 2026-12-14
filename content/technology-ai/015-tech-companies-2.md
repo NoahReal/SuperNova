@@ -2,7 +2,7 @@
 id: tech-companies-2
 title: OpenAI, Anthropic and Google DeepMind
 unit: tech-companies
-visuals: cmap:OpenAI ; Anthropic ; Google DeepMind ; xAI ; Samsung ; TSMC ; Intel ; AMD | map:South Korea | links
+visuals: photo:OpenAI | map:South Korea | links
 builds_on: tech-companies-1
 ---
 

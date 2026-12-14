@@ -2,7 +2,7 @@
 id: tariffs-embargoes-1
 title: Smoot-Hawley, Comparative advantage in trade and WTO
 unit: tariffs-embargoes
-visuals: cmap:Smoot-Hawley ; Comparative advantage in trade ; WTO ; Sanctions effectiveness ; SWIFT | links
+visuals: photo:World Trade Organization | links
 ---
 
 ## Why it matters

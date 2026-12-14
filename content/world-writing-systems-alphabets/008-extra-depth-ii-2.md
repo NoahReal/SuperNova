@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Abugida, Devanagari and Thai
 unit: extra-depth-ii
-visuals: cmap:Abugida ; Devanagari ; Thai ; Syllabary ; Kana ; Kanji ; Chinese characters ; Simplified | map:China | links
+visuals: photo:Devanagari | map:China | links
 builds_on: extra-depth-ii-1
 ---
 

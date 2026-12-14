@@ -2,7 +2,7 @@
 id: extra-depth-1
 title: Zoning, Density and Mixed use
 unit: extra-depth
-visuals: cmap:Zoning ; Density ; Mixed use ; Sprawl ; Transit-oriented ; Complete streets ; Affordable housing | links
+visuals: photo:Transit-oriented development | links
 ---
 
 ## Why it matters

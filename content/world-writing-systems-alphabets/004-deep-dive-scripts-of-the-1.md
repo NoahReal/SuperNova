@@ -2,7 +2,7 @@
 id: deep-dive-scripts-of-the-1
 title: Phoenician alphabet, Greek vowels and Runes
 unit: deep-dive-scripts-of-the
-visuals: cmap:Phoenician alphabet ; Greek vowels ; Runes ; Ogham ; Georgian script ; Armenian alphabet ; Thai script | links
+visuals: photo:Runes | links
 ---
 
 ## Why it matters

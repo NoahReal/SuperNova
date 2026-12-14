@@ -2,7 +2,7 @@
 id: deep-dive-cities-buildin-1
 title: Floor area ratio, Single-family zoning and Gentle density
 unit: deep-dive-cities-buildin
-visuals: cmap:Floor area ratio ; Single-family zoning ; Gentle density ; Inclusionary zoning ; Urban growth boundary ; Complete streets ; Road diet | links
+visuals: photo:Floor area ratio | links
 ---
 
 ## Why it matters

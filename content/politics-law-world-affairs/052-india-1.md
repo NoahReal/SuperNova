@@ -2,7 +2,7 @@
 id: india-1
 title: India system, Lok Sabha and Indian elections
 unit: india
-visuals: cmap:India system ; Lok Sabha ; Indian elections ; Indian federalism | map:India | links
+visuals: photo:Lok Sabha | map:India | links
 photo_from: world-civics-snapshots/india-1
 ---
 

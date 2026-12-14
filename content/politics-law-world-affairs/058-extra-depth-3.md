@@ -2,7 +2,7 @@
 id: extra-depth-3
 title: G7, G20 and UN Security Council
 unit: extra-depth
-visuals: cmap:G7 ; G20 ; UN Security Council ; ICJ ; ICC ; WHO ; IMF ; World Bank | map:Russia ; France ; China | links
+visuals: photo:World Health Organization | map:Russia ; France ; China | links
 builds_on: extra-depth-2
 photo_from: world-civics-snapshots/extra-depth-3
 ---

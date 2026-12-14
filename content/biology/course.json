@@ -1,0 +1,47 @@
+{
+ "id": "biology",
+ "title": "Biology, Genetics & Immunology",
+ "promise": "From cells and the chemistry of life to DNA, genes and heredity, evolution, the biotechnology that reads and edits genomes, and how your immune system recognises and fights invaders.",
+ "accent": "#2a6b73",
+ "group": "Science",
+ "order": 6188,
+ "timeline": false,
+ "units": [
+  {
+   "id": "cells",
+   "title": "Cells: the units of life",
+   "question": "What is a cell, and how does it stay alive?",
+   "level": "basic"
+  },
+  {
+   "id": "energy",
+   "title": "The chemistry of life",
+   "question": "What are living things made of, and where do they get energy?",
+   "level": "basic"
+  },
+  {
+   "id": "dna",
+   "title": "DNA and genes",
+   "question": "How does DNA store instructions, and how are they read?",
+   "level": "moderate"
+  },
+  {
+   "id": "heredity",
+   "title": "Heredity and evolution",
+   "question": "How are traits passed on, and how do species change?",
+   "level": "moderate"
+  },
+  {
+   "id": "biotech",
+   "title": "Reading and editing genomes",
+   "question": "How do scientists copy, read and change DNA?",
+   "level": "advanced"
+  },
+  {
+   "id": "immune",
+   "title": "The immune system",
+   "question": "How does your body recognise and fight invaders?",
+   "level": "advanced"
+  }
+ ]
+}

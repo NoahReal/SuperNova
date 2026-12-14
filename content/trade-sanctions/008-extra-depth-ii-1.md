@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Tariff, Quota and Free trade
 unit: extra-depth-ii
-visuals: cmap:Tariff ; Quota ; Free trade ; CUSMA ; NAFTA ; CETA ; CPTPP ; WTO | map:Mexico ; Canada | links
+visuals: photo:Free trade | map:Mexico ; Canada | links
 ---
 
 ## Why it matters

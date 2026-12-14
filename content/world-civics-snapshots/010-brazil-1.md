@@ -2,7 +2,7 @@
 id: brazil-1
 title: Brazil system, Brazilian Congress and Brazil vote
 unit: brazil
-visuals: cmap:Brazil system ; Brazilian Congress ; Brazil vote | map:Brazil | links
+visuals: photo:Brazilian National Congress | map:Brazil | links
 ---
 
 ## Why it matters

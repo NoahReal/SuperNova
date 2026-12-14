@@ -2,7 +2,7 @@
 id: sanctions-leverage-1
 title: How sanctions work, SWIFT and dollar dominance and Secondary sanctions
 unit: sanctions-leverage
-visuals: cmap:How sanctions work ; SWIFT and dollar dominance ; Secondary sanctions ; Export controls ; Energy as leverage | links
+visuals: photo:United States government sanctions | links
 ---
 
 ## Why it matters

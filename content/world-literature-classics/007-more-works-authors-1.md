@@ -2,7 +2,7 @@
 id: more-works-authors-1
 title: Homer, The Iliad and The Odyssey
 unit: more-works-authors
-visuals: cmap:Homer ; The Iliad ; The Odyssey ; Virgil ; Ovid ; Greek tragedy ; Aeschylus ; Euripides | links
+visuals: photo:Aeschylus | links
 ---
 
 ## Why it matters

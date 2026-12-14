@@ -2,7 +2,7 @@
 id: more-works-authors-6
 title: Ramayana, Tale of Two Cities and Frankenstein
 unit: more-works-authors
-visuals: cmap:Ramayana ; Tale of Two Cities ; Frankenstein ; Dracula ; Moby-Dick ; Huck Finn ; Alice ; Don Juan | links
+visuals: photo:Ramayana | links
 builds_on: more-works-authors-5
 photo_from: world-literature-classics/more-works-authors-6
 ---

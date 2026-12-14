@@ -2,7 +2,7 @@
 id: tech-timeline-4
 title: Transformer paper, AlphaFold 2 and ChatGPT
 unit: tech-timeline
-visuals: cmap:Transformer paper ; AlphaFold 2 ; ChatGPT ; GPT-4, Claude, Gemini ; AI Nobels ; AI agents and data-centre boom | links
+visuals: photo:Attention Is All You Need | links
 builds_on: tech-timeline-3
 ---
 

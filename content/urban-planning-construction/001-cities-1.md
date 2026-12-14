@@ -2,7 +2,7 @@
 id: cities-1
 title: Induced demand, Density and transit and Parking minimums
 unit: cities
-visuals: cmap:Induced demand ; Density and transit ; Parking minimums ; Sewers and water ; Urban heat island | links
+visuals: photo:Parking mandates | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Morse, Ogham and Cherokee
 unit: extra-depth-ii
-visuals: cmap:Morse ; Ogham ; Cherokee ; Canadian Aboriginal syllabics ; Inuktitut ; Mi'kmaw ; Georgian ; Armenian | links
+visuals: photo:Ogham | links
 builds_on: extra-depth-ii-3
 ---
 

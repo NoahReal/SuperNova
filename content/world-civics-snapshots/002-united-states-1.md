@@ -2,7 +2,7 @@
 id: united-states-1
 title: US separation of powers, Congress and Presidential election
 unit: united-states
-visuals: cmap:US separation of powers ; Congress ; Presidential election ; President term limit ; Federal vs state | links
+visuals: photo:Congress | links
 ---
 
 ## Why it matters

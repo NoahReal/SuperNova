@@ -2,7 +2,7 @@
 id: united-states-2
 title: Supreme Court US, Bill of Rights and Midterms
 unit: united-states
-visuals: cmap:Supreme Court US ; Bill of Rights ; Midterms ; Veto | links
+visuals: photo:Veto | links
 builds_on: united-states-1
 photo_from: world-civics-snapshots/united-states-2
 ---

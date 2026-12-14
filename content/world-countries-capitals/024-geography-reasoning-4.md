@@ -2,7 +2,7 @@
 id: geography-reasoning-4
 title: Population leaders, Highest and lowest points and Borders count
 unit: geography-reasoning
-visuals: cmap:Population leaders ; Highest and lowest points ; Borders count ; Largest cities vs capitals ; Island countries Pacific ; Sub-Saharan capitals | map:Papua New Guinea ; Indonesia ; Australia ; Ethiopia ; Vanuatu ; Nigeria ; Russia ; Canada ; Brazil ; Tonga ; Samoa ; Kenya | links
+visuals: photo:List of elevation extremes by country | map:Papua New Guinea ; Indonesia ; Australia ; Ethiopia ; Vanuatu ; Nigeria ; Russia ; Canada ; Brazil ; Tonga ; Samoa ; Kenya | links
 builds_on: geography-reasoning-3
 ---
 
