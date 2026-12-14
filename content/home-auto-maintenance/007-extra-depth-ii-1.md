@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Oil change, Tire pressure and Tread
 unit: extra-depth-ii
-visuals: cmap:Oil change ; Tire pressure ; Tread ; Rotation ; Brake pads ; Battery ; Coolant ; Air filter | links
+visuals: photo:Motor oil | links
 ---
 
 ## Why it matters

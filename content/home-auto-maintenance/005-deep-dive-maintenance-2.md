@@ -2,7 +2,7 @@
 id: deep-dive-maintenance-2
 title: Brake fluid, Tire rotation and Dashboard lights
 unit: deep-dive-maintenance
-visuals: cmap:Brake fluid ; Tire rotation ; Dashboard lights ; Furnace maintenance ; Water heater ; Gutter care ; Caulking | links
+visuals: photo:Brake fluid | links
 builds_on: deep-dive-maintenance-1
 ---
 

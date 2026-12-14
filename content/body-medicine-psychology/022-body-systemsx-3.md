@@ -2,7 +2,7 @@
 id: body-systemsx-3
 title: Senses, Hearing and Respiration control
 unit: body-systemsx
-visuals: cmap:Senses ; Hearing ; Respiration control ; Blood clotting ; Digestive enzymes ; Homeostasis in body ; Bone healing ; Joints | links
+visuals: photo:Sense | links
 builds_on: body-systemsx-2
 photo_from: human-anatomy-physiology/body-systems-3
 ---

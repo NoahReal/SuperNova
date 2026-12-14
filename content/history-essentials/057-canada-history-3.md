@@ -2,7 +2,7 @@
 id: canada-history-3
 title: Quebec Act, American invasion of Quebec and Loyalist migration
 unit: canada-history
-visuals: cmap:Quebec Act ; American invasion of Quebec ; Loyalist migration ; Constitutional Act ; Alexander Mackenzie reaches the Pacific ; Island renamed Prince Edward Island ; War of 1812 ; Rebellions in Upper and Lower Canada | map:Mexico ; Canada | links
+visuals: photo:Invasion of Quebec (1775) | map:Mexico ; Canada | links
 builds_on: canada-history-2
 ---
 

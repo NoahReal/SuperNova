@@ -2,7 +2,7 @@
 id: latin-america-history-2
 title: Treaty of Tordesillas, Conquest of the Aztecs and Conquest of the Incas
 unit: latin-america-history
-visuals: cmap:Treaty of Tordesillas ; Conquest of the Aztecs ; Conquest of the Incas ; Portugal reaches Brazil ; Potosí silver discovered ; Túpac Amaru II rebellion ; Haiti independence | map:Portugal ; Brazil ; Spain ; Haiti ; Peru | links
+visuals: photo:Spanish conquest of the Aztec Empire | map:Portugal ; Brazil ; Spain ; Haiti ; Peru | links
 builds_on: latin-america-history-1
 ---
 

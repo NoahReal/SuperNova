@@ -2,7 +2,7 @@
 id: turning-points-1
 title: Agricultural surplus, Printing press and Steam and factories
 unit: turning-points
-visuals: cmap:Agricultural surplus ; Printing press ; Steam and factories ; Electrification ; Containerisation | links
+visuals: photo:Steam | links
 ---
 
 ## Why it matters

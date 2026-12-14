@@ -147,3 +147,64 @@ const PACKS = {};
   where.then(map => { const name = map[m[1]] || m[1];
     return (PACKS[name] = PACKS[name] || fetch(`data/pack-${name}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}))); }).then(p => { if (p[src]) img.src = p[src]; });
 };
+
+// ---------- economics diagrams: drawn, labelled, one idea per chart ----------
+const ECON = {
+  sd: ['Supply and demand', 'Where the curves cross is the equilibrium: the price at which buyers want exactly what sellers offer.'],
+  shiftD: ['Demand shifts right', 'More buyers at every price: the demand curve moves right, and both price and quantity rise.'],
+  shiftS: ['Supply shifts left', 'Higher costs or a bad harvest move supply left: price rises and quantity falls.'],
+  ceiling: ['A price ceiling below equilibrium', 'The legal maximum is below the market price, so buyers want more than sellers offer: a shortage.'],
+  floor: ['A price floor above equilibrium', 'The legal minimum is above the market price, so sellers offer more than buyers want: a surplus.'],
+  tax: ['A tax drives a wedge', 'Buyers pay more, sellers keep less, fewer trades happen; the lost trades are the deadweight loss (shaded).'],
+  surplus: ['Consumer and producer surplus', 'Consumer surplus (top) is what buyers gain; producer surplus (bottom) is what sellers gain.'],
+  elastic: ['Elastic and inelastic demand', 'A flat curve (elastic) means quantity reacts strongly to price; a steep one (inelastic) barely moves.'],
+  ppf: ['The production possibilities frontier', 'Points on the curve use all resources; moving along it means giving up some of one good to get more of the other.'],
+  cost: ['Cost curves', 'Marginal cost rises and cuts average total cost at its lowest point.'],
+  cycle: ['The business cycle', 'Economies grow along a rising trend but move through expansions, peaks, recessions and troughs.'],
+  adas: ['Aggregate demand and supply', 'When total demand rises, output and the price level rise together, at least in the short run.'],
+  phillips: ['The Phillips curve', 'In the short run, lower unemployment has tended to come with higher inflation.'],
+  flow: ['The circular flow', 'Households sell work to firms for wages; firms sell goods to households for spending. Money flows one way, goods and labour the other.'],
+  fx: ['A weaker currency', 'When the home currency falls, exports get cheaper abroad and imports get dearer at home.']
+};
+export function econChart(kind) {
+  const [title, cap] = ECON[kind] || ECON.sd;
+  const W = 340, H = 230, x0 = 46, y0 = 196, x1 = 320, y1 = 18;
+  const ax = (xl, yl) => `<line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y0}" class="ax"/><line x1="${x0}" y1="${y0}" x2="${x0}" y2="${y1}" class="ax"/><text x="${x1}" y="${y0 + 20}" text-anchor="end" class="al">${xl}</text><text x="14" y="${(y0 + y1) / 2}" text-anchor="middle" class="al" transform="rotate(-90 14 ${(y0 + y1) / 2})">${yl}</text>`;
+  const line = (a, b, c, d, cls = '', lab = '', lx, ly) => `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" class="${cls}"/>` + (lab ? `<text x="${lx ?? c + 4}" y="${ly ?? d}" class="lab ${cls}">${lab}</text>` : '');
+  const dash = (a, b, c, d) => `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" class="dash"/>`;
+  const dot = (x, y) => `<circle cx="${x}" cy="${y}" r="4" class="pt"/>`;
+  const D = (dx = 0, cls = 'd', lab = 'D') => line(80 + dx, 40, 280 + dx, 180, cls, lab), S2 = (dx = 0, cls = 's', lab = 'S') => line(80 + dx, 180, 280 + dx, 40, cls, lab);
+  let g = '';
+  if (kind === 'sd' || kind === 'surplus') {
+    g = ax('Quantity', 'Price') + D() + S2() + dot(180, 110) + dash(x0, 110, 180, 110) + dash(180, 110, 180, y0) + `<text x="${x0 - 6}" y="114" text-anchor="end" class="al">P*</text><text x="180" y="${y0 + 14}" text-anchor="middle" class="al">Q*</text>`;
+    if (kind === 'surplus') g = `<polygon points="${x0},40 80,40 180,110 ${x0},110" class="fillA"/><polygon points="${x0},110 180,110 80,180 ${x0},180" class="fillB"/>` + g + `<text x="52" y="80" class="lab">Consumer</text><text x="52" y="94" class="lab">surplus</text><text x="52" y="136" class="lab">Producer</text><text x="52" y="150" class="lab">surplus</text>`;
+  } else if (kind === 'shiftD') {
+    g = ax('Quantity', 'Price') + D(0, 'd faint', 'D1') + D(40, 'd', 'D2') + S2() + dot(180, 110) + dot(200, 96) + `<path d="M150 70 l40 0" class="arrow" marker-end="url(#ah)"/>`;
+  } else if (kind === 'shiftS') {
+    g = ax('Quantity', 'Price') + D() + S2(0, 's faint', 'S1') + S2(-50, 's', 'S2') + dot(180, 110) + dot(155, 92) + `<path d="M250 70 l-40 0" class="arrow" marker-end="url(#ah)"/>`;
+  } else if (kind === 'ceiling' || kind === 'floor') {
+    const y = kind === 'ceiling' ? 145 : 75, qd = 80 + (y - 40) / 140 * 200, qs = 80 + (180 - y) / 140 * 200;
+    g = ax('Quantity', 'Price') + D() + S2() + line(x0, y, x1, y, 'ctl', kind === 'ceiling' ? 'Ceiling' : 'Floor', x1 - 40, y - 6) + dot(qd, y) + dot(qs, y) + `<text x="${(qd + qs) / 2}" y="${y + (kind === 'ceiling' ? 18 : -10)}" text-anchor="middle" class="lab ctl">${kind === 'ceiling' ? 'Shortage' : 'Surplus'}</text>`;
+  } else if (kind === 'tax') {
+    g = ax('Quantity', 'Price') + `<polygon points="162,97 180,110 162,123" class="fillC"/>` + D() + S2() + line(44, 180, 244, 40, 's faint', 'S + tax', 186, 38) + dash(x0, 97, 162, 97) + dash(x0, 123, 162, 123) + dash(162, 97, 162, y0) + `<text x="${x0 + 4}" y="92" class="al">Buyers pay</text><text x="${x0 + 4}" y="136" class="al">Sellers get</text>`;
+  } else if (kind === 'elastic') {
+    g = ax('Quantity', 'Price') + line(70, 90, 300, 130, 'd', 'Elastic', 250, 112) + line(150, 30, 175, 190, 's', 'Inelastic', 178, 50);
+  } else if (kind === 'ppf') {
+    g = ax('Good A', 'Good B') + `<path d="M${x0} 40 Q 260 40 280 ${y0}" class="d" fill="none"/>` + dot(186, 65) + dot(250, 116) + dot(120, 140) + `<text x="150" y="54" class="lab">On the frontier</text><text x="124" y="158" class="lab">Inside: unused resources</text>`;
+  } else if (kind === 'cost') {
+    g = ax('Output', 'Cost') + `<path d="M70 60 Q 170 200 290 80" class="s" fill="none"/><path d="M70 160 Q 120 185 183 135 T 300 25" class="d" fill="none"/><text x="292" y="80" class="lab s">ATC</text><text x="300" y="26" class="lab d">MC</text>` + dot(183, 135) + `<text x="150" y="176" class="lab">Lowest average cost</text>`;
+  } else if (kind === 'cycle') {
+    g = ax('Time', 'Output') + line(60, 160, 315, 70, 'ctl', 'Trend', 296, 96) + `<path d="M60 160 C 85 120, 100 110, 115 112 C 135 114, 160 150, 185 145 C 210 140, 235 60, 255 60 C 280 60, 300 80, 315 82" class="d" fill="none"/><text x="96" y="102" class="lab">Peak</text><text x="178" y="164" class="lab">Trough</text><text x="112" y="182" class="lab">Recession</text><text x="228" y="132" class="lab">Expansion</text>`;
+  } else if (kind === 'adas') {
+    g = ax('Real output', 'Price level') + line(80, 40, 280, 180, 'd faint', 'AD1') + line(120, 40, 300, 166, 'd', 'AD2') + line(80, 180, 280, 60, 's', 'SRAS') + dot(188, 115) + dot(209, 102) + `<path d="M150 70 l26 0" class="arrow" marker-end="url(#ah)"/>`;
+  } else if (kind === 'phillips') {
+    g = ax('Unemployment', 'Inflation') + `<path d="M70 40 Q 110 160 300 180" class="d" fill="none"/>` + dot(92, 84) + dot(200, 159) + `<text x="100" y="76" class="lab">Low jobless, high inflation</text><text x="186" y="144" class="lab">High jobless, low inflation</text>`;
+  } else if (kind === 'flow') {
+    g = `<rect x="20" y="85" width="100" height="50" rx="10" class="box"/><text x="70" y="115" text-anchor="middle" class="lab">Households</text><rect x="220" y="85" width="100" height="50" rx="10" class="box"/><text x="270" y="115" text-anchor="middle" class="lab">Firms</text>`
+      + `<path d="M120 95 C 160 40, 180 40, 220 95" class="d" fill="none" marker-end="url(#ah)"/><text x="170" y="46" text-anchor="middle" class="lab d">Spending</text><path d="M220 125 C 180 180, 160 180, 120 125" class="s" fill="none" marker-end="url(#ah)"/><text x="170" y="192" text-anchor="middle" class="lab s">Wages</text>`
+      + `<path d="M220 105 C 190 75, 150 75, 120 105" class="arrow faint" fill="none" marker-end="url(#ah)"/><text x="170" y="84" text-anchor="middle" class="lab faint">Goods</text><path d="M120 115 C 150 145, 190 145, 220 115" class="arrow faint" fill="none" marker-end="url(#ah)"/><text x="170" y="152" text-anchor="middle" class="lab faint">Labour</text>`;
+  } else if (kind === 'fx') {
+    g = `<text x="20" y="40" class="lab">Home currency falls</text><path d="M60 50 l0 40" class="d" marker-end="url(#ah)"/><rect x="10" y="100" width="150" height="70" rx="10" class="box"/><text x="85" y="130" text-anchor="middle" class="lab">Exports cheaper</text><text x="85" y="150" text-anchor="middle" class="lab faint">sell more abroad</text><rect x="180" y="100" width="150" height="70" rx="10" class="box"/><text x="255" y="130" text-anchor="middle" class="lab">Imports dearer</text><text x="255" y="150" text-anchor="middle" class="lab faint">buy fewer foreign goods</text>`;
+  }
+  return `<figure class="econ"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" class="ahd"/></marker></defs>${g}</svg><figcaption><b>${title}.</b> ${cap}</figcaption></figure>`;
+}

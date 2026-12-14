@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Paint prep, Tool basics and Energy audit
 unit: extra-depth-ii
-visuals: cmap:Paint prep ; Tool basics ; Energy audit ; Thermostat ; Pest ; Chimney ; DIY limits | links
+visuals: photo:Energy audit | links
 builds_on: extra-depth-ii-4
 ---
 

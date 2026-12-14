@@ -2,7 +2,7 @@
 id: deep-dive-devices-networ-2
 title: Pixels and displays, Camera sensors and Digital vs analogue
 unit: deep-dive-devices-networ
-visuals: cmap:Pixels and displays ; Camera sensors ; Digital vs analogue ; Compression ; Cookies ; Search engines ; Recommendation algorithms | links
+visuals: photo:Pixel | links
 builds_on: deep-dive-devices-networ-1
 ---
 

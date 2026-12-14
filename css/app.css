@@ -487,3 +487,13 @@ main:focus{outline:none}
 .lbody .prem{align-self:flex-start;margin:2px 0 0}
 .rows.cards .row{display:flex;align-items:center;gap:1rem}.rows.cards .row>div{flex:1}
 .cardform .btn{justify-self:start}
+/* economics diagrams */
+figure.econ{margin:1.2rem 0;max-width:560px}figure.econ svg{width:100%;height:auto;display:block}
+figure.econ .ax{stroke:var(--ink,#222);stroke-width:1.5}figure.econ .al{font:11px system-ui,sans-serif;fill:var(--muted,#777)}
+figure.econ .d{stroke:#2f5d7c;stroke-width:2.6}figure.econ .s{stroke:#b04a2f;stroke-width:2.6}figure.econ .ctl{stroke:#6b5a2a;stroke-width:2;stroke-dasharray:6 4}
+figure.econ .faint{stroke-opacity:.38;fill-opacity:.55}figure.econ .dash{stroke:#999;stroke-dasharray:3 3}
+figure.econ .pt{fill:var(--ink,#222)}figure.econ .lab{font:12px system-ui,sans-serif;fill:var(--ink,#222);stroke:none}
+figure.econ .lab.d{fill:#2f5d7c}figure.econ .lab.s{fill:#b04a2f}figure.econ .lab.ctl{fill:#6b5a2a}
+figure.econ .fillA{fill:#2f5d7c;fill-opacity:.16}figure.econ .fillB{fill:#b04a2f;fill-opacity:.16}figure.econ .fillC{fill:#6b5a2a;fill-opacity:.3}
+figure.econ .box{fill:var(--card,#fff);stroke:var(--line,#ccc);stroke-width:1.5}figure.econ .arrow{stroke:var(--ink,#222);stroke-width:1.6}figure.econ .ahd{fill:var(--ink,#222)}
+figure.econ figcaption{font-size:.9rem;color:var(--muted,#666);margin-top:.4rem}

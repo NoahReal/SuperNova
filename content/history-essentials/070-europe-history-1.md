@@ -2,7 +2,7 @@
 id: europe-history-1
 title: Minoan and Mycenaean Greece, Ancient Greece and Rome (Republic and Empire)
 unit: europe-history
-visuals: cmap:Minoan and Mycenaean Greece ; Ancient Greece ; Rome (Republic and Empire) ; Byzantine Empire ; Migration Period ; Frankish Empire ; Viking Age ; Holy Roman Empire | map:Germany ; Russia ; Greece ; France | links
+visuals: photo:Minoan civilization | map:Germany ; Russia ; Greece ; France | links
 ---
 
 ## Why it matters

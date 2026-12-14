@@ -2,7 +2,7 @@
 id: deep-dive-maintenance-1
 title: Winter tires, Wiper blades and Engine air filter
 unit: deep-dive-maintenance
-visuals: cmap:Winter tires ; Wiper blades ; Engine air filter ; Spark plugs ; Timing belt ; Battery in cold ; Jump start | links
+visuals: photo:Snow tire | links
 ---
 
 ## Why it matters

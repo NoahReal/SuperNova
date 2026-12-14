@@ -2,7 +2,7 @@
 id: extra-depth-1
 title: Agricultural revolution, Bronze Age and Silk Road
 unit: extra-depth
-visuals: cmap:Agricultural revolution ; Bronze Age ; Silk Road ; Guilds ; Mercantilism ; Joint-stock ; Steam engine | map:India ; China | links
+visuals: photo:Bronze Age | map:India ; China | links
 ---
 
 ## Why it matters

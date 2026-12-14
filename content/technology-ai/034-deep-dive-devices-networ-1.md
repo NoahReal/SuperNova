@@ -2,7 +2,7 @@
 id: deep-dive-devices-networ-1
 title: Wi-Fi vs cellular, Bluetooth and Operating system role
 unit: deep-dive-devices-networ
-visuals: cmap:Wi-Fi vs cellular ; Bluetooth ; Operating system role ; RAM vs storage ; SSD vs hard drive ; CPU cores ; Cache | links
+visuals: photo:Bluetooth | links
 photo_from: how-modern-tech-works/deep-dive-devices-networ-1
 ---
 

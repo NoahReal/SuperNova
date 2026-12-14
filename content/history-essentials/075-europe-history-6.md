@@ -2,7 +2,7 @@
 id: europe-history-6
 title: Yugoslav Wars, European Union created and EU's big eastern enlargement
 unit: europe-history
-visuals: cmap:Yugoslav Wars ; European Union created ; EU's big eastern enlargement ; Brexit ; Russia's full-scale invasion of Ukraine | map:Ukraine ; Finland ; Sweden ; Russia ; Poland | links
+visuals: photo:Yugoslav Wars | map:Ukraine ; Finland ; Sweden ; Russia ; Poland | links
 builds_on: europe-history-5
 ---
 

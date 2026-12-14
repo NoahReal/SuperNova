@@ -2,7 +2,7 @@
 id: money-institutions-1
 title: Joint-stock companies, Gold standard and Bretton Woods
 unit: money-institutions
-visuals: cmap:Joint-stock companies ; Gold standard ; Bretton Woods ; Printing money and inflation ; Technological unemployment | links
+visuals: photo:Gold standard | links
 ---
 
 ## Why it matters

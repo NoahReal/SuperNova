@@ -2,7 +2,7 @@
 id: extra-depth-3
 title: Nixon shock, Container shipping and Computers
 unit: extra-depth
-visuals: cmap:Nixon shock ; Container shipping ; Computers ; Internet ; Globalization ; Financial crisis ; Smartphones | links
+visuals: photo:Nixon shock | links
 builds_on: extra-depth-2
 ---
 

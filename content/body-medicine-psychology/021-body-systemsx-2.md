@@ -2,7 +2,7 @@
 id: body-systemsx-2
 title: Skin, Endocrine system and Thyroid
 unit: body-systemsx
-visuals: cmap:Skin ; Endocrine system ; Thyroid ; Nervous system ; Brain regions ; Immune cells ; Lymphatic system ; Reproductive hormones | links
+visuals: photo:Skin | links
 builds_on: body-systemsx-1
 photo_from: human-anatomy-physiology/body-systems-2
 ---

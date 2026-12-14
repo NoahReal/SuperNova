@@ -2,7 +2,7 @@
 id: latin-america-history-1
 title: Olmec, Teotihuacan and Classic Maya
 unit: latin-america-history
-visuals: cmap:Olmec ; Teotihuacan ; Classic Maya ; Moche and Nazca ; Aztec Empire ; Inca Empire ; Columbus arrives | map:Mexico ; Peru | links
+visuals: photo:Olmecs | map:Mexico ; Peru | links
 ---
 
 ## Why it matters

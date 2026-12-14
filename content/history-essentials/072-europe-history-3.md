@@ -2,7 +2,7 @@
 id: europe-history-3
 title: Reconquista completed, Protestant Reformation and Habsburg Monarchy (Austria)
 unit: europe-history
-visuals: cmap:Reconquista completed ; Protestant Reformation ; Habsburg Monarchy (Austria) ; Thirty Years' War ; Siege of Vienna ; Russian Empire ; French Revolution ; Napoleonic Empire | map:Hungary ; Austria ; Spain | links
+visuals: photo:Thirty Years' War | map:Hungary ; Austria ; Spain | links
 builds_on: europe-history-2
 ---
 

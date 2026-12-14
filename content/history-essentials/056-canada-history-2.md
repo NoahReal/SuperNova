@@ -2,7 +2,7 @@
 id: canada-history-2
 title: French settle Île Saint-Jean, Sieges of Louisbourg and Halifax founded
 unit: canada-history
-visuals: cmap:French settle Île Saint-Jean ; Sieges of Louisbourg ; Halifax founded ; Acadian Expulsion (Grand Dérangement) ; Plains of Abraham ; Treaty of Paris and Royal Proclamation ; Island of St. John surveyed and lotterie ; PEI becomes a separate colony | map:France ; Canada | links
+visuals: photo:Proclamation | map:France ; Canada | links
 builds_on: canada-history-1
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Insulation, Attic and Gutters
 unit: extra-depth-ii
-visuals: cmap:Insulation ; Attic ; Gutters ; Roof ; Dryer vent ; Sump pump ; Stud ; Wall anchors | links
+visuals: photo:Attic | links
 builds_on: extra-depth-ii-3
 ---
 

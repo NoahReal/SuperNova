@@ -2,7 +2,7 @@
 id: canada-history-5
 title: PEI joins Confederation, Indian Act and Residential school system
 unit: canada-history
-visuals: cmap:PEI joins Confederation ; Indian Act ; Residential school system ; North-West Resistance and the Last Spike ; Klondike Gold Rush ; South African (Boer) War ; Alberta and Saskatchewan created ; World War I | map:Canada | links
+visuals: photo:Indian Act | map:Canada | links
 builds_on: canada-history-4
 ---
 

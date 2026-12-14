@@ -2,7 +2,7 @@
 id: us-history-5
 title: Manhattan Project, Brown v. Board of Education and Montgomery Bus Boycott
 unit: us-history
-visuals: cmap:Manhattan Project ; Brown v. Board of Education ; Montgomery Bus Boycott ; March on Washington ; Civil Rights Act ; Apollo 11 ; Watergate | links
+visuals: photo:Manhattan Project | links
 builds_on: us-history-4
 ---
 

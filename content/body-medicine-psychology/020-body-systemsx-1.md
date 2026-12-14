@@ -2,7 +2,7 @@
 id: body-systemsx-1
 title: Heart chambers, Blood types and Lungs gas exchange
 unit: body-systemsx
-visuals: cmap:Heart chambers ; Blood types ; Lungs gas exchange ; Digestive tract ; Liver functions ; Kidney filtration ; Skeletal system ; Muscle types | links
+visuals: photo:Heart | links
 photo_from: human-anatomy-physiology/body-systems-1
 ---
 

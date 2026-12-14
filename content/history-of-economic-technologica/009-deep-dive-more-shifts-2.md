@@ -2,7 +2,7 @@
 id: deep-dive-more-shifts-2
 title: Globalisation, Smartphones and Platform economy
 unit: deep-dive-more-shifts
-visuals: cmap:Globalisation ; Smartphones ; Platform economy ; Automation ; AI ; Energy transition ; Reshoring | links
+visuals: photo:Smartphone | links
 builds_on: deep-dive-more-shifts-1
 ---
 

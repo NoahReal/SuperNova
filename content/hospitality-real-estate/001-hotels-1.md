@@ -2,7 +2,7 @@
 id: hotels-1
 title: RevPAR, Asset-light hotel brands and Fixed cost and discounting
 unit: hotels
-visuals: cmap:RevPAR ; Asset-light hotel brands ; Fixed cost and discounting ; Seasonality ; Airbnb effect | links
+visuals: photo:Fixed cost | links
 ---
 
 ## Why it matters

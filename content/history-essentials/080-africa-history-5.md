@@ -2,7 +2,7 @@
 id: africa-history-5
 title: Mandela elected president, Second Congo War and Arab Spring and South Sudan
 unit: africa-history
-visuals: cmap:Mandela elected president ; Second Congo War ; Arab Spring and South Sudan ; Sudan civil war | map:South Sudan ; Tunisia ; Libya ; Egypt | links
+visuals: photo:Second Congo War | map:South Sudan ; Tunisia ; Libya ; Egypt | links
 builds_on: africa-history-4
 ---
 

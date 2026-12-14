@@ -2,7 +2,7 @@
 id: extra-depth-ii-6
 title: Camera, Noise cancelling and Wireless charging
 unit: extra-depth-ii
-visuals: cmap:Camera ; Noise cancelling ; Wireless charging ; Moore's law ; Semiconductor ; Chips | map:Taiwan | links
+visuals: photo:Camera | map:Taiwan | links
 builds_on: extra-depth-ii-5
 ---
 

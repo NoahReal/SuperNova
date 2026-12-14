@@ -2,7 +2,7 @@
 id: africa-history-2
 title: Mali Empire, Great Zimbabwe and Swahili Coast city-states
 unit: africa-history
-visuals: cmap:Mali Empire ; Great Zimbabwe ; Swahili Coast city-states ; Songhai Empire ; Kingdom of Kongo ; Transatlantic slave trade ; Ashanti Empire ; Cape Colony founded | map:Zimbabwe ; Portugal ; Morocco ; Ghana ; Mali | links
+visuals: photo:Mali Empire | map:Zimbabwe ; Portugal ; Morocco ; Ghana ; Mali | links
 builds_on: africa-history-1
 ---
 

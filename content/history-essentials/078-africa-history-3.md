@@ -2,7 +2,7 @@
 id: africa-history-3
 title: Zulu Kingdom under Shaka, Suez Canal opens and Berlin Conference
 unit: africa-history
-visuals: cmap:Zulu Kingdom under Shaka ; Suez Canal opens ; Berlin Conference ; Congo Free State ; Battle of Adwa ; Second Boer War ; Herero and Nama genocide ; Apartheid in South Africa | map:South Africa ; Ethiopia ; Namibia ; Liberia ; Italy | links
+visuals: photo:Battle of Adwa | map:South Africa ; Ethiopia ; Namibia ; Liberia ; Italy | links
 builds_on: africa-history-2
 ---
 

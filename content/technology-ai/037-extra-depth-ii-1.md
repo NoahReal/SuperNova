@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Binary, Bit byte and CPU
 unit: extra-depth-ii
-visuals: cmap:Binary ; Bit byte ; CPU ; GPU ; RAM ; SSD ; Operating system | links
+visuals: photo:Central processing unit | links
 photo_from: how-modern-tech-works/extra-depth-ii-1
 ---
 

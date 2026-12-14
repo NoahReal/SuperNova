@@ -2,7 +2,7 @@
 id: causes-turning-points-7
 title: Imperialism motives, Interwar economy and Lend-Lease
 unit: causes-turning-points
-visuals: cmap:Imperialism motives ; Interwar economy ; Lend-Lease ; D-Day (deep dive) ; Bretton Woods institutions ; Decolonization wave ; Treaty of Tordesillas (deep dive) ; Suffrage in Canada | map:Portugal ; Canada ; Spain | links
+visuals: photo:Normandy landings | map:Portugal ; Canada ; Spain | links
 builds_on: causes-turning-points-6
 ---
 

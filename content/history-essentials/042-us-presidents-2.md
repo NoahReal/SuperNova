@@ -2,7 +2,7 @@
 id: us-presidents-2
 title: William Henry Harrison, John Tyler and James K. Polk
 unit: us-presidents
-visuals: cmap:William Henry Harrison ; John Tyler ; James K. Polk ; Zachary Taylor ; Millard Fillmore ; Franklin Pierce ; James Buchanan ; Abraham Lincoln | links
+visuals: photo:William Henry Harrison | links
 builds_on: us-presidents-1
 ---
 

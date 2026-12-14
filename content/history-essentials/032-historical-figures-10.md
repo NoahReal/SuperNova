@@ -2,7 +2,7 @@
 id: historical-figures-10
 title: Mikhail Gorbachev, Margaret Thatcher and Ronald Reagan
 unit: historical-figures
-visuals: cmap:Mikhail Gorbachev ; Margaret Thatcher ; Ronald Reagan ; Deng Xiaoping ; Indira Gandhi ; Golda Meir ; Fidel Castro ; Ho Chi Minh | map:Vietnam ; India ; China ; Cuba | links
+visuals: photo:Mikhail Gorbachev | map:Vietnam ; India ; China ; Cuba | links
 builds_on: historical-figures-9
 ---
 

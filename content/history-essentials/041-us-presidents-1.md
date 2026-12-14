@@ -2,7 +2,7 @@
 id: us-presidents-1
 title: George Washington, John Adams and Thomas Jefferson
 unit: us-presidents
-visuals: cmap:George Washington ; John Adams ; Thomas Jefferson ; James Madison ; James Monroe ; John Quincy Adams ; Andrew Jackson ; Martin Van Buren | links
+visuals: photo:John Quincy Adams | links
 ---
 
 ## Why it matters

@@ -5,7 +5,7 @@ import { audioBar } from './audio.js';
 import { addXP, checkAchievements, achievementsHTML, levelHTML, toast } from './play.js';
 import { syncInfo, configure, sendCode, verifyCode, signOut, syncNow } from './sync.js';
 import { GEN, mathVisual } from './maths.js';
-import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, worldNow, flagsGrid, flagImg, coverArt, nova } from './visuals.js';
+import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, worldNow, flagsGrid, flagImg, coverArt, nova, econChart } from './visuals.js';
 import { PREMIUM } from './config.js';
 import { tutorReady, grade, reexplain, setKey } from './tutor.js';
 import { refPage, refHub, drillPage, drillAPI } from './reference.js';
@@ -391,10 +391,10 @@ function profileHTML(names) {
 
 // ---------- the five-year path ----------
 const PATH = [
-  { y: 1, name: 'Foundations', goal: 'A map of the world and of knowledge', items: [['history', 'basic'], ['world-countries-capitals', 'basic'], ['maths-foundations', 'basic'], ['micro-macroeconomics', 'basic'], ['canadian-history-government-geog', 'basic'], ['everyday-chemistry-physics', 'basic'], ['football-soccer', 'basic']] },
-  { y: 2, name: 'How things work', goal: 'Causes and mechanisms', items: [['empires', 'basic'], ['religions', 'basic'], ['philosophy', 'basic'], ['history', 'moderate'], ['micro-macroeconomics', 'moderate'], ['how-software-works', 'basic'], ['computer-science-fundamentals', 'basic'], ['maths-foundations', 'moderate']] },
+  { y: 1, name: 'Foundations', goal: 'A map of the world and of knowledge', items: [['history', 'basic'], ['world-countries-capitals', 'basic'], ['maths-foundations', 'basic'], ['economics', 'basic'], ['canadian-history-government-geog', 'basic'], ['everyday-chemistry-physics', 'basic'], ['football-soccer', 'basic']] },
+  { y: 2, name: 'How things work', goal: 'Causes and mechanisms', items: [['empires', 'basic'], ['religions', 'basic'], ['philosophy', 'basic'], ['history', 'moderate'], ['economics', 'moderate'], ['how-software-works', 'basic'], ['computer-science-fundamentals', 'basic'], ['maths-foundations', 'moderate']] },
   { y: 3, name: 'Depth', goal: 'Names, dates, debates and comparisons', items: [['empires', 'moderate'], ['religions', 'moderate'], ['philosophy', 'moderate'], ['molecular-biology-genetics-immun', 'basic'], ['maths-foundations', 'advanced'], ['probability-statistics-decision', 'basic'], ['english-mastery-advanced-vocabul', 'basic'], ['literature-mythology', 'basic']] },
-  { y: 4, name: 'Mastery', goal: 'Thinking like an expert', items: [['history', 'advanced'], ['empires', 'advanced'], ['religions', 'advanced'], ['philosophy', 'advanced'], ['micro-macroeconomics', 'advanced'], ['calculus-linear-algebra-concepts', 'basic'], ['psychology-cognitive-science', 'basic']] },
+  { y: 4, name: 'Mastery', goal: 'Thinking like an expert', items: [['history', 'advanced'], ['empires', 'advanced'], ['religions', 'advanced'], ['philosophy', 'advanced'], ['economics', 'advanced'], ['calculus-linear-algebra-concepts', 'basic'], ['psychology-cognitive-science', 'basic']] },
   { y: 5, name: 'Synthesis', goal: 'Connecting everything', items: [['calculus-linear-algebra-concepts', 'moderate'], ['astronomy-astrophysics-cosmology', 'basic'], ['politics-law-world-affairs', 'basic'], ['arts-music-theatre', 'basic'], ['military-history-strategy', 'basic'], ['debate-rhetoric', 'basic']] },
 ];
 function pathView() {
@@ -518,7 +518,7 @@ async function lessonView(cid, lid) {
   const flagsInFacts = l.sections.some(s => s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; }));
   const sec = (s, i) => `<section class="lsec" id="sec-${i}"><h2>${esc(s.h)}</h2>${body(s)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
-  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
+  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${c.accent}"><p class="eyebrow"><a href="#/c/${cid}">${esc(c.title)}</a> · ${esc(unit.title)} · Lesson ${idx + 1} of ${c.lessons.length}</p>

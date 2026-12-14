@@ -2,7 +2,7 @@
 id: us-presidents-3
 title: Andrew Johnson, Ulysses S. Grant and Rutherford B. Hayes
 unit: us-presidents
-visuals: cmap:Andrew Johnson ; Ulysses S. Grant ; Rutherford B. Hayes ; James A. Garfield ; Chester A. Arthur ; Grover Cleveland ; Benjamin Harrison | links
+visuals: photo:Andrew Johnson | links
 builds_on: us-presidents-2
 ---
 

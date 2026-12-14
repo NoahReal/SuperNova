@@ -2,7 +2,7 @@
 id: us-history-4
 title: Ellis Island, Spanish-American War and US in WWI
 unit: us-history
-visuals: cmap:Ellis Island ; Spanish-American War ; US in WWI ; 19th Amendment ; Prohibition ; Stock market crash ; Pearl Harbor | map:Philippines ; Japan | links
+visuals: photo:Spanish–American War | map:Philippines ; Japan | links
 builds_on: us-history-3
 ---
 

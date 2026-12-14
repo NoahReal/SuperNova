@@ -2,7 +2,7 @@
 id: causes-turning-points-1
 title: Fall of Rome, Black Death (deep dive) and Magna Carta (deep dive)
 unit: causes-turning-points
-visuals: cmap:Fall of Rome ; Black Death (deep dive) ; Magna Carta (deep dive) ; Reformation (deep dive) ; Peace of Westphalia (deep dive) ; Scientific Revolution (deep dive) ; Enlightenment ; French Revolution (deep dive) | links
+visuals: photo:Fall of the Western Roman Empire | links
 ---
 
 ## Why it matters

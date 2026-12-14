@@ -2,7 +2,7 @@
 id: historical-figures-11
 title: Kwame Nkrumah, Queen Elizabeth II and Anne Frank
 unit: historical-figures
-visuals: cmap:Kwame Nkrumah ; Queen Elizabeth II ; Anne Frank ; Terry Fox | map:Canada ; Ghana | links
+visuals: photo:Elizabeth II | map:Canada ; Ghana | links
 builds_on: historical-figures-10
 ---
 

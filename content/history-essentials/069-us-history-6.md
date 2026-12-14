@@ -2,7 +2,7 @@
 id: us-history-6
 title: Roe v. Wade, 9/11 attacks and Financial crisis and Obama elected
 unit: us-history
-visuals: cmap:Roe v. Wade ; 9/11 attacks ; Financial crisis and Obama elected ; Obergefell v. Hodges ; January 6 Capitol attack ; US 250th anniversary | links
+visuals: photo:January 6 United States Capitol attack | links
 builds_on: us-history-5
 ---
 

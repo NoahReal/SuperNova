@@ -2,7 +2,7 @@
 id: historical-figures-6
 title: Catherine the Great, Toussaint Louverture and Napoleon Bonaparte
 unit: historical-figures
-visuals: cmap:Catherine the Great ; Toussaint Louverture ; Napoleon Bonaparte ; Simón Bolívar ; Tecumseh ; Isaac Brock ; Laura Secord ; Queen Victoria | map:Russia ; Canada | links
+visuals: photo:Laura Secord | map:Russia ; Canada | links
 builds_on: historical-figures-5
 ---
 

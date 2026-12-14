@@ -6878,5 +6878,805 @@
   "link": "https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg",
   "w": 500,
   "h": 307
+ },
+ "history-essentials/europe-history-1": {
+  "src": "img/history-essentials/europe-history-1.webp",
+  "alt": "Minoan civilization",
+  "credit": "User:Bibi Saint-Pol · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Map_Minoan_Crete-en.svg",
+  "w": 500,
+  "h": 301
+ },
+ "history-essentials/europe-history-2": {
+  "src": "img/history-essentials/europe-history-2.webp",
+  "alt": "Crusades",
+  "credit": "Master of the Roman de Fauvel · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Bataille_de_Damas_%281148%29_-_Fran%C3%A7ais_22495.jpg",
+  "w": 500,
+  "h": 322
+ },
+ "history-essentials/europe-history-3": {
+  "src": "img/history-essentials/europe-history-3.webp",
+  "alt": "Thirty Years' War",
+  "credit": "Karl Friedrich Lessing · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Lessing_-_The_Siege_%28Defense_of_a_Church_Courtyard_During_the_Thirty_Years%E2%80%99_War%29_-_Google_Art_Project.jpg",
+  "w": 500,
+  "h": 330
+ },
+ "history-essentials/europe-history-4": {
+  "src": "img/history-essentials/europe-history-4.webp",
+  "alt": "Revolutions of 1848",
+  "credit": "Horace Vernet · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Horace_Vernet-Barricade_rue_Soufflot.jpg",
+  "w": 330,
+  "h": 259
+ },
+ "history-essentials/europe-history-5": {
+  "src": "img/history-essentials/europe-history-5.webp",
+  "alt": "Prague Spring",
+  "credit": "The Central Intelligence Agency · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg",
+  "w": 330,
+  "h": 222
+ },
+ "history-essentials/europe-history-6": {
+  "src": "img/history-essentials/europe-history-6.webp",
+  "alt": "Yugoslav Wars",
+  "credit": "Peter DentonPeter BožičPaul KatzenbergerPaalso · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Collage_Yugoslav_wars.jpg",
+  "w": 439,
+  "h": 640
+ },
+ "history-essentials/africa-history-1": {
+  "src": "img/history-essentials/africa-history-1.webp",
+  "alt": "Kingdom of Kush",
+  "credit": "Original map: Lommes\n\nAddition of Kushite heartland पाटलिपुत्र (talk) Source: Na · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Kushite_heartland_and_Kushite_Empire_of_the_25th_dynasty_circa_700_BCE.jpg",
+  "w": 330,
+  "h": 379
+ },
+ "history-essentials/africa-history-2": {
+  "src": "img/history-essentials/africa-history-2.webp",
+  "alt": "Mali Empire",
+  "credit": "HetmanTheResearcher · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Map_of_the_Mali_Empire.png",
+  "w": 500,
+  "h": 352
+ },
+ "history-essentials/africa-history-3": {
+  "src": "img/history-essentials/africa-history-3.webp",
+  "alt": "Battle of Adwa",
+  "credit": "The Graphic, from details supplied by survivors · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Adoua_1.jpg",
+  "w": 330,
+  "h": 231
+ },
+ "history-essentials/africa-history-4": {
+  "src": "img/history-essentials/africa-history-4.webp",
+  "alt": "Algerian War",
+  "credit": "Zdravko Pečar · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:National_Liberation_Army_Soldiers_%287%29.jpg",
+  "w": 330,
+  "h": 245
+ },
+ "history-essentials/africa-history-5": {
+  "src": "img/history-essentials/africa-history-5.webp",
+  "alt": "Second Congo War",
+  "credit": "L. Werchick / USAID · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:DRC_raped_women.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "history-essentials/latin-america-history-1": {
+  "src": "img/history-essentials/latin-america-history-1.webp",
+  "alt": "Olmecs",
+  "credit": "CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Olmec_Heartland_Overview_4.svg",
+  "w": 330,
+  "h": 236
+ },
+ "history-essentials/latin-america-history-2": {
+  "src": "img/history-essentials/latin-america-history-2.webp",
+  "alt": "Spanish conquest of the Aztec Empire",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Conquista-de-M%C3%A9xico-por-Cort%C3%A9s-Tenochtitlan-Painting.png",
+  "w": 330,
+  "h": 219
+ },
+ "history-essentials/latin-america-history-3": {
+  "src": "img/history-essentials/latin-america-history-3.webp",
+  "alt": "Spanish American wars of independence",
+  "credit": "Ricardo Acevedo Bernal · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Congreso_de_C%C3%BAcuta.jpg",
+  "w": 330,
+  "h": 475
+ },
+ "history-essentials/latin-america-history-4": {
+  "src": "img/history-essentials/latin-america-history-4.webp",
+  "alt": "Mexican Revolution",
+  "credit": "Osuna · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Decena_tr%C3%A1gica.JPG",
+  "w": 330,
+  "h": 235
+ },
+ "history-essentials/latin-america-history-5": {
+  "src": "img/history-essentials/latin-america-history-5.webp",
+  "alt": "Nicaraguan Revolution",
+  "credit": "Puskechina · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Revoluci%C3%B3n_sandinista.png",
+  "w": 330,
+  "h": 389
+ },
+ "history-of-economic-technologica/turning-points-1": {
+  "src": "img/history-of-economic-technologica/turning-points-1.webp",
+  "alt": "Steam",
+  "credit": "Brocken Inaglory · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Steam_phase_eruption_of_Castle_Geyser.jpg",
+  "w": 330,
+  "h": 216
+ },
+ "history-of-economic-technologica/money-institutions-1": {
+  "src": "img/history-of-economic-technologica/money-institutions-1.webp",
+  "alt": "Gold standard",
+  "credit": "Anonimski · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Two_20kr_gold_coins.png",
+  "w": 500,
+  "h": 261
+ },
+ "history-of-economic-technologica/revolutions-crashes-1": {
+  "src": "img/history-of-economic-technologica/revolutions-crashes-1.webp",
+  "alt": "Railway Mania",
+  "credit": "A.B. Clayton · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Opening_Liverpool_and_Manchester_Railway.jpg",
+  "w": 330,
+  "h": 267
+ },
+ "history-of-economic-technologica/revolutions-crashes-2": {
+  "src": "img/history-of-economic-technologica/revolutions-crashes-2.webp",
+  "alt": "Containerization",
+  "credit": "Captain Albert E. Theberge, NOAA Corps (ret.) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth%2C_New_Jersey_-_NOAA.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "history-of-economic-technologica/deep-dive-turning-points-1": {
+  "src": "img/history-of-economic-technologica/deep-dive-turning-points-1.webp",
+  "alt": "Mercantilism",
+  "credit": "Claude Lorrain · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:F0087_Louvre_Gellee_port_au_soleil_couchant-_INV4715_rwk.jpg",
+  "w": 500,
+  "h": 380
+ },
+ "history-of-economic-technologica/deep-dive-turning-points-2": {
+  "src": "img/history-of-economic-technologica/deep-dive-turning-points-2.webp",
+  "alt": "Consumerism",
+  "credit": "Jonathan McIntosh · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Mall_culture_jakarta35.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "history-of-economic-technologica/deep-dive-turning-points-3": {
+  "src": "img/history-of-economic-technologica/deep-dive-turning-points-3.webp",
+  "alt": "Bitcoin",
+  "credit": "Grayliptrot · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Bitcoin.svg",
+  "w": 330,
+  "h": 330
+ },
+ "history-of-economic-technologica/deep-dive-more-shifts-2": {
+  "src": "img/history-of-economic-technologica/deep-dive-more-shifts-2.webp",
+  "alt": "Smartphone",
+  "credit": "Sage Ross · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone%2C_2015-04-16.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "history-of-economic-technologica/extra-depth-1": {
+  "src": "img/history-of-economic-technologica/extra-depth-1.webp",
+  "alt": "Bronze Age",
+  "credit": "User:Want · CC BY-SA 3.0 cz",
+  "link": "https://commons.wikimedia.org/wiki/File:Metallurgical_diffusion.svg",
+  "w": 500,
+  "h": 332
+ },
+ "history-of-economic-technologica/extra-depth-2": {
+  "src": "img/history-of-economic-technologica/extra-depth-2.webp",
+  "alt": "Textile manufacturing",
+  "credit": "Museokeskus Vapriikki · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Finlaysonin_kutojia_vuonna_1951._Kuva_Veikko_Kanninen%2C_Vapriikin_kuva-arkisto._%2816248493129%29.jpg",
+  "w": 330,
+  "h": 245
+ },
+ "history-of-economic-technologica/extra-depth-3": {
+  "src": "img/history-of-economic-technologica/extra-depth-3.webp",
+  "alt": "Nixon shock",
+  "credit": "Oliver F. Atkins · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Nixon_30-0316a.jpg",
+  "w": 500,
+  "h": 626
+ },
+ "history-of-economic-technologica/extra-depth-4": {
+  "src": "img/history-of-economic-technologica/extra-depth-4.webp",
+  "alt": "Luddites",
+  "credit": "Unknown. 195 years since publication, copyright extinguished · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Luddite.jpg",
+  "w": 485,
+  "h": 640
+ },
+ "home-auto-maintenance/fixes-checks-1": {
+  "src": "img/home-auto-maintenance/fixes-checks-1.webp",
+  "alt": "Cold inflation pressure",
+  "credit": "JEG14 · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:ReifendruckPruefen.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "home-auto-maintenance/fixes-checks-3": {
+  "src": "img/home-auto-maintenance/fixes-checks-3.webp",
+  "alt": "Stud finder",
+  "credit": "Widar23 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Bosch_GMS_120.jpg",
+  "w": 320,
+  "h": 640
+ },
+ "home-auto-maintenance/deep-dive-maintenance-1": {
+  "src": "img/home-auto-maintenance/deep-dive-maintenance-1.webp",
+  "alt": "Snow tire",
+  "credit": "Lombroso · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Studless_tire_2.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "home-auto-maintenance/deep-dive-maintenance-2": {
+  "src": "img/home-auto-maintenance/deep-dive-maintenance-2.webp",
+  "alt": "Brake fluid",
+  "credit": "Alf van Beem · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Delco_hydrolic_brake_fluid%2C_Super_11.JPG",
+  "w": 500,
+  "h": 375
+ },
+ "home-auto-maintenance/deep-dive-maintenance-3": {
+  "src": "img/home-auto-maintenance/deep-dive-maintenance-3.webp",
+  "alt": "Radon",
+  "credit": "Boborama · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Radon-222_tube_cropped.png",
+  "w": 330,
+  "h": 236
+ },
+ "home-auto-maintenance/extra-depth-ii-1": {
+  "src": "img/home-auto-maintenance/extra-depth-ii-1.webp",
+  "alt": "Motor oil",
+  "credit": "SIGAUS · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:SIGAUS_aceite.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "home-auto-maintenance/extra-depth-ii-2": {
+  "src": "img/home-auto-maintenance/extra-depth-ii-2.webp",
+  "alt": "Check engine light",
+  "credit": "Wikiuser100000 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Vw_engine_check.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "home-auto-maintenance/extra-depth-ii-3": {
+  "src": "img/home-auto-maintenance/extra-depth-ii-3.webp",
+  "alt": "Water heating",
+  "credit": "Slashme (talk) · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Active_Indirect_Water_Heater_Diagram.svg",
+  "w": 330,
+  "h": 395
+ },
+ "home-auto-maintenance/extra-depth-ii-4": {
+  "src": "img/home-auto-maintenance/extra-depth-ii-4.webp",
+  "alt": "Attic",
+  "credit": "Ben Husmann from Chicago, USA · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Attic_bedroom.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "home-auto-maintenance/extra-depth-ii-5": {
+  "src": "img/home-auto-maintenance/extra-depth-ii-5.webp",
+  "alt": "Energy audit",
+  "credit": "Cornerstonegroup · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Power_logger_connection_in_order_to_do_an_energy_audit.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "hospitality-real-estate/hotels-1": {
+  "src": "img/hospitality-real-estate/hotels-1.webp",
+  "alt": "Fixed cost",
+  "credit": "Nils R. Barth · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:CVP-TC-FC-VC.svg",
+  "w": 500,
+  "h": 407
+ },
+ "hospitality-real-estate/real-estate-1": {
+  "src": "img/hospitality-real-estate/real-estate-1.webp",
+  "alt": "Zoning",
+  "credit": "City of Skopje · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:GUP_Skopje_2002_mal.jpg",
+  "w": 500,
+  "h": 386
+ },
+ "hospitality-real-estate/deep-dive-hotels-propert-2": {
+  "src": "img/hospitality-real-estate/deep-dive-hotels-propert-2.webp",
+  "alt": "Gentrification",
+  "credit": "Matthew T Rader · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Gentrification_with_an_old_and_a_new_home_side_by_side_in_Old_East_Dallas.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "hospitality-real-estate/extra-depth-ii-1": {
+  "src": "img/hospitality-real-estate/extra-depth-ii-1.webp",
+  "alt": "Seasonality",
+  "credit": "RCraig09 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:1850-_Seasonality_of_global_warming_-_arranged_by_month.svg",
+  "w": 500,
+  "h": 282
+ },
+ "hospitality-real-estate/extra-depth-ii-2": {
+  "src": "img/hospitality-real-estate/extra-depth-ii-2.webp",
+  "alt": "Airbnb",
+  "credit": "Dllu · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:888_Brannan%2C_San_Francisco%2C_2016.jpg",
+  "w": 500,
+  "h": 184
+ },
+ "hospitality-real-estate/extra-depth-ii-3": {
+  "src": "img/hospitality-real-estate/extra-depth-ii-3.webp",
+  "alt": "Shortage",
+  "credit": "SilverStar at English Wikipedia · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Supply-demand-equilibrium.svg",
+  "w": 500,
+  "h": 500
+ },
+ "hospitality-real-estate/extra-depth-ii-4": {
+  "src": "img/hospitality-real-estate/extra-depth-ii-4.webp",
+  "alt": "NIMBY",
+  "credit": "Kate Mereand from Washington, DC, United States · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Nimby_unfinished_tower_%28cropped%29.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "how-modern-tech-works/internet-phones-1": {
+  "src": "img/how-modern-tech-works/internet-phones-1.webp",
+  "alt": "Content delivery network",
+  "credit": "Д.Ильин: vectorization · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:NCDN_-_CDN.svg",
+  "w": 500,
+  "h": 202
+ },
+ "how-modern-tech-works/computing-ai-1": {
+  "src": "img/how-modern-tech-works/computing-ai-1.webp",
+  "alt": "Transistor",
+  "credit": "Ulfbastel · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Transbauformen.jpg",
+  "w": 500,
+  "h": 276
+ },
+ "how-modern-tech-works/under-the-hood-1": {
+  "src": "img/how-modern-tech-works/under-the-hood-1.webp",
+  "alt": "Global Positioning System",
+  "credit": "U.S. Air Force · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg",
+  "w": 330,
+  "h": 330
+ },
+ "how-modern-tech-works/under-the-hood-2": {
+  "src": "img/how-modern-tech-works/under-the-hood-2.webp",
+  "alt": "Semiconductor fabrication plant",
+  "credit": "Fensterblick. · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Globalfoundries_Dresden.jpg",
+  "w": 500,
+  "h": 361
+ },
+ "how-modern-tech-works/deep-dive-devices-networ-1": {
+  "src": "img/how-modern-tech-works/deep-dive-devices-networ-1.webp",
+  "alt": "Bluetooth",
+  "credit": "CIA MAN275 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Plantronics_Voyager_Legend.JPG",
+  "w": 330,
+  "h": 188
+ },
+ "how-modern-tech-works/deep-dive-devices-networ-2": {
+  "src": "img/how-modern-tech-works/deep-dive-devices-networ-2.webp",
+  "alt": "Pixel",
+  "credit": "ed g2s • talk · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Pixel-example.png",
+  "w": 500,
+  "h": 235
+ },
+ "how-modern-tech-works/deep-dive-devices-networ-3": {
+  "src": "img/how-modern-tech-works/deep-dive-devices-networ-3.webp",
+  "alt": "Multi-factor authentication",
+  "credit": "Tony Webster from Minneapolis, Minnesota, United States · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:U2F_Hardware_Authentication_Security_Keys_%28Yubico_Yubikey_4_and_Feitian_MultiPass_FIDO%29_%2842286852310%29.jpg",
+  "w": 330,
+  "h": 225
+ },
+ "how-modern-tech-works/extra-depth-ii-1": {
+  "src": "img/how-modern-tech-works/extra-depth-ii-1.webp",
+  "alt": "Central processing unit",
+  "credit": "Pstrahl · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg",
+  "w": 330,
+  "h": 370
+ },
+ "how-modern-tech-works/extra-depth-ii-3": {
+  "src": "img/how-modern-tech-works/extra-depth-ii-3.webp",
+  "alt": "Encryption",
+  "credit": "Johannes Landin · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Public_key_encryption_keys.svg",
+  "w": 330,
+  "h": 140
+ },
+ "how-modern-tech-works/extra-depth-ii-4": {
+  "src": "img/how-modern-tech-works/extra-depth-ii-4.webp",
+  "alt": "QR code",
+  "credit": "Brdall · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:QR_code_for_mobile_English_Wikipedia.svg",
+  "w": 500,
+  "h": 500
+ },
+ "how-modern-tech-works/extra-depth-ii-5": {
+  "src": "img/how-modern-tech-works/extra-depth-ii-5.webp",
+  "alt": "Cookie",
+  "credit": "Jonathunder · GFDL 1.2",
+  "link": "https://commons.wikimedia.org/wiki/File:2ChocolateChipCookies.jpg",
+  "w": 500,
+  "h": 334
+ },
+ "how-modern-tech-works/extra-depth-ii-6": {
+  "src": "img/how-modern-tech-works/extra-depth-ii-6.webp",
+  "alt": "Camera",
+  "credit": "Kameraprojekt Graz 2015 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:LEI0440_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_Blitzsynchron_front_view-6531_hf-.jpg",
+  "w": 330,
+  "h": 220
+ },
+ "human-anatomy-physiology/body-systems-1": {
+  "src": "img/human-anatomy-physiology/body-systems-1.webp",
+  "alt": "Heart",
+  "credit": "Jerm · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Heart_anterior_exterior_view.png",
+  "w": 424,
+  "h": 640
+ },
+ "human-anatomy-physiology/body-systems-2": {
+  "src": "img/human-anatomy-physiology/body-systems-2.webp",
+  "alt": "Skin",
+  "credit": "Greg Willis from Denver, CO, usa · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Elephant_skin_%283689577529%29.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "human-anatomy-physiology/body-systems-3": {
+  "src": "img/human-anatomy-physiology/body-systems-3.webp",
+  "alt": "Sense",
+  "credit": "explorebiology · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_The_Five_Senses.png",
+  "w": 500,
+  "h": 333
+ },
+ "human-anatomy-physiology/deep-dive-more-body-1": {
+  "src": "img/human-anatomy-physiology/deep-dive-more-body-1.webp",
+  "alt": "Cardiac cycle",
+  "credit": "OpenStax College · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:2027_Phases_of_the_Cardiac_Cycle.jpg",
+  "w": 500,
+  "h": 544
+ },
+ "human-anatomy-physiology/deep-dive-more-body-2": {
+  "src": "img/human-anatomy-physiology/deep-dive-more-body-2.webp",
+  "alt": "Assessment of kidney function",
+  "credit": "Madhero88 · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Physiology_of_Nephron.png",
+  "w": 500,
+  "h": 584
+ },
+ "human-anatomy-physiology/deep-dive-more-body-3": {
+  "src": "img/human-anatomy-physiology/deep-dive-more-body-3.webp",
+  "alt": "Bone remodeling",
+  "credit": "Shandristhe azylean · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Bonemetabolism.svg",
+  "w": 500,
+  "h": 367
+ },
+ "human-anatomy-physiology/extra-depth-ii-1": {
+  "src": "img/human-anatomy-physiology/extra-depth-ii-1.webp",
+  "alt": "Homeostasis",
+  "credit": "Leyo · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:DNA_simple_horizontal.svg",
+  "w": 500,
+  "h": 190
+ },
+ "human-anatomy-physiology/extra-depth-ii-2": {
+  "src": "img/human-anatomy-physiology/extra-depth-ii-2.webp",
+  "alt": "Red blood cell",
+  "credit": "BruceBlaus. When using this image in external sources it can be cited as:\n\nBlaus · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Blausen_0761_RedBloodCells.png",
+  "w": 500,
+  "h": 500
+ },
+ "human-anatomy-physiology/extra-depth-ii-3": {
+  "src": "img/human-anatomy-physiology/extra-depth-ii-3.webp",
+  "alt": "Liver",
+  "credit": "Tvanbr · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Anatomy_Abdomen_Tiesworks.jpg",
+  "w": 500,
+  "h": 467
+ },
+ "human-anatomy-physiology/extra-depth-ii-4": {
+  "src": "img/human-anatomy-physiology/extra-depth-ii-4.webp",
+  "alt": "Hippocampus",
+  "credit": "Henry Vandyke Carter · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Gray739-emphasizing-hippocampus.png",
+  "w": 500,
+  "h": 379
+ },
+ "international-cities/famous-monuments-1": {
+  "src": "img/international-cities/famous-monuments-1.webp",
+  "alt": "Brooklyn Bridge",
+  "credit": "Christian David · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg",
+  "w": 500,
+  "h": 167
+ },
+ "international-cities/famous-monuments-2": {
+  "src": "img/international-cities/famous-monuments-2.webp",
+  "alt": "Liberty Bell",
+  "credit": "William Zhang · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Liberty_Bell_2017a.jpg",
+  "w": 330,
+  "h": 359
+ },
+ "international-cities/famous-monuments-3": {
+  "src": "img/international-cities/famous-monuments-3.webp",
+  "alt": "Panama Canal",
+  "credit": "Thoroe · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Panama_Canal_Map_EN.svg",
+  "w": 500,
+  "h": 517
+ },
+ "international-cities/famous-monuments-4": {
+  "src": "img/international-cities/famous-monuments-4.webp",
+  "alt": "Alcázar de Colón",
+  "credit": "Caribeanvybz · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Maison_du_gouverneur_Don_Diego_Colomb.jpg",
+  "w": 500,
+  "h": 281
+ },
+ "international-cities/famous-monuments-5": {
+  "src": "img/international-cities/famous-monuments-5.webp",
+  "alt": "St Mark's Basilica",
+  "credit": "Zairon · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Venezia_Basilica_di_San_Marco_Fassade_2.jpg",
+  "w": 500,
+  "h": 335
+ },
+ "international-cities/famous-monuments-6": {
+  "src": "img/international-cities/famous-monuments-6.webp",
+  "alt": "Jerónimos Monastery",
+  "credit": "Holger Uwe Schmitt · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:1502_legte_K%C3%B6nig_Manuel_I._den_Grundstein_f%C3%BCr_das_Hieronymus_Kloster_in_Lissabon._06.jpg",
+  "w": 500,
+  "h": 300
+ },
+ "international-cities/famous-monuments-7": {
+  "src": "img/international-cities/famous-monuments-7.webp",
+  "alt": "Grand-Place",
+  "credit": "Celuici · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg",
+  "w": 500,
+  "h": 284
+ },
+ "international-cities/famous-monuments-8": {
+  "src": "img/international-cities/famous-monuments-8.webp",
+  "alt": "Defensive wall",
+  "credit": "en:User:Bigdaddy1204 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Walls_of_Constantinople.JPG",
+  "w": 500,
+  "h": 281
+ },
+ "international-cities/famous-monuments-10": {
+  "src": "img/international-cities/famous-monuments-10.webp",
+  "alt": "Apartheid Museum",
+  "credit": "NJR ZA · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:South_Africa-Johannesburg-Apartheid_Museum001.jpg",
+  "w": 500,
+  "h": 238
+ },
+ "international-cities/famous-monuments-11": {
+  "src": "img/international-cities/famous-monuments-11.webp",
+  "alt": "Hawa Mahal",
+  "credit": "Chainwit. · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "international-cities/famous-monuments-12": {
+  "src": "img/international-cities/famous-monuments-12.webp",
+  "alt": "Tiananmen Square",
+  "credit": "xiquinhosilva · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Tiananmen_Square_%2854137047250%29.jpg",
+  "w": 500,
+  "h": 314
+ },
+ "international-cities/famous-monuments-13": {
+  "src": "img/international-cities/famous-monuments-13.webp",
+  "alt": "Fushimi Inari-taisha",
+  "credit": "Basile Morin · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "international-cities/famous-monuments-14": {
+  "src": "img/international-cities/famous-monuments-14.webp",
+  "alt": "Marina Bay Sands",
+  "credit": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_%28I%29.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "international-cities/famous-monuments-15": {
+  "src": "img/international-cities/famous-monuments-15.webp",
+  "alt": "Te Papa",
+  "credit": "Ulrich Lange, Bochum, Germany · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Museum_of_New_Zealand_Te_Papa_Tongarewa_unsaturated.jpg",
+  "w": 500,
+  "h": 250
+ },
+ "journalism-diplomacy-intelligenc/information-statecraft-1": {
+  "src": "img/journalism-diplomacy-intelligenc/information-statecraft-1.webp",
+  "alt": "Freedom of the press",
+  "credit": "Reporters sans Frontieres (2022) – processed by Our World in Data · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Press_freedom_index_rsf%2C_World%2C_2021_%28cropped%29.svg",
+  "w": 330,
+  "h": 209
+ },
+ "journalism-diplomacy-intelligenc/information-statecraft-2": {
+  "src": "img/journalism-diplomacy-intelligenc/information-statecraft-2.webp",
+  "alt": "Track II diplomacy",
+  "credit": "Nicolekteach · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Haiti_Fenel_wikipedia.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "journalism-diplomacy-intelligenc/information-statecraft-3": {
+  "src": "img/journalism-diplomacy-intelligenc/information-statecraft-3.webp",
+  "alt": "Counterintelligence",
+  "credit": "Unknown authorUnknown author or not provided · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Civilian_Photo_Technicians_%28in_back_of_jeep%29_working_for_Counter_Intelligence_Corps%2C_are_accounted_for_by_Captain..._-_NARA_-_198977.tif",
+  "w": 500,
+  "h": 396
+ },
+ "journalism-diplomacy-intelligenc/deep-dive-more-craft-1": {
+  "src": "img/journalism-diplomacy-intelligenc/deep-dive-more-craft-1.webp",
+  "alt": "Diplomatic immunity",
+  "credit": "Swapnil1101 · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Indian_Diplomatic_Passport.svg",
+  "w": 330,
+  "h": 469
+ },
+ "journalism-diplomacy-intelligenc/deep-dive-more-craft-2": {
+  "src": "img/journalism-diplomacy-intelligenc/deep-dive-more-craft-2.webp",
+  "alt": "Signals intelligence",
+  "credit": "Matt Crypto · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Menwith-hill-radomes.jpg",
+  "w": 330,
+  "h": 247
+ },
+ "journalism-diplomacy-intelligenc/deep-dive-more-craft-3": {
+  "src": "img/journalism-diplomacy-intelligenc/deep-dive-more-craft-3.webp",
+  "alt": "Five Eyes",
+  "credit": "Ezequiel3585 · CC0",
+  "link": "https://commons.wikimedia.org/wiki/File:Five-Eyes-Alianza.png",
+  "w": 330,
+  "h": 186
+ },
+ "journalism-diplomacy-intelligenc/extra-depth-ii-1": {
+  "src": "img/journalism-diplomacy-intelligenc/extra-depth-ii-1.webp",
+  "alt": "Five Ws",
+  "credit": "Unknown authorUnknown author or not provided · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Where%2C_When%2C_Who%2C_What%2C_Why%2C_How%5E_-_NARA_-_534144.jpg",
+  "w": 330,
+  "h": 483
+ },
+ "journalism-diplomacy-intelligenc/extra-depth-ii-2": {
+  "src": "img/journalism-diplomacy-intelligenc/extra-depth-ii-2.webp",
+  "alt": "Editorial",
+  "credit": "Photoplay editorial staff · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Heedless_Moths_%281921%29_-_Photoplay_Editorial.jpg",
+  "w": 330,
+  "h": 362
+ },
+ "journalism-diplomacy-intelligenc/extra-depth-ii-3": {
+  "src": "img/journalism-diplomacy-intelligenc/extra-depth-ii-3.webp",
+  "alt": "Diplomacy",
+  "credit": "You may select the license of your choice. · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:UN_Headquarters_2.jpg",
+  "w": 330,
+  "h": 440
+ },
+ "journalism-diplomacy-intelligenc/extra-depth-ii-4": {
+  "src": "img/journalism-diplomacy-intelligenc/extra-depth-ii-4.webp",
+  "alt": "Summit",
+  "credit": "Mountaineer · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Summitting_Island_Peak.jpg",
+  "w": 480,
+  "h": 640
+ },
+ "journalism-diplomacy-intelligenc/extra-depth-ii-5": {
+  "src": "img/journalism-diplomacy-intelligenc/extra-depth-ii-5.webp",
+  "alt": "Imagery intelligence",
+  "credit": "Unknown authorUnknown author or not provided · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:FIFTH_AIR_FORCE%2C_KOREA-With_a_photograph_of_a_Communist_gun_position_in_front_of_him%2C_Sgt._James_E._Kindseth_moves..._-_NARA_-_542277_-_restored.jpg",
+  "w": 500,
+  "h": 392
+ },
+ "language-starter-mandarin-japane/everyday-phrases-ii-8": {
+  "src": "img/language-starter-mandarin-japane/everyday-phrases-ii-8.webp",
+  "alt": "Culture",
+  "credit": "Museo de Altamira y D. Rodríguez · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg",
+  "w": 500,
+  "h": 334
+ },
+ "language-starter-mandarin-japane/mandarin-chinese-2": {
+  "src": "img/language-starter-mandarin-japane/mandarin-chinese-2.webp",
+  "alt": "Particle",
+  "credit": "William M. Plate Jr. · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:GMAW.welding.af.ncs.jpg",
+  "w": 500,
+  "h": 565
+ },
+ "law-contracts/legal-reasoning-2": {
+  "src": "img/law-contracts/legal-reasoning-2.webp",
+  "alt": "Intellectual property",
+  "credit": "Stephen Woolverton · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Nike%2C_McDonald%E2%80%99s_copyright_infringing_sandals_in_China.jpg",
+  "w": 330,
+  "h": 409
+ },
+ "literature-mythology/poetry-forms-2": {
+  "src": "img/literature-mythology/poetry-forms-2.webp",
+  "alt": "Hamartia",
+  "credit": "Aristotle · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Aristotle_poetics.jpg",
+  "w": 330,
+  "h": 569
+ },
+ "literature-mythology/norse-myth-1": {
+  "src": "img/literature-mythology/norse-myth-1.webp",
+  "alt": "Thor",
+  "credit": "Max Koch · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:A_painting_by_Max_Friedrich_Koch_-_Donar-Thor.jpg",
+  "w": 483,
+  "h": 640
+ },
+ "logic-critical-thinking/argument-and-logic-vocab-1": {
+  "src": "img/logic-critical-thinking/argument-and-logic-vocab-1.webp",
+  "alt": "Argument",
+  "credit": "Sujai Thomman · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:A_sample_argument_using_objections.png",
+  "w": 330,
+  "h": 396
+ },
+ "logic-critical-thinking/argument-and-logic-vocab-3": {
+  "src": "img/logic-critical-thinking/argument-and-logic-vocab-3.webp",
+  "alt": "Contradiction",
+  "credit": "WatchduckYou can name the author as \"T. Piesk\", \"Tilman Piesk\" or \"Watchduck\". · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Square_of_opposition%2C_set_diagrams.svg",
+  "w": 330,
+  "h": 427
+ },
+ "logic-critical-thinking/argument-and-logic-vocab-4": {
+  "src": "img/logic-critical-thinking/argument-and-logic-vocab-4.webp",
+  "alt": "Logical disjunction",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Venn0111.svg",
+  "w": 500,
+  "h": 369
  }
 }

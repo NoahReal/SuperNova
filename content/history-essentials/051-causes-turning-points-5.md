@@ -2,7 +2,7 @@
 id: causes-turning-points-5
 title: US Constitution, American Civil War (deep dive) and Reconstruction (deep dive)
 unit: causes-turning-points
-visuals: cmap:US Constitution ; American Civil War (deep dive) ; Reconstruction (deep dive) ; Great Migration ; New Deal ; Cold War strategy ; Vietnam War protests ; Watergate (deep dive) | map:Vietnam | links
+visuals: photo:Constitution of the United States | map:Vietnam | links
 builds_on: causes-turning-points-4
 ---
 

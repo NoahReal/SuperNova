@@ -2,7 +2,7 @@
 id: europe-history-2
 title: Great Schism, Norman Conquest and Crusades
 unit: europe-history
-visuals: cmap:Great Schism ; Norman Conquest ; Crusades ; Magna Carta ; Hundred Years' War ; Black Death ; Renaissance ; Fall of Constantinople | map:France | links
+visuals: photo:Crusades | map:France | links
 builds_on: europe-history-1
 ---
 

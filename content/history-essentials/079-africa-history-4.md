@@ -2,7 +2,7 @@
 id: africa-history-4
 title: Mau Mau Uprising, Algerian War of Independence and Ghana independence
 unit: africa-history
-visuals: cmap:Mau Mau Uprising ; Algerian War of Independence ; Ghana independence ; Year of Africa ; Organisation of African Unity ; Nigerian Civil War (Biafra) ; Angola and Mozambique independent ; Rwandan genocide | map:Mozambique ; Portugal ; Algeria ; France ; Angola ; Ghana | links
+visuals: photo:Algerian War | map:Mozambique ; Portugal ; Algeria ; France ; Angola ; Ghana | links
 builds_on: africa-history-3
 ---
 

@@ -2,7 +2,7 @@
 id: extra-depth-2
 title: Textile mills, Railways and Telegraph
 unit: extra-depth
-visuals: cmap:Textile mills ; Railways ; Telegraph ; Electricity ; Assembly line ; Gold standard ; Bretton Woods | links
+visuals: photo:Textile manufacturing | links
 builds_on: extra-depth-1
 ---
 

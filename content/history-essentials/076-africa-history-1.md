@@ -2,7 +2,7 @@
 id: africa-history-1
 title: Homo sapiens emerges, Ancient Egypt and Kingdom of Kush (Nubia)
 unit: africa-history
-visuals: cmap:Homo sapiens emerges ; Ancient Egypt ; Kingdom of Kush (Nubia) ; Carthage ; Aksum ; Bantu migrations ; Arab conquest of North Africa ; Ghana Empire | map:Mauritania ; Ethiopia ; Tunisia ; Morocco ; Eritrea ; Sudan ; Ghana ; Egypt ; Mali | links
+visuals: photo:Kingdom of Kush | map:Mauritania ; Ethiopia ; Tunisia ; Morocco ; Eritrea ; Sudan ; Ghana ; Egypt ; Mali | links
 ---
 
 ## Why it matters

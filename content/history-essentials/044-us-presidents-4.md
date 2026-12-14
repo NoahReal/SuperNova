@@ -2,7 +2,7 @@
 id: us-presidents-4
 title: William McKinley, Theodore Roosevelt and William Howard Taft
 unit: us-presidents
-visuals: cmap:William McKinley ; Theodore Roosevelt ; William Howard Taft ; Woodrow Wilson ; Warren G. Harding ; Calvin Coolidge ; Herbert Hoover ; Franklin D. Roosevelt | map:Panama | links
+visuals: photo:William McKinley | map:Panama | links
 builds_on: us-presidents-3
 ---
 

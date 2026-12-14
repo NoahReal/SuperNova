@@ -2,7 +2,7 @@
 id: under-the-hood-2
 title: Fabs and TSMC, Encryption and Machine learning
 unit: under-the-hood
-visuals: cmap:Fabs and TSMC ; Encryption ; Machine learning ; 5G ; Fiber optics | links
+visuals: photo:Semiconductor fabrication plant | links
 builds_on: under-the-hood-1
 ---
 

@@ -2,7 +2,7 @@
 id: deep-dive-turning-points-3
 title: China's opening, Globalisation and Bitcoin and crypto
 unit: deep-dive-turning-points
-visuals: cmap:China's opening ; Globalisation ; Bitcoin and crypto ; Gig economy ; COVID-19 shock ; Artificial intelligence boom | map:China | links
+visuals: photo:Bitcoin | map:China | links
 builds_on: deep-dive-turning-points-2
 ---
 

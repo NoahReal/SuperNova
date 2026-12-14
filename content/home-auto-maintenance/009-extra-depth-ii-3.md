@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Furnace filter, Water heater and Shutoff valve
 unit: extra-depth-ii
-visuals: cmap:Furnace filter ; Water heater ; Shutoff valve ; Clogged drain ; Leaky faucet ; Toilet running ; Caulking ; Mould | links
+visuals: photo:Water heating | links
 builds_on: extra-depth-ii-2
 ---
 

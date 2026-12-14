@@ -69,7 +69,7 @@ RETITLE = {'asia-middle-east-oceania': 'Asia, the Middle East, North Africa & Oc
            'english-mastery-advanced-vocabul': 'English Mastery', 'arts-music-theatre': 'Arts, Music, Theatre & Art History',
            'maritime-shipping-chokepoints': 'Maritime Shipping & the Law of the Sea', 'military-history-strategy': 'Military History, Strategy & Logistics',
            'history-of-economic-technologica': 'Inventions, Discoveries & Economic Shifts'}
-MERGED = {'history-essentials': 'history', 'history-essentials-ii': 'history', 'world-countries-capitals': 'world-geography'}
+MERGED = {'history-essentials': 'history', 'history-essentials-ii': 'history', 'world-countries-capitals': 'world-geography', 'micro-macroeconomics': 'economics'}
 # a real photo for each lesson, chosen by tools/imported_photos.py (Wikipedia article whose free lead image fits the lesson)
 PICK = json.load(open(os.path.join(os.path.dirname(__file__), 'imported_photo_pick.json'))) if os.path.exists(os.path.join(os.path.dirname(__file__), 'imported_photo_pick.json')) else {}
 HAVE = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'img', 'photos.json'))) if os.path.exists(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'img', 'photos.json')) else {}

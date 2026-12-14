@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Inference, Blockchain and Cookies
 unit: extra-depth-ii
-visuals: cmap:Inference ; Blockchain ; Cookies ; Compression ; Pixels ; Refresh rate ; OLED | links
+visuals: photo:Cookie | links
 builds_on: extra-depth-ii-4
 photo_from: how-modern-tech-works/extra-depth-ii-5
 ---

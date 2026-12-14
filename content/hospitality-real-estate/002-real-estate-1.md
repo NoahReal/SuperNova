@@ -2,7 +2,7 @@
 id: real-estate-1
 title: Leverage, Cap rate and Location premium
 unit: real-estate
-visuals: cmap:Leverage ; Cap rate ; Location premium ; Zoning and supply ; Property cycle | links
+visuals: photo:Zoning | links
 ---
 
 ## Why it matters

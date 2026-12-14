@@ -2,7 +2,7 @@
 id: fixes-checks-1
 title: Oil changes, Tire pressure and Tire tread
 unit: fixes-checks
-visuals: cmap:Oil changes ; Tire pressure ; Tire tread ; Brake warning signs ; Car battery ; Check engine light ; Winter driving ; Circuit breaker | links
+visuals: photo:Cold inflation pressure | links
 ---
 
 ## Why it matters

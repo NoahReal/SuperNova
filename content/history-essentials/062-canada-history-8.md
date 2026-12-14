@@ -2,7 +2,7 @@
 id: canada-history-8
 title: October Crisis, Summit Series and Quebec referendum
 unit: canada-history
-visuals: cmap:October Crisis ; Summit Series ; Quebec referendum ; Constitution Act ; Oka Crisis ; Meech Lake and Charlottetown Accords fai ; Confederation Bridge opens | map:Canada | links
+visuals: photo:Oka Crisis | map:Canada | links
 builds_on: canada-history-7
 ---
 

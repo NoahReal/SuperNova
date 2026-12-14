@@ -2,7 +2,7 @@
 id: extra-depth-4
 title: AI, Creative destruction and Luddites
 unit: extra-depth
-visuals: cmap:AI ; Creative destruction ; Luddites ; Productivity | links
+visuals: photo:Luddites | links
 builds_on: extra-depth-3
 ---
 

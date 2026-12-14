@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: 5G, GPS and Bluetooth
 unit: extra-depth-ii
-visuals: cmap:5G ; GPS ; Bluetooth ; Touchscreen ; Battery ; Cloud ; Encryption | links
+visuals: photo:Encryption | links
 builds_on: extra-depth-ii-2
 photo_from: how-modern-tech-works/extra-depth-ii-3
 ---

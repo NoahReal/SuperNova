@@ -2,7 +2,7 @@
 id: us-presidents-6
 title: George H. W. Bush, Bill Clinton and George W. Bush
 unit: us-presidents
-visuals: cmap:George H. W. Bush ; Bill Clinton ; George W. Bush ; Barack Obama ; Donald Trump ; Joe Biden | map:Afghanistan ; Iraq | links
+visuals: photo:George H. W. Bush | map:Afghanistan ; Iraq | links
 builds_on: us-presidents-5
 ---
 

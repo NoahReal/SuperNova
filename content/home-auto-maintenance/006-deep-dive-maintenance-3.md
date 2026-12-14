@@ -2,7 +2,7 @@
 id: deep-dive-maintenance-3
 title: GFCI outlets, Radon and Sump pump
 unit: deep-dive-maintenance
-visuals: cmap:GFCI outlets ; Radon ; Sump pump ; Humidity control ; Window drafts ; Ice dams ; Basic repair kit | links
+visuals: photo:Radon | links
 builds_on: deep-dive-maintenance-2
 ---
 

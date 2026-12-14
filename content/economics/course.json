@@ -1,0 +1,65 @@
+{
+ "id": "economics",
+ "title": "Economics: Micro & Macro",
+ "promise": "How people, firms and whole economies make choices: supply and demand, competition, market failures, inflation, interest rates, recessions and trade, explained from the ground up.",
+ "accent": "#6b5a2a",
+ "group": "Society",
+ "order": 7207,
+ "timeline": false,
+ "units": [
+  {
+   "id": "choices",
+   "title": "Thinking like an economist",
+   "question": "What does it mean to choose when you cannot have everything?",
+   "level": "basic"
+  },
+  {
+   "id": "markets",
+   "title": "Supply, demand and prices",
+   "question": "How do markets set prices without anyone in charge?",
+   "level": "basic"
+  },
+  {
+   "id": "welfare",
+   "title": "Who gains: surplus, controls and taxes",
+   "question": "What happens when governments step into a market?",
+   "level": "moderate"
+  },
+  {
+   "id": "firms",
+   "title": "Firms, costs and competition",
+   "question": "How do firms decide how much to make, and how does competition shape prices?",
+   "level": "moderate"
+  },
+  {
+   "id": "failures",
+   "title": "When markets fail",
+   "question": "Why do markets sometimes produce too much, too little or the wrong thing?",
+   "level": "moderate"
+  },
+  {
+   "id": "measure",
+   "title": "Measuring a whole economy",
+   "question": "How do we tell whether an economy is healthy?",
+   "level": "advanced"
+  },
+  {
+   "id": "money",
+   "title": "Money, banks and central banks",
+   "question": "Where does money come from, and how do central banks steer an economy?",
+   "level": "advanced"
+  },
+  {
+   "id": "policy",
+   "title": "Booms, busts and government policy",
+   "question": "What can governments do about recessions and inflation?",
+   "level": "advanced"
+  },
+  {
+   "id": "world",
+   "title": "Trade, growth and the wider world",
+   "question": "Why do countries trade, and why do some grow rich while others stay poor?",
+   "level": "advanced"
+  }
+ ]
+}

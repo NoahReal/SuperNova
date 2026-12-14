@@ -2,7 +2,7 @@
 id: internet-phones-1
 title: Packet switching, DNS and Undersea cables
 unit: internet-phones
-visuals: cmap:Packet switching ; DNS ; Undersea cables ; Cell networks ; HTTPS encryption ; Content delivery networks | links
+visuals: photo:Content delivery network | links
 ---
 
 ## Why it matters

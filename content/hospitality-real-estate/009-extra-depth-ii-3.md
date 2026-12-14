@@ -2,7 +2,7 @@
 id: extra-depth-ii-3
 title: Labour shortage, Real estate cycle and Location
 unit: extra-depth-ii
-visuals: cmap:Labour shortage ; Real estate cycle ; Location ; Cap rate ; NOI ; Appraisal ; Comparable sales ; Mortgage | links
+visuals: photo:Shortage | links
 builds_on: extra-depth-ii-2
 ---
 

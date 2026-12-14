@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: QR code, NFC and Algorithms
 unit: extra-depth-ii
-visuals: cmap:QR code ; NFC ; Algorithms ; Machine learning ; Neural network ; LLM ; Training | links
+visuals: photo:QR code | links
 builds_on: extra-depth-ii-3
 photo_from: how-modern-tech-works/extra-depth-ii-4
 ---

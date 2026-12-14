@@ -2,7 +2,7 @@
 id: us-history-1
 title: Jamestown founded, Mayflower and Plymouth and Salem witch trials
 unit: us-history
-visuals: cmap:Jamestown founded ; Mayflower and Plymouth ; Salem witch trials ; French and Indian War ; Boston Tea Party ; Lexington and Concord ; Declaration of Independence | links
+visuals: photo:Mayflower | links
 ---
 
 ## Why it matters

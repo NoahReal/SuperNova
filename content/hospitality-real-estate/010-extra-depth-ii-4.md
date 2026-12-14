@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Amortization, Down payment and CMHC
 unit: extra-depth-ii
-visuals: cmap:Amortization ; Down payment ; CMHC ; Stress test ; Leverage ; REIT ; Zoning ; NIMBY | map:Canada | links
+visuals: photo:NIMBY | map:Canada | links
 builds_on: extra-depth-ii-3
 ---
 

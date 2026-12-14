@@ -2,7 +2,7 @@
 id: under-the-hood-1
 title: Internet packet switching, GPS and Lithium-ion battery
 unit: under-the-hood
-visuals: cmap:Internet packet switching ; GPS ; Lithium-ion battery ; Touchscreens ; Semiconductors | links
+visuals: photo:Global Positioning System | links
 ---
 
 ## Why it matters

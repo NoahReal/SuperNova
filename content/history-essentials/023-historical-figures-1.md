@@ -2,7 +2,7 @@
 id: historical-figures-1
 title: Hammurabi, Ramesses II and Tutankhamun
 unit: historical-figures
-visuals: cmap:Hammurabi ; Ramesses II ; Tutankhamun ; Cleopatra VII ; Moses ; Cyrus the Great ; Confucius ; Siddhartha Gautama (the Buddha) | map:Egypt | links
+visuals: photo:Cyrus the Great | map:Egypt | links
 ---
 
 ## Why it matters

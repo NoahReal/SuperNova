@@ -2,7 +2,7 @@
 id: revolutions-crashes-1
 title: Agricultural Revolution, Steam engine and Railway mania
 unit: revolutions-crashes
-visuals: cmap:Agricultural Revolution ; Steam engine ; Railway mania ; Great Depression ; Oil shocks | links
+visuals: photo:Railway Mania | links
 ---
 
 ## Why it matters

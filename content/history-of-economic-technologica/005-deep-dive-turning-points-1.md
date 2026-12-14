@@ -2,7 +2,7 @@
 id: deep-dive-turning-points-1
 title: Enclosure movement, Mercantilism and Adam Smith
 unit: deep-dive-turning-points
-visuals: cmap:Enclosure movement ; Mercantilism ; Adam Smith ; Spinning jenny ; Luddites ; Telegraph ; Assembly line | links
+visuals: photo:Mercantilism | links
 ---
 
 ## Why it matters
