@@ -391,11 +391,11 @@ function profileHTML(names) {
 
 // ---------- the five-year path ----------
 const PATH = [
-  { y: 1, name: 'Foundations', goal: 'A map of the world and of knowledge', items: [['history', 'basic'], ['world-countries-capitals', 'basic'], ['maths-foundations', 'basic'], ['economics', 'basic'], ['canada', 'basic'], ['chemistry-physics', 'basic'], ['football', 'basic']] },
+  { y: 1, name: 'Foundations', goal: 'A map of the world and of knowledge', items: [['history', 'basic'], ['world-geography', 'basic'], ['maths-foundations', 'basic'], ['economics', 'basic'], ['canada', 'basic'], ['chemistry-physics', 'basic'], ['football', 'basic']] },
   { y: 2, name: 'How things work', goal: 'Causes and mechanisms', items: [['empires', 'basic'], ['religions', 'basic'], ['philosophy', 'basic'], ['history', 'moderate'], ['economics', 'moderate'], ['how-software-works', 'basic'], ['computer-science', 'basic'], ['maths-foundations', 'moderate']] },
   { y: 3, name: 'Depth', goal: 'Names, dates, debates and comparisons', items: [['empires', 'moderate'], ['religions', 'moderate'], ['philosophy', 'moderate'], ['biology', 'basic'], ['maths-foundations', 'advanced'], ['statistics', 'basic'], ['english', 'basic'], ['literature', 'basic']] },
   { y: 4, name: 'Mastery', goal: 'Thinking like an expert', items: [['history', 'advanced'], ['empires', 'advanced'], ['religions', 'advanced'], ['philosophy', 'advanced'], ['economics', 'advanced'], ['calculus', 'basic'], ['psychology', 'basic']] },
-  { y: 5, name: 'Synthesis', goal: 'Connecting everything', items: [['calculus', 'moderate'], ['astronomy', 'basic'], ['politics-law-world-affairs', 'basic'], ['arts-music-theatre', 'basic'], ['military-history-strategy', 'basic'], ['debate-rhetoric', 'basic']] },
+  { y: 5, name: 'Synthesis', goal: 'Connecting everything', items: [['calculus', 'moderate'], ['astronomy', 'basic'], ['politics', 'basic'], ['arts', 'basic'], ['military-history', 'basic'], ['debate', 'basic']] },
 ];
 function pathView() {
   const prog = ([id, lv]) => { const c = course(id); if (!c) return null; const ls = c.lessons.filter(l => (l.level || 'basic') === lv); return { c, lv, n: ls.filter(l => passed(id, l.id)).length, t: ls.length }; };

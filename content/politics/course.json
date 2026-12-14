@@ -1,0 +1,41 @@
+{
+ "id": "politics",
+ "title": "Politics, Law & World Affairs",
+ "group": "Society",
+ "order": 7118,
+ "accent": "#6b5a2a",
+ "promise": "How power works: the main political ideologies and their best arguments, how democracies and other systems are built, how the US, UK, France, Germany, India and Brazil govern themselves, how law and courts work, and the institutions and ideas of international politics.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "ideas",
+   "title": "Political ideas",
+   "question": "What do the main ideologies believe, and why?",
+   "level": "basic"
+  },
+  {
+   "id": "systems",
+   "title": "How governments are built",
+   "question": "What are the main ways to organise power and elections?",
+   "level": "basic"
+  },
+  {
+   "id": "countries",
+   "title": "Comparing countries",
+   "question": "How do other major democracies govern themselves?",
+   "level": "moderate"
+  },
+  {
+   "id": "law",
+   "title": "Law and justice",
+   "question": "Where does law come from, and how do courts protect rights?",
+   "level": "moderate"
+  },
+  {
+   "id": "world",
+   "title": "World affairs",
+   "question": "How do states cooperate, compete and settle disputes?",
+   "level": "advanced"
+  }
+ ]
+}

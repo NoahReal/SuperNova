@@ -1,0 +1,41 @@
+{
+ "id": "arts",
+ "title": "Arts, Music, Theatre & Art History",
+ "group": "Culture",
+ "order": 8120,
+ "accent": "#8a3f5a",
+ "promise": "How to look at art and listen to music, and the story of both: from cave paintings to the Renaissance, Impressionism and modern art; from Bach to hip hop; and the stage, from Greek theatre to opera, ballet and the Broadway musical, with Canada's artists along the way.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "looking",
+   "title": "Looking at art",
+   "question": "How do you read a painting, and how did art begin?",
+   "level": "basic"
+  },
+  {
+   "id": "listening",
+   "title": "How music works",
+   "question": "What are rhythm, melody and harmony, and how do composers use them?",
+   "level": "basic"
+  },
+  {
+   "id": "masters",
+   "title": "From the Renaissance to Romanticism",
+   "question": "How did European art and music change from 1400 to 1850?",
+   "level": "moderate"
+  },
+  {
+   "id": "modern",
+   "title": "Modern art and music",
+   "question": "Why did art and music break the rules after 1850?",
+   "level": "moderate"
+  },
+  {
+   "id": "stage",
+   "title": "Theatre, opera, ballet and musicals",
+   "question": "How did live performance develop, and what makes it work?",
+   "level": "advanced"
+  }
+ ]
+}

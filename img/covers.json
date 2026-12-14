@@ -1276,5 +1276,41 @@
   "link": "https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg",
   "w": 500,
   "h": 332
+ },
+ "politics": {
+  "kind": "photo",
+  "src": "img/covers/politics-law-world-affairs.webp",
+  "alt": "Parliament",
+  "credit": "UK government · OGL 3",
+  "link": "https://commons.wikimedia.org/wiki/File:House_of_Commons_2010.jpg",
+  "w": 500,
+  "h": 333
+ },
+ "arts": {
+  "kind": "photo",
+  "src": "img/covers/arts-music-theatre.webp",
+  "alt": "Palais Garnier",
+  "credit": "Peter Rivera · CC BY 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Paris_Opera_full_frontal_architecture%2C_May_2009.jpg",
+  "w": 500,
+  "h": 336
+ },
+ "military-history": {
+  "kind": "photo",
+  "src": "img/covers/military-history-strategy.webp",
+  "alt": "Castle",
+  "credit": "Ángel Sanz de Andrés · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_Oto%C3%B1o_Alc%C3%A1zar_de_Segovia.jpg",
+  "w": 500,
+  "h": 375
+ },
+ "debate": {
+  "kind": "photo",
+  "src": "img/covers/debate-rhetoric.webp",
+  "alt": "Rhetoric",
+  "credit": "Cesare Maccari · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+  "w": 640,
+  "h": 417
  }
 }

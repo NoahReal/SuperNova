@@ -1,0 +1,41 @@
+{
+ "id": "military-history",
+ "title": "Military History, Strategy & Logistics",
+ "group": "History",
+ "order": 2200,
+ "accent": "#7a4f2a",
+ "promise": "How wars have been fought and won, from Thermopylae and Cannae to the world wars and the nuclear age: the great strategists, the turning-point battles, why logistics decides more than tactics, how sea and air power work, and how modern conflicts differ.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "ancient",
+   "title": "Ancient warfare",
+   "question": "How did the ancient world fight, and which battles still teach lessons?",
+   "level": "basic"
+  },
+  {
+   "id": "theory",
+   "title": "Thinking about war",
+   "question": "What have the great strategists taught about winning?",
+   "level": "basic"
+  },
+  {
+   "id": "industrial",
+   "title": "The age of industrial war",
+   "question": "How did Napoleon and the world wars change warfare?",
+   "level": "moderate"
+  },
+  {
+   "id": "logistics",
+   "title": "Logistics, sea and air power",
+   "question": "Why do supply, ships and aircraft decide so many wars?",
+   "level": "moderate"
+  },
+  {
+   "id": "modern",
+   "title": "War in the nuclear and digital age",
+   "question": "How have nuclear weapons, insurgency and new technology changed conflict?",
+   "level": "advanced"
+  }
+ ]
+}

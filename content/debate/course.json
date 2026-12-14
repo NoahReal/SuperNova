@@ -1,0 +1,41 @@
+{
+ "id": "debate",
+ "title": "Writing, Debate & Rhetoric",
+ "group": "Humanities",
+ "order": 3124,
+ "accent": "#5b4a7a",
+ "promise": "How to build an argument, spot the fallacies in others', write a clear essay, speak with confidence, and win a debate: claims and evidence, deduction and induction, thesis and structure, storytelling and timing, rebuttal, weighing and the great speeches.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "argument",
+   "title": "Building arguments",
+   "question": "What makes an argument strong?",
+   "level": "basic"
+  },
+  {
+   "id": "fallacies",
+   "title": "Logical fallacies",
+   "question": "How do arguments go wrong, and how do you spot it?",
+   "level": "basic"
+  },
+  {
+   "id": "writing",
+   "title": "Writing to persuade and explain",
+   "question": "How do you write a clear, convincing essay?",
+   "level": "moderate"
+  },
+  {
+   "id": "speaking",
+   "title": "Speaking and storytelling",
+   "question": "How do you hold an audience and move it?",
+   "level": "moderate"
+  },
+  {
+   "id": "debating",
+   "title": "Competitive debate",
+   "question": "How do formal debates work, and how do you win them?",
+   "level": "advanced"
+  }
+ ]
+}
