@@ -1,0 +1,41 @@
+{
+ "id": "business-law",
+ "title": "Business Law & Contracts",
+ "group": "Professions & Trade Craft",
+ "order": 11166,
+ "accent": "#4f5f6f",
+ "promise": "How Canadian law works and how businesses meet it every day: courts and precedent, negligence and other torts, how contracts are formed, what makes them fail, what a court will do when one is broken, and the law of companies, sales, employment and intellectual property.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "system",
+   "title": "The legal system",
+   "question": "Where does Canadian law come from, and how are disputes settled?",
+   "level": "basic"
+  },
+  {
+   "id": "torts",
+   "title": "Torts",
+   "question": "When must a business pay for harm it causes?",
+   "level": "basic"
+  },
+  {
+   "id": "formation",
+   "title": "Making a contract",
+   "question": "When does a promise become legally binding?",
+   "level": "moderate"
+  },
+  {
+   "id": "problems",
+   "title": "Contracts that fail, and remedies",
+   "question": "What can undo a contract, and what happens when one is broken?",
+   "level": "advanced"
+  },
+  {
+   "id": "business",
+   "title": "Law for business",
+   "question": "How does the law shape companies, sales, jobs and ideas?",
+   "level": "advanced"
+  }
+ ]
+}

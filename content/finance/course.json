@@ -1,0 +1,41 @@
+{
+ "id": "finance",
+ "title": "Finance & Valuation",
+ "group": "Society",
+ "order": 7181,
+ "accent": "#6b5a2a",
+ "promise": "Why a dollar today beats a dollar tomorrow, how to price bonds and shares, how risk and return trade off, how companies choose investments with NPV and IRR, how they fund themselves, and how bankers value a whole business.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "time-value",
+   "title": "The time value of money",
+   "question": "Why is a dollar today worth more than a dollar next year?",
+   "level": "basic"
+  },
+  {
+   "id": "risk",
+   "title": "Risk, return and markets",
+   "question": "How much extra return should risk earn, and how are bonds and shares priced?",
+   "level": "moderate"
+  },
+  {
+   "id": "budgeting",
+   "title": "Capital budgeting",
+   "question": "How should a company decide which projects to invest in?",
+   "level": "moderate"
+  },
+  {
+   "id": "structure",
+   "title": "Funding the firm",
+   "question": "Should a company borrow, issue shares, or pay its owners?",
+   "level": "advanced"
+  },
+  {
+   "id": "valuation",
+   "title": "Valuing a business",
+   "question": "What is a whole company worth?",
+   "level": "advanced"
+  }
+ ]
+}

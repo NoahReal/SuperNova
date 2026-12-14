@@ -167,7 +167,13 @@ const ECON = {
   adas: ['Aggregate demand and supply', 'When total demand rises, output and the price level rise together, at least in the short run.'],
   phillips: ['The Phillips curve', 'In the short run, lower unemployment has tended to come with higher inflation.'],
   flow: ['The circular flow', 'Households sell work to firms for wages; firms sell goods to households for spending. Money flows one way, goods and labour the other.'],
-  fx: ['A weaker currency', 'When the home currency falls, exports get cheaper abroad and imports get dearer at home.']
+  fx: ['A weaker currency', 'When the home currency falls, exports get cheaper abroad and imports get dearer at home.'],
+  breakeven: ['Break-even point', 'Fixed costs are paid whatever you sell. Each unit adds revenue and variable cost; where the revenue line crosses total cost, profit starts.'],
+  npv: ['The NPV profile', 'The higher the discount rate, the less future cash is worth today. The rate at which NPV hits zero is the internal rate of return.'],
+  sml: ['The security market line', 'CAPM says expected return rises in a straight line with beta. A stock plotting above the line offers more than its risk requires; below it, less.'],
+  compound: ['Simple versus compound growth', 'Simple interest adds the same amount each year. Compound interest earns interest on interest, so the gap widens every year.'],
+  aeq: ['The accounting equation', 'Everything a business owns was paid for either by borrowing or by the owners. The two sides always balance.'],
+  irac: ['IRAC', 'Lawyers and law students answer problem questions in the same four steps: spot the issue, state the rule, apply it to the facts, conclude.']
 };
 export function econChart(kind) {
   const [title, cap] = ECON[kind] || ECON.sd;
@@ -224,6 +230,20 @@ export function econChart(kind) {
       + `<path d="M220 105 C 190 75, 150 75, 120 105" class="arrow faint" fill="none" marker-end="url(#ah)"/><text x="170" y="84" text-anchor="middle" class="lab faint">Goods</text><path d="M120 115 C 150 145, 190 145, 220 115" class="arrow faint" fill="none" marker-end="url(#ah)"/><text x="170" y="152" text-anchor="middle" class="lab faint">Labour</text>`;
   } else if (kind === 'fx') {
     g = `<text x="20" y="40" class="lab">Home currency falls</text><path d="M60 50 l0 40" class="d" marker-end="url(#ah)"/><rect x="10" y="100" width="150" height="70" rx="10" class="box"/><text x="85" y="130" text-anchor="middle" class="lab">Exports cheaper</text><text x="85" y="150" text-anchor="middle" class="lab faint">sell more abroad</text><rect x="180" y="100" width="150" height="70" rx="10" class="box"/><text x="255" y="130" text-anchor="middle" class="lab">Imports dearer</text><text x="255" y="150" text-anchor="middle" class="lab faint">buy fewer foreign goods</text>`;
+  } else if (kind === 'breakeven') {
+    g = ax('Units sold', 'Dollars') + line(x0, 150, x1, 150, 'ctl', 'Fixed cost', 262, 166) + line(x0, 150, 300, 90, 's', 'Total cost', 236, 120) + line(x0, y0, 300, 30, 'd', 'Revenue', 250, 26) + dot(156, 124) + dash(156, 124, 156, y0) + `<text x="156" y="${y0 + 14}" text-anchor="middle" class="al">Break-even</text><text x="60" y="166" class="lab">Loss</text><text x="250" y="80" class="lab">Profit</text>`;
+  } else if (kind === 'npv') {
+    g = ax('Discount rate', 'NPV') + line(x0, 120, x1, 120, 'ctl', 'NPV = 0', 266, 114) + `<path d="M50 40 Q 150 110 310 165" class="d" fill="none"/>` + dot(195, 120) + `<text x="195" y="138" text-anchor="middle" class="lab">IRR</text><text x="150" y="58" class="lab">Accept: NPV above zero</text><text x="210" y="180" class="lab">Reject</text>`;
+  } else if (kind === 'sml') {
+    g = ax('Beta', 'Expected return') + line(x0, 150, 300, 50, 'd', 'SML', 302, 50) + `<text x="${x0 + 4}" y="168" class="al">Risk-free rate</text>` + dot(173, 100) + dash(173, 100, 173, y0) + `<text x="173" y="${y0 + 14}" text-anchor="middle" class="al">1.0</text><text x="180" y="116" class="lab">Market</text>` + dot(240, 46) + `<text x="200" y="34" class="lab s">Underpriced</text>` + dot(240, 120) + `<text x="226" y="140" class="lab s">Overpriced</text>`;
+  } else if (kind === 'compound') {
+    g = ax('Years', 'Value') + line(x0, 170, 310, 110, 's') + `<text x="310" y="132" text-anchor="end" class="lab s">Simple</text><path d="M${x0} 170 Q 200 135 310 40" class="d" fill="none"/><text x="236" y="70" text-anchor="end" class="lab d">Compound</text><text x="${x0 + 4}" y="186" class="al">Starting amount</text>`;
+  } else if (kind === 'aeq') {
+    const bx = (x, w, t, sub) => `<rect x="${x}" y="80" width="${w}" height="64" rx="10" class="box"/><text x="${x + w / 2}" y="108" text-anchor="middle" class="lab">${t}</text><text x="${x + w / 2}" y="126" text-anchor="middle" class="lab faint">${sub}</text>`;
+    g = bx(6, 96, 'Assets', 'what it owns') + `<text x="114" y="118" text-anchor="middle" class="lab">=</text>` + bx(124, 96, 'Liabilities', 'what it owes') + `<text x="232" y="118" text-anchor="middle" class="lab">+</text>` + bx(242, 92, 'Equity', 'owners\' share');
+  } else if (kind === 'irac') {
+    const st = [['Issue', 'question'], ['Rule', 'the law'], ['Apply', 'to facts'], ['Conclude', 'answer']];
+    g = st.map(([t, sub], i) => `<rect x="${2 + i * 86}" y="84" width="76" height="56" rx="10" class="box"/><text x="${40 + i * 86}" y="108" text-anchor="middle" class="lab">${t}</text><text x="${40 + i * 86}" y="126" text-anchor="middle" class="lab faint">${sub}</text>` + (i < 3 ? `<path d="M${79 + i * 86} 112 l7 0" class="arrow" marker-end="url(#ah)"/>` : '')).join('');
   }
   return `<figure class="econ"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" class="ahd"/></marker></defs>${g}</svg><figcaption><b>${title}.</b> ${cap}</figcaption></figure>`;
 }

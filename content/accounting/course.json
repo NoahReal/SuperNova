@@ -1,0 +1,41 @@
+{
+ "id": "accounting",
+ "title": "Accounting",
+ "group": "Society",
+ "order": 7182,
+ "accent": "#6b5a2a",
+ "promise": "Read and build the three financial statements, record transactions with debits and credits, apply the rules that decide when revenue and costs count, analyse a company with ratios, and use costs to make management decisions: contribution margin, break-even, overhead, budgets and variances.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "foundations",
+   "title": "How accounting works",
+   "question": "How does a business keep score?",
+   "level": "basic"
+  },
+  {
+   "id": "statements",
+   "title": "The financial statements",
+   "question": "What do the three statements tell you, and how do they fit together?",
+   "level": "basic"
+  },
+  {
+   "id": "measurement",
+   "title": "Measurement rules",
+   "question": "When does revenue count, and what is an asset really worth?",
+   "level": "moderate"
+  },
+  {
+   "id": "analysis",
+   "title": "Reading the numbers",
+   "question": "How do you judge a company from its statements, and catch it lying?",
+   "level": "moderate"
+  },
+  {
+   "id": "managerial",
+   "title": "Managerial accounting",
+   "question": "How do managers use costs to decide what to make, sell and charge?",
+   "level": "advanced"
+  }
+ ]
+}

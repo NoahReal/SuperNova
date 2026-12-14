@@ -33,19 +33,21 @@ function page(active, inner, cls = '') {
   window.scrollTo(0, 0);
 }
 const course = id => INDEX.find(c => c.id === id);
+const finalId = id => { for (let n = 0; course(id) && course(id).merged && n < 9; n++) id = course(id).merged; return id; };   // where a retired course now lives
 // Retired courses folded into a deeper one: enrol the learner in the new course, keep the old reviews running,
 // and if they had passed at least half of the old course, place them past the new course's Basic level.
 function mergeOld() {
   S.mergedDone = S.mergedDone || {};
+  const end = finalId;
   INDEX.filter(c => c.merged && S.enrolled.includes(c.id)).forEach(c => {          // take the old course's place in your list
-    const i = S.enrolled.indexOf(c.id);
-    if (S.enrolled.includes(c.merged)) S.enrolled.splice(i, 1); else S.enrolled[i] = c.merged;
-    if (S.active === c.id) S.active = c.merged; save();
+    const i = S.enrolled.indexOf(c.id), to = end(c.id);
+    if (S.enrolled.includes(to)) S.enrolled.splice(i, 1); else S.enrolled[i] = to;
+    if (S.active === c.id) S.active = to; save();
   });
   INDEX.filter(c => c.merged && !S.mergedDone[c.id]).forEach(c => {
-    const had = S.enrolled.includes(c.id) || S.paused.includes(c.id), done = c.lessons.filter(l => passed(c.id, l.id)).length;
-    if (had && !S.enrolled.includes(c.merged) && !S.paused.includes(c.merged)) S.enrolled.push(c.merged);
-    if (done && done >= c.lessons.length / 2) S.levels[`${c.merged}/moderate`] = true;
+    const to = end(c.id), had = S.enrolled.includes(c.id) || S.paused.includes(c.id), done = c.lessons.filter(l => passed(c.id, l.id)).length;
+    if (had && !S.enrolled.includes(to) && !S.paused.includes(to)) S.enrolled.push(to);
+    if (done && done >= c.lessons.length / 2) S.levels[`${to}/moderate`] = true;
     S.mergedDone[c.id] = 1; save();
   });
 }
@@ -522,7 +524,7 @@ async function lessonView(cid, lid) {
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${c.accent}"><p class="eyebrow"><a href="#/c/${cid}">${esc(c.title)}</a> · ${esc(unit.title)} · Lesson ${idx + 1} of ${c.lessons.length}</p>
-  <h1>${esc(l.title)}</h1>${course(cid) && course(cid).merged ? `<p class="note">This is an old course. Its lessons now live in <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a newer course')}</a>, with photos, maps and better questions.</p>` : ''}${audioBar()}${l.when.label ? `<p class="muted when"><span class="when-date">${esc(l.when.label)}</span><a class="when-link" href="#/timeline/${cid}">See it on the timeline <span aria-hidden="true">→</span></a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
+  <h1>${esc(l.title)}</h1>${course(cid) && course(cid).merged ? `<p class="note">This is an old course. Its lessons now live in <a href="#/c/${finalId(cid)}">${esc((course(finalId(cid)) || {}).title || 'a newer course')}</a>, with photos, maps and better questions.</p>` : ''}${audioBar()}${l.when.label ? `<p class="muted when"><span class="when-date">${esc(l.when.label)}</span><a class="when-link" href="#/timeline/${cid}">See it on the timeline <span aria-hidden="true">→</span></a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
   ${sections.join('')}
   ${vis('links').length ? links(c, l) : ''}
   ${ppl.length ? `<aside class="people"><h3>People in this lesson</h3><div class="chips">${ppl.map(p => `<a href="#/people/${cid}/${encodeURIComponent(p.name)}">${esc(p.name)}</a>`).join('')}</div></aside>` : ''}
