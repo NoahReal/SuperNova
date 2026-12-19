@@ -12696,15 +12696,6 @@
   "h": 433,
   "auto": true
  },
- "how-software-works/database": {
-  "src": "img/auto/how-software-works/database.webp",
-  "alt": "Column",
-  "credit": "APK · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:National_Capitol_Columns_-_Washington%2C_D.C..jpg",
-  "w": 500,
-  "h": 382,
-  "auto": true
- },
  "how-software-works/repo-tour": {
   "src": "img/auto/how-software-works/repo-tour.webp",
   "alt": "README",
@@ -12721,15 +12712,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Internet_map_1024.jpg",
   "w": 500,
   "h": 500,
-  "auto": true
- },
- "how-software-works/secrets": {
-  "src": "img/auto/how-software-works/secrets.webp",
-  "alt": "Secrecy",
-  "credit": "Unnamed photographer for Office of War Information. · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:If_you_talk_too_much%2C_this_man_may_die.jpg",
-  "w": 330,
-  "h": 418,
   "auto": true
  },
  "how-software-works/dns": {
@@ -12750,24 +12732,6 @@
   "h": 375,
   "auto": true
  },
- "how-software-works/docker": {
-  "src": "img/auto/how-software-works/docker.webp",
-  "alt": "Image",
-  "credit": "Olaf Simons · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Image_created_with_a_mobile_phone.png",
-  "w": 500,
-  "h": 375,
-  "auto": true
- },
- "how-software-works/passwords": {
-  "src": "img/auto/how-software-works/passwords.webp",
-  "alt": "Salt",
-  "credit": "James St. John · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Rock_salt_%28halitite%29_%28Billianwala_Salt_Member%2C_Salt_Range_Formation%2C_Ediacaran_to_Lower_Cambrian%3B_Khewra_Salt_Mine%2C_Salt_Range%2C_Pakistan%29_14.jpg",
-  "w": 330,
-  "h": 250,
-  "auto": true
- },
  "how-software-works/sessions": {
   "src": "img/auto/how-software-works/sessions.webp",
   "alt": "Expiration date",
@@ -12775,24 +12739,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Expiration.jpg",
   "w": 500,
   "h": 372,
-  "auto": true
- },
- "how-software-works/roles": {
-  "src": "img/auto/how-software-works/roles.webp",
-  "alt": "Authentication",
-  "credit": "Peter Griffin · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:ATMUser.140209.jpg",
-  "w": 330,
-  "h": 219,
-  "auto": true
- },
- "how-software-works/react-state": {
-  "src": "img/auto/how-software-works/react-state.webp",
-  "alt": "Prop",
-  "credit": "Amadscientist · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Theatrical_props_from_%22Oliver%22.jpg",
-  "w": 500,
-  "h": 375,
   "auto": true
  },
  "how-software-works/a11y": {
@@ -12804,24 +12750,6 @@
   "h": 378,
   "auto": true
  },
- "how-software-works/next": {
-  "src": "img/auto/how-software-works/next.webp",
-  "alt": "Ship",
-  "credit": "Ajepbah · CC BY-SA 3.0 de",
-  "link": "https://commons.wikimedia.org/wiki/File:Containerterminal_Altenwerder_%28Hamburg-Altenwerder%29.Iris_Bolten.4.phb.ajb.jpg",
-  "w": 500,
-  "h": 333,
-  "auto": true
- },
- "football/fouls": {
-  "src": "img/auto/football/fouls.webp",
-  "alt": "Free kick (association football)",
-  "credit": "photo taken by Markus Dallarosa · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Freistoss-RB_Salzburg-18-09-2005.jpg",
-  "w": 500,
-  "h": 308,
-  "auto": true
- },
  "football/var-tables": {
   "src": "img/auto/football/var-tables.webp",
   "alt": "Goal difference",
@@ -12829,15 +12757,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:The_North_End_Football_Club_%281885-03-07%29.png",
   "w": 456,
   "h": 640,
-  "auto": true
- },
- "football/defenders": {
-  "src": "img/auto/football/defenders.webp",
-  "alt": "Goalkeeper",
-  "credit": "W1zy · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Foto_Azione_Diavoli_Vicenza.jpg",
-  "w": 500,
-  "h": 333,
   "auto": true
  },
  "football/midfielders": {
@@ -12858,33 +12777,6 @@
   "h": 204,
   "auto": true
  },
- "football/money": {
-  "src": "img/auto/football/money.webp",
-  "alt": "State ownership",
-  "credit": "AlphaBeta135 · CC BY 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:State_property_no_trespassing_sign_below_I-55_-_Chicago%2C_IL_-_July_2026.jpg",
-  "w": 500,
-  "h": 333,
-  "auto": true
- },
- "football/managers-data": {
-  "src": "img/auto/football/managers-data.webp",
-  "alt": "Analytics",
-  "credit": "Jkatz (WMF) · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:English_Wikipedia%27s_traffic_by_browser_family.png",
-  "w": 500,
-  "h": 262,
-  "auto": true
- },
- "basketball/rules-1": {
-  "src": "img/auto/basketball/rules-1.webp",
-  "alt": "Three-point field goal",
-  "credit": "Erik Drost · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Joel_Embiid_and_Steph_Curry_%2851916472728%29.jpg",
-  "w": 500,
-  "h": 333,
-  "auto": true
- },
  "basketball/rules-2": {
   "src": "img/auto/basketball/rules-2.webp",
   "alt": "Three seconds rule",
@@ -12892,78 +12784,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Basketball_terms.png",
   "w": 330,
   "h": 506,
-  "auto": true
- },
- "basketball/rules-3": {
-  "src": "img/auto/basketball/rules-3.webp",
-  "alt": "Technical foul",
-  "credit": "David Herrera · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Chauncey_Billups_technical_free_throw.jpg",
-  "w": 330,
-  "h": 220,
-  "auto": true
- },
- "basketball/positions-2": {
-  "src": "img/auto/basketball/positions-2.webp",
-  "alt": "Combo guard",
-  "credit": "Steve Lipofsky http://www.basketballphoto.com/NBA_Basketball_Photographs.htm · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Allen_Iverson_Lipofsky.jpg",
-  "w": 330,
-  "h": 407,
-  "auto": true
- },
- "hockey/rules-3": {
-  "src": "img/auto/hockey/rules-3.webp",
-  "alt": "Gordie Howe hat trick",
-  "credit": "Ralston-Purina Company, makers of Chex cereals · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Gordie_Howe_Chex_card.jpg",
-  "w": 330,
-  "h": 440,
-  "auto": true
- },
- "hockey/rules-4": {
-  "src": "img/auto/hockey/rules-4.webp",
-  "alt": "Official",
-  "credit": "Brbbl · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Ambtenaar_Louis_Dus%C3%A9e_Zwaansteeg_Utrecht_v2.jpg",
-  "w": 384,
-  "h": 640,
-  "auto": true
- },
- "hockey/positions-1": {
-  "src": "img/auto/hockey/positions-1.webp",
-  "alt": "Defenceman",
-  "credit": "Ravenswing · CC BY 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Bourque_7.jpg",
-  "w": 330,
-  "h": 330,
-  "auto": true
- },
- "hockey/teams-1": {
-  "src": "img/auto/hockey/teams-1.webp",
-  "alt": "Montreal Canadiens",
-  "credit": "Montreal Canadiens · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Montreal_Canadiens.svg",
-  "w": 500,
-  "h": 342,
-  "auto": true
- },
- "hockey/teams-2": {
-  "src": "img/auto/hockey/teams-2.webp",
-  "alt": "Tampa Bay Lightning",
-  "credit": "Unknown authorUnknown author · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Tampa_Bay_Lightning_2011.svg",
-  "w": 500,
-  "h": 467,
-  "auto": true
- },
- "hockey/teams-3": {
-  "src": "img/auto/hockey/teams-3.webp",
-  "alt": "Washington Capitals",
-  "credit": "Washington Capitals.\nThe original uploader was Kalel2007 at English Wikipedia..\n · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Washington_Capitals.svg",
-  "w": 500,
-  "h": 324,
   "auto": true
  },
  "hockey/teams-8": {
@@ -12975,51 +12795,6 @@
   "h": 375,
   "auto": true
  },
- "baseball/rules-1": {
-  "src": "img/auto/baseball/rules-1.webp",
-  "alt": "Innings",
-  "credit": "Acabashi · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Aythorpe_Roding_CC_v_Terling_CC_at_Aythorpe_Roding%2C_Essex%2C_England_49.jpg",
-  "w": 500,
-  "h": 501,
-  "auto": true
- },
- "baseball/rules-2": {
-  "src": "img/auto/baseball/rules-2.webp",
-  "alt": "Hit by pitch",
-  "credit": "User SecondPrint Productions (Original version)  User Mattingly23 (Crop) · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Hit_by_pitch_joe_crede.JPG",
-  "w": 330,
-  "h": 393,
-  "auto": true
- },
- "baseball/rules-3": {
-  "src": "img/auto/baseball/rules-3.webp",
-  "alt": "Stolen base",
-  "credit": "User Rdikeman on en.wikipedia · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Baseball_steal.jpg",
-  "w": 500,
-  "h": 333,
-  "auto": true
- },
- "baseball/positions-1": {
-  "src": "img/auto/baseball/positions-1.webp",
-  "alt": "Catcher",
-  "credit": "CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Baseball_catcher.jpg",
-  "w": 500,
-  "h": 518,
-  "auto": true
- },
- "baseball/teams-3": {
-  "src": "img/auto/baseball/teams-3.webp",
-  "alt": "Chicago White Sox",
-  "credit": "Kalel2007 at en.wikipedia · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Chicago_White_Sox.svg",
-  "w": 463,
-  "h": 640,
-  "auto": true
- },
  "baseball/championships-1": {
   "src": "img/auto/baseball/championships-1.webp",
   "alt": "1903 World Series",
@@ -13027,159 +12802,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:WorldSeries1903-640.jpg",
   "w": 500,
   "h": 330,
-  "auto": true
- },
- "baseball/championships-5": {
-  "src": "img/auto/baseball/championships-5.webp",
-  "alt": "1952 World Series",
-  "credit": "Unknown authorUnknown author · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Billy_Martin_1952_World_Series_catch.png",
-  "w": 500,
-  "h": 528,
-  "auto": true
- },
- "baseball/championships-7": {
-  "src": "img/auto/baseball/championships-7.webp",
-  "alt": "1975 World Series",
-  "credit": "MLB · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:1975-World-Series.svg",
-  "w": 500,
-  "h": 328,
-  "auto": true
- },
- "baseball/championships-11": {
-  "src": "img/auto/baseball/championships-11.webp",
-  "alt": "2014 World Series",
-  "credit": "Unknown authorUnknown author · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:2014_World_Series.svg",
-  "w": 500,
-  "h": 194,
-  "auto": true
- },
- "american-football/rules-2": {
-  "src": "img/auto/american-football/rules-2.webp",
-  "alt": "Safety",
-  "credit": "Matt Frederick from USA · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Snake_warning_sign.jpg",
-  "w": 330,
-  "h": 478,
-  "auto": true
- },
- "american-football/rules-3": {
-  "src": "img/auto/american-football/rules-3.webp",
-  "alt": "Conference",
-  "credit": "CC BY 1.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Lenin_at_Tampere.JPG",
-  "w": 500,
-  "h": 350,
-  "auto": true
- },
- "american-football/rules-4": {
-  "src": "img/auto/american-football/rules-4.webp",
-  "alt": "Hail Mary",
-  "credit": "Fra Angelico · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_069.jpg",
-  "w": 500,
-  "h": 417,
-  "auto": true
- },
- "american-football/positions-1": {
-  "src": "img/auto/american-football/positions-1.webp",
-  "alt": "Quarterback",
-  "credit": "Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Unitas-Johnny-1963.jpg",
-  "w": 330,
-  "h": 473,
-  "auto": true
- },
- "american-football/positions-2": {
-  "src": "img/auto/american-football/positions-2.webp",
-  "alt": "Linebacker",
-  "credit": "Mike Morbeck · CC BY-SA 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Chicago_Bears_vs_Green_Bay_Packers_4.jpg",
-  "w": 500,
-  "h": 344,
-  "auto": true
- },
- "american-football/teams-1": {
-  "src": "img/auto/american-football/teams-1.webp",
-  "alt": "Dallas Cowboys",
-  "credit": "Opertinicy · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Dallas_Cowboys.svg",
-  "w": 500,
-  "h": 476,
-  "auto": true
- },
- "american-football/teams-4": {
-  "src": "img/auto/american-football/teams-4.webp",
-  "alt": "New York Jets",
-  "credit": "New York Jets · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:New_York_Jets_2024.svg",
-  "w": 500,
-  "h": 300,
-  "auto": true
- },
- "american-football/championships-1": {
-  "src": "img/auto/american-football/championships-1.webp",
-  "alt": "Super Bowl IV",
-  "credit": "Jeno's · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:1986_Jeno%27s_Pizza_-_50_-_Buck_Buchanan_and_Curley_Culp.jpg",
-  "w": 330,
-  "h": 462,
-  "auto": true
- },
- "american-football/championships-2": {
-  "src": "img/auto/american-football/championships-2.webp",
-  "alt": "Super Bowl X",
-  "credit": "NFL · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Super_Bowl_X.svg",
-  "w": 330,
-  "h": 126,
-  "auto": true
- },
- "american-football/championships-5": {
-  "src": "img/auto/american-football/championships-5.webp",
-  "alt": "Super Bowl XL",
-  "credit": "NFL · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Super_Bowl_XL.svg",
-  "w": 500,
-  "h": 282,
-  "auto": true
- },
- "fighting-martial-arts/rules-terms-1": {
-  "src": "img/auto/fighting-martial-arts/rules-terms-1.webp",
-  "alt": "Knockout",
-  "credit": "SCANPIX · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Ingemar_Johansson_and_Floyd_Pattersson_1959.JPG",
-  "w": 500,
-  "h": 407,
-  "auto": true
- },
- "fighting-martial-arts/rules-terms-2": {
-  "src": "img/auto/fighting-martial-arts/rules-terms-2.webp",
-  "alt": "Professional boxing",
-  "credit": "Unknown authorUnknown author · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Foreman_tira_golpe_a_clay.jpg",
-  "w": 500,
-  "h": 319,
-  "auto": true
- },
- "fighting-martial-arts/rules-terms-3": {
-  "src": "img/auto/fighting-martial-arts/rules-terms-3.webp",
-  "alt": "Weight class (boxing)",
-  "credit": "rcelis · CC0",
-  "link": "https://commons.wikimedia.org/wiki/File:Manny_Pacquiao_weigh-in.jpg",
-  "w": 427,
-  "h": 640,
-  "auto": true
- },
- "fighting-martial-arts/fighters-8": {
-  "src": "img/auto/fighting-martial-arts/fighters-8.webp",
-  "alt": "Rico Verhoeven",
-  "credit": "Ah.kakar · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Rico-training.png",
-  "w": 448,
-  "h": 640,
   "auto": true
  },
  "fighting-martial-arts/organizations-3": {
@@ -13191,24 +12813,6 @@
   "h": 640,
   "auto": true
  },
- "fighting-martial-arts/disciplines-1": {
-  "src": "img/auto/fighting-martial-arts/disciplines-1.webp",
-  "alt": "Boxing",
-  "credit": "Royal Navy official photographer · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Boxing_Tournament_in_Aid_of_King_George%27s_Fund_For_Sailors_at_the_Royal_Naval_Air_Station%2C_Henstridge%2C_Somerset%2C_July_1945_A29806.jpg",
-  "w": 330,
-  "h": 295,
-  "auto": true
- },
- "fighting-martial-arts/disciplines-2": {
-  "src": "img/auto/fighting-martial-arts/disciplines-2.webp",
-  "alt": "Karate",
-  "credit": "仲宗根源和(Nakasone Genwa) · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Hanashiro_Chomo.jpg",
-  "w": 330,
-  "h": 517,
-  "auto": true
- },
  "fighting-martial-arts/disciplines-3": {
   "src": "img/auto/fighting-martial-arts/disciplines-3.webp",
   "alt": "Capoeira",
@@ -13216,51 +12820,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Rugendasroda.jpg",
   "w": 500,
   "h": 346,
-  "auto": true
- },
- "fighting-martial-arts/weight-classes-2": {
-  "src": "img/auto/fighting-martial-arts/weight-classes-2.webp",
-  "alt": "Heavyweight",
-  "credit": "Charlie · CC BY-SA 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Andrew_Golota_vs_Kevin_McBride.jpg",
-  "w": 500,
-  "h": 384,
-  "auto": true
- },
- "motorsport-racing/deep-dive-more-racing-2": {
-  "src": "img/auto/motorsport-racing/deep-dive-more-racing-2.webp",
-  "alt": "Rallying",
-  "credit": "Leonid Mamchenkov ( https://www.flickr.com/people/mamchenkov/ ) · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Petter_Solberg_-_2006_Cyprus_Rally.jpg",
-  "w": 330,
-  "h": 437,
-  "auto": true
- },
- "motorsport-racing/extra-depth-ii-1": {
-  "src": "img/auto/motorsport-racing/extra-depth-ii-1.webp",
-  "alt": "List of Formula One World Drivers' Champions",
-  "credit": "emperornie on Flickr. · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Schumacher_china_2012_crop.jpg",
-  "w": 458,
-  "h": 640,
-  "auto": true
- },
- "motorsport-racing/extra-depth-ii-3": {
-  "src": "img/auto/motorsport-racing/extra-depth-ii-3.webp",
-  "alt": "Ferrari",
-  "credit": "nimame · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:%E3%83%95%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%AA%E6%9C%AC%E7%A4%BE%E5%89%8D_%2836309429124%29.jpg",
-  "w": 330,
-  "h": 247,
-  "auto": true
- },
- "motorsport-racing/extra-depth-ii-5": {
-  "src": "img/auto/motorsport-racing/extra-depth-ii-5.webp",
-  "alt": "Safety car",
-  "credit": "Alexander Jones · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:2006FOS_DTMSafetyCar.jpg",
-  "w": 330,
-  "h": 115,
   "auto": true
  },
  "olympics-tennis-golf/games-slams-majors-3": {
@@ -13272,15 +12831,6 @@
   "h": 247,
   "auto": true
  },
- "olympics-tennis-golf/deep-dive-more-sport-1": {
-  "src": "img/auto/olympics-tennis-golf/deep-dive-more-sport-1.webp",
-  "alt": "Olympic Games",
-  "credit": "Original author: Pierre de Coubertin (1863-1937) · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Olympic_rings_without_rims.svg",
-  "w": 500,
-  "h": 231,
-  "auto": true
- },
  "canada/first-nations": {
   "src": "img/auto/canada/first-nations.webp",
   "alt": "Inuit",
@@ -13290,60 +12840,6 @@
   "h": 430,
   "auto": true
  },
- "canada/pm-king-era": {
-  "src": "img/auto/canada/pm-king-era.webp",
-  "alt": "King–Byng affair",
-  "credit": "Unknown authorUnknown author · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:William_Lyon_Mackenzie_King_1926_MIKAN_3217497_restored.png",
-  "w": 330,
-  "h": 438,
-  "auto": true
- },
- "canada/crown": {
-  "src": "img/auto/canada/crown.webp",
-  "alt": "Governor-general",
-  "credit": "New Zealand Government, Office of the Governor-General · CC BY 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Platinum_Jubilee-_Dame_Cindy_with_Governors-General_from_Canada_and_Australia.jpg",
-  "w": 330,
-  "h": 277,
-  "auto": true
- },
- "canada/house-senate": {
-  "src": "img/auto/canada/house-senate.webp",
-  "alt": "House of Commons",
-  "credit": "Francis Wheatley · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:The_Irish_House_of_Commons_in_1780_by_Francis_Wheatley.jpg",
-  "w": 330,
-  "h": 253,
-  "auto": true
- },
- "canada/confidence": {
-  "src": "img/auto/canada/confidence.webp",
-  "alt": "Confidence",
-  "credit": "Adam Jones Adam63 · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Young_Boy_in_Confident_Pose_-_Centro_Habana_-_Havana_-_Cuba.JPG",
-  "w": 330,
-  "h": 440,
-  "auto": true
- },
- "canada/charter": {
-  "src": "img/auto/canada/charter.webp",
-  "alt": "Social equality",
-  "credit": "@bastique · CC BY-SA 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Pro_marriage_equality_rally_-_3032706279.jpg",
-  "w": 330,
-  "h": 186,
-  "auto": true
- },
- "canada/limits": {
-  "src": "img/auto/canada/limits.webp",
-  "alt": "Dialogue",
-  "credit": "Mennonite Church USA Archives · No restrictions",
-  "link": "https://commons.wikimedia.org/wiki/File:Conversation_about_Cross-Cultural_Youth_Convention%2C_1972_%2816432965096%29.jpg",
-  "w": 330,
-  "h": 423,
-  "auto": true
- },
  "military-history/sun-tzu": {
   "src": "img/auto/military-history/sun-tzu.webp",
   "alt": "The Art of War",
@@ -13351,15 +12847,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Bamboo_book_-_unfolded_-_UCR.jpg",
   "w": 500,
   "h": 380,
-  "auto": true
- },
- "military-history/principles": {
-  "src": "img/auto/military-history/principles.webp",
-  "alt": "Surprise",
-  "credit": "CC BY 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Charles_Bell%2C_Essays_on_the_anatomy_of_Wellcome_L0031951.jpg",
-  "w": 330,
-  "h": 253,
   "auto": true
  },
  "us-history-civics/founding-early-republic-1": {
@@ -13380,15 +12867,6 @@
   "h": 322,
   "auto": true
  },
- "us-history-civics/extra-depth-ii-3": {
-  "src": "img/auto/us-history-civics/extra-depth-ii-3.webp",
-  "alt": "Brown",
-  "credit": "CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Espresso-roasted_coffee_beans.jpg",
-  "w": 480,
-  "h": 640,
-  "auto": true
- },
  "us-history-civics/extra-depth-ii-5": {
   "src": "img/auto/us-history-civics/extra-depth-ii-5.webp",
   "alt": "Watergate scandal",
@@ -13396,15 +12874,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Watergate_complex.jpg",
   "w": 500,
   "h": 382,
-  "auto": true
- },
- "philosophy-religion/modern-contemporary-3": {
-  "src": "img/auto/philosophy-religion/modern-contemporary-3.webp",
-  "alt": "Logical positivism",
-  "credit": "User:Thiagovscoelho · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Logical_positivists_collage_free.png",
-  "w": 500,
-  "h": 500,
   "auto": true
  },
  "debate/revision": {
@@ -13432,15 +12901,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Belisaire_demandant_l%27aumone_Jacques-Louis_David.jpg",
   "w": 500,
   "h": 439,
-  "auto": true
- },
- "morality-ethics/frameworks-dilemmas-2": {
-  "src": "img/auto/morality-ethics/frameworks-dilemmas-2.webp",
-  "alt": "Whistleblowing",
-  "credit": "https://www.youtube.com/user/TheWikiLeaksChannel · CC BY 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Edward_Snowden_2013-10-9_%281%29_%28cropped%29.jpg",
-  "w": 330,
-  "h": 440,
   "auto": true
  },
  "morality-ethics/tier-3-pre-exam-readines-1": {
@@ -13488,15 +12948,6 @@
   "h": 640,
   "auto": true
  },
- "etymology-latin-greek-roots/extra-depth-ii-4": {
-  "src": "img/auto/etymology-latin-greek-roots/extra-depth-ii-4.webp",
-  "alt": "Credibility",
-  "credit": "Unknown authorUnknown author · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Cyril_Ponnamperuma_analyzing_a_moon_sample.jpg",
-  "w": 495,
-  "h": 640,
-  "auto": true
- },
  "body-medicine-psychology/extra-depth-ii-5": {
   "src": "img/auto/body-medicine-psychology/extra-depth-ii-5.webp",
   "alt": "Thyroid",
@@ -13504,15 +12955,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Anterior_thyroid.jpg",
   "w": 330,
   "h": 191,
-  "auto": true
- },
- "technology-ai/tech-people-3": {
-  "src": "img/auto/technology-ai/tech-people-3.webp",
-  "alt": "Dario Amodei",
-  "credit": "TechCrunch · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg",
-  "w": 330,
-  "h": 427,
   "auto": true
  },
  "technology-ai/deep-dive-devices-networ-3": {
@@ -13531,24 +12973,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Generic_block_diagram_of_a_GPU.svg",
   "w": 330,
   "h": 310,
-  "auto": true
- },
- "technology-ai/foundations-neurons-laye-2": {
-  "src": "img/auto/technology-ai/foundations-neurons-laye-2.webp",
-  "alt": "Tensor",
-  "credit": "Components stress tensor cartesian.svg: Sanpaz / derivative work: TimothyRias · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Components_stress_tensor.svg",
-  "w": 500,
-  "h": 456,
-  "auto": true
- },
- "statistics/expected-value": {
-  "src": "img/auto/statistics/expected-value.webp",
-  "alt": "Lottery",
-  "credit": "Matt May · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Texas_Lottery_drawing.jpg",
-  "w": 500,
-  "h": 332,
   "auto": true
  },
  "statistics/sampling": {
@@ -13639,15 +13063,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Molecular-collisions.jpg",
   "w": 330,
   "h": 110,
-  "auto": true
- },
- "chemistry-physics/equilibrium": {
-  "src": "img/auto/chemistry-physics/equilibrium.webp",
-  "alt": "Fertilizer",
-  "credit": "Alandmanson · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Manure_spreading_Hlokozi_2007_11_29.jpg",
-  "w": 500,
-  "h": 404,
   "auto": true
  },
  "chemistry-physics/circular": {
@@ -13776,15 +13191,6 @@
   "h": 269,
   "auto": true
  },
- "biology/innate": {
-  "src": "img/auto/biology/innate.webp",
-  "alt": "Inflammation",
-  "credit": "Dr.Harry Gouvas, MD, PhD · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Allergy_to_Antibiotic_Cefaclor.JPG",
-  "w": 500,
-  "h": 363,
-  "auto": true
- },
  "biology/immune-problems": {
   "src": "img/auto/biology/immune-problems.webp",
   "alt": "Allergy",
@@ -13812,42 +13218,6 @@
   "h": 188,
   "auto": true
  },
- "how-software-works/github": {
-  "src": "img/auto/how-software-works/github.webp",
-  "alt": "Branch",
-  "credit": "Trougnouf (Benoit Brummer) · CC BY 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Branches_%28DSC_0326%29.jpg",
-  "w": 500,
-  "h": 333,
-  "auto": true
- },
- "how-software-works/ci": {
-  "src": "img/auto/how-software-works/ci.webp",
-  "alt": "Workflow",
-  "credit": "Hiramano92\nIncorporates these images: · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Cryogenic_electron_microscopy_workflow.svg",
-  "w": 330,
-  "h": 248,
-  "auto": true
- },
- "fighting-martial-arts/organizations-2": {
-  "src": "img/auto/fighting-martial-arts/organizations-2.webp",
-  "alt": "The Ring (magazine)",
-  "credit": "The Ring Magazine · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Ring_Magazine_Cover.jpg",
-  "w": 330,
-  "h": 447,
-  "auto": true
- },
- "canada/pm-founders": {
-  "src": "img/auto/canada/pm-founders.webp",
-  "alt": "Pacific Scandal",
-  "credit": "John Wilson Bengough · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Whither_are_we_drifting.png",
-  "w": 483,
-  "h": 640,
-  "auto": true
- },
  "canada/amending": {
   "src": "img/auto/canada/amending.webp",
   "alt": "Constitution Act, 1867",
@@ -13855,33 +13225,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:British_North_America_Act%2C_1867.jpg",
   "w": 418,
   "h": 640,
-  "auto": true
- },
- "military-history/nuclear": {
-  "src": "img/auto/military-history/nuclear.webp",
-  "alt": "Mutually assured destruction",
-  "credit": "AlexTref871 · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Infobox_collage_for_Cold_War.png",
-  "w": 500,
-  "h": 596,
-  "auto": true
- },
- "military-history/modern-war": {
-  "src": "img/auto/military-history/modern-war.webp",
-  "alt": "Cyberwarfare",
-  "credit": "U.S. Army Cyber Command · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Cyber_support_to_1st_Cavalry_Division_at_National_Training_Center_%2847019434371%29.jpg",
-  "w": 500,
-  "h": 333,
-  "auto": true
- },
- "us-history-civics/how-government-works-2": {
-  "src": "img/auto/us-history-civics/how-government-works-2.webp",
-  "alt": "Filibuster",
-  "credit": "Harris & Ewing, photographer · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Warren_R._Austin_filibustering.jpg",
-  "w": 500,
-  "h": 604,
   "auto": true
  },
  "philosophy-religion/extra-depthx-1": {
@@ -13902,24 +13245,6 @@
   "h": 561,
   "auto": true
  },
- "psychology/perception": {
-  "src": "img/auto/psychology/perception.webp",
-  "alt": "Attentional control",
-  "credit": "Moussa Kalapo · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Un_homme_travaillant.jpg",
-  "w": 500,
-  "h": 333,
-  "auto": true
- },
- "psychology/personality": {
-  "src": "img/auto/psychology/personality.webp",
-  "alt": "Heritability",
-  "credit": "Thomas Hunt Morgan · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Critique_of_the_Theory_of_Evolution_Fig_076.jpg",
-  "w": 446,
-  "h": 640,
-  "auto": true
- },
  "psychology/sleep-replication": {
   "src": "img/auto/psychology/sleep-replication.webp",
   "alt": "Rapid eye movement sleep",
@@ -13927,33 +13252,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Sleep_Hypnogram.svg",
   "w": 330,
   "h": 167,
-  "auto": true
- },
- "spanish-italian-german-essential/extra-depth-ii-3": {
-  "src": "img/auto/spanish-italian-german-essential/extra-depth-ii-3.webp",
-  "alt": "Hello",
-  "credit": "Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:TelephoneHelloNellie.jpg",
-  "w": 376,
-  "h": 640,
-  "auto": true
- },
- "english/hedging": {
-  "src": "img/auto/english/hedging.webp",
-  "alt": "N-body simulation",
-  "credit": "Michael L. Umbricht · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Galaxy_cluster_sim.png",
-  "w": 330,
-  "h": 165,
-  "auto": true
- },
- "statistics/correlation": {
-  "src": "img/auto/statistics/correlation.webp",
-  "alt": "Coincidence",
-  "credit": "O'Dea · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Total_solar_eclipse_2017_at_Orin_Junction%2C_Wyoming_-_03.jpg",
-  "w": 500,
-  "h": 377,
   "auto": true
  },
  "chemistry-physics/covalent": {
@@ -14064,24 +13362,6 @@
   "h": 395,
   "auto": true
  },
- "nutrition-fitness-sleep-science/extended-core-2": {
-  "src": "img/auto/nutrition-fitness-sleep-science/extended-core-2.webp",
-  "alt": "Strength training",
-  "credit": "Getmotivatedfitnes · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Small_group_fitness_sessions_bundall.jpg",
-  "w": 500,
-  "h": 375,
-  "auto": true
- },
- "nutrition-fitness-sleep-science/extended-core-8": {
-  "src": "img/auto/nutrition-fitness-sleep-science/extended-core-8.webp",
-  "alt": "Warming up",
-  "credit": "hot choco studio · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Training_of_Seattle_Mist_Lingerie_Football_0154.jpg",
-  "w": 500,
-  "h": 334,
-  "auto": true
- },
  "computer-science/control-flow": {
   "src": "img/auto/computer-science/control-flow.webp",
   "alt": "Conditional (computer programming)",
@@ -14098,24 +13378,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Binary_search_tree.svg",
   "w": 500,
   "h": 417,
-  "auto": true
- },
- "computer-science/attacks": {
-  "src": "img/auto/computer-science/attacks.webp",
-  "alt": "Phishing",
-  "credit": "Original template by User:Isochrone, amended by User:Belbury · CC BY 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Example_bank_phishing_email.svg",
-  "w": 500,
-  "h": 428,
-  "auto": true
- },
- "computer-science/defence": {
-  "src": "img/auto/computer-science/defence.webp",
-  "alt": "Patching",
-  "credit": "Chris Shaw · CC BY-SA 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Patching_Church_-_geograph.org.uk_-_18770.jpg",
-  "w": 330,
-  "h": 247,
   "auto": true
  },
  "calculus/area": {
@@ -14145,15 +13407,6 @@
   "h": 403,
   "auto": true
  },
- "business/value-investing": {
-  "src": "img/auto/business/value-investing.webp",
-  "alt": "Mr. Market",
-  "credit": "AnonymousUnknown author · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Benjamin_Graham_%281894-1976%29_portrait_on_23_March_1950.jpg",
-  "w": 500,
-  "h": 619,
-  "auto": true
- },
  "business/vc-hedge": {
   "src": "img/auto/business/vc-hedge.webp",
   "alt": "Short (finance)",
@@ -14163,24 +13416,6 @@
   "h": 346,
   "auto": true
  },
- "business/crash-1929": {
-  "src": "img/auto/business/crash-1929.webp",
-  "alt": "Wall Street crash of 1929",
-  "credit": "US-gov · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg",
-  "w": 330,
-  "h": 471,
-  "auto": true
- },
- "business/crisis-2008": {
-  "src": "img/auto/business/crisis-2008.webp",
-  "alt": "Lehman Brothers",
-  "credit": "David Shankbone · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Lehman_Brothers_Times_Square_by_David_Shankbone.jpg",
-  "w": 480,
-  "h": 640,
-  "auto": true
- },
  "politics/rule-of-law": {
   "src": "img/auto/politics/rule-of-law.webp",
   "alt": "Common law",
@@ -14188,15 +13423,6 @@
   "link": "https://commons.wikimedia.org/wiki/File:Legal_Systems_-_Global.svg",
   "w": 500,
   "h": 254,
-  "auto": true
- },
- "finance/ev": {
-  "src": "img/auto/finance/ev.webp",
-  "alt": "Bridge",
-  "credit": "Dantla from de.wikipedia · GFDL",
-  "link": "https://commons.wikimedia.org/wiki/File:Bridge_Alcantara.JPG",
-  "w": 500,
-  "h": 375,
   "auto": true
  },
  "accounting/cycle": {
@@ -14217,24 +13443,6 @@
   "h": 620,
   "auto": true
  },
- "economics/scarcity": {
-  "src": "img/auto/economics/scarcity.webp",
-  "alt": "Scarcity",
-  "credit": "Unknown photographer · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:Aftermath_of_Seattle_fire_of_June_6%2C_1889%2C_showing_bread_line_leading_to_tent_of_Tacoma_Relief_Bureau_%28CURTIS_533%29.jpeg",
-  "w": 500,
-  "h": 316,
-  "auto": true
- },
- "economics/incentives": {
-  "src": "img/auto/economics/incentives.webp",
-  "alt": "Unintended consequences",
-  "credit": "Own work by Tannin · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Rabbit-erosion.jpg",
-  "w": 330,
-  "h": 248,
-  "auto": true
- },
  "economics/supply": {
   "src": "img/auto/economics/supply.webp",
   "alt": "Supply (economics)",
@@ -14244,15 +13452,6 @@
   "h": 317,
   "auto": true
  },
- "economics/competition": {
-  "src": "img/auto/economics/competition.webp",
-  "alt": "Free entry",
-  "credit": "Lupus in Saxonia · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Free_Entry_und_der_L%C3%B6wenzahn_-_Dresden_Striesen_-_April_2019_-_Bild_001.jpg",
-  "w": 375,
-  "h": 640,
-  "auto": true
- },
  "economics/monopoly": {
   "src": "img/auto/economics/monopoly.webp",
   "alt": "Natural monopoly",
@@ -14260,6 +13459,222 @@
   "link": "https://commons.wikimedia.org/wiki/File:NIGU_transmision_line_near_Te_Kauwhata.JPG",
   "w": 500,
   "h": 333,
+  "auto": true
+ },
+ "economics/public-goods": {
+  "src": "img/auto/economics/public-goods.webp",
+  "alt": "Common-pool resource",
+  "credit": "Smiley.toerist · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Vissersboot_op_de_Waddenzee_2021_4.jpg",
+  "w": 330,
+  "h": 247,
+  "auto": true
+ },
+ "economics/inflation": {
+  "src": "img/auto/economics/inflation.webp",
+  "alt": "Hyperinflation",
+  "credit": "Magyar Nemzeti Bank (Hungarian National Bank) · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:HUP_100MB_1946_obverse.jpg",
+  "w": 500,
+  "h": 248,
+  "auto": true
+ },
+ "economics/unemployment": {
+  "src": "img/auto/economics/unemployment.webp",
+  "alt": "Workforce",
+  "credit": "Our World In Data · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ratio_of_female_to_male_labor_force_participation_rates_ilo_wdi%2C_World%2C_2024_%28cropped%29.svg",
+  "w": 500,
+  "h": 308,
+  "auto": true
+ },
+ "economics/money": {
+  "src": "img/auto/economics/money.webp",
+  "alt": "Fractional-reserve banking",
+  "credit": "Pieter Jansz. Saenredam · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Saenredam_-_Het_oude_stadhuis_te_Amsterdam.jpeg",
+  "w": 330,
+  "h": 256,
+  "auto": true
+ },
+ "economics/bonds-qe": {
+  "src": "img/auto/economics/bonds-qe.webp",
+  "alt": "Real interest rate",
+  "credit": "Ben Bernanke · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Inflation-Indexed_Government_Bond_Yield.png",
+  "w": 330,
+  "h": 222,
+  "auto": true
+ },
+ "economics/trade-policy": {
+  "src": "img/auto/economics/trade-policy.webp",
+  "alt": "Trade agreement",
+  "credit": "National Defense University Press · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Types_of_Trading_Arrangements_by_Intensity_of_Economic_Integration.jpg",
+  "w": 330,
+  "h": 241,
+  "auto": true
+ },
+ "economics/inequality": {
+  "src": "img/auto/economics/inequality.webp",
+  "alt": "Gini coefficient",
+  "credit": "Infographic: Our World in DataData: World Bank Poverty and Inequality Platform ( · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Gini-coefficient-wb_Map.svg",
+  "w": 500,
+  "h": 353,
+  "auto": true
+ },
+ "arts/reading-art": {
+  "src": "img/auto/arts/reading-art.webp",
+  "alt": "Color",
+  "credit": "MichaelMaggs · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Colouring_pencils.jpg",
+  "w": 500,
+  "h": 333,
+  "auto": true
+ },
+ "arts/ancient-medieval-art": {
+  "src": "img/auto/arts/ancient-medieval-art.webp",
+  "alt": "Cave painting",
+  "credit": "Mariano · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
+  "w": 500,
+  "h": 375,
+  "auto": true
+ },
+ "arts/instruments": {
+  "src": "img/auto/arts/instruments.webp",
+  "alt": "String instrument",
+  "credit": "AlejandroLinaresGarcia · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:StringInstruMAPDF.JPG",
+  "w": 500,
+  "h": 245,
+  "auto": true
+ },
+ "arts/classical-romantic": {
+  "src": "img/auto/arts/classical-romantic.webp",
+  "alt": "Haydn and Mozart",
+  "credit": "Thomas Hardy · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Joseph_Haydn.jpg",
+  "w": 330,
+  "h": 417,
+  "auto": true
+ },
+ "arts/theatre-history": {
+  "src": "img/auto/arts/theatre-history.webp",
+  "alt": "Theatre of ancient Greece",
+  "credit": "Anonymous (Greece)Unknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Greek_-_Actor_-_Walters_541067.jpg",
+  "w": 423,
+  "h": 640,
+  "auto": true
+ },
+ "arts/film-architecture": {
+  "src": "img/auto/arts/film-architecture.webp",
+  "alt": "Architectural style",
+  "credit": "Thomas Cole · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_dream_of_the_architect_210_Sun_Unedited.jpg",
+  "w": 500,
+  "h": 308,
+  "auto": true
+ },
+ "film-tv-video-games/best-picture-winners-2": {
+  "src": "img/auto/film-tv-video-games/best-picture-winners-2.webp",
+  "alt": "Gladiator",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Gladiators_from_the_Zliten_mosaic_3.JPG",
+  "w": 500,
+  "h": 220,
+  "auto": true
+ },
+ "film-tv-video-games/video-games-1": {
+  "src": "img/auto/film-tv-video-games/video-games-1.webp",
+  "alt": "Pong",
+  "credit": "Chris Rand · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Signed_Pong_Cabinet.jpg",
+  "w": 390,
+  "h": 640,
+  "auto": true
+ },
+ "film-tv-video-games/craft-business-history-3": {
+  "src": "img/auto/film-tv-video-games/craft-business-history-3.webp",
+  "alt": "Video game console",
+  "credit": "Evan-Amos · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Magnavox-Odyssey-Console-Set.jpg",
+  "w": 500,
+  "h": 253,
+  "auto": true
+ },
+ "comedy/why-things-are-funny-2": {
+  "src": "img/auto/comedy/why-things-are-funny-2.webp",
+  "alt": "Exaggeration",
+  "credit": "Richard Newton, Published by W. Holland, Oxford St. · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Tippies-of-1796-caricature.jpg",
+  "w": 330,
+  "h": 414,
+  "auto": true
+ },
+ "comedy/craft-history-1": {
+  "src": "img/auto/comedy/craft-history-1.webp",
+  "alt": "Satire",
+  "credit": "Richard Doyle (illustration), Punch Magazine · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Punch_Magazine%2C_27_April_1872.jpg",
+  "w": 481,
+  "h": 640,
+  "auto": true
+ },
+ "home-auto-maintenance/fixes-checks-2": {
+  "src": "img/auto/home-auto-maintenance/fixes-checks-2.webp",
+  "alt": "Smoke detector",
+  "credit": "Tumi-1983 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Smoke_detector.JPG",
+  "w": 500,
+  "h": 333,
+  "auto": true
+ },
+ "medicine-clinical-reasoning/clinical-thinking-1": {
+  "src": "img/auto/medicine-clinical-reasoning/clinical-thinking-1.webp",
+  "alt": "Sensitivity and specificity",
+  "credit": "Original by Luigi Albert Maria · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:PPV%2C_NPV%2C_Sensitivity_and_Specificity.svg",
+  "w": 500,
+  "h": 436,
+  "auto": true
+ },
+ "business-law/sources": {
+  "src": "img/auto/business-law/sources.webp",
+  "alt": "Statute",
+  "credit": "Wojsyl · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:GDL_Statute.jpg",
+  "w": 330,
+  "h": 247,
+  "auto": true
+ },
+ "business-law/ip": {
+  "src": "img/auto/business-law/ip.webp",
+  "alt": "Copyright",
+  "credit": "Arthur Shlain · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Intellectual_property_Noun_project.svg",
+  "w": 330,
+  "h": 330,
+  "auto": true
+ },
+ "sports-entertainment-business/deep-dive-more-business-1": {
+  "src": "img/auto/sports-entertainment-business/deep-dive-more-business-1.webp",
+  "alt": "Box office",
+  "credit": "Ɱ · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Ohio_Theatre_booth.jpg",
+  "w": 500,
+  "h": 593,
+  "auto": true
+ },
+ "history-of-economic-technologica/deep-dive-more-shifts-1": {
+  "src": "img/auto/history-of-economic-technologica/deep-dive-more-shifts-1.webp",
+  "alt": "Rail transport",
+  "credit": "Carl Chapman from Phoenix · CC BY-SA 2.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Alaska_Railroad_oil_train_at_Nenna.jpg",
+  "w": 500,
+  "h": 297,
   "auto": true
  }
 }

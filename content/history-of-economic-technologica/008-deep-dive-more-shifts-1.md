@@ -2,7 +2,7 @@
 id: deep-dive-more-shifts-1
 title: Railways, Telegraph and Gold standard
 unit: deep-dive-more-shifts
-visuals: cmap:Railways ; Telegraph ; Gold standard ; Great Depression ; Containerisation ; Oil shocks ; Computing revolution | links
+visuals: photo:Rail transport | links
 ---
 
 ## Why it matters

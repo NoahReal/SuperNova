@@ -2,7 +2,7 @@
 id: fixes-checks-2
 title: Shutoff valves, Clogged drains and Smoke detectors
 unit: fixes-checks
-visuals: cmap:Shutoff valves ; Clogged drains ; Smoke detectors ; Carbon monoxide ; Insulation and drafts ; Mold prevention ; Roof maintenance ; Paint prep | links
+visuals: photo:Smoke detector | links
 builds_on: fixes-checks-1
 ---
 

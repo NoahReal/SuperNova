@@ -2,7 +2,7 @@
 id: clinical-thinking-1
 title: Differential diagnosis, History taking and Sensitivity and specificity
 unit: clinical-thinking
-visuals: cmap:Differential diagnosis ; History taking ; Sensitivity and specificity ; Positive predictive value ; Triage ; ABCs ; Vital signs | links
+visuals: photo:Positive and negative predictive values | links
 ---
 
 ## Why it matters
