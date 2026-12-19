@@ -26,7 +26,10 @@ applyTheme(); matchMedia('(prefers-color-scheme: dark)').addEventListener('chang
 // ---------- layout ----------
 function nav(active) {
   const a = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}">${l}</a>`;
-  return `<header class="top"><div class="wrap"><a class="brand" href="#/">Supernova</a><nav>${a('#/', 'Home', 'today')}${a('#/path', 'Path', 'path')}${a('#/library', 'Library', 'library')}${a('#/courses', 'My courses', 'courses')}${a('#/progress', 'Progress', 'progress')}${a('#/settings', 'Settings', 'settings')}</nav></div></header>`;
+  const ic = { today: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>', path: '<path d="M5 19c3 0 3-6 7-6s4-6 7-6"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/>', library: '<path d="M5 4h4v16H5zM10 4h4v16h-4zM15.5 5l3.6-1 3 15-3.6 1z"/>', courses: '<path d="M4 6h16M4 12h16M4 18h10"/>', progress: '<path d="M5 20V12M10 20V6M15 20v-9M20 20V4"/>' };
+  const t = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}"${active === k ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg><span>${l}</span></a>`;
+  return `<header class="top"><div class="wrap"><a class="brand" href="#/">Supernova</a><nav>${a('#/', 'Home', 'today')}${a('#/path', 'Path', 'path')}${a('#/library', 'Library', 'library')}${a('#/courses', 'My courses', 'courses')}${a('#/progress', 'Progress', 'progress')}${a('#/settings', 'Settings', 'settings')}</nav><a class="gear${active === 'settings' ? ' on' : ''}" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></div></header>
+  <nav class="tabbar" aria-label="Main">${t('#/', 'Home', 'today')}${t('#/path', 'Path', 'path')}${t('#/library', 'Library', 'library')}${t('#/courses', 'Courses', 'courses')}${t('#/progress', 'Progress', 'progress')}</nav>`;
 }
 function page(active, inner, cls = '') {
   app.innerHTML = `<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>` + nav(active) + `<main id="main" tabindex="-1" class="wrap ${cls}">${inner}</main><footer class="wrap foot"><a href="https://noahreal.github.io/SuperNova/legacy/">Old version of Supernova</a> · <a href="https://github.com/NoahReal/SuperNova">Source on GitHub</a> · <a href="#/credits">Photo credits</a> · <a href="#/premium">Premium</a> · <a href="#/cards">Your flashcards</a> · <a href="#/weak">Weak spots</a></footer>`;
@@ -287,7 +290,7 @@ async function todayView() {
       ${due.items.length ? `<div class="row"><div><b>Warm-up</b><p class="muted">${Math.min(5, due.items.length)} quick reviews</p></div></div>` : ''}
       ${newPlan.map(id => { const c = fulls.find(x => x.id === id), nx = c && courseStats(c).next; return nx ? `<div class="row withthumb">${thumb(nx, c.id, 'pthumb')}<div><b>New lesson: ${esc(nx.title)}</b><p class="muted">${esc(c.title)}</p></div></div>` : ''; }).join('')}
       ${revN > 5 ? `<div class="row"><div><b>Reviews</b><p class="muted">${revN - Math.min(5, revN)} more, mixed across your courses</p></div></div>` : ''}
-      <div class="row"><div><b>Close</b><p class="muted">One line on what you learned</p></div></div></div>
+      <div class="row"><div><b>Wrap up</b><p class="muted">Write one line on what you learned</p></div></div></div>
       ${catchUp ? '<p class="muted">Reviews have piled up, so new lessons wait until you catch up. Nothing is lost.</p>' : ''}
       <p class="muted">About ${est} minutes</p>`}
     ${done ? `<button class="btn ghost" onclick="SN.oneMore()">One more lesson</button>` : `<a class="btn big" href="#/day">${D ? 'Continue' : 'Start'}</a>`}</section>
@@ -542,7 +545,9 @@ SN.reex = async (i, btn) => {
 const lphoto = l => (l && l.visuals || []).find(v => v.kind === 'photo');
 function thumb(l, cid, cls = 'lthumb') {
   const p = lphoto(l), src = p ? p.src : '';   // never fall back to another picture: each photo appears once
-  return src ? `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : `<span class="${cls} blank" aria-hidden="true">${esc((l && l.title || '?')[0])}</span>`;
+  if (src) return `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" onerror="SN.unpack(this)">`;
+  const k = ((l && l.visuals) || []).map(v => v.kind), ico = k.includes('econ') ? '<path d="M3 19h18M5 16l4-5 4 3 6-8"/>' : k.some(x => x === 'map' || x === 'flags') ? '<path d="M12 21s-6-6-6-11a6 6 0 0 1 12 0c0 5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/>' : k.includes('timeline') ? '<path d="M3 12h18"/><circle cx="7" cy="12" r="2"/><circle cx="13" cy="12" r="2"/><circle cx="19" cy="12" r="2"/>' : '<circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="6" r="1.8"/><circle cx="19" cy="6" r="1.8"/><circle cx="6" cy="19" r="1.8"/><circle cx="18" cy="19" r="1.8"/><path d="M10 10.5 6.4 7.2M14 10.5l3.6-3.3M10.3 13.8 7.3 17.6M13.7 13.8l3 3.8"/>';
+  return `<span class="${cls} blank" aria-hidden="true"><svg viewBox="0 0 24 24">${ico}</svg></span>`;
 }
 const cthumb = (cid, cls = 'cthumb') => { const c = course(cid); return c && c.cover ? `<img class="${cls}" src="${esc(c.cover.src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : `<span class="${cls} blank" style="--accent:${c ? c.accent : '#888'}"></span>`; };
 const unitFlags = ls => [...new Set(ls.flatMap(l => (l.visuals || []).filter(v => v.kind === 'flags').flatMap(v => v.arg.split(';').map(x => x.split('=')[0].trim()))))].filter(Boolean).slice(0, 4);
@@ -579,7 +584,7 @@ function quizBrief() {
   const mins = Math.max(2, Math.round(own.length * 0.6 + 1.5));
   return `<div class="quizbrief"><p class="eyebrow">Lesson quiz</p><h2>Show what you know</h2>
   <dl class="qfacts"><div><dt>${own.length}</dt><dd>questions</dd></div><div><dt>${mins} min</dt><dd>about</dd></div><div><dt>${Math.round(PASS * 100)}%</dt><dd>to pass</dd></div></dl>
-  <p class="muted">Everything is answered from memory: the lesson is hidden while you are quizzed, and there are no multiple-choice hints. ${items.some(x => x.extra) ? 'Questions from earlier lessons are mixed in and count toward your score. ' : ''}You finish by explaining the idea in your own words, marked against its key points; you need most of them to pass. Rate how sure you are as you go: confident mistakes are the ones worth fixing first.${secs.length ? ` Covers ${secs.map(s => esc(s.toLowerCase())).join(', ')}.` : ''}</p>
+  <p class="muted">Everything is answered from memory: the lesson is hidden while you are quizzed, and there are no multiple-choice hints. ${items.some(x => x.extra) ? 'Questions from earlier lessons are mixed in and count toward your score. ' : ''}You finish by explaining the idea in your own words, marked against its key points; you need most of them to pass. Rate how sure you are as you go: confident mistakes are the ones worth fixing first.</p>
   <button class="btn big" onclick="SN.begin()">Start the quiz</button></div>`;
 }
 function renderCheck() {
@@ -800,8 +805,8 @@ function settings() {
 function syncSection() {
   const s = syncInfo(), when = s.last ? new Date(s.last).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }) : 'not yet';
   const err = s.error ? `<p class="muted">Last problem: ${esc(s.error)}</p>` : '';
-  if (!s.configured) return `<section class="set" id="sync"><h2>Sync across devices</h2><p class="muted">Sign in on your phone and laptop and your progress follows you. Sync needs a free Supabase project; the steps are in docs/SYNC.md. Paste its project URL and anon key here, or put them in js/config.js so every device has them.</p>
-   <input id="su" placeholder="https://your-project.supabase.co"><input id="sk" placeholder="anon public key"><div class="actions"><button class="btn" onclick="SN.syncSetup()">Save</button></div>${err}</section>`;
+  if (!s.configured) return `<section class="set" id="sync"><h2>Sync across devices</h2><p class="muted">Sync is coming soon: sign in on your phone and laptop and your progress will follow you. Until then, use Download a backup above to move progress between devices.</p><details class="adv"><summary>Advanced: connect your own sync server</summary><p class="muted">For the site owner. Sync uses a free Supabase project; the steps are in docs/SYNC.md. Paste its project URL and anon key here, or put them in js/config.js so every device has them.</p>
+   <input id="su" placeholder="https://your-project.supabase.co"><input id="sk" placeholder="anon public key"><div class="actions"><button class="btn" onclick="SN.syncSetup()">Save</button></div></details>${err}</section>`;
   if (!s.signedIn) return `<section class="set" id="sync"><h2>Sync across devices</h2>${s.pending ? `<p>We sent a 6-digit code to <b>${esc(s.pending)}</b>.</p><input id="sc" inputmode="numeric" autocomplete="one-time-code" placeholder="6-digit code"><div class="actions"><button class="btn" onclick="SN.syncVerify()">Sign in</button><button class="btn ghost" onclick="SN.syncSend('${esc(s.pending)}')">Send a new code</button></div>`
    : `<p class="muted">Sign in with your email. You get a 6-digit code, no password. Your progress on this device is kept and combined with what is already saved.</p><input id="se" type="email" autocomplete="email" placeholder="you@example.com"><div class="actions"><button class="btn" onclick="SN.syncSend()">Email me a code</button></div>`}${err}</section>`;
   return `<section class="set" id="sync"><h2>Sync across devices</h2><p>Signed in as <b>${esc(s.email)}</b>. Last synced: ${esc(when)}.</p><p class="muted">Progress syncs a few seconds after each change. Your tutor key stays on this device.</p>${err}

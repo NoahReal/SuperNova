@@ -262,7 +262,7 @@ async def main():
         await pg.route('https://demo.supabase.co/**', fake)
         await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.settings.tutorKey='sk-secret';s.lessons['history/writing']={passed:5};localStorage.setItem('supernova-v2',JSON.stringify(s));localStorage.removeItem('supernova-sync')")
         await pg.goto(base + '#/settings'); await pg.reload(); await pg.wait_for_timeout(400)
-        await pg.fill('#su', 'https://demo.supabase.co'); await pg.fill('#sk', 'anon'); await pg.click('#sync >> text=Save')
+        await pg.click('details.adv summary'); await pg.fill('#su', 'https://demo.supabase.co'); await pg.fill('#sk', 'anon'); await pg.click('#sync >> text=Save')
         await pg.fill('#se', 'n@example.com'); await pg.click('text=Email me a code'); await pg.wait_for_timeout(300)
         await pg.fill('#sc', '123456'); await pg.click('#sync >> text=Sign in'); await pg.wait_for_timeout(800)
         st = await pg.evaluate("JSON.parse(localStorage.getItem('supernova-v2'))")

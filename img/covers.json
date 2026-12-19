@@ -29,11 +29,11 @@
  "aviation-airline-economics": {
   "kind": "photo",
   "src": "img/covers/aviation-airline-economics.webp",
-  "alt": "Airliner",
-  "credit": "G B_NZ · CC BY-SA 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:United_A320_N405UA_at_BOS_%2833787222465%29.jpg",
-  "w": 500,
-  "h": 375
+  "alt": "A turbojet engine cut open to show its insides, Planes of Fame Museum",
+  "credit": "Ziongarage · licence on source page",
+  "link": "https://commons.wikimedia.org/wiki/File:Cutaway_jet_engine.jpg",
+  "w": 330,
+  "h": 247
  },
  "medicine-clinical-reasoning": {
   "kind": "photo",
@@ -137,11 +137,11 @@
  "retail-grocery-margins": {
   "kind": "photo",
   "src": "img/covers/retail-grocery-margins.webp",
-  "alt": "Supermarket",
-  "credit": "NYC Guru · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg",
-  "w": 500,
-  "h": 375
+  "alt": "Inside Le Bon Marché, Paris, one of the first department stores, 1872 lithograph",
+  "credit": "Charles Fichot · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Le_Bon_March%C3%A9%2C_001.jpg",
+  "w": 330,
+  "h": 233
  },
  "english-mastery-phrasal-verbs-id": {
   "kind": "photo",
@@ -569,11 +569,11 @@
  "motorsport-racing": {
   "kind": "photo",
   "src": "img/covers/motorsport-racing.webp",
-  "alt": "Motorsport",
-  "credit": "Steffen Prößdorf · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3780_by_Stepro.jpg",
-  "w": 500,
-  "h": 333
+  "alt": "The banked track at Brooklands, the world's first purpose-built motor racing circuit, opened 1907",
+  "credit": "MartynDavies · licence on source page",
+  "link": "https://commons.wikimedia.org/wiki/File:Brooklands_Racing_Track_-_Westwards.JPG",
+  "w": 330,
+  "h": 247
  },
  "trade-sanctions": {
   "kind": "photo",
@@ -1145,11 +1145,11 @@
  "pre-course-marketing-operations": {
   "kind": "photo",
   "src": "img/covers/pre-course-marketing-operations.webp",
-  "alt": "Billboard",
-  "credit": "Magpieturtle · CC BY 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Pelican_hot_tubs_sale_billboard_reading_%E2%80%9CPelican_beat_the_tariffs%21%E2%80%9D.jpg",
+  "alt": "Jules Chéret, poster for the Théâtrophone, 1896",
+  "credit": "Jules Chéret · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Theatrophone_-_Affiche_de_Jules_Cheret.jpg",
   "w": 330,
-  "h": 248
+  "h": 473
  },
  "comedy": {
   "kind": "photo",
@@ -1366,5 +1366,68 @@
   "link": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
   "w": 500,
   "h": 333
+ },
+ "world-geography": {
+  "kind": "photo",
+  "src": "img/covers/world-geography.webp",
+  "alt": "The Earth seen from Apollo 17, December 1972",
+  "credit": "NASA, Apollo 17 crew · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+  "w": 500,
+  "h": 500
+ },
+ "maths-foundations": {
+  "kind": "photo",
+  "src": "img/covers/maths-foundations.webp",
+  "alt": "The oldest surviving fragment of Euclid's Elements, Oxyrhynchus, about 100 CE",
+  "credit": "Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:P._Oxy._I_29.jpg",
+  "w": 500,
+  "h": 305
+ },
+ "empires": {
+  "kind": "photo",
+  "src": "img/covers/empires.webp",
+  "alt": "Thomas Cole, The Consummation of Empire, 1836",
+  "credit": "Thomas Cole · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Consummation_The_Course_of_the_Empire_1836.jpg",
+  "w": 500,
+  "h": 339
+ },
+ "history": {
+  "kind": "photo",
+  "src": "img/covers/history.webp",
+  "alt": "Prehistoric paintings in the Lascaux cave, France",
+  "credit": "Prof saxx · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg",
+  "w": 500,
+  "h": 328
+ },
+ "philosophy": {
+  "kind": "photo",
+  "src": "img/covers/philosophy.webp",
+  "alt": "Bust of Plato, a Roman copy of a Greek original, Vatican Museums",
+  "credit": "Jastrow · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Plato_Pio-Clemetino_Inv305.jpg",
+  "w": 330,
+  "h": 501
+ },
+ "religions": {
+  "kind": "photo",
+  "src": "img/covers/religions.webp",
+  "alt": "Hagia Sophia, Istanbul: a church from 537, then a mosque, a museum, and since 2020 a mosque again",
+  "credit": "Arild Vågen · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+  "w": 500,
+  "h": 334
+ },
+ "how-software-works": {
+  "kind": "photo",
+  "src": "img/covers/how-software-works.webp",
+  "alt": "A punched card holding one line of a FORTRAN program",
+  "credit": "Arnold Reinhold · CC BY-SA 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:FortranCardPROJ039.agr.jpg",
+  "w": 500,
+  "h": 240
  }
 }

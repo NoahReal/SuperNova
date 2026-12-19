@@ -75,7 +75,7 @@ export function cmap(arg, title) {
   return `<figure class="diagram cmap"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="What this lesson covers: ${esc(ts.join(', '))}">
   <g class="lkl">${pts.map(p => `<path d="M${cx} ${cy} L${p.x} ${p.y}"/>`).join('')}</g>
   ${pts.map(p => node(p.x, p.y, p.t, 'lk')).join('')}${node(cx, cy, title, 'lk me', 180)}
-  </svg><figcaption>What this lesson covers. Each idea around the edge has its own paragraph below and its own question in the check.</figcaption></figure>`;
+  </svg><ul class="cmlist"><li class="me">${esc(title)}</li>${ts.map(t => `<li>${esc(t)}</li>`).join('')}</ul><figcaption>What this lesson covers. Each idea around the edge has its own paragraph below and its own question in the check.</figcaption></figure>`;
 }
 
 // World map: the countries a lesson names, shaded, framed to fit them
