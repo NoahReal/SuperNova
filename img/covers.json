@@ -1339,5 +1339,32 @@
   "link": "https://commons.wikimedia.org/wiki/File:CourtGavel.JPG",
   "w": 500,
   "h": 500
+ },
+ "business": {
+  "kind": "photo",
+  "src": "img/covers/business-economics-finance.webp",
+  "alt": "Stock exchange",
+  "credit": "TomasEE · CC BY 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_-_panoramio_%282%29.jpg",
+  "w": 330,
+  "h": 219
+ },
+ "personal-finance": {
+  "kind": "photo",
+  "src": "img/covers/personal-finance-taxes.webp",
+  "alt": "Coin",
+  "credit": "Michael Sander · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Kiloware.JPG",
+  "w": 500,
+  "h": 493
+ },
+ "audit-banking": {
+  "kind": "photo",
+  "src": "img/covers/audit-investment-banking.webp",
+  "alt": "Wall Street",
+  "credit": "Ajay Suresh · CC BY 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Wall_Street_%2855314253740%29.jpg",
+  "w": 500,
+  "h": 333
  }
 }

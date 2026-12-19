@@ -1,0 +1,29 @@
+{
+ "id": "audit-banking",
+ "title": "Audit & Investment Banking",
+ "group": "Professions & Trade Craft",
+ "order": 11169,
+ "accent": "#4f5f6f",
+ "promise": "Two careers at the heart of capital markets: how auditors decide whether financial statements can be trusted, and how investment bankers take companies public, raise debt, and advise on mergers. Includes materiality, audit risk, opinions, IPOs, bookbuilding, fairness opinions and merger models.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "audit",
+   "title": "The audit",
+   "question": "How do auditors decide whether a company's accounts can be trusted?",
+   "level": "moderate"
+  },
+  {
+   "id": "assurance",
+   "title": "Controls, independence and opinions",
+   "question": "What protects audit quality, and what does the auditor finally say?",
+   "level": "moderate"
+  },
+  {
+   "id": "banking",
+   "title": "Investment banking",
+   "question": "How do banks help companies raise money and buy one another?",
+   "level": "advanced"
+  }
+ ]
+}

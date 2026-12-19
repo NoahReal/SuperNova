@@ -1,0 +1,41 @@
+{
+ "id": "business",
+ "title": "Business & Markets",
+ "group": "Society",
+ "order": 7117,
+ "accent": "#6b5a2a",
+ "promise": "How businesses win and lose: strategy and competition, marketing and operations, the companies and founders who shaped modern capitalism (including Canada's), how stock markets and investors work, and what every great market crash had in common.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "strategy",
+   "title": "Strategy and competition",
+   "question": "Why do some companies earn high profits for decades while others barely survive?",
+   "level": "basic"
+  },
+  {
+   "id": "running",
+   "title": "Running a business",
+   "question": "How do companies find customers, set prices and make things efficiently?",
+   "level": "basic"
+  },
+  {
+   "id": "history",
+   "title": "Companies that shaped capitalism",
+   "question": "Who built the modern economy, and how?",
+   "level": "moderate"
+  },
+  {
+   "id": "investing",
+   "title": "Markets and investors",
+   "question": "How do stock markets work, and how have great investors beaten them?",
+   "level": "moderate"
+  },
+  {
+   "id": "crashes",
+   "title": "Bubbles and crashes",
+   "question": "Why do markets keep blowing up, and what do the crashes have in common?",
+   "level": "advanced"
+  }
+ ]
+}

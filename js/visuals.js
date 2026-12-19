@@ -173,6 +173,7 @@ const ECON = {
   sml: ['The security market line', 'CAPM says expected return rises in a straight line with beta. A stock plotting above the line offers more than its risk requires; below it, less.'],
   compound: ['Simple versus compound growth', 'Simple interest adds the same amount each year. Compound interest earns interest on interest, so the gap widens every year.'],
   aeq: ['The accounting equation', 'Everything a business owns was paid for either by borrowing or by the owners. The two sides always balance.'],
+  brackets: ['Federal tax brackets, 2026', 'Each slice of income is taxed only at its own rate. Earning into a higher bracket raises the rate on the extra dollars, never on the income below.'],
   irac: ['IRAC', 'Lawyers and law students answer problem questions in the same four steps: spot the issue, state the rule, apply it to the facts, conclude.']
 };
 export function econChart(kind) {
@@ -241,6 +242,9 @@ export function econChart(kind) {
   } else if (kind === 'aeq') {
     const bx = (x, w, t, sub) => `<rect x="${x}" y="80" width="${w}" height="64" rx="10" class="box"/><text x="${x + w / 2}" y="108" text-anchor="middle" class="lab">${t}</text><text x="${x + w / 2}" y="126" text-anchor="middle" class="lab faint">${sub}</text>`;
     g = bx(6, 96, 'Assets', 'what it owns') + `<text x="114" y="118" text-anchor="middle" class="lab">=</text>` + bx(124, 96, 'Liabilities', 'what it owes') + `<text x="232" y="118" text-anchor="middle" class="lab">+</text>` + bx(242, 92, 'Equity', 'owners\' share');
+  } else if (kind === 'brackets') {
+    const st = [[46, 97, 132, '14%'], [97, 149, 102, '20.5%'], [149, 206, 77, '26%'], [206, 273, 63, '29%'], [273, 310, 45, '33%']];
+    g = ax('Taxable income', 'Rate on the next dollar') + st.map(([a, b, y, t]) => `<rect x="${a}" y="${y}" width="${b - a}" height="${y0 - y}" class="fillA" style="fill-opacity:${(0.14 + (132 - y) / 260).toFixed(2)}"/><text x="${(a + b) / 2}" y="${y - 6}" text-anchor="middle" class="lab">${t}</text>`).join('') + [[97, '$58.5k'], [149, '$117k'], [206, '$181k'], [273, '$258k']].map(([x, t]) => `<line x1="${x}" y1="${y0}" x2="${x}" y2="${y0 + 4}" class="ax"/><text x="${x}" y="${y0 - 6}" text-anchor="middle" class="al">${t}</text>`).join('');
   } else if (kind === 'irac') {
     const st = [['Issue', 'question'], ['Rule', 'the law'], ['Apply', 'to facts'], ['Conclude', 'answer']];
     g = st.map(([t, sub], i) => `<rect x="${2 + i * 86}" y="84" width="76" height="56" rx="10" class="box"/><text x="${40 + i * 86}" y="108" text-anchor="middle" class="lab">${t}</text><text x="${40 + i * 86}" y="126" text-anchor="middle" class="lab faint">${sub}</text>` + (i < 3 ? `<path d="M${79 + i * 86} 112 l7 0" class="arrow" marker-end="url(#ah)"/>` : '')).join('');

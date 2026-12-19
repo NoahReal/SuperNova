@@ -1,0 +1,41 @@
+{
+ "id": "personal-finance",
+ "title": "Personal Finance (Canada)",
+ "group": "Life Skills",
+ "order": 10153,
+ "accent": "#7a5a2f",
+ "promise": "Run your own money in Canada: budget and read a pay stub, understand how income tax really works, choose between the TFSA, RRSP, FHSA and RESP, invest simply and cheaply, and handle credit, student loans, mortgages and insurance. Figures are for 2026.",
+ "timeline": false,
+ "units": [
+  {
+   "id": "everyday",
+   "title": "Everyday money",
+   "question": "Where does your money go, and how do you take control of it?",
+   "level": "basic"
+  },
+  {
+   "id": "tax",
+   "title": "How tax works",
+   "question": "How much tax do you really pay, and how can you legally pay less?",
+   "level": "basic"
+  },
+  {
+   "id": "registered",
+   "title": "Registered accounts",
+   "question": "Which tax-sheltered account should you use, and when?",
+   "level": "moderate"
+  },
+  {
+   "id": "investing",
+   "title": "Investing simply",
+   "question": "How should an ordinary person invest for the long term?",
+   "level": "moderate"
+  },
+  {
+   "id": "credit",
+   "title": "Credit, debt and protection",
+   "question": "How do you borrow wisely and protect what you have?",
+   "level": "advanced"
+  }
+ ]
+}
