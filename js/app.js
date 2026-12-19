@@ -1015,19 +1015,24 @@ function signinView() {
   page('', `<section class="signin"><p class="eyebrow">Welcome to Supernova</p><h1>How would you like to start?</h1>
   <div class="who">
     <div class="whocard"><h2>Continue as a guest</h2><p class="muted">Start learning straight away. No account needed: your progress is saved in this browser.</p><button class="btn" onclick="SN.asGuest()">Continue as guest</button></div>
-    <form class="whocard" onsubmit="SN.asAdmin(event)"><h2>Admin</h2><p class="muted">For the site owner: every lesson and level unlocked, Premium open, a dashboard of content and visuals, and a preview of the new-visitor experience.</p>
+    <form class="whocard" onsubmit="SN.asAdmin(event)"><h2>Admin</h2><p class="muted">For the registered admin only: every lesson and level unlocked, Premium open, a dashboard of content and visuals, and a preview of the new-visitor experience.</p>
+      <label for="aem">Admin email</label><input id="aem" type="email" autocomplete="username" required>
       <label for="apc">Passcode</label><input id="apc" type="password" autocomplete="current-password" required><button class="btn ghost" type="submit">Sign in as admin</button><p id="aerr" class="err" role="alert"></p></form>
   </div>${m.who ? `<p class="muted">You are currently signed in as ${m.who === 'admin' ? 'admin' : m.who === 'preview' ? 'admin (previewing)' : 'a guest'}. <a href="#/">Back to Supernova</a></p>` : ''}</section>`, 'narrow');
 }
 let tries = 0, waitUntil = 0;
 SN.asGuest = () => { setMode({ who: 'guest' }); location.hash = '#/'; location.reload(); };
+const sha = async t => { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); };
 SN.asAdmin = async e => {
-  e.preventDefault(); const err = document.getElementById('aerr'), v = document.getElementById('apc').value;
+  e.preventDefault(); const err = document.getElementById('aerr'), em = document.getElementById('aem').value.trim().toLowerCase(), v = document.getElementById('apc').value;
   if (Date.now() < waitUntil) { err.textContent = 'Too many tries. Wait a minute and try again.'; return; }
-  let hex = '';
-  try { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('supernova-admin:' + v)); hex = [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
-  catch (x) { err.textContent = 'This browser cannot check the passcode here. Open the site over https.'; return; }
-  if (hex !== ADMIN.hash) { tries++; if (tries >= 5) { waitUntil = Date.now() + 60e3; tries = 0; } err.textContent = 'That passcode is not right.'; return; }
+  const fail = m => { tries++; if (tries >= 5) { waitUntil = Date.now() + 60e3; tries = 0; } err.textContent = m; };
+  let eh = '', ph = '';
+  try { eh = await sha('supernova-admin-email:' + em); ph = await sha('supernova-admin:' + v); }
+  catch (x) { err.textContent = 'This browser cannot check the sign-in here. Open the site over https.'; return; }
+  if (eh !== ADMIN.emailHash) return fail('That email is not the registered admin.');
+  const si = syncInfo(), synced = si.signedIn && si.email && (await sha('supernova-admin-email:' + si.email.trim().toLowerCase())) === ADMIN.emailHash;   // signed in to sync with the admin email
+  if (ph !== ADMIN.hash && !synced) return fail('That passcode is not right.');
   setMode({ who: 'admin' }); location.hash = '#/admin'; location.reload();
 };
 SN.modeOut = () => { setMode(null); location.hash = '#/signin'; location.reload(); };
