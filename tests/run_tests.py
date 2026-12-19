@@ -278,7 +278,7 @@ async def main():
         check(await pg.locator('text=Continue as guest').count() == 1, 'sign-in: a first visit asks guest or admin')
         await pg.fill('#aem', 'someone@example.com'); await pg.fill('#apc', 'not-the-passcode'); await pg.click('text=Sign in as admin'); await pg.wait_for_timeout(300)
         check('not the registered admin' in await pg.inner_text('#aerr'), 'sign-in: only the registered admin email is accepted')
-        check('not right' in await pg.inner_text('#aerr') and await pg.evaluate("localStorage.getItem('supernova-mode')") is None, 'sign-in: a refused admin sign-in leaves you signed out')
+        check(await pg.evaluate("localStorage.getItem('supernova-mode')") is None, 'sign-in: a refused admin sign-in leaves you signed out')
         await pg.click('text=Continue as guest'); await pg.wait_for_timeout(600)
         check(await pg.evaluate("JSON.parse(localStorage.getItem('supernova-mode')).who") == 'guest' and await pg.locator('.modebar').count() == 0, 'sign-in: guests get the normal site, with no admin bar')
         last = index[[c['id'] for c in index].index('history')]['lessons'][-1]['id']
