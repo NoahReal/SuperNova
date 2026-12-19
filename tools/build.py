@@ -29,6 +29,7 @@ CONTENT = os.path.join(ROOT, 'content')
 OUT = os.path.join(ROOT, 'data')
 IMG = os.path.join(ROOT, 'img')
 errors, warnings = [], []
+PEOPLE_COURSES = {'basketball', 'hockey', 'baseball', 'american-football', 'football', 'football-soccer', 'film-tv-video-games', 'comedy', 'body-medicine-psychology', 'fighting-martial-arts', 'olympics-tennis-golf', 'motorsport-racing'}
 DRAWN = load_drawn(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lesson_visuals.txt'))
 
 def parse(path):
@@ -134,6 +135,20 @@ for cdir in DIRS:
                 else: warnings.append(f'{name}: no free photo found for "{arg}"')
             else:
                 visuals.append({'kind': kind, 'arg': arg})
+        # drop map countries that the text only names as part of a person's name ("Michael Jordan")
+        body = ' '.join(' '.join(x['p']) for x in sections) + ' ' + (meta.get('title') or '')
+        for v in [v for v in visuals if v['kind'] == 'map']:
+            def person_only(n):   # every mention is part of a person's name: "Michael Jordan", "Jordan Binnington", "Jordan's"
+                occ = list(re.finditer(r'(\S+\s+)?' + re.escape(n) + r"\b('s)?(\s+\S+)?", body))
+                def is_person(m):
+                    prev = (m.group(1) or '').strip(); nxt = (m.group(3) or '').strip()
+                    if prev.lower().strip(',') in ('in', 'of', 'to', 'from', 'across', 'near', 'visit', 'invaded', 'borders'): return False
+                    return (re.match(r'^[A-Z][a-z.]+$', prev) and prev not in ('The', 'In', 'From', 'Of', 'And', 'To', 'For', 'With', 'By', 'Modern', 'Ancient', 'Winning')) \
+                        or (re.match(r'^[A-Z][a-z]+', nxt) and nxt.split()[0] not in ('River', 'Valley', 'Sea', 'Basin')) or bool(m.group(2) and cid in PEOPLE_COURSES) or (n == 'Jordan' and cid in PEOPLE_COURSES)
+                return bool(occ) and all(is_person(m) for m in occ)
+            keep = [n.strip() for n in v['arg'].split(';') if n.strip() and not person_only(n.strip())]
+            if keep: v['arg'] = ' ; '.join(keep)
+            else: visuals.remove(v)
         # a lesson with only a concept map gets its checked auto photo (tools/fill_photos.py), if one is free
         if not course.get('merged') and not any(v['kind'] in ('photo', 'map', 'flags', 'econ', 'timeline', 'tree', 'numline', 'fracbar', 'array', 'shape') for v in visuals):
             ak = f'{cid}/{lid}'; ph = photos.get(ak) if ak in CHECKED else None

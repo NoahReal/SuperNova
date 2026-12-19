@@ -488,18 +488,18 @@ main:focus{outline:none}
 .rows.cards .row{display:flex;align-items:center;gap:1rem}.rows.cards .row>div{flex:1}
 .cardform .btn{justify-self:start}
 /* economics diagrams */
-figure.econ{margin:1.2rem 0;max-width:560px}figure.econ svg{width:100%;height:auto;display:block}
-figure.econ .ax{stroke:var(--ink,#222);stroke-width:1.5}figure.econ .al{font:11px system-ui,sans-serif;fill:var(--muted,#777)}
-figure.econ .d{stroke:#2f5d7c;stroke-width:2.6}figure.econ .s{stroke:#b04a2f;stroke-width:2.6}figure.econ .ctl{stroke:#6b5a2a;stroke-width:2;stroke-dasharray:6 4}
-figure.econ .faint{stroke-opacity:.38;fill-opacity:.55}figure.econ .dash{stroke:#999;stroke-dasharray:3 3}
-figure.econ .pt{fill:var(--ink,#222)}figure.econ .lab{font:12px system-ui,sans-serif;fill:var(--ink,#222);stroke:none}
-figure.econ .lab.d{fill:#2f5d7c}figure.econ .lab.s{fill:#b04a2f}figure.econ .lab.ctl{fill:#6b5a2a}
-figure.econ .fillA{fill:#2f5d7c;fill-opacity:.16}figure.econ .fillB{fill:#b04a2f;fill-opacity:.16}figure.econ .fillC{fill:#6b5a2a;fill-opacity:.3}
-figure.econ .box{fill:var(--card,#fff);stroke:var(--line,#ccc);stroke-width:1.5}figure.econ .arrow{stroke:var(--ink,#222);stroke-width:1.6}figure.econ .ahd{fill:var(--ink,#222)}
-figure.econ figcaption{font-size:.9rem;color:var(--muted,#666);margin-top:.4rem}
+.econ{margin:1.2rem 0;max-width:560px}.econ svg{width:100%;height:auto;display:block}
+.econ .ax{stroke:var(--ink,#222);stroke-width:1.5}.econ .al{font:11px system-ui,sans-serif;fill:var(--muted,#777)}
+.econ .d{stroke:#2f5d7c;stroke-width:2.6}.econ .s{stroke:#b04a2f;stroke-width:2.6}.econ .ctl{stroke:#6b5a2a;stroke-width:2;stroke-dasharray:6 4}
+.econ .faint{stroke-opacity:.38;fill-opacity:.55}.econ .dash{stroke:#999;stroke-dasharray:3 3}
+.econ .pt{fill:var(--ink,#222)}.econ .lab{font:12px system-ui,sans-serif;fill:var(--ink,#222);stroke:none}
+.econ .lab.d{fill:#2f5d7c}.econ .lab.s{fill:#b04a2f}.econ .lab.ctl{fill:#6b5a2a}
+.econ .fillA{fill:#2f5d7c;fill-opacity:.16}.econ .fillB{fill:#b04a2f;fill-opacity:.16}.econ .fillC{fill:#6b5a2a;fill-opacity:.3}
+.econ .box{fill:var(--card,#fff);stroke:var(--line,#ccc);stroke-width:1.5}.econ .arrow{stroke:var(--ink,#222);stroke-width:1.6}.econ .ahd{fill:var(--ink,#222)}
+.econ figcaption{font-size:.9rem;color:var(--muted,#666);margin-top:.4rem}
 
-figure.econ .pitch{fill:#3f7f4f;fill-opacity:.16}figure.econ .pl{stroke:var(--ink,#222);stroke-opacity:.55;stroke-width:1.3;fill:none}figure.econ .dot.d{fill:#2f5d7c}figure.econ .dot.s{fill:#b04a2f}
-figure.econ .pin{font:600 7px system-ui,sans-serif;fill:#fff;stroke:none}
+.econ .pitch{fill:#3f7f4f;fill-opacity:.16}.econ .pl{stroke:var(--ink,#222);stroke-opacity:.55;stroke-width:1.3;fill:none}.econ .dot.d{fill:#2f5d7c}.econ .dot.s{fill:#b04a2f}
+.econ .pin{font:600 7px system-ui,sans-serif;fill:#fff;stroke:none}
 
 /* phone navigation: a bottom tab bar replaces the top links */
 header.top .gear{display:none;color:var(--mute);padding:8px;margin-right:-8px}header.top .gear svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}header.top .gear.on{color:var(--ink)}
@@ -659,22 +659,32 @@ body.signpage header nav,body.signpage .gear,body.signpage .tabbar{display:none!
 .ach{opacity:1}.ach:not(.got) .medal{opacity:.5}.ach:not(.got) b{color:var(--mute)}
 [data-theme=dark]{--good:#7cc79e}
 .lesson .lsec.k-watch h2{color:color-mix(in srgb,var(--nova) 35%,var(--ink))}
-figure.econ figcaption,figure.econ figcaption b{color:var(--mute)}
-figure.econ .ice{fill:#dfeef7}figure.econ .wood{fill:#d9b27c;fill-opacity:.45}figure.econ .key{fill:#2f5d7c;fill-opacity:.22;stroke:var(--ink);stroke-opacity:.55}figure.econ .dirt{fill:#b98a55;fill-opacity:.4}figure.econ .ez{fill:#2f5d7c;fill-opacity:.25}
-figure.econ .gl{stroke:#c0392b;stroke-width:1.2}figure.econ .rl{stroke:#c0392b;stroke-width:2.6}figure.econ .bl{stroke:#2f5dac;stroke-width:3}figure.econ .net{fill:#c0392b}figure.econ .hoop{fill:none;stroke:#d35400;stroke-width:2}
-figure.econ .base{fill:#fff;stroke:var(--ink);stroke-width:1}figure.econ .mound{fill:#b98a55}figure.econ .pl.thin{stroke-opacity:.3}figure.econ .los{stroke:#2f5dac;stroke-width:2.5}figure.econ .ftd{stroke:#e9a23b;stroke-width:2.5}
-[data-theme=dark] figure.econ .ice{fill:#2a3d55}[data-theme=dark] figure.econ .base{fill:#e8ecf4}
+.econ figcaption,.econ figcaption b{color:var(--mute)}
+.econ .ice{fill:#dfeef7}.econ .wood{fill:#d9b27c;fill-opacity:.45}.econ .key{fill:#2f5d7c;fill-opacity:.22;stroke:var(--ink);stroke-opacity:.55}.econ .dirt{fill:#b98a55;fill-opacity:.4}.econ .ez{fill:#2f5d7c;fill-opacity:.25}
+.econ .gl{stroke:#c0392b;stroke-width:1.2}.econ .rl{stroke:#c0392b;stroke-width:2.6}.econ .bl{stroke:#2f5dac;stroke-width:3}.econ .net{fill:#c0392b}.econ .hoop{fill:none;stroke:#d35400;stroke-width:2}
+.econ .base{fill:#fff;stroke:var(--ink);stroke-width:1}.econ .mound{fill:#b98a55}.econ .pl.thin{stroke-opacity:.3}.econ .los{stroke:#2f5dac;stroke-width:2.5}.econ .ftd{stroke:#e9a23b;stroke-width:2.5}
+[data-theme=dark] .econ .ice{fill:#2a3d55}[data-theme=dark] .econ .base{fill:#e8ecf4}
 /* drawn lesson diagrams (js/diagrams.js) */
-figure.dg{max-width:620px}
-figure.dg .box.tint{fill:#2d4e8a;fill-opacity:.08;stroke:#2d4e8a;stroke-opacity:.35}
-figure.dg .lab.b{font-weight:600}figure.dg .lab.faint{fill:var(--mute,#5a6475);fill-opacity:1;stroke:none;font-size:11.5px}
-figure.dg .big{font:600 22px 'Source Serif 4',Georgia,serif;fill:var(--ink,#18202e)}
-figure.dg .fillA.solid{fill-opacity:.55}figure.dg .fillA.open{fill-opacity:.3}figure.dg .fillB{fill-opacity:.2}figure.dg .fillB.solid{fill-opacity:.55}figure.dg .fillC.solid{fill:#e9a23b;fill-opacity:.7}
-figure.dg .v{stroke:var(--ink);stroke-opacity:.35;fill-opacity:.18}
-figure.dg .g0{stop-color:#2f5d7c;stop-opacity:.55}figure.dg .g1{stop-color:#b04a2f;stop-opacity:.55}
-figure.dg .tt{fill:#2f6b3f}figure.dg .ff{fill:#a33a2a}
-figure.chess{max-width:360px}figure.chess .sq.lt{fill:#eeeed2}figure.chess .sq.dk{fill:#8ca2ad}figure.chess .sq.hl{fill:#e9c46a}
-figure.chess .pc{font:26px 'DejaVu Sans','Segoe UI Symbol','Noto Sans Symbols 2','Apple Symbols',serif}figure.chess .pc.w{fill:#fff;stroke:#18202e;stroke-width:.9;paint-order:stroke}figure.chess .pc.k{fill:#18202e}
-[data-theme=dark] figure.dg .box.tint{fill:#9db4e0;fill-opacity:.12;stroke:#9db4e0}[data-theme=dark] figure.dg .tt{fill:#7fd19a}[data-theme=dark] figure.dg .ff{fill:#f08c7a}
-[data-theme=dark] figure.chess .sq.lt{fill:#c9cdb8}[data-theme=dark] figure.chess .sq.dk{fill:#5d7480}
-figure.dg .mid{font:600 15px 'Source Serif 4',Georgia,serif;fill:var(--ink,#18202e)}
+.dg{max-width:620px}
+.dg .box.tint{fill:#2d4e8a;fill-opacity:.08;stroke:#2d4e8a;stroke-opacity:.35}
+.dg .lab.b{font-weight:600}.dg .lab.faint{fill:var(--mute,#5a6475);fill-opacity:1;stroke:none;font-size:11.5px}
+.dg .big{font:600 22px 'Source Serif 4',Georgia,serif;fill:var(--ink,#18202e)}
+.dg .fillA.solid{fill-opacity:.55}.dg .fillA.open{fill-opacity:.3}.dg .fillB{fill-opacity:.2}.dg .fillB.solid{fill-opacity:.55}.dg .fillC.solid{fill:#e9a23b;fill-opacity:.7}
+.dg .v{stroke:var(--ink);stroke-opacity:.35;fill-opacity:.18}
+.dg .g0{stop-color:#2f5d7c;stop-opacity:.55}.dg .g1{stop-color:#b04a2f;stop-opacity:.55}
+.dg .tt{fill:#2f6b3f}.dg .ff{fill:#a33a2a}
+.chess{max-width:360px}.chess .sq.lt{fill:#eeeed2}.chess .sq.dk{fill:#8ca2ad}.chess .sq.hl{fill:#e9c46a}
+.chess .pc{font:26px 'DejaVu Sans','Segoe UI Symbol','Noto Sans Symbols 2','Apple Symbols',serif}.chess .pc.w{fill:#fff;stroke:#18202e;stroke-width:.9;paint-order:stroke}.chess .pc.k{fill:#18202e}
+[data-theme=dark] .dg .box.tint{fill:#9db4e0;fill-opacity:.12;stroke:#9db4e0}[data-theme=dark] .dg .tt{fill:#7fd19a}[data-theme=dark] .dg .ff{fill:#f08c7a}
+[data-theme=dark] .chess .sq.lt{fill:#c9cdb8}[data-theme=dark] .chess .sq.dk{fill:#5d7480}
+.dg .mid{font:600 15px 'Source Serif 4',Georgia,serif;fill:var(--ink,#18202e)}
+/* a lesson's own diagram, map or chart, shrunk to a thumbnail */
+span.vth{margin:0!important;max-width:none!important;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;background:var(--card,#fff);border:1px solid var(--line,#dde2ea);box-sizing:border-box;padding:2px}
+span.vth svg{width:100%;height:100%;display:block}
+span.vth.wmap svg{background:none}
+ol.lessons .lthumb,.lthumb{width:64px;height:44px}
+.mimg.vth{padding:8px 10px;border:0;border-bottom:1px solid var(--line,#dde2ea)}
+.mimg.vth.wmap{padding:0}.mimg.vth.wmap svg{object-fit:cover}
+ol.lessons li>span.vth{flex:none!important}
+span.vth.wmap .land path{fill:var(--soft,#e9edf3);stroke:var(--mute,#8a93a3);stroke-opacity:.5}
+span.vth.wmap .land path.on{fill:var(--accent,#2d4e8a);fill-opacity:.8}

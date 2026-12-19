@@ -555,18 +555,35 @@ SN.reex = async (i, btn) => {
 
 // ---------- pictures for lists: a lesson's photo, else its course cover ----------
 const lphoto = l => (l && l.visuals || []).find(v => v.kind === 'photo');
+// a lesson's own visual, shrunk: its photo, else its map, flags, chart or drawn diagram (never another lesson's picture)
+const MATHK = ['numline', 'fracbar', 'array', 'shape'];
+const svgOf = (h, cls) => { const m = String(h || '').match(/<svg[\s\S]*<\/svg>/), f = ((String(h).match(/<figure class="([^"]*)"/) || [])[1] || '').replace(/\bquiz\b/, '');
+  return m ? `<span class="${cls} vth ${f}" aria-hidden="true">${m[0].replace(/ role="[^"]*"/, '').replace(/ aria-label="[^"]*"/, '').replace(/<title>.*?<\/title>/g, '')}</span>` : ''; };
+function vthumb(l, cls) {
+  const vs = (l && l.visuals) || [];
+  const mp = vs.find(v => v.kind === 'map');
+  if (mp) { const w = worldNow(); return w ? svgOf(worldMap(w, mp.arg, true), cls) : `<span class="${cls} vth mapwait" data-map="${esc(mp.arg)}" aria-hidden="true"></span>`; }
+  const fl = vs.find(v => v.kind === 'flags'); if (fl) { const cc = fl.arg.split(';')[0].split('=')[0].trim(); if (cc) return `<img class="${cls} flagm" data-flag="${esc(cc)}" alt="">`; }
+  for (const v of vs) {
+    const h = DKINDS.includes(v.kind) ? diagram(v) : v.kind === 'econ' ? econChart(v.arg) : MATHK.includes(v.kind) ? mathVisual(v.kind, v.arg) : '';
+    const out = h && svgOf(h, cls); if (out) return out;
+  }
+  return '';
+}
+if (typeof document !== 'undefined') new MutationObserver(() => { const w = document.querySelectorAll('.mapwait'); if (w.length) getWorld().then(world => w.forEach(el => { const h = worldMap(world, el.dataset.map, true), m = h.match(/<svg[\s\S]*<\/svg>/); el.classList.remove('mapwait'); el.classList.add('diagram', 'wmap'); if (m) el.innerHTML = m[0].replace(/ role="[^"]*"/, '').replace(/ aria-label="[^"]*"/, ''); })); }).observe(document.documentElement, { childList: true, subtree: true });
 function thumb(l, cid, cls = 'lthumb') {
   const p = lphoto(l), src = p ? p.src : '';   // never fall back to another picture: each photo appears once
   if (src) return `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" onerror="SN.unpack(this)">`;
-  const k = ((l && l.visuals) || []).map(v => v.kind), ico = k.includes('econ') ? '<path d="M3 19h18M5 16l4-5 4 3 6-8"/>' : k.some(x => x === 'map' || x === 'flags') ? '<path d="M12 21s-6-6-6-11a6 6 0 0 1 12 0c0 5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/>' : k.includes('timeline') ? '<path d="M3 12h18"/><circle cx="7" cy="12" r="2"/><circle cx="13" cy="12" r="2"/><circle cx="19" cy="12" r="2"/>' : '<circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="6" r="1.8"/><circle cx="19" cy="6" r="1.8"/><circle cx="6" cy="19" r="1.8"/><circle cx="18" cy="19" r="1.8"/><path d="M10 10.5 6.4 7.2M14 10.5l3.6-3.3M10.3 13.8 7.3 17.6M13.7 13.8l3 3.8"/>';
-  return `<span class="${cls} blank" aria-hidden="true"><svg viewBox="0 0 24 24">${ico}</svg></span>`;
+  const v = vthumb(l, cls); if (v) return v;
+  return `<span class="${cls} blank" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/></svg></span>`;
 }
 const cthumb = (cid, cls = 'cthumb') => { const c = course(cid); return c && c.cover ? `<img class="${cls}" src="${esc(c.cover.src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : `<span class="${cls} blank" style="--accent:${acc(c ? c.accent : '#888')}"></span>`; };
 const unitFlags = ls => [...new Set(ls.flatMap(l => (l.visuals || []).filter(v => v.kind === 'flags').flatMap(v => v.arg.split(';').map(x => x.split('=')[0].trim()))))].filter(Boolean).slice(0, 4);
 // a picture card for each unit: a mosaic of its lesson photos, its level and progress
 function unitCards(c) {
+  const SEEN = new Set();   // prefer a different picture on each unit tile
   return `<div class="ucards">${c.units.map((u, k) => { const ls = c.lessons.filter(l => l.unit === u.id), done = ls.filter(l => passed(c.id, l.id)).length, pics = ls.filter(l => lphoto(l) && lphoto(l).src !== ((course(c.id) || {}).cover || {}).src).slice(0, 4), nf = unitFlags(ls).length, lv = (ls[0] && ls[0].level) || 'basic';
-    return `<button class="ucard" onclick="document.getElementById('u-${esc(u.id)}').scrollIntoView({behavior:'smooth'})"><span class="mosaic m${Math.max(1, pics.length || nf)}">${pics.length ? pics.map(l => thumb(l, c.id, 'mimg')).join('') : unitFlags(ls).length ? unitFlags(ls).map(cc => `<img class="mimg flagm" data-flag="${esc(cc)}" alt="">`).join('') : unitSky(c, ls, k)}</span>
+    return `<button class="ucard" onclick="document.getElementById('u-${esc(u.id)}').scrollIntoView({behavior:'smooth'})"><span class="mosaic m${Math.max(1, pics.length || nf)}">${pics.length ? pics.map(l => thumb(l, c.id, 'mimg')).join('') : unitFlags(ls).length ? unitFlags(ls).map(cc => `<img class="mimg flagm" data-flag="${esc(cc)}" alt="">`).join('') : (() => { const opts = ls.map(l => vthumb(l, 'mimg')).filter(Boolean), pick = opts.find(h => !SEEN.has(h)) || opts[0]; if (pick) SEEN.add(pick); return pick || unitSky(c, ls, k); })()}</span>
       <span class="ub"><span class="eyebrow">Unit ${k + 1} · ${LEVEL_NAME[lv] || ''}</span><b>${esc(u.title)}</b><span class="muted">${done} of ${ls.length} lesson${ls.length === 1 ? '' : 's'}</span><span class="lbar"><i style="width:${ls.length ? done / ls.length * 100 : 0}%"></i></span></span></button>`; }).join('')}</div>`;
 }
 
