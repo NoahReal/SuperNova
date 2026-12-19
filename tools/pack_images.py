@@ -1,6 +1,7 @@
 """Bundle images into single JSON files, for hosts that limit the number of files
 (the Claude artifact holds at most 512). Pages try the normal image first and fall back to a bundle (SN.unpack).
   python3 tools/pack_images.py covers      -> data/pack-covers.json
+  python3 tools/pack_images.py auto        -> data/pack-auto.json (checked auto photos)
   python3 tools/pack_images.py starter     -> data/pack-g-<group>.json for Starter course photos, and data/packs.json"""
 import base64, glob, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -25,4 +26,8 @@ def starter():
     json.dump(where, open(os.path.join(ROOT, 'data', 'packs.json'), 'w'), indent=0)
 for name in sys.argv[1:] or ['covers']:
     if name == 'starter': starter()
+    elif name == 'auto':   # only auto photos that passed the by-eye check
+        ck = set(json.load(open(os.path.join(ROOT, 'tools', 'photos_checked.json'))))
+        ph = json.load(open(os.path.join(ROOT, 'img', 'photos.json')))
+        write('auto', sorted(os.path.join(ROOT, v['src']) for k, v in ph.items() if v.get('auto') and k in ck and os.path.exists(os.path.join(ROOT, v['src']))))
     else: write(name, sorted(glob.glob(os.path.join(ROOT, 'img', name, '*.webp'))))
