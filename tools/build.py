@@ -135,6 +135,8 @@ for cdir in DIRS:
                 else: warnings.append(f'{name}: no free photo found for "{arg}"')
             else:
                 visuals.append({'kind': kind, 'arg': arg})
+        # sports and people courses: a country map says nothing about a team or a player, so no maps there
+        if cid in PEOPLE_COURSES: visuals[:] = [v for v in visuals if v['kind'] != 'map']
         # drop map countries that the text only names as part of a person's name ("Michael Jordan")
         body = ' '.join(' '.join(x['p']) for x in sections) + ' ' + (meta.get('title') or '')
         for v in [v for v in visuals if v['kind'] == 'map']:
@@ -143,9 +145,9 @@ for cdir in DIRS:
                 def is_person(m):
                     prev = (m.group(1) or '').strip(); nxt = (m.group(3) or '').strip()
                     if prev.lower().strip(',') in ('in', 'of', 'to', 'from', 'across', 'near', 'visit', 'invaded', 'borders'): return False
-                    return (re.match(r'^[A-Z][a-z.]+$', prev) and prev not in ('The', 'In', 'From', 'Of', 'And', 'To', 'For', 'With', 'By', 'Modern', 'Ancient', 'Winning')) \
-                        or (re.match(r'^[A-Z][a-z]+', nxt) and nxt.split()[0] not in ('River', 'Valley', 'Sea', 'Basin')) or bool(m.group(2) and cid in PEOPLE_COURSES) or (n == 'Jordan' and cid in PEOPLE_COURSES)
-                return bool(occ) and all(is_person(m) for m in occ)
+                    return (re.match(r'^[A-Z][a-z]+\.?$', prev) and not re.match(r'^[A-Z][a-z]{3,}\.$', prev) and prev not in ('The', 'In', 'From', 'Of', 'And', 'To', 'For', 'With', 'By', 'Modern', 'Ancient', 'Winning')) \
+                        or (re.match(r'^[A-Z][a-z]+', nxt) and nxt.split()[0] not in ('River', 'Valley', 'Sea', 'Basin')) or (n == 'Jordan' and cid in PEOPLE_COURSES)
+                return n in ('Jordan', 'Chad', 'Israel', 'Georgia') and bool(occ) and all(is_person(m) for m in occ)
             keep = [n.strip() for n in v['arg'].split(';') if n.strip() and not person_only(n.strip())]
             if keep: v['arg'] = ' ; '.join(keep)
             else: visuals.remove(v)

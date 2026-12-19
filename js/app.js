@@ -534,7 +534,7 @@ async function lessonView(cid, lid) {
   const kindOf = h => ({ 'Why it matters': 'why', 'The basic idea': 'basic', 'How it works': 'how', 'A closer look': 'closer', 'Watch out for': 'watch' })[h] || 'other';
   const sec = (s, i) => `<section class="lsec k-${kindOf(s.h)}" id="sec-${i}"><h2>${esc(s.h)}</h2>${body(s)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
-  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).map(diagram).join('') : ''));
+  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).map(diagram).join('') : '') + (i === 0 ? headStrip(l) : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${acc(c.accent)}"><nav class="lcrumb" aria-label="Where you are"><a href="#/c/${cid}">${esc(c.title)}</a><span>${esc(unit.title)}</span></nav>
@@ -555,6 +555,42 @@ SN.reex = async (i, btn) => {
 
 // ---------- pictures for lists: a lesson's photo, else its course cover ----------
 const lphoto = l => (l && l.visuals || []).find(v => v.kind === 'photo');
+// ---------- player headshots: only in a browser where the owner loaded their own roster file (Settings) ----------
+// Nothing here ships with the site: the roster stays in this browser's storage and the photos load from ESPN's servers.
+const HKEY = 'supernova-heads';
+const normName = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\b(jr|sr|ii|iii|iv)\b\.?/g, '').replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
+let HEADS; const heads = () => { if (HEADS === undefined) { try { HEADS = JSON.parse(localStorage.getItem(HKEY) || 'null'); } catch (e) { HEADS = null; } } return HEADS; };
+const LG = { nba: 'nba', nfl: 'nfl', nhl: 'nhl', mlb: 'mlb', wnba: 'wnba', basketball: 'nba', football: 'nfl', hockey: 'nhl', baseball: 'mlb' };
+function rosterMap(data) {   // walk any JSON: objects with a person's name and a headshot URL, or an ESPN athlete id plus a league
+  const out = {};
+  const walk = (o, lg) => {
+    if (Array.isArray(o)) return o.forEach(x => walk(x, lg));
+    if (!o || typeof o !== 'object') return;
+    const l2 = LG[String(o.league || o.sport || o.leagueAbbr || '').toLowerCase()] || lg;
+    const nm = ['displayName', 'fullName', 'name', 'playerName', 'player'].map(k => o[k]).find(v => typeof v === 'string' && v.includes(' '));
+    if (nm) {
+      const h = o.headshot || o.headshotUrl || o.headshot_url || o.image || o.photo || o.img;
+      let url = typeof h === 'string' ? h : h && typeof h.href === 'string' ? h.href : '';
+      const id = o.athleteId || o.espnId || o.espn_id || o.id;
+      if (!url && l2 && /^\d+$/.test(String(id || ''))) url = `https://a.espncdn.com/i/headshots/${l2}/players/full/${id}.png`;
+      if (/^https:\/\//.test(url)) out[normName(nm)] = url;
+    }
+    for (const [k, v] of Object.entries(o)) if (v && typeof v === 'object') walk(v, LG[k.toLowerCase()] || l2);
+  };
+  walk(data, null); return out;
+}
+SN.headsLoad = input => { const f = input.files && input.files[0]; if (!f) return; const msg = document.getElementById('headsmsg');
+  f.text().then(t => { const m = rosterMap(JSON.parse(t)), n = Object.keys(m).length; if (!n) { msg.textContent = 'No players with a name and an ESPN id or headshot link were found in that file.'; return; }
+    try { localStorage.setItem(HKEY, JSON.stringify(m)); HEADS = m; msg.textContent = `Loaded ${n.toLocaleString()} players. Their photos now show in sports lessons, in this browser only.`; } catch (e) { msg.textContent = 'That file is too big for this browser\'s storage.'; } })
+   .catch(() => { msg.textContent = 'That file could not be read as JSON.'; }); };
+SN.headsClear = () => { localStorage.removeItem(HKEY); HEADS = null; route(); };
+// the players a lesson names (its concept list and "Name: …" facts) that have a headshot
+function headStrip(l) {
+  const H = heads(); if (!H) return '';
+  const names = [...(l.visuals || []).filter(v => v.kind === 'cmap').flatMap(v => v.arg.split(';')), ...l.sections.flatMap(s => s.p.map(p => (p.match(/^([^:]{4,40}):/) || [])[1] || ''))].map(x => x.trim()).filter(Boolean);
+  const seen = new Set(), hit = names.filter(n => { const k = normName(n); if (!H[k] || seen.has(k)) return false; seen.add(k); return true; }).slice(0, 12);
+  return hit.length ? `<section class="heads"><h2>Players in this lesson</h2><div class="hgrid">${hit.map(n => `<figure><img src="${esc(H[normName(n)])}" alt="${esc(n)}" loading="lazy" referrerpolicy="no-referrer" onerror="const s = this.closest('section'); this.closest('figure').remove(); if (s && !s.querySelector('figure')) s.remove()"><figcaption>${esc(n)}</figcaption></figure>`).join('')}</div></section>` : '';
+}
 // a lesson's own visual, shrunk: its photo, else its map, flags, chart or drawn diagram (never another lesson's picture)
 const MATHK = ['numline', 'fracbar', 'array', 'shape'];
 const svgOf = (h, cls) => { const m = String(h || '').match(/<svg[\s\S]*<\/svg>/), f = ((String(h).match(/<figure class="([^"]*)"/) || [])[1] || '').replace(/\bquiz\b/, '');
@@ -828,6 +864,8 @@ function settings() {
    <input id="ps1" placeholder="What helped most?"><input id="ps2" placeholder="What was confusing?"><input id="ps3" placeholder="Rating from 1 to 10">
    <div class="actions"><button class="btn" onclick="SN.pilotExport()">Download results file</button><button class="btn ghost" onclick="SN.pilotLeave()">Leave the pilot</button></div>`
    : `<p class="muted">If you were given a participant code, enter it here.</p><input id="pc" placeholder="Participant code"><div class="actions"><button class="btn ghost" onclick="SN.pilotJoin()">Join</button></div>`}</section>
+  <section class="set"><h2>Player photos</h2><p class="muted">Show players' headshots in sports lessons, in this browser only. Choose your roster file (JSON with player names and ESPN ids or headshot links). It stays on this device and is never uploaded; the photos load from ESPN.</p>
+    ${heads() ? `<p>${Object.keys(heads()).length.toLocaleString()} players loaded. <button class="linkbtn" onclick="SN.headsClear()">Remove</button></p>` : ''}<label class="btn ghost filebtn">Choose roster file<input type="file" accept=".json,application/json" onchange="SN.headsLoad(this)" hidden></label><p class="muted" id="headsmsg" role="status"></p></section>
   <section class="set"><h2>Appearance</h2><select aria-label="Theme" onchange="SN.theme(this.value)">${['auto', 'light', 'dark'].map(t => `<option value="${t}" ${S.settings.theme === t ? 'selected' : ''}>${t === 'auto' ? 'Match my device' : t === 'light' ? 'Light' : 'Dark'}</option>`).join('')}</select></section>
   <section class="set"><h2>Start over</h2><p class="muted">Deletes all progress in this browser. Download a backup first if you might want it.</p><button class="btn ghost" onclick="SN.reset()">Delete all progress</button></section>`);
 }

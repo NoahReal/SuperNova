@@ -688,3 +688,9 @@ ol.lessons .lthumb,.lthumb{width:64px;height:44px}
 ol.lessons li>span.vth{flex:none!important}
 span.vth.wmap .land path{fill:var(--soft,#e9edf3);stroke:var(--mute,#8a93a3);stroke-opacity:.5}
 span.vth.wmap .land path.on{fill:var(--accent,#2d4e8a);fill-opacity:.8}
+/* player headshots (loaded only from the owner's own roster file, in their browser) */
+.heads{margin:1.2rem 0}.heads h2{font-size:1rem}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:.8rem}
+.hgrid figure{margin:0;text-align:center}.hgrid img{width:96px;height:70px;object-fit:cover;border-radius:10px;background:var(--soft);display:block;margin:0 auto}
+.hgrid figcaption{font-size:.8rem;color:var(--mute);margin-top:.3rem;line-height:1.25}
+.filebtn{cursor:pointer;display:inline-block}
