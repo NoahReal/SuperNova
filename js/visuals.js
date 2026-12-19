@@ -160,6 +160,10 @@ const ECON = {
   elastic: ['Elastic and inelastic demand', 'A flat curve (elastic) means quantity reacts strongly to price; a steep one (inelastic) barely moves.'],
   ppf: ['The production possibilities frontier', 'Points on the curve use all resources; moving along it means giving up some of one good to get more of the other.'],
   cost: ['Cost curves', 'Marginal cost rises and cuts average total cost at its lowest point.'],
+  rink: ['The rink', 'An NHL rink is 200 by 85 feet. The blue lines split it into three zones; the red centre line matters for icing, which is called when a puck is shot from behind it all the way past the far goal line.'],
+  court: ['The court', 'An NBA court is 94 by 50 feet. Shots from beyond the arc score three points; the painted lane, or key, is where attackers may stand for only three seconds at a time.'],
+  diamond: ['The diamond', 'The bases are 90 feet apart and the pitcher throws from 60 feet 6 inches. Balls landing outside the foul lines are foul; anything over the outfield fence in fair territory is a home run.'],
+  gridiron: ['The gridiron', 'A field is 100 yards between the goal lines, with a 10-yard end zone at each end. An offence has four downs to gain 10 yards; reaching the end zone scores a touchdown.'],
   pitch: ['The pitch', 'About 105 by 68 metres. Fouls by defenders inside their own penalty area give a penalty kick from the spot, 11 metres out.'],
   f433: ['A 4-3-3 formation', 'Four defenders, three midfielders and three forwards, with the team attacking to the right. Numbers are counted from the back, never including the goalkeeper.'],
   offside: ['Offside', 'The attacker (blue) is offside: when the ball is played, he is in the opponents\' half and closer to their goal line than both the ball and the second-last defender (red).'],
@@ -209,6 +213,33 @@ export function econChart(kind) {
     g = ax('Real output', 'Price level') + line(80, 40, 280, 180, 'd faint', 'AD1') + line(120, 40, 300, 166, 'd', 'AD2') + line(80, 180, 280, 60, 's', 'SRAS') + dot(188, 115) + dot(209, 102) + `<path d="M150 70 l26 0" class="arrow" marker-end="url(#ah)"/>`;
   } else if (kind === 'phillips') {
     g = ax('Unemployment', 'Inflation') + `<path d="M70 40 Q 110 160 300 180" class="d" fill="none"/>` + dot(92, 84) + dot(200, 159) + `<text x="100" y="76" class="lab">Low jobless, high inflation</text><text x="186" y="144" class="lab">High jobless, low inflation</text>`;
+  } else if (kind === 'rink') {
+    const X = f => 20 + f / 200 * 300, Y = f => 22 + f / 85 * 128;
+    g = `<rect x="${X(0)}" y="${Y(0)}" width="300" height="128" rx="26" class="ice"/><rect x="${X(0)}" y="${Y(0)}" width="300" height="128" rx="26" class="pl"/>`
+      + [[11, 'gl'], [75, 'bl'], [100, 'rl'], [125, 'bl'], [189, 'gl']].map(([f, c]) => `<line x1="${X(f)}" y1="${Y(1)}" x2="${X(f)}" y2="${Y(84)}" class="${c}"/>`).join('')
+      + `<circle cx="${X(100)}" cy="${Y(42.5)}" r="${15 / 200 * 300}" class="bl" fill="none"/><rect x="${X(7)}" y="${Y(39.5)}" width="${4 / 200 * 300}" height="${6 / 85 * 128}" class="net"/><rect x="${X(189)}" y="${Y(39.5)}" width="${4 / 200 * 300}" height="${6 / 85 * 128}" class="net"/>`
+      + [[31, 20.5], [31, 64.5], [169, 20.5], [169, 64.5]].map(([x, y]) => `<circle cx="${X(x)}" cy="${Y(y)}" r="${15 / 200 * 300}" class="rl" fill="none"/>`).join('')
+      + `<text x="${X(37)}" y="${Y(85) + 18}" text-anchor="middle" class="lab">Defending zone</text><text x="${X(100)}" y="${Y(85) + 18}" text-anchor="middle" class="lab">Neutral zone</text><text x="${X(163)}" y="${Y(85) + 18}" text-anchor="middle" class="lab">Attacking zone</text><text x="${X(100)}" y="${Y(0) - 6}" text-anchor="middle" class="lab al">Red line</text><text x="${X(125) + 3}" y="${Y(0) - 6}" class="lab al">Blue line</text><text x="${X(11)}" y="${Y(0) - 6}" class="lab al">Goal line</text>`;
+  } else if (kind === 'court') {
+    const X = f => 20 + f / 94 * 300, Y = f => 26 + f / 50 * 160;
+    const arc = side => `<path d="M${side ? X(80) : X(14)} ${Y(3)} L${side ? X(94) : X(0)} ${Y(3)} M${side ? X(80) : X(14)} ${Y(47)} L${side ? X(94) : X(0)} ${Y(47)} M${side ? X(80) : X(14)} ${Y(3)} A ${15 / 94 * 300} ${22 / 50 * 160} 0 0 ${side ? 0 : 1} ${side ? X(80) : X(14)} ${Y(47)}" class="pl"/>`;
+    g = `<rect x="${X(0)}" y="${Y(0)}" width="300" height="160" class="wood"/><rect x="${X(0)}" y="${Y(0)}" width="300" height="160" class="pl"/><line x1="${X(47)}" y1="${Y(0)}" x2="${X(47)}" y2="${Y(50)}" class="pl"/><circle cx="${X(47)}" cy="${Y(25)}" r="${6 / 94 * 300}" class="pl"/>`
+      + `<rect x="${X(0)}" y="${Y(17)}" width="${19 / 94 * 300}" height="${16 / 50 * 160}" class="key"/><rect x="${X(75)}" y="${Y(17)}" width="${19 / 94 * 300}" height="${16 / 50 * 160}" class="key"/>` + arc(0) + arc(1)
+      + `<circle cx="${X(5.25)}" cy="${Y(25)}" r="3" class="hoop"/><circle cx="${X(88.75)}" cy="${Y(25)}" r="3" class="hoop"/>`
+      + `<text x="${X(9.5)}" y="${Y(33) + 14}" text-anchor="middle" class="lab al">Key</text><text x="${X(30)}" y="${Y(50) + 16}" text-anchor="middle" class="lab">Three-point line</text><text x="${X(47)}" y="${Y(0) - 7}" text-anchor="middle" class="lab al">Half-court line</text>`;
+  } else if (kind === 'diamond') {
+    const H0 = [170, 204], s = 52, P = (dx, dy) => [H0[0] + dx, H0[1] - dy];
+    const [b1, b2, b3] = [P(s, s), P(0, 2 * s), P(-s, s)];
+    g = `<path d="M${H0[0]} ${H0[1]} L${H0[0] + 128} ${H0[1] - 128} A 181 181 0 0 0 ${H0[0] - 128} ${H0[1] - 128} Z" class="pitch"/><path d="M${H0[0]} ${H0[1]} L${H0[0] + 128} ${H0[1] - 128} M${H0[0]} ${H0[1]} L${H0[0] - 128} ${H0[1] - 128}" class="pl"/>`
+      + `<path d="M${H0[0]} ${H0[1]} L${b1} L${b2} L${b3} Z" class="dirt"/><path d="M${H0[0]} ${H0[1]} L${b1} L${b2} L${b3} Z" class="pl"/>` + [H0, b1, b2, b3].map(([x, y]) => `<rect x="${x - 4}" y="${y - 4}" width="8" height="8" transform="rotate(45 ${x} ${y})" class="base"/>`).join('')
+      + `<circle cx="${H0[0]}" cy="${H0[1] - 0.67 * s * 1.41}" r="4" class="mound"/>`
+      + `<text x="${b1[0] + 10}" y="${b1[1] + 4}" class="lab">First base</text><text x="${b2[0]}" y="${b2[1] - 10}" text-anchor="middle" class="lab">Second</text><text x="${b3[0] - 10}" y="${b3[1] + 4}" text-anchor="end" class="lab">Third</text><text x="${H0[0] + 10}" y="${H0[1] + 2}" class="lab">Home plate</text><text x="${H0[0] - 8}" y="${H0[1] - 0.67 * s * 1.41 + 4}" text-anchor="end" class="lab al">Mound</text><text x="${H0[0] + 112}" y="${H0[1] - 92}" class="lab al">Foul line</text><text x="${H0[0]}" y="${H0[1] - 160}" text-anchor="middle" class="lab al">Outfield</text>`;
+  } else if (kind === 'gridiron') {
+    const X = y => 20 + y / 120 * 300, Y = y => 30 + y / 53.3 * 150;
+    g = `<rect x="${X(0)}" y="${Y(0)}" width="300" height="150" class="pitch"/><rect x="${X(0)}" y="${Y(0)}" width="${X(10) - X(0)}" height="150" class="ez"/><rect x="${X(110)}" y="${Y(0)}" width="${X(120) - X(110)}" height="150" class="ez"/><rect x="${X(0)}" y="${Y(0)}" width="300" height="150" class="pl"/>`
+      + Array.from({ length: 11 }, (_, i) => `<line x1="${X(10 + i * 10)}" y1="${Y(0)}" x2="${X(10 + i * 10)}" y2="${Y(53.3)}" class="pl${i === 0 || i === 10 ? '' : ' thin'}"/>` + (i && i < 10 ? `<text x="${X(10 + i * 10)}" y="${Y(53.3) - 6}" text-anchor="middle" class="lab al">${i <= 5 ? i * 10 : (10 - i) * 10}</text>` : '')).join('')
+      + `<line x1="${X(45)}" y1="${Y(0)}" x2="${X(45)}" y2="${Y(53.3)}" class="los"/><line x1="${X(55)}" y1="${Y(0)}" x2="${X(55)}" y2="${Y(53.3)}" class="ftd"/>`
+      + `<text x="${X(5)}" y="${Y(26.6)}" text-anchor="middle" transform="rotate(-90 ${X(5)} ${Y(26.6)})" class="lab">End zone</text><text x="${X(45)}" y="${Y(0) - 8}" text-anchor="middle" class="lab">Line of scrimmage</text><text x="${X(55)}" y="${Y(53.3) + 16}" text-anchor="middle" class="lab">10 yards to gain</text>`;
   } else if (kind === 'pitch' || kind === 'f433' || kind === 'offside') {
     const X = m => 20 + m / 105 * 300, Yc = 110, Y = m => Yc + m / 68 * 190;     // metres to drawing units
     const box = (d, w) => `<rect x="${X(0)}" y="${Y(-w / 2)}" width="${X(d) - X(0)}" height="${Y(w / 2) - Y(-w / 2)}" class="pl"/><rect x="${X(105 - d)}" y="${Y(-w / 2)}" width="${X(105) - X(105 - d)}" height="${Y(w / 2) - Y(-w / 2)}" class="pl"/>`;

@@ -2,7 +2,7 @@
 id: argument-and-logic-vocab-6
 title: Soundness versus validity, Burden of proof and Dilemma
 unit: argument-and-logic-vocab
-visuals: cmap:Soundness versus validity ; Burden of proof ; Dilemma ; Inductive generalization | links
+visuals: photo:Dilemma | links
 builds_on: argument-and-logic-vocab-5
 ---
 

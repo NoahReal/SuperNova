@@ -126,6 +126,10 @@ for cdir in DIRS:
                 hsh = hashlib.md5(open(os.path.join(ROOT, ph['src']), 'rb').read()).hexdigest()
                 if ph['link'] not in USED and hsh not in USED and urllib.parse.unquote(ph['link'].rsplit('File:', 1)[-1]) not in BLOCK_FILES:
                     visuals.insert(0, {'kind': 'photo', **{k: v for k, v in ph.items() if k != 'auto'}}); USED.update({ph['link'], hsh})
+        # sports lessons with no free photo show their sport's playing area
+        SPORT = {'hockey': 'rink', 'basketball': 'court', 'baseball': 'diamond', 'american-football': 'gridiron', 'football': 'pitch', 'football-soccer': 'pitch'}
+        if cid in SPORT and not any(v['kind'] in ('photo', 'map', 'flags', 'econ', 'timeline', 'tree') for v in visuals):
+            visuals.append({'kind': 'econ', 'arg': SPORT[cid]})
         if not visuals: errors.append(f'{name}: no visual')
         if len(sections) < 2: errors.append(f'{name}: needs at least two sections')
         out_q = []

@@ -660,3 +660,7 @@ body.signpage header nav,body.signpage .gear,body.signpage .tabbar{display:none!
 [data-theme=dark]{--good:#7cc79e}
 .lesson .lsec.k-watch h2{color:color-mix(in srgb,var(--nova) 35%,var(--ink))}
 figure.econ figcaption,figure.econ figcaption b{color:var(--mute)}
+figure.econ .ice{fill:#dfeef7}figure.econ .wood{fill:#d9b27c;fill-opacity:.45}figure.econ .key{fill:#2f5d7c;fill-opacity:.22;stroke:var(--ink);stroke-opacity:.55}figure.econ .dirt{fill:#b98a55;fill-opacity:.4}figure.econ .ez{fill:#2f5d7c;fill-opacity:.25}
+figure.econ .gl{stroke:#c0392b;stroke-width:1.2}figure.econ .rl{stroke:#c0392b;stroke-width:2.6}figure.econ .bl{stroke:#2f5dac;stroke-width:3}figure.econ .net{fill:#c0392b}figure.econ .hoop{fill:none;stroke:#d35400;stroke-width:2}
+figure.econ .base{fill:#fff;stroke:var(--ink);stroke-width:1}figure.econ .mound{fill:#b98a55}figure.econ .pl.thin{stroke-opacity:.3}figure.econ .los{stroke:#2f5dac;stroke-width:2.5}figure.econ .ftd{stroke:#e9a23b;stroke-width:2.5}
+[data-theme=dark] figure.econ .ice{fill:#2a3d55}[data-theme=dark] figure.econ .base{fill:#e8ecf4}
