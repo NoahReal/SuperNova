@@ -6,7 +6,8 @@ import { addXP, checkAchievements, achievementsHTML, levelHTML, toast } from './
 import { syncInfo, configure, sendCode, verifyCode, signOut, syncNow } from './sync.js';
 import { GEN, mathVisual } from './maths.js';
 import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, worldNow, flagsGrid, flagImg, coverArt, nova, econChart } from './visuals.js';
-import { PREMIUM } from './config.js';
+import { PREMIUM, ADMIN } from './config.js';
+import { mode, setMode, isAdmin, isPreview } from './core.js';
 import { tutorReady, grade, reexplain, setKey } from './tutor.js';
 import { refPage, refHub, drillPage, drillAPI } from './reference.js';
 
@@ -32,7 +33,7 @@ function nav(active) {
   <nav class="tabbar" aria-label="Main">${t('#/', 'Home', 'today')}${t('#/path', 'Path', 'path')}${t('#/library', 'Library', 'library')}${t('#/courses', 'Courses', 'courses')}${t('#/progress', 'Progress', 'progress')}</nav>`;
 }
 function page(active, inner, cls = '') {
-  app.innerHTML = `<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>` + nav(active) + `<main id="main" tabindex="-1" class="wrap ${cls}">${inner}</main><footer class="wrap foot"><a href="https://noahreal.github.io/SuperNova/legacy/">Old version of Supernova</a> · <a href="https://github.com/NoahReal/SuperNova">Source on GitHub</a> · <a href="#/credits">Photo credits</a> · <a href="#/premium">Premium</a> · <a href="#/cards">Your flashcards</a> · <a href="#/weak">Weak spots</a></footer>`;
+  app.innerHTML = `<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>` + nav(active) + modeBar() + `<main id="main" tabindex="-1" class="wrap ${cls}">${inner}</main><footer class="wrap foot"><a href="https://noahreal.github.io/SuperNova/legacy/">Old version of Supernova</a> · <a href="https://github.com/NoahReal/SuperNova">Source on GitHub</a> · <a href="#/credits">Photo credits</a> · <a href="#/premium">Premium</a> · <a href="#/cards">Your flashcards</a> · <a href="#/weak">Weak spots</a></footer>`;
   window.scrollTo(0, 0);
 }
 const course = id => INDEX.find(c => c.id === id);
@@ -62,6 +63,8 @@ const minutes = (rev, les) => Math.max(5, Math.round(rev * 0.6 + (les ? 14 : 0))
 async function route() {
   INDEX = await getIndex(); mergeOld();
   const h = location.hash.replace(/^#\/?/, ''), p = h.split('/').map(decodeURIComponent);
+  if (p[0] === 'signin' || !mode().who) return signinView();                     // guest or admin, chosen once
+  if (p[0] === 'admin') return isAdmin() ? adminView() : signinView();
   if (!S.enrolled.length && !['welcome', 'settings', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes', 'weak', 'cards', 'cert', 'premium'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
   try {
     if (!p[0]) return todayView();
@@ -482,8 +485,8 @@ async function progressView() {
     return `<a class="prow" href="#/c/${c.id}" style="--accent:${c.accent}"><span class="pc">${cover(c)}</span><span class="pb"><b>${esc(c.title)}</b><span class="lbar"><i style="width:${pct}%"></i></span><span class="muted">${st.done} of ${st.total} lessons · ${pct}%${us.length ? ` · ${us.length} unit review${us.length > 1 ? 's' : ''} passed` : ''}${(S.paused || []).includes(c.id) ? ' · paused' : ''}</span></span></a>`; }).join('')}</div>` : '<p class="muted">Take a course to see your progress here.</p>'}`);
 }
 SN.pause = id => { S.enrolled = S.enrolled.filter(x => x !== id); S.paused = [...new Set([...(S.paused || []), id])]; if (S.active === id) S.active = S.enrolled[0] || null; if (S.sess && S.sess.cid === id) S.sess = null; save(); coursesView(); };
-SN.resume = id => { if (S.enrolled.length >= 3) return alert('You are taking three courses. Pause or leave one first.'); S.paused = (S.paused || []).filter(x => x !== id); S.enrolled.push(id); if (!S.active) S.active = id; save(); coursesView(); };
-SN.toggle = id => { S.paused = (S.paused || []).filter(x => x !== id); const i = S.enrolled.indexOf(id); if (i >= 0) S.enrolled.splice(i, 1); else { if (S.enrolled.length >= 3) return alert('Three courses at most.'); S.enrolled.push(id); } if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0] || null; save(); coursesView(); };
+SN.resume = id => { if (S.enrolled.length >= 3 && !isAdmin()) return alert('You are taking three courses. Pause or leave one first.'); S.paused = (S.paused || []).filter(x => x !== id); S.enrolled.push(id); if (!S.active) S.active = id; save(); coursesView(); };
+SN.toggle = id => { S.paused = (S.paused || []).filter(x => x !== id); const i = S.enrolled.indexOf(id); if (i >= 0) S.enrolled.splice(i, 1); else { if (S.enrolled.length >= 3 && !isAdmin()) return alert('Three courses at most.'); S.enrolled.push(id); } if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0] || null; save(); coursesView(); };
 
 // ---------- Course page ----------
 function unitBlock(c, u, st) {
@@ -496,7 +499,7 @@ function unitBlock(c, u, st) {
 async function courseView(cid) {
   const c = await getCourse(cid), st = courseStats(c);
   const unitHTML = levelBands(c, st);
-  page('courses', `<div class="chead${course(cid) && course(cid).cover ? ' withcover' : ''}" style="--accent:${c.accent}">${course(cid) && course(cid).cover ? `<div class="chcover">${cthumb(cid, 'chimg')}</div>` : ''}<div class="chtext">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${esc(c.title)}${isPremium(course(cid)) ? ' ' + premTag() : ''}</h1><p class="lead">${esc(c.promise)}</p>${isPremium(course(cid)) && PREMIUM.locked ? `<p class="note">This is a Premium course. <a href="#/premium">See what Premium includes</a>.</p>` : ''}
+  page('courses', `<div class="chead${course(cid) && course(cid).cover ? ' withcover' : ''}" style="--accent:${c.accent}">${course(cid) && course(cid).cover ? `<div class="chcover">${cthumb(cid, 'chimg')}</div>` : ''}<div class="chtext">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${esc(c.title)}${isPremium(course(cid)) ? ' ' + premTag() : ''}</h1><p class="lead">${esc(c.promise)}</p>${isPremium(course(cid)) && premLocked() ? `<p class="note">This is a Premium course. <a href="#/premium">See what Premium includes</a>.</p>` : ''}
   <div class="bar"><div style="width:${st.done / st.total * 100}%"></div></div><p class="muted">${st.done} of ${st.total} lessons understood</p>
   ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}${(S.units[cid + '/final'] || {}).best >= 80 ? ` <a class="btn ghost" href="#/cert/${cid}">Your certificate</a>` : ''}</div></div>
   ${cid === 'religions' ? `<section class="refbox"><h2>Reference</h2><p class="muted">Go deeper alongside the lessons.</p><div class="refgrid">
@@ -922,12 +925,13 @@ if ('serviceWorker' in navigator && /github\.io$|^localhost$|^127\.0\.0\.1$/.tes
 
 
 // ================= Premium label =================
+const premLocked = () => isAdmin() ? !!mode().premLock : PREMIUM.locked;   // admins see Premium open unless they choose to preview it locked
 function isPremium(c) { return !!c && (PREMIUM.groups.includes(c.group) || PREMIUM.courses.includes(c.id)); }
 const premTag = () => `<span class="prem" title="Premium. Free for now while Supernova is being built.">Premium</span>`;
 function premiumView() {
   const cs = INDEX.filter(c => !c.merged && isPremium(c));
   page('', `<p class="eyebrow">Supernova</p><h1>Premium ${premTag()}</h1>
-  <p class="lead">${PREMIUM.locked ? 'Premium unlocks the courses and tools below.' : 'Everything marked Premium is open to everyone for now. It will move behind a plan later; your progress in it is kept either way.'}</p>
+  <p class="lead">${premLocked() ? 'Premium unlocks the courses and tools below.' : 'Everything marked Premium is open to everyone for now. It will move behind a plan later; your progress in it is kept either way.'}</p>
   <h2 class="sub">Premium tools</h2><div class="rows extras"><a class="row" href="#/cards"><div><b>Your own flashcards</b><p class="muted">Write cards and review them on the same schedule as your lessons</p></div></a>
   <a class="row" href="#/weak"><div><b>Weak-spots drill</b><p class="muted">Find the units you get wrong most and drill just those</p></div></a>
   <div class="row"><div><b>Certificates</b><p class="muted">A printable certificate for every course final you pass at 80% or more</p></div></div></div>
@@ -998,3 +1002,52 @@ function certView(cid) {
   <p>${c.lessons.length} lessons across ${c.units.length} units, and passed the final exam with <b>${r.best}%</b>.</p><p class="muted">${new Date(r.date + 'T12:00').toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' })}</p>${nova ? `<div class="cmark">${nova(48)}</div>` : ''}</div>`, 'narrow');
 }
 SN.certName = v => { S.certName = v; save(); const el = document.getElementById('certshow'); if (el) el.textContent = v || 'Your name'; };
+
+
+// ---------- guest or admin ----------
+function modeBar() {
+  if (isAdmin()) return `<div class="modebar"><div class="wrap"><span><b>Admin</b> · every lesson, level and Premium course open</span><span class="mb-acts"><a href="#/admin">Dashboard</a><button class="linkbtn" onclick="SN.previewStart()">Preview as a new visitor</button><button class="linkbtn" onclick="SN.modeOut()">Sign out</button></span></div></div>`;
+  if (isPreview()) return `<div class="modebar preview"><div class="wrap"><span><b>Preview</b> · you are seeing Supernova as a brand-new visitor. Nothing here touches your real progress.</span><span class="mb-acts"><button class="linkbtn" onclick="SN.previewStart()">Start over</button><button class="linkbtn" onclick="SN.previewEnd()">Back to admin</button></span></div></div>`;
+  return '';
+}
+function signinView() {
+  const m = mode();
+  page('', `<section class="signin"><p class="eyebrow">Welcome to Supernova</p><h1>How would you like to start?</h1>
+  <div class="who">
+    <div class="whocard"><h2>Continue as a guest</h2><p class="muted">Start learning straight away. No account needed: your progress is saved in this browser.</p><button class="btn" onclick="SN.asGuest()">Continue as guest</button></div>
+    <form class="whocard" onsubmit="SN.asAdmin(event)"><h2>Admin</h2><p class="muted">For the site owner: every lesson and level unlocked, Premium open, a dashboard of content and visuals, and a preview of the new-visitor experience.</p>
+      <label for="apc">Passcode</label><input id="apc" type="password" autocomplete="current-password" required><button class="btn ghost" type="submit">Sign in as admin</button><p id="aerr" class="err" role="alert"></p></form>
+  </div>${m.who ? `<p class="muted">You are currently signed in as ${m.who === 'admin' ? 'admin' : m.who === 'preview' ? 'admin (previewing)' : 'a guest'}. <a href="#/">Back to Supernova</a></p>` : ''}</section>`, 'narrow');
+}
+let tries = 0, waitUntil = 0;
+SN.asGuest = () => { setMode({ who: 'guest' }); location.hash = '#/'; location.reload(); };
+SN.asAdmin = async e => {
+  e.preventDefault(); const err = document.getElementById('aerr'), v = document.getElementById('apc').value;
+  if (Date.now() < waitUntil) { err.textContent = 'Too many tries. Wait a minute and try again.'; return; }
+  let hex = '';
+  try { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('supernova-admin:' + v)); hex = [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
+  catch (x) { err.textContent = 'This browser cannot check the passcode here. Open the site over https.'; return; }
+  if (hex !== ADMIN.hash) { tries++; if (tries >= 5) { waitUntil = Date.now() + 60e3; tries = 0; } err.textContent = 'That passcode is not right.'; return; }
+  setMode({ who: 'admin' }); location.hash = '#/admin'; location.reload();
+};
+SN.modeOut = () => { setMode(null); location.hash = '#/signin'; location.reload(); };
+SN.previewStart = () => { try { localStorage.removeItem('supernova-preview'); localStorage.removeItem('supernova-preview-backups'); } catch (e) {} setMode({ who: 'preview' }); location.hash = '#/'; location.reload(); };
+SN.previewEnd = () => { setMode({ who: 'admin' }); location.hash = '#/admin'; location.reload(); };
+SN.premLock = on => { setMode({ ...mode(), premLock: !!on }); adminView(); };
+
+function adminView() {
+  const vis = INDEX.filter(c => !c.merged), all = vis.flatMap(c => c.lessons), deep = vis.filter(c => !c.imported);
+  const share = (ls, k) => ls.length ? Math.round(100 * ls.filter(l => k.includes(l.vk)).length / ls.length) : 0;
+  const real = ls => share(ls, ['p', 'm', 'd']);
+  const rows = vis.map(c => ({ c, n: c.lessons.length, r: real(c.lessons), p: share(c.lessons, ['p']) })).sort((a, b) => a.r - b.r || b.n - a.n);
+  const fb = (S.feedback || []).slice(-30).reverse();
+  const pages = [['#/', 'Home'], ['#/welcome', 'Welcome'], ['#/setup', 'Setup'], ['#/path', 'Path'], ['#/library', 'Library'], ['#/courses', 'My courses'], ['#/progress', 'Progress'], ['#/settings', 'Settings'], ['#/quick', 'Daily quiz'], ['#/mistakes', 'Mistakes review'], ['#/weak', 'Weak spots'], ['#/cards', 'Flashcards'], ['#/premium', 'Premium'], ['#/credits', 'Photo credits'], ['#/signin', 'Sign-in screen']];
+  page('', `<p class="eyebrow">Admin</p><h1>Dashboard</h1><p class="lead">Everything is unlocked while you are signed in as admin. Use <b>Preview as a new visitor</b> in the bar above to see the site exactly as someone arriving for the first time.</p>
+  <dl class="qfacts adminstats"><div><dt>${vis.length}</dt><dd>courses</dd></div><div><dt>${deep.length}</dt><dd>hand-written</dd></div><div><dt>${all.length.toLocaleString()}</dt><dd>lessons</dd></div><div><dt>${real(all)}%</dt><dd>lessons with a real visual</dd></div><div><dt>${all.filter(l => l.vk === 'c' || l.vk === 'n').length}</dt><dd>concept map only</dd></div></dl>
+  <section class="set"><h2>See any page</h2><div class="chips">${pages.map(([h, t]) => `<a class="chip" href="${h}">${t}</a>`).join('')}</div></section>
+  <section class="set"><h2>Premium</h2><label class="row"><input type="checkbox" ${mode().premLock ? 'checked' : ''} onchange="SN.premLock(this.checked)"> Show Premium courses as locked, the way visitors will see them once Premium launches</label></section>
+  <section class="set"><h2>Courses by visuals</h2><p class="muted">Share of each course's lessons with a real photo, map or diagram rather than only the concept map. Weakest first.</p>
+  <input id="adq" class="search" placeholder="Filter courses" oninput="document.querySelectorAll('#adt tbody tr').forEach(r=>r.hidden=!r.dataset.t.includes(this.value.toLowerCase()))">
+  <div class="scrollx"><table class="admint" id="adt"><thead><tr><th>Course</th><th>Kind</th><th>Lessons</th><th>Real visuals</th><th>Photos</th></tr></thead><tbody>${rows.map(x => `<tr data-t="${esc(x.c.title.toLowerCase())}"><td><a href="#/c/${x.c.id}">${esc(x.c.title)}</a></td><td>${x.c.imported ? 'Starter' : 'Deep'}</td><td>${x.n}</td><td><span class="bar"><i style="width:${x.r}%"></i></span> ${x.r}%</td><td>${x.p}%</td></tr>`).join('')}</tbody></table></div></section>
+  <section class="set"><h2>Lesson feedback on this device</h2>${fb.length ? `<ul class="fblist">${fb.map(f => { const c = course(f.course), l = c && c.lessons.find(x => x.id === f.lesson); return `<li><b>${esc(f.kind)}</b> · <a href="#/c/${esc(f.course)}/${esc(f.lesson)}">${esc((l && l.title) || f.lesson)}</a> · ${esc(f.section || '')} <span class="muted">${new Date(f.at).toLocaleDateString()}</span></li>`; }).join('')}</ul>` : '<p class="muted">No "confusing, wrong or dull" reports yet. Reports from other people will appear here once sync is set up.</p>'}</section>`);
+}

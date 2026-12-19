@@ -5,6 +5,10 @@ The build fails (exit code 1) if any lesson is missing a title, a unit, a visual
 without an answer, or if a lesson builds on one that does not come before it.
 """
 import urllib.parse, hashlib, json, os, re, sys, glob
+def vkind(l):
+    """One letter for the admin dashboard: p photo, m map or flags, d diagram, chart or timeline, c concept map only, n none."""
+    k = [v.get('kind') for v in l.get('visuals', [])]
+    return 'p' if 'photo' in k else 'm' if ('map' in k or 'flags' in k) else 'd' if any(x in k for x in ('econ', 'timeline', 'tree', 'math', 'chart', 'diagram', 'numline', 'fracbar', 'array', 'shape')) else 'c' if 'cmap' in k else 'n'
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, 'content')
@@ -205,7 +209,7 @@ for cdir in DIRS:
     json.dump(course, open(os.path.join(OUT, f'{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index.append({'id': cid, 'order': course.get('order', 99), 'title': course['title'], 'promise': course['promise'], 'accent': course['accent'], 'units': course['units'],
                   'group': course.get('group', 'Deep courses'), 'imported': course.get('imported', False), 'timeline': course.get('timeline', True), 'merged': course.get('merged'),
-                  'lessons': [{'id': l['id'], 'title': l['title'], 'unit': l['unit'], 'level': l['level']} for l in lessons],
+                  'lessons': [{'id': l['id'], 'title': l['title'], 'unit': l['unit'], 'level': l['level'], 'vk': vkind(l)} for l in lessons],
                   'cover': covers.get(cid) or next((v for l in lessons for v in l['visuals'] if v['kind'] == 'photo'), None)})
 index.sort(key=lambda c: c.get('order', 99))
 json.dump(index, open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

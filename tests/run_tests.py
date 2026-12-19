@@ -21,6 +21,8 @@ def serve():
     with socketserver.TCPServer(('127.0.0.1', PORT), h) as s: s.serve_forever()
 threading.Thread(target=serve, daemon=True).start()
 
+CLR = "localStorage.clear();localStorage.setItem('supernova-mode', JSON.stringify({who:'guest'}))"
+
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
@@ -29,7 +31,7 @@ async def main():
         pg.on('pageerror', lambda e: errs.append(str(e)))
         pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' else None)
         base = f'http://127.0.0.1:{PORT}/'
-        await pg.goto(base); await pg.evaluate('localStorage.clear()'); await pg.goto(base + '#/welcome'); await pg.wait_for_timeout(500)
+        await pg.goto(base); await pg.evaluate(CLR); await pg.goto(base + '#/welcome'); await pg.wait_for_timeout(500)
         index = json.loads(await pg.evaluate("fetch('data/index.json').then(r=>r.text())"))
 
         # 2. every lesson has at least one visual, and every lesson page renders without errors
@@ -56,7 +58,7 @@ async def main():
         check(all(os.path.exists(os.path.join(ROOT, v['src'])) for v in photos.values()), f'{len(photos)} lesson photos exist on disk')
 
         # 3. a fresh learner: pick a course, take the first lesson, miss one question, retry, pass
-        await pg.evaluate('localStorage.clear()'); await pg.goto(base); await pg.wait_for_timeout(400)
+        await pg.evaluate(CLR); await pg.goto(base); await pg.wait_for_timeout(400)
         check(await pg.evaluate("location.hash") == '#/welcome', 'a new visitor lands on the course picker')
         await pg.click('.lcard >> nth=0'); await pg.click('text=Start learning'); await pg.wait_for_timeout(300)
         check(await pg.evaluate("location.hash") == '#/setup', 'after picking courses, a new learner sets a daily goal')
@@ -270,6 +272,27 @@ async def main():
         check('history/agri' in st['lessons'] and 'history/writing' in st['lessons'] and st['q'].get('history/agri/0'), 'sync: signing in merges this device with the saved progress')
         check('history/writing' in body.get('lessons', {}) and 'tutorKey' not in json.dumps(body) and await pg.locator('#sync >> text=Signed in as').count() == 1, 'sync: merged progress is uploaded, without the tutor key')
         await pg.evaluate("localStorage.removeItem('supernova-sync')")
+
+        # 6b. guest or admin: the sign-in screen, a wrong passcode, admin unlocks, the new-visitor preview
+        await pg.evaluate("localStorage.removeItem('supernova-mode')"); await pg.goto(base + '#/c/history'); await pg.reload(); await pg.wait_for_timeout(400)
+        check(await pg.locator('text=Continue as guest').count() == 1, 'sign-in: a first visit asks guest or admin')
+        await pg.fill('#apc', 'not-the-passcode'); await pg.click('text=Sign in as admin'); await pg.wait_for_timeout(300)
+        check('not right' in await pg.inner_text('#aerr') and await pg.evaluate("localStorage.getItem('supernova-mode')") is None, 'sign-in: a wrong admin passcode is refused')
+        await pg.click('text=Continue as guest'); await pg.wait_for_timeout(600)
+        check(await pg.evaluate("JSON.parse(localStorage.getItem('supernova-mode')).who") == 'guest' and await pg.locator('.modebar').count() == 0, 'sign-in: guests get the normal site, with no admin bar')
+        last = index[[c['id'] for c in index].index('history')]['lessons'][-1]['id']
+        await pg.goto(base + f'#/c/history/{last}'); await pg.wait_for_timeout(400)
+        check(await pg.locator('text=opens after you pass').count() == 1, 'guests see locked lessons')
+        await pg.evaluate("localStorage.setItem('supernova-mode', JSON.stringify({who:'admin'}))"); await pg.goto(base + f'#/c/history/{last}'); await pg.reload(); await pg.wait_for_timeout(500)
+        check(await pg.locator('text=opens after you pass').count() == 0 and await pg.locator('.modebar >> text=Dashboard').count() == 1, 'admin: every lesson opens, with the admin bar')
+        await pg.goto(base + '#/admin'); await pg.wait_for_timeout(400)
+        check(await pg.locator('#adt tbody tr').count() > 50, 'admin: the dashboard lists every course')
+        before = await pg.evaluate("localStorage.getItem('supernova-v2')")
+        await pg.click('text=Preview as a new visitor'); await pg.wait_for_timeout(900)
+        check(await pg.locator('.modebar.preview').count() == 1 and 'welcome' in pg.url, 'admin: preview starts a fresh new-visitor profile')
+        await pg.click('text=Back to admin'); await pg.wait_for_timeout(900)
+        check(await pg.evaluate("localStorage.getItem('supernova-v2')") == before and 'admin' in pg.url, 'admin: leaving the preview keeps real progress untouched')
+        await pg.evaluate("localStorage.setItem('supernova-mode', JSON.stringify({who:'guest'}))")
 
         # 7. phone width: no sideways scrolling on the main screens
         await pg.set_viewport_size({'width': 390, 'height': 844}); over = []

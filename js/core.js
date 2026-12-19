@@ -1,7 +1,14 @@
 // Core logic: saved progress, the FSRS review scheduler, answer matching, and data loading.
 
 // ---------- saved progress (one object in localStorage) ----------
-const KEY = 'supernova-v2';
+// Who is using this copy: 'guest' (the normal site), 'admin' (everything unlocked, admin tools) or
+// 'preview' (an admin trying the site as a brand-new visitor, in a separate throwaway profile).
+const MKEY = 'supernova-mode';
+export function mode() { try { return JSON.parse(localStorage.getItem(MKEY) || 'null') || {}; } catch (e) { return {}; } }
+export function setMode(m) { try { if (m) localStorage.setItem(MKEY, JSON.stringify(m)); else localStorage.removeItem(MKEY); } catch (e) {} }
+export const isAdmin = () => mode().who === 'admin';
+export const isPreview = () => mode().who === 'preview';
+const KEY = isPreview() ? 'supernova-preview' : 'supernova-v2';
 const blank = () => ({ v: 2, enrolled: [], paused: [], active: null, lessons: {}, q: {}, drills: {}, log: {}, units: {}, feedback: [], pilot: null, settings: { theme: 'auto', rate: 1, voice: '' },
   goal: { min: 30, days: [0, 1, 2, 3, 4, 5, 6], at: '19:00' }, setup: false, time: {}, journal: {}, levels: {}, day: null,
   prof: { course: {}, type: {}, hour: {}, unit: {}, r30: { n: 0, ok: 0 }, ms: { n: 0, sum: 0 }, miss: {} } });
@@ -12,7 +19,7 @@ function load() {
 }
 export function save(touch = true) { try { if (touch) S.mod = Date.now(); const j = JSON.stringify(S); localStorage.setItem(KEY, j); autoBackup(j); } catch (e) {} try { dispatchEvent(new Event('sn-saved')); } catch (e) {} }
 // Automatic backups: one snapshot per day, the last 7 days kept, so a bad day can always be undone.
-const BKEY = 'supernova-backups';
+const BKEY = isPreview() ? 'supernova-preview-backups' : 'supernova-backups';
 function autoBackup(j) {
   try { const b = JSON.parse(localStorage.getItem(BKEY) || '{}'), d = new Date().toLocaleDateString('en-CA');
     if (b[d] && Date.now() - (b[d].t || 0) < 10 * 60e3) return;             // at most every 10 minutes
@@ -104,11 +111,13 @@ export const levelDone = (course, level) => { const ls = levelLessons(course, le
 export const placed = (course, level) => !!S.levels[`${course.id}/${level}`];
 // A level is open when every lesson in the level below is passed, or you tested out of the level below.
 export function levelOpen(course, level) {
+  if (isAdmin()) return true;                                                  // admins can open everything
   const i = LEVELS.indexOf(level); if (i <= 0) return true;
   const below = LEVELS[i - 1];
   return placed(course, level) || ((levelDone(course, below) || !levelLessons(course, below).length) && levelOpen(course, below));
 }
 export function isOpen(course, idx) {
+  if (isAdmin()) return true;
   const l = course.lessons[idx]; if (!levelOpen(course, lv(l))) return false;
   if (idx === 0) return true;
   const prev = course.lessons[idx - 1];
