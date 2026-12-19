@@ -29,10 +29,11 @@ function nav(active) {
   const a = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}">${l}</a>`;
   const ic = { today: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>', path: '<path d="M5 19c3 0 3-6 7-6s4-6 7-6"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/>', library: '<path d="M5 4h4v16H5zM10 4h4v16h-4zM15.5 5l3.6-1 3 15-3.6 1z"/>', courses: '<path d="M4 6h16M4 12h16M4 18h10"/>', progress: '<path d="M5 20V12M10 20V6M15 20v-9M20 20V4"/>' };
   const t = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}"${active === k ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg><span>${l}</span></a>`;
-  return `<header class="top"><div class="wrap"><a class="brand" href="#/">Supernova</a><nav>${a('#/', 'Home', 'today')}${a('#/path', 'Path', 'path')}${a('#/library', 'Library', 'library')}${a('#/courses', 'My courses', 'courses')}${a('#/progress', 'Progress', 'progress')}${a('#/settings', 'Settings', 'settings')}</nav><a class="gear${active === 'settings' ? ' on' : ''}" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></div></header>
+  return `<header class="top"><div class="wrap"><a class="brand" href="#/"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3-2.3 8.2-2.3-8.2-8.2-2.3 8.2-2.3z"/></svg>Supernova</a><nav>${a('#/', 'Home', 'today')}${a('#/path', 'Path', 'path')}${a('#/library', 'Library', 'library')}${a('#/courses', 'My courses', 'courses')}${a('#/progress', 'Progress', 'progress')}${a('#/settings', 'Settings', 'settings')}</nav><a class="gear${active === 'settings' ? ' on' : ''}" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></div></header>
   <nav class="tabbar" aria-label="Main">${t('#/', 'Home', 'today')}${t('#/path', 'Path', 'path')}${t('#/library', 'Library', 'library')}${t('#/courses', 'Courses', 'courses')}${t('#/progress', 'Progress', 'progress')}</nav>`;
 }
 function page(active, inner, cls = '') {
+  document.body.classList.toggle('signpage', cls === 'signwrap');
   app.innerHTML = `<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>` + nav(active) + modeBar() + `<main id="main" tabindex="-1" class="wrap ${cls}">${inner}</main><footer class="wrap foot"><a href="https://noahreal.github.io/SuperNova/legacy/">Old version of Supernova</a> · <a href="https://github.com/NoahReal/SuperNova">Source on GitHub</a> · <a href="#/credits">Photo credits</a> · <a href="#/premium">Premium</a> · <a href="#/cards">Your flashcards</a> · <a href="#/weak">Weak spots</a></footer>`;
   window.scrollTo(0, 0);
 }
@@ -283,8 +284,10 @@ async function todayView() {
   const first = course(newPlan[0] || S.enrolled[0]);
   const hr = new Date().getHours(), greet = hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening';
   const done = D && D.step === 'done';
-  page('today', `<p class="eyebrow">${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</p><h1>${greet}.</h1>
-  <p class="muted">${streak()} day streak${S.freezes ? ` · <span title="Each freeze covers one missed study day. You earn one for every 7 days of streak, up to 2.">${S.freezes} streak freeze${S.freezes > 1 ? 's' : ''}</span>` : ''} · ${m} of ${g} minutes today</p><div class="bar"><div style="width:${pct}%"></div></div>
+  const litN = S.enrolled.map(course).filter(Boolean).reduce((t, c) => t + c.lessons.filter(l => passed(c.id, l.id)).length, 0);
+  page('today', `<section class="skyband"><div class="skyhead"><p class="skydate">${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</p><h1>${greet}.</h1>
+  <p class="skystats"><span><b>${litN}</b> stars lit</span><span><b>${streak()}</b> day streak${S.freezes ? ` <small title="Each freeze covers one missed study day. You earn one for every 7 days of streak, up to 2.">+${S.freezes} freeze${S.freezes > 1 ? 's' : ''}</small>` : ''}</span><span><b>${m}</b> of ${g} min today</span></p><div class="skygoal" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Today's goal"><div style="width:${pct}%"></div></div></div>
+  ${skySVG(S.enrolled, { seed: 'home', cls: 'wide' })}${skySVG(S.enrolled, { seed: 'home', cols: 2, W: 600, H: 300, cls: 'narrow' })}</section>
   ${levelHTML()}
   <section class="session ${done ? 'done' : ''}" style="--accent:${first.accent}">
     <p class="eyebrow" style="margin-top:0">Today's session</p>
@@ -524,12 +527,14 @@ async function lessonView(cid, lid) {
     ? `<dl class="flist">${s.p.map(p => { const m = p.match(FACT); return m ? `<div class="fact">${flagOf[m[1]] ? `<img data-flag="${esc(flagOf[m[1]])}" alt="Flag of ${esc(m[1])}" width="60" height="45">` : ''}<dt>${esc(m[1])}</dt><dd>${esc(m[2])}</dd></div>` : `<div class="fact"><dd>${esc(p)}</dd></div>`; }).join('')}</dl>`
     : s.p.map(p => p.startsWith('```') ? `<pre class="code"><code>${esc(p.replace(/^```[a-z]*\n?/, '').replace(/\n?```$/, ''))}</code></pre>` : `<p>${esc(p).replace(/`([^`]+)`/g, '<code>$1</code>')}</p>`).join('');
   const flagsInFacts = l.sections.some(s => s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; }));
-  const sec = (s, i) => `<section class="lsec" id="sec-${i}"><h2>${esc(s.h)}</h2>${body(s)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
+  const kindOf = h => ({ 'Why it matters': 'why', 'The basic idea': 'basic', 'How it works': 'how', 'A closer look': 'closer', 'Watch out for': 'watch' })[h] || 'other';
+  const sec = (s, i) => `<section class="lsec k-${kindOf(s.h)}" id="sec-${i}"><h2>${esc(s.h)}</h2>${body(s)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
   const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
-  page('courses', `<article class="lesson" style="--accent:${c.accent}"><p class="eyebrow"><a href="#/c/${cid}">${esc(c.title)}</a> · ${esc(unit.title)} · Lesson ${idx + 1} of ${c.lessons.length}</p>
+  page('courses', `<article class="lesson" style="--accent:${c.accent}"><nav class="lcrumb" aria-label="Where you are"><a href="#/c/${cid}">${esc(c.title)}</a><span>${esc(unit.title)}</span></nav>
+  <div class="lstrip" aria-label="Lesson ${idx + 1} of ${c.lessons.length}">${c.lessons.filter(x => x.unit === l.unit).map(x => `<a href="#/c/${cid}/${x.id}" class="${x.id === lid ? 'here' : passed(cid, x.id) ? 'on' : ''}" title="${esc(x.title)}"></a>`).join('')}<span class="lcount">Lesson ${idx + 1} of ${c.lessons.length}</span></div>
   <h1>${esc(l.title)}</h1>${course(cid) && course(cid).merged ? `<p class="note">This is an old course. Its lessons now live in <a href="#/c/${finalId(cid)}">${esc((course(finalId(cid)) || {}).title || 'a newer course')}</a>, with photos, maps and better questions.</p>` : ''}${audioBar()}${l.when.label ? `<p class="muted when"><span class="when-date">${esc(l.when.label)}</span><a class="when-link" href="#/timeline/${cid}">See it on the timeline <span aria-hidden="true">→</span></a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
   ${sections.join('')}
   ${vis('links').length ? links(c, l) : ''}
@@ -1011,14 +1016,16 @@ function modeBar() {
   return '';
 }
 function signinView() {
-  const m = mode();
-  page('', `<section class="signin"><p class="eyebrow">Welcome to Supernova</p><h1>How would you like to start?</h1>
+  const m = mode(), show = ['history', 'world-geography', 'economics', 'astronomy'].filter(course);
+  page('', `<section class="signin">
+  <div class="sihero">${skySVG(show, { seed: 'signin', label: false, H: 260, lit: (c, l, i) => seeded(c.id + l.id)() < 0.45 })}
+    <div class="sitext"><h1 class="siname">Supernova</h1><p>Learn how the world works, one idea at a time: history, places, science, money and more, ${INDEX.filter(c => !c.merged).reduce((t, c) => t + c.lessons.length, 0).toLocaleString()} lessons in all.</p></div></div>
   <div class="who">
-    <div class="whocard"><h2>Continue as a guest</h2><p class="muted">Start learning straight away. No account needed: your progress is saved in this browser.</p><button class="btn" onclick="SN.asGuest()">Continue as guest</button></div>
-    <form class="whocard" onsubmit="SN.asAdmin(event)"><h2>Admin</h2><p class="muted">For the registered admin only: every lesson and level unlocked, Premium open, a dashboard of content and visuals, and a preview of the new-visitor experience.</p>
+    <div class="whocard"><h2>Continue as a guest</h2><p class="muted">Start learning straight away, no account needed. Your progress is saved in this browser.</p><button class="btn big" onclick="SN.asGuest()">Continue as guest</button></div>
+    <form class="whocard admin" onsubmit="SN.asAdmin(event)"><h2>Admin sign-in</h2><p class="muted">For the registered admin only. Unlocks every lesson, level and Premium course, and the admin dashboard.</p>
       <label for="aem">Admin email</label><input id="aem" type="email" autocomplete="username" required>
       <label for="apc">Passcode</label><input id="apc" type="password" autocomplete="current-password" required><button class="btn ghost" type="submit">Sign in as admin</button><p id="aerr" class="err" role="alert"></p></form>
-  </div>${m.who ? `<p class="muted">You are currently signed in as ${m.who === 'admin' ? 'admin' : m.who === 'preview' ? 'admin (previewing)' : 'a guest'}. <a href="#/">Back to Supernova</a></p>` : ''}</section>`, 'narrow');
+  </div>${m.who ? `<p class="muted sinote">You are signed in as ${m.who === 'admin' ? 'admin' : m.who === 'preview' ? 'admin (previewing)' : 'a guest'}. <a href="#/">Back to Supernova</a></p>` : ''}</section>`, 'signwrap');
 }
 let tries = 0, waitUntil = 0;
 SN.asGuest = () => { setMode({ who: 'guest' }); location.hash = '#/'; location.reload(); };
@@ -1041,18 +1048,61 @@ SN.previewEnd = () => { setMode({ who: 'admin' }); location.hash = '#/admin'; lo
 SN.premLock = on => { setMode({ ...mode(), premLock: !!on }); adminView(); };
 
 function adminView() {
-  const vis = INDEX.filter(c => !c.merged), all = vis.flatMap(c => c.lessons), deep = vis.filter(c => !c.imported);
-  const share = (ls, k) => ls.length ? Math.round(100 * ls.filter(l => k.includes(l.vk)).length / ls.length) : 0;
-  const real = ls => share(ls, ['p', 'm', 'd']);
-  const rows = vis.map(c => ({ c, n: c.lessons.length, r: real(c.lessons), p: share(c.lessons, ['p']) })).sort((a, b) => a.r - b.r || b.n - a.n);
-  const fb = (S.feedback || []).slice(-30).reverse();
+  const vis = INDEX.filter(c => !c.merged), all = vis.flatMap(c => c.lessons), deep = vis.filter(c => !c.imported), starter = vis.filter(c => c.imported);
+  const share = (ls, k) => ls.length ? Math.round(100 * ls.filter(l => k.includes(l.vk)).length / ls.length) : 0, real = ls => share(ls, ['p', 'm', 'd']);
+  const groups = [...new Set(vis.map(c => c.group))].map(g => { const ls = vis.filter(c => c.group === g).flatMap(c => c.lessons); return { g, n: ls.length, r: real(ls) }; }).sort((a, b) => a.r - b.r);
+  const fb = (S.feedback || []).slice(-30).reverse(), ml = mode();
   const pages = [['#/', 'Home'], ['#/welcome', 'Welcome'], ['#/setup', 'Setup'], ['#/path', 'Path'], ['#/library', 'Library'], ['#/courses', 'My courses'], ['#/progress', 'Progress'], ['#/settings', 'Settings'], ['#/quick', 'Daily quiz'], ['#/mistakes', 'Mistakes review'], ['#/weak', 'Weak spots'], ['#/cards', 'Flashcards'], ['#/premium', 'Premium'], ['#/credits', 'Photo credits'], ['#/signin', 'Sign-in screen']];
-  page('', `<p class="eyebrow">Admin</p><h1>Dashboard</h1><p class="lead">Everything is unlocked while you are signed in as admin. Use <b>Preview as a new visitor</b> in the bar above to see the site exactly as someone arriving for the first time.</p>
-  <dl class="qfacts adminstats"><div><dt>${vis.length}</dt><dd>courses</dd></div><div><dt>${deep.length}</dt><dd>hand-written</dd></div><div><dt>${all.length.toLocaleString()}</dt><dd>lessons</dd></div><div><dt>${real(all)}%</dt><dd>lessons with a real visual</dd></div><div><dt>${all.filter(l => l.vk === 'c' || l.vk === 'n').length}</dt><dd>concept map only</dd></div></dl>
-  <section class="set"><h2>See any page</h2><div class="chips">${pages.map(([h, t]) => `<a class="chip" href="${h}">${t}</a>`).join('')}</div></section>
-  <section class="set"><h2>Premium</h2><label class="row"><input type="checkbox" ${mode().premLock ? 'checked' : ''} onchange="SN.premLock(this.checked)"> Show Premium courses as locked, the way visitors will see them once Premium launches</label></section>
-  <section class="set"><h2>Courses by visuals</h2><p class="muted">Share of each course's lessons with a real photo, map or diagram rather than only the concept map. Weakest first.</p>
-  <input id="adq" class="search" placeholder="Filter courses" oninput="document.querySelectorAll('#adt tbody tr').forEach(r=>r.hidden=!r.dataset.t.includes(this.value.toLowerCase()))">
-  <div class="scrollx"><table class="admint" id="adt"><thead><tr><th>Course</th><th>Kind</th><th>Lessons</th><th>Real visuals</th><th>Photos</th></tr></thead><tbody>${rows.map(x => `<tr data-t="${esc(x.c.title.toLowerCase())}"><td><a href="#/c/${x.c.id}">${esc(x.c.title)}</a></td><td>${x.c.imported ? 'Starter' : 'Deep'}</td><td>${x.n}</td><td><span class="bar"><i style="width:${x.r}%"></i></span> ${x.r}%</td><td>${x.p}%</td></tr>`).join('')}</tbody></table></div></section>
-  <section class="set"><h2>Lesson feedback on this device</h2>${fb.length ? `<ul class="fblist">${fb.map(f => { const c = course(f.course), l = c && c.lessons.find(x => x.id === f.lesson); return `<li><b>${esc(f.kind)}</b> · <a href="#/c/${esc(f.course)}/${esc(f.lesson)}">${esc((l && l.title) || f.lesson)}</a> · ${esc(f.section || '')} <span class="muted">${new Date(f.at).toLocaleDateString()}</span></li>`; }).join('')}</ul>` : '<p class="muted">No "confusing, wrong or dull" reports yet. Reports from other people will appear here once sync is set up.</p>'}</section>`);
+  ADM.rows = vis.map(c => ({ id: c.id, t: c.title, k: c.imported ? 'Starter' : 'Deep', g: c.group, n: c.lessons.length, r: real(c.lessons), p: share(c.lessons, ['p']), cm: c.lessons.filter(l => l.vk === 'c' || l.vk === 'n').length }));
+  page('', `<section class="adhead"><div><h1>Admin</h1><p>Every lesson, level and Premium course is open. Your real progress is kept; previews use a separate profile.</p></div>
+  <div class="adacts"><button class="btn" onclick="SN.previewStart()">Preview as a new visitor</button><a class="btn ghost" href="#/signin">Sign-in screen</a></div>
+  <dl class="adkpi"><div><dt>${vis.length}</dt><dd>courses live</dd></div><div><dt>${deep.length}</dt><dd>hand-written</dd></div><div><dt>${starter.length}</dt><dd>still converted</dd></div><div><dt>${all.length.toLocaleString()}</dt><dd>lessons</dd></div><div><dt>${real(all)}%</dt><dd>with a real visual</dd></div></dl></section>
+  <div class="adgrid">
+  <section class="adpanel"><h2>Visual coverage by shelf</h2><p class="muted">Lessons with a real photo, map or diagram, not only a concept map.</p>
+    <div class="hbars">${groups.map(x => `<div class="hb"><span class="hbl">${esc(x.g)}</span><span class="hbt"><i style="width:${x.r}%"></i></span><span class="hbv">${x.r}%</span></div>`).join('')}</div></section>
+  <section class="adpanel"><h2>Find any lesson</h2><input class="search" id="adls" placeholder="Type a lesson or course name" oninput="SN.adFind(this.value)"><ol class="adfound" id="adfound"></ol>
+    <h2>Open any page</h2><div class="chips">${pages.map(([h, t]) => `<a class="chip" href="${h}">${t}</a>`).join('')}</div>
+    <h2>Premium</h2><label class="adtoggle"><input type="checkbox" ${ml.premLock ? 'checked' : ''} onchange="SN.premLock(this.checked)"> Show Premium courses locked, as visitors will see them once Premium launches</label></section>
+  </div>
+  <section class="adpanel wide"><div class="adtabhead"><h2>Courses</h2><div class="adfilters">${['All', 'Deep', 'Starter'].map(k => `<button class="chip${(ADM.kind || 'All') === k ? ' on' : ''}" onclick="SN.adKind('${k}')">${k}</button>`).join('')}<input class="search" id="adq" placeholder="Filter by name" oninput="SN.adTable()"></div></div>
+    <div class="scrollx"><table class="admint" id="adt"><thead><tr>${[['t', 'Course'], ['k', 'Kind'], ['n', 'Lessons'], ['r', 'Real visuals'], ['p', 'Photos'], ['cm', 'Concept map only']].map(([k, t]) => `<th><button onclick="SN.adSort('${k}')">${t}${ADM.sort === k ? (ADM.dir > 0 ? ' ▲' : ' ▼') : ''}</button></th>`).join('')}</tr></thead><tbody></tbody></table></div></section>
+  <section class="adpanel wide"><h2>Lesson feedback on this device</h2>${fb.length ? `<ul class="fblist">${fb.map(f => { const c = course(f.course), l = c && c.lessons.find(x => x.id === f.lesson); return `<li><b class="fk fk-${esc(f.kind)}">${esc(f.kind)}</b><a href="#/c/${esc(f.course)}/${esc(f.lesson)}">${esc((l && l.title) || f.lesson)}</a><span class="muted">${esc(f.section || '')} · ${new Date(f.at).toLocaleDateString()}</span></li>`; }).join('')}</ul>` : '<p class="muted">No reports yet. When someone marks part of a lesson confusing, wrong or dull on this device, it appears here. Reports from everyone will arrive once sync is set up.</p>'}</section>`, 'adminpage');
+  SN.adTable();
+}
+const ADM = { sort: 'r', dir: 1, kind: 'All', rows: [] };
+SN.adSort = k => { ADM.dir = ADM.sort === k ? -ADM.dir : 1; ADM.sort = k; adminView(); };
+SN.adKind = k => { ADM.kind = k; adminView(); };
+SN.adTable = () => {
+  const q = ((document.getElementById('adq') || {}).value || '').toLowerCase(), k = ADM.sort, d = ADM.dir;
+  const rows = ADM.rows.filter(x => (ADM.kind === 'All' || x.k === ADM.kind) && x.t.toLowerCase().includes(q)).sort((a, b) => (typeof a[k] === 'string' ? a[k].localeCompare(b[k]) : a[k] - b[k]) * d);
+  const tb = document.querySelector('#adt tbody'); if (!tb) return;
+  tb.innerHTML = rows.map(x => `<tr><td><a href="#/c/${x.id}">${esc(x.t)}</a><small>${esc(x.g)}</small></td><td><span class="kind k${x.k}">${x.k}</span></td><td>${x.n}</td><td><span class="bar"><i style="width:${x.r}%"></i></span>${x.r}%</td><td>${x.p}%</td><td>${x.cm}</td></tr>`).join('') || '<tr><td colspan="6" class="muted">No courses match.</td></tr>';
+};
+SN.adFind = q => {
+  q = q.trim().toLowerCase(); const out = document.getElementById('adfound'); if (!out) return;
+  if (q.length < 2) { out.innerHTML = ''; return; }
+  const hits = []; for (const c of INDEX) { if (c.merged) continue; if (c.title.toLowerCase().includes(q)) hits.push(`<li><a href="#/c/${c.id}">${esc(c.title)}</a><small>course</small></li>`); for (const l of c.lessons) if (l.title.toLowerCase().includes(q)) hits.push(`<li><a href="#/c/${c.id}/${l.id}">${esc(l.title)}</a><small>${esc(c.title)}</small></li>`); if (hits.length > 12) break; }
+  out.innerHTML = hits.slice(0, 12).join('') || '<li class="muted">Nothing found.</li>';
+};
+
+// ---------- the sky: each course is a cluster of stars, one per lesson; passed lessons light up ----------
+function seeded(str) { let h = 2166136261; for (const ch of String(str)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return ((h >>> 0) % 10000) / 10000; }; }
+function skySVG(ids, { W = 1000, H = 300, label = true, seed = 'sky', lit = null, cols = 0, cls = '' } = {}) {
+  const r = seeded(seed), cs = ids.map(course).filter(Boolean), k = Math.max(1, Math.min(cols || cs.length, cs.length)), rows = Math.ceil(Math.max(1, cs.length) / k), CH = H; H = CH * rows;
+  let bg = ''; for (let i = 0; i < 140; i++) bg += `<circle cx="${(r() * W).toFixed(1)}" cy="${(r() * H).toFixed(1)}" r="${(r() * 0.9 + 0.3).toFixed(2)}" class="bgs" opacity="${(r() * 0.5 + 0.15).toFixed(2)}"/>`;
+  const groups = cs.map((c, ci) => {
+    const n = c.lessons.length, row = Math.floor(ci / k), cx = (ci % k + 0.5) * W / k, cy = row * CH + CH / 2 - (label ? 16 : 0), R = Math.min(CH / 2 - (label ? 42 : 18), W / k / 2 - 24), rr = seeded(c.id), rot = rr() * 6.28;
+    const pts = c.lessons.map((l, i) => { const a = i * 2.39996 + rot, d = R * Math.sqrt((i + 0.6) / n) * (0.86 + rr() * 0.28); return { l, x: cx + d * Math.cos(a), y: cy + d * Math.sin(a) * 0.82, on: lit ? lit(c, l, i) : passed(c.id, l.id) }; });
+    const next = lit ? null : (courseStats(c).next || {}).id;
+    // constellation lines: a minimum spanning tree over the lit stars, so lines join near neighbours and never tangle
+    const on = pts.filter(p => p.on), path = [];
+    if (on.length > 1) { const inT = [on[0]], out = on.slice(1), best = out.map(p => ({ d: Math.hypot(p.x - on[0].x, p.y - on[0].y), from: on[0] }));
+      while (out.length) { let bi = 0; best.forEach((b, i) => { if (b.d < best[bi].d) bi = i; }); const p = out.splice(bi, 1)[0], b = best.splice(bi, 1)[0];
+        if (b.d < R * 0.55) path.push(`M${b.from.x.toFixed(1)} ${b.from.y.toFixed(1)}L${p.x.toFixed(1)} ${p.y.toFixed(1)}`); inT.push(p);
+        out.forEach((q, i) => { const d = Math.hypot(q.x - p.x, q.y - p.y); if (d < best[i].d) best[i] = { d, from: p }; }); } }
+    const stars = pts.map(p => p.l.id === next ? `<g class="nx"><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="9" class="halo"/><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.2" class="gold"/></g>` : `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.on ? 2.8 : 1.5}" class="${p.on ? 'lit' : 'dim'}"><title>${esc(p.l.title)}</title></circle>`).join('');
+    const done = pts.filter(p => p.on).length;
+    return `<a href="#/c/${c.id}" aria-label="${esc(c.title)}: ${done} of ${n} lessons"><path d="${path.join('')}" class="cl"/>${stars}${label ? `<text x="${cx.toFixed(1)}" y="${(row + 1) * CH - 24}" text-anchor="middle" class="sl">${esc(c.title.length > 34 ? c.title.slice(0, 32) + '…' : c.title)}</text><text x="${cx.toFixed(1)}" y="${(row + 1) * CH - 6}" text-anchor="middle" class="sn">${done} of ${n} stars lit</text>` : ''}</a>`;
+  }).join('');
+  return `<svg class="skysvg ${cls}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Your courses as star clusters: each star is a lesson, lit once you pass it">${bg}${groups}</svg>`;
 }

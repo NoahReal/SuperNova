@@ -237,7 +237,7 @@ header.top nav{display:flex;gap:4px;flex-wrap:wrap}
 
 /* motion */
 @media (prefers-reduced-motion:no-preference){
-  main.wrap>*{animation:rise .45s cubic-bezier(.2,.7,.2,1) both}
+  main.wrap>*{animation:none}
   main.wrap>*:nth-child(2){animation-delay:.05s}main.wrap>*:nth-child(3){animation-delay:.1s}main.wrap>*:nth-child(4){animation-delay:.15s}main.wrap>*:nth-child(5){animation-delay:.2s}main.wrap>*:nth-child(n+6){animation-delay:.25s}
   @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
   .lcard,.mcard,.fcard,.prow,.step{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
@@ -544,3 +544,98 @@ table.admint .bar{display:inline-block;width:70px;height:6px;border-radius:3px;b
 .fblist{padding-left:18px}.fblist li{margin:4px 0}
 .whocard input{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
 @media (max-width:640px){dl.qfacts.adminstats{flex-wrap:wrap}dl.qfacts.adminstats>div{flex:1 0 33%;border-bottom:1px solid var(--line)}}
+
+/* ===================== Star atlas: the Supernova look (Dec 2026) ===================== */
+@font-face{font-family:"Bricolage Grotesque";src:url(../fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(../fonts/sourceserif.woff2) format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(../fonts/sourceserif-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+:root{--bg:#f3f5f8;--card:#fff;--soft:#e9edf3;--line:#d9dfe8;--ink:#18202e;--mute:#5a6475;--accent:#2d4e8a;--good:#2c7a55;--bad:#b3452f;
+ --night:#141c30;--night2:#1e2a45;--nova:#e9a23b;--starlit:#fff6e2;
+ --serif:"Source Serif 4","Iowan Old Style",Georgia,serif;--sans:"Bricolage Grotesque",-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--display:"Bricolage Grotesque",-apple-system,"Segoe UI",sans-serif}
+[data-theme=dark]{--bg:#0e1424;--card:#161f35;--soft:#1c2740;--line:#2a3654;--ink:#e8ecf4;--mute:#9aa6bd;--accent:#8db0f0;--good:#7cc79e;--bad:#ec8c78}
+body{font:16.5px/1.6 var(--sans);font-optical-sizing:auto}
+h1,h2,h3,.brand{font-family:var(--display);font-weight:650;letter-spacing:-.025em}
+h1{font-size:40px;line-height:1.1}h2{font-size:24px}h3{font-size:19px}
+.eyebrow{text-transform:none;letter-spacing:0;font-size:14px;font-weight:600;color:var(--mute)}
+.lead{font-size:19px;line-height:1.55}
+/* header: midnight bar with a nova mark */
+header.top{background:var(--night);border-bottom:0}
+header.top .brand{color:#fff;display:inline-flex;align-items:center;gap:8px;font-size:21px}
+header.top .brand .mark{width:20px;height:20px;fill:var(--nova)}
+header nav a{color:#aeb9ce;font-weight:500}header nav a:hover{color:#fff}header nav a.on{color:#fff;border-color:var(--nova)}
+header.top .gear{color:#aeb9ce}header.top .gear.on{color:#fff}
+.btn{border-radius:10px;font-weight:600;letter-spacing:-.005em}
+.tabbar a.on{color:var(--accent)}
+/* the sky: home hero */
+.skyband{margin:0 calc(50% - 50vw) 28px;background:radial-gradient(120% 90% at 75% 0%,#2a3c66 0%,var(--night2) 38%,var(--night) 75%);color:#fff;padding:30px 0 6px}
+main.wrap>.skyband:first-child{margin-top:0}
+.skyhead{max-width:820px;margin:0 auto;padding:0 20px}
+.skyhead h1{color:#fff;font-size:46px;margin:2px 0 10px}
+.skydate{color:#9fb0cf;margin:0;font-size:15px}
+.skystats{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 12px;color:#c4cee0;font-size:15px}.skystats b{color:#fff;font-size:20px;font-family:var(--display);margin-right:4px}.skystats small{color:var(--nova)}
+.skygoal{height:4px;border-radius:2px;background:rgba(255,255,255,.14);max-width:360px;overflow:hidden}.skygoal div{height:100%;background:var(--nova)}
+.skysvg{display:block;width:100%;max-width:1100px;margin:4px auto 0;height:auto}
+.skysvg .bgs{fill:#fff}.skysvg .dim{fill:#6c7ea4}.skysvg .lit{fill:var(--starlit);filter:drop-shadow(0 0 3px rgba(255,226,160,.85))}
+.skysvg .gold{fill:var(--nova)}.skysvg .halo{fill:none;stroke:var(--nova);stroke-width:1.4;opacity:.55}
+.skysvg .cl{fill:none;stroke:rgba(255,236,200,.38);stroke-width:.9}
+.skysvg .sl{fill:#dce4f2;font:600 15px var(--display)}.skysvg .sn{fill:#8c9bb8;font:13px var(--sans)}
+.skysvg a:focus-visible{outline:2px solid var(--nova)}
+@media (prefers-reduced-motion:no-preference){.skysvg .halo{animation:halo 2.6s ease-in-out infinite;transform-origin:center;transform-box:fill-box}@keyframes halo{0%,100%{opacity:.25}50%{opacity:.8}}}
+@media (max-width:700px){.skyhead h1{font-size:36px}.skysvg .sl{font-size:22px}.skysvg .sn{font-size:18px}}
+/* lessons: where you are, and sections with a role */
+.lcrumb{display:flex;flex-wrap:wrap;gap:4px 8px;font-size:14px;margin:26px 0 6px;color:var(--mute)}.lcrumb a{color:var(--accent);font-weight:600;text-decoration:none}.lcrumb span::before{content:"›";margin-right:8px;color:var(--line)}
+.lstrip{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 6px}
+.lstrip a{width:10px;height:10px;border-radius:50%;background:var(--line);display:block}
+.lstrip a.on{background:var(--accent)}.lstrip a.here{background:var(--nova);box-shadow:0 0 0 4px color-mix(in srgb,var(--nova) 28%,transparent)}
+.lstrip .lcount{font-size:13px;color:var(--mute);margin-left:8px}
+.lesson h1{font-size:42px;margin-top:10px}
+.lesson .lsec h2{font-size:22px;margin-top:34px}
+.lesson .lsec.k-why>p:first-of-type{font-size:21px;line-height:1.6}
+.lesson .lsec.k-closer{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 24px 14px;margin:30px 0}
+.lesson .lsec.k-closer h2::before{content:"";display:inline-block;width:9px;height:9px;background:var(--accent);transform:rotate(45deg);margin:0 12px 2px 0}
+.lesson .lsec.k-watch{border-left:3px solid var(--nova);background:color-mix(in srgb,var(--nova) 9%,transparent);border-radius:0 14px 14px 0;padding:4px 22px 12px;margin:30px 0}
+.lesson .lsec.k-watch h2{color:color-mix(in srgb,var(--nova) 55%,var(--ink))}
+/* sign-in: the night sky */
+body.signpage{background:var(--night);color:#e8ecf4}
+body.signpage .foot,body.signpage .foot a{color:#8c9bb8}
+main.signwrap{max-width:980px}
+.signin{margin:0 auto 40px}
+.sihero{position:relative;margin:0 calc(50% - 50vw);padding:10px 0 0;background:radial-gradient(90% 100% at 50% 0%,#2a3c66 0%,var(--night) 70%)}
+.sihero .skysvg{opacity:.95}
+.sitext{max-width:820px;margin:-40px auto 0;padding:0 20px 34px;text-align:center}
+.siname{font-size:clamp(58px,11vw,128px);font-weight:750;letter-spacing:-.05em;line-height:.9;color:#fff;margin:0 0 14px}
+.sitext p{color:#c4cee0;font-size:19px;max-width:34em;margin:0 auto}
+.signin .who{margin-top:8px}
+.signin .whocard{background:#1a2440;border-color:#2c3a5c;color:#e8ecf4}.signin .whocard h2{color:#fff}.signin .whocard .muted,.signin .whocard label{color:#9fb0cf}
+.signin .whocard input{background:#121a2e;border-color:#33436a;color:#fff}
+.signin .whocard .btn.ghost{color:#fff;border-color:#5c74a8}.signin .whocard.admin{border-style:dashed}
+.signin .sinote{text-align:center;color:#9fb0cf}.signin .sinote a{color:var(--nova)}
+/* admin */
+main.wrap.adminpage{max-width:1120px}
+.adhead{margin:24px 0 20px;background:radial-gradient(120% 120% at 85% 0%,#2a3c66 0%,var(--night) 65%);color:#fff;border-radius:20px;padding:26px 28px;display:grid;grid-template-columns:1fr auto;gap:12px 24px;align-items:start}
+.adhead h1{color:#fff;margin:0 0 6px}.adhead p{color:#c4cee0;margin:0;max-width:40em}
+.adacts{display:flex;gap:10px;flex-wrap:wrap}.adhead .btn{background:var(--nova);color:#1a1405}.adhead .btn.ghost{background:transparent;color:#fff;border:1px solid #5c74a8}
+.adkpi{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr);margin:10px 0 0;border-top:1px solid rgba(255,255,255,.14);padding-top:14px}
+.adkpi div{padding-right:10px}.adkpi dt{font:650 34px/1.1 var(--display);letter-spacing:-.03em}.adkpi dd{margin:2px 0 0;color:#9fb0cf;font-size:14px}
+.adgrid{display:grid;grid-template-columns:1.15fr 1fr;gap:18px}
+.adpanel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:18px}
+.adpanel h2{font-size:19px;margin:6px 0 8px}.adpanel h2+.muted{margin-top:-4px}
+.hbars{display:flex;flex-direction:column;gap:9px;margin-top:10px}
+.hb{display:grid;grid-template-columns:minmax(120px,190px) 1fr 44px;gap:10px;align-items:center;font-size:14px}
+.hbt{height:8px;border-radius:4px;background:var(--soft);overflow:hidden}.hbt i{display:block;height:100%;background:var(--accent);border-radius:4px}.hbv{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+.adfound{list-style:none;padding:0;margin:8px 0 4px}.adfound li{padding:6px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}.adfound small{color:var(--mute)}
+.adtoggle{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.adtabhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.adfilters{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.adfilters .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.adfilters .search{width:200px;margin:0}
+table.admint th button{background:none;border:0;padding:0;font:600 13px var(--sans);color:var(--mute);cursor:pointer}
+table.admint td small{display:block;color:var(--mute);font-size:12px}
+table.admint td{font-variant-numeric:tabular-nums}
+.kind{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px}.kind.kDeep{background:color-mix(in srgb,var(--good) 16%,transparent);color:var(--good)}.kind.kStarter{background:var(--soft);color:var(--mute)}
+.fblist{list-style:none;padding:0}.fblist li{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line)}
+.fk{font-size:12px;padding:1px 8px;border-radius:999px;background:var(--soft)}.fk-wrong{background:color-mix(in srgb,var(--bad) 18%,transparent);color:var(--bad)}
+@media (max-width:860px){.adgrid{grid-template-columns:1fr}.adhead{grid-template-columns:1fr}.adkpi{grid-template-columns:repeat(3,1fr);row-gap:12px}}
+.signin .who{align-items:start}
+.adfilters input.search{width:220px;flex:none;margin:0}
+.modebar{background:#22305a}.modebar b{color:var(--nova)}.modebar.preview{background:#4a3a14}
+.skysvg.narrow{display:none}
+@media (max-width:700px){.skysvg.wide{display:none}.skysvg.narrow{display:block}.skysvg.narrow .sl{font-size:19px}.skysvg.narrow .sn{font-size:15px}}
+body.signpage header nav,body.signpage .gear,body.signpage .tabbar{display:none!important}body.signpage{padding-bottom:0}
