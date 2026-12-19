@@ -1,6 +1,6 @@
 ---
 id: championships-6
-title: Super Bowl XLI (2007), Super Bowl XLII (2008) and Super Bowl XLIII (2009)
+title: Super Bowl XLI (2007), XLII (2008) and XLIII (2009)
 unit: championships
 visuals: cmap:Super Bowl XLI (2007) ; Super Bowl XLII (2008) ; Super Bowl XLIII (2009) ; Super Bowl XLIV (2010) ; Super Bowl XLV (2011) ; Super Bowl XLVI (2012) ; Super Bowl XLVII (2013) ; Super Bowl XLVIII (2014) | links
 builds_on: championships-5

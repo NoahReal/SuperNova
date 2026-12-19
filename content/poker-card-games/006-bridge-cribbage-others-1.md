@@ -1,6 +1,6 @@
 ---
 id: bridge-cribbage-others-1
-title: Bridge: high card points, Bridge: the contract and Bridge: 1NT opening
+title: Bridge: high card points, the contract and 1NT opening
 unit: bridge-cribbage-others
 visuals: cmap:Bridge: high card points ; Bridge: the contract ; Bridge: 1NT opening ; Cribbage: counting 15 ; Cribbage: pegging ; Cribbage: 121 | links
 ---

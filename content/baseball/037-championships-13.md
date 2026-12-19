@@ -1,6 +1,6 @@
 ---
 id: championships-13
-title: Olympic baseball 2000, Olympic baseball 2004 and Olympic baseball 2008
+title: Olympic baseball 2000, 2004 and 2008
 unit: championships
 visuals: cmap:Olympic baseball 2000 ; Olympic baseball 2004 ; Olympic baseball 2008 ; Olympic baseball 2020 ; MLB MVP 2015 ; MLB MVP 2016 ; MLB MVP 2017 ; MLB MVP 2018 | map:South Korea ; Cuba | links
 builds_on: championships-12

@@ -41,8 +41,8 @@ Why: Jains see karma as fine particles that stick to the soul; ascetic practice 
 
 Type: short
 Q: The four Hindu goals of life are dharma, artha, kama and which fourth? (Name it, not nirvana.)
-A: Nirvana
-Choices: Dharma ; Artha ; Kama
+A: Moksha
+Choices: Nirvana ; Samsara ; Karma
 Why: The four goals are dharma, artha, kama and moksha; nirvana is a Buddhist term.
 
 Type: explain

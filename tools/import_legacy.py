@@ -157,9 +157,15 @@ def title_for(cards):
     for c in cards:
         b = base(c.get('t') or c.get('answer'))
         if b and b not in ts: ts.append(b)
-    ts = [t if len(t) <= 34 else t[:32].rsplit(' ', 1)[0] + '…' for t in ts]
-    if len(ts) == 1: return ts[0]
+    if len(ts) == 1: return ts[0] if len(ts[0]) <= 60 else ts[0][:58].rsplit(' ', 1)[0] + '…'
     ts = ts[:3]
+    # "NBA Finals 1947, NBA Finals 1948 and NBA Finals 1949" -> "NBA Finals 1947, 1948 and 1949"
+    ws = [t.split() for t in ts]; k = 0
+    while all(len(w) > k + 1 for w in ws) and len({w[k] for w in ws}) == 1: k += 1
+    if k >= 1:
+        head = ' '.join(ws[0][:k]); rest = [' '.join(w[k:]) for w in ws]
+        return head + ' ' + ', '.join(rest[:-1]) + ' and ' + rest[-1]
+    ts = [t if len(t) <= 34 else t[:32].rsplit(' ', 1)[0] + '…' for t in ts]
     return ', '.join(ts[:-1]) + ' and ' + ts[-1]
 
 def question(card, pool, rng):

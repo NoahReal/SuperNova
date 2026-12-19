@@ -1,6 +1,6 @@
 ---
 id: everyday-phrases-ii-6
-title: Arabic please, Arabic yes no and Arabic direction
+title: Arabic please, yes no and direction
 unit: everyday-phrases-ii
 visuals: photo:Arabic alphabet | links
 builds_on: everyday-phrases-ii-5

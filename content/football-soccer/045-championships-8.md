@@ -1,6 +1,6 @@
 ---
 id: championships-8
-title: MLS Cup 2016, MLS Cup 2017 and MLS Cup 2018
+title: MLS Cup 2016, 2017 and 2018
 unit: championships
 visuals: cmap:MLS Cup 2016 ; MLS Cup 2017 ; MLS Cup 2018 ; MLS Cup 2019 ; MLS Cup 2020 ; MLS Cup 2021 ; MLS Cup 2022 ; MLS Cup 2023 | links
 builds_on: championships-7

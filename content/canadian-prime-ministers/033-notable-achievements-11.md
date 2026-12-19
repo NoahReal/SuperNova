@@ -1,6 +1,6 @@
 ---
 id: notable-achievements-11
-title: Jean Chrétien: Kyoto Protocol, Jean Chrétien: Nunavut and Jean Chrétien: Iraq War
+title: Jean Chrétien: Kyoto Protocol, Nunavut and Iraq War
 unit: notable-achievements
 visuals: cmap:Jean Chrétien: Kyoto Protocol ; Jean Chrétien: Nunavut ; Jean Chrétien: Iraq War ; Jean Chrétien: signature legacy ; Paul Martin: Civil Marriage Act ; Paul Martin: Kelowna Accord ; Paul Martin: Health accord ; Paul Martin: Gas tax transfer | map:Iraq | links
 builds_on: notable-achievements-10

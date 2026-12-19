@@ -1,6 +1,6 @@
 ---
 id: championships-3
-title: Super Bowl XVII (1983), Super Bowl XVIII (1984) and Super Bowl XIX (1985)
+title: Super Bowl XVII (1983), XVIII (1984) and XIX (1985)
 unit: championships
 visuals: cmap:Super Bowl XVII (1983) ; Super Bowl XVIII (1984) ; Super Bowl XIX (1985) ; Super Bowl XX (1986) ; Super Bowl XXI (1987) ; Super Bowl XXII (1988) ; Super Bowl XXIII (1989) ; Super Bowl XXIV (1990) | links
 builds_on: championships-2

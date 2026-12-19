@@ -1,6 +1,6 @@
 ---
 id: championships-11
-title: Serie A (Italy) 2023-24, Serie A (Italy) 2024-25 and Serie A (Italy) 2025-26
+title: Serie A (Italy) 2023-24, 2024-25 and 2025-26
 unit: championships
 visuals: cmap:Serie A (Italy) 2023-24 ; Serie A (Italy) 2024-25 ; Serie A (Italy) 2025-26 ; Bundesliga (Germany) 2004-05 ; Bundesliga (Germany) 2005-06 ; Bundesliga (Germany) 2006-07 ; Bundesliga (Germany) 2007-08 ; Bundesliga (Germany) 2008-09 | map:Germany ; France ; Italy | links
 builds_on: championships-10

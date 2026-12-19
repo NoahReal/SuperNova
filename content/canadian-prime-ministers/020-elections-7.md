@@ -1,6 +1,6 @@
 ---
 id: elections-7
-title: Kim Campbell: no election wins, Kim Campbell: elections lost and Kim Campbell: election story
+title: Kim Campbell: no election wins, elections lost and election story
 unit: elections
 visuals: cmap:Kim Campbell: no election wins ; Kim Campbell: elections lost ; Kim Campbell: election story ; Jean Chrétien: elections won ; Jean Chrétien: election story ; Paul Martin: elections won ; Paul Martin: elections lost ; Paul Martin: election story | links
 builds_on: elections-6

@@ -1,6 +1,6 @@
 ---
 id: electionsx-6
-title: Joe Clark: elections won, Joe Clark: elections lost and Joe Clark: election story
+title: Joe Clark: elections won, elections lost and election story
 unit: electionsx
 visuals: cmap:Joe Clark: elections won ; Joe Clark: elections lost ; Joe Clark: election story ; John Turner: no election wins ; John Turner: elections lost ; John Turner: election story ; Brian Mulroney: elections won ; Brian Mulroney: election story | links
 builds_on: electionsx-5

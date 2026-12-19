@@ -1,6 +1,6 @@
 ---
 id: championships-6
-title: NBA MVP (regular season) 1999-00, NBA MVP (regular season) 2000-01 and NBA MVP (regular season) 2001-02
+title: NBA MVP (regular season) 1999-00, 2000-01 and 2001-02
 unit: championships
 visuals: cmap:NBA MVP (regular season) 1999-00 ; NBA MVP (regular season) 2000-01 ; NBA MVP (regular season) 2001-02 ; NBA MVP (regular season) 2002-03 ; NBA MVP (regular season) 2003-04 ; NBA MVP (regular season) 2004-05 ; NBA MVP (regular season) 2005-06 ; NBA MVP (regular season) 2006-07 | map:Canada | links
 builds_on: championships-5

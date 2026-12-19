@@ -1,6 +1,6 @@
 ---
 id: elections-1
-title: John A. Macdonald: elections won, John A. Macdonald: elections lost and John A. Macdonald: election story
+title: John A. Macdonald: elections won, elections lost and election story
 unit: elections
 visuals: cmap:John A. Macdonald: elections won ; John A. Macdonald: elections lost ; John A. Macdonald: election story ; Alexander Mackenzie: elections won ; Alexander Mackenzie: elections lost ; Alexander Mackenzie: election story ; John Abbott: no election wins ; John Abbott: election story | links
 ---

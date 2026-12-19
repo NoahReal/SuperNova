@@ -1,6 +1,6 @@
 ---
 id: championships-6
-title: European Cup / UEFA Champions…, European Cup / UEFA Champions… and European Cup / UEFA Champions…
+title: European Cup / UEFA Champions League 2000, 2001 and 2002
 unit: championships
 visuals: cmap:European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 ; European Cup / UEFA Champions League 200 | links
 builds_on: championships-5

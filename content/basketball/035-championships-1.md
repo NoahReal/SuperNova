@@ -1,6 +1,6 @@
 ---
 id: championships-1
-title: NBA Finals 1947, NBA Finals 1948 and NBA Finals 1949
+title: NBA Finals 1947, 1948 and 1949
 unit: championships
 visuals: cmap:NBA Finals 1947 ; NBA Finals 1948 ; NBA Finals 1949 ; NBA Finals 1950 ; NBA Finals 1951 ; NBA Finals 1952 ; NBA Finals 1953 ; NBA Finals 1954 | links
 ---

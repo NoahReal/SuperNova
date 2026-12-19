@@ -1,6 +1,6 @@
 ---
 id: championships-8
-title: Stanley Cup (NHL) 2018-19, Stanley Cup (NHL) 2019-20 and Stanley Cup (NHL) 2020-21
+title: Stanley Cup (NHL) 2018-19, 2019-20 and 2020-21
 unit: championships
 visuals: cmap:Stanley Cup (NHL) 2018-19 ; Stanley Cup (NHL) 2019-20 ; Stanley Cup (NHL) 2020-21 ; Stanley Cup (NHL) 2021-22 ; Stanley Cup (NHL) 2022-23 ; Stanley Cup (NHL) 2023-24 ; Stanley Cup (NHL) 2024-25 ; Stanley Cup (NHL) 2025-26 | map:Jordan | links
 builds_on: championships-7

@@ -1,6 +1,6 @@
 ---
 id: championships-13
-title: Ballon d'Or (men) 1965, Ballon d'Or (men) 1966 and Ballon d'Or (men) 1967
+title: Ballon d'Or (men) 1965, 1966 and 1967
 unit: championships
 visuals: cmap:Ballon d'Or (men) 1965 ; Ballon d'Or (men) 1966 ; Ballon d'Or (men) 1967 ; Ballon d'Or (men) 1968 ; Ballon d'Or (men) 1969 ; Ballon d'Or (men) 1970 ; Ballon d'Or (men) 1971 ; Ballon d'Or (men) 1972 | map:Netherlands ; Portugal ; Ireland ; Hungary ; Germany ; Denmark ; France ; Italy | links
 builds_on: championships-12

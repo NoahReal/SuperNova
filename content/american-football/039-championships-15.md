@@ -1,6 +1,6 @@
 ---
 id: championships-15
-title: Heisman Trophy 2022, Heisman Trophy 2023 and Heisman Trophy 2024
+title: Heisman Trophy 2022, 2023 and 2024
 unit: championships
 visuals: cmap:Heisman Trophy 2022 ; Heisman Trophy 2023 ; Heisman Trophy 2024 | links
 builds_on: championships-14

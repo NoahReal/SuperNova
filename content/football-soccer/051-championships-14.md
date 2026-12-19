@@ -1,6 +1,6 @@
 ---
 id: championships-14
-title: Ballon d'Or (men) 1993, Ballon d'Or (men) 1994 and Ballon d'Or (men) 1995
+title: Ballon d'Or (men) 1993, 1994 and 1995
 unit: championships
 visuals: cmap:Ballon d'Or (men) 1993 ; Ballon d'Or (men) 1994 ; Ballon d'Or (men) 1995 ; Ballon d'Or (men) 1996 ; Ballon d'Or (men) 1997 ; Ballon d'Or (men) 1998 ; Ballon d'Or (men) 1999 ; Ballon d'Or (men) 2000 | map:Argentina ; Portugal ; Bulgaria ; Ukraine ; Liberia ; Germany ; Croatia ; France ; Brazil ; Italy | links
 builds_on: championships-13

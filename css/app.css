@@ -639,3 +639,24 @@ table.admint td{font-variant-numeric:tabular-nums}
 .skysvg.narrow{display:none}
 @media (max-width:700px){.skysvg.wide{display:none}.skysvg.narrow{display:block}.skysvg.narrow .sl{font-size:19px}.skysvg.narrow .sn{font-size:15px}}
 body.signpage header nav,body.signpage .gear,body.signpage .tabbar{display:none!important}body.signpage{padding-bottom:0}
+/* unit tiles with no photos: the unit's lessons as a star cluster */
+.mimg.usky{display:block;position:relative;background:radial-gradient(120% 120% at 70% 0%,#2a3c66 0%,var(--night) 70%);overflow:hidden}
+.mimg.usky svg{width:100%;height:100%;display:block}
+.usky .bgs{fill:#fff}.usky .dim{fill:#7b8db3}.usky .lit{fill:var(--starlit);filter:drop-shadow(0 0 3px rgba(255,226,160,.85))}.usky .gold{fill:var(--nova)}
+.usky .cl{stroke:rgba(160,180,220,.28);stroke-width:1;fill:none}.usky .cl.on{stroke:rgba(255,236,200,.6)}
+.usky .tn{position:absolute;right:12px;top:6px;font:700 34px/1 var(--display);color:rgba(255,255,255,.22)}
+/* one typeface for titles across cards */
+.ub b,.mcard b,.lcard b,.fcard b,.prow b,.pbody b,.lbody b,.ucard b{font-family:var(--display);font-weight:650;letter-spacing:-.015em}
+.btn:not(.ghost){color:#fff}
+/* contrast fixes */
+:root{--good:#23684a}
+.lsec .linkbtn{opacity:1;color:var(--mute)}
+.mchart text{fill:var(--mute)}.mchart figcaption,.hidden-note{color:var(--mute)}
+.ach b,.ach .muted{color:var(--mute)}
+.adhead .btn:not(.ghost){color:#1a1405}
+[data-theme=dark] .btn:not(.ghost){color:#0e1424}
+[data-theme=dark] .adhead .btn:not(.ghost){color:#1a1405}
+.ach{opacity:1}.ach:not(.got) .medal{opacity:.5}.ach:not(.got) b{color:var(--mute)}
+[data-theme=dark]{--good:#7cc79e}
+.lesson .lsec.k-watch h2{color:color-mix(in srgb,var(--nova) 35%,var(--ink))}
+figure.econ figcaption,figure.econ figcaption b{color:var(--mute)}

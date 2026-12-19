@@ -1,6 +1,6 @@
 ---
 id: championships-1
-title: Super Bowl I (1967), Super Bowl II (1968) and Super Bowl III (1969)
+title: Super Bowl I (1967), II (1968) and III (1969)
 unit: championships
 visuals: cmap:Super Bowl I (1967) ; Super Bowl II (1968) ; Super Bowl III (1969) ; Super Bowl IV (1970) ; Super Bowl V (1971) ; Super Bowl VI (1972) ; Super Bowl VII (1973) ; Super Bowl VIII (1974) | links
 ---

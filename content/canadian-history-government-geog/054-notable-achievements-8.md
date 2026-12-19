@@ -1,6 +1,6 @@
 ---
 id: notable-achievements-8
-title: Lester B. Pearson: Medicare, Lester B. Pearson: Canada… and Lester B. Pearson: Auto Pact
+title: Lester B. Pearson: Medicare, Canada Pension Plan and Auto Pact
 unit: notable-achievements
 visuals: cmap:Lester B. Pearson: Medicare ; Lester B. Pearson: Canada Pension Plan ; Lester B. Pearson: Auto Pact ; Lester B. Pearson: signature legacy ; Pierre Trudeau: Official Languages Act ; Pierre Trudeau: Constitution Act 1982 ; Pierre Trudeau: October Crisis ; Pierre Trudeau: Multiculturalism policy | map:Canada | links
 builds_on: notable-achievements-7

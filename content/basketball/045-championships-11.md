@@ -1,6 +1,6 @@
 ---
 id: championships-11
-title: EuroLeague 2001, EuroLeague 2002 and EuroLeague 2003
+title: EuroLeague 2001, 2002 and 2003
 unit: championships
 visuals: cmap:EuroLeague 2001 ; EuroLeague 2002 ; EuroLeague 2003 ; EuroLeague 2004 ; EuroLeague 2005 ; EuroLeague 2006 ; EuroLeague 2007 ; EuroLeague 2008 | links
 builds_on: championships-10

@@ -1,6 +1,6 @@
 ---
 id: championships-7
-title: Super Bowl XLIX (2015), Super Bowl 50 (2016) and Super Bowl LI (2017)
+title: Super Bowl XLIX (2015), 50 (2016) and LI (2017)
 unit: championships
 visuals: cmap:Super Bowl XLIX (2015) ; Super Bowl 50 (2016) ; Super Bowl LI (2017) ; Super Bowl LII (2018) ; Super Bowl LIII (2019) ; Super Bowl LIV (2020) ; Super Bowl LV (2021) ; Super Bowl LVI (2022) | links
 builds_on: championships-6

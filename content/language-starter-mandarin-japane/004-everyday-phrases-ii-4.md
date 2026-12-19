@@ -1,6 +1,6 @@
 ---
 id: everyday-phrases-ii-4
-title: Japanese yes no, Japanese please and Japanese water
+title: Japanese yes no, please and water
 unit: everyday-phrases-ii
 visuals: cmap:Japanese yes no ; Japanese please ; Japanese water ; Japanese I ; Japanese introductions ; Japanese word order ; Japanese particles ; Japanese numbers | links
 builds_on: everyday-phrases-ii-3

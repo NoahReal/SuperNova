@@ -1,6 +1,6 @@
 ---
 id: championships-8
-title: Super Bowl LVII (2023), Super Bowl LVIII (2024) and Super Bowl LIX (2025)
+title: Super Bowl LVII (2023), LVIII (2024) and LIX (2025)
 unit: championships
 visuals: cmap:Super Bowl LVII (2023) ; Super Bowl LVIII (2024) ; Super Bowl LIX (2025) ; Super Bowl LX (2026) ; NFL MVP (AP) 2010 season ; NFL MVP (AP) 2011 season ; NFL MVP (AP) 2012 season ; NFL MVP (AP) 2013 season | links
 builds_on: championships-7

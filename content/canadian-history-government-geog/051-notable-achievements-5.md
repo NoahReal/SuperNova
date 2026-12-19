@@ -1,6 +1,6 @@
 ---
 id: notable-achievements-5
-title: Arthur Meighen: Winnipeg…, Arthur Meighen: King-Byng affair and Arthur Meighen: signature legacy
+title: Arthur Meighen: Winnipeg General Strike, King-Byng affair and signature legacy
 unit: notable-achievements
 visuals: cmap:Arthur Meighen: Winnipeg General Strike ; Arthur Meighen: King-Byng affair ; Arthur Meighen: signature legacy ; William Lyon Mackenzie King: Old age pen ; William Lyon Mackenzie King: Unemploymen ; William Lyon Mackenzie King: Family allo ; William Lyon Mackenzie King: Canadian Ci ; William Lyon Mackenzie King: signature l | map:Canada | links
 builds_on: notable-achievements-4

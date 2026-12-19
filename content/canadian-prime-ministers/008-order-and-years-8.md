@@ -1,6 +1,6 @@
 ---
 id: order-and-years-8
-title: After Meighen, After King and After Bennett
+title: After Meighen, King and Bennett
 unit: order-and-years
 visuals: cmap:After Meighen ; After King ; After Bennett ; After Laurent ; After Diefenbaker ; After Pearson ; After Trudeau ; After Clark | links
 builds_on: order-and-years-7

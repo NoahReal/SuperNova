@@ -1,6 +1,6 @@
 ---
 id: championships-2
-title: FIFA Women's World Cup 2011, FIFA Women's World Cup 2015 and FIFA Women's World Cup 2019
+title: FIFA Women's World Cup 2011, 2015 and 2019
 unit: championships
 visuals: cmap:FIFA Women's World Cup 2011 ; FIFA Women's World Cup 2015 ; FIFA Women's World Cup 2019 ; FIFA Women's World Cup 2023 ; UEFA European Championship (Euros) 1960 ; UEFA European Championship (Euros) 1964 ; UEFA European Championship (Euros) 1968 ; UEFA European Championship (Euros) 1972 | map:Netherlands ; Argentina ; Portugal ; Uruguay ; Germany ; France ; Canada ; Brazil ; Spain ; Japan ; Italy | links
 builds_on: championships-1

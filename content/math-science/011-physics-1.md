@@ -1,6 +1,6 @@
 ---
 id: physics-1
-title: Newton's 1st law, Newton's 2nd law and Newton's 3rd law
+title: Newton's 1st law, 2nd law and 3rd law
 unit: physics
 visuals: photo:Momentum | links
 ---

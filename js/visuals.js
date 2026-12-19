@@ -23,7 +23,7 @@ export function links(course, lesson) {
   const left = col(L, 16, 'l'), right = col(R, 484, 'r');
   const href = l => `#/c/${course.id}/${l.id}`;
   const lines = [...left.map(p => `<path d="M${196} ${p.y} C 220 ${p.y}, 226 ${cy}, 250 ${cy}"/>`), ...right.map(p => `<path d="M${430} ${cy} C 454 ${cy}, 460 ${p.y}, 484 ${p.y}"/>`)].join('');
-  return `<figure class="diagram"><svg viewBox="0 0 680 ${H}" role="img" aria-label="How ${esc(lesson.title)} connects to other lessons">
+  return `<figure class="diagram"><svg viewBox="0 0 680 ${H}" role="group" aria-label="How ${esc(lesson.title)} connects to other lessons">
   <text class="dhead" x="106" y="28" text-anchor="middle">${L.length ? 'Builds on' : 'Starting point'}</text><text class="dhead" x="340" y="28" text-anchor="middle">This lesson</text><text class="dhead" x="574" y="28" text-anchor="middle">${R.length ? 'Leads to' : 'End of this thread'}</text>
   <g class="lkl">${lines}</g>
   ${left.map(p => box(16, p.y, 180, p.l.title, passed(course.id, p.l.id) ? 'done' : '', href(p.l))).join('')}
@@ -41,7 +41,7 @@ export function tree(ref, rel) {
   const W = 172, HH = 42, GX = 196, GY = 50, w = (maxd + 1) * GX + 8, h = leaf * GY + 8;
   const lines = ns.filter(n => n.parent).map(n => { const a = pos[n.parent], b = pos[n.id], x1 = a.x * GX + W + 4, y1 = a.y * GY + HH / 2 + 4, x2 = b.x * GX + 4, y2 = b.y * GY + HH / 2 + 4; return `<path d="M${x1},${y1} C${x1 + 12},${y1} ${x2 - 12},${y2} ${x2},${y2}"/>`; }).join('');
   const boxes = ns.map(n => { const p = pos[n.id], nm = n.name.length > 25 ? n.name.slice(0, 24) + '…' : n.name; return `<g class="tn" data-rel="${esc(rel)}" data-id="${esc(n.id)}" transform="translate(${p.x * GX + 4},${p.y * GY + 4})" tabindex="0"><rect width="${W}" height="${HH}" rx="7"/><text x="9" y="17" class="tn1">${esc(nm)}</text><text x="9" y="33" class="tn2">${esc(n.year)}</text></g>`; }).join('');
-  return `<figure class="diagram tree"><div class="scrollx"><svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(rel)} branches and when they split"><g class="lkl">${lines}</g>${boxes}</svg></div>
+  return `<figure class="diagram tree"><div class="scrollx"><svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="group" aria-label="${esc(rel)} branches and when they split"><g class="lkl">${lines}</g>${boxes}</svg></div>
   <figcaption>${esc(rel)}: how the branches split. Tap a branch for when and why.</figcaption><div class="treedetail" aria-live="polite"></div></figure>`;
 }
 export function treeDetail(ref, rel, id) {
@@ -59,7 +59,7 @@ export function courseMap(course) {
   const edges = course.lessons.flatMap(l => l.pre.filter(p => pos[p]).map(p => { const a = pos[p], b = pos[l.id]; return `<path class="${passed(course.id, p) && passed(course.id, l.id) ? 'on' : ''}" d="M${a.x},${a.y} C${(a.x + b.x) / 2},${a.y} ${(a.x + b.x) / 2},${b.y} ${b.x},${b.y}"/>`; })).join('');
   const heads = units.map((u, ui) => wrap(u.title, Math.floor(colW / 7.5)).map((ln, i) => `<text class="mh" x="${10 + ui * colW + colW / 2}" y="${20 + i * 15}" text-anchor="middle">${esc(ln)}</text>`).join('')).join('');
   const dots = course.lessons.map(l => { const p = pos[l.id], d = passed(course.id, l.id); return `<a href="#/c/${course.id}/${l.id}"><circle class="${d ? 'done' : ''}" cx="${p.x}" cy="${p.y}" r="9"><title>${esc(l.title)}${d ? ' (understood)' : ''}</title></circle></a>`; }).join('');
-  return `<figure class="diagram"><div class="scrollx"><svg viewBox="0 0 ${W} ${H}" width="${W}" role="img" aria-label="Course map">${heads}<g class="mapl">${edges}</g>${dots}</svg></div><figcaption>Each dot is a lesson; filled dots are lessons you have passed. Lines show which lessons build on which.</figcaption></figure>`;
+  return `<figure class="diagram"><div class="scrollx"><svg viewBox="0 0 ${W} ${H}" width="${W}" role="group" aria-label="Course map">${heads}<g class="mapl">${edges}</g>${dots}</svg></div><figcaption>Each dot is a lesson; filled dots are lessons you have passed. Lines show which lessons build on which.</figcaption></figure>`;
 }
 
 // Concept map: the lesson in the middle, the ideas it covers around it

@@ -1,6 +1,6 @@
 ---
 id: championships-15
-title: NCAA women's basketball 2022, NCAA women's basketball 2023 and NCAA women's basketball 2024
+title: NCAA women's basketball 2022, 2023 and 2024
 unit: championships
 visuals: cmap:NCAA women's basketball 2022 ; NCAA women's basketball 2023 ; NCAA women's basketball 2024 ; NCAA women's basketball 2025 ; NCAA women's basketball 2026 | links
 builds_on: championships-14

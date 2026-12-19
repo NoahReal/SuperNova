@@ -1,6 +1,6 @@
 ---
 id: notable-achievements-3
-title: Mackenzie Bowell: Manitoba…, Mackenzie Bowell: Cabinet revolt and Mackenzie Bowell: signature legacy
+title: Mackenzie Bowell: Manitoba Schools Question, Cabinet revolt and signature legacy
 unit: notable-achievements
 visuals: cmap:Mackenzie Bowell: Manitoba Schools Quest ; Mackenzie Bowell: Cabinet revolt ; Mackenzie Bowell: signature legacy ; Charles Tupper: Shortest term ; Charles Tupper: Nova Scotia premier ; Charles Tupper: signature legacy ; Wilfrid Laurier: Alberta and Saskatchewa ; Wilfrid Laurier: Naval Service Act | links
 builds_on: notable-achievements-2

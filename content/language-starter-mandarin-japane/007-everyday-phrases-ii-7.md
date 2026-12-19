@@ -1,6 +1,6 @@
 ---
 id: everyday-phrases-ii-7
-title: Arabic dialects, Arabic goodbye and Arabic welcome
+title: Arabic dialects, goodbye and welcome
 unit: everyday-phrases-ii
 visuals: photo:Varieties of Arabic | links
 builds_on: everyday-phrases-ii-6

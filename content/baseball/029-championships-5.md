@@ -1,6 +1,6 @@
 ---
 id: championships-5
-title: World Series (MLB) 1947, World Series (MLB) 1948 and World Series (MLB) 1949
+title: World Series (MLB) 1947, 1948 and 1949
 unit: championships
 visuals: cmap:World Series (MLB) 1947 ; World Series (MLB) 1948 ; World Series (MLB) 1949 ; World Series (MLB) 1950 ; World Series (MLB) 1951 ; World Series (MLB) 1952 ; World Series (MLB) 1953 ; World Series (MLB) 1954 | links
 builds_on: championships-4

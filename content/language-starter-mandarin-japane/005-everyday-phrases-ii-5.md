@@ -1,6 +1,6 @@
 ---
 id: everyday-phrases-ii-5
-title: Japanese politeness, Japanese good bye and Japanese delicious
+title: Japanese politeness, good bye and delicious
 unit: everyday-phrases-ii
 visuals: cmap:Japanese politeness ; Japanese good bye ; Japanese delicious ; Japanese eat ; Arabic hello ; Arabic peace ; Arabic reply ; Arabic thanks | map:Japan | links
 builds_on: everyday-phrases-ii-4

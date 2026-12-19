@@ -1,6 +1,6 @@
 ---
 id: championships-3
-title: Copa América 1999, Copa América 2001 and Copa América 2004
+title: Copa América 1999, 2001 and 2004
 unit: championships
 visuals: cmap:Copa América 1999 ; Copa América 2001 ; Copa América 2004 ; Copa América 2007 ; Copa América 2011 ; Copa América 2015 ; Copa América 2016 ; Copa América 2019 | map:Colombia ; Cameroon ; Tunisia ; Senegal ; Nigeria ; Morocco ; Algeria ; Zambia ; Mexico ; Canada ; Brazil ; Egypt | links
 builds_on: championships-2

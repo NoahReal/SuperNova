@@ -1,6 +1,6 @@
 ---
 id: championships-7
-title: UEFA Women's Champions League 2020, UEFA Women's Champions League 2021 and UEFA Women's Champions League 2022
+title: UEFA Women's Champions League 2020, 2021 and 2022
 unit: championships
 visuals: cmap:UEFA Women's Champions League 2020 ; UEFA Women's Champions League 2021 ; UEFA Women's Champions League 2022 ; UEFA Women's Champions League 2023 ; UEFA Women's Champions League 2024 ; UEFA Women's Champions League 2025 ; UEFA Europa League 2016 ; UEFA Europa League 2017 | links
 builds_on: championships-6

@@ -1,6 +1,6 @@
 ---
 id: logical-fallacies-2
-title: Appeal to nature, Appeal to emotion and Appeal to ignorance
+title: Appeal to nature, emotion and ignorance
 unit: logical-fallacies
 visuals: photo:Argument from ignorance | links
 builds_on: logical-fallacies-1

@@ -1,6 +1,6 @@
 ---
 id: deep-dive-three-language-2
-title: Italian greeting, Italian double vowels and Italian passato prossimo
+title: Italian greeting, double vowels and passato prossimo
 unit: deep-dive-three-language
 visuals: photo:ß | links
 builds_on: deep-dive-three-language-1

@@ -1,6 +1,6 @@
 ---
 id: championships-9
-title: Premier League (England) 2010-11, Premier League (England) 2011-12 and Premier League (England) 2012-13
+title: Premier League (England) 2010-11, 2011-12 and 2012-13
 unit: championships
 visuals: cmap:Premier League (England) 2010-11 ; Premier League (England) 2011-12 ; Premier League (England) 2012-13 ; Premier League (England) 2013-14 ; Premier League (England) 2014-15 ; Premier League (England) 2015-16 ; Premier League (England) 2016-17 ; Premier League (England) 2017-18 | map:Spain | links
 builds_on: championships-8

@@ -1,6 +1,6 @@
 ---
 id: championships-2
-title: Stanley Cup (NHL) 1952-53, Stanley Cup (NHL) 1953-54 and Stanley Cup (NHL) 1954-55
+title: Stanley Cup (NHL) 1952-53, 1953-54 and 1954-55
 unit: championships
 visuals: cmap:Stanley Cup (NHL) 1952-53 ; Stanley Cup (NHL) 1953-54 ; Stanley Cup (NHL) 1954-55 ; Stanley Cup (NHL) 1955-56 ; Stanley Cup (NHL) 1956-57 ; Stanley Cup (NHL) 1957-58 ; Stanley Cup (NHL) 1958-59 ; Stanley Cup (NHL) 1959-60 | links
 builds_on: championships-1

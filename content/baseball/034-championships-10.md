@@ -1,6 +1,6 @@
 ---
 id: championships-10
-title: World Series (MLB) 2002, World Series (MLB) 2003 and World Series (MLB) 2004
+title: World Series (MLB) 2002, 2003 and 2004
 unit: championships
 visuals: cmap:World Series (MLB) 2002 ; World Series (MLB) 2003 ; World Series (MLB) 2004 ; World Series (MLB) 2005 ; World Series (MLB) 2006 ; World Series (MLB) 2007 ; World Series (MLB) 2008 ; World Series (MLB) 2009 | links
 builds_on: championships-9

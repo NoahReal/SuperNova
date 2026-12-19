@@ -1,6 +1,6 @@
 ---
 id: openings-first-five-move-2
-title: Sicilian Najdorf, Sicilian Dragon and Sicilian Sveshnikov
+title: Sicilian Najdorf, Dragon and Sveshnikov
 unit: openings-first-five-move
 visuals: cmap:Sicilian Najdorf ; Sicilian Dragon ; Sicilian Sveshnikov ; Sicilian Alapin ; French Defence (Winawer) ; French Defence (Advance) ; Caro-Kann (Classical) ; Caro-Kann (Advance) | links
 builds_on: openings-first-five-move-1

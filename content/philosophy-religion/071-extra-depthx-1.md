@@ -1,6 +1,6 @@
 ---
 id: extra-depthx-1
-title: Council of Nicaea, Council of Constantinople and Council of Chalcedon
+title: Council of Nicaea, Constantinople and Chalcedon
 unit: extra-depthx
 visuals: cmap:Council of Nicaea ; Council of Constantinople ; Council of Chalcedon | links
 photo_from: church-history-ecumenical-counci/extra-depth-1

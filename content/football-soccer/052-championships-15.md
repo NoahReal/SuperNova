@@ -1,6 +1,6 @@
 ---
 id: championships-15
-title: Ballon d'Or (men) 2021, Ballon d'Or (men) 2022 and Ballon d'Or (men) 2023
+title: Ballon d'Or (men) 2021, 2022 and 2023
 unit: championships
 visuals: cmap:Ballon d'Or (men) 2021 ; Ballon d'Or (men) 2022 ; Ballon d'Or (men) 2023 ; Ballon d'Or (men) 2024 ; Ballon d'Or (men) 2025 ; Ballon d'Or (men) 2026 ; Ballon d'Or Féminin (women) 2018 ; Ballon d'Or Féminin (women) 2019 | map:Argentina ; Norway ; France ; Spain | links
 builds_on: championships-14

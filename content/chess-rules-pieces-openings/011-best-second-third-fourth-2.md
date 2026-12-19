@@ -1,6 +1,6 @@
 ---
 id: best-second-third-fourth-2
-title: After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5, After 1.e4 e5 2.Nf3 Nc6 3.d4 and After 1.e4 c5
+title: After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5, e5 2.Nf3 Nc6 3.d4 and c5
 unit: best-second-third-fourth
 visuals: cmap:After 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 ; After 1.e4 e5 2.Nf3 Nc6 3.d4 ; After 1.e4 c5 ; After 1.e4 c5 2.Nf3 ; After 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4  ; After 1.e4 e6 ; After 1.e4 e6 2.d4 d5 ; After 1.e4 c6 | links
 builds_on: best-second-third-fourth-1

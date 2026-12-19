@@ -1,6 +1,6 @@
 ---
 id: deep-dive-word-origins-1
-title: Root aud, Root vid vis and Root ject
+title: Root aud, vid vis and ject
 unit: deep-dive-word-origins
 visuals: cmap:Root aud ; Root vid vis ; Root ject ; Root duc duct ; Root ced cess ; Root mit miss ; Root cred | links
 ---

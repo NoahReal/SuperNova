@@ -1,6 +1,6 @@
 ---
 id: championships-12
-title: World Series (MLB) 2024, World Series (MLB) 2025 and World Series (MLB) 2026
+title: World Series (MLB) 2024, 2025 and 2026
 unit: championships
 visuals: cmap:World Series (MLB) 2024 ; World Series (MLB) 2025 ; World Series (MLB) 2026 ; World Baseball Classic 2006 ; World Baseball Classic 2009 ; World Baseball Classic 2013 ; World Baseball Classic 2017 ; World Baseball Classic 2023 | map:Dominican Republic ; Japan ; Cuba | links
 builds_on: championships-11

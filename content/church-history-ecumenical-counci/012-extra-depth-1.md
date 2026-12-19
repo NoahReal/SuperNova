@@ -1,6 +1,6 @@
 ---
 id: extra-depth-1
-title: Council of Nicaea, Council of Constantinople and Council of Chalcedon
+title: Council of Nicaea, Constantinople and Chalcedon
 unit: extra-depth
 visuals: cmap:Council of Nicaea ; Council of Constantinople ; Council of Chalcedon | links
 ---

@@ -1,6 +1,6 @@
 ---
 id: championships-7
-title: Stanley Cup (NHL) 2007-08, Stanley Cup (NHL) 2008-09 and Stanley Cup (NHL) 2009-10
+title: Stanley Cup (NHL) 2007-08, 2008-09 and 2009-10
 unit: championships
 visuals: cmap:Stanley Cup (NHL) 2007-08 ; Stanley Cup (NHL) 2008-09 ; Stanley Cup (NHL) 2009-10 ; Stanley Cup (NHL) 2010-11 ; Stanley Cup (NHL) 2011-12 ; Stanley Cup (NHL) 2012-13 ; Stanley Cup (NHL) 2013-14 ; Stanley Cup (NHL) 2014-15 | links
 builds_on: championships-6

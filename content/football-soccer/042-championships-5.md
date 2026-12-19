@@ -1,6 +1,6 @@
 ---
 id: championships-5
-title: European Cup / UEFA Champions…, European Cup / UEFA Champions… and European Cup / UEFA Champions…
+title: European Cup / UEFA Champions League 1972, 1973 and 1974
 unit: championships
 visuals: cmap:European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 ; European Cup / UEFA Champions League 197 | links
 builds_on: championships-4

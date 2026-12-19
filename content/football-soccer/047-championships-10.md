@@ -1,6 +1,6 @@
 ---
 id: championships-10
-title: La Liga (Spain) 2016-17, La Liga (Spain) 2017-18 and La Liga (Spain) 2018-19
+title: La Liga (Spain) 2016-17, 2017-18 and 2018-19
 unit: championships
 visuals: cmap:La Liga (Spain) 2016-17 ; La Liga (Spain) 2017-18 ; La Liga (Spain) 2018-19 ; La Liga (Spain) 2019-20 ; La Liga (Spain) 2020-21 ; La Liga (Spain) 2021-22 ; La Liga (Spain) 2022-23 ; La Liga (Spain) 2023-24 | map:Spain ; Italy | links
 builds_on: championships-9

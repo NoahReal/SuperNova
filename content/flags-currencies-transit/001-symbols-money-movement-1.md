@@ -1,6 +1,6 @@
 ---
 id: symbols-money-movement-1
-title: Flag of Canada, Flag of Japan and Flag of the UK
+title: Flag of Canada, Japan and the UK
 unit: symbols-money-movement
 visuals: photo:Euro | map:Ethiopia ; Ireland ; Iceland ; Germany ; Finland ; Denmark ; Croatia ; Sweden ; Norway ; France ; Canada ; Nepal | links
 ---

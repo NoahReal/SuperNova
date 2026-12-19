@@ -1,6 +1,6 @@
 ---
 id: championships-12
-title: Grey Cup (CFL) 2022, Grey Cup (CFL) 2023 and Grey Cup (CFL) 2024
+title: Grey Cup (CFL) 2022, 2023 and 2024
 unit: championships
 visuals: cmap:Grey Cup (CFL) 2022 ; Grey Cup (CFL) 2023 ; Grey Cup (CFL) 2024 ; Grey Cup (CFL) 2025 ; Grey Cup (CFL) 2026 ; College football national champion 2014  ; College football national champion 2015  ; College football national champion 2016  | links
 builds_on: championships-11

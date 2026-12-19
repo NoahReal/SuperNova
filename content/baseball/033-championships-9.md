@@ -1,6 +1,6 @@
 ---
 id: championships-9
-title: World Series (MLB) 1991, World Series (MLB) 1992 and World Series (MLB) 1993
+title: World Series (MLB) 1991, 1992 and 1993
 unit: championships
 visuals: cmap:World Series (MLB) 1991 ; World Series (MLB) 1992 ; World Series (MLB) 1993 ; World Series (MLB) 1994 ; World Series (MLB) 1995 ; World Series (MLB) 1996 ; World Series (MLB) 1997 ; World Series (MLB) 1998 | links
 builds_on: championships-8

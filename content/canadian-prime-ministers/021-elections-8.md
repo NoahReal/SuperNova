@@ -1,6 +1,6 @@
 ---
 id: elections-8
-title: Record: King longest, Record: Tupper shortest and Record: Mackenzie Liberal
+title: Record: King longest, Tupper shortest and Mackenzie Liberal
 unit: elections
 visuals: cmap:Record: King longest ; Record: Tupper shortest ; Record: Mackenzie Liberal ; Record: Two PMs died in office ; Record: Campbell first woman ; Record: Laurier first ; Record: Chrétien three ; Record: 2025 election | links
 builds_on: elections-7

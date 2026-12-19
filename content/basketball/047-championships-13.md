@@ -1,6 +1,6 @@
 ---
 id: championships-13
-title: NCAA men's basketball (March…, NCAA men's basketball (March… and NCAA men's basketball (March…
+title: NCAA men's basketball (March Madness) 2006, 2007 and 2008
 unit: championships
 visuals: cmap:NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 ; NCAA men's basketball (March Madness) 20 | links
 builds_on: championships-12

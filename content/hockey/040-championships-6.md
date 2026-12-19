@@ -1,6 +1,6 @@
 ---
 id: championships-6
-title: Stanley Cup (NHL) 1996-97, Stanley Cup (NHL) 1997-98 and Stanley Cup (NHL) 1998-99
+title: Stanley Cup (NHL) 1996-97, 1997-98 and 1998-99
 unit: championships
 visuals: cmap:Stanley Cup (NHL) 1996-97 ; Stanley Cup (NHL) 1997-98 ; Stanley Cup (NHL) 1998-99 ; Stanley Cup (NHL) 1999-00 ; Stanley Cup (NHL) 2000-01 ; Stanley Cup (NHL) 2001-02 ; Stanley Cup (NHL) 2002-03 ; Stanley Cup (NHL) 2003-04 | links
 builds_on: championships-5

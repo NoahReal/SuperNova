@@ -1,6 +1,6 @@
 ---
 id: championships-4
-title: NBA Finals 1995, NBA Finals 1996 and NBA Finals 1997
+title: NBA Finals 1995, 1996 and 1997
 unit: championships
 visuals: cmap:NBA Finals 1995 ; NBA Finals 1996 ; NBA Finals 1997 ; NBA Finals 1998 ; NBA Finals 1999 ; NBA Finals 2000 ; NBA Finals 2001 ; NBA Finals 2002 | map:Jordan | links
 builds_on: championships-3

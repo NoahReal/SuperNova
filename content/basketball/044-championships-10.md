@@ -1,6 +1,6 @@
 ---
 id: championships-10
-title: Olympic basketball (men) 2024, Olympic basketball (women) 1996 and Olympic basketball (women) 2000
+title: Olympic basketball (men) 2024, (women) 1996 and (women) 2000
 unit: championships
 visuals: cmap:Olympic basketball (men) 2024 ; Olympic basketball (women) 1996 ; Olympic basketball (women) 2000 ; Olympic basketball (women) 2004 ; Olympic basketball (women) 2008 ; Olympic basketball (women) 2012 ; Olympic basketball (women) 2016 ; Olympic basketball (women) 2020 | map:France ; Canada ; Spain | links
 builds_on: championships-9

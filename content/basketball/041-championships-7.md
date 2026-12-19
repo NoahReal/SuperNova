@@ -1,6 +1,6 @@
 ---
 id: championships-7
-title: NBA MVP (regular season) 2015-16, NBA MVP (regular season) 2016-17 and NBA MVP (regular season) 2017-18
+title: NBA MVP (regular season) 2015-16, 2016-17 and 2017-18
 unit: championships
 visuals: cmap:NBA MVP (regular season) 2015-16 ; NBA MVP (regular season) 2016-17 ; NBA MVP (regular season) 2017-18 ; NBA MVP (regular season) 2018-19 ; NBA MVP (regular season) 2019-20 ; NBA MVP (regular season) 2020-21 ; NBA MVP (regular season) 2021-22 ; NBA MVP (regular season) 2022-23 | map:Canada | links
 builds_on: championships-6

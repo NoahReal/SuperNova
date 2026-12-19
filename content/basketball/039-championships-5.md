@@ -1,6 +1,6 @@
 ---
 id: championships-5
-title: NBA Finals 2011, NBA Finals 2012 and NBA Finals 2013
+title: NBA Finals 2011, 2012 and 2013
 unit: championships
 visuals: cmap:NBA Finals 2011 ; NBA Finals 2012 ; NBA Finals 2013 ; NBA Finals 2014 ; NBA Finals 2015 ; NBA Finals 2016 ; NBA Finals 2017 ; NBA Finals 2018 | links
 builds_on: championships-4

@@ -119,6 +119,13 @@ for cdir in DIRS:
                 else: warnings.append(f'{name}: no free photo found for "{arg}"')
             else:
                 visuals.append({'kind': kind, 'arg': arg})
+        # a lesson with only a concept map gets its checked auto photo (tools/fill_photos.py), if one is free
+        if not course.get('merged') and not any(v['kind'] in ('photo', 'map', 'flags', 'econ', 'timeline', 'tree', 'numline', 'fracbar', 'array', 'shape') for v in visuals):
+            ak = f'{cid}/{lid}'; ph = photos.get(ak) if ak in CHECKED else None
+            if ph and ph.get('auto') and os.path.exists(os.path.join(ROOT, ph['src'])):
+                hsh = hashlib.md5(open(os.path.join(ROOT, ph['src']), 'rb').read()).hexdigest()
+                if ph['link'] not in USED and hsh not in USED and urllib.parse.unquote(ph['link'].rsplit('File:', 1)[-1]) not in BLOCK_FILES:
+                    visuals.insert(0, {'kind': 'photo', **{k: v for k, v in ph.items() if k != 'auto'}}); USED.update({ph['link'], hsh})
         if not visuals: errors.append(f'{name}: no visual')
         if len(sections) < 2: errors.append(f'{name}: needs at least two sections')
         out_q = []

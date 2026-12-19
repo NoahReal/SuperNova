@@ -1,6 +1,6 @@
 ---
 id: elections-5
-title: John Diefenbaker: elections won, John Diefenbaker: elections lost and John Diefenbaker: election story
+title: John Diefenbaker: elections won, elections lost and election story
 unit: elections
 visuals: cmap:John Diefenbaker: elections won ; John Diefenbaker: elections lost ; John Diefenbaker: election story ; Lester B. Pearson: elections won ; Lester B. Pearson: election story ; Pierre Trudeau: elections won ; Pierre Trudeau: elections lost ; Pierre Trudeau: election story | links
 builds_on: elections-4

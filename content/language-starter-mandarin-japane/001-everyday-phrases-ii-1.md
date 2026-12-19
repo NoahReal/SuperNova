@@ -1,6 +1,6 @@
 ---
 id: everyday-phrases-ii-1
-title: Mandarin hello, Mandarin thanks and Mandarin goodbye
+title: Mandarin hello, thanks and goodbye
 unit: everyday-phrases-ii
 visuals: cmap:Mandarin hello ; Mandarin thanks ; Mandarin goodbye ; Mandarin sorry ; Mandarin yes and no ; Mandarin tones ; Mandarin ma ; Pinyin | links
 ---

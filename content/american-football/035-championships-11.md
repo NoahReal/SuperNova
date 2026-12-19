@@ -1,6 +1,6 @@
 ---
 id: championships-11
-title: Grey Cup (CFL) 2014, Grey Cup (CFL) 2015 and Grey Cup (CFL) 2016
+title: Grey Cup (CFL) 2014, 2015 and 2016
 unit: championships
 visuals: cmap:Grey Cup (CFL) 2014 ; Grey Cup (CFL) 2015 ; Grey Cup (CFL) 2016 ; Grey Cup (CFL) 2017 ; Grey Cup (CFL) 2018 ; Grey Cup (CFL) 2019 ; Grey Cup (CFL) 2020 ; Grey Cup (CFL) 2021 | links
 builds_on: championships-10

@@ -1,6 +1,6 @@
 ---
 id: novels-books-1
-title: The Epic of Gilgamesh, The Iliad and The Odyssey
+title: The Epic of Gilgamesh, Iliad and Odyssey
 unit: novels-books
 visuals: photo:Epic of Gilgamesh | links
 ---

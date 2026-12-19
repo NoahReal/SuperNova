@@ -1,6 +1,6 @@
 ---
 id: notable-achievements-1
-title: John A. Macdonald: Confederation, John A. Macdonald: Canadian… and John A. Macdonald: National Policy
+title: John A. Macdonald: Confederation, Canadian Pacific Railway and National Policy
 unit: notable-achievements
 visuals: cmap:John A. Macdonald: Confederation ; John A. Macdonald: Canadian Pacific Rail ; John A. Macdonald: National Policy ; John A. Macdonald: North-West Mounted Po ; John A. Macdonald: signature legacy ; Alexander Mackenzie: Supreme Court of Ca ; Alexander Mackenzie: Secret ballot ; Alexander Mackenzie: Royal Military Coll | map:Canada | links
 ---

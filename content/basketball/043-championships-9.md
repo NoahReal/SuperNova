@@ -1,6 +1,6 @@
 ---
 id: championships-9
-title: WNBA Finals 2019, WNBA Finals 2020 and WNBA Finals 2021
+title: WNBA Finals 2019, 2020 and 2021
 unit: championships
 visuals: cmap:WNBA Finals 2019 ; WNBA Finals 2020 ; WNBA Finals 2021 ; WNBA Finals 2022 ; WNBA Finals 2023 ; WNBA Finals 2024 ; WNBA Finals 2025 ; WNBA Finals 2026 | map:Jordan | links
 builds_on: championships-8

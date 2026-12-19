@@ -1,6 +1,6 @@
 ---
 id: championships-3
-title: World Series (MLB) 1925, World Series (MLB) 1926 and World Series (MLB) 1927
+title: World Series (MLB) 1925, 1926 and 1927
 unit: championships
 visuals: cmap:World Series (MLB) 1925 ; World Series (MLB) 1926 ; World Series (MLB) 1927 ; World Series (MLB) 1928 ; World Series (MLB) 1929 ; World Series (MLB) 1930 ; World Series (MLB) 1931 ; World Series (MLB) 1932 | links
 builds_on: championships-2

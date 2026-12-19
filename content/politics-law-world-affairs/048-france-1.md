@@ -1,6 +1,6 @@
 ---
 id: france-1
-title: French Fifth Republic, French president and French parliament
+title: French Fifth Republic, president and parliament
 unit: france
 visuals: photo:President of France | map:France | links
 photo_from: world-civics-snapshots/france-1

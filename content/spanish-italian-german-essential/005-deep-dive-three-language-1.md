@@ -1,6 +1,6 @@
 ---
 id: deep-dive-three-language-1
-title: Spanish verb endings, Spanish ¿ and ¡ and Spanish rolled r
+title: Spanish verb endings, ¿ and ¡ and rolled r
 unit: deep-dive-three-language
 visuals: photo:Spanish dialects and varieties | map:Spain | links
 ---

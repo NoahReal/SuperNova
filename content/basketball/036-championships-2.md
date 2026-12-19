@@ -1,6 +1,6 @@
 ---
 id: championships-2
-title: NBA Finals 1963, NBA Finals 1964 and NBA Finals 1965
+title: NBA Finals 1963, 1964 and 1965
 unit: championships
 visuals: cmap:NBA Finals 1963 ; NBA Finals 1964 ; NBA Finals 1965 ; NBA Finals 1966 ; NBA Finals 1967 ; NBA Finals 1968 ; NBA Finals 1969 ; NBA Finals 1970 | links
 builds_on: championships-1

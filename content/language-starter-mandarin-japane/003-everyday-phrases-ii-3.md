@@ -1,6 +1,6 @@
 ---
 id: everyday-phrases-ii-3
-title: Japanese thanks, Japanese good morning and Japanese goodnight
+title: Japanese thanks, good morning and goodnight
 unit: everyday-phrases-ii
 visuals: cmap:Japanese thanks ; Japanese good morning ; Japanese goodnight ; Japanese sorry ; Japanese scripts ; Hiragana ; Katakana ; Kanji | links
 builds_on: everyday-phrases-ii-2

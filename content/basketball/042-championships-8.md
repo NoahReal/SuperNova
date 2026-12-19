@@ -1,6 +1,6 @@
 ---
 id: championships-8
-title: WNBA Finals 2003, WNBA Finals 2004 and WNBA Finals 2005
+title: WNBA Finals 2003, 2004 and 2005
 unit: championships
 visuals: cmap:WNBA Finals 2003 ; WNBA Finals 2004 ; WNBA Finals 2005 ; WNBA Finals 2006 ; WNBA Finals 2007 ; WNBA Finals 2008 ; WNBA Finals 2009 ; WNBA Finals 2010 | links
 builds_on: championships-7

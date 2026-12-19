@@ -1,6 +1,6 @@
 ---
 id: championships-1
-title: FIFA World Cup 1930, FIFA World Cup 1934 and FIFA World Cup 1938
+title: FIFA World Cup 1930, 1934 and 1938
 unit: championships
 visuals: cmap:FIFA World Cup 1930 ; FIFA World Cup 1934 ; FIFA World Cup 1938 ; FIFA World Cup 1950 ; FIFA World Cup 1954 ; FIFA World Cup 1958 ; FIFA World Cup 1962 ; FIFA World Cup 1966 | map:Netherlands ; Argentina ; Uruguay ; Hungary ; Germany ; Croatia ; Sweden ; Norway ; Mexico ; France ; Canada ; Brazil | links
 ---

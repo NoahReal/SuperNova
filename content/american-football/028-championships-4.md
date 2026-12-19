@@ -1,6 +1,6 @@
 ---
 id: championships-4
-title: Super Bowl XXV (1991), Super Bowl XXVI (1992) and Super Bowl XXVII (1993)
+title: Super Bowl XXV (1991), XXVI (1992) and XXVII (1993)
 unit: championships
 visuals: cmap:Super Bowl XXV (1991) ; Super Bowl XXVI (1992) ; Super Bowl XXVII (1993) ; Super Bowl XXVIII (1994) ; Super Bowl XXIX (1995) ; Super Bowl XXX (1996) ; Super Bowl XXXI (1997) ; Super Bowl XXXII (1998) | links
 builds_on: championships-3

@@ -1,6 +1,6 @@
 ---
 id: championships-6
-title: World Series (MLB) 1958, World Series (MLB) 1959 and World Series (MLB) 1960
+title: World Series (MLB) 1958, 1959 and 1960
 unit: championships
 visuals: cmap:World Series (MLB) 1958 ; World Series (MLB) 1959 ; World Series (MLB) 1960 ; World Series (MLB) 1961 ; World Series (MLB) 1962 ; World Series (MLB) 1963 ; World Series (MLB) 1964 ; World Series (MLB) 1965 | links
 builds_on: championships-5

@@ -1,6 +1,6 @@
 ---
 id: extra-depth-ii-6
-title: Numbers Spanish, Numbers Italian and Numbers German
+title: Numbers Spanish, Italian and German
 unit: extra-depth-ii
 visuals: photo:Romance | links
 builds_on: extra-depth-ii-5

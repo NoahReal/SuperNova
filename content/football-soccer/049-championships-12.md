@@ -1,6 +1,6 @@
 ---
 id: championships-12
-title: Ligue 1 (France) 2007-08, Ligue 1 (France) 2008-09 and Ligue 1 (France) 2009-10
+title: Ligue 1 (France) 2007-08, 2008-09 and 2009-10
 unit: championships
 visuals: cmap:Ligue 1 (France) 2007-08 ; Ligue 1 (France) 2008-09 ; Ligue 1 (France) 2009-10 ; Ligue 1 (France) 2010-11 ; Ligue 1 (France) 2011-12 ; Ligue 1 (France) 2012-13 ; Ligue 1 (France) 2013-14 ; Ligue 1 (France) 2014-15 | map:Monaco ; France ; Spain ; Italy | links
 builds_on: championships-11

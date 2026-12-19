@@ -1,6 +1,6 @@
 ---
 id: championships-4
-title: World Series (MLB) 1936, World Series (MLB) 1937 and World Series (MLB) 1938
+title: World Series (MLB) 1936, 1937 and 1938
 unit: championships
 visuals: cmap:World Series (MLB) 1936 ; World Series (MLB) 1937 ; World Series (MLB) 1938 ; World Series (MLB) 1939 ; World Series (MLB) 1940 ; World Series (MLB) 1941 ; World Series (MLB) 1942 ; World Series (MLB) 1943 | links
 builds_on: championships-3

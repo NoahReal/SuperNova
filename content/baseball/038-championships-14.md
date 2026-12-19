@@ -1,6 +1,6 @@
 ---
 id: championships-14
-title: MLB MVP 2022, MLB MVP 2023 and MLB MVP 2024
+title: MLB MVP 2022, 2023 and 2024
 unit: championships
 visuals: cmap:MLB MVP 2022 ; MLB MVP 2023 ; MLB MVP 2024 ; MLB MVP 2025 ; College World Series 2021 ; College World Series 2022 ; College World Series 2023 ; College World Series 2024 | links
 builds_on: championships-13

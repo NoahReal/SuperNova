@@ -1,6 +1,6 @@
 ---
 id: championships-3
-title: NBA Finals 1979, NBA Finals 1980 and NBA Finals 1981
+title: NBA Finals 1979, 1980 and 1981
 unit: championships
 visuals: cmap:NBA Finals 1979 ; NBA Finals 1980 ; NBA Finals 1981 ; NBA Finals 1982 ; NBA Finals 1983 ; NBA Finals 1984 ; NBA Finals 1985 ; NBA Finals 1986 | links
 builds_on: championships-2

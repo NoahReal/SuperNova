@@ -1,6 +1,6 @@
 ---
 id: roots-1
-title: Root spec/spect, Root dict and Root scrib/script
+title: Root spec/spect, dict and scrib/script
 unit: roots
 visuals: cmap:Root spec/spect ; Root dict ; Root scrib/script ; Root port ; Root tele and graph ; Root bio and logy ; Root anthrop and phil ; Root chrono | links
 ---

@@ -1,6 +1,6 @@
 ---
 id: championships-11
-title: World Series (MLB) 2013, World Series (MLB) 2014 and World Series (MLB) 2015
+title: World Series (MLB) 2013, 2014 and 2015
 unit: championships
 visuals: cmap:World Series (MLB) 2013 ; World Series (MLB) 2014 ; World Series (MLB) 2015 ; World Series (MLB) 2016 ; World Series (MLB) 2017 ; World Series (MLB) 2018 ; World Series (MLB) 2019 ; World Series (MLB) 2020 | links
 builds_on: championships-10

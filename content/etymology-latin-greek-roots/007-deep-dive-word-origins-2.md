@@ -1,6 +1,6 @@
 ---
 id: deep-dive-word-origins-2
-title: Root rupt, Root struct and Root scope
+title: Root rupt, struct and scope
 unit: deep-dive-word-origins
 visuals: cmap:Root rupt ; Root struct ; Root scope ; Root phon ; Root geo ; Root hydr ; Root path | links
 builds_on: deep-dive-word-origins-1

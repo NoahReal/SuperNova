@@ -1,6 +1,6 @@
 ---
 id: championships-1
-title: World Series (MLB) 1903, World Series (MLB) 1904 and World Series (MLB) 1905
+title: World Series (MLB) 1903, 1904 and 1905
 unit: championships
 visuals: cmap:World Series (MLB) 1903 ; World Series (MLB) 1904 ; World Series (MLB) 1905 ; World Series (MLB) 1906 ; World Series (MLB) 1907 ; World Series (MLB) 1908 ; World Series (MLB) 1909 ; World Series (MLB) 1910 | links
 ---

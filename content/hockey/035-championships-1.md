@@ -1,6 +1,6 @@
 ---
 id: championships-1
-title: Stanley Cup (NHL) 1941-42, Stanley Cup (NHL) 1942-43 and Stanley Cup (NHL) 1943-44
+title: Stanley Cup (NHL) 1941-42, 1942-43 and 1943-44
 unit: championships
 visuals: cmap:Stanley Cup (NHL) 1941-42 ; Stanley Cup (NHL) 1942-43 ; Stanley Cup (NHL) 1943-44 ; Stanley Cup (NHL) 1944-45 ; Stanley Cup (NHL) 1945-46 ; Stanley Cup (NHL) 1946-47 ; Stanley Cup (NHL) 1947-48 ; Stanley Cup (NHL) 1948-49 | links
 ---
