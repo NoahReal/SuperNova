@@ -30,6 +30,8 @@ OUT = os.path.join(ROOT, 'data')
 IMG = os.path.join(ROOT, 'img')
 errors, warnings = [], []
 PEOPLE_COURSES = {'basketball', 'hockey', 'baseball', 'american-football', 'football', 'football-soccer', 'film-tv-video-games', 'comedy', 'body-medicine-psychology', 'fighting-martial-arts', 'olympics-tennis-golf', 'motorsport-racing'}
+import textviz
+REPEATS = []
 DRAWN = load_drawn(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lesson_visuals.txt'))
 
 def parse(path):
@@ -238,6 +240,19 @@ for cdir in DIRS:
             if l['level'] != 'basic':
                 for q in l['questions']:
                     if q.get('choices'): q['choices'] = []
+    # no filler: a lesson whose picture repeats an earlier lesson's in this course gets a chart built from its own facts
+    MAIN = ('photo', 'map', 'flags', 'econ', 'numline', 'fracbar', 'array', 'shape') + DKINDS
+    first = {}
+    for l in lessons:
+        main = next((v for v in l['visuals'] if v['kind'] in MAIN), None)
+        if not main: continue
+        sig = (main['kind'], main.get('arg'), main.get('src'))
+        if sig not in first: first[sig] = l['id']; continue
+        own = DRAWN.get(f'{cid}/{l["id"]}') or textviz.make(l)
+        if own:
+            l['visuals'] = [v for v in l['visuals'] if v is not main] + [own]
+            first[(own['kind'], own.get('arg'), None)] = l['id']
+        else: REPEATS.append(f'{cid}/{l["id"]}')
     for l in lessons:
         l['leads'] = [m['id'] for m in lessons if l['id'] in m['pre']]
     course['lessons'] = lessons
@@ -258,6 +273,7 @@ for cdir in DIRS:
                   'lessons': [{'id': l['id'], 'title': l['title'], 'unit': l['unit'], 'level': l['level'], 'vk': vkind(l)} for l in lessons],
                   'cover': covers.get(cid) or next((v for l in lessons for v in l['visuals'] if v['kind'] == 'photo'), None)})
 index.sort(key=lambda c: c.get('order', 99))
+open(os.path.join(ROOT, 'tools', 'repeats.txt'), 'w').write('\n'.join(REPEATS) + '\n')
 json.dump(index, open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for w in warnings: print('note:', w)
 for e in errors: print('ERROR:', e)

@@ -125,7 +125,7 @@ const R = {
   words(a) {
     const it = items(a).map(parts), long = it.some(([w]) => w.length > 13), per = long ? 2 : it.length > 4 ? 3 : it.length, rows = Math.ceil(it.length / per), cw = 540 / per, W = 560, H = rows * 112 + 8; let g = '';
     it.forEach(([w, s, m], i) => { const x = 10 + (i % per) * cw, y = 6 + Math.floor(i / per) * 112;
-      g += box(x + 4, y, cw - 8, 102, 'box tint') + (w.length > 13 ? lines(x + cw / 2, y + 26, w, Math.floor(cw / 8.6), 'mid', 17, 2) : T(x + cw / 2, y + 38, w, 'big')) + (s ? T(x + cw / 2, y + (wrapT(w, Math.floor(cw / 8.6)).length > 1 && w.length > 13 ? 68 : 62), s, 'lab faint') : '') + (m ? T(x + cw / 2, y + (wrapT(w, Math.floor(cw / 8.6)).length > 1 && w.length > 13 ? 88 : 84), m, 'lab b') : ''); });
+      g += box(x + 4, y, cw - 8, 102, 'box tint') + (long ? lines(x + cw / 2, y + 26, w, Math.floor(cw / 8.6), 'mid', 17, 2) : T(x + cw / 2, y + 38, w, 'big')) + (s ? T(x + cw / 2, y + (long && wrapT(w, Math.floor(cw / 8.6)).length > 1 ? 68 : 62), s, 'lab faint') : '') + (m ? lines(x + cw / 2, y + (long && wrapT(w, Math.floor(cw / 8.6)).length > 1 ? 86 : (s ? 82 : 66)), m, Math.floor(cw / 6.8), 'lab b', 14, 2) : ''); });
     return [W, H, g];
   },
   // root=meaning:word,word,word ; ...
