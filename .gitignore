@@ -9,3 +9,6 @@ assets/
 
 tools/__pycache__/
 cache/
+
+# auto photos are committed one by one once checked by eye
+img/auto/
