@@ -5,16 +5,31 @@ The build fails (exit code 1) if any lesson is missing a title, a unit, a visual
 without an answer, or if a lesson builds on one that does not come before it.
 """
 import urllib.parse, hashlib, json, os, re, sys, glob
+DKINDS = ('dates', 'flow', 'cycle', 'stack', 'funnel', 'pyramid', 'grid', 'scale', 'bars', 'venn', 'nest', 'chess', 'words', 'roots', 'truth', 'branch', 'ledger', 'waterfall')
+def load_drawn(path):
+    """tools/lesson_visuals.txt: course/lesson | kind | title | caption | data — a drawn diagram for a lesson with no photo, map or chart."""
+    out = {}
+    if not os.path.exists(path): return out
+    for ln in open(path, encoding='utf-8'):
+        ln = ln.strip()
+        if not ln or ln.startswith('#'): continue
+        key, kind, title, cap, arg = [x.strip() for x in ln.split(' | ', 4)]
+        if kind == 'econ': out[key] = {'kind': 'econ', 'arg': arg}; continue
+        if kind not in DKINDS: raise SystemExit(f'lesson_visuals.txt: unknown kind {kind} for {key}')
+        out[key] = {'kind': kind, 'title': title, 'cap': cap, 'arg': arg}
+    return out
+
 def vkind(l):
     """One letter for the admin dashboard: p photo, m map or flags, d diagram, chart or timeline, c concept map only, n none."""
     k = [v.get('kind') for v in l.get('visuals', [])]
-    return 'p' if 'photo' in k else 'm' if ('map' in k or 'flags' in k) else 'd' if any(x in k for x in ('econ', 'timeline', 'tree', 'math', 'chart', 'diagram', 'numline', 'fracbar', 'array', 'shape')) else 'c' if 'cmap' in k else 'n'
+    return 'p' if 'photo' in k else 'm' if ('map' in k or 'flags' in k) else 'd' if any(x in k for x in DKINDS + ('econ', 'timeline', 'tree', 'math', 'chart', 'diagram', 'numline', 'fracbar', 'array', 'shape')) else 'c' if 'cmap' in k else 'n'
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, 'content')
 OUT = os.path.join(ROOT, 'data')
 IMG = os.path.join(ROOT, 'img')
 errors, warnings = [], []
+DRAWN = load_drawn(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lesson_visuals.txt'))
 
 def parse(path):
     text = open(path, encoding='utf-8').read()
@@ -130,6 +145,9 @@ for cdir in DIRS:
         SPORT = {'hockey': 'rink', 'basketball': 'court', 'baseball': 'diamond', 'american-football': 'gridiron', 'football': 'pitch', 'football-soccer': 'pitch'}
         if cid in SPORT and not any(v['kind'] in ('photo', 'map', 'flags', 'econ', 'timeline', 'tree') for v in visuals):
             visuals.append({'kind': 'econ', 'arg': SPORT[cid]})
+        # otherwise its hand-written drawn diagram (tools/lesson_visuals.txt)
+        if f'{cid}/{lid}' in DRAWN and not any(v['kind'] in ('photo', 'map', 'flags', 'econ', 'tree', 'numline', 'fracbar', 'array', 'shape') + DKINDS for v in visuals):
+            visuals.append(DRAWN[f'{cid}/{lid}'])
         if not visuals: errors.append(f'{name}: no visual')
         if len(sections) < 2: errors.append(f'{name}: needs at least two sections')
         out_q = []

@@ -664,3 +664,17 @@ figure.econ .ice{fill:#dfeef7}figure.econ .wood{fill:#d9b27c;fill-opacity:.45}fi
 figure.econ .gl{stroke:#c0392b;stroke-width:1.2}figure.econ .rl{stroke:#c0392b;stroke-width:2.6}figure.econ .bl{stroke:#2f5dac;stroke-width:3}figure.econ .net{fill:#c0392b}figure.econ .hoop{fill:none;stroke:#d35400;stroke-width:2}
 figure.econ .base{fill:#fff;stroke:var(--ink);stroke-width:1}figure.econ .mound{fill:#b98a55}figure.econ .pl.thin{stroke-opacity:.3}figure.econ .los{stroke:#2f5dac;stroke-width:2.5}figure.econ .ftd{stroke:#e9a23b;stroke-width:2.5}
 [data-theme=dark] figure.econ .ice{fill:#2a3d55}[data-theme=dark] figure.econ .base{fill:#e8ecf4}
+/* drawn lesson diagrams (js/diagrams.js) */
+figure.dg{max-width:620px}
+figure.dg .box.tint{fill:#2d4e8a;fill-opacity:.08;stroke:#2d4e8a;stroke-opacity:.35}
+figure.dg .lab.b{font-weight:600}figure.dg .lab.faint{fill:var(--mute,#5a6475);fill-opacity:1;stroke:none;font-size:11.5px}
+figure.dg .big{font:600 22px 'Source Serif 4',Georgia,serif;fill:var(--ink,#18202e)}
+figure.dg .fillA.solid{fill-opacity:.55}figure.dg .fillA.open{fill-opacity:.3}figure.dg .fillB{fill-opacity:.2}figure.dg .fillB.solid{fill-opacity:.55}figure.dg .fillC.solid{fill:#e9a23b;fill-opacity:.7}
+figure.dg .v{stroke:var(--ink);stroke-opacity:.35;fill-opacity:.18}
+figure.dg .g0{stop-color:#2f5d7c;stop-opacity:.55}figure.dg .g1{stop-color:#b04a2f;stop-opacity:.55}
+figure.dg .tt{fill:#2f6b3f}figure.dg .ff{fill:#a33a2a}
+figure.chess{max-width:360px}figure.chess .sq.lt{fill:#eeeed2}figure.chess .sq.dk{fill:#8ca2ad}figure.chess .sq.hl{fill:#e9c46a}
+figure.chess .pc{font:26px 'DejaVu Sans','Segoe UI Symbol','Noto Sans Symbols 2','Apple Symbols',serif}figure.chess .pc.w{fill:#fff;stroke:#18202e;stroke-width:.9;paint-order:stroke}figure.chess .pc.k{fill:#18202e}
+[data-theme=dark] figure.dg .box.tint{fill:#9db4e0;fill-opacity:.12;stroke:#9db4e0}[data-theme=dark] figure.dg .tt{fill:#7fd19a}[data-theme=dark] figure.dg .ff{fill:#f08c7a}
+[data-theme=dark] figure.chess .sq.lt{fill:#c9cdb8}[data-theme=dark] figure.chess .sq.dk{fill:#5d7480}
+figure.dg .mid{font:600 15px 'Source Serif 4',Georgia,serif;fill:var(--ink,#18202e)}
