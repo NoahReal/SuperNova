@@ -31,6 +31,8 @@ IMG = os.path.join(ROOT, 'img')
 errors, warnings = [], []
 PEOPLE_COURSES = {'basketball', 'hockey', 'baseball', 'american-football', 'football', 'football-soccer', 'film-tv-video-games', 'comedy', 'body-medicine-psychology', 'fighting-martial-arts', 'olympics-tennis-golf', 'motorsport-racing'}
 import textviz
+UNAMES = dict(l.strip().split(' | ', 1) for l in open(os.path.join(ROOT, 'tools', 'unit_names.txt')) if ' | ' in l and not l.startswith('#'))
+REJECT = {l.strip() for l in open(os.path.join(ROOT, 'tools', 'photo_reject.txt')) if l.strip() and not l.startswith('#')}
 REPEATS = []
 DRAWN = load_drawn(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lesson_visuals.txt'))
 
@@ -137,6 +139,7 @@ for cdir in DIRS:
                 else: warnings.append(f'{name}: no free photo found for "{arg}"')
             else:
                 visuals.append({'kind': kind, 'arg': arg})
+        if f'{cid}/{lid}' in REJECT: visuals[:] = [v for v in visuals if v['kind'] != 'photo']
         # sports and people courses: a country map says nothing about a team or a player, so no maps there
         if cid in PEOPLE_COURSES: visuals[:] = [v for v in visuals if v['kind'] != 'map']
         # drop map countries that the text only names as part of a person's name ("Michael Jordan")
@@ -267,6 +270,8 @@ for cdir in DIRS:
             if hits or cid != 'religions':
                 people.append({k: v for k, v in pr.items() if k != 'find'} | {'lessons': hits})
     course['people'] = people
+    for u in course['units']:                                   # clearer unit names (tools/unit_names.txt)
+        if f'{cid}/{u["id"]}' in UNAMES: u['title'] = UNAMES[f'{cid}/{u["id"]}']
     json.dump(course, open(os.path.join(OUT, f'{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index.append({'id': cid, 'order': course.get('order', 99), 'title': course['title'], 'promise': course['promise'], 'accent': course['accent'], 'units': course['units'],
                   'group': course.get('group', 'Deep courses'), 'imported': course.get('imported', False), 'timeline': course.get('timeline', True), 'merged': course.get('merged'),

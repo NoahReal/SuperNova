@@ -1,0 +1,184 @@
+# Clearer unit names: course/unit | new title. The build applies these over the course's own titles.
+religions/foundations | What religion is and how to study it
+basketball/rules | How the game works
+basketball/positions | The five positions
+basketball/teams | NBA, WNBA, Europe, college and Canada
+basketball/players-legends | Today's stars and all-time greats
+basketball/championships | Finals, MVPs and Olympic titles
+hockey/rules | How the game works
+hockey/positions | Forwards, defence and goalies
+hockey/teams | NHL, PWHL, Europe, junior and college
+hockey/players-legends | Today's stars and all-time greats
+hockey/championships | Stanley Cups, MVPs and Olympic gold
+baseball/rules | How the game works
+baseball/positions | The nine positions
+baseball/teams | MLB, Japan and Team Canada
+baseball/people | Today's stars and all-time greats
+baseball/championships | World Series winners, 1903 to today
+american-football/rules | How the game works
+american-football/positions | Offence and defence positions
+american-football/teams | NFL, CFL and college teams
+american-football/people | Today's stars, legends and coaches
+american-football/championships | Super Bowls, MVPs and Grey Cups
+football-soccer/rules | How the game works
+football-soccer/positions | From goalkeeper to striker
+football-soccer/clubs | Clubs from England to South America
+football-soccer/players-legends | Today's stars and all-time greats
+football-soccer/championships | World Cups, continental cups and league titles
+fighting-martial-arts/organizations | Promotions and governing bodies
+fighting-martial-arts/disciplines | Boxing, MMA and the martial arts
+motorsport-racing/deep-dive-more-racing | Points, aerodynamics and other series
+motorsport-racing/extra-depth-ii | Champions, circuits and race rules
+olympics-tennis-golf/deep-dive-more-sport | The Olympics, tennis's Big Three and golf
+olympics-tennis-golf/extra-depth-ii | Olympic history, tennis and golf majors
+asia-middle-east-oceania/deep-dive-regions-featur | Plateaus, seas and disputed borders
+asia-middle-east-oceania/deep-dive-more-region | Energy, trade routes and water
+asia-middle-east-oceania/extra-depth | Capitals and natural features compared
+asia-middle-east-oceania/more-cities | More of Asia's giant cities
+africa-south-america/deep-dive-peoples-places | Wonders, empires and economies
+africa-south-america/extra-depth-ii | Rivers, cities and borders compared
+africa-south-america/more-cities | More of Brazil's big cities
+flags-currencies-transit/deep-dive-symbols-money | Unusual flags, currencies and metros
+flags-currencies-transit/extra-depth-ii | Famous flags and currencies
+us-history-civics/deep-dive-institutions | Checks, balances and expansion
+us-history-civics/extra-depth-ii | Founding documents and amendments
+philosophy-religion/ideas-traditions | Famous ideas and world traditions
+philosophy-religion/extra-depth | Confucius to Kierkegaard
+philosophy-religion/extra-depthx | The early church councils
+morality-ethics/tier-1-foundations | Arguments: valid and sound
+morality-ethics/tier-2-core-mechanics | The three big ethical theories
+morality-ethics/extended-core | Knowledge, mind and the social contract
+morality-ethics/tier-3-pre-exam-readines | Fallacies and hard cases
+french-vocabulary-idioms/more-essentials | Everyday expressions and grammar
+french-vocabulary-idioms/deep-dive-french-in-use | French in conversation
+french-vocabulary-idioms/extra-depth | Greetings, travel phrases and idioms
+spanish-italian-german-essential/romance-and-german-basic | Grammar across three languages
+spanish-italian-german-essential/deep-dive-three-language | Sounds and habits of each language
+spanish-italian-german-essential/extra-depth-ii | Travel phrases and pronunciation
+etymology-latin-greek-roots/deep-dive-word-origins | More Latin roots
+etymology-latin-greek-roots/extra-depth-ii | Greek roots and common prefixes
+world-writing-systems-alphabets/deep-dive-scripts-of-the | How scripts spread and changed
+world-writing-systems-alphabets/extra-depth-ii | Alphabets, abugidas and characters
+language-starter-mandarin-japane/everyday-phrases-ii | Everyday phrases in Mandarin and Japanese
+body-medicine-psychology/deep-dive-more-body | Heart, hormones and skin
+body-medicine-psychology/extra-depth-ii | Blood, organs and balance
+technology-ai/ai-basics | How AI learns
+technology-ai/deep-dive-devices-networ | Inside your phone and network
+technology-ai/extra-depth-ii | Bits, chips and connections
+technology-ai/foundations-neurons-laye | Neurons and layers
+technology-ai/evaluation-practice | Testing and training models
+stratigraphy-paleontology-evolut/deep-dive-more-deep-time | Extinctions and the time scale
+stratigraphy-paleontology-evolut/extra-depth-ii | Rock layers, dating and the dinosaur eras
+atmospheric-science-oceanography/deep-dive-more-climate | Winds, currents and storms
+atmospheric-science-oceanography/extra-depth-ii | The atmosphere and the North Atlantic
+atmospheric-science-oceanography/tier-1-foundations | Earth's layers and seasons
+atmospheric-science-oceanography/tier-2-core-mechanics | Plates, weathering and erosion
+atmospheric-science-oceanography/extended-core | Rocks, oceans and weather
+atmospheric-science-oceanography/tier-3-pre-exam-readines | Deep time and the Big Bang
+organic-polymer-industrial-chemi/organic-foundations | Naming organic molecules
+organic-polymer-industrial-chemi/deep-dive-more-chemistry | Isomers, plastics and medicines
+organic-polymer-industrial-chemi/extra-depth-ii | Hydrocarbons, acids and polymers
+discrete-math-combinatorics-grap/deep-dive-more-discrete | Counting, colouring and logic
+discrete-math-combinatorics-grap/deep-dive-techniques | Counting and graph techniques
+discrete-math-combinatorics-grap/extra-depth-ii | Sets, factorials and proofs
+number-theory-algebra-geometry-c/deep-dive-more-foundatio | Algorithms, fields and vectors
+number-theory-algebra-geometry-c/deep-dive-reasoning | Primes, Pythagoras and logarithms
+number-theory-algebra-geometry-c/extra-depth-ii | Primes, squares and exponents
+decision-theory-game-theory-risk/deep-dive-more-strategy | Repeated games and risk
+decision-theory-game-theory-risk/deep-dive-applied-strate | Strategy in practice
+decision-theory-game-theory-risk/extra-depth-ii | Mixed strategies, signals and paradoxes
+decision-theory-game-theory-risk/tier-1-foundations | Good and bad arguments
+decision-theory-game-theory-risk/tier-2-core-mechanics | Valid forms and fallacies
+decision-theory-game-theory-risk/extended-core | Formal logic
+decision-theory-game-theory-risk/tier-3-pre-exam-readines | Bayes, framing and equilibrium
+decision-theory-game-theory-risk/extra-practice | Practice: logic and biases
+ecology-environmental-science/deep-dive-more-ecology | Cascades, invasions and carbon sinks
+ecology-environmental-science/extra-depth-ii | Food webs and population growth
+nutrition-fitness-sleep-science/deep-dive-more-wellness | Protein, fitness and sleep
+nutrition-fitness-sleep-science/extra-depth-ii | Energy, fats and metabolism
+nutrition-fitness-sleep-science/tier-1-foundations | How the body stays in balance
+nutrition-fitness-sleep-science/tier-2-core-mechanics | Germs, immunity and the heart
+nutrition-fitness-sleep-science/extended-core | Diet, exercise and mental health
+nutrition-fitness-sleep-science/tier-3-pre-exam-readines | Risk factors and prevention
+poker-card-games/extra-depth | Hands, bankroll and variance
+culinary-food-science/deep-dive-kitchen-scienc | Searing, baking and emulsions
+culinary-food-science/extra-depth-ii | Browning, brining and taste
+first-aid-wilderness-survival/deep-dive-emergencies | Strokes, sprains and home hazards
+first-aid-wilderness-survival/extra-depth-ii | Heat, cold and life support
+home-auto-maintenance/deep-dive-maintenance | Seasonal car and home checks
+home-auto-maintenance/extra-depth-ii | Oil, tires and the furnace
+negotiation-body-language/deep-dive-persuasion-pre | Anchors, silence and reading people
+negotiation-body-language/extra-depth-ii | BATNA, concessions and tactics
+medicine-clinical-reasoning/deep-dive-more-clinical | Test accuracy and evidence
+medicine-clinical-reasoning/extra-depth-ii | Triage, vital signs and antibiotics
+engineering-fundamentals/core-engineering-ideas | Safety margins and famous failures
+engineering-fundamentals/deep-dive-more-engineeri | Fatigue, beams and hydraulics
+engineering-fundamentals/extra-depth-ii | Stress, structures and heat
+agriculture-forestry-fisheries/deep-dive-more-primary-i | No-till farming and fisheries
+agriculture-forestry-fisheries/extra-depth-ii | Soil, irrigation and growing methods
+journalism-diplomacy-intelligenc/deep-dive-more-craft | Libel, envoys and the Five Eyes
+journalism-diplomacy-intelligenc/extra-depth-ii | News writing and diplomacy basics
+pre-course-organizational-behavi/tier-1-foundations | What OB studies
+pre-course-organizational-behavi/tier-2-core-mechanics | Theories of motivation
+pre-course-organizational-behavi/core-ideas-ii | Attitudes, motivation and groups
+pre-course-organizational-behavi/extended-core | Emotional intelligence and change
+pre-course-organizational-behavi/tier-3-pre-exam-readines | Goals, conflict and culture
+pre-course-organizational-behavi/apply-it | Workplace cases
+pre-course-organizational-behavi/extra-practice | Practice: motivation, teams and leadership
+pre-course-marketing-operations/tier-1-foundations | The marketing mix and STP
+pre-course-marketing-operations/tier-2-core-mechanics | Customer value and pricing
+pre-course-marketing-operations/core-ideas-ii | Research, brands and flow
+pre-course-marketing-operations/core-ideas-iii | Research, pricing and lean operations
+pre-course-marketing-operations/tier-3-pre-exam-readines | Life cycles, capacity and quality
+pre-course-marketing-operations/extra-practice | Practice: marketing and operations
+pre-course-history-civics/tier-1-foundations | Sources and chronology
+pre-course-history-civics/tier-2-core-mechanics | Change, continuity and perspective
+pre-course-history-civics/extended-core | From Athens to the modern world
+pre-course-history-civics/tier-3-pre-exam-readines | How history is written
+pre-course-geography-maps/tier-1-foundations | Coordinates, scale and direction
+pre-course-geography-maps/tier-2-core-mechanics | Projections, relief and climate
+pre-course-geography-maps/extended-core | Reading any map
+pre-course-geography-maps/tier-3-pre-exam-readines | Thematic maps and geopolitics
+aviation-airline-economics/operations-deep-dive | Fleets, leasing and costs
+aviation-airline-economics/deep-dive-more-aviation | Flight, low-cost carriers and Boeing vs Airbus
+aviation-airline-economics/extra-depth-ii | Load factor, fuel and alliances
+maritime-shipping-chokepoints/deep-dive-ships-ports-ro | Ship sizes, ports and routes
+maritime-shipping-chokepoints/extra-depth-ii | Canals, straits and freight rates
+maritime-shipping-chokepoints/extra-depth-iii | Ship size limits
+maritime-shipping-chokepoints/deep-dive-seas-treaties | Passage rights and sea courts
+maritime-shipping-chokepoints/extra-depth-iix | The law of the sea
+rail-trucking/deep-dive-freight-networ | Rail against road
+rail-trucking/extra-depth-ii | Containers, railroads and trucking costs
+power-grids-mega-projects/grid-mechanics | How the grid is balanced
+power-grids-mega-projects/deep-dive-grids-dams-big | Blackouts, solar and big builds
+power-grids-mega-projects/extra-depth-ii | Peak power, hydro and nuclear
+retail-grocery-margins/deep-dive-retail-economi | Margins, cross-docking and retail data
+retail-grocery-margins/extra-depth-ii | Grocery margins and the big chains
+hospitality-real-estate/deep-dive-hotels-propert | Hotel and property economics
+hospitality-real-estate/extra-depth-ii | Hotel metrics and the property cycle
+hospitality-real-estate/extra-depth-iii | Hotel profit and break-even
+pharma-healthcare-systems/deep-dive-drugs-health-p | Trials, formularies and prices
+pharma-healthcare-systems/extra-depth-ii | Drug development and the US system
+sports-entertainment-business/deep-dive-leagues-stars | League rules and film economics
+sports-entertainment-business/deep-dive-more-business | Caps, sponsors and stadiums
+sports-entertainment-business/extra-depth | Salary caps, tickets and labour
+energy-commodities/markets-mechanics | Oil benchmarks and commodity cycles
+energy-commodities/deep-dive-oil-gas-power | Oil, power storage and metals
+energy-commodities/extra-depth-ii | Canadian oil, gas and mining
+energy-commodities/extra-depth-iii | Prices and reserves
+geographic-constraints-resource/deep-dive-geography-as-d | Plains, chokepoints and water
+geographic-constraints-resource/extra-depth-ii | Rivers, climate and land
+geographic-constraints-resource/extra-depth-iii | Scarce and non-renewable resources
+trade-sanctions/deep-dive-tariffs-deals | Who pays tariffs, and trade deals
+trade-sanctions/extra-depth-ii | Tariffs, trade blocs and rules of origin
+food-agricultural-supply-chains/deep-dive-farm-to-fork | Prices, labour and labels
+food-agricultural-supply-chains/extra-depth-ii | Processors, ports and spoilage
+food-agricultural-supply-chains/extra-depth-iii | Farmgate prices and middlemen
+urban-planning-construction/deep-dive-cities-buildin | Zoning, Jane Jacobs and building codes
+urban-planning-construction/deep-dive-more-cities | Density, heat and construction costs
+urban-planning-construction/extra-depth | Zoning, housing and structures
+history-of-economic-technologica/deep-dive-turning-points | Enclosure to globalisation
+history-of-economic-technologica/deep-dive-more-shifts | Railways to platforms
+history-of-economic-technologica/extra-depth | Bronze Age to the container ship
+history-of-economic-technologica/deep-dive-more-innovator | Inventors who changed the world
+history-of-economic-technologica/extra-depthx | Great inventions and discoveries
