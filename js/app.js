@@ -2,7 +2,8 @@
 import { S, save, today, logToday, schedule, match, getIndex, getJSON, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState,
   LEVELS, LEVEL_NAME, levelLessons, levelDone, levelOpen, placed, minutesOn, addTime, dayStatus, streak, record, rate, backups, restoreBackup } from './core.js';
 import { audioBar } from './audio.js';
-import { sceneSVG, sceneName, SCENES } from './scenes.js';
+import { sceneSVG, sceneName, sceneStep, SCENES } from './scenes.js';
+import { playLine, hasLine, boardSVG, animate } from './chessplay.js';
 import { addXP, checkAchievements, achievementsHTML, levelHTML, toast } from './play.js';
 import { syncInfo, configure, sendCode, verifyCode, signOut, syncNow } from './sync.js';
 import { GEN, mathVisual } from './maths.js';
@@ -547,8 +548,8 @@ async function lessonView(cid, lid) {
   const kindOf = h => ({ 'Why it matters': 'why', 'The basic idea': 'basic', 'How it works': 'how', 'A closer look': 'closer', 'Watch out for': 'watch' })[h] || 'other';
   const sec = (s, i) => `<section class="lsec k-${kindOf(s.h)}" id="sec-${i}">${headOf(s) ? `<h2 data-h="${esc(s.h)}">${esc(headOf(s))}</h2>` : ''}${body(s, i)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
-  const gfig = vis('guide').length ? guideFig(vis('guide')[0], l) : world && vis('map').length ? mapGuide(world, vis('map')[0].arg, l) : (G = null, '');
-  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world && !(G && G.type === 'map') ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).map(diagram).join('') : '') + (i === 0 ? teamStrip(cid, l) + headStrip(l) : ''));
+  const gfig = (vis('guide').length && guideFig(vis('guide')[0], l)) || (world && vis('map').length && mapGuide(world, vis('map')[0].arg, l)) || chessGuide(l) || dgGuide(l) || (G = null, '');
+  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world && !(G && G.type === 'map') ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).filter(v => !(G && G.type === 'dg' && G.v === v)).map(diagram).join('') : '') + (i === 0 ? teamStrip(cid, l) + headStrip(l) : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${acc(c.accent)}"><nav class="lcrumb" aria-label="Where you are"><a href="#/c/${cid}">${esc(c.title)}</a><span>${esc(unit.title)}</span></nav>
@@ -680,10 +681,10 @@ let G = null, GOBS = null;
 const FACTRE = /^([^:]{2,60}): (.+)$/;
 function guideFig(v, l) {
   const a = v.arg || {}, sc = SCENES[a.scene]; if (!sc) { G = null; return ''; }
-  const steps = (a.steps || []).map(x => ({ ...x, r: x.r.filter(r => sc.regions[r]) })).filter(x => x.r.length);
+  const steps = (a.steps || []).map(x => ({ ...x, r: x.r.filter(r => sc.regions[r] || (sc.spots || {})[r]) })).filter(x => x.r.length);
   if (steps.length < 2) { G = null; return ''; }
   G = { type: 'scene', scene: a.scene, steps, cur: -1 };
-  return gshell(sceneSVG(a.scene, []), steps.map(x => x.t || sceneName(a.scene, x.r[0])));
+  return gshell(sceneSVG(a.scene, [], '', { spots: steps.some(x => x.r.some(r => (sc.spots || {})[r])) }), steps.map(x => x.t || sceneName(a.scene, x.r[0])));
 }
 function mapGuide(world, arg, l) {
   const names = String(arg || '').split(';').map(x => x.trim()).filter(n => world[n]);
@@ -697,17 +698,53 @@ function mapGuide(world, arg, l) {
   const svg = (worldMap(world, arg).match(/<svg[\s\S]*<\/svg>/) || [''])[0];
   return gshell(svg, steps.map(x => x.r.join(', ')), 'gmap');
 }
-const gshell = (svg, names, cls = '') => `<figure class="guide ${cls}" id="guide"><div class="gsvg" id="gsvg">${svg}</div><figcaption id="gcap"><span class="muted">Each part lights up as you read about it.</span></figcaption>
+// a drawn diagram (flow, cycle, term cards, bars...) steps too: each paragraph lights the item it is about
+const DGSTEP = ['flow', 'cycle', 'stack', 'funnel', 'pyramid', 'words', 'bars', 'grid', 'roots', 'branch', 'dates'];
+const normT = t => String(t || '').toLowerCase().replace(/&amp;/g, '&').replace(/&#39;|&quot;/g, '').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+function dgGuide(l) {
+  const v = (l.visuals || []).find(x => DGSTEP.includes(x.kind)); if (!v) return '';
+  const html = diagram(v), svg = (html.match(/<svg[\s\S]*<\/svg>/) || [''])[0]; if (!svg) return '';
+  const texts = [...svg.matchAll(/<text[^>]*class="([^"]*)"[^>]*>([^<]*)<\/text>/g)].map((m, n) => ({ n, cls: m[1], t: normT(m[2]), raw: m[2].replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"') }));
+  const labels = texts.filter(x => /\b(b|big|mid)\b/.test(x.cls) || (['bars', 'dates'].includes(v.kind) && x.cls === 'lab')).filter(x => x.t.length >= 3 && !/^\d+( bc)?$/.test(x.t));
+  if (labels.length < 2) return '';
+  const steps = [];
+  l.sections.forEach((s, i) => s.p.forEach((p, j) => { if (/^in this lesson/i.test(p)) return; const m0 = p.match(FACTRE), m = m0 && m0[1].length <= 34 ? m0 : null, head = normT(m ? m[1] : ''), body = ' ' + normT(p) + ' ';
+    let hit = head ? labels.filter(x => head === x.t || (x.t.length >= 4 && head.startsWith(x.t)) || (head.length >= 4 && x.t.startsWith(head))) : [];
+    if (!hit.length) hit = labels.filter(x => x.t.length >= 5 && body.includes(' ' + x.t + ' ')).slice(0, 2);
+    if (hit.length) steps.push({ k: `${i}.${j}`, r: hit.map(x => x.n), t: m ? m[1] : '' }); }));
+  if (steps.length < 2 || new Set(steps.flatMap(x => x.r)).size < 2) return '';
+  G = { type: 'dg', v, steps, cur: -1, names: steps.map(x => x.t || texts[x.r[0]].raw) };
+  const cap = (html.match(/<figcaption>([\s\S]*?)<\/figcaption>/) || ['', ''])[1];
+  return gshell(svg, G.names, 'gdg', cap);
+}
+// a line of chess moves in a paragraph plays out on the board while you read it
+let CHESSSTOP = null;
+function chessGuide(l) {
+  const steps = [];
+  l.sections.forEach((s, i) => s.p.forEach((p, j) => { if (!hasLine(p)) return; const fr = playLine(p.slice(p.search(/(^|\s)1\./)));
+    if (fr.length < 2) return; const nm = (p.match(/moves (?:of|in) (?:the )?(.+?)(?: and what| \?|\?)/i) || p.match(/^([^:]{3,40}):/) || [])[1] || '';
+    steps.push({ k: `${i}.${j}`, fr, t: nm, line: (p.match(/1\.[\s\S]*$/) || [''])[0].replace(/\.$/, '') }); }));
+  if (steps.length < 2) return '';
+  G = { type: 'chess', steps, cur: -1 };
+  return gshell(boardSVG(), steps.map(x => x.t || x.line.slice(0, 30)), 'gchess');
+}
+const gshell = (svg, names, cls = '', cap = '') => `<figure class="guide ${cls}" id="guide"><div class="gsvg" id="gsvg">${svg}</div><figcaption id="gcap"><span class="muted">${cap || 'Each part lights up as you read about it.'}</span></figcaption>
   <div class="gnav"><button class="gfold" onclick="SN.gfold()" aria-label="Hide or show the picture" aria-expanded="true"></button><div class="gdots">${names.map((n, k) => `<button aria-label="Show ${esc(n)}" onclick="SN.gstep(${k}, true)"></button>`).join('')}</div></div></figure>`;
 SN.gstep = (n, jump) => {
   if (!G || !G.steps[n]) return;
   const st = G.steps[n], box = document.getElementById('gsvg'), cap = document.getElementById('gcap'); if (!box) return;
   if (n !== G.cur) {
     G.cur = n;
-    if (G.type === 'scene') box.innerHTML = sceneSVG(G.scene, st.r, st.t || '');
+    if (G.type === 'scene') sceneStep(box.querySelector('svg'), G.scene, st.r, st.t || '');
+    else if (G.type === 'chess') { if (CHESSSTOP) CHESSSTOP(); CHESSSTOP = animate(box.querySelector('svg'), st.fr); }
+    else if (G.type === 'dg') { const tx = box.querySelectorAll('svg text'); box.querySelectorAll('.hit').forEach(e => e.classList.remove('hit')); box.classList.add('stepping');
+      st.r.forEach(n => { const t = tx[n]; if (!t) return; t.classList.add('hit'); let e = t.previousElementSibling, k = 0;
+        while (e && k < 6 && !(/^(rect|path|circle)$/i.test(e.tagName) && !e.classList.contains('arrow'))) { if (e.tagName === 'text') e.classList.add('hit'); e = e.previousElementSibling; k++; }
+        if (!e || k >= 6) { e = t.nextElementSibling; if (!(e && /^(rect|circle)$/i.test(e.tagName))) e = null; }
+        if (e) e.classList.add('hit'); let nx = t.nextElementSibling; while (nx && nx.tagName === 'text' && !/\b(b|big|mid)\b/.test(nx.getAttribute('class') || '')) { nx.classList.add('hit'); nx = nx.nextElementSibling; } }); }
     else { box.querySelectorAll('path.cur').forEach(p => p.classList.remove('cur')); st.r.forEach(c => box.querySelectorAll(`path[data-c="${CSS.escape(c)}"]`).forEach(p => p.classList.add('cur'))); box.classList.add('stepping'); }
-    const names = G.type === 'scene' ? st.r.map(r => sceneName(G.scene, r)) : st.r;
-    cap.innerHTML = `<b>${esc(names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0])}</b>${st.t && !names.includes(st.t) ? `<span class="muted"> · ${esc(st.t)}</span>` : ''}`;
+    const names = G.type === 'scene' ? st.r.map(r => sceneName(G.scene, r)) : G.type === 'dg' ? [G.names[n]] : G.type === 'chess' ? [st.t || 'The moves'] : st.r;
+    cap.innerHTML = `<b>${esc(names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0])}</b>${G.type === 'chess' ? `<span class="muted"> · ${esc(st.line)}</span>` : st.t && !names.includes(st.t) ? `<span class="muted"> · ${esc(st.t)}</span>` : ''}`;
     document.querySelectorAll('#guide .gdots button').forEach((b, k) => b.classList.toggle('on', k === n));
     document.querySelectorAll('.gcur').forEach(e => e.classList.remove('gcur'));
     const el = document.querySelector(`[data-gp="${st.k}"]`); if (el) el.classList.add('gcur');

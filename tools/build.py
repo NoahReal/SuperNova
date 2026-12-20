@@ -30,7 +30,7 @@ OUT = os.path.join(ROOT, 'data')
 IMG = os.path.join(ROOT, 'img')
 errors, warnings = [], []
 PEOPLE_COURSES = {'basketball', 'hockey', 'baseball', 'american-football', 'football', 'football-soccer', 'film-tv-video-games', 'comedy', 'body-medicine-psychology', 'fighting-martial-arts', 'olympics-tennis-golf', 'motorsport-racing'}
-import textviz, guided
+import textviz, guided, deq
 UCOVERS = json.load(open(os.path.join(ROOT, 'img', 'unit_covers.json'))) if os.path.exists(os.path.join(ROOT, 'img', 'unit_covers.json')) else {}
 UNAMES = dict(l.strip().split(' | ', 1) for l in open(os.path.join(ROOT, 'tools', 'unit_names.txt')) if ' | ' in l and not l.startswith('#'))
 REJECT = {l.strip() for l in open(os.path.join(ROOT, 'tools', 'photo_reject.txt')) if l.strip() and not l.startswith('#')}
@@ -257,6 +257,8 @@ for cdir in DIRS:
             l['visuals'] = [v for v in l['visuals'] if v is not main] + [own]
             first[(own['kind'], own.get('arg'), None)] = l['id']
         else: REPEATS.append(f'{cid}/{l["id"]}')
+    for l in lessons:                                           # quiz-style "What is X? ..." paragraphs read as "X: ..." (tools/deq.py)
+        for sct in l['sections']: sct['p'] = [deq.deq(p) for p in sct['p']]
     for l in lessons:                                           # guided visual: a court, rink or pitch that lights up as the lesson goes (tools/guided.py)
         g = guided.make(cid, l)
         if g: l['visuals'] = [g] + l['visuals']

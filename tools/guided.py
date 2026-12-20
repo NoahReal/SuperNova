@@ -99,11 +99,51 @@ SCENES = {
             'court': ['grass court', 'clay court', 'hard court', 'court surface'],
         }},
 }
+# player spots: where a position stands. A player's paragraph lights their spot, labelled with their name.
+SPOTS = {
+    'court': {'pg': ['point guard', 'floor general', 'playmaker', 'playmaking', 'combo guard', 'guard'], 'sg': ['shooting guard', 'sharpshooting', 'sharpshooter', 'shooter', 'scorer', 'scoring guard', 'three-point shooter'],
+              'sf': ['small forward', 'wing', 'swingman', 'forward'], 'pf': ['power forward', 'stretch four', 'stretch big'],
+              'c': ['center (c', 'centre (c', 'center', 'centre', 'big man', 'rim protector', 'shot-blocking', 'shot blocker', 'seven-footer', '7-footer', 'rebounder']},
+    'rink': {'g': ['goalie', 'goaltender', 'netminder', 'vezina', 'shutout', 'shutouts', 'save percentage'], 'ld': ['defenceman', 'defenseman', 'defencemen', 'defensemen', 'blueliner', 'norris', 'defence (d', 'defense (d', 'shutdown'],
+             'c': ['centre (c', 'center (c', 'centre', 'center', 'centreman', 'faceoff', 'two-way', 'selke'], 'lw': ['left wing', 'left winger', 'winger', 'sniper', 'goal scorer', 'goalscorer', 'rocket richard'], 'rw': ['right wing', 'right winger', 'power forward']},
+    'pitch': {'gk': ['goalkeeper', 'keeper', 'goalie', 'golden glove'], 'cb': ['centre-back', 'center back', 'centre back', 'defender', 'sweeper', 'libero'], 'fb': ['full-back', 'fullback', 'wing-back', 'left-back', 'right-back'],
+              'mf': ['midfielder', 'midfield', 'playmaker', 'number 10', 'regista', 'box-to-box'], 'w': ['winger', 'wide forward', 'dribbler'], 'st': ['striker', 'centre-forward', 'center forward', 'goalscorer', 'goal scorer', 'golden boot', 'forward', 'scorer']},
+    'gridiron': {'qb': ['quarterback', 'quarterbacks', 'qb', 'passer', 'passing'], 'rb': ['running back', 'running backs', 'rusher', 'rushed', 'rushing', 'back'], 'wr': ['wide receiver', 'receiver', 'receivers', 'catches', 'receiving'],
+                 'te': ['tight end', 'tight ends'], 'ol': ['offensive line', 'offensive lineman', 'left tackle', 'lineman'], 'dl': ['defensive end', 'defensive tackle', 'pass rusher', 'edge rusher', 'sacks', 'defensive line'],
+                 'lb': ['linebacker', 'linebackers'], 'cbk': ['cornerback', 'cornerbacks', 'shutdown corner'], 's': ['safety', 'safeties', 'free safety', 'strong safety']},
+    'diamond': {'p': ['pitcher', 'pitchers', 'ace', 'starter', 'reliever', 'closer', 'cy young', 'no-hitter', 'strikeout', 'strikeouts', 'pitching', 'flame-throwing', 'velocity'], 'ca': ['catcher', 'catchers'],
+                'b1': ['first baseman'], 'b2': ['second baseman'], 'ss': ['shortstop', 'shortstops'], 'b3': ['third baseman'], 'lf': ['left fielder'], 'cf': ['centre fielder', 'center fielder', 'outfielder', 'gold glove'], 'rf': ['right fielder'],
+                },
+}
+SCENES['body'] = {
+    'courses': {'human-anatomy-physiology', 'body-medicine-psychology', 'biology', 'pre-course-health-basics', 'pre-course-biology', 'nutrition-fitness-sleep-science', 'first-aid-wilderness-survival', 'medicine-clinical-reasoning'},
+    'regions': {
+        'brain': ['brain', 'cerebrum', 'cerebellum', 'cerebral', 'cortex', 'neuron', 'neurons', 'nervous system', 'stroke', 'concussion', 'memory', 'hypothalamus', 'pituitary', 'brainstem', 'dementia', 'alzheimer'],
+        'airway': ['airway', 'windpipe', 'trachea', 'choking', 'heimlich', 'larynx', 'throat'],
+        'thyroid': ['thyroid'],
+        'lungs': ['lung', 'lungs', 'breathing', 'breath', 'respiratory', 'alveoli', 'asthma', 'pneumonia', 'diaphragm', 'oxygen'],
+        'heart': ['heart', 'cardiac', 'cardiovascular', 'heart attack', 'cpr', 'pulse', 'heartbeat', 'heart rate', 'atrium', 'ventricle', 'aorta'],
+        'liver': ['liver', 'bile', 'hepatitis', 'cirrhosis', 'glycogen'],
+        'stomach': ['stomach', 'gastric', 'digestion', 'digestive', 'ulcer', 'heartburn', 'acid reflux'],
+        'pancreas': ['pancreas', 'insulin', 'diabetes', 'blood sugar', 'glucose'],
+        'kidneys': ['kidney', 'kidneys', 'urine', 'dialysis', 'nephron', 'dehydration', 'hydration'],
+        'intestines': ['intestine', 'intestines', 'small intestine', 'large intestine', 'colon', 'bowel', 'gut', 'microbiome', 'fibre', 'fiber'],
+        'bladder': ['bladder', 'urinary'],
+        'spine': ['spine', 'spinal cord', 'spinal', 'vertebrae', 'vertebra', 'back pain', 'reflex'],
+        'bones': ['bone', 'bones', 'skeleton', 'skeletal', 'fracture', 'fractures', 'femur', 'osteoporosis', 'calcium', 'joint', 'joints', 'cartilage', 'marrow', 'splint'],
+        'muscles': ['muscle', 'muscles', 'muscular', 'strength training', 'protein synthesis', 'tendon', 'tendons', 'sprain', 'strain', 'hypertrophy'],
+        'skin': ['skin', 'burn', 'burns', 'sunburn', 'sunscreen', 'wound', 'wounds', 'blister', 'frostbite', 'cut', 'cuts', 'dermis', 'epidermis'],
+        'blood': ['blood', 'artery', 'arteries', 'vein', 'veins', 'capillaries', 'blood pressure', 'bleeding', 'tourniquet', 'circulation', 'circulatory', 'red blood cells', 'plasma', 'hemoglobin', 'haemoglobin', 'hypertension', 'cholesterol'],
+    }}
 BY_COURSE = {c: sid for sid, s in SCENES.items() for c in s['courses']}
 
 def _pats(words):
     return [re.compile(r'(?<![a-z0-9])' + re.escape(w) + r'(?![a-z0-9])') for w in words]
 PATS = {sid: {rid: _pats(ws) for rid, ws in s['regions'].items()} for sid, s in SCENES.items()}
+SPATS = {sid: {rid: list(zip(ws, _pats(ws))) for rid, ws in d.items()} for sid, d in SPOTS.items()}
+def best_spot(sid, txt):   # the position whose longest matching phrase is longest: "sharpshooting guard" beats "guard"
+    hits = [(max(len(w) for w, pt in kp if pt.search(txt)), rid) for rid, kp in SPATS.get(sid, {}).items() if any(pt.search(txt) for _, pt in kp)]
+    return [max(hits)[1]] if hits else []
 FACT = re.compile(r'^([^:]{2,60}): (.+)$')
 
 def load_hand(path=os.path.join(ROOT, 'tools', 'guided.txt')):
@@ -136,10 +176,14 @@ def make(cid, lesson):
             head, text = (m.group(1), p) if m else ('', p)
             low = text.lower()
             # a "Term: definition" paragraph is about its term first: match the term, then the definition
-            regs = [rid for rid, ps in PATS[sid].items() if any(pt.search(head.lower()) for pt in ps)]
-            if not regs: regs = [rid for rid, ps in PATS[sid].items() if any(pt.search(low) for pt in ps)][:2]
+            first = lambda table, txt: [rid for rid, ps in table.get(sid, {}).items() if any(pt.search(txt) for pt in ps)]
+            # a position named in the term, then a part of the playing surface; for a person, where they play
+            regs = best_spot(sid, head.lower()) or first(PATS, head.lower())
+            if not regs:
+                pos = best_spot(sid, low[len(head):] if head else low)
+                regs = pos or first(PATS, low)[:2]
             if regs and not (i == 0 and low.startswith('in this lesson')):
-                steps.append({'k': f'{i}.{j}', 'r': regs[:3], 't': head})
+                steps.append({'k': f'{i}.{j}', 'r': regs[:3], 't': head if head and len(head) <= 32 and '?' not in head else ''})
     if sid == 'tennis' and 'tennis' not in ' '.join(p for sec in lesson['sections'] for p in sec['p']).lower(): return None
     if len(steps) < 2 or len({r for s in steps for r in s['r'] if r != 'court'}) < 2: return None
     return {'kind': 'guide', 'arg': {'scene': sid, 'steps': steps[:16]}}

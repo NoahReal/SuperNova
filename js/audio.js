@@ -67,11 +67,16 @@ function render(i) {
 export const voiceQuality = v => !v ? 'none' : 'natural';
 
 // Text written for the eye, rewritten for the ear: no symbols or abbreviations read letter by letter.
-const SPOKEN = [[/\bc\. ?(?=\d)/g, 'around '], [/(\d{3,4})\s*[-–]\s*(\d{2,4})/g, '$1 to $2'], [/\bBC\b/g, 'B.C.'], [/\bAD\b/g, 'A.D.'],
+const SPOKEN = [[/\bc\. ?(?=\d)/g, 'around '], [/\b(\d{2})00s\b/g, 'the $1 hundreds'], [/\b(1[0-9]|20)(\d)0s\b/g, 'the $1$20s'], [/(\d{3,4})\s*[-–]\s*(\d{2,4})/g, '$1 to $2'], [/\bBC\b/g, 'B.C.'], [/\bAD\b/g, 'A.D.'],
   [/\be\.g\./gi, 'for example'], [/\bi\.e\./gi, 'that is'], [/\betc\./gi, 'and so on'], [/\bvs\.?\b/gi, 'versus'], [/%/g, ' percent'],
   [/×/g, ' times '], [/÷/g, ' divided by '], [/−/g, ' minus '], [/=/g, ' equals '], [/²/g, ' squared'], [/³/g, ' cubed'], [/½/g, 'one half'], [/π/g, 'pi'],
   [/√(\d+)/g, 'the square root of $1'], [/(\d)\/(\d)/g, '$1 over $2'], [/°/g, ' degrees'], [/\bkm\b/g, 'kilometres'], [/\bcm\b/g, 'centimetres'], [/&/g, ' and '], [/[“”"]/g, '']];
-const speakable = t => SPOKEN.reduce((x, [a, b]) => x.replace(a, b), t.replace(/\s+/g, ' ').trim());
+// chess notation said aloud: "2.Nf3" is "2: knight to f3", "exd4" is "e takes d4", "O-O" is "castles"
+const PIECE = { N: 'knight', B: 'bishop', R: 'rook', Q: 'queen', K: 'king' };
+const chessSay = t => /(^|\s)1\.\s?[a-hNBRQKO]/.test(t) ? t.replace(/(^|\s)(\d+)\.(?=[a-hNBRQKO])/g, '$1$2: ').replace(/\bO-O-O\b/g, 'castles queenside').replace(/\bO-O\b/g, 'castles')
+  .replace(/\b([NBRQK])([a-h1-8])?(x?)([a-h][1-8])\b/g, (m, p, d, x, sq) => `${PIECE[p]} ${x ? 'takes' : 'to'} ${sq}`).replace(/\b([a-h])x([a-h][1-8])\b/g, '$1 takes $2') : t;
+// decades and centuries: "1990s" is "the 1990s" said as a decade, "c." before a year is "around"
+const speakable = t => SPOKEN.reduce((x, [a, b]) => x.replace(a, b), chessSay(t.replace(/\s+/g, ' ').trim()));
 // A teacher signposts: section headings become spoken transitions.
 const TRANSITION = { 'why it matters': 'First, why this matters.', 'the basic idea': "Here's the basic idea.", 'how it works': "Now, how it works.", 'going deeper': "Let's go a bit deeper.", 'in context': 'Finally, some context.', 'watch out for': 'A few things to watch out for.', 'common mistakes': 'Some common mistakes.', 'more to know': 'A few more things to know.' };
 const VARIANTS = { 'why it matters': ['First, why this matters.', 'Start with why this is worth knowing.', 'Here is why it matters.'], 'the basic idea': ["Here's the basic idea.", 'The core of it is simple.', 'Now the main idea.'],
