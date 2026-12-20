@@ -3,3 +3,4 @@ Natural voice, run entirely in the browser from these files:
 - ONNX Runtime Web 1.31.1 by Microsoft (MIT): ort.wasm.bundle.min.mjs, ort-wasm-simd-threaded.wasm.
 - phonemizer 1.2.1 by Xenova (Apache-2.0), which contains espeak-ng compiled to WebAssembly (GPL-3.0; source: github.com/espeak-ng/espeak-ng).
 - Text normalisation in js/tts.js adapted from kokoro-js 1.2.1 by Xenova (Apache-2.0).
+- Pronunciation dictionary lexicon-us.json: misaki 0.7.4 by hexgrad (Apache-2.0), us_gold and us_silver merged (default reading of each word). Words it lacks fall back to espeak-ng, rewritten in misaki's phoneme alphabet as misaki's own fallback does.

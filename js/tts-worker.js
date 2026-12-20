@@ -42,6 +42,7 @@ function year(e) {
   const a = parseInt(e.slice(0, 4), 10); if (a < 1100 || a % 1000 < 10) return e;
   const t = e.slice(0, 2), r = parseInt(e.slice(2, 4), 10), n = e.endsWith('s') ? 's' : '';
   if (a % 1000 >= 100 && a % 1000 <= 999) { if (r === 0) return `${t} hundred${n}`; if (r < 10) return `${t} oh ${r}${n}`; }
+  if (n) return `${t} ${r}s`;
   return `${t} ${r}${n}`;
 }
 function money(e) {
@@ -63,16 +64,43 @@ function normalize(e) {
     .replace(/(?<=\d)-(?=\d)/g, ' to ').replace(/(?<=\d)S/g, ' S').replace(/(?<=[BCDFGHJ-NP-TV-Z])'?s\b/g, "'S").replace(/(?<=X')S\b/g, 's')
     .replace(/(?:[A-Za-z]\.){2,} [a-z]/g, m => m.replace(/\./g, '-')).replace(/(?<=[A-Z])\.(?=[A-Z])/gi, '-').trim();
 }
+// Kokoro was trained on misaki's pronunciations, so words come from misaki's dictionary (vendor/tts/lexicon-us.json, Apache-2.0);
+// only words it lacks go to espeak, whose sounds are then rewritten in misaki's alphabet (as misaki's own espeak fallback does).
+let LEX = null;
+const lexicon = async () => LEX || (LEX = await (await cached(BASE + 'lexicon-us.json')).json());
+const E2M = Object.entries({ 'ʔn̩': 'tn', 'ʔn': 'tn', 'ʔ': 't', 'aɪ': 'I', 'aʊ': 'W', 'dʒ': 'ʤ', 'eɪ': 'A', 'tʃ': 'ʧ', 'ɔɪ': 'Y', 'ʲo': 'jo', 'ʲə': 'jə', 'ʲ': '',
+  'ɚ': 'əɹ', 'r': 'ɹ', 'x': 'k', 'ç': 'k', 'ɐ': 'ə', 'ɬ': 'l', '\u0303': '' }).sort((a, b) => b[0].length - a[0].length);
+function e2m(ps, british) {
+  for (const [a, b] of E2M) ps = ps.split(a).join(b);
+  ps = ps.replace(/(\S)\u0329/g, 'ᵊ$1').replace(/\u0329/g, '').replace(/e/g, 'A');
+  if (british) ps = ps.replace(/eə/g, 'ɛː').replace(/iə/g, 'ɪə').replace(/əʊ/g, 'Q');
+  else ps = ps.replace(/oʊ/g, 'O').replace(/ɜːɹ/g, 'ɜɹ').replace(/ɜː/g, 'ɜɹ').replace(/ɪə/g, 'iə').replace(/ː/g, '');
+  return ps.replace(/o/g, 'ɔ');
+}
+const VOWEL = /^[ˈˌ]?[AIOWYaeiouæɑɐɒɔəɛɜɪʊʌᵊ]/;
+function look(L, w) {
+  const v = L[w] ?? L[w.toLowerCase()] ?? L[w[0].toUpperCase() + w.slice(1).toLowerCase()];
+  if (v) return v;
+  let m = w.match(/^(.+?)['’]s$/); if (m) { const b = look(L, m[1]); if (b) return b + (/[sz ʃʒʧʤ]$/.test(b) ? 'ᵻz' : /[ptkfθ]$/.test(b) ? 's' : 'z'); }
+  if (w.includes('-')) { const ps = w.split('-').map(x => x && look(L, x)); if (ps.every(Boolean)) return ps.join(' '); }
+  if (/^[A-Z]{2,5}s?$/.test(w)) { const ps = [...w.replace(/s$/, '')].map(c => L[c]); if (ps.every(Boolean)) return ps.join(' ') + (w.endsWith('s') ? 'z' : ''); }   // NHL, NBA, MVPs
+  m = w.match(/^(.+?)(s|es)$/); if (m && /^[a-z]/.test(w)) { const b = look(L, m[1]); if (b) return b + (/[sz ʃʒʧʤ]$/.test(b) ? 'ᵻz' : /[ptkfθ]$/.test(b) ? 's' : 'z'); }
+  return null;
+}
+async function espeakWord(w, us) { return e2m((await phon(w, us ? 'en-us' : 'en')).join(' ').trim(), !us); }
 async function phonemes(text, us) {
-  const t = normalize(text), parts = []; let last = 0;
-  for (const m of t.matchAll(SPLIT)) { if (last < m.index) parts.push([false, t.slice(last, m.index)]); if (m[0].length) parts.push([true, m[0]]); last = m.index + m[0].length; }
-  if (last < t.length) parts.push([false, t.slice(last)]);
-  const lang = us ? 'en-us' : 'en';
-  let p = (await Promise.all(parts.map(async ([isP, s]) => isP ? s : (await phon(s, lang)).join(' ')))).join('');
-  p = p.replace(/kəkˈoːɹoʊ/g, 'kˈoʊkəɹoʊ').replace(/kəkˈɔːɹəʊ/g, 'kˈəʊkəɹəʊ').replace(/ʲ/g, 'j').replace(/r/g, 'ɹ').replace(/x/g, 'k').replace(/ɬ/g, 'l')
-    .replace(/(?<=[a-zɹː])(?=hˈʌndɹɪd)/g, ' ').replace(/ z(?=[;:,.!?¡¿—…"«»“” ]|$)/g, 'z');
-  if (us) p = p.replace(/(?<=nˈaɪn)ti(?!ː)/g, 'di');
-  return p.trim();
+  const t = normalize(text), L = us ? await lexicon() : null;
+  const toks = t.match(/[A-Za-z][A-Za-z'’]*(?:-[A-Za-z][A-Za-z'’]*)*|\d[\d,.:]*[A-Za-z]*|\s+|[^\sA-Za-z\d]/g) || [];
+  const out = await Promise.all(toks.map(async x => {
+    if (/^\s+$/.test(x)) return ' ';
+    if (x === 'a') return 'ə';   // the article is unstressed: "uh", not "ay"
+    const nm = x.match(/^(\d[\d,.:]*)(s|th|st|nd|rd)?$/i);   // 1990s, 90s, 21st: say the number, then its ending
+    if (nm) { const p = await espeakWord(nm[1].replace(/,/g, ''), us); return nm[2] && nm[2].toLowerCase() === 's' ? p.replace(/i$/, 'iz').replace(/([^z])$/, '$1z') : nm[2] ? await espeakWord(x, us) : p; }
+    if (/^[A-Za-z\d]/.test(x)) { const p = L && /^[A-Za-z]/.test(x) ? look(L, x) : null; return p != null ? p : await espeakWord(x, us); }
+    return { '«': '“', '»': '”' }[x] || x;   // punctuation, as the model knows it
+  }));
+  for (let i = 0; i < toks.length; i++) if (/^the$/i.test(toks[i])) { const nx = out.slice(i + 1).find(p => p.trim()); out[i] = nx && VOWEL.test(nx.trim()) ? 'ði' : 'ðə'; }
+  return out.join('').replace(/ +/g, ' ').trim();
 }
 
 async function speak(text, voice, speed) {
@@ -92,6 +120,7 @@ onmessage = e => {
     try {
       await load(id);
       if (op === 'load') return postMessage({ id, ok: true });
+      if (op === 'phonemes') return postMessage({ id, ok: true, ph: await phonemes(e.data.text, !String(e.data.voice || 'a').startsWith('b')) });   // for checking pronunciation
       const audio = await speak(e.data.text, e.data.voice, e.data.speed);
       postMessage({ id, ok: true, audio }, [audio.buffer]);
     } catch (err) { postMessage({ id, error: String(err && err.message || err) }); }

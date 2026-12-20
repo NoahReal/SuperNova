@@ -143,7 +143,7 @@ function mark(it) {
 // start-up gap; parts are prepared ahead as fast as the computer allows, and the highlight follows the clock.
 let ctx = null, srcs = [], timeline = [], ticker = null;
 const BREATH = it => !it.last ? 0.06 : it.el.tagName === 'H1' || it.el.tagName === 'H2' ? 0.45 : it.el.classList.contains('fact') ? 0.32 : 0.28;
-window.__ac = () => ({ state: ctx && ctx.state, t: ctx && +ctx.currentTime.toFixed(2), tl: timeline.map(x => [x.i, +x.t.toFixed(2)]), pos, made: [...made.keys()] });   // debug
+
 async function pump(g) {
   if (!ctx) { const AC = window.AudioContext || window.webkitAudioContext; ctx = new AC(); }
   if (ctx.state === 'suspended') await ctx.resume();

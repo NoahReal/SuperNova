@@ -10,6 +10,7 @@ function ask(msg, onProgress) {
   const id = ++seq;
   return new Promise((ok, no) => { waiting.set(id, { ok, no, p: onProgress }); worker.postMessage({ id, ...msg }); });
 }
+export const phonemesOf = (text, voice) => ask({ op: 'phonemes', text, voice }).then(r => r.ph);
 export const loadVoice = onProgress => ask({ op: 'load' }, onProgress);
 function wav(samples, rate = 24000) {
   const b = new ArrayBuffer(44 + samples.length * 2), v = new DataView(b), w = (o, s) => [...s].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
