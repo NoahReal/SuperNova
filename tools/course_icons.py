@@ -1,0 +1,49 @@
+"""Course icon per course, from Lucide (ISC licence, https://lucide.dev). Writes js/courseicons.js with the inline SVG bodies."""
+import json, os, re, sys
+ICONS = {
+ 'religions': 'church', 'history': 'landmark', 'philosophy': 'brain-circuit', 'empires': 'crown', 'maths-foundations': 'calculator', 'world-geography': 'earth',
+ 'how-software-works': 'code-xml', 'football': 'goal', 'basketball': 'basketball', 'hockey': 'hockey-stick', 'baseball': 'baseball', 'american-football': 'football-helmet',
+ 'fighting-martial-arts': 'swords', 'motorsport-racing': 'flag', 'olympics-tennis-golf': 'trophy', 'north-america': 'map-pinned', 'europe': 'castle',
+ 'asia-middle-east-oceania': 'sunrise', 'africa-south-america': 'trees', 'flags-currencies-transit': 'flag-triangle-right', 'international-cities': 'building-2',
+ 'non-western-history-power': 'scroll', 'canada': 'leaf', 'military-history': 'shield', 'us-history-civics': 'scale', 'philosophy-religion': 'book-open-text',
+ 'literature': 'library', 'debate': 'mic', 'morality-ethics': 'heart-handshake', 'logic-critical-thinking': 'puzzle', 'psychology': 'brain', 'french-vocabulary-idioms': 'croissant',
+ 'spanish-italian-german-essential': 'languages', 'etymology-latin-greek-roots': 'whole-word', 'world-writing-systems-alphabets': 'pen-tool',
+ 'language-starter-mandarin-japane': 'message-circle', 'english': 'spell-check', 'math-science': 'atom', 'body-medicine-psychology': 'heart-pulse', 'space-animals-nature': 'rabbit',
+ 'technology-ai': 'cpu', 'statistics': 'chart-column', 'chemistry-physics': 'flask-conical', 'stratigraphy-paleontology-evolut': 'bone', 'atmospheric-science-oceanography': 'waves',
+ 'organic-polymer-industrial-chemi': 'test-tubes', 'biology': 'dna', 'astronomy': 'telescope', 'discrete-math-combinatorics-grap': 'network', 'number-theory-algebra-geometry-c': 'pi',
+ 'decision-theory-game-theory-risk': 'dices', 'ecology-environmental-science': 'sprout', 'nutrition-fitness-sleep-science': 'apple', 'computer-science': 'binary',
+ 'calculus': 'sigma', 'business': 'briefcase', 'politics': 'vote', 'general-knowledge': 'lightbulb', 'finance': 'chart-line', 'accounting': 'receipt', 'economics': 'trending-up',
+ 'arts': 'palette', 'film-tv-video-games': 'clapperboard', 'comedy': 'laugh', 'architecture-fashion-design': 'ruler', 'chess-rules-pieces-openings': 'chess-knight',
+ 'poker-card-games': 'spade', 'personal-finance': 'piggy-bank', 'culinary-food-science': 'chef-hat', 'first-aid-wilderness-survival': 'tent', 'home-auto-maintenance': 'wrench',
+ 'negotiation-body-language': 'handshake', 'adult-essentials-economy-news-li': 'newspaper', 'medicine-clinical-reasoning': 'stethoscope', 'business-law': 'gavel',
+ 'engineering-fundamentals': 'cog', 'audit-banking': 'file-search', 'agriculture-forestry-fisheries': 'wheat', 'journalism-diplomacy-intelligenc': 'globe-lock',
+ 'pre-course-organizational-behavi': 'users', 'pre-course-marketing-operations': 'megaphone', 'pre-course-history-civics': 'hourglass', 'pre-course-geography-maps': 'compass',
+ 'aviation-airline-economics': 'plane', 'maritime-shipping-chokepoints': 'ship', 'rail-trucking': 'train-front', 'power-grids-mega-projects': 'zap',
+ 'retail-grocery-margins': 'shopping-cart', 'hospitality-real-estate': 'hotel', 'pharma-healthcare-systems': 'pill', 'sports-entertainment-business': 'ticket',
+ 'energy-commodities': 'fuel', 'geographic-constraints-resource': 'mountain', 'trade-sanctions': 'container', 'food-agricultural-supply-chains': 'truck',
+ 'urban-planning-construction': 'construction', 'history-of-economic-technologica': 'factory',
+}
+BADGES = {'first': 'footprints', 'ten': 'book-check', 'fifty': 'library-big', 'hundred': 'gem', 'streak7': 'flame', 'streak30': 'calendar-check',
+ 'streak100': 'rocket', 'right100': 'target', 'right1000': 'brain-cog', 'kept10': 'pin', 'kept100': 'archive', 'explain10': 'message-square-quote',
+ 'flags25': 'flag', 'flags100': 'flag-triangle-left', 'flagsall': 'globe', 'final': 'swords', 'quiz7': 'timer', 'mistakes': 'eraser', 'xp1000': 'star', 'xp10000': 'sparkles'}
+D = sys.argv[1] if len(sys.argv) > 1 else '/tmp/lucide/node_modules/lucide-static/icons'
+out, missing = {}, []
+for cid, name in ICONS.items():
+    p = os.path.join(D, name + '.svg')
+    if not os.path.exists(p): missing.append(name); continue
+    body = re.search(r'<svg[^>]*>(.*)</svg>', open(p).read(), re.S).group(1)
+    out[cid] = re.sub(r'\s+', ' ', re.sub(r'<!--.*?-->', '', body, flags=re.S)).strip()
+bad = {}
+for k, name in BADGES.items():
+    p = os.path.join(D, name + '.svg')
+    if not os.path.exists(p): missing.append(name); continue
+    bad[k] = re.sub(r'\s+', ' ', re.sub(r'<!--.*?-->', '', re.search(r'<svg[^>]*>(.*)</svg>', open(p).read(), re.S).group(1), flags=re.S)).strip()
+if missing: sys.exit('missing icons: ' + ', '.join(missing))
+dup = [n for n in set(ICONS.values()) if list(ICONS.values()).count(n) > 1]
+if dup: print('used twice:', dup)
+js = '// Course icons: Lucide (ISC licence, lucide.dev). Generated by tools/course_icons.py; do not edit by hand.\nexport const CICON = ' + json.dumps(out, separators=(',', ':')) + ';\n'
+js += "export const cicon = (id, cls = 'cicon') => CICON[id] ? `<svg class=\"${cls}\" viewBox=\"0 0 24 24\" aria-hidden=\"true\">${CICON[id]}</svg>` : '';\n"
+js += 'export const BICON = ' + json.dumps(bad, separators=(',', ':')) + ';\n'
+js += "export const bicon = id => BICON[id] ? `<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">${BICON[id]}</svg>` : '';\n"
+open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'js', 'courseicons.js'), 'w').write(js)
+print(len(out), 'icons written')

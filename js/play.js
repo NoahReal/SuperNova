@@ -1,6 +1,7 @@
 // Supernova's game layer: XP, levels, achievements and the small pop-ups that celebrate them.
 // Rewards follow real learning: correct answers, lessons passed, and above all remembering things after a long gap.
 import { S, save, today, streak, bestStreak } from './core.js';
+import { bicon } from './courseicons.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export const RANKS = ['Curious', 'Learner', 'Explorer', 'Reader', 'Scholar', 'Thinker', 'Expert', 'Sage', 'Polymath', 'Luminary'];
@@ -60,7 +61,7 @@ export function checkAchievements() {
 export function achievementsHTML() {
   S.ach = S.ach || {};
   const got = ACHIEVEMENTS.filter(a => S.ach[a.id]).length;
-  return `<p class="muted">${got} of ${ACHIEVEMENTS.length} earned</p><div class="achs">${ACHIEVEMENTS.map(a => `<div class="ach ${S.ach[a.id] ? 'got' : ''}"><span class="medal" aria-hidden="true"></span><div><b>${esc(a.name)}</b><span class="muted">${esc(a.desc)}${S.ach[a.id] ? ` · ${new Date(S.ach[a.id] + 'T12:00').toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}` : ''}</span></div></div>`).join('')}</div>`;
+  return `<p class="muted">${got} of ${ACHIEVEMENTS.length} earned</p><div class="achs">${ACHIEVEMENTS.map(a => `<div class="ach ${S.ach[a.id] ? 'got' : ''}"><span class="medal" aria-hidden="true">${bicon(a.id)}</span><div><b>${esc(a.name)}</b><span class="muted">${esc(a.desc)}${S.ach[a.id] ? ` · ${new Date(S.ach[a.id] + 'T12:00').toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}` : ''}</span></div></div>`).join('')}</div>`;
 }
 export function levelHTML() {
   const L = xpLevel();

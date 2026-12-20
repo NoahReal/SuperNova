@@ -694,3 +694,24 @@ span.vth.wmap .land path.on{fill:var(--accent,#2d4e8a);fill-opacity:.8}
 .hgrid figure{margin:0;text-align:center}.hgrid img{width:96px;height:70px;object-fit:cover;border-radius:10px;background:var(--soft);display:block;margin:0 auto}
 .hgrid figcaption{font-size:.8rem;color:var(--mute);margin-top:.3rem;line-height:1.25}
 .filebtn{cursor:pointer;display:inline-block}
+.tlogos .hgrid img{object-fit:contain;background:#fff;padding:6px;box-sizing:border-box}
+/* brand mark: a star breaking out of its ring */
+header.top .brand .mark{width:26px;height:26px;fill:none}
+.mark .mring{fill:none;stroke:#9db4e0;stroke-width:3;stroke-linecap:round}
+.mark .mstar{fill:var(--nova,#e9a23b)}
+/* course icons (Lucide, ISC) */
+.lcover,.fcard,.mcover,.pc{position:relative}
+.cbadge{position:absolute;left:8px;top:8px;width:30px;height:30px;border-radius:9px;background:rgba(20,28,48,.82);display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(0,0,0,.25);pointer-events:none}
+.cbadge svg{width:18px;height:18px;fill:none;stroke:#fff6e2;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pc .cbadge{width:22px;height:22px;left:4px;top:4px;border-radius:6px}.pc .cbadge svg{width:13px;height:13px}
+h1 .h1i{width:.9em;height:.9em;vertical-align:-.08em;margin-right:.35em;fill:none;stroke:var(--accent,#2d4e8a);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* achievement badges: a drawn icon each; gold when earned */
+.ach .medal{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;border:1.5px solid var(--line);background:transparent}
+.ach .medal svg{width:18px;height:18px;fill:none;stroke:var(--mute);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ach.got .medal{border-color:#c08a2b;background:radial-gradient(circle at 35% 30%,#f6dc8f,#c08a2b 75%)}
+.ach.got .medal svg{stroke:#3b2a08}
+/* the sign-in wordmark carries the logo */
+.siname{display:inline-flex;align-items:center;gap:.18em}.simark{width:.78em;height:.78em;flex:none}
+/* per-section feedback links stay out of the way until you reach that section */
+@media (hover:hover){.lsec .secbar{opacity:.18;transition:opacity .2s}.lsec:hover .secbar,.lsec:focus-within .secbar{opacity:1}}
+.hgrid figcaption small{display:block;font-size:.72rem;color:var(--mute);margin-top:.1rem}.hgrid figcaption small.hst{color:var(--ink);font-weight:600}

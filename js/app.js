@@ -8,6 +8,8 @@ import { GEN, mathVisual } from './maths.js';
 import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, worldNow, flagsGrid, flagImg, coverArt, nova, econChart } from './visuals.js';
 import { PREMIUM, ADMIN } from './config.js';
 import { KINDS as DKINDS, diagram } from './diagrams.js';
+import { teamLogos } from './teams.js';
+import { cicon } from './courseicons.js';
 import { mode, setMode, isAdmin, isPreview } from './core.js';
 import { tutorReady, grade, reexplain, setKey } from './tutor.js';
 import { refPage, refHub, drillPage, drillAPI } from './reference.js';
@@ -30,7 +32,7 @@ function nav(active) {
   const a = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}">${l}</a>`;
   const ic = { today: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>', path: '<path d="M5 19c3 0 3-6 7-6s4-6 7-6"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/>', library: '<path d="M5 4h4v16H5zM10 4h4v16h-4zM15.5 5l3.6-1 3 15-3.6 1z"/>', courses: '<path d="M4 6h16M4 12h16M4 18h10"/>', progress: '<path d="M5 20V12M10 20V6M15 20v-9M20 20V4"/>' };
   const t = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}"${active === k ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg><span>${l}</span></a>`;
-  return `<header class="top"><div class="wrap"><a class="brand" href="#/"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.3 8.2 8.2 2.3-8.2 2.3-2.3 8.2-2.3-8.2-8.2-2.3 8.2-2.3z"/></svg>Supernova</a><nav>${a('#/', 'Home', 'today')}${a('#/path', 'Path', 'path')}${a('#/library', 'Library', 'library')}${a('#/courses', 'My courses', 'courses')}${a('#/progress', 'Progress', 'progress')}${a('#/settings', 'Settings', 'settings')}</nav><a class="gear${active === 'settings' ? ' on' : ''}" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></div></header>
+  return `<header class="top"><div class="wrap"><a class="brand" href="#/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</a><nav>${a('#/', 'Home', 'today')}${a('#/path', 'Path', 'path')}${a('#/library', 'Library', 'library')}${a('#/courses', 'My courses', 'courses')}${a('#/progress', 'Progress', 'progress')}${a('#/settings', 'Settings', 'settings')}</nav><a class="gear${active === 'settings' ? ' on' : ''}" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></div></header>
   <nav class="tabbar" aria-label="Main">${t('#/', 'Home', 'today')}${t('#/path', 'Path', 'path')}${t('#/library', 'Library', 'library')}${t('#/courses', 'Courses', 'courses')}${t('#/progress', 'Progress', 'progress')}</nav>`;
 }
 function page(active, inner, cls = '') {
@@ -61,7 +63,7 @@ function mergeOld() {
   });
 }
 const groupOf = c => c.imported ? c.group : 'Deep course';
-const cover = (c, label) => c.cover ? `<img src="${esc(c.cover.src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : coverArt(c, label);
+const cover = (c, label) => (c.cover ? `<img src="${esc(c.cover.src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : coverArt(c, label)) + (cicon(c.id) ? `<span class="cbadge" style="--accent:${acc(c.accent)}">${cicon(c.id)}</span>` : '');
 const minutes = (rev, les) => Math.max(5, Math.round(rev * 0.6 + (les ? 14 : 0)));
 
 // ---------- router ----------
@@ -507,7 +509,7 @@ function unitBlock(c, u, st) {
 async function courseView(cid) {
   const c = await getCourse(cid), st = courseStats(c);
   const unitHTML = levelBands(c, st);
-  page('courses', `<div class="chead${course(cid) && course(cid).cover ? ' withcover' : ''}" style="--accent:${acc(c.accent)}">${course(cid) && course(cid).cover ? `<div class="chcover">${cthumb(cid, 'chimg')}</div>` : ''}<div class="chtext">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${esc(c.title)}${isPremium(course(cid)) ? ' ' + premTag() : ''}</h1><p class="lead">${esc(c.promise)}</p>${isPremium(course(cid)) && premLocked() ? `<p class="note">This is a Premium course. <a href="#/premium">See what Premium includes</a>.</p>` : ''}
+  page('courses', `<div class="chead${course(cid) && course(cid).cover ? ' withcover' : ''}" style="--accent:${acc(c.accent)}">${course(cid) && course(cid).cover ? `<div class="chcover">${cthumb(cid, 'chimg')}</div>` : ''}<div class="chtext">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${cicon(cid, 'cicon h1i')}${esc(c.title)}${isPremium(course(cid)) ? ' ' + premTag() : ''}</h1><p class="lead">${esc(c.promise)}</p>${isPremium(course(cid)) && premLocked() ? `<p class="note">This is a Premium course. <a href="#/premium">See what Premium includes</a>.</p>` : ''}
   <div class="bar"><div style="width:${st.done / st.total * 100}%"></div></div><p class="muted">${st.done} of ${st.total} lessons understood</p>
   ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}${(S.units[cid + '/final'] || {}).best >= 80 ? ` <a class="btn ghost" href="#/cert/${cid}">Your certificate</a>` : ''}</div></div>
   ${cid === 'religions' ? `<section class="refbox"><h2>Reference</h2><p class="muted">Go deeper alongside the lessons.</p><div class="refgrid">
@@ -535,7 +537,7 @@ async function lessonView(cid, lid) {
   const kindOf = h => ({ 'Why it matters': 'why', 'The basic idea': 'basic', 'How it works': 'how', 'A closer look': 'closer', 'Watch out for': 'watch' })[h] || 'other';
   const sec = (s, i) => `<section class="lsec k-${kindOf(s.h)}" id="sec-${i}"><h2>${esc(s.h)}</h2>${body(s)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
-  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).map(diagram).join('') : '') + (i === 0 ? headStrip(l) : ''));
+  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).map(diagram).join('') : '') + (i === 0 ? teamStrip(cid, l) + headStrip(l) : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${acc(c.accent)}"><nav class="lcrumb" aria-label="Where you are"><a href="#/c/${cid}">${esc(c.title)}</a><span>${esc(unit.title)}</span></nav>
@@ -574,7 +576,14 @@ function rosterMap(data) {   // walk any JSON: objects with a person's name and 
       let url = typeof h === 'string' ? h : h && typeof h.href === 'string' ? h.href : '';
       const id = o.athleteId || o.espnId || o.espn_id || o.id;
       if (!url && l2 && /^\d+$/.test(String(id || ''))) url = `https://a.espncdn.com/i/headshots/${l2}/players/full/${id}.png`;
-      if (/^https:\/\//.test(url)) out[normName(nm)] = url;
+      if (/^https:\/\//.test(url)) {   // keep a few facts when the file has them: team, position, games, appearances, caps
+        const pick = ks => { for (const k of ks) { const v = o[k]; if (v != null && v !== '' && typeof v !== 'object') return String(v); if (v && typeof v === 'object' && (v.displayName || v.abbreviation || v.name)) return String(v.displayName || v.abbreviation || v.name); } return ''; };
+        const st = o.stats || o.statistics || o.career || {};
+        const num = ks => { for (const k of ks) { const v = o[k] ?? (typeof st === 'object' ? st[k] : undefined); if (v != null && v !== '' && !isNaN(+String(v).replace(/,/g, ''))) return +String(v).replace(/,/g, ''); } return null; };
+        const rec = { u: url, t: pick(['team', 'teamName', 'club']), p: pick(['position', 'pos']),
+          gp: num(['gamesPlayed', 'games_played', 'games', 'gp', 'GP']), ap: num(['appearances', 'apps', 'matches']), caps: num(['caps', 'internationalCaps', 'international_caps']) };
+        out[normName(nm)] = (rec.t || rec.p || rec.gp != null || rec.ap != null || rec.caps != null) ? rec : url;
+      }
     }
     for (const [k, v] of Object.entries(o)) if (v && typeof v === 'object') walk(v, LG[k.toLowerCase()] || l2);
   };
@@ -586,11 +595,23 @@ SN.headsLoad = input => { const f = input.files && input.files[0]; if (!f) retur
    .catch(() => { msg.textContent = 'That file could not be read as JSON.'; }); };
 SN.headsClear = () => { localStorage.removeItem(HKEY); HEADS = null; route(); };
 // the players a lesson names (its concept list and "Name: …" facts) that have a headshot
+const LKEY = 'supernova-logos';
+const logosOn = () => { try { return localStorage.getItem(LKEY) === '1'; } catch (e) { return false; } };
+SN.logos = on => { try { on ? localStorage.setItem(LKEY, '1') : localStorage.removeItem(LKEY); } catch (e) {} };
+function teamStrip(cid, l) {
+  if (!logosOn()) return '';
+  const text = [l.title, ...(l.visuals || []).filter(v => v.kind === 'cmap').map(v => v.arg), ...l.sections.flatMap(s => s.p)].join(' \n ');
+  const t = teamLogos(cid, text);
+  return t.length ? `<section class="heads tlogos"><h2>Teams in this lesson</h2><div class="hgrid">${t.map(([n, u]) => `<figure><img src="${esc(u)}" alt="${esc(n)} logo" loading="lazy" referrerpolicy="no-referrer" onerror="const s = this.closest('section'); this.closest('figure').remove(); if (s && !s.querySelector('figure')) s.remove()"><figcaption>${esc(n)}</figcaption></figure>`).join('')}</div></section>` : '';
+}
+const hurl = v => typeof v === 'string' ? v : v.u;
+const hfacts = v => { if (typeof v === 'string') return ''; const bits = [v.t, v.p].filter(Boolean).join(' · '), st = [v.gp != null ? `${v.gp.toLocaleString()} games` : '', v.ap != null ? `${v.ap.toLocaleString()} appearances` : '', v.caps != null ? `${v.caps.toLocaleString()} caps` : ''].filter(Boolean).join(' · ');
+  return (bits ? `<small>${esc(bits)}</small>` : '') + (st ? `<small class="hst">${esc(st)}</small>` : ''); };
 function headStrip(l) {
   const H = heads(); if (!H) return '';
   const names = [...(l.visuals || []).filter(v => v.kind === 'cmap').flatMap(v => v.arg.split(';')), ...l.sections.flatMap(s => s.p.map(p => (p.match(/^([^:]{4,40}):/) || [])[1] || ''))].map(x => x.trim()).filter(Boolean);
   const seen = new Set(), hit = names.filter(n => { const k = normName(n); if (!H[k] || seen.has(k)) return false; seen.add(k); return true; }).slice(0, 12);
-  return hit.length ? `<section class="heads"><h2>Players in this lesson</h2><div class="hgrid">${hit.map(n => `<figure><img src="${esc(H[normName(n)])}" alt="${esc(n)}" loading="lazy" referrerpolicy="no-referrer" onerror="const s = this.closest('section'); this.closest('figure').remove(); if (s && !s.querySelector('figure')) s.remove()"><figcaption>${esc(n)}</figcaption></figure>`).join('')}</div></section>` : '';
+  return hit.length ? `<section class="heads"><h2>Players in this lesson</h2><div class="hgrid">${hit.map(n => `<figure><img src="${esc(hurl(H[normName(n)]))}" alt="${esc(n)}" loading="lazy" referrerpolicy="no-referrer" onerror="const s = this.closest('section'); this.closest('figure').remove(); if (s && !s.querySelector('figure')) s.remove()"><figcaption>${esc(n)}${hfacts(H[normName(n)])}</figcaption></figure>`).join('')}</div></section>` : '';
 }
 // a lesson's own visual, shrunk: its photo, else its map, flags, chart or drawn diagram (never another lesson's picture)
 let SEENTH = new Set();
@@ -868,6 +889,7 @@ function settings() {
    <input id="ps1" placeholder="What helped most?"><input id="ps2" placeholder="What was confusing?"><input id="ps3" placeholder="Rating from 1 to 10">
    <div class="actions"><button class="btn" onclick="SN.pilotExport()">Download results file</button><button class="btn ghost" onclick="SN.pilotLeave()">Leave the pilot</button></div>`
    : `<p class="muted">If you were given a participant code, enter it here.</p><input id="pc" placeholder="Participant code"><div class="actions"><button class="btn ghost" onclick="SN.pilotJoin()">Join</button></div>`}</section>
+  <section class="set"><h2>Team logos</h2><p class="muted">Show NBA, NHL, MLB and NFL team logos in sports lessons, in this browser only. The logos load from ESPN and are never part of the public site.</p><label class="tog"><input type="checkbox" ${logosOn() ? 'checked' : ''} onchange="SN.logos(this.checked)"> Show team logos</label></section>
   <section class="set"><h2>Player photos</h2><p class="muted">Show players' headshots in sports lessons, in this browser only. Choose your roster file (JSON with player names and ESPN ids or headshot links). It stays on this device and is never uploaded; the photos load from ESPN.</p>
     ${heads() ? `<p>${Object.keys(heads()).length.toLocaleString()} players loaded. <button class="linkbtn" onclick="SN.headsClear()">Remove</button></p>` : ''}<label class="btn ghost filebtn">Choose roster file<input type="file" accept=".json,application/json" onchange="SN.headsLoad(this)" hidden></label><p class="muted" id="headsmsg" role="status"></p></section>
   <section class="set"><h2>Appearance</h2><select aria-label="Theme" onchange="SN.theme(this.value)">${['auto', 'light', 'dark'].map(t => `<option value="${t}" ${S.settings.theme === t ? 'selected' : ''}>${t === 'auto' ? 'Match my device' : t === 'light' ? 'Light' : 'Dark'}</option>`).join('')}</select></section>
@@ -1082,7 +1104,7 @@ function signinView() {
   const m = mode(), show = ['history', 'world-geography', 'economics', 'astronomy'].filter(course);
   page('', `<section class="signin">
   <div class="sihero">${skySVG(show, { seed: 'signin', label: false, H: 260, lit: (c, l, i) => seeded(c.id + l.id)() < 0.45 })}
-    <div class="sitext"><h1 class="siname">Supernova</h1><p>Learn how the world works, one idea at a time: history, places, science, money and more, ${INDEX.filter(c => !c.merged).reduce((t, c) => t + c.lessons.length, 0).toLocaleString()} lessons in all.</p></div></div>
+    <div class="sitext"><h1 class="siname"><svg class="mark simark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</h1><p>Learn how the world works, one idea at a time: history, places, science, money and more, ${INDEX.filter(c => !c.merged).reduce((t, c) => t + c.lessons.length, 0).toLocaleString()} lessons in all.</p></div></div>
   <div class="who">
     <div class="whocard"><h2>Continue as a guest</h2><p class="muted">Start learning straight away, no account needed. Your progress is saved in this browser.</p><button class="btn big" onclick="SN.asGuest()">Continue as guest</button></div>
     <form class="whocard admin" onsubmit="SN.asAdmin(event)"><h2>Admin sign-in</h2><p class="muted">For the registered admin only. Unlocks every lesson, level and Premium course, and the admin dashboard.</p>
