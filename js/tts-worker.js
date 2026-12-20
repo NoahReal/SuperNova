@@ -1,7 +1,7 @@
 // The natural voice: Kokoro-82M, run off the main thread from the site's own files (vendor/tts; credits in vendor/tts/NOTICE.txt).
 // Messages in: {id, op: 'load'} | {id, op: 'speak', text, voice, speed}. Out: {id, progress} | {id, ok, audio} | {id, error}.
 const BASE = new URL('../vendor/tts/', import.meta.url).href;
-const PARTS = ['kokoro-q8-0.bin', 'kokoro-q8-1.bin', 'kokoro-q8-2.bin'], TOTAL = 92361271;
+const PARTS = [0, 1, 2, 3, 4].map(i => `kokoro-q8-${i}.txt`), TOTAL = 92361271;   // base64 text, so every file is a type the hosts serve
 let ort, phon, vocab, session, loading = null;
 const voices = new Map();
 
@@ -13,17 +13,17 @@ async function load(id) {
     phon = (await import(BASE + 'phonemizer.js')).phonemize;
     vocab = await (await fetch(BASE + 'vocab.json')).json();
     const bytes = new Uint8Array(TOTAL); let got = 0;
-    for (const p of PARTS) {   // the model comes in three parts; report bytes as they arrive
+    for (const p of PARTS) {   // the model comes in five parts; report progress as they arrive
       const r = await fetch(BASE + p, { cache: 'force-cache' }); if (!r.ok) throw new Error('model part ' + p + ': ' + r.status);
-      const rd = r.body.getReader();
-      for (;;) { const { done, value } = await rd.read(); if (done) break; bytes.set(value, got); got += value.length; postMessage({ id, progress: got / TOTAL }); }
+      const part = unb64(await r.text()); bytes.set(part, got); got += part.length; postMessage({ id, progress: got / TOTAL });
     }
     session = await ort.InferenceSession.create(bytes.subarray(0, got), { executionProviders: ['wasm'], graphOptimizationLevel: 'all' });
   })().catch(e => { loading = null; throw e; });
   await loading;
 }
+function unb64(t) { const s = atob(t.trim()), out = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) out[i] = s.charCodeAt(i); return out; }
 async function voiceData(name) {
-  if (!voices.has(name)) voices.set(name, fetch(BASE + name + '.bin').then(r => { if (!r.ok) throw new Error('voice ' + name); return r.arrayBuffer(); }).then(b => new Float32Array(b)));
+  if (!voices.has(name)) voices.set(name, fetch(BASE + name + '.txt').then(r => { if (!r.ok) throw new Error('voice ' + name); return r.text(); }).then(t => new Float32Array(unb64(t).buffer)));
   return voices.get(name);
 }
 
