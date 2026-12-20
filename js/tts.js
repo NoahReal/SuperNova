@@ -23,6 +23,8 @@ function trim(a, th = 0.004, keep = 1440) {
   let i = 0, j = a.length - 1; while (i < j && Math.abs(a[i]) < th) i++; while (j > i && Math.abs(a[j]) < th) j--;
   return a.subarray(Math.max(0, i - keep), Math.min(a.length, j + keep));
 }
+// text to samples (24 kHz, trimmed), for scheduling back to back
+export async function speakSamples(text, voice = 'af_heart', speed = 1) { const r = await ask({ op: 'speak', text, voice, speed }); return trim(r.audio); }
 // text to a playable URL, in the chosen voice and speed
 export async function speakURL(text, voice = 'am_michael', speed = 1) {
   const r = await ask({ op: 'speak', text, voice, speed });

@@ -1,5 +1,5 @@
 Natural voice, run entirely in the browser from these files:
-- Kokoro-82M by hexgrad (Apache-2.0), int8 ONNX export from github.com/thewh1teagle/kokoro-onnx (model-files-v1.0), stored as base64 text in kokoro-q8-0.txt to -4.txt so every file is a type the hosts serve. Voices (base64 text): am_michael, bm_george, am_adam, af_heart, bf_emma.
+- Kokoro-82M by hexgrad (Apache-2.0), half-precision (fp16) ONNX export from github.com/thewh1teagle/kokoro-onnx (model-files-v1.0), stored as base64 text in kokoro-fp16-0.txt to -9.txt (model.json lists them) so every file is a type the hosts serve. Voices (base64 text): af_heart, af_bella, bf_emma, am_michael, am_fenrir, am_puck, bm_george.
 - ONNX Runtime Web 1.31.1 by Microsoft (MIT): ort.wasm.bundle.min.mjs, ort-wasm-simd-threaded.wasm.
 - phonemizer 1.2.1 by Xenova (Apache-2.0), which contains espeak-ng compiled to WebAssembly (GPL-3.0; source: github.com/espeak-ng/espeak-ng).
 - Text normalisation in js/tts.js adapted from kokoro-js 1.2.1 by Xenova (Apache-2.0).

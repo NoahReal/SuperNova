@@ -1,10 +1,17 @@
 // The natural voice: Kokoro-82M, run off the main thread from the site's own files (vendor/tts; credits in vendor/tts/NOTICE.txt).
 // Messages in: {id, op: 'load'} | {id, op: 'speak', text, voice, speed}. Out: {id, progress} | {id, ok, audio} | {id, error}.
 const BASE = new URL('../vendor/tts/', import.meta.url).href;
-const PARTS = [0, 1, 2, 3, 4].map(i => `kokoro-q8-${i}.txt`), TOTAL = 92361271;   // base64 text, so every file is a type the hosts serve
+// the model (half-precision Kokoro) comes as base64 text parts, so every file is a type the hosts serve; model.json says how many
 let ort, phon, vocab, session, loading = null;
 const voices = new Map();
 
+// keep the voice files in the browser's cache storage, so the model downloads once (where the browser allows it)
+async function cached(url) {
+  let c = null; try { c = await caches.open('supernova-voice-1'); const hit = await c.match(url); if (hit) return hit; } catch (e) { c = null; }
+  const r = await fetch(url, { cache: 'force-cache' });
+  if (c && r.ok) { try { await c.put(url, r.clone()); } catch (e) {} }
+  return r;
+}
 async function load(id) {
   if (session) return;
   if (!loading) loading = (async () => {
@@ -12,9 +19,10 @@ async function load(id) {
     ort.env.wasm.wasmPaths = BASE; ort.env.wasm.numThreads = 1; ort.env.wasm.proxy = false;
     phon = (await import(BASE + 'phonemizer.js')).phonemize;
     vocab = await (await fetch(BASE + 'vocab.json')).json();
+    const M = await (await fetch(BASE + 'model.json')).json(), TOTAL = M.total, PARTS = Array.from({ length: M.parts }, (_, i) => `${M.name}-${i}.txt`);
     const bytes = new Uint8Array(TOTAL); let got = 0;
-    for (const p of PARTS) {   // the model comes in five parts; report progress as they arrive
-      const r = await fetch(BASE + p, { cache: 'force-cache' }); if (!r.ok) throw new Error('model part ' + p + ': ' + r.status);
+    for (const p of PARTS) {   // the model comes in parts; report progress as they arrive
+      const r = await cached(BASE + p); if (!r.ok) throw new Error('model part ' + p + ': ' + r.status);
       const part = unb64(await r.text()); bytes.set(part, got); got += part.length; postMessage({ id, progress: got / TOTAL });
     }
     session = await ort.InferenceSession.create(bytes.subarray(0, got), { executionProviders: ['wasm'], graphOptimizationLevel: 'all' });

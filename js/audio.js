@@ -2,7 +2,7 @@
 // Natural voices: Kokoro, an open-source neural voice that runs inside the browser (downloads about 90 MB once,
 // then cached). Device voices: the browser's built-in ones, used when the natural voice can't load.
 import { S, save } from './core.js';
-import { loadVoice, speakURL } from './tts.js';
+import { loadVoice, speakSamples } from './tts.js';
 
 const synth = window.speechSynthesis;
 let queue = [], pos = 0, playing = false, paused = false, gen = 0, current = null, audio = null;
@@ -33,18 +33,19 @@ function pickVoice() {
   return vs.find(v => v.name === S.settings.voice) || vs[0];
 }
 // ---------- natural (neural) voices ----------
-const NATURAL = [['n:am_michael', 'Michael · natural (US)'], ['n:bm_george', 'George · natural (UK)'], ['n:am_adam', 'Adam · natural (US)'], ['n:af_heart', 'Heart · natural (US)'], ['n:bf_emma', 'Emma · natural (UK)']];
+const NATURAL = [['n:af_heart', 'Heart (US), most natural'], ['n:af_bella', 'Bella (US)'], ['n:bf_emma', 'Emma (UK)'], ['n:am_michael', 'Michael (US)'], ['n:am_fenrir', 'Fenrir (US)'], ['n:am_puck', 'Puck (US)'], ['n:bm_george', 'George (UK)']];
 // The natural voice (Kokoro) runs from the site's own files, in a worker, inside Claude too (js/tts.js, vendor/tts)
 const canNatural = typeof WebAssembly === 'object' && typeof Worker === 'function' && !S.settings.noNatural;
 // one-time move to the natural voice: an earlier version could save a robotic device voice as your choice when the natural one failed
-if (canNatural && !S.settings.voiceV2) { if (!String(S.settings.voice || '').startsWith('n:')) S.settings.voice = 'n:am_michael'; S.settings.voiceV2 = 1; try { save(); } catch (e) {} }
+// and once more to Heart, the most natural-sounding voice, for anyone still on the earlier default
+if (canNatural && !S.settings.voiceV3) { const v = String(S.settings.voice || ''); if (!v.startsWith('n:') || v === 'n:am_michael' || v === 'n:am_adam') S.settings.voice = 'n:af_heart'; S.settings.voiceV2 = S.settings.voiceV3 = 1; try { save(); } catch (e) {} }
 let FALLBACK = false;   // natural voice failed this visit: read with the device voice, but keep the choice
-const natural = () => canNatural && !FALLBACK && String(S.settings.voice || 'n:am_michael').startsWith('n:');
-const naturalId = () => (String(S.settings.voice || '').startsWith('n:') ? S.settings.voice : 'n:am_michael').slice(2);
+const natural = () => canNatural && !FALLBACK && String(S.settings.voice || 'n:af_heart').startsWith('n:');
+const naturalId = () => (String(S.settings.voice || '').startsWith('n:') ? S.settings.voice : 'n:af_heart').slice(2);
 let TTS = null, ttsLoading = null;
 function loadTTS() {
   if (TTS) return Promise.resolve(TTS);
-  if (!ttsLoading) ttsLoading = loadVoice(p => note(`Loading the natural voice: ${Math.round(p * 100)}% (about 105 MB, first time only)`))
+  if (!ttsLoading) ttsLoading = loadVoice(p => note(`Loading the natural voice: ${Math.round(p * 100)}% (about 240 MB, first time only, then saved)`))
     .then(() => { TTS = true; note(''); return TTS; }).catch(e => { ttsLoading = null; throw e; });
   return ttsLoading;
 }
@@ -57,7 +58,7 @@ function chunks(text) {
 }
 const made = new Map();
 function render(i) {
-  if (!made.has(i)) made.set(i, speakURL(queue[i].text, naturalId(), Number(S.settings.rate || 1)));
+  if (!made.has(i)) made.set(i, speakSamples(queue[i].text, naturalId(), Number(S.settings.rate || 1)));
   return made.get(i);
 }
 export const voiceQuality = v => !v ? 'none' : 'natural';
@@ -101,7 +102,7 @@ function fillVoices() {
   const sel = document.getElementById('au-voice'); if (!sel) return;
   const cur = pickVoice();
   const nice = n => n.replace(/[<>&"]/g, '').replace(/^(Microsoft|Google) /, '').replace(/ Online \(Natural\)/, '').replace(/\s*-\s*English.*$/, '');
-  const saved = S.settings.voice || (canNatural ? 'n:am_michael' : cur && cur.name);
+  const saved = S.settings.voice || (canNatural ? 'n:af_heart' : cur && cur.name);
   sel.innerHTML = (canNatural ? `<optgroup label="Natural voices">${NATURAL.map(([id, n]) => `<option value="${id}" ${saved === id ? 'selected' : ''}>${n}</option>`).join('')}</optgroup>` : '')
     + (rankedVoices().length ? `<optgroup label="This device">${rankedVoices().map(v => `<option value="${v.name.replace(/[<>&"]/g, '')}" ${saved === v.name ? 'selected' : ''}>${nice(v.name)}</option>`).join('')}</optgroup>` : '');
   const ok = canNatural || cur, bar = sel.closest('.audiobar');
@@ -132,26 +133,42 @@ function build() {   // what will be read, in order: each block, long ones split
   const chk = document.getElementById('check'); if (chk && q.length) q.push({ el: chk, text: pick(["That's the lesson. When you're ready, try the quiz below.", 'That covers it. The quiz below checks what stuck.', 'And that is the lesson. Try the quiz when you are ready.']), last: true });
   return q;
 }
-const pauseAfter = it => !it.last ? 120 : it.el.tagName === 'H1' || it.el.tagName === 'H2' ? 600 : it.el.classList.contains('fact') ? 450 : 350;   // breaths between paragraphs and after headings
+const pauseAfter = it => !it.last ? 60 : it.el.tagName === 'H1' || it.el.tagName === 'H2' ? 380 : it.el.classList.contains('fact') ? 280 : 220;   // breaths between paragraphs and after headings
 function mark(it) {
   document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking'));
   if (it) document.dispatchEvent(new CustomEvent('sn:reading', { detail: it.el }));   // the guided visual follows the narrator
   if (it) { it.el.classList.add('speaking'); if (!it.el.dataset.seen) { it.el.dataset.seen = 1; it.el.scrollIntoView({ behavior: 'smooth', block: 'center' }); } }
 }
+// Natural voice: each part is scheduled to start the moment the one before ends, plus a short breath, with no player
+// start-up gap; parts are prepared ahead as fast as the computer allows, and the highlight follows the clock.
+let ctx = null, srcs = [], timeline = [], ticker = null;
+const BREATH = it => !it.last ? 0.06 : it.el.tagName === 'H1' || it.el.tagName === 'H2' ? 0.45 : it.el.classList.contains('fact') ? 0.32 : 0.28;
+window.__ac = () => ({ state: ctx && ctx.state, t: ctx && +ctx.currentTime.toFixed(2), tl: timeline.map(x => [x.i, +x.t.toFixed(2)]), pos, made: [...made.keys()] });   // debug
+async function pump(g) {
+  if (!ctx) { const AC = window.AudioContext || window.webkitAudioContext; ctx = new AC(); }
+  if (ctx.state === 'suspended') await ctx.resume();
+  let at = ctx.currentTime + 0.08; srcs = []; timeline = [];
+  clearInterval(ticker); ticker = setInterval(() => { if (g !== gen || paused) return; const t = ctx.currentTime, cur = timeline.filter(x => x.t <= t).pop();
+    if (cur && cur.i !== pos) { pos = cur.i; mark(queue[pos]); } const last = timeline[timeline.length - 1];
+    if (last && last.i === queue.length - 1 && t > last.end + 0.2) stop(); }, 120);
+  setState('playing');
+  for (let i = pos; i < queue.length; i++) {
+    const now = render(i);   // this part first, then three ahead (the voice makes them one at a time, in order)
+    for (let k = i + 1; k <= i + 3 && k < queue.length; k++) render(k).catch(() => {});
+    let a; try { a = await now; } catch (e) { continue; }
+    if (g !== gen) return;
+    if (!a.length) continue;
+    const buf = ctx.createBuffer(1, a.length, 24000); buf.copyToChannel(a, 0);
+    const src = ctx.createBufferSource(); src.buffer = buf; src.connect(ctx.destination);
+    at = Math.max(at, ctx.currentTime + 0.03); src.start(at); srcs.push(src);
+    timeline.push({ i, t: at, end: at + buf.duration }); at += buf.duration + BREATH(queue[i]);
+    made.delete(i - 2);
+  }
+}
 async function speakNext() {
   if (!playing || pos >= queue.length) { stop(); return; }
   const it = queue[pos], g = gen; mark(it);
-  if (natural()) {
-    let url;
-    try { url = await render(pos); } catch (e) { if (g === gen) { pos++; speakNext(); } return; }
-    if (g !== gen) return;
-    if (pos + 1 < queue.length) render(pos + 1).catch(() => {});          // prepare the next part while this one plays
-    setState('playing');
-    audio = new Audio(url);
-    audio.onended = () => { if (g !== gen) return; pos++; setTimeout(() => { if (g === gen) speakNext(); }, pauseAfter(it)); };
-    audio.play().catch(() => stop());
-    return;
-  }
+  if (natural()) { pump(g); return; }
   const u = new SpeechSynthesisUtterance(it.text), v = pickVoice(); if (!v) { stop(); return; }
   u.voice = v; u.lang = v.lang; u.rate = 0.95 * Number(S.settings.rate || 1); u.pitch = 1;
   u.onend = () => { if (g !== gen) return; pos++; setTimeout(() => { if (g === gen) speakNext(); }, pauseAfter(it)); };
@@ -160,14 +177,15 @@ async function speakNext() {
 }
 function stop() {
   playing = false; paused = false; gen++; if (synth) synth.cancel(); if (audio) { audio.pause(); audio = null; }
-  made.forEach(p => p.then(u => URL.revokeObjectURL(u)).catch(() => {})); made.clear();
+  srcs.forEach(x => { try { x.stop(); } catch (e) {} }); srcs = []; timeline = []; clearInterval(ticker); if (ctx && ctx.state === 'suspended') ctx.resume().catch(() => {});
+  made.clear();
   queue = []; pos = 0; mark(null); document.querySelectorAll('[data-seen]').forEach(e => delete e.dataset.seen);
   setState('idle'); fillVoices();
 }
 const SN = window.SN = window.SN || {};
 SN.listen = async () => {
-  if (playing && !paused) { paused = true; if (audio) audio.pause(); else synth.pause(); setState('paused'); return; }
-  if (playing && paused) { paused = false; if (audio) audio.play(); else synth.resume(); setState('playing'); return; }
+  if (playing && !paused) { paused = true; if (natural() && ctx) ctx.suspend(); else if (audio) audio.pause(); else synth.pause(); setState('paused'); return; }
+  if (playing && paused) { paused = false; if (natural() && ctx) ctx.resume(); else if (audio) audio.play(); else synth.resume(); setState('playing'); return; }
   if (natural()) {
     setState('loading');
     try { await loadTTS(); }
