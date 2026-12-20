@@ -179,9 +179,10 @@ def make(cid, lesson):
             first = lambda table, txt: [rid for rid, ps in table.get(sid, {}).items() if any(pt.search(txt) for pt in ps)]
             # a position named in the term, then a part of the playing surface; for a person, where they play
             regs = best_spot(sid, head.lower()) or first(PATS, head.lower())
-            if not regs:
+            if not regs:   # a person ("Rudy Gobert: French center...") goes to their spot; anything else to the part of the surface it names
+                person = bool(re.match(r"^[A-Z][\w.'-]+(?: (?:de |van |St\. )?[A-Z][\w.'-]+){1,3}$", head or ''))
                 pos = best_spot(sid, low[len(head):] if head else low)
-                regs = pos or first(PATS, low)[:2]
+                regs = (pos or first(PATS, low)[:2]) if person else (first(PATS, low)[:2] or pos)
             if regs and not (i == 0 and low.startswith('in this lesson')):
                 steps.append({'k': f'{i}.{j}', 'r': regs[:3], 't': head if head and len(head) <= 32 and '?' not in head else ''})
     if sid == 'tennis' and 'tennis' not in ' '.join(p for sec in lesson['sections'] for p in sec['p']).lower(): return None
