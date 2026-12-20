@@ -1,7 +1,7 @@
 // The natural voice: Kokoro-82M, run off the main thread from the site's own files (vendor/tts; credits in vendor/tts/NOTICE.txt).
 // Messages in: {id, op: 'load'} | {id, op: 'speak', text, voice, speed}. Out: {id, progress} | {id, ok, audio} | {id, error}.
 const BASE = new URL('../vendor/tts/', import.meta.url).href;
-// the model (half-precision Kokoro) comes as base64 text parts, so every file is a type the hosts serve; model.json says how many
+// the model (Kokoro with 8-bit stored weights, computed in full precision) comes as base64 text parts, so every file is a type the hosts serve; model.json says how many
 let ort, phon, vocab, session, loading = null;
 const voices = new Map();
 

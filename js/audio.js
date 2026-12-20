@@ -45,7 +45,7 @@ const naturalId = () => (String(S.settings.voice || '').startsWith('n:') ? S.set
 let TTS = null, ttsLoading = null;
 function loadTTS() {
   if (TTS) return Promise.resolve(TTS);
-  if (!ttsLoading) ttsLoading = loadVoice(p => note(`Loading the natural voice: ${Math.round(p * 100)}% (about 240 MB, first time only, then saved)`))
+  if (!ttsLoading) ttsLoading = loadVoice(p => note(`Loading the natural voice: ${Math.round(p * 100)}% (about 110 MB, first time only, then saved)`))
     .then(() => { TTS = true; note(''); return TTS; }).catch(e => { ttsLoading = null; throw e; });
   return ttsLoading;
 }
