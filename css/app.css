@@ -138,10 +138,10 @@ h2.sub .more{font-family:var(--sans);font-size:.9rem;font-weight:400;margin-left
 
 /* concept map and world map */
 .cmap .lk rect{fill:var(--card)}
-.wmap svg{background:var(--soft);border-radius:10px}
-.wmap .land path{fill:var(--card);stroke:var(--line)}
-.wmap .land path.on{fill:var(--accent);fill-opacity:.55;stroke:var(--accent)}
-.wmap .lab text{fill:var(--ink);stroke:var(--card);paint-order:stroke;font-family:var(--sans);font-weight:600}
+.wmap svg,.gmap svg{background:var(--soft);border-radius:10px}
+.wmap .land path,.gmap .land path{fill:var(--card);stroke:var(--line)}
+.wmap .land path.on,.gmap .land path.on{fill:var(--accent);fill-opacity:.55;stroke:var(--accent)}
+.wmap .lab text,.gmap .lab text{fill:var(--ink);stroke:var(--card);paint-order:stroke;font-family:var(--sans);font-weight:600}
 
 /* finding a course among many */
 .finder input{width:100%;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin:4px 0 10px}
@@ -317,7 +317,7 @@ ol.steps{margin:6px 0 10px;padding-left:22px}ol.steps li{margin:3px 0}
 .flags figcaption{display:none}
 .qflag{max-width:240px;display:block;margin:.4rem 0 1rem}
 .wmap.quiz{margin:.4rem 0 1rem}.wmap.quiz svg{max-height:300px}
-.wmap .ring circle{fill:none;stroke:var(--accent)}
+.wmap .ring circle,.gmap .ring circle{fill:none;stroke:var(--accent)}
 
 /* one page-top style everywhere: eyebrow, serif title, hairline figures instead of boxed tiles */
 .libhero{margin-top:0}
@@ -720,3 +720,40 @@ h1 .h1i{width:.9em;height:.9em;vertical-align:-.08em;margin-right:.35em;fill:non
 .faces .face{flex:1;min-width:0;height:100%;object-fit:cover;object-position:50% 20%}
 .faces.nofaces{background:var(--line,#e6e1d8)}
 .mosaic.fmos{background:#dfe6ee}.mosaic.fmos .mimg.face{object-fit:cover;object-position:50% 15%;background:#dfe6ee}
+/* ---------- guided visuals ---------- */
+.gwrap{position:relative}
+.guide{position:sticky;top:56px;box-shadow:0 -16px 0 var(--bg);z-index:4;margin:0 -.5rem 1.2rem;padding:.6rem .5rem .4rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.guide .gsvg svg{display:block;width:100%;height:auto;max-height:30vh}
+.guide figcaption{min-height:1.5em;font-size:.95rem;margin:.35rem 0 .2rem}
+.guide .gnav{display:flex;align-items:center;gap:.6rem}
+.gdots{display:flex;flex-wrap:wrap;gap:6px}
+.gdots button{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);background:var(--card);padding:0;cursor:pointer}
+.gdots button.on{background:#e8590c;border-color:#e8590c}
+.gdots button:focus-visible,.gfold:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.gfold{width:30px;height:22px;border:1px solid var(--line);border-radius:6px;background:var(--card);cursor:pointer;position:relative}
+.gfold::after{content:'';position:absolute;left:10px;top:6px;width:7px;height:7px;border-left:2px solid var(--mute);border-top:2px solid var(--mute);transform:rotate(45deg)}
+.guide.folded .gsvg{display:none}.guide.folded .gfold::after{transform:rotate(225deg);top:3px}
+.gcur{box-shadow:inset 3px 0 0 #e8590c;background:color-mix(in srgb,#e8590c 7%,transparent);border-radius:4px}
+p.gcur{padding-left:.6rem;margin-left:-.6rem}
+@media (max-width:700px){.guide .gsvg svg{max-height:24vh}.guide{top:52px}}
+/* scenes */
+.scene .sbase *{fill:none;stroke:#fff;stroke-width:3;stroke-linejoin:round}
+.scene .sbase text{fill:#fff;stroke:none;font:600 26px var(--sans,system-ui);text-anchor:middle}
+.scene .sbase text.sl{font-size:15px;fill:#3b4250}
+.sc-court .sbase>rect:first-child{fill:#e2b77f}.sc-court .sbase *{stroke:#fffaf0}
+.sc-rink .sbase>rect:first-child{fill:#f4f8fb;stroke:#9aa8b8;stroke-width:5}.sc-rink .sbase *{stroke:#c33b3b}.sc-rink .sbase .blue rect{fill:#2b5fb4;stroke:none}.sc-rink .sbase .red line{stroke:#d33;stroke-width:5}.sc-rink .sbase>rect:nth-last-of-type(-n+3){fill:#e3e8ef;stroke:#9aa8b8}
+.sc-pitch .sbase>rect:first-child{fill:#3f8f4a}
+.sc-grid .sbase>rect:first-child{fill:#3c8a47}.sc-grid .ez rect{fill:#2f7139}.sc-grid .sbase line{stroke-width:2.2}.sc-grid .gp line{stroke:#f2c200;stroke-width:6}
+.sc-diamond .grass path{fill:#3f8f4a;stroke:#e9e2cf}.sc-diamond .dirt path{fill:#c99a63;stroke:none}.sc-diamond .infg path{fill:#4a9a52;stroke:none}.sc-diamond .sbase>path{stroke:#fff}.sc-diamond .sbase>circle{fill:#c99a63;stroke:#fff}.sc-diamond .sbase>rect{fill:#fff;stroke:none}.sc-diamond .sbase>rect:nth-last-of-type(-n+2){fill:#8a6d4b}.sc-diamond .sbase text.sl{fill:#fff}
+.sc-tennis .sbase>rect:first-child{fill:#3f74b8}.sc-tennis .netl line{stroke:#1b2330;stroke-width:5}
+.scene .rg *{fill:transparent;stroke:none}
+.scene .rg.on *{fill:rgba(255,196,0,.42);stroke:#ff7a00;stroke-width:6}
+@media (prefers-reduced-motion:no-preference){.guide .scene .rg.on{animation:gpulse 1.8s ease-in-out infinite}}
+@keyframes gpulse{50%{opacity:.6}}
+.scene .glab rect{fill:#15233a;stroke:#ff7a00;stroke-width:2}
+.scene .glab text{fill:#fff;font-family:var(--sans,system-ui);font-weight:600;text-anchor:middle}
+/* map stepping: the current countries in orange, the rest of the lesson's countries quieter */
+.gmap .stepping path.on{opacity:.45}
+.gmap path.cur{fill:#ff8a1f!important;opacity:1!important;stroke:#8a3a00}
+.tchips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:.2rem 0 1rem}
+.tchips li{font-size:.88rem;padding:.2rem .6rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}

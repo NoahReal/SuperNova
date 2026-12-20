@@ -22,7 +22,7 @@ def load_drawn(path):
 def vkind(l):
     """One letter for the admin dashboard: p photo, m map or flags, d diagram, chart or timeline, c concept map only, n none."""
     k = [v.get('kind') for v in l.get('visuals', [])]
-    return 'p' if 'photo' in k else 'm' if ('map' in k or 'flags' in k) else 'd' if any(x in k for x in DKINDS + ('econ', 'timeline', 'tree', 'math', 'chart', 'diagram', 'numline', 'fracbar', 'array', 'shape')) else 'c' if 'cmap' in k else 'n'
+    return 'p' if 'photo' in k else 'm' if ('map' in k or 'flags' in k) else 'd' if any(x in k for x in DKINDS + ('guide', 'econ', 'timeline', 'tree', 'math', 'chart', 'diagram', 'numline', 'fracbar', 'array', 'shape')) else 'c' if 'cmap' in k else 'n'
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, 'content')
@@ -30,7 +30,7 @@ OUT = os.path.join(ROOT, 'data')
 IMG = os.path.join(ROOT, 'img')
 errors, warnings = [], []
 PEOPLE_COURSES = {'basketball', 'hockey', 'baseball', 'american-football', 'football', 'football-soccer', 'film-tv-video-games', 'comedy', 'body-medicine-psychology', 'fighting-martial-arts', 'olympics-tennis-golf', 'motorsport-racing'}
-import textviz
+import textviz, guided
 UCOVERS = json.load(open(os.path.join(ROOT, 'img', 'unit_covers.json'))) if os.path.exists(os.path.join(ROOT, 'img', 'unit_covers.json')) else {}
 UNAMES = dict(l.strip().split(' | ', 1) for l in open(os.path.join(ROOT, 'tools', 'unit_names.txt')) if ' | ' in l and not l.startswith('#'))
 REJECT = {l.strip() for l in open(os.path.join(ROOT, 'tools', 'photo_reject.txt')) if l.strip() and not l.startswith('#')}
@@ -257,6 +257,9 @@ for cdir in DIRS:
             l['visuals'] = [v for v in l['visuals'] if v is not main] + [own]
             first[(own['kind'], own.get('arg'), None)] = l['id']
         else: REPEATS.append(f'{cid}/{l["id"]}')
+    for l in lessons:                                           # guided visual: a court, rink or pitch that lights up as the lesson goes (tools/guided.py)
+        g = guided.make(cid, l)
+        if g: l['visuals'] = [g] + l['visuals']
     for l in lessons:
         l['leads'] = [m['id'] for m in lessons if l['id'] in m['pre']]
     course['lessons'] = lessons
@@ -274,6 +277,16 @@ for cdir in DIRS:
     for u in course['units']:                                   # clearer unit names (tools/unit_names.txt)
         if f'{cid}/{u["id"]}' in UCOVERS: u['cover'] = UCOVERS[f'{cid}/{u["id"]}']   # a real photo for units with no lesson photo
         if f'{cid}/{u["id"]}' in UNAMES: u['title'] = UNAMES[f'{cid}/{u["id"]}']
+        if re.match(r'what should you know about', u.get('question', ''), re.I):   # a templated question: say what the unit holds instead
+            firsts = []
+            for l in lessons:
+                if l['unit'] != u['id']: continue
+                t = re.split(r', | and (?=[^,]+$)', l['title'])[0].strip()
+                t = re.sub(r'^(The|A|An) ', lambda m: m.group(1).lower() + ' ', t)
+                if t and t not in firsts: firsts.append(t)
+            if firsts:
+                shown = firsts[:3]
+                u['question'] = ('Includes ' + (', '.join(shown[:-1]) + ' and ' + shown[-1] if len(shown) > 1 else shown[0])) + (f', plus {len(firsts) - 3} more.' if len(firsts) > 3 else '.')
     json.dump(course, open(os.path.join(OUT, f'{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index.append({'id': cid, 'order': course.get('order', 99), 'title': course['title'], 'promise': course['promise'], 'accent': course['accent'], 'units': course['units'],
                   'group': course.get('group', 'Deep courses'), 'imported': course.get('imported', False), 'timeline': course.get('timeline', True), 'merged': course.get('merged'),

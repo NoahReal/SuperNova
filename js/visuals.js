@@ -93,7 +93,7 @@ export function worldMap(world, arg, quiz = false) {
   if (w / h < 1.6) { const nw = h * 1.6; x0 -= (nw - w) / 2; w = nw; } else { const nh = w / 1.6; y0 -= (nh - h) / 2; h = nh; }
   const on = new Set(names), sw = w / 600;
   const shapes = Object.entries(world).filter(([, v]) => { const b = box(v); return b[2] >= x0 && b[0] <= x0 + w && b[3] >= y0 && b[1] <= y0 + h; })
-    .map(([k, v]) => `<path class="${on.has(k) ? 'on' : ''}" d="${v.p}"><title>${esc(k)}</title></path>`).join('');
+    .map(([k, v]) => `<path class="${on.has(k) ? 'on' : ''}" data-c="${esc(k)}" d="${v.p}"><title>${esc(k)}</title></path>`).join('');
   const labels = (quiz || names.length > 5 ? [] : names).map(n => { const c = world[n].k; return `<text x="${c[0]}" y="${c[1]}" font-size="${sw * 12}" text-anchor="middle" stroke-width="${sw * 3}">${esc(n)}</text>`; }).join('');
   // small countries get a ring so they can be found
   const rings = names.map(n => { const b = box(world[n]); const s = Math.max(b[2] - b[0], b[3] - b[1]); return s < w / 30 ? `<circle cx="${(b[0] + b[2]) / 2}" cy="${(b[1] + b[3]) / 2}" r="${w / 40}" stroke-width="${sw * 2}"/>` : ''; }).join('');

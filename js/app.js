@@ -2,6 +2,7 @@
 import { S, save, today, logToday, schedule, match, getIndex, getJSON, getCourse, getRef, lessonKey, passed, courseStats, isOpen, dueQuestions, connections, retained, resetAll, replaceState,
   LEVELS, LEVEL_NAME, levelLessons, levelDone, levelOpen, placed, minutesOn, addTime, dayStatus, streak, record, rate, backups, restoreBackup } from './core.js';
 import { audioBar } from './audio.js';
+import { sceneSVG, sceneName, SCENES } from './scenes.js';
 import { addXP, checkAchievements, achievementsHTML, levelHTML, toast } from './play.js';
 import { syncInfo, configure, sendCode, verifyCode, signOut, syncNow } from './sync.js';
 import { GEN, mathVisual } from './maths.js';
@@ -530,26 +531,36 @@ async function lessonView(cid, lid) {
   // A run of "Name: fact" lines reads as a compact list, with the flag beside each country when the lesson has flags.
   const flagOf = {}; vis('flags').forEach(v => String(v.arg).split(';').forEach(x => { const [cc, n] = x.split('='); if (n) flagOf[n.trim()] = cc.trim(); }));
   const FACT = /^([^:]{2,60}): (.+)$/;
-  const body = s => (s.p.length >= 3 && s.p.filter(p => FACT.test(p)).length >= s.p.length * 0.6) || s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; })
-    ? `<dl class="flist">${s.p.map(p => { const m = p.match(FACT); return m ? `<div class="fact">${flagOf[m[1]] ? `<img data-flag="${esc(flagOf[m[1]])}" alt="Flag of ${esc(m[1])}" width="60" height="45">` : ''}<dt>${esc(m[1])}</dt><dd>${esc(m[2])}</dd></div>` : `<div class="fact"><dd>${esc(p)}</dd></div>`; }).join('')}</dl>`
-    : s.p.map(p => p.startsWith('```') ? `<pre class="code"><code>${esc(p.replace(/^```[a-z]*\n?/, '').replace(/\n?```$/, ''))}</code></pre>` : `<p>${esc(p).replace(/`([^`]+)`/g, '<code>$1</code>')}</p>`).join('');
+  const COVERS = /^In this lesson: (.+?)\.?$/;
+  const andList = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a[0] || '';
+  const covers = (p, i, j) => { const t = p.match(COVERS)[1].split(/, | and (?=[^,]+$)/).map(x => x.trim()).filter(Boolean);
+    return `<ul class="tchips" data-gp="${i}.${j}" data-say="${esc('This lesson covers ' + andList(t) + '.')}" aria-label="Topics in this lesson">${t.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; };
+  // generic headings over a list of terms name the terms instead; the opening "Why it matters" needs no heading
+  const GENERIC = new Set(['The basic idea', 'More to know', 'Going deeper', 'A closer look', 'Key terms']);
+  const headOf = s => { if (s.h === 'Why it matters') return ''; if (!GENERIC.has(s.h)) return s.h;
+    const terms = s.p.map(p => (p.match(FACT) || [])[1]).filter(t => t && t !== 'In this lesson' && t.length <= 40);
+    return terms.length >= 2 && terms.length >= s.p.length * 0.6 ? (terms.length <= 4 ? andList(terms) : `${terms.slice(0, 3).join(', ')} and ${terms.length - 3} more`) : s.h; };
+  const body = (s, i) => (s.p.length >= 3 && s.p.filter(p => FACT.test(p)).length >= s.p.length * 0.6) || s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; })
+    ? `<dl class="flist">${s.p.map((p, j) => { if (COVERS.test(p)) return covers(p, i, j); const m = p.match(FACT); return m ? `<div class="fact" data-gp="${i}.${j}">${flagOf[m[1]] ? `<img data-flag="${esc(flagOf[m[1]])}" alt="Flag of ${esc(m[1])}" width="60" height="45">` : ''}<dt>${esc(m[1])}</dt><dd>${esc(m[2])}</dd></div>` : `<div class="fact" data-gp="${i}.${j}"><dd>${esc(p)}</dd></div>`; }).join('')}</dl>`
+    : s.p.map((p, j) => COVERS.test(p) ? covers(p, i, j) : p.startsWith('```') ? `<pre class="code"><code>${esc(p.replace(/^```[a-z]*\n?/, '').replace(/\n?```$/, ''))}</code></pre>` : `<p data-gp="${i}.${j}">${esc(p).replace(/`([^`]+)`/g, '<code>$1</code>')}</p>`).join('');
   const flagsInFacts = l.sections.some(s => s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; }));
   const kindOf = h => ({ 'Why it matters': 'why', 'The basic idea': 'basic', 'How it works': 'how', 'A closer look': 'closer', 'Watch out for': 'watch' })[h] || 'other';
-  const sec = (s, i) => `<section class="lsec k-${kindOf(s.h)}" id="sec-${i}"><h2>${esc(s.h)}</h2>${body(s)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
+  const sec = (s, i) => `<section class="lsec k-${kindOf(s.h)}" id="sec-${i}">${headOf(s) ? `<h2 data-h="${esc(s.h)}">${esc(headOf(s))}</h2>` : ''}${body(s, i)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
-  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).map(diagram).join('') : '') + (i === 0 ? teamStrip(cid, l) + headStrip(l) : ''));
+  const gfig = vis('guide').length ? guideFig(vis('guide')[0], l) : world && vis('map').length ? mapGuide(world, vis('map')[0].arg, l) : (G = null, '');
+  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world && !(G && G.type === 'map') ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).map(diagram).join('') : '') + (i === 0 ? teamStrip(cid, l) + headStrip(l) : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${acc(c.accent)}"><nav class="lcrumb" aria-label="Where you are"><a href="#/c/${cid}">${esc(c.title)}</a><span>${esc(unit.title)}</span></nav>
   <div class="lstrip" aria-label="Lesson ${idx + 1} of ${c.lessons.length}">${c.lessons.filter(x => x.unit === l.unit).map(x => `<a href="#/c/${cid}/${x.id}" class="${x.id === lid ? 'here' : passed(cid, x.id) ? 'on' : ''}" title="${esc(x.title)}"></a>`).join('')}<span class="lcount">Lesson ${idx + 1} of ${c.lessons.length}</span></div>
   <h1>${esc(l.title)}</h1>${course(cid) && course(cid).merged ? `<p class="note">This is an old course. Its lessons now live in <a href="#/c/${finalId(cid)}">${esc((course(finalId(cid)) || {}).title || 'a newer course')}</a>, with photos, maps and better questions.</p>` : ''}${audioBar()}${l.when.label ? `<p class="muted when"><span class="when-date">${esc(l.when.label)}</span><a class="when-link" href="#/timeline/${cid}">See it on the timeline <span aria-hidden="true">→</span></a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
-  ${sections.join('')}
+  ${gfig ? `<div class="gwrap">${gfig}${sections.join('')}</div>` : sections.join('')}
   ${vis('links').length ? links(c, l) : ''}
   ${ppl.length ? `<aside class="people"><h3>People in this lesson</h3><div class="chips">${ppl.map(p => `<a href="#/people/${cid}/${encodeURIComponent(p.name)}">${esc(p.name)}</a>`).join('')}</div></aside>` : ''}
   ${l.reference || l.drills.length || brc ? `<aside class="more"><h3>Go further</h3>${l.reference ? `<a href="#/ref/religions/${l.reference}">Read the full ${esc(l.reference.charAt(0).toUpperCase() + l.reference.slice(1))} page</a>` : ''}${l.drills.map(d => `<a href="#/drill/${d}">Practise a list in order: ${esc(d)}</a>`).join('')}${brc ? `<a href="#/c/${br[0]}/${br[1]}">Also in ${esc(brc.title)}: ${esc((brc.lessons.find(x => x.id === br[1]) || {}).title || '')}</a>` : ''}</aside>` : ''}
   ${l.questions.some(q => q.type === 'gen') ? `<section class="practice" id="practice"><h2>Practice</h2><p class="muted">Unlimited problems of this kind, each one new. Practice does not affect your reviews.</p><button class="btn ghost" onclick="SN.practice()">Give me a problem</button></section>` : ''}
   <section id="check" class="check"></section></article>`, 'narrow');
-  renderCheck();
+  renderCheck(); if (G) guideWatch();
 }
 SN.reex = async (i, btn) => {
   const box = btn.nextElementSibling; box.textContent = 'Thinking…';
@@ -638,6 +649,7 @@ function vthumb(l, cls) {
   if (mp) { const w = worldNow(); return w ? svgOf(worldMap(w, mp.arg, true), cls) : `<span class="${cls} vth mapwait" data-map="${esc(mp.arg)}" aria-hidden="true"></span>`; }
   const fl = vs.find(v => v.kind === 'flags'); if (fl) { const cc = fl.arg.split(';')[0].split('=')[0].trim(); if (cc) return `<img class="${cls} flagm" data-flag="${esc(cc)}" alt="">`; }
   for (const v of vs) {
+    if (v.kind === 'guide' && v.arg && SCENES[v.arg.scene]) { const st = (v.arg.steps || [])[0]; return svgOf(sceneSVG(v.arg.scene, st ? st.r : [], ' '), cls); }
     const h = DKINDS.includes(v.kind) ? diagram(v) : v.kind === 'econ' ? econChart(v.arg) : MATHK.includes(v.kind) ? mathVisual(v.kind, v.arg) : '';
     const out = h && svgOf(h, cls); if (out) return out;
   }
@@ -662,6 +674,55 @@ function unitCards(c) {
     return `<button class="ucard" onclick="document.getElementById('u-${esc(u.id)}').scrollIntoView({behavior:'smooth'})"><span class="mosaic m${Math.max(1, faces.length || pics.length || nf)}${faces.length ? ' fmos' : ''}">${faces.length ? faces.map(([n, u]) => faceImg(n, u, 'mimg face')).join('') : pics.length ? pics.map(l => thumb(l, c.id, 'mimg')).join('') : unitFlags(ls).length ? unitFlags(ls).map(cc => `<img class="mimg flagm" data-flag="${esc(cc)}" alt="">`).join('') : u.cover ? `<img class="mimg" src="${esc(u.cover.src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : (() => { const opts = ls.map(l => vthumb(l, 'mimg')).filter(Boolean), pick = opts.find(h => !SEEN.has(tkey(h))); if (pick) SEEN.add(tkey(pick)); return pick || unitSky(c, ls, k); })()}</span>
       <span class="ub"><span class="eyebrow">Unit ${k + 1} · ${LEVEL_NAME[lv] || ''}</span><b>${esc(u.title)}</b><span class="muted">${done} of ${ls.length} lesson${ls.length === 1 ? '' : 's'}</span><span class="lbar"><i style="width:${ls.length ? done / ls.length * 100 : 0}%"></i></span></span></button>`; }).join('')}</div>`;
 }
+
+// ---------- Guided visuals: one picture that lights up the part each paragraph is about ----------
+let G = null, GOBS = null;
+const FACTRE = /^([^:]{2,60}): (.+)$/;
+function guideFig(v, l) {
+  const a = v.arg || {}, sc = SCENES[a.scene]; if (!sc) { G = null; return ''; }
+  const steps = (a.steps || []).map(x => ({ ...x, r: x.r.filter(r => sc.regions[r]) })).filter(x => x.r.length);
+  if (steps.length < 2) { G = null; return ''; }
+  G = { type: 'scene', scene: a.scene, steps, cur: -1 };
+  return gshell(sceneSVG(a.scene, []), steps.map(x => x.t || sceneName(a.scene, x.r[0])));
+}
+function mapGuide(world, arg, l) {
+  const names = String(arg || '').split(';').map(x => x.trim()).filter(n => world[n]);
+  if (names.length < 2) { G = null; return ''; }
+  const re = names.map(n => [n, new RegExp('(^|[^A-Za-z])' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![A-Za-z])')]);
+  const steps = [];
+  l.sections.forEach((s, i) => s.p.forEach((p, j) => { const hit = re.filter(([, r]) => r.test(p)).map(([n]) => n); const m = p.match(FACTRE);
+    if (hit.length && hit.length <= 4 && !/^in this lesson/i.test(p)) steps.push({ k: `${i}.${j}`, r: hit, t: m && !hit.includes(m[1]) && m[1].length <= 32 ? m[1] : '' }); }));
+  if (steps.length < 2) { G = null; return ''; }
+  G = { type: 'map', steps, cur: -1 };
+  const svg = (worldMap(world, arg).match(/<svg[\s\S]*<\/svg>/) || [''])[0];
+  return gshell(svg, steps.map(x => x.r.join(', ')), 'gmap');
+}
+const gshell = (svg, names, cls = '') => `<figure class="guide ${cls}" id="guide"><div class="gsvg" id="gsvg">${svg}</div><figcaption id="gcap"><span class="muted">Each part lights up as you read about it.</span></figcaption>
+  <div class="gnav"><button class="gfold" onclick="SN.gfold()" aria-label="Hide or show the picture" aria-expanded="true"></button><div class="gdots">${names.map((n, k) => `<button aria-label="Show ${esc(n)}" onclick="SN.gstep(${k}, true)"></button>`).join('')}</div></div></figure>`;
+SN.gstep = (n, jump) => {
+  if (!G || !G.steps[n]) return;
+  const st = G.steps[n], box = document.getElementById('gsvg'), cap = document.getElementById('gcap'); if (!box) return;
+  if (n !== G.cur) {
+    G.cur = n;
+    if (G.type === 'scene') box.innerHTML = sceneSVG(G.scene, st.r, st.t || '');
+    else { box.querySelectorAll('path.cur').forEach(p => p.classList.remove('cur')); st.r.forEach(c => box.querySelectorAll(`path[data-c="${CSS.escape(c)}"]`).forEach(p => p.classList.add('cur'))); box.classList.add('stepping'); }
+    const names = G.type === 'scene' ? st.r.map(r => sceneName(G.scene, r)) : st.r;
+    cap.innerHTML = `<b>${esc(names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0])}</b>${st.t && !names.includes(st.t) ? `<span class="muted"> · ${esc(st.t)}</span>` : ''}`;
+    document.querySelectorAll('#guide .gdots button').forEach((b, k) => b.classList.toggle('on', k === n));
+    document.querySelectorAll('.gcur').forEach(e => e.classList.remove('gcur'));
+    const el = document.querySelector(`[data-gp="${st.k}"]`); if (el) el.classList.add('gcur');
+  }
+  if (jump) { const el = document.querySelector(`[data-gp="${st.k}"]`); if (el) el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }); }
+};
+SN.gfold = () => { const f = document.getElementById('guide'); if (!f) return; const on = f.classList.toggle('folded'); f.querySelector('.gfold').setAttribute('aria-expanded', String(!on)); };
+function guideWatch() {   // the paragraph nearest the upper middle of the screen sets the step
+  if (GOBS) GOBS.disconnect();
+  const idx = new Map(G.steps.map((s, n) => [s.k, n]));
+  GOBS = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting && idx.has(e.target.dataset.gp)) SN.gstep(idx.get(e.target.dataset.gp)); }, { rootMargin: '-55% 0px -30% 0px' });
+  document.querySelectorAll('[data-gp]').forEach(el => GOBS.observe(el));
+  SN.gstep(0);
+}
+if (typeof document !== 'undefined') document.addEventListener('sn:reading', e => { const gp = e.detail && e.detail.closest && e.detail.closest('[data-gp]'); if (!G || !gp) return; const n = G.steps.findIndex(s => s.k === gp.dataset.gp); if (n >= 0) SN.gstep(n); });
 
 // ---------- Lesson quiz ----------
 // A real assessment: the lesson's questions in a mixed order, one or two from earlier lessons, an explain-it-back

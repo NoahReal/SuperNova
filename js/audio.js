@@ -33,7 +33,10 @@ function pickVoice() {
 }
 // ---------- natural (neural) voices ----------
 const NATURAL = [['n:am_michael', 'Michael · natural (US)'], ['n:bm_george', 'George · natural (UK)'], ['n:am_adam', 'Adam · natural (US)'], ['n:af_heart', 'Heart · natural (US)'], ['n:bf_emma', 'Emma · natural (UK)']];
-const canNatural = typeof WebAssembly === 'object' && !S.settings.noNatural;
+// Inside Claude the page can't download the voice model, so the natural voice only plays on the live site (or locally)
+const LIVE_OK = typeof location !== 'undefined' && /(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+const LIVE = 'https://noahreal.github.io/SuperNova/';
+const canNatural = typeof WebAssembly === 'object' && !S.settings.noNatural && LIVE_OK;
 const natural = () => canNatural && String(S.settings.voice || 'n:am_michael').startsWith('n:');
 const naturalId = () => (String(S.settings.voice || '').startsWith('n:') ? S.settings.voice : 'n:am_michael').slice(2);
 let TTS = null, ttsLoading = null;
@@ -71,7 +74,16 @@ const SPOKEN = [[/\bc\. ?(?=\d)/g, 'around '], [/(\d{3,4})\s*[-–]\s*(\d{2,4})/
 const speakable = t => SPOKEN.reduce((x, [a, b]) => x.replace(a, b), t.replace(/\s+/g, ' ').trim());
 // A teacher signposts: section headings become spoken transitions.
 const TRANSITION = { 'why it matters': 'First, why this matters.', 'the basic idea': "Here's the basic idea.", 'how it works': "Now, how it works.", 'going deeper': "Let's go a bit deeper.", 'in context': 'Finally, some context.', 'watch out for': 'A few things to watch out for.', 'common mistakes': 'Some common mistakes.', 'more to know': 'A few more things to know.' };
-const asSpoken = el => el.tagName === 'H2' ? (TRANSITION[el.textContent.trim().toLowerCase()] || el.textContent.trim() + '.') : el.tagName === 'H1' ? `Today's lesson: ${el.textContent.trim()}.` : speakable(el.textContent);
+const VARIANTS = { 'why it matters': ['First, why this matters.', 'Start with why this is worth knowing.', 'Here is why it matters.'], 'the basic idea': ["Here's the basic idea.", 'The core of it is simple.', 'Now the main idea.'],
+  'more to know': ['A few more things to know.', 'There is a little more.', 'Some more you should know.'], 'going deeper': ["Let's go a bit deeper.", 'Now a closer look.', 'Going one level deeper.'] };
+const OPEN = ['Today: {t}.', 'This lesson is about {t}.', 'Here we look at {t}.'];
+let seed = 0; const pick = a => a[seed % a.length];
+const asSpoken = el => { const t = el.textContent.trim();
+  if (el.tagName === 'H1') return pick(OPEN).replace('{t}', t);
+  if (el.tagName === 'H2') { const k = (el.dataset.h || t).toLowerCase(); return VARIANTS[k] ? pick(VARIANTS[k]) : TRANSITION[k] || t + '.'; }
+  return speakable(t); };
+// a "Term: definition" row is read as the term, a pause, then the definition, never run together
+const factText = el => { const dt = el.querySelector('dt'), dd = el.querySelector('dd'); return dt ? `${speakable(dt.textContent)}. ${speakable(dd ? dd.textContent : '')}` : speakable(el.textContent); };
 
 export function audioBar() {
   if (!synth && !canNatural) return '';
@@ -96,6 +108,7 @@ function fillVoices() {
   setState(playing ? (paused ? 'paused' : 'playing') : 'idle', ok);
   const words = (document.querySelector('.lesson') || document.body).innerText.split(/\s+/).length, mins = Math.max(1, Math.round(words / 150 / Number(S.settings.rate || 1)));
   const m = document.getElementById('au-min'); if (m && !playing) m.textContent = `About ${mins} min`;
+  if (!LIVE_OK) { const n = document.getElementById('au-note'); if (n && !n.textContent) n.innerHTML = `The natural voice only plays on <a href="${LIVE}" target="_blank" rel="noopener">the live site</a>. Inside Claude, your device's voice reads.`; }
   if (!ok) note(synth && synth.getVoices().length ? 'Listening needs a human-sounding voice, and this browser has only robotic ones. Try Microsoft Edge or Safari.' : '');
 }
 // One button: Listen, then Pause / Resume while reading; Stop beside it.
@@ -110,13 +123,19 @@ function setState(st, show = true) {
 if (synth) synth.onvoiceschanged = fillVoices;
 new MutationObserver(() => { const el = document.getElementById('au-voice'); if (el && !el.dataset.filled) { el.dataset.filled = '1'; fillVoices(); } }).observe(document.body, { childList: true, subtree: true });
 
-function blocks() { return [...document.querySelectorAll('.lesson > h1, .lesson .lsec h2, .lesson .lsec > p, .lesson .lsec .fact, .lesson figure figcaption')]; }
+// photo credits and the guided visual's own caption are never read out
+function blocks() { return [...document.querySelectorAll('.lesson > h1, .lesson .lsec h2, .lesson .lsec > p, .lesson .lsec .tchips, .lesson .lsec .fact, .lesson figure figcaption')]
+  .filter(el => !(el.tagName === 'FIGCAPTION' && (el.closest('.guide') || el.closest('figure.photo') || /CC BY|CC0|Public domain|Wikimedia|Photo:|Image:/i.test(el.textContent)))); }
 function build() {   // what will be read, in order: each block, long ones split into parts
-  const q = []; blocks().forEach(el => { const t = el.tagName === 'H1' || el.tagName === 'H2' ? asSpoken(el) : speakable(el.textContent); (natural() ? chunks(t) : [t]).forEach((text, k, all) => q.push({ el, text, last: k === all.length - 1 })); }); return q;
+  seed = [...location.hash].reduce((a, ch) => a + ch.charCodeAt(0), 0);
+  const q = []; blocks().forEach(el => { const t = el.tagName === 'H1' || el.tagName === 'H2' ? asSpoken(el) : el.dataset.say ? el.dataset.say : el.classList.contains('fact') ? factText(el) : speakable(el.textContent); (natural() ? chunks(t) : [t]).forEach((text, k, all) => q.push({ el, text, last: k === all.length - 1 })); });
+  const chk = document.getElementById('check'); if (chk && q.length) q.push({ el: chk, text: pick(["That's the lesson. When you're ready, try the quiz below.", 'That covers it. The quiz below checks what stuck.', 'And that is the lesson. Try the quiz when you are ready.']), last: true });
+  return q;
 }
 const pauseAfter = it => !it.last ? 120 : it.el.tagName === 'H1' || it.el.tagName === 'H2' ? 600 : 350;   // breaths between paragraphs and after headings
 function mark(it) {
   document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking'));
+  if (it) document.dispatchEvent(new CustomEvent('sn:reading', { detail: it.el }));   // the guided visual follows the narrator
   if (it) { it.el.classList.add('speaking'); if (!it.el.dataset.seen) { it.el.dataset.seen = 1; it.el.scrollIntoView({ behavior: 'smooth', block: 'center' }); } }
 }
 async function speakNext() {
