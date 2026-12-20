@@ -2,6 +2,7 @@
 // Natural voices: Kokoro, an open-source neural voice that runs inside the browser (downloads about 90 MB once,
 // then cached). Device voices: the browser's built-in ones, used when the natural voice can't load.
 import { S, save } from './core.js';
+import { loadVoice, speakURL } from './tts.js';
 
 const synth = window.speechSynthesis;
 let queue = [], pos = 0, playing = false, paused = false, gen = 0, current = null, audio = null;
@@ -33,22 +34,18 @@ function pickVoice() {
 }
 // ---------- natural (neural) voices ----------
 const NATURAL = [['n:am_michael', 'Michael · natural (US)'], ['n:bm_george', 'George · natural (UK)'], ['n:am_adam', 'Adam · natural (US)'], ['n:af_heart', 'Heart · natural (US)'], ['n:bf_emma', 'Emma · natural (UK)']];
-// Inside Claude the page can't download the voice model, so the natural voice only plays on the live site (or locally)
-const LIVE_OK = typeof location !== 'undefined' && /(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
-const LIVE = 'https://noahreal.github.io/SuperNova/';
-const canNatural = typeof WebAssembly === 'object' && !S.settings.noNatural && LIVE_OK;
-const natural = () => canNatural && String(S.settings.voice || 'n:am_michael').startsWith('n:');
+// The natural voice (Kokoro) runs from the site's own files, in a worker, inside Claude too (js/tts.js, vendor/tts)
+const canNatural = typeof WebAssembly === 'object' && typeof Worker === 'function' && !S.settings.noNatural;
+// one-time move to the natural voice: an earlier version could save a robotic device voice as your choice when the natural one failed
+if (canNatural && !S.settings.voiceV2) { if (!String(S.settings.voice || '').startsWith('n:')) S.settings.voice = 'n:am_michael'; S.settings.voiceV2 = 1; try { save(); } catch (e) {} }
+let FALLBACK = false;   // natural voice failed this visit: read with the device voice, but keep the choice
+const natural = () => canNatural && !FALLBACK && String(S.settings.voice || 'n:am_michael').startsWith('n:');
 const naturalId = () => (String(S.settings.voice || '').startsWith('n:') ? S.settings.voice : 'n:am_michael').slice(2);
 let TTS = null, ttsLoading = null;
-// Full-quality model on computers with WebGPU (about 300 MB once); a smaller one elsewhere (about 90 MB).
-let GPU = typeof navigator !== 'undefined' && !!navigator.gpu && !/Android|iPhone|iPad/i.test(navigator.userAgent);
 function loadTTS() {
   if (TTS) return Promise.resolve(TTS);
-  if (!ttsLoading) ttsLoading = import('https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/dist/kokoro.web.js')
-    .then(({ KokoroTTS }) => KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { ...(GPU ? { dtype: 'fp32', device: 'webgpu' } : { dtype: 'q8', device: 'wasm' }),
-      progress_callback: p => { if (p && p.status === 'progress' && /onnx/.test(p.file || '')) note(`Loading the natural voice: ${Math.round(p.progress || 0)}% (${GPU ? 'about 300' : 'about 90'} MB, first time only)`); } }))
-    .then(t => { TTS = t; note(''); return t; })
-    .catch(e => { ttsLoading = null; if (GPU) { GPU = false; return loadTTS(); } throw e; });   // WebGPU failed: try the smaller model
+  if (!ttsLoading) ttsLoading = loadVoice(p => note(`Loading the natural voice: ${Math.round(p * 100)}% (about 105 MB, first time only)`))
+    .then(() => { TTS = true; note(''); return TTS; }).catch(e => { ttsLoading = null; throw e; });
   return ttsLoading;
 }
 const note = t => { const n = document.getElementById('au-note'); if (n) n.textContent = t; };
@@ -60,8 +57,7 @@ function chunks(text) {
 }
 const made = new Map();
 function render(i) {
-  if (!made.has(i)) made.set(i, TTS.generate(queue[i].text, { voice: naturalId(), speed: Number(S.settings.rate || 1) })
-    .then(a => URL.createObjectURL(a.toBlob ? a.toBlob() : new Blob([a.toWav()], { type: 'audio/wav' }))));
+  if (!made.has(i)) made.set(i, speakURL(queue[i].text, naturalId(), Number(S.settings.rate || 1)));
   return made.get(i);
 }
 export const voiceQuality = v => !v ? 'none' : 'natural';
@@ -113,7 +109,6 @@ function fillVoices() {
   setState(playing ? (paused ? 'paused' : 'playing') : 'idle', ok);
   const words = (document.querySelector('.lesson') || document.body).innerText.split(/\s+/).length, mins = Math.max(1, Math.round(words / 150 / Number(S.settings.rate || 1)));
   const m = document.getElementById('au-min'); if (m && !playing) m.textContent = `About ${mins} min`;
-  if (!LIVE_OK) { const n = document.getElementById('au-note'); if (n && !n.textContent) n.innerHTML = `The natural voice only plays on <a href="${LIVE}" target="_blank" rel="noopener">the live site</a>. Inside Claude, your device's voice reads.`; }
   if (!ok) note(synth && synth.getVoices().length ? 'Listening needs a human-sounding voice, and this browser has only robotic ones. Try Microsoft Edge or Safari.' : '');
 }
 // One button: Listen, then Pause / Resume while reading; Stop beside it.
@@ -137,7 +132,7 @@ function build() {   // what will be read, in order: each block, long ones split
   const chk = document.getElementById('check'); if (chk && q.length) q.push({ el: chk, text: pick(["That's the lesson. When you're ready, try the quiz below.", 'That covers it. The quiz below checks what stuck.', 'And that is the lesson. Try the quiz when you are ready.']), last: true });
   return q;
 }
-const pauseAfter = it => !it.last ? 120 : it.el.tagName === 'H1' || it.el.tagName === 'H2' ? 600 : 350;   // breaths between paragraphs and after headings
+const pauseAfter = it => !it.last ? 120 : it.el.tagName === 'H1' || it.el.tagName === 'H2' ? 600 : it.el.classList.contains('fact') ? 450 : 350;   // breaths between paragraphs and after headings
 function mark(it) {
   document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking'));
   if (it) document.dispatchEvent(new CustomEvent('sn:reading', { detail: it.el }));   // the guided visual follows the narrator
@@ -177,7 +172,7 @@ SN.listen = async () => {
     setState('loading');
     try { await loadTTS(); }
     catch (e) {                                                       // natural voice unavailable here: use the best device voice
-      if (pickVoice()) { S.settings.voice = pickVoice().name; save(); note('The natural voice could not load here, so a device voice is reading instead.'); fillVoices(); }
+      if (pickVoice()) { FALLBACK = true; note('The natural voice could not load just now, so a device voice is reading. It will try again next time.'); fillVoices(); }
       else { note('The natural voice could not load here. Check your connection and try again.'); setState('idle'); return; }
     }
   } else if (!pickVoice()) { fillVoices(); return; }

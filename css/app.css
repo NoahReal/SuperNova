@@ -798,3 +798,14 @@ p.gcur{padding-left:.6rem;margin-left:-.6rem}
 .cboard .carrow{stroke:#ff7a00;stroke-width:7;stroke-linecap:round;opacity:.75;fill:none}.cboard marker path{fill:#ff7a00}
 .gchess .gsvg svg{max-height:40vh}
 @media (prefers-reduced-motion:reduce){.cboard .pc{transition:none}}
+/* city map for team, club and host-city lessons */
+.citymap{background:var(--soft);border-radius:10px}
+.citymap .land path{fill:var(--card);stroke:var(--line)}
+.citymap .cty circle{fill:var(--accent);stroke:#fff;stroke-width:.25%;transition:fill .4s}
+.citymap .cty .halo{fill:#ff7a00;stroke:none;opacity:0;transform-box:fill-box;transform-origin:center}
+.citymap .cty text{fill:var(--ink);text-anchor:middle;font-family:var(--sans,system-ui);font-weight:600;stroke:var(--card);paint-order:stroke;stroke-width:.35;opacity:.75}
+.citymap.stepping .cty:not(.on){opacity:.45}.citymap.stepping .cty:not(.on) text{opacity:0}
+.citymap .cty.on circle:not(.halo){fill:#ff7a00}.citymap .cty.on text{opacity:1;font-weight:700}
+@media (prefers-reduced-motion:no-preference){.citymap .cty.on .halo{animation:chalo 1.8s ease-out infinite}}
+@keyframes chalo{0%{opacity:.6;transform:scale(.4)}100%{opacity:0;transform:scale(1.6)}}
+.gcity .gsvg svg{max-height:32vh}
