@@ -514,7 +514,7 @@ async function courseView(cid) {
   ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}${(S.units[cid + '/final'] || {}).best >= 80 ? ` <a class="btn ghost" href="#/cert/${cid}">Your certificate</a>` : ''}</div></div>
   ${cid === 'religions' ? `<section class="refbox"><h2>Reference</h2><p class="muted">Go deeper alongside the lessons.</p><div class="refgrid">
     <a href="#/ref/religions">Religions in depth</a><a href="#/ref/scripture">Scriptures in order: drills</a><a href="#/ref/trees">Denomination trees</a><a href="#/ref/timeline">Timeline</a><a href="#/ref/figures">407 figures</a><a href="#/ref/texts">Texts in context</a></div></section>` : ''}
-  <nav class="tabs">${c.timeline !== false ? `<a href="#/timeline/${cid}">Course timeline</a>` : ''}${(c.people || []).length ? `<a href="#/people/${cid}">People (${c.people.length})</a>` : ''}${allDone(c) ? `<a href="#/final/${cid}">Final exam${S.units[cid + '/final'] ? ' (best ' + S.units[cid + '/final'].best + '%)' : ''}</a>` : `<span class="muted">Final exam opens when every unit is done</span>`}</nav>
+  ${isAdmin() && SPORTS.has(cid) && !(REMOTE_OK && heads()) ? `<p class="note">${REMOTE_OK ? 'Player photos are off in this browser. <a href="#/settings">Load your roster file in Settings</a> to show headshots here.' : `Player photos can't show inside Claude, which blocks pictures from other websites. <a href="${LIVE}#/c/${esc(cid)}" target="_blank" rel="noopener">Open this course on the live site</a> and load your roster file there.`}</p>` : ''}<nav class="tabs">${c.timeline !== false ? `<a href="#/timeline/${cid}">Course timeline</a>` : ''}${(c.people || []).length ? `<a href="#/people/${cid}">People (${c.people.length})</a>` : ''}${allDone(c) ? `<a href="#/final/${cid}">Final exam${S.units[cid + '/final'] ? ' (best ' + S.units[cid + '/final'].best + '%)' : ''}</a>` : `<span class="muted">Final exam opens when every unit is done</span>`}</nav>
   <h2 class="sub">Units</h2>${unitCards(c)}${c.lessons.some(l => (l.pre || []).length) && !(course(cid) || {}).imported ? `<h2 class="sub">Course map</h2>${courseMap(c)}` : ''}${unitHTML}`);
 }
 
@@ -599,7 +599,7 @@ const LKEY = 'supernova-logos';
 const logosOn = () => { try { return localStorage.getItem(LKEY) === '1'; } catch (e) { return false; } };
 SN.logos = on => { try { on ? localStorage.setItem(LKEY, '1') : localStorage.removeItem(LKEY); } catch (e) {} };
 function teamStrip(cid, l) {
-  if (!logosOn()) return '';
+  if (!logosOn() || !REMOTE_OK) return '';
   const text = [l.title, ...(l.visuals || []).filter(v => v.kind === 'cmap').map(v => v.arg), ...l.sections.flatMap(s => s.p)].join(' \n ');
   const t = teamLogos(cid, text);
   return t.length ? `<section class="heads tlogos"><h2>Teams in this lesson</h2><div class="hgrid">${t.map(([n, u]) => `<figure><img src="${esc(u)}" alt="${esc(n)} logo" loading="lazy" referrerpolicy="no-referrer" onerror="const s = this.closest('section'); this.closest('figure').remove(); if (s && !s.querySelector('figure')) s.remove()"><figcaption>${esc(n)}</figcaption></figure>`).join('')}</div></section>` : '';
@@ -607,8 +607,21 @@ function teamStrip(cid, l) {
 const hurl = v => typeof v === 'string' ? v : v.u;
 const hfacts = v => { if (typeof v === 'string') return ''; const bits = [v.t, v.p].filter(Boolean).join(' · '), st = [v.gp != null ? `${v.gp.toLocaleString()} games` : '', v.ap != null ? `${v.ap.toLocaleString()} appearances` : '', v.caps != null ? `${v.caps.toLocaleString()} caps` : ''].filter(Boolean).join(' · ');
   return (bits ? `<small>${esc(bits)}</small>` : '') + (st ? `<small class="hst">${esc(st)}</small>` : ''); };
+// Claude artifacts block pictures from other websites, so ESPN photos and logos only work on the live site (or locally)
+const REMOTE_OK = typeof location !== 'undefined' && /(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname);
+const LIVE = 'https://noahreal.github.io/SuperNova/';
+const SPORTS = new Set(['hockey', 'basketball', 'baseball', 'american-football', 'football', 'olympics-tennis-golf', 'fighting-martial-arts', 'motorsport-racing']);
+// the players a lesson names (title, concept list, "Name: ..." facts) that have a headshot: [name, url, record]
+function lessonPlayers(l) {
+  const H = heads(); if (!H || !REMOTE_OK || !l) return [];
+  const names = [...String(l.title || '').split(/,|\band\b|&|\bvs\.?\b/), ...(l.visuals || []).filter(v => v.kind === 'cmap').flatMap(v => v.arg.split(';')), ...(l.sections || []).flatMap(s => s.p.map(p => (p.match(/^([^:]{4,40}):/) || [])[1] || ''))].map(x => x.trim()).filter(Boolean);
+  const seen = new Set(), out = [];
+  for (const n of names) { const k = normName(n); if (H[k] && !seen.has(k)) { seen.add(k); out.push([n, hurl(H[k]), H[k]]); } }
+  return out;
+}
+const faceImg = (n, u, cls) => `<img class="${cls}" src="${esc(u)}" alt="${esc(n)}" loading="lazy" referrerpolicy="no-referrer" onerror="const p = this.parentNode; this.remove(); if (p && !p.querySelector('img')) p.classList.add('nofaces')">`;
 function headStrip(l) {
-  const H = heads(); if (!H) return '';
+  const H = heads(); if (!H || !REMOTE_OK) return '';
   const names = [...(l.visuals || []).filter(v => v.kind === 'cmap').flatMap(v => v.arg.split(';')), ...l.sections.flatMap(s => s.p.map(p => (p.match(/^([^:]{4,40}):/) || [])[1] || ''))].map(x => x.trim()).filter(Boolean);
   const seen = new Set(), hit = names.filter(n => { const k = normName(n); if (!H[k] || seen.has(k)) return false; seen.add(k); return true; }).slice(0, 12);
   return hit.length ? `<section class="heads"><h2>Players in this lesson</h2><div class="hgrid">${hit.map(n => `<figure><img src="${esc(hurl(H[normName(n)]))}" alt="${esc(n)}" loading="lazy" referrerpolicy="no-referrer" onerror="const s = this.closest('section'); this.closest('figure').remove(); if (s && !s.querySelector('figure')) s.remove()"><figcaption>${esc(n)}${hfacts(H[normName(n)])}</figcaption></figure>`).join('')}</div></section>` : '';
@@ -632,6 +645,8 @@ function vthumb(l, cls) {
 }
 if (typeof document !== 'undefined') new MutationObserver(() => { const w = document.querySelectorAll('.mapwait'); if (w.length) getWorld().then(world => w.forEach(el => { const h = worldMap(world, el.dataset.map, true), m = h.match(/<svg[\s\S]*<\/svg>/); el.classList.remove('mapwait'); el.classList.add('diagram', 'wmap'); if (m) el.innerHTML = m[0].replace(/ role="[^"]*"/, '').replace(/ aria-label="[^"]*"/, ''); })); }).observe(document.documentElement, { childList: true, subtree: true });
 function thumb(l, cid, cls = 'lthumb') {
+  const fs = lessonPlayers(l).slice(0, 3);   // the lesson's players, when the owner loaded their roster
+  if (fs.length) return `<span class="${cls} faces f${fs.length}" aria-hidden="true">${fs.map(([n, u]) => faceImg(n, u, 'face')).join('')}</span>`;
   const p = lphoto(l), src = p ? p.src : '';   // never fall back to another picture: each photo appears once
   if (src) return `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" onerror="SN.unpack(this)">`;
   const v = vthumb(l, cls); if (v && !SEENTH.has(tkey(v))) { SEENTH.add(tkey(v)); return v; }   // the same diagram never shows twice on a page
@@ -643,8 +658,8 @@ const unitFlags = ls => [...new Set(ls.flatMap(l => (l.visuals || []).filter(v =
 // a picture card for each unit: a mosaic of its lesson photos, its level and progress
 function unitCards(c) {
   const SEEN = new Set();   // prefer a different picture on each unit tile
-  return `<div class="ucards">${c.units.map((u, k) => { const ls = c.lessons.filter(l => l.unit === u.id), done = ls.filter(l => passed(c.id, l.id)).length, pics = ls.filter(l => lphoto(l) && lphoto(l).src !== ((course(c.id) || {}).cover || {}).src).slice(0, 4), nf = unitFlags(ls).length, lv = (ls[0] && ls[0].level) || 'basic';
-    return `<button class="ucard" onclick="document.getElementById('u-${esc(u.id)}').scrollIntoView({behavior:'smooth'})"><span class="mosaic m${Math.max(1, pics.length || nf)}">${pics.length ? pics.map(l => thumb(l, c.id, 'mimg')).join('') : unitFlags(ls).length ? unitFlags(ls).map(cc => `<img class="mimg flagm" data-flag="${esc(cc)}" alt="">`).join('') : u.cover ? `<img class="mimg" src="${esc(u.cover.src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : (() => { const opts = ls.map(l => vthumb(l, 'mimg')).filter(Boolean), pick = opts.find(h => !SEEN.has(tkey(h))); if (pick) SEEN.add(tkey(pick)); return pick || unitSky(c, ls, k); })()}</span>
+  return `<div class="ucards">${c.units.map((u, k) => { const ls = c.lessons.filter(l => l.unit === u.id), done = ls.filter(l => passed(c.id, l.id)).length, faces = ls.map(l => lessonPlayers(l)[0]).filter(Boolean).slice(0, 4), pics = ls.filter(l => lphoto(l) && lphoto(l).src !== ((course(c.id) || {}).cover || {}).src).slice(0, 4), nf = unitFlags(ls).length, lv = (ls[0] && ls[0].level) || 'basic';
+    return `<button class="ucard" onclick="document.getElementById('u-${esc(u.id)}').scrollIntoView({behavior:'smooth'})"><span class="mosaic m${Math.max(1, faces.length || pics.length || nf)}${faces.length ? ' fmos' : ''}">${faces.length ? faces.map(([n, u]) => faceImg(n, u, 'mimg face')).join('') : pics.length ? pics.map(l => thumb(l, c.id, 'mimg')).join('') : unitFlags(ls).length ? unitFlags(ls).map(cc => `<img class="mimg flagm" data-flag="${esc(cc)}" alt="">`).join('') : u.cover ? `<img class="mimg" src="${esc(u.cover.src)}" alt="" loading="lazy" onerror="SN.unpack(this)">` : (() => { const opts = ls.map(l => vthumb(l, 'mimg')).filter(Boolean), pick = opts.find(h => !SEEN.has(tkey(h))); if (pick) SEEN.add(tkey(pick)); return pick || unitSky(c, ls, k); })()}</span>
       <span class="ub"><span class="eyebrow">Unit ${k + 1} · ${LEVEL_NAME[lv] || ''}</span><b>${esc(u.title)}</b><span class="muted">${done} of ${ls.length} lesson${ls.length === 1 ? '' : 's'}</span><span class="lbar"><i style="width:${ls.length ? done / ls.length * 100 : 0}%"></i></span></span></button>`; }).join('')}</div>`;
 }
 
@@ -889,7 +904,7 @@ function settings() {
    <input id="ps1" placeholder="What helped most?"><input id="ps2" placeholder="What was confusing?"><input id="ps3" placeholder="Rating from 1 to 10">
    <div class="actions"><button class="btn" onclick="SN.pilotExport()">Download results file</button><button class="btn ghost" onclick="SN.pilotLeave()">Leave the pilot</button></div>`
    : `<p class="muted">If you were given a participant code, enter it here.</p><input id="pc" placeholder="Participant code"><div class="actions"><button class="btn ghost" onclick="SN.pilotJoin()">Join</button></div>`}</section>
-  <section class="set"><h2>Team logos</h2><p class="muted">Show NBA, NHL, MLB and NFL team logos in sports lessons, in this browser only. The logos load from ESPN and are never part of the public site.</p><label class="tog"><input type="checkbox" ${logosOn() ? 'checked' : ''} onchange="SN.logos(this.checked)"> Show team logos</label></section>
+  ${REMOTE_OK ? '' : `<p class="note">Inside Claude, pictures from other websites are blocked, so team logos and player photos can't show here. They work on the live site: <a href="${LIVE}#/settings" target="_blank" rel="noopener">open Supernova</a>, load your roster file in Settings there, and they show in that browser.</p>`}<section class="set"><h2>Team logos</h2><p class="muted">Show NBA, NHL, MLB and NFL team logos in sports lessons, in this browser only. The logos load from ESPN and are never part of the public site.</p><label class="tog"><input type="checkbox" ${logosOn() ? 'checked' : ''} onchange="SN.logos(this.checked)"> Show team logos</label></section>
   <section class="set"><h2>Player photos</h2><p class="muted">Show players' headshots in sports lessons, in this browser only. Choose your roster file (JSON with player names and ESPN ids or headshot links). It stays on this device and is never uploaded; the photos load from ESPN.</p>
     ${heads() ? `<p>${Object.keys(heads()).length.toLocaleString()} players loaded. <button class="linkbtn" onclick="SN.headsClear()">Remove</button></p>` : ''}<label class="btn ghost filebtn">Choose roster file<input type="file" accept=".json,application/json" onchange="SN.headsLoad(this)" hidden></label><p class="muted" id="headsmsg" role="status"></p></section>
   <section class="set"><h2>Appearance</h2><select aria-label="Theme" onchange="SN.theme(this.value)">${['auto', 'light', 'dark'].map(t => `<option value="${t}" ${S.settings.theme === t ? 'selected' : ''}>${t === 'auto' ? 'Match my device' : t === 'light' ? 'Light' : 'Dark'}</option>`).join('')}</select></section>

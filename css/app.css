@@ -715,3 +715,8 @@ h1 .h1i{width:.9em;height:.9em;vertical-align:-.08em;margin-right:.35em;fill:non
 /* per-section feedback links stay out of the way until you reach that section */
 @media (hover:hover){.lsec .secbar{opacity:.18;transition:opacity .2s}.lsec:hover .secbar,.lsec:focus-within .secbar{opacity:1}}
 .hgrid figcaption small{display:block;font-size:.72rem;color:var(--mute);margin-top:.1rem}.hgrid figcaption small.hst{color:var(--ink);font-weight:600}
+/* player faces (owner's roster, live site only) */
+.faces{display:inline-flex!important;flex:none!important;overflow:hidden;background:#dfe6ee;gap:1px}
+.faces .face{flex:1;min-width:0;height:100%;object-fit:cover;object-position:50% 20%}
+.faces.nofaces{background:var(--line,#e6e1d8)}
+.mosaic.fmos{background:#dfe6ee}.mosaic.fmos .mimg.face{object-fit:cover;object-position:50% 15%;background:#dfe6ee}
