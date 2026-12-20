@@ -31,6 +31,7 @@ IMG = os.path.join(ROOT, 'img')
 errors, warnings = [], []
 PEOPLE_COURSES = {'basketball', 'hockey', 'baseball', 'american-football', 'football', 'football-soccer', 'film-tv-video-games', 'comedy', 'body-medicine-psychology', 'fighting-martial-arts', 'olympics-tennis-golf', 'motorsport-racing'}
 import textviz
+UCOVERS = json.load(open(os.path.join(ROOT, 'img', 'unit_covers.json'))) if os.path.exists(os.path.join(ROOT, 'img', 'unit_covers.json')) else {}
 UNAMES = dict(l.strip().split(' | ', 1) for l in open(os.path.join(ROOT, 'tools', 'unit_names.txt')) if ' | ' in l and not l.startswith('#'))
 REJECT = {l.strip() for l in open(os.path.join(ROOT, 'tools', 'photo_reject.txt')) if l.strip() and not l.startswith('#')}
 REPEATS = []
@@ -271,6 +272,7 @@ for cdir in DIRS:
                 people.append({k: v for k, v in pr.items() if k != 'find'} | {'lessons': hits})
     course['people'] = people
     for u in course['units']:                                   # clearer unit names (tools/unit_names.txt)
+        if f'{cid}/{u["id"]}' in UCOVERS: u['cover'] = UCOVERS[f'{cid}/{u["id"]}']   # a real photo for units with no lesson photo
         if f'{cid}/{u["id"]}' in UNAMES: u['title'] = UNAMES[f'{cid}/{u["id"]}']
     json.dump(course, open(os.path.join(OUT, f'{cid}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     index.append({'id': cid, 'order': course.get('order', 99), 'title': course['title'], 'promise': course['promise'], 'accent': course['accent'], 'units': course['units'],

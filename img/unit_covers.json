@@ -1,0 +1,806 @@
+{
+ "maths-foundations/whole": {
+  "src": "img/units/maths-foundations__whole.webp",
+  "alt": "Abacus",
+  "credit": "Pearson Scott Foresman · Public domain",
+  "file": "Abacus_(PSF).png"
+ },
+ "maths-foundations/signed": {
+  "src": "img/units/maths-foundations__signed.webp",
+  "alt": "Thermometer",
+  "credit": "Anonimski · CC BY-SA 3.0",
+  "file": "Mercury_Thermometer.jpg"
+ },
+ "maths-foundations/factors": {
+  "src": "img/units/maths-foundations__factors.webp",
+  "alt": "Sieve of Eratosthenes",
+  "credit": "SKopp at German Wikipedia · CC BY-SA 3.0",
+  "file": "Animation_Sieve_of_Eratosth.gif"
+ },
+ "maths-foundations/fractions": {
+  "src": "img/units/maths-foundations__fractions.webp",
+  "alt": "Measuring cup",
+  "credit": "No machine-readable author provided. Batty~commonswiki assumed (based on copyrig · Public domain",
+  "file": "Simple_Measuring_Cup.jpg"
+ },
+ "maths-foundations/percents": {
+  "src": "img/units/maths-foundations__percents.webp",
+  "alt": "Pie chart",
+  "credit": "M. W. Toews · CC BY-SA 4.0",
+  "file": "English_dialects1997.svg"
+ },
+ "maths-foundations/ratios": {
+  "src": "img/units/maths-foundations__ratios.webp",
+  "alt": "Nautilus",
+  "credit": "Manuae · CC BY-SA 3.0",
+  "file": "Nautilus_belauensis_from_Palau.jpg"
+ },
+ "maths-foundations/algebra": {
+  "src": "img/units/maths-foundations__algebra.webp",
+  "alt": "Rhind Mathematical Papyrus",
+  "credit": "unknown (c. 2000 B.C) · Public domain",
+  "file": "Rhind_Mathematical_Papyrus.jpg"
+ },
+ "maths-foundations/geometry": {
+  "src": "img/units/maths-foundations__geometry.webp",
+  "alt": "Compass (drawing tool)",
+  "credit": "No machine-readable author provided. Peng assumed (based on copyright claims). · CC BY-SA 3.0",
+  "file": "Zirkel.jpg"
+ },
+ "how-software-works/together": {
+  "src": "img/units/how-software-works__together.webp",
+  "alt": "Server (computing)",
+  "credit": "Gnome-fs-client.svg: David Vignoni\nGnome-fs-server.svg: David Vignoni\nderivative · LGPL",
+  "file": "Client-server-model.svg"
+ },
+ "football/clubs": {
+  "src": "img/units/football__clubs.webp",
+  "alt": "Old Trafford",
+  "credit": "Arne Müseler from Salzburg, AT · CC BY-SA 2.0",
+  "file": "2023_07_31_arne_mueseler_00060-Verbessert-RR_(53106651455).jpg"
+ },
+ "football/legends": {
+  "src": "img/units/football__legends.webp",
+  "alt": "National Football Museum",
+  "credit": "David Dixon · CC BY-SA 2.0",
+  "file": "Urbis_Olympics.jpg"
+ },
+ "football/history": {
+  "src": "img/units/football__history.webp",
+  "alt": "FIFA World Cup Trophy",
+  "credit": "Djuradj Vujcic · CC BY 2.0",
+  "file": "FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg"
+ },
+ "football/business": {
+  "src": "img/units/football__business.webp",
+  "alt": "Camp Nou",
+  "credit": "Oh-Barcelona.com from Barcelona, Spain · CC BY 2.0",
+  "file": "Camp_Nou_aerial.jpg"
+ },
+ "basketball/positions": {
+  "src": "img/units/basketball__positions.webp",
+  "alt": "Basketball (ball)",
+  "credit": "Reisio · Public domain",
+  "file": "Basketball.png"
+ },
+ "basketball/teams": {
+  "src": "img/units/basketball__teams.webp",
+  "alt": "Madison Square Garden",
+  "credit": "Ajay Suresh from New York, NY, USA · CC BY 2.0",
+  "file": "Madison_Square_Garden_(MSG)_-_Full_(48124330357).jpg"
+ },
+ "basketball/players-legends": {
+  "src": "img/units/basketball__players-legends.webp",
+  "alt": "Backboard (basketball)",
+  "credit": "Tonniedixon · CC BY-SA 3.0",
+  "file": "Lifetime_Elite_Basketball_hoop.jpg"
+ },
+ "basketball/championships": {
+  "src": "img/units/basketball__championships.webp",
+  "alt": "Crypto.com Arena",
+  "credit": "Troutfarm27 · CC BY-SA 4.0",
+  "file": "Crypto.com_Arena_exterior_2023.jpg"
+ },
+ "hockey/rules": {
+  "src": "img/units/hockey__rules.webp",
+  "alt": "Ice resurfacer",
+  "credit": "Myrabella · CC BY-SA 3.0",
+  "file": "Surfaceuse.jpg"
+ },
+ "hockey/positions": {
+  "src": "img/units/hockey__positions.webp",
+  "alt": "Ice hockey rink",
+  "credit": "Ysangkok at English Wikipedia · Public domain",
+  "file": "Ice_hockey_layout.svg"
+ },
+ "hockey/players-legends": {
+  "src": "img/units/hockey__players-legends.webp",
+  "alt": "Maple Leaf Gardens",
+  "credit": "Dillan Payne · CC BY-SA 4.0",
+  "file": "Maple_Leaf_Gardens,_February_13_2026.jpg"
+ },
+ "hockey/championships": {
+  "src": "img/units/hockey__championships.webp",
+  "alt": "Stanley Cup",
+  "credit": "Alex Goykhman · CC BY-SA 4.0",
+  "file": "Stanley_Cup,_2015.jpg"
+ },
+ "baseball/rules": {
+  "src": "img/units/baseball__rules.webp",
+  "alt": "Baseball (ball)",
+  "credit": "Own work · CC BY-SA 3.0",
+  "file": "Baseball-2.jpg"
+ },
+ "baseball/positions": {
+  "src": "img/units/baseball__positions.webp",
+  "alt": "Baseball glove",
+  "credit": "Davidm8985 · CC BY-SA 3.0",
+  "file": "MAYS_THE_CATCH.JPG"
+ },
+ "baseball/teams": {
+  "src": "img/units/baseball__teams.webp",
+  "alt": "Fenway Park",
+  "credit": "Rick Berry · Public domain",
+  "file": "131023-F-PR861-033_Hanscom_participates_in_World_Series_pregame_events.jpg"
+ },
+ "baseball/people": {
+  "src": "img/units/baseball__people.webp",
+  "alt": "Baseball bat",
+  "credit": "The original uploader was Anetode at English Wikipedia. · CC BY 2.0",
+  "file": "Fourbats.jpg"
+ },
+ "american-football/rules": {
+  "src": "img/units/american-football__rules.webp",
+  "alt": "Ball (gridiron football)",
+  "credit": "Public domain",
+  "file": "Football_signed_by_Gerald_R._Ford.jpg"
+ },
+ "american-football/positions": {
+  "src": "img/units/american-football__positions.webp",
+  "alt": "American football field",
+  "credit": "The original uploader was Xyzzy n at English Wikipedia. · CC BY-SA 3.0",
+  "file": "AmFBfield.svg"
+ },
+ "american-football/teams": {
+  "src": "img/units/american-football__teams.webp",
+  "alt": "Soldier Field",
+  "credit": "Sea Cow · CC BY-SA 4.0",
+  "file": "Soldier_Field_S.jpg"
+ },
+ "american-football/people": {
+  "src": "img/units/american-football__people.webp",
+  "alt": "Canton, Ohio",
+  "credit": "Erik Drost · CC BY 2.0",
+  "file": "Pro_Football_Hall_of_Fame_(23945852607).jpg"
+ },
+ "american-football/championships": {
+  "src": "img/units/american-football__championships.webp",
+  "alt": "Vince Lombardi Trophy",
+  "credit": "Maryland GovPics · Public domain",
+  "file": "Commanders'_three_Vince_Lombardi_Trophy,_2023.jpg"
+ },
+ "fighting-martial-arts/rules-terms": {
+  "src": "img/units/fighting-martial-arts__rules-terms.webp",
+  "alt": "Boxing ring",
+  "credit": "Slr722x · CC BY 3.0",
+  "file": "Boxing_ring.jpg"
+ },
+ "fighting-martial-arts/fighters": {
+  "src": "img/units/fighting-martial-arts__fighters.webp",
+  "alt": "Boxing glove",
+  "credit": "Julieb2768 · CC BY-SA 3.0",
+  "file": "Sports_Model_John_Quinlan_Autographed_Muay_Thai_Boxing_Gloves.jpg"
+ },
+ "fighting-martial-arts/weight-classes": {
+  "src": "img/units/fighting-martial-arts__weight-classes.webp",
+  "alt": "Weighing scale",
+  "credit": "Photographie personnelle User:Poussin jean · CC BY-SA 3.0",
+  "file": "Balance_à_tabac_1850.JPG"
+ },
+ "motorsport-racing/racing-technology": {
+  "src": "img/units/motorsport-racing__racing-technology.webp",
+  "alt": "Pit stop",
+  "credit": "Rick Dikeman · CC BY-SA 3.0",
+  "file": "Ims2.jpg"
+ },
+ "motorsport-racing/deep-dive-more-racing": {
+  "src": "img/units/motorsport-racing__deep-dive-more-racing.webp",
+  "alt": "Rallying",
+  "credit": "Leonid Mamchenkov ( https://www.flickr.com/people/mamchenkov/ ) · CC BY 2.0",
+  "file": "Petter_Solberg_-_2006_Cyprus_Rally.jpg"
+ },
+ "motorsport-racing/extra-depth-ii": {
+  "src": "img/units/motorsport-racing__extra-depth-ii.webp",
+  "alt": "Circuit de Monaco",
+  "credit": "Will Pittenger · CC BY-SA 3.0",
+  "file": "Monte_Carlo_Formula_1_track_map.svg"
+ },
+ "olympics-tennis-golf/deep-dive-more-sport": {
+  "src": "img/units/olympics-tennis-golf__deep-dive-more-sport.webp",
+  "alt": "Olympic symbols",
+  "credit": "Original author: Pierre de Coubertin (1863-1937) · Public domain",
+  "file": "Olympic_rings_without_rims.svg"
+ },
+ "olympics-tennis-golf/extra-depth-ii": {
+  "src": "img/units/olympics-tennis-golf__extra-depth-ii.webp",
+  "alt": "Centre Court",
+  "credit": "Arne Müseler from Salzburg, AT · CC BY-SA 2.0",
+  "file": "London_Centre_Court_Wimbledon_(53284151591).jpg"
+ },
+ "north-america/north-america": {
+  "src": "img/units/north-america__north-america.webp",
+  "alt": "Space Needle",
+  "credit": "Jordon Kalilich · Public domain",
+  "file": "Space_Needle_2011-07-04.jpg"
+ },
+ "europe/europe": {
+  "src": "img/units/europe__europe.webp",
+  "alt": "Charles Bridge",
+  "credit": "A.Savin · FAL",
+  "file": "Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg"
+ },
+ "asia-middle-east-oceania/middle-east-north-africa": {
+  "src": "img/units/asia-middle-east-oceania__middle-east-north-africa.webp",
+  "alt": "Burj Khalifa",
+  "credit": "imran shahabuddin · CC BY 2.0",
+  "file": "Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg"
+ },
+ "asia-middle-east-oceania/south-asia": {
+  "src": "img/units/asia-middle-east-oceania__south-asia.webp",
+  "alt": "Lotus Temple",
+  "credit": "Vandelizer · CC BY 2.0",
+  "file": "LotusDelhi.jpg"
+ },
+ "asia-middle-east-oceania/east-asia": {
+  "src": "img/units/asia-middle-east-oceania__east-asia.webp",
+  "alt": "Tokyo Tower",
+  "credit": "Akonnchiroll · CC BY-SA 4.0",
+  "file": "Tokyo_Tower_2023.jpg"
+ },
+ "asia-middle-east-oceania/southeast-asia": {
+  "src": "img/units/asia-middle-east-oceania__southeast-asia.webp",
+  "alt": "Marina Bay Sands",
+  "credit": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images · CC BY 4.0",
+  "file": "Marina_Bay_Sands_(I).jpg"
+ },
+ "asia-middle-east-oceania/oceania-central-asia-the": {
+  "src": "img/units/asia-middle-east-oceania__oceania-central-asia-the.webp",
+  "alt": "Sydney Harbour Bridge",
+  "credit": "Servite et contribuere · CC0",
+  "file": "Sydney_Harbour_Bridge-16_October_2025.jpg"
+ },
+ "asia-middle-east-oceania/more-cities": {
+  "src": "img/units/asia-middle-east-oceania__more-cities.webp",
+  "alt": "Tianjin Eye",
+  "credit": "KangTyngrwey · CC BY-SA 4.0",
+  "file": "天津之眼北1.jpg"
+ },
+ "africa-south-america/south-america": {
+  "src": "img/units/africa-south-america__south-america.webp",
+  "alt": "Christ the Redeemer (statue)",
+  "credit": "Arne Müseler · CC BY-SA 3.0 de",
+  "file": "Christ_the_Redeemer_-_Cristo_Redentor.jpg"
+ },
+ "africa-south-america/sub-saharan-africa": {
+  "src": "img/units/africa-south-america__sub-saharan-africa.webp",
+  "alt": "Table Mountain",
+  "credit": "Danie van der Merwe from Cape Town, South Africa · CC BY 2.0",
+  "file": "Table_Mountain_DanieVDM.jpg"
+ },
+ "africa-south-america/more-cities": {
+  "src": "img/units/africa-south-america__more-cities.webp",
+  "alt": "Historic Center of Salvador",
+  "credit": "Paul R. Burley · CC BY-SA 4.0",
+  "file": "Centro_Histórico_Salvador_Vista_Aérea_2021-0933.jpg"
+ },
+ "non-western-history-power/middle-east-islamic-worl": {
+  "src": "img/units/non-western-history-power__middle-east-islamic-worl.webp",
+  "alt": "Great Mosque of Samarra",
+  "credit": "Fakhri Mahmood · CC BY-SA 4.0",
+  "file": "Samrraa_05.jpg"
+ },
+ "non-western-history-power/decolonization-cold-war": {
+  "src": "img/units/non-western-history-power__decolonization-cold-war.webp",
+  "alt": "Checkpoint Charlie",
+  "credit": "Roger Wollstadt · CC BY-SA 2.0",
+  "file": "Berlin_-_Checkpoint_Charlie_1963.jpg"
+ },
+ "canada/pms": {
+  "src": "img/units/canada__pms.webp",
+  "alt": "Office of the Prime Minister and Privy Council",
+  "credit": "Gilles Y. Hamel · CC BY-SA 3.0",
+  "file": "Langevin_Block_(2013)(cropped).jpg"
+ },
+ "canada/govt": {
+  "src": "img/units/canada__govt.webp",
+  "alt": "House of Commons of Canada",
+  "credit": "Hutima · CC BY-SA 4.0",
+  "file": "West_Block_Temp_House_of_Commons,_2022.jpg"
+ },
+ "canada/feds": {
+  "src": "img/units/canada__feds.webp",
+  "alt": "Rideau Hall",
+  "credit": "Concierge.2C · CC BY-SA 3.0",
+  "file": "Ottawa_-_Rideau_Hall.JPG"
+ },
+ "us-history-civics/how-government-works": {
+  "src": "img/units/us-history-civics__how-government-works.webp",
+  "alt": "White House",
+  "credit": "(top)Cezary p(bottom)MattWade · CC BY-SA 4.0",
+  "file": "White_House_north_and_south_sides.jpg"
+ },
+ "us-history-civics/industrial-age-to-modern": {
+  "src": "img/units/us-history-civics__industrial-age-to-modern.webp",
+  "alt": "Brooklyn Bridge",
+  "credit": "Christian David · CC BY-SA 4.0",
+  "file": "Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg"
+ },
+ "us-history-civics/deep-dive-institutions": {
+  "src": "img/units/us-history-civics__deep-dive-institutions.webp",
+  "alt": "Jefferson Memorial",
+  "credit": "Brian Hamfeldt · CC BY-SA 4.0",
+  "file": "JeffersonMemorialNightFB.jpg"
+ },
+ "philosophy-religion/modern-contemporary": {
+  "src": "img/units/philosophy-religion__modern-contemporary.webp",
+  "alt": "Tractatus Logico-Philosophicus",
+  "credit": "Title etc. uncopyrightable; layout by Harcourt Brace. · Public domain",
+  "file": "Tractatus_title_page_1922_Harcourt.png"
+ },
+ "philosophy-religion/extra-depth": {
+  "src": "img/units/philosophy-religion__extra-depth.webp",
+  "alt": "Temple of Confucius, Qufu",
+  "credit": "kanegen · CC BY 2.0",
+  "file": "曲阜孔廟大成殿.jpg"
+ },
+ "morality-ethics/frameworks-dilemmas": {
+  "src": "img/units/morality-ethics__frameworks-dilemmas.webp",
+  "alt": "Railroad switch",
+  "credit": "Uploaded by TeVe · Public domain",
+  "file": "Railway_turnout_-_Oulu_Finland.jpg"
+ },
+ "morality-ethics/tier-1-foundations": {
+  "src": "img/units/morality-ethics__tier-1-foundations.webp",
+  "alt": "Prior Analytics",
+  "credit": "Sailko · CC BY 3.0",
+  "file": "Firenze,_porfirio,_isagoge,_e_miscellanea_di_aristotele,_1290_ca._01,_pluteo_11_sin_1._f._138r.jpg"
+ },
+ "morality-ethics/tier-2-core-mechanics": {
+  "src": "img/units/morality-ethics__tier-2-core-mechanics.webp",
+  "alt": "Themis",
+  "credit": "Ricardo André Frantz (User:Tetraktys) · CC BY-SA 3.0",
+  "file": "0029MAN-Themis.jpg"
+ },
+ "psychology/thinking": {
+  "src": "img/units/psychology__thinking.webp",
+  "alt": "Necker cube",
+  "credit": "BenFrantzDale · CC BY-SA 3.0",
+  "file": "Necker_cube.svg"
+ },
+ "french-vocabulary-idioms/false-friends": {
+  "src": "img/units/french-vocabulary-idioms__false-friends.webp",
+  "alt": "Académie Française",
+  "credit": "Dennis G. Jarvis · CC BY-SA 2.0",
+  "file": "French_Institute,_Paris_2014_002.jpg"
+ },
+ "french-vocabulary-idioms/verbs-grammar": {
+  "src": "img/units/french-vocabulary-idioms__verbs-grammar.webp",
+  "alt": "Arc de Triomphe",
+  "credit": "ZeusUpsistos · CC BY-SA 4.0",
+  "file": "Arc_de_Triomphe_-_Août_2026.jpg"
+ },
+ "spanish-italian-german-essential/romance-and-german-basic": {
+  "src": "img/units/spanish-italian-german-essential__romance-and-german-basic.webp",
+  "alt": "Diccionario de la lengua española",
+  "credit": "Real Academia Española · CC BY-SA 4.0",
+  "file": "«Diccionario_de_la_lengua_española»_(2014).jpg"
+ },
+ "spanish-italian-german-essential/spanish": {
+  "src": "img/units/spanish-italian-german-essential__spanish.webp",
+  "alt": "Alhambra",
+  "credit": "Diego Delso · CC BY-SA 4.0",
+  "file": "Granada_-_View_from_Mirador_de_San_Nicolás_-_02.jpg"
+ },
+ "spanish-italian-german-essential/italian": {
+  "src": "img/units/spanish-italian-german-essential__italian.webp",
+  "alt": "Leaning Tower of Pisa",
+  "credit": "Arne Müseler · CC BY-SA 3.0 de",
+  "file": "Italy_-_Pisa_-_Leaning_Tower.jpg"
+ },
+ "spanish-italian-german-essential/german": {
+  "src": "img/units/spanish-italian-german-essential__german.webp",
+  "alt": "Duden",
+  "credit": "Konrad Duden · Public domain",
+  "file": "Duden_woerterbuch_iii.jpg"
+ },
+ "etymology-latin-greek-roots/roots": {
+  "src": "img/units/etymology-latin-greek-roots__roots.webp",
+  "alt": "Etymologiae",
+  "credit": "Unknown authorUnknown author · Public domain",
+  "file": "Brussels,_Royal_Library_of_Belgium_Ms_II_4856_fol._1r_Etymologiae_title_page.jpg"
+ },
+ "english/precision": {
+  "src": "img/units/english__precision.webp",
+  "alt": "Fountain pen",
+  "credit": "Petar Milošević · CC BY-SA 4.0",
+  "file": "Fountain_pen_writing_(literacy).jpg"
+ },
+ "math-science/mathematicians": {
+  "src": "img/units/math-science__mathematicians.webp",
+  "alt": "Principia Mathematica",
+  "credit": "Nick Dillinger · Public domain",
+  "file": "Russell,_Whitehead_-_Principia_Mathematica_to_56.jpg"
+ },
+ "math-science/scientists": {
+  "src": "img/units/math-science__scientists.webp",
+  "alt": "Philosophiæ Naturalis Principia Mathematica",
+  "credit": "The original uploader was Zhaladshar at English Wikisource. · Public domain",
+  "file": "Newton's_Principia_title_page.png"
+ },
+ "body-medicine-psychology/psychologists": {
+  "src": "img/units/body-medicine-psychology__psychologists.webp",
+  "alt": "Rorschach test",
+  "credit": "Hermann Rorschach (died 1922) · Public domain",
+  "file": "Rorschach_blot_01.jpg"
+ },
+ "technology-ai/tech-people": {
+  "src": "img/units/technology-ai__tech-people.webp",
+  "alt": "ENIAC",
+  "credit": "Logg Tandy · CC BY 4.0",
+  "file": "ENIAC_at_Moore_School_of_Electrical_Engineering_(2026-09-21).webp"
+ },
+ "technology-ai/milestones-timeline": {
+  "src": "img/units/technology-ai__milestones-timeline.webp",
+  "alt": "Vacuum tube",
+  "credit": "Stefan Riepl (Quark48) · CC BY-SA 2.0 de",
+  "file": "Elektronenroehren-auswahl.jpg"
+ },
+ "organic-polymer-industrial-chemi/polymers-industry": {
+  "src": "img/units/organic-polymer-industrial-chemi__polymers-industry.webp",
+  "alt": "Nylon",
+  "credit": "User:Innerstream · Public domain",
+  "file": "Nylon_6_and_Nylon_6-6.svg"
+ },
+ "decision-theory-game-theory-risk/deep-dive-applied-strate": {
+  "src": "img/units/decision-theory-game-theory-risk__deep-dive-applied-strate.webp",
+  "alt": "Dice",
+  "credit": "Diacritica · CC BY-SA 3.0",
+  "file": "6sided_dice_(cropped).jpg"
+ },
+ "decision-theory-game-theory-risk/tier-1-foundations": {
+  "src": "img/units/decision-theory-game-theory-risk__tier-1-foundations.webp",
+  "alt": "Port-Royal Logic",
+  "credit": "published anonymously, Antoine Arnauld and Pierre Nicole have been identified as · Public domain",
+  "file": "17380000-Port_Royal-Logic-Title.jpg"
+ },
+ "decision-theory-game-theory-risk/tier-2-core-mechanics": {
+  "src": "img/units/decision-theory-game-theory-risk__tier-2-core-mechanics.webp",
+  "alt": "Venn diagram",
+  "credit": "WatchduckYou can name the author as \"T. Piesk\", \"Tilman Piesk\" or \"Watchduck\". · Public domain",
+  "file": "Venn_diagram_gr_la_ru.svg"
+ },
+ "decision-theory-game-theory-risk/tier-3-pre-exam-readines": {
+  "src": "img/units/decision-theory-game-theory-risk__tier-3-pre-exam-readines.webp",
+  "alt": "Roulette",
+  "credit": "Ralf Roletschek · CC BY-SA 3.0",
+  "file": "13-02-27-spielbank-wiesbaden-by-RalfR-094.jpg"
+ },
+ "nutrition-fitness-sleep-science/tier-1-foundations": {
+  "src": "img/units/nutrition-fitness-sleep-science__tier-1-foundations.webp",
+  "alt": "Thermostat",
+  "credit": "Mottsarah · CC BY-SA 4.0",
+  "file": "PECO_T8532-002.png"
+ },
+ "business/running": {
+  "src": "img/units/business__running.webp",
+  "alt": "Retail",
+  "credit": "Diego Delso · CC BY-SA 4.0",
+  "file": "Comercio_en_la_plaza_del_9_de_abril_de_1947,_Tánger,_Marruecos,_2015-12-11,_DD_78.JPG"
+ },
+ "finance/valuation": {
+  "src": "img/units/finance__valuation.webp",
+  "alt": "Wall Street",
+  "credit": "Ajay Suresh · CC BY 4.0",
+  "file": "Wall_Street_(55314253740).jpg"
+ },
+ "accounting/statements": {
+  "src": "img/units/accounting__statements.webp",
+  "alt": "Summa de arithmetica",
+  "credit": "Stockholms Universitetsbibliotek from Stockholm, Sweden · CC BY 2.0",
+  "file": "Titelbladet_till_\"Summa_de_arithmetica_...\".jpg"
+ },
+ "economics/choices": {
+  "src": "img/units/economics__choices.webp",
+  "alt": "The Wealth of Nations",
+  "credit": "Gerhard Streminger · Public domain",
+  "file": "Wealth_of_Nations.jpg"
+ },
+ "economics/welfare": {
+  "src": "img/units/economics__welfare.webp",
+  "alt": "Revenue stamp",
+  "credit": "Government of Western Australia · Public domain",
+  "file": "Western_Australia_1898_Internal_Revenue_£1_Swan_stamp.jpg"
+ },
+ "economics/policy": {
+  "src": "img/units/economics__policy.webp",
+  "alt": "Bank of Canada",
+  "credit": "方畢可 · CC0",
+  "file": "Bank_of_Canada_Facade.jpg"
+ },
+ "arts/modern": {
+  "src": "img/units/arts__modern.webp",
+  "alt": "Solomon R. Guggenheim Museum",
+  "credit": "Ajay Suresh from New York, NY, USA · CC BY 2.0",
+  "file": "Solomon_R._Guggenheim_Museum_(48059131351).jpg"
+ },
+ "film-tv-video-games/landmark-films": {
+  "src": "img/units/film-tv-video-games__landmark-films.webp",
+  "alt": "Movie projector",
+  "credit": "This photo was taken by Roman Bonnefoy (  Romanceor [parlons-en]). Feel free to  · CC BY-SA 3.0",
+  "file": "Projecteur_cinématographique_35mm.jpg"
+ },
+ "film-tv-video-games/directors-stars": {
+  "src": "img/units/film-tv-video-games__directors-stars.webp",
+  "alt": "Hollywood Sign",
+  "credit": "Gnaphron · CC BY-SA 2.0",
+  "file": "Hollywood_sign_(8485145044).jpg"
+ },
+ "film-tv-video-games/iconic-tv": {
+  "src": "img/units/film-tv-video-games__iconic-tv.webp",
+  "alt": "Television set",
+  "credit": "Klaus Nahr from Germany · CC BY-SA 2.0",
+  "file": "Museum_für_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg"
+ },
+ "film-tv-video-games/gaming-industry": {
+  "src": "img/units/film-tv-video-games__gaming-industry.webp",
+  "alt": "Arcade cabinet",
+  "credit": "Andrevruas · CC BY-SA 3.0",
+  "file": "Fliperama.jpg"
+ },
+ "comedy/comedians": {
+  "src": "img/units/comedy__comedians.webp",
+  "alt": "Stage lighting",
+  "credit": "fir0002  flagstaffotos [at] gmail.com\n\t\tCanon 20D + Tamron 28-75mm f/2.8 · GFDL 1.2",
+  "file": "Classical_spectacular10.jpg"
+ },
+ "comedy/comedy-shows": {
+  "src": "img/units/comedy__comedy-shows.webp",
+  "alt": "Television studio",
+  "credit": "CC BY-SA 3.0",
+  "file": "MDR_Kripo_live.jpg"
+ },
+ "comedy/comedy-films": {
+  "src": "img/units/comedy__comedy-films.webp",
+  "alt": "Movie theater",
+  "credit": "Ajznponar · CC BY-SA 4.0",
+  "file": "Ptuj,_city_cinema.jpg"
+ },
+ "comedy/famous-bits": {
+  "src": "img/units/comedy__famous-bits.webp",
+  "alt": "Whoopee cushion",
+  "credit": "Grombo · CC BY-SA 3.0",
+  "file": "Whoopee_cushion.jpg"
+ },
+ "comedy/comedy-history": {
+  "src": "img/units/comedy__comedy-history.webp",
+  "alt": "Theatre of Dionysus",
+  "credit": "dronepicr · CC BY 2.0",
+  "file": "Athen_Akropolis_(18512008726).jpg"
+ },
+ "chess-rules-pieces-openings/the-board-pieces": {
+  "src": "img/units/chess-rules-pieces-openings__the-board-pieces.webp",
+  "alt": "Lewis chessmen",
+  "credit": "National Museums Scotland · CC BY-SA 4.0",
+  "file": "NMSLewisChessmen28.jpg"
+ },
+ "chess-rules-pieces-openings/openings-first-five-move": {
+  "src": "img/units/chess-rules-pieces-openings__openings-first-five-move.webp",
+  "alt": "Staunton chess set",
+  "credit": "Photo used by permission of Frank A. Camaratta, Jr.; The House of Staunton, Inc. · Copyrighted free use",
+  "file": "JaquesCookStaunton.jpg"
+ },
+ "chess-rules-pieces-openings/best-second-third-fourth": {
+  "src": "img/units/chess-rules-pieces-openings__best-second-third-fourth.webp",
+  "alt": "Chess set",
+  "credit": "Bin im Garten · CC BY-SA 3.0",
+  "file": "Chess_board_with_chess_set_in_opening_position_2012_PD_04.jpg"
+ },
+ "chess-rules-pieces-openings/tactics-pins-forks-skewe": {
+  "src": "img/units/chess-rules-pieces-openings__tactics-pins-forks-skewe.webp",
+  "alt": "Chessboard",
+  "credit": "Wilfredo Rodríguez (Wilfredor) · CC0",
+  "file": "Modern_Fianchetto_Setup._Chess_game_Staunton_No._6.jpg"
+ },
+ "poker-card-games/poker-math-strategy": {
+  "src": "img/units/poker-card-games__poker-math-strategy.webp",
+  "alt": "Casino chip",
+  "credit": "Podknox, User:AlanM1 · CC BY 2.0",
+  "file": "IsthmusCityChips.jpg"
+ },
+ "personal-finance/tax": {
+  "src": "img/units/personal-finance__tax.webp",
+  "alt": "Connaught Building",
+  "credit": "Jcart1534 · CC BY-SA 3.0",
+  "file": "Connaught_Building_Entrance.jpg"
+ },
+ "personal-finance/registered": {
+  "src": "img/units/personal-finance__registered.webp",
+  "alt": "Piggy bank",
+  "credit": "GeorgHH · Public domain",
+  "file": "Sparschwein_Haspa02.jpg"
+ },
+ "negotiation-body-language/deep-dive-persuasion-pre": {
+  "src": "img/units/negotiation-body-language__deep-dive-persuasion-pre.webp",
+  "alt": "Peace of Westphalia",
+  "credit": "Dietmar Rabich · CC BY-SA 4.0",
+  "file": "Münster,_Historisches_Rathaus_--_2014_--_6855.jpg"
+ },
+ "business-law/formation": {
+  "src": "img/units/business-law__formation.webp",
+  "alt": "Sealing wax",
+  "credit": "Cornelis Norbertus Gijsbrechts · Public domain",
+  "file": "Cornelis_Norbertus_Gysbrechts_-_Quodlibet.jpg"
+ },
+ "pre-course-organizational-behavi/tier-1-foundations": {
+  "src": "img/units/pre-course-organizational-behavi__tier-1-foundations.webp",
+  "alt": "Office",
+  "credit": "Rhododendrites · CC BY-SA 4.0",
+  "file": "West_side_of_Manhattan_from_Hudson_Commons_(95103p).jpg"
+ },
+ "pre-course-organizational-behavi/tier-2-core-mechanics": {
+  "src": "img/units/pre-course-organizational-behavi__tier-2-core-mechanics.webp",
+  "alt": "Hawthorne Works",
+  "credit": "Western Electric Company · Public domain",
+  "file": "Hawthorne_Works_aerial_view_ca_1920_pg_2.jpg"
+ },
+ "pre-course-organizational-behavi/core-ideas-ii": {
+  "src": "img/units/pre-course-organizational-behavi__core-ideas-ii.webp",
+  "alt": "Open plan",
+  "credit": "VeronicaTherese · CC BY-SA 3.0",
+  "file": "OpenPlanRedBalloon1.jpg"
+ },
+ "pre-course-organizational-behavi/tier-3-pre-exam-readines": {
+  "src": "img/units/pre-course-organizational-behavi__tier-3-pre-exam-readines.webp",
+  "alt": "Gantt chart",
+  "credit": "GanttChartAnatomy.png: Original uploader was Garrybooker at en.wikipedia\nLater v · Public domain",
+  "file": "GanttChartAnatomy.svg"
+ },
+ "pre-course-organizational-behavi/apply-it": {
+  "src": "img/units/pre-course-organizational-behavi__apply-it.webp",
+  "alt": "Cubicle",
+  "credit": "Asa Wilson · CC BY-SA 2.0",
+  "file": "CubeSpace.jpg"
+ },
+ "pre-course-marketing-operations/tier-1-foundations": {
+  "src": "img/units/pre-course-marketing-operations__tier-1-foundations.webp",
+  "alt": "Billboard",
+  "credit": "Magpieturtle · CC BY 4.0",
+  "file": "Pelican_hot_tubs_sale_billboard_reading_“Pelican_beat_the_tariffs!”.jpg"
+ },
+ "pre-course-marketing-operations/tier-3-pre-exam-readines": {
+  "src": "img/units/pre-course-marketing-operations__tier-3-pre-exam-readines.webp",
+  "alt": "Assembly line",
+  "credit": "DearEdward from New York, NY, USA · CC BY 2.0",
+  "file": "A321_final_assembly_(9351765668).jpg"
+ },
+ "pre-course-history-civics/tier-3-pre-exam-readines": {
+  "src": "img/units/pre-course-history-civics__tier-3-pre-exam-readines.webp",
+  "alt": "Archive",
+  "credit": "Archivo-FSP · CC BY-SA 3.0",
+  "file": "Fondos_archivo.jpg"
+ },
+ "pre-course-geography-maps/tier-3-pre-exam-readines": {
+  "src": "img/units/pre-course-geography-maps__tier-3-pre-exam-readines.webp",
+  "alt": "Strait of Hormuz",
+  "credit": "MODIS Land Rapid Response Team, NASA GSFC · Public domain",
+  "file": "Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg"
+ },
+ "maritime-shipping-chokepoints/containers-ports": {
+  "src": "img/units/maritime-shipping-chokepoints__containers-ports.webp",
+  "alt": "Intermodal container",
+  "credit": "KMJ at German Wikipedia · CC BY-SA 3.0",
+  "file": "Container_01_KMJ.jpg"
+ },
+ "power-grids-mega-projects/mega-projects": {
+  "src": "img/units/power-grids-mega-projects__mega-projects.webp",
+  "alt": "Three Gorges Dam",
+  "credit": "Source file: Le Grand Portage\nDerivative work: Rehman · CC BY 2.0",
+  "file": "ThreeGorgesDam-China2009.jpg"
+ },
+ "retail-grocery-margins/grocery-economics": {
+  "src": "img/units/retail-grocery-margins__grocery-economics.webp",
+  "alt": "Supermarket",
+  "credit": "NYC Guru · CC BY-SA 4.0",
+  "file": "Stop&Shop.jpg"
+ },
+ "retail-grocery-margins/store-design-pricing": {
+  "src": "img/units/retail-grocery-margins__store-design-pricing.webp",
+  "alt": "Price tag",
+  "credit": "GeoTrinity · CC BY-SA 3.0",
+  "file": "Pullietikett.jpg"
+ },
+ "retail-grocery-margins/stores-supply-margins": {
+  "src": "img/units/retail-grocery-margins__stores-supply-margins.webp",
+  "alt": "Pallet",
+  "credit": "Dbenbenn · CC BY-SA 3.0",
+  "file": "Wooden_pallet_with_glove.jpg"
+ },
+ "retail-grocery-margins/extra-depth-ii": {
+  "src": "img/units/retail-grocery-margins__extra-depth-ii.webp",
+  "alt": "Cash register",
+  "credit": "Biser Todorov · CC BY 4.0",
+  "file": "Old_National_Cash_Register.jpg"
+ },
+ "hospitality-real-estate/hotels-housing-property": {
+  "src": "img/units/hospitality-real-estate__hotels-housing-property.webp",
+  "alt": "Apartment",
+  "credit": "TheSanFranRacer · CC BY-SA 4.0",
+  "file": "2019.07.10_metro_California-housing_Blog-post_related.webp"
+ },
+ "hospitality-real-estate/extra-depth-iii": {
+  "src": "img/units/hospitality-real-estate__extra-depth-iii.webp",
+  "alt": "Château Laurier",
+  "credit": "Michel Rathwell · CC BY 2.0",
+  "file": "Fairmont_Chateau_Laurier_(36191173260)_(cropped).jpg"
+ },
+ "pharma-healthcare-systems/pharma-economics": {
+  "src": "img/units/pharma-healthcare-systems__pharma-economics.webp",
+  "alt": "Pharmacy (shop)",
+  "credit": "Daniel Stockman · CC BY-SA 2.0",
+  "file": "Pharmacie,_Paris_2010.jpg"
+ },
+ "pharma-healthcare-systems/health-systems": {
+  "src": "img/units/pharma-healthcare-systems__health-systems.webp",
+  "alt": "Ambulance",
+  "credit": "AleWi · CC BY-SA 4.0",
+  "file": "Stockholm,_ambulans,_2014,_21.jpg"
+ },
+ "sports-entertainment-business/sports-business": {
+  "src": "img/units/sports-entertainment-business__sports-business.webp",
+  "alt": "Rogers Centre",
+  "credit": "JFVoll · CC BY-SA 4.0",
+  "file": "Rogers_Centre_(500_Level)_-_Toronto,_ON.jpg"
+ },
+ "sports-entertainment-business/entertainment-business": {
+  "src": "img/units/sports-entertainment-business__entertainment-business.webp",
+  "alt": "Pinewood Studios",
+  "credit": "Unknown authorUnknown author · CC BY 3.0",
+  "file": "Pinewood_Studios_gateway.jpg"
+ },
+ "sports-entertainment-business/leagues-media-revenue": {
+  "src": "img/units/sports-entertainment-business__leagues-media-revenue.webp",
+  "alt": "Production truck",
+  "credit": "Intheweb at Dutch Wikipedia · Public domain",
+  "file": "Dv3_dutchview.JPG"
+ },
+ "sports-entertainment-business/deep-dive-leagues-stars": {
+  "src": "img/units/sports-entertainment-business__deep-dive-leagues-stars.webp",
+  "alt": "Ticket (admission)",
+  "credit": "Andreas -horn- Hornig · CC BY-SA 3.0",
+  "file": "Ticket_(unseparated)_Kurkino-Berchtesgaden.JPG"
+ },
+ "sports-entertainment-business/extra-depth": {
+  "src": "img/units/sports-entertainment-business__extra-depth.webp",
+  "alt": "Scotiabank Arena",
+  "credit": "Adam Bishop · CC BY-SA 4.0",
+  "file": "Scotiabank_Arena_summer_2022.jpg"
+ },
+ "trade-sanctions/trade-policy": {
+  "src": "img/units/trade-sanctions__trade-policy.webp",
+  "alt": "Border checkpoint",
+  "credit": "Jpatokal · CC BY-SA 3.0",
+  "file": "SultanIskandarCIQ.JPG"
+ },
+ "trade-sanctions/deep-dive-tariffs-deals": {
+  "src": "img/units/trade-sanctions__deep-dive-tariffs-deals.webp",
+  "alt": "Container ship",
+  "credit": "kees torn · CC BY-SA 2.0",
+  "file": "MAERSK_MC_KINNEY_MÖLLER_&_MARSEILLE_MAERSK_(48694054418).jpg"
+ },
+ "food-agricultural-supply-chains/extra-depth-iii": {
+  "src": "img/units/food-agricultural-supply-chains__extra-depth-iii.webp",
+  "alt": "Farmers' market",
+  "credit": "No machine-readable author provided. Sstevenson24 assumed (based on copyright cl · CC BY-SA 2.5",
+  "file": "Farmers_and_Artisans_Market_at_Farmington_-_Michigan.jpg"
+ }
+}

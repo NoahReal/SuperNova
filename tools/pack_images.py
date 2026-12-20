@@ -26,6 +26,8 @@ def starter():
     json.dump(where, open(os.path.join(ROOT, 'data', 'packs.json'), 'w'), indent=0)
 for name in sys.argv[1:] or ['covers']:
     if name == 'starter': starter()
+    elif name == 'units':  # unit tile photos (img/units), checked by eye
+        write('units', sorted(os.path.join(ROOT, 'img', 'units', f) for f in os.listdir(os.path.join(ROOT, 'img', 'units')) if f.endswith('.webp')))
     elif name == 'auto':   # only auto photos that passed the by-eye check
         ck = set(json.load(open(os.path.join(ROOT, 'tools', 'photos_checked.json'))))
         ph = json.load(open(os.path.join(ROOT, 'img', 'photos.json')))
