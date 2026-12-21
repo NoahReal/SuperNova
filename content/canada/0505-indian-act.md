@@ -2,7 +2,7 @@
 id: indian-act
 title: The Indian Act, residential schools and reconciliation
 unit: nation
-visuals: photo:Treaty | cmap:Indian Act 1876 ; Numbered Treaties ; Residential schools ; Truth and Reconciliation Commission ; Calls to Action | map:Canada
+visuals: photo:Numbered Treaties | cmap:Indian Act 1876 ; Numbered Treaties ; Residential schools ; Truth and Reconciliation Commission ; Calls to Action | map:Canada
 photo_from: canadian-history-government-geog/indigenous-peoples-1
 builds_on: postwar
 ---

@@ -4,7 +4,7 @@ title: Globalisation & the digital age
 when: 1991 | 1980s-today
 unit: modern
 builds_on: cold
-visuals: photo:Globalization | links
+visuals: photo:Map of the internet | links
 ---
 
 ## Why it matters

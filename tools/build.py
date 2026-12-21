@@ -135,7 +135,7 @@ for cdir in DIRS:
                     m = re.search(r'In this lesson: (.+?)\.\s*$', open(path, encoding='utf-8').read(), re.M)
                     if m: visuals.append({'kind': 'cmap', 'arg': ' ; '.join(t.strip() for t in re.split(r', | and ', m.group(1)) if t.strip())})
                 elif ph:
-                    visuals.append({'kind': 'photo', **ph, **({'alt': arg.strip()} if arg.strip() else {})})   # the lesson's own caption
+                    visuals.append({'kind': 'photo', **{k: v for k, v in ph.items() if k != 'keep_alt'}, **({'alt': arg.strip()} if arg.strip() and not ph.get('keep_alt') else {})})   # the lesson's own caption
                     if not course.get('merged'): USED.update({ph['link'], hsh})
                 else: warnings.append(f'{name}: no free photo found for "{arg}"')
             else:

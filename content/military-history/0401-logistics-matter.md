@@ -2,7 +2,7 @@
 id: logistics-matter
 title: Why logistics wins wars
 unit: logistics
-visuals: photo:Logistics | cmap:Logistics ; Supply lines ; Culminating point ; Ammunition and fuel ; Teeth to tail
+visuals: photo:Minard's map of Napoleon's march on Moscow | cmap:Logistics ; Supply lines ; Culminating point ; Ammunition and fuel ; Teeth to tail
 photo_from: military-logistics-basing/deep-dive-supply-bases-r-2
 builds_on: ww2
 ---

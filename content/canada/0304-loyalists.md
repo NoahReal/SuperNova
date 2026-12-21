@@ -2,7 +2,7 @@
 id: loyalists
 title: The Quebec Act and the Loyalists
 unit: colony
-visuals: photo:Loyalism | cmap:Quebec Act 1774 ; American Revolution ; Loyalists ; New Brunswick ; Constitutional Act 1791 | map:Canada
+visuals: photo:The Coming of the Loyalists | cmap:Quebec Act 1774 ; American Revolution ; Loyalists ; New Brunswick ; Constitutional Act 1791 | map:Canada
 photo_from: canadian-history-government-geog/extra-depth-ii-1
 builds_on: conquest
 ---

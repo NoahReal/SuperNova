@@ -2,7 +2,7 @@
 id: ww1-trenches
 title: The First World War: trenches and attrition
 unit: industrial
-visuals: photo:Verdun | cmap:Trench warfare ; Machine guns and artillery ; Verdun and the Somme ; Attrition ; Breaking the deadlock | map:France ; Belgium
+visuals: photo:Trench construction, 1914 | cmap:Trench warfare ; Machine guns and artillery ; Verdun and the Somme ; Attrition ; Breaking the deadlock | map:France ; Belgium
 photo_from: military-history-strategy/extra-depth-ii-4
 builds_on: napoleon
 ---

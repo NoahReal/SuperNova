@@ -328,12 +328,12 @@
   "h": 508
  },
  "history/global": {
-  "src": "img/history/global.webp",
-  "alt": "Globalization",
-  "credit": "User:Dbachmann · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Early_migrations_mercator.svg",
-  "w": 330,
-  "h": 161
+  "src": "img/fix/history-global.webp",
+  "alt": "Map of the internet",
+  "credit": "The Opte Project · CC BY 2.5",
+  "link": "https://commons.wikimedia.org/wiki/File:Internet_map_1024.jpg",
+  "w": 960,
+  "h": 960
  },
  "history/agri": {
   "src": "img/history/agri.webp",
@@ -3832,12 +3832,12 @@
   "h": 497
  },
  "canadian-history-government-geog/indigenous-peoples-1": {
-  "src": "img/canadian-history-government-geog/indigenous-peoples-1.webp",
-  "alt": "Treaty",
-  "credit": "Iocanus (talk) · CC BY 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Treaty_of_Kadesh.jpg",
-  "w": 381,
-  "h": 640
+  "src": "img/fix/canada-indian-act.webp",
+  "alt": "Numbered Treaties",
+  "credit": "Yug, from Canada location map · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Numbered-Treaties-Map.svg",
+  "w": 960,
+  "h": 659
  },
  "canadian-history-government-geog/land-provinces-modern-ca-2": {
   "src": "img/canadian-history-government-geog/land-provinces-modern-ca-2.webp",
@@ -3848,12 +3848,12 @@
   "h": 201
  },
  "canadian-history-government-geog/extra-depth-ii-1": {
-  "src": "img/canadian-history-government-geog/extra-depth-ii-1.webp",
-  "alt": "Loyalism",
-  "credit": "George Bosanko · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:British_Loyalism.svg",
+  "src": "img/fix/canada-loyalists.webp",
+  "alt": "The Coming of the Loyalists",
+  "credit": "Henry Sandham · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Henry_Sandham_-_The_Coming_of_the_Loyalists.jpg",
   "w": 500,
-  "h": 504
+  "h": 662
  },
  "canadian-history-government-geog/extra-depth-ii-2": {
   "src": "img/canadian-history-government-geog/extra-depth-ii-2.webp",
@@ -6216,12 +6216,13 @@
   "h": 640
  },
  "great-inventions-discoveries-bio/extra-depth-2": {
-  "src": "img/great-inventions-discoveries-bio/extra-depth-2.webp",
-  "alt": "Flight",
-  "credit": "Frank Schulenburg · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Juvenile_pelecanus_occidentalis_in_flight.jpg",
-  "w": 330,
-  "h": 206
+  "src": "img/fix/econtech-penicillin.webp",
+  "alt": "Penicillium mould",
+  "credit": "Crulina 98 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Penicillium_notatum.jpg",
+  "w": 960,
+  "h": 922,
+  "keep_alt": true
  },
  "great-inventions-discoveries-bio/extra-depth-3": {
   "src": "img/great-inventions-discoveries-bio/extra-depth-3.webp",
@@ -7008,12 +7009,13 @@
   "h": 389
  },
  "history-of-economic-technologica/turning-points-1": {
-  "src": "img/history-of-economic-technologica/turning-points-1.webp",
-  "alt": "Steam",
-  "credit": "Brocken Inaglory · CC BY-SA 3.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Steam_phase_eruption_of_Castle_Geyser.jpg",
-  "w": 330,
-  "h": 216
+  "src": "img/fix/econtech-steam.webp",
+  "alt": "Watt steam engine",
+  "credit": "Nicolás Pérez · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg",
+  "w": 960,
+  "h": 712,
+  "keep_alt": true
  },
  "history-of-economic-technologica/money-institutions-1": {
   "src": "img/history-of-economic-technologica/money-institutions-1.webp",
@@ -8352,12 +8354,12 @@
   "h": 430
  },
  "military-history-strategy/extra-depth-ii-4": {
-  "src": "img/military-history-strategy/extra-depth-ii-4.webp",
-  "alt": "Verdun",
-  "credit": "Aimelaime · CC BY-SA 4.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Porte_Verdun.JPG",
-  "w": 500,
-  "h": 210
+  "src": "img/fix/military-trenches.webp",
+  "alt": "Trench construction, 1914",
+  "credit": "E. J. Solano · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Trench_construction_diagram_1914.png",
+  "w": 960,
+  "h": 790
  },
  "military-history-strategy/extra-depth-ii-5": {
   "src": "img/military-history-strategy/extra-depth-ii-5.webp",
@@ -8408,12 +8410,12 @@
   "h": 375
  },
  "military-logistics-basing/deep-dive-supply-bases-r-2": {
-  "src": "img/military-logistics-basing/deep-dive-supply-bases-r-2.webp",
-  "alt": "Logistics",
-  "credit": "Tomwsulcer · CC0",
-  "link": "https://commons.wikimedia.org/wiki/File:Warehouse_in_New_Jersey_where_trucks_deliver_granite_slabs.jpg",
-  "w": 330,
-  "h": 247
+  "src": "img/fix/military-logistics.webp",
+  "alt": "Minard's map of Napoleon's march on Moscow",
+  "credit": "Charles Minard · Public domain",
+  "link": "https://commons.wikimedia.org/wiki/File:Minard.png",
+  "w": 960,
+  "h": 458
  },
  "military-logistics-basing/deep-dive-supply-bases-r-3": {
   "src": "img/military-logistics-basing/deep-dive-supply-bases-r-3.webp",
@@ -12859,12 +12861,12 @@
   "auto": true
  },
  "us-history-civics/civil-war-reconstruction-1": {
-  "src": "img/auto/us-history-civics/civil-war-reconstruction-1.webp",
-  "alt": "Jim Crow laws",
-  "credit": "David Wilson · CC BY 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:White_and_colored_water_fountain_then_and_now_-_crop.jpg",
-  "w": 330,
-  "h": 322,
+  "src": "img/fix/ushistory-missouri.webp",
+  "alt": "Missouri Compromise line",
+  "credit": "Júlio Reis and Escondites · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Missouri_Compromise_Line.svg",
+  "w": 500,
+  "h": 310,
   "auto": true
  },
  "us-history-civics/extra-depth-ii-5": {
