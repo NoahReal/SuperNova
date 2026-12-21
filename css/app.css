@@ -869,3 +869,24 @@ body.signpage .stall .btn.ghost{color:#fff;border-color:#5c74a8}
 body.signpage .adminx .whocard{background:#1a2440;border-color:#2c3a5c;color:#e8ecf4}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:700px){.stsky{display:none}.sthead{padding-top:14px}}
+
+/* Courses holds My courses, Library and Path: a tab row on top */
+.subtabs{display:flex;gap:4px;margin:0 0 18px;border-bottom:1px solid var(--line);font-family:var(--sans)}
+.subtabs a{padding:10px 14px;color:var(--mute);text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px;font-size:15px}
+.subtabs a.on{color:var(--ink);border-bottom-color:var(--ink);font-weight:600}
+.subtabs a:focus-visible{outline:2px solid var(--accent,#2f5d7c);outline-offset:2px}
+.au-more{display:none}
+/* phones: the lesson's first words sit above the fold */
+@media (max-width:700px){
+  header.top .gear{display:none!important}
+  .subtabs{margin:4px -4px 14px}.subtabs a{flex:1;text-align:center;padding:10px 4px}
+  .lesson .lcrumb{margin-bottom:2px}.lesson h1{font-size:26px;line-height:1.15;margin:6px 0 10px}
+  .audiobar{display:flex;margin:0 0 18px;padding:6px 10px 6px 6px;border-radius:14px}
+  .audiobar .au-field,.audiobar .au-sep{display:none!important}
+  .audiobar.open .au-field{display:flex!important;width:100%;margin-top:6px}
+  .audiobar .au-more{display:inline-block;margin-left:auto;background:none;border:0;color:var(--mute);font:inherit;font-size:13px;text-decoration:underline;padding:8px 4px;min-height:40px}
+  .tchips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:.1rem -1rem .8rem;padding:0 1rem}.tchips::-webkit-scrollbar{display:none}.tchips li{flex:none}
+  .guide{margin-bottom:.8rem;padding-top:.3rem}.guide .gsvg svg{max-height:17vh}.guide .gsvg .sc-body{max-height:24vh}
+  .guide figcaption{font-size:.9rem;margin:.2rem 0 .1rem}.gdots button{width:20px;height:20px}
+}
+.srcs{margin:28px 0 8px;font-family:var(--sans);font-size:14px;color:var(--mute)}.srcs h3{font-size:14px;margin:0 0 6px;color:var(--mute)}.srcs ul{margin:0;padding-left:18px}.srcs a{color:var(--mute)}

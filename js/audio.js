@@ -96,6 +96,7 @@ export function audioBar() {
     <label class="au-field" hidden><span>Speed</span><select aria-label="Speed" onchange="SN.listenRate(this.value)">${[0.8, 0.9, 1, 1.15, 1.3, 1.5].map(r => `<option value="${r}" ${Number(S.settings.rate || 1) === r ? 'selected' : ''}>${r}×</option>`).join('')}</select></label>
     <span class="au-sep" hidden></span>
     <label class="au-field" hidden><span>Voice</span><select id="au-voice" aria-label="Voice" onchange="SN.listenVoice(this.value)"></select></label>
+    <button class="au-more" onclick="const b=this.parentNode,o=b.classList.toggle('open');this.setAttribute('aria-expanded',String(o))" aria-expanded="false">Voice and speed</button>
     <p class="au-note" id="au-note"></p></div>`;
 }
 function fillVoices() {

@@ -141,6 +141,11 @@ for cdir in DIRS:
             else:
                 visuals.append({'kind': kind, 'arg': arg})
         if f'{cid}/{lid}' in REJECT: visuals[:] = [v for v in visuals if v['kind'] != 'photo']
+        if f'{cid}/{lid}' in REJECT and not any(v['kind'] not in ('links',) for v in visuals):
+            m = re.search(r'In this lesson: (.+?)\.\s*$', open(path, encoding='utf-8').read(), re.M)
+            names = re.split(r', | and | & ', m.group(1) if m else re.sub(r'\([^)]*\)', '', meta.get('title') or ''))
+            names = [t.strip(' :') for t in names if t.strip(' :')]
+            if len(names) >= 2: visuals.insert(0, {'kind': 'cmap', 'arg': ' ; '.join(names)})
         # sports and people courses: a country map says nothing about a team or a player, so no maps there
         if cid in PEOPLE_COURSES: visuals[:] = [v for v in visuals if v['kind'] != 'map']
         # drop map countries that the text only names as part of a person's name ("Michael Jordan")
@@ -160,7 +165,7 @@ for cdir in DIRS:
         # a lesson with only a concept map gets its checked auto photo (tools/fill_photos.py), if one is free
         if not course.get('merged') and not any(v['kind'] in ('photo', 'map', 'flags', 'econ', 'timeline', 'tree', 'numline', 'fracbar', 'array', 'shape') for v in visuals):
             ak = f'{cid}/{lid}'; ph = photos.get(ak) if ak in CHECKED else None
-            if ph and ph.get('auto') and os.path.exists(os.path.join(ROOT, ph['src'])):
+            if ph and ph.get('auto') and ak not in REJECT and os.path.exists(os.path.join(ROOT, ph['src'])):
                 hsh = hashlib.md5(open(os.path.join(ROOT, ph['src']), 'rb').read()).hexdigest()
                 if ph['link'] not in USED and hsh not in USED and urllib.parse.unquote(ph['link'].rsplit('File:', 1)[-1]) not in BLOCK_FILES:
                     visuals.insert(0, {'kind': 'photo', **{k: v for k, v in ph.items() if k != 'auto'}}); USED.update({ph['link'], hsh})
@@ -209,7 +214,8 @@ for cdir in DIRS:
         if not when and course.get('timeline', True): errors.append(f'{name}: missing when (year | label) for the timeline')
         lessons.append({'id': lid, 'when': {'y': int(wy.strip() or 0), 'label': wl.strip()}, 'title': meta.get('title'), 'unit': meta.get('unit'), 'pre': pre, 'sections': sections, 'questions': out_q,
                         'visuals': visuals, 'reference': meta.get('reference', ''), 'drills': [x.strip() for x in meta.get('drills', '').split(',') if x.strip()],
-                        'bridge': meta.get('bridge', ''), 'level': meta.get('level', '').strip().lower()})
+                        'bridge': meta.get('bridge', ''), 'level': meta.get('level', '').strip().lower(),
+                        **({'sources': [dict(zip(('t', 'u'), [y.strip() for y in x.split('=>', 1)])) for x in meta['sources'].split(' ;; ') if '=>' in x]} if meta.get('sources') else {})})
         seen.add(lid)
     ids = [l['id'] for l in lessons]
     order = []

@@ -137,7 +137,7 @@ def pattern(unit, lid, title, full, why, idea, qname, explain):
     odd = random.choice(rest)
     if len(cs) >= 3: qs.append({'q': f"Which of these does NOT belong in this lesson's group: {lst(sorted([cs[1]['n'], cs[2]['n'], odd['n']]))}?", 'a': odd['n'], 'ch': [cs[1]['n'], cs[2]['n']], 'why': f"{odd['n']} is not one of them; {cs[1]['n']} and {cs[2]['n']} are."})
     write(unit, lid, title, [flagvis(cs), mapvis(cs), 'links'], [('Why it matters', [why]), ('The basic idea', [idea]), ('How it works', [where(c) for c in cs[:6]]), ('Going deeper', deeper),
-          ('In context', ['Patterns like this one link countries across regions. Look at the map: where do the highlighted countries cluster, and why?'])], qs, explain)
+          ('In context', ['Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.'])], qs, explain)
 
 big = sorted(C, key=lambda c: -c['area'])
 pattern('patterns', 'largest', 'The largest countries', big[:8], 'Eight countries cover about half of the world\'s land. Knowing them gives you the outline of the world map.',
@@ -182,3 +182,6 @@ json.dump({'id': 'world-geography', 'title': 'World Geography', 'promise': f"All
                ('languages', 'Languages and currencies', 'How do shared languages and currencies connect countries?', 'moderate')]]},
           open(os.path.join(OUT, 'course.json'), 'w'), indent=1, ensure_ascii=False)
 print(len(glob.glob(os.path.join(OUT, '*.md'))), 'lessons')
+
+# hand-written explanations on top of the generated lessons
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import geo_intros; geo_intros.apply(OUT)

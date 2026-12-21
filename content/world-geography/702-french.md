@@ -47,7 +47,7 @@ France: capital Paris, 551,695 km², in Western Europe.
 
 ## In context
 
-Patterns like this one link countries across regions. Look at the map: where do the highlighted countries cluster, and why?
+Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
 
 ## Questions
 

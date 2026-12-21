@@ -430,6 +430,8 @@ def rewrites():
         old = open(hits[0], encoding='utf-8').read(); oh, ob = old.split('\n---\n', 1)
         t = re.search(r'^title: *(.+)$', nh, re.M)
         if t: oh = re.sub(r'^title: *.+$', 'title: ' + t.group(1).replace('\\', ''), oh, flags=re.M)
+        src = re.search(r'^sources: *(.+)$', nh, re.M)
+        if src: oh = oh.rstrip('\n') + '\nsources: ' + src.group(1)
         open(hits[0], 'w', encoding='utf-8').write(oh + '\n---\n' + nb)
 
 def combine():
