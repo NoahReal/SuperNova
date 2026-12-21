@@ -168,21 +168,47 @@ SN.find = v => {
 };
 // the size of the site, counted once from the data: courses a visitor can open (merged ones are folded into others)
 function siteCount() { const v = INDEX.filter(c => !c.merged); return { courses: v.length, lessons: v.reduce((t, c) => t + c.lessons.length, 0) }; }
-function welcome() {
-  PICK = new Set(S.enrolled);
-  const deep = INDEX.filter(c => !c.imported), lessons = siteCount().lessons;
-  page('', `<section class="landing"><div class="ltext"><p class="eyebrow">Supernova</p><h1>Understand the world, one idea a day.</h1>
-    <p class="lead">${siteCount().courses} courses and ${lessons.toLocaleString()} lessons, from empires and religions to physics and finance. Learn a lesson, explain it in your own words, and let spaced review keep it for good.</p>
-    <p><a class="btn big" href="#pickhere" onclick="document.getElementById('pickhere').scrollIntoView({behavior:'smooth'});return false">Choose your courses</a></p></div>
-    <div class="lart">${nova(260)}</div></section>
-  <section class="how">${[['1', 'Learn', 'A short lesson with a picture, map or diagram. About ten minutes.'], ['2', 'Explain', 'Say it back in your own words, then answer a few questions. Miss one and you re-read and try again.'], ['3', 'Keep it', 'Reviews come back at the moment you are about to forget, so ideas stay for years.']].map(([n, t, d]) => `<div class="step"><span class="num">${n}</span><h3>${t}</h3><p class="muted">${d}</p></div>`).join('')}</section>
-  <h2 class="sub">Start with a deep course</h2>
-  <div class="feature">${deep.map(c => `<a class="fcard" href="#/c/${c.id}" style="--accent:${acc(c.accent)}">${cover(c)}<span><b>${esc(c.title)}</b><span class="muted">${c.lessons.length} lessons</span></span></a>`).join('')}</div>
-  <h2 class="sub" id="pickhere">Pick up to three</h2>
-  ${library(INDEX, 'pick')}
-  <div class="startbar"><span class="muted" id="pickn">${pickLine()}</span><button class="btn big" id="pickgo" onclick="SN.enroll()" ${PICK.size ? '' : 'aria-disabled="true"'}>${pickBtn()}</button></div>`);
-  SN.find('');
+function welcome() { startView(false); }
+// ---------- the first visit: one screen, "What do you want to learn?". Tapping a course starts its first lesson. ----------
+const POPULAR = ['history', 'world-geography', 'hockey', 'basketball', 'religions', 'economics', 'psychology', 'canada'];
+function startView(signin) {
+  const m = mode(), pop = POPULAR.map(course).filter(c => c && !c.merged), n = siteCount();
+  page('', `<section class="start">
+  <div class="sthead">${signin ? `<div class="stsky">${skySVG(['history', 'world-geography', 'economics'].filter(course), { seed: 'signin', label: false, H: 170, lit: (c, l) => seeded(c.id + l.id)() < 0.45 })}</div>` : ''}
+    <p class="stname"><svg class="mark simark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</p>
+    <h1>What do you want to learn?</h1>
+    <p class="lead">Tap a course and your first lesson starts now. ${n.courses} courses, ${n.lessons.toLocaleString()} short lessons, no account needed.</p>
+    <label class="stsearch"><span class="sr">Search courses</span><input type="search" placeholder="Search: Rome, hockey, inflation…" oninput="SN.sfind(this.value)" autocomplete="off"></label></div>
+  <div class="stgrid" id="stpop">${pop.map(c => `<button class="stcard" style="--accent:${acc(c.accent)}" onclick="SN.go('${c.id}')">${cover(c)}<span class="stbody"><b>${esc(c.title)}</b><span class="muted">${c.lessons.length} lessons</span></span></button>`).join('')}</div>
+  <div class="stgrid" id="stres" hidden></div><p class="muted" id="stnone" hidden>Nothing matches. Try another word, or browse all courses.</p>
+  <p class="stall"><button class="btn ghost big" onclick="SN.browse()">Browse all ${n.courses} courses</button></p>
+  ${signin ? `<details class="adminx"><summary>Admin</summary><form class="whocard admin" onsubmit="SN.asAdmin(event)"><h2>Admin sign-in</h2><p class="muted">For the registered admin only. Unlocks every lesson, level and Premium course, and the admin dashboard.</p>
+      <label for="aem">Admin email</label><input id="aem" type="email" autocomplete="username" required>
+      <label for="apc">Passcode</label><input id="apc" type="password" autocomplete="current-password" required><button class="btn ghost" type="submit">Sign in as admin</button><p id="aerr" class="err" role="alert"></p></form></details>` : ''}
+  ${m.who && signin ? `<p class="muted sinote">You are signed in as ${m.who === 'admin' ? 'admin' : m.who === 'preview' ? 'admin (previewing)' : 'a guest'}. <a href="#/">Back to Supernova</a></p>` : ''}</section>`, signin ? 'signwrap' : '');
 }
+// search the courses by title and group, and lessons by title
+SN.sfind = q => {
+  q = q.trim().toLowerCase(); const pop = document.getElementById('stpop'), res = document.getElementById('stres'), none = document.getElementById('stnone');
+  if (q.length < 2) { pop.hidden = false; res.hidden = true; none.hidden = true; return; }
+  const vis = INDEX.filter(c => !c.merged);
+  const cs = vis.filter(c => (c.title + ' ' + (c.group || '')).toLowerCase().includes(q));
+  const ls = vis.flatMap(c => c.lessons.filter(l => l.title.toLowerCase().includes(q)).map(l => ({ c, l }))).filter(x => !cs.includes(x.c)).slice(0, 8);
+  res.innerHTML = cs.slice(0, 8).map(c => `<button class="stcard" style="--accent:${acc(c.accent)}" onclick="SN.go('${c.id}')">${cover(c)}<span class="stbody"><b>${esc(c.title)}</b><span class="muted">${c.lessons.length} lessons</span></span></button>`).join('')
+    + ls.map(({ c, l }) => `<button class="stcard stlesson" onclick="SN.go('${c.id}','${l.id}')"><span class="stbody"><b>${esc(l.title)}</b><span class="muted">A lesson in ${esc(c.title)}</span></span></button>`).join('');
+  pop.hidden = true; res.hidden = !(cs.length || ls.length); none.hidden = !!(cs.length || ls.length);
+};
+// start a course (or one lesson of it) straight away: guest by default, goal left at its default (30 minutes, changeable in Settings)
+SN.go = async (cid, lid) => {
+  const first = !mode().who; if (first) setMode({ who: 'guest' });
+  if (!S.enrolled.includes(cid)) { if (S.enrolled.length >= 3 && !isAdmin()) { S.paused = [...new Set([...(S.paused || []), S.enrolled[0]])]; S.enrolled.shift(); } S.enrolled.push(cid); }
+  S.active = cid; S.setup = true; save();
+  let target = lid;
+  if (!target) { try { const full = await getCourse(cid), nx = courseStats(full).next; target = nx ? nx.id : full.lessons[0].id; } catch (e) {} }
+  location.hash = target ? `#/c/${cid}/${target}` : `#/c/${cid}`;
+  if (first) location.reload();
+};
+SN.browse = () => { const first = !mode().who; if (first) setMode({ who: 'guest' }); location.hash = '#/library'; if (first) location.reload(); };
 SN.pick = (id, el) => { if (PICK.has(id)) PICK.delete(id); else { if (PICK.size >= 3) return say('Three courses at most to start, so each one gets real attention. Untick one to swap it.'); PICK.add(id); } document.querySelectorAll(`.lcard[data-id="${id}"]`).forEach(e => { e.classList.toggle('sel', PICK.has(id)); e.setAttribute('aria-pressed', PICK.has(id)); }); const n = document.getElementById('pickn'); if (n) n.textContent = pickLine(); const b = document.getElementById('pickgo'); if (b) { b.textContent = pickBtn(); b.toggleAttribute('aria-disabled', !PICK.size); } };
 // what the start bar says: how many are picked and the limit, then what the button will do
 const pickLine = () => PICK.size ? `${PICK.size} of 3 picked` : 'Tap a course to pick it (up to 3)';
@@ -249,7 +275,7 @@ async function planDay() {
   return { fulls, gp, due, plan, catchUp };
 }
 function startMixed(list, label, onEnd) {
-  RV = { list, i: 0, right: 0, label, onEnd, cur: list.length ? fresh(list[0].q) : null, c: list[0] ? list[0].c : null };
+  RV = { list, i: 0, right: 0, label, onEnd, cur: list.length ? freshFor(list[0].q, list[0].lesson, list[0].c) : null, c: list[0] ? list[0].c : null };
   page('today', `<div class="review" id="rv"></div>`, 'narrow'); renderReview();
 }
 async function dayFlow() {
@@ -792,7 +818,7 @@ if (typeof document !== 'undefined') document.addEventListener('sn:reading', e =
 // ---------- Lesson quiz ----------
 // A real assessment: the lesson's questions in a mixed order, one or two from earlier lessons, an explain-it-back
 // question graded against key points, a confidence rating, then a score with a breakdown and targeted review.
-const PASS = 0.8;
+const PASS = 0.7;   // pass mark for a lesson quiz
 // which part of the lesson a question tests: the section sharing the most words with its answer and explanation
 function secOf(lesson, q) {
   if ((q.from || {}).section) return q.from.section;
@@ -804,7 +830,7 @@ function secOf(lesson, q) {
 }
 function quizItems() {
   const qs = L.l.questions, own = qs.map((q, i) => ({ q, i, lesson: L.l, key: `${L.cid}/${L.lid}/${i}`, section: secOf(L.l, q) }));
-  const ex = own.filter(x => x.q.type === 'explain'), rest = shuffle(own.filter(x => x.q.type !== 'explain'));
+  const ex = isBasic(L.l) ? [] : own.filter(x => x.q.type === 'explain'), rest = shuffle(own.filter(x => x.q.type !== 'explain'));   // Basic: no essay
   // retrieval from earlier lessons in the course: keeps older material alive
   const earlier = L.c.lessons.filter(x => x.id !== L.lid && passed(L.cid, x.id));
   const extra = shuffle(earlier.flatMap(x => x.questions.map((q, i) => ({ q, i, lesson: x, key: `${L.cid}/${x.id}/${i}`, extra: true, section: 'From ' + x.title })).filter(y => !['explain', 'gen'].includes(y.q.type)))).slice(0, earlier.length >= 3 ? 2 : earlier.length ? 1 : 0);
@@ -815,7 +841,7 @@ function quizBrief() {
   const mins = Math.max(2, Math.round(own.length * 0.6 + 1.5));
   return `<div class="quizbrief"><p class="eyebrow">Lesson quiz</p><h2>Show what you know</h2>
   <dl class="qfacts"><div><dt>${own.length}</dt><dd>questions</dd></div><div><dt>${mins} min</dt><dd>about</dd></div><div><dt>${Math.round(PASS * 100)}%</dt><dd>to pass</dd></div></dl>
-  <p class="muted">Everything is answered from memory: the lesson is hidden while you are quizzed, and there are no multiple-choice hints. ${items.some(x => x.extra) ? 'Questions from earlier lessons are mixed in and count toward your score. ' : ''}You finish by explaining the idea in your own words, marked against its key points; you need most of them to pass. Rate how sure you are as you go: confident mistakes are the ones worth fixing first.</p>
+  <p class="muted">${isBasic(L.l) ? 'Tap the answer you think is right; no typing needed. ' : 'Type each answer from memory. Close spellings and other wordings count, and if a right answer is marked wrong, tap "I was right". You finish by explaining the idea in your own words. '}The lesson is hidden while you answer. ${items.some(x => x.extra) ? 'A question from an earlier lesson is mixed in. ' : ''}Miss too many and you can retake just the ones you missed.</p>
   <button class="btn big" onclick="SN.begin()">Start the quiz</button></div>`;
 }
 function renderCheck() {
@@ -858,7 +884,12 @@ function renderResult(el) {
     }
     const nx = courseStats(L.c).next, cx = L.ctx;
     actions = `${cx.inDay && cx.first ? `<a class="btn big" href="#/day">Continue today’s session</a>` : cx.inSess && cx.first ? `<a class="btn" href="#/">Finish today’s session</a>` : nx ? `<a class="btn" href="#/c/${L.cid}/${nx.id}">Next lesson: ${esc(nx.title)}</a>` : ''}${missed.length ? `<button class="btn ghost" onclick="SN.retry()">Practise the ${missed.length} I missed</button>` : ''}<a class="btn ghost" href="#/c/${L.cid}">Back to the course</a>`;
-  } else actions = `<button class="btn" onclick="SN.retry()">Retake the ${missed.length} I missed</button><button class="btn ghost" onclick="SN.begin()">Start over</button>`;
+  } else {
+    const key = lessonKey(L.cid, L.lid);
+    if (!L.failCounted) { L.failCounted = true; S.lessons[key] = { ...(S.lessons[key] || {}), fails: ((S.lessons[key] || {}).fails || 0) + 1 }; save(); }
+    const fails = (S.lessons[key] || {}).fails || 0;
+    actions = `<button class="btn" onclick="SN.retry()">Retake the ${missed.length} I missed</button><button class="btn ghost" onclick="SN.begin()">Start over</button>${fails >= 2 ? `<button class="btn ghost" onclick="SN.moveOn()">Move on to the next lesson</button><p class="muted small">You have tried twice. You can move on; what you missed comes back in your reviews soon.</p>` : ''}`;
+  }
   const band = firstAll ? 'Mastered' : passedNow ? 'Passed' : 'Not yet';
   el.innerHTML = `<div class="result ${passedNow ? 'ok' : 'bad'}">
     <div class="scorehead"><div class="ring" style="--p:${Math.round(pct * 100)}"><span>${Math.round(pct * 100)}%</span></div>
@@ -869,9 +900,17 @@ function renderResult(el) {
       const ans = x.q.type === 'order' ? x.q.items.join(' → ') : x.q.a; return `<li><p>${esc(x.q.q)}</p><p class="muted">${L.typed[k] ? `You said: ${esc(L.typed[k])} · ` : ''}Answer: <b>${esc(ans)}</b>${(L.best[k] || 0) > 0 ? ` · half credit` : ''}</p>${i >= 0 ? `<button class="linkbtn" onclick="document.getElementById('sec-${i}').scrollIntoView({behavior:'smooth'})">Re-read ${esc(x.section)}</button>` : ''}</li>`; }).join('')}</ol>` : `<p>Every answer right first time. These questions will still come back in your reviews over the next weeks: that's what makes them stick.</p>`}
     <div class="actions">${actions}</div></div>`;
 }
-SN.begin = () => { L.items = quizItems(); L.order = L.items.map((_, k) => k); L.pos = 0; L.best = {}; L.first = {}; L.conf = {}; L.typed = {}; L.retry = false; L.saved = false; L.t0 = Date.now(); L.step = 'q'; L.cur = fresh(L.items[0].q); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth' }); };
-SN.retry = () => { L.order = L.items.map((_, k) => k).filter(k => (L.best[k] || 0) < 1); if (!L.order.length) return; L.pos = 0; L.retry = true; L.step = 'q'; L.cur = fresh(L.items[L.order[0]].q); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth' }); };
-function lNext() { L.pos++; if (L.pos >= L.order.length) L.step = 'result'; else L.cur = fresh(L.items[L.order[L.pos]].q); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+SN.begin = () => { L.items = quizItems(); L.order = L.items.map((_, k) => k); L.pos = 0; L.best = {}; L.first = {}; L.conf = {}; L.typed = {}; L.retry = false; L.saved = false; L.failCounted = false; L.t0 = Date.now(); L.step = 'q'; L.cur = freshFor(L.items[0].q, L.items[0].lesson, L.c); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth' }); };
+// after two tries, the learner may move on: the lesson counts as done, and every question they missed is due again tomorrow
+SN.moveOn = () => {
+  const key = lessonKey(L.cid, L.lid);
+  S.lessons[key] = { ...(S.lessons[key] || {}), passed: Date.now(), movedOn: true, best: Math.max(Math.round(quizScore().pct * 100), (S.lessons[key] || {}).best || 0) };
+  L.items.forEach((x, k) => { if (!x.extra) S.q[x.key] = schedule(null, (L.best[k] || 0) >= 1 ? 3 : 1); });
+  logToday('lessons'); save();
+  const nx = courseStats(L.c).next; location.hash = nx ? `#/c/${L.cid}/${nx.id}` : `#/c/${L.cid}`;
+};
+SN.retry = () => { L.order = L.items.map((_, k) => k).filter(k => (L.best[k] || 0) < 1); if (!L.order.length) return; L.pos = 0; L.retry = true; L.failCounted = false; L.step = 'q'; L.cur = freshFor(L.items[L.order[0]].q, L.items[L.order[0]].lesson, L.c); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth' }); };
+function lNext() { L.pos++; if (L.pos >= L.order.length) L.step = 'result'; else L.cur = freshFor(L.items[L.order[L.pos]].q, L.items[L.order[L.pos]].lesson, L.c); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
 function lDone(ok) {
   const k = L.order[L.pos], it = L.items[k], st = L.cur;
   const credit = st.credit != null ? st.credit : ok ? (st.hinted ? 0.5 : 1) : 0;    // choices shown = half credit; explain = key points ticked
@@ -903,6 +942,27 @@ function qVisual(q) {
   }
   return out;
 }
+// ---------- Basic lessons are multiple choice: tap an answer, no typing ----------
+const isBasic = l => !l || (l.level || 'basic') === 'basic';
+const POOL = {};
+// wrong options for a question: the ones written for it, topped up with answers to other questions in the course that look alike
+function optionsFor(q, course) {
+  if (!['short', 'recall'].includes(q.type) || !q.a) return null;
+  const own = [...new Set((q.choices || []).filter(c => c && c !== q.a))];
+  if (own.length < 3 && course) {
+    // answers from nearby lessons in the same unit first, so the wrong options are on topic
+    const pool = POOL[course.id] || (POOL[course.id] = course.lessons.flatMap((l, li) => l.questions.filter(x => ['short', 'recall'].includes(x.type) && x.a).map(x => ({ a: x.a, unit: l.unit, li, q: x }))));
+    const home = pool.find(x => x.q === q) || {}, a = String(q.a), num = /\d/.test(a), wc = a.split(/\s+/).length, cap = /^[A-Z]/.test(a), low = a.toLowerCase();
+    const score = x => { const b = x.a; return (/\d/.test(b) === num ? 0 : 3) + Math.abs(b.split(/\s+/).length - wc) * 0.7 + (/^[A-Z]/.test(b) === cap ? 0 : 1) + Math.abs(b.length - a.length) / 15
+      + (x.unit === home.unit ? 0 : 2.5) + Math.min(3, Math.abs((x.li ?? 0) - (home.li ?? 0)) / 4); };
+    const seen = new Set(own.map(o => o.toLowerCase()));
+    const cands = pool.filter(x => x.li !== home.li && x.a !== q.a && !seen.has(x.a.toLowerCase()) && !x.a.toLowerCase().includes(low) && !low.includes(x.a.toLowerCase())).sort((x, y) => score(x) - score(y));
+    for (const x of cands) { if (own.length >= 3) break; if (!seen.has(x.a.toLowerCase())) { seen.add(x.a.toLowerCase()); own.push(x.a); } }
+  }
+  return own.length ? shuffle([q.a, ...own.slice(0, 3)]) : null;
+}
+// a fresh question for a lesson quiz or a review; Basic ones come with their options laid out
+function freshFor(q, lesson, course) { const st = fresh(q); if (isBasic(lesson)) { const o = optionsFor(q, course); if (o) { st.choices = o; st.mc = true; } } return st; }
 function fresh(q) { return { t0: Date.now(), g: q.type === 'gen' && GEN[q.gen] ? GEN[q.gen]() : null, q, typed: '', state: 'ask', verdict: null, hinted: false, picked: [], sh: q.type === 'order' ? shuffle(q.items.map((_, i) => i)) : null, choices: null, fb: '' }; }
 function focusInput() { setTimeout(() => { const i = document.querySelector('.qbox textarea, .qbox input'); if (i) i.focus(); }, 40); }
 function explanation(q) {
@@ -924,7 +984,7 @@ function qView(q, st, who) {
   if (q.type === 'order') {
     body = `<div class="order">${st.sh.map(k => { const p = st.picked.indexOf(k); return `<button class="opt ${p >= 0 ? 'sel' : ''}" ${p >= 0 || st.state !== 'ask' ? 'disabled' : ''} onclick="SN.ord('${who}',${k})">${p >= 0 ? `<span class="n">${p + 1}</span>` : ''}${esc(q.items[k])}</button>`; }).join('')}</div>${st.state === 'ask' && st.picked.length ? `<button class="linkbtn" onclick="SN.ordReset('${who}')">Start over</button>` : ''}`;
   } else if (st.choices) {
-    body = `<div class="opts">${st.choices.map(ch => `<button class="opt ${st.state !== 'ask' ? (ch === q.a ? 'right' : ch === st.typed ? 'wrong' : '') : ''}" ${st.state !== 'ask' ? 'disabled' : ''} onclick="SN.choose('${who}',this.textContent)">${esc(ch)}</button>`).join('')}</div>`;
+    body = `<div class="opts">${st.choices.map(ch => `<button class="opt ${st.state !== 'ask' ? (ch === q.a ? 'right' : ch === st.typed ? 'wrong' : '') : ''}" ${st.state !== 'ask' ? 'disabled' : ''} onclick="SN.choose('${who}',this.textContent)">${esc(ch)}</button>`).join('')}</div>${st.state === 'ask' ? `<div class="actions"><button class="linkbtn" onclick="SN.dunno('${who}')">I don't know</button></div>` : ''}`;
   } else {
     const big = q.type === 'explain' || q.type === 'recall';
     body = big ? `<textarea rows="${q.type === 'explain' ? 5 : 3}" ${st.state !== 'ask' ? 'disabled' : ''} placeholder="${q.type === 'explain' ? 'Two to four sentences in your own words' : 'Your answer, from memory'}">${esc(st.typed)}</textarea>`
@@ -934,7 +994,8 @@ function qView(q, st, who) {
   let fb = '';
   if (st.state === 'judge' && q.type === 'explain' && keyPoints(q.model).length > 1) fb = `<div class="fb"><p><b>Mark your answer.</b> Points your answer appears to cover are ticked already. Untick any you did not really explain, and tick any you put in other words.</p><div class="rubric">${keyPoints(q.model).map((p, n) => `<label><input type="checkbox"${covers(st.typed, p) ? ' checked' : ''}> <span>${esc(p)}</span></label>`).join('')}</div>${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}<div class="actions"><button class="btn" onclick="SN.rubric('${who}')">Done marking</button></div></div>`;
   else if (st.state === 'judge') fb = `<div class="fb"><p>The answer: <b>${esc(answer)}</b></p>${explanation(q)}${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}<p>Did your answer get the main point?</p><div class="actions"><button class="btn" onclick="SN.self('${who}',true)">Yes</button><button class="btn ghost" onclick="SN.self('${who}',false)">No</button></div></div>`;
-  if (st.state === 'done') fb = `<div class="fb ${st.verdict ? 'ok' : 'bad'}"><p><b>${st.verdict ? 'Right.' : 'Not quite.'}</b> ${st.verdict && q.type !== 'explain' ? '' : `The answer: <b>${esc(answer)}</b>`}</p>${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}${explanation(q)}<button class="btn" onclick="SN.next('${who}')">Next</button></div>`;
+  const canOverride = st.state === 'done' && !st.verdict && st.typed && !st.choices && ['short', 'recall'].includes(q.type) && (who === 'L' || who === 'R');
+  if (st.state === 'done') fb = `<div class="fb ${st.verdict ? 'ok' : 'bad'}"><p><b>${st.verdict ? (st.overridden ? 'Counted as right.' : 'Right.') : 'Not quite.'}</b> ${st.verdict && q.type !== 'explain' ? '' : `The answer: <b>${esc(answer)}</b>`}</p>${st.fb ? `<p class="tutorfb">${esc(st.fb)}</p>` : ''}${explanation(q)}<div class="actions"><button class="btn" onclick="SN.next('${who}')">Next</button>${canOverride ? `<button class="btn ghost" onclick="SN.wasRight('${who}')">I was right</button>` : ''}</div></div>`;
   if (st.state === 'wait') fb = `<div class="fb"><p class="muted">Checking with the tutor…</p></div>`;
   if (st.state === 'done' && q.acc && !q.flag) fb = fb.replace('<div class="fb ', `<div class="fb withflag "><img class="aflag" data-flag="${esc(q.acc)}" alt="Flag of ${esc(q.a)}" width="64" height="48"><div class="fb `) + '</div>';
   const conf = who === 'L' && st.state === 'ask' && q.type !== 'explain' ? `<div class="conf"><span class="muted">How sure are you?</span>${['sure', 'unsure', 'guessing'].map(v => `<button class="${st.conf === v ? 'on' : ''}" data-v="${v}" onclick="SN.conf('${who}','${v}')">${v[0].toUpperCase() + v.slice(1)}</button>`).join('')}</div>` : '';
@@ -953,8 +1014,17 @@ SN.submit = async who => {
   if (q.type === 'explain' && st.typed.split(/\s+/).filter(Boolean).length < (who === 'L' ? 20 : 8)) return say(who === 'L' ? 'Write at least 20 words: two to four full sentences.' : 'Write at least a couple of sentences.');
   if (!st.typed) return say('Type an answer, or choose "I don\'t know".');
   if (q.type === 'short') { const m = match(st.typed, [q.a, ...(q.accept || [])]); if (m !== -1) return finishQ(who, m === 1); }
+  if (q.type === 'recall' && match(st.typed, [q.a, ...(q.accept || [])]) === 1) return finishQ(who, true);
   if (await tutorReady()) { st.state = 'wait'; rerenderQ(who); try { const g = await grade(lessonOf(who), q.q, q.type === 'explain' ? q.model : q.a, st.typed); if (g && g.ok !== null) { st.fb = g.feedback; return finishQ(who, g.ok); } if (g) st.fb = g.feedback; } catch (e) { st.fb = e.message; } }
   st.state = 'judge'; rerenderQ(who);
+};
+// the learner says a typed answer marked wrong was right: it counts, and is logged so the accepted answers can be improved
+SN.wasRight = who => {
+  const st = CUR(who); if (st.verdict) return; st.verdict = true; st.overridden = true;
+  S.overrides = (S.overrides || []).slice(-199); S.overrides.push({ q: st.q.q, a: st.q.a, typed: st.typed, t: Date.now() });
+  if (who === 'L') { const k = L.order[L.pos]; L.best[k] = 1; if (!L.retry) L.first[k] = 1; }
+  if (who === 'R') { const item = RV.list[RV.i]; S.q[item.key] = { ...schedule(RV.prev, 3), failedLast: false }; RV.right++; logToday('remembered'); }
+  save(); rerenderQ(who);
 };
 SN.dunno = who => { const st = CUR(who); st.typed = ''; finishQ(who, false); };
 SN.hint = who => { const st = CUR(who); st.hinted = true; st.choices = shuffle([st.q.a, ...st.q.choices]); rerenderQ(who); };
@@ -978,7 +1048,7 @@ async function reviewView(cid) {
   const c = await getCourse(cid), all = dueQuestions(c), conns = all.filter(x => x.conn).slice(0, 2), list = [...all.filter(x => !x.conn).slice(0, MAXREV - conns.length), ...conns];
   const inSess = S.sess && S.sess.date === today() && S.sess.cid === cid;
   list.forEach(x => { x.c = c; x.cid = cid; });
-  RV = { c, cid, list, i: 0, right: 0, inSess, cur: list.length ? fresh(list[0].q) : null };
+  RV = { c, cid, list, i: 0, right: 0, inSess, cur: list.length ? freshFor(list[0].q, list[0].lesson, c) : null };
   page('today', `<div class="review" id="rv"></div>`, 'narrow');
   renderReview();
 }
@@ -997,13 +1067,13 @@ function renderReview() {
   focusInput();
 }
 function rvDone(ok) {
-  const item = RV.list[RV.i], prev = S.q[item.key];
+  const item = RV.list[RV.i], prev = S.q[item.key]; RV.prev = prev;
   const g = ok ? (RV.cur.hinted ? 2 : 3) : 1;
   S.q[item.key] = { ...schedule(prev, g), failedLast: !ok };
   if (ok) RV.right++;
   logToday('reviews'); if (ok) logToday('remembered'); save();
 }
-function rvNext() { RV.i++; RV.cur = RV.i < RV.list.length ? fresh(RV.list[RV.i].q) : null; renderReview(); window.scrollTo(0, 0); }
+function rvNext() { RV.i++; RV.cur = RV.i < RV.list.length ? freshFor(RV.list[RV.i].q, RV.list[RV.i].lesson, RV.list[RV.i].c || RV.c) : null; renderReview(); window.scrollTo(0, 0); }
 
 // ---------- Settings ----------
 // Every photo and cover with its author, licence and source page on Wikimedia Commons.
@@ -1241,18 +1311,7 @@ function modeBar() {
   if (isPreview()) return `<div class="modebar preview"><div class="wrap"><span><b>Preview</b> · you are seeing Supernova as a brand-new visitor. Nothing here touches your real progress.</span><span class="mb-acts"><button class="linkbtn" onclick="SN.previewStart()">Start over</button><button class="linkbtn" onclick="SN.previewEnd()">Back to admin</button></span></div></div>`;
   return '';
 }
-function signinView() {
-  const m = mode(), show = ['history', 'world-geography', 'economics', 'astronomy'].filter(course);
-  page('', `<section class="signin">
-  <div class="sihero">${skySVG(show, { seed: 'signin', label: false, H: 260, lit: (c, l, i) => seeded(c.id + l.id)() < 0.45 })}
-    <div class="sitext"><h1 class="siname"><svg class="mark simark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</h1><p>Learn how the world works, one idea at a time: history, places, science, money and more: ${siteCount().courses} courses and ${siteCount().lessons.toLocaleString()} lessons.</p></div></div>
-  <div class="who">
-    <div class="whocard"><h2>Start learning</h2><p class="muted">No account needed. Your progress is saved in this browser.</p><button class="btn big" onclick="SN.asGuest()">Start learning</button></div>
-    <details class="adminx"><summary>Admin</summary><form class="whocard admin" onsubmit="SN.asAdmin(event)"><h2>Admin sign-in</h2><p class="muted">For the registered admin only. Unlocks every lesson, level and Premium course, and the admin dashboard.</p>
-      <label for="aem">Admin email</label><input id="aem" type="email" autocomplete="username" required>
-      <label for="apc">Passcode</label><input id="apc" type="password" autocomplete="current-password" required><button class="btn ghost" type="submit">Sign in as admin</button><p id="aerr" class="err" role="alert"></p></form></details>
-  </div>${m.who ? `<p class="muted sinote">You are signed in as ${m.who === 'admin' ? 'admin' : m.who === 'preview' ? 'admin (previewing)' : 'a guest'}. <a href="#/">Back to Supernova</a></p>` : ''}</section>`, 'signwrap');
-}
+function signinView() { startView(true); }
 let tries = 0, waitUntil = 0;
 SN.asGuest = () => { setMode({ who: 'guest' }); location.hash = '#/'; location.reload(); };
 const sha = async t => { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); };

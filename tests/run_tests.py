@@ -59,21 +59,26 @@ async def main():
 
         # 3. a fresh learner: pick a course, take the first lesson, miss one question, retry, pass
         await pg.evaluate(CLR); await pg.goto(base); await pg.wait_for_timeout(400)
-        check(await pg.evaluate("location.hash") == '#/welcome', 'a new visitor lands on the course picker')
-        await pg.click('.lcard >> nth=0'); await pg.click('#pickgo'); await pg.wait_for_timeout(300)
-        check(await pg.evaluate("location.hash") == '#/setup', 'after picking courses, a new learner sets a daily goal')
-        await pg.click('.choice >> nth=0'); await pg.click('text=Start my first session'); await pg.wait_for_timeout(600)
+        check(await pg.evaluate("location.hash") == '#/welcome' and await pg.locator('.stcard').count() >= 8, 'a new visitor lands on "What do you want to learn?" with popular courses')
+        await pg.click('.stcard >> nth=0'); await pg.wait_for_timeout(1200)
+        check((await pg.evaluate("location.hash")).count('/') == 3 and await pg.locator('.lesson h1').count() == 1, 'tapping a course opens its first lesson straight away')
         st0 = json.loads(await pg.evaluate("localStorage.getItem('supernova-v2')"))
-        check(st0['goal']['min'] == 15 and st0['setup'], 'the chosen goal is saved')
+        check(st0['goal']['min'] == 30 and st0['setup'] and len(st0['enrolled']) == 1, 'a new learner starts with the default goal, changeable later')
         cid, lid = (await pg.evaluate("location.hash")).split('/')[2:4]
         course = json.loads(await pg.evaluate(f"fetch('data/{cid}.json').then(r=>r.text())"))
         L = next(l for l in course['lessons'] if l['id'] == lid)
         check(await pg.locator('.qfacts').count() == 1, 'the lesson quiz explains what it covers before you start')
         await pg.click('text=Start the quiz'); await pg.wait_for_timeout(100)
+        if (L.get('level') or 'basic') == 'basic':
+            check(await pg.locator('.qbox .opts .opt').count() >= 3 and await pg.locator('.qbox input, .qbox textarea').count() == 0, 'a Basic quiz is multiple choice, with no typing')
         byq = {q['q']: q for q in L['questions']}
         async def answer(q, right=True):
             if q['type'] == 'order':
                 for it in q['items']: await pg.click(f".order button:has-text({json.dumps(it)})")
+            elif await pg.locator('.qbox .opts').count():   # Basic: multiple choice
+                opts = await pg.locator('.qbox .opts .opt').all_inner_texts()
+                pick = q['a'] if right else next(o for o in opts if o != q['a'])
+                await pg.locator('.qbox .opts .opt').nth(opts.index(pick)).click()
             elif not right:
                 await pg.click("#check >> text=I don't know")
             else:
@@ -91,7 +96,9 @@ async def main():
             while await pg.locator('#check .qbox').count():
                 text = await pg.inner_text('#check .qbox p.q'); q = byq.get(text)
                 if q is None:  # a question from an earlier lesson: just skip it
-                    await pg.click("#check >> text=I don't know"); await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(80); continue
+                    if await pg.locator('#check .qbox .opts').count(): await pg.click('#check .qbox .opts .opt >> nth=0')
+                    else: await pg.click("#check >> text=I don't know")
+                    await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(80); continue
                 await answer(q, right=not (q['type'] not in ('explain', 'order') and n < wrong)); n += q['type'] not in ('explain', 'order')
         await run_quiz(wrong=2)
         check(await pg.locator('.result.bad').count() == 1 and await pg.locator('ol.missed li').count() >= 2, 'a failed quiz shows a score, results by section and what to fix')
@@ -99,7 +106,8 @@ async def main():
         await run_quiz(wrong=0)
         check(await pg.locator('.result.ok').count() == 1 and await pg.locator('.ring').count() == 1, 'retaking only the missed questions can pass the lesson')
         st = json.loads(await pg.evaluate("localStorage.getItem('supernova-v2')"))
-        check(f'{cid}/{lid}' in st['lessons'] and len([k for k in st['q'] if k.startswith(f'{cid}/{lid}/')]) == len(L['questions']), 'passing a lesson schedules all its questions for review')
+        nq = len([q for q in L['questions'] if not ((L.get('level') or 'basic') == 'basic' and q['type'] == 'explain')])
+        check(f'{cid}/{lid}' in st['lessons'] and len([k for k in st['q'] if k.startswith(f'{cid}/{lid}/')]) == nq, 'passing a lesson schedules all its quiz questions for review')
 
         # 4. reviews come only from the course you are in
         await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));for(const k in s.q)s.q[k].due=Date.now()-1000;s.sess=null;s.day=null;localStorage.setItem('supernova-v2',JSON.stringify(s))")
@@ -112,6 +120,7 @@ async def main():
             froms.add(await pg.inner_text('#rv p.muted a'))
             if await pg.locator('.order').count():
                 while await pg.locator('.order button:not([disabled])').count(): await pg.click('.order button:not([disabled]) >> nth=0')
+            elif await pg.locator('.qbox .opts').count(): await pg.click('.qbox .opts .opt >> nth=0')
             else: await pg.click("text=I don't know")
             await pg.wait_for_timeout(60); await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(60)
         check(froms == {L['title']}, f'reviews only come from lessons you passed in this course ({len(froms)} source)')
@@ -121,6 +130,8 @@ async def main():
         # 5. typed answers: right, wrong and unsure are told apart
         m = await pg.evaluate("import('./js/core.js').then(c=>[c.match('Edict of milan',['Edict of Milan']),c.match('x',['Hajj']),c.match('nicaea',['Council of Nicaea'])].join(','))")
         check(m == '1,0,-1', f'answer matching ({m})')
+        m = await pg.evaluate("import('./js/core.js').then(c=>[c.match('the USA',['United States']),c.match('fertile crescents',['The Fertile Crescent']),c.match('it was in the Fertile Crescent',['Fertile Crescent']),c.match('WW2',['Second World War']),c.match('Rome',['Athens'])].join(','))")
+        check(m == '1,1,1,1,0', f'close answers count: short forms, plurals, answers inside a sentence ({m})')
 
         # 6. World Religions reference and a scripture list drilled to completion
         n0 = len(errs)
@@ -275,13 +286,13 @@ async def main():
 
         # 6b. guest or admin: the sign-in screen, a wrong passcode, admin unlocks, the new-visitor preview
         await pg.evaluate("localStorage.removeItem('supernova-mode')"); await pg.goto(base + '#/c/history'); await pg.reload(); await pg.wait_for_timeout(400)
-        check(await pg.locator('.whocard button:has-text("Start learning")').count() == 1, 'sign-in: a first visit has one clear way in')
+        check(await pg.locator('.stcard').count() >= 8 and await pg.locator('text=What do you want to learn?').count() == 1, 'sign-in: a first visit asks what you want to learn')
         check(not await pg.locator('#aem').is_visible(), 'sign-in: the admin form stays folded away')
         await pg.click('.adminx summary'); await pg.wait_for_timeout(200)
         await pg.fill('#aem', 'someone@example.com'); await pg.fill('#apc', 'not-the-passcode'); await pg.click('text=Sign in as admin'); await pg.wait_for_timeout(300)
         check('not the registered admin' in await pg.inner_text('#aerr'), 'sign-in: only the registered admin email is accepted')
         check(await pg.evaluate("localStorage.getItem('supernova-mode')") is None, 'sign-in: a refused admin sign-in leaves you signed out')
-        await pg.click('.whocard button:has-text("Start learning")'); await pg.wait_for_timeout(600)
+        await pg.click('.stall button'); await pg.wait_for_timeout(900)
         check(await pg.evaluate("JSON.parse(localStorage.getItem('supernova-mode')).who") == 'guest' and await pg.locator('.modebar').count() == 0, 'sign-in: guests get the normal site, with no admin bar')
         last = index[[c['id'] for c in index].index('history')]['lessons'][-1]['id']
         await pg.goto(base + f'#/c/history/{last}'); await pg.wait_for_timeout(400)
@@ -304,19 +315,36 @@ async def main():
             if await pg.evaluate('document.documentElement.scrollWidth > innerWidth + 1'): over.append(h)
         check(not over, 'no sideways scrolling on a phone' + (': ' + ', '.join(over) if over else ''))
 
-        # 7b. a first visit on a phone: sign in, pick a course, and the start button can really be tapped (nothing sits on top of it)
+        # 7b. a first visit on a phone: the start screen fits, every course card can really be tapped, and the quiz needs no typing
         dlg = []; pg.on('dialog', lambda d: (dlg.append(d.message), asyncio.ensure_future(d.dismiss())))
-        await pg.evaluate("localStorage.clear()"); await pg.goto(base + '#/'); await pg.reload(); await pg.wait_for_timeout(500)
-        await pg.click('.whocard button:has-text("Start learning")'); await pg.wait_for_timeout(700)
+        await pg.evaluate("localStorage.clear()"); await pg.goto(base + '#/'); await pg.reload(); await pg.wait_for_timeout(600)
         def tappable(sel): return pg.evaluate("s => { const b = document.querySelector(s); if (!b) return 'missing'; b.scrollIntoView({block: 'center'}); const r = b.getBoundingClientRect(), e = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return e && (e === b || b.contains(e)) ? 'ok' : 'covered by ' + (e ? (e.closest('[class]') || e).className : 'nothing'); }", sel)
-        await pg.click('#pickgo', force=True); await pg.wait_for_timeout(300)
-        check(await pg.locator('.toast.note').count() >= 1 and not dlg, 'phone: starting with nothing picked explains itself in the page, with no browser pop-up')
-        await pg.locator('.lcard[aria-pressed]').first.click(); await pg.wait_for_timeout(200)
-        check(await pg.locator('.lcard.sel .pickd').count() >= 1 and 'Start with 1 course' in await pg.inner_text('#pickgo'), 'phone: a picked course is marked and the button says what it will do')
-        r = await tappable('#pickgo')
-        check(r == 'ok', 'phone: the start button is not covered by the tab bar (' + r + ')')
-        await pg.click('#pickgo'); await pg.wait_for_timeout(600)
-        check('#/setup' in pg.url or pg.url.endswith('#/'), 'phone: tapping start begins the course')
+        h = await pg.evaluate('document.body.scrollHeight')
+        check(h < 844 * 2.2, f'phone: the start screen is about two screens tall ({h} px)')
+        r1, r2 = await tappable('.stcard'), await tappable('.stall button')
+        check(r1 == 'ok' and r2 == 'ok', f'phone: course cards and "Browse all" can be tapped ({r1}, {r2})')
+        await pg.click('.stcard:has-text("Hockey")'); await pg.wait_for_timeout(1500)
+        check('#/c/hockey/' in pg.url, 'phone: tapping a course starts its first lesson')
+        await pg.click('text=Start the quiz'); await pg.wait_for_timeout(200)
+        r3 = await tappable('.qbox .opts .opt')
+        check(r3 == 'ok' and await pg.locator('.qbox input, .qbox textarea').count() == 0, f'phone: Basic quiz answers are big buttons, no typing ({r3})')
+        # 7c. two failed tries: the learner may move on, and the misses come back in reviews
+        async def fail_all():
+            for _ in range(12):
+                if not await pg.locator('#check .qbox').count(): break
+                if await pg.locator("#check >> text=I don't know").count(): await pg.click("#check >> text=I don't know")
+                else: await pg.fill('.qbox textarea', 'no idea ' * 12); await pg.click('.qbox >> text=Check'); await pg.wait_for_timeout(80)
+                if await pg.locator('.rubric').count(): await pg.click('text=Done marking')
+                if await pg.locator('.fb >> text=Did your answer').count(): await pg.click('.fb >> text=No')
+                await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(60)
+        await pg.click('text=Start over') if await pg.locator('text=Start over').count() else None
+        await pg.goto(pg.url); await pg.reload(); await pg.wait_for_timeout(800); await pg.click('text=Start the quiz'); await pg.wait_for_timeout(150)
+        await fail_all(); first_try = await pg.locator('text=Move on to the next lesson').count()
+        await pg.click('text=Start over'); await pg.wait_for_timeout(150); await fail_all()
+        check(first_try == 0 and await pg.locator('text=Move on to the next lesson').count() == 1, 'after two failed tries the learner can move on (not after one)')
+        here = pg.url; await pg.click('text=Move on to the next lesson'); await pg.wait_for_timeout(700)
+        stm = json.loads(await pg.evaluate("localStorage.getItem('supernova-v2')"))
+        check(pg.url != here and any(v.get('movedOn') for v in stm['lessons'].values()), 'moving on opens the next lesson and marks the last one for review')
         check(not dlg, 'no browser pop-ups anywhere (Claude blocks them)' + (': ' + dlg[0] if dlg else ''))
         check(not errs, 'no errors in the browser console' + (': ' + '; '.join(errs[:3]) if errs else ''))
         await b.close()

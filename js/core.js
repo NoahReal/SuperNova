@@ -56,8 +56,15 @@ export function schedule(st, grade, now = Date.now()) {
 
 // ---------- typed-answer matching ----------
 // Returns 1 (clearly right), 0 (clearly wrong) or -1 (unsure: the learner or the tutor decides).
-const norm = x => String(x).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\(.*?\)/g, ' ')
-  .replace(/[^a-z0-9 ]/g, ' ').replace(/\b(the|a|an|of|and|to|in)\b/g, ' ').replace(/\s+/g, ' ').trim();
+// common short forms and number words, so "USA", "the US" and "United States" all count as the same answer
+const SAME = [[/\b(usa|us|u s|america)\b/g, 'united states'], [/\b(uk|u k|britain|great britain)\b/g, 'united kingdom'], [/\b(ussr)\b/g, 'soviet union'],
+  [/\b(ww ?ii|ww ?2|wwii|world war two|world war 2|second world war)\b/g, 'world war ii'], [/\b(ww ?i|ww ?1|world war one|world war 1|first world war|great war)\b/g, 'world war i'],
+  [/\bst\b/g, 'saint'], [/\bmt\b/g, 'mount'], [/\bdr\b/g, 'doctor'], [/\bpercent\b/g, 'per cent']];
+const NUMW = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ');
+const sing = w => w.length > 4 && /ies$/.test(w) ? w.slice(0, -3) + 'y' : w.length > 4 && /(ses|xes|ches|shes)$/.test(w) ? w.slice(0, -2) : w.length > 3 && /[^s]s$/.test(w) ? w.slice(0, -1) : w;   // plurals count
+const norm = x => SAME.reduce((t, [a, b]) => t.replace(a, b), String(x).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\(.*?\)/g, ' ')
+  .replace(/&/g, ' and ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim())
+  .replace(/\b(the|a|an|of|and|to|in)\b/g, ' ').split(/\s+/).filter(Boolean).map(w => { const n = NUMW.indexOf(w); return n >= 0 ? String(n) : sing(w); }).join(' ');
 function lev(a, b) {
   const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
   for (let j = 1; j <= b.length; j++) d[0][j] = j;
@@ -72,6 +79,7 @@ export function match(typed, answers) {
     const y = norm(ans); if (!y) continue;
     if (x === y) return 1;
     if (y.length <= 40 && lev(x, y) <= Math.max(1, Math.floor(y.length * 0.2))) return 1;
+    if (y.length >= 4 && y.length <= 30 && (' ' + x + ' ').includes(' ' + y + ' ')) return 1;   // the answer, inside a longer sentence
     const yt = y.split(' ').filter(w => w.length > 2), xt = x.split(' ');
     if (!yt.length) continue;
     const hit = yt.filter(w => xt.some(v => v === w || (v.length > 3 && lev(v, w) <= 1))).length / yt.length;
