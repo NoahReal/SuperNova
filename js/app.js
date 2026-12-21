@@ -5,7 +5,7 @@ import { audioBar } from './audio.js';
 import { sceneSVG, sceneName, sceneStep, SCENES } from './scenes.js';
 import { playLine, hasLine, boardSVG, animate } from './chessplay.js';
 import { citiesIn, cityOf } from './cities.js';
-import { addXP, checkAchievements, achievementsHTML, levelHTML, toast } from './play.js';
+import { addXP, checkAchievements, achievementsHTML, levelHTML, toast, say, ask } from './play.js';
 import { syncInfo, configure, sendCode, verifyCode, signOut, syncNow } from './sync.js';
 import { GEN, mathVisual } from './maths.js';
 import { esc, photo, links, tree, treeDetail, courseMap, cmap, worldMap, getWorld, worldNow, flagsGrid, flagImg, coverArt, nova, econChart } from './visuals.js';
@@ -140,7 +140,7 @@ function libCard(c, mode) {
     <span class="lbody"><b>${esc(c.title)}</b>${isPremium(c) ? premTag() : ''}<span class="muted">${c.imported ? 'Starter · ' : ''}${c.lessons.length} lessons · ${c.units.length} units</span>
     ${st.done ? `<span class="lbar"><i style="width:${pct}%"></i></span>` : ''}${s ? `<span class="lstat ${s}">${STATUS[s]}${st.done && s !== 'done' ? ' · ' + pct + '%' : ''}</span>` : ''}</span>`;
   const data = `data-id="${c.id}" data-title="${esc((c.title + ' ' + g).toLowerCase())}" data-group="${esc(g)}" style="--accent:${acc(c.accent)}"`;
-  if (mode === 'pick') return `<button class="lcard ${PICK.has(c.id) ? 'sel' : ''}" ${data} aria-pressed="${PICK.has(c.id)}" onclick="SN.pick('${c.id}',this)">${inner}<span class="box" aria-hidden="true"></span></button>`;
+  if (mode === 'pick') return `<button class="lcard ${PICK.has(c.id) ? 'sel' : ''}" ${data} aria-pressed="${PICK.has(c.id)}" onclick="SN.pick('${c.id}',this)">${inner}<span class="box" aria-hidden="true"></span><span class="pickd" aria-hidden="true">Picked</span></button>`;
   const act = s === 'taking' ? `<a class="btn small" href="#/c/${c.id}">Continue</a>` : s === 'paused' ? `<button class="btn small" onclick="SN.resume('${c.id}')">Resume</button>`
     : `<button class="btn small ghost" onclick="SN.toggle('${c.id}')">Take</button>`;
   return `<div class="lcard" ${data}><a class="lmain" href="#/c/${c.id}">${inner}</a><div class="lacts">${act}</div></div>`;
@@ -166,11 +166,13 @@ SN.find = v => {
   document.querySelectorAll('.lgrid .lcard').forEach(el => { const show = (LIBG === 'All' || q || el.dataset.group === LIBG) && (!q || el.dataset.title.includes(q)); el.hidden = !show; if (show) n++; });
   const none = document.querySelector('.lnone'); if (none) none.hidden = n > 0;
 };
+// the size of the site, counted once from the data: courses a visitor can open (merged ones are folded into others)
+function siteCount() { const v = INDEX.filter(c => !c.merged); return { courses: v.length, lessons: v.reduce((t, c) => t + c.lessons.length, 0) }; }
 function welcome() {
   PICK = new Set(S.enrolled);
-  const deep = INDEX.filter(c => !c.imported), lessons = INDEX.reduce((n, c) => n + c.lessons.length, 0);
+  const deep = INDEX.filter(c => !c.imported), lessons = siteCount().lessons;
   page('', `<section class="landing"><div class="ltext"><p class="eyebrow">Supernova</p><h1>Understand the world, one idea a day.</h1>
-    <p class="lead">${INDEX.filter(c => !c.merged).length} courses and ${lessons.toLocaleString()} lessons, from empires and religions to physics and finance. Learn a lesson, explain it in your own words, and let spaced review keep it for good.</p>
+    <p class="lead">${siteCount().courses} courses and ${lessons.toLocaleString()} lessons, from empires and religions to physics and finance. Learn a lesson, explain it in your own words, and let spaced review keep it for good.</p>
     <p><a class="btn big" href="#pickhere" onclick="document.getElementById('pickhere').scrollIntoView({behavior:'smooth'});return false">Choose your courses</a></p></div>
     <div class="lart">${nova(260)}</div></section>
   <section class="how">${[['1', 'Learn', 'A short lesson with a picture, map or diagram. About ten minutes.'], ['2', 'Explain', 'Say it back in your own words, then answer a few questions. Miss one and you re-read and try again.'], ['3', 'Keep it', 'Reviews come back at the moment you are about to forget, so ideas stay for years.']].map(([n, t, d]) => `<div class="step"><span class="num">${n}</span><h3>${t}</h3><p class="muted">${d}</p></div>`).join('')}</section>
@@ -178,11 +180,14 @@ function welcome() {
   <div class="feature">${deep.map(c => `<a class="fcard" href="#/c/${c.id}" style="--accent:${acc(c.accent)}">${cover(c)}<span><b>${esc(c.title)}</b><span class="muted">${c.lessons.length} lessons</span></span></a>`).join('')}</div>
   <h2 class="sub" id="pickhere">Pick up to three</h2>
   ${library(INDEX, 'pick')}
-  <div class="startbar"><span class="muted" id="pickn">${PICK.size} of 3 picked</span><button class="btn big" onclick="SN.enroll()">Start learning</button></div>`);
+  <div class="startbar"><span class="muted" id="pickn">${pickLine()}</span><button class="btn big" id="pickgo" onclick="SN.enroll()" ${PICK.size ? '' : 'aria-disabled="true"'}>${pickBtn()}</button></div>`);
   SN.find('');
 }
-SN.pick = (id, el) => { if (PICK.has(id)) PICK.delete(id); else { if (PICK.size >= 3) return alert('Three at most. Depth beats breadth.'); PICK.add(id); } document.querySelectorAll(`.lcard[data-id="${id}"]`).forEach(e => { e.classList.toggle('sel', PICK.has(id)); e.setAttribute('aria-pressed', PICK.has(id)); }); const n = document.getElementById('pickn'); if (n) n.textContent = PICK.size + ' of 3 picked'; };
-SN.enroll = () => { if (!PICK.size) return alert('Pick at least one course.'); S.enrolled = [...PICK]; if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0]; save(); location.hash = S.setup ? '#/' : '#/setup'; };
+SN.pick = (id, el) => { if (PICK.has(id)) PICK.delete(id); else { if (PICK.size >= 3) return say('Three courses at most to start, so each one gets real attention. Untick one to swap it.'); PICK.add(id); } document.querySelectorAll(`.lcard[data-id="${id}"]`).forEach(e => { e.classList.toggle('sel', PICK.has(id)); e.setAttribute('aria-pressed', PICK.has(id)); }); const n = document.getElementById('pickn'); if (n) n.textContent = pickLine(); const b = document.getElementById('pickgo'); if (b) { b.textContent = pickBtn(); b.toggleAttribute('aria-disabled', !PICK.size); } };
+// what the start bar says: how many are picked and the limit, then what the button will do
+const pickLine = () => PICK.size ? `${PICK.size} of 3 picked` : 'Tap a course to pick it (up to 3)';
+const pickBtn = () => PICK.size === 0 ? 'Pick a course to start' : PICK.size === 1 ? 'Start with 1 course' : `Start with ${PICK.size} courses`;
+SN.enroll = () => { if (!PICK.size) return say('Tap a course card first, then start.'); S.enrolled = [...PICK]; if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0]; save(); location.hash = S.setup ? '#/' : '#/setup'; };
 
 // ---------- Today ----------
 SN.active = id => { S.active = id; save(); todayView(); };
@@ -281,7 +286,7 @@ async function dayFlow() {
     <div class="actions"><button class="btn" onclick="SN.oneMore()">One more lesson</button><a class="btn ghost" href="#/">Home</a></div></section>`, 'narrow');
 }
 SN.closeDay = skip => { if (!skip) { const v = document.getElementById('jl').value.trim(); if (v) S.journal[today()] = v; } S.day.step = 'done'; save(); dayFlow(); };
-SN.oneMore = async () => { const fulls = await enrolledFull(), c = fulls.find(x => courseStats(x).next); if (!c) return alert('Every lesson in your courses is done. Take a new course from the Library.'); S.day.plan.push(c.id); S.day.step = 'learn'; save(); dayFlow(); };
+SN.oneMore = async () => { const fulls = await enrolledFull(), c = fulls.find(x => courseStats(x).next); if (!c) return say('Every lesson in your courses is done. Take a new course from the Library.'); S.day.plan.push(c.id); S.day.step = 'learn'; save(); dayFlow(); };
 
 // ---------- Home ----------
 async function todayView() {
@@ -498,8 +503,8 @@ async function progressView() {
     return `<a class="prow" href="#/c/${c.id}" style="--accent:${acc(c.accent)}"><span class="pc">${cover(c)}</span><span class="pb"><b>${esc(c.title)}</b><span class="lbar"><i style="width:${pct}%"></i></span><span class="muted">${st.done} of ${st.total} lessons · ${pct}%${us.length ? ` · ${us.length} unit review${us.length > 1 ? 's' : ''} passed` : ''}${(S.paused || []).includes(c.id) ? ' · paused' : ''}</span></span></a>`; }).join('')}</div>` : '<p class="muted">Take a course to see your progress here.</p>'}`);
 }
 SN.pause = id => { S.enrolled = S.enrolled.filter(x => x !== id); S.paused = [...new Set([...(S.paused || []), id])]; if (S.active === id) S.active = S.enrolled[0] || null; if (S.sess && S.sess.cid === id) S.sess = null; save(); coursesView(); };
-SN.resume = id => { if (S.enrolled.length >= 3 && !isAdmin()) return alert('You are taking three courses. Pause or leave one first.'); S.paused = (S.paused || []).filter(x => x !== id); S.enrolled.push(id); if (!S.active) S.active = id; save(); coursesView(); };
-SN.toggle = id => { S.paused = (S.paused || []).filter(x => x !== id); const i = S.enrolled.indexOf(id); if (i >= 0) S.enrolled.splice(i, 1); else { if (S.enrolled.length >= 3 && !isAdmin()) return alert('Three courses at most.'); S.enrolled.push(id); } if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0] || null; save(); coursesView(); };
+SN.resume = id => { if (S.enrolled.length >= 3 && !isAdmin()) return say('You are taking three courses. Pause or leave one first.'); S.paused = (S.paused || []).filter(x => x !== id); S.enrolled.push(id); if (!S.active) S.active = id; save(); coursesView(); };
+SN.toggle = id => { S.paused = (S.paused || []).filter(x => x !== id); const i = S.enrolled.indexOf(id); if (i >= 0) S.enrolled.splice(i, 1); else { if (S.enrolled.length >= 3 && !isAdmin()) return say('Three courses at most.'); S.enrolled.push(id); } if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0] || null; save(); coursesView(); };
 
 // ---------- Course page ----------
 function unitBlock(c, u, st) {
@@ -944,9 +949,9 @@ const lessonOf = who => who === 'L' ? (L.items ? L.items[L.order[L.pos]].lesson 
 SN.submit = async who => {
   const st = CUR(who), q = st.q, el = document.querySelector('.qbox textarea, .qbox input');
   st.typed = el ? el.value.trim() : '';
-  if (q.type === 'gen' && st.g) { if (!st.typed) return alert('Type an answer, or choose "Show me how".'); return finishQ(who, !!st.g.check(st.typed)); }
-  if (q.type === 'explain' && st.typed.split(/\s+/).filter(Boolean).length < (who === 'L' ? 20 : 8)) return alert(who === 'L' ? 'Write at least 20 words: two to four full sentences.' : 'Write at least a couple of sentences.');
-  if (!st.typed) return alert('Type an answer, or choose "I don\'t know".');
+  if (q.type === 'gen' && st.g) { if (!st.typed) return say('Type an answer, or choose "Show me how".'); return finishQ(who, !!st.g.check(st.typed)); }
+  if (q.type === 'explain' && st.typed.split(/\s+/).filter(Boolean).length < (who === 'L' ? 20 : 8)) return say(who === 'L' ? 'Write at least 20 words: two to four full sentences.' : 'Write at least a couple of sentences.');
+  if (!st.typed) return say('Type an answer, or choose "I don\'t know".');
   if (q.type === 'short') { const m = match(st.typed, [q.a, ...(q.accept || [])]); if (m !== -1) return finishQ(who, m === 1); }
   if (await tutorReady()) { st.state = 'wait'; rerenderQ(who); try { const g = await grade(lessonOf(who), q.q, q.type === 'explain' ? q.model : q.a, st.typed); if (g && g.ok !== null) { st.fb = g.feedback; return finishQ(who, g.ok); } if (g) st.fb = g.feedback; } catch (e) { st.fb = e.message; } }
   st.state = 'judge'; rerenderQ(who);
@@ -1042,20 +1047,20 @@ function syncSection() {
    <div class="actions"><button class="btn ghost" onclick="SN.syncNow()">Sync now</button><button class="btn ghost" onclick="SN.syncOut()">Sign out</button></div></section>`;
 }
 const reSync = () => { const el = document.getElementById('sync'); if (el) el.outerHTML = syncSection(); };
-SN.syncSetup = () => { const u = document.getElementById('su').value, k = document.getElementById('sk').value; if (!/^https:\/\//.test(u.trim()) || !k.trim()) return alert('Paste the project URL (starting with https://) and the anon key.'); configure(u, k); reSync(); };
-SN.syncSend = async email => { email = email || document.getElementById('se').value.trim(); if (!/.+@.+\..+/.test(email)) return alert('Enter your email address.');
-  try { await sendCode(email); } catch (e) { alert('Could not send the code: ' + e.message); } reSync(); };
-SN.syncVerify = async () => { const s = syncInfo(), code = document.getElementById('sc').value; try { await verifyCode(s.pending, code); } catch (e) { alert('That code did not work: ' + e.message); } reSync(); };
+SN.syncSetup = () => { const u = document.getElementById('su').value, k = document.getElementById('sk').value; if (!/^https:\/\//.test(u.trim()) || !k.trim()) return say('Paste the project URL (starting with https://) and the anon key.'); configure(u, k); reSync(); };
+SN.syncSend = async email => { email = email || document.getElementById('se').value.trim(); if (!/.+@.+\..+/.test(email)) return say('Enter your email address.');
+  try { await sendCode(email); } catch (e) { say('Could not send the code: ' + e.message); } reSync(); };
+SN.syncVerify = async () => { const s = syncInfo(), code = document.getElementById('sc').value; try { await verifyCode(s.pending, code); } catch (e) { say('That code did not work: ' + e.message); } reSync(); };
 SN.syncNow = async () => { await syncNow(); reSync(); };
-SN.syncOut = () => { if (confirm('Sign out on this device? Your progress stays here.')) { signOut(); reSync(); } };
+SN.syncOut = async () => { if (await ask('Sign out on this device? Your progress stays here.', 'Sign out')) { signOut(); reSync(); } };
 addEventListener('sn-synced', () => { if (!/^#\/(day|session|review|unit|final|place|lfinal|c\/[^/]+\/)/.test(location.hash)) route(); });
 SN.export = () => { const b = new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' }), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = `supernova-backup-${today()}.json`; a.click(); };
-SN.import = f => f && f.text().then(t => { try { const o = JSON.parse(t); if (o.v !== 2) throw 0; replaceState(o); alert('Backup restored.'); location.hash = '#/'; } catch (e) { alert('That file is not a Supernova backup.'); } });
-SN.restoreAuto = d => { if (confirm(`Go back to your progress as it was on ${d}? Anything since then is replaced.`) && restoreBackup(d)) { alert('Restored.'); location.hash = '#/'; } };
-SN.saveKey = () => { const k = document.getElementById('tk').value.trim(); setKey(k || S.settings.tutorKey, document.getElementById('tm').value); alert('Saved.'); settings(); };
+SN.import = f => f && f.text().then(t => { try { const o = JSON.parse(t); if (o.v !== 2) throw 0; replaceState(o); say('Backup restored.'); location.hash = '#/'; } catch (e) { say('That file is not a Supernova backup.'); } });
+SN.restoreAuto = async d => { if (await ask(`Go back to your progress as it was on ${d}? Anything since then is replaced.`, 'Restore') && restoreBackup(d)) { say('Restored.'); location.hash = '#/'; } };
+SN.saveKey = () => { const k = document.getElementById('tk').value.trim(); setKey(k || S.settings.tutorKey, document.getElementById('tm').value); say('Saved.'); settings(); };
 SN.forgetKey = () => { setKey(''); settings(); };
 SN.theme = t => { S.settings.theme = t; save(); applyTheme(); };
-SN.reset = () => { if (confirm('Delete all progress in this browser?')) { resetAll(); location.hash = '#/welcome'; } };
+SN.reset = async () => { if (await ask('Delete all progress in this browser? This cannot be undone.', 'Delete everything')) { resetAll(); location.hash = '#/welcome'; } };
 
 // ---------- unit reviews and the final exam ----------
 const unitDone = (c, uid) => c.lessons.filter(l => l.unit === uid).every(l => passed(c.id, l.id));
@@ -1134,8 +1139,8 @@ async function peopleView(cid, name) {
 }
 
 // ---------- pilot study ----------
-SN.pilotJoin = () => { const v = (document.getElementById('pc').value || '').trim().toUpperCase(); if (!/^[A-Z0-9-]{3,20}$/.test(v)) return alert('Enter the participant code you were given.'); S.pilot = { code: v, start: today() }; save(); settings(); };
-SN.pilotLeave = () => { if (confirm('Leave the pilot?')) { S.pilot = null; save(); settings(); } };
+SN.pilotJoin = () => { const v = (document.getElementById('pc').value || '').trim().toUpperCase(); if (!/^[A-Z0-9-]{3,20}$/.test(v)) return say('Enter the participant code you were given.'); S.pilot = { code: v, start: today() }; save(); settings(); };
+SN.pilotLeave = async () => { if (await ask('Leave the pilot study?', 'Leave')) { S.pilot = null; save(); settings(); } };
 SN.pilotExport = () => {
   const lessons = {}; Object.entries(S.lessons).forEach(([k, v]) => { if (v.passed) { const d = new Date(v.passed).toLocaleDateString('en-CA'); lessons[d] = (lessons[d] || 0) + 1; } });
   const out = { study: 'supernova-pilot', v: 2, code: S.pilot.code, start: S.pilot.start, exported: today(), courses: S.enrolled, days: S.log, lessonsPassedByDay: lessons, unitScores: S.units, feedback: S.feedback.length,
@@ -1184,7 +1189,7 @@ async function weakView(arg) {
 SN.drillUnit = async (cid, uid) => {
   const c = await getCourse(cid), ls = c.lessons.filter(l => l.unit === uid && passed(cid, l.id));
   const items = shuffle(ls.flatMap(l => l.questions.map((q, i) => ({ lesson: l, q, i, key: `${cid}/${l.id}/${i}`, c, cid })).filter(x => !['explain', 'gen'].includes(x.q.type)))).slice(0, 10);
-  if (!items.length) return alert('Pass a lesson in this unit first.');
+  if (!items.length) return say('Pass a lesson in this unit first.');
   startTest(c, `Drill: ${c.units.find(u => u.id === uid).title}`, `${cid}/drill-${uid}`, items);
 };
 
@@ -1206,8 +1211,8 @@ function cardsView(mode) {
   ${S.cards.length ? `<h2 class="sub">All cards (${S.cards.length})</h2><div class="rows cards">${S.cards.map((x, i) => `<div class="row"><div><b>${esc(x.q)}</b><p class="muted">${esc(x.a)}${x.t ? ' · ' + esc(x.t) : ''}${x.st ? ' · next ' + new Date(x.st.due).toLocaleDateString() : ' · new'}</p></div><button class="linkbtn" onclick="SN.delCard(${i})">Delete</button></div>`).join('')}</div>` : ''}`);
 }
 SN.addCard = () => { const q = document.getElementById('cq').value.trim(), a = document.getElementById('ca').value.trim(), t = document.getElementById('ct').value.trim();
-  if (!q || !a) return alert('Write both a front and a back.'); S.cards = S.cards || []; S.cards.unshift({ id: Date.now().toString(36), q, a, t, st: null }); save(); cardsView(); };
-SN.delCard = i => { if (!confirm('Delete this card?')) return; S.cards.splice(i, 1); save(); cardsView(); };
+  if (!q || !a) return say('Write both a front and a back.'); S.cards = S.cards || []; S.cards.unshift({ id: Date.now().toString(36), q, a, t, st: null }); save(); cardsView(); };
+SN.delCard = async i => { if (!(await ask('Delete this card?', 'Delete'))) return; S.cards.splice(i, 1); save(); cardsView(); };
 function renderCard() {
   const x = CD.list[CD.i];
   if (!x) { page('', `<h1>Cards done</h1><p class="lead">You reviewed ${CD.list.length} card${CD.list.length === 1 ? '' : 's'}.</p><a class="btn" href="#/cards">Back to your cards</a>`); return; }
@@ -1240,12 +1245,12 @@ function signinView() {
   const m = mode(), show = ['history', 'world-geography', 'economics', 'astronomy'].filter(course);
   page('', `<section class="signin">
   <div class="sihero">${skySVG(show, { seed: 'signin', label: false, H: 260, lit: (c, l, i) => seeded(c.id + l.id)() < 0.45 })}
-    <div class="sitext"><h1 class="siname"><svg class="mark simark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</h1><p>Learn how the world works, one idea at a time: history, places, science, money and more, ${INDEX.filter(c => !c.merged).reduce((t, c) => t + c.lessons.length, 0).toLocaleString()} lessons in all.</p></div></div>
+    <div class="sitext"><h1 class="siname"><svg class="mark simark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</h1><p>Learn how the world works, one idea at a time: history, places, science, money and more: ${siteCount().courses} courses and ${siteCount().lessons.toLocaleString()} lessons.</p></div></div>
   <div class="who">
-    <div class="whocard"><h2>Continue as a guest</h2><p class="muted">Start learning straight away, no account needed. Your progress is saved in this browser.</p><button class="btn big" onclick="SN.asGuest()">Continue as guest</button></div>
-    <form class="whocard admin" onsubmit="SN.asAdmin(event)"><h2>Admin sign-in</h2><p class="muted">For the registered admin only. Unlocks every lesson, level and Premium course, and the admin dashboard.</p>
+    <div class="whocard"><h2>Start learning</h2><p class="muted">No account needed. Your progress is saved in this browser.</p><button class="btn big" onclick="SN.asGuest()">Start learning</button></div>
+    <details class="adminx"><summary>Admin</summary><form class="whocard admin" onsubmit="SN.asAdmin(event)"><h2>Admin sign-in</h2><p class="muted">For the registered admin only. Unlocks every lesson, level and Premium course, and the admin dashboard.</p>
       <label for="aem">Admin email</label><input id="aem" type="email" autocomplete="username" required>
-      <label for="apc">Passcode</label><input id="apc" type="password" autocomplete="current-password" required><button class="btn ghost" type="submit">Sign in as admin</button><p id="aerr" class="err" role="alert"></p></form>
+      <label for="apc">Passcode</label><input id="apc" type="password" autocomplete="current-password" required><button class="btn ghost" type="submit">Sign in as admin</button><p id="aerr" class="err" role="alert"></p></form></details>
   </div>${m.who ? `<p class="muted sinote">You are signed in as ${m.who === 'admin' ? 'admin' : m.who === 'preview' ? 'admin (previewing)' : 'a guest'}. <a href="#/">Back to Supernova</a></p>` : ''}</section>`, 'signwrap');
 }
 let tries = 0, waitUntil = 0;

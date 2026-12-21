@@ -1,3 +1,4 @@
+import { say } from './play.js';
 // World Religions reference: religions in depth, scripture lists drilled until complete, trees, timeline, figures, texts.
 import { S, save, getRef, logToday } from './core.js';
 import { esc, tree } from './visuals.js';
@@ -101,5 +102,5 @@ export function drillAPI(SN) {
   SN.dpick = j => { if (DQ.res) return; DQ.pick = j; danswer(j === DQ.q.i); };
   SN.dtype = v => { if (DQ.res) return; const a = DQ.c.items[DQ.q.i][0].toLowerCase().replace(/[^a-z0-9]/g, ''), b = v.toLowerCase().replace(/[^a-z0-9]/g, ''); danswer(!!b && (a === b || a.replace(/\(.*?\)/g, '').startsWith(b) && b.length >= Math.min(5, a.length))); };
   SN.dnext = () => { DQ.last = DQ.q.i; DQ.q = null; DQ.res = null; renderDrill(); };
-  SN.rtap = i => { const R = DQ.rc, p = D(DQ.c.id); if (i !== R.pos) { R.err++; p.m[R.pos] = 0; save(); alert('Next is ' + DQ.c.items[R.pos][0]); } R.pos++; renderDrill(); };
+  SN.rtap = i => { const R = DQ.rc, p = D(DQ.c.id); if (i !== R.pos) { R.err++; p.m[R.pos] = 0; save(); say('Next is ' + DQ.c.items[R.pos][0]); } R.pos++; renderDrill(); };
 }

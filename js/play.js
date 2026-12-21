@@ -75,5 +75,18 @@ export function toast(title, body, kind = '') {
   const el = document.createElement('div'); el.className = `toast ${kind}`;
   el.innerHTML = `<b>${esc(title)}</b>${body ? `<span>${esc(body)}</span>` : ''}`;
   box.appendChild(el); requestAnimationFrame(() => el.classList.add('in'));
-  setTimeout(() => { el.classList.remove('in'); setTimeout(() => el.remove(), 400); }, kind === 'big' ? 4200 : 1800);
+  setTimeout(() => { el.classList.remove('in'); setTimeout(() => el.remove(), 400); }, kind === 'big' ? 4200 : kind === 'note' ? 3800 : 1800);
 }
+// In-page replacements for alert() and confirm(), which Claude's viewer blocks: a short note, and a yes/no box that returns a promise.
+export const say = msg => toast(msg, '', 'note');
+export function ask(msg, yes = 'Yes', no = 'Cancel') {
+  return new Promise(done => {
+    const back = document.createElement('div'); back.className = 'askback';
+    back.innerHTML = `<div class="askbox" role="alertdialog" aria-modal="true" aria-labelledby="askmsg"><p id="askmsg">${esc(msg)}</p><div class="askbtns"><button class="btn ghost" data-v="0">${esc(no)}</button><button class="btn" data-v="1">${esc(yes)}</button></div></div>`;
+    const prev = document.activeElement, end = v => { back.remove(); document.removeEventListener('keydown', key); if (prev && prev.focus) prev.focus(); done(v); };
+    const key = e => { if (e.key === 'Escape') end(false); };
+    back.addEventListener('click', e => { if (e.target === back) end(false); const b = e.target.closest('button[data-v]'); if (b) end(b.dataset.v === '1'); });
+    document.addEventListener('keydown', key); document.body.appendChild(back); back.querySelector('button[data-v="1"]').focus();
+  });
+}
+if (typeof window !== 'undefined') { window.say = say; window.ask = ask; }

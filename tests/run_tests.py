@@ -60,7 +60,7 @@ async def main():
         # 3. a fresh learner: pick a course, take the first lesson, miss one question, retry, pass
         await pg.evaluate(CLR); await pg.goto(base); await pg.wait_for_timeout(400)
         check(await pg.evaluate("location.hash") == '#/welcome', 'a new visitor lands on the course picker')
-        await pg.click('.lcard >> nth=0'); await pg.click('text=Start learning'); await pg.wait_for_timeout(300)
+        await pg.click('.lcard >> nth=0'); await pg.click('#pickgo'); await pg.wait_for_timeout(300)
         check(await pg.evaluate("location.hash") == '#/setup', 'after picking courses, a new learner sets a daily goal')
         await pg.click('.choice >> nth=0'); await pg.click('text=Start my first session'); await pg.wait_for_timeout(600)
         st0 = json.loads(await pg.evaluate("localStorage.getItem('supernova-v2')"))
@@ -275,11 +275,13 @@ async def main():
 
         # 6b. guest or admin: the sign-in screen, a wrong passcode, admin unlocks, the new-visitor preview
         await pg.evaluate("localStorage.removeItem('supernova-mode')"); await pg.goto(base + '#/c/history'); await pg.reload(); await pg.wait_for_timeout(400)
-        check(await pg.locator('text=Continue as guest').count() == 1, 'sign-in: a first visit asks guest or admin')
+        check(await pg.locator('.whocard button:has-text("Start learning")').count() == 1, 'sign-in: a first visit has one clear way in')
+        check(not await pg.locator('#aem').is_visible(), 'sign-in: the admin form stays folded away')
+        await pg.click('.adminx summary'); await pg.wait_for_timeout(200)
         await pg.fill('#aem', 'someone@example.com'); await pg.fill('#apc', 'not-the-passcode'); await pg.click('text=Sign in as admin'); await pg.wait_for_timeout(300)
         check('not the registered admin' in await pg.inner_text('#aerr'), 'sign-in: only the registered admin email is accepted')
         check(await pg.evaluate("localStorage.getItem('supernova-mode')") is None, 'sign-in: a refused admin sign-in leaves you signed out')
-        await pg.click('text=Continue as guest'); await pg.wait_for_timeout(600)
+        await pg.click('.whocard button:has-text("Start learning")'); await pg.wait_for_timeout(600)
         check(await pg.evaluate("JSON.parse(localStorage.getItem('supernova-mode')).who") == 'guest' and await pg.locator('.modebar').count() == 0, 'sign-in: guests get the normal site, with no admin bar')
         last = index[[c['id'] for c in index].index('history')]['lessons'][-1]['id']
         await pg.goto(base + f'#/c/history/{last}'); await pg.wait_for_timeout(400)
@@ -301,6 +303,21 @@ async def main():
             await pg.goto(base + h); await pg.wait_for_timeout(150)
             if await pg.evaluate('document.documentElement.scrollWidth > innerWidth + 1'): over.append(h)
         check(not over, 'no sideways scrolling on a phone' + (': ' + ', '.join(over) if over else ''))
+
+        # 7b. a first visit on a phone: sign in, pick a course, and the start button can really be tapped (nothing sits on top of it)
+        dlg = []; pg.on('dialog', lambda d: (dlg.append(d.message), asyncio.ensure_future(d.dismiss())))
+        await pg.evaluate("localStorage.clear()"); await pg.goto(base + '#/'); await pg.reload(); await pg.wait_for_timeout(500)
+        await pg.click('.whocard button:has-text("Start learning")'); await pg.wait_for_timeout(700)
+        def tappable(sel): return pg.evaluate("s => { const b = document.querySelector(s); if (!b) return 'missing'; b.scrollIntoView({block: 'center'}); const r = b.getBoundingClientRect(), e = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return e && (e === b || b.contains(e)) ? 'ok' : 'covered by ' + (e ? (e.closest('[class]') || e).className : 'nothing'); }", sel)
+        await pg.click('#pickgo', force=True); await pg.wait_for_timeout(300)
+        check(await pg.locator('.toast.note').count() >= 1 and not dlg, 'phone: starting with nothing picked explains itself in the page, with no browser pop-up')
+        await pg.locator('.lcard[aria-pressed]').first.click(); await pg.wait_for_timeout(200)
+        check(await pg.locator('.lcard.sel .pickd').count() >= 1 and 'Start with 1 course' in await pg.inner_text('#pickgo'), 'phone: a picked course is marked and the button says what it will do')
+        r = await tappable('#pickgo')
+        check(r == 'ok', 'phone: the start button is not covered by the tab bar (' + r + ')')
+        await pg.click('#pickgo'); await pg.wait_for_timeout(600)
+        check('#/setup' in pg.url or pg.url.endswith('#/'), 'phone: tapping start begins the course')
+        check(not dlg, 'no browser pop-ups anywhere (Claude blocks them)' + (': ' + dlg[0] if dlg else ''))
         check(not errs, 'no errors in the browser console' + (': ' + '; '.join(errs[:3]) if errs else ''))
         await b.close()
 

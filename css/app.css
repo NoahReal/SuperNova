@@ -809,3 +809,31 @@ p.gcur{padding-left:.6rem;margin-left:-.6rem}
 @media (prefers-reduced-motion:no-preference){.citymap .cty.on .halo{animation:chalo 1.8s ease-out infinite}}
 @keyframes chalo{0%{opacity:.6;transform:scale(.4)}100%{opacity:0;transform:scale(1.6)}}
 .gcity .gsvg svg{max-height:32vh}
+/* in-page confirm box (Claude's viewer blocks the browser's own) */
+.askback{position:fixed;inset:0;z-index:60;background:rgba(10,16,28,.45);display:flex;align-items:center;justify-content:center;padding:20px}
+.askbox{background:var(--card);color:var(--ink);border-radius:14px;padding:20px 22px;max-width:380px;width:100%;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.askbox p{margin:0 0 16px;font-size:1.02rem;line-height:1.45}
+.askbtns{display:flex;justify-content:flex-end;gap:10px}.askbtns .btn{min-height:44px}
+.toast.note{max-width:min(92vw,420px)}
+/* picking courses: a clear "Picked" state, and a start button that says what it will do */
+.lcard .pickd{display:none;position:absolute;top:8px;left:8px;background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.lcard.sel .pickd{display:inline-block}
+.lcard.sel{outline:3px solid var(--accent);outline-offset:-2px;background:color-mix(in srgb,var(--accent) 9%,var(--card))}
+.lcard.sel .box{background:var(--accent)}
+.lcard.sel .box::after{content:'';position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.lcard .box{box-shadow:none!important}
+.startbar .btn[aria-disabled=true]{opacity:.55}
+.startbar{z-index:21;border-top:1px solid var(--line)}
+/* phones: the tab bar is fixed at the bottom, so anything that sticks to the bottom sits above it */
+@media (max-width:700px){
+  .startbar{bottom:calc(61px + env(safe-area-inset-bottom));padding:10px 0}
+  .startbar .btn{flex:1}
+  #toasts{bottom:calc(84px + env(safe-area-inset-bottom))}
+}
+/* sign-in: one clear way in; admin sign-in folded into a small link */
+.who{grid-template-columns:minmax(0,440px)!important;justify-content:center}
+.adminx{text-align:center;margin-top:6px}
+.adminx summary{display:inline-block;cursor:pointer;color:var(--mute);font-size:13px;opacity:.75;padding:8px 12px;list-style:none}
+.adminx summary::-webkit-details-marker{display:none}
+.adminx[open] summary{opacity:1}
+.adminx .whocard{text-align:left;margin-top:8px}
