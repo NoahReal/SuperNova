@@ -38,25 +38,9 @@ Inflation: Prices rise.
 
 Petrodollar: Dollar demand.
 
-Bitcoin: Blockchain.
-
-Metro oldest: The Tube.
-
 ## Watch out for
 
-Exchange rate: Interest.
-
-Floating rate: Fixed.
-
-Peg: Floating.
-
-Inflation: Strengthens.
-
-Petrodollar: Euro.
-
 Bitcoin: Central bank.
-
-Metro oldest: Paris.
 
 ## Questions
 
@@ -64,43 +48,42 @@ Type: recall
 Q: What is an exchange rate?
 A: The price of one currency in another.
 Choices: 50 states and the 13 original colonies. ; Share of operating costs covered by fares.
-Why: Floating or fixed. Interest.
+Why: Floating or fixed.
 
 Type: recall
 Q: What is a floating exchange rate?
 A: A rate set by market supply and demand.
 Choices: 50 states and the 13 original colonies. ; Rail transit with lighter capacity than metro.
-Why: Canada's dollar. Fixed.
+Why: Canada's dollar.
 
 Type: short
 Q: What is a currency peg?
 A: Fixing a currency's value to another.
 Choices: The yen. ; Dense mixed-use development near stations.
-Why: Hong Kong dollar. Floating.
+Why: Hong Kong dollar.
 
 Type: short
 Q: Why does inflation hurt currency value?
 A: It erodes purchasing power.
 Choices: The Canadian two-dollar coin. ; 24-hour service and many stations.
-Why: Prices rise. Strengthens.
+Why: Prices rise.
 
 Type: short
 Q: What is the petrodollar?
 A: Oil sales priced in US dollars.
 Choices: The loonie. ; The Canadian two-dollar coin.
-Why: Dollar demand. Euro.
+Why: Dollar demand.
 
 Type: short
 Q: What is bitcoin?
 A: A decentralized digital currency.
 Choices: Fixing a currency's value to another. ; Atlanta Hartsfield-Jackson.
-Why: Blockchain. Central bank.
+Why: Central bank.
 
 Type: short
 Q: Which is the world's oldest metro system?
 A: The London Underground, opened 1863.
 Choices: A decentralized digital currency. ; The Canadian two-dollar coin.
-Why: The Tube. Paris.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Exchange rate, Floating rate, Peg, Inflation).

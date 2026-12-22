@@ -9,8 +9,6 @@ visuals: photo:Gel electrophoresis | links
 
 In this lesson: Mutation, Gel electrophoresis, Innate immunity, Adaptive immunity, Antibodies, Vaccines and mRNA vaccines.
 
-From DNA to proteins to heredity to how your body recognizes and fights invaders.
-
 ## The basic idea
 
 What are the types of point mutation? Silent, missense and nonsense.

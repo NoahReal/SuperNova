@@ -9,8 +9,6 @@ visuals: photo:Photograph | links
 
 In this lesson: bio, geo, hydro, aero, photo, phon, graph and scope.
 
-Decode thousands of English words by learning the Latin and Greek pieces they are built from.
-
 ## The basic idea
 
 What does the root bio mean? Life.

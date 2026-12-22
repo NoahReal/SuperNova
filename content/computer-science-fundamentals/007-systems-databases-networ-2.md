@@ -34,8 +34,6 @@ TCP/IP: IP handles addressing and routing.
 
 DNS: Works like a phone book.
 
-HTTP and HTTPS: Uses TLS.
-
 Public key cryptography: Used to exchange session keys.
 
 CPU, RAM, disk: Programs load from disk into RAM so the CPU can reach them quickly.
@@ -82,7 +80,7 @@ Type: short
 Q: What does HTTPS add to HTTP?
 A: Encryption and server authentication.
 Choices: Atomicity, consistency, isolation and durability. ; Translates domain names into IP addresses.
-Why: Uses TLS. Does not guarantee a site is trustworthy.
+Why: Does not guarantee a site is trustworthy.
 
 Type: recall
 Q: How does public key cryptography let strangers communicate securely?

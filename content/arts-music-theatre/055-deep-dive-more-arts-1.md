@@ -10,8 +10,6 @@ photo_from: art-history-music/deep-dive-more-arts-1
 
 In this lesson: Linear perspective, Cubism, Pop art, Gothic cathedrals, Classical music periods, Sonata form, Beethoven and Jazz origins.
 
-The movements, masters and masterpieces of art and the musical forms, theory and eras behind them.
-
 ## The basic idea
 
 What did linear perspective change in painting? It created realistic depth on a flat surface.
@@ -34,17 +32,11 @@ Where did jazz originate? New Orleans among African American communities.
 
 Linear perspective: Brunelleschi developed it.
 
-Cubism: Picasso and Braque.
-
-Pop art: Warhol.
-
 Gothic cathedrals: Allowed tall windows.
 
 Classical music periods: Bach, Mozart, Beethoven.
 
 Sonata form: Structure of many symphonies.
-
-Beethoven: Ninth Symphony.
 
 Jazz origins: Blends blues and ragtime.
 
@@ -52,15 +44,11 @@ Jazz origins: Blends blues and ragtime.
 
 Linear perspective: Rules can be bent for effect.
 
-Cubism: Abstract.
-
 Pop art: Questions fine art.
 
 Gothic cathedrals: Costly and slow.
 
 Classical music periods: Boundaries blur.
-
-Sonata form: Flexible.
 
 Beethoven: Revolutionised the symphony.
 
@@ -78,13 +66,12 @@ Type: recall
 Q: What was Cubism?
 A: Showing subjects from multiple viewpoints in fragmented forms.
 Choices: From blues, country and rhythm and blues in the 1950s. ; He bridged Classical and Romantic styles while composing despite deafness.
-Why: Picasso and Braque. Abstract.
 
 Type: short
 Q: What did Pop Art use?
 A: Imagery from advertising and mass culture.
 Choices: A twelve-bar form with expressive melodies. ; New Orleans among African American communities.
-Why: Warhol. Questions fine art.
+Why: Questions fine art.
 
 Type: recall
 Q: What features define Gothic architecture?
@@ -102,13 +89,13 @@ Type: short
 Q: What is sonata form?
 A: Exposition, development and recapitulation.
 Choices: The Bronx in the 1970s. ; A twelve-bar form with expressive melodies.
-Why: Structure of many symphonies. Flexible.
+Why: Structure of many symphonies.
 
 Type: recall
 Q: Why is Beethoven pivotal?
 A: He bridged Classical and Romantic styles while composing despite deafness.
 Choices: A seven-note pattern with specific whole and half steps. ; Showing subjects from multiple viewpoints in fragmented forms.
-Why: Ninth Symphony. Revolutionised the symphony.
+Why: Revolutionised the symphony.
 
 Type: short
 Q: Where did jazz originate?

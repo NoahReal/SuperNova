@@ -51,8 +51,6 @@ Journal: Skipping the balance.
 
 Ledger: Calling it a journal.
 
-Adjusting entries: Skipping them.
-
 Accrued expense: Recording it when paid.
 
 Prepaid expense: Expensing immediately.
@@ -83,7 +81,7 @@ Type: recall
 Q: Why are adjusting entries needed?
 A: To record accruals and deferrals so periods are correct.
 Choices: The three components of manufacturing product cost. ; Actual results better than budget, like lower cost.
-Why: They align with accrual accounting. Skipping them.
+Why: They align with accrual accounting.
 
 Type: recall
 Q: What is an accrued expense?

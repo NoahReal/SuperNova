@@ -17,15 +17,15 @@ The largest countries with no land border: Australia, Madagascar, Japan, Philipp
 
 Australia shares no land border with any country; it is surrounded by sea.
 
-Madagascar shares no land border with any country; it is surrounded by sea.
+Madagascar is an island nation, with no land borders.
 
-Japan shares no land border with any country; it is surrounded by sea.
+Japan has no land neighbours: every border is at sea.
 
-Philippines shares no land border with any country; it is surrounded by sea.
+Philippines has no land neighbours: every border is at sea.
 
-New Zealand shares no land border with any country; it is surrounded by sea.
+New Zealand has no land neighbours: every border is at sea.
 
-Cuba shares no land border with any country; it is surrounded by sea.
+Cuba is an island nation, with no land borders.
 
 ## Going deeper
 
@@ -47,7 +47,7 @@ Taiwan: capital Taipei, 36,193 km², in Eastern Asia.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, Australia is the largest, at 7,692,024 km², and Taiwan the smallest, at 36,193 km². Africa, Americas, Asia, Europe and Oceania each have at least one.
 
 ## Questions
 
@@ -69,28 +69,28 @@ Q: Which country is highlighted on the map?
 Map: Madagascar
 A: Madagascar
 Choices: Cuba ; New Zealand ; Australia
-Why: Madagascar. Madagascar shares no land border with any country; it is surrounded by sea.
+Why: Madagascar. Madagascar is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Japan
 A: Japan
 Choices: Madagascar ; Taiwan ; New Zealand
-Why: Japan. Japan shares no land border with any country; it is surrounded by sea.
+Why: Japan. Japan has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Philippines
 A: Philippines
 Choices: Iceland ; Madagascar ; Taiwan
-Why: Philippines. Philippines shares no land border with any country; it is surrounded by sea.
+Why: Philippines. Philippines has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: New Zealand
 A: New Zealand
 Choices: Iceland ; Philippines ; Cuba
-Why: New Zealand. New Zealand shares no land border with any country; it is surrounded by sea.
+Why: New Zealand. New Zealand has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which of these does NOT belong in this lesson's group: Japan, Madagascar and Pakistan?

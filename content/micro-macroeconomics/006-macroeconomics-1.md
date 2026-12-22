@@ -9,8 +9,6 @@ visuals: photo:Unemployment | links
 
 In this lesson: GDP, Inflation, Unemployment types, Fiscal policy, Monetary policy, Multiplier effect, Business cycle and Keynes vs classical.
 
-The core toolkit of economics: how prices form, how firms behave, why markets fail, and how whole economies grow, cycle and are managed.
-
 ## The basic idea
 
 What does GDP measure? The market value of final goods and services produced in a country in a period.

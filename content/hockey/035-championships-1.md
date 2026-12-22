@@ -9,8 +9,6 @@ visuals: cmap:Stanley Cup (NHL) 1941-42 ; Stanley Cup (NHL) 1942-43 ; Stanley Cu
 
 In this lesson: Stanley Cup (NHL) 1941-42, Stanley Cup (NHL) 1942-43, Stanley Cup (NHL) 1943-44, Stanley Cup (NHL) 1944-45, Stanley Cup (NHL) 1945-46, Stanley Cup (NHL) 1946-47, Stanley Cup (NHL) 1947-48, Stanley Cup (NHL) 1948-49, Stanley Cup (NHL) 1949-50, Stanley Cup (NHL) 1950-51 and Stanley Cup (NHL) 1951-52.
 
-Canada's game: six a side on ice, three 20-minute periods. The NHL's Stanley Cup is the oldest trophy in North American pro sport. Master the Original Six, the greats (Gretzky, Orr, Howe, Lemieux, Crosby, McDavid), then international hockey and the rules.
-
 ## The basic idea
 
 Who was the winner of Stanley Cup (NHL) 1941-42? Toronto Maple Leafs.
@@ -24,6 +22,8 @@ Who was the winner of Stanley Cup (NHL) 1944-45? Toronto Maple Leafs.
 Who was the winner of Stanley Cup (NHL) 1945-46? Montreal Canadiens.
 
 Who was the winner of Stanley Cup (NHL) 1946-47? Toronto Maple Leafs.
+
+## More to know
 
 Who was the winner of Stanley Cup (NHL) 1947-48? Toronto Maple Leafs.
 

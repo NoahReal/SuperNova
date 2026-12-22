@@ -49,10 +49,6 @@ Machiavelli: Calling it a moral guide.
 
 Spinoza: Calling him an atheist simply.
 
-Leibniz: Crediting Spinoza.
-
-Rousseau: Mixing with Locke.
-
 ## Questions
 
 Type: recall
@@ -83,13 +79,13 @@ Type: recall
 Q: What was Leibniz's optimism?
 A: This is the best of all possible worlds.
 Choices: The underlying natural way of the universe. ; Evil is the absence of good rather than a substance.
-Why: Voltaire mocked it. Crediting Spinoza.
+Why: Voltaire mocked it.
 
 Type: recall
 Q: What did Rousseau argue in The Social Contract?
 A: Legitimate authority rests on the general will.
 Choices: Traditional religious foundations of morality have lost credibility. ; Ren (humaneness), li (ritual propriety) and filial piety.
-Why: It influenced revolutions. Mixing with Locke.
+Why: It influenced revolutions.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Augustine, Aquinas, Machiavelli, Spinoza).

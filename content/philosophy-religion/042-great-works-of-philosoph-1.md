@@ -9,8 +9,6 @@ visuals: photo:Politics | links
 
 In this lesson: The Republic, Apology, Nicomachean Ethics, Politics, Meditations, Consolation of Philosophy and The Prince.
 
-Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
-
 ## The basic idea
 
 Which work is this: The ideal city, philosopher-kings, the allegory of the cave. The Republic.
@@ -20,6 +18,8 @@ Which work is this: Socrates' defence at his trial: "the unexamined life is not 
 Which work is this: Virtue as the mean between extremes; friendship. Nicomachean Ethics.
 
 Which work is this: Types of constitution. Politics.
+
+## More to know
 
 Which work is this: Duty, impermanence, control what you can. Meditations.
 

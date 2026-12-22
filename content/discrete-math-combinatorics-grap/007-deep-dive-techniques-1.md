@@ -9,8 +9,6 @@ visuals: cmap:Permutations ; Combinations ; Pigeonhole ; Induction ; Graph | lin
 
 In this lesson: Permutations, Combinations, Pigeonhole, Induction and Graph.
 
-Counting, logic, networks and proofs: the math behind computing, cryptography and optimization.
-
 ## The basic idea
 
 How many ways can 5 distinct items be arranged in a line? 5 factorial, which is 120.

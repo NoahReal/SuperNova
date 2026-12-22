@@ -9,8 +9,6 @@ visuals: photo:Kelly criterion | links
 
 In this lesson: Expected value, Fermi estimation, Law of large numbers, Kelly criterion, Birthday paradox and Mean, median, mode.
 
-Base rates, Bayes, sampling, causation, estimation and biases: the toolkit for thinking clearly under uncertainty.
-
 ## The basic idea
 
 How do you compute expected value? Multiply each outcome by its probability and sum.

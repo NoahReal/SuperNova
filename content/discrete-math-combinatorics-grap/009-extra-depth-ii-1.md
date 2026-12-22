@@ -9,8 +9,6 @@ visuals: photo:Intersection | links
 
 In this lesson: Sets, Intersection, Complement, Cardinality, Power set, Inclusion-exclusion, Rule of product and Rule of sum.
 
-Counting, logic, networks and proofs: the math behind computing, cryptography and optimization.
-
 ## The basic idea
 
 What is the union of two sets? All elements in either set.
@@ -59,12 +57,6 @@ Cardinality: Counting duplicates.
 
 Power set: Using n squared.
 
-Inclusion-exclusion: Adding only.
-
-Rule of product: Adding.
-
-Rule of sum: Multiplying.
-
 ## Questions
 
 Type: short
@@ -101,19 +93,19 @@ Type: recall
 Q: What is inclusion-exclusion?
 A: Counting unions by adding sets and subtracting overlaps.
 Choices: Everything in the universe not in the set. ; A relation that is reflexive, symmetric and transitive.
-Why: It avoids double counting. Adding only.
+Why: It avoids double counting.
 
 Type: recall
 Q: What is the multiplication principle?
 A: If tasks have m and n ways, doing both has m times n ways.
 Choices: 30, which is 5 factorial divided by 2 factorial times 2 factorial. ; The expansion of (a + b)^n with coefficients n choose k.
-Why: It counts sequences. Adding.
+Why: It counts sequences.
 
 Type: recall
 Q: What is the addition principle?
 A: If tasks cannot occur together, ways add.
 Choices: Binomial coefficients, each the sum of the two above. ; n factorial divided by k factorial times n minus k factorial.
-Why: It counts alternatives. Multiplying.
+Why: It counts alternatives.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sets, Intersection, Complement, Cardinality).

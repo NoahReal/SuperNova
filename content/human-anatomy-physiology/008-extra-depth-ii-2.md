@@ -32,37 +32,11 @@ What does stomach acid do? Kills microbes and aids protein digestion.
 
 Red cells: No nucleus.
 
-White cells: Immune.
-
-Platelets: Fragments.
-
 Lungs: Thin walls.
 
 Diaphragm: Main muscle.
 
 Breathing control: Not low oxygen.
-
-Digestion: Villi.
-
-Stomach: Pepsin.
-
-## Watch out for
-
-Red cells: Defence.
-
-White cells: Carry O2.
-
-Platelets: Oxygen.
-
-Lungs: Bronchi.
-
-Diaphragm: Digests.
-
-Breathing control: Hunger.
-
-Digestion: Stomach.
-
-Stomach: Fat.
 
 ## Questions
 
@@ -70,49 +44,45 @@ Type: short
 Q: What do red blood cells carry?
 A: Oxygen using hemoglobin.
 Choices: Defend against infection. ; Four.
-Why: No nucleus. Defence.
+Why: No nucleus.
 
 Type: short
 Q: What do white blood cells do?
 A: Defend against infection.
 Choices: Metabolism. ; Chemical messengers regulating body functions.
-Why: Immune. Carry O2.
 
 Type: short
 Q: What are platelets for?
 A: Blood clotting.
 Choices: Detoxifies, makes bile and stores glycogen. ; Blood flow between heart and lungs.
-Why: Fragments. Oxygen.
 
 Type: short
 Q: Where does gas exchange occur in lungs?
 A: Alveoli.
 Choices: Adrenaline and cortisol. ; Coordinates movement and balance.
-Why: Thin walls. Bronchi.
+Why: Thin walls.
 
 Type: short
 Q: What does the diaphragm do?
 A: Contracts to draw air into lungs.
 Choices: Metabolism. ; The small intestine.
-Why: Main muscle. Digests.
+Why: Main muscle.
 
 Type: short
 Q: What triggers the urge to breathe?
 A: Rising carbon dioxide in blood.
 Choices: Blood clotting. ; Digestive enzymes and insulin.
-Why: Not low oxygen. Hunger.
+Why: Not low oxygen.
 
 Type: short
 Q: Where does most nutrient absorption occur?
 A: The small intestine.
 Choices: Kills microbes and aids protein digestion. ; The gap where neurons communicate.
-Why: Villi. Stomach.
 
 Type: short
 Q: What does stomach acid do?
 A: Kills microbes and aids protein digestion.
 Choices: Protection, temperature control and sensation. ; Adrenaline and cortisol.
-Why: Pepsin. Fat.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Red cells, White cells, Platelets, Lungs).

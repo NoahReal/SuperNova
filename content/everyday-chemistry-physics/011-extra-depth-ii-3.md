@@ -48,15 +48,11 @@ Sound: Space is a near vacuum.
 
 ## Watch out for
 
-Acids: Saying 9.
-
 Bleach mixing: Assuming stronger cleaning.
 
 Static: Blaming magnetism.
 
 Battery: Storing electricity as such.
-
-AC vs DC: Reversing them.
 
 Circuit: Saying current rises.
 
@@ -70,7 +66,7 @@ Type: short
 Q: What is the pH of lemon juice?
 A: About 2.
 Choices: They extend stopping time, reducing force. ; Lower pressure lowers boiling point.
-Why: It is acidic. Saying 9.
+Why: It is acidic.
 
 Type: short
 Q: Why must bleach and ammonia not be mixed?
@@ -94,7 +90,7 @@ Type: recall
 Q: What is the difference between AC and DC?
 A: AC reverses direction, DC flows one way.
 Choices: A buildup of electric charge from friction. ; You get two smaller magnets with both poles.
-Why: Grids use AC. Reversing them.
+Why: Grids use AC.
 
 Type: short
 Q: Why do bulbs in series dim when you add more?

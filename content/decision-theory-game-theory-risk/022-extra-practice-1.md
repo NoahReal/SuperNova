@@ -30,10 +30,6 @@ Valid vs sound: Argument evaluation.
 
 Modus ponens: Basic inference.
 
-Ad hominem: Debate.
-
-Expected value: Decision analysis.
-
 Decision tree: Structure decisions.
 
 ## Watch out for
@@ -66,13 +62,13 @@ Type: recall
 Q: What is an ad hominem fallacy?
 A: Attacking the person rather than their argument.
 Choices: Value depends on what you give up. ; Sum of each outcome times its probability.
-Why: Debate. Dismissing all criticism of character as fallacy.
+Why: Dismissing all criticism of character as fallacy.
 
 Type: recall
 Q: How is expected value computed?
 A: Sum of each outcome times its probability.
 Choices: If P then Q, P, therefore Q. ; Valid means the conclusion follows, sound also needs true premises.
-Why: Decision analysis. Ignoring risk attitude.
+Why: Ignoring risk attitude.
 
 Type: recall
 Q: What does a decision tree show?

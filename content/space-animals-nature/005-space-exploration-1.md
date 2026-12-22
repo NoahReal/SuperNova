@@ -9,8 +9,6 @@ visuals: photo:Sputnik 1 | map:Canada | links
 
 In this lesson: Sputnik 1, Laika, Yuri Gagarin (Vostok 1), Alouette 1, Valentina Tereshkova, Apollo 11 and Apollo 13.
 
-The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
-
 ## The basic idea
 
 Sputnik 1: First artificial satellite.
@@ -20,6 +18,8 @@ Laika: First animal to orbit Earth.
 Yuri Gagarin (Vostok 1): First human in space.
 
 Alouette 1: Canada became the third nation with a satellite in orbit.
+
+## More to know
 
 Valentina Tereshkova: First woman in space.
 

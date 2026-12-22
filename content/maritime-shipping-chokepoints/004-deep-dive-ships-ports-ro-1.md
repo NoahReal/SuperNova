@@ -9,8 +9,6 @@ visuals: cmap:Panamax and Suezmax ; Port congestion ; Ship scrapping ; Bunker fu
 
 In this lesson: Panamax and Suezmax, Port congestion, Ship scrapping, Bunker fuel regulation, Charter parties, Baltic Dry Index and Tanker types.
 
-About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.
-
 ## The basic idea
 
 What do Panamax and Suezmax mean? Ship sizes that fit the Panama and Suez Canals.

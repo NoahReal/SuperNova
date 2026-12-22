@@ -9,8 +9,6 @@ visuals: cmap:Strawweight ; Flyweight ; Bantamweight ; Featherweight ; Lightweig
 
 In this lesson: Strawweight, Flyweight, Bantamweight, Featherweight, Lightweight and Welterweight.
 
-Combat sports range from boxing's centuries-old championship lineage to modern MMA, built on the UFC's mix of striking and grappling. Know the legends, the governing bodies, the disciplines and the weight classes.
-
 ## The basic idea
 
 Strawweight: Women's division in the UFC.
@@ -18,6 +16,8 @@ Strawweight: Women's division in the UFC.
 Flyweight: Smallest men's UFC division.
 
 Bantamweight: 118 lb boxing; 135 lb MMA.
+
+## More to know
 
 Featherweight: 126 lb boxing; 145 lb MMA.
 

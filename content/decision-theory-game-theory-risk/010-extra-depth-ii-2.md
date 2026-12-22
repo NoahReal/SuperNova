@@ -32,8 +32,6 @@ What does prospect theory say? People value gains and losses relative to a refer
 
 Signalling: It reduces information gaps.
 
-Screening: Insurers use it.
-
 Commitment: Burning bridges shows resolve.
 
 Tragedy of commons: It explains overfishing.
@@ -76,7 +74,7 @@ Type: recall
 Q: What is screening?
 A: Uninformed parties designing tests to reveal information.
 Choices: Cooperation yields the best result but needs trust. ; An outcome where no one can be better off without making someone worse off.
-Why: Insurers use it. Mixing with signalling.
+Why: Mixing with signalling.
 
 Type: short
 Q: Why can limiting your options help?

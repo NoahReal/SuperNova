@@ -35,8 +35,6 @@ Map scale: Needed for every map question.
 
 Hemispheres: Locating places.
 
-Continents: Basics.
-
 Climate vs weather: Common confusion.
 
 Physical vs human geography: Course overview.
@@ -44,8 +42,6 @@ Physical vs human geography: Course overview.
 Time zones: Used in logistics.
 
 ## Watch out for
-
-Latitude and longitude: Mixing them up.
 
 Map scale: Comparing distances on maps with different scales.
 
@@ -65,7 +61,7 @@ Type: recall
 Q: How do latitude and longitude work?
 A: Latitude measures north or south of the equator, longitude measures east or west of the prime meridian.
 Choices: The relationship between map distance and real distance. ; Climate is long-term average, weather is short-term conditions.
-Why: Basis of locating anything. Mixing them up.
+Why: Basis of locating anything.
 
 Type: recall
 Q: What does map scale tell you?
@@ -81,7 +77,7 @@ Why: Locating places. Assuming Canada is in the eastern hemisphere.
 Type: short
 Q: How many continents are conventionally recognised?
 A: Seven.
-Why: Basics. Counting Europe and Asia as one without noting it.
+Why: Counting Europe and Asia as one without noting it.
 
 Type: recall
 Q: What is the difference between climate and weather?

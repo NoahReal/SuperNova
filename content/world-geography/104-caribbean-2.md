@@ -112,21 +112,21 @@ Q: Which country is highlighted on the map?
 Map: Trinidad and Tobago
 A: Trinidad and Tobago
 Choices: Haiti ; Jamaica ; Antigua and Barbuda
-Why: Trinidad and Tobago shares no land border with any country; it is surrounded by sea.
+Why: Trinidad and Tobago is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Dominica
 A: Dominica
 Choices: Canada ; Jamaica ; Brazil
-Why: Dominica shares no land border with any country; it is surrounded by sea.
+Why: Dominica has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Saint Lucia
 A: Saint Lucia
 Choices: United States ; Brazil ; Dominican Republic
-Why: Saint Lucia shares no land border with any country; it is surrounded by sea.
+Why: Saint Lucia has no land neighbours: every border is at sea.
 
 Type: order
 Q: Put these countries in order from largest to smallest by area.
@@ -135,7 +135,7 @@ Why: Trinidad and Tobago: 5,130 km². Dominica: 751 km². Saint Lucia: 616 km².
 
 Type: explain
 Q: Describe where Trinidad and Tobago is and one thing that makes it distinctive.
-Model: Trinidad and Tobago shares no land border with any country; it is surrounded by sea. Its capital is Port of Spain. 
+Model: Trinidad and Tobago is an island nation, with no land borders. Its capital is Port of Spain. 
 
 Type: short
 Q: Which Caribbean country sits closest to South America and is rich in oil and gas?

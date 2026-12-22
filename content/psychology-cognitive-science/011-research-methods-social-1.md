@@ -9,8 +9,6 @@ visuals: photo:Milgram experiment | links
 
 In this lesson: Replication crisis, Milgram experiment, Stanford prison experiment, Bystander effect, Conformity, Correlation and causation and Placebo and blinding.
 
-How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom.
-
 ## The basic idea
 
 What is the replication crisis in psychology? Many published findings failed to reproduce when repeated.

@@ -7,7 +7,7 @@ visuals: flags:fr=France;de=Germany;nl=Netherlands;ch=Switzerland;be=Belgium | m
 
 ## Why it matters
 
-Western Europe: 8 countries, the largest 5 here. Learn each flag, capital and place on the map.
+Western Europe: 8 countries, the largest 5 here. The heart of the European Union, with several of its founding members and largest economies.
 
 ## The countries
 

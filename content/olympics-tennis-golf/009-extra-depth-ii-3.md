@@ -30,8 +30,6 @@ What are tennis points called? Love, 15, 30, 40.
 
 ## How it works
 
-French Open: Roland Garros.
-
 Nadal: King of clay.
 
 Federer: Men's record.
@@ -48,20 +46,6 @@ Scoring: Deuce at 40-40.
 
 ## Watch out for
 
-French Open: Grass.
-
-Nadal: 10.
-
-Federer: Four.
-
-Djokovic: Federer.
-
-Serena: 10.
-
-Margaret Court: Saying 23.
-
-Tiebreak: Deuce.
-
 Scoring: 1,2,3.
 
 ## Questions
@@ -70,44 +54,43 @@ Type: short
 Q: What surface is the French Open?
 A: Clay.
 Choices: Grass. ; One stroke under par.
-Why: Roland Garros. Grass.
 
 Type: short
 Q: How many French Opens did Nadal win?
 A: 14.
 Choices: 15. ; Montreal in 1976.
-Why: King of clay. 10.
+Why: King of clay.
 
 Type: short
 Q: How many Wimbledon titles did Federer win?
 A: Eight.
 Choices: 15. ; Michael Phelps with 23.
-Why: Men's record. Four.
+Why: Men's record.
 
 Type: short
 Q: Who holds the men's record for Grand Slam singles titles?
 A: Novak Djokovic.
 Also: Djokovic
 Choices: Montreal in 1976. ; A US-led boycott.
-Why: He holds the record (24 as of 2023). Federer.
+Why: He holds the record (24 as of 2023).
 
 Type: short
 Q: How many Grand Slam singles did Serena Williams win?
 A: 23.
 Choices: Montreal in 1976. ; 14.
-Why: Open era record. 10.
+Why: Open era record.
 
 Type: short
 Q: How many Slams did Margaret Court win?
 A: 24.
 Choices: One stroke over par. ; The home of golf in Scotland.
-Why: All-time record. Saying 23.
+Why: All-time record.
 
 Type: recall
 Q: What is a tennis tiebreak?
 A: A game played at 6-6 to decide a set.
 Choices: A team golf contest between the US and Europe. ; Australian Open, French Open, Wimbledon and US Open.
-Why: First to seven. Deuce.
+Why: First to seven.
 
 Type: short
 Q: What are tennis points called?

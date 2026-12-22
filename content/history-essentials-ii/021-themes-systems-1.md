@@ -9,8 +9,6 @@ visuals: photo:History of Mesopotamia | map:Greece ; China | links
 
 In this lesson: Silk Road exchange, Ancient Mesopotamia, Code of Hammurabi, Phoenician trade, Ancient Greece democracy, Punic Wars, Pax Romana and Decline of Han and Rome.
 
-The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.
-
 ## The basic idea
 
 What spread along the Silk Road? Silk, spices, religions, technologies and disease.

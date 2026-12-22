@@ -9,8 +9,6 @@ visuals: photo:Available seat miles | links
 
 In this lesson: Point-to-point, Cost per available seat mile, RASM and yield, Aircraft turnaround and Slot controls.
 
-How airlines really make money, why planes fly the routes they do, and what keeps thousands of aircraft from colliding.
-
 ## The basic idea
 
 Why do low-cost carriers favor point-to-point flying? Direct flights avoid connection costs and keep aircraft turning quickly at secondary airports.

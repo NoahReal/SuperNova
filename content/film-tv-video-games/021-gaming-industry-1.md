@@ -9,8 +9,6 @@ visuals: cmap:Nintendo ; Sony PlayStation ; Microsoft Xbox ; Tencent ; Ubisoft M
 
 In this lesson: Nintendo, Sony PlayStation, Microsoft Xbox, Tencent, Ubisoft Montreal, BioWare, Rockstar Toronto / Vancouver studios and Esports.
 
-The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
-
 ## The basic idea
 
 Nintendo: Kyoto; Mario, Zelda, Pokémon; Switch 2 launched in 2025.
@@ -20,6 +18,8 @@ Sony PlayStation: PS2 is the best-selling console ever (about 160 million).
 Microsoft Xbox: Bought Activision Blizzard for $69 billion (2023).
 
 Tencent: World's largest game company by revenue.
+
+## More to know
 
 Ubisoft Montreal: One of the world's biggest studios (Assassin's Creed).
 

@@ -42,15 +42,11 @@ Friction: Lubricants reduce it.
 
 Refrigerator: Uses energy.
 
-Bleach: Ventilate.
-
 Why salt melts ice: Corrosive to roads.
 
 Diffusion: Slow over long distances.
 
 Buoyancy: Overloading sinks them.
-
-Friction: Wear.
 
 ## Questions
 
@@ -64,7 +60,7 @@ Type: short
 Q: Why shouldn't you mix bleach and ammonia?
 A: It releases toxic chloramine gas.
 Choices: Hydrogen ions stimulate sour taste receptors. ; Iron reacting with oxygen and water.
-Why: Never mix cleaners. Ventilate.
+Why: Never mix cleaners.
 
 Type: recall
 Q: Why does salt melt ice?
@@ -88,7 +84,7 @@ Type: recall
 Q: Why is friction both useful and harmful?
 A: It lets us walk but wastes energy as heat.
 Choices: Frozen water forms a lattice that is less dense than liquid water. ; It needs a medium to travel through.
-Why: Lubricants reduce it. Wear.
+Why: Lubricants reduce it.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Refrigerator, Bleach, Why salt melts ice, Diffusion).

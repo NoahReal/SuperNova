@@ -9,8 +9,6 @@ visuals: cmap:Formula One points ; DRS ; Ground effect ; Pit stop strategy ; Tyr
 
 In this lesson: Formula One points, DRS, Ground effect, Pit stop strategy, Tyre compounds, 24 Hours of Le Mans, Triple Crown of Motorsport and NASCAR.
 
-Formula 1, endurance, NASCAR, MotoGP and the engineering behind speed.
-
 ## The basic idea
 
 How do Formula One points work? Top ten finishers score points, with 25 for a win.

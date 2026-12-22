@@ -9,8 +9,6 @@ visuals: photo:Strategic reserve | links
 
 In this lesson: Spot price, Strategic reserve, Heating oil, Capacity and Merchant.
 
-How oil, gas, metals and crops are priced, traded and hedged, and why commodity prices are so volatile.
-
 ## The basic idea
 
 What is a spot price? The current price for immediate delivery.
@@ -32,8 +30,6 @@ Strategic reserve: Cushions supply shocks.
 Heating oil: Refining adds value.
 
 Capacity: Held by OPEC states.
-
-Merchant: Price risk.
 
 ## Watch out for
 
@@ -75,7 +71,7 @@ Type: recall
 Q: What is a merchant power plant?
 A: A plant selling electricity at market prices rather than regulated rates.
 Choices: Output that can be quickly added when needed. ; Crude is the raw input, refined products like gasoline are processed outputs.
-Why: Price risk. Saying utility owned.
+Why: Saying utility owned.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Spot price, Strategic reserve, Heating oil, Capacity).

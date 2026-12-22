@@ -10,8 +10,6 @@ photo_from: great-inventions-discoveries-bio/deep-dive-more-innovator-1
 
 In this lesson: Printing press, Steam engine, Electricity, Telephone, Light bulb and Penicillin.
 
-The breakthroughs and the people behind them, from the printing press to the internet.
-
 ## The basic idea
 
 Why was the printing press revolutionary? Movable type made books cheap and spread ideas fast.
@@ -42,10 +40,6 @@ Penicillin: Florey and Chain made it usable.
 
 ## Watch out for
 
-Printing press: Fuelled the Reformation.
-
-Steam engine: Pollution.
-
 Electricity: Practical grids later.
 
 Telephone: Transformed communication.
@@ -60,13 +54,13 @@ Type: recall
 Q: Why was the printing press revolutionary?
 A: Movable type made books cheap and spread ideas fast.
 Choices: Our view of space, time and gravity. ; Alexander Fleming noticed mold killing bacteria in 1928.
-Why: Gutenberg around 1450. Fuelled the Reformation.
+Why: Gutenberg around 1450.
 
 Type: short
 Q: What did the steam engine enable?
 A: Mechanised factories, railways and ships.
 Choices: Dynamite, funding the Nobel Prizes. ; Foundations of computing and wartime codebreaking.
-Why: Watt improved efficiency. Pollution.
+Why: Watt improved efficiency.
 
 Type: short
 Q: Who showed the link between electricity and magnetism?

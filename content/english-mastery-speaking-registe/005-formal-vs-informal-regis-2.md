@@ -50,14 +50,6 @@ Contractions: Example: Do not instead of don't.
 
 Regarding vs about: Letters and email.
 
-Sufficient vs enough: Formal.
-
-Require vs need: Formal.
-
-Demonstrate vs show: Academic.
-
-Obtain vs get: Formal.
-
 Approximately vs about: Reports and academic writing.
 
 Reside vs live: Official forms.
@@ -76,25 +68,25 @@ Type: short
 Q: What is the formal word for enough?
 A: Sufficient.
 Choices: Utilize. ; Endeavour.
-Why: Example: Sufficient funds are available. Formal.
+Why: Example: Sufficient funds are available.
 
 Type: short
 Q: What is the formal word for need?
 A: Require.
 Choices: Regarding. ; Terminate.
-Why: Example: Applicants require a licence. Formal.
+Why: Example: Applicants require a licence.
 
 Type: short
 Q: What is the formal word for show?
 A: Demonstrate.
 Choices: Approximately. ; Inquire.
-Why: Example: The results demonstrate a trend. Academic.
+Why: Example: The results demonstrate a trend.
 
 Type: short
 Q: What is the formal word for get?
 A: Obtain.
 Choices: Terminate. ; Utilize.
-Why: Example: Obtain permission first. Formal.
+Why: Example: Obtain permission first.
 
 Type: short
 Q: What is the formal word for about when estimating?

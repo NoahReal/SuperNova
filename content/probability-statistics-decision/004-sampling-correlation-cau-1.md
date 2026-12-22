@@ -9,8 +9,6 @@ visuals: photo:Simpson's paradox | links
 
 In this lesson: Correlation vs causation, Selection bias, Survivorship bias, Randomised controlled trials, P-values, Simpson's paradox, Population and sample and Random sampling.
 
-Base rates, Bayes, sampling, causation, estimation and biases: the toolkit for thinking clearly under uncertainty.
-
 ## The basic idea
 
 Why does correlation not prove causation? Two things can move together because of a hidden third factor, reverse causation or coincidence.

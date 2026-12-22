@@ -32,37 +32,17 @@ What is tempering chocolate? Controlled heating and cooling for snap and shine.
 
 Knife skills: Less slipping.
 
-Mise en place: Organization.
-
 Sous vide: Even doneness.
 
 Blanching: Keeps colour.
 
 Braising: Tough cuts.
 
-Collagen: Time.
-
-Cheese: Rennet.
-
-Chocolate: Crystals.
-
 ## Watch out for
-
-Knife skills: Dull.
-
-Mise en place: Plating.
-
-Sous vide: Frying.
 
 Blanching: Deep fry.
 
 Braising: Quick grill.
-
-Collagen: Burns.
-
-Cheese: Churned.
-
-Chocolate: Melting.
 
 ## Questions
 
@@ -70,19 +50,18 @@ Type: short
 Q: Why keep knives sharp?
 A: Sharp knives are safer and cleaner.
 Choices: Having ingredients prepared before cooking. ; Grind size, temperature and time.
-Why: Less slipping. Dull.
+Why: Less slipping.
 
 Type: short
 Q: What is mise en place?
 A: Having ingredients prepared before cooking.
 Choices: Salt helps retain moisture and season. ; Briefly boiling then chilling vegetables.
-Why: Organization. Plating.
 
 Type: recall
 Q: What is sous vide?
 A: Cooking vacuum-sealed food in precise water baths.
 Choices: Separate raw and cooked foods and clean tools. ; A protein network formed from wheat flour and water.
-Why: Even doneness. Frying.
+Why: Even doneness.
 
 Type: short
 Q: What is blanching?
@@ -101,19 +80,16 @@ Q: Why do tough cuts become tender when braised?
 A: Collagen converts to gelatin.
 Also: Collagen
 Choices: Baking soda plus acid and starch. ; It suppresses bitterness and boosts taste.
-Why: Time. Burns.
 
 Type: short
 Q: How is cheese made?
 A: Milk is curdled, drained and aged.
 Choices: Tenderizes, browns and retains moisture. ; Microbial growth and shelf life.
-Why: Rennet. Churned.
 
 Type: recall
 Q: What is tempering chocolate?
 A: Controlled heating and cooling for snap and shine.
 Choices: Cooking vacuum-sealed food in precise water baths. ; A mixture of oil and water held together by an emulsifier.
-Why: Crystals. Melting.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Knife skills, Mise en place, Sous vide, Blanching).

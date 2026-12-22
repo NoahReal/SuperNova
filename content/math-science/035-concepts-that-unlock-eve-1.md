@@ -9,8 +9,6 @@ visuals: photo:Logarithm | links
 
 In this lesson: Exponential growth, Logarithms (deep dive), Pythagorean theorem (deep dive), Derivatives, Integrals, Prime numbers (deep dive) and Newton's laws.
 
-Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
-
 ## The basic idea
 
 What is exponential growth? Quantity increases by a constant percentage each period, so growth accelerates.

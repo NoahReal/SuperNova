@@ -9,8 +9,6 @@ visuals: cmap:Venus of Willendorf ; Lascaux cave paintings ; Bust of Nefertiti ;
 
 In this lesson: Venus of Willendorf, Lascaux cave paintings, Bust of Nefertiti, Venus de Milo, Winged Victory of Samothrace, The Birth of Venus, The Last Supper and Mona Lisa.
 
-Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
-
 ## The basic idea
 
 Venus of Willendorf: Tiny limestone figure of a woman; one of the oldest artworks.
@@ -20,6 +18,8 @@ Lascaux cave paintings: Hundreds of painted horses, bulls and deer.
 Bust of Nefertiti: Painted bust of the Egyptian queen.
 
 Venus de Milo: Armless Greek marble goddess.
+
+## More to know
 
 Winged Victory of Samothrace: Headless winged goddess on a ship's prow.
 

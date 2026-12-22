@@ -56,8 +56,6 @@ Equanimity: Admirable; formal.
 
 Lethargic: Describes tiredness, not laziness by choice.
 
-Stoic: Admiring.
-
 ## Questions
 
 Type: recall
@@ -100,7 +98,7 @@ Type: short
 Q: What does “stoic” (STOH-ik) mean?
 A: Enduring pain or hardship without complaint.
 Choices: Cheerful and full of energy. ; Persistent and determined.
-Why: Example: A stoic response to bad news. Admiring.
+Why: Example: A stoic response to bad news.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Diffident, Ebullient, Vindictive, Fastidious).

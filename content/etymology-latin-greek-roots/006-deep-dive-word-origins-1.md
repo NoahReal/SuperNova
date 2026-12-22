@@ -9,8 +9,6 @@ visuals: cmap:Root aud ; Root vid vis ; Root ject ; Root duc duct ; Root ced ces
 
 In this lesson: Root aud, Root vid vis, Root ject, Root duc duct, Root ced cess, Root mit miss and Root cred.
 
-Decode thousands of English words by learning the Latin and Greek pieces they are built from.
-
 ## The basic idea
 
 What does the Latin root aud mean? To hear, as in audience and audible.

@@ -9,8 +9,6 @@ visuals: photo:Imhotep | links
 
 In this lesson: Imhotep, Vitruvius, Filippo Brunelleschi, Andrea Palladio, Christopher Wren, Antoni Gaudí and Louis Sullivan.
 
-Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
-
 ## The basic idea
 
 Imhotep: Step Pyramid of Djoser; first known architect.
@@ -20,6 +18,8 @@ Vitruvius: Wrote De Architectura: firmness, commodity, delight.
 Filippo Brunelleschi: Dome of Florence Cathedral; linear perspective.
 
 Andrea Palladio: Villas that inspired Georgian and US architecture.
+
+## More to know
 
 Christopher Wren: St Paul's Cathedral after the Great Fire of London.
 

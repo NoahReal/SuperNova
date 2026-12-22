@@ -9,8 +9,6 @@ visuals: cmap:Industrialization ; Progressive Era ; Great Depression and New Dea
 
 In this lesson: Industrialization, Progressive Era, Great Depression and New Deal, World War II home front, Cold War containment, Civil Rights Movement, Vietnam War and Watergate.
 
-How the United States was founded, expanded, divided and reshaped, plus how its government actually works.
-
 ## The basic idea
 
 How did industrialization change America? Factories, railroads and cities grew rapidly, creating wealth and inequality.
@@ -35,15 +33,9 @@ Industrialization: Immigration supplied labour.
 
 Progressive Era: Responded to industrial excess.
 
-Great Depression and New Deal: Created Social Security.
-
 World War II home front: US emerged as a superpower.
 
-Cold War containment: Truman Doctrine.
-
 Civil Rights Movement: Followed nonviolent protest.
-
-Vietnam War: Pentagon Papers.
 
 Watergate: Abuse of power.
 
@@ -83,7 +75,7 @@ Type: recall
 Q: What was the New Deal?
 A: Roosevelt's programs for relief, recovery and reform in the 1930s.
 Choices: Antitrust, labour protections, food safety and women's suffrage. ; Mobilisation ended the Depression and expanded industry and women's work.
-Why: Created Social Security. Debated effect on recovery.
+Why: Debated effect on recovery.
 
 Type: recall
 Q: How did WWII change the US economy?
@@ -95,7 +87,7 @@ Type: recall
 Q: What was containment?
 A: The policy of stopping Soviet expansion without direct war.
 Choices: Roosevelt's programs for relief, recovery and reform in the 1930s. ; Banned discrimination in public places and employment.
-Why: Truman Doctrine. Led to proxy wars like Vietnam.
+Why: Led to proxy wars like Vietnam.
 
 Type: recall
 Q: What did the Civil Rights Act of 1964 do?
@@ -107,7 +99,7 @@ Type: recall
 Q: Why did Vietnam divide Americans?
 A: Rising casualties and doubts about the aims fuelled protest.
 Choices: Mobilisation ended the Depression and expanded industry and women's work. ; Factories, railroads and cities grew rapidly, creating wealth and inequality.
-Why: Pentagon Papers. Reshaped trust in government.
+Why: Reshaped trust in government.
 
 Type: recall
 Q: What was Watergate?

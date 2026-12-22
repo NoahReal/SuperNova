@@ -9,8 +9,6 @@ visuals: photo:Unit train | map:Russia ; China | links
 
 In this lesson: Rail vs truck cost, Unit trains, Rail gauge break, Rail yards, Common carrier obligation, Passenger vs freight conflict and Trucking deregulation.
 
-Moving freight overland: why rail beats trucks on long hauls, why trucks beat rail on the last mile, and what limits both.
-
 ## The basic idea
 
 When is rail cheaper than trucking? For heavy bulk goods over long distances.

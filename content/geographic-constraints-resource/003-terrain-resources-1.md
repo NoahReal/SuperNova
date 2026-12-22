@@ -9,8 +9,6 @@ visuals: photo:Mountain | map:Ukraine ; Russia | links
 
 In this lesson: Landlocked disadvantage, Russia's warm-water ports, Mountains and borders, Deserts and oases, Arable land and Water scarcity.
 
-Why geography decides which countries get rich, which fight, and which stay poor.
-
 ## The basic idea
 
 Why are landlocked countries poorer on average? They depend on neighbors' ports and roads, raising trade costs.

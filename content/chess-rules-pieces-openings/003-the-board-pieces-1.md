@@ -9,8 +9,6 @@ visuals: cmap:King ; Queen ; Rook ; Bishop ; Knight | links
 
 In this lesson: King, Queen, Rook, Bishop and Knight.
 
-Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
-
 ## The basic idea
 
 How does the king move and why is it the most important piece? One square in any direction; if it is checkmated you lose.

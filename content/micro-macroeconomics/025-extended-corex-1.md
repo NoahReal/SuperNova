@@ -62,8 +62,6 @@ Supply: Confusing it with demand.
 
 Equilibrium: Calling it fair.
 
-Shift vs movement: Mixing the two.
-
 Substitutes: Calling complements substitutes.
 
 ## Questions
@@ -108,7 +106,7 @@ Type: recall
 Q: What shifts the demand curve?
 A: Changes in income, tastes, related goods or expectations.
 Choices: Changes in the price of a typical basket of consumer goods. ; Both buyers and sellers, depending on elasticity.
-Why: Price changes cause movement along it. Mixing the two.
+Why: Price changes cause movement along it.
 
 Type: recall
 Q: What are substitute goods?

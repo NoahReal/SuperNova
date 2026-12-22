@@ -9,8 +9,6 @@ visuals: cmap:Sir John A. Macdonald ; Alexander Mackenzie ; Sir John Abbott ; Si
 
 In this lesson: Sir John A. Macdonald, Alexander Mackenzie, Sir John Abbott, Sir John Thompson, Sir Mackenzie Bowell, Sir Charles Tupper, Sir Wilfrid Laurier and Sir Robert Borden.
 
-From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
-
 ## The basic idea
 
 Sir John A. Macdonald: Father of Confederation; built the CPR; Pacific Scandal forced him out in 1873; his treatment of Indigenous peoples is now widely criticised.
@@ -20,6 +18,8 @@ Alexander Mackenzie: Stonemason turned PM; created the Supreme Court of Canada a
 Sir John Abbott: First PM born in Canada; a reluctant caretaker after Macdonald died.
 
 Sir John Thompson: Halifax lawyer who created the Criminal Code; died suddenly at Windsor Castle.
+
+## More to know
 
 Sir Mackenzie Bowell: Ousted by his own cabinet over the Manitoba Schools Question.
 

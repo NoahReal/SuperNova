@@ -9,8 +9,6 @@ visuals: photo:Baumol effect | links
 
 In this lesson: Single payer vs multi payer, Insurance and adverse selection, Fee for service vs capitation, Emergency room economics and Cost disease.
 
-Why drugs cost so much, who pays for care, and how healthcare systems differ.
-
 ## The basic idea
 
 How do healthcare systems differ in who pays? Single-payer systems fund care through taxes, others rely on insurers or mixes.

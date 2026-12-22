@@ -9,8 +9,6 @@ visuals: cmap:Aristotle ; Hippocrates ; Ptolemy ; Ibn al-Haytham ; Nicolaus Cope
 
 In this lesson: Aristotle, Hippocrates, Ptolemy, Ibn al-Haytham, Nicolaus Copernicus, Galileo Galilei, Johannes Kepler and Robert Hooke.
 
-Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
-
 ## The basic idea
 
 Aristotle: Classified animals; early natural science.
@@ -20,6 +18,8 @@ Hippocrates: "Father of medicine"; Hippocratic Oath.
 Ptolemy: Earth-centred model of the universe used for 1,400 years.
 
 Ibn al-Haytham: Explained how vision works; early scientific method.
+
+## More to know
 
 Nicolaus Copernicus: Sun-centred solar system.
 

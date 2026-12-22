@@ -9,8 +9,6 @@ visuals: cmap:Johann Sebastian Bach ; Antonio Vivaldi ; George Frideric Handel ;
 
 In this lesson: Johann Sebastian Bach, Antonio Vivaldi, George Frideric Handel, Joseph Haydn, Wolfgang Amadeus Mozart, Ludwig van Beethoven and Franz Schubert.
 
-Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
-
 ## The basic idea
 
 Johann Sebastian Bach: Brandenburg Concertos; Mass in B minor; Toccata and Fugue in D minor.
@@ -20,6 +18,8 @@ Antonio Vivaldi: The Four Seasons.
 George Frideric Handel: Messiah ("Hallelujah" chorus); Water Music.
 
 Joseph Haydn: "Father of the symphony" (104 symphonies).
+
+## More to know
 
 Wolfgang Amadeus Mozart: Eine kleine Nachtmusik; Requiem; 600+ works, dead at 35.
 

@@ -54,8 +54,6 @@ Herzberg: Assuming absence of dissatisfaction means satisfaction.
 
 Expectancy theory: Ignoring that rewards must be valued by the employee.
 
-Equity theory: Assuming only absolute pay matters.
-
 Goal-setting theory: Setting vague do-your-best goals.
 
 Reinforcement: Confusing negative reinforcement with punishment.
@@ -84,7 +82,7 @@ Type: recall
 Q: What does equity theory propose?
 A: People compare their input-outcome ratio with others' and act to reduce perceived unfairness.
 Choices: Forming, storming, norming and performing, with adjourning later. ; Adds autonomy and meaningful tasks to a role.
-Why: It explains reactions to pay differences. Assuming only absolute pay matters.
+Why: It explains reactions to pay differences.
 
 Type: recall
 Q: What kind of goals improve performance most?

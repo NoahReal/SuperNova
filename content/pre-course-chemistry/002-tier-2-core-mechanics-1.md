@@ -27,17 +27,9 @@ What sign does an exothermic reaction have for enthalpy? Negative: heat is relea
 
 ## How it works
 
-Balancing equations: Stoichiometry.
-
-Limiting reagent: Yield problems.
-
 Molarity: Dilutions and titrations.
 
-pH: Acid-base problems.
-
 Le Chatelier: Equilibrium questions.
-
-Enthalpy: Thermochemistry.
 
 ## Watch out for
 
@@ -59,13 +51,13 @@ Type: recall
 Q: Why must chemical equations be balanced?
 A: Atoms are conserved, so each element must match on both sides.
 Choices: A tenfold change in hydrogen ion concentration. ; The system shifts to consume it, producing more product.
-Why: Stoichiometry. Changing subscripts instead of coefficients.
+Why: Changing subscripts instead of coefficients.
 
 Type: recall
 Q: What is the limiting reagent?
 A: The reactant that runs out first and caps the product.
 Choices: Atoms are conserved, so each element must match on both sides. ; Moles of solute per litre of solution.
-Why: Yield problems. Choosing the reactant with the smaller mass.
+Why: Choosing the reactant with the smaller mass.
 
 Type: recall
 Q: What is molarity?
@@ -77,7 +69,7 @@ Type: recall
 Q: What does a pH change of 1 mean?
 A: A tenfold change in hydrogen ion concentration.
 Choices: Moles of solute per litre of solution. ; Atoms are conserved, so each element must match on both sides.
-Why: Acid-base problems. Treating pH as linear.
+Why: Treating pH as linear.
 
 Type: recall
 Q: What happens when you add reactant to an equilibrium?
@@ -88,7 +80,7 @@ Why: Equilibrium questions. Thinking the equilibrium constant changes.
 Type: short
 Q: What sign does an exothermic reaction have for enthalpy?
 A: Negative: heat is released.
-Why: Thermochemistry. Reversing the sign convention.
+Why: Reversing the sign convention.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Balancing equations, Limiting reagent, Molarity, pH).

@@ -27,10 +27,6 @@ Evolution misconceptions: Common exam misconception.
 
 Control and variable: Experimental design.
 
-Homeostasis: Physiology.
-
-Ecosystem energy: Ecology.
-
 ## Watch out for
 
 Evolution misconceptions: Saying organisms evolve because they need to.
@@ -59,13 +55,13 @@ Type: recall
 Q: How does negative feedback keep conditions stable?
 A: A change triggers a response that reverses the change.
 Choices: To isolate the effect of the variable being tested. ; No, it is not directed, selection acts on existing variation.
-Why: Physiology. Confusing it with positive feedback.
+Why: Confusing it with positive feedback.
 
 Type: recall
 Q: Why is only about 10% of energy passed between trophic levels?
 A: Most energy is lost as heat and used in life processes.
 Choices: To isolate the effect of the variable being tested. ; No, it is not directed, selection acts on existing variation.
-Why: Ecology. Saying energy is destroyed.
+Why: Saying energy is destroyed.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Evolution misconceptions, Control and variable, Homeostasis, Ecosystem energy).

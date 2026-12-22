@@ -9,8 +9,6 @@ visuals: cmap:Marbury v. Madison ; Dred Scott v. Sandford ; Plessy v. Ferguson ;
 
 In this lesson: Marbury v. Madison, Dred Scott v. Sandford, Plessy v. Ferguson, Edwards v. Canada (Persons Case), Donoghue v. Stevenson, Brown v. Board of Education and Miranda v. Arizona.
 
-How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
-
 ## The basic idea
 
 Marbury v. Madison: Established judicial review: courts can strike down unconstitutional laws.
@@ -20,6 +18,8 @@ Dred Scott v. Sandford: Denied citizenship to Black Americans; overturned by the
 Plessy v. Ferguson: Upheld "separate but equal" segregation.
 
 Edwards v. Canada (Persons Case): Women are "persons" eligible for the Senate; "living tree" doctrine.
+
+## More to know
 
 Donoghue v. Stevenson: Snail-in-a-bottle case founding modern negligence law.
 

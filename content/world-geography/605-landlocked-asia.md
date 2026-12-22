@@ -47,7 +47,7 @@ Nepal: capital Kathmandu, 147,181 km², in Southern Asia.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, Kazakhstan is the largest, at 2,724,900 km², and Nepal the smallest, at 147,181 km². All of them are in Asia.
 
 ## Questions
 

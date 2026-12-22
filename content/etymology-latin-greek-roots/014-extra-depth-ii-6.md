@@ -50,8 +50,6 @@ auto: Using other.
 
 mono: Using two.
 
-bi: Using three.
-
 poly: Using one.
 
 omni: Using none.
@@ -82,7 +80,7 @@ Type: short
 Q: What does bi mean?
 A: Two.
 Choices: Human. ; Small.
-Why: Bicycle has two wheels. Using three.
+Why: Bicycle has two wheels.
 
 Type: short
 Q: What does poly mean?

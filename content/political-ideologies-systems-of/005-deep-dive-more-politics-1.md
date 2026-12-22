@@ -2,14 +2,12 @@
 id: deep-dive-more-politics-1
 title: Federalism, Unitary state and Parliamentary system
 unit: deep-dive-more-politics
-visuals: cmap:Federalism ; Unitary state ; Parliamentary system ; Presidential system ; First past the post ; Proportional representation | map:Germany ; France ; Canada ; Japan | links
+visuals: cmap:Federalism ; Unitary state ; Parliamentary system ; Presidential system ; First past the post ; Proportional representation | links
 ---
 
 ## Why it matters
 
 In this lesson: Federalism, Unitary state, Parliamentary system, Presidential system, First past the post and Proportional representation.
-
-The ideas that organize politics and the structures that distribute power, side by side.
 
 ## The basic idea
 
@@ -26,10 +24,6 @@ How does first past the post work? The candidate with most votes in a riding win
 How does proportional representation work? Seats match parties' vote shares.
 
 ## How it works
-
-Federalism: Canada, US and Germany.
-
-Unitary state: France and Japan.
 
 Parliamentary system: Fused powers.
 
@@ -59,13 +53,13 @@ Type: recall
 Q: What is federalism?
 A: Power is divided between national and regional governments.
 Choices: Market economy with strong welfare and regulation. ; The candidate with most votes in a riding wins.
-Why: Canada, US and Germany. Overlaps cause disputes.
+Why: Overlaps cause disputes.
 
 Type: short
 Q: What is a unitary state?
 A: Central government holds ultimate authority.
 Choices: Seats match parties' vote shares. ; Tradition, gradual change and institutions.
-Why: France and Japan. Regions may have delegated powers.
+Why: Regions may have delegated powers.
 
 Type: recall
 Q: How does a parliamentary system choose the executive?

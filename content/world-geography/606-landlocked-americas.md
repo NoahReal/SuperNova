@@ -27,7 +27,7 @@ Paraguay: capital Asunción, 406,752 km², in South America.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, Bolivia is the largest, at 1,098,581 km², and Paraguay the smallest, at 406,752 km². All of them are in Americas.
 
 ## Questions
 

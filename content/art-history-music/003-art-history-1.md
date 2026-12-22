@@ -9,8 +9,6 @@ visuals: cmap:Renaissance (deep dive) ; Leonardo da Vinci (deep dive) ; Michelan
 
 In this lesson: Renaissance (deep dive), Leonardo da Vinci (deep dive), Michelangelo (deep dive), Chiaroscuro, Baroque (deep dive) and Rembrandt.
 
-The movements, masters and masterpieces of art and the musical forms, theory and eras behind them.
-
 ## The basic idea
 
 What defined Renaissance art? A revival of classical ideals, with realism, perspective and humanism, from the 14th to 16th centuries.

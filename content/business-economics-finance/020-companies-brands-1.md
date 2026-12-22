@@ -9,8 +9,6 @@ visuals: photo:Coca-Cola | links
 
 In this lesson: Coca-Cola, PepsiCo, McDonald's, Starbucks, Walmart, Costco, Nike and Adidas.
 
-Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
-
 ## The basic idea
 
 Coca-Cola: Invented by pharmacist John Pemberton; one of the world's most recognised brands.
@@ -20,6 +18,8 @@ PepsiCo: Pepsi, Lay's, Gatorade, Quaker.
 McDonald's: World's largest restaurant chain by revenue; really a real-estate business.
 
 Starbucks: Seattle coffee chain with about 40,000 stores.
+
+## More to know
 
 Walmart: World's largest company by revenue.
 

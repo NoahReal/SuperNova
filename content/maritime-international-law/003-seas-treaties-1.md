@@ -9,8 +9,6 @@ visuals: photo:Exclusive economic zone | map:China | links
 
 In this lesson: UNCLOS, Exclusive economic zone, South China Sea ruling, Piracy law and Salvage and general average.
 
-Who owns the sea, how borders and treaties work, and what happens when states disagree.
-
 ## The basic idea
 
 What is UNCLOS? The UN Convention on the Law of the Sea, setting territorial seas, EEZs and navigation rights.

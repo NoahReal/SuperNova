@@ -9,8 +9,6 @@ visuals: photo:United Nations General Assembly | map:Russia ; France ; China | l
 
 In this lesson: United Nations (UN), UN Security Council, UN General Assembly, International Court of Justice, International Criminal Court, WHO and UNESCO.
 
-How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
-
 ## The basic idea
 
 United Nations (UN): Peace, security, human rights and development; HQ New York.
@@ -20,6 +18,8 @@ UN Security Council: US, UK, France, Russia and China hold vetoes.
 UN General Assembly: One country, one vote; non-binding resolutions.
 
 International Court of Justice: Settles disputes between states; The Hague.
+
+## More to know
 
 International Criminal Court: Prosecutes genocide, war crimes and crimes against humanity; The Hague.
 

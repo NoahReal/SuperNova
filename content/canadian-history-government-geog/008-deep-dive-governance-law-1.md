@@ -9,8 +9,6 @@ visuals: cmap:Responsible government ; Confidence ; Division of powers ; Charter
 
 In this lesson: Responsible government, Confidence, Division of powers, Charter, Notwithstanding clause, Supreme Court and Senate.
 
-How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.
-
 ## The basic idea
 
 What is responsible government? The executive (cabinet) must keep the confidence of the elected House, and falls if it loses a confidence vote.

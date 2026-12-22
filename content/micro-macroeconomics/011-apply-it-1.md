@@ -9,8 +9,6 @@ visuals: cmap:Coffee price spike ; Rent control ; Tax on cigarettes ; Fixed cost
 
 In this lesson: Coffee price spike, Rent control, Tax on cigarettes, Fixed cost decision and Interest rate hike.
 
-The core toolkit of economics: how prices form, how firms behave, why markets fail, and how whole economies grow, cycle and are managed.
-
 ## The basic idea
 
 A frost destroys much of the coffee crop. Predict what happens to the price and quantity of coffee, and to the demand for tea. Coffee supply shifts left so its price rises and quantity falls; tea is a substitute, so its demand shifts right.

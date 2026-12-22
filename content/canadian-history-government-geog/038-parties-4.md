@@ -27,12 +27,6 @@ When did Progressive Conservatives and the Canadian Alliance merge? In 2003 they
 
 ## How it works
 
-Stephen Harper: party: Liberal, Conservative and Progressive Conservative are the three big labels.
-
-Justin Trudeau: party: Liberal, Conservative and Progressive Conservative are the three big labels.
-
-Mark Carney: party: Liberal, Conservative and Progressive Conservative are the three big labels.
-
 Liberal-Conservative: Became the Conservative Party over time.
 
 Unionist government: Formed to push conscription through.
@@ -40,12 +34,6 @@ Unionist government: Formed to push conscription through.
 Progressive Conservative merger: Reunited the right after Reform and Alliance splits.
 
 ## Watch out for
-
-Stephen Harper: party: Parties changed names; Borden's 1917 coalition was Unionist.
-
-Justin Trudeau: party: Parties changed names; Borden's 1917 coalition was Unionist.
-
-Mark Carney: party: Parties changed names; Borden's 1917 coalition was Unionist.
 
 Liberal-Conservative: Not the same as the modern Liberal Party.
 
@@ -59,19 +47,16 @@ Type: short
 Q: Which party did Stephen Harper lead as prime minister?
 A: Conservative.
 Choices: Conservative, later Unionist. ; Progressive Conservative.
-Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Justin Trudeau lead as prime minister?
 A: Liberal.
 Choices: Conservative. ; Progressive Conservative.
-Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: Which party did Mark Carney lead as prime minister?
 A: Liberal.
 Choices: Liberal-Conservative. ; Conservative.
-Why: Liberal, Conservative and Progressive Conservative are the three big labels. Parties changed names, Borden's 1917 coalition was Unionist.
 
 Type: short
 Q: What was Macdonald's party called?

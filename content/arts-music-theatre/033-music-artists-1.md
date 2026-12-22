@@ -9,8 +9,6 @@ visuals: cmap:Louis Armstrong ; Duke Ellington ; Billie Holiday ; Frank Sinatra 
 
 In this lesson: Louis Armstrong, Duke Ellington, Billie Holiday, Frank Sinatra, Miles Davis, Oscar Peterson, Elvis Presley and Chuck Berry.
 
-Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
-
 ## The basic idea
 
 Louis Armstrong: Trumpet genius who shaped jazz; "What a Wonderful World.".
@@ -20,6 +18,8 @@ Duke Ellington: Greatest jazz composer and bandleader.
 Billie Holiday: Iconic jazz voice; "Strange Fruit.".
 
 Frank Sinatra: "Ol' Blue Eyes"; "My Way"; "Fly Me to the Moon.".
+
+## More to know
 
 Miles Davis: Kind of Blue, the best-selling jazz album.
 

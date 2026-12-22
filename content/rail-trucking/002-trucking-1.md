@@ -9,8 +9,6 @@ visuals: photo:Hours of service | links
 
 In this lesson: Hours of service, Last mile cost, Empty miles, Driver shortage and Diesel and fuel surcharge.
 
-Moving freight overland: why rail beats trucks on long hauls, why trucks beat rail on the last mile, and what limits both.
-
 ## The basic idea
 
 Why are truck drivers limited in driving hours? Rules cap daily driving to reduce fatigue crashes.

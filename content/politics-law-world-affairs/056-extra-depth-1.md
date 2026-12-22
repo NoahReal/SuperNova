@@ -10,8 +10,6 @@ photo_from: world-civics-snapshots/extra-depth-1
 
 In this lesson: Canada system, US system, UK system, France, Germany, Switzerland, China and India.
 
-Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
-
 ## The basic idea
 
 What system of government does Canada have? A federal parliamentary constitutional monarchy.
@@ -58,8 +56,6 @@ UK system: Saying the King governs.
 
 France: Calling it purely presidential.
 
-Germany: Naming the President.
-
 Switzerland: Calling it a monarchy.
 
 China: Calling it multiparty.
@@ -96,7 +92,7 @@ Type: short
 Q: What is the head of government in Germany?
 A: The Chancellor.
 Choices: A parliamentary republic. ; Proposes laws and enforces EU rules.
-Why: The President is largely ceremonial. Naming the President.
+Why: The President is largely ceremonial.
 
 Type: recall
 Q: How is Switzerland governed?

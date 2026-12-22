@@ -25,8 +25,6 @@ What is an electoral threshold? Minimum vote share a party needs for seats.
 
 ## How it works
 
-Liberalism: Locke and Mill.
-
 Theocracy: Iran is a modern example.
 
 Authoritarianism: Some hold managed elections.
@@ -53,7 +51,7 @@ Type: short
 Q: What does classical liberalism protect?
 A: Individual rights, liberty and limited government.
 Choices: Citizens vote on laws themselves. ; Tradition, gradual change and institutions.
-Why: Locke and Mill. Modern liberalism accepts more state role.
+Why: Modern liberalism accepts more state role.
 
 Type: short
 Q: What is a theocracy?

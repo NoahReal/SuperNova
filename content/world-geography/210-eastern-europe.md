@@ -7,7 +7,7 @@ visuals: flags:ru=Russia;ua=Ukraine;by=Belarus;md=Moldova | map:Russia ; Ukraine
 
 ## Why it matters
 
-Eastern Europe: 4 countries. Learn each flag, capital and place on the map.
+Eastern Europe: 4 countries. From Russia, the world's largest country, to the countries that left the Soviet Union in 1991.
 
 ## The countries
 

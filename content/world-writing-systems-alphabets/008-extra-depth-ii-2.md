@@ -30,39 +30,13 @@ What are simplified Chinese characters? Reduced-stroke forms used in mainland Ch
 
 ## How it works
 
-Abugida: Devanagari.
-
 Devanagari: Hanging line.
-
-Thai: Abugida.
-
-Syllabary: Kana.
 
 Kana: Katakana for foreign words.
 
 Kanji: Meaning symbols.
 
-Chinese characters: Logographic.
-
 Simplified: 1950s.
-
-## Watch out for
-
-Abugida: Alphabet.
-
-Devanagari: Thai.
-
-Thai: Latin.
-
-Syllabary: Alphabet.
-
-Kana: Alphabets.
-
-Kanji: Letters.
-
-Chinese characters: Alphabet.
-
-Simplified: Traditional.
 
 ## Questions
 
@@ -70,49 +44,45 @@ Type: recall
 Q: What is an abugida?
 A: A script where consonants carry an inherent vowel.
 Choices: A tactile writing system using raised dots. ; A standard assigning code points to characters of most scripts.
-Why: Devanagari. Alphabet.
 
 Type: short
 Q: Which languages use Devanagari?
 A: Hindi, Sanskrit and Nepali.
 Choices: A script writing consonants only. ; It is a unique alphabet.
-Why: Hanging line. Thai.
+Why: Hanging line.
 
 Type: short
 Q: What is notable about Thai script?
 A: It has no spaces between words.
 Choices: Alternating direction by line. ; It allowed decipherment of hieroglyphs.
-Why: Abugida. Latin.
 
 Type: recall
 Q: What is a syllabary?
 A: A script where each symbol represents a syllable.
 Choices: A writing system for Cree, Inuktitut and others. ; A standard assigning code points to characters of most scripts.
-Why: Kana. Alphabet.
 
 Type: short
 Q: What are hiragana and katakana?
 A: Japanese syllabaries.
 Choices: It added vowel letters. ; Alternating direction by line.
-Why: Katakana for foreign words. Alphabets.
+Why: Katakana for foreign words.
 
 Type: short
 Q: What is kanji?
 A: Chinese characters used in Japanese.
 Choices: Reduced-stroke forms used in mainland China. ; Russian, Ukrainian, Bulgarian and others.
-Why: Meaning symbols. Letters.
+Why: Meaning symbols.
 
 Type: short
 Q: What do Chinese characters represent?
 A: Morphemes or words, not sounds alone.
 Choices: Japanese syllabaries. ; It standardized spelling and spread literacy.
-Why: Logographic. Alphabet.
 
 Type: short
 Q: What are simplified Chinese characters?
 A: Reduced-stroke forms used in mainland China.
 Choices: Mesrop Mashtots around 405. ; It has no spaces between words.
-Why: 1950s. Traditional.
+Why: 1950s.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Abugida, Devanagari, Thai, Syllabary).

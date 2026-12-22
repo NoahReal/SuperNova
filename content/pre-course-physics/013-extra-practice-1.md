@@ -25,19 +25,13 @@ What is momentum? Mass times velocity.
 
 ## How it works
 
-Speed and velocity: Kinematics.
-
 Newton's second law: Core mechanics.
 
 Newton's third law: Interaction forces.
 
 Energy conservation: Problem solving.
 
-Momentum: Collisions.
-
 ## Watch out for
-
-Speed and velocity: Using them interchangeably.
 
 Newton's second law: Forgetting forces are vectors.
 
@@ -53,7 +47,6 @@ Type: short
 Q: How do speed and velocity differ?
 A: Velocity includes direction, speed does not.
 Choices: Voltage equals current times resistance. ; Force equals mass times acceleration.
-Why: Kinematics. Using them interchangeably.
 
 Type: short
 Q: What is the formula for Newton's second law?
@@ -77,7 +70,7 @@ Type: short
 Q: What is momentum?
 A: Mass times velocity.
 Choices: Velocity includes direction, speed does not. ; Force equals mass times acceleration.
-Why: Collisions. Treating it as a scalar.
+Why: Treating it as a scalar.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Speed and velocity, Newton's second law, Newton's third law, Energy conservation).

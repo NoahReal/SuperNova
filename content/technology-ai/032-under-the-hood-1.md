@@ -10,8 +10,6 @@ photo_from: how-modern-tech-works/under-the-hood-1
 
 In this lesson: Internet packet switching, GPS, Lithium-ion battery, Touchscreens and Semiconductors.
 
-What actually happens when you tap a screen, send a message or ask an AI.
-
 ## The basic idea
 
 How does data travel on the internet? It is split into packets that take independent routes and are reassembled.

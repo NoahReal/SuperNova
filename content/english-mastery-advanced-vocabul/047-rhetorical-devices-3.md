@@ -61,8 +61,6 @@ Asyndeton: Creates urgency.
 
 Allusion: Requires shared knowledge.
 
-Pun: Wordplay.
-
 Bathos: Often unintentional.
 
 ## Questions
@@ -107,7 +105,7 @@ Type: recall
 Q: What is a pun?
 A: A joke exploiting a word with two meanings or sounds.
 Choices: Repeating a word at the start of successive clauses. ; An indirect reference to a person, event or work.
-Why: Example: Time flies like an arrow, fruit flies like a banana. Wordplay.
+Why: Example: Time flies like an arrow, fruit flies like a banana.
 
 Type: recall
 Q: What is bathos (BAY-thos)?

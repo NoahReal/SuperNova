@@ -9,8 +9,6 @@ visuals: cmap:UFC (Ultimate Fighting Championship) ; PFL (Professional Fighters 
 
 In this lesson: UFC (Ultimate Fighting Championship), PFL (Professional Fighters League), Bellator MMA, ONE Championship, Pride Fighting Championships and WBC (World Boxing Council).
 
-Combat sports range from boxing's centuries-old championship lineage to modern MMA, built on the UFC's mix of striking and grappling. Know the legends, the governing bodies, the disciplines and the weight classes.
-
 ## The basic idea
 
 UFC (Ultimate Fighting Championship): The largest MMA promotion, founded in 1993; owned by TKO Group, which also owns WWE.
@@ -18,6 +16,8 @@ UFC (Ultimate Fighting Championship): The largest MMA promotion, founded in 1993
 PFL (Professional Fighters League): Season-and-playoff MMA league that bought Bellator in 2023.
 
 Bellator MMA: Former second-largest US promotion, now part of the PFL.
+
+## More to know
 
 ONE Championship: Asia's largest combat sports promotion, based in Singapore.
 

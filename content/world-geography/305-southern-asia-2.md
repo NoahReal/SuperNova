@@ -7,7 +7,7 @@ visuals: flags:np=Nepal;lk=Sri Lanka;bt=Bhutan;mv=Maldives | map:Nepal ; Sri Lan
 
 ## Why it matters
 
-Southern Asia: 9 countries, the next 4 here. Learn each flag, capital and place on the map.
+Southern Asia: 9 countries, the next 4 here. Home to about a quarter of the world's people, with India at its centre.
 
 ## The countries
 

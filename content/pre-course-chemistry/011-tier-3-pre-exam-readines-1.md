@@ -37,8 +37,6 @@ Unit conversion: Dropping units midway.
 
 Significant figures: Rounding too early.
 
-Oxidation and reduction: Mixing them up.
-
 Intermolecular forces: Confusing intermolecular with covalent bonds.
 
 ## Questions
@@ -56,7 +54,7 @@ Why: Lab and exam marking. Rounding too early.
 Type: recall
 Q: What do OIL RIG mean?
 A: Oxidation Is Loss, Reduction Is Gain of electrons.
-Why: Redox and electrochemistry. Mixing them up.
+Why: Redox and electrochemistry.
 
 Type: short
 Q: Why does water have a high boiling point?

@@ -9,8 +9,6 @@ visuals: photo:Brahma | links
 
 In this lesson: Brahma, Vishnu, Shiva, Ganesha, Ramayana, Sun Wukong (Monkey King), Amaterasu, Quetzalcoatl, Popol Vuh and Glooscap (Kluskap).
 
-The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
-
 ## The basic idea
 
 Brahma, Vishnu, Shiva: Creator, preserver and destroyer.
@@ -20,6 +18,8 @@ Ganesha: Elephant-headed remover of obstacles.
 Ramayana: Prince Rama rescues Sita from the demon king Ravana with the monkey god Hanuman.
 
 Sun Wukong (Monkey King): Rebellious monkey hero of Journey to the West.
+
+## More to know
 
 Amaterasu: Sun goddess; ancestor of the imperial family.
 

@@ -9,8 +9,6 @@ visuals: photo:Tree | map:Canada | links
 
 In this lesson: Photosynthesis, Trees, Sugar maple, Red oak, Fungi and Tropical rainforest.
 
-The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
-
 ## The basic idea
 
 Photosynthesis: Plants turn sunlight, water and CO₂ into sugar and oxygen.
@@ -18,6 +16,8 @@ Photosynthesis: Plants turn sunlight, water and CO₂ into sugar and oxygen.
 Trees: Coniferous (evergreen needles) vs deciduous (lose leaves in fall).
 
 Sugar maple: Symbol of Canada; source of maple syrup.
+
+## More to know
 
 Red oak: PEI's provincial tree.
 

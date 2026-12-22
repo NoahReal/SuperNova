@@ -9,8 +9,6 @@ visuals: photo:Torah | links
 
 In this lesson: Torah, Tanakh (Hebrew Bible), Talmud, Bible (Old and New Testaments), Quran and Hadith.
 
-Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
-
 ## The basic idea
 
 Torah: Five Books of Moses; core of Jewish law.
@@ -18,6 +16,8 @@ Torah: Five Books of Moses; core of Jewish law.
 Tanakh (Hebrew Bible): Torah, Prophets (Nevi'im) and Writings (Ketuvim); the Christian Old Testament.
 
 Talmud: Rabbinic debate and law (Mishnah and Gemara).
+
+## More to know
 
 Bible (Old and New Testaments): Gospels of Matthew, Mark, Luke and John, Acts, Paul's letters, Revelation.
 

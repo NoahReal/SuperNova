@@ -65,8 +65,6 @@ Radiometric dating: Using carbon-14 for million-year-old rocks.
 
 Half-life: Thinking all is gone after two half-lives.
 
-Solar system: Including Jupiter.
-
 ## Questions
 
 Type: short
@@ -115,7 +113,7 @@ Type: short
 Q: What are the inner planets?
 A: Mercury, Venus, Earth and Mars.
 Choices: Warm ocean water. ; Absorbs most harmful ultraviolet radiation.
-Why: They are rocky. Including Jupiter.
+Why: They are rocky.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ocean currents, Tides, El Nino, Fossils).

@@ -9,8 +9,6 @@ visuals: photo:Don Quixote | links
 
 In this lesson: Don Quixote, Shakespeare's tragedies, Paradise Lost, Moliere, Jane Austen and Frankenstein.
 
-The great works and traditions that shaped storytelling, from epics and tragedy to the modern novel across cultures.
-
 ## The basic idea
 
 Why is Don Quixote called the first modern novel? It parodies romances and explores illusion versus reality with psychological depth.
@@ -27,8 +25,6 @@ What does Frankenstein warn about? The responsibility of creators for their crea
 
 ## How it works
 
-Don Quixote: Cervantes.
-
 Shakespeare's tragedies: Soliloquies reveal inner life.
 
 Paradise Lost: Satan is vivid.
@@ -37,17 +33,9 @@ Moliere: French comedy.
 
 Jane Austen: Irony and free indirect style.
 
-Frankenstein: Mary Shelley.
-
 ## Watch out for
 
-Don Quixote: Satire.
-
-Shakespeare's tragedies: Interpretations vary.
-
 Paradise Lost: Epic in blank verse.
-
-Moliere: Tartuffe.
 
 Jane Austen: Narrow social world.
 
@@ -59,13 +47,12 @@ Type: recall
 Q: Why is Don Quixote called the first modern novel?
 A: It parodies romances and explores illusion versus reality with psychological depth.
 Choices: Poverty and social injustice in Victorian England. ; Its exploration of doubt, revenge and mortality.
-Why: Cervantes. Satire.
 
 Type: recall
 Q: What makes Hamlet enduring?
 A: Its exploration of doubt, revenge and mortality.
 Choices: It parodies romances and explores illusion versus reality with psychological depth. ; Marriage, class and manners in Regency England.
-Why: Soliloquies reveal inner life. Interpretations vary.
+Why: Soliloquies reveal inner life.
 
 Type: recall
 Q: What is Milton's aim in Paradise Lost?
@@ -77,7 +64,7 @@ Type: short
 Q: What did Moliere satirise?
 A: Hypocrisy and social pretension.
 Choices: Obsession and humanity's struggle with nature. ; Realist style with precise, impersonal prose.
-Why: French comedy. Tartuffe.
+Why: French comedy.
 
 Type: recall
 Q: What does Austen focus on?
@@ -89,7 +76,7 @@ Type: recall
 Q: What does Frankenstein warn about?
 A: The responsibility of creators for their creations.
 Choices: To justify the ways of God to man through the Fall. ; Guilt, conscience and redemption after a murder.
-Why: Mary Shelley. Early science fiction.
+Why: Early science fiction.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Don Quixote, Shakespeare's tragedies, Paradise Lost, Moliere).

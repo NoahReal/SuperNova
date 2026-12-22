@@ -30,39 +30,7 @@ Why are natural harbours valuable? They shelter ships and enable ports.
 
 ## How it works
 
-Arable land: Limited.
-
-Population density: Cities.
-
-Urbanization: Agglomeration.
-
-Agglomeration: Silicon Valley.
-
-Core periphery: Unequal.
-
-Gravity model: Empirical.
-
 Distance: Not dead.
-
-Natural harbour: Halifax.
-
-## Watch out for
-
-Arable land: Half.
-
-Population density: Random.
-
-Urbanization: Rural.
-
-Agglomeration: Costs.
-
-Core periphery: Even.
-
-Gravity model: Random.
-
-Distance: Never.
-
-Natural harbour: Costs.
 
 ## Questions
 
@@ -70,49 +38,42 @@ Type: short
 Q: What share of Earth's land is arable?
 A: About 10 percent.
 Choices: They shelter ships and enable ports. ; A deep ice-free natural harbour.
-Why: Limited. Half.
 
 Type: short
 Q: Why do people cluster?
 A: Fertile land and trade access.
 Choices: Limited resources against unlimited wants. ; They prevent overuse.
-Why: Cities. Random.
 
 Type: short
 Q: What drives urbanization?
 A: Jobs and services in cities.
 Choices: Ethiopia's dam and downstream water share. ; The point of maximum extraction.
-Why: Agglomeration. Rural.
 
 Type: short
 Q: What are agglomeration economies?
 A: Benefits from firms clustering together.
 Choices: Jobs and services in cities. ; Transport cost and cultural links.
-Why: Silicon Valley. Costs.
 
 Type: short
 Q: What is the core-periphery model?
 A: Wealth concentrates in core regions.
 Choices: It opens shipping routes and resources. ; Raise transport costs and limit land.
-Why: Unequal. Even.
 
 Type: recall
 Q: What does the gravity model say about trade?
 A: Trade rises with size and falls with distance.
 Choices: About a fifth of oil passes through it. ; A resource boom strengthens currency and hurts other exports.
-Why: Empirical. Random.
 
 Type: short
 Q: Why does distance still matter in trade?
 A: Transport cost and cultural links.
 Choices: Essential and unevenly distributed. ; Narrow passages concentrate trade risk.
-Why: Not dead. Never.
+Why: Not dead.
 
 Type: short
 Q: Why are natural harbours valuable?
 A: They shelter ships and enable ports.
 Choices: It opens shipping routes and resources. ; A deep ice-free natural harbour.
-Why: Halifax. Costs.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arable land, Population density, Urbanization, Agglomeration).

@@ -10,8 +10,6 @@ photo_from: logic-iq-training/spatial-pattern-reasonin-1
 
 In this lesson: Cube basics, Painted cube two faces, Painted cube three faces, Painted cube one face, Painted cube hidden, Squares in grid, Squares in 4 grid and Triangle count.
 
-Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
-
 ## The basic idea
 
 How many faces, edges and vertices does a cube have? 6 faces, 12 edges, 8 vertices.

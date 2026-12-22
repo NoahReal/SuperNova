@@ -9,8 +9,6 @@ visuals: photo:The Canon of Medicine | links
 
 In this lesson: Hippocratic Oath, Galen, Canon of Medicine, Human anatomy, Blood circulation, Smallpox vaccine and Stethoscope.
 
-How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
-
 ## The basic idea
 
 Hippocratic Oath: Ethics for doctors.
@@ -20,6 +18,8 @@ Galen: His anatomy dominated medicine for 1,400 years.
 Canon of Medicine: Standard medical text for centuries.
 
 Human anatomy: Accurate dissection-based anatomy.
+
+## More to know
 
 Blood circulation: Showed the heart pumps blood in a circuit.
 

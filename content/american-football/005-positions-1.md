@@ -9,8 +9,6 @@ visuals: cmap:Quarterback (QB) ; Running back (RB) ; Fullback (FB) ; Wide receiv
 
 In this lesson: Quarterback (QB), Running back (RB), Fullback (FB), Wide receiver (WR), Tight end (TE), Offensive line (C, G, T) and Defensive line (DE, DT).
 
-Eleven-a-side gridiron football with four downs to gain 10 yards. The NFL's Super Bowl is the biggest single sporting event in North America; Canada plays its own three-down version for the Grey Cup.
-
 ## The basic idea
 
 Quarterback (QB): Leads the offence, takes the snap, throws passes and hands off.
@@ -20,6 +18,8 @@ Running back (RB): Carries the ball on runs and catches short passes.
 Fullback (FB): Blocking back who clears space for the running back.
 
 Wide receiver (WR): Runs routes and catches passes.
+
+## More to know
 
 Tight end (TE): Hybrid blocker and receiver lined up next to the tackles.
 

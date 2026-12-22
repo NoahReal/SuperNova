@@ -28,8 +28,6 @@ How many justices sit on the Supreme Court? Nine.
 
 ## How it works
 
-Watergate: Cover-up.
-
 Electoral College: 270 to win.
 
 Checks and balances: Prevents tyranny.
@@ -44,19 +42,9 @@ Supreme Court: Appointed for life.
 
 ## Watch out for
 
-Watergate: War.
-
 Electoral College: Popular vote.
 
-Checks and balances: None.
-
-Veto: Simple.
-
 Senate: By population.
-
-House: Equal.
-
-Supreme Court: Twelve.
 
 ## Questions
 
@@ -64,7 +52,6 @@ Type: recall
 Q: What was Watergate?
 A: A scandal leading to Nixon's 1974 resignation.
 Choices: The belief in US expansion across the continent. ; The system electing the president by state electors.
-Why: Cover-up. War.
 
 Type: recall
 Q: What is the Electoral College?
@@ -76,13 +63,13 @@ Type: short
 Q: What are checks and balances?
 A: Each branch limits the others.
 Choices: Two-thirds vote of both houses. ; The post-war rebuilding and integration era.
-Why: Prevents tyranny. None.
+Why: Prevents tyranny.
 
 Type: short
 Q: How can Congress override a veto?
 A: Two-thirds vote of both houses.
 Choices: Abolished slavery. ; 1787.
-Why: Limits the president. Simple.
+Why: Limits the president.
 
 Type: short
 Q: How many senators does each state have?
@@ -94,13 +81,13 @@ Type: short
 Q: How is House representation set?
 A: By state population.
 Choices: July 4, 1776. ; Judicial review.
-Why: 435 seats. Equal.
+Why: 435 seats.
 
 Type: short
 Q: How many justices sit on the Supreme Court?
 A: Nine.
 Choices: Two-thirds vote of both houses. ; Judicial review.
-Why: Appointed for life. Twelve.
+Why: Appointed for life.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Watergate, Electoral College, Checks and balances, Veto).

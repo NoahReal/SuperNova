@@ -9,8 +9,6 @@ visuals: cmap:Benjamin Graham ; Warren Buffett ; Peter Lynch ; John Bogle ; Geor
 
 In this lesson: Benjamin Graham, Warren Buffett, Peter Lynch, John Bogle, George Soros and Jim Simons.
 
-Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
-
 ## The basic idea
 
 Benjamin Graham: Father of value investing; The Intelligent Investor; Buffett's mentor.
@@ -18,6 +16,8 @@ Benjamin Graham: Father of value investing; The Intelligent Investor; Buffett's 
 Warren Buffett: Best-known investor ever; buy great businesses at fair prices and hold.
 
 Peter Lynch: Fidelity Magellan fund; "invest in what you know.".
+
+## More to know
 
 John Bogle: Founded Vanguard and the first index fund.
 

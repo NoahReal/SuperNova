@@ -9,8 +9,6 @@ visuals: photo:Melatonin | links
 
 In this lesson: Sleep stages (deep dive), Circadian rhythm, Melatonin, Caffeine half-life, Sleep debt, Sleep hygiene and Memory and sleep.
 
-What science says about food, training and sleep for a healthy body.
-
 ## The basic idea
 
 What are the stages of sleep? Light NREM, deep NREM (slow-wave) and REM, cycling about every 90 minutes.

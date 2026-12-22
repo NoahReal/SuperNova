@@ -9,8 +9,6 @@ visuals: cmap:Centre (C) ; Left wing (LW) ; Right wing (RW) ; Defenceman (D) ; G
 
 In this lesson: Centre (C), Left wing (LW), Right wing (RW), Defenceman (D) and Goaltender (G).
 
-Canada's game: six a side on ice, three 20-minute periods. The NHL's Stanley Cup is the oldest trophy in North American pro sport. Master the Original Six, the greats (Gretzky, Orr, Howe, Lemieux, Crosby, McDavid), then international hockey and the rules.
-
 ## The basic idea
 
 Centre (C): Takes faceoffs, plays in the middle and supports both offence and defence. Examples: Gretzky, Crosby, McDavid.
@@ -18,6 +16,8 @@ Centre (C): Takes faceoffs, plays in the middle and supports both offence and de
 Left wing (LW): Forward on the left side, usually a scorer along the boards. Example: Ovechkin.
 
 Right wing (RW): Forward on the right side. Examples: Gordie Howe, Kucherov.
+
+## More to know
 
 Defenceman (D): Two defencemen protect the net, block shots, clear rebounds and move the puck up. Examples: Bobby Orr, Cale Makar.
 

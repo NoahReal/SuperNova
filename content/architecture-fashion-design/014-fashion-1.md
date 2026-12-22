@@ -9,8 +9,6 @@ visuals: photo:Louis Vuitton | links
 
 In this lesson: Charles Frederick Worth, Louis Vuitton, Hermès, Coco Chanel, Gucci, Prada and Christian Dior.
 
-Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
-
 ## The basic idea
 
 Charles Frederick Worth: Father of haute couture.
@@ -20,6 +18,8 @@ Louis Vuitton: Trunks and monogram bags; flagship of LVMH.
 Hermès: Saddlery turned luxury; Birkin and Kelly bags.
 
 Coco Chanel: Freed women from corsets; little black dress, Chanel No. 5, tweed suit.
+
+## More to know
 
 Gucci: Florence leather goods; double-G logo.
 

@@ -34,35 +34,7 @@ Fracking: Horizontal drilling.
 
 Natural gas: Methane leaks.
 
-LNG: Export.
-
-Pipeline: Capacity.
-
-Henry Hub: Benchmark.
-
 Coal: Gas replaced.
-
-Thermal vs met: Different.
-
-Uranium: Enriched.
-
-## Watch out for
-
-Fracking: Mining.
-
-Natural gas: Dirtier.
-
-LNG: Pipeline.
-
-Pipeline: Costly.
-
-Henry Hub: Oil.
-
-Coal: Growing.
-
-Thermal vs met: Power.
-
-Uranium: Coal.
 
 ## Questions
 
@@ -70,50 +42,45 @@ Type: recall
 Q: What is hydraulic fracturing?
 A: Injecting fluid to crack rock and release oil or gas.
 Choices: Shift from fossil fuels to low-carbon sources. ; It emits about half the CO2 when burned.
-Why: Horizontal drilling. Mining.
+Why: Horizontal drilling.
 
 Type: recall
 Q: Why is natural gas cleaner than coal?
 A: It emits about half the CO2 when burned.
 Choices: Bitumen deposits in Alberta needing heavy processing. ; It tends to hold value in crises.
-Why: Methane leaks. Dirtier.
+Why: Methane leaks.
 
 Type: recall
 Q: What is LNG?
 A: Natural gas cooled to liquid for shipping.
 Choices: West Texas Intermediate, the US oil benchmark. ; Raise demand for lithium, cobalt and copper.
-Why: Export. Pipeline.
 
 Type: short
 Q: Why are pipelines used?
 A: They move oil and gas cheaply.
 Choices: Batteries. ; Provide liquidity but can add volatility.
-Why: Capacity. Costly.
 
 Type: short
 Q: What is Henry Hub?
 A: The US natural gas pricing point.
 Choices: A charge on greenhouse emissions. ; Feed, food and ethanol.
-Why: Benchmark. Oil.
 
 Type: short
 Q: Why is coal declining?
 A: Cost and emissions.
 Choices: Uranium. ; Weather and export policy.
-Why: Gas replaced. Growing.
+Why: Gas replaced.
 
 Type: short
 Q: What is metallurgical coal?
 A: Coal used to make steel.
 Choices: Cost and emissions. ; Its price signals economic health.
-Why: Different. Power.
 
 Type: short
 Q: What fuels nuclear plants?
 A: Uranium.
 Also: Uranium
 Choices: Weather and export policy. ; Cost and emissions.
-Why: Enriched. Coal.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fracking, Natural gas, LNG, Pipeline).

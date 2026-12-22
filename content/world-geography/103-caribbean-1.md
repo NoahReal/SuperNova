@@ -112,7 +112,7 @@ Q: Which country is highlighted on the map?
 Map: Cuba
 A: Cuba
 Choices: Guatemala ; Dominica ; Antigua and Barbuda
-Why: Cuba shares no land border with any country; it is surrounded by sea.
+Why: Cuba is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
@@ -135,7 +135,7 @@ Why: Cuba: 109,884 km². Dominican Republic: 48,671 km². Haiti: 27,750 km². Ba
 
 Type: explain
 Q: Describe where Cuba is and one thing that makes it distinctive.
-Model: Cuba shares no land border with any country; it is surrounded by sea. Its capital is Havana. Blue and white stripes with a red triangle and white star.
+Model: Cuba is an island nation, with no land borders. Its capital is Havana. Blue and white stripes with a red triangle and white star.
 
 Type: short
 Q: Which two countries share the island of Hispaniola?

@@ -9,8 +9,6 @@ visuals: photo:Kingdom of Kush | map:Mauritania ; Ethiopia ; Tunisia ; Morocco ;
 
 In this lesson: Homo sapiens emerges, Ancient Egypt, Kingdom of Kush (Nubia), Carthage, Aksum, Bantu migrations, Arab conquest of North Africa and Ghana Empire.
 
-From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
-
 ## The basic idea
 
 Homo sapiens emerges: Earliest modern humans are from Africa (e.g., Jebel Irhoud, Morocco).
@@ -20,6 +18,8 @@ Ancient Egypt: Pharaohs, pyramids and hieroglyphs.
 Kingdom of Kush (Nubia): Sudan; ruled Egypt as the 25th Dynasty; Meroë's pyramids.
 
 Carthage: Phoenician city in Tunisia; rival of Rome.
+
+## More to know
 
 Aksum: Ethiopia/Eritrea; adopted Christianity in the 300s.
 

@@ -29,8 +29,6 @@ Separation of powers: Each checks the others.
 
 Checks and balances: Senate confirms appointments.
 
-Bicameral Congress: Great Compromise.
-
 Electoral College: Winner can lose popular vote.
 
 Federalism US: Tenth Amendment reserves powers to states.
@@ -38,8 +36,6 @@ Federalism US: Tenth Amendment reserves powers to states.
 ## Watch out for
 
 Separation of powers: Slows action.
-
-Checks and balances: Gridlock.
 
 Bicameral Congress: Senate overrepresents small states.
 
@@ -59,13 +55,13 @@ Type: recall
 Q: Give an example of checks and balances.
 A: The president can veto bills but Congress can override with two-thirds.
 Choices: Power is divided between federal and state governments. ; Two-thirds of Congress and three-quarters of states ratify.
-Why: Senate confirms appointments. Gridlock.
+Why: Senate confirms appointments.
 
 Type: short
 Q: Why does the US have a House and Senate?
 A: To balance population-based and state-based representation.
 Choices: By ruling laws unconstitutional. ; Religion, speech, press, assembly and petition.
-Why: Great Compromise. Senate overrepresents small states.
+Why: Senate overrepresents small states.
 
 Type: recall
 Q: How does the Electoral College work?

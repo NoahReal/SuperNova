@@ -9,8 +9,6 @@ visuals: photo:Maslow's hierarchy of needs | links
 
 In this lesson: Hierarchy of needs, Self-determination theory, Overjustification effect, Growth mindset, Attachment theory and Piaget stages.
 
-How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom.
-
 ## The basic idea
 
 What is Maslow's hierarchy of needs? A model ranking needs from physiological and safety up to belonging, esteem and self-actualization.
@@ -34,8 +32,6 @@ Self-determination theory: Meeting them boosts intrinsic motivation.
 Overjustification effect: People attribute effort to the reward.
 
 Growth mindset: Associated with Carol Dweck.
-
-Attachment theory: Bowlby and Ainsworth.
 
 Piaget stages: Children construct understanding actively.
 
@@ -82,7 +78,7 @@ Type: recall
 Q: What does attachment theory say?
 A: Early bonds with caregivers shape later relationships.
 Choices: A state of full absorption in a challenging task matched to skill. ; A person's belief in their ability to succeed at a task.
-Why: Bowlby and Ainsworth. Patterns can change over time.
+Why: Patterns can change over time.
 
 Type: recall
 Q: What are Piaget's four stages of cognitive development?

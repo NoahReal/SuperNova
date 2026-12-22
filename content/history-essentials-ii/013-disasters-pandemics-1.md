@@ -9,8 +9,6 @@ visuals: photo:Eruption of Mount Vesuvius in 79 AD | map:Canada | links
 
 In this lesson: Eruption of Vesuvius, Plague of Justinian, Black Death, Lisbon earthquake, Tambora eruption, Irish Great Famine and Krakatoa.
 
-The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.
-
 ## The basic idea
 
 Eruption of Vesuvius: Buried Pompeii.
@@ -20,6 +18,8 @@ Plague of Justinian: Killed perhaps tens of millions.
 Black Death: Killed 75–200 million.
 
 Lisbon earthquake: Quake, tsunami and fire killed tens of thousands; shook Enlightenment thinking.
+
+## More to know
 
 Tambora eruption: Caused 1816's "Year Without a Summer.".
 

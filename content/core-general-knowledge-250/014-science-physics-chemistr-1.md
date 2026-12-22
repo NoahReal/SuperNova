@@ -9,8 +9,6 @@ visuals: photo:State of matter | links
 
 In this lesson: States of matter (core), Atoms, Atomic number (core), Isotopes, Molecules and compounds, Periodic table layout and Key elements to recognize.
 
-A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
-
 ## The basic idea
 
 Explain: States of matter. Solid, liquid, gas, and plasma (plus condensates like Bose–Einstein at ultra-low temperatures).
@@ -20,6 +18,8 @@ Explain: Atoms. Made of protons (positive) and neutrons (neutral) in the nucleus
 Explain: Atomic number. Equals the number of protons in an atom's nucleus and defines the chemical element.
 
 Explain: Isotopes. Variants of the same element with different numbers of neutrons.
+
+## More to know
 
 Explain: Molecules and compounds. Molecules are two or more bonded atoms; compounds contain two or more different elements.
 

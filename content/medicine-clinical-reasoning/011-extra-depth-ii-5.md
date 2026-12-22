@@ -26,8 +26,6 @@ What is palliative care? Care focusing on symptom relief and quality of life.
 
 ## How it works
 
-Chronic vs acute: Management differs.
-
 Prognosis: It guides decisions.
 
 Etiology: It guides prevention.
@@ -48,8 +46,6 @@ Etiology: Naming symptoms.
 
 Informed consent: A signature only.
 
-Four principles: Naming three.
-
 Palliative care: Calling it giving up.
 
 ## Questions
@@ -58,7 +54,7 @@ Type: recall
 Q: What distinguishes acute from chronic illness?
 A: Acute is sudden and short, chronic is long-lasting.
 Choices: Indirect protection when enough people are immune. ; A study randomly assigning participants to treatment or control.
-Why: Management differs. Using severity.
+Why: Using severity.
 
 Type: recall
 Q: What is prognosis?
@@ -82,7 +78,7 @@ Type: short
 Q: What are the four principles of medical ethics?
 A: Autonomy, beneficence, non-maleficence and justice.
 Choices: False positives and overdiagnosis. ; Disease prevalence along with test accuracy.
-Why: They guide choices. Naming three.
+Why: They guide choices.
 
 Type: recall
 Q: What is palliative care?

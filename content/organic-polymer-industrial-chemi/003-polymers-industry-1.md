@@ -9,8 +9,6 @@ visuals: photo:Vulcanization | links
 
 In this lesson: Addition polymers, Condensation polymers, Thermoplastic vs thermoset, Vulcanization, Plastic recycling codes and Haber-Bosch.
 
-The carbon chemistry behind plastics, fuels, drugs and the industrial processes that feed and power the world.
-
 ## The basic idea
 
 How do addition polymers form? Monomers with double bonds link without losing atoms, like ethylene to polyethylene.

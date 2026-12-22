@@ -9,8 +9,6 @@ visuals: cmap:Farmgate price ; Middlemen ; Vertical coordination ; Post-harvest 
 
 In this lesson: Farmgate price, Middlemen, Vertical coordination and Post-harvest loss.
 
-From seed to shelf: why food is cheap, fragile and surprisingly concentrated.
-
 ## The basic idea
 
 What is the farmgate price? The price a farmer receives at the farm before transport and processing.

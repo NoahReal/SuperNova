@@ -9,8 +9,6 @@ visuals: cmap:Rule of law ; Common law vs civil law ; Stare decisis ; Criminal v
 
 In this lesson: Rule of law, Common law vs civil law, Stare decisis, Criminal vs civil law, Burden of proof, Presumption of innocence and Habeas corpus.
 
-How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
-
 ## The basic idea
 
 Rule of law: Everyone, including government, is subject to the law.
@@ -20,6 +18,8 @@ Common law vs civil law: Judge-made precedent (Canada outside Quebec, UK, US) vs
 Stare decisis: Courts follow precedent from higher courts.
 
 Criminal vs civil law: Crimes prosecuted by the state vs disputes between private parties.
+
+## More to know
 
 Burden of proof: "Beyond a reasonable doubt" in criminal cases; "balance of probabilities" in civil cases.
 

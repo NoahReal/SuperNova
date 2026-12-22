@@ -30,15 +30,11 @@ Why do governments subsidize farms? To stabilize income and food supply.
 
 Organic: Yields can be lower.
 
-Greenhouse: Higher cost.
-
 Hydroponics: It saves water.
 
 Livestock: Ruminants digest by fermenting.
 
 Feed conversion: Chickens are efficient.
-
-Dairy: Louis Pasteur.
 
 Farm subsidies: They can distort markets.
 
@@ -50,11 +46,7 @@ Greenhouse: Cheap and unbounded.
 
 Hydroponics: Using sand only.
 
-Livestock: Chickens.
-
 Feed conversion: Cattle are best.
-
-Dairy: Freezing.
 
 Farm subsidies: Saying no impact.
 
@@ -70,7 +62,7 @@ Type: short
 Q: Why use greenhouses?
 A: They extend seasons and control climate.
 Choices: Output per unit of land. ; Wood from responsibly managed forests.
-Why: Higher cost. Cheap and unbounded.
+Why: Cheap and unbounded.
 
 Type: recall
 Q: What is hydroponics?
@@ -82,7 +74,7 @@ Type: short
 Q: Which livestock produces most methane?
 A: Cattle through enteric fermentation.
 Choices: Across northern Canada, Russia and Scandinavia. ; Wind and water removing bare soil.
-Why: Ruminants digest by fermenting. Chickens.
+Why: Ruminants digest by fermenting.
 
 Type: recall
 Q: What is feed conversion ratio?
@@ -94,7 +86,6 @@ Type: short
 Q: What does pasteurization do?
 A: Heats milk to kill pathogens.
 Choices: Dragging nets along the seabed. ; Cattle through enteric fermentation.
-Why: Louis Pasteur. Freezing.
 
 Type: short
 Q: Why do governments subsidize farms?

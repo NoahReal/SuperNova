@@ -9,8 +9,6 @@ visuals: photo:Permutation | links
 
 In this lesson: Permutations, Combinations, Pigeonhole principle, Inclusion-exclusion, Induction, Graph, Euler path and Hamiltonian path.
 
-Counting, logic, networks and proofs: the math behind computing, cryptography and optimization.
-
 ## The basic idea
 
 How many ways can 4 distinct items be ordered? 24, which is 4 factorial.

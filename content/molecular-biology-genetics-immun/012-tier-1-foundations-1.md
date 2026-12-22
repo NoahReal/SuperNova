@@ -34,8 +34,6 @@ DNA to protein: Genetics modules.
 
 Photosynthesis: Energy flow topics.
 
-Cell respiration: Metabolism.
-
 ## Watch out for
 
 Cell theory: Thinking viruses are cells.
@@ -76,7 +74,7 @@ Why: Energy flow topics. Saying plants take in oxygen only.
 Type: short
 Q: What is the purpose of cellular respiration?
 A: To convert glucose energy into ATP.
-Why: Metabolism. Thinking plants do not respire.
+Why: Thinking plants do not respire.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cell theory, Prokaryote vs eukaryote, DNA to protein, Photosynthesis).

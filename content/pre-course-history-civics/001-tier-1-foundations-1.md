@@ -37,11 +37,7 @@ Chronology: Foundation for causal reasoning.
 
 Causation: Used in essay questions.
 
-Bias: Source analysis.
-
 Government types: Frame for civics.
-
-Rights and responsibilities: Civics basics.
 
 ## Watch out for
 
@@ -88,7 +84,7 @@ Type: recall
 Q: How does source bias affect history?
 A: Authors have perspectives that shape what they record.
 Choices: Order of events shows cause and effect. ; Evidence created at the time, such as letters or records.
-Why: Source analysis. Rejecting biased sources entirely.
+Why: Rejecting biased sources entirely.
 
 Type: recall
 Q: What is the difference between a democracy and a monarchy?
@@ -100,7 +96,7 @@ Type: recall
 Q: What is a citizen's role in a democracy?
 A: Voting, obeying law, paying taxes and participating.
 Choices: Authors have perspectives that shape what they record. ; Evidence created at the time, such as letters or records.
-Why: Civics basics. Thinking rights have no duties.
+Why: Thinking rights have no duties.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Primary source, Secondary source, Chronology, Causation).

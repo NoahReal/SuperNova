@@ -29,21 +29,13 @@ Lu Xun: Diary of a Madman.
 
 Haruki Murakami: Global popularity.
 
-Toni Morrison: Won Nobel.
-
 Existential novel: The absurd.
-
-Postcolonial literature: Rushdie, Adichie.
 
 ## Watch out for
 
 Lu Xun: Cultural reform.
 
-Haruki Murakami: Loneliness.
-
 Toni Morrison: Ghost story.
-
-Existential novel: Alienation.
 
 Postcolonial literature: Language choice.
 
@@ -59,25 +51,25 @@ Type: recall
 Q: What marks Murakami's fiction?
 A: Surreal, dreamlike elements in everyday Japanese life.
 Choices: The impact of colonialism on an Igbo community. ; Fantastical events presented as ordinary in a realistic setting.
-Why: Global popularity. Loneliness.
+Why: Global popularity.
 
 Type: short
 Q: What does Beloved explore?
 A: The legacy of slavery and memory.
 Choices: Identity, power and legacies of empire. ; Totalitarian surveillance and control of truth.
-Why: Won Nobel. Ghost story.
+Why: Ghost story.
 
 Type: recall
 Q: What is Camus's The Stranger about?
 A: An indifferent man tried for murder in Algeria.
 Choices: A pioneer of modern Chinese literature critiquing society. ; The impact of colonialism on an Igbo community.
-Why: The absurd. Alienation.
+Why: The absurd.
 
 Type: short
 Q: What does postcolonial literature address?
 A: Identity, power and legacies of empire.
 Choices: Bewildering, oppressive bureaucracy and absurd powerlessness. ; The legacy of slavery and memory.
-Why: Rushdie, Adichie. Language choice.
+Why: Language choice.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Lu Xun, Haruki Murakami, Toni Morrison, Existential novel).

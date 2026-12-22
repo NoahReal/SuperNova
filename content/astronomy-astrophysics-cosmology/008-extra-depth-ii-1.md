@@ -9,8 +9,6 @@ visuals: photo:Parsec | links
 
 In this lesson: Light-year, Parsec, Parallax, Redshift, Hubble law, Big Bang, CMB and Dark matter.
 
-From the Sun and stars to black holes and the fate of the universe.
-
 ## The basic idea
 
 What is a light-year? The distance light travels in one year, about 9.46 trillion km.
@@ -32,8 +30,6 @@ What is dark matter? Unseen matter detected by gravitational effects.
 ## How it works
 
 Light-year: It is a unit of distance.
-
-Parsec: Astronomers use it.
 
 Parallax: It works for nearby stars.
 
@@ -77,7 +73,7 @@ Type: recall
 Q: What is a parsec?
 A: About 3.26 light-years, the distance at which a star shows one arcsecond of parallax.
 Choices: A region of icy bodies beyond Neptune including Pluto. ; Galaxies recede at speeds proportional to their distance.
-Why: Astronomers use it. Calling it time.
+Why: Calling it time.
 
 Type: recall
 Q: How does parallax measure distance?

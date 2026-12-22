@@ -9,8 +9,6 @@ visuals: photo:Zoning | links
 
 In this lesson: Leverage, Cap rate, Location premium, Zoning and supply and Property cycle.
 
-Hotels, rents and property: the metrics, leverage and cycles behind the buildings around us.
-
 ## The basic idea
 
 Why does a mortgage amplify gains and losses in property? A small down payment controls a large asset, so price changes hit equity multiplied.

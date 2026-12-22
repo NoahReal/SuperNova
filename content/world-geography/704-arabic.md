@@ -47,7 +47,7 @@ Somalia: capital Mogadishu, 637,657 km², in Eastern Africa.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, Algeria is the largest, at 2,381,741 km², and Somalia the smallest, at 637,657 km². Africa and Asia each have at least one.
 
 ## Questions
 

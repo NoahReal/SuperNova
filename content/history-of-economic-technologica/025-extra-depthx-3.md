@@ -45,10 +45,6 @@ Steam: It powered industry.
 
 ## Watch out for
 
-Periodic table: Crediting Lavoisier.
-
-Radioactivity: Crediting Becquerel.
-
 Computer: Crediting Turing for the first.
 
 Turing: Calling him an inventor of the PC.
@@ -65,13 +61,13 @@ Type: short
 Q: Who published the first widely accepted periodic table?
 A: Dmitri Mendeleev.
 Choices: Albert Einstein. ; Michael Faraday.
-Why: He predicted undiscovered elements. Crediting Lavoisier.
+Why: He predicted undiscovered elements.
 
 Type: short
 Q: Who studied radioactivity and won two Nobel Prizes in science?
 A: Marie Curie.
 Choices: James Naismith, a Canadian, in 1891. ; Alexander Graham Bell, in 1876.
-Why: She discovered polonium and radium. Crediting Becquerel.
+Why: She discovered polonium and radium.
 
 Type: short
 Q: Who is considered an early pioneer of programmable computing?

@@ -50,17 +50,7 @@ Jump the gun: Example: Let's not jump the gun before the results.
 
 Read between the lines: Used for implication.
 
-Steal the show: Positive.
-
-Turn a blind eye: Critical.
-
-Up in the air: Informal.
-
 Tip of the iceberg: Signals a bigger issue.
-
-Double-edged sword: Balanced analysis.
-
-Face the music: Informal.
 
 Jump the gun: Comes from athletics.
 
@@ -76,19 +66,19 @@ Type: short
 Q: What does the idiom “steal the show” mean?
 A: To attract the most attention.
 Choices: Something with both benefits and drawbacks. ; To stop working for the day.
-Why: Example: The young singer stole the show. Positive.
+Why: Example: The young singer stole the show.
 
 Type: short
 Q: What does the idiom “turn a blind eye” mean?
 A: To deliberately ignore wrongdoing.
 Choices: Slightly ill. ; Something with both benefits and drawbacks.
-Why: Example: Management turned a blind eye to the problem. Critical.
+Why: Example: Management turned a blind eye to the problem.
 
 Type: short
 Q: What does the idiom “up in the air” mean?
 A: Not yet decided.
 Choices: To avoid the main point. ; To describe exactly what is true.
-Why: Example: Our plans are still up in the air. Informal.
+Why: Example: Our plans are still up in the air.
 
 Type: recall
 Q: What does the idiom “the tip of the iceberg” mean?
@@ -100,13 +90,13 @@ Type: short
 Q: What does the idiom “a double-edged sword” mean?
 A: Something with both benefits and drawbacks.
 Choices: To make more effort than expected. ; To stop working for the day.
-Why: Example: Fame is a double-edged sword. Balanced analysis.
+Why: Example: Fame is a double-edged sword.
 
 Type: recall
 Q: What does the idiom “face the music” mean?
 A: To accept the consequences of your actions.
 Choices: To ease tension at the start of a social situation. ; Something that distracts from the real issue.
-Why: Example: He had to face the music for his mistake. Informal.
+Why: Example: He had to face the music for his mistake.
 
 Type: short
 Q: What does the idiom “jump the gun” mean?

@@ -9,8 +9,6 @@ visuals: photo:RPK | links
 
 In this lesson: Load factor, ASK, RPK, CASK, RASK, Yield, Breakeven load factor and Hub and spoke.
 
-How airlines really make money, why planes fly the routes they do, and what keeps thousands of aircraft from colliding.
-
 ## The basic idea
 
 What is load factor? The share of available seats filled by passengers.
@@ -57,13 +55,7 @@ RPK: Using seats.
 
 CASK: Using revenue.
 
-RASK: Using cost.
-
 Yield: Using load factor.
-
-Breakeven load factor: Saying 50.
-
-Hub and spoke: Point-to-point.
 
 ## Questions
 
@@ -95,7 +87,7 @@ Type: short
 Q: What is RASK?
 A: Revenue per available seat kilometre.
 Choices: Airbus and Boeing. ; Revenue per passenger kilometre.
-Why: It must exceed CASK to profit. Using cost.
+Why: It must exceed CASK to profit.
 
 Type: short
 Q: What is airline yield?
@@ -107,13 +99,13 @@ Type: recall
 Q: What is a breakeven load factor?
 A: The fill rate at which revenue equals cost.
 Choices: Pilots, crew and ground staff are numerous and skilled. ; Seats times distance flown, a capacity measure.
-Why: Typically 75 to 85 percent. Saying 50.
+Why: Typically 75 to 85 percent.
 
 Type: recall
 Q: What is a hub-and-spoke network?
 A: Routes funnel through central airports to connect many cities.
 Choices: A twin-aisle plane used for long routes. ; Seats times distance flown, a capacity measure.
-Why: It boosts connections. Point-to-point.
+Why: It boosts connections.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Load factor, ASK, RPK, CASK).

@@ -43,8 +43,6 @@ Database primary key: Relational design.
 
 Client and server: Web architecture.
 
-Encryption: Security basics.
-
 Abstraction: Design principle.
 
 ## Watch out for
@@ -107,7 +105,7 @@ Type: recall
 Q: What is the difference between symmetric and asymmetric encryption?
 A: Symmetric uses one shared key, asymmetric uses a public and private key pair.
 Choices: Stack is last in, first out, queue is first in, first out. ; A unique identifier for each row in a table.
-Why: Security basics. Thinking the public key can decrypt.
+Why: Thinking the public key can decrypt.
 
 Type: recall
 Q: Why is abstraction central to software?

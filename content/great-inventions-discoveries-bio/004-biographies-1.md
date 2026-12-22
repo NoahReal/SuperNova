@@ -9,8 +9,6 @@ visuals: photo:Genghis Khan | map:India | links
 
 In this lesson: Alexander the Great (deep dive), Julius Caesar (deep dive), Genghis Khan (deep dive), Joan of Arc (deep dive), Elizabeth I (deep dive) and Napoleon (deep dive).
 
-The breakthroughs and the people behind them, from the printing press to the internet.
-
 ## The basic idea
 
 Who was Alexander the Great? The Macedonian king who conquered the Persian Empire and reached India before dying at 32 in 323 BC.

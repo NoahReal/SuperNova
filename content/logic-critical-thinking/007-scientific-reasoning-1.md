@@ -9,8 +9,6 @@ visuals: photo:Confounding | links
 
 In this lesson: Correlation versus causation, Confounding variable, Randomized controlled trial, Double-blind study, Placebo effect, Control group, Statistical significance and p-value.
 
-The toolkit for thinking clearly: argument structure, formal logic, the razors that cut away weak explanations, and how to judge scientific evidence.
-
 ## The basic idea
 
 Correlation versus causation: Two variables moving together does not prove one causes the other.
@@ -20,6 +18,8 @@ Confounding variable: A hidden factor that influences both variables.
 Randomized controlled trial: Participants are randomly assigned to treatment or control.
 
 Double-blind study: Neither participants nor researchers know who gets the treatment.
+
+## More to know
 
 Placebo effect: Improvement from believing one has been treated.
 

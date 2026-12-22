@@ -360,7 +360,7 @@ async function todayView() {
 function mistakeItems(fulls) {
   const out = [];
   fulls.forEach(c => c.lessons.forEach(l => { if (!passed(c.id, l.id)) return; l.questions.forEach((q, i) => {
-    const key = `${c.id}/${l.id}/${i}`, st = S.q[key];
+    const key = `${c.id}/${l.id}/${(q && q.k != null) ? q.k : i}`, st = S.q[key];
     if (st && q.type !== 'explain' && (st.failedLast || (st.lapses || 0) >= 2)) out.push({ lesson: l, q, i, key, c, cid: c.id, w: (st.failedLast ? 10 : 0) + (st.lapses || 0) });
   }); }));
   return out.sort((x, y) => y.w - x.w);
@@ -381,7 +381,7 @@ async function extrasHTML(fulls) {
 }
 async function quickQuiz() {
   const fulls = await enrolledFull();
-  const pool = shuffle(fulls.flatMap(c => c.lessons.filter(l => passed(c.id, l.id)).flatMap(l => l.questions.map((q, i) => ({ lesson: l, q, i, key: `${c.id}/${l.id}/${i}`, c, cid: c.id })).filter(x => x.q.type !== 'explain' && x.q.type !== 'gen'))));
+  const pool = shuffle(fulls.flatMap(c => c.lessons.filter(l => passed(c.id, l.id)).flatMap(l => l.questions.map((q, i) => ({ lesson: l, q, i, key: `${c.id}/${l.id}/${(q && q.k != null) ? q.k : i}`, c, cid: c.id })).filter(x => x.q.type !== 'explain' && x.q.type !== 'gen'))));
   if (!pool.length) { location.hash = '#/'; return; }
   startMixed(pool.slice(0, 5), 'Daily quiz', () => {
     const r = RV.right, first = !(S.quick || {})[today()];
@@ -840,11 +840,11 @@ function secOf(lesson, q) {
   return best || 'The lesson';
 }
 function quizItems() {
-  const qs = L.l.questions, own = qs.map((q, i) => ({ q, i, lesson: L.l, key: `${L.cid}/${L.lid}/${i}`, section: secOf(L.l, q) }));
+  const qs = L.l.questions, own = qs.map((q, i) => ({ q, i, lesson: L.l, key: `${L.cid}/${L.lid}/${(q && q.k != null) ? q.k : i}`, section: secOf(L.l, q) }));
   const ex = isBasic(L.l) ? [] : own.filter(x => x.q.type === 'explain'), rest = shuffle(own.filter(x => x.q.type !== 'explain'));   // Basic: no essay
   // retrieval from earlier lessons in the course: keeps older material alive
   const earlier = L.c.lessons.filter(x => x.id !== L.lid && passed(L.cid, x.id));
-  const extra = shuffle(earlier.flatMap(x => x.questions.map((q, i) => ({ q, i, lesson: x, key: `${L.cid}/${x.id}/${i}`, extra: true, section: 'From ' + x.title })).filter(y => !['explain', 'gen'].includes(y.q.type)))).slice(0, earlier.length >= 3 ? 2 : earlier.length ? 1 : 0);
+  const extra = shuffle(earlier.flatMap(x => x.questions.map((q, i) => ({ q, i, lesson: x, key: `${L.cid}/${x.id}/${(q && q.k != null) ? q.k : i}`, extra: true, section: 'From ' + x.title })).filter(y => !['explain', 'gen'].includes(y.q.type)))).slice(0, earlier.length >= 3 ? 2 : earlier.length ? 1 : 0);
   return [...rest.slice(0, Math.ceil(rest.length / 2)), ...extra.slice(0, 1), ...rest.slice(Math.ceil(rest.length / 2)), ...extra.slice(1), ...ex];
 }
 function quizBrief() {
@@ -1148,10 +1148,10 @@ const unitDone = (c, uid) => c.lessons.filter(l => l.unit === uid).every(l => pa
 const allDone = c => c.units.every(u => unitDone(c, u.id));
 let TS = null;
 function pickItems(c, lessons, n, nConn) {
-  const pool = shuffle(lessons.flatMap(l => l.questions.map((q, i) => ({ lesson: l, q, i, key: `${c.id}/${l.id}/${i}` })).filter(x => x.q.type !== 'explain')));
+  const pool = shuffle(lessons.flatMap(l => l.questions.map((q, i) => ({ lesson: l, q, i, key: `${c.id}/${l.id}/${(q && q.k != null) ? q.k : i}` })).filter(x => x.q.type !== 'explain')));
   const ids = new Set(lessons.map(l => l.id));
   const conns = shuffle(connections(c).filter(x => ids.has(x.lesson.id) && ids.has(x.from.id))).slice(0, nConn).map(x => ({ lesson: x.lesson, q: x.q, key: x.key, conn: true }));
-  const explain = shuffle(lessons).slice(0, 1).map(l => { const i = l.questions.findIndex(q => q.type === 'explain'); return { lesson: l, q: l.questions[i], i, key: `${c.id}/${l.id}/${i}` }; });
+  const explain = shuffle(lessons.filter(l => l.questions.some(q => q.type === 'explain'))).slice(0, 1).map(l => { const i = l.questions.findIndex(q => q.type === 'explain'); const q = l.questions[i]; return { lesson: l, q, i, key: `${c.id}/${l.id}/${(q && q.k != null) ? q.k : i}` }; });
   return [...pool.slice(0, n), ...explain, ...conns];
 }
 async function unitTest(cid, uid) {
@@ -1260,7 +1260,7 @@ async function weakView(arg) {
   const ws = weakUnits(), all = Object.entries((S.prof || {}).unit || {}).filter(([, v]) => v.n >= 4);
   const hard = Object.entries(S.q).filter(([, v]) => (v.lapses || 0) >= 1 || v.failedLast).sort((a, b) => (b[1].lapses || 0) - (a[1].lapses || 0)).slice(0, 12);
   const fulls = await Promise.all([...new Set(hard.map(([k]) => k.split('/')[0]))].map(getCourse));
-  const qOf = k => { const [cid, lid, i] = k.split('/'), f = fulls.find(x => x.id === cid), l = f && f.lessons.find(x => x.id === lid); return l && l.questions[+i] ? { l, q: l.questions[+i], cid } : null; };
+  const qOf = k => { const [cid, lid, i] = k.split('/'), f = fulls.find(x => x.id === cid), l = f && f.lessons.find(x => x.id === lid); const q = l && (l.questions.find(x => x.k === +i) || (l.questions.every(x => x.k == null) && l.questions[+i])); return q ? { l, q, cid } : null; };
   page('progress', `<p class="eyebrow">Your record ${premTag()}</p><h1>Weak spots</h1>
   <p class="lead">Units where you get fewer than 7 in 10 questions right, worst first. Drill one: ten questions from the lessons you have passed there.</p>
   ${ws.length ? `<div class="rows weak">${ws.map(w => `<div class="row"><div><b>${esc(w.u.title)}</b><p class="muted">${esc(w.c.title)} · ${w.n} answers</p><span class="lbar wk"><i style="width:${w.pct}%"></i></span></div><span class="wpct">${w.pct}%</span><button class="btn ghost" onclick="SN.drillUnit('${w.cid}','${esc(w.uid)}')">Drill</button></div>`).join('')}</div>`
@@ -1269,7 +1269,7 @@ async function weakView(arg) {
 }
 SN.drillUnit = async (cid, uid) => {
   const c = await getCourse(cid), ls = c.lessons.filter(l => l.unit === uid && passed(cid, l.id));
-  const items = shuffle(ls.flatMap(l => l.questions.map((q, i) => ({ lesson: l, q, i, key: `${cid}/${l.id}/${i}`, c, cid })).filter(x => !['explain', 'gen'].includes(x.q.type)))).slice(0, 10);
+  const items = shuffle(ls.flatMap(l => l.questions.map((q, i) => ({ lesson: l, q, i, key: `${cid}/${l.id}/${(q && q.k != null) ? q.k : i}`, c, cid })).filter(x => !['explain', 'gen'].includes(x.q.type)))).slice(0, 10);
   if (!items.length) return say('Pass a lesson in this unit first.');
   startTest(c, `Drill: ${c.units.find(u => u.id === uid).title}`, `${cid}/drill-${uid}`, items);
 };

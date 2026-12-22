@@ -9,8 +9,6 @@ visuals: cmap:Pythagoras ; Euclid ; Archimedes ; Eratosthenes ; Hypatia ; Aryabh
 
 In this lesson: Pythagoras, Euclid, Archimedes, Eratosthenes, Hypatia, Aryabhata and Brahmagupta.
 
-Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
-
 ## The basic idea
 
 Pythagoras: Pythagorean theorem; numbers as the essence of reality.
@@ -20,6 +18,8 @@ Euclid: Elements, the most influential maths textbook ever.
 Archimedes: Estimated π; principle of buoyancy ("Eureka!"); levers.
 
 Eratosthenes: Measured Earth's circumference; prime number sieve.
+
+## More to know
 
 Hypatia: First well-known female mathematician; killed by a mob.
 

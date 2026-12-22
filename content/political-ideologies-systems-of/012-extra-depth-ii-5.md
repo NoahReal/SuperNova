@@ -32,25 +32,11 @@ Civil liberties: Speech and religion.
 
 Social contract: Hobbes, Locke, Rousseau.
 
-Divine right: Challenged by Enlightenment.
-
 Mixed economy: Most countries.
-
-Technocracy: Trade-offs.
 
 ## Watch out for
 
-Judicial review: Parliament.
-
-Civil liberties: Services.
-
 Social contract: Divine right.
-
-Divine right: People.
-
-Mixed economy: Pure.
-
-Technocracy: Elected.
 
 ## Questions
 
@@ -58,13 +44,13 @@ Type: short
 Q: What is judicial review?
 A: Courts can strike down unconstitutional laws.
 Choices: Legislative, executive and judicial. ; Individual liberty and minimal state.
-Why: Marbury v Madison. Parliament.
+Why: Marbury v Madison.
 
 Type: short
 Q: What are civil liberties?
 A: Protections against government interference.
 Choices: Rule by experts. ; Authoritarian ultranationalism with a strong leader.
-Why: Speech and religion. Services.
+Why: Speech and religion.
 
 Type: recall
 Q: What is the social contract?
@@ -76,19 +62,17 @@ Type: short
 Q: What was the divine right of kings?
 A: Monarchs derive authority from God.
 Choices: Policy centred on ecological sustainability. ; Citizens vote on decisions themselves.
-Why: Challenged by Enlightenment. People.
 
 Type: short
 Q: What is a mixed economy?
 A: Markets plus government involvement.
 Choices: Pitting the people against elites. ; Individual liberty and minimal state.
-Why: Most countries. Pure.
+Why: Most countries.
 
 Type: short
 Q: What is technocracy?
 A: Rule by experts.
 Choices: Legislative, executive and judicial. ; Government by religious authority.
-Why: Trade-offs. Elected.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Judicial review, Civil liberties, Social contract, Divine right).

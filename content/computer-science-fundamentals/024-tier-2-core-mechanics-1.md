@@ -50,8 +50,6 @@ Array vs linked list: Assuming linked lists are always faster.
 
 Hash table: Ignoring collisions.
 
-Stack and queue: Mixing them up.
-
 Pass by value vs reference: Assuming a copy is made.
 
 ## Questions
@@ -84,7 +82,7 @@ Type: recall
 Q: How do stacks and queues order removal?
 A: Stack is last in first out, queue is first in first out.
 Choices: For frequent insertions and deletions in the middle, arrays give fast random access. ; A hash function maps keys directly to positions, giving O(1) average access.
-Why: Used in parsing and scheduling. Mixing them up.
+Why: Used in parsing and scheduling.
 
 Type: recall
 Q: What happens when you modify a list passed to a function in many languages?

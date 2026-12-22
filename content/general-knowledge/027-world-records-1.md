@@ -9,8 +9,6 @@ visuals: cmap:Tallest mountain ; Longest river ; Largest ocean ; Largest desert 
 
 In this lesson: Tallest mountain, Longest river, Largest ocean, Largest desert, Largest country, Smallest country, Most populous country and Longest coastline.
 
-World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
-
 ## The basic idea
 
 Tallest mountain: Mount Everest, 8,849 m (Nepal/China).
@@ -20,6 +18,8 @@ Longest river: Nile (about 6,650 km), with the Amazon a close rival by some meas
 Largest ocean: Pacific, covering about a third of Earth.
 
 Largest desert: Antarctica (cold desert); Sahara is the largest hot desert.
+
+## More to know
 
 Largest country: Russia (17.1 million km²); Canada is second.
 

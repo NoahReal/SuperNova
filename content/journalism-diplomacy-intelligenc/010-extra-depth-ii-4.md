@@ -34,85 +34,49 @@ Track two: Back channel.
 
 Summit: High level.
 
-Sanctions: Economic.
-
-Mediation: Neutral.
-
-Intelligence cycle: Process.
-
-HUMINT: Spies.
-
-SIGINT: NSA.
-
-OSINT: Public.
-
-## Watch out for
-
-Track two: Official.
-
-Summit: Embassy.
-
-Sanctions: Treaties.
-
-Mediation: Judge.
-
-Intelligence cycle: Random.
-
-HUMINT: Satellites.
-
-SIGINT: Human.
-
-OSINT: Secret.
-
 ## Questions
 
 Type: short
 Q: What is track two diplomacy?
 A: Unofficial dialogue between non-government actors.
 Choices: Intelligence from imagery. ; It corroborates facts.
-Why: Back channel. Official.
+Why: Back channel.
 
 Type: short
 Q: What is a summit?
 A: A meeting of heads of state.
 Choices: Penalties imposed to change behaviour. ; Canada's civilian security intelligence agency.
-Why: High level. Embassy.
+Why: High level.
 
 Type: short
 Q: What are sanctions?
 A: Penalties imposed to change behaviour.
 Choices: Written defamation. ; Influence through force or economic pressure.
-Why: Economic. Treaties.
 
 Type: short
 Q: What does a mediator do in diplomacy?
 A: Helps parties reach agreement.
 Choices: Verifies claims before or after publication. ; Canada's civilian security intelligence agency.
-Why: Neutral. Judge.
 
 Type: short
 Q: What is the intelligence cycle?
 A: Planning, collection, processing, analysis and dissemination.
 Choices: Penalties imposed to change behaviour. ; Managing relations between states by negotiation.
-Why: Process. Random.
 
 Type: short
 Q: What is HUMINT?
 A: Intelligence from human sources.
 Choices: Canada's civilian security intelligence agency. ; Information used without naming the source.
-Why: Spies. Satellites.
 
 Type: short
 Q: What is SIGINT?
 A: Intelligence from intercepted signals.
 Choices: Written defamation. ; It holds power to account.
-Why: NSA. Human.
 
 Type: short
 Q: What is OSINT?
 A: Intelligence from open sources.
 Choices: Intelligence from intercepted signals. ; It holds power to account.
-Why: Public. Secret.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Track two, Summit, Sanctions, Mediation).

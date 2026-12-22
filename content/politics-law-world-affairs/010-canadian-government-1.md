@@ -9,8 +9,6 @@ visuals: photo:Prime minister | links
 
 In this lesson: Constitutional monarchy, Parliament, Prime Minister, Cabinet, Responsible government and Federalism.
 
-How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
-
 ## The basic idea
 
 Constitutional monarchy: King Charles III is head of state, represented by the Governor General federally and Lieutenant Governors provincially.
@@ -18,6 +16,8 @@ Constitutional monarchy: King Charles III is head of state, represented by the G
 Parliament: The King, the Senate (105 appointed senators) and the House of Commons (343 elected MPs since 2025).
 
 Prime Minister: Leader of the party that holds the confidence of the House; appoints cabinet. Currently Mark Carney (Liberal).
+
+## More to know
 
 Cabinet: Ministers responsible for departments; collective responsibility.
 

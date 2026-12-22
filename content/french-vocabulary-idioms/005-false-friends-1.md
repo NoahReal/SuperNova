@@ -9,8 +9,6 @@ visuals: cmap:Actuellement ; Librairie ; Rester ; Demander ; Sensible | links
 
 In this lesson: Actuellement, Librairie, Rester, Demander and Sensible.
 
-Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
-
 ## The basic idea
 
 What does actuellement mean? Currently, not actually (which is en fait).

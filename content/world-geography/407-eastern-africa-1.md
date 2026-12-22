@@ -7,7 +7,7 @@ visuals: flags:et=Ethiopia;tz=Tanzania;mz=Mozambique;zm=Zambia;so=Somalia | map:
 
 ## Why it matters
 
-Eastern Africa: 17 countries, the largest 5 here. Learn each flag, capital and place on the map.
+Eastern Africa: 17 countries, the largest 5 here. The Great Rift Valley and the Horn of Africa, where many of the oldest fossils of human ancestors were found.
 
 ## The countries
 

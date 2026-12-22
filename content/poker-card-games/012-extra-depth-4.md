@@ -30,8 +30,6 @@ Card counting: It is legal but unwelcome.
 
 House edge: It guarantees long-run profit.
 
-Solitaire: Klondike is common.
-
 Rummy: Players draw and discard.
 
 Cribbage: It uses a pegboard.
@@ -49,8 +47,6 @@ Solitaire: Calling it multiplayer.
 Rummy: Playing tricks.
 
 Cribbage: Playing tricks.
-
-Hearts: Collecting them.
 
 ## Questions
 
@@ -70,7 +66,7 @@ Type: short
 Q: What is solitaire?
 A: A one-player card game.
 Choices: Form sets and runs. ; Revealing hands to decide the pot.
-Why: Klondike is common. Calling it multiplayer.
+Why: Calling it multiplayer.
 
 Type: short
 Q: What is the goal in rummy?
@@ -88,7 +84,7 @@ Type: recall
 Q: What is the aim in hearts?
 A: Avoid taking hearts and the queen of spades.
 Choices: Three of a kind plus a pair. ; Tracking high and low cards to estimate advantage.
-Why: Low score wins. Collecting them.
+Why: Low score wins.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Card counting, House edge, Solitaire, Rummy).

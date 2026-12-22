@@ -9,8 +9,6 @@ visuals: cmap:New York Yankees ; Los Angeles Dodgers ; Boston Red Sox ; San Fran
 
 In this lesson: New York Yankees, Los Angeles Dodgers, Boston Red Sox, San Francisco Giants, St. Louis Cardinals, Chicago Cubs, Toronto Blue Jays and Montreal Expos.
 
-America's pastime: nine innings, three outs per half-inning, and a deep culture of statistics. Learn the classic franchises, the legends (Ruth, Robinson, Aaron, Ohtani), the World Series history and how the game actually works.
-
 ## The basic idea
 
 New York Yankees: Most successful franchise in North American sports with 27 World Series titles; Babe Ruth, Lou Gehrig, Joe DiMaggio, Mickey Mantle, Derek Jeter and Aaron Judge.
@@ -20,6 +18,8 @@ Los Angeles Dodgers: Moved from Brooklyn in 1958; Jackie Robinson broke the colo
 Boston Red Sox: Fenway Park's "Green Monster"; ended the 86-year "Curse of the Bambino" in 2004 and won again in 2007, 2013 and 2018.
 
 San Francisco Giants: Moved from New York in 1958; home of Willie Mays and Barry Bonds; won three titles in five years (2010, 2012, 2014).
+
+## More to know
 
 St. Louis Cardinals: 11 World Series titles, the most in the National League; Stan Musial's team.
 

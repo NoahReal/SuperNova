@@ -9,8 +9,6 @@ visuals: photo:Linear combination | links
 
 In this lesson: Superposition, Original horizontality, Cross-cutting, Unconformity, Index fossil, Radiometric and Carbon dating.
 
-How geologists read rock layers and fossils to date Earth history, and the major turning points in the evolution of life.
-
 ## The basic idea
 
 What is the law of superposition? In undisturbed layers, the oldest are at the bottom.
@@ -45,8 +43,6 @@ Carbon dating: It dates organic material.
 
 ## Watch out for
 
-Superposition: Reversing.
-
 Original horizontality: Saying always tilted.
 
 Cross-cutting: Saying older.
@@ -65,7 +61,7 @@ Type: recall
 Q: What is the law of superposition?
 A: In undisturbed layers, the oldest are at the bottom.
 Choices: A widespread, short-lived fossil used to date layers. ; A gap in the rock record from erosion or no deposition.
-Why: It orders strata. Reversing.
+Why: It orders strata.
 
 Type: short
 Q: What is original horizontality?

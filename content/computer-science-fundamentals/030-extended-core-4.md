@@ -57,8 +57,6 @@ Objects: Treating it as the only way.
 
 Class: Mixing class and object.
 
-Inheritance: Overusing it.
-
 API: Confusing it with a website.
 
 JSON: Calling it a language.
@@ -91,7 +89,7 @@ Type: short
 Q: What is inheritance?
 A: A class reusing and extending another.
 Choices: A sequence of characters. ; Hardware can reliably represent two states.
-Why: It shares code. Overusing it.
+Why: It shares code.
 
 Type: recall
 Q: What is an API?

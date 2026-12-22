@@ -9,8 +9,6 @@ visuals: photo:Telephone | links
 
 In this lesson: Analytical Engine designed, Telephone, Radio, Television, ENIAC, Transistor, Integrated circuit and ARPANET and Moon landing.
 
-How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
-
 ## The basic idea
 
 Analytical Engine designed: Babbage's mechanical general-purpose computer (never fully built).
@@ -20,6 +18,8 @@ Telephone: Alexander Graham Bell.
 Radio: Marconi; in 1901 he received the first transatlantic signal at Signal Hill, Newfoundland.
 
 Television: Philo Farnsworth's electronic TV.
+
+## More to know
 
 ENIAC: Early general-purpose electronic computer.
 

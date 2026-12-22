@@ -9,8 +9,6 @@ visuals: photo:Tulip mania | map:Japan | links
 
 In this lesson: Tulip mania, South Sea Bubble, Panic of 1907, Wall Street Crash, Black Monday and Japan's bubble.
 
-Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
-
 ## The basic idea
 
 Tulip mania: Dutch tulip bulb prices soared then collapsed; early bubble.
@@ -18,6 +16,8 @@ Tulip mania: Dutch tulip bulb prices soared then collapsed; early bubble.
 South Sea Bubble: British company shares crashed; Newton lost a fortune.
 
 Panic of 1907: Bank runs stopped by J. P. Morgan; led to the US Federal Reserve.
+
+## More to know
 
 Wall Street Crash: Market lost about 89% by 1932; Great Depression.
 

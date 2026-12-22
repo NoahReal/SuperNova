@@ -10,8 +10,6 @@ photo_from: how-modern-tech-works/deep-dive-devices-networ-1
 
 In this lesson: Wi-Fi vs cellular, Bluetooth, Operating system role, RAM vs storage, SSD vs hard drive, CPU cores and Cache.
 
-What actually happens when you tap a screen, send a message or ask an AI.
-
 ## The basic idea
 
 How does Wi-Fi differ from cellular data? Wi-Fi is a short-range local network; cellular uses licensed towers over wide areas.

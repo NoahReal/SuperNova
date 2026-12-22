@@ -49,13 +49,9 @@ Move on: Example: It's time to move on.
 
 ## Watch out for
 
-Give in: Neutral.
-
 Go over: Common in meetings.
 
 Hold back: Also to hold back tears.
-
-Iron out: Informal-professional.
 
 Kick off: Informal; football origin.
 
@@ -71,7 +67,7 @@ Type: short
 Q: What does the phrasal verb “give in” mean?
 A: To surrender or yield.
 Choices: To stop using something gradually. ; To gradually disappear.
-Why: Example: The child finally gave in and apologised. Neutral.
+Why: Example: The child finally gave in and apologised.
 
 Type: short
 Q: What does the phrasal verb “go over” mean?
@@ -89,7 +85,7 @@ Type: short
 Q: What does the phrasal verb “iron out” mean?
 A: To resolve small problems or differences.
 Choices: To decide something is not possible. ; To tolerate something annoying.
-Why: Example: We still need to iron out a few details. Informal-professional.
+Why: Example: We still need to iron out a few details.
 
 Type: short
 Q: What does the phrasal verb “kick off” mean?

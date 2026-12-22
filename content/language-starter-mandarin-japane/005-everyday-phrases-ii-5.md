@@ -30,8 +30,6 @@ How do you say thank you in Arabic? Shukran (شكرا).
 
 ## How it works
 
-Japanese politeness: Politeness matters.
-
 Japanese good bye: Sayonara feels final.
 
 Japanese delicious: Useful at meals.
@@ -54,8 +52,6 @@ Japanese good bye: Using it daily.
 
 Japanese delicious: Using it for tasty drinks only.
 
-Japanese eat: Skipping it.
-
 Arabic hello: Using only formal forms.
 
 Arabic peace: Treating it as only religious.
@@ -70,7 +66,7 @@ Type: short
 Q: Why does Japanese have formal and casual forms?
 A: Social relationships shape speech levels.
 Choices: Shukran (شكرا). ; Ichi, ni, san (一, 二, 三).
-Why: Politeness matters. Using casual speech with strangers.
+Why: Using casual speech with strangers.
 
 Type: recall
 Q: How do you say goodbye in Japanese?
@@ -88,7 +84,7 @@ Type: short
 Q: What do people say before eating in Japan?
 A: Itadakimasu (いただきます).
 Choices: Wa alaykum as-salam (وعليكم السلام). ; Qing (请).
-Why: It expresses gratitude. Skipping it.
+Why: It expresses gratitude.
 
 Type: short
 Q: How do you say hello in Arabic?

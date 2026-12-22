@@ -10,8 +10,6 @@ photo_from: philosophy-great-thinkers/extra-depth-1
 
 In this lesson: Confucius, Laozi, Wu wei, Mencius, Epicurus and Marcus Aurelius.
 
-The big questions and the people who asked them: ethics, knowledge, mind, politics and meaning, from Socrates to today.
-
 ## The basic idea
 
 What is central to Confucian ethics? Ren (humaneness), li (ritual propriety) and filial piety.
@@ -48,11 +46,7 @@ Laozi: Saying it is a god.
 
 Wu wei: Reading it as doing nothing.
 
-Mencius: Mixing with Xunzi.
-
 Epicurus: Equating it with indulgence.
-
-Marcus Aurelius: Calling him Greek.
 
 ## Questions
 
@@ -78,7 +72,7 @@ Type: short
 Q: What did Mencius believe about human nature?
 A: It is basically good.
 Choices: God is identical with nature. ; Reconcile Aristotle with Christian faith.
-Why: Education cultivates it. Mixing with Xunzi.
+Why: Education cultivates it.
 
 Type: recall
 Q: What did Epicurus teach?
@@ -90,7 +84,7 @@ Type: recall
 Q: What is Marcus Aurelius known for?
 A: Stoic Meditations written as a Roman emperor.
 Choices: Meaning comes from use in language games. ; The good life is pleasure as freedom from pain and disturbance.
-Why: It teaches self-discipline. Calling him Greek.
+Why: It teaches self-discipline.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Confucius, Laozi, Wu wei, Mencius).

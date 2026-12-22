@@ -9,8 +9,6 @@ visuals: cmap:Brent vs WTI ; Natural gas LNG ; OPEC+ quotas ; Resource curse ; S
 
 In this lesson: Brent vs WTI, Natural gas LNG, OPEC+ quotas, Resource curse and Strategic Petroleum Reserve.
 
-How oil, gas, metals and crops are priced, traded and hedged, and why commodity prices are so volatile.
-
 ## The basic idea
 
 What are Brent and WTI? Benchmark crude oil prices: Brent from the North Sea, WTI from the US inland.

@@ -9,8 +9,6 @@ visuals: photo:Arabic script | links
 
 In this lesson: Arabic script, Root system, Modern Standard Arabic, Sounds and Greetings.
 
-How three major non-European languages work and what a beginner needs first: writing, sounds, grammar and the traps that surprise English speakers.
-
 ## The basic idea
 
 How is Arabic written? From right to left in a cursive script where letters connect.
@@ -32,8 +30,6 @@ Root system: K-T-B relates to writing: kitab, katib, maktab.
 Modern Standard Arabic: Speakers use both.
 
 Sounds: Practice listening.
-
-Greetings: Marhaba is informal.
 
 ## Watch out for
 
@@ -77,7 +73,7 @@ Type: recall
 Q: How do you say hello in Arabic?
 A: As-salamu alaykum, answered by wa alaykum as-salam.
 Choices: Throat sounds like ayn and ha, and emphatic consonants. ; Sentences without a verb, such as the house big.
-Why: Marhaba is informal. Culture values greetings.
+Why: Culture values greetings.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arabic script, Root system, Modern Standard Arabic, Sounds).

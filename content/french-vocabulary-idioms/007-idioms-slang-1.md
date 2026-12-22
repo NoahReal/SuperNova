@@ -9,8 +9,6 @@ visuals: photo:Boulot | links
 
 In this lesson: Avoir le cafard, Poser un lapin, Bouquin and boulot and Verlan.
 
-Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
-
 ## The basic idea
 
 What does avoir le cafard mean? To feel down (literally to have the cockroach).

@@ -42,8 +42,6 @@ Deduction: It guarantees truth if premises hold.
 
 Induction: Science relies on it.
 
-Abduction: Doctors use it.
-
 Syllogism: It tests validity.
 
 Modus ponens: It is a valid rule.
@@ -102,7 +100,7 @@ Type: short
 Q: What is abductive reasoning?
 A: Inferring the best explanation for evidence.
 Choices: Flips the truth value of A. ; A universal claim is false.
-Why: Doctors use it. Thinking it proves.
+Why: Thinking it proves.
 
 Type: recall
 Q: What is a syllogism?

@@ -34,8 +34,6 @@ Diagnostic error: Common cause of error.
 
 Screening harms: Leads to unnecessary treatment.
 
-Chronic vs acute: Management differs.
-
 Palliative care: Can accompany treatment.
 
 Medical ethics: Often conflict.
@@ -53,8 +51,6 @@ Screening harms: Balance with early detection.
 Chronic vs acute: Acute can become chronic.
 
 Palliative care: Often misunderstood as end-only.
-
-Medical ethics: Judgement needed.
 
 Confounding: Observational studies prone.
 
@@ -82,7 +78,7 @@ Type: recall
 Q: How do acute and chronic conditions differ?
 A: Acute starts suddenly and is short, chronic lasts long.
 Choices: Rare diseases produce many false positives even with good tests. ; Finding disease that would never cause harm.
-Why: Management differs. Acute can become chronic.
+Why: Acute can become chronic.
 
 Type: recall
 Q: What does palliative care focus on?
@@ -94,7 +90,7 @@ Type: short
 Q: What are the four principles of medical ethics?
 A: Autonomy, beneficence, non-maleficence and justice.
 Choices: It balances unknown factors between groups. ; Benefits must be weighed against harms.
-Why: Often conflict. Judgement needed.
+Why: Often conflict.
 
 Type: recall
 Q: What is a confounder?

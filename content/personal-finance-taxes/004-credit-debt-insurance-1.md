@@ -9,8 +9,6 @@ visuals: photo:Price | links
 
 In this lesson: Credit score, Mortgage amortisation, Interest rates and prices, Insurance principle and Emergency fund.
 
-The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
-
 ## The basic idea
 
 What affects a credit score most? Payment history and credit utilisation (balance as a share of limits) carry the most weight.

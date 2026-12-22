@@ -60,12 +60,6 @@ Cold War: Saying it was a direct war.
 
 Decolonization: Saying it happened overnight.
 
-Civil rights: Placing it in the 1930s.
-
-Berlin Wall: Dating it to 1961.
-
-Soviet collapse: Saying 1989.
-
 ## Questions
 
 Type: short
@@ -102,19 +96,19 @@ Type: recall
 Q: What was the US civil rights movement?
 A: A struggle to end racial segregation and discrimination, peaking in the 1950s and 60s.
 Choices: By elected magistrates, a Senate and assemblies. ; Civil wars and the rise of Augustus as emperor.
-Why: It changed US law. Placing it in the 1930s.
+Why: It changed US law.
 
 Type: recall
 Q: What did the fall of the Berlin Wall in 1989 signal?
 A: The decline of communist rule in Eastern Europe.
 Choices: A rivalry between the US and the Soviet Union, from about 1947 to 1991, fought indirectly. ; A first-hand record from the time, such as a letter, diary or photograph.
-Why: It led to German reunification. Dating it to 1961.
+Why: It led to German reunification.
 
 Type: short
 Q: When did the Soviet Union dissolve?
 A: In 1991.
 Choices: Reason, rights and limits on authority. ; 1939 to 1945.
-Why: It ended the Cold War. Saying 1989.
+Why: It ended the Cold War.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (World War II, Holocaust, United Nations, Cold War).

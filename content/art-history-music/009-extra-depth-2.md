@@ -46,15 +46,7 @@ Surrealism: Dali and Magritte are known.
 
 Baroque: Calling it calm.
 
-Rembrandt: Calling him Flemish.
-
 Impressionism: Calling it detailed realism.
-
-Monet: Crediting Renoir.
-
-Van Gogh: Calling him Impressionist.
-
-Picasso: Naming Surrealism.
 
 Surrealism: Calling it abstract only.
 
@@ -70,7 +62,7 @@ Type: short
 Q: What is Rembrandt known for?
 A: Dutch portraits and use of light.
 Choices: Idealized proportion and balance. ; Prehistoric cave paintings in France.
-Why: The Night Watch is famous. Calling him Flemish.
+Why: The Night Watch is famous.
 
 Type: recall
 Q: What defines Impressionism?
@@ -82,19 +74,19 @@ Type: short
 Q: What did Monet paint?
 A: Water Lilies and Impression, Sunrise.
 Choices: Cubism. ; Strings.
-Why: The latter named the movement. Crediting Renoir.
+Why: The latter named the movement.
 
 Type: short
 Q: What is Van Gogh known for?
 A: Expressive brushwork like Starry Night.
 Choices: The Sistine Chapel ceiling. ; Prehistoric cave paintings in France.
-Why: He sold few works in life. Calling him Impressionist.
+Why: He sold few works in life.
 
 Type: short
 Q: What movement did Picasso co-found?
 A: Cubism.
 Choices: Expressive brushwork like Starry Night. ; Stylized figures and symbolic conventions.
-Why: It showed several viewpoints at once. Naming Surrealism.
+Why: It showed several viewpoints at once.
 
 Type: short
 Q: What is Surrealism?

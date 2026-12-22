@@ -27,12 +27,6 @@ Why do energy levels fall up a food chain? Most energy is lost as heat at each l
 
 Osmosis: Cell homeostasis.
 
-Homeostasis: Physiology.
-
-Mendelian inheritance: Genetics problems.
-
-Food web: Ecology.
-
 ## Watch out for
 
 Osmosis: Thinking solutes always move.
@@ -55,19 +49,19 @@ Type: short
 Q: What is homeostasis?
 A: Keeping internal conditions stable through feedback.
 Choices: An mRNA copy of a gene. ; Produce most of the cell's ATP.
-Why: Physiology. Thinking it means no change.
+Why: Thinking it means no change.
 
 Type: recall
 Q: What does a dominant allele do?
 A: It shows in the phenotype when present.
 Choices: It controls what enters and leaves the cell. ; Each new molecule has one old strand and one new strand.
-Why: Genetics problems. Thinking dominant means common.
+Why: Thinking dominant means common.
 
 Type: recall
 Q: Why do energy levels fall up a food chain?
 A: Most energy is lost as heat at each level.
 Choices: It controls what enters and leaves the cell. ; Toward the region with higher solute concentration.
-Why: Ecology. Thinking energy is recycled.
+Why: Thinking energy is recycled.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Osmosis, Homeostasis, Mendelian inheritance, Food web).

@@ -7,7 +7,7 @@ visuals: flags:cd=Democratic Republic of the Congo;td=Chad;ao=Angola;cf=Central 
 
 ## Why it matters
 
-Middle Africa: 10 countries, the largest 5 here. Learn each flag, capital and place on the map.
+Middle Africa: 10 countries, the largest 5 here. The Congo Basin, with the world's second-largest rainforest.
 
 ## The countries
 

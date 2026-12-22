@@ -57,8 +57,6 @@ Memory stages: Calling short term unlimited.
 
 Working memory: Believing it holds dozens.
 
-Encoding: Rereading only.
-
 Retrieval: Preferring passive review.
 
 Spacing effect: Cramming the night before.
@@ -91,7 +89,7 @@ Type: short
 Q: What strengthens encoding?
 A: Meaningful processing and elaboration.
 Choices: Children imitate observed aggression. ; Memory fades quickly without review.
-Why: Deep processing beats rote. Rereading only.
+Why: Deep processing beats rote.
 
 Type: recall
 Q: Why is testing yourself effective?

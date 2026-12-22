@@ -1,0 +1,4 @@
+# Sentences used more than 5 times across the site (names and numbers counted as the same word). Fix at the source.
+9	world-geography	Of these, Chad is the largest, at 1,284,000 km², and Botswana the smallest, at 582,000 km².
+7	world-geography	Belarus is landlocked, with no coastline, and borders Latvia, Lithuania, Poland, Russia and Ukraine.
+6	africa-south-america, asia-middle-east-oceania, europe, north-america	Ottawa, not Toronto, is Canada's capital.

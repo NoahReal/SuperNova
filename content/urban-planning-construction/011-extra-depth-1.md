@@ -9,8 +9,6 @@ visuals: photo:Transit-oriented development | links
 
 In this lesson: Zoning, Density, Mixed use, Sprawl, Transit-oriented, Complete streets and Affordable housing.
 
-Why cities are shaped as they are, and why building anything is so expensive.
-
 ## The basic idea
 
 What is zoning? Rules dividing land by permitted uses and density.

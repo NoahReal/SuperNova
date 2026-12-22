@@ -40,12 +40,6 @@ Verb final: Word order changes.
 
 V2: It fixes order.
 
-Formal you: Tu is informal.
-
-Italian formal: Tu is informal.
-
-German formal: Du is informal.
-
 ## Watch out for
 
 Italian gender: Saying neutral only.
@@ -100,19 +94,19 @@ Type: short
 Q: How do Spanish speakers say formal you?
 A: Usted.
 Choices: At the end. ; Three, masculine, feminine and neuter.
-Why: Tu is informal. Using vosotros only.
+Why: Using vosotros only.
 
 Type: short
 Q: How do Italians say formal you?
 A: Lei.
 Choices: Thank you. ; Good morning.
-Why: Tu is informal. Using voi.
+Why: Using voi.
 
 Type: short
 Q: How do Germans say formal you?
 A: Sie.
 Choices: Like English f. ; Usted.
-Why: Du is informal. Using ihr.
+Why: Using ihr.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Italian gender, German gender, German cases, Verb final).

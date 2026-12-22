@@ -40,10 +40,6 @@ Reference case: Used for Quebec secession and same-sex marriage.
 
 Division of powers: Federal: defence, criminal law, banking; provincial: health, education.
 
-Federal powers: Section 91.
-
-Provincial powers: Section 92.
-
 Paramountcy: Applies only where conflict is real.
 
 ## Watch out for
@@ -100,13 +96,13 @@ Type: recall
 Q: Name core federal powers.
 A: Defence, criminal law, currency, trade and commerce, foreign affairs, immigration.
 Choices: Created the Dominion and set up its federal structure. ; Reasonable limits that can be demonstrably justified in a free society.
-Why: Section 91. Many powers overlap in practice.
+Why: Many powers overlap in practice.
 
 Type: recall
 Q: Name core provincial powers.
 A: Health care, education, property and civil rights, municipalities.
 Choices: When federal and provincial laws conflict, the federal one prevails. ; A 1987 deal to bring Quebec in that failed in 1990.
-Why: Section 92. Municipalities are created by provinces.
+Why: Municipalities are created by provinces.
 
 Type: recall
 Q: What is the paramountcy doctrine?

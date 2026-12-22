@@ -9,8 +9,6 @@ visuals: photo:Russo-Ukrainian war | map:Ukraine ; Lebanon ; Myanmar ; Russia ; 
 
 In this lesson: Russia-Ukraine war, Iran war, Israel-Gaza war, Israel-Lebanon (Hezbollah), Sudan civil war and Myanmar civil war.
 
-How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
-
 ## The basic idea
 
 Russia-Ukraine war: Fighting continues; US-brokered talks in Abu Dhabi in November 2026 produced a prisoner-swap deal but no ceasefire.
@@ -18,6 +16,8 @@ Russia-Ukraine war: Fighting continues; US-brokered talks in Abu Dhabi in Novemb
 Iran war: US-Israeli strikes began Feb 28, 2026, killing Supreme Leader Ali Khamenei; a fragile ceasefire has held since April with periodic threats of renewed strikes.
 
 Israel-Gaza war: October 2025 US-brokered ceasefire; hostages returned, but strikes continue and the second phase (disarmament, reconstruction) has stalled.
+
+## More to know
 
 Israel-Lebanon (Hezbollah): Repeated escalations tied to the wider regional war.
 

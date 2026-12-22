@@ -9,8 +9,6 @@ visuals: cmap:Franchise ; Salary cap ; Luxury tax ; Draft ; Free agency ; Revenu
 
 In this lesson: Franchise, Salary cap, Luxury tax, Draft, Free agency, Revenue sharing and Broadcast rights.
 
-How leagues, broadcasters, studios and streamers actually make and move money.
-
 ## The basic idea
 
 What is a sports franchise? A team licensed to operate within a league.
@@ -57,8 +55,6 @@ Free agency: Confusing it with trades.
 
 Revenue sharing: Giving all equally.
 
-Broadcast rights: Underestimating them.
-
 ## Questions
 
 Type: recall
@@ -101,7 +97,7 @@ Type: recall
 Q: Why are broadcast rights valuable?
 A: Live sport draws large audiences that advertisers pay for.
 Choices: Negotiates contracts and deals for a player. ; A company pays to name a venue.
-Why: They are a major revenue source. Underestimating them.
+Why: They are a major revenue source.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Franchise, Salary cap, Luxury tax, Draft).

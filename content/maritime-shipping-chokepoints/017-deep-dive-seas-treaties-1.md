@@ -10,8 +10,6 @@ photo_from: maritime-international-law/deep-dive-seas-treaties-1
 
 In this lesson: Innocent passage, Contiguous zone, High seas freedoms, Archipelagic waters, Maritime boundaries, Law of the Sea Tribunal and Flag state duty.
 
-Who owns the sea, how borders and treaties work, and what happens when states disagree.
-
 ## The basic idea
 
 What is innocent passage? A ship's right to cross another state's territorial sea if not harmful.

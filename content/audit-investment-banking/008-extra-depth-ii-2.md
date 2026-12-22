@@ -44,19 +44,7 @@ Going concern: Auditors assess it.
 
 ## Watch out for
 
-Internal controls: Marketing.
-
-Segregation duties: Efficiency.
-
-Fraud triangle: Cost.
-
 Substantive tests: Control tests.
-
-Control tests: Balances.
-
-Sampling: Never.
-
-Going concern: Closing.
 
 ## Questions
 
@@ -64,19 +52,19 @@ Type: recall
 Q: What are internal controls?
 A: Processes ensuring reliable reporting and asset protection.
 Choices: EPS accretion or dilution after a deal. ; A presentation banks use to win mandates.
-Why: Segregation of duties. Marketing.
+Why: Segregation of duties.
 
 Type: recall
 Q: Why segregate duties?
 A: To prevent one person controlling a transaction.
 Choices: An option to sell extra shares to stabilize IPO prices. ; Strengthened corporate governance and auditing after Enron.
-Why: Reduces fraud. Efficiency.
+Why: Reduces fraud.
 
 Type: short
 Q: What is the fraud triangle?
 A: Pressure, opportunity and rationalization.
 Choices: Advises on deals and raises capital. ; A deal raising acquirer EPS.
-Why: Explains why fraud occurs. Cost.
+Why: Explains why fraud occurs.
 
 Type: short
 Q: What are substantive tests?
@@ -88,19 +76,19 @@ Type: short
 Q: What are tests of controls?
 A: Procedures checking controls operate effectively.
 Choices: Investigating a target before a deal. ; A loan shared among several lenders.
-Why: Reliance decision. Balances.
+Why: Reliance decision.
 
 Type: short
 Q: Why do auditors sample?
 A: Testing everything is impractical.
 Choices: Investigating a target before a deal. ; Short-term financing until long-term funds arrive.
-Why: Select representative items. Never.
+Why: Select representative items.
 
 Type: short
 Q: What is going concern?
 A: Assumption the entity will continue operating.
 Choices: Presentations to investors before pricing. ; Investigating financial records for fraud.
-Why: Auditors assess it. Closing.
+Why: Auditors assess it.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Internal controls, Segregation duties, Fraud triangle, Substantive tests).

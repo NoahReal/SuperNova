@@ -36,8 +36,6 @@ Natural justice: Applies in administrative decisions.
 
 Charter of Rights: Applies to government action.
 
-Notwithstanding clause: Renewable.
-
 ## Watch out for
 
 Mediation: Needs willingness to compromise.
@@ -87,7 +85,7 @@ Type: recall
 Q: What does section 33 of the Charter allow?
 A: Legislatures can override certain rights for five years.
 Choices: It blocks outside evidence that contradicts a complete written contract. ; Criminal needs beyond a reasonable doubt, civil needs balance of probabilities.
-Why: Renewable. Controversial use.
+Why: Controversial use.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mediation, Precedent hierarchy, Rule of law, Natural justice).

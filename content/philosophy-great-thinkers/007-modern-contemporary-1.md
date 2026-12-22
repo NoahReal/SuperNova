@@ -9,8 +9,6 @@ visuals: photo:Absurdism | links
 
 In this lesson: Existentialism, Absurdism, Nietzsche, Pragmatism, Veil of ignorance, Trolley problem and Turing test.
 
-The big questions and the people who asked them: ethics, knowledge, mind, politics and meaning, from Socrates to today.
-
 ## The basic idea
 
 What is the existentialist claim about meaning? Existence precedes essence, so we create meaning through choices.
@@ -34,8 +32,6 @@ Existentialism: Sartre and de Beauvoir.
 Absurdism: Camus urged revolt without false hope.
 
 Nietzsche: Calls for creating new values.
-
-Pragmatism: Peirce, James and Dewey.
 
 Veil of ignorance: Leads to fairness protecting the worst off.
 
@@ -82,7 +78,7 @@ Why: Calls for creating new values. Often misread as celebration.
 Type: short
 Q: What is pragmatism?
 A: Truth is judged by practical consequences.
-Why: Peirce, James and Dewey. Can seem to reduce truth to usefulness.
+Why: Can seem to reduce truth to usefulness.
 
 Type: recall
 Q: What is Rawls's veil of ignorance?

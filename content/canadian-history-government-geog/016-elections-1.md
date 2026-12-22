@@ -10,8 +10,6 @@ photo_from: canadian-civics-deep-dive/elections-1
 
 In this lesson: First past the post, Riding, Fixed election date, Writ of election, Minimum campaign length, Elections Canada and Voting age.
 
-How Canada is governed: Parliament, the Crown, elections, courts, the Charter, federalism, Indigenous governance and provincial and municipal government.
-
 ## The basic idea
 
 How are MPs elected federally? By first past the post in single-member ridings.

@@ -9,8 +9,6 @@ visuals: photo:Great Plains | map:Russia ; Japan ; Italy ; India ; Egypt ; China
 
 In this lesson: Great Plains and Steppe, Chokepoints and power, Rivers and civilization, Island nations, Mountain barriers, Desert states, Demographic dividend and Aging societies.
 
-Why geography decides which countries get rich, which fight, and which stay poor.
-
 ## The basic idea
 
 Why is Russia vulnerable to invasion? Flat open plains offer few natural barriers.
@@ -59,8 +57,6 @@ Island nations: Island economies depend on trade.
 
 Mountain barriers: Passes become strategic.
 
-Desert states: Energy-intensive.
-
 Demographic dividend: It can turn into unrest.
 
 Aging societies: Immigration and automation help.
@@ -101,7 +97,7 @@ Type: short
 Q: How does water scarcity shape Gulf states?
 A: They rely on desalination and imports.
 Choices: Melting ice opens routes and resources. ; Fewer workers support more retirees.
-Why: Water security is a state priority. Energy-intensive.
+Why: Water security is a state priority.
 
 Type: recall
 Q: What is a demographic dividend?

@@ -9,8 +9,6 @@ visuals: cmap:Patrick Mahomes ; Josh Allen ; Lamar Jackson ; Joe Burrow ; Jalen 
 
 In this lesson: Patrick Mahomes, Josh Allen, Lamar Jackson, Joe Burrow, Jalen Hurts, Matthew Stafford, Drake Maye and Sam Darnold.
 
-Eleven-a-side gridiron football with four downs to gain 10 yards. The NFL's Super Bowl is the biggest single sporting event in North America; Canada plays its own three-down version for the Grey Cup.
-
 ## The basic idea
 
 Patrick Mahomes: Chiefs superstar famous for no-look and sidearm throws; tore his ACL late in 2025.
@@ -20,6 +18,8 @@ Josh Allen: Bills star with a huge arm and running ability.
 Lamar Jackson: Electric dual-threat quarterback.
 
 Joe Burrow: Led LSU's perfect 2019 season and Cincinnati to a Super Bowl.
+
+## More to know
 
 Jalen Hurts: Eagles QB and Super Bowl LIX MVP.
 

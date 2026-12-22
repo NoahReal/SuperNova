@@ -47,8 +47,6 @@ Moral hazard: Insurance can cause it.
 
 ## Watch out for
 
-Institutions: Ignoring them.
-
 Innovation: Thinking it only comes from governments.
 
 Sustainability: Equating with no growth.
@@ -67,7 +65,7 @@ Type: recall
 Q: Why do institutions matter for growth?
 A: Secure rights and rule of law encourage investment.
 Choices: Comparing total expected costs and benefits of a decision. ; Households and firms exchanging goods, labour and money.
-Why: They set the rules of the game. Ignoring them.
+Why: They set the rules of the game.
 
 Type: short
 Q: How does innovation drive growth?

@@ -10,8 +10,6 @@ photo_from: world-civics-snapshots/france-1
 
 In this lesson: French Fifth Republic, French president, French parliament, Cohabitation and Laïcité.
 
-Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
-
 ## The basic idea
 
 Which system governs France? The Fifth Republic, established in 1958.

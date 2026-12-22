@@ -9,8 +9,6 @@ visuals: photo:Gothic architecture | map:Germany | links
 
 In this lesson: Gothic architecture, Bauhaus, Modernism, Brutalism (deep dive), Art Deco (deep dive) and Renaissance architecture.
 
-Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
-
 ## The basic idea
 
 What made Gothic cathedrals possible? Pointed arches, ribbed vaults and flying buttresses carried weight outward, allowing tall walls and large windows.

@@ -9,8 +9,6 @@ visuals: photo:Cell theory | links
 
 In this lesson: Cell theory, Prokaryotes vs eukaryotes, Organelles, DNA, Genes and chromosomes, RNA and protein synthesis, Mendelian inheritance and Mutation.
 
-Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
-
 ## The basic idea
 
 Cell theory: All living things are made of cells; cells come from other cells.
@@ -20,6 +18,8 @@ Prokaryotes vs eukaryotes: Simple cells without a nucleus (bacteria) vs cells wi
 Organelles: Nucleus (DNA), mitochondria (energy, "powerhouse of the cell"), ribosomes (protein), chloroplasts (photosynthesis).
 
 DNA: Double-helix molecule carrying genetic instructions; four bases A, T, C, G; structure found 1953 (Watson, Crick, Franklin, Wilkins).
+
+## More to know
 
 Genes and chromosomes: Genes are DNA segments coding proteins; humans have 23 chromosome pairs and about 20,000 genes.
 

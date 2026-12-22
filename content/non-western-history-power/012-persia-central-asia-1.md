@@ -9,8 +9,6 @@ visuals: photo:Achaemenid Empire | links
 
 In this lesson: Achaemenid Persia, Royal Road, Parthians and Sasanians, Silk Road cities and Mongol conquest of Khwarazm.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 How did Cyrus and Darius run the Persian Empire? By satraps (provincial governors), a royal road, standard coinage and tolerance of local customs.

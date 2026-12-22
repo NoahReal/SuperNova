@@ -9,8 +9,6 @@ visuals: cmap:Rule of three (deep dive) ; Misdirection (deep dive) ; Tension and
 
 In this lesson: Rule of three (deep dive), Misdirection (deep dive), Tension and release, Improv yes-and, Stand-up structure and Satire (deep dive).
 
-The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
-
 ## The basic idea
 
 What is the rule of three in comedy? Setup, setup, punchline: two similar items then a surprise third.

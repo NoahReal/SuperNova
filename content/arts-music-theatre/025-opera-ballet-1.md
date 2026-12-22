@@ -9,8 +9,6 @@ visuals: cmap:The Marriage of Figaro ; Don Giovanni ; The Magic Flute ; The Barb
 
 In this lesson: The Marriage of Figaro, Don Giovanni, The Magic Flute, The Barber of Seville, La Traviata, Aida, The Ring Cycle and Carmen.
 
-Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
-
 ## The basic idea
 
 The Marriage of Figaro: Servants outwit a lecherous count on Figaro's wedding day.
@@ -20,6 +18,8 @@ Don Giovanni: A seducer refuses to repent and is dragged to hell.
 The Magic Flute: Prince Tamino seeks Pamina with a magic flute; famous Queen of the Night aria.
 
 The Barber of Seville: Barber Figaro helps a count win Rosina.
+
+## More to know
 
 La Traviata: A Parisian courtesan gives up her love for his family's sake and dies of illness.
 

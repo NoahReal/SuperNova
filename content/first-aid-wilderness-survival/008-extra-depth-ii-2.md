@@ -50,17 +50,9 @@ CPR: Push hard and fast.
 
 Heat exhaustion: Dry skin.
 
-Heatstroke: Minor.
-
 Frostbite: Rub snow.
 
-Bleeding: Wash first.
-
 Tourniquet: Every cut.
-
-Burns: Ice.
-
-Choking adult: Water.
 
 CPR: 60 per minute.
 
@@ -76,7 +68,7 @@ Type: recall
 Q: What is heatstroke?
 A: A life-threatening high body temperature with confusion.
 Choices: It delivers a shock to restore a heart rhythm. ; The angle between true and magnetic north.
-Why: Call emergency services. Minor.
+Why: Call emergency services.
 
 Type: recall
 Q: What is frostbite?
@@ -88,7 +80,7 @@ Type: short
 Q: How do you control severe bleeding?
 A: Apply firm direct pressure.
 Choices: 100 to 120 per minute. ; Epinephrine and emergency care.
-Why: Add dressing, do not remove. Wash first.
+Why: Add dressing, do not remove.
 
 Type: recall
 Q: When is a tourniquet used?
@@ -100,13 +92,13 @@ Type: recall
 Q: How do you treat a minor burn?
 A: Cool under running water for 20 minutes.
 Choices: Under isolated trees or in open ground. ; Keep calm and still, immobilize and seek help.
-Why: No ice or butter. Ice.
+Why: No ice or butter.
 
 Type: short
 Q: What is first aid for adult choking?
 A: Back blows then abdominal thrusts.
 Choices: For unconscious breathing casualties. ; Heat, fuel and oxygen.
-Why: Call for help. Water.
+Why: Call for help.
 
 Type: short
 Q: What is the CPR compression rate?

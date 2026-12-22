@@ -50,8 +50,6 @@ Job costing: Using for continuous production.
 
 Process costing: Tracking jobs.
 
-CVP: Using profit.
-
 Budgets: Treating it as a forecast only.
 
 Variances: Always good.
@@ -78,7 +76,7 @@ Type: short
 Q: What is the margin of safety?
 A: Sales above break-even.
 Choices: The collection of all accounts. ; Averaging cost across many identical units.
-Why: It shows risk. Using profit.
+Why: It shows risk.
 
 Type: recall
 Q: What is a master budget?

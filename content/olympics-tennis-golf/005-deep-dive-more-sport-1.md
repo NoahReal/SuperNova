@@ -9,8 +9,6 @@ visuals: cmap:Modern Olympics ; Olympic motto ; Winter Olympics ; Boycotts ; Gra
 
 In this lesson: Modern Olympics, Olympic motto, Winter Olympics, Boycotts, Grand Slams, Clay court, Tiebreak and Serena Williams.
 
-The Games, the Grand Slams and the majors.
-
 ## The basic idea
 
 Who founded the modern Olympics? Pierre de Coubertin, with the first Games in Athens in 1896.
@@ -32,8 +30,6 @@ What is Serena Williams known for? Winning 23 Grand Slam singles titles in the O
 ## How it works
 
 Modern Olympics: Inspired by ancient Games.
-
-Olympic motto: Later with Together.
 
 Winter Olympics: Separate from Summer Games.
 
@@ -59,11 +55,7 @@ Boycotts: Athletes lost chances.
 
 Grand Slams: Winning all in a year is rare.
 
-Clay court: Footwork differs.
-
 Tiebreak: Rules vary in final sets.
-
-Serena Williams: Retired in 2022.
 
 ## Questions
 
@@ -77,7 +69,7 @@ Type: recall
 Q: What does the Olympic motto say?
 A: Citius, Altius, Fortius, meaning Faster, Higher, Stronger.
 Choices: Adjusts scores so players of different ability compete evenly. ; Pierre de Coubertin, with the first Games in Athens in 1896.
-Why: Later with Together. Values vs reality.
+Why: Values vs reality.
 
 Type: short
 Q: When did the Winter Olympics begin?
@@ -101,7 +93,7 @@ Type: short
 Q: How does clay change tennis play?
 A: Slower bounce favours long rallies.
 Choices: Infrastructure and security costs exceed estimates. ; Skateboarding, surfing and sport climbing.
-Why: Rafael Nadal dominated it. Footwork differs.
+Why: Rafael Nadal dominated it.
 
 Type: recall
 Q: What is a tennis tiebreak?
@@ -113,7 +105,7 @@ Type: recall
 Q: What is Serena Williams known for?
 A: Winning 23 Grand Slam singles titles in the Open era.
 Choices: Australian Open, French Open, Wimbledon and US Open. ; An elite multi-sport event for athletes with disabilities.
-Why: Dominant power game. Retired in 2022.
+Why: Dominant power game.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Modern Olympics, Olympic motto, Winter Olympics, Boycotts).

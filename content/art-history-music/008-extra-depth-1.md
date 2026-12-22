@@ -9,8 +9,6 @@ visuals: cmap:Cave art ; Egyptian art ; Greek art ; Gothic ; Renaissance art ; L
 
 In this lesson: Cave art, Egyptian art, Greek art, Gothic, Renaissance art, Leonardo and Michelangelo.
 
-The movements, masters and masterpieces of art and the musical forms, theory and eras behind them.
-
 ## The basic idea
 
 What is Lascaux known for? Prehistoric cave paintings in France.
@@ -53,12 +51,6 @@ Greek art: Saying it was abstract.
 
 Gothic: Calling it Romanesque.
 
-Renaissance art: Placing it in the 1700s.
-
-Leonardo: Crediting Michelangelo.
-
-Michelangelo: Crediting Raphael.
-
 ## Questions
 
 Type: short
@@ -89,19 +81,19 @@ Type: short
 Q: What did Renaissance painters develop?
 A: Linear perspective and realism.
 Choices: Strings. ; Elvis Presley.
-Why: Humanism inspired it. Placing it in the 1700s.
+Why: Humanism inspired it.
 
 Type: recall
 Q: What is Leonardo da Vinci famous for?
 A: The Mona Lisa and The Last Supper.
 Choices: Pointed arches, ribbed vaults and flying buttresses. ; Expressive songs rooted in African American experience.
-Why: He was a polymath. Crediting Michelangelo.
+Why: He was a polymath.
 
 Type: short
 Q: What did Michelangelo paint?
 A: The Sistine Chapel ceiling.
 Choices: Dutch portraits and use of light. ; Idealized proportion and balance.
-Why: He also sculpted David. Crediting Raphael.
+Why: He also sculpted David.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cave art, Egyptian art, Greek art, Gothic).

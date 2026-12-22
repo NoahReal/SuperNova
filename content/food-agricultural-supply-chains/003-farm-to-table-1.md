@@ -9,8 +9,6 @@ visuals: photo:Crop yield | links
 
 In this lesson: Commodity grain trading, Fertilizer dependence, Crop yields, Meatpacking concentration, Futures hedging for farmers and Water and irrigation.
 
-From seed to shelf: why food is cheap, fragile and surprisingly concentrated.
-
 ## The basic idea
 
 Who dominates world grain trade? A few merchants such as ADM, Bunge, Cargill and Louis Dreyfus (the ABCD firms).

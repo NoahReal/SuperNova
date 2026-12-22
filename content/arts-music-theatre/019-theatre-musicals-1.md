@@ -9,8 +9,6 @@ visuals: cmap:Oedipus Rex ; Medea ; Antigone ; Romeo and Juliet ; A Midsummer Ni
 
 In this lesson: Oedipus Rex, Medea, Antigone, Romeo and Juliet, A Midsummer Night's Dream, Julius Caesar, Hamlet and Othello.
 
-Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
-
 ## The basic idea
 
 Oedipus Rex: King Oedipus learns he killed his father and married his mother, fulfilling a prophecy he tried to escape.
@@ -20,6 +18,8 @@ Medea: Abandoned by Jason, Medea takes terrible revenge, including on her own ch
 Antigone: Antigone buries her brother against the king's law and pays with her life.
 
 Romeo and Juliet: Young lovers from feuding Verona families marry in secret; a chain of mistakes leads to both their deaths.
+
+## More to know
 
 A Midsummer Night's Dream: Lovers, fairies and amateur actors get tangled in a magical night in the woods.
 

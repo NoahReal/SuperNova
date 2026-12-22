@@ -9,8 +9,6 @@ visuals: cmap:Declaration of Independence ; Articles of Confederation ; Constitu
 
 In this lesson: Declaration of Independence, Articles of Confederation, Constitutional Convention, Federalist Papers and Bill of Rights.
 
-How the United States was founded, expanded, divided and reshaped, plus how its government actually works.
-
 ## The basic idea
 
 What did the Declaration of Independence argue? That governments derive power from the consent of the governed, justifying separation from Britain.

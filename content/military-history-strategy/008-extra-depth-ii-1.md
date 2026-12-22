@@ -9,8 +9,6 @@ visuals: photo:Center of mass | map:Germany | links
 
 In this lesson: Sun Tzu, Clausewitz, Fog of war, Friction, Center of gravity, Blitzkrieg, Trench warfare and Marathon.
 
-Famous battles, the ideas behind warfare, and how armies and navies have changed.
-
 ## The basic idea
 
 What is Sun Tzu's central idea? Win without fighting where possible.
@@ -55,8 +53,6 @@ Clausewitz: Calling it pure violence.
 
 Fog of war: Calling it weather.
 
-Friction: Ignoring it.
-
 Center of gravity: Saying the capital only.
 
 Blitzkrieg: Calling it trench war.
@@ -89,7 +85,7 @@ Type: recall
 Q: What is friction in Clausewitz's sense?
 A: The many small difficulties that make simple things hard in war.
 Choices: Armies cannot fight without supplies and transport. ; It destroyed four Japanese carriers in 1942.
-Why: It separates plans from reality. Ignoring it.
+Why: It separates plans from reality.
 
 Type: short
 Q: What is a center of gravity?

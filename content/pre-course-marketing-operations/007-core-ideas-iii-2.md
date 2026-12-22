@@ -44,8 +44,6 @@ Ethics: It harms trust.
 
 Pricing methods: Assuming it maximizes profit.
 
-Value pricing: Using cost.
-
 Promotion: Using one tool.
 
 Digital marketing: Calling it paid ads.
@@ -66,7 +64,7 @@ Type: short
 Q: What is value-based pricing?
 A: Setting price from perceived customer value.
 Choices: Reducing defects through data-driven process control. ; It guides capacity, staffing and inventory.
-Why: It captures willingness to pay. Using cost.
+Why: It captures willingness to pay.
 
 Type: recall
 Q: What is the promotional mix?

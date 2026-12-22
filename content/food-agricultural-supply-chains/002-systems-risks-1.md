@@ -9,8 +9,6 @@ visuals: photo:Groundwater depletion | links
 
 In this lesson: Monoculture risk, Fertiliser geopolitics, Aquifer depletion, Meat's land and feed cost and Supermarket just-in-time.
 
-From seed to shelf: why food is cheap, fragile and surprisingly concentrated.
-
 ## The basic idea
 
 Why are monoculture crops fragile? Uniform genetics means one disease can devastate entire crops.

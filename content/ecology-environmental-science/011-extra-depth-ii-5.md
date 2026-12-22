@@ -28,35 +28,7 @@ What is the tragedy of the commons? Overuse of shared resources by individuals.
 
 ## How it works
 
-Pollinators: Bees.
-
-Wetlands: Valuable.
-
-Coral reefs: Biodiverse.
-
-Mangroves: Carbon.
-
 Conservation: National parks.
-
-Sustainability: Balance.
-
-Tragedy commons: Fisheries.
-
-## Watch out for
-
-Pollinators: Not.
-
-Wetlands: Wasteland.
-
-Coral reefs: Sand.
-
-Mangroves: Deserts.
-
-Conservation: Mining.
-
-Sustainability: One.
-
-Tragedy commons: Cooperation.
 
 ## Questions
 
@@ -64,43 +36,37 @@ Type: short
 Q: Why are pollinators important?
 A: Many crops depend on them.
 Choices: Many offspring, little care, fast growth. ; Overuse of shared resources by individuals.
-Why: Bees. Not.
 
 Type: recall
 Q: What do wetlands do?
 A: Filter water, absorb floods and store carbon.
 Choices: Climate is long-term average, weather is short-term. ; Movement of carbon through air, life, oceans and rocks.
-Why: Valuable. Wasteland.
 
 Type: short
 Q: Why are coral reefs threatened?
 A: Warming and acidification cause bleaching.
 Choices: Gases trapping heat in the atmosphere. ; Genetic, species and ecosystem diversity.
-Why: Biodiverse. Sand.
 
 Type: recall
 Q: What do mangroves protect?
 A: Coasts from storms and nurseries for fish.
 Choices: Colonization of bare rock with no soil. ; Gradual change in community composition over time.
-Why: Carbon. Deserts.
 
 Type: short
 Q: What are protected areas for?
 A: Preserving habitats and species.
 Choices: Genetic, species and ecosystem diversity. ; Gases trapping heat in the atmosphere.
-Why: National parks. Mining.
+Why: National parks.
 
 Type: short
 Q: What are the three pillars of sustainability?
 A: Environmental, social and economic.
 Choices: Preserving habitats and species. ; Warming and acidification cause bleaching.
-Why: Balance. One.
 
 Type: short
 Q: What is the tragedy of the commons?
 A: Overuse of shared resources by individuals.
 Choices: Break down dead matter, recycling nutrients. ; Benefits nature gives people.
-Why: Fisheries. Cooperation.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pollinators, Wetlands, Coral reefs, Mangroves).

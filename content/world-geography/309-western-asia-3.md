@@ -7,7 +7,7 @@ visuals: flags:am=Armenia;il=Israel;kw=Kuwait;qa=Qatar;lb=Lebanon;ps=Palestine;b
 
 ## Why it matters
 
-Western Asia: 17 countries, the next 7 here. Learn each flag, capital and place on the map.
+Western Asia: 17 countries, the next 7 here. Where the first farms, cities and writing appeared, and where much of the world's oil lies today.
 
 ## The countries
 

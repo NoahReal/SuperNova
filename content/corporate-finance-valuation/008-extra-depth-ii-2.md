@@ -34,8 +34,6 @@ Capital structure: It affects risk and cost.
 
 Modigliani Miller: Taxes break it.
 
-Leverage: Raises risk.
-
 Trade-off theory: It gives an optimal mix.
 
 Pecking order: Information costs drive it.
@@ -52,11 +50,7 @@ Capital structure: Number of owners.
 
 Modigliani Miller: Debt is always better.
 
-Leverage: Reduces risk.
-
 Trade-off theory: All debt.
-
-Pecking order: Equity first.
 
 Free cash flow: Net income.
 
@@ -82,7 +76,6 @@ Type: short
 Q: What does leverage do?
 A: Amplifies gains and losses.
 Choices: Tax savings from deductible interest. ; Prices and sells new securities.
-Why: Raises risk. Reduces risk.
 
 Type: recall
 Q: What is the trade-off theory?
@@ -94,7 +87,7 @@ Type: recall
 Q: What is the pecking order theory?
 A: Firms prefer internal funds, then debt, then equity.
 Choices: Value of cash flows beyond the forecast period. ; Acquiring a firm using mostly debt secured by its assets.
-Why: Information costs drive it. Equity first.
+Why: Information costs drive it.
 
 Type: short
 Q: What is free cash flow?

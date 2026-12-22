@@ -36,11 +36,7 @@ Circadian: Light sets it.
 
 Melatonin: Light suppresses it.
 
-Sleep hygiene: Routine.
-
 Caffeine: Avoid late.
-
-Sleep debt: Consistency matters.
 
 Alcohol sleep: Falling asleep is easy.
 
@@ -50,17 +46,7 @@ Mediterranean: Plants and olive oil.
 
 REM: Deep sleep.
 
-Circadian: Weekly.
-
-Melatonin: Wakes.
-
 Sleep hygiene: Caffeine late.
-
-Caffeine: Minutes.
-
-Sleep debt: Fully.
-
-Alcohol sleep: Improves.
 
 Mediterranean: Fast food.
 
@@ -76,37 +62,36 @@ Type: short
 Q: What is the circadian rhythm?
 A: The roughly 24-hour body clock.
 Choices: After exercise to maintain flexibility. ; Physical restoration and hormone release.
-Why: Light sets it. Weekly.
+Why: Light sets it.
 
 Type: short
 Q: What does melatonin do?
 A: Signals night to the body.
 Choices: Mechanical tension, volume and adequate protein. ; Carbohydrates, protein and fat.
-Why: Light suppresses it. Wakes.
+Why: Light suppresses it.
 
 Type: recall
 Q: What helps sleep hygiene?
 A: Consistent times, dark cool room, limited screens.
 Choices: About 0.8 grams per kilogram for adults. ; About 300 to 500 calories a day.
-Why: Routine. Caffeine late.
+Why: Caffeine late.
 
 Type: short
 Q: How long does caffeine last?
 A: Half-life around five hours.
 Choices: 4, 4 and 9. ; Light, deep and REM.
-Why: Avoid late. Minutes.
+Why: Avoid late.
 
 Type: short
 Q: Can you fully repay sleep debt on weekends?
 A: Only partly.
 Choices: Menstruating women and vegetarians. ; It fragments sleep and reduces REM.
-Why: Consistency matters. Fully.
 
 Type: short
 Q: How does alcohol affect sleep?
 A: It fragments sleep and reduces REM.
 Choices: Menstruating women and vegetarians. ; Physical restoration and hormone release.
-Why: Falling asleep is easy. Improves.
+Why: Falling asleep is easy.
 
 Type: short
 Q: Why is the Mediterranean diet recommended?

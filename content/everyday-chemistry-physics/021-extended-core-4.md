@@ -59,8 +59,6 @@ Percent yield: Using the reverse.
 
 Reaction types: Calling it decomposition.
 
-Redox: Mixing the two.
-
 Electrochemistry: Placing reduction there.
 
 Acid: Using pH above seven.
@@ -97,7 +95,7 @@ Type: short
 Q: What is oxidation?
 A: Loss of electrons.
 Choices: Solid, liquid and gas. ; Oxidation.
-Why: It pairs with reduction. Mixing the two.
+Why: It pairs with reduction.
 
 Type: short
 Q: What happens at the anode?

@@ -30,33 +30,11 @@ Why do transit systems rely on subsidies? Fares rarely cover costs.
 
 Subway: 472 stations.
 
-Tokyo rail: Shinjuku.
-
-Shinkansen: Fast.
-
-TGV: Since 1981.
-
-Light rail: Trams.
-
-BRT: Bogota.
-
 Transit funding: Public good.
 
 ## Watch out for
 
 Subway: Closed nights.
-
-Tokyo rail: Slow.
-
-Shinkansen: Metro.
-
-TGV: Japan.
-
-Light rail: Heavy.
-
-BRT: Subway.
-
-Transit funding: Profit.
 
 ## Questions
 
@@ -70,37 +48,32 @@ Type: short
 Q: What is notable about Tokyo's rail?
 A: Extreme punctuality and very high ridership.
 Choices: A decentralized digital currency. ; 24-hour service and many stations.
-Why: Shinjuku. Slow.
 
 Type: recall
 Q: What is the Shinkansen?
 A: Japan's high-speed bullet train network, opened 1964.
 Choices: Italy is green, white, red, Ireland is green, white, orange. ; Buses using dedicated lanes for fast service.
-Why: Fast. Metro.
 
 Type: short
 Q: What is the TGV?
 A: France's high-speed train.
 Choices: It erodes purchasing power. ; Blue, white and red vertical stripes.
-Why: Since 1981. Japan.
 
 Type: recall
 Q: What is light rail?
 A: Rail transit with lighter capacity than metro.
 Choices: The price of one currency in another. ; It is the only non-rectangular national flag.
-Why: Trams. Heavy.
 
 Type: recall
 Q: What is bus rapid transit?
 A: Buses using dedicated lanes for fast service.
 Choices: 50 states and the 13 original colonies. ; A red maple leaf on white between red bars.
-Why: Bogota. Subway.
 
 Type: short
 Q: Why do transit systems rely on subsidies?
 A: Fares rarely cover costs.
 Choices: India, Pakistan, Sri Lanka and others. ; The distance between rails.
-Why: Public good. Profit.
+Why: Public good.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Subway, Tokyo rail, Shinkansen, TGV).

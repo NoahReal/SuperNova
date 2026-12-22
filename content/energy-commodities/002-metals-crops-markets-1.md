@@ -9,8 +9,6 @@ visuals: photo:Contango | map:China | links
 
 In this lesson: Futures markets, Contango and backwardation, Copper as indicator, Critical minerals concentration and Crop price shocks.
 
-How oil, gas, metals and crops are priced, traded and hedged, and why commodity prices are so volatile.
-
 ## The basic idea
 
 Why do futures exist for crops and metals? They let producers and users lock in prices and shift risk to speculators.

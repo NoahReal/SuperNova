@@ -9,8 +9,6 @@ visuals: cmap:Boxing ; Mixed martial arts (MMA) ; Brazilian jiu-jitsu (BJJ) ; Wr
 
 In this lesson: Boxing, Mixed martial arts (MMA), Brazilian jiu-jitsu (BJJ), Wrestling (freestyle, Greco-Roman, folks, Muay Thai and Kickboxing.
 
-Combat sports range from boxing's centuries-old championship lineage to modern MMA, built on the UFC's mix of striking and grappling. Know the legends, the governing bodies, the disciplines and the weight classes.
-
 ## The basic idea
 
 Boxing: Punches only with gloves; Olympic sport.
@@ -18,6 +16,8 @@ Boxing: Punches only with gloves; Olympic sport.
 Mixed martial arts (MMA): Combines striking, wrestling and submissions in a cage.
 
 Brazilian jiu-jitsu (BJJ): Ground fighting and submissions like chokes and joint locks; belts from white to black.
+
+## More to know
 
 Wrestling (freestyle, Greco-Roman, folkstyle): Takedowns and pins; Greco-Roman bans holds below the waist.
 

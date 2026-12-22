@@ -57,8 +57,6 @@ Cost-push: Mixing with demand-pull.
 
 Deflation: Treating it as pure benefit.
 
-Money: Naming only one.
-
 Banks: Saying banks hold all deposits.
 
 Interest: Treating it as fixed.
@@ -91,7 +89,7 @@ Type: recall
 Q: What are the functions of money?
 A: Medium of exchange, unit of account and store of value.
 Choices: Obstacles that keep new firms out, like licences or scale. ; Raises spending or cuts taxes to lift demand.
-Why: It enables trade. Naming only one.
+Why: It enables trade.
 
 Type: recall
 Q: How do banks create money?

@@ -9,8 +9,6 @@ visuals: cmap:LeBron James ; Stephen Curry ; Kevin Durant ; Nikola Jokić ; Gian
 
 In this lesson: LeBron James, Stephen Curry, Kevin Durant, Nikola Jokić, Giannis Antetokounmpo, Shai Gilgeous-Alexander, Victor Wembanyama, Luka Dončić, Jayson Tatum, Jaylen Brown, Joel Embiid and Anthony Edwards.
 
-Invented in 1891 by Canadian James Naismith, basketball is five-a-side with a 24-second shot clock in the NBA. The NBA dominates, but the EuroLeague, the WNBA and the Olympics matter too. Start with the dynasties (Celtics, Lakers, Bulls, Warriors), then the legends from Russell to LeBron, then rules and positions.
-
 ## The basic idea
 
 LeBron James: The NBA's all-time leading scorer and a four-time champion with three franchises. Still playing into his 40s.
@@ -24,6 +22,8 @@ Nikola Jokić: Serbian passing genius and three-time MVP who led Denver to the 2
 Giannis Antetokounmpo: "The Greek Freak," two-time MVP who won the 2021 title with Milwaukee.
 
 Shai Gilgeous-Alexander: Canadian guard from Hamilton who won the 2025 MVP and Finals MVP with Oklahoma City.
+
+## More to know
 
 Victor Wembanyama: 7-foot-4 French phenom with guard skills and record-setting shot-blocking; led the Spurs to the 2026 Finals.
 

@@ -9,8 +9,6 @@ visuals: photo:Psychology | links
 
 In this lesson: Psychology, Psychoanalysis, Behaviourism, Classical conditioning, Operant conditioning, Cognitive psychology, Humanistic psychology and Maslow's hierarchy of needs.
 
-How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
-
 ## The basic idea
 
 Psychology: Scientific study of mind and behaviour.
@@ -20,6 +18,8 @@ Psychoanalysis: Freud: unconscious drives, id/ego/superego, defence mechanisms.
 Behaviourism: Behaviour is learned through conditioning (Pavlov, Watson, Skinner).
 
 Classical conditioning: Pavlov's dogs salivated at a bell associated with food.
+
+## More to know
 
 Operant conditioning: Skinner: behaviour shaped by rewards and punishments.
 

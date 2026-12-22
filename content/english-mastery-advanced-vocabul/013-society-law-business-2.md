@@ -50,13 +50,7 @@ Solvent: Opposite is insolvent.
 
 Remuneration: More formal than pay.
 
-Lucrative: Positive.
-
-Exorbitant: Critical.
-
 Frugal: Positive; stingy is negative.
-
-Affluent: Neutral.
 
 ## Questions
 
@@ -82,13 +76,13 @@ Type: short
 Q: What does “lucrative” (LOO-kruh-tiv) mean?
 A: Producing a great deal of profit.
 Choices: Well meaning and kind. ; Strict economic conditions through government cuts.
-Why: Example: A lucrative contract. Positive.
+Why: Example: A lucrative contract.
 
 Type: short
 Q: What does “exorbitant” (ig-ZOR-bih-tunt) mean?
 A: Unreasonably high, especially of a price.
 Choices: To exclude someone from a group. ; To formally approve an agreement.
-Why: Example: Exorbitant rent. Critical.
+Why: Example: Exorbitant rent.
 
 Type: short
 Q: What does “frugal” (FROO-gul) mean?
@@ -100,7 +94,7 @@ Type: short
 Q: What does “affluent” (AF-loo-unt) mean?
 A: Having a great deal of money.
 Choices: To exclude someone from a group. ; Careful about spending money.
-Why: Example: An affluent suburb. Neutral.
+Why: Example: An affluent suburb.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Austerity, Solvent, Remuneration, Lucrative).

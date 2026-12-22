@@ -33,8 +33,6 @@ Off-by-one: Frequent cause of bugs.
 
 ## Watch out for
 
-Binary search: Using it on unsorted data.
-
 Sorting trade-offs: Judging only by worst-case Big-O.
 
 Floating point: Comparing floats with equality.
@@ -47,7 +45,7 @@ Type: recall
 Q: What does binary search require?
 A: A sorted collection, it halves the search space each step.
 Choices: Decimals cannot be represented exactly in binary floating point. ; Better cache behaviour and in-place operation despite a worse worst case.
-Why: Common exam algorithm. Using it on unsorted data.
+Why: Common exam algorithm.
 
 Type: recall
 Q: Why can quicksort beat mergesort in practice?

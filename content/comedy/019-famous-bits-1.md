@@ -9,8 +9,6 @@ visuals: cmap:Who's on First? ; Dead Parrot sketch ; Ministry of Silly Walks ; T
 
 In this lesson: Who's on First?, Dead Parrot sketch, Ministry of Silly Walks, The Black Knight, Seven Dirty Words, More Cowbell, Lazy Sunday and The moth joke.
 
-The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
-
 ## The basic idea
 
 Who's on First?: Baseball players named Who, What and I Don't Know cause endless confusion.
@@ -20,6 +18,8 @@ Dead Parrot sketch: A customer tries to return a clearly dead parrot; the shopke
 Ministry of Silly Walks: A government office funds the development of ridiculous walks.
 
 The Black Knight: A knight keeps fighting after losing every limb, calling it a flesh wound.
+
+## More to know
 
 Seven Dirty Words: A routine listing words banned on TV; led to a Supreme Court case.
 

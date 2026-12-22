@@ -31,7 +31,7 @@ Brazil: capital Brasília, 8,515,767 km², in South America.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, China is the largest, at 9,706,961 km², and Brazil the smallest, at 8,515,767 km². Americas, Asia and Europe each have at least one.
 
 ## Questions
 

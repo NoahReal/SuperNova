@@ -7,7 +7,7 @@ visuals: flags:pl=Poland;hu=Hungary;at=Austria;cz=Czechia;sk=Slovakia;si=Sloveni
 
 ## Why it matters
 
-Central Europe: 6 countries. Learn each flag, capital and place on the map.
+Central Europe: 6 countries. The lands between the Alps and the Baltic, where borders moved again and again in the 20th century.
 
 ## The countries
 

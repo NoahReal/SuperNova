@@ -10,8 +10,6 @@ photo_from: canadian-civics-deep-dive/courts-and-charter-1
 
 In this lesson: Supreme Court size, Judicial appointment, Retirement age, Charter of Rights and Freedoms, Section 1, Notwithstanding clause, Fundamental freedoms and Section 7.
 
-How Canada is governed: Parliament, the Crown, elections, courts, the Charter, federalism, Indigenous governance and provincial and municipal government.
-
 ## The basic idea
 
 How many judges sit on the Supreme Court of Canada? Nine.
@@ -43,8 +41,6 @@ Charter of Rights and Freedoms: Part of the Constitution Act, 1982.
 Section 1: The Oakes test applies.
 
 Notwithstanding clause: Renewable every five years.
-
-Fundamental freedoms: Section 2.
 
 Section 7: Limits are allowed only by fundamental justice.
 
@@ -108,7 +104,7 @@ Type: recall
 Q: What are the Charter's fundamental freedoms?
 A: Conscience and religion, thought and expression, peaceful assembly and association.
 Choices: Sections 91 and 92 split federal and provincial powers. ; The government asks a court for an advisory opinion on a legal question.
-Why: Section 2. Not the same as legal rights in sections 7 to 14.
+Why: Not the same as legal rights in sections 7 to 14.
 
 Type: recall
 Q: What does section 7 protect?

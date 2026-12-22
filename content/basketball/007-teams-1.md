@@ -9,8 +9,6 @@ visuals: cmap:Boston Celtics ; Los Angeles Lakers ; Golden State Warriors ; Chic
 
 In this lesson: Boston Celtics, Los Angeles Lakers, Golden State Warriors, Chicago Bulls, San Antonio Spurs, New York Knicks, Miami Heat and Oklahoma City Thunder.
 
-Invented in 1891 by Canadian James Naismith, basketball is five-a-side with a 24-second shot clock in the NBA. The NBA dominates, but the EuroLeague, the WNBA and the Olympics matter too. Start with the dynasties (Celtics, Lakers, Bulls, Warriors), then the legends from Russell to LeBron, then rules and positions.
-
 ## The basic idea
 
 Boston Celtics: The NBA's most decorated franchise with 18 titles, including the Bill Russell dynasty of 11 in 13 years. Won again in 2024.
@@ -20,6 +18,8 @@ Los Angeles Lakers: Glamour franchise with 17 titles, home of Magic, Kareem, Sha
 Golden State Warriors: Revolutionized the game with three-point shooting under Steph Curry, winning four titles from 2015 to 2022.
 
 Chicago Bulls: Michael Jordan's team, which won six titles in two three-peats in the 1990s.
+
+## More to know
 
 San Antonio Spurs: Model franchise that won five titles with Tim Duncan and Gregg Popovich. Reached the 2026 Finals behind Victor Wembanyama.
 

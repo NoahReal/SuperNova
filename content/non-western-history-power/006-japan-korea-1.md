@@ -9,8 +9,6 @@ visuals: photo:Sankin-kōtai | map:Japan | links
 
 In this lesson: Heian court culture, Shogunate system, Sengoku unification, Sankin-kotai, Sakoku and Perry and Meiji Restoration.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 What marks the Heian period (794-1185)? Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji.

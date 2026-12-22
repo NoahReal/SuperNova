@@ -9,8 +9,6 @@ visuals: photo:Mamluk Sultanate | map:Egypt | links
 
 In this lesson: Abbasid Baghdad, Islamic Golden Age science, Fall of Baghdad, Mamluk Egypt, Ottoman rise and Devshirme and Janissaries.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 Why was Abbasid Baghdad a center of learning? Caliphs funded translation of Greek, Persian and Indian works and paper made books cheap.

@@ -32,31 +32,7 @@ Piracy: Universal jurisdiction.
 
 Salvage: No cure no pay.
 
-General average: Ancient.
-
-Bill of lading: Title.
-
 Charter party: Voyage or time.
-
-Incoterms: ICC.
-
-FOB: Seller.
-
-## Watch out for
-
-Piracy: None.
-
-Salvage: Fee.
-
-General average: Insurance.
-
-Bill of lading: Invoice.
-
-Charter party: Sale.
-
-Incoterms: Laws.
-
-FOB: Buyer.
 
 ## Questions
 
@@ -64,43 +40,39 @@ Type: recall
 Q: What does the law say about piracy?
 A: Any state may arrest pirates on the high seas.
 Choices: Losses from sacrifice for the common safety are shared. ; Canada claims internal waters, others say international strait.
-Why: Universal jurisdiction. None.
+Why: Universal jurisdiction.
 
 Type: recall
 Q: What is salvage law?
 A: Rewards those who save ships or cargo at sea.
 Choices: The right of ships to pass through territorial seas peacefully. ; Any state may arrest pirates on the high seas.
-Why: No cure no pay. Fee.
+Why: No cure no pay.
 
 Type: recall
 Q: What is general average?
 A: Losses from sacrifice for the common safety are shared.
 Choices: Warships may board suspect vessels on the high seas. ; Rights to resources out to 200 nautical miles.
-Why: Ancient. Insurance.
 
 Type: recall
 Q: What is a bill of lading?
 A: A document acknowledging cargo receipt and its terms.
 Choices: Preventing ships from entering or leaving ports. ; Canada and Denmark settled their dispute in 2022.
-Why: Title. Invoice.
 
 Type: short
 Q: What is a charter party?
 A: A contract to hire a ship.
 Choices: Overlapping claims, resources and shipping lanes. ; Illegal, unreported and unregulated fishing.
-Why: Voyage or time. Sale.
+Why: Voyage or time.
 
 Type: recall
 Q: What are Incoterms?
 A: Standard trade terms allocating cost and risk.
 Choices: Canada and Denmark settled their dispute in 2022. ; The seabed beyond national jurisdiction managed by the ISA.
-Why: ICC. Laws.
 
 Type: recall
 Q: What does FOB mean?
 A: Free on board, risk passes when goods are loaded.
 Choices: Any state may arrest pirates on the high seas. ; A convention on safety of life at sea.
-Why: Seller. Buyer.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Piracy, Salvage, General average, Bill of lading).

@@ -9,8 +9,6 @@ visuals: photo:Card counting | links
 
 In this lesson: Hand rankings, Bluffing, Expected value in poker, Blackjack basic strategy, Card counting, Bridge bidding and Trick-taking.
 
-Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.
-
 ## The basic idea
 
 What is the poker hand order from high to low? Royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, pair, high card.

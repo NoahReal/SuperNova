@@ -51,8 +51,6 @@ Planning fallacy: Use outside views.
 
 ## Watch out for
 
-Expected value: Ignoring risk.
-
 Decision tree: Working forward.
 
 Utility: Using money only.
@@ -73,7 +71,7 @@ Type: recall
 Q: How is expected value used in decisions?
 A: It averages outcomes by probability to compare options.
 Choices: The value of the best alternative should be counted. ; Believing past random outcomes change future odds.
-Why: It guides repeated bets. Ignoring risk.
+Why: It guides repeated bets.
 
 Type: recall
 Q: How do you evaluate a decision tree?

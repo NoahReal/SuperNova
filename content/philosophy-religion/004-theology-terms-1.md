@@ -9,8 +9,6 @@ visuals: photo:Polytheism | links
 
 In this lesson: Monotheism, Polytheism, Pantheism, Agnosticism, Atheism, Trinity and Incarnation.
 
-Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
-
 ## The basic idea
 
 Monotheism: Belief in one God.
@@ -20,6 +18,8 @@ Polytheism: Belief in many gods.
 Pantheism: God is identical to the universe.
 
 Agnosticism: God's existence is unknown or unknowable.
+
+## More to know
 
 Atheism: No belief in gods.
 

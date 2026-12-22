@@ -9,8 +9,6 @@ visuals: photo:Heavy fuel oil | map:Liberia ; Panama | links
 
 In this lesson: Containerization, Ultra-large container ships, Flag of convenience, Alliances in liner shipping, Panama Canal, Bab el-Mandeb, Bunker fuel and Dry bulk shipping.
 
-About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.
-
 ## The basic idea
 
 How did containerization change shipping? Standard steel boxes cut loading time and cost, enabling global supply chains.

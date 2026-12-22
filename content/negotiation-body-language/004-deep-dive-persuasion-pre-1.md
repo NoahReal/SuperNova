@@ -9,8 +9,6 @@ visuals: cmap:Reservation point ; Silence as a tool ; Framing ; Logrolling ; Fix
 
 In this lesson: Reservation point, Silence as a tool, Framing, Logrolling, Fixed pie bias, Labelling emotions and Calibrated questions.
 
-How to get better deals and read people honestly.
-
 ## The basic idea
 
 What is a reservation point? Your walk-away limit in a negotiation.

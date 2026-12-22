@@ -9,8 +9,6 @@ visuals: photo:Winner's curse | links
 
 In this lesson: Repeated games, Mixed strategies, Commitment, Auctions, Winner's curse, Expected utility and Risk vs uncertainty.
 
-How to choose well under uncertainty and how rational players behave in strategic situations.
-
 ## The basic idea
 
 Why can cooperation emerge in repeated games? Future punishment makes defection costly.

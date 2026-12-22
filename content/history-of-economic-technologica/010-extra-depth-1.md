@@ -9,8 +9,6 @@ visuals: photo:Bronze Age | map:India ; China | links
 
 In this lesson: Agricultural revolution, Bronze Age, Silk Road, Guilds, Mercantilism, Joint-stock and Steam engine.
 
-How a few inventions and institutions rewired the economy, and what each cost.
-
 ## The basic idea
 
 What changed in the Neolithic revolution? People shifted from foraging to farming and settled life.

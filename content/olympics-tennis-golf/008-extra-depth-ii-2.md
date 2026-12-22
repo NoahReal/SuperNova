@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Boycott, Jesse Owens and Phelps
 unit: extra-depth-ii
-visuals: cmap:Boycott ; Jesse Owens ; Phelps ; Bolt ; Nadia ; Grand Slams ; Surfaces ; Wimbledon | map:Jamaica | links
+visuals: cmap:Boycott ; Jesse Owens ; Phelps ; Bolt ; Nadia ; Grand Slams ; Surfaces ; Wimbledon | links
 builds_on: extra-depth-ii-1
 ---
 
@@ -30,39 +30,11 @@ What surface is Wimbledon played on? Grass.
 
 ## How it works
 
-Boycott: Cold War.
-
 Jesse Owens: Defied Nazi ideology.
-
-Phelps: Swimming.
-
-Bolt: Jamaica.
-
-Nadia: Montreal.
-
-Grand Slams: Majors.
-
-Surfaces: Varied.
-
-Wimbledon: Traditional.
 
 ## Watch out for
 
-Boycott: None.
-
-Jesse Owens: 1948.
-
-Phelps: Bolt.
-
-Bolt: Nine.
-
-Nadia: 1984.
-
-Grand Slams: Davis.
-
 Surfaces: All grass.
-
-Wimbledon: Clay.
 
 ## Questions
 
@@ -71,51 +43,45 @@ Q: What was notable about the 1980 Moscow Games?
 A: A US-led boycott.
 Also: Boycott
 Choices: Augusta National in Georgia. ; Novak Djokovic.
-Why: Cold War. None.
 
 Type: short
 Q: What did Jesse Owens do in 1936?
 A: Won four gold medals in Berlin.
 Choices: A US-led boycott. ; One stroke over par.
-Why: Defied Nazi ideology. 1948.
+Why: Defied Nazi ideology.
 
 Type: short
 Q: Who holds the most Olympic gold medals?
 A: Michael Phelps with 23.
 Also: Phelps
 Choices: Brooke Henderson. ; 14.
-Why: Swimming. Bolt.
 
 Type: short
 Q: What did Usain Bolt win?
 A: Eight Olympic golds in sprints.
 Choices: A US-led boycott. ; 1896 in Athens.
-Why: Jamaica. Nine.
 
 Type: short
 Q: Who scored the first perfect 10 in gymnastics?
 A: Nadia Comaneci in 1976.
 Also: Nadia
 Choices: 1988. ; The union of five continents.
-Why: Montreal. 1984.
 
 Type: recall
 Q: What are tennis's four Grand Slams?
 A: Australian Open, French Open, Wimbledon and US Open.
 Choices: A measure letting players of different skill compete. ; A team golf contest between the US and Europe.
-Why: Majors. Davis.
 
 Type: short
 Q: What surfaces do the Grand Slams use?
 A: Hard, clay, grass and hard.
 Choices: Grass. ; Two strokes under par.
-Why: Varied. All grass.
+Why: All grass.
 
 Type: short
 Q: What surface is Wimbledon played on?
 A: Grass.
 Choices: Montreal in 1976. ; Men's international team tennis competition.
-Why: Traditional. Clay.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Boycott, Jesse Owens, Phelps, Bolt).

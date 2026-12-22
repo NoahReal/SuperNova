@@ -9,8 +9,6 @@ visuals: cmap:Utilitarianism (deep dive) ; Deontology (deep dive) ; Virtue ethic
 
 In this lesson: Utilitarianism (deep dive), Deontology (deep dive), Virtue ethics (deep dive), Trolley problem (deep dive), Social contract, Veil of ignorance (deep dive), Moral relativism (deep dive) and Rights theory.
 
-How people have reasoned about right and wrong: the major ethical theories, famous thought experiments, live moral debates (with each side's strongest case) and the vocabulary of moral philosophy.
-
 ## The basic idea
 
 What is utilitarianism? The right act produces the greatest good for the greatest number, from Bentham and Mill.

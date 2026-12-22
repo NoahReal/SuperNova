@@ -28,8 +28,6 @@ What are active listening cues? Nodding, summarising and asking follow-ups.
 
 ## How it works
 
-Anchoring first: Research first.
-
 Concession size: Don't concede for free.
 
 Escalation of commitment: It traps negotiators.
@@ -50,8 +48,6 @@ Concession size: Trade for something.
 
 Escalation of commitment: Set limits beforehand.
 
-Posture and power: Context matters.
-
 Eye contact norms: Avoid assumptions.
 
 Gestures across cultures: Learn local norms.
@@ -64,7 +60,7 @@ Type: recall
 Q: Should you make the first offer?
 A: If you know the market, yes, it anchors the range.
 Choices: Continuing a failing course because of past investment. ; The way a choice is described changes how it's valued.
-Why: Research first. An extreme anchor can backfire.
+Why: An extreme anchor can backfire.
 
 Type: recall
 Q: What should concessions signal?
@@ -82,7 +78,7 @@ Type: short
 Q: What does open posture signal?
 A: Confidence and receptiveness.
 Choices: Your walk-away limit in a negotiation. ; A calm, slower voice conveys confidence.
-Why: Crossed arms may read as closed. Context matters.
+Why: Crossed arms may read as closed.
 
 Type: recall
 Q: Why do eye contact norms vary by culture?

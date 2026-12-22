@@ -47,7 +47,7 @@ Bulgaria: capital Sofia, 110,879 km², in Southeast Europe.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, France is the largest, at 551,695 km², and Bulgaria the smallest, at 110,879 km². Africa and Europe each have at least one.
 
 ## Questions
 

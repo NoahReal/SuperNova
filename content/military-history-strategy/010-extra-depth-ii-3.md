@@ -54,8 +54,6 @@ Trafalgar: Saying French victory.
 
 Napoleon: Saying numbers only.
 
-Waterloo: Naming Trafalgar.
-
 Moscow 1812: Blaming one battle.
 
 Gettysburg: Calling it the war's end.
@@ -88,7 +86,7 @@ Type: recall
 Q: What ended Napoleon in 1815?
 A: Defeat at Waterloo by Wellington and Blucher.
 Choices: The June 1944 Allied landing in Normandy. ; The German Sixth Army was lost in 1943.
-Why: It ended the Hundred Days. Naming Trafalgar.
+Why: It ended the Hundred Days.
 
 Type: short
 Q: Why did Napoleon's invasion of Russia fail?

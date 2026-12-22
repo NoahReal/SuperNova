@@ -10,8 +10,6 @@ photo_from: logic-iq-training/syllogisms-deduction-1
 
 In this lesson: Chain syllogism, Undistributed middle, Some are, Modus ponens, Modus tollens, Affirming the consequent, Denying the antecedent and No A are B.
 
-Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
-
 ## The basic idea
 
 All cats are mammals and all mammals are animals. Must all cats be animals? Yes.

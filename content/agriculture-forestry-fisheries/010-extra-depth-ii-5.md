@@ -44,19 +44,7 @@ Bycatch: Trawling creates it.
 
 ## Watch out for
 
-FSC: Organic.
-
-Deforestation: Mining only.
-
 Wildfire: Always safer.
-
-Aquaculture: Hunting.
-
-Overfishing: Sustainable.
-
-Fish quota: Unlimited.
-
-Bycatch: Targeted.
 
 ## Questions
 
@@ -64,13 +52,13 @@ Type: short
 Q: What does FSC certification mean?
 A: Wood from responsibly managed forests.
 Choices: To stabilize income and food supply. ; Heats milk to kill pathogens.
-Why: Consumers can check. Organic.
+Why: Consumers can check.
 
 Type: short
 Q: What is the top driver of tropical deforestation?
 A: Agriculture, like cattle and soy.
 Choices: Across northern Canada, Russia and Scandinavia. ; Disease, escapes and pollution risks.
-Why: Palm oil too. Mining only.
+Why: Palm oil too.
 
 Type: recall
 Q: How does fire suppression affect forests?
@@ -82,25 +70,25 @@ Type: short
 Q: What is aquaculture?
 A: Farming fish and shellfish.
 Choices: Dragging nets along the seabed. ; Output per unit of land.
-Why: It supplies half of seafood. Hunting.
+Why: It supplies half of seafood.
 
 Type: short
 Q: What is overfishing?
 A: Catching fish faster than stocks replenish.
 Choices: Cattle through enteric fermentation. ; Nitrogen, phosphorus and potassium.
-Why: Cod collapse. Sustainable.
+Why: Cod collapse.
 
 Type: recall
 Q: What is a fishing quota?
 A: A limit on catch to protect stocks.
 Choices: Harvesting so forests regrow and stay healthy. ; The northern stock collapsed and was closed in 1992.
-Why: Often tradable. Unlimited.
+Why: Often tradable.
 
 Type: short
 Q: What is bycatch?
 A: Unwanted species caught accidentally.
 Choices: Planting without plowing to protect soil. ; Dragging nets along the seabed.
-Why: Trawling creates it. Targeted.
+Why: Trawling creates it.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (FSC, Deforestation, Wildfire, Aquaculture).

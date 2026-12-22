@@ -9,8 +9,6 @@ visuals: cmap:Classical ; Blues ; Jazz ; Country ; Gospel ; Rock and roll | link
 
 In this lesson: Classical, Blues, Jazz, Country, Gospel and Rock and roll.
 
-Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
-
 ## The basic idea
 
 Classical: Orchestras, symphonies, opera and chamber music.
@@ -18,6 +16,8 @@ Classical: Orchestras, symphonies, opera and chamber music.
 Blues: 12-bar form, "blue" notes; root of rock and jazz.
 
 Jazz: Improvisation, swing and syncopation.
+
+## More to know
 
 Country: Guitar and fiddle storytelling.
 

@@ -50,17 +50,11 @@ Maintenance: Planes are grounded.
 
 Aircraft leasing: Never buying.
 
-Narrowbody: Widebody.
-
 Widebody: Single aisle.
 
 ETOPS: A fuel rule.
 
-Duopoly: Embraer.
-
 Regional jets: Long haul.
-
-Airport charges: Taxes only.
 
 Maintenance: Daily check.
 
@@ -76,7 +70,7 @@ Type: recall
 Q: What is a narrowbody aircraft?
 A: A single-aisle plane like the 737 or A320.
 Choices: High fixed costs, volatility and thin margins. ; Single aircraft type, quick turns, no frills and secondary airports.
-Why: It serves short to medium routes. Widebody.
+Why: It serves short to medium routes.
 
 Type: recall
 Q: What is a widebody?
@@ -94,7 +88,7 @@ Type: short
 Q: Who dominates large airliners?
 A: Airbus and Boeing.
 Choices: Keeping safe separation and orderly flow. ; Income from bags, seats and extras.
-Why: Barriers are high. Embraer.
+Why: Barriers are high.
 
 Type: short
 Q: What do regional jets do?
@@ -106,7 +100,7 @@ Type: recall
 Q: What are airport charges?
 A: Fees airlines pay for landing and facilities.
 Choices: It adds revenue using spare capacity on passenger flights. ; The share of available seats filled by passengers.
-Why: They affect route economics. Taxes only.
+Why: They affect route economics.
 
 Type: recall
 Q: What is a C-check?

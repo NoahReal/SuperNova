@@ -9,8 +9,6 @@ visuals: photo:Abraham | map:Israel | links
 
 In this lesson: Abraham, Moses, David and Solomon, Isaiah, Jeremiah, Ezekiel, Jesus of Nazareth, Mary, Paul the Apostle and Peter.
 
-Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
-
 ## The basic idea
 
 Abraham: Patriarch of all three Abrahamic faiths.
@@ -20,6 +18,8 @@ Moses: Received the Ten Commandments; led the Exodus.
 David and Solomon: Kings of Israel; David wrote Psalms; Solomon built the First Temple.
 
 Isaiah, Jeremiah, Ezekiel: Major Hebrew prophets.
+
+## More to know
 
 Jesus of Nazareth: Christianity (also a prophet in Islam).
 

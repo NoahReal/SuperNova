@@ -9,8 +9,6 @@ visuals: photo:Blood type | links
 
 In this lesson: Blood types, Blood volume, DNA length, Cells, Brain energy, Bones at birth, Strongest muscle and Body temperature.
 
-How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
-
 ## The basic idea
 
 Blood types: A, B, AB and O, plus Rh +/−; O− is the universal donor, AB+ the universal recipient.
@@ -20,6 +18,8 @@ Blood volume: An adult has about 5 litres.
 DNA length: DNA from one cell would stretch about 2 metres.
 
 Cells: The body has about 30 trillion human cells and a similar number of bacteria.
+
+## More to know
 
 Brain energy: The brain is about 2% of body weight but uses about 20% of its energy.
 

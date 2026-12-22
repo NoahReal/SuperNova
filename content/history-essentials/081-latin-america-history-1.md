@@ -9,8 +9,6 @@ visuals: photo:Olmecs | map:Mexico ; Peru | links
 
 In this lesson: Olmec, Teotihuacan, Classic Maya, Moche and Nazca, Aztec Empire, Inca Empire and Columbus arrives.
 
-From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
-
 ## The basic idea
 
 Olmec: Mesoamerica's "mother culture.".
@@ -20,6 +18,8 @@ Teotihuacan: Huge city near Mexico City with the Pyramid of the Sun.
 Classic Maya: City-states like Tikal and Palenque.
 
 Moche and Nazca: Peru; Nazca Lines.
+
+## More to know
 
 Aztec Empire: Capital Tenochtitlan (Mexico City).
 

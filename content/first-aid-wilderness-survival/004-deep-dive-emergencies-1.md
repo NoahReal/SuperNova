@@ -9,8 +9,6 @@ visuals: photo:Adrenaline | links
 
 In this lesson: Primary survey, Stroke signs, Heart attack signs, Seizure response, Epinephrine, Opioid overdose and Spinal injury.
 
-The first-minute decisions that save lives indoors and outdoors.
-
 ## The basic idea
 
 What does the ABC approach check? Airway, breathing and circulation.

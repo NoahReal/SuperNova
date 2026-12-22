@@ -58,8 +58,6 @@ Habitable zone: Guaranteeing life.
 
 HR diagram: Plotting distance.
 
-Spectral class: Reversing it.
-
 Galaxy types: Calling it elliptical.
 
 Milky Way: Placing us at the centre.
@@ -100,7 +98,7 @@ Type: recall
 Q: What is the spectral class order?
 A: O, B, A, F, G, K, M from hot to cool.
 Choices: By the apparent shift of a star as Earth orbits the Sun. ; An expanded cooler star after core hydrogen runs out.
-Why: The Sun is G. Reversing it.
+Why: The Sun is G.
 
 Type: short
 Q: What are the main galaxy types?

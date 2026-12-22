@@ -147,14 +147,14 @@ export function dueQuestions(course, now = Date.now()) {
     if (st ? st.due <= now : lp && now - lp > 20 * 36e5) out.push({ lesson: c.lesson, q: c.q, i: -1, key: c.key, due: st ? st.due : lp, conn: true }); });
   course.lessons.forEach(l => {
     if (!passed(course.id, l.id)) return;
-    l.questions.forEach((q, i) => { const st = S.q[`${course.id}/${l.id}/${i}`]; if (st && st.due <= now) out.push({ lesson: l, q, i, key: `${course.id}/${l.id}/${i}`, due: st.due }); });
+    l.questions.forEach((q, i) => { const st = S.q[`${course.id}/${l.id}/${(q && q.k != null) ? q.k : i}`]; if (st && st.due <= now) out.push({ lesson: l, q, i, key: `${course.id}/${l.id}/${(q && q.k != null) ? q.k : i}`, due: st.due }); });
   });
   return out.sort((a, b) => a.due - b.due);
 }
 // An idea "you can still explain" = its explain question was last answered correctly and is not overdue by more than a week.
 export function retained(course) {
   let n = 0, t = 0;
-  course.lessons.forEach(l => { if (!passed(course.id, l.id)) return; t++; const i = l.questions.findIndex(q => q.type === 'explain'); const st = S.q[`${course.id}/${l.id}/${i}`]; if (st && st.due > Date.now() - 7 * 864e5 && !st.failedLast) n++; });
+  course.lessons.forEach(l => { if (!passed(course.id, l.id)) return; const i = l.questions.findIndex(q => q.type === 'explain'), q = l.questions[i]; if (!q) return; t++; const st = S.q[`${course.id}/${l.id}/${(q && q.k != null) ? q.k : i}`]; if (st && st.due > Date.now() - 7 * 864e5 && !st.failedLast) n++; });
   return { n, t };
 }
 

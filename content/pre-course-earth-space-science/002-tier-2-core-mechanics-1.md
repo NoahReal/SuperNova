@@ -37,8 +37,6 @@ Greenhouse effect: Climate science.
 
 Ocean currents: Regional climates.
 
-Stars: Astronomy.
-
 Light-years: Cosmic distances.
 
 Gravity: Mechanics of the solar system.
@@ -46,8 +44,6 @@ Gravity: Mechanics of the solar system.
 ## Watch out for
 
 Plate tectonics: Thinking plates only collide.
-
-Weathering and erosion: Treating them as the same.
 
 Greenhouse effect: Thinking it is only harmful.
 
@@ -71,7 +67,7 @@ Type: recall
 Q: What is the difference between weathering and erosion?
 A: Weathering breaks rock down, erosion moves the material.
 Choices: The distance light travels in one year. ; Gases trap heat in the atmosphere, warming Earth.
-Why: Landform formation. Treating them as the same.
+Why: Landform formation.
 
 Type: recall
 Q: What is the greenhouse effect?
@@ -89,7 +85,7 @@ Type: short
 Q: What powers a star?
 A: Nuclear fusion in its core.
 Choices: They move heat around the globe. ; Divergent, convergent and transform.
-Why: Astronomy. Thinking it burns like fire.
+Why: Thinking it burns like fire.
 
 Type: recall
 Q: What is a light-year?

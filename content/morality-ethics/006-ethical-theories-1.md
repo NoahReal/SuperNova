@@ -9,8 +9,6 @@ visuals: cmap:Utilitarianism ; Act utilitarianism ; Rule utilitarianism ; Prefer
 
 In this lesson: Utilitarianism, Act utilitarianism, Rule utilitarianism, Preference utilitarianism, Consequentialism, Deontology, Categorical imperative and Prima facie duties.
 
-How people have reasoned about right and wrong: the major ethical theories, famous thought experiments, live moral debates (with each side's strongest case) and the vocabulary of moral philosophy.
-
 ## The basic idea
 
 Utilitarianism: The right action is the one that produces the greatest good for the greatest number.
@@ -20,6 +18,8 @@ Act utilitarianism: Judge each individual act by its consequences for overall ha
 Rule utilitarianism: Follow the rules that would produce the most good if generally adopted.
 
 Preference utilitarianism: The right act best satisfies the preferences of those affected.
+
+## More to know
 
 Consequentialism: G. E. M. Anscombe (coined the term, critically), Henry Sidgwick.
 

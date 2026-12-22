@@ -9,8 +9,6 @@ visuals: photo:Roman legion | links
 
 In this lesson: Clausewitz, Sun Tzu, Phalanx, Roman legion, Gunpowder and Napoleonic warfare.
 
-Famous battles, the ideas behind warfare, and how armies and navies have changed.
-
 ## The basic idea
 
 What does Clausewitz argue war is? A continuation of politics by other means.
@@ -51,8 +49,6 @@ Roman legion: Dependent on money.
 
 Gunpowder: Cost rose.
 
-Napoleonic warfare: Overextension in Russia.
-
 ## Questions
 
 Type: recall
@@ -89,7 +85,7 @@ Type: recall
 Q: What marked Napoleon's approach?
 A: Speed, concentration of force and mass armies.
 Choices: The Soviet victory destroyed a German army and shifted initiative. ; Control of the seas determines national power.
-Why: Corps system. Overextension in Russia.
+Why: Corps system.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Clausewitz, Sun Tzu, Phalanx, Roman legion).

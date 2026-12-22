@@ -9,8 +9,6 @@ visuals: photo:Cardiovascular disease | map:Canada | links
 
 In this lesson: Cardiovascular disease, Cancer, Stroke, Diabetes, Alzheimer's disease, Asthma, Influenza and COVID-19.
 
-How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
-
 ## The basic idea
 
 Cardiovascular disease: Leading cause of death worldwide; risks include smoking, high blood pressure and inactivity.
@@ -20,6 +18,8 @@ Cancer: Uncontrolled cell growth; second leading cause of death in many countrie
 Stroke: Blocked or burst blood vessel in the brain; FAST signs: face, arms, speech, time.
 
 Diabetes: Type 1 (no insulin made) and type 2 (insulin resistance).
+
+## More to know
 
 Alzheimer's disease: Most common cause of dementia.
 

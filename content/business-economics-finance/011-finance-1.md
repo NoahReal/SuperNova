@@ -9,8 +9,6 @@ visuals: photo:Time value of money | links
 
 In this lesson: Time value of money, Compound interest, Present / future value, NPV and IRR, Discounted cash flow (DCF), Risk and return, Diversification and Stocks (equities).
 
-Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
-
 ## The basic idea
 
 Time value of money: A dollar today is worth more than a dollar later because it can earn interest.
@@ -20,6 +18,8 @@ Compound interest: Earning interest on interest; Rule of 72: years to double ≈
 Present / future value: Discounting future cash to today's value, or growing today's cash forward.
 
 NPV and IRR: Net present value of a project's cash flows; internal rate of return makes NPV zero.
+
+## More to know
 
 Discounted cash flow (DCF): Valuing a company by its discounted future cash flows.
 

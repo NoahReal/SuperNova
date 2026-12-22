@@ -52,8 +52,6 @@ Exponential: It models populations, interest and decay.
 
 Function: Allowing one input to give two outputs.
 
-Domain and range: Swapping the two.
-
 Slope: Dividing x by y.
 
 Linear function: Mixing up slope and intercept.
@@ -78,7 +76,7 @@ Type: recall
 Q: What are the domain and range of a function?
 A: Domain is the set of allowed inputs, range is the set of outputs produced.
 Choices: The integral from a to b of f equals F(b) minus F(a). ; Apply g first, then apply f to the result.
-Why: Limits and derivatives only make sense on the domain. Swapping the two.
+Why: Limits and derivatives only make sense on the domain.
 
 Type: recall
 Q: How do you calculate the slope between two points?

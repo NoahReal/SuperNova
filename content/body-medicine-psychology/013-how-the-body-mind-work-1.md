@@ -9,8 +9,6 @@ visuals: photo:Immune system | links
 
 In this lesson: Immune system, Vaccines, Antibiotics, Heart and circulation, Insulin and glucose and Neurons.
 
-How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
-
 ## The basic idea
 
 How does the adaptive immune system remember pathogens? B and T memory cells persist after infection and respond faster on re-exposure.

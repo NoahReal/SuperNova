@@ -9,8 +9,6 @@ visuals: photo:Mayflower | links
 
 In this lesson: Jamestown founded, Mayflower and Plymouth, Salem witch trials, French and Indian War, Boston Tea Party, Lexington and Concord and Declaration of Independence.
 
-From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
-
 ## The basic idea
 
 Jamestown founded: First permanent English colony in America.
@@ -20,6 +18,8 @@ Mayflower and Plymouth: Pilgrims' colony; Mayflower Compact.
 Salem witch trials: 20 people executed in Massachusetts.
 
 French and Indian War: American theatre of the Seven Years' War.
+
+## More to know
 
 Boston Tea Party: Protest of British tea taxes ("no taxation without representation").
 

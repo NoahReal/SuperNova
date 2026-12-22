@@ -9,8 +9,6 @@ visuals: photo:Compound interest | links
 
 In this lesson: Credit score, Credit utilization, Compound interest, APR, Emergency fund, Diversification, Index fund and Stocks vs bonds.
 
-What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
-
 ## The basic idea
 
 What is a credit score? A number that reflects your history of repaying debt.

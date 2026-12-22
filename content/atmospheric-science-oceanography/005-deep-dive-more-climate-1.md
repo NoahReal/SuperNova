@@ -9,8 +9,6 @@ visuals: photo:Coriolis force | links
 
 In this lesson: Coriolis effect, Hadley cell, Thermohaline circulation, Albedo, Greenhouse effect, Ocean acidification and Sea level rise.
 
-How air and water move energy around the planet and what drives weather, ocean currents and climate change.
-
 ## The basic idea
 
 Why do winds in the Northern Hemisphere curve to the right? Earth's rotation deflects moving air.

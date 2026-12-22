@@ -9,8 +9,6 @@ visuals: photo:Transponder | links
 
 In this lesson: Transponder and TCAS, Separation standards, Wake turbulence, Black box and Crew resource management.
 
-How airlines really make money, why planes fly the routes they do, and what keeps thousands of aircraft from colliding.
-
 ## The basic idea
 
 How do aircraft avoid midair collisions even when pilots do not see each other? TCAS lets aircraft transponders interrogate each other and issue coordinated climb or descend commands.

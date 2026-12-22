@@ -9,8 +9,6 @@ visuals: photo:Sumer | map:Greece ; Egypt | links
 
 In this lesson: Sumer, Ancient Egypt, Indus Valley Civilization, Akkadian Empire, Babylon, Minoans and Mycenaean Greece.
 
-From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
-
 ## The basic idea
 
 Sumer: Invented cuneiform writing, the wheel and the first cities like Uruk and Ur.
@@ -20,6 +18,8 @@ Ancient Egypt: Pharaohs, pyramids, hieroglyphs; ended when Rome took over after 
 Indus Valley Civilization: Planned cities like Harappa and Mohenjo-daro with drainage systems; script still undeciphered.
 
 Akkadian Empire: Often called the first empire, under Sargon of Akkad.
+
+## More to know
 
 Babylon: Hammurabi's law code; Nebuchadnezzar II; conquered by Persia.
 

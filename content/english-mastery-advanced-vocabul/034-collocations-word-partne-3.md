@@ -57,8 +57,6 @@ Pose a threat: Also pose a question.
 
 Shed light on: Throw light on is also possible.
 
-Strike a balance: Idiomatic.
-
 Gain momentum: Also lose momentum.
 
 Harbour doubts: Formal; American spelling is harbor.
@@ -95,7 +93,7 @@ Type: short
 Q: Which verb collocates with “a balance”: strike or hit?
 A: Strike.
 Choices: Tackle. ; Gain.
-Why: Example: Leaders must strike a balance between cost and quality. Idiomatic.
+Why: Example: Leaders must strike a balance between cost and quality.
 
 Type: short
 Q: Which verb collocates with “momentum”: gain or win?

@@ -55,8 +55,6 @@ Sedimentary rock: Expecting fossils in igneous rock.
 
 Metamorphic rock: Saying it melts fully.
 
-Weathering: Treating them as the same.
-
 Water cycle: Thinking water is created or lost.
 
 Atmosphere: Saying oxygen is the main gas.
@@ -85,7 +83,7 @@ Type: recall
 Q: What is the difference between weathering and erosion?
 A: Weathering breaks rock down, erosion moves the pieces.
 Choices: Earth's axial tilt of about 23.5 degrees. ; New crust forms as plates move apart.
-Why: They shape landscapes. Treating them as the same.
+Why: They shape landscapes.
 
 Type: short
 Q: What are the main steps of the water cycle?

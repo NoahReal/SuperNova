@@ -47,7 +47,7 @@ Moldova: capital Chișinău, 33,846 km², in Eastern Europe.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, Belarus is the largest, at 207,600 km², and Moldova the smallest, at 33,846 km². All of them are in Europe.
 
 ## Questions
 

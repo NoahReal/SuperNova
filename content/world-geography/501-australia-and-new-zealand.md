@@ -7,7 +7,7 @@ visuals: flags:au=Australia;nz=New Zealand | map:Australia ; New Zealand | links
 
 ## Why it matters
 
-Australia and New Zealand: 2 countries. Learn each flag, capital and place on the map.
+Australia and New Zealand: 2 countries. Australia is a whole continent; New Zealand, about 2,000 km to the south-east, is two main islands and many small ones.
 
 ## The countries
 
@@ -59,7 +59,7 @@ Q: Which country is highlighted on the map?
 Map: New Zealand
 A: New Zealand
 Choices: Tonga ; Vanuatu ; Australia
-Why: New Zealand shares no land border with any country; it is surrounded by sea.
+Why: New Zealand has no land neighbours: every border is at sea.
 
 Type: explain
 Q: Describe where Australia is and one thing that makes it distinctive.

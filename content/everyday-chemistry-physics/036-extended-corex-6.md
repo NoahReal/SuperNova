@@ -35,8 +35,6 @@ What is the Doppler effect? Change in observed frequency due to relative motion.
 
 Magnetism: Magnets and currents produce it.
 
-Induction: Generators use it.
-
 Waves: Sound is longitudinal.
 
 Frequency: Pitch depends on it.
@@ -79,7 +77,7 @@ Type: short
 Q: What does Faraday's law describe?
 A: Changing magnetic flux induces voltage.
 Choices: Faster fluid has lower pressure. ; d = 1/2 a t^2.
-Why: Generators use it. Saying a static field induces current.
+Why: Saying a static field induces current.
 
 Type: recall
 Q: What is the difference between transverse and longitudinal waves?

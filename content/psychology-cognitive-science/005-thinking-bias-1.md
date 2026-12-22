@@ -9,8 +9,6 @@ visuals: cmap:Confirmation bias ; Anchoring ; Availability heuristic ; Dunning-K
 
 In this lesson: Confirmation bias, Anchoring, Availability heuristic, Dunning-Kruger effect, Sunk cost fallacy and Loss aversion.
 
-How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom.
-
 ## The basic idea
 
 What is confirmation bias? Favouring evidence that supports what you already believe.

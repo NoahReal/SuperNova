@@ -9,8 +9,6 @@ visuals: cmap:Super Bowl I (1967) ; Super Bowl II (1968) ; Super Bowl III (1969)
 
 In this lesson: Super Bowl I (1967), Super Bowl II (1968), Super Bowl III (1969), Super Bowl IV (1970), Super Bowl V (1971), Super Bowl VI (1972), Super Bowl VII (1973) and Super Bowl VIII (1974).
 
-Eleven-a-side gridiron football with four downs to gain 10 yards. The NFL's Super Bowl is the biggest single sporting event in North America; Canada plays its own three-down version for the Grey Cup.
-
 ## The basic idea
 
 Super Bowl I (1967): Beat Kansas City Chiefs; MVP: Bart Starr.
@@ -20,6 +18,8 @@ Super Bowl II (1968): Beat Oakland Raiders; MVP: Bart Starr.
 Super Bowl III (1969): Beat Baltimore Colts; MVP: Joe Namath; Namath's guarantee.
 
 Super Bowl IV (1970): Beat Minnesota Vikings; MVP: Len Dawson.
+
+## More to know
 
 Super Bowl V (1971): Beat Dallas Cowboys; MVP: Chuck Howley.
 

@@ -9,8 +9,6 @@ visuals: photo:Hera | links
 
 In this lesson: Zeus, Hera, Poseidon, Hades, Athena, Apollo, Artemis and Ares.
 
-The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
-
 ## The basic idea
 
 Zeus: Overthrew his father Cronus; rules from Mount Olympus.
@@ -20,6 +18,8 @@ Hera: Queen of the gods, marriage.
 Poseidon: Carries a trident; causes earthquakes.
 
 Hades: Kidnapped Persephone, causing the seasons.
+
+## More to know
 
 Athena: Born from Zeus's head; patron of Athens.
 

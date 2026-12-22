@@ -30,11 +30,12 @@ OUT = os.path.join(ROOT, 'data')
 IMG = os.path.join(ROOT, 'img')
 errors, warnings = [], []
 PEOPLE_COURSES = {'basketball', 'hockey', 'baseball', 'american-football', 'football', 'football-soccer', 'film-tv-video-games', 'comedy', 'body-medicine-psychology', 'fighting-martial-arts', 'olympics-tennis-golf', 'motorsport-racing'}
-import textviz, guided, deq
+import textviz, guided, deq, polish
 UCOVERS = json.load(open(os.path.join(ROOT, 'img', 'unit_covers.json'))) if os.path.exists(os.path.join(ROOT, 'img', 'unit_covers.json')) else {}
 UNAMES = dict(l.strip().split(' | ', 1) for l in open(os.path.join(ROOT, 'tools', 'unit_names.txt')) if ' | ' in l and not l.startswith('#'))
 REJECT = {l.strip() for l in open(os.path.join(ROOT, 'tools', 'photo_reject.txt')) if l.strip() and not l.startswith('#')}
 REPEATS = []
+TEXTS = []          # (course, lessons) for the repeated-sentence check
 DRAWN = load_drawn(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lesson_visuals.txt'))
 
 def parse(path):
@@ -60,7 +61,41 @@ def parse(path):
                 if q: questions.append(q)
         else:
             sections.append({'h': head, 'p': [p.strip() for p in re.split(r'\n\s*\n', txt) if p.strip()]})
+    addon(path, meta, sections, questions)
     return meta, sections, questions
+
+ADDONS = os.path.join(ROOT, 'tools', 'addons')
+def addon(path, meta, sections, questions):
+    """Hand-written additions for a lesson, whatever made it: tools/addons/<course>/<lesson id>.md (see tools/STYLE.md).
+    First line `sources: ...`; then `## Example` (added to How it works), `## Watch out for` (a new section),
+    `## Questions` (added after the lesson's own, so saved reviews keep their place)."""
+    f = os.path.join(ADDONS, os.path.basename(os.path.dirname(path)), (meta.get('id') or '') + '.md')
+    if not os.path.exists(f): return
+    t = open(f, encoding='utf-8').read()
+    m = re.match(r'sources: *(.+)\n', t)
+    if m: meta['sources'] = m.group(1).strip()
+    parts = re.split(r'^## (.+)$', t, flags=re.M)
+    paras = lambda x: [p.strip() for p in re.split(r'\n\s*\n', x) if p.strip()]
+    heads = [x['h'] for x in sections]
+    for i in range(1, len(parts), 2):
+        head, txt = parts[i].strip(), parts[i + 1].strip()
+        if head == 'Example':
+            ps = paras(txt); ps[0] = ps[0] if ps[0].startswith('Example:') else 'Example: ' + ps[0]
+            host = next((x for x in sections if x['h'] in ('How it works', 'A real example')), None)
+            if host: host['p'] += ps
+            else: sections.insert(min(2, len(sections)), {'h': 'How it works', 'p': ps})
+        elif head == 'Questions':
+            for block in re.split(r'\n\s*\n', txt):
+                q = {}
+                for line in block.strip().splitlines():
+                    if ':' in line:
+                        k, v = line.split(':', 1); q[k.strip().lower()] = v.strip()
+                if q: questions.append(q)
+        else:
+            at = next((j for j, x in enumerate(sections) if x['h'] in ('Going deeper', 'A closer look', 'In context', 'In everyday life')), len(sections))
+            ex = next((x for x in sections if x['h'] == head), None)
+            if ex: ex['p'] += paras(txt)
+            else: sections.insert(at, {'h': head, 'p': paras(txt)})
 
 def explain_from(sections, answer):
     """Find the paragraph of the lesson that best contains the answer, to show as the explanation."""
@@ -250,6 +285,8 @@ for cdir in DIRS:
             if l['level'] != 'basic':
                 for q in l['questions']:
                     if q.get('choices'): q['choices'] = []
+    polish.polish(lessons, cid)                                 # one written question at most, worded for the lesson; fixed numbers for reviews
+    if not course.get('merged'): TEXTS.append((cid, lessons))
     # no filler: a lesson whose picture repeats an earlier lesson's in this course gets a chart built from its own facts
     MAIN = ('photo', 'map', 'flags', 'econ', 'numline', 'fracbar', 'array', 'shape') + DKINDS
     first = {}
@@ -302,6 +339,13 @@ for cdir in DIRS:
                   'cover': covers.get(cid) or next((v for l in lessons for v in l['visuals'] if v['kind'] == 'photo'), None)})
 index.sort(key=lambda c: c.get('order', 99))
 open(os.path.join(ROOT, 'tools', 'repeats.txt'), 'w').write('\n'.join(REPEATS) + '\n')
+SAME = polish.repeats(TEXTS)                                    # no sentence stamped out more than 5 times across the site
+open(os.path.join(ROOT, 'tools', 'sentence_repeats.txt'), 'w').write(
+    '# Sentences used more than 5 times across the site (names and numbers counted as the same word). Fix at the source.\n'
+    + ''.join(f'{n}\t{", ".join(cs[:6])}{" +" + str(len(cs) - 6) if len(cs) > 6 else ""}\t{ex}\n' for n, ex, cs in SAME))
+if len(SAME) > 6 or (SAME and SAME[0][0] > 12): errors.append(f'template sentences are back: {len(SAME)} used more than 5 times (tools/sentence_repeats.txt)')
+elif SAME: warnings.append(f'{len(SAME)} sentences are used more than 5 times across the site; worst {SAME[0][0]} times: "{SAME[0][1][:80]}" (tools/sentence_repeats.txt)')
+
 json.dump(index, open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for w in warnings: print('note:', w)
 for e in errors: print('ERROR:', e)

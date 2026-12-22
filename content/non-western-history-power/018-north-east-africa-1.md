@@ -9,8 +9,6 @@ visuals: photo:Carthage | map:India ; Egypt | links
 
 In this lesson: Ancient Egypt Nile, Kingdom of Kush, Carthage, Aksum and Fatimids and Cairo.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 Why did Egyptian civilization depend on the Nile? Annual floods deposited fertile silt in an otherwise arid land.

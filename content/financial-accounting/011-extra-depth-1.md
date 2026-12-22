@@ -9,8 +9,6 @@ visuals: cmap:Revenue recognition ; Contra account ; Closing entries ; Inventory
 
 In this lesson: Revenue recognition, Contra account, Closing entries, Inventory methods, Trial balance, Accounts receivable, Goodwill and Equity.
 
-How the statements are built and read.
-
 ## The basic idea
 
 When is revenue recognized under accrual accounting? When it is earned, as performance obligations are satisfied.
@@ -55,8 +53,6 @@ Contra account: Treating it as a liability.
 
 Closing entries: Closing balance sheet accounts.
 
-Inventory methods: Mixing with LIFO.
-
 Trial balance: Assuming it proves accuracy.
 
 Accounts receivable: Writing off only when known.
@@ -89,7 +85,7 @@ Type: recall
 Q: What is FIFO?
 A: First-in, first-out costing, assuming oldest costs expense first.
 Choices: Reset temporary accounts to zero and move net income to retained earnings. ; An estimate of receivables unlikely to be collected.
-Why: In inflation it gives higher profit. Mixing with LIFO.
+Why: In inflation it gives higher profit.
 
 Type: recall
 Q: What is a trial balance?

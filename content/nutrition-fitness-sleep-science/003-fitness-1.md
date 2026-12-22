@@ -9,8 +9,6 @@ visuals: photo:Stretching | links
 
 In this lesson: Progressive overload, Aerobic base, HIIT, VO2 max, Muscle recovery, Resistance training benefits, Stretching and Exercise guidelines.
 
-What science says about food, training and sleep for a healthy body.
-
 ## The basic idea
 
 What is progressive overload? Gradually increasing training demand so the body keeps adapting.

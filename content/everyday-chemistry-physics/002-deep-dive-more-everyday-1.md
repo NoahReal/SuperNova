@@ -9,8 +9,6 @@ visuals: photo:Surface tension | links
 
 In this lesson: Why ice floats, Surface tension, Rust, Soap vs detergent, Static electricity and Magnets.
 
-How batteries, plastics, rust, refrigerators, lenses and speakers actually work.
-
 ## The basic idea
 
 Why does ice float on water? Frozen water forms a lattice that is less dense than liquid water.

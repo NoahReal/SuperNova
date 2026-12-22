@@ -9,8 +9,6 @@ visuals: photo:International Criminal Court | map:Russia ; France ; China | link
 
 In this lesson: Separation of powers (deep dive), Parliamentary vs presidential, Judicial review, First-past-the-post (deep dive), Proportional representation (deep dive), NATO (deep dive), UN Security Council (deep dive) and International Criminal Court (deep dive).
 
-How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
-
 ## The basic idea
 
 What is separation of powers? Dividing government into legislative, executive and judicial branches to prevent tyranny.

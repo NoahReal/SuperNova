@@ -9,8 +9,6 @@ visuals: cmap:After the start ; After 1.e4 ; After 1.e4 e5 ; After 1.e4 e5 2.Nf3
 
 In this lesson: After the start, After 1.e4, After 1.e4 e5, After 1.e4 e5 2.Nf3, After 1.e4 e5 2.Nf3 Nc6, After 1.e4 e5 2.Nf3 Nc6 3.Bb5, After 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 N and After 1.e4 e5 2.Nf3 Nc6 3.Bc4.
 
-Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
-
 ## The basic idea
 
 What are the best first moves for White? 1.e4 or 1.d4 (also 1.Nf3 and 1.c4).

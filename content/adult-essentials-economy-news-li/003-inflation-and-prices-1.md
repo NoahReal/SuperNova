@@ -9,8 +9,6 @@ visuals: photo:Inflation | map:Canada | links
 
 In this lesson: Inflation, CPI, Bank of Canada target, Cost-push inflation, Demand-pull inflation, Deflation and Disinflation.
 
-What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
-
 ## The basic idea
 
 What is inflation? A sustained rise in the general price level.

@@ -9,8 +9,6 @@ visuals: photo:Smothered mate | links
 
 In this lesson: Back-rank mate, Smothered mate, Arabian mate, Anastasia's mate, Ladder mate, Fool's mate, Scholar's mate and Legal's mate.
 
-Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
-
 ## The basic idea
 
 What is a back-rank mate? A rook or queen checks along the back rank while the king is boxed in by its own pawns.

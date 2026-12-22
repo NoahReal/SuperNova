@@ -46,17 +46,7 @@ Evolution: It explains adaptation.
 
 Flight: Crediting Santos-Dumont only.
 
-Penicillin: Crediting Pasteur.
-
-Vaccination: Crediting Pasteur.
-
 Germ theory: Crediting Lister only.
-
-DNA structure: Omitting Franklin.
-
-Relativity: Crediting Bohr.
-
-Evolution: Crediting Lamarck.
 
 ## Questions
 
@@ -70,13 +60,13 @@ Type: short
 Q: Who discovered penicillin?
 A: Alexander Fleming, in 1928.
 Choices: Albert Einstein. ; Bell Labs, in 1947.
-Why: It began the antibiotic era. Crediting Pasteur.
+Why: It began the antibiotic era.
 
 Type: short
 Q: Who developed the first smallpox vaccine?
 A: Edward Jenner.
 Choices: Dmitri Mendeleev. ; Bell Labs, in 1947.
-Why: He used cowpox. Crediting Pasteur.
+Why: He used cowpox.
 
 Type: short
 Q: Who is associated with germ theory?
@@ -88,19 +78,19 @@ Type: recall
 Q: Who proposed the double helix?
 A: Watson and Crick, with key data from Rosalind Franklin.
 Choices: Banting and Best at the University of Toronto in 1921. ; John Hopps developed an early one in 1950.
-Why: It explained heredity. Omitting Franklin.
+Why: It explained heredity.
 
 Type: short
 Q: Who developed the theory of relativity?
 A: Albert Einstein.
 Choices: Louis Pasteur and Robert Koch. ; Bell Labs, in 1947.
-Why: It reshaped physics. Crediting Bohr.
+Why: It reshaped physics.
 
 Type: short
 Q: Who proposed natural selection?
 A: Charles Darwin and Alfred Russel Wallace.
 Choices: Thomas Edison and his team. ; Louis Pasteur and Robert Koch.
-Why: It explains adaptation. Crediting Lamarck.
+Why: It explains adaptation.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Flight, Penicillin, Vaccination, Germ theory).

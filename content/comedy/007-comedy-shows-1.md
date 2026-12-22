@@ -9,8 +9,6 @@ visuals: cmap:I Love Lucy ; The Honeymooners ; Monty Python's Flying Circus ; Al
 
 In this lesson: I Love Lucy, The Honeymooners, Monty Python's Flying Circus, All in the Family, M*A*S*H, Saturday Night Live and SCTV.
 
-The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
-
 ## The basic idea
 
 I Love Lucy: Lucy's schemes to break into show business; invented many sitcom techniques.
@@ -20,6 +18,8 @@ The Honeymooners: Bus driver Ralph Kramden's get-rich schemes.
 Monty Python's Flying Circus: Surreal sketches like the Dead Parrot and the Ministry of Silly Walks.
 
 All in the Family: Bigoted Archie Bunker clashes with his liberal family; tackled social issues.
+
+## More to know
 
 M*A*S*H: Army surgeons in the Korean War; finale was the most-watched US TV episode for decades.
 

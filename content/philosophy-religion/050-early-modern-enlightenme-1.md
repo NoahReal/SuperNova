@@ -10,8 +10,6 @@ photo_from: philosophy-great-thinkers/early-modern-enlightenme-1
 
 In this lesson: Cogito, Mind-body dualism, Empiricism, Rationalism, Hume's problem of induction, Kant and Categorical imperative.
 
-The big questions and the people who asked them: ethics, knowledge, mind, politics and meaning, from Socrates to today.
-
 ## The basic idea
 
 What is Descartes' cogito? I think, therefore I am, which he took as indubitable.
@@ -33,8 +31,6 @@ What is the categorical imperative? Act only on principles you could will as uni
 Cogito: Foundation after radical doubt.
 
 Mind-body dualism: Interaction is the puzzle.
-
-Empiricism: Locke, Berkeley and Hume.
 
 Rationalism: Descartes, Spinoza, Leibniz.
 
@@ -78,7 +74,7 @@ Type: short
 Q: What do empiricists say about knowledge?
 A: It comes from sense experience.
 Choices: Locke, Berkeley and Hume. ; Right actions maximise overall happiness.
-Why: Locke, Berkeley and Hume. Struggles with maths and causation.
+Why: Struggles with maths and causation.
 
 Type: short
 Q: What do rationalists claim?

@@ -28,35 +28,7 @@ What is omnichannel retail? Integrating online and in-store shopping.
 
 ## How it works
 
-Rent: Lease.
-
-Labour: Wages.
-
-Self checkout: Trade-off.
-
-Food waste: Margins.
-
 Inflation: Margin pressure.
-
-Retail apocalypse: E-commerce.
-
-Omnichannel: Seamless.
-
-## Watch out for
-
-Rent: Small.
-
-Labour: Fuel.
-
-Self checkout: Always.
-
-Food waste: Landfill.
-
-Inflation: None.
-
-Retail apocalypse: Growth.
-
-Omnichannel: One.
 
 ## Questions
 
@@ -64,44 +36,38 @@ Type: short
 Q: Why is rent a big retail cost?
 A: Location drives sales.
 Choices: It drives customer traffic. ; Labour.
-Why: Lease. Small.
 
 Type: short
 Q: What is retail's biggest operating expense?
 A: Labour.
 Also: Labour
 Choices: Revenue divided by selling area. ; Location drives sales.
-Why: Wages. Fuel.
 
 Type: recall
 Q: Why use self-checkout?
 A: Reduce labour costs, but shrink can rise.
 Choices: A large store offering wide selection at low prices. ; Costs rise and they pass them on partly.
-Why: Trade-off. Always.
 
 Type: short
 Q: How can retailers reduce food waste?
 A: Better forecasting and markdowns.
 Choices: Labour. ; Location drives sales.
-Why: Margins. Landfill.
 
 Type: recall
 Q: How does inflation affect grocers?
 A: Costs rise and they pass them on partly.
 Choices: Revenue minus cost of goods sold, as a share of revenue. ; How often stock is sold and replaced.
-Why: Margin pressure. None.
+Why: Margin pressure.
 
 Type: short
 Q: What is the retail apocalypse?
 A: Store closures driven by online shopping.
 Choices: Delivery cost and thin margins. ; Revenue divided by selling area.
-Why: E-commerce. Growth.
 
 Type: short
 Q: What is omnichannel retail?
 A: Integrating online and in-store shopping.
 Choices: Prices like 9.99 to seem lower. ; They sell before paying suppliers.
-Why: Seamless. One.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rent, Labour, Self checkout, Food waste).

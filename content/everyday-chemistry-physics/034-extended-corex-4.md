@@ -65,8 +65,6 @@ Buoyancy: Using object weight.
 
 Fluids: Saying faster means higher pressure.
 
-Electric charge: Reversing it.
-
 ## Questions
 
 Type: recall
@@ -115,7 +113,7 @@ Type: short
 Q: What happens to like charges?
 A: They repel.
 Choices: The flow of charge, in amperes. ; The rate of change of velocity.
-Why: Opposites attract. Reversing it.
+Why: Opposites attract.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Specific heat, Phase change, Thermodynamics, Entropy).

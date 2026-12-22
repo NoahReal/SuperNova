@@ -36,8 +36,6 @@ Instruments: Orchestras group by family.
 
 ## Watch out for
 
-Jazz: Placing it in Chicago.
-
 Blues: Calling it classical.
 
 Rock and roll: Crediting Chuck Berry alone.
@@ -52,7 +50,7 @@ Type: short
 Q: Where did jazz originate?
 A: New Orleans, among African American communities.
 Choices: Art exploring dreams and the unconscious. ; Baroque counterpoint, like the Brandenburg Concertos.
-Why: It features improvisation. Placing it in Chicago.
+Why: It features improvisation.
 
 Type: recall
 Q: What are blues known for?

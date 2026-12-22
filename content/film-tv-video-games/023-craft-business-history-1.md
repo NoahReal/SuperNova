@@ -9,8 +9,6 @@ visuals: cmap:Three-act structure ; Montage ; Cinematography basics ; Golden age
 
 In this lesson: Three-act structure, Montage, Cinematography basics, Golden age of Hollywood, Silent to sound and Blockbuster era.
 
-The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
-
 ## The basic idea
 
 What is three-act structure? Setup, confrontation and resolution.

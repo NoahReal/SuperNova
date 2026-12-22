@@ -9,8 +9,6 @@ visuals: cmap:Three-act story structure ; Protagonist vs. antagonist ; Show, don
 
 In this lesson: Three-act story structure, Protagonist vs. antagonist, Show, don't just tell, Mythic archetypes, Musical rhythm & meter, Major vs. minor keys, Visual composition basics and Perspective & scale.
 
-A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
-
 ## The basic idea
 
 Explain: Three-act story structure. Setup (characters, world, inciting incident), confrontation (rising stakes, obstacles), and resolution.
@@ -20,6 +18,8 @@ Explain: Protagonist vs. antagonist. The protagonist drives or experiences the c
 Explain: Show, don't just tell. Evoke emotion or character through specific actions, sensory details, and choices rather than labels alone.
 
 Explain: Mythic archetypes. Recurring story patterns (the mentor, the trickster, the threshold crossing) appear across world cultures.
+
+## More to know
 
 Explain: Musical rhythm & meter. Beat is the steady pulse; tempo is speed; time signature groups beats (e.g., 4/4 common time vs. 3/4 waltz).
 

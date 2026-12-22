@@ -57,8 +57,6 @@ Equator: Calling it the prime meridian.
 
 Prime meridian: Placing it at the equator.
 
-Hemispheres: Saying Eastern.
-
 Map scale: Assuming all maps share a scale.
 
 Projection: Searching for a perfect map.
@@ -95,7 +93,7 @@ Type: short
 Q: Which hemispheres is Canada in?
 A: Northern and Western.
 Choices: Ankara. ; Alberta, Saskatchewan and Manitoba.
-Why: Coordinates have signs by hemisphere. Saying Eastern.
+Why: Coordinates have signs by hemisphere.
 
 Type: recall
 Q: What does map scale show?

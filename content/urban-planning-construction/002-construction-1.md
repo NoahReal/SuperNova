@@ -9,8 +9,6 @@ visuals: photo:Reinforced concrete | links
 
 In this lesson: Why building costs keep rising, Reinforced concrete, Load paths, Critical path and Foundations and soil.
 
-Why cities are shaped as they are, and why building anything is so expensive.
-
 ## The basic idea
 
 Why has construction productivity lagged other industries? Projects are bespoke, fragmented and heavily regulated, limiting standardisation.

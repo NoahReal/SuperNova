@@ -55,13 +55,7 @@ Phase out: Formal and policy language.
 
 Play down: Can sound modest or evasive.
 
-Rule out: Formal-neutral.
-
 Scale back: Business language.
-
-Sort out: Informal.
-
-Stand out: Positive.
 
 Step down: Formal and polite.
 
@@ -89,7 +83,7 @@ Type: short
 Q: What does the phrasal verb “rule out” mean?
 A: To decide something is not possible.
 Choices: To begin an event or activity. ; To resign from a position.
-Why: Example: Police have ruled out foul play. Formal-neutral.
+Why: Example: Police have ruled out foul play.
 
 Type: recall
 Q: What does the phrasal verb “scale back” mean?
@@ -101,13 +95,13 @@ Type: recall
 Q: What does the phrasal verb “sort out” mean?
 A: To resolve a problem or organise something.
 Choices: To reduce the size or extent of something. ; To become popular, or to understand eventually.
-Why: Example: I'll sort it out. Informal.
+Why: Example: I'll sort it out.
 
 Type: recall
 Q: What does the phrasal verb “stand out” mean?
 A: To be clearly better or more noticeable.
 Choices: To improve a skill you've partly forgotten. ; To dismiss workers because there is no work.
-Why: Example: Her résumé stood out. Positive.
+Why: Example: Her résumé stood out.
 
 Type: short
 Q: What does the phrasal verb “step down” mean?

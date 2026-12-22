@@ -38,8 +38,6 @@ Marine insurance: Underwriters price the risk.
 
 Slow steaming: Fuel use rises with the cube of speed.
 
-Dredging and port depth: Dredging is costly.
-
 Shipping alliances: Alliances raise capacity use.
 
 ## Watch out for
@@ -93,7 +91,7 @@ Why: Fuel use rises with the cube of speed. Deliveries take longer.
 Type: short
 Q: Why does port depth matter?
 A: Deeper channels let larger ships dock.
-Why: Dredging is costly. Siltation requires constant upkeep.
+Why: Siltation requires constant upkeep.
 
 Type: recall
 Q: Why do liner companies form alliances?

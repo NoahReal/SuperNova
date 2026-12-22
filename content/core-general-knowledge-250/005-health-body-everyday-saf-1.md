@@ -9,8 +9,6 @@ visuals: cmap:Major organ systems ; Heart and circulation (core) ; Breathing bas
 
 In this lesson: Major organ systems, Heart and circulation (core), Breathing basics, Sleep fundamentals, Hydration, Macronutrients (core) and Fiber & gut health.
 
-A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
-
 ## The basic idea
 
 Explain: Major organ systems. Nervous, circulatory, respiratory, digestive, musculoskeletal, endocrine, immune, and integumentary (skin).
@@ -20,6 +18,8 @@ Explain: Heart and circulation. Arteries carry blood away from the heart (usuall
 Explain: Breathing basics. You inhale air containing oxygen and exhale air with higher carbon dioxide; CO₂ buildup strongly drives the urge to breathe.
 
 Explain: Sleep fundamentals. Most adults need roughly 7–9 hours of quality sleep for memory consolidation, immune function, and mood regulation.
+
+## More to know
 
 Explain: Hydration. Needs vary with heat, activity, and diet, but thirst and urine color (pale straw vs. dark) are practical daily cues.
 

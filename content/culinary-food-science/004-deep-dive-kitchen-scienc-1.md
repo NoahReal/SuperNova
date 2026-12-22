@@ -9,8 +9,6 @@ visuals: photo:Searing | links
 
 In this lesson: Searing and browning, Salt and flavour, Deglazing, Roux, Blanching, Braising and Yeast fermentation.
 
-Why cooking works: heat, chemistry, safety and technique.
-
 ## The basic idea
 
 Why does a dry surface brown better? Water must evaporate before browning can occur above 140 C.

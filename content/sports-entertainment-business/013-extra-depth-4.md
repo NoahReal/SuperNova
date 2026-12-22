@@ -42,8 +42,6 @@ IP: Treating films as one-offs.
 
 Esports: Calling it a fad.
 
-Olympics economics: Assuming profit.
-
 Sports betting: Assuming no effect.
 
 ## Questions
@@ -70,7 +68,7 @@ Type: short
 Q: Why do host cities often lose money?
 A: Costs of venues exceed revenue.
 Choices: Brand exposure and association. ; Distributing league income among teams.
-Why: Benefits are debated. Assuming profit.
+Why: Benefits are debated.
 
 Type: short
 Q: How has legalization affected sports business?

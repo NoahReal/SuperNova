@@ -9,8 +9,6 @@ visuals: cmap:Ethos pathos logos ; Burden of proof (deep dive) ; Rebuttal struct
 
 In this lesson: Ethos pathos logos, Burden of proof (deep dive), Rebuttal structure, Steelmanning (deep dive), Slippery slope (deep dive), False dilemma, Red herring (deep dive) and Cross-examination (deep dive).
 
-How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them.
-
 ## The basic idea
 
 What are ethos, pathos and logos? Aristotle's appeals to credibility, emotion and logic.

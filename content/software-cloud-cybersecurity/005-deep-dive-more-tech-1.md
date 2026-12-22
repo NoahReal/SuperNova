@@ -9,8 +9,6 @@ visuals: cmap:Version control ; API ; REST ; Database indexing ; SQL vs NoSQL ; 
 
 In this lesson: Version control, API, REST, Database indexing, SQL vs NoSQL, Cloud models, Containers and CDN.
 
-How software is built, deployed and attacked.
-
 ## The basic idea
 
 What does Git do? It tracks changes to code and supports collaboration.

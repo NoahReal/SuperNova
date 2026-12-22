@@ -9,8 +9,6 @@ visuals: photo:Black hole | links
 
 In this lesson: Big Bang (deep dive), Black holes, Life cycle of stars, Exoplanets (deep dive), Goldilocks zone, Moon formation, Mars exploration and Tides.
 
-The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
-
 ## The basic idea
 
 What is the Big Bang theory? The universe expanded from a hot dense state about 13.8 billion years ago.

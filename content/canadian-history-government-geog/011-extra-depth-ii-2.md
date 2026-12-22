@@ -52,17 +52,9 @@ Rebellions 1837: Calling them successful wars.
 
 Durham Report: Recommending separation.
 
-Fathers of Confederation: Naming Laurier.
-
 Railway: Calling it a private whim.
 
 Riel: Calling him a Prime Minister.
-
-Alberta Saskatchewan: Dating it to 1867.
-
-Vimy Ridge: Placing it in WWII.
-
-Statute of Westminster: Dating it to 1982.
 
 ## Questions
 
@@ -82,7 +74,7 @@ Type: short
 Q: Who is considered the first Prime Minister?
 A: John A. Macdonald.
 Choices: 1905. ; Samuel de Champlain in 1608.
-Why: He led Confederation. Naming Laurier.
+Why: He led Confederation.
 
 Type: recall
 Q: Why was the Canadian Pacific Railway built?
@@ -100,19 +92,19 @@ Type: short
 Q: When did Alberta and Saskatchewan become provinces?
 A: 1905.
 Choices: Samuel de Champlain in 1608. ; Six.
-Why: The prairies grew with settlement. Dating it to 1867.
+Why: The prairies grew with settlement.
 
 Type: recall
 Q: Why is Vimy Ridge significant?
 A: Canadian forces captured it in 1917, a symbol of national unity.
 Choices: Rapid secularization and modernization of Quebec in the 1960s. ; Responsible government and unification of the Canadas.
-Why: It became a national symbol. Placing it in WWII.
+Why: It became a national symbol.
 
 Type: recall
 Q: What did the Statute of Westminster (1931) do?
 A: It gave dominions legislative independence from Britain.
 Choices: A sea route through Arctic waters linking Atlantic and Pacific. ; A Metis leader who led the Red River and North-West resistance.
-Why: It confirmed autonomy. Dating it to 1982.
+Why: It confirmed autonomy.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rebellions 1837, Durham Report, Fathers of Confederation, Railway).

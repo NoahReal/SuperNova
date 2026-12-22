@@ -9,8 +9,6 @@ visuals: photo:Pizza | links
 
 In this lesson: Pizza, Pasta, Sushi, Ramen, Tacos, Curry and Dim sum.
 
-World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
-
 ## The basic idea
 
 Pizza: Flatbread with tomato and cheese; Margherita named for Queen Margherita (1889).
@@ -20,6 +18,8 @@ Pasta: Hundreds of shapes; carbonara, bolognese, lasagna.
 Sushi: Vinegared rice with fish or vegetables; started as a way to preserve fish.
 
 Ramen: Wheat noodles in broth: shoyu, miso, shio, tonkotsu.
+
+## More to know
 
 Tacos: Corn tortillas with fillings; al pastor shows Lebanese influence.
 

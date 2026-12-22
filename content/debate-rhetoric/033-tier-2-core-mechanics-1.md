@@ -36,13 +36,7 @@ Counterargument: Persuasive writing.
 
 Evidence: Argument quality.
 
-Transitions: Flow.
-
-Active voice: Style.
-
 Tone: Matches audience.
-
-Structure: Organisation.
 
 ## Watch out for
 
@@ -84,13 +78,13 @@ Type: short
 Q: What do transitions do?
 A: Link ideas and show relationships.
 Choices: Relevant, credible and specific. ; Introduction, body and conclusion.
-Why: Flow. Overusing however.
+Why: Overusing however.
 
 Type: recall
 Q: Why prefer active voice?
 A: It is direct and shows who does what.
 Choices: The writer's attitude conveyed by word choice. ; It shows fairness and strengthens your case when answered.
-Why: Style. Banning passive entirely.
+Why: Banning passive entirely.
 
 Type: recall
 Q: What is tone?
@@ -102,7 +96,7 @@ Type: short
 Q: What is the classic essay structure?
 A: Introduction, body and conclusion.
 Choices: Appeals to credibility, emotion and logic. ; Relevant, credible and specific.
-Why: Organisation. Repeating the intro in the conclusion.
+Why: Repeating the intro in the conclusion.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ethos pathos logos, Counterargument, Evidence, Transitions).

@@ -9,8 +9,6 @@ visuals: photo:Disclaimer | links
 
 In this lesson: Audit purpose, Unqualified opinion, Qualified opinion, Adverse opinion, Disclaimer, Materiality and Audit risk.
 
-How auditors test numbers and bankers value and finance deals.
-
 ## The basic idea
 
 What is the purpose of an external audit? To give an opinion on whether financials are fairly presented.
@@ -35,8 +33,6 @@ Unqualified opinion: Best outcome.
 
 Qualified opinion: Limited exception.
 
-Adverse opinion: Serious.
-
 Disclaimer: Scope limit.
 
 Materiality: Sets audit focus.
@@ -47,17 +43,7 @@ Audit risk: Inherent, control and detection.
 
 Audit purpose: Detecting all fraud.
 
-Unqualified opinion: Disagreement.
-
-Qualified opinion: Adverse.
-
-Adverse opinion: Clean.
-
-Disclaimer: Fraud.
-
 Materiality: All errors.
-
-Audit risk: Business risk.
 
 ## Questions
 
@@ -71,25 +57,24 @@ Type: recall
 Q: What is an unqualified opinion?
 A: A clean opinion that statements are fairly presented.
 Choices: Strengthened corporate governance and auditing after Enron. ; Processes ensuring reliable reporting and asset protection.
-Why: Best outcome. Disagreement.
+Why: Best outcome.
 
 Type: short
 Q: What is a qualified opinion?
 A: Fair except for a specific issue.
 Choices: Commercial and investment banking. ; Advises on deals and raises capital.
-Why: Limited exception. Adverse.
+Why: Limited exception.
 
 Type: short
 Q: What is an adverse opinion?
 A: Statements are materially misstated.
 Choices: A loan shared among several lenders. ; Pressure, opportunity and rationalization.
-Why: Serious. Clean.
 
 Type: recall
 Q: What is a disclaimer of opinion?
 A: The auditor could not obtain enough evidence.
 Choices: To prevent one person controlling a transaction. ; Creating a new company by distributing shares to owners.
-Why: Scope limit. Fraud.
+Why: Scope limit.
 
 Type: recall
 Q: What is materiality?
@@ -101,7 +86,7 @@ Type: recall
 Q: What is audit risk?
 A: The risk of issuing a wrong opinion.
 Choices: A clean opinion that statements are fairly presented. ; Collecting investor orders to set an IPO price.
-Why: Inherent, control and detection. Business risk.
+Why: Inherent, control and detection.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Audit purpose, Unqualified opinion, Qualified opinion, Adverse opinion).

@@ -50,8 +50,6 @@ Wittgenstein: Using his early view.
 
 Arendt: Saying he was a monster.
 
-Simone de Beauvoir: Crediting Sartre.
-
 ## Questions
 
 Type: recall
@@ -88,7 +86,7 @@ Type: recall
 Q: What did de Beauvoir argue?
 A: One is not born but becomes a woman.
 Choices: Meaning comes from use in language games. ; The good life is pleasure as freedom from pain and disturbance.
-Why: She founded existential feminism. Crediting Sartre.
+Why: She founded existential feminism.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mill, Nietzsche, Kierkegaard, Wittgenstein).

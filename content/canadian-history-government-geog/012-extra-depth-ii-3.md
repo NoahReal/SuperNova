@@ -48,17 +48,11 @@ Northwest Passage: Warming makes it more accessible.
 
 ## Watch out for
 
-Medicare: Crediting Trudeau.
-
 Quiet Revolution: Calling it violent.
 
 October Crisis: Saying it was a war.
 
-Referendums: Counting three.
-
 Meech Lake: Saying it passed.
-
-Nunavut: Dating it to 1949.
 
 Time zones: Counting four.
 
@@ -70,7 +64,7 @@ Type: recall
 Q: When did national medicare begin?
 A: The Medical Care Act of 1966 led to nationwide coverage by 1972.
 Choices: It allowed French civil law and Catholic religion. ; The French colony in North America from 1534 to 1763.
-Why: Tommy Douglas pioneered it in Saskatchewan. Crediting Trudeau.
+Why: Tommy Douglas pioneered it in Saskatchewan.
 
 Type: recall
 Q: What was the Quiet Revolution?
@@ -88,7 +82,7 @@ Type: short
 Q: When were the Quebec sovereignty referendums?
 A: 1980 and 1995.
 Choices: France ceded New France to Britain. ; John A. Macdonald.
-Why: Both rejected sovereignty. Counting three.
+Why: Both rejected sovereignty.
 
 Type: recall
 Q: What was Meech Lake?
@@ -100,7 +94,7 @@ Type: short
 Q: When was Nunavut created?
 A: 1999.
 Choices: France ceded New France to Britain. ; Samuel de Champlain in 1608.
-Why: It is a territory governed largely by Inuit. Dating it to 1949.
+Why: It is a territory governed largely by Inuit.
 
 Type: short
 Q: How many time zones does Canada have?

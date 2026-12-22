@@ -9,8 +9,6 @@ visuals: photo:Polynesian navigation | map:New Zealand ; Australia | links
 
 In this lesson: Polynesian navigation, Polynesian triangle, Rapa Nui, Maori and Treaty of Waitangi, Aboriginal Australia, Captain Cook, Pacific nuclear testing and Hawaii annexation.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 How did Polynesians settle remote islands? They used stars, swells, birds and clouds and double-hulled canoes to cross thousands of kilometers.

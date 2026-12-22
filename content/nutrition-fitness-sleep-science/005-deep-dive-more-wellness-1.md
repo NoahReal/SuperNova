@@ -9,8 +9,6 @@ visuals: photo:Protein quality | links
 
 In this lesson: Macronutrients, Protein quality, Fibre, Glycemic index, Vitamin D, Hydration, Caloric balance and Aerobic vs anaerobic.
 
-What science says about food, training and sleep for a healthy body.
-
 ## The basic idea
 
 What are the three macronutrients? Carbohydrates, protein and fat.

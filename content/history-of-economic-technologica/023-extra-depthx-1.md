@@ -10,8 +10,6 @@ photo_from: great-inventions-discoveries-bio/extra-depth-1
 
 In this lesson: Printing press, Telescope, Calculus, Electricity, Telephone, Light bulb and Radio.
 
-The breakthroughs and the people behind them, from the printing press to the internet.
-
 ## The basic idea
 
 Who built the first printing press with movable metal type in Europe? Johannes Gutenberg, around 1440.
@@ -34,8 +32,6 @@ Printing press: It spread literacy.
 
 Telescope: He found Jupiter's moons.
 
-Calculus: Notation differs.
-
 Electricity: It enabled generators.
 
 Telephone: He worked in Canada and the US.
@@ -46,15 +42,7 @@ Radio: He sent signals across the Atlantic.
 
 ## Watch out for
 
-Printing press: Crediting Caxton.
-
-Telescope: Crediting Newton.
-
 Calculus: Crediting one.
-
-Electricity: Crediting Edison.
-
-Telephone: Crediting Edison.
 
 Light bulb: Saying he invented light.
 
@@ -66,31 +54,31 @@ Type: short
 Q: Who built the first printing press with movable metal type in Europe?
 A: Johannes Gutenberg, around 1440.
 Choices: Michael Faraday. ; Bell Labs, in 1947.
-Why: It spread literacy. Crediting Caxton.
+Why: It spread literacy.
 
 Type: short
 Q: Who first used the telescope for astronomy?
 A: Galileo, in 1609.
 Choices: Marie Curie. ; Johannes Gutenberg, around 1440.
-Why: He found Jupiter's moons. Crediting Newton.
+Why: He found Jupiter's moons.
 
 Type: short
 Q: Who developed calculus independently?
 A: Newton and Leibniz.
 Choices: Charles Babbage, with Ada Lovelace's programs. ; Michael Faraday.
-Why: Notation differs. Crediting one.
+Why: Crediting one.
 
 Type: short
 Q: Who discovered electromagnetic induction?
 A: Michael Faraday.
 Choices: Developing alternating current systems. ; James Watt.
-Why: It enabled generators. Crediting Edison.
+Why: It enabled generators.
 
 Type: short
 Q: Who patented the telephone?
 A: Alexander Graham Bell, in 1876.
 Choices: James Naismith, a Canadian, in 1891. ; Johannes Gutenberg, around 1440.
-Why: He worked in Canada and the US. Crediting Edison.
+Why: He worked in Canada and the US.
 
 Type: short
 Q: Who made the light bulb practical?

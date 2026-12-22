@@ -9,8 +9,6 @@ visuals: cmap:IFRS vs ASPE ; Revenue recognition ; Accrual accounting ; FIFO vs 
 
 In this lesson: IFRS vs ASPE, Revenue recognition, Accrual accounting, FIFO vs LIFO, Straight-line depreciation and Current ratio.
 
-How the statements are built and read.
-
 ## The basic idea
 
 Why do public and private Canadian companies follow different standards? Public companies use IFRS; private companies may use ASPE, which is simpler.

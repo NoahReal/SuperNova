@@ -48,8 +48,6 @@ Tamil script: Over 2,000 years old.
 
 Cherokee syllabary: Literacy spread within years.
 
-Canadian Aboriginal syllabics: Used in Nunavut.
-
 Mayan glyphs: Records history and astronomy.
 
 Linear B: Tablets were mostly inventories.
@@ -76,7 +74,7 @@ Type: recall
 Q: What are Canadian Aboriginal syllabics?
 A: A writing system for Cree, Inuktitut and other languages.
 Choices: An early Irish script made of lines on a stem. ; Letters connect and take different forms by position.
-Why: Developed in the 1800s. Used in Nunavut.
+Why: Developed in the 1800s.
 
 Type: short
 Q: How did Maya writing work?

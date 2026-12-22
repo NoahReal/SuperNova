@@ -50,8 +50,6 @@ Trademark: Protecting inventions.
 
 Arbitration: Calling it mediation.
 
-Mediation: Using them interchangeably.
-
 ## Questions
 
 Type: short
@@ -88,7 +86,7 @@ Type: recall
 Q: How does mediation differ from arbitration?
 A: The mediator helps parties agree, the arbitrator decides.
 Choices: Before acceptance, unless an option is bought. ; An offer shows willingness to be bound once accepted.
-Why: Mediation is non-binding. Using them interchangeably.
+Why: Mediation is non-binding.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Wills, Intellectual property, Patent, Trademark).

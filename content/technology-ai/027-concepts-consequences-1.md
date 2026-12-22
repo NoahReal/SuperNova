@@ -9,8 +9,6 @@ visuals: photo:Moore's law | links
 
 In this lesson: Moore's law (deep dive), Algorithms bias, Neural networks, Large language models, Transformers, GPUs and AI, Open source (deep dive) and Blockchain (deep dive).
 
-How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
-
 ## The basic idea
 
 What is Moore's law? The number of transistors on a chip doubled about every two years.

@@ -9,8 +9,6 @@ visuals: photo:Blackjack | links
 
 In this lesson: Blackjack rules, House edge, Basic strategy, Hit or stand 12 vs 2, Soft totals, Always split aces and eights, Never take insurance and Hi-Lo card counting.
 
-Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.
-
 ## The basic idea
 
 How do you win at blackjack? Beat the dealer by getting closer to 21 without going over; face cards count 10 and aces 1 or 11.

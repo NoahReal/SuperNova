@@ -9,8 +9,6 @@ visuals: photo:Spoke–hub distribution paradigm | links
 
 In this lesson: Load factor, Yield management, Hub-and-spoke, Ancillary revenue, Low-cost carrier model and Fuel hedging.
 
-How airlines really make money, why planes fly the routes they do, and what keeps thousands of aircraft from colliding.
-
 ## The basic idea
 
 Why do airlines obsess over load factor rather than just ticket price? It is the share of seats sold; profit swings on a few percentage points because the flight costs almost the same whether seats are full or empty.

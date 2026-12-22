@@ -60,8 +60,6 @@ Functions: Mixing with surjective.
 
 Bijection: Calling any function.
 
-Modular: Giving 2.
-
 Graph basics: Allowing duplicates.
 
 ## Questions
@@ -106,7 +104,7 @@ Type: short
 Q: What is 7 mod 3?
 A: 1.
 Choices: 120. ; 2 to the power n.
-Why: It is the remainder. Giving 2.
+Why: It is the remainder.
 
 Type: recall
 Q: What is a simple graph?

@@ -9,8 +9,6 @@ visuals: cmap:Dunning-Kruger ; Cognitive dissonance ; Spotlight effect ; Hindsig
 
 In this lesson: Dunning-Kruger, Cognitive dissonance, Spotlight effect, Hindsight bias and Zeigarnik effect.
 
-How minds work: memory, attention, bias, motivation, learning and the research methods that separate real findings from folk wisdom.
-
 ## The basic idea
 
 What is the Dunning-Kruger effect? People with low skill tend to overestimate their ability.
@@ -39,8 +37,6 @@ Zeigarnik effect: It explains nagging to-dos.
 
 Dunning-Kruger: Calling it stupidity.
 
-Cognitive dissonance: Crediting Skinner.
-
 Spotlight effect: Assuming people judge you constantly.
 
 Hindsight bias: Calling it intuition.
@@ -58,7 +54,7 @@ Why: Metacognition is limited. Calling it stupidity.
 Type: short
 Q: Who introduced cognitive dissonance?
 A: Leon Festinger.
-Why: People justify behaviour to reduce conflict. Crediting Skinner.
+Why: People justify behaviour to reduce conflict.
 
 Type: short
 Q: What is the spotlight effect?

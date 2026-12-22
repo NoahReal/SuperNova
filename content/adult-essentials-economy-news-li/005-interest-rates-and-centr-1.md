@@ -9,8 +9,6 @@ visuals: photo:Central bank | map:Canada | links
 
 In this lesson: Central bank, Policy rate, Raising rates, Lowering rates, Transmission lag and Prime rate.
 
-What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
-
 ## The basic idea
 
 What does a central bank do? Sets monetary policy, supports the financial system and issues currency.

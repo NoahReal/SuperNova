@@ -44,15 +44,11 @@ Mental health crisis: Early support saves lives.
 
 Health screening: Prevention is cheaper.
 
-Drug safety: Misuse is common.
-
 Alcohol guidance: Less is safer.
 
 ## Watch out for
 
 Vaccination schedule: Assuming one dose is forever.
-
-Fitness components: Training only one.
 
 Warm-up: Stretching cold only.
 
@@ -78,7 +74,7 @@ Type: recall
 Q: What are components of fitness?
 A: Cardio endurance, strength, flexibility and body composition.
 Choices: Immunity can wane or pathogens can change. ; Heart disease, diabetes, cancer and respiratory disease.
-Why: Programs balance them. Training only one.
+Why: Programs balance them.
 
 Type: recall
 Q: Why warm up before exercise?
@@ -108,7 +104,7 @@ Type: short
 Q: Why read medication labels?
 A: Dose, interactions and warnings prevent harm.
 Choices: About 7 to 9 hours. ; Bacterial infections, not viral ones.
-Why: Misuse is common. Doubling doses to hurry.
+Why: Doubling doses to hurry.
 
 Type: recall
 Q: What is standard drink guidance?

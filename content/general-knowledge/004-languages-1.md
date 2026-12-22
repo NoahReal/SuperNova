@@ -9,8 +9,6 @@ visuals: photo:Mandarin Chinese | map:Bangladesh ; Mexico ; Canada ; Brazil | li
 
 In this lesson: English, Mandarin Chinese, Hindi, Spanish, French, Arabic, Bengali and Portuguese.
 
-World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
-
 ## The basic idea
 
 English: Most widely spoken overall; global lingua franca; about a third of its words come from French.
@@ -20,6 +18,8 @@ Mandarin Chinese: Most native speakers; tonal (four tones); characters, not an a
 Hindi: Mutually intelligible with Urdu when spoken; written in Devanagari.
 
 Spanish: Second-most native speakers; Mexico has the most speakers.
+
+## More to know
 
 French: Official language in 29 countries; Canada's second official language; Acadian French in the Maritimes.
 

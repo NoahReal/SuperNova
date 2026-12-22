@@ -28,35 +28,11 @@ What are monoclonal antibodies? Lab-made identical antibodies targeting one anti
 
 ## How it works
 
-B cells: Plasma.
-
-Antigen: Targets.
-
-Memory cells: Vaccines.
-
-Autoimmune: Lupus.
-
-Allergy: IgE.
-
 mRNA vaccine: Not DNA changing.
-
-Monoclonal: Therapy.
 
 ## Watch out for
 
-B cells: Kill.
-
-Antigen: Antibody.
-
-Memory cells: Slower.
-
-Autoimmune: Weak.
-
-Allergy: Infection.
-
 mRNA vaccine: Live virus.
-
-Monoclonal: Natural.
 
 ## Questions
 
@@ -64,31 +40,26 @@ Type: short
 Q: What do B cells do?
 A: Make antibodies.
 Choices: DNA to RNA to protein. ; Making a genetically identical copy.
-Why: Plasma. Kill.
 
 Type: short
 Q: What is an antigen?
 A: A molecule triggering an immune response.
 Choices: Kill infected cells and coordinate responses. ; Making a genetically identical copy.
-Why: Targets. Antibody.
 
 Type: short
 Q: Why do memory cells matter?
 A: They enable faster responses on re-exposure.
 Choices: Reading the full DNA sequence. ; Specific defence with memory.
-Why: Vaccines. Slower.
 
 Type: recall
 Q: What is an autoimmune disease?
 A: The immune system attacks the body's own tissue.
 Choices: Heritable changes in gene expression without altering DNA. ; One that shows in the phenotype with one copy.
-Why: Lupus. Weak.
 
 Type: short
 Q: What is an allergy?
 A: An overreaction to a harmless antigen.
 Choices: A change in DNA sequence. ; DNA to RNA to protein.
-Why: IgE. Infection.
 
 Type: recall
 Q: How do mRNA vaccines work?
@@ -100,7 +71,6 @@ Type: short
 Q: What are monoclonal antibodies?
 A: Lab-made identical antibodies targeting one antigen.
 Choices: Specific defence with memory. ; Control which genes are turned on.
-Why: Therapy. Natural.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (B cells, Antigen, Memory cells, Autoimmune).

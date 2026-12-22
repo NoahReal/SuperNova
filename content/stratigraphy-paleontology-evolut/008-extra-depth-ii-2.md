@@ -48,15 +48,11 @@ Half-life: Total decay time.
 
 Uranium lead: Recent items.
 
-Geologic time: Naming Archean.
-
 Cambrian: Saying first life.
 
 Ordovician: Saying asteroid.
 
 Devonian: Age of reptiles.
-
-Carboniferous: Desert.
 
 ## Questions
 
@@ -76,7 +72,7 @@ Type: short
 Q: What are the eras of the Phanerozoic?
 A: Paleozoic, Mesozoic and Cenozoic.
 Choices: In the late Triassic. ; Sediment layers are deposited flat.
-Why: They follow Precambrian. Naming Archean.
+Why: They follow Precambrian.
 
 Type: recall
 Q: What was the Cambrian explosion?
@@ -100,7 +96,7 @@ Type: short
 Q: What formed in the Carboniferous?
 A: Vast coal forests.
 Choices: The formation of new species. ; Sediment layers are deposited flat.
-Why: Oxygen was high. Desert.
+Why: Oxygen was high.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Half-life, Uranium lead, Geologic time, Cambrian).

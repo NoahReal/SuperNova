@@ -9,8 +9,6 @@ visuals: photo:Philidor position | links
 
 In this lesson: King and queen mate, Opposition, Lucena position, Philidor position, King and pawn vs king and Stalemate trap.
 
-Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
-
 ## The basic idea
 
 How does the queen deliver mate against a lone king? Drive the king to the edge with the queen a knight's move away, bring your king and mate on the edge.

@@ -9,8 +9,6 @@ visuals: photo:Railroad classes | links
 
 In this lesson: Railroad operating ratio, Intermodal, Class I railroads, Double stacking, Truckload vs LTL and Trucker hours of service.
 
-Moving freight overland: why rail beats trucks on long hauls, why trucks beat rail on the last mile, and what limits both.
-
 ## The basic idea
 
 What is an operating ratio? Operating expenses divided by revenue, showing how much of each dollar is spent running the railway.

@@ -30,13 +30,7 @@ Separation of powers: Checks abuse.
 
 Social democracy: Nordic model.
 
-Neoliberalism: Thatcher and Reagan.
-
-Communism: Marx and Engels.
-
 Anarchism: Prefer voluntary cooperation.
-
-Conservatism: Edmund Burke.
 
 ## Watch out for
 
@@ -70,13 +64,13 @@ Type: short
 Q: What does neoliberalism emphasise?
 A: Free markets, deregulation and privatisation.
 Choices: Government based on religious authority. ; Compulsory hierarchical authority, including the state.
-Why: Thatcher and Reagan. Critics cite inequality.
+Why: Critics cite inequality.
 
 Type: recall
 Q: What is the communist ideal?
 A: A classless society with shared ownership of production.
 Choices: The candidate with most votes in a riding wins. ; Market economy with strong welfare and regulation.
-Why: Marx and Engels. State versions centralised power.
+Why: State versions centralised power.
 
 Type: short
 Q: What do anarchists oppose?
@@ -88,7 +82,7 @@ Type: short
 Q: What does conservatism prioritise?
 A: Tradition, gradual change and institutions.
 Choices: Individual rights, liberty and limited government. ; Citizens vote on laws themselves.
-Why: Edmund Burke. Defines what to conserve differs.
+Why: Defines what to conserve differs.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Separation of powers, Social democracy, Neoliberalism, Communism).

@@ -42,12 +42,6 @@ Rationalize: Example: She rationalized skipping the gym.
 
 Contentious: Neutral and formal.
 
-Dogmatic: Negative.
-
-Pedantic: Critical.
-
-Platitude: Critical.
-
 Tantamount: Followed by to.
 
 Rationalize: Implies self-deception.
@@ -64,19 +58,19 @@ Type: recall
 Q: What does “dogmatic” (dog-MAT-ik) mean?
 A: Insisting that one's views are correct and not open to question.
 Choices: A typical model or framework of ideas. ; To speak of something as being of little worth.
-Why: Example: A dogmatic approach. Negative.
+Why: Example: A dogmatic approach.
 
 Type: recall
 Q: What does “pedantic” (puh-DAN-tik) mean?
 A: Overly concerned with minor details or rules.
 Choices: A remark that is overused and lacks originality. ; A typical model or framework of ideas.
-Why: Example: It's pedantic to correct her grammar here. Critical.
+Why: Example: It's pedantic to correct her grammar here.
 
 Type: recall
 Q: What does “platitude” (PLAT-ih-tyood) mean?
 A: A remark that is overused and lacks originality.
 Choices: To prove a statement or claim to be wrong. ; Saying the same thing twice in different words.
-Why: Example: He offered only platitudes. Critical.
+Why: Example: He offered only platitudes.
 
 Type: short
 Q: What does “tantamount” (TAN-tuh-mount) mean?

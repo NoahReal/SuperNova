@@ -9,8 +9,6 @@ visuals: photo:Suezmax | map:Panama | links
 
 In this lesson: Draft, Panamax, Suezmax and Feeder.
 
-About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.
-
 ## The basic idea
 
 Why does ship draft matter? It limits which ports and channels a vessel can use.
@@ -35,10 +33,6 @@ Feeder: Hub model.
 
 Draft: Saying length.
 
-Panamax: Saying Suez.
-
-Suezmax: Saying Panama.
-
 Feeder: Saying ocean liner.
 
 ## Questions
@@ -53,13 +47,13 @@ Type: recall
 Q: What is a Panamax vessel?
 A: A ship sized to fit the original Panama Canal locks.
 Choices: A small vessel carrying containers between hubs and smaller ports. ; It limits which ports and channels a vessel can use.
-Why: Size limit. Saying Suez.
+Why: Size limit.
 
 Type: recall
 Q: What is a Suezmax vessel?
 A: The largest ship able to transit the Suez Canal fully loaded.
 Choices: A small vessel carrying containers between hubs and smaller ports. ; It limits which ports and channels a vessel can use.
-Why: Size class. Saying Panama.
+Why: Size class.
 
 Type: recall
 Q: What is a feeder ship?

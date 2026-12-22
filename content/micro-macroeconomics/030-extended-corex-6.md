@@ -51,8 +51,6 @@ Economic growth: Innovation is central.
 
 ## Watch out for
 
-Deficit and debt: Using them interchangeably.
-
 Trade: Confusing with absolute advantage.
 
 Tariffs: Saying foreigners fully pay.
@@ -73,7 +71,7 @@ Type: recall
 Q: What is the difference between a deficit and debt?
 A: A deficit is a one-year shortfall, debt is accumulated deficits.
 Choices: Changes in income, tastes, related goods or expectations. ; A significant, broad decline in economic activity.
-Why: They are linked but different. Using them interchangeably.
+Why: They are linked but different.
 
 Type: recall
 Q: What is comparative advantage?

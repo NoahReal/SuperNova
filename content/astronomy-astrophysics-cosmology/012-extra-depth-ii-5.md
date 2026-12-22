@@ -22,8 +22,6 @@ What is the Oort cloud? A hypothesized shell of icy bodies far beyond the planet
 
 ## How it works
 
-Solar system: Composition differs.
-
 Asteroid belt: Jupiter's gravity stopped a planet forming.
 
 Kuiper belt: It sources short-period comets.
@@ -31,8 +29,6 @@ Kuiper belt: It sources short-period comets.
 Oort cloud: It sources long-period comets.
 
 ## Watch out for
-
-Solar system: Counting Mars.
 
 Asteroid belt: Placing it beyond Neptune.
 
@@ -46,7 +42,6 @@ Type: recall
 Q: What are the gas giants?
 A: Jupiter and Saturn, with Uranus and Neptune as ice giants.
 Choices: A region of icy bodies beyond Neptune including Pluto. ; Predicted faint radiation from black holes due to quantum effects.
-Why: Composition differs. Counting Mars.
 
 Type: short
 Q: Where is the asteroid belt?

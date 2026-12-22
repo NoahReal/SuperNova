@@ -9,8 +9,6 @@ visuals: photo:Kairos | links
 
 In this lesson: Ethos, Pathos, Logos, Kairos, Anaphora, Epistrophe and Antithesis.
 
-How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them.
-
 ## The basic idea
 
 Ethos: An appeal to the speaker's credibility or character.
@@ -20,6 +18,8 @@ Pathos: An appeal to the audience's emotions.
 Logos: Presenting statistics and a clear argument.
 
 Kairos: Making an argument at the right moment or using the opportune time.
+
+## More to know
 
 Anaphora: Repeating a word or phrase at the start of successive clauses.
 

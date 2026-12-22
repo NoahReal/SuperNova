@@ -9,8 +9,6 @@ visuals: photo:False friend | links
 
 In this lesson: Bonjour vs bonsoir, Faux amis, Passe compose, Gender articles, Idiom: coup de foudre, Liaison, Negation and Numbers 70-99.
 
-Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
-
 ## The basic idea
 
 When do you use bonsoir? In the evening, instead of bonjour used in the day.

@@ -9,8 +9,6 @@ visuals: photo:Planogram | links
 
 In this lesson: Gross margin vs net margin, Markup vs margin, Cost of goods sold, Inventory shrink causes, Planogram, Category management, Halo effect of loss leaders and Basket size.
 
-Why a supermarket earns about 2% on sales yet thrives, how shelves are sold, and how retail really makes money.
-
 ## The basic idea
 
 What is the difference between gross margin and net margin in retail? Gross margin is sales minus cost of goods; net margin also subtracts rent, labour and other costs.

@@ -56,8 +56,6 @@ Assembly line: Saying he invented mass production.
 
 Gold standard: Calling it modern policy.
 
-Bretton Woods: Dating it to 1971.
-
 ## Questions
 
 Type: recall
@@ -100,7 +98,7 @@ Type: recall
 Q: What did Bretton Woods (1944) establish?
 A: A system of fixed exchange rates tied to the US dollar, plus the IMF and World Bank.
 Choices: A system tying currencies to a fixed amount of gold. ; They created app economies and mobile services.
-Why: It shaped postwar finance. Dating it to 1971.
+Why: It shaped postwar finance.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Textile mills, Railways, Telegraph, Electricity).

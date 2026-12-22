@@ -30,39 +30,11 @@ What does the Paris Agreement aim for? Limiting warming well below 2 C.
 
 ## How it works
 
-Pre-industrial: Baseline.
-
 Methane: Shorter life.
 
 Climate sensitivity: About 3 C.
 
-Paleoclimate: Antarctica.
-
-Milankovitch: Long-term.
-
-Permafrost: Feedback.
-
 Tipping point: Ice sheets.
-
-Paris Agreement: 2015.
-
-## Watch out for
-
-Pre-industrial: 420.
-
-Methane: Weaker.
-
-Climate sensitivity: Zero.
-
-Paleoclimate: Tree.
-
-Milankovitch: Weather.
-
-Permafrost: Cooling.
-
-Tipping point: Slow.
-
-Paris Agreement: 1997.
 
 ## Questions
 
@@ -70,49 +42,44 @@ Type: short
 Q: What was pre-industrial CO2?
 A: About 280 parts per million.
 Choices: Limiting warming well below 2 C. ; It releases stored carbon and methane.
-Why: Baseline. 420.
 
 Type: recall
 Q: Why is methane potent?
 A: It traps far more heat per molecule than CO2.
 Choices: Rising air cools and water vapour condenses on particles. ; A rotating column of air touching the ground.
-Why: Shorter life. Weaker.
+Why: Shorter life.
 
 Type: short
 Q: What is climate sensitivity?
 A: Warming from doubling CO2.
 Choices: About 35 parts per thousand. ; A change in Earth's energy balance.
-Why: About 3 C. Zero.
+Why: About 3 C.
 
 Type: short
 Q: How do ice cores show past climate?
 A: Trapped air bubbles record past gases.
 Choices: Limiting warming well below 2 C. ; About 420 parts per million.
-Why: Antarctica. Tree.
 
 Type: short
 Q: What are Milankovitch cycles?
 A: Orbital changes driving ice ages.
 Choices: Hurricane wind intensity. ; The reflectivity of a surface.
-Why: Long-term. Weather.
 
 Type: short
 Q: Why does permafrost thaw matter?
 A: It releases stored carbon and methane.
 Choices: Toward the equator from the east. ; Warm Pacific waters affecting global weather.
-Why: Feedback. Cooling.
 
 Type: short
 Q: What is a climate tipping point?
 A: A threshold causing abrupt, hard-to-reverse change.
 Choices: Warming from doubling CO2. ; Orbital changes driving ice ages.
-Why: Ice sheets. Slow.
+Why: Ice sheets.
 
 Type: short
 Q: What does the Paris Agreement aim for?
 A: Limiting warming well below 2 C.
 Choices: Sudden seafloor displacement from quakes. ; About 420 parts per million.
-Why: 2015. 1997.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pre-industrial, Methane, Climate sensitivity, Paleoclimate).

@@ -41,8 +41,6 @@ Job design: Improves motivation.
 
 Organisational culture: Shapes change efforts.
 
-Conflict resolution: Negotiation basics.
-
 Motivation basics: Managers influence performance through it.
 
 Maslow vs ERG: It is more flexible than a strict hierarchy.
@@ -50,8 +48,6 @@ Maslow vs ERG: It is more flexible than a strict hierarchy.
 ## Watch out for
 
 Intrinsic motivation: Assuming pay is the strongest motivator for everyone.
-
-Equity theory: Assuming only absolute pay matters.
 
 Leadership styles: Equating it with charisma alone.
 
@@ -77,7 +73,7 @@ Type: recall
 Q: How do people judge fairness at work?
 A: By comparing their input-to-outcome ratio with others.
 Choices: Legitimate, reward, coercive, expert and referent power. ; Leadership sets direction and inspires, management plans, organizes and controls.
-Why: Explains pay dissatisfaction. Assuming only absolute pay matters.
+Why: Explains pay dissatisfaction.
 
 Type: recall
 Q: What is transformational leadership?
@@ -101,7 +97,7 @@ Type: recall
 Q: What is a collaborative approach to conflict?
 A: Working to meet the core interests of both sides.
 Choices: Forming, storming, norming and performing, with adjourning later. ; The ability to perceive, understand and manage emotions in oneself and others.
-Why: Negotiation basics. Compromising when a joint solution exists.
+Why: Compromising when a joint solution exists.
 
 Type: recall
 Q: What is motivation in OB?

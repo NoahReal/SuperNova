@@ -9,8 +9,6 @@ visuals: cmap:Incongruity theory ; Superiority theory ; Relief theory ; Benign v
 
 In this lesson: Incongruity theory, Superiority theory, Relief theory, Benign violation theory, Setup and punchline, Rule of three and Callback.
 
-The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
-
 ## The basic idea
 
 Incongruity theory: We laugh when expectations are violated in a surprising but harmless way; the most widely accepted theory.
@@ -20,6 +18,8 @@ Superiority theory: Laughter at others' misfortune or foolishness (Plato, Hobbes
 Relief theory: Laughter releases nervous tension (Freud).
 
 Benign violation theory: Something is funny when it's a violation that also feels okay (McGraw and Warren).
+
+## More to know
 
 Setup and punchline: The setup creates an expectation; the punchline flips it.
 

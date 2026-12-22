@@ -9,8 +9,6 @@ visuals: cmap:Budgeting 50 30 20 ; Pay yourself first ; High-interest debt ; Deb
 
 In this lesson: Budgeting 50 30 20, Pay yourself first, High-interest debt, Debt snowball, Credit utilisation, Hard vs soft inquiry and Fixed vs variable mortgage.
 
-The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
-
 ## The basic idea
 
 What is the 50/30/20 budgeting rule? Fifty percent needs, thirty wants, twenty savings and debt.
@@ -51,8 +49,6 @@ Pay yourself first: Needs a realistic income plan.
 
 High-interest debt: Small wins matter too.
 
-Debt snowball: Psychology matters.
-
 Credit utilisation: High use lowers scores.
 
 Hard vs soft inquiry: Many hard inquiries hurt.
@@ -83,7 +79,7 @@ Type: short
 Q: What is the debt snowball method?
 A: Pay smallest debts first for motivation.
 Choices: It lowers the loan and interest. ; It's free money that boosts savings.
-Why: Cost more than avalanche. Psychology matters.
+Why: Cost more than avalanche.
 
 Type: recall
 Q: What is credit utilisation?

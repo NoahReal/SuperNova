@@ -9,8 +9,6 @@ visuals: photo:Water scarcity | links
 
 In this lesson: Water scarcity and rivers, Monsoons, Breadbaskets, Demographics and geography and Arctic opening.
 
-Why geography decides which countries get rich, which fight, and which stay poor.
-
 ## The basic idea
 
 Why do upstream dams spark conflict? Upstream countries control flow that downstream neighbours need.

@@ -9,8 +9,6 @@ visuals: photo:Isomer | links
 
 In this lesson: Functional group, Isomers, Chirality, Esterification, Polymerization, Polyethylene and Nylon.
 
-The carbon chemistry behind plastics, fuels, drugs and the industrial processes that feed and power the world.
-
 ## The basic idea
 
 What is a functional group? A specific cluster of atoms that gives a molecule characteristic reactions.

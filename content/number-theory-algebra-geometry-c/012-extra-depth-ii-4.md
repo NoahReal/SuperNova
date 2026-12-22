@@ -52,8 +52,6 @@ Midpoint: Using differences.
 
 Pythagoras: Using any triangle.
 
-Angle sum: Saying 360.
-
 Polygon angles: Using n times 180.
 
 Circle area: Using 2 pi r.
@@ -82,7 +80,7 @@ Type: short
 Q: What is the sum of interior angles in a triangle?
 A: 180 degrees.
 Choices: Pi times radius squared. ; log a plus log b.
-Why: It holds on a flat plane. Saying 360.
+Why: It holds on a flat plane.
 
 Type: short
 Q: What is the interior angle sum of a polygon with n sides?

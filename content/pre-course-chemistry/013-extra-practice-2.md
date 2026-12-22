@@ -28,8 +28,6 @@ Exothermic reaction: Energy changes.
 
 Catalyst: Speeds reactions.
 
-Oxidation: Redox basics.
-
 Periodic trends: Predicts bonding.
 
 ## Watch out for
@@ -60,7 +58,7 @@ Type: short
 Q: What is oxidation?
 A: Loss of electrons.
 Choices: Atoms share electrons. ; It shifts to oppose the change.
-Why: Redox basics. Equating it only with reaction with oxygen.
+Why: Equating it only with reaction with oxygen.
 
 Type: recall
 Q: How does electronegativity change across a period?

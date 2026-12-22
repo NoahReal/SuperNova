@@ -9,8 +9,6 @@ visuals: photo:World Trade Organization | links
 
 In this lesson: Smoot-Hawley, Comparative advantage in trade, WTO, Sanctions effectiveness and SWIFT.
 
-Tariffs, sanctions and supply chains: how economic pressure works and when it backfires.
-
 ## The basic idea
 
 What did the Smoot-Hawley Tariff do? It raised US tariffs in 1930, prompting retaliation and shrinking world trade.

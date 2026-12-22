@@ -9,8 +9,6 @@ visuals: photo:Porter's five forces analysis | links
 
 In this lesson: SWOT, Porter's five forces, Economies of scale, Network effects, Gross vs net margin, Time value, Supply chain bullwhip and Opportunity cost business.
 
-Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
-
 ## The basic idea
 
 What does SWOT stand for? Strengths, weaknesses, opportunities and threats.

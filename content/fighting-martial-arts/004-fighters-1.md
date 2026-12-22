@@ -9,8 +9,6 @@ visuals: cmap:Muhammad Ali ; Mike Tyson ; Floyd Mayweather Jr. ; Manny Pacquiao 
 
 In this lesson: Muhammad Ali, Mike Tyson, Floyd Mayweather Jr., Manny Pacquiao, Sugar Ray Robinson, Joe Louis, Rocky Marciano and Joe Frazier.
 
-Combat sports range from boxing's centuries-old championship lineage to modern MMA, built on the UFC's mix of striking and grappling. Know the legends, the governing bodies, the disciplines and the weight classes.
-
 ## The basic idea
 
 Muhammad Ali: "The Greatest"; also famous for refusing the Vietnam draft and for his poetry and showmanship.
@@ -20,6 +18,8 @@ Mike Tyson: "Iron Mike," feared for explosive knockouts.
 Floyd Mayweather Jr.: "Money," the best defensive boxer of his era and one of the highest-paid athletes ever.
 
 Manny Pacquiao: "Pac-Man," also a Philippine senator.
+
+## More to know
 
 Sugar Ray Robinson: Often called the greatest pound-for-pound boxer ever.
 

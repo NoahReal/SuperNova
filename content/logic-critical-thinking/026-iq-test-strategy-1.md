@@ -10,8 +10,6 @@ photo_from: logic-iq-training/iq-test-strategy-1
 
 In this lesson: First check, Second check, Interleaving, Time management, Elimination, Working memory and Check answers.
 
-Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
-
 ## The basic idea
 
 What should you check first in a number sequence? The differences between terms.

@@ -9,8 +9,6 @@ visuals: cmap:Kansas City Chiefs ; New England Patriots ; Pittsburgh Steelers ; 
 
 In this lesson: Kansas City Chiefs, New England Patriots, Pittsburgh Steelers, San Francisco 49ers, Dallas Cowboys, Green Bay Packers, New York Giants and Philadelphia Eagles.
 
-Eleven-a-side gridiron football with four downs to gain 10 yards. The NFL's Super Bowl is the biggest single sporting event in North America; Canada plays its own three-down version for the Grey Cup.
-
 ## The basic idea
 
 Kansas City Chiefs: Patrick Mahomes's team; won Super Bowls after the 2019, 2022 and 2023 seasons and reached five of six.
@@ -20,6 +18,8 @@ New England Patriots: Six Super Bowls with Tom Brady and Bill Belichick; reached
 Pittsburgh Steelers: Six Super Bowls, including the 1970s "Steel Curtain" dynasty.
 
 San Francisco 49ers: Five Super Bowls with Joe Montana, Jerry Rice and Steve Young.
+
+## More to know
 
 Dallas Cowboys: "America's Team," five Super Bowls; the world's most valuable sports franchise.
 

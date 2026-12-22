@@ -7,7 +7,7 @@ visuals: flags:kz=Kazakhstan;tm=Turkmenistan;uz=Uzbekistan;kg=Kyrgyzstan;tj=Taji
 
 ## Why it matters
 
-Central Asia: 5 countries. Learn each flag, capital and place on the map.
+Central Asia: 5 countries. Former Soviet republics along the old Silk Road, far from any ocean.
 
 ## The countries
 

@@ -7,7 +7,7 @@ visuals: flags:al=Albania;mk=North Macedonia;me=Montenegro;xk=Kosovo | map:Alban
 
 ## Why it matters
 
-Southeast Europe: 9 countries, the next 4 here. Learn each flag, capital and place on the map.
+Southeast Europe: 9 countries, the next 4 here. The Balkans: a crossroads of empires, faiths and languages.
 
 ## The countries
 

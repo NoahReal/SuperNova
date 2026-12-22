@@ -9,8 +9,6 @@ visuals: photo:Catholic Church | map:Netherlands ; Germany ; Russia ; Greece ; C
 
 In this lesson: Catholicism, Eastern Orthodoxy, Protestantism, Lutheranism, Anglicanism, Calvinism / Reformed / Presbyterian and Baptists.
 
-Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
-
 ## The basic idea
 
 Catholicism: Led by the Pope in Rome; seven sacraments; tradition and scripture; Pope Leo XIV elected 2025.
@@ -20,6 +18,8 @@ Eastern Orthodoxy: Split from Rome in 1054; patriarchs; icons; Russia, Greece, B
 Protestantism: Began with Luther (1517): faith alone, scripture alone.
 
 Lutheranism: Followers of Luther; Germany and Scandinavia.
+
+## More to know
 
 Anglicanism: Church of England and global communion; Anglican Church of Canada.
 

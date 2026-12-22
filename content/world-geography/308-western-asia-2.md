@@ -7,7 +7,7 @@ visuals: flags:sy=Syria;jo=Jordan;az=Azerbaijan;ae=United Arab Emirates;ge=Georg
 
 ## Why it matters
 
-Western Asia: 17 countries, the next 5 here. Learn each flag, capital and place on the map.
+Western Asia: 17 countries, the next 5 here. Where the first farms, cities and writing appeared, and where much of the world's oil lies today.
 
 ## The countries
 

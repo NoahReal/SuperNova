@@ -9,8 +9,6 @@ visuals: photo:Slippery slope | links
 
 In this lesson: Ad hominem, Straw man, Red herring, Slippery slope, Appeal to authority, Bandwagon (appeal to popularity), Appeal to tradition and Appeal to novelty.
 
-How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them.
-
 ## The basic idea
 
 Ad hominem: Attacking the person making an argument instead of the argument itself.
@@ -20,6 +18,8 @@ Straw man: Misrepresenting an opponent's position so it is easier to attack.
 Red herring: Introducing an irrelevant topic to divert attention from the real issue.
 
 Slippery slope: Claiming one step will inevitably lead to extreme consequences without evidence.
+
+## More to know
 
 Appeal to authority: Treating a claim as true only because an authority said it, outside their expertise or against evidence.
 

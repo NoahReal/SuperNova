@@ -9,8 +9,6 @@ visuals: photo:Great Zimbabwe | map:Zimbabwe ; Mali | links
 
 In this lesson: Mali Empire and Mansa Musa, Great Zimbabwe, Atlantic slave trade, Inca road system, Aztec Tenochtitlan and Columbian Exchange.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 Why was Mansa Musa so famous? Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth.

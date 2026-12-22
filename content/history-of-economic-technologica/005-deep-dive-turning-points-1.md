@@ -9,8 +9,6 @@ visuals: photo:Mercantilism | links
 
 In this lesson: Enclosure movement, Mercantilism, Adam Smith, Spinning jenny, Luddites, Telegraph and Assembly line.
 
-How a few inventions and institutions rewired the economy, and what each cost.
-
 ## The basic idea
 
 What was the enclosure movement? The fencing off of common land in Britain into private farms.
@@ -32,8 +30,6 @@ What did Ford's assembly line do? It cut car production time and cost.
 Enclosure movement: It raised productivity.
 
 Mercantilism: States used tariffs and colonies.
-
-Adam Smith: Published in 1776.
 
 Spinning jenny: It began mechanised textiles.
 
@@ -77,7 +73,7 @@ Type: recall
 Q: What did Adam Smith argue in The Wealth of Nations?
 A: That specialisation and markets create wealth through the invisible hand.
 Choices: US aid that helped rebuild Western Europe after World War II. ; Cheaper goods and rising wages let ordinary people buy more.
-Why: Published in 1776. He also warned about monopolies.
+Why: He also warned about monopolies.
 
 Type: recall
 Q: Why was the spinning jenny important?

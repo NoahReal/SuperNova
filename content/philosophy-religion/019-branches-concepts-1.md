@@ -9,8 +9,6 @@ visuals: photo:Metaphysics | links
 
 In this lesson: Metaphysics, Epistemology, Ethics, Logic, Aesthetics, Political philosophy and Philosophy of mind.
 
-Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
-
 ## The basic idea
 
 Metaphysics: What exists and what reality is fundamentally like.
@@ -20,6 +18,8 @@ Epistemology: What knowledge is and how we can know things.
 Ethics: What is right and wrong, good and bad.
 
 Logic: Rules of valid reasoning.
+
+## More to know
 
 Aesthetics: Beauty, art and taste.
 

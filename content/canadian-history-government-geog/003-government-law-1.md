@@ -9,8 +9,6 @@ visuals: cmap:Parliament (deep dive) ; Prime minister selection ; Federalism (de
 
 In this lesson: Parliament (deep dive), Prime minister selection, Federalism (deep dive), Charter and Notwithstanding clause.
 
-How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.
-
 ## The basic idea
 
 What are the parts of Canada's Parliament? The Crown (represented by the Governor General), the elected House of Commons and the appointed Senate.

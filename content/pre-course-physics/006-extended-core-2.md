@@ -50,8 +50,6 @@ Torque: It explains levers.
 
 ## Watch out for
 
-Mass and weight: Treating them as the same.
-
 Friction: Calling it always bad.
 
 Normal force: Thinking it equals weight always.
@@ -72,7 +70,7 @@ Type: recall
 Q: How do mass and weight differ?
 A: Mass is amount of matter, weight is the gravitational force on it.
 Choices: Force is proportional to the masses and inversely to distance squared. ; Net work equals change in kinetic energy.
-Why: Weight changes by location. Treating them as the same.
+Why: Weight changes by location.
 
 Type: short
 Q: What does friction do?

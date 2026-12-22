@@ -9,8 +9,6 @@ visuals: photo:English conditional sentences | links
 
 In this lesson: Subjunctive, Negative inversion, Cleft sentence, Mixed conditional, Wish and if only, Passive reporting verbs and Participle clauses.
 
-The small choices that mark a C2 speaker: the right word partner, the right near-synonym, and grammar that is precise rather than merely correct.
-
 ## The basic idea
 
 When is the subjunctive used in formal English? After verbs like suggest or demand, and in wishes: It is essential that he be on time.

@@ -9,8 +9,6 @@ visuals: photo:Operating system | links
 
 In this lesson: Computer, Transistor, CPU, GPU, RAM, Storage (SSD/HDD), Operating system and Programming language.
 
-How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
-
 ## The basic idea
 
 Computer: A CPU follows instructions stored in memory, doing billions of simple maths and logic steps per second on binary numbers (0s and 1s).
@@ -20,6 +18,8 @@ Transistor: A tiny electronic switch; billions on one chip form the logic gates 
 CPU: The "brain": fetches, decodes and executes instructions; speed measured in GHz and cores.
 
 GPU: Thousands of small cores doing math in parallel; built for graphics, now the engine of AI training.
+
+## More to know
 
 RAM: Fast, temporary working memory that is wiped when power is off.
 

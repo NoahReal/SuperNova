@@ -9,8 +9,6 @@ visuals: photo:Snow tire | links
 
 In this lesson: Winter tires, Wiper blades, Engine air filter, Spark plugs, Timing belt, Battery in cold and Jump start.
 
-The basic fixes and checks that save money and prevent breakdowns.
-
 ## The basic idea
 
 Why use winter tires? Soft rubber grips in cold temperatures below about 7 C.

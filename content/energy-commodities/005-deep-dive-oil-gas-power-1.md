@@ -9,8 +9,6 @@ visuals: photo:Natural gas prices | links
 
 In this lesson: Oil benchmarks, Upstream midstream downstream, Shale decline, Breakeven price, Natural gas pricing, Power purchase agreements and Levelized cost of energy.
 
-How oil, gas, metals and crops are priced, traded and hedged, and why commodity prices are so volatile.
-
 ## The basic idea
 
 What do WTI and Brent represent? WTI is US crude priced at Cushing, Oklahoma; Brent is a North Sea benchmark used globally.

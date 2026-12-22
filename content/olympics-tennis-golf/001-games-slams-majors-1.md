@@ -33,8 +33,6 @@ Ancient Olympics: Held every four years.
 
 Modern Olympics: Promoted amateur sport.
 
-Olympic rings: Designed in 1913.
-
 Olympic host cities: Hosts bid years ahead.
 
 Winter Olympics: Snow and ice sports.
@@ -77,7 +75,7 @@ Type: short
 Q: What do the Olympic rings represent?
 A: The five inhabited continents joined together.
 Choices: A record 18 major wins. ; Chamonix in 1924.
-Why: Designed in 1913. Colors plus white include every flag of the time.
+Why: Colors plus white include every flag of the time.
 
 Type: recall
 Q: Which cities have hosted the Summer Games three times?

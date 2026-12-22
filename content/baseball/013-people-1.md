@@ -9,8 +9,6 @@ visuals: cmap:Shohei Ohtani ; Aaron Judge ; Juan Soto ; Mookie Betts ; Freddie F
 
 In this lesson: Shohei Ohtani, Aaron Judge, Juan Soto, Mookie Betts, Freddie Freeman, Mike Trout, Bryce Harper and Vladimir Guerrero Jr..
 
-America's pastime: nine innings, three outs per half-inning, and a deep culture of statistics. Learn the classic franchises, the legends (Ruth, Robinson, Aaron, Ohtani), the World Series history and how the game actually works.
-
 ## The basic idea
 
 Shohei Ohtani: Two-way superstar who hits and pitches; widely seen as the best player in the world.
@@ -20,6 +18,8 @@ Aaron Judge: Yankees captain and AL home-run record holder.
 Juan Soto: Patient, powerful hitter who signed a record $765 million contract.
 
 Mookie Betts: Do-everything star who won titles with two teams.
+
+## More to know
 
 Freddie Freeman: Hit the first walk-off grand slam in World Series history (2024); plays for Canada internationally.
 

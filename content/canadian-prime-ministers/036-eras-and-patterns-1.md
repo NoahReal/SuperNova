@@ -9,8 +9,6 @@ visuals: cmap:Founding era leaders ; Laurier to King leaders ; Postwar governmen
 
 In this lesson: Founding era leaders, Laurier to King leaders, Postwar governments leaders, Modern era leaders and Father and son.
 
-All 24 prime ministers of Canada: order, party, years in office, elections won and lost, and what each is remembered for.
-
 ## The basic idea
 
 Who served between Confederation and 1896? Macdonald through Tupper: six names.

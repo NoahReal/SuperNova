@@ -7,7 +7,7 @@ visuals: flags:se=Sweden;fi=Finland;no=Norway;gb=United Kingdom;is=Iceland | map
 
 ## Why it matters
 
-Northern Europe: 10 countries, the largest 5 here. Learn each flag, capital and place on the map.
+Northern Europe: 10 countries, the largest 5 here. The Nordic countries, the Baltic states and the British Isles: long coastlines, cold seas and some of the world's richest, most equal societies.
 
 ## The countries
 

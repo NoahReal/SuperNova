@@ -9,8 +9,6 @@ visuals: cmap:Offer ; Acceptance rule ; Revocation ; Option contract ; Implied t
 
 In this lesson: Offer, Acceptance rule, Revocation, Option contract, Implied terms, Parol evidence, Mistake and Illegality.
 
-How lawyers analyze disputes, contracts and liability.
-
 ## The basic idea
 
 What distinguishes an offer from an invitation to treat? An offer shows willingness to be bound once accepted.
@@ -35,8 +33,6 @@ Offer: Ads are usually invitations.
 
 Acceptance rule: Changes become counter-offers.
 
-Revocation: Communication matters.
-
 Option contract: It prevents revocation.
 
 Implied terms: They fill gaps.
@@ -57,13 +53,9 @@ Revocation: After acceptance.
 
 Option contract: Treating it as acceptance.
 
-Implied terms: Ignoring them.
-
 Parol evidence: Banning all outside evidence.
 
 Mistake: Using it for bad bargains.
-
-Illegality: Enforcing it.
 
 ## Questions
 
@@ -83,7 +75,7 @@ Type: recall
 Q: When can an offer be revoked?
 A: Before acceptance, unless an option is bought.
 Choices: Would the harm have occurred but for the defendant's act? ; Resolving a dispute by a private neutral decision maker.
-Why: Communication matters. After acceptance.
+Why: After acceptance.
 
 Type: recall
 Q: What is an option contract?
@@ -95,7 +87,7 @@ Type: recall
 Q: What are implied terms?
 A: Terms not written but included by law, custom or necessity.
 Choices: Limits using outside evidence to contradict a written contract. ; A promise to keep an offer open in exchange for consideration.
-Why: They fill gaps. Ignoring them.
+Why: They fill gaps.
 
 Type: recall
 Q: What does the parol evidence rule do?
@@ -113,7 +105,7 @@ Type: short
 Q: What is the effect of an illegal contract?
 A: It is void and unenforceable.
 Choices: Foreseeability and proximity. ; The plaintiff's own fault reduces damages.
-Why: Courts refuse to assist. Enforcing it.
+Why: Courts refuse to assist.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Offer, Acceptance rule, Revocation, Option contract).

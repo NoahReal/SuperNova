@@ -10,8 +10,6 @@ photo_from: world-civics-snapshots/india-1
 
 In this lesson: India system, Lok Sabha, Indian elections and Indian federalism.
 
-Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
-
 ## The basic idea
 
 How is India governed? A federal parliamentary republic with a president as head of state.

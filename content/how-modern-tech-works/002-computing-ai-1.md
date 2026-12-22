@@ -9,8 +9,6 @@ visuals: photo:Transistor | links
 
 In this lesson: Transistors and Moore's law, GPUs and AI, Large language models, Cloud computing, Encryption and passwords and Batteries.
 
-What actually happens when you tap a screen, send a message or ask an AI.
-
 ## The basic idea
 
 Why did chips get faster for decades? Shrinking transistors fit more on a chip using less power each.

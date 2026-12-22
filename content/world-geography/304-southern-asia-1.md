@@ -7,7 +7,7 @@ visuals: flags:in=India;ir=Iran;pk=Pakistan;af=Afghanistan;bd=Bangladesh | map:I
 
 ## Why it matters
 
-Southern Asia: 9 countries, the largest 5 here. Learn each flag, capital and place on the map.
+Southern Asia: 9 countries, the largest 5 here. Home to about a quarter of the world's people, with India at its centre.
 
 ## The countries
 

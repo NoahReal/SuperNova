@@ -9,8 +9,6 @@ visuals: photo:À la carte | links
 
 In this lesson: Être de retour, Au revoir, Bon appétit, À la carte, Déjà vu and Rendez-vous.
 
-Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
-
 ## The basic idea
 
 How do you say I'll be right back in French? Je reviens tout de suite.

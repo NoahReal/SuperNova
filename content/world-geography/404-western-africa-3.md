@@ -7,7 +7,7 @@ visuals: flags:lr=Liberia;sl=Sierra Leone;tg=Togo;gw=Guinea-Bissau;gm=The Gambia
 
 ## Why it matters
 
-Western Africa: 16 countries, the next 6 here. Learn each flag, capital and place on the map.
+Western Africa: 16 countries, the next 6 here. Africa's western bulge, from the Sahel to the Gulf of Guinea, including its most populous country, Nigeria.
 
 ## The countries
 

@@ -56,15 +56,7 @@ Continents: Counting Europe and Asia as one without noting the model.
 
 Oceans: Naming only four.
 
-Largest country: Saying Canada.
-
 Canada provinces: Forgetting a territory.
-
-Canada capital: Choosing Toronto.
-
-Atlantic Canada: Including Quebec.
-
-Great Lakes: Saying Ontario.
 
 ## Questions
 
@@ -90,7 +82,7 @@ Type: short
 Q: Which country is the largest by area?
 A: Russia.
 Choices: Brasilia. ; Pacific, Atlantic, Indian, Southern and Arctic.
-Why: Canada is second. Saying Canada.
+Why: Canada is second.
 
 Type: short
 Q: How many provinces and territories does Canada have?
@@ -102,19 +94,19 @@ Type: short
 Q: What is the capital of Canada?
 A: Ottawa.
 Choices: Alberta, Saskatchewan and Manitoba. ; Ten provinces and three territories.
-Why: It sits on the Ontario-Quebec border. Choosing Toronto.
+Why: It sits on the Ontario-Quebec border.
 
 Type: recall
 Q: Which provinces are Atlantic Canada?
 A: Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador.
 Choices: A political and economic union of European member states. ; The line at 0 degrees latitude dividing Earth into northern and southern hemispheres.
-Why: They share maritime economies. Including Quebec.
+Why: They share maritime economies.
 
 Type: short
 Q: Which Great Lake lies entirely in the US?
 A: Lake Michigan.
 Choices: Temperature and precipitation patterns. ; The Atlantic and Pacific oceans.
-Why: The others border Canada. Saying Ontario.
+Why: The others border Canada.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (International Date Line, Continents, Oceans, Largest country).

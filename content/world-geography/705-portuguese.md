@@ -47,7 +47,7 @@ Cabo Verde: capital Praia, 4,033 km², in Western Africa.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, Brazil is the largest, at 8,515,767 km², and Cabo Verde the smallest, at 4,033 km². Africa, Americas, Asia and Europe each have at least one.
 
 ## Questions
 

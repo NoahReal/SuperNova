@@ -9,8 +9,6 @@ visuals: cmap:Socratic method (deep dive) ; Plato's cave ; Descartes ; Empiricis
 
 In this lesson: Socratic method (deep dive), Plato's cave, Descartes, Empiricism vs rationalism, Existentialism (deep dive), Stoicism (deep dive), Buddhism four noble truths and Hinduism (deep dive).
 
-Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
-
 ## The basic idea
 
 What is the Socratic method? Teaching through questions that expose contradictions.

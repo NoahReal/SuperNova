@@ -9,8 +9,6 @@ visuals: photo:Ostracism | links
 
 In this lesson: Paramount, Scrutiny, Autonomy, Legitimate, Ostracize, Egalitarian and Hegemony.
 
-Precise, sophisticated words used by articulate native speakers, each with a pronunciation guide, a model sentence and a note on register or nuance. Say each word aloud before you check the answer.
-
 ## The basic idea
 
 What does “paramount” (PAIR-uh-mount) mean? More important than anything else.
@@ -45,17 +43,11 @@ Hegemony: Example: American cultural hegemony.
 
 ## Watch out for
 
-Paramount: Formal.
-
 Scrutiny: Often with under or close.
-
-Autonomy: Positive.
 
 Legitimate: Also used for rightful authority.
 
 Ostracize: Social exclusion.
-
-Egalitarian: Positive.
 
 Hegemony: Political; can be critical.
 
@@ -65,7 +57,7 @@ Type: short
 Q: What does “paramount” (PAIR-uh-mount) mean?
 A: More important than anything else.
 Choices: Having a great deal of money. ; Producing a great deal of profit.
-Why: Example: Safety is paramount. Formal.
+Why: Example: Safety is paramount.
 
 Type: short
 Q: What does “scrutiny” (SKROO-tih-nee) mean?
@@ -77,7 +69,7 @@ Type: recall
 Q: What does “autonomy” (aw-TON-uh-mee) mean?
 A: The right or ability to govern oneself.
 Choices: Having more assets than liabilities and able to pay debts. ; The official power to make legal decisions in an area.
-Why: Example: Employees want autonomy. Positive.
+Why: Example: Employees want autonomy.
 
 Type: short
 Q: What does “legitimate” (lih-JIT-ih-mit) mean?
@@ -95,7 +87,7 @@ Type: recall
 Q: What does “egalitarian” (ih-gal-ih-TAIR-ee-un) mean?
 A: Believing everyone should have equal rights and opportunities.
 Choices: Dominance of one group or state over others. ; An earlier event used as a guide for later decisions.
-Why: Example: An egalitarian society. Positive.
+Why: Example: An egalitarian society.
 
 Type: recall
 Q: What does “hegemony” (hih-JEM-uh-nee) mean?

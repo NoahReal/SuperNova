@@ -61,8 +61,6 @@ Chronology: Confusing correlation in time with cause.
 
 Ancient Egypt: Saying it was irrelevant.
 
-Mesopotamia: Placing it in Egypt.
-
 Greece: Treating Greece as a single state.
 
 ## Questions
@@ -107,7 +105,7 @@ Type: recall
 Q: What is Mesopotamia known for?
 A: Early cities, writing (cuneiform) and law codes between the Tigris and Euphrates.
 Choices: Civil wars and the rise of Augustus as emperor. ; Disputes over taxation without representation and colonial rights.
-Why: It is called a cradle of civilization. Placing it in Egypt.
+Why: It is called a cradle of civilization.
 
 Type: recall
 Q: What was the polis?

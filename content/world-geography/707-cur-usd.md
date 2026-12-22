@@ -47,7 +47,7 @@ Bahamas: capital Nassau, 13,943 km², in Caribbean.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, United States is the largest, at 9,372,610 km², and Bahamas the smallest, at 13,943 km². Africa, Americas, Asia and Oceania each have at least one.
 
 ## Questions
 

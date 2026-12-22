@@ -9,8 +9,6 @@ visuals: photo:Modular arithmetic | links
 
 In this lesson: Prime numbers, Fundamental theorem, GCD, Modular arithmetic, Fermat's little theorem, RSA, Infinite primes and Perfect numbers.
 
-The structure of integers, equations and shapes, with the ideas behind cryptography and proofs.
-
 ## The basic idea
 
 What is a prime number? An integer above 1 divisible only by 1 and itself.

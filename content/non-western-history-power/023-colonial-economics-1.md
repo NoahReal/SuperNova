@@ -9,8 +9,6 @@ visuals: photo:Triangular trade | map:Bolivia ; Spain ; China | links
 
 In this lesson: Mercantilism, Triangular trade, Plantation economics, Silver and Potosi and Indian textiles.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 What was mercantilism? Policy of accumulating gold by exporting more than importing and keeping colonies as captive markets.

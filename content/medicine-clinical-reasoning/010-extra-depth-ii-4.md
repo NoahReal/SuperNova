@@ -32,8 +32,6 @@ Correlation: Studies need design.
 
 Relative risk: Absolute risk may be small.
 
-NNT: Lower is better.
-
 Evidence hierarchy: They pool evidence.
 
 Screening: Not all detection helps.
@@ -76,7 +74,7 @@ Type: short
 Q: What is number needed to treat?
 A: People treated for one to benefit.
 Choices: Bacterial infections, not viruses. ; Capacity, information and voluntariness.
-Why: Lower is better. Using percentages.
+Why: Using percentages.
 
 Type: short
 Q: Which sits above an RCT?

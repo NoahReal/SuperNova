@@ -20,43 +20,13 @@ What is a thermoplastic? A plastic that softens on heating and can be remoulded.
 
 What is a thermoset? A plastic that sets permanently when cured.
 
+## More to know
+
 What is PET used for? Drink bottles and fibres.
 
 What is PVC used for? Pipes and building materials.
 
 What is nylon? A synthetic polyamide used in fibres.
-
-## How it works
-
-Addition polymer: Plastic.
-
-Condensation polymer: Nylon.
-
-Thermoplastic: Recyclable.
-
-Thermoset: Epoxy.
-
-PET: Recyclable.
-
-PVC: Chlorine.
-
-Nylon: Condensation.
-
-## Watch out for
-
-Addition polymer: Condensation.
-
-Condensation polymer: Polyethylene.
-
-Thermoplastic: Thermoset.
-
-Thermoset: Remold.
-
-PET: Pipes.
-
-PVC: Bags.
-
-Nylon: Natural.
 
 ## Questions
 
@@ -64,43 +34,36 @@ Type: short
 Q: What is polyethylene made from?
 A: Ethylene monomers by addition.
 Choices: Molecules that are non-superimposable mirror images. ; Hydrocarbons with a carbon double bond.
-Why: Plastic. Condensation.
 
 Type: recall
 Q: What forms in condensation polymerization?
 A: A polymer plus small molecules like water.
 Choices: An atom group giving a molecule characteristic reactions. ; The structure of molecules via hydrogen environments.
-Why: Nylon. Polyethylene.
 
 Type: recall
 Q: What is a thermoplastic?
 A: A plastic that softens on heating and can be remoulded.
 Choices: The structure of molecules via hydrogen environments. ; Compounds from acids and alcohols, often fruity.
-Why: Recyclable. Thermoset.
 
 Type: recall
 Q: What is a thermoset?
 A: A plastic that sets permanently when cured.
 Choices: An atom group giving a molecule characteristic reactions. ; It is an oxidizer that can explode.
-Why: Epoxy. Remold.
 
 Type: short
 Q: What is PET used for?
 A: Drink bottles and fibres.
 Choices: Breaking large hydrocarbons into smaller ones. ; Hydrocarbons with a carbon double bond.
-Why: Recyclable. Pipes.
 
 Type: short
 Q: What is PVC used for?
 A: Pipes and building materials.
 Choices: Speeds a reaction without being consumed. ; Drink bottles and fibres.
-Why: Chlorine. Bags.
 
 Type: short
 Q: What is nylon?
 A: A synthetic polyamide used in fibres.
 Choices: Hydrocarbons with a triple bond. ; Hydration reactions with water.
-Why: Condensation. Natural.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Addition polymer, Condensation polymer, Thermoplastic, Thermoset).

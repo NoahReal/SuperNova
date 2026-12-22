@@ -49,8 +49,6 @@ Map projections: Trusting Mercator sizes.
 
 Topography: Reading closer lines as flatter.
 
-Climate zones: Latitude only.
-
 Plate tectonics: Thinking they are random.
 
 Population distribution: Assuming population follows borders.
@@ -77,7 +75,7 @@ Type: recall
 Q: What factors shape climate?
 A: Latitude, altitude, ocean currents and distance from the sea.
 Choices: Lines of equal elevation, closer together on steeper slopes. ; A sphere cannot be flattened without distorting area, shape, distance or direction.
-Why: Explains regional patterns. Latitude only.
+Why: Explains regional patterns.
 
 Type: short
 Q: Where do earthquakes mostly occur?

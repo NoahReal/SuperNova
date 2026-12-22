@@ -50,8 +50,6 @@ Olympic hosting costs: Cities left with unused venues.
 
 The Big Three: Era defined men's tennis.
 
-The Masters: Invitation only.
-
 Par: Course length varies.
 
 Handicap: Can be manipulated.
@@ -76,7 +74,7 @@ Type: recall
 Q: What is The Masters?
 A: The first golf major of the year, at Augusta National.
 Choices: A game played at six games all to decide the set. ; Citius, Altius, Fortius, meaning Faster, Higher, Stronger.
-Why: Winner gets a green jacket. Invitation only.
+Why: Winner gets a green jacket.
 
 Type: recall
 Q: What does par mean in golf?

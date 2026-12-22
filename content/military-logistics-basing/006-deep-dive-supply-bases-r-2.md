@@ -52,8 +52,6 @@ Status of Forces Agreement: Disputes arise after incidents.
 
 Aircraft carrier strike group: It needs protection from missiles.
 
-Cyber and logistics: Hardening is costly.
-
 Space assets: Anti-satellite weapons threaten them.
 
 Mobilisation and reserves: Readiness varies.
@@ -88,7 +86,7 @@ Type: recall
 Q: Why is logistics vulnerable to cyberattack?
 A: Supply systems depend on networks that can be disrupted.
 Choices: Allies supplied West Berlin by air from 1948 to 1949 during the Soviet blockade. ; To project power, deter rivals and reassure allies.
-Why: Software controls fuel and parts. Hardening is costly.
+Why: Software controls fuel and parts.
 
 Type: short
 Q: Why are satellites vital to modern militaries?

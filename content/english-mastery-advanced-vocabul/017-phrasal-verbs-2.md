@@ -59,8 +59,6 @@ Pull off: Informal; implies doubt it would work.
 
 Put up with: Often negative.
 
-Run into: Informal.
-
 Set up: Neutral; can mean to frame someone.
 
 Take after: Used for family only.
@@ -101,7 +99,7 @@ Type: recall
 Q: What does the phrasal verb “run into” mean?
 A: To meet someone unexpectedly, or to encounter a problem.
 Choices: To find or meet by chance, or to give a certain impression. ; To reduce the size or extent of something.
-Why: Example: We ran into difficulties with funding. Informal.
+Why: Example: We ran into difficulties with funding.
 
 Type: short
 Q: What does the phrasal verb “set up” mean?

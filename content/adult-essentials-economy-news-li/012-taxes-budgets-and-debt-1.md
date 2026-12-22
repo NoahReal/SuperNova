@@ -9,8 +9,6 @@ visuals: photo:Progressive tax | links
 
 In this lesson: Progressive tax, Marginal tax rate, GST and HST, Deficit and debt, Debt to GDP, Debt servicing and Income vs sales tax.
 
-What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
-
 ## The basic idea
 
 What is a progressive tax system? Higher income is taxed at higher rates.

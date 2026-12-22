@@ -9,8 +9,6 @@ visuals: photo:Minoan civilization | map:Germany ; Russia ; Greece ; France | li
 
 In this lesson: Minoan and Mycenaean Greece, Ancient Greece, Rome (Republic and Empire), Byzantine Empire, Migration Period, Frankish Empire, Viking Age and Holy Roman Empire.
 
-From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
-
 ## The basic idea
 
 Minoan and Mycenaean Greece: Europe's first advanced Bronze Age cultures.
@@ -20,6 +18,8 @@ Ancient Greece: City-states, democracy, philosophy, Olympics.
 Rome (Republic and Empire): United the Mediterranean; legal and linguistic foundation of Europe.
 
 Byzantine Empire: Eastern Roman Empire; Orthodox Christianity.
+
+## More to know
 
 Migration Period: Goths, Vandals, Huns, Franks, Angles and Saxons moved across Europe.
 

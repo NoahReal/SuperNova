@@ -55,8 +55,6 @@ Plate tectonics: Believing continents float on liquid.
 
 Plate boundaries: Mixing up which makes rift valleys.
 
-Earthquakes: Using them interchangeably.
-
 Richter scale: Reading it as linear.
 
 Volcano types: Thinking all volcanoes explode.
@@ -89,7 +87,7 @@ Type: recall
 Q: What is an earthquake's focus versus epicentre?
 A: The focus is where rupture starts underground, the epicentre is the surface point above it.
 Choices: A meteor is the streak of light, a meteorite is a piece that reaches the ground. ; A large ecological area defined by climate and typical life.
-Why: Location tells you where damage is worst. Using them interchangeably.
+Why: Location tells you where damage is worst.
 
 Type: recall
 Q: How does each whole step on the magnitude scale compare?

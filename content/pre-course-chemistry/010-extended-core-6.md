@@ -36,8 +36,6 @@ Functional groups: It predicts behaviour.
 
 Polymers: Plastics are polymers.
 
-Nuclear: Reactors use it.
-
 Lab safety: Safety is paramount.
 
 ## Watch out for
@@ -85,7 +83,7 @@ Type: recall
 Q: What is nuclear fission?
 A: Splitting a heavy nucleus into smaller ones releasing energy.
 Choices: A group of atoms that gives a molecule characteristic reactions. ; Moles of solute per litre of solution.
-Why: Reactors use it. Mixing with fusion.
+Why: Mixing with fusion.
 
 Type: recall
 Q: Why wear goggles in a lab?

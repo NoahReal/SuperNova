@@ -9,8 +9,6 @@ visuals: cmap:Wings ; Gone with the Wind ; Casablanca ; Ben-Hur ; The Sound of M
 
 In this lesson: Wings, Gone with the Wind, Casablanca, Ben-Hur, The Sound of Music, The Godfather, The Godfather Part II and Annie Hall.
 
-The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
-
 ## The basic idea
 
 Wings: Two small-town rivals in love with the same woman become fighter pilots and friends in the First World War.
@@ -20,6 +18,8 @@ Gone with the Wind: Headstrong Scarlett O'Hara fights to save her Georgia planta
 Casablanca: In wartime Morocco, cynical nightclub owner Rick must decide whether to help his lost love Ilsa and her Resistance-leader husband escape the Nazis.
 
 Ben-Hur: Jewish prince Judah Ben-Hur is betrayed into slavery by his Roman friend Messala and seeks revenge, culminating in a famous chariot race.
+
+## More to know
 
 The Sound of Music: A free-spirited novice nun becomes governess to a naval captain's seven children in Austria as the Nazis take over.
 

@@ -9,8 +9,6 @@ visuals: photo:Mixed-use development | links
 
 In this lesson: Zoning and mixed use, Concrete and rebar, Cement and emissions, Skyscraper economics and Elevators.
 
-Why cities are shaped as they are, and why building anything is so expensive.
-
 ## The basic idea
 
 Why does mixed-use zoning help cities? It puts homes, jobs and shops close, cutting travel.

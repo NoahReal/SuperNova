@@ -30,19 +30,11 @@ What is the difference between chronic and acute conditions? Chronic lasts long;
 
 ## How it works
 
-Germs: Infection basics.
-
 Immune system: Public health.
 
 Heart and blood pressure: Cardiovascular health.
 
-Digestion: Anatomy.
-
-Energy balance: Nutrition.
-
 Stress response: Mental and physical health.
-
-Chronic vs acute: Terminology.
 
 ## Watch out for
 
@@ -66,7 +58,7 @@ Type: recall
 Q: What is the difference between bacteria and viruses?
 A: Bacteria are living cells, viruses need host cells to reproduce.
 Choices: The body's release of hormones that prepare it to react. ; They train the immune system to recognise a pathogen before real exposure.
-Why: Infection basics. Using antibiotics for viruses.
+Why: Using antibiotics for viruses.
 
 Type: recall
 Q: How do vaccines work?
@@ -84,13 +76,13 @@ Type: short
 Q: What is the role of the small intestine?
 A: Absorbing most nutrients.
 Choices: Calories in versus calories out. ; Chronic lasts long, acute begins suddenly.
-Why: Anatomy. Thinking the stomach absorbs most.
+Why: Thinking the stomach absorbs most.
 
 Type: short
 Q: What does energy balance mean?
 A: Calories in versus calories out.
 Choices: Chronic lasts long, acute begins suddenly. ; Absorbing most nutrients.
-Why: Nutrition. Ignoring food quality.
+Why: Ignoring food quality.
 
 Type: recall
 Q: What is the stress response?
@@ -102,7 +94,7 @@ Type: short
 Q: What is the difference between chronic and acute conditions?
 A: Chronic lasts long, acute begins suddenly.
 Choices: Absorbing most nutrients. ; Calories in versus calories out.
-Why: Terminology. Assuming acute is worse.
+Why: Assuming acute is worse.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Germs, Immune system, Heart and blood pressure, Digestion).

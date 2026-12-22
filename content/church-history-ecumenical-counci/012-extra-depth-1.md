@@ -9,8 +9,6 @@ visuals: cmap:Council of Nicaea ; Council of Constantinople ; Council of Chalced
 
 In this lesson: Council of Nicaea, Council of Constantinople and Council of Chalcedon.
 
-Every ecumenical council and the major events that shaped Christianity, in order, with what each decided and why.
-
 ## The basic idea
 
 What did the Council of Nicaea in 325 affirm? That the Son is of the same substance as the Father, rejecting Arianism.
@@ -29,8 +27,6 @@ Council of Chalcedon: It divided some Eastern churches.
 
 ## Watch out for
 
-Council of Nicaea: Dating it to 381.
-
 Council of Constantinople: Crediting Nicaea alone.
 
 Council of Chalcedon: Saying it concerned the Trinity.
@@ -41,7 +37,7 @@ Type: recall
 Q: What did the Council of Nicaea in 325 affirm?
 A: That the Son is of the same substance as the Father, rejecting Arianism.
 Choices: That Christ has two natures, divine and human, in one person. ; It affirmed the divinity of the Holy Spirit and completed the Nicene-Constantinopolitan Creed.
-Why: It produced the first form of the Nicene Creed. Dating it to 381.
+Why: It produced the first form of the Nicene Creed.
 
 Type: recall
 Q: What did the Council of Constantinople in 381 add?

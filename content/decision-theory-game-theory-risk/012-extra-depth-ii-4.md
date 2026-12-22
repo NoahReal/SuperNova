@@ -40,8 +40,6 @@ Bayesian updating: It prevents anchoring.
 
 Prisoner's dilemma: It is nice, retaliatory, forgiving and clear.
 
-Mechanism design: Auctions use it.
-
 ## Watch out for
 
 Real options: Ignoring flexibility.
@@ -100,7 +98,7 @@ Type: recall
 Q: What is mechanism design?
 A: Designing rules so self-interested players produce a desired outcome.
 Choices: How much people give when the receiver cannot respond. ; A rare, high-impact event that seems predictable only afterwards.
-Why: Auctions use it. Calling it game solving.
+Why: Calling it game solving.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Real options, Monte Carlo, Expected utility, Marginal utility).

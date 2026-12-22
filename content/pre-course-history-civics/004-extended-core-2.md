@@ -62,8 +62,6 @@ Feudalism: Thinking peasants chose their lords.
 
 Magna Carta: Saying it created democracy.
 
-Black Death: Placing it in the 1500s.
-
 Renaissance: Calling it a single event.
 
 ## Questions
@@ -108,7 +106,7 @@ Type: recall
 Q: What was the Black Death?
 A: A plague that killed a large share of Europe's population in the 1300s.
 Choices: It made books cheaper and spread ideas faster. ; A Greek city-state with its own government.
-Why: It changed labour and society. Placing it in the 1500s.
+Why: It changed labour and society.
 
 Type: recall
 Q: What was the Renaissance?

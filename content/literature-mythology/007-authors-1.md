@@ -9,8 +9,6 @@ visuals: cmap:William Shakespeare ; Jane Austen ; Charles Dickens ; Leo Tolstoy 
 
 In this lesson: William Shakespeare, Jane Austen, Charles Dickens, Leo Tolstoy, Fyodor Dostoevsky, Mark Twain and Emily Dickinson.
 
-The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
-
 ## The basic idea
 
 William Shakespeare: Greatest writer in English; 39 plays and 154 sonnets; coined hundreds of words.
@@ -20,6 +18,8 @@ Jane Austen: Witty novels of manners: Pride and Prejudice, Emma.
 Charles Dickens: Social novels: Oliver Twist, A Christmas Carol.
 
 Leo Tolstoy: War and Peace, Anna Karenina.
+
+## More to know
 
 Fyodor Dostoevsky: Crime and Punishment, The Brothers Karamazov.
 

@@ -9,8 +9,6 @@ visuals: cmap:Hamlet ; Lady Macbeth ; Iago ; Romeo and Juliet ; King Lear ; Pros
 
 In this lesson: Hamlet, Lady Macbeth, Iago, Romeo and Juliet, King Lear, Prospero, Puck and Oedipus.
 
-Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
-
 ## The basic idea
 
 Hamlet: Brooding Danish prince torn over avenging his father; "To be, or not to be.".
@@ -20,6 +18,8 @@ Lady Macbeth: Ambitious wife who pushes Macbeth to murder, then goes mad with gu
 Iago: One of theatre's greatest villains, a master manipulator.
 
 Romeo and Juliet: Archetypal star-crossed lovers.
+
+## More to know
 
 King Lear: Old king driven mad by ingratitude.
 

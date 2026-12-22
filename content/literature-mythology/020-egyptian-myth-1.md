@@ -9,8 +9,6 @@ visuals: photo:Osiris | links
 
 In this lesson: Ra, Osiris, Isis, Horus, Set, Anubis, Thoth and Bastet.
 
-The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
-
 ## The basic idea
 
 Ra: Sails across the sky by day and through the underworld by night.
@@ -20,6 +18,8 @@ Osiris: Killed by his brother Set, revived by Isis.
 Isis: Restored Osiris; mother of Horus.
 
 Horus: Avenged his father; pharaohs were his earthly form.
+
+## More to know
 
 Set: God of chaos and storms.
 

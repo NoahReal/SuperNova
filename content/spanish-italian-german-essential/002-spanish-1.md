@@ -9,8 +9,6 @@ visuals: cmap:Ser vs estar ; Gendered nouns and articles ; Por vs para ; Subjunc
 
 In this lesson: Ser vs estar, Gendered nouns and articles, Por vs para, Subjunctive triggers and Travel basics.
 
-Core conversational phrases, grammar patterns and travel tools for three major European languages.
-
 ## The basic idea
 
 What is the difference between ser and estar? Ser is for identity and permanent traits; estar is for location and temporary states.

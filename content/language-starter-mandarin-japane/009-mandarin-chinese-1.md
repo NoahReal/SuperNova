@@ -9,8 +9,6 @@ visuals: cmap:Mandarin tones ; Hanzi characters ; Simplified vs traditional ; Wo
 
 In this lesson: Mandarin tones, Hanzi characters, Simplified vs traditional, Word order Mandarin and Measure words.
 
-How three major non-European languages work and what a beginner needs first: writing, sounds, grammar and the traps that surprise English speakers.
-
 ## The basic idea
 
 How many tones does Mandarin have and why do they matter? Four, plus a neutral tone; pitch changes the meaning of a syllable.

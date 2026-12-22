@@ -7,7 +7,7 @@ visuals: flags:er=Eritrea;bi=Burundi;rw=Rwanda;dj=Djibouti;mu=Mauritius;km=Comor
 
 ## Why it matters
 
-Eastern Africa: 17 countries, the next 7 here. Learn each flag, capital and place on the map.
+Eastern Africa: 17 countries, the next 7 here. The Great Rift Valley and the Horn of Africa, where many of the oldest fossils of human ancestors were found.
 
 ## The countries
 

@@ -54,15 +54,9 @@ Recovery position: Not breathing.
 
 Fracture: Walk on.
 
-Sprain RICE: Run.
-
 Shock: Sit up.
 
 Stroke FAST: Fast food.
-
-Heart attack: Wait.
-
-Anaphylaxis: Antihistamine only.
 
 ## Questions
 
@@ -88,7 +82,7 @@ Type: short
 Q: What does RICE stand for?
 A: Rest, ice, compression and elevation.
 Choices: Heat, fuel and oxygen. ; Beacon, probe and shovel.
-Why: It treats sprains. Run.
+Why: It treats sprains.
 
 Type: recall
 Q: What are signs of shock?
@@ -106,13 +100,13 @@ Type: recall
 Q: What are heart attack signs?
 A: Chest pressure, arm or jaw pain and sweating.
 Choices: Heavy sweating, weakness, nausea and a fast pulse. ; The angle between true and magnetic north.
-Why: Call emergency services. Wait.
+Why: Call emergency services.
 
 Type: short
 Q: What treats severe allergic reaction?
 A: Epinephrine and emergency care.
 Choices: 100 to 120 per minute. ; Heat, fuel and oxygen.
-Why: Act quickly. Antihistamine only.
+Why: Act quickly.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (AED, Recovery position, Fracture, Sprain RICE).

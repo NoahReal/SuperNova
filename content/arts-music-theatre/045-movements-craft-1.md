@@ -9,8 +9,6 @@ visuals: cmap:Impressionism (deep dive) ; Cubism (deep dive) ; Surrealism (deep 
 
 In this lesson: Impressionism (deep dive), Cubism (deep dive), Surrealism (deep dive), Renaissance perspective, Michelangelo (deep dive), Baroque music, Classical symphony and Jazz origins.
 
-Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
-
 ## The basic idea
 
 What did the Impressionists paint? Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise.

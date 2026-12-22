@@ -9,8 +9,6 @@ visuals: photo:Iliad | map:Italy | links
 
 In this lesson: Epic of Gilgamesh, The Iliad, The Odyssey, Oedipus Rex, Antigone, Medea, The Aeneid and Metamorphoses.
 
-The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
-
 ## The basic idea
 
 Which work is this: Gilgamesh, king of Uruk, and his friend Enkidu defeat monsters; Enkidu dies; Gilgamesh seeks immortality from Utnapishtim (who survived a flood) and learns he must accept death. Epic of Gilgamesh.
@@ -20,6 +18,8 @@ Which work is this: Achilles' wrath during the Trojan War: his quarrel with Agam
 Which work is this: Odysseus takes ten years to sail home from Troy past the Cyclops, Circe, the Sirens and Scylla; disguised, he kills the suitors besieging his wife Penelope. The Odyssey.
 
 Which work is this: Oedipus, king of Thebes, hunts the cause of a plague and discovers he has killed his father and married his mother. Oedipus Rex.
+
+## More to know
 
 Which work is this: Antigone buries her brother against King Creon's decree and is condemned. Antigone.
 

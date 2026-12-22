@@ -30,10 +30,6 @@ Where is the boreal forest? Across northern Canada, Russia and Scandinavia.
 
 Supply management: Quotas apply.
 
-Commodity prices: Harvests vary.
-
-Forestry: Replanting matters.
-
 Clearcutting: It is cheap but disruptive.
 
 Selective logging: Less damage.
@@ -46,8 +42,6 @@ Boreal forest: It is the largest land biome.
 
 Supply management: Free market.
 
-Commodity prices: Stable.
-
 Forestry: Clear cut forever.
 
 Clearcutting: Selective cutting.
@@ -55,8 +49,6 @@ Clearcutting: Selective cutting.
 Selective logging: Cutting everything.
 
 Old growth: Replaceable quickly.
-
-Boreal forest: Tropics.
 
 ## Questions
 
@@ -70,13 +62,12 @@ Type: recall
 Q: Why are crop prices volatile?
 A: Weather and demand shocks with inelastic supply.
 Choices: A limit on catch to protect stocks. ; Root bacteria convert atmospheric nitrogen into usable forms.
-Why: Harvests vary. Stable.
 
 Type: recall
 Q: What is sustainable forestry?
 A: Harvesting so forests regrow and stay healthy.
 Choices: Mid-century high-yield crops, fertilizer and irrigation boosting output. ; Feed needed per unit of weight gain.
-Why: Replanting matters. Clear cut forever.
+Why: Clear cut forever.
 
 Type: short
 Q: What is clearcutting?
@@ -100,7 +91,7 @@ Type: short
 Q: Where is the boreal forest?
 A: Across northern Canada, Russia and Scandinavia.
 Choices: Output per unit of land. ; Cattle through enteric fermentation.
-Why: It is the largest land biome. Tropics.
+Why: It is the largest land biome.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Supply management, Commodity prices, Forestry, Clearcutting).

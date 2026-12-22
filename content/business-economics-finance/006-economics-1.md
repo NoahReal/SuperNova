@@ -9,8 +9,6 @@ visuals: photo:Diminishing returns | links
 
 In this lesson: Scarcity, Opportunity cost, Supply and demand, Elasticity, Marginal analysis, Diminishing returns, Perfect competition / monopoly / oligopo and Externalities.
 
-Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
-
 ## The basic idea
 
 Scarcity: Unlimited wants, limited resources; the core economic problem.
@@ -20,6 +18,8 @@ Opportunity cost: The value of the next-best alternative you give up.
 Supply and demand: Price rises when demand exceeds supply and falls when supply exceeds demand; equilibrium is where they meet.
 
 Elasticity: How much quantity responds to price changes; necessities are inelastic.
+
+## More to know
 
 Marginal analysis: Decisions made "at the margin": the extra benefit vs extra cost of one more unit.
 

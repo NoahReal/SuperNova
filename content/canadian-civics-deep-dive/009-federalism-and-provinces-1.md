@@ -9,8 +9,6 @@ visuals: photo:Territory | map:Canada | links
 
 In this lesson: Provinces and territories, Premier, Lieutenant governor, Unicameral legislatures, Territorial governments, Consensus government and Equalization.
 
-How Canada is governed: Parliament, the Crown, elections, courts, the Charter, federalism, Indigenous governance and provincial and municipal government.
-
 ## The basic idea
 
 How many provinces and territories does Canada have? Ten provinces and three territories.

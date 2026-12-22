@@ -9,8 +9,6 @@ visuals: photo:Trophic cascade | links
 
 In this lesson: Trophic cascade, Invasive species, Nitrogen cycle, Eutrophication, Habitat fragmentation, Island biogeography, Mass extinction and Conservation.
 
-How living things interact with each other and their environment, and how humans change the balance.
-
 ## The basic idea
 
 What is a trophic cascade? Effects of predators ripple down through lower levels.

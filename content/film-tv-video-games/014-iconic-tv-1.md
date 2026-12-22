@@ -9,8 +9,6 @@ visuals: cmap:The Twilight Zone ; Star Trek ; Sesame Street ; Hockey Night in Ca
 
 In this lesson: The Twilight Zone, Star Trek, Sesame Street, Hockey Night in Canada, The Simpsons, Twin Peaks and The X-Files.
 
-The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
-
 ## The basic idea
 
 The Twilight Zone: Twist-ending morality tales.
@@ -20,6 +18,8 @@ Star Trek: Optimistic future; Canadian William Shatner as Captain Kirk.
 Sesame Street: Educational TV with Jim Henson's Muppets.
 
 Hockey Night in Canada: Canadian Saturday-night institution.
+
+## More to know
 
 The Simpsons: Longest-running US scripted primetime show.
 

@@ -9,8 +9,6 @@ visuals: cmap:Tariff incidence ; Quotas vs tariffs ; Rules of origin ; Customs u
 
 In this lesson: Tariff incidence, Quotas vs tariffs, Rules of origin, Customs unions, Non-tariff barriers, Trade remedies and WTO dispute settlement.
 
-Tariffs, sanctions and supply chains: how economic pressure works and when it backfires.
-
 ## The basic idea
 
 Who pays a tariff? Mostly domestic consumers and importers, through higher prices.
@@ -49,8 +47,6 @@ Tariff incidence: Targeted industries gain.
 
 Quotas vs tariffs: Both raise domestic prices.
 
-Rules of origin: Compliance is costly.
-
 Customs unions: Members lose tariff independence.
 
 Non-tariff barriers: Used to protect domestic industries.
@@ -77,7 +73,7 @@ Type: recall
 Q: What are rules of origin?
 A: Requirements deciding where a product counts as made.
 Choices: Blocking a person's or state's access to funds in a jurisdiction. ; Rules like standards and licences that limit imports.
-Why: They stop tariff dodging. Compliance is costly.
+Why: They stop tariff dodging.
 
 Type: short
 Q: What is a customs union?

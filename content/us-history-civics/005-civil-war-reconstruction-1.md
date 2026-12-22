@@ -9,8 +9,6 @@ visuals: cmap:Missouri Compromise ; Dred Scott ; Emancipation Proclamation ; Get
 
 In this lesson: Missouri Compromise, Dred Scott, Emancipation Proclamation, Gettysburg, 13th 14th 15th Amendments, Reconstruction and Jim Crow.
 
-How the United States was founded, expanded, divided and reshaped, plus how its government actually works.
-
 ## The basic idea
 
 What did the Missouri Compromise do? It admitted Missouri as a slave state and Maine as free, limiting slavery north of a line.
@@ -35,8 +33,6 @@ Dred Scott: 1857 ruling.
 
 Emancipation Proclamation: Made abolition a war aim.
 
-Gettysburg: Followed by Vicksburg.
-
 13th 14th 15th Amendments: Passed after the Civil War.
 
 Reconstruction: Southern whites regained control.
@@ -46,8 +42,6 @@ Jim Crow: Plessy v. Ferguson allowed separate but equal.
 ## Watch out for
 
 Missouri Compromise: Collapsed in later decades.
-
-Dred Scott: Inflamed the North.
 
 Emancipation Proclamation: Did not free all enslaved people immediately.
 
@@ -71,7 +65,7 @@ Type: recall
 Q: What did Dred Scott v. Sandford decide?
 A: Black Americans could not be citizens and Congress could not ban slavery in territories.
 Choices: Abolished slavery, granted citizenship and equal protection, and protected voting rights. ; It declared enslaved people in rebel states free in 1863.
-Why: 1857 ruling. Inflamed the North.
+Why: 1857 ruling.
 
 Type: recall
 Q: What did the Emancipation Proclamation do?
@@ -83,7 +77,7 @@ Type: recall
 Q: Why was Gettysburg a turning point?
 A: Union victory in 1863 ended Lee's invasion of the North.
 Choices: It declared enslaved people in rebel states free in 1863. ; State laws enforcing racial segregation and disenfranchisement.
-Why: Followed by Vicksburg. Huge casualties.
+Why: Huge casualties.
 
 Type: recall
 Q: What did the Reconstruction amendments do?

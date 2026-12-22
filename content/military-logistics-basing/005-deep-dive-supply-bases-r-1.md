@@ -9,8 +9,6 @@ visuals: photo:Pipeline | links
 
 In this lesson: Forward operating bases, Logistics tail, Pipelines and fuel, Rail in war, Naval blockade, Convoy system and Strategic bombing.
 
-Armies march on their stomachs: the supply lines, bases and chokepoints that decide wars.
-
 ## The basic idea
 
 What is a forward operating base? A small base close to the front for supply and operations.

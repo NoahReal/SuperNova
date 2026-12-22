@@ -39,8 +39,6 @@ Why write tests? They check code works and catch regressions.
 
 Encryption: It protects privacy.
 
-Hashing: Passwords use it.
-
 Security: It is a common attack.
 
 Two-factor: It adds protection.
@@ -71,8 +69,6 @@ Cloud: Thinking data floats nowhere.
 
 AI: Saying it is programmed rule by rule.
 
-Algorithms: Ignoring cost.
-
 Stack: Mixing with a queue.
 
 Queue: Using it like a stack.
@@ -91,7 +87,7 @@ Type: recall
 Q: What is hashing?
 A: Turning data into a fixed-size fingerprint, one way.
 Choices: A second proof stops attacks from stolen passwords. ; Sends a value back from a function and ends it.
-Why: Passwords use it. Believing it can be decrypted.
+Why: Believing it can be decrypted.
 
 Type: short
 Q: What is phishing?
@@ -121,7 +117,7 @@ Type: recall
 Q: What is sorting used for?
 A: Putting items in order so searching is faster.
 Choices: Organizing code into objects that combine data and behaviour. ; Sends a value back from a function and ends it.
-Why: It is fundamental. Ignoring cost.
+Why: It is fundamental.
 
 Type: short
 Q: What is a stack?

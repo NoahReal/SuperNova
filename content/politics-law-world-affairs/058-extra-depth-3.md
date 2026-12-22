@@ -49,11 +49,7 @@ World Bank: It offers loans.
 
 ## Watch out for
 
-G7: Including China.
-
 G20: Adding only rich states.
-
-UN Security Council: Including India.
 
 ICJ: Prosecuting individuals.
 
@@ -63,15 +59,13 @@ WHO: Calling it a charity.
 
 IMF: Giving aid grants.
 
-World Bank: Replacing the IMF.
-
 ## Questions
 
 Type: recall
 Q: What is the G7?
 A: A group of seven large advanced economies.
 Choices: A voluntary association of mostly former British territories. ; A regional group of Southeast Asian nations.
-Why: It coordinates policy. Including China.
+Why: It coordinates policy.
 
 Type: recall
 Q: What is the G20?
@@ -83,7 +77,7 @@ Type: recall
 Q: Who are the permanent members of the Security Council?
 A: The US, UK, France, Russia and China.
 Choices: It is a presidential republic with separated powers. ; A voluntary association of mostly former British territories.
-Why: They hold a veto. Including India.
+Why: They hold a veto.
 
 Type: short
 Q: What does the International Court of Justice do?
@@ -113,7 +107,7 @@ Type: short
 Q: What does the World Bank do?
 A: Funds development projects and reduces poverty.
 Choices: A federal parliamentary republic. ; By perception indices like Transparency International's.
-Why: It offers loans. Replacing the IMF.
+Why: It offers loans.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (G7, G20, UN Security Council, ICJ).

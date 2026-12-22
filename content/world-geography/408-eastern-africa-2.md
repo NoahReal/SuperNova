@@ -7,7 +7,7 @@ visuals: flags:mg=Madagascar;ke=Kenya;zw=Zimbabwe;ug=Uganda;mw=Malawi | map:Mada
 
 ## Why it matters
 
-Eastern Africa: 17 countries, the next 5 here. Learn each flag, capital and place on the map.
+Eastern Africa: 17 countries, the next 5 here. The Great Rift Valley and the Horn of Africa, where many of the oldest fossils of human ancestors were found.
 
 ## The countries
 
@@ -97,7 +97,7 @@ Q: Which country is highlighted on the map?
 Map: Madagascar
 A: Madagascar
 Choices: Cameroon ; Mauritius ; Côte d'Ivoire (Ivory Coast)
-Why: Madagascar shares no land border with any country; it is surrounded by sea.
+Why: Madagascar is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
@@ -120,4 +120,4 @@ Why: Madagascar: 587,041 km². Kenya: 580,367 km². Zimbabwe: 390,757 km². Ugan
 
 Type: explain
 Q: Describe where Madagascar is and one thing that makes it distinctive.
-Model: Madagascar shares no land border with any country; it is surrounded by sea. Its capital is Antananarivo. World's fourth-largest island; about 90% of its wildlife, like lemurs, is found nowhere else.
+Model: Madagascar is an island nation, with no land borders. Its capital is Antananarivo. World's fourth-largest island; about 90% of its wildlife, like lemurs, is found nowhere else.

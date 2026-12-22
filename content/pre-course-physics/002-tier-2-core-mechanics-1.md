@@ -27,15 +27,9 @@ What does Ohm's law state? Voltage equals current times resistance.
 
 ## How it works
 
-Free fall: Kinematics problems.
-
 Newton's third law: Force diagrams.
 
 Work and energy: Energy methods.
-
-Conservation of energy: Energy problems.
-
-Momentum: Collision problems.
 
 Circuits: Electricity unit.
 
@@ -59,7 +53,7 @@ Type: recall
 Q: How does mass affect free fall without air resistance?
 A: It does not: all objects accelerate at about 9.8 m/s squared.
 Choices: Total momentum when no external force acts. ; Force times displacement in the direction of the force.
-Why: Kinematics problems. Thinking heavier falls faster.
+Why: Thinking heavier falls faster.
 
 Type: short
 Q: Do action and reaction forces cancel?
@@ -77,13 +71,13 @@ Type: short
 Q: What stays constant in a frictionless pendulum?
 A: Total mechanical energy.
 Choices: No, they act on different objects. ; Voltage equals current times resistance.
-Why: Energy problems. Ignoring friction when it exists.
+Why: Ignoring friction when it exists.
 
 Type: recall
 Q: What is conserved in a collision?
 A: Total momentum when no external force acts.
 Choices: Force times displacement in the direction of the force. ; It does not: all objects accelerate at about 9.8 m/s squared.
-Why: Collision problems. Thinking kinetic energy is always conserved.
+Why: Thinking kinetic energy is always conserved.
 
 Type: short
 Q: What does Ohm's law state?

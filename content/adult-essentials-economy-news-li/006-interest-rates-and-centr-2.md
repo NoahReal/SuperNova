@@ -30,8 +30,6 @@ Variable vs fixed mortgage: Fixed gives certainty.
 
 Quantitative easing: Used after 2008 and in 2020.
 
-Quantitative tightening: Reverses QE.
-
 Yield curve: Investors expect cuts ahead.
 
 Government bonds: Bond prices fall when yields rise.
@@ -70,7 +68,7 @@ Type: recall
 Q: What is quantitative tightening?
 A: A central bank lets bonds mature or sells them to shrink its balance sheet.
 Choices: Variable moves with prime, fixed stays set for the term. ; Borrowing gets cheaper, boosting spending and growth.
-Why: Reverses QE. Can raise long-term rates.
+Why: Can raise long-term rates.
 
 Type: recall
 Q: What does an inverted yield curve signal?

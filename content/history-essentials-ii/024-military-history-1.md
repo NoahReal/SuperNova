@@ -9,8 +9,6 @@ visuals: photo:Phalanx | links
 
 In this lesson: Phalanx, Roman legion, Sun Tzu's Art of War, Mongol cavalry, Longbow at Agincourt, Gunpowder revolution, Napoleonic warfare and Trench warfare.
 
-The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.
-
 ## The basic idea
 
 Phalanx: Tight block of spearmen with overlapping shields.
@@ -20,6 +18,8 @@ Roman legion: Disciplined, flexible infantry units; key to Rome's empire.
 Sun Tzu's Art of War: Classic strategy text: deception and winning without fighting.
 
 Mongol cavalry: Mounted archers using speed and feigned retreats.
+
+## More to know
 
 Longbow at Agincourt: English archers defeated larger French army.
 

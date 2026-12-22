@@ -48,8 +48,6 @@ Coûter les yeux de la tête: Common idiom.
 
 Passer du coq à l'âne: Describes rambling.
 
-Tomber dans les pommes: Informal.
-
 Les faux amis: Mixing them causes confusion.
 
 ## Questions
@@ -82,7 +80,7 @@ Type: short
 Q: What does tomber dans les pommes mean?
 A: To faint.
 Choices: Il fait beau. ; It means currently, not actually.
-Why: Literally to fall in the apples. Informal.
+Why: Literally to fall in the apples.
 
 Type: short
 Q: Why is actuellement a false friend?

@@ -9,8 +9,6 @@ visuals: cmap:GOP ; Break-even occupancy ; Absorption rate ; Price to rent | lin
 
 In this lesson: GOP, Break-even occupancy, Absorption rate and Price to rent.
 
-Hotels, rents and property: the metrics, leverage and cycles behind the buildings around us.
-
 ## The basic idea
 
 What is gross operating profit in hotels? Revenue minus departmental and undistributed operating expenses before fixed charges.

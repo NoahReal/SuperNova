@@ -9,8 +9,6 @@ visuals: photo:Great Pyramid of Giza | map:Greece ; China | links
 
 In this lesson: Great Pyramid of Giza, Stonehenge, Great Wall of China, Parthenon, Petra, Colosseum and Pantheon.
 
-Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
-
 ## The basic idea
 
 Great Pyramid of Giza: Only surviving Ancient Wonder of the World.
@@ -20,6 +18,8 @@ Stonehenge: Prehistoric stone circle aligned with the solstices.
 Great Wall of China: Defensive walls stretching thousands of kilometres.
 
 Parthenon: Temple to Athena; symbol of classical Greece.
+
+## More to know
 
 Petra: City carved into rose-red rock.
 

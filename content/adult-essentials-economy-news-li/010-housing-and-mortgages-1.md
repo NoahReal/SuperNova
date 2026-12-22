@@ -9,8 +9,6 @@ visuals: photo:Mortgage | map:Canada | links
 
 In this lesson: Mortgage basics, Amortization, Mortgage term, Down payment, Mortgage insurance and Stress test.
 
-What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
-
 ## The basic idea
 
 What is a mortgage? A loan secured by a property, repaid over time with interest.

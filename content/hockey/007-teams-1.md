@@ -9,8 +9,6 @@ visuals: cmap:Montreal Canadiens ; Toronto Maple Leafs ; Detroit Red Wings ; Bos
 
 In this lesson: Montreal Canadiens, Toronto Maple Leafs, Detroit Red Wings, Boston Bruins, Chicago Blackhawks, New York Rangers, Edmonton Oilers and Pittsburgh Penguins.
 
-Canada's game: six a side on ice, three 20-minute periods. The NHL's Stanley Cup is the oldest trophy in North American pro sport. Master the Original Six, the greats (Gretzky, Orr, Howe, Lemieux, Crosby, McDavid), then international hockey and the rules.
-
 ## The basic idea
 
 Montreal Canadiens: The most successful team in hockey history with 24 Stanley Cups, including five straight from 1956 to 1960. "Les Habitants" of the Bell Centre.
@@ -20,6 +18,8 @@ Toronto Maple Leafs: Hugely valuable Original Six club with 13 Cups but none sin
 Detroit Red Wings: "Hockeytown" club with 11 Cups, home of Gordie Howe and Steve Yzerman.
 
 Boston Bruins: Original Six club of Bobby Orr, six-time champions including 2011.
+
+## More to know
 
 Chicago Blackhawks: Original Six club that won three Cups (2010, 2013, 2015) with Toews and Kane; now built around Connor Bedard.
 

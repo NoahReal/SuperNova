@@ -54,8 +54,6 @@ Cod moratorium: Recovery remains partial.
 
 Quotas: Can shift ownership to large firms.
 
-Soil salinity: Drainage is costly.
-
 Fertiliser use: Runoff harms water.
 
 GMOs: Debates on safety and corporate control.
@@ -88,7 +86,7 @@ Type: short
 Q: Why does irrigation harm soil?
 A: Evaporation leaves salts that reduce fertility.
 Choices: Farming fish and shellfish. ; Reliable access to enough nutritious food.
-Why: Ancient Mesopotamia suffered. Drainage is costly.
+Why: Ancient Mesopotamia suffered.
 
 Type: short
 Q: What do NPK numbers on fertiliser mean?

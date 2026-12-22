@@ -10,8 +10,6 @@ photo_from: maritime-international-law/treaties-courts-1
 
 In this lesson: How treaties bind, ICJ and ITLOS, Sovereignty and recognition, Piracy and universal jurisdiction and Right of hot pursuit.
 
-Who owns the sea, how borders and treaties work, and what happens when states disagree.
-
 ## The basic idea
 
 Why do states follow treaties without a world police? Reciprocity and reputation make compliance in a state's long-term interest.

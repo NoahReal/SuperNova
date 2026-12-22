@@ -9,8 +9,6 @@ visuals: photo:Wheel | links
 
 In this lesson: Fire control, Wheel, Writing, Paper, Compass, Gunpowder and Printing press.
 
-The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.
-
 ## The basic idea
 
 Fire control: Cooking, warmth and protection.
@@ -20,6 +18,8 @@ Wheel: Transport and pottery.
 Writing: Recorded history and law.
 
 Paper: Cheap writing material.
+
+## More to know
 
 Compass: Navigation at sea.
 

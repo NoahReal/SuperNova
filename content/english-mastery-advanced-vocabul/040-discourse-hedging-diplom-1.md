@@ -58,8 +58,6 @@ Notwithstanding: Very formal, mainly legal.
 
 Albeit: Formal; usually introduces a concession.
 
-Thereby: Formal.
-
 ## Questions
 
 Type: recall
@@ -101,7 +99,7 @@ Type: short
 Q: What does thereby do?
 A: Introduces a result by that means.
 Choices: In spite of. ; A concession.
-Why: Example: He cut costs, thereby increasing profit. Formal.
+Why: Example: He cut costs, thereby increasing profit.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (However vs nevertheless, Moreover, Consequently, Whereas).

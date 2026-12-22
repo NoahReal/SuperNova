@@ -9,8 +9,6 @@ visuals: photo:401 | links
 
 In this lesson: TFSA, RRSP, 401(k) and Roth and Marginal tax rate.
 
-The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
-
 ## The basic idea
 
 How does a Canadian TFSA work? Contributions come from after-tax income; growth and withdrawals are tax-free, and withdrawn room returns next year.

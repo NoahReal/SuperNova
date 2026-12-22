@@ -60,8 +60,6 @@ Jubilant: Stronger than happy.
 
 Cantankerous: Often humorous.
 
-Affable: Positive.
-
 Audacious: Can be admiring or disapproving.
 
 ## Questions
@@ -106,7 +104,7 @@ Type: short
 Q: What does “affable” (AF-uh-bul) mean?
 A: Friendly and easy to talk to.
 Choices: Easily angered. ; Reserved and saying little.
-Why: Example: An affable host. Positive.
+Why: Example: An affable host.
 
 Type: recall
 Q: What does “audacious” (aw-DAY-shus) mean?

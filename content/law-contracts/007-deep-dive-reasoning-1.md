@@ -9,8 +9,6 @@ visuals: cmap:Precedent ; Burden of proof ; Offer and acceptance ; Consideration
 
 In this lesson: Precedent, Burden of proof, Offer and acceptance, Consideration, Remedy, Specific performance, Fiduciary and Negligence.
 
-How lawyers analyze disputes, contracts and liability.
-
 ## The basic idea
 
 Why do courts follow precedent? It keeps the law consistent and predictable.

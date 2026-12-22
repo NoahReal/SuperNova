@@ -9,8 +9,6 @@ visuals: cmap:Fact vs. opinion ; Source evaluation (lateral reading) ; Clickbait
 
 In this lesson: Fact vs. opinion, Source evaluation (lateral reading), Clickbait & outrage incentives, Deepfakes & manipulated media, Algorithmic echo chambers, Straw man argument and Ad hominem attack.
 
-A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
-
 ## The basic idea
 
 Explain: Fact vs. opinion. Facts are verifiable claims; opinions express judgments, values, tastes, or predictions.
@@ -20,6 +18,8 @@ Explain: Source evaluation (lateral reading). Check who is behind a claim and wh
 Explain: Clickbait & outrage incentives. Headlines engineered for shock or anger often exaggerate or strip context to win clicks.
 
 Explain: Deepfakes & manipulated media. Photos, audio, and video can be edited or AI-generated; check metadata, original context, and multiple outlets.
+
+## More to know
 
 Explain: Algorithmic echo chambers. Feeds amplify what holds attention, which can make fringe or one-sided views feel universal.
 

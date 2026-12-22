@@ -40,8 +40,6 @@ Osmosis: Cells swell or shrink.
 
 Diffusion: It needs no energy.
 
-Active transport: Pumps use it.
-
 ATP: Cells spend it for work.
 
 Glycolysis: It splits glucose without oxygen.
@@ -96,7 +94,7 @@ Type: recall
 Q: What is active transport?
 A: Moving substances against a gradient using energy.
 Choices: Each new DNA has one old and one new strand. ; Fossils, comparative anatomy, DNA and observed change.
-Why: Pumps use it. Calling it passive.
+Why: Calling it passive.
 
 Type: short
 Q: What is ATP?

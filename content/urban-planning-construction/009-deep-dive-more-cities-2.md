@@ -30,10 +30,6 @@ Heat island: Trees help.
 
 Stormwater: Reduce runoff.
 
-Mixed-use: Walkable.
-
-15-minute city: Paris.
-
 Affordable housing: Missing middle.
 
 Rent control: Mixed evidence.
@@ -41,16 +37,6 @@ Rent control: Mixed evidence.
 ## Watch out for
 
 Heat island: Energy demand.
-
-Stormwater: Cost.
-
-Mixed-use: Noise.
-
-15-minute city: Controversial.
-
-Affordable housing: NIMBY.
-
-Rent control: Politics.
 
 ## Questions
 
@@ -64,31 +50,29 @@ Type: short
 Q: How can cities manage floods?
 A: Permeable surfaces and retention areas.
 Choices: Protects tenants but may reduce supply. ; Zoning, costs and approval delays.
-Why: Reduce runoff. Cost.
+Why: Reduce runoff.
 
 Type: short
 Q: What is mixed-use development?
 A: Combines homes, shops and offices.
 Choices: Permeable surfaces and retention areas. ; Zoning, costs and approval delays.
-Why: Walkable. Noise.
 
 Type: recall
 Q: What is the 15-minute city idea?
 A: Daily needs within a short walk or bike.
 Choices: Uses data and sensors to manage services. ; Cities are warmer due to heat-absorbing surfaces.
-Why: Paris. Controversial.
 
 Type: short
 Q: What are barriers to housing supply?
 A: Zoning, costs and approval delays.
 Choices: Regulates land use. ; Health, cooling and community.
-Why: Missing middle. NIMBY.
+Why: Missing middle.
 
 Type: short
 Q: What is a trade-off of rent control?
 A: Protects tenants but may reduce supply.
 Choices: Previously used, often contaminated land. ; Combines homes, shops and offices.
-Why: Mixed evidence. Politics.
+Why: Mixed evidence.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Heat island, Stormwater, Mixed-use, 15-minute city).

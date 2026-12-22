@@ -7,7 +7,7 @@ visuals: flags:id=Indonesia;mm=Myanmar;th=Thailand;ph=Philippines;vn=Vietnam | m
 
 ## Why it matters
 
-South-Eastern Asia: 11 countries, the largest 5 here. Learn each flag, capital and place on the map.
+South-Eastern Asia: 11 countries, the largest 5 here. Peninsulas and thousands of islands between the Indian and Pacific Oceans, on some of the world's busiest shipping lanes.
 
 ## The countries
 

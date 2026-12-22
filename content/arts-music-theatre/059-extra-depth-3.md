@@ -51,10 +51,6 @@ Pop art: Calling it fine art tradition.
 
 Music eras: Placing Classical before Baroque.
 
-Bach: Calling him Classical.
-
-Mozart: Calling him Romantic.
-
 Beethoven: Saying he was deaf from birth.
 
 Romantic: Calling it restrained.
@@ -83,13 +79,13 @@ Type: short
 Q: What is Bach known for?
 A: Baroque counterpoint, like the Brandenburg Concertos.
 Choices: Cubism. ; Drama, movement and strong contrast.
-Why: He shaped Western music. Calling him Classical.
+Why: He shaped Western music.
 
 Type: recall
 Q: What did Mozart compose?
 A: Operas, symphonies and concertos in the Classical style.
 Choices: Capturing light and fleeting moments with loose brushwork. ; The Bronx, New York, in the 1970s.
-Why: He was a prodigy. Calling him Romantic.
+Why: He was a prodigy.
 
 Type: recall
 Q: What is notable about Beethoven's music?

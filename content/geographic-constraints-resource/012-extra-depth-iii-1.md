@@ -9,8 +9,6 @@ visuals: photo:Non-renewable resource | links
 
 In this lesson: Opportunity cost, Non-renewable, Hotelling, Remoteness and Terms of trade.
 
-Why geography decides which countries get rich, which fight, and which stay poor.
-
 ## The basic idea
 
 What is opportunity cost? The value of the next best alternative given up.

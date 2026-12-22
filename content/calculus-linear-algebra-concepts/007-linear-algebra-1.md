@@ -9,8 +9,6 @@ visuals: photo:Matrix multiplication | links
 
 In this lesson: Vector, Dot product, Matrix, Matrix multiplication, Determinant, Inverse, Eigenvector and Linear independence.
 
-The ideas behind change and structure: limits, derivatives, integrals, vectors and matrices, explained for understanding rather than calculation.
-
 ## The basic idea
 
 What is a vector? A quantity with magnitude and direction, or an ordered list of numbers.

@@ -9,8 +9,6 @@ visuals: cmap:World Series (MLB) 1903 ; World Series (MLB) 1904 ; World Series (
 
 In this lesson: World Series (MLB) 1903, World Series (MLB) 1904, World Series (MLB) 1905, World Series (MLB) 1906, World Series (MLB) 1907, World Series (MLB) 1908, World Series (MLB) 1909, World Series (MLB) 1910, World Series (MLB) 1911, World Series (MLB) 1912 and World Series (MLB) 1913.
 
-America's pastime: nine innings, three outs per half-inning, and a deep culture of statistics. Learn the classic franchises, the legends (Ruth, Robinson, Aaron, Ohtani), the World Series history and how the game actually works.
-
 ## The basic idea
 
 World Series (MLB) 1903: First modern World Series.
@@ -24,6 +22,8 @@ Who was the winner of World Series (MLB) 1906? Chicago White Sox.
 Who was the winner of World Series (MLB) 1907? Chicago Cubs.
 
 Who was the winner of World Series (MLB) 1908? Chicago Cubs.
+
+## More to know
 
 Who was the winner of World Series (MLB) 1909? Pittsburgh Pirates.
 

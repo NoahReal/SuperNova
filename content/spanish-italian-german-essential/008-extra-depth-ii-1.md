@@ -9,8 +9,6 @@ visuals: photo:Gracias | links
 
 In this lesson: Hola, Gracias, Por favor, Adios, Buenos dias, Donde esta, Cuanto cuesta and Agua.
 
-Core conversational phrases, grammar patterns and travel tools for three major European languages.
-
 ## The basic idea
 
 What does hola mean? Hello in Spanish.

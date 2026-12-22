@@ -64,8 +64,6 @@ Dilution: Adding concentrations.
 
 Gas laws: Saying directly proportional.
 
-Ideal gas: Using Celsius.
-
 ## Questions
 
 Type: recall
@@ -114,7 +112,7 @@ Type: short
 Q: What is the ideal gas law?
 A: PV = nRT.
 Choices: The number of protons. ; Lower energy shells fill first.
-Why: It links gas properties. Using Celsius.
+Why: It links gas properties.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Metallic bonding, Intermolecular forces, Polarity, Solubility).

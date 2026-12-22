@@ -9,8 +9,6 @@ visuals: photo:Topsoil | links
 
 In this lesson: Crop rotation, Nitrogen fixation, NPK, Topsoil, Erosion, No-till and Cover crops.
 
-How food, fiber and fish are produced and sustained.
-
 ## The basic idea
 
 Why rotate crops? It breaks pest cycles and restores soil nutrients.

@@ -40,29 +40,7 @@ Greenhouse effect: Natural and enhanced.
 
 Climate vs weather: Time scale.
 
-Carbon footprint: Measured in CO2e.
-
 Renewables: Solar and wind.
-
-Ecosystem services: Pollination.
-
-## Watch out for
-
-Acid rain: CO2.
-
-Ozone: Warms.
-
-Montreal Protocol: Carbon.
-
-Greenhouse effect: Hole.
-
-Climate vs weather: Same.
-
-Carbon footprint: Weight.
-
-Renewables: Coal.
-
-Ecosystem services: Pet.
 
 ## Questions
 
@@ -70,49 +48,47 @@ Type: recall
 Q: What causes acid rain?
 A: Sulfur and nitrogen oxides from burning fuel.
 Choices: Total greenhouse emissions from an activity or person. ; A species' role and conditions it needs.
-Why: Damages forests. CO2.
+Why: Damages forests.
 
 Type: short
 Q: What does the ozone layer do?
 A: Absorbs harmful UV radiation.
 Choices: Benefits nature gives people. ; Many crops depend on them.
-Why: CFCs damaged it. Warms.
+Why: CFCs damaged it.
 
 Type: short
 Q: What did the Montreal Protocol do?
 A: Phased out ozone-depleting substances.
 Choices: They outcompete natives without natural predators. ; Habitat loss.
-Why: 1987 success. Carbon.
+Why: 1987 success.
 
 Type: short
 Q: What is the greenhouse effect?
 A: Gases trapping heat in the atmosphere.
 Choices: Genetic, species and ecosystem diversity. ; Preserving habitats and species.
-Why: Natural and enhanced. Hole.
+Why: Natural and enhanced.
 
 Type: recall
 Q: What is the difference between climate and weather?
 A: Climate is long-term average, weather is short-term.
 Choices: Water with too little oxygen to support life. ; One with outsized effect on its ecosystem.
-Why: Time scale. Same.
+Why: Time scale.
 
 Type: recall
 Q: What is a carbon footprint?
 A: Total greenhouse emissions from an activity or person.
 Choices: Effects of predators rippling down food webs. ; Water with too little oxygen to support life.
-Why: Measured in CO2e. Weight.
 
 Type: recall
 Q: What is a renewable resource?
 A: One that replenishes naturally on human timescales.
 Choices: An organism making food from sunlight or chemicals. ; A region with many endemic species under threat.
-Why: Solar and wind. Coal.
+Why: Solar and wind.
 
 Type: short
 Q: What are ecosystem services?
 A: Benefits nature gives people.
 Choices: Gases trapping heat in the atmosphere. ; Genetic, species and ecosystem diversity.
-Why: Pollination. Pet.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Acid rain, Ozone, Montreal Protocol, Greenhouse effect).

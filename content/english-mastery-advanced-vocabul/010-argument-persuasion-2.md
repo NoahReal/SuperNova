@@ -56,8 +56,6 @@ Tautology: Used critically about style or logic.
 
 Dichotomy: Often a false either-or.
 
-Paradigm: Academic.
-
 ## Questions
 
 Type: short
@@ -100,7 +98,7 @@ Type: recall
 Q: What does “paradigm” (PAIR-uh-dym) mean?
 A: A typical model or framework of ideas.
 Choices: Saying the same thing twice in different words. ; To clear of blame or show to be right.
-Why: Example: A paradigm shift in science. Academic.
+Why: Example: A paradigm shift in science.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rebuke, Specious, Fallacious, Axiomatic).

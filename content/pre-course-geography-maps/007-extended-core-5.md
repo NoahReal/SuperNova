@@ -50,8 +50,6 @@ Delta: Deltas are fertile and populous.
 
 ## Watch out for
 
-Mount Everest: Naming K2.
-
 Mediterranean: Choosing the Black Sea.
 
 Suez Canal: Confusing it with Panama.
@@ -73,7 +71,7 @@ Q: What is the highest mountain above sea level?
 A: Mount Everest.
 Also: Mount Everest
 Choices: A group of islands. ; Pacific, Atlantic, Indian, Southern and Arctic.
-Why: It stands about 8,849 metres. Naming K2.
+Why: It stands about 8,849 metres.
 
 Type: short
 Q: Which sea separates Europe from Africa?

@@ -7,7 +7,7 @@ visuals: flags:cm=Cameroon;cg=Republic of the Congo;ga=Gabon;gq=Equatorial Guine
 
 ## Why it matters
 
-Middle Africa: 10 countries, the next 5 here. Learn each flag, capital and place on the map.
+Middle Africa: 10 countries, the next 5 here. The Congo Basin, with the world's second-largest rainforest.
 
 ## The countries
 

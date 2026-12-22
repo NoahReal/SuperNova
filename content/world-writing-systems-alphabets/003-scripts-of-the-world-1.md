@@ -9,8 +9,6 @@ visuals: photo:Cuneiform | links
 
 In this lesson: Alphabets vs abjads, Abugida, Japanese scripts, Latin alphabet spread, Cuneiform, Hieroglyphs and Rosetta Stone, Korean Hangul design and Right-to-left scripts.
 
-Recognise the world's major scripts and understand how each encodes sound or meaning.
-
 ## The basic idea
 
 What is an abjad? A script writing mainly consonants, such as Arabic and Hebrew.

@@ -9,8 +9,6 @@ visuals: photo:Treaty | links
 
 In this lesson: Treaties, Indian Act (deep dive), Residential schools (deep dive), Truth and Reconciliation, Louis Riel (deep dive), Section 35, Haudenosaunee and Oka Crisis (deep dive).
 
-How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.
-
 ## The basic idea
 
 What were the Numbered Treaties? Eleven treaties between 1871 and 1921 between the Crown and First Nations across much of the west and north.

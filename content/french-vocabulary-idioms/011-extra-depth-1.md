@@ -9,8 +9,6 @@ visuals: cmap:Bonjour ; Bonsoir ; Merci ; S'il vous plait ; Au revoir ; Tu and v
 
 In this lesson: Bonjour, Bonsoir, Merci, S'il vous plait, Au revoir, Tu and vous and Je m'appelle.
 
-Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
-
 ## The basic idea
 
 What does bonjour mean? Hello or good day.
@@ -38,8 +36,6 @@ Merci: Add beaucoup for thank you very much.
 S'il vous plait: Use s'il te plait with friends.
 
 Au revoir: Literally until we see again.
-
-Tu and vous: Tu is informal.
 
 Je m'appelle: Literally I call myself.
 
@@ -98,7 +94,7 @@ Type: recall
 Q: When do you use vous?
 A: With strangers, elders or in formal settings, and for plural you.
 Choices: Surround the verb with ne and pas. ; It keeps older expressions and has distinct vocabulary and accent.
-Why: Tu is informal. Using tu with a boss.
+Why: Using tu with a boss.
 
 Type: short
 Q: How do you say my name is in French?

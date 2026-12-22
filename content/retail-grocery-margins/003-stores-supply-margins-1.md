@@ -9,8 +9,6 @@ visuals: photo:Everyday low price | links
 
 In this lesson: Grocery margins, Everyday low price, Loss leader, Cold chain, Sales per square foot, Amazon marketplace, Dollar stores and Loyalty programs.
 
-Why a supermarket earns about 2% on sales yet thrives, how shelves are sold, and how retail really makes money.
-
 ## The basic idea
 
 Why are grocery margins so thin? Net margins are about 1-3% because food is a competitive, low-differentiation product.

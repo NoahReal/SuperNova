@@ -9,8 +9,6 @@ visuals: photo:Trans-Saharan trade | map:Portugal ; Niger ; India ; Ghana | link
 
 In this lesson: Bantu expansion, Trans-Saharan trade, Ghana Empire, Songhai and Timbuktu, Swahili Coast and Kingdom of Kongo.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 What was the Bantu expansion? A migration beginning around 3000 years ago from West-Central Africa that spread Bantu languages and farming across southern Africa.

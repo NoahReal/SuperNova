@@ -10,8 +10,6 @@ photo_from: canadian-civics-deep-dive/federal-money-and-govern-1
 
 In this lesson: Budget, Auditor General, Parliamentary Budget Officer, Crown corporations, Public service and Access to information.
 
-How Canada is governed: Parliament, the Crown, elections, courts, the Charter, federalism, Indigenous governance and provincial and municipal government.
-
 ## The basic idea
 
 What is the federal budget? The government's annual plan for taxes and spending.
@@ -32,13 +30,9 @@ Budget: Tabled by the finance minister.
 
 Auditor General: Independent officer of Parliament.
 
-Parliamentary Budget Officer: Created in 2006.
-
 Crown corporations: Examples include CBC and Canada Post.
 
 Public service: They serve all governments.
-
-Access to information: Passed in 1983.
 
 ## Watch out for
 
@@ -72,7 +66,7 @@ Type: recall
 Q: What is the PBO?
 A: An independent officer who provides economic and financial analysis to Parliament.
 Choices: Audits federal government spending and reports to Parliament. ; Deficit is one year's shortfall, debt is the accumulated total.
-Why: Created in 2006. PBO does not approve budgets.
+Why: PBO does not approve budgets.
 
 Type: recall
 Q: What is a Crown corporation?
@@ -90,7 +84,7 @@ Type: short
 Q: What does the Access to Information Act do?
 A: Lets people request federal government records.
 Choices: Lobbyists must register their activities. ; The October Crisis of 1970.
-Why: Passed in 1983. Cabinet confidences are exempt.
+Why: Cabinet confidences are exempt.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Budget, Auditor General, Parliamentary Budget Officer, Crown corporations).

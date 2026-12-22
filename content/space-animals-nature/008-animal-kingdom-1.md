@@ -9,8 +9,6 @@ visuals: photo:Mammal | links
 
 In this lesson: Mammals, Birds, Reptiles, Amphibians and Fish.
 
-The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
-
 ## The basic idea
 
 Mammals: Warm-blooded, hair, nurse young with milk; about 6,500 species.
@@ -18,6 +16,8 @@ Mammals: Warm-blooded, hair, nurse young with milk; about 6,500 species.
 Birds: Feathers, beaks, lay eggs; descended from dinosaurs.
 
 Reptiles: Snakes, lizards, turtles, crocodiles.
+
+## More to know
 
 Amphibians: Live in water and on land; many are endangered.
 

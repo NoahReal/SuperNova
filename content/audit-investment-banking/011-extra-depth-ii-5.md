@@ -30,33 +30,13 @@ What is leveraged finance? Debt for highly indebted borrowers.
 
 Due diligence: Reduces surprises.
 
-Merger model: Key analysis.
-
-Accretive: Positive.
-
 Hostile takeover: Tender offer.
-
-Divestiture: Focus.
-
-Spin-off: Separation.
 
 Leveraged finance: High yield.
 
 ## Watch out for
 
 Due diligence: After closing.
-
-Merger model: Audit.
-
-Accretive: Dilutive.
-
-Hostile takeover: Friendly.
-
-Divestiture: Merger.
-
-Spin-off: Sale.
-
-Leveraged finance: Safe.
 
 ## Questions
 
@@ -70,37 +50,33 @@ Type: recall
 Q: What does a merger model test?
 A: EPS accretion or dilution after a deal.
 Choices: A clean opinion that statements are fairly presented. ; Collecting investor orders to set an IPO price.
-Why: Key analysis. Audit.
 
 Type: short
 Q: What is accretive?
 A: A deal raising acquirer EPS.
 Choices: To keep opinions objective. ; A loan shared among several lenders.
-Why: Positive. Dilutive.
 
 Type: short
 Q: What is a hostile takeover?
 A: An offer made without board approval.
 Choices: Statements are materially misstated. ; Assumption the entity will continue operating.
-Why: Tender offer. Friendly.
+Why: Tender offer.
 
 Type: short
 Q: What is a divestiture?
 A: Selling a business unit.
 Choices: An offer made without board approval. ; Analyzes companies and issues recommendations.
-Why: Focus. Merger.
 
 Type: recall
 Q: What is a spin-off?
 A: Creating a new company by distributing shares to owners.
 Choices: Buying securities from issuers to resell to investors. ; The auditor could not obtain enough evidence.
-Why: Separation. Sale.
 
 Type: short
 Q: What is leveraged finance?
 A: Debt for highly indebted borrowers.
 Choices: Commercial and investment banking. ; An offer made without board approval.
-Why: High yield. Safe.
+Why: High yield.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Due diligence, Merger model, Accretive, Hostile takeover).

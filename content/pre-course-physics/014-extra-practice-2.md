@@ -26,15 +26,9 @@ How do heat and temperature differ? Heat is energy transferred; temperature meas
 
 ## How it works
 
-Work: Energy.
-
 Gravity and mass: Free fall.
 
-Ohm's law: Circuits.
-
 Waves: Sound and light.
-
-Heat and temperature: Thermodynamics.
 
 ## Watch out for
 
@@ -46,15 +40,13 @@ Ohm's law: Applying it to all components.
 
 Waves: Mixing it with wavelength.
 
-Heat and temperature: Using them interchangeably.
-
 ## Questions
 
 Type: recall
 Q: When does a force do no work?
 A: When it is perpendicular to the motion.
 Choices: No, all fall with the same acceleration. ; Heat is energy transferred, temperature measures average particle energy.
-Why: Energy. Thinking any force does work.
+Why: Thinking any force does work.
 
 Type: recall
 Q: Do heavier objects fall faster in a vacuum?
@@ -66,7 +58,7 @@ Type: short
 Q: What does Ohm's law relate?
 A: Voltage equals current times resistance.
 Choices: Mass times velocity. ; Force equals mass times acceleration.
-Why: Circuits. Applying it to all components.
+Why: Applying it to all components.
 
 Type: recall
 Q: What does frequency measure?
@@ -78,7 +70,6 @@ Type: recall
 Q: How do heat and temperature differ?
 A: Heat is energy transferred, temperature measures average particle energy.
 Choices: Energy changes form but the total remains constant in an isolated system. ; How many wave cycles pass a point per second.
-Why: Thermodynamics. Using them interchangeably.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Work, Gravity and mass, Ohm's law, Waves).

@@ -9,8 +9,6 @@ visuals: cmap:Bridge: high card points ; Bridge: the contract ; Bridge: 1NT open
 
 In this lesson: Bridge: high card points, Bridge: the contract, Bridge: 1NT opening, Cribbage: counting 15, Cribbage: pegging and Cribbage: 121.
 
-Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.
-
 ## The basic idea
 
 How do you value a bridge hand? Count A=4, K=3, Q=2, J=1; 12-13 points typically opens bidding.

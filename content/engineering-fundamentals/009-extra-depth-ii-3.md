@@ -32,35 +32,15 @@ What is Ohm's law? Voltage equals current times resistance.
 
 Second law: Heat flows hot to cold.
 
-Efficiency: Carnot.
-
-Heat exchanger: Radiator.
-
-Bernoulli: Lift.
-
 Lift: Angle of attack.
 
 Drag: Reduces with streamlining.
-
-Pump: Pressure.
 
 Ohm's law: V=IR.
 
 ## Watch out for
 
 Second law: Perpetual motion.
-
-Efficiency: Design only.
-
-Heat exchanger: Creates.
-
-Bernoulli: Higher.
-
-Lift: Heat.
-
-Drag: Thrust.
-
-Pump: Removes.
 
 Ohm's law: P=IV.
 
@@ -76,37 +56,33 @@ Type: recall
 Q: What limits heat engine efficiency?
 A: The temperatures of hot and cold reservoirs.
 Choices: Failure from repeated cyclic loading below ultimate strength. ; By deflecting air and creating pressure differences.
-Why: Carnot. Design only.
 
 Type: short
 Q: What does a heat exchanger do?
 A: Transfers heat between fluids.
 Choices: Allowable variation in a dimension. ; Resistance to motion through a fluid.
-Why: Radiator. Creates.
 
 Type: short
 Q: What does Bernoulli's principle say?
 A: Faster fluid flow means lower pressure.
 Choices: Force per unit area. ; Allowable variation in a dimension.
-Why: Lift. Higher.
 
 Type: recall
 Q: How do wings generate lift?
 A: By deflecting air and creating pressure differences.
 Choices: Reversible change that recovers when load is removed. ; To test and learn before full production.
-Why: Angle of attack. Heat.
+Why: Angle of attack.
 
 Type: short
 Q: What is drag?
 A: Resistance to motion through a fluid.
 Choices: Adds energy to move fluid. ; Voltage equals current times resistance.
-Why: Reduces with streamlining. Thrust.
+Why: Reduces with streamlining.
 
 Type: short
 Q: What does a pump do?
 A: Adds energy to move fluid.
 Choices: Ratio of strength to expected load. ; Cables in tension hold the deck.
-Why: Pressure. Removes.
 
 Type: short
 Q: What is Ohm's law?

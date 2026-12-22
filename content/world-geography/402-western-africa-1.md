@@ -7,7 +7,7 @@ visuals: flags:ne=Niger;ml=Mali;mr=Mauritania;ng=Nigeria;ci=Côte d'Ivoire (Ivor
 
 ## Why it matters
 
-Western Africa: 16 countries, the largest 5 here. Learn each flag, capital and place on the map.
+Western Africa: 16 countries, the largest 5 here. Africa's western bulge, from the Sahel to the Gulf of Guinea, including its most populous country, Nigeria.
 
 ## The countries
 

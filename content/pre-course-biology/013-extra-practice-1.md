@@ -27,10 +27,6 @@ What drives natural selection? Heritable variation that affects survival and rep
 
 Cell membrane: Cell function.
 
-Mitochondria: Metabolism.
-
-DNA replication: Genetics basics.
-
 Transcription: Gene expression.
 
 Natural selection: Evolution core.
@@ -59,13 +55,13 @@ Type: short
 Q: What do mitochondria do?
 A: Produce most of the cell's ATP.
 Choices: An mRNA copy of a gene. ; Keeping internal conditions stable through feedback.
-Why: Metabolism. Calling them the only energy source.
+Why: Calling them the only energy source.
 
 Type: recall
 Q: Why is DNA replication called semi-conservative?
 A: Each new molecule has one old strand and one new strand.
 Choices: Toward the region with higher solute concentration. ; Heritable variation that affects survival and reproduction.
-Why: Genetics basics. Thinking the old molecule stays intact.
+Why: Thinking the old molecule stays intact.
 
 Type: short
 Q: What does transcription produce?

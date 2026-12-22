@@ -9,8 +9,6 @@ visuals: cmap:Être and avoir ; Passé composé with être ; Tu vs vous ; Gender
 
 In this lesson: Être and avoir, Passé composé with être, Tu vs vous, Gender of nouns and Subjunctive.
 
-Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
-
 ## The basic idea
 
 Why must you master être and avoir first? They are the two most common verbs and auxiliaries that build compound tenses.

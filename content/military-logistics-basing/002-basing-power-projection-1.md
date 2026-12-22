@@ -9,8 +9,6 @@ visuals: photo:Aircraft carrier | map:Philippines ; Taiwan ; Japan | links
 
 In this lesson: Aircraft carriers, Overseas bases, Island chains, A2/AD and Logistics of nuclear deterrence.
 
-Armies march on their stomachs: the supply lines, bases and chokepoints that decide wars.
-
 ## The basic idea
 
 Why do carriers matter for projecting power? They are mobile airbases that do not need permission from host nations.

@@ -9,8 +9,6 @@ visuals: photo:Dunning–Kruger effect | links
 
 In this lesson: Confirmation bias, Anchoring bias, Availability heuristic, Dunning-Kruger effect, Hindsight bias, Survivorship bias, Framing effect and Halo effect.
 
-How to argue well, spot bad arguments, and persuade honestly. Covers debate formats and vocabulary, rhetorical devices, history's great speeches, logical fallacies and the cognitive biases that make us fall for them.
-
 ## The basic idea
 
 Confirmation bias: Seeking and favouring information that confirms what you already believe.
@@ -20,6 +18,8 @@ Anchoring bias: Relying too heavily on the first piece of information encountere
 Availability heuristic: Judging likelihood by how easily examples come to mind.
 
 Dunning-Kruger effect: People with low skill overestimate their ability while experts may underestimate theirs.
+
+## More to know
 
 Hindsight bias: Believing after the fact that you knew it all along.
 

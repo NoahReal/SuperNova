@@ -38,8 +38,6 @@ EV: It values the whole business.
 
 EV/EBITDA: It compares firms.
 
-Comps: Market-based.
-
 Precedent: They include control premium.
 
 Control premium: Acquirers pay it.
@@ -50,19 +48,13 @@ Synergies: Often overestimated.
 
 Gordon growth: Using plus.
 
-P/E: Debt.
-
 EV: Market cap.
 
 EV/EBITDA: Ignores earnings.
 
-Comps: Intrinsic.
-
 Precedent: Public trading.
 
 Control premium: A discount.
-
-Synergies: Guaranteed.
 
 ## Questions
 
@@ -76,7 +68,7 @@ Type: short
 Q: What does a P/E ratio show?
 A: Price relative to earnings per share.
 Choices: Equity value plus debt minus cash. ; Testing how outputs change with inputs.
-Why: It compares valuations. Debt.
+Why: It compares valuations.
 
 Type: short
 Q: What is enterprise value?
@@ -94,7 +86,6 @@ Type: short
 Q: What are comparable company analysis?
 A: Valuing by multiples of similar firms.
 Choices: Operating cash flow less capital expenditure. ; Flexibility to expand, delay or abandon.
-Why: Market-based. Intrinsic.
 
 Type: recall
 Q: What are precedent transactions?
@@ -112,7 +103,7 @@ Type: recall
 Q: What are synergies?
 A: Value created beyond the sum of merged firms.
 Choices: Firms balance debt's tax benefit against distress costs. ; Value of cash flows beyond the forecast period.
-Why: Often overestimated. Guaranteed.
+Why: Often overestimated.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gordon growth, P/E, EV, EV/EBITDA).

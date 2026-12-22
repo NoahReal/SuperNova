@@ -9,8 +9,6 @@ visuals: photo:Haiku | links
 
 In this lesson: Epic, Sonnet, Haiku, Limerick, Free verse, Iambic pentameter and Metaphor vs simile.
 
-The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
-
 ## The basic idea
 
 Epic: Long narrative poem about heroic deeds (The Iliad, Beowulf).
@@ -20,6 +18,8 @@ Sonnet: 14-line poem; Petrarchan (Italian) or Shakespearean (English).
 Haiku: Japanese 5-7-5 syllable poem about nature (Bashō).
 
 Limerick: Humorous five-line AABBA poem.
+
+## More to know
 
 Free verse: Poetry without regular metre or rhyme (Whitman).
 

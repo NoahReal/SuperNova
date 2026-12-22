@@ -10,8 +10,6 @@ photo_from: core-general-knowledge-250/geography-earth-science-1
 
 In this lesson: Seven continents, Five oceans, Largest ocean and continent, Equator vs. Prime Meridian, Hemispheres (core), Earth's axial tilt, Earth's rotation and revolution and Atmosphere composition.
 
-A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
-
 ## The basic idea
 
 Explain: Seven continents. Asia, Africa, North America, South America, Antarctica, Europe, and Australia.
@@ -21,6 +19,8 @@ Explain: Five oceans. Pacific, Atlantic, Indian, Southern, and Arctic.
 Explain: Largest ocean and continent. The Pacific is the largest ocean; Asia is the largest continent by both area and population.
 
 Explain: Equator vs. Prime Meridian. The Equator runs east–west at 0° latitude; the Prime Meridian runs north–south through Greenwich at 0° longitude.
+
+## More to know
 
 Explain: Hemispheres. Northern and Southern are split by the Equator; Eastern and Western are split by the Prime Meridian and 180° meridian.
 

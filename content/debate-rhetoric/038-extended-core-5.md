@@ -47,8 +47,6 @@ Metaphor: It makes ideas vivid.
 
 Analogy: It aids understanding.
 
-Repetition: Speeches use it.
-
 ## Watch out for
 
 Quotation: Quoting long blocks.
@@ -64,8 +62,6 @@ Rhetorical situation: Focusing only on content.
 Metaphor: Mixing metaphors.
 
 Analogy: Overextending the comparison.
-
-Repetition: Overusing it.
 
 ## Questions
 
@@ -115,7 +111,6 @@ Type: recall
 Q: How can repetition work?
 A: It emphasizes key points and builds rhythm.
 Choices: State a claim, give evidence, then explain its meaning. ; Show key visuals and short points, not full paragraphs.
-Why: Speeches use it. Overusing it.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Quotation, Evidence quality, Counterargument, Rebuttal).

@@ -9,8 +9,6 @@ visuals: photo:Patent | links
 
 In this lesson: Clinical trial phases, Cost of drug development, Patent protection, Evergreening, Generic substitution, Drug pricing in the US and Rebates.
 
-Why drugs cost so much, who pays for care, and how healthcare systems differ.
-
 ## The basic idea
 
 What are the clinical trial phases? Phase 1 tests safety, Phase 2 efficacy and dose, Phase 3 confirms in large groups, Phase 4 monitors after approval.

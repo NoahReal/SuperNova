@@ -9,8 +9,6 @@ visuals: cmap:Franchise vs management ; Leverage in real estate ; REIT ; Zoning 
 
 In this lesson: Franchise vs management, Leverage in real estate, REIT, Zoning, Mortgage mechanics, Commercial office decline and Casino economics.
 
-Hotels, rents and property: the metrics, leverage and cycles behind the buildings around us.
-
 ## The basic idea
 
 How do hotel brands make money? Mostly by fees from owners under franchise or management contracts, not by owning hotels.

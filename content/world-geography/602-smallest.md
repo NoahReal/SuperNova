@@ -19,7 +19,7 @@ Vatican City is landlocked, with no coastline, and borders Italy.
 
 Monaco borders France.
 
-Nauru shares no land border with any country; it is surrounded by sea.
+Nauru has no land neighbours: every border is at sea.
 
 Tuvalu shares no land border with any country; it is surrounded by sea.
 
@@ -47,7 +47,7 @@ Saint Kitts and Nevis: capital Basseterre, 261 km², in Caribbean.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, Vatican City is the largest, at 0 km², and Saint Kitts and Nevis the smallest, at 261 km². Americas, Europe and Oceania each have at least one.
 
 ## Questions
 
@@ -77,7 +77,7 @@ Q: Which country is highlighted on the map?
 Map: Nauru
 A: Nauru
 Choices: Saint Kitts and Nevis ; San Marino ; Tuvalu
-Why: Nauru. Nauru shares no land border with any country; it is surrounded by sea.
+Why: Nauru. Nauru has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country's flag is this?

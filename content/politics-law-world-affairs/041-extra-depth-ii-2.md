@@ -39,31 +39,11 @@ Populism: Left or right.
 
 Democracy: Not only voting.
 
-Direct democracy: Referendums.
-
 Representative: Most common.
 
 Republic: Head of state is chosen.
 
 Constitutional monarchy: UK is an example.
-
-## Watch out for
-
-Nationalism: Cosmopolitan.
-
-Environmentalism: Growth only.
-
-Populism: Elitism.
-
-Democracy: Elections only.
-
-Direct democracy: Representatives.
-
-Representative: Direct.
-
-Republic: Monarchy.
-
-Constitutional monarchy: Absolute.
 
 ## Questions
 
@@ -71,49 +51,48 @@ Type: short
 Q: What is nationalism?
 A: Loyalty and identity based on nation.
 Choices: Courts can strike down unconstitutional laws. ; Rule by a small elite.
-Why: Can unify or divide. Cosmopolitan.
+Why: Can unify or divide.
 
 Type: short
 Q: What is green politics?
 A: Policy centred on ecological sustainability.
 Choices: Citizens vote on decisions themselves. ; Government provides social protection and services.
-Why: Climate focus. Growth only.
+Why: Climate focus.
 
 Type: short
 Q: What is populism?
 A: Pitting the people against elites.
 Choices: Government by religious authority. ; Power centred in the national government.
-Why: Left or right. Elitism.
+Why: Left or right.
 
 Type: recall
 Q: What is a liberal democracy?
 A: Elections with protected rights and rule of law.
 Choices: Power divided between central and regional governments. ; People accept authority in exchange for protection.
-Why: Not only voting. Elections only.
+Why: Not only voting.
 
 Type: short
 Q: What is direct democracy?
 A: Citizens vote on decisions themselves.
 Choices: Monarchs derive authority from God. ; Concentrated power with limited freedoms.
-Why: Referendums. Representatives.
 
 Type: short
 Q: What is representative democracy?
 A: Elected officials make decisions.
 Choices: Pitting the people against elites. ; A classless society with common ownership.
-Why: Most common. Direct.
+Why: Most common.
 
 Type: short
 Q: What is a republic?
 A: A state without a hereditary monarch.
 Choices: Power centred in the national government. ; The executive is elected separately.
-Why: Head of state is chosen. Monarchy.
+Why: Head of state is chosen.
 
 Type: recall
 Q: What is a constitutional monarchy?
 A: A monarch with powers limited by a constitution.
 Choices: The candidate with most votes wins the seat. ; People accept authority in exchange for protection.
-Why: UK is an example. Absolute.
+Why: UK is an example.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Nationalism, Environmentalism, Populism, Democracy).

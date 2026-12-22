@@ -54,10 +54,6 @@ Rocky Mountains: Placing them in the east.
 
 Canadian Shield: Calling it farmland.
 
-Prairies: Adding Ontario.
-
-Amazon: Placing it in Africa.
-
 Nile: Saying it flows south to the sea.
 
 Sahara: Calling it the biggest desert overall.
@@ -84,13 +80,13 @@ Type: short
 Q: Which provinces are the Prairie provinces?
 A: Alberta, Saskatchewan and Manitoba.
 Choices: The Mediterranean. ; A country with no coastline.
-Why: They produce grain and energy. Adding Ontario.
+Why: They produce grain and energy.
 
 Type: recall
 Q: What is the Amazon?
 A: The world's largest rainforest and river basin, in South America.
 Choices: About 15 degrees of longitude, one hour. ; An imaginary line near 180 degrees longitude where the calendar day changes.
-Why: It affects global climate. Placing it in Africa.
+Why: It affects global climate.
 
 Type: recall
 Q: Where does the Nile flow?

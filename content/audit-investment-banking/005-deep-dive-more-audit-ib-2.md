@@ -38,13 +38,9 @@ Discounted cash flow: Terminal value is a large part.
 
 Leveraged buyout: Returns amplified by debt.
 
-Syndicated loan: Spreads risk.
-
 Bookrunner: Allocates shares.
 
 ## Watch out for
-
-IPO process: Underpricing is common.
 
 M&A advisory: Fees depend on closing deals.
 
@@ -56,15 +52,13 @@ Leveraged buyout: Heavy debt raises failure risk.
 
 Syndicated loan: Needs coordination.
 
-Bookrunner: Reputation matters.
-
 ## Questions
 
 Type: recall
 Q: What does an investment bank do in an IPO?
 A: Underwrites, prices and sells new shares to investors.
 Choices: Leads the offering and manages investor demand. ; Investigates financial records for fraud and disputes.
-Why: Earns fees from the spread. Underpricing is common.
+Why: Earns fees from the spread.
 
 Type: recall
 Q: What do M&A bankers do?
@@ -94,13 +88,13 @@ Type: recall
 Q: What is a syndicated loan?
 A: A loan provided by a group of lenders.
 Choices: Leads the offering and manages investor demand. ; A bank's opinion that deal terms are financially fair.
-Why: Spreads risk. Needs coordination.
+Why: Needs coordination.
 
 Type: recall
 Q: What does a bookrunner do?
 A: Leads the offering and manages investor demand.
 Choices: Underwrites, prices and sells new shares to investors. ; The size of an error that could influence users' decisions.
-Why: Allocates shares. Reputation matters.
+Why: Allocates shares.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (IPO process, M&A advisory, Valuation multiples, Discounted cash flow).

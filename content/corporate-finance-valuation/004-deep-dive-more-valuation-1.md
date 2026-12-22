@@ -9,8 +9,6 @@ visuals: cmap:Capital structure ; Modigliani-Miller ; Beta ; CAPM ; IRR ; Paybac
 
 In this lesson: Capital structure, Modigliani-Miller, Beta, CAPM, IRR and Payback period.
 
-How firms decide what to invest in and what companies are worth.
-
 ## The basic idea
 
 What is the trade-off between debt and equity? Debt is cheaper and tax-deductible but raises distress risk.

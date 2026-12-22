@@ -9,8 +9,6 @@ visuals: cmap:Wilhelm Wundt ; William James ; Sigmund Freud ; Carl Jung ; Ivan P
 
 In this lesson: Wilhelm Wundt, William James, Sigmund Freud, Carl Jung, Ivan Pavlov, B. F. Skinner, Jean Piaget and Abraham Maslow.
 
-How the body works, how medicine advanced from Hippocrates to mRNA vaccines, major diseases, and the psychology of how people think, learn and decide, including cognitive biases.
-
 ## The basic idea
 
 Wilhelm Wundt: Founded the first psychology lab (1879).
@@ -20,6 +18,8 @@ William James: Father of American psychology.
 Sigmund Freud: Psychoanalysis; the unconscious.
 
 Carl Jung: Archetypes; collective unconscious; introvert/extrovert.
+
+## More to know
 
 Ivan Pavlov: Classical conditioning.
 

@@ -100,7 +100,8 @@ async def main():
                     else: await pg.click("#check >> text=I don't know")
                     await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(80); continue
                 await answer(q, right=not (q['type'] not in ('explain', 'order') and n < wrong)); n += q['type'] not in ('explain', 'order')
-        await run_quiz(wrong=2)
+        ngr = len([q for q in L['questions'] if q['type'] not in ('explain', 'order')])
+        await run_quiz(wrong=max(2, int(ngr * 0.3) + 1))       # enough wrong to fall under the 70% pass mark
         check(await pg.locator('.result.bad').count() == 1 and await pg.locator('ol.missed li').count() >= 2, 'a failed quiz shows a score, results by section and what to fix')
         await pg.click('text=Retake the'); await pg.wait_for_timeout(80)
         await run_quiz(wrong=0)

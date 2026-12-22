@@ -7,7 +7,7 @@ visuals: flags:pg=Papua New Guinea;sb=Solomon Islands;fj=Fiji;vu=Vanuatu | map:P
 
 ## Why it matters
 
-Melanesia: 4 countries. Learn each flag, capital and place on the map.
+Melanesia: 4 countries. Islands north-east of Australia; Papua New Guinea alone has more than 800 languages.
 
 ## The countries
 
@@ -96,7 +96,7 @@ Q: Which country is highlighted on the map?
 Map: Fiji
 A: Fiji
 Choices: New Zealand ; Papua New Guinea ; Solomon Islands
-Why: Fiji shares no land border with any country; it is surrounded by sea.
+Why: Fiji is an island nation, with no land borders.
 
 Type: order
 Q: Put these countries in order from largest to smallest by area.

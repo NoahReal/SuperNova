@@ -9,8 +9,6 @@ visuals: photo:Abugida | map:Singapore ; Taiwan ; China | links
 
 In this lesson: Kanji, Hiragana and katakana, Chinese characters, Simplified vs traditional, Abjad, abugida, alphabet and Braille.
 
-Recognise the world's major scripts and understand how each encodes sound or meaning.
-
 ## The basic idea
 
 What are kanji? Chinese characters used in Japanese, each representing meaning and often several readings.

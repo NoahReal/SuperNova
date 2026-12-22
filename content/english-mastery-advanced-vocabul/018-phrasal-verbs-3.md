@@ -55,10 +55,6 @@ Back down: Implies giving way under pressure.
 
 Brush up on: Informal and positive.
 
-Catch on: Informal.
-
-Cut back on: Neutral.
-
 Dwell on: Often used in advice.
 
 Fall through: Used for plans and agreements.
@@ -89,13 +85,13 @@ Type: recall
 Q: What does the phrasal verb “catch on” mean?
 A: To become popular, or to understand eventually.
 Choices: To perform or complete a task, plan or investigation. ; To delay someone, or to remain strong under pressure.
-Why: Example: The trend never caught on. Informal.
+Why: Example: The trend never caught on.
 
 Type: short
 Q: What does the phrasal verb “cut back on” mean?
 A: To reduce the amount of something.
 Choices: To gradually disappear. ; To surrender or yield.
-Why: Example: We should cut back on sugar. Neutral.
+Why: Example: We should cut back on sugar.
 
 Type: recall
 Q: What does the phrasal verb “dwell on” mean?

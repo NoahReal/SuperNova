@@ -9,8 +9,6 @@ visuals: photo:Palm oil | map:Ghana | links
 
 In this lesson: Farm gate price, Supply management, Vertical integration in poultry, Palm oil, Fair trade, Coffee supply chain and Cocoa and chocolate.
 
-From seed to shelf: why food is cheap, fragile and surprisingly concentrated.
-
 ## The basic idea
 
 What is the farm gate price? The price farmers receive before processing and transport.

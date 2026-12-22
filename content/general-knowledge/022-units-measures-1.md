@@ -9,8 +9,6 @@ visuals: photo:Metre | links
 
 In this lesson: Metre, Kilogram, Second, Celsius vs Fahrenheit, Kelvin and Mile vs kilometre.
 
-World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
-
 ## The basic idea
 
 Metre: Base unit of length; originally one ten-millionth of the distance from the North Pole to the equator.
@@ -18,6 +16,8 @@ Metre: Base unit of length; originally one ten-millionth of the distance from th
 Kilogram: Base unit of mass; redefined in 2019 by Planck's constant.
 
 Second: Defined by caesium atom vibrations.
+
+## More to know
 
 Celsius vs Fahrenheit: Water freezes at 0 °C / 32 °F and boils at 100 °C / 212 °F; −40 is the same in both.
 

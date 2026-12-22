@@ -31,14 +31,6 @@ Why does handwashing prevent illness? It removes germs that spread infection.
 
 Homeostasis: Core concept in physiology.
 
-Organ systems: Body basics.
-
-Cells: Biology.
-
-Macronutrients: Nutrition.
-
-Sleep: Health basics.
-
 Exercise: Public health.
 
 Hygiene: Infection control.
@@ -69,25 +61,25 @@ Why: Core concept in physiology. Thinking it means no change.
 Type: recall
 Q: What does the circulatory system do?
 A: Moves blood to carry oxygen and nutrients.
-Why: Body basics. Mixing it with respiratory.
+Why: Mixing it with respiratory.
 
 Type: short
 Q: What is the basic unit of life?
 A: The cell.
 Choices: It supports memory, repair and mood. ; Carbohydrates, proteins and fats.
-Why: Biology. Thinking tissues are cells.
+Why: Thinking tissues are cells.
 
 Type: short
 Q: What are the three macronutrients?
 A: Carbohydrates, proteins and fats.
 Choices: The cell. ; It supports memory, repair and mood.
-Why: Nutrition. Forgetting water.
+Why: Forgetting water.
 
 Type: short
 Q: Why does sleep matter?
 A: It supports memory, repair and mood.
 Choices: Carbohydrates, proteins and fats. ; It removes germs that spread infection.
-Why: Health basics. Thinking you can fully catch up later.
+Why: Thinking you can fully catch up later.
 
 Type: short
 Q: What are benefits of regular activity?

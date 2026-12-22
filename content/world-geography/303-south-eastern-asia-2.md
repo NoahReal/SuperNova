@@ -7,7 +7,7 @@ visuals: flags:my=Malaysia;la=Laos;kh=Cambodia;tl=Timor-Leste;bn=Brunei;sg=Singa
 
 ## Why it matters
 
-South-Eastern Asia: 11 countries, the next 6 here. Learn each flag, capital and place on the map.
+South-Eastern Asia: 11 countries, the next 6 here. Peninsulas and thousands of islands between the Indian and Pacific Oceans, on some of the world's busiest shipping lanes.
 
 ## The countries
 

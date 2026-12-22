@@ -9,8 +9,6 @@ visuals: photo:Fork | links
 
 In this lesson: Opening principles, Fork, Zugzwang, Passed pawn, Rook endgames, Castling rules and Pawn structure.
 
-Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
-
 ## The basic idea
 
 What are the three core opening principles? Control the center, develop pieces quickly and castle early for king safety.

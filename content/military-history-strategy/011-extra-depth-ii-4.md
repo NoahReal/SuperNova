@@ -50,13 +50,7 @@ Guerrilla: It targets will and supply.
 
 Verdun: Saying manoeuvre war.
 
-Midway: Saying Pearl Harbor.
-
 Stalingrad: Calling it a victory for Germany.
-
-D-Day: Dating it to 1943.
-
-Atomic bomb: Naming Tokyo.
 
 Deterrence: Calling it disarmament.
 
@@ -76,7 +70,7 @@ Type: recall
 Q: Why was Midway decisive?
 A: It destroyed four Japanese carriers in 1942.
 Choices: It ended Lee's invasion of the North in July 1863. ; It made castles vulnerable and favoured centralised states.
-Why: It shifted Pacific momentum. Saying Pearl Harbor.
+Why: It shifted Pacific momentum.
 
 Type: recall
 Q: Why was Stalingrad a turning point?
@@ -88,13 +82,13 @@ Type: recall
 Q: What was D-Day?
 A: The June 1944 Allied landing in Normandy.
 Choices: The German Sixth Army was lost in 1943. ; Conflict between very unequal forces using unconventional methods.
-Why: It opened the Western front. Dating it to 1943.
+Why: It opened the Western front.
 
 Type: short
 Q: Which cities were bombed in 1945?
 A: Hiroshima and Nagasaki.
 Choices: Supply failure, distance and winter attrition. ; British naval supremacy.
-Why: Japan surrendered afterward. Naming Tokyo.
+Why: Japan surrendered afterward.
 
 Type: short
 Q: What is nuclear deterrence?

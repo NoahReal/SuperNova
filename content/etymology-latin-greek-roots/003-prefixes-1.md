@@ -9,8 +9,6 @@ visuals: photo:Prefix | links
 
 In this lesson: Prefix anti- and contra-, Prefixes sub- super- trans-, Prefixes pre- post- ante-, Prefix in- (two meanings) and Prefixes bene- male-.
 
-Decode thousands of English words by learning the Latin and Greek pieces they are built from.
-
 ## The basic idea
 
 What do anti- and contra- mean? Against or opposite (antibiotic, contradict).

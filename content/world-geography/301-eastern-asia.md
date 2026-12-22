@@ -7,7 +7,7 @@ visuals: flags:cn=China;mn=Mongolia;jp=Japan;kp=North Korea;kr=South Korea;tw=Ta
 
 ## Why it matters
 
-Eastern Asia: 6 countries. Learn each flag, capital and place on the map.
+Eastern Asia: 6 countries. China, Japan and the Koreas: some of the world's oldest states and biggest economies.
 
 ## The countries
 
@@ -126,7 +126,7 @@ Q: Which country is highlighted on the map?
 Map: Japan
 A: Japan
 Choices: Yemen ; Palestine ; Malaysia
-Why: Japan shares no land border with any country; it is surrounded by sea.
+Why: Japan has no land neighbours: every border is at sea.
 
 Type: order
 Q: Put these countries in order from largest to smallest by area.

@@ -9,8 +9,6 @@ visuals: photo:Cabernet Sauvignon | links
 
 In this lesson: Cabernet Sauvignon, Pinot Noir, Merlot, Syrah / Shiraz, Malbec, Chardonnay and Sauvignon Blanc.
 
-World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
-
 ## The basic idea
 
 Cabernet Sauvignon: Bold red with blackcurrant and firm tannins.
@@ -20,6 +18,8 @@ Pinot Noir: Light, delicate red.
 Merlot: Soft, plummy red.
 
 Syrah / Shiraz: Spicy, dark red.
+
+## More to know
 
 Malbec: Rich, plummy red.
 

@@ -37,8 +37,6 @@ Genotype vs phenotype: Punnett squares.
 
 Membrane transport: Cell transport.
 
-Punnett squares: Genetics problems.
-
 ## Watch out for
 
 Mitosis vs meiosis: Mixing outcomes.
@@ -46,8 +44,6 @@ Mitosis vs meiosis: Mixing outcomes.
 Enzymes: Saying enzymes add energy.
 
 Natural selection: Thinking individuals evolve during their lifetime.
-
-Genotype vs phenotype: Confusing the two.
 
 Membrane transport: Saying solutes move in osmosis.
 
@@ -77,7 +73,7 @@ Type: recall
 Q: What is the difference between genotype and phenotype?
 A: Genotype is the genetic makeup, phenotype is the observable trait.
 Choices: Osmosis is diffusion of water across a membrane, diffusion is movement of any particle down a gradient. ; They lower activation energy without being used up.
-Why: Punnett squares. Confusing the two.
+Why: Punnett squares.
 
 Type: recall
 Q: How do osmosis and diffusion differ?
@@ -89,7 +85,7 @@ Type: recall
 Q: If two heterozygous parents cross, what ratio is expected?
 A: 3:1 dominant to recessive phenotypes, 1:2:1 genotypes.
 Choices: Genotype is the genetic makeup, phenotype is the observable trait. ; Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
-Why: Genetics problems. Mixing phenotype and genotype ratios.
+Why: Mixing phenotype and genotype ratios.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mitosis vs meiosis, Enzymes, Natural selection, Genotype vs phenotype).

@@ -50,18 +50,6 @@ Lightning: Seek low safe shelter.
 
 Snake bite: Cut and suck.
 
-Tick: Burn it.
-
-Bear safety: Run.
-
-Navigation: Phone only.
-
-Declination: Altitude.
-
-Signal: One.
-
-Stay put: Wander.
-
 Lightning: Under trees.
 
 ## Questions
@@ -76,37 +64,37 @@ Type: recall
 Q: How do you remove a tick?
 A: Pull steadily with fine tweezers near the skin.
 Choices: Stay calm, back away slowly and make yourself large. ; Three of anything, like whistle blasts or fires.
-Why: Clean the site. Burn it.
+Why: Clean the site.
 
 Type: recall
 Q: What should you do with a bear encounter?
 A: Stay calm, back away slowly and make yourself large.
 Choices: Dressings, tape, gloves, antiseptic and a CPR mask. ; The angle between true and magnetic north.
-Why: Do not run. Run.
+Why: Do not run.
 
 Type: short
 Q: What is a map and compass for?
 A: Navigating without electronics.
 Choices: Rest, ice, compression and elevation. ; Thirst, dark urine, dizziness and headache.
-Why: It never needs batteries. Phone only.
+Why: It never needs batteries.
 
 Type: recall
 Q: What is magnetic declination?
 A: The angle between true and magnetic north.
 Choices: Heavy sweating, weakness, nausea and a fast pulse. ; Keep calm and still, immobilize and seek help.
-Why: Adjust compass use. Altitude.
+Why: Adjust compass use.
 
 Type: recall
 Q: How do you signal for rescue?
 A: Three of anything, like whistle blasts or fires.
 Choices: Boiling for one minute, filtering or chemical treatment. ; It delivers a shock to restore a heart rhythm.
-Why: Three is distress. One.
+Why: Three is distress.
 
 Type: short
 Q: Why stay put when lost?
 A: Searchers find stationary people more easily.
 Choices: Rest, ice, compression and elevation. ; Thirst, dark urine, dizziness and headache.
-Why: Conserve energy. Wander.
+Why: Conserve energy.
 
 Type: recall
 Q: Where should you not shelter in a storm?

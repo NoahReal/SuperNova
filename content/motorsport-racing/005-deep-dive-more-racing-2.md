@@ -34,8 +34,6 @@ Karting: Many F1 drivers began there.
 
 Safety innovations: Introduced in F1 in 2018.
 
-Budget cap: Introduced in 2021.
-
 Constructors' championship: Brings prize money.
 
 Ayrton Senna: His death spurred safety reforms.
@@ -82,7 +80,7 @@ Type: recall
 Q: What is the F1 budget cap?
 A: A limit on team spending to level competition.
 Choices: It teaches racecraft cheaply at an early age. ; By totalling points from both of a team's cars.
-Why: Introduced in 2021. Enforcement is complex.
+Why: Enforcement is complex.
 
 Type: recall
 Q: How is the constructors' title decided?

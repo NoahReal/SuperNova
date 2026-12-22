@@ -48,10 +48,6 @@ Numbers German: Saying uno dos tres.
 
 Reflexive: Using non-reflexive.
 
-Romance: Germanic.
-
-Germanic: Romance.
-
 ## Questions
 
 Type: short
@@ -83,14 +79,14 @@ Q: Which family do Spanish and Italian belong to?
 A: Romance, from Latin.
 Also: Romance
 Choices: Thank you. ; Uno, dos, tres.
-Why: They share vocabulary. Germanic.
+Why: They share vocabulary.
 
 Type: short
 Q: Which family does German belong to?
 A: Germanic.
 Also: Germanic
 Choices: How much does it cost. ; At the end.
-Why: It is related to English. Romance.
+Why: It is related to English.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Numbers Spanish, Numbers Italian, Numbers German, Reflexive).

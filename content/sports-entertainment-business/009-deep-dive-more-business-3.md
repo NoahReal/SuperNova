@@ -24,23 +24,15 @@ What do player unions negotiate? Pay, benefits and rules.
 
 ## How it works
 
-Antitrust in sports: Debated.
-
 Stadium subsidies: Studies show little benefit.
 
 Fantasy sports: Betting links.
 
 Sports betting: Addiction concerns.
 
-Player unions: Strikes.
-
 ## Watch out for
 
 Antitrust in sports: Others limited.
-
-Stadium subsidies: Politics.
-
-Fantasy sports: Growth.
 
 Sports betting: Integrity risks.
 
@@ -52,19 +44,19 @@ Type: short
 Q: Why do leagues have antitrust exemptions?
 A: Baseball has a unique exemption.
 Choices: New revenue and partnerships. ; Engaged fans with individual players.
-Why: Debated. Others limited.
+Why: Others limited.
 
 Type: short
 Q: Why do cities subsidise stadiums?
 A: Hoping for economic growth.
 Choices: New revenue and partnerships. ; Negotiate contracts and promote clients.
-Why: Studies show little benefit. Politics.
+Why: Studies show little benefit.
 
 Type: short
 Q: How did fantasy sports change fandom?
 A: Engaged fans with individual players.
 Choices: New revenue and partnerships. ; Studios, investors and presales.
-Why: Betting links. Growth.
+Why: Betting links.
 
 Type: short
 Q: What did legalisation of sports betting change?
@@ -76,7 +68,7 @@ Type: short
 Q: What do player unions negotiate?
 A: Pay, benefits and rules.
 Choices: Broadcasting deals provide major revenue. ; Studios, investors and presales.
-Why: Strikes. Owners bargaining.
+Why: Owners bargaining.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Antitrust in sports, Stadium subsidies, Fantasy sports, Sports betting).

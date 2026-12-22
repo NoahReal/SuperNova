@@ -9,8 +9,6 @@ visuals: cmap:Flag of Switzerland ; Flag of Nepal ; Union Jack ; Stars and Strip
 
 In this lesson: Flag of Switzerland, Flag of Nepal, Union Jack, Stars and Stripes, Pan-Arab colours, Vexillology and Flag of Canada.
 
-Symbols, money and how people move around the world.
-
 ## The basic idea
 
 What is distinctive about Switzerland's flag? It is square with a white cross on red.

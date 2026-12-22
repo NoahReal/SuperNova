@@ -28,8 +28,6 @@ How do habits form? Repeating a behaviour in a stable context links cue to actio
 
 Marshmallow test: Context shapes self-control.
 
-Flow: Described by Csikszentmihalyi.
-
 Intrinsic vs extrinsic motivation: Self-determination theory links intrinsic motivation to autonomy, competence and relatedness.
 
 Maslow hierarchy: Lower needs must be reasonably met before higher ones dominate.
@@ -64,7 +62,7 @@ Type: recall
 Q: What is flow?
 A: A state of full absorption in a challenging task matched to skill.
 Choices: Needs progress from physiological and safety to belonging, esteem and self-actualization. ; The belief that abilities can be developed through effort.
-Why: Described by Csikszentmihalyi. Too easy brings boredom, too hard brings anxiety.
+Why: Too easy brings boredom, too hard brings anxiety.
 
 Type: recall
 Q: What is the difference between intrinsic and extrinsic motivation?

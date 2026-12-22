@@ -9,8 +9,6 @@ visuals: cmap:Bit / byte ; Bandwidth ; Latency ; Open source ; Front end / back 
 
 In this lesson: Bit / byte, Bandwidth, Latency, Open source, Front end / back end, Full stack and Framework.
 
-How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
-
 ## The basic idea
 
 Bit / byte: A bit is a 0 or 1; a byte is 8 bits. KB, MB, GB, TB scale by about 1,000 each.
@@ -20,6 +18,8 @@ Bandwidth: How much data a connection can carry per second (Mbps).
 Latency: Delay before data arrives (ms).
 
 Open source: Code anyone can view, use and modify (Linux, Python).
+
+## More to know
 
 Front end / back end: What users see (HTML, CSS, JavaScript) vs servers and databases (Python, Node.js).
 

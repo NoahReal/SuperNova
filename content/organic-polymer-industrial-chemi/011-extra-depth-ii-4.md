@@ -20,43 +20,13 @@ What are microplastics? Plastic particles under 5 mm.
 
 What is cracking in refining? Breaking large hydrocarbons into smaller ones.
 
+## More to know
+
 What is fractional distillation? Separating liquids by boiling point.
 
 What is the Haber-Bosch process? Making ammonia from nitrogen and hydrogen.
 
 What does the contact process make? Sulphuric acid.
-
-## How it works
-
-Rubber: Goodyear.
-
-Biodegradable: PLA.
-
-Microplastics: Pollution.
-
-Cracking: Gasoline.
-
-Distillation: Refining.
-
-Haber: Fertilizer.
-
-Contact process: Industry.
-
-## Watch out for
-
-Rubber: Cooling.
-
-Biodegradable: PET.
-
-Microplastics: Large.
-
-Cracking: Joining.
-
-Distillation: Filtering.
-
-Haber: Oil.
-
-Contact process: Ammonia.
 
 ## Questions
 
@@ -65,43 +35,36 @@ Q: What is vulcanization?
 A: Heating rubber with sulphur for strength.
 Also: Rubber
 Choices: Sulphuric acid. ; Saponification of fats with a base.
-Why: Goodyear. Cooling.
 
 Type: short
 Q: What is a biodegradable plastic?
 A: One microbes can break down.
 Choices: Forward and reverse rates are equal. ; Drink bottles and fibres.
-Why: PLA. PET.
 
 Type: short
 Q: What are microplastics?
 A: Plastic particles under 5 mm.
 Choices: One microbes can break down. ; A synthetic polyamide used in fibres.
-Why: Pollution. Large.
 
 Type: short
 Q: What is cracking in refining?
 A: Breaking large hydrocarbons into smaller ones.
 Choices: Saponification of fats with a base. ; Ethylene monomers by addition.
-Why: Gasoline. Joining.
 
 Type: short
 Q: What is fractional distillation?
 A: Separating liquids by boiling point.
 Choices: Heating rubber with sulphur for strength. ; Ethylene monomers by addition.
-Why: Refining. Filtering.
 
 Type: short
 Q: What is the Haber-Bosch process?
 A: Making ammonia from nitrogen and hydrogen.
 Choices: Mass-to-charge ratio of ions. ; Hydration reactions with water.
-Why: Fertilizer. Oil.
 
 Type: short
 Q: What does the contact process make?
 A: Sulphuric acid.
 Choices: Separating liquids by boiling point. ; Saturated hydrocarbons with single bonds.
-Why: Industry. Ammonia.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rubber, Biodegradable, Microplastics, Cracking).

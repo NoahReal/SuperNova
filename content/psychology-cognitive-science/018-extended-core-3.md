@@ -55,8 +55,6 @@ Amygdala: Calling it the fear centre only.
 
 Hippocampus: Saying it stores all memories.
 
-Sensation vs perception: Using them interchangeably.
-
 Attention: Believing people multitask well.
 
 Sleep stages: Saying dreams happen only in REM.
@@ -85,7 +83,7 @@ Type: short
 Q: What is the difference between sensation and perception?
 A: Sensation detects stimuli, perception interprets them.
 Choices: Planning, decision making and impulse control. ; Sensory, short-term (working) and long-term.
-Why: Illusions show interpretation. Using them interchangeably.
+Why: Illusions show interpretation.
 
 Type: recall
 Q: What is selective attention?

@@ -9,8 +9,6 @@ visuals: photo:Rail transport | links
 
 In this lesson: Railways, Telegraph, Gold standard, Great Depression, Containerisation, Oil shocks and Computing revolution.
 
-How a few inventions and institutions rewired the economy, and what each cost.
-
 ## The basic idea
 
 How did railways change economies? Cut transport costs and unified markets.
@@ -37,27 +35,15 @@ Gold standard: Fixed exchange rates.
 
 Great Depression: Gold standard rigidity.
 
-Containerisation: Malcom McLean.
-
 Oil shocks: Energy policy shifts.
-
-Computing revolution: Productivity.
 
 ## Watch out for
 
 Railways: Financial bubbles.
 
-Telegraph: Information.
-
 Gold standard: Limited flexibility in crises.
 
-Great Depression: New Deal.
-
 Containerisation: Job losses.
-
-Oil shocks: OPEC.
-
-Computing revolution: Jobs.
 
 ## Questions
 
@@ -71,7 +57,7 @@ Type: short
 Q: How did the telegraph change business?
 A: Instant long-distance communication.
 Choices: Currencies were backed by gold. ; Lower trade barriers and transport costs.
-Why: Markets linked. Information.
+Why: Markets linked.
 
 Type: short
 Q: What was the gold standard?
@@ -83,25 +69,24 @@ Type: short
 Q: What caused the Great Depression's spread?
 A: Bank failures and falling demand.
 Choices: Cut port costs and spurred globalisation. ; Currencies were backed by gold.
-Why: Gold standard rigidity. New Deal.
+Why: Gold standard rigidity.
 
 Type: short
 Q: Why did containers matter?
 A: Cut port costs and spurred globalisation.
 Choices: Bringing production home. ; Stagflation.
-Why: Malcom McLean. Job losses.
+Why: Job losses.
 
 Type: short
 Q: What did the 1973 oil shock cause?
 A: Stagflation.
 Choices: Automated tasks. ; Displaces some, creates others.
-Why: Energy policy shifts. OPEC.
+Why: Energy policy shifts.
 
 Type: short
 Q: How did microchips change work?
 A: Automated tasks.
 Choices: Displaces some, creates others. ; Instant long-distance communication.
-Why: Productivity. Jobs.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Railways, Telegraph, Gold standard, Great Depression).

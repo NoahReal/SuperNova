@@ -48,21 +48,11 @@ CO alarm: Place near bedrooms.
 
 ## Watch out for
 
-Check engine: Ignore.
-
 Winter tires: All season.
 
 Jump start: Any order.
 
 Fuses: Higher rating.
-
-Circuit breaker: Ignores.
-
-GFCI: Surge.
-
-Smoke alarm: Never.
-
-CO alarm: Smell.
 
 ## Questions
 
@@ -70,7 +60,7 @@ Type: short
 Q: What does a check engine light mean?
 A: The system detected a fault.
 Choices: Every one to three months. ; Reduces heat and moisture buildup.
-Why: Scan the code. Ignore.
+Why: Scan the code.
 
 Type: recall
 Q: Why use winter tires?
@@ -94,25 +84,25 @@ Type: short
 Q: What does a breaker do?
 A: Trips to stop overload current.
 Choices: Every one to three months. ; The system detected a fault.
-Why: Reset after fixing. Ignores.
+Why: Reset after fixing.
 
 Type: recall
 Q: What does a GFCI outlet do?
 A: Cuts power on ground faults for shock protection.
 Choices: For gas, major electrical and structural work. ; It lubricates and cleans, old oil degrades.
-Why: Needed near water. Surge.
+Why: Needed near water.
 
 Type: short
 Q: How often replace batteries?
 A: At least yearly and test monthly.
 Choices: A worn washer or cartridge. ; Prevents overheating and freezing.
-Why: Replace units after 10 years. Never.
+Why: Replace units after 10 years.
 
 Type: short
 Q: Why have a carbon monoxide alarm?
 A: CO is odourless and deadly.
 Choices: Seal drafts and add insulation. ; It evens out wear.
-Why: Place near bedrooms. Smell.
+Why: Place near bedrooms.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Check engine, Winter tires, Jump start, Fuses).

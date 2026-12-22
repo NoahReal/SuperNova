@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: Brazil, its capitals and the Inca
 unit: extra-depth-ii
-visuals: photo:Amazon rainforest | map:Argentina ; Portugal ; Brazil ; Peru | links
+visuals: photo:Amazon rainforest | map:Argentina ; Brazil ; Peru | links
 builds_on: extra-depth-ii-4
 ---
 

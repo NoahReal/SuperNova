@@ -9,8 +9,6 @@ visuals: cmap:Lift ; Stall ; Hub-and-spoke ; Point-to-point ; Load factor ; Yiel
 
 In this lesson: Lift, Stall, Hub-and-spoke, Point-to-point, Load factor, Yield management and Fuel costs.
 
-How airlines really make money, why planes fly the routes they do, and what keeps thousands of aircraft from colliding.
-
 ## The basic idea
 
 How do wings generate lift? Shaped wings deflect air downward and create lower pressure above, so the air pushes the wing up.

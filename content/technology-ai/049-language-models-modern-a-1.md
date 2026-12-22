@@ -10,8 +10,6 @@ photo_from: neural-networks-deep-learning/language-models-modern-a-1
 
 In this lesson: Large language model (LLM), Token, Next-token prediction, Pretraining vs fine-tuning, RLHF and Context window.
 
-How neural networks actually work: neurons, layers and activations, how they learn with gradient descent and backpropagation, the main architectures (CNNs, RNNs, transformers, diffusion), how large language models are built, how to evaluate models, and the milestones from the 1943 neuron to ChatGPT.
-
 ## The basic idea
 
 What is a large language model? A very large transformer trained on huge amounts of text to predict the next token.
@@ -59,37 +57,37 @@ Context window: Longer windows cost more compute, and models may use the middle 
 Type: recall
 Q: What is a large language model?
 A: A very large transformer trained on huge amounts of text to predict the next token.
-Choices: A model that handles more than one kind of data, such as text, images and audio. ; Pretraining learns general knowledge from huge, broad data, fine-tuning adapts the model to a specific task or style with smaller, targeted data.
+Choices: The maximum number of tokens a model can consider at once, prompt and reply included. ; How random the model's word choices are.
 Why: Predicting well at scale forces the model to pick up grammar, facts and reasoning patterns. It can state false things confidently, and its knowledge stops at its training cutoff.
 
 Type: recall
 Q: What is a token?
 A: The unit of text a language model reads and writes: often a word or part of a word.
-Choices: A model picking up a task from examples in the prompt, without any weight updates. ; Looking up relevant documents and putting them in the prompt so the model answers from them.
+Choices: A fluent, confident output that is false or made up. ; How random the model's word choices are.
 Why: A tokenizer splits text into pieces from a fixed vocabulary, and each piece gets an embedding. Costs and context limits are counted in tokens, unusual words and some languages use more tokens.
 
 Type: recall
 Q: What task are most LLMs pretrained on?
 A: Predicting the next token, given everything that came before it.
-Choices: Pretraining learns general knowledge from huge, broad data, fine-tuning adapts the model to a specific task or style with smaller, targeted data. ; A fluent, confident output that is false or made up.
+Choices: How random the model's word choices are. ; A fluent, confident output that is false or made up.
 Why: The loss is cross-entropy on the true next token, repeated across trillions of tokens. The objective rewards plausible text, not truth, which is one reason models hallucinate.
 
 Type: recall
 Q: What is the difference between pretraining and fine-tuning?
 A: Pretraining learns general knowledge from huge, broad data, fine-tuning adapts the model to a specific task or style with smaller, targeted data.
-Choices: Loss falls predictably as model size, data and compute grow together. ; The unit of text a language model reads and writes: often a word or part of a word.
+Choices: The unit of text a language model reads and writes: often a word or part of a word. ; The maximum number of tokens a model can consider at once, prompt and reply included.
 Why: Fine-tuning starts from the pretrained weights, so it needs far less data and compute. Fine-tuning can make the model forget general skills ('catastrophic forgetting').
 
 Type: recall
 Q: What is RLHF?
 A: Reinforcement Learning from Human Feedback: tuning a model toward the answers people rate as better.
-Choices: How random the model's word choices are. ; The unit of text a language model reads and writes: often a word or part of a word.
+Choices: Pretraining learns general knowledge from huge, broad data, fine-tuning adapts the model to a specific task or style with smaller, targeted data. ; A very large transformer trained on huge amounts of text to predict the next token.
 Why: Humans compare outputs, a reward model learns their preferences, and the LLM is optimised against that reward. Models can learn to please the raters (sycophancy) rather than to be correct.
 
 Type: recall
 Q: What is a context window?
 A: The maximum number of tokens a model can consider at once, prompt and reply included.
-Choices: A model that handles more than one kind of data, such as text, images and audio. ; Looking up relevant documents and putting them in the prompt so the model answers from them.
+Choices: Predicting the next token, given everything that came before it. ; Pretraining learns general knowledge from huge, broad data, fine-tuning adapts the model to a specific task or style with smaller, targeted data.
 Why: Everything inside the window is visible to attention, anything outside it is simply not seen. Longer windows cost more compute, and models may use the middle of very long inputs less well.
 
 Type: explain

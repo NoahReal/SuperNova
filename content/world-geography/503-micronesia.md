@@ -7,7 +7,7 @@ visuals: flags:ki=Kiribati;fm=Micronesia;pw=Palau;mh=Marshall Islands;nr=Nauru |
 
 ## Why it matters
 
-Micronesia: 5 countries. Learn each flag, capital and place on the map.
+Micronesia: 5 countries. Thousands of tiny islands scattered across the western Pacific.
 
 ## The countries
 
@@ -97,21 +97,21 @@ Q: Which country is highlighted on the map?
 Map: Kiribati
 A: Kiribati
 Choices: Samoa ; Papua New Guinea ; Tuvalu
-Why: Kiribati shares no land border with any country; it is surrounded by sea.
+Why: Kiribati has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Micronesia
 A: Micronesia
 Choices: Tonga ; Nauru ; Vanuatu
-Why: Micronesia shares no land border with any country; it is surrounded by sea.
+Why: Micronesia is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Palau
 A: Palau
 Choices: Nauru ; Samoa ; Tuvalu
-Why: Palau shares no land border with any country; it is surrounded by sea.
+Why: Palau has no land neighbours: every border is at sea.
 
 Type: order
 Q: Put these countries in order from largest to smallest by area.
@@ -120,4 +120,4 @@ Why: Kiribati: 811 km². Micronesia: 702 km². Palau: 459 km². Marshall Islands
 
 Type: explain
 Q: Describe where Kiribati is and one thing that makes it distinctive.
-Model: Kiribati shares no land border with any country; it is surrounded by sea. Its capital is South Tarawa. Spans all four hemispheres; first country to see each new year.
+Model: Kiribati has no land neighbours: every border is at sea. Its capital is South Tarawa. Spans all four hemispheres; first country to see each new year.

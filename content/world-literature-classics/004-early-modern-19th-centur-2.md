@@ -36,11 +36,7 @@ Moby-Dick: Digressions on whaling.
 
 ## Watch out for
 
-Dickens: Sentimentality.
-
 Dostoevsky: Philosophy in fiction.
-
-Tolstoy: Length.
 
 Flaubert: Emma's romantic illusions.
 
@@ -52,7 +48,7 @@ Type: recall
 Q: What was Dickens's concern?
 A: Poverty and social injustice in Victorian England.
 Choices: Its exploration of doubt, revenge and mortality. ; Guilt, conscience and redemption after a murder.
-Why: Serial publication. Sentimentality.
+Why: Serial publication.
 
 Type: recall
 Q: What does Crime and Punishment explore?
@@ -64,7 +60,7 @@ Type: recall
 Q: What does War and Peace combine?
 A: A panorama of Russian society during the Napoleonic wars with reflections on history.
 Choices: Guilt, conscience and redemption after a murder. ; Poverty and social injustice in Victorian England.
-Why: Hundreds of characters. Length.
+Why: Hundreds of characters.
 
 Type: short
 Q: What was Madame Bovary's innovation?

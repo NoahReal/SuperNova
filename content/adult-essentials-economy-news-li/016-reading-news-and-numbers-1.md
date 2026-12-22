@@ -9,8 +9,6 @@ visuals: photo:Correlation does not imply causation | links
 
 In this lesson: Mean vs median, Percentage vs percentage point, Correlation vs causation, Sample size and margin of error, Poll bias, Relative vs absolute risk and Base rates.
 
-What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
-
 ## The basic idea
 
 Why is the median often better for income? A few very high incomes pull the mean up.

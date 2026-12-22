@@ -50,15 +50,11 @@ Arabic I and you: Gender shows in you.
 
 Arabic please: Using one form for all.
 
-Arabic yes no: Mixing them up.
-
 Arabic direction: Writing it left to right.
 
 Arabic alphabet: Thinking they are fixed.
 
 Arabic vowels: Expecting them in all writing.
-
-Arabic gender: Ignoring it.
 
 Arabic water: Mixing with maa meaning what.
 
@@ -76,7 +72,7 @@ Type: short
 Q: How do you say yes and no in Arabic?
 A: Na'am (نعم) and la (لا).
 Choices: Watashi wa (name) desu. ; Konnichiwa (こんにちは).
-Why: Basic answers. Mixing them up.
+Why: Basic answers.
 
 Type: short
 Q: Which direction is Arabic written?
@@ -100,7 +96,7 @@ Type: recall
 Q: Do Arabic words have gender?
 A: Yes, nouns and verbs are masculine or feminine.
 Choices: Usually omitted except in learning texts and Quran. ; Different tones give words like mother, hemp, horse and scold.
-Why: Grammar follows it. Ignoring it.
+Why: Grammar follows it.
 
 Type: short
 Q: How do you say water in Arabic?

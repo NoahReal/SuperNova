@@ -9,8 +9,6 @@ visuals: photo:Railway Mania | links
 
 In this lesson: Agricultural Revolution, Steam engine, Railway mania, Great Depression and Oil shocks.
 
-How a few inventions and institutions rewired the economy, and what each cost.
-
 ## The basic idea
 
 What did farming change? Settled farming created surpluses, cities and specialization.

@@ -9,8 +9,6 @@ visuals: cmap:Victorian ; Edwardian ; Roaring Twenties ; 1930s–40s ; New Look 
 
 In this lesson: Victorian, Edwardian, Roaring Twenties, 1930s–40s, New Look and Swinging Sixties.
 
-Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
-
 ## The basic idea
 
 Victorian: Corsets, crinolines, bustles.
@@ -18,6 +16,8 @@ Victorian: Corsets, crinolines, bustles.
 Edwardian: S-bend corset, large hats.
 
 Roaring Twenties: Flapper dresses, bobbed hair, dropped waists.
+
+## More to know
 
 1930s–40s: Bias-cut gowns; wartime rationing and utility clothing.
 

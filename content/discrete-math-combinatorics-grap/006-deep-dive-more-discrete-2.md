@@ -32,8 +32,6 @@ If you have 3 shirts and 4 pants, how many outfits? 12.
 
 Graph coloring: First proved with computer assistance in 1976.
 
-Boolean algebra: AND, OR and NOT.
-
 Sets: Venn diagrams show it.
 
 Relations: Partitions a set into classes.
@@ -76,7 +74,7 @@ Type: recall
 Q: What does Boolean algebra describe?
 A: Logic operations on true and false values.
 Choices: Prove a base case, then show that if it holds for n it holds for n plus 1. ; Union has elements in either set, intersection has those in both.
-Why: AND, OR and NOT. Foundation of digital circuits.
+Why: Foundation of digital circuits.
 
 Type: recall
 Q: What is the difference between union and intersection?

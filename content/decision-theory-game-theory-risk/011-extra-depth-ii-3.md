@@ -36,8 +36,6 @@ Allais paradox: It reveals inconsistency.
 
 Ellsberg: Ambiguity aversion exists.
 
-Value at risk: Banks use it.
-
 Tail risk: Normal models can understate it.
 
 Black swan: Taleb popularized it.
@@ -88,7 +86,7 @@ Type: recall
 Q: What is value at risk?
 A: The loss not exceeded with a given probability over a period.
 Choices: People prefer known risks to unknown ambiguity. ; Shared resources get overused when individuals act in self-interest.
-Why: Banks use it. Treating it as the worst case.
+Why: Treating it as the worst case.
 
 Type: short
 Q: What is tail risk?

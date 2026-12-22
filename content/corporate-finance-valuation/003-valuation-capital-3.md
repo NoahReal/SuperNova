@@ -62,8 +62,6 @@ Mergers valuation: Acquirers often overpay.
 
 Working capital management: Squeezing suppliers harms relationships.
 
-Agency problems: Monitoring is costly.
-
 ## Questions
 
 Type: recall
@@ -112,7 +110,7 @@ Type: recall
 Q: What are agency costs?
 A: Conflicts between managers and shareholders, such as empire building.
 Choices: Short rates above long rates, often preceding recessions. ; Estimate extra cash flows from the combination and discount them.
-Why: Incentive pay aligns interests. Monitoring is costly.
+Why: Incentive pay aligns interests.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Options basics, Black-Scholes, Bond duration, Yield curve).

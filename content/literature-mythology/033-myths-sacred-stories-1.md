@@ -9,8 +9,6 @@ visuals: photo:Genesis creation narrative | map:Israel ; Egypt | links
 
 In this lesson: Creation in Genesis, The Fall, Noah's Ark, Tower of Babel, Binding of Isaac, Joseph and his brothers, The Exodus and David and Goliath.
 
-The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
-
 ## The basic idea
 
 Which story is this: God creates the world in six days and rests on the seventh; Adam and Eve in Eden. Creation in Genesis.
@@ -20,6 +18,8 @@ Which story is this: Adam and Eve eat the forbidden fruit and are expelled from 
 Which story is this: God floods the earth; Noah saves his family and the animals; the rainbow covenant. Noah's Ark.
 
 Which story is this: Humans build a tower to heaven; God confuses their languages. Tower of Babel.
+
+## More to know
 
 Which story is this: Abraham is told to sacrifice Isaac; an angel stops him. Binding of Isaac.
 

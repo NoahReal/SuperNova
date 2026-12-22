@@ -9,8 +9,6 @@ visuals: photo:Floor area ratio | links
 
 In this lesson: Floor area ratio, Single-family zoning, Gentle density, Inclusionary zoning, Urban growth boundary, Complete streets and Road diet.
 
-Why cities are shaped as they are, and why building anything is so expensive.
-
 ## The basic idea
 
 What is floor area ratio (FAR)? Total building floor area divided by lot size.

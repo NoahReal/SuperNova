@@ -9,8 +9,6 @@ visuals: cmap:Ancient Greek comedy ; Roman comedy ; Commedia dell'arte ; Shakesp
 
 In this lesson: Ancient Greek comedy, Roman comedy, Commedia dell'arte, Shakespearean comedy, Molière and Vaudeville and music hall.
 
-The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
-
 ## The basic idea
 
 Ancient Greek comedy: Aristophanes mocked politicians and philosophers in plays like The Clouds and Lysistrata.
@@ -18,6 +16,8 @@ Ancient Greek comedy: Aristophanes mocked politicians and philosophers in plays 
 Roman comedy: Plautus and Terence wrote stock-character farces that shaped later sitcoms.
 
 Commedia dell'arte: Italian improvised street theatre with masked stock characters like Harlequin.
+
+## More to know
 
 Shakespearean comedy: Mistaken identities and wordplay; fools like Feste speak truth.
 

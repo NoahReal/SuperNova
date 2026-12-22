@@ -28,35 +28,7 @@ What is engineers' paramount duty? Public safety, health and welfare.
 
 ## How it works
 
-Tolerance: Manufacturing.
-
-CAD: Drafting.
-
-Prototyping: Iterate.
-
-Systems thinking: Integration.
-
-Reliability: Reliability.
-
 Safety: Safety design.
-
-Ethics: Codes.
-
-## Watch out for
-
-Tolerance: Exact.
-
-CAD: Machine.
-
-Prototyping: Skip.
-
-Systems thinking: Parts only.
-
-Reliability: Flat.
-
-Safety: PPE first.
-
-Ethics: Profit.
 
 ## Questions
 
@@ -64,43 +36,37 @@ Type: short
 Q: What is tolerance?
 A: Allowable variation in a dimension.
 Choices: Permanent change after yielding. ; Computer-aided design.
-Why: Manufacturing. Exact.
 
 Type: short
 Q: What is CAD?
 A: Computer-aided design.
 Choices: Adjusting output based on measured error. ; Bending from loads.
-Why: Drafting. Machine.
 
 Type: recall
 Q: Why prototype?
 A: To test and learn before full production.
 Choices: Failure rate high early, low in service life, rising at wear-out. ; The temperatures of hot and cold reservoirs.
-Why: Iterate. Skip.
 
 Type: short
 Q: What is systems engineering?
 A: Designing whole systems and interfaces.
 Choices: Permanent change after yielding. ; Deformation relative to original length.
-Why: Integration. Parts only.
 
 Type: recall
 Q: What is the bathtub curve?
 A: Failure rate high early, low in service life, rising at wear-out.
 Choices: Entropy of an isolated system tends to increase. ; Corrects error using proportional, integral and derivative terms.
-Why: Reliability. Flat.
 
 Type: short
 Q: What is the hierarchy of controls?
 A: Eliminate, substitute, engineer, administrate, protect.
 Choices: Transfers heat between fluids. ; Force per unit area.
-Why: Safety design. PPE first.
+Why: Safety design.
 
 Type: short
 Q: What is engineers' paramount duty?
 A: Public safety, health and welfare.
 Choices: Force per unit area. ; Coatings, galvanizing and cathodic protection.
-Why: Codes. Profit.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Tolerance, CAD, Prototyping, Systems thinking).

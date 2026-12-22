@@ -9,8 +9,6 @@ visuals: photo:Corrosion | links
 
 In this lesson: Corrosion and rust, Polymers, Combustion, Acids and bases, Soap and Catalysts.
 
-How batteries, plastics, rust, refrigerators, lenses and speakers actually work.
-
 ## The basic idea
 
 Why does iron rust but stainless steel does not? Iron reacts with oxygen and water to form porous iron oxide; stainless steel's chromium forms a thin, self-healing oxide layer.

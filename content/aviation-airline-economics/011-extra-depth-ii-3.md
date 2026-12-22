@@ -50,19 +50,13 @@ Turnaround: Utilization rises.
 
 Ancillary: Ticket sales.
 
-Alliances: Mergers.
-
 Codeshare: Joint ownership.
-
-Slots: Tickets.
 
 Open skies: Closing routes.
 
 Freedoms of air: First freedom.
 
 Cabotage: International flying.
-
-Turnaround: Slowing.
 
 ## Questions
 
@@ -76,7 +70,7 @@ Type: recall
 Q: What are airline alliances?
 A: Groups like Star Alliance sharing routes and loyalty.
 Choices: Routes funnel through central airports to connect many cities. ; Freed airlines to set routes and fares.
-Why: They extend networks. Mergers.
+Why: They extend networks.
 
 Type: recall
 Q: What is a codeshare?
@@ -88,7 +82,7 @@ Type: recall
 Q: What are airport slots?
 A: Rights to land or take off at set times.
 Choices: A heavy maintenance inspection done every couple of years. ; Sustainable aviation fuel made from non-fossil sources.
-Why: They limit congested airports. Tickets.
+Why: They limit congested airports.
 
 Type: short
 Q: What are open skies agreements?
@@ -112,7 +106,7 @@ Type: short
 Q: Why are fast turnarounds valuable?
 A: Planes earn only when flying.
 Choices: Income from bags, seats and extras. ; Revenue per available seat kilometre.
-Why: Utilization rises. Slowing.
+Why: Utilization rises.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ancillary, Alliances, Codeshare, Slots).

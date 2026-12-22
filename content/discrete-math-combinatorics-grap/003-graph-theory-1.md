@@ -9,8 +9,6 @@ visuals: photo:Eulerian path | links
 
 In this lesson: Graph basics, Degree sum, Euler path, Tree, Spanning tree and Shortest path.
 
-Counting, logic, networks and proofs: the math behind computing, cryptography and optimization.
-
 ## The basic idea
 
 What are vertices and edges? Vertices are nodes and edges are connections between them.

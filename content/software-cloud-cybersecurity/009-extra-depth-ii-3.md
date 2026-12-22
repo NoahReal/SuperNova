@@ -30,11 +30,7 @@ What is phishing? Deceptive messages stealing credentials.
 
 ## How it works
 
-Symmetric: Fast.
-
 Asymmetric: Used for key exchange.
-
-Hashing: One-way.
 
 TLS: HTTPS uses it.
 
@@ -52,17 +48,7 @@ Symmetric: Two keys.
 
 Asymmetric: One key.
 
-Hashing: Reversible.
-
-TLS: Speed.
-
-Certificate: Password.
-
 MFA: Longer password.
-
-Password manager: Memory.
-
-Phishing: Hardware.
 
 ## Questions
 
@@ -70,7 +56,7 @@ Type: short
 Q: What is symmetric encryption?
 A: One shared key encrypts and decrypts.
 Choices: Inserting malicious queries through input. ; A geographic area with data centres.
-Why: Fast. Two keys.
+Why: Two keys.
 
 Type: recall
 Q: What is asymmetric encryption?
@@ -82,19 +68,18 @@ Type: short
 Q: What is a hash?
 A: A fixed-length fingerprint of data.
 Choices: Orchestrates containers at scale. ; Iterative delivery with feedback.
-Why: One-way. Reversible.
 
 Type: short
 Q: What does TLS provide?
 A: Encrypted, authenticated connections.
 Choices: A geographic area with data centres. ; Using two or more proof types.
-Why: HTTPS uses it. Speed.
+Why: HTTPS uses it.
 
 Type: recall
 Q: What does a digital certificate prove?
 A: That a public key belongs to an entity.
 Choices: Encoding data so only authorized parties read it. ; An isolated data centre within a region.
-Why: CA signs it. Password.
+Why: CA signs it.
 
 Type: short
 Q: What is multi-factor authentication?
@@ -106,13 +91,13 @@ Type: short
 Q: Why use a password manager?
 A: Unique strong passwords for every site.
 Choices: Small independent services forming an app. ; Encrypts traffic through a secure tunnel.
-Why: Reduces reuse. Memory.
+Why: Reduces reuse.
 
 Type: short
 Q: What is phishing?
 A: Deceptive messages stealing credentials.
 Choices: Inserting malicious queries through input. ; Filters network traffic by rules.
-Why: Check senders and links. Hardware.
+Why: Check senders and links.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Symmetric, Asymmetric, Hashing, TLS).

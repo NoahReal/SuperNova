@@ -10,8 +10,6 @@ photo_from: core-general-knowledge-250/history-civics-economics-1
 
 In this lesson: Separation of powers (core), Rule of law (core), Democracy vs. republic, Constitutionalism, Supply and demand (core), Inflation (core), Deflation vs. disinflation and Central banks.
 
-A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
-
 ## The basic idea
 
 Explain: Separation of powers. Dividing government authority among legislative (makes laws), executive (enforces laws), and judicial (interprets laws) branches.
@@ -21,6 +19,8 @@ Explain: Rule of law. Laws apply equally to everyone, including leaders, and are
 Explain: Democracy vs. republic. Democracy rests on rule by the people; a republic is a state where power is held by the people/representatives rather than a monarch.
 
 Explain: Constitutionalism. A constitution defines government powers, procedures, and limits/rights to prevent unchecked authority.
+
+## More to know
 
 Explain: Supply and demand. Higher prices generally reduce quantity demanded and increase quantity supplied; equilibrium forms where they balance.
 

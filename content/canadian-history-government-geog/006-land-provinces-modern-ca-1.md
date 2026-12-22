@@ -9,8 +9,6 @@ visuals: photo:Canadian Shield | map:Canada | links
 
 In this lesson: Provinces and territories (deep dive), Smallest and largest, Canadian Shield (deep dive), Bay of Fundy (deep dive), Great Lakes and St. Lawrence and Time zones (deep dive).
 
-How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.
-
 ## The basic idea
 
 How many provinces and territories does Canada have? Ten provinces and three territories.

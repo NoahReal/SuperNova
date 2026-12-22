@@ -9,8 +9,6 @@ visuals: cmap:Expected value ; Risk aversion ; Nash equilibrium ; Prisoner's dil
 
 In this lesson: Expected value, Risk aversion, Nash equilibrium, Prisoner's dilemma and Repeated games.
 
-How to choose well under uncertainty and how rational players behave in strategic situations.
-
 ## The basic idea
 
 How do you compute expected value? Multiply each outcome by its probability and add the results.

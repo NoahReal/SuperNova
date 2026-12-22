@@ -9,8 +9,6 @@ visuals: photo:Bandung Conference | map:Indonesia ; Vietnam ; France ; India | l
 
 In this lesson: Bandung Conference, Indian independence, Indonesian independence, Vietnam from Dien Bien Phu and Mau Mau.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 What was the 1955 Bandung Conference? A meeting of 29 Asian and African states opposing colonialism and rejecting bloc politics.

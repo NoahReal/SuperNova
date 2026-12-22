@@ -9,8 +9,6 @@ visuals: photo:Mid central vowel | links
 
 In this lesson: Noun verb stress, Schwa, Comfortable, Wednesday, February, Colonel and Subtle.
 
-The skills that make you sound like a C2 speaker: connecting ideas, choosing register, hedging and disagreeing diplomatically, using rhetorical devices, and pronouncing difficult words correctly.
-
 ## The basic idea
 
 How does stress change in record as noun and verb? Noun: REcord; verb: reCORD.

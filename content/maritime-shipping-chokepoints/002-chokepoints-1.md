@@ -9,8 +9,6 @@ visuals: photo:Panama Canal locks | map:Malaysia ; Panama ; Yemen ; China | link
 
 In this lesson: Suez Canal, Panama Canal locks, Strait of Hormuz, Strait of Malacca, Bab-el-Mandeb and Cape route and rerouting.
 
-About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.
-
 ## The basic idea
 
 Why does the Suez Canal matter so much? It links the Mediterranean and Red Sea, saving roughly 7,000 km versus sailing around Africa.

@@ -9,8 +9,6 @@ visuals: cmap:Root spec/spect ; Root dict ; Root scrib/script ; Root port ; Root
 
 In this lesson: Root spec/spect, Root dict, Root scrib/script, Root port, Root tele and graph, Root bio and logy, Root anthrop and phil and Root chrono.
 
-Decode thousands of English words by learning the Latin and Greek pieces they are built from.
-
 ## The basic idea
 
 What does spec/spect mean in English words? To look (inspect, spectator, perspective).

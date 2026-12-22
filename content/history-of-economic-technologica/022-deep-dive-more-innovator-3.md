@@ -2,7 +2,7 @@
 id: deep-dive-more-innovator-3
 title: Ada Lovelace, Alan Turing and Compass
 unit: deep-dive-more-innovator
-visuals: photo:Compass | map:China | links
+visuals: photo:Compass | links
 builds_on: deep-dive-more-innovator-2
 photo_from: great-inventions-discoveries-bio/deep-dive-more-innovator-3
 ---
@@ -30,8 +30,6 @@ What was Franklin's role in DNA discovery? Her X-ray image revealed the helix st
 Ada Lovelace: Saw computing beyond arithmetic.
 
 Alan Turing: Turing machine.
-
-Compass: Invented in China.
 
 Agricultural revolution: Led to settlements.
 
@@ -71,7 +69,7 @@ Type: short
 Q: How did the compass aid exploration?
 A: It gave reliable direction at sea.
 Choices: Foundations of computing and wartime codebreaking. ; Wilhelm Roentgen in 1895.
-Why: Invented in China. Magnetic variation.
+Why: Magnetic variation.
 
 Type: recall
 Q: What was the Neolithic revolution?

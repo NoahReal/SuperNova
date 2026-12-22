@@ -31,8 +31,6 @@ Periodic trends: Predicting reactivity.
 
 Ionic vs covalent: Bonding and properties.
 
-Mole: Stoichiometry.
-
 States of matter: Gas laws and phase changes.
 
 ## Watch out for
@@ -69,7 +67,7 @@ Type: recall
 Q: What is a mole?
 A: 6.022 x 10^23 particles, a bridge between mass and counting.
 Choices: It decreases across a period and increases down a group. ; Fixed in place, close but moving, and far apart and fast.
-Why: Stoichiometry. Mixing up grams and moles.
+Why: Mixing up grams and moles.
 
 Type: recall
 Q: How do particles behave in solids, liquids and gases?

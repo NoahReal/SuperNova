@@ -30,39 +30,9 @@ Why do tips matter in hospitality? They form a large part of staff income.
 
 ## How it works
 
-OTA: Commission.
-
 Airbnb: Short-term rental.
 
-Food cost: Control.
-
 Prime cost: 60 percent guide.
-
-Restaurant margin: Thin.
-
-Table turn: Efficiency.
-
-Menu engineering: Stars.
-
-Tips: Wages.
-
-## Watch out for
-
-OTA: Hotel.
-
-Airbnb: None.
-
-Food cost: 70.
-
-Prime cost: Rent.
-
-Restaurant margin: 30.
-
-Table turn: Seats.
-
-Menu engineering: Cooking.
-
-Tips: None.
 
 ## Questions
 
@@ -70,49 +40,43 @@ Type: short
 Q: What is an OTA?
 A: An online travel agency like Booking.com.
 Choices: A tax on property purchases. ; It reduces loan size and risk.
-Why: Commission. Hotel.
 
 Type: short
 Q: How does Airbnb affect hotels?
 A: Adds supply and competes on price.
 Choices: Tenants pay taxes, insurance and maintenance. ; It reduces loan size and risk.
-Why: Short-term rental. None.
+Why: Short-term rental.
 
 Type: recall
 Q: What is a typical restaurant food cost?
 A: About 28 to 35 percent of sales.
 Choices: An operator runs a hotel for a fee. ; How many times a table is used per service.
-Why: Control. 70.
 
 Type: short
 Q: What is prime cost?
 A: Food plus labour.
 Choices: Lower supply and quality over time. ; Recent sales of similar properties.
-Why: 60 percent guide. Rent.
+Why: 60 percent guide.
 
 Type: short
 Q: What is a typical restaurant profit margin?
 A: About 3 to 5 percent.
 Choices: Estimates a property's market value. ; Amplifies gains and losses.
-Why: Thin. 30.
 
 Type: recall
 Q: What is table turnover?
 A: How many times a table is used per service.
 Choices: A company owning income-producing real estate listed for investors. ; Paying a loan down via scheduled payments.
-Why: Efficiency. Seats.
 
 Type: short
 Q: What is menu engineering?
 A: Designing menus to promote profitable items.
 Choices: Interest rates, credit and supply lags. ; Net operating income before debt service.
-Why: Stars. Cooking.
 
 Type: recall
 Q: Why do tips matter in hospitality?
 A: They form a large part of staff income.
 Choices: Qualifying at a higher rate than the offered one. ; Franchise or manage hotels owned by others.
-Why: Wages. None.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (OTA, Airbnb, Food cost, Prime cost).

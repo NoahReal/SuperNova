@@ -32,8 +32,6 @@ First Amendment: Applies to government action.
 
 ## Watch out for
 
-Judicial review: Unelected power.
-
 Filibuster: Seen as obstruction.
 
 Amendment process: 27 amendments.
@@ -46,7 +44,7 @@ Type: short
 Q: How can the Supreme Court check Congress?
 A: By ruling laws unconstitutional.
 Choices: To balance population-based and state-based representation. ; Religion, speech, press, assembly and petition.
-Why: Nine justices with life tenure. Unelected power.
+Why: Nine justices with life tenure.
 
 Type: recall
 Q: What is the filibuster?

@@ -7,7 +7,7 @@ visuals: flags:bf=Burkina Faso;gn=Guinea;gh=Ghana;sn=Senegal;bj=Benin | map:Burk
 
 ## Why it matters
 
-Western Africa: 16 countries, the next 5 here. Learn each flag, capital and place on the map.
+Western Africa: 16 countries, the next 5 here. Africa's western bulge, from the Sahel to the Gulf of Guinea, including its most populous country, Nigeria.
 
 ## The countries
 

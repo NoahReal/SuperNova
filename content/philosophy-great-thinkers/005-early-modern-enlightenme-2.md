@@ -28,8 +28,6 @@ What did Locke argue about legitimate government? Government rests on consent an
 
 ## How it works
 
-Utilitarianism: Bentham and Mill.
-
 Social contract theory: Both use hypothetical consent.
 
 Rousseau: Man is born free, yet everywhere in chains.
@@ -64,7 +62,7 @@ Type: short
 Q: What is utilitarianism?
 A: Right actions maximise overall happiness.
 Choices: It comes from sense experience. ; Reason alone can give substantial knowledge.
-Why: Bentham and Mill. Can justify sacrificing individuals.
+Why: Can justify sacrificing individuals.
 
 Type: recall
 Q: How do Hobbes and Locke differ?

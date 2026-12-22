@@ -9,8 +9,6 @@ visuals: cmap:Audit opinion ; Materiality ; Audit risk ; Internal controls ; Fra
 
 In this lesson: Audit opinion, Materiality, Audit risk, Internal controls, Fraud triangle, Enron and Sarbanes-Oxley.
 
-How auditors test numbers and bankers value and finance deals.
-
 ## The basic idea
 
 What does an unqualified audit opinion mean? Statements fairly present the company's position in all material respects.
@@ -41,8 +39,6 @@ Fraud triangle: Explains why people commit fraud.
 
 Enron: Led to Sarbanes-Oxley.
 
-Sarbanes-Oxley: Passed in 2002.
-
 ## Watch out for
 
 Audit opinion: Qualified or adverse opinions signal problems.
@@ -56,8 +52,6 @@ Internal controls: Collusion defeats them.
 Fraud triangle: Controls target opportunity.
 
 Enron: Arthur Andersen collapsed.
-
-Sarbanes-Oxley: Compliance is costly.
 
 ## Questions
 
@@ -101,7 +95,6 @@ Type: recall
 Q: What did Sarbanes-Oxley require?
 A: Executives certify financial statements and companies assess internal controls.
 Choices: Enterprise value divided by earnings before interest, tax, depreciation and amortisation. ; Investigates financial records for fraud and disputes.
-Why: Passed in 2002. Compliance is costly.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Audit opinion, Materiality, Audit risk, Internal controls).

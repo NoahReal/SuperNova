@@ -9,8 +9,6 @@ visuals: photo:Typography | map:Canada | links
 
 In this lesson: Graphic design, Typography, Helvetica, Colour theory, Grid systems, Swiss / International Style, Logos and Canada's 1965 flag design.
 
-Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
-
 ## The basic idea
 
 Graphic design: Visual communication with type, images and layout.
@@ -20,6 +18,8 @@ Typography: Serif (Times) vs sans-serif (Helvetica, Arial); kerning and leading.
 Helvetica: Swiss 1957 typeface used everywhere.
 
 Colour theory: Primary, secondary and complementary colours; RGB for screens, CMYK for print.
+
+## More to know
 
 Grid systems: Underlying structure of layouts.
 

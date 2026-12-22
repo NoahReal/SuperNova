@@ -9,8 +9,6 @@ visuals: photo:Qin's wars of unification | map:China | links
 
 In this lesson: Qin unification, Han dynasty civil service, Grand Canal, Imperial examinations, Mandate of Heaven and Song paper money.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 What did Qin Shi Huang standardize after unifying China in 221 BCE? Writing, weights and measures, currency and axle widths, under a centralized bureaucracy.

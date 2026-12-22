@@ -22,8 +22,6 @@ What did the Indian Removal Act of 1830 lead to? Forced relocation of Native nat
 
 ## How it works
 
-Marbury v. Madison: Decided in 1803.
-
 Louisiana Purchase: Jefferson stretched his powers.
 
 Manifest Destiny: Justified conquest of Native lands and Mexico.
@@ -46,7 +44,7 @@ Type: recall
 Q: Why is Marbury v. Madison important?
 A: It established judicial review, the courts' power to strike down unconstitutional laws.
 Choices: They created a weak central government with no power to tax or regulate trade. ; It doubled US territory in 1803 by buying land from France.
-Why: Decided in 1803. Power not stated in the Constitution.
+Why: Power not stated in the Constitution.
 
 Type: recall
 Q: What did the Louisiana Purchase do?

@@ -32,8 +32,6 @@ Why does fat carry flavor? Many aroma compounds dissolve in fat.
 
 Cross-contamination: Separate tools and wash well.
 
-Poultry doneness: Kills Salmonella.
-
 Sous vide: Even doneness at low temperature.
 
 Knife skills: Clean cuts protect food.
@@ -76,7 +74,7 @@ Type: short
 Q: What internal temperature makes chicken safe?
 A: 74 C (165 F).
 Choices: Fat-soluble flavors release and deepen. ; Many aroma compounds dissolve in fat.
-Why: Kills Salmonella. Color is not a reliable indicator.
+Why: Color is not a reliable indicator.
 
 Type: recall
 Q: What is sous vide?

@@ -9,8 +9,6 @@ visuals: photo:Green Revolution | map:Canada | links
 
 In this lesson: No-till farming, Green Revolution, Supply management, Monoculture risk, Selective logging, Sustainable forestry, Boreal forest and Mountain pine beetle.
 
-How food, fiber and fish are produced and sustained.
-
 ## The basic idea
 
 What does no-till farming do? Plants without plowing, preserving soil structure.

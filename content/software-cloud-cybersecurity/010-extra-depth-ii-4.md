@@ -48,21 +48,11 @@ Firewall: Perimeter control.
 
 ## Watch out for
 
-Ransomware: Spyware.
-
 Zero day: Old bug.
-
-SQL injection: Wire.
-
-XSS: Database.
-
-CIA triad: Agency.
 
 Least privilege: Admin all.
 
 Defense in depth: One wall.
-
-Firewall: Encrypts.
 
 ## Questions
 
@@ -70,7 +60,7 @@ Type: short
 Q: What is ransomware?
 A: Malware encrypting files for payment.
 Choices: Encrypts traffic through a secure tunnel. ; Orchestrates containers at scale.
-Why: Backups defend. Spyware.
+Why: Backups defend.
 
 Type: short
 Q: What is a zero-day?
@@ -82,19 +72,19 @@ Type: short
 Q: What is SQL injection?
 A: Inserting malicious queries through input.
 Choices: Malware encrypting files for payment. ; Three copies, two media, one offsite.
-Why: Use parameterized queries. Wire.
+Why: Use parameterized queries.
 
 Type: recall
 Q: What is cross-site scripting?
 A: Injecting scripts into pages other users view.
 Choices: A defined interface for software to communicate. ; That a public key belongs to an entity.
-Why: Sanitize output. Database.
+Why: Sanitize output.
 
 Type: short
 Q: What is the CIA triad?
 A: Confidentiality, integrity and availability.
 Choices: Filters network traffic by rules. ; Attackers exploit known vulnerabilities.
-Why: Core security goals. Agency.
+Why: Core security goals.
 
 Type: short
 Q: What is least privilege?
@@ -112,7 +102,7 @@ Type: short
 Q: What does a firewall do?
 A: Filters network traffic by rules.
 Choices: Malware encrypting files for payment. ; Caches content near users.
-Why: Perimeter control. Encrypts.
+Why: Perimeter control.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Ransomware, Zero day, SQL injection, XSS).

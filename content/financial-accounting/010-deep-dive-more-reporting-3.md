@@ -38,8 +38,6 @@ Deferred tax: Timing differences reverse.
 
 Lease accounting: Complicates comparison.
 
-Interim reporting: Costs.
-
 Auditor's report: Not a guarantee.
 
 Inventory turnover: Too high risks stockouts.
@@ -58,7 +56,7 @@ Type: short
 Q: Why do public companies issue quarterly reports?
 A: Investors need timely information.
 Choices: Whether statements are fairly presented. ; Net income divided by shareholders' equity.
-Why: Short-term focus risk. Costs.
+Why: Short-term focus risk.
 
 Type: short
 Q: What does an auditor's report tell users?

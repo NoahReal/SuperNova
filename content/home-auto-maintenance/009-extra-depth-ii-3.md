@@ -48,21 +48,7 @@ Mould: Fix leaks quickly.
 
 ## Watch out for
 
-Furnace filter: Yearly.
-
-Water heater: 90.
-
-Shutoff valve: Not needed.
-
-Clogged drain: Bleach.
-
-Leaky faucet: Pipes.
-
 Toilet running: New toilet.
-
-Caulking: Decoration.
-
-Mould: Paint.
 
 ## Questions
 
@@ -70,31 +56,31 @@ Type: short
 Q: How often change furnace filters?
 A: Every one to three months.
 Choices: Missing, curled or cracked shingles. ; A plunger or drain snake.
-Why: It improves airflow. Yearly.
+Why: It improves airflow.
 
 Type: short
 Q: What is a typical water heater setting?
 A: About 49 to 60 degrees Celsius.
 Choices: A worn washer or cartridge. ; A measure of thermal resistance.
-Why: Scald risk rises with heat. 90.
+Why: Scald risk rises with heat.
 
 Type: short
 Q: Why know the main water shutoff?
 A: To stop floods quickly.
 Choices: A plunger or drain snake. ; Typically three to five years.
-Why: Find it before emergencies. Not needed.
+Why: Find it before emergencies.
 
 Type: short
 Q: What is a safe first fix for a clog?
 A: A plunger or drain snake.
 Choices: Prevents overheating and freezing. ; It lowers heating when away.
-Why: Avoid harsh chemicals. Bleach.
+Why: Avoid harsh chemicals.
 
 Type: short
 Q: What often causes a dripping faucet?
 A: A worn washer or cartridge.
 Choices: With a tread gauge or coin. ; Creosote buildup causes fires.
-Why: Easy fix. Pipes.
+Why: Easy fix.
 
 Type: short
 Q: What causes a running toilet?
@@ -106,13 +92,13 @@ Type: short
 Q: Why caulk around tubs?
 A: It keeps water out of walls.
 Choices: A plunger or drain snake. ; Control moisture and ventilate.
-Why: Mould prevention. Decoration.
+Why: Mould prevention.
 
 Type: short
 Q: How do you prevent mould?
 A: Control moisture and ventilate.
 Choices: To stop floods quickly. ; Reduces heat and moisture buildup.
-Why: Fix leaks quickly. Paint.
+Why: Fix leaks quickly.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Furnace filter, Water heater, Shutoff valve, Clogged drain).

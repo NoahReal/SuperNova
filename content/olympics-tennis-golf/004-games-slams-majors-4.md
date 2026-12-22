@@ -18,7 +18,7 @@ How do sports join the Olympics? The IOC decides based on popularity and fit, ad
 
 What are the Paralympic Games? The elite games for athletes with disabilities, first held in 1960 in Rome.
 
-Which country has the most Summer Olympic golds? The United States by a wide margin.
+Most Summer Olympic golds is in The United States by a wide margin.
 
 ## How it works
 
@@ -76,4 +76,4 @@ Model: What is a golf handicap? A number allowing players of different skill to 
 
 Type: explain
 Q: Compare Paralympics and Olympic medals tally. What is each one, and what is the key difference between them?
-Model: What are the Paralympic Games? The elite games for athletes with disabilities, first held in 1960 in Rome. Which country has the most Summer Olympic golds? The United States by a wide margin.
+Model: What are the Paralympic Games? The elite games for athletes with disabilities, first held in 1960 in Rome. Most Summer Olympic golds is in The United States by a wide margin.

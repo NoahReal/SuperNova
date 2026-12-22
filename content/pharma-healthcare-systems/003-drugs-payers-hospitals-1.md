@@ -9,8 +9,6 @@ visuals: photo:Generic drug | links
 
 In this lesson: Generic drugs, PBM, Single-payer vs multi-payer, Fee-for-service and DRG payment.
 
-Why drugs cost so much, who pays for care, and how healthcare systems differ.
-
 ## The basic idea
 
 How do generics lower prices? After patents expire, multiple makers sell the same molecule, driving prices toward cost.

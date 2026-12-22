@@ -58,8 +58,6 @@ Log rules: Multiplying logs.
 
 Slope: Run over rise.
 
-Line forms: Swapping them.
-
 Parallel lines: Saying opposite.
 
 Distance formula: Adding differences.
@@ -100,7 +98,7 @@ Type: short
 Q: What is slope-intercept form?
 A: y equals mx plus b.
 Choices: The number and type of roots. ; 1 divided by a^n.
-Why: M is slope, b is the y-intercept. Swapping them.
+Why: M is slope, b is the y-intercept.
 
 Type: short
 Q: What is true of parallel lines' slopes?

@@ -9,8 +9,6 @@ visuals: photo:Rust | links
 
 In this lesson: Why salt melts ice, Rust, Boiling and altitude, Microwaves and Why the sky is blue.
 
-How batteries, plastics, rust, refrigerators, lenses and speakers actually work.
-
 ## The basic idea
 
 Why does salt melt ice on roads? It lowers the freezing point of water, so ice melts at lower temperatures.

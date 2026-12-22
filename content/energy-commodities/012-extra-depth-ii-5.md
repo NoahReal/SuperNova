@@ -26,31 +26,9 @@ What is a carbon price? A charge on greenhouse emissions.
 
 ## How it works
 
-Speculators: Market.
-
-Negative oil price: Pandemic.
-
 Renewable: Learning curve.
 
-EV demand: Transition.
-
-Energy transition: Decades.
-
 Carbon price: Tax or cap.
-
-## Watch out for
-
-Speculators: None.
-
-Negative oil price: Never.
-
-Renewable: Rising.
-
-EV demand: Lower.
-
-Energy transition: Done.
-
-Carbon price: Subsidy.
 
 ## Questions
 
@@ -58,37 +36,33 @@ Type: short
 Q: What role do speculators play?
 A: Provide liquidity but can add volatility.
 Choices: Futures prices below spot prices. ; Falling sharply over a decade.
-Why: Market. None.
 
 Type: recall
 Q: What happened to WTI in April 2020?
 A: It briefly went negative due to storage limits.
 Choices: An agreement to buy or sell at a set price on a future date. ; Injecting fluid to crack rock and release oil or gas.
-Why: Pandemic. Never.
 
 Type: short
 Q: What is the cost trend of solar?
 A: Falling sharply over a decade.
 Choices: US output surged via fracking. ; Separates crude into fuels and products.
-Why: Learning curve. Rising.
+Why: Learning curve.
 
 Type: recall
 Q: How do EVs change commodity demand?
 A: Raise demand for lithium, cobalt and copper.
 Choices: OPEC plus allied producers like Russia coordinating output. ; Injecting fluid to crack rock and release oil or gas.
-Why: Transition. Lower.
 
 Type: recall
 Q: What is the energy transition?
 A: Shift from fossil fuels to low-carbon sources.
 Choices: A heavy crude benchmark trading at a discount. ; It emits about half the CO2 when burned.
-Why: Decades. Done.
 
 Type: short
 Q: What is a carbon price?
 A: A charge on greenhouse emissions.
 Choices: Industrial use and investment. ; A Saskatchewan uranium producer.
-Why: Tax or cap. Subsidy.
+Why: Tax or cap.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Speculators, Negative oil price, Renewable, EV demand).

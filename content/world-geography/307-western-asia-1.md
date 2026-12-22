@@ -7,7 +7,7 @@ visuals: flags:sa=Saudi Arabia;tr=Turkey (Türkiye);ye=Yemen;iq=Iraq;om=Oman | m
 
 ## Why it matters
 
-Western Asia: 17 countries, the largest 5 here. Learn each flag, capital and place on the map.
+Western Asia: 17 countries, the largest 5 here. Where the first farms, cities and writing appeared, and where much of the world's oil lies today.
 
 ## The countries
 

@@ -7,7 +7,7 @@ visuals: flags:za=South Africa;na=Namibia;bw=Botswana;ls=Lesotho;sz=Eswatini | m
 
 ## Why it matters
 
-Southern Africa: 5 countries. Learn each flag, capital and place on the map.
+Southern Africa: 5 countries. Countries rich in minerals, from diamonds to platinum, with South Africa the largest economy.
 
 ## The countries
 

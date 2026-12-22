@@ -9,8 +9,6 @@ visuals: photo:Mecca | map:Vatican City | links
 
 In this lesson: Jerusalem, Mecca, Medina, Vatican City, Bethlehem, Bodh Gaya, Varanasi and Amritsar (Golden Temple).
 
-Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
-
 ## The basic idea
 
 Jerusalem: Western Wall, Church of the Holy Sepulchre and Al-Aqsa Mosque / Dome of the Rock.
@@ -20,6 +18,8 @@ Mecca: Kaaba; destination of the hajj; only Muslims may enter.
 Medina: Muhammad's mosque and tomb.
 
 Vatican City: St. Peter's Basilica; seat of the Pope.
+
+## More to know
 
 Bethlehem: Birthplace of Jesus.
 

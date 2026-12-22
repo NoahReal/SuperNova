@@ -34,29 +34,13 @@ Pan-Arab colours: Many flags.
 
 Dollar: Held by central banks.
 
-Euro: Eurozone.
-
 Pound: Oldest still in use.
 
 Yen: Third most traded.
 
-Yuan: Controlled.
-
 ## Watch out for
 
 US flag: Fifty stripes.
-
-Pan-Arab colours: Blue.
-
-Dollar: Euro.
-
-Euro: 27.
-
-Pound: Euro.
-
-Yen: Yuan.
-
-Yuan: Won.
 
 ## Questions
 
@@ -70,40 +54,38 @@ Type: short
 Q: What are the Pan-Arab colours?
 A: Red, black, white and green.
 Choices: Extreme punctuality and very high ridership. ; The US dollar.
-Why: Many flags. Blue.
+Why: Many flags.
 
 Type: short
 Q: Which currency is the world's main reserve currency?
 A: The US dollar.
 Also: Dollar
 Choices: A red circle on white. ; Oil sales priced in US dollars.
-Why: Held by central banks. Euro.
+Why: Held by central banks.
 
 Type: short
 Q: How many countries use the euro?
 A: 20 as of 2023.
 Choices: The yen. ; Atlanta Hartsfield-Jackson.
-Why: Eurozone. 27.
 
 Type: short
 Q: What is the UK currency?
 A: The pound sterling.
 Also: Pound
 Choices: 20 as of 2023. ; Fares rarely cover costs.
-Why: Oldest still in use. Euro.
+Why: Oldest still in use.
 
 Type: short
 Q: What is Japan's currency?
 A: The yen.
 Also: Yen
 Choices: A red circle on white. ; Charging drivers to enter busy zones.
-Why: Third most traded. Yuan.
+Why: Third most traded.
 
 Type: recall
 Q: What is China's currency called?
 A: Renminbi, with the yuan as its unit.
 Choices: Crosses of St George, St Andrew and St Patrick. ; Square with a white cross on red.
-Why: Controlled. Won.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (US flag, Pan-Arab colours, Dollar, Euro).

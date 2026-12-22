@@ -9,8 +9,6 @@ visuals: cmap:NBA Finals 1947 ; NBA Finals 1948 ; NBA Finals 1949 ; NBA Finals 1
 
 In this lesson: NBA Finals 1947, NBA Finals 1948, NBA Finals 1949, NBA Finals 1950, NBA Finals 1951, NBA Finals 1952, NBA Finals 1953, NBA Finals 1954, NBA Finals 1955, NBA Finals 1956, NBA Finals 1957, NBA Finals 1958, NBA Finals 1959, NBA Finals 1960, NBA Finals 1961 and NBA Finals 1962.
 
-Invented in 1891 by Canadian James Naismith, basketball is five-a-side with a 24-second shot clock in the NBA. The NBA dominates, but the EuroLeague, the WNBA and the Olympics matter too. Start with the dynasties (Celtics, Lakers, Bulls, Warriors), then the legends from Russell to LeBron, then rules and positions.
-
 ## The basic idea
 
 Who was the winner of NBA Finals 1947? Philadelphia Warriors.
@@ -28,6 +26,8 @@ Who was the winner of NBA Finals 1952? Minneapolis Lakers.
 Who was the winner of NBA Finals 1953? Minneapolis Lakers.
 
 Who was the winner of NBA Finals 1954? Minneapolis Lakers.
+
+## More to know
 
 NBA Finals 1955: Syracuse Nationals.
 

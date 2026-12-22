@@ -56,8 +56,6 @@ Mammal origin: After dinosaurs.
 
 Primates: 60 million.
 
-Lucy: A Neanderthal.
-
 ## Questions
 
 Type: short
@@ -100,7 +98,7 @@ Type: recall
 Q: What is Lucy?
 A: A 3.2 million year old Australopithecus afarensis.
 Choices: A feature that cuts another is younger. ; The time for half a radioactive sample to decay.
-Why: She walked upright. A Neanderthal.
+Why: She walked upright.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Plate tectonics, Pangaea, Tiktaalik, Archaeopteryx).

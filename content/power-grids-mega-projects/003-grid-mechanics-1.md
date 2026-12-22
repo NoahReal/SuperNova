@@ -9,8 +9,6 @@ visuals: photo:Merit order | links
 
 In this lesson: Baseload vs peaking, Merit order, Frequency balance, Capacity factor and Transmission losses.
 
-How electricity gets from plant to socket in real time, why grids sometimes fail, and why giant infrastructure projects usually run late and over budget.
-
 ## The basic idea
 
 What is the difference between baseload and peaking plants? Baseload plants run continuously at low cost; peaking plants start fast for demand spikes at high cost.

@@ -9,8 +9,6 @@ visuals: photo:Mahayana | map:Sri Lanka ; Thailand ; Vietnam ; Myanmar ; Japan ;
 
 In this lesson: Theravada, Mahayana, Vajrayana (Tibetan), Zen, Pure Land, Vaishnavism and Shaivism.
 
-Philosophy asks what is real, how we know, and how to live, from the Greeks and Confucius to Kant, Nietzsche and today. Religion covers the Abrahamic faiths (Judaism, Christianity, Islam), the Dharmic traditions (Hinduism, Buddhism, Sikhism, Jainism) and East Asian and Indigenous traditions, their texts, figures, ideas and holy days.
-
 ## The basic idea
 
 Theravada: "Teaching of the Elders"; oldest school; Sri Lanka, Thailand, Myanmar.
@@ -20,6 +18,8 @@ Mahayana: "Great Vehicle"; bodhisattvas help all beings; China, Japan, Korea, Vi
 Vajrayana (Tibetan): Rituals and mantras; the Dalai Lama.
 
 Zen: Meditation and sudden insight; koans; Japan.
+
+## More to know
 
 Pure Land: Rebirth in Amitabha Buddha's paradise through devotion.
 

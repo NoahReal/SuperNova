@@ -43,8 +43,6 @@ Internet: Distinct from the internet.
 
 Germ theory: Led to hygiene.
 
-X-rays: Radiation risk.
-
 Radioactivity: Died of radiation exposure.
 
 Relativity: Verified by experiments.
@@ -65,7 +63,7 @@ Type: short
 Q: Who discovered X-rays?
 A: Wilhelm Roentgen in 1895.
 Choices: Marie Curie. ; Mechanised factories, railways and ships.
-Why: Allowed seeing inside the body. Radiation risk.
+Why: Allowed seeing inside the body.
 
 Type: short
 Q: Who pioneered radioactivity research?

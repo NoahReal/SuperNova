@@ -51,8 +51,6 @@ Convergence: Only convergent series have well-defined sums.
 
 ## Watch out for
 
-Indefinite integral: Omitting it.
-
 Definite integral: Treating area below the axis as positive.
 
 FTC part 2: Subtracting in the wrong order.
@@ -73,7 +71,7 @@ Type: recall
 Q: Why add +C to an indefinite integral?
 A: Constants vanish when differentiated, so many antiderivatives exist.
 Choices: A rectangular array of numbers that can represent a linear transformation. ; (f/g)' = (f'g - fg') / g^2.
-Why: It captures the whole family. Omitting it.
+Why: It captures the whole family.
 
 Type: recall
 Q: What does the definite integral from a to b represent?

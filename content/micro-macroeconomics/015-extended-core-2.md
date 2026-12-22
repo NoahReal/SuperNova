@@ -51,8 +51,6 @@ Efficiency: Inside it is waste.
 
 ## Watch out for
 
-Division of labour: Crediting Marx.
-
 Invisible hand: Saying markets are always optimal.
 
 Market economy: Assuming no government role.
@@ -73,7 +71,7 @@ Type: short
 Q: Who highlighted the division of labour?
 A: Adam Smith.
 Choices: Private ownership and decisions through prices. ; Prices rise because input costs rise.
-Why: It raises productivity. Crediting Marx.
+Why: It raises productivity.
 
 Type: recall
 Q: What is the invisible hand?

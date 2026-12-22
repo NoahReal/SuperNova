@@ -29,21 +29,13 @@ What does rhetorical analysis explain? How a text persuades, not whether you agr
 
 Logical fallacies: Critique skills.
 
-Rhetorical devices: Persuasion.
-
-Kairos: Rhetorical analysis.
-
 Citing sources: Academic writing.
-
-Concision: Editing.
 
 Rhetorical analysis: Common assignment.
 
 ## Watch out for
 
 Logical fallacies: Calling any prediction a fallacy.
-
-Rhetorical devices: Overusing it.
 
 Kairos: Ignoring timing.
 
@@ -65,13 +57,12 @@ Type: recall
 Q: What is a rhetorical question?
 A: A question asked for effect, not an answer.
 Choices: How a text persuades, not whether you agree. ; It credits authors and lets readers check evidence.
-Why: Persuasion. Overusing it.
 
 Type: recall
 Q: What is kairos?
 A: Using the right moment and context for an argument.
 Choices: Claiming a small step will inevitably lead to extreme outcomes without evidence. ; A question asked for effect, not an answer.
-Why: Rhetorical analysis. Ignoring timing.
+Why: Ignoring timing.
 
 Type: recall
 Q: Why cite sources in a consistent style?
@@ -82,7 +73,7 @@ Why: Academic writing. Mixing styles.
 Type: short
 Q: How do you cut wordiness?
 A: Remove filler and repeat points.
-Why: Editing. Cutting needed explanation.
+Why: Cutting needed explanation.
 
 Type: recall
 Q: What does rhetorical analysis explain?

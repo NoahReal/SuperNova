@@ -9,8 +9,6 @@ visuals: photo:Operating reserve | links
 
 In this lesson: Grid frequency, Spinning reserve, Black start, Demand response, Smart grid, Transmission siting and Pumped hydro.
 
-How electricity gets from plant to socket in real time, why grids sometimes fail, and why giant infrastructure projects usually run late and over budget.
-
 ## The basic idea
 
 Why must grid frequency stay near 50 or 60 Hz? Deviations damage equipment and signal supply-demand imbalance.

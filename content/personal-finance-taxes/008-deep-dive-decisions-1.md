@@ -9,8 +9,6 @@ visuals: cmap:Emergency fund ; Compound interest ; TFSA ; RRSP ; Marginal tax ; 
 
 In this lesson: Emergency fund, Compound interest, TFSA, RRSP, Marginal tax and Credit score.
 
-The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
-
 ## The basic idea
 
 How big an emergency fund do many planners suggest? Three to six months of essential expenses.

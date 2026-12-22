@@ -47,7 +47,7 @@ Botswana: capital Gaborone, 582,000 km², in Southern Africa.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, Chad is the largest, at 1,284,000 km², and Botswana the smallest, at 582,000 km². All of them are in Africa.
 
 ## Questions
 

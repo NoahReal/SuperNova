@@ -34,8 +34,6 @@ What does return do? Sends a value back from a function and ends it.
 
 Strings: It holds text.
 
-Boolean: Conditions use it.
-
 Arrays: It stores sequences.
 
 Index: The first item is index 0.
@@ -62,8 +60,6 @@ Loops: Making infinite loops.
 
 Conditionals: Forgetting edge cases.
 
-Functions: Using them interchangeably.
-
 Return value: Printing instead of returning.
 
 ## Questions
@@ -78,7 +74,7 @@ Type: recall
 Q: What is a boolean?
 A: A value that is true or false.
 Choices: A number identifying a device on a network. ; A defined way for programs to talk to each other.
-Why: Conditions use it. Storing it as text.
+Why: Storing it as text.
 
 Type: short
 Q: What is an array or list?
@@ -108,7 +104,7 @@ Type: recall
 Q: What are parameters and arguments?
 A: Parameters are names in the definition, arguments are the values passed.
 Choices: Organizing code into objects that combine data and behaviour. ; Frontend is what users see, backend is the server logic and data.
-Why: They connect callers and code. Using them interchangeably.
+Why: They connect callers and code.
 
 Type: recall
 Q: What does return do?

@@ -9,8 +9,6 @@ visuals: photo:Thor | links
 
 In this lesson: Odin, Thor, Loki, Freya, Frigg and Baldr.
 
-The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
-
 ## The basic idea
 
 Odin: Gave an eye for wisdom; rides the eight-legged horse Sleipnir.
@@ -18,6 +16,8 @@ Odin: Gave an eye for wisdom; rides the eight-legged horse Sleipnir.
 Thor: Wields the hammer Mjölnir; protector of humans.
 
 Loki: Shape-shifter who causes chaos and Baldr's death.
+
+## More to know
 
 Freya: Chooses half the slain for her hall.
 

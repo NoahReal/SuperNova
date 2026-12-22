@@ -38,8 +38,6 @@ Euler: It links vertices, edges and faces.
 
 Trig ratios: Adjacent over hypotenuse.
 
-Unit circle: Swapping.
-
 Triangle inequality: Allowing any lengths.
 
 Congruence: Using two sides and any angle.
@@ -58,7 +56,7 @@ Type: short
 Q: What are cos and sin of 0 degrees?
 A: 1 and 0.
 Choices: 180 degrees. ; log a plus log b.
-Why: They are coordinates on the unit circle. Swapping.
+Why: They are coordinates on the unit circle.
 
 Type: recall
 Q: What does the triangle inequality say?

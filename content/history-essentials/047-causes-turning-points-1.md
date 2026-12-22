@@ -9,8 +9,6 @@ visuals: photo:Fall of the Western Roman Empire | links
 
 In this lesson: Fall of Rome, Black Death (deep dive), Magna Carta (deep dive), Reformation (deep dive), Peace of Westphalia (deep dive), Scientific Revolution (deep dive), Enlightenment and French Revolution (deep dive).
 
-From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
-
 ## The basic idea
 
 Why did the Western Roman Empire fall in 476? Barbarian invasions, fiscal strain, political instability and weakened armies together ended imperial rule in the west.

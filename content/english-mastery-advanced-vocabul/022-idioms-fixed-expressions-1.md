@@ -10,8 +10,6 @@ photo_from: english-mastery-phrasal-verbs-id/idioms-fixed-expressions-1
 
 In this lesson: Break the ice, Bite the bullet, Hit the nail on the head, Elephant in the room, Blessing in disguise, Once in a blue moon, Ball is in your court and Cut corners.
 
-The informal and semi-formal backbone of fluent speech: phrasal verbs and idioms that native speakers use all day, with example sentences and register notes.
-
 ## The basic idea
 
 What does the idiom “break the ice” mean? To ease tension at the start of a social situation.
@@ -60,11 +58,7 @@ Elephant in the room: Used in meetings and debates.
 
 Blessing in disguise: Positive reframing.
 
-Once in a blue moon: Informal.
-
 Ball is in your court: Common in negotiation.
-
-Cut corners: Critical.
 
 ## Questions
 
@@ -102,7 +96,7 @@ Type: short
 Q: What does the idiom “once in a blue moon” mean?
 A: Very rarely.
 Choices: To reveal a secret. ; Slightly ill.
-Why: Example: We eat out once in a blue moon. Informal.
+Why: Example: We eat out once in a blue moon.
 
 Type: recall
 Q: What does the idiom “the ball is in your court” mean?
@@ -114,7 +108,7 @@ Type: recall
 Q: What does the idiom “cut corners” mean?
 A: To do something cheaply or carelessly to save time or money.
 Choices: To accept the consequences of your actions. ; Something that seems bad but turns out good.
-Why: Example: The builders cut corners on safety. Critical.
+Why: Example: The builders cut corners on safety.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Break the ice, Bite the bullet, Hit the nail on the head, Elephant in the room).

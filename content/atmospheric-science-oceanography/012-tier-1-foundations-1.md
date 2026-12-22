@@ -36,13 +36,7 @@ Rock cycle: Core geology.
 
 Seasons: Common misconception.
 
-Moon phases: Astronomy basics.
-
-Solar system: Basics.
-
 Water cycle: Earth systems.
-
-Atmosphere: Basics.
 
 ## Watch out for
 
@@ -83,13 +77,13 @@ Type: recall
 Q: What causes moon phases?
 A: The changing view of the Moon's sunlit half as it orbits Earth.
 Choices: Solar energy causing evaporation, condensation and precipitation. ; Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.
-Why: Astronomy basics. Blaming Earth's shadow.
+Why: Blaming Earth's shadow.
 
 Type: recall
 Q: What are the planets in order from the Sun?
 A: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.
 Choices: The changing view of the Moon's sunlit half as it orbits Earth. ; Earth's axial tilt, not distance from the Sun.
-Why: Basics. Forgetting dwarf planets are separate.
+Why: Forgetting dwarf planets are separate.
 
 Type: recall
 Q: What drives the water cycle?
@@ -100,7 +94,7 @@ Why: Earth systems. Thinking water is used up.
 Type: short
 Q: What gas makes up most of Earth's atmosphere?
 A: Nitrogen at about 78 percent.
-Why: Basics. Saying oxygen.
+Why: Saying oxygen.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Earth layers, Rock cycle, Seasons, Moon phases).

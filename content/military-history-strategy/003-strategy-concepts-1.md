@@ -9,8 +9,6 @@ visuals: photo:Combined arms | map:Germany | links
 
 In this lesson: Sun Tzu (deep dive), Clausewitz, Combined arms, Blitzkrieg (deep dive), Attrition, Logistics and Guerrilla warfare (deep dive).
 
-Famous battles, the ideas behind warfare, and how armies and navies have changed.
-
 ## The basic idea
 
 What is The Art of War? An ancient Chinese treatise by Sun Tzu stressing deception, preparation and winning without fighting.

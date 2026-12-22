@@ -34,8 +34,6 @@ Area and perimeter: Scaling effects are not linear.
 
 Pythagorean theorem: Using it for non-right triangles.
 
-Exponents: Saying 0.
-
 Logarithms: Confusing log with division.
 
 Area and perimeter: Doubling the area.
@@ -51,7 +49,7 @@ Why: It underlies distance and trigonometry. Using it for non-right triangles.
 Type: short
 Q: What does x^0 equal for x not zero?
 A: 1.
-Why: It keeps exponent rules consistent. Saying 0.
+Why: It keeps exponent rules consistent.
 
 Type: recall
 Q: What is a logarithm?

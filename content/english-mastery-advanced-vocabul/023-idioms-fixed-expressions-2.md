@@ -49,19 +49,11 @@ Throw in the towel: Example: After three attempts, he threw in the towel.
 
 ## Watch out for
 
-Back to square one: Informal.
-
 Burn the midnight oil: Slightly old-fashioned but common.
-
-Spill the beans: Informal.
 
 Under the weather: A polite understatement.
 
 Beat around the bush: Critical; informal.
-
-Go the extra mile: Praise.
-
-On the fence: Neutral.
 
 Throw in the towel: Boxing origin.
 
@@ -71,7 +63,7 @@ Type: recall
 Q: What does the idiom “back to square one” mean?
 A: Back at the beginning after a failure.
 Choices: To do something cheaply or carelessly to save time or money. ; To work or study late into the night.
-Why: Example: The deal collapsed, so we're back to square one. Informal.
+Why: Example: The deal collapsed, so we're back to square one.
 
 Type: recall
 Q: What does the idiom “burn the midnight oil” mean?
@@ -83,7 +75,7 @@ Type: short
 Q: What does the idiom “spill the beans” mean?
 A: To reveal a secret.
 Choices: To attract the most attention. ; Informed about what is happening.
-Why: Example: Who spilled the beans about the party? Informal.
+Why: Example: Who spilled the beans about the party?
 
 Type: short
 Q: What does the idiom “under the weather” mean?
@@ -101,13 +93,13 @@ Type: short
 Q: What does the idiom “go the extra mile” mean?
 A: To make more effort than expected.
 Choices: To understand the hidden meaning. ; Slightly ill.
-Why: Example: She always goes the extra mile for clients. Praise.
+Why: Example: She always goes the extra mile for clients.
 
 Type: short
 Q: What does the idiom “on the fence” mean?
 A: Undecided.
 Choices: To avoid the main point. ; To reveal a secret.
-Why: Example: I'm still on the fence about the offer. Neutral.
+Why: Example: I'm still on the fence about the offer.
 
 Type: short
 Q: What does the idiom “throw in the towel” mean?

@@ -82,14 +82,14 @@ Q: Which country is highlighted on the map?
 Map: Saint Vincent and the Grenadines
 A: Saint Vincent and the Grenadines
 Choices: Suriname ; Guyana ; Jamaica
-Why: Saint Vincent and the Grenadines shares no land border with any country; it is surrounded by sea.
+Why: Saint Vincent and the Grenadines has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Grenada
 A: Grenada
 Choices: Chile ; Belize ; Colombia
-Why: Grenada shares no land border with any country; it is surrounded by sea.
+Why: Grenada is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
@@ -105,7 +105,7 @@ Why: Saint Vincent and the Grenadines: 389 km². Grenada: 344 km². Saint Kitts 
 
 Type: explain
 Q: Describe where Saint Vincent and the Grenadines is and one thing that makes it distinctive.
-Model: Saint Vincent and the Grenadines shares no land border with any country; it is surrounded by sea. Its capital is Kingstown. Blue, gold and green stripes with three green diamonds.
+Model: Saint Vincent and the Grenadines has no land neighbours: every border is at sea. Its capital is Kingstown. Blue, gold and green stripes with three green diamonds.
 
 Type: short
 Q: Which is the smallest country in the Americas by area and population?

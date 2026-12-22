@@ -9,8 +9,6 @@ visuals: photo:Loyalism | map:France ; Canada | links
 
 In this lesson: Jacques Cartier, Champlain, New France, Plains of Abraham, Treaty of Paris, Quebec Act, Loyalists and War of 1812.
 
-How Canada formed, who governs it, and the land and peoples that shape it, from Indigenous nations and New France to Confederation and today.
-
 ## The basic idea
 
 What did Jacques Cartier do? Explored the St Lawrence for France in the 1530s.
@@ -51,13 +49,9 @@ War of 1812: It built identity.
 
 Jacques Cartier: Dating it to 1600s.
 
-Champlain: Naming Cartier.
-
 New France: Calling it British.
 
 Plains of Abraham: Saying France won.
-
-Treaty of Paris: Dating it to 1783.
 
 Quebec Act: Imposing British law.
 
@@ -78,7 +72,7 @@ Q: Who founded Quebec City?
 A: Samuel de Champlain in 1608.
 Also: Champlain
 Choices: 1980 and 1995. ; 1999.
-Why: It was a French settlement. Naming Cartier.
+Why: It was a French settlement.
 
 Type: recall
 Q: What was New France?
@@ -96,7 +90,7 @@ Type: short
 Q: What did the Treaty of Paris (1763) do?
 A: France ceded New France to Britain.
 Choices: 1905. ; Six.
-Why: It shaped Canadian history. Dating it to 1783.
+Why: It shaped Canadian history.
 
 Type: recall
 Q: What did the Quebec Act of 1774 do?

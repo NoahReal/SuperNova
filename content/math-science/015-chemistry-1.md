@@ -9,8 +9,6 @@ visuals: photo:Ion | links
 
 In this lesson: Element, Periodic table, Atomic number, Isotope, Ion, Molecule / compound, Ionic bond and Covalent bond.
 
-Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
-
 ## The basic idea
 
 Element: A substance made of one kind of atom; 118 known.
@@ -20,6 +18,8 @@ Periodic table: Elements arranged by atomic number; rows are periods, columns ar
 Atomic number: Number of protons; defines the element.
 
 Isotope: Same element with different neutron counts (e.g., carbon-12, carbon-14).
+
+## More to know
 
 Ion: Atom with a charge from gaining or losing electrons.
 

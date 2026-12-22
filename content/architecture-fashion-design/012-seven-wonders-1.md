@@ -9,8 +9,6 @@ visuals: photo:Hanging Gardens of Babylon | links
 
 In this lesson: Great Pyramid of Giza, Hanging Gardens of Babylon, Statue of Zeus at Olympia, Temple of Artemis, Mausoleum at Halicarnassus, Colossus of Rhodes and Lighthouse of Alexandria.
 
-Architectural styles and the architects behind them, world landmarks and the Seven Wonders, fashion houses and eras, and the principles of design.
-
 ## The basic idea
 
 Great Pyramid of Giza: Only one still standing.
@@ -20,6 +18,8 @@ Hanging Gardens of Babylon: Existence unproven.
 What is the list for Statue of Zeus at Olympia? Ancient.
 
 What is the list for Temple of Artemis? Ancient.
+
+## More to know
 
 Mausoleum at Halicarnassus: Destroyed; gave us the word "mausoleum.".
 

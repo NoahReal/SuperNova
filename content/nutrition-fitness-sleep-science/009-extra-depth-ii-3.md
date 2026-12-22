@@ -50,19 +50,9 @@ Cardio: Plus strength twice.
 
 BMR: Exercise calories.
 
-TDEE: Intake.
-
 Energy balance: Only exercise.
 
-Deficit: 2000.
-
 Progressive overload: Same weight.
-
-Hypertrophy: Cardio only.
-
-Rep ranges: 20.
-
-Cardio: 10.
 
 ## Questions
 
@@ -76,7 +66,7 @@ Type: short
 Q: What is TDEE?
 A: Total daily energy expenditure.
 Choices: Physical restoration and hormone release. ; Light, deep and REM.
-Why: BMR plus activity. Intake.
+Why: BMR plus activity.
 
 Type: short
 Q: What determines weight change?
@@ -88,7 +78,7 @@ Type: recall
 Q: How big a deficit supports steady loss?
 A: About 300 to 500 calories a day.
 Choices: Consistent times, dark cool room, limited screens. ; How quickly a food raises blood sugar.
-Why: Slow is sustainable. 2000.
+Why: Slow is sustainable.
 
 Type: short
 Q: What is progressive overload?
@@ -100,19 +90,19 @@ Type: short
 Q: What drives muscle growth?
 A: Mechanical tension, volume and adequate protein.
 Choices: Ones the body cannot make. ; The roughly 24-hour body clock.
-Why: Rest also matters. Cardio only.
+Why: Rest also matters.
 
 Type: short
 Q: What rep range suits strength?
 A: Lower reps with heavy loads.
 Choices: Under 10 percent of calories. ; Adaptation occurs during rest.
-Why: About 1 to 5. 20.
+Why: About 1 to 5.
 
 Type: recall
 Q: What are exercise guidelines?
 A: About 150 minutes of moderate activity weekly.
 Choices: About 2 to 3 litres of fluids daily. ; About 0.8 grams per kilogram for adults.
-Why: Plus strength twice. 10.
+Why: Plus strength twice.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (BMR, TDEE, Energy balance, Deficit).

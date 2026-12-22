@@ -10,8 +10,6 @@ photo_from: english-mastery-usage-collocatio/collocations-word-partne-1
 
 In this lesson: Make a decision, Do homework, Heavy rain, Take a risk, Pay attention, Reach a consensus, Draw a conclusion and Raise awareness.
 
-The small choices that mark a C2 speaker: the right word partner, the right near-synonym, and grammar that is precise rather than merely correct.
-
 ## The basic idea
 
 Which verb collocates with “a decision”: make or do? Make.

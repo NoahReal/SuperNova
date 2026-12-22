@@ -30,33 +30,13 @@ What did Glass-Steagall separate? Commercial and investment banking.
 
 Independence: Fee and relationship limits.
 
-SOX: 2002.
-
-PCAOB: Created by SOX.
-
 Big Four: Dominant firms.
-
-Forensic: Courts use it.
 
 Investment banking: M&A and underwriting.
 
-Glass-Steagall: 1933.
-
 ## Watch out for
 
-Independence: Not needed.
-
-SOX: Banks.
-
-PCAOB: Bank.
-
-Big Four: Goldman.
-
-Forensic: Tax.
-
 Investment banking: Taking deposits.
-
-Glass-Steagall: Auditing.
 
 ## Questions
 
@@ -64,31 +44,28 @@ Type: short
 Q: Why must auditors be independent?
 A: To keep opinions objective.
 Choices: Short-term financing until long-term funds arrive. ; Builds models and decks.
-Why: Fee and relationship limits. Not needed.
+Why: Fee and relationship limits.
 
 Type: recall
 Q: What did Sarbanes-Oxley do?
 A: Strengthened corporate governance and auditing after Enron.
 Choices: A presentation banks use to win mandates. ; Creating a new company by distributing shares to owners.
-Why: 2002. Banks.
 
 Type: recall
 Q: What is the PCAOB?
 A: The US regulator overseeing public company auditors.
 Choices: To give an opinion on whether financials are fairly presented. ; Buying securities from issuers to resell to investors.
-Why: Created by SOX. Bank.
 
 Type: short
 Q: Who are the Big Four?
 A: Deloitte, PwC, EY and KPMG.
 Choices: Make markets and execute client orders. ; Assumption the entity will continue operating.
-Why: Dominant firms. Goldman.
+Why: Dominant firms.
 
 Type: short
 Q: What is forensic accounting?
 A: Investigating financial records for fraud.
 Choices: Advises on deals and raises capital. ; Debt for highly indebted borrowers.
-Why: Courts use it. Tax.
 
 Type: short
 Q: What does investment banking do?
@@ -100,7 +77,6 @@ Type: short
 Q: What did Glass-Steagall separate?
 A: Commercial and investment banking.
 Choices: A deal raising acquirer EPS. ; An offer made without board approval.
-Why: 1933. Auditing.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Independence, SOX, PCAOB, Big Four).

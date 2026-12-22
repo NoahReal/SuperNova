@@ -52,17 +52,11 @@ Point to point: Hub model.
 
 Low-cost model: Cheap pilots.
 
-Fuel: Saying 5.
-
-Hedging: Guaranteeing profit.
-
 Labour: Saying minimal.
 
 Yield management: Fixed pricing.
 
 Fare buckets: Seat numbers.
-
-Overbooking: Greed only.
 
 ## Questions
 
@@ -82,13 +76,13 @@ Type: short
 Q: What share of airline costs is fuel?
 A: Roughly 20 to 30 percent.
 Choices: Maintenance, repair and overhaul. ; Adjusting prices by demand over time.
-Why: Hedging reduces volatility. Saying 5.
+Why: Hedging reduces volatility.
 
 Type: recall
 Q: Why do airlines hedge fuel?
 A: To lock in prices and cut volatility.
 Choices: Rights to land or take off at set times. ; Single aircraft type, quick turns, no frills and secondary airports.
-Why: It can lose if prices fall. Guaranteeing profit.
+Why: It can lose if prices fall.
 
 Type: recall
 Q: Why is labour a big cost?
@@ -112,7 +106,7 @@ Type: short
 Q: Why do airlines overbook?
 A: No-shows would otherwise leave empty seats.
 Choices: It preserves capital and adds flexibility. ; Domestic transport reserved for national carriers.
-Why: It manages risk. Greed only.
+Why: It manages risk.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Point to point, Low-cost model, Fuel, Hedging).

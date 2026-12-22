@@ -56,8 +56,6 @@ Capital gains: Taxing all.
 
 Dividend credit: Taxing dividends fully.
 
-Filing taxes: Using December.
-
 ## Questions
 
 Type: recall
@@ -100,7 +98,7 @@ Type: short
 Q: When is the Canadian tax deadline for most individuals?
 A: April 30.
 Choices: Assets minus liabilities. ; They compound against returns.
-Why: Late filing brings penalties. Using December.
+Why: Late filing brings penalties.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Rebalancing, Asset allocation, Tax deduction, Tax brackets).

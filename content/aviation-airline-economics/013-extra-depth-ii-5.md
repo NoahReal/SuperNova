@@ -48,8 +48,6 @@ Sustainable fuel: It cuts lifecycle emissions.
 
 ## Watch out for
 
-MRO: Management.
-
 Cargo: Separate fleets.
 
 Chapter 11: Poor planes.
@@ -62,15 +60,13 @@ Deregulation: Regulated fares.
 
 Air traffic control: Selling tickets.
 
-Sustainable fuel: Hydrogen.
-
 ## Questions
 
 Type: short
 Q: What does MRO stand for?
 A: Maintenance, repair and overhaul.
 Choices: Revenue per passenger kilometre. ; Airbus and Boeing.
-Why: It is a large industry. Management.
+Why: It is a large industry.
 
 Type: recall
 Q: Why is belly cargo useful?
@@ -112,7 +108,7 @@ Type: recall
 Q: What is SAF?
 A: Sustainable aviation fuel made from non-fossil sources.
 Choices: Pilots, crew and ground staff are numerous and skilled. ; Routes funnel through central airports to connect many cities.
-Why: It cuts lifecycle emissions. Hydrogen.
+Why: It cuts lifecycle emissions.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (MRO, Cargo, Chapter 11, Profit margin).

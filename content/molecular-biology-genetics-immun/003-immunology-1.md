@@ -9,8 +9,6 @@ visuals: photo:T cell | links
 
 In this lesson: Innate vs adaptive, Antibody, T cells, MHC, Clonal selection and Vaccination.
 
-From DNA to proteins to heredity to how your body recognizes and fights invaders.
-
 ## The basic idea
 
 What is the difference between innate and adaptive immunity? Innate is fast and general; adaptive is slower, specific and remembers.

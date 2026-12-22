@@ -9,8 +9,6 @@ visuals: cmap:Largest country ; Second-largest country ; Smallest country ; Most
 
 In this lesson: Largest country, Second-largest country, Smallest country, Most populous country, Least populous country, Most densely populated country, Largest continent and Smallest continent.
 
-All 197 countries with capitals, flags, size and population, plus world geography records. Learn by continent, then drill capitals and flags until automatic.
-
 ## The basic idea
 
 Largest country: About 17.1 million km², more than 1.7 times the size of Canada.
@@ -20,6 +18,8 @@ Second-largest country: About 9.98 million km²; also has the longest coastline 
 Smallest country: About 0.49 km², inside Rome.
 
 Most populous country: About 1.45 billion people, passing China in 2023.
+
+## More to know
 
 Least populous country: Fewer than 1,000 residents.
 

@@ -9,8 +9,6 @@ visuals: photo:Base load | links
 
 In this lesson: Grid, Baseload, Peaker, Frequency, Transmission, Interconnector, Load balancing and Blackout 2003.
 
-How electricity gets from plant to socket in real time, why grids sometimes fail, and why giant infrastructure projects usually run late and over budget.
-
 ## The basic idea
 
 What is an electrical grid? A network delivering electricity from producers to consumers.
@@ -33,15 +31,9 @@ What was the 2003 Northeast blackout? A cascading failure affecting Ontario and 
 
 Grid: Transmission and distribution.
 
-Baseload: Steady.
-
 Peaker: Gas turbines.
 
 Frequency: Europe uses 50.
-
-Transmission: Transformers.
-
-Interconnector: Resilience.
 
 Load balancing: Real time.
 
@@ -50,20 +42,6 @@ Blackout 2003: 50 million people.
 ## Watch out for
 
 Grid: Single plant.
-
-Baseload: Peak.
-
-Peaker: Baseload.
-
-Frequency: 100.
-
-Transmission: Low.
-
-Interconnector: Plant.
-
-Load balancing: Not needed.
-
-Blackout 2003: Texas.
 
 ## Questions
 
@@ -77,43 +55,40 @@ Type: recall
 Q: What is baseload power?
 A: Continuous minimum supply, such as nuclear or hydro.
 Choices: A 2011 earthquake and tsunami damaging reactors. ; A plant run only at high demand.
-Why: Steady. Peak.
 
 Type: recall
 Q: What is a peaker plant?
 A: A plant run only at high demand.
 Choices: A link between the Atlantic and Pacific. ; A route between the Mediterranean and Red Sea.
-Why: Gas turbines. Baseload.
+Why: Gas turbines.
 
 Type: short
 Q: What frequency does the North American grid use?
 A: 60 Hz.
 Choices: The world's tallest building, in Dubai. ; A large hydro station in Labrador.
-Why: Europe uses 50. 100.
+Why: Europe uses 50.
 
 Type: short
 Q: Why transmit at high voltage?
 A: It reduces losses over distance.
 Choices: Complexity, optimism bias and scope change. ; Levelized cost of electricity.
-Why: Transformers. Low.
 
 Type: recall
 Q: What is an interconnector?
 A: A link between grids for trading power.
 Choices: A huge hydro dam on the Brazil-Paraguay border. ; A cascading failure affecting Ontario and the US.
-Why: Resilience. Plant.
 
 Type: recall
 Q: Why must grids balance supply and demand?
 A: Imbalance changes frequency and can cause blackouts.
 Choices: A link between grids for trading power. ; A plant run only at high demand.
-Why: Real time. Not needed.
+Why: Real time.
 
 Type: recall
 Q: What was the 2003 Northeast blackout?
 A: A cascading failure affecting Ontario and the US.
 Choices: Linked Canada from coast to coast by 1885. ; A network delivering electricity from producers to consumers.
-Why: 50 million people. Texas.
+Why: 50 million people.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Grid, Baseload, Peaker, Frequency).

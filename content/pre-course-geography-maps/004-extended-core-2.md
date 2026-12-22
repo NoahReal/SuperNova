@@ -52,8 +52,6 @@ Time zones: It aligns clocks with the Sun.
 
 Compass rose: Assuming north is always up.
 
-Legend: Ignoring it.
-
 Contour lines: Reading them as roads.
 
 Thematic map: Treating it as a general reference map.
@@ -78,7 +76,7 @@ Type: recall
 Q: What does a map legend do?
 A: Explains the symbols and colours on the map.
 Choices: A narrow waterway joining two larger bodies of water. ; Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador.
-Why: It lets you read the map. Ignoring it.
+Why: It lets you read the map.
 
 Type: short
 Q: What do contour lines show?

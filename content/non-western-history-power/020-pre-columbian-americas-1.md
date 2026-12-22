@@ -9,8 +9,6 @@ visuals: photo:Teotihuacan | map:Mexico | links
 
 In this lesson: Olmec, Maya city-states, Teotihuacan, Aztec Triple Alliance, Conquest of Mexico and Inca Empire.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 Who were the Olmec? An early Mesoamerican culture (about 1200-400 BCE) known for colossal stone heads, often called the mother culture.

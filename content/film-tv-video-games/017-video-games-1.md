@@ -9,8 +9,6 @@ visuals: cmap:Pong ; Space Invaders ; Pac-Man ; Tetris ; Super Mario Bros. ; The
 
 In this lesson: Pong, Space Invaders, Pac-Man, Tetris, Super Mario Bros., The Legend of Zelda and Street Fighter II.
 
-The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
-
 ## The basic idea
 
 Pong: First commercially successful arcade game.
@@ -20,6 +18,8 @@ Space Invaders: Arcade boom.
 Pac-Man: Most famous arcade game.
 
 Tetris: Falling-block puzzle; one of the best-selling games ever.
+
+## More to know
 
 Super Mario Bros.: Saved the console industry after the 1983 crash.
 

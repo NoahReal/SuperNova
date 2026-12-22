@@ -30,37 +30,13 @@ What did the Emancipation Proclamation do? Declared enslaved people in rebel sta
 
 ## How it works
 
-Federalist: Hamilton, Madison and Jay.
-
-Marbury: 1803.
-
-Louisiana Purchase: Jefferson.
-
-Monroe Doctrine: 1823.
-
 Manifest destiny: 1840s.
-
-Missouri Compromise: 1820.
 
 Civil War: Slavery central.
 
-Emancipation: 1863.
-
 ## Watch out for
 
-Federalist: Anti.
-
-Marbury: Slavery.
-
-Louisiana Purchase: 1867.
-
-Monroe Doctrine: Imperial.
-
-Manifest destiny: Isolation.
-
 Missouri Compromise: Ended slavery.
-
-Civil War: 1812.
 
 Emancipation: Ended all slavery.
 
@@ -70,49 +46,45 @@ Type: short
 Q: What were the Federalist Papers?
 A: Essays supporting ratification of the Constitution.
 Choices: Segregation laws in the South. ; Citizenship and equal protection.
-Why: Hamilton, Madison and Jay. Anti.
 
 Type: short
 Q: What did Marbury v Madison establish?
 A: Judicial review.
 Choices: Two-thirds vote of both houses. ; Nine.
-Why: 1803. Slavery.
 
 Type: recall
 Q: What was the Louisiana Purchase?
 A: The 1803 acquisition from France doubling US size.
 Choices: The system electing the president by state electors. ; European colonization in the Americas was unwelcome.
-Why: Jefferson. 1867.
 
 Type: recall
 Q: What did the Monroe Doctrine declare?
 A: European colonization in the Americas was unwelcome.
 Choices: Rivalry between the US and USSR without direct war. ; A weak central government without taxing power.
-Why: 1823. Imperial.
 
 Type: recall
 Q: What was manifest destiny?
 A: The belief in US expansion across the continent.
 Choices: A weak central government without taxing power. ; The right to keep and bear arms.
-Why: 1840s. Isolation.
+Why: 1840s.
 
 Type: short
 Q: What did the Missouri Compromise do?
 A: Balanced slave and free states.
 Choices: Judicial review. ; The first ten amendments.
-Why: 1820. Ended slavery.
+Why: Ended slavery.
 
 Type: short
 Q: When was the US Civil War?
 A: 1861 to 1865.
 Choices: By state population. ; Each branch limits the others.
-Why: Slavery central. 1812.
+Why: Slavery central.
 
 Type: recall
 Q: What did the Emancipation Proclamation do?
 A: Declared enslaved people in rebel states free.
 Choices: The belief in US expansion across the continent. ; A weak central government without taxing power.
-Why: 1863. Ended all slavery.
+Why: Ended all slavery.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Federalist, Marbury, Louisiana Purchase, Monroe Doctrine).

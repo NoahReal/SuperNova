@@ -28,15 +28,11 @@ When hire a professional? For gas, major electrical and structural work.
 
 ## How it works
 
-Paint prep: Prep matters.
-
 Tool basics: Core set.
 
 Energy audit: Cheap gains.
 
 Thermostat: Saves money.
-
-Pest: Prevention first.
 
 Chimney: Yearly sweep.
 
@@ -44,19 +40,7 @@ DIY limits: Safety and code.
 
 ## Watch out for
 
-Paint prep: Skip.
-
-Tool basics: Chainsaw.
-
 Energy audit: Open windows.
-
-Thermostat: Raises.
-
-Pest: Spray only.
-
-Chimney: Never.
-
-DIY limits: Always DIY.
 
 ## Questions
 
@@ -64,13 +48,12 @@ Type: short
 Q: What is key to a good paint job?
 A: Cleaning, sanding and priming surfaces.
 Choices: Reduces heat and moisture buildup. ; Typically three to five years.
-Why: Prep matters. Skip.
 
 Type: recall
 Q: What basic tools suit a home kit?
 A: Hammer, screwdrivers, tape measure, level and pliers.
 Choices: A clean filter improves airflow and efficiency. ; For gas, major electrical and structural work.
-Why: Core set. Chainsaw.
+Why: Core set.
 
 Type: short
 Q: How reduce heating costs?
@@ -82,25 +65,24 @@ Type: short
 Q: How does a programmable thermostat save energy?
 A: It lowers heating when away.
 Choices: Removes groundwater from basements. ; Every one to three months.
-Why: Saves money. Raises.
+Why: Saves money.
 
 Type: recall
 Q: How reduce pests at home?
 A: Seal entry points and remove food sources.
 Choices: For hanging items where no stud exists. ; For gas, major electrical and structural work.
-Why: Prevention first. Spray only.
 
 Type: short
 Q: Why inspect chimneys?
 A: Creosote buildup causes fires.
 Choices: The system detected a fault. ; It keeps water out of walls.
-Why: Yearly sweep. Never.
+Why: Yearly sweep.
 
 Type: recall
 Q: When hire a professional?
 A: For gas, major electrical and structural work.
 Choices: A clean filter improves airflow and efficiency. ; Cuts power on ground faults for shock protection.
-Why: Safety and code. Always DIY.
+Why: Safety and code.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Paint prep, Tool basics, Energy audit, Thermostat).

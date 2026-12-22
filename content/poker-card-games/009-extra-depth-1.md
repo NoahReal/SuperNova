@@ -9,8 +9,6 @@ visuals: cmap:Hand ranking ; Royal flush ; Full house ; Pot odds ; Outs ; Rule o
 
 In this lesson: Hand ranking, Royal flush, Full house, Pot odds, Outs, Rule of 4 and 2, Position and Bluffing.
 
-Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.
-
 ## The basic idea
 
 Which is higher, a flush or a straight? A flush.
@@ -49,13 +47,9 @@ Bluffing: It needs credibility.
 
 ## Watch out for
 
-Hand ranking: Reversing them.
-
 Royal flush: Calling any flush.
 
 Full house: Mixing with two pair.
-
-Pot odds: Ignoring them.
 
 Outs: Counting all cards.
 
@@ -71,7 +65,7 @@ Type: short
 Q: Which is higher, a flush or a straight?
 A: A flush.
 Choices: The swings in results from luck. ; The casino's average advantage per bet.
-Why: Rankings go from high card to royal flush. Reversing them.
+Why: Rankings go from high card to royal flush.
 
 Type: recall
 Q: What is a royal flush?
@@ -89,7 +83,7 @@ Type: recall
 Q: What are pot odds?
 A: The ratio of the pot to the cost of a call.
 Choices: When the story fits the board and opponents can fold. ; Ace, king, queen, jack and ten of the same suit.
-Why: They guide calls. Ignoring them.
+Why: They guide calls.
 
 Type: short
 Q: What is an out?

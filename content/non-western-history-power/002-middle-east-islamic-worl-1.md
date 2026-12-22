@@ -9,8 +9,6 @@ visuals: cmap:Early caliphates ; House of Wisdom ; Ottoman Empire ; Oil and the 
 
 In this lesson: Early caliphates, House of Wisdom, Ottoman Empire and Oil and the modern Middle East.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 How did the Islamic caliphates expand so fast in the 7th century? Exhausted Byzantine and Persian empires, unified Arab armies and tolerant tax policy for conquered peoples.

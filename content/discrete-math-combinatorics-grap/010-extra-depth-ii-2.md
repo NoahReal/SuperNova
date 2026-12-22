@@ -48,10 +48,6 @@ Fibonacci: It appears in nature.
 
 ## Watch out for
 
-Factorial: Giving 25.
-
-Permutations with repeats: Using 120.
-
 Combinations: Ignoring the divisor.
 
 Binomial theorem: Forgetting coefficients.
@@ -70,13 +66,13 @@ Type: short
 Q: What is 5 factorial?
 A: 120.
 Choices: 1. ; 2 to the power n.
-Why: It counts arrangements. Giving 25.
+Why: It counts arrangements.
 
 Type: recall
 Q: How many arrangements of the word LEVEL?
 A: 30, which is 5 factorial divided by 2 factorial times 2 factorial.
 Choices: One where different inputs give different outputs. ; If tasks have m and n ways, doing both has m times n ways.
-Why: Repeats reduce count. Using 120.
+Why: Repeats reduce count.
 
 Type: recall
 Q: What is n choose k?

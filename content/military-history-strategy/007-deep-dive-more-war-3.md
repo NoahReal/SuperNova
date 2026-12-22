@@ -36,11 +36,7 @@ Cyber warfare: Attribution is hard.
 
 Drones: Lower risk to pilots.
 
-Hybrid warfare: Deniability.
-
 ## Watch out for
-
-Air power: Civilian cost.
 
 Logistics: Supply lines are vulnerable.
 
@@ -58,7 +54,7 @@ Type: short
 Q: What did strategic bombing aim to do?
 A: Break the enemy's economy and will.
 Choices: Armies cannot fight without supply. ; Preventing attack by threatening unacceptable retaliation.
-Why: Results mixed. Civilian cost.
+Why: Results mixed.
 
 Type: short
 Q: Why do logistics decide campaigns?
@@ -88,7 +84,7 @@ Type: recall
 Q: What is hybrid warfare?
 A: Combining military force with disinformation and economic pressure.
 Choices: Weaker side's stakes are higher and time favours them. ; It made castles vulnerable and favoured centralised states.
-Why: Deniability. Hard to respond.
+Why: Hard to respond.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Air power, Logistics, Intelligence in war, Cyber warfare).

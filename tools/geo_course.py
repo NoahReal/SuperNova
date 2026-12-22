@@ -46,7 +46,7 @@ def lst(xs): xs = list(xs); return xs[0] if len(xs) == 1 else ', '.join(xs[:-1])
 def nb(c): return [the(BY3[b]['n']) for b in c['borders'] if b in BY3]
 def where(c):
     if c['land']: return f"{c['n']} is landlocked, with no coastline, and borders {lst(nb(c))}."
-    if not c['borders']: return f"{c['n']} shares no land border with any country; it is surrounded by sea."
+    if not c['borders']: return [f"{c['n']} shares no land border with any country; it is surrounded by sea.", f"{c['n']} is an island nation, with no land borders.", f"{c['n']} has no land neighbours: every border is at sea."][len(c['n']) % 3]
     return f"{c['n']} borders {lst(nb(c))}."
 def say_lang(c): return f"Main language{'s' if len(c['lang']) > 1 else ''}: {lst(c['lang'][:4])}." if c['lang'] else ''
 def say_cur(c): return f"Currency: {lst(list(c['cur'].values())[:2])}." if c['cur'] else ''
@@ -84,6 +84,31 @@ UNITS = [('americas', 'Americas', ['North America', 'Central America', 'Caribbea
          ('africa', 'Africa', ['Northern Africa', 'Western Africa', 'Middle Africa', 'Eastern Africa', 'Southern Africa']),
          ('oceania', 'Oceania', ['Australia and New Zealand', 'Melanesia', 'Micronesia', 'Polynesia'])]
 REG = {'americas': 'Americas', 'europe': 'Europe', 'asia': 'Asia', 'africa': 'Africa', 'oceania': 'Oceania'}
+REGION_WHY = {
+ 'Northern America': "Three large countries cover most of the continent, and two of them share the world's longest international border.",
+ 'Central America': 'Seven countries make up the narrow land bridge between North and South America.',
+ 'Caribbean': 'Island nations whose languages still show who colonised them: Spanish, English, French and Dutch.',
+ 'South America': 'Twelve countries share a continent shaped by the Andes and the Amazon.',
+ 'Northern Europe': "The Nordic countries, the Baltic states and the British Isles: long coastlines, cold seas and some of the world's richest, most equal societies.",
+ 'Western Europe': "The heart of the European Union, with several of its founding members and largest economies.",
+ 'Central Europe': 'The lands between the Alps and the Baltic, where borders moved again and again in the 20th century.',
+ 'Southern Europe': 'Mediterranean countries where Greek and Roman civilisation began.',
+ 'Southeast Europe': 'The Balkans: a crossroads of empires, faiths and languages.',
+ 'Eastern Europe': "From Russia, the world's largest country, to the countries that left the Soviet Union in 1991.",
+ 'Western Asia': "Where the first farms, cities and writing appeared, and where much of the world's oil lies today.",
+ 'Central Asia': 'Former Soviet republics along the old Silk Road, far from any ocean.',
+ 'Southern Asia': "Home to about a quarter of the world's people, with India at its centre.",
+ 'Eastern Asia': "China, Japan and the Koreas: some of the world's oldest states and biggest economies.",
+ 'South-Eastern Asia': "Peninsulas and thousands of islands between the Indian and Pacific Oceans, on some of the world's busiest shipping lanes.",
+ 'Northern Africa': 'Countries along the Mediterranean and the Sahara, closely tied to Europe and the Arab world.',
+ 'Western Africa': "Africa's western bulge, from the Sahel to the Gulf of Guinea, including its most populous country, Nigeria.",
+ 'Middle Africa': "The Congo Basin, with the world's second-largest rainforest.",
+ 'Eastern Africa': 'The Great Rift Valley and the Horn of Africa, where many of the oldest fossils of human ancestors were found.',
+ 'Southern Africa': 'Countries rich in minerals, from diamonds to platinum, with South Africa the largest economy.',
+ 'Australia and New Zealand': 'Australia is a whole continent; New Zealand, about 2,000 km to the south-east, is two main islands and many small ones.',
+ 'Melanesia': 'Islands north-east of Australia; Papua New Guinea alone has more than 800 languages.',
+ 'Micronesia': 'Thousands of tiny islands scattered across the western Pacific.',
+ 'Polynesia': 'A huge triangle of Pacific islands, settled by some of history\'s greatest ocean navigators.'}
 used = set()
 for uid, uname, subs in UNITS:
     allsubs = subs + sorted({c['sub'] for c in C if c['reg'] == REG[uid]} - set(subs))
@@ -99,7 +124,7 @@ for uid, uname, subs in UNITS:
             lid = re.sub(r'[^a-z0-9]+', '-', sub.lower()).strip('-') + (f'-{gi + 1}' if len(groups) > 1 else '')
             title = f"{sub}{part}: {lst([c['n'].split(' (')[0] for c in g])}"
             total = len(cs)
-            why = [f"{sub}: {total} {'country' if total == 1 else 'countries'}" + (f", the {'largest' if gi == 0 else 'next'} {len(g)} here." if len(groups) > 1 else ".") + " Learn each flag, capital and place on the map."]
+            why = [f"{sub}: {total} {'country' if total == 1 else 'countries'}" + (f", the {'largest' if gi == 0 else 'next'} {len(g)} here." if len(groups) > 1 else ".") + (" " + REGION_WHY[sub] if sub in REGION_WHY else "")]
             FLAGWORDS = re.compile(r'\b(stripes?|bands?|stars?|cross|crescent|triangle|emblem|canton|chevron|tricolou?r|red|white|blue|green|yellow|gold|black)\b', re.I)
             def line(c):
                 bits = [f"Capital {c['cap']}", f"{ordinal(RANK[c['n']])} largest country", ' and '.join(c['lang'][:2]) if c['lang'] else '', list(c['cur'].values())[0] if c['cur'] else '',
@@ -137,7 +162,7 @@ def pattern(unit, lid, title, full, why, idea, qname, explain):
     odd = random.choice(rest)
     if len(cs) >= 3: qs.append({'q': f"Which of these does NOT belong in this lesson's group: {lst(sorted([cs[1]['n'], cs[2]['n'], odd['n']]))}?", 'a': odd['n'], 'ch': [cs[1]['n'], cs[2]['n']], 'why': f"{odd['n']} is not one of them; {cs[1]['n']} and {cs[2]['n']} are."})
     write(unit, lid, title, [flagvis(cs), mapvis(cs), 'links'], [('Why it matters', [why]), ('The basic idea', [idea]), ('How it works', [where(c) for c in cs[:6]]), ('Going deeper', deeper),
-          ('In context', ['Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.'])], qs, explain)
+          ('In context', [f"Of these, {cs[0]['n']} is the largest, at {area(cs[0])}, and {cs[-1]['n']} the smallest, at {area(cs[-1])}." + (f" {lst(sorted({c['reg'] for c in full}))} each have at least one." if len({c['reg'] for c in full}) > 1 else f" All of them are in {full[0]['reg']}.")])], qs, explain)
 
 big = sorted(C, key=lambda c: -c['area'])
 pattern('patterns', 'largest', 'The largest countries', big[:8], 'Eight countries cover about half of the world\'s land. Knowing them gives you the outline of the world map.',

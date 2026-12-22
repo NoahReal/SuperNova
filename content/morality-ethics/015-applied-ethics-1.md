@@ -9,8 +9,6 @@ visuals: photo:Assisted suicide | map:Canada | links
 
 In this lesson: Medical assistance in dying (MAID), Abortion, Capital punishment, Animal testing, Eating meat, Gene editing (CRISPR) and AI and automation ethics.
 
-How people have reasoned about right and wrong: the major ethical theories, famous thought experiments, live moral debates (with each side's strongest case) and the vocabulary of moral philosophy.
-
 ## The basic idea
 
 Medical assistance in dying (MAID): Supporters stress autonomy and relief from suffering; critics stress sanctity of life and risk to vulnerable people. Legal in Canada since 2016.
@@ -20,6 +18,8 @@ Abortion: Positions emphasize fetal moral status, bodily autonomy, or gradual vi
 Capital punishment: Supporters cite retribution and deterrence; critics cite wrongful convictions, inequity and human dignity.
 
 Animal testing: Some say benefits outweigh costs under welfare rules; others say animals' rights forbid it.
+
+## More to know
 
 Eating meat: Arguments from animal suffering and the environment versus tradition, nutrition and cultural practice.
 

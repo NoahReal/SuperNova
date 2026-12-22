@@ -55,11 +55,7 @@ The last straw: From the saying about the straw that broke the camel's back.
 
 Devil's advocate: A polite way to challenge without offending.
 
-In the loop: Business-casual.
-
 Pull strings: Suggests unfairness.
-
-Cold turkey: Informal.
 
 Par for the course: Golf origin; often resigned.
 
@@ -89,7 +85,7 @@ Type: short
 Q: What does the idiom “in the loop” mean?
 A: Informed about what is happening.
 Choices: Normal and expected. ; To attract the most attention.
-Why: Example: Keep me in the loop. Business-casual.
+Why: Example: Keep me in the loop.
 
 Type: recall
 Q: What does the idiom “pull strings” mean?
@@ -101,7 +97,7 @@ Type: recall
 Q: What does the idiom “go cold turkey” mean?
 A: To stop a habit suddenly and completely.
 Choices: To argue the opposing view to test an idea. ; To accept the consequences of your actions.
-Why: Example: He quit smoking cold turkey. Informal.
+Why: Example: He quit smoking cold turkey.
 
 Type: short
 Q: What does the idiom “par for the course” mean?

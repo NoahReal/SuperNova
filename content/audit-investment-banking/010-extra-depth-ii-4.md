@@ -30,29 +30,15 @@ What is a fairness opinion? A bank's view that deal price is fair financially.
 
 M&A advisory: Fee on success.
 
-Underwriting: Takes risk.
-
 Bookbuilding: Price discovery.
 
 Greenshoe: About 15 percent.
 
 Roadshow: Gauges demand.
 
-Pitchbook: Marketing.
-
 Fairness opinion: Board uses it.
 
 ## Watch out for
-
-M&A advisory: Lending.
-
-Underwriting: Auditing.
-
-Bookbuilding: Fixed.
-
-Greenshoe: Discount.
-
-Roadshow: Press.
 
 Pitchbook: Audit file.
 
@@ -64,37 +50,36 @@ Type: recall
 Q: What does an M&A advisor do?
 A: Helps buyers or sellers structure and negotiate deals.
 Choices: The US regulator overseeing public company auditors. ; Strengthened corporate governance and auditing after Enron.
-Why: Fee on success. Lending.
+Why: Fee on success.
 
 Type: recall
 Q: What is underwriting?
 A: Buying securities from issuers to resell to investors.
 Choices: The risk of issuing a wrong opinion. ; To prevent one person controlling a transaction.
-Why: Takes risk. Auditing.
 
 Type: recall
 Q: What is bookbuilding?
 A: Collecting investor orders to set an IPO price.
 Choices: A clean opinion that statements are fairly presented. ; Helps buyers or sellers structure and negotiate deals.
-Why: Price discovery. Fixed.
+Why: Price discovery.
 
 Type: recall
 Q: What is a greenshoe?
 A: An option to sell extra shares to stabilize IPO prices.
 Choices: EPS accretion or dilution after a deal. ; The auditor could not obtain enough evidence.
-Why: About 15 percent. Discount.
+Why: About 15 percent.
 
 Type: short
 Q: What is an IPO roadshow?
 A: Presentations to investors before pricing.
 Choices: Pressure, opportunity and rationalization. ; Short-term financing until long-term funds arrive.
-Why: Gauges demand. Press.
+Why: Gauges demand.
 
 Type: recall
 Q: What is a pitchbook?
 A: A presentation banks use to win mandates.
 Choices: The auditor could not obtain enough evidence. ; The US regulator overseeing public company auditors.
-Why: Marketing. Audit file.
+Why: Audit file.
 
 Type: recall
 Q: What is a fairness opinion?

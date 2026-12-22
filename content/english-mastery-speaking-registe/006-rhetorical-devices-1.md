@@ -9,8 +9,6 @@ visuals: photo:Metaphor | links
 
 In this lesson: Metaphor, Simile, Hyperbole, Understatement, Litotes, Irony, Oxymoron and Alliteration.
 
-The skills that make you sound like a C2 speaker: connecting ideas, choosing register, hedging and disagreeing diplomatically, using rhetorical devices, and pronouncing difficult words correctly.
-
 ## The basic idea
 
 What is a metaphor? A figure of speech that describes something as being something else.

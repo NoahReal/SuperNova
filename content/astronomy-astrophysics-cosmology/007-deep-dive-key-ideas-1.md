@@ -9,8 +9,6 @@ visuals: photo:Stellar evolution | links
 
 In this lesson: Light-year, Stellar life, Main sequence, Redshift, Big Bang, Dark matter, Exoplanets and Seasons.
 
-From the Sun and stars to black holes and the fate of the universe.
-
 ## The basic idea
 
 What is a light-year? The distance light travels in one year, about 9.46 trillion km.

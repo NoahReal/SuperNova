@@ -9,8 +9,6 @@ visuals: photo:Boiling point | links
 
 In this lesson: Boiling point, Freezing, Altitude cooking, Pressure cooker, Salt on roads, Soap, Surface tension and Capillary action.
 
-How batteries, plastics, rust, refrigerators, lenses and speakers actually work.
-
 ## The basic idea
 
 At what temperature does water boil at sea level? 100 degrees Celsius.
@@ -45,11 +43,7 @@ Soap: It lifts grease.
 
 Surface tension: It lets insects walk on water.
 
-Capillary action: Plants use it.
-
 ## Watch out for
-
-Boiling point: Using 90.
 
 Freezing: Saying it shrinks.
 
@@ -71,7 +65,7 @@ Type: short
 Q: At what temperature does water boil at sea level?
 A: 100 degrees Celsius.
 Choices: They extend stopping time, reducing force. ; Chemical reactions move electrons between terminals.
-Why: Pressure changes it. Using 90.
+Why: Pressure changes it.
 
 Type: short
 Q: What happens to water as it freezes?
@@ -113,7 +107,7 @@ Type: recall
 Q: What is capillary action?
 A: Liquid rising in narrow tubes due to adhesion and cohesion.
 Choices: No, all fall at the same rate. ; The tendency of liquid surfaces to resist stretching.
-Why: Plants use it. Blaming pumps.
+Why: Blaming pumps.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Boiling point, Freezing, Altitude cooking, Pressure cooker).

@@ -55,8 +55,6 @@ Enterprise value: Using equity value only.
 
 DCF: Using undiscounted sums.
 
-Terminal value: Ignoring it.
-
 Annuity: Treating payments as one lump.
 
 Perpetuity: Believing infinite payments have infinite value.
@@ -91,7 +89,7 @@ Type: recall
 Q: What is terminal value?
 A: The value of cash flows beyond the forecast period.
 Choices: An obligation to buy or sell an asset at a set price on a future date. ; Days to turn inventory into cash, net of payables.
-Why: It is often most of the value. Ignoring it.
+Why: It is often most of the value.
 
 Type: recall
 Q: What is an annuity?

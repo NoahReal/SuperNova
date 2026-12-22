@@ -9,8 +9,6 @@ visuals: cmap:Windowing ; Blockbuster math ; Streaming economics ; Music royalti
 
 In this lesson: Windowing, Blockbuster math, Streaming economics, Music royalties and Franchise IP.
 
-How leagues, broadcasters, studios and streamers actually make and move money.
-
 ## The basic idea
 
 Why do movies appear in cinemas before streaming? Release windows sequence formats to maximise revenue from each audience tier.

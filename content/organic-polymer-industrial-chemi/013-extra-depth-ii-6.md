@@ -20,43 +20,13 @@ What does mass spectrometry measure? Mass-to-charge ratio of ions.
 
 What are petrochemicals? Chemicals derived from oil and gas.
 
+## More to know
+
 Why is ethylene a key feedstock? It builds many plastics and chemicals.
 
 What are ammonium nitrate's risks? It is an oxidizer that can explode.
 
 What makes cement set? Hydration reactions with water.
-
-## How it works
-
-Pharma synthesis: Synthesis.
-
-Spectroscopy: Analysis.
-
-Mass spec: Identification.
-
-Petrochemicals: Plastics.
-
-Ethylene: Largest.
-
-Fertilizer: Beirut 2020.
-
-Concrete chemistry: Curing.
-
-## Watch out for
-
-Pharma synthesis: Colour.
-
-Spectroscopy: Mass.
-
-Mass spec: Colour.
-
-Petrochemicals: Metals.
-
-Ethylene: Minor.
-
-Fertilizer: Safe.
-
-Concrete chemistry: Drying.
 
 ## Questions
 
@@ -64,43 +34,36 @@ Type: recall
 Q: Why use protecting groups?
 A: To shield a functional group during a reaction.
 Choices: A compound with a nitrogen group derived from ammonia. ; An atom group giving a molecule characteristic reactions.
-Why: Synthesis. Colour.
 
 Type: recall
 Q: What does NMR reveal?
 A: The structure of molecules via hydrogen environments.
 Choices: Compounds from acids and alcohols, often fruity. ; An atom group giving a molecule characteristic reactions.
-Why: Analysis. Mass.
 
 Type: short
 Q: What does mass spectrometry measure?
 A: Mass-to-charge ratio of ions.
 Choices: One enantiomer was harmful. ; Linking small monomers into long chains.
-Why: Identification. Colour.
 
 Type: short
 Q: What are petrochemicals?
 A: Chemicals derived from oil and gas.
 Choices: Linking small monomers into long chains. ; Hydration reactions with water.
-Why: Plastics. Metals.
 
 Type: short
 Q: Why is ethylene a key feedstock?
 A: It builds many plastics and chemicals.
 Choices: One enantiomer was harmful. ; Linking small monomers into long chains.
-Why: Largest. Minor.
 
 Type: recall
 Q: What are ammonium nitrate's risks?
 A: It is an oxidizer that can explode.
 Choices: To shield a functional group during a reaction. ; A polymer plus small molecules like water.
-Why: Beirut 2020. Safe.
 
 Type: short
 Q: What makes cement set?
 A: Hydration reactions with water.
 Choices: It builds many plastics and chemicals. ; Heating rubber with sulphur for strength.
-Why: Curing. Drying.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Pharma synthesis, Spectroscopy, Mass spec, Petrochemicals).

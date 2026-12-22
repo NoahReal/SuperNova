@@ -47,7 +47,7 @@ Spain: capital Madrid, 505,992 km², in Southern Europe.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, Argentina is the largest, at 2,780,400 km², and Spain the smallest, at 505,992 km². Africa, Americas and Europe each have at least one.
 
 ## Questions
 

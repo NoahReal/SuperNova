@@ -10,8 +10,6 @@ photo_from: logic-iq-training/quantitative-reasoning-1
 
 In this lesson: Percent of, Ratio split, Speed, Percent up and down, Work rate, Average speed, Compound interest and Coin flips.
 
-Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
-
 ## The basic idea
 
 What is 20 percent of 150? 30.

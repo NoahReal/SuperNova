@@ -44,25 +44,11 @@ Seasoned offering: It dilutes holders.
 
 Working capital: It measures liquidity.
 
-Cash cycle: Shorter is better.
-
 ## Watch out for
-
-Dividends: Yield.
-
-Buybacks: Dilute.
-
-Signalling: Growth.
 
 IPO: A merger.
 
-Underwriter: Audits.
-
-Seasoned offering: IPO.
-
 Working capital: Total equity.
-
-Cash cycle: Longer.
 
 ## Questions
 
@@ -71,19 +57,19 @@ Q: What is the dividend payout ratio?
 A: Dividends as a share of earnings.
 Also: Dividends
 Choices: Time to recover the initial investment. ; Testing how outputs change with inputs.
-Why: It shows distribution policy. Yield.
+Why: It shows distribution policy.
 
 Type: recall
 Q: Why do firms repurchase shares?
 A: To return cash and raise per-share metrics.
 Choices: New shares issued by a listed company. ; Firms prefer internal funds, then debt, then equity.
-Why: Flexible vs dividends. Dilute.
+Why: Flexible vs dividends.
 
 Type: short
 Q: What does a dividend cut signal?
 A: Possible trouble.
 Choices: Time to recover the initial investment. ; The discount rate making NPV zero.
-Why: Markets react. Growth.
+Why: Markets react.
 
 Type: recall
 Q: What is an IPO?
@@ -95,13 +81,13 @@ Type: short
 Q: What does an underwriter do?
 A: Prices and sells new securities.
 Choices: Managers' interests diverge from owners'. ; Sensitivity to market movements.
-Why: It takes risk. Audits.
+Why: It takes risk.
 
 Type: recall
 Q: What is a seasoned equity offering?
 A: New shares issued by a listed company.
 Choices: First sale of shares to the public. ; Capital structure does not affect firm value.
-Why: It dilutes holders. IPO.
+Why: It dilutes holders.
 
 Type: short
 Q: What is working capital?
@@ -113,7 +99,6 @@ Type: recall
 Q: What is the cash conversion cycle?
 A: Days to turn inventory into cash received.
 Choices: Capital structure does not affect firm value. ; To reduce the effect of exchange rate swings.
-Why: Shorter is better. Longer.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Dividends, Buybacks, Signalling, IPO).

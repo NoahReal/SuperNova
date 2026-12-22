@@ -38,8 +38,6 @@ Closed leagues: It protects franchise value.
 
 Box office: It measures popularity.
 
-Streaming economics: Content is costly.
-
 Music industry: Artists earn little per stream.
 
 ## Watch out for
@@ -94,7 +92,7 @@ Type: short
 Q: Why do streamers invest in original content?
 A: It attracts and retains subscribers.
 Choices: Adjusting prices based on demand. ; Organized competitive video gaming.
-Why: Content is costly. Assuming profit comes first.
+Why: Assuming profit comes first.
 
 Type: recall
 Q: How do streaming royalties work?

@@ -9,8 +9,6 @@ visuals: photo:De Morgan's laws | links
 
 In this lesson: Truth tables, Conditional logic, De Morgan's laws (deep dive), Syllogism (deep dive), Inductive strength and Occam's razor (deep dive).
 
-The toolkit for thinking clearly: argument structure, formal logic, the razors that cut away weak explanations, and how to judge scientific evidence.
-
 ## The basic idea
 
 What does a truth table show? The truth value of a compound statement for all combinations of inputs.

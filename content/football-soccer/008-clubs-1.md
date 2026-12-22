@@ -9,8 +9,6 @@ visuals: cmap:Manchester United ; Manchester City ; Liverpool ; Arsenal ; Chelse
 
 In this lesson: Manchester United, Manchester City, Liverpool, Arsenal, Chelsea, Tottenham Hotspur, Newcastle United, Aston Villa, West Ham United, Everton, Leeds United, Nottingham Forest, Brighton & Hove Albion, Crystal Palace, Fulham, Wolverhampton Wanderers, Leicester City, Brentford and Sunderland.
 
-The world's most popular sport, played by 11 a side on a grass pitch. Club football runs through national leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) and continental cups led by the UEFA Champions League. International football peaks with the FIFA World Cup every four years; Spain won the 2026 edition. Learn the giant clubs and their rivalries first, then the all-time greats, then the trophy history.
-
 ## The basic idea
 
 Manchester United: England's most successful club of the Premier League era under Sir Alex Ferguson, with 20 league titles and three European Cups.
@@ -32,6 +30,8 @@ Aston Villa: Birmingham club that won the 1982 European Cup, one of only a handf
 West Ham United: East London club known as "the Academy of Football" for producing players like Bobby Moore. Won the 2023 Europa Conference League.
 
 Everton: Merseyside club and Liverpool's neighbours, with one of the longest unbroken spells in England's top flight.
+
+## More to know
 
 Leeds United: Yorkshire giant that dominated English football under Don Revie in the late 1960s-70s. Known for a huge, loyal fanbase and frequent swings between divisions.
 

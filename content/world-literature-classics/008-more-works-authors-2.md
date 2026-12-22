@@ -56,8 +56,6 @@ Dante: Confusing with Paradise Lost.
 
 Boccaccio: Placing it in the Renaissance proper.
 
-Chaucer: Naming Shakespeare.
-
 Beowulf: Calling it Middle English.
 
 Cervantes: Crediting Lope de Vega.
@@ -94,7 +92,7 @@ Type: recall
 Q: What is The Canterbury Tales?
 A: Stories told by pilgrims on the way to Canterbury.
 Choices: The wrath of Achilles during the Trojan War. ; Jay Gatsby's pursuit of wealth and love in the 1920s.
-Why: It is a landmark of English. Naming Shakespeare.
+Why: It is a landmark of English.
 
 Type: short
 Q: What language is Beowulf in?

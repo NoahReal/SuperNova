@@ -9,8 +9,6 @@ visuals: photo:Cyrus the Great | map:Egypt | links
 
 In this lesson: Hammurabi, Ramesses II, Tutankhamun, Cleopatra VII, Moses, Cyrus the Great, Confucius and Siddhartha Gautama (the Buddha).
 
-From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
-
 ## The basic idea
 
 Hammurabi: Created one of the first written law codes.
@@ -20,6 +18,8 @@ Ramesses II: Great builder (Abu Simbel) and warrior.
 Tutankhamun: Minor king made famous by his intact tomb (found 1922).
 
 Cleopatra VII: Last active pharaoh; allied with Caesar and Mark Antony.
+
+## More to know
 
 Moses: Led the Israelites out of Egypt in the biblical account.
 

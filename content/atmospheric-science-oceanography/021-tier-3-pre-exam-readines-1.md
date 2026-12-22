@@ -28,12 +28,6 @@ Which energy sources are renewable? Solar, wind, hydro and geothermal.
 
 ## How it works
 
-Geologic time: Scale.
-
-Universe age: Cosmology.
-
-Big Bang: Cosmology.
-
 Evidence for tectonics: Scientific reasoning.
 
 Climate vs weather: Common confusion.
@@ -60,18 +54,18 @@ Type: short
 Q: How old is Earth?
 A: About 4.5 billion years.
 Choices: Climate is long-term, weather is short-term. ; Solar, wind, hydro and geothermal.
-Why: Scale. Confusing with the universe's age.
+Why: Confusing with the universe's age.
 
 Type: short
 Q: How old is the universe?
 A: About 13.8 billion years.
 Choices: Climate is long-term, weather is short-term. ; Matching fossils, coastlines and sea-floor spreading.
-Why: Cosmology. Mixing with Earth's age.
+Why: Mixing with Earth's age.
 
 Type: recall
 Q: What does the Big Bang theory describe?
 A: The expansion of the universe from an extremely hot, dense early state.
-Why: Cosmology. Thinking it was an explosion in space.
+Why: Thinking it was an explosion in space.
 
 Type: short
 Q: What evidence supports continental drift?

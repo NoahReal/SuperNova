@@ -9,8 +9,6 @@ visuals: photo:Tit for tat | links
 
 In this lesson: Prisoner's dilemma, Nash equilibrium, Dominant strategy, Zero-sum game, Tit for tat and Chicken game.
 
-How to choose well under uncertainty and how rational players behave in strategic situations.
-
 ## The basic idea
 
 What is the prisoner's dilemma? Each player's best choice is to defect, though mutual cooperation gives a better outcome.

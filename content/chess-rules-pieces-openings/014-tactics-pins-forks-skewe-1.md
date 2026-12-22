@@ -9,8 +9,6 @@ visuals: photo:Pin | links
 
 In this lesson: Knight fork, Pin, Skewer, Discovered attack and Double check.
 
-Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
-
 ## The basic idea
 
 What is a fork and how does a knight deliver one? One piece attacks two or more enemy pieces at once so the opponent can save only one.

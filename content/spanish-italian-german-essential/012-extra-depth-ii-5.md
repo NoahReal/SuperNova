@@ -50,10 +50,6 @@ Italian ch: Chi sounds like key.
 
 Cognates: False friends.
 
-False friends: Embarrassed.
-
-Rolled R: Silent.
-
 Spanish J: Like English j.
 
 German W: Like w.
@@ -76,13 +72,13 @@ Type: recall
 Q: What is a false friend?
 A: A word that looks similar but means something different.
 Choices: A verb whose action returns to the subject. ; The conjugated verb is the second element in a main clause.
-Why: Embarazada means pregnant. Embarrassed.
+Why: Embarazada means pregnant.
 
 Type: short
 Q: What is the rolled r in Spanish and Italian?
 A: A trilled consonant.
 Choices: Thank you in Spanish. ; Yes, masculine or feminine.
-Why: It is a sound feature. Silent.
+Why: It is a sound feature.
 
 Type: short
 Q: How is j pronounced in Spanish?

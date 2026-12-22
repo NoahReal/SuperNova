@@ -9,8 +9,6 @@ visuals: cmap:Leif Erikson ; Marco Polo ; Ibn Battuta ; Zheng He ; Christopher C
 
 In this lesson: Leif Erikson, Marco Polo, Ibn Battuta, Zheng He, Christopher Columbus, John Cabot and Vasco da Gama.
 
-The texture of history: speeches and quotes that moved people, inventions that changed daily life, how warfare evolved, disasters and pandemics, and the explorers who mapped the world.
-
 ## The basic idea
 
 Leif Erikson: Reached Newfoundland (Vinland).
@@ -20,6 +18,8 @@ Marco Polo: Travelled to Kublai Khan's China.
 Ibn Battuta: Travelled about 120,000 km across the Islamic world.
 
 Zheng He: Treasure fleets reached East Africa.
+
+## More to know
 
 Christopher Columbus: Reached the Caribbean.
 

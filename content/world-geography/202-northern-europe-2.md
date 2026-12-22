@@ -7,7 +7,7 @@ visuals: flags:ie=Ireland;lt=Lithuania;lv=Latvia;ee=Estonia;dk=Denmark | map:Ire
 
 ## Why it matters
 
-Northern Europe: 10 countries, the next 5 here. Learn each flag, capital and place on the map.
+Northern Europe: 10 countries, the next 5 here. The Nordic countries, the Baltic states and the British Isles: long coastlines, cold seas and some of the world's richest, most equal societies.
 
 ## The countries
 

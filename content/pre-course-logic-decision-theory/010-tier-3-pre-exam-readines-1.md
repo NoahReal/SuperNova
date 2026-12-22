@@ -25,8 +25,6 @@ What is a Nash equilibrium? A set of strategies where no player gains by changin
 
 Bayesian updating: Probability questions.
 
-Straw man: Debate analysis.
-
 Framing effects: Behavioural decision topics.
 
 Nash equilibrium: Strategic interaction.
@@ -53,7 +51,7 @@ Type: recall
 Q: What is a straw man?
 A: Misrepresenting an opponent's argument to refute it easily.
 Choices: Combine the prior with the likelihood to form a posterior. ; A set of strategies where no player gains by changing alone.
-Why: Debate analysis. Failing to restate the claim fairly.
+Why: Failing to restate the claim fairly.
 
 Type: recall
 Q: Why can the same options be chosen differently?

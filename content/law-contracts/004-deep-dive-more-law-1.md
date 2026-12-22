@@ -9,8 +9,6 @@ visuals: photo:Specific performance | links
 
 In this lesson: Mens rea, Burden of proof, Parol evidence rule, Force majeure, Specific performance and Promissory estoppel.
 
-How lawyers analyze disputes, contracts and liability.
-
 ## The basic idea
 
 What is mens rea in criminal law? The guilty mind, or intent required for a crime.

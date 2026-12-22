@@ -9,8 +9,6 @@ visuals: photo:Cardiac cycle | links
 
 In this lesson: Cardiac cycle, Blood pressure, Pulmonary circulation, Gas exchange, Neuron, Synapse and Reflex arc.
 
-Body systems, how they work and what goes wrong.
-
 ## The basic idea
 
 What are the two phases of the cardiac cycle? Systole, when the heart contracts, and diastole, when it relaxes.
@@ -57,8 +55,6 @@ Neuron: Damage slows transmission.
 
 Synapse: Imbalances affect mood.
 
-Reflex arc: Protective.
-
 ## Questions
 
 Type: recall
@@ -101,7 +97,7 @@ Type: recall
 Q: What is a reflex arc?
 A: A fast pathway that acts without waiting for the brain.
 Choices: Hormones travel by blood and act slower but longer. ; Returns fluid to the blood and supports immune defence.
-Why: Spinal cord handles it. Protective.
+Why: Spinal cord handles it.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Cardiac cycle, Blood pressure, Pulmonary circulation, Gas exchange).

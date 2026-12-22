@@ -9,8 +9,6 @@ visuals: cmap:Australian system ; Compulsory voting ; Preferential voting ; Aust
 
 In this lesson: Australian system, Compulsory voting, Preferential voting, Australian Senate and Governor-General of Australia.
 
-Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
-
 ## The basic idea
 
 What type of government does Australia have? A constitutional monarchy with a federal parliamentary system.

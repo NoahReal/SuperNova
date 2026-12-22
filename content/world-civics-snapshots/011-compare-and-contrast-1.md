@@ -9,8 +9,6 @@ visuals: cmap:Parliament vs presidential ; Unitary vs federal ; Head of state vs
 
 In this lesson: Parliament vs presidential, Unitary vs federal, Head of state vs head of government, Proportional representation, Compulsory voting nations and Upper house selection.
 
-Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
-
 ## The basic idea
 
 What is the main difference between parliamentary and presidential systems? In parliamentary systems the executive comes from the legislature; in presidential systems it is separately elected.

@@ -9,8 +9,6 @@ visuals: cmap:ADR and occupancy ; Hotel management contracts ; Franchise fees ; 
 
 In this lesson: ADR and occupancy, Hotel management contracts, Franchise fees, Online travel agencies, Revenue management, Real estate cycle, Net operating income and Loan to value.
 
-Hotels, rents and property: the metrics, leverage and cycles behind the buildings around us.
-
 ## The basic idea
 
 How do you calculate RevPAR from ADR and occupancy? RevPAR equals average daily rate multiplied by occupancy rate.

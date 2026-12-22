@@ -45,8 +45,6 @@ Maslow vs Herzberg: Calling pay a motivator under Herzberg.
 
 Expectancy theory: Ignoring valence.
 
-Equity theory: Thinking only absolute pay matters.
-
 Tuckman stages: Skipping storming.
 
 Groupthink: Equating cohesion with always good.
@@ -71,7 +69,7 @@ Type: recall
 Q: What happens when someone feels under-rewarded relative to a peer?
 A: They seek to restore balance by reducing effort or seeking more rewards.
 Choices: Effort leads to performance, performance leads to rewards, and rewards are valued. ; Herzberg separates hygiene factors (prevent dissatisfaction) from motivators (create satisfaction).
-Why: Fairness and pay topics. Thinking only absolute pay matters.
+Why: Fairness and pay topics.
 
 Type: short
 Q: What are the stages of group development?

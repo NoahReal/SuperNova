@@ -9,8 +9,6 @@ visuals: photo:Filioque | map:Bulgaria ; Spain | links
 
 In this lesson: Charlemagne crowned, Filioque, Photian schism, Council of Constantinople IV (869-70), Cluniac reform, Great Schism of 1054, Investiture Controversy and First Crusade.
 
-Every ecumenical council and the major events that shaped Christianity, in order, with what each decided and why.
-
 ## The basic idea
 
 Why did Charlemagne's coronation in 800 matter? Pope Leo III crowned him emperor of the Romans, reviving the western empire and linking papacy and Frankish power.

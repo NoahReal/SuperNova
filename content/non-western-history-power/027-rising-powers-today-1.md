@@ -9,8 +9,6 @@ visuals: photo:Reform and opening up | map:Brazil ; Japan ; India ; China | link
 
 In this lesson: China's reform era, Shenzhen, India's 1991 reforms, Japan's postwar recovery and Brazil's rise.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 What did Deng Xiaoping's reforms do from 1978? Opened China to markets, special economic zones and foreign investment, lifting hundreds of millions from poverty.

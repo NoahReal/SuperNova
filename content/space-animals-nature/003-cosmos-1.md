@@ -9,8 +9,6 @@ visuals: photo:Observable universe | links
 
 In this lesson: Light-year, Galaxy, Andromeda, Observable universe, Star life cycle, Supernova, Neutron star and Black hole.
 
-The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
-
 ## The basic idea
 
 Light-year: About 9.46 trillion km.
@@ -20,6 +18,8 @@ Galaxy: Billions of stars bound by gravity; the Milky Way has 100–400 billion 
 Andromeda: Nearest large galaxy; will merge with the Milky Way in about 4–5 billion years.
 
 Observable universe: About 93 billion light-years across, with roughly 2 trillion galaxies.
+
+## More to know
 
 Star life cycle: Nebula → main sequence → red giant → white dwarf; massive stars go supernova → neutron star or black hole.
 

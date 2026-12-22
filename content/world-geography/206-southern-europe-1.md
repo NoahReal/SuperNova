@@ -7,7 +7,7 @@ visuals: flags:es=Spain;it=Italy;gr=Greece;pt=Portugal;cy=Cyprus | map:Spain ; I
 
 ## Why it matters
 
-Southern Europe: 9 countries, the largest 5 here. Learn each flag, capital and place on the map.
+Southern Europe: 9 countries, the largest 5 here. Mediterranean countries where Greek and Roman civilisation began.
 
 ## The countries
 

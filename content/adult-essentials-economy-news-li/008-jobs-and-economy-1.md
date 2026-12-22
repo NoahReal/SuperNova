@@ -9,8 +9,6 @@ visuals: photo:Gross domestic product | map:Canada | links
 
 In this lesson: GDP, Recession, Unemployment rate, Labour force participation, Employment insurance, Minimum wage and Productivity.
 
-What every adult should understand about money, prices, jobs, housing, trade, government finances and how to read the news and numbers without being fooled.
-
 ## The basic idea
 
 What is GDP? The total value of goods and services produced in a country in a period.

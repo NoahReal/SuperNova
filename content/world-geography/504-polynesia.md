@@ -7,7 +7,7 @@ visuals: flags:ws=Samoa;to=Tonga;tv=Tuvalu | map:Samoa ; Tonga | links
 
 ## Why it matters
 
-Polynesia: 3 countries. Learn each flag, capital and place on the map.
+Polynesia: 3 countries. A huge triangle of Pacific islands, settled by some of history's greatest ocean navigators.
 
 ## The countries
 
@@ -67,14 +67,14 @@ Q: Which country is highlighted on the map?
 Map: Samoa
 A: Samoa
 Choices: Nauru ; Tonga ; Palau
-Why: Samoa shares no land border with any country; it is surrounded by sea.
+Why: Samoa has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Tonga
 A: Tonga
 Choices: Australia ; Palau ; Marshall Islands
-Why: Tonga shares no land border with any country; it is surrounded by sea.
+Why: Tonga has no land neighbours: every border is at sea.
 
 Type: order
 Q: Put these countries in order from largest to smallest by area.
@@ -83,4 +83,4 @@ Why: Samoa: 2,842 km². Tonga: 747 km². Tuvalu: 26 km².
 
 Type: explain
 Q: Describe where Samoa is and one thing that makes it distinctive.
-Model: Samoa shares no land border with any country; it is surrounded by sea. Its capital is Apia. Polynesian island nation; skipped December 30, 2011 to move west of the date line.
+Model: Samoa has no land neighbours: every border is at sea. Its capital is Apia. Polynesian island nation; skipped December 30, 2011 to move west of the date line.

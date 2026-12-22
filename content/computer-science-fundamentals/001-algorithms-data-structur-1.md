@@ -53,8 +53,6 @@ Big O: Constant factors matter in practice.
 
 Binary search: Sorting first costs time.
 
-Sorting: Stability differs.
-
 Hash table: Worst case is slow and order is lost.
 
 Linked list vs array: Linked lists have poor cache behaviour.
@@ -83,7 +81,7 @@ Type: recall
 Q: What is the trade-off between quicksort and mergesort?
 A: Quicksort is usually faster in practice but has a bad worst case, mergesort is steady but needs extra memory.
 Choices: It picks a pivot, partitions elements around it and recurses on each side, average time is O(n log n). ; Shortest paths from a source to all nodes in a graph with non-negative edge weights.
-Why: Both average n log n. Stability differs.
+Why: Both average n log n.
 
 Type: recall
 Q: Why are hash tables fast on average?

@@ -9,8 +9,6 @@ visuals: photo:Cotton | links
 
 In this lesson: Rule of threes, Hypothermia, Shelter, Cotton, Fire, Water purification, Boiling and Dehydration.
 
-The first-minute decisions that save lives indoors and outdoors.
-
 ## The basic idea
 
 What is the survival rule of threes? Three minutes without air, three days without water, three weeks without food.
@@ -49,16 +47,6 @@ Dehydration: Drink early.
 
 ## Watch out for
 
-Rule of threes: Food first.
-
-Hypothermia: Overheating.
-
-Shelter: Food.
-
-Cotton: Warm.
-
-Fire: Water.
-
 Water purification: Looking at it.
 
 Boiling: Ten seconds.
@@ -71,31 +59,31 @@ Type: recall
 Q: What is the survival rule of threes?
 A: Three minutes without air, three days without water, three weeks without food.
 Choices: Others can start a search if you are overdue. ; A life-threatening high body temperature with confusion.
-Why: Prioritize accordingly. Food first.
+Why: Prioritize accordingly.
 
 Type: short
 Q: What is hypothermia?
 A: Dangerously low body temperature.
 Choices: Many look like poisonous species. ; Rest, ice, compression and elevation.
-Why: Shivering and confusion occur. Overheating.
+Why: Shivering and confusion occur.
 
 Type: recall
 Q: Why prioritize shelter?
 A: Exposure kills fastest in cold or wet conditions.
 Choices: Boiling for one minute, filtering or chemical treatment. ; Stay calm, back away slowly and make yourself large.
-Why: Stay dry and insulated. Food.
+Why: Stay dry and insulated.
 
 Type: short
 Q: Why avoid cotton in cold wet weather?
 A: It holds water and loses insulation.
 Choices: Back blows then abdominal thrusts. ; 100 to 120 per minute.
-Why: Wool and synthetics are better. Warm.
+Why: Wool and synthetics are better.
 
 Type: short
 Q: What three things does fire need?
 A: Heat, fuel and oxygen.
 Choices: Thirst, dark urine, dizziness and headache. ; Many look like poisonous species.
-Why: Tinder, kindling and fuel stage it. Water.
+Why: Tinder, kindling and fuel stage it.
 
 Type: recall
 Q: How can you purify water?

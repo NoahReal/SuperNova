@@ -9,8 +9,6 @@ visuals: cmap:NPV ; IRR ; Payback ; WACC ; CAPM ; Beta ; Cost of debt ; Tax shie
 
 In this lesson: NPV, IRR, Payback, WACC, CAPM, Beta, Cost of debt and Tax shield.
 
-How firms decide what to invest in and what companies are worth.
-
 ## The basic idea
 
 What is net present value? Present value of cash inflows minus outflows.
@@ -53,11 +51,7 @@ NPV: Using total cash.
 
 IRR: Using accounting profit.
 
-Payback: Using NPV.
-
 WACC: Using only debt.
-
-CAPM: Total risk.
 
 Beta: Company size.
 
@@ -83,7 +77,7 @@ Type: short
 Q: What is the payback period?
 A: Time to recover the initial investment.
 Choices: Price relative to earnings per share. ; Dividends as a share of earnings.
-Why: It ignores time value. Using NPV.
+Why: It ignores time value.
 
 Type: recall
 Q: What is WACC?
@@ -95,7 +89,7 @@ Type: recall
 Q: What does CAPM estimate?
 A: Cost of equity as risk-free rate plus beta times market premium.
 Choices: Firms balance debt's tax benefit against distress costs. ; Present value of cash inflows minus outflows.
-Why: It prices risk. Total risk.
+Why: It prices risk.
 
 Type: short
 Q: What does beta measure?

@@ -7,7 +7,7 @@ visuals: flags:lu=Luxembourg;li=Liechtenstein;mc=Monaco | map:Luxembourg ; Liech
 
 ## Why it matters
 
-Western Europe: 8 countries, the next 3 here. Learn each flag, capital and place on the map.
+Western Europe: 8 countries, the next 3 here. The heart of the European Union, with several of its founding members and largest economies.
 
 ## The countries
 

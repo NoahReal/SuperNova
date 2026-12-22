@@ -36,33 +36,11 @@ Verstappen: Youngest winner.
 
 Constructors: Team title.
 
-Ferrari: Since 1950.
-
 Budget cap: Cost control.
-
-Indy 500: Open-wheel.
-
-NASCAR: Ovals.
-
-Daytona 500: Florida.
 
 ## Watch out for
 
-Prost: Italian.
-
-Verstappen: British.
-
-Constructors: Driver.
-
-Ferrari: New.
-
-Budget cap: Salary.
-
 Indy 500: Stock car.
-
-NASCAR: Open-wheel.
-
-Daytona 500: Indy.
 
 ## Questions
 
@@ -70,49 +48,46 @@ Type: short
 Q: Who was Alain Prost?
 A: A French four-time champion.
 Choices: Recovering braking energy as electricity. ; Circuit Gilles Villeneuve in Montreal.
-Why: Rival to Senna. Italian.
+Why: Rival to Senna.
 
 Type: recall
 Q: Who is Max Verstappen?
 A: A Dutch multiple-time champion with Red Bull.
 Choices: Aerodynamic force pushing the car onto the track. ; A Brazilian three-time champion killed in 1994.
-Why: Youngest winner. British.
+Why: Youngest winner.
 
 Type: recall
 Q: What is the constructors' championship?
 A: Awards for teams based on combined driver points.
 Choices: Pitting earlier to gain track position on fresh tyres. ; A turbo hybrid V6 with energy recovery.
-Why: Team title. Driver.
+Why: Team title.
 
 Type: recall
 Q: What is notable about Ferrari?
 A: The oldest and most successful F1 team.
 Choices: Winning Monaco, Indy 500 and Le Mans. ; Top ten finishers score, with 25 for the winner.
-Why: Since 1950. New.
 
 Type: recall
 Q: What is the F1 budget cap?
 A: A limit on team spending introduced in 2021.
 Choices: Top ten finishers score, with 25 for the winner. ; Turbulence reduces downforce for the car behind.
-Why: Cost control. Salary.
+Why: Cost control.
 
 Type: recall
 Q: What is the Indianapolis 500?
 A: A 500-mile race held each May in Indiana.
 Choices: Awards for teams based on combined driver points. ; Michael Schumacher and Lewis Hamilton, with seven each.
-Why: Open-wheel. Stock car.
+Why: Stock car.
 
 Type: short
 Q: What is NASCAR?
 A: A US stock car racing series.
 Choices: Let a faster car pass. ; Silverstone.
-Why: Ovals. Open-wheel.
 
 Type: short
 Q: What is the Daytona 500?
 A: NASCAR's season-opening premier race.
 Choices: Faster but wearing quicker. ; High-tech engineering and logistics.
-Why: Florida. Indy.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Prost, Verstappen, Constructors, Ferrari).

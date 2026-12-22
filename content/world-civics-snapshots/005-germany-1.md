@@ -9,8 +9,6 @@ visuals: photo:Federalism in Germany | map:Germany | links
 
 In this lesson: German federalism, Chancellor, Mixed-member proportional, Constructive no confidence and Bundesrat.
 
-Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
-
 ## The basic idea
 
 What kind of state is Germany? A federal parliamentary republic with 16 states.

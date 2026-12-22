@@ -9,8 +9,6 @@ visuals: cmap:Liberalism ; Conservatism ; Socialism ; Communism ; Social democra
 
 In this lesson: Liberalism, Conservatism, Socialism, Communism, Social democracy, Fascism, Anarchism and Libertarianism.
 
-The ideas that organize politics and the structures that distribute power, side by side.
-
 ## The basic idea
 
 What does classical liberalism stress? Individual rights, limited government and free markets.
@@ -49,21 +47,11 @@ Libertarianism: Free markets.
 
 ## Watch out for
 
-Liberalism: Collectivism.
-
 Conservatism: Radical change.
 
 Socialism: Pure markets.
 
-Communism: Capitalism.
-
-Social democracy: Communism.
-
-Fascism: Democracy.
-
 Anarchism: Strong state.
-
-Libertarianism: Welfare.
 
 ## Questions
 
@@ -71,7 +59,7 @@ Type: recall
 Q: What does classical liberalism stress?
 A: Individual rights, limited government and free markets.
 Choices: The executive comes from and answers to the legislature. ; People accept authority in exchange for protection.
-Why: Locke influenced it. Collectivism.
+Why: Locke influenced it.
 
 Type: short
 Q: What does conservatism value?
@@ -89,19 +77,19 @@ Type: short
 Q: What is Marxist communism's goal?
 A: A classless society with common ownership.
 Choices: Markets plus government involvement. ; Tradition, order and gradual change.
-Why: Marx and Engels wrote it. Capitalism.
+Why: Marx and Engels wrote it.
 
 Type: recall
 Q: What is social democracy?
 A: A market economy with strong welfare and regulation.
 Choices: Collective or public ownership and greater equality. ; The candidate with most votes wins the seat.
-Why: Nordic models. Communism.
+Why: Nordic models.
 
 Type: short
 Q: What defines fascism?
 A: Authoritarian ultranationalism with a strong leader.
 Choices: Loyalty and identity based on nation. ; Government by religious authority.
-Why: It rejects liberalism. Democracy.
+Why: It rejects liberalism.
 
 Type: short
 Q: What do anarchists seek?
@@ -113,7 +101,7 @@ Type: short
 Q: What does libertarianism prioritize?
 A: Individual liberty and minimal state.
 Choices: Monarchs derive authority from God. ; Legislative, executive and judicial.
-Why: Free markets. Welfare.
+Why: Free markets.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Liberalism, Conservatism, Socialism, Communism).

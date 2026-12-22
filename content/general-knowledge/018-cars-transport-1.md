@@ -9,8 +9,6 @@ visuals: photo:Toyota Corolla | links
 
 In this lesson: Karl Benz, Ford Model T, Volkswagen Beetle, Toyota Corolla, Ford F-Series, Tesla Model 3 / Y and Ferrari, Lamborghini, Porsche.
 
-World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
-
 ## The basic idea
 
 Karl Benz: Built the first practical car (1885–86).
@@ -20,6 +18,8 @@ Ford Model T: 1908 car that put America on wheels; 15 million sold.
 Volkswagen Beetle: Best-selling single design for decades (21 million+).
 
 Toyota Corolla: Best-selling car nameplate of all time (50 million+).
+
+## More to know
 
 Ford F-Series: Best-selling vehicle in North America for decades.
 

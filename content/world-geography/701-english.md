@@ -47,7 +47,7 @@ Nigeria: capital Abuja, 923,768 km², in Western Africa.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, Canada is the largest, at 9,984,670 km², and Nigeria the smallest, at 923,768 km². Africa, Americas, Asia, Europe and Oceania each have at least one.
 
 ## Questions
 

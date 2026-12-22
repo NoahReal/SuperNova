@@ -30,39 +30,11 @@ How do producers hedge? Locking in prices with futures.
 
 ## How it works
 
-Wheat: Black Sea.
-
 Corn: US top.
 
 Soybeans: China imports.
 
-Coffee: Arabica.
-
-Futures: Hedging.
-
-Contango: Storage cost.
-
 Backwardation: Supply tight.
-
-Hedging: Risk.
-
-## Watch out for
-
-Wheat: Gold.
-
-Corn: Fuel only.
-
-Soybeans: US.
-
-Coffee: Canada.
-
-Futures: Spot.
-
-Contango: Backwardation.
-
-Backwardation: Contango.
-
-Hedging: Speculate.
 
 ## Questions
 
@@ -70,49 +42,44 @@ Type: short
 Q: What affects wheat prices?
 A: Weather and export policy.
 Choices: Its price signals economic health. ; Brazil leads.
-Why: Black Sea. Gold.
 
 Type: short
 Q: What are corn's main uses?
 A: Feed, food and ethanol.
 Choices: Batteries. ; Steelmaking.
-Why: US top. Fuel only.
+Why: US top.
 
 Type: short
 Q: Which country is the top soybean exporter?
 A: Brazil.
 Choices: Industrial use and investment. ; Separates crude into fuels and products.
-Why: China imports. US.
+Why: China imports.
 
 Type: short
 Q: Where is most coffee grown?
 A: Brazil leads.
 Choices: A charge on greenhouse emissions. ; The US natural gas pricing point.
-Why: Arabica. Canada.
 
 Type: recall
 Q: What is a futures contract?
 A: An agreement to buy or sell at a set price on a future date.
 Choices: OPEC plus allied producers like Russia coordinating output. ; Natural gas cooled to liquid for shipping.
-Why: Hedging. Spot.
 
 Type: short
 Q: What is contango?
 A: Futures prices above spot prices.
 Choices: Uranium. ; Brazil leads.
-Why: Storage cost. Backwardation.
 
 Type: short
 Q: What is backwardation?
 A: Futures prices below spot prices.
 Choices: A charge on greenhouse emissions. ; Stainless steel and batteries.
-Why: Supply tight. Contango.
+Why: Supply tight.
 
 Type: short
 Q: How do producers hedge?
 A: Locking in prices with futures.
 Choices: They move oil and gas cheaply. ; Brazil leads.
-Why: Risk. Speculate.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Wheat, Corn, Soybeans, Coffee).

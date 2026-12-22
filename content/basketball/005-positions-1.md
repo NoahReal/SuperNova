@@ -9,8 +9,6 @@ visuals: cmap:Point guard (PG / 1) ; Shooting guard (SG / 2) ; Small forward (SF
 
 In this lesson: Point guard (PG / 1), Shooting guard (SG / 2), Small forward (SF / 3), Power forward (PF / 4) and Center (C / 5).
 
-Invented in 1891 by Canadian James Naismith, basketball is five-a-side with a 24-second shot clock in the NBA. The NBA dominates, but the EuroLeague, the WNBA and the Olympics matter too. Start with the dynasties (Celtics, Lakers, Bulls, Warriors), then the legends from Russell to LeBron, then rules and positions.
-
 ## The basic idea
 
 Point guard (PG / 1): The floor general who brings the ball up and runs the offence. Examples: Stephen Curry, Magic Johnson.
@@ -18,6 +16,8 @@ Point guard (PG / 1): The floor general who brings the ball up and runs the offe
 Shooting guard (SG / 2): A scorer and outside shooter. Examples: Michael Jordan, Kobe Bryant.
 
 Small forward (SF / 3): Versatile wing who scores, defends and rebounds. Examples: LeBron James, Larry Bird.
+
+## More to know
 
 Power forward (PF / 4): Strong inside player who rebounds and scores near the basket; many now shoot threes. Examples: Tim Duncan, Giannis.
 

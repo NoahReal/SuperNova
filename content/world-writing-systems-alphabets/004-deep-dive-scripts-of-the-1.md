@@ -9,8 +9,6 @@ visuals: photo:Runes | links
 
 In this lesson: Phoenician alphabet, Greek vowels, Runes, Ogham, Georgian script, Armenian alphabet and Thai script.
 
-Recognise the world's major scripts and understand how each encodes sound or meaning.
-
 ## The basic idea
 
 Why is the Phoenician alphabet important? It's the ancestor of Greek, Latin and Arabic scripts.

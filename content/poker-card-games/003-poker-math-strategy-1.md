@@ -9,8 +9,6 @@ visuals: photo:Out (baseball) | links
 
 In this lesson: Outs, Rule of 2 and 4, Pot odds, Implied odds, Position and Starting hand selection.
 
-Hand rankings, odds and strategy for poker, plus the rules and scoring of the major card games: blackjack, bridge, cribbage, euchre, hearts, spades, rummy and more.
-
 ## The basic idea
 
 What are outs? Cards that will improve your hand to likely best, such as 9 outs for a flush draw.

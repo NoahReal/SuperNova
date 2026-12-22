@@ -9,8 +9,6 @@ visuals: photo:Congress | links
 
 In this lesson: US separation of powers, Congress, Presidential election, President term limit and Federal vs state.
 
-Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
-
 ## The basic idea
 
 How is US power divided? Between legislative, executive and judicial branches.

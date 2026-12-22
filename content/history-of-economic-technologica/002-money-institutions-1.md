@@ -9,8 +9,6 @@ visuals: photo:Gold standard | links
 
 In this lesson: Joint-stock companies, Gold standard, Bretton Woods, Printing money and inflation and Technological unemployment.
 
-How a few inventions and institutions rewired the economy, and what each cost.
-
 ## The basic idea
 
 Why were joint-stock companies important? They pooled capital from many investors with limited liability to fund risky ventures.

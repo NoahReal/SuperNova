@@ -7,7 +7,7 @@ visuals: flags:ro=Romania;bg=Bulgaria;rs=Serbia;hr=Croatia;ba=Bosnia and Herzego
 
 ## Why it matters
 
-Southeast Europe: 9 countries, the largest 5 here. Learn each flag, capital and place on the map.
+Southeast Europe: 9 countries, the largest 5 here. The Balkans: a crossroads of empires, faiths and languages.
 
 ## The countries
 

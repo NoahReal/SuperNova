@@ -34,8 +34,6 @@ Spatial thinking: Conclusions depend on scale.
 
 ## Watch out for
 
-Capital cities: Naming Istanbul.
-
 European Union: Treating it as all of Europe.
 
 Prime meridian time: Thinking it follows daylight saving.
@@ -48,7 +46,7 @@ Type: short
 Q: What is the capital of Turkey?
 A: Ankara.
 Choices: A country with no coastline. ; Lake Michigan.
-Why: Istanbul is larger but not the capital. Naming Istanbul.
+Why: Istanbul is larger but not the capital.
 
 Type: recall
 Q: What is the EU?

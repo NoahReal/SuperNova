@@ -9,8 +9,6 @@ visuals: cmap:Sensitivity ; Specificity ; PPV ; Base rate ; Differential ; Occam
 
 In this lesson: Sensitivity, Specificity, PPV, Base rate, Differential, Occam and Red flag.
 
-How clinicians think: history, differentials, tests and treatment trade-offs.
-
 ## The basic idea
 
 What is sensitivity? The proportion of sick people a test correctly identifies.
@@ -51,13 +49,9 @@ Specificity: Mixing with sensitivity.
 
 PPV: Ignoring prevalence.
 
-Base rate: Ignoring it.
-
 Differential: Picking one.
 
 Occam: Assuming one cause.
-
-Red flag: Ignoring them.
 
 ## Questions
 
@@ -83,7 +77,7 @@ Type: recall
 Q: Why does base rate matter in diagnosis?
 A: It sets the prior probability of disease.
 Choices: Sticking to an early impression despite new data. ; A list of possible causes ranked by likelihood and danger.
-Why: Rare diseases are rarely the answer. Ignoring it.
+Why: Rare diseases are rarely the answer.
 
 Type: recall
 Q: What is a differential diagnosis?
@@ -101,7 +95,7 @@ Type: recall
 Q: What are red flag symptoms?
 A: Signs suggesting serious conditions needing urgent attention.
 Choices: They train the immune system to recognize a pathogen. ; The proportion of sick people a test correctly identifies.
-Why: They change triage. Ignoring them.
+Why: They change triage.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sensitivity, Specificity, PPV, Base rate).

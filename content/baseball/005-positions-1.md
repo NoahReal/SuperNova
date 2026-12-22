@@ -9,8 +9,6 @@ visuals: cmap:Pitcher (P / 1) ; Catcher (C / 2) ; First base (1B / 3) ; Second b
 
 In this lesson: Pitcher (P / 1), Catcher (C / 2), First base (1B / 3), Second base (2B / 4), Third base (3B / 5) and Shortstop (SS / 6).
 
-America's pastime: nine innings, three outs per half-inning, and a deep culture of statistics. Learn the classic franchises, the legends (Ruth, Robinson, Aaron, Ohtani), the World Series history and how the game actually works.
-
 ## The basic idea
 
 Pitcher (P / 1): Throws the ball to the batter. Starters pitch the first ~5-7 innings; relievers and closers finish.
@@ -18,6 +16,8 @@ Pitcher (P / 1): Throws the ball to the batter. Starters pitch the first ~5-7 in
 Catcher (C / 2): Crouches behind home plate, calls pitches and throws out base stealers.
 
 First base (1B / 3): Catches throws to get batters out; often a big power hitter.
+
+## More to know
 
 Second base (2B / 4): Covers between first and second; turns double plays.
 

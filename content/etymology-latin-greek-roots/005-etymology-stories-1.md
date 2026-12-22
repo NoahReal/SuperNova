@@ -9,8 +9,6 @@ visuals: photo:Quarantine | links
 
 In this lesson: Salary, Quarantine, Sabotage and Disaster.
 
-Decode thousands of English words by learning the Latin and Greek pieces they are built from.
-
 ## The basic idea
 
 What is the origin of the word salary? From Latin salarium, perhaps salt money paid to Roman soldiers.

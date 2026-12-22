@@ -48,8 +48,6 @@ Basic strategy: It lowers the house edge.
 
 ## Watch out for
 
-Kicker: Ignoring it.
-
 Draw: Counting twelve.
 
 Variance: Blaming skill alone.
@@ -70,7 +68,7 @@ Type: short
 Q: What is a kicker?
 A: The highest unpaired card breaking ties.
 Choices: Forced bets that start the pot. ; Revealing hands to decide the pot.
-Why: It decides close hands. Ignoring it.
+Why: It decides close hands.
 
 Type: recall
 Q: What is a flush draw?

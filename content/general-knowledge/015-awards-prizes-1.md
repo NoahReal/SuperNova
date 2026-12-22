@@ -9,8 +9,6 @@ visuals: photo:Fields Medal | map:Canada | links
 
 In this lesson: Nobel Prizes, Fields Medal, Abel Prize, Turing Award, Pulitzer Prize, Booker Prize and Giller Prize.
 
-World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
-
 ## The basic idea
 
 Nobel Prizes: Founded by Alfred Nobel (inventor of dynamite); first awarded 1901 for Physics, Chemistry, Medicine, Literature and Peace; Economics added 1968.
@@ -20,6 +18,8 @@ Fields Medal: Every four years to mathematicians under 40.
 Abel Prize: Maths "Nobel"; Canada's Robert Langlands won in 2018.
 
 Turing Award: Computing's top honour; Hinton, Bengio and LeCun won in 2018.
+
+## More to know
 
 Pulitzer Prize: Journalism, books, music.
 

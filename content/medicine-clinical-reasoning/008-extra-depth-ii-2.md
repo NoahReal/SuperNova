@@ -54,8 +54,6 @@ Normal heart rate: Saying 40 to 60.
 
 Blood pressure: Saying 160 over 100.
 
-Fever: Saying 37.
-
 Sepsis: Calling it a rash.
 
 ## Questions
@@ -94,7 +92,7 @@ Type: short
 Q: What temperature is a fever in adults?
 A: About 38 degrees Celsius or above.
 Choices: Airway, breathing, circulation, disability and exposure. ; About 120 over 80 mmHg.
-Why: It signals an immune response. Saying 37.
+Why: It signals an immune response.
 
 Type: recall
 Q: What is sepsis?

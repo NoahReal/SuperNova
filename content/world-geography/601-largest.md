@@ -47,7 +47,7 @@ Argentina: capital Buenos Aires, 2,780,400 km², in South America.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, Russia is the largest, at 17,098,242 km², and Argentina the smallest, at 2,780,400 km². Americas, Asia, Europe and Oceania each have at least one.
 
 ## Questions
 

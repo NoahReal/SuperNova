@@ -30,39 +30,13 @@ What is the approximate atmospheric CO2 now? About 420 parts per million.
 
 ## How it works
 
-Sea level: Warming.
-
 Tide Bay of Fundy: Over 15 m.
-
-Waves: Fetch.
 
 Tsunami: Long wavelength.
 
 Albedo: Ice is high.
 
-Ice-albedo: Positive.
-
 Radiative forcing: Watts per square metre.
-
-CO2 level: Rising.
-
-## Watch out for
-
-Sea level: Rain.
-
-Tide Bay of Fundy: Wind.
-
-Waves: Tides.
-
-Tsunami: Wind.
-
-Albedo: Heat.
-
-Ice-albedo: Negative.
-
-Radiative forcing: Temperature.
-
-CO2 level: 280.
 
 ## Questions
 
@@ -70,49 +44,45 @@ Type: short
 Q: What drives sea level rise?
 A: Thermal expansion and melting ice.
 Choices: Temperature at which air becomes saturated. ; The Atlantic overturning circulation.
-Why: Warming. Rain.
 
 Type: recall
 Q: Why are Fundy tides high?
 A: The bay's shape resonates with tidal timing.
 Choices: A cold current flowing south off eastern Canada. ; Cold nutrient-rich water rising to the surface.
-Why: Over 15 m. Wind.
+Why: Over 15 m.
 
 Type: short
 Q: What generates ocean waves?
 A: Wind blowing over water.
 Choices: The reflectivity of a surface. ; Warm ocean water.
-Why: Fetch. Tides.
 
 Type: short
 Q: What causes a tsunami?
 A: Sudden seafloor displacement from quakes.
 Choices: Warm Pacific waters affecting global weather. ; The Atlantic overturning circulation.
-Why: Long wavelength. Wind.
+Why: Long wavelength.
 
 Type: short
 Q: What is albedo?
 A: The reflectivity of a surface.
 Choices: About 35 parts per thousand. ; Temperature at which air becomes saturated.
-Why: Ice is high. Heat.
+Why: Ice is high.
 
 Type: short
 Q: What is the ice-albedo feedback?
 A: Melting ice lowers reflectivity, increasing warming.
 Choices: The reflectivity of a surface. ; Temperature at which air becomes saturated.
-Why: Positive. Negative.
 
 Type: short
 Q: What is radiative forcing?
 A: A change in Earth's energy balance.
 Choices: It releases stored carbon and methane. ; Toward the equator from the east.
-Why: Watts per square metre. Temperature.
+Why: Watts per square metre.
 
 Type: short
 Q: What is the approximate atmospheric CO2 now?
 A: About 420 parts per million.
 Choices: Cooler than normal eastern Pacific waters. ; About 280 parts per million.
-Why: Rising. 280.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Sea level, Tide Bay of Fundy, Waves, Tsunami).

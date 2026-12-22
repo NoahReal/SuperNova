@@ -2,14 +2,12 @@
 id: deep-dive-more-deep-time-1
 title: Law of superposition, End-Permian extinction and K-Pg extinction
 unit: deep-dive-more-deep-time
-visuals: photo:Permian–Triassic extinction event | map:Ethiopia | links
+visuals: photo:Permian–Triassic extinction event | links
 ---
 
 ## Why it matters
 
 In this lesson: Law of superposition, End-Permian extinction, K-Pg extinction, Archaeopteryx, Hominin evolution, Plate tectonics, Mass extinctions and Trace fossils.
-
-How geologists read rock layers and fossils to date Earth history, and the major turning points in the evolution of life.
 
 ## The basic idea
 
@@ -39,8 +37,6 @@ K-Pg extinction: Iridium layer shows it.
 
 Archaeopteryx: Feathered fossils since confirm it.
 
-Hominin evolution: Found in Ethiopia.
-
 Plate tectonics: Wegener proposed it.
 
 Mass extinctions: Each reshaped life.
@@ -60,8 +56,6 @@ Archaeopteryx: Not necessarily direct ancestor.
 Hominin evolution: Brain still small.
 
 Plate tectonics: Driven by mantle convection.
-
-Mass extinctions: Definitions vary.
 
 Trace fossils: Hard to link to species.
 
@@ -95,7 +89,7 @@ Type: recall
 Q: What does Lucy represent?
 A: A 3.2 million-year-old Australopithecus showing upright walking.
 Choices: A large asteroid impact, with volcanism as a contributor. ; Matching fossils and rock across oceans and seafloor spreading.
-Why: Found in Ethiopia. Brain still small.
+Why: Brain still small.
 
 Type: recall
 Q: What evidence supports continental drift?
@@ -107,7 +101,7 @@ Type: short
 Q: How many big mass extinctions are recognized?
 A: Five major ones.
 Choices: Rapid burial and mineralization are needed. ; Paleozoic, Mesozoic and Cenozoic.
-Why: Each reshaped life. Definitions vary.
+Why: Each reshaped life.
 
 Type: recall
 Q: What are trace fossils?

@@ -9,8 +9,6 @@ visuals: photo:Hero's journey | links
 
 In this lesson: Hero's journey, Homer's epics, Greek gods, Norse mythology, Don Quixote (deep dive) and Dante's Inferno.
 
-The great books and authors, literary devices and forms, and the myths of Greece, Rome, Scandinavia, Egypt and the wider world that still shape stories today.
-
 ## The basic idea
 
 What is the hero's journey? A story pattern from Campbell: call, trials, return transformed.

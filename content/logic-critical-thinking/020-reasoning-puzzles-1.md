@@ -10,8 +10,6 @@ photo_from: logic-iq-training/reasoning-puzzles-1
 
 In this lesson: Bat and ball, Machines, Lily pads, Race position, Handshakes, Day puzzle, Monty Hall and Clock angle.
 
-Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
-
 ## The basic idea
 
 A bat and a ball cost $1.10 together and the bat costs $1.00 more than the ball. How much is the ball? 5 cents.
@@ -55,8 +53,6 @@ Bat and ball: Answering 10 cents without checking the bat is $1.00 more.
 Machines: Scaling the time with the numbers.
 
 Lily pads: Dividing 48 by 2.
-
-Race position: Saying first.
 
 Handshakes: Multiplying 10 x 10 or 10 x 9 without halving.
 

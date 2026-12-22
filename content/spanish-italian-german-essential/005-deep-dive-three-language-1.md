@@ -9,8 +9,6 @@ visuals: photo:Spanish dialects and varieties | map:Spain | links
 
 In this lesson: Spanish verb endings, Spanish ¿ and ¡, Spanish rolled r, Tener expressions, Gustar, Spanish dialects, Italian pronunciation and Italian pasta names.
 
-Core conversational phrases, grammar patterns and travel tools for three major European languages.
-
 ## The basic idea
 
 How do Spanish regular verbs end in the present? -ar, -er and -ir verbs have different endings per person.

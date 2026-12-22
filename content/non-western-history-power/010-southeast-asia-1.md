@@ -9,8 +9,6 @@ visuals: photo:Khmer Empire | map:India ; China | links
 
 In this lesson: Khmer Empire, Srivijaya, Majapahit, Malacca Sultanate and Spice Trade.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 How did the Khmer Empire support Angkor? A sophisticated network of reservoirs and canals watered rice and fed a huge city.

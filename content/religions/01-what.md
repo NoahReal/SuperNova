@@ -8,7 +8,7 @@ visuals: photo:Religious studies | links
 
 ## Why it matters
 
-Over 80% of people identify with a religion, and religion has shaped law, art, war, calendars and ethics everywhere. You cannot understand history, politics or literature without it.
+About three in four people in the world identify with a religion (76% in 2020, down slightly from 2010), and religion has shaped law, art, war, calendars and ethics everywhere. You cannot understand history, politics or literature without it.
 
 ## The basic idea
 
@@ -45,4 +45,4 @@ Why: Emic means the insider's view, in the believer's own terms; etic means the 
 
 Type: explain
 Q: In two to four sentences of your own: what religion is, and how to study it. What is it, and why does it matter?
-Model: Religious studies describes religions from the outside, fairly and without ruling on which is true (that is theology's job). A useful lens is Ninian Smart's seven dimensions: belief (doctrine), story (myth), ritual, experience, ethics and law, community, and material culture (buildings, art). Over 80% of people identify with a religion, and religion has shaped law, art, war, calendars and ethics everywhere.
+Model: Religious studies describes religions from the outside, fairly and without ruling on which is true (that is theology's job). A useful lens is Ninian Smart's seven dimensions: belief (doctrine), story (myth), ritual, experience, ethics and law, community, and material culture (buildings, art). About three in four people in the world identify with a religion (76% in 2020, down slightly from 2010), and religion has shaped law, art, war, calendars and ethics everywhere.

@@ -9,8 +9,6 @@ visuals: cmap:Separation of powers ; Checks and balances ; Bill of Rights ; Fede
 
 In this lesson: Separation of powers, Checks and balances, Bill of Rights, Federalism, Judicial review and Electoral College.
 
-How the United States was founded, expanded, divided and reshaped, plus how its government actually works.
-
 ## The basic idea
 
 How does the US Constitution separate government power? Among legislative, executive and judicial branches, each able to check the others.

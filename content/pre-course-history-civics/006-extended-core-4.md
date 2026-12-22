@@ -56,8 +56,6 @@ Slavery: Treating slavery as only American.
 
 Abolition: Crediting one person.
 
-Confederation Canada: Saying 1982.
-
 World War I: Blaming one country.
 
 Treaty of Versailles: Saying it ended WWII.
@@ -91,7 +89,7 @@ Type: short
 Q: When did Canada become a country?
 A: In 1867, with Confederation.
 Choices: In 1991. ; Economic crisis, nationalism and weak democracies.
-Why: It remained tied to Britain. Saying 1982.
+Why: It remained tied to Britain.
 
 Type: recall
 Q: What triggered World War I?

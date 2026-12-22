@@ -56,8 +56,6 @@ Antibiotic resistance: Blaming the patient's body.
 
 Chronic disease: Believing they are only genetic.
 
-Blood pressure: Reading only one.
-
 Cholesterol: Treating all cholesterol as harmful.
 
 BMI: Using it as a diagnosis.
@@ -90,7 +88,7 @@ Type: recall
 Q: What do the two blood pressure numbers mean?
 A: Systolic is pressure when the heart beats, diastolic is pressure between beats.
 Choices: Cool it with running water for about 20 minutes. ; Protects and improves population health through prevention, policy and monitoring.
-Why: High readings raise risk of stroke. Reading only one.
+Why: High readings raise risk of stroke.
 
 Type: recall
 Q: What is LDL cholesterol?

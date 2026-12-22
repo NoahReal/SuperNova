@@ -9,8 +9,6 @@ visuals: cmap:Ruy Lopez ; Italian Game (Giuoco Piano) ; Evans Gambit ; Two Knigh
 
 In this lesson: Ruy Lopez, Italian Game (Giuoco Piano), Evans Gambit, Two Knights Defence, Scotch Game, Petroff Defence, Vienna Game and King's Gambit Accepted.
 
-Learn chess from the board up: the pieces, every rule, then the best opening moves one through five, key tactics, checkmate patterns and endgames. Boards are drawn from the position of each card.
-
 ## The basic idea
 
 What are the first five moves of the Ruy Lopez and what is the main idea? 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Ba4 Nf6 5.O-O Be7.

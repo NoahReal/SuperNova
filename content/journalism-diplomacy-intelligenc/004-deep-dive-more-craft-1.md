@@ -9,8 +9,6 @@ visuals: photo:Diplomatic immunity | links
 
 In this lesson: Attribution, Libel, Fact-checking, Press freedom, Embargo and Diplomatic immunity.
 
-How information is gathered, verified, negotiated and weaponized.
-
 ## The basic idea
 
 Why attribute information to sources? It lets readers judge reliability.
@@ -47,8 +45,6 @@ Libel: Fear can chill reporting.
 
 Fact-checking: Echo chambers mislead.
 
-Press freedom: Rankings vary.
-
 Embargo: Can be abused for control.
 
 Diplomatic immunity: Can be waived or lead to expulsion.
@@ -77,7 +73,7 @@ Type: short
 Q: Why does press freedom matter?
 A: It enables accountability of the powerful.
 Choices: To protect people who report wrongdoing. ; Protection of diplomats from host-country prosecution.
-Why: Threatened by censorship and violence. Rankings vary.
+Why: Threatened by censorship and violence.
 
 Type: recall
 Q: What is a news embargo?

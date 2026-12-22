@@ -9,8 +9,6 @@ visuals: cmap:Luxury tax ; Draft system ; Free agency ; Collective bargaining ; 
 
 In this lesson: Luxury tax, Draft system, Free agency, Collective bargaining, Franchise relocation, Naming rights and Ticket pricing.
 
-How leagues, broadcasters, studios and streamers actually make and move money.
-
 ## The basic idea
 
 What is a luxury tax in sports? A penalty on teams whose payroll exceeds a threshold.

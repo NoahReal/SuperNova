@@ -42,8 +42,6 @@ Leak dynamics: Leaks are deniable.
 
 Treaty ratification: Domestic approval gives legitimacy.
 
-International mediation: Ripeness matters.
-
 Soft power diplomacy: Exchanges build goodwill.
 
 ## Watch out for
@@ -106,7 +104,7 @@ Type: recall
 Q: When does mediation succeed?
 A: When parties are ready, a hurting stalemate exists and the mediator has credibility.
 Choices: Signed by negotiators then ratified by domestic procedures. ; As economic pressure to change behavior short of war.
-Why: Ripeness matters. Forced deals unravel.
+Why: Forced deals unravel.
 
 Type: recall
 Q: How is soft power built?

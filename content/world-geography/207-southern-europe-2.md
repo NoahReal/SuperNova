@@ -7,7 +7,7 @@ visuals: flags:ad=Andorra;mt=Malta;sm=San Marino;va=Vatican City | map:Andorra ;
 
 ## Why it matters
 
-Southern Europe: 9 countries, the next 4 here. Learn each flag, capital and place on the map.
+Southern Europe: 9 countries, the next 4 here. Mediterranean countries where Greek and Roman civilisation began.
 
 ## The countries
 
@@ -90,7 +90,7 @@ Q: Which country is highlighted on the map?
 Map: Malta
 A: Malta
 Choices: Hungary ; Ukraine ; Estonia
-Why: Malta shares no land border with any country; it is surrounded by sea.
+Why: Malta has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?

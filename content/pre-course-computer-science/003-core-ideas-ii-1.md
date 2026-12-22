@@ -51,8 +51,6 @@ Functions: Copying code instead of reusing it.
 
 Big-O: Thinking it gives exact running time.
 
-Binary search: Using it on unsorted data.
-
 ## Questions
 
 Type: recall
@@ -89,7 +87,7 @@ Type: recall
 Q: Why is binary search fast?
 A: It halves the search range each step, so it takes about log n steps on sorted data.
 Choices: They determine what values a variable can hold and which operations are valid. ; It uniquely identifies each row in a table.
-Why: It shows how structure beats brute force. Using it on unsorted data.
+Why: It shows how structure beats brute force.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Algorithm, Variables and types, Control flow, Functions).

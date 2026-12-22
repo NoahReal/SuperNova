@@ -9,8 +9,6 @@ visuals: photo:Diet of Worms | map:Germany | links
 
 In this lesson: Luther's 95 Theses, Diet of Worms, Sola scriptura, Zwingli and Calvin, English Reformation, Anabaptists, Peace of Augsburg and Society of Jesus.
 
-Every ecumenical council and the major events that shaped Christianity, in order, with what each decided and why.
-
 ## The basic idea
 
 What were Luther's 95 Theses (1517)? A challenge to the sale of indulgences, launching the Reformation in Wittenberg.

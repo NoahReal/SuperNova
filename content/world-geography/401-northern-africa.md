@@ -7,7 +7,7 @@ visuals: flags:dz=Algeria;sd=Sudan;ly=Libya;eg=Egypt;ma=Morocco;tn=Tunisia | map
 
 ## Why it matters
 
-Northern Africa: 6 countries. Learn each flag, capital and place on the map.
+Northern Africa: 6 countries. Countries along the Mediterranean and the Sahara, closely tied to Europe and the Arab world.
 
 ## The countries
 

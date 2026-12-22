@@ -9,8 +9,6 @@ visuals: cmap:Franchise valuations ; Relegation vs closed leagues ; Gate vs broa
 
 In this lesson: Franchise valuations, Relegation vs closed leagues, Gate vs broadcast revenue, Film box office split, Touring revenue, Sponsorships and naming rights, Esports and Athlete endorsements.
 
-How leagues, broadcasters, studios and streamers actually make and move money.
-
 ## The basic idea
 
 Why do franchise values keep rising? Scarce teams, rising media money and monopoly status.

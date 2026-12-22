@@ -32,37 +32,11 @@ What is the first law? Energy is conserved.
 
 Beam: Depth increases stiffness.
 
-Truss: Efficient.
-
-Arch: Stone.
-
-Suspension bridge: Towers.
-
 Concrete: Rebar helps.
 
 Steel: Too much brittle.
 
-Corrosion: Rust.
-
 Thermodynamics: Heat and work.
-
-## Watch out for
-
-Beam: Heat.
-
-Truss: Squares.
-
-Arch: Tension.
-
-Suspension bridge: Arches.
-
-Concrete: Tension.
-
-Steel: Rust.
-
-Corrosion: Water.
-
-Thermodynamics: Entropy.
 
 ## Questions
 
@@ -70,50 +44,46 @@ Type: short
 Q: What does a beam resist?
 A: Bending from loads.
 Choices: Allows current in one direction. ; Switches or amplifies signals.
-Why: Depth increases stiffness. Heat.
+Why: Depth increases stiffness.
 
 Type: recall
 Q: Why are trusses strong?
 A: Triangles distribute load through tension and compression.
 Choices: Failure rate high early, low in service life, rising at wear-out. ; To test and learn before full production.
-Why: Efficient. Squares.
 
 Type: short
 Q: How does an arch carry load?
 A: Mainly through compression.
 Choices: Stores electric charge. ; Adds energy to move fluid.
-Why: Stone. Tension.
 
 Type: short
 Q: How does a suspension bridge carry load?
 A: Cables in tension hold the deck.
 Choices: Mainly through compression. ; Adds energy to move fluid.
-Why: Towers. Arches.
 
 Type: short
 Q: What is concrete strong in?
 A: Compression but weak in tension.
 Choices: Adjusting output based on measured error. ; Switches or amplifies signals.
-Why: Rebar helps. Tension.
+Why: Rebar helps.
 
 Type: short
 Q: Why add carbon to iron?
 A: It makes steel harder and stronger.
 Also: Steel
 Choices: Resistance to motion through a fluid. ; Permanent change after yielding.
-Why: Too much brittle. Rust.
+Why: Too much brittle.
 
 Type: short
 Q: How do engineers prevent corrosion?
 A: Coatings, galvanizing and cathodic protection.
 Choices: Adjusting output based on measured error. ; Compression but weak in tension.
-Why: Rust. Water.
 
 Type: short
 Q: What is the first law?
 A: Energy is conserved.
 Choices: Adds energy to move fluid. ; Resistance to motion through a fluid.
-Why: Heat and work. Entropy.
+Why: Heat and work.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Beam, Truss, Arch, Suspension bridge).

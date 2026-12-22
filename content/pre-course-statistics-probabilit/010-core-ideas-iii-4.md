@@ -42,8 +42,6 @@ Effect size: Large samples make small effects significant.
 
 ## Watch out for
 
-Confounding: Ignoring it.
-
 Observational study: Claiming cause.
 
 Bias types: Fixing it by size.
@@ -60,7 +58,7 @@ Type: recall
 Q: What is a confounding variable?
 A: A third factor related to both cause and effect.
 Choices: A value far from the rest of the data. ; When the population standard deviation is unknown and the sample is small.
-Why: It misleads conclusions. Ignoring it.
+Why: It misleads conclusions.
 
 Type: short
 Q: Why can observational studies mislead?

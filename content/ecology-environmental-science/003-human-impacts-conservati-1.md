@@ -9,8 +9,6 @@ visuals: photo:Invasive species | map:Madagascar | links
 
 In this lesson: Biodiversity hotspot, Invasive species (deep dive), Habitat fragmentation, Eutrophication, Biomagnification and Ecosystem services.
 
-How living things interact with each other and their environment, and how humans change the balance.
-
 ## The basic idea
 
 What is a biodiversity hotspot? A region with exceptional numbers of endemic species that is losing habitat.

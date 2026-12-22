@@ -9,8 +9,6 @@ visuals: photo:History of writing | links
 
 In this lesson: Invention of writing, Great Pyramid of Giza built, Code of Hammurabi, First recorded Olympic Games, Traditional founding of Rome, Athenian democracy founded, Battles of Marathon, Thermopylae and Sal and Conquests of Alexander the Great.
 
-From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
-
 ## The basic idea
 
 Invention of writing: Cuneiform and hieroglyphs mark the start of recorded history.
@@ -20,6 +18,8 @@ Great Pyramid of Giza built: Tomb of Pharaoh Khufu; tallest human-made structure
 Code of Hammurabi: One of the earliest written law codes ("an eye for an eye").
 
 First recorded Olympic Games: Held at Olympia in honour of Zeus.
+
+## More to know
 
 Traditional founding of Rome: Legend of Romulus and Remus.
 

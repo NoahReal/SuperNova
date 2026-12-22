@@ -9,8 +9,6 @@ visuals: photo:Great Oxidation Event | links
 
 In this lesson: First life, Great Oxidation Event, Endosymbiosis, Cambrian explosion, Tiktaalik and Land plants.
 
-How geologists read rock layers and fossils to date Earth history, and the major turning points in the evolution of life.
-
 ## The basic idea
 
 When does the earliest evidence of life appear? Around 3.5 billion years ago, as microbial mats and stromatolites.

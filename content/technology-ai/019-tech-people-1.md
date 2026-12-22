@@ -9,8 +9,6 @@ visuals: cmap:Charles Babbage ; Ada Lovelace ; Alan Turing ; John von Neumann ; 
 
 In this lesson: Charles Babbage, Ada Lovelace, Alan Turing, John von Neumann, Grace Hopper, Claude Shannon, Tim Berners-Lee and Vint Cerf and Bob Kahn.
 
-How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
-
 ## The basic idea
 
 Charles Babbage: Designed the Analytical Engine, a mechanical computer (1830s).
@@ -20,6 +18,8 @@ Ada Lovelace: First computer program.
 Alan Turing: Theory of computation; broke the Enigma code; Turing test.
 
 John von Neumann: Stored-program computer architecture.
+
+## More to know
 
 Grace Hopper: Early compilers; COBOL; popularised the term "bug.".
 

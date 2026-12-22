@@ -9,8 +9,6 @@ visuals: photo:Randomized controlled trial | links
 
 In this lesson: Sensitivity, Specificity, Positive predictive value, Randomised trial, Placebo effect, Absolute vs relative risk, Adverse events and Antibiotics vs viruses.
 
-How clinicians think: history, differentials, tests and treatment trade-offs.
-
 ## The basic idea
 
 What does sensitivity measure? The share of people with a disease the test correctly detects.

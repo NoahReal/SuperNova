@@ -9,8 +9,6 @@ visuals: cmap:Zoning ; Density ; Transit-oriented development ; Induced demand ;
 
 In this lesson: Zoning, Density, Transit-oriented development, Induced demand, Gentrification and Green space.
 
-Why cities are shaped as they are, and why building anything is so expensive.
-
 ## The basic idea
 
 What does zoning do? Regulates land use.
@@ -35,23 +33,13 @@ Transit-oriented development: Reduces car use.
 
 Induced demand: Congestion returns.
 
-Gentrification: Displacement.
-
 Green space: Equity of access.
 
 ## Watch out for
 
 Zoning: Limits housing supply.
 
-Density: Opposition.
-
-Transit-oriented development: Affordability.
-
 Induced demand: Alternatives help.
-
-Gentrification: Investment.
-
-Green space: Maintenance.
 
 ## Questions
 
@@ -65,13 +53,13 @@ Type: recall
 Q: Why does density matter for transit?
 A: More riders per stop make transit viable.
 Choices: Daily needs within a short walk or bike. ; Cities are warmer due to heat-absorbing surfaces.
-Why: Supports walking. Opposition.
+Why: Supports walking.
 
 Type: short
 Q: What is TOD?
 A: Dense mixed-use development near transit.
 Choices: Previously used, often contaminated land. ; Building parts in a factory.
-Why: Reduces car use. Affordability.
+Why: Reduces car use.
 
 Type: short
 Q: What is induced demand?
@@ -83,13 +71,12 @@ Type: recall
 Q: What is gentrification?
 A: Wealthier residents move into poorer areas, raising costs.
 Choices: More riders per stop make transit viable. ; Daily needs within a short walk or bike.
-Why: Displacement. Investment.
 
 Type: short
 Q: Why do parks matter?
 A: Health, cooling and community.
 Choices: Regulates land use. ; Permeable surfaces and retention areas.
-Why: Equity of access. Maintenance.
+Why: Equity of access.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Zoning, Density, Transit-oriented development, Induced demand).

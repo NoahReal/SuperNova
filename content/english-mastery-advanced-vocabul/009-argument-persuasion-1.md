@@ -9,8 +9,6 @@ visuals: cmap:Refute ; Concede ; Vindicate ; Exonerate ; Castigate ; Extol ; Dis
 
 In this lesson: Refute, Concede, Vindicate, Exonerate, Castigate, Extol and Disparage.
 
-Precise, sophisticated words used by articulate native speakers, each with a pronunciation guide, a model sentence and a note on register or nuance. Say each word aloud before you check the answer.
-
 ## The basic idea
 
 What does “refute” (rih-FYOOT) mean? To prove a statement or claim to be wrong.

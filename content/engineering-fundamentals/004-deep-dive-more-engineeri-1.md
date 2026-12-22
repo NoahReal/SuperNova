@@ -9,8 +9,6 @@ visuals: photo:Thermal efficiency | links
 
 In this lesson: Stress and strain, Fatigue failure, Thermodynamic efficiency, Torque and power, Signal and noise and Circuits series and parallel.
 
-How engineers reason about loads, safety, trade-offs and failure.
-
 ## The basic idea
 
 What do stress and strain describe? Stress is force per area; strain is relative deformation.

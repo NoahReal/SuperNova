@@ -39,8 +39,6 @@ Wear off: Used for feelings and effects.
 
 Weigh up: British flavour; weigh is common elsewhere.
 
-Zero in on: Informal.
-
 ## Questions
 
 Type: short
@@ -65,7 +63,7 @@ Type: short
 Q: What does the phrasal verb “zero in on” mean?
 A: To focus attention precisely on something.
 Choices: To meet expectations. ; To begin an event or activity.
-Why: Example: Investigators zeroed in on one suspect. Informal.
+Why: Example: Investigators zeroed in on one suspect.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Take on, Wear off, Weigh up, Zero in on).

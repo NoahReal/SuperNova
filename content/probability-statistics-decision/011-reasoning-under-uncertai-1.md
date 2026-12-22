@@ -9,8 +9,6 @@ visuals: cmap:Randomized trials ; Birthday problem ; Monty Hall ; Expected value
 
 In this lesson: Randomized trials, Birthday problem, Monty Hall and Expected value decisions.
 
-Base rates, Bayes, sampling, causation, estimation and biases: the toolkit for thinking clearly under uncertainty.
-
 ## The basic idea
 
 Why are randomized controlled trials the gold standard? Random assignment balances other factors, so differences are due to the treatment.

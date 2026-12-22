@@ -42,15 +42,11 @@ Fees: Low-cost funds help.
 
 Insurance: Building cash value.
 
-Disability insurance: Skipping it.
-
 Identity theft: Using the same password.
 
 Scams: Trusting unsolicited calls.
 
 Compound growth: Waiting for bigger income.
-
-Fees: Ignoring MER.
 
 ## Questions
 
@@ -64,7 +60,7 @@ Type: recall
 Q: Why consider disability insurance?
 A: It replaces income if you cannot work.
 Choices: A guaranteed investment certificate paying fixed interest over a term. ; A Canadian registered education savings plan with government grants.
-Why: Disability risk is real. Skipping it.
+Why: Disability risk is real.
 
 Type: recall
 Q: How can you reduce identity theft risk?
@@ -88,7 +84,7 @@ Type: short
 Q: Why do fees matter?
 A: They compound against returns.
 Choices: Assets minus liabilities. ; April 30.
-Why: Low-cost funds help. Ignoring MER.
+Why: Low-cost funds help.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Insurance, Disability insurance, Identity theft, Scams).

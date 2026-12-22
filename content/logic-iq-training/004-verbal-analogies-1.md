@@ -9,8 +9,6 @@ visuals: photo:Home | links
 
 In this lesson: Opposites, Home, Tool and action, Part and whole, Person and place, Growth and Covering.
 
-Train the skill that standardized reasoning tests measure: spotting patterns, deducing from rules, doing quick quantitative thinking and holding steps in mind. Every card shows the method as well as the answer, because understanding why a pattern works is what transfers to new puzzles.
-
 ## The basic idea
 
 Hot is to cold as up is to ? Down.

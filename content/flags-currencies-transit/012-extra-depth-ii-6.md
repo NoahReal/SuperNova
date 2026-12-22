@@ -28,35 +28,9 @@ Which airport is the busiest by passengers? Atlanta Hartsfield-Jackson.
 
 ## How it works
 
-Fare box: Metric.
-
-Presto: Contactless.
-
-Oyster: Contactless.
-
-TOD: Walkable.
-
-Congestion pricing: London, Stockholm.
-
 Gauge: Standard is 1,435 mm.
 
 Hub airport: Hub for Delta.
-
-## Watch out for
-
-Fare box: Profit.
-
-Presto: Highway.
-
-Oyster: Cash.
-
-TOD: Sprawl.
-
-Congestion pricing: Free.
-
-Gauge: Wheel.
-
-Hub airport: Heathrow.
 
 ## Questions
 
@@ -64,43 +38,38 @@ Type: recall
 Q: What is the farebox recovery ratio?
 A: Share of operating costs covered by fares.
 Choices: Buses using dedicated lanes for fast service. ; A rate set by market supply and demand.
-Why: Metric. Profit.
 
 Type: recall
 Q: What is Presto in Ontario?
 A: A fare card used across transit agencies.
 Choices: Share of operating costs covered by fares. ; Buses using dedicated lanes for fast service.
-Why: Contactless. Highway.
 
 Type: short
 Q: What is the Oyster card?
 A: London's smart travel card.
 Choices: A red circle on white. ; It erodes purchasing power.
-Why: Contactless. Cash.
 
 Type: short
 Q: What is transit-oriented development?
 A: Dense mixed-use development near stations.
 Choices: Fares rarely cover costs. ; The pound sterling.
-Why: Walkable. Sprawl.
 
 Type: short
 Q: What is congestion pricing?
 A: Charging drivers to enter busy zones.
 Choices: It erodes purchasing power. ; India, Pakistan, Sri Lanka and others.
-Why: London, Stockholm. Free.
 
 Type: short
 Q: What is rail gauge?
 A: The distance between rails.
 Choices: The loonie. ; The pound sterling.
-Why: Standard is 1,435 mm. Wheel.
+Why: Standard is 1,435 mm.
 
 Type: short
 Q: Which airport is the busiest by passengers?
 A: Atlanta Hartsfield-Jackson.
 Choices: The yen. ; Oil sales priced in US dollars.
-Why: Hub for Delta. Heathrow.
+Why: Hub for Delta.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Fare box, Presto, Oyster, TOD).

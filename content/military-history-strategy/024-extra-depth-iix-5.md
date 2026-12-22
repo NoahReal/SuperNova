@@ -31,39 +31,7 @@ How can forces improve logistic resilience? Dispersal, redundancy and stockpiles
 
 ## How it works
 
-Arctic bases: Resources.
-
-Alert: Nunavut.
-
-Host nation: Basing.
-
-SOFA: Jurisdiction.
-
-Cyber: Vulnerable.
-
-Drones: Change.
-
 Hubs: Single point.
-
-Resilience: Survive.
-
-## Watch out for
-
-Arctic bases: None.
-
-Alert: Greenland.
-
-Host nation: Combat.
-
-SOFA: Treaty.
-
-Cyber: Safe.
-
-Drones: None.
-
-Hubs: Resilient.
-
-Resilience: Concentrate.
 
 ## Questions
 
@@ -71,49 +39,42 @@ Type: short
 Q: Why does Canada invest in northern infrastructure?
 A: Sovereignty and surveillance.
 Choices: Supply could not sustain the army. ; Efficient distribution.
-Why: Resources. None.
 
 Type: recall
 Q: What is CFS Alert?
 A: The northernmost permanently inhabited place, a Canadian station.
 Choices: Supplying West Berlin by air 1948 to 1949. ; A major US air base in Germany.
-Why: Nunavut. Greenland.
 
 Type: recall
 Q: What is host-nation support?
 A: The local government provides facilities and services.
 Choices: A truck convoy system supplying Allied forces in 1944. ; Moves troops and cargo quickly by air.
-Why: Basing. Combat.
 
 Type: recall
 Q: What is a SOFA?
 A: A status of forces agreement defining legal status of troops.
 Choices: A truck convoy system supplying Allied forces in 1944. ; It hosts several foreign bases near Bab-el-Mandeb.
-Why: Jurisdiction. Treaty.
 
 Type: short
 Q: Why are logistics networks cyber targets?
 A: Disruption can halt operations.
 Choices: Readiness depends on spares and repair. ; Sovereignty and surveillance.
-Why: Vulnerable. Safe.
 
 Type: recall
 Q: How do drones affect logistics?
 A: They threaten depots and can deliver supplies.
 Choices: Canada's largest army training base, in New Brunswick. ; The local government provides facilities and services.
-Why: Change. None.
 
 Type: short
 Q: Why are hub-and-spoke supply networks used?
 A: Efficient distribution.
 Choices: Extends range of aircraft. ; They can be cut or stretched.
-Why: Single point. Resilient.
+Why: Single point.
 
 Type: short
 Q: How can forces improve logistic resilience?
 A: Dispersal, redundancy and stockpiles.
 Choices: Supply could not sustain the army. ; Efficient distribution.
-Why: Survive. Concentrate.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Arctic bases, Alert, Host nation, SOFA).

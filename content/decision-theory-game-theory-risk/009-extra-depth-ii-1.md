@@ -9,8 +9,6 @@ visuals: photo:Ultimatum game | links
 
 In this lesson: Dominant strategy, Mixed strategy, Chicken game, Stag hunt, Ultimatum game, Dictator game, Auction and Winner's curse.
 
-How to choose well under uncertainty and how rational players behave in strategic situations.
-
 ## The basic idea
 
 What is a dominant strategy? A strategy that is best regardless of what others do.

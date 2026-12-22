@@ -56,8 +56,6 @@ Speciation: Individuals mutating.
 
 Fossilization: Open air.
 
-Mass extinctions: Three.
-
 ## Questions
 
 Type: recall
@@ -100,7 +98,7 @@ Type: short
 Q: How many major mass extinctions are recognized?
 A: Five.
 Choices: Dinosaurs and early mammals. ; The formation of new species.
-Why: They reshaped life. Three.
+Why: They reshaped life.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Homo erectus, Neanderthals, Homo sapiens, Natural selection).

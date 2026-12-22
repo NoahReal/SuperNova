@@ -9,8 +9,6 @@ visuals: cmap:Goalkeeper (GK) ; Centre-back (CB) ; Full-back (RB/LB) ; Wing-back
 
 In this lesson: Goalkeeper (GK), Centre-back (CB), Full-back (RB/LB), Wing-back (RWB/LWB), Sweeper / Libero, Defensive midfielder (CDM, 'the 6') and Central midfielder (CM, 'the 8').
 
-The world's most popular sport, played by 11 a side on a grass pitch. Club football runs through national leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) and continental cups led by the UEFA Champions League. International football peaks with the FIFA World Cup every four years; Spain won the 2026 edition. Learn the giant clubs and their rivalries first, then the all-time greats, then the trophy history.
-
 ## The basic idea
 
 Goalkeeper (GK): The only player who can use hands in the box; stops shots and starts attacks. Usually wears number 1.
@@ -20,6 +18,8 @@ Centre-back (CB): Central defender who blocks attackers, wins headers and clears
 Full-back (RB/LB): Defender on the right or left side who defends wingers and overlaps to attack.
 
 Wing-back (RWB/LWB): More attacking full-back used in a back three, covering the whole flank.
+
+## More to know
 
 Sweeper / Libero: Old-style free defender behind the back line, made famous by Beckenbauer and Baresi.
 

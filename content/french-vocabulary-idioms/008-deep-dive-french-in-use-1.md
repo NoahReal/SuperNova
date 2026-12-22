@@ -9,8 +9,6 @@ visuals: cmap:Merci beaucoup ; Excusez-moi ; Comment allez-vous ; Il fait beau ;
 
 In this lesson: Merci beaucoup, Excusez-moi, Comment allez-vous, Il fait beau, Je ne comprends pas, Avoir de la chance and Avoir raison.
 
-Everyday French: expressions, false friends, verb patterns and slang, with the reasoning that makes them stick.
-
 ## The basic idea
 
 How do you say thank you very much in French? Merci beaucoup.

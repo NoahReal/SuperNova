@@ -9,8 +9,6 @@ visuals: photo:Linear independence | links
 
 In this lesson: Quadratic formula, Discriminant, Fundamental theorem of algebra, Logarithm, Linear independence and Pythagorean theorem.
 
-The structure of integers, equations and shapes, with the ideas behind cryptography and proofs.
-
 ## The basic idea
 
 What is the quadratic formula? X equals negative b plus or minus the square root of b squared minus 4ac, all over 2a.

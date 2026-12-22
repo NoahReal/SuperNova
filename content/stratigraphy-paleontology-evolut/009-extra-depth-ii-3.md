@@ -50,8 +50,6 @@ Triassic: Flowering plants.
 
 Jurassic: Ice ages.
 
-Cretaceous: Volcano only.
-
 Chicxulub: A volcano.
 
 Cenozoic: Age of reptiles.
@@ -82,7 +80,7 @@ Type: recall
 Q: How did the Cretaceous end?
 A: With an asteroid impact extinction about 66 million years ago.
 Choices: Very old rocks, millions to billions of years. ; About 6 to 7 million years ago.
-Why: Non-avian dinosaurs vanished. Volcano only.
+Why: Non-avian dinosaurs vanished.
 
 Type: recall
 Q: What is Chicxulub?

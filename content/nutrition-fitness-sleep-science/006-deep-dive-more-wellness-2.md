@@ -52,10 +52,6 @@ VO2 max: Partly genetic.
 
 Sleep stages: Alcohol disrupts REM.
 
-Sleep debt: Needs vary.
-
-Ultra-processed foods: Definitions vary.
-
 Sodium: Needed in small amounts.
 
 Mediterranean diet: Hard to isolate effects.
@@ -82,13 +78,13 @@ Type: short
 Q: Why is chronic short sleep harmful?
 A: It impairs memory, mood and health.
 Choices: Light, deep and REM sleep. ; Carbohydrates, protein and fat.
-Why: Weekends don't fully repay it. Needs vary.
+Why: Weekends don't fully repay it.
 
 Type: recall
 Q: Why are ultra-processed foods a concern?
 A: They are energy-dense and easy to overeat.
 Choices: Plants, olive oil, fish and moderate wine. ; Even mild dehydration lowers focus and endurance.
-Why: Linked to poor outcomes. Definitions vary.
+Why: Linked to poor outcomes.
 
 Type: short
 Q: Why limit sodium?

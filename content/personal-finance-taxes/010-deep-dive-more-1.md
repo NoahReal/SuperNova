@@ -9,8 +9,6 @@ visuals: cmap:Budget ; Pay yourself first ; Net worth ; Credit utilization ; Mor
 
 In this lesson: Budget, Pay yourself first, Net worth, Credit utilization, Mortgage, Variable rate and Down payment.
 
-The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
-
 ## The basic idea
 
 What is the 50/30/20 rule? About 50% needs, 30% wants and 20% savings and debt.
@@ -34,8 +32,6 @@ Budget: It is a rough guide.
 Pay yourself first: It builds the habit.
 
 Net worth: It tracks progress.
-
-Credit utilization: Lower is better.
 
 Mortgage: It gives payment certainty.
 
@@ -83,7 +79,7 @@ Type: recall
 Q: What is credit utilization?
 A: The share of available credit you use.
 Choices: A loan whose interest changes with market rates. ; A loan whose rate stays constant for the term.
-Why: Lower is better. Using total debt.
+Why: Using total debt.
 
 Type: recall
 Q: What is a fixed-rate mortgage?

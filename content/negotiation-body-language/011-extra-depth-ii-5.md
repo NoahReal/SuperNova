@@ -30,33 +30,11 @@ How does framing affect decisions? Presenting as gain or loss changes choices.
 
 Mehrabian: Often misquoted.
 
-Proxemics: Edward Hall.
-
-Handshake: Norms.
-
-Voice: Delivery.
-
 Rapport: Small talk.
-
-Reciprocity: Cialdini.
-
-Framing: Kahneman.
 
 ## Watch out for
 
 Mehrabian: All talk.
-
-Proxemics: Touch.
-
-Handshake: Rudeness.
-
-Voice: None.
-
-Rapport: Waste.
-
-Reciprocity: Revenge.
-
-Framing: Facts.
 
 ## Questions
 
@@ -70,37 +48,32 @@ Type: short
 Q: What is proxemics?
 A: Use of personal space.
 Choices: They pressure parties toward concessions. ; Deviations from normal behaviour are informative.
-Why: Edward Hall. Touch.
 
 Type: short
 Q: What does a firm handshake convey?
 A: Confidence in many cultures.
 Choices: Brief involuntary facial expressions. ; Preparation.
-Why: Norms. Rudeness.
 
 Type: short
 Q: How does tone affect persuasion?
 A: Calm, slower speech signals authority.
 Choices: Underlying needs rather than stated positions. ; Barely better than chance.
-Why: Delivery. None.
 
 Type: short
 Q: Why build rapport?
 A: Trust eases agreement.
 Choices: Lost trust and reputation. ; In directness, time and relationships.
-Why: Small talk. Waste.
+Why: Small talk.
 
 Type: short
 Q: What is reciprocity?
 A: Feeling obliged to return favours.
 Choices: It creates more trade-off opportunities. ; Underlying needs rather than stated positions.
-Why: Cialdini. Revenge.
 
 Type: recall
 Q: How does framing affect decisions?
 A: Presenting as gain or loss changes choices.
 Choices: It pressures the other side to fill the gap. ; Asking for small extras at the end.
-Why: Kahneman. Facts.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Mehrabian, Proxemics, Handshake, Voice).

@@ -9,8 +9,6 @@ visuals: photo:Outlier | links
 
 In this lesson: Sampling bias, Bayes in practice, Outliers, Variance, Sample size, Hypothesis testing, Multiple comparisons and Effect size.
 
-Base rates, Bayes, sampling, causation, estimation and biases: the toolkit for thinking clearly under uncertainty.
-
 ## The basic idea
 
 What is sampling bias? A sample that doesn't represent the population.
@@ -61,8 +59,6 @@ Sample size: Diminishing returns.
 
 Hypothesis testing: Low power misleads.
 
-Multiple comparisons: P-hacking.
-
 Effect size: Practical relevance.
 
 ## Questions
@@ -107,7 +103,7 @@ Type: short
 Q: What is the multiple comparisons problem?
 A: Many tests make false positives likely.
 Choices: Natural experiments, instruments and careful controls. ; No linear relationship.
-Why: Adjust thresholds. P-hacking.
+Why: Adjust thresholds.
 
 Type: recall
 Q: Why report effect size?

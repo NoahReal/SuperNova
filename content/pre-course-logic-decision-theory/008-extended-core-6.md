@@ -60,8 +60,6 @@ Marginal thinking: Using averages.
 
 Probability basics: Subtracting from 100 without converting.
 
-Independence: Adding them.
-
 At least one: Adding overlapping probabilities.
 
 Inference to best explanation: Choosing the first idea.
@@ -96,7 +94,7 @@ Type: short
 Q: How do you compute the probability of two independent events?
 A: Multiply their probabilities.
 Choices: A statement always true. ; Underestimating time and cost of tasks.
-Why: It simplifies risk. Adding them.
+Why: It simplifies risk.
 
 Type: recall
 Q: How do you find the probability of at least one event?

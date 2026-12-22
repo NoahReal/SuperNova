@@ -9,8 +9,6 @@ visuals: photo:Red giant | links
 
 In this lesson: Stellar lifecycle, Red giant, White dwarf, Black hole, Hubble's law, Redshift, Dark energy and Exoplanets.
 
-From the Sun and stars to black holes and the fate of the universe.
-
 ## The basic idea
 
 What determines a star's fate? Its mass.

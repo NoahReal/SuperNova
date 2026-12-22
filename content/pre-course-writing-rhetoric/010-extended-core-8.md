@@ -42,15 +42,11 @@ Editing: It exposes clumsy phrasing.
 
 ## Watch out for
 
-Revision strategy: Skipping it.
-
 Voice: Mixing with tone.
 
 Show vs tell: Applying it to all writing.
 
 Hook: Using clichés.
-
-Signposting: Over-explaining.
 
 Editing: Skimming silently.
 
@@ -60,7 +56,7 @@ Type: recall
 Q: What is reverse outlining?
 A: Listing each paragraph's main point after drafting to check structure.
 Choices: Joining two independent clauses with only a comma. ; Revising changes ideas and structure, editing fixes sentences and errors.
-Why: It exposes gaps. Skipping it.
+Why: It exposes gaps.
 
 Type: recall
 Q: What is a writer's voice?
@@ -84,7 +80,7 @@ Type: recall
 Q: What is signposting?
 A: Words that tell readers where the argument is going.
 Choices: By showing similarity between a familiar and unfamiliar idea. ; Listing each paragraph's main point after drafting to check structure.
-Why: It aids navigation. Over-explaining.
+Why: It aids navigation.
 
 Type: short
 Q: What is a good editing technique?

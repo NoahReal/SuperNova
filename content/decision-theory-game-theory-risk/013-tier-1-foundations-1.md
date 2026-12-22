@@ -32,10 +32,6 @@ Valid vs sound: Evaluating arguments.
 
 Deductive vs inductive: Reasoning types.
 
-Fallacy: Argument analysis.
-
-Expected value: Decision problems.
-
 ## Watch out for
 
 Argument: Thinking an argument is a quarrel.
@@ -72,12 +68,12 @@ Type: recall
 Q: What is a logical fallacy?
 A: A pattern of reasoning that looks persuasive but is flawed.
 Choices: Deduction guarantees the conclusion, induction makes it probable. ; Valid: conclusion follows from premises, sound: valid with true premises.
-Why: Argument analysis. Thinking a fallacious argument has a false conclusion.
+Why: Thinking a fallacious argument has a false conclusion.
 
 Type: short
 Q: What does expected value tell you?
 A: The probability-weighted average outcome.
-Why: Decision problems. Ignoring variance and bankroll.
+Why: Ignoring variance and bankroll.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Argument, Valid vs sound, Deductive vs inductive, Fallacy).

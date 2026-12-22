@@ -9,8 +9,6 @@ visuals: photo:Sociality | links
 
 In this lesson: Magnanimous, Taciturn, Loquacious, Gregarious, Sanguine, Phlegmatic, Irascible and Obstinate.
 
-Precise, sophisticated words used by articulate native speakers, each with a pronunciation guide, a model sentence and a note on register or nuance. Say each word aloud before you check the answer.
-
 ## The basic idea
 
 What does “magnanimous” (mag-NAN-ih-mus) mean? Generous and forgiving, especially towards a rival.

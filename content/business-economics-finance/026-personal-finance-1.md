@@ -9,8 +9,6 @@ visuals: cmap:Budgeting ; Emergency fund ; Pay yourself first ; Compound growth 
 
 In this lesson: Budgeting, Emergency fund, Pay yourself first, Compound growth, Inflation, TFSA and RRSP.
 
-Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
-
 ## The basic idea
 
 Budgeting: Track income and spending; the 50/30/20 rule (needs/wants/saving) is a common start.
@@ -20,6 +18,8 @@ Emergency fund: Cash for 3–6 months of expenses in a high-interest savings acc
 Pay yourself first: Automatically save or invest a fixed amount each payday.
 
 Compound growth: Starting early matters most because growth compounds on itself.
+
+## More to know
 
 Inflation: Cash loses buying power over time; investing aims to beat it.
 

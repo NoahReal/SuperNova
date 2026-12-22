@@ -56,13 +56,7 @@ Gambler's fallacy: Hot hand debates.
 
 Monty Hall: Intuition says 50-50.
 
-Birthday problem: Counterintuitive.
-
 Correlation coefficient: Outliers distort.
-
-Causal inference: Fragile.
-
-Forecast calibration: Overconfidence is common.
 
 ## Questions
 
@@ -94,7 +88,7 @@ Type: short
 Q: How many people make a shared birthday likely?
 A: About 23 for even odds.
 Choices: Low prevalence swamps true cases. ; Natural experiments, instruments and careful controls.
-Why: Pairs grow quickly. Counterintuitive.
+Why: Pairs grow quickly.
 
 Type: short
 Q: What does r near zero mean?
@@ -106,13 +100,13 @@ Type: short
 Q: How can we learn causation without experiments?
 A: Natural experiments, instruments and careful controls.
 Choices: Many tests make false positives likely. ; It reduces random error.
-Why: Hard assumptions. Fragile.
+Why: Hard assumptions.
 
 Type: recall
 Q: What is calibration in forecasting?
 A: Events given 70 percent happen about 70 percent of the time.
 Choices: Switching wins two thirds of the time. ; Significance doesn't show how big an effect is.
-Why: Superforecasters track it. Overconfidence is common.
+Why: Superforecasters track it.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Poisson distribution, Expected value fallacy, Gambler's fallacy, Monty Hall).

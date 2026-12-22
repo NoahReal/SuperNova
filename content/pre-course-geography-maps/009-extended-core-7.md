@@ -58,8 +58,6 @@ Borders: Thinking all follow landforms.
 
 Landlocked: Including island nations.
 
-Capital cities: Saying Sydney.
-
 ## Questions
 
 Type: recall
@@ -102,7 +100,7 @@ Type: short
 Q: What is the capital of Australia?
 A: Canberra.
 Choices: Pacific, Atlantic, Indian, Southern and Arctic. ; The Atlantic and Pacific oceans.
-Why: Capitals are often not the largest city. Saying Sydney.
+Why: Capitals are often not the largest city.
 
 Type: short
 Q: What is the capital of Brazil?

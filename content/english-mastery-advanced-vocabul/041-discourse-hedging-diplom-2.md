@@ -49,15 +49,11 @@ With regard to: Formal; about is informal.
 
 That said: Conversational and polished.
 
-To be fair: Conversational.
-
 Arguably: Hedging device.
 
 Tend to: Softens claims.
 
 It seems that: Cautious and polite.
-
-To some extent: Diplomatic.
 
 ## Questions
 
@@ -77,7 +73,7 @@ Type: short
 Q: What does to be fair signal?
 A: A softening concession before criticism.
 Choices: A result or consequence. ; Partial agreement.
-Why: Example: To be fair, he did try. Conversational.
+Why: Example: To be fair, he did try.
 
 Type: recall
 Q: What does arguably do to a claim?
@@ -100,7 +96,7 @@ Type: short
 Q: What does to some extent signal?
 A: Partial agreement.
 Choices: Adds a further, usually stronger point. ; Briefly.
-Why: Example: I agree with you to some extent. Diplomatic.
+Why: Example: I agree with you to some extent.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (With regard to, That said, To be fair, Arguably).

@@ -10,8 +10,6 @@ photo_from: political-ideologies-systems-of/systems-institutions-1
 
 In this lesson: Social contract (deep dive), Separation of powers (deep dive), Presidential vs parliamentary, Federal vs unitary, First past the post, Proportional representation (deep dive) and Duverger's law.
 
-The ideas that organize politics and the structures that distribute power, side by side.
-
 ## The basic idea
 
 What is the social contract? The idea that people give up some freedom to the state in return for order and protection.

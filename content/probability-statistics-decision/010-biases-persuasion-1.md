@@ -9,8 +9,6 @@ visuals: photo:Loss aversion | links
 
 In this lesson: Anchoring, Loss aversion, Confirmation bias, Sunk cost fallacy, Reciprocity and labeling and BATNA.
 
-Base rates, Bayes, sampling, causation, estimation and biases: the toolkit for thinking clearly under uncertainty.
-
 ## The basic idea
 
 Why does the first number mentioned in a negotiation matter so much? People adjust insufficiently from an initial reference point.

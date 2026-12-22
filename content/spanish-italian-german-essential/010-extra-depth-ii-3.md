@@ -30,8 +30,6 @@ Do Spanish nouns have gender? Yes, masculine or feminine.
 
 ## How it works
 
-Hallo: It is informal.
-
 Danke: Danke schon is thanks very much.
 
 Bitte: It does both.
@@ -70,7 +68,7 @@ Type: short
 Q: What does hallo mean in German?
 A: Hello.
 Choices: Thank you. ; Uno, dos, tres.
-Why: It is informal. Saying thanks.
+Why: Saying thanks.
 
 Type: short
 Q: What does danke mean?

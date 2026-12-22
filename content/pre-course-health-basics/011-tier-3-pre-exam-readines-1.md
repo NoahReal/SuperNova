@@ -27,8 +27,6 @@ When should you seek professional medical advice? When symptoms are severe, pers
 
 ## How it works
 
-Risk factors: Epidemiology.
-
 Prevention levels: Public health.
 
 Evidence quality: Reading health news.
@@ -59,7 +57,7 @@ Type: recall
 Q: What is a risk factor?
 A: Something that raises the chance of a disease.
 Choices: Most lack evidence and are hard to maintain. ; When symptoms are severe, persistent or worrying.
-Why: Epidemiology. Treating it as a cause.
+Why: Treating it as a cause.
 
 Type: recall
 Q: What are primary, secondary and tertiary prevention?

@@ -2,7 +2,7 @@
 id: deep-dive-more-war-2
 title: Trench warfare, Stalingrad and Naval power
 unit: deep-dive-more-war
-visuals: photo:Navy | map:Afghanistan ; Vietnam | links
+visuals: photo:Navy | links
 builds_on: deep-dive-more-war-1
 ---
 
@@ -36,8 +36,6 @@ Nuclear deterrence: Mutually assured destruction.
 
 Guerrilla warfare: Political support is key.
 
-Asymmetric conflict: Vietnam and Afghanistan.
-
 ## Watch out for
 
 Trench warfare: Tanks and tactics later broke it.
@@ -47,8 +45,6 @@ Stalingrad: Winter and supply failed Germans.
 Naval power: Land power still matters.
 
 Nuclear deterrence: Depends on rational actors.
-
-Guerrilla warfare: Prolonged.
 
 Asymmetric conflict: Political will falters.
 
@@ -82,13 +78,13 @@ Type: recall
 Q: How do guerrillas fight stronger forces?
 A: Avoid battle, strike and blend with civilians.
 Choices: Combining military force with disinformation and economic pressure. ; It enables attacks on infrastructure without crossing borders.
-Why: Political support is key. Prolonged.
+Why: Political support is key.
 
 Type: recall
 Q: Why do stronger powers lose asymmetric wars?
 A: Weaker side's stakes are higher and time favours them.
 Choices: A continuation of politics by other means. ; Avoid battle, strike and blend with civilians.
-Why: Vietnam and Afghanistan. Political will falters.
+Why: Political will falters.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Trench warfare, Stalingrad, Naval power, Nuclear deterrence).

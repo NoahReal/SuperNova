@@ -42,14 +42,6 @@ Food security: Four pillars.
 
 Trawling: Hook and line.
 
-Cod moratorium: Thrived.
-
-MSC: Farmed only.
-
-EEZ: Territorial.
-
-Salmon: None.
-
 Food security: Farm size.
 
 ## Questions
@@ -64,25 +56,25 @@ Type: recall
 Q: What happened to Atlantic cod?
 A: The northern stock collapsed and was closed in 1992.
 Choices: It can build fuel and worsen later fires. ; One whose genes were altered by engineering.
-Why: Newfoundland impact. Thrived.
+Why: Newfoundland impact.
 
 Type: short
 Q: What does the MSC label certify?
 A: Sustainable wild-caught fisheries.
 Choices: Dragging nets along the seabed. ; Removing all trees in an area.
-Why: Consumer guide. Farmed only.
+Why: Consumer guide.
 
 Type: recall
 Q: What is an exclusive economic zone?
 A: Waters extending 200 nautical miles where a state controls resources.
 Choices: It breaks pest cycles and restores soil nutrients. ; Controls production of dairy and poultry to stabilize prices.
-Why: Fish rights. Territorial.
+Why: Fish rights.
 
 Type: short
 Q: Why are salmon farms controversial?
 A: Disease, escapes and pollution risks.
 Choices: Wind and water removing bare soil. ; They extend seasons and control climate.
-Why: Wild stocks affected. None.
+Why: Wild stocks affected.
 
 Type: short
 Q: What is food security?

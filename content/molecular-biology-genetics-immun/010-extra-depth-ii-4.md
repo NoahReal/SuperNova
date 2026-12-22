@@ -30,39 +30,17 @@ What do T cells do? Kill infected cells and coordinate responses.
 
 ## How it works
 
-CRISPR: Precise.
-
 Genome sequencing: Cost fell.
 
 Human genome: Project completed.
-
-Cloning: Dolly.
-
-Stem cells: Potency.
 
 Innate immunity: Skin, phagocytes.
 
 Adaptive immunity: B and T cells.
 
-T cells: Cell-mediated.
-
 ## Watch out for
 
-CRISPR: Vaccine.
-
-Genome sequencing: Editing.
-
 Human genome: 3 million.
-
-Cloning: Mutation.
-
-Stem cells: Fixed.
-
-Innate immunity: Memory.
-
-Adaptive immunity: Fast.
-
-T cells: Antibodies.
 
 ## Questions
 
@@ -70,13 +48,12 @@ Type: recall
 Q: What is CRISPR?
 A: A gene-editing tool using guided Cas9 cuts.
 Choices: Heritable changes in gene expression without altering DNA. ; Genes close on a chromosome inherited together.
-Why: Precise. Vaccine.
 
 Type: short
 Q: What is genome sequencing?
 A: Reading the full DNA sequence.
 Choices: Specific defence with memory. ; AUG.
-Why: Cost fell. Editing.
+Why: Cost fell.
 
 Type: short
 Q: How many base pairs in the human genome?
@@ -88,31 +65,28 @@ Type: short
 Q: What is cloning?
 A: Making a genetically identical copy.
 Choices: Making RNA from a DNA template. ; Genetic instructions.
-Why: Dolly. Mutation.
 
 Type: recall
 Q: What are stem cells?
 A: Cells that can become other cell types.
 Choices: A with T and C with G. ; Heritable changes in gene expression without altering DNA.
-Why: Potency. Fixed.
 
 Type: short
 Q: What is innate immunity?
 A: Rapid non-specific defence.
 Choices: Separates DNA fragments by size. ; They enable faster responses on re-exposure.
-Why: Skin, phagocytes. Memory.
+Why: Skin, phagocytes.
 
 Type: short
 Q: What is adaptive immunity?
 A: Specific defence with memory.
 Choices: An overreaction to a harmless antigen. ; Probabilities of offspring genotypes.
-Why: B and T cells. Fast.
+Why: B and T cells.
 
 Type: short
 Q: What do T cells do?
 A: Kill infected cells and coordinate responses.
 Choices: Control which genes are turned on. ; Single-stranded with uracil and ribose.
-Why: Cell-mediated. Antibodies.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (CRISPR, Genome sequencing, Human genome, Cloning).

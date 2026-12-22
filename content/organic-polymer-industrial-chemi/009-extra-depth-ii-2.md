@@ -30,33 +30,7 @@ What is polymerization? Linking small monomers into long chains.
 
 Carboxylic acid: Acetic acid.
 
-Ester: Flavours.
-
-Amine: Proteins.
-
-Isomers: Butane.
-
-Chirality: Hands.
-
 Thalidomide: Drug safety.
-
-Polymerization: Plastics.
-
-## Watch out for
-
-Carboxylic acid: OH.
-
-Ester: Salts.
-
-Amine: Alcohol.
-
-Isomers: Isotopes.
-
-Chirality: Same.
-
-Thalidomide: None.
-
-Polymerization: Breaking.
 
 ## Questions
 
@@ -64,43 +38,38 @@ Type: short
 Q: What is a carboxylic acid group?
 A: COOH.
 Choices: Drink bottles and fibres. ; A synthetic polyamide used in fibres.
-Why: Acetic acid. OH.
+Why: Acetic acid.
 
 Type: recall
 Q: What are esters?
 A: Compounds from acids and alcohols, often fruity.
 Choices: A ring of six carbons with delocalized electrons. ; It is an oxidizer that can explode.
-Why: Flavours. Salts.
 
 Type: recall
 Q: What is an amine?
 A: A compound with a nitrogen group derived from ammonia.
 Choices: Compounds with the same formula but different structure. ; A ring of six carbons with delocalized electrons.
-Why: Proteins. Alcohol.
 
 Type: recall
 Q: What are isomers?
 A: Compounds with the same formula but different structure.
 Choices: An atom group giving a molecule characteristic reactions. ; Compounds from acids and alcohols, often fruity.
-Why: Butane. Isotopes.
 
 Type: short
 Q: What is chirality?
 A: Molecules that are non-superimposable mirror images.
 Choices: One microbes can break down. ; Heating rubber with sulphur for strength.
-Why: Hands. Same.
 
 Type: short
 Q: Why did thalidomide teach chirality's importance?
 A: One enantiomer was harmful.
 Choices: Ethylene monomers by addition. ; One microbes can break down.
-Why: Drug safety. None.
+Why: Drug safety.
 
 Type: short
 Q: What is polymerization?
 A: Linking small monomers into long chains.
 Choices: Breaking large hydrocarbons into smaller ones. ; One microbes can break down.
-Why: Plastics. Breaking.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Carboxylic acid, Ester, Amine, Isomers).

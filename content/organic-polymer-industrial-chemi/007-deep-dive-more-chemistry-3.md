@@ -40,8 +40,6 @@ Aspirin: Still can cause bleeding.
 
 Green chemistry: Greener routes may cost more.
 
-Plastic recycling: Downcycling is common.
-
 Biofuels: Net benefit depends on production.
 
 Lithium-ion battery: Heat can cause failure.
@@ -64,7 +62,7 @@ Type: short
 Q: Why is plastic recycling hard?
 A: Mixed types and contamination reduce quality.
 Choices: Salicylic acid, originally from willow bark. ; An ester and water.
-Why: Resin codes help sorting. Downcycling is common.
+Why: Resin codes help sorting.
 
 Type: recall
 Q: What is the main trade-off of biofuels?

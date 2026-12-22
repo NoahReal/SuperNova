@@ -9,8 +9,6 @@ visuals: photo:Maple leaf | links
 
 In this lesson: Maple leaf, Beaver, Canadian flag colours, PEI flag, Lady's slipper, Blue jay and Stars and Stripes.
 
-World records, languages, food and drink, awards, cars and transport, units and symbols: the trivia that comes up everywhere.
-
 ## The basic idea
 
 Maple leaf: National symbol; on the flag since 1965.
@@ -20,6 +18,8 @@ Beaver: Official national animal, reflecting the fur trade.
 Canadian flag colours: Red and white declared official colours by King George V in 1921.
 
 PEI flag: Lion above an oak tree with three saplings (the three counties).
+
+## More to know
 
 Lady's slipper: Provincial flower.
 

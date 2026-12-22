@@ -9,8 +9,6 @@ visuals: photo:Aeschylus | links
 
 In this lesson: Homer, The Iliad, The Odyssey, Virgil, Ovid, Greek tragedy, Aeschylus and Euripides.
 
-The great works and traditions that shaped storytelling, from epics and tragedy to the modern novel across cultures.
-
 ## The basic idea
 
 What are the two epics attributed to Homer? The Iliad and the Odyssey.
@@ -55,14 +53,6 @@ The Iliad: Saying it covers the whole war.
 
 The Odyssey: Confusing it with the Aeneid.
 
-Virgil: Crediting Ovid.
-
-Ovid: Mixing with Virgil.
-
-Greek tragedy: Crediting Euripides.
-
-Aeschylus: Naming Sophocles.
-
 Euripides: Saying he wrote comedies.
 
 ## Questions
@@ -89,25 +79,25 @@ Type: short
 Q: What did Virgil write?
 A: The Aeneid, Rome's epic about Aeneas.
 Choices: The Iliad and the Odyssey. ; Bram Stoker.
-Why: It linked Rome to Troy. Crediting Ovid.
+Why: It linked Rome to Troy.
 
 Type: short
 Q: What is Ovid's best known work?
 A: Metamorphoses.
 Choices: Spare, direct prose. ; Mark Twain.
-Why: It retells myths of transformation. Mixing with Virgil.
+Why: It retells myths of transformation.
 
 Type: short
 Q: Who wrote Oedipus Rex?
 A: Sophocles.
 Choices: Old English. ; Lewis Carroll.
-Why: It is a model of tragedy. Crediting Euripides.
+Why: It is a model of tragedy.
 
 Type: short
 Q: What is Aeschylus known for?
 A: The Oresteia trilogy.
 Choices: Old English. ; Lord Byron.
-Why: He is the earliest great tragedian. Naming Sophocles.
+Why: He is the earliest great tragedian.
 
 Type: short
 Q: What marks Euripides?

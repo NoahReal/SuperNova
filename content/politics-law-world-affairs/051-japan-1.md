@@ -10,8 +10,6 @@ photo_from: world-civics-snapshots/japan-1
 
 In this lesson: Japan system, Japanese Diet and Article 9.
 
-Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
-
 ## The basic idea
 
 How is Japan governed? A parliamentary system with an emperor as symbolic head of state.
@@ -25,8 +23,6 @@ What is Article 9 of Japan's constitution? A clause renouncing war and limiting 
 Japan system: Diet is bicameral.
 
 Japanese Diet: Lower house is more powerful.
-
-Article 9: Adopted in 1947.
 
 ## Watch out for
 
@@ -54,7 +50,7 @@ Type: recall
 Q: What is Article 9 of Japan's constitution?
 A: A clause renouncing war and limiting military forces.
 Choices: Japan's two-house parliament of House of Representatives and House of Councillors. ; A parliamentary system with an emperor as symbolic head of state.
-Why: Adopted in 1947. Self-defence forces exist under it.
+Why: Self-defence forces exist under it.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Japan system, Japanese Diet, Article 9).

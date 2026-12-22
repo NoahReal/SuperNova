@@ -9,8 +9,6 @@ visuals: photo:List of countries and dependencies by area | map:United States ; 
 
 In this lesson: Largest countries, Smallest countries, Landlocked count, Equator countries, Capitals confusion, Capitals confusion Brazil and Turkey's capital.
 
-All 197 countries with capitals, flags, size and population, plus world geography records. Learn by continent, then drill capitals and flags until automatic.
-
 ## The basic idea
 
 Which are the five largest countries by area? Russia, Canada, China, the United States and Brazil.

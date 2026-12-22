@@ -9,8 +9,6 @@ visuals: cmap:Salary cap ; Franchise valuation ; Media rights ; Relegation ; Box
 
 In this lesson: Salary cap, Franchise valuation, Media rights, Relegation, Box office, Streaming economics and Intellectual property.
 
-How leagues, broadcasters, studios and streamers actually make and move money.
-
 ## The basic idea
 
 What does a salary cap do? Limits team payroll to promote competitive balance.
@@ -51,11 +49,7 @@ Franchise valuation: Public subsidies controversial.
 
 Media rights: Fans pay more.
 
-Relegation: Financial risk.
-
 Box office: Streaming reduced windows.
-
-Streaming economics: Churn.
 
 Intellectual property: Risk of fatigue.
 
@@ -83,7 +77,7 @@ Type: recall
 Q: How does relegation differ from North American leagues?
 A: Bottom teams drop to a lower division.
 Choices: Theatres keep part of ticket sales and studios the rest. ; Content costs were high and subscriber growth slowed.
-Why: Adds stakes. Financial risk.
+Why: Adds stakes.
 
 Type: recall
 Q: How is box office split?
@@ -95,7 +89,7 @@ Type: recall
 Q: Why did streaming services raise prices?
 A: Content costs were high and subscriber growth slowed.
 Choices: Bottom teams drop to a lower division. ; Streaming pays little, so live income matters.
-Why: Password sharing. Churn.
+Why: Password sharing.
 
 Type: short
 Q: Why is IP valuable in entertainment?

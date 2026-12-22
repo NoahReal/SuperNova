@@ -60,8 +60,6 @@ Black hole: Calling it a hole in space.
 
 Asteroids and comets: Mixing composition.
 
-Meteor: Using them interchangeably.
-
 Satellites: Saying it escapes gravity.
 
 Climate change: Blaming the Sun alone.
@@ -102,7 +100,7 @@ Type: recall
 Q: What is the difference between meteor and meteorite?
 A: A meteor is the streak of light, a meteorite is a piece that reaches the ground.
 Choices: Heat from the interior moves the mantle, and plates slide on it. ; The time for half of a radioactive sample to decay.
-Why: Terms describe stages. Using them interchangeably.
+Why: Terms describe stages.
 
 Type: short
 Q: What keeps a satellite in orbit?

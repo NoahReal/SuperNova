@@ -44,19 +44,11 @@ Live events: Ticket fees.
 
 ## Watch out for
 
-Merchandising: Counterfeits.
-
-Sponsorships: Controversies.
-
 Ticket pricing: Fan backlash.
-
-Esports: Volatile.
 
 Talent agents: Conflicts of interest.
 
 Film financing: Hollywood accounting.
-
-Live events: Costs.
 
 ## Questions
 
@@ -64,13 +56,13 @@ Type: short
 Q: How do teams earn from merchandise?
 A: Selling apparel and licensed goods.
 Choices: Franchises generate sequels and merchandise. ; New revenue and partnerships.
-Why: Stars drive sales. Counterfeits.
+Why: Stars drive sales.
 
 Type: short
 Q: Why do brands sponsor sports?
 A: Reach engaged audiences.
 Choices: New revenue and partnerships. ; Broadcasting deals provide major revenue.
-Why: Naming rights. Controversies.
+Why: Naming rights.
 
 Type: short
 Q: What is dynamic ticket pricing?
@@ -82,7 +74,7 @@ Type: short
 Q: What is esports?
 A: Organised competitive video gaming.
 Choices: Media rights and scarcity drive prices. ; Broadcasting deals provide major revenue.
-Why: Prize pools and streaming. Volatile.
+Why: Prize pools and streaming.
 
 Type: short
 Q: What do agents do?
@@ -100,7 +92,7 @@ Type: recall
 Q: Why do concerts rely on touring?
 A: Streaming pays little, so live income matters.
 Choices: Content costs were high and subscriber growth slowed. ; Limits team payroll to promote competitive balance.
-Why: Ticket fees. Costs.
+Why: Ticket fees.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Merchandising, Sponsorships, Ticket pricing, Esports).

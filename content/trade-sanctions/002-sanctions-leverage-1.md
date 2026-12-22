@@ -9,8 +9,6 @@ visuals: photo:United States government sanctions | links
 
 In this lesson: How sanctions work, SWIFT and dollar dominance, Secondary sanctions, Export controls and Energy as leverage.
 
-Tariffs, sanctions and supply chains: how economic pressure works and when it backfires.
-
 ## The basic idea
 
 How are sanctions supposed to change behaviour? They raise the cost of policies by cutting access to finance, trade and technology.

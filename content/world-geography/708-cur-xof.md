@@ -47,7 +47,7 @@ Guinea-Bissau: capital Bissau, 36,125 km², in Western Africa.
 
 ## In context
 
-Find the highlighted countries on the map. Most patterns like this one follow the land: mountains, coasts, rivers and old empires.
+Of these, Niger is the largest, at 1,267,000 km², and Guinea-Bissau the smallest, at 36,125 km². All of them are in Africa.
 
 ## Questions
 

@@ -9,8 +9,6 @@ visuals: cmap:Kylian Mbappé ; Erling Haaland ; Lamine Yamal ; Harry Kane ; Vin�
 
 In this lesson: Kylian Mbappé, Erling Haaland, Lamine Yamal, Harry Kane, Vinícius Júnior, Mohamed Salah, Ousmane Dembélé, Raphinha, Robert Lewandowski, Lautaro Martínez, Julián Álvarez, Bukayo Saka, Luis Díaz, Michael Olise, Khvicha Kvaratskhelia, Victor Osimhen, Alexander Isak, Viktor Gyökeres, Rafael Leão, Son Heung-min, Désiré Doué, Nico Williams, Bradley Barcola, Rodrygo, Marcus Thuram, Hugo Ekitiké, Ademola Lookman, Cody Gakpo, Kenan Yıldız, Jonathan David, Ferran Torres, Antoine Griezmann and Dušan Vlahović.
 
-The world's most popular sport, played by 11 a side on a grass pitch. Club football runs through national leagues (Premier League, La Liga, Serie A, Bundesliga, Ligue 1) and continental cups led by the UEFA Champions League. International football peaks with the FIFA World Cup every four years; Spain won the 2026 edition. Learn the giant clubs and their rivalries first, then the all-time greats, then the trophy history.
-
 ## The basic idea
 
 Kylian Mbappé: French superstar forward with blistering pace who won the 2018 World Cup as a teenager and scored a hat-trick in the 2022 final.
@@ -46,6 +44,8 @@ Khvicha Kvaratskhelia: Georgian winger nicknamed "Kvaradona" who helped Napoli w
 Victor Osimhen: Nigerian striker who led Napoli to the 2023 Scudetto and became Africa's Player of the Year.
 
 Alexander Isak: Swedish striker with elegant technique who starred at Newcastle and moved to Liverpool in a British-record transfer in 2025.
+
+## More to know
 
 Viktor Gyökeres: Swedish striker who scored at a frightening rate for Sporting CP before joining Arsenal in 2025.
 

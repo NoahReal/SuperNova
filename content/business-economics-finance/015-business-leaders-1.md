@@ -9,8 +9,6 @@ visuals: cmap:Andrew Carnegie ; John D. Rockefeller ; J. P. Morgan ; Henry Ford 
 
 In this lesson: Andrew Carnegie, John D. Rockefeller, J. P. Morgan, Henry Ford, Walt Disney, Sam Walton, Ray Kroc and Akio Morita.
 
-Accounting fundamentals, micro and macro economics, corporate finance and markets, the leaders and brands that matter, personal finance in a Canadian context, and the great crashes.
-
 ## The basic idea
 
 Andrew Carnegie: Steel magnate turned philanthropist; funded libraries.
@@ -20,6 +18,8 @@ John D. Rockefeller: Richest American ever in relative terms; broken up as a mon
 J. P. Morgan: Banker who bailed out the US in the Panic of 1907.
 
 Henry Ford: Moving assembly line and the Model T; $5-a-day wage.
+
+## More to know
 
 Walt Disney: Mickey Mouse, theme parks and an entertainment empire.
 

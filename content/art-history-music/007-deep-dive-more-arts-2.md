@@ -40,8 +40,6 @@ Music theory scale: Sounds bright.
 
 Michelangelo: Master of sculpture.
 
-Mona Lisa: Stolen in 1911.
-
 ## Watch out for
 
 Blues: Influenced rock.
@@ -100,7 +98,7 @@ Type: recall
 Q: Why is the Mona Lisa famous?
 A: Leonardo's sfumato and her enigmatic smile, held at the Louvre.
 Choices: Pointed arches, ribbed vaults and flying buttresses. ; From blues, country and rhythm and blues in the 1950s.
-Why: Stolen in 1911. Fame partly from the theft.
+Why: Fame partly from the theft.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Blues, Rock and roll, Hip hop, Harmony vs melody).

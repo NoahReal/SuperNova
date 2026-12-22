@@ -9,8 +9,6 @@ visuals: photo:Original position | links
 
 In this lesson: Trolley problem, Footbridge case, Experience machine, Veil of ignorance, Ring of Gyges, Prisoner's dilemma and Tragedy of the commons.
 
-How people have reasoned about right and wrong: the major ethical theories, famous thought experiments, live moral debates (with each side's strongest case) and the vocabulary of moral philosophy.
-
 ## The basic idea
 
 Trolley problem: Whether it is right to cause harm to save more lives (Philippa Foot, Judith Jarvis Thomson).
@@ -20,6 +18,8 @@ Footbridge case: You can stop the trolley by pushing a large man off a bridge in
 Experience machine: A machine can give you any pleasurable experience you want, but they are not real.
 
 Veil of ignorance: You design society without knowing your place in it.
+
+## More to know
 
 Ring of Gyges: Whether people are just only from fear of punishment (Plato's Republic).
 

@@ -9,8 +9,6 @@ visuals: cmap:Compound interest ; Rule of 72 ; Diversification ; Index funds and
 
 In this lesson: Compound interest, Rule of 72, Diversification and Index funds and fees.
 
-The money mechanics every adult should know: compounding, registered accounts, credit, mortgages and insurance.
-
 ## The basic idea
 
 Why does money grow faster the longer you invest? Interest earns interest, so growth accelerates exponentially.

@@ -9,8 +9,6 @@ visuals: photo:Instruction cycle | links
 
 In this lesson: CPU cycle, Memory hierarchy, Operating system, Process vs thread, Compiler vs interpreter, Relational database, ACID and CAP theorem.
 
-Core ideas behind all software: algorithms, data structures, complexity, databases, networks and how a computer actually runs code.
-
 ## The basic idea
 
 What is the fetch-decode-execute cycle? The CPU fetches an instruction, decodes it and executes it, repeatedly.

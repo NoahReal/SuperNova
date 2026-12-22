@@ -29,8 +29,6 @@ What is imperialism? Extending a state's power over other territories.
 
 Historiography: Useful for essay depth.
 
-Presentism: Careful analysis.
-
 Counterfactual: Teaches causation.
 
 Evidence use: Essay structure.
@@ -64,7 +62,7 @@ Why: Useful for essay depth. Thinking history is only facts.
 Type: short
 Q: What is presentism?
 A: Judging the past by present standards.
-Why: Careful analysis. Refusing to evaluate at all.
+Why: Refusing to evaluate at all.
 
 Type: recall
 Q: What is a counterfactual?

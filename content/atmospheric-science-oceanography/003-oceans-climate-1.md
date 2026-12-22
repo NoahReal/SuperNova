@@ -9,8 +9,6 @@ visuals: photo:Gulf Stream | map:Mexico | links
 
 In this lesson: Thermohaline circulation, Gulf Stream, Upwelling, Ocean acidification and Sea level rise.
 
-How air and water move energy around the planet and what drives weather, ocean currents and climate change.
-
 ## The basic idea
 
 What drives thermohaline circulation? Differences in water density from temperature and salinity.

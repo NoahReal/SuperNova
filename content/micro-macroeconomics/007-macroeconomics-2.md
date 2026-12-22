@@ -42,8 +42,6 @@ Economic growth: Solow model.
 
 Quantitative easing: Used after 2008.
 
-Public debt: Debt-to-GDP matters.
-
 GDP formula: Every unit produced is bought by one of these groups.
 
 ## Watch out for
@@ -53,8 +51,6 @@ Monetarism: Money demand proved unstable.
 Phillips curve: Expectations shift the curve.
 
 Exchange rates: Short run moves are noisy.
-
-Trade deficit: Politicised.
 
 Economic growth: Growth has environmental costs.
 
@@ -88,7 +84,7 @@ Type: recall
 Q: Is a trade deficit always bad?
 A: No, it can reflect strong investment inflows or consumption.
 Choices: They raise interest rates to cool borrowing and spending. ; Central bank control of the money supply and interest rates to hit inflation and employment goals.
-Why: Matters if financed unsustainably. Politicised.
+Why: Matters if financed unsustainably.
 
 Type: recall
 Q: What drives long-run growth?
@@ -106,7 +102,7 @@ Type: recall
 Q: When does government debt become a problem?
 A: When interest costs outpace growth and investors lose confidence.
 Choices: High inflation combined with high unemployment and weak growth. ; A deficit is a yearly shortfall, debt is the accumulated total of past deficits.
-Why: Debt-to-GDP matters. Currency issuers face different limits.
+Why: Currency issuers face different limits.
 
 Type: recall
 Q: What are the components of GDP by expenditure?

@@ -33,8 +33,6 @@ Modus ponens and tollens: Core valid forms.
 
 Ad hominem: Argument critique.
 
-Decision tree: Decision analysis.
-
 Utility: Risk attitudes.
 
 Prisoner's dilemma: Game theory basics.
@@ -77,7 +75,7 @@ Type: recall
 Q: How do you use a decision tree?
 A: Multiply branch probabilities by payoffs, then choose the highest expected value.
 Choices: Value of money is diminishing, so risk-averse choices can be rational. ; If P then Q, P, so Q, If P then Q, not Q, so not P.
-Why: Decision analysis. Forgetting to fold back from the end.
+Why: Forgetting to fold back from the end.
 
 Type: recall
 Q: Why is utility different from money?

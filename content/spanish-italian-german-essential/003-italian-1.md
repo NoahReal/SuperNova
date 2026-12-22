@@ -9,8 +9,6 @@ visuals: cmap:Double consonants ; Essere and avere ; Formal Lei ; Coffee etiquet
 
 In this lesson: Double consonants, Essere and avere, Formal Lei, Coffee etiquette and Stress and accents.
 
-Core conversational phrases, grammar patterns and travel tools for three major European languages.
-
 ## The basic idea
 
 Why do double consonants matter in Italian? They are pronounced longer and change meaning: pena (pain) versus penna (pen).

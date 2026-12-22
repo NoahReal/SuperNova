@@ -52,8 +52,6 @@ Bipartite: Allowing edges inside sets.
 
 Planar graph: Calling all graphs planar.
 
-Four colour: Saying three.
-
 Spanning tree: Allowing cycles.
 
 Minimum spanning tree: Finding shortest paths.
@@ -88,7 +86,7 @@ Type: recall
 Q: What does the four colour theorem say?
 A: Any planar map can be coloured with four colours.
 Choices: A tree connecting all vertices of a graph. ; n factorial divided by k factorial times n minus k factorial.
-Why: It was proven by computer. Saying three.
+Why: It was proven by computer.
 
 Type: recall
 Q: What is a spanning tree?

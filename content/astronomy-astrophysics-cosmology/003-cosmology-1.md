@@ -9,8 +9,6 @@ visuals: photo:Big Bang | links
 
 In this lesson: Hubble expansion, Big Bang, CMB, Dark matter, Dark energy and Nucleosynthesis.
 
-From the Sun and stars to black holes and the fate of the universe.
-
 ## The basic idea
 
 What did Hubble discover? Galaxies recede from us at speeds proportional to their distance.

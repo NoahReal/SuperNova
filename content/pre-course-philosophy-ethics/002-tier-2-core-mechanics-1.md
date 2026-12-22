@@ -41,8 +41,6 @@ Free will vs determinism: Frames responsibility debates.
 
 Mind-body problem: Leads to debates on consciousness.
 
-Social contract: Hobbes, Locke and Rousseau.
-
 ## Watch out for
 
 Utilitarianism: Ignoring individual rights.
@@ -101,7 +99,7 @@ Type: recall
 Q: What is a social contract?
 A: An agreement by which people accept authority in return for protection and order.
 Choices: Right action is defined by duties and rules, not just outcomes. ; The view that mind and body are distinct substances.
-Why: Hobbes, Locke and Rousseau. Believing it was a historical event.
+Why: Believing it was a historical event.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Utilitarianism, Deontology, Virtue ethics, Categorical imperative).

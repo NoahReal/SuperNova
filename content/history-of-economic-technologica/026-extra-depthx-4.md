@@ -39,10 +39,6 @@ Zipper and more: Canada has many inventors.
 
 Ford: Saying he made the first car.
 
-Nikola Tesla: Crediting Edison.
-
-Insulin: Crediting Fleming.
-
 Basketball: Crediting an American.
 
 Zipper and more: Crediting American firms.
@@ -59,13 +55,13 @@ Type: short
 Q: What is Tesla known for?
 A: Developing alternating current systems.
 Choices: Edward Jenner. ; Louis Pasteur and Robert Koch.
-Why: It powers the grid. Crediting Edison.
+Why: It powers the grid.
 
 Type: recall
 Q: Who discovered insulin?
 A: Banting and Best at the University of Toronto in 1921.
 Choices: The theory of computation and codebreaking in WWII. ; Watson and Crick, with key data from Rosalind Franklin.
-Why: It treats diabetes. Crediting Fleming.
+Why: It treats diabetes.
 
 Type: short
 Q: Who invented basketball?

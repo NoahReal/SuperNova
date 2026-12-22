@@ -9,8 +9,6 @@ visuals: photo:Blue whale | map:Canada | links
 
 In this lesson: Blue whale, African elephant, Cheetah, Giraffe, Polar bear, Beaver, Moose and Caribou.
 
-The Solar System and cosmos, the history of space exploration (including Canada's role up to Artemis II), the animal kingdom and the planet's ecosystems.
-
 ## The basic idea
 
 Blue whale: Largest animal ever; heart about the size of a small car.
@@ -20,6 +18,8 @@ African elephant: Largest land animal.
 Cheetah: Fastest land animal.
 
 Giraffe: Tallest animal.
+
+## More to know
 
 Polar bear: Largest land carnivore; Churchill, Manitoba is its "capital.".
 

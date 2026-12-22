@@ -9,8 +9,6 @@ visuals: cmap:Purchase vs buy ; Commence vs start ; Ascertain vs find out ; Inqu
 
 In this lesson: Purchase vs buy, Commence vs start, Ascertain vs find out, Inquire vs ask, Assist vs help, Endeavour vs try, Terminate vs end and Utilize vs use.
 
-The skills that make you sound like a C2 speaker: connecting ideas, choosing register, hedging and disagreeing diplomatically, using rhetorical devices, and pronouncing difficult words correctly.
-
 ## The basic idea
 
 What is the formal word for buy? Purchase.

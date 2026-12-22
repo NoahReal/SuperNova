@@ -9,8 +9,6 @@ visuals: photo:Federalism | map:Vatican City ; Saudi Arabia ; North Korea ; Eswa
 
 In this lesson: Parliamentary democracy, Presidential democracy, Semi-presidential, Constitutional monarchy, Absolute monarchy, Federal system, Unitary system and One-party state.
 
-How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
-
 ## The basic idea
 
 Parliamentary democracy: Voters elect a legislature; the head of government (PM) comes from and answers to it.
@@ -20,6 +18,8 @@ Presidential democracy: A separately elected president leads government; separat
 Semi-presidential: An elected president shares power with a PM who answers to parliament.
 
 Constitutional monarchy: A monarch is head of state with mostly ceremonial power; elected government rules.
+
+## More to know
 
 Absolute monarchy: Saudi Arabia, Brunei, Eswatini, Vatican City.
 

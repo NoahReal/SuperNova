@@ -10,8 +10,6 @@ photo_from: military-logistics-basing/supply-reach-1
 
 In this lesson: Aerial refueling, Diego Garcia, Sealift and airlift, Prepositioning and Fuel logistics.
 
-Armies march on their stomachs: the supply lines, bases and chokepoints that decide wars.
-
 ## The basic idea
 
 Why does aerial refueling matter? It extends range, letting aircraft reach distant targets without nearby bases.

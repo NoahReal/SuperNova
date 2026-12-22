@@ -9,8 +9,6 @@ visuals: cmap:Three genders and cases ; Verb second rule ; Compound nouns ; Du v
 
 In this lesson: Three genders and cases, Verb second rule, Compound nouns, Du vs Sie and Separable verbs.
 
-Core conversational phrases, grammar patterns and travel tools for three major European languages.
-
 ## The basic idea
 
 What makes German noun grammar hard? Nouns are masculine, feminine or neuter and decline in four cases: nominative, accusative, dative, genitive.

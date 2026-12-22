@@ -9,8 +9,6 @@ visuals: photo:Climate change | links
 
 In this lesson: Climate change, Greenhouse effect, Carbon cycle, Water cycle, Nitrogen cycle, Paris Agreement (2015) and Kyoto Protocol (1997).
 
-Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
-
 ## The basic idea
 
 Climate change: Long-term warming driven mostly by greenhouse gases from burning fossil fuels; about 1.3–1.5 °C above pre-industrial levels.
@@ -20,6 +18,8 @@ Greenhouse effect: Gases like CO₂, methane and water vapour trap heat; natural
 Carbon cycle: Movement of carbon among air, oceans, rocks and life.
 
 Water cycle: Evaporation, condensation, precipitation and runoff.
+
+## More to know
 
 Nitrogen cycle: Bacteria convert nitrogen into forms plants can use.
 

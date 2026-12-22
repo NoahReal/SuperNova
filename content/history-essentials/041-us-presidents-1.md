@@ -9,8 +9,6 @@ visuals: photo:John Quincy Adams | links
 
 In this lesson: George Washington, John Adams, Thomas Jefferson, James Madison, James Monroe, John Quincy Adams, Andrew Jackson and Martin Van Buren.
 
-From the first humans to 2026: eras, civilizations, key events, the people who shaped them and the wars that changed borders. Regional tabs cover Canada (every PM), the US (every president), Europe, Africa and Latin America. Anchor each fact in time: what came before, what came after, and why it mattered.
-
 ## The basic idea
 
 George Washington: Led the Revolution; set the two-term tradition.
@@ -20,6 +18,8 @@ John Adams: First to live in the White House.
 Thomas Jefferson: Declaration of Independence; Louisiana Purchase (1803).
 
 James Madison: "Father of the Constitution"; War of 1812.
+
+## More to know
 
 James Monroe: Monroe Doctrine against European meddling in the Americas.
 

@@ -10,7 +10,7 @@ what it covers, and lessons that name countries also get a map.
 Hand-written courses (religions, history, philosophy) are never touched: only folders this
 script made (they hold a .imported marker) are rewritten.
 """
-import glob, json, math, os, re, shutil, sys, unicodedata, random
+import collections, glob, json, math, os, re, shutil, sys, unicodedata, random
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, 'content')
@@ -126,10 +126,12 @@ def fact(card):
     t, q, a = clean(card.get('t')), untrunc(card.get('question')), clean(card.get('answer'))
     if len(a.split()) <= 6 and PREFIX.match(q):  # 'Which club fits this description: ...' -> the description is the content
         return f'{a}: {sentence(PREFIX.sub("", q).rstrip("?"))}'
+    m = re.match(r'^(?:In )?which (?:city|country|place) (?:would you find|is home to|has) (?:the )?(.+?)\?$', q, re.I)
+    if m: return sentence(f'{m.group(1)} is in {a.rstrip(".")}')     # "In which city would you find X? Y" -> "X is in Y."
     return f'{sentence(q)} {sentence(a)}' 
 
 def base(t):
-    return re.split(r':\s*(clue|who and when|where|when)\b', clean(t), flags=re.I)[0].strip()
+    return re.split(r':\s*(clue|who and when|where|when|what it is)\b', clean(t), flags=re.I)[0].strip()
 
 def countries_in(text):
     found, low = [], ' ' + text.lower() + ' '
@@ -176,13 +178,23 @@ def question(card, pool, rng):
     short = len(a.split()) <= 6
     others = [x for x in pool if x != a and (len(x.split()) <= 6) == short]
     rng.shuffle(others)
-    why = ' '.join(sentence(x) for x in (card.get('mechanism'), card.get('commonTrap') or card.get('tradeoff')) if clean(x))
+    why = ' '.join(sentence(x) for x in (plain(card, 'mechanism'), plain(card, 'commonTrap') or plain(card, 'tradeoff')) if x)
     lines = [f'Type: {"short" if short else "recall"}', f'Q: {natural(field(untrunc(card["question"])))}', f'A: {a}']
     t = base(card.get('t') or '')
     if short and t and t.lower() != a.lower() and len(t.split()) <= 6 and t.lower() in a.lower(): lines.append(f'Also: {field(t)}')
     if len(others) >= 2: lines.append(f'Choices: {field(others[0])} ; {field(others[1])}')
     if why: lines.append(f'Why: {field(why)}')
     return '\n'.join(lines)
+
+BOILER = set()     # explanation lines the old deck repeats with only the name changed ("Link X to Y ... not just its name")
+def shape(c, s):
+    s = clean(s)
+    for w in {base(c.get('t') or ''), clean(c.get('answer'))}:
+        if w: s = s.replace(w, 'X')
+    return re.sub(r'\d+', '0', re.sub(r"\b[A-Z][\w'.-]*", 'X', s))
+def plain(c, key):
+    v = clean(c.get(key) or '')
+    return v if v and shape(c, v) not in BOILER else ''
 
 def lesson_md(lid, title, unit, pre, cards, primer, deck, course_title, rng, pool, first, course_id=''):
     seen, uniq = set(), []
@@ -193,10 +205,10 @@ def lesson_md(lid, title, unit, pre, cards, primer, deck, course_title, rng, poo
     why = [sentence(c['whyItMattersInCourse']) for c in uniq if clean(c.get('whyItMattersInCourse'))][:2]
     why_txt = ' '.join(why) if why else (sentence(primer) if first else '')
     basic = [fact(c) for c in uniq]
-    how = [f'{base(c.get("t") or "")}: {sentence(c["mechanism"])}' if base(c.get('t') or '') else sentence(c['mechanism'])
-           for c in uniq if clean(c.get('mechanism'))]
-    watch = [f'{base(c.get("t") or "")}: {sentence(c.get("commonTrap") or c.get("tradeoff"))}' for c in uniq
-             if clean(c.get('commonTrap') or c.get('tradeoff'))]
+    how = [f'{base(c.get("t") or "")}: {sentence(plain(c, "mechanism"))}' if base(c.get('t') or '') else sentence(plain(c, 'mechanism'))
+           for c in uniq if plain(c, 'mechanism')]
+    watch = [f'{base(c.get("t") or "")}: {sentence(plain(c, "commonTrap") or plain(c, "tradeoff"))}' for c in uniq
+             if plain(c, 'commonTrap') or plain(c, 'tradeoff')]
     pick = PICK.get(f'{course_id}/{lid}') if f'{course_id}/{lid}' in HAVE else None    # only once the photo is downloaded
     visuals = ['photo:' + pick] if pick else ['cmap:' + ' ; '.join(t.replace('|', '/') for t in topics)]
     places = countries_in(' '.join(basic + how))
@@ -244,6 +256,13 @@ def lesson_md(lid, title, unit, pre, cards, primer, deck, course_title, rng, poo
 
 def main():
     rng = random.Random(7)
+    seen = collections.Counter()
+    for subj in LEG:
+        for d in subj['decks']:
+            for c in d['cards']:
+                for k in ('mechanism', 'commonTrap', 'tradeoff'):
+                    if clean(c.get(k)): seen[shape(c, c[k])] += 1
+    BOILER.update(k for k, v in seen.items() if v > 5)
     taken = {d for d in os.listdir(CONTENT) if not os.path.exists(os.path.join(CONTENT, d, '.imported'))}
     for d in os.listdir(CONTENT):  # clear earlier imports
         if os.path.exists(os.path.join(CONTENT, d, '.imported')): shutil.rmtree(os.path.join(CONTENT, d))
@@ -278,7 +297,7 @@ def main():
             for k, group_cards in enumerate(chunk(cards)):
                 n += 1
                 lid = f'{uid}-{k + 1}'
-                md = lesson_md(lid, title_for(group_cards), uid, prev, group_cards, subj.get('primer', ''), clean(deck['name']), title, rng, pool, k == 0, cid)
+                md = lesson_md(lid, title_for(group_cards), uid, prev, group_cards, subj.get('primer', ''), clean(deck['name']), title, rng, pool, k == 0 and len(units) == 1, cid)
                 open(os.path.join(cdir, f'{n:03d}-{lid}.md'), 'w', encoding='utf-8').write(md)
                 prev = lid
         gi = GROUP_ORDER.index(group) if group in GROUP_ORDER else len(GROUP_ORDER)

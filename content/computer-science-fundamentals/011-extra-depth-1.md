@@ -9,8 +9,6 @@ visuals: photo:Hash collision | links
 
 In this lesson: Recursion, Stack vs heap, Big-O, Hash collision, Graph traversal, Dynamic programming and Concurrency.
 
-Core ideas behind all software: algorithms, data structures, complexity, databases, networks and how a computer actually runs code.
-
 ## The basic idea
 
 What is a base case? The condition that stops a recursive function.
@@ -45,8 +43,6 @@ Concurrency: It causes unpredictable behaviour.
 
 ## Watch out for
 
-Recursion: Omitting it.
-
 Stack vs heap: Calling them the same.
 
 Big-O: Saying O(n).
@@ -65,7 +61,7 @@ Type: recall
 Q: What is a base case?
 A: The condition that stops a recursive function.
 Choices: BFS explores level by level, DFS goes deep before backtracking. ; Solving a problem by storing solutions to overlapping subproblems.
-Why: It prevents infinite recursion. Omitting it.
+Why: It prevents infinite recursion.
 
 Type: recall
 Q: How do stack and heap memory differ?

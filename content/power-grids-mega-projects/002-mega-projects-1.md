@@ -9,8 +9,6 @@ visuals: cmap:Cost overruns ; Hoover and Three Gorges ; Nuclear build costs ; In
 
 In this lesson: Cost overruns, Hoover and Three Gorges, Nuclear build costs, Interconnectors and Permitting bottleneck.
 
-How electricity gets from plant to socket in real time, why grids sometimes fail, and why giant infrastructure projects usually run late and over budget.
-
 ## The basic idea
 
 Why do mega-projects almost always run over budget? Early estimates are optimistic and complexity compounds, a pattern called optimism bias and strategic misrepresentation.

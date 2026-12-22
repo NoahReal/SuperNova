@@ -9,8 +9,6 @@ visuals: photo:Maurya Empire | map:India | links
 
 In this lesson: Indus Valley urbanism, Mauryan Empire, Gupta golden age, Delhi Sultanate and Mughal administration.
 
-The empires, kingdoms and civilizations of Asia, the Middle East, Africa and the Americas, and why they rose and fell.
-
 ## The basic idea
 
 What was remarkable about Indus Valley cities such as Mohenjo-daro? Planned grids, standard bricks, drainage and baths, around 2600-1900 BCE.

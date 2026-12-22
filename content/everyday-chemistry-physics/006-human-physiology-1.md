@@ -9,8 +9,6 @@ visuals: photo:Blood sugar level | links
 
 In this lesson: Heart pumping, Insulin and blood sugar, Immune memory, Sleep and memory and Antibiotic resistance.
 
-How batteries, plastics, rust, refrigerators, lenses and speakers actually work.
-
 ## The basic idea
 
 How does the heart keep blood flowing one way? Four valves open and close with pressure changes between chambers.

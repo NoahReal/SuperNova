@@ -54,8 +54,6 @@ Social contract: Treating it as a literal document.
 
 Hobbes: Saying he trusted human nature.
 
-Locke: Mixing with Hobbes.
-
 Rawls: Thinking it is about voting.
 
 Justice: Equating it with equality only.
@@ -84,7 +82,7 @@ Type: recall
 Q: What did Locke say about natural rights?
 A: People have rights to life, liberty and property that governments must respect.
 Choices: Whether our choices are free or determined by prior causes. ; It would be a war of all against all, so strong authority is needed.
-Why: It influenced liberal democracy. Mixing with Hobbes.
+Why: It influenced liberal democracy.
 
 Type: recall
 Q: What is Rawls's veil of ignorance?

@@ -9,8 +9,6 @@ visuals: cmap:Alfred Hitchcock ; Stanley Kubrick ; Akira Kurosawa ; Steven Spiel
 
 In this lesson: Alfred Hitchcock, Stanley Kubrick, Akira Kurosawa, Steven Spielberg, Martin Scorsese, Christopher Nolan, Quentin Tarantino and James Cameron.
 
-The films, directors and stars that defined cinema, every recent Best Picture winner, iconic TV, and the history of video games and the gaming industry.
-
 ## The basic idea
 
 Alfred Hitchcock: Psycho, Vertigo, Rear Window; "Master of Suspense.".
@@ -20,6 +18,8 @@ Stanley Kubrick: 2001, The Shining, Dr. Strangelove.
 Akira Kurosawa: Seven Samurai, Rashomon.
 
 Steven Spielberg: Highest-grossing director career; Jaws, E.T., Schindler's List.
+
+## More to know
 
 Martin Scorsese: Taxi Driver, Goodfellas, The Departed.
 

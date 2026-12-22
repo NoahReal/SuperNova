@@ -9,8 +9,6 @@ visuals: cmap:Canada ; United States ; United Kingdom ; France ; Germany ; Italy
 
 In this lesson: Canada, United States, United Kingdom, France, Germany, Italy, Spain and Hungary.
 
-How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
-
 ## The basic idea
 
 Canada: Carney took office March 2025 and won the April 2025 election.
@@ -20,6 +18,8 @@ United States: President Donald Trump (Republican).
 United Kingdom: Took office July 20, 2026 after Keir Starmer resigned.
 
 France: Frequent PM turnover amid a divided parliament; presidential election due 2027.
+
+## More to know
 
 Germany: President Frank-Walter Steinmeier.
 

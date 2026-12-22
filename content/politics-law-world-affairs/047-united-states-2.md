@@ -25,8 +25,6 @@ How can Congress override a veto? A two-thirds vote in both houses.
 
 Supreme Court US: Serve for life.
 
-Bill of Rights: Ratified in 1791.
-
 Midterms: All House seats and a third of the Senate.
 
 Veto: Strong check on presidents.
@@ -53,7 +51,7 @@ Type: recall
 Q: What is the Bill of Rights?
 A: The first ten amendments to the US Constitution.
 Choices: Elections two years into a presidential term for Congress. ; Nominated by the president and confirmed by the Senate.
-Why: Ratified in 1791. It limits government, not private actors.
+Why: It limits government, not private actors.
 
 Type: recall
 Q: What are midterm elections?

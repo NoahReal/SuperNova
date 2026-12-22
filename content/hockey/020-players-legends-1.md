@@ -9,8 +9,6 @@ visuals: cmap:Connor McDavid ; Leon Draisaitl ; Nathan MacKinnon ; Sidney Crosby
 
 In this lesson: Connor McDavid, Leon Draisaitl, Nathan MacKinnon, Sidney Crosby, Alex Ovechkin, Auston Matthews, Nikita Kucherov, Cale Makar and Quinn Hughes.
 
-Canada's game: six a side on ice, three 20-minute periods. The NHL's Stanley Cup is the oldest trophy in North American pro sport. Master the Original Six, the greats (Gretzky, Orr, Howe, Lemieux, Crosby, McDavid), then international hockey and the rules.
-
 ## The basic idea
 
 Connor McDavid: Widely seen as the best player in the world, with blinding speed; multiple MVPs with Edmonton and the 4 Nations winning goal in 2025.
@@ -22,6 +20,8 @@ Nathan MacKinnon: Nova Scotian from Cole Harbour, 2022 Cup winner and 2024 MVP w
 Sidney Crosby: Cole Harbour, NS legend with three Cups, two Olympic golds and the 2010 "Golden Goal.".
 
 Alex Ovechkin: Passed Wayne Gretzky in 2025 to become the NHL's all-time leading goal scorer; won the 2018 Cup.
+
+## More to know
 
 Auston Matthews: Toronto Maple Leafs captain and elite goal scorer.
 

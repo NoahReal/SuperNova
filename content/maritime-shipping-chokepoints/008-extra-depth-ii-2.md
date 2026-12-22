@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Gibraltar, Danish straits and Cape route
 unit: extra-depth-ii
-visuals: photo:Danish Straits | map:Russia | links
+visuals: photo:Danish Straits | links
 builds_on: extra-depth-ii-1
 ---
 
@@ -30,39 +30,15 @@ What is a ro-ro ship? Roll-on roll-off for vehicles.
 
 ## How it works
 
-Gibraltar: Narrow.
-
-Danish straits: Russia.
-
-Cape route: Longer.
-
 Container ship: Ultra large.
 
 Bulk carrier: Dry bulk.
 
 Tanker: Very large crude carriers.
 
-LNG carrier: Cryogenic.
-
-Ro-ro: Cars.
-
 ## Watch out for
 
-Gibraltar: Pacific.
-
-Danish straits: Black.
-
-Cape route: Canal.
-
 Container ship: 5,000.
-
-Bulk carrier: Cars.
-
-Tanker: Gas.
-
-LNG carrier: Oil.
-
-Ro-ro: Bulk.
 
 ## Questions
 
@@ -70,19 +46,16 @@ Type: short
 Q: What is the Strait of Gibraltar?
 A: The Atlantic-Mediterranean entrance.
 Choices: A major Danish container carrier. ; Over a million.
-Why: Narrow. Pacific.
 
 Type: recall
 Q: Why are Danish straits important?
 A: They link the Baltic to the North Sea.
 Choices: A vessel sized for the expanded locks opened in 2016. ; Time a container stays in a terminal.
-Why: Russia. Black.
 
 Type: short
 Q: Why did ships reroute around the Cape of Good Hope in 2024?
 A: Red Sea attacks.
 Choices: Running ships slower to save fuel. ; Supply, demand and congestion.
-Why: Longer. Canal.
 
 Type: short
 Q: What is the largest container ship class?
@@ -94,25 +67,23 @@ Type: short
 Q: What do bulk carriers carry?
 A: Grain, ore and coal.
 Choices: Over a million. ; Lower costs and fewer rules.
-Why: Dry bulk. Cars.
+Why: Dry bulk.
 
 Type: short
 Q: What do VLCCs carry?
 A: Crude oil.
 Choices: Over a million. ; Strategic location and efficiency.
-Why: Very large crude carriers. Gas.
+Why: Very large crude carriers.
 
 Type: recall
 Q: What do LNG carriers carry?
 A: Liquefied natural gas at minus 162 C.
 Choices: They link the Baltic to the North Sea. ; Gulf of Aden and Gulf of Guinea.
-Why: Cryogenic. Oil.
 
 Type: short
 Q: What is a ro-ro ship?
 A: Roll-on roll-off for vehicles.
 Choices: Small demand changes amplify upstream. ; About a fifth of global oil.
-Why: Cars. Bulk.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (Gibraltar, Danish straits, Cape route, Container ship).

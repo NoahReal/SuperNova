@@ -9,8 +9,6 @@ visuals: photo:Psychological pricing | links
 
 In this lesson: Store layout, Psychological pricing, Anchoring and decoys, Dynamic pricing and Inventory turnover.
 
-Why a supermarket earns about 2% on sales yet thrives, how shelves are sold, and how retail really makes money.
-
 ## The basic idea
 
 Why are staples at the back of the store? Forcing shoppers to walk past other products increases impulse buying.

@@ -9,8 +9,6 @@ visuals: photo:Hydrogen | links
 
 In this lesson: Hydrogen, Helium, Lithium, Carbon, Nitrogen, Oxygen and Neon.
 
-Mathematics as ideas and history, plus the core of physics, chemistry, biology and environmental science, and the scientists behind them. Focus on understanding why each idea matters, not just its name.
-
 ## The basic idea
 
 Hydrogen: Most abundant element in the universe; fuels stars.
@@ -20,6 +18,8 @@ Helium: Second most abundant; balloons; discovered in the Sun first.
 Lithium: Batteries for phones and electric cars.
 
 Carbon: Basis of all life; diamonds and graphite.
+
+## More to know
 
 Nitrogen: 78% of the air; fertilisers.
 

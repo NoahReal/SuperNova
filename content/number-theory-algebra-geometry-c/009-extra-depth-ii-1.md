@@ -9,8 +9,6 @@ visuals: photo:Prime number | links
 
 In this lesson: Prime, Composite, FTA, GCD, LCM, Euclid, Divisibility 3 and Divisibility 9.
 
-The structure of integers, equations and shapes, with the ideas behind cryptography and proofs.
-
 ## The basic idea
 
 What is a prime number? A number greater than 1 with only two factors, 1 and itself.
@@ -55,10 +53,6 @@ Composite: Calling primes composite.
 
 FTA: Allowing many factorizations.
 
-GCD: Using the LCM.
-
-LCM: Giving 24.
-
 Euclid: Adding numbers.
 
 Divisibility 3: Using last digit.
@@ -89,13 +83,13 @@ Type: recall
 Q: How do you find the GCD?
 A: Use prime factors or the Euclidean algorithm.
 Choices: A number with more than two factors. ; The average of x values and the average of y values.
-Why: It is the largest common divisor. Using the LCM.
+Why: It is the largest common divisor.
 
 Type: short
 Q: What is the LCM of 4 and 6?
 A: 12.
 Choices: y equals mx plus b. ; (n minus 2) times 180 degrees.
-Why: It is the smallest common multiple. Giving 24.
+Why: It is the smallest common multiple.
 
 Type: short
 Q: What is the Euclidean algorithm?

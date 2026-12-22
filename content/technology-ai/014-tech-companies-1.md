@@ -9,8 +9,6 @@ visuals: photo:Apple | links
 
 In this lesson: Apple, Microsoft, Alphabet (Google), Amazon, Meta (Facebook), Nvidia, Tesla and SpaceX.
 
-How everyday technology really works, the basics of AI and large language models, the companies and people who built the tech world, and the key milestones.
-
 ## The basic idea
 
 Apple: IPhone, Mac, iPad, Apple Watch and services; one of the world's most valuable companies.
@@ -20,6 +18,8 @@ Microsoft: Windows, Office, Azure cloud, Xbox, LinkedIn, GitHub; major OpenAI in
 Alphabet (Google): Search, YouTube, Android, Chrome, Google Cloud, DeepMind and Gemini AI, Waymo.
 
 Amazon: Online retail, AWS (largest cloud provider), Prime Video, Alexa.
+
+## More to know
 
 Meta (Facebook): Facebook, Instagram, WhatsApp, Threads; Llama AI models; Quest VR.
 

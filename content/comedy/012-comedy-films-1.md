@@ -9,8 +9,6 @@ visuals: cmap:The Gold Rush ; Some Like It Hot ; Dr. Strangelove ; Monty Python 
 
 In this lesson: The Gold Rush, Some Like It Hot, Dr. Strangelove, Monty Python and the Holy Grail, Annie Hall and Airplane!.
 
-The comedians, shows, films and bits that defined comedy, how comedy evolved from Aristophanes to TikTok, and the theory and techniques of what makes something funny.
-
 ## The basic idea
 
 The Gold Rush: Classic silent comedy; famous shoe-eating scene.
@@ -18,6 +16,8 @@ The Gold Rush: Classic silent comedy; famous shoe-eating scene.
 Some Like It Hot: Billy Wilder; Marilyn Monroe, Jack Lemmon, Tony Curtis.
 
 Dr. Strangelove: Stanley Kubrick; Peter Sellers.
+
+## More to know
 
 Monty Python and the Holy Grail: Coconut horses and the Black Knight.
 

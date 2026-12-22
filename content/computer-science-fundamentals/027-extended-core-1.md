@@ -56,8 +56,6 @@ CPU: Confusing it with memory.
 
 RAM: Calling it storage.
 
-Storage: Using them interchangeably.
-
 Operating system: Calling it an app.
 
 Binary: Thinking computers count in decimal.
@@ -91,7 +89,7 @@ Type: recall
 Q: How does storage differ from RAM?
 A: Storage keeps data persistently, RAM is fast but temporary.
 Choices: Takes input, processes it by instructions and produces output. ; Code that runs but gives wrong results.
-Why: Both are needed. Using them interchangeably.
+Why: Both are needed.
 
 Type: short
 Q: What does an operating system do?

@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: CIF, P and I and Limitation
 unit: extra-depth-ii
-visuals: photo:Blockade | map:China | links
+visuals: photo:Blockade | links
 builds_on: extra-depth-ii-3
 ---
 
@@ -30,77 +30,43 @@ What is FONOP? Operations asserting navigation rights.
 
 CIF: Seller pays.
 
-P and I: Insurance.
-
-Limitation: Convention.
-
-Collision regs: Navigation.
-
-Right of visit: Pirates.
-
-Blockade: War.
-
-Freedom of navigation: South China Sea.
-
-## Watch out for
-
-CIF: Buyer.
-
-P and I: Banks.
-
-Limitation: Unlimited.
-
-Collision regs: Trade.
-
-Right of visit: Always.
-
-Blockade: Peace.
-
-Freedom of navigation: Trade.
-
 ## Questions
 
 Type: recall
 Q: What does CIF include?
 A: Cost, insurance and freight to destination port.
 Choices: Inspection of foreign ships in a port. ; Losses from sacrifice for the common safety are shared.
-Why: Seller pays. Buyer.
+Why: Seller pays.
 
 Type: short
 Q: What are P and I clubs?
 A: Mutual insurers covering shipowners' liabilities.
 Choices: A contract to hire a ship. ; Rights to seabed resources.
-Why: Insurance. Banks.
 
 Type: short
 Q: What is limitation of liability?
 A: Shipowners can cap claims by tonnage.
 Choices: Waters beyond national jurisdiction. ; Regulates deep-sea mining.
-Why: Convention. Unlimited.
 
 Type: short
 Q: What are COLREGS?
 A: Rules to prevent collisions at sea.
 Choices: A convention preventing pollution from ships. ; Practice accepted as law by states.
-Why: Navigation. Trade.
 
 Type: recall
 Q: What is right of visit?
 A: Warships may board suspect vessels on the high seas.
 Choices: The right of ships to pass through territorial seas peacefully. ; Canada and Denmark settled their dispute in 2022.
-Why: Pirates. Always.
 
 Type: recall
 Q: What is a naval blockade?
 A: Preventing ships from entering or leaving ports.
 Choices: Any state may arrest pirates on the high seas. ; Canada claims internal waters, others say international strait.
-Why: War. Peace.
 
 Type: short
 Q: What is FONOP?
 A: Operations asserting navigation rights.
 Choices: 12 nautical miles. ; A contract to hire a ship.
-Why: South China Sea. Trade.
 
 Type: explain
 Q: In two to four sentences of your own, explain the main ideas of this lesson (CIF, P and I, Limitation, Collision regs).

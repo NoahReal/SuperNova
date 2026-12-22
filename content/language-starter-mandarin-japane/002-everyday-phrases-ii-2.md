@@ -60,8 +60,6 @@ Mandarin please: Adding it as a sentence ending.
 
 Mandarin water: Mixing with the tone of four.
 
-Mandarin I and you: Mixing the two.
-
 Japanese hello: Using it at night.
 
 ## Questions
@@ -107,7 +105,7 @@ Type: short
 Q: What are I and you in Mandarin?
 A: Wo (我) and ni (你).
 Choices: Marhaba (مرحبا). ; Social relationships shape speech levels.
-Why: Basic pronouns. Mixing the two.
+Why: Basic pronouns.
 
 Type: short
 Q: How do you say hello in Japanese?

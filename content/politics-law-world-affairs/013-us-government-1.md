@@ -9,8 +9,6 @@ visuals: photo:Constitution | links
 
 In this lesson: Constitution, Bill of Rights, Three branches, Congress, President and Supreme Court.
 
-How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
-
 ## The basic idea
 
 Constitution: Written in 1787; world's oldest written national constitution still in use; 27 amendments.
@@ -18,6 +16,8 @@ Constitution: Written in 1787; world's oldest written national constitution stil
 Bill of Rights: First 10 amendments: speech, religion, guns, due process and more.
 
 Three branches: Legislative (Congress), executive (President), judicial (Supreme Court); checks and balances.
+
+## More to know
 
 Congress: Senate (100, two per state) and House of Representatives (435 by population).
 

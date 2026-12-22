@@ -9,8 +9,6 @@ visuals: cmap:Prime numbers ; Fundamental theorem ; GCD ; Modular arithmetic ; Q
 
 In this lesson: Prime numbers, Fundamental theorem, GCD, Modular arithmetic and Quadratic formula.
 
-The structure of integers, equations and shapes, with the ideas behind cryptography and proofs.
-
 ## The basic idea
 
 What is a prime number? A whole number greater than 1 with exactly two divisors, 1 and itself.

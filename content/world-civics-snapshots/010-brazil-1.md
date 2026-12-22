@@ -9,8 +9,6 @@ visuals: photo:Brazilian National Congress | map:Brazil | links
 
 In this lesson: Brazil system, Brazilian Congress and Brazil vote.
 
-Short civics primers on how the UK, US, France, Germany, Australia, Japan, India, Mexico and Brazil are governed, for comparing with Canada.
-
 ## The basic idea
 
 How is Brazil governed? A federal presidential republic.

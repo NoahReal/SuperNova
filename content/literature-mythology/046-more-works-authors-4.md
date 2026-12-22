@@ -49,19 +49,11 @@ Huxley: It differs from Orwell's.
 
 ## Watch out for
 
-Tolstoy: Crediting Dostoevsky.
-
-Dostoevsky: Crediting Tolstoy.
-
-Flaubert: Crediting Balzac.
-
 Kafka: Calling it a thriller.
 
 Joyce: Mixing with Finnegans Wake.
 
 Woolf: Crediting Joyce only.
-
-Orwell: Naming Huxley.
 
 Huxley: Mixing authors.
 
@@ -71,19 +63,19 @@ Type: recall
 Q: What is War and Peace?
 A: Tolstoy's epic of Russian society during the Napoleonic wars.
 Choices: A collection of tales told by Scheherazade. ; Chinua Achebe's novel of Igbo society and colonialism.
-Why: It blends history and fiction. Crediting Dostoevsky.
+Why: It blends history and fiction.
 
 Type: recall
 Q: What is Crime and Punishment about?
 A: A student who murders and struggles with guilt.
 Choices: A man arrested and prosecuted without knowing the charge. ; Flaubert's realist novel about a woman's romantic delusions.
-Why: It probes morality. Crediting Tolstoy.
+Why: It probes morality.
 
 Type: recall
 Q: What is Madame Bovary?
 A: Flaubert's realist novel about a woman's romantic delusions.
 Choices: A novel of a family displaced during the Depression. ; Chinua Achebe's novel of Igbo society and colonialism.
-Why: It shaped the modern novel. Crediting Balzac.
+Why: It shaped the modern novel.
 
 Type: recall
 Q: What is The Trial about?
@@ -107,7 +99,7 @@ Type: short
 Q: What are Orwell's famous novels?
 A: Animal Farm and Nineteen Eighty-Four.
 Choices: Sartre's novel about existential disgust. ; The Aeneid, Rome's epic about Aeneas.
-Why: They critique totalitarianism. Naming Huxley.
+Why: They critique totalitarianism.
 
 Type: short
 Q: What is Brave New World?

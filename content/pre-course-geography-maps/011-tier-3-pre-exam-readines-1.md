@@ -31,8 +31,6 @@ Choropleth maps: Data maps.
 
 Geopolitics: Links to world affairs.
 
-Chokepoints: Trade analysis.
-
 Migration: Human geography.
 
 Sustainability: Environmental topics.
@@ -71,7 +69,7 @@ Type: recall
 Q: What is a maritime chokepoint?
 A: A narrow passage that concentrates trade, like the Strait of Hormuz.
 Choices: Meeting present needs without harming future generations. ; Reasons for leaving and reasons for choosing a destination.
-Why: Trade analysis. Ignoring alternative routes.
+Why: Ignoring alternative routes.
 
 Type: recall
 Q: What are push and pull factors?

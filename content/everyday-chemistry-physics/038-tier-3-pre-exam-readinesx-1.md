@@ -24,11 +24,7 @@ Is centripetal force a separate force? No, it is the net inward force from other
 
 ## How it works
 
-Free-body diagrams: Dynamics problems.
-
 Units and dimensions: Exam marking.
-
-Projectile motion: Kinematics.
 
 Centripetal force: Circular motion.
 
@@ -48,7 +44,7 @@ Type: recall
 Q: Why draw a free-body diagram first?
 A: It identifies all forces so you can apply Newton's second law correctly.
 Choices: They are independent: constant velocity horizontally, constant acceleration vertically. ; No, it is the net inward force from other forces.
-Why: Dynamics problems. Missing forces or adding nonexistent ones.
+Why: Missing forces or adding nonexistent ones.
 
 Type: recall
 Q: How can units check an answer?
@@ -60,7 +56,7 @@ Type: recall
 Q: Why treat horizontal and vertical motion separately?
 A: They are independent: constant velocity horizontally, constant acceleration vertically.
 Choices: It identifies all forces so you can apply Newton's second law correctly. ; Both sides of an equation must have the same dimensions.
-Why: Kinematics. Adding horizontal acceleration.
+Why: Adding horizontal acceleration.
 
 Type: recall
 Q: Is centripetal force a separate force?

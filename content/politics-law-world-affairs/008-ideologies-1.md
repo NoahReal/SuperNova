@@ -9,8 +9,6 @@ visuals: cmap:Liberalism (classical) ; Modern liberalism / social liberalism ; C
 
 In this lesson: Liberalism (classical), Modern liberalism / social liberalism, Conservatism, Libertarianism, Social democracy, Democratic socialism, Socialism and Communism.
 
-How governments and elections work, the ideologies, Canadian and US government, legal concepts and landmark cases, who leads the world as of November 2026, international organizations and the conflicts shaping the news.
-
 ## The basic idea
 
 Liberalism (classical): Individual rights, rule of law, free markets, limited government.
@@ -20,6 +18,8 @@ Modern liberalism / social liberalism: Individual rights plus government action 
 Conservatism: Tradition, gradual change, order, institutions, often free markets.
 
 Libertarianism: Minimal government, maximal personal and economic freedom.
+
+## More to know
 
 Social democracy: Capitalism with strong welfare state and regulation.
 

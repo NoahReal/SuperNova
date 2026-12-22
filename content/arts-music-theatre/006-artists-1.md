@@ -9,8 +9,6 @@ visuals: cmap:Giotto ; Jan van Eyck ; Donatello ; Sandro Botticelli ; Leonardo d
 
 In this lesson: Giotto, Jan van Eyck, Donatello, Sandro Botticelli, Leonardo da Vinci, Michelangelo, Raphael and Titian.
 
-Art history from cave paintings to Banksy, landmark artworks, theatre and musicals with their plots, opera and ballet, classical composers, and popular music's biggest artists and genres.
-
 ## The basic idea
 
 Giotto: Scrovegni Chapel frescoes; brought weight and emotion back to painting.
@@ -20,6 +18,8 @@ Jan van Eyck: Arnolfini Portrait; pioneer of oil painting.
 Donatello: Bronze David; first free-standing nude since antiquity.
 
 Sandro Botticelli: The Birth of Venus; Primavera.
+
+## More to know
 
 Leonardo da Vinci: Mona Lisa; The Last Supper; Vitruvian Man; notebooks of inventions.
 
