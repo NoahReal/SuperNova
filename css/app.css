@@ -994,7 +994,7 @@ header nav a{font-size:15px;margin-left:22px}
 @keyframes cardin{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
 .cardmode #check,.cardmode>aside,.cardmode .practice,.cardmode .srcs,.cardmode .more,.cardmode .people,.cardmode .linksbox{display:none!important}
 .cardmode .lsec.cur{background:var(--card);border-radius:20px;box-shadow:var(--lift);padding:6px 26px 10px;margin:18px 0}
-.cardmode .lsec.cur .secbar{opacity:.75}
+.cardmode .lsec.cur .secbar{opacity:1}
 .cardmode .recap.cur{background:var(--card);border-radius:20px;box-shadow:var(--lift);padding:18px 26px;margin:18px 0}
 .cardmode{padding-bottom:110px}
 .lcrumb .cbswitch{margin:0 0 0 auto;font-size:14px;padding:0}
@@ -1032,3 +1032,17 @@ body.incards .tabbar{display:none}
 /* course header: cover beside the title, quieter */
 .chead{border-left:0!important;padding-left:0!important}
 .chead.withcover .chimg{border-radius:var(--r);box-shadow:var(--lift)}
+.youband{padding:30px 0 0}.youband .youhead{margin-top:0}.youband h1{color:#fff;font-size:44px;margin:0}
+.youband .skystats{margin-top:14px}
+@media(max-width:600px){.youband h1{font-size:34px}}
+.progress div{padding:16px 18px!important}
+/* the section tools stay readable (they were faded to near-invisible until hovered) */
+@media (hover:hover){.lsec .secbar{opacity:1}}
+.lsec .secbar,.lsec .secbar .linkbtn,.lsec .secbar .fbk,.lsec .secbar .fbk button{color:var(--mute)}
+.lsec .secbar{font-size:13.5px}
+/* form fields: one style everywhere */
+main textarea,main input[type=text],main input[type=email],main input[type=password],main input[type=search],main input[type=number],main input[type=time],main select{font:16px/1.4 var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;max-width:100%}
+main textarea{width:100%;min-height:72px}
+main textarea:focus,main input:focus,main select:focus{outline:3px solid color-mix(in srgb,var(--accent) 35%,transparent);outline-offset:1px;border-color:var(--accent)}
+main .day{border-radius:999px;border:1px solid var(--line);background:var(--card);padding:6px 12px;font:600 14px var(--sans);color:var(--ink);cursor:pointer}main .day.on{background:var(--accent);border-color:var(--accent);color:#fff}
+[data-theme=dark] main .day.on{color:var(--night)}

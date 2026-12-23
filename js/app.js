@@ -563,7 +563,16 @@ async function progressView() {
   const passedN = Object.values(S.lessons).filter(x => x.passed).length, qN = Object.keys(S.q).length;
   const fulls = await Promise.all(taken.map(c => getCourse(c.id)));
   const kept = fulls.reduce((n, f) => n + retained(f).n, 0);
-  page('progress', `<div class="youhead"><h1>You</h1><a class="btn ghost small" href="#/settings">Settings</a></div>
+  // the night sky: every course you've taken is a constellation, every lesson passed a lit star (tap a star to open its lesson)
+  const skyIds = [...new Set([...S.enrolled, ...taken.map(c => c.id)])].filter(id => course(id) && !course(id).merged).slice(0, 6);
+  const wk = Date.now() - 7 * 864e5, wLessons = Object.values(S.lessons).filter(x => x.passed && x.passed >= wk).length;
+  const wDays = [...Array(7)].map((_, k) => new Date(Date.now() - k * 864e5).toLocaleDateString('en-CA'));
+  const wMin = Math.round(wDays.reduce((t, d) => t + (minutesOn(d) || 0), 0)), wRev = wDays.reduce((t, d) => t + ((S.log[d] || {}).reviews || 0), 0);
+  const lit = Object.values(S.lessons).filter(x => x.passed).length;
+  page('progress', `<section class="skyband youband"><div class="skyhead"><div class="youhead"><h1>You</h1><a class="btn small light" href="#/settings">Settings</a></div>
+    <p class="skystats"><span><b>${lit}</b> star${lit === 1 ? '' : 's'} lit</span><span><b>${streakDays()}</b> day streak</span><span><b>${wLessons}</b> lesson${wLessons === 1 ? '' : 's'} this week</span></p>
+    <p class="skysub">${wLessons || wRev ? `This week: ${wLessons} new lesson${wLessons === 1 ? '' : 's'}, ${wRev} review${wRev === 1 ? '' : 's'}, ${wMin} minutes.` : 'Your sky fills in as you learn: one star for every lesson you pass.'}</p></div>
+    ${skyIds.length ? skySVG(skyIds, { seed: 'you', cls: 'wide' }) + skySVG(skyIds, { seed: 'you', cols: 2, W: 600, H: 300, cls: 'narrow' }) : ''}</section>
   <section class="progress"><div><b>${streakDays()}</b><span>day streak</span></div><div><b>${passedN}</b><span>lessons understood</span></div><div><b>${kept}</b><span>ideas you can still explain</span></div><div><b>${qN}</b><span>questions in review</span></div></section>
   <h2 class="sub">The last two weeks</h2>${minutesChart()}
   ${weakUnits().length ? `<p><a class="btn ghost" href="#/weak">See your weak spots (${weakUnits().length})</a></p>` : ''}
@@ -620,7 +629,7 @@ async function lessonView(cid, lid) {
   const COVERS = /^In this lesson: (.+?)\.?$/;
   const andList = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a[0] || '';
   const covers = (p, i, j) => { const t = p.match(COVERS)[1].split(/, | and (?=[^,]+$)/).map(x => x.trim()).filter(Boolean);
-    return `<ul class="tchips" data-gp="${i}.${j}" data-say="${esc('This lesson covers ' + andList(t) + '.')}" aria-label="Topics in this lesson">${t.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; };
+    return `<ul class="tchips" tabindex="0" data-gp="${i}.${j}" data-say="${esc('This lesson covers ' + andList(t) + '.')}" aria-label="Topics in this lesson">${t.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`; };
   // generic headings over a list of terms name the terms instead; the opening "Why it matters" needs no heading
   const GENERIC = new Set(['The basic idea', 'More to know', 'Going deeper', 'A closer look', 'Key terms']);
   const headOf = s => { if (s.h === 'Why it matters') return ''; if (!GENERIC.has(s.h)) return s.h;
@@ -715,7 +724,7 @@ function showCard(i, scroll = true) {
   document.body.classList.add('incards');
   let bar = document.querySelector('.cardbar');
   if (!bar) { bar = document.createElement('div'); bar.className = 'cardbar'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Lesson cards');
-    bar.innerHTML = `<button class="cbback" aria-label="Previous card" onclick="SN.cardGo(-1)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="cbmeter" role="progressbar" aria-valuemin="1"><i></i></div><span class="cbcount"></span><button class="btn cbnext" onclick="SN.cardGo(1)">Continue</button>`;
+    bar.innerHTML = `<button class="cbback" aria-label="Previous card" onclick="SN.cardGo(-1)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="cbmeter" role="progressbar" aria-label="Cards read" aria-valuemin="1"><i></i></div><span class="cbcount"></span><button class="btn cbnext" onclick="SN.cardGo(1)">Continue</button>`;
     const art = document.querySelector('article.lesson'); if (art) bar.style.setProperty('--accent', getComputedStyle(art).getPropertyValue('--accent'));
     document.body.appendChild(bar); }
   bar.querySelector('.cbmeter').setAttribute('aria-valuemax', n);
