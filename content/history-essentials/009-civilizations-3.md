@@ -2,7 +2,7 @@
 id: civilizations-3
 title: Ancient Greece, Hellenistic world and Roman Republic
 unit: civilizations
-visuals: photo:Ancient Greece | map:Greece ; China | links
+visuals: photo:Ancient Greece | links
 builds_on: civilizations-2
 ---
 

@@ -2,7 +2,7 @@
 id: countries-8
 title: Luxembourg, Madagascar and Malawi
 unit: countries
-visuals: cmap:Luxembourg ; Madagascar ; Malawi ; Malaysia ; Maldives ; Mali ; Malta ; Marshall Islands | map:Marshall Islands ; Micronesia ; Mauritania ; Madagascar ; Luxembourg ; Mauritius ; Maldives ; Malaysia ; Moldova ; Monaco ; Mexico ; Malawi | links
+visuals: cmap:Luxembourg ; Madagascar ; Malawi ; Malaysia ; Maldives ; Mali ; Malta ; Marshall Islands | map:Marshall Islands ; Mauritania ; Madagascar ; Luxembourg ; Mauritius ; Malaysia ; Monaco ; Mexico ; Malawi ; Malta ; Mali | links
 builds_on: countries-7
 ---
 

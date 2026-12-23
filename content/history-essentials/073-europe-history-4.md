@@ -2,7 +2,7 @@
 id: europe-history-4
 title: Congress of Vienna, Revolutions of 1848 and Italian and German unification
 unit: europe-history
-visuals: photo:Revolutions of 1848 | map:Germany ; Italy | links
+visuals: photo:Revolutions of 1848 | links
 builds_on: europe-history-3
 ---
 

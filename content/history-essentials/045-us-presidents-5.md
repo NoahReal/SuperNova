@@ -2,7 +2,7 @@
 id: us-presidents-5
 title: Harry S. Truman, Dwight D. Eisenhower and John F. Kennedy
 unit: us-presidents
-visuals: photo:Harry S. Truman | map:Vietnam ; China ; Iran | links
+visuals: photo:Harry S. Truman | map:Vietnam ; Iran | links
 builds_on: us-presidents-4
 ---
 

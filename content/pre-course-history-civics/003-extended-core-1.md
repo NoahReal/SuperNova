@@ -2,7 +2,7 @@
 id: extended-core-1
 title: Primary source, Secondary source and Causation
 unit: extended-core
-visuals: photo:Secondary source | map:Greece ; Egypt | links
+visuals: photo:Secondary source | map:Greece | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: best-picture-winners-3
 title: The Lord of the Rings: The…, Million Dollar Baby and Crash
 unit: best-picture-winners
-visuals: cmap:The Lord of the Rings: The Return of the ; Million Dollar Baby ; Crash ; The Departed ; No Country for Old Men ; Slumdog Millionaire ; The Hurt Locker ; The King's Speech | map:India ; Iraq | links
+visuals: cmap:The Lord of the Rings: The Return of the ; Million Dollar Baby ; Crash ; The Departed ; No Country for Old Men ; Slumdog Millionaire ; The Hurt Locker ; The King's Speech | map:India | links
 builds_on: best-picture-winners-2
 ---
 

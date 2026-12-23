@@ -116,7 +116,7 @@ SPOTS = {
                 },
 }
 SCENES['body'] = {
-    'courses': {'human-anatomy-physiology', 'body-medicine-psychology', 'biology', 'pre-course-health-basics', 'pre-course-biology', 'nutrition-fitness-sleep-science', 'first-aid-wilderness-survival', 'medicine-clinical-reasoning'},
+    'courses': {'psychology', 'psychology-cognitive-science', 'pre-course-psychology', 'molecular-biology-genetics-immun', 'everyday-chemistry-physics', 'human-anatomy-physiology', 'body-medicine-psychology', 'biology', 'pre-course-health-basics', 'pre-course-biology', 'nutrition-fitness-sleep-science', 'first-aid-wilderness-survival', 'medicine-clinical-reasoning'},
     'regions': {
         'brain': ['brain', 'cerebrum', 'cerebellum', 'cerebral', 'cortex', 'neuron', 'neurons', 'nervous system', 'stroke', 'concussion', 'memory', 'hypothalamus', 'pituitary', 'brainstem', 'dementia', 'alzheimer'],
         'airway': ['airway', 'windpipe', 'trachea', 'choking', 'heimlich', 'larynx', 'throat'],

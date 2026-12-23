@@ -2,7 +2,7 @@
 id: africa-the-americas-1
 title: Mali Empire and Mansa Musa, Great Zimbabwe and Atlantic slave trade
 unit: africa-the-americas
-visuals: photo:Great Zimbabwe | map:Zimbabwe ; Mali | links
+visuals: photo:Great Zimbabwe | links
 ---
 
 ## Why it matters

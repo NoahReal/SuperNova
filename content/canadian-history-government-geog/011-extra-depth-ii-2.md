@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Rebellions 1837, Durham Report and Fathers of Confederation
 unit: extra-depth-ii
-visuals: photo:Durham Report | map:Canada | links
+visuals: photo:Durham Report | links
 builds_on: extra-depth-ii-1
 ---
 

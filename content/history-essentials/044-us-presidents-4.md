@@ -2,7 +2,7 @@
 id: us-presidents-4
 title: William McKinley, Theodore Roosevelt and William Howard Taft
 unit: us-presidents
-visuals: photo:William McKinley | map:Panama | links
+visuals: photo:William McKinley | links
 builds_on: us-presidents-3
 ---
 

@@ -598,12 +598,12 @@ async function lessonView(cid, lid) {
   const sec = (s, i) => `<section class="lsec k-${kindOf(s.h)}" id="sec-${i}">${headOf(s) ? `<h2 data-h="${esc(s.h)}">${esc(headOf(s))}</h2>` : ''}${body(s, i)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
   const csteps = CITYC.has(cid) && !vis('guide').length ? cityScan(l) : null, cworld = csteps ? world || await getWorld().catch(() => null) : null;
-  const gfig = (vis('guide').length && guideFig(vis('guide')[0], l)) || (cworld && cityGuide(cworld, csteps)) || (world && vis('map').length && mapGuide(world, vis('map')[0].arg, l)) || chessGuide(l) || dgGuide(l) || (G = null, '');
+  const gfig = (vis('guide').length && guideFig(vis('guide')[0], l)) || (cworld && cityGuide(cworld, csteps)) || (world && vis('map').length && mapGuide(world, vis('map')[0].arg, l)) || chessGuide(l) || dgGuide(l) || cmGuide(l) || (G = null, '');
   const words = l.sections.reduce((n, s) => n + s.p.join(' ').split(/\s+/).length, 0);
   const mq = words > 350 && l.sections.length >= 4 ? l.questions.find(q => q.type === 'short' && (q.choices || []).length >= 2 && q.a.length <= 60) : null;
   const midAt = mq ? Math.floor(l.sections.length / 2) : -1;
   const midq = mq ? `<aside class="midq" aria-label="Quick check"><p class="midlab">Quick check, not scored</p><p class="q">${esc(mq.q)}</p><div class="opts">${shuffle([mq.a, ...mq.choices.slice(0, 3)]).map(o => `<button class="opt" data-ok="${o === mq.a ? 1 : 0}" onclick="SN.midq(this)">${esc(o)}</button>`).join('')}</div><p class="midwhy" hidden>${esc(mq.why || '')}</p></aside>` : '';
-  const sections = l.sections.map((s, i) => (i === midAt ? midq : '') + sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world && !(G && G.type === 'map') ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).filter(v => !(G && G.type === 'dg' && G.v === v)).map(diagram).join('') : '') + (i === 0 ? teamStrip(cid, l) + headStrip(l) : ''));
+  const sections = l.sections.map((s, i) => (i === midAt ? midq : '') + sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + (G && G.type === 'cm' ? '' : vis('cmap').map(v => cmap(v.arg, l.title)).join('')) : i === 1 ? (world && !(G && G.type === 'map') ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).filter(v => !(G && G.type === 'dg' && G.v === v)).map(diagram).join('') : '') + (i === 0 ? teamStrip(cid, l) + headStrip(l) : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${acc(c.accent)}"><nav class="lcrumb" aria-label="Where you are"><a href="#/c/${cid}">${esc(c.title)}</a><span>${esc(unit.title)}</span></nav>
@@ -745,14 +745,31 @@ function guideFig(v, l) {
 function mapGuide(world, arg, l) {
   const names = String(arg || '').split(';').map(x => x.trim()).filter(n => world[n]);
   if (names.length < 2) { G = null; return ''; }
-  const re = names.map(n => [n, new RegExp('(^|[^A-Za-z])' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![A-Za-z])')]);
+  // "Turkey (Türkiye)" is found as "Turkey" or "Türkiye"; "Côte d'Ivoire (Ivory Coast)" as either name
+  const forms = n => [n, ...(n.match(/^(.+?) \((.+)\)$/) || []).slice(1)].filter(Boolean);
+  const re = names.map(n => [n, new RegExp('(^|[^A-Za-zÀ-ÿ])(' + forms(n).map(f => f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![A-Za-zÀ-ÿ])')]);
   const steps = [];
   l.sections.forEach((s, i) => s.p.forEach((p, j) => { const hit = re.filter(([, r]) => r.test(p)).map(([n]) => n); const m = p.match(FACTRE);
-    if (hit.length && hit.length <= 4 && !/^in this lesson/i.test(p)) steps.push({ k: `${i}.${j}`, r: hit, t: m && !hit.includes(m[1]) && m[1].length <= 32 ? m[1] : '' }); }));
+    if (hit.length && hit.length <= 5 && !/^in this lesson/i.test(p)) steps.push({ k: `${i}.${j}`, r: hit, t: m && !hit.includes(m[1]) && m[1].length <= 32 ? m[1] : '' }); }));
   if (steps.length < 2) { G = null; return ''; }
   G = { type: 'map', steps, cur: -1 };
   const svg = (worldMap(world, arg).match(/<svg[\s\S]*<\/svg>/) || [''])[0];
   return gshell(svg, steps.map(x => x.r.join(', ')), 'gmap');
+}
+// the concept map steps too: each topic around the edge lights up as the lesson reaches its paragraph
+function cmGuide(l) {
+  const v = (l.visuals || []).find(x => x.kind === 'cmap'); if (!v) return '';
+  const ts = String(v.arg || '').split(';').map(x => x.trim()).filter(Boolean).slice(0, 8), nt = ts.map(normT);
+  const steps = [];
+  l.sections.forEach((s, i) => s.p.forEach((p, j) => { if (/^in this lesson/i.test(p)) return;
+    const m = p.match(FACTRE), head = m && m[1].length <= 60 ? normT(m[1]) : '', body = ' ' + normT(p) + ' ';
+    let hit = head ? nt.map((t, n) => (t === head || (t.length >= 4 && head.startsWith(t)) || (head.length >= 4 && t.startsWith(head))) ? n : -1).filter(n => n >= 0) : [];
+    if (!hit.length) hit = nt.map((t, n) => t.length >= 5 && body.includes(' ' + t + ' ') ? n : -1).filter(n => n >= 0).slice(0, 2);
+    if (hit.length) steps.push({ k: `${i}.${j}`, r: hit }); }));
+  if (steps.length < 2 || new Set(steps.flatMap(x => x.r)).size < 2) return '';
+  G = { type: 'cm', steps, cur: -1, names: steps.map(x => x.r.map(n => ts[n]).join(', ')) };
+  const svg = (cmap(v.arg, l.title).match(/<svg[\s\S]*<\/svg>/) || [''])[0];
+  return gshell(svg, G.names, 'gcm');
 }
 // a drawn diagram (flow, cycle, term cards, bars...) steps too: each paragraph lights the item it is about
 const DGSTEP = ['flow', 'cycle', 'stack', 'funnel', 'pyramid', 'words', 'bars', 'grid', 'roots', 'branch', 'dates'];
@@ -813,13 +830,14 @@ SN.gstep = (n, jump) => {
     if (G.type === 'scene') sceneStep(box.querySelector('svg'), G.scene, st.r, st.t || '');
     else if (G.type === 'city') { box.querySelector('svg').classList.add('stepping'); box.querySelectorAll('.cty').forEach(g => g.classList.toggle('on', st.r.includes(g.dataset.c))); }
     else if (G.type === 'chess') { if (CHESSSTOP) CHESSSTOP(); CHESSSTOP = animate(box.querySelector('svg'), st.fr); }
+    else if (G.type === 'cm') { box.classList.add('stepping'); box.querySelectorAll('svg g.lk:not(.me)').forEach((g, i) => g.classList.toggle('hit', st.r.includes(i))); }
     else if (G.type === 'dg') { const tx = box.querySelectorAll('svg text'); box.querySelectorAll('.hit').forEach(e => e.classList.remove('hit')); box.classList.add('stepping');
       st.r.forEach(n => { const t = tx[n]; if (!t) return; t.classList.add('hit'); let e = t.previousElementSibling, k = 0;
         while (e && k < 6 && !(/^(rect|path|circle)$/i.test(e.tagName) && !e.classList.contains('arrow'))) { if (e.tagName === 'text') e.classList.add('hit'); e = e.previousElementSibling; k++; }
         if (!e || k >= 6) { e = t.nextElementSibling; if (!(e && /^(rect|circle)$/i.test(e.tagName))) e = null; }
         if (e) e.classList.add('hit'); let nx = t.nextElementSibling; while (nx && nx.tagName === 'text' && !/\b(b|big|mid)\b/.test(nx.getAttribute('class') || '')) { nx.classList.add('hit'); nx = nx.nextElementSibling; } }); }
     else { box.querySelectorAll('path.cur').forEach(p => p.classList.remove('cur')); st.r.forEach(c => box.querySelectorAll(`path[data-c="${CSS.escape(c)}"]`).forEach(p => p.classList.add('cur'))); box.classList.add('stepping'); }
-    const names = G.type === 'scene' ? st.r.map(r => sceneName(G.scene, r)) : G.type === 'dg' ? [G.names[n]] : G.type === 'chess' ? [st.t || 'The moves'] : G.type === 'city' ? (st.t ? [st.t] : st.r) : st.r;
+    const names = G.type === 'scene' ? st.r.map(r => sceneName(G.scene, r)) : G.type === 'dg' || G.type === 'cm' ? [G.names[n]] : G.type === 'chess' ? [st.t || 'The moves'] : G.type === 'city' ? (st.t ? [st.t] : st.r) : st.r;
     cap.innerHTML = `<b>${esc(names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0])}</b>${G.type === 'chess' ? `<span class="muted"> · ${esc(st.line)}</span>` : st.t && !names.includes(st.t) ? `<span class="muted"> · ${esc(st.t)}</span>` : ''}`;
     document.querySelectorAll('#guide .gdots button').forEach((b, k) => b.classList.toggle('on', k === n));
     document.querySelectorAll('.gcur').forEach(e => e.classList.remove('gcur'));

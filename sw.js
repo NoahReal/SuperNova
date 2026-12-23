@@ -1,5 +1,5 @@
 // Offline: the app shell and course data are cached as you use them; photos are cached the first time they load.
-const C = 'supernova-2-v25';
+const C = 'supernova-2-v26';
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/core.js', 'js/visuals.js', 'js/diagrams.js', 'js/teams.js', 'js/scenes.js', 'js/chessplay.js', 'js/cities.js', 'js/tts.js', 'js/tts-worker.js', 'js/courseicons.js', 'js/tutor.js', 'js/reference.js', 'js/audio.js', 'js/maths.js', 'js/sync.js', 'js/config.js', 'js/play.js', 'data/index.json', 'manifest.webmanifest', 'icon-192.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));

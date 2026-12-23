@@ -2,7 +2,7 @@
 id: explorers-1
 title: Leif Erikson, Marco Polo and Ibn Battuta
 unit: explorers
-visuals: cmap:Leif Erikson ; Marco Polo ; Ibn Battuta ; Zheng He ; Christopher Columbus ; John Cabot ; Vasco da Gama | map:India ; China | links
+visuals: cmap:Leif Erikson ; Marco Polo ; Ibn Battuta ; Zheng He ; Christopher Columbus ; John Cabot ; Vasco da Gama | map:India | links
 ---
 
 ## Why it matters

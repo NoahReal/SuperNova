@@ -2,7 +2,7 @@
 id: east-south-asia-1
 title: Tang and Song China, Silk Road economics and Mongol Empire
 unit: east-south-asia
-visuals: photo:Song dynasty | map:Japan ; India ; China | links
+visuals: photo:Song dynasty | links
 ---
 
 ## Why it matters

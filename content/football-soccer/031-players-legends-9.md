@@ -2,7 +2,7 @@
 id: players-legends-9
 title: Jordi Alba, Marco Reus and Edin Džeko
 unit: players-legends
-visuals: cmap:Jordi Alba ; Marco Reus ; Edin Džeko ; Olivier Giroud ; Pierre-Emerick Aubameyang ; Hugo Lloris ; Keylor Navas ; Thiago Silva | map:Germany ; Georgia ; France | links
+visuals: cmap:Jordi Alba ; Marco Reus ; Edin Džeko ; Olivier Giroud ; Pierre-Emerick Aubameyang ; Hugo Lloris ; Keylor Navas ; Thiago Silva | map:Germany ; France | links
 builds_on: players-legends-8
 ---
 

@@ -2,7 +2,7 @@
 id: countries-5
 title: Ethiopia, Fiji and Finland
 unit: countries
-visuals: cmap:Ethiopia ; Fiji ; Finland ; France ; Gabon ; Georgia ; Germany ; Ghana | map:Guinea-Bissau ; Guatemala ; Ethiopia ; Senegal ; Grenada ; Germany ; Georgia ; Finland ; Guyana ; Greece ; France ; Niger | links
+visuals: cmap:Ethiopia ; Fiji ; Finland ; France ; Gabon ; Georgia ; Germany ; Ghana | map:Guinea-Bissau ; Guatemala ; Ethiopia ; Senegal ; Germany ; Finland ; Guyana ; Greece ; France ; Niger ; Ghana ; Gabon | links
 builds_on: countries-4
 ---
 

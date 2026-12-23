@@ -2,7 +2,7 @@
 id: north-america-8
 title: From the Arctic to Mexico: Victoria, Yellowknife and Mexico's big cities
 unit: north-america
-visuals: cmap:Victoria ; Yellowknife ; Mexico City ; Guadalajara ; Monterrey ; Cancún | map:Mexico ; Canada | links
+visuals: cmap:Victoria ; Yellowknife ; Mexico City ; Guadalajara ; Monterrey ; Cancún | map:Canada | links
 builds_on: north-america-7
 photo_from: international-cities/north-america-8
 ---

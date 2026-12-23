@@ -2,7 +2,7 @@
 id: extra-depth-ii-5
 title: South China Sea, Arbitration 2016 and Northwest Passage
 unit: extra-depth-ii
-visuals: photo:South China Sea | map:Denmark ; Canada ; China | links
+visuals: photo:South China Sea | map:Denmark ; Canada | links
 builds_on: extra-depth-ii-4
 ---
 

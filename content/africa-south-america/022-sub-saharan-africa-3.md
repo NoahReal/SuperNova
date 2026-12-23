@@ -2,7 +2,7 @@
 id: sub-saharan-africa-3
 title: The Gulf of Guinea's capitals and ports
 unit: sub-saharan-africa
-visuals: cmap:Monrovia ; Lomé ; Cotonou ; Douala | map:Cameroon ; Liberia ; Ghana ; Benin ; Togo | links
+visuals: cmap:Monrovia ; Lomé ; Cotonou ; Douala | map:Liberia ; Ghana ; Togo | links
 builds_on: sub-saharan-africa-2
 photo_from: international-cities/sub-saharan-africa-3
 ---

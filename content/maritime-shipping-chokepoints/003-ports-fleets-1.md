@@ -2,7 +2,7 @@
 id: ports-fleets-1
 title: Containerization, Ultra-large container ships and Flag of convenience
 unit: ports-fleets
-visuals: photo:Heavy fuel oil | map:Liberia ; Panama | links
+visuals: photo:Heavy fuel oil | map:Liberia | links
 ---
 
 ## Why it matters

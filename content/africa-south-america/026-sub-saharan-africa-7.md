@@ -2,7 +2,7 @@
 id: sub-saharan-africa-7
 title: Lake Victoria to the Swahili coast
 unit: sub-saharan-africa
-visuals: cmap:Entebbe ; Kigali ; Dar es Salaam ; Zanzibar City | map:Tanzania ; Uganda ; Rwanda | links
+visuals: cmap:Entebbe ; Kigali ; Dar es Salaam ; Zanzibar City | map:Uganda ; Rwanda | links
 builds_on: sub-saharan-africa-6
 photo_from: international-cities/sub-saharan-africa-7
 ---

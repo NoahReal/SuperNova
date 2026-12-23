@@ -2,7 +2,7 @@
 id: countries-9
 title: Mongolia, Montenegro and Morocco
 unit: countries
-visuals: cmap:Mongolia ; Montenegro ; Morocco ; Mozambique ; Myanmar ; Namibia ; Nauru ; Nepal | map:North Korea ; New Zealand ; Netherlands ; Mozambique ; Montenegro ; Nicaragua ; Mongolia ; Nigeria ; Namibia ; Morocco ; Myanmar ; Nepal | links
+visuals: cmap:Mongolia ; Montenegro ; Morocco ; Mozambique ; Myanmar ; Namibia ; Nauru ; Nepal | map:North Korea ; New Zealand ; Mozambique ; Montenegro ; Mongolia ; Nigeria ; Morocco ; Myanmar ; Nepal ; Nauru | links
 builds_on: countries-8
 ---
 

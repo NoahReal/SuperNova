@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Ace, Davis Cup and Golf majors
 unit: extra-depth-ii
-visuals: cmap:Ace ; Davis Cup ; Golf majors ; Masters ; St Andrews ; Par ; Birdie ; Bogey | map:Georgia | links
+visuals: cmap:Ace ; Davis Cup ; Golf majors ; Masters ; St Andrews ; Par ; Birdie ; Bogey | links
 builds_on: extra-depth-ii-3
 ---
 

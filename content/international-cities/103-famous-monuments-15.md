@@ -2,7 +2,7 @@
 id: famous-monuments-15
 title: Parliament House, Uluru and Sky Tower
 unit: famous-monuments
-visuals: photo:Te Papa | map:New Zealand ; Uzbekistan ; Kazakhstan ; Australia ; Georgia ; Armenia ; Russia | links
+visuals: photo:Te Papa | map:New Zealand ; Uzbekistan ; Kazakhstan ; Australia ; Armenia ; Russia | links
 builds_on: famous-monuments-14
 ---
 

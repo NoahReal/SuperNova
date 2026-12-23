@@ -2,7 +2,7 @@
 id: teams-6
 title: Team Canada, Brooklyn Dodgers and New York Giants (baseball)
 unit: teams
-visuals: cmap:Team Canada ; Brooklyn Dodgers ; New York Giants (baseball) ; Negro Leagues ; LSU Tigers baseball | map:Canada | links
+visuals: cmap:Team Canada ; Brooklyn Dodgers ; New York Giants (baseball) ; Negro Leagues ; LSU Tigers baseball | links
 builds_on: teams-5
 ---
 

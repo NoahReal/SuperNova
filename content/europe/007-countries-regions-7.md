@@ -2,7 +2,7 @@
 id: countries-regions-7
 title: Nations inside countries, and the South Caucasus
 unit: countries-regions
-visuals: photo:Northern Ireland | map:Azerbaijan ; Ireland ; Germany ; Armenia | links
+visuals: photo:Northern Ireland | map:Ireland ; Germany ; Armenia | links
 builds_on: countries-regions-6
 ---
 

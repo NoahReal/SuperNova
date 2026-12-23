@@ -2,7 +2,7 @@
 id: nature-landmarks-14
 title: Natural wonders, and places countries fight over
 unit: nature-landmarks
-visuals: photo:Kaliningrad | map:Lithuania ; Ireland ; Poland ; France ; Spain | links
+visuals: photo:Kaliningrad | map:Lithuania ; Poland ; France ; Spain | links
 builds_on: nature-landmarks-13
 ---
 

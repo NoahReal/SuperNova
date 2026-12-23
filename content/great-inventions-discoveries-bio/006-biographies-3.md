@@ -2,7 +2,7 @@
 id: biographies-3
 title: Florence Nightingale, Charles Darwin (deep dive) and Cleopatra
 unit: biographies
-visuals: cmap:Florence Nightingale ; Charles Darwin (deep dive) ; Cleopatra ; Confucius (deep dive) ; Simon Bolivar ; Mansa Musa (deep dive) | map:Colombia ; Spain ; Egypt ; Mali | links
+visuals: cmap:Florence Nightingale ; Charles Darwin (deep dive) ; Cleopatra ; Confucius (deep dive) ; Simon Bolivar ; Mansa Musa (deep dive) | map:Spain | links
 builds_on: biographies-2
 ---
 

@@ -2,7 +2,7 @@
 id: countries-2
 title: Barbados, Belarus and Belgium
 unit: countries
-visuals: photo:Bolivia | map:Bosnia and Herzegovina ; Burkina Faso ; Bulgaria ; Botswana ; Barbados ; Burundi ; Bolivia ; Belgium ; Belarus ; Russia ; Brunei ; Brazil | links
+visuals: photo:Bolivia | map:Bosnia and Herzegovina ; Burkina Faso ; Bulgaria ; Botswana ; Barbados ; Burundi ; Bolivia ; Belarus ; Russia ; Brunei ; Brazil ; Bhutan | links
 builds_on: countries-1
 ---
 

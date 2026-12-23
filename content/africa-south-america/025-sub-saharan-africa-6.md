@@ -2,7 +2,7 @@
 id: sub-saharan-africa-6
 title: The Horn of Africa and the source of the Nile
 unit: sub-saharan-africa
-visuals: cmap:Asmara ; Djibouti ; Mogadishu ; Kampala | map:Djibouti ; Somalia ; Eritrea ; Uganda | links
+visuals: cmap:Asmara ; Djibouti ; Mogadishu ; Kampala | map:Somalia ; Eritrea ; Uganda | links
 builds_on: sub-saharan-africa-5
 photo_from: international-cities/sub-saharan-africa-6
 ---

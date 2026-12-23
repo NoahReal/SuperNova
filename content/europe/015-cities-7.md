@@ -2,7 +2,7 @@
 id: cities-7
 title: Baltic capitals and the cities of European law
 unit: cities
-visuals: photo:Tallinn | map:Luxembourg | links
+visuals: photo:Tallinn | links
 builds_on: cities-6
 ---
 

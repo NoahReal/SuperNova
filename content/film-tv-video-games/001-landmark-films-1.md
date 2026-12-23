@@ -2,7 +2,7 @@
 id: landmark-films-1
 title: A Trip to the Moon, The Birth of a Nation and Metropolis
 unit: landmark-films
-visuals: cmap:A Trip to the Moon ; The Birth of a Nation ; Metropolis ; The Jazz Singer ; Snow White and the Seven Dwarfs ; The Wizard of Oz ; Gone with the Wind | map:Georgia | links
+visuals: cmap:A Trip to the Moon ; The Birth of a Nation ; Metropolis ; The Jazz Singer ; Snow White and the Seven Dwarfs ; The Wizard of Oz ; Gone with the Wind | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: players-legends-8
 title: Marc-André ter Stegen, Mike Maignan and David Raya
 unit: players-legends
-visuals: cmap:Marc-André ter Stegen ; Mike Maignan ; David Raya ; Diogo Costa ; Unai Simón ; André Onana ; Yann Sommer ; Gregor Kobel | map:Netherlands ; Uruguay ; Morocco ; Jordan ; Brazil ; Spain | links
+visuals: cmap:Marc-André ter Stegen ; Mike Maignan ; David Raya ; Diogo Costa ; Unai Simón ; André Onana ; Yann Sommer ; Gregor Kobel | map:Netherlands ; Uruguay ; Morocco ; Brazil ; Spain | links
 builds_on: players-legends-7
 ---
 

@@ -2,7 +2,7 @@
 id: canada-pms-3
 title: John Turner, Brian Mulroney and Kim Campbell
 unit: canada-pms
-visuals: cmap:John Turner ; Brian Mulroney ; Kim Campbell ; Jean Chrétien ; Paul Martin ; Stephen Harper ; Justin Trudeau ; Mark Carney | map:Canada ; Iraq | links
+visuals: cmap:John Turner ; Brian Mulroney ; Kim Campbell ; Jean Chrétien ; Paul Martin ; Stephen Harper ; Justin Trudeau ; Mark Carney | map:Canada | links
 builds_on: canada-pms-2
 ---
 

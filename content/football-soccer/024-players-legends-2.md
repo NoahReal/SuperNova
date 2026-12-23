@@ -2,7 +2,7 @@
 id: players-legends-2
 title: Benjamin Šeško, Darwin Núñez and Gabriel Martinelli
 unit: players-legends
-visuals: cmap:Benjamin Šeško ; Darwin Núñez ; Gabriel Martinelli ; Leandro Trossard ; Jarrod Bowen ; Ollie Watkins ; Dominic Solanke ; Bryan Mbeumo | map:Saudi Arabia ; Belgium ; Spain ; Italy | links
+visuals: cmap:Benjamin Šeško ; Darwin Núñez ; Gabriel Martinelli ; Leandro Trossard ; Jarrod Bowen ; Ollie Watkins ; Dominic Solanke ; Bryan Mbeumo | map:Saudi Arabia ; Belgium ; Spain | links
 builds_on: players-legends-1
 ---
 

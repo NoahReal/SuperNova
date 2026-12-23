@@ -2,7 +2,7 @@
 id: north-america-11
 title: Capitals of Central America and Haiti
 unit: north-america
-visuals: cmap:Port-au-Prince ; Panama City ; San José ; Guatemala City ; Antigua Guatemala | map:Costa Rica ; Guatemala ; Panama ; Haiti | links
+visuals: cmap:Port-au-Prince ; Panama City ; San José ; Guatemala City ; Antigua Guatemala | map:Costa Rica ; Haiti | links
 builds_on: north-america-10
 photo_from: international-cities/north-america-11
 ---

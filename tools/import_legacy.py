@@ -137,6 +137,12 @@ def countries_in(text):
     found, low = [], ' ' + text.lower() + ' '
     for c in COUNTRIES:
         if len(c) > 3 and re.search(r'[^a-z]' + re.escape(c.lower()) + r'[^a-z]', low) and not any(c in f for f in found):
+            # a person's name is not a place: "Michael Jordan", "Chad Kelly", "Georgia Hale"
+            if c == 'Georgia': continue          # nearly always the US state or the Strait of Georgia in these decks
+            if c in ('Jordan', 'Chad', 'Turkey', 'Guinea') and not re.search(r"\b(in|of|from|to|across|near|visit|visited) " + re.escape(c) + r"\b", text):
+                continue           # names first ("Jordan's partner"), countries only when the text says so
+            if re.search(r"[A-Z][a-z'.-]+ " + re.escape(c) + r"\b|\b" + re.escape(c) + r" [A-Z][a-z]", text) and not re.search(r"\b(in|of|from|to|across|near) " + re.escape(c) + r"\b", text):
+                continue
             found.append(c)
     return found[:12]
 
@@ -449,6 +455,8 @@ def rewrites():
         old = open(hits[0], encoding='utf-8').read(); oh, ob = old.split('\n---\n', 1)
         t = re.search(r'^title: *(.+)$', nh, re.M)
         if t: oh = re.sub(r'^title: *.+$', 'title: ' + t.group(1).replace('\\', ''), oh, flags=re.M)
+        vz = re.search(r'^visuals: *(.+)$', nh, re.M)     # a rewrite can replace the lesson's pictures
+        if vz: oh = re.sub(r'^visuals: *.+$', 'visuals: ' + vz.group(1).replace('\\', '\\\\'), oh, flags=re.M)
         src = re.search(r'^sources: *(.+)$', nh, re.M)
         if src: oh = oh.rstrip('\n') + '\nsources: ' + src.group(1)
         open(hits[0], 'w', encoding='utf-8').write(oh + '\n---\n' + nb)

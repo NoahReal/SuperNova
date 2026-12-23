@@ -2,7 +2,7 @@
 id: middle-east-north-africa-6
 title: Gulf capitals and Baghdad
 unit: middle-east-north-africa
-visuals: cmap:Kuwait City ; Manama ; Muscat ; Baghdad | map:Bahrain ; Kuwait ; Oman ; Iraq | links
+visuals: cmap:Kuwait City ; Manama ; Muscat ; Baghdad | map:Bahrain ; Oman ; Iraq | links
 builds_on: middle-east-north-africa-5
 photo_from: international-cities/middle-east-north-africa-6
 ---

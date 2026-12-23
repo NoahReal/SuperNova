@@ -2,7 +2,7 @@
 id: events-5
 title: First enslaved Africans arrive…, Peace of Westphalia and Glorious Revolution
 unit: events
-visuals: photo:Glorious Revolution | map:France | links
+visuals: photo:Glorious Revolution | links
 builds_on: events-4
 ---
 

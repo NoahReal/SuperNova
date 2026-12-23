@@ -2,7 +2,7 @@
 id: teams-4
 title: New Orleans Pelicans, Atlanta Hawks and Brooklyn Nets
 unit: teams
-visuals: cmap:New Orleans Pelicans ; Atlanta Hawks ; Brooklyn Nets ; Orlando Magic ; Charlotte Hornets ; Washington Wizards ; Las Vegas Aces ; New York Liberty | map:Jordan | links
+visuals: cmap:New Orleans Pelicans ; Atlanta Hawks ; Brooklyn Nets ; Orlando Magic ; Charlotte Hornets ; Washington Wizards ; Las Vegas Aces ; New York Liberty | links
 builds_on: teams-3
 ---
 

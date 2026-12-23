@@ -2,7 +2,7 @@
 id: founding-confederation-1
 title: Champlain, Plains of Abraham (deep dive) and Royal Proclamation 1763
 unit: founding-confederation
-visuals: photo:Expulsion of the Acadians | map:France ; Canada | links
+visuals: photo:Expulsion of the Acadians | map:Canada | links
 ---
 
 ## Why it matters

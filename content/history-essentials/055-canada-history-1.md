@@ -2,7 +2,7 @@
 id: canada-history-1
 title: First Peoples arrive, L'Anse aux Meadows and John Cabot reaches Newfoundland
 unit: canada-history
-visuals: photo:L'Anse aux Meadows | map:France ; Canada | links
+visuals: photo:L'Anse aux Meadows | map:Canada | links
 ---
 
 ## Why it matters

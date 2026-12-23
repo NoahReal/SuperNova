@@ -2,7 +2,7 @@
 id: countries-3
 title: Cabo Verde, Cambodia and Cameroon
 unit: countries
-visuals: cmap:Cabo Verde ; Cambodia ; Cameroon ; Canada ; Central African Republic ; Chad ; Chile ; China | map:Central African Republic ; Costa Rica ; Cabo Verde ; Colombia ; Cameroon ; Cambodia ; Croatia ; Comoros ; Cyprus ; Canada ; China ; Chile | links
+visuals: cmap:Cabo Verde ; Cambodia ; Cameroon ; Canada ; Central African Republic ; Chad ; Chile ; China | map:Costa Rica ; Cabo Verde ; Colombia ; Cambodia ; Croatia ; Comoros ; Cyprus ; Canada ; China ; Chile ; Cuba | links
 builds_on: countries-2
 ---
 

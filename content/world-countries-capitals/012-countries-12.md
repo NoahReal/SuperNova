@@ -2,7 +2,7 @@
 id: countries-12
 title: Singapore, Slovakia and Slovenia
 unit: countries
-visuals: cmap:Singapore ; Slovakia ; Slovenia ; Solomon Islands ; Somalia ; South Africa ; South Korea ; South Sudan | map:Solomon Islands ; South Africa ; Switzerland ; South Sudan ; South Korea ; Sri Lanka ; Singapore ; Suriname ; Slovakia ; Slovenia ; Somalia ; Sweden | links
+visuals: cmap:Singapore ; Slovakia ; Slovenia ; Solomon Islands ; Somalia ; South Africa ; South Korea ; South Sudan | map:South Sudan ; Sri Lanka ; Singapore ; Slovakia ; Slovenia ; Somalia ; Sweden ; Spain ; Egypt | links
 builds_on: countries-11
 ---
 

@@ -2,7 +2,7 @@
 id: theatre-musicals-5
 title: Cats, Les Misérables and The Phantom of the Opera
 unit: theatre-musicals
-visuals: cmap:Cats ; Les Misérables ; The Phantom of the Opera ; Miss Saigon ; Rent ; The Lion King ; Mamma Mia! ; The Producers | map:Vietnam | links
+visuals: cmap:Cats ; Les Misérables ; The Phantom of the Opera ; Miss Saigon ; Rent ; The Lion King ; Mamma Mia! ; The Producers | links
 builds_on: theatre-musicals-4
 ---
 

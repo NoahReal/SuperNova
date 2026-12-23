@@ -2,7 +2,7 @@
 id: cities-6
 title: Cities of Mexico, Cuba, Panama and Hawaii
 unit: cities
-visuals: photo:Honolulu | map:Panama ; Mexico ; Cuba | links
+visuals: photo:Honolulu | map:Cuba | links
 builds_on: cities-5
 ---
 

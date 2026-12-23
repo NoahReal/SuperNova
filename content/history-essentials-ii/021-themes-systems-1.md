@@ -2,7 +2,7 @@
 id: themes-systems-1
 title: Silk Road exchange, Ancient Mesopotamia and Code of Hammurabi
 unit: themes-systems
-visuals: photo:History of Mesopotamia | map:Greece ; China | links
+visuals: photo:History of Mesopotamia | map:Greece | links
 ---
 
 ## Why it matters

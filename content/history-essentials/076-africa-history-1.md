@@ -2,7 +2,7 @@
 id: africa-history-1
 title: Homo sapiens emerges, Ancient Egypt and Kingdom of Kush (Nubia)
 unit: africa-history
-visuals: photo:Kingdom of Kush | map:Mauritania ; Ethiopia ; Tunisia ; Morocco ; Eritrea ; Sudan ; Ghana ; Egypt ; Mali | links
+visuals: photo:Kingdom of Kush | map:Mauritania ; Ethiopia ; Tunisia ; Morocco ; Eritrea ; Sudan ; Mali | links
 ---
 
 ## Why it matters

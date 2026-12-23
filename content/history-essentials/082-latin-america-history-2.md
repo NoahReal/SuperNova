@@ -2,7 +2,7 @@
 id: latin-america-history-2
 title: Treaty of Tordesillas, Conquest of the Aztecs and Conquest of the Incas
 unit: latin-america-history
-visuals: photo:Spanish conquest of the Aztec Empire | map:Portugal ; Brazil ; Spain ; Haiti ; Peru | links
+visuals: photo:Spanish conquest of the Aztec Empire | map:Brazil ; Spain ; Peru | links
 builds_on: latin-america-history-1
 ---
 

@@ -2,7 +2,7 @@
 id: world-leaders-2
 title: Poland, Ukraine and Russia
 unit: world-leaders
-visuals: cmap:Poland ; Ukraine ; Russia ; Japan ; China ; India ; South Korea ; Australia | map:South Korea ; Australia ; Ukraine ; Russia ; Poland ; Japan ; India ; China | links
+visuals: cmap:Poland ; Ukraine ; Russia ; Japan ; China ; India ; South Korea ; Australia | map:Australia ; Ukraine ; Russia ; Poland ; Japan ; India ; China | links
 builds_on: world-leaders-1
 ---
 

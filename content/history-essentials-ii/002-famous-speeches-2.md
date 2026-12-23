@@ -2,7 +2,7 @@
 id: famous-speeches-2
 title: The Four Freedoms, Tryst with Destiny and Ask Not
 unit: famous-speeches
-visuals: photo:Four Freedoms | map:India | links
+visuals: photo:Four Freedoms | links
 builds_on: famous-speeches-1
 ---
 

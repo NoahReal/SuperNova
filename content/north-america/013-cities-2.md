@@ -2,7 +2,7 @@
 id: cities-2
 title: Canada's provincial capitals and smaller cities
 unit: cities
-visuals: photo:Saskatoon | map:Canada | links
+visuals: photo:Saskatoon | links
 builds_on: cities-1
 ---
 

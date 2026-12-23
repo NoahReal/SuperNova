@@ -2,7 +2,7 @@
 id: middle-east-north-africa-8
 title: Capitals of the Levant
 unit: middle-east-north-africa
-visuals: cmap:Tel Aviv ; Amman ; Beirut ; Damascus | map:Lebanon ; Jordan ; Israel ; Syria | links
+visuals: cmap:Tel Aviv ; Amman ; Beirut ; Damascus | map:Lebanon ; Israel ; Syria | links
 builds_on: middle-east-north-africa-7
 photo_from: international-cities/middle-east-north-africa-8
 ---

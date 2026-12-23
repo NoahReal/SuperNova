@@ -1,63 +1,73 @@
 ---
 id: positions-1
-title: Point guard (PG / 1), Shooting guard (SG / 2) and Small forward (SF / 3)
+title: The five positions, numbered 1 to 5
 unit: positions
-visuals: cmap:Point guard (PG / 1) ; Shooting guard (SG / 2) ; Small forward (SF / 3) ; Power forward (PF / 4) ; Center (C / 5) | map:Jordan | links
+visuals: cmap:Point guard ; Shooting guard ; Small forward ; Power forward ; Center | links
+sources: Basketball positions, Wikipedia => https://en.wikipedia.org/wiki/Basketball_positions ;; Nikola Jokić, Wikipedia => https://en.wikipedia.org/wiki/Nikola_Joki%C4%87 ;; Stephen Curry, Wikipedia => https://en.wikipedia.org/wiki/Stephen_Curry
 ---
 
 ## Why it matters
 
-In this lesson: Point guard (PG / 1), Shooting guard (SG / 2), Small forward (SF / 3), Power forward (PF / 4) and Center (C / 5).
+In this lesson: Point guard, Shooting guard, Small forward, Power forward and Center.
+
+Coaches and commentators call positions by number, one to five, and every set play is drawn up that way. "Get the ball to the four" makes sense once you know the numbers.
 
 ## The basic idea
 
-Point guard (PG / 1): The floor general who brings the ball up and runs the offence. Examples: Stephen Curry, Magic Johnson.
+The guards handle the ball. The point guard, the 1, brings it up the court and runs the offence: Stephen Curry and Magic Johnson are classic 1s. The shooting guard, the 2, is usually the main scorer from the outside: Michael Jordan and Kobe Bryant played the 2.
 
-Shooting guard (SG / 2): A scorer and outside shooter. Examples: Michael Jordan, Kobe Bryant.
+The forwards are in between. The small forward, the 3, is the most all-round position: score, defend, rebound. LeBron James and Larry Bird are 3s. The power forward, the 4, plays nearer the basket and rebounds, though many now shoot threes too; Giannis Antetokounmpo plays the 4.
 
-Small forward (SF / 3): Versatile wing who scores, defends and rebounds. Examples: LeBron James, Larry Bird.
+The center, the 5, is usually the tallest. He protects the rim, rebounds and scores close to the basket. Nikola Jokić is a center who also passes like a point guard, and he won three MVP awards, in 2021, 2022 and 2024.
 
-## More to know
+## How it works
 
-Power forward (PF / 4): Strong inside player who rebounds and scores near the basket; many now shoot threes. Examples: Tim Duncan, Giannis.
+Example: the 1 brings the ball up and signals a play. The 5 comes out to set a screen for him at the top of the arc. The 2 and 3 spread to the corners so their defenders can't help, and the 4 waits on the weak side. If the 5's defender jumps out at the ball, the 5 rolls to the rim for a pass; if not, the 1 has room to shoot. Every spot on the floor has a number and a job.
 
-Center (C / 5): Usually the tallest player; protects the rim, rebounds and scores inside. Examples: Shaquille O'Neal, Nikola Jokić.
+## Watch out for
+
+The numbers describe roles, not body types any more. Today's teams often play "positionless" basketball, with forwards who bring the ball up and centers who shoot from outside, but the numbers are still how plays are called.
 
 ## Questions
 
 Type: short
-Q: The floor general who brings the ball up and runs the offence. Examples: Stephen Curry, Magic Johnson. Which position is this?
-A: Point guard (PG / 1)
-Choices: Stretch big ; Combo guard
+Q: Which position is the "1"?
+A: Point guard
+Also: the point guard ; PG
+Choices: Center ; Shooting guard ; Power forward
+Why: Positions run from the point guard (1) to the center (5).
 
 Type: short
-Q: A scorer and outside shooter. Examples: Michael Jordan, Kobe Bryant. Which position is this?
-A: Shooting guard (SG / 2)
-Choices: Sixth man ; Wing
+Q: Which position is usually the tallest player and protects the rim?
+A: Center
+Also: the center ; the 5 ; centre
+Choices: Point guard ; Small forward ; Shooting guard
+Why: The center plays closest to the basket.
 
 Type: short
-Q: Versatile wing who scores, defends and rebounds. Examples: LeBron James, Larry Bird. Which position is this?
-A: Small forward (SF / 3)
-Choices: Shooting guard (SG / 2) ; Sixth man
+Q: Which center won NBA MVP in 2021, 2022 and 2024?
+A: Nikola Jokić
+Also: Jokic ; Nikola Jokic ; Jokić
+Choices: Joel Embiid ; Giannis Antetokounmpo ; Shaquille O'Neal
+Why: Jokić is a center who passes like a point guard.
 
 Type: short
-Q: Strong inside player who rebounds and scores near the basket, many now shoot threes. Examples: Tim Duncan, Giannis. Which position is this?
-A: Power forward (PF / 4)
-Choices: Sixth man ; Center (C / 5)
+Q: Which number is the small forward?
+A: 3
+Also: three ; the 3
+Choices: 1 ; 4 ; 5
+Why: Point guard 1, shooting guard 2, small forward 3, power forward 4, center 5.
 
 Type: short
-Q: Usually the tallest player, protects the rim, rebounds and scores inside. Examples: Shaquille O'Neal, Nikola Jokić. Which position is this?
-A: Center (C / 5)
-Choices: Point guard (PG / 1) ; Small forward (SF / 3)
+Q: Michael Jordan and Kobe Bryant mostly played which position?
+A: Shooting guard
+Also: the 2 ; SG ; shooting guard
+Choices: Point guard ; Center ; Power forward
+Why: The 2 is usually the main scorer from outside.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Point guard (PG / 1), Shooting guard (SG / 2), Small forward (SF / 3), Power forward (PF / 4)).
-Model: Point guard (PG / 1): The floor general who brings the ball up and runs the offence. Examples: Stephen Curry, Magic Johnson. Shooting guard (SG / 2): A scorer and outside shooter. Examples: Michael Jordan, Kobe Bryant. Small forward (SF / 3): Versatile wing who scores, defends and rebounds. Examples: LeBron James, Larry Bird.
-
-Type: explain
-Q: Compare Point guard (PG / 1) and Shooting guard (SG / 2). What is each one, and what is the key difference between them?
-Model: Point guard (PG / 1): The floor general who brings the ball up and runs the offence. Examples: Stephen Curry, Magic Johnson. Shooting guard (SG / 2): A scorer and outside shooter. Examples: Michael Jordan, Kobe Bryant.
-
-Type: explain
-Q: Compare Small forward (SF / 3) and Power forward (PF / 4). What is each one, and what is the key difference between them?
-Model: Small forward (SF / 3): Versatile wing who scores, defends and rebounds. Examples: LeBron James, Larry Bird. Power forward (PF / 4): Strong inside player who rebounds and scores near the basket, many now shoot threes. Examples: Tim Duncan, Giannis.
+Type: short
+Q: Why do the 2 and 3 often stand in the corners during a pick-and-roll?
+A: To pull their defenders away from helping
+Also: to spread the floor ; spacing ; so defenders can't help
+Choices: To rest ; Because the rules require it ; To get rebounds
+Why: Spacing leaves the two players in the pick-and-roll with more room.

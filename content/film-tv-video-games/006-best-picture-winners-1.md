@@ -2,7 +2,7 @@
 id: best-picture-winners-1
 title: Wings, Gone with the Wind and Casablanca
 unit: best-picture-winners
-visuals: cmap:Wings ; Gone with the Wind ; Casablanca ; Ben-Hur ; The Sound of Music ; The Godfather ; The Godfather Part II ; Annie Hall | map:Morocco ; Georgia ; Austria | links
+visuals: cmap:Wings ; Gone with the Wind ; Casablanca ; Ben-Hur ; The Sound of Music ; The Godfather ; The Godfather Part II ; Annie Hall | map:Morocco ; Austria | links
 ---
 
 ## Why it matters

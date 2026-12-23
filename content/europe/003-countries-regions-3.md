@@ -2,7 +2,7 @@
 id: countries-regions-3
 title: Microstates and the Nordic countries
 unit: countries-regions
-visuals: cmap:Monaco ; San Marino ; Vatican City ; Andorra ; Denmark ; Norway ; Sweden ; Finland | map:Vatican City ; San Marino ; Finland ; Denmark ; Andorra ; Sweden ; Norway ; Monaco ; France ; Spain ; Italy | links
+visuals: cmap:Monaco ; San Marino ; Vatican City ; Andorra ; Denmark ; Norway ; Sweden ; Finland | map:San Marino ; Monaco ; France ; Spain ; Italy | links
 builds_on: countries-regions-2
 ---
 

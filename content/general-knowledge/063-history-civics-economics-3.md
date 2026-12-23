@@ -2,7 +2,7 @@
 id: history-civics-economics-3
 title: Printing press impact, Industrial Revolution (core) and World War I (1914–1918)
 unit: history-civics-economics
-visuals: photo:World War I | map:Germany | links
+visuals: photo:World War I | links
 builds_on: history-civics-economics-2
 photo_from: core-general-knowledge-250/history-civics-economics-3
 ---

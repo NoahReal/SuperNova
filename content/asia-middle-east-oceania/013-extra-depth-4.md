@@ -2,7 +2,7 @@
 id: extra-depth-4
 title: Fire, mountains and three financial hubs
 unit: extra-depth
-visuals: photo:Ring of Fire | map:United Kingdom ; Singapore ; Indonesia ; Taiwan ; Japan ; China | links
+visuals: photo:Ring of Fire | map:Singapore ; Indonesia ; Japan ; China | links
 builds_on: extra-depth-3
 ---
 

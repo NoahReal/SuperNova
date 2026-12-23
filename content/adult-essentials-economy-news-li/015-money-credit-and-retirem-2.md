@@ -2,7 +2,7 @@
 id: money-credit-and-retirem-2
 title: Inflation and savings, CPP and OAS and Insurance basics
 unit: money-credit-and-retirem
-visuals: photo:Wealth | map:Canada | links
+visuals: photo:Wealth | links
 builds_on: money-credit-and-retirem-1
 ---
 

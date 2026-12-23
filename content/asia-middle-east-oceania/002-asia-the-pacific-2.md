@@ -2,7 +2,7 @@
 id: asia-the-pacific-2
 title: Rivers, islands and the giants of South Asia
 unit: asia-the-pacific
-visuals: photo:Three Gorges | map:Philippines ; Bangladesh ; Singapore ; Indonesia ; Pakistan ; India ; China | links
+visuals: photo:Three Gorges | map:Philippines ; Singapore ; Indonesia ; Pakistan ; India ; China | links
 builds_on: asia-the-pacific-1
 ---
 

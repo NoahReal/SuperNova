@@ -2,7 +2,7 @@
 id: countries-11
 title: Republic of the Congo, Romania and Russia
 unit: countries
-visuals: photo:Saint Kitts | map:Saint Vincent and the Grenadines ; Saint Kitts and Nevis ; Republic of the Congo ; Sierra Leone ; Saudi Arabia ; Saint Lucia ; Seychelles ; San Marino ; Senegal ; Romania ; Serbia ; Rwanda | links
+visuals: photo:Saint Kitts | map:Saint Vincent and the Grenadines ; Saint Kitts and Nevis ; Republic of the Congo ; Sierra Leone ; Saint Lucia ; San Marino ; Senegal ; Romania ; Serbia ; Rwanda ; Samoa ; Italy | links
 builds_on: countries-10
 ---
 

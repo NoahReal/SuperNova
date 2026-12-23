@@ -2,7 +2,7 @@
 id: events-8
 title: World War II, The Holocaust and D-Day
 unit: events
-visuals: photo:The Holocaust | map:Pakistan ; Germany ; Canada ; India ; China | links
+visuals: photo:The Holocaust | map:Pakistan ; Canada ; India ; China | links
 builds_on: events-7
 ---
 

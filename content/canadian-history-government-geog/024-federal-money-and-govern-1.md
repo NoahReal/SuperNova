@@ -2,7 +2,7 @@
 id: federal-money-and-govern-1
 title: Budget, Auditor General and Parliamentary Budget Officer
 unit: federal-money-and-govern
-visuals: cmap:Budget ; Auditor General ; Parliamentary Budget Officer ; Crown corporations ; Public service ; Access to information | map:Canada | links
+visuals: cmap:Budget ; Auditor General ; Parliamentary Budget Officer ; Crown corporations ; Public service ; Access to information | links
 photo_from: canadian-civics-deep-dive/federal-money-and-govern-1
 ---
 

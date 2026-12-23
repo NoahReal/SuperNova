@@ -2,7 +2,7 @@
 id: countries-regions-1
 title: The three giants and the start of Central America
 unit: countries-regions
-visuals: cmap:Canada ; United States ; Mexico ; Guatemala ; Belize ; Honduras ; El Salvador ; Nicaragua | map:United States ; El Salvador ; Nicaragua ; Guatemala ; Honduras ; Mexico ; Canada ; Belize | links
+visuals: cmap:Canada ; United States ; Mexico ; Guatemala ; Belize ; Honduras ; El Salvador ; Nicaragua | map:United States ; Canada | links
 ---
 
 ## Why it matters

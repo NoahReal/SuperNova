@@ -2,7 +2,7 @@
 id: historical-figures-6
 title: Catherine the Great, Toussaint Louverture and Napoleon Bonaparte
 unit: historical-figures
-visuals: photo:Laura Secord | map:Russia ; Canada | links
+visuals: photo:Laura Secord | links
 builds_on: historical-figures-5
 ---
 

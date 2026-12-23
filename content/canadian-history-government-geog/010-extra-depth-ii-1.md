@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Jacques Cartier, Champlain and New France
 unit: extra-depth-ii
-visuals: photo:Loyalism | map:France ; Canada | links
+visuals: photo:Loyalism | map:Canada | links
 ---
 
 ## Why it matters

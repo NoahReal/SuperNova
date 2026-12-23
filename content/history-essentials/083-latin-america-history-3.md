@@ -2,7 +2,7 @@
 id: latin-america-history-3
 title: Spanish American wars of…, Brazil independence and Mexican-American War
 unit: latin-america-history
-visuals: photo:Spanish American wars of independence | map:Argentina ; Paraguay ; Uruguay ; Bolivia ; Mexico ; Brazil ; Spain ; Chile ; Peru | links
+visuals: photo:Spanish American wars of independence | map:Argentina ; Paraguay ; Uruguay ; Bolivia ; Mexico ; Spain ; Chile ; Peru | links
 builds_on: latin-america-history-2
 ---
 

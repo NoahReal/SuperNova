@@ -2,7 +2,7 @@
 id: countries-6
 title: Haiti, Honduras and Hungary
 unit: countries
-visuals: cmap:Haiti ; Honduras ; Hungary ; Iceland ; India ; Indonesia ; Iran ; Iraq | map:Vatican City ; San Marino ; Indonesia ; Honduras ; Jamaica ; Ireland ; Iceland ; Hungary ; Jordan ; Israel ; France ; Japan | links
+visuals: cmap:Haiti ; Honduras ; Hungary ; Iceland ; India ; Indonesia ; Iran ; Iraq | map:Vatican City ; San Marino ; Indonesia ; Honduras ; Ireland ; Hungary ; Israel ; France ; Japan ; Italy ; Haiti ; China | links
 builds_on: countries-5
 ---
 

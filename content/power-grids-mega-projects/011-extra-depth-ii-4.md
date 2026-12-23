@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: LCOE, Smart grid and Suez Canal
 unit: extra-depth-ii
-visuals: photo:Levelized cost of electricity | map:Panama ; France ; Canada | links
+visuals: photo:Levelized cost of electricity | map:France | links
 builds_on: extra-depth-ii-3
 ---
 

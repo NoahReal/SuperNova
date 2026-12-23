@@ -2,7 +2,7 @@
 id: europe-history-5
 title: Nazi Germany (Third Reich), World War II and Cold War division
 unit: europe-history
-visuals: photo:Prague Spring | map:Germany ; Poland ; France | links
+visuals: photo:Prague Spring | map:Poland ; France | links
 builds_on: europe-history-4
 ---
 

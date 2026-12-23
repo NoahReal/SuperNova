@@ -2,7 +2,7 @@
 id: countries-regions-8
 title: US states from Mississippi to New Mexico
 unit: countries-regions
-visuals: cmap:Mississippi ; Missouri ; Montana ; Nebraska ; Nevada ; New Hampshire ; New Jersey ; New Mexico | map:Mexico | links
+visuals: cmap:Mississippi ; Missouri ; Montana ; Nebraska ; Nevada ; New Hampshire ; New Jersey ; New Mexico | links
 builds_on: countries-regions-7
 ---
 

@@ -2,7 +2,7 @@
 id: nature-landmarks-11
 title: Europe's edges: peninsulas, islands and narrow seas
 unit: nature-landmarks
-visuals: photo:Strait of Messina | map:Ireland ; Iceland ; Denmark ; Russia ; Italy | links
+visuals: photo:Strait of Messina | map:Ireland ; Denmark ; Russia ; Italy | links
 builds_on: nature-landmarks-10
 ---
 

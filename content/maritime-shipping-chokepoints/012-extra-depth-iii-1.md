@@ -2,7 +2,7 @@
 id: extra-depth-iii-1
 title: Draft, Panamax and Suezmax
 unit: extra-depth-iii
-visuals: photo:Suezmax | map:Panama | links
+visuals: photo:Suezmax | links
 ---
 
 ## Why it matters

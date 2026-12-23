@@ -2,7 +2,7 @@
 id: directors-stars-3
 title: Tom Hanks, Denzel Washington and Leonardo DiCaprio
 unit: directors-stars
-visuals: cmap:Tom Hanks ; Denzel Washington ; Leonardo DiCaprio ; Ryan Reynolds and Ryan Gosling ; Keanu Reeves ; Daniel Day-Lewis ; Katharine Hepburn ; Michael B. Jordan | map:Jordan | links
+visuals: cmap:Tom Hanks ; Denzel Washington ; Leonardo DiCaprio ; Ryan Reynolds and Ryan Gosling ; Keanu Reeves ; Daniel Day-Lewis ; Katharine Hepburn ; Michael B. Jordan | links
 builds_on: directors-stars-2
 ---
 

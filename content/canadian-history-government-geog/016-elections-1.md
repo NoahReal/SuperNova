@@ -2,7 +2,7 @@
 id: elections-1
 title: First past the post, Riding and Fixed election date
 unit: elections
-visuals: photo:Writ of election | map:Canada | links
+visuals: photo:Writ of election | links
 photo_from: canadian-civics-deep-dive/elections-1
 ---
 

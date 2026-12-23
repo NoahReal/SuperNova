@@ -2,7 +2,7 @@
 id: countries-regions-6
 title: US states from Delaware to Iowa
 unit: countries-regions
-visuals: cmap:Delaware ; Florida ; Georgia ; Hawaii ; Idaho ; Illinois ; Indiana ; Iowa | map:Georgia | links
+visuals: cmap:Delaware ; Florida ; Georgia ; Hawaii ; Idaho ; Illinois ; Indiana ; Iowa | links
 builds_on: countries-regions-5
 ---
 

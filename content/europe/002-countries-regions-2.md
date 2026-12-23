@@ -2,7 +2,7 @@
 id: countries-regions-2
 title: Southern Europe: from the Alps to the Mediterranean islands
 unit: countries-regions
-visuals: cmap:Austria ; Liechtenstein ; Spain ; Portugal ; Italy ; Greece ; Malta ; Cyprus | map:Liechtenstein ; Switzerland ; Portugal ; Austria ; Greece ; Cyprus ; Spain ; Malta ; Italy | links
+visuals: cmap:Austria ; Liechtenstein ; Spain ; Portugal ; Italy ; Greece ; Malta ; Cyprus | map:Switzerland ; Austria | links
 builds_on: countries-regions-1
 ---
 

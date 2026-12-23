@@ -2,7 +2,7 @@
 id: players-legends-11
 title: John Stockton, Scottie Pippen and Dennis Rodman
 unit: players-legends
-visuals: cmap:John Stockton ; Scottie Pippen ; Dennis Rodman ; Patrick Ewing ; David Robinson ; Isiah Thomas ; Julius Erving ; Oscar Robertson | map:Jordan | links
+visuals: cmap:John Stockton ; Scottie Pippen ; Dennis Rodman ; Patrick Ewing ; David Robinson ; Isiah Thomas ; Julius Erving ; Oscar Robertson | links
 builds_on: players-legends-10
 ---
 

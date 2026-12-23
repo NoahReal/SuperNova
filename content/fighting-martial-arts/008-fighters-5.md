@@ -2,7 +2,7 @@
 id: fighters-5
 title: Conor McGregor, Anderson Silva and Alexander Volkanovski
 unit: fighters
-visuals: cmap:Conor McGregor ; Anderson Silva ; Alexander Volkanovski ; Max Holloway ; Israel Adesanya ; Alex Pereira ; Daniel Cormier ; Stipe Miocic | map:Israel | links
+visuals: cmap:Conor McGregor ; Anderson Silva ; Alexander Volkanovski ; Max Holloway ; Israel Adesanya ; Alex Pereira ; Daniel Cormier ; Stipe Miocic | links
 builds_on: fighters-4
 ---
 

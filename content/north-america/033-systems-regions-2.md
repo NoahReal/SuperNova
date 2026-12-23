@@ -2,7 +2,7 @@
 id: systems-regions-2
 title: Regional economies: Atlantic Canada, the Prairies, Mexico and the Caribbean
 unit: systems-regions
-visuals: photo:Atlantic Canada | map:Panama ; Mexico ; Canada | links
+visuals: photo:Atlantic Canada | map:Mexico | links
 builds_on: systems-regions-1
 ---
 

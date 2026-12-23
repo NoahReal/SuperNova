@@ -2,7 +2,7 @@
 id: asia-the-pacific-4
 title: Reefs, volcanoes, deserts and chokepoints
 unit: asia-the-pacific
-visuals: photo:Great Barrier Reef | map:Papua New Guinea ; New Zealand ; Taiwan | links
+visuals: photo:Great Barrier Reef | map:Papua New Guinea ; New Zealand | links
 builds_on: asia-the-pacific-3
 ---
 

@@ -2,7 +2,7 @@
 id: events-9
 title: Korean War, Vietnam War and Sputnik launched
 unit: events
-visuals: photo:Korean War | map:Vietnam ; Canada | links
+visuals: photo:Korean War | links
 builds_on: events-8
 ---
 

@@ -2,7 +2,7 @@
 id: events-4
 title: Fall of Constantinople, Columbus reaches the Americas and John Cabot reaches Newfoundland
 unit: events
-visuals: photo:Defeat of the Spanish Armada | map:France | links
+visuals: photo:Defeat of the Spanish Armada | links
 builds_on: events-3
 ---
 

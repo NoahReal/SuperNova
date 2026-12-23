@@ -2,7 +2,7 @@
 id: sub-saharan-africa-1
 title: West Africa's great cities: Lagos, Abuja, Accra and Dakar
 unit: sub-saharan-africa
-visuals: cmap:Lagos ; Abuja ; Accra ; Dakar | map:Senegal ; Nigeria ; Ghana | links
+visuals: cmap:Lagos ; Abuja ; Accra ; Dakar | map:Senegal ; Ghana | links
 photo_from: international-cities/sub-saharan-africa-1
 ---
 

@@ -2,7 +2,7 @@
 id: europe-10
 title: Cities of the Nordic and Baltic north
 unit: europe
-visuals: cmap:Stockholm ; Gothenburg ; Oslo ; Bergen ; Helsinki ; Reykjavík ; Tallinn ; Riga | map:Iceland ; Finland ; Estonia ; Sweden ; Norway ; Latvia | links
+visuals: cmap:Stockholm ; Gothenburg ; Oslo ; Bergen ; Helsinki ; Reykjavík ; Tallinn ; Riga | map:Iceland ; Finland ; Estonia ; Norway ; Latvia | links
 builds_on: europe-9
 photo_from: international-cities/europe-10
 ---

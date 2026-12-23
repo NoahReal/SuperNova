@@ -2,7 +2,7 @@
 id: terms-2
 title: Constitutional monarchy, Republic and Fascism
 unit: terms
-visuals: photo:Fascism | map:Germany ; Canada ; Italy | links
+visuals: photo:Fascism | map:Canada | links
 builds_on: terms-1
 ---
 

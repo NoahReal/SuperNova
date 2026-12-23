@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Canada flag, Japan flag and Tricolour France
 unit: extra-depth-ii
-visuals: cmap:Canada flag ; Japan flag ; Tricolour France ; Italy ; Nepal ; Switzerland ; Union Jack | map:Ireland ; France ; Nepal ; Japan ; Italy | links
+visuals: cmap:Canada flag ; Japan flag ; Tricolour France ; Italy ; Nepal ; Switzerland ; Union Jack | map:Ireland ; France ; Nepal ; Japan | links
 ---
 
 ## Why it matters

@@ -1,9 +1,14 @@
+basketball/positions-1
+basketball/positions-2
 hockey/rules-3
 hockey/rules-4
 hockey/positions-1
+hockey/positions-2
+north-america/north-america-8
+north-america/north-america-14
+europe/europe-2
 canadian-history-government-geog/notable-achievements-1
 canadian-history-government-geog/notable-achievements-2
-canadian-history-government-geog/notable-achievements-4
 canadian-history-government-geog/notable-achievements-5
 canadian-history-government-geog/notable-achievements-6
 canadian-history-government-geog/notable-achievements-8
@@ -13,7 +18,6 @@ canadian-history-government-geog/notable-achievements-12
 canadian-history-government-geog/notable-achievements-13
 canadian-prime-ministers/notable-achievements-1
 canadian-prime-ministers/notable-achievements-2
-canadian-prime-ministers/notable-achievements-4
 canadian-prime-ministers/notable-achievements-5
 canadian-prime-ministers/notable-achievements-6
 canadian-prime-ministers/notable-achievements-8

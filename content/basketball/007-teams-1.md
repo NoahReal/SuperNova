@@ -2,7 +2,7 @@
 id: teams-1
 title: Boston Celtics, Los Angeles Lakers and Golden State Warriors
 unit: teams
-visuals: cmap:Boston Celtics ; Los Angeles Lakers ; Golden State Warriors ; Chicago Bulls ; San Antonio Spurs ; New York Knicks ; Miami Heat ; Oklahoma City Thunder | map:Jordan | links
+visuals: cmap:Boston Celtics ; Los Angeles Lakers ; Golden State Warriors ; Chicago Bulls ; San Antonio Spurs ; New York Knicks ; Miami Heat ; Oklahoma City Thunder | links
 ---
 
 ## Why it matters

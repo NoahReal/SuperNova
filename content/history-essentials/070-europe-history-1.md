@@ -2,7 +2,7 @@
 id: europe-history-1
 title: Minoan and Mycenaean Greece, Ancient Greece and Rome (Republic and Empire)
 unit: europe-history
-visuals: photo:Minoan civilization | map:Germany ; Russia ; Greece ; France | links
+visuals: photo:Minoan civilization | map:Germany ; Russia ; France | links
 ---
 
 ## Why it matters

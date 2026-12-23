@@ -2,7 +2,7 @@
 id: united-kingdom-1
 title: UK head of state, Parliament and voting system
 unit: united-kingdom
-visuals: photo:Parliament of the United Kingdom | map:Ireland ; Canada | links
+visuals: photo:Parliament of the United Kingdom | map:Canada | links
 ---
 
 ## Why it matters

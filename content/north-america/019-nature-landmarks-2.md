@@ -2,7 +2,7 @@
 id: nature-landmarks-2
 title: Rivers, gulfs and wonders of North America
 unit: nature-landmarks
-visuals: photo:Colorado River | map:Panama ; Mexico ; Canada ; Cuba | links
+visuals: photo:Colorado River | map:Mexico ; Canada ; Cuba | links
 builds_on: nature-landmarks-1
 ---
 

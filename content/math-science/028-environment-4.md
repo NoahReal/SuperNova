@@ -2,7 +2,7 @@
 id: environment-4
 title: Sustainability, Carbon footprint and Circular economy
 unit: environment
-visuals: photo:Sustainability | map:Canada | links
+visuals: photo:Sustainability | links
 builds_on: environment-3
 ---
 

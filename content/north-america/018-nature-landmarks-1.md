@@ -2,7 +2,7 @@
 id: nature-landmarks-1
 title: North America's mountains, lakes and great rivers
 unit: nature-landmarks
-visuals: photo:Appalachian Mountains | map:Mexico ; France ; Canada | links
+visuals: photo:Appalachian Mountains | map:Mexico ; Canada | links
 ---
 
 ## Why it matters

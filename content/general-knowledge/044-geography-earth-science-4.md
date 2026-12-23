@@ -2,7 +2,7 @@
 id: geography-earth-science-4
 title: G7 vs. G20, North American countries and European Union vs. Europe
 unit: geography-earth-science
-visuals: photo:List of sovereign states and dependent territories in North America | map:United States ; Russia ; Panama ; Mexico ; Canada | links
+visuals: photo:List of sovereign states and dependent territories in North America | map:United States ; Mexico ; Canada | links
 builds_on: geography-earth-science-3
 photo_from: core-general-knowledge-250/geography-earth-science-4
 ---

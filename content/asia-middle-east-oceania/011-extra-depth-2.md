@@ -2,7 +2,7 @@
 id: extra-depth-2
 title: Middle Eastern powers, Dubai and Australasia compared
 unit: extra-depth
-visuals: cmap:Saudi Arabia ; Iran ; Iraq ; Israel ; Turkey ; Dubai ; Australia ; New Zealand | map:United Arab Emirates ; Saudi Arabia ; New Zealand ; Australia ; Israel ; Iraq ; Iran | links
+visuals: cmap:Saudi Arabia ; Iran ; Iraq ; Israel ; Turkey ; Dubai ; Australia ; New Zealand | map:Saudi Arabia ; New Zealand ; Australia ; Israel ; Iraq ; Iran | links
 builds_on: extra-depth-1
 ---
 

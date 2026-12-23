@@ -2,7 +2,7 @@
 id: fashion-4
 title: Roots, Canada Goose and Aritzia
 unit: fashion
-visuals: photo:Canada goose | map:Canada | links
+visuals: photo:Canada goose | links
 builds_on: fashion-3
 ---
 

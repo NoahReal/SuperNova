@@ -2,7 +2,7 @@
 id: how-power-works-2
 title: Common law vs civil law (deep…, Constitutional monarchy (deep… and Federalism Canada
 unit: how-power-works
-visuals: photo:Bill of rights | map:Canada | links
+visuals: photo:Bill of rights | links
 builds_on: how-power-works-1
 ---
 

@@ -2,7 +2,7 @@
 id: companies-brands-5
 title: Hudson's Bay Company, Loblaw and Sobeys (Empire)
 unit: companies-brands
-visuals: photo:Tim Hortons | map:Canada | links
+visuals: photo:Tim Hortons | links
 builds_on: companies-brands-4
 ---
 

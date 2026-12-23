@@ -2,7 +2,7 @@
 id: causes-turning-points-5
 title: US Constitution, American Civil War (deep dive) and Reconstruction (deep dive)
 unit: causes-turning-points
-visuals: photo:Constitution of the United States | map:Vietnam | links
+visuals: photo:Constitution of the United States | links
 builds_on: causes-turning-points-4
 ---
 

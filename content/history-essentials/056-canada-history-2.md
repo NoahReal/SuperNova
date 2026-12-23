@@ -2,7 +2,7 @@
 id: canada-history-2
 title: French settle Île Saint-Jean, Sieges of Louisbourg and Halifax founded
 unit: canada-history
-visuals: photo:Proclamation | map:France ; Canada | links
+visuals: photo:Proclamation | map:Canada | links
 builds_on: canada-history-1
 ---
 

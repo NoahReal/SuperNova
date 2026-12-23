@@ -2,7 +2,7 @@
 id: systems-regions-1
 title: How the US and Canada govern themselves
 unit: systems-regions
-visuals: photo:Great Lakes | map:Mexico ; Canada | links
+visuals: photo:Great Lakes | map:Canada | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: nature-landmarks-2
 title: The rivers and seas that hold Europe together
 unit: nature-landmarks
-visuals: photo:Volga | map:Bulgaria ; Ukraine ; Romania ; Germany ; Georgia ; Czechia ; Russia ; France ; Italy | links
+visuals: photo:Volga | map:Bulgaria ; Ukraine ; Romania ; Germany ; Czechia ; Russia ; France ; Italy | links
 builds_on: nature-landmarks-1
 ---
 

@@ -2,7 +2,7 @@
 id: sub-saharan-africa-1
 title: Bantu expansion, Trans-Saharan trade and Ghana Empire
 unit: sub-saharan-africa
-visuals: photo:Trans-Saharan trade | map:Portugal ; Niger ; India ; Ghana | links
+visuals: photo:Trans-Saharan trade | map:Portugal ; Niger ; India | links
 ---
 
 ## Why it matters

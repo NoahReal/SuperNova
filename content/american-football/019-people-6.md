@@ -2,7 +2,7 @@
 id: people-6
 title: Trevor Harris, Chad Kelly and Tom Brady
 unit: people
-visuals: cmap:Trevor Harris ; Chad Kelly ; Tom Brady ; Peyton Manning ; Joe Montana ; Jerry Rice ; Jim Brown ; Walter Payton | map:Chad | links
+visuals: cmap:Trevor Harris ; Chad Kelly ; Tom Brady ; Peyton Manning ; Joe Montana ; Jerry Rice ; Jim Brown ; Walter Payton | links
 builds_on: people-5
 ---
 

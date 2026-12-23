@@ -2,7 +2,7 @@
 id: countries-10
 title: North Macedonia, Norway and Oman
 unit: countries
-visuals: cmap:North Macedonia ; Norway ; Oman ; Pakistan ; Palau ; Palestine ; Panama ; Papua New Guinea | map:Papua New Guinea ; North Macedonia ; Philippines ; Palestine ; Portugal ; Paraguay ; Pakistan ; Poland ; Panama ; Norway ; Qatar ; Palau | links
+visuals: cmap:North Macedonia ; Norway ; Oman ; Pakistan ; Palau ; Palestine ; Panama ; Papua New Guinea | map:Papua New Guinea ; North Macedonia ; Portugal ; Pakistan ; Poland ; Qatar ; Palau ; Peru ; Oman | links
 builds_on: countries-9
 ---
 

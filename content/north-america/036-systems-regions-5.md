@@ -2,7 +2,7 @@
 id: systems-regions-5
 title: Turning points that made North America
 unit: systems-regions
-visuals: cmap:Prairie provinces water ; Canada's immigration ; Quebec Act and French rights ; Louisiana Purchase ; Panama Canal handover ; Mexican Revolution ; Cuba and the Caribbean ; Louisiana Cajuns | map:Panama ; France ; Canada ; Cuba | links
+visuals: cmap:Prairie provinces water ; Canada's immigration ; Quebec Act and French rights ; Louisiana Purchase ; Panama Canal handover ; Mexican Revolution ; Cuba and the Caribbean ; Louisiana Cajuns | map:France ; Canada ; Cuba | links
 builds_on: systems-regions-4
 ---
 

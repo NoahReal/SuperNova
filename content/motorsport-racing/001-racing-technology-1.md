@@ -2,7 +2,7 @@
 id: racing-technology-1
 title: Formula 1 basics, Points system and Aerodynamic downforce
 unit: racing-technology
-visuals: cmap:Formula 1 basics ; Points system ; Aerodynamic downforce ; DRS ; Pit stops ; Tire compounds ; Hybrid power unit ; Monaco Grand Prix | map:Monaco | links
+visuals: cmap:Formula 1 basics ; Points system ; Aerodynamic downforce ; DRS ; Pit stops ; Tire compounds ; Hybrid power unit ; Monaco Grand Prix | links
 ---
 
 ## Why it matters

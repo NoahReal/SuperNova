@@ -2,7 +2,7 @@
 id: players-legends-14
 title: Vassilis Spanoulis, Šarūnas Jasikevičius and Juan Carlos Navarro
 unit: players-legends
-visuals: cmap:Vassilis Spanoulis ; Šarūnas Jasikevičius ; Juan Carlos Navarro ; Sergio Llull ; Facundo Campazzo ; Nikola Mirotić ; Mike James ; Gregg Popovich | map:Montenegro ; Spain | links
+visuals: cmap:Vassilis Spanoulis ; Šarūnas Jasikevičius ; Juan Carlos Navarro ; Sergio Llull ; Facundo Campazzo ; Nikola Mirotić ; Mike James ; Gregg Popovich | map:Montenegro | links
 builds_on: players-legends-13
 ---
 

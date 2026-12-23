@@ -2,7 +2,7 @@
 id: countries-13
 title: Tuvalu, Uganda and Ukraine
 unit: countries
-visuals: cmap:Tuvalu ; Uganda ; Ukraine ; United Arab Emirates ; United Kingdom ; United States ; Uruguay ; Uzbekistan | map:United Arab Emirates ; United Kingdom ; United States ; Vatican City ; Uzbekistan ; Venezuela ; Zimbabwe ; Vietnam ; Vanuatu ; Uruguay ; Ukraine ; Ireland | links
+visuals: cmap:Tuvalu ; Uganda ; Ukraine ; United Arab Emirates ; United Kingdom ; United States ; Uruguay ; Uzbekistan | map:United Arab Emirates ; United Kingdom ; Vatican City ; Venezuela ; Vietnam ; Vanuatu ; Uruguay ; Ukraine ; Ireland ; Zambia ; Uganda ; Russia | links
 builds_on: countries-12
 ---
 

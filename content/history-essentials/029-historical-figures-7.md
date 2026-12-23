@@ -2,7 +2,7 @@
 id: historical-figures-7
 title: Abraham Lincoln, Harriet Tubman and Frederick Douglass
 unit: historical-figures
-visuals: photo:Otto von Bismarck | map:Germany ; Canada | links
+visuals: photo:Otto von Bismarck | map:Canada | links
 builds_on: historical-figures-6
 ---
 

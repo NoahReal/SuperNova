@@ -2,7 +2,7 @@
 id: civilizations-1
 title: Sumer, Ancient Egypt and Indus Valley Civilization
 unit: civilizations
-visuals: photo:Sumer | map:Greece ; Egypt | links
+visuals: photo:Sumer | links
 ---
 
 ## Why it matters

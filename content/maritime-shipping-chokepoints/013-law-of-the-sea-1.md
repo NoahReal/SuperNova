@@ -2,7 +2,7 @@
 id: law-of-the-sea-1
 title: Territorial sea, EEZ and Freedom of navigation
 unit: law-of-the-sea
-visuals: photo:Territorial waters | map:China | links
+visuals: photo:Territorial waters | links
 photo_from: maritime-international-law/law-of-the-sea-1
 ---
 

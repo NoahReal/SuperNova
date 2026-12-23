@@ -2,7 +2,7 @@
 id: africa-history-2
 title: Mali Empire, Great Zimbabwe and Swahili Coast city-states
 unit: africa-history
-visuals: photo:Mali Empire | map:Zimbabwe ; Portugal ; Morocco ; Ghana ; Mali | links
+visuals: photo:Mali Empire | map:Portugal ; Morocco ; Ghana | links
 builds_on: africa-history-1
 ---
 

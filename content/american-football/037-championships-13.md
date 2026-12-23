@@ -2,7 +2,7 @@
 id: championships-13
 title: College football national champion 2017 season, 2018 season and 2019 season
 unit: championships
-visuals: cmap:College football national champion 2017  ; College football national champion 2018  ; College football national champion 2019  ; College football national champion 2020  ; College football national champion 2021  ; College football national champion 2022  ; College football national champion 2023  ; College football national champion 2024  | map:Georgia | links
+visuals: cmap:College football national champion 2017  ; College football national champion 2018  ; College football national champion 2019  ; College football national champion 2020  ; College football national champion 2021  ; College football national champion 2022  ; College football national champion 2023  ; College football national champion 2024  | links
 builds_on: championships-12
 ---
 

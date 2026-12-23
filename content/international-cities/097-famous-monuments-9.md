@@ -2,7 +2,7 @@
 id: famous-monuments-9
 title: Sheikh Zayed Grand Mosque, Museum of Islamic Art and Kingdom Centre
 unit: famous-monuments
-visuals: cmap:Sheikh Zayed Grand Mosque ; Museum of Islamic Art ; Kingdom Centre ; Kaaba ; Masjid al-Haram ; Prophet's Mosque ; Dome of the Rock ; Western Wall | map:United Arab Emirates ; South Africa ; Saudi Arabia ; Azerbaijan ; Lebanon ; Jordan ; Israel ; Syria ; Qatar ; Iran | links
+visuals: cmap:Sheikh Zayed Grand Mosque ; Museum of Islamic Art ; Kingdom Centre ; Kaaba ; Masjid al-Haram ; Prophet's Mosque ; Dome of the Rock ; Western Wall | map:United Arab Emirates ; South Africa ; Saudi Arabia ; Azerbaijan ; Lebanon ; Israel ; Syria ; Qatar ; Iran | links
 builds_on: famous-monuments-8
 ---
 

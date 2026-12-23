@@ -2,7 +2,7 @@
 id: extra-depth-1
 title: Agricultural revolution, Bronze Age and Silk Road
 unit: extra-depth
-visuals: photo:Bronze Age | map:India ; China | links
+visuals: photo:Bronze Age | map:China | links
 ---
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: north-east-africa-2
 title: Saladin, Ethiopian highlands and Muhammad Ali's Egypt
 unit: north-east-africa
-visuals: photo:Ethiopian Highlands | map:Ethiopia ; Algeria ; France ; Syria ; Ghana ; Egypt | links
+visuals: photo:Ethiopian Highlands | map:Ethiopia ; Algeria ; France ; Syria ; Ghana | links
 builds_on: north-east-africa-1
 ---
 

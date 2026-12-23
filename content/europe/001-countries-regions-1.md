@@ -2,7 +2,7 @@
 id: countries-regions-1
 title: Western Europe: the islands, the Rhine and the founders of the EU
 unit: countries-regions
-visuals: photo:Ireland | map:United Kingdom ; Switzerland ; Netherlands ; Luxembourg ; Ireland ; Germany ; Belgium ; France | links
+visuals: photo:Ireland | map:United Kingdom ; Ireland | links
 ---
 
 ## Why it matters

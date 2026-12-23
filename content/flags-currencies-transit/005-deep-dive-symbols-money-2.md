@@ -2,7 +2,7 @@
 id: deep-dive-symbols-money-2
 title: Canadian dollar, Reserve currency and Pegged exchange rate
 unit: deep-dive-symbols-money
-visuals: photo:Canadian dollar | map:Zimbabwe ; Germany ; Canada | links
+visuals: photo:Canadian dollar | map:Zimbabwe ; Canada | links
 builds_on: deep-dive-symbols-money-1
 ---
 

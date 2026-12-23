@@ -2,7 +2,7 @@
 id: land-provinces-modern-ca-2
 title: Vimy Ridge (deep dive), October Crisis (deep dive) and Multiculturalism
 unit: land-provinces-modern-ca
-visuals: photo:Battle of Vimy Ridge | map:United States ; Mexico ; Canada | links
+visuals: photo:Battle of Vimy Ridge | map:United States | links
 builds_on: land-provinces-modern-ca-1
 ---
 

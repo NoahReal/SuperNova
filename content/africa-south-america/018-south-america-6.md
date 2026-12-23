@@ -2,7 +2,7 @@
 id: south-america-6
 title: Sucre, Caracas, Montevideo and Asunción
 unit: south-america
-visuals: cmap:Sucre ; Caracas ; Montevideo ; Asunción | map:Venezuela ; Paraguay ; Uruguay ; Bolivia | links
+visuals: cmap:Sucre ; Caracas ; Montevideo ; Asunción | map:Venezuela ; Uruguay | links
 builds_on: south-america-5
 photo_from: international-cities/south-america-6
 ---

@@ -2,7 +2,7 @@
 id: historical-figures-10
 title: Mikhail Gorbachev, Margaret Thatcher and Ronald Reagan
 unit: historical-figures
-visuals: photo:Mikhail Gorbachev | map:Vietnam ; India ; China ; Cuba | links
+visuals: photo:Mikhail Gorbachev | map:India ; Cuba | links
 builds_on: historical-figures-9
 ---
 

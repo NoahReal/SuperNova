@@ -2,7 +2,7 @@
 id: extended-core-5
 title: Mount Everest, Mediterranean and Suez Canal
 unit: extended-core
-visuals: photo:Mount Everest | map:Indonesia ; Panama ; Japan | links
+visuals: photo:Mount Everest | map:Indonesia ; Japan | links
 builds_on: extended-core-4
 ---
 

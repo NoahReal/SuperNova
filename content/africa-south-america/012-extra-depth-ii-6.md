@@ -2,7 +2,7 @@
 id: extra-depth-ii-6
 title: The liberator and South America's resources
 unit: extra-depth-ii
-visuals: photo:Lithium | map:Venezuela ; Argentina ; Bolivia ; Spain ; Chile | links
+visuals: photo:Lithium | map:Venezuela ; Argentina ; Bolivia ; Spain | links
 builds_on: extra-depth-ii-5
 ---
 

@@ -2,7 +2,7 @@
 id: europe-9
 title: The Low Countries' cities and the Nordic capitals
 unit: europe
-visuals: cmap:Rotterdam ; The Hague ; Brussels ; Bruges ; Antwerp ; Luxembourg City ; Copenhagen ; Stockholm | map:Netherlands ; Luxembourg ; Denmark ; Belgium ; Sweden | links
+visuals: cmap:Rotterdam ; The Hague ; Brussels ; Bruges ; Antwerp ; Luxembourg City ; Copenhagen ; Stockholm | map:Netherlands ; Denmark ; Belgium ; Sweden | links
 builds_on: europe-8
 photo_from: international-cities/europe-9
 ---

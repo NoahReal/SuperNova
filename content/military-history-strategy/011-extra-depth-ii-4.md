@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Verdun, Midway and Stalingrad
 unit: extra-depth-ii
-visuals: photo:Verdun | map:France ; Japan | links
+visuals: photo:Verdun | map:Japan | links
 builds_on: extra-depth-ii-3
 ---
 

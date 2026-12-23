@@ -2,7 +2,7 @@
 id: europe-6
 title: Portugal's cities and Germany's big four
 unit: europe
-visuals: cmap:Palma ; Santiago de Compostela ; Lisbon ; Porto ; Berlin ; Munich ; Hamburg ; Frankfurt | map:Portugal ; Germany ; Spain | links
+visuals: cmap:Palma ; Santiago de Compostela ; Lisbon ; Porto ; Berlin ; Munich ; Hamburg ; Frankfurt | map:Portugal ; Spain | links
 builds_on: europe-5
 photo_from: international-cities/europe-6
 ---

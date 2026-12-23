@@ -2,7 +2,7 @@
 id: cosmos-2
 title: Exoplanets, Big Bang and Cosmic microwave background
 unit: cosmos
-visuals: photo:Exoplanet | map:Canada | links
+visuals: photo:Exoplanet | links
 builds_on: cosmos-1
 ---
 

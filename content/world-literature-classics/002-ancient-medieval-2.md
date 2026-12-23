@@ -2,7 +2,7 @@
 id: ancient-medieval-2
 title: Mahabharata, Arabian Nights and Dante's Inferno
 unit: ancient-medieval
-visuals: photo:Mahabharata | map:Japan | links
+visuals: photo:Mahabharata | links
 builds_on: ancient-medieval-1
 ---
 

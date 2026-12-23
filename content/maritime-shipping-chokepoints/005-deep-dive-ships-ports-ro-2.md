@@ -2,7 +2,7 @@
 id: deep-dive-ships-ports-ro-2
 title: LNG shipping, Seafarer conditions and Piracy hotspots
 unit: deep-dive-ships-ports-ro
-visuals: photo:Dredging | map:Somalia ; Guinea | links
+visuals: photo:Dredging | map:Guinea | links
 builds_on: deep-dive-ships-ports-ro-1
 ---
 

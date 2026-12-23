@@ -2,7 +2,7 @@
 id: south-america-7
 title: The Guianas: Georgetown and Paramaribo
 unit: south-america
-visuals: cmap:Georgetown ; Paramaribo | map:Suriname ; Guyana | links
+visuals: cmap:Georgetown ; Paramaribo | map:Guyana | links
 builds_on: south-america-6
 photo_from: international-cities/south-america-7
 ---

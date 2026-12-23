@@ -2,7 +2,7 @@
 id: inflation-and-prices-2
 title: Real vs nominal, Shrinkflation and Core inflation
 unit: inflation-and-prices
-visuals: photo:Shrinkflation | map:Zimbabwe ; Germany | links
+visuals: photo:Shrinkflation | map:Zimbabwe | links
 builds_on: inflation-and-prices-1
 ---
 

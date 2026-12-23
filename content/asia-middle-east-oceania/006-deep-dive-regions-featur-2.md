@@ -2,7 +2,7 @@
 id: deep-dive-regions-featur-2
 title: Islands, sacred rock and the world's highest mountains
 unit: deep-dive-regions-featur
-visuals: photo:Uluru | map:Sri Lanka ; Australia ; Kiribati ; Vietnam ; Tuvalu ; Nepal ; India | links
+visuals: photo:Uluru | map:Australia ; Kiribati ; Vietnam ; Tuvalu ; Nepal ; India | links
 builds_on: deep-dive-regions-featur-1
 ---
 

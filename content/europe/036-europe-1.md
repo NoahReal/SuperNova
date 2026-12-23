@@ -2,7 +2,7 @@
 id: europe-1
 title: The cities of the United Kingdom
 unit: europe
-visuals: cmap:London ; Edinburgh ; Glasgow ; Manchester ; Liverpool ; Birmingham ; Belfast ; Cardiff | map:United Kingdom ; Ireland | links
+visuals: cmap:London ; Edinburgh ; Glasgow ; Manchester ; Liverpool ; Birmingham ; Belfast ; Cardiff | map:United Kingdom | links
 photo_from: international-cities/europe-1
 ---
 

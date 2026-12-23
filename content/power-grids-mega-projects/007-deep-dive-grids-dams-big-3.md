@@ -2,7 +2,7 @@
 id: deep-dive-grids-dams-big-3
 title: Big dig cost overruns, Channel Tunnel and Reference class forecasting
 unit: deep-dive-grids-dams-big
-visuals: photo:Channel Tunnel | map:Panama ; France | links
+visuals: photo:Channel Tunnel | map:France | links
 builds_on: deep-dive-grids-dams-big-2
 ---
 

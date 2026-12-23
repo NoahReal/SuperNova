@@ -2,7 +2,7 @@
 id: countries-regions-5
 title: The Western Balkans: the countries that came out of Yugoslavia
 unit: countries-regions
-visuals: cmap:Slovenia ; Croatia ; Bosnia and Herzegovina ; Serbia ; Montenegro ; Kosovo ; North Macedonia ; Albania | map:Bosnia and Herzegovina ; North Macedonia ; Montenegro ; Slovenia ; Croatia ; Albania ; Serbia ; Kosovo ; Greece | links
+visuals: cmap:Slovenia ; Croatia ; Bosnia and Herzegovina ; Serbia ; Montenegro ; Kosovo ; North Macedonia ; Albania | map:Slovenia ; Serbia ; Greece | links
 builds_on: countries-regions-4
 ---
 

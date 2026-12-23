@@ -2,7 +2,7 @@
 id: players-legends-9
 title: Bridget Carleton, Michael Jordan and Kobe Bryant
 unit: players-legends
-visuals: cmap:Bridget Carleton ; Michael Jordan ; Kobe Bryant ; Magic Johnson ; Larry Bird ; Kareem Abdul-Jabbar ; Bill Russell ; Wilt Chamberlain | map:Jordan | links
+visuals: cmap:Bridget Carleton ; Michael Jordan ; Kobe Bryant ; Magic Johnson ; Larry Bird ; Kareem Abdul-Jabbar ; Bill Russell ; Wilt Chamberlain | links
 builds_on: players-legends-8
 ---
 

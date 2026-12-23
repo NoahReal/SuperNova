@@ -2,7 +2,7 @@
 id: canada-history-6
 title: Halifax Explosion, Conscription Crisis and Women win the federal vote
 unit: canada-history
-visuals: photo:Edwards v Canada (AG) | map:Netherlands ; Canada ; Italy | links
+visuals: photo:Edwards v Canada (AG) | map:Netherlands ; Italy | links
 builds_on: canada-history-5
 ---
 

@@ -2,7 +2,7 @@
 id: south-america-5
 title: Caribbean forts and Andean capitals
 unit: south-america
-visuals: cmap:Cartagena ; Quito ; Guayaquil ; La Paz | map:Colombia ; Ecuador ; Bolivia | links
+visuals: cmap:Cartagena ; Quito ; Guayaquil ; La Paz | map:Colombia ; Bolivia | links
 builds_on: south-america-4
 photo_from: international-cities/south-america-5
 ---

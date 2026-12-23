@@ -2,7 +2,7 @@
 id: players-legends-4
 title: Sergei Bobrovsky, Juuse Saros and Jordan Binnington
 unit: players-legends
-visuals: cmap:Sergei Bobrovsky ; Juuse Saros ; Jordan Binnington ; Adam Fox ; Victor Hedman ; Roman Josi ; Miro Heiskanen ; Rasmus Dahlin | map:Jordan ; Canada | links
+visuals: cmap:Sergei Bobrovsky ; Juuse Saros ; Jordan Binnington ; Adam Fox ; Victor Hedman ; Roman Josi ; Miro Heiskanen ; Rasmus Dahlin | map:Canada | links
 builds_on: players-legends-3
 ---
 

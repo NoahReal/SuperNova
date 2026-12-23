@@ -2,7 +2,7 @@
 id: extra-depth-ii-1
 title: Suez, Ever Given and Panama
 unit: extra-depth-ii
-visuals: photo:Suez | map:Panama ; China | links
+visuals: photo:Suez | map:China | links
 ---
 
 ## Why it matters

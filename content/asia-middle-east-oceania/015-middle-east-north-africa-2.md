@@ -2,7 +2,7 @@
 id: middle-east-north-africa-2
 title: The imperial cities of Morocco
 unit: middle-east-north-africa
-visuals: cmap:Marrakesh ; Casablanca ; Rabat ; Fez | map:Morocco | links
+visuals: cmap:Marrakesh ; Casablanca ; Rabat ; Fez | links
 builds_on: middle-east-north-africa-1
 photo_from: international-cities/middle-east-north-africa-2
 ---

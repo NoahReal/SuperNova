@@ -2,7 +2,7 @@
 id: politics-economies-lands-5
 title: Europe's open questions
 unit: politics-economies-lands
-visuals: cmap:Mediterranean migration ; Berlin as capital ; Norway's oil fund ; Cyprus division ; Northern Ireland (deep dive) ; Iceland geology | map:Tunisia ; Ireland ; Iceland ; Norway ; Cyprus ; Libya ; Italy | links
+visuals: cmap:Mediterranean migration ; Berlin as capital ; Norway's oil fund ; Cyprus division ; Northern Ireland (deep dive) ; Iceland geology | map:Tunisia ; Iceland ; Norway ; Cyprus ; Libya ; Italy | links
 builds_on: politics-economies-lands-4
 ---
 

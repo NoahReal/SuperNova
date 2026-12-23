@@ -2,7 +2,7 @@
 id: south-america-3
 title: The Pacific side: Ushuaia, Santiago, Valparaíso and Lima
 unit: south-america
-visuals: cmap:Ushuaia ; Santiago ; Valparaíso ; Lima | map:Argentina ; Chile ; Peru | links
+visuals: cmap:Ushuaia ; Santiago ; Valparaíso ; Lima | map:Argentina ; Chile | links
 builds_on: south-america-2
 photo_from: international-cities/south-america-3
 ---

@@ -2,7 +2,7 @@
 id: europe-2
 title: Historic towns of Britain and Ireland, and the cities of France
 unit: europe
-visuals: cmap:Cardiff ; Oxford ; York ; Bath ; Dublin ; Cork ; Paris ; Lyon | map:United Kingdom ; Ireland ; France | links
+visuals: cmap:Cardiff ; Oxford ; York ; Bath ; Dublin ; Cork ; Paris ; Lyon | map:United Kingdom | links
 builds_on: europe-1
 photo_from: international-cities/europe-2
 ---

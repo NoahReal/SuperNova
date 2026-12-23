@@ -2,7 +2,7 @@
 id: world-leaders-3
 title: Brazil, Mexico and Argentina
 unit: world-leaders
-visuals: cmap:Brazil ; Mexico ; Argentina ; Colombia ; Chile ; Venezuela ; Israel ; Iran | map:Venezuela ; Argentina ; Colombia ; Mexico ; Israel ; Brazil ; Chile ; Iran | links
+visuals: cmap:Brazil ; Mexico ; Argentina ; Colombia ; Chile ; Venezuela ; Israel ; Iran | map:Argentina ; Colombia ; Israel ; Brazil ; Chile ; Iran | links
 builds_on: world-leaders-2
 ---
 

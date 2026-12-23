@@ -2,7 +2,7 @@
 id: famous-speeches-2
 title: Freedom or Death, Blood, Toil, Tears and Sweat and We Shall Fight on the Beaches
 unit: famous-speeches
-visuals: photo:Blood | map:Japan ; India | links
+visuals: photo:Blood | map:Japan | links
 builds_on: famous-speeches-1
 ---
 

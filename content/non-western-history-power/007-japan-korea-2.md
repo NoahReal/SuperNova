@@ -2,7 +2,7 @@
 id: japan-korea-2
 title: Meiji modernization, Russo-Japanese War and Joseon dynasty
 unit: japan-korea
-visuals: photo:Russo-Japanese War | map:Japan | links
+visuals: photo:Russo-Japanese War | links
 builds_on: japan-korea-1
 ---
 

@@ -2,7 +2,7 @@
 id: south-asia-5
 title: The cities of Pakistan and Bangladesh
 unit: south-asia
-visuals: cmap:Karachi ; Lahore ; Islamabad ; Dhaka | map:Bangladesh ; Pakistan | links
+visuals: cmap:Karachi ; Lahore ; Islamabad ; Dhaka | map:Bangladesh | links
 builds_on: south-asia-4
 photo_from: international-cities/south-asia-5
 ---

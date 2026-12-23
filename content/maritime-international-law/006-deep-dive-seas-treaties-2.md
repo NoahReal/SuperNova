@@ -2,7 +2,7 @@
 id: deep-dive-seas-treaties-2
 title: Port state control, Refugees at sea and Fisheries management
 unit: deep-dive-seas-treaties
-visuals: photo:Port state control | map:Denmark ; Taiwan ; Russia ; Canada ; Japan ; China | links
+visuals: photo:Port state control | map:Denmark ; Taiwan ; Russia ; Canada ; Japan | links
 builds_on: deep-dive-seas-treaties-1
 ---
 

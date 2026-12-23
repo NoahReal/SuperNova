@@ -2,7 +2,7 @@
 id: countries-regions-6
 title: Eastern Europe and the edge with Asia
 unit: countries-regions
-visuals: cmap:Bulgaria ; Romania ; Moldova ; Ukraine ; Belarus ; Russia ; Turkey ; Georgia | map:Bulgaria ; Ukraine ; Romania ; Moldova ; Georgia ; Belarus ; Russia | links
+visuals: cmap:Bulgaria ; Romania ; Moldova ; Ukraine ; Belarus ; Russia ; Turkey ; Georgia | map:Bulgaria ; Ukraine | links
 builds_on: countries-regions-5
 ---
 

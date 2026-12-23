@@ -2,7 +2,7 @@
 id: business-leaders-5
 title: Galen Weston, Frank Stronach and Jim Pattison
 unit: business-leaders
-visuals: cmap:Galen Weston ; Frank Stronach ; Jim Pattison ; Joseph-Armand Bombardier ; Ron Joyce and Tim Horton ; John Bragg ; Tobias Lütke ; Sobey family | map:Canada | links
+visuals: cmap:Galen Weston ; Frank Stronach ; Jim Pattison ; Joseph-Armand Bombardier ; Ron Joyce and Tim Horton ; John Bragg ; Tobias Lütke ; Sobey family | links
 builds_on: business-leaders-4
 ---
 

@@ -2,7 +2,7 @@
 id: politics-economies-lands-2
 title: How geography shaped Europe's countries
 unit: politics-economies-lands
-visuals: photo:Baltic states | map:Switzerland ; Netherlands ; Portugal ; Ireland ; Poland ; France ; Spain | links
+visuals: photo:Baltic states | map:Switzerland ; Netherlands ; Portugal ; Poland ; France ; Spain | links
 builds_on: politics-economies-lands-1
 ---
 

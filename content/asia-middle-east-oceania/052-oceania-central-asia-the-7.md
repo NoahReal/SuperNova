@@ -2,7 +2,7 @@
 id: oceania-central-asia-the-7
 title: New capitals and old: Astana, Bishkek, Ashgabat and Tbilisi
 unit: oceania-central-asia-the
-visuals: cmap:Astana ; Bishkek ; Ashgabat ; Tbilisi | map:Turkmenistan ; Kyrgyzstan ; Kazakhstan ; Georgia | links
+visuals: cmap:Astana ; Bishkek ; Ashgabat ; Tbilisi | map:Turkmenistan ; Kyrgyzstan ; Kazakhstan | links
 builds_on: oceania-central-asia-the-6
 photo_from: international-cities/oceania-central-asia-the-7
 ---

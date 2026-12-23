@@ -2,7 +2,7 @@
 id: latin-america-history-5
 title: Nicaraguan Revolution and…, Salvadoran Civil War and Falklands War
 unit: latin-america-history
-visuals: photo:Nicaraguan Revolution | map:Venezuela ; Argentina ; Colombia ; Mexico | links
+visuals: photo:Nicaraguan Revolution | map:Venezuela ; Argentina ; Mexico | links
 builds_on: latin-america-history-4
 ---
 

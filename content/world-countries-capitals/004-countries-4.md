@@ -2,7 +2,7 @@
 id: countries-4
 title: Czechia, Côte d'Ivoire (Ivory Coast) and Democratic Republic of the Congo
 unit: countries
-visuals: cmap:Czechia ; Côte d'Ivoire (Ivory Coast) ; Democratic Republic of the Congo ; Denmark ; Djibouti ; Dominica ; Dominican Republic ; Ecuador | map:Democratic Republic of the Congo ; Côte d'Ivoire (Ivory Coast) ; Dominican Republic ; Equatorial Guinea ; El Salvador ; Eswatini ; Djibouti ; Estonia ; Eritrea ; Ecuador ; Denmark ; Czechia | links
+visuals: cmap:Czechia ; Côte d'Ivoire (Ivory Coast) ; Democratic Republic of the Congo ; Denmark ; Djibouti ; Dominica ; Dominican Republic ; Ecuador | map:Democratic Republic of the Congo ; Côte d'Ivoire (Ivory Coast) ; Dominican Republic ; Equatorial Guinea ; Djibouti ; Estonia ; Ecuador ; Denmark ; Czechia | links
 builds_on: countries-3
 ---
 

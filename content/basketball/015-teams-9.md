@@ -2,7 +2,7 @@
 id: teams-9
 title: ASVEL, Jugoplastika Split (KK Split) and Duke Blue Devils
 unit: teams
-visuals: cmap:ASVEL ; Jugoplastika Split (KK Split) ; Duke Blue Devils ; North Carolina Tar Heels ; Kentucky Wildcats ; UCLA Bruins ; Kansas Jayhawks ; UConn Huskies (men) | map:Jordan | links
+visuals: cmap:ASVEL ; Jugoplastika Split (KK Split) ; Duke Blue Devils ; North Carolina Tar Heels ; Kentucky Wildcats ; UCLA Bruins ; Kansas Jayhawks ; UConn Huskies (men) | links
 builds_on: teams-8
 ---
 

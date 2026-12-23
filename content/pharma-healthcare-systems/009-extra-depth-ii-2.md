@@ -2,7 +2,7 @@
 id: extra-depth-ii-2
 title: Orphan drug, R and D cost and Pharmacare
 unit: extra-depth-ii
-visuals: cmap:Orphan drug ; R and D cost ; Pharmacare ; Canada Health Act ; Medicare ; Single payer ; Beveridge ; Bismarck | map:Canada | links
+visuals: cmap:Orphan drug ; R and D cost ; Pharmacare ; Canada Health Act ; Medicare ; Single payer ; Beveridge ; Bismarck | links
 builds_on: extra-depth-ii-1
 ---
 

@@ -2,7 +2,7 @@
 id: canada-history-3
 title: Quebec Act, American invasion of Quebec and Loyalist migration
 unit: canada-history
-visuals: photo:Invasion of Quebec (1775) | map:Mexico ; Canada | links
+visuals: photo:Invasion of Quebec (1775) | map:Mexico | links
 builds_on: canada-history-2
 ---
 

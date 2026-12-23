@@ -3,11 +3,18 @@ id: western-europe-1
 title: Western Europe 1: France, Germany, Netherlands, Switzerland and Belgium
 unit: europe
 visuals: flags:fr=France;de=Germany;nl=Netherlands;ch=Switzerland;be=Belgium | map:France ; Germany ; Netherlands ; Switzerland ; Belgium | links
+sources: European Union, Wikipedia => https://en.wikipedia.org/wiki/European_Union ;; Treaty of Rome, Wikipedia => https://en.wikipedia.org/wiki/Treaty_of_Rome ;; Switzerland–European Union relations, Wikipedia => https://en.wikipedia.org/wiki/Switzerland%E2%80%93European_Union_relations
 ---
 
 ## Why it matters
 
-Western Europe: 8 countries, the largest 5 here. The heart of the European Union, with several of its founding members and largest economies.
+France and Germany fought three wars in 70 years, from 1870 to 1945. The European Union grew from the idea that tying their economies together would make another war impossible, and four of the five countries here signed the 1957 Treaty of Rome that started it.
+
+## The basic idea
+
+France and Germany are the EU's two largest economies and have long driven its decisions. The Netherlands and Belgium, the Low Countries, are small but crowded and rich in trade: Rotterdam is Europe's biggest port, and Brussels hosts the main EU institutions and NATO's headquarters.
+
+Switzerland is the exception. It stays outside the EU and NATO, keeps its own franc, and has four national languages: German, French, Italian and Romansh. Its neutrality dates back to 1815.
 
 ## The countries
 
@@ -20,6 +27,14 @@ Netherlands: Capital Amsterdam · 131st largest country · Dutch · Euro · bord
 Switzerland: Capital Bern · 132nd largest country · French and Swiss German · Swiss franc · landlocked. Neutral, with four national languages; one of only two square national flags.
 
 Belgium: Capital Brussels · 137th largest country · German and French · Euro · borders France, Germany, Luxembourg and the Netherlands. Home of the EU and NATO headquarters; famous for chocolate, waffles and fries.
+
+## How to remember it
+
+Biggest to smallest: France, Germany, the Netherlands, Switzerland, Belgium. Belgium itself is split by language: Dutch in the north, French in the south, and a small German-speaking area in the east.
+
+## Watch out for
+
+"Holland" is only part of the Netherlands, two of its twelve provinces, though it's often used for the whole country. And Switzerland, although it's not in the EU, is in the Schengen area, so there are usually no passport checks at its borders.
 
 ## In context
 
@@ -121,3 +136,22 @@ Why: France: 551,695 km². Germany: 357,114 km². Netherlands: 41,850 km². Swit
 Type: explain
 Q: Describe where France is and one thing that makes it distinctive.
 Model: France borders Andorra, Belgium, Germany, Italy, Luxembourg, Monaco, Spain and Switzerland. Its capital is Paris. Most visited country in the world; its overseas territories make it span 12 time zones.
+
+Type: short
+Q: Which Western European country is NOT in the European Union?
+A: Switzerland
+Choices: Belgium ; Netherlands ; France
+Why: Switzerland stays outside the EU and NATO and keeps the Swiss franc.
+
+Type: short
+Q: Which city hosts the main EU institutions and NATO's headquarters?
+A: Brussels
+Choices: Paris ; Strasbourg ; The Hague
+Why: Brussels, in Belgium, is often called the capital of Europe.
+
+Type: short
+Q: How many national languages does Switzerland have?
+A: Four
+Also: 4
+Choices: Two ; Three ; Six
+Why: German, French, Italian and Romansh.

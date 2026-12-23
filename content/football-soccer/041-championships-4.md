@@ -2,7 +2,7 @@
 id: championships-4
 title: CONCACAF Gold Cup 2023, CONCACAF Gold Cup 2025 and UEFA Nations League 2019
 unit: championships
-visuals: cmap:CONCACAF Gold Cup 2023 ; CONCACAF Gold Cup 2025 ; UEFA Nations League 2019 ; UEFA Nations League 2021 ; UEFA Nations League 2023 ; UEFA Nations League 2025 ; Olympic football (men) 2016 ; Olympic football (men) 2020 | map:Portugal ; Germany ; Sweden ; Mexico ; France ; Spain | links
+visuals: cmap:CONCACAF Gold Cup 2023 ; CONCACAF Gold Cup 2025 ; UEFA Nations League 2019 ; UEFA Nations League 2021 ; UEFA Nations League 2023 ; UEFA Nations League 2025 ; Olympic football (men) 2016 ; Olympic football (men) 2020 | map:Portugal ; Germany ; Mexico ; France ; Spain | links
 builds_on: championships-3
 ---
 

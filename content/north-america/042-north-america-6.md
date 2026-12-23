@@ -2,7 +2,7 @@
 id: north-america-6
 title: Canada's urban system: three metros and the rest
 unit: north-america
-visuals: cmap:Toronto ; Montreal ; Vancouver ; Ottawa ; Calgary ; Edmonton ; Winnipeg | map:Canada | links
+visuals: cmap:Toronto ; Montreal ; Vancouver ; Ottawa ; Calgary ; Edmonton ; Winnipeg | links
 builds_on: north-america-5
 photo_from: international-cities/north-america-6
 ---

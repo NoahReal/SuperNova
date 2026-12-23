@@ -2,7 +2,7 @@
 id: sub-saharan-africa-2
 title: Cocoa, the Niger and a city of learning
 unit: sub-saharan-africa
-visuals: cmap:Abidjan ; Bamako ; Timbuktu ; Freetown | map:Sierra Leone ; Niger ; Mali | links
+visuals: cmap:Abidjan ; Bamako ; Timbuktu ; Freetown | map:Sierra Leone ; Mali | links
 builds_on: sub-saharan-africa-1
 photo_from: international-cities/sub-saharan-africa-2
 ---

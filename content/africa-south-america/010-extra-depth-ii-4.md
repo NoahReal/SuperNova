@@ -2,7 +2,7 @@
 id: extra-depth-ii-4
 title: Africa's great kingdoms and South America's extremes
 unit: extra-depth-ii
-visuals: photo:Timbuktu | map:Argentina ; Zimbabwe ; Chile ; Mali | links
+visuals: photo:Timbuktu | map:Argentina ; Chile ; Mali | links
 builds_on: extra-depth-ii-3
 ---
 

@@ -2,7 +2,7 @@
 id: countries-regions-4
 title: Central Europe and the Baltic: the countries that came back
 unit: countries-regions
-visuals: cmap:Iceland ; Estonia ; Latvia ; Lithuania ; Poland ; Czechia ; Slovakia ; Hungary | map:Lithuania ; Slovakia ; Iceland ; Hungary ; Estonia ; Czechia ; Poland ; Latvia | links
+visuals: cmap:Iceland ; Estonia ; Latvia ; Lithuania ; Poland ; Czechia ; Slovakia ; Hungary | map:Iceland ; Estonia | links
 builds_on: countries-regions-3
 ---
 

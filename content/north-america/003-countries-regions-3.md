@@ -2,7 +2,7 @@
 id: countries-regions-3
 title: Territories, and Canada's four biggest provinces
 unit: countries-regions
-visuals: cmap:Barbados ; Puerto Rico ; Greenland ; Saint Pierre and Miquelon ; Ontario ; Quebec ; British Columbia ; Alberta | map:Barbados ; Denmark ; France ; Canada | links
+visuals: cmap:Barbados ; Puerto Rico ; Greenland ; Saint Pierre and Miquelon ; Ontario ; Quebec ; British Columbia ; Alberta | map:Barbados ; Denmark | links
 builds_on: countries-regions-2
 ---
 

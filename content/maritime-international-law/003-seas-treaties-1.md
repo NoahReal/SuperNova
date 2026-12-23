@@ -2,7 +2,7 @@
 id: seas-treaties-1
 title: UNCLOS, Exclusive economic zone and South China Sea ruling
 unit: seas-treaties
-visuals: photo:Exclusive economic zone | map:China | links
+visuals: photo:Exclusive economic zone | links
 ---
 
 ## Why it matters

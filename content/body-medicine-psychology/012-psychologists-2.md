@@ -2,7 +2,7 @@
 id: psychologists-2
 title: Carl Rogers, Albert Bandura and Stanley Milgram
 unit: psychologists
-visuals: cmap:Carl Rogers ; Albert Bandura ; Stanley Milgram ; Daniel Kahneman ; Elizabeth Loftus ; Steven Pinker ; Jordan Peterson | map:Jordan | links
+visuals: cmap:Carl Rogers ; Albert Bandura ; Stanley Milgram ; Daniel Kahneman ; Elizabeth Loftus ; Steven Pinker ; Jordan Peterson | links
 builds_on: psychologists-1
 ---
 

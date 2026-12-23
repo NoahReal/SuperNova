@@ -2,7 +2,7 @@
 id: civilizations-6
 title: Mughal Empire, Ming and Qing China and Spanish Empire
 unit: civilizations
-visuals: photo:Ming dynasty | map:China | links
+visuals: photo:Ming dynasty | links
 builds_on: civilizations-5
 ---
 

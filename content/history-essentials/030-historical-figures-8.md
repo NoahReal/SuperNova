@@ -2,7 +2,7 @@
 id: historical-figures-8
 title: Wilfrid Laurier, Emmeline Pankhurst and Mahatma Gandhi
 unit: historical-figures
-visuals: photo:Vladimir Lenin | map:Germany | links
+visuals: photo:Vladimir Lenin | links
 builds_on: historical-figures-7
 ---
 

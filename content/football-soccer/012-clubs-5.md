@@ -2,7 +2,7 @@
 id: clubs-5
 title: Palermo, Lecce and Bayern Munich
 unit: clubs
-visuals: cmap:Palermo ; Lecce ; Bayern Munich ; Borussia Dortmund ; Bayer Leverkusen ; RB Leipzig ; Borussia Mönchengladbach ; Schalke 04 | map:Germany | links
+visuals: cmap:Palermo ; Lecce ; Bayern Munich ; Borussia Dortmund ; Bayer Leverkusen ; RB Leipzig ; Borussia Mönchengladbach ; Schalke 04 | links
 builds_on: clubs-4
 ---
 

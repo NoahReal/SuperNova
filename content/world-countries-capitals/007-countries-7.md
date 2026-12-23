@@ -2,7 +2,7 @@
 id: countries-7
 title: Kazakhstan, Kenya and Kiribati
 unit: countries
-visuals: cmap:Kazakhstan ; Kenya ; Kiribati ; Kosovo ; Kuwait ; Kyrgyzstan ; Laos ; Latvia | map:Liechtenstein ; South Africa ; Kyrgyzstan ; Kazakhstan ; Lithuania ; Kiribati ; Liberia ; Lesotho ; Lebanon ; Serbia ; Latvia ; Kuwait | links
+visuals: cmap:Kazakhstan ; Kenya ; Kiribati ; Kosovo ; Kuwait ; Kyrgyzstan ; Laos ; Latvia | map:Liechtenstein ; South Africa ; Kazakhstan ; Lithuania ; Kiribati ; Liberia ; Lesotho ; Lebanon ; Serbia ; Kuwait ; Kosovo ; Libya | links
 builds_on: countries-6
 ---
 
