@@ -51,9 +51,20 @@ const naturalId = () => (String(S.settings.voice || '').startsWith('n:') ? S.set
 let TTS = null, ttsLoading = null;
 function loadTTS() {
   if (TTS) return Promise.resolve(TTS);
-  if (!ttsLoading) ttsLoading = loadVoice(p => note(`Loading the natural voice: ${Math.round(p * 100)}% (about 110 MB, first time only, then saved)`))
-    .then(() => { TTS = true; note(''); return TTS; }).catch(e => { ttsLoading = null; throw e; });
+  if (!ttsLoading) ttsLoading = loadVoice(p => { if (waiting) note(p < 1 ? `Loading the natural voice: ${Math.round(p * 100)}% (about 110 MB, first time only, then saved)` : 'Starting the natural voice'); })
+    .then(() => { TTS = true; if (waiting) note(''); return TTS; }).catch(e => { ttsLoading = null; throw e; });
   return ttsLoading;
+}
+// for the first seconds only, while the natural voice loads: the device's best English voice, even a plain one (never the novelty voices)
+const bridge = () => pickVoice() || voices().filter(v => score(v) > -50).sort((a, b) => score(b) - score(a))[0] || null;
+let waiting = false, handing = false;   // waiting: the learner tapped Listen and the natural voice isn't ready; handing: a device voice reads until it is
+// Load the natural voice in the background as soon as a lesson opens, so Listen starts at once. Already saved on this device: always.
+// Not yet downloaded (about 110 MB): only on a computer, not on a phone or a metered connection; phones download it on the first Listen.
+async function warm() {
+  if (!canNatural || TTS || ttsLoading || !String(S.settings.voice || 'n:af_heart').startsWith('n:') || REC[lessonKey()]) return;
+  let saved = false; try { const c = await caches.open('supernova-voice-1'), ks = await c.keys(); saved = ks.some(r => /\.model$/.test(r.url)); } catch (e) {}
+  const phone = matchMedia('(pointer: coarse)').matches || (navigator.connection && (navigator.connection.saveData || /2g|3g/.test(navigator.connection.effectiveType || '')));
+  if (saved || !phone) setTimeout(() => loadTTS().catch(() => {}), saved ? 300 : 2500);
 }
 const note = t => { const n = document.getElementById('au-note'); if (n) n.textContent = t; };
 // Long paragraphs are read sentence group by sentence group, so the voice can start quickly and never cuts off.
@@ -126,10 +137,10 @@ function setState(st, show = true) {
   const label = { idle: 'Listen', playing: 'Pause', paused: 'Resume', loading: 'Loading' }[st];
   p.querySelector('b').textContent = label;
   p.querySelector('.au-ic').className = 'au-ic ' + (st === 'playing' ? 'pause' : st === 'loading' ? 'wait' : 'play');
-  if (st !== 'idle') p.querySelector('.au-min').textContent = st === 'loading' ? 'Preparing the voice' : natural() ? 'Natural voice' : 'Reading aloud';
+  if (st !== 'idle') p.querySelector('.au-min').textContent = st === 'loading' ? 'Preparing the voice' : natural() && !handing ? 'Natural voice' : 'Reading aloud';
 }
 if (synth) synth.onvoiceschanged = fillVoices;
-new MutationObserver(() => { const el = document.getElementById('au-voice'); if (el && !el.dataset.filled) { el.dataset.filled = '1'; fillVoices(); } }).observe(document.body, { childList: true, subtree: true });
+new MutationObserver(() => { const el = document.getElementById('au-voice'); if (el && !el.dataset.filled) { el.dataset.filled = '1'; fillVoices(); warm(); } }).observe(document.body, { childList: true, subtree: true });
 
 // photo credits and the guided visual's own caption are never read out
 function blocks() { return [...document.querySelectorAll('.lesson > h1, .lesson .lsec h2, .lesson .lsec > p, .lesson .lsec .tchips, .lesson .lsec .fact, .lesson figure figcaption')]
@@ -203,15 +214,19 @@ async function pump(g) {
 async function speakNext() {
   if (!playing || pos >= queue.length) { stop(); return; }
   const it = queue[pos], g = gen; mark(it);
-  if (natural()) { pump(g); return; }
-  const u = new SpeechSynthesisUtterance(it.text), v = pickVoice(); if (!v) { stop(); return; }
+  if (natural() && !handing) { pump(g); return; }
+  const u = new SpeechSynthesisUtterance(it.text), v = handing ? bridge() : pickVoice(); if (!v) { stop(); return; }
   u.voice = v; u.lang = v.lang; u.rate = 0.95 * Number(S.settings.rate || 1); u.pitch = 1;
-  u.onend = () => { if (g !== gen) return; pos++; setTimeout(() => { if (g === gen) speakNext(); }, pauseAfter(it)); };
+  u.onend = () => { if (g !== gen) return; pos++;
+    if (handing && TTS) {   // the natural voice is ready: it carries on from the next paragraph
+      handing = false; waiting = false; note(''); const el = queue[pos] && queue[pos].el, q = build(true), i = el ? q.findIndex(x => x.el === el) : -1;
+      if (i < 0) { stop(); return; } queue = q; pos = i; speakNext(); return; }
+    setTimeout(() => { if (g === gen) speakNext(); }, pauseAfter(it)); };
   u.onerror = () => { if (g !== gen) return; pos++; speakNext(); };
   current = u; if (synth.paused) synth.resume(); synth.speak(u);
 }
 function stop() {
-  playing = false; paused = false; gen++; if (synth) synth.cancel(); if (audio) { audio.pause(); audio = null; }
+  handing = false; waiting = false; playing = false; paused = false; gen++; if (synth) synth.cancel(); if (audio) { audio.pause(); audio = null; }
   srcs.forEach(x => { try { x.stop(); } catch (e) {} }); srcs = []; timeline = []; clearInterval(ticker); if (ctx && ctx.state === 'suspended') ctx.resume().catch(() => {});
   made.clear();
   queue = []; pos = 0; mark(null); document.querySelectorAll('[data-seen]').forEach(e => delete e.dataset.seen);
@@ -219,12 +234,17 @@ function stop() {
 }
 const SN = window.SN = window.SN || {};
 SN.listen = async () => {
-  if (playing && !paused) { paused = true; if (audio) audio.pause(); else if (natural() && ctx) ctx.suspend(); else synth.pause(); setState('paused'); return; }
-  if (playing && paused) { paused = false; if (audio) audio.play(); else if (natural() && ctx) ctx.resume(); else synth.resume(); setState('playing'); return; }
+  if (playing && !paused) { paused = true; if (audio) audio.pause(); else if (natural() && !handing && ctx) ctx.suspend(); else synth.pause(); setState('paused'); return; }
+  if (playing && paused) { paused = false; if (audio) audio.play(); else if (natural() && !handing && ctx) ctx.resume(); else synth.resume(); setState('playing'); return; }
   const rec = !FALLBACK_REC && recorded(); if (rec) { if (synth) synth.cancel(); playRecorded(rec); return; }
   if (natural()) unlock();   // inside the tap, before any waiting
+  if (natural() && !TTS && synth && bridge()) {   // no waiting: a human-sounding device voice starts now, the natural voice takes over when ready
+    waiting = true; handing = true; loadTTS().catch(() => { FALLBACK = true; handing = false; });   // it failed: the device voice simply reads on
+    if (synth) synth.cancel(); queue = build(false); pos = 0; playing = true; paused = false; gen++; setState('playing');
+    note('Your device\'s voice is starting; the natural voice takes over in a moment.'); speakNext(); return;
+  }
   if (natural()) {
-    setState('loading');
+    waiting = true; setState('loading');
     try { await loadTTS(); }
     catch (e) {                                                       // natural voice unavailable here: use the best device voice
       if (pickVoice()) { FALLBACK = true; note('The natural voice could not load just now, so a device voice is reading. It will try again next time.'); fillVoices(); }

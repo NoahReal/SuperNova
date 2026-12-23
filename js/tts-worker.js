@@ -20,10 +20,19 @@ async function load(id) {
     phon = (await import(BASE + 'phonemizer.js')).phonemize;
     vocab = await (await fetch(BASE + 'vocab.json')).json();
     const M = await (await fetch(BASE + 'model.json')).json(), TOTAL = M.total, PARTS = Array.from({ length: M.parts }, (_, i) => `${M.name}-${i}.txt`);
-    const bytes = new Uint8Array(TOTAL); let got = 0;
-    for (const p of PARTS) {   // the model comes in parts; report progress as they arrive
-      const r = await cached(BASE + p); if (!r.ok) throw new Error('model part ' + p + ': ' + r.status);
-      const part = unb64(await r.text()); bytes.set(part, got); got += part.length; postMessage({ id, progress: got / TOTAL });
+    // after the first download the model is kept decoded, as one file, so later visits read it in one step instead of decoding 110 MB of text
+    const BIN = BASE + M.name + '.model', box = await caches.open('supernova-voice-1').catch(() => null);
+    let bytes = null, got = 0;
+    const hit = box && await box.match(BIN).catch(() => null);
+    if (hit) { try { bytes = new Uint8Array(await hit.arrayBuffer()); got = bytes.length; if (got !== TOTAL) bytes = null; } catch (e) { bytes = null; } }
+    if (bytes) postMessage({ id, progress: 1 });
+    else {
+      bytes = new Uint8Array(TOTAL); got = 0;
+      for (const p of PARTS) {   // the model comes in parts; report progress as they arrive
+        const r = await cached(BASE + p); if (!r.ok) throw new Error('model part ' + p + ': ' + r.status);
+        const part = unb64(await r.text()); bytes.set(part, got); got += part.length; postMessage({ id, progress: got / TOTAL });
+      }
+      if (box && got === TOTAL) { try { await box.put(BIN, new Response(bytes.slice(0, got), { headers: { 'Content-Type': 'application/octet-stream' } })); for (const p of PARTS) await box.delete(BASE + p); } catch (e) {} }
     }
     session = await ort.InferenceSession.create(bytes.subarray(0, got), { executionProviders: ['wasm'], graphOptimizationLevel: 'all' });
   })().catch(e => { loading = null; throw e; });
