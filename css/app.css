@@ -986,3 +986,31 @@ header nav a{font-size:15px;margin-left:22px}
 @media(max-width:600px){.ccovers{grid-template-columns:repeat(2,1fr);gap:12px}.ccover b{font-size:16px}.ccover small{display:none}.ccover>span{left:12px;right:12px;bottom:12px}}
 .progress b{font-family:var(--display)!important;font-weight:700;letter-spacing:-.02em}
 .macts{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}.macts .linkbtn{margin:0}
+/* lessons as cards: one card on screen, a bar to move on; the quiz and the rest come after the last card */
+.cardmode [data-step]{display:none}
+.cardmode [data-step].cur{display:block;animation:cardin .28s ease-out}
+.cardmode figure[data-step].cur{display:block}
+@media(prefers-reduced-motion:reduce){.cardmode [data-step].cur{animation:none}}
+@keyframes cardin{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+.cardmode #check,.cardmode>aside,.cardmode .practice,.cardmode .srcs,.cardmode .more,.cardmode .people,.cardmode .linksbox{display:none!important}
+.cardmode .lsec.cur{background:var(--card);border-radius:20px;box-shadow:var(--lift);padding:6px 26px 10px;margin:18px 0}
+.cardmode .lsec.cur .secbar{opacity:.75}
+.cardmode .recap.cur{background:var(--card);border-radius:20px;box-shadow:var(--lift);padding:18px 26px;margin:18px 0}
+.cardmode{padding-bottom:110px}
+.lcrumb .cbswitch{margin:0 0 0 auto;font-size:14px;padding:0}
+.cardbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;gap:14px;padding:12px max(16px,calc(50% - 360px)) calc(12px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.cbback{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--soft);color:var(--ink);display:grid;place-items:center;cursor:pointer}.cbback svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.cbback:disabled{opacity:.35;cursor:default}
+.cbmeter{flex:1;height:8px;border-radius:999px;background:var(--soft);overflow:hidden}.cbmeter i{display:block;height:100%;background:var(--accent);border-radius:inherit;transition:width .3s}
+.cbcount{font-size:14px;color:var(--mute);min-width:52px;text-align:right}
+.cbnext{margin:0;min-width:150px}.cbnext:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+body.incards .tabbar{display:none}
+/* the question between cards */
+.lcq{background:var(--card);border-radius:20px;box-shadow:var(--lift);padding:22px 26px;margin:18px 0}
+.lcqlab{font-size:14px;font-weight:650;color:var(--accent);margin:0 0 6px}.lcqq{font:650 21px/1.3 var(--display);letter-spacing:-.01em;margin:0 0 14px}
+.lcqopt{display:block;width:100%;text-align:left;min-height:52px;margin:9px 0;padding:12px 16px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:500 16.5px var(--sans);cursor:pointer;transition:border-color .15s}
+.lcqopt:hover:not(:disabled){border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.lcqopt.right{border-color:var(--good);background:color-mix(in srgb,var(--good) 10%,var(--card))}.lcqopt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 9%,var(--card))}
+.lcqopt:disabled{cursor:default}
+.lcqwhy{margin:12px 0 0;font-size:16px}
+@media(max-width:600px){.cardmode .lsec.cur,.lcq,.cardmode .recap.cur{padding-left:18px;padding-right:18px;border-radius:16px}.cbnext{min-width:120px}}
+.cardmode [data-cmhide]{display:none!important}

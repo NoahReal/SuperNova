@@ -28,6 +28,11 @@ async def main():
         b = await p.chromium.launch()
         pg = await b.new_page(viewport={'width': 1280, 'height': 900})
         errs = []
+        async def through_cards():   # Hockey's lessons are cards: answer each card's question, then continue to the quiz
+            for _ in range(16):
+                if await pg.locator('.cardbar').count() == 0: return
+                if await pg.locator('.lcq.cur').count() and not await pg.locator('.lcq.cur[data-done]').count(): await pg.locator('.lcq.cur .lcqopt').first.click(); await pg.wait_for_timeout(150)
+                await pg.click('.cbnext'); await pg.wait_for_timeout(350)
         pg.on('pageerror', lambda e: errs.append(str(e)))
         pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' else None)
         base = f'http://127.0.0.1:{PORT}/'
@@ -68,7 +73,7 @@ async def main():
         course = json.loads(await pg.evaluate(f"fetch('data/{cid}.json').then(r=>r.text())"))
         L = next(l for l in course['lessons'] if l['id'] == lid)
         check(await pg.locator('.qfacts').count() == 1, 'the lesson quiz explains what it covers before you start')
-        await pg.click('text=Start the quiz'); await pg.wait_for_timeout(100)
+        await through_cards(); await pg.click('text=Start the quiz'); await pg.wait_for_timeout(100)
         if (L.get('level') or 'basic') == 'basic':
             check(await pg.locator('.qbox .opts .opt').count() >= 3 and await pg.locator('.qbox input, .qbox textarea').count() == 0, 'a Basic quiz is multiple choice, with no typing')
         byq = {q['q']: q for q in L['questions']}
@@ -243,11 +248,13 @@ async def main():
         await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=['world-geography'];localStorage.setItem('supernova-v2',JSON.stringify(s))")
         await pg.goto(base + '#/c/world-geography/north-america'); await pg.reload(); await pg.wait_for_timeout(600)
         check(await pg.locator('.flist img[data-flag]').count() == 3 and await pg.locator('.wmap, .gmap').count() == 1, 'geography lessons show real flags and a map')
-        await pg.click('text=Start the quiz'); await pg.wait_for_timeout(400); seen = 0
+        await through_cards(); await pg.click('text=Start the quiz'); await pg.wait_for_timeout(400); seen = 0
         for _ in range(6):
             seen += await pg.locator('.qflag, .wmap.quiz').count()
             if seen: break
-            await pg.click("text=I don't know"); await pg.wait_for_timeout(150); await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(250)
+            if await pg.locator("text=I don't know").count(): await pg.click("text=I don't know")
+            else: await pg.locator('.qbox .opts .opt').first.click()
+            await pg.wait_for_timeout(150); await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(250)
         check(seen > 0, 'flag and map questions show the flag or the highlighted map')
 
         # 6g. game layer: XP, quick wins, daily quiz, mistakes, achievements
@@ -328,7 +335,9 @@ async def main():
         check(r1 == 'ok' and r2 == 'ok', f'phone: course cards and "Browse all" can be tapped ({r1}, {r2})')
         await pg.click('.stcard:has-text("Hockey")'); await pg.wait_for_timeout(1500)
         check('#/c/hockey/' in pg.url, 'phone: tapping a course starts its first lesson')
-        await pg.click('text=Start the quiz'); await pg.wait_for_timeout(200)
+        await through_cards()
+        check(await pg.locator('.cardbar').count() == 0, 'phone: the last card leads to the quiz')
+        await through_cards(); await pg.click('text=Start the quiz'); await pg.wait_for_timeout(200)
         r3 = await tappable('.qbox .opts .opt')
         check(r3 == 'ok' and await pg.locator('.qbox input, .qbox textarea').count() == 0, f'phone: Basic quiz answers are big buttons, no typing ({r3})')
         # 7c. two failed tries: the learner may move on, and the misses come back in reviews
@@ -341,7 +350,7 @@ async def main():
                 if await pg.locator('.fb >> text=Did your answer').count(): await pg.click('.fb >> text=No')
                 await pg.click('.fb >> text=Next'); await pg.wait_for_timeout(60)
         await pg.click('text=Start over') if await pg.locator('text=Start over').count() else None
-        await pg.goto(pg.url); await pg.reload(); await pg.wait_for_timeout(800); await pg.click('text=Start the quiz'); await pg.wait_for_timeout(150)
+        await pg.goto(pg.url); await pg.reload(); await pg.wait_for_timeout(800); await through_cards(); await pg.click('text=Start the quiz'); await pg.wait_for_timeout(150)
         await fail_all(); first_try = await pg.locator('text=Move on to the next lesson').count()
         await pg.click('text=Start over'); await pg.wait_for_timeout(150); await fail_all()
         check(first_try == 0 and await pg.locator('text=Move on to the next lesson').count() == 1, 'after two failed tries the learner can move on (not after one)')
@@ -362,6 +371,11 @@ async def main():
         top = await pg.evaluate("Math.round(document.querySelector('.lsec p').getBoundingClientRect().top)")
         check(top < 700, f'phone: the lesson starts above the fold ({top}px)')
         check(await pg.locator('.srcs a').count() >= 2, 'rewritten lessons list the sources they were checked against')
+        # Hockey is the card trial: one card at a time, a question between cards; "Read as one page" switches back
+        cards = {k: await pg.locator(k).count() for k in ('.cardbar', '.lcq', '.lsec.cur')}
+        check(cards['.cardbar'] == 1 and cards['.lcq'] >= 1 and cards['.lsec.cur'] == 1, f'Hockey lessons show as cards with questions between them ({cards})')
+        await pg.click('text=Read as one page'); await pg.wait_for_timeout(900)
+        check(await pg.locator('.cardbar').count() == 0 and await pg.locator('.cardmode').count() == 0, 'Read as one page shows the whole lesson')
         parts = {k: await pg.locator(k).count() for k in ('.lsum', '.exbox', '.recap li', 'b.kt', '.midq')}
         check(parts['.lsum'] == 1 and parts['.exbox'] >= 1 and parts['.recap li'] >= 3 and parts['b.kt'] >= 2 and parts['.midq'] == 1, f'a rewritten lesson has its summary, example box, key terms, quick check and recap ({parts})')
         await pg.locator('.midq .opt[data-ok="1"]').click(); await pg.wait_for_timeout(100)

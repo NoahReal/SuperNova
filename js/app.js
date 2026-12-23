@@ -47,6 +47,7 @@ const SUBTABS = [['#/courses', 'My courses'], ['#/path', 'Path']];
 const subtabs = () => { const h = location.hash.replace(/\/$/, ''); return SUBTABS.some(([x]) => x === h) ? `<nav class="subtabs" aria-label="Learn">${SUBTABS.map(([x, l]) => `<a href="${x}"${x === h ? ' class="on" aria-current="page"' : ''}>${l}</a>`).join('')}</nav>` : ''; };
 function page(active, inner, cls = '') {
   document.body.classList.toggle('signpage', cls === 'signwrap');
+  if (typeof CS !== 'undefined') CS = null; document.body.classList.remove('incards'); document.querySelectorAll('.cardbar').forEach(e => e.remove());   // cards end with the page
   { const t = (inner.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1]; const plain = t ? t.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'").trim() : ''; document.title = plain && plain !== 'Supernova' ? `${plain} · Supernova` : 'Supernova'; }
   app.innerHTML = `<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>` + nav(active) + modeBar() + `<main id="main" tabindex="-1" class="wrap ${cls}">${subtabs()}${inner}</main><footer class="wrap foot"><a href="#/credits">Photo credits</a> · <a href="https://github.com/NoahReal/SuperNova">Source on GitHub</a></footer>`;
   window.scrollTo(0, 0);
@@ -653,7 +654,99 @@ async function lessonView(cid, lid) {
   ${l.questions.some(q => q.type === 'gen') ? `<section class="practice" id="practice"><h2>Practice</h2><p class="muted">Unlimited problems of this kind, each one new. Practice does not affect your reviews.</p><button class="btn ghost" onclick="SN.practice()">Give me a problem</button></section>` : ''}
   <section id="check" class="check"></section></article>`, 'narrow');
   renderCheck(); if (G) guideWatch();
+  if (cardsFor(cid) && !CARDS_OFF.has(cid + '/' + lid)) buildCards(l, cid, lid);
 }
+
+// ---------- lessons as short cards (tools/DESIGN.md): one idea at a time, a question between them ----------
+// Hockey is the trial; Settings can turn cards on for every course, or off. "Read as one page" switches back for this lesson.
+const cardsFor = cid => (S.settings.cards || 'trial') === 'all' || ((S.settings.cards || 'trial') === 'trial' && CARD_TRIAL.has(cid));
+const CARD_TRIAL = new Set(['hockey']), CARDS_OFF = new Set();
+let CS = null;
+// a question missed on a card goes to the review pile: it comes back soon after the lesson is passed
+function cardMisses(cid, lid) {
+  const m = S.cardMiss || {}; let n = 0;
+  Object.keys(m).filter(k => k.startsWith(cid + '/' + lid + '/')).forEach(k => { const st = S.q[k]; if (st) { S.q[k] = { ...st, due: Math.min(st.due, Date.now() + 864e5), failedLast: true }; n++; } delete m[k]; });
+  S.cardMiss = m; return n;
+}
+function buildCards(l, cid, lid) {
+  const art = document.querySelector('article.lesson'); if (!art) return;
+  const host = art.querySelector('.gwrap') || art, steps = []; let cur = null;
+  [...host.children].forEach(el => {
+    if (el.classList.contains('guide')) return;                                  // the guided picture stays beside every card
+    if (el.classList.contains('midq')) { el.remove(); return; }                  // the cards ask their own questions
+    if (el.classList.contains('lsec')) { cur = { els: [el] }; steps.push(cur); return; }
+    if (cur && el.id !== 'check' && !el.matches('aside, .recap, .practice')) cur.els.push(el);
+  });
+  if (steps.length < 2) return;
+  // one question after a card when the lesson has one about that card: multiple choice, short answer, never the same twice
+  const used = new Set(); let asked = 0;
+  const qs = l.questions.map((q, i) => ({ q, i })).filter(({ q }) => q.type === 'short' && (q.choices || []).length >= 2 && String(q.a).length <= 80);
+  const out = [];
+  steps.forEach((st, si) => {
+    out.push(st);
+    const h = l.sections[si] && l.sections[si].h; if (!h || asked >= 5) return;
+    const hit = qs.find(x => !used.has(x.i) && secOf(l, x.q) === h); if (!hit) return;
+    used.add(hit.i); asked++;
+    const key = `${cid}/${lid}/${hit.q.k != null ? hit.q.k : hit.i}`, opts = shuffle([hit.q.a, ...hit.q.choices.slice(0, 3)]);
+    const el = document.createElement('section'); el.className = 'lcq';
+    el.innerHTML = `<p class="lcqlab">Quick question</p><p class="lcqq">${esc(hit.q.q)}</p><div class="lcqopts">${opts.map(o => `<button class="lcqopt" data-ok="${o === hit.q.a ? 1 : 0}">${esc(o)}</button>`).join('')}</div><p class="lcqwhy" hidden></p>`;
+    el.querySelectorAll('.lcqopt').forEach(b => b.onclick = () => SN.cardAnswer(b, key, hit.q));
+    st.els[st.els.length - 1].after(el); out.push({ els: [el], q: hit.q });
+  });
+  const recap = art.querySelector('.recap'); if (recap) out.push({ els: [recap] });
+  out.forEach((st, k) => st.els.forEach(e => { e.dataset.step = k; }));
+  // everything else waits until the cards are done: it comes back with the quiz
+  let past = false; [...host.children].forEach(e => { if (e.dataset.step) { past = true; return; } if (past && !e.classList.contains('guide') && e.id !== 'check') e.dataset.cmhide = 1; });
+  if (host !== art) { let n = host.nextElementSibling; while (n) { if (!n.dataset.step && n.id !== 'check') n.dataset.cmhide = 1; n = n.nextElementSibling; } }
+  art.classList.add('cardmode');
+  const sw = document.createElement('button'); sw.className = 'linkbtn cbswitch'; sw.textContent = 'Read as one page'; sw.onclick = () => SN.cardsOff();
+  (art.querySelector('.lcrumb') || art.querySelector('h1')).appendChild(sw);
+  CS = { steps: out, i: 0, cid, lid }; showCard(0, false);
+}
+function showCard(i, scroll = true) {
+  if (!CS) return; CS.i = Math.max(0, Math.min(CS.steps.length - 1, i));
+  document.querySelectorAll('.cardmode [data-step]').forEach(e => e.classList.toggle('cur', Number(e.dataset.step) === CS.i));
+  const st = CS.steps[CS.i], n = CS.steps.length;
+  document.body.classList.add('incards');
+  let bar = document.querySelector('.cardbar');
+  if (!bar) { bar = document.createElement('div'); bar.className = 'cardbar'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Lesson cards');
+    bar.innerHTML = `<button class="cbback" aria-label="Previous card" onclick="SN.cardGo(-1)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="cbmeter" role="progressbar" aria-valuemin="1"><i></i></div><span class="cbcount"></span><button class="btn cbnext" onclick="SN.cardGo(1)">Continue</button>`;
+    const art = document.querySelector('article.lesson'); if (art) bar.style.setProperty('--accent', getComputedStyle(art).getPropertyValue('--accent'));
+    document.body.appendChild(bar); }
+  bar.querySelector('.cbmeter').setAttribute('aria-valuemax', n);
+  bar.querySelector('.cbmeter i').style.width = `${(CS.i + 1) / n * 100}%`; bar.querySelector('.cbmeter').setAttribute('aria-valuenow', CS.i + 1);
+  bar.querySelector('.cbcount').textContent = `${CS.i + 1} of ${n}`; bar.querySelector('.cbback').disabled = CS.i === 0;
+  const nx = bar.querySelector('.cbnext'), waiting = st.q && !st.done;
+  nx.textContent = CS.i === n - 1 ? 'Take the quiz' : 'Continue'; nx.disabled = !!waiting; nx.title = waiting ? 'Answer the question first' : '';
+  if (scroll) { const g = document.querySelector('.gwrap .guide'), pin = g && getComputedStyle(g).position === 'sticky' && innerWidth < 1100 ? g.offsetHeight : 0;
+    const top = st.els[0].getBoundingClientRect().top + scrollY - 76 - pin; scrollTo({ top: Math.max(0, CS.i === 0 ? 0 : top), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
+  document.dispatchEvent(new CustomEvent('sn:card', { detail: st.els[0] }));
+}
+SN.cardGo = d => {
+  if (!CS) return;
+  if (d > 0 && CS.i === CS.steps.length - 1) {   // last card: on to the quiz, with the whole lesson there to scroll back through
+    document.querySelector('article.lesson').classList.remove('cardmode'); document.body.classList.remove('incards'); document.querySelectorAll('.cardbar, .cbswitch').forEach(e => e.remove());
+    document.querySelectorAll('[data-cmhide]').forEach(e => delete e.dataset.cmhide);
+    CS = null; const ch = document.getElementById('check'); if (ch) ch.scrollIntoView({ behavior: 'smooth', block: 'start' }); return;
+  }
+  showCard(CS.i + d);
+};
+SN.cardAnswer = (b, key, q) => {
+  const box = b.closest('.lcq'); if (box.dataset.done) return; box.dataset.done = 1;
+  const ok = b.dataset.ok === '1';
+  box.querySelectorAll('.lcqopt').forEach(x => { x.disabled = true; if (x.dataset.ok === '1') x.classList.add('right'); });
+  if (!ok) { b.classList.add('wrong'); S.cardMiss = S.cardMiss || {}; S.cardMiss[key] = Date.now(); save(); }
+  const why = box.querySelector('.lcqwhy'); why.hidden = false;
+  why.innerHTML = `<b>${ok ? pickOne(['Right.', 'Yes.', 'Exactly.']) : 'Not quite.'}</b> ${esc(q.why || (ok ? '' : 'The answer is ' + q.a + '.'))}${ok ? '' : ' <span class="muted">It will come back in your reviews.</span>'}`;
+  if (CS) { CS.steps[CS.i].done = true; showCard(CS.i, false); }
+};
+const pickOne = a => a[Math.floor(Math.random() * a.length)];
+SN.cardsSet = v => { S.settings.cards = v; save(); toast(v === 'off' ? 'Lessons show as one page.' : v === 'all' ? 'Lessons show as cards in every course.' : 'Cards in Hockey, one page elsewhere.'); };
+setInterval(() => { if (CS && document.querySelector('article.lesson.cardmode') && !document.querySelector('.cardbar')) showCard(CS.i, false); }, 400);
+SN.cardsOff = () => { if (!CS) return; CARDS_OFF.add(CS.cid + '/' + CS.lid); lessonView(CS.cid, CS.lid); };
+addEventListener('keydown', e => { if (!CS || e.target.closest('input, textarea, select')) return; if (e.key === 'ArrowRight') { const b = document.querySelector('.cbnext'); if (b && !b.disabled) SN.cardGo(1); } if (e.key === 'ArrowLeft') SN.cardGo(-1); });
+// the narrator moves the cards along with it
+document.addEventListener('sn:reading', e => { if (!CS || !e.detail) return; const st = e.detail.closest('[data-step]'); if (st && Number(st.dataset.step) !== CS.i && !(CS.steps[CS.i].q && !CS.steps[CS.i].done)) showCard(Number(st.dataset.step)); });
 SN.reex = async (i, btn) => {
   const box = btn.nextElementSibling; box.textContent = 'Thinking…';
   try { const t = await reexplain(L.l, L.l.sections[i]); box.innerHTML = t ? `<p>${esc(t)}</p>` : `<p class="muted">Add an Anthropic API key in Settings to use the tutor (it works without one inside Claude).</p>`; } catch (e) { box.textContent = e.message; }
@@ -951,6 +1044,7 @@ function renderResult(el) {
       S.lessons[key] = { ...(S.lessons[key] || {}), passed: (S.lessons[key] || {}).passed || Date.now(), tries: ((S.lessons[key] || {}).tries || 0) + 1, best: Math.max(Math.round(pct * 100), (S.lessons[key] || {}).best || 0), mastered: (S.lessons[key] || {}).mastered || firstAll };
       // first-try results set the review schedule: confident mistakes come back soonest
       if (first) L.items.forEach((x, k) => { if (!x.extra) S.q[x.key] = schedule(null, L.first[k] === 1 ? (L.conf[k] === 'sure' ? 4 : 3) : L.first[k] > 0 ? 2 : 1); });
+      if (first) cardMisses(L.cid, L.lid);
       if (first) { logToday('lessons'); addXP(50, 'Lesson passed'); }
       if (firstAll) addXP(25, 'Mastered');
       const inSess = S.sess && S.sess.date === today() && S.sess.cid === L.cid; if (inSess && first) S.sess.newDone = true;
@@ -981,7 +1075,7 @@ SN.moveOn = () => {
   const key = lessonKey(L.cid, L.lid);
   S.lessons[key] = { ...(S.lessons[key] || {}), passed: Date.now(), movedOn: true, best: Math.max(Math.round(quizScore().pct * 100), (S.lessons[key] || {}).best || 0) };
   L.items.forEach((x, k) => { if (!x.extra) S.q[x.key] = schedule(null, (L.best[k] || 0) >= 1 ? 3 : 1); });
-  logToday('lessons'); save();
+  cardMisses(L.cid, L.lid); logToday('lessons'); save();
   const nx = courseStats(L.c).next; location.hash = nx ? `#/c/${L.cid}/${nx.id}` : `#/c/${L.cid}`;
 };
 SN.retry = () => { L.order = L.items.map((_, k) => k).filter(k => (L.best[k] || 0) < 1); if (!L.order.length) return; L.pos = 0; L.retry = true; L.failCounted = false; L.step = 'q'; L.cur = freshFor(L.items[L.order[0]].q, L.items[L.order[0]].lesson, L.c); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth' }); };
@@ -1209,6 +1303,8 @@ function settings() {
    <div class="actions"><button class="btn ghost" onclick="SN.export()">Download a backup</button><label class="btn ghost">Restore a backup<input type="file" accept=".json" hidden onchange="SN.import(this.files[0])"></label></div></section>
   ${syncSection()}
   <section class="set"><h2>Courses</h2><p><a href="#/courses">Choose your courses</a> (up to three).</p></section>
+  <section class="set"><h2>Lessons</h2><p class="muted">Cards show one idea at a time with a quick question between them. They're being tried in Hockey first.</p>
+    <select aria-label="How lessons are shown" onchange="SN.cardsSet(this.value)">${[['trial', 'Cards in Hockey, one page elsewhere'], ['all', 'Cards in every course'], ['off', 'One page everywhere']].map(([v, t]) => `<option value="${v}" ${(S.settings.cards || 'trial') === v ? 'selected' : ''}>${t}</option>`).join('')}</select></section>
   <section class="set"><h2>AI tutor</h2><p class="muted">The tutor grades your written answers and explains sections differently. Inside Claude it needs nothing. Anywhere else, paste an Anthropic API key: it stays in this browser and is sent only to Anthropic.</p>
    <input id="tk" type="password" placeholder="${S.settings.tutorKey ? 'Key saved. Paste a new one to replace it.' : 'sk-ant-…'}"><select id="tm" aria-label="Tutor model"><option value="claude-haiku-5-5">Fast (Haiku)</option><option value="claude-sonnet-5-5" ${S.settings.tutorModel === 'claude-sonnet-5-5' ? 'selected' : ''}>Thorough (Sonnet)</option></select>
    <div class="actions"><button class="btn" onclick="SN.saveKey()">Save</button>${S.settings.tutorKey ? '<button class="btn ghost" onclick="SN.forgetKey()">Remove key</button>' : ''}</div></section>
