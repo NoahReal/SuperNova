@@ -3016,12 +3016,13 @@
   "h": 640
  },
  "architecture-fashion-design/architecture-styles-2": {
-  "src": "img/architecture-fashion-design/architecture-styles-2.webp",
-  "alt": "Baroque",
-  "credit": "Peter Paul Rubens · Public domain",
-  "link": "https://commons.wikimedia.org/wiki/File:WLA_metmuseum_Venus_and_Adonis_by_Peter_Paul_Rubens.jpg",
-  "w": 330,
-  "h": 288
+  "src": "img/fix/arch-baroque.webp",
+  "alt": "Karlskirche, Vienna: Baroque dome and columns",
+  "credit": "C.Stadler/Bwag · CC BY-SA 4.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Wien_-_Karlskirche_(1).JPG",
+  "w": 500,
+  "h": 317,
+  "keep_alt": true
  },
  "architecture-fashion-design/architecture-styles-3": {
   "src": "img/architecture-fashion-design/architecture-styles-3.webp",
@@ -7346,12 +7347,13 @@
   "h": 640
  },
  "human-anatomy-physiology/body-systems-2": {
-  "src": "img/human-anatomy-physiology/body-systems-2.webp",
-  "alt": "Skin",
-  "credit": "Greg Willis from Denver, CO, usa · CC BY-SA 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Elephant_skin_%283689577529%29.jpg",
+  "src": "img/fix/anatomy-skin.webp",
+  "alt": "Layers of the skin",
+  "credit": "Madhero88 · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Skin_layers.png",
   "w": 500,
-  "h": 333
+  "h": 389,
+  "keep_alt": true
  },
  "human-anatomy-physiology/body-systems-3": {
   "src": "img/human-anatomy-physiology/body-systems-3.webp",
@@ -11210,12 +11212,13 @@
   "h": 455
  },
  "pre-course-physics/extended-core-3": {
-  "src": "img/pre-course-physics/extended-core-3.webp",
-  "alt": "Potential energy",
-  "credit": "Penny Mayes · CC BY-SA 2.0",
-  "link": "https://commons.wikimedia.org/wiki/File:Mediaeval_archery_reenactment.jpg",
-  "w": 480,
-  "h": 640
+  "src": "img/fix/physics-trebuchet.webp",
+  "alt": "A trebuchet: the raised counterweight stores potential energy",
+  "credit": "Quistnix · CC BY-SA 3.0",
+  "link": "https://commons.wikimedia.org/wiki/File:Trebuchet.jpg",
+  "w": 960,
+  "h": 720,
+  "keep_alt": true
  },
  "pre-course-physics/extended-core-4": {
   "src": "img/pre-course-physics/extended-core-4.webp",

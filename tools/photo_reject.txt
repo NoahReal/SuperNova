@@ -45,3 +45,14 @@ stratigraphy-paleontology-evolut/extra-depth-ii-1
 fighting-martial-arts/organizations-3
 non-western-history-power/rising-powers-today-2
 psychology/science-of-mind
+# eye-check 2026-12-23 (arts, design, literature, science, geography): wrong, filler, brand logos or an identifiable person
+architecture-fashion-design/fashion-1
+architecture-fashion-design/fashion-3
+architecture-fashion-design/fashion-4
+architecture-fashion-design/design-2
+film-tv-video-games/best-picture-winners-2
+biology/cell-theory
+chemistry-physics/circuits
+north-america/systems-regions-4
+asia-middle-east-oceania/asia-the-pacific-3
+africa-south-america/extra-depth-ii-3
