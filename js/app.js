@@ -88,7 +88,7 @@ async function route() {
   }
   if (p[0] === 'signin' || !mode().who) return signinView();                     // guest or admin, chosen once
   if (p[0] === 'admin') return isAdmin() ? adminView() : signinView();
-  if (!S.enrolled.length && !['welcome', 'settings', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes', 'weak', 'cards', 'cert', 'premium'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
+  if (!S.enrolled.length && !['welcome', 'settings', 'style', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes', 'weak', 'cards', 'cert', 'premium'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
   try {
     if (!p[0]) return todayView();
     if (p[0] === 'welcome') return welcome();
@@ -98,6 +98,7 @@ async function route() {
     if (p[0] === 'settings') return settings();
     if (p[0] === 'setup') return setupView();
     if (p[0] === 'credits') return creditsView();
+    if (p[0] === 'style') return styleView();
     if (p[0] === 'quick') return quickQuiz();
     if (p[0] === 'mistakes') return mistakesReview();
     if (p[0] === 'weak') return weakView();
@@ -1117,6 +1118,47 @@ function rvNext() { RV.i++; RV.cur = RV.i < RV.list.length ? freshFor(RV.list[RV
 
 // ---------- Settings ----------
 // Every photo and cover with its author, licence and source page on Wikimedia Commons.
+// The new look's parts, together on one page (tools/DESIGN.md): every redesigned screen is built from these
+function styleView() {
+  const STAR = '<svg class="ui-star lit" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z"/></svg>';
+  const DIM = STAR.replace(' lit', ''), ICK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>', IDOT = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/></svg>', IFLAG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4m0 0h11l-2 4 2 4H6"/></svg>';
+  const pick = ['hockey', 'history', 'world-geography', 'psychology'].map(course).filter(c => c && c.cover);
+  const sw = [['Night', '#0F1B2D', 'Today, the finish screen, the sky'], ['Paper', '#F6F7F9', 'Page background'], ['Ink', '#1A2230', 'Text'], ['Slate', '#5B6576', 'Secondary text'], ['Starlight', '#F4B740', 'Lit stars and the streak only'], ['Action', '#2450A6', 'Buttons outside a course']];
+  page('', `<div class="ui ui-sheet">
+  <p class="ui-meta">The new look, part by part</p><h1 class="ui-h1">Supernova style</h1>
+  <p class="ui-read" style="font-family:var(--ui-display);font-size:18px;color:var(--ui-slate)">Every redesigned screen is built only from what's on this page. Switch Settings to dark to see the dark version.</p>
+  <h2 class="ui-h2">Colour</h2><div class="ui-swatches">${sw.map(([n, h, u]) => `<div class="ui-swatch"><div style="background:${h}"></div><p><b>${n}</b> ${h}<br><span class="ui-meta">${u}</span></p></div>`).join('')}</div>
+  <h2 class="ui-h2">Today's start</h2>
+  <div class="ui-night"><div class="ui-sky"></div><p class="ui-meta">Wednesday · <span class="ui-streak"><svg viewBox="0 0 24 24"><path d="M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z"/></svg>12 days</span></p>
+    <h2 class="ui-h1" style="max-width:15em">Hockey: offside, and 6 reviews</h2><p class="ui-meta" style="margin:0 0 20px">About 10 minutes</p><a class="ui-btn big" href="#/style">Start</a></div>
+  <h2 class="ui-h2">Course covers</h2>
+  <div class="ui-covers">${pick.map(c => `<a class="ui-cover" href="#/style" style="--a:${esc(c.accent || '#F4B740')}"><img src="${esc(c.cover.src)}" alt="" loading="lazy"><i></i><span><b>${esc(c.title)}</b><small>${c.lessons.length} lessons</small></span></a>`).join('')}</div>
+  <h2 class="ui-h2">Buttons, chips, inputs</h2>
+  <div class="ui-row"><a class="ui-btn" href="#/style">Continue</a><a class="ui-btn quiet" href="#/style">Review mistakes</a><a class="ui-btn plain" href="#/style">Read as one page</a><a class="ui-btn" style="--a:#2f6f4f" href="#/style">In a course's colour</a></div>
+  <div class="ui-row" style="margin-top:16px"><button class="ui-chip on">All</button><button class="ui-chip">Sports</button><button class="ui-chip">History</button><button class="ui-chip">Science</button></div>
+  <div style="max-width:420px;margin-top:16px"><input class="ui-input" placeholder="Search: Rome, hockey, inflation" aria-label="Search example"></div>
+  <div class="ui-two" style="margin-top:8px">
+   <div><h2 class="ui-h2">The path</h2><ol class="ui-path" style="--a:#2f6f4f">
+    <li class="done"><span class="ui-stop">${ICK}</span><div><b>The aim, the clock and the rink</b><div class="ui-meta">Done</div></div></li>
+    <li class="next"><span class="ui-stop">${IDOT}</span><div><b>Icing, faceoffs and penalties</b><div class="ui-meta">Next · 6 cards</div></div></li>
+    <li class="later"><span class="ui-stop">${IDOT}</span><div><b>Offside and the blue line</b></div></li>
+    <li class="later gate"><span class="ui-stop">${IFLAG}</span><div><b>Unit checkpoint</b></div></li></ol></div>
+   <div><h2 class="ui-h2">A lesson card</h2><div class="ui-lcard" style="--ui-act:#2f6f4f">
+    <div class="top"><button class="ui-btn plain" style="padding:0" aria-label="Close">Close</button><div class="ui-meter" style="--a:#2f6f4f"><div style="width:50%"></div></div><span class="ui-meta">3 of 6</span></div>
+    <div class="body"><p class="ui-read" style="font-size:18px">Icing is called when a team shoots the puck from its own half all the way past the other team's goal line, and no one touches it. Play stops and the faceoff comes back to their end.</p>
+     <p class="ui-h3">The Leafs, killing a penalty, fire it the length of the ice. Icing?</p>
+     <button class="ui-opt right">No: a shorthanded team may ice the puck</button><p class="ui-why">Right. A team down a player is allowed to ice it, which is why penalty killers clear it so often.</p>
+     <button class="ui-opt">Yes, faceoff in their end</button>
+     <a class="ui-btn" style="--a:#2f6f4f;width:100%" href="#/style">Continue</a></div></div></div></div>
+  <h2 class="ui-h2">Finish, stars and progress</h2>
+  <div class="ui-two"><div class="ui-night" style="text-align:center"><div class="ui-sky"></div>${STAR.replace('class="ui-star lit"', 'class="ui-star lit" style="width:64px;height:64px"')}<h2 class="ui-h2" style="margin:10px 0 4px">Icing: done</h2><p class="ui-meta">5 of 6 right. The one you missed goes to your review pile.</p><a class="ui-btn" href="#/style">Next: Offside</a></div>
+   <div class="ui-card"><p class="ui-h3">Hockey</p><div class="ui-row" style="gap:6px;margin:8px 0 14px">${STAR}${STAR}${STAR}${DIM}${DIM}${DIM}${DIM}</div><div class="ui-meter" style="--a:#2f6f4f"><div style="width:43%"></div></div><p class="ui-meta" style="margin-top:8px">3 of 7 lessons in unit 1</p></div></div>
+  <h2 class="ui-h2">Loading and empty</h2>
+  <div class="ui-two"><div class="ui-card"><div class="ui-skel" style="height:150px;border-radius:12px"></div><div class="ui-skel" style="height:18px;width:60%;margin-top:14px"></div><div class="ui-skel" style="height:14px;width:35%;margin-top:10px"></div></div>
+   <div class="ui-card ui-empty"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 16 0 8 8 0 0 0-16 0M9 12l2 2 4-4"/></svg><p class="ui-h3">No reviews due</p><p class="ui-meta">Everything you've learned is fresh. Your next review is tomorrow.</p><a class="ui-btn quiet" href="#/style">Learn something new</a></div></div>
+  <h2 class="ui-h2">Reading</h2><div class="ui-read"><p>Hockey looks like chaos the first time you watch it. Twelve players, a puck you can barely see, and line changes on the fly. But underneath, three rules shape almost everything: offside, icing and the penalty.</p></div>
+  </div>`, 'uiwide');
+}
 async function creditsView() {
   const [ph, cv] = await Promise.all([getJSON('img/photos.json').catch(() => ({})), getJSON('img/covers.json').catch(() => ({}))]);
   const rows = [...Object.entries(ph).map(([k, v]) => [course(k.split('/')[0]), v]), ...Object.entries(cv).filter(([, v]) => v.kind === 'photo').map(([k, v]) => [course(k), v])]

@@ -16,7 +16,7 @@ async function load(id) {
   if (session) return;
   if (!loading) loading = (async () => {
     ort = await import(BASE + 'ort.wasm.bundle.min.mjs');
-    ort.env.wasm.wasmPaths = BASE; ort.env.wasm.numThreads = 1; ort.env.wasm.proxy = false;
+    ort.env.wasm.wasmPaths = BASE; ort.env.wasm.numThreads = self.crossOriginIsolated ? Math.max(1, Math.min(4, (navigator.hardwareConcurrency || 2) - 1)) : 1; ort.env.wasm.proxy = false;   // all cores where the page allows threads
     phon = (await import(BASE + 'phonemizer.js')).phonemize;
     vocab = await (await fetch(BASE + 'vocab.json')).json();
     const M = await (await fetch(BASE + 'model.json')).json(), TOTAL = M.total, PARTS = Array.from({ length: M.parts }, (_, i) => `${M.name}-${i}.txt`);
@@ -78,9 +78,30 @@ function e2m(ps, british) {
   return ps.replace(/o/g, 'ɔ');
 }
 const VOWEL = /^[ˈˌ]?[AIOWYaeiouæɑɐɒɔəɛɜɪʊʌᵊ]/;
+// Names the dictionary lacks and espeak gets wrong, in the dictionary's own alphabet (checked against how the person or place is said)
+const NAMES = { Antetokounmpo: 'ˌæntətəkˈunpO', Giannis: 'jˈɑnɪs', Jokic: 'jˈOkɪʧ', Kawhi: 'kəwˈI', Morant: 'məɹˈɑnt', Ovechkin: 'Ovˈɛʧkɪn', McDavid: 'məkdˈAvɪd',
+  Tkachuk: 'kəʧˈʌk', Barkov: 'bˈɑɹkɔf', Brodeur: 'bɹOdˈɜɹ', Gretzky: 'ɡɹˈɛtski', Lemieux: 'ləmjˈu', Naismith: 'nˈAsmɪθ', Iqaluit: 'ikˈæluɪt', Nunavut: 'nˈunəvˌut',
+  Haudenosaunee: 'hˌOdᵊnəʃˈOni', Anishinaabe: 'ənˌɪʃɪnˈɑbA', Michif: 'mɪʧˈif', "Mi'kmaq": 'mˈiɡmɑ', Wundt: 'vˈʊnt', Ebbinghaus: 'ˈɛbɪŋhˌWs', Champollion: 'ʃæmpˈOliən',
+  Laozi: 'lˈWʣə', Daoism: 'dˈWɪzəm', Mahavira: 'məhɑvˈiɹə', Schengen: 'ʃˈɛŋən', Srebrenica: 'sɹˌɛbɹəntsˈitsə', Hoxha: 'hˈɔʤə', Pristina: 'pɹˈiʃtɪnə',
+  Golgi: 'ɡˈOlʤi', Wernicke: 'vˈɛɹnɪkə', Broca: 'bɹˈOkə', Phineas: 'fˈɪniəs', Linnaeus: 'lɪnˈAəs', Virchow: 'fˈɪɹkO', Schwann: 'ʃwˈɑn', Schleiden: 'ʃlˈIdən',
+  Leibniz: 'lˈIbnɪts', Copernicus: 'kOpˈɜɹnɪkəs', Ramesses: 'ɹˈæməsiz', Ptolemy: 'tˈɑləmi', Ptolemies: 'tˈɑləmiz', Ashoka: 'əʃˈOkə', Maurya: 'mˈWɹjə',
+  Behistun: 'bˌAhɪstˈun', Darius: 'dəɹˈIəs', Cartier: 'kɑɹtjˈA', Compostela: 'kˌɑmpəstˈɛlə', Kalinga: 'kəlˈɪŋɡə', Mesoamerica: 'mˌɛzOəmˈɛɹɪkə',
+  Turkiye: 'tˈʊɹkijA', Cordoba: 'kˈɔɹdəbə', Visegrad: 'vˈiʃɛɡɹɑd', Catalhoyuk: 'ʧˌɑtəlhəjˈuk', Wallonia: 'wɑlˈOniə', Pigou: 'pˈiɡu', Pigouvian: 'pɪɡˈuviən', Woese: 'wˈOz', Margulis: 'mˈɑɹɡjəlɪs' };
+const plain = w => w.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/ß/g, 'ss');
+// British spellings, tried in their American form: the dictionary is American ("colour" is "color", "defence" is "defense")
+function american(w) {
+  const x = w.toLowerCase(), out = [];
+  const R = [[/our(s|ed|ing|ite|ites|able|ful)?$/, 'or$1'], [/tre(s|d)?$/, 'ter$1'], [/is(e|es|ed|ing|ation|ations|er|ers)$/, 'iz$1'], [/ys(e|es|ed|ing)$/, 'yz$1'], [/ence$/, 'ense'],
+    [/^defence/, 'defense'], [/^offence/, 'offense'], [/ae/g, 'e'], [/oe(?=[^s]|$)/g, 'e'], [/ll(ed|ing|er|ers)$/, 'l$1'], [/ogue$/, 'og'], [/^grey/, 'gray'], [/amme$/, 'am'], [/^practise/, 'practice'], [/^tyre/, 'tire'], [/^jewellery$/, 'jewelry']];
+  for (const [a, b] of R) { const y = x.replace(a, b); if (y !== x) out.push(y); }
+  return out;
+}
 function look(L, w) {
+  const n = NAMES[w] ?? NAMES[plain(w)] ?? NAMES[plain(w).replace(/'s$/, '')] ?.concat?.('z'); if (n) return n;
   const v = L[w] ?? L[w.toLowerCase()] ?? L[w[0].toUpperCase() + w.slice(1).toLowerCase()];
   if (v) return v;
+  const p = plain(w); if (p !== w) { const q = look(L, p); if (q) return q; }   // Québec, Montréal, José
+  for (const a of american(w)) { const q = L[a]; if (q) return q; }
   let m = w.match(/^(.+?)['’]s$/); if (m) { const b = look(L, m[1]); if (b) return b + (/[sz ʃʒʧʤ]$/.test(b) ? 'ᵻz' : /[ptkfθ]$/.test(b) ? 's' : 'z'); }
   if (w.includes('-')) { const ps = w.split('-').map(x => x && look(L, x)); if (ps.every(Boolean)) return ps.join(' '); }
   if (/^[A-Z]{2,5}s?$/.test(w)) { const ps = [...w.replace(/s$/, '')].map(c => L[c]); if (ps.every(Boolean)) return ps.join(' ') + (w.endsWith('s') ? 'z' : ''); }   // NHL, NBA, MVPs
@@ -90,13 +111,13 @@ function look(L, w) {
 async function espeakWord(w, us) { return e2m((await phon(w, us ? 'en-us' : 'en')).join(' ').trim(), !us); }
 async function phonemes(text, us) {
   const t = normalize(text), L = us ? await lexicon() : null;
-  const toks = t.match(/[A-Za-z][A-Za-z'’]*(?:-[A-Za-z][A-Za-z'’]*)*|\d[\d,.:]*[A-Za-z]*|\s+|[^\sA-Za-z\d]/g) || [];
+  const toks = t.match(/\p{L}[\p{L}'’]*(?:-\p{L}[\p{L}'’]*)*|\d[\d,.:]*\p{L}*|\s+|[^\s\p{L}\d]/gu) || [];   // letters in any alphabet: "Montréal" is one word
   const out = await Promise.all(toks.map(async x => {
     if (/^\s+$/.test(x)) return ' ';
     if (x === 'a') return 'ə';   // the article is unstressed: "uh", not "ay"
     const nm = x.match(/^(\d[\d,.:]*)(s|th|st|nd|rd)?$/i);   // 1990s, 90s, 21st: say the number, then its ending
     if (nm) { const p = await espeakWord(nm[1].replace(/,/g, ''), us); return nm[2] && nm[2].toLowerCase() === 's' ? p.replace(/i$/, 'iz').replace(/([^z])$/, '$1z') : nm[2] ? await espeakWord(x, us) : p; }
-    if (/^[A-Za-z\d]/.test(x)) { const p = L && /^[A-Za-z]/.test(x) ? look(L, x) : null; return p != null ? p : await espeakWord(x, us); }
+    if (/^[\p{L}\d]/u.test(x)) { const p = L && /^\p{L}/u.test(x) ? look(L, x) : null; return p != null ? p : await espeakWord(x, us); }
     return { '«': '“', '»': '”' }[x] || x;   // punctuation, as the model knows it
   }));
   for (let i = 0; i < toks.length; i++) if (/^the$/i.test(toks[i])) { const nx = out.slice(i + 1).find(p => p.trim()); out[i] = nx && VOWEL.test(nx.trim()) ? 'ði' : 'ðə'; }

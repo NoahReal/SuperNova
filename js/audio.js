@@ -5,6 +5,12 @@ import { S, save } from './core.js';
 import { loadVoice, speakSamples } from './tts.js';
 
 const synth = window.speechSynthesis;
+// Recorded narration: the most-used lessons are read by the natural voice ahead of time (tools/record_audio.py), so they play at once,
+// with no model download and no waiting. data/audio.json lists them, with a fingerprint of the text so an edited lesson is never read stale.
+let REC = {};
+fetch(new URL('../data/audio.json', import.meta.url)).then(r => r.ok ? r.json() : {}).then(j => { REC = j || {}; }).catch(() => {});
+const fnv = t => { let h = 0x811c9dc5; for (let i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); };
+const lessonKey = () => { const m = location.hash.match(/^#\/c\/([^/]+)\/([^/?#]+)/); return m ? m[1] + '/' + m[2] : ''; };
 let queue = [], pos = 0, playing = false, paused = false, gen = 0, current = null, audio = null;
 
 const voices = () => (synth ? synth.getVoices() : []).filter(v => /^en/i.test(v.lang));
@@ -64,7 +70,7 @@ function render(i) {
 export const voiceQuality = v => !v ? 'none' : 'natural';
 
 // Text written for the eye, rewritten for the ear: no symbols or abbreviations read letter by letter.
-const SPOKEN = [[/\bc\. ?(?=\d)/g, 'around '], [/\b(\d{2})00s\b/g, 'the $1 hundreds'], [/\b(1[0-9]|20)(\d)0s\b/g, 'the $1$20s'], [/(\d{3,4})\s*[-–]\s*(\d{2,4})/g, '$1 to $2'], [/\bBC\b/g, 'B.C.'], [/\bAD\b/g, 'A.D.'],
+const SPOKEN = [[/\bc\. ?(?=\d)/g, 'around '], [/\bSt\.? (?=[A-Z])/g, 'Saint '], [/\bMt\.? (?=[A-Z])/g, 'Mount '], [/\bkm²/g, 'square kilometres'], [/\b(\d{2})00s\b/g, 'the $1 hundreds'], [/\b(1[0-9]|20)(\d)0s\b/g, 'the $1$20s'], [/(\d{3,4})\s*[-–]\s*(\d{2,4})/g, '$1 to $2'], [/\bBC\b/g, 'B.C.'], [/\bAD\b/g, 'A.D.'],
   [/\be\.g\./gi, 'for example'], [/\bi\.e\./gi, 'that is'], [/\betc\./gi, 'and so on'], [/\bvs\.?\b/gi, 'versus'], [/%/g, ' percent'],
   [/×/g, ' times '], [/÷/g, ' divided by '], [/−/g, ' minus '], [/=/g, ' equals '], [/²/g, ' squared'], [/³/g, ' cubed'], [/½/g, 'one half'], [/π/g, 'pi'],
   [/√(\d+)/g, 'the square root of $1'], [/(\d)\/(\d)/g, '$1 over $2'], [/°/g, ' degrees'], [/\bkm\b/g, 'kilometres'], [/\bcm\b/g, 'centimetres'], [/&/g, ' and '], [/[“”"]/g, '']];
@@ -128,9 +134,9 @@ new MutationObserver(() => { const el = document.getElementById('au-voice'); if 
 // photo credits and the guided visual's own caption are never read out
 function blocks() { return [...document.querySelectorAll('.lesson > h1, .lesson .lsec h2, .lesson .lsec > p, .lesson .lsec .tchips, .lesson .lsec .fact, .lesson figure figcaption')]
   .filter(el => !(el.tagName === 'FIGCAPTION' && (el.closest('.guide') || el.closest('figure.photo') || /CC BY|CC0|Public domain|Wikimedia|Photo:|Image:/i.test(el.textContent)))); }
-function build() {   // what will be read, in order: each block, long ones split into parts
+function build(parts = natural()) {   // what will be read, in order: each block, long ones split into parts
   seed = [...location.hash].reduce((a, ch) => a + ch.charCodeAt(0), 0);
-  const q = []; blocks().forEach(el => { const t = el.tagName === 'H1' || el.tagName === 'H2' ? asSpoken(el) : el.dataset.say ? el.dataset.say : el.classList.contains('fact') ? factText(el) : speakable(el.textContent); (natural() ? chunks(t) : [t]).forEach((text, k, all) => q.push({ el, text, last: k === all.length - 1 })); });
+  const q = []; blocks().forEach(el => { const t = el.tagName === 'H1' || el.tagName === 'H2' ? asSpoken(el) : el.dataset.say ? el.dataset.say : el.classList.contains('fact') ? factText(el) : speakable(el.textContent); (parts ? chunks(t) : [t]).forEach((text, k, all) => q.push({ el, text, last: k === all.length - 1 })); });
   const chk = document.getElementById('check'); if (chk && q.length) q.push({ el: chk, text: pick(["That's the lesson. When you're ready, try the quiz below.", 'That covers it. The quiz below checks what stuck.', 'And that is the lesson. Try the quiz when you are ready.']), last: true });
   return q;
 }
@@ -145,14 +151,42 @@ function mark(it) {
 let ctx = null, srcs = [], timeline = [], ticker = null;
 const BREATH = it => !it.last ? 0.06 : it.el.tagName === 'H1' || it.el.tagName === 'H2' ? 0.45 : it.el.classList.contains('fact') ? 0.32 : 0.28;
 
+// The sound player must be switched on inside the tap itself, or iPhones and iPads keep it silent
+function unlock() {
+  const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+  if (!ctx) { try { ctx = new AC(); } catch (e) { return; } }
+  try { const b = ctx.createBuffer(1, 1, 22050), s = ctx.createBufferSource(); s.buffer = b; s.connect(ctx.destination); s.start(0); } catch (e) {}
+  if (ctx.state === 'suspended') ctx.resume().catch(() => {});
+}
+// Recorded lessons play from one file; the highlight follows its clock
+function recorded() {
+  const v = String(S.settings.voice || 'n:af_heart'); if (!v.startsWith('n:') && S.settings.voice) return null;
+  const r = REC[lessonKey()]; if (!r) return null;
+  const q = build(true); return r.h === fnv(q.map(x => x.text).join('\n')) ? { r, q } : null;
+}
+function playRecorded({ r, q }) {
+  queue = q; pos = 0; playing = true; paused = false; gen++; const g = gen;
+  audio = new Audio(new URL('../' + r.f, import.meta.url).href); audio.preload = 'auto';
+  audio.playbackRate = Number(S.settings.rate || 1); try { audio.preservesPitch = true; } catch (e) {}
+  const at = t => { let i = 0; for (let k = 0; k < r.t.length; k++) if (r.t[k] <= t + 0.05) i = k; return i; };
+  audio.ontimeupdate = () => { if (g !== gen || !audio) return; const i = at(audio.currentTime); if (i !== pos || !document.querySelector('.speaking')) { pos = i; mark(queue[pos]); } };
+  audio.onended = () => { if (g === gen) stop(); };
+  audio.onerror = () => { if (g !== gen) return; audio = null; FALLBACK_REC = true; playing = false; SN.listen(); };   // file missing: read live instead
+  mark(queue[0]); setState('playing');
+  const p = audio.play(); if (p && p.catch) p.catch(() => { if (g === gen && audio) { paused = true; setState('paused'); } });
+}
+let FALLBACK_REC = false;
 async function pump(g) {
-  if (!ctx) { const AC = window.AudioContext || window.webkitAudioContext; ctx = new AC(); }
+  if (!ctx) unlock();
   if (ctx.state === 'suspended') await ctx.resume();
   let at = ctx.currentTime + 0.08; srcs = []; timeline = [];
   clearInterval(ticker); ticker = setInterval(() => { if (g !== gen || paused) return; const t = ctx.currentTime, cur = timeline.filter(x => x.t <= t).pop();
     if (cur && cur.i !== pos) { pos = cur.i; mark(queue[pos]); } const last = timeline[timeline.length - 1];
     if (last && last.i === queue.length - 1 && t > last.end + 0.2) stop(); }, 120);
   setState('playing');
+  await Promise.all([pos, pos + 1, pos + 2].filter(k => k < queue.length).map(k => render(k).catch(() => null)));
+  if (g !== gen) return;
+  at = ctx.currentTime + 0.05;
   for (let i = pos; i < queue.length; i++) {
     const now = render(i);   // this part first, then three ahead (the voice makes them one at a time, in order)
     for (let k = i + 1; k <= i + 3 && k < queue.length; k++) render(k).catch(() => {});
@@ -185,8 +219,10 @@ function stop() {
 }
 const SN = window.SN = window.SN || {};
 SN.listen = async () => {
-  if (playing && !paused) { paused = true; if (natural() && ctx) ctx.suspend(); else if (audio) audio.pause(); else synth.pause(); setState('paused'); return; }
-  if (playing && paused) { paused = false; if (natural() && ctx) ctx.resume(); else if (audio) audio.play(); else synth.resume(); setState('playing'); return; }
+  if (playing && !paused) { paused = true; if (audio) audio.pause(); else if (natural() && ctx) ctx.suspend(); else synth.pause(); setState('paused'); return; }
+  if (playing && paused) { paused = false; if (audio) audio.play(); else if (natural() && ctx) ctx.resume(); else synth.resume(); setState('playing'); return; }
+  const rec = !FALLBACK_REC && recorded(); if (rec) { if (synth) synth.cancel(); playRecorded(rec); return; }
+  if (natural()) unlock();   // inside the tap, before any waiting
   if (natural()) {
     setState('loading');
     try { await loadTTS(); }
@@ -201,4 +237,6 @@ SN.listenStop = stop;
 const restart = () => { if (!playing) return; const at = queue[pos] && queue[pos].el; stop(); };
 SN.listenRate = r => { S.settings.rate = Number(r); save(); made.clear(); if (playing) { restart(); SN.listen(); } };
 SN.listenVoice = n => { S.settings.voice = n; save(); made.clear(); note(''); if (playing) { restart(); SN.listen(); } };
-addEventListener('hashchange', stop);
+addEventListener('hashchange', () => { FALLBACK_REC = false; stop(); });
+// for tools/record_audio.py: what this lesson's narration says, part by part, with the pause after each
+SN._narration = () => { const q = build(true); return { key: lessonKey(), h: fnv(q.map(x => x.text).join('\n')), parts: q.map(it => ({ text: it.text, pause: BREATH(it) })) }; };

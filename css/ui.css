@@ -1,0 +1,122 @@
+/* Supernova's new look (tools/DESIGN.md): an observatory's star atlas. Parts first, shown together at #/style;
+   screens move onto them one by one. Everything is namespaced .ui- so it can't disturb the current screens. */
+:root {
+  --ui-night: #0F1B2D; --ui-night-2: #18273E; --ui-paper: #F6F7F9; --ui-surface: #FFFFFF; --ui-ink: #1A2230; --ui-slate: #5B6576;
+  --ui-hair: #E3E6EB; --ui-star: #F4B740; --ui-act: #2450A6; --ui-act-ink: #FFFFFF; --ui-good: #1F7A54; --ui-bad: #B4412F;
+  --ui-r-s: 6px; --ui-r-m: 14px; --ui-r-l: 22px;
+  --ui-lift: 0 1px 2px rgba(15, 27, 45, .06), 0 6px 18px rgba(15, 27, 45, .07);
+  --ui-display: "Bricolage Grotesque", -apple-system, "Segoe UI", sans-serif; --ui-read: "Source Serif 4", Charter, Georgia, serif;
+}
+[data-theme=dark] {
+  --ui-paper: #0C1524; --ui-surface: #142035; --ui-ink: #E8ECF2; --ui-slate: #9AA6B8; --ui-hair: #24324A; --ui-act: #4A7BE0; --ui-act-ink: #FFFFFF;
+  --ui-good: #6CC79C; --ui-bad: #EE8E7C; --ui-lift: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 22px rgba(0, 0, 0, .25);
+}
+.ui { background: var(--ui-paper); color: var(--ui-ink); font: 16px/1.55 var(--ui-display); font-variant-numeric: tabular-nums; }
+.ui h1, .ui h2, .ui h3 { font-family: var(--ui-display); color: var(--ui-ink); }
+.ui-h1 { font: 700 40px/1.08 var(--ui-display); letter-spacing: -.025em; margin: 0 0 12px; }
+.ui-h2 { font: 650 26px/1.15 var(--ui-display); letter-spacing: -.015em; margin: 40px 0 14px; }
+.ui-h3 { font: 600 18px/1.3 var(--ui-display); margin: 0 0 6px; }
+.ui-meta { font-size: 14px; color: var(--ui-slate); }
+.ui-read { font: 19px/1.65 var(--ui-read); max-width: 34em; }
+.ui-read p { margin: 0 0 1em; }
+@media (max-width: 600px) { .ui-h1 { font-size: 32px; } .ui-h2 { font-size: 22px; } .ui-read { font-size: 18px; } }
+
+/* buttons: full round; the accent is the course's own colour inside a course */
+.ui-btn { --a: var(--ui-act); display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 999px;
+  border: 0; background: var(--a); color: var(--ui-act-ink); font: 600 16px var(--ui-display); text-decoration: none; cursor: pointer; transition: transform .12s, box-shadow .12s; }
+.ui-btn:hover { box-shadow: 0 4px 14px color-mix(in srgb, var(--a) 35%, transparent); }
+.ui-btn:active { transform: translateY(1px); }
+.ui-btn.big { min-height: 60px; padding: 0 34px; font-size: 18px; }
+.ui-btn.quiet { background: color-mix(in srgb, var(--a) 11%, transparent); color: var(--a); }
+.ui-btn.plain { background: none; color: var(--a); padding: 0 10px; }
+[data-theme=dark] .ui-btn.quiet, [data-theme=dark] .ui-btn.plain { color: color-mix(in srgb, var(--a) 55%, white); }
+[data-theme=dark] .ui-path .next .ui-stop { color: color-mix(in srgb, var(--a) 55%, white); border-color: color-mix(in srgb, var(--a) 70%, white); }
+.ui-btn:focus-visible, .ui-chip:focus-visible, .ui-input:focus-visible, .ui-cover:focus-visible, .ui-stop:focus-visible { outline: 3px solid color-mix(in srgb, var(--ui-act) 55%, transparent); outline-offset: 3px; }
+
+/* cards: no borders; a shadow only on what you can tap */
+.ui-card { background: var(--ui-surface); border-radius: var(--ui-r-m); padding: 20px 22px; }
+.ui-card.tap { box-shadow: var(--ui-lift); cursor: pointer; transition: transform .15s; }
+.ui-card.tap:hover { transform: translateY(-2px); }
+
+/* course cover: full-bleed photo, title on a dark gradient, same ratio everywhere */
+.ui-covers { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.ui-cover { position: relative; display: block; aspect-ratio: 4 / 3; border-radius: var(--ui-r-m); overflow: hidden; color: #fff; text-decoration: none; box-shadow: var(--ui-lift); background: var(--ui-night); }
+.ui-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.ui-cover:hover img { transform: scale(1.03); }
+.ui-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 38%, rgba(10, 18, 32, .88)); }
+.ui-cover span { position: absolute; z-index: 1; left: 16px; right: 16px; bottom: 14px; }
+.ui-cover b { display: block; font: 650 20px/1.15 var(--ui-display); letter-spacing: -.01em; }
+.ui-cover small { font-size: 13px; opacity: .82; }
+.ui-cover i { position: absolute; z-index: 1; top: 12px; left: 12px; height: 4px; width: 34px; border-radius: 2px; background: var(--a, var(--ui-star)); }
+
+/* chips and inputs: the small radius */
+.ui-chip { display: inline-flex; align-items: center; min-height: 34px; padding: 0 12px; border-radius: var(--ui-r-s); background: var(--ui-surface); color: var(--ui-ink);
+  border: 1px solid var(--ui-hair); font: 500 14px var(--ui-display); cursor: pointer; }
+.ui-chip.on { background: var(--ui-ink); color: var(--ui-paper); border-color: var(--ui-ink); }
+.ui-input { width: 100%; min-height: 50px; padding: 0 16px; border-radius: var(--ui-r-s); border: 1px solid var(--ui-hair); background: var(--ui-surface); color: var(--ui-ink); font: 16px var(--ui-display); }
+
+/* progress */
+.ui-meter { height: 8px; border-radius: 999px; background: var(--ui-hair); overflow: hidden; }
+.ui-meter > div { height: 100%; border-radius: inherit; background: var(--a, var(--ui-act)); }
+
+/* the path: stops on a line; done, next, later */
+.ui-path { list-style: none; margin: 0; padding: 0; position: relative; }
+.ui-path::before { content: ""; position: absolute; left: 27px; top: 28px; bottom: 28px; width: 3px; border-radius: 2px; background: var(--ui-hair); }
+.ui-path li { position: relative; display: flex; align-items: center; gap: 18px; padding: 10px 0; }
+.ui-stop { flex: none; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--ui-surface); border: 3px solid var(--ui-hair); color: var(--ui-slate); }
+.ui-stop svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.ui-path { --a: var(--ui-act); }
+.ui-path .done .ui-stop { background: var(--a); border-color: var(--a); color: #fff; }
+.ui-path .next .ui-stop { border-color: var(--a); color: var(--a); box-shadow: 0 0 0 7px color-mix(in srgb, var(--a) 16%, transparent); }
+.ui-path .later { color: var(--ui-slate); }
+.ui-path .gate .ui-stop { border-radius: 16px; }
+
+/* the star: unlit, lit (only star-gold thing on the site besides the streak) */
+.ui-star { width: 28px; height: 28px; }
+.ui-star path { fill: var(--ui-hair); }
+.ui-star.lit path { fill: var(--ui-star); filter: drop-shadow(0 0 6px rgba(244, 183, 64, .65)); }
+@media (prefers-reduced-motion: no-preference) { .ui-star.lit path { animation: ui-light .7s ease-out; } }
+@keyframes ui-light { from { transform: scale(.4); transform-origin: center; opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* the night panel: Today's start, the finish screen, the sky */
+.ui-night { background: radial-gradient(120% 140% at 80% 0%, var(--ui-night-2), var(--ui-night) 60%); color: #EEF2F8; border-radius: var(--ui-r-l); padding: 28px; position: relative; overflow: hidden; }
+.ui-night .ui-meta { color: #A9B4C6; }
+.ui-night .ui-h1, .ui-night .ui-h2 { color: #fff; }
+.ui-night .ui-btn { --a: #fff; color: var(--ui-night); }
+.ui-sky { position: absolute; inset: 0; pointer-events: none; opacity: .9;
+  background-image: radial-gradient(1.2px 1.2px at 12% 22%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 38% 70%, #cfd8e6 50%, transparent 51%),
+  radial-gradient(1.4px 1.4px at 66% 30%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 84% 64%, #cfd8e6 50%, transparent 51%),
+  radial-gradient(1px 1px at 92% 14%, #fff 50%, transparent 51%), radial-gradient(1.2px 1.2px at 24% 86%, #cfd8e6 50%, transparent 51%); }
+.ui-night > :not(.ui-sky) { position: relative; }
+.ui-streak { display: inline-flex; align-items: center; gap: 8px; font-weight: 650; }
+.ui-streak svg { width: 18px; height: 18px; fill: var(--ui-star); }
+
+/* loading and empty */
+.ui-skel { border-radius: var(--ui-r-s); background: linear-gradient(90deg, var(--ui-hair), color-mix(in srgb, var(--ui-hair) 40%, var(--ui-surface)), var(--ui-hair)); background-size: 200% 100%; }
+@media (prefers-reduced-motion: no-preference) { .ui-skel { animation: ui-shimmer 1.4s linear infinite; } }
+@keyframes ui-shimmer { to { background-position: -200% 0; } }
+.ui-empty { text-align: center; padding: 36px 20px; }
+.ui-empty svg { width: 44px; height: 44px; stroke: var(--ui-slate); fill: none; stroke-width: 1.5; margin-bottom: 8px; }
+
+/* the lesson card (one idea, one question) */
+.ui-lcard { background: var(--ui-surface); border-radius: var(--ui-r-l); box-shadow: var(--ui-lift); overflow: hidden; max-width: 560px; }
+.ui-lcard .top { display: flex; align-items: center; gap: 12px; padding: 14px 18px; }
+.ui-lcard .top .ui-meter { flex: 1; }
+.ui-lcard figure { margin: 0; }
+.ui-lcard figure img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.ui-lcard figcaption { font-size: 12px; color: var(--ui-slate); padding: 6px 18px 0; }
+.ui-lcard .body { padding: 16px 22px 22px; }
+.ui-opt { display: block; width: 100%; text-align: left; min-height: 52px; margin: 8px 0; padding: 12px 16px; border-radius: 12px; border: 2px solid var(--ui-hair); background: var(--ui-surface); color: var(--ui-ink); font: 500 16px var(--ui-display); cursor: pointer; }
+.ui-opt.right { border-color: var(--ui-good); background: color-mix(in srgb, var(--ui-good) 9%, var(--ui-surface)); }
+.ui-opt.wrong { border-color: var(--ui-bad); background: color-mix(in srgb, var(--ui-bad) 8%, var(--ui-surface)); }
+.ui-why { font-size: 15px; color: var(--ui-slate); margin: 6px 0 14px; }
+
+/* the reference page itself */
+.ui-sheet { max-width: 1080px; margin: 0 auto; padding: 32px 24px 80px; }
+.ui-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.ui-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.ui-swatch { border-radius: var(--ui-r-m); overflow: hidden; background: var(--ui-surface); }
+.ui-swatch div { height: 72px; box-shadow: inset 0 0 0 1px var(--ui-hair); }
+.ui-swatch p { margin: 0; padding: 10px 12px; font-size: 13px; }
+.ui-two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+@media (max-width: 760px) { .ui-two { grid-template-columns: 1fr; } }

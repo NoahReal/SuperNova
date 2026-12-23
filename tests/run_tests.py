@@ -362,6 +362,13 @@ async def main():
         check(parts['.lsum'] == 1 and parts['.exbox'] >= 1 and parts['.recap li'] >= 3 and parts['b.kt'] >= 2 and parts['.midq'] == 1, f'a rewritten lesson has its summary, example box, key terms, quick check and recap ({parts})')
         await pg.locator('.midq .opt[data-ok="1"]').click(); await pg.wait_for_timeout(100)
         check(await pg.locator('.midq .opt.right').count() == 1 and await pg.locator('.midq .midwhy').is_visible(), 'the quick check marks the answer and explains it, without a score')
+        # recorded narration: a recorded lesson plays at once, with no voice download, and the highlight follows it
+        rec = json.loads(await pg.evaluate("fetch('data/audio.json').then(r=>r.ok?r.text():'{}')"))
+        if 'hockey/rules-1' in rec:
+            await pg.click('#au-play'); await pg.wait_for_timeout(2500)
+            st = await pg.evaluate("[document.querySelector('#au-play b').textContent, !!document.querySelector('.speaking'), document.querySelector('#au-note').textContent]")
+            check(st[0] == 'Pause' and st[1] and 'Loading' not in st[2], f'a recorded lesson starts reading at once, with the highlight on ({st})')
+            await pg.click('#au-stop'); await pg.wait_for_timeout(300)
         await pg.goto(base + '#/join/sn-07'); await pg.wait_for_timeout(900)
         stj = json.loads(await pg.evaluate("localStorage.getItem('supernova-v2')"))
         check((stj.get('pilot') or {}).get('code') == 'SN-07', 'a tester link (#/join/CODE) joins the pilot study')

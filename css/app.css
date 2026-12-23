@@ -920,3 +920,5 @@ body.signpage .adminx .whocard{background:#1a2440;border-color:#2c3a5c;color:#e8
 .gcm .gsvg svg{background:var(--card);border:1px solid var(--line);border-radius:10px}
 .gcm .gsvg.stepping svg g.lk:not(.hit):not(.me),.gcm .gsvg.stepping svg .lkl{opacity:.35;transition:opacity .45s ease}
 .gcm .gsvg svg g.lk.hit rect{stroke:#ff7a00;stroke-width:3;fill:rgba(255,196,0,.28)}.gcm .gsvg svg g.lk.hit text{font-weight:700}
+
+main.uiwide{max-width:1140px;padding:0}
