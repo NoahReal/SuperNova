@@ -31,87 +31,87 @@ Type: short
 Q: Which country's flag is this?
 Flag: se
 A: Sweden
-Choices: Czechia ; Moldova ; Estonia
-Why: This is the flag of Sweden.
+Choices: Norway ; Finland ; Lithuania
+Why: That's the flag of Sweden, in Northern Europe; its capital is Stockholm.
 
 Type: short
 Q: What is the capital of Sweden?
 A: Stockholm
-Choices: Amsterdam ; Chișinău ; Brussels
-Why: Stockholm is the capital of Sweden.
+Choices: Riga ; Vilnius ; Copenhagen
+Why: Stockholm is the capital of Sweden, in Northern Europe. Sweden borders Finland and Norway.
 
 Type: short
 Q: Which country's flag is this?
 Flag: fi
 A: Finland
-Choices: Austria ; Spain ; San Marino
-Why: This is the flag of Finland.
+Choices: Russia ; Sweden ; Norway
+Why: That's the flag of Finland, in Northern Europe; its capital is Helsinki.
 
 Type: short
 Q: What is the capital of Finland?
 A: Helsinki
-Choices: Budapest ; Prague ; Warsaw
-Why: Helsinki is the capital of Finland.
+Choices: Dublin ; Vilnius ; Reykjavik
+Why: Helsinki is the capital of Finland, in Northern Europe. Finland borders Norway, Sweden and Russia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: no
 A: Norway
-Choices: Italy ; Slovakia ; Germany
-Why: This is the flag of Norway.
+Choices: Finland ; Russia ; Sweden
+Why: That's the flag of Norway, in Northern Europe; its capital is Oslo.
 
 Type: short
 Q: What is the capital of Norway?
 A: Oslo
-Choices: Dublin ; Brussels ; Copenhagen
-Why: Oslo is the capital of Norway.
+Choices: Vilnius ; Dublin ; Riga
+Why: Oslo is the capital of Norway, in Northern Europe. Norway borders Finland, Sweden and Russia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: gb
 A: United Kingdom
 Also: UK ; Britain ; Great Britain
-Choices: Austria ; Slovenia ; Finland
-Why: This is the flag of United Kingdom.
+Choices: Ireland ; Iceland ; Denmark
+Why: That's the flag of United Kingdom, in Northern Europe; its capital is London.
 
 Type: short
 Q: What is the capital of United Kingdom?
 A: London
-Choices: Moscow ; Helsinki ; Stockholm
-Why: London is the capital of United Kingdom.
+Choices: Helsinki ; Stockholm ; Riga
+Why: London is the capital of United Kingdom, in Northern Europe. United Kingdom borders Ireland.
 
 Type: short
 Q: Which country's flag is this?
 Flag: is
 A: Iceland
-Choices: Finland ; Romania ; Italy
-Why: This is the flag of Iceland.
+Choices: Norway ; United Kingdom ; Sweden
+Why: That's the flag of Iceland, in Northern Europe; its capital is Reykjavik.
 
 Type: short
 Q: What is the capital of Iceland?
 A: Reykjavik
-Choices: London ; Helsinki ; Stockholm
-Why: Reykjavik is the capital of Iceland.
+Choices: Vilnius ; Copenhagen ; Stockholm
+Why: Reykjavik is the capital of Iceland, in Northern Europe. Iceland is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Sweden
 A: Sweden
-Choices: Vatican City ; Austria ; Netherlands
+Choices: Norway ; Finland ; Denmark
 Why: Sweden borders Finland and Norway.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Finland
 A: Finland
-Choices: Poland ; Slovakia ; United Kingdom
+Choices: Norway ; Russia ; Sweden
 Why: Finland borders Norway, Sweden and Russia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Norway
 A: Norway
-Choices: Finland ; Liechtenstein ; Slovenia
+Choices: Sweden ; Finland ; Russia
 Why: Norway borders Finland, Sweden and Russia.
 
 Type: order

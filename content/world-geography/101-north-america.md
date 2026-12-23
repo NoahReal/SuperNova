@@ -42,47 +42,47 @@ Type: short
 Q: Which country's flag is this?
 Flag: ca
 A: Canada
-Choices: Trinidad and Tobago ; Mexico ; Colombia
-Why: This is the flag of Canada.
+Choices: United States ; Mexico ; Chile
+Why: That's the flag of Canada, in North America; its capital is Ottawa.
 
 Type: short
 Q: What is the capital of Canada?
 A: Ottawa
-Choices: Santo Domingo ; Managua ; Buenos Aires
-Why: Ottawa is the capital of Canada.
+Choices: Washington D.C. ; Mexico City ; Havana
+Why: Ottawa is the capital of Canada, in North America. Canada borders the United States.
 
 Type: short
 Q: Which country's flag is this?
 Flag: us
 A: United States
 Also: USA ; United States of America ; America
-Choices: Honduras ; Venezuela ; Bolivia
-Why: This is the flag of United States.
+Choices: Canada ; Mexico ; Panama
+Why: That's the flag of United States, in North America; its capital is Washington D.C..
 
 Type: short
 Q: What is the capital of United States?
 A: Washington D.C.
-Choices: Asunción ; Santiago ; Montevideo
-Why: Washington D.C. is the capital of United States.
+Choices: Ottawa ; Mexico City ; Paramaribo
+Why: Washington D.C. is the capital of United States, in North America. United States borders Canada and Mexico.
 
 Type: short
 Q: Which country's flag is this?
 Flag: mx
 A: Mexico
-Choices: Saint Kitts and Nevis ; United States ; United States
-Why: This is the flag of Mexico.
+Choices: Belize ; Guatemala ; United States
+Why: That's the flag of Mexico, in North America; its capital is Mexico City.
 
 Type: short
 Q: What is the capital of Mexico?
 A: Mexico City
-Choices: Kingstown ; Asunción ; Panama City
-Why: Mexico City is the capital of Mexico.
+Choices: Ottawa ; Washington D.C. ; Port of Spain
+Why: Mexico City is the capital of Mexico, in North America. Mexico borders Belize, Guatemala and the United States.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Canada
 A: Canada
-Choices: Panama ; Haiti ; Antigua and Barbuda
+Choices: Mexico ; United States ; Honduras
 Why: Canada borders the United States.
 
 Type: short
@@ -90,14 +90,14 @@ Q: Which country is highlighted on the map?
 Map: United States
 A: United States
 Also: USA ; United States of America ; America
-Choices: Canada ; Cuba ; Panama
+Choices: Mexico ; Canada ; Saint Lucia
 Why: United States borders Canada and Mexico.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Mexico
 A: Mexico
-Choices: Antigua and Barbuda ; Colombia ; Dominican Republic
+Choices: Belize ; Guatemala ; United States
 Why: Mexico borders Belize, Guatemala and the United States.
 
 Type: order

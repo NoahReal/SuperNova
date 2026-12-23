@@ -61,42 +61,42 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: France
 A: France
-Choices: Zimbabwe ; Finland ; Italy
+Choices: Italy ; Germany ; Spain
 Why: France. France borders Andorra, Belgium, Germany, Italy, Luxembourg, Monaco, Spain and Switzerland.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Spain
 A: Spain
-Choices: Germany ; France ; Germany
+Choices: Portugal ; France ; Andorra
 Why: Spain. Spain borders Andorra, France, Portugal and Morocco.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Zimbabwe
 A: Zimbabwe
-Choices: Germany ; Italy ; France
+Choices: Mozambique ; Zambia ; Seychelles
 Why: Zimbabwe. Zimbabwe is landlocked, with no coastline, and borders Botswana, Mozambique, South Africa and Zambia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Germany
 A: Germany
-Choices: Bulgaria ; Spain ; Finland
+Choices: France ; Luxembourg ; Belgium
 Why: Germany. Germany borders Austria, Belgium, Czechia, Denmark, France, Luxembourg, the Netherlands, Poland and Switzerland.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Finland
 A: Finland
-Choices: Germany ; Zimbabwe ; Bulgaria
+Choices: Sweden ; Norway ; Iceland
 Why: Finland. Finland borders Norway, Sweden and Russia.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Saint Vincent and the Grenadines, Spain and Zimbabwe?
-A: Saint Vincent and the Grenadines
+Q: Which of these does NOT belong in this lesson's group: Spain, Vietnam and Zimbabwe?
+A: Vietnam
 Choices: Spain ; Zimbabwe
-Why: Saint Vincent and the Grenadines is not one of them; Spain and Zimbabwe are.
+Why: Vietnam is not one of them; Spain and Zimbabwe are.
 
 Type: explain
 Q: What are the benefits and costs of sharing a currency?

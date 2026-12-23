@@ -61,7 +61,7 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: Canada
 A: Canada
-Choices: India ; Nigeria ; Australia
+Choices: Mexico ; United States ; Tanzania
 Why: Canada. Canada borders the United States.
 
 Type: short
@@ -69,35 +69,35 @@ Q: Which country is highlighted on the map?
 Map: United States
 A: United States
 Also: USA ; United States of America ; America
-Choices: Nigeria ; India ; Australia
+Choices: Mexico ; Canada ; Sudan
 Why: United States. United States borders Canada and Mexico.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Australia
 A: Australia
-Choices: United States ; Sudan ; India
+Choices: New Zealand ; United States ; Canada
 Why: Australia. Australia shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: India
 A: India
-Choices: South Africa ; Sudan ; United States
+Choices: Nepal ; Bangladesh ; Bhutan
 Why: India. India borders Bangladesh, Bhutan, Myanmar, China, Nepal and Pakistan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Sudan
 A: Sudan
-Choices: Australia ; Canada ; Australia
+Choices: Libya ; Egypt ; Tunisia
 Why: Sudan. Sudan borders the Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya and South Sudan.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Australia, France and United States?
-A: France
+Q: Which of these does NOT belong in this lesson's group: Australia, Morocco and United States?
+A: Morocco
 Choices: United States ; Australia
-Why: France is not one of them; United States and Australia are.
+Why: Morocco is not one of them; United States and Australia are.
 
 Type: explain
 Q: Why is English spoken in so many countries?

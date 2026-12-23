@@ -61,7 +61,7 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: Canada
 A: Canada
-Choices: Mali ; Madagascar ; Democratic Republic of the Congo
+Choices: Mexico ; United States ; Democratic Republic of the Congo
 Why: Canada. Canada borders the United States.
 
 Type: short
@@ -69,35 +69,35 @@ Q: Which country is highlighted on the map?
 Map: Democratic Republic of the Congo
 A: Democratic Republic of the Congo
 Also: DR Congo ; DRC ; Congo-Kinshasa
-Choices: France ; Canada ; Niger
+Choices: South Sudan ; Angola ; Gabon
 Why: Democratic Republic of the Congo. Democratic Republic of the Congo borders Angola, Burundi, the Central African Republic, the Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda and Zambia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Chad
 A: Chad
-Choices: Canada ; France ; Central African Republic
+Choices: Cameroon ; Niger ; Equatorial Guinea
 Why: Chad. Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Niger
 A: Niger
-Choices: Canada ; Mali ; France
+Choices: Benin ; Nigeria ; Mali
 Why: Niger. Niger is landlocked, with no coastline, and borders Algeria, Benin, Burkina Faso, Chad, Libya, Mali and Nigeria.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Mali
 A: Mali
-Choices: Central African Republic ; Democratic Republic of the Congo ; Niger
+Choices: Guinea ; Senegal ; Niger
 Why: Mali. Mali is landlocked, with no coastline, and borders Algeria, Burkina Faso, Guinea, Côte d'Ivoire (Ivory Coast), Mauritania, Niger and Senegal.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Chad, Democratic Republic of the Congo and Mongolia?
-A: Mongolia
+Q: Which of these does NOT belong in this lesson's group: Barbados, Chad and Democratic Republic of the Congo?
+A: Barbados
 Choices: Democratic Republic of the Congo ; Chad
-Why: Mongolia is not one of them; Democratic Republic of the Congo and Chad are.
+Why: Barbados is not one of them; Democratic Republic of the Congo and Chad are.
 
 Type: explain
 Q: Why is French spoken in so many countries?

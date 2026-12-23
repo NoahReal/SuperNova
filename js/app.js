@@ -20,6 +20,8 @@ import { refPage, refHub, drillPage, drillAPI } from './reference.js';
 const app = document.getElementById('app');
 const MAXREV = 15;
 const SN = window.SN = window.SN || {};
+SN.midq = b => { const box = b.closest('.midq'); box.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (x.dataset.ok === '1') x.classList.add('right'); }); if (b.dataset.ok !== '1') b.classList.add('wrong');
+  const w = box.querySelector('.midwhy'); w.hidden = false; w.textContent = (b.dataset.ok === '1' ? 'Right. ' : 'Not quite. ') + w.textContent; };
 let INDEX = [];
 
 // ---------- theme ----------
@@ -573,7 +575,7 @@ async function lessonView(cid, lid) {
   const vis = k => l.visuals.filter(v => v.kind === k);
   // A run of "Name: fact" lines reads as a compact list, with the flag beside each country when the lesson has flags.
   const flagOf = {}; vis('flags').forEach(v => String(v.arg).split(';').forEach(x => { const [cc, n] = x.split('='); if (n) flagOf[n.trim()] = cc.trim(); }));
-  const FACT = /^([^:]{2,60}): (.+)$/;
+  const FACT = /^(?!Example: )([^:]{2,60}): (.+)$/;
   const COVERS = /^In this lesson: (.+?)\.?$/;
   const andList = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a[0] || '';
   const covers = (p, i, j) => { const t = p.match(COVERS)[1].split(/, | and (?=[^,]+$)/).map(x => x.trim()).filter(Boolean);
@@ -586,20 +588,29 @@ async function lessonView(cid, lid) {
     return terms.length >= 2 && terms.length >= s.p.length * 0.6 ? (terms.length <= 4 ? andList(terms) : `${terms.slice(0, 3).join(', ')} and ${terms.length - 3} more`) : s.h; };
   const body = (s, i) => (s.p.length >= 3 && s.p.filter(p => FACT.test(p)).length >= s.p.length * 0.6) || s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; })
     ? `<dl class="flist">${s.p.map((p, j) => { if (COVERS.test(p)) return covers(p, i, j); const m = p.match(FACT); return m ? `<div class="fact" data-gp="${i}.${j}">${flagOf[m[1]] ? `<img data-flag="${esc(flagOf[m[1]])}" alt="Flag of ${esc(m[1])}" width="60" height="45">` : ''}<dt>${esc(m[1])}</dt><dd>${esc(m[2])}</dd></div>` : `<div class="fact" data-gp="${i}.${j}"><dd>${esc(p)}</dd></div>`; }).join('')}</dl>`
-    : s.p.map((p, j) => COVERS.test(p) ? covers(p, i, j) : p.startsWith('```') ? `<pre class="code"><code>${esc(p.replace(/^```[a-z]*\n?/, '').replace(/\n?```$/, ''))}</code></pre>` : `<p data-gp="${i}.${j}">${esc(p).replace(/`([^`]+)`/g, '<code>$1</code>')}</p>`).join('');
+    : s.p.map((p, j) => COVERS.test(p) ? covers(p, i, j) : p.startsWith('```') ? `<pre class="code"><code>${esc(p.replace(/^```[a-z]*\n?/, '').replace(/\n?```$/, ''))}</code></pre>` : /^Example: /.test(p) ? `<div class="exbox"><span class="exlab">Example</span><p data-gp="${i}.${j}">${bold(esc(p.replace(/^Example: /, '')).replace(/`([^`]+)`/g, '<code>$1</code>'))}</p></div>` : `<p data-gp="${i}.${j}">${bold(esc(p).replace(/`([^`]+)`/g, '<code>$1</code>'))}</p>`).join('');
+  const kterms = ((l.sections[0] && l.sections[0].p.find(p => COVERS.test(p)) || '').match(COVERS) || [, ''])[1].split(/, | and (?=[^,]+$)/).map(x => x.trim()).filter(x => x.length >= 3 && x.length <= 40);
+  const kseen = new Set();
+  const bold = html => { kterms.forEach(t => { if (kseen.has(t)) return; const re = new RegExp(`(^|[^\\w>])(${esc(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})(?=[^\\w]|$)`, 'i');
+    if (re.test(html)) { html = html.replace(re, '$1<b class="kt">$2</b>'); kseen.add(t); } }); return html; };
   const flagsInFacts = l.sections.some(s => s.p.some(p => { const m = p.match(FACT); return m && flagOf[m[1]]; }));
   const kindOf = h => ({ 'Why it matters': 'why', 'The basic idea': 'basic', 'How it works': 'how', 'A closer look': 'closer', 'Watch out for': 'watch' })[h] || 'other';
   const sec = (s, i) => `<section class="lsec k-${kindOf(s.h)}" id="sec-${i}">${headOf(s) ? `<h2 data-h="${esc(s.h)}">${esc(headOf(s))}</h2>` : ''}${body(s, i)}<div class="secbar"><button class="linkbtn" onclick="SN.reex(${i},this)">Explain this differently</button><span class="fbk">Was this part <button onclick="SN.flag(${i},'confusing',this)">confusing</button> <button onclick="SN.flag(${i},'wrong',this)">wrong</button> <button onclick="SN.flag(${i},'dull',this)">dull</button>?</span></div><div class="reex"></div></section>`;
   const ppl = (c.people || []).filter(p => p.lessons.includes(lid));
   const csteps = CITYC.has(cid) && !vis('guide').length ? cityScan(l) : null, cworld = csteps ? world || await getWorld().catch(() => null) : null;
   const gfig = (vis('guide').length && guideFig(vis('guide')[0], l)) || (cworld && cityGuide(cworld, csteps)) || (world && vis('map').length && mapGuide(world, vis('map')[0].arg, l)) || chessGuide(l) || dgGuide(l) || (G = null, '');
-  const sections = l.sections.map((s, i) => sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world && !(G && G.type === 'map') ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).filter(v => !(G && G.type === 'dg' && G.v === v)).map(diagram).join('') : '') + (i === 0 ? teamStrip(cid, l) + headStrip(l) : ''));
+  const words = l.sections.reduce((n, s) => n + s.p.join(' ').split(/\s+/).length, 0);
+  const mq = words > 350 && l.sections.length >= 4 ? l.questions.find(q => q.type === 'short' && (q.choices || []).length >= 2 && q.a.length <= 60) : null;
+  const midAt = mq ? Math.floor(l.sections.length / 2) : -1;
+  const midq = mq ? `<aside class="midq" aria-label="Quick check"><p class="midlab">Quick check, not scored</p><p class="q">${esc(mq.q)}</p><div class="opts">${shuffle([mq.a, ...mq.choices.slice(0, 3)]).map(o => `<button class="opt" data-ok="${o === mq.a ? 1 : 0}" onclick="SN.midq(this)">${esc(o)}</button>`).join('')}</div><p class="midwhy" hidden>${esc(mq.why || '')}</p></aside>` : '';
+  const sections = l.sections.map((s, i) => (i === midAt ? midq : '') + sec(s, i) + (i === 0 ? (vis('photo').length ? vis('photo').map(photo).join('') : '') + (flagsInFacts ? '' : vis('flags').map(v => flagsGrid(v.arg)).join('')) + vis('cmap').map(v => cmap(v.arg, l.title)).join('') : i === 1 ? (world && !(G && G.type === 'map') ? vis('map').map(v => worldMap(world, v.arg)).join('') : '') + vis('econ').map(v => econChart(v.arg)).join('') + ['numline', 'fracbar', 'array', 'shape'].flatMap(k => vis(k)).map(v => mathVisual(v.kind, v.arg)).join('') : i === 2 ? vis('tree').map(v => tree(ref, v.arg)).join('') : '') + (i === Math.min(1, l.sections.length - 1) ? DKINDS.flatMap(k => vis(k)).filter(v => !(G && G.type === 'dg' && G.v === v)).map(diagram).join('') : '') + (i === 0 ? teamStrip(cid, l) + headStrip(l) : ''));
   const br = l.bridge ? l.bridge.split('/') : null, brc = br && course(br[0]);
   L = { c, l, cid, lid, step: 'read' };
   page('courses', `<article class="lesson" style="--accent:${acc(c.accent)}"><nav class="lcrumb" aria-label="Where you are"><a href="#/c/${cid}">${esc(c.title)}</a><span>${esc(unit.title)}</span></nav>
   <div class="lstrip" aria-label="Lesson ${idx + 1} of ${c.lessons.length}">${c.lessons.filter(x => x.unit === l.unit).map(x => `<a href="#/c/${cid}/${x.id}" class="${x.id === lid ? 'here' : passed(cid, x.id) ? 'on' : ''}" title="${esc(x.title)}"></a>`).join('')}<span class="lcount">Lesson ${idx + 1} of ${c.lessons.length}</span></div>
-  <h1>${esc(l.title)}</h1>${course(cid) && course(cid).merged ? `<p class="note">This is an old course. Its lessons now live in <a href="#/c/${finalId(cid)}">${esc((course(finalId(cid)) || {}).title || 'a newer course')}</a>, with photos, maps and better questions.</p>` : ''}${audioBar()}${l.when.label ? `<p class="muted when"><span class="when-date">${esc(l.when.label)}</span><a class="when-link" href="#/timeline/${cid}">See it on the timeline <span aria-hidden="true">→</span></a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
+  <h1>${esc(l.title)}</h1>${l.summary ? `<p class="lsum">${esc(l.summary)}</p>` : ''}${course(cid) && course(cid).merged ? `<p class="note">This is an old course. Its lessons now live in <a href="#/c/${finalId(cid)}">${esc((course(finalId(cid)) || {}).title || 'a newer course')}</a>, with photos, maps and better questions.</p>` : ''}${audioBar()}${l.when.label ? `<p class="muted when"><span class="when-date">${esc(l.when.label)}</span><a class="when-link" href="#/timeline/${cid}">See it on the timeline <span aria-hidden="true">→</span></a></p>` : ''}${passed(cid, lid) ? '<p class="badge">You passed this lesson</p>' : ''}
   ${gfig ? `<div class="gwrap">${gfig}${sections.join('')}</div>` : sections.join('')}
+  ${(l.recap || []).length || kterms.length ? `<section class="recap" aria-label="Now you know">${(l.recap || []).length ? `<h2>Now you know</h2><ul>${l.recap.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${kterms.length ? `<p class="kterms"><span>Key terms</span> ${kterms.map(esc).join(' · ')}</p>` : ''}</section>` : ''}
   ${vis('links').length ? links(c, l) : ''}
   ${(l.sources || []).length ? `<aside class="srcs"><h3>Checked against</h3><ul>${l.sources.map(x => `<li><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a></li>`).join('')}</ul></aside>` : ''}
   ${ppl.length ? `<aside class="people"><h3>People in this lesson</h3><div class="chips">${ppl.map(p => `<a href="#/people/${cid}/${encodeURIComponent(p.name)}">${esc(p.name)}</a>`).join('')}</div></aside>` : ''}
@@ -723,7 +734,7 @@ function unitCards(c) {
 
 // ---------- Guided visuals: one picture that lights up the part each paragraph is about ----------
 let G = null, GOBS = null;
-const FACTRE = /^([^:]{2,60}): (.+)$/;
+const FACTRE = /^(?!Example: )([^:]{2,60}): (.+)$/;
 function guideFig(v, l) {
   const a = v.arg || {}, sc = SCENES[a.scene]; if (!sc) { G = null; return ''; }
   const steps = (a.steps || []).map(x => ({ ...x, r: x.r.filter(r => sc.regions[r] || (sc.spots || {})[r]) })).filter(x => x.r.length);

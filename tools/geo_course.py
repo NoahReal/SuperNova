@@ -73,7 +73,15 @@ def write(unit, lid, title, visuals, sections, qs, explain):
     open(os.path.join(OUT, f'{N[unit]}-{lid}.md'), 'w').write('\n'.join(fm + body) + '\n## Questions\n\n' + '\n\n'.join(qb) + '\n')
 
 def others(c, pool, k=3):
-    p = [x for x in pool if x['n'] != c['n']]; random.shuffle(p); return [x['n'] for x in p[:k]]
+    """Wrong answers that are worth thinking about: neighbours first, then the same subregion, then the rest of the pool. No repeats."""
+    seen, tiers = {c['n']}, [[], [], []]
+    nbs = set(nb(c)) if c.get('borders') else set()
+    for x in pool:
+        if x['n'] in seen: continue
+        seen.add(x['n']); tiers[0 if x['n'] in nbs else 1 if x['sub'] == c['sub'] else 2].append(x)
+    out = []
+    for t in tiers: random.shuffle(t); out += t
+    return [x['n'] for x in out[:k]]
 def flagvis(cs): return 'flags:' + ';'.join(f"{c['cc']}={c['n']}" for c in cs)
 def mapvis(cs): return 'map:' + ' ; '.join(c['n'] for c in cs if c['map'])
 
@@ -137,10 +145,11 @@ for uid, uname, subs in UNITS:
             pool = [c for c in C if c['reg'] == REG[uid]]
             qs = []
             for c in g:
-                qs.append({'q': "Which country's flag is this?", 'flag': c['cc'], 'a': c['n'], 'also': ALSO.get(c['n']), 'ch': others(c, g + pool), 'why': f"This is the flag of {c['n']}."})
+                qs.append({'q': "Which country's flag is this?", 'flag': c['cc'], 'a': c['n'], 'also': ALSO.get(c['n']), 'ch': others(c, g + pool), 'why': f"That's the flag of {c['n']}, in {c['sub']}; its capital is {c['cap']}." if c['cap'] != 'none' else f"That's the flag of {c['n']}, in {c['sub']}."})
                 if c['cap'] != 'none':
-                    caps = [x['cap'] for x in pool if x['cap'] not in ('none', c['cap'])]; random.shuffle(caps)
-                    qs.append({'q': f"What is the capital of {c['n']}?", 'a': c['cap'], 'ch': caps[:3], 'why': f"{c['cap']} is the capital of {c['n']}."})
+                    near = [x['cap'] for x in pool if x['cap'] not in ('none', c['cap']) and x['sub'] == c['sub']]; far = [x['cap'] for x in pool if x['cap'] not in ('none', c['cap']) and x['sub'] != c['sub']]
+                    random.shuffle(near); random.shuffle(far); caps = near + far
+                    qs.append({'q': f"What is the capital of {c['n']}?", 'a': c['cap'], 'ch': caps[:3], 'why': f"{c['cap']} is the capital of {c['n']}, in {c['sub']}. {where(c)}"})
             for c in [x for x in g if x['map']][:3]:
                 qs.append({'q': 'Which country is highlighted on the map?', 'map': c['n'], 'a': c['n'], 'also': ALSO.get(c['n']), 'ch': others(c, g + pool), 'why': where(c)})
             if len(g) >= 3:
@@ -158,7 +167,7 @@ def pattern(unit, lid, title, full, why, idea, qname, explain):
     rest = [x for x in C if x['n'] not in {c['n'] for c in full}]
     for c in cs[:5]:
         qs.append({'q': 'Which country is highlighted on the map?' if c['map'] else "Which country's flag is this?", **({'map': c['n']} if c['map'] else {'flag': c['cc']}),
-                   'a': c['n'], 'also': ALSO.get(c['n']), 'ch': others(c, cs + rest[:0] + cs), 'why': f"{c['n']}. {where(c)}"})
+                   'a': c['n'], 'also': ALSO.get(c['n']), 'ch': others(c, cs + [x for x in C if x['sub'] == c['sub']]), 'why': f"{c['n']}. {where(c)}"})
     odd = random.choice(rest)
     if len(cs) >= 3: qs.append({'q': f"Which of these does NOT belong in this lesson's group: {lst(sorted([cs[1]['n'], cs[2]['n'], odd['n']]))}?", 'a': odd['n'], 'ch': [cs[1]['n'], cs[2]['n']], 'why': f"{odd['n']} is not one of them; {cs[1]['n']} and {cs[2]['n']} are."})
     write(unit, lid, title, [flagvis(cs), mapvis(cs), 'links'], [('Why it matters', [why]), ('The basic idea', [idea]), ('How it works', [where(c) for c in cs[:6]]), ('Going deeper', deeper),

@@ -61,42 +61,42 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: Brazil
 A: Brazil
-Choices: Timor-Leste ; Angola ; Guinea-Bissau
+Choices: Peru ; Paraguay ; Colombia
 Why: Brazil. Brazil borders Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay and Venezuela.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Angola
 A: Angola
-Choices: Equatorial Guinea ; Portugal ; Guinea-Bissau
+Choices: Equatorial Guinea ; Central African Republic ; Cameroon
 Why: Angola. Angola borders the Republic of the Congo, the Democratic Republic of the Congo, Zambia and Namibia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Mozambique
 A: Mozambique
-Choices: Cabo Verde ; Brazil ; Timor-Leste
+Choices: Tanzania ; Malawi ; Zambia
 Why: Mozambique. Mozambique borders Malawi, South Africa, Eswatini, Tanzania, Zambia and Zimbabwe.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Portugal
 A: Portugal
-Choices: Brazil ; Cabo Verde ; Guinea-Bissau
+Choices: Spain ; Vatican City ; Andorra
 Why: Portugal. Portugal borders Spain.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Guinea-Bissau
 A: Guinea-Bissau
-Choices: Angola ; Equatorial Guinea ; Brazil
+Choices: Guinea ; Senegal ; Cabo Verde
 Why: Guinea-Bissau. Guinea-Bissau borders Guinea and Senegal.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Angola, Cameroon and Mozambique?
-A: Cameroon
+Q: Which of these does NOT belong in this lesson's group: Angola, Mozambique and Thailand?
+A: Thailand
 Choices: Angola ; Mozambique
-Why: Cameroon is not one of them; Angola and Mozambique are.
+Why: Thailand is not one of them; Angola and Mozambique are.
 
 Type: explain
 Q: Why is Portuguese spoken in so many countries?

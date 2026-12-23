@@ -31,86 +31,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: es
 A: Spain
-Choices: Russia ; Italy ; Croatia
-Why: This is the flag of Spain.
+Choices: Andorra ; France ; Portugal
+Why: That's the flag of Spain, in Southern Europe; its capital is Madrid.
 
 Type: short
 Q: What is the capital of Spain?
 A: Madrid
-Choices: Tallinn ; Ljubljana ; Amsterdam
-Why: Madrid is the capital of Spain.
+Choices: Nicosia ; City of San Marino ; Valletta
+Why: Madrid is the capital of Spain, in Southern Europe. Spain borders Andorra, France, Portugal and Morocco.
 
 Type: short
 Q: Which country's flag is this?
 Flag: it
 A: Italy
-Choices: Latvia ; Slovenia ; Kosovo
-Why: This is the flag of Italy.
+Choices: Switzerland ; San Marino ; Austria
+Why: That's the flag of Italy, in Southern Europe; its capital is Rome.
 
 Type: short
 Q: What is the capital of Italy?
 A: Rome
-Choices: Budapest ; London ; City of San Marino
-Why: Rome is the capital of Italy.
+Choices: Madrid ; Vatican City ; Andorra la Vella
+Why: Rome is the capital of Italy, in Southern Europe. Italy borders Austria, France, San Marino, Slovenia, Switzerland and the Vatican City.
 
 Type: short
 Q: Which country's flag is this?
 Flag: gr
 A: Greece
-Choices: Italy ; Italy ; Russia
-Why: This is the flag of Greece.
+Choices: North Macedonia ; Bulgaria ; Albania
+Why: That's the flag of Greece, in Southern Europe; its capital is Athens.
 
 Type: short
 Q: What is the capital of Greece?
 A: Athens
-Choices: Bratislava ; Pristina ; Chișinău
-Why: Athens is the capital of Greece.
+Choices: Valletta ; City of San Marino ; Vatican City
+Why: Athens is the capital of Greece, in Southern Europe. Greece borders Albania, Bulgaria, Turkey (Türkiye) and North Macedonia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: pt
 A: Portugal
-Choices: Hungary ; Liechtenstein ; Romania
-Why: This is the flag of Portugal.
+Choices: Spain ; San Marino ; Italy
+Why: That's the flag of Portugal, in Southern Europe; its capital is Lisbon.
 
 Type: short
 Q: What is the capital of Portugal?
 A: Lisbon
-Choices: Tirana ; Bucharest ; Moscow
-Why: Lisbon is the capital of Portugal.
+Choices: Madrid ; Athens ; City of San Marino
+Why: Lisbon is the capital of Portugal, in Southern Europe. Portugal borders Spain.
 
 Type: short
 Q: Which country's flag is this?
 Flag: cy
 A: Cyprus
-Choices: Estonia ; Greece ; Germany
-Why: This is the flag of Cyprus.
+Choices: San Marino ; Spain ; Vatican City
+Why: That's the flag of Cyprus, in Southern Europe; its capital is Nicosia.
 
 Type: short
 Q: What is the capital of Cyprus?
 A: Nicosia
-Choices: Vatican City ; Belgrade ; Vienna
-Why: Nicosia is the capital of Cyprus.
+Choices: Lisbon ; Vatican City ; Andorra la Vella
+Why: Nicosia is the capital of Cyprus, in Southern Europe. Cyprus shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Spain
 A: Spain
-Choices: Portugal ; Croatia ; Cyprus
+Choices: France ; Andorra ; Portugal
 Why: Spain borders Andorra, France, Portugal and Morocco.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Italy
 A: Italy
-Choices: Kosovo ; Hungary ; Finland
+Choices: France ; San Marino ; Austria
 Why: Italy borders Austria, France, San Marino, Slovenia, Switzerland and the Vatican City.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Greece
 A: Greece
-Choices: Italy ; Sweden ; Norway
+Choices: North Macedonia ; Bulgaria ; Albania
 Why: Greece borders Albania, Bulgaria, Turkey (Türkiye) and North Macedonia.
 
 Type: order

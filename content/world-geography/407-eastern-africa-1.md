@@ -31,86 +31,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: et
 A: Ethiopia
-Choices: Nigeria ; Equatorial Guinea ; Comoros
-Why: This is the flag of Ethiopia.
+Choices: Eritrea ; Sudan ; Kenya
+Why: That's the flag of Ethiopia, in Eastern Africa; its capital is Addis Ababa.
 
 Type: short
 Q: What is the capital of Ethiopia?
 A: Addis Ababa
-Choices: Khartoum ; Lusaka ; Abuja
-Why: Addis Ababa is the capital of Ethiopia.
+Choices: Dodoma ; Kampala ; Lilongwe
+Why: Addis Ababa is the capital of Ethiopia, in Eastern Africa. Ethiopia is landlocked, with no coastline, and borders Djibouti, Eritrea, Kenya, Somalia, South Sudan and Sudan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: tz
 A: Tanzania
-Choices: Ghana ; Seychelles ; Equatorial Guinea
-Why: This is the flag of Tanzania.
+Choices: Mozambique ; Burundi ; Kenya
+Why: That's the flag of Tanzania, in Eastern Africa; its capital is Dodoma.
 
 Type: short
 Q: What is the capital of Tanzania?
 A: Dodoma
-Choices: Djibouti ; Juba ; Mogadishu
-Why: Dodoma is the capital of Tanzania.
+Choices: Port Louis ; Gitega ; Victoria
+Why: Dodoma is the capital of Tanzania, in Eastern Africa. Tanzania borders Burundi, the Democratic Republic of the Congo, Kenya, Malawi, Mozambique, Rwanda, Uganda and Zambia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: mz
 A: Mozambique
-Choices: Somalia ; The Gambia ; Tanzania
-Why: This is the flag of Mozambique.
+Choices: Malawi ; Zambia ; Eswatini
+Why: That's the flag of Mozambique, in Eastern Africa; its capital is Maputo.
 
 Type: short
 Q: What is the capital of Mozambique?
 A: Maputo
-Choices: Cairo ; N'Djamena ; Djibouti
-Why: Maputo is the capital of Mozambique.
+Choices: Gitega ; Antananarivo ; Harare
+Why: Maputo is the capital of Mozambique, in Eastern Africa. Mozambique borders Malawi, South Africa, Eswatini, Tanzania, Zambia and Zimbabwe.
 
 Type: short
 Q: Which country's flag is this?
 Flag: zm
 A: Zambia
-Choices: South Africa ; Ethiopia ; Comoros
-Why: This is the flag of Zambia.
+Choices: Angola ; Namibia ; Mozambique
+Why: That's the flag of Zambia, in Eastern Africa; its capital is Lusaka.
 
 Type: short
 Q: What is the capital of Zambia?
 A: Lusaka
-Choices: Djibouti ; Praia ; Freetown
-Why: Lusaka is the capital of Zambia.
+Choices: Gitega ; Antananarivo ; Kigali
+Why: Lusaka is the capital of Zambia, in Eastern Africa. Zambia is landlocked, with no coastline, and borders Angola, Botswana, the Democratic Republic of the Congo, Malawi, Mozambique, Namibia, Tanzania and Zimbabwe.
 
 Type: short
 Q: Which country's flag is this?
 Flag: so
 A: Somalia
-Choices: Algeria ; Zambia ; Nigeria
-Why: This is the flag of Somalia.
+Choices: Kenya ; Ethiopia ; Djibouti
+Why: That's the flag of Somalia, in Eastern Africa; its capital is Mogadishu.
 
 Type: short
 Q: What is the capital of Somalia?
 A: Mogadishu
-Choices: Gaborone ; Dodoma ; Yamoussoukro
-Why: Mogadishu is the capital of Somalia.
+Choices: Lusaka ; Asmara ; Lilongwe
+Why: Mogadishu is the capital of Somalia, in Eastern Africa. Somalia borders Djibouti, Ethiopia and Kenya.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Ethiopia
 A: Ethiopia
-Choices: Niger ; Mali ; Eritrea
+Choices: South Sudan ; Eritrea ; Kenya
 Why: Ethiopia is landlocked, with no coastline, and borders Djibouti, Eritrea, Kenya, Somalia, South Sudan and Sudan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Tanzania
 A: Tanzania
-Choices: Togo ; South Sudan ; Algeria
+Choices: Malawi ; Uganda ; Zambia
 Why: Tanzania borders Burundi, the Democratic Republic of the Congo, Kenya, Malawi, Mozambique, Rwanda, Uganda and Zambia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Mozambique
 A: Mozambique
-Choices: Ethiopia ; Malawi ; Zimbabwe
+Choices: Zambia ; Zimbabwe ; Malawi
 Why: Mozambique borders Malawi, South Africa, Eswatini, Tanzania, Zambia and Zimbabwe.
 
 Type: order

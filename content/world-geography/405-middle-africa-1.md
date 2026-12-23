@@ -32,87 +32,87 @@ Q: Which country's flag is this?
 Flag: cd
 A: Democratic Republic of the Congo
 Also: DR Congo ; DRC ; Congo-Kinshasa
-Choices: Djibouti ; Sudan ; Tunisia
-Why: This is the flag of Democratic Republic of the Congo.
+Choices: Rwanda ; Tanzania ; Burundi
+Why: That's the flag of Democratic Republic of the Congo, in Middle Africa; its capital is Kinshasa.
 
 Type: short
 Q: What is the capital of Democratic Republic of the Congo?
 A: Kinshasa
-Choices: Kigali ; Niamey ; Addis Ababa
-Why: Kinshasa is the capital of Democratic Republic of the Congo.
+Choices: Bangui ; Yaoundé ; N'Djamena
+Why: Kinshasa is the capital of Democratic Republic of the Congo, in Middle Africa. Democratic Republic of the Congo borders Angola, Burundi, the Central African Republic, the Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda and Zambia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: td
 A: Chad
-Choices: Senegal ; Central African Republic ; Kenya
-Why: This is the flag of Chad.
+Choices: Niger ; Cameroon ; Libya
+Why: That's the flag of Chad, in Middle Africa; its capital is N'Djamena.
 
 Type: short
 Q: What is the capital of Chad?
 A: N'Djamena
-Choices: Dakar ; Banjul ; Lilongwe
-Why: N'Djamena is the capital of Chad.
+Choices: Bangui ; Luanda ; Juba
+Why: N'Djamena is the capital of Chad, in Middle Africa. Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ao
 A: Angola
-Choices: Guinea-Bissau ; The Gambia ; Nigeria
-Why: This is the flag of Angola.
+Choices: Namibia ; Zambia ; Republic of the Congo
+Why: That's the flag of Angola, in Middle Africa; its capital is Luanda.
 
 Type: short
 Q: What is the capital of Angola?
 A: Luanda
-Choices: Nouakchott ; Ciudad de la Paz ; Yamoussoukro
-Why: Luanda is the capital of Angola.
+Choices: Brazzaville ; Kinshasa ; Yaoundé
+Why: Luanda is the capital of Angola, in Middle Africa. Angola borders the Republic of the Congo, the Democratic Republic of the Congo, Zambia and Namibia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: cf
 A: Central African Republic
-Choices: Eswatini ; Rwanda ; Botswana
-Why: This is the flag of Central African Republic.
+Choices: Cameroon ; Chad ; Sudan
+Why: That's the flag of Central African Republic, in Middle Africa; its capital is Bangui.
 
 Type: short
 Q: What is the capital of Central African Republic?
 A: Bangui
-Choices: Maputo ; Porto-Novo ; Conakry
-Why: Bangui is the capital of Central African Republic.
+Choices: Juba ; Luanda ; Kinshasa
+Why: Bangui is the capital of Central African Republic, in Middle Africa. Central African Republic is landlocked, with no coastline, and borders Cameroon, Chad, the Democratic Republic of the Congo, the Republic of the Congo, South Sudan and Sudan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ss
 A: South Sudan
-Choices: Guinea ; Mali ; Madagascar
-Why: This is the flag of South Sudan.
+Choices: Uganda ; Sudan ; Ethiopia
+Why: That's the flag of South Sudan, in Middle Africa; its capital is Juba.
 
 Type: short
 Q: What is the capital of South Sudan?
 A: Juba
-Choices: Rabat ; Kinshasa ; Bangui
-Why: Juba is the capital of South Sudan.
+Choices: Libreville ; Ciudad de la Paz ; N'Djamena
+Why: Juba is the capital of South Sudan, in Middle Africa. South Sudan is landlocked, with no coastline, and borders the Central African Republic, the Democratic Republic of the Congo, Ethiopia, Kenya, Sudan and Uganda.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Democratic Republic of the Congo
 A: Democratic Republic of the Congo
 Also: DR Congo ; DRC ; Congo-Kinshasa
-Choices: Equatorial Guinea ; South Sudan ; Gabon
+Choices: South Sudan ; Angola ; Zambia
 Why: Democratic Republic of the Congo borders Angola, Burundi, the Central African Republic, the Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda and Zambia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Chad
 A: Chad
-Choices: Burkina Faso ; Uganda ; Mozambique
+Choices: Libya ; Niger ; Sudan
 Why: Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Angola
 A: Angola
-Choices: Lesotho ; Niger ; Burkina Faso
+Choices: Namibia ; Zambia ; Chad
 Why: Angola borders the Republic of the Congo, the Democratic Republic of the Congo, Zambia and Namibia.
 
 Type: order

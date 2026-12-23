@@ -41,14 +41,14 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: Bolivia
 A: Bolivia
-Choices: Paraguay ; Paraguay
+Choices: Peru ; Argentina ; Chile
 Why: Bolivia. Bolivia is landlocked, with no coastline, and borders Argentina, Brazil, Chile, Paraguay and Peru.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Paraguay
 A: Paraguay
-Choices: Bolivia ; Bolivia
+Choices: Brazil ; Bolivia ; Argentina
 Why: Paraguay. Paraguay is landlocked, with no coastline, and borders Argentina, Bolivia and Brazil.
 
 Type: explain

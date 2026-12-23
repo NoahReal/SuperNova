@@ -31,73 +31,73 @@ Type: short
 Q: Which country's flag is this?
 Flag: cm
 A: Cameroon
-Choices: Eritrea ; Senegal ; Sudan
-Why: This is the flag of Cameroon.
+Choices: Nigeria ; Equatorial Guinea ; Gabon
+Why: That's the flag of Cameroon, in Middle Africa; its capital is Yaoundé.
 
 Type: short
 Q: What is the capital of Cameroon?
 A: Yaoundé
-Choices: Kampala ; Luanda ; Windhoek
-Why: Yaoundé is the capital of Cameroon.
+Choices: Kinshasa ; Ciudad de la Paz ; N'Djamena
+Why: Yaoundé is the capital of Cameroon, in Middle Africa. Cameroon borders the Central African Republic, Chad, the Republic of the Congo, Equatorial Guinea, Gabon and Nigeria.
 
 Type: short
 Q: Which country's flag is this?
 Flag: cg
 A: Republic of the Congo
 Also: Congo ; Congo-Brazzaville
-Choices: Cameroon ; The Gambia ; Ethiopia
-Why: This is the flag of Republic of the Congo.
+Choices: Cameroon ; Gabon ; Angola
+Why: That's the flag of Republic of the Congo, in Middle Africa; its capital is Brazzaville.
 
 Type: short
 Q: What is the capital of Republic of the Congo?
 A: Brazzaville
-Choices: Ciudad de la Paz ; Lusaka ; Bamako
-Why: Brazzaville is the capital of Republic of the Congo.
+Choices: Kinshasa ; Luanda ; Yaoundé
+Why: Brazzaville is the capital of Republic of the Congo, in Middle Africa. Republic of the Congo borders Angola, Cameroon, the Central African Republic, the Democratic Republic of the Congo and Gabon.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ga
 A: Gabon
-Choices: Mali ; Togo ; Ghana
-Why: This is the flag of Gabon.
+Choices: Cameroon ; Equatorial Guinea ; Chad
+Why: That's the flag of Gabon, in Middle Africa; its capital is Libreville.
 
 Type: short
 Q: What is the capital of Gabon?
 A: Libreville
-Choices: Mogadishu ; Addis Ababa ; Cairo
-Why: Libreville is the capital of Gabon.
+Choices: Brazzaville ; Luanda ; São Tomé
+Why: Libreville is the capital of Gabon, in Middle Africa. Gabon borders Cameroon, the Republic of the Congo and Equatorial Guinea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: gq
 A: Equatorial Guinea
-Choices: Somalia ; Madagascar ; Eritrea
-Why: This is the flag of Equatorial Guinea.
+Choices: Cameroon ; Gabon ; Republic of the Congo
+Why: That's the flag of Equatorial Guinea, in Middle Africa; its capital is Ciudad de la Paz.
 
 Type: short
 Q: What is the capital of Equatorial Guinea?
 A: Ciudad de la Paz
-Choices: Lomé ; Luanda ; Nairobi
-Why: Ciudad de la Paz is the capital of Equatorial Guinea.
+Choices: N'Djamena ; Brazzaville ; Luanda
+Why: Ciudad de la Paz is the capital of Equatorial Guinea, in Middle Africa. Equatorial Guinea borders Cameroon and Gabon.
 
 Type: short
 Q: Which country's flag is this?
 Flag: st
 A: São Tomé and Príncipe
-Choices: The Gambia ; Togo ; Niger
-Why: This is the flag of São Tomé and Príncipe.
+Choices: Cameroon ; Angola ; Democratic Republic of the Congo
+Why: That's the flag of São Tomé and Príncipe, in Middle Africa; its capital is São Tomé.
 
 Type: short
 Q: What is the capital of São Tomé and Príncipe?
 A: São Tomé
-Choices: Ouagadougou ; Tunis ; Pretoria
-Why: São Tomé is the capital of São Tomé and Príncipe.
+Choices: Ciudad de la Paz ; Bangui ; Luanda
+Why: São Tomé is the capital of São Tomé and Príncipe, in Middle Africa. São Tomé and Príncipe shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Cameroon
 A: Cameroon
-Choices: Senegal ; Libya ; Côte d'Ivoire (Ivory Coast)
+Choices: Chad ; Nigeria ; Gabon
 Why: Cameroon borders the Central African Republic, Chad, the Republic of the Congo, Equatorial Guinea, Gabon and Nigeria.
 
 Type: short
@@ -105,14 +105,14 @@ Q: Which country is highlighted on the map?
 Map: Republic of the Congo
 A: Republic of the Congo
 Also: Congo ; Congo-Brazzaville
-Choices: Gabon ; Burundi ; Botswana
+Choices: Gabon ; Angola ; Cameroon
 Why: Republic of the Congo borders Angola, Cameroon, the Central African Republic, the Democratic Republic of the Congo and Gabon.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Gabon
 A: Gabon
-Choices: Mozambique ; Somalia ; Egypt
+Choices: Cameroon ; Equatorial Guinea ; São Tomé and Príncipe
 Why: Gabon borders Cameroon, the Republic of the Congo and Equatorial Guinea.
 
 Type: order

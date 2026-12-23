@@ -144,7 +144,7 @@ SPATS = {sid: {rid: list(zip(ws, _pats(ws))) for rid, ws in d.items()} for sid, 
 def best_spot(sid, txt):   # the position whose longest matching phrase is longest: "sharpshooting guard" beats "guard"
     hits = [(max(len(w) for w, pt in kp if pt.search(txt)), rid) for rid, kp in SPATS.get(sid, {}).items() if any(pt.search(txt) for _, pt in kp)]
     return [max(hits)[1]] if hits else []
-FACT = re.compile(r'^([^:]{2,60}): (.+)$')
+FACT = re.compile(r'^(?!Example: )([^:]{2,60}): (.+)$')
 
 def load_hand(path=os.path.join(ROOT, 'tools', 'guided.txt')):
     out = {}

@@ -31,86 +31,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: in
 A: India
-Choices: Bangladesh ; North Korea ; Armenia
-Why: This is the flag of India.
+Choices: Nepal ; Myanmar ; Pakistan
+Why: That's the flag of India, in Southern Asia; its capital is New Delhi.
 
 Type: short
 Q: What is the capital of India?
 A: New Delhi
-Choices: Tbilisi ; Muscat ; Jakarta
-Why: New Delhi is the capital of India.
+Choices: Islamabad ; Tehran ; Colombo
+Why: New Delhi is the capital of India, in Southern Asia. India borders Bangladesh, Bhutan, Myanmar, China, Nepal and Pakistan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ir
 A: Iran
-Choices: Sri Lanka ; Taiwan ; Bangladesh
-Why: This is the flag of Iran.
+Choices: Pakistan ; Azerbaijan ; Iraq
+Why: That's the flag of Iran, in Southern Asia; its capital is Tehran.
 
 Type: short
 Q: What is the capital of Iran?
 A: Tehran
-Choices: Singapore ; Beijing ; Manila
-Why: Tehran is the capital of Iran.
+Choices: Colombo ; Malé ; Thimphu
+Why: Tehran is the capital of Iran, in Southern Asia. Iran borders Afghanistan, Armenia, Azerbaijan, Iraq, Pakistan, Turkey (Türkiye) and Turkmenistan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: pk
 A: Pakistan
-Choices: Afghanistan ; Taiwan ; Laos
-Why: This is the flag of Pakistan.
+Choices: India ; Iran ; Afghanistan
+Why: That's the flag of Pakistan, in Southern Asia; its capital is Islamabad.
 
 Type: short
 Q: What is the capital of Pakistan?
 A: Islamabad
-Choices: Muscat ; Thimphu ; Bishkek
-Why: Islamabad is the capital of Pakistan.
+Choices: Colombo ; Malé ; Kathmandu
+Why: Islamabad is the capital of Pakistan, in Southern Asia. Pakistan borders Afghanistan, China, India and Iran.
 
 Type: short
 Q: Which country's flag is this?
 Flag: af
 A: Afghanistan
-Choices: Iran ; Kyrgyzstan ; Georgia
-Why: This is the flag of Afghanistan.
+Choices: Tajikistan ; Turkmenistan ; China
+Why: That's the flag of Afghanistan, in Southern Asia; its capital is Kabul.
 
 Type: short
 Q: What is the capital of Afghanistan?
 A: Kabul
-Choices: Kuala Lumpur ; Amman ; Jakarta
-Why: Kabul is the capital of Afghanistan.
+Choices: Malé ; Colombo ; Kathmandu
+Why: Kabul is the capital of Afghanistan, in Southern Asia. Afghanistan is landlocked, with no coastline, and borders Iran, Pakistan, Turkmenistan, Uzbekistan, Tajikistan and China.
 
 Type: short
 Q: Which country's flag is this?
 Flag: bd
 A: Bangladesh
-Choices: Maldives ; Azerbaijan ; Pakistan
-Why: This is the flag of Bangladesh.
+Choices: Myanmar ; India ; Nepal
+Why: That's the flag of Bangladesh, in Southern Asia; its capital is Dhaka.
 
 Type: short
 Q: What is the capital of Bangladesh?
 A: Dhaka
-Choices: Kuala Lumpur ; Kuwait City ; Baku
-Why: Dhaka is the capital of Bangladesh.
+Choices: Thimphu ; Malé ; Tehran
+Why: Dhaka is the capital of Bangladesh, in Southern Asia. Bangladesh borders Myanmar and India.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: India
 A: India
-Choices: Indonesia ; Iraq ; Bahrain
+Choices: Myanmar ; Bhutan ; Bangladesh
 Why: India borders Bangladesh, Bhutan, Myanmar, China, Nepal and Pakistan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Iran
 A: Iran
-Choices: Kuwait ; Iraq ; Israel
+Choices: Armenia ; Turkey (Türkiye) ; Afghanistan
 Why: Iran borders Afghanistan, Armenia, Azerbaijan, Iraq, Pakistan, Turkey (Türkiye) and Turkmenistan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Pakistan
 A: Pakistan
-Choices: Japan ; Timor-Leste ; Syria
+Choices: Iran ; Afghanistan ; China
 Why: Pakistan borders Afghanistan, China, India and Iran.
 
 Type: order

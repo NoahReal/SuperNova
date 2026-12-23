@@ -62,42 +62,42 @@ Q: Which country is highlighted on the map?
 Map: Vatican City
 A: Vatican City
 Also: Vatican ; Holy See
-Choices: San Marino ; Liechtenstein ; San Marino
+Choices: Italy ; Cyprus ; Malta
 Why: Vatican City. Vatican City is landlocked, with no coastline, and borders Italy.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Monaco
 A: Monaco
-Choices: Saint Kitts and Nevis ; Vatican City ; San Marino
+Choices: France ; Liechtenstein ; Switzerland
 Why: Monaco. Monaco borders France.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Nauru
 A: Nauru
-Choices: Saint Kitts and Nevis ; San Marino ; Tuvalu
+Choices: Kiribati ; Marshall Islands ; Micronesia
 Why: Nauru. Nauru has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: tv
 A: Tuvalu
-Choices: San Marino ; Nauru ; San Marino
+Choices: Tonga ; Samoa ; Monaco
 Why: Tuvalu. Tuvalu shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: San Marino
 A: San Marino
-Choices: Monaco ; Vatican City ; Liechtenstein
+Choices: Italy ; Vatican City ; Portugal
 Why: San Marino. San Marino is landlocked, with no coastline, and borders Italy.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Monaco, Nauru and South Korea?
-A: South Korea
+Q: Which of these does NOT belong in this lesson's group: Monaco, Nauru and Turkey (Türkiye)?
+A: Turkey (Türkiye)
 Choices: Monaco ; Nauru
-Why: South Korea is not one of them; Monaco and Nauru are.
+Why: Turkey (Türkiye) is not one of them; Monaco and Nauru are.
 
 Type: explain
 Q: What do the smallest countries have in common?

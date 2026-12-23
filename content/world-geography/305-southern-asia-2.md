@@ -29,73 +29,73 @@ Type: short
 Q: Which country's flag is this?
 Flag: np
 A: Nepal
-Choices: Qatar ; Georgia ; Laos
-Why: This is the flag of Nepal.
+Choices: China ; India ; Sri Lanka
+Why: That's the flag of Nepal, in Southern Asia; its capital is Kathmandu.
 
 Type: short
 Q: What is the capital of Nepal?
 A: Kathmandu
-Choices: Baghdad ; Riyadh ; Taipei
-Why: Kathmandu is the capital of Nepal.
+Choices: Malé ; Thimphu ; Tehran
+Why: Kathmandu is the capital of Nepal, in Southern Asia. Nepal is landlocked, with no coastline, and borders China and India.
 
 Type: short
 Q: Which country's flag is this?
 Flag: lk
 A: Sri Lanka
-Choices: Singapore ; Indonesia ; Bhutan
-Why: This is the flag of Sri Lanka.
+Choices: India ; Iran ; Pakistan
+Why: That's the flag of Sri Lanka, in Southern Asia; its capital is Colombo.
 
 Type: short
 Q: What is the capital of Sri Lanka?
 A: Colombo
-Choices: Ankara ; Manama ; Bandar Seri Begawan
-Why: Colombo is the capital of Sri Lanka.
+Choices: Tehran ; Malé ; Kabul
+Why: Colombo is the capital of Sri Lanka, in Southern Asia. Sri Lanka borders India.
 
 Type: short
 Q: Which country's flag is this?
 Flag: bt
 A: Bhutan
-Choices: Turkmenistan ; Kazakhstan ; Turkey (Türkiye)
-Why: This is the flag of Bhutan.
+Choices: India ; China ; Nepal
+Why: That's the flag of Bhutan, in Southern Asia; its capital is Thimphu.
 
 Type: short
 Q: What is the capital of Bhutan?
 A: Thimphu
-Choices: Tashkent ; Pyongyang ; Manama
-Why: Thimphu is the capital of Bhutan.
+Choices: Tehran ; Kathmandu ; New Delhi
+Why: Thimphu is the capital of Bhutan, in Southern Asia. Bhutan is landlocked, with no coastline, and borders China and India.
 
 Type: short
 Q: Which country's flag is this?
 Flag: mv
 A: Maldives
-Choices: Vietnam ; Sri Lanka ; Myanmar
-Why: This is the flag of Maldives.
+Choices: Iran ; Nepal ; Afghanistan
+Why: That's the flag of Maldives, in Southern Asia; its capital is Malé.
 
 Type: short
 Q: What is the capital of Maldives?
 A: Malé
-Choices: Tbilisi ; Beijing ; Abu Dhabi
-Why: Malé is the capital of Maldives.
+Choices: Kabul ; Thimphu ; Kathmandu
+Why: Malé is the capital of Maldives, in Southern Asia. Maldives has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Nepal
 A: Nepal
-Choices: Myanmar ; Tajikistan ; Yemen
+Choices: China ; India ; Bangladesh
 Why: Nepal is landlocked, with no coastline, and borders China and India.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Sri Lanka
 A: Sri Lanka
-Choices: Mongolia ; Oman ; Bahrain
+Choices: India ; Afghanistan ; Maldives
 Why: Sri Lanka borders India.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Bhutan
 A: Bhutan
-Choices: Timor-Leste ; Saudi Arabia ; Israel
+Choices: India ; China ; Iran
 Why: Bhutan is landlocked, with no coastline, and borders China and India.
 
 Type: order

@@ -18,6 +18,25 @@ MAKES = re.compile(r'^In two to four sentences of your own, explain what makes (
 COMPARE = re.compile(r'^Compare (.+?) and (.+?)\. What is each one, and what is the key difference between them\?$', re.I)
 PICTURE = 'The picture shows one of the ideas from this lesson. Which one?'
 
+IDENT = re.compile(r'^(.+?)\s*\.?\s*Which ([a-z ]+?) is this\?$')
+def VAGUE(q):
+    """A "which player is this?" clue too thin to pin one answer down ("Strong, sharpshooting guard.")."""
+    m = IDENT.match(q['q'].strip())
+    return bool(m) and len(re.findall(r"[\w'-]+", m.group(1))) < 6
+
+def because(q, l):
+    """A reason for the answer: the lesson's own sentence that says it."""
+    a = str(q.get('a') or '').strip()
+    if len(a) < 3: return ''
+    key = re.sub(r'\s*\(.*?\)', '', a).lower()
+    for sec in l['sections']:
+        for p in sec['p']:
+            if p.startswith('In this lesson') or key not in p.lower(): continue
+            for x in re.split(r'(?<=[.!?])\s+(?=[A-Z])', p):
+                if key in x.lower() and x.strip().rstrip('.') .lower() != q['q'].strip().rstrip('?').lower():
+                    return x.strip() if x.strip().endswith(('.', '!', '?')) else x.strip() + '.'
+    return ''
+
 def pick(key, options):
     return options[zlib.crc32(key.encode()) % len(options)]
 
@@ -89,6 +108,10 @@ def polish(lessons, cid):
         if best:
             best[2]['q'] = re.sub(r'\?\.', '?', best[1]); keep.append(best[2])
         keep.sort(key=lambda q: q['k'])
+        vague = [q for q in keep if VAGUE(q)]
+        if len(keep) - len(vague) >= 3: keep = [q for q in keep if q not in vague]
+        for q in keep:
+            if not (q.get('why') or '').strip() and q['type'] in ('short', 'recall'): q['why'] = because(q, l)
         l['questions'] = keep
 
 def repeats(courses, limit=5):
@@ -106,3 +129,30 @@ def repeats(courses, limit=5):
                         if ':' in x[:60] and len(re.findall(r'\b[a-z][a-z]+\b', shape.split(':', 1)[1])) < 5: continue   # a data row ("Zambia: capital Lusaka, ...")
                         e = seen.setdefault(shape, [0, x, set()]); e[0] += 1; e[2].add(cid)
     return sorted(((n, ex, sorted(cs)) for n, ex, cs in seen.values() if n > limit), reverse=True)
+
+def factline(t):
+    """A "Name: fact" line rather than a sentence: the part before the colon is just a name."""
+    m = re.match(r'^([^.]{1,60}): ', t)
+    return bool(m) and not [w for w in re.findall(r'\b[a-z]{3,}\b', m.group(1)) if w not in ('the', 'and', 'for', 'from')]
+
+def summary(l, meta_summary=''):
+    """The lesson's point in one sentence, shown under its title: written by hand when there is one,
+    otherwise the first sentence of The basic idea when that reads as a real sentence (not a "Name: fact" line)."""
+    if meta_summary: return meta_summary.strip()
+    sec = next((x for x in l['sections'] if x['h'] in ('The basic idea', 'The idea')), None)
+    if not sec or not sec['p']: return ''
+    first = re.split(r'(?<=[.!?])\s+(?=[A-Z])', sec['p'][0].strip())[0]
+    if len(first.split()) < 8 or len(first) > 220 or factline(first) or first.startswith('In this lesson') or first.endswith('?'): return ''
+    return first
+
+def recap(l):
+    """3 to 5 points for "Now you know": the first sentence of each teaching section, in order."""
+    out = []
+    for sec in l['sections']:
+        if sec['h'] in ('Why it matters', 'In context', 'Questions') or not sec['p']: continue
+        for p in sec['p']:
+            if p.startswith(('In this lesson', 'Example: ')) or factline(p): continue
+            first = re.split(r'(?<=[.!?])\s+(?=[A-Z])', p.strip())[0]
+            if 5 <= len(first.split()) <= 40 and not first.endswith('?') and first not in out: out.append(first)
+            break
+    return out[:5] if len(out) >= 3 else []

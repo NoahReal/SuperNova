@@ -46,86 +46,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: cu
 A: Cuba
-Choices: Barbados ; United States ; Canada
-Why: This is the flag of Cuba.
+Choices: Antigua and Barbuda ; Jamaica ; Dominican Republic
+Why: That's the flag of Cuba, in Caribbean; its capital is Havana.
 
 Type: short
 Q: What is the capital of Cuba?
 A: Havana
-Choices: Basseterre ; Castries ; Lima
-Why: Havana is the capital of Cuba.
+Choices: Nassau ; Basseterre ; Kingston
+Why: Havana is the capital of Cuba, in Caribbean. Cuba is an island nation, with no land borders.
 
 Type: short
 Q: Which country's flag is this?
 Flag: do
 A: Dominican Republic
-Choices: Paraguay ; Bolivia ; Argentina
-Why: This is the flag of Dominican Republic.
+Choices: Haiti ; Saint Vincent and the Grenadines ; Antigua and Barbuda
+Why: That's the flag of Dominican Republic, in Caribbean; its capital is Santo Domingo.
 
 Type: short
 Q: What is the capital of Dominican Republic?
 A: Santo Domingo
-Choices: Brasília ; Asunción ; Caracas
-Why: Santo Domingo is the capital of Dominican Republic.
+Choices: Kingstown ; Castries ; Saint John's
+Why: Santo Domingo is the capital of Dominican Republic, in Caribbean. Dominican Republic borders Haiti.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ht
 A: Haiti
-Choices: Honduras ; Cuba ; Costa Rica
-Why: This is the flag of Haiti.
+Choices: Dominica ; Saint Vincent and the Grenadines ; Saint Kitts and Nevis
+Why: That's the flag of Haiti, in Caribbean; its capital is Port-au-Prince.
 
 Type: short
 Q: What is the capital of Haiti?
 A: Port-au-Prince
-Choices: Santo Domingo ; Nassau ; San Salvador
-Why: Port-au-Prince is the capital of Haiti.
+Choices: Bridgetown ; Kingston ; Castries
+Why: Port-au-Prince is the capital of Haiti, in Caribbean. Haiti borders the Dominican Republic.
 
 Type: short
 Q: Which country's flag is this?
 Flag: bs
 A: Bahamas
-Choices: Saint Lucia ; Canada ; Dominica
-Why: This is the flag of Bahamas.
+Choices: Haiti ; Antigua and Barbuda ; Dominican Republic
+Why: That's the flag of Bahamas, in Caribbean; its capital is Nassau.
 
 Type: short
 Q: What is the capital of Bahamas?
 A: Nassau
-Choices: Santiago ; Castries ; Paramaribo
-Why: Nassau is the capital of Bahamas.
+Choices: Castries ; Havana ; Saint John's
+Why: Nassau is the capital of Bahamas, in Caribbean. Bahamas is an island nation, with no land borders.
 
 Type: short
 Q: Which country's flag is this?
 Flag: jm
 A: Jamaica
-Choices: Mexico ; Bahamas ; Saint Vincent and the Grenadines
-Why: This is the flag of Jamaica.
+Choices: Dominican Republic ; Antigua and Barbuda ; Dominica
+Why: That's the flag of Jamaica, in Caribbean; its capital is Kingston.
 
 Type: short
 Q: What is the capital of Jamaica?
 A: Kingston
-Choices: Santiago ; Tegucigalpa ; Port of Spain
-Why: Kingston is the capital of Jamaica.
+Choices: Bridgetown ; Basseterre ; Saint John's
+Why: Kingston is the capital of Jamaica, in Caribbean. Jamaica is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Cuba
 A: Cuba
-Choices: Guatemala ; Dominica ; Antigua and Barbuda
+Choices: Bahamas ; Grenada ; Barbados
 Why: Cuba is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Dominican Republic
 A: Dominican Republic
-Choices: El Salvador ; Canada ; Uruguay
+Choices: Haiti ; Saint Kitts and Nevis ; Trinidad and Tobago
 Why: Dominican Republic borders Haiti.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Haiti
 A: Haiti
-Choices: Jamaica ; Jamaica ; Saint Lucia
+Choices: Bahamas ; Trinidad and Tobago ; Antigua and Barbuda
 Why: Haiti borders the Dominican Republic.
 
 Type: order

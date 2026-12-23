@@ -33,99 +33,99 @@ Type: short
 Q: Which country's flag is this?
 Flag: cn
 A: China
-Choices: Yemen ; Maldives ; Singapore
-Why: This is the flag of China.
+Choices: Kyrgyzstan ; India ; Nepal
+Why: That's the flag of China, in Eastern Asia; its capital is Beijing.
 
 Type: short
 Q: What is the capital of China?
 A: Beijing
-Choices: Dushanbe ; Manama ; Tokyo
-Why: Beijing is the capital of China.
+Choices: Tokyo ; Seoul ; Ulan Bator
+Why: Beijing is the capital of China, in Eastern Asia. China borders Afghanistan, Bhutan, Myanmar, India, Kazakhstan, Nepal, North Korea, Kyrgyzstan, Laos, Mongolia, Pakistan, Russia, Tajikistan and Vietnam.
 
 Type: short
 Q: Which country's flag is this?
 Flag: mn
 A: Mongolia
-Choices: Japan ; Taiwan ; China
-Why: This is the flag of Mongolia.
+Choices: China ; Japan ; North Korea
+Why: That's the flag of Mongolia, in Eastern Asia; its capital is Ulan Bator.
 
 Type: short
 Q: What is the capital of Mongolia?
 A: Ulan Bator
-Choices: Kuwait City ; Bangkok ; Kabul
-Why: Ulan Bator is the capital of Mongolia.
+Choices: Beijing ; Taipei ; Pyongyang
+Why: Ulan Bator is the capital of Mongolia, in Eastern Asia. Mongolia is landlocked, with no coastline, and borders China and Russia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: jp
 A: Japan
-Choices: Turkey (Türkiye) ; Cambodia ; China
-Why: This is the flag of Japan.
+Choices: South Korea ; North Korea ; China
+Why: That's the flag of Japan, in Eastern Asia; its capital is Tokyo.
 
 Type: short
 Q: What is the capital of Japan?
 A: Tokyo
-Choices: Dushanbe ; Ashgabat ; Thimphu
-Why: Tokyo is the capital of Japan.
+Choices: Taipei ; Ulan Bator ; Seoul
+Why: Tokyo is the capital of Japan, in Eastern Asia. Japan has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: kp
 A: North Korea
-Choices: Qatar ; Pakistan ; Singapore
-Why: This is the flag of North Korea.
+Choices: South Korea ; China ; Japan
+Why: That's the flag of North Korea, in Eastern Asia; its capital is Pyongyang.
 
 Type: short
 Q: What is the capital of North Korea?
 A: Pyongyang
-Choices: Riyadh ; Taipei ; Sana'a
-Why: Pyongyang is the capital of North Korea.
+Choices: Seoul ; Ulan Bator ; Tokyo
+Why: Pyongyang is the capital of North Korea, in Eastern Asia. North Korea borders China, South Korea and Russia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: kr
 A: South Korea
-Choices: Japan ; Nepal ; China
-Why: This is the flag of South Korea.
+Choices: North Korea ; Mongolia ; China
+Why: That's the flag of South Korea, in Eastern Asia; its capital is Seoul.
 
 Type: short
 Q: What is the capital of South Korea?
 A: Seoul
-Choices: Phnom Penh ; Islamabad ; Tashkent
-Why: Seoul is the capital of South Korea.
+Choices: Beijing ; Taipei ; Pyongyang
+Why: Seoul is the capital of South Korea, in Eastern Asia. South Korea borders North Korea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: tw
 A: Taiwan
-Choices: Thailand ; Brunei ; Indonesia
-Why: This is the flag of Taiwan.
+Choices: Mongolia ; South Korea ; China
+Why: That's the flag of Taiwan, in Eastern Asia; its capital is Taipei.
 
 Type: short
 Q: What is the capital of Taiwan?
 A: Taipei
-Choices: Bandar Seri Begawan ; Seoul ; Doha
-Why: Taipei is the capital of Taiwan.
+Choices: Tokyo ; Pyongyang ; Ulan Bator
+Why: Taipei is the capital of Taiwan, in Eastern Asia. Taiwan shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: China
 A: China
-Choices: Tajikistan ; United Arab Emirates ; Japan
+Choices: Nepal ; Pakistan ; Mongolia
 Why: China borders Afghanistan, Bhutan, Myanmar, India, Kazakhstan, Nepal, North Korea, Kyrgyzstan, Laos, Mongolia, Pakistan, Russia, Tajikistan and Vietnam.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Mongolia
 A: Mongolia
-Choices: Bhutan ; Kazakhstan ; Armenia
+Choices: China ; Japan ; North Korea
 Why: Mongolia is landlocked, with no coastline, and borders China and Russia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Japan
 A: Japan
-Choices: Yemen ; Palestine ; Malaysia
+Choices: Taiwan ; Mongolia ; China
 Why: Japan has no land neighbours: every border is at sea.
 
 Type: order

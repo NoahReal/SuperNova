@@ -61,42 +61,42 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: Argentina
 A: Argentina
-Choices: Venezuela ; Bolivia ; Chile
+Choices: Brazil ; Chile ; Paraguay
 Why: Argentina. Argentina borders Bolivia, Brazil, Chile, Paraguay and Uruguay.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Mexico
 A: Mexico
-Choices: Bolivia ; Argentina ; Peru
+Choices: United States ; Canada ; Argentina
 Why: Mexico. Mexico borders Belize, Guatemala and the United States.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Peru
 A: Peru
-Choices: Mexico ; Mexico ; Argentina
+Choices: Colombia ; Chile ; Ecuador
 Why: Peru. Peru borders Bolivia, Brazil, Chile, Colombia and Ecuador.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Colombia
 A: Colombia
-Choices: Spain ; Bolivia ; Peru
+Choices: Venezuela ; Ecuador ; Peru
 Why: Colombia. Colombia borders Brazil, Ecuador, Panama, Peru and Venezuela.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Bolivia
 A: Bolivia
-Choices: Argentina ; Mexico ; Peru
+Choices: Brazil ; Peru ; Paraguay
 Why: Bolivia. Bolivia is landlocked, with no coastline, and borders Argentina, Brazil, Chile, Paraguay and Peru.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Fiji, Mexico and Peru?
-A: Fiji
+Q: Which of these does NOT belong in this lesson's group: Haiti, Mexico and Peru?
+A: Haiti
 Choices: Mexico ; Peru
-Why: Fiji is not one of them; Mexico and Peru are.
+Why: Haiti is not one of them; Mexico and Peru are.
 
 Type: explain
 Q: Why is Spanish spoken in so many countries?

@@ -31,86 +31,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: kz
 A: Kazakhstan
-Choices: Yemen ; Uzbekistan ; Turkmenistan
-Why: This is the flag of Kazakhstan.
+Choices: China ; Uzbekistan ; Kyrgyzstan
+Why: That's the flag of Kazakhstan, in Central Asia; its capital is Astana.
 
 Type: short
 Q: What is the capital of Kazakhstan?
 A: Astana
-Choices: Ulan Bator ; Naypyidaw ; Pyongyang
-Why: Astana is the capital of Kazakhstan.
+Choices: Dushanbe ; Ashgabat ; Bishkek
+Why: Astana is the capital of Kazakhstan, in Central Asia. Kazakhstan is landlocked, with no coastline, and borders China, Kyrgyzstan, Russia, Turkmenistan and Uzbekistan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: tm
 A: Turkmenistan
-Choices: Georgia ; Azerbaijan ; Uzbekistan
-Why: This is the flag of Turkmenistan.
+Choices: Iran ; Kazakhstan ; Afghanistan
+Why: That's the flag of Turkmenistan, in Central Asia; its capital is Ashgabat.
 
 Type: short
 Q: What is the capital of Turkmenistan?
 A: Ashgabat
-Choices: Thimphu ; Bangkok ; Islamabad
-Why: Ashgabat is the capital of Turkmenistan.
+Choices: Dushanbe ; Astana ; Bishkek
+Why: Ashgabat is the capital of Turkmenistan, in Central Asia. Turkmenistan is landlocked, with no coastline, and borders Afghanistan, Iran, Kazakhstan and Uzbekistan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: uz
 A: Uzbekistan
-Choices: Philippines ; Nepal ; North Korea
-Why: This is the flag of Uzbekistan.
+Choices: Kyrgyzstan ; Tajikistan ; Kazakhstan
+Why: That's the flag of Uzbekistan, in Central Asia; its capital is Tashkent.
 
 Type: short
 Q: What is the capital of Uzbekistan?
 A: Tashkent
-Choices: Hanoi ; Dushanbe ; Dhaka
-Why: Tashkent is the capital of Uzbekistan.
+Choices: Dushanbe ; Bishkek ; Astana
+Why: Tashkent is the capital of Uzbekistan, in Central Asia. Uzbekistan is landlocked, with no coastline, and borders Afghanistan, Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: kg
 A: Kyrgyzstan
-Choices: Turkmenistan ; Oman ; Azerbaijan
-Why: This is the flag of Kyrgyzstan.
+Choices: Tajikistan ; China ; Kazakhstan
+Why: That's the flag of Kyrgyzstan, in Central Asia; its capital is Bishkek.
 
 Type: short
 Q: What is the capital of Kyrgyzstan?
 A: Bishkek
-Choices: Ashgabat ; Thimphu ; Doha
-Why: Bishkek is the capital of Kyrgyzstan.
+Choices: Tashkent ; Astana ; Ashgabat
+Why: Bishkek is the capital of Kyrgyzstan, in Central Asia. Kyrgyzstan is landlocked, with no coastline, and borders China, Kazakhstan, Tajikistan and Uzbekistan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: tj
 A: Tajikistan
-Choices: Oman ; Kazakhstan ; Laos
-Why: This is the flag of Tajikistan.
+Choices: China ; Kyrgyzstan ; Afghanistan
+Why: That's the flag of Tajikistan, in Central Asia; its capital is Dushanbe.
 
 Type: short
 Q: What is the capital of Tajikistan?
 A: Dushanbe
-Choices: Abu Dhabi ; Beirut ; Ankara
-Why: Dushanbe is the capital of Tajikistan.
+Choices: Astana ; Tashkent ; Ashgabat
+Why: Dushanbe is the capital of Tajikistan, in Central Asia. Tajikistan is landlocked, with no coastline, and borders Afghanistan, China, Kyrgyzstan and Uzbekistan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Kazakhstan
 A: Kazakhstan
-Choices: Sri Lanka ; Brunei ; Cambodia
+Choices: Kyrgyzstan ; Uzbekistan ; Turkmenistan
 Why: Kazakhstan is landlocked, with no coastline, and borders China, Kyrgyzstan, Russia, Turkmenistan and Uzbekistan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Turkmenistan
 A: Turkmenistan
-Choices: Malaysia ; Georgia ; Palestine
+Choices: Afghanistan ; Uzbekistan ; Kazakhstan
 Why: Turkmenistan is landlocked, with no coastline, and borders Afghanistan, Iran, Kazakhstan and Uzbekistan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Uzbekistan
 A: Uzbekistan
-Choices: Bangladesh ; Brunei ; Maldives
+Choices: Kyrgyzstan ; Afghanistan ; Kazakhstan
 Why: Uzbekistan is landlocked, with no coastline, and borders Afghanistan, Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan.
 
 Type: order

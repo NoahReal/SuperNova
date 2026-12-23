@@ -31,86 +31,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: sy
 A: Syria
-Choices: Indonesia ; India ; Thailand
-Why: This is the flag of Syria.
+Choices: Turkey (Türkiye) ; Jordan ; Israel
+Why: That's the flag of Syria, in Western Asia; its capital is Damascus.
 
 Type: short
 Q: What is the capital of Syria?
 A: Damascus
-Choices: Thimphu ; Kathmandu ; Dhaka
-Why: Damascus is the capital of Syria.
+Choices: Baghdad ; Riyadh ; Kuwait City
+Why: Damascus is the capital of Syria, in Western Asia. Syria borders Iraq, Israel, Jordan, Lebanon and Turkey (Türkiye).
 
 Type: short
 Q: Which country's flag is this?
 Flag: jo
 A: Jordan
-Choices: United Arab Emirates ; Philippines ; Kazakhstan
-Why: This is the flag of Jordan.
+Choices: Palestine ; Syria ; Israel
+Why: That's the flag of Jordan, in Western Asia; its capital is Amman.
 
 Type: short
 Q: What is the capital of Jordan?
 A: Amman
-Choices: Dushanbe ; Yerevan ; Dhaka
-Why: Amman is the capital of Jordan.
+Choices: Abu Dhabi ; Sana'a ; Riyadh
+Why: Amman is the capital of Jordan, in Western Asia. Jordan borders Iraq, Israel, Palestine, Saudi Arabia and Syria.
 
 Type: short
 Q: Which country's flag is this?
 Flag: az
 A: Azerbaijan
-Choices: Myanmar ; Bangladesh ; Laos
-Why: This is the flag of Azerbaijan.
+Choices: Iran ; Georgia ; Turkey (Türkiye)
+Why: That's the flag of Azerbaijan, in Western Asia; its capital is Baku.
 
 Type: short
 Q: What is the capital of Azerbaijan?
 A: Baku
-Choices: Ashgabat ; Taipei ; Baghdad
-Why: Baku is the capital of Azerbaijan.
+Choices: Baghdad ; Doha ; Sana'a
+Why: Baku is the capital of Azerbaijan, in Western Asia. Azerbaijan is landlocked, with no coastline, and borders Armenia, Georgia, Iran, Russia and Turkey (Türkiye).
 
 Type: short
 Q: Which country's flag is this?
 Flag: ae
 A: United Arab Emirates
-Choices: Timor-Leste ; Jordan ; Qatar
-Why: This is the flag of United Arab Emirates.
+Choices: Oman ; Saudi Arabia ; Qatar
+Why: That's the flag of United Arab Emirates, in Western Asia; its capital is Abu Dhabi.
 
 Type: short
 Q: What is the capital of United Arab Emirates?
 A: Abu Dhabi
-Choices: Dhaka ; Baghdad ; Kabul
-Why: Abu Dhabi is the capital of United Arab Emirates.
+Choices: Riyadh ; Muscat ; Damascus
+Why: Abu Dhabi is the capital of United Arab Emirates, in Western Asia. United Arab Emirates borders Oman and Saudi Arabia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ge
 A: Georgia
-Choices: Bahrain ; Thailand ; Bhutan
-Why: This is the flag of Georgia.
+Choices: Turkey (Türkiye) ; Azerbaijan ; Armenia
+Why: That's the flag of Georgia, in Western Asia; its capital is Tbilisi.
 
 Type: short
 Q: What is the capital of Georgia?
 A: Tbilisi
-Choices: Bishkek ; Bangkok ; Kuala Lumpur
-Why: Tbilisi is the capital of Georgia.
+Choices: Baku ; Ankara ; Kuwait City
+Why: Tbilisi is the capital of Georgia, in Western Asia. Georgia borders Armenia, Azerbaijan, Russia and Turkey (Türkiye).
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Syria
 A: Syria
-Choices: Timor-Leste ; Palestine ; United Arab Emirates
+Choices: Lebanon ; Israel ; Turkey (Türkiye)
 Why: Syria borders Iraq, Israel, Jordan, Lebanon and Turkey (Türkiye).
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Jordan
 A: Jordan
-Choices: Mongolia ; Myanmar ; Syria
+Choices: Iraq ; Palestine ; Israel
 Why: Jordan borders Iraq, Israel, Palestine, Saudi Arabia and Syria.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Azerbaijan
 A: Azerbaijan
-Choices: Syria ; Malaysia ; Timor-Leste
+Choices: Georgia ; Iran ; Turkey (Türkiye)
 Why: Azerbaijan is landlocked, with no coastline, and borders Armenia, Georgia, Iran, Russia and Turkey (Türkiye).
 
 Type: order

@@ -61,42 +61,42 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: Australia
 A: Australia
-Choices: New Zealand ; Cuba ; New Zealand
+Choices: New Zealand ; Iceland ; Japan
 Why: Australia. Australia shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Madagascar
 A: Madagascar
-Choices: Cuba ; New Zealand ; Australia
+Choices: Tanzania ; Mauritius ; Eritrea
 Why: Madagascar. Madagascar is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Japan
 A: Japan
-Choices: Madagascar ; Taiwan ; New Zealand
+Choices: Mongolia ; North Korea ; Taiwan
 Why: Japan. Japan has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Philippines
 A: Philippines
-Choices: Iceland ; Madagascar ; Taiwan
+Choices: Singapore ; Thailand ; Myanmar
 Why: Philippines. Philippines has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: New Zealand
 A: New Zealand
-Choices: Iceland ; Philippines ; Cuba
+Choices: Australia ; Japan ; Iceland
 Why: New Zealand. New Zealand has no land neighbours: every border is at sea.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Japan, Madagascar and Pakistan?
-A: Pakistan
+Q: Which of these does NOT belong in this lesson's group: Japan, Madagascar and Republic of the Congo?
+A: Republic of the Congo
 Choices: Madagascar ; Japan
-Why: Pakistan is not one of them; Madagascar and Japan are.
+Why: Republic of the Congo is not one of them; Madagascar and Japan are.
 
 Type: explain
 Q: How does being an island nation shape a country?

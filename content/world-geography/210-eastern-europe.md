@@ -29,73 +29,73 @@ Type: short
 Q: Which country's flag is this?
 Flag: ru
 A: Russia
-Choices: Czechia ; Denmark ; Serbia
-Why: This is the flag of Russia.
+Choices: Finland ; Belarus ; Estonia
+Why: That's the flag of Russia, in Eastern Europe; its capital is Moscow.
 
 Type: short
 Q: What is the capital of Russia?
 A: Moscow
-Choices: Skopje ; Riga ; Budapest
-Why: Moscow is the capital of Russia.
+Choices: Minsk ; Kyiv ; Chișinău
+Why: Moscow is the capital of Russia, in Eastern Europe. Russia borders Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, North Korea, Latvia, Lithuania, Mongolia, Norway, Poland and Ukraine.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ua
 A: Ukraine
-Choices: Bosnia and Herzegovina ; Norway ; Albania
-Why: This is the flag of Ukraine.
+Choices: Slovakia ; Russia ; Belarus
+Why: That's the flag of Ukraine, in Eastern Europe; its capital is Kyiv.
 
 Type: short
 Q: What is the capital of Ukraine?
 A: Kyiv
-Choices: Helsinki ; Vilnius ; Ljubljana
-Why: Kyiv is the capital of Ukraine.
+Choices: Minsk ; Moscow ; Chișinău
+Why: Kyiv is the capital of Ukraine, in Eastern Europe. Ukraine borders Belarus, Hungary, Moldova, Poland, Romania, Russia and Slovakia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: by
 A: Belarus
-Choices: Germany ; Cyprus ; Greece
-Why: This is the flag of Belarus.
+Choices: Latvia ; Ukraine ; Poland
+Why: That's the flag of Belarus, in Eastern Europe; its capital is Minsk.
 
 Type: short
 Q: What is the capital of Belarus?
 A: Minsk
-Choices: London ; Dublin ; Stockholm
-Why: Minsk is the capital of Belarus.
+Choices: Moscow ; Kyiv ; Chișinău
+Why: Minsk is the capital of Belarus, in Eastern Europe. Belarus is landlocked, with no coastline, and borders Latvia, Lithuania, Poland, Russia and Ukraine.
 
 Type: short
 Q: Which country's flag is this?
 Flag: md
 A: Moldova
-Choices: Switzerland ; Austria ; Czechia
-Why: This is the flag of Moldova.
+Choices: Romania ; Ukraine ; Russia
+Why: That's the flag of Moldova, in Eastern Europe; its capital is Chișinău.
 
 Type: short
 Q: What is the capital of Moldova?
 A: Chișinău
-Choices: Tallinn ; Tirana ; Paris
-Why: Chișinău is the capital of Moldova.
+Choices: Kyiv ; Moscow ; Minsk
+Why: Chișinău is the capital of Moldova, in Eastern Europe. Moldova is landlocked, with no coastline, and borders Romania and Ukraine.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Russia
 A: Russia
-Choices: Bulgaria ; Finland ; Netherlands
+Choices: Latvia ; Lithuania ; Norway
 Why: Russia borders Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, North Korea, Latvia, Lithuania, Mongolia, Norway, Poland and Ukraine.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Ukraine
 A: Ukraine
-Choices: Germany ; Latvia ; Ireland
+Choices: Romania ; Belarus ; Russia
 Why: Ukraine borders Belarus, Hungary, Moldova, Poland, Romania, Russia and Slovakia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Belarus
 A: Belarus
-Choices: Sweden ; Ukraine ; Albania
+Choices: Russia ; Poland ; Ukraine
 Why: Belarus is landlocked, with no coastline, and borders Latvia, Lithuania, Poland, Russia and Ukraine.
 
 Type: order

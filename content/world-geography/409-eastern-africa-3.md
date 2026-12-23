@@ -35,112 +35,112 @@ Type: short
 Q: Which country's flag is this?
 Flag: er
 A: Eritrea
-Choices: Djibouti ; Rwanda ; The Gambia
-Why: This is the flag of Eritrea.
+Choices: Sudan ; Ethiopia ; Djibouti
+Why: That's the flag of Eritrea, in Eastern Africa; its capital is Asmara.
 
 Type: short
 Q: What is the capital of Eritrea?
 A: Asmara
-Choices: Yaoundé ; Juba ; Gaborone
-Why: Asmara is the capital of Eritrea.
+Choices: Maputo ; Kigali ; Lusaka
+Why: Asmara is the capital of Eritrea, in Eastern Africa. Eritrea borders Djibouti, Ethiopia and Sudan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: bi
 A: Burundi
-Choices: Lesotho ; Comoros ; Angola
-Why: This is the flag of Burundi.
+Choices: Tanzania ; Rwanda ; Malawi
+Why: That's the flag of Burundi, in Eastern Africa; its capital is Gitega.
 
 Type: short
 Q: What is the capital of Burundi?
 A: Gitega
-Choices: Maseru ; Nairobi ; Libreville
-Why: Gitega is the capital of Burundi.
+Choices: Moroni ; Dodoma ; Addis Ababa
+Why: Gitega is the capital of Burundi, in Eastern Africa. Burundi is landlocked, with no coastline, and borders the Democratic Republic of the Congo, Rwanda and Tanzania.
 
 Type: short
 Q: Which country's flag is this?
 Flag: rw
 A: Rwanda
-Choices: Nigeria ; The Gambia ; Burundi
-Why: This is the flag of Rwanda.
+Choices: Tanzania ; Uganda ; Burundi
+Why: That's the flag of Rwanda, in Eastern Africa; its capital is Kigali.
 
 Type: short
 Q: What is the capital of Rwanda?
 A: Kigali
-Choices: Pretoria ; Lilongwe ; Libreville
-Why: Kigali is the capital of Rwanda.
+Choices: Gitega ; Mogadishu ; Maputo
+Why: Kigali is the capital of Rwanda, in Eastern Africa. Rwanda is landlocked, with no coastline, and borders Burundi, the Democratic Republic of the Congo, Tanzania and Uganda.
 
 Type: short
 Q: Which country's flag is this?
 Flag: dj
 A: Djibouti
-Choices: The Gambia ; Lesotho ; Gabon
-Why: This is the flag of Djibouti.
+Choices: Ethiopia ; Somalia ; Eritrea
+Why: That's the flag of Djibouti, in Eastern Africa; its capital is Djibouti.
 
 Type: short
 Q: What is the capital of Djibouti?
 A: Djibouti
-Choices: Mogadishu ; Conakry ; Dodoma
-Why: Djibouti is the capital of Djibouti.
+Choices: Antananarivo ; Lusaka ; Mogadishu
+Why: Djibouti is the capital of Djibouti, in Eastern Africa. Djibouti borders Eritrea, Ethiopia and Somalia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: mu
 A: Mauritius
-Choices: Eritrea ; Nigeria ; Eritrea
-Why: This is the flag of Mauritius.
+Choices: Burundi ; Mozambique ; Kenya
+Why: That's the flag of Mauritius, in Eastern Africa; its capital is Port Louis.
 
 Type: short
 Q: What is the capital of Mauritius?
 A: Port Louis
-Choices: Brazzaville ; Lobamba ; Gitega
-Why: Port Louis is the capital of Mauritius.
+Choices: Gitega ; Antananarivo ; Asmara
+Why: Port Louis is the capital of Mauritius, in Eastern Africa. Mauritius shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: km
 A: Comoros
-Choices: Ethiopia ; Nigeria ; Eritrea
-Why: This is the flag of Comoros.
+Choices: Somalia ; Mauritius ; Malawi
+Why: That's the flag of Comoros, in Eastern Africa; its capital is Moroni.
 
 Type: short
 Q: What is the capital of Comoros?
 A: Moroni
-Choices: N'Djamena ; Harare ; Juba
-Why: Moroni is the capital of Comoros.
+Choices: Lusaka ; Djibouti ; Antananarivo
+Why: Moroni is the capital of Comoros, in Eastern Africa. Comoros is an island nation, with no land borders.
 
 Type: short
 Q: Which country's flag is this?
 Flag: sc
 A: Seychelles
-Choices: Benin ; Niger ; Comoros
-Why: This is the flag of Seychelles.
+Choices: Uganda ; Somalia ; Kenya
+Why: That's the flag of Seychelles, in Eastern Africa; its capital is Victoria.
 
 Type: short
 Q: What is the capital of Seychelles?
 A: Victoria
-Choices: São Tomé ; Niamey ; Luanda
-Why: Victoria is the capital of Seychelles.
+Choices: Nairobi ; Lilongwe ; Lusaka
+Why: Victoria is the capital of Seychelles, in Eastern Africa. Seychelles is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Eritrea
 A: Eritrea
-Choices: Morocco ; Mozambique ; Liberia
+Choices: Djibouti ; Sudan ; Ethiopia
 Why: Eritrea borders Djibouti, Ethiopia and Sudan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Burundi
 A: Burundi
-Choices: Tunisia ; Eritrea ; South Sudan
+Choices: Tanzania ; Rwanda ; Comoros
 Why: Burundi is landlocked, with no coastline, and borders the Democratic Republic of the Congo, Rwanda and Tanzania.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Rwanda
 A: Rwanda
-Choices: Zambia ; Sierra Leone ; Comoros
+Choices: Tanzania ; Burundi ; Uganda
 Why: Rwanda is landlocked, with no coastline, and borders Burundi, the Democratic Republic of the Congo, Tanzania and Uganda.
 
 Type: order

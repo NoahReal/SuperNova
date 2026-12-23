@@ -25,40 +25,40 @@ Type: short
 Q: Which country's flag is this?
 Flag: au
 A: Australia
-Choices: New Zealand ; Solomon Islands ; Nauru
-Why: This is the flag of Australia.
+Choices: New Zealand ; Solomon Islands ; Marshall Islands
+Why: That's the flag of Australia, in Australia and New Zealand; its capital is Canberra.
 
 Type: short
 Q: What is the capital of Australia?
 A: Canberra
-Choices: Nuku'alofa ; Ngerulmud ; Suva
-Why: Canberra is the capital of Australia.
+Choices: Wellington ; Yaren ; Nuku'alofa
+Why: Canberra is the capital of Australia, in Australia and New Zealand. Australia shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: nz
 A: New Zealand
-Choices: Australia ; Samoa ; Micronesia
-Why: This is the flag of New Zealand.
+Choices: Australia ; Vanuatu ; Marshall Islands
+Why: That's the flag of New Zealand, in Australia and New Zealand; its capital is Wellington.
 
 Type: short
 Q: What is the capital of New Zealand?
 A: Wellington
-Choices: Apia ; Majuro ; Nuku'alofa
-Why: Wellington is the capital of New Zealand.
+Choices: Canberra ; South Tarawa ; Majuro
+Why: Wellington is the capital of New Zealand, in Australia and New Zealand. New Zealand has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Australia
 A: Australia
-Choices: New Zealand ; Tuvalu ; Palau
+Choices: New Zealand ; Papua New Guinea ; Kiribati
 Why: Australia shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: New Zealand
 A: New Zealand
-Choices: Tonga ; Vanuatu ; Australia
+Choices: Australia ; Tuvalu ; Nauru
 Why: New Zealand has no land neighbours: every border is at sea.
 
 Type: explain

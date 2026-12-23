@@ -31,73 +31,73 @@ Type: short
 Q: Which country's flag is this?
 Flag: id
 A: Indonesia
-Choices: Uzbekistan ; Thailand ; Tajikistan
-Why: This is the flag of Indonesia.
+Choices: Malaysia ; Timor-Leste ; Singapore
+Why: That's the flag of Indonesia, in South-Eastern Asia; its capital is Jakarta.
 
 Type: short
 Q: What is the capital of Indonesia?
 A: Jakarta
-Choices: Phnom Penh ; Tokyo ; Manama
-Why: Jakarta is the capital of Indonesia.
+Choices: Dili ; Phnom Penh ; Vientiane
+Why: Jakarta is the capital of Indonesia, in South-Eastern Asia. Indonesia borders Timor-Leste, Malaysia and Papua New Guinea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: mm
 A: Myanmar
 Also: Burma
-Choices: Mongolia ; Indonesia ; Tajikistan
-Why: This is the flag of Myanmar.
+Choices: Laos ; India ; China
+Why: That's the flag of Myanmar, in South-Eastern Asia; its capital is Naypyidaw.
 
 Type: short
 Q: What is the capital of Myanmar?
 A: Naypyidaw
-Choices: Riyadh ; Sana'a ; Dhaka
-Why: Naypyidaw is the capital of Myanmar.
+Choices: Phnom Penh ; Kuala Lumpur ; Hanoi
+Why: Naypyidaw is the capital of Myanmar, in South-Eastern Asia. Myanmar borders Bangladesh, China, India, Laos and Thailand.
 
 Type: short
 Q: Which country's flag is this?
 Flag: th
 A: Thailand
-Choices: Kyrgyzstan ; Nepal ; Turkey (Türkiye)
-Why: This is the flag of Thailand.
+Choices: Cambodia ; Myanmar ; Malaysia
+Why: That's the flag of Thailand, in South-Eastern Asia; its capital is Bangkok.
 
 Type: short
 Q: What is the capital of Thailand?
 A: Bangkok
-Choices: Dushanbe ; Dhaka ; Singapore
-Why: Bangkok is the capital of Thailand.
+Choices: Manila ; Naypyidaw ; Kuala Lumpur
+Why: Bangkok is the capital of Thailand, in South-Eastern Asia. Thailand borders Myanmar, Cambodia, Laos and Malaysia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ph
 A: Philippines
-Choices: Israel ; South Korea ; Myanmar
-Why: This is the flag of Philippines.
+Choices: Singapore ; Malaysia ; Laos
+Why: That's the flag of Philippines, in South-Eastern Asia; its capital is Manila.
 
 Type: short
 Q: What is the capital of Philippines?
 A: Manila
-Choices: Phnom Penh ; Baghdad ; Riyadh
-Why: Manila is the capital of Philippines.
+Choices: Vientiane ; Kuala Lumpur ; Jakarta
+Why: Manila is the capital of Philippines, in South-Eastern Asia. Philippines has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: vn
 A: Vietnam
-Choices: Kazakhstan ; Sri Lanka ; Japan
-Why: This is the flag of Vietnam.
+Choices: China ; Laos ; Cambodia
+Why: That's the flag of Vietnam, in South-Eastern Asia; its capital is Hanoi.
 
 Type: short
 Q: What is the capital of Vietnam?
 A: Hanoi
-Choices: Amman ; Taipei ; Beijing
-Why: Hanoi is the capital of Vietnam.
+Choices: Phnom Penh ; Manila ; Bandar Seri Begawan
+Why: Hanoi is the capital of Vietnam, in South-Eastern Asia. Vietnam borders Cambodia, China and Laos.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Indonesia
 A: Indonesia
-Choices: Laos ; Oman ; Armenia
+Choices: Malaysia ; Timor-Leste ; Thailand
 Why: Indonesia borders Timor-Leste, Malaysia and Papua New Guinea.
 
 Type: short
@@ -105,14 +105,14 @@ Q: Which country is highlighted on the map?
 Map: Myanmar
 A: Myanmar
 Also: Burma
-Choices: Sri Lanka ; Lebanon ; Georgia
+Choices: Bangladesh ; Thailand ; China
 Why: Myanmar borders Bangladesh, China, India, Laos and Thailand.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Thailand
 A: Thailand
-Choices: Sri Lanka ; Laos ; Kuwait
+Choices: Cambodia ; Myanmar ; Malaysia
 Why: Thailand borders Myanmar, Cambodia, Laos and Malaysia.
 
 Type: order

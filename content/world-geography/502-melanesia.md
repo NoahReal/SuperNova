@@ -29,73 +29,73 @@ Type: short
 Q: Which country's flag is this?
 Flag: pg
 A: Papua New Guinea
-Choices: Nauru ; Australia ; Solomon Islands
-Why: This is the flag of Papua New Guinea.
+Choices: Solomon Islands ; Fiji ; Vanuatu
+Why: That's the flag of Papua New Guinea, in Melanesia; its capital is Port Moresby.
 
 Type: short
 Q: What is the capital of Papua New Guinea?
 A: Port Moresby
-Choices: Port Vila ; Canberra ; Palikir
-Why: Port Moresby is the capital of Papua New Guinea.
+Choices: Port Vila ; Honiara ; Suva
+Why: Port Moresby is the capital of Papua New Guinea, in Melanesia. Papua New Guinea borders Indonesia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: sb
 A: Solomon Islands
-Choices: Papua New Guinea ; Micronesia ; Marshall Islands
-Why: This is the flag of Solomon Islands.
+Choices: Papua New Guinea ; Fiji ; Vanuatu
+Why: That's the flag of Solomon Islands, in Melanesia; its capital is Honiara.
 
 Type: short
 Q: What is the capital of Solomon Islands?
 A: Honiara
-Choices: Majuro ; Apia ; Funafuti
-Why: Honiara is the capital of Solomon Islands.
+Choices: Port Vila ; Port Moresby ; Suva
+Why: Honiara is the capital of Solomon Islands, in Melanesia. Solomon Islands shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: fj
 A: Fiji
-Choices: Samoa ; Solomon Islands ; Solomon Islands
-Why: This is the flag of Fiji.
+Choices: Solomon Islands ; Vanuatu ; Papua New Guinea
+Why: That's the flag of Fiji, in Melanesia; its capital is Suva.
 
 Type: short
 Q: What is the capital of Fiji?
 A: Suva
-Choices: South Tarawa ; Wellington ; Port Vila
-Why: Suva is the capital of Fiji.
+Choices: Honiara ; Port Vila ; Port Moresby
+Why: Suva is the capital of Fiji, in Melanesia. Fiji is an island nation, with no land borders.
 
 Type: short
 Q: Which country's flag is this?
 Flag: vu
 A: Vanuatu
-Choices: Solomon Islands ; Papua New Guinea ; Marshall Islands
-Why: This is the flag of Vanuatu.
+Choices: Solomon Islands ; Fiji ; Papua New Guinea
+Why: That's the flag of Vanuatu, in Melanesia; its capital is Port Vila.
 
 Type: short
 Q: What is the capital of Vanuatu?
 A: Port Vila
-Choices: Honiara ; South Tarawa ; Majuro
-Why: Port Vila is the capital of Vanuatu.
+Choices: Port Moresby ; Suva ; Honiara
+Why: Port Vila is the capital of Vanuatu, in Melanesia. Vanuatu is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Papua New Guinea
 A: Papua New Guinea
-Choices: Samoa ; Palau ; Solomon Islands
+Choices: Solomon Islands ; Fiji ; Vanuatu
 Why: Papua New Guinea borders Indonesia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Solomon Islands
 A: Solomon Islands
-Choices: Palau ; Fiji ; Samoa
+Choices: Papua New Guinea ; Vanuatu ; Fiji
 Why: Solomon Islands shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Fiji
 A: Fiji
-Choices: New Zealand ; Papua New Guinea ; Solomon Islands
+Choices: Solomon Islands ; Vanuatu ; Papua New Guinea
 Why: Fiji is an island nation, with no land borders.
 
 Type: order

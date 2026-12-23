@@ -31,86 +31,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: ro
 A: Romania
-Choices: Belarus ; Moldova ; Greece
-Why: This is the flag of Romania.
+Choices: Bulgaria ; Moldova ; Ukraine
+Why: That's the flag of Romania, in Southeast Europe; its capital is Bucharest.
 
 Type: short
 Q: What is the capital of Romania?
 A: Bucharest
-Choices: Paris ; Rome ; Budapest
-Why: Bucharest is the capital of Romania.
+Choices: Zagreb ; Belgrade ; Sofia
+Why: Bucharest is the capital of Romania, in Southeast Europe. Romania borders Bulgaria, Hungary, Moldova, Serbia and Ukraine.
 
 Type: short
 Q: Which country's flag is this?
 Flag: bg
 A: Bulgaria
-Choices: Albania ; Greece ; Belarus
-Why: This is the flag of Bulgaria.
+Choices: Serbia ; Greece ; Romania
+Why: That's the flag of Bulgaria, in Southeast Europe; its capital is Sofia.
 
 Type: short
 Q: What is the capital of Bulgaria?
 A: Sofia
-Choices: Andorra la Vella ; Athens ; Podgorica
-Why: Sofia is the capital of Bulgaria.
+Choices: Skopje ; Sarajevo ; Pristina
+Why: Sofia is the capital of Bulgaria, in Southeast Europe. Bulgaria borders Greece, North Macedonia, Romania, Serbia and Turkey (Türkiye).
 
 Type: short
 Q: Which country's flag is this?
 Flag: rs
 A: Serbia
-Choices: Italy ; Sweden ; Romania
-Why: This is the flag of Serbia.
+Choices: Romania ; Bulgaria ; Croatia
+Why: That's the flag of Serbia, in Southeast Europe; its capital is Belgrade.
 
 Type: short
 Q: What is the capital of Serbia?
 A: Belgrade
-Choices: Sarajevo ; Podgorica ; Oslo
-Why: Belgrade is the capital of Serbia.
+Choices: Tirana ; Skopje ; Zagreb
+Why: Belgrade is the capital of Serbia, in Southeast Europe. Serbia is landlocked, with no coastline, and borders Bosnia and Herzegovina, Bulgaria, Croatia, Hungary, Kosovo, North Macedonia, Montenegro and Romania.
 
 Type: short
 Q: Which country's flag is this?
 Flag: hr
 A: Croatia
-Choices: Ukraine ; Serbia ; Monaco
-Why: This is the flag of Croatia.
+Choices: Slovenia ; Serbia ; Montenegro
+Why: That's the flag of Croatia, in Southeast Europe; its capital is Zagreb.
 
 Type: short
 Q: What is the capital of Croatia?
 A: Zagreb
-Choices: Vilnius ; City of San Marino ; Sofia
-Why: Zagreb is the capital of Croatia.
+Choices: Bucharest ; Sarajevo ; Skopje
+Why: Zagreb is the capital of Croatia, in Southeast Europe. Croatia borders Bosnia and Herzegovina, Hungary, Montenegro, Serbia and Slovenia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ba
 A: Bosnia and Herzegovina
-Choices: Spain ; Netherlands ; Switzerland
-Why: This is the flag of Bosnia and Herzegovina.
+Choices: Serbia ; Croatia ; Montenegro
+Why: That's the flag of Bosnia and Herzegovina, in Southeast Europe; its capital is Sarajevo.
 
 Type: short
 Q: What is the capital of Bosnia and Herzegovina?
 A: Sarajevo
-Choices: Andorra la Vella ; Budapest ; Luxembourg
-Why: Sarajevo is the capital of Bosnia and Herzegovina.
+Choices: Pristina ; Sofia ; Podgorica
+Why: Sarajevo is the capital of Bosnia and Herzegovina, in Southeast Europe. Bosnia and Herzegovina borders Croatia, Montenegro and Serbia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Romania
 A: Romania
-Choices: Switzerland ; Belgium ; Vatican City
+Choices: Serbia ; Hungary ; Bulgaria
 Why: Romania borders Bulgaria, Hungary, Moldova, Serbia and Ukraine.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Bulgaria
 A: Bulgaria
-Choices: Montenegro ; Belarus ; Serbia
+Choices: Greece ; Romania ; North Macedonia
 Why: Bulgaria borders Greece, North Macedonia, Romania, Serbia and Turkey (Türkiye).
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Serbia
 A: Serbia
-Choices: Croatia ; Russia ; Spain
+Choices: Bulgaria ; Kosovo ; North Macedonia
 Why: Serbia is landlocked, with no coastline, and borders Bosnia and Herzegovina, Bulgaria, Croatia, Hungary, Kosovo, North Macedonia, Montenegro and Romania.
 
 Type: order

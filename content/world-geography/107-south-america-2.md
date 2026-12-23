@@ -52,112 +52,112 @@ Type: short
 Q: Which country's flag is this?
 Flag: ve
 A: Venezuela
-Choices: Bolivia ; Trinidad and Tobago ; Panama
-Why: This is the flag of Venezuela.
+Choices: Colombia ; Guyana ; Brazil
+Why: That's the flag of Venezuela, in South America; its capital is Caracas.
 
 Type: short
 Q: What is the capital of Venezuela?
 A: Caracas
-Choices: Guatemala City ; Sucre ; Santo Domingo
-Why: Caracas is the capital of Venezuela.
+Choices: Quito ; Asunción ; Santiago
+Why: Caracas is the capital of Venezuela, in South America. Venezuela borders Brazil, Colombia and Guyana.
 
 Type: short
 Q: Which country's flag is this?
 Flag: cl
 A: Chile
-Choices: Trinidad and Tobago ; Venezuela ; Bahamas
-Why: This is the flag of Chile.
+Choices: Peru ; Argentina ; Bolivia
+Why: That's the flag of Chile, in South America; its capital is Santiago.
 
 Type: short
 Q: What is the capital of Chile?
 A: Santiago
-Choices: Castries ; Ottawa ; Saint John's
-Why: Santiago is the capital of Chile.
+Choices: Lima ; Sucre ; Paramaribo
+Why: Santiago is the capital of Chile, in South America. Chile borders Argentina, Bolivia and Peru.
 
 Type: short
 Q: Which country's flag is this?
 Flag: py
 A: Paraguay
-Choices: Panama ; Dominica ; Saint Vincent and the Grenadines
-Why: This is the flag of Paraguay.
+Choices: Bolivia ; Brazil ; Argentina
+Why: That's the flag of Paraguay, in South America; its capital is Asunción.
 
 Type: short
 Q: What is the capital of Paraguay?
 A: Asunción
-Choices: Castries ; Mexico City ; Caracas
-Why: Asunción is the capital of Paraguay.
+Choices: Buenos Aires ; Bogotá ; Paramaribo
+Why: Asunción is the capital of Paraguay, in South America. Paraguay is landlocked, with no coastline, and borders Argentina, Bolivia and Brazil.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ec
 A: Ecuador
-Choices: Paraguay ; United States ; Barbados
-Why: This is the flag of Ecuador.
+Choices: Colombia ; Peru ; Uruguay
+Why: That's the flag of Ecuador, in South America; its capital is Quito.
 
 Type: short
 Q: What is the capital of Ecuador?
 A: Quito
-Choices: Havana ; San Salvador ; Roseau
-Why: Quito is the capital of Ecuador.
+Choices: Sucre ; Santiago ; Lima
+Why: Quito is the capital of Ecuador, in South America. Ecuador borders Colombia and Peru.
 
 Type: short
 Q: Which country's flag is this?
 Flag: gy
 A: Guyana
-Choices: Bolivia ; Paraguay ; Bahamas
-Why: This is the flag of Guyana.
+Choices: Venezuela ; Suriname ; Brazil
+Why: That's the flag of Guyana, in South America; its capital is Georgetown.
 
 Type: short
 Q: What is the capital of Guyana?
 A: Georgetown
-Choices: Port-au-Prince ; Castries ; Guatemala City
-Why: Georgetown is the capital of Guyana.
+Choices: Bogotá ; Buenos Aires ; Lima
+Why: Georgetown is the capital of Guyana, in South America. Guyana borders Brazil, Suriname and Venezuela.
 
 Type: short
 Q: Which country's flag is this?
 Flag: uy
 A: Uruguay
-Choices: Nicaragua ; Venezuela ; Bolivia
-Why: This is the flag of Uruguay.
+Choices: Argentina ; Brazil ; Colombia
+Why: That's the flag of Uruguay, in South America; its capital is Montevideo.
 
 Type: short
 Q: What is the capital of Uruguay?
 A: Montevideo
-Choices: Tegucigalpa ; Asunción ; Bogotá
-Why: Montevideo is the capital of Uruguay.
+Choices: Caracas ; Lima ; Sucre
+Why: Montevideo is the capital of Uruguay, in South America. Uruguay borders Argentina and Brazil.
 
 Type: short
 Q: Which country's flag is this?
 Flag: sr
 A: Suriname
-Choices: Saint Kitts and Nevis ; Grenada ; Mexico
-Why: This is the flag of Suriname.
+Choices: Guyana ; Brazil ; Venezuela
+Why: That's the flag of Suriname, in South America; its capital is Paramaribo.
 
 Type: short
 Q: What is the capital of Suriname?
 A: Paramaribo
-Choices: Kingston ; Belmopan ; Mexico City
-Why: Paramaribo is the capital of Suriname.
+Choices: Montevideo ; Bogotá ; Santiago
+Why: Paramaribo is the capital of Suriname, in South America. Suriname borders Brazil and Guyana.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Venezuela
 A: Venezuela
-Choices: Barbados ; Belize ; Nicaragua
+Choices: Guyana ; Brazil ; Colombia
 Why: Venezuela borders Brazil, Colombia and Guyana.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Chile
 A: Chile
-Choices: Grenada ; Bahamas ; Paraguay
+Choices: Bolivia ; Peru ; Argentina
 Why: Chile borders Argentina, Bolivia and Peru.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Paraguay
 A: Paraguay
-Choices: Grenada ; Peru ; Dominican Republic
+Choices: Brazil ; Bolivia ; Argentina
 Why: Paraguay is landlocked, with no coastline, and borders Argentina, Bolivia and Brazil.
 
 Type: order

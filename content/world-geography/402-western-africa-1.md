@@ -31,87 +31,87 @@ Type: short
 Q: Which country's flag is this?
 Flag: ne
 A: Niger
-Choices: Comoros ; Mauritania ; Cameroon
-Why: This is the flag of Niger.
+Choices: Chad ; Nigeria ; Benin
+Why: That's the flag of Niger, in Western Africa; its capital is Niamey.
 
 Type: short
 Q: What is the capital of Niger?
 A: Niamey
-Choices: Brazzaville ; Libreville ; Rabat
-Why: Niamey is the capital of Niger.
+Choices: Nouakchott ; Dakar ; Yamoussoukro
+Why: Niamey is the capital of Niger, in Western Africa. Niger is landlocked, with no coastline, and borders Algeria, Benin, Burkina Faso, Chad, Libya, Mali and Nigeria.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ml
 A: Mali
-Choices: Senegal ; Algeria ; Guinea
-Why: This is the flag of Mali.
+Choices: Senegal ; Niger ; Burkina Faso
+Why: That's the flag of Mali, in Western Africa; its capital is Bamako.
 
 Type: short
 Q: What is the capital of Mali?
 A: Bamako
-Choices: Abuja ; Brazzaville ; Dakar
-Why: Bamako is the capital of Mali.
+Choices: Lomé ; Bissau ; Ouagadougou
+Why: Bamako is the capital of Mali, in Western Africa. Mali is landlocked, with no coastline, and borders Algeria, Burkina Faso, Guinea, Côte d'Ivoire (Ivory Coast), Mauritania, Niger and Senegal.
 
 Type: short
 Q: Which country's flag is this?
 Flag: mr
 A: Mauritania
-Choices: Sudan ; The Gambia ; Chad
-Why: This is the flag of Mauritania.
+Choices: Senegal ; Mali ; Algeria
+Why: That's the flag of Mauritania, in Western Africa; its capital is Nouakchott.
 
 Type: short
 Q: What is the capital of Mauritania?
 A: Nouakchott
-Choices: Cairo ; Tripoli ; Algiers
-Why: Nouakchott is the capital of Mauritania.
+Choices: Praia ; Porto-Novo ; Bissau
+Why: Nouakchott is the capital of Mauritania, in Western Africa. Mauritania borders Algeria, Mali and Senegal.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ng
 A: Nigeria
-Choices: Gabon ; South Sudan ; Zimbabwe
-Why: This is the flag of Nigeria.
+Choices: Niger ; Cameroon ; Benin
+Why: That's the flag of Nigeria, in Western Africa; its capital is Abuja.
 
 Type: short
 Q: What is the capital of Nigeria?
 A: Abuja
-Choices: N'Djamena ; Lobamba ; Rabat
-Why: Abuja is the capital of Nigeria.
+Choices: Accra ; Conakry ; Freetown
+Why: Abuja is the capital of Nigeria, in Western Africa. Nigeria borders Benin, Cameroon, Chad and Niger.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ci
 A: Côte d'Ivoire (Ivory Coast)
 Also: Côte d'Ivoire ; Ivory Coast
-Choices: Malawi ; Liberia ; Ghana
-Why: This is the flag of Côte d'Ivoire (Ivory Coast).
+Choices: Guinea ; Ghana ; Burkina Faso
+Why: That's the flag of Côte d'Ivoire (Ivory Coast), in Western Africa; its capital is Yamoussoukro.
 
 Type: short
 Q: What is the capital of Côte d'Ivoire (Ivory Coast)?
 A: Yamoussoukro
-Choices: Cairo ; Ciudad de la Paz ; Juba
-Why: Yamoussoukro is the capital of Côte d'Ivoire (Ivory Coast).
+Choices: Abuja ; Banjul ; Conakry
+Why: Yamoussoukro is the capital of Côte d'Ivoire (Ivory Coast), in Western Africa. Côte d'Ivoire (Ivory Coast) borders Burkina Faso, Ghana, Guinea, Liberia and Mali.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Niger
 A: Niger
-Choices: Nigeria ; The Gambia ; Algeria
+Choices: Mali ; Nigeria ; Libya
 Why: Niger is landlocked, with no coastline, and borders Algeria, Benin, Burkina Faso, Chad, Libya, Mali and Nigeria.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Mali
 A: Mali
-Choices: Eritrea ; Rwanda ; Liberia
+Choices: Burkina Faso ; Senegal ; Côte d'Ivoire (Ivory Coast)
 Why: Mali is landlocked, with no coastline, and borders Algeria, Burkina Faso, Guinea, Côte d'Ivoire (Ivory Coast), Mauritania, Niger and Senegal.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Mauritania
 A: Mauritania
-Choices: Uganda ; Senegal ; Rwanda
+Choices: Senegal ; Mali ; Algeria
 Why: Mauritania borders Algeria, Mali and Senegal.
 
 Type: order

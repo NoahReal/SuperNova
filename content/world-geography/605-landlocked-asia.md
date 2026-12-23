@@ -61,42 +61,42 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: Kazakhstan
 A: Kazakhstan
-Choices: Laos ; Laos ; Mongolia
+Choices: Kyrgyzstan ; Turkmenistan ; Uzbekistan
 Why: Kazakhstan. Kazakhstan is landlocked, with no coastline, and borders China, Kyrgyzstan, Russia, Turkmenistan and Uzbekistan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Mongolia
 A: Mongolia
-Choices: Kyrgyzstan ; Uzbekistan ; Nepal
+Choices: China ; South Korea ; Japan
 Why: Mongolia. Mongolia is landlocked, with no coastline, and borders China and Russia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Afghanistan
 A: Afghanistan
-Choices: Kazakhstan ; Kazakhstan ; Uzbekistan
+Choices: Uzbekistan ; Iran ; Turkmenistan
 Why: Afghanistan. Afghanistan is landlocked, with no coastline, and borders Iran, Pakistan, Turkmenistan, Uzbekistan, Tajikistan and China.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Turkmenistan
 A: Turkmenistan
-Choices: Nepal ; Uzbekistan ; Kazakhstan
+Choices: Kazakhstan ; Uzbekistan ; Afghanistan
 Why: Turkmenistan. Turkmenistan is landlocked, with no coastline, and borders Afghanistan, Iran, Kazakhstan and Uzbekistan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Uzbekistan
 A: Uzbekistan
-Choices: Afghanistan ; Afghanistan ; Turkmenistan
+Choices: Turkmenistan ; Kazakhstan ; Afghanistan
 Why: Uzbekistan. Uzbekistan is landlocked, with no coastline, and borders Afghanistan, Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Afghanistan, Germany and Mongolia?
-A: Germany
+Q: Which of these does NOT belong in this lesson's group: Afghanistan, Kosovo and Mongolia?
+A: Kosovo
 Choices: Mongolia ; Afghanistan
-Why: Germany is not one of them; Mongolia and Afghanistan are.
+Why: Kosovo is not one of them; Mongolia and Afghanistan are.
 
 Type: explain
 Q: Why does being landlocked matter for a country in Asia?

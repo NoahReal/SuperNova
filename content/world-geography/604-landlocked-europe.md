@@ -61,28 +61,28 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: Belarus
 A: Belarus
-Choices: Serbia ; Moldova ; Slovakia
+Choices: Ukraine ; Russia ; Moldova
 Why: Belarus. Belarus is landlocked, with no coastline, and borders Latvia, Lithuania, Poland, Russia and Ukraine.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Hungary
 A: Hungary
-Choices: Switzerland ; Belarus ; Czechia
+Choices: Slovenia ; Serbia ; Austria
 Why: Hungary. Hungary is landlocked, with no coastline, and borders Austria, Croatia, Romania, Serbia, Slovakia, Slovenia and Ukraine.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Serbia
 A: Serbia
-Choices: Hungary ; Slovakia ; Austria
+Choices: North Macedonia ; Romania ; Bulgaria
 Why: Serbia. Serbia is landlocked, with no coastline, and borders Bosnia and Herzegovina, Bulgaria, Croatia, Hungary, Kosovo, North Macedonia, Montenegro and Romania.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Austria
 A: Austria
-Choices: Serbia ; Slovakia ; Serbia
+Choices: Slovenia ; Hungary ; Slovakia
 Why: Austria. Austria is landlocked, with no coastline, and borders Czechia, Germany, Hungary, Italy, Liechtenstein, Slovakia, Slovenia and Switzerland.
 
 Type: short
@@ -90,14 +90,14 @@ Q: Which country is highlighted on the map?
 Map: Czechia
 A: Czechia
 Also: Czech Republic
-Choices: Moldova ; Serbia ; Serbia
+Choices: Austria ; Slovakia ; Poland
 Why: Czechia. Czechia is landlocked, with no coastline, and borders Austria, Germany, Poland and Slovakia.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Brazil, Hungary and Serbia?
-A: Brazil
+Q: Which of these does NOT belong in this lesson's group: Hungary, Kazakhstan and Serbia?
+A: Kazakhstan
 Choices: Hungary ; Serbia
-Why: Brazil is not one of them; Hungary and Serbia are.
+Why: Kazakhstan is not one of them; Hungary and Serbia are.
 
 Type: explain
 Q: Why does being landlocked matter for a country in Europe?

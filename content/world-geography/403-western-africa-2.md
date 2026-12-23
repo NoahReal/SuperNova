@@ -31,86 +31,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: bf
 A: Burkina Faso
-Choices: The Gambia ; Madagascar ; Cabo Verde
-Why: This is the flag of Burkina Faso.
+Choices: Benin ; Mali ; Ghana
+Why: That's the flag of Burkina Faso, in Western Africa; its capital is Ouagadougou.
 
 Type: short
 Q: What is the capital of Burkina Faso?
 A: Ouagadougou
-Choices: Bangui ; Windhoek ; Lobamba
-Why: Ouagadougou is the capital of Burkina Faso.
+Choices: Porto-Novo ; Niamey ; Nouakchott
+Why: Ouagadougou is the capital of Burkina Faso, in Western Africa. Burkina Faso is landlocked, with no coastline, and borders Benin, Côte d'Ivoire (Ivory Coast), Ghana, Mali, Niger and Togo.
 
 Type: short
 Q: Which country's flag is this?
 Flag: gn
 A: Guinea
-Choices: Algeria ; Sierra Leone ; Rwanda
-Why: This is the flag of Guinea.
+Choices: Liberia ; Côte d'Ivoire (Ivory Coast) ; Senegal
+Why: That's the flag of Guinea, in Western Africa; its capital is Conakry.
 
 Type: short
 Q: What is the capital of Guinea?
 A: Conakry
-Choices: Dodoma ; Luanda ; Lusaka
-Why: Conakry is the capital of Guinea.
+Choices: Porto-Novo ; Bamako ; Yamoussoukro
+Why: Conakry is the capital of Guinea, in Western Africa. Guinea borders Côte d'Ivoire (Ivory Coast), Guinea-Bissau, Liberia, Mali, Senegal and Sierra Leone.
 
 Type: short
 Q: Which country's flag is this?
 Flag: gh
 A: Ghana
-Choices: Rwanda ; Libya ; Zimbabwe
-Why: This is the flag of Ghana.
+Choices: Côte d'Ivoire (Ivory Coast) ; Burkina Faso ; Togo
+Why: That's the flag of Ghana, in Western Africa; its capital is Accra.
 
 Type: short
 Q: What is the capital of Ghana?
 A: Accra
-Choices: Nouakchott ; Lusaka ; Antananarivo
-Why: Accra is the capital of Ghana.
+Choices: Bamako ; Monrovia ; Bissau
+Why: Accra is the capital of Ghana, in Western Africa. Ghana borders Burkina Faso, Côte d'Ivoire (Ivory Coast) and Togo.
 
 Type: short
 Q: Which country's flag is this?
 Flag: sn
 A: Senegal
-Choices: Djibouti ; Madagascar ; Côte d'Ivoire (Ivory Coast)
-Why: This is the flag of Senegal.
+Choices: Guinea ; Mauritania ; Guinea-Bissau
+Why: That's the flag of Senegal, in Western Africa; its capital is Dakar.
 
 Type: short
 Q: What is the capital of Senegal?
 A: Dakar
-Choices: Porto-Novo ; Mogadishu ; Gitega
-Why: Dakar is the capital of Senegal.
+Choices: Nouakchott ; Freetown ; Praia
+Why: Dakar is the capital of Senegal, in Western Africa. Senegal borders The Gambia, Guinea, Guinea-Bissau, Mali and Mauritania.
 
 Type: short
 Q: Which country's flag is this?
 Flag: bj
 A: Benin
-Choices: Ghana ; Mozambique ; Lesotho
-Why: This is the flag of Benin.
+Choices: Niger ; Burkina Faso ; Togo
+Why: That's the flag of Benin, in Western Africa; its capital is Porto-Novo.
 
 Type: short
 Q: What is the capital of Benin?
 A: Porto-Novo
-Choices: Kigali ; Lobamba ; Khartoum
-Why: Porto-Novo is the capital of Benin.
+Choices: Dakar ; Freetown ; Nouakchott
+Why: Porto-Novo is the capital of Benin, in Western Africa. Benin borders Burkina Faso, Niger, Nigeria and Togo.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Burkina Faso
 A: Burkina Faso
-Choices: Mauritania ; São Tomé and Príncipe ; Rwanda
+Choices: Niger ; Mali ; Benin
 Why: Burkina Faso is landlocked, with no coastline, and borders Benin, Côte d'Ivoire (Ivory Coast), Ghana, Mali, Niger and Togo.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Guinea
 A: Guinea
-Choices: Angola ; Botswana ; Chad
+Choices: Mali ; Côte d'Ivoire (Ivory Coast) ; Guinea-Bissau
 Why: Guinea borders Côte d'Ivoire (Ivory Coast), Guinea-Bissau, Liberia, Mali, Senegal and Sierra Leone.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Ghana
 A: Ghana
-Choices: Tunisia ; Eritrea ; Cabo Verde
+Choices: Togo ; Côte d'Ivoire (Ivory Coast) ; Burkina Faso
 Why: Ghana borders Burkina Faso, Côte d'Ivoire (Ivory Coast) and Togo.
 
 Type: order

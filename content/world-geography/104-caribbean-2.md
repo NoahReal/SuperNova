@@ -46,86 +46,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: tt
 A: Trinidad and Tobago
-Choices: Honduras ; Guatemala ; Paraguay
-Why: This is the flag of Trinidad and Tobago.
+Choices: Bahamas ; Cuba ; Dominica
+Why: That's the flag of Trinidad and Tobago, in Caribbean; its capital is Port of Spain.
 
 Type: short
 Q: What is the capital of Trinidad and Tobago?
 A: Port of Spain
-Choices: Castries ; Managua ; Roseau
-Why: Port of Spain is the capital of Trinidad and Tobago.
+Choices: Roseau ; Nassau ; St. George's
+Why: Port of Spain is the capital of Trinidad and Tobago, in Caribbean. Trinidad and Tobago is an island nation, with no land borders.
 
 Type: short
 Q: Which country's flag is this?
 Flag: dm
 A: Dominica
-Choices: Grenada ; Barbados ; Trinidad and Tobago
-Why: This is the flag of Dominica.
+Choices: Cuba ; Barbados ; Bahamas
+Why: That's the flag of Dominica, in Caribbean; its capital is Roseau.
 
 Type: short
 Q: What is the capital of Dominica?
 A: Roseau
-Choices: Tegucigalpa ; Guatemala City ; Georgetown
-Why: Roseau is the capital of Dominica.
+Choices: Kingstown ; Castries ; Basseterre
+Why: Roseau is the capital of Dominica, in Caribbean. Dominica has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: lc
 A: Saint Lucia
-Choices: Dominica ; Guyana ; Antigua and Barbuda
-Why: This is the flag of Saint Lucia.
+Choices: Barbados ; Grenada ; Haiti
+Why: That's the flag of Saint Lucia, in Caribbean; its capital is Castries.
 
 Type: short
 Q: What is the capital of Saint Lucia?
 A: Castries
-Choices: San Salvador ; Guatemala City ; Ottawa
-Why: Castries is the capital of Saint Lucia.
+Choices: Bridgetown ; Havana ; Port of Spain
+Why: Castries is the capital of Saint Lucia, in Caribbean. Saint Lucia has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ag
 A: Antigua and Barbuda
-Choices: Barbados ; Honduras ; Saint Lucia
-Why: This is the flag of Antigua and Barbuda.
+Choices: Jamaica ; Cuba ; Trinidad and Tobago
+Why: That's the flag of Antigua and Barbuda, in Caribbean; its capital is Saint John's.
 
 Type: short
 Q: What is the capital of Antigua and Barbuda?
 A: Saint John's
-Choices: Santo Domingo ; St. George's ; Tegucigalpa
-Why: Saint John's is the capital of Antigua and Barbuda.
+Choices: Port-au-Prince ; Port of Spain ; St. George's
+Why: Saint John's is the capital of Antigua and Barbuda, in Caribbean. Antigua and Barbuda is an island nation, with no land borders.
 
 Type: short
 Q: Which country's flag is this?
 Flag: bb
 A: Barbados
-Choices: Grenada ; Guatemala ; Trinidad and Tobago
-Why: This is the flag of Barbados.
+Choices: Cuba ; Antigua and Barbuda ; Bahamas
+Why: That's the flag of Barbados, in Caribbean; its capital is Bridgetown.
 
 Type: short
 Q: What is the capital of Barbados?
 A: Bridgetown
-Choices: Buenos Aires ; Washington D.C. ; Ottawa
-Why: Bridgetown is the capital of Barbados.
+Choices: Havana ; Saint John's ; Nassau
+Why: Bridgetown is the capital of Barbados, in Caribbean. Barbados has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Trinidad and Tobago
 A: Trinidad and Tobago
-Choices: Haiti ; Jamaica ; Antigua and Barbuda
+Choices: Saint Lucia ; Barbados ; Grenada
 Why: Trinidad and Tobago is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Dominica
 A: Dominica
-Choices: Canada ; Jamaica ; Brazil
+Choices: Grenada ; Haiti ; Saint Vincent and the Grenadines
 Why: Dominica has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Saint Lucia
 A: Saint Lucia
-Choices: United States ; Brazil ; Dominican Republic
+Choices: Haiti ; Cuba ; Barbados
 Why: Saint Lucia has no land neighbours: every border is at sea.
 
 Type: order

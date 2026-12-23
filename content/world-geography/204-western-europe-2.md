@@ -27,60 +27,60 @@ Type: short
 Q: Which country's flag is this?
 Flag: lu
 A: Luxembourg
-Choices: Montenegro ; Cyprus ; Belgium
-Why: This is the flag of Luxembourg.
+Choices: Germany ; Belgium ; France
+Why: That's the flag of Luxembourg, in Western Europe; its capital is Luxembourg.
 
 Type: short
 Q: What is the capital of Luxembourg?
 A: Luxembourg
-Choices: Rome ; Nicosia ; Podgorica
-Why: Luxembourg is the capital of Luxembourg.
+Choices: Amsterdam ; Brussels ; Bern
+Why: Luxembourg is the capital of Luxembourg, in Western Europe. Luxembourg is landlocked, with no coastline, and borders Belgium, France and Germany.
 
 Type: short
 Q: Which country's flag is this?
 Flag: li
 A: Liechtenstein
-Choices: Vatican City ; Finland ; Croatia
-Why: This is the flag of Liechtenstein.
+Choices: Austria ; Switzerland ; France
+Why: That's the flag of Liechtenstein, in Western Europe; its capital is Vaduz.
 
 Type: short
 Q: What is the capital of Liechtenstein?
 A: Vaduz
-Choices: London ; Minsk ; Oslo
-Why: Vaduz is the capital of Liechtenstein.
+Choices: Berlin ; Monaco ; Bern
+Why: Vaduz is the capital of Liechtenstein, in Western Europe. Liechtenstein is landlocked, with no coastline, and borders Austria and Switzerland.
 
 Type: short
 Q: Which country's flag is this?
 Flag: mc
 A: Monaco
-Choices: Denmark ; San Marino ; Norway
-Why: This is the flag of Monaco.
+Choices: France ; Belgium ; Switzerland
+Why: That's the flag of Monaco, in Western Europe; its capital is Monaco.
 
 Type: short
 Q: What is the capital of Monaco?
 A: Monaco
-Choices: Bucharest ; Sarajevo ; Amsterdam
-Why: Monaco is the capital of Monaco.
+Choices: Amsterdam ; Vaduz ; Luxembourg
+Why: Monaco is the capital of Monaco, in Western Europe. Monaco borders France.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Luxembourg
 A: Luxembourg
-Choices: Romania ; Monaco ; Albania
+Choices: Belgium ; France ; Germany
 Why: Luxembourg is landlocked, with no coastline, and borders Belgium, France and Germany.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Liechtenstein
 A: Liechtenstein
-Choices: Germany ; Hungary ; Austria
+Choices: Switzerland ; Austria ; Germany
 Why: Liechtenstein is landlocked, with no coastline, and borders Austria and Switzerland.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Monaco
 A: Monaco
-Choices: Poland ; Norway ; Montenegro
+Choices: France ; Belgium ; Netherlands
 Why: Monaco borders France.
 
 Type: order

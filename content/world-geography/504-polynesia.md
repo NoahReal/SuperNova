@@ -27,53 +27,53 @@ Type: short
 Q: Which country's flag is this?
 Flag: ws
 A: Samoa
-Choices: Fiji ; Tuvalu ; Papua New Guinea
-Why: This is the flag of Samoa.
+Choices: Tonga ; Tuvalu ; Kiribati
+Why: That's the flag of Samoa, in Polynesia; its capital is Apia.
 
 Type: short
 Q: What is the capital of Samoa?
 A: Apia
-Choices: Suva ; Port Moresby ; Nuku'alofa
-Why: Apia is the capital of Samoa.
+Choices: Nuku'alofa ; Funafuti ; Majuro
+Why: Apia is the capital of Samoa, in Polynesia. Samoa has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: to
 A: Tonga
-Choices: New Zealand ; Nauru ; Marshall Islands
-Why: This is the flag of Tonga.
+Choices: Tuvalu ; Samoa ; Micronesia
+Why: That's the flag of Tonga, in Polynesia; its capital is Nuku'alofa.
 
 Type: short
 Q: What is the capital of Tonga?
 A: Nuku'alofa
-Choices: Suva ; Honiara ; Wellington
-Why: Nuku'alofa is the capital of Tonga.
+Choices: Funafuti ; Apia ; Port Vila
+Why: Nuku'alofa is the capital of Tonga, in Polynesia. Tonga has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: tv
 A: Tuvalu
-Choices: Micronesia ; Australia ; Tonga
-Why: This is the flag of Tuvalu.
+Choices: Samoa ; Tonga ; Kiribati
+Why: That's the flag of Tuvalu, in Polynesia; its capital is Funafuti.
 
 Type: short
 Q: What is the capital of Tuvalu?
 A: Funafuti
-Choices: Port Moresby ; South Tarawa ; Wellington
-Why: Funafuti is the capital of Tuvalu.
+Choices: Apia ; Nuku'alofa ; Yaren
+Why: Funafuti is the capital of Tuvalu, in Polynesia. Tuvalu shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Samoa
 A: Samoa
-Choices: Nauru ; Tonga ; Palau
+Choices: Tuvalu ; Tonga ; New Zealand
 Why: Samoa has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Tonga
 A: Tonga
-Choices: Australia ; Palau ; Marshall Islands
+Choices: Samoa ; Tuvalu ; Australia
 Why: Tonga has no land neighbours: every border is at sea.
 
 Type: order

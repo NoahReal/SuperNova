@@ -35,112 +35,112 @@ Type: short
 Q: Which country's flag is this?
 Flag: am
 A: Armenia
-Choices: Lebanon ; Brunei ; Iran
-Why: This is the flag of Armenia.
+Choices: Azerbaijan ; Iran ; Georgia
+Why: That's the flag of Armenia, in Western Asia; its capital is Yerevan.
 
 Type: short
 Q: What is the capital of Armenia?
 A: Yerevan
-Choices: Ankara ; Manila ; Dili
-Why: Yerevan is the capital of Armenia.
+Choices: Beirut ; Doha ; Damascus
+Why: Yerevan is the capital of Armenia, in Western Asia. Armenia is landlocked, with no coastline, and borders Azerbaijan, Georgia, Iran and Turkey (Türkiye).
 
 Type: short
 Q: Which country's flag is this?
 Flag: il
 A: Israel
-Choices: Uzbekistan ; Malaysia ; Vietnam
-Why: This is the flag of Israel.
+Choices: Syria ; Jordan ; Palestine
+Why: That's the flag of Israel, in Western Asia; its capital is Jerusalem.
 
 Type: short
 Q: What is the capital of Israel?
 A: Jerusalem
-Choices: New Delhi ; Doha ; Thimphu
-Why: Jerusalem is the capital of Israel.
+Choices: Amman ; Baku ; Manama
+Why: Jerusalem is the capital of Israel, in Western Asia. Israel borders Egypt, Jordan, Lebanon, Palestine and Syria.
 
 Type: short
 Q: Which country's flag is this?
 Flag: kw
 A: Kuwait
-Choices: Timor-Leste ; Syria ; Bahrain
-Why: This is the flag of Kuwait.
+Choices: Iraq ; Saudi Arabia ; Oman
+Why: That's the flag of Kuwait, in Western Asia; its capital is Kuwait City.
 
 Type: short
 Q: What is the capital of Kuwait?
 A: Kuwait City
-Choices: Hanoi ; Manila ; Ulan Bator
-Why: Kuwait City is the capital of Kuwait.
+Choices: Yerevan ; Damascus ; Ramallah
+Why: Kuwait City is the capital of Kuwait, in Western Asia. Kuwait borders Iraq and Saudi Arabia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: qa
 A: Qatar
-Choices: Israel ; Georgia ; Armenia
-Why: This is the flag of Qatar.
+Choices: Saudi Arabia ; Syria ; Azerbaijan
+Why: That's the flag of Qatar, in Western Asia; its capital is Doha.
 
 Type: short
 Q: What is the capital of Qatar?
 A: Doha
-Choices: Kuala Lumpur ; Astana ; Damascus
-Why: Doha is the capital of Qatar.
+Choices: Amman ; Beirut ; Sana'a
+Why: Doha is the capital of Qatar, in Western Asia. Qatar borders Saudi Arabia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: lb
 A: Lebanon
-Choices: Israel ; Timor-Leste ; Brunei
-Why: This is the flag of Lebanon.
+Choices: Syria ; Israel ; Jordan
+Why: That's the flag of Lebanon, in Western Asia; its capital is Beirut.
 
 Type: short
 Q: What is the capital of Lebanon?
 A: Beirut
-Choices: Thimphu ; Ramallah ; Manila
-Why: Beirut is the capital of Lebanon.
+Choices: Damascus ; Doha ; Ankara
+Why: Beirut is the capital of Lebanon, in Western Asia. Lebanon borders Israel and Syria.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ps
 A: Palestine
-Choices: Taiwan ; Tajikistan ; Iran
-Why: This is the flag of Palestine.
+Choices: Jordan ; Israel ; Georgia
+Why: That's the flag of Palestine, in Western Asia; its capital is Ramallah.
 
 Type: short
 Q: What is the capital of Palestine?
 A: Ramallah
-Choices: New Delhi ; Tbilisi ; Kuwait City
-Why: Ramallah is the capital of Palestine.
+Choices: Amman ; Damascus ; Abu Dhabi
+Why: Ramallah is the capital of Palestine, in Western Asia. Palestine borders Israel, Egypt and Jordan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: bh
 A: Bahrain
-Choices: Brunei ; China ; Saudi Arabia
-Why: This is the flag of Bahrain.
+Choices: Kuwait ; Lebanon ; Turkey (Türkiye)
+Why: That's the flag of Bahrain, in Western Asia; its capital is Manama.
 
 Type: short
 Q: What is the capital of Bahrain?
 A: Manama
-Choices: Manila ; Thimphu ; Kuwait City
-Why: Manama is the capital of Bahrain.
+Choices: Baghdad ; Kuwait City ; Yerevan
+Why: Manama is the capital of Bahrain, in Western Asia. Bahrain is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Armenia
 A: Armenia
-Choices: Sri Lanka ; Uzbekistan ; Tajikistan
+Choices: Georgia ; Turkey (Türkiye) ; Azerbaijan
 Why: Armenia is landlocked, with no coastline, and borders Azerbaijan, Georgia, Iran and Turkey (Türkiye).
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Israel
 A: Israel
-Choices: Georgia ; Bahrain ; Cambodia
+Choices: Jordan ; Syria ; Lebanon
 Why: Israel borders Egypt, Jordan, Lebanon, Palestine and Syria.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Kuwait
 A: Kuwait
-Choices: Jordan ; Bahrain ; Malaysia
+Choices: Iraq ; Saudi Arabia ; Turkey (Türkiye)
 Why: Kuwait borders Iraq and Saudi Arabia.
 
 Type: order

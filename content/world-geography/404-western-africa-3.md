@@ -33,101 +33,101 @@ Type: short
 Q: Which country's flag is this?
 Flag: lr
 A: Liberia
-Choices: Zimbabwe ; Côte d'Ivoire (Ivory Coast) ; São Tomé and Príncipe
-Why: This is the flag of Liberia.
+Choices: Côte d'Ivoire (Ivory Coast) ; Sierra Leone ; Guinea
+Why: That's the flag of Liberia, in Western Africa; its capital is Monrovia.
 
 Type: short
 Q: What is the capital of Liberia?
 A: Monrovia
-Choices: Dodoma ; Yamoussoukro ; Khartoum
-Why: Monrovia is the capital of Liberia.
+Choices: Praia ; Accra ; Abuja
+Why: Monrovia is the capital of Liberia, in Western Africa. Liberia borders Guinea, Côte d'Ivoire (Ivory Coast) and Sierra Leone.
 
 Type: short
 Q: Which country's flag is this?
 Flag: sl
 A: Sierra Leone
-Choices: Chad ; Djibouti ; Burundi
-Why: This is the flag of Sierra Leone.
+Choices: Liberia ; Guinea ; Ghana
+Why: That's the flag of Sierra Leone, in Western Africa; its capital is Freetown.
 
 Type: short
 Q: What is the capital of Sierra Leone?
 A: Freetown
-Choices: Rabat ; Lobamba ; Dodoma
-Why: Freetown is the capital of Sierra Leone.
+Choices: Yamoussoukro ; Porto-Novo ; Nouakchott
+Why: Freetown is the capital of Sierra Leone, in Western Africa. Sierra Leone borders Guinea and Liberia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: tg
 A: Togo
-Choices: Central African Republic ; Burkina Faso ; Guinea-Bissau
-Why: This is the flag of Togo.
+Choices: Benin ; Burkina Faso ; Ghana
+Why: That's the flag of Togo, in Western Africa; its capital is Lomé.
 
 Type: short
 Q: What is the capital of Togo?
 A: Lomé
-Choices: Freetown ; Kigali ; Libreville
-Why: Lomé is the capital of Togo.
+Choices: Abuja ; Monrovia ; Banjul
+Why: Lomé is the capital of Togo, in Western Africa. Togo borders Benin, Burkina Faso and Ghana.
 
 Type: short
 Q: Which country's flag is this?
 Flag: gw
 A: Guinea-Bissau
-Choices: Rwanda ; Central African Republic ; Senegal
-Why: This is the flag of Guinea-Bissau.
+Choices: Guinea ; Senegal ; Côte d'Ivoire (Ivory Coast)
+Why: That's the flag of Guinea-Bissau, in Western Africa; its capital is Bissau.
 
 Type: short
 Q: What is the capital of Guinea-Bissau?
 A: Bissau
-Choices: Moroni ; Rabat ; Dakar
-Why: Bissau is the capital of Guinea-Bissau.
+Choices: Accra ; Dakar ; Porto-Novo
+Why: Bissau is the capital of Guinea-Bissau, in Western Africa. Guinea-Bissau borders Guinea and Senegal.
 
 Type: short
 Q: Which country's flag is this?
 Flag: gm
 A: The Gambia
 Also: Gambia
-Choices: Sierra Leone ; Tanzania ; Gabon
-Why: This is the flag of The Gambia.
+Choices: Senegal ; Mauritania ; Guinea
+Why: That's the flag of The Gambia, in Western Africa; its capital is Banjul.
 
 Type: short
 Q: What is the capital of The Gambia?
 A: Banjul
-Choices: Accra ; Maseru ; Lilongwe
-Why: Banjul is the capital of The Gambia.
+Choices: Monrovia ; Yamoussoukro ; Lomé
+Why: Banjul is the capital of The Gambia, in Western Africa. The Gambia borders Senegal.
 
 Type: short
 Q: Which country's flag is this?
 Flag: cv
 A: Cabo Verde
 Also: Cape Verde
-Choices: Burkina Faso ; Madagascar ; Liberia
-Why: This is the flag of Cabo Verde.
+Choices: Sierra Leone ; Mali ; Mauritania
+Why: That's the flag of Cabo Verde, in Western Africa; its capital is Praia.
 
 Type: short
 Q: What is the capital of Cabo Verde?
 A: Praia
-Choices: Tripoli ; Juba ; Conakry
-Why: Praia is the capital of Cabo Verde.
+Choices: Nouakchott ; Monrovia ; Conakry
+Why: Praia is the capital of Cabo Verde, in Western Africa. Cabo Verde is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Liberia
 A: Liberia
-Choices: Lesotho ; Somalia ; Togo
+Choices: Côte d'Ivoire (Ivory Coast) ; Sierra Leone ; Guinea
 Why: Liberia borders Guinea, Côte d'Ivoire (Ivory Coast) and Sierra Leone.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Sierra Leone
 A: Sierra Leone
-Choices: Chad ; Togo ; South Africa
+Choices: Liberia ; Guinea ; Côte d'Ivoire (Ivory Coast)
 Why: Sierra Leone borders Guinea and Liberia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Togo
 A: Togo
-Choices: Côte d'Ivoire (Ivory Coast) ; Kenya ; Cameroon
+Choices: Burkina Faso ; Benin ; Ghana
 Why: Togo borders Benin, Burkina Faso and Ghana.
 
 Type: order

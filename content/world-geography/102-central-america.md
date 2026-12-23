@@ -52,112 +52,112 @@ Type: short
 Q: Which country's flag is this?
 Flag: ni
 A: Nicaragua
-Choices: Dominican Republic ; Panama ; Costa Rica
-Why: This is the flag of Nicaragua.
+Choices: Honduras ; Costa Rica ; Guatemala
+Why: That's the flag of Nicaragua, in Central America; its capital is Managua.
 
 Type: short
 Q: What is the capital of Nicaragua?
 A: Managua
-Choices: Tegucigalpa ; St. George's ; Kingstown
-Why: Managua is the capital of Nicaragua.
+Choices: San Salvador ; Guatemala City ; Belmopan
+Why: Managua is the capital of Nicaragua, in Central America. Nicaragua borders Costa Rica and Honduras.
 
 Type: short
 Q: Which country's flag is this?
 Flag: hn
 A: Honduras
-Choices: Nicaragua ; Bolivia ; Saint Vincent and the Grenadines
-Why: This is the flag of Honduras.
+Choices: El Salvador ; Nicaragua ; Guatemala
+Why: That's the flag of Honduras, in Central America; its capital is Tegucigalpa.
 
 Type: short
 Q: What is the capital of Honduras?
 A: Tegucigalpa
-Choices: Ottawa ; Santiago ; Santo Domingo
-Why: Tegucigalpa is the capital of Honduras.
+Choices: San José ; San Salvador ; Panama City
+Why: Tegucigalpa is the capital of Honduras, in Central America. Honduras borders Guatemala, El Salvador and Nicaragua.
 
 Type: short
 Q: Which country's flag is this?
 Flag: gt
 A: Guatemala
-Choices: Brazil ; Bolivia ; Colombia
-Why: This is the flag of Guatemala.
+Choices: Mexico ; Belize ; Honduras
+Why: That's the flag of Guatemala, in Central America; its capital is Guatemala City.
 
 Type: short
 Q: What is the capital of Guatemala?
 A: Guatemala City
-Choices: Sucre ; Lima ; Nassau
-Why: Guatemala City is the capital of Guatemala.
+Choices: San José ; Belmopan ; Managua
+Why: Guatemala City is the capital of Guatemala, in Central America. Guatemala borders Belize, El Salvador, Honduras and Mexico.
 
 Type: short
 Q: Which country's flag is this?
 Flag: pa
 A: Panama
-Choices: Cuba ; Guyana ; Uruguay
-Why: This is the flag of Panama.
+Choices: Colombia ; Costa Rica ; Honduras
+Why: That's the flag of Panama, in Central America; its capital is Panama City.
 
 Type: short
 Q: What is the capital of Panama?
 A: Panama City
-Choices: Belmopan ; Santo Domingo ; Tegucigalpa
-Why: Panama City is the capital of Panama.
+Choices: Managua ; Tegucigalpa ; San José
+Why: Panama City is the capital of Panama, in Central America. Panama borders Colombia and Costa Rica.
 
 Type: short
 Q: Which country's flag is this?
 Flag: cr
 A: Costa Rica
-Choices: United States ; Chile ; Brazil
-Why: This is the flag of Costa Rica.
+Choices: Panama ; Nicaragua ; Belize
+Why: That's the flag of Costa Rica, in Central America; its capital is San José.
 
 Type: short
 Q: What is the capital of Costa Rica?
 A: San José
-Choices: Caracas ; Quito ; Roseau
-Why: San José is the capital of Costa Rica.
+Choices: Managua ; San Salvador ; Panama City
+Why: San José is the capital of Costa Rica, in Central America. Costa Rica borders Nicaragua and Panama.
 
 Type: short
 Q: Which country's flag is this?
 Flag: bz
 A: Belize
-Choices: Canada ; El Salvador ; Guatemala
-Why: This is the flag of Belize.
+Choices: Guatemala ; Mexico ; Panama
+Why: That's the flag of Belize, in Central America; its capital is Belmopan.
 
 Type: short
 Q: What is the capital of Belize?
 A: Belmopan
-Choices: Bogotá ; Mexico City ; Santiago
-Why: Belmopan is the capital of Belize.
+Choices: Guatemala City ; Panama City ; Tegucigalpa
+Why: Belmopan is the capital of Belize, in Central America. Belize borders Guatemala and Mexico.
 
 Type: short
 Q: Which country's flag is this?
 Flag: sv
 A: El Salvador
-Choices: Belize ; Colombia ; Trinidad and Tobago
-Why: This is the flag of El Salvador.
+Choices: Guatemala ; Honduras ; Costa Rica
+Why: That's the flag of El Salvador, in Central America; its capital is San Salvador.
 
 Type: short
 Q: What is the capital of El Salvador?
 A: San Salvador
-Choices: Havana ; Brasília ; Buenos Aires
-Why: San Salvador is the capital of El Salvador.
+Choices: Managua ; Panama City ; Belmopan
+Why: San Salvador is the capital of El Salvador, in Central America. El Salvador borders Guatemala and Honduras.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Nicaragua
 A: Nicaragua
-Choices: El Salvador ; Dominican Republic ; Chile
+Choices: Honduras ; Costa Rica ; Guatemala
 Why: Nicaragua borders Costa Rica and Honduras.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Honduras
 A: Honduras
-Choices: Colombia ; Bolivia ; Argentina
+Choices: Guatemala ; Nicaragua ; El Salvador
 Why: Honduras borders Guatemala, El Salvador and Nicaragua.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Guatemala
 A: Guatemala
-Choices: Brazil ; Guyana ; Grenada
+Choices: Honduras ; Mexico ; Belize
 Why: Guatemala borders Belize, El Salvador, Honduras and Mexico.
 
 Type: order

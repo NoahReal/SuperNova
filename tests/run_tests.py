@@ -358,6 +358,10 @@ async def main():
         top = await pg.evaluate("Math.round(document.querySelector('.lsec p').getBoundingClientRect().top)")
         check(top < 700, f'phone: the lesson starts above the fold ({top}px)')
         check(await pg.locator('.srcs a').count() >= 2, 'rewritten lessons list the sources they were checked against')
+        parts = {k: await pg.locator(k).count() for k in ('.lsum', '.exbox', '.recap li', 'b.kt', '.midq')}
+        check(parts['.lsum'] == 1 and parts['.exbox'] >= 1 and parts['.recap li'] >= 3 and parts['b.kt'] >= 2 and parts['.midq'] == 1, f'a rewritten lesson has its summary, example box, key terms, quick check and recap ({parts})')
+        await pg.locator('.midq .opt[data-ok="1"]').click(); await pg.wait_for_timeout(100)
+        check(await pg.locator('.midq .opt.right').count() == 1 and await pg.locator('.midq .midwhy').is_visible(), 'the quick check marks the answer and explains it, without a score')
         await pg.goto(base + '#/join/sn-07'); await pg.wait_for_timeout(900)
         stj = json.loads(await pg.evaluate("localStorage.getItem('supernova-v2')"))
         check((stj.get('pilot') or {}).get('code') == 'SN-07', 'a tester link (#/join/CODE) joins the pilot study')

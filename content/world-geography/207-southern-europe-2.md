@@ -29,74 +29,74 @@ Type: short
 Q: Which country's flag is this?
 Flag: ad
 A: Andorra
-Choices: Czechia ; Netherlands ; Belarus
-Why: This is the flag of Andorra.
+Choices: Spain ; France ; Malta
+Why: That's the flag of Andorra, in Southern Europe; its capital is Andorra la Vella.
 
 Type: short
 Q: What is the capital of Andorra?
 A: Andorra la Vella
-Choices: Valletta ; Skopje ; Reykjavik
-Why: Andorra la Vella is the capital of Andorra.
+Choices: City of San Marino ; Valletta ; Lisbon
+Why: Andorra la Vella is the capital of Andorra, in Southern Europe. Andorra is landlocked, with no coastline, and borders France and Spain.
 
 Type: short
 Q: Which country's flag is this?
 Flag: mt
 A: Malta
-Choices: Andorra ; Russia ; Albania
-Why: This is the flag of Malta.
+Choices: Greece ; Spain ; San Marino
+Why: That's the flag of Malta, in Southern Europe; its capital is Valletta.
 
 Type: short
 Q: What is the capital of Malta?
 A: Valletta
-Choices: Tirana ; Ljubljana ; Dublin
-Why: Valletta is the capital of Malta.
+Choices: Athens ; Madrid ; Vatican City
+Why: Valletta is the capital of Malta, in Southern Europe. Malta has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: sm
 A: San Marino
-Choices: Belgium ; Ukraine ; Portugal
-Why: This is the flag of San Marino.
+Choices: Italy ; Vatican City ; Cyprus
+Why: That's the flag of San Marino, in Southern Europe; its capital is City of San Marino.
 
 Type: short
 Q: What is the capital of San Marino?
 A: City of San Marino
-Choices: Oslo ; Kyiv ; Belgrade
-Why: City of San Marino is the capital of San Marino.
+Choices: Lisbon ; Madrid ; Athens
+Why: City of San Marino is the capital of San Marino, in Southern Europe. San Marino is landlocked, with no coastline, and borders Italy.
 
 Type: short
 Q: Which country's flag is this?
 Flag: va
 A: Vatican City
 Also: Vatican ; Holy See
-Choices: Slovakia ; Norway ; Italy
-Why: This is the flag of Vatican City.
+Choices: Italy ; Cyprus ; Portugal
+Why: That's the flag of Vatican City, in Southern Europe; its capital is Vatican City.
 
 Type: short
 Q: What is the capital of Vatican City?
 A: Vatican City
-Choices: Sofia ; Podgorica ; Vienna
-Why: Vatican City is the capital of Vatican City.
+Choices: Athens ; Rome ; Lisbon
+Why: Vatican City is the capital of Vatican City, in Southern Europe. Vatican City is landlocked, with no coastline, and borders Italy.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Andorra
 A: Andorra
-Choices: Vatican City ; Netherlands ; Albania
+Choices: France ; Spain ; San Marino
 Why: Andorra is landlocked, with no coastline, and borders France and Spain.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Malta
 A: Malta
-Choices: Hungary ; Ukraine ; Estonia
+Choices: Andorra ; Spain ; Cyprus
 Why: Malta has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: San Marino
 A: San Marino
-Choices: Andorra ; Germany ; Greece
+Choices: Italy ; Greece ; Vatican City
 Why: San Marino is landlocked, with no coastline, and borders Italy.
 
 Type: order

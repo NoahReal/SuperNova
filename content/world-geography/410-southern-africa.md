@@ -31,87 +31,87 @@ Type: short
 Q: Which country's flag is this?
 Flag: za
 A: South Africa
-Choices: Ethiopia ; Lesotho ; Sudan
-Why: This is the flag of South Africa.
+Choices: Lesotho ; Mozambique ; Botswana
+Why: That's the flag of South Africa, in Southern Africa; its capital is Pretoria.
 
 Type: short
 Q: What is the capital of South Africa?
 A: Pretoria
-Choices: Antananarivo ; Djibouti ; Algiers
-Why: Pretoria is the capital of South Africa.
+Choices: Maseru ; Lobamba ; Gaborone
+Why: Pretoria is the capital of South Africa, in Southern Africa. South Africa borders Botswana, Lesotho, Mozambique, Namibia, Eswatini and Zimbabwe.
 
 Type: short
 Q: Which country's flag is this?
 Flag: na
 A: Namibia
-Choices: Cabo Verde ; South Africa ; Lesotho
-Why: This is the flag of Namibia.
+Choices: Angola ; South Africa ; Botswana
+Why: That's the flag of Namibia, in Southern Africa; its capital is Windhoek.
 
 Type: short
 Q: What is the capital of Namibia?
 A: Windhoek
-Choices: Dakar ; Conakry ; Juba
-Why: Windhoek is the capital of Namibia.
+Choices: Gaborone ; Maseru ; Lobamba
+Why: Windhoek is the capital of Namibia, in Southern Africa. Namibia borders Angola, Botswana, South Africa and Zambia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: bw
 A: Botswana
-Choices: Zambia ; Namibia ; Mozambique
-Why: This is the flag of Botswana.
+Choices: Zimbabwe ; Zambia ; Namibia
+Why: That's the flag of Botswana, in Southern Africa; its capital is Gaborone.
 
 Type: short
 Q: What is the capital of Botswana?
 A: Gaborone
-Choices: Antananarivo ; Algiers ; Juba
-Why: Gaborone is the capital of Botswana.
+Choices: Lobamba ; Maseru ; Pretoria
+Why: Gaborone is the capital of Botswana, in Southern Africa. Botswana is landlocked, with no coastline, and borders Namibia, South Africa, Zambia and Zimbabwe.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ls
 A: Lesotho
-Choices: Eswatini ; Rwanda ; Botswana
-Why: This is the flag of Lesotho.
+Choices: South Africa ; Botswana ; Eswatini
+Why: That's the flag of Lesotho, in Southern Africa; its capital is Maseru.
 
 Type: short
 Q: What is the capital of Lesotho?
 A: Maseru
-Choices: Victoria ; Cairo ; Algiers
-Why: Maseru is the capital of Lesotho.
+Choices: Gaborone ; Lobamba ; Windhoek
+Why: Maseru is the capital of Lesotho, in Southern Africa. Lesotho is landlocked, with no coastline, and borders South Africa.
 
 Type: short
 Q: Which country's flag is this?
 Flag: sz
 A: Eswatini
 Also: Swaziland
-Choices: Comoros ; Burundi ; Ethiopia
-Why: This is the flag of Eswatini.
+Choices: Mozambique ; South Africa ; Botswana
+Why: That's the flag of Eswatini, in Southern Africa; its capital is Lobamba.
 
 Type: short
 Q: What is the capital of Eswatini?
 A: Lobamba
-Choices: Porto-Novo ; Lusaka ; Accra
-Why: Lobamba is the capital of Eswatini.
+Choices: Windhoek ; Maseru ; Gaborone
+Why: Lobamba is the capital of Eswatini, in Southern Africa. Eswatini is landlocked, with no coastline, and borders Mozambique and South Africa.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: South Africa
 A: South Africa
-Choices: Kenya ; Nigeria ; Mauritius
+Choices: Zimbabwe ; Botswana ; Eswatini
 Why: South Africa borders Botswana, Lesotho, Mozambique, Namibia, Eswatini and Zimbabwe.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Namibia
 A: Namibia
-Choices: Tunisia ; Morocco ; Eswatini
+Choices: Botswana ; Zambia ; Angola
 Why: Namibia borders Angola, Botswana, South Africa and Zambia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Botswana
 A: Botswana
-Choices: Ghana ; Guinea ; Malawi
+Choices: Zimbabwe ; South Africa ; Zambia
 Why: Botswana is landlocked, with no coastline, and borders Namibia, South Africa, Zambia and Zimbabwe.
 
 Type: order

@@ -31,86 +31,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: mg
 A: Madagascar
-Choices: Comoros ; São Tomé and Príncipe ; Chad
-Why: This is the flag of Madagascar.
+Choices: Comoros ; Zimbabwe ; Ethiopia
+Why: That's the flag of Madagascar, in Eastern Africa; its capital is Antananarivo.
 
 Type: short
 Q: What is the capital of Madagascar?
 A: Antananarivo
-Choices: Victoria ; Ciudad de la Paz ; Maseru
-Why: Antananarivo is the capital of Madagascar.
+Choices: Victoria ; Gitega ; Addis Ababa
+Why: Antananarivo is the capital of Madagascar, in Eastern Africa. Madagascar is an island nation, with no land borders.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ke
 A: Kenya
-Choices: Mauritius ; Egypt ; Cabo Verde
-Why: This is the flag of Kenya.
+Choices: South Sudan ; Tanzania ; Ethiopia
+Why: That's the flag of Kenya, in Eastern Africa; its capital is Nairobi.
 
 Type: short
 Q: What is the capital of Kenya?
 A: Nairobi
-Choices: Lomé ; Rabat ; Bangui
-Why: Nairobi is the capital of Kenya.
+Choices: Maputo ; Moroni ; Djibouti
+Why: Nairobi is the capital of Kenya, in Eastern Africa. Kenya borders Ethiopia, Somalia, South Sudan, Tanzania and Uganda.
 
 Type: short
 Q: Which country's flag is this?
 Flag: zw
 A: Zimbabwe
-Choices: Guinea-Bissau ; Chad ; Kenya
-Why: This is the flag of Zimbabwe.
+Choices: Mozambique ; Botswana ; Zambia
+Why: That's the flag of Zimbabwe, in Eastern Africa; its capital is Harare.
 
 Type: short
 Q: What is the capital of Zimbabwe?
 A: Harare
-Choices: Maseru ; Juba ; Ouagadougou
-Why: Harare is the capital of Zimbabwe.
+Choices: Lilongwe ; Nairobi ; Moroni
+Why: Harare is the capital of Zimbabwe, in Eastern Africa. Zimbabwe is landlocked, with no coastline, and borders Botswana, Mozambique, South Africa and Zambia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ug
 A: Uganda
-Choices: Zimbabwe ; Sudan ; Côte d'Ivoire (Ivory Coast)
-Why: This is the flag of Uganda.
+Choices: South Sudan ; Kenya ; Rwanda
+Why: That's the flag of Uganda, in Eastern Africa; its capital is Kampala.
 
 Type: short
 Q: What is the capital of Uganda?
 A: Kampala
-Choices: Abuja ; Tripoli ; Luanda
-Why: Kampala is the capital of Uganda.
+Choices: Moroni ; Lusaka ; Gitega
+Why: Kampala is the capital of Uganda, in Eastern Africa. Uganda is landlocked, with no coastline, and borders the Democratic Republic of the Congo, Kenya, Rwanda, South Sudan and Tanzania.
 
 Type: short
 Q: Which country's flag is this?
 Flag: mw
 A: Malawi
-Choices: Kenya ; Rwanda ; Angola
-Why: This is the flag of Malawi.
+Choices: Zambia ; Mozambique ; Tanzania
+Why: That's the flag of Malawi, in Eastern Africa; its capital is Lilongwe.
 
 Type: short
 Q: What is the capital of Malawi?
 A: Lilongwe
-Choices: Yaoundé ; Accra ; Gitega
-Why: Lilongwe is the capital of Malawi.
+Choices: Kigali ; Djibouti ; Mogadishu
+Why: Lilongwe is the capital of Malawi, in Eastern Africa. Malawi is landlocked, with no coastline, and borders Mozambique, Tanzania and Zambia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Madagascar
 A: Madagascar
-Choices: Cameroon ; Mauritius ; Côte d'Ivoire (Ivory Coast)
+Choices: Uganda ; Rwanda ; Ethiopia
 Why: Madagascar is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Kenya
 A: Kenya
-Choices: Rwanda ; Tunisia ; Algeria
+Choices: Uganda ; Somalia ; Ethiopia
 Why: Kenya borders Ethiopia, Somalia, South Sudan, Tanzania and Uganda.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Zimbabwe
 A: Zimbabwe
-Choices: Somalia ; Seychelles ; South Sudan
+Choices: Botswana ; Zambia ; South Africa
 Why: Zimbabwe is landlocked, with no coastline, and borders Botswana, Mozambique, South Africa and Zambia.
 
 Type: order

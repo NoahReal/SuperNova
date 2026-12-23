@@ -46,86 +46,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: br
 A: Brazil
-Choices: Suriname ; El Salvador ; Bolivia
-Why: This is the flag of Brazil.
+Choices: Venezuela ; Bolivia ; Suriname
+Why: That's the flag of Brazil, in South America; its capital is Brasília.
 
 Type: short
 Q: What is the capital of Brazil?
 A: Brasília
-Choices: Havana ; Sucre ; Port of Spain
-Why: Brasília is the capital of Brazil.
+Choices: Asunción ; Bogotá ; Sucre
+Why: Brasília is the capital of Brazil, in South America. Brazil borders Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay and Venezuela.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ar
 A: Argentina
-Choices: Bolivia ; Honduras ; Brazil
-Why: This is the flag of Argentina.
+Choices: Bolivia ; Uruguay ; Brazil
+Why: That's the flag of Argentina, in South America; its capital is Buenos Aires.
 
 Type: short
 Q: What is the capital of Argentina?
 A: Buenos Aires
-Choices: Kingston ; Havana ; Santiago
-Why: Buenos Aires is the capital of Argentina.
+Choices: Caracas ; Lima ; Brasília
+Why: Buenos Aires is the capital of Argentina, in South America. Argentina borders Bolivia, Brazil, Chile, Paraguay and Uruguay.
 
 Type: short
 Q: Which country's flag is this?
 Flag: pe
 A: Peru
-Choices: Panama ; Bolivia ; Honduras
-Why: This is the flag of Peru.
+Choices: Chile ; Brazil ; Bolivia
+Why: That's the flag of Peru, in South America; its capital is Lima.
 
 Type: short
 Q: What is the capital of Peru?
 A: Lima
-Choices: Washington D.C. ; Caracas ; Panama City
-Why: Lima is the capital of Peru.
+Choices: Santiago ; Brasília ; Sucre
+Why: Lima is the capital of Peru, in South America. Peru borders Bolivia, Brazil, Chile, Colombia and Ecuador.
 
 Type: short
 Q: Which country's flag is this?
 Flag: co
 A: Colombia
-Choices: Venezuela ; Bahamas ; Grenada
-Why: This is the flag of Colombia.
+Choices: Panama ; Peru ; Brazil
+Why: That's the flag of Colombia, in South America; its capital is Bogotá.
 
 Type: short
 Q: What is the capital of Colombia?
 A: Bogotá
-Choices: San Salvador ; Georgetown ; Guatemala City
-Why: Bogotá is the capital of Colombia.
+Choices: Lima ; Georgetown ; Sucre
+Why: Bogotá is the capital of Colombia, in South America. Colombia borders Brazil, Ecuador, Panama, Peru and Venezuela.
 
 Type: short
 Q: Which country's flag is this?
 Flag: bo
 A: Bolivia
-Choices: Argentina ; Panama ; Cuba
-Why: This is the flag of Bolivia.
+Choices: Chile ; Brazil ; Argentina
+Why: That's the flag of Bolivia, in South America; its capital is Sucre.
 
 Type: short
 Q: What is the capital of Bolivia?
 A: Sucre
-Choices: Georgetown ; Ottawa ; Belmopan
-Why: Sucre is the capital of Bolivia.
+Choices: Georgetown ; Lima ; Santiago
+Why: Sucre is the capital of Bolivia, in South America. Bolivia is landlocked, with no coastline, and borders Argentina, Brazil, Chile, Paraguay and Peru.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Brazil
 A: Brazil
-Choices: Canada ; Honduras ; Haiti
+Choices: Bolivia ; Argentina ; Paraguay
 Why: Brazil borders Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay and Venezuela.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Argentina
 A: Argentina
-Choices: Costa Rica ; Guyana ; Peru
+Choices: Bolivia ; Brazil ; Uruguay
 Why: Argentina borders Bolivia, Brazil, Chile, Paraguay and Uruguay.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Peru
 A: Peru
-Choices: Costa Rica ; El Salvador ; Venezuela
+Choices: Colombia ; Ecuador ; Bolivia
 Why: Peru borders Bolivia, Brazil, Chile, Colombia and Ecuador.
 
 Type: order

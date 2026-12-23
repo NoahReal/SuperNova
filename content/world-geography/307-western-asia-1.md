@@ -31,73 +31,73 @@ Type: short
 Q: Which country's flag is this?
 Flag: sa
 A: Saudi Arabia
-Choices: Timor-Leste ; Syria ; Palestine
-Why: This is the flag of Saudi Arabia.
+Choices: Oman ; Yemen ; Iraq
+Why: That's the flag of Saudi Arabia, in Western Asia; its capital is Riyadh.
 
 Type: short
 Q: What is the capital of Saudi Arabia?
 A: Riyadh
-Choices: Muscat ; Ulan Bator ; Ramallah
-Why: Riyadh is the capital of Saudi Arabia.
+Choices: Yerevan ; Tbilisi ; Baku
+Why: Riyadh is the capital of Saudi Arabia, in Western Asia. Saudi Arabia borders Iraq, Jordan, Kuwait, Oman, Qatar, the United Arab Emirates and Yemen.
 
 Type: short
 Q: Which country's flag is this?
 Flag: tr
 A: Turkey (Türkiye)
 Also: Turkey ; Türkiye
-Choices: Singapore ; Mongolia ; Sri Lanka
-Why: This is the flag of Turkey (Türkiye).
+Choices: Azerbaijan ; Iraq ; Armenia
+Why: That's the flag of Turkey (Türkiye), in Western Asia; its capital is Ankara.
 
 Type: short
 Q: What is the capital of Turkey (Türkiye)?
 A: Ankara
-Choices: New Delhi ; Sana'a ; Yerevan
-Why: Ankara is the capital of Turkey (Türkiye).
+Choices: Muscat ; Amman ; Beirut
+Why: Ankara is the capital of Turkey (Türkiye), in Western Asia. Turkey (Türkiye) borders Armenia, Azerbaijan, Bulgaria, Georgia, Greece, Iran, Iraq and Syria.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ye
 A: Yemen
-Choices: Kyrgyzstan ; Armenia ; Philippines
-Why: This is the flag of Yemen.
+Choices: Saudi Arabia ; Oman ; Bahrain
+Why: That's the flag of Yemen, in Western Asia; its capital is Sana'a.
 
 Type: short
 Q: What is the capital of Yemen?
 A: Sana'a
-Choices: Ramallah ; Pyongyang ; Jakarta
-Why: Sana'a is the capital of Yemen.
+Choices: Manama ; Ankara ; Riyadh
+Why: Sana'a is the capital of Yemen, in Western Asia. Yemen borders Oman and Saudi Arabia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: iq
 A: Iraq
-Choices: Palestine ; Afghanistan ; Bahrain
-Why: This is the flag of Iraq.
+Choices: Syria ; Kuwait ; Saudi Arabia
+Why: That's the flag of Iraq, in Western Asia; its capital is Baghdad.
 
 Type: short
 Q: What is the capital of Iraq?
 A: Baghdad
-Choices: Tbilisi ; Phnom Penh ; Kuwait City
-Why: Baghdad is the capital of Iraq.
+Choices: Yerevan ; Doha ; Baku
+Why: Baghdad is the capital of Iraq, in Western Asia. Iraq borders Iran, Jordan, Kuwait, Saudi Arabia, Syria and Turkey (Türkiye).
 
 Type: short
 Q: Which country's flag is this?
 Flag: om
 A: Oman
-Choices: Brunei ; Israel ; Syria
-Why: This is the flag of Oman.
+Choices: Yemen ; Saudi Arabia ; Azerbaijan
+Why: That's the flag of Oman, in Western Asia; its capital is Muscat.
 
 Type: short
 Q: What is the capital of Oman?
 A: Muscat
-Choices: Seoul ; Dushanbe ; Manama
-Why: Muscat is the capital of Oman.
+Choices: Baku ; Sana'a ; Ramallah
+Why: Muscat is the capital of Oman, in Western Asia. Oman borders Saudi Arabia, the United Arab Emirates and Yemen.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Saudi Arabia
 A: Saudi Arabia
-Choices: South Korea ; Brunei ; Iraq
+Choices: Kuwait ; Iraq ; Yemen
 Why: Saudi Arabia borders Iraq, Jordan, Kuwait, Oman, Qatar, the United Arab Emirates and Yemen.
 
 Type: short
@@ -105,14 +105,14 @@ Q: Which country is highlighted on the map?
 Map: Turkey (Türkiye)
 A: Turkey (Türkiye)
 Also: Turkey ; Türkiye
-Choices: India ; Thailand ; Kyrgyzstan
+Choices: Iran ; Georgia ; Azerbaijan
 Why: Turkey (Türkiye) borders Armenia, Azerbaijan, Bulgaria, Georgia, Greece, Iran, Iraq and Syria.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Yemen
 A: Yemen
-Choices: Thailand ; Turkmenistan ; Philippines
+Choices: Oman ; Saudi Arabia ; Georgia
 Why: Yemen borders Oman and Saudi Arabia.
 
 Type: order

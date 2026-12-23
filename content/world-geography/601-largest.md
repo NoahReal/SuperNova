@@ -61,21 +61,21 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: Russia
 A: Russia
-Choices: Brazil ; Australia ; United States
+Choices: Belarus ; Ukraine ; China
 Why: Russia. Russia borders Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, North Korea, Latvia, Lithuania, Mongolia, Norway, Poland and Ukraine.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Canada
 A: Canada
-Choices: India ; Russia ; Australia
+Choices: United States ; Mexico ; Brazil
 Why: Canada. Canada borders the United States.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: China
 A: China
-Choices: United States ; Brazil ; Canada
+Choices: India ; North Korea ; Mongolia
 Why: China. China borders Afghanistan, Bhutan, Myanmar, India, Kazakhstan, Nepal, North Korea, Kyrgyzstan, Laos, Mongolia, Pakistan, Russia, Tajikistan and Vietnam.
 
 Type: short
@@ -83,21 +83,21 @@ Q: Which country is highlighted on the map?
 Map: United States
 A: United States
 Also: USA ; United States of America ; America
-Choices: Brazil ; Russia ; Russia
+Choices: Mexico ; Canada ; Brazil
 Why: United States. United States borders Canada and Mexico.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Brazil
 A: Brazil
-Choices: Russia ; Argentina ; United States
+Choices: Peru ; Paraguay ; Suriname
 Why: Brazil. Brazil borders Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay and Venezuela.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Canada, China and Montenegro?
-A: Montenegro
+Q: Which of these does NOT belong in this lesson's group: Canada, China and Croatia?
+A: Croatia
 Choices: Canada ; China
-Why: Montenegro is not one of them; Canada and China are.
+Why: Croatia is not one of them; Canada and China are.
 
 Type: explain
 Q: Why do the largest countries matter for understanding the world map?

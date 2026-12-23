@@ -33,100 +33,100 @@ Type: short
 Q: Which country's flag is this?
 Flag: my
 A: Malaysia
-Choices: Sri Lanka ; India ; Singapore
-Why: This is the flag of Malaysia.
+Choices: Indonesia ; Thailand ; Brunei
+Why: That's the flag of Malaysia, in South-Eastern Asia; its capital is Kuala Lumpur.
 
 Type: short
 Q: What is the capital of Malaysia?
 A: Kuala Lumpur
-Choices: Thimphu ; Amman ; Singapore
-Why: Kuala Lumpur is the capital of Malaysia.
+Choices: Singapore ; Vientiane ; Manila
+Why: Kuala Lumpur is the capital of Malaysia, in South-Eastern Asia. Malaysia borders Brunei, Indonesia and Thailand.
 
 Type: short
 Q: Which country's flag is this?
 Flag: la
 A: Laos
-Choices: Qatar ; Malaysia ; North Korea
-Why: This is the flag of Laos.
+Choices: Myanmar ; Cambodia ; Thailand
+Why: That's the flag of Laos, in South-Eastern Asia; its capital is Vientiane.
 
 Type: short
 Q: What is the capital of Laos?
 A: Vientiane
-Choices: Singapore ; Baku ; Hanoi
-Why: Vientiane is the capital of Laos.
+Choices: Manila ; Dili ; Bandar Seri Begawan
+Why: Vientiane is the capital of Laos, in South-Eastern Asia. Laos is landlocked, with no coastline, and borders Myanmar, Cambodia, China, Thailand and Vietnam.
 
 Type: short
 Q: Which country's flag is this?
 Flag: kh
 A: Cambodia
-Choices: Japan ; Thailand ; Sri Lanka
-Why: This is the flag of Cambodia.
+Choices: Vietnam ; Laos ; Thailand
+Why: That's the flag of Cambodia, in South-Eastern Asia; its capital is Phnom Penh.
 
 Type: short
 Q: What is the capital of Cambodia?
 A: Phnom Penh
-Choices: Ashgabat ; Colombo ; Dhaka
-Why: Phnom Penh is the capital of Cambodia.
+Choices: Bangkok ; Naypyidaw ; Bandar Seri Begawan
+Why: Phnom Penh is the capital of Cambodia, in South-Eastern Asia. Cambodia borders Laos, Thailand and Vietnam.
 
 Type: short
 Q: Which country's flag is this?
 Flag: tl
 A: Timor-Leste
 Also: East Timor
-Choices: Vietnam ; Cambodia ; Singapore
-Why: This is the flag of Timor-Leste.
+Choices: Indonesia ; Myanmar ; Philippines
+Why: That's the flag of Timor-Leste, in South-Eastern Asia; its capital is Dili.
 
 Type: short
 Q: What is the capital of Timor-Leste?
 A: Dili
-Choices: Tehran ; Sana'a ; Abu Dhabi
-Why: Dili is the capital of Timor-Leste.
+Choices: Hanoi ; Bandar Seri Begawan ; Vientiane
+Why: Dili is the capital of Timor-Leste, in South-Eastern Asia. Timor-Leste borders Indonesia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: bn
 A: Brunei
-Choices: India ; Bhutan ; Palestine
-Why: This is the flag of Brunei.
+Choices: Malaysia ; Cambodia ; Indonesia
+Why: That's the flag of Brunei, in South-Eastern Asia; its capital is Bandar Seri Begawan.
 
 Type: short
 Q: What is the capital of Brunei?
 A: Bandar Seri Begawan
-Choices: Bangkok ; Malé ; Colombo
-Why: Bandar Seri Begawan is the capital of Brunei.
+Choices: Bangkok ; Dili ; Vientiane
+Why: Bandar Seri Begawan is the capital of Brunei, in South-Eastern Asia. Brunei borders Malaysia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: sg
 A: Singapore
-Choices: Georgia ; India ; Philippines
-Why: This is the flag of Singapore.
+Choices: Brunei ; Timor-Leste ; Myanmar
+Why: That's the flag of Singapore, in South-Eastern Asia; its capital is Singapore.
 
 Type: short
 Q: What is the capital of Singapore?
 A: Singapore
-Choices: Sana'a ; Ulan Bator ; Damascus
-Why: Singapore is the capital of Singapore.
+Choices: Dili ; Hanoi ; Naypyidaw
+Why: Singapore is the capital of Singapore, in South-Eastern Asia. Singapore shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Malaysia
 A: Malaysia
-Choices: Brunei ; Turkmenistan ; Kuwait
+Choices: Brunei ; Indonesia ; Thailand
 Why: Malaysia borders Brunei, Indonesia and Thailand.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Laos
 A: Laos
-Choices: Timor-Leste ; Bangladesh ; Pakistan
+Choices: Thailand ; Vietnam ; Cambodia
 Why: Laos is landlocked, with no coastline, and borders Myanmar, Cambodia, China, Thailand and Vietnam.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Cambodia
 A: Cambodia
-Choices: Afghanistan ; Mongolia ; Timor-Leste
+Choices: Vietnam ; Laos ; Thailand
 Why: Cambodia borders Laos, Thailand and Vietnam.
 
 Type: order

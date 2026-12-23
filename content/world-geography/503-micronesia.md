@@ -31,86 +31,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: ki
 A: Kiribati
-Choices: New Zealand ; Tonga ; Micronesia
-Why: This is the flag of Kiribati.
+Choices: Palau ; Nauru ; Marshall Islands
+Why: That's the flag of Kiribati, in Micronesia; its capital is South Tarawa.
 
 Type: short
 Q: What is the capital of Kiribati?
 A: South Tarawa
-Choices: Honiara ; Yaren ; Port Vila
-Why: South Tarawa is the capital of Kiribati.
+Choices: Ngerulmud ; Majuro ; Yaren
+Why: South Tarawa is the capital of Kiribati, in Micronesia. Kiribati has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: fm
 A: Micronesia
-Choices: Australia ; Samoa ; Tuvalu
-Why: This is the flag of Micronesia.
+Choices: Kiribati ; Nauru ; Palau
+Why: That's the flag of Micronesia, in Micronesia; its capital is Palikir.
 
 Type: short
 Q: What is the capital of Micronesia?
 A: Palikir
-Choices: Wellington ; Port Vila ; Honiara
-Why: Palikir is the capital of Micronesia.
+Choices: Majuro ; South Tarawa ; Ngerulmud
+Why: Palikir is the capital of Micronesia, in Micronesia. Micronesia is an island nation, with no land borders.
 
 Type: short
 Q: Which country's flag is this?
 Flag: pw
 A: Palau
-Choices: Nauru ; Fiji ; Australia
-Why: This is the flag of Palau.
+Choices: Nauru ; Micronesia ; Marshall Islands
+Why: That's the flag of Palau, in Micronesia; its capital is Ngerulmud.
 
 Type: short
 Q: What is the capital of Palau?
 A: Ngerulmud
-Choices: Honiara ; Nuku'alofa ; Majuro
-Why: Ngerulmud is the capital of Palau.
+Choices: South Tarawa ; Majuro ; Yaren
+Why: Ngerulmud is the capital of Palau, in Micronesia. Palau has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: mh
 A: Marshall Islands
-Choices: New Zealand ; Tuvalu ; Micronesia
-Why: This is the flag of Marshall Islands.
+Choices: Nauru ; Kiribati ; Palau
+Why: That's the flag of Marshall Islands, in Micronesia; its capital is Majuro.
 
 Type: short
 Q: What is the capital of Marshall Islands?
 A: Majuro
-Choices: Palikir ; Canberra ; Yaren
-Why: Majuro is the capital of Marshall Islands.
+Choices: Palikir ; Ngerulmud ; South Tarawa
+Why: Majuro is the capital of Marshall Islands, in Micronesia. Marshall Islands is an island nation, with no land borders.
 
 Type: short
 Q: Which country's flag is this?
 Flag: nr
 A: Nauru
-Choices: Micronesia ; Micronesia ; Tuvalu
-Why: This is the flag of Nauru.
+Choices: Kiribati ; Palau ; Marshall Islands
+Why: That's the flag of Nauru, in Micronesia; its capital is Yaren.
 
 Type: short
 Q: What is the capital of Nauru?
 A: Yaren
-Choices: Nuku'alofa ; Honiara ; Apia
-Why: Yaren is the capital of Nauru.
+Choices: Majuro ; South Tarawa ; Ngerulmud
+Why: Yaren is the capital of Nauru, in Micronesia. Nauru has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Kiribati
 A: Kiribati
-Choices: Samoa ; Papua New Guinea ; Tuvalu
+Choices: Palau ; Marshall Islands ; Nauru
 Why: Kiribati has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Micronesia
 A: Micronesia
-Choices: Tonga ; Nauru ; Vanuatu
+Choices: Nauru ; Palau ; Marshall Islands
 Why: Micronesia is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Palau
 A: Palau
-Choices: Nauru ; Samoa ; Tuvalu
+Choices: Micronesia ; Kiribati ; Nauru
 Why: Palau has no land neighbours: every border is at sea.
 
 Type: order

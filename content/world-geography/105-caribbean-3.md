@@ -42,60 +42,60 @@ Type: short
 Q: Which country's flag is this?
 Flag: vc
 A: Saint Vincent and the Grenadines
-Choices: Uruguay ; Saint Kitts and Nevis ; Belize
-Why: This is the flag of Saint Vincent and the Grenadines.
+Choices: Haiti ; Dominican Republic ; Barbados
+Why: That's the flag of Saint Vincent and the Grenadines, in Caribbean; its capital is Kingstown.
 
 Type: short
 Q: What is the capital of Saint Vincent and the Grenadines?
 A: Kingstown
-Choices: Washington D.C. ; Bridgetown ; Brasília
-Why: Kingstown is the capital of Saint Vincent and the Grenadines.
+Choices: Saint John's ; St. George's ; Santo Domingo
+Why: Kingstown is the capital of Saint Vincent and the Grenadines, in Caribbean. Saint Vincent and the Grenadines has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country's flag is this?
 Flag: gd
 A: Grenada
-Choices: Guyana ; Saint Vincent and the Grenadines ; Costa Rica
-Why: This is the flag of Grenada.
+Choices: Cuba ; Trinidad and Tobago ; Saint Vincent and the Grenadines
+Why: That's the flag of Grenada, in Caribbean; its capital is St. George's.
 
 Type: short
 Q: What is the capital of Grenada?
 A: St. George's
-Choices: Belmopan ; Havana ; Santiago
-Why: St. George's is the capital of Grenada.
+Choices: Santo Domingo ; Castries ; Roseau
+Why: St. George's is the capital of Grenada, in Caribbean. Grenada is an island nation, with no land borders.
 
 Type: short
 Q: Which country's flag is this?
 Flag: kn
 A: Saint Kitts and Nevis
-Choices: Peru ; Grenada ; Jamaica
-Why: This is the flag of Saint Kitts and Nevis.
+Choices: Saint Vincent and the Grenadines ; Jamaica ; Trinidad and Tobago
+Why: That's the flag of Saint Kitts and Nevis, in Caribbean; its capital is Basseterre.
 
 Type: short
 Q: What is the capital of Saint Kitts and Nevis?
 A: Basseterre
-Choices: Brasília ; Panama City ; Havana
-Why: Basseterre is the capital of Saint Kitts and Nevis.
+Choices: Kingston ; Castries ; Port-au-Prince
+Why: Basseterre is the capital of Saint Kitts and Nevis, in Caribbean. Saint Kitts and Nevis shares no land border with any country; it is surrounded by sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Saint Vincent and the Grenadines
 A: Saint Vincent and the Grenadines
-Choices: Suriname ; Guyana ; Jamaica
+Choices: Haiti ; Dominican Republic ; Antigua and Barbuda
 Why: Saint Vincent and the Grenadines has no land neighbours: every border is at sea.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Grenada
 A: Grenada
-Choices: Chile ; Belize ; Colombia
+Choices: Saint Kitts and Nevis ; Dominica ; Dominican Republic
 Why: Grenada is an island nation, with no land borders.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Saint Kitts and Nevis
 A: Saint Kitts and Nevis
-Choices: Venezuela ; Bolivia ; Bahamas
+Choices: Antigua and Barbuda ; Saint Vincent and the Grenadines ; Dominican Republic
 Why: Saint Kitts and Nevis shares no land border with any country; it is surrounded by sea.
 
 Type: order

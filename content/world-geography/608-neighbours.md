@@ -45,28 +45,28 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: China
 A: China
-Choices: Brazil ; Russia ; Brazil
+Choices: Russia ; Mongolia ; North Korea
 Why: China. China borders Afghanistan, Bhutan, Myanmar, India, Kazakhstan, Nepal, North Korea, Kyrgyzstan, Laos, Mongolia, Pakistan, Russia, Tajikistan and Vietnam.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Russia
 A: Russia
-Choices: China ; China ; Brazil
+Choices: Belarus ; Ukraine ; China
 Why: Russia. Russia borders Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, North Korea, Latvia, Lithuania, Mongolia, Norway, Poland and Ukraine.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Brazil
 A: Brazil
-Choices: Russia ; China ; Russia
+Choices: Argentina ; Uruguay ; Paraguay
 Why: Brazil. Brazil borders Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay and Venezuela.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Brazil, Russia and United Kingdom?
-A: United Kingdom
+Q: Which of these does NOT belong in this lesson's group: Brazil, India and Russia?
+A: India
 Choices: Russia ; Brazil
-Why: United Kingdom is not one of them; Russia and Brazil are.
+Why: India is not one of them; Russia and Brazil are.
 
 Type: explain
 Q: Why might having many neighbours be both an advantage and a challenge?

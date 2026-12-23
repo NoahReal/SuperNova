@@ -79,6 +79,10 @@ def addon(path, meta, sections, questions):
     heads = [x['h'] for x in sections]
     for i in range(1, len(parts), 2):
         head, txt = parts[i].strip(), parts[i + 1].strip()
+        if head == 'Summary':
+            meta['summary'] = ' '.join(paras(txt)); continue
+        if head == 'Now you know':
+            meta['recap'] = [x.strip()[2:].strip() for x in txt.splitlines() if x.strip().startswith('- ')]; continue
         if head == 'Example':
             ps = paras(txt); ps[0] = ps[0] if ps[0].startswith('Example:') else 'Example: ' + ps[0]
             host = next((x for x in sections if x['h'] in ('How it works', 'A real example')), None)
@@ -250,7 +254,7 @@ for cdir in DIRS:
         lessons.append({'id': lid, 'when': {'y': int(wy.strip() or 0), 'label': wl.strip()}, 'title': meta.get('title'), 'unit': meta.get('unit'), 'pre': pre, 'sections': sections, 'questions': out_q,
                         'visuals': visuals, 'reference': meta.get('reference', ''), 'drills': [x.strip() for x in meta.get('drills', '').split(',') if x.strip()],
                         'bridge': meta.get('bridge', ''), 'level': meta.get('level', '').strip().lower(),
-                        **({'sources': [dict(zip(('t', 'u'), [y.strip() for y in x.split('=>', 1)])) for x in meta['sources'].split(' ;; ') if '=>' in x]} if meta.get('sources') else {})})
+                        **({'sources': [dict(zip(('t', 'u'), [y.strip() for y in x.split('=>', 1)])) for x in meta['sources'].split(' ;; ') if '=>' in x]} if meta.get('sources') else {}), **({'msum': meta['summary']} if meta.get('summary') else {}), **({'mrecap': meta['recap']} if meta.get('recap') else {})})
         seen.add(lid)
     ids = [l['id'] for l in lessons]
     order = []
@@ -285,7 +289,13 @@ for cdir in DIRS:
             if l['level'] != 'basic':
                 for q in l['questions']:
                     if q.get('choices'): q['choices'] = []
-    polish.polish(lessons, cid)                                 # one written question at most, worded for the lesson; fixed numbers for reviews
+    polish.polish(lessons, cid)
+    for l in lessons:
+        ms = l.pop('msum', '')
+        sm = polish.summary(l, ms) if (ms or not course.get('imported') or l.get('sources')) else ''
+        if sm: l['summary'] = sm
+        rc = l.pop('mrecap', None) or (polish.recap(l) if sm else [])
+        if rc: l['recap'] = rc                                 # one written question at most, worded for the lesson; fixed numbers for reviews
     if not course.get('merged'): TEXTS.append((cid, lessons))
     # no filler: a lesson whose picture repeats an earlier lesson's in this course gets a chart built from its own facts
     MAIN = ('photo', 'map', 'flags', 'econ', 'numline', 'fracbar', 'array', 'shape') + DKINDS

@@ -33,99 +33,99 @@ Type: short
 Q: Which country's flag is this?
 Flag: dz
 A: Algeria
-Choices: Libya ; Sudan ; Burundi
-Why: This is the flag of Algeria.
+Choices: Libya ; Morocco ; Tunisia
+Why: That's the flag of Algeria, in Northern Africa; its capital is Algiers.
 
 Type: short
 Q: What is the capital of Algeria?
 A: Algiers
-Choices: Ciudad de la Paz ; Juba ; Port Louis
-Why: Algiers is the capital of Algeria.
+Choices: Tunis ; Cairo ; Rabat
+Why: Algiers is the capital of Algeria, in Northern Africa. Algeria borders Tunisia, Libya, Niger, Mauritania, Mali and Morocco.
 
 Type: short
 Q: Which country's flag is this?
 Flag: sd
 A: Sudan
-Choices: Senegal ; Republic of the Congo ; Angola
-Why: This is the flag of Sudan.
+Choices: Egypt ; Libya ; Eritrea
+Why: That's the flag of Sudan, in Northern Africa; its capital is Khartoum.
 
 Type: short
 Q: What is the capital of Sudan?
 A: Khartoum
-Choices: Lomé ; Asmara ; Nouakchott
-Why: Khartoum is the capital of Sudan.
+Choices: Tripoli ; Tunis ; Rabat
+Why: Khartoum is the capital of Sudan, in Northern Africa. Sudan borders the Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya and South Sudan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ly
 A: Libya
-Choices: Morocco ; Democratic Republic of the Congo ; Kenya
-Why: This is the flag of Libya.
+Choices: Chad ; Niger ; Egypt
+Why: That's the flag of Libya, in Northern Africa; its capital is Tripoli.
 
 Type: short
 Q: What is the capital of Libya?
 A: Tripoli
-Choices: Tunis ; Asmara ; Niamey
-Why: Tripoli is the capital of Libya.
+Choices: Algiers ; Tunis ; Cairo
+Why: Tripoli is the capital of Libya, in Northern Africa. Libya borders Algeria, Chad, Egypt, Niger, Sudan and Tunisia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: eg
 A: Egypt
-Choices: Senegal ; Somalia ; Chad
-Why: This is the flag of Egypt.
+Choices: Libya ; Sudan ; Tunisia
+Why: That's the flag of Egypt, in Northern Africa; its capital is Cairo.
 
 Type: short
 Q: What is the capital of Egypt?
 A: Cairo
-Choices: Mogadishu ; Lusaka ; Khartoum
-Why: Cairo is the capital of Egypt.
+Choices: Rabat ; Tripoli ; Khartoum
+Why: Cairo is the capital of Egypt, in Northern Africa. Egypt borders Israel, Libya, Palestine and Sudan.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ma
 A: Morocco
-Choices: Central African Republic ; Somalia ; Mauritania
-Why: This is the flag of Morocco.
+Choices: Algeria ; Tunisia ; Egypt
+Why: That's the flag of Morocco, in Northern Africa; its capital is Rabat.
 
 Type: short
 Q: What is the capital of Morocco?
 A: Rabat
-Choices: Porto-Novo ; Antananarivo ; Yaoundé
-Why: Rabat is the capital of Morocco.
+Choices: Khartoum ; Algiers ; Cairo
+Why: Rabat is the capital of Morocco, in Northern Africa. Morocco borders Algeria and Spain.
 
 Type: short
 Q: Which country's flag is this?
 Flag: tn
 A: Tunisia
-Choices: Burkina Faso ; Morocco ; Sudan
-Why: This is the flag of Tunisia.
+Choices: Libya ; Algeria ; Egypt
+Why: That's the flag of Tunisia, in Northern Africa; its capital is Tunis.
 
 Type: short
 Q: What is the capital of Tunisia?
 A: Tunis
-Choices: Pretoria ; Monrovia ; Abuja
-Why: Tunis is the capital of Tunisia.
+Choices: Khartoum ; Algiers ; Tripoli
+Why: Tunis is the capital of Tunisia, in Northern Africa. Tunisia borders Algeria and Libya.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Algeria
 A: Algeria
-Choices: Niger ; The Gambia ; Mauritius
+Choices: Libya ; Mali ; Tunisia
 Why: Algeria borders Tunisia, Libya, Niger, Mauritania, Mali and Morocco.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Sudan
 A: Sudan
-Choices: Mauritania ; Equatorial Guinea ; Sierra Leone
+Choices: Eritrea ; Libya ; South Sudan
 Why: Sudan borders the Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya and South Sudan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Libya
 A: Libya
-Choices: Madagascar ; Guinea-Bissau ; Guinea
+Choices: Chad ; Algeria ; Tunisia
 Why: Libya borders Algeria, Chad, Egypt, Niger, Sudan and Tunisia.
 
 Type: order

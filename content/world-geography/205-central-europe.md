@@ -33,100 +33,100 @@ Type: short
 Q: Which country's flag is this?
 Flag: pl
 A: Poland
-Choices: Greece ; Russia ; Bulgaria
-Why: This is the flag of Poland.
+Choices: Czechia ; Lithuania ; Belarus
+Why: That's the flag of Poland, in Central Europe; its capital is Warsaw.
 
 Type: short
 Q: What is the capital of Poland?
 A: Warsaw
-Choices: Copenhagen ; Dublin ; Reykjavik
-Why: Warsaw is the capital of Poland.
+Choices: Prague ; Budapest ; Bratislava
+Why: Warsaw is the capital of Poland, in Central Europe. Poland borders Belarus, Czechia, Germany, Lithuania, Russia, Slovakia and Ukraine.
 
 Type: short
 Q: Which country's flag is this?
 Flag: hu
 A: Hungary
-Choices: North Macedonia ; Norway ; Ukraine
-Why: This is the flag of Hungary.
+Choices: Slovakia ; Serbia ; Croatia
+Why: That's the flag of Hungary, in Central Europe; its capital is Budapest.
 
 Type: short
 Q: What is the capital of Hungary?
 A: Budapest
-Choices: Zagreb ; Tirana ; Amsterdam
-Why: Budapest is the capital of Hungary.
+Choices: Vienna ; Bratislava ; Ljubljana
+Why: Budapest is the capital of Hungary, in Central Europe. Hungary is landlocked, with no coastline, and borders Austria, Croatia, Romania, Serbia, Slovakia, Slovenia and Ukraine.
 
 Type: short
 Q: Which country's flag is this?
 Flag: at
 A: Austria
-Choices: Monaco ; Albania ; Serbia
-Why: This is the flag of Austria.
+Choices: Czechia ; Slovakia ; Liechtenstein
+Why: That's the flag of Austria, in Central Europe; its capital is Vienna.
 
 Type: short
 Q: What is the capital of Austria?
 A: Vienna
-Choices: Nicosia ; Bucharest ; Helsinki
-Why: Vienna is the capital of Austria.
+Choices: Budapest ; Ljubljana ; Bratislava
+Why: Vienna is the capital of Austria, in Central Europe. Austria is landlocked, with no coastline, and borders Czechia, Germany, Hungary, Italy, Liechtenstein, Slovakia, Slovenia and Switzerland.
 
 Type: short
 Q: Which country's flag is this?
 Flag: cz
 A: Czechia
 Also: Czech Republic
-Choices: San Marino ; Hungary ; Croatia
-Why: This is the flag of Czechia.
+Choices: Poland ; Germany ; Slovakia
+Why: That's the flag of Czechia, in Central Europe; its capital is Prague.
 
 Type: short
 Q: What is the capital of Czechia?
 A: Prague
-Choices: Monaco ; Chișinău ; Bratislava
-Why: Prague is the capital of Czechia.
+Choices: Warsaw ; Bratislava ; Vienna
+Why: Prague is the capital of Czechia, in Central Europe. Czechia is landlocked, with no coastline, and borders Austria, Germany, Poland and Slovakia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: sk
 A: Slovakia
-Choices: Montenegro ; Portugal ; Czechia
-Why: This is the flag of Slovakia.
+Choices: Hungary ; Ukraine ; Czechia
+Why: That's the flag of Slovakia, in Central Europe; its capital is Bratislava.
 
 Type: short
 Q: What is the capital of Slovakia?
 A: Bratislava
-Choices: Stockholm ; Tallinn ; Vatican City
-Why: Bratislava is the capital of Slovakia.
+Choices: Prague ; Ljubljana ; Budapest
+Why: Bratislava is the capital of Slovakia, in Central Europe. Slovakia is landlocked, with no coastline, and borders Austria, Czechia, Hungary, Poland and Ukraine.
 
 Type: short
 Q: Which country's flag is this?
 Flag: si
 A: Slovenia
-Choices: Hungary ; Luxembourg ; Moldova
-Why: This is the flag of Slovenia.
+Choices: Croatia ; Italy ; Hungary
+Why: That's the flag of Slovenia, in Central Europe; its capital is Ljubljana.
 
 Type: short
 Q: What is the capital of Slovenia?
 A: Ljubljana
-Choices: Athens ; Vaduz ; Monaco
-Why: Ljubljana is the capital of Slovenia.
+Choices: Warsaw ; Vienna ; Budapest
+Why: Ljubljana is the capital of Slovenia, in Central Europe. Slovenia borders Austria, Croatia, Italy and Hungary.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Poland
 A: Poland
-Choices: Spain ; Russia ; Belgium
+Choices: Slovakia ; Czechia ; Ukraine
 Why: Poland borders Belarus, Czechia, Germany, Lithuania, Russia, Slovakia and Ukraine.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Hungary
 A: Hungary
-Choices: Finland ; Greece ; Germany
+Choices: Austria ; Romania ; Ukraine
 Why: Hungary is landlocked, with no coastline, and borders Austria, Croatia, Romania, Serbia, Slovakia, Slovenia and Ukraine.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Austria
 A: Austria
-Choices: Spain ; Montenegro ; Finland
+Choices: Slovenia ; Hungary ; Slovakia
 Why: Austria is landlocked, with no coastline, and borders Czechia, Germany, Hungary, Italy, Liechtenstein, Slovakia, Slovenia and Switzerland.
 
 Type: order

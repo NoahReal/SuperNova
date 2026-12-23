@@ -62,42 +62,42 @@ Q: Which country is highlighted on the map?
 Map: United States
 A: United States
 Also: USA ; United States of America ; America
-Choices: Timor-Leste ; Cambodia ; El Salvador
+Choices: Canada ; Mexico ; Timor-Leste
 Why: United States. United States borders Canada and Mexico.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Zimbabwe
 A: Zimbabwe
-Choices: Panama ; Timor-Leste ; Ecuador
+Choices: Zambia ; Mozambique ; Madagascar
 Why: Zimbabwe. Zimbabwe is landlocked, with no coastline, and borders Botswana, Mozambique, South Africa and Zambia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Ecuador
 A: Ecuador
-Choices: Zimbabwe ; Bahamas ; Zimbabwe
+Choices: Peru ; Colombia ; Uruguay
 Why: Ecuador. Ecuador borders Colombia and Peru.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Cambodia
 A: Cambodia
-Choices: Timor-Leste ; Panama ; Zimbabwe
+Choices: Vietnam ; Thailand ; Laos
 Why: Cambodia. Cambodia borders Laos, Thailand and Vietnam.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Panama
 A: Panama
-Choices: Bahamas ; Ecuador ; Cambodia
+Choices: Costa Rica ; Honduras ; El Salvador
 Why: Panama. Panama borders Colombia and Costa Rica.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Ecuador, Kenya and Zimbabwe?
-A: Kenya
+Q: Which of these does NOT belong in this lesson's group: Ecuador, Paraguay and Zimbabwe?
+A: Paraguay
 Choices: Zimbabwe ; Ecuador
-Why: Kenya is not one of them; Zimbabwe and Ecuador are.
+Why: Paraguay is not one of them; Zimbabwe and Ecuador are.
 
 Type: explain
 Q: What are the benefits and costs of sharing a currency?

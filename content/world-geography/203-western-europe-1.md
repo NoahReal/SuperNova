@@ -31,86 +31,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: fr
 A: France
-Choices: Malta ; Spain ; Latvia
-Why: This is the flag of France.
+Choices: Italy ; Spain ; Switzerland
+Why: That's the flag of France, in Western Europe; its capital is Paris.
 
 Type: short
 Q: What is the capital of France?
 A: Paris
-Choices: Athens ; Warsaw ; Zagreb
-Why: Paris is the capital of France.
+Choices: Luxembourg ; Brussels ; Berlin
+Why: Paris is the capital of France, in Western Europe. France borders Andorra, Belgium, Germany, Italy, Luxembourg, Monaco, Spain and Switzerland.
 
 Type: short
 Q: Which country's flag is this?
 Flag: de
 A: Germany
-Choices: Bulgaria ; Finland ; Hungary
-Why: This is the flag of Germany.
+Choices: Luxembourg ; Poland ; Austria
+Why: That's the flag of Germany, in Western Europe; its capital is Berlin.
 
 Type: short
 Q: What is the capital of Germany?
 A: Berlin
-Choices: Ljubljana ; Podgorica ; Budapest
-Why: Berlin is the capital of Germany.
+Choices: Monaco ; Amsterdam ; Paris
+Why: Berlin is the capital of Germany, in Western Europe. Germany borders Austria, Belgium, Czechia, Denmark, France, Luxembourg, the Netherlands, Poland and Switzerland.
 
 Type: short
 Q: Which country's flag is this?
 Flag: nl
 A: Netherlands
-Choices: Andorra ; Belgium ; Austria
-Why: This is the flag of Netherlands.
+Choices: Germany ; Belgium ; Luxembourg
+Why: That's the flag of Netherlands, in Western Europe; its capital is Amsterdam.
 
 Type: short
 Q: What is the capital of Netherlands?
 A: Amsterdam
-Choices: Tallinn ; Tirana ; Helsinki
-Why: Amsterdam is the capital of Netherlands.
+Choices: Vaduz ; Bern ; Luxembourg
+Why: Amsterdam is the capital of Netherlands, in Western Europe. Netherlands borders Belgium and Germany.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ch
 A: Switzerland
-Choices: France ; Austria ; Malta
-Why: This is the flag of Switzerland.
+Choices: Liechtenstein ; Germany ; France
+Why: That's the flag of Switzerland, in Western Europe; its capital is Bern.
 
 Type: short
 Q: What is the capital of Switzerland?
 A: Bern
-Choices: Chișinău ; Stockholm ; Tallinn
-Why: Bern is the capital of Switzerland.
+Choices: Monaco ; Amsterdam ; Berlin
+Why: Bern is the capital of Switzerland, in Western Europe. Switzerland is landlocked, with no coastline, and borders Austria, France, Italy, Liechtenstein and Germany.
 
 Type: short
 Q: Which country's flag is this?
 Flag: be
 A: Belgium
-Choices: North Macedonia ; Germany ; Monaco
-Why: This is the flag of Belgium.
+Choices: Germany ; Luxembourg ; France
+Why: That's the flag of Belgium, in Western Europe; its capital is Brussels.
 
 Type: short
 Q: What is the capital of Belgium?
 A: Brussels
-Choices: Podgorica ; Sarajevo ; London
-Why: Brussels is the capital of Belgium.
+Choices: Paris ; Monaco ; Bern
+Why: Brussels is the capital of Belgium, in Western Europe. Belgium borders France, Germany, Luxembourg and the Netherlands.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: France
 A: France
-Choices: Czechia ; Belgium ; Germany
+Choices: Germany ; Monaco ; Spain
 Why: France borders Andorra, Belgium, Germany, Italy, Luxembourg, Monaco, Spain and Switzerland.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Germany
 A: Germany
-Choices: Liechtenstein ; Russia ; Belgium
+Choices: Czechia ; France ; Switzerland
 Why: Germany borders Austria, Belgium, Czechia, Denmark, France, Luxembourg, the Netherlands, Poland and Switzerland.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Netherlands
 A: Netherlands
-Choices: Spain ; Bulgaria ; Norway
+Choices: Germany ; Belgium ; Monaco
 Why: Netherlands borders Belgium and Germany.
 
 Type: order

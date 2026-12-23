@@ -29,60 +29,60 @@ Type: short
 Q: Which country's flag is this?
 Flag: al
 A: Albania
-Choices: Malta ; Iceland ; Netherlands
-Why: This is the flag of Albania.
+Choices: North Macedonia ; Greece ; Montenegro
+Why: That's the flag of Albania, in Southeast Europe; its capital is Tirana.
 
 Type: short
 Q: What is the capital of Albania?
 A: Tirana
-Choices: Zagreb ; Skopje ; Stockholm
-Why: Tirana is the capital of Albania.
+Choices: Skopje ; Zagreb ; Sofia
+Why: Tirana is the capital of Albania, in Southeast Europe. Albania borders Montenegro, Greece, North Macedonia and Kosovo.
 
 Type: short
 Q: Which country's flag is this?
 Flag: mk
 A: North Macedonia
 Also: Macedonia
-Choices: San Marino ; Hungary ; Russia
-Why: This is the flag of North Macedonia.
+Choices: Serbia ; Albania ; Greece
+Why: That's the flag of North Macedonia, in Southeast Europe; its capital is Skopje.
 
 Type: short
 Q: What is the capital of North Macedonia?
 A: Skopje
-Choices: Sofia ; Riga ; Lisbon
-Why: Skopje is the capital of North Macedonia.
+Choices: Sarajevo ; Zagreb ; Podgorica
+Why: Skopje is the capital of North Macedonia, in Southeast Europe. North Macedonia is landlocked, with no coastline, and borders Albania, Bulgaria, Greece, Kosovo and Serbia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: me
 A: Montenegro
-Choices: Austria ; San Marino ; Estonia
-Why: This is the flag of Montenegro.
+Choices: Bosnia and Herzegovina ; Kosovo ; Serbia
+Why: That's the flag of Montenegro, in Southeast Europe; its capital is Podgorica.
 
 Type: short
 Q: What is the capital of Montenegro?
 A: Podgorica
-Choices: Chișinău ; Vienna ; Moscow
-Why: Podgorica is the capital of Montenegro.
+Choices: Skopje ; Zagreb ; Pristina
+Why: Podgorica is the capital of Montenegro, in Southeast Europe. Montenegro borders Albania, Bosnia and Herzegovina, Croatia, Kosovo and Serbia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: xk
 A: Kosovo
-Choices: Greece ; Luxembourg ; Italy
-Why: This is the flag of Kosovo.
+Choices: Montenegro ; North Macedonia ; Albania
+Why: That's the flag of Kosovo, in Southeast Europe; its capital is Pristina.
 
 Type: short
 Q: What is the capital of Kosovo?
 A: Pristina
-Choices: Zagreb ; Skopje ; Monaco
-Why: Pristina is the capital of Kosovo.
+Choices: Podgorica ; Zagreb ; Tirana
+Why: Pristina is the capital of Kosovo, in Southeast Europe. Kosovo is landlocked, with no coastline, and borders Albania, North Macedonia, Montenegro and Serbia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Albania
 A: Albania
-Choices: Montenegro ; Kosovo ; Romania
+Choices: Greece ; Kosovo ; Montenegro
 Why: Albania borders Montenegro, Greece, North Macedonia and Kosovo.
 
 Type: short
@@ -90,14 +90,14 @@ Q: Which country is highlighted on the map?
 Map: North Macedonia
 A: North Macedonia
 Also: Macedonia
-Choices: Luxembourg ; Moldova ; Finland
+Choices: Serbia ; Bulgaria ; Greece
 Why: North Macedonia is landlocked, with no coastline, and borders Albania, Bulgaria, Greece, Kosovo and Serbia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Montenegro
 A: Montenegro
-Choices: Italy ; Spain ; Norway
+Choices: Albania ; Bosnia and Herzegovina ; Croatia
 Why: Montenegro borders Albania, Bosnia and Herzegovina, Croatia, Kosovo and Serbia.
 
 Type: order

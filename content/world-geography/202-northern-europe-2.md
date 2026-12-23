@@ -31,86 +31,86 @@ Type: short
 Q: Which country's flag is this?
 Flag: ie
 A: Ireland
-Choices: Hungary ; Switzerland ; Iceland
-Why: This is the flag of Ireland.
+Choices: Estonia ; Iceland ; United Kingdom
+Why: That's the flag of Ireland, in Northern Europe; its capital is Dublin.
 
 Type: short
 Q: What is the capital of Ireland?
 A: Dublin
-Choices: Rome ; Vienna ; Bratislava
-Why: Dublin is the capital of Ireland.
+Choices: Riga ; Oslo ; Tallinn
+Why: Dublin is the capital of Ireland, in Northern Europe. Ireland borders the United Kingdom.
 
 Type: short
 Q: Which country's flag is this?
 Flag: lt
 A: Lithuania
-Choices: Bulgaria ; North Macedonia ; Croatia
-Why: This is the flag of Lithuania.
+Choices: Russia ; Belarus ; Poland
+Why: That's the flag of Lithuania, in Northern Europe; its capital is Vilnius.
 
 Type: short
 Q: What is the capital of Lithuania?
 A: Vilnius
-Choices: Brussels ; Tirana ; Nicosia
-Why: Vilnius is the capital of Lithuania.
+Choices: Helsinki ; Riga ; Reykjavik
+Why: Vilnius is the capital of Lithuania, in Northern Europe. Lithuania borders Belarus, Latvia, Poland and Russia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: lv
 A: Latvia
-Choices: Czechia ; Estonia ; Portugal
-Why: This is the flag of Latvia.
+Choices: Lithuania ; Estonia ; Belarus
+Why: That's the flag of Latvia, in Northern Europe; its capital is Riga.
 
 Type: short
 Q: What is the capital of Latvia?
 A: Riga
-Choices: Athens ; Prague ; Tallinn
-Why: Riga is the capital of Latvia.
+Choices: London ; Vilnius ; Dublin
+Why: Riga is the capital of Latvia, in Northern Europe. Latvia borders Belarus, Estonia, Lithuania and Russia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: ee
 A: Estonia
-Choices: North Macedonia ; Andorra ; Vatican City
-Why: This is the flag of Estonia.
+Choices: Russia ; Latvia ; United Kingdom
+Why: That's the flag of Estonia, in Northern Europe; its capital is Tallinn.
 
 Type: short
 Q: What is the capital of Estonia?
 A: Tallinn
-Choices: Vaduz ; Budapest ; London
-Why: Tallinn is the capital of Estonia.
+Choices: Stockholm ; Riga ; Vilnius
+Why: Tallinn is the capital of Estonia, in Northern Europe. Estonia borders Latvia and Russia.
 
 Type: short
 Q: Which country's flag is this?
 Flag: dk
 A: Denmark
-Choices: Belgium ; Bosnia and Herzegovina ; Norway
-Why: This is the flag of Denmark.
+Choices: Germany ; Norway ; Estonia
+Why: That's the flag of Denmark, in Northern Europe; its capital is Copenhagen.
 
 Type: short
 Q: What is the capital of Denmark?
 A: Copenhagen
-Choices: Dublin ; London ; Bratislava
-Why: Copenhagen is the capital of Denmark.
+Choices: Dublin ; Helsinki ; Reykjavik
+Why: Copenhagen is the capital of Denmark, in Northern Europe. Denmark borders Germany.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Ireland
 A: Ireland
-Choices: Slovakia ; Ukraine ; Andorra
+Choices: Norway ; Latvia ; Estonia
 Why: Ireland borders the United Kingdom.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Lithuania
 A: Lithuania
-Choices: Serbia ; Bulgaria ; North Macedonia
+Choices: Belarus ; Russia ; Latvia
 Why: Lithuania borders Belarus, Latvia, Poland and Russia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Latvia
 A: Latvia
-Choices: Andorra ; Ireland ; Iceland
+Choices: Estonia ; Russia ; Belarus
 Why: Latvia borders Belarus, Estonia, Lithuania and Russia.
 
 Type: order

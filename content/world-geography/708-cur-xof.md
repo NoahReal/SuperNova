@@ -61,14 +61,14 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: Niger
 A: Niger
-Choices: Mali ; Togo ; Burkina Faso
+Choices: Benin ; Mali ; Burkina Faso
 Why: Niger. Niger is landlocked, with no coastline, and borders Algeria, Benin, Burkina Faso, Chad, Libya, Mali and Nigeria.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Mali
 A: Mali
-Choices: Senegal ; Niger ; Guinea-Bissau
+Choices: Guinea ; Côte d'Ivoire (Ivory Coast) ; Senegal
 Why: Mali. Mali is landlocked, with no coastline, and borders Algeria, Burkina Faso, Guinea, Côte d'Ivoire (Ivory Coast), Mauritania, Niger and Senegal.
 
 Type: short
@@ -76,28 +76,28 @@ Q: Which country is highlighted on the map?
 Map: Côte d'Ivoire (Ivory Coast)
 A: Côte d'Ivoire (Ivory Coast)
 Also: Côte d'Ivoire ; Ivory Coast
-Choices: Niger ; Mali ; Togo
+Choices: Mali ; Guinea ; Ghana
 Why: Côte d'Ivoire (Ivory Coast). Côte d'Ivoire (Ivory Coast) borders Burkina Faso, Ghana, Guinea, Liberia and Mali.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Burkina Faso
 A: Burkina Faso
-Choices: Benin ; Mali ; Mali
+Choices: Mali ; Niger ; Côte d'Ivoire (Ivory Coast)
 Why: Burkina Faso. Burkina Faso is landlocked, with no coastline, and borders Benin, Côte d'Ivoire (Ivory Coast), Ghana, Mali, Niger and Togo.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Senegal
 A: Senegal
-Choices: Niger ; Benin ; Burkina Faso
+Choices: The Gambia ; Mauritania ; Mali
 Why: Senegal. Senegal borders The Gambia, Guinea, Guinea-Bissau, Mali and Mauritania.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Côte d'Ivoire (Ivory Coast), Mali and Uruguay?
-A: Uruguay
+Q: Which of these does NOT belong in this lesson's group: Côte d'Ivoire (Ivory Coast), Estonia and Mali?
+A: Estonia
 Choices: Mali ; Côte d'Ivoire (Ivory Coast)
-Why: Uruguay is not one of them; Mali and Côte d'Ivoire (Ivory Coast) are.
+Why: Estonia is not one of them; Mali and Côte d'Ivoire (Ivory Coast) are.
 
 Type: explain
 Q: What are the benefits and costs of sharing a currency?

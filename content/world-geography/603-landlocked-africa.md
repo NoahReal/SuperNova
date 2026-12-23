@@ -61,42 +61,42 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: Chad
 A: Chad
-Choices: Mali ; Central African Republic ; Niger
+Choices: Cameroon ; Niger ; São Tomé and Príncipe
 Why: Chad. Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Niger
 A: Niger
-Choices: South Sudan ; Chad ; Ethiopia
+Choices: Benin ; Nigeria ; Mali
 Why: Niger. Niger is landlocked, with no coastline, and borders Algeria, Benin, Burkina Faso, Chad, Libya, Mali and Nigeria.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Mali
 A: Mali
-Choices: Botswana ; South Sudan ; Ethiopia
+Choices: Côte d'Ivoire (Ivory Coast) ; Guinea ; Senegal
 Why: Mali. Mali is landlocked, with no coastline, and borders Algeria, Burkina Faso, Guinea, Côte d'Ivoire (Ivory Coast), Mauritania, Niger and Senegal.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Ethiopia
 A: Ethiopia
-Choices: Zambia ; Mali ; Chad
+Choices: Somalia ; Djibouti ; Eritrea
 Why: Ethiopia. Ethiopia is landlocked, with no coastline, and borders Djibouti, Eritrea, Kenya, Somalia, South Sudan and Sudan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Zambia
 A: Zambia
-Choices: Ethiopia ; South Sudan ; Niger
+Choices: Zimbabwe ; Malawi ; Botswana
 Why: Zambia. Zambia is landlocked, with no coastline, and borders Angola, Botswana, the Democratic Republic of the Congo, Malawi, Mozambique, Namibia, Tanzania and Zimbabwe.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Mali, Niger and South Korea?
-A: South Korea
+Q: Which of these does NOT belong in this lesson's group: Bhutan, Mali and Niger?
+A: Bhutan
 Choices: Niger ; Mali
-Why: South Korea is not one of them; Niger and Mali are.
+Why: Bhutan is not one of them; Niger and Mali are.
 
 Type: explain
 Q: Why does being landlocked matter for a country in Africa?

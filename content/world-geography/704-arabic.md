@@ -61,42 +61,42 @@ Type: short
 Q: Which country is highlighted on the map?
 Map: Algeria
 A: Algeria
-Choices: Libya ; Libya ; Saudi Arabia
+Choices: Tunisia ; Mauritania ; Morocco
 Why: Algeria. Algeria borders Tunisia, Libya, Niger, Mauritania, Mali and Morocco.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Saudi Arabia
 A: Saudi Arabia
-Choices: Chad ; Algeria ; Mauritania
+Choices: Oman ; Qatar ; Iraq
 Why: Saudi Arabia. Saudi Arabia borders Iraq, Jordan, Kuwait, Oman, Qatar, the United Arab Emirates and Yemen.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Sudan
 A: Sudan
-Choices: Mauritania ; Chad ; Saudi Arabia
+Choices: Chad ; Egypt ; Libya
 Why: Sudan. Sudan borders the Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya and South Sudan.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Libya
 A: Libya
-Choices: Saudi Arabia ; Algeria ; Mauritania
+Choices: Algeria ; Tunisia ; Chad
 Why: Libya. Libya borders Algeria, Chad, Egypt, Niger, Sudan and Tunisia.
 
 Type: short
 Q: Which country is highlighted on the map?
 Map: Chad
 A: Chad
-Choices: Somalia ; Libya ; Saudi Arabia
+Choices: Libya ; Cameroon ; Sudan
 Why: Chad. Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Saudi Arabia, Sudan and Sweden?
-A: Sweden
+Q: Which of these does NOT belong in this lesson's group: El Salvador, Saudi Arabia and Sudan?
+A: El Salvador
 Choices: Saudi Arabia ; Sudan
-Why: Sweden is not one of them; Saudi Arabia and Sudan are.
+Why: El Salvador is not one of them; Saudi Arabia and Sudan are.
 
 Type: explain
 Q: Why is Arabic spoken in so many countries?
