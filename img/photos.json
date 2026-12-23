@@ -100,8 +100,8 @@
   "alt": "Dhammapada",
   "credit": "Unknown artistUnknown artist · CC0",
   "link": "https://commons.wikimedia.org/wiki/File:Folios_of_the_Bhikkhuni-patimokkha_%28BL_IO_Man.Pali_21%29.jpg",
-  "w": 330,
-  "h": 214
+  "w": 960,
+  "h": 623
  },
  "religions/quran": {
   "src": "img/religions/quran.webp",
@@ -148,8 +148,8 @@
   "alt": "Palitana temples",
   "credit": "Malaiya at en.wikipedia · GFDL",
   "link": "https://commons.wikimedia.org/wiki/File:Palitana.jpg",
-  "w": 330,
-  "h": 408
+  "w": 363,
+  "h": 449
  },
  "religions/schools": {
   "src": "img/religions/schools.webp",
@@ -604,8 +604,8 @@
   "alt": "Allegory of the cave",
   "credit": "Jan Saenredam / After Cornelis van Haarlem · Public domain",
   "link": "https://commons.wikimedia.org/wiki/File:Platon_Cave_Sanraedam_1604.jpg",
-  "w": 330,
-  "h": 240
+  "w": 960,
+  "h": 700
  },
  "religions/modislam": {
   "src": "img/religions/modislam.webp",
@@ -1044,8 +1044,8 @@
   "alt": "Standard of Ur",
   "credit": "Denis Bourez from France · CC BY 2.0",
   "link": "https://commons.wikimedia.org/wiki/File:Denis_Bourez_-_British_Museum%2C_London_%288747049029%29_%282%29.jpg",
-  "w": 330,
-  "h": 247
+  "w": 960,
+  "h": 720
  },
  "empires/spainamericas": {
   "src": "img/empires/spainamericas.webp",
@@ -1196,8 +1196,8 @@
   "alt": "Hiroshima Peace Memorial",
   "credit": "Oilstreet · CC BY 2.5",
   "link": "https://commons.wikimedia.org/wiki/File:Genbaku_Dome04-r.JPG",
-  "w": 330,
-  "h": 220
+  "w": 960,
+  "h": 640
  },
  "history/un": {
   "src": "img/history/un.webp",
@@ -1212,8 +1212,8 @@
   "alt": "Bodiam Castle",
   "credit": "Antony McCallum · CC BY-SA 3.0",
   "link": "https://commons.wikimedia.org/wiki/File:Bodiam-castle-10My8-1197.jpg",
-  "w": 330,
-  "h": 220
+  "w": 500,
+  "h": 333
  },
  "history/iran": {
   "src": "img/history/iran.webp",
@@ -1260,8 +1260,8 @@
   "alt": "Arc de Triomphe",
   "credit": "ZeusUpsistos · CC BY-SA 4.0",
   "link": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg",
-  "w": 330,
-  "h": 220
+  "w": 960,
+  "h": 640
  },
  "history/schools": {
   "src": "img/history/schools.webp",
@@ -1276,8 +1276,8 @@
   "alt": "Kigali Genocide Memorial",
   "credit": "Hanay · CC BY-SA 3.0",
   "link": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%AA%D7%A8_%D7%94%D7%94%D7%A0%D7%A6%D7%97%D7%94_%D7%9C%D7%A8%D7%A6%D7%97_%D7%94%D7%A2%D7%9D_%D7%91%D7%A8%D7%95%D7%90%D7%A0%D7%93%D7%94_%D7%91%D7%A7%D7%99%D7%92%D7%90%D7%9C%D7%99_12.jpg",
-  "w": 330,
-  "h": 247
+  "w": 960,
+  "h": 720
  },
  "history/genocide": {
   "src": "img/history/genocide.webp",
@@ -1636,8 +1636,8 @@
   "alt": "Giant Wild Goose Pagoda",
   "credit": "Alex Kwok · CC BY-SA 3.0",
   "link": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda.jpg",
-  "w": 330,
-  "h": 247
+  "w": 960,
+  "h": 720
  },
  "history/persia": {
   "src": "img/history/persia.webp",
@@ -1708,8 +1708,8 @@
   "alt": "Chaco Culture National Historical Park",
   "credit": "Greg Willis from Denver, CO, usa · CC BY-SA 2.0",
   "link": "https://commons.wikimedia.org/wiki/File:Chaco_Culture_NHP_%288023723138%29.jpg",
-  "w": 330,
-  "h": 191
+  "w": 500,
+  "h": 290
  },
  "history/labour": {
   "src": "img/history/labour.webp",
@@ -1828,8 +1828,8 @@
   "alt": "Container ship",
   "credit": "kees torn · CC BY-SA 2.0",
   "link": "https://commons.wikimedia.org/wiki/File:MAERSK_MC_KINNEY_M%C3%96LLER_%26_MARSEILLE_MAERSK_%2848694054418%29.jpg",
-  "w": 330,
-  "h": 167
+  "w": 960,
+  "h": 487
  },
  "history/food": {
   "src": "img/history/food.webp",
@@ -1900,8 +1900,8 @@
   "alt": "Amazon rainforest",
   "credit": "CIAT · CC BY-SA 2.0",
   "link": "https://commons.wikimedia.org/wiki/File:Amazon17_%285641020319%29.jpg",
-  "w": 330,
-  "h": 219
+  "w": 960,
+  "h": 638
  },
  "africa-south-america/africa-latin-america-1": {
   "src": "img/africa-south-america/africa-latin-america-1.webp",
@@ -1924,8 +1924,8 @@
   "alt": "Andes",
   "credit": "Diego Delso · CC BY-SA 3.0",
   "link": "https://commons.wikimedia.org/wiki/File:Panoramic_view_Andes-Chile.jpg",
-  "w": 330,
-  "h": 176
+  "w": 960,
+  "h": 511
  },
  "africa-south-america/africa-latin-america-2": {
   "src": "img/africa-south-america/africa-latin-america-2.webp",
@@ -1948,8 +1948,8 @@
   "alt": "Specific performance",
   "credit": "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) Joh · Public domain",
   "link": "https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg",
-  "w": 330,
-  "h": 248
+  "w": 960,
+  "h": 720
  },
  "law-contracts/deep-dive-more-law-2": {
   "src": "img/law-contracts/deep-dive-more-law-2.webp",
@@ -1964,16 +1964,16 @@
   "alt": "Property",
   "credit": "David Smith · CC BY-SA 2.0",
   "link": "https://commons.wikimedia.org/wiki/File:Brunswick_Terrace%2C_Weymouth_%28geograph_1943843%29.jpg",
-  "w": 330,
-  "h": 247
+  "w": 960,
+  "h": 720
  },
  "law-contracts/deep-dive-more-law-3": {
   "src": "img/law-contracts/deep-dive-more-law-3.webp",
   "alt": "Mediation",
   "credit": "Jan Van Vianen · Public domain",
   "link": "https://commons.wikimedia.org/wiki/File:Chambre_du_mediateur.jpg",
-  "w": 330,
-  "h": 270
+  "w": 960,
+  "h": 785
  },
  "law-contracts/extra-depth-ii-2": {
   "src": "img/law-contracts/extra-depth-ii-2.webp",
@@ -1988,8 +1988,8 @@
   "alt": "Quarantine",
   "credit": "Dr Graham Beards · CC BY-SA 4.0",
   "link": "https://commons.wikimedia.org/wiki/File:Wards_32-33_EBH%2C_1978.jpg",
-  "w": 330,
-  "h": 219
+  "w": 960,
+  "h": 637
  },
  "etymology-latin-greek-roots/vocabulary-builders-2": {
   "src": "img/etymology-latin-greek-roots/vocabulary-builders-2.webp",
@@ -2036,16 +2036,16 @@
   "alt": "Language family",
   "credit": "Alumnum · CC BY-SA 4.0",
   "link": "https://commons.wikimedia.org/wiki/File:Primary_Human_Languages_Improved_Version.png",
-  "w": 330,
-  "h": 130
+  "w": 500,
+  "h": 197
  },
  "etymology-latin-greek-roots/extra-depth-ii-1": {
   "src": "img/etymology-latin-greek-roots/extra-depth-ii-1.webp",
   "alt": "Photograph",
   "credit": "420 xXx.MinecraftGamer.xXx 69 · CC BY-SA 4.0",
   "link": "https://commons.wikimedia.org/wiki/File:Picture_of_Polaroid_image.jpg",
-  "w": 330,
-  "h": 330
+  "w": 960,
+  "h": 959
  },
  "flags-currencies-transit/extra-depth-ii-2": {
   "src": "img/flags-currencies-transit/extra-depth-ii-2.webp",
@@ -2068,16 +2068,16 @@
   "alt": "List of metro systems",
   "credit": "LakhnawiNawab · CC0",
   "link": "https://commons.wikimedia.org/wiki/File:Metro_systems_of_world.png",
-  "w": 330,
-  "h": 168
+  "w": 960,
+  "h": 487
  },
  "flags-currencies-transit/extra-depth-ii-5": {
   "src": "img/flags-currencies-transit/extra-depth-ii-5.webp",
   "alt": "TGV",
   "credit": "Classical geographer · CC BY-SA 3.0",
   "link": "https://commons.wikimedia.org/wiki/File:France_TGV.png",
-  "w": 330,
-  "h": 353
+  "w": 899,
+  "h": 960
  },
  "flags-currencies-transit/deep-dive-symbols-money-2": {
   "src": "img/flags-currencies-transit/deep-dive-symbols-money-2.webp",
@@ -2132,16 +2132,16 @@
   "alt": "Rama",
   "credit": "Gita Press Gorakhpur · CC0",
   "link": "https://commons.wikimedia.org/wiki/File:Rama_in_Adhyatma_Ramayana.jpg",
-  "w": 330,
-  "h": 538
+  "w": 589,
+  "h": 960
  },
  "literature-mythology/greek-roman-myth-3": {
   "src": "img/literature-mythology/greek-roman-myth-3.webp",
   "alt": "Achilles",
   "credit": "Jona Lendering · CC0",
   "link": "https://commons.wikimedia.org/wiki/File:Achilles_fighting_against_Memnon_Leiden_Rijksmuseum_voor_Oudheden.jpg",
-  "w": 330,
-  "h": 466
+  "w": 680,
+  "h": 960
  },
  "literature-mythology/great-stories-to-know-4": {
   "src": "img/literature-mythology/great-stories-to-know-4.webp",
@@ -2156,16 +2156,16 @@
   "alt": "Anna Karenina",
   "credit": "Leo Tolstoy · Public domain",
   "link": "https://commons.wikimedia.org/wiki/File:AnnaKareninaTitle.jpg",
-  "w": 399,
-  "h": 640
+  "w": 598,
+  "h": 960
  },
  "literature-mythology/greek-roman-myth-1": {
   "src": "img/literature-mythology/greek-roman-myth-1.webp",
   "alt": "Hera",
   "credit": "Marie-Lan Nguyen · Public domain",
   "link": "https://commons.wikimedia.org/wiki/File:Hera_Campana_Louvre_Ma2283.jpg",
-  "w": 330,
-  "h": 602
+  "w": 526,
+  "h": 960
  },
  "literature-mythology/world-myths-folklore-1": {
   "src": "img/literature-mythology/world-myths-folklore-1.webp",

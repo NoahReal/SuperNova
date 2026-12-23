@@ -81,7 +81,26 @@ function render(i) {
 export const voiceQuality = v => !v ? 'none' : 'natural';
 
 // Text written for the eye, rewritten for the ear: no symbols or abbreviations read letter by letter.
-const SPOKEN = [[/\bc\. ?(?=\d)/g, 'around '], [/\bSt\.? (?=[A-Z])/g, 'Saint '], [/\bMt\.? (?=[A-Z])/g, 'Mount '], [/\bkm²/g, 'square kilometres'], [/\b(\d{2})00s\b/g, 'the $1 hundreds'], [/\b(1[0-9]|20)(\d)0s\b/g, 'the $1$20s'], [/(\d{3,4})\s*[-–]\s*(\d{2,4})/g, '$1 to $2'], [/\bBC\b/g, 'B.C.'], [/\bAD\b/g, 'A.D.'],
+// Roman numerals: "World War II" is World War Two, "Super Bowl LX" is Super Bowl 60, "Henry VIII" is Henry the 8th
+const ROMAN = r => { const v = { I: 1, V: 5, X: 10, L: 50, C: 100 }; let n = 0; for (let i = 0; i < r.length; i++) { const a = v[r[i]], b = v[r[i + 1]] || 0; n += a < b ? -a : a; } return n; };
+const CARDINAL_BEFORE = 'World War|Vatican|Nicaea|Constantinople|Lateran|Super Bowl|WrestleMania|Apollo|Title|Chapter|Part|Phase|Act|Book|Volume|Class|Stage|Type|Grade|Level|Article|Amendment|Section|Round|Schedule|Pillar|Basel|Gen';
+const romans = t => t.replace(/\bWWII\b/g, 'World War Two').replace(/\bWWI\b/g, 'World War One')
+  .replace(new RegExp(`\\b(${CARDINAL_BEFORE}) ([IVXL]+)\\b(?!\\.)`, 'g'), (m, w, r) => `${w} ${ROMAN(r)}`)
+  .replace(/\b([A-Z][a-zé]+) (II|III|IV|VI|VII|VIII|IX|XI|XII|XIII|XIV|XV|XVI|XVII|XVIII|XIX|XX|XXI|XXII|XXIII)\b('s)?/g, (m, w, r, p) => `${w} the ${ORD[ROMAN(r)] || ROMAN(r)}${p || ''}`);
+const ORD = [, 'First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh', 'Eighth', 'Ninth', 'Tenth', 'Eleventh', 'Twelfth', 'Thirteenth', 'Fourteenth', 'Fifteenth', 'Sixteenth', 'Seventeenth', 'Eighteenth', 'Nineteenth', 'Twentieth', 'Twenty-first', 'Twenty-second', 'Twenty-third'];
+// fractions in words when they are everyday ones; "9/11" and "24/7" as people say them
+const DEN = { 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['quarter', 'quarters'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 8: ['eighth', 'eighths'], 10: ['tenth', 'tenths'] };
+const NUMW = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
+const fracs = t => t.replace(/\b9\/11\b/g, 'nine eleven').replace(/\b24\/7\b/g, 'twenty-four seven')
+  .replace(/\b([1-9])\/(2|3|4|5|6|8|10)\b(?![\d/])/g, (m, n, d) => Number(n) < Number(d) ? `${NUMW[n]} ${DEN[d][n === '1' ? 0 : 1]}` : m);
+const SPOKEN = [[/°\s?C\b/g, ' degrees Celsius'], [/°\s?F\b/g, ' degrees Fahrenheit'], [/\bJr\./g, 'Junior'], [/\bSr\./g, 'Senior'], [/\bNo\. ?(?=\d)/g, 'number '],
+  [/([$£€])\s?(\d[\d.,]*)\s?bn\b/g, '$1$2 billion'], [/([$£€])\s?(\d[\d.,]*)\s?m\b/g, '$1$2 million'], [/\bkm\/h\b/g, 'kilometres per hour'], [/\bmph\b/g, 'miles per hour'],
+  [/(\d) ?kWh\b/g, '$1 kilowatt hours'], [/(\d) ?MW\b/g, '$1 megawatts'], [/(\d) ?GW\b/g, '$1 gigawatts'], [/(\d) ?kHz\b/g, '$1 kilohertz'], [/(\d) ?Hz\b/g, '$1 hertz'],
+  [/(\d) ?GB\b/g, '$1 gigabytes'], [/(\d) ?MB\b/g, '$1 megabytes'], [/(\d) ?TB\b/g, '$1 terabytes'], [/(\d) ?mL\b/gi, '$1 millilitres'], [/(\d) L\b/g, '$1 litres'],
+  [/(\d) ?kg\b/g, '$1 kilograms'], [/(\d) ?mg\b/g, '$1 milligrams'], [/(\d) g\b/g, '$1 grams'], [/(\d) ?mm\b/g, '$1 millimetres'], [/(\d) m\b/g, '$1 metres'], [/(\d) ?lbs?\b/g, '$1 pounds'], [/(\d) ?ft\b/g, '$1 feet'], [/(\d) mi\b/g, '$1 miles'],
+  [/\s?→\s?/g, ', then '], [/\s?←\s?/g, ', from '], [/\s?↔\s?/g, ' and '], [/\b(about|roughly) ≈\s?/g, '$1 '], [/\s?≈\s?/g, ' about '], [/\s?≠\s?/g, ' is not equal to '], [/\s?≤\s?/g, ' is at most '], [/\s?≥\s?/g, ' is at least '],
+  [/\s?±\s?/g, ' plus or minus '], [/∞/g, 'infinity'], [/(\w|\)) > (?=[\w(-])/g, '$1 is greater than '], [/(\w|\)) < (?=[\w(-])/g, '$1 is less than '], [/…/g, '...'],
+  [/\bc\. ?(?=\d)/g, 'around '], [/\bSt\.? (?=[A-Z])/g, 'Saint '], [/\bMt\.? (?=[A-Z])/g, 'Mount '], [/\bkm²/g, 'square kilometres'], [/\b(1\d)00s\b/g, '$1 hundreds'], [/(\d{3,4})\s*[-–]\s*(\d{2,4})/g, '$1 to $2'], [/\bBC\b/g, 'B.C.'], [/\bAD\b/g, 'A.D.'],
   [/\be\.g\./gi, 'for example'], [/\bi\.e\./gi, 'that is'], [/\betc\./gi, 'and so on'], [/\bvs\.?\b/gi, 'versus'], [/%/g, ' percent'],
   [/×/g, ' times '], [/÷/g, ' divided by '], [/−/g, ' minus '], [/=/g, ' equals '], [/²/g, ' squared'], [/³/g, ' cubed'], [/½/g, 'one half'], [/π/g, 'pi'],
   [/√(\d+)/g, 'the square root of $1'], [/(\d)\/(\d)/g, '$1 over $2'], [/°/g, ' degrees'], [/\bkm\b/g, 'kilometres'], [/\bcm\b/g, 'centimetres'], [/&/g, ' and '], [/[“”"]/g, '']];
@@ -90,7 +109,7 @@ const PIECE = { N: 'knight', B: 'bishop', R: 'rook', Q: 'queen', K: 'king' };
 const chessSay = t => /(^|\s)1\.\s?[a-hNBRQKO]/.test(t) ? t.replace(/(^|\s)(\d+)\.(?=[a-hNBRQKO])/g, '$1$2: ').replace(/\bO-O-O\b/g, 'castles queenside').replace(/\bO-O\b/g, 'castles')
   .replace(/\b([NBRQK])([a-h1-8])?(x?)([a-h][1-8])\b/g, (m, p, d, x, sq) => `${PIECE[p]} ${x ? 'takes' : 'to'} ${sq}`).replace(/\b([a-h])x([a-h][1-8])\b/g, '$1 takes $2') : t;
 // decades and centuries: "1990s" is "the 1990s" said as a decade, "c." before a year is "around"
-const speakable = t => SPOKEN.reduce((x, [a, b]) => x.replace(a, b), chessSay(t.replace(/\s+/g, ' ').trim()));
+const speakable = t => SPOKEN.reduce((x, [a, b]) => x.replace(a, b), fracs(romans(chessSay(t.replace(/\s+/g, ' ').trim()))));
 // A teacher signposts: section headings become spoken transitions.
 const TRANSITION = { 'why it matters': 'First, why this matters.', 'the basic idea': "Here's the basic idea.", 'how it works': "Now, how it works.", 'going deeper': "Let's go a bit deeper.", 'in context': 'Finally, some context.', 'watch out for': 'A few things to watch out for.', 'common mistakes': 'Some common mistakes.', 'more to know': 'A few more things to know.' };
 const VARIANTS = { 'why it matters': ['First, why this matters.', 'Start with why this is worth knowing.', 'Here is why it matters.'], 'the basic idea': ["Here's the basic idea.", 'The core of it is simple.', 'Now the main idea.'],
@@ -259,4 +278,5 @@ SN.listenRate = r => { S.settings.rate = Number(r); save(); made.clear(); if (pl
 SN.listenVoice = n => { S.settings.voice = n; save(); made.clear(); note(''); if (playing) { restart(); SN.listen(); } };
 addEventListener('hashchange', () => { FALLBACK_REC = false; stop(); });
 // for tools/record_audio.py: what this lesson's narration says, part by part, with the pause after each
+SN._say = t => speakable(t);   // for the pronunciation audit
 SN._narration = () => { const q = build(true); return { key: lessonKey(), h: fnv(q.map(x => x.text).join('\n')), parts: q.map(it => ({ text: it.text, pause: BREATH(it) })) }; };

@@ -86,6 +86,7 @@ function e2m(ps, british) {
   else ps = ps.replace(/oʊ/g, 'O').replace(/ɜːɹ/g, 'ɜɹ').replace(/ɜː/g, 'ɜɹ').replace(/ɪə/g, 'iə').replace(/ː/g, '');
   return ps.replace(/o/g, 'ɔ');
 }
+const LETTER = { A: 'ˈA', B: 'bˈi', C: 'sˈi', D: 'dˈi', E: 'ˈi', F: 'ˈɛf', G: 'ʤˈi', H: 'ˈAʧ', I: 'ˈI', J: 'ʤˈA', K: 'kˈA', L: 'ˈɛl', M: 'ˈɛm', N: 'ˈɛn', O: 'ˈO', P: 'pˈi', Q: 'kjˈu', R: 'ˈɑɹ', S: 'ˈɛs', T: 'tˈi', U: 'jˈu', V: 'vˈi', W: 'dˈʌbᵊlju', X: 'ˈɛks', Y: 'wˈI', Z: 'zˈi' };
 const VOWEL = /^[ˈˌ]?[AIOWYaeiouæɑɐɒɔəɛɜɪʊʌᵊ]/;
 // Names the dictionary lacks and espeak gets wrong, in the dictionary's own alphabet (checked against how the person or place is said)
 const NAMES = { Antetokounmpo: 'ˌæntətəkˈunpO', Giannis: 'jˈɑnɪs', Jokic: 'jˈOkɪʧ', Kawhi: 'kəwˈI', Morant: 'məɹˈɑnt', Ovechkin: 'Ovˈɛʧkɪn', McDavid: 'məkdˈAvɪd',
@@ -95,7 +96,7 @@ const NAMES = { Antetokounmpo: 'ˌæntətəkˈunpO', Giannis: 'jˈɑnɪs', Jokic
   Golgi: 'ɡˈOlʤi', Wernicke: 'vˈɛɹnɪkə', Broca: 'bɹˈOkə', Phineas: 'fˈɪniəs', Linnaeus: 'lɪnˈAəs', Virchow: 'fˈɪɹkO', Schwann: 'ʃwˈɑn', Schleiden: 'ʃlˈIdən',
   Leibniz: 'lˈIbnɪts', Copernicus: 'kOpˈɜɹnɪkəs', Ramesses: 'ɹˈæməsiz', Ptolemy: 'tˈɑləmi', Ptolemies: 'tˈɑləmiz', Ashoka: 'əʃˈOkə', Maurya: 'mˈWɹjə',
   Behistun: 'bˌAhɪstˈun', Darius: 'dəɹˈIəs', Cartier: 'kɑɹtjˈA', Compostela: 'kˌɑmpəstˈɛlə', Kalinga: 'kəlˈɪŋɡə', Mesoamerica: 'mˌɛzOəmˈɛɹɪkə',
-  Turkiye: 'tˈʊɹkijA', Cordoba: 'kˈɔɹdəbə', Visegrad: 'vˈiʃɛɡɹɑd', Catalhoyuk: 'ʧˌɑtəlhəjˈuk', Wallonia: 'wɑlˈOniə', Pigou: 'pˈiɡu', Pigouvian: 'pɪɡˈuviən', Woese: 'wˈOz', Margulis: 'mˈɑɹɡjəlɪs' };
+  Turkiye: 'tˈʊɹkijA', Cordoba: 'kˈɔɹdəbə', Visegrad: 'vˈiʃɛɡɹɑd', Catalhoyuk: 'ʧˌɑtəlhəjˈuk', Wallonia: 'wɑlˈOniə', Pigou: 'pˈiɡu', "d'Ivoire": 'divwˈɑɹ', Turing: 'tˈʊɹɪŋ', Niger: 'niʒˈɛɹ', Lyon: 'liˈOn', Metis: 'mAtˈi', Aquinas: 'əkwˈInəs', Ivoire: 'ivwˈɑɹ', Fermat: 'fɛɹmˈɑ', Quran: 'kɔɹˈɑn', Musa: 'mˈusə', Michel: 'miʃˈɛl', Hagia: 'hˈAjə', Machu: 'mˈɑʧu', Picchu: 'pˈiʧu', Wittgenstein: 'vˈɪtɡənʃtˌIn', Antonio: 'æntˈOniO', Jacques: 'ʒˈɑk', Airbnb: 'ˈɛɹ bˌi ˌɛn bˈi', Coriolis: 'kˌɔɹiˈOlɪs', Esports: 'ˈispˌɔɹts', Cruyff: 'kɹˈYf', Teotihuacan: 'tˌAOtiwəkˈɑn', Clausewitz: 'klˈWzəvɪts', Bolivar: 'bOlˈivɑɹ', Phnom: 'pənˈɔm', Nadal: 'nədˈɑl', Montesquieu: 'mˈɑntəskjˌu', Djokovic: 'ʤˈOkəvɪʧ', Chatelier: 'ʃɑtəljˈA', Schindler: 'ʃˈɪndləɹ', Maillard: 'mˈIjɑɹ', Bukhara: 'bukˈɑɹə', Jahan: 'ʤəhˈɑn', Vedas: 'vˈAdəz', Vimy: 'vˈimi', Cordoba: 'kˈɔɹdəbə', Mughal: 'mˈuɡəl', Mughals: 'mˈuɡəlz', Mendeleev: 'mˌɛndəlˈAəf', Descartes: 'dAkˈɑɹt', Rene: 'ɹənˈA', Camus: 'kæmˈu', Sartre: 'sˈɑɹtɹə', Goethe: 'ɡˈɜɹtə', Dostoevsky: 'dˌɑstəjˈɛfski', Tchaikovsky: 'ʧIkˈɔfski', Debussy: 'dəbjusˈi', Monet: 'mOnˈA', Degas: 'dAɡˈɑ', Renoir: 'ɹɛnwˈɑɹ', Cezanne: 'sAzˈæn', Gaudi: 'ɡWdˈi', 'Le Corbusier': 'lə kɔɹbuzjˈA', Corbusier: 'kɔɹbuzjˈA', Versailles: 'vɛɹsˈI', Louvre: 'lˈuvɹə', Reims: 'ɹˈæns', Bordeaux: 'bɔɹdˈO', Leipzig: 'lˈIpsɪɡ', Munich: 'mjˈunɪk', Zurich: 'zˈʊɹɪk', Xi: 'ʃˈi', Beijing: 'bAʤˈɪŋ', Qin: 'ʧˈɪn', Qing: 'ʧˈɪŋ', Zhou: 'ʤˈO', Tang: 'tˈɑŋ', Xinjiang: 'ʃˌɪnʤiˈɑŋ', Mao: 'mˈW', Gaokao: 'ɡˈWkW', US: 'jˌuˈɛs', COVID: 'kˈOvɪd', FIBA: 'fˈibə', CUSMA: 'kˈuzmə', BATNA: 'bˈætnə', ZOPA: 'zˈOpə', JSON: 'ʤˈAsᵊn', ETOPS: 'itˈɑps', AL: 'ˌAˈɛl', OB: 'ˌOˈbi', CO: 'sˌiˈO', ROE: 'ˌɑɹˌOˈi', ITLOS: 'ˈɪtlɑs', UNCLOS: 'ˈʌŋklɑs', Pigouvian: 'pɪɡˈuviən', Woese: 'wˈOz', Margulis: 'mˈɑɹɡjəlɪs' };
 const plain = w => w.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/ß/g, 'ss');
 // British spellings, tried in their American form: the dictionary is American ("colour" is "color", "defence" is "defense")
 function american(w) {
@@ -106,6 +107,8 @@ function american(w) {
   return out;
 }
 function look(L, w) {
+  if (/^[A-Z]{2,5}'S$/.test(w)) { const k = w.slice(0, -2), b = NAMES[k] || (/[AEIOU]/.test(k) && k.length > 3 && L[k]) || k.split('').map(c => LETTER[c]).join(' '); return b + 'z'; }   // "ETFs", after the clean-up step marks it
+  if (/^[A-Z]{2,5}s$/.test(w) && !L[w]) { const b = look(L, w.slice(0, -1)) || w.slice(0, -1).split('').map(c => LETTER[c]).join(' '); return b + 'z'; }
   const n = NAMES[w] ?? NAMES[plain(w)] ?? NAMES[plain(w).replace(/'s$/, '')] ?.concat?.('z'); if (n) return n;
   const v = L[w] ?? L[w.toLowerCase()] ?? L[w[0].toUpperCase() + w.slice(1).toLowerCase()];
   if (v) return v;

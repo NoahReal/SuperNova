@@ -930,7 +930,7 @@ function dgGuide(l) {
   if (steps.length < 2 || new Set(steps.flatMap(x => x.r)).size < 2) return '';
   G = { type: 'dg', v, steps, cur: -1, names: steps.map(x => x.t || texts[x.r[0]].raw) };
   const cap = (html.match(/<figcaption>([\s\S]*?)<\/figcaption>/) || ['', ''])[1];
-  return gshell(svg, G.names, 'gdg', cap);
+  return gshell(svg, G.names, 'gdg econ dg', cap);   // the diagram's own styles (box fills, labels) apply here too
 }
 // a line of chess moves in a paragraph plays out on the board while you read it
 // team, club and host-city lessons: a map with a dot per city, lit as each paragraph names it
@@ -1634,3 +1634,27 @@ function unitSky(c, ls, k) {
   const stars = pts.map(p => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.l.id === nx ? 4.5 : p.on ? 3.2 : 2.4}" class="${p.l.id === nx ? 'gold' : p.on ? 'lit' : 'dim'}"/>`).join('');
   return `<span class="mimg usky"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${bg}${lines}${stars}</svg><span class="tn">${k + 1}</span></span>`;
 }
+
+// ---------- diagrams draw themselves in when they come into view (once; never with reduced motion) ----------
+// lines trace, bars grow from their base, dots and labels appear in order; maps fade in region by region
+const DRAWQ = 'figure.econ:not(.guide), figure.cmap, figure.wmap:not(.quiz), figure.dg:not(.guide), figure.diagram:not(.tree)';
+const drawIO = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('drawn'); drawIO.unobserve(e.target); } }), { threshold: 0.3 }) : null;
+function readyDraw(fig) {
+  if (!drawIO || fig.dataset.draw || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const svg = fig.querySelector('svg'); if (!svg) return;
+  const parts = svg.querySelectorAll('path, line, polyline, rect, circle, ellipse, text, polygon');
+  if (!parts.length || parts.length > 600) return;
+  fig.dataset.draw = 1; let k = 0;
+  parts.forEach(el => {
+    const d = Math.min(1.4, (k++) * (parts.length > 120 ? 0.006 : 0.025));
+    el.style.setProperty('--dd', d.toFixed(3) + 's');
+    const tag = el.tagName.toLowerCase(), stroke = getComputedStyle(el).stroke, fill = getComputedStyle(el).fill;
+    if ((tag === 'path' || tag === 'line' || tag === 'polyline') && stroke && stroke !== 'none' && (fill === 'none' || tag !== 'path') && el.getTotalLength) {
+      try { const L = Math.ceil(el.getTotalLength()); if (L > 4 && L < 6000 && !el.getAttribute('stroke-dasharray')) { el.style.setProperty('--len', L); el.classList.add('dr-line'); return; } } catch (e) {}
+    }
+    if (tag === 'rect') { const w = +el.getAttribute('width') || 0, h = +el.getAttribute('height') || 0; el.classList.add(w > h * 1.6 ? 'dr-growx' : 'dr-grow'); return; }
+    el.classList.add(tag === 'text' ? 'dr-text' : 'dr-pop');
+  });
+  fig.classList.add('drawable'); drawIO.observe(fig);
+}
+new MutationObserver(() => document.querySelectorAll(DRAWQ).forEach(f => { if (!f.dataset.draw) readyDraw(f); })).observe(document.getElementById('app') || document.body, { childList: true, subtree: true });

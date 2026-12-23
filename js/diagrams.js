@@ -6,7 +6,8 @@ export const KINDS = ['dates', 'flow', 'cycle', 'stack', 'funnel', 'pyramid', 'g
 
 const items = a => String(a || '').split(';').map(s => s.trim()).filter(Boolean);
 const parts = s => s.split('|').map(x => x.trim());
-const wrapT = (t, n, max = 3) => { const out = ['']; String(t).split(' ').forEach(x => { if ((out[out.length - 1] + ' ' + x).trim().length > n) out.push(x); else out[out.length - 1] = (out[out.length - 1] + ' ' + x).trim(); }); return out.slice(0, max); };
+const wrapT = (t, n, max = 3) => { const out = ['']; String(t).split(' ').forEach(x => { if ((out[out.length - 1] + ' ' + x).trim().length > n) out.push(x); else out[out.length - 1] = (out[out.length - 1] + ' ' + x).trim(); });
+  if (out.length > max) { const k = out.slice(0, max); k[max - 1] = k[max - 1].replace(/[,.;:]?$/, '…'); return k; } return out; };   // cut text says so
 const T = (x, y, t, cls = 'lab', anchor = 'middle', extra = '') => `<text x="${x}" y="${y}" text-anchor="${anchor}" class="${cls}"${extra}>${esc(t)}</text>`;
 const lines = (x, y, t, n, cls = 'lab', lh = 15, max = 3) => wrapT(t, n, max).map((ln, i) => T(x, y + i * lh, ln, cls)).join('');
 const box = (x, y, w, h, cls = 'box', rx = 9) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" class="${cls}"/>`;
@@ -125,7 +126,7 @@ const R = {
   words(a) {
     const it = items(a).map(parts), long = it.some(([w]) => w.length > 13), per = long ? 2 : it.length > 4 ? 3 : it.length, rows = Math.ceil(it.length / per), cw = 540 / per, W = 560, H = rows * 112 + 8; let g = '';
     it.forEach(([w, s, m], i) => { const x = 10 + (i % per) * cw, y = 6 + Math.floor(i / per) * 112;
-      g += box(x + 4, y, cw - 8, 102, 'box tint') + (long ? lines(x + cw / 2, y + 26, w, Math.floor(cw / 8.6), 'mid', 17, 2) : T(x + cw / 2, y + 38, w, 'big')) + (s ? T(x + cw / 2, y + (long && wrapT(w, Math.floor(cw / 8.6)).length > 1 ? 68 : 62), s, 'lab faint') : '') + (m ? lines(x + cw / 2, y + (long && wrapT(w, Math.floor(cw / 8.6)).length > 1 ? 86 : (s ? 82 : 66)), m, Math.floor(cw / 6.8), 'lab b', 14, 2) : ''); });
+      g += box(x + 4, y, cw - 8, 102, 'box tint') + (long ? lines(x + cw / 2, y + 26, w, Math.floor(cw / 8.6), 'mid', 17, 2) : T(x + cw / 2, y + 38, w, 'big')) + (s ? T(x + cw / 2, y + (long && wrapT(w, Math.floor(cw / 8.6)).length > 1 ? 68 : 62), s, 'lab faint') : '') + (m ? lines(x + cw / 2, y + (long && wrapT(w, Math.floor(cw / 8.6)).length > 1 ? 86 : (s ? 82 : 66)), m, Math.floor(cw / 8.2), 'lab b', 14, 2) : ''); });
     return [W, H, g];
   },
   // root=meaning:word,word,word ; ...

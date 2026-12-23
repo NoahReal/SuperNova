@@ -310,6 +310,11 @@ for cdir in DIRS:
             l['visuals'] = [v for v in l['visuals'] if v is not main] + [own]
             first[(own['kind'], own.get('arg'), None)] = l['id']
         else: REPEATS.append(f'{cid}/{l["id"]}')
+    for l in lessons:                                           # no real picture at all (only the automatic concept map): a chart from the lesson's own facts
+        if not any(v['kind'] in MAIN for v in l['visuals']):
+            own = DRAWN.get(f'{cid}/{l["id"]}') or textviz.make(l)
+            if own and own['kind'] == 'words' and sum(1 for x in own['arg'].split(' ; ') if x.split('||')[-1].strip()) < 3: own = None   # cards with nothing on them teach nothing
+            if own: l['visuals'] = l['visuals'] + [own]
     for l in lessons:                                           # quiz-style "What is X? ..." paragraphs read as "X: ..." (tools/deq.py)
         for sct in l['sections']: sct['p'] = [deq.deq(p) for p in sct['p']]
     for l in lessons:                                           # guided visual: a court, rink or pitch that lights up as the lesson goes (tools/guided.py)
