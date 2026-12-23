@@ -922,3 +922,67 @@ body.signpage .adminx .whocard{background:#1a2440;border-color:#2c3a5c;color:#e8
 .gcm .gsvg svg g.lk.hit rect{stroke:#ff7a00;stroke-width:3;fill:rgba(255,196,0,.28)}.gcm .gsvg svg g.lk.hit text{font-weight:700}
 
 main.uiwide{max-width:1140px;padding:0}
+
+/* ===================== Redesign, Jan 2027 (tools/DESIGN.md): one identity, five places ===================== */
+:root{--bg:#F6F7F9;--card:#fff;--soft:#ECEFF3;--line:#E3E6EB;--ink:#1A2230;--mute:#5B6576;--accent:#2450A6;--good:#1F7A54;--bad:#B4412F;
+ --night:#0F1B2D;--night2:#18273E;--nova:#F4B740;--starlit:#fff6e2;--lift:0 1px 2px rgba(15,27,45,.06),0 6px 18px rgba(15,27,45,.07);--r:14px}
+[data-theme=dark]{--bg:#0C1524;--card:#142035;--soft:#1A2840;--line:#24324A;--ink:#E8ECF2;--mute:#9AA6B8;--accent:#7FA6F0;--good:#6CC79C;--bad:#EE8E7C;--lift:0 1px 2px rgba(0,0,0,.3),0 8px 22px rgba(0,0,0,.25)}
+body{background:var(--bg);font-variant-numeric:tabular-nums}
+h1{font-size:38px;line-height:1.08;letter-spacing:-.028em}
+@media(max-width:600px){h1{font-size:31px}}
+/* buttons: full round, one weight; light ones sit on the night panels */
+.btn{border-radius:999px;padding:11px 22px;min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;transition:transform .12s,box-shadow .12s}
+.btn:hover{box-shadow:0 4px 14px color-mix(in srgb,var(--accent) 32%,transparent)}.btn:active{transform:translateY(1px)}
+.btn.big{min-height:56px;padding:0 32px;font-size:17.5px}
+.btn.ghost{background:color-mix(in srgb,var(--accent) 10%,transparent);color:var(--accent);border:0}
+.btn.small{min-height:36px;padding:0 16px;font-size:14.5px}
+.btn.light{background:#fff;color:var(--night)}.btn.light:hover{box-shadow:0 6px 22px rgba(255,255,255,.18)}
+[data-theme=dark] .btn.light{background:#fff;color:var(--night)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 55%,transparent);outline-offset:3px}
+/* surfaces: no hairline boxes; a shadow only on things you can tap */
+.session,.progress div,.mcard,.lcard,.refbox,.prow,.unitcard,.ucard{border:0!important;box-shadow:var(--lift);border-radius:var(--r)}
+.rows{border-top:0;background:var(--card);border-radius:var(--r);box-shadow:var(--lift);overflow:hidden}
+.rows .row{padding:14px 18px;border-bottom:1px solid var(--line)}.rows .row:last-child{border-bottom:0}
+a.row{color:var(--ink);text-decoration:none}a.row:hover{background:color-mix(in srgb,var(--accent) 5%,var(--card))}
+.row .go{font-weight:600;color:var(--accent);font-size:15px}
+.shead{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.shead .more{font-size:15px;font-weight:600;text-decoration:none}
+/* header: the night bar, five places */
+header.top{background:var(--night)}
+header nav a{font-size:15px;margin-left:22px}
+.tabbar{background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.tabbar a{font-size:11.5px;font-weight:600}.tabbar a svg{stroke-width:1.75}.tabbar a.on{color:var(--accent)}
+.tabbar a.on svg{stroke:var(--accent)}
+/* Today: the night panel is the whole page's job */
+.skyband.today2{padding:34px 0 0;margin-bottom:30px}
+.today2 .skydate{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.streakchip{display:inline-flex;align-items:center;gap:6px;color:#fff;font-weight:650;background:rgba(255,255,255,.08);border-radius:999px;padding:3px 12px 3px 9px}
+.streakchip svg{width:15px;height:15px;fill:var(--nova)}
+.today2 h1{font-size:44px;max-width:15em;margin:10px 0 8px;color:#fff}
+.skysub{color:#c4cee0;font-size:17.5px;margin:0 0 20px;max-width:36em}
+.skygoal{margin-top:22px}.skygoalt{color:#9fb0cf;font-size:14px;margin:8px 0 0}
+.tplan{margin:14px 0 0;color:#c4cee0;font-size:15px}.tplan summary{cursor:pointer;color:#dfe6f2;font-weight:600}.tplan ol{margin:10px 0 0;padding-left:20px}.tplan li{margin:3px 0}.tplan li span{color:#8c9bb8;margin-left:6px}
+@media(max-width:600px){.today2 h1{font-size:33px}}
+/* course covers */
+.ccovers{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin:12px 0 8px}
+.ccover{position:relative;display:block;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;color:#fff;text-decoration:none;box-shadow:var(--lift);background:var(--night)}
+.ccover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.ccover:hover img{transform:scale(1.03)}
+.ccover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(10,18,32,.9))}
+.ccover>span{position:absolute;z-index:1;left:16px;right:16px;bottom:16px}.ccover b{display:block;font:650 19px/1.15 var(--display);letter-spacing:-.01em}.ccover small{font-size:13px;opacity:.85}
+.ccover .cbar{position:absolute;z-index:2;left:0;bottom:0;height:4px;background:var(--nova)}
+.ccover.addc{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 2px var(--line)}.ccover.addc::after{display:none}.ccover.addc>span{top:50%;bottom:auto;transform:translateY(-50%);text-align:center}.ccover.addc small{color:var(--mute);opacity:1}
+/* the night card: Review, the finish screen */
+.nightcard{position:relative;overflow:hidden;background:radial-gradient(120% 140% at 85% 0%,#22355a,var(--night2) 40%,var(--night) 78%);color:#eef2f8;border-radius:22px;padding:32px 30px;margin:20px 0 28px}
+.nightcard::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.85;background-image:radial-gradient(1.2px 1.2px at 12% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 38% 70%,#cfd8e6 50%,transparent 51%),radial-gradient(1.4px 1.4px at 66% 30%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 84% 64%,#cfd8e6 50%,transparent 51%),radial-gradient(1px 1px at 92% 14%,#fff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 24% 86%,#cfd8e6 50%,transparent 51%)}
+.nightcard>*{position:relative}.nightcard h1{color:#fff;margin:4px 0 10px}.nmeta{color:#9fb0cf;font-weight:600;margin:0}.nsub{color:#c4cee0;font-size:17px;max-width:36em;margin:0 0 22px}
+.nightcard.finish{text-align:center}.nightcard.finish .nsub{margin-left:auto;margin-right:auto}.nightcard.finish .actions{justify-content:center}
+.fstar{width:68px;height:68px;fill:var(--nova);filter:drop-shadow(0 0 14px rgba(244,183,64,.7))}
+@media(prefers-reduced-motion:no-preference){.fstar{animation:starin .8s cubic-bezier(.2,1.4,.4,1)}@keyframes starin{from{transform:scale(.2) rotate(-40deg);opacity:0}to{transform:none;opacity:1}}}
+/* You */
+.youhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:24px}.youhead h1{margin:0}
+.emptyst{background:var(--card);border-radius:var(--r);box-shadow:var(--lift);padding:28px;text-align:center;margin:16px 0}
+.skykick{color:var(--nova);font-weight:650;font-size:15px;margin:18px 0 0}
+.today2 .skykick+h1{margin-top:4px}
+@media(max-width:600px){.ccovers{grid-template-columns:repeat(2,1fr);gap:12px}.ccover b{font-size:16px}.ccover small{display:none}.ccover>span{left:12px;right:12px;bottom:12px}}
+.progress b{font-family:var(--display)!important;font-weight:700;letter-spacing:-.02em}
+.macts{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}.macts .linkbtn{margin:0}

@@ -34,15 +34,17 @@ applyTheme(); matchMedia('(prefers-color-scheme: dark)').addEventListener('chang
 
 // ---------- layout ----------
 function nav(active) {
-  if (['path', 'library'].includes(active)) active = 'courses';   // Library and Path live inside Courses
+  // five places (tools/DESIGN.md): Today, Learn, Review, Explore, You
+  active = { courses: 'learn', path: 'learn', library: 'explore', progress: 'you', settings: 'you' }[active] || active;
   const a = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}">${l}</a>`;
-  const ic = { settings: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>', today: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>', path: '<path d="M5 19c3 0 3-6 7-6s4-6 7-6"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/>', library: '<path d="M5 4h4v16H5zM10 4h4v16h-4zM15.5 5l3.6-1 3 15-3.6 1z"/>', courses: '<path d="M4 6h16M4 12h16M4 18h10"/>', progress: '<path d="M5 20V12M10 20V6M15 20v-9M20 20V4"/>' };
+  const ic = { settings: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>', today: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>', path: '<path d="M5 19c3 0 3-6 7-6s4-6 7-6"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/>', library: '<path d="M5 4h4v16H5zM10 4h4v16h-4zM15.5 5l3.6-1 3 15-3.6 1z"/>', courses: '<path d="M4 6h16M4 12h16M4 18h10"/>', progress: '<path d="M5 20V12M10 20V6M15 20v-9M20 20V4"/>',
+    learn: '<path d="M5 19c3 0 3-6 7-6s4-6 7-6"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="7" r="2"/>', review: '<path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/>', explore: '<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>', you: '<path d="M12 2.5l2.4 7.1 7.1 2.4-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4z"/>' };
   const t = (h, l, k) => `<a href="${h}" class="${active === k ? 'on' : ''}"${active === k ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg><span>${l}</span></a>`;
-  return `<header class="top"><div class="wrap"><a class="brand" href="#/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</a><nav>${a('#/', 'Today', 'today')}${a('#/courses', 'Courses', 'courses')}${a('#/progress', 'Progress', 'progress')}${a('#/settings', 'Settings', 'settings')}</nav><a class="gear${active === 'settings' ? ' on' : ''}" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></div></header>
-  <nav class="tabbar" aria-label="Main">${t('#/', 'Today', 'today')}${t('#/courses', 'Courses', 'courses')}${t('#/progress', 'Progress', 'progress')}${t('#/settings', 'Settings', 'settings')}</nav>`;
+  return `<header class="top"><div class="wrap"><a class="brand" href="#/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path class="mring" d="M25.34 15.18A10.5 10.5 0 1 1 18.59 7.13"/><path class="mstar" d="M22.00 1.00L23.63 8.37L31.00 10.00L23.63 11.63L22.00 19.00L20.37 11.63L13.00 10.00L20.37 8.37Z"/></svg>Supernova</a><nav>${a('#/', 'Today', 'today')}${a('#/courses', 'Learn', 'learn')}${a('#/reviews', 'Review', 'review')}${a('#/library', 'Explore', 'explore')}${a('#/progress', 'You', 'you')}</nav><a class="gear${location.hash.startsWith('#/settings') ? ' on' : ''}" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></div></header>
+  <nav class="tabbar" aria-label="Main">${t('#/', 'Today', 'today')}${t('#/courses', 'Learn', 'learn')}${t('#/reviews', 'Review', 'review')}${t('#/library', 'Explore', 'explore')}${t('#/progress', 'You', 'you')}</nav>`;
 }
-const SUBTABS = [['#/courses', 'My courses'], ['#/library', 'Library'], ['#/path', 'Path']];
-const subtabs = () => { const h = location.hash.replace(/\/$/, ''); return SUBTABS.some(([x]) => x === h) ? `<nav class="subtabs" aria-label="Courses">${SUBTABS.map(([x, l]) => `<a href="${x}"${x === h ? ' class="on" aria-current="page"' : ''}>${l}</a>`).join('')}</nav>` : ''; };
+const SUBTABS = [['#/courses', 'My courses'], ['#/path', 'Path']];
+const subtabs = () => { const h = location.hash.replace(/\/$/, ''); return SUBTABS.some(([x]) => x === h) ? `<nav class="subtabs" aria-label="Learn">${SUBTABS.map(([x, l]) => `<a href="${x}"${x === h ? ' class="on" aria-current="page"' : ''}>${l}</a>`).join('')}</nav>` : ''; };
 function page(active, inner, cls = '') {
   document.body.classList.toggle('signpage', cls === 'signwrap');
   { const t = (inner.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1]; const plain = t ? t.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'").trim() : ''; document.title = plain && plain !== 'Supernova' ? `${plain} · Supernova` : 'Supernova'; }
@@ -88,7 +90,7 @@ async function route() {
   }
   if (p[0] === 'signin' || !mode().who) return signinView();                     // guest or admin, chosen once
   if (p[0] === 'admin') return isAdmin() ? adminView() : signinView();
-  if (!S.enrolled.length && !['welcome', 'settings', 'style', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes', 'weak', 'cards', 'cert', 'premium'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
+  if (!S.enrolled.length && !['welcome', 'settings', 'style', 'reviews', 'courses', 'library', 'progress', 'c', 'setup', 'path', 'credits', 'quick', 'mistakes', 'weak', 'cards', 'cert', 'premium'].includes(p[0])) { location.hash = S.paused.length ? '#/courses' : '#/welcome'; return; }
   try {
     if (!p[0]) return todayView();
     if (p[0] === 'welcome') return welcome();
@@ -110,6 +112,7 @@ async function route() {
     if (p[0] === 'place') return placeTest(p[1], p[2]);
     if (p[0] === 'lfinal') return levelFinal(p[1], p[2]);
     if (p[0] === 'session') return startSession(p[1]);
+    if (p[0] === 'reviews') return reviewsHub();
     if (p[0] === 'review') return reviewView(p[1]);
     if (p[0] === 'unit') return unitTest(p[1], p[2]);
     if (p[0] === 'final') return finalTest(p[1]);
@@ -339,24 +342,31 @@ async function todayView() {
   const hr = new Date().getHours(), greet = hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening';
   const done = D && D.step === 'done';
   const litN = S.enrolled.map(course).filter(Boolean).reduce((t, c) => t + c.lessons.filter(l => passed(c.id, l.id)).length, 0);
-  page('today', `<section class="skyband"><div class="skyhead"><p class="skydate">${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</p><h1>${greet}.</h1>
-  <p class="skystats"><span><b>${litN}</b> stars lit</span><span><b>${streak()}</b> day streak${S.freezes ? ` <small title="Each freeze covers one missed study day. You earn one for every 7 days of streak, up to 2.">+${S.freezes} freeze${S.freezes > 1 ? 's' : ''}</small>` : ''}</span><span><b>${m}</b> of ${g} min today</span></p><div class="skygoal" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Today's goal"><div style="width:${pct}%"></div></div></div>
-  ${skySVG(S.enrolled, { seed: 'home', cls: 'wide' })}${skySVG(S.enrolled, { seed: 'home', cols: 2, W: 600, H: 300, cls: 'narrow' })}</section>
-  ${levelHTML()}
-  <section class="session ${done ? 'done' : ''}" style="--accent:${acc(first.accent)}">
-    <p class="eyebrow" style="margin-top:0">Today's session</p>
-    <h1>${done ? 'Done for today' : catchUp && !D ? 'Catching up on reviews' : 'Your plan'}</h1>
-    ${done ? `<p>${dayStatus(today()) === 'met' ? 'Goal met. ' : `${Math.max(0, g - m)} minutes left to meet your goal. `}See you tomorrow.</p>` : `<div class="rows plan">
-      ${due.items.length ? `<div class="row"><div><b>Warm-up</b><p class="muted">${Math.min(5, due.items.length)} quick reviews</p></div></div>` : ''}
-      ${newPlan.map(id => { const c = fulls.find(x => x.id === id), nx = c && courseStats(c).next; return nx ? `<div class="row withthumb">${thumb(nx, c.id, 'pthumb')}<div><b>New lesson: ${esc(nx.title)}</b><p class="muted">${esc(c.title)}</p></div></div>` : ''; }).join('')}
-      ${revN > 5 ? `<div class="row"><div><b>Reviews</b><p class="muted">${revN - Math.min(5, revN)} more, mixed across your courses</p></div></div>` : ''}
-      <div class="row"><div><b>Wrap up</b><p class="muted">Write one line on what you learned</p></div></div></div>
-      ${catchUp ? '<p class="muted">Reviews have piled up, so new lessons wait until you catch up. Nothing is lost.</p>' : ''}
-      <p class="muted">About ${est} minutes</p>`}
-    ${done ? `<button class="btn ghost" onclick="SN.oneMore()">One more lesson</button>` : `<a class="btn big" href="#/day">${D ? 'Continue' : 'Start'}</a>`}</section>
-  ${await extrasHTML(fulls)}
-  <h2 class="sub">My courses <a class="more" href="#/library">Library</a></h2>
-  <div class="mcards">${S.enrolled.map(o => courseCard(course(o), true)).join('')}</div>`);
+  const nxOf = id => { const c = fulls.find(x => x.id === id); return c && courseStats(c).next ? { c, nx: courseStats(c).next } : null; };
+  const firstNew = newPlan.map(nxOf).find(Boolean);
+  const head = done ? 'Done for today' : catchUp && !D ? `Catching up: ${revN} reviews` : firstNew ? esc(firstNew.nx.title) : revN ? `${revN} reviews` : 'Nothing planned today';
+  const kicker = !done && !(catchUp && !D) && firstNew ? `<p class="skykick">Next lesson · ${esc(firstNew.c.title)}</p>` : '';
+  const sub = done ? (dayStatus(today()) === 'met' ? 'Goal met. Your reviews will be waiting tomorrow at the right moment.' : `${Math.max(0, g - m)} minutes left to meet your goal, if you want them.`)
+    : `${firstNew && revN ? `Plus ${revN} quick review${revN > 1 ? 's' : ''}. ` : newPlan.length > 1 ? `Then ${newPlan.length - 1} more new lesson${newPlan.length > 2 ? 's' : ''}. ` : ''}About ${est} minutes.`;
+  // Today is one thing: start (or carry on with) today's session. The rest lives in Learn, Review, Explore and You.
+  page('today', `<section class="skyband today2"><div class="skyhead">
+    <p class="skydate">${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}<span class="streakchip" title="Days in a row at your goal${S.freezes ? `. ${S.freezes} streak freeze${S.freezes > 1 ? 's' : ''}: a missed day won't break it` : ''}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z"/></svg>${streak() ? `${streak()} day streak` : 'Start a streak today'}</span></p>
+    ${kicker}<h1>${head}</h1><p class="skysub">${sub}</p>
+    ${done ? `<button class="btn big light" onclick="SN.oneMore()">One more lesson</button>` : !firstNew && !revN ? `<a class="btn big light" href="#/library">Find a new course</a>` : `<a class="btn big light" href="#/day">${D ? 'Continue' : 'Start'}</a>`}
+    <div class="skygoal" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Today's goal: ${m} of ${g} minutes"><div style="width:${pct}%"></div></div><p class="skygoalt">${m} of ${g} minutes today · ${litN} stars lit</p>
+    ${done ? '' : `<details class="tplan"><summary>What's in today's session</summary><ol>
+      ${due.items.length ? `<li>Warm-up: ${Math.min(5, due.items.length)} quick reviews</li>` : ''}
+      ${newPlan.map(nxOf).filter(Boolean).map(x => `<li>New lesson: ${esc(x.nx.title)} <span>${esc(x.c.title)}</span></li>`).join('')}
+      ${revN > 5 ? `<li>Reviews: ${revN - Math.min(5, revN)} more, mixed across your courses</li>` : ''}
+      <li>Wrap up: one line on what you learned</li></ol>${catchUp ? '<p>Reviews have piled up, so new lessons wait until you catch up. Nothing is lost.</p>' : ''}</details>`}
+  </div>${skySVG(S.enrolled, { seed: 'home', cls: 'wide' })}${skySVG(S.enrolled, { seed: 'home', cols: 2, W: 600, H: 300, cls: 'narrow' })}</section>
+  <div class="shead"><h2 class="sub">Your courses</h2><a class="more" href="#/courses">All in Learn</a></div>
+  <div class="ccovers">${S.enrolled.map(course).filter(Boolean).map(c => coverCard(c)).join('')}<a class="ccover addc" href="#/library"><span><b>Add a course</b><small>${siteCount().courses} to choose from</small></span></a></div>`);
+}
+// a course as a cover: the photo full-bleed, the title on it, progress along the bottom
+function coverCard(c) {
+  const st = courseStats(c), pct = st.total ? Math.round(st.done / st.total * 100) : 0;
+  return `<a class="ccover" href="#/c/${c.id}" style="--accent:${acc(c.accent)}">${c.cover ? `<img src="${esc(c.cover.src)}" alt="" loading="lazy">` : ''}<i class="cbar" style="width:${pct}%"></i><span><b>${esc(c.title)}</b><small>${st.done ? `${st.done} of ${st.total} lessons` : `${st.total} lessons`}${st.next && st.done ? ' · next: ' + esc(st.next.title) : ''}</small></span></a>`;
 }
 
 // ---------- quick extras on the home page: resume, daily quiz, mistakes ----------
@@ -381,6 +391,30 @@ async function extrasHTML(fulls) {
     mist ? `<a class="row" href="#/mistakes"><div><b>Fix your mistakes</b><p class="muted">${mist} question${mist > 1 ? 's' : ''} you got wrong recently</p></div><span class="go">Fix</span></a>` : ''
   ].join('');
   return rows ? `<h2 class="sub">Quick wins</h2><div class="rows extras">${rows}</div>` : '';
+}
+// ---------- Review: everything that brings back what you've learned, from one place ----------
+async function reviewsHub() {
+  const fulls = await enrolledFull(), due = mixedDue(fulls), n = due.items.length, mist = mistakeItems(fulls).length, anyPassed = Object.values(S.lessons).some(x => x.passed);
+  const quizDone = (S.quick || {})[today()], weak = weakUnits().length, cards = (S.cards || []).length, cdue = cardsDue().length;
+  const row = (href, title, text, go) => `<a class="row" href="${href}"><div><b>${title}</b><p class="muted">${text}</p></div><span class="go">${go}</span></a>`;
+  page('review', `<section class="nightcard"><p class="nmeta">Review</p><h1>${n ? `${n} review${n > 1 ? 's' : ''} due` : anyPassed ? 'Nothing due right now' : 'Reviews start after your first lesson'}</h1>
+    <p class="nsub">${n ? `Questions from lessons you've passed come back just before you'd forget them: tomorrow, in 3 days, a week, then a month. About ${Math.max(1, Math.round(Math.min(n, 30) * 0.6))} minutes.` : anyPassed ? 'Everything you\'ve learned is fresh. The next reviews come due tomorrow.' : 'Pass a lesson and its questions start coming back here at the right moments.'}</p>
+    ${n ? `<button class="btn big light" onclick="SN.reviewAll()">Start reviewing</button>` : `<a class="btn big light" href="#/">${anyPassed ? 'Learn something new' : 'Go to today\'s lesson'}</a>`}</section>
+  <h2 class="sub">More ways to practise</h2><div class="rows extras">
+    ${anyPassed ? row('#/quick', 'Daily quiz', quizDone ? `Done today: ${quizDone} of 5. Play again for fun.` : '5 quick questions from everything you know. About 2 minutes.', quizDone ? 'Again' : 'Play') : ''}
+    ${mist ? row('#/mistakes', 'Fix your mistakes', `${mist} question${mist > 1 ? 's' : ''} you got wrong recently`, 'Fix') : ''}
+    ${weak ? row('#/weak', 'Weak spots', `${weak} unit${weak > 1 ? 's' : ''} where you get under 70% right`, 'Drill') : ''}
+    ${row('#/cards', 'Your flashcards', cards ? `${cdue} due of ${cards}` : 'Add your own cards and review them with everything else', cdue ? 'Review' : 'Open')}</div>`, 'narrow');
+}
+SN.reviewAll = async () => {
+  const fulls = await enrolledFull(), list = mixedDue(fulls).items.slice(0, 30);
+  if (!list.length) { reviewsHub(); return; }
+  startMixed(list, 'Review', () => { const r = RV.right, t = RV.list.length; save();
+    document.getElementById('rv').innerHTML = finishCard('Reviews done', `${r} of ${t} right. ${r === t ? 'Every one.' : 'The ones you missed come back sooner.'}`, `<a class="btn light" href="#/reviews">Back to Review</a>`); });
+};
+// the finish screen: a star lights up, what went right, one way on
+function finishCard(title, text, actions) {
+  return `<section class="nightcard finish"><svg class="fstar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6L12 22.5l-2.6-7.9L1.5 12l7.9-2.6z"/></svg><h1>${title}</h1><p class="nsub">${text}</p><div class="actions">${actions}</div></section>`;
 }
 async function quickQuiz() {
   const fulls = await enrolledFull();
@@ -490,13 +524,13 @@ function courseCard(c, mine) {
 }
 function coursesView() {
   const mine = INDEX.filter(c => S.enrolled.includes(c.id)), paused = INDEX.filter(c => (S.paused || []).includes(c.id));
-  page('courses', `<p class="eyebrow">Your learning</p><h1>My courses</h1>
-  ${mine.length ? `<div class="mcards">${mine.map(c => courseCard(c, true)).join('')}</div>` : `<p class="lead">You are not taking any courses right now. ${paused.length ? 'Resume a paused one or pick' : 'Pick'} one from the library below.</p>`}
+  page('courses', `<h1>Learn</h1>
+  ${mine.length ? `<div class="mcards">${mine.map(c => courseCard(c, true)).join('')}</div>` : `<div class="emptyst"><p class="lead">You're not taking a course right now.</p><a class="btn" href="#/library">Find one in Explore</a></div>`}
   ${paused.length ? `<h2 class="sub">Paused</h2><p class="muted">Paused courses keep all your progress. Their reviews wait until you resume.</p><div class="mcards">${paused.map(c => courseCard(c, 'paused')).join('')}</div>` : ''}
-  <p><a class="btn ghost" href="#/library">Browse the library (${INDEX.filter(c => !c.merged).length} courses)</a></p>`);
+  <p><a class="btn ghost" href="#/library">Explore all ${siteCount().courses} courses</a></p>`);
 }
 function libraryView() {
-  page('library', `<section class="libhero"><p class="eyebrow">Browse</p><h1>Library</h1><p class="lead">${INDEX.filter(c => !c.merged).length} courses. Open any course to look inside. Take up to three at a time, and pause one to make room for another.</p></section>
+  page('library', `<section class="libhero"><h1>Explore</h1><p class="lead">${siteCount().courses} courses and ${siteCount().lessons.toLocaleString()} lessons. Open any course to look inside; take up to three at a time.</p></section>
   ${library(INDEX, 'browse')}`);
   SN.find('');
 }
@@ -528,7 +562,7 @@ async function progressView() {
   const passedN = Object.values(S.lessons).filter(x => x.passed).length, qN = Object.keys(S.q).length;
   const fulls = await Promise.all(taken.map(c => getCourse(c.id)));
   const kept = fulls.reduce((n, f) => n + retained(f).n, 0);
-  page('progress', `<p class="eyebrow">Your record</p><h1>Progress</h1>
+  page('progress', `<div class="youhead"><h1>You</h1><a class="btn ghost small" href="#/settings">Settings</a></div>
   <section class="progress"><div><b>${streakDays()}</b><span>day streak</span></div><div><b>${passedN}</b><span>lessons understood</span></div><div><b>${kept}</b><span>ideas you can still explain</span></div><div><b>${qN}</b><span>questions in review</span></div></section>
   <h2 class="sub">The last two weeks</h2>${minutesChart()}
   ${weakUnits().length ? `<p><a class="btn ghost" href="#/weak">See your weak spots (${weakUnits().length})</a></p>` : ''}
@@ -1168,7 +1202,7 @@ async function creditsView() {
 }
 function settings() {
   const lessonsDone = Object.values(S.lessons).filter(x => x.passed).length, revs = Object.values(S.log).reduce((a, d) => a + (d.reviews || 0), 0);
-  page('settings', `<p class="eyebrow">Preferences</p><h1>Settings</h1>
+  page('settings', `<p class="eyebrow"><a href="#/progress">You</a></p><h1>Settings</h1>
   <section class="set"><h2>Your goal</h2>${goalForm()}</section>
   <section class="set"><h2>Your progress</h2><p>${lessonsDone} lessons passed, ${revs} reviews answered, ${Object.keys(S.log).length} days studied.</p>
    <p class="muted">Supernova also keeps an automatic backup of each of the last 7 days in this browser.${backups().length ? ` Restore one: ${backups().map(b => `<button class="linkbtn" onclick="SN.restoreAuto('${b.d}')">${b.d}</button>`).join('')}` : ''}</p>

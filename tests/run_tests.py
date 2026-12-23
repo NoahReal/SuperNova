@@ -113,7 +113,7 @@ async def main():
         # 4. reviews come only from the course you are in
         await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));for(const k in s.q)s.q[k].due=Date.now()-1000;s.sess=null;s.day=null;localStorage.setItem('supernova-v2',JSON.stringify(s))")
         await pg.goto(base + '#/'); await pg.reload(); await pg.wait_for_timeout(400)
-        await pg.click('.session .btn'); await pg.wait_for_timeout(500)
+        await pg.click('.today2 a.btn[href="#/day"]'); await pg.wait_for_timeout(500)
         check((await pg.evaluate("location.hash")) == '#/day' and 'warm-up' in (await pg.inner_text('#rv .eyebrow')).lower(), "today's session starts with a warm-up review")
         froms = set()
         for _ in range(10):
@@ -252,8 +252,10 @@ async def main():
 
         # 6g. game layer: XP, quick wins, daily quiz, mistakes, achievements
         await pg.evaluate("const s=JSON.parse(localStorage.getItem('supernova-v2'));s.enrolled=['history'];s.setup=true;s.lessons['history/agri']={passed:Date.now()-864e5};s.q['history/agri/0']={s:1,d:5,last:Date.now()-864e5,due:Date.now()+9e9,reps:1,lapses:1,failedLast:true};s.xp=null;s.ach={};s.quick={};localStorage.setItem('supernova-v2',JSON.stringify(s))")
-        await pg.goto(base + '#/'); await pg.reload(); await pg.wait_for_timeout(800)
-        check(await pg.locator('.extras >> text=Daily quiz').count() == 1 and await pg.locator('.extras >> text=Fix your mistakes').count() == 1 and await pg.locator('.xpline').count() == 1, 'home shows level, daily quiz and mistakes')
+        await pg.goto(base + '#/reviews'); await pg.reload(); await pg.wait_for_timeout(800)
+        check(await pg.locator('.extras >> text=Daily quiz').count() == 1 and await pg.locator('.extras >> text=Fix your mistakes').count() == 1, 'Review shows the daily quiz and mistakes')
+        await pg.goto(base + '#/progress'); await pg.wait_for_timeout(800)
+        check(await pg.locator('.xpline').count() == 1, 'You shows your level')
         await pg.goto(base + '#/quick'); await pg.wait_for_timeout(600)
         for _ in range(5):
             if await pg.locator('#rv .pass').count(): break
@@ -348,10 +350,12 @@ async def main():
         check(pg.url != here and any(v.get('movedOn') for v in stm['lessons'].values()), 'moving on opens the next lesson and marks the last one for review')
         # 7d. four sections, Courses tabs, sources on rewritten lessons, the tester link
         tabs = await pg.locator('.tabbar a span').all_inner_texts()
-        check(tabs == ['Today', 'Courses', 'Progress', 'Settings'], f'phone: four sections in the tab bar ({tabs})')
-        await pg.goto(base + '#/library'); await pg.wait_for_timeout(600)
+        check(tabs == ['Today', 'Learn', 'Review', 'Explore', 'You'], f'phone: five places in the tab bar ({tabs})')
+        await pg.goto(base + '#/path'); await pg.wait_for_timeout(600)
         sub = await pg.locator('.subtabs a').all_inner_texts()
-        check(sub == ['My courses', 'Library', 'Path'] and await pg.locator('.subtabs a.on').inner_text() == 'Library', f'Courses holds My courses, Library and Path as tabs ({sub})')
+        check(sub == ['My courses', 'Path'] and await pg.locator('.subtabs a.on').inner_text() == 'Path', f'Learn holds My courses and Path as tabs ({sub})')
+        await pg.goto(base + '#/reviews'); await pg.wait_for_timeout(700)
+        check(await pg.locator('.nightcard h1').count() == 1 and await pg.locator('.tabbar a.on span').inner_text() == 'Review', 'the Review tab gathers reviews, the daily quiz, mistakes and flashcards')
         foot = await pg.locator('footer.foot').inner_text()
         check('Premium' not in foot and 'Old version' not in foot, 'footer keeps only credits and source')
         await pg.goto(base + '#/c/hockey/rules-1'); await pg.wait_for_timeout(900)
