@@ -581,12 +581,17 @@ SN.resume = id => { if (S.enrolled.length >= 3 && !isAdmin()) return say('You ar
 SN.toggle = id => { S.paused = (S.paused || []).filter(x => x !== id); const i = S.enrolled.indexOf(id); if (i >= 0) S.enrolled.splice(i, 1); else { if (S.enrolled.length >= 3 && !isAdmin()) return say('Three courses at most.'); S.enrolled.push(id); } if (!S.enrolled.includes(S.active)) S.active = S.enrolled[0] || null; save(); coursesView(); };
 
 // ---------- Course page ----------
+// a unit as a stretch of path: each lesson a stop (done, next, open, later), the unit review as the checkpoint at the end
+const PICO = { done: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>', dot: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/></svg>', gate: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4m0 0h11l-2 4 2 4H6"/></svg>' };
 function unitBlock(c, u, st) {
   const cid = c.id, ui = c.units.indexOf(u), ls = c.lessons.map((l, i) => ({ l, i })).filter(x => x.l.unit === u.id);
-  return `<section class="unit" id="u-${esc(u.id)}"><p class="eyebrow">Unit ${ui + 1}</p><h3>${esc(u.title)}</h3><p class="muted">${esc(u.question)}</p><ol class="lessons">${ls.map(({ l, i }) => {
-      const ok = passed(cid, l.id), open = isOpen(c, i), nx = st.next && st.next.id === l.id;
-      return `<li class="${ok ? 'ok' : nx ? 'nx' : open ? '' : 'lock'} withthumb">${thumb(l, cid)}<span class="num">${i + 1}</span>${open || ok ? `<a href="#/c/${cid}/${l.id}">${esc(l.title)}</a>` : `<span>${esc(l.title)}</span>`}<span class="st">${ok ? 'Understood' : nx ? 'Next' : open ? '' : 'Locked'}</span></li>`; }).join('')}</ol>
-    ${unitDone(c, u.id) ? `<p><a class="btn ghost" href="#/unit/${cid}/${u.id}">${S.units[cid + '/' + u.id] ? 'Retake the unit review (best ' + S.units[cid + '/' + u.id].best + '%)' : 'Take the unit review'}</a></p>` : ''}</section>`;
+  const rows = ls.map(({ l, i }) => {
+    const ok = passed(cid, l.id), open = isOpen(c, i), nx = st.next && st.next.id === l.id, cls = ok ? 'done' : nx ? 'next' : open ? 'open' : 'later';
+    const stop = open || ok ? `<a class="ui-stop" href="#/c/${cid}/${l.id}" tabindex="-1" aria-hidden="true">${ok ? PICO.done : PICO.dot}</a>` : `<span class="ui-stop">${PICO.dot}</span>`;
+    return `<li class="${cls}">${stop}<div class="pinfo">${open || ok ? `<a href="#/c/${cid}/${l.id}">${esc(l.title)}</a>` : `<span>${esc(l.title)}</span>`}<span class="ui-meta">Lesson ${i + 1}${ok ? ' · Done' : nx ? ' · Next' : ''}</span></div></li>`; }).join('');
+  const ud = unitDone(c, u.id), best = (S.units[cid + '/' + u.id] || {}).best;
+  const gate = `<li class="gate ${best >= 70 ? 'done' : ud ? 'next' : 'later'}">${ud ? `<a class="ui-stop" href="#/unit/${cid}/${u.id}" tabindex="-1" aria-hidden="true">${PICO.gate}</a>` : `<span class="ui-stop">${PICO.gate}</span>`}<div class="pinfo">${ud ? `<a href="#/unit/${cid}/${u.id}">Unit checkpoint</a>` : '<span>Unit checkpoint</span>'}<span class="ui-meta">${best != null ? `Best ${best}%${best >= 70 ? '' : ' · try again'}` : ud ? 'A short review of the whole unit' : 'Opens when the unit is done'}</span></div></li>`;
+  return `<section class="unit cunit" id="u-${esc(u.id)}"><p class="eyebrow">Unit ${ui + 1}</p><h3>${esc(u.title)}</h3>${u.question ? `<p class="muted">${esc(u.question)}</p>` : ''}<ol class="ui-path cpath" style="--a:${acc(c.accent)}">${rows}${gate}</ol></section>`;
 }
 async function courseView(cid) {
   const c = await getCourse(cid), st = courseStats(c);
@@ -597,7 +602,7 @@ async function courseView(cid) {
   ${cid === 'religions' ? `<section class="refbox"><h2>Reference</h2><p class="muted">Go deeper alongside the lessons.</p><div class="refgrid">
     <a href="#/ref/religions">Religions in depth</a><a href="#/ref/scripture">Scriptures in order: drills</a><a href="#/ref/trees">Denomination trees</a><a href="#/ref/timeline">Timeline</a><a href="#/ref/figures">407 figures</a><a href="#/ref/texts">Texts in context</a></div></section>` : ''}
   ${isAdmin() && SPORTS.has(cid) && !(REMOTE_OK && heads()) ? `<p class="note">${REMOTE_OK ? 'Player photos are off in this browser. <a href="#/settings">Load your roster file in Settings</a> to show headshots here.' : `Player photos can't show inside Claude, which blocks pictures from other websites. <a href="${LIVE}#/c/${esc(cid)}" target="_blank" rel="noopener">Open this course on the live site</a> and load your roster file there.`}</p>` : ''}<nav class="tabs">${c.timeline !== false ? `<a href="#/timeline/${cid}">Course timeline</a>` : ''}${(c.people || []).length ? `<a href="#/people/${cid}">People (${c.people.length})</a>` : ''}${allDone(c) ? `<a href="#/final/${cid}">Final exam${S.units[cid + '/final'] ? ' (best ' + S.units[cid + '/final'].best + '%)' : ''}</a>` : `<span class="muted">Final exam opens when every unit is done</span>`}</nav>
-  <h2 class="sub">Units</h2>${unitCards(c)}${c.lessons.some(l => (l.pre || []).length) && !(course(cid) || {}).imported ? `<h2 class="sub">Course map</h2>${courseMap(c)}` : ''}${unitHTML}`);
+  <h2 class="sub">Units</h2>${unitCards(c)}${c.lessons.some(l => (l.pre || []).length) && !(course(cid) || {}).imported ? `<details class="cmapd"><summary>Course map: how the lessons build on each other</summary>${courseMap(c)}</details>` : ''}${unitHTML}`);
 }
 
 // ---------- Lesson ----------
@@ -1060,14 +1065,20 @@ function renderResult(el) {
     actions = `<button class="btn" onclick="SN.retry()">Retake the ${missed.length} I missed</button><button class="btn ghost" onclick="SN.begin()">Start over</button>${fails >= 2 ? `<button class="btn ghost" onclick="SN.moveOn()">Move on to the next lesson</button><p class="muted small">You have tried twice. You can move on; what you missed comes back in your reviews soon.</p>` : ''}`;
   }
   const band = firstAll ? 'Mastered' : passedNow ? 'Passed' : 'Not yet';
-  el.innerHTML = `<div class="result ${passedNow ? 'ok' : 'bad'}">
+  // passed: the finish screen first (a star lights up, what went right, the way on), the details under it
+  const rightN = own.filter(([, k]) => L.first[k] === 1).length;
+  const fin = passedNow ? finishCard(`${esc(L.l.title)}: done`, `${firstAll ? 'Every question right first time. Mastered.' : `${rightN} of ${own.length} right first time.${missed.length ? ' The ones you missed come back in your reviews.' : ''}`} One more star lit in ${esc(L.c.title)}.`,
+    actions.replace(/class="btn big"/g, 'class="btn big light"').replace(/class="btn"/g, 'class="btn light"').replace(/class="btn ghost"/g, 'class="btn ghostl"')) : '';
+  if (passedNow) actions = '';
+  el.innerHTML = fin + `<div class="result ${passedNow ? 'ok' : 'bad'}">
     <div class="scorehead"><div class="ring" style="--p:${Math.round(pct * 100)}"><span>${Math.round(pct * 100)}%</span></div>
       <div><p class="eyebrow">Lesson quiz</p><h2>${band}</h2><p class="muted">${own.filter(([, k]) => L.first[k] === 1).length} of ${own.length} right first time · ${tm}${passedNow ? '' : ` · ${Math.round(PASS * 100)}% passes`}</p></div></div>
     <h3>By section</h3><div class="rows bysec">${secs2.map(([name, s]) => { const i = secIdx(name); return `<div class="row"><span>${i >= 0 ? `<a href="javascript:void 0" onclick="document.getElementById('sec-${i}').scrollIntoView({behavior:'smooth'})">${esc(name)}</a>` : esc(name)}</span><span class="bar"><span style="width:${Math.round(s.got / s.n * 100)}%"></span></span><span class="muted">${Math.round(s.got / s.n * 100)}%</span></div>`; }).join('')}</div>
     ${confWrong.length ? `<p class="callout"><b>${confWrong.length === 1 ? 'One confident mistake' : `${confWrong.length} confident mistakes`}.</b> You were sure, but the answer was different. These are misconceptions, the most useful thing to fix, so they come back in your reviews soonest.</p>` : ''}
     ${missed.length ? `<h3>${passedNow ? 'Worth another look' : 'What to fix'}</h3><ol class="missed">${missed.map(([x, k]) => { const i = secIdx(x.section); if (x.q.type === 'explain') return `<li><p>${esc(x.q.q)}</p><p class="muted">Key points a full answer covers:</p><ul class="kp">${keyPoints(x.q.model).map(p => `<li>${esc(p)}</li>`).join('')}</ul></li>`;
       const ans = x.q.type === 'order' ? x.q.items.join(' → ') : x.q.a; return `<li><p>${esc(x.q.q)}</p><p class="muted">${L.typed[k] ? `You said: ${esc(L.typed[k])} · ` : ''}Answer: <b>${esc(ans)}</b>${(L.best[k] || 0) > 0 ? ` · half credit` : ''}</p>${i >= 0 ? `<button class="linkbtn" onclick="document.getElementById('sec-${i}').scrollIntoView({behavior:'smooth'})">Re-read ${esc(x.section)}</button>` : ''}</li>`; }).join('')}</ol>` : `<p>Every answer right first time. These questions will still come back in your reviews over the next weeks: that's what makes them stick.</p>`}
-    <div class="actions">${actions}</div></div>`;
+    ${actions ? `<div class="actions">${actions}</div>` : ''}</div>`;
+  if (passedNow && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 SN.begin = () => { L.items = quizItems(); L.order = L.items.map((_, k) => k); L.pos = 0; L.best = {}; L.first = {}; L.conf = {}; L.typed = {}; L.retry = false; L.saved = false; L.failCounted = false; L.t0 = Date.now(); L.step = 'q'; L.cur = freshFor(L.items[0].q, L.items[0].lesson, L.c); renderCheck(); document.getElementById('check').scrollIntoView({ behavior: 'smooth' }); };
 // after two tries, the learner may move on: the lesson counts as done, and every question they missed is due again tomorrow
