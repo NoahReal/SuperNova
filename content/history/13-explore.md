@@ -22,7 +22,7 @@ The **Columbian Exchange** was the transfer that followed. To Europe, Africa and
 
 ## How it works
 
-Example: two sides of the exchange. The potato, from the Andes, produces more calories per hectare than wheat; it helped Europe's population grow in the 1700s and 1800s, and Ireland came to depend on it so heavily that a potato blight in the 1840s caused a famine. Going the other way, smallpox, measles and influenza met people in the Americas with no immunity. Epidemics, together with war and forced labour, killed a large majority of the Indigenous population in the century after 1492; estimates commonly range from 50 to 90 percent.
+Example: Two sides of the exchange. The potato, from the Andes, produces more calories per hectare than wheat; it helped Europe's population grow in the 1700s and 1800s, and Ireland came to depend on it so heavily that a potato blight in the 1840s caused a famine. Going the other way, smallpox, measles and influenza met people in the Americas with no immunity. Epidemics, together with war and forced labour, killed a large majority of the Indigenous population in the century after 1492; estimates commonly range from 50 to 90 percent.
 
 ## Watch out for
 

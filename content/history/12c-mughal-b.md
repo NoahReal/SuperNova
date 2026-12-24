@@ -22,7 +22,7 @@ The empire's wealth showed in its buildings. **Shah Jahan** built the **Taj Maha
 
 ## How it works
 
-Example: two ways to rule. Akbar's tolerance won loyalty from Hindu Rajput kings, who led his armies. His great-grandson **Aurangzeb** (ruled 1658 to 1707) pushed the empire to its largest size but brought back the jizya in 1679 and fought long wars in the south. Rajputs, Sikhs and the Hindu Maratha kingdom rebelled. After his death the empire broke into regional states, and by the 1750s the British East India Company could play them against each other. The same empire grew under one policy and split under the other.
+Example: Two ways to rule. Akbar's tolerance won loyalty from Hindu Rajput kings, who led his armies. His great-grandson **Aurangzeb** (ruled 1658 to 1707) pushed the empire to its largest size but brought back the jizya in 1679 and fought long wars in the south. Rajputs, Sikhs and the Hindu Maratha kingdom rebelled. After his death the empire broke into regional states, and by the 1750s the British East India Company could play them against each other. The same empire grew under one policy and split under the other.
 
 ## Watch out for
 

@@ -22,7 +22,7 @@ China had printed with wooden blocks for centuries, and Korea had cast metal typ
 
 ## How it works
 
-Example: the cost of a book. Before printing, a scribe might take months to copy a Bible by hand. Gutenberg's workshop printed about 180 copies of the Bible around 1455. By 1500 more than 1,000 print shops had produced perhaps 20 million books in Europe, and prices fell so far that ordinary townspeople could own a pamphlet. When Martin Luther's writings came out after 1517, printers could turn out thousands of copies in weeks, faster than the Church could respond. Ideas no longer depended on who could afford a scribe.
+Example: The cost of a book. Before printing, a scribe might take months to copy a Bible by hand. Gutenberg's workshop printed about 180 copies of the Bible around 1455. By 1500 more than 1,000 print shops had produced perhaps 20 million books in Europe, and prices fell so far that ordinary townspeople could own a pamphlet. When Martin Luther's writings came out after 1517, printers could turn out thousands of copies in weeks, faster than the Church could respond. Ideas no longer depended on who could afford a scribe.
 
 ## Watch out for
 

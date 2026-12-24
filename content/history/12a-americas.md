@@ -24,7 +24,7 @@ The **Inca**, from Cusco in Peru, built the largest empire in the Americas in un
 
 ## How it works
 
-Example: running an empire without writing. The Inca had no alphabet. Officials kept records on **quipus**, bundles of knotted cords: the type and position of a knot stood for a number in a base-10 system, and colours probably showed what was counted. With quipus, runners and storehouses full of food and cloth along the roads, the Inca counted people, collected labour as tax and fed armies across mountains. Records don't need writing, only a shared code.
+Example: Running an empire without writing. The Inca had no alphabet. Officials kept records on **quipus**, bundles of knotted cords: the type and position of a knot stood for a number in a base-10 system, and colours probably showed what was counted. With quipus, runners and storehouses full of food and cloth along the roads, the Inca counted people, collected labour as tax and fed armies across mountains. Records don't need writing, only a shared code.
 
 ## Watch out for
 

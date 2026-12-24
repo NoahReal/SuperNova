@@ -25,7 +25,7 @@ Muslim merchants linked the **Indian Ocean**, the Silk Roads and the Sahara into
 
 ## How it works
 
-Example: why "Arabic numerals" are really Indian. Indian mathematicians had a place-value system with nine digits and zero by about 500. Al-Khwarizmi described it in Arabic around 825. In 1202, Fibonacci, an Italian who had learned it in North Africa, wrote a book showing European merchants how much easier it was than Roman numerals: try multiplying CCXLVII by XLIX, then 247 by 49. The chain ran India to Baghdad to North Africa to Italy, and trade carried it.
+Example: Why "Arabic numerals" are really Indian. Indian mathematicians had a place-value system with nine digits and zero by about 500. Al-Khwarizmi described it in Arabic around 825. In 1202, Fibonacci, an Italian who had learned it in North Africa, wrote a book showing European merchants how much easier it was than Roman numerals: try multiplying CCXLVII by XLIX, then 247 by 49. The chain ran India to Baghdad to North Africa to Italy, and trade carried it.
 
 ## Watch out for
 

@@ -22,7 +22,7 @@ Around 3100 BC Upper and Lower Egypt were united under one king, later called th
 
 ## How it works
 
-Example: the **Great Pyramid of Giza**, built for the pharaoh Khufu around 2560 BC. It was about 146 metres tall, the tallest human-made structure on Earth for nearly 4,000 years, and used around 2.3 million stone blocks. It wasn't built by slaves, as people once thought: workers' villages and tombs found nearby show paid, organized crews, fed on bread and beer, many of them farmers working in the flood season when their fields were underwater. The flood that fed Egypt also freed its labour for building.
+Example: The **Great Pyramid of Giza**, built for the pharaoh Khufu around 2560 BC. It was about 146 metres tall, the tallest human-made structure on Earth for nearly 4,000 years, and used around 2.3 million stone blocks. It wasn't built by slaves, as people once thought: workers' villages and tombs found nearby show paid, organized crews, fed on bread and beer, many of them farmers working in the flood season when their fields were underwater. The flood that fed Egypt also freed its labour for building.
 
 ## Watch out for
 

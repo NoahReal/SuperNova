@@ -22,7 +22,7 @@ At its height, around 1270, the empire covered about 24 million square kilometre
 
 ## How it works
 
-Example: the **yam**, the Mongol relay system. Stations about 30 to 50 kilometres apart kept fresh horses, food and lodging. A rider carrying a metal or wooden pass, the *paiza*, could change horses at each one, and urgent messages could travel more than 300 kilometres a day. Once the conquests ended, the same roads carried merchants, envoys and missionaries safely across Asia, a period called the **Pax Mongolica**. It's how Marco Polo reached Kublai Khan's court in the 1270s.
+Example: The **yam**, the Mongol relay system. Stations about 30 to 50 kilometres apart kept fresh horses, food and lodging. A rider carrying a metal or wooden pass, the *paiza*, could change horses at each one, and urgent messages could travel more than 300 kilometres a day. Once the conquests ended, the same roads carried merchants, envoys and missionaries safely across Asia, a period called the **Pax Mongolica**. It's how Marco Polo reached Kublai Khan's court in the 1270s.
 
 ## Watch out for
 

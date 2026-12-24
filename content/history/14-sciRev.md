@@ -5,49 +5,69 @@ when: 1543 | 1543-1687
 unit: rebirth
 builds_on: print
 visuals: photo:Sidereus Nuncius | links
+sources: Scientific Revolution, Wikipedia => https://en.wikipedia.org/wiki/Scientific_Revolution ;; Galileo affair, Wikipedia => https://en.wikipedia.org/wiki/Galileo_affair ;; Philosophiæ Naturalis Principia Mathematica, Wikipedia => https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica ;; Royal Society, Wikipedia => https://en.wikipedia.org/wiki/Royal_Society
 ---
 
 ## Why it matters
 
-Between Copernicus (1543) and Newton (1687), Europeans learned to test ideas against observation and describe nature in mathematics. That method built the modern world.
+In this lesson: Copernicus, Galileo, Newton and the experimental method.
+
+Between about 1543 and 1700, a small number of Europeans changed how people decide what's true: by measuring and testing instead of relying on ancient authorities. Modern science and technology grew from that change.
 
 ## The basic idea
 
-Copernicus put the Sun at the centre. Galileo used the telescope and experiments. Newton's laws of motion and gravity explained heaven and earth with the same equations.
+In 1543 **Nicolaus Copernicus** published a model with the Sun, not the Earth, at the centre. **Galileo Galilei** pointed an improved telescope at the sky in 1609 and saw moons orbiting Jupiter and phases of Venus, evidence that not everything circled the Earth. **Johannes Kepler** showed that planets move in ellipses, and in 1687 **Isaac Newton** explained all of it with one law of gravity and three laws of motion in the *Principia*.
+
+Just as important was the method: run experiments, measure carefully, publish so others can check. Scientific societies like the **Royal Society** of London (1660) were set up to share and test results.
 
 ## How it works
 
-The shift was from authority (Aristotle, the Church) to evidence. Scientific societies (the Royal Society, 1660) and journals shared and checked results.
+Example: Galileo and the falling balls. Aristotle had taught that heavier objects fall faster, and people believed it for almost 2,000 years. Galileo tested it, rolling balls down sloped ramps to slow the motion enough to time it with a water clock. He found that the distance travelled grows with the square of the time, whatever the weight: in two seconds a ball goes four times as far as in one. A claim that rested on authority fell to a measurement anyone could repeat.
 
-## Going deeper
+## Watch out for
 
-Newton and Leibniz both invented calculus to describe motion. Science and maths have driven each other ever since.
-
-## In context
-
-Copernicus (1543) put the Sun at the centre of the universe. Galileo's telescope (1609) showed the moons of Jupiter and the phases of Venus, and his support for Copernicus led to his trial in 1633. Kepler found that planets move in ellipses. Bacon argued for experiment and Descartes for mathematical reasoning. Newton's Principia (1687) explained motion on Earth and in the heavens with the same laws of motion and gravity. Scientific societies such as the Royal Society (1660) shared and checked results, establishing the method of evidence, experiment and peer review.
+Galileo was put on trial by the Inquisition in 1633 and spent his last years under house arrest, but the conflict wasn't simply "science versus religion". Many leading scientists, including Newton, were deeply religious, and Galileo's trial also involved church politics and his own sharp attacks on the pope's views.
 
 ## Questions
 
-Type: recall
-Q: What was the core change of the Scientific Revolution?
-A: Testing claims by observation and mathematics instead of authority
-Choices: Rejecting all religion ; Building universities
-Also: observation and experiment ; the scientific method
-Why: Instead of trusting Aristotle or the Church, scientists tested ideas with experiment, observation and mathematics.
+Type: short
+Q: Who proposed a Sun-centred model of the solar system in 1543?
+A: Nicolaus Copernicus
+Also: Copernicus
+Choices: Galileo ; Kepler ; Ptolemy
+Why: Galileo's telescope later gave evidence for it.
 
-Type: order
-Q: Put these in order (earliest first).
-Items: Copernicus publishes heliocentrism ; Galileo's telescope observations ; Newton's Principia
-Why: Copernicus 1543, Galileo's telescope 1609-1610, Newton's Principia 1687.
+Type: short
+Q: What did Galileo see through his telescope that challenged an Earth-centred universe?
+A: Moons orbiting Jupiter
+Also: Jupiter's moons ; phases of Venus
+Choices: Rings around Earth ; A second Sun ; Stars orbiting the Moon
+Why: Not everything circled the Earth.
 
-Type: recall
-Q: Newton showed that…
-A: the same laws govern motion on Earth and in the heavens
-Choices: the Earth is flat ; light is a wave
-Also: same laws on Earth and in the heavens ; universal laws
-Why: Newton's laws of motion and gravity explained falling apples and orbiting planets with the same rules.
+Type: short
+Q: Which book did Newton publish in 1687?
+A: The Principia
+Also: Principia ; Principia Mathematica
+Choices: The Origin of Species ; The Starry Messenger ; Leviathan
+Why: It set out his law of gravity and laws of motion.
 
-Type: explain
-Q: In two to four sentences of your own: the Scientific Revolution. What is it, and why does it matter?
-Model: Copernicus put the Sun at the centre. Galileo used the telescope and experiments. Newton's laws of motion and gravity explained heaven and earth with the same equations. Between Copernicus (1543) and Newton (1687), Europeans learned to test ideas against observation and describe nature in mathematics.
+Type: short
+Q: What did Kepler show about planetary orbits?
+A: They are ellipses
+Also: elliptical ; ovals
+Choices: They are perfect circles ; They are squares ; They change every year
+Why: Circles didn't fit the measurements.
+
+Type: short
+Q: What did Galileo find about falling objects of different weights?
+A: They fall at the same rate
+Also: same rate ; weight doesn't matter
+Choices: Heavier ones fall faster ; Lighter ones fall faster ; Only metal ones fall
+Why: He tested it with balls rolling down ramps.
+
+Type: short
+Q: Why were societies like the Royal Society important?
+A: Scientists could share results so others could check them
+Also: sharing and testing results
+Choices: They paid for wars ; They censored books ; They trained priests
+Why: Checking each other's work became part of science.

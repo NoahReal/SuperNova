@@ -24,7 +24,7 @@ In India, **Ashoka** of the Maurya Empire (ruled about 268 to 232 BC) conquered 
 
 ## How it works
 
-Example: the Mandate of Heaven as a political tool. If floods, famine and rebellion came, people could read them as signs that Heaven had withdrawn the mandate. A rebel who won could then claim he had been chosen. That's why the idea lasted 3,000 years: it explained both why a dynasty ruled and why it fell. The Qing dynasty, China's last, still used it until 1912.
+Example: The Mandate of Heaven as a political tool. If floods, famine and rebellion came, people could read them as signs that Heaven had withdrawn the mandate. A rebel who won could then claim he had been chosen. That's why the idea lasted 3,000 years: it explained both why a dynasty ruled and why it fell. The Qing dynasty, China's last, still used it until 1912.
 
 ## Watch out for
 

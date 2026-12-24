@@ -23,7 +23,7 @@ Over the next 400 years Rome conquered Italy, then Carthage, Greece and Spain. I
 
 ## How it works
 
-Example: from republic to empire in about 20 years. In 49 BC **Julius Caesar**, ordered to give up his army, crossed the Rubicon river into Italy with his troops, which was illegal, and started a civil war. He won and was named dictator for life, and in 44 BC senators stabbed him to death to save the republic. It didn't work. His adopted heir Octavian defeated Mark Antony and Cleopatra in 31 BC and in 27 BC took the name **Augustus**. He kept the Senate and the old offices but held the real power, calling himself only "first citizen". The forms of the republic stayed; the substance was gone. The empire he founded lasted in the West until 476.
+Example: From republic to empire in about 20 years. In 49 BC **Julius Caesar**, ordered to give up his army, crossed the Rubicon river into Italy with his troops, which was illegal, and started a civil war. He won and was named dictator for life, and in 44 BC senators stabbed him to death to save the republic. It didn't work. His adopted heir Octavian defeated Mark Antony and Cleopatra in 31 BC and in 27 BC took the name **Augustus**. He kept the Senate and the old offices but held the real power, calling himself only "first citizen". The forms of the republic stayed; the substance was gone. The empire he founded lasted in the West until 476.
 
 ## Watch out for
 

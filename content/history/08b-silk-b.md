@@ -22,7 +22,7 @@ China sent silk, porcelain and later paper westward. Horses, glass, silver, grap
 
 ## How it works
 
-Example: relay trade. Almost no one travelled the whole route. A bale of silk might leave Chang'an with a Chinese merchant, be sold in Dunhuang to a Sogdian, change hands again in Samarkand to a Persian trader, and reach a Roman port with a Syrian. Each sale added profit, so silk cost many times more in Rome than in China. Romans had only vague ideas about the Seres, "the silk people", because they never met them. Goods travelled thousands of kilometres; most people stayed within a few hundred.
+Example: Relay trade. Almost no one travelled the whole route. A bale of silk might leave Chang'an with a Chinese merchant, be sold in Dunhuang to a Sogdian, change hands again in Samarkand to a Persian trader, and reach a Roman port with a Syrian. Each sale added profit, so silk cost many times more in Rome than in China. Romans had only vague ideas about the Seres, "the silk people", because they never met them. Goods travelled thousands of kilometres; most people stayed within a few hundred.
 
 ## Watch out for
 

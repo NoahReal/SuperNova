@@ -6,50 +6,68 @@ unit: rebirth
 builds_on: sciRev, reform
 visuals: photo:Encyclopédie | links
 bridge: philosophy/contract
+sources: Age of Enlightenment, Wikipedia => https://en.wikipedia.org/wiki/Age_of_Enlightenment ;; John Locke, Wikipedia => https://en.wikipedia.org/wiki/John_Locke ;; The Spirit of Law, Wikipedia => https://en.wikipedia.org/wiki/The_Spirit_of_Law ;; Encyclopédie, Wikipedia => https://en.wikipedia.org/wiki/Encyclop%C3%A9die
 ---
 
 ## Why it matters
 
-If reason could explain nature, could it also improve government and society? Enlightenment thinkers said yes, and their ideas powered revolutions and modern rights.
+In this lesson: Locke, Montesquieu, Voltaire, the Encyclopédie and natural rights.
+
+The ideas in modern constitutions, that people have rights, that government needs consent and that power should be divided, were argued into shape in the 1700s. The Enlightenment is where they came from.
 
 ## The basic idea
 
-Eighteenth-century thinkers (Locke, Voltaire, Montesquieu, Rousseau, Adam Smith) argued for reason, tolerance, natural rights and limited government.
+Thinkers of the Enlightenment wanted to apply reason, the method that had worked in science, to government, religion and society. **John Locke** argued that people have natural rights to life, liberty and property, and that a government that violates them can be replaced. **Montesquieu** argued in 1748 that liberty is safest when power is split into legislative, executive and judicial branches that check each other. **Voltaire** attacked religious intolerance and censorship. Denis Diderot's **Encyclopédie** tried to gather all useful knowledge in 28 volumes.
+
+These ideas spread through books, newspapers, coffee houses and salons, and some rulers, the "enlightened despots" like Frederick the Great of Prussia, adopted parts of them.
 
 ## How it works
 
-Montesquieu proposed separation of powers into legislative, executive and judicial. Smith's Wealth of Nations (1776) explained markets and the division of labour.
+Example: From book to constitution. Montesquieu's separation of powers was written straight into the US Constitution of 1787: Congress makes laws, the president carries them out, and courts judge them, and each can block the others. James Madison cited Montesquieu by name in the Federalist Papers. Canada's system, inherited from Britain, divides power differently, with the cabinet sitting in Parliament, but still keeps the courts independent.
 
-## Going deeper
+## Watch out for
 
-Enlightenment ideals were often applied narrowly, excluding women, enslaved people and colonised peoples. Later movements used the same ideals to demand inclusion.
-
-## In context
-
-Enlightenment thinkers applied reason to society, religion and government. Locke argued that governments exist to protect natural rights to life, liberty and property. Montesquieu proposed separating powers between branches of government. Voltaire attacked religious intolerance and Rousseau wrote of the general will. Diderot's Encyclopédie collected human knowledge to spread it. Adam Smith's Wealth of Nations (1776) founded economics. These ideas inspired the American and French revolutions and still underlie constitutional democracy and human rights.
+Enlightenment ideals were applied narrowly at first. Many of its thinkers accepted slavery or excluded women, and the gap between "all men are created equal" and practice took two more centuries of struggle to narrow.
 
 ## Questions
 
 Type: short
-Q: Who proposed separation of powers?
-A: Montesquieu
-Choices: Voltaire ; Hobbes
-Why: Montesquieu's Spirit of the Laws (1748) argued that dividing legislative, executive and judicial power protects liberty.
-
-Type: recall
-Q: What linked the Scientific Revolution to the Enlightenment?
-A: Confidence that reason could improve society as it had explained nature
-Choices: Both were led by the Church ; Nothing
-Also: reason ; confidence in reason
-Why: If reason could explain the heavens, thinkers asked, why not use it to reform government, law and religion?
+Q: Which three natural rights did John Locke name?
+A: Life, liberty and property
+Also: life liberty property
+Choices: Faith, family and land ; Speech, religion and assembly ; Work, wages and rest
+Why: He argued government must protect them.
 
 Type: short
-Q: Adam Smith's Wealth of Nations is mainly about…
-A: markets and the division of labour
-Choices: religious tolerance ; the rights of kings
-Also: markets ; division of labour ; free trade
-Why: Smith argued that specialisation and free exchange make nations rich, guided as if by an "invisible hand".
+Q: Who argued for separating government into three branches?
+A: Montesquieu
+Choices: Voltaire ; Rousseau ; Hobbes
+Why: He set it out in The Spirit of the Laws in 1748.
 
-Type: explain
-Q: In two to four sentences of your own: the Enlightenment. What is it, and why does it matter?
-Model: Eighteenth-century thinkers (Locke, Voltaire, Montesquieu, Rousseau, Adam Smith) argued for reason, tolerance, natural rights and limited government. If reason could explain nature, could it also improve government and society? Enlightenment thinkers said yes, and their ideas powered revolutions and modern rights.
+Type: short
+Q: What was Voltaire best known for attacking?
+A: Religious intolerance and censorship
+Also: intolerance ; censorship
+Choices: Science ; Democracy ; Trade
+Why: He campaigned for freedom of thought.
+
+Type: short
+Q: What was the Encyclopédie?
+A: A huge work trying to gather all useful knowledge
+Also: an encyclopedia ; Diderot's encyclopedia
+Choices: A French law code ; A royal newspaper ; A religious catechism
+Why: It ran to 28 volumes.
+
+Type: short
+Q: Which country's constitution put Montesquieu's idea directly into practice in 1787?
+A: The United States
+Also: USA ; US
+Choices: France ; Canada ; Britain
+Why: Congress, the president and the courts check each other.
+
+Type: short
+Q: Who were the "enlightened despots"?
+A: Kings who adopted some Enlightenment ideas while keeping full power
+Also: absolute rulers who used Enlightenment ideas
+Choices: Elected presidents ; Revolutionary leaders ; Philosophers who ruled cities
+Why: Frederick the Great of Prussia is an example.

@@ -22,7 +22,7 @@ The Ottomans ruled a mix of Muslims, Christians and Jews through the **millet sy
 
 ## How it works
 
-Example: the **devshirme** and the **Janissaries**. The state took boys from Christian families in the Balkans, converted them to Islam and trained them. The best became palace officials and even grand viziers; others became Janissaries, the sultan's elite infantry, among the first standing armies in Europe paid in cash. Because they had no family power base, they were loyal only to the sultan. Over time the Janissaries became powerful enough to overthrow sultans, and Mahmud II finally destroyed them in 1826.
+Example: The **devshirme** and the **Janissaries**. The state took boys from Christian families in the Balkans, converted them to Islam and trained them. The best became palace officials and even grand viziers; others became Janissaries, the sultan's elite infantry, among the first standing armies in Europe paid in cash. Because they had no family power base, they were loyal only to the sultan. Over time the Janissaries became powerful enough to overthrow sultans, and Mahmud II finally destroyed them in 1826.
 
 ## Watch out for
 

@@ -5,47 +5,67 @@ when: 1807 | 1500s-1888
 unit: revolutions
 builds_on: indus
 visuals: photo:Am I Not a Man and a Brother? | links
+sources: Atlantic slave trade, Wikipedia => https://en.wikipedia.org/wiki/Atlantic_slave_trade ;; Middle Passage, Wikipedia => https://en.wikipedia.org/wiki/Middle_Passage ;; Slavery Abolition Act 1833, Wikipedia => https://en.wikipedia.org/wiki/Slavery_Abolition_Act_1833 ;; Trans-Atlantic Slave Trade Database, SlaveVoyages => https://www.slavevoyages.org/
 ---
 
 ## Why it matters
 
-The forced transport of millions of Africans built the wealth of the Atlantic world and left legacies of racism and inequality that remain today.
+In this lesson: the triangular trade, the Middle Passage, abolitionists and the end of slavery.
+
+Between about 1500 and the 1860s, European traders forced about 12.5 million Africans onto ships to the Americas. The trade built fortunes in Europe and the Americas, and its effects on Africa and on people of African descent are still felt today.
 
 ## The basic idea
 
-From the 1500s to the 1860s, European traders carried about 12.5 million enslaved Africans across the Atlantic; around 2 million died on the voyage, the Middle Passage. Most went to Brazil and the Caribbean to grow sugar, and later to North America for tobacco and cotton. The "triangular trade" carried manufactured goods to Africa, people to the Americas, and sugar, cotton and rum to Europe.
+Plantations in Brazil, the Caribbean and North America grew sugar, tobacco and later cotton, and their owners wanted cheap labour. European traders sailed to West and Central Africa with cloth, guns and metal goods, bought captives from African rulers and dealers, and shipped them across the Atlantic, the **Middle Passage**. The ships returned to Europe with sugar and other plantation goods: the "triangular trade". About 10.7 million people survived the crossing; roughly 1.8 million died on the way.
+
+**Abolitionists**, including formerly enslaved people like Olaudah Equiano and campaigners like William Wilberforce, fought to end it. Britain banned its slave trade in 1807 and slavery in most of its empire through the **Slavery Abolition Act** of 1833. Enslaved people also freed themselves, most dramatically in the Haitian Revolution.
 
 ## How it works
 
-Slavery in the Americas was hereditary and based on race: children of enslaved mothers were enslaved for life. Enslaved people resisted constantly, through escape, sabotage and revolt. The Haitian Revolution (1791 to 1804), led by Toussaint Louverture, created the first state founded by formerly enslaved people.
+Example: Where the captives went. Using the records of about 36,000 voyages, historians estimate that nearly half went to Brazil and about 4 in 10 to the Caribbean, while only about 4% went to what became the United States. In Brazil and the Caribbean, deaths on sugar plantations were so high that owners kept buying new captives. Slavery in the US grew mainly through births instead. Brazil, the largest destination, was the last country in the Americas to abolish slavery, in 1888.
 
-## Going deeper
+## Watch out for
 
-Abolition came step by step. Campaigners such as Olaudah Equiano, a formerly enslaved writer, Thomas Clarkson and William Wilberforce persuaded Britain to ban the slave trade in 1807 and slavery in most of its empire in 1833. Upper Canada passed a law to limit slavery in 1793, and the Underground Railroad brought tens of thousands of freedom seekers to Canada. The United States ended slavery in 1865 and Brazil in 1888.
-
-## In context
-
-The trade devastated West and Central African societies and enriched European ports and industries. In the Americas, slavery's end did not bring equality: segregation, discrimination and wealth gaps persisted. Historians debate how much slavery financed industrialisation, but there is no doubt that cotton grown by enslaved people fed Britain's textile mills.
+Slavery existed in Canada too. Both Indigenous and Black people were enslaved in New France and British North America until the 1833 act took effect in 1834.
 
 ## Questions
 
-Type: recall
-Q: What was the Middle Passage?
-A: The voyage of enslaved Africans across the Atlantic
-Also: the Atlantic crossing
-Why: Packed in brutal conditions, around 2 million people died during the crossing.
+Type: short
+Q: About how many Africans were forced onto ships in the Atlantic slave trade?
+A: About 12.5 million
+Also: 12.5 million ; 12 million
+Choices: About 1 million ; About 50 million ; About 500,000
+Why: About 10.7 million survived the crossing.
 
 Type: short
-Q: Which revolution created the first state founded by formerly enslaved people?
-A: The Haitian Revolution
-Also: Haitian Revolution ; Haiti
-Why: From 1791 to 1804 enslaved people in Saint-Domingue overthrew French rule and founded Haiti.
+Q: What was the Middle Passage?
+A: The voyage carrying captives across the Atlantic
+Also: the Atlantic crossing
+Choices: A trade route in Asia ; A road in Africa ; A canal in Panama
+Why: Roughly 1.8 million people died on it.
 
-Type: order
-Q: Put these in order (earliest first).
-Items: Britain bans the slave trade ; Britain abolishes slavery in most of its empire ; US 13th Amendment ; Brazil abolishes slavery
-Why: 1807, 1833, 1865 and 1888.
+Type: short
+Q: Which country received the largest share of enslaved Africans?
+A: Brazil
+Choices: The United States ; Canada ; Britain
+Why: Nearly half went there; about 4% went to what became the US.
 
-Type: explain
-Q: In two to four sentences of your own: the Atlantic slave trade and abolition. What is it, and why does it matter?
-Model: About 12.5 million Africans were forced across the Atlantic, mostly to work on sugar and cotton plantations. Enslaved people resisted, Haiti won independence, and abolitionists ended the trade and then slavery in the British Empire, the United States and Brazil, though racism and inequality persisted.
+Type: short
+Q: When did Britain pass the Slavery Abolition Act?
+A: 1833
+Choices: 1807 ; 1865 ; 1888
+Why: 1807 ended Britain's slave trade; 1833 ended slavery in most of the empire.
+
+Type: short
+Q: Which was the last country in the Americas to abolish slavery?
+A: Brazil, in 1888
+Also: Brazil
+Choices: The United States, in 1865 ; Cuba, in 1820 ; Canada, in 1900
+Why: Cuba abolished it in 1886, Brazil two years later.
+
+Type: short
+Q: Did slavery exist in Canada?
+A: Yes, until the 1833 act took effect in 1834
+Also: yes
+Choices: No, never ; Only in the 1900s ; Only for Indigenous people after 1900
+Why: Both Indigenous and Black people were enslaved there.

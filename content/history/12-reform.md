@@ -23,7 +23,7 @@ Other reformers followed: **John Calvin** in Geneva taught that God had already 
 
 ## How it works
 
-Example: why princes joined Luther. In the Holy Roman Empire, a German prince who became Protestant could close monasteries and take their land, stop money flowing to Rome, and run the church in his own territory. So religion became politics. The Peace of Augsburg in 1555 settled it with the rule "whose realm, his religion": each prince chose his territory's faith. It didn't last; the Thirty Years' War (1618 to 1648) killed perhaps a third of the population in parts of Germany before the **Peace of Westphalia** recognized both sides.
+Example: Why princes joined Luther. In the Holy Roman Empire, a German prince who became Protestant could close monasteries and take their land, stop money flowing to Rome, and run the church in his own territory. So religion became politics. The Peace of Augsburg in 1555 settled it with the rule "whose realm, his religion": each prince chose his territory's faith. It didn't last; the Thirty Years' War (1618 to 1648) killed perhaps a third of the population in parts of Germany before the **Peace of Westphalia** recognized both sides.
 
 ## Watch out for
 

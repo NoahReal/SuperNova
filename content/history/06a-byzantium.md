@@ -24,7 +24,7 @@ Over the centuries the empire shrank as Arab, Bulgar, Seljuk and finally Ottoman
 
 ## How it works
 
-Example: why Constantinople survived so long. The city sat on a peninsula with water on three sides. On the land side, the **Theodosian Walls**, built in the 400s, had a moat, an outer wall and an inner wall up to 12 metres high, with 96 towers. They held off attackers for about 800 years. Then on May 29, 1453, after a 53-day siege, the Ottoman sultan Mehmed II broke through, helped by huge cannons that could batter the walls. Gunpowder ended what walls had protected for centuries.
+Example: Why Constantinople survived so long. The city sat on a peninsula with water on three sides. On the land side, the **Theodosian Walls**, built in the 400s, had a moat, an outer wall and an inner wall up to 12 metres high, with 96 towers. They held off attackers for about 800 years. Then on May 29, 1453, after a 53-day siege, the Ottoman sultan Mehmed II broke through, helped by huge cannons that could batter the walls. Gunpowder ended what walls had protected for centuries.
 
 ## Watch out for
 

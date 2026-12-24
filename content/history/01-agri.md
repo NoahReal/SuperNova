@@ -21,7 +21,7 @@ Farming fed far more people per square kilometre than foraging, but it was harde
 
 ## How it works
 
-Example: from village to city. **Çatalhöyük**, in what is now Turkey, held perhaps 5,000 to 7,000 people around 7000 BC. Its houses were packed together with no streets; people walked across the roofs and climbed in through holes. It had no palace and no obvious ruler. Four thousand years later, **Uruk** in southern Iraq had perhaps 40,000 people, temples, city walls, full-time scribes and a king. The difference was organized surplus: Uruk's temples collected grain, stored it and handed out rations, and someone had to keep count. That bookkeeping is where writing began.
+Example: From village to city. **Çatalhöyük**, in what is now Turkey, held perhaps 5,000 to 7,000 people around 7000 BC. Its houses were packed together with no streets; people walked across the roofs and climbed in through holes. It had no palace and no obvious ruler. Four thousand years later, **Uruk** in southern Iraq had perhaps 40,000 people, temples, city walls, full-time scribes and a king. The difference was organized surplus: Uruk's temples collected grain, stored it and handed out rations, and someone had to keep count. That bookkeeping is where writing began.
 
 ## Watch out for
 

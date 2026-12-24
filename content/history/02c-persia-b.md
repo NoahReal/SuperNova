@@ -22,7 +22,7 @@ Persia built the largest empire the world had yet seen, stretching from Egypt an
 
 ## How it works
 
-Example: the **Royal Road**, about 2,700 kilometres from Sardis in western Turkey to Susa in Iran. Along it stood about 110 relay stations with fresh horses and riders. A message carried by relays could cross it in about seven to nine days; a traveller on foot needed about 90. Fast communication is what let one king in Iran govern Egypt and the Aegean coast. The Greek historian Herodotus admired the couriers so much that his words about them are carved on the main New York post office.
+Example: The **Royal Road**, about 2,700 kilometres from Sardis in western Turkey to Susa in Iran. Along it stood about 110 relay stations with fresh horses and riders. A message carried by relays could cross it in about seven to nine days; a traveller on foot needed about 90. Fast communication is what let one king in Iran govern Egypt and the Aegean coast. The Greek historian Herodotus admired the couriers so much that his words about them are carved on the main New York post office.
 
 ## Watch out for
 

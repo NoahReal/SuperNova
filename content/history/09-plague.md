@@ -22,7 +22,7 @@ Perhaps 25 to 50 million Europeans died, and millions more in the Middle East an
 
 ## How it works
 
-Example: why survivors got richer. Before 1347 Europe had more workers than land needed, so wages were low. Afterwards there were too few hands to harvest the crops. Peasants could demand higher pay or leave for a lord who offered more. In England the government tried to freeze wages at pre-plague levels with the **Statute of Labourers** in 1351, but it couldn't be enforced. Real wages for English labourers rose sharply over the next century. A disaster that killed millions shifted power toward ordinary workers, and helped end serfdom in western Europe.
+Example: Why survivors got richer. Before 1347 Europe had more workers than land needed, so wages were low. Afterwards there were too few hands to harvest the crops. Peasants could demand higher pay or leave for a lord who offered more. In England the government tried to freeze wages at pre-plague levels with the **Statute of Labourers** in 1351, but it couldn't be enforced. Real wages for English labourers rose sharply over the next century. A disaster that killed millions shifted power toward ordinary workers, and helped end serfdom in western Europe.
 
 ## Watch out for
 
