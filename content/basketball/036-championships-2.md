@@ -1,116 +1,116 @@
 ---
 id: championships-2
-title: NBA Finals 1963, 1964 and 1965
+title: NBA champions 1963 to 1978: Boston's run ends and the league opens up
 unit: championships
-visuals: cmap:NBA Finals 1963 ; NBA Finals 1964 ; NBA Finals 1965 ; NBA Finals 1966 ; NBA Finals 1967 ; NBA Finals 1968 ; NBA Finals 1969 ; NBA Finals 1970 | links
+visuals: cmap:Boston Celtics ; Philadelphia 76ers ; Jerry West ; New York Knicks ; Bill Walton | links
 builds_on: championships-1
+sources: List of NBA champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_NBA_champions ;; 1969 NBA Finals, Wikipedia => https://en.wikipedia.org/wiki/1969_NBA_Finals ;; 1970 NBA Finals, Wikipedia => https://en.wikipedia.org/wiki/1970_NBA_Finals
 ---
 
 ## Why it matters
 
-In this lesson: NBA Finals 1963, NBA Finals 1964, NBA Finals 1965, NBA Finals 1966, NBA Finals 1967, NBA Finals 1968, NBA Finals 1969, NBA Finals 1970, NBA Finals 1971, NBA Finals 1972, NBA Finals 1973, NBA Finals 1974, NBA Finals 1975, NBA Finals 1976, NBA Finals 1977 and NBA Finals 1978.
+In this lesson: Boston Celtics, Philadelphia 76ers, Jerry West, New York Knicks and Bill Walton.
+
+These years run from the height of the Celtics dynasty to an NBA where seven different teams won in eight years. They also include the Knicks titles that New York waited 53 years to follow.
 
 ## The basic idea
 
-Who was the winner of NBA Finals 1963? Boston Celtics.
+Boston won eight straight titles from 1959 to 1966, the longest streak in North American pro sports. Wilt Chamberlain's **Philadelphia 76ers** broke it in 1967. Boston won twice more, in 1968 and 1969, before Russell retired.
 
-Who was the winner of NBA Finals 1964? Boston Celtics.
+The 1969 Final produced the only Finals MVP from a losing team: **Jerry West** of the Lakers. The **New York Knicks** won in 1970 and 1973 with Willis Reed and Walt Frazier. Milwaukee won in 1971 with a young Kareem Abdul-Jabbar, the Lakers in 1972, and then the title spread around: Boston again (1974, 1976), Golden State (1975), Portland with **Bill Walton** (1977) and Washington (1978).
 
-Who was the winner of NBA Finals 1965? Boston Celtics.
+## How it works
 
-NBA Finals 1966: Eight straight titles 1959-66.
+Example: Willis Reed in 1970. The Knicks' captain tore a thigh muscle in Game 5 of the Finals against the Lakers and missed Game 6. Before Game 7, nobody knew if he would play. He limped out of the tunnel during warm-ups, the Madison Square Garden crowd erupted, and he scored the Knicks' first two baskets. He barely scored again, but the lift carried New York to the title. It shows that a team's belief can matter, though the real damage was done by Walt Frazier, who had 36 points and 19 assists.
 
-Who was the winner of NBA Finals 1967? Philadelphia 76ers.
+## Watch out for
 
-Who was the winner of NBA Finals 1968? Boston Celtics.
+Some winners' names have changed. The Golden State Warriors of 1975 played in San Francisco and Oakland, and the 1978 Washington Bullets are today's Wizards.
 
-NBA Finals 1969: Finals MVP: Jerry West (on the losing Lakers).
+## The winners
 
-Who was the winner of NBA Finals 1970? New York Knicks.
+NBA Finals 1963: Boston Celtics.
 
-## More to know
+NBA Finals 1964: Boston Celtics.
 
-Who was the winner of NBA Finals 1971? Milwaukee Bucks.
+NBA Finals 1965: Boston Celtics.
 
-NBA Finals 1972: Finals MVP: Wilt Chamberlain.
+NBA Finals 1966: Boston Celtics, an eighth straight title.
 
-Who was the winner of NBA Finals 1973? New York Knicks.
+NBA Finals 1967: Philadelphia 76ers.
 
-NBA Finals 1974: Finals MVP: John Havlicek.
+NBA Finals 1968: Boston Celtics.
 
-NBA Finals 1975: Finals MVP: Rick Barry.
+NBA Finals 1969: Boston Celtics; Jerry West of the losing Lakers was Finals MVP.
 
-NBA Finals 1976: Finals MVP: Jo Jo White.
+NBA Finals 1970: New York Knicks.
 
-NBA Finals 1977: Finals MVP: Bill Walton.
+NBA Finals 1971: Milwaukee Bucks.
 
-NBA Finals 1978: Finals MVP: Wes Unseld.
+NBA Finals 1972: Los Angeles Lakers; Wilt Chamberlain was Finals MVP.
+
+NBA Finals 1973: New York Knicks.
+
+NBA Finals 1974: Boston Celtics; John Havlicek was Finals MVP.
+
+NBA Finals 1975: Golden State Warriors; Rick Barry was Finals MVP.
+
+NBA Finals 1976: Boston Celtics; Jo Jo White was Finals MVP.
+
+NBA Finals 1977: Portland Trail Blazers; Bill Walton was Finals MVP.
+
+NBA Finals 1978: Washington Bullets; Wes Unseld was Finals MVP.
 
 ## Questions
 
 Type: short
-Q: Who was the winner of NBA Finals 1963?
-A: Boston Celtics
-Choices: Baylor ; Milwaukee Bucks
+Q: How many straight titles did Boston win from 1959 to 1966?
+A: Eight
+Also: 8
+Choices: Six ; Seven ; Eleven
+Why: It's the longest streak in North American pro sports.
 
 Type: short
-Q: Who was the winner of NBA Finals 1964?
-A: Boston Celtics
-Choices: NBA Finals 1989 ; Steve Nash (Canada)
+Q: Who is the only Finals MVP from a losing team?
+A: Jerry West
+Also: West
+Choices: Wilt Chamberlain ; Elgin Baylor ; Bill Russell
+Why: Boston beat his Lakers in 1969.
 
 Type: short
-Q: Eight straight titles 1959-66. Which championship is this?
-A: NBA Finals 1966
-Choices: Los Angeles Lakers ; WNBA Finals 2005
+Q: Which team ended Boston's eight-year run in 1967?
+A: The Philadelphia 76ers
+Also: Philadelphia ; 76ers ; Sixers
+Choices: The Los Angeles Lakers ; The New York Knicks ; The St. Louis Hawks
+Why: Wilt Chamberlain led them.
 
 Type: short
-Q: Who was the winner of NBA Finals 1967?
-A: Philadelphia 76ers
-Choices: NBA Finals 1989 ; Cancelled
+Q: Which injured captain inspired the Knicks in Game 7 of the 1970 Finals?
+A: Willis Reed
+Also: Reed
+Choices: Walt Frazier ; Dave DeBusschere ; Bill Bradley
+Why: Frazier scored 36 that night; Reed's return lifted the crowd.
 
 Type: short
-Q: Finals MVP: Jerry West (on the losing Lakers). Which championship is this?
-A: NBA Finals 1969
-Choices: FIBA Basketball World Cup (men) 2002 ; Las Vegas Aces
+Q: In which two years did the Knicks win before their 2026 title?
+A: 1970 and 1973
+Also: 1970, 1973
+Choices: 1969 and 1972 ; 1973 and 1994 ; 1970 and 1999
+Why: That's why 2026 ended a 53-year wait.
 
 Type: short
-Q: Who was the winner of NBA Finals 1971?
-A: Milwaukee Bucks
-Choices: Golden State Warriors ; NBA Finals 1957
-
-Type: short
-Q: Finals MVP: Wilt Chamberlain. Which championship is this?
-A: NBA Finals 1972
-Choices: NBA Finals 2008 ; NCAA men's basketball (March Madness) 2019
-
-Type: short
-Q: Finals MVP: John Havlicek. Which championship is this?
-A: NBA Finals 1974
-Choices: NBA MVP (regular season) 2017-18 ; Houston Comets
-
-Type: short
-Q: Finals MVP: Rick Barry. Which championship is this?
-A: NBA Finals 1975
-Choices: Nikola Jokić ; NBA Finals 1955
-
-Type: short
-Q: Finals MVP: Bill Walton. Which championship is this?
-A: NBA Finals 1977
-Choices: NBA Finals 2019 ; NBA Finals 1989
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (NBA Finals 1963, NBA Finals 1964, NBA Finals 1965, NBA Finals 1966).
-Model: Who was the winner of NBA Finals 1963? Boston Celtics. Who was the winner of NBA Finals 1964? Boston Celtics. Who was the winner of NBA Finals 1965? Boston Celtics.
-
-Type: explain
-Q: Compare NBA Finals 1963 and NBA Finals 1964. What is each one, and what is the key difference between them?
-Model: Who was the winner of NBA Finals 1963? Boston Celtics. Who was the winner of NBA Finals 1964? Boston Celtics.
-
-Type: explain
-Q: Compare NBA Finals 1965 and NBA Finals 1966. What is each one, and what is the key difference between them?
-Model: Who was the winner of NBA Finals 1965? Boston Celtics. NBA Finals 1966: Eight straight titles 1959-66.
+Q: Which team won the 1977 title with Bill Walton?
+A: The Portland Trail Blazers
+Also: Portland ; Trail Blazers ; Blazers
+Choices: The Philadelphia 76ers ; The Golden State Warriors ; The Washington Bullets
+Why: It's still Portland's only title.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: NBA Finals 1963 ; NBA Finals 1964 ; NBA Finals 1965 ; NBA Finals 1966 ; NBA Finals 1967
-Why: NBA Finals 1963: 1963. NBA Finals 1964: 1964. NBA Finals 1965: 1965. NBA Finals 1966: 1966. NBA Finals 1967: 1967.
+Q: Put these titles in order, earliest first.
+Items: Philadelphia ends Boston's streak ; The Knicks' first title ; Milwaukee's first title ; Portland's only title
+Why: 1967, 1970, 1971, 1977.
+
+Type: explain
+Q: Why did so many different teams win titles in the 1970s?
+Model: Russell retired, the league expanded, and the rival ABA competed for players, so talent was spread across more teams. No single team could hold together a dominant roster for long.
+Why: Seven different teams won between 1970 and 1978.

@@ -17,7 +17,7 @@ The two defencemen stay back. They guard the area in front of their own net, blo
 
 ## How it works
 
-Example: the puck is shot into the corner of your own zone. A defenceman gets there first, and the left winger has dropped back to the boards near the blue line. The defenceman passes up the boards to him; the centre swings through the middle, takes a short pass and carries the puck out of the zone with the right winger racing up the other side. That's a breakout, and every position has a set job in it.
+Example: The puck is shot into the corner of your own zone. A defenceman gets there first, and the left winger has dropped back to the boards near the blue line. The defenceman passes up the boards to him; the centre swings through the middle, takes a short pass and carries the puck out of the zone with the right winger racing up the other side. That's a breakout, and every position has a set job in it.
 
 ## Watch out for
 

@@ -20,7 +20,7 @@ The center, the 5, is usually the tallest. He protects the rim, rebounds and sco
 
 ## How it works
 
-Example: the 1 brings the ball up and signals a play. The 5 comes out to set a screen for him at the top of the arc. The 2 and 3 spread to the corners so their defenders can't help, and the 4 waits on the weak side. If the 5's defender jumps out at the ball, the 5 rolls to the rim for a pass; if not, the 1 has room to shoot. Every spot on the floor has a number and a job.
+Example: The 1 brings the ball up and signals a play. The 5 comes out to set a screen for him at the top of the arc. The 2 and 3 spread to the corners so their defenders can't help, and the 4 waits on the weak side. If the 5's defender jumps out at the ball, the 5 rolls to the rim for a pass; if not, the 1 has room to shoot. Every spot on the floor has a number and a job.
 
 ## Watch out for
 

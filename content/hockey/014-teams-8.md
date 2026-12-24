@@ -1,85 +1,76 @@
 ---
 id: teams-8
-title: Red Bull Munich, Charlottetown Islanders and London Knights
+title: Major junior hockey and the Memorial Cup
 unit: teams
 visuals: cmap:Red Bull Munich ; Charlottetown Islanders ; London Knights ; Oshawa Generals ; Kitchener Rangers ; Erie Otters ; Sudbury Wolves ; Saginaw Spirit | links
 builds_on: teams-7
+sources: Canadian Hockey League, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Hockey_League ;; Memorial Cup, Wikipedia => https://en.wikipedia.org/wiki/Memorial_Cup ;; Charlottetown Islanders, Wikipedia => https://en.wikipedia.org/wiki/Charlottetown_Islanders ;; London Knights, Wikipedia => https://en.wikipedia.org/wiki/London_Knights
 ---
 
 ## Why it matters
 
 In this lesson: Red Bull Munich, Charlottetown Islanders, London Knights, Oshawa Generals, Kitchener Rangers, Erie Otters, Sudbury Wolves and Saginaw Spirit.
 
+Most NHL players spend their late teens in major junior hockey, often in small Canadian cities where the local team is the biggest show in town. If you live in Charlottetown, London or Oshawa, this is your hockey.
+
 ## The basic idea
 
-Red Bull Munich: Red Bull-backed German contender.
+The Canadian Hockey League (CHL) is three leagues for players aged roughly 16 to 20: the **WHL** in the West, the **OHL** in Ontario and the **QMJHL** in Quebec and the Maritimes. Each has a few American teams, like the Erie Otters and Saginaw Spirit in the OHL. Players are teenagers, often living with local host families.
 
-Charlottetown Islanders: PEI's major junior team, playing at the Eastlink Centre in Charlottetown.
+Some clubs are factories for stars. The **London Knights**, run by brothers Dale and Mark Hunter, produced Patrick Kane and Mitch Marner and won the Memorial Cup in 2005, 2016 and 2025. The **Oshawa Generals** have won five Memorial Cups, a record, and were Bobby Orr's and Eric Lindros's junior team. Connor McDavid starred for the **Erie Otters**. The **Charlottetown Islanders** play the QMJHL at the Eastlink Centre in Charlottetown.
 
-London Knights: OHL power run by the Hunter brothers; produced Patrick Kane and Mitch Marner.
+The odd one out here is **Red Bull Munich**, a German pro club owned by the energy-drink company, which won four German titles between 2016 and 2023.
 
-Oshawa Generals: Record Memorial Cup winners and Bobby Orr and Eric Lindros's junior club.
+## How it works
 
-## More to know
+The season ends with the **Memorial Cup**, a four-team tournament: the champions of the WHL, OHL and QMJHL, plus a host team chosen years in advance.
 
-Kitchener Rangers: Historic Ontario junior club.
+Example: In 2024 the Saginaw Spirit hosted the tournament. They had lost in the OHL playoffs, so they got in only as hosts. Then they beat London, the OHL champions, in the final, 4-3. A year later, in 2025, London came back and won it, beating the Medicine Hat Tigers. So the Memorial Cup can be won by a team that didn't win its own league.
 
-Erie Otters: Where Connor McDavid starred as a junior.
+## Watch out for
 
-Sudbury Wolves: Long-running northern Ontario junior club.
-
-Saginaw Spirit: Won the 2024 Memorial Cup as hosts.
+Until 2025, a player who played even one CHL game lost the right to play US college hockey. That rule changed for the 2025-26 season, so players can now move between the CHL and NCAA, which is why top prospects now have more choices.
 
 ## Questions
 
 Type: short
-Q: Red Bull-backed German contender. Which team is this?
-A: Red Bull Munich
-Choices: Metallurg Magnitogorsk ; Quebec Remparts
+Q: What are the three leagues of the Canadian Hockey League?
+A: WHL, OHL and QMJHL
+Also: the WHL, the OHL and the QMJHL ; OHL, WHL and QMJHL
+Choices: AHL, ECHL and SPHL ; NCAA, USHL and BCHL ; NHL, AHL and CHL
+Why: West, Ontario, and Quebec plus the Maritimes.
 
 Type: short
-Q: PEI's major junior team, playing at the Eastlink Centre in Charlottetown. Which team is this?
-A: Charlottetown Islanders
-Choices: Anaheim Ducks ; Florida Panthers
+Q: Which four teams play in the Memorial Cup?
+A: The three league champions and a host team
+Also: three league champions plus the host
+Choices: The top four teams in the OHL ; Four teams picked by the NHL ; The four best records in the CHL
+Why: The host gets in automatically, which is how Saginaw won in 2024.
 
 Type: short
-Q: OHL power run by the Hunter brothers, produced Patrick Kane and Mitch Marner. Which team is this?
-A: London Knights
-Choices: Laval Rocket ; Atlanta Thrashers
+Q: Which team has won the most Memorial Cups?
+A: The Oshawa Generals
+Also: Oshawa ; Generals
+Choices: The London Knights ; The Kitchener Rangers ; The Saint John Sea Dogs
+Why: Oshawa has five, more than any other club.
 
 Type: short
-Q: Record Memorial Cup winners and Bobby Orr and Eric Lindros's junior club. Which team is this?
-A: Oshawa Generals
-Choices: Boston Fleet ; Edmonton Oilers
+Q: Which junior team did Connor McDavid play for?
+A: The Erie Otters
+Also: Erie ; Otters
+Choices: The London Knights ; The Sudbury Wolves ; The Oshawa Generals
+Why: Erie plays in Pennsylvania, in the OHL.
 
 Type: short
-Q: Historic Ontario junior club. Which team is this?
-A: Kitchener Rangers
-Choices: Vegas Golden Knights ; Calgary Flames
+Q: Who won the 2025 Memorial Cup?
+A: The London Knights
+Also: London ; Knights
+Choices: The Medicine Hat Tigers ; The Saginaw Spirit ; The Moncton Wildcats
+Why: London beat Medicine Hat in the final.
 
 Type: short
-Q: Where Connor McDavid starred as a junior. Which team is this?
-A: Erie Otters
-Choices: Vancouver Canucks ; Edmonton Oilers
-
-Type: short
-Q: Long-running northern Ontario junior club. Which team is this?
-A: Sudbury Wolves
-Choices: Seattle Kraken ; PWHL
-
-Type: short
-Q: Won the 2024 Memorial Cup as hosts. Which team is this?
-A: Saginaw Spirit
-Choices: Atlanta Thrashers ; PWHL
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Red Bull Munich, Charlottetown Islanders, London Knights, Oshawa Generals).
-Model: Red Bull Munich: Red Bull-backed German contender. Charlottetown Islanders: PEI's major junior team, playing at the Eastlink Centre in Charlottetown. London Knights: OHL power run by the Hunter brothers, produced Patrick Kane and Mitch Marner.
-
-Type: explain
-Q: Compare Red Bull Munich and Charlottetown Islanders. What is each one, and what is the key difference between them?
-Model: Red Bull Munich: Red Bull-backed German contender. Charlottetown Islanders: PEI's major junior team, playing at the Eastlink Centre in Charlottetown.
-
-Type: explain
-Q: Compare London Knights and Oshawa Generals. What is each one, and what is the key difference between them?
-Model: London Knights: OHL power run by the Hunter brothers, produced Patrick Kane and Mitch Marner. Oshawa Generals: Record Memorial Cup winners and Bobby Orr and Eric Lindros's junior club.
+Q: Where do the Charlottetown Islanders play their home games?
+A: The Eastlink Centre in Charlottetown
+Also: Eastlink Centre ; Charlottetown
+Choices: Scotiabank Centre in Halifax ; Avenir Centre in Moncton ; Centre 200 in Sydney
+Why: The Islanders are Prince Edward Island's QMJHL team.

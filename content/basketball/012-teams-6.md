@@ -1,90 +1,74 @@
 ---
 id: teams-6
-title: Los Angeles Sparks, Washington Mystics and Golden State Valkyries
+title: Valkyries, new WNBA teams and Europe's giants
 unit: teams
 visuals: cmap:Los Angeles Sparks ; Washington Mystics ; Golden State Valkyries ; Toronto Tempo ; Portland Fire ; Real Madrid Baloncesto ; FC Barcelona Bàsquet ; Panathinaikos | map:Canada | links
 builds_on: teams-5
+sources: Valkyries win 2026 WNBA title, CBS News => https://cbsnews.com/news/golden-state-wins-first-wnba-title-franchise-history ;; Toronto Tempo, Wikipedia => https://en.wikipedia.org/wiki/Toronto_Tempo ;; Real Madrid Baloncesto, Wikipedia => https://en.wikipedia.org/wiki/Real_Madrid_Baloncesto ;; Panathinaikos B.C., Wikipedia => https://en.wikipedia.org/wiki/Panathinaikos_B.C.
 ---
 
 ## Why it matters
 
 In this lesson: Los Angeles Sparks, Washington Mystics, Golden State Valkyries, Toronto Tempo, Portland Fire, Real Madrid Baloncesto, FC Barcelona Bàsquet and Panathinaikos.
 
+The WNBA is growing fast, with new teams in Canada and the US, and one of them has already won a title. Across the Atlantic, European clubs have their own long history of champions.
+
 ## The basic idea
 
-Los Angeles Sparks: Three-time champions with Lisa Leslie and Candace Parker.
+The **Los Angeles Sparks** won three titles (2001, 2002, 2016) with Lisa Leslie and later Candace Parker. The **Washington Mystics** won in 2019 with Elena Delle Donne.
 
-Washington Mystics: Won the 2019 title with Elena Delle Donne.
+New teams: the **Golden State Valkyries** joined in 2025, made the playoffs in their first season and won the title in their second, 2026. The **Toronto Tempo**, Canada's first WNBA team, and the **Portland Fire** started play in 2026.
 
-Golden State Valkyries: Expansion team that debuted in 2025 and made the playoffs in its first season.
+In Europe, **Real Madrid** has won the EuroLeague 11 times, more than any club. **Barcelona**, its great rival, has won it twice (2003, 2010). **Panathinaikos** of Athens has seven titles, the most of any Greek club, the latest in 2024.
 
-Toronto Tempo: Canada's first WNBA team, starting play in 2026.
+## How it works
 
-## More to know
+Example: The Valkyries' 2026 title. Expansion teams are usually built from other teams' unprotected players and take years to contend. Golden State picked solid veterans in the 2024 expansion draft, built a team around defence, and filled San Francisco's Chase Center from the start. In 2026 they swept the defending champion Las Vegas Aces in the semifinals, then beat Atlanta 68-63 in Game 7 of the Finals. Gabby Williams scored 30 in Game 7 and set a record for points in a WNBA Finals (137). No WNBA expansion team had ever won a title that fast.
 
-Portland Fire: Revived Portland expansion team starting play in 2026.
+## Watch out for
 
-Real Madrid Baloncesto: Europe's most successful basketball club with a record 11 European titles.
-
-FC Barcelona Bàsquet: Catalan power and Real Madrid's great rival, two-time European champions.
-
-Panathinaikos: Athens club with seven European titles, the most of any Greek team; won in 2024.
+The Portland Fire name isn't new. An earlier Portland Fire played in the WNBA from 2000 to 2002 before folding; the 2026 team is a new franchise using the old name.
 
 ## Questions
 
 Type: short
-Q: Three-time champions with Lisa Leslie and Candace Parker. Which team is this?
-A: Los Angeles Sparks
-Choices: Seattle Storm ; UConn Huskies (men)
+Q: Which team won the 2026 WNBA title in only its second season?
+A: The Golden State Valkyries
+Also: Golden State ; Valkyries
+Choices: The Atlanta Dream ; The Toronto Tempo ; The Las Vegas Aces
+Why: They beat Atlanta 68-63 in Game 7.
 
 Type: short
-Q: Won the 2019 title with Elena Delle Donne. Which team is this?
-A: Washington Mystics
-Choices: Louisville Cardinals ; Toronto Tempo
+Q: What is Canada's first WNBA team called?
+A: The Toronto Tempo
+Also: Toronto Tempo ; Tempo
+Choices: The Toronto Raptors ; The Toronto Sceptres ; The Toronto Huskies
+Why: The Tempo started play in 2026.
 
 Type: short
-Q: Expansion team that debuted in 2025 and made the playoffs in its first season. Which team is this?
-A: Golden State Valkyries
-Choices: New Orleans Pelicans ; Syracuse Orange
+Q: Which club has won the most EuroLeague titles?
+A: Real Madrid
+Also: Real Madrid Baloncesto
+Choices: Barcelona ; Panathinaikos ; CSKA Moscow
+Why: Real Madrid has 11.
 
 Type: short
-Q: Canada's first WNBA team, starting play in 2026. Which team is this?
-A: Toronto Tempo
-Choices: Houston Cougars ; Indiana Pacers
+Q: Who was Finals MVP when Golden State won the 2026 WNBA title?
+A: Gabby Williams
+Also: Williams
+Choices: Kayla Thornton ; Tiffany Hayes ; Veronica Burton
+Why: She set the record for points in a WNBA Finals.
 
 Type: short
-Q: Revived Portland expansion team starting play in 2026. Which team is this?
-A: Portland Fire
-Choices: Houston Rockets ; Florida Gators
-
-Type: short
-Q: Europe's most successful basketball club with a record 11 European titles. Which team is this?
-A: Real Madrid Baloncesto
-Choices: Philadelphia 76ers ; Montréal Alliance
-
-Type: short
-Q: Catalan power and Real Madrid's great rival, two-time European champions. Which team is this?
-A: FC Barcelona Bàsquet
-Choices: New Orleans Pelicans ; Golden State Valkyries
-
-Type: short
-Q: Athens club with seven European titles, the most of any Greek team, won in 2024. Which team is this?
+Q: Which Greek club won the EuroLeague in 2024?
 A: Panathinaikos
-Choices: Georgetown Hoyas ; ALBA Berlin
+Also: Panathinaikos Athens
+Choices: Olympiacos ; AEK Athens ; PAOK
+Why: It was Panathinaikos's seventh European title.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Los Angeles Sparks, Washington Mystics, Golden State Valkyries, Toronto Tempo).
-Model: Los Angeles Sparks: Three-time champions with Lisa Leslie and Candace Parker. Washington Mystics: Won the 2019 title with Elena Delle Donne. Golden State Valkyries: Expansion team that debuted in 2025 and made the playoffs in its first season.
-
-Type: explain
-Q: Compare Los Angeles Sparks and Washington Mystics. What is each one, and what is the key difference between them?
-Model: Los Angeles Sparks: Three-time champions with Lisa Leslie and Candace Parker. Washington Mystics: Won the 2019 title with Elena Delle Donne.
-
-Type: explain
-Q: Compare Golden State Valkyries and Toronto Tempo. What is each one, and what is the key difference between them?
-Model: Golden State Valkyries: Expansion team that debuted in 2025 and made the playoffs in its first season. Toronto Tempo: Canada's first WNBA team, starting play in 2026.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Washington Mystics ; Panathinaikos ; Golden State Valkyries ; Toronto Tempo
-Why: Washington Mystics: 2019. Panathinaikos: 2024. Golden State Valkyries: 2025. Toronto Tempo: 2026.
+Type: short
+Q: Which star led the Washington Mystics to the 2019 title?
+A: Elena Delle Donne
+Also: Delle Donne
+Choices: Candace Parker ; Breanna Stewart ; Lisa Leslie
+Why: Delle Donne was also the 2019 MVP.

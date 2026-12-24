@@ -19,7 +19,7 @@ The sixth man is the best player who doesn't start. The NBA has given a Sixth Ma
 
 ## How it works
 
-Example: a team's center can't shoot from outside, so his defender stays under the basket and every drive runs into him. The coach swaps in a stretch big who hits threes. Now that defender has a choice: stay home and give up open threes, or come out and leave the lane empty. Either choice helps the offence. That one change of player changes the whole floor.
+Example: A team's center can't shoot from outside, so his defender stays under the basket and every drive runs into him. The coach swaps in a stretch big who hits threes. Now that defender has a choice: stay home and give up open threes, or come out and leave the lane empty. Either choice helps the offence. That one change of player changes the whole floor.
 
 ## Watch out for
 

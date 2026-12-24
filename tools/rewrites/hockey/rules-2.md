@@ -25,7 +25,7 @@ Misconducts work differently. A 10-minute misconduct takes the player off, but a
 
 A penalty shot is awarded when a player on a clear breakaway is fouled from behind and loses his chance to score. He gets to go alone at the goalie with no defenders.
 
-Example: in the second period a defenceman hooks a forward. He sits for 2 minutes and his team kills the penalty with four skaters. If the other team scores 50 seconds in, he comes straight back out. If he'd been given a major for fighting, he'd stay in the box for all 5 minutes no matter how many goals went in.
+Example: In the second period a defenceman hooks a forward. He sits for 2 minutes and his team kills the penalty with four skaters. If the other team scores 50 seconds in, he comes straight back out. If he'd been given a major for fighting, he'd stay in the box for all 5 minutes no matter how many goals went in.
 
 ## Watch out for
 

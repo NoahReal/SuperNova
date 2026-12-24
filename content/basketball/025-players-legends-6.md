@@ -1,108 +1,79 @@
 ---
 id: players-legends-6
-title: Andrew Wiggins, RJ Barrett and Dillon Brooks
+title: Canada's NBA wave and the WNBA's MVPs
 unit: players-legends
 visuals: cmap:Andrew Wiggins ; RJ Barrett ; Dillon Brooks ; Lu Dort ; Bennedict Mathurin ; Kelly Olynyk ; Zach Edey ; Dennis Schröder | map:Canada | links
 builds_on: players-legends-5
+sources: 2023 FIBA Basketball World Cup, Wikipedia => https://en.wikipedia.org/wiki/2023_FIBA_Basketball_World_Cup ;; Zach Edey, Wikipedia => https://en.wikipedia.org/wiki/Zach_Edey ;; A'ja Wilson, Wikipedia => https://en.wikipedia.org/wiki/A%27ja_Wilson ;; Caitlin Clark, Wikipedia => https://en.wikipedia.org/wiki/Caitlin_Clark
 ---
 
 ## Why it matters
 
 In this lesson: Andrew Wiggins, RJ Barrett, Dillon Brooks, Lu Dort, Bennedict Mathurin, Kelly Olynyk, Zach Edey, Dennis Schröder, Josh Giddey, Breanna Stewart, A'ja Wilson and Caitlin Clark.
 
+Canada now sends more players to the NBA than any country except the United States. Meanwhile the WNBA's biggest stars have made it one of the fastest-growing leagues in sport.
+
 ## The basic idea
 
-Andrew Wiggins: Canadian forward from Toronto, first pick in 2014 and a 2022 champion with Golden State.
+The Canadians: **Andrew Wiggins**, from the Toronto area, was the first pick in 2014 and won the 2022 title with Golden State. **RJ Barrett** and **Dillon Brooks** are from Mississauga; Brooks is known for his defence and his trash talk. **Lu Dort** and **Bennedict Mathurin** are from Montreal; Dort won the 2025 title with Oklahoma City. **Kelly Olynyk** is a long-time NBA big man, and **Zach Edey**, a 7-foot-4 centre from Toronto, was twice national college player of the year at Purdue.
 
-RJ Barrett: Canadian scorer from Mississauga, a Duke product.
+The internationals: **Dennis Schröder** was MVP of the 2023 World Cup, which Germany won. **Josh Giddey** is an Australian playmaker known for triple-doubles.
 
-Dillon Brooks: Canadian defensive pest known for trash talk.
+The WNBA stars: **A'ja Wilson** has four MVP awards and three titles with Las Vegas. **Breanna Stewart** has two MVPs and titles with Seattle and New York. **Caitlin Clark**, the NCAA's all-time leading scorer, brought millions of new viewers to the women's game.
 
-Lu Dort: Montreal-born defensive specialist and 2025 champion with Oklahoma City.
+## How it works
 
-Bennedict Mathurin: Montreal-born scorer for Indiana.
+Example: Canada's 2023 World Cup. Canada had never won a medal at the men's World Cup. With Shai Gilgeous-Alexander, Brooks, Barrett, Dort and Olynyk, they beat Spain and Slovenia, lost the semifinal to Serbia, then beat the United States 127-118 in overtime for bronze. The medal also earned Canada a spot at the 2024 Olympics, its first men's Olympic tournament since 2000. It showed that two decades of Canadian players reaching the NBA had built a real national team.
 
-Kelly Olynyk: Long-time Canadian NBA big man who helped Canada win 2023 World Cup bronze.
+## Watch out for
 
-## More to know
-
-Zach Edey: 7-foot-4 Canadian center from Toronto, two-time college player of the year at Purdue.
-
-Dennis Schröder: German point guard who won the 2023 World Cup MVP.
-
-Josh Giddey: Australian playmaker known for triple-doubles.
-
-Breanna Stewart: Two-time WNBA MVP who has won titles with Seattle and New York.
-
-A'ja Wilson: Las Vegas Aces star with four MVP awards and three titles.
-
-Caitlin Clark: NCAA's all-time leading scorer and logo-three shooter who supercharged the WNBA's popularity.
+Canada's NBA players aren't all from Toronto. Gilgeous-Alexander is from Hamilton, Murray from Kitchener, Olynyk grew up in Kamloops, and Dort and Mathurin are from Montreal.
 
 ## Questions
 
 Type: short
-Q: Canadian forward from Toronto, first pick in 2014 and a 2022 champion with Golden State. Which player or legend is this?
+Q: Which country did Canada beat for bronze at the 2023 World Cup?
+A: The United States
+Also: USA ; US ; Team USA
+Choices: Serbia ; Germany ; Spain
+Why: Canada won 127-118 in overtime.
+
+Type: short
+Q: Who was the first pick of the 2014 NBA draft?
 A: Andrew Wiggins
-Choices: Hakeem Olajuwon ; Facundo Campazzo
+Also: Wiggins
+Choices: Jabari Parker ; Joel Embiid ; RJ Barrett
+Why: Wiggins later won the 2022 title with Golden State.
 
 Type: short
-Q: Canadian scorer from Mississauga, a Duke product. Which player or legend is this?
-A: RJ Barrett
-Choices: Natalie Achonwa ; LaMelo Ball
+Q: How many MVP awards has A'ja Wilson won?
+A: Four
+Also: 4
+Choices: Two ; Three ; Five
+Why: The most in WNBA history.
 
 Type: short
-Q: Canadian defensive pest known for trash talk. Which player or legend is this?
-A: Dillon Brooks
-Choices: Erik Spoelstra ; Josh Hart
-
-Type: short
-Q: Montreal-born defensive specialist and 2025 champion with Oklahoma City. Which player or legend is this?
-A: Lu Dort
-Choices: Cade Cunningham ; Anthony Davis
-
-Type: short
-Q: Montreal-born scorer for Indiana. Which player or legend is this?
-A: Bennedict Mathurin
-Choices: Dirk Nowitzki ; Diana Taurasi
-
-Type: short
-Q: 7-foot-4 Canadian center from Toronto, two-time college player of the year at Purdue. Which player or legend is this?
-A: Zach Edey
-Choices: Arike Ogunbowale ; Tristan Thompson
-
-Type: short
-Q: German point guard who won the 2023 World Cup MVP. Which player or legend is this?
+Q: Who was MVP of the 2023 World Cup?
 A: Dennis Schröder
-Choices: Rick Fox ; Jaime Jaquez Jr.
+Also: Schröder ; Schroder ; Dennis Schroder
+Choices: Franz Wagner ; Luka Dončić ; Shai Gilgeous-Alexander
+Why: Schröder's Germany won the tournament.
 
 Type: short
-Q: Australian playmaker known for triple-doubles. Which player or legend is this?
-A: Josh Giddey
-Choices: Jimmy Butler ; Bob Cousy
+Q: Which Canadian centre was twice national college player of the year at Purdue?
+A: Zach Edey
+Also: Edey
+Choices: Kelly Olynyk ; Tristan Thompson ; Dwight Powell
+Why: Edey is 7 foot 4.
 
 Type: short
-Q: Two-time WNBA MVP who has won titles with Seattle and New York. Which player or legend is this?
-A: Breanna Stewart
-Choices: David Robinson ; LaMelo Ball
-
-Type: short
-Q: Las Vegas Aces star with four MVP awards and three titles. Which player or legend is this?
-A: A'ja Wilson
-Choices: Bennedict Mathurin ; Kia Nurse
+Q: Which Montreal-born player won the 2025 title with Oklahoma City?
+A: Lu Dort
+Also: Luguentz Dort ; Dort
+Choices: Bennedict Mathurin ; Chris Boucher ; Khem Birch
+Why: Dort is known for guarding the other team's best scorer.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Andrew Wiggins, RJ Barrett, Dillon Brooks, Lu Dort).
-Model: Andrew Wiggins: Canadian forward from Toronto, first pick in 2014 and a 2022 champion with Golden State. RJ Barrett: Canadian scorer from Mississauga, a Duke product. Dillon Brooks: Canadian defensive pest known for trash talk.
-
-Type: explain
-Q: Compare Andrew Wiggins and RJ Barrett. What is each one, and what is the key difference between them?
-Model: Andrew Wiggins: Canadian forward from Toronto, first pick in 2014 and a 2022 champion with Golden State. RJ Barrett: Canadian scorer from Mississauga, a Duke product.
-
-Type: explain
-Q: Compare Dillon Brooks and Lu Dort. What is each one, and what is the key difference between them?
-Model: Dillon Brooks: Canadian defensive pest known for trash talk. Lu Dort: Montreal-born defensive specialist and 2025 champion with Oklahoma City.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Andrew Wiggins ; Kelly Olynyk ; Lu Dort
-Why: Andrew Wiggins: 2014. Kelly Olynyk: 2023. Lu Dort: 2025.
+Q: What did Canada's 2023 World Cup bronze show about Canadian basketball?
+Model: After years of individual Canadians reaching the NBA, enough of them played together to beat top countries, including the United States. The medal also qualified Canada for the Olympics for the first time since 2000.
+Why: Canada's player pool had become deep enough to build a real national team.

@@ -25,7 +25,7 @@ A personal foul is illegal contact: pushing, holding, hitting a shooter's arm. A
 
 Fouls also count against the team. In the NBA, once a team commits its fifth foul in a quarter, it's in the penalty: every further defensive foul gives the other team two free throws, even if no one was shooting. In the last two minutes of a quarter, the second foul triggers it.
 
-Example: a team's star picks up two fouls in the first quarter. With six allowed, the coach often sits him until the second half, because a fourth or fifth early foul could mean missing the end of the game. Late in a close game, the trailing team does the opposite: it fouls on purpose to stop the clock, gambling that the other team misses free throws.
+Example: A team's star picks up two fouls in the first quarter. With six allowed, the coach often sits him until the second half, because a fourth or fifth early foul could mean missing the end of the game. Late in a close game, the trailing team does the opposite: it fouls on purpose to stop the clock, gambling that the other team misses free throws.
 
 ## Watch out for
 

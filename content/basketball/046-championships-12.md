@@ -1,116 +1,114 @@
 ---
 id: championships-12
-title: EuroLeague 2017, 2018 and 2019
+title: EuroLeague champions since 2017, and March Madness 2000 to 2005
 unit: championships
-visuals: cmap:EuroLeague 2017 ; EuroLeague 2018 ; EuroLeague 2019 ; EuroLeague 2020 ; EuroLeague 2021 ; EuroLeague 2022 ; EuroLeague 2023 ; EuroLeague 2024 | links
+visuals: cmap:Fenerbahçe ; Anadolu Efes ; Real Madrid ; Olympiacos ; Syracuse | links
 builds_on: championships-11
+sources: List of EuroLeague finals, Wikipedia => https://en.wikipedia.org/wiki/List_of_EuroLeague_finals ;; Olympiacos win 2026 EuroLeague, Greek City Times => https://greekcitytimes.com/2026/05/25/olympiacos-real-madrid-euroleague-final-2026/ ;; NCAA men's champions list, ABC7/ESPN => https://abc7news.com/post/ncaa-mens-basketball-championship-time-winners-list/14545487/
 ---
 
 ## Why it matters
 
-In this lesson: EuroLeague 2017, EuroLeague 2018, EuroLeague 2019, EuroLeague 2020, EuroLeague 2021, EuroLeague 2022, EuroLeague 2023, EuroLeague 2024, EuroLeague 2025, EuroLeague 2026, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20, NCAA men's basketball (March Madness) 20 and NCAA men's basketball (March Madness) 20.
+In this lesson: Fenerbahçe, Anadolu Efes, Real Madrid, Olympiacos and Syracuse.
+
+The last ten EuroLeague seasons spread the title around Europe, from Istanbul to Madrid to Athens. The early-2000s college champions include several future NBA stars.
 
 ## The basic idea
 
-Who was the winner of EuroLeague 2017? Fenerbahçe.
+**EuroLeague:** **Fenerbahçe** won Turkey's first title in 2017 and another in 2025. **Anadolu Efes**, the other Istanbul club, won in 2021 and 2022 (the 2020 season was cancelled by the pandemic). **Real Madrid** won in 2018 and 2023, its 11th, a record. CSKA Moscow won in 2019 and Panathinaikos in 2024. In 2026 **Olympiacos** beat Real Madrid 92-85 in Athens.
 
-Who was the winner of EuroLeague 2018? Real Madrid.
+**NCAA men, 2000 to 2005:** Michigan State (2000), Duke (2001), Maryland (2002), **Syracuse** (2003, with freshman Carmelo Anthony), UConn (2004) and North Carolina (2005).
 
-Who was the winner of EuroLeague 2019? CSKA Moscow.
+## How it works
 
-Who was the winner of EuroLeague 2020? Cancelled.
+Example: Carmelo Anthony's one season. In 2002-03 he played a single college season for Syracuse, averaged about 22 points and 10 rebounds, and led the team to its first national title. Weeks later he declared for the NBA draft and went third overall. He's a model of the "one-and-done" player: the NBA requires players to be 19 and a year out of high school, so the best prospects often play one college season and leave.
 
-Who was the winner of EuroLeague 2021? Anadolu Efes.
+## Watch out for
 
-Who was the winner of EuroLeague 2022? Anadolu Efes.
+Real Madrid's 2023 title was its 11th, but the club's earlier titles came under older formats. Comparing Real's count with clubs that rose later, like the Istanbul teams, mixes very different eras.
 
-Who was the winner of EuroLeague 2023? Real Madrid.
+## The winners
 
-Who was the winner of EuroLeague 2024? Panathinaikos.
+EuroLeague 2017: Fenerbahçe.
 
-## More to know
+EuroLeague 2018: Real Madrid.
 
-Who was the winner of EuroLeague 2025? Fenerbahçe.
+EuroLeague 2019: CSKA Moscow.
 
-EuroLeague 2026: Beat Real Madrid 92-85 in Athens; Evan Fournier Final Four MVP.
+EuroLeague 2020: Cancelled because of the pandemic.
+
+EuroLeague 2021: Anadolu Efes.
+
+EuroLeague 2022: Anadolu Efes.
+
+EuroLeague 2023: Real Madrid.
+
+EuroLeague 2024: Panathinaikos.
+
+EuroLeague 2025: Fenerbahçe.
+
+EuroLeague 2026: Olympiacos, beating Real Madrid 92-85 in Athens; Evan Fournier was Final Four MVP.
 
 NCAA men's basketball (March Madness) 2000: Michigan State.
 
-Who was the winner of NCAA men's basketball (March Madness) 2001? Duke.
+NCAA men's basketball (March Madness) 2001: Duke.
 
 NCAA men's basketball (March Madness) 2002: Maryland.
 
-NCAA men's basketball (March Madness) 2003: Carmelo Anthony.
+NCAA men's basketball (March Madness) 2003: Syracuse, with Carmelo Anthony.
 
-Who was the winner of NCAA men's basketball (March Madness) 2004? UConn.
+NCAA men's basketball (March Madness) 2004: UConn.
 
-Who was the winner of NCAA men's basketball (March Madness) 2005? North Carolina.
+NCAA men's basketball (March Madness) 2005: North Carolina.
 
 ## Questions
 
 Type: short
-Q: Who was the winner of EuroLeague 2017?
+Q: Which club won the EuroLeague in 2017 and 2025?
 A: Fenerbahçe
-Choices: NBA MVP (regular season) 1999-00 ; NBA Finals 2025
+Also: Fenerbahce ; Fenerbahçe Beko
+Choices: Anadolu Efes ; Galatasaray ; Olympiacos
+Why: It was the first Turkish club to win, in 2017.
 
 Type: short
-Q: Who was the winner of EuroLeague 2018?
+Q: Why was there no EuroLeague champion in 2020?
+A: The season was cancelled because of the pandemic
+Also: the pandemic ; COVID-19
+Choices: The clubs went on strike ; The final ended in a tie ; No arena was available
+Why: The season stopped in March 2020.
+
+Type: short
+Q: Which freshman led Syracuse to the 2003 title?
+A: Carmelo Anthony
+Also: Carmelo ; Anthony
+Choices: Dwyane Wade ; LeBron James ; Chris Bosh
+Why: He went third in that year's NBA draft.
+
+Type: short
+Q: What does "one-and-done" mean?
+A: Playing one college season before going to the NBA
+Also: one college year then the NBA
+Choices: Winning a title in your first season ; Playing one game in the NBA ; Being drafted with the first pick
+Why: The NBA requires players to be a year out of high school.
+
+Type: short
+Q: Which club did Olympiacos beat in the 2026 EuroLeague final?
 A: Real Madrid
-Choices: Fenerbahçe ; NBA MVP (regular season) 2006-07
+Choices: Fenerbahçe ; Panathinaikos ; Valencia
+Why: The score was 92-85.
 
 Type: short
-Q: Who was the winner of EuroLeague 2020?
-A: Cancelled
-Choices: CSKA Moscow ; Los Angeles Lakers
-
-Type: short
-Q: Who was the winner of EuroLeague 2021?
-A: Anadolu Efes
-Choices: Houston Comets ; Olympic basketball (men) 1992
-
-Type: short
-Q: Who was the winner of EuroLeague 2023?
-A: Real Madrid
-Choices: NCAA women's basketball 2012 ; Houston Comets
-
-Type: short
-Q: Who was the winner of EuroLeague 2025?
-A: Fenerbahçe
-Choices: EuroLeague 2026 ; Olympic basketball (men) 2008
-
-Type: short
-Q: Beat Real Madrid 92-85 in Athens, Evan Fournier Final Four MVP. Which championship is this?
-A: EuroLeague 2026
-Choices: WNBA Finals 2000 ; NBA Finals 2024
-
-Type: short
-Q: Who was the winner of NCAA men's basketball (March Madness) 2001?
-A: Duke
-Choices: South Carolina ; EuroLeague 2001
-
-Type: short
-Q: Maryland. Which championship is this?
-A: NCAA men's basketball (March Madness) 2002
-Choices: NBA Finals 1996 ; NBA MVP (regular season) 2013-14
-
-Type: short
-Q: Who was the winner of NCAA men's basketball (March Madness) 2004?
-A: UConn
-Choices: WNBA Finals 2024 ; NBA Finals 1977
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (EuroLeague 2017, EuroLeague 2018, EuroLeague 2019, EuroLeague 2020).
-Model: Who was the winner of EuroLeague 2017? Fenerbahçe. Who was the winner of EuroLeague 2018? Real Madrid. Who was the winner of EuroLeague 2019? CSKA Moscow.
-
-Type: explain
-Q: Compare EuroLeague 2017 and EuroLeague 2018. What is each one, and what is the key difference between them?
-Model: Who was the winner of EuroLeague 2017? Fenerbahçe. Who was the winner of EuroLeague 2018? Real Madrid.
-
-Type: explain
-Q: Compare EuroLeague 2019 and EuroLeague 2020. What is each one, and what is the key difference between them?
-Model: Who was the winner of EuroLeague 2019? CSKA Moscow. Who was the winner of EuroLeague 2020? Cancelled.
+Q: Which school won the 2002 men's title?
+A: Maryland
+Choices: Duke ; Indiana ; Kansas
+Why: Maryland beat Indiana in the final.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: EuroLeague 2017 ; EuroLeague 2018 ; EuroLeague 2019 ; EuroLeague 2020 ; EuroLeague 2021
-Why: EuroLeague 2017: 2017. EuroLeague 2018: 2018. EuroLeague 2019: 2019. EuroLeague 2020: 2020. EuroLeague 2021: 2021.
+Q: Put these EuroLeague champions in order, earliest first.
+Items: CSKA Moscow ; Anadolu Efes's first ; Panathinaikos ; Olympiacos
+Why: 2019, 2021, 2024, 2026.
+
+Type: explain
+Q: Why do so many top college players leave after one season?
+Model: The NBA requires players to be 19 and a year out of high school, so the best prospects play one college season to meet that rule. Once they're eligible, the money and the chance to be drafted high pull them into the NBA.
+Why: Carmelo Anthony left Syracuse after winning the 2003 title.

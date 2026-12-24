@@ -1,89 +1,78 @@
 ---
 id: teams-1
-title: Montreal Canadiens, Toronto Maple Leafs and Detroit Red Wings
+title: The Original Six and the big old clubs
 unit: teams
 visuals: cmap:Montreal Canadiens ; Toronto Maple Leafs ; Detroit Red Wings ; Boston Bruins ; Chicago Blackhawks ; New York Rangers ; Edmonton Oilers ; Pittsburgh Penguins | links
+sources: Original Six, Wikipedia => https://en.wikipedia.org/wiki/Original_Six ;; List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions ;; Montreal Canadiens, Wikipedia => https://en.wikipedia.org/wiki/Montreal_Canadiens ;; Edmonton Oilers, Wikipedia => https://en.wikipedia.org/wiki/Edmonton_Oilers
 ---
 
 ## Why it matters
 
 In this lesson: Montreal Canadiens, Toronto Maple Leafs, Detroit Red Wings, Boston Bruins, Chicago Blackhawks, New York Rangers, Edmonton Oilers and Pittsburgh Penguins.
 
+When people talk about hockey history, they are mostly talking about these eight clubs. Between them they have won more than half of all Stanley Cups, and their rivalries still fill arenas and TV schedules every winter.
+
 ## The basic idea
 
-Montreal Canadiens: The most successful team in hockey history with 24 Stanley Cups, including five straight from 1956 to 1960. "Les Habitants" of the Bell Centre.
+From 1942 to 1967 the NHL had only six teams: Montreal, Toronto, Detroit, Boston, Chicago and the New York Rangers. Fans call them the **Original Six**, even though they weren't the league's first teams. With six clubs playing each other 14 times a season, rivalries became personal.
 
-Toronto Maple Leafs: Hugely valuable Original Six club with 13 Cups but none since 1967, the longest drought in the league.
+Montreal is the most successful club in the sport, with 24 Cups, including a record five in a row from 1956 to 1960. Toronto has 13 but none since 1967, the longest drought in the league. Detroit, nicknamed Hockeytown, has 11, built around Gordie Howe in the 1950s and Steve Yzerman in the 1990s. Boston has six, two of them with Bobby Orr in 1970 and 1972, the latest in 2011. Chicago has six too, three of them in 2010, 2013 and 2015. The Rangers have four and ended a 54-year wait in 1994.
 
-Detroit Red Wings: "Hockeytown" club with 11 Cups, home of Gordie Howe and Steve Yzerman.
+Two newer clubs joined the elite. The Edmonton Oilers, with Wayne Gretzky, won five Cups between 1984 and 1990. The Pittsburgh Penguins won five: two with Mario Lemieux (1991, 1992) and three with Sidney Crosby (2009, 2016, 2017).
 
-Boston Bruins: Original Six club of Bobby Orr, six-time champions including 2011.
+## How it works
 
-## More to know
+A club's history shapes how its fans see every season. Montreal fans expect Cups; Toronto fans expect heartbreak.
 
-Chicago Blackhawks: Original Six club that won three Cups (2010, 2013, 2015) with Toews and Kane; now built around Connor Bedard.
+Example: Count where the Cup has gone since Montreal won it in 1993. Canadian teams have reached the Final eight times since then: Vancouver in 1994 and 2011, Calgary in 2004, Edmonton in 2006, 2024 and 2025, Ottawa in 2007 and Montreal in 2021. They lost all eight. So as of 2026, no Canadian team has won the Cup in more than 30 years, even though seven of the 32 NHL teams are in Canada. Edmonton came closest recently, losing Game 7 to Florida in 2024 and losing to Florida again in six games in 2025.
 
-New York Rangers: Original Six club at Madison Square Garden that ended a 54-year drought in 1994.
+## Watch out for
 
-Edmonton Oilers: Wayne Gretzky's 1980s dynasty with five Cups; now led by Connor McDavid and Leon Draisaitl, losing the 2024 and 2025 Finals.
-
-Pittsburgh Penguins: Five-time champions with Mario Lemieux and later Sidney Crosby.
+"Original Six" doesn't mean the first six teams. The NHL began in 1917 with four clubs, and teams like the Ottawa Senators and Montreal Maroons came and went before 1942. It's the six that survived the Depression and the war.
 
 ## Questions
 
 Type: short
-Q: The most successful team in hockey history with 24 Stanley Cups, including five straight from 1956 to 1960. "Les Habitants" of the Bell Centre. Which team is this?
-A: Montreal Canadiens
-Choices: Minnesota Wild ; Team USA (women)
+Q: How many Stanley Cups have the Montreal Canadiens won?
+A: 24
+Also: twenty-four ; 24 cups
+Choices: 13 ; 11 ; 18
+Why: Montreal's 24 is the record, almost twice Toronto's 13.
 
 Type: short
-Q: Hugely valuable Original Six club with 13 Cups but none since 1967, the longest drought in the league. Which team is this?
-A: Toronto Maple Leafs
-Choices: Chicago Blackhawks ; CSKA Moscow
+Q: In what year did the Toronto Maple Leafs last win the Stanley Cup?
+A: 1967
+Choices: 1993 ; 1978 ; 1945
+Why: 1967 was the last season of the six-team league, and Toronto has not won since.
 
 Type: short
-Q: "Hockeytown" club with 11 Cups, home of Gordie Howe and Steve Yzerman. Which team is this?
-A: Detroit Red Wings
-Choices: Toronto Marlies ; Djurgårdens IF
+Q: The Original Six were the NHL's only teams from 1942 until which year?
+A: 1967
+Choices: 1917 ; 1979 ; 1955
+Why: The league doubled to 12 teams in 1967 with six expansion clubs.
 
 Type: short
-Q: Original Six club of Bobby Orr, six-time champions including 2011. Which team is this?
-A: Boston Bruins
-Choices: Eisbären Berlin ; Ak Bars Kazan
+Q: Which team ended a 54-year Cup drought in 1994?
+A: The New York Rangers
+Also: Rangers ; New York Rangers
+Choices: The Chicago Blackhawks ; The Boston Bruins ; The Detroit Red Wings
+Why: The Rangers had last won in 1940 before beating Vancouver in 1994.
 
 Type: short
-Q: Original Six club that won three Cups (2010, 2013, 2015) with Toews and Kane, now built around Connor Bedard. Which team is this?
-A: Chicago Blackhawks
-Choices: Dynamo Moscow ; Erie Otters
+Q: Which team beat Edmonton in the Final in both 2024 and 2025?
+A: The Florida Panthers
+Also: Florida ; Panthers
+Choices: The Tampa Bay Lightning ; The Dallas Stars ; The Carolina Hurricanes
+Why: Florida won Game 7 in 2024 and won the 2025 rematch in six games.
 
 Type: short
-Q: Original Six club at Madison Square Garden that ended a 54-year drought in 1994. Which team is this?
-A: New York Rangers
-Choices: Pittsburgh Penguins ; New York Sirens
-
-Type: short
-Q: Wayne Gretzky's 1980s dynasty with five Cups, now led by Connor McDavid and Leon Draisaitl, losing the 2024 and 2025 Finals. Which team is this?
-A: Edmonton Oilers
-Choices: Tappara ; Team Canada (men)
-
-Type: short
-Q: Five-time champions with Mario Lemieux and later Sidney Crosby. Which team is this?
-A: Pittsburgh Penguins
-Choices: Ottawa Charge ; Saginaw Spirit
+Q: Which captain led Pittsburgh to Cups in 2009, 2016 and 2017?
+A: Sidney Crosby
+Also: Crosby
+Choices: Mario Lemieux ; Evgeni Malkin ; Jaromír Jágr
+Why: Lemieux won Pittsburgh's first two Cups in 1991 and 1992; Crosby won the next three.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Montreal Canadiens, Toronto Maple Leafs, Detroit Red Wings, Boston Bruins).
-Model: Montreal Canadiens: The most successful team in hockey history with 24 Stanley Cups, including five straight from 1956 to 1960. "Les Habitants" of the Bell Centre. Toronto Maple Leafs: Hugely valuable Original Six club with 13 Cups but none since 1967, the longest drought in the league. Detroit Red Wings: "Hockeytown" club with 11 Cups, home of Gordie Howe and Steve Yzerman.
-
-Type: explain
-Q: Compare Montreal Canadiens and Toronto Maple Leafs. What is each one, and what is the key difference between them?
-Model: Montreal Canadiens: The most successful team in hockey history with 24 Stanley Cups, including five straight from 1956 to 1960. "Les Habitants" of the Bell Centre. Toronto Maple Leafs: Hugely valuable Original Six club with 13 Cups but none since 1967, the longest drought in the league.
-
-Type: explain
-Q: Compare Detroit Red Wings and Boston Bruins. What is each one, and what is the key difference between them?
-Model: Detroit Red Wings: "Hockeytown" club with 11 Cups, home of Gordie Howe and Steve Yzerman. Boston Bruins: Original Six club of Bobby Orr, six-time champions including 2011.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Montreal Canadiens ; Toronto Maple Leafs ; New York Rangers ; Chicago Blackhawks ; Boston Bruins
-Why: Montreal Canadiens: 1956. Toronto Maple Leafs: 1967. New York Rangers: 1994. Chicago Blackhawks: 2010. Boston Bruins: 2011.
+Q: Why do fans call these clubs the "Original Six" even though they weren't the NHL's first teams?
+Model: They were the six teams that made up the whole league from 1942 to 1967, after other early clubs folded.
+Why: The name describes the long six-team era, not the league's founding in 1917.

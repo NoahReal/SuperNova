@@ -1,105 +1,106 @@
 ---
 id: championships-1
-title: Stanley Cup (NHL) 1941-42, 1942-43 and 1943-44
+title: Stanley Cups of the 1940s: Toronto's decade
 unit: championships
-visuals: cmap:Stanley Cup (NHL) 1941-42 ; Stanley Cup (NHL) 1942-43 ; Stanley Cup (NHL) 1943-44 ; Stanley Cup (NHL) 1944-45 ; Stanley Cup (NHL) 1945-46 ; Stanley Cup (NHL) 1946-47 ; Stanley Cup (NHL) 1947-48 ; Stanley Cup (NHL) 1948-49 | links
+visuals: cmap:Toronto Maple Leafs ; Detroit Red Wings ; Montreal Canadiens ; Bill Barilko | links
+sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions ;; 1942 Stanley Cup Final, Wikipedia => https://en.wikipedia.org/wiki/1942_Stanley_Cup_Final ;; Bill Barilko, Wikipedia => https://en.wikipedia.org/wiki/Bill_Barilko
 ---
 
 ## Why it matters
 
-In this lesson: Stanley Cup (NHL) 1941-42, Stanley Cup (NHL) 1942-43, Stanley Cup (NHL) 1943-44, Stanley Cup (NHL) 1944-45, Stanley Cup (NHL) 1945-46, Stanley Cup (NHL) 1946-47, Stanley Cup (NHL) 1947-48, Stanley Cup (NHL) 1948-49, Stanley Cup (NHL) 1949-50, Stanley Cup (NHL) 1950-51 and Stanley Cup (NHL) 1951-52.
+In this lesson: Toronto Maple Leafs, Detroit Red Wings, Montreal Canadiens and Bill Barilko.
+
+These are the first seasons of the six-team NHL, and they explain why Toronto fans still talk about glory days. Two of the greatest comebacks and legends in hockey come from this decade.
 
 ## The basic idea
 
-Who was the winner of Stanley Cup (NHL) 1941-42? Toronto Maple Leafs.
+From 1942 to 1952 only three teams won the Cup: Toronto six times, Detroit three and Montreal twice. Toronto, under coach Hap Day, won three in a row from 1947 to 1949, the first team to do that. Detroit was rising behind a young Gordie Howe and won in 1950 and 1952. Montreal won in 1944 and 1946 with Maurice Richard.
 
-Who was the winner of Stanley Cup (NHL) 1942-43? Detroit Red Wings.
+The Second World War shaped these years. Many players served in the armed forces, so rosters changed from season to season, and the league settled into the six teams that would last until 1967.
 
-Who was the winner of Stanley Cup (NHL) 1943-44? Montreal Canadiens.
+## How it works
 
-Who was the winner of Stanley Cup (NHL) 1944-45? Toronto Maple Leafs.
+Example: The 1942 Final. Detroit won the first three games against Toronto. No team had ever come back from 3-0 down in a Final. Toronto's coach benched some veterans, put in young players, and the Leafs won the next four games to take the Cup. It's still the only time a team has done it in the Final.
 
-Who was the winner of Stanley Cup (NHL) 1945-46? Montreal Canadiens.
+Nine years later, in 1951, Bill Barilko scored the Cup-winning goal for Toronto in overtime. That summer he disappeared on a fishing trip in northern Ontario. His plane wasn't found until 1962, the same year Toronto next won the Cup. The band The Tragically Hip later told the story in their song "Fifty Mission Cap".
 
-Who was the winner of Stanley Cup (NHL) 1946-47? Toronto Maple Leafs.
+## Watch out for
 
-## More to know
+Seasons are written as two years, like 1941-42, because the NHL season starts in the fall and ends in spring. The Cup is won in the second year: the "1941-42" champion lifted it in April 1942.
 
-Who was the winner of Stanley Cup (NHL) 1947-48? Toronto Maple Leafs.
+## The winners
 
-Who was the winner of Stanley Cup (NHL) 1948-49? Toronto Maple Leafs.
+1941-42: Toronto Maple Leafs, back from 0-3 down against Detroit.
 
-Who was the winner of Stanley Cup (NHL) 1949-50? Detroit Red Wings.
+1942-43: Detroit Red Wings.
 
-Who was the winner of Stanley Cup (NHL) 1950-51? Toronto Maple Leafs.
+1943-44: Montreal Canadiens.
 
-Who was the winner of Stanley Cup (NHL) 1951-52? Detroit Red Wings.
+1944-45: Toronto Maple Leafs.
+
+1945-46: Montreal Canadiens.
+
+1946-47: Toronto Maple Leafs.
+
+1947-48: Toronto Maple Leafs.
+
+1948-49: Toronto Maple Leafs, the first team to win three in a row.
+
+1949-50: Detroit Red Wings.
+
+1950-51: Toronto Maple Leafs, on Bill Barilko's overtime goal.
+
+1951-52: Detroit Red Wings, who won all eight playoff games.
 
 ## Questions
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1941-42?
-A: Toronto Maple Leafs
-Choices: Stanley Cup (NHL) 2019-20 ; Olympic hockey (men) 1980
+Q: Who came back from 0-3 down to win the 1942 Final?
+A: The Toronto Maple Leafs
+Also: Toronto ; Maple Leafs ; Leafs
+Choices: The Detroit Red Wings ; The Montreal Canadiens ; The Boston Bruins
+Why: It's still the only 0-3 comeback in a Stanley Cup Final.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1942-43?
-A: Detroit Red Wings
-Choices: Stanley Cup (NHL) 2012-13 ; Stanley Cup (NHL) 1966-67
+Q: Which team won the Cup three years in a row from 1947 to 1949?
+A: The Toronto Maple Leafs
+Also: Toronto ; Leafs
+Choices: The Montreal Canadiens ; The Detroit Red Wings ; The Chicago Black Hawks
+Why: It was the first three-peat in NHL history.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1943-44?
-A: Montreal Canadiens
-Choices: Stanley Cup (NHL) 1964-65 ; Stanley Cup (NHL) 1981-82
+Q: Who scored Toronto's Cup-winning goal in 1951?
+A: Bill Barilko
+Also: Barilko
+Choices: Ted Kennedy ; Syl Apps ; Turk Broda
+Why: He disappeared that summer; his plane was found in 1962.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1944-45?
-A: Toronto Maple Leafs
-Choices: Olympic hockey (women) 2014 ; Memorial Cup (CHL) 2024
+Q: In which calendar year was the 1946-47 Stanley Cup awarded?
+A: 1947
+Choices: 1946 ; 1948 ; Either year
+Why: The season starts in the fall and the Cup is won the next spring.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1945-46?
-A: Montreal Canadiens
-Choices: Stanley Cup (NHL) 2018-19 ; Hart Trophy (NHL MVP) 2013-14
+Q: Which team won all eight of its playoff games in 1952?
+A: The Detroit Red Wings
+Also: Detroit ; Red Wings
+Choices: The Toronto Maple Leafs ; The Montreal Canadiens ; The New York Rangers
+Why: Detroit swept both of its playoff series.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1946-47?
-A: Toronto Maple Leafs
-Choices: Stanley Cup (NHL) 1976-77 ; Stanley Cup (NHL) 1988-89
-
-Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1947-48?
-A: Toronto Maple Leafs
-Choices: PWHL Walter Cup 2024 ; Stanley Cup (NHL) 2018-19
-
-Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1948-49?
-A: Toronto Maple Leafs
-Choices: Stanley Cup (NHL) 1983-84 ; Stanley Cup (NHL) 1997-98
-
-Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1949-50?
-A: Detroit Red Wings
-Choices: Stanley Cup (NHL) 1998-99 ; 4 Nations Face-Off 2025
-
-Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1950-51?
-A: Toronto Maple Leafs
-Choices: Hart Trophy (NHL MVP) 2009-10 ; Olympic hockey (men) 1998
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 1941-42, Stanley Cup (NHL) 1942-43, Stanley Cup (NHL) 1943-44, Stanley Cup (NHL) 1944-45).
-Model: Who was the winner of Stanley Cup (NHL) 1941-42? Toronto Maple Leafs. Who was the winner of Stanley Cup (NHL) 1942-43? Detroit Red Wings. Who was the winner of Stanley Cup (NHL) 1943-44? Montreal Canadiens.
-
-Type: explain
-Q: Compare Stanley Cup (NHL) 1941-42 and Stanley Cup (NHL) 1942-43. What is each one, and what is the key difference between them?
-Model: Who was the winner of Stanley Cup (NHL) 1941-42? Toronto Maple Leafs. Who was the winner of Stanley Cup (NHL) 1942-43? Detroit Red Wings.
-
-Type: explain
-Q: Compare Stanley Cup (NHL) 1943-44 and Stanley Cup (NHL) 1944-45. What is each one, and what is the key difference between them?
-Model: Who was the winner of Stanley Cup (NHL) 1943-44? Montreal Canadiens. Who was the winner of Stanley Cup (NHL) 1944-45? Toronto Maple Leafs.
+Q: How many teams won the Cup between 1942 and 1952?
+A: Three
+Also: 3
+Choices: Two ; Four ; Six
+Why: Toronto, Detroit and Montreal.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Stanley Cup (NHL) 1941-42 ; Stanley Cup (NHL) 1942-43 ; Stanley Cup (NHL) 1943-44 ; Stanley Cup (NHL) 1944-45 ; Stanley Cup (NHL) 1945-46
-Why: Stanley Cup (NHL) 1941-42: 1941. Stanley Cup (NHL) 1942-43: 1942. Stanley Cup (NHL) 1943-44: 1943. Stanley Cup (NHL) 1944-45: 1944. Stanley Cup (NHL) 1945-46: 1945.
+Q: Put these Toronto Cups in order, earliest first.
+Items: The 0-3 comeback against Detroit ; The first three-peat is completed ; Barilko's overtime goal
+Why: 1942, then 1949, then 1951.
+
+Type: explain
+Q: Why are the 1940s seasons sometimes treated with an asterisk by historians?
+Model: The Second World War took many players into the armed forces, so team strength changed from year to year depending on who was available. That makes it harder to compare those teams with later ones.
+Why: Rosters in the war years didn't always include the best players.

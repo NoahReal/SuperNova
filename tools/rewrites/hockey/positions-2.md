@@ -17,7 +17,7 @@ Defencemen come in two styles. An offensive defenceman joins the attack and runs
 
 ## How it works
 
-Example: the home team leads 2-1 with five minutes left. At each stoppage, the home coach gets the last change, so he can see who the visitors put out and answer it. When they send their top scorers, he sends his two-way centre and his stay-at-home pair. The visitors' coach can't escape the matchup without waiting for a change on the fly. That's why the last change is a real advantage of playing at home.
+Example: The home team leads 2-1 with five minutes left. At each stoppage, the home coach gets the last change, so he can see who the visitors put out and answer it. When they send their top scorers, he sends his two-way centre and his stay-at-home pair. The visitors' coach can't escape the matchup without waiting for a change on the fly. That's why the last change is a real advantage of playing at home.
 
 ## Watch out for
 

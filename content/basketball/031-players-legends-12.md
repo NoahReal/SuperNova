@@ -1,108 +1,78 @@
 ---
 id: players-legends-12
-title: Pete Maravich, Bob Cousy and Manu Ginóbili
+title: Showmen and the international pioneers
 unit: players-legends
 visuals: cmap:Pete Maravich ; Bob Cousy ; Manu Ginóbili ; Tony Parker ; Pau Gasol ; Yao Ming ; Dražen Petrović ; Arvydas Sabonis | map:China | links
 builds_on: players-legends-11
+sources: Pete Maravich, Wikipedia => https://en.wikipedia.org/wiki/Pete_Maravich ;; Manu Ginóbili, Wikipedia => https://en.wikipedia.org/wiki/Manu_Gin%C3%B3bili ;; Basketball at the 2004 Summer Olympics, Wikipedia => https://en.wikipedia.org/wiki/Basketball_at_the_2004_Summer_Olympics ;; Dražen Petrović, Wikipedia => https://en.wikipedia.org/wiki/Dra%C5%BEen_Petrovi%C4%87
 ---
 
 ## Why it matters
 
 In this lesson: Pete Maravich, Bob Cousy, Manu Ginóbili, Tony Parker, Pau Gasol, Yao Ming, Dražen Petrović, Arvydas Sabonis, Toni Kukoč, Peja Stojaković, Vlade Divac and Dikembe Mutombo.
 
+Today about a quarter of NBA players come from outside the United States. These are the players who opened that door, plus two American showmen who changed how the game looked.
+
 ## The basic idea
 
-Pete Maravich: "Pistol Pete," a showman and college basketball's all-time scoring leader.
+The showmen: **Bob Cousy** of the 1950s Celtics brought behind-the-back passes to the NBA, and **Pete Maravich** scored 44.2 points a game in college, still the NCAA record, without a three-point line.
 
-Bob Cousy: Flashy Celtics point guard of the 1950s.
+The pioneers: **Dražen Petrović**, a Croatian shooting star, died in a car crash in 1993 at 28. **Arvydas Sabonis** of Lithuania was one of the best-passing centres ever. **Toni Kukoč** won three titles with the Bulls. **Vlade Divac** and **Peja Stojaković**, both Serbian, led Sacramento's exciting teams; Peja later won the 2011 title with Dallas. **Dikembe Mutombo**, from Congo, won four Defensive Player of the Year awards and became famous for wagging his finger after blocks. **Yao Ming**, the 7-foot-6 first pick in 2002, brought the NBA to hundreds of millions of fans in China. **Pau Gasol** of Spain won two titles with Kobe Bryant.
 
-Manu Ginóbili: Argentine Euro-step pioneer, four-time champion with the Spurs and 2004 Olympic gold medalist.
+San Antonio built a dynasty on international players: **Tony Parker** of France and **Manu Ginóbili** of Argentina won four titles each beside Tim Duncan.
 
-Tony Parker: French point guard and four-time champion with the Spurs.
+## How it works
 
-Pau Gasol: Spanish big man who won two titles with Kobe's Lakers.
+Example: The 2004 Olympics. The United States had lost only twice at the Olympics since 1936. In Athens, Argentina, led by Ginóbili, beat the Americans 89-81 in the semifinal and then beat Italy for gold. Ginóbili used the "Euro step", a long sideways step to get around a defender, which NBA players soon copied. The win showed the world had caught up with the US.
 
-Yao Ming: 7-foot-6 Chinese star who brought the NBA to hundreds of millions in China.
+## Watch out for
 
-## More to know
-
-Dražen Petrović: Croatian shooting star who died in a 1993 car crash at 28.
-
-Arvydas Sabonis: Lithuanian giant considered one of the best passing centers ever.
-
-Toni Kukoč: Croatian forward who won three titles with the Bulls.
-
-Peja Stojaković: Serbian sharpshooter and 2011 Dallas champion.
-
-Vlade Divac: Serbian center and Kings icon.
-
-Dikembe Mutombo: Shot-blocker famous for his finger wag.
+Many of these players were great in Europe before the NBA. Petrović and Sabonis arrived in their late 20s; NBA numbers alone understate how good they were.
 
 ## Questions
 
 Type: short
-Q: "Pistol Pete," a showman and college basketball's all-time scoring leader. Which player or legend is this?
+Q: Which country beat the United States in the 2004 Olympic semifinal?
+A: Argentina
+Choices: Spain ; Lithuania ; Serbia
+Why: Argentina then beat Italy for the gold.
+
+Type: short
+Q: Who holds the NCAA record of 44.2 points per game?
 A: Pete Maravich
-Choices: Dennis Rodman ; Cooper Flagg
+Also: Maravich ; Pistol Pete
+Choices: Bob Cousy ; Caitlin Clark ; Oscar Robertson
+Why: He did it before the three-point line existed.
 
 Type: short
-Q: Flashy Celtics point guard of the 1950s. Which player or legend is this?
-A: Bob Cousy
-Choices: Chris Paul ; Dylan Harper
+Q: Which Chinese centre went first in the 2002 draft?
+A: Yao Ming
+Also: Yao
+Choices: Yi Jianlian ; Wang Zhizhi ; Zhou Qi
+Why: He brought the NBA a huge audience in China.
 
 Type: short
-Q: Argentine Euro-step pioneer, four-time champion with the Spurs and 2004 Olympic gold medalist. Which player or legend is this?
-A: Manu Ginóbili
-Choices: Cooper Flagg ; Oscar Robertson
+Q: What is the "Euro step"?
+A: A long sideways step to get around a defender
+Also: a sidestep move ; a two-step sideways move
+Choices: A type of three-point shot ; A defensive press ; A way of passing behind the back
+Why: Ginóbili made it famous in the NBA.
 
 Type: short
-Q: French point guard and four-time champion with the Spurs. Which player or legend is this?
-A: Tony Parker
-Choices: Kawhi Leonard ; Karl Malone
+Q: How many Defensive Player of the Year awards did Dikembe Mutombo win?
+A: Four
+Also: 4
+Choices: Two ; Three ; Five
+Why: He's tied for the record with Ben Wallace and Rudy Gobert.
 
 Type: short
-Q: Spanish big man who won two titles with Kobe's Lakers. Which player or legend is this?
-A: Pau Gasol
-Choices: Kawhi Leonard ; Giannis Antetokounmpo
-
-Type: short
-Q: Croatian shooting star who died in a 1993 car crash at 28. Which player or legend is this?
-A: Dražen Petrović
-Choices: Darius Garland ; Nikola Jokić
-
-Type: short
-Q: Lithuanian giant considered one of the best passing centers ever. Which player or legend is this?
-A: Arvydas Sabonis
-Choices: Tracy McGrady ; Kahleah Copper
-
-Type: short
-Q: Croatian forward who won three titles with the Bulls. Which player or legend is this?
-A: Toni Kukoč
-Choices: Tyrese Maxey ; Evan Mobley
-
-Type: short
-Q: Serbian sharpshooter and 2011 Dallas champion. Which player or legend is this?
-A: Peja Stojaković
-Choices: Blake Griffin ; Rudy Gobert
-
-Type: short
-Q: Serbian center and Kings icon. Which player or legend is this?
-A: Vlade Divac
-Choices: Kyrie Irving ; Amen Thompson
+Q: Which two international stars won four titles each with Tim Duncan?
+A: Tony Parker and Manu Ginóbili
+Also: Parker and Ginóbili ; Ginobili and Parker
+Choices: Pau Gasol and Tony Parker ; Ginóbili and Boris Diaw ; Parker and Kawhi Leonard
+Why: San Antonio built its dynasty on international scouting.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Pete Maravich, Bob Cousy, Manu Ginóbili, Tony Parker).
-Model: Pete Maravich: "Pistol Pete," a showman and college basketball's all-time scoring leader. Bob Cousy: Flashy Celtics point guard of the 1950s. Manu Ginóbili: Argentine Euro-step pioneer, four-time champion with the Spurs and 2004 Olympic gold medalist.
-
-Type: explain
-Q: Compare Pete Maravich and Bob Cousy. What is each one, and what is the key difference between them?
-Model: Pete Maravich: "Pistol Pete," a showman and college basketball's all-time scoring leader. Bob Cousy: Flashy Celtics point guard of the 1950s.
-
-Type: explain
-Q: Compare Manu Ginóbili and Tony Parker. What is each one, and what is the key difference between them?
-Model: Manu Ginóbili: Argentine Euro-step pioneer, four-time champion with the Spurs and 2004 Olympic gold medalist. Tony Parker: French point guard and four-time champion with the Spurs.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Dražen Petrović ; Manu Ginóbili ; Peja Stojaković
-Why: Dražen Petrović: 1993. Manu Ginóbili: 2004. Peja Stojaković: 2011.
+Q: What did Argentina's 2004 Olympic gold show about world basketball?
+Model: A team with NBA players lost to a country whose players had grown up together in international basketball. It showed that the rest of the world had caught up, and NBA teams began scouting abroad even more.
+Why: The US had lost only twice at the Olympics before 2004.

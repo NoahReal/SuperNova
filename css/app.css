@@ -580,6 +580,8 @@ main.wrap>.skyband:first-child{margin-top:0}
 .skysvg .cl{fill:none;stroke:rgba(255,236,200,.38);stroke-width:.9}
 .skysvg .sl{fill:#dce4f2;font:600 15px var(--display)}.skysvg .sn{fill:#8c9bb8;font:13px var(--sans)}
 .skysvg a:focus-visible{outline:2px solid var(--nova)}
+.skysvg a.star{cursor:pointer}.skysvg a.star .hit{fill:transparent}.skysvg a.star .lit{transition:transform .15s ease;transform-box:fill-box;transform-origin:center}
+.skysvg a.star:hover .lit,.skysvg a.star:focus-visible .lit{transform:scale(1.9)}.skysvg a.star:focus-visible{outline:none}.skysvg a.star:focus-visible .hit{stroke:var(--nova);stroke-width:1.5}
 @media (prefers-reduced-motion:no-preference){.skysvg .halo{animation:halo 2.6s ease-in-out infinite;transform-origin:center;transform-box:fill-box}@keyframes halo{0%,100%{opacity:.25}50%{opacity:.8}}}
 @media (max-width:700px){.skyhead h1{font-size:36px}.skysvg .sl{font-size:22px}.skysvg .sn{font-size:18px}}
 /* lessons: where you are, and sections with a role */
@@ -1067,3 +1069,5 @@ main .day{border-radius:999px;border:1px solid var(--line);background:var(--card
 /* stepping word cards and diagrams: parts not being read fade back, never turn a heavy grey */
 .gdg .gsvg.stepping svg>:is(rect,path,circle,text,line):not(.hit){opacity:.55}
 .gdg .gsvg svg .hit:is(rect,path,circle){stroke:var(--nova)!important;fill:color-mix(in srgb,var(--nova) 22%,transparent)!important}
+
+.cfacts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px;font-size:13.5px}.cfacts span{border:1px solid var(--line,#d9dee6);border-radius:999px;padding:3px 10px;color:var(--muted,#5B6576)}

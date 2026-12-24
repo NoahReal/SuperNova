@@ -1,108 +1,79 @@
 ---
 id: players-legends-5
-title: Desmond Bane, Jaren Jackson Jr. and Pascal Siakam
+title: Defenders, shooters and the 2025 draft class
 unit: players-legends
 visuals: cmap:Desmond Bane ; Jaren Jackson Jr. ; Pascal Siakam ; Rudy Gobert ; Draymond Green ; Klay Thompson ; Jrue Holiday ; Derrick White | links
 builds_on: players-legends-4
+sources: NBA Defensive Player of the Year Award, Wikipedia => https://en.wikipedia.org/wiki/NBA_Defensive_Player_of_the_Year_Award ;; Klay Thompson, Wikipedia => https://en.wikipedia.org/wiki/Klay_Thompson ;; 2025–26 NBA awards, NBA.com => https://www.nba.com/news/2025-2026-regular-season-awards ;; 2025 NBA draft, Wikipedia => https://en.wikipedia.org/wiki/2025_NBA_draft
 ---
 
 ## Why it matters
 
 In this lesson: Desmond Bane, Jaren Jackson Jr., Pascal Siakam, Rudy Gobert, Draymond Green, Klay Thompson, Jrue Holiday, Derrick White, Jaime Jaquez Jr., Cooper Flagg, Dylan Harper and Stephon Castle.
 
+Shooting and defence decide most playoff games. This lesson pairs the best defenders and shooters of the last decade with the newest arrivals.
+
 ## The basic idea
 
-Desmond Bane: Strong, sharpshooting guard.
+The defenders: **Rudy Gobert**, a French centre, has won Defensive Player of the Year four times. **Draymond Green** anchored Golden State's four titles. **Jaren Jackson Jr.** won the award in 2023. **Jrue Holiday** won titles with Milwaukee (2021) and Boston (2024), where **Derrick White** became known for blocks and big shots.
 
-Jaren Jackson Jr.: Shot-blocking big man and 2023 Defensive Player of the Year.
+The shooters and scorers: **Klay Thompson**, Curry's "Splash Brother", once scored 37 points in a single quarter. **Desmond Bane** is a strong sharpshooting guard. **Pascal Siakam**, from Cameroon, won with Toronto in 2019 and led Indiana to the 2025 Finals. **Jaime Jaquez Jr.** came to Miami from UCLA.
 
-Pascal Siakam: Cameroonian forward who won the 2019 title with Toronto and later led Indiana to the 2025 Finals.
+The newcomers: **Cooper Flagg** went first in 2025 to Dallas and won Rookie of the Year in 2026. **Dylan Harper**, the second pick, joined **Stephon Castle**, the 2025 Rookie of the Year, in San Antonio, and both played in the 2026 Finals.
 
-Rudy Gobert: French center and four-time Defensive Player of the Year.
+## How it works
 
-Draymond Green: Fiery defensive leader of Golden State's four titles.
+Example: Klay Thompson's quarter. On January 23, 2015, against Sacramento, he made all 13 of his shots in the third quarter, nine of them threes, for 37 points. Three-pointers are worth 50% more than two-pointers, so a player who makes them at a high rate scores very fast. That math is why the NBA now takes far more threes than it did 20 years ago.
 
-Klay Thompson: Splash Brother who once scored 37 points in a quarter.
+## Watch out for
 
-## More to know
-
-Jrue Holiday: Elite defensive guard who won titles with Milwaukee and Boston.
-
-Derrick White: Celtics guard famous for blocks and big shots.
-
-Jaime Jaquez Jr.: Miami forward and UCLA product.
-
-Cooper Flagg: Duke phenom taken first overall by Dallas in 2025.
-
-Dylan Harper: Second pick in 2025, joined the Spurs alongside Wembanyama.
-
-Stephon Castle: Spurs guard who won the 2025 Rookie of the Year.
+Blocks and steals don't measure defence well. Great defenders also stop shots from being taken at all, by being in the right place, and that never appears in a box score.
 
 ## Questions
 
 Type: short
-Q: Strong, sharpshooting guard. Which player or legend is this?
-A: Desmond Bane
-Choices: Stephon Castle ; Jaime Jaquez Jr.
+Q: How many points did Klay Thompson score in one quarter in 2015?
+A: 37
+Also: thirty-seven
+Choices: 24 ; 30 ; 41
+Why: He made all 13 shots, nine of them threes.
 
 Type: short
-Q: Shot-blocking big man and 2023 Defensive Player of the Year. Which player or legend is this?
-A: Jaren Jackson Jr.
-Choices: Angel Reese ; Anthony Davis
-
-Type: short
-Q: Cameroonian forward who won the 2019 title with Toronto and later led Indiana to the 2025 Finals. Which player or legend is this?
-A: Pascal Siakam
-Choices: Scottie Barnes ; Zion Williamson
-
-Type: short
-Q: French center and four-time Defensive Player of the Year. Which player or legend is this?
-A: Rudy Gobert
-Choices: Bennedict Mathurin ; Stephen Curry
-
-Type: short
-Q: Fiery defensive leader of Golden State's four titles. Which player or legend is this?
-A: Draymond Green
-Choices: Jonquel Jones ; Russell Westbrook
-
-Type: short
-Q: Elite defensive guard who won titles with Milwaukee and Boston. Which player or legend is this?
-A: Jrue Holiday
-Choices: Mikal Bridges ; Sue Bird
-
-Type: short
-Q: Celtics guard famous for blocks and big shots. Which player or legend is this?
-A: Derrick White
-Choices: Kia Nurse ; Joel Embiid
-
-Type: short
-Q: Miami forward and UCLA product. Which player or legend is this?
-A: Jaime Jaquez Jr.
-Choices: Geno Auriemma ; Klay Thompson
-
-Type: short
-Q: Duke phenom taken first overall by Dallas in 2025. Which player or legend is this?
+Q: Who won Rookie of the Year in 2026?
 A: Cooper Flagg
-Choices: Sabrina Ionescu ; Tracy McGrady
+Also: Flagg
+Choices: Dylan Harper ; VJ Edgecombe ; Stephon Castle
+Why: Dallas took him first in 2025 after one season at Duke.
 
 Type: short
-Q: Second pick in 2025, joined the Spurs alongside Wembanyama. Which player or legend is this?
-A: Dylan Harper
-Choices: LaMelo Ball ; Maya Moore
+Q: How many times has Rudy Gobert won Defensive Player of the Year?
+A: Four
+Also: 4
+Choices: Two ; Three ; Six
+Why: He shares the record with Dikembe Mutombo and Ben Wallace.
+
+Type: short
+Q: With which two teams did Jrue Holiday win titles?
+A: Milwaukee and Boston
+Also: Bucks and Celtics ; Boston and Milwaukee
+Choices: New Orleans and Philadelphia ; Milwaukee and Miami ; Boston and Golden State
+Why: 2021 with the Bucks, 2024 with the Celtics.
+
+Type: short
+Q: Which Cameroonian forward led Indiana to the 2025 Finals?
+A: Pascal Siakam
+Also: Siakam
+Choices: Joel Embiid ; Tyrese Haliburton ; Myles Turner
+Why: Siakam had won the 2019 title with Toronto.
+
+Type: short
+Q: Why do teams now shoot so many three-pointers?
+A: A three is worth 50% more than a two
+Also: threes are worth more ; more points per shot
+Choices: The basket was lowered ; Dunks were banned ; The court got smaller
+Why: Good shooters score more points per attempt from three.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Desmond Bane, Jaren Jackson Jr., Pascal Siakam, Rudy Gobert).
-Model: Desmond Bane: Strong, sharpshooting guard. Jaren Jackson Jr.: Shot-blocking big man and 2023 Defensive Player of the Year. Pascal Siakam: Cameroonian forward who won the 2019 title with Toronto and later led Indiana to the 2025 Finals.
-
-Type: explain
-Q: Compare Desmond Bane and Jaren Jackson Jr.. What is each one, and what is the key difference between them?
-Model: Desmond Bane: Strong, sharpshooting guard. Jaren Jackson Jr.: Shot-blocking big man and 2023 Defensive Player of the Year.
-
-Type: explain
-Q: Compare Pascal Siakam and Rudy Gobert. What is each one, and what is the key difference between them?
-Model: Pascal Siakam: Cameroonian forward who won the 2019 title with Toronto and later led Indiana to the 2025 Finals. Rudy Gobert: French center and four-time Defensive Player of the Year.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Pascal Siakam ; Jaren Jackson Jr. ; Cooper Flagg
-Why: Pascal Siakam: 2019. Jaren Jackson Jr.: 2023. Cooper Flagg: 2025.
+Q: Why don't blocks and steals fully measure a player's defence?
+Model: Good defenders often stop shots from happening at all by being in position, and that never shows up as a block or steal. Some players chase blocks and leave their man open.
+Why: The best defence often looks like nothing happened.

@@ -24,7 +24,7 @@ An NBA game is four 12-minute quarters. FIBA games, the WNBA, NCAA women and Can
 
 Two clocks keep the game moving. The shot clock gives a team 24 seconds to shoot (30 in NCAA basketball), and the shot has to hit the rim to reset it. A team also has to bring the ball over half court within 8 seconds (10 in the NCAA).
 
-Example: a team grabs a rebound with 40 seconds left in a quarter, leading by 2. They can't just hold the ball: within 8 seconds they must cross half court, and within 24 they must shoot and hit the rim. That's why the losing team doesn't need to foul until late, and why quarters often end with a two-for-one, a quick shot so the team gets the last possession too.
+Example: A team grabs a rebound with 40 seconds left in a quarter, leading by 2. They can't just hold the ball: within 8 seconds they must cross half court, and within 24 they must shoot and hit the rim. That's why the losing team doesn't need to foul until late, and why quarters often end with a two-for-one, a quick shot so the team gets the last possession too.
 
 The other basic rule is about the ball itself. A player can't run with it: he has to dribble. Taking too many steps while holding the ball is travelling, and the other team gets the ball.
 

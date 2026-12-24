@@ -1,92 +1,79 @@
 ---
 id: players-legends-9
-title: Mario Lemieux, Gordie Howe and Bobby Orr
+title: The all-time greats: Howe, Orr, Richard, Lemieux and more
 unit: players-legends
 visuals: cmap:Mario Lemieux ; Gordie Howe ; Bobby Orr ; Maurice Richard ; Jean Béliveau ; Guy Lafleur ; Mark Messier ; Steve Yzerman | links
 builds_on: players-legends-8
+sources: Bobby Orr, Wikipedia => https://en.wikipedia.org/wiki/Bobby_Orr ;; Gordie Howe, Wikipedia => https://en.wikipedia.org/wiki/Gordie_Howe ;; Maurice Richard, Wikipedia => https://en.wikipedia.org/wiki/Maurice_Richard ;; Mario Lemieux, Wikipedia => https://en.wikipedia.org/wiki/Mario_Lemieux ;; Mark Messier, Wikipedia => https://en.wikipedia.org/wiki/Mark_Messier
 ---
 
 ## Why it matters
 
 In this lesson: Mario Lemieux, Gordie Howe, Bobby Orr, Maurice Richard, Jean Béliveau, Guy Lafleur, Mark Messier, Steve Yzerman and Joe Sakic.
 
+When people argue about the greatest players ever, these names come up next to Gretzky's. Each one changed what fans thought a hockey player could do.
+
 ## The basic idea
 
-Mario Lemieux: "Super Mario," who won two Cups with Pittsburgh while beating cancer, later the team's owner.
+**Maurice "Rocket" Richard** of Montreal was the first to score 50 goals in a season, and he did it in 50 games in 1944-45. He became a hero in Quebec; when he was suspended in 1955, fans rioted in Montreal. **Jean Béliveau**, his elegant teammate and later captain, won 10 Cups as a player. **Guy Lafleur** led Montreal's 1970s dynasty with six straight 50-goal seasons.
 
-Gordie Howe: "Mr. Hockey," played until age 52 and held the scoring records before Gretzky.
+**Gordie Howe**, "Mr. Hockey", held the scoring records before Gretzky and played his last NHL season at 52, in 1979-80. **Bobby Orr** changed the defenceman's job: he carried the puck up the ice himself, won the Norris Trophy eight years in a row and is still the only defenceman to lead the league in scoring.
 
-Bobby Orr: Revolutionized defence; famous flying goal won the 1970 Cup for Boston.
+**Mario Lemieux** won two Cups with Pittsburgh, came back from cancer treatment in 1993 and later bought the team. **Mark Messier** won six Cups and is the only player to captain two different teams to the Cup (Edmonton in 1990, the Rangers in 1994). **Steve Yzerman** captained Detroit for 20 seasons and three Cups, then built Tampa Bay's champions as general manager. **Joe Sakic** won two Cups and the 2002 Olympic gold, then built Colorado's 2022 champions the same way.
 
-Maurice Richard: "The Rocket," first to score 50 goals in 50 games; a Quebec cultural icon.
+## How it works
 
-Jean Béliveau: Elegant Canadiens captain who won 10 Cups as a player.
+Example: Orr's flying goal. On May 10, 1970, Boston led the Final 3-0 against St. Louis, and Game 4 went to overtime. Forty seconds in, Orr took a pass from Derek Sanderson in front of the net and scored, and as he did, a defenceman tripped him. The photo of Orr flying through the air, arms raised, is the most famous image in hockey. It also sums up his style: a defenceman who went to the net to score.
 
-## More to know
+## Watch out for
 
-Guy Lafleur: "The Flower," flashy star of Montreal's 1970s dynasty.
-
-Mark Messier: Six-time champion and the only captain to win Cups with two teams.
-
-Steve Yzerman: Detroit's long-time captain with three Cups, later a successful GM.
-
-Joe Sakic: Colorado captain with two Cups and the 2002 Olympic gold.
+Comparing eras is hard. Howe and Richard played when there were six teams and goalies wore no masks for most of their careers; Lemieux played through the high-scoring 1980s. Use each player's lead over his own peers, not raw totals.
 
 ## Questions
 
 Type: short
-Q: "Super Mario," who won two Cups with Pittsburgh while beating cancer, later the team's owner. Which player or legend is this?
-A: Mario Lemieux
-Choices: David Pastrňák ; Martin Brodeur
-
-Type: short
-Q: "Mr. Hockey," played until age 52 and held the scoring records before Gretzky. Which player or legend is this?
-A: Gordie Howe
-Choices: Sergei Bobrovsky ; Juuse Saros
-
-Type: short
-Q: Revolutionized defence, famous flying goal won the 1970 Cup for Boston. Which player or legend is this?
-A: Bobby Orr
-Choices: Artemi Panarin ; Miro Heiskanen
-
-Type: short
-Q: "The Rocket," first to score 50 goals in 50 games, a Quebec cultural icon. Which player or legend is this?
+Q: Who was the first player to score 50 goals in 50 games?
 A: Maurice Richard
-Choices: Kendall Coyne Schofield ; Jason Robertson
+Also: Rocket Richard ; Richard
+Choices: Gordie Howe ; Jean Béliveau ; Bobby Hull
+Why: Richard did it for Montreal in 1944-45.
 
 Type: short
-Q: Elegant Canadiens captain who won 10 Cups as a player. Which player or legend is this?
-A: Jean Béliveau
-Choices: Scotty Bowman ; Terry Sawchuk
+Q: Which player played his last NHL season at age 52?
+A: Gordie Howe
+Also: Howe
+Choices: Chris Chelios ; Jaromír Jágr ; Mark Messier
+Why: Howe played for Hartford in 1979-80.
 
 Type: short
-Q: "The Flower," flashy star of Montreal's 1970s dynasty. Which player or legend is this?
-A: Guy Lafleur
-Choices: Jarome Iginla ; Ken Dryden
+Q: Who is the only defenceman to lead the NHL in scoring?
+A: Bobby Orr
+Also: Orr
+Choices: Paul Coffey ; Ray Bourque ; Denis Potvin
+Why: Orr won the Art Ross Trophy twice, in 1970 and 1975.
 
 Type: short
-Q: Six-time champion and the only captain to win Cups with two teams. Which player or legend is this?
+Q: Who is the only player to captain two different teams to the Stanley Cup?
 A: Mark Messier
-Choices: Teemu Selänne ; Kendall Coyne Schofield
+Also: Messier
+Choices: Wayne Gretzky ; Steve Yzerman ; Joe Sakic
+Why: Edmonton in 1990 and the New York Rangers in 1994.
 
 Type: short
-Q: Detroit's long-time captain with three Cups, later a successful GM. Which player or legend is this?
-A: Steve Yzerman
-Choices: Roman Josi ; Daniel Sedin
+Q: How many Stanley Cups did Jean Béliveau win as a player?
+A: 10
+Also: ten
+Choices: 6 ; 8 ; 11
+Why: Henri Richard, Maurice's brother, holds the record with 11.
 
 Type: short
-Q: Colorado captain with two Cups and the 2002 Olympic gold. Which player or legend is this?
-A: Joe Sakic
-Choices: Jaromír Jágr ; Guy Lafleur
+Q: Against which team did Bobby Orr score his famous flying goal in 1970?
+A: The St. Louis Blues
+Also: St. Louis ; Blues
+Choices: The New York Rangers ; The Chicago Black Hawks ; The Montreal Canadiens
+Why: It won Game 4 in overtime and swept the Final.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mario Lemieux, Gordie Howe, Bobby Orr, Maurice Richard).
-Model: Mario Lemieux: "Super Mario," who won two Cups with Pittsburgh while beating cancer, later the team's owner. Gordie Howe: "Mr. Hockey," played until age 52 and held the scoring records before Gretzky. Bobby Orr: Revolutionized defence, famous flying goal won the 1970 Cup for Boston.
-
-Type: explain
-Q: Compare Mario Lemieux and Gordie Howe. What is each one, and what is the key difference between them?
-Model: Mario Lemieux: "Super Mario," who won two Cups with Pittsburgh while beating cancer, later the team's owner. Gordie Howe: "Mr. Hockey," played until age 52 and held the scoring records before Gretzky.
-
-Type: explain
-Q: Compare Bobby Orr and Maurice Richard. What is each one, and what is the key difference between them?
-Model: Bobby Orr: Revolutionized defence, famous flying goal won the 1970 Cup for Boston. Maurice Richard: "The Rocket," first to score 50 goals in 50 games, a Quebec cultural icon.
+Q: Why should you be careful comparing raw goal totals across eras?
+Model: Scoring levels changed a lot: the six-team era had different schedules and goalies without masks, while the 1980s were very high-scoring. A player's lead over his own peers is a fairer measure than his raw total.
+Why: The same number of goals means different things in different decades.

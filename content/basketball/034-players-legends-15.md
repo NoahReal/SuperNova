@@ -1,106 +1,79 @@
 ---
 id: players-legends-15
-title: Erik Spoelstra, Mike Krzyzewski and John Wooden
+title: Championship coaches in the NBA, college and Europe
 unit: players-legends
 visuals: cmap:Erik Spoelstra ; Mike Krzyzewski ; John Wooden ; Geno Auriemma ; Pat Summitt ; Dawn Staley ; Mark Daigneault ; Joe Mazzulla | map:Canada | links
 builds_on: players-legends-14
+sources: John Wooden, Wikipedia => https://en.wikipedia.org/wiki/John_Wooden ;; Mike Krzyzewski, Wikipedia => https://en.wikipedia.org/wiki/Mike_Krzyzewski ;; Geno Auriemma, Wikipedia => https://en.wikipedia.org/wiki/Geno_Auriemma ;; Željko Obradović, Wikipedia => https://en.wikipedia.org/wiki/%C5%BDeljko_Obradovi%C4%87
 ---
 
 ## Why it matters
 
 In this lesson: Erik Spoelstra, Mike Krzyzewski, John Wooden, Geno Auriemma, Pat Summitt, Dawn Staley, Mark Daigneault, Joe Mazzulla, Mike Brown, Nick Nurse and Željko Obradović.
 
+The best coaches win in different ways: some by teaching, some by building systems, some by managing stars. These are the most successful in every part of the game.
+
 ## The basic idea
 
-Erik Spoelstra: Miami coach with two titles, praised for adaptable tactics.
+College: **John Wooden**, the "Wizard of Westwood", won 10 titles in 12 years at UCLA. **Mike Krzyzewski**, "Coach K", won five at Duke and retired with the most wins in men's college history. **Geno Auriemma** has won 12 women's titles at UConn, the most of any coach. **Pat Summitt** won eight at Tennessee. **Dawn Staley** won Olympic gold as both a player and a coach, and three NCAA titles at South Carolina.
 
-Mike Krzyzewski: "Coach K," the winningest men's college coach ever at Duke.
+NBA: **Erik Spoelstra** won two titles with Miami and adapted his tactics year after year. **Nick Nurse** coached Toronto to its 2019 title and later coached Canada's national team. **Joe Mazzulla** won Boston's 2024 title in only his second season. **Mark Daigneault** won with Oklahoma City in 2025, and **Mike Brown** with the Knicks in 2026.
 
-John Wooden: UCLA's "Wizard of Westwood," 10 titles in 12 years.
+Europe: **Željko Obradović** has won the EuroLeague nine times with five different clubs, more than any other coach.
 
-Geno Auriemma: UConn women's coach with a record 12 national titles.
+## How it works
 
-Pat Summitt: Tennessee coach with eight titles who built women's college basketball.
+Example: Wooden's UCLA. From 1971 to 1974 his teams won 88 games in a row, a record that still stands; it ended at Notre Dame in January 1974. Wooden taught through details, starting the first practice of each season by showing players how to put on their socks and lace their shoes to prevent blisters. His idea was that small habits, repeated perfectly, add up to winning.
 
-Dawn Staley: South Carolina coach and Olympic champion as both player and coach.
+## Watch out for
 
-## More to know
-
-Mark Daigneault: Oklahoma City coach who won the 2025 title.
-
-Joe Mazzulla: Boston coach who won the 2024 title in his second season.
-
-Mike Brown: Knicks coach who led them to the 2026 title.
-
-Nick Nurse: Coached Toronto to the 2019 title and Canada's national team.
-
-Željko Obradović: Most successful EuroLeague coach ever with nine titles.
+College and pro coaching are different jobs. College coaches recruit teenagers and rebuild every few years; NBA coaches manage adults with big contracts. Few coaches succeed at both levels.
 
 ## Questions
 
 Type: short
-Q: Miami coach with two titles, praised for adaptable tactics. Which player or legend is this?
-A: Erik Spoelstra
-Choices: Cooper Flagg ; David Robinson
+Q: How many titles did John Wooden win at UCLA?
+A: 10
+Also: ten
+Choices: 7 ; 11 ; 12
+Why: Ten in 12 years, from 1964 to 1975.
 
 Type: short
-Q: "Coach K," the winningest men's college coach ever at Duke. Which player or legend is this?
-A: Mike Krzyzewski
-Choices: Napheesa Collier ; Kobe Bryant
-
-Type: short
-Q: UCLA's "Wizard of Westwood," 10 titles in 12 years. Which player or legend is this?
-A: John Wooden
-Choices: Vassilis Spanoulis ; Oscar Robertson
-
-Type: short
-Q: UConn women's coach with a record 12 national titles. Which player or legend is this?
+Q: Which coach has won the most women's NCAA titles?
 A: Geno Auriemma
-Choices: Steve Nash ; Sue Bird
+Also: Auriemma
+Choices: Pat Summitt ; Dawn Staley ; Tara VanDerveer
+Why: He has 12 at UConn.
 
 Type: short
-Q: Tennessee coach with eight titles who built women's college basketball. Which player or legend is this?
-A: Pat Summitt
-Choices: Ray Allen ; Mike Brown
-
-Type: short
-Q: South Carolina coach and Olympic champion as both player and coach. Which player or legend is this?
-A: Dawn Staley
-Choices: Natalie Achonwa ; Paige Bueckers
-
-Type: short
-Q: Oklahoma City coach who won the 2025 title. Which player or legend is this?
-A: Mark Daigneault
-Choices: Pat Riley ; Candace Parker
-
-Type: short
-Q: Boston coach who won the 2024 title in his second season. Which player or legend is this?
-A: Joe Mazzulla
-Choices: LaMelo Ball ; Elena Delle Donne
-
-Type: short
-Q: Knicks coach who led them to the 2026 title. Which player or legend is this?
+Q: Who coached the Knicks to the 2026 title?
 A: Mike Brown
-Choices: Kelly Olynyk ; Sheryl Swoopes
+Also: Brown
+Choices: Tom Thibodeau ; Erik Spoelstra ; Mitch Johnson
+Why: Brown was in his first season as Knicks coach.
 
 Type: short
-Q: Coached Toronto to the 2019 title and Canada's national team. Which player or legend is this?
+Q: How many EuroLeague titles has Željko Obradović won as a coach?
+A: Nine
+Also: 9
+Choices: Five ; Seven ; Eleven
+Why: With five different clubs.
+
+Type: short
+Q: How long was UCLA's record winning streak under Wooden?
+A: 88 games
+Also: 88
+Choices: 60 games ; 100 games ; 72 games
+Why: It ended at Notre Dame in 1974.
+
+Type: short
+Q: Who coached Toronto to the 2019 title?
 A: Nick Nurse
-Choices: Jaylen Brown ; Toni Kukoč
+Also: Nurse
+Choices: Dwane Casey ; Darko Rajaković ; Mike Budenholzer
+Why: Nurse later coached Canada's national team.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Erik Spoelstra, Mike Krzyzewski, John Wooden, Geno Auriemma).
-Model: Erik Spoelstra: Miami coach with two titles, praised for adaptable tactics. Mike Krzyzewski: "Coach K," the winningest men's college coach ever at Duke. John Wooden: UCLA's "Wizard of Westwood," 10 titles in 12 years.
-
-Type: explain
-Q: Compare Erik Spoelstra and Mike Krzyzewski. What is each one, and what is the key difference between them?
-Model: Erik Spoelstra: Miami coach with two titles, praised for adaptable tactics. Mike Krzyzewski: "Coach K," the winningest men's college coach ever at Duke.
-
-Type: explain
-Q: Compare John Wooden and Geno Auriemma. What is each one, and what is the key difference between them?
-Model: John Wooden: UCLA's "Wizard of Westwood," 10 titles in 12 years. Geno Auriemma: UConn women's coach with a record 12 national titles.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Nick Nurse ; Joe Mazzulla ; Mark Daigneault ; Mike Brown
-Why: Nick Nurse: 2019. Joe Mazzulla: 2024. Mark Daigneault: 2025. Mike Brown: 2026.
+Q: Why did Wooden start each season by teaching players how to put on their socks?
+Model: He believed small details done right every day add up to winning; badly fitted socks cause blisters, and blisters cost practice and games. The lesson was about habits as much as feet.
+Why: His teams won 10 titles in 12 years.

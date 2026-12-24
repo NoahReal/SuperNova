@@ -23,7 +23,7 @@ Body checking, hitting the puck carrier with your hip or shoulder, is legal in m
 
 A few numbers tell you most of what you need. A skater's plus-minus goes up by one when he's on the ice for an even-strength or short-handed goal for his team, and down by one when the other team scores that way while he's on the ice. Power-play goals don't count. For goalies, save percentage is the share of shots stopped, and goals-against average (GAA) is goals allowed per 60 minutes. A game where a goalie allows no goals is a shutout.
 
-Example: a goalie faces 30 shots and lets in 2. He stopped 28 of 30, a save percentage of .933. Over a full 60-minute game his GAA for that night is 2.00. A good NHL goalie finishes a season around .910 and under 2.80.
+Example: A goalie faces 30 shots and lets in 2. He stopped 28 of 30, a save percentage of .933. Over a full 60-minute game his GAA for that night is 2.00. A good NHL goalie finishes a season around .910 and under 2.80.
 
 ## Watch out for
 

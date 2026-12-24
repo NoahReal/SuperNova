@@ -1,116 +1,117 @@
 ---
 id: championships-11
-title: EuroLeague 2001, 2002 and 2003
+title: EuroLeague champions 2001 to 2016
 unit: championships
-visuals: cmap:EuroLeague 2001 ; EuroLeague 2002 ; EuroLeague 2003 ; EuroLeague 2004 ; EuroLeague 2005 ; EuroLeague 2006 ; EuroLeague 2007 ; EuroLeague 2008 | links
+visuals: cmap:Panathinaikos ; Maccabi Tel Aviv ; CSKA Moscow ; Olympiacos ; Real Madrid | links
 builds_on: championships-10
+sources: List of EuroLeague finals, Wikipedia => https://en.wikipedia.org/wiki/List_of_EuroLeague_finals ;; 2000–01 FIBA SuproLeague, Wikipedia => https://en.wikipedia.org/wiki/2000%E2%80%9301_FIBA_SuproLeague ;; 2012 EuroLeague Final Four, Wikipedia => https://en.wikipedia.org/wiki/2012_Euroleague_Final_Four
 ---
 
 ## Why it matters
 
-In this lesson: EuroLeague 2001, EuroLeague 2002, EuroLeague 2003, EuroLeague 2004, EuroLeague 2005, EuroLeague 2006, EuroLeague 2007, EuroLeague 2008, EuroLeague 2009, EuroLeague 2010, EuroLeague 2011, EuroLeague 2012, EuroLeague 2013, EuroLeague 2014, EuroLeague 2015 and EuroLeague 2016.
+In this lesson: Panathinaikos, Maccabi Tel Aviv, CSKA Moscow, Olympiacos and Real Madrid.
+
+These years made the EuroLeague what it is: a club competition run by the clubs themselves, ending in a Final Four weekend that sells out arenas across Europe.
 
 ## The basic idea
 
-EuroLeague 2001: Split season: two rival European leagues.
+In 2001 European club basketball split in two: FIBA ran the SuproLeague, won by **Maccabi Tel Aviv**, and the clubs ran their own EuroLeague, won by Virtus Bologna. The clubs' version won out, and it has run the top competition ever since.
 
-Who was the winner of EuroLeague 2002? Panathinaikos.
+**Panathinaikos**, coached by Željko Obradović, won five titles between 2000 and 2011. **Maccabi Tel Aviv** won in 2004, 2005 and 2014. **CSKA Moscow** won in 2006, 2008 and 2016. Barcelona won in 2003 and 2010, **Olympiacos** in 2012 and 2013, and **Real Madrid** in 2015.
 
-Who was the winner of EuroLeague 2003? Barcelona.
+## How it works
 
-Who was the winner of EuroLeague 2004? Maccabi Tel Aviv.
+Example: Olympiacos's 2012 final. Against CSKA Moscow in Istanbul, Olympiacos trailed by 19 points in the third quarter. Vassilis Spanoulis led the comeback, and with 0.7 seconds left Georgios Printezis hit a floater to win 62-61. Spanoulis was named Final Four MVP. Because the Final Four is single games, not a series, a team that's behind can't wait for the next night; that's why comebacks there are so famous.
 
-Who was the winner of EuroLeague 2005? Maccabi Tel Aviv.
+## Watch out for
 
-Who was the winner of EuroLeague 2006? CSKA Moscow.
+The 2001 season had two "European champions". Lists that show only one winner for 2001 usually mean Virtus Bologna's EuroLeague.
 
-Who was the winner of EuroLeague 2007? Panathinaikos.
+## The winners
 
-Who was the winner of EuroLeague 2008? CSKA Moscow.
+EuroLeague 2000: Panathinaikos.
 
-## More to know
+EuroLeague 2001: Virtus Bologna won the EuroLeague; Maccabi Tel Aviv won FIBA's rival SuproLeague.
 
-Who was the winner of EuroLeague 2009? Panathinaikos.
+EuroLeague 2002: Panathinaikos.
 
-Who was the winner of EuroLeague 2010? Barcelona.
+EuroLeague 2003: Barcelona.
 
-Who was the winner of EuroLeague 2011? Panathinaikos.
+EuroLeague 2004: Maccabi Tel Aviv.
 
-Who was the winner of EuroLeague 2012? Olympiacos.
+EuroLeague 2005: Maccabi Tel Aviv.
 
-Who was the winner of EuroLeague 2013? Olympiacos.
+EuroLeague 2006: CSKA Moscow.
 
-Who was the winner of EuroLeague 2014? Maccabi Tel Aviv.
+EuroLeague 2007: Panathinaikos.
 
-Who was the winner of EuroLeague 2015? Real Madrid.
+EuroLeague 2008: CSKA Moscow.
 
-Who was the winner of EuroLeague 2016? CSKA Moscow.
+EuroLeague 2009: Panathinaikos.
+
+EuroLeague 2010: Barcelona.
+
+EuroLeague 2011: Panathinaikos.
+
+EuroLeague 2012: Olympiacos.
+
+EuroLeague 2013: Olympiacos.
+
+EuroLeague 2014: Maccabi Tel Aviv.
+
+EuroLeague 2015: Real Madrid.
+
+EuroLeague 2016: CSKA Moscow.
 
 ## Questions
 
 Type: short
-Q: Split season: two rival European leagues. Which championship is this?
-A: EuroLeague 2001
-Choices: Phoenix Mercury ; NBA MVP (regular season) 2006-07
+Q: Why were there two European champions in 2001?
+A: European basketball had split into two rival competitions
+Also: two rival leagues ; a split between FIBA and the clubs
+Choices: The final was a tie ; The title was shared after a protest ; The final was played twice
+Why: FIBA's SuproLeague and the clubs' EuroLeague ran separately.
 
 Type: short
-Q: Who was the winner of EuroLeague 2002?
-A: Panathinaikos
-Choices: NBA MVP (regular season) 2015-16 ; NCAA women's basketball 2026
+Q: Who hit the winning shot in the 2012 EuroLeague final?
+A: Georgios Printezis
+Also: Printezis
+Choices: Vassilis Spanoulis ; Kostas Papanikolaou ; Theodoros Papaloukas
+Why: Olympiacos came back from 19 down to win 62-61.
 
 Type: short
-Q: Who was the winner of EuroLeague 2004?
-A: Maccabi Tel Aviv
-Choices: NBA Finals 1951 ; Houston Comets
+Q: How many EuroLeague titles did Panathinaikos win between 2000 and 2011?
+A: Five
+Also: 5
+Choices: Three ; Four ; Seven
+Why: 2000, 2002, 2007, 2009 and 2011.
 
 Type: short
-Q: Who was the winner of EuroLeague 2005?
-A: Maccabi Tel Aviv
-Choices: NBA MVP (regular season) 2013-14 ; NCAA men's basketball (March Madness) 2013
-
-Type: short
-Q: Who was the winner of EuroLeague 2007?
-A: Panathinaikos
-Choices: Florida ; NBA Finals 1966
-
-Type: short
-Q: Who was the winner of EuroLeague 2009?
-A: Panathinaikos
-Choices: NBA Finals 2011 ; Baylor
-
-Type: short
-Q: Who was the winner of EuroLeague 2010?
-A: Barcelona
-Choices: NBA Finals 1988 ; Milwaukee Bucks
-
-Type: short
-Q: Who was the winner of EuroLeague 2012?
+Q: Which club won back-to-back titles in 2012 and 2013?
 A: Olympiacos
-Choices: Maccabi Tel Aviv ; NCAA women's basketball 2021
+Choices: Panathinaikos ; CSKA Moscow ; Real Madrid
+Why: Spanoulis was Final Four MVP both years.
 
 Type: short
-Q: Who was the winner of EuroLeague 2013?
-A: Olympiacos
-Choices: NCAA men's basketball (March Madness) 2012 ; NBA Finals 1972
+Q: Which club won in 2004, 2005 and 2014?
+A: Maccabi Tel Aviv
+Also: Maccabi
+Choices: Barcelona ; CSKA Moscow ; Partizan Belgrade
+Why: Its 2014 win was a big upset over Real Madrid.
 
 Type: short
-Q: Who was the winner of EuroLeague 2015?
-A: Real Madrid
-Choices: NBA Finals 2008 ; NCAA women's basketball 2023
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (EuroLeague 2001, EuroLeague 2002, EuroLeague 2003, EuroLeague 2004).
-Model: EuroLeague 2001: Split season: two rival European leagues. Who was the winner of EuroLeague 2002? Panathinaikos. Who was the winner of EuroLeague 2003? Barcelona.
-
-Type: explain
-Q: Compare EuroLeague 2001 and EuroLeague 2002. What is each one, and what is the key difference between them?
-Model: EuroLeague 2001: Split season: two rival European leagues. Who was the winner of EuroLeague 2002? Panathinaikos.
-
-Type: explain
-Q: Compare EuroLeague 2003 and EuroLeague 2004. What is each one, and what is the key difference between them?
-Model: Who was the winner of EuroLeague 2003? Barcelona. Who was the winner of EuroLeague 2004? Maccabi Tel Aviv.
+Q: Who coached Panathinaikos's titles?
+A: Željko Obradović
+Also: Obradović ; Obradovic
+Choices: Ettore Messina ; Šarūnas Jasikevičius ; Pablo Laso
+Why: He has a record nine EuroLeague titles as a coach.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: EuroLeague 2001 ; EuroLeague 2002 ; EuroLeague 2003 ; EuroLeague 2004 ; EuroLeague 2005
-Why: EuroLeague 2001: 2001. EuroLeague 2002: 2002. EuroLeague 2003: 2003. EuroLeague 2004: 2004. EuroLeague 2005: 2005.
+Q: Put these champions in order, earliest first.
+Items: Barcelona's first title ; CSKA Moscow's first in this era ; Olympiacos's 62-61 comeback ; Real Madrid's 2015 title
+Why: 2003, 2006, 2012, 2015.
+
+Type: explain
+Q: Why are comebacks in the EuroLeague Final Four so dramatic?
+Model: The Final Four is decided by single games, not a series, so a team that falls behind has no second chance. Every lead has to be erased that night, which makes late comebacks rare and memorable.
+Why: Olympiacos's 2012 comeback from 19 down is a famous example.

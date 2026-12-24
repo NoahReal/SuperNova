@@ -1,89 +1,71 @@
 ---
 id: teams-1
-title: Boston Celtics, Los Angeles Lakers and Golden State Warriors
+title: Celtics, Lakers, Warriors and the NBA's great franchises
 unit: teams
 visuals: cmap:Boston Celtics ; Los Angeles Lakers ; Golden State Warriors ; Chicago Bulls ; San Antonio Spurs ; New York Knicks ; Miami Heat ; Oklahoma City Thunder | links
+sources: List of NBA champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_NBA_champions ;; Knicks win 2026 NBA Finals, NBA.com => https://www.nba.com/news/4-takeaways-knicks-spurs-game-5 ;; Boston Celtics, Wikipedia => https://en.wikipedia.org/wiki/Boston_Celtics ;; Oklahoma City Thunder, Wikipedia => https://en.wikipedia.org/wiki/Oklahoma_City_Thunder
 ---
 
 ## Why it matters
 
 In this lesson: Boston Celtics, Los Angeles Lakers, Golden State Warriors, Chicago Bulls, San Antonio Spurs, New York Knicks, Miami Heat and Oklahoma City Thunder.
 
+A handful of franchises own most of the NBA's history. Knowing them helps you follow any argument about the greatest teams, and explains why the 2026 title meant so much to New York.
+
 ## The basic idea
 
-Boston Celtics: The NBA's most decorated franchise with 18 titles, including the Bill Russell dynasty of 11 in 13 years. Won again in 2024.
+The **Boston Celtics** have the most titles, 18, including 11 in 13 seasons with Bill Russell (1957 to 1969) and the latest in 2024. The **Los Angeles Lakers** have 17, with Magic Johnson, Kareem Abdul-Jabbar, Shaquille O'Neal, Kobe Bryant and LeBron James. The **Chicago Bulls** won six in the 1990s with Michael Jordan, in two three-peats. The **Golden State Warriors** won four between 2015 and 2022 by building around Stephen Curry's three-point shooting. The **San Antonio Spurs** won five with Tim Duncan and coach Gregg Popovich, and reached the 2026 Finals with Victor Wembanyama.
 
-Los Angeles Lakers: Glamour franchise with 17 titles, home of Magic, Kareem, Shaq, Kobe and LeBron.
+The **Miami Heat** have three titles, two with LeBron James (2012, 2013). The **Oklahoma City Thunder**, who were the Seattle SuperSonics until 2008, won in 2025 behind Shai Gilgeous-Alexander. The **New York Knicks** won in 1970 and 1973, then waited 53 years.
 
-Golden State Warriors: Revolutionized the game with three-point shooting under Steph Curry, winning four titles from 2015 to 2022.
+## How it works
 
-Chicago Bulls: Michael Jordan's team, which won six titles in two three-peats in the 1990s.
+Example: The 2026 Finals. The Knicks met a 62-win Spurs team led by Wembanyama. New York won the first two games by a combined 11 points, lost Game 3, and then came back from 29 points down to win Game 4 107-106. In Game 5 in San Antonio they trailed by seven going into the fourth quarter. Jalen Brunson scored 13 straight points and finished with 45, and the Knicks won 94-90 to take the series 4-1. A franchise that had played in Madison Square Garden through five decades without a title finally had one.
 
-## More to know
+## Watch out for
 
-San Antonio Spurs: Model franchise that won five titles with Tim Duncan and Gregg Popovich. Reached the 2026 Finals behind Victor Wembanyama.
-
-New York Knicks: Madison Square Garden's team, which ended a 53-year title drought by beating the Spurs in the 2026 Finals behind Jalen Brunson.
-
-Miami Heat: Three-time champions with a famously tough "Heat Culture," including LeBron's two titles in Miami.
-
-Oklahoma City Thunder: Young powerhouse built around Shai Gilgeous-Alexander that won the 2025 title. Formerly the Seattle SuperSonics.
+Titles aren't evenly spread. Boston and the Lakers alone have 35 of the NBA's 80 championships, so "most successful" lists are dominated by them even when other teams have been better in recent years.
 
 ## Questions
 
 Type: short
-Q: The NBA's most decorated franchise with 18 titles, including the Bill Russell dynasty of 11 in 13 years. Won again in 2024. Which team is this?
-A: Boston Celtics
-Choices: Partizan Belgrade ; ASVEL
+Q: Which franchise has won the most NBA titles?
+A: The Boston Celtics
+Also: Boston ; Celtics
+Choices: The Los Angeles Lakers ; The Chicago Bulls ; The Golden State Warriors
+Why: Boston has 18, one more than the Lakers.
 
 Type: short
-Q: Glamour franchise with 17 titles, home of Magic, Kareem, Shaq, Kobe and LeBron. Which team is this?
-A: Los Angeles Lakers
-Choices: San Antonio Spurs ; Maccabi Tel Aviv
+Q: Who won the 2026 NBA title?
+A: The New York Knicks
+Also: New York ; Knicks
+Choices: The San Antonio Spurs ; The Oklahoma City Thunder ; The Boston Celtics
+Why: The Knicks beat the Spurs 4-1 for their first title since 1973.
 
 Type: short
-Q: Revolutionized the game with three-point shooting under Steph Curry, winning four titles from 2015 to 2022. Which team is this?
-A: Golden State Warriors
-Choices: Indiana Hoosiers ; Atlanta Hawks
+Q: The Oklahoma City Thunder used to be which team?
+A: The Seattle SuperSonics
+Also: Seattle SuperSonics ; SuperSonics ; Sonics
+Choices: The Vancouver Grizzlies ; The New Jersey Nets ; The Kansas City Kings
+Why: The team moved to Oklahoma City in 2008.
 
 Type: short
-Q: Michael Jordan's team, which won six titles in two three-peats in the 1990s. Which team is this?
-A: Chicago Bulls
-Choices: Los Angeles Sparks ; UConn Huskies (men)
+Q: How many titles did the Celtics win with Bill Russell?
+A: 11
+Also: eleven
+Choices: 8 ; 6 ; 17
+Why: Eleven in 13 seasons, from 1957 to 1969.
 
 Type: short
-Q: Model franchise that won five titles with Tim Duncan and Gregg Popovich. Reached the 2026 Finals behind Victor Wembanyama. Which team is this?
-A: San Antonio Spurs
-Choices: ASVEL ; Chicago Sky
+Q: How many points did Jalen Brunson score in the game that clinched the 2026 title?
+A: 45
+Also: forty-five
+Choices: 30 ; 38 ; 51
+Why: He scored 13 straight in the fourth quarter of a 94-90 win.
 
 Type: short
-Q: Madison Square Garden's team, which ended a 53-year title drought by beating the Spurs in the 2026 Finals behind Jalen Brunson. Which team is this?
-A: New York Knicks
-Choices: Montréal Alliance ; Seattle SuperSonics
-
-Type: short
-Q: Three-time champions with a famously tough "Heat Culture," including LeBron's two titles in Miami. Which team is this?
-A: Miami Heat
-Choices: Washington Mystics ; Dallas Wings
-
-Type: short
-Q: Young powerhouse built around Shai Gilgeous-Alexander that won the 2025 title. Formerly the Seattle SuperSonics. Which team is this?
-A: Oklahoma City Thunder
-Choices: Villanova Wildcats ; Toronto Tempo
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Boston Celtics, Los Angeles Lakers, Golden State Warriors, Chicago Bulls).
-Model: Boston Celtics: The NBA's most decorated franchise with 18 titles, including the Bill Russell dynasty of 11 in 13 years. Won again in 2024. Los Angeles Lakers: Glamour franchise with 17 titles, home of Magic, Kareem, Shaq, Kobe and LeBron. Golden State Warriors: Revolutionized the game with three-point shooting under Steph Curry, winning four titles from 2015 to 2022.
-
-Type: explain
-Q: Compare Boston Celtics and Los Angeles Lakers. What is each one, and what is the key difference between them?
-Model: Boston Celtics: The NBA's most decorated franchise with 18 titles, including the Bill Russell dynasty of 11 in 13 years. Won again in 2024. Los Angeles Lakers: Glamour franchise with 17 titles, home of Magic, Kareem, Shaq, Kobe and LeBron.
-
-Type: explain
-Q: Compare Golden State Warriors and Chicago Bulls. What is each one, and what is the key difference between them?
-Model: Golden State Warriors: Revolutionized the game with three-point shooting under Steph Curry, winning four titles from 2015 to 2022. Chicago Bulls: Michael Jordan's team, which won six titles in two three-peats in the 1990s.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Golden State Warriors ; Boston Celtics ; Oklahoma City Thunder ; San Antonio Spurs
-Why: Golden State Warriors: 2015. Boston Celtics: 2024. Oklahoma City Thunder: 2025. San Antonio Spurs: 2026.
+Q: Which team won four titles between 2015 and 2022?
+A: The Golden State Warriors
+Also: Golden State ; Warriors
+Choices: The Cleveland Cavaliers ; The Toronto Raptors ; The Miami Heat
+Why: Stephen Curry's shooting changed how teams play.

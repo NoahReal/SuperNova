@@ -1,85 +1,74 @@
 ---
 id: teams-5
-title: Minnesota Lynx, Seattle Storm and Phoenix Mercury
+title: The WNBA's great teams: Lynx, Storm, Mercury and Fever
 unit: teams
 visuals: cmap:Minnesota Lynx ; Seattle Storm ; Phoenix Mercury ; Indiana Fever ; Chicago Sky ; Connecticut Sun ; Atlanta Dream ; Dallas Wings | links
 builds_on: teams-4
+sources: Women's National Basketball Association, Wikipedia => https://en.wikipedia.org/wiki/Women%27s_National_Basketball_Association ;; Minnesota Lynx, Wikipedia => https://en.wikipedia.org/wiki/Minnesota_Lynx ;; Connecticut Sun, Wikipedia => https://en.wikipedia.org/wiki/Connecticut_Sun ;; WNBA champions list, NBC => https://www.nbcnewyork.com/wnba/wnba-teams-most-championships-list-title-winners/6559376/
 ---
 
 ## Why it matters
 
 In this lesson: Minnesota Lynx, Seattle Storm, Phoenix Mercury, Indiana Fever, Chicago Sky, Connecticut Sun, Atlanta Dream and Dallas Wings.
 
+The WNBA turned 30 in 2026 and is more popular than it has ever been. Its history is short enough to learn in one sitting, and these are the teams that shaped it.
+
 ## The basic idea
 
-Minnesota Lynx: Four-time champions in the 2010s with Maya Moore and Lindsay Whalen, now led by Napheesa Collier.
+The **Minnesota Lynx** and **Seattle Storm** have four titles each. Minnesota's came in 2011, 2013, 2015 and 2017 with Maya Moore, Lindsay Whalen, Seimone Augustus and Sylvia Fowles; Napheesa Collier leads them now. Seattle won with Sue Bird across 16 years (2004 to 2020), the last two with Breanna Stewart. The **Phoenix Mercury** won three, all with Diana Taurasi.
 
-Seattle Storm: Four-time champions with Sue Bird and Breanna Stewart.
+The **Indiana Fever** won in 2012, then drafted Caitlin Clark first in 2024 and became the league's biggest draw. The **Chicago Sky** won in 2021. The **Dallas Wings** drafted Paige Bueckers first in 2025.
 
-Phoenix Mercury: Diana Taurasi's team, three-time champions.
+Two teams have never won. The **Connecticut Sun** have been one of the most consistent teams in the league and have lost four Finals. The **Atlanta Dream** reached the 2026 Finals and lost Game 7 to Golden State, and are now 0-4 in Finals.
 
-Indiana Fever: Caitlin Clark's team, which turned into the league's biggest draw.
+## How it works
 
-## More to know
+Example: Why Minnesota's run counts as a dynasty. A dynasty means winning repeatedly with the same core. From 2011 to 2017 the Lynx reached the Finals six times in seven seasons and won four, with the same four stars and coach Cheryl Reeve. In a 12-team league with a draft and a salary cap designed to spread talent, keeping a core together that long is rare.
 
-Chicago Sky: Won the 2021 title with Candace Parker; Angel Reese's team.
+## Watch out for
 
-Connecticut Sun: Consistent contender that has reached multiple Finals without winning.
-
-Atlanta Dream: Eastern contender, three-time Finals participants.
-
-Dallas Wings: Drafted Paige Bueckers first overall in 2025.
+The WNBA season runs in the summer, from May to September or October, so a "2025 season" title is won in the autumn of 2025, unlike the NBA, whose seasons span two calendar years.
 
 ## Questions
 
 Type: short
-Q: Four-time champions in the 2010s with Maya Moore and Lindsay Whalen, now led by Napheesa Collier. Which team is this?
-A: Minnesota Lynx
-Choices: Dallas Wings ; San Antonio Spurs
+Q: Which two WNBA teams have four titles each?
+A: The Minnesota Lynx and the Seattle Storm
+Also: Lynx and Storm ; Minnesota and Seattle ; Seattle and Minnesota
+Choices: The Phoenix Mercury and the Las Vegas Aces ; The Houston Comets and the Los Angeles Sparks ; The Chicago Sky and the Indiana Fever
+Why: The Houston Comets also have four, but that team folded in 2008.
 
 Type: short
-Q: Four-time champions with Sue Bird and Breanna Stewart. Which team is this?
-A: Seattle Storm
-Choices: Milwaukee Bucks ; Los Angeles Lakers
+Q: Which team drafted Caitlin Clark first in 2024?
+A: The Indiana Fever
+Also: Indiana ; Fever
+Choices: The Dallas Wings ; The Chicago Sky ; The Los Angeles Sparks
+Why: Clark made the Fever the league's biggest draw.
 
 Type: short
-Q: Diana Taurasi's team, three-time champions. Which team is this?
-A: Phoenix Mercury
-Choices: Guangdong Southern Tigers ; Toronto Tempo
+Q: Which player did Dallas draft first in 2025?
+A: Paige Bueckers
+Also: Bueckers
+Choices: Juju Watkins ; Angel Reese ; Aliyah Boston
+Why: Bueckers had just won the NCAA title with UConn.
 
 Type: short
-Q: Caitlin Clark's team, which turned into the league's biggest draw. Which team is this?
-A: Indiana Fever
-Choices: Toronto Tempo ; Georgetown Hoyas
+Q: Who won all three of Phoenix's titles?
+A: Diana Taurasi
+Also: Taurasi
+Choices: Brittney Griner ; Candace Parker ; Cappie Pondexter
+Why: Phoenix won in 2007, 2009 and 2014.
 
 Type: short
-Q: Won the 2021 title with Candace Parker, Angel Reese's team. Which team is this?
-A: Chicago Sky
-Choices: Portland Fire ; Harlem Globetrotters
+Q: When is the WNBA season played?
+A: In the summer, from May into the autumn
+Also: summer ; May to September
+Choices: From October to June ; In the winter only ; All year round
+Why: So a WNBA title is won in the same calendar year the season starts.
 
 Type: short
-Q: Consistent contender that has reached multiple Finals without winning. Which team is this?
-A: Connecticut Sun
-Choices: Tennessee Lady Vols ; Sydney Kings
-
-Type: short
-Q: Eastern contender, three-time Finals participants. Which team is this?
-A: Atlanta Dream
-Choices: Detroit Pistons ; Seattle Storm
-
-Type: short
-Q: Drafted Paige Bueckers first overall in 2025. Which team is this?
-A: Dallas Wings
-Choices: Connecticut Sun ; Gonzaga Bulldogs
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Minnesota Lynx, Seattle Storm, Phoenix Mercury, Indiana Fever).
-Model: Minnesota Lynx: Four-time champions in the 2010s with Maya Moore and Lindsay Whalen, now led by Napheesa Collier. Seattle Storm: Four-time champions with Sue Bird and Breanna Stewart. Phoenix Mercury: Diana Taurasi's team, three-time champions.
-
-Type: explain
-Q: Compare Minnesota Lynx and Seattle Storm. What is each one, and what is the key difference between them?
-Model: Minnesota Lynx: Four-time champions in the 2010s with Maya Moore and Lindsay Whalen, now led by Napheesa Collier. Seattle Storm: Four-time champions with Sue Bird and Breanna Stewart.
-
-Type: explain
-Q: Compare Phoenix Mercury and Indiana Fever. What is each one, and what is the key difference between them?
-Model: Phoenix Mercury: Diana Taurasi's team, three-time champions. Indiana Fever: Caitlin Clark's team, which turned into the league's biggest draw.
+Q: How many Finals have the Atlanta Dream lost?
+A: Four
+Also: 4
+Choices: One ; Two ; Six
+Why: Their latest loss was in Game 7 of the 2026 Finals.

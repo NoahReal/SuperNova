@@ -1,107 +1,78 @@
 ---
 id: players-legends-1
-title: LeBron James, Stephen Curry and Kevin Durant
+title: LeBron, Curry, Jokić, Gilgeous-Alexander and today's best
 unit: players-legends
 visuals: cmap:LeBron James ; Stephen Curry ; Kevin Durant ; Nikola Jokić ; Giannis Antetokounmpo ; Shai Gilgeous-Alexander ; Victor Wembanyama ; Luka Dončić | links
+sources: LeBron James, Wikipedia => https://en.wikipedia.org/wiki/LeBron_James ;; Shai Gilgeous-Alexander wins second MVP, Thunder => https://www.nba.com/thunder/news/release-sgamvp2-260517 ;; NBA Most Valuable Player, Wikipedia => https://en.wikipedia.org/wiki/NBA_Most_Valuable_Player_Award ;; Victor Wembanyama, Wikipedia => https://en.wikipedia.org/wiki/Victor_Wembanyama
 ---
 
 ## Why it matters
 
 In this lesson: LeBron James, Stephen Curry, Kevin Durant, Nikola Jokić, Giannis Antetokounmpo, Shai Gilgeous-Alexander, Victor Wembanyama, Luka Dončić, Jayson Tatum, Jaylen Brown, Joel Embiid and Anthony Edwards.
 
+These are the names in every NBA conversation right now. Between them they have won every MVP award since 2019 and most of the recent titles.
+
 ## The basic idea
 
-LeBron James: The NBA's all-time leading scorer and a four-time champion with three franchises. Still playing into his 40s.
+**LeBron James** passed Kareem Abdul-Jabbar in 2023 to become the NBA's all-time leading scorer and has won four titles with three teams. **Stephen Curry** is the greatest shooter ever and won four titles with Golden State. **Kevin Durant**, a seven-footer who handles the ball like a guard, was Finals MVP twice.
 
-Stephen Curry: The greatest shooter ever, who transformed basketball with the three-pointer and won four titles with Golden State.
+The MVPs: **Giannis Antetokounmpo** (2019, 2020), **Nikola Jokić** (2021, 2022, 2024), **Joel Embiid** (2023) and **Shai Gilgeous-Alexander**, from Hamilton, Ontario (2025, 2026). Jokić is a Serbian centre who passes like a point guard; Giannis, the "Greek Freak", won the 2021 title with Milwaukee.
 
-Kevin Durant: Seven-foot scorer with a guard's skills, two-time Finals MVP with Golden State.
+The next wave: **Victor Wembanyama**, a 7-foot-4 Frenchman, won Defensive Player of the Year in 2026 and led San Antonio to the Finals. **Luka Dončić** was traded from Dallas to the Lakers in 2025. **Jayson Tatum** and **Jaylen Brown** won Boston's 2024 title, with Brown as Finals MVP, and **Anthony Edwards** of Minnesota was the 2026 All-Star MVP.
 
-Nikola Jokić: Serbian passing genius and three-time MVP who led Denver to the 2023 title.
+## How it works
 
-Giannis Antetokounmpo: "The Greek Freak," two-time MVP who won the 2021 title with Milwaukee.
+Example: Gilgeous-Alexander's 2025-26 season. He averaged 31.1 points while making 55% of his shots, led the 64-win Thunder to the best record for a second year, and won the MVP vote with 83 of 100 first-place votes. That made him the 14th player to win back-to-back MVPs, and he and Steve Nash are the only Canadians to win it, each twice.
 
-Shai Gilgeous-Alexander: Canadian guard from Hamilton who won the 2025 MVP and Finals MVP with Oklahoma City.
+## Watch out for
 
-## More to know
-
-Victor Wembanyama: 7-foot-4 French phenom with guard skills and record-setting shot-blocking; led the Spurs to the 2026 Finals.
-
-Luka Dončić: Slovenian playmaking wizard whose shock trade from Dallas to the Lakers in 2025 stunned the league.
-
-Jayson Tatum: Boston's star forward who led the Celtics to the 2024 title.
-
-Jaylen Brown: Celtics wing who won the 2024 Finals MVP.
-
-Joel Embiid: Cameroonian center and 2023 MVP, the face of Philadelphia when healthy.
-
-Anthony Edwards: Explosive Minnesota scorer and one of the NBA's most marketable young stars.
+The MVP is a regular-season award voted on by media. It says nothing about the playoffs: Gilgeous-Alexander won it in 2026, but the Knicks won the title.
 
 ## Questions
 
 Type: short
-Q: The NBA's all-time leading scorer and a four-time champion with three franchises. Still playing into his 40s. Which player or legend is this?
+Q: Who is the NBA's all-time leading scorer?
 A: LeBron James
-Choices: Peja Stojaković ; Dillon Brooks
+Also: LeBron ; James
+Choices: Kareem Abdul-Jabbar ; Michael Jordan ; Karl Malone
+Why: He passed Kareem in February 2023.
 
 Type: short
-Q: The greatest shooter ever, who transformed basketball with the three-pointer and won four titles with Golden State. Which player or legend is this?
-A: Stephen Curry
-Choices: Mark Daigneault ; Nikola Jokić
+Q: Who won the NBA MVP in both 2025 and 2026?
+A: Shai Gilgeous-Alexander
+Also: SGA ; Gilgeous-Alexander
+Choices: Nikola Jokić ; Victor Wembanyama ; Giannis Antetokounmpo
+Why: He was the 14th player to win it two years in a row.
 
 Type: short
-Q: Seven-foot scorer with a guard's skills, two-time Finals MVP with Golden State. Which player or legend is this?
-A: Kevin Durant
-Choices: Kawhi Leonard ; Isiah Thomas
+Q: Which two Canadians have won the NBA MVP?
+A: Steve Nash and Shai Gilgeous-Alexander
+Also: Nash and Gilgeous-Alexander ; SGA and Steve Nash
+Choices: Andrew Wiggins and Jamal Murray ; Steve Nash and Rick Fox ; Jamal Murray and Gilgeous-Alexander
+Why: Each won it twice.
 
 Type: short
-Q: Serbian passing genius and three-time MVP who led Denver to the 2023 title. Which player or legend is this?
-A: Nikola Jokić
-Choices: Russell Westbrook ; Shaquille O'Neal
+Q: How many MVP awards has Nikola Jokić won?
+A: Three
+Also: 3
+Choices: Two ; One ; Four
+Why: 2021, 2022 and 2024.
 
 Type: short
-Q: "The Greek Freak," two-time MVP who won the 2021 title with Milwaukee. Which player or legend is this?
-A: Giannis Antetokounmpo
-Choices: Juan Carlos Navarro ; Isiah Thomas
-
-Type: short
-Q: 7-foot-4 French phenom with guard skills and record-setting shot-blocking, led the Spurs to the 2026 Finals. Which player or legend is this?
-A: Victor Wembanyama
-Choices: Sheryl Swoopes ; LeBron James
-
-Type: short
-Q: Slovenian playmaking wizard whose shock trade from Dallas to the Lakers in 2025 stunned the league. Which player or legend is this?
-A: Luka Dončić
-Choices: Ray Allen ; Caitlin Clark
-
-Type: short
-Q: Boston's star forward who led the Celtics to the 2024 title. Which player or legend is this?
-A: Jayson Tatum
-Choices: Toni Kukoč ; Anthony Edwards
-
-Type: short
-Q: Celtics wing who won the 2024 Finals MVP. Which player or legend is this?
+Q: Who won the 2024 Finals MVP for Boston?
 A: Jaylen Brown
-Choices: Joel Embiid ; Bob Cousy
+Also: Brown
+Choices: Jayson Tatum ; Jrue Holiday ; Derrick White
+Why: Tatum and Brown were Boston's two stars.
 
 Type: short
-Q: Cameroonian center and 2023 MVP, the face of Philadelphia when healthy. Which player or legend is this?
-A: Joel Embiid
-Choices: Arvydas Sabonis ; Tristan Thompson
+Q: Which player won Defensive Player of the Year in 2026?
+A: Victor Wembanyama
+Also: Wembanyama ; Wemby
+Choices: Rudy Gobert ; Evan Mobley ; Jaren Jackson Jr.
+Why: He also led San Antonio to the 2026 Finals.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (LeBron James, Stephen Curry, Kevin Durant, Nikola Jokić).
-Model: LeBron James: The NBA's all-time leading scorer and a four-time champion with three franchises. Still playing into his 40s. Stephen Curry: The greatest shooter ever, who transformed basketball with the three-pointer and won four titles with Golden State. Kevin Durant: Seven-foot scorer with a guard's skills, two-time Finals MVP with Golden State.
-
-Type: explain
-Q: Compare LeBron James and Stephen Curry. What is each one, and what is the key difference between them?
-Model: LeBron James: The NBA's all-time leading scorer and a four-time champion with three franchises. Still playing into his 40s. Stephen Curry: The greatest shooter ever, who transformed basketball with the three-pointer and won four titles with Golden State.
-
-Type: explain
-Q: Compare Kevin Durant and Nikola Jokić. What is each one, and what is the key difference between them?
-Model: Kevin Durant: Seven-foot scorer with a guard's skills, two-time Finals MVP with Golden State. Nikola Jokić: Serbian passing genius and three-time MVP who led Denver to the 2023 title.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Giannis Antetokounmpo ; Nikola Jokić ; Jayson Tatum ; Shai Gilgeous-Alexander ; Victor Wembanyama
-Why: Giannis Antetokounmpo: 2021. Nikola Jokić: 2023. Jayson Tatum: 2024. Shai Gilgeous-Alexander: 2025. Victor Wembanyama: 2026.
+Q: Why can a player win MVP in a season his team doesn't win the title?
+Model: The MVP is voted on after the regular season and judges the whole 82-game season, before the playoffs are played. The title depends on four playoff rounds and the whole team.
+Why: Gilgeous-Alexander won the 2026 MVP, but the Knicks won the title.

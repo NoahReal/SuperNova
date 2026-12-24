@@ -1,106 +1,106 @@
 ---
 id: championships-6
-title: Stanley Cup (NHL) 1996-97, 1997-98 and 1998-99
+title: Stanley Cups 1997 to 2007: Detroit, New Jersey and the lockout
 unit: championships
-visuals: cmap:Stanley Cup (NHL) 1996-97 ; Stanley Cup (NHL) 1997-98 ; Stanley Cup (NHL) 1998-99 ; Stanley Cup (NHL) 1999-00 ; Stanley Cup (NHL) 2000-01 ; Stanley Cup (NHL) 2001-02 ; Stanley Cup (NHL) 2002-03 ; Stanley Cup (NHL) 2003-04 | links
+visuals: cmap:Detroit Red Wings ; New Jersey Devils ; Brett Hull ; lockout ; salary cap | links
 builds_on: championships-5
+sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions ;; 2004–05 NHL lockout, Wikipedia => https://en.wikipedia.org/wiki/2004%E2%80%9305_NHL_lockout ;; 1999 Stanley Cup Final, Wikipedia => https://en.wikipedia.org/wiki/1999_Stanley_Cup_Final
 ---
 
 ## Why it matters
 
-In this lesson: Stanley Cup (NHL) 1996-97, Stanley Cup (NHL) 1997-98, Stanley Cup (NHL) 1998-99, Stanley Cup (NHL) 1999-00, Stanley Cup (NHL) 2000-01, Stanley Cup (NHL) 2001-02, Stanley Cup (NHL) 2002-03, Stanley Cup (NHL) 2003-04, Stanley Cup (NHL) 2004-05, Stanley Cup (NHL) 2005-06 and Stanley Cup (NHL) 2006-07.
+In this lesson: Detroit Red Wings, New Jersey Devils, Brett Hull, lockout and salary cap.
+
+This decade had the lowest-scoring hockey in modern times and the only year without a Stanley Cup champion since 1919. The salary cap that shapes today's NHL came out of it.
 
 ## The basic idea
 
-Stanley Cup (NHL) 1996-97: Conn Smythe (playoff MVP): Mike Vernon.
+**Detroit** won three Cups in six years (1997, 1998, 2002), with Steve Yzerman, Nicklas Lidström and coach Scotty Bowman. **New Jersey** also won three in nine years (1995, 2000, 2003) with Martin Brodeur and a defensive system called the trap. **Colorado** won again in 2001, and Ray Bourque finally lifted the Cup. **Dallas** won in 1999 on Brett Hull's triple-overtime goal.
 
-Stanley Cup (NHL) 1997-98: Conn Smythe (playoff MVP): Steve Yzerman.
+Then the league stopped. The owners locked out the players for the whole **2004-05** season to force a salary cap, and no Cup was awarded. When play resumed, new rules opened up the game, and three teams that had never won took the next three titles: **Tampa Bay** (2004, just before the lockout), **Carolina** (2006) and **Anaheim** (2007).
 
-Stanley Cup (NHL) 1998-99: Conn Smythe (playoff MVP): Joe Nieuwendyk.
+## How it works
 
-Stanley Cup (NHL) 1999-00: Conn Smythe (playoff MVP): Scott Stevens.
+Example: The salary cap. Before 2005, rich teams could spend far more than poor ones; in 2003-04 the highest payrolls were more than three times the lowest. The cap set a maximum (and a minimum) that every team must stay within. In 2005-06 the cap was US$39 million per team. With spending more equal, it got harder to keep a dynasty together: no team has won three Cups in a row since the cap began, and only three have won two in a row: Pittsburgh (2016, 2017), Tampa Bay (2020, 2021) and Florida (2024, 2025).
 
-Who was the winner of Stanley Cup (NHL) 2000-01? Colorado Avalanche.
+## Watch out for
 
-Stanley Cup (NHL) 2001-02: Conn Smythe (playoff MVP): Nicklas Lidström.
+Brett Hull's 1999 winner is still argued about. His skate was in the goal crease, which was against the rule at the time, but the league said the goal stood because he had control of the puck. Buffalo fans still call it "No Goal".
 
-## More to know
+## The winners
 
-Stanley Cup (NHL) 2002-03: Conn Smythe (playoff MVP): Jean-Sébastien Giguère (on the losing team).
+1996-97: Detroit Red Wings; Mike Vernon was MVP.
 
-Stanley Cup (NHL) 2003-04: Conn Smythe (playoff MVP): Brad Richards.
+1997-98: Detroit Red Wings; Steve Yzerman was MVP.
 
-Stanley Cup (NHL) 2004-05: Season cancelled by lockout.
+1998-99: Dallas Stars; Joe Nieuwendyk was MVP.
 
-Stanley Cup (NHL) 2005-06: Conn Smythe (playoff MVP): Cam Ward.
+1999-2000: New Jersey Devils; Scott Stevens was MVP.
 
-Stanley Cup (NHL) 2006-07: Conn Smythe (playoff MVP): Scott Niedermayer.
+2000-01: Colorado Avalanche; Patrick Roy was MVP.
+
+2001-02: Detroit Red Wings; Nicklas Lidström was MVP.
+
+2002-03: New Jersey Devils; Jean-Sébastien Giguère of losing Anaheim was MVP.
+
+2003-04: Tampa Bay Lightning; Brad Richards was MVP.
+
+2004-05: No champion. The season was cancelled by a lockout.
+
+2005-06: Carolina Hurricanes; Cam Ward was MVP.
+
+2006-07: Anaheim Ducks; Scott Niedermayer was MVP.
 
 ## Questions
 
 Type: short
-Q: Conn Smythe (playoff MVP): Mike Vernon. Which championship is this?
-A: Stanley Cup (NHL) 1996-97
-Choices: Stanley Cup (NHL) 1977-78 ; Stanley Cup (NHL) 2010-11
+Q: Why was no Stanley Cup awarded in 2005?
+A: The season was cancelled by a lockout
+Also: lockout ; the 2004-05 lockout
+Choices: A pandemic stopped play ; The Cup was stolen ; The Final ended in a tie
+Why: The owners locked out the players to bring in a salary cap.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Steve Yzerman. Which championship is this?
-A: Stanley Cup (NHL) 1997-98
-Choices: Stanley Cup (NHL) 2003-04 ; Stanley Cup (NHL) 1970-71
+Q: Which team won on Brett Hull's disputed triple-overtime goal in 1999?
+A: The Dallas Stars
+Also: Dallas ; Stars
+Choices: The Buffalo Sabres ; The Detroit Red Wings ; The St. Louis Blues
+Why: Buffalo fans call it "No Goal" because Hull's skate was in the crease.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Joe Nieuwendyk. Which championship is this?
-A: Stanley Cup (NHL) 1998-99
-Choices: Stanley Cup (NHL) 1977-78 ; Hart Trophy (NHL MVP) 2024-25
+Q: How many Cups did Detroit win from 1997 to 2002?
+A: Three
+Also: 3
+Choices: Two ; Four ; Five
+Why: 1997, 1998 and 2002.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Scott Stevens. Which championship is this?
-A: Stanley Cup (NHL) 1999-00
-Choices: Stanley Cup (NHL) 1980-81 ; Stanley Cup (NHL) 1997-98
+Q: What does a salary cap do?
+A: Sets the most a team can spend on player salaries
+Also: limits team payrolls ; caps payroll
+Choices: Limits how many games a player plays ; Sets ticket prices ; Limits how many players a team drafts
+Why: It also sets a minimum, so spending is more even across teams.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 2000-01?
-A: Colorado Avalanche
-Choices: Memorial Cup (CHL) 2023 ; Hart Trophy (NHL MVP) 2009-10
+Q: Which goalie won the 2003 Conn Smythe even though his team lost?
+A: Jean-Sébastien Giguère
+Also: Giguère ; Giguere ; Jean-Sebastien Giguere
+Choices: Martin Brodeur ; Patrick Roy ; Ed Belfour
+Why: Anaheim lost the Final in seven games to New Jersey.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Nicklas Lidström. Which championship is this?
-A: Stanley Cup (NHL) 2001-02
-Choices: Finland ; Hart Trophy (NHL MVP) 2017-18
-
-Type: short
-Q: Conn Smythe (playoff MVP): Jean-Sébastien Giguère (on the losing team). Which championship is this?
-A: Stanley Cup (NHL) 2002-03
-Choices: Stanley Cup (NHL) 1975-76 ; PWHL Walter Cup 2024
-
-Type: short
-Q: Conn Smythe (playoff MVP): Brad Richards. Which championship is this?
-A: Stanley Cup (NHL) 2003-04
-Choices: Stanley Cup (NHL) 1970-71 ; Hart Trophy (NHL MVP) 2018-19
-
-Type: short
-Q: Season cancelled by lockout. Which championship is this?
-A: Stanley Cup (NHL) 2004-05
-Choices: Hart Trophy (NHL MVP) 2025-26 ; Stanley Cup (NHL) 1998-99
-
-Type: short
-Q: Conn Smythe (playoff MVP): Cam Ward. Which championship is this?
-A: Stanley Cup (NHL) 2005-06
-Choices: Stanley Cup (NHL) 2010-11 ; Stanley Cup (NHL) 2020-21
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 1996-97, Stanley Cup (NHL) 1997-98, Stanley Cup (NHL) 1998-99, Stanley Cup (NHL) 1999-00).
-Model: Stanley Cup (NHL) 1996-97: Conn Smythe (playoff MVP): Mike Vernon. Stanley Cup (NHL) 1997-98: Conn Smythe (playoff MVP): Steve Yzerman. Stanley Cup (NHL) 1998-99: Conn Smythe (playoff MVP): Joe Nieuwendyk.
-
-Type: explain
-Q: Compare Stanley Cup (NHL) 1996-97 and Stanley Cup (NHL) 1997-98. What is each one, and what is the key difference between them?
-Model: Stanley Cup (NHL) 1996-97: Conn Smythe (playoff MVP): Mike Vernon. Stanley Cup (NHL) 1997-98: Conn Smythe (playoff MVP): Steve Yzerman.
-
-Type: explain
-Q: Compare Stanley Cup (NHL) 1998-99 and Stanley Cup (NHL) 1999-00. What is each one, and what is the key difference between them?
-Model: Stanley Cup (NHL) 1998-99: Conn Smythe (playoff MVP): Joe Nieuwendyk. Stanley Cup (NHL) 1999-00: Conn Smythe (playoff MVP): Scott Stevens.
+Q: Which defenceman won his only Cup with Colorado in 2001 after 21 seasons in Boston?
+A: Ray Bourque
+Also: Bourque
+Choices: Rob Blake ; Adam Foote ; Paul Coffey
+Why: He retired right after the win.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Stanley Cup (NHL) 1996-97 ; Stanley Cup (NHL) 1997-98 ; Stanley Cup (NHL) 1998-99 ; Stanley Cup (NHL) 1999-00 ; Stanley Cup (NHL) 2000-01
-Why: Stanley Cup (NHL) 1996-97: 1996. Stanley Cup (NHL) 1997-98: 1997. Stanley Cup (NHL) 1998-99: 1998. Stanley Cup (NHL) 1999-00: 1999. Stanley Cup (NHL) 2000-01: 2000.
+Q: Put these in order, earliest first.
+Items: Dallas wins on Hull's triple-overtime goal ; Bourque finally wins with Colorado ; The lockout cancels a season ; Anaheim wins its first Cup
+Why: 1999, 2001, 2004-05, 2007.
+
+Type: explain
+Q: Why did the salary cap make dynasties rarer?
+Model: Under a cap, a team can't keep paying all its stars as their salaries rise, so champions have to let good players go. Without a cap, rich teams could keep their whole roster together.
+Why: No team has won three straight Cups in the cap era.

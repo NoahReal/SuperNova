@@ -259,7 +259,40 @@ function goalForm() {
     <label class="choice custom ${custom ? 'on' : ''}"><span class="dot"></span><span><b>Custom</b><span class="muted"><input class="mins" type="number" inputmode="numeric" min="5" max="300" step="5" value="${custom ? g.min : ''}" placeholder="45" aria-label="Custom daily goal in minutes" onchange="SN.setGoal(Number(this.value))"> minutes a day${custom ? ` · ${goalPlan(g.min).n} new lesson${goalPlan(g.min).n > 1 ? 's' : ''} and up to ${goalPlan(g.min).rev} reviews` : ''}</span></span></label></div>
   <h3>Study days</h3><p class="days">${DAYN.map((d, i) => `<button class="day ${g.days.includes(i) ? 'on' : ''}" onclick="SN.toggleDay(${i})">${d}</button>`).join('')}</p>
   <p class="muted">Days you do not study are rest days and never break your streak. One missed study day a week is forgiven too.</p>
-  <h3>Usual study time</h3><label class="atrow"><span><b>Study at</b><span class="muted">The time of day you usually sit down to study</span></span><input type="time" value="${esc(g.at || '19:00')}" onchange="SN.setAt(this.value)" aria-label="Usual study time"></label></div>`;
+  <h3>Usual study time</h3><label class="atrow"><span><b>Study at</b><span class="muted">The time of day you usually sit down to study</span></span><input type="time" value="${esc(g.at || '19:00')}" onchange="SN.setAt(this.value)" aria-label="Usual study time"></label>
+  <h3>Reminders</h3><p class="muted">Supernova can't send you messages when it's closed, so the most reliable reminder is your own calendar. This adds a repeating event at your study time on your study days, with an alert.</p>
+  <div class="actions"><button class="btn ghost" onclick="SN.remindCal()">Add a daily reminder to my calendar</button></div>${'Notification' in window ? `<label class="tog"><input type="checkbox" ${S.settings.nudge ? 'checked' : ''} onchange="SN.nudge(this.checked)"> Also remind me while Supernova is open in a tab</label>` : ''}</div>`;
+}
+// a calendar file (.ics) with one repeating event: works with Google, Apple and Outlook calendars, no account needed
+SN.remindCal = () => {
+  const g = S.goal, [hh, mm] = String(g.at || '19:00').split(':').map(Number), d = new Date(); d.setHours(hh, mm, 0, 0);
+  if (d < new Date()) d.setDate(d.getDate() + 1);
+  const p = n => String(n).padStart(2, '0'), stamp = x => `${x.getFullYear()}${p(x.getMonth() + 1)}${p(x.getDate())}T${p(x.getHours())}${p(x.getMinutes())}00`;
+  const end = new Date(d.getTime() + g.min * 60000), days = (g.days && g.days.length ? g.days : [0, 1, 2, 3, 4, 5, 6]).map(i => ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'][i]).join(',');
+  const now = new Date(), utc = `${now.getUTCFullYear()}${p(now.getUTCMonth() + 1)}${p(now.getUTCDate())}T${p(now.getUTCHours())}${p(now.getUTCMinutes())}00Z`;
+  const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Supernova//Study reminder//EN', 'BEGIN:VEVENT', `UID:supernova-study-${now.getTime()}@supernova`, `DTSTAMP:${utc}`,
+    `DTSTART:${stamp(d)}`, `DTEND:${stamp(end)}`, `RRULE:FREQ=WEEKLY;BYDAY=${days}`, `SUMMARY:Supernova: ${g.min} minutes of study`,
+    `DESCRIPTION:Your daily lesson and reviews are waiting. ${LIVE}`, `URL:${LIVE}`, 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Time to study', 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' })); a.download = 'supernova-reminder.ics';
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  toast('Open the downloaded file to add the reminder to your calendar.');
+};
+// while a tab is open: one notification at the study time on a study day, if today's goal isn't met yet
+SN.nudge = async on => {
+  if (on && Notification.permission !== 'granted') { const r = await Notification.requestPermission(); if (r !== 'granted') { S.settings.nudge = false; save(); toast('Notifications are blocked in this browser.'); return render(); } }
+  S.settings.nudge = !!on; save(); armNudge();
+};
+let nudgeT = 0;
+function armNudge() {
+  clearTimeout(nudgeT);
+  if (!S.settings || !S.settings.nudge || !('Notification' in window) || Notification.permission !== 'granted') return;
+  const [hh, mm] = String(S.goal.at || '19:00').split(':').map(Number), at = new Date(); at.setHours(hh, mm, 0, 0);
+  const wait = at - new Date(); if (wait < 0 || wait > 864e5) return;
+  nudgeT = setTimeout(async () => {
+    if (!S.goal.days.includes(new Date().getDay()) || minutesOn(today()) >= S.goal.min) return;
+    const reg = navigator.serviceWorker && await navigator.serviceWorker.getRegistration().catch(() => null), body = `${S.goal.min - minutesOn(today())} minutes left on today's goal.`;
+    if (reg) reg.showNotification('Time to study', { body, icon: 'icon-192.png', tag: 'supernova-nudge' }); else new Notification('Time to study', { body });
+  }, wait);
 }
 const regoal = () => { save(); const f = document.querySelector('.goalform'); if (f) f.outerHTML = goalForm(); };
 SN.setGoal = m => { if (!m || m < 5) return; S.goal.min = Math.min(300, Math.round(m)); S.day = null; regoal(); };
@@ -592,6 +625,13 @@ SN.toggle = id => { S.paused = (S.paused || []).filter(x => x !== id); const i =
 // ---------- Course page ----------
 // a unit as a stretch of path: each lesson a stop (done, next, open, later), the unit review as the checkpoint at the end
 const PICO = { done: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>', dot: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/></svg>', gate: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4m0 0h11l-2 4 2 4H6"/></svg>' };
+// the course at a glance: size, time, levels, and how much of it is checked against sources
+const checkedShare = c => { const n = (c && c.lessons || []).length; return n && c.lessons.filter(l => l.src).length / n >= 0.9; };
+function courseFacts(c) {
+  if (!c || !c.lessons) return '';
+  const n = c.lessons.length, hrs = Math.max(1, Math.round(n * 9 / 60)), lv = [...new Set(c.lessons.map(l => l.level))].length, src = c.lessons.filter(l => l.src).length;
+  return `<p class="cfacts"><span>${n} lessons</span><span>about ${hrs} hour${hrs > 1 ? 's' : ''}</span><span>${lv} level${lv > 1 ? 's' : ''}</span>${src ? `<span>${src === n ? 'every lesson' : `${src} lesson${src > 1 ? 's' : ''}`} checked against sources</span>` : ''}</p>`;
+}
 function unitBlock(c, u, st) {
   const cid = c.id, ui = c.units.indexOf(u), ls = c.lessons.map((l, i) => ({ l, i })).filter(x => x.l.unit === u.id);
   const rows = ls.map(({ l, i }) => {
@@ -605,7 +645,7 @@ function unitBlock(c, u, st) {
 async function courseView(cid) {
   const c = await getCourse(cid), st = courseStats(c);
   const unitHTML = levelBands(c, st);
-  page('courses', `<div class="chead${course(cid) && course(cid).cover ? ' withcover' : ''}" style="--accent:${acc(c.accent)}">${course(cid) && course(cid).cover ? `<div class="chcover">${cthumb(cid, 'chimg')}</div>` : ''}<div class="chtext">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${cicon(cid, 'cicon h1i')}${esc(c.title)}${isPremium(course(cid)) ? ' ' + premTag() : ''}</h1><p class="lead">${esc(c.promise)}</p>${isPremium(course(cid)) && premLocked() ? `<p class="note">This is a Premium course. <a href="#/premium">See what Premium includes</a>.</p>` : ''}
+  page('courses', `<div class="chead${course(cid) && course(cid).cover ? ' withcover' : ''}" style="--accent:${acc(c.accent)}">${course(cid) && course(cid).cover ? `<div class="chcover">${cthumb(cid, 'chimg')}</div>` : ''}<div class="chtext">${course(cid) && course(cid).merged ? `<p class="note">This course has been merged into <a href="#/c/${course(cid).merged}">${esc((course(course(cid).merged) || {}).title || 'a deeper course')}</a>. Your progress was carried over, and the new course has replaced this one in your list.</p>` : ''}<p class="eyebrow">${course(cid) && course(cid).imported && !checkedShare(course(cid)) ? 'Starter course · converted from the old flashcards, not yet rewritten in depth' : 'Course'}</p><h1>${cicon(cid, 'cicon h1i')}${esc(c.title)}${isPremium(course(cid)) ? ' ' + premTag() : ''}</h1><p class="lead">${esc(c.promise)}</p>${courseFacts(course(cid))}${isPremium(course(cid)) && premLocked() ? `<p class="note">This is a Premium course. <a href="#/premium">See what Premium includes</a>.</p>` : ''}
   <div class="bar"><div style="width:${st.done / st.total * 100}%"></div></div><p class="muted">${st.done} of ${st.total} lessons understood</p>
   ${st.next ? `<a class="btn" href="#/c/${cid}/${st.next.id}">${st.done ? 'Continue' : 'Start'}: ${esc(st.next.title)}</a>` : ''} ${dueQuestions(c).length ? `<a class="btn ghost" href="#/review/${cid}">Review (${dueQuestions(c).length} due)</a>` : ''}${(S.units[cid + '/final'] || {}).best >= 80 ? ` <a class="btn ghost" href="#/cert/${cid}">Your certificate</a>` : ''}</div></div>
   ${cid === 'religions' ? `<section class="refbox"><h2>Reference</h2><p class="muted">Go deeper alongside the lessons.</p><div class="refgrid">
@@ -1163,9 +1203,11 @@ function genView(q, st, who) {
   const g = st.g, steps = `<ol class="steps">${g.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`;
   let fb = '';
   if (st.state === 'done') fb = `<div class="fb ${st.verdict ? 'ok' : 'bad'}"><p><b>${st.verdict ? 'Right.' : 'Not quite.'}</b> ${st.verdict ? '' : `The answer: <b>${esc(g.a)}</b>`}</p>${st.verdict ? `<details><summary>See the steps</summary>${steps}</details>` : `<p class="muted">How to get there:</p>${steps}`}<div class="actions"><button class="btn" onclick="SN.next('${who}')">Next</button></div></div>`;
-  return `<div class="qbox gen"><p class="eyebrow">${esc(q.q)}</p><p class="q mathq">${esc(g.q)}</p><input autocomplete="off" inputmode="text" ${st.state !== 'ask' ? 'disabled' : ''} placeholder="Your answer" value="${esc(st.typed)}" onkeydown="if(event.key==='Enter')SN.submit('${who}')">
+  return `<div class="qbox gen"><p class="eyebrow">${esc(q.q)}</p><p class="q mathq">${esc(g.q)}</p><input autocomplete="off" inputmode="${/^-?[\d.,]+%?$/.test(String(g.a).trim()) ? 'decimal' : 'text'}" ${st.state !== 'ask' ? 'disabled' : ''} placeholder="Your answer" value="${esc(st.typed)}" onkeydown="if(event.key==='Enter')SN.submit('${who}')">
     ${st.state === 'ask' ? `<div class="actions"><button class="btn" onclick="SN.submit('${who}')">Check</button><button class="linkbtn" onclick="SN.dunno('${who}')">Show me how</button></div><p class="muted small">Fractions like 3/4, mixed numbers like 1 1/2, decimals and percents all work.</p>` : ''}${fb}</div>`;
 }
+// a typed answer that is just a number gets the number keypad on phones
+const NUMA = /^[-−]?[$£€]?[\d][\d,.]*\s*(%|percent)?$/;
 function qView(q, st, who) {
   if (q.type === 'gen' && st.g) return genView(q, st, who);
   const answer = q.type === 'explain' ? q.model : q.type === 'order' ? q.items.join(' → ') : q.a;
@@ -1177,7 +1219,7 @@ function qView(q, st, who) {
   } else {
     const big = q.type === 'explain' || q.type === 'recall';
     body = big ? `<textarea rows="${q.type === 'explain' ? 5 : 3}" ${st.state !== 'ask' ? 'disabled' : ''} placeholder="${q.type === 'explain' ? 'Two to four sentences in your own words' : 'Your answer, from memory'}">${esc(st.typed)}</textarea>`
-      : `<input autocomplete="off" ${st.state !== 'ask' ? 'disabled' : ''} placeholder="Type your answer from memory" value="${esc(st.typed)}" onkeydown="if(event.key==='Enter')SN.submit('${who}')">`;
+      : `<input autocomplete="off" ${NUMA.test(String(q.a || '').trim()) ? 'inputmode="decimal" ' : ''}${st.state !== 'ask' ? 'disabled' : ''} placeholder="Type your answer from memory" value="${esc(st.typed)}" onkeydown="if(event.key==='Enter')SN.submit('${who}')">`;
     if (st.state === 'ask') body += `<div class="actions"><button class="btn" onclick="SN.submit('${who}')">Check</button>${q.choices && q.choices.length && who !== 'L' ? `<button class="linkbtn" onclick="SN.hint('${who}')">Show choices instead</button>` : ''}<button class="linkbtn" onclick="SN.dunno('${who}')">I don't know</button></div>`;
   }
   let fb = '';
@@ -1455,6 +1497,7 @@ document.addEventListener('click', async e => { const g = e.target.closest('.tn'
 drillAPI(SN);
 route();
 if ('serviceWorker' in navigator && /github\.io$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {});
+setTimeout(() => { try { armNudge(); } catch (e) {} }, 1500);
 
 
 // ================= Premium label =================
@@ -1617,9 +1660,13 @@ function skySVG(ids, { W = 1000, H = 300, label = true, seed = 'sky', lit = null
       while (out.length) { let bi = 0; best.forEach((b, i) => { if (b.d < best[bi].d) bi = i; }); const p = out.splice(bi, 1)[0], b = best.splice(bi, 1)[0];
         if (b.d < R * 0.55) path.push(`M${b.from.x.toFixed(1)} ${b.from.y.toFixed(1)}L${p.x.toFixed(1)} ${p.y.toFixed(1)}`); inT.push(p);
         out.forEach((q, i) => { const d = Math.hypot(q.x - p.x, q.y - p.y); if (d < best[i].d) best[i] = { d, from: p }; }); } }
-    const stars = pts.map(p => p.l.id === next ? `<g class="nx"><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="9" class="halo"/><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.2" class="gold"/></g>` : `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${p.on ? 2.8 : 1.5}" class="${p.on ? 'lit' : 'dim'}"><title>${esc(p.l.title)}</title></circle>`).join('');
+    // lit stars and the next one are links to their own lesson (a wide invisible circle makes them easy to tap); unlit stars are just dots
+    const X = p => p.x.toFixed(1), Y = p => p.y.toFixed(1), tap = !lit;
+    const stars = pts.map(p => p.l.id === next ? `${tap ? `<a class="star" href="#/c/${c.id}/${p.l.id}" aria-label="Next lesson: ${esc(p.l.title)}"><circle cx="${X(p)}" cy="${Y(p)}" r="13" class="hit"/>` : ''}<g class="nx"><circle cx="${X(p)}" cy="${Y(p)}" r="9" class="halo"/><circle cx="${X(p)}" cy="${Y(p)}" r="4.2" class="gold"/></g>${tap ? '</a>' : ''}`
+      : p.on && tap ? `<a class="star" href="#/c/${c.id}/${p.l.id}" aria-label="${esc(p.l.title)}, passed"><circle cx="${X(p)}" cy="${Y(p)}" r="11" class="hit"/><circle cx="${X(p)}" cy="${Y(p)}" r="2.8" class="lit"/><title>${esc(p.l.title)}</title></a>`
+      : `<circle cx="${X(p)}" cy="${Y(p)}" r="${p.on ? 2.8 : 1.5}" class="${p.on ? 'lit' : 'dim'}"><title>${esc(p.l.title)}</title></circle>`).join('');
     const done = pts.filter(p => p.on).length;
-    return `<a href="#/c/${c.id}" aria-label="${esc(c.title)}: ${done} of ${n} lessons"><path d="${path.join('')}" class="cl"/>${stars}${label ? `<text x="${cx.toFixed(1)}" y="${(row + 1) * CH - 24}" text-anchor="middle" class="sl">${esc(c.title.length > 34 ? c.title.slice(0, 32) + '…' : c.title)}</text><text x="${cx.toFixed(1)}" y="${(row + 1) * CH - 6}" text-anchor="middle" class="sn">${done} of ${n} stars lit</text>` : ''}</a>`;
+    return `<g class="cluster"><a href="#/c/${c.id}" aria-label="${esc(c.title)}: ${done} of ${n} lessons"><path d="${path.join('')}" class="cl"/>${label ? `<text x="${cx.toFixed(1)}" y="${(row + 1) * CH - 24}" text-anchor="middle" class="sl">${esc(c.title.length > 34 ? c.title.slice(0, 32) + '…' : c.title)}</text><text x="${cx.toFixed(1)}" y="${(row + 1) * CH - 6}" text-anchor="middle" class="sn">${done} of ${n} stars lit</text>` : ''}</a>${stars}</g>`;
   }).join('');
   return `<svg class="skysvg ${cls}" viewBox="0 0 ${W} ${H}" role="group" aria-label="Your courses as star clusters: each star is a lesson, lit once you pass it">${bg}${groups}</svg>`;
 }

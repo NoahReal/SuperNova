@@ -1,106 +1,108 @@
 ---
 id: championships-2
-title: Stanley Cup (NHL) 1952-53, 1953-54 and 1954-55
+title: Stanley Cups of the 1950s: Detroit, then Montreal's five in a row
 unit: championships
-visuals: cmap:Stanley Cup (NHL) 1952-53 ; Stanley Cup (NHL) 1953-54 ; Stanley Cup (NHL) 1954-55 ; Stanley Cup (NHL) 1955-56 ; Stanley Cup (NHL) 1956-57 ; Stanley Cup (NHL) 1957-58 ; Stanley Cup (NHL) 1958-59 ; Stanley Cup (NHL) 1959-60 | links
+visuals: cmap:Detroit Red Wings ; Production Line ; Montreal Canadiens ; Toe Blake ; Chicago Black Hawks | links
 builds_on: championships-1
+sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions ;; Montreal Canadiens, Wikipedia => https://en.wikipedia.org/wiki/Montreal_Canadiens ;; Production Line, Wikipedia => https://en.wikipedia.org/wiki/Production_Line_(ice_hockey)
 ---
 
 ## Why it matters
 
-In this lesson: Stanley Cup (NHL) 1952-53, Stanley Cup (NHL) 1953-54, Stanley Cup (NHL) 1954-55, Stanley Cup (NHL) 1955-56, Stanley Cup (NHL) 1956-57, Stanley Cup (NHL) 1957-58, Stanley Cup (NHL) 1958-59, Stanley Cup (NHL) 1959-60, Stanley Cup (NHL) 1960-61, Stanley Cup (NHL) 1961-62 and Stanley Cup (NHL) 1962-63.
+In this lesson: Detroit Red Wings, Production Line, Montreal Canadiens, Toe Blake and Chicago Black Hawks.
+
+This decade produced the greatest run in hockey history: Montreal's five straight Cups. It's the standard every dynasty since has been measured against.
 
 ## The basic idea
 
-Who was the winner of Stanley Cup (NHL) 1952-53? Montreal Canadiens.
+The early 1950s belonged to Detroit, whose "Production Line" of Gordie Howe, Ted Lindsay and Sid Abel scored more than anyone. Detroit won in 1954 and 1955, both times beating Montreal in seven-game Finals.
 
-Who was the winner of Stanley Cup (NHL) 1953-54? Detroit Red Wings.
+Then Montreal took over. With Maurice Richard, Jean Béliveau, Doug Harvey on defence and Jacques Plante in goal, coached by Toe Blake, the Canadiens won five straight Cups from 1956 to 1960. No team has won more than four in a row since.
 
-Who was the winner of Stanley Cup (NHL) 1954-55? Detroit Red Wings.
+Chicago broke through in 1961 with Bobby Hull and Stan Mikita, its only Cup between 1938 and 2010. Then Toronto won in 1962 and 1963 to start a run of its own.
 
-Who was the winner of Stanley Cup (NHL) 1955-56? Montreal Canadiens.
+## How it works
 
-Who was the winner of Stanley Cup (NHL) 1956-57? Montreal Canadiens.
+Example: How dominant Montreal was. In 1960, the fifth straight title, Montreal swept both playoff series, eight wins and no losses. Its power play was so strong that in 1956 the NHL changed the rules because of it: before, a penalized player served all two minutes even if the other team scored. Montreal often scored two or three goals on one power play, so the league ruled that a minor penalty ends when the other team scores. That rule still applies today.
 
-Who was the winner of Stanley Cup (NHL) 1957-58? Montreal Canadiens.
+## Watch out for
 
-## More to know
+With only six teams, a champion needed just two playoff series. Five straight Cups is still extraordinary, but winning four rounds against 15 other playoff teams, as teams do now, is a different test.
 
-Who was the winner of Stanley Cup (NHL) 1958-59? Montreal Canadiens.
+## The winners
 
-Stanley Cup (NHL) 1959-60: Montreal's record five straight.
+1952-53: Montreal Canadiens.
 
-Who was the winner of Stanley Cup (NHL) 1960-61? Chicago Black Hawks.
+1953-54: Detroit Red Wings, in seven games over Montreal.
 
-Who was the winner of Stanley Cup (NHL) 1961-62? Toronto Maple Leafs.
+1954-55: Detroit Red Wings, again in seven over Montreal.
 
-Who was the winner of Stanley Cup (NHL) 1962-63? Toronto Maple Leafs.
+1955-56: Montreal Canadiens, the first of five straight.
+
+1956-57: Montreal Canadiens.
+
+1957-58: Montreal Canadiens.
+
+1958-59: Montreal Canadiens.
+
+1959-60: Montreal Canadiens, a record fifth straight, without losing a playoff game.
+
+1960-61: Chicago Black Hawks.
+
+1961-62: Toronto Maple Leafs.
+
+1962-63: Toronto Maple Leafs.
 
 ## Questions
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1952-53?
-A: Montreal Canadiens
-Choices: Stanley Cup (NHL) 2024-25 ; Stanley Cup (NHL) 1975-76
+Q: How many straight Cups did Montreal win from 1956 to 1960?
+A: Five
+Also: 5
+Choices: Four ; Three ; Six
+Why: It's still the record for consecutive Cups.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1953-54?
-A: Detroit Red Wings
-Choices: World Junior Championship (U20) 2025 ; Stanley Cup (NHL) 1959-60
+Q: What rule did the NHL change in 1956 because of Montreal's power play?
+A: A minor penalty ends when the other team scores
+Also: penalty ends on a goal ; the penalized player returns after a goal
+Choices: Teams can pull the goalie ; Icing was introduced ; Overtime became sudden death
+Why: Montreal kept scoring several goals during one penalty.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1954-55?
-A: Detroit Red Wings
-Choices: Olympic hockey (men) 2022 ; Stanley Cup (NHL) 1994-95
+Q: Who played on Detroit's "Production Line" with Ted Lindsay and Sid Abel?
+A: Gordie Howe
+Also: Howe
+Choices: Maurice Richard ; Jean Béliveau ; Red Kelly
+Why: It was the highest-scoring line of its time.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1955-56?
-A: Montreal Canadiens
-Choices: Hart Trophy (NHL MVP) 2018-19 ; Canada
+Q: Which team won the 1961 Cup, its only one between 1938 and 2010?
+A: The Chicago Black Hawks
+Also: Chicago ; Black Hawks ; Blackhawks
+Choices: The Boston Bruins ; The New York Rangers ; The Detroit Red Wings
+Why: Bobby Hull and Stan Mikita led that team.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1956-57?
-A: Montreal Canadiens
-Choices: Hart Trophy (NHL MVP) 2015-16 ; Stanley Cup (NHL) 1983-84
+Q: How many playoff games did Montreal lose on the way to its 1960 Cup?
+A: None
+Also: 0 ; zero ; no games
+Choices: One ; Two ; Four
+Why: It went 8-0 in two series.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1957-58?
-A: Montreal Canadiens
-Choices: World Junior Championship (U20) 2025 ; Hart Trophy (NHL MVP) 2024-25
-
-Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1958-59?
-A: Montreal Canadiens
-Choices: Stanley Cup (NHL) 1993-94 ; Soviet Union
-
-Type: short
-Q: Montreal's record five straight. Which championship is this?
-A: Stanley Cup (NHL) 1959-60
-Choices: Finland ; Olympic hockey (women) 2014
-
-Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1960-61?
-A: Chicago Black Hawks
-Choices: Olympic hockey (women) 1998 ; Stanley Cup (NHL) 2012-13
-
-Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1961-62?
-A: Toronto Maple Leafs
-Choices: Olympic hockey (men) 2010 ; World Junior Championship (U20) 2025
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 1952-53, Stanley Cup (NHL) 1953-54, Stanley Cup (NHL) 1954-55, Stanley Cup (NHL) 1955-56).
-Model: Who was the winner of Stanley Cup (NHL) 1952-53? Montreal Canadiens. Who was the winner of Stanley Cup (NHL) 1953-54? Detroit Red Wings. Who was the winner of Stanley Cup (NHL) 1954-55? Detroit Red Wings.
-
-Type: explain
-Q: Compare Stanley Cup (NHL) 1952-53 and Stanley Cup (NHL) 1953-54. What is each one, and what is the key difference between them?
-Model: Who was the winner of Stanley Cup (NHL) 1952-53? Montreal Canadiens. Who was the winner of Stanley Cup (NHL) 1953-54? Detroit Red Wings.
-
-Type: explain
-Q: Compare Stanley Cup (NHL) 1954-55 and Stanley Cup (NHL) 1955-56. What is each one, and what is the key difference between them?
-Model: Who was the winner of Stanley Cup (NHL) 1954-55? Detroit Red Wings. Who was the winner of Stanley Cup (NHL) 1955-56? Montreal Canadiens.
+Q: Who coached Montreal's five straight Cups?
+A: Toe Blake
+Also: Blake
+Choices: Dick Irvin ; Scotty Bowman ; Hap Day
+Why: Blake took over in 1955 and won in his first five seasons.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Stanley Cup (NHL) 1952-53 ; Stanley Cup (NHL) 1953-54 ; Stanley Cup (NHL) 1954-55 ; Stanley Cup (NHL) 1955-56 ; Stanley Cup (NHL) 1956-57
-Why: Stanley Cup (NHL) 1952-53: 1952. Stanley Cup (NHL) 1953-54: 1953. Stanley Cup (NHL) 1954-55: 1954. Stanley Cup (NHL) 1955-56: 1955. Stanley Cup (NHL) 1956-57: 1956.
+Q: Put these champions in order, earliest first.
+Items: Detroit's second straight Cup over Montreal ; Montreal's fifth straight Cup ; Chicago's 1961 Cup ; Toronto's 1963 Cup
+Why: 1955, 1960, 1961, 1963.
+
+Type: explain
+Q: Why is winning five Cups in a row in the 1950s both impressive and not quite comparable to today?
+Model: Montreal beat every other strong team year after year, which no team has matched since. But with six teams it needed only two playoff series, while today's champion must win four rounds in a 32-team league with a salary cap.
+Why: The record is real, but the path to the Cup was shorter.

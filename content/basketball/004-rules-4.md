@@ -25,7 +25,7 @@ The pick-and-roll is the most common play in basketball. A teammate stands still
 
 An alley-oop is a pass thrown up near the rim and caught in the air by a teammate, who dunks or lays it in before landing. It's often the end of a pick-and-roll, when the screener rolls to the rim faster than the defence can turn.
 
-Example: the point guard comes off a screen at the top of the key. Both defenders jump out at him, so he lobs the ball over them; the centre, who set the screen, catches it above the rim and dunks. The point guard gets an assist, the centre gets two points.
+Example: The point guard comes off a screen at the top of the key. Both defenders jump out at him, so he lobs the ball over them; the centre, who set the screen, catches it above the rim and dunks. The point guard gets an assist, the centre gets two points.
 
 ## Watch out for
 

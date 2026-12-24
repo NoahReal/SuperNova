@@ -1,106 +1,110 @@
 ---
 id: championships-4
-title: Stanley Cup (NHL) 1974-75, 1975-76 and 1976-77
+title: Stanley Cups of the late 70s and early 80s: three dynasties
 unit: championships
-visuals: cmap:Stanley Cup (NHL) 1974-75 ; Stanley Cup (NHL) 1975-76 ; Stanley Cup (NHL) 1976-77 ; Stanley Cup (NHL) 1977-78 ; Stanley Cup (NHL) 1978-79 ; Stanley Cup (NHL) 1979-80 ; Stanley Cup (NHL) 1980-81 ; Stanley Cup (NHL) 1981-82 | links
+visuals: cmap:Broad Street Bullies ; Montreal Canadiens ; New York Islanders ; Edmonton Oilers | links
 builds_on: championships-3
+sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions ;; Broad Street Bullies, Wikipedia => https://en.wikipedia.org/wiki/Broad_Street_Bullies ;; New York Islanders, Wikipedia => https://en.wikipedia.org/wiki/New_York_Islanders
 ---
 
 ## Why it matters
 
-In this lesson: Stanley Cup (NHL) 1974-75, Stanley Cup (NHL) 1975-76, Stanley Cup (NHL) 1976-77, Stanley Cup (NHL) 1977-78, Stanley Cup (NHL) 1978-79, Stanley Cup (NHL) 1979-80, Stanley Cup (NHL) 1980-81, Stanley Cup (NHL) 1981-82, Stanley Cup (NHL) 1982-83, Stanley Cup (NHL) 1983-84 and Stanley Cup (NHL) 1984-85.
+In this lesson: Broad Street Bullies, Montreal Canadiens, New York Islanders and Edmonton Oilers.
+
+In just 11 seasons, three of the greatest teams ever took turns at the top: Philadelphia's brawlers, Montreal's speed and the Islanders' balance. Then Gretzky's Oilers arrived.
 
 ## The basic idea
 
-Who was the winner of Stanley Cup (NHL) 1974-75? Philadelphia Flyers.
+The **Philadelphia Flyers**, the "Broad Street Bullies", won their second straight Cup in 1975 by intimidating opponents, with goalie Bernie Parent winning the playoff MVP both years.
 
-Stanley Cup (NHL) 1975-76: Conn Smythe (playoff MVP): Reggie Leach (on the losing team).
+**Montreal** answered with skill. With Guy Lafleur, Larry Robinson, Bob Gainey and Ken Dryden, coached by Scotty Bowman, the Canadiens won four straight from 1976 to 1979. The 1976-77 team lost only eight games all season.
 
-Stanley Cup (NHL) 1976-77: Conn Smythe (playoff MVP): Guy Lafleur.
+The **New York Islanders** then won four straight from 1980 to 1983, with Mike Bossy, Bryan Trottier, Denis Potvin and goalie Billy Smith. During that run they won 19 playoff series in a row, a record for any North American pro team.
 
-Stanley Cup (NHL) 1977-78: Conn Smythe (playoff MVP): Larry Robinson.
+Finally the **Edmonton Oilers**, who had lost the 1983 Final to the Islanders, beat them in 1984 and won again in 1985.
 
-Stanley Cup (NHL) 1978-79: Conn Smythe (playoff MVP): Bob Gainey.
+## How it works
 
-Stanley Cup (NHL) 1979-80: Conn Smythe (playoff MVP): Bryan Trottier.
+Example: The changing of the guard, 1983 to 1984. In 1983 the Islanders swept a young Edmonton team in the Final. Gretzky later said that walking past the Islanders' dressing room and seeing how exhausted and battered the champions were taught him what winning cost. A year later the same two teams met again, and Edmonton won in five games. Mark Messier was playoff MVP. One dynasty ended and the next began in the same matchup.
 
-## More to know
+## Watch out for
 
-Stanley Cup (NHL) 1980-81: Conn Smythe (playoff MVP): Butch Goring.
+Bowman, the coach of Montreal's 1970s run, appears again later with Pittsburgh and Detroit. Don't credit all nine of his Cups to one team: five were with Montreal.
 
-Stanley Cup (NHL) 1981-82: Conn Smythe (playoff MVP): Mike Bossy.
+## The winners
 
-Stanley Cup (NHL) 1982-83: Conn Smythe (playoff MVP): Billy Smith; Islanders' fourth straight.
+1974-75: Philadelphia Flyers; Bernie Parent was MVP again.
 
-Stanley Cup (NHL) 1983-84: Conn Smythe (playoff MVP): Mark Messier.
+1975-76: Montreal Canadiens; Reggie Leach of losing Philadelphia was MVP.
 
-Who was the winner of Stanley Cup (NHL) 1984-85? Edmonton Oilers.
+1976-77: Montreal Canadiens; Guy Lafleur was MVP.
+
+1977-78: Montreal Canadiens; Larry Robinson was MVP.
+
+1978-79: Montreal Canadiens; Bob Gainey was MVP.
+
+1979-80: New York Islanders; Bryan Trottier was MVP.
+
+1980-81: New York Islanders; Butch Goring was MVP.
+
+1981-82: New York Islanders; Mike Bossy was MVP.
+
+1982-83: New York Islanders, a fourth straight; Billy Smith was MVP.
+
+1983-84: Edmonton Oilers; Mark Messier was MVP.
+
+1984-85: Edmonton Oilers; Wayne Gretzky was MVP.
 
 ## Questions
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1974-75?
-A: Philadelphia Flyers
-Choices: Stanley Cup (NHL) 1989-90 ; Stanley Cup (NHL) 2013-14
+Q: How many straight Cups did Montreal win from 1976 to 1979?
+A: Four
+Also: 4
+Choices: Three ; Five ; Two
+Why: Then the Islanders won the next four.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Reggie Leach (on the losing team). Which championship is this?
-A: Stanley Cup (NHL) 1975-76
-Choices: Hart Trophy (NHL MVP) 2012-13 ; Stanley Cup (NHL) 1959-60
+Q: Which team ended the Islanders' run of four straight Cups?
+A: The Edmonton Oilers
+Also: Edmonton ; Oilers
+Choices: The Montreal Canadiens ; The Philadelphia Flyers ; The Calgary Flames
+Why: Edmonton beat them in the 1984 Final after losing to them in 1983.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Guy Lafleur. Which championship is this?
-A: Stanley Cup (NHL) 1976-77
-Choices: Stanley Cup (NHL) 2008-09 ; Stanley Cup (NHL) 1970-71
+Q: What nickname did the Philadelphia Flyers of the 1970s have?
+A: The Broad Street Bullies
+Also: Broad Street Bullies
+Choices: The Flying Frenchmen ; The Big Bad Bruins ; The Production Line
+Why: They won by intimidating opponents, and played on Broad Street.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Larry Robinson. Which championship is this?
-A: Stanley Cup (NHL) 1977-78
-Choices: Hart Trophy (NHL MVP) 2023-24 ; Stanley Cup (NHL) 2017-18
+Q: How many playoff series in a row did the Islanders win in their run?
+A: 19
+Also: nineteen
+Choices: 12 ; 16 ; 24
+Why: It's a record for North American pro sports.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Bob Gainey. Which championship is this?
-A: Stanley Cup (NHL) 1978-79
-Choices: Hart Trophy (NHL MVP) 2010-11 ; Stanley Cup (NHL) 2008-09
+Q: Who was playoff MVP when Edmonton won its first Cup in 1984?
+A: Mark Messier
+Also: Messier
+Choices: Wayne Gretzky ; Grant Fuhr ; Jari Kurri
+Why: Gretzky won it the next year.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Bryan Trottier. Which championship is this?
-A: Stanley Cup (NHL) 1979-80
-Choices: Stanley Cup (NHL) 1989-90 ; Olympic hockey (men) 2002
-
-Type: short
-Q: Conn Smythe (playoff MVP): Butch Goring. Which championship is this?
-A: Stanley Cup (NHL) 1980-81
-Choices: Olympic hockey (men) 2026 ; Stanley Cup (NHL) 1965-66
-
-Type: short
-Q: Conn Smythe (playoff MVP): Mike Bossy. Which championship is this?
-A: Stanley Cup (NHL) 1981-82
-Choices: IIHF World Championship (men) 2025 ; Stanley Cup (NHL) 2009-10
-
-Type: short
-Q: Conn Smythe (playoff MVP): Billy Smith, Islanders' fourth straight. Which championship is this?
-A: Stanley Cup (NHL) 1982-83
-Choices: 4 Nations Face-Off 2025 ; Stanley Cup (NHL) 1965-66
-
-Type: short
-Q: Conn Smythe (playoff MVP): Mark Messier. Which championship is this?
-A: Stanley Cup (NHL) 1983-84
-Choices: Olympic hockey (men) 2026 ; Stanley Cup (NHL) 1988-89
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 1974-75, Stanley Cup (NHL) 1975-76, Stanley Cup (NHL) 1976-77, Stanley Cup (NHL) 1977-78).
-Model: Who was the winner of Stanley Cup (NHL) 1974-75? Philadelphia Flyers. Stanley Cup (NHL) 1975-76: Conn Smythe (playoff MVP): Reggie Leach (on the losing team). Stanley Cup (NHL) 1976-77: Conn Smythe (playoff MVP): Guy Lafleur.
-
-Type: explain
-Q: Compare Stanley Cup (NHL) 1974-75 and Stanley Cup (NHL) 1975-76. What is each one, and what is the key difference between them?
-Model: Who was the winner of Stanley Cup (NHL) 1974-75? Philadelphia Flyers. Stanley Cup (NHL) 1975-76: Conn Smythe (playoff MVP): Reggie Leach (on the losing team).
-
-Type: explain
-Q: Compare Stanley Cup (NHL) 1976-77 and Stanley Cup (NHL) 1977-78. What is each one, and what is the key difference between them?
-Model: Stanley Cup (NHL) 1976-77: Conn Smythe (playoff MVP): Guy Lafleur. Stanley Cup (NHL) 1977-78: Conn Smythe (playoff MVP): Larry Robinson.
+Q: Who coached Montreal's four straight Cups in the late 1970s?
+A: Scotty Bowman
+Also: Bowman
+Choices: Toe Blake ; Al Arbour ; Glen Sather
+Why: Bowman won five of his nine Cups with Montreal.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Stanley Cup (NHL) 1974-75 ; Stanley Cup (NHL) 1975-76 ; Stanley Cup (NHL) 1976-77 ; Stanley Cup (NHL) 1977-78 ; Stanley Cup (NHL) 1978-79
-Why: Stanley Cup (NHL) 1974-75: 1974. Stanley Cup (NHL) 1975-76: 1975. Stanley Cup (NHL) 1976-77: 1976. Stanley Cup (NHL) 1977-78: 1977. Stanley Cup (NHL) 1978-79: 1978.
+Q: Put these dynasties in order, earliest first.
+Items: Philadelphia's back-to-back Cups ; Montreal's four straight ; The Islanders' four straight ; Edmonton's first Cup
+Why: 1974-75, 1976-79, 1980-83, 1984.
+
+Type: explain
+Q: What does the Islanders-Oilers story of 1983 and 1984 show about how dynasties end?
+Model: The old champion beat the young challenger once, and the young team learned from losing how hard it had to work. A year later the young team was better and took over in the same matchup.
+Why: Edmonton lost the 1983 Final and won the 1984 rematch.

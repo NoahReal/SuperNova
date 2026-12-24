@@ -1,97 +1,79 @@
 ---
 id: players-legends-13
-title: Marcel Dionne, Eric Lindros and Jarome Iginla
+title: The 2000s: Lindros, Iginla, Toews, Kane and the goalies
 unit: players-legends
 visuals: cmap:Marcel Dionne ; Eric Lindros ; Jarome Iginla ; Joe Thornton ; Jonathan Toews ; Patrick Kane ; Henrik Lundqvist ; Carey Price | links
 builds_on: players-legends-12
+sources: Eric Lindros, Wikipedia => https://en.wikipedia.org/wiki/Eric_Lindros ;; Jonathan Toews, Wikipedia => https://en.wikipedia.org/wiki/Jonathan_Toews ;; Carey Price, Wikipedia => https://en.wikipedia.org/wiki/Carey_Price ;; Joe Thornton, Wikipedia => https://en.wikipedia.org/wiki/Joe_Thornton
 ---
 
 ## Why it matters
 
 In this lesson: Marcel Dionne, Eric Lindros, Jarome Iginla, Joe Thornton, Jonathan Toews, Patrick Kane, Henrik Lundqvist, Carey Price and Roberto Luongo.
 
+These players filled the years between Gretzky and McDavid. Some won everything, some never won the Cup, and one refused to play for the team that drafted him and changed two franchises as a result.
+
 ## The basic idea
 
-Marcel Dionne: One of the NHL's top all-time scorers.
+**Marcel Dionne** scored 731 goals, mostly for Los Angeles, but never won the Cup. **Jarome Iginla**, Calgary's captain, scored 625 goals and set up Sidney Crosby's 2010 Olympic "Golden Goal". **Joe Thornton**, "Jumbo Joe", was traded from Boston to San Jose partway through 2005-06 and won the Hart Trophy that season.
 
-Eric Lindros: "The Big E," a dominant power forward and 1995 MVP.
+Chicago's two stars won three Cups together (2010, 2013, 2015): **Jonathan Toews**, the captain, who also won two Olympic golds, and **Patrick Kane**, who won the Hart in 2016 and the Conn Smythe in 2013.
 
-Jarome Iginla: Calgary captain who set up Crosby's 2010 Golden Goal.
+The goalies: **Henrik Lundqvist**, "King Henrik", was the Rangers' face for 15 years and won Olympic gold for Sweden in 2006. **Carey Price** of Montreal won the Hart and Vezina in 2015 and Olympic gold in 2014. **Roberto Luongo**, born in Montreal, was in goal for Canada's 2010 gold in Vancouver.
 
-Joe Thornton: "Jumbo Joe," elite playmaker and 2006 MVP.
+## How it works
 
-Jonathan Toews: Chicago captain with three Cups and two Olympic golds.
+Example: The Lindros trade. **Eric Lindros** was the most hyped junior player since Lemieux. Quebec drafted him first in 1991, but he refused to play there. In 1992 the Nordiques traded him to Philadelphia for six players, including a young Swede named Peter Forsberg, plus two first-round picks and $15 million. Lindros became a star and won the 1995 Hart in Philadelphia, but injuries cut his career short and he never won a Cup. The players Quebec got helped build the team that moved to Colorado and won the Cup in 1996 and 2001. A trade can be judged only years later.
 
-## More to know
+## Watch out for
 
-Patrick Kane: Chicago star with three Cups and the 2016 MVP.
-
-Henrik Lundqvist: "King Henrik," Rangers icon.
-
-Carey Price: Canadiens goalie and 2014 Olympic champion.
-
-Roberto Luongo: Montreal-born goalie who won the 2010 Olympics.
+Never winning the Cup doesn't make a player less great. Dionne and Iginla are both in the Hall of Fame. The Cup is a team prize, and a single player can't control whether his team is good enough.
 
 ## Questions
 
 Type: short
-Q: One of the NHL's top all-time scorers. Which player or legend is this?
-A: Marcel Dionne
-Choices: Nathan MacKinnon ; Jack Hughes
+Q: Which team drafted Eric Lindros first overall in 1991?
+A: The Quebec Nordiques
+Also: Quebec ; Nordiques
+Choices: The Philadelphia Flyers ; The Toronto Maple Leafs ; The Ottawa Senators
+Why: He refused to play there and was traded to Philadelphia in 1992.
 
 Type: short
-Q: "The Big E," a dominant power forward and 1995 MVP. Which player or legend is this?
-A: Eric Lindros
-Choices: Bobby Hull ; Mark Messier
+Q: Which future star did Quebec get in the Lindros trade?
+A: Peter Forsberg
+Also: Forsberg
+Choices: Joe Sakic ; Patrick Roy ; Mats Sundin
+Why: Forsberg helped Colorado win Cups in 1996 and 2001.
 
 Type: short
-Q: Calgary captain who set up Crosby's 2010 Golden Goal. Which player or legend is this?
+Q: Who set up Sidney Crosby's 2010 Golden Goal?
 A: Jarome Iginla
-Choices: Maurice Richard ; Hayley Wickenheiser
+Also: Iginla
+Choices: Jonathan Toews ; Joe Thornton ; Rick Nash
+Why: Iginla passed to Crosby, who scored in overtime against the US.
 
 Type: short
-Q: "Jumbo Joe," elite playmaker and 2006 MVP. Which player or legend is this?
-A: Joe Thornton
-Choices: Bryan Trottier ; Wayne Gretzky
+Q: How many Cups did Toews and Kane win together in Chicago?
+A: Three
+Also: 3
+Choices: Two ; Four ; One
+Why: 2010, 2013 and 2015.
 
 Type: short
-Q: Chicago captain with three Cups and two Olympic golds. Which player or legend is this?
-A: Jonathan Toews
-Choices: Mitch Marner ; Herb Brooks
-
-Type: short
-Q: Chicago star with three Cups and the 2016 MVP. Which player or legend is this?
-A: Patrick Kane
-Choices: Cassie Campbell-Pascall ; Ann-Renée Desbiens
-
-Type: short
-Q: "King Henrik," Rangers icon. Which player or legend is this?
-A: Henrik Lundqvist
-Choices: Joe Sakic ; Macklin Celebrini
-
-Type: short
-Q: Canadiens goalie and 2014 Olympic champion. Which player or legend is this?
+Q: Which goalie won both the Hart and the Vezina in 2015?
 A: Carey Price
-Choices: Connor McDavid ; Peter Forsberg
+Also: Price
+Choices: Henrik Lundqvist ; Roberto Luongo ; Tuukka Rask
+Why: He was the last goalie to win the Hart until Hellebuyck in 2025.
 
 Type: short
-Q: Montreal-born goalie who won the 2010 Olympics. Which player or legend is this?
-A: Roberto Luongo
-Choices: Don Cherry ; Wayne Gretzky
+Q: Joe Thornton won the 2006 Hart Trophy after being traded to which team?
+A: The San Jose Sharks
+Also: San Jose ; Sharks
+Choices: The Boston Bruins ; The Toronto Maple Leafs ; The Florida Panthers
+Why: He's the only player traded mid-season to win the Hart that year.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Marcel Dionne, Eric Lindros, Jarome Iginla, Joe Thornton).
-Model: Marcel Dionne: One of the NHL's top all-time scorers. Eric Lindros: "The Big E," a dominant power forward and 1995 MVP. Jarome Iginla: Calgary captain who set up Crosby's 2010 Golden Goal.
-
-Type: explain
-Q: Compare Marcel Dionne and Eric Lindros. What is each one, and what is the key difference between them?
-Model: Marcel Dionne: One of the NHL's top all-time scorers. Eric Lindros: "The Big E," a dominant power forward and 1995 MVP.
-
-Type: explain
-Q: Compare Jarome Iginla and Joe Thornton. What is each one, and what is the key difference between them?
-Model: Jarome Iginla: Calgary captain who set up Crosby's 2010 Golden Goal. Joe Thornton: "Jumbo Joe," elite playmaker and 2006 MVP.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Eric Lindros ; Joe Thornton ; Jarome Iginla ; Carey Price ; Patrick Kane
-Why: Eric Lindros: 1995. Joe Thornton: 2006. Jarome Iginla: 2010. Carey Price: 2014. Patrick Kane: 2016.
+Q: Why can a trade only be judged fairly years later?
+Model: Young players and draft picks take years to develop, and injuries can change a star's career. The Lindros trade looked like a win for Philadelphia at first, but the players Quebec received helped Colorado win two Cups.
+Why: The full value of a trade shows up over the following seasons.

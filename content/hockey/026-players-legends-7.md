@@ -1,92 +1,79 @@
 ---
 id: players-legends-7
-title: Nick Suzuki, Cole Caufield and Brayden Point
+title: Montreal's young core and Canada's women's stars
 unit: players-legends
 visuals: cmap:Nick Suzuki ; Cole Caufield ; Brayden Point ; Marie-Philip Poulin ; Sarah Nurse ; Sarah Fillier ; Natalie Spooner ; Ann-Renée Desbiens | map:Canada | links
 builds_on: players-legends-6
+sources: Marie-Philip Poulin, Wikipedia => https://en.wikipedia.org/wiki/Marie-Philip_Poulin ;; Sarah Nurse, Wikipedia => https://en.wikipedia.org/wiki/Sarah_Nurse ;; Montréal captures first Walter Cup, PWHL => https://www.thepwhl.com/en/news/2026/may/21/montreal-captures-first-walter-cup-poulin-voted-as-ilana-kloss-playoff-mvp ;; Nick Suzuki, Wikipedia => https://en.wikipedia.org/wiki/Nick_Suzuki
 ---
 
 ## Why it matters
 
 In this lesson: Nick Suzuki, Cole Caufield, Brayden Point, Marie-Philip Poulin, Sarah Nurse, Sarah Fillier, Natalie Spooner, Ann-Renée Desbiens and Brianne Jenner.
 
+Montreal had a big hockey year in 2026: the Canadiens' young core made a playoff run, and the Victoire won the PWHL title. Several of the players in this lesson are why.
+
 ## The basic idea
 
-Nick Suzuki: Montreal Canadiens captain.
+**Nick Suzuki** has captained the Canadiens since 2022, and **Cole Caufield**, a small sniper, reached 40 goals in 2025-26. **Brayden Point** won two Cups with Tampa Bay, scoring 14 goals in each of those playoff runs.
 
-Cole Caufield: Montreal sniper.
+The women: **Marie-Philip Poulin**, called "Captain Clutch", is the greatest big-game scorer in the sport. She captains Canada and the Montréal Victoire, was the PWHL's MVP in 2025 and the playoff MVP when Montréal won the 2026 Walter Cup. Goalie **Ann-Renée Desbiens** posted the shutout that clinched it.
 
-Brayden Point: Tampa Bay two-time Cup winner.
+**Sarah Nurse** set an Olympic record with 18 points when Canada won gold in 2022. **Sarah Fillier** went first in the 2024 PWHL draft, to New York. **Natalie Spooner** was the PWHL's first MVP, playing for Toronto, and **Brianne Jenner**, an Olympic champion, captains the Ottawa Charge.
 
-Marie-Philip Poulin: "Captain Clutch," who scored gold-winning goals in multiple Olympic finals for Canada.
+## How it works
 
-Sarah Nurse: Canadian Olympic champion who set a scoring record at the 2022 Olympics.
+Example: Poulin's Olympic finals. At 18, in Vancouver in 2010, she scored both goals in a 2-0 win over the US. In Sochi in 2014 she tied the final with 55 seconds left and then scored the overtime winner. She scored again in the 2018 final, which Canada lost in a shootout, and twice in the 2022 final, including the winner, as Canada beat the US 3-2. Scoring in four straight Olympic finals is something no other hockey player, man or woman, has done.
 
-## More to know
+## Watch out for
 
-Sarah Fillier: First overall pick in the 2024 PWHL Draft.
-
-Natalie Spooner: Toronto star and PWHL's first MVP.
-
-Ann-Renée Desbiens: Canada's Olympic champion goalie.
-
-Brianne Jenner: Canadian captain and Olympic champion.
+"Clutch" is easy to claim and hard to prove. Poulin's nickname holds up because the goals are on record: in gold-medal games, against the best opponent, again and again.
 
 ## Questions
 
 Type: short
-Q: Montreal Canadiens captain. Which player or legend is this?
-A: Nick Suzuki
-Choices: Nathan MacKinnon ; Al Arbour
-
-Type: short
-Q: Montreal sniper. Which player or legend is this?
-A: Cole Caufield
-Choices: Juuse Saros ; Herb Brooks
-
-Type: short
-Q: Tampa Bay two-time Cup winner. Which player or legend is this?
-A: Brayden Point
-Choices: J.T. Miller ; Brianne Jenner
-
-Type: short
-Q: "Captain Clutch," who scored gold-winning goals in multiple Olympic finals for Canada. Which player or legend is this?
+Q: Which player is known as "Captain Clutch"?
 A: Marie-Philip Poulin
-Choices: Kris Letang ; Paul Henderson
+Also: Poulin
+Choices: Sarah Nurse ; Brianne Jenner ; Hilary Knight
+Why: She scored in four straight Olympic finals.
 
 Type: short
-Q: Canadian Olympic champion who set a scoring record at the 2022 Olympics. Which player or legend is this?
-A: Sarah Nurse
-Choices: Toe Blake ; Henrik Lundqvist
+Q: How many points did Sarah Nurse score at the 2022 Olympics?
+A: 18
+Also: eighteen
+Choices: 12 ; 10 ; 24
+Why: It was an Olympic record for women's hockey.
 
 Type: short
-Q: First overall pick in the 2024 PWHL Draft. Which player or legend is this?
-A: Sarah Fillier
-Choices: Scotty Bowman ; Al MacInnis
-
-Type: short
-Q: Toronto star and PWHL's first MVP. Which player or legend is this?
-A: Natalie Spooner
-Choices: Kendall Coyne Schofield ; Denis Potvin
-
-Type: short
-Q: Canada's Olympic champion goalie. Which player or legend is this?
+Q: Which goalie shut out Ottawa to clinch the 2026 Walter Cup?
 A: Ann-Renée Desbiens
-Choices: Teemu Selänne ; Sidney Crosby
+Also: Desbiens ; Ann-Renee Desbiens
+Choices: Aerin Frankel ; Emerance Maschmeyer ; Kristen Campbell
+Why: Montréal won Game 4 4-0 in Ottawa.
 
 Type: short
-Q: Canadian captain and Olympic champion. Which player or legend is this?
-A: Brianne Jenner
-Choices: Aleksander Barkov ; Henrik Lundqvist
+Q: Who was the PWHL's first MVP?
+A: Natalie Spooner
+Also: Spooner
+Choices: Marie-Philip Poulin ; Taylor Heise ; Sarah Fillier
+Why: Spooner, of Toronto, won it for the 2024 season.
+
+Type: short
+Q: Who has captained the Montreal Canadiens since 2022?
+A: Nick Suzuki
+Also: Suzuki
+Choices: Cole Caufield ; Brendan Gallagher ; Lane Hutson
+Why: Suzuki was named captain at 23.
+
+Type: short
+Q: In which Olympic final did Poulin score both goals in a 2-0 win, at age 18?
+A: Vancouver 2010
+Also: 2010 ; Vancouver
+Choices: Sochi 2014 ; Turin 2006 ; Beijing 2022
+Why: In 2014 she scored the tying goal and the overtime winner instead.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Nick Suzuki, Cole Caufield, Brayden Point, Marie-Philip Poulin).
-Model: Nick Suzuki: Montreal Canadiens captain. Cole Caufield: Montreal sniper. Brayden Point: Tampa Bay two-time Cup winner.
-
-Type: explain
-Q: Compare Nick Suzuki and Cole Caufield. What is each one, and what is the key difference between them?
-Model: Nick Suzuki: Montreal Canadiens captain. Cole Caufield: Montreal sniper.
-
-Type: explain
-Q: Compare Brayden Point and Marie-Philip Poulin. What is each one, and what is the key difference between them?
-Model: Brayden Point: Tampa Bay two-time Cup winner. Marie-Philip Poulin: "Captain Clutch," who scored gold-winning goals in multiple Olympic finals for Canada.
+Q: What makes Marie-Philip Poulin's "clutch" reputation more than a nickname?
+Model: She scored in the 2010, 2014, 2018 and 2022 Olympic finals, including winning goals, all against the United States, the strongest opponent. That record in the biggest games is measurable, not just a feeling.
+Why: Clutch means performing best when the stakes are highest.

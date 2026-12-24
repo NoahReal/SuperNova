@@ -29,7 +29,7 @@ The NBA's 30 teams each play an 82-game season, which also includes the NBA Cup,
 
 Every June, the draft hands out young players: teams pick in reverse order of their record, so the worst teams pick first. The order of the first picks is set by a lottery among the teams that missed the playoffs, which stops teams losing on purpose to guarantee the top pick. The salary cap limits what a team can spend on players; teams that go over pay a luxury tax and, past two "aprons", lose ways to add players.
 
-Example: a team finishes with the third-worst record. It has a 14% chance of the first pick in the lottery, the same as the two teams below it, and can fall as far as seventh.
+Example: A team finishes with the third-worst record. It has a 14% chance of the first pick in the lottery, the same as the two teams below it, and can fall as far as seventh.
 
 ## Watch out for
 

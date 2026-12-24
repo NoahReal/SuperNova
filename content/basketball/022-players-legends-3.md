@@ -1,108 +1,79 @@
 ---
 id: players-legends-3
-title: Jamal Murray, Trae Young and Zion Williamson
+title: Second stars and role players: how the Knicks and Thunder won
 unit: players-legends
 visuals: cmap:Jamal Murray ; Trae Young ; Zion Williamson ; De'Aaron Fox ; Domantas Sabonis ; Bam Adebayo ; Karl-Anthony Towns ; Mikal Bridges | links
 builds_on: players-legends-2
+sources: 2026 NBA Finals, NBA.com => https://www.nba.com/news/2026-nba-finals-prove-historically-clutch ;; Mikal Bridges, Wikipedia => https://en.wikipedia.org/wiki/Mikal_Bridges ;; Jamal Murray, Wikipedia => https://en.wikipedia.org/wiki/Jamal_Murray ;; 2025 NBA Finals, Wikipedia => https://en.wikipedia.org/wiki/2025_NBA_Finals
 ---
 
 ## Why it matters
 
 In this lesson: Jamal Murray, Trae Young, Zion Williamson, De'Aaron Fox, Domantas Sabonis, Bam Adebayo, Karl-Anthony Towns, Mikal Bridges, Josh Hart, OG Anunoby, Jalen Williams and Chet Holmgren.
 
+Nobody wins a title alone. The last three champions each had one star and a group of players who did specific jobs well. This lesson is about those players.
+
 ## The basic idea
 
-Jamal Murray: Canadian guard from Kitchener and Denver's second star in their 2023 title.
+**Jamal Murray**, from Kitchener, Ontario, was Denver's second star in its 2023 title. **Jalen Williams** and **Chet Holmgren**, a thin 7-foot-1 shot-blocker who can also shoot threes, were Oklahoma City's in 2025.
 
-Trae Young: Atlanta's deep-shooting, flashy passer.
+The 2026 Knicks were built around Brunson with **Karl-Anthony Towns**, a big man who shoots like a guard; **Mikal Bridges**, a durable two-way wing; **Josh Hart**, a 6-foot-4 guard who rebounds like a forward; and **OG Anunoby**, an elite defender who had also won with Toronto in 2019.
 
-Zion Williamson: Powerful 2019 number one pick with rare athleticism.
+Other stars here: **Trae Young**, a deep-shooting passer; **Zion Williamson**, the 2019 first pick; **De'Aaron Fox**, one of the fastest guards; **Domantas Sabonis**, a Lithuanian rebounder and son of the great Arvydas Sabonis; and **Bam Adebayo**, Miami's big man who can guard every position.
 
-De'Aaron Fox: One of the fastest guards in the league.
+## How it works
 
-Domantas Sabonis: Lithuanian rebounding machine, son of legend Arvydas Sabonis.
+Example: A role player's night. In Game 1 of the 2026 Finals, Brunson scored 30, but Josh Hart had 15 rebounds, 6 assists and 4 steals, numbers that don't make headlines but win possessions. Each extra rebound or steal gives the team another shot. Over a seven-game series, a player who adds three or four extra possessions a night can be worth as much as a scorer.
 
-Bam Adebayo: Versatile Miami big man who can guard every position.
+## Watch out for
 
-## More to know
-
-Karl-Anthony Towns: Sharpshooting big man, a key piece of the Knicks' 2026 title team.
-
-Mikal Bridges: Durable two-way wing and Villanova teammate of Brunson, a 2026 champion with the Knicks.
-
-Josh Hart: Rebounding, high-energy Knicks glue guy and 2026 champion.
-
-OG Anunoby: Elite defender who won titles with Toronto (2019) and the Knicks (2026).
-
-Jalen Williams: Oklahoma City's second star in their 2025 title run.
-
-Chet Holmgren: Thin, 7-foot-1 shot-blocker and shooter for Oklahoma City.
+Role players aren't "bad" players. Most were stars in college. In the NBA they win by doing a few things very well: defending, rebounding, shooting from the corner.
 
 ## Questions
 
 Type: short
-Q: Canadian guard from Kitchener and Denver's second star in their 2023 title. Which player or legend is this?
+Q: Which Canadian guard from Kitchener was Denver's second star in 2023?
 A: Jamal Murray
-Choices: Joe Mazzulla ; Pat Summitt
+Also: Murray
+Choices: Shai Gilgeous-Alexander ; RJ Barrett ; Andrew Wiggins
+Why: Jokić and Murray led the Nuggets to their first title.
 
 Type: short
-Q: Atlanta's deep-shooting, flashy passer. Which player or legend is this?
-A: Trae Young
-Choices: Rick Fox ; Dirk Nowitzki
-
-Type: short
-Q: Powerful 2019 number one pick with rare athleticism. Which player or legend is this?
-A: Zion Williamson
-Choices: Jamal Murray ; LeBron James
-
-Type: short
-Q: One of the fastest guards in the league. Which player or legend is this?
-A: De'Aaron Fox
-Choices: Erik Spoelstra ; Juju Watkins
-
-Type: short
-Q: Lithuanian rebounding machine, son of legend Arvydas Sabonis. Which player or legend is this?
-A: Domantas Sabonis
-Choices: Desmond Bane ; James Naismith
-
-Type: short
-Q: Sharpshooting big man, a key piece of the Knicks' 2026 title team. Which player or legend is this?
-A: Karl-Anthony Towns
-Choices: Tyrese Maxey ; Sue Bird
-
-Type: short
-Q: Durable two-way wing and Villanova teammate of Brunson, a 2026 champion with the Knicks. Which player or legend is this?
-A: Mikal Bridges
-Choices: Jaylen Brown ; Vassilis Spanoulis
-
-Type: short
-Q: Rebounding, high-energy Knicks glue guy and 2026 champion. Which player or legend is this?
-A: Josh Hart
-Choices: Nick Nurse ; John Wooden
-
-Type: short
-Q: Elite defender who won titles with Toronto (2019) and the Knicks (2026). Which player or legend is this?
+Q: Which player won titles with both Toronto (2019) and New York (2026)?
 A: OG Anunoby
-Choices: Dennis Rodman ; Pascal Siakam
+Also: Anunoby ; OG
+Choices: Pascal Siakam ; Kyle Lowry ; Fred VanVleet
+Why: He was a young defender on the 2019 Raptors.
 
 Type: short
-Q: Oklahoma City's second star in their 2025 title run. Which player or legend is this?
-A: Jalen Williams
-Choices: Chauncey Billups ; Derrick White
+Q: How many rebounds did Josh Hart get in Game 1 of the 2026 Finals?
+A: 15
+Also: fifteen
+Choices: 5 ; 9 ; 22
+Why: He also had six assists and four steals.
+
+Type: short
+Q: Domantas Sabonis's father is which basketball great?
+A: Arvydas Sabonis
+Also: Sabonis
+Choices: Šarūnas Marčiulionis ; Toni Kukoč ; Vlade Divac
+Why: Arvydas was one of the best-passing centres ever.
+
+Type: short
+Q: Which two players were Oklahoma City's second and third stars in 2025?
+A: Jalen Williams and Chet Holmgren
+Also: Williams and Holmgren ; Holmgren and Williams
+Choices: Josh Giddey and Lu Dort ; Jalen Green and Amen Thompson ; Holmgren and Josh Giddey
+Why: They played beside Gilgeous-Alexander.
+
+Type: short
+Q: What makes Karl-Anthony Towns unusual for a big man?
+A: He shoots like a guard
+Also: he shoots threes ; his outside shooting
+Choices: He never shoots ; He only plays defence ; He's the shortest centre in the league
+Why: A centre who shoots threes pulls defenders away from the basket.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Jamal Murray, Trae Young, Zion Williamson, De'Aaron Fox).
-Model: Jamal Murray: Canadian guard from Kitchener and Denver's second star in their 2023 title. Trae Young: Atlanta's deep-shooting, flashy passer. Zion Williamson: Powerful 2019 number one pick with rare athleticism.
-
-Type: explain
-Q: Compare Jamal Murray and Trae Young. What is each one, and what is the key difference between them?
-Model: Jamal Murray: Canadian guard from Kitchener and Denver's second star in their 2023 title. Trae Young: Atlanta's deep-shooting, flashy passer.
-
-Type: explain
-Q: Compare Zion Williamson and De'Aaron Fox. What is each one, and what is the key difference between them?
-Model: Zion Williamson: Powerful 2019 number one pick with rare athleticism. De'Aaron Fox: One of the fastest guards in the league.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Zion Williamson ; Jamal Murray ; Jalen Williams ; Karl-Anthony Towns
-Why: Zion Williamson: 2019. Jamal Murray: 2023. Jalen Williams: 2025. Karl-Anthony Towns: 2026.
+Q: Why can a role player matter as much as a scorer in a playoff series?
+Model: Rebounds, steals and stops give his team extra possessions and take them away from the opponent. A few extra possessions every game add up over a series to as much as a scorer's points.
+Why: Josh Hart's rebounds and steals helped the Knicks win the 2026 Finals.

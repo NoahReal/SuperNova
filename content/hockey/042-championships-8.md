@@ -1,106 +1,108 @@
 ---
 id: championships-8
-title: Stanley Cup (NHL) 2018-19, 2019-20 and 2020-21
+title: Stanley Cups 2019 to 2026, and the MVPs of 2010 to 2012
 unit: championships
-visuals: cmap:Stanley Cup (NHL) 2018-19 ; Stanley Cup (NHL) 2019-20 ; Stanley Cup (NHL) 2020-21 ; Stanley Cup (NHL) 2021-22 ; Stanley Cup (NHL) 2022-23 ; Stanley Cup (NHL) 2023-24 ; Stanley Cup (NHL) 2024-25 ; Stanley Cup (NHL) 2025-26 | links
+visuals: cmap:St. Louis Blues ; Tampa Bay Lightning ; Florida Panthers ; Connor McDavid ; Carolina Hurricanes | links
 builds_on: championships-7
+sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions ;; 2020 Stanley Cup playoffs, Wikipedia => https://en.wikipedia.org/wiki/2020_Stanley_Cup_playoffs ;; Carolina Hurricanes win 2026 Stanley Cup, NHL.com => https://www.nhl.com/news/carolina-hurricanes-win-2026-stanley-cup-final ;; Hart Memorial Trophy, Wikipedia => https://en.wikipedia.org/wiki/Hart_Memorial_Trophy
 ---
 
 ## Why it matters
 
-In this lesson: Stanley Cup (NHL) 2018-19, Stanley Cup (NHL) 2019-20, Stanley Cup (NHL) 2020-21, Stanley Cup (NHL) 2021-22, Stanley Cup (NHL) 2022-23, Stanley Cup (NHL) 2023-24, Stanley Cup (NHL) 2024-25, Stanley Cup (NHL) 2025-26, Hart Trophy (NHL MVP) 2009-10, Hart Trophy (NHL MVP) 2010-11 and Hart Trophy (NHL MVP) 2011-12.
+In this lesson: St. Louis Blues, Tampa Bay Lightning, Florida Panthers, Connor McDavid and Carolina Hurricanes.
+
+These are the champions of the last eight seasons, the ones in today's highlight packages. They include a Cup won in a bubble with no fans and the two straight Finals that Edmonton lost to Florida.
 
 ## The basic idea
 
-Stanley Cup (NHL) 2018-19: Conn Smythe (playoff MVP): Ryan O'Reilly.
+**St. Louis** won its first Cup in 2019 after being last in the league in January. In 2020 the pandemic stopped the season in March; the playoffs were played in summer in two "bubble" cities, Edmonton and Toronto, with no fans, and **Tampa Bay** won in late September. Tampa Bay won again in 2021, with goalie Andrei Vasilevskiy as MVP.
 
-Stanley Cup (NHL) 2019-20: Conn Smythe (playoff MVP): Victor Hedman.
+**Colorado** won in 2022, with Cale Makar as MVP. **Vegas** won in 2023, its sixth season. **Florida** then beat Edmonton in two straight Finals: in seven games in 2024, when Connor McDavid was MVP despite losing, and in six in 2025. In 2026 **Carolina** beat Vegas in six games, with captain Jordan Staal as MVP.
 
-Stanley Cup (NHL) 2020-21: Conn Smythe (playoff MVP): Andrei Vasilevskiy.
+The three Hart Trophy winners in this lesson: Henrik Sedin (2010), Corey Perry (2011) and Evgeni Malkin (2012).
 
-Stanley Cup (NHL) 2021-22: Conn Smythe (playoff MVP): Cale Makar.
+## How it works
 
-Stanley Cup (NHL) 2022-23: Conn Smythe (playoff MVP): Jonathan Marchessault.
+Example: The 2024 Final. Florida won the first three games. Edmonton won the next three, two of them by big margins, and became only the third team to force a Game 7 after trailing a Final 3-0. Florida won Game 7 2-1 at home. McDavid, who had 42 points in the playoffs, won the Conn Smythe, only the second skater from a losing team ever to win it; most losing-team winners have been goalies. The lesson: one game decides a series, and even the best player in the world can't always win it.
 
-Stanley Cup (NHL) 2023-24: Conn Smythe (playoff MVP): Connor McDavid (on the losing team); Beat Edmonton in 7.
+## Watch out for
 
-## More to know
+The 2020 Cup was won in September, not June, and some people call it a "bubble Cup". The teams still had to win four rounds, under unusual pressure, so most players count it as fully earned.
 
-Stanley Cup (NHL) 2024-25: Conn Smythe (playoff MVP): Sam Bennett; Beat Edmonton again in 6.
+## The winners
 
-Stanley Cup (NHL) 2025-26: Conn Smythe (playoff MVP): Jordan Staal; Beat Vegas 4-2.
+2018-19: St. Louis Blues; Ryan O'Reilly was MVP.
 
-Hart Trophy (NHL MVP) 2009-10: Henrik Sedin.
+2019-20: Tampa Bay Lightning, in the bubble; Victor Hedman was MVP.
 
-Hart Trophy (NHL MVP) 2010-11: Corey Perry.
+2020-21: Tampa Bay Lightning; Andrei Vasilevskiy was MVP.
 
-Hart Trophy (NHL MVP) 2011-12: Evgeni Malkin.
+2021-22: Colorado Avalanche; Cale Makar was MVP.
+
+2022-23: Vegas Golden Knights; Jonathan Marchessault was MVP.
+
+2023-24: Florida Panthers, beating Edmonton in seven; Connor McDavid of losing Edmonton was MVP.
+
+2024-25: Florida Panthers, beating Edmonton again in six; Sam Bennett was MVP.
+
+2025-26: Carolina Hurricanes, beating Vegas 4-2; Jordan Staal was MVP.
+
+Hart Trophy 2009-10: Henrik Sedin.
+
+Hart Trophy 2010-11: Corey Perry.
+
+Hart Trophy 2011-12: Evgeni Malkin.
 
 ## Questions
 
 Type: short
-Q: Conn Smythe (playoff MVP): Ryan O'Reilly. Which championship is this?
-A: Stanley Cup (NHL) 2018-19
-Choices: Hart Trophy (NHL MVP) 2009-10 ; Stanley Cup (NHL) 1989-90
+Q: Where were the 2020 playoffs played?
+A: In bubbles in Edmonton and Toronto
+Also: Edmonton and Toronto ; in a bubble
+Choices: In Las Vegas only ; In each team's home arena ; In Tampa and Dallas
+Why: The pandemic forced the league to finish the season with no fans in two hub cities.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Victor Hedman. Which championship is this?
-A: Stanley Cup (NHL) 2019-20
-Choices: PWHL Walter Cup 2025 ; Stanley Cup (NHL) 1976-77
+Q: Which team beat Edmonton in both the 2024 and 2025 Finals?
+A: The Florida Panthers
+Also: Florida ; Panthers
+Choices: The Tampa Bay Lightning ; The Dallas Stars ; The Carolina Hurricanes
+Why: Seven games in 2024, six in 2025.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Andrei Vasilevskiy. Which championship is this?
-A: Stanley Cup (NHL) 2020-21
-Choices: Stanley Cup (NHL) 1972-73 ; Memorial Cup (CHL) 2023
+Q: Who won the Conn Smythe in 2024 even though his team lost?
+A: Connor McDavid
+Also: McDavid
+Choices: Sergei Bobrovsky ; Aleksander Barkov ; Leon Draisaitl
+Why: He had 42 playoff points.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Cale Makar. Which championship is this?
-A: Stanley Cup (NHL) 2021-22
-Choices: Olympic hockey (women) 1998 ; Memorial Cup (CHL) 2018
+Q: Who won the 2026 Stanley Cup?
+A: The Carolina Hurricanes
+Also: Carolina ; Hurricanes
+Choices: The Vegas Golden Knights ; The Colorado Avalanche ; The Florida Panthers
+Why: Carolina beat Vegas in six games.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Jonathan Marchessault. Which championship is this?
-A: Stanley Cup (NHL) 2022-23
-Choices: Hart Trophy (NHL MVP) 2010-11 ; Stanley Cup (NHL) 2005-06
+Q: Who won the Hart Trophy in 2010-11?
+A: Corey Perry
+Also: Perry
+Choices: Daniel Sedin ; Steven Stamkos ; Alex Ovechkin
+Why: Perry scored 50 goals for Anaheim that season.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Connor McDavid (on the losing team), Beat Edmonton in 7. Which championship is this?
-A: Stanley Cup (NHL) 2023-24
-Choices: Olympic hockey (men) 2018 ; Stanley Cup (NHL) 2001-02
-
-Type: short
-Q: Conn Smythe (playoff MVP): Sam Bennett, Beat Edmonton again in 6. Which championship is this?
-A: Stanley Cup (NHL) 2024-25
-Choices: Memorial Cup (CHL) 2024 ; Stanley Cup (NHL) 1998-99
-
-Type: short
-Q: Conn Smythe (playoff MVP): Jordan Staal, Beat Vegas 4-2. Which championship is this?
-A: Stanley Cup (NHL) 2025-26
-Choices: Finland ; Stanley Cup (NHL) 1995-96
-
-Type: short
-Q: Henrik Sedin. Which championship is this?
-A: Hart Trophy (NHL MVP) 2009-10
-Choices: Stanley Cup (NHL) 2024-25 ; Olympic hockey (men) 1998
-
-Type: short
-Q: Corey Perry. Which championship is this?
-A: Hart Trophy (NHL MVP) 2010-11
-Choices: Stanley Cup (NHL) 1972-73 ; Stanley Cup (NHL) 2014-15
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 2018-19, Stanley Cup (NHL) 2019-20, Stanley Cup (NHL) 2020-21, Stanley Cup (NHL) 2021-22).
-Model: Stanley Cup (NHL) 2018-19: Conn Smythe (playoff MVP): Ryan O'Reilly. Stanley Cup (NHL) 2019-20: Conn Smythe (playoff MVP): Victor Hedman. Stanley Cup (NHL) 2020-21: Conn Smythe (playoff MVP): Andrei Vasilevskiy.
-
-Type: explain
-Q: Compare Stanley Cup (NHL) 2018-19 and Stanley Cup (NHL) 2019-20. What is each one, and what is the key difference between them?
-Model: Stanley Cup (NHL) 2018-19: Conn Smythe (playoff MVP): Ryan O'Reilly. Stanley Cup (NHL) 2019-20: Conn Smythe (playoff MVP): Victor Hedman.
-
-Type: explain
-Q: Compare Stanley Cup (NHL) 2020-21 and Stanley Cup (NHL) 2021-22. What is each one, and what is the key difference between them?
-Model: Stanley Cup (NHL) 2020-21: Conn Smythe (playoff MVP): Andrei Vasilevskiy. Stanley Cup (NHL) 2021-22: Conn Smythe (playoff MVP): Cale Makar.
+Q: Who was playoff MVP when Florida won in 2025?
+A: Sam Bennett
+Also: Bennett
+Choices: Sam Reinhart ; Matthew Tkachuk ; Brad Marchand
+Why: Bennett led the playoffs in goals.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Stanley Cup (NHL) 2018-19 ; Stanley Cup (NHL) 2019-20 ; Stanley Cup (NHL) 2020-21 ; Stanley Cup (NHL) 2021-22 ; Stanley Cup (NHL) 2022-23
-Why: Stanley Cup (NHL) 2018-19: 2018. Stanley Cup (NHL) 2019-20: 2019. Stanley Cup (NHL) 2020-21: 2020. Stanley Cup (NHL) 2021-22: 2021. Stanley Cup (NHL) 2022-23: 2022.
+Q: Put these champions in order, earliest first.
+Items: St. Louis Blues ; Colorado Avalanche ; Vegas Golden Knights ; Carolina Hurricanes
+Why: 2019, 2022, 2023, 2026.
+
+Type: explain
+Q: Why did Edmonton's 2024 comeback still end in defeat, and what does that say about playoff series?
+Model: Edmonton came back from 0-3 to force a Game 7 but lost that game 2-1. A series is decided by the last game, so a great comeback and the best player on the ice still aren't enough if the deciding game goes the other way.
+Why: Florida won Game 7 at home.

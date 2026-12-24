@@ -26,7 +26,7 @@ Skating flat out is exhausting, so players come off after short shifts of about 
 
 The blue lines matter because of offside. An attacker can't be in the attacking zone before the puck gets there: the puck has to cross the blue line first. If both of a player's skates are past the line when the puck crosses, the linesman blows the whistle. Since 2020-21, a skate in the air above the line still counts as onside.
 
-Example: a winger races ahead of the puck carrier and crosses the blue line a stride early. The whistle goes, and the faceoff moves back to the neutral zone. That's why you'll see attackers slow down at the line, or the whole team wait for the puck before crossing.
+Example: A winger races ahead of the puck carrier and crosses the blue line a stride early. The whistle goes, and the faceoff moves back to the neutral zone. That's why you'll see attackers slow down at the line, or the whole team wait for the puck before crossing.
 
 If the score is tied after three periods in the regular season, teams play 5 minutes of overtime with only 3 skaters each, and the first goal wins. Still tied? A shootout: one shooter against the goalie, three rounds per team, then sudden death. A win is worth 2 points in the standings, and a loss in overtime or the shootout still earns 1.
 

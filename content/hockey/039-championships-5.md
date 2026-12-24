@@ -1,106 +1,108 @@
 ---
 id: championships-5
-title: Stanley Cup (NHL) 1985-86, 1986-87 and 1987-88
+title: Stanley Cups 1986 to 1996: the Oilers, Lemieux and Roy
 unit: championships
-visuals: cmap:Stanley Cup (NHL) 1985-86 ; Stanley Cup (NHL) 1986-87 ; Stanley Cup (NHL) 1987-88 ; Stanley Cup (NHL) 1988-89 ; Stanley Cup (NHL) 1989-90 ; Stanley Cup (NHL) 1990-91 ; Stanley Cup (NHL) 1991-92 ; Stanley Cup (NHL) 1992-93 | links
+visuals: cmap:Edmonton Oilers ; Patrick Roy ; Mario Lemieux ; New York Rangers ; Colorado Avalanche | links
 builds_on: championships-4
+sources: List of Stanley Cup champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Stanley_Cup_champions ;; Wayne Gretzky trade, Wikipedia => https://en.wikipedia.org/wiki/Wayne_Gretzky_trade ;; 1993 Stanley Cup Final, Wikipedia => https://en.wikipedia.org/wiki/1993_Stanley_Cup_Final
 ---
 
 ## Why it matters
 
-In this lesson: Stanley Cup (NHL) 1985-86, Stanley Cup (NHL) 1986-87, Stanley Cup (NHL) 1987-88, Stanley Cup (NHL) 1988-89, Stanley Cup (NHL) 1989-90, Stanley Cup (NHL) 1990-91, Stanley Cup (NHL) 1991-92, Stanley Cup (NHL) 1992-93, Stanley Cup (NHL) 1993-94, Stanley Cup (NHL) 1994-95 and Stanley Cup (NHL) 1995-96.
+In this lesson: Edmonton Oilers, Patrick Roy, Mario Lemieux, New York Rangers and Colorado Avalanche.
+
+This is the decade of the trade that shocked Canada, the last Canadian Cup, and the arrival of the NHL in new American markets. A lot of what fans still argue about started here.
 
 ## The basic idea
 
-Who was the winner of Stanley Cup (NHL) 1985-86? Montreal Canadiens.
+**Edmonton** won again in 1987 and 1988. Then, in August 1988, the Oilers traded Wayne Gretzky to Los Angeles. Edmonton still won in 1990 without him, led by Mark Messier.
 
-Stanley Cup (NHL) 1986-87: Conn Smythe (playoff MVP): Ron Hextall (on the losing team).
+**Montreal** won in 1986 behind a 20-year-old goalie, Patrick Roy, and again in 1993, the last time a Canadian team won the Cup. **Calgary** won in 1989.
 
-Who was the winner of Stanley Cup (NHL) 1987-88? Edmonton Oilers.
+**Pittsburgh** won back-to-back in 1991 and 1992 with Mario Lemieux, who was playoff MVP both years. The **New York Rangers** ended a 54-year drought in 1994, with Messier as captain. The **New Jersey Devils** won the 1995 Cup in a season shortened by a lockout, and the **Colorado Avalanche**, just moved from Quebec, won in 1996 in their first season in Denver.
 
-Stanley Cup (NHL) 1988-89: Conn Smythe (playoff MVP): Al MacInnis.
+## How it works
 
-Stanley Cup (NHL) 1989-90: Conn Smythe (playoff MVP): Bill Ranford.
+Example: Montreal's 1993 run. The Canadiens won 10 straight overtime games in those playoffs, still a record, with Roy in goal. In the Final against Gretzky's Los Angeles Kings, Montreal trailed in Game 2 when coach Jacques Demers asked for a measurement of Marty McSorley's stick. The curve was illegal, McSorley got a penalty, Montreal scored on the power play to tie the game and won in overtime, then took the series in five. One small rule, checked at the right moment, turned the Final.
 
-Who was the winner of Stanley Cup (NHL) 1990-91? Pittsburgh Penguins.
+## Watch out for
 
-## More to know
+The 1993 Cup is often called "the last Canadian Cup". That means the last won by a team based in Canada. Canadian players have won the Cup with American teams every year since.
 
-Who was the winner of Stanley Cup (NHL) 1991-92? Pittsburgh Penguins.
+## The winners
 
-Who was the winner of Stanley Cup (NHL) 1992-93? Montreal Canadiens.
+1985-86: Montreal Canadiens; Patrick Roy was MVP.
 
-Stanley Cup (NHL) 1993-94: Conn Smythe (playoff MVP): Brian Leetch.
+1986-87: Edmonton Oilers; Ron Hextall of losing Philadelphia was MVP.
 
-Stanley Cup (NHL) 1994-95: Conn Smythe (playoff MVP): Claude Lemieux.
+1987-88: Edmonton Oilers; Wayne Gretzky was MVP.
 
-Stanley Cup (NHL) 1995-96: Conn Smythe (playoff MVP): Joe Sakic.
+1988-89: Calgary Flames; Al MacInnis was MVP.
+
+1989-90: Edmonton Oilers; Bill Ranford was MVP.
+
+1990-91: Pittsburgh Penguins; Mario Lemieux was MVP.
+
+1991-92: Pittsburgh Penguins; Lemieux was MVP again.
+
+1992-93: Montreal Canadiens; Patrick Roy was MVP. The last Cup for a Canadian team.
+
+1993-94: New York Rangers; Brian Leetch was MVP.
+
+1994-95: New Jersey Devils; Claude Lemieux was MVP.
+
+1995-96: Colorado Avalanche; Joe Sakic was MVP.
 
 ## Questions
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1985-86?
-A: Montreal Canadiens
-Choices: Stanley Cup (NHL) 2005-06 ; Finland
+Q: Which team did Edmonton trade Wayne Gretzky to in 1988?
+A: The Los Angeles Kings
+Also: Los Angeles ; LA Kings ; Kings
+Choices: The New York Rangers ; The St. Louis Blues ; The Vancouver Canucks
+Why: The trade made hockey popular in California.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Ron Hextall (on the losing team). Which championship is this?
-A: Stanley Cup (NHL) 1986-87
-Choices: Olympic hockey (men) 1994 ; World Junior Championship (U20) 2025
+Q: Which was the last Canadian team to win the Stanley Cup?
+A: The Montreal Canadiens, in 1993
+Also: Montreal ; Montreal Canadiens ; Canadiens
+Choices: The Edmonton Oilers, in 1990 ; The Calgary Flames, in 1989 ; The Vancouver Canucks, in 1994
+Why: No team based in Canada has won since.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1987-88?
-A: Edmonton Oilers
-Choices: Connor McDavid ; Olympic hockey (women) 1998
+Q: How many straight overtime games did Montreal win in the 1993 playoffs?
+A: 10
+Also: ten
+Choices: 5 ; 7 ; 12
+Why: It's still a playoff record.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Al MacInnis. Which championship is this?
-A: Stanley Cup (NHL) 1988-89
-Choices: Hart Trophy (NHL MVP) 2023-24 ; Pittsburgh Penguins
+Q: Whose illegal stick turned Game 2 of the 1993 Final?
+A: Marty McSorley
+Also: McSorley
+Choices: Wayne Gretzky ; Luc Robitaille ; Rob Blake
+Why: Montreal tied the game on the power play and won in overtime.
 
 Type: short
-Q: Conn Smythe (playoff MVP): Bill Ranford. Which championship is this?
-A: Stanley Cup (NHL) 1989-90
-Choices: London Knights ; Stanley Cup (NHL) 1978-79
+Q: Who was playoff MVP for both of Pittsburgh's Cups in 1991 and 1992?
+A: Mario Lemieux
+Also: Lemieux
+Choices: Jaromír Jágr ; Ron Francis ; Tom Barrasso
+Why: Lemieux led the playoffs in scoring both years.
 
 Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1990-91?
-A: Pittsburgh Penguins
-Choices: Stanley Cup (NHL) 2001-02 ; Stanley Cup (NHL) 2024-25
-
-Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1991-92?
-A: Pittsburgh Penguins
-Choices: Stanley Cup (NHL) 2011-12 ; Philadelphia Flyers
-
-Type: short
-Q: Who was the winner of Stanley Cup (NHL) 1992-93?
-A: Montreal Canadiens
-Choices: Stanley Cup (NHL) 1978-79 ; Stanley Cup (NHL) 1970-71
-
-Type: short
-Q: Conn Smythe (playoff MVP): Brian Leetch. Which championship is this?
-A: Stanley Cup (NHL) 1993-94
-Choices: Toronto Maple Leafs ; Stanley Cup (NHL) 1978-79
-
-Type: short
-Q: Conn Smythe (playoff MVP): Claude Lemieux. Which championship is this?
-A: Stanley Cup (NHL) 1994-95
-Choices: Stanley Cup (NHL) 1964-65 ; Stanley Cup (NHL) 1970-71
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanley Cup (NHL) 1985-86, Stanley Cup (NHL) 1986-87, Stanley Cup (NHL) 1987-88, Stanley Cup (NHL) 1988-89).
-Model: Who was the winner of Stanley Cup (NHL) 1985-86? Montreal Canadiens. Stanley Cup (NHL) 1986-87: Conn Smythe (playoff MVP): Ron Hextall (on the losing team). Who was the winner of Stanley Cup (NHL) 1987-88? Edmonton Oilers.
-
-Type: explain
-Q: Compare Stanley Cup (NHL) 1985-86 and Stanley Cup (NHL) 1986-87. What is each one, and what is the key difference between them?
-Model: Who was the winner of Stanley Cup (NHL) 1985-86? Montreal Canadiens. Stanley Cup (NHL) 1986-87: Conn Smythe (playoff MVP): Ron Hextall (on the losing team).
-
-Type: explain
-Q: Compare Stanley Cup (NHL) 1987-88 and Stanley Cup (NHL) 1988-89. What is each one, and what is the key difference between them?
-Model: Who was the winner of Stanley Cup (NHL) 1987-88? Edmonton Oilers. Stanley Cup (NHL) 1988-89: Conn Smythe (playoff MVP): Al MacInnis.
+Q: Which team won the Cup in its first season after moving cities?
+A: The Colorado Avalanche
+Also: Colorado ; Avalanche
+Choices: The Dallas Stars ; The Carolina Hurricanes ; The Calgary Flames
+Why: The former Quebec Nordiques won in 1996.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Stanley Cup (NHL) 1985-86 ; Stanley Cup (NHL) 1986-87 ; Stanley Cup (NHL) 1987-88 ; Stanley Cup (NHL) 1988-89 ; Stanley Cup (NHL) 1989-90
-Why: Stanley Cup (NHL) 1985-86: 1985. Stanley Cup (NHL) 1986-87: 1986. Stanley Cup (NHL) 1987-88: 1987. Stanley Cup (NHL) 1988-89: 1988. Stanley Cup (NHL) 1989-90: 1989.
+Q: Put these Cups in order, earliest first.
+Items: Calgary's only Cup ; Edmonton wins without Gretzky ; Montreal's 1993 Cup ; The Rangers end their 54-year wait
+Why: 1989, 1990, 1993, 1994.
+
+Type: explain
+Q: Why do people say 1993 was the "last Canadian Cup" even though Canadians win it every year?
+Model: The phrase means the last Cup won by a team based in Canada. Canadian players keep winning on American teams, but no Canadian city's team has won since Montreal in 1993.
+Why: It's about where the team plays, not where players are from.

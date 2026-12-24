@@ -1,92 +1,77 @@
 ---
 id: players-legends-10
-title: Patrick Roy, Martin Brodeur and Dominik Hašek
+title: The great goalies and the defencemen who changed the game
 unit: players-legends
 visuals: cmap:Patrick Roy ; Martin Brodeur ; Dominik Hašek ; Ken Dryden ; Terry Sawchuk ; Jacques Plante ; Nicklas Lidström ; Ray Bourque | links
 builds_on: players-legends-9
+sources: Jacques Plante, Wikipedia => https://en.wikipedia.org/wiki/Jacques_Plante ;; Martin Brodeur, Wikipedia => https://en.wikipedia.org/wiki/Martin_Brodeur ;; Patrick Roy, Wikipedia => https://en.wikipedia.org/wiki/Patrick_Roy ;; Nicklas Lidström, Wikipedia => https://en.wikipedia.org/wiki/Nicklas_Lidstr%C3%B6m
 ---
 
 ## Why it matters
 
 In this lesson: Patrick Roy, Martin Brodeur, Dominik Hašek, Ken Dryden, Terry Sawchuk, Jacques Plante, Nicklas Lidström, Ray Bourque and Paul Coffey.
 
+The goalie is the one player who can win a series on his own. These are the goalies, and the defencemen in front of them, against whom every modern player is measured.
+
 ## The basic idea
 
-Patrick Roy: Four Cups and a record three Conn Smythes; fiery Quebec legend.
+**Patrick Roy** won four Cups, two with Montreal (1986, 1993) and two with Colorado (1996, 2001), and is the only player to win the Conn Smythe three times. **Martin Brodeur** of New Jersey holds the records for most wins (691) and shutouts (125). **Dominik Hašek**, "the Dominator", won the Hart Trophy twice, unusual for a goalie, and carried Czechia to the 1998 Olympic gold. **Ken Dryden** won six Cups with Montreal in eight seasons, then became an author and a federal cabinet minister. **Terry Sawchuk** set the shutout record (103) that stood until Brodeur. **Jacques Plante** made the mask normal.
 
-Martin Brodeur: NHL's all-time leader in wins and shutouts with New Jersey.
+On defence, **Nicklas Lidström** of Detroit won seven Norris Trophies and in 2008 became the first European captain to win the Cup. **Ray Bourque** played 21 seasons in Boston without winning, then won with Colorado in 2001 in his final game. **Paul Coffey**, a fast-skating defenceman on Edmonton's dynasty, scored 48 goals in 1985-86, the record for a defenceman.
 
-Dominik Hašek: "The Dominator," two-time MVP and hero of the 1998 Olympic gold.
+## How it works
 
-Ken Dryden: Montreal goalie with six Cups, later author and politician.
+Example: The mask. On November 1, 1959, Plante took a shot to the face from Andy Bathgate in New York and needed stitches. He refused to go back in without the fibreglass mask he wore in practice. His coach, Toe Blake, thought masks made goalies look weak but had no backup goalie, so he agreed. Montreal won that night and kept winning with Plante masked. Within about 15 years, nearly every NHL goalie wore one. One player's refusal changed the equipment of a whole position.
 
-Terry Sawchuk: Record-setting goalie of the 1950s and 60s.
+## Watch out for
 
-## More to know
-
-Jacques Plante: First goalie to regularly wear a mask.
-
-Nicklas Lidström: Seven-time Norris winner and first European captain to win the Cup.
-
-Ray Bourque: Boston icon who finally won the Cup with Colorado in 2001.
-
-Paul Coffey: Fast, offensive defenceman on Edmonton's dynasty.
+Goalie wins depend on the team. Brodeur's 691 wins came behind a strong defensive system for many years. Save percentage and playoff performance are better ways to compare goalies.
 
 ## Questions
 
 Type: short
-Q: Four Cups and a record three Conn Smythes, fiery Quebec legend. Which player or legend is this?
-A: Patrick Roy
-Choices: Hayley Wickenheiser ; Miro Heiskanen
-
-Type: short
-Q: NHL's all-time leader in wins and shutouts with New Jersey. Which player or legend is this?
+Q: Which goalie holds the NHL records for most wins and shutouts?
 A: Martin Brodeur
-Choices: Paul Maurice ; Brad Marchand
+Also: Brodeur
+Choices: Patrick Roy ; Terry Sawchuk ; Marc-André Fleury
+Why: Brodeur finished with 691 wins and 125 shutouts.
 
 Type: short
-Q: "The Dominator," two-time MVP and hero of the 1998 Olympic gold. Which player or legend is this?
-A: Dominik Hašek
-Choices: Sergei Bobrovsky ; Ken Dryden
+Q: Who is the only player to win the Conn Smythe Trophy three times?
+A: Patrick Roy
+Also: Roy
+Choices: Wayne Gretzky ; Martin Brodeur ; Sidney Crosby
+Why: Roy won it in 1986, 1993 and 2001.
 
 Type: short
-Q: Montreal goalie with six Cups, later author and politician. Which player or legend is this?
-A: Ken Dryden
-Choices: Mark Scheifele ; Taylor Heise
-
-Type: short
-Q: Record-setting goalie of the 1950s and 60s. Which player or legend is this?
-A: Terry Sawchuk
-Choices: Guy Lafleur ; Don Cherry
-
-Type: short
-Q: First goalie to regularly wear a mask. Which player or legend is this?
+Q: Which goalie made the mask a regular part of the game in 1959?
 A: Jacques Plante
-Choices: Sebastian Aho ; Nicklas Lidström
+Also: Plante
+Choices: Terry Sawchuk ; Glenn Hall ; Ken Dryden
+Why: He refused to return to a game without it after being cut by a shot.
 
 Type: short
-Q: Seven-time Norris winner and first European captain to win the Cup. Which player or legend is this?
+Q: Who was the first European captain to win the Stanley Cup?
 A: Nicklas Lidström
-Choices: Mark Messier ; Adam Fox
+Also: Lidström ; Lidstrom
+Choices: Peter Forsberg ; Mats Sundin ; Zdeno Chára
+Why: Lidström captained Detroit to the 2008 Cup.
 
 Type: short
-Q: Boston icon who finally won the Cup with Colorado in 2001. Which player or legend is this?
-A: Ray Bourque
-Choices: Viacheslav Fetisov ; Phil Esposito
+Q: How did Ray Bourque finally win a Stanley Cup?
+A: With Colorado in 2001, after 21 seasons in Boston
+Also: with Colorado in 2001 ; traded to Colorado
+Choices: With Boston in 1990 ; With Montreal in 1993 ; With Detroit in 1997
+Why: He retired right after the win.
 
 Type: short
-Q: Fast, offensive defenceman on Edmonton's dynasty. Which player or legend is this?
-A: Paul Coffey
-Choices: Al MacInnis ; Gavin McKenna
+Q: Which goalie carried Czechia to the 1998 Olympic gold?
+A: Dominik Hašek
+Also: Hašek ; Hasek ; Dominik Hasek
+Choices: Patrick Roy ; Dominik Furch ; Roman Čechmánek
+Why: Hašek also won the Hart Trophy in 1997 and 1998.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Patrick Roy, Martin Brodeur, Dominik Hašek, Ken Dryden).
-Model: Patrick Roy: Four Cups and a record three Conn Smythes, fiery Quebec legend. Martin Brodeur: NHL's all-time leader in wins and shutouts with New Jersey. Dominik Hašek: "The Dominator," two-time MVP and hero of the 1998 Olympic gold.
-
-Type: explain
-Q: Compare Patrick Roy and Martin Brodeur. What is each one, and what is the key difference between them?
-Model: Patrick Roy: Four Cups and a record three Conn Smythes, fiery Quebec legend. Martin Brodeur: NHL's all-time leader in wins and shutouts with New Jersey.
-
-Type: explain
-Q: Compare Dominik Hašek and Ken Dryden. What is each one, and what is the key difference between them?
-Model: Dominik Hašek: "The Dominator," two-time MVP and hero of the 1998 Olympic gold. Ken Dryden: Montreal goalie with six Cups, later author and politician.
+Q: Why is a goalie's career win total a weak way to rank goalies?
+Model: A win depends on the whole team scoring and defending, not just the goalie. A goalie on a strong team collects wins more easily, so save percentage and playoff play say more about the goalie himself.
+Why: Brodeur's records came partly from New Jersey's strong defensive system.

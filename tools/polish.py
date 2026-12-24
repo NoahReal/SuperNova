@@ -8,7 +8,14 @@ still point at the right question after questions are dropped.
   instead of opening "In two to four sentences of your own".
 - The picture question gets a plain wording, varied by lesson.
 """
-import re, zlib
+import re, zlib, os
+
+# hand-written wording for the written question, by course/lesson (tools/explain_q.txt)
+HAND = {}
+_p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'explain_q.txt')
+if os.path.exists(_p):
+    for _ln in open(_p, encoding='utf-8'):
+        if '|' in _ln and not _ln.startswith('#'): _k, _v = _ln.rstrip('\n').split('|', 1); HAND[_k.strip()] = _v.strip()
 
 TWO_FOUR = re.compile(r'^In two to four sentences of your own[,:]?\s*', re.I)
 MAIN = re.compile(r'^In two to four sentences of your own, explain the main ideas of this lesson \((.+?)\)\.?$', re.I)
@@ -57,14 +64,12 @@ def reword(q, key, body=''):
     if m:
         x = m.group(1); everyday = 'everyday' in m.group(2)
         ex = 'an everyday example' if everyday else 'one example'
-        opts = [f'Explain {x} in your own words, with {ex}.', f'How would you explain {x} to a friend? Use {ex}.']
-        if ':' not in x: opts.append(f'{cap(x)}: what is the key idea? Give {ex}.')
-        return 1, pick(key, opts)
+        return 1, f'Explain {x} in your own words, with {ex}.'
     m = HAPPEN.match(t)
     if m:
         x = m.group(1)
         if m.group(2).lower() == 'was it':
-            return 1, pick(key, [f'What was {x}, and why does it matter?', f'Why does {x} matter? Start with what it was.'])
+            return 1, f'Explain {x}: what it was, and why it matters.'
         return 1, pick(key, [f'What happened in {x}, and why does it matter?', f'Explain {x} in your own words: what happened, and why does it matter?'])
     m = COMPARE.match(t)
     if m:
@@ -82,7 +87,7 @@ def reword(q, key, body=''):
     m = re.match(r'^(.+?)\. What (is it|was it|happened), and why does it matter\?$', TWO_FOUR.sub('', t))
     if m and len(m.group(1)) < 80:
         x = m.group(1).rstrip('?')
-        return 1, (f'What happened in {x}, and why does it matter?' if m.group(2) == 'happened' else f'What {m.group(2).split()[0]} {x}, and why does it matter?')
+        return 1, (f'What happened in {x}, and why does it matter?' if m.group(2) == 'happened' else f'Explain {x}: what {"it was" if m.group(2).startswith("was") else "it is"}, and why it matters.')
     if TWO_FOUR.match(t):                                   # hand-written, with the stock opening
         rest = TWO_FOUR.sub('', t)
         return 0, cap(rest)
@@ -99,6 +104,7 @@ def polish(lessons, cid):
                 if l.get('level') == 'basic': continue
                 rank, text = reword(q, key)
                 text = proper(text, body)
+                if f'{cid}/{l["id"]}' in HAND: rank, text = -1, HAND[f'{cid}/{l["id"]}']
                 if best is None or rank < best[0]: best = (rank, text, q)
                 continue
             if q['q'] == PICTURE:

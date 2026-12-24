@@ -1,0 +1,159 @@
+# Hand-written wording for a lesson's written-explanation question (course/lesson|question). tools/polish.py uses it in place of the generated wording.
+religions/muhammad|How did a merchant's preaching in Mecca become a community that ruled Arabia within about 20 years?
+religions/quran|Why do Muslims put such weight on reciting the Quran in Arabic, and how are its surahs arranged?
+religions/pillars|Which practices do the Five Pillars ask of a Muslim, and how do they shape an ordinary year?
+religions/split|Why did the question of who should lead after Muhammad divide Muslims into Sunni and Shia?
+religions/shia|What separates Twelver, Ismaili and Zaydi Shia, and where does each mainly live?
+religions/law|How is sharia different from fiqh, and why do the four Sunni law schools reach different rulings?
+religions/sufi|What are Sufis trying to reach, and what practices do they use to get there?
+religions/empires|How did the Umayyads and Abbasids spread Islamic rule, and what did the Crusades change in that world?
+religions/modislam|How did European rule and independence shape the religious movements of modern Muslim countries?
+religions/vedas|How do the Upanishads change the focus of the older Vedas?
+religions/karma|How do karma and samsara explain rebirth in Hindu thought, and what does moksha end?
+religions/gita|What dilemma does Arjuna face at the start of the Bhagavad Gita, and how does Krishna answer it?
+religions/hindutrad|How do devotion to Vishnu, Shiva and the Goddess differ, and what did reformers like Ram Mohan Roy want to change?
+religions/jain|Why do Jains take non-violence further than almost any other tradition, and what does that look like in daily life?
+religions/sikh|What did Guru Nanak teach about God and caste, and why is the Guru Granth Sahib treated as a living Guru?
+religions/buddha|What did the young prince Siddhartha see that made him leave home, and what did he find under the Bodhi tree?
+religions/truths|How do the Four Noble Truths describe suffering, and how does the Eightfold Path answer them?
+religions/anatta|What does the Buddha mean by "non-self", and how does dependent origination explain it?
+religions/schools|How do Theravada and Mahayana differ on who can become enlightened, and where is each practised?
+religions/zen|How do Zen meditation, Pure Land faith and Nichiren chanting offer three different routes in Japanese Buddhism?
+religions/china|How do Confucius and Laozi give different answers to the question of how to live well?
+religions/shinto|What are kami, and how does Shinto show up in Japanese life without a founder or a single holy book?
+religions/zoro|What did Zoroaster teach about good and evil, and which later religions may have borrowed from it?
+religions/bahai|What does the Bahá'í Faith teach about the unity of religions, and why have Bahá'ís faced persecution in Iran?
+religions/compare|Pick two traditions from the course: how do they differ on what happens after death?
+religions/today|Why is religion growing in some parts of the world and declining in others?
+history/greece|How did a small alliance of Greek cities defeat the Persian Empire, and what did victory do to Athens and Sparta?
+history/vikings|Why did Scandinavians raid and trade across Europe from about 793, and where did they settle?
+history/feudal|How did land, loyalty and military service tie lords, knights and peasants together in medieval Europe?
+history/crusades|Why did European Christians launch the Crusades, and what did they leave behind in the Middle East?
+history/magna|What did the barons force King John to accept in 1215, and how did it lead to parliament?
+history/hundred|How did the Hundred Years' War turn England and France into separate nations?
+history/alexander|How did Alexander's conquests spread Greek culture from Egypt to India?
+history/tang|What did Tang and Song China invent or build that made it the richest society of its time?
+history/glorious|How did England go from executing a king in 1649 to inviting new monarchs in 1688?
+history/napoleon|How did Napoleon redraw the map of Europe, and what did the Congress of Vienna try to put back?
+history/unify|How did Italy and Germany each become one country in the 1860s and 1870s?
+history/suffrage|How did women win the vote, and why did it come at such different times in different countries?
+history/mexrev|What did the Mexican Revolution of 1910 fight over, and what did the 1917 constitution promise?
+history/peter|How did Peter the Great try to make Russia a European power?
+history/haiti|How did enslaved people in Saint-Domingue create the first Black republic in 1804?
+history/bolivar|How did Spain's American colonies win independence in the 1810s and 1820s, and why didn't they stay united?
+history/opium|How did the Opium Wars begin China's "century of humiliation"?
+history/meiji|How did Meiji Japan modernize so fast after 1868 that it beat Russia in 1905?
+history/scramble|How did European powers divide almost all of Africa between 1881 and 1914, and what did the borders ignore?
+history/spain|Who fought in the Spanish Civil War, and why did outside powers join in?
+history/holocaust|How did Nazi Germany move from discrimination against Jews to systematic murder?
+history/un|Why was the United Nations founded in 1945, and what does the Universal Declaration of Human Rights promise?
+history/korea|How did Korea come to be divided, and why did the war of 1950 to 1953 end without a peace treaty?
+history/mao|How did the Communists win China in 1949, and what did the Great Leap Forward and Cultural Revolution do to the country?
+history/cuba|How did Castro's revolution lead to the 1962 missile crisis, and how was nuclear war avoided?
+history/space|Why did the United States and the Soviet Union race to space, and how did Apollo 11 end the race?
+history/israel|How did the founding of Israel in 1948 lead to repeated wars and the question of Palestinian statehood?
+history/iran|How did Iran go from a monarchy allied to the West to an Islamic republic in 1979?
+history/india|How did India win independence in 1947, and why was it partitioned?
+history/apartheid|How did apartheid divide South Africans by law, and how did it end?
+history/vietnam|Why did the United States fight in Vietnam, and why did it withdraw?
+history/fall1989|How did the Berlin Wall fall in 1989, and why did the Soviet Union break up two years later?
+history/terror|How did the September 11 attacks lead to wars in Afghanistan and Iraq?
+history/arabspring|Why did protests spread across the Arab world in 2011, and why did they end so differently in each country?
+history/genocide|What makes a mass killing a genocide under international law, and why is it so hard to prevent?
+history/armenian|What happened to the Ottoman Empire's Armenians in 1915, and why is it still disputed by governments?
+history/holodomor|How did Soviet grain policy cause the famine in Ukraine in 1932 and 1933?
+history/cambodia|What did the Khmer Rouge try to build in Cambodia, and how did it lead to mass death?
+history/rwanda|How did about 800,000 people die in Rwanda in 100 days in 1994, and why didn't the world stop it?
+history/srebrenica|What happened at Srebrenica in 1995, and how did the wars in former Yugoslavia lead there?
+history/sources|What makes a primary source different from a secondary one, and why can't historians just trust it?
+history/schools|Why do historians looking at the same past reach different conclusions?
+history/causes|How do historians weigh long-term causes against chance events?
+history/archaeo|What can archaeology and oral history tell us that written records can't?
+history/memory|Why do countries argue over statues and memorials?
+history/propaganda|How can you tell when a source is trying to persuade you rather than inform you?
+history/numbers|How do historians use numbers like wages, prices and population to test big claims?
+history/greatmen|Do great individuals change history, or do larger forces carry them along?
+history/myths|Why do countries tell simplified stories about their past, and what do those stories leave out?
+history/disease|How have epidemics changed the course of history, from the Black Death to smallpox in the Americas?
+history/climate|How have changes in climate helped bring down or build up societies?
+history/divergence|Why did western Europe pull ahead of China and India after about 1800?
+history/money|How did the gold standard work, and why did Bretton Woods replace it?
+history/militaryrev|How has new military technology changed who wins wars?
+history/energy|How did the switch from muscle and wood to coal and oil change how people live?
+history/migration|What pushes and pulls people to move, and how have migrations changed whole regions?
+history/cities|Why did cities grow so much in the last 200 years, and what problems came with them?
+history/states|What does it take to build a working state: taxes, armies, laws or loyalty?
+history/population|What is the demographic transition, and why does it happen as countries get richer?
+history/food|How did new crops and farming methods feed a world population that grew from 1 billion to 8 billion?
+history/rights|How did rights once held by a few spread to more and more people?
+history/women|How have women's legal and economic positions changed over the last two centuries?
+history/labour|How did workers organize unions, and what did they win?
+history/revcomp|What do the American, French and Russian revolutions have in common, and where do they differ?
+history/totalitarian|How did Hitler's Germany, Stalin's Soviet Union and Mao's China control their people, and how were they different?
+history/democracy|Why has democracy spread in waves rather than steadily?
+history/decolcomp|Why was decolonisation peaceful in some countries and violent in others?
+history/collapse|Why do civilisations collapse, and what usually comes after?
+history/globalwaves|What drove the waves of globalisation before 1914 and after 1945, and what interrupted them?
+history/secular|How have countries separated religion and government, and why do they do it differently?
+history/nuclear|How did nuclear weapons change the way great powers fight and negotiate?
+history/environment|How have people changed their environments, and when did that start to worry them?
+history/inequality|How has the gap between rich and poor changed over history, and what has narrowed it?
+history/info|How did writing, printing and the internet each change who has power?
+history/treaties|What did the numbered treaties promise First Nations, and why are they still argued over in court?
+history/debates|Pick one of these debates (Rome's fall, the causes of 1914, the atomic bomb) and give the strongest case on each side.
+history/empiredebate|What did empires leave behind, and how do historians weigh the harm against the institutions and trade they created?
+history/colddebate|Who started the Cold War? Give the case historians make for blaming each side.
+history/livingdebate|Did the Industrial Revolution make workers better or worse off in its first decades? Give the evidence on each side.
+history/usingpast|How can politicians and citizens use history well, and how can it be misused?
+philosophy/epis|What is the difference between believing something and knowing it?
+philosophy/skep|Why did Descartes doubt everything he could, and what did he decide he couldn't doubt?
+philosophy/emp|How do Locke, Berkeley and Hume each answer the question of where knowledge comes from?
+philosophy/god|Pick one argument for God's existence and give the strongest objection to it.
+philosophy/kant|How did Kant say the mind shapes what we experience?
+philosophy/sci|How did Popper and Kuhn disagree about how science makes progress?
+philosophy/language|How did Wittgenstein's view of meaning change between his early and late work?
+philosophy/mind|How can the mind and the body be related, and what is the hard problem of consciousness?
+philosophy/free|If every event has a cause, can our choices still be free?
+philosophy/ethq|What makes an action right or wrong, according to the main theories in this course?
+philosophy/virtue|How does virtue ethics judge a person differently from a rule-based theory?
+philosophy/util|What does utilitarianism tell you to do, and what is the strongest objection to it?
+philosophy/deon|How does Kant's categorical imperative decide whether an action is right?
+philosophy/applied|Choose one case, from the trolley problem to AI, and show how two ethical theories would answer it.
+philosophy/contract|How do Hobbes, Locke and Rousseau each explain why people accept a government?
+philosophy/rights|What is Mill's harm principle, and where would it limit what the state can stop you doing?
+philosophy/justice|How do Rawls and Nozick disagree about what a fair society owes its members?
+philosophy/marx|What did Marx think was wrong with capitalism, and what did he predict would replace it?
+philosophy/nietzsche|What did Nietzsche mean by "God is dead", and what did he think people should do about it?
+philosophy/feminism|What questions does feminist philosophy ask that older philosophy left out?
+philosophy/exist|What do existentialists mean when they say "existence comes before essence"?
+empires/ottoman|How did the Ottomans hold together an empire of many religions and peoples for six centuries?
+empires/safavid|How did the Safavids make Shia Islam the faith of Persia, and why did that matter for their neighbours?
+empires/mughal|How did Akbar govern a mostly Hindu population as a Muslim emperor?
+empires/mingqing|How did the Ming and Qing govern China, and why did the Qing struggle against Western powers after 1800?
+empires/russia|How did Russia expand from Moscow across Siberia to the Pacific?
+empires/aztecinca|How did the Aztec and Inca empires rule millions of people, and why did they fall so quickly to Spain?
+empires/habsburg|How did one family come to rule Spain, Austria, the Netherlands and much of the Americas?
+empires/whyeurope|Why did Europeans, rather than Chinese or Ottomans, build overseas empires after 1500?
+empires/portugal|How did a small country like Portugal build a trading empire from Brazil to Macau?
+empires/spainamericas|How did Spain govern its American colonies, and who did the work?
+empires/exchange|What crossed the Atlantic in the Columbian Exchange, and who gained or lost from it?
+empires/slavetrade|How did the Atlantic slave trade work, and how many people did it carry?
+empires/dutch|How did the Dutch East India Company act like a state as well as a business?
+empires/britfirst|Why did Britain's first empire in America and the Caribbean depend on sugar, tobacco and slavery?
+empires/newfrance|How did France's empire in North America differ from its later empire in Africa and Asia?
+empires/settler|What happened to Indigenous peoples in settler colonies like Canada, Australia and the United States?
+empires/raj|How did a trading company end up ruling most of India?
+empires/opium|Why did Britain go to war with China over opium, and what did China lose?
+empires/scramble|Why did European powers rush to claim Africa after 1880, and what did the Berlin Conference decide?
+empires/congo|Why is the Congo Free State remembered as one of the worst colonial regimes?
+empires/britpeak|How did a small island come to rule about a quarter of the world's people by 1920?
+empires/japan|Why did Japan build an empire in Asia, and how did it end in 1945?
+empires/usempire|Is the United States an empire? Give the case for and against.
+empires/mandates|How did Britain and France divide the Ottoman Middle East after 1918, and what problems did the borders create?
+empires/whyend|Why did most European empires end within about 30 years after 1945?
+empires/partition|Why was British India divided into India and Pakistan, and what did partition cost?
+empires/asiawars|Why did independence come through long wars in Vietnam and Indonesia?
+empires/africafree|How did most of Africa win independence between 1957 and 1975?
+empires/suez|Why did the 1956 Suez Crisis show that Britain and France were no longer great powers?
+empires/soviet|Was the Soviet Union an empire, and why did it break apart in 1991?
+empires/legacy|What did empires leave behind that still shapes the world today?

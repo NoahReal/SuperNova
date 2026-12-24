@@ -1,103 +1,77 @@
 ---
 id: players-legends-14
-title: Vassilis Spanoulis, Šarūnas Jasikevičius and Juan Carlos Navarro
+title: EuroLeague legends and the great NBA coaches
 unit: players-legends
 visuals: cmap:Vassilis Spanoulis ; Šarūnas Jasikevičius ; Juan Carlos Navarro ; Sergio Llull ; Facundo Campazzo ; Nikola Mirotić ; Mike James ; Gregg Popovich | map:Montenegro | links
 builds_on: players-legends-13
+sources: Vassilis Spanoulis, Wikipedia => https://en.wikipedia.org/wiki/Vassilis_Spanoulis ;; Phil Jackson, Wikipedia => https://en.wikipedia.org/wiki/Phil_Jackson ;; Gregg Popovich, Wikipedia => https://en.wikipedia.org/wiki/Gregg_Popovich ;; Steve Kerr, Wikipedia => https://en.wikipedia.org/wiki/Steve_Kerr
 ---
 
 ## Why it matters
 
 In this lesson: Vassilis Spanoulis, Šarūnas Jasikevičius, Juan Carlos Navarro, Sergio Llull, Facundo Campazzo, Nikola Mirotić, Mike James, Gregg Popovich, Phil Jackson, Red Auerbach, Pat Riley and Steve Kerr.
 
+Europe's best players are heroes at home even if they're less known in North America. And the coaches in this lesson won more NBA titles between them than most franchises.
+
 ## The basic idea
 
-Vassilis Spanoulis: "Kill Bill," three-time EuroLeague champion and Final Four MVP.
+The EuroLeague stars: **Vassilis Spanoulis**, "Kill Bill", won three EuroLeague titles and was Final Four MVP each time. **Šarūnas Jasikevičius** won four as a player, then became a top coach. **Juan Carlos Navarro** of Barcelona was famous for his high floater, the "bomba". **Sergio Llull** of Real Madrid is known for long buzzer-beaters, and **Facundo Campazzo**, an Argentine point guard, became a Madrid favourite. **Nikola Mirotić** starred for Spain and several top clubs. **Mike James**, an American, became the EuroLeague's all-time leading scorer.
 
-Šarūnas Jasikevičius: Four-time EuroLeague champion as a player, then a top coach.
+The coaches: **Red Auerbach** built Boston's dynasty and lit a cigar when a win was sealed. **Phil Jackson** won a record 11 titles, six with Chicago and five with the Lakers. **Pat Riley** coached the "Showtime" Lakers and later built Miami's champions as team president. **Gregg Popovich** won five titles with San Antonio and has the most regular-season wins of any coach; he stepped down in 2025. **Steve Kerr** won five titles as a player and four as Golden State's coach.
 
-Juan Carlos Navarro: Barcelona legend famous for his "bomba" floater.
+## How it works
 
-Sergio Llull: Real Madrid icon famous for long-range buzzer-beaters.
+Example: Count Steve Kerr's rings. As a player: three with Chicago (1996, 1997, 1998) and two with San Antonio (1999, 2003). As a coach: four with Golden State (2015, 2017, 2018, 2022). That's nine titles, learned from two of the greatest coaches, Jackson and Popovich, before he became one himself.
 
-Facundo Campazzo: Argentine point guard and Real Madrid star.
+## Watch out for
 
-Nikola Mirotić: Montenegro-born Spain forward, a EuroLeague MVP.
-
-## More to know
-
-Mike James: The EuroLeague's all-time leading scorer.
-
-Gregg Popovich: Spurs coach with five titles and the most regular-season wins in NBA history; stepped down in 2025.
-
-Phil Jackson: "The Zen Master," won a record 11 titles coaching the Bulls and Lakers.
-
-Red Auerbach: Architect of the Celtics dynasty, famous for lighting victory cigars.
-
-Pat Riley: Coached "Showtime" Lakers and built Miami's titles as president.
-
-Steve Kerr: Five-time champion as a player and four-time as Golden State's coach.
+A coach's titles depend on his players. Jackson coached Jordan, Pippen, Shaq and Kobe. That doesn't erase his skill: many coaches have had great players and won nothing.
 
 ## Questions
 
 Type: short
-Q: "Kill Bill," three-time EuroLeague champion and Final Four MVP. Which player or legend is this?
-A: Vassilis Spanoulis
-Choices: Carmelo Anthony ; Arike Ogunbowale
+Q: How many NBA titles did Phil Jackson win as a coach?
+A: 11
+Also: eleven
+Choices: 9 ; 6 ; 13
+Why: Six with Chicago and five with the Lakers.
 
 Type: short
-Q: Four-time EuroLeague champion as a player, then a top coach. Which player or legend is this?
-A: Šarūnas Jasikevičius
-Choices: Michael Jordan ; Gregg Popovich
+Q: How many titles did Steve Kerr win as a player and coach combined?
+A: Nine
+Also: 9
+Choices: Five ; Seven ; Eleven
+Why: Five as a player and four as a coach.
 
 Type: short
-Q: Barcelona legend famous for his "bomba" floater. Which player or legend is this?
-A: Juan Carlos Navarro
-Choices: Kahleah Copper ; OG Anunoby
+Q: What was Red Auerbach's famous victory ritual?
+A: Lighting a cigar
+Also: a victory cigar ; lighting a cigar on the bench
+Choices: Throwing his tie ; Shaking every fan's hand ; Ringing a bell
+Why: He lit it once he decided a win was safe.
 
 Type: short
-Q: Real Madrid icon famous for long-range buzzer-beaters. Which player or legend is this?
-A: Sergio Llull
-Choices: Bob Cousy ; Mike James
-
-Type: short
-Q: Argentine point guard and Real Madrid star. Which player or legend is this?
-A: Facundo Campazzo
-Choices: Josh Giddey ; Steve Kerr
-
-Type: short
-Q: The EuroLeague's all-time leading scorer. Which player or legend is this?
+Q: Who is the EuroLeague's all-time leading scorer?
 A: Mike James
-Choices: Šarūnas Jasikevičius ; Chauncey Billups
+Also: James
+Choices: Vassilis Spanoulis ; Juan Carlos Navarro ; Sergio Llull
+Why: He passed Spanoulis's total.
 
 Type: short
-Q: Spurs coach with five titles and the most regular-season wins in NBA history, stepped down in 2025. Which player or legend is this?
+Q: What was Juan Carlos Navarro's signature shot called?
+A: The bomba
+Also: bomba ; a floater
+Choices: The skyhook ; The Euro step ; The Dream Shake
+Why: A high, soft floater over taller defenders.
+
+Type: short
+Q: Which coach has the most regular-season wins in NBA history?
 A: Gregg Popovich
-Choices: Jaylen Brown ; Sue Bird
-
-Type: short
-Q: "The Zen Master," won a record 11 titles coaching the Bulls and Lakers. Which player or legend is this?
-A: Phil Jackson
-Choices: Maya Moore ; Patrick Ewing
-
-Type: short
-Q: Architect of the Celtics dynasty, famous for lighting victory cigars. Which player or legend is this?
-A: Red Auerbach
-Choices: Zion Williamson ; Sergio Llull
-
-Type: short
-Q: Coached "Showtime" Lakers and built Miami's titles as president. Which player or legend is this?
-A: Pat Riley
-Choices: Jalen Brunson ; Natalie Achonwa
+Also: Popovich ; Pop
+Choices: Phil Jackson ; Don Nelson ; Pat Riley
+Why: He coached San Antonio from 1996 to 2025.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Vassilis Spanoulis, Šarūnas Jasikevičius, Juan Carlos Navarro, Sergio Llull).
-Model: Vassilis Spanoulis: "Kill Bill," three-time EuroLeague champion and Final Four MVP. Šarūnas Jasikevičius: Four-time EuroLeague champion as a player, then a top coach. Juan Carlos Navarro: Barcelona legend famous for his "bomba" floater.
-
-Type: explain
-Q: Compare Vassilis Spanoulis and Šarūnas Jasikevičius. What is each one, and what is the key difference between them?
-Model: Vassilis Spanoulis: "Kill Bill," three-time EuroLeague champion and Final Four MVP. Šarūnas Jasikevičius: Four-time EuroLeague champion as a player, then a top coach.
-
-Type: explain
-Q: Compare Juan Carlos Navarro and Sergio Llull. What is each one, and what is the key difference between them?
-Model: Juan Carlos Navarro: Barcelona legend famous for his "bomba" floater. Sergio Llull: Real Madrid icon famous for long-range buzzer-beaters.
+Q: How much credit does a coach deserve for titles won with great players?
+Model: Great players make titles possible, but many coaches with great players never win. A coach still has to build a system, manage egos and make adjustments, so the credit is shared.
+Why: Jackson won with Jordan and Kobe, but others coached stars without winning.

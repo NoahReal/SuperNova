@@ -1,90 +1,73 @@
 ---
 id: teams-4
-title: New Orleans Pelicans, Atlanta Hawks and Brooklyn Nets
+title: Pelicans, Magic, Hawks and the luck of the lottery
 unit: teams
 visuals: cmap:New Orleans Pelicans ; Atlanta Hawks ; Brooklyn Nets ; Orlando Magic ; Charlotte Hornets ; Washington Wizards ; Las Vegas Aces ; New York Liberty | links
 builds_on: teams-3
+sources: NBA draft lottery, Wikipedia => https://en.wikipedia.org/wiki/NBA_draft_lottery ;; Orlando Magic, Wikipedia => https://en.wikipedia.org/wiki/Orlando_Magic ;; Las Vegas Aces, Wikipedia => https://en.wikipedia.org/wiki/Las_Vegas_Aces ;; New York Liberty, Wikipedia => https://en.wikipedia.org/wiki/New_York_Liberty
 ---
 
 ## Why it matters
 
 In this lesson: New Orleans Pelicans, Atlanta Hawks, Brooklyn Nets, Orlando Magic, Charlotte Hornets, Washington Wizards, Las Vegas Aces and New York Liberty.
 
+In the NBA, one draft pick can change a franchise for a decade, and the order of the top picks is decided by ping-pong balls. Several of these teams were made by that luck.
+
 ## The basic idea
 
-New Orleans Pelicans: Drafted Zion Williamson and Anthony Davis first overall.
+The **New Orleans Pelicans** drafted Anthony Davis first in 2012 and Zion Williamson first in 2019. The **Orlando Magic** took Shaquille O'Neal first in 1992 and Dwight Howard in 2004, and reached the Finals with each (1995, 2009). The **Atlanta Hawks**, home of Dominique Wilkins and later Trae Young, reached the 2021 conference finals. The **Brooklyn Nets** were the New Jersey Nets, who won two ABA titles with Julius Erving and reached two NBA Finals with Jason Kidd. The **Charlotte Hornets** were owned for years by Michael Jordan. The **Washington Wizards** won the 1978 title when they were the Bullets.
 
-Atlanta Hawks: Franchise of Dominique Wilkins and Trae Young, reached the 2021 conference finals.
+Two WNBA powers close the list. The **Las Vegas Aces**, led by A'ja Wilson, won titles in 2022, 2023 and 2025. The **New York Liberty**, one of the league's original teams, won their first title in 2024.
 
-Brooklyn Nets: Former New Jersey Nets who had Julius Erving in the ABA and Jason Kidd's 2000s Finals teams.
+## How it works
 
-Orlando Magic: Drafted Shaquille O'Neal and Dwight Howard, reaching Finals in 1995 and 2009.
+The 14 teams that miss the playoffs enter the **draft lottery**. The three worst records each have a 14% chance at the first pick, and the odds fall from there.
 
-## More to know
+Example: In 1993 Orlando had the best record of the lottery teams and the worst odds, 1 in 66. They won anyway, a year after landing Shaquille O'Neal. They took Chris Webber and traded him for Penny Hardaway, and two years later Shaq and Hardaway took Orlando to the Finals. In 2019 New Orleans jumped from seventh to first with 6% odds and took Zion Williamson. The NBA has changed the odds several times to make tanking less tempting.
 
-Charlotte Hornets: Franchise owned for years by Michael Jordan; now built around LaMelo Ball.
+## Watch out for
 
-Washington Wizards: Won the 1978 title as the Washington Bullets.
-
-Las Vegas Aces: WNBA dynasty with titles in 2022, 2023 and 2025, led by A'ja Wilson.
-
-New York Liberty: Original WNBA franchise that won its first title in 2024 with Breanna Stewart and Sabrina Ionescu.
+The first pick isn't always the best player in a draft. Teams with high picks still have to choose well, and some of the best players ever were picked outside the top five.
 
 ## Questions
 
 Type: short
-Q: Drafted Zion Williamson and Anthony Davis first overall. Which team is this?
-A: New Orleans Pelicans
-Choices: Toronto Tempo ; Baskonia
+Q: Which team won the 1993 draft lottery with odds of 1 in 66?
+A: The Orlando Magic
+Also: Orlando ; Magic
+Choices: The New Orleans Pelicans ; The Charlotte Hornets ; The Washington Bullets
+Why: They had already drafted Shaquille O'Neal the year before.
 
 Type: short
-Q: Franchise of Dominique Wilkins and Trae Young, reached the 2021 conference finals. Which team is this?
-A: Atlanta Hawks
-Choices: Toronto Raptors ; New York Knicks
+Q: Which player did New Orleans draft first in 2019?
+A: Zion Williamson
+Also: Zion ; Williamson
+Choices: Anthony Davis ; Ja Morant ; RJ Barrett
+Why: The Pelicans jumped from seventh to first in the lottery.
 
 Type: short
-Q: Former New Jersey Nets who had Julius Erving in the ABA and Jason Kidd's 2000s Finals teams. Which team is this?
-A: Brooklyn Nets
-Choices: North Carolina Tar Heels ; Indiana Pacers
+Q: What was the Washington Wizards' name when they won the 1978 title?
+A: The Washington Bullets
+Also: Bullets ; the Bullets
+Choices: The Baltimore Colts ; The Capital Bullets ; The Washington Senators
+Why: The team changed its name to the Wizards in 1997.
 
 Type: short
-Q: Drafted Shaquille O'Neal and Dwight Howard, reaching Finals in 1995 and 2009. Which team is this?
-A: Orlando Magic
-Choices: Indiana Hoosiers ; San Antonio Spurs
+Q: Which WNBA team won titles in 2022, 2023 and 2025?
+A: The Las Vegas Aces
+Also: Las Vegas ; Aces
+Choices: The New York Liberty ; The Seattle Storm ; The Minnesota Lynx
+Why: A'ja Wilson led all three.
 
 Type: short
-Q: Franchise owned for years by Michael Jordan, now built around LaMelo Ball. Which team is this?
-A: Charlotte Hornets
-Choices: New York Liberty ; Milwaukee Bucks
+Q: In what year did the New York Liberty win their first WNBA title?
+A: 2024
+Choices: 1997 ; 2019 ; 2022
+Why: They were one of the original teams in 1997 but waited 27 years.
 
 Type: short
-Q: Won the 1978 title as the Washington Bullets. Which team is this?
-A: Washington Wizards
-Choices: Arizona Wildcats ; Minnesota Timberwolves
-
-Type: short
-Q: WNBA dynasty with titles in 2022, 2023 and 2025, led by A'ja Wilson. Which team is this?
-A: Las Vegas Aces
-Choices: Cleveland Cavaliers ; Kansas Jayhawks
-
-Type: short
-Q: Original WNBA franchise that won its first title in 2024 with Breanna Stewart and Sabrina Ionescu. Which team is this?
-A: New York Liberty
-Choices: Minnesota Lynx ; New York Knicks
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (New Orleans Pelicans, Atlanta Hawks, Brooklyn Nets, Orlando Magic).
-Model: New Orleans Pelicans: Drafted Zion Williamson and Anthony Davis first overall. Atlanta Hawks: Franchise of Dominique Wilkins and Trae Young, reached the 2021 conference finals. Brooklyn Nets: Former New Jersey Nets who had Julius Erving in the ABA and Jason Kidd's 2000s Finals teams.
-
-Type: explain
-Q: Compare New Orleans Pelicans and Atlanta Hawks. What is each one, and what is the key difference between them?
-Model: New Orleans Pelicans: Drafted Zion Williamson and Anthony Davis first overall. Atlanta Hawks: Franchise of Dominique Wilkins and Trae Young, reached the 2021 conference finals.
-
-Type: explain
-Q: Compare Brooklyn Nets and Orlando Magic. What is each one, and what is the key difference between them?
-Model: Brooklyn Nets: Former New Jersey Nets who had Julius Erving in the ABA and Jason Kidd's 2000s Finals teams. Orlando Magic: Drafted Shaquille O'Neal and Dwight Howard, reaching Finals in 1995 and 2009.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Washington Wizards ; Orlando Magic ; Atlanta Hawks ; Las Vegas Aces ; New York Liberty
-Why: Washington Wizards: 1978. Orlando Magic: 1995. Atlanta Hawks: 2021. Las Vegas Aces: 2022. New York Liberty: 2024.
+Q: What chance at the first pick do the three worst NBA teams each get?
+A: 14%
+Also: 14 percent ; 14
+Choices: 25% ; 50% ; 100%
+Why: The flatter odds were introduced in 2019 to discourage tanking.

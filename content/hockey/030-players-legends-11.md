@@ -1,97 +1,79 @@
 ---
 id: players-legends-11
-title: Chris Chelios, Scott Niedermayer and Chris Pronger
+title: The 1990s stars and the Triple Gold Club
 unit: players-legends
 visuals: cmap:Chris Chelios ; Scott Niedermayer ; Chris Pronger ; Jaromír Jágr ; Teemu Selänne ; Peter Forsberg ; Mats Sundin ; Pavel Bure | map:Czechia | links
 builds_on: players-legends-10
+sources: Triple Gold Club, Wikipedia => https://en.wikipedia.org/wiki/Triple_Gold_Club ;; Scott Niedermayer, Wikipedia => https://en.wikipedia.org/wiki/Scott_Niedermayer ;; Teemu Selänne, Wikipedia => https://en.wikipedia.org/wiki/Teemu_Sel%C3%A4nne ;; Jaromír Jágr, Wikipedia => https://en.wikipedia.org/wiki/Jarom%C3%ADr_J%C3%A1gr
 ---
 
 ## Why it matters
 
 In this lesson: Chris Chelios, Scott Niedermayer, Chris Pronger, Jaromír Jágr, Teemu Selänne, Peter Forsberg, Mats Sundin, Pavel Bure and Sergei Fedorov.
 
+The 1990s brought the first big wave of European stars into the NHL. Many of the records and stories from that decade still come up whenever a modern player does something special.
+
 ## The basic idea
 
-Chris Chelios: Played until age 48, three-time Norris winner.
+The Europeans: **Jaromír Jágr** of Czechia is second in career NHL points (1,921) behind Gretzky, and kept playing professionally at home into his 50s. **Teemu Selänne**, "the Finnish Flash", scored 76 goals as a rookie in 1992-93, still the rookie record. **Pavel Bure**, "the Russian Rocket", scored 60 goals twice for Vancouver. **Sergei Fedorov** of Detroit won the Hart Trophy in 1994, the first European to do so. **Peter Forsberg** scored a shootout goal at the 1994 Olympics so famous that Sweden put it on a postage stamp. **Mats Sundin** captained Toronto for 11 seasons.
 
-Scott Niedermayer: Won every major title: Cup, Olympics, Worlds, World Juniors, Memorial Cup.
+The defencemen: **Chris Chelios** played until he was 48 and won three Norris Trophies. **Chris Pronger** won both the Hart and the Norris in 2000, the first defenceman to win the Hart since Bobby Orr. **Scott Niedermayer** won every major title a player can win.
 
-Chris Pronger: Imposing defenceman and 2000 MVP.
+## How it works
 
-Jaromír Jágr: Second in NHL career points; kept playing professionally in Czechia into his 50s.
+The **Triple Gold Club** is for players who have won the three biggest prizes: an Olympic gold, a World Championship and the Stanley Cup.
 
-Teemu Selänne: "The Finnish Flash," scored a rookie-record 76 goals in 1992-93.
+Example: Scott Niedermayer, who grew up in Cranbrook, BC. He won the Memorial Cup with Kamloops in 1992 and the World Juniors in 1991. Then he won four Stanley Cups (three with New Jersey, one with Anaheim in 2007, when he was playoff MVP), the 2004 World Championship and Olympic gold in 2002 and 2010. That's Triple Gold plus the two big junior titles. Only about 30 players have joined the Triple Gold Club at all, because the World Championship is played during the NHL playoffs, so a player has to be on a team that's out of the race that spring.
 
-## More to know
+## Watch out for
 
-Peter Forsberg: Swedish star famous for an Olympic shootout goal on a stamp.
-
-Mats Sundin: Long-time Maple Leafs captain.
-
-Pavel Bure: "The Russian Rocket," a thrilling goal scorer for Vancouver.
-
-Sergei Fedorov: Detroit star and 1994 MVP.
+Jágr's 1,921 points are NHL points only. He also scored hundreds more in the KHL and the Czech league, which don't count toward NHL records.
 
 ## Questions
 
 Type: short
-Q: Played until age 48, three-time Norris winner. Which player or legend is this?
-A: Chris Chelios
-Choices: Jason Robertson ; Herb Brooks
-
-Type: short
-Q: Won every major title: Cup, Olympics, Worlds, World Juniors, Memorial Cup. Which player or legend is this?
-A: Scott Niedermayer
-Choices: Bobby Orr ; Sarah Nurse
-
-Type: short
-Q: Imposing defenceman and 2000 MVP. Which player or legend is this?
-A: Chris Pronger
-Choices: Ivan Demidov ; Tim Stützle
-
-Type: short
-Q: Second in NHL career points, kept playing professionally in Czechia into his 50s. Which player or legend is this?
-A: Jaromír Jágr
-Choices: Victor Hedman ; Scott Niedermayer
-
-Type: short
-Q: "The Finnish Flash," scored a rookie-record 76 goals in 1992-93. Which player or legend is this?
+Q: Who scored a rookie-record 76 goals in 1992-93?
 A: Teemu Selänne
-Choices: Kris Letang ; Nicklas Lidström
+Also: Selänne ; Selanne ; Teemu Selanne
+Choices: Pavel Bure ; Jaromír Jágr ; Alexander Mogilny
+Why: The record for a rookie still stands.
 
 Type: short
-Q: Swedish star famous for an Olympic shootout goal on a stamp. Which player or legend is this?
-A: Peter Forsberg
-Choices: Gavin McKenna ; Igor Shesterkin
+Q: What three titles make up the Triple Gold Club?
+A: Olympic gold, World Championship and Stanley Cup
+Also: Olympics, World Championship and Stanley Cup
+Choices: Stanley Cup, Memorial Cup and World Juniors ; Olympics, World Juniors and Hart Trophy ; Stanley Cup, Conn Smythe and Hart Trophy
+Why: All three are senior titles at the top level.
 
 Type: short
-Q: Long-time Maple Leafs captain. Which player or legend is this?
-A: Mats Sundin
-Choices: Cassie Campbell-Pascall ; David Pastrňák
-
-Type: short
-Q: "The Russian Rocket," a thrilling goal scorer for Vancouver. Which player or legend is this?
-A: Pavel Bure
-Choices: Nicklas Lidström ; Ken Dryden
-
-Type: short
-Q: Detroit star and 1994 MVP. Which player or legend is this?
+Q: Who was the first European to win the Hart Trophy?
 A: Sergei Fedorov
-Choices: Nicklas Lidström ; Brad Marchand
+Also: Fedorov
+Choices: Jaromír Jágr ; Peter Forsberg ; Teemu Selänne
+Why: Fedorov won it with Detroit in 1994.
+
+Type: short
+Q: Which player is second in career NHL points behind Gretzky?
+A: Jaromír Jágr
+Also: Jágr ; Jagr ; Jaromir Jagr
+Choices: Mark Messier ; Gordie Howe ; Sidney Crosby
+Why: Jágr finished with 1,921 NHL points.
+
+Type: short
+Q: Whose 1994 Olympic shootout goal appeared on a Swedish stamp?
+A: Peter Forsberg
+Also: Forsberg
+Choices: Mats Sundin ; Nicklas Lidström ; Henrik Lundqvist
+Why: It won Sweden its first Olympic hockey gold.
+
+Type: short
+Q: Who won both the Hart and Norris trophies in 2000?
+A: Chris Pronger
+Also: Pronger
+Choices: Chris Chelios ; Nicklas Lidström ; Ray Bourque
+Why: He was the first defenceman MVP since Bobby Orr.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Chris Chelios, Scott Niedermayer, Chris Pronger, Jaromír Jágr).
-Model: Chris Chelios: Played until age 48, three-time Norris winner. Scott Niedermayer: Won every major title: Cup, Olympics, Worlds, World Juniors, Memorial Cup. Chris Pronger: Imposing defenceman and 2000 MVP.
-
-Type: explain
-Q: Compare Chris Chelios and Scott Niedermayer. What is each one, and what is the key difference between them?
-Model: Chris Chelios: Played until age 48, three-time Norris winner. Scott Niedermayer: Won every major title: Cup, Olympics, Worlds, World Juniors, Memorial Cup.
-
-Type: explain
-Q: Compare Chris Pronger and Jaromír Jágr. What is each one, and what is the key difference between them?
-Model: Chris Pronger: Imposing defenceman and 2000 MVP. Jaromír Jágr: Second in NHL career points, kept playing professionally in Czechia into his 50s.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Teemu Selänne ; Sergei Fedorov ; Chris Pronger
-Why: Teemu Selänne: 1992. Sergei Fedorov: 1994. Chris Pronger: 2000.
+Q: Why is the Triple Gold Club so hard to join, even for great NHL players?
+Model: The World Championship is played during the NHL playoffs, so a player can only go in a spring when his team is out. He also needs to be on a winning Olympic team and a Cup winner, which depends on teammates as much as on him.
+Why: Only about 30 players have done it.

@@ -27,7 +27,7 @@ Every goal can have up to two assists, credited to the last two teammates who to
 
 Three goals by one player in a game is a hat trick, and fans throw hats onto the ice to celebrate it. A goal, an assist and a fight in the same game is jokingly called a Gordie Howe hat trick, after the tough Red Wings star, though Howe himself only did it twice.
 
-Example: down 3-2 with 90 seconds left, the coach pulls his goalie. The six attackers keep the puck in the zone, and a defenceman's point shot is tipped in by a forward. The forward gets the goal; the defenceman and the player who passed to him get the assists. Each of the three picks up a point.
+Example: Down 3-2 with 90 seconds left, the coach pulls his goalie. The six attackers keep the puck in the zone, and a defenceman's point shot is tipped in by a forward. The forward gets the goal; the defenceman and the player who passed to him get the assists. Each of the three picks up a point.
 
 ## Watch out for
 
