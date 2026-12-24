@@ -5,47 +5,70 @@ when: 1324 | c. 300-1600
 unit: faith
 builds_on: islamic
 visuals: photo:Great Mosque of Djenné | links
+sources: Mali Empire, Wikipedia => https://en.wikipedia.org/wiki/Mali_Empire ;; Mansa Musa, Wikipedia => https://en.wikipedia.org/wiki/Mansa_Musa ;; Great Zimbabwe, Wikipedia => https://en.wikipedia.org/wiki/Great_Zimbabwe ;; Songhai Empire, Wikipedia => https://en.wikipedia.org/wiki/Songhai_Empire
 ---
 
 ## Why it matters
 
-Medieval Africa had rich empires and cities linked to world trade, a history often left out of textbooks centred on Europe.
+In this lesson: Mali, Mansa Musa, Timbuktu, Songhai and Great Zimbabwe.
+
+For centuries, much of the world's gold came from West Africa, and its empires were known in Cairo and Europe. These states show that Africa had wealthy, organized kingdoms long before European colonization.
 
 ## The basic idea
 
-West African empires grew rich from trans-Saharan trade, exchanging gold for salt from the Sahara and goods from North Africa carried by camel caravans. Ghana (about 300 to 1100), Mali (about 1235 to 1600) and Songhai (about 1430 to 1591) controlled the gold routes. Mali's founder Sundiata Keita is celebrated in an epic still performed by griots, oral historians.
+West Africa's empires grew rich on trade across the Sahara: **gold** from the south went north, and **salt** from the desert went south, carried by camel caravans. Islam came along the same routes.
+
+**Mali** (about 1235 to 1600) controlled the gold fields and the trade cities of the Niger River. Its most famous ruler, **Mansa Musa**, made **Timbuktu** a centre of Islamic scholarship with mosques and libraries. **Songhai**, centred on Gao, replaced Mali in the late 1400s and became even larger, until a Moroccan army with guns defeated it in 1591.
+
+In southern Africa, **Great Zimbabwe** (about 1100 to 1450) was a stone city of perhaps 10,000 to 18,000 people, built without mortar, that traded gold and ivory to the Indian Ocean coast; Chinese porcelain has been found there.
 
 ## How it works
 
-Mansa Musa of Mali (ruled about 1312 to 1337) made a famous pilgrimage to Mecca in 1324, giving away so much gold in Cairo that its value fell for years. Timbuktu became a centre of Islamic scholarship with mosques and libraries of manuscripts. Further south, Great Zimbabwe (about 1100 to 1450) built massive dry-stone walls and traded gold and ivory to the Indian Ocean coast, where Swahili city-states such as Kilwa linked Africa to Arabia, India and China.
+Example: Mansa Musa's pilgrimage to Mecca in 1324. He travelled with a huge caravan, reportedly thousands of people and many camels loaded with gold. In Cairo he gave away and spent so much gold that its value there fell for years afterwards, according to Arab writers. In 1375 a Spanish map, the Catalan Atlas, showed him seated on a throne holding a gold nugget. One journey put Mali on Europe's maps.
 
-## Going deeper
+## Watch out for
 
-Ethiopia was another great power: the kingdom of Aksum adopted Christianity in the 4th century, and medieval rulers carved the rock-hewn churches of Lalibela. European colonisers later claimed that Great Zimbabwe could not have been built by Africans, a racist myth that archaeologists have firmly disproved.
-
-## In context
-
-These empires show Africa as part of global trade networks long before the Atlantic slave trade. Moroccan invaders with guns defeated Songhai in 1591, and Portuguese ships diverted Indian Ocean trade. The later slave trade and colonial conquest broke many of these structures, which is part of why their history was neglected for so long.
+Great Zimbabwe was built by the ancestors of the Shona people. European colonists in the 1800s refused to believe Africans had built it and invented other builders; archaeology proved them wrong.
 
 ## Questions
+
+Type: short
+Q: What two goods drove the trans-Saharan trade?
+A: Gold and salt
+Also: gold and salt ; salt and gold
+Choices: Silk and spices ; Ivory and wheat ; Horses and wine
+Why: Gold went north, salt went south.
 
 Type: short
 Q: Which ruler of Mali made a famous pilgrimage to Mecca in 1324?
 A: Mansa Musa
 Also: Musa
-Why: Mansa Musa's lavish gift-giving in Cairo made Mali famous across the Mediterranean world.
-
-Type: recall
-Q: What two goods were at the heart of trans-Saharan trade?
-A: Gold and salt
-Also: gold for salt ; salt and gold
-Why: West African gold was traded north for Saharan salt, carried by camel caravans.
+Choices: Sundiata Keita ; Askia Muhammad ; Sonni Ali
+Why: His spending in Cairo became legendary.
 
 Type: short
-Q: Which West African city became a famous centre of Islamic scholarship?
+Q: Which city did Mansa Musa make a centre of scholarship?
 A: Timbuktu
-Why: Timbuktu's mosques and manuscript libraries drew scholars from across the Islamic world.
+Choices: Gao ; Cairo ; Marrakesh
+Why: Its mosques and libraries drew scholars.
 
-Type: explain
-Q: In two to four sentences of your own: african empires: Mali, Songhai and Great Zimbabwe. What is it, and why does it matter?
-Model: West African empires such as Ghana, Mali and Songhai grew rich on the gold and salt trade across the Sahara; Mansa Musa's pilgrimage and Timbuktu's scholars showed their wealth and learning. Great Zimbabwe and the Swahili coast traded across the Indian Ocean.
+Type: short
+Q: Who defeated the Songhai Empire in 1591?
+A: A Moroccan army with guns
+Also: Morocco ; the Moroccans
+Choices: The Portuguese ; The Ottomans ; Mali
+Why: Firearms gave the Moroccans the advantage.
+
+Type: short
+Q: Who built Great Zimbabwe?
+A: The ancestors of the Shona people
+Also: the Shona ; Africans ; local Bantu-speaking people
+Choices: Arab traders ; Phoenicians ; Portuguese settlers
+Why: Colonial claims otherwise were disproven by archaeology.
+
+Type: short
+Q: Which 1375 map showed Mansa Musa holding a gold nugget?
+A: The Catalan Atlas
+Also: Catalan Atlas
+Choices: The Mappa Mundi ; Ptolemy's map ; The Piri Reis map
+Why: His wealth made Mali famous in Europe.

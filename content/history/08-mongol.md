@@ -5,51 +5,67 @@ when: 1206 | 1206-1368
 unit: faith
 builds_on: islamic
 visuals: photo:Mongol Empire | links
+sources: Mongol Empire, Wikipedia => https://en.wikipedia.org/wiki/Mongol_Empire ;; Genghis Khan, Wikipedia => https://en.wikipedia.org/wiki/Genghis_Khan ;; Yam (route), Wikipedia => https://en.wikipedia.org/wiki/Yam_(route) ;; Pax Mongolica, Wikipedia => https://en.wikipedia.org/wiki/Pax_Mongolica
 ---
 
 ## Why it matters
 
-The Mongols built the largest land empire in history and, by securing trade routes, connected Eurasia more tightly than ever, including the paths that carried plague.
+In this lesson: Genghis Khan, the largest land empire, the yam and the Pax Mongolica.
+
+In about 70 years, a confederation of herders from the Mongolian steppe built the largest connected land empire in history. It killed millions, and it also tied China, Persia, Russia and the Middle East together more closely than ever before.
 
 ## The basic idea
 
-Genghis Khan united the Mongols in 1206; his successors ruled from Korea to Hungary. Kublai Khan founded the Yuan dynasty in China.
+**Genghis Khan** (Temüjin) united the Mongol tribes in 1206. His armies were mounted archers who could ride hundreds of kilometres in days, and he promoted officers by merit rather than birth. He and his successors conquered northern China, Central Asia, Persia and Russia, and sacked Baghdad in 1258.
+
+At its height, around 1270, the empire covered about 24 million square kilometres, more than twice the size of Canada. It then split into four khanates; Genghis's grandson **Kublai Khan** ruled China as the Yuan dynasty.
 
 ## How it works
 
-Pax Mongolica: safe passage along the Silk Road boosted trade; Marco Polo travelled to China. Mongol conquest was also extremely destructive.
+Example: the **yam**, the Mongol relay system. Stations about 30 to 50 kilometres apart kept fresh horses, food and lodging. A rider carrying a metal or wooden pass, the *paiza*, could change horses at each one, and urgent messages could travel more than 300 kilometres a day. Once the conquests ended, the same roads carried merchants, envoys and missionaries safely across Asia, a period called the **Pax Mongolica**. It's how Marco Polo reached Kublai Khan's court in the 1270s.
 
-## Going deeper
+## Watch out for
 
-The same connections that moved silk and ideas moved the Black Death west in the 1340s. Globalisation has always carried disease along with goods.
-
-## In context
-
-Genghis Khan united the Mongol tribes in 1206 and his successors built the largest land empire in history, from Korea to Hungary. The conquests were brutal: cities that resisted, like Baghdad in 1258, were destroyed. But the "Pax Mongolica" that followed made the Silk Road safer than ever. Merchants such as Marco Polo travelled to Kublai Khan's China, and goods, technologies (gunpowder, the compass, printing) and diseases moved across Eurasia. The empire split into khanates within decades.
+The Mongols were both destroyers and connectors. Cities that resisted, like Merv and Baghdad, were massacred; cities that surrendered were often spared and traded freely. Both sides of the story are true.
 
 ## Questions
 
-Type: recall
-Q: What was a major effect of the Mongol Empire on trade?
-A: It secured Silk Road routes, boosting Eurasian trade
-Choices: It closed all trade ; It moved trade to the Atlantic
-Also: boosted Silk Road trade ; secured trade routes
-Why: The Pax Mongolica made travel across Eurasia safer, so goods, people and ideas moved further than ever.
+Type: short
+Q: In what year did Genghis Khan unite the Mongol tribes?
+A: 1206
+Choices: 1066 ; 1258 ; 1368
+Why: The conquests began soon after.
 
 Type: short
-Q: Who united the Mongols in 1206?
-A: Genghis Khan
-Choices: Kublai Khan ; Tamerlane
-Also: Genghis ; Temujin ; Chinggis Khan
-Why: Temujin was proclaimed Genghis Khan, "universal ruler", in 1206.
+Q: What was the yam?
+A: A relay system of stations with fresh horses
+Also: relay stations ; Mongol postal system
+Choices: A Mongol tax ; A type of bow ; A Mongol tent
+Why: It let messages cross the empire fast.
 
-Type: recall
-Q: How are the Mongol Empire and the Black Death connected?
-A: Connected trade routes helped plague spread west
-Choices: Mongols cured it ; There is no connection
-Also: trade routes spread plague ; trade routes
-Why: The same routes that carried silk and spices carried plague from Central Asia to the Black Sea and then Europe.
+Type: short
+Q: Which grandson of Genghis Khan ruled China as the Yuan dynasty?
+A: Kublai Khan
+Also: Kublai
+Choices: Ögedei ; Hülegü ; Batu
+Why: Marco Polo visited his court.
 
-Type: explain
-Q: In two to four sentences of your own: mongol Empire & connected Eurasia. What is it, and why does it matter?
-Model: Genghis Khan united the Mongols in 1206; his successors ruled from Korea to Hungary. Kublai Khan founded the Yuan dynasty in China. The Mongols built the largest land empire in history and, by securing trade routes, connected Eurasia more tightly than ever, including the paths that carried plague.
+Type: short
+Q: Which city did the Mongols sack in 1258, ending the Abbasid caliphate?
+A: Baghdad
+Choices: Constantinople ; Cairo ; Moscow
+Why: Its destruction shocked the Islamic world.
+
+Type: short
+Q: What was the Pax Mongolica?
+A: A period of safe travel and trade across Mongol Asia
+Also: Mongol peace ; safe trade routes
+Choices: A peace treaty with Europe ; A Mongol religion ; The empire's capital
+Why: Merchants and envoys could cross Asia under Mongol protection.
+
+Type: short
+Q: About how big was the Mongol Empire at its height?
+A: About 24 million square kilometres
+Also: 24 million km² ; more than twice the size of Canada
+Choices: About 2 million square kilometres ; About 100 million square kilometres ; About the size of France
+Why: It was the largest connected land empire in history.
