@@ -5,50 +5,69 @@ when: -2560 | c. 3100-30 BC
 unit: first
 visuals: photo:Giza pyramid complex | map:Egypt ; Sudan | links
 builds_on: writing
+sources: Ancient Egypt, Wikipedia => https://en.wikipedia.org/wiki/Ancient_Egypt ;; Great Pyramid of Giza, Wikipedia => https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza ;; Flooding of the Nile, Wikipedia => https://en.wikipedia.org/wiki/Flooding_of_the_Nile ;; Rosetta Stone, Wikipedia => https://en.wikipedia.org/wiki/Rosetta_Stone
 ---
 
 ## Why it matters
 
-Ancient Egypt lasted about 3,000 years, longer than any other civilisation, and its pyramids, writing and beliefs still fascinate the world.
+In this lesson: the Nile flood, the pharaoh, the pyramids of Giza and the Rosetta Stone.
+
+Ancient Egypt lasted about 3,000 years, longer than any later empire. Cleopatra lived closer in time to us than to the building of the Great Pyramid. It shows how geography can shape a whole civilisation.
 
 ## The basic idea
 
-Egypt grew along the Nile River, whose yearly flood left rich soil in a narrow strip through the desert. Around 3100 BC Upper and Lower Egypt were united under one king, later called a pharaoh, who was seen as a living god. Egypt's history is divided into the Old, Middle and New Kingdoms, with periods of disorder between them.
+Egypt is a desert cut by one river. Every summer the **Nile** flooded and left a layer of black, fertile mud, so farmers along a narrow strip could grow wheat and barley year after year. Almost everyone lived within a few kilometres of the river.
+
+Around 3100 BC Upper and Lower Egypt were united under one king, later called the **pharaoh**. Egyptians saw him as a god on earth who kept *ma'at*, the order of the universe. Government, religion and farming were tied together: officials measured the flood each year, worked out the harvest and set taxes.
 
 ## How it works
 
-The Old Kingdom built the pyramids at Giza around 2560 BC as royal tombs. Egyptians wrote in hieroglyphs, picture-signs carved on monuments, and kept records on papyrus. They believed in an afterlife and preserved bodies as mummies. The New Kingdom (about 1550-1070 BC) built an empire into the Levant and Nubia, under pharaohs such as Hatshepsut and Ramesses II.
+Example: the **Great Pyramid of Giza**, built for the pharaoh Khufu around 2560 BC. It was about 146 metres tall, the tallest human-made structure on Earth for nearly 4,000 years, and used around 2.3 million stone blocks. It wasn't built by slaves, as people once thought: workers' villages and tombs found nearby show paid, organized crews, fed on bread and beer, many of them farmers working in the flood season when their fields were underwater. The flood that fed Egypt also freed its labour for building.
 
-## Going deeper
+## Watch out for
 
-Most Egyptians were farmers who paid taxes in grain and worked on royal projects. Egypt was later ruled by Persians, by Alexander's successors the Ptolemies, and from 30 BC by Rome. Hieroglyphs were deciphered in 1822 by Jean-François Champollion using the Rosetta Stone, which carried the same text in three scripts.
-
-## In context
-
-Egypt's long stability came from the Nile's reliable flood and the protection of deserts on both sides.
+Egyptian hieroglyphs couldn't be read for about 1,400 years. The **Rosetta Stone**, found in 1799, carried the same decree in hieroglyphs, Demotic and Greek, and in 1822 Jean-François Champollion used it to crack the code.
 
 ## Questions
-Type: short
-Q: Which river made Egyptian civilisation possible?
-A: The Nile
-Also: Nile
-Choices: The Euphrates ; The Indus
-Why: Its yearly flood left fertile soil.
 
 Type: short
-Q: What were the pyramids at Giza built as?
-A: Royal tombs
-Also: tombs ; tombs for pharaohs
-Choices: Temples for public worship ; Grain stores
-Why: They were built as tombs for Old Kingdom pharaohs around 2560 BC.
+Q: Why could Egyptian farmers grow crops in a desert?
+A: The Nile's yearly flood left fertile mud
+Also: the Nile flood ; flood silt
+Choices: They irrigated from wells ; It rained every winter ; They imported soil
+Why: The flood renewed the fields every summer.
 
 Type: short
-Q: Which object helped decipher hieroglyphs in 1822?
+Q: About when were Upper and Lower Egypt united?
+A: Around 3100 BC
+Also: 3100 BC
+Choices: Around 2560 BC ; Around 1500 BC ; Around 30 BC
+Why: Ancient Egypt then lasted until Rome took it in 30 BC.
+
+Type: short
+Q: Which pharaoh was the Great Pyramid built for?
+A: Khufu
+Also: Cheops
+Choices: Ramesses II ; Tutankhamun ; Cleopatra
+Why: It was built around 2560 BC.
+
+Type: short
+Q: Who built the pyramids, according to the evidence found nearby?
+A: Paid, organized crews of workers
+Also: paid workers ; organized crews ; farmers in the flood season
+Choices: Enslaved prisoners of war ; Foreign mercenaries ; Machines
+Why: Workers' villages and tombs show organized, fed labour.
+
+Type: short
+Q: What made it possible to read hieroglyphs again?
 A: The Rosetta Stone
 Also: Rosetta Stone
-Choices: The Code of Hammurabi ; The Dead Sea Scrolls
-Why: It carries the same decree in hieroglyphs, Demotic and Greek.
+Choices: The Book of the Dead ; The Dead Sea Scrolls ; Hammurabi's Code
+Why: It had the same text in three scripts, including Greek.
 
-Type: explain
-Q: In two to four sentences of your own: ancient Egypt. What happened, and why does it matter?
-Model: Egypt grew along the Nile River, whose yearly flood left rich soil in a narrow strip through the desert. Around 3100 BC Upper and Lower Egypt were united under one king, later called a pharaoh, who was seen as a living god. Egypt's history is divided into the Old, Middle and New Kingdoms, with periods of disorder between them.
+Type: short
+Q: What did Egyptians believe the pharaoh kept in place?
+A: Ma'at, the order of the universe
+Also: ma'at ; order ; cosmic order
+Choices: The calendar only ; The army only ; Trade with Rome
+Why: The pharaoh was seen as a god who kept the world in balance.

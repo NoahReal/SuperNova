@@ -4,51 +4,68 @@ title: Farming & the first cities
 when: -10000 | c. 10,000 BC
 unit: first
 visuals: photo:Çatalhöyük | links
+sources: Neolithic Revolution, Wikipedia => https://en.wikipedia.org/wiki/Neolithic_Revolution ;; Çatalhöyük, Wikipedia => https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk ;; Fertile Crescent, Wikipedia => https://en.wikipedia.org/wiki/Fertile_Crescent ;; Uruk, Wikipedia => https://en.wikipedia.org/wiki/Uruk
 ---
 
 ## Why it matters
 
-Farming is the hinge of human history. Food surpluses made cities, specialists, rulers, armies and writing possible, and everything after builds on that.
+In this lesson: the Fertile Crescent, Çatalhöyük, surplus and Uruk.
+
+For about 95% of human history, everyone lived by hunting and gathering. Farming changed that in a few thousand years. Almost everything that came after, from cities and kings to taxes and writing, depends on people growing more food than they need.
 
 ## The basic idea
 
-Around 10,000 BC people in the Fertile Crescent began farming wheat and barley and herding animals. Farming also began independently in China, Mesoamerica, the Andes and elsewhere.
+Around 10,000 BC, people in the **Fertile Crescent**, the arc of land from Egypt through Syria to Iraq, began planting wheat and barley and keeping sheep and goats. Farming started separately in at least six other places: China (rice and millet), New Guinea, Mexico (maize), the Andes (potatoes), West Africa and eastern North America.
+
+Farming fed far more people per square kilometre than foraging, but it was harder work, and early farmers were often shorter and less healthy than hunters. What it gave them was a **surplus**: stored grain that could feed people who didn't farm. That surplus paid for priests, craftworkers, soldiers and rulers.
 
 ## How it works
 
-Surplus means not everyone must farm, so you get priests, soldiers, potters and kings. By about 3500 BC, Sumerian cities like Uruk held tens of thousands of people.
+Example: from village to city. **Çatalhöyük**, in what is now Turkey, held perhaps 5,000 to 7,000 people around 7000 BC. Its houses were packed together with no streets; people walked across the roofs and climbed in through holes. It had no palace and no obvious ruler. Four thousand years later, **Uruk** in southern Iraq had perhaps 40,000 people, temples, city walls, full-time scribes and a king. The difference was organized surplus: Uruk's temples collected grain, stored it and handed out rations, and someone had to keep count. That bookkeeping is where writing began.
 
-## Going deeper
+## Watch out for
 
-Farming was not simply progress: early farmers were often shorter and sicker than foragers, and inequality rose sharply. It won because it fed far more people per acre.
-
-## In context
-
-Archaeologists trace the change through sites like Jericho (walled by about 8000 BC) and Çatalhöyük in Anatolia, a dense town of mud-brick houses entered through the roof. Domesticated wheat, barley, sheep and goats spread from the Fertile Crescent into Europe and Egypt over the next few thousand years. Rice was domesticated in the Yangtze valley, maize in Mexico and potatoes in the Andes, each separately. Settled life brought new problems: disease spread among people and animals living close together, and stored grain had to be defended. The cycle that runs through the rest of history starts here: surplus, specialists, rulers and conflict over land.
+Farming wasn't a single invention that spread from one place. It began independently in several regions, with different crops, and many groups mixed farming and foraging for centuries.
 
 ## Questions
 
-Type: recall
-Q: What did farming make possible that foraging mostly did not?
-A: A food surplus supporting specialists and cities
-Choices: Use of fire ; Language
-Also: a surplus ; food surplus ; cities
-Why: A surplus meant not everyone had to find food, so some people could become priests, craftsmen, soldiers and rulers, and settlements could grow into cities.
+Type: short
+Q: Where did farming first begin, around 10,000 BC?
+A: The Fertile Crescent
+Also: Fertile Crescent ; the Middle East ; Mesopotamia
+Choices: The Nile delta ; The Yellow River valley ; The Andes
+Why: Wheat, barley, sheep and goats were domesticated there first; other regions followed independently.
 
 Type: short
-Q: Where did farming first develop in western Asia?
-A: The Fertile Crescent
-Choices: The Sahara ; Scandinavia
-Also: Fertile Crescent ; Mesopotamia
-Why: The arc from Mesopotamia through the Levant had wild wheat, barley, sheep and goats that could be domesticated, around 10,000 BC.
+Q: What did a food surplus make possible?
+A: People who didn't farm, like priests, soldiers and rulers
+Also: specialists ; non-farmers ; cities and rulers
+Choices: An end to hard work ; Better health for farmers ; Less need for storage
+Why: Stored grain could feed people doing other jobs.
 
-Type: recall
-Q: A surprising cost of early farming was…
-A: worse health and more inequality than foraging
-Choices: the end of trade ; fewer people overall
-Also: worse health ; inequality
-Why: Skeletons show early farmers were often shorter and sicker than foragers, and stored wealth let a few control the many.
+Type: short
+Q: How did people move around Çatalhöyük?
+A: Across the roofs
+Also: over the rooftops ; on the roofs
+Choices: Along wide streets ; By canal ; Through underground tunnels
+Why: The houses were packed together with no streets between them.
 
-Type: explain
-Q: In two to four sentences of your own: farming & the first cities. What is it, and why does it matter?
-Model: Around 10,000 BC people in the Fertile Crescent began farming wheat and barley and herding animals. Farming also began independently in China, Mesoamerica, the Andes and elsewhere. Farming is the hinge of human history.
+Type: short
+Q: Which city in southern Iraq had perhaps 40,000 people by about 3000 BC?
+A: Uruk
+Choices: Babylon ; Jericho ; Çatalhöyük
+Why: Uruk had temples, walls, scribes and a king.
+
+Type: short
+Q: Were early farmers usually healthier than hunter-gatherers?
+A: No, often less healthy
+Also: no ; less healthy
+Choices: Yes, much healthier ; Yes, and taller ; There was no difference
+Why: Skeletons show early farmers were often shorter, with more disease and poorer diets.
+
+Type: short
+Q: In how many places did farming begin independently, at least?
+A: About seven
+Also: seven ; 7 ; several
+Choices: One ; Two ; Twenty
+Why: The Fertile Crescent, China, New Guinea, Mexico, the Andes, West Africa and eastern North America.

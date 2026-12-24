@@ -6,51 +6,68 @@ unit: first
 builds_on: classical
 visuals: photo:Roman Forum | links
 bridge: religions/milan
+sources: Roman Republic, Wikipedia => https://en.wikipedia.org/wiki/Roman_Republic ;; Augustus, Wikipedia => https://en.wikipedia.org/wiki/Augustus ;; Crossing the Rubicon, Wikipedia => https://en.wikipedia.org/wiki/Crossing_the_Rubicon ;; Roman law, Wikipedia => https://en.wikipedia.org/wiki/Roman_law
 ---
 
 ## Why it matters
 
-Rome built the legal, linguistic and political template of Europe: senates, republics, civil law, Latin and the roads that tied it together.
+In this lesson: the Roman Republic, Julius Caesar, Augustus and Roman law.
+
+Rome ruled the Mediterranean for centuries, and its language, law, roads and calendar outlived it. The Senate, the veto and the word "republic" all come from Rome, and the story of how its republic became an empire is still told as a warning.
 
 ## The basic idea
 
-Rome was a republic (509 BC) run by elected consuls and a senate, then became an empire under Augustus (27 BC) after Julius Caesar's civil wars.
+Rome threw out its last king in 509 BC and became a **republic**. Two **consuls**, elected each year, led the state and the army, and each could block the other with a veto. The Senate, made up of former officials, advised them, and tribunes protected ordinary citizens. Power was spread out on purpose so no one could become king.
+
+Over the next 400 years Rome conquered Italy, then Carthage, Greece and Spain. Its generals grew rich and commanded armies loyal to them rather than to the Senate.
 
 ## How it works
 
-The republic collapsed under the strain of conquest: generals with private armies, inequality and civil war. The empire then brought two centuries of Pax Romana.
+Example: from republic to empire in about 20 years. In 49 BC **Julius Caesar**, ordered to give up his army, crossed the Rubicon river into Italy with his troops, which was illegal, and started a civil war. He won and was named dictator for life, and in 44 BC senators stabbed him to death to save the republic. It didn't work. His adopted heir Octavian defeated Mark Antony and Cleopatra in 31 BC and in 27 BC took the name **Augustus**. He kept the Senate and the old offices but held the real power, calling himself only "first citizen". The forms of the republic stayed; the substance was gone. The empire he founded lasted in the West until 476.
 
-## Going deeper
+## Watch out for
 
-The US founders consciously copied Rome: a senate, checks on power and fear of a Caesar. Canadian and US law still uses Latin terms from Roman law.
-
-## In context
-
-Rome expelled its last king in 509 BC and governed itself as a republic: two consuls elected each year, a Senate of aristocrats, and assemblies of citizens. Conquest of Italy, Carthage (the Punic Wars, ending 146 BC) and Greece brought wealth, slaves and inequality, and generals with private armies. Julius Caesar crossed the Rubicon in 49 BC and was murdered in 44 BC; his heir Octavian defeated Antony and became Augustus, the first emperor, in 27 BC. Roman law, roads, Latin and, later, Christianity shaped Europe long after the empire fell.
+Rome didn't "fall" in a day. The western empire broke up over the 400s, and the eastern half, ruled from Constantinople, lasted until 1453.
 
 ## Questions
 
-Type: recall
-Q: Why did the Roman Republic fall?
-A: Powerful generals with loyal armies and civil wars overwhelmed its institutions
-Choices: Barbarian invasion ; A plague
-Also: civil wars ; powerful generals
-Why: Generals like Marius, Sulla and Caesar had armies loyal to them rather than the state, and civil wars ended in one-man rule.
+Type: short
+Q: When did Rome become a republic?
+A: 509 BC
+Also: 509 ; 509 BCE
+Choices: 753 BC ; 44 BC ; 27 BC
+Why: The Romans expelled their last king that year.
 
 Type: short
-Q: Who became the first Roman emperor?
+Q: Why did the republic have two consuls?
+A: So each could block the other and no one would become king
+Also: to share power ; so each could veto the other
+Choices: One for war and one for religion ; One from Rome and one from Greece ; To double the army
+Why: Romans spread power out on purpose.
+
+Type: short
+Q: What did Julius Caesar do in 49 BC that started a civil war?
+A: He crossed the Rubicon with his army
+Also: crossed the Rubicon
+Choices: He burned Rome ; He married Cleopatra ; He dissolved the Senate
+Why: Bringing an army into Italy was illegal.
+
+Type: short
+Q: What name did Octavian take in 27 BC?
 A: Augustus
-Choices: Julius Caesar ; Nero
-Also: Octavian ; Augustus Caesar
-Why: Octavian defeated Antony and Cleopatra, took the name Augustus in 27 BC, and kept the forms of the Republic while holding real power.
+Choices: Caesar Maximus ; Romulus ; Constantine
+Why: He kept the republic's forms but held the real power.
 
 Type: short
-Q: Which modern institution is named after Rome's?
-A: The Senate
-Choices: Parliament ; The Supreme Court
-Also: Senate
-Why: The US Senate and Canada's Senate are named after Rome's assembly of elders, from Latin senex, "old man".
+Q: When did the western Roman Empire end?
+A: 476
+Also: AD 476 ; 476 CE
+Choices: 44 BC ; 1453 ; 800
+Why: The eastern empire lasted until 1453.
 
-Type: explain
-Q: In two to four sentences of your own: rome: republic to empire. What is it, and why does it matter?
-Model: Rome was a republic (509 BC) run by elected consuls and a senate, then became an empire under Augustus (27 BC) after Julius Caesar's civil wars. Rome built the legal, linguistic and political template of Europe: senates, republics, civil law, Latin and the roads that tied it together.
+Type: short
+Q: Why did Roman generals become dangerous to the republic?
+A: Their armies were loyal to them rather than to the Senate
+Also: loyal armies ; personal armies
+Choices: They were all foreigners ; They refused to fight ; They had no soldiers
+Why: Caesar used his army's loyalty to take power.

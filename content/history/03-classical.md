@@ -5,49 +5,70 @@ when: -480 | 508-323 BC
 unit: first
 builds_on: writing
 visuals: photo:Parthenon | links
+sources: Athenian democracy, Wikipedia => https://en.wikipedia.org/wiki/Athenian_democracy ;; Cleisthenes, Wikipedia => https://en.wikipedia.org/wiki/Cleisthenes ;; Ostracism, Wikipedia => https://en.wikipedia.org/wiki/Ostracism ;; Sparta, Wikipedia => https://en.wikipedia.org/wiki/Sparta
 ---
 
 ## Why it matters
 
-Athens invented democracy, philosophy and history-writing in a few generations. The idea that citizens, not just kings, should govern starts here.
+In this lesson: the polis, Athenian democracy, ostracism and Sparta.
+
+The words democracy, politics and citizen all come from ancient Greek. Athens was the first known state where ordinary men voted directly on laws, and every democracy since has been compared with it.
 
 ## The basic idea
 
-Greece was a world of rival city-states (poleis). Athens became a direct democracy around 508 BC: male citizens voted in the assembly.
+Greece was never one country. It was hundreds of independent city-states, each a **polis**: a city and its farmland, with its own laws, army and gods. Citizens felt they belonged to their polis, not to "Greece".
+
+In 508 BC **Cleisthenes** reorganized Athens so that power rested with the **Assembly**, a meeting of all adult male citizens, often 6,000 or more, who debated and voted on war, peace and laws. Most officials were chosen by lottery, on the idea that any citizen could do the job. But "all citizens" excluded women, enslaved people (perhaps a third of the population) and foreign residents, so perhaps one in five or six adults could vote.
+
+**Sparta**, Athens's great rival, took the opposite path: a small class of full-time soldier-citizens, two kings and a council of elders, ruling over a much larger population of helots who farmed for them.
 
 ## How it works
 
-Greeks defeated Persia (Marathon 490 BC, Salamis 480 BC), then Athens and Sparta fought the Peloponnesian War. Alexander the Great (died 323 BC) spread Greek culture from Egypt to India.
+Example: **ostracism**. Once a year the Assembly could vote to exile a citizen for 10 years. Each voter scratched a name on a broken piece of pottery, an *ostrakon*. If at least 6,000 votes were cast, the man with the most was sent away, without trial and without losing his property. Archaeologists have found thousands of these shards, some with the same names written in the same hand, so someone may have handed out pre-written ballots. It was a way to remove a man who might become a tyrant before he could.
 
-## Going deeper
+## Watch out for
 
-Athenian democracy excluded women, slaves and foreigners, most of the population. "Democracy" then meant something narrower than now, but the principle of equal voice among citizens survived.
-
-## In context
-
-Greece was a patchwork of independent city-states (poleis), most famously Athens and Sparta. In Athens, Cleisthenes' reforms of 508 BC let male citizens vote directly in the Assembly; women, slaves and foreigners were excluded. Athens and Sparta united to defeat Persia (Marathon 490 BC, Salamis 480 BC), then fought each other in the Peloponnesian War (431 to 404 BC). The same century produced Socrates, the historians Herodotus and Thucydides, the tragedians and the Parthenon. Alexander the Great (died 323 BC) spread Greek culture from Egypt to India, creating the Hellenistic world that Rome later absorbed.
+Athenian democracy was direct, not representative: citizens voted on decisions themselves instead of electing others to decide. Modern democracies mostly work the other way.
 
 ## Questions
 
 Type: short
-Q: Who could vote in Athenian democracy?
-A: Adult male citizens only
-Choices: All residents ; Only aristocrats
-Also: adult male citizens ; male citizens ; free men
-Why: Only free adult men born to Athenian citizens could vote; women, slaves and foreign residents could not.
+Q: What was a polis?
+A: A Greek city-state with its own laws and army
+Also: city-state ; a city-state
+Choices: A Greek temple ; A Greek army unit ; A voting ballot
+Why: Greece was made up of hundreds of them.
 
-Type: recall
-Q: Alexander the Great's main legacy was…
-A: spreading Greek culture across a vast region
-Choices: founding Rome ; inventing democracy
-Also: spreading Greek culture ; Hellenism
-Why: Alexander's conquests from Egypt to India started the Hellenistic age, spreading Greek language, cities and ideas.
+Type: short
+Q: Who reorganized Athens in 508 BC to give power to the Assembly?
+A: Cleisthenes
+Choices: Pericles ; Solon ; Socrates
+Why: His reforms are usually counted as the start of Athenian democracy.
 
-Type: order
-Q: Put these in order (earliest first).
-Items: Athenian democracy founded ; Battle of Marathon ; Death of Alexander
-Why: Athenian democracy began with Cleisthenes in 508 BC, Marathon was 490 BC, and Alexander died in 323 BC.
+Type: short
+Q: Who could vote in the Athenian Assembly?
+A: Adult male citizens
+Also: male citizens ; free adult men born to citizens
+Choices: Every adult in Athens ; Only rich landowners ; Only soldiers and priests
+Why: Women, enslaved people and foreigners were excluded.
 
-Type: explain
-Q: In two to four sentences of your own: greece & the idea of citizenship. What is it, and why does it matter?
-Model: Greece was a world of rival city-states (poleis). Athens became a direct democracy around 508 BC: male citizens voted in the assembly. Athens invented democracy, philosophy and history-writing in a few generations.
+Type: short
+Q: How were most Athenian officials chosen?
+A: By lottery
+Also: lottery ; drawing lots
+Choices: By election ; By the king ; By inheritance
+Why: Athenians believed any citizen could do the job.
+
+Type: short
+Q: What was ostracism?
+A: A vote to exile a citizen for 10 years
+Also: exile by vote ; banishing someone for ten years
+Choices: A tax on the rich ; A religious festival ; A punishment by death
+Why: Voters wrote names on pottery shards called ostraka.
+
+Type: short
+Q: What is the difference between Athenian and modern democracy?
+A: Athenians voted on decisions directly; most modern democracies elect representatives
+Also: direct versus representative ; direct democracy
+Choices: Athens had no voting ; Modern democracies use lotteries ; There is no difference
+Why: In Athens the Assembly itself decided.

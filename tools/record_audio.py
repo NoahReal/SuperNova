@@ -46,7 +46,7 @@ def main(keys):
             except Exception: print('skip (lesson did not open)', key, flush=True); continue
             n = pg.evaluate('() => SN._narration()')
             if n['key'] != key or not n['parts']: print('skip (no lesson)', key); continue
-            if key in index and index[key]['h'] == n['h'] and os.path.exists(os.path.join(ROOT, index[key]['f'])): print('same text', key); continue
+            if not os.environ.get('FORCE') and key in index and index[key]['h'] == n['h'] and os.path.exists(os.path.join(ROOT, index[key]['f'])): print('same text', key); continue
             phs = pg.evaluate("async parts => { const out = []; for (const x of parts) out.push(await window._tts.phonemesOf(x.text, 'af_heart')); return out; }", n['parts'])
             sess = sess or model()
             pieces, starts, at = [], [], 0.0
