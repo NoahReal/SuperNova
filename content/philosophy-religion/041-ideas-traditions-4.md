@@ -1,127 +1,88 @@
 ---
 id: ideas-traditions-4
-title: Mind-body problem, Rene Descartes vs Locke and Christian denominations
+title: Mind and body, branches of faith, and belief in public life
 unit: ideas-traditions
 visuals: photo:Schools of Buddhism | links
 builds_on: ideas-traditions-3
+sources: Mind-body problem, Wikipedia => https://en.wikipedia.org/wiki/Mind%E2%80%93body_problem ;; Sunni-Shia relations, Wikipedia => https://en.wikipedia.org/wiki/Shia%E2%80%93Sunni_relations ;; Agnosticism, Wikipedia => https://en.wikipedia.org/wiki/Agnosticism ;; Laïcité, Wikipedia => https://en.wikipedia.org/wiki/La%C3%AFcit%C3%A9
 ---
 
 ## Why it matters
 
-In this lesson: Mind-body problem, Rene Descartes vs Locke, Christian denominations, Islam sects, Buddhist schools, Karma and rebirth, Secularism and Agnosticism vs atheism.
+In this lesson: the mind-body problem, Descartes vs Locke, Christian denominations, branches of Islam, Buddhist schools, karma and rebirth, secularism, and agnosticism vs atheism.
+
+Questions about consciousness come up in debates on AI and medicine, and the divisions within faiths come up in world news every week. Clear terms help you avoid the common mix-ups.
 
 ## The basic idea
 
-What is the mind-body problem? How mental states relate to physical brain states.
+This lesson sorts out how big traditions divide, and how people describe their stance toward belief.
 
-How did Locke view the mind at birth? As a blank slate (tabula rasa) filled by experience.
+The **mind-body problem** asks how thoughts and feelings relate to the physical brain. Dualists, like René Descartes, say mind and body are distinct; physicalists say the mind is what the brain does. Descartes also believed some ideas, such as the idea of God, are innate. John Locke, in his *Essay Concerning Human Understanding* (1689), rejected this: the mind at birth is a blank slate (tabula rasa) filled by experience.
 
-What distinguishes Catholicism and Protestantism? Catholics recognize papal authority and seven sacraments; Protestants stress scripture alone.
+Religions divide into branches. In **Christianity**, Catholics recognize the pope's authority and seven sacraments; Protestants, after the Reformation, stress scripture alone and form many denominations, such as Lutheran, Anglican, Baptist and Methodist; the Orthodox form a third branch. In **Buddhism**, Theravada, common in Sri Lanka and Thailand, focuses on the path to individual liberation; Mahayana, common in China, Korea and Japan, stresses compassion and the bodhisattva who helps all beings. Both teach the Middle Way. **Karma** is the principle, shared by Hindus, Buddhists, Jains and Sikhs, that intentional actions bring consequences, including in future lives through rebirth.
 
-What is the Sunni-Shia split? It began as a dispute over Muhammad's successor, with Sunnis backing elected caliphs and Shia backing Ali's line.
-
-How do Theravada and Mahayana differ? Theravada stresses individual enlightenment; Mahayana stresses compassion and bodhisattvas.
-
-What is karma? The principle that intentional actions have consequences shaping future lives.
-
-What is secularism? Separation of religion and state, ensuring neutrality in public institutions.
-
-How do agnosticism and atheism differ? Agnostics hold that God's existence is unknown; atheists disbelieve.
+On public life, **secularism** separates religion from state institutions. France's 1905 law on laïcité keeps religion out of public institutions, while the US Constitution forbids an established church but allows more religious expression in public. **Agnostics** hold that God's existence is unknown or unknowable, a term coined by Thomas Huxley in 1869; **atheists** do not believe in God.
 
 ## How it works
 
-Mind-body problem: Dualists see them as distinct; physicalists as one.
+Splits often begin with a practical question, then grow doctrinal and cultural differences over centuries.
 
-Rene Descartes vs Locke: Rejects innate ideas.
-
-Christian denominations: Reformation split them.
-
-Islam sects: Succession defined branches.
-
-Buddhist schools: Texts and practices diverged.
-
-Karma and rebirth: Moral cause and effect.
-
-Secularism: Protects freedom of belief.
-
-Agnosticism vs atheism: One is about knowledge, the other belief.
+Example: Sunni and Shia Islam. When the Prophet Muhammad died in 632, Muslims disagreed over who should lead. The majority accepted Abu Bakr, chosen by leading companions, as the first caliph; they became the Sunnis. Others held that leadership belonged to Ali, Muhammad's cousin and son-in-law, and his descendants; they became the Shia (from Shi'at Ali, "party of Ali"). Ali became the fourth caliph in 656, and his son Husayn was killed at Karbala in 680, an event Shia Muslims mourn each year at Ashura. Today Sunnis are the large majority of Muslims, while Shia form majorities in Iran and Iraq.
 
 ## Watch out for
 
-Mind-body problem: Consciousness remains unexplained.
-
-Rene Descartes vs Locke: Evidence shows some innate structure.
-
-Christian denominations: Many Protestant groups exist.
-
-Islam sects: Political rivalry hardened differences.
-
-Buddhist schools: Both teach the Middle Way.
-
-Karma and rebirth: Misread as fate or punishment.
-
-Secularism: Interpretations differ, as in France versus the US.
-
-Agnosticism vs atheism: People mix the labels.
+Agnosticism and atheism answer different questions. Agnosticism is about knowledge (can we know?), atheism about belief (do you believe?), so a person can be both an agnostic and an atheist. Also, karma is not fate or divine punishment; in most teachings it is moral cause and effect.
 
 ## Questions
 
-Type: recall
-Q: What is the mind-body problem?
-A: How mental states relate to physical brain states.
-Choices: Filial piety, social harmony and moral cultivation. ; Many ground ethics in divine command, natural law or compassion and karma.
-Why: Dualists see them as distinct, physicalists as one. Consciousness remains unexplained.
+Type: short
+Q: What did Locke say the mind is like at birth?
+A: A blank slate
+Also: tabula rasa
+Choices: A store of innate ideas ; A mirror of the Forms ; A divine spark
+Why: Locke argued in 1689 that all ideas come from experience, against Descartes' innate ideas.
 
-Type: recall
-Q: How did Locke view the mind at birth?
-A: As a blank slate (tabula rasa) filled by experience.
-Choices: The natural way underlying all things, in the Tao Te Ching. ; Shahada, prayer, almsgiving, fasting in Ramadan and Hajj.
-Why: Rejects innate ideas. Evidence shows some innate structure.
+Type: short
+Q: What view says mind and body are two distinct kinds of thing?
+A: Dualism
+Also: mind-body dualism ; substance dualism
+Choices: Physicalism ; Empiricism ; Pragmatism
+Why: Descartes is the classic dualist; physicalists hold the mind is a function of the brain.
 
-Type: recall
-Q: What distinguishes Catholicism and Protestantism?
-A: Catholics recognize papal authority and seven sacraments, Protestants stress scripture alone.
-Choices: Western philosophy stresses analysis and debate, Eastern often stresses harmony and practice. ; Existence precedes essence: people create meaning through choices, per Sartre.
-Why: Reformation split them. Many Protestant groups exist.
+Type: short
+Q: What question began the Sunni-Shia division?
+A: Who should lead after Muhammad's death
+Also: succession to Muhammad ; who would succeed Muhammad
+Choices: Which direction to pray ; Whether to fast in Ramadan ; How to translate the Quran
+Why: Sunnis accepted the elected caliphs, while the Shia backed Ali and his descendants.
 
-Type: recall
-Q: What is the Sunni-Shia split?
-A: It began as a dispute over Muhammad's successor, with Sunnis backing elected caliphs and Shia backing Ali's line.
-Choices: Life involves suffering, its cause is craving, it can end, the path is the Eightfold Path. ; Shahada, prayer, almsgiving, fasting in Ramadan and Hajj.
-Why: Succession defined branches. Political rivalry hardened differences.
+Type: short
+Q: Which Buddhist school, common in Sri Lanka and Thailand, focuses on individual liberation?
+A: Theravada
+Choices: Mahayana ; Zen ; Pure Land
+Why: Mahayana, including Zen and Pure Land, is more common in East Asia and stresses the bodhisattva ideal.
 
-Type: recall
-Q: How do Theravada and Mahayana differ?
-A: Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas.
-Choices: Virtue lies between extremes of excess and deficiency, such as courage between cowardice and recklessness. ; Agnostics hold that God's existence is unknown, atheists disbelieve.
-Why: Texts and practices diverged. Both teach the Middle Way.
+Type: short
+Q: What does karma refer to?
+A: Intentional actions bringing consequences
+Also: moral cause and effect ; actions and their consequences
+Choices: A fixed fate decided at birth ; A god of justice ; A daily prayer
+Why: Karma links what you intentionally do to what follows, including in future lives.
 
-Type: recall
-Q: What is karma?
-A: The principle that intentional actions have consequences shaping future lives.
-Choices: Believing in God has infinite upside and little cost, so it is rational to believe. ; Past patterns do not logically guarantee future ones, as Hume argued.
-Why: Moral cause and effect. Misread as fate or punishment.
+Type: short
+Q: Which country's 1905 law set up a strict separation of religion and state, called laïcité?
+A: France
+Choices: United States ; Canada ; Italy
+Why: Laïcité keeps religion out of French public institutions such as state schools.
 
-Type: recall
-Q: What is secularism?
-A: Separation of religion and state, ensuring neutrality in public institutions.
-Choices: If God is all-good and all-powerful, why is there suffering? ; A monotheistic faith founded by Guru Nanak in the 15th century Punjab.
-Why: Protects freedom of belief. Interpretations differ, as in France versus the US.
-
-Type: recall
-Q: How do agnosticism and atheism differ?
-A: Agnostics hold that God's existence is unknown, atheists disbelieve.
-Choices: As a blank slate (tabula rasa) filled by experience. ; Filial piety, social harmony and moral cultivation.
-Why: One is about knowledge, the other belief. People mix the labels.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mind-body problem, Rene Descartes vs Locke, Christian denominations, Islam sects).
-Model: What is the mind-body problem? How mental states relate to physical brain states. How did Locke view the mind at birth? As a blank slate (tabula rasa) filled by experience. What distinguishes Catholicism and Protestantism? Catholics recognize papal authority and seven sacraments, Protestants stress scripture alone.
+Type: short
+Q: Who coined the word agnostic?
+A: Thomas Huxley
+Also: Huxley ; T. H. Huxley
+Choices: Charles Darwin ; David Hume ; Bertrand Russell
+Why: Huxley introduced the term in 1869 for the view that God's existence cannot be known.
 
 Type: explain
-Q: Compare Mind-body problem and Rene Descartes vs Locke. What is each one, and what is the key difference between them?
-Model: What is the mind-body problem? How mental states relate to physical brain states. How did Locke view the mind at birth? As a blank slate (tabula rasa) filled by experience.
-
-Type: explain
-Q: Compare Christian denominations and Islam sects. What is each one, and what is the key difference between them?
-Model: What distinguishes Catholicism and Protestantism? Catholics recognize papal authority and seven sacraments, Protestants stress scripture alone. What is the Sunni-Shia split? It began as a dispute over Muhammad's successor, with Sunnis backing elected caliphs and Shia backing Ali's line.
+Q: How can someone be both an agnostic and an atheist at the same time?
+Model: Agnosticism is a claim about knowledge: whether God's existence can be known. Atheism is about belief: not believing in God. A person can say "I can't know whether God exists" and also "I don't believe God exists", which makes them both.
+Why: The two labels answer different questions, so they are not opposites.

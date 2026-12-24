@@ -1,133 +1,93 @@
 ---
 id: medieval-church-the-west-2
-title: First Lateran Council (1123), Second Lateran Council (1139) and Third Lateran Council (1179)
+title: The Lateran councils, Magna Carta and the friars
 unit: medieval-church-the-west
 visuals: photo:Fourth Council of the Lateran | links
 builds_on: medieval-church-the-west-1
 photo_from: church-history-ecumenical-counci/medieval-church-the-west-2
+sources: Fourth Council of the Lateran, Wikipedia => https://en.wikipedia.org/wiki/Fourth_Council_of_the_Lateran ;; Third Council of the Lateran, Wikipedia => https://en.wikipedia.org/wiki/Third_Council_of_the_Lateran ;; Magna Carta, Wikipedia => https://en.wikipedia.org/wiki/Magna_Carta ;; Dominican Order, Wikipedia => https://en.wikipedia.org/wiki/Dominican_Order
 ---
 
 ## Why it matters
 
-In this lesson: First Lateran Council (1123), Second Lateran Council (1139), Third Lateran Council (1179), Fourth Lateran Council (1215), Magna Carta and church, Francis of Assisi, Dominic and preaching orders and Thomas Aquinas.
+In this lesson: the First (1123), Second (1139), Third (1179) and Fourth (1215) Lateran Councils, Magna Carta and the church, Francis of Assisi, Dominic and the preaching orders, and Thomas Aquinas.
+
+In the 12th and 13th centuries, the papacy reached the height of its power in the West. Rules made then, such as how popes are elected and the duty of yearly confession, still shape the Catholic Church, and the friars founded then still run schools and parishes worldwide.
 
 ## The basic idea
 
-What did the First Lateran Council (1123) do? The first Western general council, it confirmed the Concordat of Worms and banned simony and clerical marriage.
+Four councils held at the Lateran Palace in Rome turned papal reform into church law, while new religious orders took the faith into the growing towns.
 
-What did the Second Lateran Council do? It ended the schism of antipope Anacletus II and enforced celibacy by declaring clerical marriages invalid.
+The **First Lateran Council** (1123) was the first general council held in the West. It confirmed the Concordat of Worms (1122), which ended the Investiture Controversy, and banned simony (buying church offices) and clerical marriage. The **Second Lateran Council** (1139) ended the schism of the antipope Anacletus II and declared marriages of priests invalid, not just forbidden. The **Third Lateran Council** (1179) required a two-thirds majority of cardinals to elect a pope, a rule still at the core of papal elections, and condemned the Cathars, a dualist movement in southern France.
 
-What did the Third Lateran Council (1179) set? It required a two-thirds majority of cardinals to elect a pope and condemned the Cathars and Waldensians.
+The **Fourth Lateran Council** (1215), called by Innocent III, was the largest of the medieval councils. It required every Catholic to confess and receive communion at least once a year, around Easter; used the term transubstantiation for the change of bread and wine into Christ's body and blood; and set rules against heresy. It also required Jews and Muslims in Christian lands to wear distinctive dress.
 
-What did the Fourth Lateran Council (1215) decide? Annual confession and Easter communion, transubstantiation as doctrine and rules against heresy.
+The same year, the church appeared in **Magna Carta**. Its first clause guaranteed that "the English church shall be free", reflecting King John's long quarrel with Innocent III over the archbishop of Canterbury.
 
-How did the church figure in Magna Carta? Its first clause guaranteed the freedom of the English church, after King John's quarrel with Innocent III.
-
-Why was Francis of Assisi important? He founded the Franciscans (approved 1209-10), embracing poverty and simple preaching.
-
-What did the Dominicans do? Founded in 1216, they trained learned preachers to defend orthodoxy, producing scholars like Aquinas.
-
-What was Aquinas's contribution? His Summa Theologiae synthesized Aristotle with Christian doctrine.
+New orders called friars lived among people instead of in remote monasteries. **Francis of Assisi** embraced poverty and simple preaching; his rule was approved by Innocent III around 1209-10. **Dominic** founded the Order of Preachers, approved in 1216, to train learned preachers. Its most famous member, **Thomas Aquinas**, combined Aristotle's philosophy with Christian doctrine in his *Summa Theologiae*.
 
 ## How it works
 
-First Lateran Council (1123): Reform of clergy continued.
+A general council gathered bishops and abbots, and its decrees, called canons, became law for the Western church.
 
-Second Lateran Council (1139): Innocent II presided.
-
-Third Lateran Council (1179): Alexander III had just ended a schism.
-
-Fourth Lateran Council (1215): Innocent III's greatest council.
-
-Magna Carta and church: Stephen Langton helped draft it.
-
-Francis of Assisi: Poverty answered worldly church wealth.
-
-Dominic and preaching orders: Education answered heresy.
-
-Thomas Aquinas: Reason and faith complement each other.
+Example: Lateran IV in numbers. In November 1215, more than 400 bishops and about 800 abbots and priors met in Rome, along with envoys of kings. They passed 71 canons in just three sessions. Canon 21 required yearly confession for everyone who had reached "the years of discretion". The council met only five months after King John sealed Magna Carta in June 1215, a document Innocent III annulled that August at John's request.
 
 ## Watch out for
 
-First Lateran Council (1123): Counted as ecumenical only by the Catholic Church.
-
-Second Lateran Council (1139): Also condemned usurious practices.
-
-Third Lateran Council (1179): Rule survives in modern conclaves.
-
-Fourth Lateran Council (1215): It also required Jews to wear distinguishing marks, a harsh measure.
-
-Magna Carta and church: Innocent III annulled it.
-
-Francis of Assisi: Orders later divided over strictness.
-
-Dominic and preaching orders: Dominicans also staffed the Inquisition.
-
-Thomas Aquinas: Some of his ideas were condemned shortly after his death.
+Franciscans and Dominicans are friars, not monks. Monks stay in one monastery; friars travel, preach and beg, working in towns and universities. That is how Dominicans such as Aquinas came to teach at the University of Paris.
 
 ## Questions
 
-Type: recall
-Q: What did the First Lateran Council (1123) do?
-A: The first Western general council, it confirmed the Concordat of Worms and banned simony and clerical marriage.
-Choices: It ended the schism of antipope Anacletus II and enforced celibacy by declaring clerical marriages invalid. ; Reunion with the Greek church and the establishment of papal election rules.
-Why: Reform of clergy continued. Counted as ecumenical only by the Catholic Church.
+Type: short
+Q: Which agreement did the First Lateran Council confirm?
+A: The Concordat of Worms
+Also: Concordat of Worms
+Choices: The Edict of Milan ; The Peace of Augsburg ; Magna Carta
+Why: The 1122 concordat ended the Investiture Controversy between pope and emperor.
 
-Type: recall
-Q: What did the Second Lateran Council do?
-A: It ended the schism of antipope Anacletus II and enforced celibacy by declaring clerical marriages invalid.
-Choices: A royal-controlled tribunal from 1478 that investigated conversos and later Protestants. ; Founded in 1216, they trained learned preachers to defend orthodoxy, producing scholars like Aquinas.
-Why: Innocent II presided. Also condemned usurious practices.
+Type: short
+Q: What voting rule for papal elections did the Third Lateran Council set?
+A: A two-thirds majority of cardinals
+Also: two-thirds majority ; two thirds
+Choices: A simple majority ; Unanimous agreement ; Approval by the emperor
+Why: The 1179 rule is still at the core of papal elections.
 
-Type: recall
-Q: What did the Third Lateran Council (1179) set?
-A: It required a two-thirds majority of cardinals to elect a pope and condemned the Cathars and Waldensians.
-Choices: Rival popes in Rome and Avignon (later Pisa) split Europe's loyalty. ; It deposed Emperor Frederick II and organized a crusade.
-Why: Alexander III had just ended a schism. Rule survives in modern conclaves.
+Type: short
+Q: How often did Lateran IV require Catholics to confess?
+A: At least once a year
+Also: once a year ; yearly ; annually
+Choices: Once a week ; Once a month ; Once in a lifetime
+Why: Canon 21 required yearly confession and communion around Easter.
 
-Type: recall
-Q: What did the Fourth Lateran Council (1215) decide?
-A: Annual confession and Easter communion, transubstantiation as doctrine and rules against heresy.
-Choices: Ottoman conquest ended the Byzantine Empire, with Hagia Sophia becoming a mosque. ; The West added and the Son to the Creed's statement on the Spirit's procession, which the East rejects.
-Why: Innocent III's greatest council. It also required Jews to wear distinguishing marks, a harsh measure.
+Type: short
+Q: What does the first clause of Magna Carta guarantee?
+A: The freedom of the English church
+Also: that the English church shall be free
+Choices: Trial by jury ; No taxation without Parliament ; Freedom of speech
+Why: It reflected King John's quarrel with Innocent III over church appointments.
 
-Type: recall
-Q: How did the church figure in Magna Carta?
-A: Its first clause guaranteed the freedom of the English church, after King John's quarrel with Innocent III.
-Choices: It ended the schism of antipope Anacletus II and enforced celibacy by declaring clerical marriages invalid. ; Founded in 1216, they trained learned preachers to defend orthodoxy, producing scholars like Aquinas.
-Why: Stephen Langton helped draft it. Innocent III annulled it.
+Type: short
+Q: Which saint founded an order devoted to poverty and simple preaching, approved around 1209-10?
+A: Francis of Assisi
+Also: St Francis ; Francis
+Choices: Dominic ; Benedict ; Bernard of Clairvaux
+Why: The Franciscans embraced radical poverty; Dominic's order focused on learned preaching.
 
-Type: recall
-Q: Why was Francis of Assisi important?
-A: He founded the Franciscans (approved 1209-10), embracing poverty and simple preaching.
-Choices: Papal legate Cardinal Humbert and Patriarch Cerularius excommunicated each other, a landmark in the East-West split. ; It reached a short-lived union with the Greeks (1439) and others, while Basel's conciliar faction broke with the pope.
-Why: Poverty answered worldly church wealth. Orders later divided over strictness.
+Type: short
+Q: What is the official name of the Dominican order?
+A: The Order of Preachers
+Also: Order of Preachers
+Choices: The Society of Jesus ; The Order of Friars Minor ; The Order of St Benedict
+Why: Dominic founded it in 1216 to train preachers; the Friars Minor are the Franciscans.
 
-Type: recall
-Q: What did the Dominicans do?
-A: Founded in 1216, they trained learned preachers to defend orthodoxy, producing scholars like Aquinas.
-Choices: It ended the schism of antipope Anacletus II and enforced celibacy by declaring clerical marriages invalid. ; Gutenberg's press (c. 1455) spread Bibles and pamphlets, enabling the Reformation.
-Why: Education answered heresy. Dominicans also staffed the Inquisition.
-
-Type: recall
-Q: What was Aquinas's contribution?
-A: His Summa Theologiae synthesized Aristotle with Christian doctrine.
-Choices: Monastic reform from Cluny abbey (founded 910) that freed monasteries from local lords and stressed discipline. ; They criticized church wealth and papal authority and championed scripture, Hus was burned at Constance in 1415.
-Why: Reason and faith complement each other. Some of his ideas were condemned shortly after his death.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (First Lateran Council (1123), Second Lateran Council (1139), Third Lateran Council (1179), Fourth Lateran Council (1215)).
-Model: What did the First Lateran Council (1123) do? The first Western general council, it confirmed the Concordat of Worms and banned simony and clerical marriage. What did the Second Lateran Council do? It ended the schism of antipope Anacletus II and enforced celibacy by declaring clerical marriages invalid. What did the Third Lateran Council (1179) set? It required a two-thirds majority of cardinals to elect a pope and condemned the Cathars and Waldensians.
+Type: short
+Q: Which Dominican combined Aristotle with Christian doctrine in the Summa Theologiae?
+A: Thomas Aquinas
+Also: Aquinas
+Choices: Bonaventure ; Peter Abelard ; Anselm of Canterbury
+Why: Aquinas taught at Paris and made Aristotle central to Catholic theology.
 
 Type: explain
-Q: Compare First Lateran Council (1123) and Second Lateran Council (1139). What is each one, and what is the key difference between them?
-Model: What did the First Lateran Council (1123) do? The first Western general council, it confirmed the Concordat of Worms and banned simony and clerical marriage. What did the Second Lateran Council do? It ended the schism of antipope Anacletus II and enforced celibacy by declaring clerical marriages invalid.
-
-Type: explain
-Q: Compare Third Lateran Council (1179) and Fourth Lateran Council (1215). What is each one, and what is the key difference between them?
-Model: What did the Third Lateran Council (1179) set? It required a two-thirds majority of cardinals to elect a pope and condemned the Cathars and Waldensians. What did the Fourth Lateran Council (1215) decide? Annual confession and Easter communion, transubstantiation as doctrine and rules against heresy.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: First Lateran Council (1123) ; Third Lateran Council (1179) ; Francis of Assisi ; Fourth Lateran Council (1215) ; Dominic and preaching orders
-Why: First Lateran Council (1123): 1123. Third Lateran Council (1179): 1179. Francis of Assisi: 1209. Fourth Lateran Council (1215): 1215. Dominic and preaching orders: 1216.
+Q: Why did the new friars suit 13th-century Europe better than traditional monasteries?
+Model: Europe's towns and universities were growing fast, and the friars lived among people instead of in remote monasteries. They preached in the streets, begged rather than owning estates, and Dominicans in particular trained to teach and argue in the new universities.
+Why: The friars were designed for an urban, more educated society.

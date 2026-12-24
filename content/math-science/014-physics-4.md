@@ -1,85 +1,89 @@
 ---
 id: physics-4
-title: Atom structure, Nuclear fission and Nuclear fusion
+title: Atoms, fission, fusion and half-life
 unit: physics
 visuals: photo:Nuclear fusion | links
 builds_on: physics-3
+sources: Nuclear fission, Wikipedia => https://en.wikipedia.org/wiki/Nuclear_fission ;; Nuclear fusion, Wikipedia => https://en.wikipedia.org/wiki/Nuclear_fusion ;; Half-life, Wikipedia => https://en.wikipedia.org/wiki/Half-life ;; Radiocarbon dating, Wikipedia => https://en.wikipedia.org/wiki/Radiocarbon_dating ;; Electric power generation 2025, Statistics Canada => https://www150.statcan.gc.ca/daily-quotidien/261016/dq261016b-eng.htm
 ---
 
 ## Why it matters
 
-In this lesson: Atom structure, Nuclear fission, Nuclear fusion, Radioactivity, Big Bang, Black holes, Dark matter and dark energy and Absolute zero.
+In this lesson: atom structure, nuclear fission, nuclear fusion, radioactivity and half-life, and absolute zero.
+
+About 13% of Canada's electricity in 2025 came from nuclear reactors, mostly in Ontario, and the Sun, which powers almost all life, runs on fusion. Radioactive decay also lets scientists date ancient bones and wood.
 
 ## The basic idea
 
-Atom structure: Nucleus of protons and neutrons, surrounded by electrons.
+The nucleus at the centre of an atom holds enormous energy, which can be released by splitting heavy atoms or joining light ones.
 
-Nuclear fission: Splitting heavy atoms (uranium) to release energy; power plants and atomic bombs.
+An **atom** has a tiny, dense nucleus of protons (positive) and neutrons (no charge), surrounded by a cloud of electrons (negative). The nucleus holds almost all the mass but is about 100,000 times smaller than the atom.
 
-Nuclear fusion: Joining light atoms (hydrogen) into heavier ones; powers the Sun.
+**Nuclear fission** splits a heavy nucleus, such as uranium-235, into two smaller ones, releasing energy and more neutrons that can split further atoms in a chain reaction. Power plants control this chain reaction; atomic bombs do not.
 
-Radioactivity: Unstable atoms decaying, emitting alpha, beta or gamma radiation; half-life.
+**Nuclear fusion** joins light nuclei, such as hydrogen, into heavier ones like helium. It powers the Sun and other stars. Building a fusion power plant on Earth is still an engineering challenge.
 
-## More to know
+**Radioactivity** is the decay of unstable nuclei, giving off alpha particles, beta particles or gamma rays. Each radioactive isotope has a **half-life**: the time it takes for half of any sample to decay.
 
-Big Bang: Universe began about 13.8 billion years ago from an extremely hot, dense state.
+## How it works
 
-Black holes: Regions where gravity is so strong not even light escapes; first imaged in 2019.
+Half-life works the same way no matter how big the sample is. After one half-life, half is left; after two, a quarter; after three, an eighth.
 
-Dark matter and dark energy: Unseen matter (about 27%) and energy driving expansion (about 68%); ordinary matter is about 5%.
+Example: Carbon-14 has a half-life of about 5,730 years. Living things take in carbon-14 while alive, then it decays after they die. Suppose a piece of wood from an ancient site has 25% of the carbon-14 found in a living tree. 100% to 50% is one half-life; 50% to 25% is a second. So the wood is about 2 × 5,730 = 11,460 years old. If it had only 12.5% left, that would be three half-lives, about 17,190 years. This method, radiocarbon dating, works back to roughly 50,000 years.
 
-Absolute zero: −273.15 °C (0 kelvin), the lowest possible temperature.
+At the other extreme of temperature, **absolute zero**, 0 kelvin or −273.15 °C, is the coldest possible temperature, where particles have the least possible motion.
+
+## Watch out for
+
+Fission and fusion are opposites, and they are easy to mix up. Fission splits big atoms (uranium) and runs today's nuclear plants. Fusion joins small atoms (hydrogen) and runs the stars. Both release energy because the products have slightly less mass than what went in.
 
 ## Questions
 
 Type: short
-Q: Nucleus of protons and neutrons, surrounded by electrons. Which physic is this?
-A: Atom structure
-Choices: General relativity ; Standard Model
+Q: Which particles are found in an atom's nucleus?
+A: Protons and neutrons
+Also: neutrons and protons
+Choices: Electrons and protons ; Electrons only ; Photons and neutrons
+Why: Electrons sit outside the nucleus in a surrounding cloud.
 
 Type: short
-Q: Splitting heavy atoms (uranium) to release energy, power plants and atomic bombs. Which physic is this?
+Q: Which process splits heavy atoms such as uranium-235 to release energy?
 A: Nuclear fission
-Choices: Nuclear fusion ; Conservation of energy
+Also: fission
+Choices: Nuclear fusion ; Combustion ; Photosynthesis
+Why: Fission splits; fusion joins.
 
 Type: short
-Q: Joining light atoms (hydrogen) into heavier ones, powers the Sun. Which physic is this?
+Q: What process powers the Sun?
 A: Nuclear fusion
-Choices: Black holes ; Quantum entanglement
+Also: fusion ; hydrogen fusion
+Choices: Nuclear fission ; Burning gas ; Radioactive decay
+Why: In the Sun's core, hydrogen nuclei fuse into helium.
 
 Type: short
-Q: Unstable atoms decaying, emitting alpha, beta or gamma radiation, half-life. Which physic is this?
-A: Radioactivity
-Choices: Higgs boson ; Electricity
+Q: A sample of a radioactive isotope weighs 80 g. How much is left after two half-lives?
+A: 20 g
+Also: 20
+Choices: 40 g ; 10 g ; 0 g
+Why: 80 halves to 40 after one half-life, then to 20 after the second.
 
 Type: short
-Q: Universe began about 13.8 billion years ago from an extremely hot, dense state. Which physic is this?
-A: Big Bang
-Choices: Wave-particle duality ; Schrödinger's cat
+Q: Wood has 25% of the carbon-14 of a living tree. With a half-life of 5,730 years, about how old is it?
+A: About 11,460 years
+Also: 11460 ; 11,460 years ; about 11,500 years
+Choices: About 5,730 years ; About 17,190 years ; About 1,433 years
+Why: 100% to 25% takes two half-lives, and 2 × 5,730 = 11,460.
 
 Type: short
-Q: Regions where gravity is so strong not even light escapes, first imaged in 2019. Which physic is this?
-A: Black holes
-Choices: Heisenberg uncertainty principle ; Quantum mechanics
+Q: What is absolute zero on the Celsius scale?
+A: −273.15 °C
+Also: -273.15 ; -273 ; −273 °C
+Choices: 0 °C ; −100 °C ; −459.67 °C
+Why: 0 kelvin is −273.15 °C; −459.67 is the same point in Fahrenheit.
 
 Type: short
-Q: Unseen matter (about 27%) and energy driving expansion (about 68%), ordinary matter is about 5%. Which physic is this?
-A: Dark matter and dark energy
-Choices: Wave-particle duality ; Schrödinger's cat
-
-Type: short
-Q: −273.15 °C (0 kelvin), the lowest possible temperature. Which physic is this?
-A: Absolute zero
-Choices: Heisenberg uncertainty principle ; Atom structure
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Atom structure, Nuclear fission, Nuclear fusion, Radioactivity).
-Model: Atom structure: Nucleus of protons and neutrons, surrounded by electrons. Nuclear fission: Splitting heavy atoms (uranium) to release energy, power plants and atomic bombs. Nuclear fusion: Joining light atoms (hydrogen) into heavier ones, powers the Sun.
-
-Type: explain
-Q: Compare Atom structure and Nuclear fission. What is each one, and what is the key difference between them?
-Model: Atom structure: Nucleus of protons and neutrons, surrounded by electrons. Nuclear fission: Splitting heavy atoms (uranium) to release energy, power plants and atomic bombs.
-
-Type: explain
-Q: Compare Nuclear fusion and Radioactivity. What is each one, and what is the key difference between them?
-Model: Nuclear fusion: Joining light atoms (hydrogen) into heavier ones, powers the Sun. Radioactivity: Unstable atoms decaying, emitting alpha, beta or gamma radiation, half-life.
+Q: Which type of radiation is high-energy electromagnetic waves rather than particles?
+A: Gamma rays
+Also: gamma radiation ; gamma
+Choices: Alpha particles ; Beta particles ; Neutrons
+Why: Alpha and beta radiation are particles; gamma is pure electromagnetic energy.

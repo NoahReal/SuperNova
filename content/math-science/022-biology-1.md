@@ -1,84 +1,83 @@
 ---
 id: biology-1
-title: Cell theory, Prokaryotes vs eukaryotes and Organelles
+title: Cells, DNA and how traits are passed on
 unit: biology
 visuals: photo:Cell theory | links
+sources: Cell theory, Wikipedia => https://en.wikipedia.org/wiki/Cell_theory ;; Eukaryote, Wikipedia => https://en.wikipedia.org/wiki/Eukaryote ;; DNA, Wikipedia => https://en.wikipedia.org/wiki/DNA ;; Escherichia coli, Wikipedia => https://en.wikipedia.org/wiki/Escherichia_coli
 ---
 
 ## Why it matters
 
-In this lesson: Cell theory, Prokaryotes vs eukaryotes, Organelles, DNA, Genes and chromosomes, RNA and protein synthesis, Mendelian inheritance and Mutation.
+In this lesson: cell theory, prokaryotes vs eukaryotes, organelles, DNA, genes and chromosomes, and mutation.
+
+Every living thing, from bacteria to blue whales, is built from cells, and every cell runs on instructions written in DNA. Understanding cells explains how infections spread, how cancer starts and why you look like your parents.
 
 ## The basic idea
 
-Cell theory: All living things are made of cells; cells come from other cells.
+The cell is the smallest unit of life, and DNA inside it carries the instructions for building and running it.
 
-Prokaryotes vs eukaryotes: Simple cells without a nucleus (bacteria) vs cells with a nucleus (plants, animals, fungi).
+**Cell theory**, worked out by Matthias Schleiden, Theodor Schwann and Rudolf Virchow between 1838 and 1855, says that all living things are made of cells, the cell is the basic unit of life, and all cells come from existing cells.
 
-Organelles: Nucleus (DNA), mitochondria (energy, "powerhouse of the cell"), ribosomes (protein), chloroplasts (photosynthesis).
+There are two basic kinds of cell. **Prokaryotes**, such as bacteria, are small and simple, with no nucleus; their DNA floats in the cell. **Eukaryotes**, which include animals, plants and fungi, keep their DNA inside a nucleus and are usually 10 or more times bigger.
 
-DNA: Double-helix molecule carrying genetic instructions; four bases A, T, C, G; structure found 1953 (Watson, Crick, Franklin, Wilkins).
+Eukaryotic cells contain **organelles**, small structures with specific jobs. The nucleus stores DNA. Mitochondria release energy from food. Ribosomes build proteins. Plant cells also have chloroplasts, where photosynthesis happens.
 
-## More to know
+**DNA** is a double helix, a twisted ladder whose rungs are pairs of four bases: A pairs with T, and C pairs with G. Its structure was described in 1953 by James Watson and Francis Crick, using X-ray images from Rosalind Franklin's lab. A **gene** is a stretch of DNA that codes for a protein. Humans have 46 **chromosomes**, 23 from each parent. A **mutation** is a change in the DNA sequence; most are harmless, some cause disease, and a few help.
 
-Genes and chromosomes: Genes are DNA segments coding proteins; humans have 23 chromosome pairs and about 20,000 genes.
+## How it works
 
-RNA and protein synthesis: DNA → RNA → protein (the "central dogma").
+Cells reproduce by dividing, so one cell becomes two, then four, then eight. Populations of bacteria grow by doubling.
 
-Mendelian inheritance: Dominant and recessive traits (Mendel's peas).
+Example: In ideal lab conditions, the gut bacterium *E. coli* can divide about every 20 minutes. Start with one cell. In 1 hour there are 3 doublings: 1 → 2 → 4 → 8 cells. In 3 hours, 9 doublings: 2⁹ = 512 cells. In 10 hours, 30 doublings: 2³⁰ ≈ 1.07 billion cells. In real life, food runs out and waste builds up long before that pace can continue, but it shows why a small contamination in food left at room temperature becomes dangerous within hours.
 
-Mutation: Change in DNA; the raw material of evolution.
+## Watch out for
+
+Bacteria are not tiny animal cells. They have no nucleus or mitochondria, and their ribosomes differ from ours. That difference is useful: many antibiotics target bacterial ribosomes or cell walls, which human cells don't have, so the drug harms the bacteria and not you.
 
 ## Questions
 
 Type: short
-Q: All living things are made of cells, cells come from other cells. Which biology is this?
-A: Cell theory
-Choices: Mutation ; CRISPR
+Q: According to cell theory, where do all cells come from?
+A: Existing cells
+Also: other cells ; pre-existing cells
+Choices: Non-living matter ; Viruses ; Minerals in water
+Why: Rudolf Virchow summed it up in 1855: every cell comes from a cell.
 
 Type: short
-Q: Simple cells without a nucleus (bacteria) vs cells with a nucleus (plants, animals, fungi). Which biology is this?
-A: Prokaryotes vs eukaryotes
-Choices: Immune system ; Cellular respiration
+Q: What is the main difference between prokaryotic and eukaryotic cells?
+A: Eukaryotes have a nucleus; prokaryotes do not
+Also: nucleus ; prokaryotes lack a nucleus
+Choices: Prokaryotes have more chromosomes ; Eukaryotes have no DNA ; Prokaryotes are always larger
+Why: Bacteria keep their DNA loose in the cell, while eukaryotes enclose it in a nucleus.
 
 Type: short
-Q: Nucleus (DNA), mitochondria (energy, "powerhouse of the cell"), ribosomes (protein), chloroplasts (photosynthesis). Which biology is this?
-A: Organelles
-Choices: Homeostasis ; Prokaryotes vs eukaryotes
+Q: Which organelle releases energy from food in a cell?
+A: Mitochondria
+Also: mitochondrion
+Choices: Ribosomes ; Chloroplasts ; The nucleus
+Why: Mitochondria carry out cellular respiration, producing usable energy.
 
 Type: short
-Q: Double-helix molecule carrying genetic instructions, four bases A, T, C, G, structure found 1953 (Watson, Crick, Franklin, Wilkins). Which biology is this?
-A: DNA
-Choices: Cellular respiration ; Organelles
+Q: In DNA, which base pairs with adenine (A)?
+A: Thymine (T)
+Also: thymine ; T
+Choices: Guanine (G) ; Cytosine (C) ; Uracil (U)
+Why: A always pairs with T, and C always pairs with G.
 
 Type: short
-Q: Genes are DNA segments coding proteins, humans have 23 chromosome pairs and about 20,000 genes. Which biology is this?
-A: Genes and chromosomes
-Choices: Bacteria ; Prokaryotes vs eukaryotes
+Q: How many chromosomes are in a typical human body cell?
+A: 46
+Also: forty-six ; 23 pairs
+Choices: 23 ; 48 ; 92
+Why: You inherit 23 from each parent, making 23 pairs.
 
 Type: short
-Q: DNA → RNA → protein (the "central dogma"). Which biology is this?
-A: RNA and protein synthesis
-Choices: Homeostasis ; Classification
-
-Type: short
-Q: Dominant and recessive traits (Mendel's peas). Which biology is this?
-A: Mendelian inheritance
-Choices: Classification ; Ecosystem
-
-Type: short
-Q: Change in DNA, the raw material of evolution. Which biology is this?
-A: Mutation
-Choices: Mendelian inheritance ; Genes and chromosomes
+Q: A bacterium divides every 20 minutes. Starting with one cell, how many are there after 2 hours?
+A: 64
+Choices: 6 ; 12 ; 120
+Why: 2 hours is 6 doublings, and 2⁶ = 64.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cell theory, Prokaryotes vs eukaryotes, Organelles, DNA).
-Model: Cell theory: All living things are made of cells, cells come from other cells. Prokaryotes vs eukaryotes: Simple cells without a nucleus (bacteria) vs cells with a nucleus (plants, animals, fungi). Organelles: Nucleus (DNA), mitochondria (energy, "powerhouse of the cell"), ribosomes (protein), chloroplasts (photosynthesis).
-
-Type: explain
-Q: Compare Cell theory and Prokaryotes vs eukaryotes. What is each one, and what is the key difference between them?
-Model: Cell theory: All living things are made of cells, cells come from other cells. Prokaryotes vs eukaryotes: Simple cells without a nucleus (bacteria) vs cells with a nucleus (plants, animals, fungi).
-
-Type: explain
-Q: Compare Organelles and DNA. What is each one, and what is the key difference between them?
-Model: Organelles: Nucleus (DNA), mitochondria (energy, "powerhouse of the cell"), ribosomes (protein), chloroplasts (photosynthesis). DNA: Double-helix molecule carrying genetic instructions, four bases A, T, C, G, structure found 1953 (Watson, Crick, Franklin, Wilkins).
+Q: Why can an antibiotic kill bacteria in your body without killing your own cells?
+Model: Bacteria are prokaryotes with structures human cells lack, such as cell walls, and their ribosomes are built differently from ours. Antibiotics target those bacterial parts, so they disrupt the bacteria while leaving your eukaryotic cells largely untouched.
+Why: The prokaryote-eukaryote difference is the basis of antibiotic medicine.

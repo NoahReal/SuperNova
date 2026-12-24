@@ -1,85 +1,84 @@
 ---
 id: how-tech-works-4
-title: Encryption, Password hashing and Two-factor authentication
+title: Staying secure, crypto, touchscreens and batteries
 unit: how-tech-works
 visuals: photo:Key derivation function | links
 builds_on: how-tech-works-3
+sources: Cryptographic hash function, Wikipedia => https://en.wikipedia.org/wiki/Cryptographic_hash_function ;; WannaCry ransomware attack, Wikipedia => https://en.wikipedia.org/wiki/WannaCry_ransomware_attack ;; Bitcoin, Wikipedia => https://en.wikipedia.org/wiki/Bitcoin ;; Lithium-ion battery, Wikipedia => https://en.wikipedia.org/wiki/Lithium-ion_battery
 ---
 
 ## Why it matters
 
-In this lesson: Encryption, Password hashing, Two-factor authentication, Malware, phishing and ransomware, Blockchain, Bitcoin, Touchscreen and Lithium-ion battery.
+In this lesson: encryption, password hashing, two-factor authentication, malware, phishing and ransomware, blockchain, Bitcoin, touchscreens and lithium-ion batteries.
+
+Your accounts, money and photos are only as safe as the habits around them. The same lesson covers the two parts of your phone you touch all day: the screen and the battery.
 
 ## The basic idea
 
-Encryption: Scrambling data so only key holders can read it; public-key cryptography secures the web.
+**Encryption** scrambles data so only someone with the right key can read it. The web relies on public-key cryptography, where you can lock a message with a key anyone may know, but only the owner's private key unlocks it.
 
-Password hashing: Sites store a scrambled fingerprint of your password, not the password itself.
+Good websites never store your actual password. They store a **hash**: a scrambled fingerprint made by a one-way function. When you log in, the site hashes what you typed and compares fingerprints. If hackers steal the database, they get fingerprints, not passwords.
 
-Two-factor authentication: A second proof (code, app or key) beyond your password.
+**Two-factor authentication (2FA)** adds a second proof, such as a code from an app or a physical security key, so a stolen password alone isn't enough.
 
-Malware, phishing and ransomware: Malicious software, fake messages that steal logins, and attacks that lock files for ransom.
+## How it works
 
-## More to know
+Attackers mostly go after people, not maths. **Malware** is any malicious software. **Phishing** is a fake message, often an email or text pretending to be your bank, that tricks you into handing over a login. **Ransomware** locks your files and demands payment, usually in cryptocurrency.
 
-Blockchain: A shared ledger copied across many computers, with blocks chained by cryptography so history can't be quietly changed.
+**Bitcoin**, launched in 2009 by someone using the name Satoshi Nakamoto, was the first cryptocurrency, with supply capped at 21 million coins. It runs on a **blockchain**: a shared ledger copied across thousands of computers, with each block of transactions locked to the one before by cryptography, so history can't be quietly rewritten.
 
-Bitcoin: First cryptocurrency (2009, by the pseudonymous Satoshi Nakamoto); supply capped at 21 million.
+Your **touchscreen** is capacitive: a grid of electrodes senses the tiny electrical change your finger makes. Your **lithium-ion battery** stores energy as lithium ions shuttle between two electrodes when charging and discharging. Its inventors, John Goodenough, Stanley Whittingham and Akira Yoshino, shared the 2019 Nobel Prize in Chemistry.
 
-Touchscreen: Capacitive screens sense the tiny electrical charge of your finger.
+Example: Password length matters more than you'd think. A password of 8 lowercase letters has 26 to the power of 8, about 209 billion, possibilities. A cracking rig testing 10 billion guesses per second against a weak hash tries them all in about 209 ÷ 10 = 21 seconds. A 4-word passphrase is far harder. In May 2017 the WannaCry ransomware spread to more than 200,000 computers in about 150 countries, including hospitals in Britain's National Health Service, demanding US$300 to $600 in Bitcoin per machine. It spread through a Windows flaw that already had a patch; the victims simply hadn't installed it.
 
-Lithium-ion battery: Lithium ions move between electrodes when charging and discharging; powers phones and EVs.
+## Watch out for
+
+Blockchains make records hard to alter, but that doesn't make the information true or a coin's value safe. Scams, hacked exchanges and wild price swings are common. And SMS codes are the weakest form of 2FA, because criminals can hijack phone numbers; an authenticator app or security key is stronger.
 
 ## Questions
 
 Type: short
-Q: Scrambling data so only key holders can read it, public-key cryptography secures the web. Which how tech work is this?
-A: Encryption
-Choices: Semiconductor fab ; Moore's law
+Q: What do well-run websites store instead of your actual password?
+A: A hash of the password
+Also: a hash ; hashed password
+Choices: An encrypted photo of you ; Your password in plain text ; Your IP address
+Why: A hash is a one-way fingerprint, so a stolen database doesn't reveal the passwords.
 
 Type: short
-Q: Sites store a scrambled fingerprint of your password, not the password itself. Which how tech work is this?
-A: Password hashing
-Choices: HTTP/HTTPS ; Microwave oven
+Q: An email pretending to be your bank asks you to "confirm your login" on a link. What is this?
+A: Phishing
+Choices: Ransomware ; A firewall ; Two-factor authentication
+Why: Phishing tricks people into revealing credentials through fake messages.
 
 Type: short
-Q: A second proof (code, app or key) beyond your password. Which how tech work is this?
-A: Two-factor authentication
-Choices: Operating system ; Cloud computing
+Q: What is the maximum number of bitcoins that will ever exist?
+A: 21 million
+Also: 21,000,000
+Choices: 1 million ; 100 million ; 1 billion
+Why: The supply cap is built into Bitcoin's rules, set out by Satoshi Nakamoto.
 
 Type: short
-Q: Malicious software, fake messages that steal logins, and attacks that lock files for ransom. Which how tech work is this?
-A: Malware, phishing and ransomware
-Choices: Password hashing ; API
+Q: A password of 8 lowercase letters has about 209 billion possibilities. At 10 billion guesses a second, how long to try them all?
+A: About 21 seconds
+Also: 21 seconds
+Choices: About 21 minutes ; About 2 days ; About 21 years
+Why: 209 billion ÷ 10 billion per second ≈ 21 seconds, which is why longer passphrases matter.
 
 Type: short
-Q: A shared ledger copied across many computers, with blocks chained by cryptography so history can't be quietly changed. Which how tech work is this?
-A: Blockchain
-Choices: 3D printing ; GPU
+Q: How did WannaCry spread in 2017?
+A: Through a Windows flaw that already had a patch
+Choices: Through fake app store downloads ; Through a broken Bitcoin wallet ; Through stolen Wi-Fi passwords
+Why: Computers that had installed the update were protected; unpatched ones were hit.
 
 Type: short
-Q: First cryptocurrency (2009, by the pseudonymous Satoshi Nakamoto), supply capped at 21 million. Which how tech work is this?
-A: Bitcoin
-Choices: Password hashing ; Malware, phishing and ransomware
+Q: What does a capacitive touchscreen sense?
+A: The small electrical change from your finger
+Choices: The heat of your finger ; The pressure of your nail ; The light blocked by your hand
+Why: That's why a normal glove, which doesn't conduct, stops the screen from responding.
 
 Type: short
-Q: Capacitive screens sense the tiny electrical charge of your finger. Which how tech work is this?
-A: Touchscreen
-Choices: Operating system ; Blockchain
-
-Type: short
-Q: Lithium ions move between electrodes when charging and discharging, powers phones and EVs. Which how tech work is this?
-A: Lithium-ion battery
-Choices: Encryption ; Database
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Encryption, Password hashing, Two-factor authentication, Malware, phishing and ransomware).
-Model: Encryption: Scrambling data so only key holders can read it, public-key cryptography secures the web. Password hashing: Sites store a scrambled fingerprint of your password, not the password itself. Two-factor authentication: A second proof (code, app or key) beyond your password.
-
-Type: explain
-Q: Compare Encryption and Password hashing. What is each one, and what is the key difference between them?
-Model: Encryption: Scrambling data so only key holders can read it, public-key cryptography secures the web. Password hashing: Sites store a scrambled fingerprint of your password, not the password itself.
-
-Type: explain
-Q: Compare Two-factor authentication and Malware, phishing and ransomware. What is each one, and what is the key difference between them?
-Model: Two-factor authentication: A second proof (code, app or key) beyond your password. Malware, phishing and ransomware: Malicious software, fake messages that steal logins, and attacks that lock files for ransom.
+Q: Which is the weakest common form of two-factor authentication?
+A: SMS text-message codes
+Also: SMS codes ; text message codes
+Choices: A physical security key ; An authenticator app ; A passkey
+Why: Criminals can hijack a phone number through SIM swapping and receive the codes.

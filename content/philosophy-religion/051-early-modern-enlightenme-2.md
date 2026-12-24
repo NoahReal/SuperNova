@@ -1,114 +1,84 @@
 ---
 id: early-modern-enlightenme-2
-title: Utilitarianism, Social contract theory and Rousseau
+title: Social contracts and the greatest happiness
 unit: early-modern-enlightenme
 visuals: cmap:Utilitarianism ; Social contract theory ; Rousseau ; Rationalism vs empiricism ; Locke's tabula rasa ; Hobbes ; Locke's government | links
 builds_on: early-modern-enlightenme-1
 photo_from: philosophy-great-thinkers/early-modern-enlightenme-2
+sources: Social contract, Wikipedia => https://en.wikipedia.org/wiki/Social_contract ;; General will, Wikipedia => https://en.wikipedia.org/wiki/General_will ;; Felicific calculus, Wikipedia => https://en.wikipedia.org/wiki/Felicific_calculus ;; Tabula rasa, Wikipedia => https://en.wikipedia.org/wiki/Tabula_rasa
 ---
 
 ## Why it matters
 
-In this lesson: Utilitarianism, Social contract theory, Rousseau, Rationalism vs empiricism, Locke's tabula rasa, Hobbes and Locke's government.
+In this lesson: utilitarianism, social contract theory, Rousseau, rationalism vs empiricism, Locke's tabula rasa, Hobbes, and Locke on government.
+
+Whenever a government justifies a law by its benefits, or claims authority because citizens consented, it is using arguments built in the 17th and 18th centuries. These two traditions, the social contract and utilitarianism, still frame debates about rights, taxes and public health.
 
 ## The basic idea
 
-What is utilitarianism? Right actions maximise overall happiness.
+Social contract theory says political authority is legitimate because free people would agree to it; utilitarianism says actions and laws are right when they maximize overall happiness.
 
-How do Hobbes and Locke differ? Hobbes sees a strong sovereign as needed to escape war; Locke limits government to protect natural rights.
+**Thomas Hobbes** (*Leviathan*, 1651) argued that without a sovereign, life is a "war of all against all", so rational people consent to an authority strong enough to keep peace. **John Locke** (*Two Treatises*, 1689) began from natural rights to life, liberty and property: government rests on consent, exists to protect those rights, and may be resisted if it becomes tyrannical. **Jean-Jacques Rousseau** (*The Social Contract*, 1762) argued that law is legitimate only when it expresses the **general will**, the common interest of the people as a whole, which differs from the "will of all", a mere sum of private interests.
 
-What is Rousseau's general will? The common interest of the people that law should express.
+These political views sat on top of theories of knowledge. **Rationalists** held that reason is the main source of knowledge; **empiricists** that it is sense experience. Locke the empiricist argued that the mind starts as a **tabula rasa**, a blank slate, filled by experience, which implied that no one is born with a natural right to rule.
 
-How do rationalists and empiricists differ? Rationalists hold that reason is the main source of knowledge; empiricists say it is sense experience.
-
-What did Locke mean by tabula rasa? The mind starts as a blank slate and is filled by experience.
-
-What did Hobbes argue about government? Without a sovereign, life is a war of all against all, so people consent to authority.
-
-What did Locke argue about legitimate government? Government rests on consent and protects life, liberty and property; people may resist tyranny.
+**Utilitarianism**, developed by **Jeremy Bentham** (1789) and later John Stuart Mill, judges an act by its consequences: the right action produces the greatest happiness for the greatest number. Bentham proposed a "felicific calculus" weighing pleasure and pain by intensity, duration, certainty, nearness, fecundity, purity and extent (the number of people affected).
 
 ## How it works
 
-Social contract theory: Both use hypothetical consent.
+Social contract theorists ask what people would agree to; utilitarians ask what produces the most well-being. The two can clash.
 
-Rousseau: Man is born free, yet everywhere in chains.
-
-Rationalism vs empiricism: Descartes and Spinoza favoured reason; Locke and Hume experience.
-
-Locke's tabula rasa: There are no innate ideas.
-
-Hobbes: The social contract trades liberty for security.
-
-Locke's government: Natural rights limit rulers.
+Example: A utilitarian sum. A city has money for one project. Option A, a park, gives 2 units of happiness to each of 5,000 residents: 2 x 5,000 = 10,000. Option B, a clinic, gives 40 units to each of 200 patients: 40 x 200 = 8,000. A simple utilitarian sum favours the park. Bentham would also weigh certainty and duration: if the clinic's benefits are surer and longer lasting, the totals could flip. A Lockean would ask a different question: does either option violate anyone's rights, for instance by seizing property without consent?
 
 ## Watch out for
 
-Utilitarianism: Can justify sacrificing individuals.
-
-Social contract theory: Historical contract is fiction.
-
-Rousseau: Risk of tyranny of the majority.
-
-Rationalism vs empiricism: Neither explains everything alone, and Kant tried to combine them.
-
-Locke's tabula rasa: Modern science finds some innate structure.
-
-Hobbes: Critics say it justifies absolute power.
-
-Locke's government: Property emphasis has been criticized.
+Rousseau's general will is not majority opinion. A vote can produce the "will of all", a total of selfish preferences, and still miss the general will. Critics have warned that this idea can be used to override individuals in the name of what the people "really" want.
 
 ## Questions
 
 Type: short
-Q: What is utilitarianism?
-A: Right actions maximise overall happiness.
-Choices: It comes from sense experience. ; Reason alone can give substantial knowledge.
-Why: Can justify sacrificing individuals.
+Q: According to Hobbes, what is life like without a sovereign?
+A: A war of all against all
+Also: war of every man against every man ; nasty, brutish and short
+Choices: Peaceful but poor ; Governed by natural rights ; Ruled by the general will
+Why: Hobbes thought fear and competition would make life without government unbearable.
 
-Type: recall
-Q: How do Hobbes and Locke differ?
-A: Hobbes sees a strong sovereign as needed to escape war, Locke limits government to protect natural rights.
-Choices: Government rests on consent and protects life, liberty and property, people may resist tyranny. ; The mind starts as a blank slate and is filled by experience.
-Why: Both use hypothetical consent. Historical contract is fiction.
+Type: short
+Q: What three natural rights did Locke say government exists to protect?
+A: Life, liberty and property
+Also: life liberty property
+Choices: Life, liberty and the pursuit of happiness ; Speech, religion and assembly ; Liberty, equality and fraternity
+Why: The US Declaration later adapted Locke's list, replacing property with the pursuit of happiness.
 
-Type: recall
-Q: What is Rousseau's general will?
-A: The common interest of the people that law should express.
-Choices: Experience is shaped by mental categories, knowledge needs both senses and understanding. ; Rationalists hold that reason is the main source of knowledge, empiricists say it is sense experience.
-Why: Man is born free, yet everywhere in chains. Risk of tyranny of the majority.
+Type: short
+Q: What does Rousseau call the common interest of the people as a whole?
+A: The general will
+Also: general will
+Choices: The will of all ; The social contract ; Natural law
+Why: The will of all is just a sum of private interests; the general will aims at the common good.
 
-Type: recall
-Q: How do rationalists and empiricists differ?
-A: Rationalists hold that reason is the main source of knowledge, empiricists say it is sense experience.
-Choices: Government rests on consent and protects life, liberty and property, people may resist tyranny. ; Experience is shaped by mental categories, knowledge needs both senses and understanding.
-Why: Descartes and Spinoza favoured reason, Locke and Hume experience. Neither explains everything alone, and Kant tried to combine them.
-
-Type: recall
+Type: short
 Q: What did Locke mean by tabula rasa?
-A: The mind starts as a blank slate and is filled by experience.
-Choices: Experience is shaped by mental categories, knowledge needs both senses and understanding. ; Act only on principles you could will as universal law.
-Why: There are no innate ideas. Modern science finds some innate structure.
+A: The mind starts as a blank slate
+Also: blank slate
+Choices: The state of nature ; Ideas are innate ; The ruler is above the law
+Why: Locke argued that all ideas come from experience, against innate ideas.
 
-Type: recall
-Q: What did Hobbes argue about government?
-A: Without a sovereign, life is a war of all against all, so people consent to authority.
-Choices: Government rests on consent and protects life, liberty and property, people may resist tyranny. ; That this is the best of all possible worlds, with a pre-established harmony.
-Why: The social contract trades liberty for security. Critics say it justifies absolute power.
+Type: short
+Q: Who first systematically set out utilitarianism and the felicific calculus?
+A: Jeremy Bentham
+Also: Bentham
+Choices: John Locke ; Thomas Hobbes ; Immanuel Kant
+Why: Bentham's 1789 Introduction to the Principles of Morals and Legislation set it out; Mill refined it later.
 
-Type: recall
-Q: What did Locke argue about legitimate government?
-A: Government rests on consent and protects life, liberty and property, people may resist tyranny.
-Choices: Hobbes sees a strong sovereign as needed to escape war, Locke limits government to protect natural rights. ; Experience is shaped by mental categories, knowledge needs both senses and understanding.
-Why: Natural rights limit rulers. Property emphasis has been criticized.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Utilitarianism, Social contract theory, Rousseau, Rationalism vs empiricism).
-Model: What is utilitarianism? Right actions maximise overall happiness. How do Hobbes and Locke differ? Hobbes sees a strong sovereign as needed to escape war, Locke limits government to protect natural rights. What is Rousseau's general will? The common interest of the people that law should express.
-
-Type: explain
-Q: Compare Utilitarianism and Social contract theory. What is each one, and what is the key difference between them?
-Model: What is utilitarianism? Right actions maximise overall happiness. How do Hobbes and Locke differ? Hobbes sees a strong sovereign as needed to escape war, Locke limits government to protect natural rights.
+Type: short
+Q: Option A gives 2 units of happiness to 5,000 people and option B gives 40 units to 200 people. What is option A's total?
+A: 10,000
+Also: 10000
+Choices: 8,000 ; 5,002 ; 2,500
+Why: 2 x 5,000 = 10,000, compared with 40 x 200 = 8,000 for option B.
 
 Type: explain
-Q: Compare Rousseau and Rationalism vs empiricism. What is each one, and what is the key difference between them?
-Model: What is Rousseau's general will? The common interest of the people that law should express. How do rationalists and empiricists differ? Rationalists hold that reason is the main source of knowledge, empiricists say it is sense experience.
+Q: Why might a Lockean reject a policy that a simple utilitarian sum favours?
+Model: Utilitarianism judges a policy by the total happiness it produces, even if a few people lose out. Locke holds that individuals have natural rights to life, liberty and property that government must protect, so a policy that violates someone's rights is wrong even if it raises the total.
+Why: The clash between maximizing totals and respecting individual rights runs through modern political debate.

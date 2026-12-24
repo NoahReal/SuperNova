@@ -1,89 +1,89 @@
 ---
 id: teams-1
-title: New York Yankees, Los Angeles Dodgers and Boston Red Sox
+title: Yankees, Dodgers, Red Sox and baseball's classic clubs
 unit: teams
 visuals: cmap:New York Yankees ; Los Angeles Dodgers ; Boston Red Sox ; San Francisco Giants ; St. Louis Cardinals ; Chicago Cubs ; Toronto Blue Jays ; Montreal Expos | map:Canada | links
+sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_World_Series_champions ;; LA Dodgers beat Toronto Blue Jays 5-4 in thrilling World Series decider, Sky Sports => https://www.skysports.com/baseball/news/12040/13462358/la-dodgers-beat-toronto-blue-jays-5-4-in-thrilling-world-series-decider-to-become-first-repeat-mlb-champions-in-25-years ;; Toronto Blue Jays, Wikipedia => https://en.wikipedia.org/wiki/Toronto_Blue_Jays ;; Montreal Expos, Wikipedia => https://en.wikipedia.org/wiki/Montreal_Expos
 ---
 
 ## Why it matters
 
 In this lesson: New York Yankees, Los Angeles Dodgers, Boston Red Sox, San Francisco Giants, St. Louis Cardinals, Chicago Cubs, Toronto Blue Jays and Montreal Expos.
 
+These clubs hold most of baseball's famous moments, from Babe Ruth to Shohei Ohtani. Two of them are Canadian, and one, the Blue Jays, came within a few outs of a title in 2025.
+
 ## The basic idea
 
-New York Yankees: Most successful franchise in North American sports with 27 World Series titles; Babe Ruth, Lou Gehrig, Joe DiMaggio, Mickey Mantle, Derek Jeter and Aaron Judge.
+The **New York Yankees** have won 27 World Series, by far the most; their last came in 2009. Babe Ruth, Lou Gehrig, Joe DiMaggio, Mickey Mantle, Derek Jeter and Aaron Judge all wore pinstripes.
 
-Los Angeles Dodgers: Moved from Brooklyn in 1958; Jackie Robinson broke the colour barrier with them in 1947. Won back-to-back titles in 2024 and 2025 with Shohei Ohtani.
+The **Los Angeles Dodgers** began in Brooklyn and moved west in 1958. Jackie Robinson broke baseball's colour barrier with them in 1947. Led by Shohei Ohtani, they won in 2024 and 2025, the first team to repeat since the 1998-2000 Yankees.
 
-Boston Red Sox: Fenway Park's "Green Monster"; ended the 86-year "Curse of the Bambino" in 2004 and won again in 2007, 2013 and 2018.
+The **Boston Red Sox** play at Fenway Park, home of the 11-metre "Green Monster" wall in left field. They ended an 86-year drought in 2004 and won again in 2007, 2013 and 2018. The **San Francisco Giants** also moved from New York in 1958; Willie Mays and Barry Bonds starred for them, and they won three titles in five years (2010, 2012, 2014).
 
-San Francisco Giants: Moved from New York in 1958; home of Willie Mays and Barry Bonds; won three titles in five years (2010, 2012, 2014).
+The **St. Louis Cardinals** have 11 titles, the most of any National League team. The **Chicago Cubs** play at ivy-covered Wrigley Field and won in 2016, ending a 108-year wait.
 
-## More to know
+Canada's two clubs: the **Montreal Expos** (1969-2004) were the first MLB team outside the United States, and moved to Washington to become the Nationals. The **Toronto Blue Jays** joined in 1977 and won back-to-back titles in 1992 and 1993, the second on Joe Carter's walk-off home run.
 
-St. Louis Cardinals: 11 World Series titles, the most in the National League; Stan Musial's team.
+## How it works
 
-Chicago Cubs: Wrigley Field's ivy walls; ended a 108-year title drought in 2016.
+Example: Game 7 of the 2025 World Series, Dodgers at Toronto's Rogers Centre on November 1, 2025. Bo Bichette's three-run homer put Toronto ahead early, and the Blue Jays led 4-3 in the ninth, two outs from their first title in 32 years. Then Miguel Rojas tied it with a home run, and Will Smith homered off Shane Bieber in the 11th. Yoshinobu Yamamoto, pitching on no rest after starting Game 6, closed it out for his third win of the series and was named MVP. The Dodgers won 5-4. The Blue Jays had come further than anyone expected, from last place in the AL East in 2024 to the pennant.
 
-Toronto Blue Jays: Canada's MLB team; back-to-back champions in 1992-93 (Joe Carter's walk-off homer) and reached the 2025 World Series, losing Game 7 in 11 innings.
+## Watch out for
 
-Montreal Expos: Canada's first MLB team (1969-2004), beloved for its 1994 team; moved to Washington as the Nationals.
+Several of these teams changed cities. The Dodgers and Giants were New York teams until 1958, and the Expos are now the Washington Nationals. Titles won in Brooklyn or New York still count for the franchise, so the Giants' total of eight includes five won in New York.
 
 ## Questions
 
 Type: short
-Q: Most successful franchise in North American sports with 27 World Series titles, Babe Ruth, Lou Gehrig, Joe DiMaggio, Mickey Mantle, Derek Jeter and Aaron Judge. Which team is this?
-A: New York Yankees
-Choices: Hanshin Tigers ; Negro Leagues
+Q: How many World Series have the New York Yankees won?
+A: 27
+Also: twenty-seven
+Choices: 11 ; 20 ; 9
+Why: No other team is close; the Cardinals are next with 11.
 
 Type: short
-Q: Moved from Brooklyn in 1958, Jackie Robinson broke the colour barrier with them in 1947. Won back-to-back titles in 2024 and 2025 with Shohei Ohtani. Which team is this?
-A: Los Angeles Dodgers
-Choices: New York Giants (baseball) ; Tampa Bay Rays
+Q: For which team did Jackie Robinson break baseball's colour barrier in 1947?
+A: The Brooklyn Dodgers
+Also: Dodgers ; Brooklyn Dodgers ; Los Angeles Dodgers
+Choices: The New York Giants ; The Boston Red Sox ; The St. Louis Cardinals
+Why: The Dodgers were still in Brooklyn; they moved to Los Angeles in 1958.
 
 Type: short
-Q: Fenway Park's "Green Monster", ended the 86-year "Curse of the Bambino" in 2004 and won again in 2007, 2013 and 2018. Which team is this?
-A: Boston Red Sox
-Choices: Detroit Tigers ; Doosan Bears
+Q: Which team ended a 108-year championship drought in 2016?
+A: The Chicago Cubs
+Also: Cubs ; Chicago
+Choices: The Boston Red Sox ; The Cleveland Guardians ; The San Francisco Giants
+Why: The Cubs' previous title had come in 1908.
 
 Type: short
-Q: Moved from New York in 1958, home of Willie Mays and Barry Bonds, won three titles in five years (2010, 2012, 2014). Which team is this?
-A: San Francisco Giants
-Choices: New York Mets ; Brooklyn Dodgers
+Q: What is Fenway Park's tall left-field wall called?
+A: The Green Monster
+Also: Green Monster
+Choices: The Ivy Wall ; The Big Blue Wall ; The Monument
+Why: Ivy covers the walls at Wrigley Field, not Fenway.
 
 Type: short
-Q: 11 World Series titles, the most in the National League, Stan Musial's team. Which team is this?
-A: St. Louis Cardinals
-Choices: Arizona Diamondbacks ; New York Yankees
+Q: Which Blue Jay hit the walk-off home run that won the 1993 World Series?
+A: Joe Carter
+Also: Carter
+Choices: Roberto Alomar ; Vladimir Guerrero Jr. ; Bo Bichette
+Why: Carter's homer off Mitch Williams beat Philadelphia in Game 6.
 
 Type: short
-Q: Wrigley Field's ivy walls, ended a 108-year title drought in 2016. Which team is this?
-A: Chicago Cubs
-Choices: Yomiuri Giants ; Detroit Tigers
+Q: What did the Montreal Expos become in 2005?
+A: The Washington Nationals
+Also: Nationals ; Washington
+Choices: The Tampa Bay Rays ; The Miami Marlins ; The Toronto Blue Jays
+Why: The Expos played in Montreal from 1969 to 2004.
 
 Type: short
-Q: Canada's MLB team, back-to-back champions in 1992-93 (Joe Carter's walk-off homer) and reached the 2025 World Series, losing Game 7 in 11 innings. Which team is this?
-A: Toronto Blue Jays
-Choices: Detroit Tigers ; Brooklyn Dodgers
-
-Type: short
-Q: Canada's first MLB team (1969-2004), beloved for its 1994 team, moved to Washington as the Nationals. Which team is this?
-A: Montreal Expos
-Choices: Los Angeles Angels ; Negro Leagues
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (New York Yankees, Los Angeles Dodgers, Boston Red Sox, San Francisco Giants).
-Model: New York Yankees: Most successful franchise in North American sports with 27 World Series titles, Babe Ruth, Lou Gehrig, Joe DiMaggio, Mickey Mantle, Derek Jeter and Aaron Judge. Los Angeles Dodgers: Moved from Brooklyn in 1958, Jackie Robinson broke the colour barrier with them in 1947. Won back-to-back titles in 2024 and 2025 with Shohei Ohtani. Boston Red Sox: Fenway Park's "Green Monster", ended the 86-year "Curse of the Bambino" in 2004 and won again in 2007, 2013 and 2018.
-
-Type: explain
-Q: Compare New York Yankees and Los Angeles Dodgers. What is each one, and what is the key difference between them?
-Model: New York Yankees: Most successful franchise in North American sports with 27 World Series titles, Babe Ruth, Lou Gehrig, Joe DiMaggio, Mickey Mantle, Derek Jeter and Aaron Judge. Los Angeles Dodgers: Moved from Brooklyn in 1958, Jackie Robinson broke the colour barrier with them in 1947. Won back-to-back titles in 2024 and 2025 with Shohei Ohtani.
-
-Type: explain
-Q: Compare Boston Red Sox and San Francisco Giants. What is each one, and what is the key difference between them?
-Model: Boston Red Sox: Fenway Park's "Green Monster", ended the 86-year "Curse of the Bambino" in 2004 and won again in 2007, 2013 and 2018. San Francisco Giants: Moved from New York in 1958, home of Willie Mays and Barry Bonds, won three titles in five years (2010, 2012, 2014).
+Q: Who was MVP of the 2025 World Series, which the Dodgers won over Toronto in seven games?
+A: Yoshinobu Yamamoto
+Also: Yamamoto
+Choices: Shohei Ohtani ; Will Smith ; Freddie Freeman
+Why: Yamamoto won three games, including Game 7 in relief.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Los Angeles Dodgers ; Montreal Expos ; Toronto Blue Jays ; Boston Red Sox ; Chicago Cubs
-Why: Los Angeles Dodgers: 1958. Montreal Expos: 1969. Toronto Blue Jays: 1992. Boston Red Sox: 2004. Chicago Cubs: 2016.
+Q: Put these championships in order, earliest first.
+Items: Blue Jays' second title ; Red Sox end their 86-year wait ; Cubs end their 108-year wait ; Dodgers repeat as champions
+Why: 1993, 2004, 2016, 2025.

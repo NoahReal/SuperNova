@@ -1,91 +1,88 @@
 ---
 id: how-the-body-mind-work-3
-title: DNA and genes, Gut microbiome and Stress response
+title: Genes, gut microbes, stress and how conditioning really works
 unit: how-the-body-mind-work
 visuals: photo:Gene | links
 builds_on: how-the-body-mind-work-2
+sources: Genetic code, Wikipedia => https://en.wikipedia.org/wiki/Genetic_code ;; Gut microbiota, Wikipedia => https://en.wikipedia.org/wiki/Gut_microbiota ;; Fight-or-flight response, Wikipedia => https://en.wikipedia.org/wiki/Fight-or-flight_response ;; Reinforcement, Wikipedia => https://en.wikipedia.org/wiki/Reinforcement
 ---
 
 ## Why it matters
 
-In this lesson: DNA and genes, Gut microbiome, Stress response, Classical conditioning (deep dive) and Operant conditioning (deep dive).
+In this lesson: DNA and genes, the gut microbiome, the stress response, and classical and operant conditioning in depth.
+
+These topics connect your biology to your behaviour. Genes set possibilities, microbes in your gut help digest food, stress hormones prepare you to act, and conditioning explains how habits and fears are learned and unlearned.
 
 ## The basic idea
 
-What is a gene? A DNA segment coding for a protein or function.
+**DNA and genes.** A gene is a stretch of DNA that carries instructions, usually for building a protein. Humans have about 20,000 protein-coding genes. The cell copies a gene into RNA, then reads it three letters (one codon) at a time, each codon calling for one amino acid. Whether a gene is switched on depends partly on the environment, which is why identical twins can still differ.
 
-What does the gut microbiome do? Trillions of microbes aid digestion, train immunity and make vitamins.
+**Gut microbiome.** Trillions of bacteria and other microbes live in your large intestine. They break down fibre you can't digest, make some vitamins such as vitamin K, and help train the immune system. Changes in the microbiome are linked to many diseases, but in most cases researchers can't yet say which is cause and which is effect.
 
-What is the fight-or-flight response? Adrenaline and cortisol prepare the body for action.
+**Stress response.** When you sense danger, the sympathetic nervous system triggers the adrenal glands to release adrenaline within seconds: heart rate, breathing and blood sugar rise. A slower hormone chain from the hypothalamus and pituitary releases cortisol, which keeps energy available for hours. Useful in short bursts, it can harm sleep, blood pressure and immunity when it runs for weeks.
 
-What did Pavlov show? A neutral cue paired with food produced salivation alone.
+**Classical conditioning** links two signals. Once a cue predicts something, the cue alone triggers the response. If the cue keeps appearing without the outcome, the response fades, which is called extinction, though it can briefly return later.
 
-What is operant conditioning? Behavior changes through reinforcement and punishment, from Skinner.
+**Operant conditioning** links actions to consequences. Reinforcement makes a behaviour more likely; punishment makes it less likely. Punishment can suppress behaviour but can also create fear and avoidance.
 
 ## How it works
 
-DNA and genes: Sequences are read to build proteins.
+The genetic code is a simple counting system, which makes it easy to estimate how much DNA a protein needs.
 
-Gut microbiome: Diverse microbes keep balance.
-
-Stress response: Heart rate and glucose rise.
-
-Classical conditioning (deep dive): Association forms learning.
-
-Operant conditioning (deep dive): Rewards increase repetition.
+Example: Each amino acid is coded by three DNA bases, and a gene ends with a three-base stop codon. A protein 300 amino acids long therefore needs 300 x 3 + 3 = 903 bases of coding DNA. With four bases (A, C, G, T) read three at a time, there are 4 x 4 x 4 = 64 possible codons for only 20 amino acids, so most amino acids have several codons. Real genes are much longer than their coding part, because they also contain stretches called introns that are cut out before the protein is built.
 
 ## Watch out for
 
-DNA and genes: Environment also affects expression.
-
-Gut microbiome: Disruption is linked to disease.
-
-Stress response: Chronic stress harms health.
-
-Classical conditioning (deep dive): Extinction fades it without reinforcement.
-
-Operant conditioning (deep dive): Punishment can cause fear.
+"Negative reinforcement" is not punishment. In operant terms, "positive" means adding something and "negative" means removing it; "reinforcement" always increases behaviour. A car's seatbelt alarm that stops when you buckle up is negative reinforcement: removing the noise makes buckling up more likely. Punishment, by contrast, makes a behaviour less likely.
 
 ## Questions
 
-Type: recall
-Q: What is a gene?
-A: A DNA segment coding for a protein or function.
-Choices: Oxygen diffuses across alveoli into blood while carbon dioxide leaves. ; They target bacterial structures like cell walls, which viruses lack.
-Why: Sequences are read to build proteins. Environment also affects expression.
+Type: short
+Q: About how many protein-coding genes do humans have?
+A: About 20,000
+Also: 20,000 ; 20000 ; twenty thousand
+Choices: About 2,000 ; About 200,000 ; About 3 billion
+Why: The genome has about 3 billion base pairs, but only about 20,000 protein-coding genes.
 
-Type: recall
-Q: What does the gut microbiome do?
-A: Trillions of microbes aid digestion, train immunity and make vitamins.
-Choices: They show the immune system a harmless piece or version of a pathogen so memory forms. ; They target bacterial structures like cell walls, which viruses lack.
-Why: Diverse microbes keep balance. Disruption is linked to disease.
+Type: short
+Q: How many DNA bases code for one amino acid?
+A: Three
+Also: 3
+Choices: One ; Two ; Four
+Why: Each three-base codon calls for one amino acid, giving 64 possible codons.
 
-Type: recall
-Q: What is the fight-or-flight response?
-A: Adrenaline and cortisol prepare the body for action.
-Choices: A DNA segment coding for a protein or function. ; A neutral cue paired with food produced salivation alone.
-Why: Heart rate and glucose rise. Chronic stress harms health.
+Type: short
+Q: What is one job of the bacteria in your gut?
+A: Breaking down fibre you can't digest
+Also: digest fibre ; make vitamin K ; train the immune system
+Choices: Pumping blood through the intestine ; Producing stomach acid ; Making insulin
+Why: Gut microbes ferment fibre and also make some vitamins and shape immunity.
 
-Type: recall
-Q: What did Pavlov show?
-A: A neutral cue paired with food produced salivation alone.
-Choices: Reviewing just before forgetting strengthens memory more than cramming. ; Right side sends blood to lungs, left side pumps oxygenated blood to the body.
-Why: Association forms learning. Extinction fades it without reinforcement.
+Type: short
+Q: Which hormone, released within seconds, raises your heart rate in a sudden scare?
+A: Adrenaline
+Also: epinephrine
+Choices: Insulin ; Melatonin ; Thyroxine
+Why: The adrenal glands release adrenaline as part of the fight-or-flight response.
 
-Type: recall
-Q: What is operant conditioning?
-A: Behavior changes through reinforcement and punishment, from Skinner.
-Choices: A DNA segment coding for a protein or function. ; Improvement from expectation, not from the treatment.
-Why: Rewards increase repetition. Punishment can cause fear.
+Type: short
+Q: A conditioned response fades when the cue keeps appearing without the outcome. What is this called?
+A: Extinction
+Choices: Reinforcement ; Generalization ; Acquisition
+Why: Without the pairing, the learned link weakens, though it may briefly reappear.
+
+Type: short
+Q: A seatbelt alarm stops when you buckle up, so you buckle faster next time. What is this?
+A: Negative reinforcement
+Choices: Positive punishment ; Negative punishment ; Classical conditioning
+Why: Removing something unpleasant increases the behaviour.
+
+Type: order
+Q: Put the steps of building a protein from a gene in order.
+Items: The gene's DNA is copied into RNA ; Introns are cut out of the RNA ; The RNA is read one codon at a time ; Amino acids are joined into a protein
+Why: DNA is transcribed to RNA, edited, then translated into a chain of amino acids.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (DNA and genes, Gut microbiome, Stress response, Classical conditioning (deep dive)).
-Model: What is a gene? A DNA segment coding for a protein or function. What does the gut microbiome do? Trillions of microbes aid digestion, train immunity and make vitamins. What is the fight-or-flight response? Adrenaline and cortisol prepare the body for action.
-
-Type: explain
-Q: Compare DNA and genes and Gut microbiome. What is each one, and what is the key difference between them?
-Model: What is a gene? A DNA segment coding for a protein or function. What does the gut microbiome do? Trillions of microbes aid digestion, train immunity and make vitamins.
-
-Type: explain
-Q: Compare Stress response and Classical conditioning (deep dive). What is each one, and what is the key difference between them?
-Model: What is the fight-or-flight response? Adrenaline and cortisol prepare the body for action. What did Pavlov show? A neutral cue paired with food produced salivation alone.
+Q: Why can long-term stress harm health when the stress response itself is useful?
+Model: The stress response evolved for short emergencies, raising heart rate, blood pressure and blood sugar so you can act. When cortisol and adrenaline stay high for weeks, those same changes disturb sleep, strain blood vessels and suppress immune function.
+Why: A system built for minutes causes wear when it runs for months.

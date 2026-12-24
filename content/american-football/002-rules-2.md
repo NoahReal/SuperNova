@@ -1,73 +1,88 @@
 ---
 id: rules-2
-title: Safety, Forward pass and Fumble and interception
+title: Safeties, passing, turnovers and penalties
 unit: rules
 visuals: cmap:Safety ; Forward pass ; Fumble and interception ; Offside / false start ; Holding ; Pass interference ; Roughing the passer | links
 builds_on: rules-1
+sources: Safety (gridiron football score), Wikipedia => https://en.wikipedia.org/wiki/Safety_(gridiron_football_score) ;; Forward pass, Wikipedia => https://en.wikipedia.org/wiki/Forward_pass ;; Penalty (gridiron football), Wikipedia => https://en.wikipedia.org/wiki/Penalty_(gridiron_football) ;; Super Bowl LVII, Wikipedia => https://en.wikipedia.org/wiki/Super_Bowl_LVII
 ---
 
 ## Why it matters
 
-In this lesson: Safety, Forward pass, Fumble and interception, Offside / false start, Holding, Pass interference and Roughing the passer.
+In this lesson: Safety, Forward pass, Fumble and interception, Offside and false start, Holding, Pass interference and Roughing the passer.
+
+Most big moments in football come from a mistake: a dropped ball, a grabbed jersey, a hit that lands a second too late. Knowing these rules lets you understand why a crowd groans at a yellow flag, and why a single penalty can decide a Super Bowl.
 
 ## The basic idea
 
-Safety: Tackling the ball carrier in his own end zone: 2 points for the defence, and they get the ball.
+The defence can score too. If it tackles the ball carrier in his own end zone, that's a **safety**: 2 points for the defence, and the team that gave it up must then kick the ball away to them from its own 20-yard line. So a safety is really worth 2 points plus good field position.
 
-Forward pass: Only one forward pass per play, from behind the line of scrimmage; incomplete passes stop the clock.
+A **forward pass** is allowed once per play, and only from behind the line of scrimmage. If nobody catches it, it's incomplete: the ball goes back to where the play started, the down is used up, and the clock stops.
 
-Fumble and interception: Losing the ball (fumble) or the defence catching a pass (interception) is a turnover.
+A **turnover** hands the ball to the other team in the middle of a drive. A **fumble** is when a ball carrier loses the ball before he's down, and either team can recover it. An **interception** is when a defender catches a pass meant for the offence. Turnovers swing games more than any other single play.
 
-Offside / false start: Moving before the snap; 5-yard penalty.
+## How it works
 
-## More to know
+Penalties are marked by a yellow flag and cost yards.
 
-Holding: Illegally grabbing an opponent; 10 yards on offence, 5 yards and a first down on defence.
+- **False start** (offence) or **offside** (defence): moving early or lining up past the line of scrimmage before the snap. 5 yards.
+- **Holding**: illegally grabbing an opponent. On offence it costs 10 yards. On defence it's 5 yards and an automatic first down.
+- **Pass interference**: illegal contact with a receiver while the ball is in the air. Against the defence, the ball is placed at the spot of the foul with a first down, which can mean 40 yards or more.
+- **Roughing the passer**: hitting the quarterback late, low or in the head after he throws. 15 yards and an automatic first down.
 
-Pass interference: Illegal contact with a receiver while the ball is in the air; can be a huge spot-of-the-foul penalty.
+Example: Super Bowl LVII, February 2023. Kansas City and Philadelphia were tied 35-35 late in the fourth quarter. On third-and-8, Patrick Mahomes threw incomplete, and the Chiefs looked set to kick a field goal and give the ball back with time left. But Eagles cornerback James Bradberry was flagged for holding JuJu Smith-Schuster. Defensive holding meant 5 yards and a first down, so Kansas City kept the ball, ran the clock down, and Harrison Butker kicked a 27-yard field goal with 8 seconds left to win 38-35.
 
-Roughing the passer: Late or high hits on the quarterback; 15 yards.
+## Watch out for
+
+Holding is not the same penalty on both sides of the ball. Offensive holding is the bigger yardage loss (10 yards), but defensive holding can hurt more because it hands over a free first down, which is exactly what sank Philadelphia.
 
 ## Questions
 
 Type: short
-Q: Tackling the ball carrier in his own end zone: 2 points for the defence, and they get the ball. Which rule is this?
-A: Safety
-Choices: Holding ; Canadian rules
+Q: The defence tackles a running back in his own end zone. What is that called?
+A: A safety
+Also: safety
+Choices: A touchback ; A sack ; A fumble
+Why: A safety gives the defence 2 points, and the other team must then kick the ball to them.
 
 Type: short
-Q: Losing the ball (fumble) or the defence catching a pass (interception) is a turnover. Which rule is this?
-A: Fumble and interception
-Choices: Field goal ; Roughing the passer
+Q: How many points does the defence score for a safety?
+A: 2
+Also: two ; 2 points
+Choices: 3 ; 1 ; 6
+Why: It's 2 points, plus the ball comes back to them on a free kick.
 
 Type: short
-Q: Moving before the snap, 5-yard penalty. Which rule is this?
-A: Offside / false start
-Choices: Hail Mary ; Touchdown
+Q: A defender catches a pass meant for the other team's receiver. What is that called?
+A: An interception
+Also: interception ; a pick
+Choices: A fumble ; A safety ; A touchback
+Why: Interceptions and fumbles are the two kinds of turnover.
 
 Type: short
-Q: Illegally grabbing an opponent, 10 yards on offence, 5 yards and a first down on defence. Which rule is this?
-A: Holding
-Choices: Conferences ; Hail Mary
+Q: An offensive lineman moves before the snap. Which penalty is called?
+A: False start
+Also: a false start
+Choices: Holding ; Offside ; Pass interference
+Why: Offside is the name for the same 5-yard foul when the defence does it.
 
 Type: short
-Q: Illegal contact with a receiver while the ball is in the air, can be a huge spot-of-the-foul penalty. Which rule is this?
-A: Pass interference
-Choices: Canadian rules ; Fumble and interception
+Q: How many forward passes can a team throw on one play?
+A: One
+Also: 1 ; one pass
+Choices: Two ; As many as it wants ; None after the first down
+Why: One forward pass per play, thrown from behind the line of scrimmage.
 
 Type: short
-Q: Late or high hits on the quarterback, 15 yards. Which rule is this?
-A: Roughing the passer
-Choices: Downs ; Punting
+Q: Which penalty kept Kansas City's winning drive alive in Super Bowl LVII?
+A: Defensive holding
+Also: holding ; James Bradberry's holding
+Choices: Pass interference ; Roughing the passer ; Offside
+Why: Bradberry's hold gave the Chiefs a first down, and they ran the clock out before the winning kick.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Safety, Forward pass, Fumble and interception, Offside / false start).
-Model: Safety: Tackling the ball carrier in his own end zone: 2 points for the defence, and they get the ball. Forward pass: Only one forward pass per play, from behind the line of scrimmage, incomplete passes stop the clock. Fumble and interception: Losing the ball (fumble) or the defence catching a pass (interception) is a turnover.
-
-Type: explain
-Q: Compare Safety and Forward pass. What is each one, and what is the key difference between them?
-Model: Safety: Tackling the ball carrier in his own end zone: 2 points for the defence, and they get the ball. Forward pass: Only one forward pass per play, from behind the line of scrimmage, incomplete passes stop the clock.
-
-Type: explain
-Q: Compare Fumble and interception and Offside / false start. What is each one, and what is the key difference between them?
-Model: Fumble and interception: Losing the ball (fumble) or the defence catching a pass (interception) is a turnover. Offside / false start: Moving before the snap, 5-yard penalty.
+Type: short
+Q: How many yards is roughing the passer?
+A: 15 yards
+Also: 15 ; fifteen yards
+Choices: 5 yards ; 10 yards ; 20 yards
+Why: It's 15 yards and an automatic first down, to protect quarterbacks from late hits.

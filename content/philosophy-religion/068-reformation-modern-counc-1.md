@@ -1,132 +1,92 @@
 ---
 id: reformation-modern-counc-1
-title: Luther's 95 Theses, Diet of Worms and Sola scriptura
+title: The Reformation, from Luther to the Jesuits
 unit: reformation-modern-counc
 visuals: photo:Diet of Worms | map:Germany | links
 photo_from: church-history-ecumenical-counci/reformation-modern-counc-1
+sources: Ninety-five Theses, Wikipedia => https://en.wikipedia.org/wiki/Ninety-five_Theses ;; Diet of Worms, Wikipedia => https://en.wikipedia.org/wiki/Diet_of_Worms ;; Peace of Augsburg, Wikipedia => https://en.wikipedia.org/wiki/Peace_of_Augsburg ;; Anabaptism, Wikipedia => https://en.wikipedia.org/wiki/Anabaptism
 ---
 
 ## Why it matters
 
-In this lesson: Luther's 95 Theses, Diet of Worms, Sola scriptura, Zwingli and Calvin, English Reformation, Anabaptists, Peace of Augsburg and Society of Jesus.
+In this lesson: Luther's 95 Theses, the Diet of Worms, sola scriptura and the Protestant solas, Zwingli and Calvin, the English Reformation, the Anabaptists, the Peace of Augsburg and the Society of Jesus.
+
+In under 40 years, Western Christianity split into Catholic and several Protestant traditions. Lutheran, Reformed, Anglican, Mennonite and Baptist churches, as well as the Jesuits, all trace their origins to this period.
 
 ## The basic idea
 
-What were Luther's 95 Theses (1517)? A challenge to the sale of indulgences, launching the Reformation in Wittenberg.
+A dispute over indulgences became a debate over authority, where truth about salvation comes from, that divided Western Europe.
 
-What happened at the Diet of Worms (1521)? Luther refused to recant before Charles V and was outlawed.
+In 1517, **Martin Luther**, a monk and professor at Wittenberg, wrote his **95 Theses** challenging the sale of indulgences, which offered remission of punishment for sin. At the **Diet of Worms** in 1521, Luther refused to recant before Emperor Charles V unless convinced by scripture and plain reason, and he was declared an outlaw.
 
-What are the Protestant solas? Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone.
+Protestant teaching came to be summarized in the **solas**: scripture alone (**sola scriptura**) as the final authority, salvation by grace alone through faith alone, in Christ alone, and glory to God alone. Catholics held that scripture and church tradition together carry authority.
 
-How did the Swiss and French reformers differ from Luther? Zwingli saw the Lord's Supper as symbolic; Calvin taught predestination and organized Geneva.
+Reformers did not all agree. In Zurich, **Huldrych Zwingli** taught that the Lord's Supper is a symbolic memorial, while Luther held that Christ is truly present. In Geneva, **John Calvin** organized a reformed city and taught predestination, the founding ideas of Reformed and Presbyterian churches. The **Anabaptists**, from 1525, went further: they baptized only adults who confessed faith, and called for a church separate from the state. Mennonites and Amish descend from them.
 
-How did the English Reformation begin? Henry VIII's Act of Supremacy (1534) made him head of the Church of England after Rome refused his annulment.
-
-Who were the Anabaptists? Radical reformers who practiced adult baptism and separation of church and state.
-
-What was the Peace of Augsburg (1555)? It let German princes choose Lutheranism or Catholicism for their territories (cuius regio, eius religio).
-
-What were the Jesuits? An order approved in 1540 under Ignatius Loyola, devoted to education, mission and papal obedience.
+In England, Henry VIII broke with Rome when the pope refused to annul his marriage to Catherine of Aragon. The **Act of Supremacy** (1534) made the king supreme head of the Church of England. In Germany, the **Peace of Augsburg** (1555) let each prince choose Lutheranism or Catholicism for his territory: cuius regio, eius religio ("whose realm, his religion"). On the Catholic side, the **Society of Jesus** (Jesuits), founded by Ignatius of Loyola and approved in 1540, devoted itself to education, missions and obedience to the pope.
 
 ## How it works
 
-Luther's 95 Theses: Print spread them across Germany.
+Luther's stand at Worms, and what followed, shows how printing and politics carried the Reformation.
 
-Diet of Worms: Here I stand marks his conscience claim.
-
-Sola scriptura: They replaced tradition and works as the basis of salvation.
-
-Zwingli and Calvin: Reformed churches spread across Europe.
-
-English Reformation: Politics and dynastic need drove it.
-
-Anabaptists: They were persecuted by Catholics and Protestants.
-
-Peace of Augsburg: Ended the first round of religious war.
-
-Society of Jesus: Education and missions drove the Counter-Reformation.
+Example: Worms and the Wartburg. In April 1521, Luther told the imperial diet he could not recant, and is reported to have said, "Here I stand, I can do no other," though those words may have been added later. The Edict of Worms in May made him an outlaw. His protector, Elector Frederick the Wise, had him "kidnapped" and hidden in Wartburg Castle, where he translated the New Testament from Greek into German in about 11 weeks. It was published in September 1522. From the theses in 1517 to the Peace of Augsburg in 1555 took 38 years (1555 - 1517 = 38).
 
 ## Watch out for
 
-Luther's 95 Theses: Luther first sought debate, not schism.
-
-Diet of Worms: Frederick the Wise hid him in the Wartburg.
-
-Sola scriptura: Catholics respond that Scripture arises within tradition.
-
-Zwingli and Calvin: Lutherans and Reformed disagreed over the sacrament.
-
-English Reformation: Doctrine shifted under Edward VI and Elizabeth I.
-
-Anabaptists: Mennonites and Amish descend from them.
-
-Peace of Augsburg: Calvinists were excluded.
-
-Society of Jesus: Suppressed in 1773 and restored in 1814.
+Whether Luther actually nailed the theses to the Wittenberg church door is debated; the story first appears after his death. What is certain is that on October 31, 1517, he sent them to Archbishop Albert of Mainz.
 
 ## Questions
 
-Type: recall
-Q: What were Luther's 95 Theses (1517)?
-A: A challenge to the sale of indulgences, launching the Reformation in Wittenberg.
-Choices: Reason, science and religious toleration reduced church authority in public life. ; Papal primacy and infallibility when the pope speaks ex cathedra on faith and morals.
-Why: Print spread them across Germany. Luther first sought debate, not schism.
+Type: short
+Q: What practice did Luther's 95 Theses challenge?
+A: The sale of indulgences
+Also: indulgences
+Choices: Clerical celibacy ; The use of Latin in Mass ; The veneration of icons
+Why: Luther objected to selling remission of punishment for sin.
 
-Type: recall
-Q: What happened at the Diet of Worms (1521)?
-A: Luther refused to recant before Charles V and was outlawed.
-Choices: A Los Angeles revival that launched modern Pentecostalism. ; A revival movement led by John Wesley in 18th-century England stressing personal holiness and social outreach.
-Why: Here I stand marks his conscience claim. Frederick the Wise hid him in the Wartburg.
+Type: short
+Q: What happened to Luther after the Diet of Worms in 1521?
+A: He was declared an outlaw
+Also: outlawed ; condemned by the Edict of Worms
+Choices: He became a cardinal ; He was burned at the stake ; He was exiled to England
+Why: The Edict of Worms outlawed him, and he was hidden at Wartburg Castle.
 
-Type: recall
-Q: What are the Protestant solas?
-A: Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone.
-Choices: Efforts for Christian unity, such as the World Council of Churches (1948). ; A challenge to the sale of indulgences, launching the Reformation in Wittenberg.
-Why: They replaced tradition and works as the basis of salvation. Catholics respond that Scripture arises within tradition.
+Type: short
+Q: What does sola scriptura mean?
+A: Scripture alone
+Also: scripture alone as final authority
+Choices: Faith alone ; Grace alone ; Christ alone
+Why: It names the Protestant view that scripture is the final authority, above church tradition.
 
-Type: recall
-Q: How did the Swiss and French reformers differ from Luther?
-A: Zwingli saw the Lord's Supper as symbolic, Calvin taught predestination and organized Geneva.
-Choices: Luther refused to recant before Charles V and was outlawed. ; Henry VIII's Act of Supremacy (1534) made him head of the Church of England after Rome refused his annulment.
-Why: Reformed churches spread across Europe. Lutherans and Reformed disagreed over the sacrament.
+Type: short
+Q: How did Zwingli's view of the Lord's Supper differ from Luther's?
+A: Zwingli saw it as symbolic; Luther held Christ is truly present
+Also: symbolic versus real presence
+Choices: Zwingli held transubstantiation ; Zwingli rejected it entirely ; Zwingli wanted it only once a year
+Why: The two met at Marburg in 1529 and could not agree on this point.
 
-Type: recall
-Q: How did the English Reformation begin?
-A: Henry VIII's Act of Supremacy (1534) made him head of the Church of England after Rome refused his annulment.
-Choices: Zwingli saw the Lord's Supper as symbolic, Calvin taught predestination and organized Geneva. ; Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone.
-Why: Politics and dynastic need drove it. Doctrine shifted under Edward VI and Elizabeth I.
+Type: short
+Q: What did the Act of Supremacy of 1534 do?
+A: Made Henry VIII supreme head of the Church of England
+Also: made the king head of the church
+Choices: Restored the pope's authority in England ; Gave Parliament control over the king ; Banned the English Bible
+Why: Henry broke with Rome after the pope refused to annul his first marriage.
 
-Type: recall
-Q: Who were the Anabaptists?
-A: Radical reformers who practiced adult baptism and separation of church and state.
-Choices: A revival movement led by John Wesley in 18th-century England stressing personal holiness and social outreach. ; Nicaea I, Constantinople I, Ephesus, Chalcedon, Constantinople II, Constantinople III and Nicaea II.
-Why: They were persecuted by Catholics and Protestants. Mennonites and Amish descend from them.
+Type: short
+Q: What distinctive practice gave the Anabaptists their name?
+A: Baptizing adults who confess faith
+Also: adult baptism ; believers' baptism ; rebaptism
+Choices: Refusing all sacraments ; Baptizing by fire ; Baptizing only on Easter
+Why: "Anabaptist" means "rebaptizer", since converts baptized as infants were baptized again.
 
-Type: recall
-Q: What was the Peace of Augsburg (1555)?
-A: It let German princes choose Lutheranism or Catholicism for their territories (cuius regio, eius religio).
-Choices: Pope Paul VI and Patriarch Athenagoras lifted the mutual excommunications of 1054. ; It reaffirmed Catholic doctrine on scripture and tradition, justification and the seven sacraments, and reformed seminaries.
-Why: Ended the first round of religious war. Calvinists were excluded.
-
-Type: recall
-Q: What were the Jesuits?
-A: An order approved in 1540 under Ignatius Loyola, devoted to education, mission and papal obedience.
-Choices: Nicaea I, Constantinople I, Ephesus, Chalcedon, Constantinople II, Constantinople III and Nicaea II. ; Radical reformers who practiced adult baptism and separation of church and state.
-Why: Education and missions drove the Counter-Reformation. Suppressed in 1773 and restored in 1814.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Luther's 95 Theses, Diet of Worms, Sola scriptura, Zwingli and Calvin).
-Model: What were Luther's 95 Theses (1517)? A challenge to the sale of indulgences, launching the Reformation in Wittenberg. What happened at the Diet of Worms (1521)? Luther refused to recant before Charles V and was outlawed. What are the Protestant solas? Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone.
+Type: short
+Q: What principle did the Peace of Augsburg establish?
+A: Cuius regio, eius religio
+Also: whose realm, his religion ; each prince chooses the religion
+Choices: Sola scriptura ; Ora et labora ; Freedom of conscience for all
+Why: Each German prince chose Lutheranism or Catholicism for his territory.
 
 Type: explain
-Q: Compare Luther's 95 Theses and Diet of Worms. What is each one, and what is the key difference between them?
-Model: What were Luther's 95 Theses (1517)? A challenge to the sale of indulgences, launching the Reformation in Wittenberg. What happened at the Diet of Worms (1521)? Luther refused to recant before Charles V and was outlawed.
-
-Type: explain
-Q: Compare Sola scriptura and Zwingli and Calvin. What is each one, and what is the key difference between them?
-Model: What are the Protestant solas? Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone. How did the Swiss and French reformers differ from Luther? Zwingli saw the Lord's Supper as symbolic, Calvin taught predestination and organized Geneva.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Luther's 95 Theses ; Diet of Worms ; English Reformation ; Society of Jesus ; Peace of Augsburg
-Why: Luther's 95 Theses: 1517. Diet of Worms: 1521. English Reformation: 1534. Society of Jesus: 1540. Peace of Augsburg: 1555.
+Q: Why was the Peace of Augsburg not religious freedom in the modern sense?
+Model: It let each prince choose between Lutheranism and Catholicism for his territory, but individual subjects had to follow the ruler's choice or move away. Other groups, such as Calvinists and Anabaptists, were not included at all.
+Why: Augsburg gave choice to rulers, not to individuals.

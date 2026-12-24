@@ -1,79 +1,82 @@
 ---
 id: religious-figures-1
-title: Abraham, Moses and David and Solomon
+title: Figures of the Hebrew Bible and the early Church
 unit: religious-figures
 visuals: photo:Abraham | map:Israel | links
+sources: Abraham, Wikipedia => https://en.wikipedia.org/wiki/Abraham ;; Pauline epistles, Wikipedia => https://en.wikipedia.org/wiki/Pauline_epistles ;; Mary in Islam, Wikipedia => https://en.wikipedia.org/wiki/Mary_in_Islam ;; Major prophet, Wikipedia => https://en.wikipedia.org/wiki/Major_prophet
 ---
 
 ## Why it matters
 
 In this lesson: Abraham, Moses, David and Solomon, Isaiah, Jeremiah, Ezekiel, Jesus of Nazareth, Mary, Paul the Apostle and Peter.
 
+These names appear in art, music, place names and everyday expressions, from "David and Goliath" to "the wisdom of Solomon". Several of them are honoured by Jews, Christians and Muslims alike, so knowing them helps you see what the three faiths share.
+
 ## The basic idea
 
-Abraham: Patriarch of all three Abrahamic faiths.
+These figures trace a story told in the Hebrew Bible and the New Testament: from the founding ancestors of Israel, through its kings and prophets, to Jesus and the first Christians.
 
-Moses: Received the Ten Commandments; led the Exodus.
+**Abraham** is the patriarch of all three Abrahamic faiths; Jews and Christians trace a spiritual line through his son Isaac, and Muslims through his son Ishmael. **Moses**, according to the Bible, led the Israelites out of slavery in Egypt, the Exodus, and received the Ten Commandments on Mount Sinai. **David and Solomon** were kings of Israel. David, who as a youth defeated the giant Goliath in the biblical account, is traditionally credited with many of the Psalms; his son Solomon, famous for wisdom, built the First Temple in Jerusalem.
 
-David and Solomon: Kings of Israel; David wrote Psalms; Solomon built the First Temple.
+**Isaiah, Jeremiah and Ezekiel** are called the major prophets because their books are long. They warned Israel to stay faithful to God and spoke of hope during and after the Babylonian exile.
 
-Isaiah, Jeremiah, Ezekiel: Major Hebrew prophets.
+**Jesus of Nazareth** is the central figure of Christianity, who Christians believe is the Son of God; Islam honours him as a great prophet, Isa. **Mary**, his mother, is honoured by both faiths; she is the only woman named in the Quran, which has a chapter titled after her. **Peter** was the leader of Jesus' twelve apostles, and Catholics regard him as the first Pope. **Paul the Apostle**, once a persecutor of Christians, became the faith's great missionary, spreading it to non-Jews across the Roman Empire.
 
-## More to know
+## How it works
 
-Jesus of Nazareth: Christianity (also a prophet in Islam).
+Each faith reads these figures through its own lens. Moses is the great lawgiver of Judaism, a forerunner of Jesus for Christians, and one of the most often-mentioned prophets in the Quran.
 
-Mary: Mother of Jesus; honoured in both faiths.
+Example: Paul travelled across what is now Turkey, Greece and Cyprus in the 40s and 50s CE, founding churches and writing them letters. Of the New Testament's 27 books, 13 letters carry his name, from Romans to Philemon. That is 13 / 27, or almost half the books, although some are short, and scholars debate whether Paul personally wrote all 13. Christian tradition holds that he was executed in Rome in the 60s.
 
-Paul the Apostle: Spread Christianity to non-Jews; wrote much of the New Testament.
+## Watch out for
 
-Peter: Leader of the apostles; considered the first Pope by Catholics.
+Jesus has the same role in Christianity and Islam only in part. Both honour him and his mother Mary, and both speak of his virgin birth. But Christians believe he is the Son of God who died and rose again, while Islam teaches he is a human prophet and that he was not crucified.
 
 ## Questions
 
 Type: short
-Q: Received the Ten Commandments, led the Exodus. Which religious figure is this?
+Q: Which figure is the patriarch of Judaism, Christianity and Islam?
+A: Abraham
+Choices: Moses ; David ; Noah
+Why: All three faiths trace their roots to Abraham.
+
+Type: short
+Q: According to the Bible, who led the Exodus and received the Ten Commandments?
 A: Moses
-Choices: Rumi ; Mother Teresa
+Choices: Abraham ; Solomon ; Isaiah
+Why: Moses received the commandments on Mount Sinai.
 
 Type: short
-Q: Kings of Israel, David wrote Psalms, Solomon built the First Temple. Which religious figure is this?
-A: David and Solomon
-Choices: Dalai Lama (14th, Tenzin Gyatso) ; Bahá'u'lláh
+Q: Which king built the First Temple in Jerusalem?
+A: Solomon
+Choices: David ; Saul ; Herod
+Why: Solomon, David's son, was known for his wisdom.
 
 Type: short
-Q: Major Hebrew prophets. Which religious figure is this?
-A: Isaiah, Jeremiah, Ezekiel
-Choices: Dalai Lama (14th, Tenzin Gyatso) ; Mary
+Q: Isaiah, Jeremiah and Ezekiel are called what?
+A: The major prophets
+Choices: The twelve apostles ; The patriarchs ; The judges of Israel
+Why: Their books are long, which is why they are called "major".
 
 Type: short
-Q: Christianity (also a prophet in Islam). Which religious figure is this?
-A: Jesus of Nazareth
-Choices: Joseph Smith ; Moses
-
-Type: short
-Q: Mother of Jesus, honoured in both faiths. Which religious figure is this?
+Q: Who is the only woman named in the Quran?
 A: Mary
-Choices: Guru Nanak ; Pope Francis
+Choices: Eve ; Sarah ; Khadija
+Why: Surah 19 of the Quran is named Maryam, after her.
 
 Type: short
-Q: Spread Christianity to non-Jews, wrote much of the New Testament. Which religious figure is this?
-A: Paul the Apostle
-Choices: Siddhartha Gautama (Buddha) ; Ali ibn Abi Talib
-
-Type: short
-Q: Leader of the apostles, considered the first Pope by Catholics. Which religious figure is this?
+Q: Which apostle do Catholics regard as the first Pope?
 A: Peter
-Choices: Mother Teresa ; Ali ibn Abi Talib
+Choices: Paul ; John ; James
+Why: Peter led the twelve apostles after Jesus.
+
+Type: short
+Q: Who spread Christianity to non-Jews and has 13 New Testament letters in his name?
+A: Paul the Apostle
+Choices: Peter ; Matthew ; John the Baptist
+Why: Paul's letters make up almost half of the New Testament's 27 books.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Abraham, Moses, David and Solomon, Isaiah, Jeremiah, Ezekiel).
-Model: Abraham: Patriarch of all three Abrahamic faiths. Moses: Received the Ten Commandments, led the Exodus. David and Solomon: Kings of Israel, David wrote Psalms, Solomon built the First Temple.
-
-Type: explain
-Q: Compare Abraham and Moses. What is each one, and what is the key difference between them?
-Model: Abraham: Patriarch of all three Abrahamic faiths. Moses: Received the Ten Commandments, led the Exodus.
-
-Type: explain
-Q: Compare David and Solomon and Isaiah, Jeremiah, Ezekiel. What is each one, and what is the key difference between them?
-Model: David and Solomon: Kings of Israel, David wrote Psalms, Solomon built the First Temple. Isaiah, Jeremiah, Ezekiel: Major Hebrew prophets.
+Q: How do Christianity and Islam both honour Jesus, and where do they differ?
+Model: Both faiths honour Jesus and his mother Mary and accept his virgin birth; Islam counts him among the greatest prophets. They differ on who he is: Christians believe he is the Son of God who died and rose again, while Islam teaches that he was a human prophet and was not crucified.
+Why: Shared figures can carry different meanings in different faiths.

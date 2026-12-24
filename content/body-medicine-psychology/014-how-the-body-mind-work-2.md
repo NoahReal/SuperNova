@@ -1,103 +1,94 @@
 ---
 id: how-the-body-mind-work-2
-title: Sleep stages, Memory formation and Spaced repetition
+title: Sleep, memory, spaced study, biases, placebos and the lungs
 unit: how-the-body-mind-work
 visuals: photo:Sleep | links
 builds_on: how-the-body-mind-work-1
+sources: Sleep cycle, Wikipedia => https://en.wikipedia.org/wiki/Sleep_cycle ;; Forgetting curve, Wikipedia => https://en.wikipedia.org/wiki/Forgetting_curve ;; Spacing effect, Wikipedia => https://en.wikipedia.org/wiki/Spacing_effect ;; Henry Molaison, Wikipedia => https://en.wikipedia.org/wiki/Henry_Molaison
 ---
 
 ## Why it matters
 
-In this lesson: Sleep stages, Memory formation, Spaced repetition, Cognitive biases, Placebo effect (deep dive) and Anatomy of lungs.
+In this lesson: sleep stages, memory formation, spaced repetition, cognitive biases, the placebo effect in depth, and the anatomy of the lungs.
+
+If you study for exams, this lesson is practical. The research on sleep and spacing is some of the best-supported in all of psychology, and it says that how and when you study matters as much as how long.
 
 ## The basic idea
 
-What are the stages of sleep? Light, deep and REM sleep cycle about every 90 minutes.
+**Sleep** runs in cycles of about 90 minutes. Each cycle moves from light sleep (stages N1 and N2) into deep slow-wave sleep (N3), then into REM sleep, when the brain is active and most dreaming happens. Deep sleep dominates early in the night; REM periods get longer toward morning.
 
-How are memories consolidated? Hippocampus strengthens connections during sleep, moving memories to long-term storage.
+**Memory formation** depends on the hippocampus, a curved structure deep in each side of the brain. During sleep, it replays the day's experiences and helps move them into long-term storage in the cortex. Stress hormones and sleep loss both interfere with this.
 
-Why does spacing study sessions work? Reviewing just before forgetting strengthens memory more than cramming.
+**Spaced repetition** means reviewing material at growing intervals instead of cramming. Each review just as you are starting to forget forces effortful recall, which strengthens the memory. It feels harder, which is why students avoid it, but a 2006 review of over 300 experiments found spacing reliably beats massed study.
 
-Why do we have cognitive biases? Mental shortcuts save effort but cause systematic errors.
+**Cognitive biases** exist because mental shortcuts (heuristics) usually work and save effort. They became systematic errors in modern, complex choices like investing or judging risk.
 
-What is the placebo effect? Improvement from expectation, not from the treatment.
+**The placebo effect** comes from expectation: believing a treatment will help can reduce pain or nausea. Drug trials compare a drug with a placebo so that only the extra benefit counts. There is also a nocebo effect: expecting side effects can make people feel them.
 
-How do lungs exchange gases? Oxygen diffuses across alveoli into blood while carbon dioxide leaves.
+**The lungs** hold hundreds of millions of alveoli with a total surface of roughly 70 square metres, about the floor area of a small apartment, and walls thin enough for oxygen to diffuse into blood.
 
 ## How it works
 
-Sleep stages: Deep sleep restores the body; REM supports memory.
+Memory fades fast at first, then levels off. Hermann Ebbinghaus measured this on himself in 1885 by learning lists of nonsense syllables.
 
-Memory formation: Repetition and sleep help.
-
-Spaced repetition: Retrieval effort builds durable memory.
-
-Cognitive biases: Heuristics were adaptive.
-
-Placebo effect (deep dive): Beliefs affect symptoms like pain.
-
-Anatomy of lungs: Thin walls and large surface area speed exchange.
+Example: Ebbinghaus found that after 20 minutes he kept about 58% of a list, after 1 hour about 44%, after 1 day about 34% and after 31 days about 21%. Between 20 minutes and a day he lost 58 - 34 = 24 percentage points, more than he lost in the whole following month (34 - 21 = 13). A review on day one catches the memory at its steepest drop, which is why spacing works. And 8 hours of sleep divided by 90-minute cycles gives about 5 cycles of consolidation each night.
 
 ## Watch out for
 
-Sleep stages: Sleep loss impairs learning.
-
-Memory formation: Stress interferes.
-
-Spaced repetition: Feels harder, so students avoid it.
-
-Cognitive biases: They mislead in modern complex tasks.
-
-Placebo effect (deep dive): Trials use placebos to control for it.
-
-Anatomy of lungs: Smoking damages alveoli.
+"I learn while I sleep" is a myth if it means playing recordings overnight. Sleep strengthens what you studied while awake; it doesn't add new material. The famous patient Henry Molaison, who lost his hippocampi in 1953 surgery, could no longer form new long-term memories, yet he could still learn motor skills, showing memory has more than one system.
 
 ## Questions
 
-Type: recall
-Q: What are the stages of sleep?
-A: Light, deep and REM sleep cycle about every 90 minutes.
-Choices: A neutral cue paired with food produced salivation alone. ; Mental shortcuts save effort but cause systematic errors.
-Why: Deep sleep restores the body, REM supports memory. Sleep loss impairs learning.
+Type: short
+Q: About how long is one sleep cycle?
+A: About 90 minutes
+Also: 90 minutes ; 90 min ; an hour and a half
+Choices: About 20 minutes ; About 4 hours ; About 10 minutes
+Why: Most people pass through four to six cycles in a night.
 
-Type: recall
-Q: How are memories consolidated?
-A: Hippocampus strengthens connections during sleep, moving memories to long-term storage.
-Choices: B and T memory cells persist after infection and respond faster on re-exposure. ; Reviewing just before forgetting strengthens memory more than cramming.
-Why: Repetition and sleep help. Stress interferes.
+Type: short
+Q: Which brain structure is key to forming new long-term memories?
+A: The hippocampus
+Also: hippocampus
+Choices: The cerebellum ; The brainstem ; The thyroid
+Why: Damage to the hippocampus, as in Henry Molaison's case, stops new memories forming.
 
-Type: recall
-Q: Why does spacing study sessions work?
-A: Reviewing just before forgetting strengthens memory more than cramming.
-Choices: Right side sends blood to lungs, left side pumps oxygenated blood to the body. ; Trillions of microbes aid digestion, train immunity and make vitamins.
-Why: Retrieval effort builds durable memory. Feels harder, so students avoid it.
+Type: short
+Q: Why does spaced repetition work better than cramming?
+A: Effortful recall just before forgetting strengthens the memory
+Also: retrieval at intervals ; reviewing just before you forget ; effortful retrieval
+Choices: It lets you study for fewer total hours with no effort ; It keeps everything in short-term memory ; It avoids using the hippocampus
+Why: Each spaced review makes the brain work to retrieve, which builds durable memory.
 
-Type: recall
-Q: Why do we have cognitive biases?
-A: Mental shortcuts save effort but cause systematic errors.
-Choices: Reviewing just before forgetting strengthens memory more than cramming. ; They target bacterial structures like cell walls, which viruses lack.
-Why: Heuristics were adaptive. They mislead in modern complex tasks.
+Type: short
+Q: According to Ebbinghaus, about how much of a list remained after one day?
+A: About 34%
+Also: 34% ; about a third
+Choices: About 90% ; About 58% ; About 5%
+Why: Most forgetting happened in the first day, then the curve flattened.
 
-Type: recall
-Q: What is the placebo effect?
-A: Improvement from expectation, not from the treatment.
-Choices: A DNA segment coding for a protein or function. ; Behavior changes through reinforcement and punishment, from Skinner.
-Why: Beliefs affect symptoms like pain. Trials use placebos to control for it.
+Type: short
+Q: Why do drug trials give some people a placebo?
+A: So only the benefit beyond expectation is counted as the drug's effect
+Also: to control for the placebo effect ; control group
+Choices: To save money on the real drug ; To punish people who joined late ; To test whether sugar is healthy
+Why: Comparing with a placebo separates the drug's chemistry from the power of expectation.
 
-Type: recall
-Q: How do lungs exchange gases?
-A: Oxygen diffuses across alveoli into blood while carbon dioxide leaves.
-Choices: Hippocampus strengthens connections during sleep, moving memories to long-term storage. ; Light, deep and REM sleep cycle about every 90 minutes.
-Why: Thin walls and large surface area speed exchange. Smoking damages alveoli.
+Type: short
+Q: What is the nocebo effect?
+A: Feeling worse because you expect harm or side effects
+Also: expecting side effects causes them ; negative expectation
+Choices: Feeling better from a sugar pill ; Forgetting a dream on waking ; A type of sleep disorder
+Why: Expectation can work in both directions.
+
+Type: short
+Q: About how large is the total surface area of the alveoli in your lungs?
+A: About 70 square metres
+Also: 70 m2 ; 70 square metres ; about 70
+Choices: About 1 square metre ; About 7 square metres ; About 700 square metres
+Why: A huge, thin surface lets oxygen diffuse into the blood quickly.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Sleep stages, Memory formation, Spaced repetition, Cognitive biases).
-Model: What are the stages of sleep? Light, deep and REM sleep cycle about every 90 minutes. How are memories consolidated? Hippocampus strengthens connections during sleep, moving memories to long-term storage. Why does spacing study sessions work? Reviewing just before forgetting strengthens memory more than cramming.
-
-Type: explain
-Q: Compare Sleep stages and Memory formation. What is each one, and what is the key difference between them?
-Model: What are the stages of sleep? Light, deep and REM sleep cycle about every 90 minutes. How are memories consolidated? Hippocampus strengthens connections during sleep, moving memories to long-term storage.
-
-Type: explain
-Q: Compare Spaced repetition and Cognitive biases. What is each one, and what is the key difference between them?
-Model: Why does spacing study sessions work? Reviewing just before forgetting strengthens memory more than cramming. Why do we have cognitive biases? Mental shortcuts save effort but cause systematic errors.
+Q: Why does reviewing your notes one day after a lecture help more than reviewing them right away?
+Model: Forgetting is fastest in the first day, so a review then catches the memory as it is fading and forces you to work to recall it. That effortful retrieval strengthens the memory far more than rereading something that still feels fresh, and sleep in between has already begun consolidating it.
+Why: The spacing effect rests on recall effort and on the shape of the forgetting curve.

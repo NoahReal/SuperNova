@@ -1,99 +1,87 @@
 ---
 id: extra-depth-1
-title: Confucius, Laozi and Wu wei
+title: Confucius, Laozi, Mencius, Epicurus and Marcus Aurelius
 unit: extra-depth
 visuals: cmap:Confucius ; Laozi ; Wu wei ; Mencius ; Epicurus ; Marcus Aurelius | links
 photo_from: philosophy-great-thinkers/extra-depth-1
+sources: Mencius, Wikipedia => https://en.wikipedia.org/wiki/Mencius ;; Wu wei, Wikipedia => https://en.wikipedia.org/wiki/Wu_wei ;; Epicurus, Wikipedia => https://en.wikipedia.org/wiki/Epicurus ;; Meditations, Wikipedia => https://en.wikipedia.org/wiki/Meditations
 ---
 
 ## Why it matters
 
-In this lesson: Confucius, Laozi, Wu wei, Mencius, Epicurus and Marcus Aurelius.
+In this lesson: Confucius, Laozi, wu wei, Mencius, Epicurus and Marcus Aurelius.
+
+These six figures, from China, Greece and Rome, all offered practical guidance for living well that people still read for advice on character, leadership and calm. Comparing them shows how different starting points about human nature lead to different ways of life.
 
 ## The basic idea
 
-What is central to Confucian ethics? Ren (humaneness), li (ritual propriety) and filial piety.
+Each of these thinkers tied the good life to a view of human nature: whether it needs shaping, freeing or disciplining.
 
-What is the Dao in Daoism? The underlying natural way of the universe.
+**Confucius** (551-479 BCE) built ethics around ren (humaneness), li (ritual propriety) and filial piety. People become good through education, ritual and right relationships, and rulers govern best by moral example. **Mencius** (about 372-289 BCE), the most important later Confucian, argued that human nature is basically good: everyone has the "sprouts" of virtue, which need cultivation the way seedlings need care. His rival Xunzi argued that human nature is bad and must be shaped by ritual and teaching.
 
-What does wu wei mean? Effortless action in accord with nature.
+**Laozi**, the traditional author of the *Tao Te Ching*, taught that the Dao is the underlying natural way of the universe, which cannot be fully named. Its key practice is **wu wei**, effortless action in accord with nature: not doing nothing, but acting without strain or force, like a skilled cook whose knife finds the gaps in the meat, a famous image from the Daoist book *Zhuangzi*.
 
-What did Mencius believe about human nature? It is basically good.
-
-What did Epicurus teach? The good life is pleasure as freedom from pain and disturbance.
-
-What is Marcus Aurelius known for? Stoic Meditations written as a Roman emperor.
+In the Greek and Roman world, **Epicurus** (341-270 BCE) taught that the good life is pleasure understood as freedom from bodily pain (aponia) and mental disturbance (ataraxia). His followers summed his teaching in the "four-part cure": don't fear the gods, don't fear death, the good is easy to get, and the terrible is easy to endure. **Marcus Aurelius**, Roman emperor from 161 to 180 CE, wrote the Stoic *Meditations* in Greek as private notes, reminding himself to do his duty, accept what he could not control and remember that all things pass.
 
 ## How it works
 
-Confucius: It shaped East Asian society.
+Mencius argued for human goodness with a thought experiment about instant reactions.
 
-Laozi: It values harmony and wu wei.
-
-Wu wei: It avoids forcing outcomes.
-
-Mencius: Education cultivates it.
-
-Epicurus: Simple pleasures matter.
-
-Marcus Aurelius: It teaches self-discipline.
+Example: Mencius and the child at the well. Mencius said that anyone who suddenly sees a small child about to fall into a well feels alarm and compassion. This happens before any thought of winning the parents' favour, earning praise or avoiding a bad reputation. That spontaneous feeling is the sprout of ren. He listed four sprouts, each growing into one of four virtues: compassion into humaneness, shame into righteousness, deference into propriety, and the sense of right and wrong into wisdom. Mencius lived about a century after Confucius (479 - 372 = 107 years between Confucius' death and Mencius' birth), and his view became the mainstream Confucian position.
 
 ## Watch out for
 
-Confucius: Calling it a religion only.
-
-Laozi: Saying it is a god.
-
-Wu wei: Reading it as doing nothing.
-
-Epicurus: Equating it with indulgence.
+Wu wei is not laziness or passivity. In Daoist texts it describes action so in tune with circumstances that it seems effortless. And Marcus Aurelius did not write for an audience; the *Meditations* were private notes, which is why they repeat themselves and read like a journal.
 
 ## Questions
 
-Type: recall
-Q: What is central to Confucian ethics?
-A: Ren (humaneness), li (ritual propriety) and filial piety.
-Choices: Meaning comes from use in language games. ; The good life is pleasure as freedom from pain and disturbance.
-Why: It shaped East Asian society. Calling it a religion only.
-
-Type: recall
-Q: What is the Dao in Daoism?
-A: The underlying natural way of the universe.
-Choices: Legitimate authority rests on the general will. ; The good life is pleasure as freedom from pain and disturbance.
-Why: It values harmony and wu wei. Saying it is a god.
-
 Type: short
-Q: What does wu wei mean?
-A: Effortless action in accord with nature.
-Choices: It is basically good. ; Committing to belief beyond rational proof.
-Why: It avoids forcing outcomes. Reading it as doing nothing.
+Q: Which Confucian virtue means humaneness?
+A: Ren
+Also: jen
+Choices: Li ; Wu wei ; Xiao
+Why: Li is ritual propriety and xiao is filial piety; ren is the central virtue of humaneness.
 
 Type: short
 Q: What did Mencius believe about human nature?
-A: It is basically good.
-Choices: God is identical with nature. ; Reconcile Aristotle with Christian faith.
-Why: Education cultivates it.
+A: It is basically good
+Also: good ; naturally good
+Choices: It is basically bad ; It is a blank slate ; It is neither good nor bad
+Why: Mencius said everyone has sprouts of virtue; his rival Xunzi said nature is bad.
 
-Type: recall
-Q: What did Epicurus teach?
-A: The good life is pleasure as freedom from pain and disturbance.
-Choices: Legitimate authority rests on the general will. ; Society may limit liberty only to prevent harm to others.
-Why: Simple pleasures matter. Equating it with indulgence.
+Type: short
+Q: What does wu wei mean?
+A: Effortless action in accord with nature
+Also: acting without forcing ; non-forcing action ; effortless action
+Choices: Doing nothing at all ; Strict ritual practice ; Freedom from pain
+Why: Wu wei is skilled, unforced action, like a cook whose knife finds the natural gaps.
 
-Type: recall
-Q: What is Marcus Aurelius known for?
-A: Stoic Meditations written as a Roman emperor.
-Choices: Meaning comes from use in language games. ; The good life is pleasure as freedom from pain and disturbance.
-Why: It teaches self-discipline.
+Type: short
+Q: For Epicurus, what is ataraxia?
+A: Freedom from mental disturbance
+Also: tranquillity ; peace of mind
+Choices: Bodily pleasure ; Fear of the gods ; Physical pain
+Why: Ataraxia is calm of mind; aponia is freedom from bodily pain.
+
+Type: short
+Q: Which Roman emperor wrote the Stoic Meditations?
+A: Marcus Aurelius
+Choices: Augustus ; Hadrian ; Nero
+Why: Marcus ruled from 161 to 180 CE and wrote his notes in Greek.
+
+Type: short
+Q: In Mencius' example, what does a person instantly feel on seeing a child about to fall into a well?
+A: Alarm and compassion
+Also: compassion ; alarm
+Choices: Indifference ; Fear of punishment ; Desire for praise
+Why: Mencius stressed that the feeling comes before any thought of reward, showing it is natural.
+
+Type: order
+Q: Put these thinkers in order of birth, earliest first.
+Items: Confucius ; Epicurus ; Marcus Aurelius
+Why: Confucius was born in 551 BCE, Epicurus in 341 BCE and Marcus Aurelius in 121 CE.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Confucius, Laozi, Wu wei, Mencius).
-Model: What is central to Confucian ethics? Ren (humaneness), li (ritual propriety) and filial piety. What is the Dao in Daoism? The underlying natural way of the universe. What does wu wei mean? Effortless action in accord with nature.
-
-Type: explain
-Q: Compare Confucius and Laozi. What is each one, and what is the key difference between them?
-Model: What is central to Confucian ethics? Ren (humaneness), li (ritual propriety) and filial piety. What is the Dao in Daoism? The underlying natural way of the universe.
-
-Type: explain
-Q: Compare Wu wei and Mencius. What is each one, and what is the key difference between them?
-Model: What does wu wei mean? Effortless action in accord with nature. What did Mencius believe about human nature? It is basically good.
+Q: How does Mencius' child-at-the-well example support his claim that human nature is good?
+Model: Mencius says anyone seeing a child about to fall feels alarm and compassion at once, before thinking of reward or reputation. Because the feeling is spontaneous and universal, it shows a natural sprout of goodness in everyone, which education only needs to grow.
+Why: The example aims to show goodness is innate, not taught from outside.

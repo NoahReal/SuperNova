@@ -1,126 +1,76 @@
 ---
 id: concepts-consequences-1
-title: Moore's law (deep dive), Algorithms bias and Neural networks
+title: Big tech ideas and their side effects
 unit: concepts-consequences
 visuals: photo:Moore's law | links
+sources: Gender Shades, MIT Media Lab => https://www.media.mit.edu/projects/gender-shades/overview/ ;; Algorithmic bias, Wikipedia => https://en.wikipedia.org/wiki/Algorithmic_bias ;; Moore's law, Wikipedia => https://en.wikipedia.org/wiki/Moore%27s_law ;; Blockchain, Wikipedia => https://en.wikipedia.org/wiki/Blockchain
 ---
 
 ## Why it matters
 
-In this lesson: Moore's law (deep dive), Algorithms bias, Neural networks, Large language models, Transformers, GPUs and AI, Open source (deep dive) and Blockchain (deep dive).
+In this lesson: Moore's law, algorithmic bias, neural networks, large language models, transformers, GPUs and AI, open source and blockchain.
+
+Every powerful technology comes with trade-offs. The same ideas that made AI and computing explode also brought new problems: unfair decisions, huge energy bills and software that depends on unpaid volunteers. You need both halves of the story to judge the headlines.
 
 ## The basic idea
 
-What is Moore's law? The number of transistors on a chip doubled about every two years.
+For about 50 years, **Moore's law** held: the number of transistors on a chip doubled roughly every two years, making computers faster and cheaper. That cheap computing, together with **GPUs** that do thousands of calculations in parallel, made modern AI possible. A **neural network** is layers of simple units whose weights are adjusted by backpropagation until inputs map to the right outputs. **Large language models** are giant neural networks that generate text by predicting the next token, and they're built on the **transformer**, introduced in 2017, whose self-attention lets every word weigh every other word at once.
 
-How can AI systems become biased? They learn patterns from historical data that may reflect past discrimination.
-
-What is a neural network? Layers of simple units whose weights are adjusted to map inputs to outputs.
-
-How do large language models generate text? They predict the next token using patterns learned from vast text.
-
-What innovation did the transformer introduce? Self-attention lets models weigh relationships across a whole sequence in parallel.
-
-Why are GPUs used for AI? They do many parallel calculations quickly, suiting matrix math.
-
-What is open source? Software whose code is freely available to use and modify.
-
-What is a blockchain? A shared ledger of linked blocks, secured by cryptography and consensus.
+Two other ideas spread through software. **Open source** code is free to use, inspect and change, so a community can improve it together. A **blockchain** is a shared ledger of linked blocks, secured by cryptography and an agreement process among many computers.
 
 ## How it works
 
-Moore's law (deep dive): Shrinking transistors raised performance.
+Each idea has a matching weakness. Moore's law is slowing as transistors approach the size of atoms and heat becomes hard to remove. Neural networks and LLMs need enormous data, electricity and money; GPUs are expensive and often in short supply. LLMs can produce confident errors because they model likely text, not checked facts, and attention's cost grows quickly as inputs get longer. Open-source projects that millions rely on are often maintained by a few unpaid people. Some blockchains, like Bitcoin's, are deliberately slow and use large amounts of energy so that rewriting history would require redoing all that work.
 
-Algorithms bias: Training data sets behavior.
+The most serious side effect is **algorithmic bias**: AI learns patterns from historical data, and if that data reflects past discrimination or leaves groups out, the model repeats it.
 
-Neural networks: Backpropagation trains weights.
-
-Large language models: Transformers use attention.
-
-Transformers: 2017 paper Attention Is All You Need.
-
-GPUs and AI: Thousands of cores process tensors.
-
-Open source (deep dive): Community contributions improve quality.
-
-Blockchain (deep dive): Altering history requires redoing work.
+Example: In 2018, MIT researcher Joy Buolamwini tested commercial face-analysis systems from IBM, Microsoft and Face++ on guessing gender from photos. Her Gender Shades study found error rates as low as 0.8% for lighter-skinned men but up to 34.7% for darker-skinned women. Divide: 34.7 ÷ 0.8 is about 43, so the worst error rate was over 40 times higher. The training photos had been mostly of lighter-skinned men. After the study was published, the companies updated their systems.
 
 ## Watch out for
 
-Moore's law (deep dive): Physical limits slow it.
-
-Algorithms bias: Fixing bias needs careful audits.
-
-Neural networks: Large models need huge data and compute.
-
-Large language models: They can produce confident errors.
-
-Transformers: Attention cost grows with sequence length.
-
-GPUs and AI: Supply limits and energy cost.
-
-Open source (deep dive): Funding maintainers is hard.
-
-Blockchain (deep dive): Slow and energy-heavy in some designs.
+Bias doesn't need a biased programmer. A model trained on skewed data will be skewed even if nobody intended it, and simply removing a sensitive column, like race or sex, often isn't enough, because other data such as postal codes can stand in for it. Fixing bias takes careful testing on every group.
 
 ## Questions
 
-Type: recall
-Q: What is Moore's law?
-A: The number of transistors on a chip doubled about every two years.
-Choices: A quantum bit that can be in a superposition of 0 and 1. ; Processing data near where it is generated rather than in a distant cloud.
-Why: Shrinking transistors raised performance. Physical limits slow it.
+Type: short
+Q: What did Moore's law describe?
+A: Transistor counts on chips doubling about every two years
+Choices: Internet speeds doubling every year ; Computer prices doubling every decade ; AI accuracy doubling every month
+Why: Gordon Moore's observation held for about 50 years and is now slowing.
 
-Type: recall
-Q: How can AI systems become biased?
-A: They learn patterns from historical data that may reflect past discrimination.
-Choices: Layers of simple units whose weights are adjusted to map inputs to outputs. ; Self-attention lets models weigh relationships across a whole sequence in parallel.
-Why: Training data sets behavior. Fixing bias needs careful audits.
+Type: short
+Q: Why are GPUs used to train AI?
+A: They do thousands of calculations in parallel
+Choices: They store more files than hard drives ; They connect computers to the internet ; They use no electricity
+Why: Neural networks are mostly huge grids of multiplications that can run side by side.
 
-Type: recall
-Q: What is a neural network?
-A: Layers of simple units whose weights are adjusted to map inputs to outputs.
-Choices: Python is common for back end, data and AI, JavaScript runs in browsers and front ends. ; A defined way for software to talk to other software.
-Why: Backpropagation trains weights. Large models need huge data and compute.
-
-Type: recall
-Q: How do large language models generate text?
-A: They predict the next token using patterns learned from vast text.
-Choices: A second proof, like a code or key, stops attackers who stole a password. ; Open weights can be run and modified, closed models are accessed only by API.
-Why: Transformers use attention. They can produce confident errors.
-
-Type: recall
+Type: short
 Q: What innovation did the transformer introduce?
-A: Self-attention lets models weigh relationships across a whole sequence in parallel.
-Choices: They do many parallel calculations quickly, suiting matrix math. ; Cloud scales fast with pay-as-you-go, on-premise gives control but needs capital.
-Why: 2017 paper Attention Is All You Need. Attention cost grows with sequence length.
+A: Self-attention across the whole sequence at once
+Also: self-attention ; attention
+Choices: Reading text one word at a time ; Storing the whole internet in memory ; Replacing GPUs with CPUs
+Why: Self-attention lets every token weigh every other, and runs in parallel.
 
-Type: recall
-Q: Why are GPUs used for AI?
-A: They do many parallel calculations quickly, suiting matrix math.
-Choices: It replaces some tasks, creates new roles and raises productivity unevenly. ; Open weights can be run and modified, closed models are accessed only by API.
-Why: Thousands of cores process tensors. Supply limits and energy cost.
+Type: short
+Q: In the Gender Shades study, the worst error rate was 34.7% and the best 0.8%. About how many times higher is the worst?
+A: About 43 times
+Also: 43
+Choices: About 4 times ; About 34 times ; About 100 times
+Why: 34.7 ÷ 0.8 ≈ 43.
 
-Type: recall
-Q: What is open source?
-A: Software whose code is freely available to use and modify.
-Choices: A shared ledger of linked blocks, secured by cryptography and consensus. ; A second proof, like a code or key, stops attackers who stole a password.
-Why: Community contributions improve quality. Funding maintainers is hard.
+Type: short
+Q: What was the main cause of the errors found in Gender Shades?
+A: Training photos that were mostly of lighter-skinned men
+Choices: Slow computer chips ; Bad camera lenses ; Programmers who wanted unfair results
+Why: Models learn the patterns in their data, including who is missing from it.
 
-Type: recall
-Q: What is a blockchain?
-A: A shared ledger of linked blocks, secured by cryptography and consensus.
-Choices: Self-attention lets models weigh relationships across a whole sequence in parallel. ; The number of transistors on a chip doubled about every two years.
-Why: Altering history requires redoing work. Slow and energy-heavy in some designs.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Moore's law (deep dive), Algorithms bias, Neural networks, Large language models).
-Model: What is Moore's law? The number of transistors on a chip doubled about every two years. How can AI systems become biased? They learn patterns from historical data that may reflect past discrimination. What is a neural network? Layers of simple units whose weights are adjusted to map inputs to outputs.
+Type: short
+Q: What is a common weakness of popular open-source projects?
+A: They often depend on a few unpaid maintainers
+Choices: Nobody is allowed to see the code ; They can only run on Apple devices ; They cannot be changed once released
+Why: Millions of users can rely on code that very few people are paid to look after.
 
 Type: explain
-Q: Compare Moore's law (deep dive) and Algorithms bias. What is each one, and what is the key difference between them?
-Model: What is Moore's law? The number of transistors on a chip doubled about every two years. How can AI systems become biased? They learn patterns from historical data that may reflect past discrimination.
-
-Type: explain
-Q: Compare Neural networks and Large language models. What is each one, and what is the key difference between them?
-Model: What is a neural network? Layers of simple units whose weights are adjusted to map inputs to outputs. How do large language models generate text? They predict the next token using patterns learned from vast text.
+Q: Why doesn't deleting the "race" column from a data set guarantee that a hiring or lending model is fair?
+Model: Other columns, such as postal code, school or name, can be closely linked to race, so the model can still learn the same pattern indirectly. If the historical decisions in the data were unfair, the model copies them through these stand-ins unless it is tested and corrected group by group.
+Why: Bias lives in patterns across the whole data, not in one column.

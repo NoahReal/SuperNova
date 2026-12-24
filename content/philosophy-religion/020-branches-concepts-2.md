@@ -1,78 +1,76 @@
 ---
 id: branches-concepts-2
-title: Philosophy of science, Existentialism and Stoicism
+title: Schools of thought: ethics theories, Stoicism, existentialism and the social contract
 unit: branches-concepts
 visuals: cmap:Philosophy of science ; Existentialism ; Stoicism ; Utilitarianism ; Deontology ; Virtue ethics ; Social contract | links
 builds_on: branches-concepts-1
+sources: Utilitarianism, Wikipedia => https://en.wikipedia.org/wiki/Utilitarianism ;; Deontology, Wikipedia => https://en.wikipedia.org/wiki/Deontology ;; Virtue ethics, Stanford Encyclopedia of Philosophy => https://plato.stanford.edu/entries/ethics-virtue/ ;; Social contract, Wikipedia => https://en.wikipedia.org/wiki/Social_contract
 ---
 
 ## Why it matters
 
 In this lesson: Philosophy of science, Existentialism, Stoicism, Utilitarianism, Deontology, Virtue ethics and Social contract.
 
+Whenever you weigh a hard choice, argue about a government decision or wonder what your life is for, you're using one of these schools of thought, often without knowing its name. Learning them gives you a vocabulary for your own reasoning.
+
 ## The basic idea
 
-Philosophy of science: What makes science work and what counts as science.
+Three of these are rival theories of right and wrong; the others are approaches to science, to life, and to government.
 
-Existentialism: Individuals create meaning through choices in a meaningless universe.
+The three big ethical theories ask different questions. **Utilitarianism**, from Jeremy Bentham and John Stuart Mill, asks which act produces the most overall happiness. **Deontology**, most linked to Immanuel Kant, says some acts are right or wrong in themselves, whatever the results; you have duties, such as not lying. **Virtue ethics**, from Aristotle, asks what a person of good character would do, focusing on traits like honesty and courage rather than on rules or results.
 
-Stoicism: Virtue and calm acceptance of what you can't control.
+**Stoicism**, from ancient Greece and Rome, teaches virtue and calm acceptance of what you can't control. **Existentialism**, from 20th-century thinkers such as Jean-Paul Sartre, says the universe gives us no built-in meaning, so we create meaning through our choices. **Social contract** theory holds that government gets its legitimacy from the agreement of the people; Thomas Hobbes, John Locke and Jean-Jacques Rousseau each gave a version. **Philosophy of science** asks what makes science work and what counts as science.
 
-Utilitarianism: The right act produces the most overall happiness.
+## How it works
 
-## More to know
+The ethical theories are easiest to compare on one case. They often agree, but when they disagree, the reasons show you how each one thinks.
 
-Deontology: Some acts are right or wrong regardless of consequences (Kant).
+Example: In 1797 Kant published a short essay on whether you may lie to a murderer at your door who asks where your friend is hiding. Kant said no: lying is wrong even then. A utilitarian counts outcomes: lying saves one life and costs almost nothing, so lying is right. Suppose a lie spares a friend's life, worth, say, 100 units of happiness, and costs 1 unit of trust; 100 - 1 = 99, a clear gain. A virtue ethicist asks what an honest and courageous person would do, perhaps refusing to answer or protecting the friend another way. Three theories, three different routes.
 
-Virtue ethics: Focus on good character rather than rules or results (Aristotle).
+## Watch out for
 
-Social contract: Government legitimacy comes from people's agreement (Hobbes, Locke, Rousseau).
+Stoicism is not about hiding your feelings or being emotionless. The Stoics taught that you can't control events, only your judgements about them; the aim is calm, not coldness. The everyday word "stoic" for someone who never complains captures only part of it.
 
 ## Questions
 
 Type: short
-Q: What makes science work and what counts as science. Which branch or concept is this?
-A: Philosophy of science
-Choices: Logic ; Epistemology
-
-Type: short
-Q: Individuals create meaning through choices in a meaningless universe. Which branch or concept is this?
-A: Existentialism
-Choices: Utilitarianism ; Pragmatism
-
-Type: short
-Q: Virtue and calm acceptance of what you can't control. Which branch or concept is this?
-A: Stoicism
-Choices: Ship of Theseus ; Problem of evil
-
-Type: short
-Q: The right act produces the most overall happiness. Which branch or concept is this?
+Q: Which ethical theory says the right act is the one that produces the most overall happiness?
 A: Utilitarianism
-Choices: Philosophy of science ; Rationalism vs empiricism
+Choices: Deontology ; Virtue ethics ; Existentialism
+Why: Utilitarians judge acts entirely by their results.
 
 Type: short
-Q: Some acts are right or wrong regardless of consequences (Kant). Which branch or concept is this?
+Q: Which theory says some acts are right or wrong regardless of their consequences?
 A: Deontology
-Choices: Occam's razor ; Rationalism vs empiricism
+Choices: Utilitarianism ; Virtue ethics ; Stoicism
+Why: Deontology, linked to Kant, is about duties and rules.
 
 Type: short
-Q: Focus on good character rather than rules or results (Aristotle). Which branch or concept is this?
+Q: Which approach focuses on good character rather than rules or results?
 A: Virtue ethics
-Choices: Idealism ; Political philosophy
+Choices: Deontology ; Utilitarianism ; Social contract
+Why: Virtue ethics comes from Aristotle and asks what a good person would do.
 
 Type: short
-Q: Government legitimacy comes from people's agreement (Hobbes, Locke, Rousseau). Which branch or concept is this?
+Q: Which school teaches calm acceptance of what you cannot control?
+A: Stoicism
+Choices: Existentialism ; Utilitarianism ; Virtue ethics
+Why: The Stoics said we control only our own judgements and choices.
+
+Type: short
+Q: Which school says we create our own meaning through our choices?
+A: Existentialism
+Choices: Stoicism ; Deontology ; Philosophy of science
+Why: Sartre and others held that the universe gives no built-in purpose.
+
+Type: short
+Q: Which idea says government's legitimacy comes from the people's agreement?
 A: Social contract
-Choices: Idealism ; Nihilism
+Choices: Utilitarianism ; Virtue ethics ; Existentialism
+Why: Hobbes, Locke and Rousseau each described a version of the social contract.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Philosophy of science, Existentialism, Stoicism, Utilitarianism).
-Model: Philosophy of science: What makes science work and what counts as science. Existentialism: Individuals create meaning through choices in a meaningless universe. Stoicism: Virtue and calm acceptance of what you can't control.
-
-Type: explain
-Q: Compare Philosophy of science and Existentialism. What is each one, and what is the key difference between them?
-Model: Philosophy of science: What makes science work and what counts as science. Existentialism: Individuals create meaning through choices in a meaningless universe.
-
-Type: explain
-Q: Compare Stoicism and Utilitarianism. What is each one, and what is the key difference between them?
-Model: Stoicism: Virtue and calm acceptance of what you can't control. Utilitarianism: The right act produces the most overall happiness.
+Type: short
+Q: Which philosopher said you may not lie even to a murderer at the door?
+A: Immanuel Kant
+Choices: John Stuart Mill ; Aristotle ; Jeremy Bentham
+Why: Kant held that the duty not to lie has no exceptions.

@@ -1,85 +1,81 @@
 ---
 id: ai-basics-4
-title: Embeddings, RAG (retrieval-augmented… and AI agents
+title: Embeddings, RAG, agents and where AI is used
 unit: ai-basics
 visuals: cmap:Embeddings ; RAG (retrieval-augmented generation) ; AI agents ; Computer vision ; Natural language processing (NLP) ; Recommendation systems ; Scaling laws ; AGI | links
 builds_on: ai-basics-3
+sources: Word embedding, Wikipedia => https://en.wikipedia.org/wiki/Word_embedding ;; Retrieval-augmented generation, Wikipedia => https://en.wikipedia.org/wiki/Retrieval-augmented_generation ;; Netflix Prize, Wikipedia => https://en.wikipedia.org/wiki/Netflix_Prize ;; Neural scaling law, Wikipedia => https://en.wikipedia.org/wiki/Neural_scaling_law
 ---
 
 ## Why it matters
 
-In this lesson: Embeddings, RAG (retrieval-augmented generation), AI agents, Computer vision, Natural language processing (NLP), Recommendation systems, Scaling laws and AGI.
+In this lesson: embeddings, RAG, AI agents, computer vision, natural language processing, recommendation systems, scaling laws and AGI.
+
+These are the ideas behind the AI you meet daily: your phone unlocking at a glance, a playlist that knows your taste, a help-desk bot that quotes the company manual. They also explain the big debates about where AI is heading.
 
 ## The basic idea
 
-Embeddings: Turning words or items into lists of numbers so similar meanings sit close together.
+Computers only handle numbers, so AI turns words, pictures and products into lists of numbers called **embeddings**. The trick is that things with similar meanings get similar numbers, so they sit close together in a kind of map. "Puppy" lands near "dog"; a hiking boot lands near a trail jacket.
 
-RAG (retrieval-augmented generation): The model looks up documents and answers from them, reducing hallucination.
+Embeddings power **RAG (retrieval-augmented generation)**. Before answering, the system searches a set of documents for passages whose embeddings are close to your question, pastes them into the prompt, and the model answers from them. That lets a chatbot quote your school's policies or a company's latest manual, and it cuts down on made-up answers.
 
-AI agents: AI that takes multi-step actions with tools: browsing, coding, using apps.
+**AI agents** go a step further: instead of just replying, they take actions with tools, such as browsing websites, running code or filling in forms, over several steps toward a goal.
 
-Computer vision: AI that understands images and video: face unlock, self-driving, medical scans.
+## How it works
 
-## More to know
+AI is usually grouped by what it works on. **Computer vision** handles images and video: face unlock, reading licence plates, spotting tumours on scans. **Natural language processing (NLP)** handles human language: translation, summaries, chatbots. **Recommendation systems** predict what you'll like next on Netflix, YouTube, TikTok or Amazon, mostly by comparing your history with people who behave like you.
 
-Natural language processing (NLP): AI for human language: translation, chatbots, summarising.
+Researchers have also found **scaling laws**: models get better in a fairly predictable way as you add more data, more computing power and more parameters. That finding is why companies spend billions on bigger training runs. **AGI** (artificial general intelligence) means AI that matches people across most thinking tasks, not just one. Experts disagree sharply about whether and when it will arrive.
 
-Recommendation systems: Predict what you'll like on Netflix, YouTube, TikTok and Amazon.
+Example: In 2006 Netflix offered US$1 million to anyone who could make its movie-rating predictions 10% more accurate. Thousands of teams competed, and in 2009 a team called BellKor's Pragmatic Chaos won by blending many models. Scaling laws have their own famous numbers: DeepMind's 2022 Chinchilla study found a good rule of thumb was about 20 training tokens per parameter. Its 70-billion-parameter model was trained on 70 billion × 20 = 1.4 trillion tokens.
 
-Scaling laws: Models get predictably better with more data, compute and parameters.
+## Watch out for
 
-AGI: Artificial general intelligence: AI matching humans across most tasks; timing hotly debated.
+RAG reduces hallucination but doesn't end it. If the search step pulls the wrong passage, or the right one is missing, the model can still give a confident, wrong answer. Check the source it quotes.
 
 ## Questions
 
 Type: short
-Q: Turning words or items into lists of numbers so similar meanings sit close together. Which ai basic is this?
-A: Embeddings
-Choices: Unsupervised learning ; Fine-tuning and RLHF
+Q: What is an embedding?
+A: A list of numbers representing a word or item, placed so similar things sit close together
+Choices: A picture stored inside a web page ; A password saved in your browser ; A short video clip used for training
+Why: Embeddings turn meaning into position, so "puppy" ends up near "dog".
 
 Type: short
-Q: The model looks up documents and answers from them, reducing hallucination. Which ai basic is this?
-A: RAG (retrieval-augmented generation)
-Choices: Supervised learning ; Canada's AI role
+Q: What does a RAG system do before the model answers?
+A: It retrieves relevant documents and adds them to the prompt
+Choices: It retrains the whole model ; It deletes old conversations ; It translates the question into code
+Why: Answering from retrieved text helps the model stay accurate and up to date.
 
 Type: short
-Q: AI that takes multi-step actions with tools: browsing, coding, using apps. Which ai basic is this?
-A: AI agents
-Choices: Embeddings ; Bias
+Q: An AI books a flight by searching sites, comparing prices and filling in the form. What is this called?
+A: An AI agent
+Also: agent ; agentic AI
+Choices: A diffusion model ; An embedding ; A firewall
+Why: Agents take multi-step actions with tools rather than only producing text.
 
 Type: short
-Q: AI that understands images and video: face unlock, self-driving, medical scans. Which ai basic is this?
+Q: Face unlock on a phone is an example of which field of AI?
 A: Computer vision
-Choices: Scaling laws ; RAG (retrieval-augmented generation)
+Choices: Natural language processing ; Recommendation systems ; Reinforcement learning
+Why: Computer vision is the branch that interprets images and video.
 
 Type: short
-Q: AI for human language: translation, chatbots, summarising. Which ai basic is this?
-A: Natural language processing (NLP)
-Choices: Machine learning (ML) ; AlphaGo (2016)
+Q: How much did Netflix offer for a 10% better recommendation system in 2006?
+A: US$1 million
+Also: $1 million ; one million dollars
+Choices: US$10,000 ; US$100,000 ; US$10 million
+Why: The Netflix Prize ran until 2009, when BellKor's Pragmatic Chaos won it.
 
 Type: short
-Q: Predict what you'll like on Netflix, YouTube, TikTok and Amazon. Which ai basic is this?
-A: Recommendation systems
-Choices: Hallucination ; Large language model (LLM)
+Q: Using Chinchilla's rule of about 20 tokens per parameter, how many tokens suit a 70-billion-parameter model?
+A: About 1.4 trillion
+Also: 1.4 trillion
+Choices: About 70 billion ; About 140 billion ; About 14 trillion
+Why: 70 billion × 20 = 1,400 billion, which is 1.4 trillion tokens.
 
 Type: short
-Q: Models get predictably better with more data, compute and parameters. Which ai basic is this?
-A: Scaling laws
-Choices: Alignment and AI safety ; Machine learning (ML)
-
-Type: short
-Q: Artificial general intelligence: AI matching humans across most tasks, timing hotly debated. Which ai basic is this?
-A: AGI
-Choices: Fine-tuning and RLHF ; Supervised learning
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Embeddings, RAG (retrieval-augmented generation), AI agents, Computer vision).
-Model: Embeddings: Turning words or items into lists of numbers so similar meanings sit close together. RAG (retrieval-augmented generation): The model looks up documents and answers from them, reducing hallucination. AI agents: AI that takes multi-step actions with tools: browsing, coding, using apps.
-
-Type: explain
-Q: Compare Embeddings and RAG (retrieval-augmented generation). What is each one, and what is the key difference between them?
-Model: Embeddings: Turning words or items into lists of numbers so similar meanings sit close together. RAG (retrieval-augmented generation): The model looks up documents and answers from them, reducing hallucination.
-
-Type: explain
-Q: Compare AI agents and Computer vision. What is each one, and what is the key difference between them?
-Model: AI agents: AI that takes multi-step actions with tools: browsing, coding, using apps. Computer vision: AI that understands images and video: face unlock, self-driving, medical scans.
+Q: What does AGI stand for?
+A: Artificial general intelligence
+Choices: Automated graphics interface ; Advanced GPU integration ; Artificial generative imaging
+Why: AGI means AI that can match humans across most tasks, and its timing is hotly debated.

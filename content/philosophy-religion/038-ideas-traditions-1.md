@@ -1,126 +1,88 @@
 ---
 id: ideas-traditions-1
-title: Socratic method (deep dive), Plato's cave and Descartes
+title: Big ideas about knowing and living well
 unit: ideas-traditions
 visuals: cmap:Socratic method (deep dive) ; Plato's cave ; Descartes ; Empiricism vs rationalism ; Existentialism (deep dive) ; Stoicism (deep dive) ; Buddhism four noble truths ; Hinduism (deep dive) | links
+sources: Socratic method, Wikipedia => https://en.wikipedia.org/wiki/Socratic_method ;; Cogito, ergo sum, Wikipedia => https://en.wikipedia.org/wiki/Cogito,_ergo_sum ;; Four Noble Truths, Wikipedia => https://en.wikipedia.org/wiki/Four_Noble_Truths ;; Stoicism, Wikipedia => https://en.wikipedia.org/wiki/Stoicism
 ---
 
 ## Why it matters
 
-In this lesson: Socratic method (deep dive), Plato's cave, Descartes, Empiricism vs rationalism, Existentialism (deep dive), Stoicism (deep dive), Buddhism four noble truths and Hinduism (deep dive).
+In this lesson: Socratic method, Plato's cave, Descartes, empiricism vs rationalism, existentialism, Stoicism, the Buddhist Four Noble Truths and core Hindu ideas.
+
+These ideas still shape how people teach, argue, cope with stress and think about meaning. A law-school seminar, a therapist's advice or a meditation app often borrows from them without saying so.
 
 ## The basic idea
 
-What is the Socratic method? Teaching through questions that expose contradictions.
+The traditions in this lesson answer two old questions: how do you know anything, and how should you live?
 
-What does the allegory of the cave mean? People mistake shadows for reality until education turns them to truth.
+On knowing: **Socrates** taught by asking questions that exposed contradictions in what people thought they knew, the **Socratic method**. His student **Plato** told the allegory of the cave, where prisoners mistake shadows on a wall for reality until one is freed and turned toward the light. **René Descartes** doubted everything he could and found one thing he could not doubt: that he was thinking, so he existed. This set up the debate between **rationalists** like Descartes, who held that reason gives real knowledge, and **empiricists** like John Locke and David Hume, who said knowledge comes from experience.
 
-What did Descartes mean by I think, therefore I am? Doubting everything leaves the thinking self as certain.
+On living: the **Stoics**, such as Epictetus and Marcus Aurelius, taught you to focus on what you control, your own judgments and actions, and accept the rest. **Existentialists** like Jean-Paul Sartre said existence precedes essence: you are not born with a fixed purpose, so you create meaning through your choices and carry the responsibility for them.
 
-How do empiricism and rationalism differ? Empiricists say knowledge comes from experience; rationalists from reason.
-
-What does existentialism claim? Existence precedes essence: people create meaning through choices, per Sartre.
-
-What is Stoicism? A philosophy of focusing on what you control and accepting what you do not, from Epictetus and Marcus Aurelius.
-
-What are the Four Noble Truths? Life involves suffering; its cause is craving; it can end; the path is the Eightfold Path.
-
-What are core Hindu concepts? Dharma, karma, samsara and moksha.
+Two religious traditions frame life differently. The Buddha's **Four Noble Truths** teach that life involves suffering (dukkha), that craving causes it, that it can end, and that the Eightfold Path leads there. **Hinduism** includes many beliefs, but four widely shared ideas are dharma (duty and right order), karma (actions bring consequences), samsara (the cycle of rebirth) and moksha (liberation from that cycle).
 
 ## How it works
 
-Socratic method (deep dive): Dialogue draws out assumptions.
+Each tradition gives a method, not just a conclusion. Socrates gives a way to test a claim; Descartes a way to find a firm starting point; the Stoics a way to sort events into "up to me" and "not up to me"; the Buddhist path a set of practices such as right speech and right mindfulness.
 
-Plato's cave: Knowledge requires leaving comfort.
-
-Descartes: Foundation for rationalism.
-
-Empiricism vs rationalism: Locke and Hume versus Descartes.
-
-Existentialism (deep dive): Freedom brings responsibility.
-
-Stoicism (deep dive): Judgments cause distress.
-
-Buddhism four noble truths: Ending craving ends suffering.
-
-Hinduism (deep dive): Cycle of rebirth ends in liberation.
+Example: Descartes and the cogito. In his *Discourse on the Method* (1637), Descartes wrote "I think, therefore I am", and in his *Meditations on First Philosophy* (1641) he imagined that an evil demon might be deceiving him about everything, even mathematics. Even so, being deceived requires someone to be deceived. From that one certainty he tried to rebuild knowledge. His split between thinking mind and physical body became known as mind-body dualism.
 
 ## Watch out for
 
-Socratic method (deep dive): Can frustrate those who want answers.
-
-Plato's cave: Elitist reading is debated.
-
-Descartes: Mind-body dualism creates problems.
-
-Empiricism vs rationalism: Kant tried to combine them.
-
-Existentialism (deep dive): Can lead to anxiety.
-
-Stoicism (deep dive): Can be read as passive.
-
-Buddhism four noble truths: Interpretations vary by school.
-
-Hinduism (deep dive): Diverse beliefs and practices.
+Don't flatten these into slogans. Stoicism is not "hide your feelings"; it is about judging events wisely. Existentialism is not simply gloomy; it stresses freedom. Hinduism and Buddhism each contain many schools, and teachers within them interpret these ideas in different ways.
 
 ## Questions
 
 Type: short
-Q: What is the Socratic method?
-A: Teaching through questions that expose contradictions.
-Choices: The Torah and the Talmud. ; Dharma, karma, samsara and moksha.
-Why: Dialogue draws out assumptions. Can frustrate those who want answers.
-
-Type: recall
-Q: What does the allegory of the cave mean?
-A: People mistake shadows for reality until education turns them to truth.
-Choices: Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas. ; If every event is caused, can choices be free? Compatibilists say yes, determinists say no.
-Why: Knowledge requires leaving comfort. Elitist reading is debated.
-
-Type: recall
-Q: What did Descartes mean by I think, therefore I am?
-A: Doubting everything leaves the thinking self as certain.
-Choices: A philosophy of focusing on what you control and accepting what you do not, from Epictetus and Marcus Aurelius. ; A monotheistic faith founded by Guru Nanak in the 15th century Punjab.
-Why: Foundation for rationalism. Mind-body dualism creates problems.
-
-Type: recall
-Q: How do empiricism and rationalism differ?
-A: Empiricists say knowledge comes from experience, rationalists from reason.
-Choices: If every event is caused, can choices be free? Compatibilists say yes, determinists say no. ; Catholics recognize papal authority and seven sacraments, Protestants stress scripture alone.
-Why: Locke and Hume versus Descartes. Kant tried to combine them.
-
-Type: recall
-Q: What does existentialism claim?
-A: Existence precedes essence: people create meaning through choices, per Sartre.
-Choices: Theravada stresses individual enlightenment, Mahayana stresses compassion and bodhisattvas. ; Empiricists say knowledge comes from experience, rationalists from reason.
-Why: Freedom brings responsibility. Can lead to anxiety.
-
-Type: recall
-Q: What is Stoicism?
-A: A philosophy of focusing on what you control and accepting what you do not, from Epictetus and Marcus Aurelius.
-Choices: It began as a dispute over Muhammad's successor, with Sunnis backing elected caliphs and Shia backing Ali's line. ; Virtue lies between extremes of excess and deficiency, such as courage between cowardice and recklessness.
-Why: Judgments cause distress. Can be read as passive.
-
-Type: recall
-Q: What are the Four Noble Truths?
-A: Life involves suffering, its cause is craving, it can end, the path is the Eightfold Path.
-Choices: Perfect abstract forms exist beyond the physical world, and physical things imitate them. ; A monotheistic faith founded by Guru Nanak in the 15th century Punjab.
-Why: Ending craving ends suffering. Interpretations vary by school.
+Q: What does the Socratic method use to test what someone believes?
+A: Questions that expose contradictions
+Also: questioning ; asking questions ; dialogue
+Choices: Long lectures from an expert ; Experiments in a laboratory ; Memorizing sacred texts
+Why: Socrates drew out a person's assumptions by questioning, until the weak spots showed.
 
 Type: short
-Q: What are core Hindu concepts?
-A: Dharma, karma, samsara and moksha.
-Choices: Catholic, Orthodox and Protestant. ; The Torah and the Talmud.
-Why: Cycle of rebirth ends in liberation. Diverse beliefs and practices.
+Q: In Plato's allegory of the cave, what do the prisoners mistake for reality?
+A: Shadows on the wall
+Also: shadows
+Choices: Echoes in the dark ; Their own reflections in water ; Stories told by the guards
+Why: Freed from the chains, a prisoner sees the objects and the sun behind the shadows, which stands for education.
+
+Type: short
+Q: Which philosopher said that knowledge comes from experience: Descartes, Locke or Plato?
+A: Locke
+Also: John Locke
+Choices: Descartes ; Plato ; Socrates
+Why: Locke was an empiricist; Descartes and Plato gave reason the leading role.
+
+Type: short
+Q: According to the Stoics, what is fully within your control?
+A: Your own judgments and actions
+Also: your judgments ; your actions ; your choices
+Choices: Your health ; Other people's opinions ; Your reputation
+Why: Epictetus separated what is "up to us" from everything else, which we should accept calmly.
+
+Type: short
+Q: Which existentialist said that existence precedes essence?
+A: Jean-Paul Sartre
+Also: Sartre
+Choices: Marcus Aurelius ; David Hume ; René Descartes
+Why: Sartre argued that people are not born with a fixed nature and define themselves through choices.
+
+Type: short
+Q: According to the Four Noble Truths, what causes suffering?
+A: Craving
+Also: desire ; tanha ; attachment
+Choices: Ignorance of the gods ; Bad luck ; The physical body
+Why: The second truth names craving as the cause, and the third says it can end.
+
+Type: short
+Q: In Hindu thought, what is the name for liberation from the cycle of rebirth?
+A: Moksha
+Choices: Karma ; Dharma ; Samsara
+Why: Samsara is the cycle itself, karma drives it, and moksha is release from it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Socratic method (deep dive), Plato's cave, Descartes, Empiricism vs rationalism).
-Model: What is the Socratic method? Teaching through questions that expose contradictions. What does the allegory of the cave mean? People mistake shadows for reality until education turns them to truth. What did Descartes mean by I think, therefore I am? Doubting everything leaves the thinking self as certain.
-
-Type: explain
-Q: Compare Socratic method (deep dive) and Plato's cave. What is each one, and what is the key difference between them?
-Model: What is the Socratic method? Teaching through questions that expose contradictions. What does the allegory of the cave mean? People mistake shadows for reality until education turns them to truth.
-
-Type: explain
-Q: Compare Descartes and Empiricism vs rationalism. What is each one, and what is the key difference between them?
-Model: What did Descartes mean by I think, therefore I am? Doubting everything leaves the thinking self as certain. How do empiricism and rationalism differ? Empiricists say knowledge comes from experience, rationalists from reason.
+Q: Why did Descartes think his own thinking was the one thing he could not doubt?
+Model: Even if a demon deceived him about everything, being deceived still requires someone thinking. So the act of doubting proves that a thinking self exists, which gave him a certain starting point for rebuilding knowledge.
+Why: The cogito works because doubt undermines everything except the existence of the doubter.

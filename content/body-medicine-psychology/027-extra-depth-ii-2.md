@@ -1,98 +1,95 @@
 ---
 id: extra-depth-ii-2
-title: Red cells, White cells and Platelets
+title: Blood cells, breathing and the stomach
 unit: extra-depth-ii
 visuals: photo:Red blood cell | links
 builds_on: extra-depth-ii-1
 photo_from: human-anatomy-physiology/extra-depth-ii-2
+sources: Red blood cell, Wikipedia => https://en.wikipedia.org/wiki/Red_blood_cell ;; Platelet, Wikipedia => https://en.wikipedia.org/wiki/Platelet ;; Thoracic diaphragm, Wikipedia => https://en.wikipedia.org/wiki/Thoracic_diaphragm ;; Control of ventilation, Wikipedia => https://en.wikipedia.org/wiki/Control_of_ventilation
 ---
 
 ## Why it matters
 
-In this lesson: Red cells, White cells, Platelets, Lungs, Diaphragm, Breathing control, Digestion and Stomach.
+In this lesson: red cells, white cells, platelets, the lungs, the diaphragm, breathing control, digestion and the stomach.
+
+A routine blood test counts the three kinds of blood cells, and those numbers say a lot about your health. Add how you breathe and how your stomach works, and you have the full path oxygen and food take to reach your cells.
 
 ## The basic idea
 
-What do red blood cells carry? Oxygen using hemoglobin.
+**Red blood cells** carry oxygen bound to hemoglobin, an iron-containing protein that gives blood its colour. Mature human red cells have no nucleus, which leaves more room for hemoglobin and lets them bend through narrow capillaries. Each lasts about 120 days before the spleen and liver recycle it. They are by far the most common cells in the body, about 25 trillion of them.
 
-What do white blood cells do? Defend against infection.
+**White blood cells** defend against infection. They are far fewer, about 4,000 to 11,000 per microlitre of blood, compared with about 5 million red cells. Neutrophils swallow bacteria, lymphocytes make antibodies and kill infected cells, and others handle parasites and allergies. A high white count often signals infection.
 
-What are platelets for? Blood clotting.
+**Platelets** are cell fragments broken off from large cells in bone marrow. They plug damaged vessels and start clotting, and last about a week to ten days.
 
-Where does gas exchange occur in lungs? Alveoli.
+**The lungs** exchange gases in the alveoli across very thin walls. **The diaphragm**, a dome of muscle under the lungs, is the main breathing muscle. When it contracts it flattens, enlarging the chest so air rushes in. Breathing out at rest is mostly passive: the diaphragm relaxes and the lungs recoil.
 
-What does the diaphragm do? Contracts to draw air into lungs.
+**Breathing control** responds mainly to rising carbon dioxide, not falling oxygen. Brainstem centres adjust the rate to keep blood CO2 and pH steady.
 
-What triggers the urge to breathe? Rising carbon dioxide in blood.
-
-Where does most nutrient absorption occur? The small intestine.
-
-What does stomach acid do? Kills microbes and aids protein digestion.
+**Digestion** breaks food into small molecules. Most nutrients are absorbed in the small intestine. **The stomach** stores and churns food, and its hydrochloric acid kills most microbes and activates pepsin to start digesting protein.
 
 ## How it works
 
-Red cells: No nucleus.
+Red cells don't last, so your bone marrow is a factory running nonstop.
 
-Lungs: Thin walls.
+Example: If you have about 25 trillion red cells and each lasts about 120 days, you must replace 25,000,000,000,000 / 120 = about 208 billion cells a day. Divide by the 86,400 seconds in a day: 208,000,000,000 / 86,400 = about 2.4 million new red cells every second. That is why bone marrow is so sensitive to anything that interrupts cell division, and why anemia can develop when iron or vitamin B12 runs short.
 
-Diaphragm: Main muscle.
+## Watch out for
 
-Breathing control: Not low oxygen.
+Blood is never blue inside your body. Oxygen-poor blood in veins is dark red; veins look blue through skin because of how skin scatters and absorbs light. The blue veins in anatomy diagrams are just a colour code.
 
 ## Questions
 
 Type: short
-Q: What do red blood cells carry?
-A: Oxygen using hemoglobin.
-Choices: Defend against infection. ; Four.
-Why: No nucleus.
+Q: Which protein in red blood cells carries oxygen?
+A: Hemoglobin
+Also: haemoglobin
+Choices: Insulin ; Fibrin ; Keratin
+Why: Each hemoglobin molecule holds up to four oxygen molecules using iron.
 
 Type: short
-Q: What do white blood cells do?
-A: Defend against infection.
-Choices: Metabolism. ; Chemical messengers regulating body functions.
+Q: Why do mature human red blood cells have no nucleus?
+A: It leaves more room for hemoglobin and makes them flexible
+Also: more room for hemoglobin ; to carry more oxygen
+Choices: They lose it to fight infection ; They never had DNA to begin with ; The nucleus moves into platelets
+Why: Without a nucleus, the cell can pack in hemoglobin and squeeze through capillaries.
 
 Type: short
-Q: What are platelets for?
-A: Blood clotting.
-Choices: Detoxifies, makes bile and stores glycogen. ; Blood flow between heart and lungs.
+Q: About how long does a red blood cell last?
+A: About 120 days
+Also: 120 days ; four months
+Choices: About 1 day ; About 10 years ; About 7 days
+Why: Worn-out cells are recycled by the spleen and liver.
 
 Type: short
-Q: Where does gas exchange occur in lungs?
-A: Alveoli.
-Choices: Adrenaline and cortisol. ; Coordinates movement and balance.
-Why: Thin walls.
+Q: What are platelets?
+A: Cell fragments that help blood clot
+Also: cell fragments ; clotting fragments
+Choices: White cells that make antibodies ; Red cells without hemoglobin ; Proteins that carry fat
+Why: They break off from large marrow cells and plug damaged vessels.
 
 Type: short
-Q: What does the diaphragm do?
-A: Contracts to draw air into lungs.
-Choices: Metabolism. ; The small intestine.
-Why: Main muscle.
+Q: What happens when the diaphragm contracts?
+A: It flattens and air is drawn into the lungs
+Also: you breathe in ; inhalation ; air flows in
+Choices: Air is pushed out of the lungs ; The heart beats faster ; Food moves into the stomach
+Why: Flattening enlarges the chest, lowering pressure so air flows in.
 
 Type: short
-Q: What triggers the urge to breathe?
-A: Rising carbon dioxide in blood.
-Choices: Blood clotting. ; Digestive enzymes and insulin.
-Why: Not low oxygen.
+Q: About how many new red blood cells does your body make each second?
+A: About 2.4 million
+Also: 2.4 million ; 2,400,000 ; about 2 million
+Choices: About 2,400 ; About 240 ; About 2.4 billion
+Why: 25 trillion cells / 120 days / 86,400 seconds = about 2.4 million.
 
 Type: short
-Q: Where does most nutrient absorption occur?
-A: The small intestine.
-Choices: Kills microbes and aids protein digestion. ; The gap where neurons communicate.
-
-Type: short
-Q: What does stomach acid do?
-A: Kills microbes and aids protein digestion.
-Choices: Protection, temperature control and sensation. ; Adrenaline and cortisol.
+Q: What does stomach acid do besides helping digest protein?
+A: Kills most microbes in food
+Also: kills germs ; kills bacteria
+Choices: Absorbs most nutrients ; Makes insulin ; Carries oxygen
+Why: The very low pH destroys most swallowed bacteria.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Red cells, White cells, Platelets, Lungs).
-Model: What do red blood cells carry? Oxygen using hemoglobin. What do white blood cells do? Defend against infection. What are platelets for? Blood clotting.
-
-Type: explain
-Q: Compare Red cells and White cells. What is each one, and what is the key difference between them?
-Model: What do red blood cells carry? Oxygen using hemoglobin. What do white blood cells do? Defend against infection.
-
-Type: explain
-Q: Compare Platelets and Lungs. What is each one, and what is the key difference between them?
-Model: What are platelets for? Blood clotting. Where does gas exchange occur in lungs? Alveoli.
+Q: Why does holding your breath become unbearable even while you still have oxygen left?
+Model: The urge to breathe is driven mainly by rising carbon dioxide, which makes the blood more acidic. Chemoreceptors detect that change and the brainstem demands a breath long before oxygen runs dangerously low.
+Why: The body watches CO2 and pH more closely than oxygen.

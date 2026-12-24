@@ -1,117 +1,87 @@
 ---
 id: early-church-the-first-s-1
-title: Council of Jerusalem, Edict of Milan and Diocletian persecution
+title: From persecution to Nicaea: the early church's first councils
 unit: early-church-the-first-s
 visuals: photo:Council of Jerusalem | links
 photo_from: church-history-ecumenical-counci/early-church-the-first-s-1
+sources: First Council of Nicaea, Wikipedia => https://en.wikipedia.org/wiki/First_Council_of_Nicaea ;; Edict of Milan, Wikipedia => https://en.wikipedia.org/wiki/Edict_of_Milan ;; Arianism, Wikipedia => https://en.wikipedia.org/wiki/Arianism ;; First Council of Constantinople, Wikipedia => https://en.wikipedia.org/wiki/First_Council_of_Constantinople
 ---
 
 ## Why it matters
 
-In this lesson: Council of Jerusalem, Edict of Milan, Diocletian persecution, Council of Nicaea I (325), Arianism, Athanasius and Council of Constantinople I (381).
+In this lesson: the Council of Jerusalem, the Edict of Milan, the Diocletian persecution, the First Council of Nicaea (325), Arianism, Athanasius and the First Council of Constantinople (381).
 
-Every ecumenical council and the major events that shaped Christianity, in order, with what each decided and why.
+In less than 70 years, Christianity went from being hunted by the Roman state to holding imperial councils that defined its core beliefs. The Nicene Creed, written in this period, is still recited by Catholic, Orthodox, Anglican, Lutheran and many other churches.
 
 ## The basic idea
 
-What did the Council of Jerusalem (c. 49 CE, Acts 15) decide? Gentile converts did not have to be circumcised or follow the whole Mosaic law.
+The early church settled its biggest questions in councils: meetings of church leaders whose decisions most Christians came to accept as binding.
 
-What was the Edict of Milan (313)? Constantine and Licinius granted religious toleration, ending state persecution of Christians.
+The model was the **Council of Jerusalem** (around 49 CE, described in Acts 15). The apostles decided that Gentile (non-Jewish) converts did not need to be circumcised or keep the whole Mosaic law, opening the faith to the wider Roman world.
 
-What was the Great Persecution (303-311)? Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned.
+That world was not always friendly. The **Great Persecution** under Emperor **Diocletian** (303-311) was the last and harshest: churches were destroyed, scriptures burned and clergy imprisoned or killed. Then in 313, the emperors Constantine and Licinius agreed on the policy known as the **Edict of Milan**, granting religious toleration and returning confiscated church property.
 
-What did the First Council of Nicaea (325) decide? It condemned Arianism, affirmed Christ as homoousios (of one substance) with the Father and produced the first form of the Nicene Creed.
-
-What did Arius teach? That the Son was created and not eternal or fully equal to the Father.
-
-Who was Athanasius? The bishop of Alexandria who defended Nicene Trinitarian faith despite repeated exiles.
-
-What did the First Council of Constantinople (381) decide? It reaffirmed Nicaea, affirmed the divinity of the Holy Spirit and gave the creed its Nicene-Constantinopolitan form.
+With peace came a dispute about Jesus himself. **Arius**, a priest in Alexandria, taught that the Son was created by the Father, so "there was when he was not": divine, but not eternal or fully equal to the Father. This view is called **Arianism**. Constantine called the **First Council of Nicaea** in 325 to settle it. The council condemned Arianism and declared the Son **homoousios**, "of one substance", with the Father, in the first form of the Nicene Creed. **Athanasius**, bishop of Alexandria from 328, became the leading defender of Nicaea and was exiled five times as emperors shifted sides. The **First Council of Constantinople** (381) reaffirmed Nicaea, affirmed the full divinity of the Holy Spirit, and expanded the creed into the Nicene-Constantinopolitan form used today.
 
 ## How it works
 
-Council of Jerusalem: The apostles settled a dispute that threatened to split Jewish and Gentile believers.
+An ecumenical council gathered bishops from across the empire, debated, and issued a creed and rules called canons.
 
-Edict of Milan: Christianity became legal and received imperial favor.
-
-Diocletian persecution: It was the last and worst of the Roman persecutions.
-
-Council of Nicaea I (325): Constantine called it to restore unity.
-
-Arianism: Alexandria's presbyter argued there was a time the Son was not.
-
-Athanasius: He is called the father of orthodoxy and listed the New Testament books in 367.
-
-Council of Constantinople I (381): Emperor Theodosius I called it after Arian dominance.
+Example: Nicaea in 325. Constantine summoned the bishops to Nicaea, near modern İznik in Turkey, and paid for their travel. Ancient sources give between about 250 and 318 bishops; 318 became the traditional number. Besides the creed, the council set a common method for dating Easter and issued 20 canons on church order. Only two bishops refused to sign, and they were exiled with Arius. The argument did not end there: Arian and semi-Arian views had imperial support for decades, until Constantinople in 381, 56 years later (381 - 325 = 56), settled the question for the imperial church.
 
 ## Watch out for
 
-Council of Jerusalem: It is not counted among the ecumenical councils but set the model for them.
-
-Edict of Milan: It did not make Christianity the state religion.
-
-Diocletian persecution: It fed the Donatist dispute over those who gave up scriptures.
-
-Council of Nicaea I (325): It also fixed rules for dating Easter, though the calendar split persisted.
-
-Arianism: Arian ideas lingered among Germanic peoples for centuries.
-
-Athanasius: Imperial politics shifted, so he lost his see five times.
-
-Council of Constantinople I (381): Rome later accepted it, though canon 3 on Constantinople's rank was disputed.
+The Edict of Milan did not make Christianity the official religion of the empire. It granted toleration to all religions. Christianity became the state religion only in 380, under Theodosius I.
 
 ## Questions
 
-Type: recall
-Q: What did the Council of Jerusalem (c. 49 CE, Acts 15) decide?
-A: Gentile converts did not have to be circumcised or follow the whole Mosaic law.
-Choices: The bishop of Alexandria who defended Nicene Trinitarian faith despite repeated exiles. ; Theodosius I's Edict of Thessalonica in 380 made Nicene Christianity the empire's official faith.
-Why: The apostles settled a dispute that threatened to split Jewish and Gentile believers. It is not counted among the ecumenical councils but set the model for them.
+Type: short
+Q: What did the Council of Jerusalem decide about Gentile converts?
+A: They did not have to be circumcised or keep the whole Mosaic law
+Also: no circumcision required ; they did not need to follow the full Mosaic law
+Choices: They had to be baptized twice ; They had to move to Jerusalem ; They had to learn Hebrew
+Why: Acts 15 records the decision that opened the church to non-Jews.
 
-Type: recall
-Q: What was the Edict of Milan (313)?
-A: Constantine and Licinius granted religious toleration, ending state persecution of Christians.
-Choices: It condemned Nestorius and affirmed Mary as Theotokos (God-bearer), stressing Christ's single divine person. ; A North African movement that held sacraments from clergy who had betrayed the faith were invalid.
-Why: Christianity became legal and received imperial favor. It did not make Christianity the state religion.
+Type: short
+Q: What did the Edict of Milan in 313 grant?
+A: Religious toleration
+Also: toleration ; freedom of religion
+Choices: Christianity as the state religion ; A ban on pagan worship ; Authority to the pope over the emperor
+Why: Constantine and Licinius allowed all religions, ending state persecution of Christians.
 
-Type: recall
-Q: What was the Great Persecution (303-311)?
-A: Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned.
-Choices: Gentile converts did not have to be circumcised or follow the whole Mosaic law. ; It restored icons, distinguishing veneration (proskynesis) from worship due to God alone.
-Why: It was the last and worst of the Roman persecutions. It fed the Donatist dispute over those who gave up scriptures.
+Type: short
+Q: What did Arius teach about the Son?
+A: The Son was created and not eternal
+Also: the Son was created ; there was when he was not
+Choices: The Son was only a human prophet ; The Son and Father are the same person ; The Son had no human body
+Why: Arius held the Son was divine but created, and so not equal to the Father.
 
-Type: recall
-Q: What did the First Council of Nicaea (325) decide?
-A: It condemned Arianism, affirmed Christ as homoousios (of one substance) with the Father and produced the first form of the Nicene Creed.
-Choices: He strengthened papal authority, organized mission to the English and shaped medieval liturgy and administration. ; It restored icons, distinguishing veneration (proskynesis) from worship due to God alone.
-Why: Constantine called it to restore unity. It also fixed rules for dating Easter, though the calendar split persisted.
+Type: short
+Q: What Greek word did Nicaea use to say the Son is of one substance with the Father?
+A: Homoousios
+Choices: Theotokos ; Homoiousios ; Hypostasis
+Why: Homoiousios, "of similar substance", was a compromise term Nicaea's defenders rejected.
 
-Type: recall
-Q: What did Arius teach?
-A: That the Son was created and not eternal or fully equal to the Father.
-Choices: Pelagius taught that humans can choose good without special grace, Augustine and councils like Carthage (418) condemned this. ; It condemned Nestorius and affirmed Mary as Theotokos (God-bearer), stressing Christ's single divine person.
-Why: Alexandria's presbyter argued there was a time the Son was not. Arian ideas lingered among Germanic peoples for centuries.
+Type: short
+Q: Which bishop of Alexandria defended Nicaea despite five exiles?
+A: Athanasius
+Also: Athanasius of Alexandria
+Choices: Arius ; Cyril of Alexandria ; Eusebius of Caesarea
+Why: Athanasius held to the Nicene position as emperors changed sides.
 
-Type: recall
-Q: Who was Athanasius?
-A: The bishop of Alexandria who defended Nicene Trinitarian faith despite repeated exiles.
-Choices: The final restoration of icons in Byzantium, still celebrated on the first Sunday of Lent in the Orthodox Church. ; Byzantine emperors from 726 banned veneration of icons, provoking a century-long struggle.
-Why: He is called the father of orthodoxy and listed the New Testament books in 367. Imperial politics shifted, so he lost his see five times.
+Type: short
+Q: What did the First Council of Constantinople (381) affirm?
+A: The divinity of the Holy Spirit
+Also: the Holy Spirit is divine
+Choices: Mary as Theotokos ; Christ's two natures ; The veneration of icons
+Why: It expanded the creed's section on the Spirit, giving the Nicene-Constantinopolitan Creed.
 
-Type: recall
-Q: What did the First Council of Constantinople (381) decide?
-A: It reaffirmed Nicaea, affirmed the divinity of the Holy Spirit and gave the creed its Nicene-Constantinopolitan form.
-Choices: That the Son was created and not eternal or fully equal to the Father. ; Pelagius taught that humans can choose good without special grace, Augustine and councils like Carthage (418) condemned this.
-Why: Emperor Theodosius I called it after Arian dominance. Rome later accepted it, though canon 3 on Constantinople's rank was disputed.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Council of Jerusalem, Edict of Milan, Diocletian persecution, Council of Nicaea I (325)).
-Model: What did the Council of Jerusalem (c. 49 CE, Acts 15) decide? Gentile converts did not have to be circumcised or follow the whole Mosaic law. What was the Edict of Milan (313)? Constantine and Licinius granted religious toleration, ending state persecution of Christians. What was the Great Persecution (303-311)? Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned.
-
-Type: explain
-Q: Compare Council of Jerusalem and Edict of Milan. What is each one, and what is the key difference between them?
-Model: What did the Council of Jerusalem (c. 49 CE, Acts 15) decide? Gentile converts did not have to be circumcised or follow the whole Mosaic law. What was the Edict of Milan (313)? Constantine and Licinius granted religious toleration, ending state persecution of Christians.
+Type: order
+Q: Put these events in order, earliest first.
+Items: Council of Jerusalem ; Great Persecution begins ; Edict of Milan ; First Council of Nicaea ; First Council of Constantinople
+Why: About 49 CE, 303, 313, 325 and 381.
 
 Type: explain
-Q: Compare Diocletian persecution and Council of Nicaea I (325). What is each one, and what is the key difference between them?
-Model: What was the Great Persecution (303-311)? Diocletian's empire-wide attack on Christians: churches destroyed, scriptures burned, clergy imprisoned. What did the First Council of Nicaea (325) decide? It condemned Arianism, affirmed Christ as homoousios (of one substance) with the Father and produced the first form of the Nicene Creed.
+Q: Why did the word homoousios matter so much in the dispute with Arius?
+Model: Homoousios, "of one substance", says the Son shares the Father's very being, so he is fully and eternally God. Arius held the Son was created, so a word meaning only "similar" would have left room for his view; the single word ruled Arianism out.
+Why: The creed's precise wording was designed to exclude the position the council condemned.

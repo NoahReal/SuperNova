@@ -1,85 +1,84 @@
 ---
 id: philosophers-3
-title: Confucius, Mencius and Zhuangzi
+title: Thinkers of China, India and late Greece, from Confucius to Plotinus
 unit: philosophers
 visuals: photo:Adi Shankara | links
 builds_on: philosophers-2
+sources: Mencius, Stanford Encyclopedia of Philosophy => https://plato.stanford.edu/entries/mencius/ ;; Xunzi, Wikipedia => https://en.wikipedia.org/wiki/Xunzi_(philosopher) ;; Nagarjuna, Wikipedia => https://en.wikipedia.org/wiki/Nagarjuna ;; Adi Shankara, Wikipedia => https://en.wikipedia.org/wiki/Adi_Shankara
 ---
 
 ## Why it matters
 
 In this lesson: Confucius, Mencius, Zhuangzi, Xunzi, Sun Tzu, Nagarjuna, Adi Shankara and Plotinus.
 
+Philosophy did not belong only to Greece. These eight thinkers shaped how billions of people in China, India and beyond think about human nature, government, war and reality itself, and business schools still assign Sun Tzu today.
+
 ## The basic idea
 
-Confucius: Analects; virtue, ritual, family loyalty and good government.
+This group answers two big questions: are people naturally good, and what is ultimately real?
 
-Mencius: Human nature is basically good.
+In China, **Confucius** (551-479 BCE) taught that a good society rests on virtue, ritual, family loyalty and wise government. His followers collected his sayings as the Analects. Later Confucians split over human nature. **Mencius** said it is basically good, and education only helps our good instincts grow. **Xunzi** said it is bad, or at least selfish, and must be shaped by education and ritual. **Zhuangzi**, a Taoist, poked fun at certainty: he dreamed he was a butterfly and woke up unsure whether he was a man who had dreamed of being a butterfly, or a butterfly now dreaming of being a man. **Sun Tzu**'s The Art of War taught that the best victory is winning without fighting, and that you must know yourself and your enemy.
 
-Zhuangzi: Butterfly dream: am I a man dreaming of a butterfly or the reverse.
+In India, two thinkers asked what is real. **Nagarjuna**, a Buddhist of around the 2nd century CE, taught emptiness (sunyata): nothing exists independently, on its own. **Adi Shankara**, a Hindu of around the 8th century, taught non-dualism (Advaita): your true self, atman, is identical to ultimate reality, Brahman.
 
-Xunzi: Human nature is bad and must be shaped by education.
+In the Roman world, the Greek philosopher **Plotinus** (3rd century CE) taught that everything flows from a single source he called the One, like light pouring from the sun.
 
-## More to know
+## How it works
 
-Sun Tzu: The Art of War: win without fighting; know yourself and your enemy.
+Notice how far apart in time these thinkers are: from Confucius to Shankara is over 1,200 years. What unites them is a shared conviction that thinking well is part of living well.
 
-Nagarjuna: Emptiness (sunyata): nothing has independent existence.
+Example: Mencius made his case for human goodness with a thought experiment. Anyone, he said, who suddenly saw a small child about to fall into a well would feel alarm and compassion, not to win favour with the child's parents but simply by nature. From this he argued that people are born with four "sprouts": compassion, shame, respect and a sense of right and wrong. Grown properly, these four become the four virtues of benevolence, righteousness, propriety and wisdom.
 
-Adi Shankara: Non-dualism: the self (atman) is identical to ultimate reality (Brahman).
+## Watch out for
 
-Plotinus: Everything flows from "the One.".
+Don't mix up Mencius and Xunzi. Both were Confucians who valued education, but for opposite reasons: Mencius to nurture good instincts, Xunzi to correct bad ones. A memory trick: Xunzi, with an X, crosses out the claim that people are good.
 
 ## Questions
 
 Type: short
-Q: Analects, virtue, ritual, family loyalty and good government. Which philosopher is this?
+Q: Whose sayings are collected in the Analects?
 A: Confucius
-Choices: Hannah Arendt ; Gottfried Leibniz
+Choices: Laozi ; Mencius ; Sun Tzu
+Why: Confucius's followers gathered his sayings after his death.
 
 Type: short
-Q: Human nature is basically good. Which philosopher is this?
+Q: Which Confucian argued that human nature is basically good?
 A: Mencius
-Choices: William of Ockham ; Michel Foucault
+Choices: Xunzi ; Zhuangzi ; Sun Tzu
+Why: Mencius used the child at the well to show our natural compassion.
 
 Type: short
-Q: Butterfly dream: am I a man dreaming of a butterfly or the reverse. Which philosopher is this?
-A: Zhuangzi
-Choices: Baruch Spinoza ; Blaise Pascal
-
-Type: short
-Q: Human nature is bad and must be shaped by education. Which philosopher is this?
+Q: Which Confucian argued that human nature is bad and must be shaped by education?
 A: Xunzi
-Choices: Albert Camus ; Bertrand Russell
+Choices: Mencius ; Confucius ; Zhuangzi
+Why: Xunzi thought ritual and teaching are needed to straighten out selfish instincts.
 
 Type: short
-Q: The Art of War: win without fighting, know yourself and your enemy. Which philosopher is this?
+Q: Who told the story of dreaming he was a butterfly?
+A: Zhuangzi
+Choices: Laozi ; Mencius ; Nagarjuna
+Why: Zhuangzi used the dream to question how sure we can be about what is real.
+
+Type: short
+Q: Who wrote that the best victory is winning without fighting?
 A: Sun Tzu
-Choices: Zeno of Citium ; David Hume
+Choices: Confucius ; Xunzi ; Plotinus
+Why: Sun Tzu's The Art of War values strategy over battle.
 
 Type: short
-Q: Emptiness (sunyata): nothing has independent existence. Which philosopher is this?
+Q: Which Buddhist thinker taught sunyata, or emptiness?
 A: Nagarjuna
-Choices: Peter Singer ; René Descartes
+Choices: Adi Shankara ; Plotinus ; Zhuangzi
+Why: Nagarjuna argued that nothing exists independently of everything else.
 
 Type: short
-Q: Non-dualism: the self (atman) is identical to ultimate reality (Brahman). Which philosopher is this?
+Q: Which thinker taught that the self, atman, is identical to Brahman?
 A: Adi Shankara
-Choices: Plotinus ; John Stuart Mill
+Choices: Nagarjuna ; Plotinus ; Mencius
+Why: Shankara's school is called Advaita, meaning "not two".
 
 Type: short
-Q: Everything flows from "the One." Which philosopher is this?
+Q: Which philosopher taught that everything flows from "the One"?
 A: Plotinus
-Choices: Michel Foucault ; Adam Smith
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Confucius, Mencius, Zhuangzi, Xunzi).
-Model: Confucius: Analects, virtue, ritual, family loyalty and good government. Mencius: Human nature is basically good. Zhuangzi: Butterfly dream: am I a man dreaming of a butterfly or the reverse.
-
-Type: explain
-Q: Compare Confucius and Mencius. What is each one, and what is the key difference between them?
-Model: Confucius: Analects, virtue, ritual, family loyalty and good government. Mencius: Human nature is basically good.
-
-Type: explain
-Q: Compare Zhuangzi and Xunzi. What is each one, and what is the key difference between them?
-Model: Zhuangzi: Butterfly dream: am I a man dreaming of a butterfly or the reverse. Xunzi: Human nature is bad and must be shaped by education.
+Choices: Plato ; Parmenides ; Adi Shankara
+Why: Plotinus founded the school now called Neoplatonism.

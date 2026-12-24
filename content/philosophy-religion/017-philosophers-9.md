@@ -1,92 +1,86 @@
 ---
 id: philosophers-9
-title: Karl Popper, Thomas Kuhn and John Rawls
+title: Twentieth-century thinkers, from Popper to McLuhan
 unit: philosophers
 visuals: cmap:Karl Popper ; Thomas Kuhn ; John Rawls ; Robert Nozick ; Michel Foucault ; Jacques Derrida ; Peter Singer ; Charles Taylor | links
 builds_on: philosophers-8
+sources: Falsifiability, Wikipedia => https://en.wikipedia.org/wiki/Falsifiability ;; Eddington experiment, Wikipedia => https://en.wikipedia.org/wiki/Eddington_experiment ;; Charles Taylor (philosopher), Wikipedia => https://en.wikipedia.org/wiki/Charles_Taylor_(philosopher) ;; Marshall McLuhan, Wikipedia => https://en.wikipedia.org/wiki/Marshall_McLuhan
 ---
 
 ## Why it matters
 
 In this lesson: Karl Popper, Thomas Kuhn, John Rawls, Robert Nozick, Michel Foucault, Jacques Derrida, Peter Singer, Charles Taylor and Marshall McLuhan.
 
+These are the philosophers behind phrases you hear every week: "paradigm shift", "the medium is the message", "global village", "veil of ignorance". Two of them are Canadian. Their ideas shape debates about science, fairness, power, animals and media.
+
 ## The basic idea
 
-Karl Popper: Falsifiability: a theory is scientific if it can be proven false.
+Twentieth-century philosophy split into many fields, and this group covers four of them: science, justice, power and language, and media and society.
 
-Thomas Kuhn: Scientific revolutions and "paradigm shifts.".
+On science, **Karl Popper** said a theory counts as scientific only if some test could prove it false; this is falsifiability. **Thomas Kuhn** argued that science changes through revolutions, or "paradigm shifts", when one whole way of seeing is replaced by another.
 
-John Rawls: A Theory of Justice: the "veil of ignorance.".
+On justice, **John Rawls** wrote A Theory of Justice (1971), asking us to design society from behind a "veil of ignorance", not knowing what place we would have in it. **Robert Nozick** replied in Anarchy, State, and Utopia (1974) with a defence of a minimal state, and imagined an "experience machine" to ask whether pleasure is all we want.
 
-Robert Nozick: Anarchy, State, and Utopia; the experience machine.
+On power and language, **Michel Foucault** studied how power and knowledge work together, as in Discipline and Punish (1975), a history of prisons. **Jacques Derrida** founded deconstruction, which shows how the meaning of texts is never fully fixed.
 
-Michel Foucault: Power and knowledge; Discipline and Punish.
+On ethics and society, **Peter Singer**, an Australian, wrote Animal Liberation (1975) and helped inspire effective altruism. **Charles Taylor**, from Montreal, wrote A Secular Age (2007) about how belief changed in the modern West, and on identity and multiculturalism. **Marshall McLuhan**, an Alberta-born University of Toronto professor, said "the medium is the message" and predicted a "global village" linked by electronic media.
 
-## More to know
+## How it works
 
-Jacques Derrida: Texts have unstable meanings.
+Many of these thinkers responded to one another. Kuhn's account of revolutions challenged Popper's tidier picture of science; Nozick wrote partly to answer Rawls.
 
-Peter Singer: Animal Liberation; effective altruism.
+Example: Popper's favourite case of a bold, falsifiable theory was Albert Einstein's general relativity. Einstein predicted that starlight passing the sun would bend by about 1.75 arcseconds, roughly twice the 0.87 that Newton's physics suggested, since 0.87 x 2 = 1.74. During the solar eclipse of May 29, 1919, Arthur Eddington's expeditions measured the shift. The results matched Einstein, but they could have proved him wrong. To Popper, that risk of failure is what makes a theory scientific.
 
-Charles Taylor: A Secular Age; identity and multiculturalism.
+## Watch out for
 
-Marshall McLuhan: "The medium is the message"; "global village.".
+Falsifiable does not mean false. A falsifiable theory is one that could in principle be shown wrong by a test. Relativity is falsifiable and has passed every test so far; a claim no test could ever touch is not falsifiable.
 
 ## Questions
 
 Type: short
-Q: Falsifiability: a theory is scientific if it can be proven false. Which philosopher is this?
+Q: Whose test says a scientific theory must be capable of being proven false?
 A: Karl Popper
-Choices: Zhuangzi ; Boethius
+Choices: Thomas Kuhn ; John Rawls ; Michel Foucault
+Why: Popper called this falsifiability.
 
 Type: short
-Q: Scientific revolutions and "paradigm shifts." Which philosopher is this?
+Q: Who described "paradigm shifts" in science?
 A: Thomas Kuhn
-Choices: Hannah Arendt ; Epictetus
+Choices: Karl Popper ; Jacques Derrida ; Marshall McLuhan
+Why: Kuhn set out the idea in The Structure of Scientific Revolutions (1962).
 
 Type: short
-Q: A Theory of Justice: the "veil of ignorance." Which philosopher is this?
+Q: Who asked us to design a just society from behind a "veil of ignorance"?
 A: John Rawls
-Choices: William James ; John Locke
+Choices: Robert Nozick ; Peter Singer ; Charles Taylor
+Why: Rawls made the argument in A Theory of Justice (1971).
 
 Type: short
-Q: Anarchy, State, and Utopia, the experience machine. Which philosopher is this?
+Q: Which philosopher imagined the "experience machine"?
 A: Robert Nozick
-Choices: Mencius ; John Stuart Mill
+Choices: John Rawls ; Peter Singer ; Thomas Kuhn
+Why: Nozick asked whether we would plug into a machine that gave us only pleasant experiences.
 
 Type: short
-Q: Power and knowledge, Discipline and Punish. Which philosopher is this?
+Q: Who wrote Discipline and Punish, about power and prisons?
 A: Michel Foucault
-Choices: Albert Camus ; William of Ockham
+Choices: Jacques Derrida ; Karl Popper ; Charles Taylor
+Why: Foucault studied how power and knowledge work together.
 
 Type: short
-Q: Texts have unstable meanings. Which philosopher is this?
+Q: Which thinker founded deconstruction?
 A: Jacques Derrida
-Choices: Jean-Paul Sartre ; Jean-Jacques Rousseau
+Choices: Michel Foucault ; Marshall McLuhan ; Thomas Kuhn
+Why: Derrida showed how the meanings of texts are never fully fixed.
 
 Type: short
-Q: Animal Liberation, effective altruism. Which philosopher is this?
+Q: Who wrote Animal Liberation?
 A: Peter Singer
-Choices: Niccolò Machiavelli ; Socrates
+Choices: Robert Nozick ; Charles Taylor ; John Rawls
+Why: Singer argued that animals' suffering counts morally.
 
 Type: short
-Q: A Secular Age, identity and multiculturalism. Which philosopher is this?
-A: Charles Taylor
-Choices: Adam Smith ; Diogenes
-
-Type: short
-Q: "The medium is the message", "global village." Which philosopher is this?
+Q: Which Canadian said "the medium is the message"?
 A: Marshall McLuhan
-Choices: Xunzi ; Adam Smith
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Karl Popper, Thomas Kuhn, John Rawls, Robert Nozick).
-Model: Karl Popper: Falsifiability: a theory is scientific if it can be proven false. Thomas Kuhn: Scientific revolutions and "paradigm shifts.". John Rawls: A Theory of Justice: the "veil of ignorance.".
-
-Type: explain
-Q: Compare Karl Popper and Thomas Kuhn. What is each one, and what is the key difference between them?
-Model: Karl Popper: Falsifiability: a theory is scientific if it can be proven false. Thomas Kuhn: Scientific revolutions and "paradigm shifts.".
-
-Type: explain
-Q: Compare John Rawls and Robert Nozick. What is each one, and what is the key difference between them?
-Model: John Rawls: A Theory of Justice: the "veil of ignorance.". Robert Nozick: Anarchy, State, and Utopia, the experience machine.
+Choices: Charles Taylor ; Northrop Frye ; Harold Innis
+Why: McLuhan taught at the University of Toronto and also coined "global village".

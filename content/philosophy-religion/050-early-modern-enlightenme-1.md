@@ -1,113 +1,83 @@
 ---
 id: early-modern-enlightenme-1
-title: Cogito, Mind-body dualism and Empiricism
+title: Descartes to Kant: the problem of knowledge
 unit: early-modern-enlightenme
 visuals: photo:Problem of induction | links
 photo_from: philosophy-great-thinkers/early-modern-enlightenme-1
+sources: Mind-body dualism, Wikipedia => https://en.wikipedia.org/wiki/Mind%E2%80%93body_dualism ;; Elisabeth of the Palatinate, Wikipedia => https://en.wikipedia.org/wiki/Elisabeth_of_the_Palatinate ;; Problem of induction, Wikipedia => https://en.wikipedia.org/wiki/Problem_of_induction ;; Immanuel Kant, Wikipedia => https://en.wikipedia.org/wiki/Immanuel_Kant
 ---
 
 ## Why it matters
 
-In this lesson: Cogito, Mind-body dualism, Empiricism, Rationalism, Hume's problem of induction, Kant and Categorical imperative.
+In this lesson: the cogito, mind-body dualism, empiricism, rationalism, Hume's problem of induction, Kant and the categorical imperative.
+
+From about 1640 to 1790, philosophers argued over whether knowledge rests on reason or on experience, and how a mind fits into a physical world. Science, psychology and AI research still inherit those arguments.
 
 ## The basic idea
 
-What is Descartes' cogito? I think, therefore I am, which he took as indubitable.
+Early modern philosophy is a 150-year argument about the foundations of knowledge, settled for a time by Kant's synthesis.
 
-What is dualism? The view that mind and body are distinct substances.
+**René Descartes** sought a foundation that no doubt could shake. His **cogito**, "I think, therefore I am", was the one claim he could not doubt. From it he argued for **mind-body dualism**: the mind is a thinking, non-extended substance; the body is extended matter that does not think.
 
-What do empiricists say about knowledge? It comes from sense experience.
+**Rationalists** (Descartes, Spinoza, Leibniz) held that reason alone can give substantial knowledge, through innate ideas and deduction, as in geometry. **Empiricists** (Locke, Berkeley, Hume) held that all knowledge comes from sense experience. **David Hume** drew the hardest conclusion: we never perceive causal necessity, only constant conjunction, one event following another. So inferring that the future will resemble the past (induction) cannot be justified without circular reasoning, since the only evidence for it is that it has worked in the past.
 
-What do rationalists claim? Reason alone can give substantial knowledge.
-
-What is the problem of induction? Past patterns give no logical guarantee for the future.
-
-What was Kant's synthesis? Experience is shaped by mental categories; knowledge needs both senses and understanding.
-
-What is the categorical imperative? Act only on principles you could will as universal law.
+**Immanuel Kant** replied in the *Critique of Pure Reason* (1781). Experience is shaped by the mind's own forms (space and time) and categories (such as causality). Knowledge needs both: "Thoughts without content are empty, intuitions without concepts are blind." In ethics, his **categorical imperative** grounds duty in reason alone: act only on a maxim you can will as a universal law, and treat humanity always as an end, never merely as a means.
 
 ## How it works
 
-Cogito: Foundation after radical doubt.
+Each position exposed a weakness in the one before it, which is why the debate kept moving.
 
-Mind-body dualism: Interaction is the puzzle.
-
-Rationalism: Descartes, Spinoza, Leibniz.
-
-Hume's problem of induction: Science relies on it anyway.
-
-Kant: We know appearances, not things in themselves.
-
-Categorical imperative: Treat people as ends, never merely as means.
+Example: Princess Elisabeth's question. In May 1643, Elisabeth of Bohemia, then 24, wrote to Descartes asking how a thinking substance with no extension could move a body, since moving something seems to need contact and contact needs extension. Descartes replied that mind and body form a real union, felt rather than understood, and elsewhere he located their interaction in the pineal gland. Elisabeth said she found it easier to grant the soul matter and extension than to grant an immaterial thing the power to move a body. Their correspondence ran until Descartes died in 1650, and her objection, the interaction problem, is still the main challenge to substance dualism.
 
 ## Watch out for
 
-Cogito: Critics say it assumes an I.
-
-Mind-body dualism: Neuroscience favours mind as brain activity.
-
-Empiricism: Struggles with maths and causation.
-
-Rationalism: Can lose touch with experience.
-
-Hume's problem of induction: Practical habit not proof.
-
-Kant: Hard to read.
-
-Categorical imperative: Rigid in conflicts of duties.
+Kant did not simply split the difference between rationalism and empiricism. He argued that some knowledge is synthetic a priori, genuinely about the world yet knowable independently of experience, such as "every event has a cause", because the mind imposes that structure. The price was that we know things only as they appear to us, never as they are in themselves.
 
 ## Questions
 
-Type: recall
-Q: What is Descartes' cogito?
-A: I think, therefore I am, which he took as indubitable.
-Choices: Hobbes sees a strong sovereign as needed to escape war, Locke limits government to protect natural rights. ; The common interest of the people that law should express.
-Why: Foundation after radical doubt. Critics say it assumes an I.
-
-Type: recall
-Q: What is dualism?
-A: The view that mind and body are distinct substances.
-Choices: Without a sovereign, life is a war of all against all, so people consent to authority. ; Government rests on consent and protects life, liberty and property, people may resist tyranny.
-Why: Interaction is the puzzle. Neuroscience favours mind as brain activity.
+Type: short
+Q: What is the one claim Descartes thought could survive all doubt?
+A: I think, therefore I am
+Also: the cogito ; cogito ergo sum ; that he exists as a thinking thing
+Choices: God exists ; The external world exists ; Two plus three equals five
+Why: Even an evil demon's deception requires a thinker to deceive, so the thinker's existence is certain.
 
 Type: short
-Q: What do empiricists say about knowledge?
-A: It comes from sense experience.
-Choices: Locke, Berkeley and Hume. ; Right actions maximise overall happiness.
-Why: Struggles with maths and causation.
+Q: According to Hume, what do we actually observe when we say one event causes another?
+A: Constant conjunction
+Also: one event regularly following another ; regular succession
+Choices: Necessary connection ; The force of the cause ; A divine decree
+Why: Hume argued we see only regular succession; the idea of necessity comes from habit.
 
 Type: short
-Q: What do rationalists claim?
-A: Reason alone can give substantial knowledge.
-Choices: It comes from sense experience. ; Locke, Berkeley and Hume.
-Why: Descartes, Spinoza, Leibniz. Can lose touch with experience.
+Q: Which of these was a rationalist rather than an empiricist?
+A: Leibniz
+Also: Gottfried Leibniz ; Gottfried Wilhelm Leibniz
+Choices: Locke ; Berkeley ; Hume
+Why: Leibniz, with Descartes and Spinoza, held that reason can give substantial knowledge on its own.
 
-Type: recall
-Q: What is the problem of induction?
-A: Past patterns give no logical guarantee for the future.
-Choices: God is identical with nature, everything follows necessarily. ; Without a sovereign, life is a war of all against all, so people consent to authority.
-Why: Science relies on it anyway. Practical habit not proof.
+Type: short
+Q: Who challenged Descartes in 1643 to explain how an immaterial mind moves a body?
+A: Elisabeth of Bohemia
+Also: Princess Elisabeth ; Elisabeth of the Palatinate
+Choices: Christina of Sweden ; Thomas Hobbes ; Blaise Pascal
+Why: Her letters framed the interaction problem that dualists still face.
 
-Type: recall
-Q: What was Kant's synthesis?
-A: Experience is shaped by mental categories, knowledge needs both senses and understanding.
-Choices: Act only on principles you could will as universal law. ; The right action produces the greatest happiness for the greatest number.
-Why: We know appearances, not things in themselves. Hard to read.
+Type: short
+Q: What does Kant call knowledge that is about the world yet known independently of experience?
+A: Synthetic a priori
+Also: synthetic a priori knowledge
+Choices: Analytic a posteriori ; Analytic a priori ; Synthetic a posteriori
+Why: Kant held that truths such as "every event has a cause" are of this kind.
 
-Type: recall
-Q: What is the categorical imperative?
-A: Act only on principles you could will as universal law.
-Choices: Experience is shaped by mental categories, knowledge needs both senses and understanding. ; The common interest of the people that law should express.
-Why: Treat people as ends, never merely as means. Rigid in conflicts of duties.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cogito, Mind-body dualism, Empiricism, Rationalism).
-Model: What is Descartes' cogito? I think, therefore I am, which he took as indubitable. What is dualism? The view that mind and body are distinct substances. What do empiricists say about knowledge? It comes from sense experience.
-
-Type: explain
-Q: Compare Cogito and Mind-body dualism. What is each one, and what is the key difference between them?
-Model: What is Descartes' cogito? I think, therefore I am, which he took as indubitable. What is dualism? The view that mind and body are distinct substances.
+Type: short
+Q: Kant's second formulation of the categorical imperative says to treat humanity always as what?
+A: An end, never merely as a means
+Also: an end ; an end in itself
+Choices: A source of happiness ; A tool for the common good ; A member of the state
+Why: Using someone merely as a tool ignores their rational will, which Kant says has dignity.
 
 Type: explain
-Q: Compare Empiricism and Rationalism. What is each one, and what is the key difference between them?
-Model: What do empiricists say about knowledge? It comes from sense experience. What do rationalists claim? Reason alone can give substantial knowledge.
+Q: Why can't induction be justified by pointing out that it has worked well in the past?
+Model: Arguing that induction will keep working because it has worked before is itself an inductive argument. It assumes the very principle it is trying to prove, the idea that the future will resemble the past, so the justification is circular.
+Why: Hume's point is that no deductive proof exists and an inductive one begs the question.

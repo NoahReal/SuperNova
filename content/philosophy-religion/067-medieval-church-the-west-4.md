@@ -1,97 +1,94 @@
 ---
 id: medieval-church-the-west-4
-title: Council of…, Fall of Constantinople and Gutenberg Bible
+title: Florence, 1453, printing and the eve of the Reformation
 unit: medieval-church-the-west
 visuals: photo:Fall of Constantinople | links
 builds_on: medieval-church-the-west-3
 photo_from: church-history-ecumenical-counci/medieval-church-the-west-4
+sources: Council of Florence, Wikipedia => https://en.wikipedia.org/wiki/Council_of_Florence ;; Gutenberg Bible, Wikipedia => https://en.wikipedia.org/wiki/Gutenberg_Bible ;; Spanish Inquisition, Wikipedia => https://en.wikipedia.org/wiki/Spanish_Inquisition ;; Fifth Council of the Lateran, Wikipedia => https://en.wikipedia.org/wiki/Fifth_Council_of_the_Lateran
 ---
 
 ## Why it matters
 
-In this lesson: Council of Basel-Ferrara-Florence (1431-, Fall of Constantinople, Gutenberg Bible, Spanish Inquisition and Fifth Lateran Council (1512-17).
+In this lesson: the Council of Basel-Ferrara-Florence (1431-49), the fall of Constantinople, the Gutenberg Bible, the Spanish Inquisition and the Fifth Lateran Council (1512-17).
+
+The 15th century set the stage for the Reformation. A last attempt to reunite East and West failed, the Byzantine Empire fell, and a new machine made it possible to spread ideas faster than any council could answer them.
 
 ## The basic idea
 
-What was the Council of Florence? It reached a short-lived union with the Greeks (1439) and others, while Basel's conciliar faction broke with the pope.
+In the century before Luther, the Western church faced the loss of the Christian East, new technology and pressure from strong monarchs, while its own reform efforts stalled.
 
-What did 1453 mean for Christianity? Ottoman conquest ended the Byzantine Empire, with Hagia Sophia becoming a mosque.
+The **Council of Basel** opened in 1431 claiming that a council stood above the pope, a view called conciliarism. Pope Eugene IV moved the council to **Ferrara** and then **Florence**, where Byzantine Emperor John VIII and Greek bishops, desperate for help against the Ottomans, agreed to a union with Rome in 1439. Unions with Armenian and Coptic representatives followed. But most Orthodox clergy and people rejected the union, led by Bishop Mark of Ephesus. Meanwhile, the remaining council at Basel deposed Eugene and elected an antipope, Felix V.
 
-How did printing affect the church? Gutenberg's press (c. 1455) spread Bibles and pamphlets, enabling the Reformation.
+On May 29, 1453, Ottoman Sultan Mehmed II captured **Constantinople**, ending the Byzantine Empire. Hagia Sophia, the great church of the East for over 900 years, became a mosque.
 
-What was the Spanish Inquisition? A royal-controlled tribunal from 1478 that investigated conversos and later Protestants.
+Around 1455, Johannes Gutenberg in Mainz finished the **Gutenberg Bible**, the first major book printed in Europe with movable metal type. Printing made Bibles, sermons and pamphlets cheap and fast, which soon helped spread the Reformation.
 
-What did the Fifth Lateran Council do? It addressed reform and condemned conciliarism, ending as Luther began.
+In 1478, at the request of Ferdinand and Isabella, Pope Sixtus IV authorized the **Spanish Inquisition**, a tribunal controlled by the crown. It first targeted conversos, Jews who had converted to Christianity and were suspected of secretly practising Judaism, and later Muslim converts and Protestants. It was abolished only in 1834.
+
+The **Fifth Lateran Council** (1512-17) condemned conciliarism and discussed reform, but achieved little. It closed in March 1517, seven months before Martin Luther posted his 95 Theses.
 
 ## How it works
 
-Council of Basel-Ferrara-Florence (1431-45): Byzantines hoped for aid against the Ottomans.
+Printing changed how fast and how widely ideas travelled.
 
-Fall of Constantinople: Moscow later claimed to be the Third Rome.
-
-Gutenberg Bible: Cheap texts reached laypeople.
-
-Spanish Inquisition: Ferdinand and Isabella used it to enforce unity.
-
-Fifth Lateran Council (1512-17): Julius II called it.
+Example: The Gutenberg Bible. It was printed in Latin, mostly with 42 lines per column, in two large volumes. Gutenberg's workshop produced about 180 copies, some on paper and some on vellum (calfskin). Today 49 copies survive, complete or substantial, so about 27 percent of the print run still exists (49 / 180 is about 0.27). A trained scribe might take a year or more to copy one Bible by hand; a press could turn out a whole edition in a few years. Within 50 years, printers in more than 200 European towns had produced millions of books.
 
 ## Watch out for
 
-Council of Basel-Ferrara-Florence (1431-45): The union was rejected in the East after Constantinople fell in 1453.
-
-Fall of Constantinople: The Greek church lived under Ottoman rule.
-
-Gutenberg Bible: Authorities lost control of ideas.
-
-Spanish Inquisition: The 1492 expulsion of Jews and later Moors followed.
-
-Fifth Lateran Council (1512-17): Reforms were too little and too late.
+The union of Florence was not a lasting reunion of Catholic and Orthodox churches. The Greek delegates signed it under pressure, it was rejected at home, and it was formally repudiated in Constantinople in 1484. Some Eastern Catholic churches, however, trace their union with Rome to agreements made at Florence.
 
 ## Questions
 
-Type: recall
-Q: What was the Council of Florence?
-A: It reached a short-lived union with the Greeks (1439) and others, while Basel's conciliar faction broke with the pope.
-Choices: It deposed Emperor Frederick II and organized a crusade. ; Gutenberg's press (c. 1455) spread Bibles and pamphlets, enabling the Reformation.
-Why: Byzantines hoped for aid against the Ottomans. The union was rejected in the East after Constantinople fell in 1453.
+Type: short
+Q: What view did the Council of Basel promote?
+A: That a council stands above the pope
+Also: conciliarism
+Choices: That the pope is infallible ; That icons should be destroyed ; That kings appoint bishops
+Why: Conciliarism grew from the Western Schism, which a council had ended.
 
-Type: recall
-Q: What did 1453 mean for Christianity?
-A: Ottoman conquest ended the Byzantine Empire, with Hagia Sophia becoming a mosque.
-Choices: They criticized church wealth and papal authority and championed scripture, Hus was burned at Constance in 1415. ; Rival popes in Rome and Avignon (later Pisa) split Europe's loyalty.
-Why: Moscow later claimed to be the Third Rome. The Greek church lived under Ottoman rule.
+Type: short
+Q: In what year did the Greek delegates agree to union with Rome at Florence?
+A: 1439
+Choices: 1054 ; 1453 ; 1274
+Why: The 1439 union was rejected by most Orthodox and repudiated in 1484.
 
-Type: recall
-Q: How did printing affect the church?
-A: Gutenberg's press (c. 1455) spread Bibles and pamphlets, enabling the Reformation.
-Choices: They criticized church wealth and papal authority and championed scripture, Hus was burned at Constance in 1415. ; A 9th-century conflict between Pope Nicholas I and Patriarch Photius over jurisdiction and the filioque.
-Why: Cheap texts reached laypeople. Authorities lost control of ideas.
+Type: short
+Q: Who captured Constantinople in 1453?
+A: Mehmed II
+Also: Sultan Mehmed II ; Mehmed the Conqueror
+Choices: Suleiman the Magnificent ; Saladin ; Osman I
+Why: Mehmed's conquest ended the Byzantine Empire.
 
-Type: recall
-Q: What was the Spanish Inquisition?
-A: A royal-controlled tribunal from 1478 that investigated conversos and later Protestants.
-Choices: It addressed reform and condemned conciliarism, ending as Luther began. ; Its first clause guaranteed the freedom of the English church, after King John's quarrel with Innocent III.
-Why: Ferdinand and Isabella used it to enforce unity. The 1492 expulsion of Jews and later Moors followed.
+Type: short
+Q: What was new about the Gutenberg Bible?
+A: It was printed with movable metal type
+Also: movable type ; printed rather than handwritten
+Choices: It was the first Bible in German ; It was the first Bible on paper ; It was the first illustrated Bible
+Why: Gutenberg's press made books much faster and cheaper to produce.
 
-Type: recall
-Q: What did the Fifth Lateran Council do?
-A: It addressed reform and condemned conciliarism, ending as Luther began.
-Choices: It ended the schism of antipope Anacletus II and enforced celibacy by declaring clerical marriages invalid. ; It ended the Western Schism by electing Martin V and condemned Wycliffe and Hus.
-Why: Julius II called it. Reforms were too little and too late.
+Type: short
+Q: Who controlled the Spanish Inquisition?
+A: The Spanish crown
+Also: the crown ; Ferdinand and Isabella ; the monarchy
+Choices: The pope directly ; The Dominican order ; The city of Seville
+Why: Sixtus IV authorized it in 1478, but the monarchs appointed its officials.
+
+Type: short
+Q: What did the Fifth Lateran Council condemn?
+A: Conciliarism
+Also: the idea that councils are above the pope
+Choices: Luther's 95 Theses ; Printing ; The Knights Templar
+Why: It ended in March 1517, months before Luther's theses.
+
+Type: short
+Q: About 180 Gutenberg Bibles were printed and 49 survive. Roughly what share survives?
+A: About 27 percent
+Also: 27% ; about a quarter
+Choices: About 10 percent ; About 50 percent ; About 75 percent
+Why: 49 divided by 180 is about 0.27.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Council of Basel-Ferrara-Florence (1431-, Fall of Constantinople, Gutenberg Bible, Spanish Inquisition).
-Model: What was the Council of Florence? It reached a short-lived union with the Greeks (1439) and others, while Basel's conciliar faction broke with the pope. What did 1453 mean for Christianity? Ottoman conquest ended the Byzantine Empire, with Hagia Sophia becoming a mosque. How did printing affect the church? Gutenberg's press (c. 1455) spread Bibles and pamphlets, enabling the Reformation.
-
-Type: explain
-Q: Compare Council of Basel-Ferrara-Florence (1431-45) and Fall of Constantinople. What is each one, and what is the key difference between them?
-Model: What was the Council of Florence? It reached a short-lived union with the Greeks (1439) and others, while Basel's conciliar faction broke with the pope. What did 1453 mean for Christianity? Ottoman conquest ended the Byzantine Empire, with Hagia Sophia becoming a mosque.
-
-Type: explain
-Q: Compare Gutenberg Bible and Spanish Inquisition. What is each one, and what is the key difference between them?
-Model: How did printing affect the church? Gutenberg's press (c. 1455) spread Bibles and pamphlets, enabling the Reformation. What was the Spanish Inquisition? A royal-controlled tribunal from 1478 that investigated conversos and later Protestants.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Council of Basel-Ferrara-Florence (1431-45) ; Fall of Constantinople ; Gutenberg Bible ; Spanish Inquisition
-Why: Council of Basel-Ferrara-Florence (1431-45): 1439. Fall of Constantinople: 1453. Gutenberg Bible: 1455. Spanish Inquisition: 1478.
+Q: Why did the union agreed at Florence in 1439 fail to last?
+Model: The Byzantine emperor and bishops accepted union mainly because they needed Western help against the Ottomans. Most Orthodox clergy and laypeople, led by Mark of Ephesus, rejected it as a surrender of their faith, and after Constantinople fell in 1453 the political reason for it was gone.
+Why: A union signed by leaders under pressure did not have the support of the church at home.

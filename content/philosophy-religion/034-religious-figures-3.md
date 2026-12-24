@@ -1,90 +1,82 @@
 ---
 id: religious-figures-3
-title: Martin Luther, John Calvin and Mother Teresa
+title: Reformers and modern religious leaders
 unit: religious-figures
 visuals: photo:Pope Francis | links
 builds_on: religious-figures-2
+sources: 2025 conclave, Wikipedia => https://en.wikipedia.org/wiki/2025_conclave ;; Pope Leo XIV conclave by the numbers, ABC7 => https://abc7.com/post/pope-leo-xiv-conclave-numbers-number-cardinals-length-voting/16358889/ ;; Pope Leo XIV, Wikipedia => https://en.wikipedia.org/wiki/Pope_Leo_XIV ;; Mother Teresa, Wikipedia => https://en.wikipedia.org/wiki/Mother_Teresa
 ---
 
 ## Why it matters
 
 In this lesson: Martin Luther, John Calvin, Mother Teresa, Pope Francis, Pope Leo XIV, Dalai Lama (14th, Tenzin Gyatso), Bahá'u'lláh and Joseph Smith.
 
+These are religious leaders of the last 500 years, from the Reformation to the papal election of 2025. Some started new movements, others led ancient ones, and several made headlines around the world in recent years.
+
 ## The basic idea
 
-Martin Luther: Started the Reformation.
+These eight figures fall into two groups: founders and reformers who started new churches or faiths, and leaders of long-established traditions.
 
-John Calvin: Reformed theology.
+The founders and reformers: **Martin Luther**, a German monk, started the Protestant Reformation in 1517 by challenging the sale of indulgences. **John Calvin**, working in Geneva, developed Reformed theology, with its stress on God's sovereignty. **Bahá'u'lláh** (1817-1892), born in Iran, founded the Bahá'í Faith, teaching the unity of all religions; he spent much of his life in exile and died near Acre, in present-day Israel. **Joseph Smith** (1805-1844) founded the Latter-day Saint movement in New York State and was killed by a mob in Illinois in 1844.
 
-Mother Teresa: Served the poor in Kolkata; Nobel Peace Prize; canonised 2016.
+The leaders: **Mother Teresa** (1910-1997), a Catholic nun born in Skopje, served the poor and dying in Kolkata, India. She won the Nobel Peace Prize in 1979 and was declared a saint in 2016. **Pope Francis**, born Jorge Mario Bergoglio in Argentina, was the first Latin American and first Jesuit pope, from 2013 until his death in April 2025. **Pope Leo XIV**, born Robert Prevost in Chicago, was elected in May 2025 as the first pope born in the United States. The **14th Dalai Lama**, Tenzin Gyatso, born in 1935, is the spiritual leader of Tibetan Buddhism, has lived in exile in India since 1959, and won the Nobel Peace Prize in 1989.
 
-Pope Francis: First Latin American and first Jesuit pope (2013–2025).
+## How it works
 
-## More to know
+Leadership passes in very different ways. Catholic cardinals elect a pope. Tibetan Buddhists search for a child believed to be the reincarnation of the previous Dalai Lama. New movements like the Latter-day Saints had to create their own systems after their founders died.
 
-Pope Leo XIV: Robert Prevost, first American-born pope, elected May 2025.
+Example: Pope Francis died on April 21, 2025. On May 7, 133 cardinals under the age of 80 entered the Sistine Chapel for the conclave. A new pope needs a two-thirds majority: 133 x 2/3 = 88.7, so 89 votes. On May 8, on the fourth ballot, they elected Robert Prevost, who had spent many years as a missionary and bishop in Peru. White smoke announced the result just 17 days after Francis's death.
 
-Dalai Lama (14th, Tenzin Gyatso): Tibetan spiritual leader in exile; Nobel Peace Prize 1989.
+## Watch out for
 
-Bahá'u'lláh: Founder of the Bahá'í Faith.
-
-Joseph Smith: Founder of Mormonism.
+"Dalai Lama" is a title, not a name. Tenzin Gyatso is the 14th person to hold it. Likewise, "Pope Leo XIV" is a papal name: popes choose a new name when elected, so Robert Prevost became Leo XIV, the 14th pope to take the name Leo.
 
 ## Questions
 
 Type: short
-Q: Started the Reformation. Which religious figure is this?
+Q: Who started the Protestant Reformation in 1517?
 A: Martin Luther
-Choices: John Calvin ; Abraham
+Choices: John Calvin ; Erasmus ; John Wesley
+Why: Luther challenged the sale of indulgences with his Ninety-five Theses.
 
 Type: short
-Q: Reformed theology. Which religious figure is this?
+Q: Which reformer developed Reformed theology in Geneva?
 A: John Calvin
-Choices: Paul the Apostle ; Mahavira
+Choices: Martin Luther ; John Knox ; Ulrich Zwingli
+Why: Calvin stressed God's sovereignty and predestination.
 
 Type: short
-Q: Served the poor in Kolkata, Nobel Peace Prize, canonised 2016. Which religious figure is this?
-A: Mother Teresa
-Choices: Joseph Smith ; Dalai Lama (14th, Tenzin Gyatso)
+Q: In which city did Mother Teresa serve the poor?
+A: Kolkata
+Also: Calcutta
+Choices: Mumbai ; Delhi ; Skopje
+Why: She won the Nobel Peace Prize in 1979 and was canonized in 2016.
 
 Type: short
-Q: First Latin American and first Jesuit pope (2013–2025). Which religious figure is this?
-A: Pope Francis
-Choices: Ali ibn Abi Talib ; Martin Luther
+Q: Pope Francis was the first pope from which region?
+A: Latin America
+Choices: Africa ; Asia ; North America
+Why: Jorge Mario Bergoglio was born in Buenos Aires, Argentina.
 
 Type: short
-Q: Robert Prevost, first American-born pope, elected May 2025. Which religious figure is this?
-A: Pope Leo XIV
-Choices: Moses ; Rumi
+Q: How many votes did a cardinal need to be elected pope by the 133 electors in 2025?
+A: 89
+Choices: 67 ; 80 ; 100
+Why: Two-thirds of 133 is 88.7, so 89 votes were needed.
 
 Type: short
-Q: Tibetan spiritual leader in exile, Nobel Peace Prize 1989. Which religious figure is this?
-A: Dalai Lama (14th, Tenzin Gyatso)
-Choices: Peter ; Ali ibn Abi Talib
+Q: What is the personal name of the 14th Dalai Lama?
+A: Tenzin Gyatso
+Choices: Thubten Gyatso ; Gedun Choekyi Nyima ; Lobsang Sangay
+Why: "Dalai Lama" is a title; Tenzin Gyatso is the 14th to hold it.
 
 Type: short
-Q: Founder of the Bahá'í Faith. Which religious figure is this?
+Q: Who founded the Bahá'í Faith?
 A: Bahá'u'lláh
-Choices: David and Solomon ; Ali ibn Abi Talib
-
-Type: short
-Q: Founder of Mormonism. Which religious figure is this?
-A: Joseph Smith
-Choices: Zoroaster (Zarathustra) ; Martin Luther
+Choices: Joseph Smith ; Mirza Ghulam Ahmad ; Guru Nanak
+Why: Bahá'u'lláh taught the unity of God, religions and humanity.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Martin Luther, John Calvin, Mother Teresa, Pope Francis).
-Model: Martin Luther: Started the Reformation. John Calvin: Reformed theology. Mother Teresa: Served the poor in Kolkata, Nobel Peace Prize, canonised 2016.
-
-Type: explain
-Q: Compare Martin Luther and John Calvin. What is each one, and what is the key difference between them?
-Model: Martin Luther: Started the Reformation. John Calvin: Reformed theology.
-
-Type: explain
-Q: Compare Mother Teresa and Pope Francis. What is each one, and what is the key difference between them?
-Model: Mother Teresa: Served the poor in Kolkata, Nobel Peace Prize, canonised 2016. Pope Francis: First Latin American and first Jesuit pope (2013–2025).
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Dalai Lama (14th, Tenzin Gyatso) ; Pope Francis ; Mother Teresa ; Pope Leo XIV
-Why: Dalai Lama (14th, Tenzin Gyatso): 1989. Pope Francis: 2013. Mother Teresa: 2016. Pope Leo XIV: 2025.
+Q: How does the way a new pope is chosen differ from the way a new Dalai Lama is chosen?
+Model: A pope is elected by the cardinals in a conclave, needing a two-thirds majority, and the new pope is an adult cleric. A Dalai Lama is traditionally found by searching for a child believed to be the reincarnation of the previous one, using signs, visions and tests.
+Why: Election and recognition of reincarnation reflect different beliefs about how spiritual authority continues.

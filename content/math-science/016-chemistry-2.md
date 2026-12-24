@@ -1,80 +1,82 @@
 ---
 id: chemistry-2
-title: Metallic bond, States of matter and Mole
+title: The mole, reactions, states of matter and pH
 unit: chemistry
 visuals: photo:Metallic bonding | links
 builds_on: chemistry-1
+sources: Mole (unit), Wikipedia => https://en.wikipedia.org/wiki/Mole_(unit) ;; Conservation of mass, Wikipedia => https://en.wikipedia.org/wiki/Conservation_of_mass ;; Catalysis, Wikipedia => https://en.wikipedia.org/wiki/Catalysis ;; pH, Wikipedia => https://en.wikipedia.org/wiki/PH
 ---
 
 ## Why it matters
 
-In this lesson: Metallic bond, States of matter, Mole, Chemical reaction, Exothermic vs endothermic, Catalyst, Oxidation and reduction (redox) and Acids and bases.
+In this lesson: metallic bonds, states of matter, the mole, chemical reactions, catalysts, and acids and bases.
+
+Cooking, rusting, digestion and a car engine are all chemical reactions. The mole is the chemist's way of counting atoms you could never count one by one, and it is how a pharmacist or a factory gets the amounts right.
 
 ## The basic idea
 
-Metallic bond: "Sea" of shared electrons; why metals conduct.
+In a chemical reaction, atoms are rearranged, never created or destroyed, and chemists count them in moles.
 
-States of matter: Solid, liquid, gas and plasma.
+A **mole** is a counting number, like a dozen, but enormous: 6.022 × 10²³ particles, called Avogadro's number. One mole of any substance has a mass in grams equal to its formula mass. Carbon is 12, so 12 g of carbon is one mole of carbon atoms.
 
-Mole: 6.022 × 10²³ particles (Avogadro's number).
+In a **chemical reaction**, reactants turn into products. In the 1770s and 1780s, the French chemist Antoine Lavoisier showed by careful weighing that the total mass stays the same: this is the conservation of mass. Reactions that give off heat, like burning wood, are **exothermic**; those that absorb heat, like an instant cold pack, are **endothermic**. A **catalyst** speeds up a reaction without being used up. The catalytic converter in a car uses platinum and other metals this way.
 
-Chemical reaction: Reactants rearrange into products; mass is conserved (Lavoisier).
+## How it works
 
-## More to know
+Matter exists in **states**: solid (fixed shape), liquid (fixed volume, flows), gas (fills its container) and plasma (a hot, electrically charged gas, as in the Sun and lightning). Metals stay strong and conduct electricity because of the **metallic bond**: their outer electrons drift freely in a shared "sea" around the metal ions.
 
-Exothermic vs endothermic: Releases heat (burning) vs absorbs heat (cold packs).
+**Acids** release hydrogen ions in water; **bases** take them up. The **pH scale** runs from 0 to 14: 7 is neutral, below 7 is acidic, above 7 is basic. Each step is a factor of 10, so lemon juice at pH 2 is five steps from pure water at pH 7, making it 10 × 10 × 10 × 10 × 10 = 100,000 times more acidic.
 
-Catalyst: Speeds a reaction without being used up; enzymes are biological catalysts.
+Example: How many water molecules are in a 250 mL glass of water? Water (H₂O) has a formula mass of 2 × 1 + 16 = 18, so one mole weighs 18 g. 250 mL of water weighs about 250 g. Moles = mass ÷ molar mass = 250 ÷ 18 ≈ 13.9 mol. Molecules = 13.9 × 6.022 × 10²³ ≈ 8.4 × 10²⁴. That is 8.4 million million million million molecules in one glass.
 
-Oxidation and reduction (redox): Losing electrons (oxidation) and gaining them (reduction); rusting and batteries.
+## Watch out for
 
-Acids and bases: PH scale 0–14: below 7 acidic, 7 neutral (water), above 7 basic.
+Changes of state are not chemical reactions. When ice melts, it is still H₂O; only the arrangement of the molecules has changed. A chemical reaction makes a new substance, such as iron turning into rust (iron oxide).
 
 ## Questions
 
 Type: short
-Q: "Sea" of shared electrons, why metals conduct. Which chemistry is this?
-A: Metallic bond
-Choices: Ionic bond ; Acids and bases
+Q: How many particles are in one mole?
+A: 6.022 × 10²³
+Also: 6.022 x 10^23 ; Avogadro's number ; 6.02 × 10²³
+Choices: 6.022 × 10¹⁰ ; 1,000 ; 3.0 × 10⁸
+Why: That number, Avogadro's number, is the size of one mole.
 
 Type: short
-Q: Solid, liquid, gas and plasma. Which chemistry is this?
-A: States of matter
-Choices: Catalyst ; Oxidation and reduction (redox)
+Q: How many moles are in 36 g of water, which has a molar mass of 18 g/mol?
+A: 2 moles
+Also: 2 ; 2 mol
+Choices: 0.5 moles ; 18 moles ; 648 moles
+Why: Moles = mass ÷ molar mass = 36 ÷ 18 = 2.
 
 Type: short
-Q: 6.022 × 10²³ particles (Avogadro's number). Which chemistry is this?
-A: Mole
-Choices: Metallic bond ; Chemical reaction
+Q: Which chemist showed by careful weighing that mass is conserved in reactions?
+A: Antoine Lavoisier
+Also: Lavoisier
+Choices: Robert Boyle ; John Dalton ; Amedeo Avogadro
+Why: His experiments in the 1770s and 1780s showed reactions rearrange matter without losing any.
 
 Type: short
-Q: Reactants rearrange into products, mass is conserved (Lavoisier). Which chemistry is this?
-A: Chemical reaction
-Choices: Isotope ; Exothermic vs endothermic
+Q: What is a reaction that gives off heat called?
+A: Exothermic
+Choices: Endothermic ; Catalytic ; Neutral
+Why: Exo- means "out"; endothermic reactions take heat in.
 
 Type: short
-Q: Releases heat (burning) vs absorbs heat (cold packs). Which chemistry is this?
-A: Exothermic vs endothermic
-Choices: Chemical reaction ; Catalyst
+Q: What does a catalyst do?
+A: Speeds up a reaction without being used up
+Also: speeds up a reaction ; lowers the activation energy
+Choices: Stops a reaction completely ; Becomes one of the products ; Adds mass to the products
+Why: A catalyst offers an easier pathway and comes out unchanged.
 
 Type: short
-Q: Losing electrons (oxidation) and gaining them (reduction), rusting and batteries. Which chemistry is this?
-A: Oxidation and reduction (redox)
-Choices: Catalyst ; Acids and bases
-
-Type: short
-Q: PH scale 0–14: below 7 acidic, 7 neutral (water), above 7 basic. Which chemistry is this?
-A: Acids and bases
-Choices: Metallic bond ; Atomic number
+Q: Lemon juice has a pH of about 2. How does that compare with pure water at pH 7?
+A: About 100,000 times more acidic
+Also: 100000 times ; 10^5 times
+Choices: About 5 times more acidic ; About 50 times more acidic ; About 3.5 times more acidic
+Why: Each pH step is a factor of 10, and five steps is 10⁵ = 100,000.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Metallic bond, States of matter, Mole, Chemical reaction).
-Model: Metallic bond: "Sea" of shared electrons, why metals conduct. States of matter: Solid, liquid, gas and plasma. Mole: 6.022 × 10²³ particles (Avogadro's number).
-
-Type: explain
-Q: Compare Metallic bond and States of matter. What is each one, and what is the key difference between them?
-Model: Metallic bond: "Sea" of shared electrons, why metals conduct. States of matter: Solid, liquid, gas and plasma.
-
-Type: explain
-Q: Compare Mole and Chemical reaction. What is each one, and what is the key difference between them?
-Model: Mole: 6.022 × 10²³ particles (Avogadro's number). Chemical reaction: Reactants rearrange into products, mass is conserved (Lavoisier).
+Q: Why do metals conduct electricity well while table salt crystals do not?
+Model: In a metal, the outer electrons are shared in a "sea" that flows freely through the whole solid, so they can carry a current. In a salt crystal, electrons are held tightly by the ions and the ions are locked in place, so no charge can move until the salt is melted or dissolved.
+Why: Conduction needs moving charges, and the metallic bond supplies them.

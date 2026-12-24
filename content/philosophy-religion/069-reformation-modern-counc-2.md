@@ -1,128 +1,95 @@
 ---
 id: reformation-modern-counc-2
-title: Council of Trent (1545-63), Wars of religion and Edict of Nantes
+title: Trent, wars of religion, revivals and Vatican I
 unit: reformation-modern-counc
 visuals: photo:Pilgrimage | map:France | links
 builds_on: reformation-modern-counc-1
 photo_from: church-history-ecumenical-counci/reformation-modern-counc-2
+sources: Council of Trent, Wikipedia => https://en.wikipedia.org/wiki/Council_of_Trent ;; Edict of Nantes, Wikipedia => https://en.wikipedia.org/wiki/Edict_of_Nantes ;; First Great Awakening, Wikipedia => https://en.wikipedia.org/wiki/First_Great_Awakening ;; First Vatican Council, Wikipedia => https://en.wikipedia.org/wiki/First_Vatican_Council
 ---
 
 ## Why it matters
 
-In this lesson: Council of Trent (1545-63), Wars of religion, Edict of Nantes, Puritans and Pilgrims, Great Awakening, Wesley and Methodism, Enlightenment and secularization and Vatican I (1869-70).
+In this lesson: the Council of Trent (1545-63), the wars of religion, the Edict of Nantes, Puritans and Pilgrims, the Great Awakening, Wesley and Methodism, the Enlightenment and secularization, and the First Vatican Council (1869-70).
+
+Between the Reformation and the modern world, Christians fought wars over religion, then gradually learned to live side by side. Modern ideas of religious toleration, evangelical revival and papal infallibility all took shape in these three centuries.
 
 ## The basic idea
 
-What did the Council of Trent decide? It reaffirmed Catholic doctrine on scripture and tradition, justification and the seven sacraments, and reformed seminaries.
+After the Reformation, Catholics and Protestants each consolidated their churches, fought, and then faced a new challenge from Enlightenment reason.
 
-What were the Wars of Religion? Conflicts from France's Huguenot wars (1562-98) to the Thirty Years' War (1618-48).
+The Catholic **Council of Trent** (1545-63) answered the reformers. It affirmed that scripture and tradition together carry authority, defined justification as involving both faith and works, confirmed the seven sacraments, and ordered seminaries to train priests.
 
-What was the Edict of Nantes (1598)? Henry IV granted French Huguenots limited toleration.
+The **wars of religion** followed, from the French Wars of Religion between Catholics and Huguenots (French Protestants, 1562-98) to the Thirty Years' War (1618-48), which devastated Germany. In France, King Henry IV, a former Huguenot who became Catholic, issued the **Edict of Nantes** (1598), granting Huguenots limited toleration; Louis XIV revoked it in 1685.
 
-Who were the Puritans? English Protestants who wanted to purify the Church of England and founded colonies in New England.
+In England, **Puritans** wanted to "purify" the Church of England of remaining Catholic practices. Some, the **Pilgrims**, separated from it entirely and sailed on the Mayflower in 1620 to found Plymouth Colony; larger Puritan migrations founded Massachusetts Bay from 1630.
 
-What was the Great Awakening? An 18th-century revival movement in the American colonies led by Edwards and Whitefield.
+In the 18th century, revival swept the Protestant world. The **Great Awakening** in the American colonies (1730s-40s) was led by preachers such as Jonathan Edwards and George Whitefield. In England, **John Wesley** began a movement stressing personal conversion, holiness and service to the poor, which became **Methodism**. Meanwhile the **Enlightenment** promoted reason, science and religious toleration, and **secularization** gradually reduced church authority over government, education and public life.
 
-What was Methodism? A revival movement led by John Wesley in 18th-century England stressing personal holiness and social outreach.
-
-How did the Enlightenment challenge the church? Reason, science and religious toleration reduced church authority in public life.
-
-What did the First Vatican Council define? Papal primacy and infallibility when the pope speaks ex cathedra on faith and morals.
+The Catholic response came at the **First Vatican Council** (1869-70), which defined papal primacy and papal infallibility: when the pope speaks ex cathedra, as pastor of the whole church, on faith and morals, he is preserved from error.
 
 ## How it works
 
-Council of Trent (1545-63): It defined Catholic identity against Protestantism.
+Church councils decide doctrine by vote, and the vote can tell a story.
 
-Wars of religion: Religion tangled with power politics.
-
-Edict of Nantes: Ended France's religious wars.
-
-Puritans and Pilgrims: Religious freedom for themselves.
-
-Great Awakening: Personal conversion over formality.
-
-Wesley and Methodism: Small groups built discipline.
-
-Enlightenment and secularization: Deism and criticism spread.
-
-Vatican I (1869-70): Answered liberalism and nationalism.
+Example: The infallibility vote. On July 18, 1870, the bishops at Vatican I voted on the constitution *Pastor aeternus*. The result was 533 in favour and 2 against. About 60 bishops who opposed defining infallibility at that time had left Rome the day before rather than vote no in the pope's presence. Of the votes cast, 533 / 535 is about 99.6 percent in favour. The next day, the Franco-Prussian War began; French troops guarding Rome were soon withdrawn, Italian forces took the city in September, and the council was suspended indefinitely.
 
 ## Watch out for
 
-Council of Trent (1545-63): Its reforms shaped Catholicism until Vatican II.
-
-Wars of religion: The Peace of Westphalia in 1648 settled borders and toleration.
-
-Edict of Nantes: Louis XIV revoked it in 1685.
-
-Puritans and Pilgrims: They were often intolerant of dissent.
-
-Great Awakening: Split churches into New Lights and Old Lights.
-
-Wesley and Methodism: It became a separate church after his death.
-
-Enlightenment and secularization: French Revolution confiscated church property.
-
-Vatican I (1869-70): Interrupted by the capture of Rome; some Catholics broke away as Old Catholics.
+Papal infallibility does not mean the pope never makes mistakes or never sins. In Catholic teaching it applies only to rare, solemn definitions on faith and morals made ex cathedra. It has been formally invoked only a few times, most clearly in 1950 for the Assumption of Mary.
 
 ## Questions
 
-Type: recall
-Q: What did the Council of Trent decide?
-A: It reaffirmed Catholic doctrine on scripture and tradition, justification and the seven sacraments, and reformed seminaries.
-Choices: Henry IV granted French Huguenots limited toleration. ; It allowed vernacular Mass, affirmed the laity's role, religious freedom and dialogue with other faiths.
-Why: It defined Catholic identity against Protestantism. Its reforms shaped Catholicism until Vatican II.
+Type: short
+Q: What did the Council of Trent say carries authority alongside scripture?
+A: Tradition
+Also: church tradition ; sacred tradition
+Choices: Reason ; The emperor ; Personal experience
+Why: Trent answered sola scriptura by affirming scripture and tradition together.
 
-Type: recall
-Q: What were the Wars of Religion?
-A: Conflicts from France's Huguenot wars (1562-98) to the Thirty Years' War (1618-48).
-Choices: Reason, science and religious toleration reduced church authority in public life. ; Luther refused to recant before Charles V and was outlawed.
-Why: Religion tangled with power politics. The Peace of Westphalia in 1648 settled borders and toleration.
+Type: short
+Q: Which war, from 1618 to 1648, devastated Germany?
+A: The Thirty Years' War
+Also: Thirty Years War
+Choices: The Hundred Years' War ; The Seven Years' War ; The French Wars of Religion
+Why: It began as a religious conflict and grew into a wider European war.
 
-Type: recall
-Q: What was the Edict of Nantes (1598)?
-A: Henry IV granted French Huguenots limited toleration.
-Choices: Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone. ; An 18th-century revival movement in the American colonies led by Edwards and Whitefield.
-Why: Ended France's religious wars. Louis XIV revoked it in 1685.
+Type: short
+Q: What did the Edict of Nantes grant in 1598?
+A: Limited toleration for Huguenots
+Also: toleration for French Protestants
+Choices: Independence for the Netherlands ; Catholicism as the only legal faith ; Freedom for the Jesuits
+Why: Henry IV granted it; Louis XIV revoked it in 1685.
 
-Type: recall
-Q: Who were the Puritans?
-A: English Protestants who wanted to purify the Church of England and founded colonies in New England.
-Choices: Radical reformers who practiced adult baptism and separation of church and state. ; Luther refused to recant before Charles V and was outlawed.
-Why: Religious freedom for themselves. They were often intolerant of dissent.
+Type: short
+Q: What did the Puritans want to do to the Church of England?
+A: Purify it of remaining Catholic practices
+Also: purify it ; reform it further
+Choices: Return it to Rome ; Abolish the Bible in English ; Make the king its priest
+Why: Some Puritans, the Pilgrims, separated entirely and sailed on the Mayflower in 1620.
 
-Type: recall
-Q: What was the Great Awakening?
-A: An 18th-century revival movement in the American colonies led by Edwards and Whitefield.
-Choices: It let German princes choose Lutheranism or Catholicism for their territories (cuius regio, eius religio). ; An order approved in 1540 under Ignatius Loyola, devoted to education, mission and papal obedience.
-Why: Personal conversion over formality. Split churches into New Lights and Old Lights.
+Type: short
+Q: Which preachers led the Great Awakening in the American colonies?
+A: Jonathan Edwards and George Whitefield
+Also: Edwards and Whitefield
+Choices: John Calvin and John Knox ; Martin Luther and Philip Melanchthon ; Ignatius of Loyola and Francis Xavier
+Why: Their preaching in the 1730s-40s sparked a wave of revival.
 
-Type: recall
-Q: What was Methodism?
-A: A revival movement led by John Wesley in 18th-century England stressing personal holiness and social outreach.
-Choices: English Protestants who wanted to purify the Church of England and founded colonies in New England. ; An 18th-century revival movement in the American colonies led by Edwards and Whitefield.
-Why: Small groups built discipline. It became a separate church after his death.
+Type: short
+Q: Which movement grew from John Wesley's preaching?
+A: Methodism
+Also: Methodists
+Choices: Presbyterianism ; Quakerism ; Anabaptism
+Why: Wesley stressed personal conversion, holiness and service to the poor.
 
-Type: recall
-Q: How did the Enlightenment challenge the church?
-A: Reason, science and religious toleration reduced church authority in public life.
-Choices: In Africa, Asia and Latin America, while declining in much of Europe. ; Scripture alone, faith alone and grace alone, with Christ alone and glory to God alone.
-Why: Deism and criticism spread. French Revolution confiscated church property.
-
-Type: recall
+Type: short
 Q: What did the First Vatican Council define?
-A: Papal primacy and infallibility when the pope speaks ex cathedra on faith and morals.
-Choices: A challenge to the sale of indulgences, launching the Reformation in Wittenberg. ; Conflicts from France's Huguenot wars (1562-98) to the Thirty Years' War (1618-48).
-Why: Answered liberalism and nationalism. Interrupted by the capture of Rome, some Catholics broke away as Old Catholics.
+A: Papal infallibility
+Also: papal primacy and infallibility
+Choices: The seven sacraments ; The Filioque ; Mass in the vernacular
+Why: Pastor aeternus (1870) defined that the pope is preserved from error when speaking ex cathedra.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Council of Trent (1545-63), Wars of religion, Edict of Nantes, Puritans and Pilgrims).
-Model: What did the Council of Trent decide? It reaffirmed Catholic doctrine on scripture and tradition, justification and the seven sacraments, and reformed seminaries. What were the Wars of Religion? Conflicts from France's Huguenot wars (1562-98) to the Thirty Years' War (1618-48). What was the Edict of Nantes (1598)? Henry IV granted French Huguenots limited toleration.
-
-Type: explain
-Q: Compare Council of Trent (1545-63) and Wars of religion. What is each one, and what is the key difference between them?
-Model: What did the Council of Trent decide? It reaffirmed Catholic doctrine on scripture and tradition, justification and the seven sacraments, and reformed seminaries. What were the Wars of Religion? Conflicts from France's Huguenot wars (1562-98) to the Thirty Years' War (1618-48).
-
-Type: explain
-Q: Compare Edict of Nantes and Puritans and Pilgrims. What is each one, and what is the key difference between them?
-Model: What was the Edict of Nantes (1598)? Henry IV granted French Huguenots limited toleration. Who were the Puritans? English Protestants who wanted to purify the Church of England and founded colonies in New England.
+Q: Why did the vote on papal infallibility pass 533 to 2 when many bishops had doubts?
+Model: Around 60 bishops who opposed defining infallibility at that time left Rome the day before the vote, so they would not have to vote against it in the pope's presence. That left mostly supporters in the hall, which is why the final count looked nearly unanimous.
+Why: The lopsided count hides the real debate that had gone on in the council.

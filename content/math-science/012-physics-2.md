@@ -1,80 +1,85 @@
 ---
 id: physics-2
-title: Entropy, Waves and Electromagnetic spectrum
+title: Waves, light and entropy
 unit: physics
 visuals: photo:Wave | links
 builds_on: physics-1
+sources: Electromagnetic spectrum, Wikipedia => https://en.wikipedia.org/wiki/Electromagnetic_spectrum ;; Speed of light, Wikipedia => https://en.wikipedia.org/wiki/Speed_of_light ;; Entropy, Wikipedia => https://en.wikipedia.org/wiki/Entropy ;; Special relativity, Wikipedia => https://en.wikipedia.org/wiki/Special_relativity
 ---
 
 ## Why it matters
 
-In this lesson: Entropy, Waves, Electromagnetic spectrum, Speed of light, Electricity, Magnetism, Special relativity and General relativity.
+In this lesson: waves, the electromagnetic spectrum, the speed of light, entropy and relativity.
+
+Your phone, microwave, Wi-Fi router and the X-ray at the dentist all use the same thing: electromagnetic waves of different lengths. And entropy explains why your coffee cools and why you can't unscramble an egg.
 
 ## The basic idea
 
-Entropy: Measure of disorder; why heat flows hot to cold and time has a direction.
+A wave carries energy from place to place without carrying matter along with it.
 
-Waves: Transfer energy: wavelength, frequency, amplitude; sound (mechanical) vs light (electromagnetic).
+Every wave has a **wavelength** (distance from one crest to the next), a **frequency** (how many crests pass each second, in hertz, Hz) and an **amplitude** (how tall the wave is). Sound is a mechanical wave: it needs air, water or a solid to travel through. Light is an electromagnetic wave and can cross empty space.
 
-Electromagnetic spectrum: Radio, microwave, infrared, visible light, ultraviolet, X-rays, gamma rays.
+The **electromagnetic spectrum** runs from long to short wavelengths: radio, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. Shorter waves carry more energy per packet, which is why UV causes sunburn and X-rays pass through skin.
 
-Speed of light: About 300,000 km/s; nothing with mass can reach it.
+All of these travel at the **speed of light** in a vacuum: exactly 299,792,458 m/s, about 300,000 km/s. Einstein's **special relativity** (1905) says this speed is the same for every observer, and nothing with mass can reach it. His **general relativity** (1915) explains gravity as the bending of space-time.
 
-## More to know
+**Entropy** measures how spread out energy is. In an isolated system it tends to increase, which is why heat flows from hot to cold, and never the other way on its own.
 
-Electricity: Flow of electrons; voltage (push), current (flow, amps), resistance (ohms); Ohm's law V = IR.
+## How it works
 
-Magnetism: Moving charges create magnetic fields; electricity and magnetism are one force (Maxwell).
+For any wave, speed = frequency × wavelength. Since light's speed is fixed, a higher frequency means a shorter wavelength.
 
-Special relativity: Time slows and length shrinks at high speeds; E = mc² (mass is energy).
+Example: An FM radio station broadcasts at 100 MHz, or 100,000,000 waves per second. Its wavelength is speed ÷ frequency: 300,000,000 m/s ÷ 100,000,000 Hz = 3 m. Each radio wave is about as long as a car. Now light from the Sun: the Sun is about 150 million km away, so the light takes 150,000,000 km ÷ 300,000 km/s = 500 seconds, about 8 minutes 20 seconds, to reach you. When you look at the Sun, you see it as it was 8 minutes ago.
 
-General relativity: Gravity is the curving of spacetime by mass; predicts black holes and gravitational waves.
+## Watch out for
+
+Sound is not an electromagnetic wave, so it does not travel at light speed and cannot cross space. Sound moves through air at about 343 m/s, nearly a million times slower than light. That gap is why you see lightning before you hear the thunder.
 
 ## Questions
 
 Type: short
-Q: Measure of disorder, why heat flows hot to cold and time has a direction. Which physic is this?
-A: Entropy
-Choices: Radioactivity ; Electricity
+Q: What is the distance from one wave crest to the next called?
+A: Wavelength
+Choices: Frequency ; Amplitude ; Period
+Why: Frequency counts crests per second; wavelength measures the gap between them.
 
 Type: short
-Q: Transfer energy: wavelength, frequency, amplitude, sound (mechanical) vs light (electromagnetic). Which physic is this?
-A: Waves
-Choices: Schrödinger's cat ; Newton's 2nd law
+Q: Which kind of electromagnetic wave has the longest wavelength?
+A: Radio waves
+Also: radio
+Choices: Gamma rays ; X-rays ; Visible light
+Why: Radio sits at the long end of the spectrum; gamma rays are at the short end.
 
 Type: short
-Q: Radio, microwave, infrared, visible light, ultraviolet, X-rays, gamma rays. Which physic is this?
-A: Electromagnetic spectrum
-Choices: Energy ; Dark matter and dark energy
+Q: Which kind of wave needs a material, such as air or water, to travel through?
+A: Sound
+Also: sound waves ; mechanical waves
+Choices: Light ; Radio waves ; X-rays
+Why: Sound is a vibration of matter, so it cannot cross empty space.
 
 Type: short
-Q: About 300,000 km/s, nothing with mass can reach it. Which physic is this?
-A: Speed of light
-Choices: Universal gravitation ; Dark matter and dark energy
+Q: A radio station broadcasts at 100 MHz. About how long is each wave?
+A: 3 m
+Also: 3 metres ; 3
+Choices: 30 cm ; 30 m ; 300 m
+Why: Wavelength = speed ÷ frequency = 300,000,000 ÷ 100,000,000 = 3 m.
 
 Type: short
-Q: Flow of electrons, voltage (push), current (flow, amps), resistance (ohms), Ohm's law V = IR. Which physic is this?
-A: Electricity
-Choices: Schrödinger's cat ; Big Bang
+Q: About how long does sunlight take to reach Earth?
+A: About 8 minutes
+Also: 8 minutes 20 seconds ; 500 seconds ; 8 minutes
+Choices: About 1 second ; About 1 hour ; About 1 day
+Why: 150 million km ÷ 300,000 km/s ≈ 500 seconds.
 
 Type: short
-Q: Time slows and length shrinks at high speeds, E = mc² (mass is energy). Which physic is this?
+Q: Which law says entropy in an isolated system tends to increase?
+A: The second law of thermodynamics
+Also: second law
+Choices: Newton's second law ; The first law of thermodynamics ; The law of universal gravitation
+Why: That tendency is why heat flows from hot to cold on its own.
+
+Type: short
+Q: Which theory, published by Einstein in 1905, says the speed of light is the same for every observer?
 A: Special relativity
-Choices: Black holes ; Schrödinger's cat
-
-Type: short
-Q: Gravity is the curving of spacetime by mass, predicts black holes and gravitational waves. Which physic is this?
-A: General relativity
-Choices: Absolute zero ; Quantum mechanics
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Entropy, Waves, Electromagnetic spectrum, Speed of light).
-Model: Entropy: Measure of disorder, why heat flows hot to cold and time has a direction. Waves: Transfer energy: wavelength, frequency, amplitude, sound (mechanical) vs light (electromagnetic). Electromagnetic spectrum: Radio, microwave, infrared, visible light, ultraviolet, X-rays, gamma rays.
-
-Type: explain
-Q: Compare Entropy and Waves. What is each one, and what is the key difference between them?
-Model: Entropy: Measure of disorder, why heat flows hot to cold and time has a direction. Waves: Transfer energy: wavelength, frequency, amplitude, sound (mechanical) vs light (electromagnetic).
-
-Type: explain
-Q: Compare Electromagnetic spectrum and Speed of light. What is each one, and what is the key difference between them?
-Model: Electromagnetic spectrum: Radio, microwave, infrared, visible light, ultraviolet, X-rays, gamma rays. Speed of light: About 300,000 km/s, nothing with mass can reach it.
+Choices: General relativity ; Quantum mechanics ; Thermodynamics
+Why: Special relativity came first; general relativity, about gravity, followed in 1915.

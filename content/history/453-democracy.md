@@ -5,50 +5,74 @@ when: 1828 | 1828 to today
 unit: compare
 visuals: photo:Reichstag building | links
 builds_on: glorious
+sources: The Third Wave (Huntington), Wikipedia => https://en.wikipedia.org/wiki/The_Third_Wave:_Democratization_in_the_Late_Twentieth_Century ;; Waves of democracy, Wikipedia => https://en.wikipedia.org/wiki/Waves_of_democracy ;; Carnation Revolution, Wikipedia => https://en.wikipedia.org/wiki/Carnation_Revolution ;; New Report: Global Freedom Declined for 20th Consecutive Year, Freedom House => https://freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025
 ---
 
 ## Why it matters
 
-Democracy has spread and retreated in waves. Knowing the pattern helps make sense of debates about democracy's future.
+In this lesson: Samuel Huntington's three waves, the reverse waves, why democracies take hold, the fall of Weimar Germany and today's democratic recession.
+
+Whether you can vote, protest or criticise your government depends on where and when you live. Democracy has spread and retreated in surges, and understanding that pattern helps you weigh warnings that it is in decline today.
 
 ## The basic idea
 
-Political scientist Samuel Huntington described three waves of democratisation: a long first wave from the 1820s, as voting rights spread in the US and Europe; a second after 1945, with defeated powers and new states; and a third from 1974, beginning with Portugal's Carnation Revolution and spreading through southern Europe, Latin America, eastern Europe, East Asia and South Africa. Each wave was followed by reversals, such as the fascist takeovers of the 1920s and 30s.
+Political scientist Samuel Huntington, in The Third Wave (1991), described democracy spreading in three **waves**, each followed by a **reverse wave**. The first, long wave ran from the 1820s, as voting rights spread in the United States and Europe. A reversal followed in the 1920s and 1930s, as fascists and military rulers seized power. The second wave came after 1945, with defeated Axis powers rebuilt as democracies and new states freed from empire, and was followed by coups across Latin America, Africa and Asia. The third wave began with Portugal's Carnation Revolution in April 1974 and spread through southern Europe, Latin America, East Asia, eastern Europe after 1989 and South Africa in 1994.
 
 ## How it works
 
-Democracies became more common where incomes and education rose, where elites agreed to compete peacefully, and where neighbours and international pressure supported them. Germany's Weimar Republic (1919-1933) shows how a democracy can collapse under economic crisis and political violence.
+Waves happen because countries influence each other. Democracies became more likely where incomes and education rose, where elites agreed to compete in elections rather than fight, and where neighbours and powerful outsiders supported them. Reversals came when economic crisis, political violence or great-power rivalry made strongmen look attractive. Germany's Weimar Republic (1919 to 1933) shows the danger: hyperinflation, the Depression and street violence helped the Nazis win enough votes for Hitler to be appointed chancellor and then dismantle democracy from inside.
 
-## Going deeper
+Example: Huntington counted democracies at the peaks and troughs. There were about 29 in 1922, but only 12 by 1942. Subtract 12 from 29 and 17 democracies, more than half, fell in twenty years. The second wave reached 36 in 1962 before falling back to about 30 in the mid-1970s. The third wave then pushed the count to about 59 by 1990, roughly double the 1970s low, with many more added after the Soviet Union collapsed.
 
-Since about 2006, watchdogs such as Freedom House have reported more countries declining than improving, a 'democratic recession', with elected leaders weakening courts and media. Historians debate whether this is a temporary dip or a lasting reversal.
+## Watch out for
 
-## In context
-
-Canada's democracy grew gradually, from responsible government in the 1840s to the vote for all adults by 1960. Further reading: Samuel Huntington, The Third Wave.
+Do not assume democracy only moves forward. Freedom House, which rates countries every year, reported in 2026 that global freedom had declined for a 20th straight year, with more countries getting worse than better. Today's threats rarely look like old coups: elected leaders often weaken courts, the press and election rules step by step. Historians debate whether this is a temporary dip or a new reverse wave. Canada's own democracy grew gradually, from responsible government in the 1840s to the vote for nearly all adults by 1960.
 
 ## Questions
-Type: short
-Q: Who described three waves of democratisation?
-A: Samuel Huntington
-Also: Huntington
-Choices: Francis Fukuyama ; Max Weber
-Why: Huntington's The Third Wave (1991) described the pattern.
 
 Type: short
-Q: Which 1974 revolution began the third wave?
+Q: Who described democracy spreading in three waves?
+A: Samuel Huntington
+Also: Huntington
+Choices: Crane Brinton ; Hannah Arendt ; Charles Tilly
+Why: His book The Third Wave appeared in 1991.
+
+Type: short
+Q: Which 1974 event began the third wave of democracy?
 A: Portugal's Carnation Revolution
-Also: Carnation Revolution ; Portugal
-Choices: The Iranian Revolution ; The fall of the Berlin Wall
-Why: A largely bloodless military coup ended Portugal's dictatorship.
+Also: Carnation Revolution ; Portugal's revolution
+Choices: The fall of the Berlin Wall ; The end of apartheid ; The Spanish Civil War
+Why: Spain and Greece also became democracies soon after.
+
+Type: short
+Q: What followed the first wave of democracy in the 1920s and 1930s?
+A: A reverse wave of fascist and military takeovers
+Also: reverse wave ; dictatorships
+Choices: A second wave in Asia ; Universal voting everywhere ; The end of monarchies
+Why: Italy, Germany, Spain and others abandoned democracy.
+
+Type: short
+Q: By Huntington's count, how many democracies fell between 1922 and 1942?
+A: About 17
+Also: 17 ; more than half
+Choices: About 2 ; About 29 ; About 50
+Why: The count dropped from about 29 to 12.
 
 Type: short
 Q: Which German democracy collapsed in 1933?
 A: The Weimar Republic
-Also: Weimar ; Weimar Republic
-Choices: The Holy Roman Empire ; The Federal Republic
-Why: Depression, political violence and elite choices brought Hitler to power.
+Also: Weimar
+Choices: The German Empire ; The Federal Republic ; The Holy Roman Empire
+Why: Economic crisis and political violence helped the Nazis take power.
+
+Type: short
+Q: How do democracies most often weaken today?
+A: Elected leaders gradually undermine courts, press and election rules
+Also: democratic backsliding ; gradual erosion by elected leaders
+Choices: Foreign armies invade them ; Kings reclaim their thrones ; Citizens vote to abolish elections
+Why: Freedom House has reported overall declines for 20 straight years.
 
 Type: explain
-Q: In two to four sentences of your own: waves of democracy. What happened, and why does it matter?
-Model: Political scientist Samuel Huntington described three waves of democratisation: a long first wave from the 1820s, as voting rights spread in the US and Europe; a second after 1945, with defeated powers and new states; and a third from 1974, beginning with Portugal's Carnation Revolution and spreading through southern Europe, Latin America, eastern Europe, East Asia and South Africa. Each wave was followed by reversals, such as the fascist takeovers of the 1920s and 30s.
+Q: Why has democracy spread in waves rather than steadily?
+Model: Countries influence one another, so when democracy succeeds in powerful or neighbouring states, and incomes and education rise, others follow in clusters. When economic crisis, violence or great-power rivalry strike, strongmen gain support across many countries at once, causing reverse waves like the 1920s and 1930s.
+Why: Strong answers explain both the surges and the reversals.

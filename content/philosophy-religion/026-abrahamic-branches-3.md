@@ -1,78 +1,83 @@
 ---
 id: abrahamic-branches-3
-title: Ibadi Islam, Ahmadiyya and Orthodox Judaism
+title: Ibadi Islam, Ahmadiyya and the movements and heritages of Judaism
 unit: abrahamic-branches
 visuals: cmap:Ibadi Islam ; Ahmadiyya ; Orthodox Judaism ; Conservative (Masorti) Judaism ; Reform Judaism ; Hasidic Judaism ; Ashkenazi / Sephardi / Mizrahi | map:Ukraine | links
 builds_on: abrahamic-branches-2
+sources: Alhambra Decree, Wikipedia => https://en.wikipedia.org/wiki/Alhambra_Decree ;; Ibadi Islam, Wikipedia => https://en.wikipedia.org/wiki/Ibadi_Islam ;; Ahmadiyya, Wikipedia => https://en.wikipedia.org/wiki/Ahmadiyya ;; Jewish religious movements, Wikipedia => https://en.wikipedia.org/wiki/Jewish_religious_movements
 ---
 
 ## Why it matters
 
 In this lesson: Ibadi Islam, Ahmadiyya, Orthodox Judaism, Conservative (Masorti) Judaism, Reform Judaism, Hasidic Judaism and Ashkenazi / Sephardi / Mizrahi.
 
+No religion is a single block. Within Islam and Judaism there are movements that differ in how strictly they keep religious law, and Jewish communities also differ by heritage. Knowing these terms helps you understand a synagogue's customs, a news story from Oman or Pakistan, or a friend's family traditions.
+
 ## The basic idea
 
-Ibadi Islam: Oldest surviving branch outside Sunni and Shia.
+Two kinds of difference are covered here: movements, which differ in belief and practice, and heritages, which come from where a community's ancestors lived.
 
-Ahmadiyya: 19th-century movement; many Muslims don't consider it Islamic.
+In Islam, **Ibadi Islam** is the oldest surviving branch outside Sunni and Shia, dating to the first century of Islam. Today it is found mostly in Oman, where many citizens follow it, and in small communities in North Africa. The **Ahmadiyya** movement was founded in 1889 in Punjab by Mirza Ghulam Ahmad. Ahmadis consider themselves Muslims, but many other Muslims do not accept them as such, and in Pakistan a 1974 constitutional amendment declared them non-Muslim.
 
-Orthodox Judaism: Strict observance of Jewish law; includes Haredi (ultra-Orthodox).
+In Judaism, the main movements differ over how Jewish law, halakha, applies today. **Orthodox Judaism** holds that the law is binding and observes it strictly; it includes the Haredi, or ultra-Orthodox. **Hasidic Judaism**, a Haredi movement, began in the 18th century in what is now Ukraine with the Baal Shem Tov; it stresses joyful, mystical devotion and follows spiritual leaders called rebbes. **Conservative Judaism**, called **Masorti** outside North America, sees the law as binding but able to develop over history. **Reform Judaism**, which began in 19th-century Germany, treats the law as guidance that individuals may adapt.
 
-Conservative (Masorti) Judaism: Law adapts with history.
+The heritages are **Ashkenazi**, from Central and Eastern Europe; **Sephardi**, from Spain and Portugal; and **Mizrahi**, from the Middle East and North Africa.
 
-## More to know
+## How it works
 
-Reform Judaism: Liberal; law as guidance rather than binding.
+Movement and heritage are separate. An Ashkenazi Jew might be Reform or Orthodox; a Sephardi family might keep its own prayer melodies and holiday foods whatever movement it joins.
 
-Hasidic Judaism: Mystical joyful piety led by rebbes; started in 18th-century Ukraine.
+Example: In 1492 Spain's monarchs Ferdinand and Isabella issued the Alhambra Decree, ordering all Jews to convert or leave. Tens of thousands left for Portugal, North Africa, Italy and the Ottoman Empire, carrying Sephardi traditions and the Ladino language with them. In 2015 Spain passed a law offering citizenship to descendants of those expelled, 2015 - 1492 = 523 years later.
 
-Ashkenazi / Sephardi / Mizrahi: Central-Eastern European, Iberian, and Middle Eastern Jewish heritage.
+## Watch out for
+
+"Orthodox" means different things in different religions. Orthodox Judaism and Eastern Orthodox Christianity are unrelated; the word simply means "right belief" and is used by both.
 
 ## Questions
 
 Type: short
-Q: Oldest surviving branch outside Sunni and Shia. Which abrahamic branch is this?
-A: Ibadi Islam
-Choices: Methodism ; Calvinism / Reformed / Presbyterian
+Q: In which country do many citizens follow Ibadi Islam?
+A: Oman
+Choices: Iran ; Morocco ; Pakistan
+Why: Oman is the only country where Ibadi Islam is a leading tradition.
 
 Type: short
-Q: 19th-century movement, many Muslims don't consider it Islamic. Which abrahamic branch is this?
-A: Ahmadiyya
-Choices: Calvinism / Reformed / Presbyterian ; Reform Judaism
+Q: Who founded the Ahmadiyya movement in 1889?
+A: Mirza Ghulam Ahmad
+Choices: Bahá'u'lláh ; Muhammad Ali Jinnah ; Al-Ghazali
+Why: He founded the movement in Qadian, Punjab.
 
 Type: short
-Q: Strict observance of Jewish law, includes Haredi (ultra-Orthodox). Which abrahamic branch is this?
+Q: Which Jewish movement holds that the law is binding and observes it strictly?
 A: Orthodox Judaism
-Choices: Ahmadiyya ; Conservative (Masorti) Judaism
+Choices: Reform Judaism ; Conservative Judaism ; Reconstructionist Judaism
+Why: Orthodox Judaism includes Modern Orthodox and Haredi communities.
 
 Type: short
-Q: Law adapts with history. Which abrahamic branch is this?
-A: Conservative (Masorti) Judaism
-Choices: Methodism ; Shia Islam
-
-Type: short
-Q: Liberal, law as guidance rather than binding. Which abrahamic branch is this?
+Q: Which Jewish movement treats religious law as guidance rather than binding rules?
 A: Reform Judaism
-Choices: Orthodox Judaism ; Catholicism
+Choices: Orthodox Judaism ; Hasidic Judaism ; Conservative Judaism
+Why: Reform Judaism began in 19th-century Germany.
 
 Type: short
-Q: Mystical joyful piety led by rebbes, started in 18th-century Ukraine. Which abrahamic branch is this?
-A: Hasidic Judaism
-Choices: Protestantism ; Eastern Orthodoxy
+Q: What is Conservative Judaism called outside North America?
+A: Masorti
+Choices: Haredi ; Hasidic ; Mizrahi
+Why: Masorti means "traditional" in Hebrew.
 
 Type: short
-Q: Central-Eastern European, Iberian, and Middle Eastern Jewish heritage. Which abrahamic branch is this?
-A: Ashkenazi / Sephardi / Mizrahi
-Choices: Ahmadiyya ; Oriental Orthodoxy
+Q: Who founded Hasidic Judaism?
+A: The Baal Shem Tov
+Choices: Maimonides ; Moses Mendelssohn ; Rashi
+Why: He taught joyful devotion in 18th-century Eastern Europe.
+
+Type: short
+Q: Jews whose ancestors lived in Spain and Portugal are called what?
+A: Sephardi
+Choices: Ashkenazi ; Mizrahi ; Hasidic
+Why: Sepharad is the Hebrew name for the Iberian Peninsula.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ibadi Islam, Ahmadiyya, Orthodox Judaism, Conservative (Masorti) Judaism).
-Model: Ibadi Islam: Oldest surviving branch outside Sunni and Shia. Ahmadiyya: 19th-century movement, many Muslims don't consider it Islamic. Orthodox Judaism: Strict observance of Jewish law, includes Haredi (ultra-Orthodox).
-
-Type: explain
-Q: Compare Ibadi Islam and Ahmadiyya. What is each one, and what is the key difference between them?
-Model: Ibadi Islam: Oldest surviving branch outside Sunni and Shia. Ahmadiyya: 19th-century movement, many Muslims don't consider it Islamic.
-
-Type: explain
-Q: Compare Orthodox Judaism and Conservative (Masorti) Judaism. What is each one, and what is the key difference between them?
-Model: Orthodox Judaism: Strict observance of Jewish law, includes Haredi (ultra-Orthodox). Conservative (Masorti) Judaism: Law adapts with history.
+Q: Why can a Jewish person be both Ashkenazi and Reform, or both Sephardi and Orthodox?
+Model: Ashkenazi, Sephardi and Mizrahi describe heritage, meaning where a family's ancestors lived, while Orthodox, Conservative and Reform describe how a person approaches Jewish law today. Because one is about ancestry and the other about religious practice, any heritage can combine with any movement.
+Why: The two sets of labels answer different questions.

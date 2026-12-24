@@ -1,115 +1,83 @@
 ---
 id: concepts-that-unlock-eve-2
-title: Energy conservation, Entropy (deep dive) and Speed of light (deep dive)
+title: Energy, entropy, light and moving plates
 unit: concepts-that-unlock-eve
 visuals: photo:Energy conservation | links
 builds_on: concepts-that-unlock-eve-1
+sources: Conservation of energy, Wikipedia => https://en.wikipedia.org/wiki/Conservation_of_energy ;; Second law of thermodynamics, Wikipedia => https://en.wikipedia.org/wiki/Second_law_of_thermodynamics ;; Time dilation, Wikipedia => https://en.wikipedia.org/wiki/Time_dilation ;; Plate tectonics, Wikipedia => https://en.wikipedia.org/wiki/Plate_tectonics
 ---
 
 ## Why it matters
 
-In this lesson: Energy conservation, Entropy (deep dive), Speed of light (deep dive), Relativity, Quantum uncertainty, Periodic table logic and Plate tectonics.
+In this lesson: energy conservation, entropy, the speed of light and relativity, quantum uncertainty, the logic of the periodic table and plate tectonics.
+
+These are the rules underneath almost every other science lesson. They explain why no machine runs forever, why GPS satellites need relativity, and why British Columbia gets earthquakes while Saskatchewan rarely does.
 
 ## The basic idea
 
-What does conservation of energy say? Energy cannot be created or destroyed, only transformed.
+Energy is never created or destroyed, only changed from one form to another, and each change spreads some of it out as heat.
 
-What is entropy? A measure of disorder; isolated systems tend to increase entropy.
+**Conservation of energy** (the first law of thermodynamics) means the total energy in a closed system stays fixed. A falling ball trades height energy (potential) for speed energy (kinetic). **Entropy** (the second law) says that in every real change some energy spreads out as low-grade heat that can't easily do useful work. That is why no engine is 100% efficient and why perpetual motion machines are impossible.
 
-Why is the speed of light special? Nothing with mass can reach it, and it is the same for all observers.
+The **speed of light**, 299,792,458 m/s, is the same for every observer, however fast they move. Einstein's relativity follows from that: moving clocks run slow, and mass and energy are equivalent (E = mc²). GPS satellites' clocks drift by about 38 microseconds a day compared with clocks on the ground, and the system corrects for it; without the correction, positions would drift by kilometres each day.
 
-What does E equals mc squared mean? Mass and energy are equivalent; a little mass is a huge energy.
-
-What does the uncertainty principle say? Position and momentum cannot both be known exactly.
-
-How is the periodic table organized? By atomic number, with columns sharing chemical behavior.
-
-How does plate tectonics explain earthquakes? Plates move and stick at boundaries, releasing energy suddenly.
+**Quantum uncertainty** says a particle's position and momentum can't both be known exactly. The **periodic table** is ordered by proton number, and its columns group elements with the same number of outer electrons, which is why they react alike.
 
 ## How it works
 
-Energy conservation: Total stays constant in closed systems.
+**Plate tectonics** explains earthquakes and mountains. Earth's outer shell is broken into plates that move a few centimetres a year, about as fast as fingernails grow. Where plates grind past or under each other, they stick, build up strain and then slip suddenly. Off British Columbia, the Juan de Fuca plate slides under North America, which is why the coast faces a risk of very large earthquakes.
 
-Entropy (deep dive): Many disordered states outnumber ordered ones.
-
-Speed of light (deep dive): Relativity builds on this.
-
-Relativity: C squared is enormous.
-
-Quantum uncertainty: Nature of waves limits knowledge.
-
-Periodic table logic: Valence electrons set properties.
-
-Plate tectonics: Strain builds until slip.
+Example: A roller coaster car starts at rest at the top of a 50 m drop. Ignoring friction, all its potential energy (mgh) becomes kinetic energy (½mv²) at the bottom. Mass cancels: gh = ½v², so v = √(2gh) = √(2 × 9.8 × 50) = √980 ≈ 31.3 m/s. Multiply by 3.6 to get km/h: about 113 km/h. Real coasters lose some energy to friction and air resistance, turned into heat, so they reach a bit less. That loss is entropy at work.
 
 ## Watch out for
 
-Energy conservation: Accounting for heat losses is tricky.
-
-Entropy (deep dive): Local decreases need energy input.
-
-Speed of light (deep dive): Time dilation follows.
-
-Relativity: Nuclear reactions convert small mass.
-
-Quantum uncertainty: It is not just a measurement flaw.
-
-Periodic table logic: Transition metals vary less predictably.
-
-Plate tectonics: Predicting timing is not possible.
+"Energy is conserved" does not mean energy can't be wasted. The total stays the same, but useful energy turns into spread-out heat. When people talk about "saving energy," they mean saving useful, concentrated energy, the kind entropy steadily degrades.
 
 ## Questions
 
-Type: recall
-Q: What does conservation of energy say?
-A: Energy cannot be created or destroyed, only transformed.
-Choices: They represent unknowns so one rule fits many cases. ; Every integer factors uniquely into primes, and cryptography relies on factoring being hard.
-Why: Total stays constant in closed systems. Accounting for heat losses is tricky.
+Type: short
+Q: Which law says energy can't be created or destroyed?
+A: The first law of thermodynamics
+Also: conservation of energy ; first law
+Choices: The second law of thermodynamics ; Newton's third law ; The law of universal gravitation
+Why: The first law is conservation of energy; the second is about entropy.
 
-Type: recall
-Q: What is entropy?
-A: A measure of disorder, isolated systems tend to increase entropy.
-Choices: Plates move and stick at boundaries, releasing energy suddenly. ; Every integer factors uniquely into primes, and cryptography relies on factoring being hard.
-Why: Many disordered states outnumber ordered ones. Local decreases need energy input.
+Type: short
+Q: Why is a perpetual motion machine impossible?
+A: Some energy always spreads out as heat
+Also: entropy ; the second law of thermodynamics ; friction losses
+Choices: Machines run out of mass ; Gravity eventually stops all motion ; Energy can be destroyed
+Why: The second law says every real process loses some useful energy as heat.
 
-Type: recall
-Q: Why is the speed of light special?
-A: Nothing with mass can reach it, and it is the same for all observers.
-Choices: Fossils, DNA similarity, anatomy and observed changes. ; A measure of disorder, isolated systems tend to increase entropy.
-Why: Relativity builds on this. Time dilation follows.
+Type: short
+Q: Ignoring friction, how fast is a coaster going at the bottom of a 20 m drop (g = 9.8 m/s²)?
+A: About 19.8 m/s
+Also: 19.8 m/s ; about 20 m/s ; 19.8
+Choices: About 9.8 m/s ; About 196 m/s ; About 39.2 m/s
+Why: v = √(2 × 9.8 × 20) = √392 ≈ 19.8 m/s.
 
-Type: recall
-Q: What does E equals mc squared mean?
-A: Mass and energy are equivalent, a little mass is a huge energy.
-Choices: By atomic number, with columns sharing chemical behavior. ; With skew or outliers, such as incomes.
-Why: C squared is enormous. Nuclear reactions convert small mass.
+Type: short
+Q: About how much do GPS satellite clocks drift per day, relative to ground clocks, because of relativity?
+A: About 38 microseconds
+Also: 38 microseconds ; 38 μs
+Choices: About 38 seconds ; About 38 nanoseconds ; About 38 minutes
+Why: Tiny as it is, uncorrected it would shift positions by kilometres per day.
 
-Type: recall
-Q: What does the uncertainty principle say?
-A: Position and momentum cannot both be known exactly.
-Choices: In a right triangle, a squared plus b squared equals c squared. ; Carbon dioxide plus water plus light yields glucose plus oxygen.
-Why: Nature of waves limits knowledge. It is not just a measurement flaw.
+Type: short
+Q: Why do elements in the same column of the periodic table react alike?
+A: They have the same number of outer electrons
+Also: same outer electrons ; same valence electrons
+Choices: They have the same mass ; They were discovered together ; They have the same number of neutrons
+Why: Chemical behaviour depends mostly on the outermost electrons.
 
-Type: recall
-Q: How is the periodic table organized?
-A: By atomic number, with columns sharing chemical behavior.
-Choices: Energy cannot be created or destroyed, only transformed. ; Quantity increases by a constant percentage each period, so growth accelerates.
-Why: Valence electrons set properties. Transition metals vary less predictably.
-
-Type: recall
-Q: How does plate tectonics explain earthquakes?
-A: Plates move and stick at boundaries, releasing energy suddenly.
-Choices: The instantaneous rate of change of a function. ; Every integer factors uniquely into primes, and cryptography relies on factoring being hard.
-Why: Strain builds until slip. Predicting timing is not possible.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Energy conservation, Entropy (deep dive), Speed of light (deep dive), Relativity).
-Model: What does conservation of energy say? Energy cannot be created or destroyed, only transformed. What is entropy? A measure of disorder, isolated systems tend to increase entropy. Why is the speed of light special? Nothing with mass can reach it, and it is the same for all observers.
+Type: short
+Q: About how fast do tectonic plates move?
+A: A few centimetres a year
+Also: a few cm per year ; 2 to 10 cm a year
+Choices: A few metres a year ; A few kilometres a year ; A few millimetres a century
+Why: That is roughly the speed your fingernails grow.
 
 Type: explain
-Q: Compare Energy conservation and Entropy (deep dive). What is each one, and what is the key difference between them?
-Model: What does conservation of energy say? Energy cannot be created or destroyed, only transformed. What is entropy? A measure of disorder, isolated systems tend to increase entropy.
-
-Type: explain
-Q: Compare Speed of light (deep dive) and Relativity. What is each one, and what is the key difference between them?
-Model: Why is the speed of light special? Nothing with mass can reach it, and it is the same for all observers. What does E equals mc squared mean? Mass and energy are equivalent, a little mass is a huge energy.
+Q: Why does coastal British Columbia face a much higher earthquake risk than Saskatchewan?
+Model: BC sits where the Juan de Fuca plate is sliding under the North American plate, and the plates stick, build up strain and release it suddenly as earthquakes. Saskatchewan is in the stable interior of the North American plate, far from any boundary.
+Why: Most earthquakes happen at plate boundaries, where moving plates lock and slip.

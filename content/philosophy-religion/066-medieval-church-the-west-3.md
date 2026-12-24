@@ -1,133 +1,89 @@
 ---
 id: medieval-church-the-west-3
-title: Medieval Inquisition, First Council of Lyon (1245) and Second Council of Lyon (1274)
+title: Inquisition, Avignon and the age of three popes
 unit: medieval-church-the-west
 visuals: photo:Medieval Inquisition | map:France | links
 builds_on: medieval-church-the-west-2
 photo_from: church-history-ecumenical-counci/medieval-church-the-west-3
+sources: Western Schism, Wikipedia => https://en.wikipedia.org/wiki/Western_Schism ;; Avignon Papacy, Wikipedia => https://en.wikipedia.org/wiki/Avignon_Papacy ;; Council of Constance, Wikipedia => https://en.wikipedia.org/wiki/Council_of_Constance ;; Council of Vienne, Wikipedia => https://en.wikipedia.org/wiki/Council_of_Vienne
 ---
 
 ## Why it matters
 
-In this lesson: Medieval Inquisition, First Council of Lyon (1245), Second Council of Lyon (1274), Council of Vienne (1311-12), Avignon papacy, Western Schism, Wycliffe and Hus and Council of Constance (1414-18).
+In this lesson: the Medieval Inquisition, the First Council of Lyon (1245), the Second Council of Lyon (1274), the Council of Vienne (1311-12), the Avignon papacy, the Western Schism, Wycliffe and Hus, and the Council of Constance (1414-18).
+
+In about two centuries, the Western church went from deposing emperors to having three rival popes at once. These crises weakened papal prestige and fed the calls for reform that later led to the Reformation.
 
 ## The basic idea
 
-What was the medieval Inquisition? Church courts begun in the 1230s to find and judge heresy, using torture from 1252.
+The papacy's power peaked in the 13th century and then fell into crisis in the 14th, as kings grew stronger and critics questioned church wealth and authority.
 
-What did the First Council of Lyon (1245) do? It deposed Emperor Frederick II and organized a crusade.
+From the 1230s, popes set up the **Medieval Inquisition**, church courts that sought out and tried people accused of heresy, often staffed by Dominican and Franciscan friars. In 1252 Pope Innocent IV's bull *Ad extirpanda* authorized the use of torture in questioning. The **First Council of Lyon** (1245) declared Emperor Frederick II deposed and planned a crusade. The **Second Council of Lyon** (1274) proclaimed a reunion with the Greek church, which collapsed within a few years, and created the conclave, in which cardinals are locked in until they elect a pope.
 
-What did the Second Council of Lyon (1274) attempt? Reunion with the Greek church and the establishment of papal election rules.
+Then French power took over. The **Council of Vienne** (1311-12) suppressed the Knights Templar under heavy pressure from King Philip IV of France, who had arrested the order's members in 1307. During the **Avignon papacy** (1309-77), seven popes in a row, all French, lived in Avignon rather than Rome.
 
-What did the Council of Vienne do? It suppressed the Knights Templar at the urging of Philip IV of France.
-
-What was the Avignon papacy (1309-77)? Seven popes lived in Avignon under French influence instead of Rome.
-
-What was the Western Schism (1378-1417)? Rival popes in Rome and Avignon (later Pisa) split Europe's loyalty.
-
-What did John Wycliffe and Jan Hus teach? They criticized church wealth and papal authority and championed scripture; Hus was burned at Constance in 1415.
-
-What did the Council of Constance do? It ended the Western Schism by electing Martin V and condemned Wycliffe and Hus.
+Soon after the papacy returned to Rome, a disputed election in 1378 produced the **Western Schism**: rival popes in Rome and Avignon, each backed by different kingdoms. Critics grew bolder. **John Wycliffe** in England and **Jan Hus** in Bohemia attacked church wealth and papal power and stressed the authority of scripture; Wycliffe's followers produced the first complete Bible in English. The **Council of Constance** ended the schism in 1417 by electing Martin V, and it condemned Wycliffe's teachings and Hus, who was burned at the stake in 1415 despite a promise of safe conduct.
 
 ## How it works
 
-Medieval Inquisition: Pope Gregory IX formalized it.
+The schism grew worse before it was fixed, because each attempted solution created a new pope.
 
-First Council of Lyon (1245): Innocent IV fled imperial forces to Lyon.
-
-Second Council of Lyon (1274): Byzantium sought help against enemies.
-
-Council of Vienne (1311-12): Philip wanted their wealth.
-
-Avignon papacy: Rome was unsafe and the French king was powerful.
-
-Western Schism: Disputed election after Gregory XI's return to Rome.
-
-Wycliffe and Hus: Early reformers anticipated Luther.
-
-Council of Constance (1414-18): Decree Haec Sancta asserted conciliar authority.
+Example: Three popes at once. In 1409, cardinals from both sides met at Pisa, deposed the Roman and Avignon popes, and elected Alexander V. Neither rival stepped down, so Europe now had three popes. At Constance, the Pisan pope John XXIII was deposed, Gregory XII of Rome resigned, and Benedict XIII of Avignon was deposed, though he refused to accept it until his death. Martin V's election in November 1417 ended a schism that had lasted 1417 - 1378 = 39 years.
 
 ## Watch out for
 
-Medieval Inquisition: Reputation for brutality is partly deserved, partly exaggerated.
-
-First Council of Lyon (1245): Showed the peak of papal-imperial conflict.
-
-Second Council of Lyon (1274): Union was repudiated in the East after 1282.
-
-Council of Vienne (1311-12): Templar leaders were burned, including Jacques de Molay in 1314.
-
-Avignon papacy: Critics called it the Babylonian captivity.
-
-Western Schism: Damaged papal prestige and fueled conciliarism.
-
-Wycliffe and Hus: Hus's death sparked the Hussite wars.
-
-Council of Constance (1414-18): Popes later rejected conciliarism.
+The Medieval Inquisition is different from the Spanish Inquisition. The medieval courts were set up by popes from the 1230s against movements such as the Cathars; the Spanish Inquisition, created in 1478, was controlled by the Spanish crown.
 
 ## Questions
 
-Type: recall
-Q: What was the medieval Inquisition?
-A: Church courts begun in the 1230s to find and judge heresy, using torture from 1252.
-Choices: A royal-controlled tribunal from 1478 that investigated conversos and later Protestants. ; Papal legate Cardinal Humbert and Patriarch Cerularius excommunicated each other, a landmark in the East-West split.
-Why: Pope Gregory IX formalized it. Reputation for brutality is partly deserved, partly exaggerated.
+Type: short
+Q: Which 1252 bull authorized torture in inquisitorial questioning?
+A: Ad extirpanda
+Choices: Unam sanctam ; Exsurge Domine ; Licet ab initio
+Why: Pope Innocent IV issued Ad extirpanda; Exsurge Domine (1520) targeted Luther.
 
-Type: recall
-Q: What did the First Council of Lyon (1245) do?
-A: It deposed Emperor Frederick II and organized a crusade.
-Choices: The first Western general council, it confirmed the Concordat of Worms and banned simony and clerical marriage. ; Reunion with the Greek church and the establishment of papal election rules.
-Why: Innocent IV fled imperial forces to Lyon. Showed the peak of papal-imperial conflict.
+Type: short
+Q: Which emperor did the First Council of Lyon declare deposed?
+A: Frederick II
+Also: Emperor Frederick II
+Choices: Henry IV ; Charlemagne ; Charles V
+Why: Innocent IV and the council declared Frederick II deposed in 1245.
 
-Type: recall
-Q: What did the Second Council of Lyon (1274) attempt?
-A: Reunion with the Greek church and the establishment of papal election rules.
-Choices: Church courts begun in the 1230s to find and judge heresy, using torture from 1252. ; It reached a short-lived union with the Greeks (1439) and others, while Basel's conciliar faction broke with the pope.
-Why: Byzantium sought help against enemies. Union was repudiated in the East after 1282.
+Type: short
+Q: What lasting procedure for electing popes did the Second Council of Lyon create?
+A: The conclave
+Also: conclave ; locking cardinals in until they elect
+Choices: The two-thirds rule ; Election by the emperor ; Election by all bishops
+Why: The two-thirds rule came in 1179; Lyon II added the locked-in conclave in 1274.
 
-Type: recall
-Q: What did the Council of Vienne do?
-A: It suppressed the Knights Templar at the urging of Philip IV of France.
-Choices: Papal legate Cardinal Humbert and Patriarch Cerularius excommunicated each other, a landmark in the East-West split. ; It deposed Photius, Catholics count it as the eighth ecumenical council, while Orthodox reject it.
-Why: Philip wanted their wealth. Templar leaders were burned, including Jacques de Molay in 1314.
+Type: short
+Q: Which order did the Council of Vienne suppress?
+A: The Knights Templar
+Also: Templars
+Choices: The Franciscans ; The Knights Hospitaller ; The Dominicans
+Why: King Philip IV of France pressed hard for the Templars' suppression.
 
-Type: recall
-Q: What was the Avignon papacy (1309-77)?
-A: Seven popes lived in Avignon under French influence instead of Rome.
-Choices: Reunion with the Greek church and the establishment of papal election rules. ; His Summa Theologiae synthesized Aristotle with Christian doctrine.
-Why: Rome was unsafe and the French king was powerful. Critics called it the Babylonian captivity.
+Type: short
+Q: Where did the popes live from 1309 to 1377?
+A: Avignon
+Choices: Paris ; Lyon ; Constance
+Why: Seven French popes lived in Avignon, under strong French influence.
 
-Type: recall
-Q: What was the Western Schism (1378-1417)?
-A: Rival popes in Rome and Avignon (later Pisa) split Europe's loyalty.
-Choices: Seven popes lived in Avignon under French influence instead of Rome. ; He founded the Franciscans (approved 1209-10), embracing poverty and simple preaching.
-Why: Disputed election after Gregory XI's return to Rome. Damaged papal prestige and fueled conciliarism.
+Type: short
+Q: Which reformer was burned at Constance in 1415?
+A: Jan Hus
+Also: Hus ; John Hus
+Choices: John Wycliffe ; Martin Luther ; Girolamo Savonarola
+Why: Wycliffe had died in 1384; the council condemned his teachings and later had his remains dug up and burned.
 
-Type: recall
-Q: What did John Wycliffe and Jan Hus teach?
-A: They criticized church wealth and papal authority and championed scripture, Hus was burned at Constance in 1415.
-Choices: Rival popes in Rome and Avignon (later Pisa) split Europe's loyalty. ; He founded the Franciscans (approved 1209-10), embracing poverty and simple preaching.
-Why: Early reformers anticipated Luther. Hus's death sparked the Hussite wars.
-
-Type: recall
-Q: What did the Council of Constance do?
-A: It ended the Western Schism by electing Martin V and condemned Wycliffe and Hus.
-Choices: It addressed reform and condemned conciliarism, ending as Luther began. ; Its first clause guaranteed the freedom of the English church, after King John's quarrel with Innocent III.
-Why: Decree Haec Sancta asserted conciliar authority. Popes later rejected conciliarism.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Medieval Inquisition, First Council of Lyon (1245), Second Council of Lyon (1274), Council of Vienne (1311-12)).
-Model: What was the medieval Inquisition? Church courts begun in the 1230s to find and judge heresy, using torture from 1252. What did the First Council of Lyon (1245) do? It deposed Emperor Frederick II and organized a crusade. What did the Second Council of Lyon (1274) attempt? Reunion with the Greek church and the establishment of papal election rules.
+Type: short
+Q: How did the Council of Constance end the Western Schism?
+A: By electing Martin V
+Also: electing Martin V ; Martin V
+Choices: By moving the papacy to Avignon ; By letting each kingdom keep its own pope ; By abolishing the papacy for ten years
+Why: After removing the three rival claimants, the council elected Martin V in 1417.
 
 Type: explain
-Q: Compare Medieval Inquisition and First Council of Lyon (1245). What is each one, and what is the key difference between them?
-Model: What was the medieval Inquisition? Church courts begun in the 1230s to find and judge heresy, using torture from 1252. What did the First Council of Lyon (1245) do? It deposed Emperor Frederick II and organized a crusade.
-
-Type: explain
-Q: Compare Second Council of Lyon (1274) and Council of Vienne (1311-12). What is each one, and what is the key difference between them?
-Model: What did the Second Council of Lyon (1274) attempt? Reunion with the Greek church and the establishment of papal election rules. What did the Council of Vienne do? It suppressed the Knights Templar at the urging of Philip IV of France.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: First Council of Lyon (1245) ; Medieval Inquisition ; Second Council of Lyon (1274) ; Avignon papacy ; Western Schism
-Why: First Council of Lyon (1245): 1245. Medieval Inquisition: 1252. Second Council of Lyon (1274): 1274. Avignon papacy: 1309. Western Schism: 1378.
+Q: Why did the Council of Pisa in 1409 make the Western Schism worse instead of ending it?
+Model: Pisa deposed the Roman and Avignon popes and elected a new one, Alexander V, but neither rival accepted the council's authority or stepped down. So instead of one pope, Europe had three, and the problem was solved only at Constance, where all three claimants were removed.
+Why: A council's decision only works if the parties accept its authority.

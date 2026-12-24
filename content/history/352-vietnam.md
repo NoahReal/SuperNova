@@ -5,48 +5,80 @@ when: 1955 | 1945-1975
 unit: century
 visuals: photo:Cu Chi tunnels | map:Vietnam ; Laos ; Cambodia | links
 builds_on: cold
+sources: Vietnam War, Wikipedia => https://en.wikipedia.org/wiki/Vietnam_War ;; Tet Offensive, Wikipedia => https://en.wikipedia.org/wiki/Tet_Offensive ;; Geneva Conference (1954), Wikipedia => https://en.wikipedia.org/wiki/Geneva_Conference_(1954) ;; Fall of Saigon, Wikipedia => https://en.wikipedia.org/wiki/Fall_of_Saigon
 ---
 
 ## Why it matters
 
-The Vietnam War was the longest US war of the Cold War era. It divided American society and showed the limits of military power.
+In this lesson: the defeat of France, the split at the 17th parallel, American escalation, the Tet Offensive and the fall of Saigon.
+
+The Vietnam War was the longest war of the Cold War era and the first that television brought into people's living rooms. It divided American society, sent thousands of young Americans to Canada, and taught a superpower that firepower alone cannot win a war against a determined movement with local support.
 
 ## The basic idea
 
-After defeating France in 1954, Vietnam was divided into a communist North led by Ho Chi Minh and an anti-communist South backed by the United States. Communist guerrillas, the Viet Cong, fought to unify the country. The US sent combat troops from 1965, over 500,000 by 1968. The US withdrew in 1973, and North Vietnam took Saigon in 1975.
+The war was both a fight for national independence and a Cold War struggle. Ho Chi Minh, a communist and nationalist, declared Vietnam independent in 1945 and fought France, the colonial ruler. After the Viet Minh won at Dien Bien Phu in 1954, the Geneva Accords split Vietnam at the 17th parallel. Nationwide elections were planned for 1956 but never held. The communist North was led by Ho Chi Minh; the South was an anti-communist state backed by the United States.
+
+American leaders believed in the "domino theory": if South Vietnam fell, communism would spread across Southeast Asia country by country. So the US sent money, then advisers, then combat troops.
 
 ## How it works
 
-The US relied on firepower and bombing, while the North used guerrilla tactics, supply routes like the Ho Chi Minh Trail through Laos and Cambodia, and support from China and the Soviet Union. The Tet Offensive of 1968 was a military defeat for the communists but convinced many Americans the war could not be won. Around 2 to 3 million Vietnamese and 58,000 Americans died.
+After a disputed clash with North Vietnamese boats in the Gulf of Tonkin in August 1964, Congress gave President Lyndon Johnson power to use force. The first US combat troops landed in March 1965, and heavy bombing of the North began.
 
-## Going deeper
+Example: US troop numbers in Vietnam rose from about 184,000 at the end of 1965 to about 536,000 at the end of 1968, so 536 / 184 is about 2.9 times as many in three years. Yet the communists kept fighting. The South's guerrillas, the Viet Cong, and the North's army were supplied along the Ho Chi Minh Trail through Laos and Cambodia, with weapons from the Soviet Union and China.
 
-The war spread to Laos and Cambodia, helping the Khmer Rouge rise. Protest against the war and the draft grew in the US; tens of thousands of Americans moved to Canada to avoid serving. The 'domino theory', that communism would spread country by country, did not prove true beyond Indochina.
+The turning point was the Tet Offensive of January 1968, when communist forces attacked more than 100 towns and cities at once, even reaching the US embassy compound in Saigon. Militarily it failed with heavy losses, but it convinced many Americans the war couldn't be won. President Richard Nixon then shifted the fighting to South Vietnamese forces while widening the bombing into Cambodia and Laos. The Paris Peace Accords of 1973 took US troops out, and North Vietnam captured Saigon on April 30, 1975.
 
-## In context
+About 58,000 Americans died, and estimates of Vietnamese deaths, soldiers and civilians, run from about 1.3 million to 3 million.
 
-Vietnam today is a one-party communist state with a market economy and close trade ties with the US. Further reading: Fredrik Logevall, Embers of War.
+## Watch out for
+
+Don't treat Canada as uninvolved. Canada had no combat troops, but it served on the international truce commission, sold military supplies to the US, and thousands of Canadians joined the US forces. Tens of thousands of Americans avoiding the draft or deserting came to Canada. And the domino theory proved wrong beyond Indochina: Laos and Cambodia fell to communists in 1975, but Thailand, Malaysia and Indonesia did not.
 
 ## Questions
-Type: short
-Q: Who led communist North Vietnam?
-A: Ho Chi Minh
-Choices: Pol Pot ; Ngo Dinh Diem
-Why: Ho Chi Minh led the independence struggle against France and then the North.
 
 Type: short
-Q: Which 1968 offensive turned US opinion against the war?
-A: The Tet Offensive
-Also: Tet ; Tet Offensive
-Choices: The Bay of Pigs ; Dien Bien Phu
-Why: Though a military defeat for the North, it undermined US claims of progress.
+Q: Which 1954 battle ended French rule in Vietnam?
+A: Dien Bien Phu
+Also: Battle of Dien Bien Phu
+Choices: Khe Sanh ; Hue ; Da Nang
+Why: The defeat led to the Geneva Accords that split Vietnam in two.
 
 Type: short
-Q: In which year did Saigon fall?
-A: 1975
-Choices: 1968 ; 1973
-Why: North Vietnamese troops took Saigon on 30 April 1975.
+Q: At which line did the Geneva Accords divide Vietnam in 1954?
+A: The 17th parallel
+Also: 17th parallel
+Choices: The 38th parallel ; The 49th parallel ; The Mekong River
+Why: The split was meant to be temporary, until elections that never took place.
+
+Type: short
+Q: What was the domino theory?
+A: The idea that if one country fell to communism, its neighbours would follow
+Also: communism would spread country by country
+Choices: A plan to bomb North Vietnam's railways ; A peace plan for Indochina ; A strategy of training South Vietnam's army
+Why: It was the main reason US leaders gave for defending South Vietnam.
+
+Type: short
+Q: What was the Ho Chi Minh Trail?
+A: A supply route from North Vietnam through Laos and Cambodia
+Also: a supply route ; supply network through Laos and Cambodia
+Choices: A peace march to Hanoi ; A US airbase chain ; A railway from China to Saigon
+Why: It let the North keep fighters in the South supplied despite bombing.
+
+Type: short
+Q: Why was the 1968 Tet Offensive a turning point?
+A: It convinced many Americans the war couldn't be won
+Also: it turned American opinion against the war
+Choices: It destroyed the North Vietnamese army ; It captured Saigon ; It brought China into the war
+Why: It failed militarily but changed public opinion in the US.
+
+Type: short
+Q: When did North Vietnam capture Saigon?
+A: April 30, 1975
+Also: 1975
+Choices: 1968 ; 1973 ; 1979
+Why: US troops had left in 1973 after the Paris Peace Accords.
 
 Type: explain
-Q: In two to four sentences of your own: the Vietnam War. What happened, and why does it matter?
-Model: After defeating France in 1954, Vietnam was divided into a communist North led by Ho Chi Minh and an anti-communist South backed by the United States. Communist guerrillas, the Viet Cong, fought to unify the country. The US sent combat troops from 1965, over 500,000 by 1968. The US withdrew in 1973, and North Vietnam took Saigon in 1975.
+Q: Why did the United States fight in Vietnam, and why did it withdraw?
+Model: US leaders believed that losing South Vietnam would let communism spread across Asia, so they sent troops and bombed the North from 1965. The communists, supplied by the Soviet Union and China and backed by nationalism, kept fighting despite huge losses. After the Tet Offensive of 1968, rising deaths, costs and protest convinced Americans the war could not be won at an acceptable price, and the US left in 1973.
+Why: Cold War fears drew the US in, and the war's cost at home pulled it out.

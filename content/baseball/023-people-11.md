@@ -1,97 +1,87 @@
 ---
 id: people-11
-title: Dave Stieb, Buster Posey and Madison Bumgarner
+title: Stieb, Posey, Bumgarner and the managers who won titles
 unit: people
 visuals: cmap:Dave Stieb ; Buster Posey ; Madison Bumgarner ; Dave Roberts ; John Schneider ; Pat Murphy ; Joe Torre ; Tony La Russa | links
 builds_on: people-10
+sources: Madison Bumgarner, Wikipedia => https://en.wikipedia.org/wiki/Madison_Bumgarner ;; Dave Stieb, Wikipedia => https://en.wikipedia.org/wiki/Dave_Stieb ;; Brewers sweep Dodgers in NLCS, advance to 1st World Series in 44 years, ABC7 => https://abc7.com/post/brewers-sweep-dodgers-nlcs-advance-1st-world-series-44-years/19942620/ ;; Cito Gaston, Wikipedia => https://en.wikipedia.org/wiki/Cito_Gaston
 ---
 
 ## Why it matters
 
 In this lesson: Dave Stieb, Buster Posey, Madison Bumgarner, Dave Roberts, John Schneider, Pat Murphy, Joe Torre, Tony La Russa and Cito Gaston.
 
+A manager decides the lineup, the pitching changes and the mood in the clubhouse. This lesson pairs the managers who won recent titles with three players, two of whom carried the Giants to three championships in five years.
+
 ## The basic idea
 
-Dave Stieb: Blue Jays' first great ace; no-hitter in 1990.
+**Dave Stieb** was the Blue Jays' first great ace, a seven-time All-Star in the 1980s. He lost three no-hitters with two outs in the ninth inning before finally throwing one in 1990, still the only no-hitter in Blue Jays history.
 
-Buster Posey: Three titles in five years, now Giants president.
+**Buster Posey**, a catcher, won titles with San Francisco in 2010, 2012 and 2014 and the 2012 NL MVP; since 2024 he has run the Giants' baseball operations. His pitcher, **Madison Bumgarner**, had one of the greatest postseasons ever in 2014.
 
-Madison Bumgarner: Legendary 2014 postseason, 0.25 World Series ERA.
+Four managers have recent titles or pennants. **Dave Roberts** has led the Dodgers to three titles (2020, 2024, 2025); as a Red Sox player in 2004, his stolen base in the ninth inning of ALCS Game 4 started Boston's comeback from 3-0 down. **John Schneider** managed the Blue Jays to the 2025 pennant. **Pat Murphy**, the 2024 NL Manager of the Year, led Milwaukee past the Dodgers and to its first title in 2026.
 
-Dave Roberts: Dodgers manager; his 2004 stolen base sparked Boston's comeback.
+Three earlier greats: **Joe Torre**, the 1971 NL MVP as a player, managed the Yankees to four titles (1996, 1998, 1999, 2000). **Tony La Russa** won three, one with Oakland (1989) and two with St. Louis (2006, 2011). **Cito Gaston** led the Blue Jays to back-to-back titles in 1992 and 1993 and was the first Black manager to win a World Series.
 
-John Schneider: Blue Jays manager who led them to the 2025 World Series.
+## How it works
 
-## More to know
+Example: Bumgarner in the 2014 World Series against Kansas City. He won Game 1, then threw a four-hit shutout in Game 5. In Game 7, on two days' rest, he came out of the bullpen in the fifth inning with a 3-2 lead and threw five scoreless innings to finish the game. In the series he allowed one run in 21 innings, an ERA of 1 x 9 / 21 = 0.43, and was named MVP. Over his whole World Series career, he allowed one earned run in 36 innings, a 0.25 ERA.
 
-Pat Murphy: Led Milwaukee to its first title in 2026.
+## Watch out for
 
-Joe Torre: Yankees manager of four titles; MVP as a player.
-
-Tony La Russa: Three titles with two teams.
-
-Cito Gaston: First Black manager to win a World Series (Toronto 1992).
+Two Dave Robertses are easy to confuse with each other's teams. The Dodgers manager played for Boston in 2004, which is why Red Sox fans cheer him; he is not Dave Roberts the 1970s Padres pitcher. Similarly, the Blue Jays have had two managers named in this course's stories: Cito Gaston for the titles, John Schneider for the 2025 run.
 
 ## Questions
 
 Type: short
-Q: Blue Jays' first great ace, no-hitter in 1990. Which person is this?
-A: Dave Stieb
-Choices: Manny Machado ; Gunnar Henderson
+Q: How many no-hitters have the Blue Jays had in their history (as of 2026)?
+A: One
+Also: 1
+Choices: Zero ; Two ; Three
+Why: Dave Stieb threw it in 1990 after losing three with two outs in the ninth.
 
 Type: short
-Q: Three titles in five years, now Giants president. Which person is this?
-A: Buster Posey
-Choices: Gerrit Cole ; Tony Gwynn
-
-Type: short
-Q: Legendary 2014 postseason, 0.25 World Series ERA. Which person is this?
-A: Madison Bumgarner
-Choices: Cal Ripken Jr. ; Pete Alonso
-
-Type: short
-Q: Dodgers manager, his 2004 stolen base sparked Boston's comeback. Which person is this?
-A: Dave Roberts
-Choices: Derek Jeter ; Mookie Betts
-
-Type: short
-Q: Blue Jays manager who led them to the 2025 World Series. Which person is this?
-A: John Schneider
-Choices: Julio Rodríguez ; Justin Verlander
-
-Type: short
-Q: Led Milwaukee to its first title in 2026. Which person is this?
-A: Pat Murphy
-Choices: Alex Rodriguez ; Gunnar Henderson
-
-Type: short
-Q: Yankees manager of four titles, MVP as a player. Which person is this?
-A: Joe Torre
-Choices: Clayton Kershaw ; Greg Maddux
-
-Type: short
-Q: Three titles with two teams. Which person is this?
-A: Tony La Russa
-Choices: Miguel Cabrera ; Justin Morneau
-
-Type: short
-Q: First Black manager to win a World Series (Toronto 1992). Which person is this?
+Q: Who was the first Black manager to win a World Series?
 A: Cito Gaston
-Choices: Yoshinobu Yamamoto ; Vladimir Guerrero Jr.
+Also: Gaston
+Choices: Dusty Baker ; Dave Roberts ; Frank Robinson
+Why: Gaston's Blue Jays won in 1992 and again in 1993.
+
+Type: short
+Q: Which manager led the Milwaukee Brewers to the 2026 title?
+A: Pat Murphy
+Also: Murphy
+Choices: Craig Counsell ; Dave Roberts ; Ron Roenicke
+Why: Murphy's Brewers swept the Dodgers in the NLCS and beat Tampa Bay in five.
+
+Type: short
+Q: What did Dave Roberts do in Game 4 of the 2004 ALCS?
+A: Stole second base in the ninth inning
+Also: a stolen base ; stole second
+Choices: Hit a walk-off home run ; Threw a complete game ; Made a diving catch to end the game
+Why: He then scored the tying run, and Boston came back from 3-0 down.
+
+Type: short
+Q: What was Madison Bumgarner's ERA in the 2014 World Series?
+A: 0.43
+Choices: 0.00 ; 1.13 ; 2.25
+Why: He allowed one run in 21 innings: 1 x 9 / 21 = 0.43.
+
+Type: short
+Q: How many World Series did Joe Torre win as Yankees manager?
+A: Four
+Also: 4
+Choices: Two ; Three ; Six
+Why: 1996, 1998, 1999 and 2000.
+
+Type: short
+Q: What job has Buster Posey held with the Giants since 2024?
+A: President of baseball operations
+Also: running baseball operations ; team president
+Choices: Manager ; Bullpen coach ; Broadcaster
+Why: The former catcher moved into the front office after retiring as a player in 2021.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Dave Stieb, Buster Posey, Madison Bumgarner, Dave Roberts).
-Model: Dave Stieb: Blue Jays' first great ace, no-hitter in 1990. Buster Posey: Three titles in five years, now Giants president. Madison Bumgarner: Legendary 2014 postseason, 0.25 World Series ERA.
-
-Type: explain
-Q: Compare Dave Stieb and Buster Posey. What is each one, and what is the key difference between them?
-Model: Dave Stieb: Blue Jays' first great ace, no-hitter in 1990. Buster Posey: Three titles in five years, now Giants president.
-
-Type: explain
-Q: Compare Madison Bumgarner and Dave Roberts. What is each one, and what is the key difference between them?
-Model: Madison Bumgarner: Legendary 2014 postseason, 0.25 World Series ERA. Dave Roberts: Dodgers manager, his 2004 stolen base sparked Boston's comeback.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Dave Stieb ; Dave Roberts ; Madison Bumgarner ; John Schneider ; Pat Murphy
-Why: Dave Stieb: 1990. Dave Roberts: 2004. Madison Bumgarner: 2014. John Schneider: 2025. Pat Murphy: 2026.
+Q: Why was Bumgarner's Game 7 relief appearance in 2014 so unusual?
+Model: He was a starting pitcher who had thrown a complete-game shutout just three days earlier, yet he pitched five innings in relief on two days' rest. Starters normally need four days between outings, so it was a huge physical effort.
+Why: He finished the game himself and won World Series MVP.

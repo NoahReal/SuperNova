@@ -1,85 +1,84 @@
 ---
 id: philosophers-2
-title: Aristotle, Diogenes and Epicurus
+title: Aristotle, the Cynics, Epicureans and Stoics, and Laozi
 unit: philosophers
 visuals: cmap:Aristotle ; Diogenes ; Epicurus ; Zeno of Citium ; Seneca ; Epictetus ; Marcus Aurelius ; Laozi | links
 builds_on: philosophers-1
+sources: Stoicism, Wikipedia => https://en.wikipedia.org/wiki/Stoicism ;; Meditations, Wikipedia => https://en.wikipedia.org/wiki/Meditations ;; Aristotle, Stanford Encyclopedia of Philosophy => https://plato.stanford.edu/entries/aristotle/ ;; Tao Te Ching, Wikipedia => https://en.wikipedia.org/wiki/Tao_Te_Ching
 ---
 
 ## Why it matters
 
 In this lesson: Aristotle, Diogenes, Epicurus, Zeno of Citium, Seneca, Epictetus, Marcus Aurelius and Laozi.
 
+These thinkers wrote some of the most practical advice ever put on paper. Stoic books by Marcus Aurelius and Epictetus are bestsellers again today, and ideas like "focus on what you can control" or "go with the flow" trace straight back to this group.
+
 ## The basic idea
 
-Aristotle: Student of Plato, tutor of Alexander; logic, ethics (virtue as the mean), politics, biology; Nicomachean Ethics.
+After Plato, philosophy in Greece and Rome became a guide to living well, and each school gave a different recipe for a good life. Far to the east, Laozi offered his own.
 
-Diogenes: Lived in a barrel rejecting convention; told Alexander to stand out of his sunlight.
+**Aristotle** (384-322 BCE) was Plato's student and tutor to Alexander the Great. He wrote on logic, biology, politics and ethics; in the Nicomachean Ethics he taught that virtue is a mean between two extremes, so courage sits between cowardice and recklessness. **Diogenes** the Cynic rejected comfort and convention and lived in a large clay jar in Athens; when Alexander offered him a favour, he reportedly asked him to stand out of his sunlight. **Epicurus** taught that happiness comes from simple pleasures, friendship and freedom from the fear of death.
 
-Epicurus: Happiness through simple pleasures, friendship and freedom from fear of death.
+**Zeno of Citium** founded Stoicism around 300 BCE, teaching in Athens at the Stoa, a painted porch that gave the school its name. Stoics held that virtue is the only true good and that you should calmly accept what you cannot control. Three Romans made it famous: **Seneca**, who wrote letters on living well and advised the emperor Nero; **Epictetus**, a former slave whose Enchiridion, or handbook, says to focus only on what is in your power; and **Marcus Aurelius**, an emperor whose private notebook became the Meditations.
 
-Zeno of Citium: Founded Stoicism: virtue is the only good; accept what you cannot control.
+In China, **Laozi** is the traditional author of the Tao Te Ching, which teaches living in harmony with the Tao (the Way) and wu wei, effortless action.
 
-## More to know
+## How it works
 
-Seneca: Letters on living well; adviser to Nero.
+Every school here asks the same question, what makes a life go well, and answers it differently: balanced virtue for Aristotle, simplicity for Diogenes, calm pleasure for Epicurus, acceptance for the Stoics, and natural ease for Laozi.
 
-Epictetus: Former slave; Enchiridion: focus only on what is in your control.
+Example: Marcus Aurelius ruled Rome from 161 to 180 CE and wrote much of the Meditations in Greek while on military campaigns along the Danube in the 170s. He never meant it to be published. Zeno founded Stoicism around 300 BCE, so the school was already about 470 years old when the emperor wrote; counting from 300 BCE to 170 CE gives 300 + 170 = 470 years.
 
-Marcus Aurelius: Roman emperor whose private Meditations became a Stoic classic.
+## Watch out for
 
-Laozi: Tao Te Ching: live in harmony with the Tao (the Way); wu wei (effortless action).
+Epicurean does not mean "living for luxury". Epicurus himself ate simply and warned that chasing rich pleasures brings pain. The modern word for a food lover has drifted far from his teaching.
 
 ## Questions
 
 Type: short
-Q: Student of Plato, tutor of Alexander, logic, ethics (virtue as the mean), politics, biology, Nicomachean Ethics. Which philosopher is this?
+Q: Which philosopher was Plato's student and tutor to Alexander the Great?
 A: Aristotle
-Choices: Jean-Paul Sartre ; Parmenides
+Choices: Epicurus ; Diogenes ; Zeno of Citium
+Why: Aristotle tutored the young Alexander in Macedonia.
 
 Type: short
-Q: Lived in a barrel rejecting convention, told Alexander to stand out of his sunlight. Which philosopher is this?
+Q: According to Aristotle, courage is a mean between which two extremes?
+A: Cowardice and recklessness
+Choices: Fear and anger ; Pride and shame ; Wealth and poverty
+Why: Aristotle taught that each virtue sits between too little and too much.
+
+Type: short
+Q: Who reportedly asked Alexander the Great to stand out of his sunlight?
 A: Diogenes
-Choices: Edmund Husserl ; Xunzi
+Choices: Epicurus ; Aristotle ; Seneca
+Why: Diogenes the Cynic cared nothing for power or comfort.
 
 Type: short
-Q: Happiness through simple pleasures, friendship and freedom from fear of death. Which philosopher is this?
+Q: Which philosopher taught that happiness comes from simple pleasures, friendship and freedom from fear of death?
 A: Epicurus
-Choices: Xunzi ; George Berkeley
+Choices: Diogenes ; Epictetus ; Laozi
+Why: Epicurus lived simply with friends in a community called the Garden.
 
 Type: short
-Q: Founded Stoicism: virtue is the only good, accept what you cannot control. Which philosopher is this?
+Q: Who founded Stoicism?
 A: Zeno of Citium
-Choices: Marcus Aurelius ; Ludwig Wittgenstein
+Choices: Zeno of Elea ; Seneca ; Marcus Aurelius
+Why: Zeno of Citium taught at the Stoa in Athens around 300 BCE.
 
 Type: short
-Q: Letters on living well, adviser to Nero. Which philosopher is this?
-A: Seneca
-Choices: Marshall McLuhan ; Socrates
-
-Type: short
-Q: Former slave, Enchiridion: focus only on what is in your control. Which philosopher is this?
+Q: Which Stoic was born a slave and wrote, through a student, the Enchiridion?
 A: Epictetus
-Choices: Parmenides ; G. W. F. Hegel
+Choices: Seneca ; Marcus Aurelius ; Zeno of Citium
+Why: Epictetus taught that we should focus only on what is in our power.
 
 Type: short
-Q: Roman emperor whose private Meditations became a Stoic classic. Which philosopher is this?
+Q: Which Roman emperor wrote the Meditations?
 A: Marcus Aurelius
-Choices: Zhuangzi ; G. W. F. Hegel
+Choices: Nero ; Augustus ; Hadrian
+Why: Marcus Aurelius wrote the Meditations as a private notebook in the 170s.
 
 Type: short
-Q: Tao Te Ching: live in harmony with the Tao (the Way), wu wei (effortless action). Which philosopher is this?
-A: Laozi
-Choices: Erasmus ; Jeremy Bentham
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Aristotle, Diogenes, Epicurus, Zeno of Citium).
-Model: Aristotle: Student of Plato, tutor of Alexander, logic, ethics (virtue as the mean), politics, biology, Nicomachean Ethics. Diogenes: Lived in a barrel rejecting convention, told Alexander to stand out of his sunlight. Epicurus: Happiness through simple pleasures, friendship and freedom from fear of death.
-
-Type: explain
-Q: Compare Aristotle and Diogenes. What is each one, and what is the key difference between them?
-Model: Aristotle: Student of Plato, tutor of Alexander, logic, ethics (virtue as the mean), politics, biology, Nicomachean Ethics. Diogenes: Lived in a barrel rejecting convention, told Alexander to stand out of his sunlight.
-
-Type: explain
-Q: Compare Epicurus and Zeno of Citium. What is each one, and what is the key difference between them?
-Model: Epicurus: Happiness through simple pleasures, friendship and freedom from fear of death. Zeno of Citium: Founded Stoicism: virtue is the only good, accept what you cannot control.
+Q: What does wu wei mean in the Tao Te Ching?
+A: Effortless action
+Choices: Strict discipline ; Inner struggle ; Total withdrawal from the world
+Why: Laozi taught acting in harmony with the Tao rather than forcing things.

@@ -1,129 +1,97 @@
 ---
 id: body-systemsx-1
-title: Heart chambers, Blood types and Lungs gas exchange
+title: Inside the organs - heart, blood, lungs, gut, liver, kidneys, bones and muscle
 unit: body-systemsx
 visuals: photo:Heart | links
 photo_from: human-anatomy-physiology/body-systems-1
+sources: ABO blood group system, Wikipedia => https://en.wikipedia.org/wiki/ABO_blood_group_system ;; Nephron, Wikipedia => https://en.wikipedia.org/wiki/Nephron ;; Liver, Wikipedia => https://en.wikipedia.org/wiki/Liver ;; Cardiac muscle, Wikipedia => https://en.wikipedia.org/wiki/Cardiac_muscle
 ---
 
 ## Why it matters
 
-In this lesson: Heart chambers, Blood types, Lungs gas exchange, Digestive tract, Liver functions, Kidney filtration, Skeletal system and Muscle types.
+In this lesson: heart chambers, blood types, gas exchange in the lungs, the digestive tract, liver functions, kidney filtration, the skeletal system and muscle types.
 
-Body systems, how they work and what goes wrong.
+This lesson goes one level deeper than "the heart pumps blood". It explains the structures that make each organ work, and what goes wrong when they fail, which is the core of how doctors reason about disease.
 
 ## The basic idea
 
-What are the heart's four chambers? Right and left atria receive blood; right and left ventricles pump it out.
+**Heart chambers.** The right and left atria receive blood; the right and left ventricles pump it out. Four valves keep the flow one way. A diseased valve lets blood leak backward, so the heart must pump harder.
 
-How do ABO blood types work? Antigens A and B on red cells; antibodies to the missing antigens exist in plasma.
+**Blood types.** Red cells may carry A or B antigens. Plasma naturally holds antibodies against whichever antigen you lack: type A blood has anti-B, type O has both anti-A and anti-B. Giving the wrong type lets those antibodies attack the donor cells, causing a severe, possibly fatal reaction. Type O red cells have neither antigen, so they suit any ABO recipient.
 
-Where does gas exchange occur? In alveoli, where oxygen enters blood and carbon dioxide leaves.
+**Gas exchange** happens in the alveoli, where the barrier between air and blood is less than a thousandth of a millimetre thick. Emphysema destroys alveolar walls, shrinking that surface.
 
-What is the path of food? Mouth, esophagus, stomach, small intestine, large intestine.
+**The digestive tract** runs mouth, esophagus, stomach, small intestine, large intestine. Most absorption happens in the small intestine; the large intestine mainly recovers water.
 
-What does the liver do? Detoxifies blood, makes bile and proteins, stores glycogen.
+**The liver** receives blood from the gut through the portal vein before it reaches the rest of the body. It processes nutrients, makes bile and blood proteins, stores glycogen and breaks down toxins. Long-term alcohol use and hepatitis viruses can scar it, a condition called cirrhosis.
 
-How do kidneys work? Nephrons filter blood, reabsorb useful substances and excrete waste as urine.
+**Kidney filtration.** About a million nephrons in each kidney filter blood, reabsorb what the body needs and leave waste in urine, balancing water and salt. Diabetes and high blood pressure are the leading causes of kidney failure.
 
-What does the skeleton do? Supports the body, protects organs, enables movement and makes blood cells in marrow.
+**The skeleton** supports and protects, makes blood cells in marrow, and stores about 99% of the body's calcium. Osteoporosis makes bones thin and fragile.
 
-What are the three muscle types? Skeletal, smooth and cardiac.
+**Muscle types.** Skeletal muscle is voluntary; smooth and cardiac muscle are involuntary. Cardiac muscle never gets a long rest, so it is packed with mitochondria and depends on a steady oxygen supply.
 
 ## How it works
 
-Heart chambers: Valves keep blood moving one way.
+ABO type is inherited from two gene copies, one from each parent. A and B are both dominant over O.
 
-Blood types: Type O is universal donor for red cells.
-
-Lungs gas exchange: Thin walls and big surface area.
-
-Digestive tract: Absorption occurs mainly in the small intestine.
-
-Liver functions: It filters everything absorbed from the gut.
-
-Kidney filtration: Balances water and salts.
-
-Skeletal system: Calcium is stored in bone.
-
-Muscle types: Voluntary versus involuntary control.
+Example: Suppose one parent is type A with genes AO and the other is type B with genes BO. Each parent passes one gene at random, so the child has four equally likely combinations: AB, AO, BO and OO. That gives a 1 in 4 (25%) chance each of type AB, type A, type B and type O. Two parents who are neither type O can still have a type O child.
 
 ## Watch out for
 
-Heart chambers: Valve disease causes backflow.
-
-Blood types: Mismatched transfusion causes severe reactions.
-
-Lungs gas exchange: Emphysema destroys alveoli.
-
-Digestive tract: Obstructions or inflammation disrupt flow.
-
-Liver functions: Alcohol and viruses can cause cirrhosis.
-
-Kidney filtration: Diabetes and hypertension damage them.
-
-Skeletal system: Osteoporosis weakens bones.
-
-Muscle types: Cardiac muscle cannot rest.
+"Universal donor" holds only for red cells and the ABO and Rh systems. Hospitals still cross-match blood before routine transfusions, because dozens of other, rarer blood group systems can also cause reactions.
 
 ## Questions
 
-Type: recall
-Q: What are the heart's four chambers?
-A: Right and left atria receive blood, right and left ventricles pump it out.
-Choices: In alveoli, where oxygen enters blood and carbon dioxide leaves. ; Antigens A and B on red cells, antibodies to the missing antigens exist in plasma.
-Why: Valves keep blood moving one way. Valve disease causes backflow.
-
-Type: recall
-Q: How do ABO blood types work?
-A: Antigens A and B on red cells, antibodies to the missing antigens exist in plasma.
-Choices: Sweating and vessel dilation cool, shivering and constriction warm. ; Central: brain and spinal cord, peripheral: nerves to the body.
-Why: Type O is universal donor for red cells. Mismatched transfusion causes severe reactions.
-
-Type: recall
-Q: Where does gas exchange occur?
-A: In alveoli, where oxygen enters blood and carbon dioxide leaves.
-Choices: Feedback among hypothalamus, pituitary and ovaries via FSH, LH, estrogen and progesterone. ; Central: brain and spinal cord, peripheral: nerves to the body.
-Why: Thin walls and big surface area. Emphysema destroys alveoli.
-
-Type: recall
-Q: What is the path of food?
-A: Mouth, esophagus, stomach, small intestine, large intestine.
-Choices: Blood clot, soft callus, hard callus then remodeling over weeks to months. ; Drains excess fluid and houses immune cells in nodes.
-Why: Absorption occurs mainly in the small intestine. Obstructions or inflammation disrupt flow.
-
-Type: recall
-Q: What does the liver do?
-A: Detoxifies blood, makes bile and proteins, stores glycogen.
-Choices: Platelets plug the wound and fibrin forms a mesh. ; Supports the body, protects organs, enables movement and makes blood cells in marrow.
-Why: It filters everything absorbed from the gut. Alcohol and viruses can cause cirrhosis.
-
-Type: recall
-Q: How do kidneys work?
-A: Nephrons filter blood, reabsorb useful substances and excrete waste as urine.
-Choices: Drains excess fluid and houses immune cells in nodes. ; Ball-and-socket (hip, shoulder), hinge (knee, elbow) and pivot (neck).
-Why: Balances water and salts. Diabetes and hypertension damage them.
-
-Type: recall
-Q: What does the skeleton do?
-A: Supports the body, protects organs, enables movement and makes blood cells in marrow.
-Choices: Barrier, temperature regulation, sensation and vitamin D production. ; Sound vibrates the eardrum and ossicles, moving fluid in the cochlea that triggers nerve signals.
-Why: Calcium is stored in bone. Osteoporosis weakens bones.
+Type: short
+Q: Which chambers of the heart receive blood returning to it?
+A: The atria
+Also: atria ; atrium ; the two atria
+Choices: The ventricles ; The valves ; The aorta and vena cava
+Why: Atria collect blood; ventricles do the heavy pumping.
 
 Type: short
-Q: What are the three muscle types?
-A: Skeletal, smooth and cardiac.
-Choices: Metabolic rate through thyroxine. ; Starch, protein and fat respectively.
-Why: Voluntary versus involuntary control. Cardiac muscle cannot rest.
+Q: Which antibodies are found in the plasma of a person with type A blood?
+A: Anti-B antibodies
+Also: anti-B
+Choices: Anti-A antibodies ; Both anti-A and anti-B ; No ABO antibodies
+Why: Plasma carries antibodies against the antigen your red cells lack.
+
+Type: short
+Q: Which vessel carries blood from the gut straight to the liver?
+A: The portal vein
+Also: portal vein ; hepatic portal vein
+Choices: The aorta ; The pulmonary artery ; The renal vein
+Why: The liver gets first pass at everything absorbed from the gut.
+
+Type: short
+Q: What is the filtering unit of the kidney called?
+A: The nephron
+Also: nephron ; nephrons
+Choices: The alveolus ; The villus ; The neuron
+Why: Each kidney holds about a million nephrons.
+
+Type: short
+Q: About what share of the body's calcium is stored in bone?
+A: About 99%
+Also: 99% ; 99 percent ; almost all
+Choices: About 10% ; About 50% ; About 75%
+Why: Bone is the body's calcium bank, drawn on to keep blood levels steady.
+
+Type: short
+Q: A type A parent (AO) and a type B parent (BO) have a child. What is the chance the child is type O?
+A: 25%
+Also: 1 in 4 ; one in four ; a quarter
+Choices: 0% ; 50% ; 75%
+Why: The child must get O from both parents: 1/2 x 1/2 = 1/4.
+
+Type: short
+Q: Which disease destroys the walls of the alveoli?
+A: Emphysema
+Choices: Asthma ; Cirrhosis ; Osteoporosis
+Why: Fewer, larger air spaces mean less surface for gas exchange.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Heart chambers, Blood types, Lungs gas exchange, Digestive tract).
-Model: What are the heart's four chambers? Right and left atria receive blood, right and left ventricles pump it out. How do ABO blood types work? Antigens A and B on red cells, antibodies to the missing antigens exist in plasma. Where does gas exchange occur? In alveoli, where oxygen enters blood and carbon dioxide leaves.
-
-Type: explain
-Q: Compare Heart chambers and Blood types. What is each one, and what is the key difference between them?
-Model: What are the heart's four chambers? Right and left atria receive blood, right and left ventricles pump it out. How do ABO blood types work? Antigens A and B on red cells, antibodies to the missing antigens exist in plasma.
-
-Type: explain
-Q: Compare Lungs gas exchange and Digestive tract. What is each one, and what is the key difference between them?
-Model: Where does gas exchange occur? In alveoli, where oxygen enters blood and carbon dioxide leaves. What is the path of food? Mouth, esophagus, stomach, small intestine, large intestine.
+Q: Why does a transfusion of the wrong ABO type cause a severe reaction?
+Model: The recipient's plasma already contains antibodies against any A or B antigen their own red cells lack. If donor cells carry that antigen, the antibodies bind to them and the immune system destroys them inside the blood vessels, which can cause shock and kidney failure.
+Why: ABO antibodies are present from early childhood, so no previous exposure is needed.

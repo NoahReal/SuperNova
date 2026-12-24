@@ -5,49 +5,72 @@ when: 1861 | 1861-1865
 unit: revolutions
 builds_on: amrev, indus
 visuals: photo:American Civil War | links
+sources: American Civil War, Wikipedia => https://en.wikipedia.org/wiki/American_Civil_War ;; Emancipation Proclamation, Wikipedia => https://en.wikipedia.org/wiki/Emancipation_Proclamation ;; Thirteenth Amendment to the United States Constitution, Wikipedia => https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution ;; Reconstruction era, Wikipedia => https://en.wikipedia.org/wiki/Reconstruction_era
 ---
 
 ## Why it matters
 
-The contradiction between "all men are created equal" and slavery was settled by war. It ended slavery, strengthened the federal government and alarmed British North America.
+In this lesson: secession over slavery, the North's advantages, emancipation and Reconstruction.
+
+The United States was founded on the words "all men are created equal" while millions of people were held in slavery. That contradiction was settled by the bloodiest war in American history. It ended slavery, made the federal government far stronger than the states, and put a huge battle-hardened army right next door to the British colonies that would soon become Canada.
 
 ## The basic idea
 
-Southern states seceded after Lincoln's election (1860) to protect slavery. The war (1861 to 1865) killed about 620,000 to 750,000 people. The 13th Amendment abolished slavery.
+The war was about slavery. By 1860 about 4 million people were enslaved in the South, and the fight was over whether slavery could spread into the new western territories. When Abraham Lincoln, who opposed that spread, won the presidential election in November 1860, South Carolina seceded within weeks. Six more states followed before he took office, and four more after Confederate guns fired on Fort Sumter in April 1861. These eleven states formed the Confederate States of America. Their own declarations of secession said plainly that they were protecting slavery.
+
+The fighting lasted four years, from 1861 to 1865. Older counts put the dead at about 620,000 soldiers; newer studies of census records suggest it may have been closer to 750,000.
 
 ## How it works
 
-The industrial North out-produced the agricultural South in rails, factories and people. Reconstruction briefly expanded Black rights before Jim Crow laws rolled them back.
+The North won mainly because it could outlast the South. It had most of the factories, about 70 percent of the railway track, and far more people to put in uniform.
 
-## Going deeper
+Example: The 1860 census counted about 22 million people in the Union states and about 9 million in the Confederacy. But about 3.5 million of the Confederacy's people were enslaved and could not be drafted as soldiers. That left roughly 5.5 million free Southerners against 22 million Northerners, about 4 to 1. Lincoln's Emancipation Proclamation of 1 January 1863 declared enslaved people in rebel areas free, and about 180,000 Black men went on to serve in the Union army. General Robert E. Lee surrendered at Appomattox in April 1865, and Lincoln was assassinated days later.
 
-A huge, battle-hardened US army next door helped convince British North America to unite in 1867.
+The 13th Amendment, ratified in December 1865, abolished slavery everywhere in the United States. During **Reconstruction** (1865 to 1877), the 14th and 15th Amendments promised Black Americans citizenship and Black men the vote, and Black politicians were elected to Congress. When federal troops left the South in 1877, southern states passed segregation laws known as **Jim Crow** that lasted nearly a century.
 
-## In context
+## Watch out for
 
-The United States split over slavery, especially whether it would spread to new western territories. After Abraham Lincoln's election in 1860, eleven southern states seceded to form the Confederacy. The war (1861 to 1865) killed over 600,000 soldiers. The Emancipation Proclamation (1863) declared slaves in rebel states free, and the 13th Amendment (1865) abolished slavery everywhere in the United States. Reconstruction briefly gave Black Americans political rights before southern states imposed segregation (Jim Crow) for nearly a century.
+People sometimes say the war was really about "states' rights" or tariffs. The states' right the seceding states cared about was the right to keep slavery, and they said so themselves. Also, the Emancipation Proclamation did not free everyone at once: it applied only to rebel areas. The 13th Amendment ended slavery nationwide.
 
 ## Questions
 
 Type: short
-Q: What was the central cause of Southern secession?
-A: Protecting slavery
-Choices: Tariffs on Canada ; Religious differences
-Also: slavery
-Why: Southern states' declarations of secession said plainly that they were protecting slavery.
+Q: What did the seceding states say they were protecting?
+A: Slavery
+Choices: Lower tariffs ; Freedom of religion ; Their trade with Britain
+Why: Their declarations of secession named slavery directly as the reason for leaving the Union.
 
-Type: recall
-Q: Why did the North have an advantage?
-A: Far greater industry, railways and population
-Choices: Better generals throughout ; British support
-Also: industry ; more people and factories
-Why: The North had about two thirds of the population, most of the factories and most of the railways.
+Type: short
+Q: Which event in November 1860 set off secession?
+A: Abraham Lincoln's election as president
+Choices: The attack on Fort Sumter ; The Emancipation Proclamation ; Lee's surrender at Appomattox
+Why: Lincoln opposed the spread of slavery into the West, and South Carolina left the Union within weeks of his win.
+
+Type: short
+Q: Roughly how many free people did the North have for every free Southerner?
+A: About 4
+Choices: About 1 ; About 2 ; About 10
+Why: About 22 million in the Union against roughly 5.5 million free people in the Confederacy gives about 4 to 1.
+
+Type: short
+Q: What did the Emancipation Proclamation of 1863 do?
+A: Declared enslaved people in rebel areas free
+Choices: Abolished slavery in every state ; Ended the war ; Gave Black men the vote
+Why: It covered only areas in rebellion; ending slavery everywhere took the 13th Amendment.
+
+Type: short
+Q: Which amendment abolished slavery throughout the United States in 1865?
+A: The 13th Amendment
+Choices: The 1st Amendment ; The 14th Amendment ; The 19th Amendment
+Why: The 14th (citizenship) and 15th (voting) came during Reconstruction, after slavery was already abolished.
+
+Type: short
+Q: What were the segregation laws that southern states passed after Reconstruction ended called?
+A: Jim Crow laws
+Choices: Homestead Acts ; Corn Laws ; Navigation Acts
+Why: Once federal troops left in 1877, Jim Crow laws took away many of the rights Black Americans had briefly gained.
 
 Type: order
-Q: Put these in order (earliest first).
-Items: Lincoln elected ; Civil War begins ; 13th Amendment ratified
-Why: Lincoln was elected in 1860, war began in 1861, and the 13th Amendment was ratified in 1865.
-
-Type: explain
-Q: In two to four sentences of your own: the US Civil War. What is it, and why does it matter?
-Model: Southern states seceded after Lincoln's election (1860) to protect slavery. The war (1861 to 1865) killed about 620,000 to 750,000 people. The 13th Amendment abolished slavery. The contradiction between "all men are created equal" and slavery was settled by war.
+Q: Put these events in order, earliest first.
+Items: Lincoln is elected ; Fort Sumter is attacked ; Emancipation Proclamation ; Lee surrenders at Appomattox ; Reconstruction ends
+Why: 1860, 1861, 1863, 1865 and 1877.

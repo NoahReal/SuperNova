@@ -1,90 +1,86 @@
 ---
 id: people-3
-title: Derrick Henry, Kenneth Walker III and Bijan Robinson
+title: Henry, Walker and the best runners and receivers
 unit: people
 visuals: cmap:Derrick Henry ; Kenneth Walker III ; Bijan Robinson ; Jahmyr Gibbs ; Justin Jefferson ; Ja'Marr Chase ; Tyreek Hill ; CeeDee Lamb | links
 builds_on: people-2
+sources: Seahawks win Super Bowl title, pounding the Patriots 29-13, NPR => https://www.npr.org/2026/02/08/g-s1-109268/seahawks-super-bowl-title ;; Chiefs signing Kenneth Walker III, CBS Sports => https://www.cbssports.com/nfl/news/chiefs-signing-kenneth-walker-iii ;; Dolphins releasing five-time All-Pro WR Tyreek Hill, NFL.com => https://www.nfl.com/news/dolphins-releasing-five-time-all-pro-wr-tyreek-hill ;; Ja'Marr Chase, Wikipedia => https://en.wikipedia.org/wiki/Ja%27Marr_Chase
 ---
 
 ## Why it matters
 
 In this lesson: Derrick Henry, Kenneth Walker III, Bijan Robinson, Jahmyr Gibbs, Justin Jefferson, Ja'Marr Chase, Tyreek Hill and CeeDee Lamb.
 
+Quarterbacks get the headlines, but they need someone to hand the ball to and someone to throw it to. These running backs and receivers are the players defences build their game plans around, and the reason a five-yard play can turn into a touchdown.
+
 ## The basic idea
 
-Derrick Henry: Bruising back who rushed for 2,027 yards in 2020.
+**Derrick Henry** is a 6-foot-2, 247-pound running back who runs over tacklers rather than around them. In 2020, with Tennessee, he ran for 2,027 yards, one of only nine 2,000-yard seasons in NFL history. He joined Baltimore in 2024. **Bijan Robinson** of Atlanta and **Jahmyr Gibbs** of Detroit, both first-round picks in 2023, are the fast, shifty backs of the new generation who also catch passes out of the backfield.
 
-Kenneth Walker III: Super Bowl LX MVP, the first running back to win it since 1998.
+At wide receiver, **Justin Jefferson** of Minnesota set the record for receiving yards in a player's first three seasons and was the 2022 Offensive Player of the Year. **Ja'Marr Chase**, Joe Burrow's college teammate at LSU and now in Cincinnati, won the receiving "triple crown" in 2024, leading the league in catches (127), yards (1,708) and touchdowns (17). **CeeDee Lamb** is Dallas's top receiver and led the NFL with 135 catches in 2023. **Tyreek Hill**, nicknamed "Cheetah", was the fastest receiver of his era, winning a Super Bowl with Kansas City before Miami traded for him; the Dolphins released him in February 2026 while he recovered from a serious knee injury.
 
-Bijan Robinson: Falcons star with elite moves.
+## How it works
 
-Jahmyr Gibbs: Explosive Lions back.
+Running backs were once the heart of every offence, but teams now pass far more, and many coaches see backs as easy to replace. That's why it was big news when a running back took the biggest individual prize of the 2025 season.
 
-## More to know
+Example: Super Bowl LX, February 2026. **Kenneth Walker III** ran for 135 yards as Seattle beat New England 29-13, and he was named the game's MVP. The last running back to win it was Terrell Davis of Denver, in January 1998: 2026 - 1998 = 28 years earlier. A month later Walker became a free agent and signed with Kansas City for up to $45 million over three years, showing that a great back can still get paid.
 
-Justin Jefferson: Vikings star with record early-career receiving yards.
+## Watch out for
 
-Ja'Marr Chase: 2024 receiving Triple Crown winner.
-
-Tyreek Hill: "Cheetah," fastest receiver of his era.
-
-CeeDee Lamb: Cowboys' top receiver.
+The receiving triple crown (most catches, yards and receiving touchdowns) is different from the rushing title, which is just the most rushing yards. A player can lead the league in yards without leading in touchdowns, so a triple crown, like Chase's in 2024, is rare.
 
 ## Questions
 
 Type: short
-Q: Bruising back who rushed for 2,027 yards in 2020. Which person is this?
-A: Derrick Henry
-Choices: Christian McCaffrey ; Jaxon Smith-Njigba
-
-Type: short
-Q: Super Bowl LX MVP, the first running back to win it since 1998. Which person is this?
+Q: Who was MVP of Super Bowl LX?
 A: Kenneth Walker III
-Choices: Aaron Donald ; Joe Burrow
+Also: Kenneth Walker ; Walker
+Choices: Sam Darnold ; Jaxon Smith-Njigba ; Jason Myers
+Why: He ran for 135 yards, the first running back MVP since 1998.
 
 Type: short
-Q: Falcons star with elite moves. Which person is this?
-A: Bijan Robinson
-Choices: Joe Namath ; Nathan Rourke
+Q: Which team did Kenneth Walker III sign with after winning the Super Bowl?
+A: The Kansas City Chiefs
+Also: Kansas City ; Chiefs
+Choices: The Seattle Seahawks ; The New England Patriots ; The Detroit Lions
+Why: He left Seattle as a free agent in March 2026.
 
 Type: short
-Q: Explosive Lions back. Which person is this?
-A: Jahmyr Gibbs
-Choices: Mike Vrabel ; Saquon Barkley
+Q: How many rushing yards did Derrick Henry gain in 2020?
+A: 2,027
+Also: 2027 ; over 2,000
+Choices: 1,540 ; 2,105 ; 1,921
+Why: It was the fifth-highest total in NFL history at the time.
 
 Type: short
-Q: Vikings star with record early-career receiving yards. Which person is this?
-A: Justin Jefferson
-Choices: Drake Maye ; Cody Fajardo
-
-Type: short
-Q: 2024 receiving Triple Crown winner. Which person is this?
+Q: Which receiver won the triple crown in 2024?
 A: Ja'Marr Chase
-Choices: Ed Reed ; Bill Belichick
+Also: Chase
+Choices: Justin Jefferson ; CeeDee Lamb ; Puka Nacua
+Why: He led the league with 127 catches, 1,708 yards and 17 touchdowns.
 
 Type: short
-Q: "Cheetah," fastest receiver of his era. Which person is this?
+Q: Which receiver is nicknamed "Cheetah"?
 A: Tyreek Hill
-Choices: Johnny Unitas ; Deion Sanders
+Also: Hill
+Choices: CeeDee Lamb ; Justin Jefferson ; Davante Adams
+Why: His speed made him one of the most feared deep threats ever.
 
 Type: short
-Q: Cowboys' top receiver. Which person is this?
-A: CeeDee Lamb
-Choices: Derrick Henry ; Ray Lewis
+Q: Which team does Justin Jefferson play for?
+A: The Minnesota Vikings
+Also: Minnesota ; Vikings
+Choices: The Cincinnati Bengals ; The Dallas Cowboys ; The Atlanta Falcons
+Why: Minnesota drafted him in 2020 out of LSU.
+
+Type: short
+Q: Before Kenneth Walker III, who was the last running back named Super Bowl MVP?
+A: Terrell Davis
+Also: Davis
+Choices: Emmitt Smith ; Marcus Allen ; Franco Harris
+Why: Davis won it for Denver in Super Bowl XXXII.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Derrick Henry, Kenneth Walker III, Bijan Robinson, Jahmyr Gibbs).
-Model: Derrick Henry: Bruising back who rushed for 2,027 yards in 2020. Kenneth Walker III: Super Bowl LX MVP, the first running back to win it since 1998. Bijan Robinson: Falcons star with elite moves.
-
-Type: explain
-Q: Compare Derrick Henry and Kenneth Walker III. What is each one, and what is the key difference between them?
-Model: Derrick Henry: Bruising back who rushed for 2,027 yards in 2020. Kenneth Walker III: Super Bowl LX MVP, the first running back to win it since 1998.
-
-Type: explain
-Q: Compare Bijan Robinson and Jahmyr Gibbs. What is each one, and what is the key difference between them?
-Model: Bijan Robinson: Falcons star with elite moves. Jahmyr Gibbs: Explosive Lions back.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Kenneth Walker III ; Derrick Henry ; Ja'Marr Chase
-Why: Kenneth Walker III: 1998. Derrick Henry: 2020. Ja'Marr Chase: 2024.
+Q: Why are running backs paid less than star receivers and quarterbacks in today's NFL?
+Model: Teams pass much more than they used to, so passers and receivers drive most of the scoring. Running backs also take heavy hits and their careers are often short, so many teams think they can find a cheaper replacement in the draft.
+Why: Walker's $45 million deal stood out because big contracts for backs have become rare.
