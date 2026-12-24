@@ -19,7 +19,7 @@ A manager decides the lineup, the pitching changes and the mood in the clubhouse
 
 **Buster Posey**, a catcher, won titles with San Francisco in 2010, 2012 and 2014 and the 2012 NL MVP; since 2024 he has run the Giants' baseball operations. His pitcher, **Madison Bumgarner**, had one of the greatest postseasons ever in 2014.
 
-Four managers have recent titles or pennants. **Dave Roberts** has led the Dodgers to three titles (2020, 2024, 2025); as a Red Sox player in 2004, his stolen base in the ninth inning of ALCS Game 4 started Boston's comeback from 3-0 down. **John Schneider** managed the Blue Jays to the 2025 pennant. **Pat Murphy**, the 2024 NL Manager of the Year, led Milwaukee past the Dodgers and to its first title in 2026.
+Three managers have recent titles or pennants. **Dave Roberts** has led the Dodgers to three titles (2020, 2024, 2025); as a Red Sox player in 2004, his stolen base in the ninth inning of ALCS Game 4 started Boston's comeback from 3-0 down. **John Schneider** managed the Blue Jays to the 2025 pennant. **Pat Murphy**, the 2024 NL Manager of the Year, led Milwaukee past the Dodgers and to its first title in 2026.
 
 Three earlier greats: **Joe Torre**, the 1971 NL MVP as a player, managed the Yankees to four titles (1996, 1998, 1999, 2000). **Tony La Russa** won three, one with Oakland (1989) and two with St. Louis (2006, 2011). **Cito Gaston** led the Blue Jays to back-to-back titles in 1992 and 1993 and was the first Black manager to win a World Series.
 
@@ -29,7 +29,7 @@ Example: Bumgarner in the 2014 World Series against Kansas City. He won Game 1, 
 
 ## Watch out for
 
-Two Dave Robertses are easy to confuse with each other's teams. The Dodgers manager played for Boston in 2004, which is why Red Sox fans cheer him; he is not Dave Roberts the 1970s Padres pitcher. Similarly, the Blue Jays have had two managers named in this course's stories: Cito Gaston for the titles, John Schneider for the 2025 run.
+Two different ERAs get quoted for Bumgarner. The 0.43 is the 2014 World Series alone; the 0.25 covers his whole World Series career, across 2010, 2012 and 2014. Both are remarkable, but they measure different things, so check which one a stat line means.
 
 ## Questions
 
