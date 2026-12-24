@@ -5,48 +5,69 @@ when: 1325 | c. 250-1532
 unit: rebirth
 builds_on: renaiss
 visuals: photo:Machu Picchu | links
+sources: Maya civilization, Wikipedia => https://en.wikipedia.org/wiki/Maya_civilization ;; Tenochtitlan, Wikipedia => https://en.wikipedia.org/wiki/Tenochtitlan ;; Inca Empire, Wikipedia => https://en.wikipedia.org/wiki/Inca_Empire ;; Quipu, Wikipedia => https://en.wikipedia.org/wiki/Quipu
 ---
 
 ## Why it matters
 
-Millions of people lived in complex societies in the Americas before Europeans arrived; knowing them is essential to understanding what the conquest destroyed.
+In this lesson: the Maya, Tenochtitlan, the Inca and the quipu.
+
+Long before Europeans arrived, the Americas had cities larger than most in Europe, accurate calendars and huge road networks. Their achievements came from completely separate traditions, which makes them a test case for how civilizations develop.
 
 ## The basic idea
 
-The Maya of southern Mexico and Central America built city-states such as Tikal and Palenque, with pyramids, a sophisticated calendar and the only fully developed writing system in the pre-Columbian Americas. Their classic period peaked around 250 to 900 AD. The Aztecs (Mexica) founded Tenochtitlan on a lake in 1325; by 1500 it may have had 200,000 people, larger than any city in Spain.
+The **Maya**, in southern Mexico and Central America, built city-states like Tikal and Palenque, with stone pyramids, a full writing system and a calendar that tracked the movements of Venus. Their great cities peaked around 250 to 900, then many were abandoned, probably because of drought and war; Maya people and languages survive today.
+
+The **Aztecs** (Mexica) founded **Tenochtitlan** on an island in Lake Texcoco in 1325. By 1519 it held perhaps 200,000 people, larger than any city in Spain, with causeways, canals and floating gardens called chinampas.
+
+The **Inca**, from Cusco in Peru, built the largest empire in the Americas in under a century, stretching about 4,000 kilometres along the Andes, linked by some 40,000 kilometres of roads with rope bridges.
 
 ## How it works
 
-The Aztec Empire collected tribute from conquered peoples and practised large-scale human sacrifice to sustain the gods. In the Andes, the Inca built the largest empire in the Americas, Tawantinsuyu, stretching about 4,000 km along the mountains. They had no writing as we know it but recorded numbers with knotted cords (quipu), built 40,000 km of roads, and terraced mountainsides for farming. Machu Picchu was a royal estate.
+Example: running an empire without writing. The Inca had no alphabet. Officials kept records on **quipus**, bundles of knotted cords: the type and position of a knot stood for a number in a base-10 system, and colours probably showed what was counted. With quipus, runners and storehouses full of food and cloth along the roads, the Inca counted people, collected labour as tax and fed armies across mountains. Records don't need writing, only a shared code.
 
-## Going deeper
+## Watch out for
 
-Hernán Cortés conquered the Aztecs (1519 to 1521) with a few hundred Spaniards and tens of thousands of Indigenous allies who resented Aztec rule, while smallpox devastated Tenochtitlan. Francisco Pizarro captured the Inca emperor Atahualpa in 1532, during a civil war, and the empire fell.
-
-## In context
-
-North America also had large societies: Cahokia, near modern St. Louis, had perhaps 10,000 to 20,000 people around 1100, and the Haudenosaunee (Iroquois) Confederacy united five nations under the Great Law of Peace. Indigenous crops (maize, potatoes, beans, squash, tomatoes, cacao) went on to feed the world after 1492.
+"Aztec" is a later name; the people of Tenochtitlan called themselves Mexica, which is where "Mexico" comes from. And the Maya weren't one empire but many rival cities.
 
 ## Questions
 
 Type: short
-Q: What was the capital of the Aztec Empire?
-A: Tenochtitlan
-Also: Tenochtitlán
-Why: Built on a lake in 1325, Tenochtitlan stood where Mexico City is today.
+Q: When was Tenochtitlan founded?
+A: 1325
+Choices: 1066 ; 1492 ; 900
+Why: It was built on an island in Lake Texcoco.
 
-Type: recall
-Q: How did the Inca keep records without writing?
-A: With knotted cords called quipu
-Also: quipu ; knotted cords ; khipu
-Why: Quipu used knots of different types and positions on cords to record numbers and possibly other information.
+Type: short
+Q: What were quipus?
+A: Knotted cords used by the Inca to keep records
+Also: knotted cords ; Inca records
+Choices: Maya books ; Aztec calendars ; Inca bridges
+Why: Knots stood for numbers in a base-10 system.
 
-Type: recall
-Q: Why could a few hundred Spaniards defeat the Aztecs?
-A: Indigenous allies and smallpox, as well as steel and horses
-Also: allies and disease ; smallpox and allies
-Why: Tens of thousands of Indigenous allies fought alongside Cortés, and smallpox killed a large share of Tenochtitlan's people.
+Type: short
+Q: Why were many Maya cities abandoned around 900?
+A: Probably drought and war
+Also: drought ; drought and warfare
+Choices: Spanish conquest ; A volcano ; Plague from Europe
+Why: The Spanish arrived centuries later.
 
-Type: explain
-Q: In two to four sentences of your own: the Americas before 1492: Maya, Aztec and Inca. What is it, and why does it matter?
-Model: Before 1492 the Americas had great civilisations: Maya city-states with writing and calendars, the Aztec capital Tenochtitlan, and the vast Inca road empire recorded with quipu. Spanish conquerors won with Indigenous allies and the help of epidemic disease.
+Type: short
+Q: How long was the Inca road network?
+A: About 40,000 kilometres
+Also: 40,000 km
+Choices: About 400 kilometres ; About 4,000 kilometres ; About 400,000 kilometres
+Why: It linked the empire along the Andes.
+
+Type: short
+Q: What did the Aztecs call themselves?
+A: Mexica
+Choices: Maya ; Toltec ; Inca
+Why: The name "Mexico" comes from it.
+
+Type: short
+Q: About how many people lived in Tenochtitlan in 1519?
+A: About 200,000
+Also: 200,000
+Choices: About 2,000 ; About 20,000 ; About 2 million
+Why: It was larger than any city in Spain at the time.

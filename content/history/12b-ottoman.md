@@ -5,47 +5,67 @@ when: 1453 | 1299-1922
 unit: rebirth
 builds_on: americas
 visuals: photo:Topkapı Palace | links
+sources: Ottoman Empire, Wikipedia => https://en.wikipedia.org/wiki/Ottoman_Empire ;; Suleiman the Magnificent, Wikipedia => https://en.wikipedia.org/wiki/Suleiman_the_Magnificent ;; Millet (Ottoman Empire), Wikipedia => https://en.wikipedia.org/wiki/Millet_(Ottoman_Empire) ;; Devshirme, Wikipedia => https://en.wikipedia.org/wiki/Devshirme
 ---
 
 ## Why it matters
 
-For six centuries the Ottomans ruled where Europe, Asia and Africa meet, and the borders and conflicts of today's Middle East and Balkans grew out of their empire.
+In this lesson: Osman, Mehmed II, Suleiman, the millet system and the Janissaries.
+
+The Ottoman Empire lasted more than 600 years and at its height ruled from Hungary to Iraq and North Africa. Many of today's conflicts in the Balkans and the Middle East trace back to how it ruled and how it broke up.
 
 ## The basic idea
 
-Founded by Osman around 1299 in Anatolia, the Ottoman state expanded into the Balkans and took Constantinople in 1453 under Mehmed II, renaming it Istanbul in later usage. Selim I conquered Egypt and the Arab heartlands (1516 to 1517) and took the title of caliph. Suleiman the Magnificent (1520 to 1566) besieged Vienna in 1529 and reformed the law, earning the name Kanuni, the Lawgiver.
+The empire began around 1299 as a small state in northwest Anatolia led by **Osman**. It grew by conquering Byzantine and Balkan lands, and in 1453 **Mehmed II** took Constantinople and made it the capital. Under **Suleiman the Magnificent** (ruled 1520 to 1566) it reached its peak, besieging Vienna in 1529 and controlling much of the Mediterranean.
+
+The Ottomans ruled a mix of Muslims, Christians and Jews through the **millet system**: each religious community ran its own schools, courts for family law and charities under its own leaders, as long as it paid taxes and stayed loyal.
 
 ## How it works
 
-The empire was multi-religious. Under the millet system, Christian and Jewish communities ran their own religious and legal affairs and paid a tax. Elite soldiers, the Janissaries, were recruited as boys from Christian families through the devshirme and converted to Islam. Istanbul's mosques, such as the Süleymaniye built by the architect Sinan, rivalled any building in Europe.
+Example: the **devshirme** and the **Janissaries**. The state took boys from Christian families in the Balkans, converted them to Islam and trained them. The best became palace officials and even grand viziers; others became Janissaries, the sultan's elite infantry, among the first standing armies in Europe paid in cash. Because they had no family power base, they were loyal only to the sultan. Over time the Janissaries became powerful enough to overthrow sultans, and Mahmud II finally destroyed them in 1826.
 
-## Going deeper
+## Watch out for
 
-After a second failed siege of Vienna (1683), the empire slowly lost ground to Austria and Russia. Nationalism tore away Greece (1830s) and the Balkans, and Europeans called it the "sick man of Europe". It joined the Central Powers in World War I and collapsed in defeat.
-
-## In context
-
-The empire's end in 1922 led to the Republic of Turkey under Atatürk, who abolished the caliphate in 1924. The Sykes-Picot agreement and League of Nations mandates divided the Arab provinces between Britain and France, drawing borders for Iraq, Syria, Lebanon, Jordan and Palestine that still shape conflicts today. During the war, the Ottoman government carried out the Armenian genocide (1915 to 1916).
+The Ottoman Empire wasn't simply in decline after 1566. It kept adapting for centuries and lost most of its territory only in the 1800s and in the First World War; the republic of Turkey replaced it in 1923.
 
 ## Questions
 
 Type: short
-Q: Which sultan was known as "the Magnificent" and "the Lawgiver"?
-A: Suleiman
-Also: Suleiman the Magnificent ; Suleiman I ; Süleyman
-Why: Suleiman expanded the empire to its peak and reorganised Ottoman law.
+Q: Who founded the Ottoman state around 1299?
+A: Osman
+Also: Osman I
+Choices: Mehmed II ; Suleiman ; Saladin
+Why: The empire is named after him.
 
-Type: recall
+Type: short
+Q: Which sultan took Constantinople in 1453?
+A: Mehmed II
+Also: Mehmed the Conqueror ; Mehmed
+Choices: Suleiman the Magnificent ; Selim I ; Osman I
+Why: He made it the Ottoman capital.
+
+Type: short
 Q: What was the millet system?
-A: Religious communities ran their own affairs under Ottoman rule
-Also: self-governing religious communities
-Why: Christians and Jews kept their own religious leaders and family law while paying a special tax.
+A: Religious communities ran their own affairs under their own leaders
+Also: self-rule for religious communities
+Choices: A tax on wheat ; A military rank ; A trade route
+Why: It let Muslims, Christians and Jews live under one state.
 
-Type: order
-Q: Put these in order (earliest first).
-Items: Ottomans take Constantinople ; First siege of Vienna ; Second siege of Vienna ; Abolition of the caliphate
-Why: 1453, 1529, 1683 and 1924.
+Type: short
+Q: Who were the Janissaries?
+A: The sultan's elite infantry, recruited as boys
+Also: elite soldiers ; the sultan's infantry
+Choices: Ottoman merchants ; Religious judges ; Palace servants only
+Why: They were taken through the devshirme from Christian families.
 
-Type: explain
-Q: In two to four sentences of your own: the Ottoman Empire. What is it, and why does it matter?
-Model: The Ottoman Empire, founded around 1299, took Constantinople in 1453 and peaked under Suleiman the Magnificent, ruling many religious communities through the millet system. It declined from the late 1600s and collapsed after World War I, leaving modern Turkey and borders drawn by Britain and France.
+Type: short
+Q: Which city did Suleiman besiege in 1529?
+A: Vienna
+Choices: Rome ; Venice ; Budapest
+Why: The siege failed, marking the empire's limit in central Europe.
+
+Type: short
+Q: When was the Ottoman Empire replaced by the republic of Turkey?
+A: 1923
+Choices: 1453 ; 1826 ; 1918
+Why: It broke up after losing the First World War.

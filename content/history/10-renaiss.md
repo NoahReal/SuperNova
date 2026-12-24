@@ -5,51 +5,69 @@ when: 1450 | c. 1350-1550
 unit: rebirth
 builds_on: plague, islamic
 visuals: photo:Florence Cathedral | links
+sources: Renaissance, Wikipedia => https://en.wikipedia.org/wiki/Renaissance ;; Medici family, Wikipedia => https://en.wikipedia.org/wiki/House_of_Medici ;; Florence Cathedral dome, Wikipedia => https://en.wikipedia.org/wiki/Florence_Cathedral ;; Renaissance humanism, Wikipedia => https://en.wikipedia.org/wiki/Renaissance_humanism
 ---
 
 ## Why it matters
 
-The Renaissance revived classical learning and put human ability at the centre. It produced the art, science and confidence that drove European exploration and reform.
+In this lesson: Florence, the Medici, humanism and Brunelleschi's dome.
+
+The Renaissance, French for "rebirth", changed how Europeans saw art, learning and themselves. Perspective in painting, the idea of the "Renaissance man" and much of today's school curriculum come from it.
 
 ## The basic idea
 
-Starting in 14th-century Italy, scholars recovered Greek and Roman texts. Humanism celebrated human potential. Leonardo, Michelangelo and Raphael defined the era.
+The Renaissance began in Italian city-states in the 1300s and spread north by the 1500s. Italy had rich trading cities, banks and ruins of ancient Rome everywhere. Scholars called **humanists**, like Petrarch, hunted for lost Latin and Greek texts and argued that studying history, poetry and ethics made better citizens. Greek scholars arriving from Byzantium, especially after 1453, helped too.
+
+Money paid for it. In **Florence**, the **Medici** banking family paid artists and scholars for about three generations; Lorenzo de' Medici supported the young Michelangelo. Painters like Leonardo da Vinci and Raphael used **linear perspective**, worked out in Florence in the early 1400s, to make flat walls look deep.
 
 ## How it works
 
-Wealthy trading cities like Florence, and patrons like the Medici, funded artists and scholars. Greek scholars fleeing Constantinople (1453) brought texts west.
+Example: **Brunelleschi's dome**. Florence's cathedral had a hole 43 metres across where a dome was meant to go, and nobody since the Romans had built one that big. Wooden scaffolding couldn't span it. Filippo Brunelleschi, who had studied Roman ruins, designed a double shell of bricks laid in a herringbone pattern so each ring held itself up as it rose, with no frame underneath. Built from 1420 to 1436, it's still the largest brick dome in the world. It's the Renaissance in one building: study the ancients, then do something they never did.
 
-## Going deeper
+## Watch out for
 
-Linear perspective made paintings look like windows onto real space. That precise, measured way of seeing fed directly into the scientific revolution.
-
-## In context
-
-The Renaissance ("rebirth") began in the wealthy city-states of 14th-century Italy, especially Florence under the Medici. Humanists such as Petrarch recovered classical texts, and Greek scholars fleeing Constantinople (taken by the Ottomans in 1453) brought more. Artists studied anatomy and perspective: Brunelleschi's dome, Leonardo, Michelangelo's Sistine ceiling, Raphael. The new confidence in human ability and in reading original sources spread north, where Erasmus applied it to the Bible itself.
+The Middle Ages weren't simply "dark" before a sudden rebirth. Medieval scholars had preserved and studied many ancient texts, and Renaissance ideas reached most ordinary Europeans slowly, if at all.
 
 ## Questions
 
 Type: short
-Q: Where did the Renaissance begin?
-A: Italy
-Choices: England ; Spain
-Also: Florence ; Italian city-states
-Why: Rich Italian city-states, especially Florence, had money, classical ruins and scholars to start the revival.
+Q: What does "Renaissance" mean?
+A: Rebirth
+Also: re-birth
+Choices: Discovery ; Revolution ; Reform
+Why: Scholars saw it as a rebirth of ancient learning.
 
 Type: short
-Q: Humanism emphasised…
-A: human potential and classical learning
-Choices: strict obedience to the Church ; rejecting ancient texts
-Also: classical learning ; human potential
-Why: Humanists studied Greek and Roman texts and stressed what people can achieve in this life.
+Q: Which family of bankers paid for much of Florence's art?
+A: The Medici
+Also: Medici
+Choices: The Borgia ; The Habsburgs ; The Fugger
+Why: Lorenzo de' Medici supported the young Michelangelo.
 
-Type: recall
-Q: What helped fund Renaissance art?
-A: Wealthy merchant families like the Medici
-Choices: Peasant taxes ; Viking raids
-Also: the Medici ; patrons ; wealthy merchants
-Why: Banking families like the Medici paid artists and architects to display wealth, piety and civic pride.
+Type: short
+Q: What were humanists mainly interested in?
+A: Ancient texts and subjects like history, poetry and ethics
+Also: classical learning ; ancient Greek and Latin texts
+Choices: Only theology ; Building ships ; Overseas trade
+Why: They believed these subjects made better citizens.
 
-Type: explain
-Q: In two to four sentences of your own: renaissance. What is it, and why does it matter?
-Model: Starting in 14th-century Italy, scholars recovered Greek and Roman texts. Humanism celebrated human potential. Leonardo, Michelangelo and Raphael defined the era. The Renaissance revived classical learning and put human ability at the centre.
+Type: short
+Q: How did Brunelleschi build Florence's dome without scaffolding across it?
+A: A double brick shell laid so each ring held itself up
+Also: herringbone brickwork ; self-supporting rings
+Choices: With iron beams ; With concrete poured over wood ; It was carved from stone
+Why: It's still the largest brick dome in the world.
+
+Type: short
+Q: What technique made flat paintings look deep?
+A: Linear perspective
+Also: perspective
+Choices: Fresco ; Mosaic ; Gold leaf
+Why: It was worked out in Florence in the early 1400s.
+
+Type: short
+Q: Where did the Renaissance begin?
+A: In the Italian city-states
+Also: Italy ; Florence
+Choices: In Paris ; In London ; In Constantinople
+Why: Rich trading cities and Roman ruins made Italy the starting point.

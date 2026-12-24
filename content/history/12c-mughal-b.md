@@ -5,47 +5,67 @@ when: 1526 | 1526-1857
 unit: rebirth
 visuals: photo:Taj Mahal | map:India ; Pakistan ; Bangladesh | links
 builds_on: ottoman
+sources: Mughal Empire, Wikipedia => https://en.wikipedia.org/wiki/Mughal_Empire ;; Akbar, Wikipedia => https://en.wikipedia.org/wiki/Akbar ;; Taj Mahal, Wikipedia => https://en.wikipedia.org/wiki/Taj_Mahal ;; Aurangzeb, Wikipedia => https://en.wikipedia.org/wiki/Aurangzeb
 ---
 
 ## Why it matters
 
-At its height the Mughal Empire ruled most of South Asia and was one of the world's richest states. Its art and architecture, like the Taj Mahal, are world famous.
+In this lesson: Babur, Akbar, the Taj Mahal and Aurangzeb.
+
+For about 200 years the Mughals ruled most of the Indian subcontinent, then one of the two richest economies in the world. Their buildings, food, language and art still shape India, Pakistan and Bangladesh.
 
 ## The basic idea
 
-Babur, a descendant of Timur and Genghis Khan, founded the Mughal Empire after winning the Battle of Panipat in 1526. His grandson Akbar (ruled 1556-1605) expanded and organised it. Under Shah Jahan, who built the Taj Mahal as a tomb for his wife Mumtaz Mahal, and Aurangzeb, it reached its greatest size around 1700.
+**Babur**, a Central Asian prince descended from both Timur and Genghis Khan, invaded north India and won the battle of Panipat in 1526 using cannons and muskets. His grandson **Akbar** (ruled 1556 to 1605) built the real empire. A Muslim ruling a mostly Hindu population, he abolished the jizya tax on non-Muslims, married a Rajput princess, gave Hindu nobles high posts and held debates between scholars of different religions.
+
+The empire's wealth showed in its buildings. **Shah Jahan** built the **Taj Mahal** in Agra as a tomb for his wife Mumtaz Mahal, who died in 1631; about 20,000 workers took roughly 20 years to finish it.
 
 ## How it works
 
-The Mughals were Muslim rulers of a mostly Hindu population. Akbar promoted tolerance, abolished a tax on non-Muslims, married a Hindu princess and held debates among religious scholars. A system of ranked officials, the mansabdars, collected land revenue. India's textile industry made it a centre of world trade, producing perhaps a quarter of the world's manufactured goods.
+Example: two ways to rule. Akbar's tolerance won loyalty from Hindu Rajput kings, who led his armies. His great-grandson **Aurangzeb** (ruled 1658 to 1707) pushed the empire to its largest size but brought back the jizya in 1679 and fought long wars in the south. Rajputs, Sikhs and the Hindu Maratha kingdom rebelled. After his death the empire broke into regional states, and by the 1750s the British East India Company could play them against each other. The same empire grew under one policy and split under the other.
 
-## Going deeper
+## Watch out for
 
-After Aurangzeb, whose stricter religious policies and endless wars strained the empire, power passed to regional rulers such as the Marathas. The British East India Company gained control of Bengal after 1757 and gradually of most of India. The last Mughal emperor was exiled after the 1857 uprising.
-
-## In context
-
-Mughal culture blended Persian, Islamic and Indian traditions in painting, music, food and the Urdu language.
+The Mughals didn't fall overnight. Emperors kept their title in Delhi until 1857, though by then they had little power outside it.
 
 ## Questions
-Type: short
-Q: Who founded the Mughal Empire in 1526?
-A: Babur
-Choices: Akbar ; Shah Jahan
-Why: Babur won the First Battle of Panipat.
 
 Type: short
-Q: Which emperor was known for religious tolerance?
-A: Akbar
-Choices: Aurangzeb ; Babur
-Why: Akbar abolished the jizya tax on non-Muslims and hosted religious debates.
+Q: Which battle in 1526 began Mughal rule in India?
+A: Panipat
+Also: First Battle of Panipat
+Choices: Plassey ; Talikota ; Haldighati
+Why: Babur's guns beat a much larger army.
 
 Type: short
-Q: Who built the Taj Mahal?
-A: Shah Jahan
-Choices: Akbar ; Aurangzeb
-Why: He built it as a tomb for his wife Mumtaz Mahal.
+Q: What tax did Akbar abolish?
+A: The jizya on non-Muslims
+Also: jizya
+Choices: A salt tax ; A land tax ; A trade tax on Europeans
+Why: It was part of his policy of religious tolerance.
 
-Type: explain
-Q: In two to four sentences of your own: the Mughal Empire. What happened, and why does it matter?
-Model: Babur, a descendant of Timur and Genghis Khan, founded the Mughal Empire after winning the Battle of Panipat in 1526. His grandson Akbar (ruled 1556-1605) expanded and organised it. Under Shah Jahan, who built the Taj Mahal as a tomb for his wife Mumtaz Mahal, and Aurangzeb, it reached its greatest size around 1700.
+Type: short
+Q: Who built the Taj Mahal, and for whom?
+A: Shah Jahan, for his wife Mumtaz Mahal
+Also: Shah Jahan ; for Mumtaz Mahal
+Choices: Akbar, for his mother ; Aurangzeb, for himself ; Babur, for his son
+Why: She died in 1631.
+
+Type: short
+Q: Which emperor brought back the jizya in 1679?
+A: Aurangzeb
+Choices: Akbar ; Jahangir ; Humayun
+Why: Rebellions followed his harsher policies.
+
+Type: short
+Q: Who was Babur descended from?
+A: Timur and Genghis Khan
+Also: Timur ; Genghis Khan ; Tamerlane
+Choices: Alexander the Great ; Ashoka ; The Ottoman sultans
+Why: "Mughal" comes from the Persian word for Mongol.
+
+Type: short
+Q: Until when did Mughal emperors keep their title?
+A: 1857
+Choices: 1707 ; 1757 ; 1947
+Why: The British removed the last emperor after the 1857 uprising.

@@ -5,51 +5,68 @@ when: 1450 | c. 1450
 unit: rebirth
 builds_on: renaiss
 visuals: photo:Gutenberg Bible | links
+sources: Printing press, Wikipedia => https://en.wikipedia.org/wiki/Printing_press ;; Johannes Gutenberg, Wikipedia => https://en.wikipedia.org/wiki/Johannes_Gutenberg ;; Gutenberg Bible, Wikipedia => https://en.wikipedia.org/wiki/Gutenberg_Bible ;; Movable type, Wikipedia => https://en.wikipedia.org/wiki/Movable_type
 ---
 
 ## Why it matters
 
-Gutenberg's press (about 1440) made books cheap. Ideas could now spread faster than authorities could control them, enabling the Reformation and the Scientific Revolution.
+In this lesson: Gutenberg, movable type, the Gutenberg Bible and the spread of print.
+
+The printing press was the first mass medium. Within 50 years it put millions of books into Europe, and it made the Reformation, the Scientific Revolution and modern newspapers possible.
 
 ## The basic idea
 
-Movable metal type let printers produce hundreds of identical copies. Within 50 years, millions of books had been printed in Europe.
+Around 1450 in Mainz, Germany, **Johannes Gutenberg** combined several things: metal letters cast in a mould so each was identical (**movable type**), an oil-based ink that stuck to metal, and a screw press adapted from wine and paper making. A printer could set a page from loose letters, print hundreds of copies, then reuse the letters for the next page.
+
+China had printed with wooden blocks for centuries, and Korea had cast metal type by the 1200s; the 1377 Korean book *Jikji* is the oldest surviving one. But with only 26 letters, European alphabets suited movable type especially well.
 
 ## How it works
 
-Luther's pamphlets spread across Germany in weeks. Scientists could share exact diagrams and data, so findings could be checked and built on.
+Example: the cost of a book. Before printing, a scribe might take months to copy a Bible by hand. Gutenberg's workshop printed about 180 copies of the Bible around 1455. By 1500 more than 1,000 print shops had produced perhaps 20 million books in Europe, and prices fell so far that ordinary townspeople could own a pamphlet. When Martin Luther's writings came out after 1517, printers could turn out thousands of copies in weeks, faster than the Church could respond. Ideas no longer depended on who could afford a scribe.
 
-## Going deeper
+## Watch out for
 
-Every information technology since, newspapers, radio, the internet, has repeated the same pattern: cheaper copying shifts power from gatekeepers to networks.
-
-## In context
-
-Johannes Gutenberg combined movable metal type, oil-based ink and a press adapted from wine making in Mainz around 1450; his Bible was printed by 1455. Printing had existed in China and Korea, but the small Latin alphabet made movable type especially efficient. Within 50 years there were presses in over 250 European cities and perhaps 20 million books. Printing made texts cheaper, standard and fast to spread, which is why Luther's ideas could cross Europe in weeks, and why science could build on shared, accurate results.
+Gutenberg didn't invent printing or even movable type. What he invented was a complete system, type, ink and press together, that made printing fast and cheap enough to change a society.
 
 ## Questions
 
-Type: recall
-Q: Why did printing matter for the Reformation?
-A: Luther's ideas spread faster than the Church could suppress them
-Choices: It printed Bibles in Latin only ; It was banned
-Also: ideas spread fast ; spread ideas quickly
-Why: Printed pamphlets carried Luther's ideas across Germany within weeks, too fast to burn them all.
+Type: short
+Q: Where did Gutenberg develop his printing press?
+A: Mainz, Germany
+Also: Mainz ; Germany
+Choices: Venice ; Paris ; London
+Why: He worked there around 1450.
 
 Type: short
-Q: Gutenberg's press appeared around…
-A: 1440
-Choices: 1215 ; 1610
-Also: 1450 ; 1440s ; around 1450
-Why: Gutenberg was printing in Mainz by about 1440-1450; his Bible was finished by 1455.
+Q: What is movable type?
+A: Individual letters that can be arranged, printed and reused
+Also: reusable letters ; separate metal letters
+Choices: A press that moves on wheels ; Carved wooden pages ; Handwritten copies
+Why: The same letters could print page after page.
 
-Type: recall
-Q: Why did printing help science?
-A: Identical copies let others check and build on exact results
-Choices: It made experiments cheaper ; It replaced universities
-Also: identical copies ; accurate copies
-Why: Exact identical copies of tables and diagrams let scientists check and build on each other's results.
+Type: short
+Q: Which country had cast metal type before Gutenberg?
+A: Korea
+Choices: Japan ; India ; Persia
+Why: The Korean book Jikji of 1377 is the oldest surviving example.
 
-Type: explain
-Q: In two to four sentences of your own: the printing press. What is it, and why does it matter?
-Model: Movable metal type let printers produce hundreds of identical copies. Within 50 years, millions of books had been printed in Europe. Gutenberg's press (about 1440) made books cheap.
+Type: short
+Q: About how many books had been printed in Europe by 1500?
+A: About 20 million
+Also: 20 million ; millions
+Choices: About 20,000 ; About 200,000 ; About 2 billion
+Why: More than 1,000 print shops were working.
+
+Type: short
+Q: How did printing help Martin Luther?
+A: His writings could be copied in thousands within weeks
+Also: fast mass copies ; it spread his ideas quickly
+Choices: The Church printed them for him ; It translated them automatically ; It kept them secret
+Why: The Church couldn't respond as fast.
+
+Type: short
+Q: What was Gutenberg's real invention?
+A: A whole system of type, ink and press that made printing cheap
+Also: a complete printing system
+Choices: Paper ; The first printing of any kind ; The alphabet
+Why: Woodblock printing existed in China centuries earlier.
