@@ -1,85 +1,83 @@
 ---
 id: scientific-reasoning-4
-title: Pseudoscience, Anecdotal evidence and Base rate
+title: Base rates, anecdotes and the planes that came back
 unit: scientific-reasoning
 visuals: photo:Pseudoscience | links
 builds_on: scientific-reasoning-3
+sources: Survivorship bias, Wikipedia => https://en.wikipedia.org/wiki/Survivorship_bias ;; Abraham Wald, Wikipedia => https://en.wikipedia.org/wiki/Abraham_Wald ;; Base rate fallacy, Wikipedia => https://en.wikipedia.org/wiki/Base_rate_fallacy ;; Pseudoscience, Wikipedia => https://en.wikipedia.org/wiki/Pseudoscience
 ---
 
 ## Why it matters
 
-In this lesson: Pseudoscience, Anecdotal evidence, Base rate, Blinding, Operational definition, Cherry picking data, Sampling error and Survivorship bias in data.
+In this lesson: pseudoscience and anecdotal evidence, base rates, blinding and operational definitions, cherry picking and sampling error, and survivorship bias.
+
+The most convincing evidence often isn't the most reliable. A vivid story, a test that is "99 percent accurate" or a list of successful dropouts can all point you the wrong way. These ideas show you why.
 
 ## The basic idea
 
-Pseudoscience: Claims that look scientific but lack testability and evidence.
+**Pseudoscience** looks scientific but lacks testable claims and real evidence: astrology, for example, makes predictions vague enough to fit anything. It often leans on **anecdotal evidence**, personal stories rather than controlled study. A friend's recovery after a remedy is real, but you can't tell whether the remedy caused it.
 
-Anecdotal evidence: Evidence from personal stories rather than controlled study.
+The **base rate** is how common something is in the population, and ignoring it leads to big mistakes. Suppose a disease affects 1 in 1,000 people, and a test catches 99 percent of cases but also wrongly flags 5 percent of healthy people. Test 100,000 people: 100 have the disease and 99 test positive. Of the 99,900 healthy people, 5 percent, or 4,995, also test positive. So only 99 of 5,094 positives, about 2 percent, actually have the disease.
 
-Base rate: How common something is in the general population.
+Good studies use **blinding**, hiding who's in which group, to prevent bias, and **operational definitions**, stating exactly how a concept will be measured: "anxiety" becomes "a score above 10 on a named questionnaire". Bad arguments use **cherry picking**, reporting only the data that fit. Even honest samples show **sampling error**, natural variation between a sample and the whole population, which is why polls give margins of error.
 
-Blinding: Hiding group assignment to prevent bias.
+## How it works
 
-## More to know
+**Survivorship bias** is analyzing only the cases that made it through some filter and ignoring the ones that didn't.
 
-Operational definition: Defining a concept by how it will be measured.
+Example: During the Second World War, the Statistical Research Group at Columbia University studied where returning Allied bombers had bullet holes, with the idea of adding armour where damage clustered: wings and fuselage. Mathematician Abraham Wald pointed out the flaw. The sample included only planes that came back. Hits to the wings and fuselage were clearly survivable, since those planes had made it home. The areas with few holes, especially the engines, were where hits brought planes down, so those planes never appeared in the data. Armour belonged where the holes weren't. The same bias shows up when people study only successful companies, or only famous university dropouts, to learn what causes success.
 
-Cherry picking data: Reporting only favourable results.
+## Watch out for
 
-Sampling error: Natural variation between a sample and the population.
-
-Survivorship bias in data: Analyzing only the cases that survived a selection process.
+A test's accuracy isn't the chance that a positive result is right. When a condition is rare, even an accurate test produces mostly false positives, as the example above shows. Always ask how common the condition is first.
 
 ## Questions
 
 Type: short
-Q: Claims that look scientific but lack testability and evidence. Which scientific reasoning is this?
-A: Pseudoscience
-Choices: Survivorship bias in data ; Statistical significance
+Q: A disease affects 1 in 1,000 people. A test catches 99 percent of cases and falsely flags 5 percent of healthy people. About what share of positives truly have the disease?
+A: About 2 percent
+Also: 2 percent ; 2% ; about 2%
+Choices: About 99 percent ; About 95 percent ; About 50 percent
+Why: Of 100,000 people, 99 true positives sit among 5,094 positives in total.
 
 Type: short
-Q: Evidence from personal stories rather than controlled study. Which scientific reasoning is this?
+Q: Which mathematician saw that returning bombers showed where planes could survive hits, not where they needed armour?
+A: Abraham Wald
+Also: Wald
+Choices: Alan Turing ; John von Neumann ; Ronald Fisher
+Why: Planes hit in vulnerable spots never returned to be counted.
+
+Type: short
+Q: Where did Wald recommend adding armour?
+A: Where returning planes had few holes, such as the engines
+Also: the engines ; where the holes weren't
+Choices: Where returning planes had the most holes ; On the wings only ; Nowhere, since armour was useless
+Why: Few holes in returning planes meant hits there were fatal.
+
+Type: short
+Q: A researcher reports only the three trials that supported the hypothesis and leaves out seven that didn't. What is this?
+A: Cherry picking
+Also: cherry picking data
+Choices: Blinding ; Sampling error ; Operational definition
+Why: Selecting only favourable data gives a misleading picture.
+
+Type: short
+Q: Defining "stress" as "a score above 20 on a named questionnaire" is an example of what?
+A: An operational definition
+Also: operational definition
+Choices: Anecdotal evidence ; A base rate ; Pseudoscience
+Why: It states exactly how the concept will be measured.
+
+Type: short
+Q: "My uncle smoked all his life and lived to 95." What kind of evidence is this?
 A: Anecdotal evidence
-Choices: Sample size ; Survivorship bias in data
+Also: anecdote
+Choices: A randomized trial ; A meta-analysis ; A base rate
+Why: One story can't outweigh large studies of smokers' health.
 
 Type: short
-Q: How common something is in the general population. Which scientific reasoning is this?
-A: Base rate
-Choices: Sample size ; Law of large numbers
-
-Type: short
-Q: Hiding group assignment to prevent bias. Which scientific reasoning is this?
-A: Blinding
-Choices: Effect size ; Systematic review
-
-Type: short
-Q: Defining a concept by how it will be measured. Which scientific reasoning is this?
-A: Operational definition
-Choices: Systematic review ; Placebo effect
-
-Type: short
-Q: Reporting only favourable results. Which scientific reasoning is this?
-A: Cherry picking data
-Choices: p-value ; Base rate
-
-Type: short
-Q: Natural variation between a sample and the population. Which scientific reasoning is this?
-A: Sampling error
-Choices: Statistical significance ; Publication bias
-
-Type: short
-Q: Analyzing only the cases that survived a selection process. Which scientific reasoning is this?
-A: Survivorship bias in data
-Choices: Base rate ; Blinding
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Pseudoscience, Anecdotal evidence, Base rate, Blinding).
-Model: Pseudoscience: Claims that look scientific but lack testability and evidence. Anecdotal evidence: Evidence from personal stories rather than controlled study. Base rate: How common something is in the general population.
-
-Type: explain
-Q: Compare Pseudoscience and Anecdotal evidence. What is each one, and what is the key difference between them?
-Model: Pseudoscience: Claims that look scientific but lack testability and evidence. Anecdotal evidence: Evidence from personal stories rather than controlled study.
-
-Type: explain
-Q: Compare Base rate and Blinding. What is each one, and what is the key difference between them?
-Model: Base rate: How common something is in the general population. Blinding: Hiding group assignment to prevent bias.
+Q: Why do polls report a margin of error?
+A: Because of sampling error
+Also: sampling error
+Choices: Because of cherry picking ; Because pollsters lie ; Because of the placebo effect
+Why: Any sample differs somewhat from the full population by chance.

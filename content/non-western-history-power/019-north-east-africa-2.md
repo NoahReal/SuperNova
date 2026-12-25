@@ -1,96 +1,87 @@
 ---
 id: north-east-africa-2
-title: Saladin, Ethiopian highlands and Muhammad Ali's Egypt
+title: Saladin, the Ethiopian highlands, Muhammad Ali and independence
 unit: north-east-africa
 visuals: photo:Ethiopian Highlands | map:Ethiopia ; Algeria ; France ; Syria ; Ghana | links
 builds_on: north-east-africa-1
+sources: Saladin, Wikipedia => https://en.wikipedia.org/wiki/Saladin ;; Muhammad Ali of Egypt, Wikipedia => https://en.wikipedia.org/wiki/Muhammad_Ali_of_Egypt ;; Algerian War, Wikipedia => https://en.wikipedia.org/wiki/Algerian_War ;; Gold Coast (British colony), Wikipedia => https://en.wikipedia.org/wiki/Gold_Coast_(British_colony)
 ---
 
 ## Why it matters
 
-In this lesson: Saladin, Ethiopian highlands, Muhammad Ali's Egypt, Algerian War and Ghana independence.
+In this lesson: Saladin, the Ethiopian highlands, Muhammad Ali's Egypt, the Algerian War and Ghana's independence.
+
+North and north-east Africa have repeatedly produced leaders and states that pushed back against outside powers, from Crusaders to French settlers. Knowing these turning points explains why Saladin is still a hero across the Arab world, why Ethiopia is proud of never being colonised, and why Algeria's independence was so bloody.
 
 ## The basic idea
 
-What did Saladin achieve? He united Egypt and Syria and retook Jerusalem from Crusaders in 1187.
+Saladin, a Kurdish general, united Egypt and Syria under his rule in the 1170s and 1180s, surrounding the Crusader states. In July 1187 he destroyed the Crusader army at Hattin, and in October he retook Jerusalem, treating its Christian population far more mercifully than the Crusaders had treated Muslims and Jews in 1099. Even his European enemies praised his chivalry.
 
-Why was Ethiopia rarely conquered? Mountain terrain, a strong Christian state identity and capable leadership.
+Ethiopia was rarely conquered for three reasons: its rugged highlands, much of them over 2,000 metres, made invasion slow and costly; an ancient Christian monarchy gave it a strong shared identity; and capable rulers modernised its armies when needed, as Menelik II did before Adwa in 1896.
 
-How did Muhammad Ali modernize Egypt? He built a conscript army, state factories and cotton exports from 1805.
-
-Why was the Algerian War of independence (1954-62) so brutal? Algeria was legally part of France with about a million settlers, so France fought a long counterinsurgency.
-
-Why was Ghana's 1957 independence significant? It was the first sub-Saharan colony to gain independence, led by Kwame Nkrumah.
+Muhammad Ali, an Albanian officer in the Ottoman army, became governor of Egypt in 1805 and ruled until 1848. He crushed the old Mamluk elite, built a conscript army, state factories and schools, and made Egypt a major exporter of long-staple cotton. His dynasty ruled Egypt until 1952.
 
 ## How it works
 
-Saladin: Unity and a call for jihad gave him the army to beat the Crusader states at Hattin.
+Example: France invaded Algeria in 1830 and, unlike most colonies, made it legally part of France, with about a million European settlers, called pieds-noirs, by the 1950s. When the National Liberation Front (FLN) launched its war in 1954, France fought to keep it, using mass detention and torture, while the FLN also used terror against civilians. Hundreds of thousands died. Algeria became independent on July 5, 1962. Count the years: 1962 − 1830 = 132 years of French rule. Because settlers had lived there for generations, nearly all of them left for France within months, one of the largest sudden migrations of the century.
 
-Ethiopian highlands: Highlands made invasion costly.
-
-Muhammad Ali's Egypt: State monopoly of cotton funded the army.
-
-Algerian War: The FLN used guerrilla warfare and international pressure, while France used torture.
-
-Ghana independence: Peaceful mass political pressure convinced Britain to leave.
+Ghana, the former British Gold Coast, became independent on March 6, 1957, led by Kwame Nkrumah, the first colony south of the Sahara to do so. It used strikes, boycotts and elections rather than war, and it inspired independence movements across the continent; 17 African countries became independent in 1960 alone.
 
 ## Watch out for
 
-Saladin: His empire fragmented after his death.
-
-Ethiopian highlands: Internal rivalries and drought still created crises.
-
-Muhammad Ali's Egypt: Debts from his successors led to British control in 1882.
-
-Algerian War: It toppled France's Fourth Republic and shaped decolonization.
-
-Ghana independence: It inspired a wave, with 17 African states independent in 1960.
+Saladin was Kurdish, not Arab or Turkish, though he ruled Arab lands and fought alongside Turkish troops. National heroes are often claimed by more than one modern nation.
 
 ## Questions
 
-Type: recall
-Q: What did Saladin achieve?
-A: He united Egypt and Syria and retook Jerusalem from Crusaders in 1187.
-Choices: An Ethiopian trading empire that minted coins and adopted Christianity around the 4th century under Ezana. ; Algeria was legally part of France with about a million settlers, so France fought a long counterinsurgency.
-Why: Unity and a call for jihad gave him the army to beat the Crusader states at Hattin. His empire fragmented after his death.
+Type: short
+Q: In which year did Saladin retake Jerusalem?
+A: 1187
+Choices: 1099 ; 1204 ; 1258
+Why: He defeated the Crusaders at Hattin in July and took the city in October 1187.
 
-Type: recall
-Q: Why was Ethiopia rarely conquered?
-A: Mountain terrain, a strong Christian state identity and capable leadership.
-Choices: Algeria was legally part of France with about a million settlers, so France fought a long counterinsurgency. ; A Nubian kingdom south of Egypt whose kings ruled Egypt as the 25th Dynasty around 744-656 BCE.
-Why: Highlands made invasion costly. Internal rivalries and drought still created crises.
+Type: short
+Q: What was Saladin's ethnic background?
+A: Kurdish
+Also: Kurd
+Choices: Arab ; Turkish ; Persian
+Why: Saladin came from a Kurdish family serving Turkish rulers in Syria.
 
-Type: recall
-Q: How did Muhammad Ali modernize Egypt?
-A: He built a conscript army, state factories and cotton exports from 1805.
-Choices: Annual floods deposited fertile silt in an otherwise arid land. ; It was the first sub-Saharan colony to gain independence, led by Kwame Nkrumah.
-Why: State monopoly of cotton funded the army. Debts from his successors led to British control in 1882.
+Type: short
+Q: Which feature of Ethiopia's geography made it hard to conquer?
+A: Its rugged highlands
+Also: mountains ; highlands
+Choices: Its vast deserts ; Its long coastline ; Its dense rainforest
+Why: Much of Ethiopia lies above 2,000 metres, cut by deep gorges.
 
-Type: recall
-Q: Why was the Algerian War of independence (1954-62) so brutal?
-A: Algeria was legally part of France with about a million settlers, so France fought a long counterinsurgency.
-Choices: He built a conscript army, state factories and cotton exports from 1805. ; A Shia caliphate founded in North Africa that took Egypt in 969 and founded Cairo and Al-Azhar.
-Why: The FLN used guerrilla warfare and international pressure, while France used torture. It toppled France's Fourth Republic and shaped decolonization.
+Type: short
+Q: Which crop did Muhammad Ali make Egypt's main export?
+A: Cotton
+Also: long-staple cotton
+Choices: Wheat ; Sugar ; Coffee
+Why: Egyptian long-staple cotton was prized by European textile mills.
 
-Type: recall
-Q: Why was Ghana's 1957 independence significant?
-A: It was the first sub-Saharan colony to gain independence, led by Kwame Nkrumah.
-Choices: Both sought control of Mediterranean trade, Rome won three Punic Wars, ending with Carthage destroyed in 146 BCE. ; He built a conscript army, state factories and cotton exports from 1805.
-Why: Peaceful mass political pressure convinced Britain to leave. It inspired a wave, with 17 African states independent in 1960.
+Type: short
+Q: France ruled Algeria from 1830 to 1962. How many years is that?
+A: 132
+Also: 132 years
+Choices: 72 ; 100 ; 162
+Why: 1962 minus 1830 is 132.
+
+Type: short
+Q: Why did France fight so hard to keep Algeria?
+A: It was legally part of France, with about a million settlers
+Also: it was part of France ; large settler population
+Choices: It held France's only oil wells ; It was France's capital in wartime ; The UN had ordered France to stay
+Why: Algeria was divided into French départements, unlike ordinary colonies.
+
+Type: short
+Q: Who led Ghana to independence in 1957?
+A: Kwame Nkrumah
+Also: Nkrumah
+Choices: Jomo Kenyatta ; Ahmed Ben Bella ; Patrice Lumumba
+Why: Ghana was the first colony south of the Sahara to become independent.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Saladin, Ethiopian highlands, Muhammad Ali's Egypt, Algerian War).
-Model: What did Saladin achieve? He united Egypt and Syria and retook Jerusalem from Crusaders in 1187. Why was Ethiopia rarely conquered? Mountain terrain, a strong Christian state identity and capable leadership. How did Muhammad Ali modernize Egypt? He built a conscript army, state factories and cotton exports from 1805.
-
-Type: explain
-Q: Compare Saladin and Ethiopian highlands. What is each one, and what is the key difference between them?
-Model: What did Saladin achieve? He united Egypt and Syria and retook Jerusalem from Crusaders in 1187. Why was Ethiopia rarely conquered? Mountain terrain, a strong Christian state identity and capable leadership.
-
-Type: explain
-Q: Compare Muhammad Ali's Egypt and Algerian War. What is each one, and what is the key difference between them?
-Model: How did Muhammad Ali modernize Egypt? He built a conscript army, state factories and cotton exports from 1805. Why was the Algerian War of independence (1954-62) so brutal? Algeria was legally part of France with about a million settlers, so France fought a long counterinsurgency.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Saladin ; Muhammad Ali's Egypt ; Algerian War ; Ghana independence
-Why: Saladin: 1187. Muhammad Ali's Egypt: 1805. Algerian War: 1954. Ghana independence: 1957.
+Q: Why was Algeria's road to independence far more violent than Ghana's?
+Model: Algeria was legally part of France and home to about a million European settlers, so French governments treated it as national territory and fought a long war to keep it. Ghana had few settlers and Britain was already preparing self-government, so independence came through elections and negotiation.
+Why: Large settler populations made decolonisation much bloodier, as in Algeria, Kenya and Rhodesia.

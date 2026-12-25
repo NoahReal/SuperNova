@@ -1,85 +1,82 @@
 ---
 id: argument-and-logic-vocab-3
-title: Tautology, Contradiction and Necessary condition
+title: Necessary, sufficient and the laws of thought
 unit: argument-and-logic-vocab
 visuals: photo:Contradiction | links
 builds_on: argument-and-logic-vocab-2
+sources: Necessity and sufficiency, Wikipedia => https://en.wikipedia.org/wiki/Necessity_and_sufficiency ;; De Morgan's laws, Wikipedia => https://en.wikipedia.org/wiki/De_Morgan%27s_laws ;; Law of excluded middle, Wikipedia => https://en.wikipedia.org/wiki/Law_of_excluded_middle ;; Canada Elections Act, Wikipedia => https://en.wikipedia.org/wiki/Canada_Elections_Act
 ---
 
 ## Why it matters
 
-In this lesson: Tautology, Contradiction, Necessary condition, Sufficient condition, Law of non-contradiction, Law of excluded middle, Law of identity and De Morgan's laws.
+In this lesson: tautologies and contradictions, necessary and sufficient conditions, the three laws of thought and De Morgan's laws.
+
+Rules, contracts and computer code all depend on getting "and", "or" and "not" exactly right. A single slip, confusing what's required with what's enough, can flip a conclusion completely.
 
 ## The basic idea
 
-Tautology: A statement that is true in every possible case.
+A **tautology** is a statement true in every possible case: "It's raining or it isn't." A **contradiction** is false in every possible case: "It's raining and it isn't." Neither tells you anything about the world, which is exactly why they're useful for checking logic.
 
-Contradiction: A statement that is false in every possible case.
+A **necessary condition** must be present for something to happen: oxygen is necessary for fire. A **sufficient condition** guarantees it: being a square is sufficient for being a rectangle. Something can be necessary without being sufficient (oxygen alone doesn't start a fire) or sufficient without being necessary (a rectangle needn't be a square).
 
-Necessary condition: Something that must be true for another thing to be true.
+Three classic **laws of thought** go back to Aristotle. The **law of identity**: everything is identical to itself (A is A). The **law of non-contradiction**: a statement can't be both true and false in the same sense at the same time. The **law of excluded middle**: every statement is either true or false, with no third option. Some modern logics question excluded middle, but standard logic keeps all three.
 
-Sufficient condition: Being a square is sufficient for being a rectangle.
+**De Morgan's laws**, set out by British mathematician Augustus De Morgan in 1847, tell you how to negate "and" and "or". Not (A and B) equals (not A) or (not B). Not (A or B) equals (not A) and (not B). Negating swaps "and" with "or".
 
-## More to know
+## How it works
 
-Law of non-contradiction: A statement cannot be both true and false in the same way at once.
+Example: To vote in a Canadian federal election, you must be a Canadian citizen and at least 18 years old on election day. Each is a necessary condition; neither alone is sufficient. Now ask who can't vote. By De Morgan's law, not (citizen and 18 or older) equals (not a citizen) or (under 18). So a 30-year-old permanent resident can't vote, and neither can a 16-year-old citizen: failing either condition is enough. A common slip is to write "not a citizen and under 18", which would wrongly cover only people who fail both conditions. Being a citizen aged 18 or older is sufficient for eligibility; you still need to register and prove your identity to actually cast a ballot.
 
-Law of excluded middle: Every statement is either true or false.
+## Watch out for
 
-Law of identity: Everything is identical to itself.
-
-De Morgan's laws: Rules for negating conjunctions and disjunctions: not(A and B) equals (not A) or (not B).
+Don't reverse necessary and sufficient. "Studying is necessary to pass" means if you passed, you studied; it doesn't promise that studying makes you pass. "If P then Q" makes P sufficient for Q and Q necessary for P.
 
 ## Questions
 
 Type: short
-Q: A statement that is true in every possible case. Which thing is this?
-A: Tautology
-Choices: Biconditional ; Counterexample
+Q: "It's raining or it isn't." What kind of statement is this?
+A: A tautology
+Also: tautology
+Choices: A contradiction ; A conditional ; A hypothesis
+Why: It's true whatever the weather, so it's true in every case.
 
 Type: short
-Q: A statement that is false in every possible case. Which thing is this?
-A: Contradiction
-Choices: Deductive argument ; Soundness versus validity
+Q: Oxygen must be present for a fire, but doesn't start one alone. What kind of condition is oxygen?
+A: Necessary but not sufficient
+Also: necessary
+Choices: Sufficient but not necessary ; Both necessary and sufficient ; Neither necessary nor sufficient
+Why: Fire also needs fuel and heat.
 
 Type: short
-Q: Something that must be true for another thing to be true. Which thing is this?
-A: Necessary condition
-Choices: Counterexample ; Argument
+Q: Being a square is what kind of condition for being a rectangle?
+A: Sufficient
+Also: sufficient condition
+Choices: Necessary ; Necessary and sufficient ; Neither
+Why: Every square is a rectangle, but rectangles needn't be squares.
 
 Type: short
-Q: Being a square is sufficient for being a rectangle. Which thing is this?
-A: Sufficient condition
-Choices: Disjunction ; Contradiction
+Q: Which law says a statement can't be both true and false in the same sense at once?
+A: The law of non-contradiction
+Also: law of non-contradiction ; non-contradiction
+Choices: The law of identity ; The law of excluded middle ; De Morgan's law
+Why: It rules out a statement and its denial both holding.
 
 Type: short
-Q: A statement cannot be both true and false in the same way at once. Which thing is this?
-A: Law of non-contradiction
-Choices: Counterexample ; Hitchens's razor
+Q: By De Morgan's laws, "not (A and B)" equals what?
+A: (Not A) or (not B)
+Also: not A or not B
+Choices: (Not A) and (not B) ; A or B ; Not A and B
+Why: Negating an "and" turns it into an "or" of the negations.
 
 Type: short
-Q: Every statement is either true or false. Which thing is this?
-A: Law of excluded middle
-Choices: Premise ; Hanlon's razor
+Q: Who can't vote in a Canadian federal election, given you must be a citizen and at least 18?
+A: Anyone who is not a citizen or is under 18
+Also: non-citizens or people under 18
+Choices: Only non-citizens under 18 ; Only people under 18 ; Only non-citizens
+Why: Failing either necessary condition is enough to be ineligible.
 
 Type: short
-Q: Everything is identical to itself. Which thing is this?
-A: Law of identity
-Choices: Argument from analogy ; Inductive generalization
-
-Type: short
-Q: Rules for negating conjunctions and disjunctions: not(A and B) equals (not A) or (not B). Which thing is this?
-A: De Morgan's laws
-Choices: Syllogism ; Premise
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Tautology, Contradiction, Necessary condition, Sufficient condition).
-Model: Tautology: A statement that is true in every possible case. Contradiction: A statement that is false in every possible case. Necessary condition: Something that must be true for another thing to be true.
-
-Type: explain
-Q: Compare Tautology and Contradiction. What is each one, and what is the key difference between them?
-Model: Tautology: A statement that is true in every possible case. Contradiction: A statement that is false in every possible case.
-
-Type: explain
-Q: Compare Necessary condition and Sufficient condition. What is each one, and what is the key difference between them?
-Model: Necessary condition: Something that must be true for another thing to be true. Sufficient condition: Being a square is sufficient for being a rectangle.
+Q: In which year did Augustus De Morgan publish the laws named after him?
+A: 1847
+Choices: 1687 ; 1905 ; 1776
+Why: De Morgan set them out in his book Formal Logic in 1847.

@@ -1,107 +1,82 @@
 ---
 id: africa-the-americas-1
-title: Mali Empire and Mansa Musa, Great Zimbabwe and Atlantic slave trade
+title: Mali, Great Zimbabwe, the Atlantic slave trade and the Americas
 unit: africa-the-americas
 visuals: photo:Great Zimbabwe | links
+sources: Mansa Musa, Wikipedia => https://en.wikipedia.org/wiki/Mansa_Musa ;; Atlantic slave trade, Wikipedia => https://en.wikipedia.org/wiki/Atlantic_slave_trade ;; Tenochtitlan, Wikipedia => https://en.wikipedia.org/wiki/Tenochtitlan ;; Columbian exchange, Wikipedia => https://en.wikipedia.org/wiki/Columbian_exchange
 ---
 
 ## Why it matters
 
-In this lesson: Mali Empire and Mansa Musa, Great Zimbabwe, Atlantic slave trade, Inca road system, Aztec Tenochtitlan and Columbian Exchange.
+In this lesson: the Mali Empire and Mansa Musa, Great Zimbabwe, the Atlantic slave trade, the Inca road system, Aztec Tenochtitlan and the Columbian Exchange.
+
+Africa and the Americas had wealthy, well-run states long before Europeans arrived, and their meeting after 1492 reshaped the whole planet, from what you eat to who lives where. The potatoes, tomatoes and chocolate in your kitchen are part of this story; so is one of history's greatest crimes.
 
 ## The basic idea
 
-Why was Mansa Musa so famous? Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth.
+Power in these societies rested on controlling trade and organising labour. The Mali Empire grew rich in the 1300s by controlling West African gold and the salt trade across the Sahara. Its ruler Mansa Musa made a pilgrimage to Mecca in 1324 with so much gold that its price in Cairo stayed depressed for years. Great Zimbabwe, a stone city built from about 1100 to 1450, linked inland gold fields and cattle herds to Swahili ports on the Indian Ocean.
 
-What was Great Zimbabwe? A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast.
-
-Why did the Atlantic slave trade grow so large? European plantation economies needed cheap labour and African polities sold captives within existing networks.
-
-How did the Inca govern without writing or wheels? Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together.
-
-Why was Tenochtitlan so remarkable? An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
-
-What was the Columbian Exchange? The transfer of crops, animals and diseases between the Old and New Worlds after 1492.
+In the Andes, the Inca ran an empire without writing or wheeled vehicles. About 40,000 kilometres of roads, relay runners called chasqui, storehouses and knotted-cord records called quipu held it together, and a labour tax called mit'a built the roads and terraces. In the Valley of Mexico, the Aztec capital Tenochtitlan stood on an island in a lake, joined to shore by causeways, and fed perhaps 200,000 people with chinampas, raised garden beds built in the shallow water.
 
 ## How it works
 
-Mali Empire and Mansa Musa: Controlling trans-Saharan trade and gold mines funded the empire.
+After 1492, the Columbian Exchange moved crops, animals and diseases between the hemispheres. Maize and potatoes fed growing populations in Europe, Africa and Asia; horses, cattle and wheat crossed the other way. Smallpox and other Old World diseases killed a large majority of Indigenous Americans within about a century. Hernán Cortés took Tenochtitlan in 1521 with the help of tens of thousands of Indigenous allies who resented Aztec tribute, and Francisco Pizarro found an Inca Empire already torn by smallpox and civil war.
 
-Great Zimbabwe: It linked interior gold fields to Swahili ports and Arab traders.
+Plantations of sugar, tobacco and later cotton needed labour, and European traders bought captives from African states and dealers along the coast.
 
-Atlantic slave trade: Profit across the triangular trade drove supply and demand.
-
-Inca road system: Mit'a labour tax built infrastructure and fed the state.
-
-Aztec Tenochtitlan: Chinampas gave intensive year-round yields of food.
-
-Columbian Exchange: Potatoes and maize fed Europe and Asia while Old World diseases killed many Indigenous Americans.
+Example: The Slave Voyages database estimates that about 12.5 million Africans were forced onto ships between the 1500s and the 1860s, and about 10.7 million survived the crossing. Subtract and you get about 1.8 million deaths at sea, and 1.8 ÷ 12.5 is about 0.14, so roughly one person in seven died on the Middle Passage alone, before counting deaths during capture or on plantations.
 
 ## Watch out for
 
-Mali Empire and Mansa Musa: His spending reportedly depressed gold prices in Cairo for years.
-
-Great Zimbabwe: Environmental stress and shifting trade routes contributed to its decline.
-
-Atlantic slave trade: It caused enormous human suffering and depopulated regions and distorted African development.
-
-Inca road system: The Inca fell quickly when civil war and smallpox weakened them before Pizarro.
-
-Aztec Tenochtitlan: Tribute resentment let Cortés ally with subject peoples against it.
-
-Columbian Exchange: Gains in calories came with catastrophic population loss.
+Do not picture the Columbian Exchange as a fair swap. The Old World gained new crops and calories; the Americas lost most of their people to disease, and Africa lost millions to enslavement. Gains and losses fell on very different peoples.
 
 ## Questions
 
-Type: recall
-Q: Why was Mansa Musa so famous?
-A: Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth.
-Choices: The transfer of crops, animals and diseases between the Old and New Worlds after 1492. ; A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast.
-Why: Controlling trans-Saharan trade and gold mines funded the empire. His spending reportedly depressed gold prices in Cairo for years.
+Type: short
+Q: What two goods did the Mali Empire's wealth depend on?
+A: Gold and salt
+Also: gold and the salt trade
+Choices: Silk and spices ; Ivory and copper ; Cotton and sugar
+Why: Mali controlled gold fields and the trans-Saharan routes where salt was traded.
 
-Type: recall
-Q: What was Great Zimbabwe?
-A: A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast.
-Choices: An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands. ; Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together.
-Why: It linked interior gold fields to Swahili ports and Arab traders. Environmental stress and shifting trade routes contributed to its decline.
+Type: short
+Q: What did Great Zimbabwe connect through trade?
+A: Inland gold fields and Indian Ocean ports
+Also: interior gold and the Swahili coast ; gold fields and coastal ports
+Choices: The Sahara and the Mediterranean ; Egypt and Ethiopia ; The Congo and the Atlantic
+Why: Gold went to Swahili ports, where Arab and Indian traders bought it.
 
-Type: recall
-Q: Why did the Atlantic slave trade grow so large?
-A: European plantation economies needed cheap labour and African polities sold captives within existing networks.
-Choices: Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth. ; Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together.
-Why: Profit across the triangular trade drove supply and demand. It caused enormous human suffering and depopulated regions and distorted African development.
+Type: short
+Q: What were the Inca chasqui?
+A: Relay runners who carried messages
+Also: relay runners ; messengers
+Choices: Knotted-cord records ; Stone storehouses ; Royal priests
+Why: Runners passed messages along the road network from station to station.
 
-Type: recall
-Q: How did the Inca govern without writing or wheels?
-A: Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together.
-Choices: The transfer of crops, animals and diseases between the Old and New Worlds after 1492. ; An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
-Why: Mit'a labour tax built infrastructure and fed the state. The Inca fell quickly when civil war and smallpox weakened them before Pizarro.
+Type: short
+Q: What were chinampas in Tenochtitlan?
+A: Raised garden beds built in the lake
+Also: floating gardens ; raised fields in the lake
+Choices: Stone temples ; Canoe docks ; Military barracks
+Why: They gave intensive, year-round harvests that fed a huge city.
 
-Type: recall
-Q: Why was Tenochtitlan so remarkable?
-A: An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
-Choices: Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together. ; A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast.
-Why: Chinampas gave intensive year-round yields of food. Tribute resentment let Cortés ally with subject peoples against it.
+Type: short
+Q: Why did tens of thousands of Indigenous people help Cortés against the Aztecs?
+A: They resented paying Aztec tribute
+Also: resentment of Aztec tribute ; they were Aztec subjects or enemies
+Choices: Cortés paid them in gold ; They were Spanish citizens ; They feared Inca invasion
+Why: Peoples such as the Tlaxcalans saw a chance to break Aztec rule.
 
-Type: recall
-Q: What was the Columbian Exchange?
-A: The transfer of crops, animals and diseases between the Old and New Worlds after 1492.
-Choices: European plantation economies needed cheap labour and African polities sold captives within existing networks. ; An island capital with causeways, canals and chinampa floating gardens supported hundreds of thousands.
-Why: Potatoes and maize fed Europe and Asia while Old World diseases killed many Indigenous Americans. Gains in calories came with catastrophic population loss.
+Type: short
+Q: About 12.5 million Africans were forced onto ships and about 10.7 million survived. Roughly what share died at sea?
+A: About one in seven
+Also: 14 percent ; about 14% ; one seventh
+Choices: About one in twenty ; About one in three ; About half
+Why: 1.8 million deaths divided by 12.5 million is about 0.14.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mali Empire and Mansa Musa, Great Zimbabwe, Atlantic slave trade, Inca road system).
-Model: Why was Mansa Musa so famous? Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth. What was Great Zimbabwe? A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast. Why did the Atlantic slave trade grow so large? European plantation economies needed cheap labour and African polities sold captives within existing networks.
-
-Type: explain
-Q: Compare Mali Empire and Mansa Musa and Great Zimbabwe. What is each one, and what is the key difference between them?
-Model: Why was Mansa Musa so famous? Mali controlled gold and salt trade routes, and his 1324 pilgrimage to Mecca displayed immense wealth. What was Great Zimbabwe? A medieval stone city (c. 1100-1450) that controlled gold and cattle trade between inland Africa and the Indian Ocean coast.
-
-Type: explain
-Q: Compare Atlantic slave trade and Inca road system. What is each one, and what is the key difference between them?
-Model: Why did the Atlantic slave trade grow so large? European plantation economies needed cheap labour and African polities sold captives within existing networks. How did the Inca govern without writing or wheels? Roads, runners (chasqui), storehouses and quipu knotted records tied the empire together.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Great Zimbabwe ; Mali Empire and Mansa Musa ; Columbian Exchange
-Why: Great Zimbabwe: 1100. Mali Empire and Mansa Musa: 1324. Columbian Exchange: 1492.
+Type: short
+Q: Which American crop became a staple across Europe after the Columbian Exchange?
+A: The potato
+Also: potato ; potatoes ; maize
+Choices: Rice ; Wheat ; Barley
+Why: Potatoes produce many calories on little land and helped European populations grow.

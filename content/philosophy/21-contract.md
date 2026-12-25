@@ -6,49 +6,76 @@ unit: society
 builds_on: ethq, plato
 visuals: photo:Leviathan (Hobbes book) | links
 bridge: history/enlight
+sources: Social contract, Wikipedia => https://en.wikipedia.org/wiki/Social_contract ;; Leviathan (Hobbes book), Wikipedia => https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book) ;; Two Treatises of Government, Wikipedia => https://en.wikipedia.org/wiki/Two_Treatises_of_Government ;; The Social Contract, Wikipedia => https://en.wikipedia.org/wiki/The_Social_Contract
 ---
 
 ## Why it matters
 
-Why should anyone obey a government? Social contract theory answered "because we would agree to it", and that answer built modern democracies.
+In this lesson: the state of nature, Hobbes's Leviathan, Locke's natural rights and right to resist, Rousseau's general will, and the problem of consent.
+
+Why should you obey the government? You never signed anything. Social contract theory answers by imagining life without government and asking what reasonable people would agree to. Its ideas sit in Canada's Charter of Rights, the US Declaration of Independence and every argument about when protest is justified.
 
 ## The basic idea
 
-Hobbes (1651): without government, life is "nasty, brutish, and short", so we give power to a sovereign. Locke (1689): we keep natural rights to life, liberty and property; governments that violate them can be overthrown.
+**Thomas Hobbes** (1588-1679) wrote Leviathan (1651) after the English Civil War. He imagined a **state of nature** with no government: everyone roughly equal, competing for scarce resources and fearing attack. The result would be a "war of every man against every man", and life would be "solitary, poor, nasty, brutish, and short". To escape, people would rationally hand nearly all power to an absolute sovereign who keeps the peace. Almost any government beats chaos.
+
+**John Locke** (1632-1704), in his Two Treatises of Government (1689), pictured a more peaceful state of nature governed by natural law, where people already have **natural rights to life, liberty and property**. The problem is that there is no neutral judge to settle disputes. People consent to government to protect their rights. Government is a trust: if a ruler violates those rights, the people may resist and replace it.
+
+**Jean-Jacques Rousseau** (1712-1778) opened The Social Contract (1762) with "Man is born free, and everywhere he is in chains." Legitimate law, he argued, expresses the **general will**: what free and equal citizens would choose for the common good, not just the sum of private interests. Obeying laws you share in making is a form of freedom.
 
 ## How it works
 
-Rousseau (1762): legitimate authority comes from the general will of the people. Locke's ideas run straight into the American Declaration of Independence.
+Each thinker's picture of the state of nature determines how much power government gets. Fear of chaos (Hobbes) justifies strong rule. Pre-existing rights (Locke) set limits on it. Shared self-government (Rousseau) makes the people sovereign.
 
-## Going deeper
+Example: Trace Locke into a real document. On 4 July 1776, the US Declaration of Independence said people have rights to "Life, Liberty and the pursuit of Happiness", that governments derive "their just powers from the consent of the governed", and that when a government destroys these ends, people may "alter or to abolish it". That is Locke's argument almost step for step, 87 years after the Two Treatises. Canada's Charter of Rights and Freedoms (1982) protects life, liberty and security of the person in section 7, another Lockean echo.
 
-Nobody actually signed the contract. Modern versions (Rawls) treat it as a test: what rules would reasonable people agree to?
+## Watch out for
 
-## In context
-
-Social contract theory asks why we should obey the state. Thomas Hobbes, writing after the English Civil War, imagined a state of nature without government, a war of all against all where life is "solitary, poor, nasty, brutish, and short"; people would rationally give power to an absolute sovereign (Leviathan, 1651). John Locke's state of nature was more peaceful, with natural rights to life, liberty and property; government is a trust, and people may resist a ruler who violates rights (1689). Jean-Jacques Rousseau argued that legitimate law expresses the general will of free and equal citizens (1762).
+The obvious objection: you never actually agreed. Locke answered with **tacit consent**: by living in a country and using its protection, you consent. Hume replied that a poor peasant who can't afford to leave hasn't really consented, any more than a person carried onto a ship while asleep consents to the captain's rule by not jumping overboard. Modern contract theorists, like John Rawls, treat the contract as hypothetical: a test of what fair people would agree to.
 
 ## Questions
 
 Type: short
-Q: Who described life without government as "nasty, brutish, and short"?
-A: Hobbes
-Choices: Locke ; Rousseau
-Also: Thomas Hobbes
-Why: Hobbes's Leviathan (1651) said that without government life is solitary, poor, nasty, brutish and short.
+Q: How did Hobbes describe life in the state of nature?
+A: Solitary, poor, nasty, brutish, and short
+Also: nasty, brutish and short
+Choices: Free, equal and peaceful ; Happy and simple ; Ruled by natural law and reason
+Why: Without government, he thought, fear and conflict would rule.
 
-Type: recall
-Q: Locke's idea most visible in the US Declaration of Independence is…
-A: natural rights and the right to replace a government that violates them
-Choices: absolute monarchy ; the general will
-Also: natural rights ; right to revolution
-Why: The Declaration's "life, liberty and the pursuit of happiness" and right to alter government come from Locke.
+Type: short
+Q: What did Hobbes think people should give power to?
+A: An absolute sovereign
+Also: a sovereign ; the Leviathan
+Choices: A council of philosophers ; Each local village ; No one at all
+Why: Almost any government beats the war of all against all.
 
-Type: order
-Q: Put these works in order (earliest first).
-Items: Hobbes, Leviathan (1651) ; Locke, Two Treatises (1689) ; Rousseau, The Social Contract (1762)
-Why: Leviathan 1651, Two Treatises 1689, The Social Contract 1762.
+Type: short
+Q: Which natural rights did Locke name?
+A: Life, liberty and property
+Choices: Life, liberty and happiness ; Speech, religion and assembly ; Food, shelter and work
+Why: The US Declaration later changed "property" to "the pursuit of Happiness".
+
+Type: short
+Q: What may people do, according to Locke, when a ruler violates their rights?
+A: Resist and replace the government
+Also: resist ; rebel
+Choices: Nothing, they must obey ; Leave the country only ; Ask the church to rule
+Why: Government is a trust that can be broken.
+
+Type: short
+Q: What did Rousseau call the will of citizens aimed at the common good?
+A: The general will
+Also: general will
+Choices: The will of all ; The sovereign's will ; Natural law
+Why: The will of all is just the sum of private interests.
+
+Type: short
+Q: What is Locke's answer to "I never agreed to obey"?
+A: Tacit consent
+Choices: Divine right ; Majority rule ; The veil of ignorance
+Why: Living under a government's protection counts as consent.
 
 Type: explain
-Q: In two to four sentences of your own: social contract: Hobbes, Locke, Rousseau. What is it, and why does it matter?
-Model: Hobbes (1651): without government, life is "nasty, brutish, and short", so we give power to a sovereign. Locke (1689): we keep natural rights to life, liberty and property; governments that violate them can be overthrown. Why should anyone obey a government? Social contract theory answered "because we would agree to it", and that answer built modern democracies.
+Q: How do Hobbes, Locke and Rousseau each explain why people accept a government?
+Model: Hobbes says people accept an absolute sovereign because life without government would be a terrifying war of all against all. Locke says people consent to a limited government to protect natural rights to life, liberty and property, and may resist if it violates them. Rousseau says legitimate government expresses the general will of free and equal citizens, so obeying it is a form of self-rule.
+Why: Their pictures of the state of nature decide how much power government gets.

@@ -1,58 +1,76 @@
 ---
 title: Kaohsiung and Ulaanbaatar: a port and a steppe capital
+sources: Ulaanbaatar, Wikipedia => https://en.wikipedia.org/wiki/Ulaanbaatar ;; Kaohsiung, Wikipedia => https://en.wikipedia.org/wiki/Kaohsiung ;; Mongol Empire, Wikipedia => https://en.wikipedia.org/wiki/Mongol_Empire ;; Ottawa climate, Wikipedia => https://en.wikipedia.org/wiki/Ottawa
 ---
 
 ## Why it matters
 
 In this lesson: Kaohsiung and Ulaanbaatar.
 
-This short lesson pairs two very different cities: a busy Pacific port in Taiwan and the coldest national capital in the world, on the open steppe of Mongolia. Together they show how geography sets a city's possibilities.
+These two cities are a study in opposites. Kaohsiung is a warm, humid seaport that trades with the whole world; Ulaanbaatar is a freezing, landlocked capital on the steppe, wedged between Russia and China. Comparing them shows how much access to the sea shapes a country's choices.
 
 ## The basic idea
 
-Kaohsiung, in southern Taiwan, grew around one of the deepest natural harbours in East Asia. It is Taiwan's largest port and its centre of steel, petrochemicals and shipbuilding. In recent years it has cleaned up its once-polluted Love River and converted old warehouses into arts districts, a common path for industrial ports.
+A port city can trade with anyone; a landlocked capital depends on its neighbours.
 
-Ulaanbaatar, the capital of Mongolia, is the coldest national capital on earth, with winter temperatures often below -30 °C. It holds nearly half of Mongolia's 3.5 million people; many live in gers, traditional felt tents, on the edge of the city, and coal stoves make its winter air among the most polluted in the world.
+Kaohsiung, in southern Taiwan, grew around one of the deepest natural harbours in East Asia. It is Taiwan's largest port and its centre for steel, petrochemicals and shipbuilding. In recent decades it cleaned up its once-polluted Love River and turned old harbour warehouses into arts districts, a path many industrial ports have followed. In 2009 Kaohsiung hosted the World Games, building a solar-roofed stadium for the event.
+
+Ulaanbaatar, Mongolia's capital, lies at about 1,350 m on the open steppe and is the coldest national capital on earth. In 2025 it had about 1.8 million people, almost half of all Mongolians. Many live in ger districts on the city's edge, in traditional round felt tents or small houses heated by coal or wood stoves, and the smoke makes its winter air among the most polluted in the world.
+
+Mongolia was the heart of the largest connected land empire in history, founded by Genghis Khan in 1206, which stretched from Korea to Eastern Europe. In the 20th century it became a communist state aligned with the Soviet Union, and in 1990 a peaceful revolution made it a democracy. Today it exports coal and copper, mostly to China, and tries to balance its two giant neighbours by building ties with "third neighbours" such as Japan, South Korea, the United States and Canada.
 
 ## How it works
 
-Mongolia was the heart of the largest land empire in history, created by Genghis Khan in the 1200s, which stretched from Korea to Eastern Europe. In the 20th century it became a Soviet-aligned communist state, then a democracy in 1990. Today it is squeezed between two giants, Russia and China, and lives largely from exporting coal and copper, much of it to China.
-
-The contrast: Kaohsiung uses its sea access to trade with the world; Ulaanbaatar, landlocked between two powers, depends on whoever lets its minerals pass.
+Example: Ulaanbaatar's average temperature in January is about -21 °C, and night lows often fall to between -36 and -40 °C. Ottawa, Canada's capital, averages about -10 °C in January. Subtract: -21 - (-10) = -11, so Ulaanbaatar is about 11 degrees colder on average in the coldest month. The cold comes from its high altitude and its position deep inside Asia, far from any ocean that could soften winter.
 
 ## Watch out for
 
-Ulaanbaatar is the coldest national capital, colder than Moscow or Ottawa. Mongolia is a democracy, independent of China; Inner Mongolia is a region of China. Genghis Khan's empire was the largest contiguous land empire in history.
+Mongolia is an independent country; Inner Mongolia is a region inside China. And Ulaanbaatar, not Moscow or Ottawa, is the coldest national capital, even though Ottawa is often called one of the coldest.
 
 ## Questions
 
 Type: short
-Q: Which is the coldest national capital in the world?
-A: Ulaanbaatar.
+Q: Which is Taiwan's largest port?
+A: Kaohsiung
+Choices: Keelung ; Taipei ; Taichung
+Why: It grew around a deep natural harbour in the south.
+
+Type: short
+Q: Which national capital is the coldest on earth?
+A: Ulaanbaatar
 Also: Ulan Bator
-Why: Winter temperatures often fall below -30 °C.
-
-Type: recall
-Q: Why is Ulaanbaatar's winter air among the most polluted in the world?
-A: Many residents live in gers on the city's edge and burn coal in stoves for heat during the long, bitter winters.
-Why: Cold air traps the smoke over the city.
+Choices: Ottawa ; Moscow ; Astana
+Why: Its January average is about -21 °C.
 
 Type: short
-Q: Who founded the largest contiguous land empire in history?
-A: Genghis Khan.
-Also: Chinggis Khan
-Why: In the 1200s it stretched from Korea to Eastern Europe.
-
-Type: recall
-Q: How does being landlocked between Russia and China shape Mongolia's economy?
-A: It depends on its neighbours, especially China, to buy and transport its main exports, coal and copper.
-Why: It has no sea access of its own.
+Q: About what share of Mongolia's people live in Ulaanbaatar?
+A: Almost half
+Also: half ; about 50%
+Choices: About a tenth ; About a quarter ; About 90%
+Why: The city had about 1.8 million people in 2025.
 
 Type: short
-Q: Which Taiwanese port is the centre of its steel and shipbuilding industries?
-A: Kaohsiung.
-Why: It has one of the deepest natural harbours in East Asia.
+Q: What are the traditional round felt tents of Mongolia called?
+A: Gers
+Also: ger ; yurts ; yurt
+Choices: Tipis ; Igloos ; Kraals
+Why: Ger districts ring Ulaanbaatar.
+
+Type: short
+Q: If Ulaanbaatar averages -21 °C in January and Ottawa -10 °C, how much colder is Ulaanbaatar?
+A: About 11 degrees
+Also: 11 ; 11 degrees colder
+Choices: About 1 degree ; About 31 degrees ; About 21 degrees
+Why: -21 minus -10 is -11.
+
+Type: short
+Q: Who founded the Mongol Empire in 1206?
+A: Genghis Khan
+Also: Chinggis Khan ; Temujin
+Choices: Kublai Khan ; Tamerlane ; Attila
+Why: It became the largest connected land empire in history.
 
 Type: explain
-Q: In two to four sentences of your own, explain how geography sets the possibilities of Kaohsiung and Ulaanbaatar.
-Model: Kaohsiung has a deep harbour, so it trades with the whole world and built heavy industry. Ulaanbaatar is landlocked and extremely cold, depending on Russia and China to export its minerals. Sea access and climate shape what each city can do.
+Q: Why does Mongolia try to build ties with "third neighbours" such as Japan, the United States and Canada?
+Model: Mongolia is landlocked between Russia and China, which control its trade routes and buy most of its exports, so it risks depending too heavily on either. Building friendships, trade and investment with other democracies gives it more options and helps protect its independence.
+Why: A landlocked country balances big neighbours by finding partners farther away.

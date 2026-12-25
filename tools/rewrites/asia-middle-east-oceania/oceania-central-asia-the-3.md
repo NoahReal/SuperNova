@@ -1,59 +1,77 @@
 ---
 title: Outback, reef and the cities of New Zealand
+sources: Subnational Population Estimates: At 30 June 2025, Mirage News (Stats NZ) => https://www.miragenews.com/subnational-population-estimates-at-30-june-2025-1559427/ ;; New Zealand population reaches 5.3m, The Financial Express => https://thefinancialexpress.com.bd/world/new-zealand-population-reaches-53m ;; Alice Springs, Wikipedia => https://en.wikipedia.org/wiki/Alice_Springs ;; Auckland volcanic field, Wikipedia => https://en.wikipedia.org/wiki/Auckland_volcanic_field
 ---
 
 ## Why it matters
 
 In this lesson: Cairns, Alice Springs, Auckland and Wellington.
 
-From the Great Barrier Reef to the red centre of Australia and across the Tasman Sea to New Zealand, these four cities show how differently people live in Oceania: by the reef, in the desert, in a harbour megacity and in a windy capital on a fault line.
+These four cities are gateways: to the Great Barrier Reef, to the red heart of Australia, to the Pacific and to New Zealand's government. They show how Australia's tourism depends on nature, and how New Zealand's biggest city and its capital play very different roles.
 
 ## The basic idea
 
-Cairns, in tropical north Queensland, is the main gateway to the Great Barrier Reef and the Daintree Rainforest, one of the oldest rainforests on earth. Tourism drives the city, which ties its economy to the health of the reef.
+In Australia these towns are doors to famous landscapes; in New Zealand, one city holds the people and another holds the power.
 
-Alice Springs sits almost in the middle of the Australian continent, the main town of the Outback, about 1,500 km from the nearest big city. It began as a station on the Overland Telegraph Line in the 1870s and is the base for visiting Uluru and the surrounding Aboriginal lands; Aboriginal Australians make up a large share of its population.
+Cairns, in tropical north Queensland, is the main gateway to the Great Barrier Reef and the Daintree Rainforest, one of the oldest rainforests on earth. Tourism drives its economy, so the health of the reef matters directly to local jobs.
+
+Alice Springs sits close to the centre of the continent, the main town of the Outback, roughly 1,500 km by road from both Adelaide and Darwin. It began in the 1870s as a station on the Overland Telegraph Line, which linked Australia to the world by cable. It is a base for visiting Uluru and nearby Aboriginal lands, and Aboriginal Australians make up a large share of its people.
+
+Across the Tasman Sea, Auckland is New Zealand's largest city. It sits on a narrow isthmus between two harbours, on top of a field of about 50 small volcanoes, and has one of the largest Polynesian populations of any city in the world.
+
+Wellington, at the southern tip of the North Island, has been the capital since 1865, chosen for its central position between the two main islands. It is famously windy, sitting where winds funnel through Cook Strait, and it lies on active fault lines, so its buildings are designed to withstand earthquakes.
 
 ## How it works
 
-Across the Tasman Sea, Auckland is New Zealand's largest city, home to about a third of the country's people, built on a narrow isthmus between two harbours and on top of a field of around 50 small volcanoes. It has one of the largest Polynesian populations of any city in the world.
-
-Wellington, at the southern tip of the North Island, has been the capital since 1865, chosen for its central position between the two main islands. It is famously windy, sitting in the gap of Cook Strait, and it lies on active fault lines, so its buildings are designed for earthquakes.
+Example: At June 30, 2025, Stats NZ estimated about 1.8 million people in Auckland, and New Zealand as a whole had about 5.3 million. Divide: 1.8 / 5.3 = about 0.34, so roughly one New Zealander in three lives in Auckland. Its growth slowed to 1.0% that year, and more people moved out of Auckland to other parts of the country than moved in; the city still grew because of births and people arriving from overseas. Wellington city's population actually fell slightly, by 0.3%.
 
 ## Watch out for
 
-Wellington, not Auckland, is New Zealand's capital. Alice Springs is in the Northern Territory. Cairns is in Queensland, far north of Brisbane.
+Wellington, not Auckland, is New Zealand's capital, just as Canberra, not Sydney, is Australia's. Alice Springs is in the Northern Territory, not Queensland, and Cairns is far north of Brisbane, about 1,700 km by road.
 
 ## Questions
 
 Type: short
-Q: Which is New Zealand's capital, and why was it chosen?
-A: Wellington, chosen in 1865 for its central position between the North and South Islands.
-Also: Wellington
-Why: Auckland is larger but less central.
+Q: Which city is the main gateway to the Great Barrier Reef?
+A: Cairns
+Choices: Alice Springs ; Darwin ; Brisbane
+Why: Reef boats leave daily from Cairns in tropical Queensland.
 
-Type: recall
-Q: Why is Alice Springs so isolated?
-A: It sits in the middle of the Australian continent, in the Outback, about 1,500 km from the nearest big city.
-Why: It began as a telegraph station in the 1870s.
+Type: short
+Q: Why was Alice Springs first founded in the 1870s?
+A: As a station on the Overland Telegraph Line
+Also: telegraph station ; Overland Telegraph
+Choices: As a gold-mining camp ; As a military base ; As a cattle port
+Why: The line linked Australia to the world by cable.
 
 Type: short
 Q: About what share of New Zealanders live in Auckland?
-A: About a third.
-Also: a third ; one third
-Why: It is the country's economic centre.
+A: About a third
+Also: one third ; 34% ; one in three
+Choices: About a tenth ; About half ; About two thirds
+Why: About 1.8 million of 5.3 million people live there.
 
 Type: short
-Q: Which city is the main gateway to the Great Barrier Reef?
-A: Cairns.
-Why: Its economy depends on reef tourism.
+Q: Auckland is built on a field of about how many small volcanoes?
+A: About 50
+Also: 50 ; around 50
+Choices: About 5 ; About 500 ; About 5,000
+Why: The Auckland volcanic field shapes its hills and harbours.
 
 Type: short
-Q: What is Auckland built on top of?
-A: A field of around 50 small volcanoes.
-Also: volcanoes ; a volcanic field
-Why: Its hills are old volcanic cones.
+Q: Since which year has Wellington been New Zealand's capital?
+A: 1865
+Choices: 1840 ; 1901 ; 1947
+Why: It was chosen for its central position between the islands.
+
+Type: short
+Q: Which strait makes Wellington so windy?
+A: Cook Strait
+Also: Cook
+Choices: Bass Strait ; Foveaux Strait ; Torres Strait
+Why: Winds funnel through the gap between the North and South Islands.
 
 Type: explain
-Q: In two to four sentences of your own, explain how nature shapes life in these four cities.
-Model: Cairns depends on the Great Barrier Reef and rainforest for tourism. Alice Springs is shaped by the isolation and dryness of the Outback. Auckland sits on volcanoes and Wellington on fault lines, so both must plan for natural hazards.
+Q: Why is Wellington, not Auckland, New Zealand's capital?
+Model: In 1865 the capital was moved from Auckland to Wellington because Wellington sits at the bottom of the North Island, close to the South Island across Cook Strait. That central position made it easier to govern both islands and eased fears in the South Island, which was then growing fast from gold and farming.
+Why: Central location mattered more than size.

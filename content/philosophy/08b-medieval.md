@@ -5,48 +5,79 @@ when: 1265 | 354-1347
 unit: greeks
 builds_on: arist
 visuals: photo:Summa Theologica | links
+sources: Augustine of Hippo, Wikipedia => https://en.wikipedia.org/wiki/Augustine_of_Hippo ;; Thomas Aquinas, Wikipedia => https://en.wikipedia.org/wiki/Thomas_Aquinas ;; Five Ways (Aquinas), Wikipedia => https://en.wikipedia.org/wiki/Five_Ways_(Aquinas) ;; Occam's razor, Wikipedia => https://en.wikipedia.org/wiki/Occam%27s_razor
 ---
 
 ## Why it matters
 
-For a thousand years philosophy in Europe and the Islamic world worked within religion, and its question, how faith and reason fit together, is still debated.
+In this lesson: Augustine on evil and faith, Islamic and Jewish philosophers, Aquinas on faith and reason, natural law, and Ockham's razor.
+
+For about a thousand years, philosophy in Europe and the Islamic world worked within religion. The question it wrestled with, how faith and reason fit together, is still debated in universities, courts and science classrooms. Ockham's razor, the rule to prefer simpler explanations, is used by scientists every day.
 
 ## The basic idea
 
-Augustine of Hippo (354 to 430) blended Christianity with Plato's ideas. In his Confessions and City of God he explored sin, grace, time and free will, arguing that evil is not a thing but an absence of good. Faith, he said, comes first: "I believe in order to understand."
+**Augustine of Hippo** (354-430), a bishop in North Africa, blended Christian faith with Plato's ideas. His Confessions is often called the first Western autobiography; his City of God answered pagans who blamed Christianity for the sack of Rome in 410. He argued that evil is not a thing God created but an absence, or privation, of good, as blindness is the absence of sight. He gave faith priority: "I believe in order to understand."
+
+**Islamic and Jewish philosophers** kept Greek philosophy alive and developed it. Avicenna (Ibn Sina, about 980-1037) argued for a "necessary being" whose existence explains everything else. Averroes (Ibn Rushd, 1126-1198) wrote such thorough commentaries on Aristotle that Latin writers called him "the Commentator", and he defended philosophy against al-Ghazali's attack. Maimonides (1138-1204) did similar work for Judaism.
+
+**Thomas Aquinas** (1225-1274), an Italian Dominican friar teaching in Paris, brought Aristotle, recovered through these Arabic and Jewish scholars, into Christian thought. In his Summa Theologiae he argued that faith and reason can't truly conflict, because both come from God. Reason alone can show some truths, such as that God exists; revelation adds others, such as the Trinity.
 
 ## How it works
 
-Thomas Aquinas (1225 to 1274) brought Aristotle, rediscovered through Arabic and Jewish scholars such as Averroes and Maimonides, into Christian thought. In the Summa Theologica he argued that faith and reason cannot truly conflict, because both come from God. Reason can prove some things, like God's existence (his Five Ways), while revelation adds others, like the Trinity.
+Aquinas offered **Five Ways** to show God exists, each starting from something observed: motion, cause, contingency, degrees of perfection and order in nature. He also set out **natural law** theory: moral rules can be known by reason because they follow from human nature and its built-in purposes, such as preserving life and living in society. Natural law still shapes Catholic ethics and ideas of human rights.
 
-## Going deeper
+Example: Follow Aquinas's Second Way, from causes. Your birth was caused by your parents, theirs by their parents, and so on. Nothing causes itself. Aquinas argued the chain of causes can't go back forever, because if there were no first cause there would be no later causes either, including your birth. So there must be a first uncaused cause, "which everyone calls God". Critics ask why the chain can't be infinite, and why a first cause must be the God of Christianity.
 
-Aquinas's natural law theory says moral rules can be known by reason because they follow from human nature and its purposes. It still shapes Catholic ethics and ideas of human rights. Later, William of Ockham argued that much of theology could not be proved by reason, and his razor (do not multiply entities without necessity) became a principle of simplicity.
+## Watch out for
 
-## In context
-
-Islamic philosophers led the way: Avicenna (Ibn Sina) argued for a necessary being, and Averroes (Ibn Rushd) defended philosophy against al-Ghazali's attack. Their translations and commentaries carried Aristotle back to Europe. Medieval universities, including Paris and Oxford, grew out of these debates.
+The Middle Ages weren't a time when reason stopped. Medieval universities such as Paris and Oxford grew out of these debates. And not everyone agreed with Aquinas: William of Ockham (about 1287-1347) argued that much theology couldn't be proved by reason at all. His principle, later called Ockham's razor, says not to multiply entities beyond necessity: prefer the simpler explanation.
 
 ## Questions
 
 Type: short
-Q: Who wrote the Confessions and City of God?
-A: Augustine
-Also: Augustine of Hippo ; Saint Augustine
-Why: Augustine's works shaped Western Christian ideas of sin, grace and history.
-
-Type: recall
-Q: Why did Aquinas think faith and reason cannot really conflict?
-A: Both come from God, so truth cannot contradict truth
-Also: both come from God
-Why: Aquinas held that reason and revelation are two routes to one truth.
+Q: According to Augustine, what is evil?
+A: An absence of good
+Also: privation of good ; absence of good
+Choices: A force equal to God ; A creation of God ; A physical substance
+Why: As blindness is the absence of sight, evil is the absence of good.
 
 Type: short
-Q: Which principle says not to multiply entities beyond necessity?
-A: Ockham's razor
-Also: Occam's razor ; the razor
-Why: William of Ockham's principle favours the simplest explanation that works.
+Q: Which saying captures Augustine's view of faith and reason?
+A: I believe in order to understand
+Choices: I think, therefore I am ; Know thyself ; God is dead
+Why: For Augustine, faith comes first and leads to understanding.
 
-Type: explain
-Q: In two to four sentences of your own: faith and reason: Augustine and Aquinas. What is it, and why does it matter?
-Model: Augustine joined Christianity with Plato and saw evil as an absence of good; Aquinas brought Aristotle into Christian thought, arguing that faith and reason agree and that natural law can be known by reason. Islamic philosophers like Avicenna and Averroes carried this tradition.
+Type: short
+Q: Which thinker did Latin writers call "the Commentator"?
+A: Averroes
+Also: Ibn Rushd
+Choices: Avicenna ; Maimonides ; Al-Ghazali
+Why: His commentaries on Aristotle were the most thorough.
+
+Type: short
+Q: What is the name of Aquinas's great work?
+A: The Summa Theologiae
+Also: Summa Theologica ; Summa
+Choices: City of God ; The Confessions ; The Guide for the Perplexed
+Why: It argues that faith and reason can't truly conflict.
+
+Type: short
+Q: What does Aquinas's Second Way argue from?
+A: Causes
+Also: cause ; causation
+Choices: Motion ; Order in nature ; Degrees of perfection
+Why: It argues there must be a first uncaused cause.
+
+Type: short
+Q: What does natural law theory hold?
+A: Moral rules can be known by reason from human nature
+Also: morality is knowable by reason
+Choices: Laws of physics decide morality ; Only revealed law is binding ; Rulers create all moral rules
+Why: It still shapes Catholic ethics and human rights ideas.
+
+Type: short
+Q: What does Ockham's razor advise?
+A: Prefer the simpler explanation
+Also: do not multiply entities beyond necessity
+Choices: Doubt everything ; Trust the oldest authority ; Always choose the newest theory
+Why: Scientists still use it to choose between rival explanations.

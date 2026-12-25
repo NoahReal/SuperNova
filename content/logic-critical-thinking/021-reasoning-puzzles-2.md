@@ -1,115 +1,82 @@
 ---
 id: reasoning-puzzles-2
-title: Light switches, Sock drawer and River crossing
+title: Switches, socks, river crossings and a method for any puzzle
 unit: reasoning-puzzles
 visuals: photo:Light switch | links
 builds_on: reasoning-puzzles-1
 photo_from: logic-iq-training/reasoning-puzzles-2
+sources: Wolf, goat and cabbage problem, Wikipedia => https://en.wikipedia.org/wiki/Wolf,_goat_and_cabbage_problem ;; Pigeonhole principle, Wikipedia => https://en.wikipedia.org/wiki/Pigeonhole_principle ;; How to Solve It, Wikipedia => https://en.wikipedia.org/wiki/How_to_Solve_It ;; Balance puzzle, Wikipedia => https://en.wikipedia.org/wiki/Balance_puzzle
 ---
 
 ## Why it matters
 
-In this lesson: Light switches, Sock drawer, River crossing, Heavier ball, Truth in numbers, Age puzzle and Solving puzzles.
+In this lesson: the light switches, the sock drawer, the river crossing, the heavier ball, catch-up and age puzzles, and a method for solving puzzles.
+
+Classic puzzles reward a calm, structured approach over cleverness. The method you practise here, reading carefully, setting up the problem and checking your answer, works just as well on exam questions and real decisions.
 
 ## The basic idea
 
-Three switches control a bulb in another room and you may enter once. How do you find the right switch? Turn one on for a while, switch it off, turn another on, then enter.
+**Light switches**: three switches outside a room control one bulb inside, and you may enter once. Turn switch 1 on for a few minutes, turn it off, turn switch 2 on, then go in. Lit means switch 2, off but warm means switch 1, off and cold means switch 3. Heat carries the extra information.
 
-A drawer has 10 black and 10 white socks in the dark. How many must you take to guarantee a matching pair? 3.
+**Sock drawer**: with 10 black and 10 white socks in the dark, take 3 to guarantee a pair. With only two colours, 3 socks must include two of the same, by the **pigeonhole principle**: put more items than boxes, and some box gets two.
 
-A farmer has a wolf, a goat and a cabbage and a boat for himself plus one item. What must he take first? The goat.
+**Heavier ball**: find the heavy one among 8 in 2 weighings. Weigh 3 against 3. If they balance, it's one of the other 2; weigh them. If not, take the heavier 3, weigh 1 against 1, and the third is the answer if they balance.
 
-Eight balls look identical but one is heavier. Using a balance scale, what is the minimum number of weighings to find it? 2.
+**Catch-up**: a train leaves at 3:00 at 60 km/h; another leaves at 4:00 at 90 km/h. At 4:00, the first is 60 km ahead, and the gap closes at 30 km/h, so it takes 2 hours: 6:00. **Age**: a father is 4 times his son's age, and in 20 years he'll be twice it. With son s: 4s + 20 = 2(s + 20), so 2s = 20 and s = 10.
 
-If a train leaves at 3:00 going 60 km/h and another leaves the same place at 4:00 going 90 km/h, when does the second catch up? 6:00.
-
-A father is four times as old as his son. In 20 years he will be twice as old. How old is the son now? 10.
-
-What is a good order for tackling a reasoning puzzle? Read, restate, set up, solve, check.
+Mathematician George Pólya's 1945 book *How to Solve It* gave a lasting method: understand the problem, make a plan, carry it out, look back. In practice: read, restate, set up, solve, check.
 
 ## How it works
 
-Light switches: Lit means the second switch, warm but off means the first and cold means the third.
-
-Sock drawer: With 3 socks, two must share a colour by the pigeonhole principle.
-
-River crossing: Wolf and goat or goat and cabbage cannot be left alone, so the goat goes first and he brings others back and forth.
-
-Heavier ball: Weigh 3 against 3: if equal, the heavy one is in the remaining 2; otherwise narrow the 3 with one more weighing.
-
-Truth in numbers: At 4:00 the first is 60 km ahead and the second closes 30 km per hour, taking 2 hours.
-
-Age puzzle: Son s, father 4s: 4s + 20 = 2(s + 20), so 2s = 20 and s = 10.
-
-Solving puzzles: Careful setup prevents most mistakes.
+Example: Around the year 800, the scholar Alcuin of York included a river-crossing puzzle in a collection used to sharpen students' minds. A farmer must cross a river with a wolf, a goat and a cabbage. His boat holds him and one item. Left alone, the wolf eats the goat and the goat eats the cabbage. Step 1: the goat must go first, since leaving it with either other item is the only safe split. Step 2: he returns alone. Step 3: he takes the wolf across. Step 4: he brings the goat back. Step 5: he takes the cabbage across, leaving the goat on the start bank. Step 6: he returns alone. Step 7: he takes the goat across. Seven crossings, and the key insight, carrying something back, is the move most people miss.
 
 ## Watch out for
 
-Light switches: Ignoring that heat carries information.
-
-Sock drawer: Saying 11 or 2.
-
-River crossing: Taking the wolf first.
-
-Heavier ball: Weighing 4 against 4 and needing more.
-
-Truth in numbers: Using average speeds wrongly.
-
-Age puzzle: Setting the equation up with the wrong time shift.
-
-Solving puzzles: Skipping the final check misses easy errors.
+Don't skip the final check. Plug your answer into the original question: does the son at 10 and father at 40 become 30 and 60 in 20 years, with 60 being twice 30? Yes. Most wrong answers would fail this two-second test.
 
 ## Questions
 
-Type: recall
-Q: Three switches control a bulb in another room and you may enter once. How do you find the right switch?
-A: Turn one on for a while, switch it off, turn another on, then enter
-Why: Lit means the second switch, warm but off means the first and cold means the third. Ignoring that heat carries information.
+Type: short
+Q: In the switch puzzle, the bulb is off but warm when you enter. Which switch controls it?
+A: The first switch, turned on and then off
+Also: switch 1 ; the first one
+Choices: The second switch, left on ; The third switch, never touched ; It can't be determined
+Why: Only the switch that was on for a while could have heated the bulb.
 
 Type: short
-Q: A drawer has 10 black and 10 white socks in the dark. How many must you take to guarantee a matching pair?
+Q: A drawer has 10 black and 10 white socks. How many must you take in the dark to guarantee a matching pair?
 A: 3
-Choices: 5 minutes ; 5 cents
-Why: With 3 socks, two must share a colour by the pigeonhole principle. Saying 11 or 2.
+Also: three
+Choices: 2 ; 11 ; 4
+Why: With two colours, three socks must include two of the same colour.
 
 Type: short
-Q: A farmer has a wolf, a goat and a cabbage and a boat for himself plus one item. What must he take first?
+Q: In the river crossing, what must the farmer take first?
 A: The goat
-Choices: 45 ; 10
-Why: Wolf and goat or goat and cabbage cannot be left alone, so the goat goes first and he brings others back and forth. Taking the wolf first.
+Choices: The wolf ; The cabbage ; Nothing
+Why: Taking the wolf or cabbage would leave the goat with something it eats or that eats it.
 
 Type: short
-Q: Eight balls look identical but one is heavier. Using a balance scale, what is the minimum number of weighings to find it?
+Q: Eight balls look identical but one is heavier. What is the fewest weighings on a balance scale to find it for certain?
 A: 2
-Choices: 5 minutes ; 5 cents
-Why: Weigh 3 against 3: if equal, the heavy one is in the remaining 2, otherwise narrow the 3 with one more weighing. Weighing 4 against 4 and needing more.
+Also: two
+Choices: 3 ; 1 ; 4
+Why: Weigh 3 against 3, then narrow the remaining group with one more weighing.
 
 Type: short
-Q: If a train leaves at 3:00 going 60 km/h and another leaves the same place at 4:00 going 90 km/h, when does the second catch up?
+Q: A train leaves at 3:00 at 60 km/h. Another leaves the same place at 4:00 at 90 km/h. When does the second catch up?
 A: 6:00
-Choices: 5 cents ; 2
-Why: At 4:00 the first is 60 km ahead and the second closes 30 km per hour, taking 2 hours. Using average speeds wrongly.
+Also: 6 ; six o'clock
+Choices: 5:00 ; 7:00 ; 5:30
+Why: The 60 km gap closes at 30 km/h, taking 2 hours after 4:00.
 
 Type: short
 Q: A father is four times as old as his son. In 20 years he will be twice as old. How old is the son now?
 A: 10
-Choices: Second ; Day 47
-Why: Son s, father 4s: 4s + 20 = 2(s + 20), so 2s = 20 and s = 10. Setting the equation up with the wrong time shift.
-
-Type: short
-Q: What is a good order for tackling a reasoning puzzle?
-A: Read, restate, set up, solve, check.
-Choices: Day 47 ; 90 degrees
-Why: Careful setup prevents most mistakes. Skipping the final check misses easy errors.
+Choices: 20 ; 5 ; 15
+Why: 4s + 20 = 2(s + 20) gives s = 10; check: 30 and 60.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Light switches, Sock drawer, River crossing, Heavier ball).
-Model: Three switches control a bulb in another room and you may enter once. How do you find the right switch? Turn one on for a while, switch it off, turn another on, then enter. A drawer has 10 black and 10 white socks in the dark. How many must you take to guarantee a matching pair? 3. A farmer has a wolf, a goat and a cabbage and a boat for himself plus one item. What must he take first? The goat.
-
-Type: explain
-Q: Compare Light switches and Sock drawer. What is each one, and what is the key difference between them?
-Model: Three switches control a bulb in another room and you may enter once. How do you find the right switch? Turn one on for a while, switch it off, turn another on, then enter. A drawer has 10 black and 10 white socks in the dark. How many must you take to guarantee a matching pair? 3.
-
-Type: explain
-Q: Compare River crossing and Heavier ball. What is each one, and what is the key difference between them?
-Model: A farmer has a wolf, a goat and a cabbage and a boat for himself plus one item. What must he take first? The goat. Eight balls look identical but one is heavier. Using a balance scale, what is the minimum number of weighings to find it? 2.
+Q: Why does the river crossing puzzle require the farmer to bring the goat back at one point?
+Model: The goat can't be left with the wolf or with the cabbage, so after it crosses first, whichever item he brings next would be left with it. Bringing the goat back to the start lets him swap it for the remaining item, so the wolf and cabbage end up together safely on the far side, and the goat crosses last.
+Why: Allowing a "backward" move is the insight that unlocks the puzzle.

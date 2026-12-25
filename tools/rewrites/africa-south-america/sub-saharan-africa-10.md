@@ -1,57 +1,82 @@
 ---
 title: The cities of South Africa
+sources: Union of South Africa, Wikipedia => https://en.wikipedia.org/wiki/Union_of_South_Africa ;; Robben Island, Wikipedia => https://en.wikipedia.org/wiki/Robben_Island ;; Indian South Africans, Wikipedia => https://en.wikipedia.org/wiki/Indian_South_Africans ;; Gqeberha, Wikipedia => https://en.wikipedia.org/wiki/Gqeberha
 ---
 
 ## Why it matters
 
 In this lesson: Pretoria, Cape Town, Durban, Stellenbosch and Gqeberha.
 
-South Africa is unusual in having three capitals, a legacy of the compromises that created the country. Its cities also show the long shadow of apartheid, and the economic and cultural strength that make it Africa's most industrialised nation.
+South Africa is unusual in having three capitals, a leftover from the bargain that created the country. Its cities also show the long shadow of apartheid, alongside the economic and cultural strength that make it Africa's most industrialised nation. If you follow its politics, sport or wine, you will meet these names constantly.
 
 ## The basic idea
 
-South Africa splits its capital three ways: Pretoria is the administrative capital, seat of the president and government; Cape Town is the legislative capital, where Parliament meets; and Bloemfontein is the judicial capital. The arrangement dates from 1910, when four colonies joined to form the Union of South Africa and none would give up its claim.
+South Africa splits its capital three ways. Pretoria is the administrative capital, seat of the president and government departments. Cape Town is the legislative capital, where Parliament sits. Bloemfontein is the judicial capital, home of the Supreme Court of Appeal. Johannesburg, the largest city and economic centre, is none of them.
 
-Cape Town, founded by the Dutch East India Company in 1652 as a supply station for ships sailing to Asia, lies beneath Table Mountain near the Cape of Good Hope. Robben Island, in its bay, held Nelson Mandela for 18 of his 27 years in prison. The city nearly ran out of water in 2018 during a severe drought.
+Cape Town was founded by the Dutch East India Company in 1652 as a supply station for ships sailing to Asia. It lies beneath Table Mountain near the Cape of Good Hope. Robben Island, in its bay, was a prison for political prisoners. In 2018 the city nearly ran out of water during a severe drought.
 
 ## How it works
 
-Stellenbosch, near Cape Town, is the heart of South Africa's wine industry and home to a leading Afrikaans-medium university. Durban, on the Indian Ocean, has one of Africa's busiest container ports and the largest population of Indian descent outside Asia, descended from workers brought for sugar plantations from 1860; Gandhi developed his methods of non-violent protest while living in South Africa. Gqeberha, formerly Port Elizabeth, is a port and car-making centre on the south coast.
+Example: In 1910 four British colonies, the Cape, Natal, the Transvaal and the Orange River Colony, joined to form the Union of South Africa. None wanted to lose status to a rival, so the capital was divided. The Cape got the legislature in Cape Town, the Transvaal got the government in Pretoria, and the Orange River Colony got the top court in Bloemfontein. Natal, left out, received financial compensation for Pietermaritzburg. Cape Town and Pretoria are about 1,400 kilometres apart by air, so for decades ministers and officials have shuttled between them when Parliament sits.
 
-The legacy of apartheid still shapes these cities: many Black South Africans live in townships far from jobs and city centres, a pattern deliberately created by apartheid planning.
+Robben Island also carries the country's best-known personal story. Nelson Mandela spent 27 years in prison, 18 of them on Robben Island; the other 27 − 18 = 9 years were in prisons on the mainland, ending at Victor Verster prison, from which he walked free in 1990.
+
+Durban, on the Indian Ocean, has one of Africa's busiest container ports and one of the largest communities of Indian descent outside Asia. They descend mainly from indentured workers brought for the sugar plantations from 1860, and traders who followed. Mohandas Gandhi developed his methods of non-violent resistance during his 21 years in South Africa. Stellenbosch, near Cape Town, is the heart of the wine industry and home to a major university. Gqeberha, formerly Port Elizabeth, is a port and car-making centre on the south coast, renamed in 2021.
+
+Apartheid planning still shapes these cities: many Black South Africans live in townships built deliberately far from jobs and city centres, so commuting costs eat up a large share of wages.
 
 ## Watch out for
 
-South Africa has three capitals. Johannesburg, the largest city and economic centre, is not a capital. Gqeberha was renamed from Port Elizabeth in 2021.
+Johannesburg is the biggest city but not a capital. And remember which branch sits where: government in Pretoria, Parliament in Cape Town, courts in Bloemfontein.
 
 ## Questions
 
-Type: recall
-Q: Why does South Africa have three capitals?
-A: When four colonies united in 1910, none would give up its claim, so the roles were split: Pretoria administrative, Cape Town legislative and Bloemfontein judicial.
-Why: Johannesburg is the largest city but not a capital.
+Type: short
+Q: Where does South Africa's Parliament sit?
+A: Cape Town
+Choices: Pretoria ; Bloemfontein ; Johannesburg
+Why: Cape Town is the legislative capital.
 
 Type: short
-Q: On which island near Cape Town was Nelson Mandela imprisoned for 18 years?
-A: Robben Island.
-Why: It is now a museum and World Heritage site.
+Q: Which city is South Africa's judicial capital?
+A: Bloemfontein
+Choices: Pietermaritzburg ; Durban ; Pretoria
+Why: It was the Orange River Colony's share of the 1910 bargain.
 
 Type: short
-Q: Which South African city has the largest population of Indian descent outside Asia?
-A: Durban.
-Why: Workers were brought for sugar plantations from 1860.
+Q: Of Mandela's 27 years in prison, 18 were on Robben Island. How many were elsewhere?
+A: 9
+Also: nine ; 9 years
+Choices: 5 ; 12 ; 18
+Why: 27 minus 18 is 9; he finished his sentence in mainland prisons.
 
 Type: short
-Q: Why did the Dutch found Cape Town in 1652?
-A: As a supply station for ships sailing between Europe and Asia.
-Also: as a supply station ; to supply ships
-Why: The Dutch East India Company needed fresh food and water.
+Q: Why does Durban have a large community of Indian descent?
+A: Indentured workers were brought for the sugar plantations from 1860
+Also: sugar plantation workers ; indentured labour
+Choices: Indian traders founded the city ; Refugees arrived after the Partition of India ; Gandhi brought settlers with him
+Why: Workers came from India on contracts to cut sugar cane in Natal, and traders followed.
 
-Type: recall
-Q: How does apartheid planning still shape South African cities?
-A: It deliberately placed Black South Africans in townships far from city centres and jobs, so many still live far from work today.
-Why: Apartheid ended in the early 1990s but the city layouts remain.
+Type: short
+Q: Which famous leader developed his methods of non-violent resistance in South Africa?
+A: Mohandas Gandhi
+Also: Gandhi ; Mahatma Gandhi
+Choices: Jawaharlal Nehru ; Martin Luther King Jr. ; Kwame Nkrumah
+Why: Gandhi spent 21 years in South Africa campaigning against laws aimed at Indians.
+
+Type: short
+Q: What was Gqeberha called before 2021?
+A: Port Elizabeth
+Choices: East London ; Port Natal ; Mossel Bay
+Why: The city was renamed with an isiXhosa name in 2021.
+
+Type: short
+Q: Which South African town is the heart of the wine industry?
+A: Stellenbosch
+Choices: Kimberley ; Polokwane ; Mthatha
+Why: Its Mediterranean climate near Cape Town suits vineyards.
 
 Type: explain
-Q: In two to four sentences of your own, explain how history shapes South Africa's cities today.
-Model: Cape Town began as a Dutch supply station, and Durban's Indian community came through plantation labour. Apartheid deliberately separated people by race, pushing Black South Africans into distant townships. Those patterns of inequality are still visible in the cities today.
+Q: Why does South Africa have three capital cities?
+Model: When four colonies united in 1910, none wanted to give up its status to a rival. They compromised by splitting government: the executive went to Pretoria, Parliament to Cape Town and the top court to Bloemfontein, and the arrangement has lasted ever since.
+Why: Political bargains made at a country's founding often outlast the reasons for them.

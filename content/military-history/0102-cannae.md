@@ -5,53 +5,80 @@ unit: ancient
 visuals: photo:Cannae | cmap:Hannibal ; Second Punic War ; Double envelopment ; Fabian strategy ; Scipio and Zama | map:Italy ; Tunisia
 photo_from: military-history-strategy/extra-depth-ii-2
 builds_on: thermopylae
+sources: Battle of Cannae, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Cannae ;; Fabian strategy, Wikipedia => https://en.wikipedia.org/wiki/Fabian_strategy ;; Battle of Zama, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Zama
 ---
 
 ## Why it matters
 
-In 216 BCE, Hannibal destroyed a much larger Roman army at Cannae in a single afternoon. Generals have studied the battle ever since, yet Rome still won the war, which may be the bigger lesson.
+In this lesson: Hannibal, the Second Punic War, the double envelopment, the Fabian strategy and Scipio at Zama.
+
+In 216 BCE Hannibal destroyed a much larger Roman army at Cannae in a single afternoon. Generals have studied the battle ever since. Yet Rome still won the war, and that may be the bigger lesson: winning battles is not the same as winning wars.
 
 ## The basic idea
 
-Hannibal, a general of Carthage in North Africa, crossed the Alps into Italy in 218 BCE with an army that included war elephants. At Cannae, facing about 80,000 Romans with around 50,000 troops, he placed his weakest infantry in a bulging centre that deliberately gave way.
+Hannibal was a general of Carthage, a trading power based in what is now Tunisia. In the Second Punic War (218 to 201 BCE) he marched from Spain and crossed the Alps into Italy in 218 BCE with an army that included war elephants, losing many men to cold, terrain and attacks on the way.
 
-As the Romans pushed into the centre, Hannibal's African infantry closed in from both sides and his cavalry, having routed the Roman horsemen, attacked from behind: a double envelopment. Most of the Roman army was killed or captured.
+At Cannae, in southern Italy, on August 2, 216 BCE, he faced about 86,000 Romans and allies with around 50,000 troops. He placed his weakest infantry in a centre that bulged forward and was meant to give way slowly. As the Romans pushed into it, his best African infantry turned inward from both sides, and his cavalry, having driven off the Roman horsemen, attacked from behind. This is a double envelopment: the enemy is surrounded and packed so tightly that most soldiers cannot fight.
 
 ## How it works
 
-After disasters like Cannae, Rome adopted the strategy of Fabius Maximus: avoid pitched battles, harass Hannibal's supply and wait. Hannibal could win battles in Italy but could not take Rome or replace his losses far from home.
+After disasters like Cannae, Rome returned to the strategy of Quintus Fabius Maximus: avoid big battles, harass Hannibal's foraging parties and supplies, and wait. Hannibal stayed in Italy for about 15 years and won many battles, but he could not take Rome or replace his losses so far from home, while Rome could raise new legions from its large population and alliances.
 
-The Roman general Scipio then attacked Carthage itself, forcing Hannibal to return to Africa, where Scipio defeated him at Zama in 202 BCE.
+The Roman general Publius Cornelius Scipio then took the war to Africa and threatened Carthage itself. Hannibal was recalled, and Scipio defeated him at Zama in 202 BCE. Carthage surrendered in 201 BCE.
 
-## A closer look
-
-Cannae became the model for encirclement: German planners before the First World War studied it obsessively. But Hannibal's story warns that winning battles is not winning wars: Rome's manpower, alliances and refusal to negotiate outlasted the greatest tactician of the age.
+Example: The scale of Cannae's casualties. Ancient writers disagree. Polybius says about 70,000 Romans were killed and 10,000 captured; Livy gives about 48,200 killed and 19,300 captured. Hannibal lost roughly 6,000 to 8,000. Even using Livy's lower figure, 48,200 ÷ 86,000 ≈ 0.56, so more than half of the Roman army died in a single day, along with a consul and dozens of senior officials. It ranks among the deadliest single days of battle in recorded history.
 
 ## Watch out for
 
-A Fabian strategy, named after Fabius, means wearing an enemy down by avoiding decisive battle.
+Cannae is often used as a model of the "perfect battle", and German planners before the First World War studied it closely. But copying Cannae does not bring victory: Hannibal's triumph did not win the war, because Rome refused to negotiate and had far more resources. A Fabian strategy, named after Fabius, means wearing an enemy down by avoiding decisive battle.
+
 ## Questions
 
-Type: recall
-Q: What tactic did Hannibal use at Cannae?
-A: A double envelopment: the centre gave way while the flanks and cavalry surrounded the Romans.
-Why: Encirclement.
+Type: short
+Q: Which city did Hannibal fight for?
+A: Carthage
+Also: Carthage
+Choices: Syracuse ; Athens ; Alexandria
+Why: Carthage was a trading power in what is now Tunisia.
 
-Type: recall
+Type: short
+Q: Which mountain range did Hannibal cross to invade Italy in 218 BCE?
+A: The Alps
+Also: Alps
+Choices: The Pyrenees only ; The Apennines ; The Atlas Mountains
+Why: He marched from Spain, through southern Gaul and over the Alps.
+
+Type: short
+Q: What is a double envelopment?
+A: Attacking both flanks and the rear to surround the enemy
+Also: encirclement ; pincer movement
+Choices: Attacking the centre twice ; Building two walls around a city ; Splitting your army into two separate battles
+Why: At Cannae the Romans were packed so tightly most could not fight.
+
+Type: short
+Q: About how many Romans and allies fought at Cannae?
+A: About 86,000
+Also: 86,000 ; 80,000
+Choices: About 20,000 ; About 50,000 ; About 200,000
+Why: Hannibal had around 50,000.
+
+Type: short
+Q: Using Livy's figure of 48,200 Roman dead out of 86,000, about what share of the army was killed?
+A: More than half
+Also: about 56 percent ; 56%
+Choices: About a tenth ; About a quarter ; Nearly all
+Why: 48,200 ÷ 86,000 ≈ 0.56; Polybius gives an even higher toll.
+
+Type: short
 Q: What is a Fabian strategy?
-A: Avoiding pitched battles and wearing down an enemy by harassment and attrition.
-Why: After Fabius Maximus.
+A: Wearing an enemy down by avoiding decisive battle
+Also: avoiding battle ; attrition
+Choices: Attacking with all your forces at once ; Defending a single fortress to the end ; Using cavalry to raid enemy cities
+Why: It is named after the Roman Quintus Fabius Maximus.
 
-Type: recall
-Q: Why did Rome win the Second Punic War despite Cannae?
-A: Its manpower, alliances and refusal to give up outlasted Hannibal, and Scipio carried the war to Africa.
-Why: Strategy beats tactics.
-
-Type: recall
-Q: Where was Hannibal finally defeated, and by whom?
-A: At Zama in 202 BCE, by Scipio.
-Why: In North Africa.
-
-Type: explain
-Q: In two to four sentences of your own, explain hannibal and Cannae, with one specific example.
-Model: Hannibal, a general of Carthage in North Africa, crossed the Alps into Italy in 218 BCE with an army that included war elephants. At Cannae, facing about 80,000 Romans with around 50,000 troops, he placed his weakest infantry in a bulging centre that deliberately gave way.
+Type: short
+Q: Where did Scipio finally defeat Hannibal in 202 BCE?
+A: Zama
+Also: Zama, North Africa
+Choices: Cannae ; Trasimene ; Rome
+Why: Scipio's invasion of Africa forced Hannibal to leave Italy.

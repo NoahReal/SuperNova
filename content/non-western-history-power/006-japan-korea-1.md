@@ -1,107 +1,83 @@
 ---
 id: japan-korea-1
-title: Heian court culture, Shogunate system and Sengoku unification
+title: Heian court, shoguns and the unification of Japan
 unit: japan-korea
 visuals: photo:Sankin-kōtai | map:Japan | links
+sources: Heian period, Wikipedia => https://en.wikipedia.org/wiki/Heian_period ;; Sengoku period, Wikipedia => https://en.wikipedia.org/wiki/Sengoku_period ;; Sankin-kōtai, Wikipedia => https://en.wikipedia.org/wiki/Sankin-k%C5%8Dtai ;; Perry Expedition, Wikipedia => https://en.wikipedia.org/wiki/Perry_Expedition
 ---
 
 ## Why it matters
 
-In this lesson: Heian court culture, Shogunate system, Sengoku unification, Sankin-kotai, Sakoku and Perry and Meiji Restoration.
+In this lesson: Heian court culture, the shogunate system, Sengoku unification, sankin-kōtai, sakoku, and Perry and the Meiji Restoration.
+
+For most of its history Japan had an emperor who reigned but did not rule, while warriors held real power. Understanding that split, and how it ended in 1868, explains how Japan went from feudal kingdom to industrial great power faster than any country before it.
 
 ## The basic idea
 
-What marks the Heian period (794-1185)? Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji.
+Japan's emperors kept their title while real power passed to court families and then to warriors.
 
-What is a shogunate? Military government led by a shogun ruling in the emperor's name, beginning with Kamakura in 1185.
+In the Heian period (794 to 1185), the imperial court in Kyoto produced a brilliant culture. Japanese kana script let court women write in their own language, and around 1008 Murasaki Shikibu wrote The Tale of Genji, often called the world's first novel. Real power slipped to the Fujiwara family of regents and then to provincial warrior clans.
 
-How did Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu end Japan's warring states? Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603.
-
-How did the Tokugawa keep daimyo in check? Sankin-kotai required lords to spend alternate years in Edo and leave family there as hostages.
-
-What was sakoku? Edo-era restriction of foreign contact, leaving only limited Dutch and Chinese trade at Nagasaki.
-
-What triggered the Meiji Restoration? US Commodore Perry's 1853 fleet forced open ports, exposing shogunate weakness; reformers restored imperial rule in 1868.
+From 1185 Japan was run by a shogunate, a military government led by a shogun ruling in the emperor's name, first from Kamakura. Rule depended on personal loyalty between lords and warriors, and when shoguns grew weak, lords fought each other. The Sengoku, or "warring states", era of the late 1400s and 1500s was a century of civil war.
 
 ## How it works
 
-Heian court culture: Court aristocrats had leisure and patronage, and kana script let women write in Japanese.
+Three warlords reunited Japan. Oda Nobunaga used massed matchlock guns, introduced by the Portuguese in 1543, to crush rivals. Toyotomi Hideyoshi completed unification by 1590 but wasted his strength on two failed invasions of Korea. Tokugawa Ieyasu won the Battle of Sekigahara in 1600 and became shogun in 1603.
 
-Shogunate system: Warriors held land and loyalty, so the emperor stayed symbolic while samurai ruled.
+The Tokugawa kept the peace through control. Under sankin-kōtai, lords (daimyo) spent alternate years in the capital, Edo (today's Tokyo), and left their families there as hostages; the costly processions kept them too poor to rebel, while spreading money along the roads. Under sakoku, foreign contact was cut to a small Dutch post and Chinese traders at Nagasaki, mainly to stop Christianity and outside meddling.
 
-Sengoku unification: Matchlock guns, castle towns and land surveys shifted power to the center.
-
-Sankin-kotai: Costly travel and two households drained daimyo wealth and kept them loyal.
-
-Sakoku: The shogunate wanted to limit Christianity and foreign influence on feudal order.
-
-Perry and Meiji Restoration: Unequal treaties angered samurai, who toppled the shogunate to modernize.
+Example: In July 1853 the American Commodore Matthew Perry sailed into Edo Bay with four warships, two of them steam-powered, and demanded that Japan open its ports. He returned in 1854 with more ships, and Japan signed the Treaty of Kanagawa, opening two ports. Unequal treaties with other powers followed. Angry samurai blamed the shogun for weakness, and in 1868 they overthrew him and "restored" power to the young Emperor Meiji. From Perry's arrival to the Meiji Restoration is 1868 − 1853 = 15 years: a system that had lasted 265 years collapsed within a decade and a half.
 
 ## Watch out for
 
-Heian court culture: Real power shifted to Fujiwara regents and then to provincial warrior families.
-
-Shogunate system: Rule depended on personal bonds, so weak shoguns lost control of rival lords.
-
-Sengoku unification: Hideyoshi's failed Korea invasions drained his house, helping Ieyasu rise.
-
-Sankin-kotai: It also spread money and roads, helping a merchant economy rise despite samurai rule.
-
-Sakoku: It was never total, and Dutch learning kept Japan aware of the outside world.
-
-Perry and Meiji Restoration: Rapid state-led industrialization produced militarism and imperial expansion.
+Sakoku was never total isolation. The Dutch at Nagasaki brought in books on medicine, astronomy and science, called "Dutch learning", so Japanese scholars knew far more about the West than the word "closed" suggests.
 
 ## Questions
 
-Type: recall
-Q: What marks the Heian period (794-1185)?
-A: Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji.
-Choices: King Sejong the Great's scholars, in 1443, to give common people an easy way to write Korean. ; It abolished feudal domains, built a conscript army, railways, a national school system and state industry.
-Why: Court aristocrats had leisure and patronage, and kana script let women write in Japanese. Real power shifted to Fujiwara regents and then to provincial warrior families.
+Type: short
+Q: Who wrote The Tale of Genji during the Heian period?
+A: Murasaki Shikibu
+Also: Lady Murasaki ; Murasaki
+Choices: Sei Shōnagon ; Matsuo Bashō ; Ono no Komachi
+Why: Writing in kana around 1008, she produced what is often called the world's first novel.
 
-Type: recall
-Q: What is a shogunate?
-A: Military government led by a shogun ruling in the emperor's name, beginning with Kamakura in 1185.
-Choices: Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603. ; Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji.
-Why: Warriors held land and loyalty, so the emperor stayed symbolic while samurai ruled. Rule depended on personal bonds, so weak shoguns lost control of rival lords.
+Type: short
+Q: What was a shogun?
+A: A military ruler governing in the emperor's name
+Also: military ruler ; Japan's top general who ruled
+Choices: The emperor's chief priest ; An elected prime minister ; A provincial tax collector
+Why: The emperor stayed as a symbol while the shogun held real power.
 
-Type: recall
-Q: How did Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu end Japan's warring states?
-A: Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603.
-Choices: Sankin-kotai required lords to spend alternate years in Edo and leave family there as hostages. ; US Commodore Perry's 1853 fleet forced open ports, exposing shogunate weakness, reformers restored imperial rule in 1868.
-Why: Matchlock guns, castle towns and land surveys shifted power to the center. Hideyoshi's failed Korea invasions drained his house, helping Ieyasu rise.
+Type: short
+Q: Which weapon, introduced by the Portuguese in 1543, helped Oda Nobunaga win?
+A: The matchlock gun
+Also: guns ; arquebus ; firearms
+Choices: The crossbow ; The cannon-armed warship ; The longbow
+Why: Massed gunfire broke traditional cavalry charges.
 
-Type: recall
-Q: How did the Tokugawa keep daimyo in check?
-A: Sankin-kotai required lords to spend alternate years in Edo and leave family there as hostages.
-Choices: Neo-Confucian rule with a scholar-official class and a strict social order. ; An armistice, not a peace treaty, leaving Korea divided near the 38th parallel.
-Why: Costly travel and two households drained daimyo wealth and kept them loyal. It also spread money and roads, helping a merchant economy rise despite samurai rule.
+Type: short
+Q: Which battle in 1600 made Tokugawa Ieyasu master of Japan?
+A: Sekigahara
+Also: Battle of Sekigahara
+Choices: Nagashino ; Dan-no-ura ; Okehazama
+Why: Victory there led to his appointment as shogun in 1603.
 
-Type: recall
-Q: What was sakoku?
-A: Edo-era restriction of foreign contact, leaving only limited Dutch and Chinese trade at Nagasaki.
-Choices: Japan defeated a European great power, shocking the world and boosting Asian anti-colonial hope. ; An armistice, not a peace treaty, leaving Korea divided near the 38th parallel.
-Why: The shogunate wanted to limit Christianity and foreign influence on feudal order. It was never total, and Dutch learning kept Japan aware of the outside world.
+Type: short
+Q: Under sankin-kōtai, what did daimyo have to leave in Edo?
+A: Their families
+Also: wives and heirs ; family members as hostages
+Choices: Their swords ; Their armies ; Their castles' keys
+Why: Families living in Edo acted as hostages for the lords' loyalty.
 
-Type: recall
-Q: What triggered the Meiji Restoration?
-A: US Commodore Perry's 1853 fleet forced open ports, exposing shogunate weakness, reformers restored imperial rule in 1868.
-Choices: King Sejong the Great's scholars, in 1443, to give common people an easy way to write Korean. ; Neo-Confucian rule with a scholar-official class and a strict social order.
-Why: Unequal treaties angered samurai, who toppled the shogunate to modernize. Rapid state-led industrialization produced militarism and imperial expansion.
+Type: short
+Q: Through which port did Japan keep limited trade with the Dutch under sakoku?
+A: Nagasaki
+Choices: Edo ; Osaka ; Hakodate
+Why: The Dutch were confined to a small artificial island, Dejima, in Nagasaki harbour.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Heian court culture, Shogunate system, Sengoku unification, Sankin-kotai).
-Model: What marks the Heian period (794-1185)? Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji. What is a shogunate? Military government led by a shogun ruling in the emperor's name, beginning with Kamakura in 1185. How did Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu end Japan's warring states? Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603.
-
-Type: explain
-Q: Compare Heian court culture and Shogunate system. What is each one, and what is the key difference between them?
-Model: What marks the Heian period (794-1185)? Imperial court rule from Kyoto, with flourishing literature such as The Tale of Genji. What is a shogunate? Military government led by a shogun ruling in the emperor's name, beginning with Kamakura in 1185.
-
-Type: explain
-Q: Compare Sengoku unification and Sankin-kotai. What is each one, and what is the key difference between them?
-Model: How did Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu end Japan's warring states? Nobunaga broke rivals with firearms, Hideyoshi consolidated and Ieyasu founded the lasting Tokugawa shogunate in 1603. How did the Tokugawa keep daimyo in check? Sankin-kotai required lords to spend alternate years in Edo and leave family there as hostages.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Heian court culture ; Sengoku unification ; Perry and Meiji Restoration
-Why: Heian court culture: 1185. Sengoku unification: 1603. Perry and Meiji Restoration: 1853.
+Type: short
+Q: Perry arrived in 1853 and the Meiji Restoration came in 1868. How many years apart are they?
+A: 15
+Also: 15 years ; fifteen
+Choices: 5 ; 25 ; 50
+Why: 1868 minus 1853 is 15.

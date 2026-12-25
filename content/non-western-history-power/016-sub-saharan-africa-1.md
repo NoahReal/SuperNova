@@ -1,102 +1,86 @@
 ---
 id: sub-saharan-africa-1
-title: Bantu expansion, Trans-Saharan trade and Ghana Empire
+title: The Bantu expansion, trans-Saharan trade and West African empires
 unit: sub-saharan-africa
 visuals: photo:Trans-Saharan trade | map:Portugal ; Niger ; India | links
+sources: Bantu expansion, Wikipedia => https://en.wikipedia.org/wiki/Bantu_expansion ;; Ghana Empire, Wikipedia => https://en.wikipedia.org/wiki/Ghana_Empire ;; Songhai Empire, Wikipedia => https://en.wikipedia.org/wiki/Songhai_Empire ;; Afonso I of Kongo, Wikipedia => https://en.wikipedia.org/wiki/Afonso_I_of_Kongo
 ---
 
 ## Why it matters
 
-In this lesson: Bantu expansion, Trans-Saharan trade, Ghana Empire, Songhai and Timbuktu, Swahili Coast and Kingdom of Kongo.
+In this lesson: the Bantu expansion, trans-Saharan trade, the Ghana Empire, Songhai and Timbuktu, the Swahili Coast and the Kingdom of Kongo.
+
+Africa's history before colonial rule was full of migration, trade and state-building on a continental scale. The languages spoken by about a third of Africans today, the gold that paid for medieval Europe's coins and the first African kingdom to write letters to a European king all come from this story.
 
 ## The basic idea
 
-What was the Bantu expansion? A migration beginning around 3000 years ago from West-Central Africa that spread Bantu languages and farming across southern Africa.
+Over roughly 3,000 years, farmers speaking Bantu languages spread from their homeland near today's Nigeria–Cameroon border south and east across most of central, eastern and southern Africa. They carried farming, cattle and iron-working, and today there are over 500 Bantu languages, including Swahili, Zulu, Kikongo and Shona.
 
-What moved along the trans-Saharan routes? Gold and slaves went north; salt, cloth and horses went south by camel caravan.
-
-What was the Ghana Empire? A West African empire that grew rich taxing the gold-salt trade until the 11th century.
-
-How did Songhai become a major empire? Askia Muhammad and Sunni Ali built a river empire in the 15th-16th centuries with Timbuktu and Gao as centers of trade and Islamic learning.
-
-What was the Swahili Coast? A string of East African city-states such as Kilwa and Mombasa trading gold and ivory across the Indian Ocean.
-
-How did Kongo encounter Portugal? King Afonso I converted to Christianity around 1506 and tried to trade as an equal, but the slave trade undermined the kingdom.
+In the west, camels, used in the Sahara from the early centuries CE, made regular caravans across the desert possible. Gold, ivory and enslaved people went north; salt, cloth, copper and horses came south. The Ghana Empire (not the same place as modern Ghana) grew rich by taxing that gold-salt trade, reaching its height before the late 1000s. Mali followed, and then Songhai. Sunni Ali built Songhai into an empire along the Niger from 1464, and Askia Muhammad organised it from 1493, with Gao and Timbuktu as centres of trade and Islamic learning. A Moroccan army with firearms defeated Songhai at Tondibi in 1591.
 
 ## How it works
 
-Bantu expansion: Iron tools and crops allowed growing populations to move into new lands.
+Example: How fast did the Bantu expansion move? From the homeland near Cameroon to South Africa's eastern coast is roughly 4,000 kilometres, and the spread took about 2,500 years. Divide 4,000 by 2,500 and you get about 1.6 kilometres a year. No one marched across Africa: each generation of farmers simply cleared new fields a little further on, and over centuries that slow drift covered half a continent.
 
-Trans-Saharan trade: Salt from the Sahara and gold from the savanna had complementary scarcity.
+On the east coast, the Swahili city-states, among them Kilwa, Mombasa, Malindi and Zanzibar, traded gold, ivory and other goods with Arabia, Persia, India and China across the Indian Ocean. Their Bantu-based language and Muslim culture blended African and Arab influences. The traveller Ibn Battuta called Kilwa one of the most beautiful cities in the world when he visited in 1331.
 
-Ghana Empire: Taxing exchange points was easier than controlling the gold fields.
-
-Songhai and Timbuktu: River boats and cavalry controlled Niger trade.
-
-Swahili Coast: Monsoon winds let dhows sail predictably to Arabia and India.
-
-Kingdom of Kongo: He sought technology and education in exchange for slaves and ivory.
+On the Atlantic side, King Afonso I of Kongo, who ruled from about 1509, became a Christian, sent young nobles to study in Portugal and tried to deal with the Portuguese as an equal. In 1526 he wrote to the king of Portugal complaining that traders were kidnapping his own people, even nobles, for the slave trade. The trade kept growing anyway and weakened the kingdom.
 
 ## Watch out for
 
-Bantu expansion: It displaced hunter-gatherer groups such as the Khoisan.
-
-Trans-Saharan trade: Control of oases and gold mines made empires rich but dependent on trade routes.
-
-Ghana Empire: Drought, Almoravid pressure and rival states led to decline.
-
-Songhai and Timbuktu: Moroccan musketeers broke it in 1591.
-
-Swahili Coast: Portuguese raids in the 1500s disrupted their trade.
-
-Kingdom of Kongo: Portuguese slave demand fueled raids and civil war.
+The medieval Ghana Empire lay in today's Mauritania and Mali, hundreds of kilometres north-west of modern Ghana. The modern country borrowed the name at independence in 1957 to honour African greatness.
 
 ## Questions
 
-Type: recall
-Q: What was the Bantu expansion?
-A: A migration beginning around 3000 years ago from West-Central Africa that spread Bantu languages and farming across southern Africa.
-Choices: Brass and bronze plaques and heads from the Kingdom of Benin, many looted by Britain in 1897. ; In 1884-85 European powers set rules for claiming African territory, without African participation.
-Why: Iron tools and crops allowed growing populations to move into new lands. It displaced hunter-gatherer groups such as the Khoisan.
+Type: short
+Q: Roughly where did the Bantu expansion begin?
+A: Near today's Nigeria–Cameroon border
+Also: West-Central Africa ; Cameroon ; Nigeria and Cameroon
+Choices: The Nile Delta ; The Horn of Africa ; Southern Africa
+Why: Bantu-speaking farmers spread from there south and east over about 3,000 years.
 
-Type: recall
-Q: What moved along the trans-Saharan routes?
-A: Gold and slaves went north, salt, cloth and horses went south by camel caravan.
-Choices: Askia Muhammad and Sunni Ali built a river empire in the 15th-16th centuries with Timbuktu and Gao as centers of trade and Islamic learning. ; A West African empire that grew rich taxing the gold-salt trade until the 11th century.
-Why: Salt from the Sahara and gold from the savanna had complementary scarcity. Control of oases and gold mines made empires rich but dependent on trade routes.
+Type: short
+Q: The Bantu expansion moved about 4,000 kilometres in about 2,500 years. About how far is that per year?
+A: About 1.6 kilometres
+Also: 1.6 km ; 1.6
+Choices: About 16 kilometres ; About 0.16 kilometres ; About 160 kilometres
+Why: 4,000 divided by 2,500 is 1.6.
 
-Type: recall
-Q: What was the Ghana Empire?
-A: A West African empire that grew rich taxing the gold-salt trade until the 11th century.
-Choices: Ethiopia under Menelik II defeated Italy, preserving independence while the rest of Africa was colonized. ; Askia Muhammad and Sunni Ali built a river empire in the 15th-16th centuries with Timbuktu and Gao as centers of trade and Islamic learning.
-Why: Taxing exchange points was easier than controlling the gold fields. Drought, Almoravid pressure and rival states led to decline.
+Type: short
+Q: What two goods were most often traded against each other across the Sahara?
+A: Gold and salt
+Also: gold for salt
+Choices: Silk and tea ; Cotton and sugar ; Spices and timber
+Why: West Africa had gold but needed salt, which came from Saharan mines.
 
-Type: recall
-Q: How did Songhai become a major empire?
-A: Askia Muhammad and Sunni Ali built a river empire in the 15th-16th centuries with Timbuktu and Gao as centers of trade and Islamic learning.
-Choices: King Leopold II's personal colony, notorious for rubber atrocities that killed millions. ; A string of East African city-states such as Kilwa and Mombasa trading gold and ivory across the Indian Ocean.
-Why: River boats and cavalry controlled Niger trade. Moroccan musketeers broke it in 1591.
+Type: short
+Q: Where was the medieval Ghana Empire?
+A: In today's Mauritania and Mali
+Also: Mauritania and Mali ; north-west of modern Ghana
+Choices: In today's Ghana ; In today's Nigeria ; In today's Ethiopia
+Why: Modern Ghana took the name in 1957 but lies far to the south-east.
 
-Type: recall
-Q: What was the Swahili Coast?
-A: A string of East African city-states such as Kilwa and Mombasa trading gold and ivory across the Indian Ocean.
-Choices: Ethiopia under Menelik II defeated Italy, preserving independence while the rest of Africa was colonized. ; South African system of legal racial segregation imposed from 1948 until the early 1990s.
-Why: Monsoon winds let dhows sail predictably to Arabia and India. Portuguese raids in the 1500s disrupted their trade.
+Type: short
+Q: Which battle in 1591 ended the Songhai Empire's power?
+A: Tondibi
+Also: Battle of Tondibi
+Choices: Adwa ; Isandlwana ; Kirina
+Why: A Moroccan army armed with guns defeated Songhai's larger forces.
 
-Type: recall
-Q: How did Kongo encounter Portugal?
-A: King Afonso I converted to Christianity around 1506 and tried to trade as an equal, but the slave trade undermined the kingdom.
-Choices: A West African empire that grew rich taxing the gold-salt trade until the 11th century. ; Askia Muhammad and Sunni Ali built a river empire in the 15th-16th centuries with Timbuktu and Gao as centers of trade and Islamic learning.
-Why: He sought technology and education in exchange for slaves and ivory. Portuguese slave demand fueled raids and civil war.
+Type: short
+Q: Which traveller praised Kilwa in 1331?
+A: Ibn Battuta
+Choices: Marco Polo ; Zheng He ; Leo Africanus
+Why: He called Kilwa one of the most beautiful cities in the world.
+
+Type: short
+Q: What did King Afonso I of Kongo complain about in his 1526 letter to Portugal?
+A: Traders kidnapping his people for the slave trade
+Also: the slave trade ; kidnapping of his subjects
+Choices: Portuguese priests refusing to visit ; High prices for European cloth ; Raids by Dutch pirates
+Why: Even Kongo nobles were being seized and sold, and the trade undermined his kingdom.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Bantu expansion, Trans-Saharan trade, Ghana Empire, Songhai and Timbuktu).
-Model: What was the Bantu expansion? A migration beginning around 3000 years ago from West-Central Africa that spread Bantu languages and farming across southern Africa. What moved along the trans-Saharan routes? Gold and slaves went north, salt, cloth and horses went south by camel caravan. What was the Ghana Empire? A West African empire that grew rich taxing the gold-salt trade until the 11th century.
-
-Type: explain
-Q: Compare Bantu expansion and Trans-Saharan trade. What is each one, and what is the key difference between them?
-Model: What was the Bantu expansion? A migration beginning around 3000 years ago from West-Central Africa that spread Bantu languages and farming across southern Africa. What moved along the trans-Saharan routes? Gold and slaves went north, salt, cloth and horses went south by camel caravan.
-
-Type: explain
-Q: Compare Ghana Empire and Songhai and Timbuktu. What is each one, and what is the key difference between them?
-Model: What was the Ghana Empire? A West African empire that grew rich taxing the gold-salt trade until the 11th century. How did Songhai become a major empire? Askia Muhammad and Sunni Ali built a river empire in the 15th-16th centuries with Timbuktu and Gao as centers of trade and Islamic learning.
+Q: Why did control of the trans-Saharan trade make West African empires like Ghana so rich?
+Model: These empires sat between the gold fields of the south and the salt mines and markets of the Sahara and North Africa. By controlling the trading towns and taxing every load of gold and salt that passed, their rulers could pay for armies and courts without producing the goods themselves.
+Why: Taxing a trade route can be more profitable than owning the mines.

@@ -5,58 +5,80 @@ unit: south-asia
 visuals: cmap:Bengaluru ; Hyderabad ; Jaipur ; Agra | map:India | links
 builds_on: south-asia-1
 photo_from: international-cities/south-asia-2
+sources: Taj Mahal, Wikipedia => https://en.wikipedia.org/wiki/Taj_Mahal ;; Jaipur, Wikipedia => https://en.wikipedia.org/wiki/Jaipur ;; Bengaluru, Wikipedia => https://en.wikipedia.org/wiki/Bengaluru ;; Hyderabad, Wikipedia => https://en.wikipedia.org/wiki/Hyderabad
 ---
 
 ## Why it matters
 
 In this lesson: Bengaluru, Hyderabad, Jaipur and Agra.
 
-Two of these cities run India's software boom; two preserve the grandeur of its Mughal and Rajput past. Seeing them side by side shows India's modern and historic faces.
+If you have called a help desk or used software built in India, there is a good chance it came from Bengaluru or Hyderabad. And if you have seen one picture of India, it was probably the Taj Mahal in Agra. This lesson pairs India's newest economy with its grandest past.
 
 ## The basic idea
 
-Bengaluru, formerly Bangalore, on the cool Deccan Plateau in the south, is India's Silicon Valley. Its pleasant climate, research institutes and engineering talent drew companies like Infosys and Wipro and the offices of global tech firms; it is also known for traffic jams as it has grown faster than its roads. Hyderabad, further north, rivals it, with Microsoft, Google and Amazon campuses in its HITEC City and a long history as the seat of the Nizams, once among the richest rulers in the world.
+The south of India builds its future on software; the north draws visitors to its royal past.
+
+Bengaluru, formerly Bangalore, sits on the Deccan Plateau at about 900 m, which gives it a mild climate. Research institutes, engineering colleges and early firms such as Infosys and Wipro made it India's Silicon Valley, and global tech companies followed. It has grown faster than its roads, so it is also famous for traffic jams.
+
+Hyderabad, further north, is Bengaluru's great rival, with large campuses of Microsoft, Google and Amazon around HITEC City. It was long the seat of the Nizams, rulers once counted among the richest people in the world. Since 2014 it has been the capital of Telangana; it also served as Andhra Pradesh's shared capital until 2024.
+
+Jaipur, capital of Rajasthan, was founded in 1727 by Maharaja Jai Singh II as a planned city with a grid of wide streets and a great stone observatory, the Jantar Mantar. Its old city was painted pink in 1876 to welcome the Prince of Wales, earning the name the Pink City.
+
+Agra was a capital of the Mughal Empire, with the red sandstone Agra Fort and, nearby, the abandoned Mughal city of Fatehpur Sikri. With Delhi, Agra and Jaipur form the Golden Triangle tourist route.
 
 ## How it works
 
-Jaipur and Agra belong to the north's royal past. Jaipur, the capital of Rajasthan, was founded in 1727 as a planned city by Maharaja Jai Singh II, with a grid of streets and an astronomical observatory, the Jantar Mantar; its buildings were painted pink in 1876 to welcome a British prince, earning it the name the Pink City.
-
-Agra was a capital of the Mughal Empire. The Taj Mahal, built by the emperor Shah Jahan from about 1632 as a tomb for his wife Mumtaz Mahal, is the most famous building in India; Agra Fort and nearby Fatehpur Sikri add to its Mughal heritage. Together with Delhi, Jaipur and Agra form the Golden Triangle tourist route.
+Example: The Mughal emperor Shah Jahan began the Taj Mahal in 1632 as a tomb for his wife, Mumtaz Mahal, who died in childbirth in 1631. The main complex was finished around 1653. Subtract: 1653 - 1632 = 21 years of work, by an estimated 20,000 craftsmen and labourers. The white marble was brought from Makrana in Rajasthan, and the walls are inlaid with semi-precious stones. Shah Jahan himself was later buried beside his wife. UNESCO listed the Taj Mahal as a World Heritage Site in 1983, and it draws millions of visitors a year.
 
 ## Watch out for
 
-Bengaluru was officially renamed from Bangalore in 2014. The Taj Mahal is a tomb, not a palace. Jaipur, Delhi and Agra make up the Golden Triangle.
+The Taj Mahal is a tomb, not a palace. And keep the colours straight: Jaipur is the Pink City, while Jodhpur, also in Rajasthan, is the Blue City.
 
 ## Questions
 
-Type: recall
-Q: What drew tech companies to Bengaluru?
-A: Its cool climate on the Deccan Plateau, research institutes and a large supply of engineering talent.
-Why: It became known as India's Silicon Valley.
+Type: short
+Q: Which Indian city is known as India's Silicon Valley?
+A: Bengaluru
+Also: Bangalore
+Choices: Hyderabad ; Pune ; Chennai
+Why: Its colleges, institutes and early IT firms drew the tech industry.
 
 Type: short
-Q: Who built the Taj Mahal, and for whom?
-A: The Mughal emperor Shah Jahan, as a tomb for his wife Mumtaz Mahal.
-Also: Shah Jahan
-Why: Construction began around 1632.
+Q: Which rulers made Hyderabad their seat?
+A: The Nizams
+Also: Nizams ; Nizam of Hyderabad
+Choices: The Peshwas ; The Mughal emperors ; The Rajputs
+Why: The Nizams were once counted among the richest people in the world.
 
 Type: short
 Q: Why is Jaipur called the Pink City?
-A: Its buildings were painted pink in 1876 to welcome a British prince.
-Also: its buildings are painted pink
-Why: It was founded as a planned city in 1727.
+A: Its old city was painted pink in 1876
+Also: painted pink ; pink buildings
+Choices: Its sandstone is naturally pink ; Its flowers bloom pink ; Its river runs pink at sunset
+Why: The paint welcomed the visiting Prince of Wales.
 
 Type: short
-Q: Which three cities form India's Golden Triangle tourist route?
-A: Delhi, Agra and Jaipur.
-Also: Delhi Agra Jaipur ; Jaipur, Agra and Delhi
-Why: They hold many of India's most famous monuments.
+Q: For whom did Shah Jahan build the Taj Mahal?
+A: His wife, Mumtaz Mahal
+Also: Mumtaz Mahal ; his wife
+Choices: His mother ; His father, Jahangir ; Himself, as a palace
+Why: She died in 1631, and he began her tomb the next year.
 
 Type: short
-Q: Which city's HITEC City hosts campuses of Microsoft, Google and Amazon?
-A: Hyderabad.
-Why: It rivals Bengaluru as a tech hub.
+Q: If the Taj Mahal was begun in 1632 and finished around 1653, how long did it take?
+A: About 21 years
+Also: 21 ; 21 years
+Choices: About 2 years ; About 11 years ; About 50 years
+Why: 1653 minus 1632 is 21.
+
+Type: short
+Q: Which three cities make up the Golden Triangle tourist route?
+A: Delhi, Agra and Jaipur
+Also: Delhi Agra Jaipur
+Choices: Mumbai, Goa and Pune ; Delhi, Varanasi and Agra ; Jaipur, Jodhpur and Udaipur
+Why: The three are a few hours apart by road or rail.
 
 Type: explain
-Q: In two to four sentences of your own, compare India's tech cities with its royal cities.
-Model: Bengaluru and Hyderabad grew fast from software and outsourcing, drawing talent from across India. Jaipur and Agra preserve palaces, forts and the Taj Mahal from the Rajput and Mughal past. Tourism and tech are both major sources of jobs, but they come from very different kinds of city.
+Q: Why did Bengaluru, rather than a coastal port city, become India's main tech hub?
+Model: Bengaluru already had leading science and engineering institutes and public-sector research and defence industries, so it had a large pool of skilled engineers. Its mild climate on the Deccan Plateau attracted workers and companies, and early firms like Infosys and Wipro created a cluster that drew global tech companies.
+Why: Tech hubs grow where skilled people and existing firms cluster, not where ships dock.

@@ -5,48 +5,79 @@ when: -500 | c. 551-200 BC
 unit: greeks
 builds_on: socr
 visuals: photo:Temple of Confucius, Qufu | links
+sources: Chinese philosophy, Wikipedia => https://en.wikipedia.org/wiki/Chinese_philosophy ;; Indian philosophy, Wikipedia => https://en.wikipedia.org/wiki/Indian_philosophy ;; Mencius, Wikipedia => https://en.wikipedia.org/wiki/Mencius ;; Xunzi (philosopher), Wikipedia => https://en.wikipedia.org/wiki/Xunzi_(philosopher)
 ---
 
 ## Why it matters
 
-While Greece was producing Socrates, China and India produced thinkers whose answers about how to live still guide billions of people.
+In this lesson: Confucius, Laozi and the Dao, the Buddha's non-self, Indian schools of logic and the self, and Mencius versus Xunzi on human nature.
+
+While Greece produced Socrates, China and India produced thinkers whose answers about how to live still guide billions of people. They made real arguments about ethics, knowledge, the self and politics, and comparing them with Greek ideas shows which questions are universal.
 
 ## The basic idea
 
-Confucius (551 to 479 BC) taught that a good society comes from good people in right relationships: humaneness (ren), proper ritual (li), and respect for parents (filial piety). His Analects shaped Chinese government and family life for two thousand years. Laozi, traditional author of the Daodejing, taught living in harmony with the Dao, the natural way, through simplicity and effortless action (wu wei).
+**Confucius** (551-479 BCE) taught that a good society grows from good people in right relationships. Key ideas: ren (humaneness), li (proper ritual and manners) and filial piety, respect for parents. His Analects shaped Chinese government and family life for two thousand years. Rulers, he said, should lead by moral example.
+
+**Laozi**, traditional author of the Daodejing, taught living in harmony with the Dao, the natural way of things, through simplicity and wu wei, effortless action. Daoists mocked rigid rules as artificial and praised the "uncarved block", natural simplicity.
+
+**The Buddha** (around the 5th century BCE) taught that life involves suffering caused by craving, and that a middle way of ethics, meditation and wisdom leads to freedom. He also taught non-self (anatta): there is no permanent, unchanging soul, only a stream of changing physical and mental events.
+
+In India, schools argued over these questions for centuries. Vedanta, built on the Upanishads, defended an eternal self. The Nyaya school developed a detailed theory of logic and valid knowledge.
 
 ## How it works
 
-The Buddha (about the 5th century BC) taught that life involves suffering caused by craving, and that a middle way of ethics, meditation and wisdom leads to freedom from it. He also taught non-self: there is no permanent, unchanging soul. In India, the Upanishads and later schools such as Vedanta and Nyaya argued about the self, reality and logic.
+The Chinese debate over human nature is a clear case of philosophical argument. **Mencius** (about 372-289 BCE) argued human nature is good. **Xunzi** (about 310-235 BCE) argued it is bad, or at least unruly, and must be shaped by ritual and education, an early version of the nature-versus-nurture debate.
 
-## Going deeper
+Example: Mencius gives a thought experiment. Anyone who suddenly sees a small child about to fall into a well, he says, will feel alarm and compassion, not to win the parents' favour or praise from neighbours, but because the feeling is simply there. That shows a "sprout" of goodness in everyone, which needs cultivating like a plant. Xunzi replies with the image of a warped piece of wood: it must be steamed and pressed against a straightening board to become straight. People become good through teachers and rituals, not by nature.
 
-Confucius and Laozi disagreed: Confucius valued ritual, education and duty; the Daoists mocked rules as artificial and praised the uncarved block, naturalness. Mencius argued human nature is good, Xunzi that it is bad and must be shaped by education, an early version of the nature versus nurture debate.
+## Watch out for
 
-## In context
-
-Western philosophy often treats these traditions as religion, but they make arguments about ethics, knowledge and politics. Confucian role ethics is compared with Aristotle's virtue ethics, and Buddhist ideas of the self with Hume's bundle theory. Studying them shows which questions are universal and which answers are cultural.
+Western syllabuses often file these traditions under "religion", as if they made no arguments. But they reason about ethics, knowledge and politics, and they invite comparison. Confucian ethics of roles is often compared with Aristotle's virtue ethics; the Buddhist view of the self is often compared with David Hume's "bundle" theory. Compare carefully: similar-sounding ideas grew from different questions.
 
 ## Questions
 
 Type: short
-Q: Which Chinese thinker taught humaneness, ritual and filial piety?
-A: Confucius
-Also: Kongzi ; Kong Fuzi
-Why: Confucius' Analects made these virtues the basis of Chinese ethics and government.
+Q: Which Confucian idea means humaneness?
+A: Ren
+Choices: Li ; Wu wei ; Dao
+Why: Li means ritual propriety and wu wei effortless action.
 
-Type: recall
-Q: What is wu wei?
-A: Effortless action in harmony with the Dao
-Also: effortless action ; non-action ; acting without forcing
-Why: The Daodejing praises acting naturally, like water, instead of forcing things.
+Type: short
+Q: Which book is traditionally credited to Laozi?
+A: The Daodejing
+Also: Daodejing ; Tao Te Ching
+Choices: The Analects ; The Mencius ; The Upanishads
+Why: It teaches harmony with the Dao.
 
-Type: recall
-Q: How did Mencius and Xunzi disagree?
-A: Mencius said human nature is good; Xunzi said it is bad and must be shaped
-Also: nature good versus bad
-Why: Their debate is an early version of nature versus nurture.
+Type: short
+Q: What did the Buddha teach about the self?
+A: There is no permanent, unchanging self
+Also: non-self ; anatta
+Choices: The self is identical with God ; The self lives forever in heaven ; The self is the body only
+Why: A person is a stream of changing events.
 
-Type: explain
-Q: In two to four sentences of your own: eastern philosophy: Confucius, Laozi and the Buddha. What is it, and why does it matter?
-Model: Confucius taught humaneness, ritual and filial piety for a harmonious society; Laozi taught harmony with the Dao through simplicity and wu wei; the Buddha taught that craving causes suffering and that there is no permanent self. These traditions make arguments comparable to Greek philosophy.
+Type: short
+Q: Who argued that human nature is good?
+A: Mencius
+Choices: Xunzi ; Laozi ; Han Feizi
+Why: He pointed to the "sprouts" of goodness in everyone.
+
+Type: short
+Q: What image did Mencius use to show natural compassion?
+A: A child about to fall into a well
+Also: child falling into a well
+Choices: Warped wood on a board ; Prisoners in a cave ; An uncarved block
+Why: Anyone would feel alarm, without any self-interest.
+
+Type: short
+Q: Which Indian school developed a detailed theory of logic?
+A: Nyaya
+Choices: Vedanta ; Zen ; Daoism
+Why: Nyaya studied valid knowledge and inference.
+
+Type: short
+Q: Which Western philosopher's view of the self is often compared with the Buddha's?
+A: David Hume
+Also: Hume
+Choices: Plato ; Descartes ; Aquinas
+Why: Hume described the self as a bundle of perceptions.

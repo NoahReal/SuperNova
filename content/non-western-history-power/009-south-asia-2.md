@@ -1,79 +1,82 @@
 ---
 id: south-asia-2
-title: East India Company rule, Partition of 1947 and Green Revolution India
+title: Company rule, the Marathas, Partition and the Green Revolution
 unit: south-asia
 visuals: photo:Company rule in India | map:Pakistan ; India | links
 builds_on: south-asia-1
+sources: Company rule in India, Wikipedia => https://en.wikipedia.org/wiki/Company_rule_in_India ;; Maratha Confederacy, Wikipedia => https://en.wikipedia.org/wiki/Maratha_Confederacy ;; Partition of India, Wikipedia => https://en.wikipedia.org/wiki/Partition_of_India ;; Green Revolution in India, Wikipedia => https://en.wikipedia.org/wiki/Green_Revolution_in_India
 ---
 
 ## Why it matters
 
-In this lesson: East India Company rule, Partition of 1947, Green Revolution India and Maratha Empire.
+In this lesson: East India Company rule, the Partition of 1947, the Green Revolution in India and the Maratha Empire.
+
+A private trading company once ruled a large part of India with its own army. Two centuries later, British India was split in two amid mass violence, and a new India went from famine to feeding itself. These events still shape India and Pakistan's relations, their borders and their politics.
 
 ## The basic idea
 
-How did a trading company come to rule much of India? After Plassey (1757) and Buxar (1764) it took Bengal's revenue rights and built a private army.
+As Mughal power faded in the 1700s, rivals rushed in. The Marathas, a Hindu power from western India founded by Shivaji, who was crowned in 1674, fought the Mughals and by the mid-1700s controlled much of the subcontinent. Their defeat by an Afghan army at the Third Battle of Panipat in 1761 weakened them just as a new power rose.
 
-What happened at Partition in 1947? British India split into India and Pakistan, with mass migration and violence killing up to about a million people.
-
-How did the Green Revolution change India? High-yield wheat and rice, irrigation and fertilizer from the 1960s ended recurring famine and made India self-sufficient in grain.
-
-Who were the Marathas? A Hindu power led first by Shivaji that challenged the Mughals and controlled much of India by the 1700s.
+That power was a company. The British East India Company won the Battle of Plassey in 1757 and the Battle of Buxar in 1764, and in 1765 the Mughal emperor granted it the right to collect taxes in Bengal, one of the richest regions on Earth. With that revenue it paid a private army of Indian soldiers, or sepoys, and expanded until it defeated the Marathas by 1818. After the great rebellion of 1857, the British government took over directly in 1858, beginning the Raj.
 
 ## How it works
 
-East India Company rule: Control of taxes paid for troops that conquered more territory.
+In August 1947 British India became independent and was partitioned into India and a Muslim-majority Pakistan, whose eastern part later became Bangladesh. The new border was drawn in about five weeks. Some 15 million people fled across it, Hindus and Sikhs to India and Muslims to Pakistan, and communal violence killed an estimated several hundred thousand to two million; up to about a million is a common figure.
 
-Partition of 1947: Hasty borders drawn by Radcliffe cut through Punjab and Bengal.
+Independent India suffered food shortages and depended on imported grain in the 1960s. The Green Revolution changed that: high-yielding dwarf wheat and rice varieties, developed partly from the work of Norman Borlaug and championed in India by M.S. Swaminathan, combined with irrigation and fertiliser.
 
-Green Revolution India: New seeds respond strongly to water and fertilizer.
-
-Maratha Empire: Light cavalry and forts let them raid and tax rather than hold land.
+Example: India harvested about 12.3 million tonnes of wheat in 1964–65. By 1971–72, it harvested about 26.4 million tonnes. Divide 26.4 by 12.3 and you get about 2.1, so the wheat crop more than doubled in seven years, mostly in Punjab and Haryana. India has not suffered a major famine since independence.
 
 ## Watch out for
 
-East India Company rule: The 1857 revolt showed the cost, and the Crown took over in 1858.
-
-Partition of 1947: Disputes such as Kashmir and the 1971 split of Bangladesh followed.
-
-Green Revolution India: Groundwater depletion, soil damage and regional inequality followed.
-
-Maratha Empire: Defeat at Panipat in 1761 ended their northern expansion.
+The Green Revolution had costs. Heavy use of groundwater, fertiliser and pesticides has drained aquifers and damaged soils in Punjab, and its gains went mostly to regions and farmers who already had irrigation and money.
 
 ## Questions
 
-Type: recall
-Q: How did a trading company come to rule much of India?
-A: After Plassey (1757) and Buxar (1764) it took Bengal's revenue rights and built a private army.
-Choices: High-yield wheat and rice, irrigation and fertilizer from the 1960s ended recurring famine and made India self-sufficient in grain. ; A Mauryan emperor who, after the brutal Kalinga war, promoted Buddhism and moral rule around 260 BCE.
-Why: Control of taxes paid for troops that conquered more territory. The 1857 revolt showed the cost, and the Crown took over in 1858.
+Type: short
+Q: Who founded the Maratha state and was crowned in 1674?
+A: Shivaji
+Also: Chhatrapati Shivaji ; Shivaji Bhonsle
+Choices: Akbar ; Tipu Sultan ; Ranjit Singh
+Why: Shivaji's kingdom grew into a confederacy that dominated much of India.
 
-Type: recall
-Q: What happened at Partition in 1947?
-A: British India split into India and Pakistan, with mass migration and violence killing up to about a million people.
-Choices: Planned grids, standard bricks, drainage and baths, around 2600-1900 BCE. ; A Hindu power led first by Shivaji that challenged the Mughals and controlled much of India by the 1700s.
-Why: Hasty borders drawn by Radcliffe cut through Punjab and Bengal. Disputes such as Kashmir and the 1971 split of Bangladesh followed.
+Type: short
+Q: Which 1757 battle began the East India Company's rise to power in India?
+A: Plassey
+Also: Battle of Plassey
+Choices: Panipat ; Buxar ; Seringapatam
+Why: Victory in Bengal at Plassey, followed by Buxar in 1764, gave it Bengal's revenues.
 
-Type: recall
-Q: How did the Green Revolution change India?
-A: High-yield wheat and rice, irrigation and fertilizer from the 1960s ended recurring famine and made India self-sufficient in grain.
-Choices: British India split into India and Pakistan, with mass migration and violence killing up to about a million people. ; After Plassey (1757) and Buxar (1764) it took Bengal's revenue rights and built a private army.
-Why: New seeds respond strongly to water and fertilizer. Groundwater depletion, soil damage and regional inequality followed.
+Type: short
+Q: What right did the Mughal emperor grant the Company in Bengal in 1765?
+A: The right to collect taxes
+Also: tax collection ; diwani ; revenue rights
+Choices: The right to crown kings ; The right to mint coins for Britain ; The right to appoint Hindu priests
+Why: Bengal's tax revenue paid for the Company's army and further conquests.
 
-Type: recall
-Q: Who were the Marathas?
-A: A Hindu power led first by Shivaji that challenged the Mughals and controlled much of India by the 1700s.
-Choices: After Plassey (1757) and Buxar (1764) it took Bengal's revenue rights and built a private army. ; British India split into India and Pakistan, with mass migration and violence killing up to about a million people.
-Why: Light cavalry and forts let them raid and tax rather than hold land. Defeat at Panipat in 1761 ended their northern expansion.
+Type: short
+Q: When did the British government take over direct rule from the Company?
+A: 1858
+Choices: 1765 ; 1818 ; 1947
+Why: The 1857 rebellion convinced Parliament to end Company rule.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (East India Company rule, Partition of 1947, Green Revolution India, Maratha Empire).
-Model: How did a trading company come to rule much of India? After Plassey (1757) and Buxar (1764) it took Bengal's revenue rights and built a private army. What happened at Partition in 1947? British India split into India and Pakistan, with mass migration and violence killing up to about a million people. How did the Green Revolution change India? High-yield wheat and rice, irrigation and fertilizer from the 1960s ended recurring famine and made India self-sufficient in grain.
+Type: short
+Q: About how many people were displaced by Partition in 1947?
+A: About 15 million
+Also: 15 million ; 14 to 18 million
+Choices: About 1 million ; About 5 million ; About 50 million
+Why: It was one of the largest mass migrations in history.
 
-Type: explain
-Q: Compare East India Company rule and Partition of 1947. What is each one, and what is the key difference between them?
-Model: How did a trading company come to rule much of India? After Plassey (1757) and Buxar (1764) it took Bengal's revenue rights and built a private army. What happened at Partition in 1947? British India split into India and Pakistan, with mass migration and violence killing up to about a million people.
+Type: short
+Q: India's wheat harvest rose from about 12.3 to about 26.4 million tonnes. By what factor did it grow?
+A: About 2.1
+Also: more than doubled ; about double ; 2.1 times
+Choices: About 1.2 ; About 3.5 ; About 10
+Why: 26.4 divided by 12.3 is about 2.1.
 
-Type: explain
-Q: Compare Green Revolution India and Maratha Empire. What is each one, and what is the key difference between them?
-Model: How did the Green Revolution change India? High-yield wheat and rice, irrigation and fertilizer from the 1960s ended recurring famine and made India self-sufficient in grain. Who were the Marathas? A Hindu power led first by Shivaji that challenged the Mughals and controlled much of India by the 1700s.
+Type: short
+Q: Which Indian scientist is called the father of India's Green Revolution?
+A: M.S. Swaminathan
+Also: Swaminathan ; M. S. Swaminathan
+Choices: Homi Bhabha ; C.V. Raman ; Vikram Sarabhai
+Why: He brought high-yield wheat varieties to Indian farms in the 1960s.

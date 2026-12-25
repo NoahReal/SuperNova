@@ -1,128 +1,78 @@
 ---
 id: number-sequences-2
-title: Increasing gaps, Double plus one and Cubes
+title: Harder sequences, from cubes to factorials
 unit: number-sequences
 visuals: photo:Cube | links
 builds_on: number-sequences-1
 photo_from: logic-iq-training/number-sequences-2
+sources: Tower of Hanoi, Wikipedia => https://en.wikipedia.org/wiki/Tower_of_Hanoi ;; Factorial, Wikipedia => https://en.wikipedia.org/wiki/Factorial ;; Generalizations of Fibonacci numbers, Wikipedia => https://en.wikipedia.org/wiki/Generalizations_of_Fibonacci_numbers ;; Cube (algebra), Wikipedia => https://en.wikipedia.org/wiki/Cube_(algebra)
 ---
 
 ## Why it matters
 
-In this lesson: Increasing gaps, Double plus one, Cubes, Powers of two gaps, Interleaved, Tribonacci, Double minus one and Factorials.
+In this lesson: increasing gaps and powers-of-two gaps, double plus one and double minus one, cubes, interleaved sequences, the Tribonacci sequence and factorials.
+
+Once the easy patterns are covered, test writers combine two operations or hide two sequences in one. Learning a handful of these "second-level" patterns turns the hardest-looking items into routine ones.
 
 ## The basic idea
 
-What comes next: 1, 2, 4, 7, 11, 16, ? 22.
+When neither a constant gap nor a constant ratio works, try these, in roughly this order.
 
-What comes next: 2, 5, 11, 23, ? 47.
+**Look at the gaps' pattern.** In 1, 2, 4, 7, 11, 16, the gaps are 1, 2, 3, 4, 5, so the next is 16 + 6 = 22. In 3, 5, 9, 17, 33, the gaps are 2, 4, 8, 16, doubling, so the next is 33 + 32 = 65.
 
-What comes next: 1, 8, 27, 64, ? 125.
+**Try "multiply, then add".** In 2, 5, 11, 23, each term is double the last plus 1: 23 × 2 + 1 = 47. In 6, 11, 21, 41, 81, each is double minus 1: 81 × 2 − 1 = 161. A quick test: if the ratio is close to 2 but not exact, suspect this pattern.
 
-What comes next: 3, 5, 9, 17, 33, ? 65.
+**Recognize famous sequences.** Cubes: 1, 8, 27, 64, then 125, which is 5 × 5 × 5. **Factorials** multiply by the next whole number each time: 1, 2, 6, 24, 120, then 120 × 6 = 720. The **Tribonacci** sequence adds the previous three terms: in 0, 1, 1, 2, 4, 7, 13, the next is 4 + 7 + 13 = 24.
 
-What comes next: 1, 10, 2, 20, 3, 30, ? 4.
-
-What comes next: 0, 1, 1, 2, 4, 7, 13, ? 24.
-
-What comes next: 6, 11, 21, 41, 81, ? 161.
-
-What comes next: 1, 2, 6, 24, 120, ? 720.
+**Split the sequence.** In 1, 10, 2, 20, 3, 30, the odd positions read 1, 2, 3 and the even positions read 10, 20, 30. These are **interleaved** sequences, and the next term, in position 7, belongs to the first: 4.
 
 ## How it works
 
-Increasing gaps: The gaps are 1, 2, 3, 4, 5, so the next gap is 6: 16 + 6 = 22.
-
-Double plus one: Each term is twice the previous plus 1: 23 x 2 + 1 = 47.
-
-Cubes: These are the cubes 1³, 2³, 3³, 4³, so the next is 5³.
-
-Powers of two gaps: The gaps are 2, 4, 8, 16, so the next gap is 32: 33 + 32 = 65.
-
-Interleaved: Two sequences alternate: 1, 2, 3, ... and 10, 20, 30, ... The next term is from the first, which is 4.
-
-Tribonacci: Each term is the sum of the previous three: 4 + 7 + 13 = 24.
-
-Double minus one: Each term is twice the previous minus 1: 81 x 2 - 1 = 161.
-
-Factorials: Each term multiplies by the next integer: 120 x 6 = 720.
+Example: In 1883, French mathematician Édouard Lucas sold a puzzle called the Tower of Hanoi: discs of different sizes stacked on one of three pegs, to be moved to another peg one at a time, never putting a larger disc on a smaller one. The fewest moves for 1, 2, 3, 4 and 5 discs are 1, 3, 7, 15 and 31: a double-plus-one sequence. That's because to move n discs, you move the top n − 1 out of the way, move the biggest disc, then move the n − 1 back on top: twice the previous count plus one. The formula is 2 to the power n, minus 1. Lucas's legend claimed priests were moving 64 golden discs. That would take 2^64 − 1, about 18 quintillion moves; at one move per second, roughly 585 billion years.
 
 ## Watch out for
 
-Increasing gaps: Doubling because the first terms looked like powers of 2.
-
-Double plus one: Looking for a pure ratio or pure difference.
-
-Cubes: Confusing cubes with squares.
-
-Powers of two gaps: Missing that the gaps themselves form a doubling sequence.
-
-Interleaved: Treating it as one sequence.
-
-Tribonacci: Using only two previous terms.
-
-Double minus one: Guessing a gap pattern.
-
-Factorials: Reading it as simple doubling.
+Factorials start like doubling: 1, 2, 6 might tempt you to think "times 2, then times 3", and that's actually right. The multiplier grows by one each step. Don't stop at "doubling" after seeing 1, 2; check the third term.
 
 ## Questions
 
 Type: short
 Q: What comes next: 1, 2, 4, 7, 11, 16, ?
 A: 22
-Choices: 161 ; 36
-Why: The gaps are 1, 2, 3, 4, 5, so the next gap is 6: 16 + 6 = 22. Doubling because the first terms looked like powers of 2.
+Choices: 32 ; 21 ; 20
+Why: The gaps are 1, 2, 3, 4, 5, so add 6.
 
 Type: short
 Q: What comes next: 2, 5, 11, 23, ?
 A: 47
-Choices: R ; 161
-Why: Each term is twice the previous plus 1: 23 x 2 + 1 = 47. Looking for a pure ratio or pure difference.
+Choices: 46 ; 35 ; 44
+Why: Each term is double the previous plus 1: 23 × 2 + 1 = 47.
 
 Type: short
 Q: What comes next: 1, 8, 27, 64, ?
 A: 125
-Choices: 17 ; 1
-Why: These are the cubes 1³, 2³, 3³, 4³, so the next is 5³. Confusing cubes with squares.
-
-Type: short
-Q: What comes next: 3, 5, 9, 17, 33, ?
-A: 65
-Choices: 13 ; 15
-Why: The gaps are 2, 4, 8, 16, so the next gap is 32: 33 + 32 = 65. Missing that the gaps themselves form a doubling sequence.
+Choices: 81 ; 100 ; 128
+Why: These are cubes: 5 × 5 × 5 = 125.
 
 Type: short
 Q: What comes next: 1, 10, 2, 20, 3, 30, ?
 A: 4
-Choices: 161 ; 65
-Why: Two sequences alternate: 1, 2, 3, ... and 10, 20, 30, ... The next term is from the first, which is 4. Treating it as one sequence.
-
-Type: short
-Q: What comes next: 0, 1, 1, 2, 4, 7, 13, ?
-A: 24
-Choices: I ; 47
-Why: Each term is the sum of the previous three: 4 + 7 + 13 = 24. Using only two previous terms.
-
-Type: short
-Q: What comes next: 6, 11, 21, 41, 81, ?
-A: 161
-Choices: P ; I
-Why: Each term is twice the previous minus 1: 81 x 2 - 1 = 161. Guessing a gap pattern.
+Choices: 40 ; 31 ; 5
+Why: Two sequences alternate; position 7 continues 1, 2, 3.
 
 Type: short
 Q: What comes next: 1, 2, 6, 24, 120, ?
 A: 720
-Choices: 47 ; 17
-Why: Each term multiplies by the next integer: 120 x 6 = 720. Reading it as simple doubling.
+Choices: 240 ; 600 ; 144
+Why: These are factorials: 120 × 6 = 720.
+
+Type: short
+Q: What is the fewest number of moves to solve the Tower of Hanoi with 6 discs?
+A: 63
+Choices: 62 ; 64 ; 36
+Why: The rule is 2 to the power n minus 1, and 2⁶ − 1 = 63.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Increasing gaps, Double plus one, Cubes, Powers of two gaps).
-Model: What comes next: 1, 2, 4, 7, 11, 16, ? 22. What comes next: 2, 5, 11, 23, ? 47. What comes next: 1, 8, 27, 64, ? 125.
-
-Type: explain
-Q: Compare Increasing gaps and Double plus one. What is each one, and what is the key difference between them?
-Model: What comes next: 1, 2, 4, 7, 11, 16, ? 22. What comes next: 2, 5, 11, 23, ? 47.
-
-Type: explain
-Q: Compare Cubes and Powers of two gaps. What is each one, and what is the key difference between them?
-Model: What comes next: 1, 8, 27, 64, ? 125. What comes next: 3, 5, 9, 17, 33, ? 65.
+Q: Why does the Tower of Hanoi's move count follow the rule "double the previous count, plus one"?
+Model: To move a stack of n discs, you first move the top n − 1 discs to the spare peg, then move the largest disc, then move the n − 1 discs back on top of it. That takes the n − 1 count twice, plus one move for the big disc. Starting from 1 move for one disc gives 1, 3, 7, 15, 31.
+Why: Seeing the reason behind a pattern makes it easier to recognize elsewhere.

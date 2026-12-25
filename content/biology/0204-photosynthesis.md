@@ -4,55 +4,82 @@ title: Photosynthesis
 unit: energy
 visuals: cmap:Photosynthesis ; Chlorophyll ; Light reactions ; Calvin cycle ; Carbon cycle
 builds_on: respiration
+sources: Photosynthesis, Wikipedia => https://en.wikipedia.org/wiki/Photosynthesis ;; Calvin cycle, Wikipedia => https://en.wikipedia.org/wiki/Calvin_cycle ;; Phytoplankton, Wikipedia => https://en.wikipedia.org/wiki/Phytoplankton ;; Chlorophyll, Wikipedia => https://en.wikipedia.org/wiki/Chlorophyll
 ---
 
 ## Why it matters
 
-Almost all the food you eat and the oxygen you breathe come from photosynthesis. It is the process that captures the Sun's energy for nearly every ecosystem on Earth.
+In this lesson: photosynthesis, chlorophyll, the light reactions, the Calvin cycle and the carbon cycle.
+
+Almost all the food you eat and the oxygen you breathe come from photosynthesis. It is how the Sun's energy enters nearly every ecosystem on Earth, and it is one of the main ways carbon dioxide is pulled back out of the air.
 
 ## The basic idea
 
-Plants, algae and some bacteria use light energy to turn carbon dioxide and water into glucose and oxygen: carbon dioxide + water → glucose + oxygen, with light. It happens in chloroplasts, where the green pigment chlorophyll absorbs red and blue light and reflects green.
+Plants, algae and some bacteria use light energy to turn carbon dioxide and water into glucose and oxygen:
 
-It is the reverse of respiration overall: photosynthesis stores energy in sugar, respiration releases it.
+6 CO2 + 6 H2O + light energy → C6H12O6 (glucose) + 6 O2
+
+It happens in **chloroplasts**. Their green pigment, **chlorophyll**, absorbs mostly red and blue light and reflects green, which is why leaves look green. Overall, photosynthesis is the reverse of cellular respiration: photosynthesis stores energy in sugar, and respiration releases it again.
 
 ## How it works
 
-Photosynthesis has two stages. In the light-dependent reactions, light energy splits water, releasing oxygen and making ATP and energy carriers. In the Calvin cycle, that energy is used to fix carbon dioxide from the air into sugar.
+Photosynthesis has two stages. In the **light-dependent reactions**, on membranes inside the chloroplast, light energy splits water molecules. That releases oxygen as a by-product and makes ATP and an energy-carrying molecule called NADPH. In the **Calvin cycle**, which runs in the fluid around those membranes, the ATP and NADPH are spent to "fix" carbon dioxide from the air into sugar. The key enzyme, rubisco, is probably the most abundant protein on Earth.
 
-The oxygen you breathe comes from the water, not the carbon dioxide, as experiments with labelled oxygen atoms showed in the 1940s.
+Example: In 1941 Samuel Ruben and Martin Kamen gave algae water made with a heavy form of oxygen, oxygen-18. The oxygen gas the algae released carried the heavy label, showing that the oxygen you breathe comes from the split water, not from the carbon dioxide. The equation also balances by mass. With 6 CO2 weighing about 6 × 44 = 264 grams and 6 H2O about 6 × 18 = 108 grams, the 372 grams going in come out as about 180 grams of glucose plus 192 grams of oxygen. So to build 180 grams of sugar, a plant must pull 264 grams of carbon dioxide out of the air.
 
-## A closer look
-
-Microscopic ocean algae called phytoplankton carry out roughly half of all photosynthesis on Earth. Together with forests, they pull carbon dioxide from the atmosphere, which is why the health of oceans and forests matters so much for climate change.
+That is how photosynthesis drives the **carbon cycle**. Carbon moves from the air into plants, then into the animals that eat them, and back to the air as living things respire, decay or burn. Microscopic ocean algae called phytoplankton carry out roughly half of all photosynthesis on Earth. Together with forests, they take up a large share of the carbon dioxide people release, which is why the health of oceans and forests matters for climate.
 
 ## Watch out for
 
-Plants also respire, day and night; during daylight, photosynthesis usually outpaces respiration, so they release more oxygen than they use.
+Plants respire too, all day and all night, just as animals do. In daylight, photosynthesis usually outpaces respiration, so a plant gives off more oxygen than it uses. At night it only respires, taking in oxygen and releasing carbon dioxide.
+
 ## Questions
 
-Type: recall
-Q: Write the word equation for photosynthesis.
-A: Carbon dioxide + water → glucose + oxygen, using light energy.
-Why: In chloroplasts.
+Type: short
+Q: What are the two raw materials for photosynthesis?
+A: Carbon dioxide and water
+Also: CO2 and water ; carbon dioxide and H2O
+Choices: Oxygen and glucose ; Nitrogen and water ; Glucose and carbon dioxide
+Why: Light energy turns them into glucose and oxygen.
 
-Type: recall
-Q: Why do plants look green?
-A: Chlorophyll absorbs red and blue light and reflects green.
-Why: Green light is not used much.
+Type: short
+Q: Why do most leaves look green?
+A: Chlorophyll reflects green light and absorbs red and blue
+Also: chlorophyll reflects green
+Choices: Chlorophyll absorbs green light ; Leaves contain green water ; Cellulose is green
+Why: You see the colours a pigment does not absorb.
+
+Type: short
+Q: In which organelle does photosynthesis happen?
+A: The chloroplast
+Also: chloroplasts ; chloroplast
+Choices: The mitochondrion ; The nucleus ; The lysosome
+Why: Chloroplasts hold the chlorophyll and the enzymes of the Calvin cycle.
 
 Type: short
 Q: Where does the oxygen released in photosynthesis come from?
-A: From water molecules that are split.
-Also: water
-Why: Not from carbon dioxide.
+A: Water
+Also: water molecules ; H2O
+Choices: Carbon dioxide ; Glucose ; Chlorophyll
+Why: Ruben and Kamen's 1941 oxygen-18 experiment showed the label passed from water to oxygen gas.
 
 Type: short
-Q: Roughly what share of Earth's photosynthesis is done by ocean phytoplankton?
-A: About half.
-Also: half ; about half ; 50 percent
-Why: Not just forests.
+Q: What happens in the Calvin cycle?
+A: Carbon dioxide is fixed into sugar using ATP and NADPH
+Also: carbon fixation ; CO2 is turned into sugar
+Choices: Water is split by light ; Oxygen is absorbed ; Glucose is broken down for energy
+Why: The light reactions supply the energy; the Calvin cycle builds the sugar.
 
-Type: explain
-Q: In two to four sentences of your own, explain photosynthesis, with one specific example.
-Model: Plants, algae and some bacteria use light energy to turn carbon dioxide and water into glucose and oxygen: carbon dioxide + water → glucose + oxygen, with light. It happens in chloroplasts, where the green pigment chlorophyll absorbs red and blue light and reflects green.
+Type: short
+Q: About how much of Earth's photosynthesis is done by ocean phytoplankton?
+A: Roughly half
+Also: half ; about 50 percent
+Choices: About 1 percent ; About 10 percent ; Nearly all of it
+Why: Tiny ocean algae rival all land plants combined.
+
+Type: short
+Q: What does a plant do with oxygen at night?
+A: It takes in oxygen for respiration
+Also: uses it for respiration ; absorbs oxygen
+Choices: It makes extra oxygen in the dark ; It stores oxygen in its roots ; It turns oxygen into carbon dioxide by photosynthesis
+Why: Without light there is no photosynthesis, but respiration never stops.

@@ -5,51 +5,81 @@ when: -340 | c. 340 BC; revived 1958
 unit: ethics
 builds_on: arist, ethq
 visuals: photo:Cardinal virtues | links
+sources: Virtue ethics, Wikipedia => https://en.wikipedia.org/wiki/Virtue_ethics ;; Phronesis, Wikipedia => https://en.wikipedia.org/wiki/Phronesis ;; Modern Moral Philosophy, Wikipedia => https://en.wikipedia.org/wiki/Modern_Moral_Philosophy ;; After Virtue, Wikipedia => https://en.wikipedia.org/wiki/After_Virtue
 ---
 
 ## Why it matters
 
-Rules run out and calculations get messy. Virtue ethics trains judgement, which is what you rely on in situations no rule anticipated.
+In this lesson: character over rules, virtues as habits, the doctrine of the mean, practical wisdom, eudaimonia, and the modern revival.
+
+Most ethical theories ask, "What should I do?" Virtue ethics asks, "What kind of person should I be?" That shift matches how we actually judge people: we trust a friend not because they follow a rulebook, but because they're honest, kind and dependable. Coaches, teachers and parents use virtue ethics whenever they talk about building character.
 
 ## The basic idea
 
-Focus on character: courage, honesty, justice, temperance, practical wisdom. Act as a virtuous person would.
+For Aristotle, the goal of life is **eudaimonia**, flourishing: living well and doing well over a whole life. You flourish by having **virtues**, stable traits of character that dispose you to act, feel and choose well.
+
+Virtues are built by **habit**. "We become just by doing just acts, temperate by doing temperate acts, brave by doing brave acts," Aristotle wrote in the Nicomachean Ethics. Like learning to skate, it feels awkward at first and becomes second nature.
+
+Each virtue is a **mean** between two vices, one of excess and one of deficiency:
+
+- Courage: between cowardice and recklessness.
+- Generosity: between stinginess and wastefulness.
+- Honesty about yourself: between false modesty and boastfulness.
 
 ## How it works
 
-Virtues are built by practice, like a skill: you become brave by doing brave things. Practical wisdom (phronesis) is knowing the right thing, at the right time, in the right way.
+The mean isn't a mathematical midpoint. It's what's right for this person, at this time, toward these people, for this reason. Finding it takes **practical wisdom** (phronesis): the skill of seeing what a situation calls for. That's why virtue ethics resists simple rules.
 
-## Going deeper
+A truly virtuous person doesn't just do the right thing grudgingly; they want to and take satisfaction in it. Aristotle distinguished them from the merely "self-controlled" person, who does right while fighting the urge to do wrong.
 
-Critics say "act as the virtuous person would" gives little guidance in hard cases. Defenders reply that ethics, like medicine, cannot be reduced to a formula.
+Example: Aristotle uses food to show the mean is relative. Suppose 10 pounds of food is too much for a person and 2 pounds is too little. It doesn't follow that 6 pounds, the arithmetic midpoint, is right for everyone. It might be too little for Milo the wrestler, a famous athlete, and too much for a beginner. The same goes for courage. For a firefighter, running into a burning house to search for a child may be courageous; for an untrained bystander without gear, the same act may be reckless, and calling 911 may be the courageous choice.
 
-## In context
+## Watch out for
 
-Virtue ethics asks not "what should I do?" but "what kind of person should I be?" For Aristotle, virtues are character traits developed by practice, as we become brave by doing brave acts, and each is a mean between excess and deficiency: generosity lies between stinginess and wastefulness. Practical wisdom (phronesis) is the skill of seeing what the situation requires. A virtuous person acts well reliably and takes pleasure in it. The approach fell out of favour in modern philosophy, then revived after Elizabeth Anscombe's essay "Modern Moral Philosophy" (1958) and Alasdair MacIntyre's After Virtue (1981).
+Critics say virtue ethics gives too little guidance: "do what a virtuous person would do" doesn't tell you what that is in a hard case. Defenders reply that real moral life needs judgement, not a formula, and that theories with rules also need judgement to apply them. Virtue ethics fell out of favour in modern philosophy, then revived after Elizabeth Anscombe's essay "Modern Moral Philosophy" (1958) and Alasdair MacIntyre's book After Virtue (1981).
 
 ## Questions
 
-Type: recall
-Q: In virtue ethics, how do you become honest?
-A: By practising honesty until it becomes habit
-Choices: By memorising rules ; By calculating outcomes
-Also: by practice ; by habit ; practising honesty
-Why: Aristotle said we become honest by doing honest acts until honesty is part of our character.
+Type: short
+Q: What question does virtue ethics put first?
+A: What kind of person should I be?
+Also: what kind of person to be
+Choices: What will produce the most happiness? ; What rule should I follow? ; What does the law require?
+Why: It focuses on character rather than single acts.
 
-Type: recall
-Q: Practical wisdom (phronesis) is…
-A: knowing how to act well in a particular situation
-Choices: knowledge of science ; obedience to law
-Also: practical wisdom ; knowing how to act well
-Why: Phronesis is the practical skill of seeing what a particular situation requires and acting well.
+Type: short
+Q: According to Aristotle, how do we become virtuous?
+A: By habit, through practising virtuous acts
+Also: habit ; practice
+Choices: By reading philosophy ; By being born virtuous ; By obeying the law
+Why: We become brave by doing brave acts.
 
-Type: recall
-Q: A common criticism of virtue ethics is that it…
-A: gives little specific guidance in hard cases
-Choices: ignores character ; only counts pleasure
-Also: little guidance ; vague
-Why: Telling someone to do what a virtuous person would do gives little help when you do not know what that is.
+Type: short
+Q: Generosity is the mean between which two vices?
+A: Stinginess and wastefulness
+Choices: Cowardice and recklessness ; Boastfulness and false modesty ; Anger and indifference
+Why: Each virtue sits between excess and deficiency.
+
+Type: short
+Q: What is phronesis?
+A: Practical wisdom
+Choices: Flourishing ; Courage ; Pleasure
+Why: It is the skill of seeing what a situation calls for.
+
+Type: short
+Q: In Aristotle's food example, why isn't 6 pounds right for everyone?
+A: The mean is relative to the person
+Also: the mean depends on the person
+Choices: 6 pounds is always too much ; Food is not a virtue ; Aristotle preferred 10 pounds
+Why: It might be too little for an athlete and too much for a beginner.
+
+Type: short
+Q: Which 1958 essay helped revive virtue ethics?
+A: Modern Moral Philosophy
+Choices: After Virtue ; A Theory of Justice ; On Liberty
+Why: Elizabeth Anscombe wrote it; MacIntyre's After Virtue followed in 1981.
 
 Type: explain
-Q: In two to four sentences of your own: virtue ethics. What is it, and why does it matter?
-Model: Focus on character: courage, honesty, justice, temperance, practical wisdom. Act as a virtuous person would. Rules run out and calculations get messy.
+Q: How does virtue ethics judge a person differently from a rule-based theory?
+Model: A rule-based theory judges whether each action follows the right rule or duty. Virtue ethics judges the person's character: whether they reliably act, feel and choose well from traits like honesty and courage, guided by practical wisdom about the situation. It cares about why and how someone acts, not only what they do.
+Why: Virtue ethics treats morality as a matter of character built over a lifetime.

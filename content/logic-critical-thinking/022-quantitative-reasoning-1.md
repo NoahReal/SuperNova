@@ -1,127 +1,79 @@
 ---
 id: quantitative-reasoning-1
-title: Percent of, Ratio split and Speed
+title: Percents, ratios, rates and why ups and downs don't cancel
 unit: quantitative-reasoning
 visuals: photo:Speed | links
 photo_from: logic-iq-training/quantitative-reasoning-1
+sources: Financial crisis of 2007–2008, Wikipedia => https://en.wikipedia.org/wiki/Financial_crisis_of_2007%E2%80%932008 ;; S&P 500, Wikipedia => https://en.wikipedia.org/wiki/S%26P_500 ;; Harmonic mean, Wikipedia => https://en.wikipedia.org/wiki/Harmonic_mean ;; Compound interest, Wikipedia => https://en.wikipedia.org/wiki/Compound_interest
 ---
 
 ## Why it matters
 
-In this lesson: Percent of, Ratio split, Speed, Percent up and down, Work rate, Average speed, Compound interest and Coin flips.
+In this lesson: percent of, ratio splits, speed, percent up and down, work rates, average speed, compound interest and coin flips.
+
+These calculations show up in budgets, sales, investing and travel, and each has one classic trap. Knowing the traps lets you do them quickly in your head and spot when someone else gets them wrong.
 
 ## The basic idea
 
-What is 20 percent of 150? 30.
+**Percent of**: find 10 percent by moving the decimal, then scale. 10 percent of 150 is 15, so 20 percent is 30. **Ratio split**: to split 40 in the ratio 3:5, count the parts (3 + 5 = 8), so each part is 40 ÷ 8 = 5; the shares are 15 and 25. **Speed**: convert minutes to hours first. 60 km in 45 minutes is 60 ÷ 0.75 = 80 km/h.
 
-Split 40 in the ratio 3:5. What are the two parts? 15 and 25.
+**Work rate**: add rates, not times. If Ann does a job in 6 hours and Ben in 3, they do 1/6 + 1/3 = 1/2 a job per hour together, so 2 hours. **Average speed** is total distance over total time. Drive 120 km out at 60 km/h (2 hours) and back at 40 km/h (3 hours): 240 km in 5 hours is 48 km/h, not the 50 you'd get by averaging the speeds, because you spend longer at the slower speed.
 
-A car travels 60 km in 45 minutes. What is its speed in km/h? 80.
-
-A price rises 15 percent then falls 15 percent. What is the net change? Down 2.25 percent.
-
-Ann does a job in 6 hours and Ben in 3 hours. How long working together? 2 hours.
-
-You drive somewhere at 60 km/h and back at 40 km/h. What is your average speed? 48 km/h.
-
-What is 100 invested at 10 percent compound interest worth after two years? 121.
-
-What is the probability of two heads in two fair coin flips? 1/4.
+**Compound interest** earns interest on interest: $100 at 10 percent for two years is 100 × 1.1 × 1.1 = $121, not $120. **Independent events** multiply: two heads in two fair flips is 1/2 × 1/2 = 1/4.
 
 ## How it works
 
-Percent of: Ten percent is 15, and doubling gives 30.
+**Percent up and down** never simply cancel, because each change applies to a different base. A price that rises 15 percent and then falls 15 percent ends at 1.15 × 0.85 = 0.9775 of the start, a net fall of 2.25 percent.
 
-Ratio split: There are 8 parts, so each part is 5: 3 x 5 = 15 and 5 x 5 = 25.
-
-Speed: 45 minutes is 0.75 hours, and 60 / 0.75 = 80.
-
-Percent up and down: 1.15 x 0.85 = 0.9775, which is a 2.25 percent fall.
-
-Work rate: Rates add: 1/6 + 1/3 = 1/2 job per hour.
-
-Average speed: Total distance over total time: 2d / (d/60 + d/40) = 48.
-
-Compound interest: 100 x 1.1 x 1.1 = 121.
-
-Coin flips: Each flip is 1/2 and the flips are independent: 1/2 x 1/2.
+Example: The S&P 500, a leading index of large U.S. companies, peaked at about 1,565 on October 9, 2007. During the financial crisis it fell to about 677 on March 9, 2009. That's a drop of 888 points, or 888 ÷ 1,565 = about 57 percent. To get back, it didn't need a 57 percent gain; it needed to climb 888 points from a base of only 677, which is 888 ÷ 677 = about 131 percent. The index didn't close above its 2007 peak until March 2013, four years after the bottom. The rule of thumb: a 50 percent loss needs a 100 percent gain to recover.
 
 ## Watch out for
 
-Percent of: Mixing percent with fraction.
-
-Ratio split: Dividing by 3 and 5 separately.
-
-Speed: Using 45 as hours.
-
-Percent up and down: Assuming the changes cancel.
-
-Work rate: Averaging the times.
-
-Average speed: Averaging to 50.
-
-Compound interest: Adding 10 twice to get 120.
-
-Coin flips: Saying 1/2.
+Watch which number a percent is "of". A change is always measured against the starting value. Mixing up the base is the root of most percent mistakes, from shop discounts to investment returns.
 
 ## Questions
 
 Type: short
 Q: What is 20 percent of 150?
 A: 30
-Choices: 25 percent ; 10 dollars
-Why: Ten percent is 15, and doubling gives 30. Mixing percent with fraction.
+Choices: 20 ; 15 ; 35
+Why: 10 percent is 15, so 20 percent is 30.
 
 Type: short
 Q: Split 40 in the ratio 3:5. What are the two parts?
 A: 15 and 25
-Choices: 30 ; 1/6
-Why: There are 8 parts, so each part is 5: 3 x 5 = 15 and 5 x 5 = 25. Dividing by 3 and 5 separately.
+Choices: 13 and 27 ; 12 and 28 ; 16 and 24
+Why: There are 8 parts of 5 each: 3 × 5 and 5 × 5.
 
 Type: short
 Q: A car travels 60 km in 45 minutes. What is its speed in km/h?
 A: 80
-Choices: 10 ; 25 percent
-Why: 45 minutes is 0.75 hours, and 60 / 0.75 = 80. Using 45 as hours.
+Also: 80 km/h
+Choices: 45 ; 75 ; 90
+Why: 45 minutes is 0.75 hours, and 60 ÷ 0.75 = 80.
 
 Type: short
-Q: A price rises 15 percent then falls 15 percent. What is the net change?
+Q: A price rises 15 percent and then falls 15 percent. What is the net change?
 A: Down 2.25 percent
-Choices: 10 ; 15 and 25
-Why: 1.15 x 0.85 = 0.9775, which is a 2.25 percent fall. Assuming the changes cancel.
+Also: -2.25% ; a 2.25 percent fall
+Choices: No change ; Down 15 percent ; Up 2.25 percent
+Why: 1.15 × 0.85 = 0.9775.
 
 Type: short
-Q: Ann does a job in 6 hours and Ben in 3 hours. How long working together?
+Q: Ann does a job in 6 hours and Ben in 3. How long do they take working together?
 A: 2 hours
-Choices: 10 ; 20 percent
-Why: Rates add: 1/6 + 1/3 = 1/2 job per hour. Averaging the times.
+Also: 2
+Choices: 4.5 hours ; 3 hours ; 1.5 hours
+Why: Their rates add: 1/6 + 1/3 = 1/2 a job per hour.
 
 Type: short
 Q: You drive somewhere at 60 km/h and back at 40 km/h. What is your average speed?
 A: 48 km/h
-Choices: 10 ; 1/4
-Why: Total distance over total time: 2d / (d/60 + d/40) = 48. Averaging to 50.
-
-Type: short
-Q: What is 100 invested at 10 percent compound interest worth after two years?
-A: 121
-Choices: 30 ; 15 and 25
-Why: 100 x 1.1 x 1.1 = 121. Adding 10 twice to get 120.
-
-Type: short
-Q: What is the probability of two heads in two fair coin flips?
-A: 1/4
-Choices: Down 2.25 percent ; 25 percent
-Why: Each flip is 1/2 and the flips are independent: 1/2 x 1/2. Saying 1/2.
+Also: 48
+Choices: 50 km/h ; 45 km/h ; 52 km/h
+Why: You spend more time at the slower speed, so the average is below 50.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Percent of, Ratio split, Speed, Percent up and down).
-Model: What is 20 percent of 150? 30. Split 40 in the ratio 3:5. What are the two parts? 15 and 25. A car travels 60 km in 45 minutes. What is its speed in km/h? 80.
-
-Type: explain
-Q: Compare Percent of and Ratio split. What is each one, and what is the key difference between them?
-Model: What is 20 percent of 150? 30. Split 40 in the ratio 3:5. What are the two parts? 15 and 25.
-
-Type: explain
-Q: Compare Speed and Percent up and down. What is each one, and what is the key difference between them?
-Model: A car travels 60 km in 45 minutes. What is its speed in km/h? 80. A price rises 15 percent then falls 15 percent. What is the net change? Down 2.25 percent.
+Q: The S&P 500 fell about 57 percent from 2007 to 2009. Why did it need a gain of about 131 percent to recover?
+Model: The fall of 888 points was measured against the 2007 peak of about 1,565, giving 57 percent. The recovery had to regain the same 888 points but starting from the much lower base of about 677, and 888 ÷ 677 is about 131 percent. Percent changes depend on their starting value, so equal ups and downs don't cancel.
+Why: The base changes after every percent move.

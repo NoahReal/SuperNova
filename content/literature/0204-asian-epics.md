@@ -5,55 +5,75 @@ unit: ancient
 visuals: photo:Mahabharata | cmap:Mahabharata ; Ramayana ; Bhagavad Gita ; Shahnameh ; Journey to the West
 photo_from: world-literature-classics/ancient-medieval-2
 builds_on: tragedy
+sources: Mahabharata, Wikipedia => https://en.wikipedia.org/wiki/Mahabharata ;; Ramayana, Wikipedia => https://en.wikipedia.org/wiki/Ramayana ;; Shahnameh, Wikipedia => https://en.wikipedia.org/wiki/Shahnameh ;; Journey to the West, Wikipedia => https://en.wikipedia.org/wiki/Journey_to_the_West
 ---
 
 ## Why it matters
 
-Some of the world's longest and most loved stories come from Asia. Hundreds of millions know them through TV series, festivals and children's books.
+In this lesson: the Mahabharata, the Ramayana, the Bhagavad Gita, the Shahnameh and Journey to the West.
+
+Some of the world's longest and best-loved stories come from Asia. Hundreds of millions of people know them through festivals, television series, comics and video games, often long before they read them. If you have seen a monkey hero on a cloud or the festival of Diwali, you have met these epics.
 
 ## The basic idea
 
-India's two great epics are the Mahabharata and the Ramayana. The Mahabharata, about ten times the length of the Iliad and Odyssey combined, tells of a war between two branches of a royal family. Inside it is the Bhagavad Gita, a dialogue in which the god Krishna counsels the warrior Arjuna about duty, action and the soul.
+India has two great Sanskrit epics. The **Mahabharata** tells of a struggle between two branches of a royal family, the Pandavas and the Kauravas, that ends in a devastating war. It is about 1.8 million words long, roughly ten times the *Iliad* and *Odyssey* combined. Inside it is the **Bhagavad Gita**, a dialogue on the battlefield in which the god Krishna counsels the warrior Arjuna about duty, action and the soul.
 
-The Ramayana follows Prince Rama, exiled to the forest, whose wife Sita is kidnapped by the demon king Ravana. With the monkey god Hanuman, Rama rescues her. His return home is celebrated at Diwali, the festival of lights.
+The **Ramayana**, traditionally credited to the poet Valmiki, follows Prince **Rama**, exiled to the forest for 14 years. The demon king **Ravana** kidnaps his wife **Sita**, and Rama rescues her with an army helped by **Hanuman**, the monkey devotee. In much of northern India, Diwali, the festival of lights, celebrates Rama's return home.
+
+China's **Journey to the West**, published in the 1590s and usually credited to Wu Cheng'en, turns a real monk's journey to India for Buddhist scriptures into a comic adventure. The monk's escort is **Sun Wukong**, the Monkey King, who rides clouds and fights with a staff that changes size. He inspired many films and games, and the early story of the anime *Dragon Ball*.
 
 ## How it works
 
-Persia's Shahnameh, the Book of Kings, completed by Ferdowsi around 1010, tells the history and legends of Iran in about 50,000 couplets and helped preserve the Persian language after the Arab conquest. Its hero Rostam is Iran's Heracles.
+Epics like these give a people a shared past and shared values. They are told again and again in new forms, and each telling adds something.
 
-China's Journey to the West, from the 16th century, follows a monk travelling to India for Buddhist scriptures with the mischievous Monkey King, Sun Wukong, whose adventures inspired countless films, games and the anime Dragon Ball.
+Example: The *Shahnameh*. The Persian poet **Ferdowsi** spent more than 30 years on the "Book of Kings", finishing it around 1010. It tells the myths and history of Iran from the first king to the Arab conquest of the 600s, in about 50,000 couplets. If he worked for about 33 years, that is roughly 50,000 / 33 = 1,500 couplets a year. Ferdowsi wrote in Persian at a time when Arabic dominated learned writing, and his poem helped keep the Persian language alive. Its great hero **Rostam** is often compared to Heracles.
 
-## A closer look
-
-When Indian state television broadcast the Ramayana as a weekly series in 1987-88, streets across India emptied every Sunday morning as families gathered around televisions. During the 2020 COVID lockdown, a rebroadcast became one of the most watched programmes in the world.
+Television showed how alive the Indian epics still are. When India's state broadcaster aired a *Ramayana* series in 1987 and 1988, streets across the country emptied on Sunday mornings as families gathered round televisions.
 
 ## Watch out for
 
-These epics are living religious and cultural texts for many people, not only literature, so they are retold and debated, not fixed.
+These are not only literature. For many people the Ramayana, the Mahabharata and the Gita are sacred texts, and there are hundreds of versions across South and Southeast Asia, from Thailand to Indonesia. There is no single "correct" telling, so describe the version you mean rather than calling others wrong.
+
 ## Questions
 
-Type: recall
-Q: What is the Bhagavad Gita, and where does it appear?
-A: A dialogue in which Krishna counsels Arjuna about duty and action; it is part of the Mahabharata.
-Why: Philosophical heart of the epic.
+Type: short
+Q: In which epic does Krishna advise Arjuna in the Bhagavad Gita?
+A: The Mahabharata
+Choices: The Ramayana ; The Shahnameh ; Journey to the West
+Why: The Gita is a section of the Mahabharata, set on the battlefield before the great war.
 
 Type: short
-Q: Which festival celebrates Rama's return in the Ramayana?
-A: Diwali.
-Also: Diwali ; Deepavali
-Why: Festival of lights.
-
-Type: recall
-Q: Who wrote the Shahnameh, and what is it?
-A: Ferdowsi; the Persian Book of Kings, an epic of Iran's history and legends.
-Why: About 1010.
+Q: Who kidnaps Sita in the Ramayana?
+A: Ravana
+Choices: Hanuman ; Arjuna ; Rostam
+Why: Ravana is the demon king of Lanka; Hanuman helps Rama rescue her.
 
 Type: short
-Q: Who is Sun Wukong?
-A: The Monkey King in Journey to the West.
-Also: the Monkey King ; Monkey King
-Why: A trickster hero.
+Q: Which festival in much of northern India celebrates Rama's return home?
+A: Diwali
+Choices: Holi ; Navruz ; The Lantern Festival
+Why: Lamps are lit to welcome Rama back after his exile and victory.
 
-Type: explain
-Q: In two to four sentences of your own, explain epics of India, Persia and China, with one specific example.
-Model: India's two great epics are the Mahabharata and the Ramayana. The Mahabharata, about ten times the length of the Iliad and Odyssey combined, tells of a war between two branches of a royal family. Inside it is the Bhagavad Gita, a dialogue in which the god Krishna counsels the warrior Arjuna about duty, action and the soul.
+Type: short
+Q: Who wrote the Shahnameh?
+A: Ferdowsi
+Choices: Rumi ; Omar Khayyam ; Hafez
+Why: Ferdowsi finished it around 1010 after more than 30 years of work.
+
+Type: short
+Q: Why does the Shahnameh matter for the Persian language?
+A: It helped keep Persian alive when Arabic dominated writing
+Choices: It was the first book printed in Persian ; It created the Persian alphabet ; It was written in Arabic and translated later
+Why: Ferdowsi chose Persian for a huge, popular national epic.
+
+Type: short
+Q: Who is the Monkey King of Journey to the West?
+A: Sun Wukong
+Choices: Hanuman ; Zhu Bajie ; Wu Cheng'en
+Why: Sun Wukong escorts the monk; Hanuman is the monkey hero of the Ramayana.
+
+Type: short
+Q: About how long is the Mahabharata?
+A: About ten times the Iliad and Odyssey combined
+Choices: About as long as the Iliad ; About half the Odyssey ; About twice the Iliad
+Why: At around 1.8 million words, it is one of the longest poems ever composed.

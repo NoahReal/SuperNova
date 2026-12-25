@@ -1,102 +1,82 @@
 ---
 id: reasoning-toolkit-1
-title: Truth tables, Conditional logic and De Morgan's laws (deep dive)
+title: Testing arguments with truth tables, syllogisms and induction
 unit: reasoning-toolkit
 visuals: photo:De Morgan's laws | links
+sources: A Symbolic Analysis of Relay and Switching Circuits, Wikipedia => https://en.wikipedia.org/wiki/A_Symbolic_Analysis_of_Relay_and_Switching_Circuits ;; Truth table, Wikipedia => https://en.wikipedia.org/wiki/Truth_table ;; Fallacy of the undistributed middle, Wikipedia => https://en.wikipedia.org/wiki/Fallacy_of_the_undistributed_middle ;; Inductive reasoning, Wikipedia => https://en.wikipedia.org/wiki/Inductive_reasoning
 ---
 
 ## Why it matters
 
-In this lesson: Truth tables, Conditional logic, De Morgan's laws (deep dive), Syllogism (deep dive), Inductive strength and Occam's razor (deep dive).
+In this lesson: truth tables, conditional logic, De Morgan's laws, syllogisms and the undistributed middle, inductive strength and Occam's razor.
+
+Most reasoning errors aren't exotic; they're the same few slips made over and over. This lesson gives you mechanical checks for deduction and clear standards for induction, so you can catch those slips in your own thinking.
 
 ## The basic idea
 
-What does a truth table show? The truth value of a compound statement for all combinations of inputs.
+A **truth table** tests validity mechanically. List every combination of truth values for the simple statements; an argument is valid if no row makes all the premises true and the conclusion false. The cost is size: with n statements you need 2 to the power n rows, so 10 statements means 1,024 rows.
 
-When is if P then Q false? Only when P is true and Q is false.
+**Conditional logic** uses the material conditional: "if P then Q" is false only when P is true and Q is false. That differs from everyday "if", which usually implies a real connection between P and Q.
 
-What do De Morgan's laws say? Not (A and B) equals (not A) or (not B); and similarly for or.
+**De Morgan's laws** say that negation swaps "and" with "or": not (A and B) is (not A) or (not B), and not (A or B) is (not A) and (not B). The common slip is negating "the store is open and has stock" as "closed and out of stock", when one failure is enough.
 
-What is a syllogism? A deduction from two premises, such as all men are mortal, Socrates is a man, so Socrates is mortal.
+A **syllogism** with a valid form guarantees its conclusion. A common invalid one is the **undistributed middle**: "All cats are mammals; all dogs are mammals; so all dogs are cats." The middle term, mammals, never covers its whole class in either premise, so it can't link cats and dogs.
 
-What makes an inductive argument strong? Large, representative samples and relevant evidence.
-
-What is Occam's razor? Prefer the simplest explanation that fits the facts.
+**Inductive strength** comes in degrees. Large, representative samples and relevant evidence make an argument strong; a hasty generalization from a few cases is weak. **Occam's razor** says prefer the explanation with fewer assumptions, since each one is another chance to be wrong, though simpler isn't always true.
 
 ## How it works
 
-Truth tables: It tests validity mechanically.
-
-Conditional logic: Material conditional.
-
-De Morgan's laws (deep dive): Negation swaps and/or.
-
-Syllogism (deep dive): Valid forms guarantee conclusions.
-
-Inductive strength: Strength is a matter of degree.
-
-Occam's razor (deep dive): Fewer assumptions mean fewer chances to be wrong.
+Example: In 1937, a 21-year-old MIT master's student named Claude Shannon showed that the true-false algebra of logic could describe electrical switching circuits. Two switches in series light a bulb only if both are closed: that's AND. Two switches in parallel light it if either is closed: that's OR. Shannon's thesis, "A Symbolic Analysis of Relay and Switching Circuits", meant engineers could design circuits with truth tables and simplify them with rules like De Morgan's. For instance, a NAND gate, not (A and B), behaves exactly like (not A) or (not B). Modern computer chips contain billions of such gates, all obeying the logic in this lesson.
 
 ## Watch out for
 
-Truth tables: Grows fast with variables.
-
-Conditional logic: It differs from everyday if.
-
-De Morgan's laws (deep dive): Common slip when negating compound conditions.
-
-Syllogism (deep dive): Undistributed middle is invalid.
-
-Inductive strength: Hasty generalization is weak.
-
-Occam's razor (deep dive): Simple is not always true.
+Don't assume a long truth table means a hard problem. You only need the rows where all the premises are true. Check those, and if the conclusion is true in each, the argument is valid.
 
 ## Questions
 
-Type: recall
-Q: What does a truth table show?
-A: The truth value of a compound statement for all combinations of inputs.
-Choices: Prefer the simplest explanation that fits the facts. ; Judging likelihood by how easily examples come to mind.
-Why: It tests validity mechanically. Grows fast with variables.
-
-Type: recall
-Q: When is if P then Q false?
-A: Only when P is true and Q is false.
-Choices: A claim is scientific if some observation could prove it wrong, per Popper. ; Not (A and B) equals (not A) or (not B), and similarly for or.
-Why: Material conditional. It differs from everyday if.
-
-Type: recall
-Q: What do De Morgan's laws say?
-A: Not (A and B) equals (not A) or (not B), and similarly for or.
-Choices: A deduction from two premises, such as all men are mortal, Socrates is a man, so Socrates is mortal. ; Judging likelihood by how easily examples come to mind.
-Why: Negation swaps and/or. Common slip when negating compound conditions.
-
-Type: recall
-Q: What is a syllogism?
-A: A deduction from two premises, such as all men are mortal, Socrates is a man, so Socrates is mortal.
-Choices: Not (A and B) equals (not A) or (not B), and similarly for or. ; Necessary must be present, sufficient guarantees the outcome.
-Why: Valid forms guarantee conclusions. Undistributed middle is invalid.
+Type: short
+Q: When does a truth table show an argument is invalid?
+A: When some row makes all premises true and the conclusion false
+Also: a row with true premises and a false conclusion
+Choices: When any premise is false ; When the conclusion is false in some row ; When the table has more than 8 rows
+Why: Validity means no possible case has true premises and a false conclusion.
 
 Type: short
-Q: What makes an inductive argument strong?
-A: Large, representative samples and relevant evidence.
-Choices: Visual diagrams of premises and conclusions. ; Favoring evidence that supports existing beliefs.
-Why: Strength is a matter of degree. Hasty generalization is weak.
+Q: How many rows does a truth table need for 10 simple statements?
+A: 1,024
+Also: 1024
+Choices: 20 ; 100 ; 512
+Why: 2 to the power 10 is 1,024.
 
-Type: recall
-Q: What is Occam's razor?
-A: Prefer the simplest explanation that fits the facts.
-Choices: Judging likelihood by how easily examples come to mind. ; The truth value of a compound statement for all combinations of inputs.
-Why: Fewer assumptions mean fewer chances to be wrong. Simple is not always true.
+Type: short
+Q: By De Morgan's laws, what is the negation of "the store is open and has stock"?
+A: The store is closed or out of stock
+Also: closed or out of stock
+Choices: The store is closed and out of stock ; The store is open or has stock ; The store is open but out of stock
+Why: Negating an "and" gives an "or" of the negations.
+
+Type: short
+Q: "All cats are mammals; all dogs are mammals; so all dogs are cats." Which fallacy is this?
+A: Undistributed middle
+Also: the undistributed middle
+Choices: Affirming the consequent ; Hasty generalization ; Denying the antecedent
+Why: Sharing a larger category doesn't make two groups the same.
+
+Type: short
+Q: Two switches in series light a bulb only when both are closed. Which logical connective is that?
+A: AND
+Also: conjunction ; and
+Choices: OR ; NOT ; IF-THEN
+Why: Shannon showed series circuits behave like conjunction and parallel ones like disjunction.
+
+Type: short
+Q: What most strengthens an inductive generalization?
+A: A large, representative sample
+Also: large representative sample
+Choices: A vivid example ; A single expert's opinion ; A very confident conclusion
+Why: Representative samples reduce the risk that the cases are unusual.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Truth tables, Conditional logic, De Morgan's laws (deep dive), Syllogism (deep dive)).
-Model: What does a truth table show? The truth value of a compound statement for all combinations of inputs. When is if P then Q false? Only when P is true and Q is false. What do De Morgan's laws say? Not (A and B) equals (not A) or (not B), and similarly for or.
-
-Type: explain
-Q: Compare Truth tables and Conditional logic. What is each one, and what is the key difference between them?
-Model: What does a truth table show? The truth value of a compound statement for all combinations of inputs. When is if P then Q false? Only when P is true and Q is false.
-
-Type: explain
-Q: Compare De Morgan's laws (deep dive) and Syllogism (deep dive). What is each one, and what is the key difference between them?
-Model: What do De Morgan's laws say? Not (A and B) equals (not A) or (not B), and similarly for or. What is a syllogism? A deduction from two premises, such as all men are mortal, Socrates is a man, so Socrates is mortal.
+Q: Why does Occam's razor favour explanations with fewer assumptions, even though simpler explanations aren't always true?
+Model: Each extra assumption is another claim that could be false, so an explanation that needs fewer of them has fewer ways to go wrong, all else equal. The razor is a rule for choosing where to start, not a proof, and a more complex explanation should win when the evidence demands it.
+Why: The razor is about probability and economy, not a guarantee of truth.

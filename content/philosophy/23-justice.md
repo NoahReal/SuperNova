@@ -5,51 +5,81 @@ when: 1971 | 1971-1974
 unit: society
 builds_on: rights, deon
 visuals: photo:Lady Justice | links
+sources: A Theory of Justice, Wikipedia => https://en.wikipedia.org/wiki/A_Theory_of_Justice ;; Original position, Wikipedia => https://en.wikipedia.org/wiki/Original_position ;; Anarchy, State, and Utopia, Wikipedia => https://en.wikipedia.org/wiki/Anarchy,_State,_and_Utopia ;; Entitlement theory, Wikipedia => https://en.wikipedia.org/wiki/Entitlement_theory
 ---
 
 ## Why it matters
 
-What is a fair distribution of wealth and opportunity? Rawls and Nozick gave the two strongest answers, and most tax debates replay their disagreement.
+In this lesson: Rawls's veil of ignorance, the two principles of justice, the difference principle, Nozick's entitlement theory, and the Wilt Chamberlain argument.
+
+How much should the rich be taxed? Should governments fund health care, schools and welfare? Is inequality unfair, or the fair result of free choices? John Rawls and Robert Nozick, two Harvard colleagues, gave the clearest philosophical answers on either side, and their debate still frames arguments between left and right.
 
 ## The basic idea
 
-Rawls (1971): choose principles behind a "veil of ignorance", not knowing your place in society. Nozick (1974): a distribution is just if it came from just acquisitions and voluntary transfers.
+**John Rawls** (1921-2002), in A Theory of Justice (1971), asked you to imagine choosing the rules of society from an **original position**, behind a **veil of ignorance**. You don't know your class, talents, race, sex, religion or even your idea of the good life. Because you could end up anywhere, you'd choose fair rules.
+
+Rawls argued you'd choose two principles:
+
+1. **Equal basic liberties** for everyone: speech, conscience, voting, the rule of law.
+2. Social and economic inequalities are allowed only if there is **fair equality of opportunity** and they benefit the **worst off**. This second part is the **difference principle**.
+
+**Robert Nozick** (1938-2002) replied in Anarchy, State, and Utopia (1974). Justice, he said, depends on **history**, not patterns. His **entitlement theory**: if you acquired something justly and it came to you through voluntary transfers, you're entitled to it. Redistributing it through taxation without consent forces people to work partly for others, which he compared to forced labour. He defended a minimal state: police, courts and defence.
 
 ## How it works
 
-Rawls's difference principle: inequalities are fair only if they benefit the worst-off. Nozick's Wilt Chamberlain example: if fans freely pay to watch him, the resulting inequality is just.
+Example: Nozick's Wilt Chamberlain argument. Start with whatever distribution you think is fair, say, everyone has equal wealth. Chamberlain, a basketball star, signs a contract: 25 cents from each ticket goes straight to him. Over a season, 1 million fans happily pay. 1,000,000 × $0.25 = $250,000. Now Chamberlain is much richer than everyone else. Nozick asks: who was wronged? Each fan chose freely. So, he concludes, keeping any fixed pattern requires constantly interfering with people's free choices: "liberty upsets patterns."
 
-## Going deeper
+A Rawlsian answers with the difference principle. Inequality can be fine, even useful, if it makes the worst off better than they'd otherwise be, for example through taxes on Chamberlain's earnings funding schools. Rawls also notes that no one deserves their natural talents or the family they were born into; those are matters of luck, so the rewards they bring are not automatically deserved.
 
-Rawls looks at the pattern of outcomes; Nozick looks at the history of how holdings arose. Your view on taxation usually tracks which of these you find more compelling.
+## Watch out for
 
-## In context
-
-John Rawls' A Theory of Justice (1971) asks what principles we would choose behind a "veil of ignorance", not knowing our class, talents, race or sex. He argued we would choose equal basic liberties for all, and allow inequalities only if they benefit the worst off (the difference principle). Robert Nozick's Anarchy, State, and Utopia (1974) replied that justice depends on how holdings arose: if property was acquired and transferred fairly, redistribution by taxation violates rights; his Wilt Chamberlain example shows how free exchanges upset any fixed pattern. Their debate frames modern arguments between left and right.
+Rawls isn't arguing for complete equality, and Nozick isn't arguing that the poor don't matter. Rawls allows inequality that helps the worst off. Nozick favours private charity and points out that his theory requires correcting past injustices, such as theft and conquest. Their deepest disagreement is whether justice is about the shape of the outcome or the fairness of how we got there.
 
 ## Questions
 
-Type: recall
-Q: Rawls's veil of ignorance asks you to choose rules…
-A: without knowing your own position in society
-Choices: based on your talents ; by majority vote
-Also: without knowing your position
-Why: Behind the veil you do not know your class, talents, race or sex, so you choose rules fair to everyone.
-
-Type: recall
-Q: Nozick judges a distribution just if…
-A: it arose from just acquisitions and voluntary transfers
-Choices: everyone has equal wealth ; it maximises total happiness
-Also: just acquisition and transfer ; voluntary transfers
-Why: Nozick's entitlement theory: a distribution is just if it came from fair acquisition and voluntary exchanges.
+Type: short
+Q: What is the veil of ignorance?
+A: Choosing society's rules without knowing your own place in it
+Also: not knowing your position
+Choices: Ignoring the poor ; Voting in secret ; Forgetting history
+Why: Not knowing where you'd end up pushes you toward fair rules.
 
 Type: short
-Q: The difference principle allows inequality only if it…
-A: benefits the worst-off
-Choices: rewards effort ; is voted for
-Also: helps the worst off ; benefits the least advantaged
-Why: Rawls's difference principle allows inequalities only if they make the worst-off better off than otherwise.
+Q: What does Rawls's difference principle allow?
+A: Inequalities only if they benefit the worst off
+Also: inequality that helps the worst off
+Choices: No inequality at all ; Any inequality from free trade ; Inequality based on merit alone
+Why: It is the second part of his second principle.
+
+Type: short
+Q: What comes first in Rawls's principles of justice?
+A: Equal basic liberties for everyone
+Also: equal liberty
+Choices: The difference principle ; Private property rights ; Majority rule
+Why: Liberties can't be traded for economic gains.
+
+Type: short
+Q: What does Nozick's entitlement theory say makes holdings just?
+A: Just acquisition and voluntary transfer
+Also: how they were acquired and transferred
+Choices: Their equal distribution ; Their benefit to the poor ; Their approval by voters
+Why: Justice depends on history, not on patterns.
+
+Type: short
+Q: In the Wilt Chamberlain example, how much does he earn from 1 million fans at 25 cents each?
+A: $250,000
+Also: 250,000
+Choices: $25,000 ; $2.5 million ; $1 million
+Why: 1,000,000 × $0.25 = $250,000.
+
+Type: short
+Q: What kind of state did Nozick defend?
+A: A minimal state
+Also: minimal ; night-watchman state
+Choices: A welfare state ; An absolute monarchy ; No state at all
+Why: Police, courts and defence, but not redistribution.
 
 Type: explain
-Q: In two to four sentences of your own: justice: Rawls & Nozick. What is it, and why does it matter?
-Model: Rawls (1971): choose principles behind a "veil of ignorance", not knowing your place in society. Nozick (1974): a distribution is just if it came from just acquisitions and voluntary transfers. What is a fair distribution of wealth and opportunity? Rawls and Nozick gave the two strongest answers, and most tax debates replay their disagreement.
+Q: How do Rawls and Nozick disagree about what a fair society owes its members?
+Model: Rawls says a fair society is one we'd choose behind a veil of ignorance, guaranteeing equal liberties and allowing inequalities only if they benefit the worst off, which supports redistribution. Nozick says people are entitled to whatever they justly acquired and freely exchanged, so forced redistribution violates their rights and the state should be minimal.
+Why: Rawls judges the pattern of outcomes; Nozick judges the history of how holdings arose.

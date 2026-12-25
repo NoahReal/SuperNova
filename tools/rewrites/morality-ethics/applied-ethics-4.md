@@ -1,6 +1,6 @@
 ---
 title: Reparations, business duties and fair treatment
-sources: Japanese Canadian redress, Wikipedia => https://en.wikipedia.org/wiki/Japanese_Canadian_redress ;; Friedman doctrine, Wikipedia => https://en.wikipedia.org/wiki/Friedman_doctrine ;; 2013 Savar building collapse, Wikipedia => https://en.wikipedia.org/wiki/2013_Savar_building_collapse ;; Triage, Wikipedia => https://en.wikipedia.org/wiki/Triage
+sources: Internment of Japanese Canadians, Wikipedia => https://en.wikipedia.org/wiki/Internment_of_Japanese_Canadians ;; Friedman doctrine, Wikipedia => https://en.wikipedia.org/wiki/Friedman_doctrine ;; 2013 Savar building collapse, Wikipedia => https://en.wikipedia.org/wiki/2013_Savar_building_collapse ;; Triage, Wikipedia => https://en.wikipedia.org/wiki/Triage
 ---
 
 ## Why it matters

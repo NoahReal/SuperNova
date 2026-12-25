@@ -1,102 +1,84 @@
 ---
 id: imperial-china-1
-title: Qin unification, Han dynasty civil service and Grand Canal
+title: Qin unification, Han officials and the Grand Canal
 unit: imperial-china
 visuals: photo:Qin's wars of unification | map:China | links
+sources: Qin dynasty, Wikipedia => https://en.wikipedia.org/wiki/Qin_dynasty ;; Imperial examination, Wikipedia => https://en.wikipedia.org/wiki/Imperial_examination ;; Grand Canal (China), Wikipedia => https://en.wikipedia.org/wiki/Grand_Canal_(China) ;; Mandate of Heaven, Wikipedia => https://en.wikipedia.org/wiki/Mandate_of_Heaven
 ---
 
 ## Why it matters
 
-In this lesson: Qin unification, Han dynasty civil service, Grand Canal, Imperial examinations, Mandate of Heaven and Song paper money.
+In this lesson: Qin unification, the Han dynasty civil service, the Grand Canal, the imperial examinations, the Mandate of Heaven and Song paper money.
+
+China has been governed as one large state, on and off, for more than 2,200 years, longer than any other. The tools that made that possible, from a single script to exams for officials, still shape how China governs and how it sees itself, and some, like the civil service exam, were copied by Western governments.
 
 ## The basic idea
 
-What did Qin Shi Huang standardize after unifying China in 221 BCE? Writing, weights and measures, currency and axle widths, under a centralized bureaucracy.
+Chinese emperors held a huge country together by standardising it and staffing it with trained officials.
 
-How did the Han dynasty recruit officials? Through recommendation and exams in Confucian classics, creating a scholar-bureaucrat class.
+In 221 BCE the king of Qin conquered his rivals and named himself Qin Shi Huang, "First Emperor". He standardised writing, weights and measures, coins and even the width of cart axles, so one government could tax, trade and move armies across the old rival states. His harsh Legalist rule and forced labour sparked revolt, and the dynasty collapsed in 206 BCE, only about 15 years after unification.
 
-Why was the Grand Canal strategically central to China? It linked the rice-rich Yangtze basin to the political north, moving grain to capitals and armies.
-
-What was the imperial examination system? A competitive state exam on Confucian texts, standard from the Song to 1905, for entering the bureaucracy.
-
-What is the Mandate of Heaven? The idea that rulers hold power only while they govern justly; disasters and revolt signal its loss.
-
-Why did Song China pioneer paper money? Copper coin was heavy and scarce, so merchants and then the state issued paper notes redeemable for coin.
+The Han dynasty (206 BCE to 220 CE) kept the unified state but softened it. It recruited officials by recommendation and by testing them on the Confucian classics, creating a class of scholar-bureaucrats loyal to the state rather than to regional lords. In practice, well-connected families still had the advantage.
 
 ## How it works
 
-Qin unification: Standardization let one administration tax and move armies across former rival states.
+Later dynasties built on this. The Sui dynasty finished the Grand Canal around 610, linking the rice-rich Yangtze valley to the political north. Boats carried grain far more cheaply than carts, but silting and repairs demanded enormous labour.
 
-Han dynasty civil service: Loyalty to the state and shared classical education replaced hereditary regional power.
+Example: The Sui also began formal imperial examinations in 605, and they ran until 1905. Subtract and you get 1905 − 605 = 1,300 years, making it one of the longest-lasting institutions in history. Under the Song, exams became the main road into government, open in principle to any man regardless of birth. Candidates memorised the classics for years, and only a tiny share passed the highest level. The system pulled talent from all over the empire into one shared culture, though critics say it rewarded memorising over practical or scientific skill.
 
-Grand Canal: Water transport carried bulk grain far cheaper than carts over land.
-
-Imperial examinations: It tied ambition to state ideology and drew talent from across the empire into government.
-
-Mandate of Heaven: It justified overthrowing a dynasty after the fact while legitimizing the new one.
-
-Song paper money: Notes made large trade easier to carry and settle.
+The Mandate of Heaven held that a ruler governs only while he rules justly; floods, famine and revolt were signs he had lost it. The Song made trade easier with paper money, first issued by the state in the 1020s because copper coins were heavy and scarce, but later governments printed too much to pay for wars, causing inflation.
 
 ## Watch out for
 
-Qin unification: The harsh Legalist rule and forced labor sparked revolt, so the dynasty fell within about 15 years.
-
-Han dynasty civil service: Recommendations favored well-connected families, so the system never became fully merit-based.
-
-Grand Canal: Maintenance and silting demanded huge labor and state spending, and breakdowns caused famine risk.
-
-Imperial examinations: Heavy memorization of classics narrowed education and discouraged technical or scientific skills.
-
-Mandate of Heaven: Because success proved the mandate, it could be used to excuse any winner.
-
-Song paper money: Over-issue to fund wars caused inflation, a lesson repeated under the Yuan.
+The Mandate of Heaven was mostly applied after the fact. Whoever won a civil war could claim heaven had chosen them, so the idea justified rebels who succeeded as easily as it judged rulers who failed.
 
 ## Questions
 
-Type: recall
-Q: What did Qin Shi Huang standardize after unifying China in 221 BCE?
-A: Writing, weights and measures, currency and axle widths, under a centralized bureaucracy.
-Choices: A competitive state exam on Confucian texts, standard from the Song to 1905, for entering the bureaucracy. ; A 1850-1864 civil war led by Hong Xiuquan, who claimed to be Jesus's brother, it killed tens of millions.
-Why: Standardization let one administration tax and move armies across former rival states. The harsh Legalist rule and forced labor sparked revolt, so the dynasty fell within about 15 years.
+Type: short
+Q: In which year did Qin Shi Huang unify China?
+A: 221 BCE
+Also: 221 BC
+Choices: 1046 BCE ; 206 BCE ; 618 CE
+Why: He conquered the last rival state and took the title First Emperor.
 
-Type: recall
-Q: How did the Han dynasty recruit officials?
-A: Through recommendation and exams in Confucian classics, creating a scholar-bureaucrat class.
-Choices: A 1850-1864 civil war led by Hong Xiuquan, who claimed to be Jesus's brother, it killed tens of millions. ; A competitive state exam on Confucian texts, standard from the Song to 1905, for entering the bureaucracy.
-Why: Loyalty to the state and shared classical education replaced hereditary regional power. Recommendations favored well-connected families, so the system never became fully merit-based.
+Type: short
+Q: Which of these did Qin Shi Huang standardise?
+A: The width of cart axles
+Also: axle widths
+Choices: The length of the school year ; A single state religion ; The calendar of the Roman Empire
+Why: Along with writing, weights, measures and coins, axle widths let carts use the same ruts everywhere.
 
-Type: recall
-Q: Why was the Grand Canal strategically central to China?
-A: It linked the rice-rich Yangtze basin to the political north, moving grain to capitals and armies.
-Choices: The Xinhai Revolution, which overthrew the Qing and founded the Republic of China under Sun Yat-sen. ; A Ming admiral who led huge fleets to Southeast Asia, India, Arabia and East Africa between 1405 and 1433.
-Why: Water transport carried bulk grain far cheaper than carts over land. Maintenance and silting demanded huge labor and state spending, and breakdowns caused famine risk.
+Type: short
+Q: About how long did the Qin dynasty last after unification?
+A: About 15 years
+Also: 15 years ; 15
+Choices: About 150 years ; About 400 years ; About 3 years
+Why: Harsh rule and forced labour led to revolt, and the dynasty fell in 206 BCE.
 
-Type: recall
-Q: What was the imperial examination system?
-A: A competitive state exam on Confucian texts, standard from the Song to 1905, for entering the bureaucracy.
-Choices: A 1850-1864 civil war led by Hong Xiuquan, who claimed to be Jesus's brother, it killed tens of millions. ; A Ming admiral who led huge fleets to Southeast Asia, India, Arabia and East Africa between 1405 and 1433.
-Why: It tied ambition to state ideology and drew talent from across the empire into government. Heavy memorization of classics narrowed education and discouraged technical or scientific skills.
+Type: short
+Q: What did the Grand Canal mainly carry north?
+A: Grain, especially rice
+Also: rice ; grain
+Choices: Silk for export ; Soldiers to Korea ; Coal for factories
+Why: The canal moved southern rice to the northern capitals and armies.
 
-Type: recall
-Q: What is the Mandate of Heaven?
-A: The idea that rulers hold power only while they govern justly, disasters and revolt signal its loss.
-Choices: Writing, weights and measures, currency and axle widths, under a centralized bureaucracy. ; A competitive state exam on Confucian texts, standard from the Song to 1905, for entering the bureaucracy.
-Why: It justified overthrowing a dynasty after the fact while legitimizing the new one. Because success proved the mandate, it could be used to excuse any winner.
+Type: short
+Q: Imperial exams began in 605 and ended in 1905. How long did they last?
+A: 1,300 years
+Also: 1300 ; 1,300
+Choices: 600 years ; 1,000 years ; 1,905 years
+Why: 1905 minus 605 is 1,300.
 
-Type: recall
-Q: Why did Song China pioneer paper money?
-A: Copper coin was heavy and scarce, so merchants and then the state issued paper notes redeemable for coin.
-Choices: Writing, weights and measures, currency and axle widths, under a centralized bureaucracy. ; A Ming admiral who led huge fleets to Southeast Asia, India, Arabia and East Africa between 1405 and 1433.
-Why: Notes made large trade easier to carry and settle. Over-issue to fund wars caused inflation, a lesson repeated under the Yuan.
+Type: short
+Q: What did the Mandate of Heaven say about rulers?
+A: They rule only while they govern justly
+Also: heaven withdraws support from unjust rulers ; they can lose the right to rule
+Choices: They are gods on earth ; Their power passes only to the eldest son ; They must be elected by officials
+Why: Disasters and revolts were read as signs that heaven had withdrawn its support.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Qin unification, Han dynasty civil service, Grand Canal, Imperial examinations).
-Model: What did Qin Shi Huang standardize after unifying China in 221 BCE? Writing, weights and measures, currency and axle widths, under a centralized bureaucracy. How did the Han dynasty recruit officials? Through recommendation and exams in Confucian classics, creating a scholar-bureaucrat class. Why was the Grand Canal strategically central to China? It linked the rice-rich Yangtze basin to the political north, moving grain to capitals and armies.
-
-Type: explain
-Q: Compare Qin unification and Han dynasty civil service. What is each one, and what is the key difference between them?
-Model: What did Qin Shi Huang standardize after unifying China in 221 BCE? Writing, weights and measures, currency and axle widths, under a centralized bureaucracy. How did the Han dynasty recruit officials? Through recommendation and exams in Confucian classics, creating a scholar-bureaucrat class.
-
-Type: explain
-Q: Compare Grand Canal and Imperial examinations. What is each one, and what is the key difference between them?
-Model: Why was the Grand Canal strategically central to China? It linked the rice-rich Yangtze basin to the political north, moving grain to capitals and armies. What was the imperial examination system? A competitive state exam on Confucian texts, standard from the Song to 1905, for entering the bureaucracy.
+Type: short
+Q: Why did Song China turn to paper money?
+A: Copper coins were heavy and scarce
+Also: coins were too heavy ; not enough copper
+Choices: Gold was banned ; Merchants could not count ; Paper was cheaper than rice
+Why: Carrying strings of copper coin for large deals was impractical.

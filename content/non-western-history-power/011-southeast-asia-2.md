@@ -1,91 +1,81 @@
 ---
 id: southeast-asia-2
-title: VOC Dutch East India Company, Vietnamese resistance and Thailand independence
+title: The VOC, Vietnamese resistance, Siam and the Asian Tigers
 unit: southeast-asia
 visuals: photo:Vietnam War | map:United States ; South Korea ; Singapore ; Thailand ; Cambodia ; Vietnam ; Taiwan ; Laos | links
 builds_on: southeast-asia-1
+sources: Dutch East India Company, Wikipedia => https://en.wikipedia.org/wiki/Dutch_East_India_Company ;; Battle of Bạch Đằng (1288), Wikipedia => https://en.wikipedia.org/wiki/Battle_of_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_(1288) ;; Chulalongkorn, Wikipedia => https://en.wikipedia.org/wiki/Chulalongkorn ;; Four Asian Tigers, Wikipedia => https://en.wikipedia.org/wiki/Four_Asian_Tigers
 ---
 
 ## Why it matters
 
-In this lesson: VOC Dutch East India Company, Vietnamese resistance, Thailand independence, Vietnam War and Asian Tigers.
+In this lesson: the VOC (Dutch East India Company), Vietnamese resistance, Thailand's independence, the Vietnam War and the Asian Tigers.
+
+South-East and East Asia went from being the target of European trading companies to producing some of the fastest economic growth in history. The modern corporation and stock market were partly invented to profit from this region, and its resistance to outside powers, from Mongol fleets to American armies, shaped the twentieth century.
 
 ## The basic idea
 
-What was the VOC? A Dutch chartered company, founded 1602, regarded as the first major joint-stock corporation, which monopolized Asian spice trade.
+The Dutch East India Company, or VOC, was founded in 1602 and is often called the first major joint-stock company: ordinary investors bought shares that could be traded, sharing risk and profit. The Dutch state gave it the power to make treaties, wage war and govern territory. It seized the spice islands of Indonesia, brutally depopulating the Banda Islands in 1621 to control nutmeg, and ran Batavia (today's Jakarta) as its Asian base until it went bankrupt and was dissolved in 1799.
 
-How did Vietnam repel Mongol and Chinese invasions? By guerrilla tactics and river ambushes, as at Bach Dang in 1288.
+Vietnam has a long record of beating larger invaders. In 1288 the general Trần Hưng Đạo planted iron-tipped stakes in the bed of the Bạch Đằng River; as the tide fell, the Mongol fleet was trapped and destroyed.
 
-How did Siam avoid colonization? Kings Mongkut and Chulalongkorn modernized and balanced British and French rivalry, keeping a buffer state.
-
-Why did the United States fail in Vietnam? It could not defeat a motivated nationalist movement with deep local support and supply lines through Laos and Cambodia.
-
-What are the Four Asian Tigers? South Korea, Taiwan, Hong Kong and Singapore, which industrialized quickly from the 1960s.
+Siam, today's Thailand, is the only South-East Asian country never colonised. Kings Mongkut and Chulalongkorn modernised the army, schools and government, signed trade treaties, and gave up border territories to France and Britain so that Siam could survive as a buffer between French Indochina and British Burma.
 
 ## How it works
 
-VOC Dutch East India Company: Shares let it raise capital and spread risk for voyages.
+In the twentieth century, Vietnamese nationalists fought France, winning at Dien Bien Phu in 1954, and then the United States. American troop levels peaked above 500,000 in 1969, but the US could not defeat a movement with deep local support and supply lines through Laos and Cambodia. US combat forces left in 1973, and Saigon fell to the North in April 1975.
 
-Vietnamese resistance: Defenders used terrain and tides to defeat larger forces.
+Meanwhile, the Four Asian Tigers, South Korea, Taiwan, Hong Kong and Singapore, grew rich by exporting manufactured goods, investing heavily in education and saving at high rates.
 
-Thailand independence: Both powers preferred Siam as a neutral buffer between their colonies.
-
-Vietnam War: Superior firepower could not break political will or a guerrilla network.
-
-Asian Tigers: Export-led growth, education and high savings built manufacturing economies.
+Example: South Korea's income per person was about $158 a year in 1960, poorer than many African countries at the time. By 2023 it was about $33,000. Divide 33,000 by 158 and you get about 209, a two-hundredfold rise in money terms in about six decades. Even after allowing for inflation, it is one of the fastest climbs from poverty to wealth ever recorded.
 
 ## Watch out for
 
-VOC Dutch East India Company: Corruption and costly forts bankrupted it by 1799.
-
-Vietnamese resistance: Repeated invasions and a thousand years of Chinese rule shaped fierce independence.
-
-Thailand independence: Siam ceded outer territories to keep its core.
-
-Vietnam War: The war ended with fall of Saigon in 1975 and shaped US distrust of military intervention.
-
-Asian Tigers: Reliance on exports and state-guided credit created vulnerability in the 1997 crisis.
+Thailand kept its independence, but not its full territory or freedom of action. It signed unequal treaties and gave up large areas, including parts of today's Laos and Cambodia, to stay out of colonial hands.
 
 ## Questions
 
-Type: recall
-Q: What was the VOC?
-A: A Dutch chartered company, founded 1602, regarded as the first major joint-stock corporation, which monopolized Asian spice trade.
-Choices: It could not defeat a motivated nationalist movement with deep local support and supply lines through Laos and Cambodia. ; It controlled the Strait of Malacca from Sumatra, taxing the sea trade between India and China.
-Why: Shares let it raise capital and spread risk for voyages. Corruption and costly forts bankrupted it by 1799.
+Type: short
+Q: In which year was the Dutch East India Company (VOC) founded?
+A: 1602
+Choices: 1492 ; 1652 ; 1799
+Why: It is often called the first major joint-stock company.
 
-Type: recall
-Q: How did Vietnam repel Mongol and Chinese invasions?
-A: By guerrilla tactics and river ambushes, as at Bach Dang in 1288.
-Choices: They came only from tiny Indonesian islands and were prized in Europe for food and medicine. ; It could not defeat a motivated nationalist movement with deep local support and supply lines through Laos and Cambodia.
-Why: Defenders used terrain and tides to defeat larger forces. Repeated invasions and a thousand years of Chinese rule shaped fierce independence.
+Type: short
+Q: What made the VOC a new kind of business?
+A: Investors bought tradable shares
+Also: joint-stock company ; it sold shares
+Choices: It was owned by the king alone ; It paid no taxes anywhere ; It traded only in gold
+Why: Shared ownership spread the risk of long, dangerous voyages among many investors.
 
-Type: recall
-Q: How did Siam avoid colonization?
-A: Kings Mongkut and Chulalongkorn modernized and balanced British and French rivalry, keeping a buffer state.
-Choices: It could not defeat a motivated nationalist movement with deep local support and supply lines through Laos and Cambodia. ; South Korea, Taiwan, Hong Kong and Singapore, which industrialized quickly from the 1960s.
-Why: Both powers preferred Siam as a neutral buffer between their colonies. Siam ceded outer territories to keep its core.
+Type: short
+Q: How did Vietnam destroy the Mongol fleet at Bạch Đằng in 1288?
+A: With stakes planted in the riverbed, exposed at low tide
+Also: river stakes ; stakes in the river
+Choices: With cannon fire from forts ; By burning the ships in port ; By bribing the Mongol admirals
+Why: The falling tide left Mongol ships stuck on hidden stakes.
 
-Type: recall
-Q: Why did the United States fail in Vietnam?
-A: It could not defeat a motivated nationalist movement with deep local support and supply lines through Laos and Cambodia.
-Choices: By guerrilla tactics and river ambushes, as at Bach Dang in 1288. ; A Javanese Hindu-Buddhist empire at its height in the 14th century, claiming influence over much of the Indonesian archipelago.
-Why: Superior firepower could not break political will or a guerrilla network. The war ended with fall of Saigon in 1975 and shaped US distrust of military intervention.
+Type: short
+Q: Which is the only South-East Asian country never colonised?
+A: Thailand
+Also: Siam
+Choices: Vietnam ; Myanmar ; Malaysia
+Why: Siam modernised and acted as a buffer between French and British colonies.
 
-Type: recall
-Q: What are the Four Asian Tigers?
-A: South Korea, Taiwan, Hong Kong and Singapore, which industrialized quickly from the 1960s.
-Choices: A Dutch chartered company, founded 1602, regarded as the first major joint-stock corporation, which monopolized Asian spice trade. ; They came only from tiny Indonesian islands and were prized in Europe for food and medicine.
-Why: Export-led growth, education and high savings built manufacturing economies. Reliance on exports and state-guided credit created vulnerability in the 1997 crisis.
+Type: short
+Q: In which year did Saigon fall, ending the Vietnam War?
+A: 1975
+Choices: 1968 ; 1973 ; 1979
+Why: North Vietnamese forces took Saigon in April 1975, two years after US combat forces left.
+
+Type: short
+Q: South Korea's income per person rose from about $158 to about $33,000. Roughly how many times larger is that?
+A: About 200 times
+Also: about 209 ; 200 times ; 209 times
+Choices: About 20 times ; About 50 times ; About 2,000 times
+Why: 33,000 divided by 158 is about 209.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (VOC Dutch East India Company, Vietnamese resistance, Thailand independence, Vietnam War).
-Model: What was the VOC? A Dutch chartered company, founded 1602, regarded as the first major joint-stock corporation, which monopolized Asian spice trade. How did Vietnam repel Mongol and Chinese invasions? By guerrilla tactics and river ambushes, as at Bach Dang in 1288. How did Siam avoid colonization? Kings Mongkut and Chulalongkorn modernized and balanced British and French rivalry, keeping a buffer state.
-
-Type: explain
-Q: Compare VOC Dutch East India Company and Vietnamese resistance. What is each one, and what is the key difference between them?
-Model: What was the VOC? A Dutch chartered company, founded 1602, regarded as the first major joint-stock corporation, which monopolized Asian spice trade. How did Vietnam repel Mongol and Chinese invasions? By guerrilla tactics and river ambushes, as at Bach Dang in 1288.
-
-Type: explain
-Q: Compare Thailand independence and Vietnam War. What is each one, and what is the key difference between them?
-Model: How did Siam avoid colonization? Kings Mongkut and Chulalongkorn modernized and balanced British and French rivalry, keeping a buffer state. Why did the United States fail in Vietnam? It could not defeat a motivated nationalist movement with deep local support and supply lines through Laos and Cambodia.
+Q: How did Siam stay independent when all its neighbours were colonised?
+Model: Kings Mongkut and Chulalongkorn modernised the state so Europeans had less excuse to take over, and they played Britain and France against each other. Siam also gave up border territories so it could serve as a useful buffer between British Burma and French Indochina.
+Why: Survival came from a mix of reform, diplomacy and painful concessions.

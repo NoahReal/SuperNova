@@ -4,63 +4,79 @@ title: India's four great metros
 unit: south-asia
 visuals: cmap:Delhi ; Mumbai ; Kolkata ; Chennai | map:India | links
 photo_from: international-cities/south-asia-1
+sources: Indonesia's Jakarta now the world's largest city, Tokyo falls to third, Al Jazeera => https://www.aljazeera.com/news/2025/11/26/indonesias-jakarta-now-the-worlds-largest-city-tokyo-falls-to-third-un ;; Kolkata, Wikipedia => https://en.wikipedia.org/wiki/Kolkata ;; New Delhi, Wikipedia => https://en.wikipedia.org/wiki/New_Delhi ;; Mumbai, Wikipedia => https://en.wikipedia.org/wiki/Mumbai
 ---
 
 ## Why it matters
 
 In this lesson: Delhi, Mumbai, Kolkata and Chennai.
 
-India's four biggest historic cities each lead a region and an industry: government, finance and film, culture and history, manufacturing and software. Together they show how a country of 1.4 billion people is organised.
+India is the world's most populous country, and these four cities, one in each corner, are its oldest great metros. Each speaks a different main language and leads a different part of the economy, from government and finance to film, literature and cars. Knowing them is the quickest way to understand how varied India is.
 
 ## The basic idea
 
-Delhi, in the north, has been the capital of empires for centuries: the Delhi Sultanate, the Mughals, then British India from 1911, and independent India since 1947. New Delhi, the planned government district, holds Parliament and the ministries. The metro area has over 30 million people and suffers some of the world's worst air pollution in winter.
+India's big cities are regional capitals with their own languages and cultures, which is one reason Indian politics is so federal and regional.
 
-Mumbai, on the west coast, is India's financial capital: home of the Reserve Bank of India, the stock exchanges and the biggest company headquarters. It is also the home of Bollywood, the Hindi film industry. It is a city of extremes, with some of Asia's most expensive property beside Dharavi, one of its largest informal settlements.
+Delhi, in the north, has been the seat of empires for centuries: the Delhi Sultanate, the Mughals, British India from 1911 and independent India since 1947. New Delhi, the planned government district, holds Parliament and the ministries. In the United Nations' 2025 estimates, Delhi had about 30 million people. In winter it suffers some of the world's worst air pollution, as smoke from crop burning, traffic and industry is trapped by cold, still air.
+
+Mumbai, on the west coast, is India's financial capital, home of the Reserve Bank of India, the main stock exchanges and the biggest company headquarters. It is also home of Bollywood, the Hindi film industry, and a city of extremes, with some of Asia's most expensive property beside Dharavi, one of its largest informal settlements.
+
+Kolkata, in the east on the Hooghly, a channel of the Ganges, became a centre of Bengali literature, film and politics. The poet Rabindranath Tagore, the first Asian to win a Nobel Prize, in 1913, came from there.
+
+Chennai, on the Bay of Bengal, is the capital of Tamil Nadu. It is a car-making centre nicknamed the Detroit of India, and a hub of Tamil, one of the oldest living classical languages.
 
 ## How it works
 
-Kolkata, in the east, on the Hooghly, a branch of the Ganges, was the capital of British India until 1911 and grew into a centre of Bengali literature, film and politics; the poet Rabindranath Tagore, Asia's first Nobel laureate in 1913, came from there.
-
-Chennai, in the south, on the Bay of Bengal, is the capital of Tamil Nadu, a centre of car manufacturing nicknamed the Detroit of India, and a hub of Tamil culture, one of the oldest living classical languages in the world.
-
-The pattern: India's big cities are regional capitals with their own languages and cultures, which is why Indian politics is so federal and regional.
+Example: The British East India Company made Calcutta, now Kolkata, the capital of British India in 1772. At the Delhi Durbar of 1911, King George V announced the capital would move to Delhi. Subtract: 1911 - 1772 = 139 years as capital. New Delhi, designed by Edwin Lutyens and Herbert Baker, was inaugurated in 1931. Moving the capital put the government near the old Mughal heartland, and away from Bengal, where opposition to British rule was strong.
 
 ## Watch out for
 
-Kolkata was formerly called Calcutta, Mumbai Bombay and Chennai Madras. The British capital moved from Kolkata to Delhi in 1911. Bollywood is the Hindi film industry; Tamil and Telugu cinema are separate, also large industries.
+All four cities changed their English names: Bombay became Mumbai, Calcutta became Kolkata and Madras became Chennai. And Bollywood means Hindi films from Mumbai; Tamil and Telugu cinema are separate, also very large industries.
 
 ## Questions
 
 Type: short
-Q: Which city was the capital of British India until 1911?
-A: Kolkata, then called Calcutta.
-Also: Kolkata ; Calcutta
-Why: The capital then moved to Delhi.
-
-Type: short
-Q: Which Indian city is the financial capital and home of Bollywood?
-A: Mumbai.
+Q: Which Indian city is the financial capital, home of the Reserve Bank of India?
+A: Mumbai
 Also: Bombay
-Why: The Reserve Bank and stock exchanges are there.
+Choices: Delhi ; Kolkata ; Chennai
+Why: Mumbai also hosts the main stock exchanges and Bollywood.
 
 Type: short
-Q: Which Indian city is nicknamed the Detroit of India?
-A: Chennai.
-Also: Madras
-Why: It is a major centre of car manufacturing.
+Q: Which city was the capital of British India until 1911?
+A: Kolkata
+Also: Calcutta
+Choices: Mumbai ; Chennai ; Shimla
+Why: The capital moved to Delhi after the 1911 Delhi Durbar.
 
 Type: short
-Q: Who, from Kolkata, became Asia's first Nobel laureate in 1913?
-A: Rabindranath Tagore.
+Q: If Calcutta was the capital from 1772 to 1911, for how many years was it the capital?
+A: 139 years
+Also: 139
+Choices: 39 years ; 89 years ; 239 years
+Why: 1911 minus 1772 is 139.
+
+Type: short
+Q: Which Kolkata poet became the first Asian Nobel laureate in 1913?
+A: Rabindranath Tagore
 Also: Tagore
+Choices: Mahatma Gandhi ; Satyajit Ray ; Amartya Sen
 Why: He won the Nobel Prize in Literature.
 
-Type: recall
-Q: Why are Indian politics so regional?
-A: India's big cities and states have their own languages, cultures and economies, so regional identities and parties carry great weight alongside the national government.
-Why: Many states were drawn along language lines.
+Type: short
+Q: Which city is nicknamed the Detroit of India for its car factories?
+A: Chennai
+Also: Madras
+Choices: Pune ; Kolkata ; Bengaluru
+Why: Many carmakers have plants around Chennai.
+
+Type: short
+Q: What was Chennai called before it changed its name?
+A: Madras
+Choices: Bombay ; Calcutta ; Mysore
+Why: The name changed in 1996.
 
 Type: explain
-Q: In two to four sentences of your own, explain how India's four great metros divide important roles.
-Model: Delhi is the political capital, Mumbai the financial and film capital, Kolkata a centre of culture and history, and Chennai of manufacturing and Tamil culture. Each leads its own region with its own language. Together they show India's diversity and federal character.
+Q: Why is Delhi's air pollution usually worst in winter?
+Model: In winter, cold, still air near the ground traps smoke and dust instead of letting it rise and spread. At the same time, farmers in nearby states burn crop stubble, adding to the steady pollution from traffic, industry and construction. The result is a thick smog that can last for weeks.
+Why: Weather and seasonal burning combine with everyday emissions.

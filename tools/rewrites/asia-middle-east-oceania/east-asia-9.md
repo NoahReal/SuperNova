@@ -1,59 +1,76 @@
 ---
 title: China's edges, and Taiwan
+sources: Political status of Taiwan, Wikipedia => https://en.wikipedia.org/wiki/Political_status_of_Taiwan ;; Taipei 101, Wikipedia => https://en.wikipedia.org/wiki/Taipei_101 ;; Potala Palace, Wikipedia => https://en.wikipedia.org/wiki/Potala_Palace ;; Kiautschou Bay Leased Territory, Wikipedia => https://en.wikipedia.org/wiki/Kiautschou_Bay_Leased_Territory
 ---
 
 ## Why it matters
 
 In this lesson: Guilin, Lhasa, Qingdao, Taipei and Kaohsiung.
 
-China's edges are as varied as its centre: limestone peaks in the south, the Tibetan capital on the roof of the world, a former German port in the east. Across the strait lies Taiwan, whose future is one of the most important questions in world politics.
+The places at China's edges carry some of its most famous scenery and its most sensitive politics. Tibet and Taiwan are at the centre of disputes that involve the whole world, and a beer bottle from Qingdao tells a story of European colonialism. This lesson helps you follow those debates and recognise the sights.
 
 ## The basic idea
 
-Guilin, in southern China, is famous for its karst landscape: tall limestone peaks rising from rice fields along the Li River, a scene painted by Chinese artists for centuries and printed on the 20-yuan banknote. Lhasa, at about 3,650 metres, is the capital of Tibet, centred on the Potala Palace, the former residence of the Dalai Lamas. China took control of Tibet in 1950, and the Dalai Lama fled to India in 1959.
+China's edges are where landscape, foreign influence and contested sovereignty meet.
 
-Qingdao, on the east coast, was a German colony from 1898 to 1914, which explains its red-roofed European buildings and the famous Tsingtao brewery, founded by German and British settlers in 1903.
+Guilin, in southern China, is famous for its karst landscape: steep limestone peaks rising from rice fields along the Li River, painted by Chinese artists for centuries and shown on the 20-yuan banknote.
+
+Lhasa, at about 3,650 m, is the main city of Tibet, centred on the Potala Palace, the former winter residence of the Dalai Lamas. China took control of Tibet in 1950, and the Dalai Lama fled to India in 1959. Beijing says Tibet has long been part of China and that its rule has brought development; the Tibetan government-in-exile and many Tibetans say their religion and culture are restricted.
+
+Qingdao, on the east coast, was a German colony from 1898 to 1914, which explains its red-roofed European buildings and the Tsingtao brewery, founded in 1903.
+
+Taiwan lies across the Taiwan Strait, about 130 km from mainland China at the narrowest point. The Republic of China government moved there in 1949 after losing the civil war to the Communists, and Taiwan became a democracy in the 1990s. The People's Republic of China says Taiwan is one of its provinces and has not ruled out force to bring it under its control. Taiwan's government says it is a sovereign state whose future is for its people to decide. Most countries, including Canada, keep unofficial ties with Taipei. Taipei, the capital, is a high-tech city; Kaohsiung, in the south, is the main port and a centre of steel and shipbuilding.
 
 ## How it works
 
-Taiwan, about 160 km off China's coast, has governed itself since 1949, when the Republic of China government fled there after losing the civil war to the Communists. It became a democracy in the 1990s. Taipei, the capital, is a high-tech city with the Taipei 101 skyscraper and TSMC's influence nearby in Hsinchu. Kaohsiung, in the south, is its largest port and a centre of heavy industry and shipbuilding.
-
-China claims Taiwan as its territory and has not ruled out force to take it; the US and many others keep unofficial ties with Taiwan. Because Taiwan makes most of the world's advanced computer chips, the issue affects every country.
+Example: Taipei 101, finished in 2004, was the world's tallest building at 508 m until Dubai's Burj Khalifa, 828 m, opened in 2010. Subtract: 828 - 508 = 320 m. To survive typhoons and earthquakes, Taipei 101 hangs a 660-tonne steel ball near its top; the ball swings against the building's sway and steadies it. It shows how Taiwan builds to cope with the same Ring of Fire hazards as Japan.
 
 ## Watch out for
 
-Taiwan's official name is the Republic of China. Tibet's capital is Lhasa. Qingdao's beer is spelled Tsingtao, an older romanisation.
+Taiwan's official name is the Republic of China, while mainland China is the People's Republic of China. Lhasa is in Tibet, not in Nepal. And Qingdao's beer is spelled Tsingtao, an older way of writing the city's name.
 
 ## Questions
 
-Type: recall
-Q: How did Taiwan come to be governed separately from mainland China?
-A: In 1949 the Republic of China government, losing the civil war to the Communists, fled to Taiwan and has governed it ever since.
-Why: Taiwan became a democracy in the 1990s.
+Type: short
+Q: Which kind of landscape makes Guilin famous?
+A: Karst limestone peaks
+Also: karst ; limestone peaks
+Choices: Sand dunes ; Volcanic craters ; Glaciers
+Why: Rain dissolved the limestone into steep towers along the Li River.
 
 Type: short
-Q: Why does Qingdao have red-roofed European buildings and a famous brewery?
-A: It was a German colony from 1898 to 1914.
-Also: German colony ; Germany ruled it
-Why: The Tsingtao brewery was founded in 1903.
-
-Type: short
-Q: Which palace in Lhasa was the former residence of the Dalai Lamas?
-A: The Potala Palace.
+Q: Which palace in Lhasa was the winter residence of the Dalai Lamas?
+A: The Potala Palace
 Also: Potala
+Choices: The Forbidden City ; The Norbulingka Summer Palace ; Boudhanath
 Why: The Dalai Lama fled to India in 1959.
 
 Type: short
-Q: What kind of landscape makes Guilin famous?
-A: Karst: tall limestone peaks rising from the land along the Li River.
-Also: karst ; limestone peaks
-Why: It appears on the 20-yuan banknote.
+Q: Which European country held Qingdao from 1898 to 1914?
+A: Germany
+Choices: Britain ; France ; Russia
+Why: German settlers left buildings and a brewery behind.
 
 Type: short
-Q: Which is Taiwan's largest port?
-A: Kaohsiung.
-Why: It is a centre of heavy industry and shipbuilding.
+Q: In which year did the Republic of China government move to Taiwan?
+A: 1949
+Choices: 1912 ; 1945 ; 1971
+Why: It retreated after losing the civil war to the Communists.
+
+Type: short
+Q: How much taller is the Burj Khalifa (828 m) than Taipei 101 (508 m)?
+A: 320 m
+Also: 320
+Choices: 120 m ; 220 m ; 420 m
+Why: 828 minus 508 is 320.
+
+Type: short
+Q: Which is Taiwan's main port and a centre of steel and shipbuilding?
+A: Kaohsiung
+Choices: Taipei ; Taichung ; Hsinchu
+Why: Kaohsiung lies on a deep harbour in the south.
 
 Type: explain
-Q: In two to four sentences of your own, explain why Taiwan's future matters to the whole world.
-Model: China claims Taiwan and has not ruled out using force, while Taiwan governs itself as a democracy. Taiwan makes most of the world's advanced computer chips. A conflict there would disrupt technology supplies everywhere and could draw in the US.
+Q: Why is the status of Taiwan such a sensitive international issue?
+Model: The People's Republic of China claims Taiwan as a province and has not ruled out force, while Taiwan's democratic government says it is a sovereign state whose future its people should decide. Most countries keep only unofficial ties to avoid angering Beijing, and because Taiwan makes most of the world's most advanced chips, any conflict would hit economies everywhere.
+Why: Competing claims, great-power rivalry and chips all meet in Taiwan.

@@ -1,58 +1,82 @@
 ---
 title: Island capitals: Manila to Dili
+sources: 'Dream realised': East Timor becomes ASEAN's 11th member, Al Jazeera => https://www.aljazeera.com/news/2025/10/26/dream-realised-east-timor-becomes-aseans-11th-member ;; Manila galleon, Wikipedia => https://en.wikipedia.org/wiki/Manila_galleon ;; Battle of Mactan, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Mactan ;; Makassar, Wikipedia => https://en.wikipedia.org/wiki/Makassar
 ---
 
 ## Why it matters
 
 In this lesson: Makassar, Manila, Cebu City, Bandar Seri Begawan and Dili.
 
-Maritime Southeast Asia is a world of islands, and its cities show very different fortunes: a crowded megacity, a historic Spanish port, an oil-rich sultanate, Asia's youngest country and a spice-trade gateway.
+The islands of maritime Southeast Asia were linked to the wider world centuries before airplanes. Spices, silver and silk moved through these ports, and European empires fought over them. Today they include one of the most crowded cities on earth, one of the richest small states and Asia's youngest country.
 
 ## The basic idea
 
-The Philippines was a Spanish colony for over 300 years, which is why most Filipinos are Catholic. Cebu City is where Ferdinand Magellan's expedition landed in 1521 and where he was killed in battle on nearby Mactan island by Lapu-Lapu, now a national hero. Manila became the capital of the Spanish Philippines in 1571 and was the Asian end of the Manila galleons, which carried Chinese silk and porcelain across the Pacific to Mexico in exchange for silver. Today Metro Manila is one of the most densely populated urban areas in the world.
+Sea trade made these island cities, and European colonisers reshaped them.
+
+The Philippines was a Spanish colony for more than 300 years, which is why most Filipinos are Catholic. Cebu City is where Ferdinand Magellan's expedition landed in 1521; Magellan was killed in battle on nearby Mactan Island by forces of the chief Lapu-Lapu, now a national hero. Manila became the capital of the Spanish Philippines in 1571. Metro Manila is now one of the most densely populated urban areas in the world.
+
+Bandar Seri Begawan is the capital of Brunei, a small sultanate on the island of Borneo that is rich from oil and gas. Its people pay no personal income tax, and the sultan rules as an absolute monarch.
+
+Dili is the capital of Timor-Leste, or East Timor, Asia's youngest country. A Portuguese colony for centuries, it was invaded by Indonesia in 1975. After a long and deadly occupation, its people voted for independence in 1999, and it became fully independent in 2002. In October 2025 it joined ASEAN as the bloc's eleventh member, after a 14-year wait.
+
+Makassar, on the Indonesian island of Sulawesi, was once a powerful sultanate and spice-trade hub. Its sailors travelled to northern Australia for centuries to collect sea cucumbers, trading with Aboriginal people there long before British settlement.
 
 ## How it works
 
-Bandar Seri Begawan is the capital of Brunei, a tiny sultanate on Borneo that is rich from oil and gas; its people pay no income tax, and the sultan rules as an absolute monarch.
-
-Dili is the capital of Timor-Leste, Asia's youngest country. It was a Portuguese colony, was invaded by Indonesia in 1975, and after a long and deadly occupation voted for independence in 1999, becoming fully independent in 2002. In 2025 it became the eleventh member of ASEAN, the Southeast Asian regional bloc.
-
-Makassar, on Sulawesi in Indonesia, was once a powerful sultanate and a hub of the spice trade, and its sailors traded as far as northern Australia.
+Example: From 1565 to 1815, Spanish ships called the Manila galleons sailed between Manila and Acapulco in Mexico. They carried Chinese silk, porcelain and spices east across the Pacific and brought Mexican and Peruvian silver back to buy more. Subtract: 1815 - 1565 = 250 years of regular trans-Pacific trade, often called the first lasting global trade route. China's demand for silver drove the system, linking Asia, the Americas and Europe through one city.
 
 ## Watch out for
 
-Magellan was killed in the Philippines, so he did not complete the voyage around the world himself. Timor-Leste is also called East Timor. Brunei shares Borneo with Malaysia and Indonesia.
+Magellan was killed in the Philippines in 1521, so he did not finish the first voyage around the world himself; one of his ships completed it in 1522. Timor-Leste and East Timor are the same country. And Brunei shares Borneo with Malaysia and Indonesia.
 
 ## Questions
 
-Type: recall
-Q: What were the Manila galleons, and why did they matter?
-A: Spanish ships that sailed between Manila and Mexico, carrying Chinese silk and porcelain east and silver west, linking Asia and the Americas in one of the first global trade routes.
-Why: They sailed from 1565 to 1815.
+Type: short
+Q: Who killed Ferdinand Magellan in the Battle of Mactan in 1521?
+A: Forces of Lapu-Lapu
+Also: Lapu-Lapu
+Choices: Spanish mutineers ; The Sultan of Brunei ; Portuguese soldiers
+Why: Lapu-Lapu is honoured as a Filipino national hero.
 
 Type: short
-Q: Where was Ferdinand Magellan killed in 1521?
-A: On Mactan island, near Cebu, in the Philippines.
-Also: Mactan ; Cebu ; the Philippines
-Why: He fell in battle against Lapu-Lapu.
+Q: In which year did Manila become the capital of the Spanish Philippines?
+A: 1571
+Choices: 1521 ; 1898 ; 1946
+Why: Miguel Lopez de Legazpi founded Spanish Manila that year.
 
 Type: short
-Q: Which is Asia's youngest country, fully independent since 2002?
-A: Timor-Leste.
-Also: East Timor
-Why: It voted for independence from Indonesia in 1999.
+Q: If the Manila galleons sailed from 1565 to 1815, for how many years did the route run?
+A: 250 years
+Also: 250
+Choices: 150 years ; 200 years ; 350 years
+Why: 1815 minus 1565 is 250.
 
 Type: short
-Q: What makes Brunei so rich that its people pay no income tax?
-A: Oil and gas.
-Why: It is ruled by an absolute sultan.
+Q: Which Mexican port was the other end of the Manila galleon route?
+A: Acapulco
+Choices: Veracruz ; Havana ; Lima
+Why: Silver from the Americas flowed from Acapulco to Manila.
 
-Type: recall
-Q: Why are most Filipinos Catholic, unlike their neighbours?
-A: The Philippines was a Spanish colony for over 300 years, and Spain spread Catholicism.
-Why: Neighbouring countries were mostly Muslim or Buddhist.
+Type: short
+Q: Which country's capital is Bandar Seri Begawan?
+A: Brunei
+Choices: Malaysia ; Timor-Leste ; The Philippines
+Why: The oil-rich sultanate sits on Borneo.
+
+Type: short
+Q: When did Timor-Leste join ASEAN?
+A: October 2025
+Also: 2025
+Choices: 2002 ; 2011 ; 1999
+Why: It became the bloc's eleventh member after a 14-year wait.
+
+Type: short
+Q: Which country invaded Timor-Leste in 1975?
+A: Indonesia
+Choices: Australia ; Portugal ; Japan
+Why: Its occupation lasted until the 1999 independence vote.
 
 Type: explain
-Q: In two to four sentences of your own, explain how colonial history shaped the island countries in this lesson.
-Model: Spain ruled the Philippines for over 300 years, making it mostly Catholic and linking Manila to Mexico by galleon. Portugal colonised Timor-Leste, which later fought Indonesia's occupation to win independence. Each country's language, religion and borders reflect its colonial past.
+Q: Why did the Manila galleon trade matter for the world economy?
+Model: For 250 years the galleons carried American silver to Manila, where Chinese merchants exchanged it for silk and porcelain that went back to Mexico and on to Europe. This linked Asia, the Americas and Europe in one regular trade system for the first time, and the flood of silver shaped China's money and prices in Europe.
+Why: It was among the first truly global trade routes.

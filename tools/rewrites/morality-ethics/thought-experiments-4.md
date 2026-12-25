@@ -1,6 +1,6 @@
 ---
 title: Dirty hands, a murderer at the door and a ship of planks
-sources: On a Supposed Right to Lie from Philanthropy, Wikipedia => https://en.wikipedia.org/wiki/On_a_Supposed_Right_to_Lie_from_Philanthropy ;; Plank of Carneades, Wikipedia => https://en.wikipedia.org/wiki/Plank_of_Carneades ;; R v Dudley and Stephens, Wikipedia => https://en.wikipedia.org/wiki/R_v_Dudley_and_Stephens ;; Pascal's wager, Wikipedia => https://en.wikipedia.org/wiki/Pascal%27s_wager
+sources: Benjamin Constant, Wikipedia => https://en.wikipedia.org/wiki/Benjamin_Constant ;; Plank of Carneades, Wikipedia => https://en.wikipedia.org/wiki/Plank_of_Carneades ;; R v Dudley and Stephens, Wikipedia => https://en.wikipedia.org/wiki/R_v_Dudley_and_Stephens ;; Pascal's wager, Wikipedia => https://en.wikipedia.org/wiki/Pascal%27s_wager
 ---
 
 ## Why it matters

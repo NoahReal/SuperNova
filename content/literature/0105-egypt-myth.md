@@ -5,54 +5,75 @@ unit: myth
 visuals: photo:Osiris | cmap:Ra ; Osiris ; Isis and Horus ; Set ; Weighing of the heart
 photo_from: literature-mythology/egyptian-myth-1
 builds_on: norse
+sources: Osiris myth, Wikipedia => https://en.wikipedia.org/wiki/Osiris_myth ;; Book of the Dead, Wikipedia => https://en.wikipedia.org/wiki/Book_of_the_Dead ;; Mummy, Wikipedia => https://en.wikipedia.org/wiki/Mummy ;; Apep, Wikipedia => https://en.wikipedia.org/wiki/Apep
 ---
 
 ## Why it matters
 
-Ancient Egypt's myths lasted for about 3,000 years and shaped its pyramids, mummies and tombs. They centre on order versus chaos, and on what happens after death.
+In this lesson: Ra, Osiris, Isis and Horus, Set, and the weighing of the heart.
+
+Ancient Egypt's myths lasted for about 3,000 years and explain much of what people find fascinating about Egypt today: pyramids, tombs, mummies and animal-headed gods. Underneath them all are two big concerns: keeping order against chaos, and making sure the dead live on.
 
 ## The basic idea
 
-Ra, the sun god, sailed across the sky by day and through the underworld by night, battling the serpent Apophys, chaos, so the sun could rise again.
+Egyptian myth is a constant struggle between **maat**, the right order of the world, and chaos. Every sunrise was a small victory.
 
-The most important myth is of Osiris, a good king murdered and cut into pieces by his jealous brother Set. His wife Isis gathered the pieces and restored him to life long enough to conceive their son Horus, who later defeated Set. Osiris became ruler of the dead.
+**Ra**, the sun god, sailed across the sky in a boat by day and through the underworld by night. There the giant serpent **Apep**, a creature of chaos, tried to swallow the sun, and Ra's defenders had to beat it back so that dawn could come.
+
+The most important story is the myth of **Osiris**. Osiris was a good king of Egypt. His jealous brother **Set** murdered him and, in the best-known version, cut his body into pieces and scattered them. His wife **Isis** searched the land, gathered the pieces and brought Osiris back to life long enough to conceive a son, **Horus**. Osiris became ruler of the dead. Horus grew up, fought Set for years, and won back the throne.
 
 ## How it works
 
-The pharaoh was seen as the living Horus, and in death joined Osiris, which is why kingship and the afterlife were bound together.
+The myth shaped Egyptian kingship and burial. A living pharaoh was seen as the earthly Horus; a dead one joined Osiris. Ordinary Egyptians also came to hope that, like Osiris, they could live again after death, which is why they preserved bodies. A body gave the soul a home to return to.
 
-In the weighing of the heart, described in the Book of the Dead, the dead person's heart was weighed against the feather of Maat, goddess of truth and order. A heart heavy with wrongdoing was eaten by the monster Ammit; a light one passed to paradise.
+Judgment came first. In the **weighing of the heart**, described in the *Book of the Dead*, a collection of spells buried with the dead, the jackal-headed god **Anubis** placed the person's heart on a scale against the feather of **Maat**, goddess of truth. If wrongdoing made the heart heavier, the monster **Ammit**, part crocodile, part lion, part hippopotamus, ate it and the person ceased to exist. If it balanced, the person passed on to a paradise of fields.
 
-## A closer look
-
-Mummification followed from the Osiris story: just as Isis preserved Osiris's body, Egyptians preserved bodies so the soul would have a home. Embalmers removed organs into canopic jars but left the heart in place, because it was needed for the weighing.
+Example: Mummification. The Greek historian Herodotus, who visited Egypt around 450 BCE, described the full process as taking 70 days. Embalmers removed the brain and most organs, packing the organs into canopic jars, but left the heart in place, since it was needed for the weighing. The body was then dried in natron, a natural salt, for about 40 days. That left about 70 - 40 = 30 days for oiling, wrapping in linen and the final rites.
 
 ## Watch out for
 
-Animal-headed gods were symbolic, not literal: Anubis's jackal head linked him to cemeteries, where jackals roamed.
+Animal heads were symbols, not descriptions. Anubis has a jackal's head because jackals prowled around cemeteries, and he was the guardian of the dead. Egyptian gods could also appear in more than one form, and their stories changed over 3,000 years, so you will find different versions of the same myth.
+
 ## Questions
 
-Type: recall
-Q: Who killed Osiris, and who brought him back?
-A: His brother Set killed him; his wife Isis gathered and restored him.
-Why: He became ruler of the dead.
-
-Type: recall
-Q: What was the weighing of the heart?
-A: A judgment in which the dead person's heart was weighed against the feather of Maat; a heavy heart was eaten, a light one passed to paradise.
-Why: From the Book of the Dead.
-
-Type: recall
-Q: Why was the heart left in a mummy?
-A: It was needed for the weighing of the heart in the afterlife.
-Why: Other organs went into jars.
+Type: short
+Q: Who murdered Osiris?
+A: His brother Set
+Choices: His son Horus ; The sun god Ra ; The serpent Apep
+Why: Set was jealous of Osiris's throne, and Horus later avenged his father.
 
 Type: short
-Q: Which god was the pharaoh believed to be in life?
-A: Horus.
-Also: Horus
-Why: Son of Osiris and Isis.
+Q: Who gathered Osiris's body and brought him back to life?
+A: His wife Isis
+Choices: His brother Set ; The god Anubis ; The goddess Maat
+Why: Isis's devotion made her one of Egypt's most loved goddesses.
 
-Type: explain
-Q: In two to four sentences of your own, explain egyptian myths: Osiris, Isis and the afterlife, with one specific example.
-Model: Ra, the sun god, sailed across the sky by day and through the underworld by night, battling the serpent Apophys, chaos, so the sun could rise again.
+Type: short
+Q: What did the serpent Apep try to do every night?
+A: Swallow the sun
+Choices: Flood the Nile ; Steal the dead ; Kill the pharaoh
+Why: Apep stood for chaos, and Ra's nightly victory let the sun rise.
+
+Type: short
+Q: In the weighing of the heart, what was the heart weighed against?
+A: The feather of Maat
+Choices: A gold coin ; The eye of Horus ; A sacred scarab
+Why: Maat was truth and order, so a heart heavy with wrongdoing failed.
+
+Type: short
+Q: Which organ did embalmers leave inside the body?
+A: The heart
+Choices: The brain ; The liver ; The lungs
+Why: The dead needed the heart for the weighing in the afterlife.
+
+Type: short
+Q: According to Herodotus, how long did full mummification take?
+A: 70 days
+Choices: 7 days ; 40 days ; One year
+Why: About 40 of those days were spent drying the body in natron.
+
+Type: short
+Q: Why is Anubis shown with a jackal's head?
+A: Jackals prowled around cemeteries
+Choices: Jackals were Egypt's sacred royal animal ; He was born a jackal ; The jackal stood for the sun
+Why: The god who guarded the dead took the form of the animal seen near tombs.

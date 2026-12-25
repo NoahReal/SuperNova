@@ -1,85 +1,80 @@
 ---
 id: scientific-reasoning-2
-title: Effect size, Sample size and Selection bias
+title: Effect size, bias and the replication crisis
 unit: scientific-reasoning
 visuals: cmap:Effect size ; Sample size ; Selection bias ; Publication bias ; Replication crisis ; Peer review ; Meta-analysis ; Systematic review | links
 builds_on: scientific-reasoning-1
+sources: Replication crisis, Wikipedia => https://en.wikipedia.org/wiki/Replication_crisis ;; Reproducibility Project, Wikipedia => https://en.wikipedia.org/wiki/Reproducibility_Project ;; Publication bias, Wikipedia => https://en.wikipedia.org/wiki/Publication_bias ;; Meta-analysis, Wikipedia => https://en.wikipedia.org/wiki/Meta-analysis
 ---
 
 ## Why it matters
 
-In this lesson: Effect size, Sample size, Selection bias, Publication bias, Replication crisis, Peer review, Meta-analysis and Systematic review.
+In this lesson: effect size and sample size, selection bias and publication bias, the replication crisis, peer review, and meta-analyses and systematic reviews.
+
+"A study shows" is not the end of a conversation. Studies vary hugely in quality, and some of science's best-known findings have failed when tested again. These ideas help you judge how much weight one study deserves.
 
 ## The basic idea
 
-Effect size: How large an effect is, not just whether it exists.
+**Effect size** tells you how big an effect is, not just whether it exists. A diet that produces a statistically significant weight loss of 200 grams in a year is real but trivial. **Sample size** is the number of observations; small samples give noisy results that can swing wildly by chance.
 
-Sample size: The number of observations in a study.
+Bias can creep in before and after a study. **Selection bias** happens when participants don't represent the population you care about: a sleep study using only university students may not apply to retirees. **Publication bias** happens because journals are more likely to publish exciting positive results than null ones, so the published record overstates effects. If 20 labs test a useless pill, one may get a significant result by chance, and that's the one that gets printed.
 
-Selection bias: Participants are not representative of the target population.
+**Peer review**, where experts evaluate a paper before publication, catches many errors but not all; reviewers rarely redo the experiments. The strongest evidence comes from combining studies. A **systematic review** searches for and appraises every study on a question using a set method. A **meta-analysis** statistically pools their results into one overall estimate.
 
-Publication bias: Studies with positive results are published more often.
+## How it works
 
-## More to know
+When findings are tested again by independent teams, weak results tend to shrink or vanish. The wave of failed repeats since the early 2010s is called the **replication crisis**.
 
-Replication crisis: Many published findings fail to replicate when repeated.
+Example: In 2015, the Open Science Collaboration, led by psychologist Brian Nosek, published in *Science* its attempt to repeat 100 studies from three leading psychology journals. Of the original studies, 97 percent had reported significant results. Of the replications, only about 36 percent did, and the average effect size was roughly half the original. That doesn't mean two-thirds of the findings were false; some repeats may have differed in small ways, and some were underpowered. But it showed how small samples, flexible analysis and publication bias had inflated the published record. Many journals now encourage pre-registration, where researchers state their hypothesis and analysis plan before collecting data.
 
-Peer review: Experts evaluate research before publication.
+## Watch out for
 
-Meta-analysis: Statistically combining the results of many studies.
-
-Systematic review: A structured search and appraisal of all studies on a question.
+Don't confuse "statistically significant" with "important". With a big enough sample, even a tiny, meaningless difference becomes significant. Always ask how large the effect is, and whether it would matter in real life.
 
 ## Questions
 
 Type: short
-Q: How large an effect is, not just whether it exists. Which scientific reasoning is this?
+Q: Which measure tells you how large an effect is, rather than whether it exists?
 A: Effect size
-Choices: Confidence interval ; Sample size
+Choices: p-value ; Sample size ; Peer review
+Why: A result can be significant yet tiny; effect size shows the magnitude.
 
 Type: short
-Q: The number of observations in a study. Which scientific reasoning is this?
-A: Sample size
-Choices: Replication crisis ; Sampling error
-
-Type: short
-Q: Participants are not representative of the target population. Which scientific reasoning is this?
-A: Selection bias
-Choices: Pseudoscience ; Sampling error
-
-Type: short
-Q: Studies with positive results are published more often. Which scientific reasoning is this?
+Q: Journals publish more positive results than null results. What is this bias called?
 A: Publication bias
-Choices: Law of large numbers ; Statistical significance
+Choices: Selection bias ; Confirmation bias ; Survivorship bias
+Why: It makes the published literature overstate effects.
 
 Type: short
-Q: Many published findings fail to replicate when repeated. Which scientific reasoning is this?
-A: Replication crisis
-Choices: Base rate ; Placebo effect
+Q: A study of sleep habits uses only university students to draw conclusions about all adults. What problem is this?
+A: Selection bias
+Choices: Publication bias ; Placebo effect ; Regression to the mean
+Why: The sample doesn't represent the population the conclusion is about.
 
 Type: short
-Q: Experts evaluate research before publication. Which scientific reasoning is this?
-A: Peer review
-Choices: Survivorship bias in data ; Control group
+Q: In the 2015 project led by Brian Nosek, about what share of 100 psychology studies replicated with significant results?
+A: About 36 percent
+Also: 36 percent ; 36% ; about a third
+Choices: About 97 percent ; About 75 percent ; About 5 percent
+Why: Nearly all originals were significant, but only about a third of the repeats were.
 
 Type: short
-Q: Statistically combining the results of many studies. Which scientific reasoning is this?
-A: Meta-analysis
-Choices: Null hypothesis ; Sampling error
+Q: What does a meta-analysis do?
+A: Statistically combines the results of many studies
+Also: pools results of many studies
+Choices: Repeats one study exactly ; Reviews a paper before publication ; Tests a single patient
+Why: Pooling many studies gives a more precise overall estimate.
 
 Type: short
-Q: A structured search and appraisal of all studies on a question. Which scientific reasoning is this?
-A: Systematic review
-Choices: Simpson's paradox ; Survivorship bias in data
+Q: What is pre-registration?
+A: Stating the hypothesis and analysis plan before collecting data
+Also: publishing the plan in advance
+Choices: Signing up participants early ; Submitting a paper to two journals ; Getting ethics approval after the study
+Why: It prevents researchers from changing the analysis to fit the results.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Effect size, Sample size, Selection bias, Publication bias).
-Model: Effect size: How large an effect is, not just whether it exists. Sample size: The number of observations in a study. Selection bias: Participants are not representative of the target population.
-
-Type: explain
-Q: Compare Effect size and Sample size. What is each one, and what is the key difference between them?
-Model: Effect size: How large an effect is, not just whether it exists. Sample size: The number of observations in a study.
-
-Type: explain
-Q: Compare Selection bias and Publication bias. What is each one, and what is the key difference between them?
-Model: Selection bias: Participants are not representative of the target population. Publication bias: Studies with positive results are published more often.
+Type: short
+Q: What does peer review usually not do?
+A: Redo the experiments
+Also: repeat the study
+Choices: Check the paper's reasoning ; Suggest revisions ; Recommend acceptance or rejection
+Why: Reviewers judge the paper as written, so errors in the data can slip through.

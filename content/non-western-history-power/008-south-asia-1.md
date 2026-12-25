@@ -1,90 +1,81 @@
 ---
 id: south-asia-1
-title: Indus Valley urbanism, Mauryan Empire and Gupta golden age
+title: Indus cities, the Mauryas, the Guptas and the Mughals
 unit: south-asia
 visuals: photo:Maurya Empire | map:India | links
+sources: Mohenjo-daro, Wikipedia => https://en.wikipedia.org/wiki/Mohenjo-daro ;; Kalinga War, Wikipedia => https://en.wikipedia.org/wiki/Kalinga_War ;; Gupta Empire, Wikipedia => https://en.wikipedia.org/wiki/Gupta_Empire ;; Delhi Sultanate, Wikipedia => https://en.wikipedia.org/wiki/Delhi_Sultanate
 ---
 
 ## Why it matters
 
-In this lesson: Indus Valley urbanism, Mauryan Empire, Gupta golden age, Delhi Sultanate and Mughal administration.
+In this lesson: Indus Valley urbanism, the Mauryan Empire, the Gupta golden age, the Delhi Sultanate and Mughal administration.
+
+South Asia today holds about a quarter of humanity, and its history runs back to some of the world's first planned cities. The numerals you use every day, including zero, were developed there. Knowing its great states explains India's and Pakistan's pride, languages and religious mix.
 
 ## The basic idea
 
-What was remarkable about Indus Valley cities such as Mohenjo-daro? Planned grids, standard bricks, drainage and baths, around 2600-1900 BCE.
+The Indus Valley, in today's Pakistan and north-west India, held cities such as Mohenjo-daro and Harappa from about 2600 to 1900 BCE. They had grid streets, bricks made to standard proportions, covered drains and a famous Great Bath. Their script has never been deciphered, and the cities declined, probably as rivers shifted and the climate dried.
 
-Who was Ashoka and why is he famous? A Mauryan emperor who, after the brutal Kalinga war, promoted Buddhism and moral rule around 260 BCE.
+The Mauryan Empire (about 322 to 185 BCE) united most of the subcontinent for the first time. Its best-known ruler, Ashoka, turned against war after his conquest of Kalinga around 260 BCE. He promoted Buddhism and moral rule, carving his edicts on rocks and pillars across his empire; the lion capital from one pillar is now India's national emblem.
 
-What is the Gupta period known for? Advances in mathematics including the concept of zero, astronomy and Sanskrit literature, around 320-550 CE.
-
-What was the Delhi Sultanate? A series of Muslim dynasties ruling north India from 1206 to 1526.
-
-How did Akbar strengthen Mughal rule? By the mansabdari rank system, religious tolerance and cash revenue assessment.
+The Gupta period (about 320 to 550 CE) is often called a golden age: Sanskrit literature flourished, and in 499 the astronomer Aryabhata worked out that the Earth spins on its axis. Indian mathematicians of this era and soon after developed the place-value number system with zero, which travelled through the Arab world to Europe as "Arabic numerals".
 
 ## How it works
 
-Indus Valley urbanism: Central planning and shared standards are inferred from uniform bricks and weights.
+Example: In his 13th Rock Edict, Ashoka himself described the cost of the Kalinga war: 150,000 people deported, 100,000 killed, and many times that number who died afterwards. Add the first two and you get 250,000 people, before counting those who died of hunger and disease. Ashoka wrote that he felt deep remorse, and from then on he sent out officials to promote dharma, or righteous conduct. It is rare for a conqueror to publish such numbers against himself, which is why the edict is so famous.
 
-Mauryan Empire: Edicts carved on pillars and rocks spread his policy across the empire.
-
-Gupta golden age: Royal patronage and trade wealth funded scholars.
-
-Delhi Sultanate: Turkic and Afghan cavalry rulers taxed farmland and used Persian administration.
-
-Mughal administration: Paid ranks tied nobles to the emperor rather than to land.
+Later rulers came from outside. The Delhi Sultanate, a series of five Muslim dynasties, ruled north India from 1206 to 1526, when Babur defeated the last sultan at Panipat and founded the Mughal Empire. Akbar (ruled 1556 to 1605) strengthened Mughal rule with the mansabdari system, which gave every officer a numbered rank tied to the troops he supplied; a careful land survey that set taxes in cash by average crop yields; and religious tolerance, including ending the tax on non-Muslims.
 
 ## Watch out for
 
-Indus Valley urbanism: The script remains undeciphered, so political structure is still unknown.
-
-Mauryan Empire: Large empire expense and weak successors let the Mauryas fall soon after.
-
-Gupta golden age: Credit for individual inventions is hard to separate from earlier traditions.
-
-Delhi Sultanate: Frequent coups and Mongol raids made rule unstable.
-
-Mughal administration: Later emperors' costly wars and intolerance weakened the system after Aurangzeb.
+"Indus Valley" and "India" are not the same place. Most major Indus sites, including Mohenjo-daro and Harappa, are in today's Pakistan.
 
 ## Questions
 
-Type: recall
-Q: What was remarkable about Indus Valley cities such as Mohenjo-daro?
-A: Planned grids, standard bricks, drainage and baths, around 2600-1900 BCE.
-Choices: By the mansabdari rank system, religious tolerance and cash revenue assessment. ; High-yield wheat and rice, irrigation and fertilizer from the 1960s ended recurring famine and made India self-sufficient in grain.
-Why: Central planning and shared standards are inferred from uniform bricks and weights. The script remains undeciphered, so political structure is still unknown.
+Type: short
+Q: What made Indus Valley cities like Mohenjo-daro remarkable?
+A: Planned grid streets and covered drains
+Also: planning and drainage ; grid streets ; urban planning
+Choices: Huge stone pyramids ; Iron weapons ; A deciphered alphabet
+Why: Standard bricks, grids and drains show careful city-wide planning around 2500 BCE.
 
-Type: recall
-Q: Who was Ashoka and why is he famous?
-A: A Mauryan emperor who, after the brutal Kalinga war, promoted Buddhism and moral rule around 260 BCE.
-Choices: A Hindu power led first by Shivaji that challenged the Mughals and controlled much of India by the 1700s. ; British India split into India and Pakistan, with mass migration and violence killing up to about a million people.
-Why: Edicts carved on pillars and rocks spread his policy across the empire. Large empire expense and weak successors let the Mauryas fall soon after.
+Type: short
+Q: After which war did Ashoka turn to Buddhism and moral rule?
+A: The Kalinga war
+Also: Kalinga
+Choices: The Battle of Panipat ; The war against Alexander ; The Battle of Plassey
+Why: The slaughter at Kalinga around 260 BCE filled him with remorse.
 
-Type: recall
-Q: What is the Gupta period known for?
-A: Advances in mathematics including the concept of zero, astronomy and Sanskrit literature, around 320-550 CE.
-Choices: A series of Muslim dynasties ruling north India from 1206 to 1526. ; After Plassey (1757) and Buxar (1764) it took Bengal's revenue rights and built a private army.
-Why: Royal patronage and trade wealth funded scholars. Credit for individual inventions is hard to separate from earlier traditions.
+Type: short
+Q: Ashoka's edict lists 150,000 deported and 100,000 killed at Kalinga. What is the total of those two figures?
+A: 250,000
+Also: 250000
+Choices: 50,000 ; 150,000 ; 1,500,000
+Why: 150,000 plus 100,000 is 250,000, before counting later deaths.
 
-Type: recall
-Q: What was the Delhi Sultanate?
-A: A series of Muslim dynasties ruling north India from 1206 to 1526.
-Choices: British India split into India and Pakistan, with mass migration and violence killing up to about a million people. ; A Hindu power led first by Shivaji that challenged the Mughals and controlled much of India by the 1700s.
-Why: Turkic and Afghan cavalry rulers taxed farmland and used Persian administration. Frequent coups and Mongol raids made rule unstable.
+Type: short
+Q: Which Gupta-era astronomer argued that the Earth spins on its axis?
+A: Aryabhata
+Choices: Brahmagupta ; Kalidasa ; Chanakya
+Why: Aryabhata wrote his main work in 499 CE.
 
-Type: recall
-Q: How did Akbar strengthen Mughal rule?
-A: By the mansabdari rank system, religious tolerance and cash revenue assessment.
-Choices: A series of Muslim dynasties ruling north India from 1206 to 1526. ; Advances in mathematics including the concept of zero, astronomy and Sanskrit literature, around 320-550 CE.
-Why: Paid ranks tied nobles to the emperor rather than to land. Later emperors' costly wars and intolerance weakened the system after Aurangzeb.
+Type: short
+Q: Which number concept came from India and spread to Europe through the Arab world?
+A: Zero and place value
+Also: zero ; the decimal place-value system
+Choices: Roman numerals ; Negative fractions only ; The abacus
+Why: Europeans called them Arabic numerals because they learned them from Arab scholars.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Indus Valley urbanism, Mauryan Empire, Gupta golden age, Delhi Sultanate).
-Model: What was remarkable about Indus Valley cities such as Mohenjo-daro? Planned grids, standard bricks, drainage and baths, around 2600-1900 BCE. Who was Ashoka and why is he famous? A Mauryan emperor who, after the brutal Kalinga war, promoted Buddhism and moral rule around 260 BCE. What is the Gupta period known for? Advances in mathematics including the concept of zero, astronomy and Sanskrit literature, around 320-550 CE.
+Type: short
+Q: Which battle in 1526 ended the Delhi Sultanate?
+A: The First Battle of Panipat
+Also: Panipat
+Choices: Plassey ; Talikota ; Haldighati
+Why: Babur's victory there founded the Mughal Empire.
 
-Type: explain
-Q: Compare Indus Valley urbanism and Mauryan Empire. What is each one, and what is the key difference between them?
-Model: What was remarkable about Indus Valley cities such as Mohenjo-daro? Planned grids, standard bricks, drainage and baths, around 2600-1900 BCE. Who was Ashoka and why is he famous? A Mauryan emperor who, after the brutal Kalinga war, promoted Buddhism and moral rule around 260 BCE.
-
-Type: explain
-Q: Compare Gupta golden age and Delhi Sultanate. What is each one, and what is the key difference between them?
-Model: What is the Gupta period known for? Advances in mathematics including the concept of zero, astronomy and Sanskrit literature, around 320-550 CE. What was the Delhi Sultanate? A series of Muslim dynasties ruling north India from 1206 to 1526.
+Type: short
+Q: Under Akbar's mansabdari system, what did an officer's rank depend on?
+A: The number of troops he supplied
+Also: troops ; cavalry he maintained
+Choices: His family's caste ; His religion ; How many exams he passed
+Why: Each rank came with a set number of soldiers and matching pay or land revenue.

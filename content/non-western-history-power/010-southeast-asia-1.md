@@ -1,90 +1,81 @@
 ---
 id: southeast-asia-1
-title: Khmer Empire, Srivijaya and Majapahit
+title: The Khmer, Srivijaya, Majapahit and the spice trade
 unit: southeast-asia
 visuals: photo:Khmer Empire | map:India ; China | links
+sources: West Baray, Wikipedia => https://en.wikipedia.org/wiki/West_Baray ;; Srivijaya, Wikipedia => https://en.wikipedia.org/wiki/Srivijaya ;; Malacca Sultanate, Wikipedia => https://en.wikipedia.org/wiki/Malacca_Sultanate ;; Banda Islands, Wikipedia => https://en.wikipedia.org/wiki/Banda_Islands
 ---
 
 ## Why it matters
 
-In this lesson: Khmer Empire, Srivijaya, Majapahit, Malacca Sultanate and Spice Trade.
+In this lesson: the Khmer Empire, Srivijaya, Majapahit, the Malacca Sultanate and the spice trade.
+
+South-East Asia sits between India and China, on the sea route that still carries a large share of the world's trade through the Strait of Malacca. Its early states grew rich by controlling water: rice fields on land and shipping lanes at sea. European empires later came for the same reason, chasing spices that grew nowhere else.
 
 ## The basic idea
 
-How did the Khmer Empire support Angkor? A sophisticated network of reservoirs and canals watered rice and fed a huge city.
+Power in South-East Asia came from managing water, either to grow rice or to tax passing ships.
 
-Why was Srivijaya powerful? It controlled the Strait of Malacca from Sumatra, taxing the sea trade between India and China.
+The Khmer Empire, centred at Angkor in today's Cambodia, flourished from the 800s to the 1400s. Its kings built huge reservoirs called barays and networks of canals to water rice fields, supporting one of the largest pre-industrial cities in the world. Angkor Wat, built in the early 1100s under Suryavarman II, is the largest religious monument on Earth, begun as a Hindu temple and later used by Buddhists.
 
-What was Majapahit? A Javanese Hindu-Buddhist empire at its height in the 14th century, claiming influence over much of the Indonesian archipelago.
-
-Why did Malacca become a major port around 1400? Its location on the strait and a policy of fair port rules attracted Muslim and other traders.
-
-Why were cloves, nutmeg and mace so valuable? They came only from tiny Indonesian islands and were prized in Europe for food and medicine.
+Srivijaya, based at Palembang on Sumatra, dominated from about the 600s to the 1200s by controlling the Strait of Malacca and taxing trade between India and China. It was also a major centre of Buddhist learning. Majapahit, a Hindu-Buddhist kingdom on Java, peaked in the 1300s under the minister Gajah Mada and claimed influence over much of today's Indonesia.
 
 ## How it works
 
-Khmer Empire: Managed water allowed several rice harvests a year.
+Example: The West Baray at Angkor, built in the 1000s, is a rectangle about 8 kilometres long and 2.1 kilometres wide. Multiply 8 by 2.1 and you get about 16.8 square kilometres of water, dug and banked by hand. That is roughly the size of 2,000 Canadian football fields, end zones included. A reservoir that large, held in by earth embankments, shows how much labour Khmer kings could organise, and why scholars debate whether it served mainly for irrigation, for religious symbolism, or both.
 
-Srivijaya: A chokepoint lets a naval power charge for passage.
+Around 1400 a prince named Parameswara founded Malacca on the strait. Its location, fair port rules, safe warehouses and its rulers' conversion to Islam drew Muslim, Indian, Chinese and Javanese merchants, and it became South-East Asia's greatest port until Portugal captured it in 1511.
 
-Majapahit: Spice trade and naval reach underpinned its tribute network.
-
-Malacca Sultanate: Safe, predictable trade drew merchants from Arabia to China.
-
-Spice Trade: Tiny sources and long distance meant huge markups.
+Why fight over a strait? Because of spices. Cloves grew only in a few islands of the Moluccas, and nutmeg and mace only on the tiny Banda Islands. Europeans prized them for food, preserving and medicine, and the price multiplied many times as they passed from trader to trader on the way west.
 
 ## Watch out for
 
-Khmer Empire: Climate swings and system overload are thought to have contributed to decline.
-
-Srivijaya: When rivals shifted trade routes, its income vanished.
-
-Majapahit: Its reach was a loose tribute web, not firm control.
-
-Malacca Sultanate: The Portuguese took it in 1511 to control the spice route.
-
-Spice Trade: The race to control supply drove Portuguese and Dutch violence in the Moluccas.
+Angkor did not simply vanish into the jungle. It declined over the 1400s as the capital shifted south, possibly worsened by droughts and floods that strained its water system, but Angkor Wat itself remained an active Buddhist site.
 
 ## Questions
 
-Type: recall
-Q: How did the Khmer Empire support Angkor?
-A: A sophisticated network of reservoirs and canals watered rice and fed a huge city.
-Choices: Its location on the strait and a policy of fair port rules attracted Muslim and other traders. ; A Javanese Hindu-Buddhist empire at its height in the 14th century, claiming influence over much of the Indonesian archipelago.
-Why: Managed water allowed several rice harvests a year. Climate swings and system overload are thought to have contributed to decline.
+Type: short
+Q: What were the Khmer barays?
+A: Huge reservoirs
+Also: reservoirs ; artificial lakes
+Choices: Royal palaces ; Stone bridges ; Warships
+Why: Barays and canals stored water for rice fields around Angkor.
 
-Type: recall
-Q: Why was Srivijaya powerful?
-A: It controlled the Strait of Malacca from Sumatra, taxing the sea trade between India and China.
-Choices: It could not defeat a motivated nationalist movement with deep local support and supply lines through Laos and Cambodia. ; South Korea, Taiwan, Hong Kong and Singapore, which industrialized quickly from the 1960s.
-Why: A chokepoint lets a naval power charge for passage. When rivals shifted trade routes, its income vanished.
+Type: short
+Q: Which strait did Srivijaya control?
+A: The Strait of Malacca
+Also: Malacca ; Straits of Malacca
+Choices: The Sunda Strait ; The Strait of Hormuz ; The Taiwan Strait
+Why: Taxing ships between India and China made Srivijaya rich.
 
-Type: recall
-Q: What was Majapahit?
-A: A Javanese Hindu-Buddhist empire at its height in the 14th century, claiming influence over much of the Indonesian archipelago.
-Choices: It controlled the Strait of Malacca from Sumatra, taxing the sea trade between India and China. ; A sophisticated network of reservoirs and canals watered rice and fed a huge city.
-Why: Spice trade and naval reach underpinned its tribute network. Its reach was a loose tribute web, not firm control.
+Type: short
+Q: On which island was the Majapahit kingdom based?
+A: Java
+Choices: Sumatra ; Borneo ; Bali
+Why: Majapahit peaked in the 1300s under Gajah Mada.
 
-Type: recall
-Q: Why did Malacca become a major port around 1400?
-A: Its location on the strait and a policy of fair port rules attracted Muslim and other traders.
-Choices: A sophisticated network of reservoirs and canals watered rice and fed a huge city. ; Kings Mongkut and Chulalongkorn modernized and balanced British and French rivalry, keeping a buffer state.
-Why: Safe, predictable trade drew merchants from Arabia to China. The Portuguese took it in 1511 to control the spice route.
+Type: short
+Q: The West Baray is about 8 kilometres long and 2.1 kilometres wide. About what is its area?
+A: About 16.8 square kilometres
+Also: 16.8 ; about 17 square kilometres
+Choices: About 10.1 square kilometres ; About 4.2 square kilometres ; About 168 square kilometres
+Why: 8 times 2.1 is 16.8.
 
-Type: recall
-Q: Why were cloves, nutmeg and mace so valuable?
-A: They came only from tiny Indonesian islands and were prized in Europe for food and medicine.
-Choices: A Javanese Hindu-Buddhist empire at its height in the 14th century, claiming influence over much of the Indonesian archipelago. ; South Korea, Taiwan, Hong Kong and Singapore, which industrialized quickly from the 1960s.
-Why: Tiny sources and long distance meant huge markups. The race to control supply drove Portuguese and Dutch violence in the Moluccas.
+Type: short
+Q: Which European power captured Malacca in 1511?
+A: Portugal
+Also: the Portuguese
+Choices: The Netherlands ; Spain ; Britain
+Why: Portugal wanted control of the spice route through the strait.
+
+Type: short
+Q: Where did nutmeg and mace originally grow?
+A: Only on the Banda Islands
+Also: Banda Islands ; Banda
+Choices: Throughout India ; In southern China ; On Sri Lanka
+Why: Their tiny source made them extremely valuable in Europe.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Khmer Empire, Srivijaya, Majapahit, Malacca Sultanate).
-Model: How did the Khmer Empire support Angkor? A sophisticated network of reservoirs and canals watered rice and fed a huge city. Why was Srivijaya powerful? It controlled the Strait of Malacca from Sumatra, taxing the sea trade between India and China. What was Majapahit? A Javanese Hindu-Buddhist empire at its height in the 14th century, claiming influence over much of the Indonesian archipelago.
-
-Type: explain
-Q: Compare Khmer Empire and Srivijaya. What is each one, and what is the key difference between them?
-Model: How did the Khmer Empire support Angkor? A sophisticated network of reservoirs and canals watered rice and fed a huge city. Why was Srivijaya powerful? It controlled the Strait of Malacca from Sumatra, taxing the sea trade between India and China.
-
-Type: explain
-Q: Compare Majapahit and Malacca Sultanate. What is each one, and what is the key difference between them?
-Model: What was Majapahit? A Javanese Hindu-Buddhist empire at its height in the 14th century, claiming influence over much of the Indonesian archipelago. Why did Malacca become a major port around 1400? Its location on the strait and a policy of fair port rules attracted Muslim and other traders.
+Q: Why did control of the Strait of Malacca make Srivijaya and later Malacca so powerful?
+Model: Almost all sea trade between India and China had to pass through the narrow strait, so whoever held its ports could tax ships, offer safe harbour and attract merchants. Monsoon winds also forced traders to wait there for months, filling the ports with business.
+Why: Control of chokepoints on trade routes has been a source of power for every era, including today.

@@ -5,53 +5,77 @@ unit: solar
 visuals: photo:Solar System | cmap:Rocky planets ; Gas giants ; Ice giants ; Moons ; Pluto and dwarf planets
 photo_from: astronomy-astrophysics-cosmology/extra-depth-ii-5
 builds_on: distances
+sources: Solar System, Wikipedia => https://en.wikipedia.org/wiki/Solar_System ;; IAU definition of planet, Wikipedia => https://en.wikipedia.org/wiki/IAU_definition_of_planet ;; Europa Clipper, Wikipedia => https://en.wikipedia.org/wiki/Europa_Clipper ;; NASA's Europa Clipper zooming by Earth on way to Jupiter's icy moon, NASA => https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/
 ---
 
 ## Why it matters
 
-Our solar system has eight very different planets, from scorching Venus to icy Neptune. Their differences tell us how planets form and why Earth is so unusual.
+In this lesson: the rocky planets, the gas giants, the ice giants, moons, and Pluto and the dwarf planets.
+
+Our solar system has eight very different planets, from scorching Venus to frozen Neptune. Their differences show how planets form and why Earth, with liquid water on its surface, is so unusual. Some of their moons are now among the best places to search for life beyond Earth.
 
 ## The basic idea
 
-The four inner planets are rocky: Mercury, small and airless; Venus, with a thick carbon dioxide atmosphere and a surface hot enough to melt lead, about 465 °C; Earth; and Mars, cold and dry, with the solar system's tallest volcano, Olympus Mons.
+The planets fall into two families, set by how far from the Sun they formed. Close in, where it was hot, only rock and metal could condense, so the four inner planets are small and **rocky**. Mercury is small and almost airless. Venus has a crushing carbon dioxide atmosphere and a surface around 465 °C, hot enough to melt lead. Earth has liquid oceans. Mars is cold and dry, with Olympus Mons, the tallest volcano in the solar system, about 22 kilometres high.
 
-The outer planets are giants: Jupiter and Saturn are gas giants made mostly of hydrogen and helium; Uranus and Neptune are ice giants, rich in water, ammonia and methane. A memory aid: My Very Educated Mother Just Served Us Nachos.
+Farther out, ice could form too, and the planets grew big enough to pull in gas. **Jupiter** and **Saturn** are gas giants made mostly of hydrogen and helium. **Uranus** and **Neptune** are ice giants, rich in water, ammonia and methane. A memory aid for the order: My Very Educated Mother Just Served Us Nachos.
 
 ## How it works
 
-Jupiter is more than twice as massive as all the other planets combined; its Great Red Spot is a storm larger than Earth. Saturn's rings are made of countless chunks of ice and rock. Uranus is tipped on its side, rolling around the Sun.
+Example: Jupiter has about 318 times the mass of Earth. Add up every other planet, Saturn 95, Neptune 17, Uranus 14.5, Earth 1, Venus 0.8, Mars 0.1 and Mercury 0.06 Earth masses, and you get about 129. So Jupiter outweighs all the other planets together by 318 ÷ 129 ≈ 2.5 times. Its Great Red Spot is a storm wider than Earth that has raged for at least 190 years.
 
-Moons can be worlds of their own: Jupiter's Europa and Saturn's Enceladus hide liquid water oceans under ice; Saturn's Titan has lakes of liquid methane.
+Saturn's rings are made of countless chunks of ice and rock, from dust grains to boulders, yet they are mostly only tens of metres thick. Uranus is tipped on its side, so it rolls around the Sun.
 
-## A closer look
+Some moons are worlds of their own. Jupiter's Europa and Saturn's Enceladus hide oceans of liquid water under their ice. Saturn's Titan has lakes of liquid methane. NASA's Europa Clipper, launched in October 2024 and boosted by a Mars flyby in 2025, is due to begin orbiting Jupiter in April 2030 to study Europa's ocean.
 
-In 2006 the International Astronomical Union defined a planet as a body that orbits the Sun, is round, and has cleared its orbit of other debris. Pluto fails the third test, sharing its region with many icy bodies in the Kuiper Belt, so it became a dwarf planet. NASA's New Horizons flew past it in 2015, revealing mountains of water ice and a heart-shaped plain of nitrogen ice.
+In 2006 the International Astronomical Union defined a planet as a body that orbits the Sun, is massive enough to be round, and has cleared its orbit of other debris. Pluto fails the third test, sharing its region with many icy bodies in the Kuiper Belt, so it became a **dwarf planet**. NASA's New Horizons flew past it in 2015 and found mountains of water ice and a heart-shaped plain of nitrogen ice.
 
 ## Watch out for
 
-Venus, not Mercury, is the hottest planet, because its thick atmosphere traps heat: a runaway greenhouse effect.
+Venus, not Mercury, is the hottest planet, even though Mercury is closer to the Sun. Venus's thick atmosphere traps heat in a runaway greenhouse effect; Mercury has almost no air to hold heat, so its night side drops below −170 °C.
+
 ## Questions
 
-Type: recall
-Q: Which planet is the hottest, and why?
-A: Venus, because its thick carbon dioxide atmosphere traps heat in a runaway greenhouse effect.
-Why: Hotter than Mercury.
-
 Type: order
-Q: List the planets in order from the Sun.
+Q: Put these planets in order from the Sun outward.
 Items: Mercury ; Venus ; Earth ; Mars ; Jupiter ; Saturn ; Uranus ; Neptune
 Why: My Very Educated Mother Just Served Us Nachos.
 
-Type: recall
-Q: Why was Pluto reclassified as a dwarf planet?
-A: It has not cleared its orbit of other debris; it shares the Kuiper Belt with many icy bodies.
-Why: IAU, 2006.
+Type: short
+Q: Why are the inner planets rocky?
+A: Near the hot young Sun, only rock and metal could condense
+Also: it was too hot for ice ; heat near the Sun
+Choices: The Sun's gravity squeezed out their gas later ; They formed from Jupiter's leftovers ; They are much older than the outer planets
+Why: Farther out, ice could form and planets grew big enough to gather gas.
 
-Type: recall
-Q: Which moons may hide liquid water oceans?
-A: Europa (Jupiter) and Enceladus (Saturn), among others.
-Why: Under ice crusts.
+Type: short
+Q: Which is the hottest planet?
+A: Venus
+Choices: Mercury ; Mars ; Jupiter
+Why: Its thick carbon dioxide atmosphere traps heat.
 
-Type: explain
-Q: In two to four sentences of your own, explain the planets, with one specific example.
-Model: The four inner planets are rocky: Mercury, small and airless; Venus, with a thick carbon dioxide atmosphere and a surface hot enough to melt lead, about 465 °C; Earth; and Mars, cold and dry, with the solar system's tallest volcano, Olympus Mons.
+Type: short
+Q: About how many times more massive is Jupiter than all the other planets combined?
+A: About 2.5 times
+Also: 2.5 ; two and a half
+Choices: About half ; About 10 times ; About 318 times
+Why: Jupiter is about 318 Earth masses; the rest add up to about 129.
+
+Type: short
+Q: Which planet is tipped on its side?
+A: Uranus
+Choices: Neptune ; Saturn ; Mars
+Why: Its axis is tilted about 98 degrees, so it rolls around the Sun.
+
+Type: short
+Q: Which moon will NASA's Europa Clipper study after reaching Jupiter in 2030?
+A: Europa
+Choices: Titan ; Enceladus ; Ganymede only
+Why: Europa hides a liquid water ocean under its icy crust.
+
+Type: short
+Q: Which test for a planet does Pluto fail?
+A: It has not cleared its orbit of other objects
+Also: cleared its orbit ; clearing its neighbourhood
+Choices: It does not orbit the Sun ; It is not round ; It has no moons
+Why: Pluto shares the Kuiper Belt with many other icy bodies.

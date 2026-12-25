@@ -4,59 +4,76 @@ title: Japan's great cities: capitals old and new, and Hiroshima
 unit: east-asia
 visuals: cmap:Tokyo ; Kyoto ; Osaka ; Hiroshima | map:Japan | links
 photo_from: international-cities/east-asia-1
+sources: Kyoto, Wikipedia => https://en.wikipedia.org/wiki/Kyoto ;; Atomic bombings of Hiroshima and Nagasaki, Wikipedia => https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki ;; Expo 2025, Wikipedia => https://en.wikipedia.org/wiki/Expo_2025 ;; Indonesia's Jakarta now the world's largest city, Tokyo falls to third, Al Jazeera => https://www.aljazeera.com/news/2025/11/26/indonesias-jakarta-now-the-worlds-largest-city-tokyo-falls-to-third-un
 ---
 
 ## Why it matters
 
 In this lesson: Tokyo, Kyoto, Osaka and Hiroshima.
 
-Japan's four most famous cities tell its story in order: the ancient imperial capital, the merchant city, the modern capital and the city that became a symbol of nuclear war and peace.
+These four cities hold most of what visitors picture when they think of Japan: the neon of Tokyo, the temples of Kyoto, the food stalls of Osaka and the peace memorial of Hiroshima. Together they tell the story of a country that has rebuilt itself again and again after earthquakes, fires and war.
 
 ## The basic idea
 
-Kyoto was Japan's imperial capital for over a thousand years, from 794 to 1868. It was spared heavy bombing in the Second World War, so it keeps around 1,600 Buddhist temples and hundreds of Shinto shrines, with 17 sites on the World Heritage list. Osaka, nearby, was the merchant capital: in the Edo period it was called the nation's kitchen, because rice and goods from across Japan were traded there. Today it is Japan's second great city, known for street food and humour.
+Japan's capital moved as power shifted, and its cities rebuilt after every catastrophe.
 
-Tokyo, formerly Edo, was the seat of the shoguns from 1603 and became the imperial capital in 1868. It was destroyed twice in the 20th century, by the 1923 earthquake and the 1945 firebombing, and rebuilt both times. Greater Tokyo, with Yokohama and surrounding cities, is the largest metropolitan area in the world.
+Kyoto was Japan's imperial capital from 794 to 1868. It was largely spared bombing in the Second World War, so it keeps around 1,600 Buddhist temples and hundreds of Shinto shrines, with 17 sites on UNESCO's World Heritage list. Osaka, nearby, was the merchant capital; in the Edo period it was called "the nation's kitchen" because rice and goods from across Japan were traded there. Today it is famous for street food and humour, and it hosted the World Expo in 2025.
+
+Tokyo, formerly Edo, was the seat of the shoguns from 1603 and became the emperor's capital in 1868. It was flattened twice in the 20th century, by the 1923 Great Kanto earthquake and by firebombing in 1945, and rebuilt both times. In the United Nations' 2025 estimates, greater Tokyo had about 33.4 million people, third in the world after Jakarta and Dhaka.
+
+Hiroshima was destroyed by the first atomic bomb used in war, on August 6, 1945. Around 140,000 people had died by the end of that year. The ruined dome of a hall near the blast centre is preserved as the Peace Memorial, and the city is a world symbol of the call to abolish nuclear weapons. Survivors, called hibakusha, formed the group Nihon Hidankyo, which won the Nobel Peace Prize in 2024. Hiroshima has been rebuilt as a busy industrial city, home of the carmaker Mazda.
 
 ## How it works
 
-Hiroshima was destroyed by the first atomic bomb used in war on 6 August 1945; around 140,000 people had died by the end of that year. The ruined dome of a hall near the blast centre has been preserved as the Peace Memorial, and the city has become a global symbol of the call for nuclear disarmament. It has been rebuilt as a busy industrial city, home of the carmaker Mazda.
-
-The thread: Japan's cities show a country that has rebuilt again and again after catastrophes, from earthquakes to war.
+Example: Kyoto's run as capital is one of the longest in history. The court moved there in 794, and the emperor left for Tokyo in 1868. Subtract: 1868 - 794 = 1,074 years. During much of that time real power lay with shoguns elsewhere, but the emperor's court, its temples and crafts stayed in Kyoto. The city's very name means "capital city".
 
 ## Watch out for
 
-Kyoto was the capital before Tokyo; their names use the same characters reversed. Nagasaki was the second city hit by an atomic bomb, three days after Hiroshima. Osaka is not Japan's capital.
+Kyoto came before Tokyo as capital; the names use the same two characters, kyo (capital) and to (city), in reverse order, and Tokyo means "eastern capital". Osaka is not the capital, and Nagasaki, not Osaka, was the second city hit by an atomic bomb, three days after Hiroshima.
 
 ## Questions
 
-Type: recall
-Q: Why does Kyoto still have so many old temples when most Japanese cities were bombed in the Second World War?
-A: It was deliberately spared from heavy bombing, so its temples, shrines and old districts survived.
-Why: It has 17 World Heritage sites.
+Type: short
+Q: For how many years was Kyoto Japan's imperial capital, from 794 to 1868?
+A: 1,074 years
+Also: 1074 ; about 1,000 years ; over a thousand years
+Choices: 274 years ; 574 years ; 1,868 years
+Why: 1868 minus 794 is 1,074.
 
 Type: short
-Q: On which date was Hiroshima destroyed by an atomic bomb?
-A: 6 August 1945.
-Also: August 6, 1945 ; 1945
-Why: Nagasaki was bombed three days later.
+Q: What was Tokyo called before 1868?
+A: Edo
+Choices: Heian-kyo ; Nara ; Naniwa
+Why: Edo was the shoguns' city from 1603.
 
 Type: short
-Q: Which Japanese city was called the nation's kitchen in the Edo period?
-A: Osaka.
-Why: Rice and goods from across Japan were traded there.
-
-Type: order
-Q: Put these in order, earliest first.
-Items: Kyoto becomes the imperial capital ; Edo becomes the shoguns' seat ; Tokyo becomes the imperial capital ; The Great Kanto earthquake destroys Tokyo
-Why: 794, 1603, 1868, 1923.
+Q: Which city was called "the nation's kitchen" in the Edo period?
+A: Osaka
+Choices: Kyoto ; Nagoya ; Fukuoka
+Why: Rice and goods from all over Japan were traded there.
 
 Type: short
-Q: What is Hiroshima's ruined dome now preserved as?
-A: The Hiroshima Peace Memorial.
-Also: Peace Memorial ; the Atomic Bomb Dome
-Why: It is a symbol of the call for nuclear disarmament.
+Q: On what date was Hiroshima destroyed by an atomic bomb?
+A: August 6, 1945
+Also: 6 August 1945
+Choices: August 9, 1945 ; December 7, 1941 ; March 10, 1945
+Why: Nagasaki was bombed three days later, on August 9.
+
+Type: short
+Q: Which group of atomic bomb survivors won the 2024 Nobel Peace Prize?
+A: Nihon Hidankyo
+Also: Hidankyo
+Choices: Hiroshima Peace Foundation ; Mayors for Peace ; Médecins Sans Frontières
+Why: The hibakusha have campaigned for decades against nuclear weapons.
+
+Type: short
+Q: Which earthquake destroyed much of Tokyo in 1923?
+A: The Great Kanto earthquake
+Also: Great Kanto ; Kanto earthquake
+Choices: The Great Hanshin earthquake ; The Tohoku earthquake ; The Nankai earthquake
+Why: Fires after the quake burned much of the city.
 
 Type: explain
-Q: In two to four sentences of your own, explain how Japan's cities reflect a history of rebuilding.
-Model: Tokyo was destroyed by the 1923 earthquake and the 1945 bombing and rebuilt both times. Hiroshima rose again as an industrial city after the atomic bomb. Kyoto shows what was preserved when a city was spared.
+Q: Why was Kyoto spared heavy bombing in the Second World War while so many Japanese cities were destroyed?
+Model: American officials removed Kyoto from the target lists, partly because of its enormous cultural and religious value and partly over fears that destroying it would turn Japanese people against the US after the war. As a result, its temples, shrines and old neighbourhoods survived, which is why it holds so many World Heritage sites today.
+Why: Cultural value and post-war politics both shaped the decision.

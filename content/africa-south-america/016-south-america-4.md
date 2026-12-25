@@ -5,57 +5,83 @@ unit: south-america
 visuals: cmap:Cusco ; Arequipa ; Bogotá ; Medellín | map:Colombia ; Peru | links
 builds_on: south-america-3
 photo_from: international-cities/south-america-4
+sources: Cusco, Wikipedia => https://en.wikipedia.org/wiki/Cusco ;; Arequipa, Wikipedia => https://en.wikipedia.org/wiki/Arequipa ;; TransMilenio, Wikipedia => https://en.wikipedia.org/wiki/TransMilenio ;; Medellín, Wikipedia => https://en.wikipedia.org/wiki/Medell%C3%ADn
 ---
 
 ## Why it matters
 
 In this lesson: Cusco, Arequipa, Bogotá and Medellín.
 
-These four cities sit high in the Andes, and two of them are famous for transformations: an Inca capital rebuilt by Spain, and a city that went from the world's most dangerous to a model of urban renewal.
+These four cities sit high in the Andes, and two are famous for transformations: an Inca capital rebuilt by Spain on top of its own walls, and a city that went from among the most dangerous on Earth to a model of urban renewal. City planners around the world study what Bogotá and Medellín did.
 
 ## The basic idea
 
-Cusco, at about 3,400 metres, was the capital of the Inca Empire, its name meaning navel of the world. The Spanish built churches and mansions directly on top of Inca stone walls, which were so well fitted that they survived earthquakes that toppled the Spanish buildings. It is the gateway to Machu Picchu. Arequipa, Peru's second city, is built of white volcanic stone, sillar, beneath the snow-capped volcano El Misti, earning it the name the White City.
+Cusco, at about 3,400 metres, was the capital of the Inca Empire; its name is often translated as "navel of the world". The Spanish built churches and mansions directly on top of Inca stone walls. The Inca blocks were cut to fit so tightly, without mortar, that they rode out earthquakes in 1650 and 1950 that brought down much of the Spanish building above them. Cusco is the gateway to Machu Picchu.
+
+Arequipa, Peru's second-largest city, is built of sillar, a pale volcanic stone, beneath the snow-capped volcano El Misti. That stone earns it the name "the White City".
+
+Bogotá, Colombia's capital, sits on a high plateau at about 2,600 metres, one of the highest capitals in the world. Its TransMilenio bus rapid transit system, opened in 2000, gives buses their own lanes and stations like a metro and has been copied by cities worldwide. Every Sunday, the Ciclovía closes over 100 kilometres of streets to cars so people can cycle, walk and skate.
 
 ## How it works
 
-Bogotá, Colombia's capital, sits on a plateau at about 2,600 metres, one of the highest capitals in the world. It is known for TransMilenio, a bus rapid transit system copied by cities worldwide, and for closing streets to cars every Sunday so millions can cycle.
-
-Medellín, in a valley to the north-west, was in the early 1990s one of the most violent cities in the world, home of Pablo Escobar's drug cartel. Since then it has become a model of renewal: cable cars and outdoor escalators connected poor hillside neighbourhoods to the city, alongside libraries, parks and schools in the poorest areas. In 2013 it was named the most innovative city of the year in a global competition.
+Example: In 1991 Medellín, home of Pablo Escobar's drug cartel, recorded a homicide rate of about 380 per 100,000 people, among the highest of any city in the world. The city then invested in the poorest hillside neighbourhoods: the Metrocable, opened in 2004, linked them to the metro by cable car; outdoor escalators climbed the slopes of Comuna 13; and libraries, parks and schools went where they were most needed. By the early 2020s the rate was around 14 per 100,000. A drop from 380 to 14 is a fall of 366, and 366 ÷ 380 is about 0.96, or 96 percent. Policing and the end of Escobar's cartel mattered too, but the city's approach, called "social urbanism", is now taught to planners everywhere. In 2013 Medellín was named the world's most innovative city in a competition run by the Wall Street Journal and Citi.
 
 ## Watch out for
 
-Cusco was the Inca capital; Lima was the Spanish capital. Bogotá, not Medellín, is Colombia's capital. Arequipa is called the White City for its volcanic stone.
+Cusco was the Inca capital; Lima, on the coast, was the Spanish colonial capital. And Bogotá, not Medellín, is Colombia's capital, even though Medellín is better known abroad for its story.
 
 ## Questions
 
-Type: recall
-Q: How did Medellín transform itself after the violence of the early 1990s?
-A: It built cable cars and escalators linking poor hillside neighbourhoods to the city, along with libraries, parks and schools there.
-Why: It became a model of urban renewal.
-
-Type: recall
-Q: Why have Inca walls in Cusco survived earthquakes that destroyed Spanish buildings?
-A: The Inca fitted their stones so precisely, without mortar, that the walls could shift and settle back during earthquakes.
-Why: The Spanish built on top of them.
+Type: short
+Q: Which city was the capital of the Inca Empire?
+A: Cusco
+Also: Cuzco
+Choices: Lima ; Quito ; Arequipa
+Why: Cusco sat at the centre of the empire's road network.
 
 Type: short
-Q: Which bus rapid transit system in Bogotá has been copied by cities worldwide?
-A: TransMilenio.
-Why: It moves huge numbers of people cheaply.
+Q: Why did Inca walls in Cusco survive earthquakes that wrecked Spanish buildings?
+A: The stones were cut to fit tightly together
+Also: precise fitted stonework ; tightly fitted blocks
+Choices: They were made of steel-reinforced stone ; They were built underground ; They were much taller
+Why: Blocks fitted without mortar can shift slightly and settle back during a quake.
 
 Type: short
-Q: What does Cusco's name mean?
-A: Navel of the world.
-Also: navel of the world ; centre of the world
-Why: It was the Inca capital.
+Q: Why is Arequipa called "the White City"?
+A: It is built of pale volcanic stone
+Also: sillar ; white volcanic stone
+Choices: It is often covered in snow ; Its houses are painted white by law ; It sits beside a salt flat
+Why: Sillar comes from the volcanoes around the city, including El Misti.
 
 Type: short
-Q: Why is Arequipa called the White City?
-A: It is built of white volcanic stone called sillar.
-Also: white volcanic stone ; sillar
-Why: The volcano El Misti looms above it.
+Q: What is Bogotá's TransMilenio?
+A: A bus rapid transit system
+Also: bus rapid transit ; BRT
+Choices: A subway line ; A cable car network ; A commuter railway
+Why: Buses run in their own lanes with metro-style stations, a model copied worldwide.
+
+Type: short
+Q: Medellín's homicide rate fell from about 380 to about 14 per 100,000. Roughly what percentage drop is that?
+A: About 96 percent
+Also: 96 percent ; 96% ; about 95 percent
+Choices: About 50 percent ; About 75 percent ; About 14 percent
+Why: The drop is 366, and 366 divided by 380 is about 0.96.
+
+Type: short
+Q: What did Medellín's Metrocable do?
+A: Linked poor hillside neighbourhoods to the metro by cable car
+Also: connected hillside neighbourhoods ; cable cars to the hillsides
+Choices: Carried freight to the airport ; Replaced the city's buses ; Connected Medellín to Bogotá
+Why: It cut travel times for some of the city's poorest residents.
+
+Type: short
+Q: What is Colombia's capital?
+A: Bogotá
+Also: Bogota
+Choices: Medellín ; Cali ; Cartagena
+Why: Bogotá sits on a high plateau at about 2,600 metres.
 
 Type: explain
-Q: In two to four sentences of your own, explain how these Andean cities show the region's history.
-Model: Cusco shows the Inca Empire and Spanish conquest layered on top of each other. Arequipa and Bogotá show colonial cities adapted to high mountains. Medellín shows how a city recovered from drug violence through investment in transport and public spaces.
+Q: Why did Medellín invest in cable cars, escalators and libraries in its poorest neighbourhoods to reduce violence?
+Model: The most violent areas were steep hillside districts cut off from jobs, schools and city services. Linking them to the metro and building good public spaces there gave residents better access to opportunity and brought the city's presence into places gangs had controlled.
+Why: Planners call this social urbanism: using public investment to reconnect excluded areas.

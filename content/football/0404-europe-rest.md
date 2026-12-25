@@ -4,55 +4,87 @@ title: Great clubs across Europe
 unit: clubs
 visuals: cmap:Paris Saint-Germain ; Ajax ; Benfica and Porto ; Celtic and Rangers ; Galatasaray and Fenerbahçe | map:France ; Netherlands ; Portugal ; Turkey
 builds_on: italy-germany
+sources: 1995 UEFA Champions League final, Wikipedia => https://en.wikipedia.org/wiki/1995_UEFA_Champions_League_final ;; Bosman ruling, Wikipedia => https://en.wikipedia.org/wiki/Bosman_ruling ;; Old Firm, Wikipedia => https://en.wikipedia.org/wiki/Old_Firm ;; PSG beat Arsenal in shootout to retain Champions League title, theScore => https://www.thescore.com/news/3548028
 ---
 
 ## Why it matters
 
-Beyond the big five, Europe is full of historic clubs with passionate followings, some of which have won the European Cup and produced many of the world's best players.
+In this lesson: Paris Saint-Germain, Ajax, Benfica and Porto, Celtic and Rangers, and Galatasaray and Fenerbahçe.
+
+Beyond the five biggest leagues, Europe is full of historic clubs with passionate followings. Several have won the European Cup, and many of the world's best players started at them. Their stories show how money and the law reshaped who can win in Europe.
 
 ## The basic idea
 
-Paris Saint-Germain, bought by Qatar Sports Investments in 2011, spent heavily on stars such as Neymar, Lionel Messi and Kylian Mbappé, but won the Champions League only after building a younger team under Luis Enrique, winning in 2025 and 2026. Its rivalry with Marseille is called Le Classique.
+Outside the big five, clubs either buy their way to the top or develop players and sell them on.
 
-Ajax of Amsterdam won three straight European Cups from 1971 to 1973 with Johan Cruyff and is famous for its youth academy. In Portugal, Benfica and Porto have both won the European Cup, Porto most recently in 2004 under José Mourinho.
+Paris Saint-Germain, bought by Qatar Sports Investments in 2011, spent record sums on stars such as Neymar, Lionel Messi and Kylian Mbappé, but only won the Champions League after building a younger team under Luis Enrique, winning in 2025 and again in 2026. Its rivalry with Marseille is called Le Classique.
+
+Ajax of Amsterdam won three straight European Cups from 1971 to 1973 with Johan Cruyff and is famous for its youth academy. In Portugal, Benfica won the European Cup in 1961 and 1962, and Porto won it in 1987 and 2004, the second time under José Mourinho.
 
 ## How it works
 
-In Scotland, Celtic and Rangers, both from Glasgow, form the Old Firm, a rivalry long tied to religion and politics, Celtic historically Irish Catholic and Rangers Protestant and unionist. Celtic became the first British club to win the European Cup, in 1967.
+In Scotland, Celtic and Rangers, both from Glasgow, form the Old Firm. The rivalry has long been tied to religious and political identity, with Celtic's support historically drawn largely from the Irish Catholic community and Rangers' from Protestant and unionist communities. Celtic became the first British club to win the European Cup, in 1967.
 
-In Istanbul, Galatasaray and Fenerbahçe play the Intercontinental Derby, because Galatasaray is on the European side of the Bosporus and Fenerbahçe on the Asian side.
+In Istanbul, Galatasaray and Fenerbahçe play the Intercontinental Derby: Galatasaray is based on the European side of the Bosporus and Fenerbahçe on the Asian side.
 
-## A closer look
-
-Ajax's 1995 Champions League-winning team had an average age of about 23, almost entirely from its own academy. The Bosman ruling of the same year let players leave free at the end of their contracts, and rich clubs soon picked off Ajax's stars, a turning point that made it much harder for smaller leagues' clubs to win Europe again.
+Example: Ajax's 1995 Champions League win. On May 24, 1995, in Vienna, Louis van Gaal's Ajax beat AC Milan 1-0. The winner came in the 85th minute from 18-year-old substitute Patrick Kluivert, and the team was built largely from its own academy, with players such as Clarence Seedorf, Edgar Davids and Edwin van der Sar. That December, the Bosman ruling by the European Court of Justice let players leave for free when their contracts ended and ended limits on players from other EU countries. Within a few years most of the 1995 side had left for richer clubs, and Ajax has not won the European Cup since.
 
 ## Watch out for
 
-Many smaller-league clubs now act as selling clubs: they develop players and sell them to richer leagues, and that income keeps them going.
+Many clubs outside the big five now work as selling clubs on purpose. Benfica, Porto and Ajax develop or buy young players cheaply, sell them to England, Spain or Germany for large fees, and use that income to stay competitive at home. A sale is often a sign the system is working, not a failure.
+
 ## Questions
 
-Type: recall
-Q: Which clubs play the Old Firm derby?
-A: Celtic and Rangers, both from Glasgow.
-Why: Long tied to religion and politics.
-
-Type: recall
-Q: Why is the Galatasaray-Fenerbahçe match called the Intercontinental Derby?
-A: The clubs are on opposite sides of the Bosporus in Istanbul, one in Europe and one in Asia.
-Why: Istanbul spans two continents.
+Type: short
+Q: Under which coach did PSG finally win the Champions League in 2025?
+A: Luis Enrique
+Also: Enrique
+Choices: Mauricio Pochettino ; Thomas Tuchel ; Carlo Ancelotti
+Why: He built a younger team after the era of Neymar, Messi and Mbappé.
 
 Type: short
-Q: Which club won three straight European Cups from 1971 to 1973?
-A: Ajax.
-Also: Ajax ; Ajax Amsterdam
-Why: With Johan Cruyff.
+Q: How many European Cups in a row did Ajax win from 1971 to 1973?
+A: Three
+Also: 3
+Choices: Two ; Four ; Five
+Why: Johan Cruyff led the team of the Total Football era.
 
 Type: short
-Q: Which was the first British club to win the European Cup?
-A: Celtic, in 1967.
+Q: Which Portuguese club won the Champions League in 2004 under José Mourinho?
+A: Porto
+Also: FC Porto
+Choices: Benfica ; Sporting CP ; Braga
+Why: Porto had also won the European Cup in 1987.
+
+Type: short
+Q: Which club was the first from Britain to win the European Cup?
+A: Celtic
 Also: Celtic
-Why: The Lisbon Lions.
+Choices: Manchester United ; Rangers ; Liverpool
+Why: Celtic's "Lisbon Lions" won it in 1967, a year before Manchester United.
+
+Type: short
+Q: Why is the Galatasaray-Fenerbahçe match called the Intercontinental Derby?
+A: The clubs are based on opposite sides of the Bosporus, in Europe and Asia
+Also: Europe and Asia
+Choices: They play each other in two different countries ; Both clubs have fans on several continents ; The match is broadcast worldwide
+Why: Istanbul straddles the strait between the two continents.
+
+Type: short
+Q: Who scored Ajax's winner in the 1995 Champions League final?
+A: Patrick Kluivert
+Also: Kluivert
+Choices: Clarence Seedorf ; Marc Overmars ; Jari Litmanen
+Why: He was an 18-year-old substitute and scored late against AC Milan.
+
+Type: short
+Q: What did the 1995 Bosman ruling allow?
+A: Players to leave for free when their contracts ended
+Also: free transfers
+Choices: Clubs to sign unlimited players from outside Europe ; Players to break contracts at any time ; Leagues to cap player salaries
+Why: It made it much harder for clubs in smaller leagues to keep their stars.
 
 Type: explain
-Q: In two to four sentences of your own, explain great clubs across Europe, with one specific example.
-Model: Paris Saint-Germain, bought by Qatar Sports Investments in 2011, spent heavily on stars such as Neymar, Lionel Messi and Kylian Mbappé, but won the Champions League only after building a younger team under Luis Enrique, winning in 2025 and 2026. Its rivalry with Marseille is called Le Classique.
+Q: Why has it become so hard for clubs like Ajax to win the Champions League since the 1990s?
+Model: The Bosman ruling let players leave for free at the end of their contracts, and television money made the big leagues far richer, so clubs in smaller leagues cannot keep their best players. They now develop and sell talent instead, which keeps them going financially but stops them building a team that stays together long enough to win in Europe.
+Why: Money and freedom of movement concentrated the best players in a few leagues.

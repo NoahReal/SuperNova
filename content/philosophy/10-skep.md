@@ -5,50 +5,81 @@ when: 1641 | 1641
 unit: knowledge
 builds_on: epis, induct
 visuals: photo:Meditations on First Philosophy | links
+sources: René Descartes, Wikipedia => https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes ;; Meditations on First Philosophy, Wikipedia => https://en.wikipedia.org/wiki/Meditations_on_First_Philosophy ;; Cogito, ergo sum, Wikipedia => https://en.wikipedia.org/wiki/Cogito,_ergo_sum ;; Cartesian circle, Wikipedia => https://en.wikipedia.org/wiki/Cartesian_circle
 ---
 
 ## Why it matters
 
-Descartes asked what is left if you doubt everything. His answer launched modern philosophy and the mind-body problem.
+In this lesson: the method of doubt, the dream and evil demon arguments, the cogito, rebuilding knowledge through God, the Cartesian circle, and modern sceptical scenarios.
+
+René Descartes asked what would be left if you doubted everything you possibly could. His answer launched modern philosophy, and his sceptical scenarios are the ancestors of The Matrix, brain-in-a-vat puzzles and today's debates about whether we live in a computer simulation.
 
 ## The basic idea
 
-Descartes (1596 to 1650) doubted the senses, then even maths, imagining an evil demon deceiving him. One thing survived: "I think, therefore I am."
+Descartes (1596-1650) was a French mathematician and philosopher who invented the coordinate graph, the x-y plane you use in math class. He wanted knowledge as certain as geometry. In his Meditations on First Philosophy (1641), he used a **method of doubt**: throw out any belief that could possibly be false, and see if anything survives.
+
+He doubted in three waves:
+
+1. **The senses** sometimes deceive: a straight stick looks bent in water.
+2. **Dreams**: you can't always tell, in the moment, whether you're dreaming, so perhaps your whole experience of the world is a dream.
+3. **The evil demon**: imagine a powerful deceiver making you go wrong even when you add 2 and 3.
 
 ## How it works
 
-From the certainty of his own thinking, he tried to rebuild knowledge: God exists and is no deceiver, so clear and distinct ideas can be trusted. Most critics accept the cogito but not the rebuilding.
+One thing survived. Even if a demon deceives you, you must exist to be deceived. However hard you doubt, the doubting itself is thinking, and thinking needs a thinker. In Latin: **cogito, ergo sum**, "I think, therefore I am."
 
-## Going deeper
+From that foothold, Descartes tried to rebuild knowledge. He argued that he has an idea of a perfect God, which only a perfect God could have caused, so God exists. A perfect God would not deceive, so ideas that are "clear and distinct" can be trusted. With God as guarantee, he trusted mathematics and, with care, the physical world again.
 
-The evil demon is the ancestor of the brain in a vat and the simulation argument. Radical scepticism has never been decisively refuted, only argued around.
+Example: Try the method on a single belief: "I'm holding a phone." Wave 1: your eyes could mislead you, but this is close and well lit, so it survives. Wave 2: you might be dreaming of a phone, so it falls. Wave 3: even "2 + 3 = 5" falls to the demon. Now try "I am thinking about whether I'm holding a phone." No dream or demon can make that false while you're doing it. Out of all three tests, only the cogito survives all three.
 
-## In context
+## Watch out for
 
-René Descartes (1596 to 1650) wanted knowledge as certain as mathematics. In his Meditations (1641) he doubted everything that could possibly be false: the senses can deceive, he might be dreaming, and an evil demon might be fooling him even about arithmetic. One thing survived: while doubting, he must exist to doubt. "I think, therefore I am" (cogito ergo sum). From there he tried to prove God exists and is no deceiver, and so rebuild trust in clear and distinct ideas. Critics note the circle: he uses clear ideas to prove God, and God to guarantee clear ideas.
+Most critics accept the cogito but not the rebuilding. Antoine Arnauld spotted the **Cartesian circle**: Descartes uses clear and distinct ideas to prove that God exists, then uses God to guarantee that clear and distinct ideas are true. Others note that "I think" may show only that thinking is happening, not that there's a lasting "I". Radical scepticism has never been decisively refuted; philosophers have mostly argued around it.
 
 ## Questions
 
 Type: short
-Q: What did Descartes think could not be doubted?
-A: That he himself exists while thinking
-Choices: That the physical world exists ; That maths is true
-Also: that he exists ; cogito ; I think therefore I am
-Why: Even if he is deceived about everything else, he must exist to be deceived: I think, therefore I am.
+Q: In which work did Descartes set out his method of doubt?
+A: Meditations on First Philosophy
+Also: Meditations
+Choices: Discourse on Inequality ; Critique of Pure Reason ; Leviathan
+Why: It was published in 1641.
 
 Type: short
-Q: The evil demon thought experiment is used to…
-A: doubt even the most basic beliefs
-Choices: prove God exists ; explain dreams
-Also: doubt everything ; radical doubt
-Why: Imagining a powerful deceiver lets Descartes doubt even mathematics, to find what survives all doubt.
+Q: What scenario made Descartes doubt even arithmetic?
+A: An evil demon deceiving him
+Also: evil demon ; evil genius
+Choices: Dreaming ; A bent stick in water ; Optical illusions
+Why: The dream argument only reaches the senses and the world.
 
 Type: short
-Q: Descartes is usually classed as a…
-A: rationalist
-Choices: empiricist ; utilitarian
-Why: Descartes trusted reason over the senses as the source of certain knowledge, which makes him a rationalist.
+Q: What does "cogito, ergo sum" mean?
+A: I think, therefore I am
+Choices: I doubt, therefore God exists ; I see, therefore it is real ; I am, therefore I think
+Why: Thinking, even doubting, requires a thinker.
+
+Type: short
+Q: What did Descartes use to guarantee that clear and distinct ideas are true?
+A: A perfect God who would not deceive
+Also: God
+Choices: The senses ; Experiments ; The opinion of experts
+Why: He argued a perfect God would not let such ideas be false.
+
+Type: short
+Q: What is the Cartesian circle?
+A: Using clear ideas to prove God and God to guarantee clear ideas
+Also: circular reasoning about God and clear ideas
+Choices: The unit circle in his geometry ; A group of Descartes's followers ; The cycle of dream and waking
+Why: Antoine Arnauld raised the objection.
+
+Type: short
+Q: What mathematical tool did Descartes invent?
+A: The coordinate graph
+Also: Cartesian coordinates ; the x-y plane
+Choices: Calculus ; Logarithms ; The abacus
+Why: Cartesian coordinates are named after him.
 
 Type: explain
-Q: In two to four sentences of your own: descartes & radical doubt. What is it, and why does it matter?
-Model: Descartes (1596 to 1650) doubted the senses, then even maths, imagining an evil demon deceiving him. One thing survived: "I think, therefore I am." Descartes asked what is left if you doubt everything.
+Q: Why did Descartes doubt everything he could, and what did he decide he couldn't doubt?
+Model: Descartes wanted knowledge as certain as mathematics, so he threw out any belief that could possibly be false, using the senses' errors, dreams and an imagined evil demon. He found he could not doubt that he himself existed while thinking, since doubting is thinking: "I think, therefore I am."
+Why: The cogito became the foundation from which he tried to rebuild knowledge.
