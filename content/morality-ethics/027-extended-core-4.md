@@ -1,129 +1,80 @@
 ---
 id: extended-core-4
-title: Social contract, Hobbes and Locke
+title: Hobbes, Locke, Rawls and the social contract
 unit: extended-core
 visuals: cmap:Social contract ; Hobbes ; Locke ; Rawls ; Justice ; Rights ; Relativism ; Trolley problem | links
 builds_on: extended-core-3
 photo_from: pre-course-philosophy-ethics/extended-core-4
+sources: Leviathan (Hobbes book), Wikipedia => https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book) ;; Two Treatises of Government, Wikipedia => https://en.wikipedia.org/wiki/Two_Treatises_of_Government ;; Negative and positive rights, Wikipedia => https://en.wikipedia.org/wiki/Negative_and_positive_rights ;; Canadian Charter of Rights and Freedoms, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Charter_of_Rights_and_Freedoms
 ---
 
 ## Why it matters
 
-In this lesson: Social contract, Hobbes, Locke, Rawls, Justice, Rights, Relativism and Trolley problem.
+In this lesson: the social contract, Hobbes and Locke, Rawls and distributive justice, negative and positive rights, relativism and the trolley problem.
 
-Hobbes, Locke and Rousseau developed it. It justifies sovereign power.
+Why should you obey a government at all? The answers given in 17th-century England still shape constitutions, including Canada's, and they underlie today's arguments about taxes, rights and what the state owes you.
 
 ## The basic idea
 
-What is the social contract? The idea that legitimate government rests on agreement among people.
+The **social contract** is the idea that legitimate government rests on agreement among the governed. It's a way of reasoning, not a literal document anyone signed.
 
-What did Hobbes think of the state of nature? It would be a war of all against all, so strong authority is needed.
+Thomas Hobbes wrote *Leviathan* (1651) during and after the English Civil War. Without government, in the "state of nature", he argued, life would be a war of all against all, "solitary, poor, nasty, brutish, and short". Rational people would therefore hand nearly all power to a sovereign in exchange for peace. Hobbes didn't trust human nature; that's exactly why he wanted strong authority. John Locke's *Two Treatises of Government* (1689) was more hopeful. People have natural rights to life, liberty and property before any state exists, and they form governments to protect those rights. A government that violates them loses its legitimacy, and the people may replace it. Locke's ideas fed directly into liberal democracy.
 
-What did Locke say about natural rights? People have rights to life, liberty and property that governments must respect.
-
-What is Rawls's veil of ignorance? Choosing principles of justice without knowing your place in society.
-
-What is distributive justice? How benefits and burdens should be shared.
-
-What are negative rights? Rights to be free from interference.
-
-What is moral relativism? The view that moral truth depends on culture or perspective.
-
-What does the trolley problem test? Intuitions about harming one to save many.
+John Rawls revived contract thinking in 1971 with the **veil of ignorance**: fair principles are those you'd choose without knowing your place in society. That's a theory of **distributive justice**, how benefits and burdens should be shared, which isn't the same as strict equality. **Negative rights** are rights to be left alone, such as free speech; **positive rights** are rights to be provided with something, such as education. **Moral relativism** says moral truth depends on culture, which raises questions about tolerance and its limits. The **trolley problem** contrasts rule-based and outcome-based thinking.
 
 ## How it works
 
-Social contract: Hobbes, Locke and Rousseau developed it.
+Hobbes and Locke reach opposite conclusions about resisting a government, which is why their disagreement still matters.
 
-Hobbes: It justifies sovereign power.
-
-Locke: It influenced liberal democracy.
-
-Rawls: It promotes fairness.
-
-Justice: It guides policy.
-
-Rights: Free speech is an example.
-
-Relativism: It raises tolerance and limits.
-
-Trolley problem: It contrasts rule and outcome thinking.
+Example: The Canadian Charter of Rights and Freedoms, part of the Constitution Act, 1982, mixes both kinds of rights. Section 2 protects freedom of expression, religion and assembly: negative rights that the government must not interfere with. Section 23 guarantees minority-language education in English or French where numbers warrant: a positive right that requires governments to fund schools. Section 1 adds that all these rights are subject to "reasonable limits" that can be justified in a free and democratic society. A Lockean welcomes the firm limits on state power; a Hobbesian would note that someone still needs the authority to decide what counts as reasonable.
 
 ## Watch out for
 
-Social contract: Treating it as a literal document.
-
-Hobbes: Saying he trusted human nature.
-
-Rawls: Thinking it is about voting.
-
-Justice: Equating it with equality only.
-
-Rights: Mixing with positive rights.
-
-Relativism: Equating it with tolerance.
-
-Trolley problem: Treating it as a real policy.
+Don't equate moral relativism with tolerance. Tolerance is a value: "you should respect other ways of life." A strict relativist can't say tolerance is right for everyone, since that would be a universal moral claim. Many people who prize tolerance are not relativists at all.
 
 ## Questions
 
-Type: recall
-Q: What is the social contract?
-A: The idea that legitimate government rests on agreement among people.
-Choices: What moral claims mean and whether they can be true. ; The view that life lacks inherent meaning or value.
-Why: Hobbes, Locke and Rousseau developed it. Treating it as a literal document.
-
-Type: recall
-Q: What did Hobbes think of the state of nature?
-A: It would be a war of all against all, so strong authority is needed.
-Choices: They serve as data points that theories must explain. ; What moral claims mean and whether they can be true.
-Why: It justifies sovereign power. Saying he trusted human nature.
-
-Type: recall
-Q: What did Locke say about natural rights?
-A: People have rights to life, liberty and property that governments must respect.
-Choices: Whether our choices are free or determined by prior causes. ; It would be a war of all against all, so strong authority is needed.
-Why: It influenced liberal democracy.
-
-Type: recall
-Q: What is Rawls's veil of ignorance?
-A: Choosing principles of justice without knowing your place in society.
-Choices: A situation where personal gain could affect professional judgement. ; The idea that legitimate government rests on agreement among people.
-Why: It promotes fairness. Thinking it is about voting.
-
-Type: recall
-Q: What is distributive justice?
-A: How benefits and burdens should be shared.
-Choices: What moral claims mean and whether they can be true. ; Perfect abstract realities of which things are imperfect copies.
-Why: It guides policy. Equating it with equality only.
+Type: short
+Q: Which philosopher described life without government as "solitary, poor, nasty, brutish, and short"?
+A: Thomas Hobbes
+Also: Hobbes
+Choices: John Locke ; Jean-Jacques Rousseau ; John Rawls
+Why: Hobbes wrote it in Leviathan (1651) to argue for strong sovereign authority.
 
 Type: short
-Q: What are negative rights?
-A: Rights to be free from interference.
-Also: Rights
-Choices: Using ethical theory on real problems. ; The nature and limits of knowledge.
-Why: Free speech is an example. Mixing with positive rights.
+Q: According to Locke, which natural rights must governments respect?
+A: Life, liberty and property
+Choices: Life, liberty and happiness ; Peace, order and good government ; Liberty, equality and fraternity
+Why: Locke held these rights exist before government, which is formed to protect them.
 
-Type: recall
-Q: What is moral relativism?
-A: The view that moral truth depends on culture or perspective.
-Choices: They serve as data points that theories must explain. ; A situation where personal gain could affect professional judgement.
-Why: It raises tolerance and limits. Equating it with tolerance.
+Type: short
+Q: What may the people do, according to Locke, when a government violates their natural rights?
+A: Replace it
+Also: overthrow it ; resist it
+Choices: Nothing, since the sovereign's power is absolute ; Only petition the king ; Leave the country
+Why: Locke allowed resistance to a government that betrays its purpose; Hobbes mostly didn't.
 
-Type: recall
-Q: What does the trolley problem test?
-A: Intuitions about harming one to save many.
-Choices: The view that moral truth depends on culture or perspective. ; What moral claims mean and whether they can be true.
-Why: It contrasts rule and outcome thinking. Treating it as a real policy.
+Type: short
+Q: The right to minority-language education under section 23 of the Charter is an example of what?
+A: A positive right
+Also: positive right
+Choices: A negative right ; A natural right in Locke's sense ; A prima facie duty
+Why: It requires governments to provide something, not just refrain from interference.
+
+Type: short
+Q: Freedom of expression under section 2 of the Charter is mainly what kind of right?
+A: A negative right
+Also: negative right
+Choices: A positive right ; A fiduciary duty ; A distributive principle
+Why: It protects you from interference rather than requiring the state to provide something.
+
+Type: short
+Q: Rawls's veil of ignorance is a tool for which kind of justice?
+A: Distributive justice
+Choices: Retributive justice ; Restorative justice ; Procedural justice only
+Why: It asks how benefits and burdens should be shared fairly.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Social contract, Hobbes, Locke, Rawls).
-Model: What is the social contract? The idea that legitimate government rests on agreement among people. What did Hobbes think of the state of nature? It would be a war of all against all, so strong authority is needed. What did Locke say about natural rights? People have rights to life, liberty and property that governments must respect.
-
-Type: explain
-Q: Compare Social contract and Hobbes. What is each one, and what is the key difference between them?
-Model: What is the social contract? The idea that legitimate government rests on agreement among people. What did Hobbes think of the state of nature? It would be a war of all against all, so strong authority is needed.
-
-Type: explain
-Q: Compare Locke and Rawls. What is each one, and what is the key difference between them?
-Model: What did Locke say about natural rights? People have rights to life, liberty and property that governments must respect. What is Rawls's veil of ignorance? Choosing principles of justice without knowing your place in society.
+Q: Why did Hobbes and Locke reach such different conclusions about government's power?
+Model: Hobbes thought the state of nature was so dangerous that people would give a sovereign nearly unlimited power just to escape it, so resistance threatens a return to chaos. Locke thought people already had natural rights and moral limits before government, so they create the state only to protect those rights, and a state that violates them can be replaced.
+Why: Their different pictures of life without government drive their different views of authority.

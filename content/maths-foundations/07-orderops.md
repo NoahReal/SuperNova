@@ -4,45 +4,78 @@ title: The order of operations
 unit: signed
 visuals: array:2x5 | links
 builds_on: mult
+sources: Order of operations, Wikipedia => https://en.wikipedia.org/wiki/Order_of_operations ;; Fahrenheit, Wikipedia => https://en.wikipedia.org/wiki/Fahrenheit
 ---
 
 ## Why it matters
 
-Without an agreed order, 2 + 3 × 4 could mean 20 or 14. The order of operations makes every expression mean one thing, which calculators, spreadsheets and code all rely on.
+In this lesson: BEDMAS, brackets first, left-to-right ties and using brackets to say what you mean.
+
+A string like 3 + 4 × 2 has only one correct answer, but only if everyone agrees on what to do first. That agreement is the order of operations. Calculators, spreadsheets and programming languages all follow it, so if you type a formula without knowing the rules, you can get a confident, wrong answer.
 
 ## The basic idea
 
-Work in this order: brackets first, then exponents, then multiplication and division from left to right, then addition and subtraction from left to right. It is often remembered as BEDMAS or PEMDAS. So 2 + 3 × 4 = 2 + 12 = 14.
+Do the operations in this order: brackets first, then exponents, then multiplication and division, then addition and subtraction. In Canada the memory aid is BEDMAS; in the United States it is PEMDAS, with P for parentheses.
+
+The catch is that multiplication and division are partners of equal rank, and so are addition and subtraction. Between partners, you simply work from left to right. BEDMAS does not mean division always comes before multiplication.
 
 ## How it works
 
-Worked example: 18 ÷ (5 − 2) + 4². Brackets: 5 − 2 = 3. Exponents: 4² = 16. Division: 18 ÷ 3 = 6. Addition: 6 + 16 = 22.
+3 + 4 × 2: multiplication comes before addition, so 4 × 2 = 8, then 3 + 8 = 11. If you want the addition first, you must write brackets: (3 + 4) × 2 = 14.
 
-## Going deeper
+A longer one: 20 − 12 ÷ 4 + 2³. Exponent first: 2³ = 8. Then the division: 12 ÷ 4 = 3. Now only addition and subtraction remain, so go left to right: 20 − 3 = 17, then 17 + 8 = 25.
 
-Multiplication and division are equal partners, so you do them left to right, and the same for addition and subtraction: 12 ÷ 3 × 2 = 4 × 2 = 8, not 12 ÷ 6. Brackets let you override the order whenever you need to, which is why formulas are full of them.
+A left-to-right tie: 18 ÷ 3 × 2. Division comes first only because it is on the left: 18 ÷ 3 = 6, then 6 × 2 = 12. Doing the multiplication first would wrongly give 3.
 
-## Common mistakes
+Example: To change a Fahrenheit temperature to Celsius you subtract 32, then multiply by 5 and divide by 9. Water boils at 212 °F, and written with brackets the calculation is (212 − 32) × 5 ÷ 9 = 180 × 5 ÷ 9 = 100 °C, which is right. Type it without the brackets, as 212 − 32 × 5 ÷ 9, and a calculator correctly follows BEDMAS: 32 × 5 ÷ 9 is about 17.8, so you get about 194.2. Same numbers, same operations, a nonsense answer, because the brackets were missing.
 
-Doing all multiplication before any division (or all addition before subtraction) instead of left to right. Typing an expression into a calculator without brackets when the order matters, such as (3 + 5) ÷ 2.
+This is why the puzzle "8 ÷ 2(2 + 2)" goes viral online every few years: it can be read as 16 or as 1, because writing 2(2 + 2) with no sign blurs which operation is meant. Mathematicians avoid that by adding brackets.
+
+## Watch out for
+
+The most common mistake is reading BEDMAS as six separate steps, so that every division happens before every multiplication, or every addition before every subtraction. In 10 − 2 × 3 + 1, do the multiplication, then work left to right: 10 − 6 = 4, then 4 + 1 = 5, not 10 − 7 = 3.
 
 ## Questions
-Type: gen
-Q: Order of operations
-Gen: order-ops
 
 Type: short
-Q: What is 2 + 3 × 4?
-A: 14
-Choices: 20 ; 24
-Why: Multiplication comes before addition: 3 × 4 = 12, then 2 + 12 = 14.
+Q: What is 3 + 4 × 2?
+A: 11
+Choices: 14 ; 9 ; 24
+Why: Multiplication comes before addition: 4 × 2 = 8, then 3 + 8 = 11.
 
 Type: short
-Q: What is 12 ÷ 3 × 2?
-A: 8
-Choices: 2 ; 6
-Why: Division and multiplication are done left to right: 12 ÷ 3 = 4, then 4 × 2 = 8.
+Q: What does the E stand for in BEDMAS?
+A: Exponents
+Also: exponent ; powers
+Choices: Equals ; Estimates ; Every operation
+Why: BEDMAS is brackets, exponents, division and multiplication, then addition and subtraction.
 
-Type: explain
-Q: In your own words, explain the order of operations: what it means and how you do it.
-Model: Work in this order: brackets first, then exponents, then multiplication and division from left to right, then addition and subtraction from left to right. It is often remembered as BEDMAS or PEMDAS. So 2 + 3 × 4 = 2 + 12 = 14.
+Type: short
+Q: What is 20 − 12 ÷ 4 + 2³?
+A: 25
+Choices: 10 ; 9 ; 13
+Why: 2³ = 8 and 12 ÷ 4 = 3, then left to right: 20 − 3 + 8 = 25.
+
+Type: short
+Q: What is 18 ÷ 3 × 2?
+A: 12
+Choices: 3 ; 9 ; 36
+Why: Division and multiplication tie, so work left to right: 18 ÷ 3 = 6, then 6 × 2 = 12.
+
+Type: short
+Q: What is 10 − 2 × 3 + 1?
+A: 5
+Choices: 3 ; 25 ; 7
+Why: 2 × 3 = 6, then left to right: 10 − 6 + 1 = 5.
+
+Type: short
+Q: Which expression correctly changes 212 °F to Celsius?
+A: (212 − 32) × 5 ÷ 9
+Choices: 212 − 32 × 5 ÷ 9 ; 212 − (32 × 5) ÷ 9 ; 212 × 5 − 32 ÷ 9
+Why: The subtraction must happen first, so it needs brackets; the result is 100 °C.
+
+Type: short
+Q: What is 5 × (6 − 2)²?
+A: 80
+Choices: 400 ; 30 ; 160
+Why: Brackets give 4, the exponent gives 16, and 5 × 16 = 80.
