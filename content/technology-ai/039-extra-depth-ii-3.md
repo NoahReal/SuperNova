@@ -28,7 +28,7 @@ Your phone juggles several radios, a chemical battery and remote servers every m
 
 **Encryption** comes in two levels. With encryption in transit, your message is scrambled between you and the company's server, but the company holds the keys and can read it there. With **end-to-end encryption**, only the sender's and recipient's devices hold the keys, so even the service provider can't read the content. Signal and WhatsApp use end-to-end encryption by default for messages.
 
-Example: Apple says an iPhone 14 battery is designed to keep 80% of its original capacity after 500 complete charge cycles, and iPhone 15 and later models after 1,000 cycles in lab tests. A complete cycle is using 100% of capacity, even if spread over several charges. If you use one full cycle a day, 500 cycles is 500 ÷ 365, about 1.4 years. A 4,000 mAh battery at 80% holds 4,000 × 0.8 = 3,200 mAh, so you'd lose about a fifth of your daily battery life. Avoiding heat and long stretches at full charge slows the decline.
+Example: Apple says an iPhone 14 battery is designed to keep 80% of its original capacity after 500 complete charge cycles, and iPhone 15 models after 1,000 cycles, both under ideal conditions. A complete cycle is using 100% of capacity, even if spread over several charges. If you use one full cycle a day, 500 cycles is 500 ÷ 365, about 1.4 years. A 4,000 mAh battery at 80% holds 4,000 × 0.8 = 3,200 mAh, so you'd lose about a fifth of your daily battery life. Avoiding heat and long stretches at full charge slows the decline.
 
 ## Watch out for
 

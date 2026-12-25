@@ -1,85 +1,81 @@
 ---
 id: math-numbers-everyday-lo-1
-title: Order of operations (PEMDAS /…, Percentages are reversible and Percentage change asymmetry
+title: Order of operations, percentages, averages and base rates
 unit: math-numbers-everyday-lo
 visuals: photo:Fraction | links
 photo_from: core-general-knowledge-250/math-numbers-everyday-lo-1
+sources: Order of operations, Wikipedia => https://en.wikipedia.org/wiki/Order_of_operations ;; Base rate fallacy, Wikipedia => https://en.wikipedia.org/wiki/Base_rate_fallacy ;; United States bear market of 2007–2009, Wikipedia => https://en.wikipedia.org/wiki/United_States_bear_market_of_2007%E2%80%932009 ;; Median, Wikipedia => https://en.wikipedia.org/wiki/Median
 ---
 
 ## Why it matters
 
-In this lesson: Order of operations (PEMDAS / BODMAS), Percentages are reversible, Percentage change asymmetry, Rule of 72 (core), Fractions, decimals, and percentages, Mean vs. median, Correlation ≠ causation and Base rate fallacy (core).
+In this lesson: Order of operations (PEMDAS / BODMAS), Percentages are reversible, Percentage change asymmetry, Mean vs. median and Base rate fallacy.
 
-A 250-item foundation of everyday knowledge across seven themes: earth, science, numbers and logic, civics and money, health and safety, communication and media literacy, and culture and practical life.
+These are the small number skills that decide whether you read a news story, a pay stub or a medical result correctly. Most mistakes with numbers in daily life are not hard maths gone wrong. They are easy maths done in the wrong order or read the wrong way.
 
 ## The basic idea
 
-Explain: Order of operations (PEMDAS / BODMAS). Parentheses/brackets, exponents/orders, multiplication/division (left to right), addition/subtraction (left to right).
+Numbers only mean something when you know what they are measured against.
 
-Explain: Percentages are reversible. 8% of 50 equals 50% of 8 (4).
+Order of operations is the agreed order for working out an expression: brackets, then exponents, then multiplication and division from left to right, then addition and subtraction from left to right. In Canada and the UK it is often taught as BEDMAS or BODMAS; in the US, PEMDAS. So 6 + 4 × 2 is 14, not 20.
 
-Explain: Percentage change asymmetry. A 50% drop followed by a 50% gain does not return to start (100 → 50 → 75).
+Percentages always need a base. A useful trick: x% of y equals y% of x, so 8% of 50 is the same as 50% of 8, which is 4. But a percentage change depends on the starting value, which is why a drop and an equal rise do not cancel. Fall 50% from 100 and you have 50; rise 50% from there and you only reach 75. Keep the common equivalents handy: 1/2 = 0.5 = 50%, 1/4 = 25%, 1/5 = 20%, 1/8 = 12.5%, 1/3 is about 33.3%.
 
-Explain: Rule of 72. Divide 72 by an annual growth/interest rate to estimate how many years it takes for a value to double.
+## How it works
 
-Explain: Fractions, decimals, and percentages. Know common equivalents (1/2 = 0.5 = 50%, 1/4 = 0.25 = 25%, 1/5 = 0.2 = 20%, 1/8 = 0.125 = 12.5%, 1/3 ≈ 33.3%).
+The mean is the total divided by the count. The median is the middle value when you line the numbers up. One huge value drags the mean but barely moves the median, which is why incomes and house prices are usually reported as medians. Five salaries of $40,000, $45,000, $50,000, $55,000 and $1,000,000 have a median of $50,000 but a mean of $238,000.
 
-Explain: Mean vs. median. Mean is the arithmetic average; median is the middle value and resists distortion by extreme outliers.
+The base rate fallacy is forgetting how common something was to begin with. Say a test is 99% accurate and the condition affects 1 person in 1,000. Test 100,000 people: 100 have it and about 99 test positive. Of the 99,900 who don't, 1% (999 people) also test positive. So a positive result means only about 99 out of 1,098, roughly 9%, actually have it.
 
-Explain: Correlation ≠ causation. Two variables moving together doesn't prove one causes the other without ruling out confounders or reverse causation.
+Example: The S&P 500 stock index closed at 1,565 on October 9, 2007, then fell to 677 on March 9, 2009, a drop of about 57%. To get back, it needed to rise 1,565 ÷ 677 ≈ 2.31 times, a gain of about 131%. It did not pass its old closing high until March 2013.
 
-Explain: Base rate fallacy. Ignore prior probabilities at your peril—a high-accuracy test on a rare condition still yields many false positives.
+## Watch out for
+
+Mixing up percent and percentage points. If a rate goes from 4% to 6%, it rose 2 percentage points, but it rose 50% (2 is half of 4). Headlines use whichever sounds bigger, so check which one you are reading.
 
 ## Questions
 
-Type: recall
-Q: Explain: Order of operations (PEMDAS / BODMAS).
-A: Parentheses/brackets, exponents/orders, multiplication/division (left to right), addition/subtraction (left to right).
-Choices: Surveys are estimates with uncertainty, a small sample or non-random poll can be far wider off than advertised. ; Over-relying on the first number or piece of information encountered when estimating or negotiating.
+Type: short
+Q: What is 6 + 4 × 2?
+A: 14
+Choices: 20 ; 16 ; 12
+Why: Multiplication comes before addition, so 4 × 2 = 8, then 6 + 8 = 14.
 
-Type: recall
-Q: Explain: Percentages are reversible.
-A: 8% of 50 equals 50% of 8 (4).
-Choices: In a right triangle, a² + b² = c², where c is the hypotenuse. ; kilo- (10³), mega- (10⁶), giga- (10⁹), milli- (10⁻³), micro- (10⁻⁶), nano- (10⁻⁹).
+Type: short
+Q: Using the reversal trick, what is 4% of 25?
+A: 1
+Choices: 4 ; 0.25 ; 10
+Why: 4% of 25 equals 25% of 4, and a quarter of 4 is 1.
 
-Type: recall
-Q: Explain: Percentage change asymmetry.
-A: A 50% drop followed by a 50% gain does not return to start (100 → 50 → 75).
-Choices: In a right triangle, a² + b² = c², where c is the hypotenuse. ; Compactly expresses very large or small numbers as a × 10ⁿ (e.g., 1,000,000 = 1 × 10⁶).
+Type: short
+Q: A $100 stock falls 50%, then rises 50%. What is it worth now?
+A: $75
+Also: 75
+Choices: $100 ; $50 ; $125
+Why: The 50% rise is taken on $50, not $100, so it adds only $25.
 
-Type: recall
-Q: Explain: Rule of 72.
-A: Divide 72 by an annual growth/interest rate to estimate how many years it takes for a value to double.
-Choices: In a right triangle, a² + b² = c², where c is the hypotenuse. ; Multiply each outcome by its probability and sum them, guides smart risk decisions over repeated trials.
+Type: short
+Q: Which average is better for describing typical household income in a town with a few billionaires?
+A: The median
+Also: median
+Choices: The mean ; The mode ; The range
+Why: The median ignores how extreme the top values are, so a few billionaires cannot drag it up.
 
-Type: recall
-Q: Explain: Fractions, decimals, and percentages.
-A: Know common equivalents (1/2 = 0.5 = 50%, 1/4 = 0.25 = 25%, 1/5 = 0.2 = 20%, 1/8 = 0.125 = 12.5%, 1/3 ≈ 33.3%).
-Choices: Divide 72 by an annual growth/interest rate to estimate how many years it takes for a value to double. ; Surveys are estimates with uncertainty, a small sample or non-random poll can be far wider off than advertised.
+Type: short
+Q: An interest rate rises from 4% to 6%. By how many percentage points did it rise?
+A: 2
+Also: 2 percentage points ; two
+Choices: 50 ; 6 ; 1.5
+Why: Percentage points are the plain difference between two percentages; 50% is the relative change.
 
-Type: recall
-Q: Explain: Mean vs. median.
-A: Mean is the arithmetic average, median is the middle value and resists distortion by extreme outliers.
-Choices: Drawing conclusions only from "winners" or survivors while overlooking failures that dropped out of view. ; Compound interest earns interest on prior interest, creating exponential growth over time.
-
-Type: recall
-Q: Explain: Correlation ≠ causation.
-A: Two variables moving together doesn't prove one causes the other without ruling out confounders or reverse causation.
-Choices: Compactly expresses very large or small numbers as a × 10ⁿ (e.g., 1,000,000 = 1 × 10⁶). ; As sample size or number of trials grows, the sample average converges closer to the true expected value.
-
-Type: recall
-Q: Explain: Base rate fallacy.
-A: Ignore prior probabilities at your peril—a high-accuracy test on a rare condition still yields many false positives.
-Choices: In a right triangle, a² + b² = c², where c is the hypotenuse. ; Two variables moving together doesn't prove one causes the other without ruling out confounders or reverse causation.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Order of operations (PEMDAS / BODMAS), Percentages are reversible, Percentage change asymmetry, Rule of 72 (core)).
-Model: Explain: Order of operations (PEMDAS / BODMAS). Parentheses/brackets, exponents/orders, multiplication/division (left to right), addition/subtraction (left to right). Explain: Percentages are reversible. 8% of 50 equals 50% of 8 (4). Explain: Percentage change asymmetry. A 50% drop followed by a 50% gain does not return to start (100 → 50 → 75).
+Type: short
+Q: What fraction is 12.5%?
+A: 1/8
+Also: one eighth ; 1 / 8
+Choices: 1/5 ; 1/6 ; 1/12
+Why: One eighth is 0.125, which is 12.5%.
 
 Type: explain
-Q: Compare Order of operations (PEMDAS / BODMAS) and Percentages are reversible. What is each one, and what is the key difference between them?
-Model: Explain: Order of operations (PEMDAS / BODMAS). Parentheses/brackets, exponents/orders, multiplication/division (left to right), addition/subtraction (left to right). Explain: Percentages are reversible. 8% of 50 equals 50% of 8 (4).
-
-Type: explain
-Q: Compare Percentage change asymmetry and Rule of 72 (core). What is each one, and what is the key difference between them?
-Model: Explain: Percentage change asymmetry. A 50% drop followed by a 50% gain does not return to start (100 → 50 → 75). Explain: Rule of 72. Divide 72 by an annual growth/interest rate to estimate how many years it takes for a value to double.
+Q: A test for a rare disease is 99% accurate, yet most people who test positive do not have the disease. How can both be true?
+Model: When a condition is rare, the healthy group is enormous, so even a small false-positive rate produces more wrong positives than there are true cases. With 1 case per 1,000 people, about 999 healthy people in 100,000 test positive against only 99 real cases. The accuracy figure is real, but the base rate decides what a positive result means.
+Why: You have to weigh any test result against how common the condition was before the test.

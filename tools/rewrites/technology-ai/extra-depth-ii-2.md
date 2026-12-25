@@ -11,7 +11,7 @@ When a giant service goes down, the cause is usually not a broken server but a m
 
 ## The basic idea
 
-The **internet** is a network of about 100,000 independently run networks that agree to pass traffic using the TCP/IP rules. The **web** is one application running over it, using HTTP to fetch pages; email, gaming and video calls are others.
+The **internet** is a network of tens of thousands of independently run networks that agree to pass traffic using the TCP/IP rules. The **web** is one application running over it, using HTTP to fetch pages; email, gaming and video calls are others.
 
 Every device needs an **IP address**. Your home has one public address from your provider, and your router hands out private addresses (often starting 192.168) to your devices, translating between them with **NAT** (network address translation). That's one reason the world hasn't completely run out of IPv4 addresses.
 

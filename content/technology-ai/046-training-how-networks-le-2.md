@@ -1,116 +1,76 @@
 ---
 id: training-how-networks-le-2
-title: Overfitting, Underfitting and Regularization (L2 / weight decay)
+title: Overfitting, regularisation and keeping training stable
 unit: training-how-networks-le
 visuals: photo:Overfitting | links
 builds_on: training-how-networks-le-1
 photo_from: neural-networks-deep-learning/training-how-networks-le-2
+sources: Overfitting, Wikipedia => https://en.wikipedia.org/wiki/Overfitting ;; Vanishing gradient problem, Wikipedia => https://en.wikipedia.org/wiki/Vanishing_gradient_problem ;; Dilution (neural networks), Wikipedia => https://en.wikipedia.org/wiki/Dilution_(neural_networks) ;; Batch normalization, Wikipedia => https://en.wikipedia.org/wiki/Batch_normalization
 ---
 
 ## Why it matters
 
-In this lesson: Overfitting, Underfitting, Regularization (L2 / weight decay), Dropout, Vanishing and exploding gradients, Batch normalization and Early stopping.
+In this lesson: overfitting, underfitting, L2 regularisation, dropout, vanishing and exploding gradients, batch normalisation and early stopping.
+
+A model that scores perfectly on its training data can still be useless in the real world. Most of the craft of deep learning is not making networks bigger but making them generalise to new data and train without falling apart.
 
 ## The basic idea
 
-What is overfitting? The model memorises the training data, noise included, and does worse on new data.
-
-What is underfitting? The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data.
-
-How does L2 regularization reduce overfitting? It adds a penalty for large weights, pushing the model toward simpler, smoother functions.
-
-What is dropout? Randomly switching off a share of neurons on each training step.
-
-Why can deep networks be hard to train? Gradients can shrink to near zero or blow up as they are multiplied back through many layers.
-
-What does batch normalization do? It rescales each layer's inputs to a steady mean and spread during training.
-
-What is early stopping? Halting training when the validation loss stops improving.
+**Overfitting** is memorising: the model learns the training data, noise and quirks included, and does worse on new data. You spot it when training loss keeps falling while validation loss, measured on held-out examples, starts rising. **Underfitting** is the opposite: the model is too simple or trained too briefly, so it does badly even on training data. The fixes point in opposite directions: overfitting needs restraint, underfitting needs a bigger model or longer training.
 
 ## How it works
 
-Overfitting: You see it when training loss keeps falling while validation loss starts rising.
+Several tools fight overfitting. **L2 regularisation**, also called weight decay, adds a penalty for large weights: loss = error + λ × (sum of squared weights). Big weights must earn their place, which pushes the model toward smoother, simpler functions. Set λ too high and you cause underfitting. **Dropout** randomly switches off a share of neurons, often half, on each training step, so the network can't lean on any single neuron and learns redundant, sturdier features. It's turned off when the model is used. **Early stopping** halts training when validation loss stops improving and keeps the best weights; a "patience" setting decides how long to wait.
 
-Underfitting: High error on both training and validation data is the sign.
+Deep networks also have a stability problem. During backpropagation, gradients are multiplied through every layer. Multiply by numbers below 1 again and again and they **vanish**, so early layers stop learning; multiply by numbers above 1 and they **explode**. Fixes include ReLU activations, careful starting weights, residual connections and gradient clipping. **Batch normalisation**, introduced in 2015, rescales each layer's inputs to a steady mean and spread, keeping numbers healthy and allowing faster training; transformers use a cousin called layer normalisation.
 
-Regularization (L2 / weight decay): The loss becomes error + λ × (sum of squared weights), so big weights have to earn their keep.
-
-Dropout: The network can't rely on any single neuron, so it learns redundant, more robust features. Dropout is turned off at test time.
-
-Vanishing and exploding gradients: Repeatedly multiplying by numbers below 1 shrinks them; above 1, they explode.
-
-Batch normalization: This keeps the numbers in a healthy range, allowing higher learning rates and faster, steadier training.
-
-Early stopping: You keep the weights from the best validation point, before the model starts memorising.
+Example: The sigmoid activation's slope is at most 0.25. Backpropagate through 10 sigmoid layers and the gradient can shrink by 0.25 multiplied by itself 10 times: 0.25¹⁰ ≈ 0.00000095, less than one millionth. The first layers barely change, however long you train. Now the other way: if each layer multiplies the gradient by 1.1, after 50 layers it grows by 1.1⁵⁰ ≈ 117 times, enough to make weights jump wildly. ReLU's slope is exactly 1 for positive inputs, which is a big reason it replaced sigmoid in hidden layers.
 
 ## Watch out for
 
-Overfitting: Fixes include more data, regularisation, dropout, data augmentation and early stopping.
-
-Underfitting: Fixes are a bigger model, better features or longer training, at a higher compute cost.
-
-Regularization (L2 / weight decay): Too strong a penalty causes underfitting; λ has to be tuned.
-
-Dropout: It slows convergence, and it's less useful in some modern architectures.
-
-Vanishing and exploding gradients: Fixed by ReLU, careful weight initialisation, batch or layer normalisation, residual connections and gradient clipping.
-
-Batch normalization: It behaves differently in training and inference, and it struggles with very small batches; transformers use layer norm instead.
-
-Early stopping: Stopping too early can leave easy gains on the table; a 'patience' setting balances this.
+More training isn't always better. Past a certain point, extra epochs only improve the training score while the model gets worse on new data. Always judge a model on data it hasn't trained on, and keep a final test set you never use for decisions.
 
 ## Questions
 
-Type: recall
-Q: What is overfitting?
-A: The model memorises the training data, noise included, and does worse on new data.
-Choices: A batch is a chunk of examples, an iteration is one update on one batch, and an epoch is one full pass over the training data. ; Gradients can shrink to near zero or blow up as they are multiplied back through many layers.
-Why: You see it when training loss keeps falling while validation loss starts rising. Fixes include more data, regularisation, dropout, data augmentation and early stopping.
+Type: short
+Q: Training loss keeps falling while validation loss starts rising. What is happening?
+A: Overfitting
+Choices: Underfitting ; Vanishing gradients ; Early stopping
+Why: The model is memorising training examples instead of learning general patterns.
 
-Type: recall
-Q: What is underfitting?
-A: The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data.
-Choices: It adds a penalty for large weights, pushing the model toward simpler, smoother functions. ; Halting training when the validation loss stops improving.
-Why: High error on both training and validation data is the sign. Fixes are a bigger model, better features or longer training, at a higher compute cost.
+Type: short
+Q: A model scores badly on both training and validation data. What is the likely problem?
+A: Underfitting
+Choices: Overfitting ; Too much dropout at test time ; Data leakage
+Why: It's too simple or undertrained to capture the pattern at all.
 
-Type: recall
-Q: How does L2 regularization reduce overfitting?
-A: It adds a penalty for large weights, pushing the model toward simpler, smoother functions.
-Choices: The model memorises the training data, noise included, and does worse on new data. ; How big a step the optimiser takes on each update.
-Why: The loss becomes error + λ × (sum of squared weights), so big weights have to earn their keep. Too strong a penalty causes underfitting, λ has to be tuned.
+Type: short
+Q: What does L2 regularisation add to the loss?
+A: A penalty based on the sum of squared weights
+Choices: A bonus for using more layers ; Random noise in the labels ; The number of training examples
+Why: Penalising big weights pushes the model toward simpler, smoother functions.
 
-Type: recall
-Q: What is dropout?
-A: Randomly switching off a share of neurons on each training step.
-Choices: Momentum plus a separate, adaptive learning rate for each parameter. ; How big a step the optimiser takes on each update.
-Why: The network can't rely on any single neuron, so it learns redundant, more robust features. Dropout is turned off at test time. It slows convergence, and it's less useful in some modern architectures.
+Type: short
+Q: When is dropout turned off?
+A: When the model is used after training
+Also: at test time ; during inference
+Choices: During the first epoch ; Only on the output layer ; Whenever the loss rises
+Why: All neurons work together at inference; dropout is only a training aid.
 
-Type: recall
-Q: Why can deep networks be hard to train?
-A: Gradients can shrink to near zero or blow up as they are multiplied back through many layers.
-Choices: The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data. ; The algorithm that works out how much each weight contributed to the error, using the chain rule from calculus.
-Why: Repeatedly multiplying by numbers below 1 shrinks them, above 1, they explode. Fixed by ReLU, careful weight initialisation, batch or layer normalisation, residual connections and gradient clipping.
+Type: short
+Q: If a gradient shrinks by 0.25 at each of 10 layers, roughly what fraction is left?
+A: Less than one millionth
+Also: about 0.00000095
+Choices: About one quarter ; About one tenth ; About one thousandth
+Why: 0.25¹⁰ ≈ 0.00000095.
 
-Type: recall
-Q: What does batch normalization do?
-A: It rescales each layer's inputs to a steady mean and spread during training.
-Choices: How big a step the optimiser takes on each update. ; A batch is a chunk of examples, an iteration is one update on one batch, and an epoch is one full pass over the training data.
-Why: This keeps the numbers in a healthy range, allowing higher learning rates and faster, steadier training. It behaves differently in training and inference, and it struggles with very small batches, transformers use layer norm instead.
-
-Type: recall
-Q: What is early stopping?
-A: Halting training when the validation loss stops improving.
-Choices: It adds a penalty for large weights, pushing the model toward simpler, smoother functions. ; It rescales each layer's inputs to a steady mean and spread during training.
-Why: You keep the weights from the best validation point, before the model starts memorising. Stopping too early can leave easy gains on the table, a 'patience' setting balances this.
+Type: short
+Q: What does early stopping keep?
+A: The weights from the best validation point
+Choices: The weights from the final epoch ; The weights from the first epoch ; Only the biases
+Why: It saves the model before it starts memorising the training data.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Overfitting, Underfitting, Regularization (L2 / weight decay), Dropout).
-Model: What is overfitting? The model memorises the training data, noise included, and does worse on new data. What is underfitting? The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data. How does L2 regularization reduce overfitting? It adds a penalty for large weights, pushing the model toward simpler, smoother functions.
-
-Type: explain
-Q: Compare Overfitting and Underfitting. What is each one, and what is the key difference between them?
-Model: What is overfitting? The model memorises the training data, noise included, and does worse on new data. What is underfitting? The model is too simple or too briefly trained to capture the pattern, so it does badly even on training data.
-
-Type: explain
-Q: Compare Regularization (L2 / weight decay) and Dropout. What is each one, and what is the key difference between them?
-Model: How does L2 regularization reduce overfitting? It adds a penalty for large weights, pushing the model toward simpler, smoother functions. What is dropout? Randomly switching off a share of neurons on each training step.
+Q: Why does dropout make a network generalise better?
+Model: Because random neurons vanish on each training step, no single neuron can be relied on, so the network spreads what it learns across many units and builds redundant features. This stops neurons from co-adapting to quirks of the training data, acting a bit like training many smaller networks and averaging them.
+Why: Forcing redundancy produces features that hold up on new data.

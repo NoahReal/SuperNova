@@ -1,103 +1,79 @@
 ---
 id: architectures-1
-title: Convolutional neural network (CNN), Convolution and filters and Pooling
+title: CNNs, RNNs, LSTMs and the start of attention
 unit: architectures
 visuals: photo:Convolution | links
 photo_from: neural-networks-deep-learning/architectures-1
+sources: Convolutional neural network, Wikipedia => https://en.wikipedia.org/wiki/Convolutional_neural_network ;; Long short-term memory, Wikipedia => https://en.wikipedia.org/wiki/Long_short-term_memory ;; Recurrent neural network, Wikipedia => https://en.wikipedia.org/wiki/Recurrent_neural_network ;; Attention (machine learning), Wikipedia => https://en.wikipedia.org/wiki/Attention_(machine_learning)
 ---
 
 ## Why it matters
 
-In this lesson: Convolutional neural network (CNN), Convolution and filters, Pooling, Recurrent neural network (RNN), LSTM and Attention mechanism.
+In this lesson: convolutional neural networks, convolution and filters, pooling, recurrent neural networks, LSTMs and the attention mechanism.
+
+Plain fully connected networks ignore the shape of their data. The big leaps in AI came from designs built around structure: grids for images and sequences for language. Knowing them explains why your phone recognises faces and why chatbots switched to transformers.
 
 ## The basic idea
 
-Why are CNNs good at images? They slide small learned filters across the image, detecting local patterns wherever they appear.
+A **convolutional neural network (CNN)** slides small learned **filters** across an image. A filter is a tiny grid of weights, often 3 × 3. At each position it takes the dot product with the patch of pixels underneath, producing a feature map that shows where its pattern appears. Because the same filter is reused everywhere, a CNN detects a pattern wherever it shows up, with far fewer weights. Early layers find edges, middle layers textures and shapes, and deep layers whole objects.
 
-What does a convolutional filter do? A small grid of weights is slid over the input, producing a map of where its pattern appears.
-
-What is pooling in a CNN? Shrinking a feature map by summarising small regions, for example taking the max of each 2×2 block.
-
-How does an RNN handle sequences? It processes items one at a time, carrying a hidden state that acts as memory of what came before.
-
-What problem did LSTMs solve? Long Short-Term Memory networks use gates to keep information over long sequences.
-
-What is attention? A way for each position to look at every other position and weigh how relevant it is.
+**Pooling** shrinks a feature map by summarising small regions, for example keeping the largest value in each 2 × 2 block. It cuts computation and makes the network less sensitive to small shifts, at the cost of losing exact positions.
 
 ## How it works
 
-Convolutional neural network (CNN): Early layers find edges, middle layers find textures and shapes, and deep layers find objects. Weights are shared across positions.
+For sequences like text or audio, a **recurrent neural network (RNN)** reads one item at a time and carries a hidden state, a memory of what came before, applying the same weights at every step. RNNs are slow because steps can't run in parallel, and vanishing gradients make them forget long-range context.
 
-Convolution and filters: Each position gets the dot product of the filter with the patch underneath it.
+**LSTMs** (long short-term memory networks), introduced by Sepp Hochreiter and Jürgen Schmidhuber in 1997, add a cell state that carries memory forward and three gates (input, forget and output) that decide what to store, drop and reveal. They powered speech recognition and translation through the 2010s.
 
-Pooling: It cuts computation and makes the network less sensitive to small shifts.
+**Attention**, added to translation models in 2014, lets each position look directly at every other position and weigh how relevant it is. Queries are compared with keys to get weights that mix the values: softmax(QKᵀ/√d)·V. Its cost grows with the square of the sequence length.
 
-Recurrent neural network (RNN): The same weights are applied at every step, updating the state with each new input.
-
-LSTM: Input, forget and output gates decide what to store, drop and reveal from a cell state that carries memory forward.
-
-Attention mechanism: Queries are compared with keys to get weights, which then mix the values: softmax(QKᵀ/√d)·V.
+Example: Feed a 28 × 28 handwritten digit into a CNN layer with a 3 × 3 filter, stride 1 and no padding. The filter fits in 28 − 3 + 1 = 26 positions across and down, so the feature map is 26 × 26. A 2 × 2 max pool then halves each side to 13 × 13; a block holding 1, 3, 2 and 5 becomes just 5. The filter itself has only 3 × 3 = 9 weights plus 1 bias, 10 parameters, whether the image is 28 pixels wide or 2,800. A fully connected layer would need a separate weight for every pixel and every neuron.
 
 ## Watch out for
 
-Convolutional neural network (CNN): They're built around local patterns; vision transformers now rival them when there's a lot of data.
-
-Convolution and filters: Filter size, stride and padding all change the output size and what the layer can see.
-
-Pooling: It throws away exact positions, which can hurt tasks that need precise locations.
-
-Recurrent neural network (RNN): It's slow, because steps can't run in parallel, and it forgets long-range context due to vanishing gradients.
-
-LSTM: They are heavier and still sequential; transformers have largely replaced them for language.
-
-Attention mechanism: Cost grows with the square of sequence length, which makes very long contexts expensive.
+CNNs aren't automatically best for images anymore. Vision transformers, which split an image into patches and use attention, now match or beat CNNs when trained on very large data sets. CNNs still shine with less data and on small devices, because their built-in assumptions do some of the learning for them.
 
 ## Questions
 
-Type: recall
-Q: Why are CNNs good at images?
-A: They slide small learned filters across the image, detecting local patterns wherever they appear.
-Choices: Long Short-Term Memory networks use gates to keep information over long sequences. ; They learn to reverse a gradual noising process, turning pure noise into an image step by step.
-Why: Early layers find edges, middle layers find textures and shapes, and deep layers find objects. Weights are shared across positions. They're built around local patterns, vision transformers now rival them when there's a lot of data.
+Type: short
+Q: Why are CNNs good at recognising images?
+A: They slide shared filters to find local patterns anywhere in the image
+Choices: They read pixels one at a time in order ; They connect every pixel to every neuron ; They store every training image
+Why: Reusing filters everywhere means a pattern is recognised wherever it appears.
 
-Type: recall
-Q: What does a convolutional filter do?
-A: A small grid of weights is slid over the input, producing a map of where its pattern appears.
-Choices: Long Short-Term Memory networks use gates to keep information over long sequences. ; An architecture built on self-attention instead of recurrence, introduced in 'Attention Is All You Need' (2017).
-Why: Each position gets the dot product of the filter with the patch underneath it. Filter size, stride and padding all change the output size and what the layer can see.
+Type: short
+Q: What does a 2 × 2 max pool output for a block holding 1, 3, 2 and 5?
+A: 5
+Choices: 11 ; 2.75 ; 1
+Why: Max pooling keeps the largest value in each block.
 
-Type: recall
-Q: What is pooling in a CNN?
-A: Shrinking a feature map by summarising small regions, for example taking the max of each 2×2 block.
-Choices: To compress input into a small code and then rebuild the input from it. ; Adding a layer's input straight to its output, so the layer only learns the change.
-Why: It cuts computation and makes the network less sensitive to small shifts. It throws away exact positions, which can hurt tasks that need precise locations.
+Type: short
+Q: A 28 × 28 image goes through a 3 × 3 filter with stride 1 and no padding. What size is the feature map?
+A: 26 × 26
+Also: 26 by 26 ; 26x26
+Choices: 28 × 28 ; 25 × 25 ; 9 × 9
+Why: The filter fits in 28 − 3 + 1 = 26 positions in each direction.
 
-Type: recall
-Q: How does an RNN handle sequences?
-A: It processes items one at a time, carrying a hidden state that acts as memory of what came before.
-Choices: A generator makes fakes and a discriminator tries to spot them, and each improves by competing. ; They learn to reverse a gradual noising process, turning pure noise into an image step by step.
-Why: The same weights are applied at every step, updating the state with each new input. It's slow, because steps can't run in parallel, and it forgets long-range context due to vanishing gradients.
+Type: short
+Q: Why are RNNs slow to train?
+A: Their steps run one after another and can't be done in parallel
+Choices: They have no weights ; They only work on images ; They need a new network for every word
+Why: Each step depends on the hidden state from the step before.
 
-Type: recall
-Q: What problem did LSTMs solve?
-A: Long Short-Term Memory networks use gates to keep information over long sequences.
-Choices: A learned vector of numbers that represents something, such as a word, image or user. ; A small grid of weights is slid over the input, producing a map of where its pattern appears.
-Why: Input, forget and output gates decide what to store, drop and reveal from a cell state that carries memory forward. They are heavier and still sequential, transformers have largely replaced them for language.
+Type: short
+Q: Which three gates does an LSTM use?
+A: Input, forget and output
+Choices: Start, stop and pause ; Read, write and delete ; Query, key and value
+Why: The gates control what the cell state stores, drops and reveals.
 
-Type: recall
-Q: What is attention?
-A: A way for each position to look at every other position and weigh how relevant it is.
-Choices: Shrinking a feature map by summarising small regions, for example taking the max of each 2×2 block. ; A generator makes fakes and a discriminator tries to spot them, and each improves by competing.
-Why: Queries are compared with keys to get weights, which then mix the values: softmax(QKᵀ/√d)·V. Cost grows with the square of sequence length, which makes very long contexts expensive.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Convolutional neural network (CNN), Convolution and filters, Pooling, Recurrent neural network (RNN)).
-Model: Why are CNNs good at images? They slide small learned filters across the image, detecting local patterns wherever they appear. What does a convolutional filter do? A small grid of weights is slid over the input, producing a map of where its pattern appears. What is pooling in a CNN? Shrinking a feature map by summarising small regions, for example taking the max of each 2×2 block.
+Type: short
+Q: How does the cost of attention grow with sequence length?
+A: With the square of the length
+Also: quadratically
+Choices: It stays the same ; Linearly ; It shrinks
+Why: Every position compares itself with every other, so doubling length quadruples the work.
 
 Type: explain
-Q: Compare Convolutional neural network (CNN) and Convolution and filters. What is each one, and what is the key difference between them?
-Model: Why are CNNs good at images? They slide small learned filters across the image, detecting local patterns wherever they appear. What does a convolutional filter do? A small grid of weights is slid over the input, producing a map of where its pattern appears.
-
-Type: explain
-Q: Compare Pooling and Recurrent neural network (RNN). What is each one, and what is the key difference between them?
-Model: What is pooling in a CNN? Shrinking a feature map by summarising small regions, for example taking the max of each 2×2 block. How does an RNN handle sequences? It processes items one at a time, carrying a hidden state that acts as memory of what came before.
+Q: Why did LSTMs remember long-range context better than plain RNNs?
+Model: A plain RNN overwrites its hidden state at every step, and gradients shrink as they pass back through many steps, so early information fades. An LSTM's cell state carries information forward with only small, gated changes, and the forget gate can keep it nearly untouched, so both memory and gradients survive over longer stretches.
+Why: Giving memory its own protected path solved the forgetting problem.

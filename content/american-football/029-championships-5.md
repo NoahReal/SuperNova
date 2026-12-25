@@ -1,90 +1,102 @@
 ---
 id: championships-5
-title: Super Bowl XXXIII (1999), XXXIV (2000) and XXXV (2001)
+title: Super Bowls XXXIII to XL: Warner, Brady and the birth of a dynasty
 unit: championships
 visuals: cmap:Super Bowl XXXIII (1999) ; Super Bowl XXXIV (2000) ; Super Bowl XXXV (2001) ; Super Bowl XXXVI (2002) ; Super Bowl XXXVII (2003) ; Super Bowl XXXVIII (2004) ; Super Bowl XXXIX (2005) ; Super Bowl XL (2006) | links
 builds_on: championships-4
+sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Super_Bowl_champions ;; Super Bowl XXXIV, Wikipedia => https://en.wikipedia.org/wiki/Super_Bowl_XXXIV ;; Super Bowl XXXVI, Wikipedia => https://en.wikipedia.org/wiki/Super_Bowl_XXXVI ;; Kurt Warner, Wikipedia => https://en.wikipedia.org/wiki/Kurt_Warner
 ---
 
 ## Why it matters
 
 In this lesson: Super Bowl XXXIII (1999), Super Bowl XXXIV (2000), Super Bowl XXXV (2001), Super Bowl XXXVI (2002), Super Bowl XXXVII (2003), Super Bowl XXXVIII (2004), Super Bowl XXXIX (2005) and Super Bowl XL (2006).
 
+These games bridge two eras. They start with John Elway's farewell and a former grocery store worker's miracle season, and they include the first three titles of the New England dynasty that would dominate the next two decades.
+
 ## The basic idea
 
-Super Bowl XXXIII (1999): Beat Atlanta Falcons; MVP: John Elway.
+**Denver** won Super Bowl XXXIII over Atlanta, and Elway, at 38, was MVP in his final game. The next year the **St. Louis Rams** won with Kurt Warner, who had gone undrafted, stocked grocery shelves and played arena football before getting his chance. He threw for a record 414 yards, and the Rams held on when Tennessee's Kevin Dyson was tackled one yard short on the final play.
 
-Super Bowl XXXIV (2000): Beat Tennessee Titans; MVP: Kurt Warner.
+Two defences won titles. The **Baltimore Ravens** allowed the fewest points ever in a 16-game season in 2000 and crushed the Giants 34-7, with linebacker Ray Lewis as MVP. The **Tampa Bay Buccaneers** intercepted Oakland five times in Super Bowl XXXVII; safety Dexter Jackson had two of them and won the MVP.
 
-Super Bowl XXXV (2001): Beat New York Giants; MVP: Ray Lewis.
+Then came the **New England Patriots**. Tom Brady, a sixth-round pick who took over when the starter was hurt in 2001, upset the Rams in Super Bowl XXXVI. New England won again in two of the next three seasons. The **Pittsburgh Steelers** closed this stretch by beating Seattle in Super Bowl XL; receiver Hines Ward was MVP.
 
-Super Bowl XXXVI (2002): Beat St. Louis Rams; MVP: Tom Brady.
+## How it works
 
-## More to know
+Example: How close New England's first three titles were. The Patriots beat St. Louis 20-17, Carolina 32-29 and Philadelphia 24-21. Each win was by 3 points, the value of one field goal, and kicker Adam Vinatieri won the first two with kicks in the final seconds. Over the three games New England outscored its opponents 76-67, a margin of just 76 - 67 = 9 points. A dynasty can rest on a handful of plays.
 
-Super Bowl XXXVII (2003): Beat Oakland Raiders; MVP: Dexter Jackson.
+## Watch out for
 
-Super Bowl XXXVIII (2004): Beat Carolina Panthers; MVP: Tom Brady.
+Brady and Warner both won Super Bowl MVPs in this era, but in different ways. Warner was a 28-year-old journeyman whose breakthrough came after years outside the NFL. Brady was a 24-year-old backup who became the starter by chance. Don't assume great careers always start with high draft picks.
 
-Super Bowl XXXIX (2005): Beat Philadelphia Eagles; MVP: Deion Branch.
+## The winners
 
-Super Bowl XL (2006): Beat Seattle Seahawks; MVP: Hines Ward.
+Super Bowl XXXIII (1999): Denver Broncos, beating Atlanta 34-19. MVP: John Elway.
+
+Super Bowl XXXIV (2000): St. Louis Rams, beating Tennessee 23-16. MVP: Kurt Warner.
+
+Super Bowl XXXV (2001): Baltimore Ravens, beating the New York Giants 34-7. MVP: Ray Lewis.
+
+Super Bowl XXXVI (2002): New England Patriots, beating St. Louis 20-17. MVP: Tom Brady.
+
+Super Bowl XXXVII (2003): Tampa Bay Buccaneers, beating Oakland 48-21. MVP: Dexter Jackson.
+
+Super Bowl XXXVIII (2004): New England Patriots, beating Carolina 32-29. MVP: Tom Brady.
+
+Super Bowl XXXIX (2005): New England Patriots, beating Philadelphia 24-21. MVP: Deion Branch.
+
+Super Bowl XL (2006): Pittsburgh Steelers, beating Seattle 21-10. MVP: Hines Ward.
 
 ## Questions
 
 Type: short
-Q: Beat Atlanta Falcons, MVP: John Elway. Which championship is this?
-A: Super Bowl XXXIII (1999)
-Choices: Super Bowl XIII (1979) ; Super Bowl XXII (1988)
+Q: Which quarterback was MVP in his final game, Super Bowl XXXIII?
+A: John Elway
+Also: Elway
+Choices: Terrell Davis ; Dan Marino ; Chris Chandler
+Why: He retired at 38 after back-to-back titles.
 
 Type: short
-Q: Beat Tennessee Titans, MVP: Kurt Warner. Which championship is this?
-A: Super Bowl XXXIV (2000)
-Choices: College football national champion 2019 season ; Grey Cup (CFL) 2015
+Q: Which former grocery store worker was MVP of Super Bowl XXXIV?
+A: Kurt Warner
+Also: Warner
+Choices: Trent Green ; Marshall Faulk ; Isaac Bruce
+Why: He threw for a then-record 414 yards for the Rams.
 
 Type: short
-Q: Beat New York Giants, MVP: Ray Lewis. Which championship is this?
-A: Super Bowl XXXV (2001)
-Choices: Toronto Argonauts ; Super Bowl IV (1970)
+Q: Which linebacker was MVP of Super Bowl XXXV?
+A: Ray Lewis
+Also: Lewis
+Choices: Ed Reed ; Michael Strahan ; Derrick Brooks
+Why: He led a Ravens defence that allowed a record-low 165 points that season.
 
 Type: short
-Q: Beat St. Louis Rams, MVP: Tom Brady. Which championship is this?
-A: Super Bowl XXXVI (2002)
-Choices: Heisman Trophy 2018 ; Super Bowl XLV (2011)
+Q: By how many points did New England win each of its first three Super Bowls?
+A: 3
+Also: three ; three points
+Choices: 7 ; 1 ; 10
+Why: 20-17, 32-29 and 24-21, each by one field goal.
 
 Type: short
-Q: Beat Oakland Raiders, MVP: Dexter Jackson. Which championship is this?
-A: Super Bowl XXXVII (2003)
-Choices: Super Bowl LIX (2025) ; Heisman Trophy 2015
+Q: Which team beat Seattle in Super Bowl XL?
+A: The Pittsburgh Steelers
+Also: Pittsburgh ; Steelers
+Choices: The New England Patriots ; The Indianapolis Colts ; The Denver Broncos
+Why: Hines Ward was MVP of the 21-10 win.
 
 Type: short
-Q: Beat Carolina Panthers, MVP: Tom Brady. Which championship is this?
-A: Super Bowl XXXVIII (2004)
-Choices: Super Bowl XXXIV (2000) ; Grey Cup (CFL) 2026
-
-Type: short
-Q: Beat Philadelphia Eagles, MVP: Deion Branch. Which championship is this?
-A: Super Bowl XXXIX (2005)
-Choices: Super Bowl LII (2018) ; Super Bowl XLIII (2009)
-
-Type: short
-Q: Beat Seattle Seahawks, MVP: Hines Ward. Which championship is this?
-A: Super Bowl XL (2006)
-Choices: Heisman Trophy 2018 ; Super Bowl LVI (2022)
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Super Bowl XXXIII (1999), Super Bowl XXXIV (2000), Super Bowl XXXV (2001), Super Bowl XXXVI (2002)).
-Model: Super Bowl XXXIII (1999): Beat Atlanta Falcons, MVP: John Elway. Super Bowl XXXIV (2000): Beat Tennessee Titans, MVP: Kurt Warner. Super Bowl XXXV (2001): Beat New York Giants, MVP: Ray Lewis.
-
-Type: explain
-Q: Compare Super Bowl XXXIII (1999) and Super Bowl XXXIV (2000). What is each one, and what is the key difference between them?
-Model: Super Bowl XXXIII (1999): Beat Atlanta Falcons, MVP: John Elway. Super Bowl XXXIV (2000): Beat Tennessee Titans, MVP: Kurt Warner.
-
-Type: explain
-Q: Compare Super Bowl XXXV (2001) and Super Bowl XXXVI (2002). What is each one, and what is the key difference between them?
-Model: Super Bowl XXXV (2001): Beat New York Giants, MVP: Ray Lewis. Super Bowl XXXVI (2002): Beat St. Louis Rams, MVP: Tom Brady.
+Q: Which team intercepted five passes to win Super Bowl XXXVII?
+A: The Tampa Bay Buccaneers
+Also: Tampa Bay ; Buccaneers ; Bucs
+Choices: The Oakland Raiders ; The Baltimore Ravens ; The Carolina Panthers
+Why: Dexter Jackson's two interceptions made him MVP.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Super Bowl XXXIII (1999) ; Super Bowl XXXIV (2000) ; Super Bowl XXXV (2001) ; Super Bowl XXXVI (2002) ; Super Bowl XXXVII (2003)
-Why: Super Bowl XXXIII (1999): 1999. Super Bowl XXXIV (2000): 2000. Super Bowl XXXV (2001): 2001. Super Bowl XXXVI (2002): 2002. Super Bowl XXXVII (2003): 2003.
+Q: Put these Super Bowl winners in order, earliest first.
+Items: St. Louis Rams ; Baltimore Ravens ; Tampa Bay Buccaneers ; Pittsburgh Steelers
+Why: Super Bowls XXXIV, XXXV, XXXVII and XL.
+
+Type: explain
+Q: How did Tom Brady go from a sixth-round pick to Super Bowl MVP in his first season as a starter?
+Model: Brady was a backup in 2001 until starter Drew Bledsoe was badly injured early in the season. He played steadily with a strong defence behind him and, in Super Bowl XXXVI, led a last-minute drive with no timeouts to set up Adam Vinatieri's winning kick.
+Why: A chance injury started the greatest career in NFL history.

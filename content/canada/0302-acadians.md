@@ -5,56 +5,77 @@ unit: colony
 visuals: photo:Expulsion of the Acadians | cmap:Acadia ; Port-Royal ; Treaty of Utrecht ; Oath of allegiance ; Expulsion of 1755 | map:Canada
 photo_from: canadian-history-government-geog/founding-confederation-1
 builds_on: new-france
+sources: Expulsion of the Acadians, Wikipedia => https://en.wikipedia.org/wiki/Expulsion_of_the_Acadians ;; Acadians, Wikipedia => https://en.wikipedia.org/wiki/Acadians ;; Grand-Pré, Nova Scotia, Wikipedia => https://en.wikipedia.org/wiki/Grand-Pr%C3%A9,_Nova_Scotia
 ---
 
 ## Why it matters
 
-In 1755 British authorities rounded up thousands of Acadian families and shipped them away, burning their farms behind them. It is one of the most tragic events in Canadian history, and Acadian identity today is built around its memory.
+In this lesson: Acadia, Port-Royal, the Treaty of Utrecht, the oath of allegiance and the expulsion of 1755.
+
+In 1755 British authorities rounded up thousands of Acadian families, put them on ships and burned their farms behind them. Acadians call it le Grand Dérangement, the Great Upheaval. It is one of the most painful events in Canadian history, and Acadian identity across the Maritimes, and in Louisiana, is built around its memory.
 
 ## The basic idea
 
-Acadia was the French colony in what is now Nova Scotia, New Brunswick and Prince Edward Island. Its settlers, the Acadians, farmed the marshes of the Bay of Fundy, building dikes to hold back the tides.
+**Acadia** was the French colony in what is now Nova Scotia, New Brunswick and Prince Edward Island, first settled at Port-Royal in 1605. Its people, the Acadians, farmed the rich marshes of the Bay of Fundy. Instead of clearing forest, they built dikes with one-way gates called aboiteaux to hold back some of the world's highest tides. They lived alongside, and often allied with, the Mi'kmaq.
 
-In 1713 the Treaty of Utrecht gave mainland Nova Scotia to Britain. The Acadians stayed, trying to remain neutral between Britain and France.
+In 1713 the **Treaty of Utrecht** gave mainland Nova Scotia to Britain. The Acadians stayed on their farms and tried to remain neutral between Britain and France, which still held Île Royale (Cape Breton) and its fortress at Louisbourg.
 
 ## How it works
 
-As war with France loomed, British officials demanded that the Acadians swear an unconditional oath of allegiance, which could mean fighting fellow French and Mi'kmaq allies. Most refused, asking to stay neutral.
+As a new war with France loomed, British officials in Halifax demanded that the Acadians swear an unconditional **oath of allegiance** to the British king. That could mean taking up arms against France and their Mi'kmaq neighbours. Most Acadians offered only a conditional oath, promising neutrality. In July 1755 Governor Charles Lawrence and his council decided to deport them.
 
-In 1755 Governor Charles Lawrence ordered their deportation. Over the following years more than 10,000 Acadians were expelled to the American colonies, Britain and France; many died at sea or from disease. Their lands went to New England settlers.
+Example: On September 5, 1755, Lieutenant-Colonel John Winslow called the men and boys of Grand-Pré into their church and read the order: their lands and livestock were forfeit and they would be removed. More than 2,000 people were shipped from the Grand-Pré area alone. Across the whole expulsion, from 1755 to 1764, about 11,500 of roughly 14,000 Acadians were deported, about four out of every five. Thousands died of disease, hunger or shipwreck, and families were often split up.
 
-## A closer look
-
-Some Acadians eventually made their way to Louisiana, then Spanish territory, where their descendants became known as Cajuns, a word that comes from Acadien. Others returned to the Maritimes; today New Brunswick, home to many Acadians, is Canada's only officially bilingual province.
+The deportees were scattered through the American colonies, and later Britain and France. Their farmland went to settlers from New England. Some Acadians eventually reached Louisiana, then under Spanish rule, where their descendants became known as Cajuns, a word that comes from Acadien. Others hid in the woods or later returned to the Maritimes, settling new areas in northern and eastern New Brunswick. In 2003 a royal proclamation acknowledged the wrongs of the deportation and made July 28 a day of commemoration.
 
 ## Watch out for
 
-Acadians and Québécois are both French-speaking but are distinct peoples, with their own histories, accents and flag.
+Acadians and Québécois both speak French, but they are distinct peoples with separate histories, accents and flags. The Acadian flag is the French tricolour with a gold star, and their national day is August 15. Today New Brunswick, home to many Acadians, is Canada's only officially bilingual province.
+
 ## Questions
 
 Type: short
 Q: In what year did the deportation of the Acadians begin?
-A: 1755.
-Also: 1755
-Why: It is called the Great Upheaval, le Grand Dérangement.
+A: 1755
+Choices: 1713 ; 1759 ; 1763
+Why: The expulsion began in 1755 and continued until 1764.
 
-Type: recall
+Type: short
+Q: How did Acadians farm the Bay of Fundy marshes?
+A: They built dikes with one-way gates to hold back the tides
+Also: dikes ; aboiteaux
+Choices: They cleared forests on the hills ; They grew rice in flooded fields ; They farmed only in winter
+Why: The dikes and aboiteaux turned salt marsh into fertile farmland.
+
+Type: short
+Q: Which 1713 treaty gave mainland Nova Scotia to Britain?
+A: The Treaty of Utrecht
+Also: Utrecht
+Choices: The Treaty of Paris ; The Treaty of Ghent ; The Quebec Act
+Why: France kept Cape Breton and built Louisbourg there.
+
+Type: short
 Q: Why did the British deport the Acadians?
-A: Most refused to swear an unconditional oath of allegiance to Britain, wishing to stay neutral, and Britain feared them as a threat in a war with France.
-Why: Their land was also given to new settlers.
+A: Most refused an unconditional oath of allegiance to Britain
+Also: refused the oath ; wanted to stay neutral
+Choices: They had joined the American Revolution ; They refused to pay a new tax on fish ; They tried to sell Acadia to Spain
+Why: Acadians offered neutrality, but officials feared they would side with France in war.
+
+Type: short
+Q: About what share of Acadians were deported between 1755 and 1764?
+A: About four out of five
+Also: about 80% ; most
+Choices: About one in ten ; About a quarter ; About half
+Why: About 11,500 of roughly 14,000 people were removed.
 
 Type: short
 Q: Where did many Acadians end up, becoming known as Cajuns?
-A: Louisiana.
-Also: Louisiana
-Why: Cajun comes from Acadien.
+A: Louisiana
+Choices: Quebec ; Newfoundland ; Haiti
+Why: The word Cajun comes from Acadien.
 
 Type: short
 Q: Which is Canada's only officially bilingual province?
-A: New Brunswick.
-Also: New Brunswick
-Why: It has a large Acadian population.
-
-Type: explain
-Q: In two to four sentences of your own, explain acadia and the Great Upheaval, with one specific example.
-Model: Acadia was the French colony in what is now Nova Scotia, New Brunswick and Prince Edward Island. Its settlers, the Acadians, farmed the marshes of the Bay of Fundy, building dikes to hold back the tides.
+A: New Brunswick
+Choices: Quebec ; Nova Scotia ; Ontario
+Why: Many Acadians live in New Brunswick, which is bilingual by law.

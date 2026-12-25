@@ -1,78 +1,82 @@
 ---
 id: food-cuisine-3
-title: Hamburger, Barbecue and Poutine
+title: Burgers, barbecue and Canada's comfort foods
 unit: food-cuisine
 visuals: photo:Hamburger | links
 builds_on: food-cuisine-2
+sources: Poutine, Wikipedia => https://en.wikipedia.org/wiki/Poutine ;; Butter tart, Wikipedia => https://en.wikipedia.org/wiki/Butter_tart ;; Nanaimo bar, Wikipedia => https://en.wikipedia.org/wiki/Nanaimo_bar ;; Montreal-style smoked meat, Wikipedia => https://en.wikipedia.org/wiki/Montreal-style_smoked_meat
 ---
 
 ## Why it matters
 
-In this lesson: Hamburger, Barbecue, Poutine, Butter tart, Nanaimo bar, Montreal smoked meat and Lobster supper.
+In this lesson: hamburgers, barbecue, poutine, butter tarts, Nanaimo bars, Montreal smoked meat and lobster suppers.
+
+North America's best-known foods are mostly simple, filling and regional. Several of them are Canadian icons that visitors ask about by name, and each one is tied to a particular place you can still visit.
 
 ## The basic idea
 
-Hamburger: Ground beef patty in a bun.
+Many North American classics were created by immigrants or small-town cooks and spread because they were cheap and satisfying.
 
-Barbecue: Slow-smoked meats: Texas brisket, Carolina pork.
+The hamburger, a ground beef patty in a bun, takes its name from Hamburg, Germany, whose emigrants brought the "Hamburg steak" to the United States. Several American towns claim the first burger in a bun, around the 1890s and early 1900s. Barbecue means meat smoked low and slow for hours. Texas is known for beef brisket, while the Carolinas are known for pork, often with a vinegar or mustard sauce.
 
-Poutine: Fries, cheese curds and gravy.
+Canada has its own set. Poutine is fries topped with fresh cheese curds and hot gravy, from rural Quebec in the 1950s. Butter tarts are small pastry shells with a runny filling of butter, sugar and egg, a classic of Ontario. Nanaimo bars, named after the city in British Columbia, are a no-bake square: a crumb base, a custard-flavoured middle and a chocolate top. Montreal smoked meat is beef brisket that is salted, spiced, smoked and steamed, then piled on rye bread with mustard.
 
-Butter tart: Sweet pastry with a gooey filling.
+## How it works
 
-## More to know
+Regional foods often start in one restaurant or kitchen. Montreal smoked meat came from Jewish immigrants from Eastern Europe, and Schwartz's deli, opened in 1928, still serves it on Saint-Laurent Boulevard. Poutine has several claimed birthplaces in the Centre-du-Québec region; one popular story credits Fernand Lachance in Warwick, Quebec, in 1957. The butter tart's earliest known printed recipe appeared in 1900 in a cookbook from Barrie, Ontario.
 
-Nanaimo bar: No-bake layered chocolate and custard bar.
+Example: The PEI lobster supper. In the 1950s and 1960s, churches and community halls on Prince Edward Island began serving big lobster dinners to raise money and feed visitors. New Glasgow Lobster Suppers opened in 1958, and St. Ann's Church Lobster Suppers began in 1963. A typical meal is a whole lobster with mussels, chowder, potato salad and a slice of pie, all built on what PEI does best: shellfish and potatoes.
 
-Montreal smoked meat: Brined, spiced, smoked beef brisket.
+## Watch out for
 
-Lobster supper: Community lobster dinners; PEI is famous for lobster, mussels, oysters and potatoes.
+Poutine needs fresh cheese curds that squeak when you bite them. Shredded mozzarella melts into a different dish. And a "Montreal smoked meat" sandwich is not the same as New York pastrami: they look alike, but the spice mix and curing differ, and Montreal's version uses less sugar.
 
 ## Questions
 
 Type: short
-Q: Ground beef patty in a bun. Which food or cuisine is this?
-A: Hamburger
-Choices: Chocolate ; Pasta
+Q: Which city does the hamburger take its name from?
+A: Hamburg
+Also: Hamburg, Germany
+Choices: Frankfurt ; Berlin ; Munich
+Why: German emigrants brought the Hamburg steak to the United States.
 
 Type: short
-Q: Slow-smoked meats: Texas brisket, Carolina pork. Which food or cuisine is this?
-A: Barbecue
-Choices: Montreal smoked meat ; Sushi
+Q: Which meat is Texas barbecue best known for?
+A: Beef brisket
+Also: brisket ; beef
+Choices: Pulled pork shoulder ; Lamb ribs ; Smoked turkey
+Why: Texas smokes brisket for many hours; the Carolinas are known for pork.
 
 Type: short
-Q: Fries, cheese curds and gravy. Which food or cuisine is this?
-A: Poutine
-Choices: Montreal smoked meat ; Tacos
+Q: What three things make a classic poutine?
+A: Fries, cheese curds and gravy
+Also: fries, curds and gravy
+Choices: Fries, mozzarella and ketchup ; Potatoes, bacon and sour cream ; Fries, chili and cheddar
+Why: Fresh curds and hot gravy on fries is the Quebec original.
 
 Type: short
-Q: Sweet pastry with a gooey filling. Which food or cuisine is this?
-A: Butter tart
-Choices: Curry ; Tacos
+Q: Which Canadian city gave its name to a no-bake chocolate and custard square?
+A: Nanaimo
+Also: Nanaimo, British Columbia
+Choices: Halifax ; Saskatoon ; Kingston
+Why: The Nanaimo bar is named after the city on Vancouver Island.
 
 Type: short
-Q: No-bake layered chocolate and custard bar. Which food or cuisine is this?
-A: Nanaimo bar
-Choices: Lobster supper ; Fish and chips
+Q: In which province is the butter tart a classic?
+A: Ontario
+Choices: Nova Scotia ; Manitoba ; British Columbia
+Why: The earliest known recipe was printed in Barrie, Ontario, in 1900.
 
 Type: short
-Q: Brined, spiced, smoked beef brisket. Which food or cuisine is this?
-A: Montreal smoked meat
-Choices: Jollof rice ; PEI potatoes
+Q: Which Montreal deli has served smoked meat since 1928?
+A: Schwartz's
+Also: Schwartz's Deli ; Schwartz
+Choices: Katz's ; Ben's ; Wilensky's
+Why: Schwartz's on Saint-Laurent Boulevard is the best-known home of Montreal smoked meat.
 
 Type: short
-Q: Community lobster dinners, PEI is famous for lobster, mussels, oysters and potatoes. Which food or cuisine is this?
-A: Lobster supper
-Choices: Ramen ; Injera
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hamburger, Barbecue, Poutine, Butter tart).
-Model: Hamburger: Ground beef patty in a bun. Barbecue: Slow-smoked meats: Texas brisket, Carolina pork. Poutine: Fries, cheese curds and gravy.
-
-Type: explain
-Q: Compare Hamburger and Barbecue. What is each one, and what is the key difference between them?
-Model: Hamburger: Ground beef patty in a bun. Barbecue: Slow-smoked meats: Texas brisket, Carolina pork.
-
-Type: explain
-Q: Compare Poutine and Butter tart. What is each one, and what is the key difference between them?
-Model: Poutine: Fries, cheese curds and gravy. Butter tart: Sweet pastry with a gooey filling.
+Q: What is the main dish at a PEI lobster supper?
+A: A whole lobster
+Also: lobster
+Choices: Fried clams ; Salmon steak ; Crab legs
+Why: Community lobster suppers started in the 1950s and 1960s to raise money and feed visitors.

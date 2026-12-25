@@ -1,106 +1,107 @@
 ---
 id: championships-2
-title: World Series (MLB) 1914, 1915 and 1916
+title: World Series 1914 to 1924: Babe Ruth's Red Sox and the Black Sox scandal
 unit: championships
 visuals: cmap:World Series (MLB) 1914 ; World Series (MLB) 1915 ; World Series (MLB) 1916 ; World Series (MLB) 1917 ; World Series (MLB) 1918 ; World Series (MLB) 1919 ; World Series (MLB) 1920 ; World Series (MLB) 1921 | links
 builds_on: championships-1
+sources: List of World Series champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_World_Series_champions ;; Black Sox Scandal, Wikipedia => https://en.wikipedia.org/wiki/Black_Sox_Scandal ;; 1914 Boston Braves season, Wikipedia => https://en.wikipedia.org/wiki/1914_Boston_Braves_season ;; 1924 World Series, Wikipedia => https://en.wikipedia.org/wiki/1924_World_Series
 ---
 
 ## Why it matters
 
-In this lesson: World Series (MLB) 1914, World Series (MLB) 1915, World Series (MLB) 1916, World Series (MLB) 1917, World Series (MLB) 1918, World Series (MLB) 1919, World Series (MLB) 1920, World Series (MLB) 1921, World Series (MLB) 1922, World Series (MLB) 1923 and World Series (MLB) 1924.
+In this lesson: the Miracle Braves, Babe Ruth's Red Sox, the Black Sox scandal, the first Yankees title and Walter Johnson's Senators.
+
+This decade gave baseball its most famous scandal and its most famous trade. The fix of 1919 led to the first commissioner, and Boston's sale of Babe Ruth turned the Yankees into a dynasty.
 
 ## The basic idea
 
-Who was the winner of World Series (MLB) 1914? Boston Braves.
+The 1914 **Boston Braves** were in last place on July 4, then went on a tear and swept Connie Mack's Athletics. They are still called the "Miracle Braves."
 
-Who was the winner of World Series (MLB) 1915? Boston Red Sox.
+The **Boston Red Sox** won three titles in four years: 1915, 1916 and 1918. A young left-hander named **Babe Ruth** was one of their best pitchers. After the 1919 season, owner Harry Frazee sold Ruth to the Yankees. Boston didn't win again until 2004, which fans blamed on "the Curse of the Bambino."
 
-World Series (MLB) 1916: Brooklyn Robins.
+The **Yankees**, now with Ruth hitting home runs, lost the 1921 and 1922 World Series to the New York Giants, with whom they shared the Polo Grounds. In 1923 they moved into Yankee Stadium and beat the Giants for their first title. The **Washington Senators** won in 1924, with Walter Johnson pitching four scoreless innings of relief in Game 7.
 
-Who was the winner of World Series (MLB) 1917? Chicago White Sox.
+## How it works
 
-Who was the winner of World Series (MLB) 1918? Boston Red Sox.
+Example: The 1919 World Series, Chicago White Sox against the Cincinnati Reds. The White Sox were heavy favourites, but eight of their players had taken money from gamblers to lose on purpose. Cincinnati won the best-of-nine series 5 games to 3. When the fix came out in 1920, owners hired a judge, Kenesaw Mountain Landis, as baseball's first commissioner. Even though a jury acquitted the players in 1921, Landis banned all eight for life, including star outfielder "Shoeless" Joe Jackson, who had hit .375 in the series. The team became known as the "Black Sox."
 
-World Series (MLB) 1919: 'Black Sox' scandal: White Sox players fixed the series.
+## Watch out for
 
-## More to know
+The 1919 champion is Cincinnati, not Chicago. The Reds won the series; the White Sox are remembered for throwing it. And three series in this era (1919, 1920 and 1921) were best of nine, so the winner needed five victories.
 
-Who was the winner of World Series (MLB) 1920? Cleveland Indians.
+## The winners
 
-Who was the winner of World Series (MLB) 1921? New York Giants.
+World Series 1914: Boston Braves, beating the Philadelphia Athletics in a four-game sweep.
 
-Who was the winner of World Series (MLB) 1922? New York Giants.
+World Series 1915: Boston Red Sox, beating the Philadelphia Phillies.
 
-Who was the winner of World Series (MLB) 1923? New York Yankees.
+World Series 1916: Boston Red Sox, beating the Brooklyn Robins.
 
-Who was the winner of World Series (MLB) 1924? Washington Senators.
+World Series 1917: Chicago White Sox, beating the New York Giants.
+
+World Series 1918: Boston Red Sox, beating the Chicago Cubs.
+
+World Series 1919: Cincinnati Reds, beating the Chicago White Sox in the fixed "Black Sox" series.
+
+World Series 1920: Cleveland Indians, beating the Brooklyn Robins.
+
+World Series 1921: New York Giants, beating the New York Yankees.
+
+World Series 1922: New York Giants, beating the New York Yankees.
+
+World Series 1923: New York Yankees, beating the New York Giants for their first title.
+
+World Series 1924: Washington Senators, beating the New York Giants in seven games.
 
 ## Questions
 
 Type: short
-Q: Who was the winner of World Series (MLB) 1914?
-A: Boston Braves
-Choices: World Series (MLB) 2007 ; College World Series 2025
+Q: Which team won the 1919 World Series?
+A: The Cincinnati Reds
+Also: Reds ; Cincinnati
+Choices: The Chicago White Sox ; The New York Giants ; The Boston Red Sox
+Why: The White Sox lost on purpose; eight of their players were later banned.
 
 Type: short
-Q: Who was the winner of World Series (MLB) 1915?
-A: Boston Red Sox
-Choices: MLB MVP 2019 ; MLB MVP 2022
+Q: Who became baseball's first commissioner after the Black Sox scandal?
+A: Kenesaw Mountain Landis
+Also: Landis
+Choices: Ban Johnson ; John McGraw ; Connie Mack
+Why: Landis banned the eight players for life despite their acquittal.
 
 Type: short
-Q: Brooklyn Robins. Which championship is this?
-A: World Series (MLB) 1916
-Choices: World Series (MLB) 1981 ; World Series (MLB) 2007
+Q: Which team was called the "Miracle" team of 1914?
+A: The Boston Braves
+Also: Braves ; Miracle Braves
+Choices: The Boston Red Sox ; The Philadelphia Athletics ; The Brooklyn Robins
+Why: They were last on July 4 and swept the World Series.
 
 Type: short
-Q: Who was the winner of World Series (MLB) 1917?
-A: Chicago White Sox
-Choices: Boston Braves ; Olympic baseball 2008
+Q: What was Babe Ruth's main role on the Red Sox title teams of 1916 and 1918?
+A: Pitcher
+Also: starting pitcher ; a pitcher
+Choices: Catcher ; Shortstop ; Manager
+Why: He became a full-time outfielder and slugger after moving to the Yankees.
 
 Type: short
-Q: Who was the winner of World Series (MLB) 1918?
-A: Boston Red Sox
-Choices: World Series (MLB) 2020 ; World Series (MLB) 2007
+Q: In what year did the Yankees win their first World Series?
+A: 1923
+Choices: 1921 ; 1927 ; 1918
+Why: They beat the Giants in the first season at Yankee Stadium.
 
 Type: short
-Q: 'Black Sox' scandal: White Sox players fixed the series. Which championship is this?
-A: World Series (MLB) 1919
-Choices: Detroit Tigers ; Cincinnati Reds
-
-Type: short
-Q: Who was the winner of World Series (MLB) 1920?
-A: Cleveland Indians
-Choices: World Series (MLB) 2024 ; Boston Red Sox
-
-Type: short
-Q: Who was the winner of World Series (MLB) 1921?
-A: New York Giants
-Choices: World Series (MLB) 1912 ; MLB MVP 2021
-
-Type: short
-Q: Who was the winner of World Series (MLB) 1922?
-A: New York Giants
-Choices: Philadelphia Athletics ; Los Angeles Dodgers
-
-Type: short
-Q: Who was the winner of World Series (MLB) 1923?
-A: New York Yankees
-Choices: World Series (MLB) 1992 ; Olympic baseball 2020
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (World Series (MLB) 1914, World Series (MLB) 1915, World Series (MLB) 1916, World Series (MLB) 1917).
-Model: Who was the winner of World Series (MLB) 1914? Boston Braves. Who was the winner of World Series (MLB) 1915? Boston Red Sox. World Series (MLB) 1916: Brooklyn Robins.
-
-Type: explain
-Q: Compare World Series (MLB) 1914 and World Series (MLB) 1915. What is each one, and what is the key difference between them?
-Model: Who was the winner of World Series (MLB) 1914? Boston Braves. Who was the winner of World Series (MLB) 1915? Boston Red Sox.
-
-Type: explain
-Q: Compare World Series (MLB) 1916 and World Series (MLB) 1917. What is each one, and what is the key difference between them?
-Model: World Series (MLB) 1916: Brooklyn Robins. Who was the winner of World Series (MLB) 1917? Chicago White Sox.
+Q: Which Hall of Fame pitcher won Game 7 of the 1924 World Series in relief for Washington?
+A: Walter Johnson
+Also: Johnson
+Choices: Christy Mathewson ; Babe Ruth ; Grover Cleveland Alexander
+Why: He pitched four scoreless innings, and the Senators won in the 12th.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: World Series (MLB) 1914 ; World Series (MLB) 1915 ; World Series (MLB) 1916 ; World Series (MLB) 1917 ; World Series (MLB) 1918
-Why: World Series (MLB) 1914: 1914. World Series (MLB) 1915: 1915. World Series (MLB) 1916: 1916. World Series (MLB) 1917: 1917. World Series (MLB) 1918: 1918.
+Q: Put these champions in order, earliest first.
+Items: Boston Braves ; Chicago White Sox ; Cleveland Indians ; Washington Senators
+Why: 1914, 1917, 1920, 1924.
+
+Type: explain
+Q: Why did Boston fans talk about "the Curse of the Bambino"?
+Model: The Red Sox sold Babe Ruth to the Yankees after the 1919 season, and Ruth then made the Yankees a dynasty. Boston, which had won five of the first 15 World Series, went 86 years without another title, so fans joked the team was cursed.
+Why: The drought ended in 2004.

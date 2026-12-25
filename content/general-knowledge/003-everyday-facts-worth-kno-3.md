@@ -1,108 +1,86 @@
 ---
 id: everyday-facts-worth-kno-3
-title: National symbols, Famous explorers and Everyday economics
+title: The maple leaf, the South Pole and why maps lie
 unit: everyday-facts-worth-kno
 visuals: cmap:National symbols ; Famous explorers ; Everyday economics ; Maps and projections ; Human rights ; Famous bridges | map:Canada ; Japan | links
 builds_on: everyday-facts-worth-kno-2
+sources: Flag of Canada, Wikipedia => https://en.wikipedia.org/wiki/Flag_of_Canada ;; Amundsen's South Pole expedition, Wikipedia => https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition ;; Mercator projection, Wikipedia => https://en.wikipedia.org/wiki/Mercator_projection ;; 1915 Çanakkale Bridge, Wikipedia => https://en.wikipedia.org/wiki/1915_%C3%87anakkale_Bridge
 ---
 
 ## Why it matters
 
-In this lesson: National symbols, Famous explorers, Everyday economics, Maps and projections, Human rights and Famous bridges.
+In this lesson: national symbols, famous explorers, everyday economics, maps and projections, human rights and famous bridges.
+
+These facts explain things you see every day: the flag on a post office, the map on a classroom wall, the price of a flight before a holiday. Each one also has a story behind it that makes it easy to remember.
 
 ## The basic idea
 
-What is the origin of the maple leaf on Canada's flag? The 1965 flag adopted the maple leaf, long a Canadian emblem.
+Many familiar things were shaped by a choice someone made, and that choice has side effects.
 
-Who first reached the South Pole? Roald Amundsen in 1911, beating Scott.
+Canada's red and white maple leaf flag was raised on February 15, 1965, after a long debate in Parliament. Before that, Canada used the Red Ensign, which carried the Union Jack. The maple leaf had been a Canadian emblem since the 1800s. The Universal Declaration of Human Rights was adopted by the UN General Assembly in 1948, after the Second World War, to list rights that belong to every person. Canadian lawyer John Humphrey wrote its first draft. It is a statement of principles, not a binding treaty.
 
-Why do prices rise at holidays? Demand surges while supply stays fixed.
-
-Why does the Mercator map distort size? It preserves angles for navigation but inflates areas near the poles.
-
-What is the Universal Declaration of Human Rights? A 1948 UN document listing basic rights of all people.
-
-What is the longest suspension bridge span? The Akashi Kaikyo in Japan, about 1,991 meters.
+Prices are a choice too. When demand jumps and supply cannot grow, as with flights and hotels at Christmas, sellers raise prices because people will still pay. After the holiday rush, heavy discounts clear what is left.
 
 ## How it works
 
-National symbols: Symbol of nation chosen after debate.
+The Mercator map, published by Gerardus Mercator in 1569, was made for sailors. It keeps angles true, so a straight line on the map is a steady compass course. The cost is size: land is stretched more and more as you move away from the equator.
 
-Famous explorers: Dogs and skis helped him.
+Example: On a Mercator map, Greenland looks about as big as Africa. In reality Africa covers about 30.4 million km² and Greenland about 2.2 million km², so Africa is about 30.4 / 2.2 = 14 times larger. Every flat map must distort something, because you cannot flatten a sphere without stretching or tearing it.
 
-Everyday economics: Sellers charge what the market bears.
+Exploration had its own race. Norwegian Roald Amundsen reached the South Pole on December 14, 1911, using sled dogs and skis. British explorer Robert Falcon Scott arrived about five weeks later, and his whole party of five died on the return journey.
 
-Maps and projections: Flattening a sphere always distorts.
-
-Human rights: Drafted after the war.
-
-Famous bridges: Cables carry the load.
+Bridges are a record that changes. Japan's Akashi Kaikyo Bridge held the record for the longest suspension span (1,991 m) from 1998 until 2022, when Turkey's 1915 Çanakkale Bridge opened with a main span of 2,023 m.
 
 ## Watch out for
 
-National symbols: Earlier flags used the Union Jack.
-
-Famous explorers: Scott's party died on the return.
-
-Everyday economics: Heavy discounting later clears stock.
-
-Maps and projections: Greenland looks as large as Africa, though Africa is 14 times larger.
-
-Human rights: Non-binding, so enforcement is uneven.
-
-Famous bridges: Wind and quakes drive design.
+Older quiz books still name the Akashi Kaikyo Bridge as the longest suspension span. That was true for more than 20 years, but the Çanakkale Bridge took the record in 2022. With any "longest" or "biggest", check the date of your source.
 
 ## Questions
 
-Type: recall
-Q: What is the origin of the maple leaf on Canada's flag?
-A: The 1965 flag adopted the maple leaf, long a Canadian emblem.
-Choices: About 343 meters per second at 20 C. ; Physics, chemistry, medicine, literature, peace and economics (added 1968).
-Why: Symbol of nation chosen after debate. Earlier flags used the Union Jack.
+Type: short
+Q: In what year was Canada's maple leaf flag first raised?
+A: 1965
+Choices: 1867 ; 1931 ; 1982
+Why: The flag was raised on February 15, 1965, replacing the Red Ensign.
 
 Type: short
-Q: Who first reached the South Pole?
-A: Roald Amundsen in 1911, beating Scott.
-Choices: Pacific, Atlantic, Indian, Southern and Arctic. ; 206.
-Why: Dogs and skis helped him. Scott's party died on the return.
+Q: Which explorer reached the South Pole first, in 1911?
+A: Roald Amundsen
+Also: Amundsen
+Choices: Robert Falcon Scott ; Ernest Shackleton ; Robert Peary
+Why: Amundsen beat Scott by about five weeks, using dogs and skis.
 
 Type: short
-Q: Why do prices rise at holidays?
-A: Demand surges while supply stays fixed.
-Choices: Roald Amundsen in 1911, beating Scott. ; 206.
-Why: Sellers charge what the market bears. Heavy discounting later clears stock.
+Q: Why do flight prices rise at Christmas?
+A: Demand jumps while the number of seats stays about the same
+Also: high demand ; demand rises and supply is fixed
+Choices: Airlines pay more tax in December ; Fuel is always cheaper in summer ; The government sets holiday prices
+Why: With more buyers and the same supply, sellers can charge more and still fill seats.
 
-Type: recall
-Q: Why does the Mercator map distort size?
-A: It preserves angles for navigation but inflates areas near the poles.
-Choices: A 1948 UN document listing basic rights of all people. ; Physics, chemistry, medicine, literature, peace and economics (added 1968).
-Why: Flattening a sphere always distorts. Greenland looks as large as Africa, though Africa is 14 times larger.
+Type: short
+Q: What does the Mercator projection keep accurate?
+A: Angles, or compass directions
+Also: angles ; directions ; shapes of small areas
+Choices: The true size of every country ; Distances between all cities ; The area of the oceans
+Why: It was made for navigation, so it keeps angles true and stretches size near the poles.
 
-Type: recall
-Q: What is the Universal Declaration of Human Rights?
-A: A 1948 UN document listing basic rights of all people.
-Choices: Earth's orbit takes about 365.24 days, so an extra day every four years keeps calendars aligned. ; Christianity, Islam, Hinduism and Buddhism, plus the nonreligious.
-Why: Drafted after the war. Non-binding, so enforcement is uneven.
+Type: short
+Q: About how many times larger is Africa than Greenland?
+A: About 14 times
+Also: 14 ; fourteen
+Choices: About the same size ; About 3 times ; About 50 times
+Why: Africa is about 30.4 million km² and Greenland about 2.2 million km².
 
-Type: recall
-Q: What is the longest suspension bridge span?
-A: The Akashi Kaikyo in Japan, about 1,991 meters.
-Choices: Bell patented the telephone in 1876, Edison commercialized the practical bulb. ; Railways needed standard times, and Earth's rotation makes noon vary by longitude.
-Why: Cables carry the load. Wind and quakes drive design.
+Type: short
+Q: Which Canadian wrote the first draft of the Universal Declaration of Human Rights?
+A: John Humphrey
+Also: Humphrey
+Choices: Lester Pearson ; Pierre Trudeau ; Tommy Douglas
+Why: Humphrey, a law professor from New Brunswick, worked at the UN when the declaration was drafted in 1947 and 1948.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (National symbols, Famous explorers, Everyday economics, Maps and projections).
-Model: What is the origin of the maple leaf on Canada's flag? The 1965 flag adopted the maple leaf, long a Canadian emblem. Who first reached the South Pole? Roald Amundsen in 1911, beating Scott. Why do prices rise at holidays? Demand surges while supply stays fixed.
-
-Type: explain
-Q: Compare National symbols and Famous explorers. What is each one, and what is the key difference between them?
-Model: What is the origin of the maple leaf on Canada's flag? The 1965 flag adopted the maple leaf, long a Canadian emblem. Who first reached the South Pole? Roald Amundsen in 1911, beating Scott.
-
-Type: explain
-Q: Compare Everyday economics and Maps and projections. What is each one, and what is the key difference between them?
-Model: Why do prices rise at holidays? Demand surges while supply stays fixed. Why does the Mercator map distort size? It preserves angles for navigation but inflates areas near the poles.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Famous explorers ; Human rights ; National symbols
-Why: Famous explorers: 1911. Human rights: 1948. National symbols: 1965.
+Type: short
+Q: Which bridge has had the world's longest suspension span since 2022?
+A: The 1915 Çanakkale Bridge
+Also: Canakkale Bridge ; Çanakkale Bridge ; 1915 Canakkale Bridge
+Choices: The Akashi Kaikyo Bridge ; The Golden Gate Bridge ; The Humber Bridge
+Why: Its 2,023 m main span in Turkey beat the Akashi Kaikyo's 1,991 m.

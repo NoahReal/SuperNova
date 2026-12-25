@@ -4,62 +4,75 @@ title: US states from Kansas to Minnesota
 unit: countries-regions
 visuals: cmap:Kansas ; Kentucky ; Louisiana ; Maine ; Maryland ; Massachusetts ; Michigan ; Minnesota | links
 builds_on: countries-regions-6
+sources: Louisiana Purchase, Wikipedia => https://en.wikipedia.org/wiki/Louisiana_Purchase ;; Brown v. Board of Education, Wikipedia => https://en.wikipedia.org/wiki/Brown_v._Board_of_Education ;; Maine, Wikipedia => https://en.wikipedia.org/wiki/Maine ;; Lake Itasca, Wikipedia => https://en.wikipedia.org/wiki/Lake_Itasca
 ---
 
 ## Why it matters
 
 In this lesson: Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan and Minnesota.
 
-These states stretch from the Great Plains to New England and the Gulf of Mexico. Between them they tell the story of the American Revolution, the car, French colonial America and the heartland of farming.
+This group covers the place the American Revolution began, the home of the car industry, the source of the Mississippi and the state with a French legal system. Several of these states also border Canada or trade heavily with it, from Maine next to New Brunswick to Michigan next to Ontario.
 
 ## The basic idea
 
-Massachusetts is where the American Revolution began: the Boston Tea Party of 1773 and the first battles at Lexington and Concord in 1775. The Pilgrims landed at Plymouth in 1620. Today Boston is a hub of universities like Harvard and MIT and of biotech. Its New England neighbour Maine is the most north-easterly state, known for forests, lobster and a rocky coast. Maryland, around Chesapeake Bay, wraps around Washington, D.C. and provided the land for the capital.
+**Massachusetts** is where the American Revolution started: the Boston Tea Party in 1773 and the first battles at Lexington and Concord in 1775. The Pilgrims landed at Plymouth in 1620. Today Boston is a centre of universities such as Harvard and MIT and of biotech. Its New England neighbour **Maine** is the most northeasterly state, known for forests, lobster and a rocky coast. It borders only one other state, New Hampshire, but shares long borders with Quebec and New Brunswick. **Maryland**, wrapped around Chesapeake Bay, gave the land for Washington, D.C.
 
-Louisiana was named for King Louis XIV of France. The US bought the vast French territory of Louisiana in 1803, doubling its size; the state keeps a French legal tradition, the civil code, unlike every other state. New Orleans, near the mouth of the Mississippi, is the birthplace of jazz.
+**Louisiana** was named for King Louis XIV of France. Its civil law comes from the French and Spanish tradition, unlike every other state, and it calls its counties parishes. New Orleans, near the mouth of the Mississippi, is the birthplace of jazz.
+
+The Midwest and Plains bring industry and farms. **Michigan** is the home of the American car industry, with Ford, General Motors and Chrysler (now part of Stellantis) all rooted around Detroit. Its two peninsulas touch four of the five Great Lakes. **Minnesota**, the "Land of 10,000 Lakes", holds the source of the Mississippi at Lake Itasca. **Kansas** is wheat country on the Great Plains, and the case Brown v. Board of Education, which ended legal school segregation in 1954, began in its capital, Topeka. **Kentucky**, south of the Ohio River, is known for horse racing, especially the Kentucky Derby, and for bourbon.
 
 ## How it works
 
-The Midwest and Plains show America's industry and farms. Michigan is the home of the car industry: Ford, General Motors and Chrysler all grew up around Detroit, earning it the name Motor City. Its two peninsulas are surrounded by four of the five Great Lakes. Minnesota, the land of 10,000 lakes, is the source of the Mississippi River.
+Example: In 1803 the United States bought the Louisiana territory from France for $15 million. The land covered about 530 million acres (about 2.1 million square kilometres). Divide: $15,000,000 ÷ 530,000,000 acres ≈ $0.03, about three cents an acre. The purchase roughly doubled the size of the country and gave it control of the Mississippi and the port of New Orleans. Napoleon sold because he needed money for war in Europe and had lost his army in Haiti.
 
-Kansas, in the middle of the country, is wheat land on the Great Plains, at the heart of Tornado Alley; in 1954 the Supreme Court case Brown v. Board of Education, which ended legal segregation in schools, began there. Kentucky, south of the Ohio River, is known for horse racing, especially the Kentucky Derby, and bourbon whiskey.
+The territory reached far beyond today's Louisiana. All or part of 15 future states, from Louisiana and Missouri to Montana and Minnesota, came from it, along with small pieces of what are now Alberta and Saskatchewan.
 
 ## Watch out for
 
-The Louisiana Purchase covered far more than today's state of Louisiana: nearly a quarter of the modern US. Minnesota, not Wisconsin, holds the source of the Mississippi. Brown v. Board came from Topeka, Kansas, not from a southern state.
+The Louisiana Purchase was not just the state of Louisiana: it covered nearly a quarter of the modern US. And Brown v. Board of Education came from Topeka, Kansas, not from a state of the Deep South.
 
 ## Questions
 
 Type: short
-Q: In which state did the American Revolution begin?
-A: Massachusetts.
-Why: The first battles were at Lexington and Concord in 1775.
-
-Type: recall
-Q: Why is Louisiana's legal system different from every other US state's?
-A: It was a French and Spanish colony, so it kept a civil-law tradition based on a written code, while other states follow English common law.
-Why: The US bought Louisiana from France in 1803.
+Q: In which state did the first battles of the American Revolution take place, at Lexington and Concord?
+A: Massachusetts
+Choices: Virginia ; Pennsylvania ; New York
+Why: Fighting began there in April 1775, two years after the Boston Tea Party.
 
 Type: short
-Q: Which state is home to the US car industry, around Detroit?
-A: Michigan.
-Why: Ford, General Motors and Chrysler all grew up there.
+Q: About how much per acre did the US pay for the Louisiana Purchase?
+A: About three cents
+Also: 3 cents ; three cents
+Choices: About three dollars ; About thirty cents ; About thirty dollars
+Why: $15 million for about 530 million acres is roughly three cents an acre.
 
 Type: short
-Q: The Supreme Court case that ended legal school segregation in 1954 began in which state?
-A: Kansas.
-Why: Brown v. Board of Education started in Topeka.
+Q: Which state's legal system comes from the French and Spanish civil-law tradition?
+A: Louisiana
+Choices: Maine ; Maryland ; Kentucky
+Why: Louisiana kept its civil code and calls its counties parishes.
 
 Type: short
-Q: Which city near the mouth of the Mississippi is the birthplace of jazz?
-A: New Orleans.
-Why: Its mix of African, Caribbean, French and Spanish cultures produced jazz around 1900.
+Q: The source of the Mississippi River is in which state?
+A: Minnesota
+Choices: Wisconsin ; Michigan ; Missouri
+Why: The river begins at Lake Itasca in northern Minnesota.
 
-Type: order
-Q: Put these in order, earliest first.
-Items: The Pilgrims land at Plymouth ; The Boston Tea Party ; The Louisiana Purchase ; Brown v. Board of Education
-Why: 1620, 1773, 1803, 1954.
+Type: short
+Q: Which state borders only one other US state but two Canadian provinces?
+A: Maine
+Choices: Michigan ; Minnesota ; Massachusetts
+Why: Maine touches New Hampshire, Quebec and New Brunswick.
 
-Type: explain
-Q: In two to four sentences of your own, explain how the Louisiana Purchase changed the United States.
-Model: In 1803 the US bought France's vast Louisiana territory, roughly doubling the size of the country. It gave the US the Mississippi valley and New Orleans, opening the West to settlement. The state of Louisiana kept its French legal traditions as a legacy.
+Type: short
+Q: The Brown v. Board of Education case began in which city?
+A: Topeka, Kansas
+Also: Topeka
+Choices: Little Rock, Arkansas ; Montgomery, Alabama ; Louisville, Kentucky
+Why: The 1954 ruling ended legal segregation in public schools.
+
+Type: short
+Q: Which state is the traditional home of the American car industry?
+A: Michigan
+Choices: Ohio ; Indiana ; Kentucky
+Why: Ford, General Motors and Chrysler all grew up around Detroit.

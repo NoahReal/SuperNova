@@ -1,85 +1,81 @@
 ---
 id: languages-2
-title: Russian, Urdu and Indonesian
+title: Russian, German, Japanese, Korean and more
 unit: languages
 visuals: photo:Urdu | map:Pakistan | links
 builds_on: languages-1
+sources: Hangul, Wikipedia => https://en.wikipedia.org/wiki/Hangul ;; Japanese writing system, Wikipedia => https://en.wikipedia.org/wiki/Japanese_writing_system ;; Indonesian language, Wikipedia => https://en.wikipedia.org/wiki/Indonesian_language ;; Swahili language, Wikipedia => https://en.wikipedia.org/wiki/Swahili_language
 ---
 
 ## Why it matters
 
 In this lesson: Russian, Urdu, Indonesian, German, Japanese, Swahili, Korean and Italian.
 
+Each of these languages is spoken by tens of millions of people, and each has one feature that makes it easy to spot: an alphabet, a script or a grammar habit. Learning those features helps you recognize a language on a sign, a menu or a screen.
+
 ## The basic idea
 
-Russian: Indo-European (Slavic).
+You can often identify a language by how it is written before you understand a word.
 
-Urdu: Pakistan's national language; Perso-Arabic script.
+Russian is a Slavic language, part of the large Indo-European family, and it uses the Cyrillic alphabet. Urdu, Pakistan's national language, is written in a flowing Perso-Arabic script, right to left. Japanese mixes three scripts in one sentence: kanji (characters borrowed from Chinese), hiragana (for grammar endings and native words) and katakana (mostly for foreign words). Korean uses Hangul, an alphabet whose letters are grouped into syllable blocks.
 
-Indonesian: Standardised Malay; simple grammar.
+German is easy to spot in Latin letters: it capitalizes every noun and builds long compound words. Italian stays close to Latin in many words, which is why it is often called the closest major language to it.
 
-German: Long compound words; capitalises all nouns.
+## How it works
 
-## More to know
+Some languages were shaped on purpose. Hangul was created under King Sejong the Great and published in 1446 (work on it was finished around 1443). Before that, Koreans wrote with Chinese characters, which few ordinary people could learn. Sejong's goal was an alphabet anyone could pick up quickly, and the shapes of some consonants even show the position of the mouth when you say them. South Korea celebrates Hangul Day every October 9.
 
-Japanese: Three scripts: hiragana, katakana and kanji.
+Indonesian is a standardized form of Malay that was chosen as a national language in 1928, partly because it was already a trading language and belonged to no single large ethnic group. Its grammar has no verb tenses or grammatical gender, which makes it friendly for beginners. Swahili plays a similar role in East Africa: it is a common second language from Kenya and Tanzania to Uganda and beyond, and it borrowed many words from Arabic through centuries of coastal trade.
 
-Swahili: Lingua franca of East Africa.
+Example: German compounds. "Handschuh" (glove) is "Hand" (hand) plus "Schuh" (shoe), so a glove is literally a "hand shoe". Longer ones stack further: "Krankenhaus" (hospital) is "kranken" (sick) plus "Haus" (house). Every one of those nouns starts with a capital letter, which is a quick way to recognize written German.
 
-Korean: Hangul alphabet invented in 1443 by King Sejong.
+## Watch out for
 
-Italian: Closest major language to Latin.
+Japanese and Chinese are not the same language. Japanese borrowed Chinese characters (kanji), but its grammar, sounds and native words are completely different, and it adds two scripts of its own. A Chinese reader can guess the meaning of some Japanese signs but cannot read Japanese sentences.
 
 ## Questions
 
 Type: short
-Q: Indo-European (Slavic). Which language is this?
-A: Russian
-Choices: Mandarin Chinese ; Italian
+Q: Which alphabet does Russian use?
+A: Cyrillic
+Choices: Latin ; Greek ; Devanagari
+Why: Cyrillic is used by Russian, Ukrainian, Bulgarian, Serbian and other languages.
 
 Type: short
-Q: Pakistan's national language, Perso-Arabic script. Which language is this?
-A: Urdu
-Choices: Cree ; Esperanto
-
-Type: short
-Q: Standardised Malay, simple grammar. Which language is this?
-A: Indonesian
-Choices: Turkish ; Urdu
-
-Type: short
-Q: Long compound words, capitalises all nouns. Which language is this?
+Q: Which language capitalizes every noun?
 A: German
-Choices: Inuktitut ; Russian
+Choices: Italian ; Indonesian ; Swahili
+Why: German capitalizes all nouns, not just names, which makes it easy to spot in writing.
 
 Type: short
-Q: Three scripts: hiragana, katakana and kanji. Which language is this?
-A: Japanese
-Choices: Spanish ; Turkish
+Q: Which of Japanese's three scripts is used mainly for foreign words?
+A: Katakana
+Choices: Hiragana ; Kanji ; Hangul
+Why: Hiragana handles grammar and native words, kanji are borrowed Chinese characters, and Hangul is Korean.
 
 Type: short
-Q: Lingua franca of East Africa. Which language is this?
+Q: Which ruler had the Korean alphabet, Hangul, created?
+A: King Sejong the Great
+Also: Sejong ; King Sejong
+Choices: Emperor Meiji ; Kublai Khan ; Emperor Qin Shi Huang
+Why: Sejong published Hangul in 1446 so ordinary people could learn to read.
+
+Type: short
+Q: Indonesian is a standardized form of which language?
+A: Malay
+Choices: Javanese ; Tagalog ; Thai
+Why: Malay was already a regional trade language, so it became Indonesia's national language.
+
+Type: short
+Q: Which language is a common second language across East Africa?
 A: Swahili
-Choices: Mandarin Chinese ; Russian
+Also: Kiswahili
+Choices: Amharic ; Zulu ; Yoruba
+Why: Swahili links Kenya, Tanzania, Uganda and neighbours, and carries many Arabic loanwords.
 
 Type: short
-Q: Hangul alphabet invented in 1443 by King Sejong. Which language is this?
-A: Korean
-Choices: Swahili ; Mandarin Chinese
-
-Type: short
-Q: Closest major language to Latin. Which language is this?
-A: Italian
-Choices: Mi'kmaw ; English
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Russian, Urdu, Indonesian, German).
-Model: Russian: Indo-European (Slavic). Urdu: Pakistan's national language, Perso-Arabic script. Indonesian: Standardised Malay, simple grammar.
-
-Type: explain
-Q: Compare Russian and Urdu. What is each one, and what is the key difference between them?
-Model: Russian: Indo-European (Slavic). Urdu: Pakistan's national language, Perso-Arabic script.
-
-Type: explain
-Q: Compare Indonesian and German. What is each one, and what is the key difference between them?
-Model: Indonesian: Standardised Malay, simple grammar. German: Long compound words, capitalises all nouns.
+Q: What is the literal meaning of the German word "Handschuh" (glove)?
+A: Hand shoe
+Also: hand-shoe
+Choices: Hand hat ; Hand house ; Hand coat
+Why: German builds new nouns by joining old ones: Hand plus Schuh.

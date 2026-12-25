@@ -4,53 +4,82 @@ title: The first peoples of a continent
 unit: first
 visuals: cmap:First Nations ; Inuit ; Métis ; Language families ; Ways of life
 builds_on: north
+sources: Indigenous peoples in Canada, Wikipedia => https://en.wikipedia.org/wiki/Indigenous_peoples_in_Canada ;; First Nations in Canada, Wikipedia => https://en.wikipedia.org/wiki/First_Nations_in_Canada ;; Inuit, Wikipedia => https://en.wikipedia.org/wiki/Inuit ;; Name of Canada, Wikipedia => https://en.wikipedia.org/wiki/Name_of_Canada
 ---
 
 ## Why it matters
 
-People lived in what is now Canada for at least 12,000 years before Europeans arrived. Their nations, economies and diplomacy shaped everything that came after, and their rights remain central to Canadian law today.
+In this lesson: First Nations, Inuit, Métis, language families and ways of life.
+
+People lived in what is now Canada for at least 12,000 years before Europeans arrived, and probably much longer. Their nations, trade routes and diplomacy shaped everything that came after, from the fur trade to the treaties. Their rights are written into the constitution, so you will meet them again in almost every later lesson.
 
 ## The basic idea
 
-The constitution recognises three groups of Indigenous peoples: First Nations, Inuit and Métis. First Nations are many distinct nations, such as the Cree, Mi'kmaq, Anishinaabe, Haida and Blackfoot, speaking dozens of languages from about a dozen families.
+There was never one "Indigenous people" in Canada. There were, and are, many distinct nations, each with its own language, laws and territory. Section 35 of the Constitution Act, 1982 recognises three broad groups.
 
-The Inuit live across the Arctic. The Métis are a distinct people who grew from unions between fur traders and First Nations women, with their own culture and language, Michif.
+**First Nations** are the many nations south of the Arctic: the Mi'kmaq, Cree, Anishinaabe, Haudenosaunee, Blackfoot, Haida and hundreds more. Today there are more than 600 First Nations communities. **Inuit** live across the Arctic, in a homeland called Inuit Nunangat, which stretches from the Yukon coast to Labrador. The **Métis** are a distinct people who grew out of the fur trade, from families formed by European traders and First Nations women. They developed their own culture, flag and language, Michif, centred on the Red River area of today's Manitoba.
+
+More than 70 Indigenous languages are still spoken in Canada. They belong to about a dozen language families, such as Algonquian (Cree, Mi'kmaq, Ojibwe), Iroquoian (Mohawk) and Inuit languages such as Inuktitut. Many are endangered.
 
 ## How it works
 
-Ways of life fitted the land. On the Pacific coast, nations such as the Haida grew rich on salmon and cedar, built large plank houses and carved totem poles. On the Plains, nations followed the bison. In the east, the Haudenosaunee and Wendat farmed corn, beans and squash, while the Mi'kmaq and Cree hunted, fished and gathered across the seasons.
+Ways of life fitted the land. On the Pacific coast, nations such as the Haida grew wealthy on salmon and red cedar, built large plank houses and carved totem poles that record family histories. On the Plains, the Blackfoot and others followed the bison. In the east, the Haudenosaunee and Wendat farmed corn, beans and squash in large villages, while the Mi'kmaq and Cree moved with the seasons to hunt, fish and gather. Inuit hunted seals, whales and caribou with tools such as the kayak and harpoon.
 
-Trade networks crossed the continent long before Europeans; copper, shells and obsidian moved thousands of kilometres.
+Trade networks crossed the continent long before Europeans came. Copper from Lake Superior, shells from the coasts and obsidian (volcanic glass) moved thousands of kilometres.
 
-## A closer look
+Example: The 2021 census counted about 1.8 million Indigenous people out of about 36.3 million Canadians, or about 5%. Of those, about 1.05 million identified as First Nations, about 624,000 as Métis and about 70,500 as Inuit. Add them up and First Nations make up roughly 58% of the total. The Indigenous population is also younger and growing faster than the Canadian average.
 
-Many Canadian place names come from Indigenous languages: Canada itself from kanata, a Haudenosaunee word meaning village or settlement, which Jacques Cartier heard in 1535, along with Ottawa, Toronto, Quebec, Manitoba and Saskatchewan.
+Many place names come from Indigenous languages. Canada itself comes from kanata, an Iroquoian word for village, which Jacques Cartier heard near today's Quebec City in 1535. Ottawa, Toronto, Manitoba and Saskatchewan also have Indigenous roots.
 
 ## Watch out for
 
-The term Indian survives in law, in the Indian Act, but is now generally avoided; First Nations, Inuit and Métis are the preferred names. Inuit should not be called Eskimo.
+The word "Indian" survives in law, in the Indian Act, but it is outdated in everyday speech. Say First Nations, Inuit or Métis, or better still name the nation: Mi'kmaq, Cree, Haida. Inuit means "the people", so avoid the older word Eskimo, and don't add "people" after Inuit.
+
 ## Questions
 
-Type: recall
-Q: Which three groups of Indigenous peoples does the constitution recognise?
-A: First Nations, Inuit and Métis.
-Why: Section 35 names all three.
+Type: short
+Q: Which three groups of Indigenous peoples does section 35 of the constitution recognise?
+A: First Nations, Inuit and Métis
+Also: First Nations Inuit Métis ; Indians Inuit and Métis
+Choices: First Nations, Cree and Inuit ; Inuit, Haida and Métis ; First Nations, Acadians and Métis
+Why: The Constitution Act, 1982 names all three as Aboriginal peoples of Canada.
 
-Type: recall
+Type: short
 Q: Who are the Métis?
-A: A distinct Indigenous people who grew from unions between European fur traders and First Nations women, with their own culture and language.
-Why: Their language is Michif.
+A: A distinct people who grew out of the fur trade, with their own culture and language
+Also: a distinct Indigenous people from the fur trade ; descendants of fur traders and First Nations women
+Choices: An Arctic people related to the Inuit ; A branch of the Cree nation ; French settlers who farmed the St. Lawrence
+Why: Families formed by traders and First Nations women became a nation with its own language, Michif.
 
-Type: recall
+Type: short
+Q: What is the name of the Inuit homeland that stretches from the Yukon coast to Labrador?
+A: Inuit Nunangat
+Choices: Rupert's Land ; Haida Gwaii ; Acadia
+Why: Inuit Nunangat covers the Arctic regions where most Inuit live.
+
+Type: short
 Q: Where does the name Canada come from?
-A: From kanata, a Haudenosaunee word for village or settlement, heard by Jacques Cartier in 1535.
-Why: He used it for the whole region.
+A: Kanata, an Iroquoian word for village
+Also: kanata ; a word for village
+Choices: A Spanish phrase meaning "nothing here" ; A French word for maple ; The name of a Cree chief
+Why: Jacques Cartier heard the word in 1535 and used it for the whole region.
 
-Type: recall
-Q: How did the way of life of Pacific coast nations like the Haida differ from that of Plains nations?
-A: The Haida lived settled lives rich in salmon and cedar, with large houses; Plains nations followed the bison.
-Why: Ways of life fitted the land.
+Type: short
+Q: How did Pacific coast nations like the Haida mainly support themselves?
+A: Salmon and red cedar from the coast and forests
+Also: salmon and cedar ; fishing
+Choices: Following the bison herds ; Farming corn, beans and squash ; Hunting seals on sea ice
+Why: Rich coastal resources let the Haida build large settled villages and plank houses.
 
-Type: explain
-Q: In two to four sentences of your own, explain the first peoples of a continent, with one specific example.
-Model: The constitution recognises three groups of Indigenous peoples: First Nations, Inuit and Métis. First Nations are many distinct nations, such as the Cree, Mi'kmaq, Anishinaabe, Haida and Blackfoot, speaking dozens of languages from about a dozen families.
+Type: short
+Q: About what share of Canada's population identified as Indigenous in the 2021 census?
+A: About 5%
+Also: 5% ; five percent
+Choices: About 1% ; About 15% ; About 25%
+Why: About 1.8 million out of 36.3 million people identified as First Nations, Métis or Inuit.
+
+Type: short
+Q: Which language family includes Cree, Mi'kmaq and Ojibwe?
+A: Algonquian
+Choices: Iroquoian ; Inuit languages ; Salishan
+Why: Algonquian languages are spread across a huge area from the Atlantic to the Rockies.

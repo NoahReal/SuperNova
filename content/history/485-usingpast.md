@@ -5,7 +5,7 @@ when: 2026 | today
 unit: debates
 visuals: photo:Library of Congress | links
 builds_on: causes
-sources: Appeasement, Wikipedia => https://en.wikipedia.org/wiki/Appeasement ;; Thinking in Time, Wikipedia => https://en.wikipedia.org/wiki/Thinking_in_Time ;; The Guns of August, Wikipedia => https://en.wikipedia.org/wiki/The_Guns_of_August ;; United States in the Vietnam War, Wikipedia => https://en.wikipedia.org/wiki/United_States_in_the_Vietnam_War
+sources: Appeasement, Wikipedia => https://en.wikipedia.org/wiki/Appeasement ;; Richard Neustadt, Wikipedia => https://en.wikipedia.org/wiki/Richard_Neustadt ;; The Guns of August, Wikipedia => https://en.wikipedia.org/wiki/The_Guns_of_August ;; United States in the Vietnam War, Wikipedia => https://en.wikipedia.org/wiki/United_States_in_the_Vietnam_War
 ---
 
 ## Why it matters

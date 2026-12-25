@@ -1,78 +1,80 @@
 ---
 id: food-cuisine-5
-title: Tagine, Hummus and falafel and Feijoada
+title: Tagine, falafel, feijoada and the drinks that changed the world
 unit: food-cuisine
 visuals: photo:Tagine | map:Ethiopia ; Yemen | links
 builds_on: food-cuisine-4
+sources: History of coffee, Wikipedia => https://en.wikipedia.org/wiki/History_of_coffee ;; History of chocolate, Wikipedia => https://en.wikipedia.org/wiki/History_of_chocolate ;; Ceviche, Wikipedia => https://en.wikipedia.org/wiki/Ceviche ;; Tagine, Wikipedia => https://en.wikipedia.org/wiki/Tagine
 ---
 
 ## Why it matters
 
-In this lesson: Tagine, Hummus and falafel, Feijoada, Ceviche, Chocolate, Coffee and Tea.
+In this lesson: tagine, hummus and falafel, feijoada, ceviche, chocolate, coffee and tea.
+
+The first four are national favourites from North Africa, the Middle East and South America. The last three are crops that crossed oceans, built empires and now sit in almost every kitchen. Your morning coffee has a longer history than most countries.
 
 ## The basic idea
 
-Tagine: Slow-cooked stew named after its cone-shaped pot.
+Good everyday food often names its cooking method, and the world's favourite drinks began as local plants.
 
-Hummus and falafel: Chickpea dip and fried chickpea balls.
+A tagine is a slow-cooked stew from North Africa, especially Morocco, named after the clay pot it is cooked in. The pot's cone-shaped lid catches steam and lets it drip back down, so the food stays moist with little water. Hummus is a dip of mashed chickpeas, tahini (sesame paste), lemon and garlic; falafel are fried balls of ground chickpeas or fava beans. Both are staples across the eastern Mediterranean. Feijoada is Brazil's best-known dish: black beans stewed with pork and sausage, served with rice, orange slices and toasted cassava flour. Ceviche, Peru's national dish, is raw fish "cooked" in lime juice: the acid firms the flesh and turns it opaque without heat.
 
-Feijoada: Black bean and pork stew.
+## How it works
 
-Ceviche: Raw fish cured in citrus.
+Example: Coffee's 600-year trip. A popular legend says an Ethiopian goat herder named Kaldi noticed his goats dancing after eating coffee berries. The records are firmer from the 1400s, when Sufi religious communities in Yemen drank coffee to stay awake for night prayers. Coffeehouses spread through the Ottoman Empire, with famous ones in Istanbul by the 1550s, and reached Europe in the 1600s. Coffee arabica plants still grow wild in Ethiopia today.
 
-## More to know
+Chocolate made a similar journey. In Mesoamerica, the Maya and later the Aztecs ground cacao beans into a bitter, frothy drink, often spiced with chili, and the Aztecs even used the beans as money. Spanish traders brought cacao to Europe in the 1500s, where people added sugar. The first solid chocolate bar was sold in England in 1847.
 
-Chocolate: Cacao was used by the Maya and Aztecs; sweetened in Europe.
+Tea began in China, where it has been drunk for thousands of years. It reached Japan with Buddhist monks and Europe through Dutch and British traders in the 1600s. Tea is often called the most consumed drink in the world after water.
 
-Coffee: Discovered in Ethiopia; spread via Yemen and the Ottoman Empire.
+## Watch out for
 
-Tea: Most consumed drink after water.
+Ceviche is raw fish, not cooked fish. Lime juice changes the texture so it looks cooked, but it does not heat the fish or kill all bacteria the way cooking does. That is why ceviche is made only with very fresh fish and eaten soon after it is prepared.
 
 ## Questions
 
 Type: short
-Q: Slow-cooked stew named after its cone-shaped pot. Which food or cuisine is this?
-A: Tagine
-Choices: Feijoada ; Tea
+Q: What is a tagine named after?
+A: The clay pot it is cooked in
+Also: the pot ; its cone-shaped pot
+Choices: The city where it was invented ; Its main spice ; The cook who created it
+Why: The cone-shaped lid returns steam to the stew so it stays moist.
 
 Type: short
-Q: Chickpea dip and fried chickpea balls. Which food or cuisine is this?
-A: Hummus and falafel
-Choices: Tacos ; Pad thai
+Q: What is the main ingredient in hummus?
+A: Chickpeas
+Also: garbanzo beans
+Choices: Lentils ; Black beans ; Eggplant
+Why: Hummus is mashed chickpeas with tahini, lemon and garlic.
 
 Type: short
-Q: Black bean and pork stew. Which food or cuisine is this?
-A: Feijoada
-Choices: Ceviche ; Pasta
+Q: Feijoada is the best-known dish of which country?
+A: Brazil
+Choices: Portugal ; Argentina ; Mexico
+Why: Brazil's feijoada is a black bean and pork stew served with rice and orange slices.
 
 Type: short
-Q: Raw fish cured in citrus. Which food or cuisine is this?
-A: Ceviche
-Choices: Croissant ; Barbecue
+Q: In ceviche, what "cooks" the raw fish?
+A: Lime juice
+Also: citrus juice ; lemon or lime juice ; acid
+Choices: Hot oil ; Salt water ; Vinegar and sugar syrup
+Why: The citric acid firms the fish and turns it opaque without heat.
 
 Type: short
-Q: Cacao was used by the Maya and Aztecs, sweetened in Europe. Which food or cuisine is this?
-A: Chocolate
-Choices: Hummus and falafel ; Nanaimo bar
+Q: In which country did coffee plants originate?
+A: Ethiopia
+Choices: Brazil ; Colombia ; Turkey
+Why: Coffee grows wild in Ethiopia and was first drunk widely in nearby Yemen.
 
 Type: short
-Q: Discovered in Ethiopia, spread via Yemen and the Ottoman Empire. Which food or cuisine is this?
-A: Coffee
-Choices: Ceviche ; Lobster supper
+Q: Which ancient people drank cacao and used the beans as money?
+A: The Aztecs
+Also: Aztecs ; Mexica
+Choices: The Inca ; The Romans ; The Egyptians
+Why: Aztecs prized cacao so highly that the beans served as currency.
 
 Type: short
-Q: Most consumed drink after water. Which food or cuisine is this?
-A: Tea
-Choices: Pho ; Dim sum
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Tagine, Hummus and falafel, Feijoada, Ceviche).
-Model: Tagine: Slow-cooked stew named after its cone-shaped pot. Hummus and falafel: Chickpea dip and fried chickpea balls. Feijoada: Black bean and pork stew.
-
-Type: explain
-Q: Compare Tagine and Hummus and falafel. What is each one, and what is the key difference between them?
-Model: Tagine: Slow-cooked stew named after its cone-shaped pot. Hummus and falafel: Chickpea dip and fried chickpea balls.
-
-Type: explain
-Q: Compare Feijoada and Ceviche. What is each one, and what is the key difference between them?
-Model: Feijoada: Black bean and pork stew. Ceviche: Raw fish cured in citrus.
+Q: Where did tea drinking begin?
+A: China
+Choices: India ; England ; Japan
+Why: Tea spread from China to Japan with monks and to Europe in the 1600s.

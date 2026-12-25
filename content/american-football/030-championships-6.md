@@ -1,90 +1,102 @@
 ---
 id: championships-6
-title: Super Bowl XLI (2007), XLII (2008) and XLIII (2009)
+title: Super Bowls XLI to XLVIII: the Mannings, the helmet catch and the Legion of Boom
 unit: championships
 visuals: cmap:Super Bowl XLI (2007) ; Super Bowl XLII (2008) ; Super Bowl XLIII (2009) ; Super Bowl XLIV (2010) ; Super Bowl XLV (2011) ; Super Bowl XLVI (2012) ; Super Bowl XLVII (2013) ; Super Bowl XLVIII (2014) | links
 builds_on: championships-5
+sources: List of Super Bowl champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_Super_Bowl_champions ;; Super Bowl XLII, Wikipedia => https://en.wikipedia.org/wiki/Super_Bowl_XLII ;; Super Bowl XLIV, Wikipedia => https://en.wikipedia.org/wiki/Super_Bowl_XLIV ;; Super Bowl XLVIII, Wikipedia => https://en.wikipedia.org/wiki/Super_Bowl_XLVIII
 ---
 
 ## Why it matters
 
 In this lesson: Super Bowl XLI (2007), Super Bowl XLII (2008), Super Bowl XLIII (2009), Super Bowl XLIV (2010), Super Bowl XLV (2011), Super Bowl XLVI (2012), Super Bowl XLVII (2013) and Super Bowl XLVIII (2014).
 
+Seven different teams won the Super Bowl in these eight years, a stretch with no true dynasty. Instead it's full of upsets, comebacks and brothers: both Manning quarterbacks won, and two Harbaugh brothers coached against each other.
+
 ## The basic idea
 
-Super Bowl XLI (2007): Beat Chicago Bears; MVP: Peyton Manning.
+**Peyton Manning** won his first title with Indianapolis in Super Bowl XLI, played in pouring rain in Miami. His younger brother **Eli Manning** then won twice with the New York Giants, both times by beating Tom Brady's Patriots, and was MVP of both games.
 
-Super Bowl XLII (2008): Beat New England Patriots; MVP: Eli Manning; Ended the Patriots' perfect-season bid.
+**Pittsburgh** won Super Bowl XLIII over Arizona with a famous play from each side of the ball: linebacker James Harrison returned an interception 100 yards for a touchdown at the end of the first half, and Santonio Holmes made a toe-tapping catch in the corner of the end zone with 35 seconds left to win it. **New Orleans** won Super Bowl XLIV after coach Sean Payton gambled on a surprise onside kick to start the second half, and Drew Brees was MVP. **Green Bay**'s Aaron Rodgers beat Pittsburgh a year later.
 
-Super Bowl XLIII (2009): Beat Arizona Cardinals; MVP: Santonio Holmes.
+Super Bowl XLVII, the "Harbaugh Bowl", matched brothers John Harbaugh of **Baltimore** and Jim Harbaugh of San Francisco; Baltimore won 34-31 after a power outage stopped play for 34 minutes. **Seattle**'s "Legion of Boom" defence then crushed Peyton Manning's record-setting Denver offence 43-8, and linebacker Malcolm Smith was MVP.
 
-Super Bowl XLIV (2010): Beat Indianapolis Colts; MVP: Drew Brees.
+## How it works
 
-## More to know
+Example: Super Bowl XLII, February 2008. The Patriots had won all 16 regular-season games and two playoff games: 16 + 2 = 18 wins. One more would have made them 19-0, the first unbeaten 19-game season. Trailing 14-10 late, Eli Manning escaped what looked like a sure sack and heaved the ball downfield, where David Tyree caught it by pinning it against his helmet. A few plays later Plaxico Burress caught the winning touchdown with 35 seconds left. The Giants won 17-14, and the 1972 Dolphins stayed the only perfect team.
 
-Super Bowl XLV (2011): Beat Pittsburgh Steelers; MVP: Aaron Rodgers.
+## Watch out for
 
-Super Bowl XLVI (2012): Beat New England Patriots; MVP: Eli Manning.
+The two Mannings are easy to mix up. Peyton played for Indianapolis and Denver and won two Super Bowls; Eli played his whole career for the Giants and also won two. Peyton has five regular-season MVP awards; Eli never won one but has two Super Bowl MVPs.
 
-Super Bowl XLVII (2013): Beat San Francisco 49ers; MVP: Joe Flacco.
+## The winners
 
-Super Bowl XLVIII (2014): Beat Denver Broncos; MVP: Malcolm Smith.
+Super Bowl XLI (2007): Indianapolis Colts, beating Chicago 29-17. MVP: Peyton Manning.
+
+Super Bowl XLII (2008): New York Giants, beating New England 17-14 and ending its unbeaten season. MVP: Eli Manning.
+
+Super Bowl XLIII (2009): Pittsburgh Steelers, beating Arizona 27-23. MVP: Santonio Holmes.
+
+Super Bowl XLIV (2010): New Orleans Saints, beating Indianapolis 31-17. MVP: Drew Brees.
+
+Super Bowl XLV (2011): Green Bay Packers, beating Pittsburgh 31-25. MVP: Aaron Rodgers.
+
+Super Bowl XLVI (2012): New York Giants, beating New England 21-17. MVP: Eli Manning.
+
+Super Bowl XLVII (2013): Baltimore Ravens, beating San Francisco 34-31. MVP: Joe Flacco.
+
+Super Bowl XLVIII (2014): Seattle Seahawks, beating Denver 43-8. MVP: Malcolm Smith.
 
 ## Questions
 
 Type: short
-Q: Beat Chicago Bears, MVP: Peyton Manning. Which championship is this?
-A: Super Bowl XLI (2007)
-Choices: Super Bowl XV (1981) ; Super Bowl LVII (2023)
+Q: Which team ended the Patriots' bid for a 19-0 season in Super Bowl XLII?
+A: The New York Giants
+Also: Giants ; New York Giants
+Choices: The Indianapolis Colts ; The Pittsburgh Steelers ; The Baltimore Ravens
+Why: Eli Manning's Giants won 17-14.
 
 Type: short
-Q: Beat New England Patriots, MVP: Eli Manning, Ended the Patriots' perfect-season bid. Which championship is this?
-A: Super Bowl XLII (2008)
-Choices: Alabama ; Super Bowl XXV (1991)
+Q: Who made the famous "helmet catch" in Super Bowl XLII?
+A: David Tyree
+Also: Tyree
+Choices: Plaxico Burress ; Victor Cruz ; Hakeem Nicks
+Why: He pinned the ball against his helmet to keep the winning drive alive.
 
 Type: short
-Q: Beat Arizona Cardinals, MVP: Santonio Holmes. Which championship is this?
-A: Super Bowl XLIII (2009)
-Choices: Super Bowl I (1967) ; Super Bowl XVI (1982)
+Q: Which brothers coached against each other in Super Bowl XLVII?
+A: John and Jim Harbaugh
+Also: the Harbaughs ; Harbaugh brothers
+Choices: Peyton and Eli Manning ; Rex and Rob Ryan ; Kyle and Mike Shanahan
+Why: John's Ravens beat Jim's 49ers 34-31.
 
 Type: short
-Q: Beat Indianapolis Colts, MVP: Drew Brees. Which championship is this?
-A: Super Bowl XLIV (2010)
-Choices: Super Bowl LVI (2022) ; Super Bowl XXXIV (2000)
+Q: Which linebacker returned an interception 100 yards for a touchdown in Super Bowl XLIII?
+A: James Harrison
+Also: Harrison
+Choices: Troy Polamalu ; LaMarr Woodley ; Santonio Holmes
+Why: The play came on the last snap of the first half.
 
 Type: short
-Q: Beat Pittsburgh Steelers, MVP: Aaron Rodgers. Which championship is this?
-A: Super Bowl XLV (2011)
-Choices: Super Bowl XVI (1982) ; Super Bowl XVIII (1984)
+Q: What surprise did the Saints use to start the second half of Super Bowl XLIV?
+A: An onside kick
+Also: onside kick ; surprise onside kick
+Choices: A fake punt ; A flea flicker ; A fake field goal
+Why: New Orleans recovered and scored, swinging the game against Indianapolis.
 
 Type: short
-Q: Beat New England Patriots, MVP: Eli Manning. Which championship is this?
-A: Super Bowl XLVI (2012)
-Choices: Super Bowl XXIV (1990) ; College football national champion 2024 season
-
-Type: short
-Q: Beat San Francisco 49ers, MVP: Joe Flacco. Which championship is this?
-A: Super Bowl XLVII (2013)
-Choices: Super Bowl LIX (2025) ; Grey Cup (CFL) 2021
-
-Type: short
-Q: Beat Denver Broncos, MVP: Malcolm Smith. Which championship is this?
-A: Super Bowl XLVIII (2014)
-Choices: Alabama ; Super Bowl XXXVI (2002)
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Super Bowl XLI (2007), Super Bowl XLII (2008), Super Bowl XLIII (2009), Super Bowl XLIV (2010)).
-Model: Super Bowl XLI (2007): Beat Chicago Bears, MVP: Peyton Manning. Super Bowl XLII (2008): Beat New England Patriots, MVP: Eli Manning, Ended the Patriots' perfect-season bid. Super Bowl XLIII (2009): Beat Arizona Cardinals, MVP: Santonio Holmes.
-
-Type: explain
-Q: Compare Super Bowl XLI (2007) and Super Bowl XLII (2008). What is each one, and what is the key difference between them?
-Model: Super Bowl XLI (2007): Beat Chicago Bears, MVP: Peyton Manning. Super Bowl XLII (2008): Beat New England Patriots, MVP: Eli Manning, Ended the Patriots' perfect-season bid.
-
-Type: explain
-Q: Compare Super Bowl XLIII (2009) and Super Bowl XLIV (2010). What is each one, and what is the key difference between them?
-Model: Super Bowl XLIII (2009): Beat Arizona Cardinals, MVP: Santonio Holmes. Super Bowl XLIV (2010): Beat Indianapolis Colts, MVP: Drew Brees.
+Q: What was the score of Super Bowl XLVIII?
+A: Seattle 43, Denver 8
+Also: 43-8
+Choices: Seattle 34, Denver 31 ; Seattle 29, Denver 13 ; Seattle 31, Denver 17
+Why: Seattle's defence shut down the highest-scoring offence in NFL history.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Super Bowl XLI (2007) ; Super Bowl XLII (2008) ; Super Bowl XLIII (2009) ; Super Bowl XLIV (2010) ; Super Bowl XLV (2011)
-Why: Super Bowl XLI (2007): 2007. Super Bowl XLII (2008): 2008. Super Bowl XLIII (2009): 2009. Super Bowl XLIV (2010): 2010. Super Bowl XLV (2011): 2011.
+Q: Put these Super Bowl MVPs in order, earliest first.
+Items: Peyton Manning ; Santonio Holmes ; Drew Brees ; Aaron Rodgers ; Joe Flacco
+Why: Super Bowls XLI, XLIII, XLIV, XLV and XLVII.
+
+Type: explain
+Q: Why is the Giants' win in Super Bowl XLII considered one of the biggest upsets ever?
+Model: The Patriots were 18-0 and heavily favoured, with a record-setting offence led by Tom Brady and Randy Moss. The Giants were a wild-card team that won with a fierce pass rush and an improbable late drive featuring David Tyree's helmet catch.
+Why: The loss kept the 1972 Dolphins as the only perfect team.
