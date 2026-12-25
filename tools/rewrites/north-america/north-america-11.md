@@ -1,60 +1,76 @@
 ---
 title: Capitals of Central America and Haiti
+sources: 2010 Haiti earthquake, Wikipedia => https://en.wikipedia.org/wiki/2010_Haiti_earthquake ;; Panama Canal, Wikipedia => https://en.wikipedia.org/wiki/Panama_Canal ;; Antigua Guatemala, Wikipedia => https://en.wikipedia.org/wiki/Antigua_Guatemala ;; Guatemalan Civil War, Wikipedia => https://en.wikipedia.org/wiki/Guatemalan_civil_war
 ---
 
 ## Why it matters
 
 In this lesson: Port-au-Prince, Panama City, San José, Guatemala City and Antigua Guatemala.
 
-Central America's capitals have been shaped as much by earthquakes and volcanoes as by politics. Some were moved after disasters, one guards the world's most important canal, and one is a model of stability. Their stories explain the region's fragility and its hopes.
+In this part of the Americas, geography is both a gift and a threat. A narrow strip of land made Panama rich through its canal, while volcanoes, earthquakes and storms have destroyed cities again and again. These five capitals, past and present, show how places live with that risk.
 
 ## The basic idea
 
-Earthquakes have moved capitals. Antigua Guatemala was the Spanish capital of Central America until earthquakes in 1773 destroyed much of it; the capital moved to today's Guatemala City, and Antigua, with its ruined churches under three volcanoes, is now a World Heritage site. Port-au-Prince, Haiti's capital, was devastated by an earthquake in 2010 that killed well over 100,000 people; the country has struggled to recover amid political crisis and gang control of much of the city.
+Earthquakes have even moved capitals. **Antigua Guatemala** was the Spanish capital of Central America until earthquakes in 1773 wrecked much of it. The government moved to a new site, today's **Guatemala City**, which is now the largest city in Central America. Antigua, with ruined churches beneath three volcanoes, is a UNESCO World Heritage Site. Guatemala has a large Maya population and lived through a civil war from 1960 to 1996 that killed about 200,000 people.
 
-San José, Costa Rica's capital, sits in a cool central valley and leads one of the most stable democracies in Latin America, a country that abolished its army in 1948.
+**Port-au-Prince**, Haiti's capital, was devastated by an earthquake on January 12, 2010. Estimates of the dead range from about 100,000 to more than 300,000. Since then, political crises and armed gangs controlling much of the city have made recovery very hard.
+
+**San José**, Costa Rica's capital, sits in a cool central valley at about 1,150 metres. It leads one of the most stable democracies in Latin America, in a country that abolished its army in 1948 and is known for eco-tourism.
+
+**Panama City** is the region's financial and trade hub, at the Pacific entrance of the Panama Canal, with a skyline of towers built on banking, shipping and canal revenue.
 
 ## How it works
 
-Panama City is the region's financial and trade hub, standing at the Pacific entrance of the Panama Canal, with a skyline of towers built on banking, shipping and the canal's revenue. In recent years drought has lowered the lakes that feed the canal's locks, forcing limits on the number of ships, a reminder that even the busiest trade routes depend on rain.
+The canal's locks are filled not with seawater but with fresh water from Gatun Lake, which rain refills. Every ship that passes lets water flow downhill out to the sea.
 
-Guatemala City is the largest city in Central America, the capital of a country with a large Maya population and a long history of civil war that ended in 1996.
-
-The thread: geography in this region is both a gift and a threat. The narrow land made Panama rich through its canal, but volcanoes, earthquakes and storms repeatedly destroy cities.
+Example: Each transit uses roughly 200 million litres of fresh water. On a normal day the canal handles about 36 ships: 36 × 200 million = 7.2 billion litres a day. During the severe drought of 2023 and 2024, with Gatun Lake far below normal, the canal authority cut daily slots to as few as 22 ships. That is 14 fewer ships, a cut of 14 ÷ 36 ≈ 39 percent. Ships waited for weeks or paid millions of dollars to jump the queue, and some rerouted around South America or through the Suez Canal.
 
 ## Watch out for
 
-Antigua Guatemala is different from Antigua, the Caribbean island. San José is Costa Rica's capital; there are many other San Josés. The canal's locks are filled with fresh water from lakes, so drought can limit shipping.
+Antigua Guatemala is a city, not the Caribbean island of Antigua. San José is Costa Rica's capital, not the California city of San Jose. And the canal's water problem is about rain, not the ocean: the Atlantic and Pacific cannot refill its locks.
 
 ## Questions
 
-Type: recall
-Q: Why did the capital of Spanish Central America move from Antigua Guatemala?
-A: Earthquakes in 1773 destroyed much of Antigua, so the capital was moved to today's Guatemala City.
-Why: Antigua's ruins are now a World Heritage site.
-
-Type: recall
-Q: Why can a drought limit shipping through the Panama Canal?
-A: The canal's locks use fresh water from lakes; when drought lowers the lakes, fewer ships can pass.
-Why: Each ship's passage uses millions of litres of water.
-
 Type: short
-Q: Which capital was devastated by an earthquake in 2010 that killed well over 100,000 people?
-A: Port-au-Prince, Haiti.
-Also: Port-au-Prince
-Why: Haiti has struggled to recover since.
+Q: Why did Spain move the capital of Central America away from Antigua Guatemala?
+A: Earthquakes in 1773 destroyed much of it
+Also: earthquakes ; 1773 earthquakes
+Choices: A pirate attack ; A volcano buried it completely ; The river dried up
+Why: The government moved to a new site that became Guatemala City.
 
 Type: short
 Q: Which is the largest city in Central America?
-A: Guatemala City.
-Why: It is the capital of Guatemala.
+A: Guatemala City
+Choices: Panama City ; San José ; Tegucigalpa
+Why: Guatemala City is the capital of the region's most populous country.
 
 Type: short
-Q: Which capital leads one of the most stable democracies in Latin America, in a country without an army?
-A: San José, Costa Rica.
-Also: San José ; San Jose
-Why: Costa Rica abolished its army in 1948.
+Q: In what year did a massive earthquake devastate Port-au-Prince?
+A: 2010
+Choices: 1998 ; 2004 ; 2016
+Why: The quake struck on January 12, 2010.
+
+Type: short
+Q: What refills the water used by the Panama Canal's locks?
+A: Rain, through Gatun Lake
+Also: rain ; Gatun Lake ; fresh water from lakes
+Choices: The Pacific Ocean ; The Atlantic Ocean ; Melting glaciers
+Why: Drought lowers Gatun Lake and forces the canal to limit ships.
+
+Type: short
+Q: By about what percentage did cutting daily slots from 36 to 22 ships reduce canal traffic?
+A: About 39 percent
+Also: 39% ; about 40 percent
+Choices: About 14 percent ; About 22 percent ; About 61 percent
+Why: 14 fewer ships divided by 36 is about 0.39.
+
+Type: short
+Q: Which Central American country abolished its army in 1948?
+A: Costa Rica
+Choices: Panama ; Guatemala ; Honduras
+Why: San José leads one of the region's most stable democracies.
 
 Type: explain
-Q: In two to four sentences of your own, explain how geography is both a gift and a threat in Central America.
-Model: The narrow strip of land made Panama rich, because the canal links two oceans. But the same region sits on active volcanoes and fault lines, so earthquakes have destroyed cities like Antigua and Port-au-Prince. Storms and droughts add more risk.
+Q: Why can a drought in Panama raise shipping costs around the world?
+Model: The canal's locks run on fresh water from Gatun Lake, and every ship uses millions of litres. In a drought the lake drops, so the canal must limit how many ships pass and how heavily they are loaded. Ships then wait, pay extra for slots or take much longer routes, and those costs pass on to the goods they carry.
+Why: A choke point on a world trade route spreads local problems into global prices.

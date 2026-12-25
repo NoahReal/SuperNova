@@ -1,61 +1,74 @@
 ---
 title: Boston, Miami, Seattle, Houston and Dallas
+sources: Vintage 2025 city and town population estimates, US Census Bureau => https://www.census.gov/newsroom/press-releases/2026/vintage-2025-city-town-pop-estimates.html ;; Dallas-Fort Worth metroplex, Wikipedia => https://en.wikipedia.org/wiki/Dallas%E2%80%93Fort_Worth_metroplex ;; Sunny day flooding, Wikipedia => https://en.wikipedia.org/wiki/Sunny_day_flooding ;; Houston Ship Channel, Wikipedia => https://en.wikipedia.org/wiki/Houston_Ship_Channel
 ---
 
 ## Why it matters
 
 In this lesson: Boston, Miami, Seattle, Houston and Dallas.
 
-These five cities are each the capital of a region: New England, the Caribbean gateway, the Pacific Northwest and Texas. Each one shows a different engine of modern American growth: knowledge, migration, technology, energy and business.
+These five cities each built their growth on one or two strong advantages, then drew people from everywhere. Knowing those advantages explains where the jobs are, where Canadians and others move for work, and which cities face the biggest risks.
 
 ## The basic idea
 
-Boston runs on knowledge. With Harvard, MIT and dozens of other universities and hospitals, it is a world centre of biotech, medicine and education. It is also one of the oldest US cities, where the Revolution began.
+**Boston** runs on knowledge. With Harvard, MIT, dozens of other universities and some of the world's top hospitals, it is a global centre of biotech, medicine and education. It is also one of the oldest US cities, where the Revolution began, and the closest big US city to the Maritimes.
 
-Miami runs on its links south. More than half its people were born abroad, mostly in Latin America and the Caribbean; it is the banking, trade and media hub for the whole region. It also faces the clearest climate threat of any big US city, with streets that flood at high tide as sea levels rise.
+**Miami** runs on its links south. More than half its residents were born outside the US, mostly in Latin America and the Caribbean, and it is the banking, trade and media hub for the whole region. It also faces one of the clearest climate threats of any big US city: built on porous limestone at sea level, some streets flood at high tide even on sunny days.
 
-Seattle runs on technology and trade with Asia: Microsoft, Amazon and the port, along with Boeing's long history in aircraft.
+**Seattle** runs on technology and trade with Asia. Microsoft, Amazon and the port sit there, and Boeing built its first airplanes there. It is about 230 km south of Vancouver, and the two cities share the Cascadia region.
+
+Texas has two giants. **Houston** runs on energy: oil and gas companies, refineries and petrochemical plants line the Houston Ship Channel, one of the busiest ports in the US, and NASA directs human spaceflight from the Johnson Space Center. It is also one of the most diverse cities in the country. **Dallas**, with Fort Worth, is a corporate and financial hub. Many companies have moved headquarters there for lower costs, a central location and Dallas-Fort Worth International, one of the world's busiest airports.
 
 ## How it works
 
-Texas has two giants. Houston runs on energy: oil and gas companies, refineries and the petrochemical industry line its ship channel, one of the busiest ports in the US, and NASA's Johnson Space Center directs human spaceflight from there. It is also one of the most diverse cities in the country.
-
-Dallas, with Fort Worth, is a corporate and financial hub; many companies have moved their headquarters there for lower costs, central location and Dallas-Fort Worth's huge airport.
-
-The thread: each of these cities built its growth on one or two strong advantages and then attracted people from everywhere.
+Example: The Census Bureau's July 2025 estimates put Houston at 2,397,315 people and Dallas at 1,329,491. Divide: 2,397,315 ÷ 1,329,491 ≈ 1.8, so Houston city is about 80 percent bigger. Yet the Dallas-Fort Worth metro area is larger than Greater Houston, because it includes Fort Worth, Arlington, Plano and dozens of other fast-growing suburbs. Which city is "bigger" depends on whether you count city limits or the whole metro area.
 
 ## Watch out for
 
-Houston, not Dallas, is the larger of the two cities. Boston's Harvard and MIT are in neighbouring Cambridge. Miami faces flooding even without storms, called sunny-day flooding.
+Houston, not Dallas, is the larger city proper. Harvard and MIT are in Cambridge, next to Boston. And Miami's sunny-day flooding happens without any storm, when high tides push seawater up through drains and the porous ground.
 
 ## Questions
 
-Type: recall
-Q: Why does Miami face sunny-day flooding?
-A: Rising sea levels push seawater up through the porous limestone and drains at high tide, flooding streets even without rain.
-Why: It is one of the US cities most exposed to sea-level rise.
+Type: short
+Q: Which city is a world centre of biotech, with Harvard and MIT nearby?
+A: Boston
+Choices: Seattle ; Dallas ; Miami
+Why: Its universities and hospitals feed a huge life-science industry.
 
 Type: short
-Q: Which city directs human spaceflight from NASA's Johnson Space Center?
-A: Houston.
-Why: Mission Control has been there since the 1960s.
+Q: Which city is the banking and trade hub for Latin America and the Caribbean?
+A: Miami
+Choices: Houston ; Dallas ; Boston
+Why: More than half its residents were born abroad, mostly in Latin America and the Caribbean.
 
 Type: short
-Q: Which city is a world centre of biotech, medicine and universities in New England?
-A: Boston.
-Why: Harvard, MIT and many hospitals are there.
+Q: Which city has NASA's Johnson Space Center?
+A: Houston
+Choices: Dallas ; Seattle ; Miami
+Why: Mission Control for human spaceflight is in Houston.
 
 Type: short
-Q: Which city is the banking, trade and media hub for Latin America and the Caribbean?
-A: Miami.
-Why: More than half its people were born abroad.
+Q: About how many times larger is Houston city than Dallas city?
+A: About 1.8 times
+Also: 1.8 ; about 80 percent larger
+Choices: About the same ; About 3 times ; About 5 times
+Why: 2,397,315 divided by 1,329,491 is about 1.8.
 
 Type: short
-Q: Why have many companies moved their headquarters to Dallas?
-A: Lower costs, a central location and the huge Dallas-Fort Worth airport.
-Also: lower costs ; central location
-Why: Texas also has no state income tax.
+Q: Which metro area is larger, Dallas-Fort Worth or Greater Houston?
+A: Dallas-Fort Worth
+Also: DFW ; Dallas
+Choices: Greater Houston ; They are exactly equal ; Neither is in the top ten
+Why: Dallas-Fort Worth's many large suburbs push the metro total above Houston's.
+
+Type: short
+Q: What is the name for floods that happen at high tide without any storm?
+A: Sunny-day flooding
+Also: sunny day flooding ; nuisance flooding ; king tide flooding
+Choices: Flash flooding ; Storm surge ; Spring runoff
+Why: Rising seas push tidal water up through drains and porous rock in Miami.
 
 Type: explain
-Q: In two to four sentences of your own, explain how each of these cities built its growth on a particular advantage.
-Model: Boston used its universities and hospitals to lead in biotech and education. Miami used its links to Latin America, Seattle its tech firms and Pacific port, and Houston its oil and gas. Each advantage drew people and investment from across the world.
+Q: Why is Miami especially hard to protect from rising seas, even compared with other low coastal cities?
+Model: Miami sits on porous limestone, so seawater seeps up through the ground instead of only coming over the shore. That means sea walls and dikes like those in the Netherlands cannot hold the water back. As sea level rises, high tides already flood streets on sunny days, and the city must raise roads and install pumps instead.
+Why: The rock under a city decides which kinds of flood defences can work.
