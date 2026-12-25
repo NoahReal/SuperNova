@@ -1,5 +1,6 @@
 ---
 title: How Europe's economy really works
+sources: Port of Rotterdam, Wikipedia => https://en.wikipedia.org/wiki/Port_of_Rotterdam ;; Mittelstand, Wikipedia => https://en.wikipedia.org/wiki/Mittelstand ;; Nordic model, Wikipedia => https://en.wikipedia.org/wiki/Nordic_model ;; Bulgaria joins the euro, European Central Bank => https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html
 ---
 
 ## Why it matters
@@ -10,51 +11,66 @@ Europe is one of the richest regions on earth, but its wealth is built in specif
 
 ## The basic idea
 
-Two agreements remove friction. The Schengen Area lets people cross most internal borders without passport checks, so a worker can live in one country and commute to another. The eurozone gives 21 countries one currency, run by the European Central Bank in Frankfurt, so there is no cost or risk in changing money between them. The catch: countries in the euro cannot set their own interest rates or devalue their currency when times are hard.
+Two agreements remove friction. The Schengen Area lets people cross most internal borders without passport checks, so a worker can live in one country and commute to another. The eurozone gives 21 countries, since Bulgaria joined on January 1, 2026, one currency run by the European Central Bank in Frankfurt, so there is no cost or risk in changing money between them. The catch: a country in the euro cannot set its own interest rates or devalue its currency when times are hard.
 
-Goods move along a backbone. The Rhine corridor, from the Swiss Alps through Germany to the Dutch coast, is Europe's industrial spine, and Rotterdam at its mouth is Europe's largest port: containers from Asia arrive there and travel up the Rhine by barge, rail and truck.
+Goods move along a backbone. The Rhine corridor, from the Swiss Alps through Germany to the Dutch coast, is Europe's industrial spine, and Rotterdam at its mouth is Europe's largest port.
 
 ## How it works
 
-Two economic models stand out. Germany's strength comes partly from the Mittelstand: thousands of mid-sized, often family-owned firms that make specialised machines and parts and sell them worldwide. They train workers through apprenticeships and think in decades rather than quarters.
+Example: Rotterdam handled about 436 million tonnes of cargo in 2024. Divide by 365 days and that is about 1.2 million tonnes every day, more than any other port outside Asia. A container from Shanghai can be unloaded at the Maasvlakte terminals on the open sea, then travel by barge up the Rhine to Duisburg, in Germany's Ruhr, Europe's largest inland port. One large Rhine barge can carry as much as roughly 100 trucks, which is why the river still moves so much of Germany's heavy freight.
+
+Two economic models stand out. Germany's strength comes partly from the Mittelstand: thousands of mid-sized, often family-owned firms that make specialized machines and parts and sell them worldwide. They train workers through apprenticeships and plan in decades rather than quarters.
 
 The Nordic model, in Denmark, Sweden, Norway and Finland, combines open, competitive markets and free trade with high taxes, a generous welfare state and strong unions. It tends to produce high trust, high employment and low inequality.
 
-Geography still sets limits. The Alps are a barrier that trade must tunnel through, and their passes and tunnels are some of the most important routes in Europe. The Mediterranean climate gives the south its olive oil, wine and tourism, but also droughts and fires that are getting worse with climate change.
+Geography still sets limits. The Alps are a barrier that trade must tunnel through, and their passes and tunnels are some of Europe's most important routes. The Mediterranean climate gives the south its olive oil, wine and tourism, but also droughts and wildfires that are getting worse as the climate warms.
 
 ## Watch out for
 
-Not every EU country uses the euro: Sweden, Poland and Hungary, for example, keep their own currencies. Schengen and the eurozone are separate: Switzerland is in Schengen but not the euro. Rotterdam, not Hamburg or Antwerp, is Europe's largest port.
+Not every EU country uses the euro: Sweden, Denmark, Poland, Czechia, Hungary and Romania keep their own currencies. Schengen and the eurozone are separate clubs: Switzerland is in Schengen but not the euro. Rotterdam, not Hamburg or Antwerp, is Europe's largest port.
 
 ## Questions
 
-Type: recall
-Q: When an economic crisis hits, why can Greece not simply lower its interest rates or weaken its currency the way it could before 2001?
-A: Greece uses the euro, so interest rates are set by the European Central Bank for the whole eurozone and there is no Greek currency to devalue.
-Why: This was at the heart of the Greek debt crisis.
+Type: short
+Q: Which is Europe's largest port?
+A: Rotterdam
+Choices: Hamburg ; Antwerp ; Marseille
+Why: It sits at the mouth of the Rhine, Europe's busiest river corridor.
 
 Type: short
-Q: A container ship from Shanghai is bound for factories in Germany. At which port is it most likely to unload?
-A: Rotterdam.
-Why: Rotterdam, at the mouth of the Rhine, is Europe's largest port and the gateway to Germany's industrial heartland.
+Q: How many countries use the euro as of 2026?
+A: 21
+Choices: 19 ; 25 ; 27
+Why: Bulgaria became the 21st member on January 1, 2026.
 
 Type: short
-Q: What is Germany's Mittelstand?
-A: Its thousands of mid-sized, often family-owned firms, many of them world leaders in specialised machinery and parts.
+Q: What is the German Mittelstand?
+A: Mid-sized, often family-owned firms
 Also: mid-sized companies ; small and medium-sized firms
-Why: They are a backbone of German exports.
-
-Type: recall
-Q: What combination of policies defines the Nordic model?
-A: Open, competitive markets and free trade, combined with high taxes, a generous welfare state and strong unions.
-Why: The aim is a dynamic economy with high equality and trust.
+Choices: Germany's biggest car makers ; The German central bank ; A network of state-owned factories
+Why: These firms often lead world markets in narrow specialties.
 
 Type: short
-Q: Name a country that is in the Schengen Area but does not use the euro.
-A: Switzerland, Norway, Iceland, Sweden, Denmark, Poland, Czechia or Hungary, for example.
-Also: Switzerland ; Norway ; Sweden ; Poland ; Denmark ; Iceland ; Hungary ; Czechia
-Why: Schengen and the euro are separate agreements.
+Q: Which tool does a country give up when it joins the euro?
+A: Setting its own interest rates
+Also: its own monetary policy ; devaluing its currency
+Choices: Setting its own income taxes ; Running its own army ; Controlling its own borders
+Why: The European Central Bank sets one interest rate for the whole eurozone.
+
+Type: short
+Q: Which country is in the Schengen Area but does not use the euro?
+A: Switzerland
+Choices: Ireland ; Austria ; Finland
+Why: Switzerland keeps the Swiss franc but has no routine checks on its Schengen borders.
+
+Type: short
+Q: The Nordic model combines open markets with what?
+A: High taxes and a generous welfare state
+Also: welfare state ; high taxes
+Choices: Low taxes and few public services ; State ownership of most industry ; High tariffs on imports
+Why: It pairs free trade and competition with strong public services and unions.
 
 Type: explain
-Q: In two to four sentences of your own, explain the trade-off a country makes when it adopts the euro.
-Model: The euro removes exchange costs and risks, which makes trade and travel easier within the eurozone. But the country gives up control of its own interest rates and cannot devalue its currency in a crisis. It gains stability and markets but loses a tool for handling bad times.
+Q: Why can joining the euro make a recession harder for a country to escape?
+Model: A country with its own currency can cut interest rates or let its currency fall, which makes its exports cheaper and helps it recover. Inside the euro, rates are set for the whole zone by the European Central Bank and there is no national currency to devalue, so the country must cut wages and spending instead.
+Why: A shared currency trades flexibility for stability and easy trade.
