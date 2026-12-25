@@ -1,85 +1,88 @@
 ---
 id: geography-earth-science-2
-title: Earth's layers, Plate tectonics (core) and Water cycle (core)
+title: Inside the Earth, moving plates, water and time zones
 unit: geography-earth-science
 visuals: photo:Water cycle | links
 builds_on: geography-earth-science-1
 photo_from: core-general-knowledge-250/geography-earth-science-2
+sources: Plate tectonics, Wikipedia => https://en.wikipedia.org/wiki/Plate_tectonics ;; Mount Everest, Wikipedia => https://en.wikipedia.org/wiki/Mount_Everest ;; Time zone, Wikipedia => https://en.wikipedia.org/wiki/Time_zone ;; Water cycle, Wikipedia => https://en.wikipedia.org/wiki/Water_cycle
 ---
 
 ## Why it matters
 
-In this lesson: Earth's layers, Plate tectonics (core), Water cycle (core), Cardinal and intermediate directions, Time zones (core), International Date Line (core), Longest river vs. largest by discharge and Highest mountain above sea level.
+In this lesson: Earth's layers, Plate tectonics, Highest mountain above sea level, Water cycle, Time zones and the International Date Line.
+
+Earthquakes, volcanoes, the rain on your window and the time on your phone all come from how the planet is built and how it turns. Once you see the machinery, a lot of news stories make sense at a glance.
 
 ## The basic idea
 
-Explain: Earth's layers. Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel).
+Earth's surface is not fixed; it is a thin, broken shell riding on hot, slowly moving rock.
 
-Explain: Plate tectonics. Earth's lithosphere is broken into plates that move a few centimeters per year, driving earthquakes, volcanoes, and mountain building.
+From the outside in, Earth has a crust (thin, rocky), a mantle (hot rock that flows very slowly), a liquid outer core of iron and nickel, and a solid inner core of iron and nickel. The crust and the top of the mantle form the lithosphere, broken into about a dozen large plates. They move a few centimetres a year, about as fast as your fingernails grow. Where plates collide, pull apart or grind past each other, you get mountains, volcanoes and earthquakes.
 
-Explain: Water cycle. Evaporation, condensation, precipitation, and collection/runoff.
+The Himalayas formed this way, as the Indian plate pushed into Asia. Mount Everest, on the border of Nepal and China, is the highest mountain above sea level. In December 2020, the two countries jointly announced a new height of 8,848.86 m.
 
-Explain: Cardinal and intermediate directions. N, NE, E, SE, S, SW, W, NW (every 45° on a compass).
+## How it works
 
-## More to know
+Water moves in a loop. The Sun evaporates water from oceans, lakes and plants; the vapour cools and condenses into clouds; it falls as precipitation; then it collects in rivers, lakes and groundwater and flows back toward the sea. The Amazon carries far more water than any other river, while the Nile and the Amazon compete for longest depending on where you measure the source.
 
-Explain: Time zones. Earth is divided into 24 main time zones roughly 15° of longitude apart, though political borders adjust them.
+Time zones follow Earth's spin. The planet turns 360° in 24 hours, so each hour of time is 360 ÷ 24 = 15° of longitude. In practice, borders bend the zones, and Newfoundland sits on a half-hour offset. The International Date Line runs roughly along 180° longitude, in the middle of the Pacific. Cross it heading west and the calendar jumps ahead one day.
 
-Explain: International Date Line. Sits roughly along 180° longitude where calendar dates shift by a day.
+Example: The Atlantic Ocean is widening as the North American and Eurasian plates spread apart at the Mid-Atlantic Ridge, about 2.5 cm a year. Since Christopher Columbus crossed in 1492, that is about 2026 − 1492 = 534 years × 2.5 cm ≈ 1,335 cm, so roughly 13 metres. Iceland sits right on top of this ridge, which is why it has so many volcanoes.
 
-Explain: Longest river vs. largest by discharge. The Nile and Amazon compete for longest depending on measurement; the Amazon carries by far the most water.
+## Watch out for
 
-Explain: Highest mountain above sea level. Mount Everest in the Himalayas (~8,849 m / 29,032 ft).
+Thinking the crust floats on a sea of liquid lava. The mantle is almost entirely solid rock; it just flows very slowly over millions of years, like extremely stiff putty. Magma forms only in certain places, such as above subduction zones and hot spots.
 
 ## Questions
 
-Type: recall
-Q: Explain: Earth's layers.
-A: Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel).
-Choices: Certain atmospheric gases trap outgoing infrared heat, keeping Earth habitable while excess emissions warm the climate. ; The EU is a political and economic union of European member states, not the whole continent.
-
-Type: recall
-Q: Explain: Plate tectonics.
-A: Earth's lithosphere is broken into plates that move a few centimeters per year, driving earthquakes, volcanoes, and mountain building.
-Choices: Roughly 23.5°, which causes the seasons—not distance from the Sun. ; Mariana Trench in the western Pacific (Challenger Deep is nearly 11,000 m down).
+Type: short
+Q: Which layer of the Earth is liquid iron and nickel?
+A: The outer core
+Also: outer core
+Choices: The inner core ; The mantle ; The crust
+Why: The outer core is liquid, and its swirling metal creates Earth's magnetic field.
 
 Type: short
-Q: Explain: Water cycle.
-A: Evaporation, condensation, precipitation, and collection/runoff.
+Q: About how fast do tectonic plates move?
+A: A few centimetres a year
+Also: a few cm per year ; centimetres per year
+Choices: A few metres a year ; A few kilometres a year ; A few millimetres a century
+Why: Plates move at roughly the speed your fingernails grow.
 
-Type: recall
-Q: Explain: Cardinal and intermediate directions.
-A: N, NE, E, SE, S, SW, W, NW (every 45° on a compass).
-Choices: Certain atmospheric gases trap outgoing infrared heat, keeping Earth habitable while excess emissions warm the climate. ; Mount Everest in the Himalayas (~8,849 m / 29,032 ft).
+Type: short
+Q: What height for Mount Everest did Nepal and China announce in 2020?
+A: 8,848.86 m
+Also: 8848.86 ; 8,849 m ; 8849
+Choices: 8,611 m ; 9,120 m ; 8,586 m
+Why: The joint survey settled on 8,848.86 m, often rounded to 8,849 m.
 
-Type: recall
-Q: Explain: Time zones.
-A: Earth is divided into 24 main time zones roughly 15° of longitude apart, though political borders adjust them.
-Choices: Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel). ; The G7 is a group of seven major advanced economies, the G20 includes major developed and emerging economies plus the EU and African Union.
+Type: short
+Q: In the water cycle, what is it called when vapour cools into droplets that form clouds?
+A: Condensation
+Choices: Evaporation ; Precipitation ; Infiltration
+Why: Cooling turns water vapour back into tiny liquid droplets, which gather as clouds.
 
-Type: recall
-Q: Explain: International Date Line.
-A: Sits roughly along 180° longitude where calendar dates shift by a day.
-Choices: The Sahara in North Africa, largest cold desert is Antarctica. ; N, NE, E, SE, S, SW, W, NW (every 45° on a compass).
+Type: short
+Q: How many degrees of longitude does one hour of time zone cover?
+A: 15
+Also: 15 degrees ; fifteen
+Choices: 24 ; 10 ; 30
+Why: Earth turns 360° in 24 hours, and 360 ÷ 24 = 15.
 
-Type: recall
-Q: Explain: Longest river vs. largest by discharge.
-A: The Nile and Amazon compete for longest depending on measurement, the Amazon carries by far the most water.
-Choices: Crucial maritime chokepoints—Suez links the Mediterranean and Red Seas, Panama links the Atlantic and Pacific. ; Driven primarily by the gravitational pull of the Moon (and to a lesser extent the Sun) combined with Earth's rotation.
+Type: short
+Q: Which river carries the most water in the world?
+A: The Amazon
+Also: Amazon
+Choices: The Nile ; The Mississippi ; The Yangtze
+Why: The Amazon's flow is larger than the next several rivers combined.
 
-Type: recall
-Q: Explain: Highest mountain above sea level.
-A: Mount Everest in the Himalayas (~8,849 m / 29,032 ft).
-Choices: Northern and Southern are split by the Equator, Eastern and Western are split by the Prime Meridian and 180° meridian. ; The EU is a political and economic union of European member states, not the whole continent.
+Type: order
+Q: Put Earth's layers in order from the surface to the centre.
+Items: Crust ; Mantle ; Outer core ; Inner core
+Why: The thin crust sits on the thick mantle, which surrounds the liquid outer core and the solid inner core.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Earth's layers, Plate tectonics (core), Water cycle (core), Cardinal and intermediate directions).
-Model: Explain: Earth's layers. Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel). Explain: Plate tectonics. Earth's lithosphere is broken into plates that move a few centimeters per year, driving earthquakes, volcanoes, and mountain building. Explain: Water cycle. Evaporation, condensation, precipitation, and collection/runoff.
-
-Type: explain
-Q: Compare Earth's layers and Plate tectonics (core). What is each one, and what is the key difference between them?
-Model: Explain: Earth's layers. Crust, mantle, outer core (liquid iron/nickel), and inner core (solid iron/nickel). Explain: Plate tectonics. Earth's lithosphere is broken into plates that move a few centimeters per year, driving earthquakes, volcanoes, and mountain building.
-
-Type: explain
-Q: Compare Water cycle (core) and Cardinal and intermediate directions. What is each one, and what is the key difference between them?
-Model: Explain: Water cycle. Evaporation, condensation, precipitation, and collection/runoff. Explain: Cardinal and intermediate directions. N, NE, E, SE, S, SW, W, NW (every 45° on a compass).
+Q: Why do earthquakes and volcanoes cluster in certain places instead of happening randomly?
+Model: Earth's outer shell is broken into plates that move a few centimetres a year. Most of the stress, cracking and melting happens where plates meet, as they collide, separate or slide past each other. So earthquakes and volcanoes trace out the plate boundaries, like the ring around the Pacific.
+Why: Plate boundaries are where the planet's slow movement turns into sudden events.

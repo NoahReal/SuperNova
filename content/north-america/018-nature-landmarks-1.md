@@ -3,68 +3,77 @@ id: nature-landmarks-1
 title: North America's mountains, lakes and great rivers
 unit: nature-landmarks
 visuals: photo:Appalachian Mountains | map:Mexico ; Canada | links
+sources: Great Lakes, Wikipedia => https://en.wikipedia.org/wiki/Great_Lakes ;; St. Lawrence Seaway, Wikipedia => https://en.wikipedia.org/wiki/St._Lawrence_Seaway ;; Denali, Wikipedia => https://en.wikipedia.org/wiki/Denali ;; Mackenzie River, Wikipedia => https://en.wikipedia.org/wiki/Mackenzie_River
 ---
 
 ## Why it matters
 
 In this lesson: Rocky Mountains, Appalachian Mountains, Sierra Nevada, Sierra Madre, Denali, Mount Logan, Great Lakes, Lake Superior, Great Bear Lake, Lake Winnipeg, Mississippi River, Missouri River, St. Lawrence River and Mackenzie River.
 
-North America's shape is simple once you see it: young, high mountains in the west, old, worn mountains in the east, and a huge low basin between them drained by great rivers. That shape explains where people settled, how they travelled and where the continent's food is grown.
+The continent's shape is simple once you see it: high, young mountains in the west, low, old mountains in the east, and a huge interior drained by great rivers. That shape decided where explorers went, where railways ran and where cities grew.
 
 ## The basic idea
 
-In the west rises the Cordillera, a band of young mountains. The Rocky Mountains run from Canada to New Mexico. Closer to the Pacific are the Sierra Nevada in California and, in Mexico, the Sierra Madre ranges. The highest peaks are in the north-west: Denali in Alaska, at about 6,190 metres the highest in North America, and Mount Logan in Yukon, Canada's highest.
+In the west rises the Cordillera, a band of young mountains. The **Rocky Mountains** run from northern British Columbia and Alberta to New Mexico. Closer to the Pacific are the **Sierra Nevada** in California and, in Mexico, the **Sierra Madre** ranges. The highest peaks are in the northwest: **Denali** in Alaska, about 6,190 metres, is the highest in North America, and **Mount Logan** in Yukon, about 5,959 metres, is Canada's highest. In the east, the **Appalachian Mountains** run from Alabama to Newfoundland. They are hundreds of millions of years old and worn down, and for British colonists they were the barrier that kept settlement near the Atlantic.
 
-In the east are the Appalachians, running from Alabama to Newfoundland. They are very old and worn down, once as high as the Alps, and for early British colonists they were the barrier that kept settlement near the Atlantic coast.
+The interior is drained by great rivers. The **Mississippi River** and its long tributary the **Missouri River** drain about 40 percent of the lower 48 states into the Gulf of Mexico. The **Mackenzie River**, Canada's longest, flows north to the Arctic Ocean.
+
+The **Great Lakes**, Superior, Michigan, Huron, Erie and Ontario, hold about a fifth of the world's fresh surface water. **Lake Superior** is the largest freshwater lake on earth by area. The lakes drain through the **St. Lawrence River** to the Atlantic. Further north, the ice sheets left **Great Bear Lake**, the largest lake entirely inside Canada, and **Lake Winnipeg**, the remnant of a giant glacial lake.
 
 ## How it works
 
-Between the mountains is the interior, drained by great rivers. The Mississippi, with its long tributary the Missouri, drains about 40 percent of the continental US into the Gulf of Mexico; together they form one of the longest river systems in the world, and the Mississippi has been a highway for trade since before Europeans arrived. In the north, the Mackenzie is Canada's longest river, flowing north into the Arctic Ocean.
+Example: The St. Lawrence Seaway, opened in 1959 by Canada and the US, lets ships sail about 3,700 km from the Atlantic to Duluth at the western tip of Lake Superior. Along the way they climb about 183 metres, the height of a 60-storey building. Spread over the trip, that is 183 ÷ 3,700 ≈ 0.05 metres per kilometre, but most of the climb happens at a few points: the locks around Montreal, the Welland Canal bypassing Niagara Falls, and the Soo Locks at Sault Ste. Marie. A grain ship from Thunder Bay can carry Prairie wheat straight to the ocean.
 
-The Great Lakes, Superior, Michigan, Huron, Erie and Ontario, hold about a fifth of the world's surface fresh water. Lake Superior is the largest freshwater lake by area on earth. They drain through the St. Lawrence River to the Atlantic, a route that carried French explorers inland and that, with the St. Lawrence Seaway opened in 1959, lets ocean ships reach the heart of the continent.
-
-Further north lie huge lakes left by the ice sheets: Great Bear Lake, the largest lake entirely in Canada, and Lake Winnipeg.
+The rivers explain early history. French explorers and fur traders used the St. Lawrence and Great Lakes to reach deep into the continent, then the Mississippi to reach the Gulf, which is why so many interior places have French names.
 
 ## Watch out for
 
-Denali was called Mount McKinley for many years; the US officially renamed it in 2015, then reverted the federal name to McKinley in 2025, though Alaska and many people still say Denali. The Missouri is actually slightly longer than the Mississippi. Lake Superior is the largest freshwater lake by area; Lake Baikal in Russia holds more water.
+Lake Superior is the largest freshwater lake by area, but Lake Baikal in Russia holds more water. The Missouri is actually slightly longer than the Mississippi. And Denali's federal name in the US was changed back to Mount McKinley in 2025, though Alaska and many people still say Denali.
 
 ## Questions
 
-Type: recall
-Q: Why are the Appalachians so much lower and rounder than the Rockies?
-A: They are far older, and hundreds of millions of years of erosion have worn them down, while the Rockies are much younger.
-Why: The Appalachians were once as high as the Alps.
-
-Type: short
-Q: Which river system drains about 40 percent of the continental US into the Gulf of Mexico?
-A: The Mississippi, with the Missouri.
-Also: Mississippi ; Mississippi-Missouri
-Why: It has been a trade highway for centuries.
-
-Type: short
-Q: About what share of the world's surface fresh water do the Great Lakes hold?
-A: About a fifth.
-Also: 20 percent ; one fifth ; a fifth
-Why: Lake Superior alone is the largest freshwater lake by area.
-
-Type: recall
-Q: How do ocean-going ships reach cities on the Great Lakes?
-A: Through the St. Lawrence River and the St. Lawrence Seaway, opened in 1959, with locks that lift ships around rapids and Niagara Falls.
-Why: The Welland Canal bypasses Niagara Falls.
-
 Type: short
 Q: Which is the highest mountain in North America?
-A: Denali, in Alaska.
-Also: Denali ; Mount McKinley
-Why: It rises about 6,190 metres.
+A: Denali
+Also: Mount McKinley
+Choices: Mount Logan ; Mount Whitney ; Pico de Orizaba
+Why: Denali in Alaska is about 6,190 metres high.
 
 Type: short
-Q: Which is Canada's longest river, and which ocean does it flow into?
-A: The Mackenzie, into the Arctic Ocean.
-Also: Mackenzie
-Why: It drains a vast area of the north-west.
+Q: Which is Canada's highest mountain?
+A: Mount Logan
+Also: Logan
+Choices: Mount Robson ; Mount Waddington ; Mount Columbia
+Why: Mount Logan in Yukon's Saint Elias Mountains is about 5,959 metres.
+
+Type: short
+Q: Which is the largest freshwater lake in the world by area?
+A: Lake Superior
+Also: Superior
+Choices: Lake Baikal ; Lake Victoria ; Great Bear Lake
+Why: Baikal holds more water, but Superior covers more area.
+
+Type: short
+Q: Which is the largest lake entirely inside Canada?
+A: Great Bear Lake
+Choices: Lake Winnipeg ; Great Slave Lake ; Lake Athabasca
+Why: Great Bear Lake, in the Northwest Territories, is about 31,000 square kilometres.
+
+Type: short
+Q: Into which ocean does the Mackenzie River flow?
+A: The Arctic Ocean
+Also: Arctic ; Beaufort Sea
+Choices: The Pacific Ocean ; The Atlantic Ocean ; Hudson Bay
+Why: Canada's longest river runs north from Great Slave Lake to the Beaufort Sea.
+
+Type: short
+Q: About how many metres do ships climb going from the Atlantic to Lake Superior on the Seaway?
+A: About 183 metres
+Also: 183 ; about 180 metres
+Choices: About 18 metres ; About 600 metres ; About 1,800 metres
+Why: Locks lift ships about 183 metres, mostly around Montreal, Niagara and Sault Ste. Marie.
 
 Type: explain
-Q: In two to four sentences of your own, describe the basic shape of North America and why it matters.
-Model: Young, high mountains run down the west, and old, worn mountains run down the east. Between them lies a huge low interior drained by the Mississippi system and the Great Lakes. That shape guided settlement, trade routes and farming across the continent.
+Q: Why did the Appalachians matter so much to the early British colonies, while rivers like the St. Lawrence helped the French spread inland?
+Model: The Appalachians were a long ridge of forested mountains with few easy passes, so British settlers stayed on the Atlantic coastal plain for over a century. The St. Lawrence and Great Lakes gave the French a water highway deep into the interior, and from there they reached the Mississippi. Geography let a small French population claim a huge area while the larger British population stayed near the coast.
+Why: Mountains block movement and rivers speed it, which shaped who claimed the interior first.

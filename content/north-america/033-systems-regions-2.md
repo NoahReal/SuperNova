@@ -4,59 +4,75 @@ title: Regional economies: Atlantic Canada, the Prairies, Mexico and the Caribbe
 unit: systems-regions
 visuals: photo:Atlantic Canada | map:Mexico | links
 builds_on: systems-regions-1
+sources: US-Mexico trade hits new high of $872B in 2025, FreightWaves => https://www.freightwaves.com/news/us-mexico-trade-hits-new-high-of-872b-in-2025 ;; Economy of Prince Edward Island, Wikipedia => https://en.wikipedia.org/wiki/Economy_of_Prince_Edward_Island ;; Athabasca oil sands, Wikipedia => https://en.wikipedia.org/wiki/Athabasca_oil_sands ;; Bay of Fundy, Wikipedia => https://en.wikipedia.org/wiki/Bay_of_Fundy
 ---
 
 ## Why it matters
 
 In this lesson: Atlantic Canada, Prince Edward Island (deep dive), Bay of Fundy (deep dive), Canada's Prairies, Oil sands, Mexico's economy, Panama and Central America and Caribbean economies.
 
-How do different regions of North America earn their living? The answer varies enormously, from lobster and tidal power to oil sands and car factories. Each region's economy follows from its geography, and each faces its own risks.
+Every region earns its living from what its land and location offer. Knowing how each one makes money explains its politics: why fisheries matter in the Maritimes, why pipelines matter in Alberta, why tariffs worry Mexico, and why one hurricane can wreck a Caribbean year.
 
 ## The basic idea
 
-Atlantic Canada lives from the sea and from services. Fishing, especially lobster and snow crab, is worth more than ever since the cod collapse of 1992. Prince Edward Island grows about a quarter of Canada's potatoes in its red, iron-rich soil, and lives from farming, fishing and tourism. The Bay of Fundy's enormous tides carry more water in and out each day than all the world's rivers combined, which makes it a target for tidal-power projects.
+**Atlantic Canada** lives from the sea and from services. Since the northern cod collapse of 1992, shellfish such as lobster and snow crab have become the most valuable catches, and lobster is now one of Nova Scotia's top exports. Universities, health care, tourism, shipbuilding in Halifax and offshore oil in Newfoundland round out the economy.
 
-The Prairies grow grain and canola and mine potash, a fertiliser ingredient; Saskatchewan has the world's largest potash reserves. Alberta's oil sands hold one of the largest oil reserves on earth, but extracting the heavy bitumen is costly and produces more emissions than conventional oil, which makes it central to Canada's climate debates.
+**Prince Edward Island (deep dive)** grows about a quarter of Canada's potatoes in its red, iron-rich soil. Farming, fishing, food processing and tourism, much of it drawn by Anne of Green Gables and the beaches, are its main industries. The **Bay of Fundy (deep dive)**, with the world's highest tides, moves an enormous volume of water each day, which has made it a long-running test site for tidal power, though turbines have struggled in its fierce currents.
+
+**Canada's Prairies** grow wheat, canola and lentils and mine potash, a key fertilizer; Saskatchewan has the largest potash reserves in the world. Alberta's **Oil sands** hold one of the largest oil reserves on earth. The oil there is bitumen, thick as tar, so it must be mined or steamed out of the ground, which costs more and produces more emissions than ordinary oil.
+
+**Mexico's economy** is built on manufacturing for the US market: cars, electronics, appliances and aerospace parts, many made in border factories called maquiladoras. **Panama and Central America** differ: Panama earns from its canal, shipping services and banking, while countries like Honduras and El Salvador depend on coffee, clothing and money sent home by relatives abroad. **Caribbean economies** rely heavily on tourism, which leaves them exposed to hurricanes and global downturns; Trinidad and Tobago is the main exception, earning from oil and gas.
 
 ## How it works
 
-Mexico has one of the largest economies in Latin America, built on manufacturing for the US market: cars, electronics and aerospace parts, many made in factories called maquiladoras near the border. As companies move production out of China, Mexico has become the largest trading partner of the United States.
-
-Further south, Panama earns heavily from its canal and banking. Many Central American countries depend on coffee, bananas and money sent home by relatives working in the US. The Caribbean economies rely heavily on tourism, which makes them vulnerable to hurricanes and global downturns; a few, like Trinidad and Tobago, earn from oil and gas, and Guyana's new offshore oil, just south of the region, is growing faster than almost any economy on earth.
+Example: Trade between the United States and Mexico hit a record of about $872 billion US in 2025, making Mexico the largest US trading partner. Divide by the days in a year: 872 ÷ 365 ≈ 2.4. That is about $2.4 billion in goods crossing the border every day, much of it by truck through Laredo, Texas. Many products cross several times while they are being made: a car part might be cast in Mexico, machined in Michigan and installed in an assembly plant in Ontario.
 
 ## Watch out for
 
-PEI's soil is red because of iron oxide. The oil sands are mined or heated to extract bitumen, a heavy, tar-like oil. Money sent home by migrants, called remittances, is a large share of the economy in countries like Honduras and El Salvador.
+PEI's soil is red because of iron oxide, not clay. And money sent home by migrants, called remittances, makes up about a quarter of the economy in Honduras and El Salvador, more than any single export.
 
 ## Questions
 
-Type: recall
-Q: Why are Alberta's oil sands controversial even though they are so valuable?
-A: Extracting heavy bitumen is costly and produces more greenhouse gas emissions than conventional oil, putting them at the centre of Canada's climate debates.
-Why: They are one of the largest oil reserves on earth.
+Type: short
+Q: About what share of Canada's potatoes does Prince Edward Island grow?
+A: About a quarter
+Also: 25% ; one quarter
+Choices: About 5 percent ; About half ; About 75 percent
+Why: PEI's red, well-drained soil is ideal for potatoes.
 
 Type: short
-Q: Which country has become the largest trading partner of the United States?
-A: Mexico.
-Why: Manufacturing has shifted there from China.
+Q: Which province has the world's largest potash reserves?
+A: Saskatchewan
+Choices: Alberta ; Manitoba ; New Brunswick
+Why: Potash is mined deep underground across Saskatchewan and used as fertilizer.
 
 Type: short
-Q: What makes Prince Edward Island's soil red?
-A: Iron oxide.
-Also: iron ; iron oxide
-Why: That soil grows about a quarter of Canada's potatoes.
+Q: What is the thick, tar-like oil in Alberta's oil sands called?
+A: Bitumen
+Choices: Crude shale oil ; Kerosene ; Natural gas liquids
+Why: Bitumen must be mined or steamed out, which costs more than pumping ordinary oil.
 
 Type: short
-Q: What are remittances, and why do they matter in Central America?
-A: Money sent home by migrants working abroad, mostly in the US; it is a large share of the economy in countries like Honduras and El Salvador.
-Also: money sent home by migrants
-Why: Families depend on it for daily needs.
+Q: Which country was the largest US trading partner in 2025?
+A: Mexico
+Choices: Canada ; China ; Germany
+Why: US-Mexico trade reached a record of about $872 billion US.
 
-Type: recall
-Q: Why are Caribbean economies so vulnerable?
-A: Many depend heavily on tourism, which is hit hard by hurricanes and global downturns.
-Why: A single storm can wreck a season's income.
+Type: short
+Q: About how much US-Mexico trade crosses the border each day?
+A: About $2.4 billion
+Also: 2.4 billion ; $2.4 billion US
+Choices: About $24 million ; About $240 million ; About $24 billion
+Why: $872 billion divided by 365 days is about $2.4 billion.
+
+Type: short
+Q: What are the border factories in Mexico that assemble goods for export called?
+A: Maquiladoras
+Also: maquilas
+Choices: Haciendas ; Ejidos ; Cenotes
+Why: They import parts duty-free and export the finished goods, mostly to the US.
 
 Type: explain
-Q: In two to four sentences of your own, explain how geography shapes two regional economies in this lesson.
-Model: Atlantic Canada sits beside rich seas, so lobster and seafood drive its economy, while PEI's red soil grows potatoes. Alberta sits on huge oil sands, so energy dominates its economy. Each region's living comes from its land and water.
+Q: Why are Caribbean economies so vulnerable to a single bad hurricane season?
+Model: Many Caribbean countries earn most of their income from tourism, so their hotels, airports and beaches are their main assets. A strong hurricane can destroy that infrastructure and scare off visitors for months, cutting income just when rebuilding costs are highest. Small islands have few other industries to fall back on.
+Why: An economy that depends on one industry has no cushion when that industry is hit.

@@ -4,6 +4,7 @@ title: Lakes of the Alps and the North, and the Atlantic edge
 unit: nature-landmarks
 visuals: photo:Dniester | map:Moldova ; Finland ; Italy | links
 builds_on: nature-landmarks-8
+sources: Lake Ohrid, Wikipedia => https://en.wikipedia.org/wiki/Lake_Ohrid ;; Vänern, Wikipedia => https://en.wikipedia.org/wiki/V%C3%A4nern ;; Lake Constance, Wikipedia => https://en.wikipedia.org/wiki/Lake_Constance ;; Loch Ness, Wikipedia => https://en.wikipedia.org/wiki/Loch_Ness
 ---
 
 ## Why it matters
@@ -16,11 +17,13 @@ Europe's lakes come in families. The Alpine lakes were dug by glaciers, the nort
 
 The Alpine lakes are long and deep, filling valleys that glaciers carved. Lake Constance, the Bodensee, is shared by Germany, Austria and Switzerland, and the Rhine flows through it. Lake Lucerne winds through the heart of Switzerland. Lake Garda is the largest lake in Italy. Lake Bled in Slovenia, with a tiny church on an island, is one of the most photographed places in Europe.
 
-In the north, ice sheets left thousands of lakes on flat, rocky ground. Finland alone has about 188,000; its largest, Saimaa, is a maze of islands. Sweden's Vänern is the largest lake in the European Union. Russia's Onega is Europe's second-largest lake after Ladoga.
+In the north, ice sheets left thousands of lakes on flat, rocky ground. Finland alone has about 188,000; its largest, Saimaa, is a maze of islands. Sweden's Vänern, about 5,650 square kilometres, is the largest lake in the European Union. Russia's Onega is Europe's second-largest lake, after Ladoga.
 
 ## How it works
 
-A few lakes have their own stories. Lake Ohrid, on the border of North Macedonia and Albania, is one of the oldest lakes in the world, over a million years old, with species found nowhere else. Lake Balaton is Hungary's inland sea, the summer playground of a landlocked country. Loch Ness in Scotland is long, deep and dark, which helped the legend of a monster.
+A few lakes have their own stories. Lake Balaton is Hungary's inland sea, the summer playground of a landlocked country. Loch Ness in Scotland is long, deep and dark, which helped the legend of a monster.
+
+Example: Lake Ohrid, on the border of North Macedonia and Albania, is not a glacial lake at all. It sits in a basin formed as the earth's crust pulled apart, and drilling of its bottom sediments shows it is at least 1.36 million years old, which makes it one of the oldest lakes in the world. Compare that with the Alpine lakes, carved about 20,000 years ago: Ohrid is roughly 68 times older (1,360,000 / 20,000). That long, undisturbed history let over 200 species evolve there that live nowhere else, and UNESCO lists it as a World Heritage site.
 
 Three rivers here mark frontiers. The Dniester runs along Moldova's eastern side and the breakaway strip of Transnistria. The Sava flows from Slovenia through Zagreb to meet the Danube at Belgrade. The Don, in southern Russia, flows into the Sea of Azov; its steppe was home to the Don Cossacks.
 
@@ -28,45 +31,51 @@ All of this sits beside the Atlantic Ocean, which gives western Europe its mild,
 
 ## Watch out for
 
-The largest lake in Europe is Ladoga, but the largest in the EU is Vänern in Sweden. Lake Constance and the Bodensee are the same lake. Lake Ohrid is ancient, not glacial.
+The largest lake in Europe is Ladoga, but the largest in the EU is Vänern in Sweden. Lake Constance and the Bodensee are the same lake. Lake Ohrid is ancient and tectonic, not glacial.
 
 ## Questions
 
 Type: short
 Q: Which is the largest lake in the European Union?
-A: Lake Vänern, in Sweden.
+A: Lake Vänern
 Also: Vänern ; Vanern
-Why: Ladoga and Onega, in Russia, are larger but outside the EU.
+Choices: Lake Saimaa ; Lake Balaton ; Lake Garda
+Why: Ladoga and Onega are larger, but both are in Russia.
 
 Type: short
-Q: Which lake is shared by Germany, Austria and Switzerland, with the Rhine flowing through it?
-A: Lake Constance, the Bodensee.
-Also: Lake Constance ; Bodensee
-Why: The three countries have never fully agreed where the borders on the lake run.
-
-Type: recall
-Q: Why does Finland have so many lakes?
-A: Ice sheets scraped out hollows in its flat, rocky ground during the ice ages, and these filled with water when the ice melted.
-Why: Finland has around 188,000 lakes.
+Q: Lake Constance is shared by Germany, Switzerland and which other country?
+A: Austria
+Choices: France ; Italy ; Liechtenstein
+Why: The Rhine flows through it on its way north.
 
 Type: short
-Q: Which lake on the border of North Macedonia and Albania is over a million years old?
-A: Lake Ohrid.
+Q: Which is the largest lake in Italy?
+A: Lake Garda
+Also: Garda
+Choices: Lake Como ; Lake Maggiore ; Lake Trasimeno
+Why: Garda sits at the southern edge of the Alps.
+
+Type: short
+Q: Which ancient lake on the border of North Macedonia and Albania is over a million years old?
+A: Lake Ohrid
 Also: Ohrid
-Why: Its age has let unique species evolve there.
+Choices: Lake Prespa ; Lake Skadar ; Lake Bled
+Why: It formed as the crust pulled apart, not from glaciers.
 
 Type: short
-Q: Which river meets the Danube at Belgrade?
-A: The Sava.
-Also: Sava
-Why: Belgrade's fortress overlooks the confluence.
+Q: Which country is home to Lake Saimaa and about 188,000 lakes?
+A: Finland
+Choices: Sweden ; Norway ; Estonia
+Why: Ice sheets scraped out its rocky ground.
 
 Type: short
-Q: Which is Hungary's largest lake, its summer playground?
-A: Lake Balaton.
-Also: Balaton
-Why: Hungary has no sea coast, so Balaton plays that role.
+Q: Into which sea does the Don flow?
+A: The Sea of Azov
+Also: Azov
+Choices: The Caspian Sea ; The Black Sea directly ; The Baltic Sea
+Why: The Azov is a shallow arm of the Black Sea.
 
 Type: explain
-Q: In two to four sentences of your own, explain the difference between Europe's Alpine lakes and its northern lakes.
-Model: Alpine lakes such as Lake Constance and Lake Garda fill long, deep valleys carved by mountain glaciers. Northern lakes in Finland and Sweden were scraped out of flat rock by huge ice sheets, so there are thousands of them. Both are products of the ice ages, but they look very different.
+Q: Why are Alpine lakes long and narrow, while Finland's lakes form a maze of islands?
+Model: Alpine lakes fill single deep valleys that mountain glaciers carved, so they follow the valley's long shape. In Finland, a huge ice sheet scraped across flat, rocky ground and left countless shallow hollows and ridges, which filled into a tangle of lakes and islands.
+Why: The kind of ice that shaped a lake decides its shape.

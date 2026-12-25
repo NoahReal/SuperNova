@@ -1,59 +1,82 @@
 ---
 title: Africa's regions and the Amazon
+sources: Demographics of Nigeria, Wikipedia => https://en.wikipedia.org/wiki/Demographics_of_Nigeria ;; Alliance of Sahel States, Wikipedia => https://en.wikipedia.org/wiki/Alliance_of_Sahel_States ;; African Union, Wikipedia => https://en.wikipedia.org/wiki/African_Union ;; Amazon rainforest, Wikipedia => https://en.wikipedia.org/wiki/Amazon_rainforest
 ---
 
 ## Why it matters
 
-In this lesson: Nigeria, Ethiopia highlands, Maghreb, Horn of Africa, Sahel conflict, African Union and Amazon rainforest.
+In this lesson: Nigeria, the Ethiopian highlands, the Maghreb, the Horn of Africa, the Sahel conflict, the African Union and the Amazon rainforest.
 
-Africa is often treated as one place, but its regions differ as much as Europe's do. This lesson introduces the biggest country, the oldest independent state, the Arab north, the troubled Sahel and the body that tries to unite them, then crosses to the Amazon.
+Africa is often talked about as one place, but its regions differ as much as Europe's do. Knowing the main regions lets you place a news story at once: a coup in the Sahel, shipping trouble off the Horn, or a trade deal signed in Addis Ababa.
 
 ## The basic idea
 
-Nigeria is Africa's most populous country, over 220 million people, and one of its largest economies, built on oil, trade, film and music. Ethiopia, the second most populous, sits on high, cool highlands that made it a fortress: it was never colonised, apart from an Italian occupation from 1936 to 1941, and it is one of the oldest Christian countries.
+Each region has its own anchor. Nigeria, in West Africa, is the continent's most populous country, with about 237 million people as of 2025, and one of its largest economies, built on oil, trade, Nollywood films and Afrobeats music. Ethiopia, second by population, sits on cool, high plateaus that acted like a fortress. Apart from an Italian occupation from 1936 to 1941, it was never colonised, and it is one of the oldest Christian countries in the world.
 
-The Maghreb is the Arab and Berber north-west: Morocco, Algeria, Tunisia and Libya, tied to the Mediterranean and Europe. The Horn of Africa, Ethiopia, Eritrea, Djibouti and Somalia, juts toward Arabia and guards the entrance to the Red Sea.
+The Maghreb is the Arab and Amazigh (Berber) north-west: Morocco, Algeria, Tunisia and Libya, tied by trade and history to the Mediterranean and Europe. The Horn of Africa (Ethiopia, Eritrea, Djibouti and Somalia) juts toward Arabia and sits beside the narrow entrance to the Red Sea, one of the busiest shipping lanes on Earth.
 
 ## How it works
 
-The Sahel is the semi-arid belt just south of the Sahara, from Senegal to Sudan. Drought, poverty and jihadist insurgencies have spread there since 2012; military coups in Mali, Burkina Faso and Niger from 2020 to 2023 pushed out French and UN forces and brought in Russian mercenaries.
+The Sahel is the semi-arid belt just south of the Sahara, running from Senegal to Sudan. Drought, poverty and armed jihadist groups have spread there since about 2012, and the region's governments have changed sharply.
 
-The African Union, founded in 2002 and based in Addis Ababa, includes all 55 African states; it works on peace, trade and the African Continental Free Trade Area, launched in 2021 to create the world's largest free-trade zone by number of countries.
+Example: Mali's army seized power in August 2020, Burkina Faso's in January 2022 and Niger's in July 2023. The three military governments told French troops to leave, the UN peacekeeping mission in Mali closed at the end of 2023, and Russian forces, first the Wagner Group and later Russia's Africa Corps, arrived instead. In September 2023 the three formed the Alliance of Sahel States, and on January 29, 2025 they formally left ECOWAS, the West African regional bloc. In about four and a half years, one region's whole set of alliances had flipped.
 
-Across the Atlantic, the Amazon rainforest, about 60 percent of it in Brazil, is the largest rainforest on earth and holds about one in ten known species. Deforestation for cattle and soy threatens it; scientists warn that losing too much could tip parts of it into dry savanna.
+The African Union, founded in 2002 and based in Addis Ababa, includes all 55 African states. It works on peace and on the African Continental Free Trade Area, which began trading in 2021 and is the largest free-trade zone in the world by number of countries.
+
+Across the Atlantic, the Amazon is the largest rainforest on Earth, about 60 percent of it in Brazil, and it holds roughly one in ten known species. Clearing for cattle and soy threatens it, and scientists warn that losing too much could tip parts of it into dry savanna.
 
 ## Watch out for
 
-Nigeria, not Egypt or Ethiopia, is Africa's most populous country. The Sahel is not the Sahara: it is the semi-arid belt south of it. The AU is based in Addis Ababa.
+The Sahel is not the Sahara. The Sahara is true desert; the Sahel is the drier grassland strip along its southern edge, where people herd animals and grow millet. And Nigeria, not Egypt or Ethiopia, is Africa's most populous country.
 
 ## Questions
 
 Type: short
 Q: Which is Africa's most populous country?
-A: Nigeria.
-Why: It has over 220 million people.
-
-Type: recall
-Q: Why was Ethiopia able to avoid colonisation?
-A: Its high, rugged highlands made it a natural fortress, and in 1896 it defeated an Italian army at Adwa; apart from a brief Italian occupation from 1936 to 1941, it stayed independent.
-Why: It became a symbol of African independence.
-
-Type: recall
-Q: Why has the Sahel become unstable since 2012?
-A: Drought, poverty and jihadist insurgencies have spread, and military coups in Mali, Burkina Faso and Niger pushed out French and UN forces.
-Why: Russian mercenaries have moved in.
+A: Nigeria
+Choices: Ethiopia ; Egypt ; Democratic Republic of the Congo
+Why: Nigeria has about 237 million people, far ahead of Ethiopia in second place.
 
 Type: short
-Q: Where is the African Union based?
-A: Addis Ababa, Ethiopia.
-Also: Addis Ababa
-Why: It includes all 55 African states.
+Q: Ethiopia was never colonised, apart from a short occupation by which country?
+A: Italy
+Also: Italian occupation
+Choices: Britain ; France ; Portugal
+Why: Italy occupied Ethiopia from 1936 to 1941.
 
-Type: recall
-Q: Why do scientists worry that the Amazon could reach a tipping point?
-A: If too much forest is cleared, the region could lose the rain the forest itself recycles, turning parts of it into dry savanna.
-Why: Cattle ranching and soy drive deforestation.
+Type: short
+Q: Which group of countries makes up the Maghreb?
+A: Morocco, Algeria, Tunisia and Libya
+Choices: Ethiopia, Eritrea, Djibouti and Somalia ; Mali, Niger, Chad and Sudan ; Kenya, Uganda, Tanzania and Rwanda
+Why: The Maghreb is the Arab and Amazigh north-west, facing the Mediterranean.
 
-Type: explain
-Q: In two to four sentences of your own, explain why Africa should be understood as many regions.
-Model: Africa's regions differ greatly in climate, culture and history. The Maghreb looks to the Mediterranean, the Sahel faces drought and insurgency, and the Horn guards the Red Sea. Treating Africa as one place hides these differences.
+Type: short
+Q: What is the Sahel?
+A: The semi-arid belt just south of the Sahara
+Also: semi-arid belt south of the Sahara ; the dry grassland south of the Sahara
+Choices: The driest part of the Sahara ; The rainforest of the Congo Basin ; The coastal strip of North Africa
+Why: The Sahel gets a short rainy season, enough for grazing and millet but fragile in drought.
+
+Type: short
+Q: Which three countries formed the Alliance of Sahel States in 2023?
+A: Mali, Burkina Faso and Niger
+Choices: Senegal, Mali and Chad ; Niger, Nigeria and Cameroon ; Sudan, Chad and Mali
+Why: All three had military governments after coups between 2020 and 2023, and they left ECOWAS in January 2025.
+
+Type: short
+Q: In which city is the African Union based?
+A: Addis Ababa
+Choices: Nairobi ; Cairo ; Abuja
+Why: The AU headquarters is in Ethiopia's capital, a nod to Ethiopia's long independence.
+
+Type: short
+Q: About how much of the Amazon rainforest lies in Brazil?
+A: About 60 percent
+Also: 60 percent ; 60% ; about three fifths
+Choices: About 25 percent ; About 40 percent ; About 90 percent
+Why: Peru, Colombia and six other countries share the rest.
+
+Type: order
+Q: Put these Sahel events in order, earliest first.
+Items: Military coup in Mali ; Military coup in Burkina Faso ; Military coup in Niger ; Mali, Burkina Faso and Niger leave ECOWAS
+Why: The coups came in 2020, 2022 and 2023, and the three countries formally left ECOWAS in January 2025.

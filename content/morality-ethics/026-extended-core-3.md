@@ -1,130 +1,80 @@
 ---
 id: extended-core-3
-title: Dualism, Personal identity and Ethics
+title: Minds, selves and the theories of right action
 unit: extended-core
 visuals: cmap:Dualism ; Personal identity ; Ethics ; Utilitarianism ; Deontology ; Categorical imperative ; Virtue ethics ; Golden mean | links
 builds_on: extended-core-2
 photo_from: pre-course-philosophy-ethics/extended-core-3
+sources: Phineas Gage, Wikipedia => https://en.wikipedia.org/wiki/Phineas_Gage ;; Personal identity, Wikipedia => https://en.wikipedia.org/wiki/Personal_identity ;; Mind–body dualism, Wikipedia => https://en.wikipedia.org/wiki/Mind%E2%80%93body_dualism ;; Golden mean (philosophy), Wikipedia => https://en.wikipedia.org/wiki/Golden_mean_(philosophy)
 ---
 
 ## Why it matters
 
-In this lesson: Dualism, Personal identity, Ethics, Utilitarianism, Deontology, Categorical imperative, Virtue ethics and Golden mean.
+In this lesson: dualism, personal identity, utilitarianism and deontology, the categorical imperative, and virtue ethics with the golden mean.
 
-It raises how they interact. It matters for responsibility.
+Before you can hold someone responsible, you need to know who they are and whether they're the same person who acted. This lesson links questions about the mind and self to the main theories that tell us how to act.
 
 ## The basic idea
 
-What did Descartes argue about mind and body? They are distinct substances.
+René Descartes argued for **dualism**: the mind is a thinking, non-physical substance, distinct from the extended, physical body. He didn't deny the body exists; he held that the two interact, which raises the hard question of how. The **personal identity** question asks what makes you the same person over time. John Locke answered with memory and psychological continuity: you are the person whose experiences you can remember. Others point to the continuity of the body or brain.
 
-What is the personal identity question? What makes you the same person over time.
-
-What does ethics study? How we ought to live and what is right and wrong.
-
-What does utilitarianism hold? The right action produces the greatest overall happiness.
-
-What does deontology hold? Some acts are right or wrong by duty or rule regardless of outcome.
-
-What is Kant's categorical imperative? Act only on principles you could will as universal law.
-
-What does virtue ethics emphasize? Developing good character.
-
-What is Aristotle's doctrine of the mean? Virtue lies between excess and deficiency.
+**Ethics** studies how we ought to live, and it isn't the same as law; plenty of legal acts are wrong and some illegal ones are right. Its main theories differ in what they examine. **Utilitarianism** (Jeremy Bentham, John Stuart Mill) says the right act produces the greatest overall happiness. **Deontology** (Immanuel Kant) says some acts are right or wrong by duty, whatever the outcome. Kant's **categorical imperative** says act only on principles you could will as universal laws. That isn't the golden rule: the golden rule asks what you'd want done to you, while Kant asks whether your principle could hold for everyone without contradiction. **Virtue ethics** (Aristotle) centres on developing good character, and the **golden mean** places each virtue between two vices, such as courage between cowardice and recklessness.
 
 ## How it works
 
-Dualism: It raises how they interact.
+Cases of brain injury put pressure on simple theories of the self.
 
-Personal identity: It matters for responsibility.
-
-Ethics: It guides decisions.
-
-Utilitarianism: Bentham and Mill defended it.
-
-Deontology: Kant is the key figure.
-
-Categorical imperative: It tests moral rules.
-
-Virtue ethics: Aristotle is its source.
-
-Golden mean: Courage sits between cowardice and recklessness.
+Example: On September 13, 1848, Phineas Gage, a 25-year-old railway construction foreman in Vermont, was tamping blasting powder when it exploded and drove an iron rod over a metre long up through his left cheek and out the top of his skull. He survived and could talk within minutes. His doctor, John Harlow, later reported that Gage became impulsive and profane, so much that friends said he was "no longer Gage". Later research suggests the change was partly exaggerated and that he recovered much of his social functioning, working as a stagecoach driver in Chile. Still, the case raises real questions: if brain damage alters character, is the mind separate from the brain, as dualists say? And if Gage's personality changed, is he the same person, morally responsible for promises he made before?
 
 ## Watch out for
 
-Dualism: Saying he denied the body.
-
-Personal identity: Assuming it is just the body.
-
-Ethics: Equating it with the law.
-
-Utilitarianism: Saying it ignores individuals entirely.
-
-Deontology: Saying results never matter.
-
-Categorical imperative: Mixing it with the golden rule.
-
-Virtue ethics: Reducing it to rule following.
-
-Golden mean: Meaning average.
+The golden mean doesn't mean "average" or "moderate in everything". The mean is relative to the person and situation; facing a real threat, the courageous response might be bold action. Aristotle also said some acts, like murder or theft, have no mean at all; they're simply wrong.
 
 ## Questions
 
 Type: short
 Q: What did Descartes argue about mind and body?
-A: They are distinct substances.
-Choices: Autonomy, beneficence, non-maleficence and justice. ; Asking probing questions to expose assumptions.
-Why: It raises how they interact. Saying he denied the body.
-
-Type: recall
-Q: What is the personal identity question?
-A: What makes you the same person over time.
-Choices: When it exposes serious wrongdoing after other routes fail. ; A harmful side effect may be permissible if not intended and outweighed by the good.
-Why: It matters for responsibility. Assuming it is just the body.
-
-Type: recall
-Q: What does ethics study?
-A: How we ought to live and what is right and wrong.
-Choices: Choosing principles of justice without knowing your place in society. ; Past patterns do not logically guarantee future ones.
-Why: It guides decisions. Equating it with the law.
-
-Type: recall
-Q: What does utilitarianism hold?
-A: The right action produces the greatest overall happiness.
-Choices: A situation where personal gain could affect professional judgement. ; We observe patterns but never perceive necessary connection.
-Why: Bentham and Mill defended it. Saying it ignores individuals entirely.
-
-Type: recall
-Q: What does deontology hold?
-A: Some acts are right or wrong by duty or rule regardless of outcome.
-Choices: How we ought to live and what is right and wrong. ; The study of fundamental questions about knowledge, reality, values and reasoning.
-Why: Kant is the key figure. Saying results never matter.
-
-Type: recall
-Q: What is Kant's categorical imperative?
-A: Act only on principles you could will as universal law.
-Choices: Intuitions about harming one to save many. ; We observe patterns but never perceive necessary connection.
-Why: It tests moral rules. Mixing it with the golden rule.
+A: They are distinct substances
+Also: dualism ; they are different substances
+Choices: The mind is just the brain ; The body doesn't exist ; Mind and body are the same substance
+Why: Descartes's dualism treats the mind as non-physical and the body as physical, interacting with each other.
 
 Type: short
-Q: What does virtue ethics emphasize?
-A: Developing good character.
-Choices: Asking probing questions to expose assumptions. ; Whether we can have certain knowledge.
-Why: Aristotle is its source. Reducing it to rule following.
+Q: Which philosopher tied personal identity to memory and psychological continuity?
+A: John Locke
+Also: Locke
+Choices: René Descartes ; Aristotle ; Jeremy Bentham
+Why: Locke held that you are the person whose past experiences you can remember.
 
 Type: short
-Q: What is Aristotle's doctrine of the mean?
-A: Virtue lies between excess and deficiency.
-Choices: The nature and limits of knowledge. ; Acting on your values despite risk.
-Why: Courage sits between cowardice and recklessness. Meaning average.
+Q: In 1848, what happened to Phineas Gage?
+A: An iron rod was driven through his skull
+Also: a tamping iron went through his head
+Choices: He lost his memory in a fall ; He was struck by lightning ; He had a stroke
+Why: The rod passed through his left frontal lobe and he survived.
+
+Type: short
+Q: How does Kant's categorical imperative differ from the golden rule?
+A: It asks if your principle could be a universal law, not what you'd want done to you
+Also: it tests universalizability ; it isn't about personal preference
+Choices: They are identical ; The golden rule is about outcomes only ; Kant's version only applies to rulers
+Why: The golden rule depends on your desires; Kant's test depends on consistency.
+
+Type: short
+Q: Under Aristotle's golden mean, courage lies between which two vices?
+A: Cowardice and recklessness
+Also: cowardice and rashness
+Choices: Fear and anger ; Pride and humility ; Greed and envy
+Why: Cowardice is too little confidence in danger and recklessness too much.
+
+Type: short
+Q: Which statement about ethics and law is true?
+A: Some legal acts are wrong and some illegal acts are right
+Also: ethics and law can differ
+Choices: Whatever is legal is ethical ; Ethics is a branch of law ; Laws never reflect moral views
+Why: Ethics asks what we ought to do; laws are one society's rules, which can be mistaken.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Dualism, Personal identity, Ethics, Utilitarianism).
-Model: What did Descartes argue about mind and body? They are distinct substances. What is the personal identity question? What makes you the same person over time. What does ethics study? How we ought to live and what is right and wrong.
-
-Type: explain
-Q: Compare Dualism and Personal identity. What is each one, and what is the key difference between them?
-Model: What did Descartes argue about mind and body? They are distinct substances. What is the personal identity question? What makes you the same person over time.
-
-Type: explain
-Q: Compare Ethics and Utilitarianism. What is each one, and what is the key difference between them?
-Model: What does ethics study? How we ought to live and what is right and wrong. What does utilitarianism hold? The right action produces the greatest overall happiness.
+Q: How does the Phineas Gage case challenge a memory-based theory of personal identity?
+Model: Gage kept his memories after the accident, so on Locke's view he was clearly the same person. Yet people who knew him said his character had changed so much that he was "no longer Gage", which suggests identity might also depend on personality and values. The case shows that memory alone may not capture everything we mean by being the same person.
+Why: It separates two kinds of continuity, memory and character, that usually go together.

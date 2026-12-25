@@ -4,61 +4,76 @@ title: Borders, trade, Indigenous nations and how the courts and Congress work
 unit: systems-regions
 visuals: photo:Border control | map:Russia ; Canada | links
 builds_on: systems-regions-3
+sources: Gordie Howe International Bridge opening day, Spectrum News => https://spectrumlocalnews.com/michigan/news/2026/07/27/gordie-howe-opening-day ;; United States declines to renew USMCA at first joint review, IISD => https://www.iisd.org/itn/2026/09/09/united-states-declines-to-renew-usmca-at-first-joint-review-triggering-annual-reviews/ ;; Supreme Court of Canada, Wikipedia => https://en.wikipedia.org/wiki/Supreme_Court_of_Canada ;; United States Senate, Wikipedia => https://en.wikipedia.org/wiki/United_States_Senate
 ---
 
 ## Why it matters
 
 In this lesson: Alaska (deep dive), Hawaii (deep dive), Nunavut (deep dive), Border crossing, NAFTA to USMCA, Native nations, Supreme Court of Canada and US Senate vs House.
 
-This lesson covers how North America's countries relate to each other and to the Indigenous nations within them, and how their highest institutions make decisions. These are the rules behind most of the region's political news.
+Trade deals, border bridges, courts and Indigenous rights are in the news in all three North American countries. This lesson explains the rules behind those stories: who crosses where, who decides what, and why some places have a special status.
 
 ## The basic idea
 
-Trade binds the three countries. NAFTA, in force from 1994, removed most tariffs between Canada, the US and Mexico; it was replaced in 2020 by the USMCA, which updated rules on cars, dairy and digital trade and requires a joint review every six years. The Canada-US border is the longest in the world, and billions of dollars' worth of goods and services cross it every day. Crossings like the Ambassador Bridge between Detroit and Windsor are some of the busiest trade links on earth.
+Trade binds the continent. **NAFTA to USMCA**: NAFTA removed most tariffs between Canada, the US and Mexico from 1994, and the USMCA replaced it in 2020 with new rules on cars, dairy and digital trade. At its first joint review in July 2026 the US declined to extend it, so it now faces yearly reviews but stays in force until 2036 unless changed.
 
-Indigenous nations are self-governing peoples with treaty rights. In the US, about 570 federally recognised tribes have their own governments and land. In Canada, First Nations, Inuit and Métis have rights recognised in the Constitution since 1982. Nunavut, created in 1999, is the largest example of Indigenous self-government in Canada.
+Goods move by **Border crossing** points. The Ambassador Bridge between Detroit and Windsor has long been the busiest trade crossing between the two countries. On July 27, 2026, the new Gordie Howe International Bridge opened beside it, with a main span of about 850 metres, the longest cable-stayed span in North America.
+
+**Native nations** are self-governing peoples with treaty rights. The US federally recognizes about 574 tribes with their own governments. In Canada, the rights of First Nations, Inuit and Métis have been protected by the Constitution since 1982. **Nunavut (deep dive)**, created in 1999 with an Inuit majority, is Canada's largest example of Indigenous-led public government. **Alaska (deep dive)** and **Hawaii (deep dive)** both became states in 1959 and have large Indigenous populations: Alaska Natives and Native Hawaiians.
+
+**US Senate vs House**: Congress has two chambers. The House of Representatives has 435 members, shared by population and elected every two years. The Senate has 100 members, two per state regardless of size, elected for six-year terms; it confirms judges and approves treaties. The **Supreme Court of Canada** has nine judges, and by law three must come from Quebec, because of its civil-law system. It has made landmark rulings on Indigenous rights and on whether Quebec could leave Canada.
 
 ## How it works
 
-Congress has two chambers. The House of Representatives has 435 members, divided by population, elected every two years. The Senate has 100 members, two per state regardless of size, elected for six years; it confirms judges and approves treaties. So Wyoming and California have the same number of senators.
-
-Canada's highest court, the Supreme Court of Canada, has nine judges; by law three must come from Quebec, because of its civil-law system. It has made major rulings on Indigenous rights and on whether Quebec could secede.
-
-Alaska and Hawaii, the two non-contiguous states, both became states in 1959 and both have large Indigenous populations: Alaska Natives and Native Hawaiians.
+Example: California and Wyoming each have two senators. California has about 39 million people, so each senator represents about 39,000,000 ÷ 2 = 19.5 million. Wyoming has about 590,000, so each represents about 295,000. Divide: 19.5 million ÷ 295,000 ≈ 66. A Wyoming resident has about 66 times the Senate weight of a Californian. The House balances this by giving California 52 seats and Wyoming one.
 
 ## Watch out for
 
-The US Senate gives every state equal weight; the House is based on population. Three of the nine Supreme Court of Canada judges must be from Quebec. USMCA is called CUSMA in Canada and T-MEC in Mexico.
+The US Senate gives every state equal weight, while the House is based on population. Canada's Senate is appointed, not elected, so it works very differently. And the USMCA is called CUSMA in Canada and T-MEC in Mexico.
 
 ## Questions
 
-Type: recall
-Q: What is the key difference between how the US House and Senate are made up?
-A: The House has 435 members divided by population and elected every two years; the Senate has two senators per state regardless of size, elected for six years.
-Why: This balances big and small states.
+Type: short
+Q: How many members does the US House of Representatives have?
+A: 435
+Choices: 100 ; 338 ; 538
+Why: The 435 seats are shared among the states by population after each census.
 
 Type: short
-Q: Why must three of the nine Supreme Court of Canada judges come from Quebec?
-A: Because Quebec uses a civil-law system, and the court needs judges trained in it.
-Also: civil law ; Quebec's civil law
-Why: The rest of Canada uses common law.
+Q: How many of the nine Supreme Court of Canada judges must come from Quebec?
+A: Three
+Also: 3
+Choices: One ; Two ; Four
+Why: Quebec uses civil law, so the Court needs judges trained in it.
 
 Type: short
-Q: Roughly how much trade crosses the Canada-US border each day: millions, billions or trillions of dollars?
-A: Billions of dollars' worth.
-Also: billions ; billions of dollars
-Why: It is one of the largest trading relationships in the world.
+Q: About how many times more Senate weight does a Wyoming resident have than a Californian?
+A: About 66 times
+Also: 66
+Choices: About 2 times ; About 6 times ; About 600 times
+Why: 19.5 million people per California senator divided by about 295,000 per Wyoming senator is about 66.
 
 Type: short
-Q: Since which year have Indigenous rights been recognised in Canada's Constitution?
-A: 1982.
-Why: Section 35 recognises Aboriginal and treaty rights.
+Q: Which new bridge between Detroit and Windsor opened in July 2026?
+A: The Gordie Howe International Bridge
+Also: Gordie Howe Bridge ; Gordie Howe
+Choices: The Ambassador Bridge ; The Blue Water Bridge ; The Peace Bridge
+Why: It opened on July 27, 2026, beside the older Ambassador Bridge.
 
-Type: order
-Q: Put these in order, earliest first.
-Items: Alaska and Hawaii become states ; Indigenous rights enter Canada's Constitution ; NAFTA comes into force ; Nunavut is created ; USMCA replaces NAFTA
-Why: 1959, 1982, 1994, 1999, 2020.
+Type: short
+Q: What happened at the first USMCA joint review in July 2026?
+A: The US declined to extend it, triggering yearly reviews
+Also: annual reviews ; the US did not renew it
+Choices: All three countries extended it for 16 years ; Canada withdrew ; It was replaced by a new deal
+Why: The agreement stays in force until 2036 unless the members change course.
+
+Type: short
+Q: Since what year have Indigenous rights been protected in Canada's Constitution?
+A: 1982
+Choices: 1867 ; 1960 ; 1999
+Why: Section 35 of the Constitution Act, 1982, recognizes Aboriginal and treaty rights.
 
 Type: explain
-Q: In two to four sentences of your own, explain why the US Senate gives small states so much power.
-Model: Every state has two senators regardless of population. So Wyoming, with few people, has the same Senate weight as California. This was a compromise when the Constitution was written, to persuade small states to join the union.
+Q: Why did the framers of the US Constitution give every state two senators no matter its size?
+Model: Small states feared being outvoted by big ones if Congress were based only on population. The Great Compromise of 1787 created a House based on population and a Senate with equal votes per state. Both chambers must pass a law, so big and small states each have a check on the other.
+Why: The two chambers balance rule by population against equality among states.

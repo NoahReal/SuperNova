@@ -1,86 +1,84 @@
 ---
 id: arts-literature-culture-2
-title: Architectural basics, World religions overview and Calendar systems (core)
+title: Structures we live by: buildings, faiths, calendars and routines
 unit: arts-literature-culture
 visuals: photo:Calendar | links
 builds_on: arts-literature-culture-1
 photo_from: core-general-knowledge-250/arts-literature-culture-2
+sources: Gregorian calendar, Wikipedia => https://en.wikipedia.org/wiki/Gregorian_calendar ;; Islamic calendar, Wikipedia => https://en.wikipedia.org/wiki/Islamic_calendar ;; Pareto principle, Wikipedia => https://en.wikipedia.org/wiki/Pareto_principle ;; Arch, Wikipedia => https://en.wikipedia.org/wiki/Arch
 ---
 
 ## Why it matters
 
-In this lesson: Architectural basics, World religions overview, Calendar systems (core), Time management (Eisenhower matrix), Deep work vs. shallow work, Pareto principle (80/20 rule), Habit loop and Meeting hygiene.
+In this lesson: Architectural basics, World religions overview, Calendar systems, Time management (Eisenhower matrix), Pareto principle and Habit loop.
+
+People live inside structures they rarely notice: the walls holding up a roof, the traditions that shape holidays, the calendar that sets the date and the routines that run their days. Knowing how each is built helps you respect others' and design your own.
 
 ## The basic idea
 
-Explain: Architectural basics. Load-bearing walls, beams, arches, and foundations distribute weight safely to the ground.
+Lasting structures, physical or social, work by spreading the load so no single part has to carry everything.
 
-Explain: World religions overview. Major global traditions include Christianity, Islam, Hinduism, Buddhism, and Judaism—each with distinct histories, texts, and practices.
+In a building, weight travels down through beams, columns and load-bearing walls to a foundation that spreads it into the ground. An arch turns the weight above it sideways and down into its supports, which is why Roman arches built of stone with no steel still stand after 2,000 years.
 
-Explain: Calendar systems. The Gregorian calendar is the international civil standard; lunar/lunisolar calendars (like Islamic or Hebrew calendars) align differently with moon cycles.
+The world's largest religious traditions include Christianity, Islam, Hinduism, Buddhism and Judaism, along with many others, such as Sikhism. Each has its own history, sacred texts or teachings and practices, and each has many branches whose members may observe it differently. Asking people about their own practice is better than assuming.
 
-Explain: Time management (Eisenhower matrix). Separate tasks by urgent vs. important so urgent trivia doesn't crowd out high-impact work.
+## How it works
 
-## More to know
+Calendars try to fit human counting to the sky. The Gregorian calendar, the worldwide civil standard, follows the Sun. The Islamic calendar is purely lunar, with 12 months of about 354 days, so its months, including Ramadan, move about 11 days earlier each year by the Gregorian count. The Hebrew calendar is lunisolar: its months follow the Moon, and an extra month is added in some years to keep festivals in their seasons.
 
-Explain: Deep work vs. shallow work. Focused, uninterrupted blocks tackle hard thinking; shallow tasks (email, routine admin) belong in batches.
+Routines have structure too. The Eisenhower matrix sorts tasks by two questions, urgent or not and important or not, so urgent trivia doesn't crowd out important work. The Pareto principle observes that, often, roughly 80% of results come from about 20% of causes; Vilfredo Pareto noticed in the 1890s that about 20% of Italy's people owned about 80% of its land. Habits run on a loop of cue, routine and reward; changing the cue or adding friction works better than willpower alone.
 
-Explain: Pareto principle (80/20 rule). Roughly 80% of effects often come from about 20% of causes—useful as a rough heuristic, not a strict law.
+Example: The old Julian calendar assumed a year of 365.25 days, but the solar year is about 365.2422 days, so the calendar drifted about 11 minutes a year. By 1582, the spring equinox, used to set the date of Easter, was falling about 10 days earlier on the calendar than it had in the year 325. Pope Gregory XIII's reform dropped those days, so Thursday, October 4, 1582, was followed by Friday, October 15. It also skips three leap days every 400 years, making the average year 365.2425 days. Britain and its colonies switched only in 1752, by which time they had to drop 11 days.
 
-Explain: Habit loop. Cue → craving/routine → reward; changing cues and friction makes new habits stick easier than willpower alone.
+## Watch out for
 
-Explain: Meeting hygiene. Every meeting should have a clear purpose, an agenda or decision goal, and owners for next steps.
+Treating the 80/20 rule as exact. The real split might be 70/30 or 90/10, and sometimes there is no such pattern at all. Use it as a prompt to look for the few causes that matter most, not as a fact to quote.
 
 ## Questions
 
-Type: recall
-Q: Explain: Architectural basics.
-A: Load-bearing walls, beams, arches, and foundations distribute weight safely to the ground.
-Choices: Put key terms, dates, and deliverables in writing—even among friends or collaborators—to prevent misunderstandings. ; Pack versatile layers around a color palette, roll or fold neatly, and leave margin for weather shifts and souvenirs.
+Type: short
+Q: Why can a stone arch stand without steel?
+A: It pushes the weight sideways and down into its supports
+Also: it spreads the load to its supports ; it turns weight into compression
+Choices: The stones are glued together ; The top stone floats ; It hangs from the roof
+Why: The arch keeps every stone squeezed in compression, which stone handles very well.
 
-Type: recall
-Q: Explain: World religions overview.
-A: Major global traditions include Christianity, Islam, Hinduism, Buddhism, and Judaism—each with distinct histories, texts, and practices.
-Choices: Recurring story patterns (the mentor, the trickster, the threshold crossing) appear across world cultures. ; Load-bearing walls, beams, arches, and foundations distribute weight safely to the ground.
+Type: short
+Q: Which calendar is purely lunar?
+A: The Islamic calendar
+Also: Islamic ; Hijri calendar
+Choices: The Gregorian calendar ; The Hebrew calendar ; The Julian calendar
+Why: Its 12 lunar months make a year of about 354 days, with no extra month added.
 
-Type: recall
-Q: Explain: Calendar systems.
-A: The Gregorian calendar is the international civil standard, lunar/lunisolar calendars (like Islamic or Hebrew calendars) align differently with moon cycles.
-Choices: Customary tipping rates and service-charge rules vary widely by country—always check local norms before traveling. ; Let people exit before boarding, move into the aisle/center, keep volume reasonable, and offer seats when appropriate.
+Type: short
+Q: By about how many days does Ramadan move earlier each Gregorian year?
+A: About 11
+Also: 11 ; 11 days
+Choices: About 1 ; About 30 ; It never moves
+Why: A lunar year is about 11 days shorter than a solar year.
 
-Type: recall
-Q: Explain: Time management (Eisenhower matrix).
-A: Separate tasks by urgent vs. important so urgent trivia doesn't crowd out high-impact work.
-Choices: Rules and traditions sometimes exist for good historical reasons—understand why a rule exists before breaking it. ; Load-bearing walls, beams, arches, and foundations distribute weight safely to the ground.
+Type: short
+Q: Which date followed Thursday, October 4, 1582, in the new Gregorian calendar?
+A: Friday, October 15, 1582
+Also: October 15 ; October 15, 1582
+Choices: Friday, October 5, 1582 ; Friday, October 14, 1582 ; Monday, October 25, 1582
+Why: Ten days were dropped to bring the calendar back in line with the seasons.
 
-Type: recall
-Q: Explain: Deep work vs. shallow work.
-A: Focused, uninterrupted blocks tackle hard thinking, shallow tasks (email, routine admin) belong in batches.
-Choices: Boiling/simmering (water), sautéing/pan-frying (oil + moderate-high heat), roasting/baking (dry oven heat), steaming. ; Pack versatile layers around a color palette, roll or fold neatly, and leave margin for weather shifts and souvenirs.
+Type: short
+Q: In the Eisenhower matrix, which two questions sort each task?
+A: Is it urgent, and is it important?
+Also: urgent and important ; urgency and importance
+Choices: Is it easy, and is it fun? ; Is it cheap, and is it fast? ; Who asked, and when?
+Why: Separating urgency from importance stops pressing trivia from pushing out work that matters.
 
-Type: recall
-Q: Explain: Pareto principle (80/20 rule).
-A: Roughly 80% of effects often come from about 20% of causes—useful as a rough heuristic, not a strict law.
-Choices: Let people exit before boarding, move into the aisle/center, keep volume reasonable, and offer seats when appropriate. ; Evoke emotion or character through specific actions, sensory details, and choices rather than labels alone.
-
-Type: recall
-Q: Explain: Habit loop.
-A: Cue → craving/routine → reward, changing cues and friction makes new habits stick easier than willpower alone.
-Choices: Produce in peak local season usually tastes better and costs less than out-of-season shipped equivalents. ; You don't have to agree with someone's conclusion to understand the premise they're starting from.
-
-Type: recall
-Q: Explain: Meeting hygiene.
-A: Every meeting should have a clear purpose, an agenda or decision goal, and owners for next steps.
-Choices: Proper tire pressure improves safety, handling, and fuel economy, know how to check fluids and read warning lights. ; You don't have to agree with someone's conclusion to understand the premise they're starting from.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Architectural basics, World religions overview, Calendar systems (core), Time management (Eisenhower matrix)).
-Model: Explain: Architectural basics. Load-bearing walls, beams, arches, and foundations distribute weight safely to the ground. Explain: World religions overview. Major global traditions include Christianity, Islam, Hinduism, Buddhism, and Judaism—each with distinct histories, texts, and practices. Explain: Calendar systems. The Gregorian calendar is the international civil standard, lunar/lunisolar calendars (like Islamic or Hebrew calendars) align differently with moon cycles.
+Type: short
+Q: What are the three parts of the habit loop?
+A: Cue, routine and reward
+Also: cue routine reward ; cue, craving, reward
+Choices: Goal, plan and deadline ; Wake, work and sleep ; Start, middle and end
+Why: A cue triggers a routine, and the reward makes the loop more likely to repeat.
 
 Type: explain
-Q: Compare Architectural basics and World religions overview. What is each one, and what is the key difference between them?
-Model: Explain: Architectural basics. Load-bearing walls, beams, arches, and foundations distribute weight safely to the ground. Explain: World religions overview. Major global traditions include Christianity, Islam, Hinduism, Buddhism, and Judaism—each with distinct histories, texts, and practices.
-
-Type: explain
-Q: Compare Calendar systems (core) and Time management (Eisenhower matrix). What is each one, and what is the key difference between them?
-Model: Explain: Calendar systems. The Gregorian calendar is the international civil standard, lunar/lunisolar calendars (like Islamic or Hebrew calendars) align differently with moon cycles. Explain: Time management (Eisenhower matrix). Separate tasks by urgent vs. important so urgent trivia doesn't crowd out high-impact work.
+Q: Why did the Julian calendar drift out of line with the seasons, and how did the Gregorian reform fix it?
+Model: The Julian calendar added a leap day every four years, assuming a year of 365.25 days, but the real solar year is about 11 minutes shorter, so the dates crept ahead of the seasons. The Gregorian reform dropped 10 days in 1582 and skipped leap days in century years not divisible by 400. That brings the average year to 365.2425 days, very close to the real one.
+Why: Tiny yearly errors add up over centuries, so calendars need rules for the long run.

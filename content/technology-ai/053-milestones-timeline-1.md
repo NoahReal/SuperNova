@@ -1,108 +1,82 @@
 ---
 id: milestones-timeline-1
-title: 1943 · McCulloch–Pitts neuron, 1958 · Perceptron and 1986 · Backpropagation popularised
+title: Neural network milestones, 1943 to 2014
 unit: milestones-timeline
 visuals: cmap:1943 · McCulloch–Pitts neuron ; 1958 · Perceptron ; 1986 · Backpropagation popularised ; 1998 · LeNet-5 ; 2012 · AlexNet ; 2014 · GANs | links
 photo_from: neural-networks-deep-learning/milestones-timeline-1
+sources: Artificial neuron, Wikipedia => https://en.wikipedia.org/wiki/Artificial_neuron ;; Perceptron, Wikipedia => https://en.wikipedia.org/wiki/Perceptron ;; LeNet, Wikipedia => https://en.wikipedia.org/wiki/LeNet ;; AlexNet, Wikipedia => https://en.wikipedia.org/wiki/AlexNet
 ---
 
 ## Why it matters
 
-In this lesson: 1943 · McCulloch–Pitts neuron, 1958 · Perceptron, 1986 · Backpropagation popularised, 1998 · LeNet-5, 2012 · AlexNet and 2014 · GANs.
+In this lesson: the 1943 McCulloch–Pitts neuron, the 1958 perceptron, backpropagation in 1986, LeNet-5 in 1998, AlexNet in 2012 and GANs in 2014.
+
+Deep learning looks like an overnight success, but its core ideas are 40 to 80 years old. Each milestone solved one problem and exposed the next, and the field took off only when ideas, data and hardware finally lined up.
 
 ## The basic idea
 
-What did McCulloch and Pitts propose in 1943? A mathematical model of a neuron as a logic unit, the first formal artificial neuron.
+In 1943 neurophysiologist Warren McCulloch and logician Walter Pitts proposed the first formal **artificial neuron**: a unit that fires when its weighted inputs pass a threshold. They showed networks of such units could compute logical functions, but there was no learning rule; the weights were set by hand.
 
-What was built in 1958? Rosenblatt's perceptron, a machine that learned to classify simple images.
+In 1958 psychologist Frank Rosenblatt built the **perceptron**, a machine with a camera of 400 light sensors that learned to classify simple images by adjusting its weights each time it made a mistake, the first practical learning rule. Its single layer could only draw straight-line boundaries, so it couldn't handle non-linear problems like XOR, and the hype collapsed.
 
-Why is 1986 a landmark year? Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks.
-
-What was LeNet-5? Yann LeCun's convolutional network that read handwritten digits on bank cheques.
-
-Why was AlexNet (2012) a turning point? It won the ImageNet competition by a huge margin using a deep CNN trained on GPUs.
-
-What was introduced in 2014? Generative adversarial networks, by Ian Goodfellow and colleagues.
+In 1986 David Rumelhart, Geoffrey Hinton and Ronald Williams showed in Nature that **backpropagation** could train networks with hidden layers, which then learned useful internal features on their own. But computers and data sets were still too small for deep networks to shine.
 
 ## How it works
 
-1943 · McCulloch–Pitts neuron: It showed that networks of simple threshold units could compute logical functions.
+In 1998 Yann LeCun and colleagues published **LeNet-5**, a convolutional network that read handwritten digits; systems based on this work read a large share of US bank cheques. It set the pattern of convolution, pooling and fully connected layers, but worked only on small, simple images.
 
-1958 · Perceptron: It updated its weights when it made a mistake: the first practical learning rule.
+In 2012 **AlexNet**, by Alex Krizhevsky, Ilya Sutskever and Geoffrey Hinton, won the ImageNet contest. ReLU activations, dropout and training on GPUs together made a deep network practical, and the deep learning boom began. It depended on ImageNet's millions of labelled images, and labelling became a major cost.
 
-1986 · Backpropagation popularised: Hidden layers could finally learn useful internal features automatically.
+In 2014 Ian Goodfellow and colleagues introduced **generative adversarial networks (GANs)**, two networks competing to make realistic images. They were unstable to train, and diffusion models later overtook them for image generation.
 
-1998 · LeNet-5: It established the CNN pattern of convolution, pooling and fully connected layers.
-
-2012 · AlexNet: ReLU, dropout and GPU training together made deep networks practical, which set off the deep learning boom.
-
-2014 · GANs: Two networks competing made realistic image generation possible.
+Example: Compare the two landmark CNNs. LeNet-5 had about 60,000 trainable parameters. AlexNet had about 60 million, 60,000,000 ÷ 60,000 = 1,000 times as many, and was trained for about five to six days on two Nvidia GTX 580 gaming GPUs. On ImageNet its top-5 error was 15.3%, against 26.2% for the runner-up, a gap of 10.9 percentage points. In a contest where yearly gains were usually small, that margin convinced the field almost overnight.
 
 ## Watch out for
 
-1943 · McCulloch–Pitts neuron: It had no learning rule; its weights were set by hand.
-
-1958 · Perceptron: Its single layer couldn't solve non-linear problems.
-
-1986 · Backpropagation popularised: Computers and datasets were still too small for deep networks to shine.
-
-1998 · LeNet-5: It worked on small, simple images; scaling up needed GPUs and more data.
-
-2012 · AlexNet: It needed millions of labelled images; data labelling became a major cost.
-
-2014 · GANs: They were unstable to train; diffusion models later overtook them for image generation.
+Backpropagation wasn't invented in 1986. Versions of the method had been described earlier, including by Paul Werbos in 1974 and Seppo Linnainmaa in 1970. The 1986 paper's contribution was showing clearly that it let hidden layers learn useful features, which made it widely used.
 
 ## Questions
 
-Type: recall
-Q: What did McCulloch and Pitts propose in 1943?
-A: A mathematical model of a neuron as a logic unit, the first formal artificial neuron.
-Choices: Hopfield and Hinton won the Physics prize, Hassabis and Jumper shared Chemistry for AlphaFold's protein-structure predictions. ; At 175 billion parameters, it showed that scale alone unlocks few-shot, in-context learning.
-Why: It showed that networks of simple threshold units could compute logical functions. It had no learning rule, its weights were set by hand.
-
-Type: recall
-Q: What was built in 1958?
-A: Rosenblatt's perceptron, a machine that learned to classify simple images.
-Choices: Hopfield and Hinton won the Physics prize, Hassabis and Jumper shared Chemistry for AlphaFold's protein-structure predictions. ; It won the ImageNet competition by a huge margin using a deep CNN trained on GPUs.
-Why: It updated its weights when it made a mistake: the first practical learning rule. Its single layer couldn't solve non-linear problems.
-
-Type: recall
-Q: Why is 1986 a landmark year?
-A: Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks.
-Choices: It won the ImageNet competition by a huge margin using a deep CNN trained on GPUs. ; It beat Go champion Lee Sedol 4–1, combining deep networks with tree search and self-play.
-Why: Hidden layers could finally learn useful internal features automatically. Computers and datasets were still too small for deep networks to shine.
-
-Type: recall
-Q: What was LeNet-5?
-A: Yann LeCun's convolutional network that read handwritten digits on bank cheques.
-Choices: It won the ImageNet competition by a huge margin using a deep CNN trained on GPUs. ; A chat interface on an RLHF-tuned model brought LLMs to the mass public.
-Why: It established the CNN pattern of convolution, pooling and fully connected layers. It worked on small, simple images, scaling up needed GPUs and more data.
-
-Type: recall
-Q: Why was AlexNet (2012) a turning point?
-A: It won the ImageNet competition by a huge margin using a deep CNN trained on GPUs.
-Choices: At 175 billion parameters, it showed that scale alone unlocks few-shot, in-context learning. ; The transformer architecture, built entirely on attention.
-Why: ReLU, dropout and GPU training together made deep networks practical, which set off the deep learning boom. It needed millions of labelled images, data labelling became a major cost.
-
-Type: recall
-Q: What was introduced in 2014?
-A: Generative adversarial networks, by Ian Goodfellow and colleagues.
-Choices: The transformer architecture, built entirely on attention. ; At 175 billion parameters, it showed that scale alone unlocks few-shot, in-context learning.
-Why: Two networks competing made realistic image generation possible. They were unstable to train, diffusion models later overtook them for image generation.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (1943 · McCulloch–Pitts neuron, 1958 · Perceptron, 1986 · Backpropagation popularised, 1998 · LeNet-5).
-Model: What did McCulloch and Pitts propose in 1943? A mathematical model of a neuron as a logic unit, the first formal artificial neuron. What was built in 1958? Rosenblatt's perceptron, a machine that learned to classify simple images. Why is 1986 a landmark year? Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks.
-
-Type: explain
-Q: Compare 1943 · McCulloch–Pitts neuron and 1958 · Perceptron. What is each one, and what is the key difference between them?
-Model: What did McCulloch and Pitts propose in 1943? A mathematical model of a neuron as a logic unit, the first formal artificial neuron. What was built in 1958? Rosenblatt's perceptron, a machine that learned to classify simple images.
-
-Type: explain
-Q: Compare 1986 · Backpropagation popularised and 1998 · LeNet-5. What is each one, and what is the key difference between them?
-Model: Why is 1986 a landmark year? Rumelhart, Hinton and Williams showed that backpropagation could train multilayer networks. What was LeNet-5? Yann LeCun's convolutional network that read handwritten digits on bank cheques.
-
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: 1943 · McCulloch–Pitts neuron ; 1958 · Perceptron ; 1986 · Backpropagation popularised ; 2012 · AlexNet ; 2014 · GANs
-Why: 1943 · McCulloch–Pitts neuron: 1943. 1958 · Perceptron: 1958. 1986 · Backpropagation popularised: 1986. 2012 · AlexNet: 2012. 2014 · GANs: 2014.
+Q: Put these milestones in order, earliest first.
+Items: McCulloch–Pitts neuron ; Perceptron ; Backpropagation paper in Nature ; LeNet-5 ; AlexNet ; GANs
+Why: 1943, 1958, 1986, 1998, 2012 and 2014.
+
+Type: short
+Q: What did the 1943 McCulloch–Pitts neuron lack?
+A: A learning rule
+Also: learning
+Choices: A threshold ; Weighted inputs ; Any mathematical description
+Why: Its weights were set by hand; learning came with the perceptron in 1958.
+
+Type: short
+Q: Who built the perceptron in 1958?
+A: Frank Rosenblatt
+Also: Rosenblatt
+Choices: Marvin Minsky ; Alan Turing ; Warren McCulloch
+Why: Minsky later co-wrote the 1969 book showing its single layer's limits.
+
+Type: short
+Q: What practical job did LeCun's convolutional networks do in the 1990s?
+A: Reading handwritten digits on bank cheques
+Also: reading cheques
+Choices: Recognising faces at airports ; Translating languages ; Playing chess
+Why: LeNet-style systems read a large share of US cheques.
+
+Type: short
+Q: About how many times more parameters did AlexNet have than LeNet-5?
+A: About 1,000 times
+Also: 1,000 ; 1000
+Choices: About 10 times ; About 100 times ; About 1 million times
+Why: 60 million ÷ 60,000 = 1,000.
+
+Type: short
+Q: Which three ingredients made AlexNet practical in 2012?
+A: ReLU, dropout and GPU training
+Choices: Sigmoid, pooling and CPUs ; Transformers, RLHF and tokens ; Perceptrons, XOR and punched cards
+Why: Together they let a deep CNN train fast enough on millions of images.
+
+Type: explain
+Q: Why did neural networks take until 2012 to break through when backpropagation was known by 1986?
+Model: Deep networks need huge labelled data sets and enormous computing power, and neither existed in the 1980s and 1990s. ImageNet supplied millions of labelled images, GPUs supplied cheap parallel computing, and tricks like ReLU and dropout made training deep networks stable, so all the pieces arrived together around 2012.
+Why: Good ideas can wait decades for data and hardware to catch up.

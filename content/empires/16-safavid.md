@@ -5,57 +5,75 @@ when: 1501 | 1501-1736
 unit: gunpowder
 visuals: photo:Naqsh-e Jahan Square | map:Iran ; Iraq ; Azerbaijan ; Afghanistan | links
 builds_on: ottoman
+sources: Safavid Iran, Wikipedia => https://en.wikipedia.org/wiki/Safavid_Iran ;; Abbas the Great, Wikipedia => https://en.wikipedia.org/wiki/Abbas_the_Great ;; Capture of Ormuz (1622), Wikipedia => https://en.wikipedia.org/wiki/Capture_of_Ormuz_(1622) ;; Battle of Chaldiran, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Chaldiran
 ---
 
 ## Why it matters
 
-The Safavids made Iran Shia, which is why Iran today is the centre of Shia Islam and often a rival of Sunni powers. Their capital Isfahan was one of the most beautiful cities in the world.
+In this lesson: Shah Ismail and Twelver Shia Islam, the Ottoman rivalry and Chaldiran, Shah Abbas and his reforms, and Isfahan.
+
+The Safavids made Iran a Shia country. That is why Iran today is the main centre of Shia Islam, and why religion so often shapes its rivalries with Sunni-led neighbours. Their capital, Isfahan, is still one of the great sights of the Islamic world.
 
 ## The basic idea
 
-Shah Ismail I founded the Safavid Empire in 1501 and declared Twelver Shia Islam the state religion of Iran. The empire reached its height under Shah Abbas I (1588-1629).
+Ismail I, the young leader of a Sufi religious order, took Tabriz in 1501, crowned himself shah and declared Twelver Shia Islam the state religion. Most Iranians were Sunni at the time. Over the next century the Safavids brought in Shia scholars, many from what is now Lebanon, built religious schools and pressed the population to convert. The change took generations, but it gave Iran a distinct identity between Sunni neighbours: the Ottomans to the west and the Uzbeks and Mughals to the east.
 
 ## How it works
 
-The Safavids sat between two Sunni giants, the Ottomans to the west and the Mughals and Uzbeks to the east. Shia identity helped bind Iran together against them. Shah Abbas built a standing army with guns and slave soldiers (ghulams) drawn from the Caucasus, reducing his dependence on the tribal Qizilbash warriors.
+Ismail's early power rested on the Qizilbash, Turkic tribal horsemen who saw him as almost divine. That faith was shaken in 1514 when the Ottomans, with cannon and musket-armed Janissaries, beat his cavalry at Chaldiran and briefly took Tabriz.
 
-## Going deeper
+Shah Abbas I (ruled 1588-1629) rebuilt the state. He created a standing army of ghulams, soldiers of Georgian, Armenian and Circassian origin who owed loyalty to him alone, and added musketeers and artillery. This cut the power of the Qizilbash chiefs. He moved the capital to Isfahan in 1598 and built around the huge Naqsh-e Jahan Square, about 560 metres long, with its mosques, palace and bazaar. He resettled Armenian merchants in a new suburb, New Julfa, and they ran the export of Persian silk to Europe.
 
-Abbas moved the capital to Isfahan and rebuilt it around the great Naqsh-e Jahan Square, with its mosques and palace. Persian carpets and silk were sold to Europe, and Abbas welcomed English and Dutch merchants to weaken the Portuguese in the Gulf.
+Example: The Portuguese had held the island of Hormuz, the gateway to the Persian Gulf, since 1515. In 1622 a Safavid army, carried and supported by ships of the English East India Company, besieged and took it. That ended 1622 - 1515 = 107 years of Portuguese control, and Abbas moved the trade to a new mainland port named after him, Bandar Abbas.
 
-## In context
+## Watch out for
 
-The Ottomans defeated Ismail at Chaldiran in 1514, partly because Ottoman guns outmatched Safavid cavalry. The empire weakened after Abbas, and Afghan invaders took Isfahan in 1722. The Shia-Sunni border it fought over with the Ottomans is close to the Iran-Iraq border today.
+Don't assume Iran was always Shia. The conversion was a deliberate state project that started in 1501 and took well over a century. The Ottoman-Safavid wars also left a lasting line: the Treaty of Zuhab in 1639 drew a border that roughly matches today's border between Iran and Turkey and Iraq. After Abbas the empire weakened. Afghan rebels besieged and took Isfahan in 1722, and the military leader Nader Shah set aside the last Safavid ruler and took the throne in 1736.
 
 ## Questions
+
 Type: short
-Q: Which form of Islam did the Safavids make the state religion of Iran?
+Q: Who founded the Safavid state in 1501?
+A: Ismail I
+Also: Shah Ismail ; Ismail
+Choices: Abbas I ; Nader Shah ; Selim I
+Why: Ismail took Tabriz, crowned himself shah and made Twelver Shia Islam the state religion.
+
+Type: short
+Q: What religion did the Safavids make the official faith of Iran?
 A: Twelver Shia Islam
-Also: Shia Islam ; Shia ; Shi'ism
-Choices: Sunni Islam ; Sufism
-Why: Shah Ismail declared Twelver Shi'ism the state faith in 1501, and Iran remains mostly Shia.
+Also: Shia Islam ; Shiism
+Choices: Sunni Islam ; Zoroastrianism ; Sufism alone
+Why: Most Iranians were Sunni in 1501; the Safavids converted the country over generations.
 
 Type: short
-Q: Which shah moved the Safavid capital to Isfahan?
-A: Shah Abbas I
-Also: Abbas I ; Abbas the Great
-Choices: Shah Ismail I ; Nader Shah
-Why: Abbas rebuilt Isfahan as a magnificent capital at the empire's peak.
-
-Type: short
-Q: At which battle in 1514 did the Ottomans defeat the Safavids?
+Q: Which battle in 1514 showed the power of Ottoman guns against Safavid cavalry?
 A: Chaldiran
 Also: Battle of Chaldiran
-Choices: Mohács ; Panipat
-Why: Ottoman artillery and Janissary muskets defeated Ismail's cavalry.
+Choices: Mohács ; Panipat ; Lepanto
+Why: Ottoman cannon and Janissaries beat Ismail's Qizilbash horsemen and shook belief in his invincibility.
 
-Type: recall
-Q: Why did Shia identity matter so much to the Safavids?
-A: It united Iran against the Sunni Ottomans and Mughals around it
-Also: unity against Sunni neighbours
-Choices: Most of their subjects were already Shia ; It won them allies in Europe
-Why: A distinct faith set Safavid Iran apart from and against its powerful Sunni neighbours.
+Type: short
+Q: Who were Shah Abbas's ghulams?
+A: Soldiers of Caucasian origin loyal only to the shah
+Also: slave soldiers ; Caucasian soldiers
+Choices: Turkic tribal chiefs ; Portuguese mercenaries ; Shia religious scholars
+Why: Georgian, Armenian and Circassian ghulams gave Abbas an army that did not depend on the Qizilbash.
+
+Type: short
+Q: Which city did Abbas make his capital in 1598?
+A: Isfahan
+Choices: Tabriz ; Baghdad ; Shiraz
+Why: He rebuilt Isfahan around the great Naqsh-e Jahan Square.
+
+Type: short
+Q: Who helped Abbas take Hormuz from the Portuguese in 1622?
+A: The English East India Company
+Also: the English ; English
+Choices: The Dutch East India Company ; The Ottomans ; The Mughals
+Why: English ships carried and supported the Safavid army, ending 107 years of Portuguese rule.
 
 Type: explain
-Q: In two to four sentences of your own: the Safavid Empire of Persia. What was it, and why does it matter?
-Model: Shah Ismail I founded the Safavid Empire in 1501 and declared Twelver Shia Islam the state religion of Iran. The empire reached its height under Shah Abbas I (1588-1629). The Safavids made Iran Shia, which is why Iran today is the centre of Shia Islam and often a rival of Sunni powers.
+Q: How did the Safavids make Shia Islam the faith of Persia, and why did that matter for their neighbours?
+Model: From 1501 the Safavids declared Twelver Shia Islam the state religion, brought in Shia scholars, funded schools and pressed Sunnis to convert, a process that took more than a century. It set Iran apart from the Sunni Ottomans, Uzbeks and Mughals, turning border wars into religious rivalries as well. The Ottoman-Safavid frontier fixed in 1639 still roughly marks Iran's western border.
+Why: Strong answers cover both how the change was made and how it shaped Iran's relations with Sunni powers.

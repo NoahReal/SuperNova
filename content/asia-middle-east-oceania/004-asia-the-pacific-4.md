@@ -4,62 +4,80 @@ title: Reefs, volcanoes, deserts and chokepoints
 unit: asia-the-pacific
 visuals: photo:Great Barrier Reef | map:Papua New Guinea ; New Zealand | links
 builds_on: asia-the-pacific-3
+sources: Amid regional conflict, the Strait of Hormuz remains critical oil chokepoint, U.S. Energy Information Administration => https://www.eia.gov/TODAYinEnergy/detail.php?id=65504 ;; Great Barrier Reef, Wikipedia => https://en.wikipedia.org/wiki/Great_Barrier_Reef ;; Ring of Fire, Wikipedia => https://en.wikipedia.org/wiki/Ring_of_Fire ;; Australia's Great Barrier Reef suffers worst bleaching on record, Al Jazeera => https://www.aljazeera.com/news/2024/4/17/australias-great-barrier-reef-suffers-worst-bleaching-on-record
 ---
 
 ## Why it matters
 
 In this lesson: Great Barrier Reef, New Zealand, Papua New Guinea, Ring of Fire, Central Asia deserts, Siberia and Strait chokepoints in Asia.
 
-Asia and the Pacific contain the world's largest reef, its most active volcanic belt, its biggest forest and some of its emptiest deserts. They also contain the narrow sea lanes that most of the world's trade must pass through. This lesson links the natural wonders to the strategic ones.
+Earthquakes in Japan, coral bleaching in Australia and tanker attacks near Iran all make world news, and all come from the physical geography in this lesson. A few narrow straits also carry the fuel that runs factories and cars around the world, so trouble there shows up in the price you pay at the pump.
 
 ## The basic idea
 
-The Ring of Fire is a horseshoe of volcanoes and earthquake zones around the Pacific, where ocean plates dive beneath other plates. Japan, the Philippines, Indonesia, Papua New Guinea and New Zealand all sit on it. About three quarters of the world's active volcanoes and most large earthquakes occur there.
+Moving plates and narrow seas shape this part of the world.
 
-New Zealand is two main islands on the boundary of the Pacific and Australian plates, which explains its mountains, volcanoes and geothermal areas. Papua New Guinea, north of Australia, is mountainous and rugged, home to over 800 languages, more than any other country, because rugged valleys kept communities apart.
+The Ring of Fire is a horseshoe of volcanoes and earthquake zones around the Pacific, where ocean plates dive beneath other plates. Japan, the Philippines, Indonesia, Papua New Guinea and New Zealand all sit on it, and most of the world's large earthquakes happen along it. New Zealand lies on the boundary of the Pacific and Australian plates, which explains its Southern Alps, volcanoes and hot springs. Papua New Guinea is so mountainous that its valleys kept communities apart, and it now has more than 800 languages, more than any other country.
 
-The Great Barrier Reef, off Queensland, is the largest coral reef system on earth, about 2,300 km long. Warming seas have caused repeated mass bleaching, where corals expel the algae they need and may die.
+The Great Barrier Reef, off Queensland, is the largest coral reef system on earth: more than 2,900 reefs stretching over 2,300 km. Warm water makes corals expel the algae they live with and turn white, called bleaching. In 2024 the reef suffered its fifth mass bleaching in eight summers.
+
+Inland Asia is vast and nearly empty. Siberia, Russia's Asian region, is mostly forest (taiga) and frozen ground (permafrost), rich in oil, gas and minerals but thinly settled. Central Asia holds the Karakum and Kyzylkum deserts, once crossed by Silk Road caravans.
 
 ## How it works
 
-Inland Asia is vast and empty. Siberia, Russia's huge Asian region, is mostly taiga and permafrost, rich in oil, gas and minerals but thinly populated. Central Asia has great deserts, the Karakum and Kyzylkum, crossed by the old Silk Road.
+Ships take the shortest safe route, so world trade funnels through a few narrow straits, called chokepoints. The Strait of Malacca, between the Malay Peninsula and Sumatra, links the Indian Ocean to the Pacific and carries much of the oil bound for China, Japan and South Korea. The Strait of Hormuz, between Iran and Oman, is the only sea exit from the Persian Gulf.
 
-At sea, a few narrow straits control trade. The Strait of Malacca, between Malaysia and Sumatra, carries a large share of the world's seaborne trade, including much of China's and Japan's oil. The Strait of Hormuz, at the mouth of the Persian Gulf, carries about a fifth of the world's oil. A blockage at either would shake the world economy.
+Example: The U.S. Energy Information Administration says about 20 million barrels of oil a day moved through Hormuz in 2024, around 20% of the world's oil use. If 20 million is 20%, the world uses about 20 / 0.20 = 100 million barrels a day. About one-fifth of the world's liquefied natural gas trade, mostly from Qatar, passes the same strait. A closure would hit energy prices almost everywhere.
 
 ## Watch out for
 
-The Ring of Fire surrounds the whole Pacific, including the Americas. Papua New Guinea shares the island of New Guinea with Indonesia. Coral bleaching does not always kill coral, but repeated bleaching often does.
+The Ring of Fire circles the whole Pacific, including Chile, the western United States and Canada's coast, not just Asia. And Papua New Guinea is only the eastern half of the island of New Guinea; the western half belongs to Indonesia.
 
 ## Questions
 
-Type: recall
-Q: Why does Papua New Guinea have over 800 languages?
-A: Its rugged mountains and deep valleys kept communities isolated from each other for thousands of years, so their languages developed separately.
-Why: It has more languages than any other country.
+Type: short
+Q: What is the horseshoe of volcanoes and earthquake zones around the Pacific called?
+A: The Ring of Fire
+Also: Ring of Fire ; Pacific Ring of Fire
+Choices: The Great Rift ; The Mid-Atlantic Ridge ; The Roaring Forties
+Why: Ocean plates sinking under other plates around the Pacific cause its quakes and volcanoes.
 
 Type: short
-Q: Through which strait does about a fifth of the world's oil pass?
-A: The Strait of Hormuz.
-Also: Hormuz
-Why: It is the only sea exit from the Persian Gulf.
-
-Type: recall
-Q: What is coral bleaching, and what causes it on the Great Barrier Reef?
-A: Corals expel the algae that feed them and give them colour, turning white; it is caused mainly by unusually warm seas.
-Why: Repeated bleaching can kill large areas of reef.
+Q: Which country has the most languages in the world, more than 800?
+A: Papua New Guinea
+Choices: Indonesia ; India ; Nigeria
+Why: Steep valleys kept its communities apart for thousands of years.
 
 Type: short
-Q: Why are there so many volcanoes and earthquakes around the Pacific?
-A: Ocean plates dive beneath other plates around its edges, forming the Ring of Fire.
-Also: the Ring of Fire ; subduction
-Why: About three quarters of active volcanoes are there.
+Q: What is coral bleaching?
+A: Stressed corals expel their algae and turn white
+Also: corals losing their algae ; corals turning white
+Choices: Corals being bleached by oil spills ; Sand burying the reef ; Fish eating the coral
+Why: Very warm water triggers it, and repeated bleaching often kills coral.
 
 Type: short
-Q: Which narrow strait between Malaysia and Sumatra carries much of China's and Japan's oil?
-A: The Strait of Malacca.
-Also: Malacca
-Why: It links the Indian Ocean and the Pacific.
+Q: Which strait is the only sea exit from the Persian Gulf?
+A: The Strait of Hormuz
+Also: Hormuz ; Strait of Hormuz
+Choices: The Strait of Malacca ; Bab-el-Mandeb ; The Bosporus
+Why: Tankers from Saudi Arabia, Iraq, Kuwait, Qatar and the UAE must pass through it.
 
-Type: explain
-Q: In two to four sentences of your own, explain why a few narrow straits matter so much to the world economy.
-Model: Most trade moves by sea, and some routes must pass through narrow straits like Malacca and Hormuz. A blockage there, from war or accident, would cut off oil and goods to huge economies. That is why navies guard them and countries worry about who controls them.
+Type: short
+Q: If 20 million barrels a day is 20% of world oil use, about how much oil does the world use each day?
+A: About 100 million barrels
+Also: 100 million ; 100 million barrels a day
+Choices: About 40 million barrels ; About 200 million barrels ; About 1 billion barrels
+Why: 20 divided by 0.20 is 100.
+
+Type: short
+Q: Which strait between the Malay Peninsula and Sumatra links the Indian Ocean to the Pacific?
+A: The Strait of Malacca
+Also: Malacca ; Strait of Malacca
+Choices: The Strait of Hormuz ; The Lombok Strait ; The Taiwan Strait
+Why: It is the shortest sea route from the Middle East to East Asia.
+
+Type: short
+Q: What is the frozen ground that covers much of Siberia called?
+A: Permafrost
+Choices: Tundra ice ; Taiga ; Steppe
+Why: Taiga is the forest above; permafrost is the ground that stays frozen all year.

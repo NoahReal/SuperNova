@@ -4,6 +4,7 @@ title: Natural wonders, and places countries fight over
 unit: nature-landmarks
 visuals: photo:Kaliningrad | map:Lithuania ; Poland ; France ; Spain | links
 builds_on: nature-landmarks-13
+sources: Zuiderzee Works, Wikipedia => https://en.wikipedia.org/wiki/Zuiderzee_Works ;; Gibraltar, Wikipedia => https://en.wikipedia.org/wiki/Gibraltar ;; Kaliningrad, Wikipedia => https://en.wikipedia.org/wiki/Kaliningrad ;; Giant's Causeway, Wikipedia => https://en.wikipedia.org/wiki/Giant%27s_Causeway
 ---
 
 ## Why it matters
@@ -14,57 +15,68 @@ Some places are famous for their beauty, some for being fought over, and a few f
 
 ## The basic idea
 
-Start with places that seem in the wrong country. Gibraltar is a tiny British territory on Spain's southern tip, dominated by the limestone Rock of Gibraltar and guarding the strait into the Mediterranean. Britain has held it since 1713, and Spain still claims it. Kaliningrad is a piece of Russia cut off from the rest of the country, wedged between Poland and Lithuania on the Baltic; it was the German city of Königsberg until 1945 and is now a heavily armed Russian outpost.
+Start with places that seem to be in the wrong country. Gibraltar is a tiny British territory of about 6.8 square kilometres on Spain's southern tip, dominated by the limestone Rock of Gibraltar and guarding the strait into the Mediterranean. Britain has held it since the Treaty of Utrecht in 1713, and Spain still claims it. Kaliningrad is a piece of Russia cut off from the rest of the country, wedged between Poland and Lithuania on the Baltic. It was the German city of Königsberg until 1945 and is now a heavily armed Russian outpost.
 
-Then the Dutch, who made their own land. The Zuiderzee was a shallow inlet of the North Sea; a great dam completed in 1932 closed it off, and large parts were pumped dry to create polders, new land below sea level. Nearby, the Wadden Sea is a vast tidal mudflat along the Dutch, German and Danish coasts, a World Heritage site rich in birds.
+Along the coast nearby, the Wadden Sea is a vast tidal mudflat along the Dutch, German and Danish coasts, a World Heritage site rich in birds.
 
 ## How it works
 
-The coasts of the British Isles show how rock meets sea. The White Cliffs of Dover are chalk, the first sight of England from France. The Cliffs of Moher in western Ireland drop about 200 metres to the Atlantic. The Giant's Causeway in Northern Ireland is made of about 40,000 hexagonal basalt columns, formed when ancient lava cooled and cracked; legend credits a giant.
+Example: The Dutch made their own land. The Zuiderzee was a shallow inlet of the North Sea that flooded the land around it again and again. In 1932 the Afsluitdijk, a dam about 32 km long, closed it off, turning it into a freshwater lake, the IJsselmeer. Engineers then built dikes inside the lake and pumped areas dry to create polders, new land below sea level. The Flevopolder alone covers about 970 square kilometres, and the new city of Almere, founded in the 1970s, now has over 200,000 people on what used to be seabed.
 
-Ice made the others. Iceland's Vatnajökull is Europe's largest ice cap by volume. The Jungfrau-Aletsch area in Switzerland holds the largest glacier in the Alps. Norway's Geirangerfjord is a steep, waterfall-lined fjord.
+The coasts of the British Isles show how rock meets sea. The White Cliffs of Dover are chalk, the first sight of England from France. The Cliffs of Moher in western Ireland rise to about 214 metres above the Atlantic. The Giant's Causeway in Northern Ireland is made of about 40,000 mostly hexagonal basalt columns, formed when ancient lava cooled and cracked; legend credits a giant.
 
-People made the last two. Mont-Saint-Michel is a medieval abbey on a tidal island off Normandy, cut off by the sea at high tide. Pompeii, buried by Vesuvius in 79 AD, preserves a whole Roman town frozen in time.
+Water and ice made the others. Croatia's Plitvice Lakes are 16 terraced lakes joined by waterfalls over natural limestone dams. Iceland's Vatnajökull is Europe's largest ice cap by volume. The Jungfrau-Aletsch area in Switzerland holds the Aletsch Glacier, the largest in the Alps. Norway's Geirangerfjord is a steep fjord lined with waterfalls.
+
+People made the last two famous. Mont-Saint-Michel is a medieval abbey on a tidal island off Normandy, cut off by the sea at high tide. Pompeii, buried by Vesuvius in 79 AD, preserves a whole Roman town frozen in time.
 
 ## Watch out for
 
-Gibraltar is British; the Rock is the mountain within it. Kaliningrad is Russian but does not border mainland Russia. Dutch polders are reclaimed land, often below sea level, protected by dikes.
+Gibraltar is British; the Rock is the mountain within it. Kaliningrad is Russian but does not border mainland Russia. Dutch polders are reclaimed land, often below sea level, protected by dikes and pumps.
 
 ## Questions
 
-Type: recall
-Q: Kaliningrad is part of Russia but does not touch the rest of Russia. How did that happen?
-A: It was the German city of Königsberg until 1945, when the Soviet Union took it; when the Baltic states and Belarus became independent in 1991, it was left cut off between Poland and Lithuania.
-Why: It is now a heavily armed Russian exclave on the Baltic.
+Type: short
+Q: Since which treaty of 1713 has Britain held Gibraltar?
+A: The Treaty of Utrecht
+Also: Utrecht
+Choices: The Treaty of Paris ; The Treaty of Westphalia ; The Treaty of Vienna
+Why: Spain ceded it at the end of the War of the Spanish Succession and still claims it.
 
 Type: short
-Q: Since when has Britain held Gibraltar?
-A: 1713.
-Also: 1713 ; since 1713
-Why: Spain ceded it in the Treaty of Utrecht, but still claims it.
-
-Type: recall
-Q: What did the Dutch do to the Zuiderzee?
-A: They closed it off with a great dam completed in 1932 and pumped parts of it dry to make polders, new farmland below sea level.
-Why: It was one of the largest land-reclamation projects ever.
+Q: What was Kaliningrad called when it was a German city?
+A: Königsberg
+Also: Konigsberg ; Koenigsberg
+Choices: Danzig ; Breslau ; Stettin
+Why: The Soviet Union took it in 1945 and renamed it in 1946.
 
 Type: short
-Q: What formed the hexagonal columns of the Giant's Causeway?
-A: Ancient lava that cooled and cracked into columns of basalt.
-Also: lava ; cooling lava ; basalt
-Why: About 40,000 columns cover the Northern Ireland shore.
+Q: What is a Dutch polder?
+A: Land reclaimed from water, often below sea level
+Also: reclaimed land
+Choices: A kind of windmill ; A coastal sand dune ; A canal lock
+Why: Polders are drained areas surrounded by dikes and kept dry by pumping.
 
 Type: short
-Q: Which medieval abbey stands on a tidal island off Normandy?
-A: Mont-Saint-Michel.
-Also: Mont Saint-Michel ; Mont-Saint-Michel
-Why: At high tide the sea surrounds it.
+Q: Which landmark in Northern Ireland is made of about 40,000 basalt columns?
+A: The Giant's Causeway
+Also: Giant's Causeway
+Choices: The Cliffs of Moher ; Skellig Michael ; Fingal's Cave
+Why: The columns formed as ancient lava cooled and cracked.
 
 Type: short
-Q: Which Roman town was buried and preserved by Vesuvius in 79 AD?
-A: Pompeii.
-Why: Its buried streets give a snapshot of Roman life.
+Q: Which country has the Plitvice Lakes?
+A: Croatia
+Choices: Slovenia ; Bosnia and Herzegovina ; Montenegro
+Why: Its 16 lakes are linked by waterfalls over limestone dams.
+
+Type: short
+Q: Which is the largest glacier in the Alps?
+A: The Aletsch Glacier
+Also: Aletsch ; Great Aletsch Glacier
+Choices: The Mer de Glace ; The Rhône Glacier ; The Pasterze
+Why: It lies in Switzerland's Jungfrau-Aletsch World Heritage area.
 
 Type: explain
-Q: In two to four sentences of your own, explain why places like Gibraltar and Kaliningrad are strategically important.
-Model: Gibraltar guards the strait between the Atlantic and the Mediterranean, so Britain kept it as a naval base. Kaliningrad gives Russia a heavily armed foothold on the Baltic between NATO members. Both are small, but their position near key seaways makes them valuable and disputed.
+Q: Why does Russia's Kaliningrad worry its NATO neighbours?
+Model: Kaliningrad is a heavily armed Russian exclave between Poland and Lithuania, inside NATO territory. It gives Russia a military base on the Baltic, and the short Polish-Lithuanian border beside it, the Suwałki Gap, is the only land link between the Baltic states and the rest of NATO.
+Why: An exclave can turn a small piece of land into a strategic flashpoint.

@@ -1,77 +1,80 @@
 ---
 id: thought-experiments-3
-title: Moral luck, Euthyphro dilemma and Is-ought problem
+title: Euthyphro, the is-ought gap and Omelas
 unit: thought-experiments
 visuals: photo:Euthyphro dilemma | links
 builds_on: thought-experiments-2
+sources: Euthyphro dilemma, Wikipedia => https://en.wikipedia.org/wiki/Euthyphro_dilemma ;; Is–ought problem, Wikipedia => https://en.wikipedia.org/wiki/Is%E2%80%93ought_problem ;; The Ones Who Walk Away from Omelas, Wikipedia => https://en.wikipedia.org/wiki/The_Ones_Who_Walk_Away_from_Omelas ;; Moral luck, Wikipedia => https://en.wikipedia.org/wiki/Moral_luck
 ---
 
 ## Why it matters
 
-In this lesson: Moral luck, Euthyphro dilemma, Is-ought problem, Open question argument, Survival lottery, Transplant surgeon and The ones who walk away from Omelas.
+In this lesson: moral luck, the Euthyphro dilemma, the is-ought problem and open question argument, the transplant surgeon and survival lottery, and Omelas.
+
+These puzzles go to the foundations: where morality comes from, whether facts alone can tell you what to do, and whether the good of many can ever justify the suffering of one. They're among the most cited ideas in all of philosophy.
 
 ## The basic idea
 
-Moral luck: Whether we are judged by outcomes beyond our control (Bernard Williams, Thomas Nagel).
+Some of these cases test theories of right action; others test what morality is in the first place.
 
-Euthyphro dilemma: Is something good because the gods approve it, or do they approve it because it is good.
+In Plato's dialogue *Euthyphro*, set in 399 BCE, Socrates asks: is something pious because the gods love it, or do the gods love it because it is pious? Put in modern terms, the **Euthyphro dilemma** asks whether right is right because God commands it, which seems to make morality arbitrary, or whether God commands it because it's right, which seems to make morality independent of God. Many religious philosophers answer that God's commands flow from God's unchanging good nature, so neither horn applies.
 
-Is-ought problem: You cannot derive what ought to be from statements about what is.
+David Hume, in *A Treatise of Human Nature* (1739), noticed writers sliding from "is" statements to "ought" statements without explaining how. This is the **is-ought problem**: no set of purely factual premises, on its own, yields a moral conclusion. G. E. Moore's **open question argument** (1903) makes a related point: for any proposed definition of good, "but is that good?" still makes sense.
 
-Open question argument: For any definition of "good", you can still ask "but is that good?".
+**Moral luck**, named by Bernard Williams and Thomas Nagel in 1976, is the puzzle that we judge people by outcomes beyond their control. The **transplant surgeon** could kill one healthy patient to give organs to five who will die without them; almost everyone says this is wrong, unlike the trolley lever. John Harris's **survival lottery** (1975) asks whether a fair lottery choosing organ donors would make it acceptable, since everyone would have better odds of survival.
 
-## More to know
+## How it works
 
-Survival lottery: A system chooses by lot who will be killed to supply organs for others.
+Example: Ursula K. Le Guin's short story "The Ones Who Walk Away from Omelas" (1973), which won the Hugo Award in 1974, describes a city of perfect happiness. Its joy depends on one condition: a single child kept in filth and misery in a basement. Every citizen learns of the child. Most accept the bargain. A few walk away from the city, alone, and don't come back. On a simple count, one child's suffering against the happiness of thousands looks like a good trade. Yet many readers find the bargain intolerable, which suggests that some things, like making an innocent person suffer as a means, can't be offset by any sum of benefits. Defenders of a utilitarian view reply that our own cities already accept hidden suffering for comfort, and the story simply makes us look at it.
 
-Transplant surgeon: A surgeon could kill one healthy patient to save five who need organs.
+## Watch out for
 
-Which thought experiment fits this description: Whether collective good can justify individual suffering (Ursula K. Le Guin). The ones who walk away from Omelas.
+The is-ought problem doesn't say facts are irrelevant to ethics. "This drug causes pain" matters a lot. The point is that you also need a value premise, such as "causing needless pain is wrong", to reach a moral conclusion. Arguments that look like they skip it usually have a hidden one.
 
 ## Questions
 
 Type: short
-Q: Whether we are judged by outcomes beyond our control (Bernard Williams, Thomas Nagel). Which thought experiment is this?
-A: Moral luck
-Choices: Veil of ignorance ; Gyges versus the just man
+Q: In which Plato dialogue does Socrates ask whether the pious is loved by the gods because it is pious?
+A: Euthyphro
+Choices: Republic ; Apology ; Phaedo
+Why: The dialogue gave its name to the Euthyphro dilemma.
 
 Type: short
-Q: Is something good because the gods approve it, or do they approve it because it is good. Which thought experiment is this?
-A: Euthyphro dilemma
-Choices: Repugnant conclusion ; Transplant surgeon
+Q: Which philosopher raised the is-ought problem in 1739?
+A: David Hume
+Also: Hume
+Choices: Immanuel Kant ; G. E. Moore ; John Locke
+Why: Hume noted the unexplained jump from "is" to "ought" in A Treatise of Human Nature.
 
 Type: short
-Q: You cannot derive what ought to be from statements about what is. Which thought experiment is this?
-A: Is-ought problem
-Choices: Prisoner's dilemma ; Survival lottery
+Q: Which argument says that for any definition of good, "but is that good?" remains a real question?
+A: The open question argument
+Also: open question argument
+Choices: The is-ought problem ; The Euthyphro dilemma ; The survival lottery
+Why: Moore used it to argue that good can't be defined by a natural property.
 
 Type: short
-Q: For any definition of "good", you can still ask "but is that good?" Which thought experiment is this?
-A: Open question argument
-Choices: Transplant surgeon ; The nonidentity problem
+Q: Who wrote "The Ones Who Walk Away from Omelas"?
+A: Ursula K. Le Guin
+Also: Le Guin ; Ursula Le Guin
+Choices: Margaret Atwood ; Octavia Butler ; Isaac Asimov
+Why: Le Guin's 1973 story won the Hugo Award in 1974.
 
 Type: short
-Q: A system chooses by lot who will be killed to supply organs for others. Which thought experiment is this?
-A: Survival lottery
-Choices: Lifeboat ethics ; Footbridge case
+Q: Which two philosophers named the problem of moral luck in 1976?
+A: Bernard Williams and Thomas Nagel
+Also: Williams and Nagel
+Choices: Foot and Thomson ; Rawls and Nozick ; Hume and Moore
+Why: Their paired papers launched the modern debate.
 
 Type: short
-Q: A surgeon could kill one healthy patient to save five who need organs. Which thought experiment is this?
-A: Transplant surgeon
-Choices: The violinist ; Dirty hands
-
-Type: recall
-Q: Whether collective good can justify individual suffering (Ursula K. Le Guin). Which thought experiment is this?
-A: The ones who walk away from Omelas
+Q: Whose 1975 paper proposed the survival lottery?
+A: John Harris
+Also: Harris
+Choices: Peter Singer ; Philippa Foot ; Derek Parfit
+Why: Harris asked whether a fair lottery for organ donors would raise everyone's chances of survival.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Moral luck, Euthyphro dilemma, Is-ought problem, Open question argument).
-Model: Moral luck: Whether we are judged by outcomes beyond our control (Bernard Williams, Thomas Nagel). Euthyphro dilemma: Is something good because the gods approve it, or do they approve it because it is good. Is-ought problem: You cannot derive what ought to be from statements about what is.
-
-Type: explain
-Q: Compare Moral luck and Euthyphro dilemma. What is each one, and what is the key difference between them?
-Model: Moral luck: Whether we are judged by outcomes beyond our control (Bernard Williams, Thomas Nagel). Euthyphro dilemma: Is something good because the gods approve it, or do they approve it because it is good.
-
-Type: explain
-Q: Compare Is-ought problem and Open question argument. What is each one, and what is the key difference between them?
-Model: Is-ought problem: You cannot derive what ought to be from statements about what is. Open question argument: For any definition of "good", you can still ask "but is that good?".
+Q: How do many religious philosophers try to escape the Euthyphro dilemma?
+Model: They say God's commands are neither arbitrary nor answerable to an outside standard, because they flow from God's own perfectly good nature. Goodness is then grounded in God's character, and commands express it. Critics ask whether this just moves the dilemma to God's nature.
+Why: This "third option" reply is the main response defenders of divine command theory give.

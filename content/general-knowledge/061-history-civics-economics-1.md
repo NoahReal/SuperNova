@@ -1,85 +1,82 @@
 ---
 id: history-civics-economics-1
-title: Separation of powers (core), Rule of law (core) and Democracy vs. republic
+title: How governments are limited and how prices are kept steady
 unit: history-civics-economics
 visuals: photo:Rule of law | map:Canada | links
 photo_from: core-general-knowledge-250/history-civics-economics-1
+sources: Separation of powers, Wikipedia => https://en.wikipedia.org/wiki/Separation_of_powers ;; Republic, Wikipedia => https://en.wikipedia.org/wiki/Republic ;; Bank of Canada keeps 2% inflation target in mandate renewal, BNN Bloomberg => https://www.bnnbloomberg.ca/business/economics/2026/11/05/bank-of-canada-keeps-2-inflation-target-in-mandate-renewal/ ;; 2021–2023 inflation surge, Wikipedia => https://en.wikipedia.org/wiki/2021%E2%80%932023_inflation_surge
 ---
 
 ## Why it matters
 
-In this lesson: Separation of powers (core), Rule of law (core), Democracy vs. republic, Constitutionalism, Supply and demand (core), Inflation (core), Deflation vs. disinflation and Central banks.
+In this lesson: Separation of powers, Rule of law, Democracy vs. republic, Inflation, Deflation vs. disinflation and Central banks.
+
+Two questions shape public life in any country: who holds power and what stops them from abusing it, and what your money will be worth next year. Grocery bills, mortgage rates and election coverage all make more sense once you have these terms straight.
 
 ## The basic idea
 
-Explain: Separation of powers. Dividing government authority among legislative (makes laws), executive (enforces laws), and judicial (interprets laws) branches.
+Healthy systems spread out power and keep the value of money predictable, so no single person or shock can upend everyone's plans.
 
-Explain: Rule of law. Laws apply equally to everyone, including leaders, and are publicly established and fairly enforced.
+Separation of powers divides government into a legislature that makes laws, an executive that carries them out and courts that interpret them. Each can check the others. The rule of law means laws are public, apply to everyone equally, leaders included, and are enforced by independent courts. A constitution sets out these powers, their limits and people's rights.
 
-Explain: Democracy vs. republic. Democracy rests on rule by the people; a republic is a state where power is held by the people/representatives rather than a monarch.
+Democracy means power comes from the people, usually through elected representatives. A republic is a state whose head is not a monarch. The two often overlap but are not the same: the United States and France are democratic republics, while Canada, the United Kingdom and Japan are democracies that keep a monarch as a largely ceremonial head of state, called constitutional monarchies.
 
-Explain: Constitutionalism. A constitution defines government powers, procedures, and limits/rights to prevent unchecked authority.
+## How it works
 
-## More to know
+Inflation is a general rise in prices over time, which means each dollar buys less. It often comes from demand outrunning supply across the economy, or from rising costs such as energy. Disinflation is when inflation slows but prices still rise. Deflation is when prices actually fall, which sounds pleasant but can make people delay spending and hurt jobs.
 
-Explain: Supply and demand. Higher prices generally reduce quantity demanded and increase quantity supplied; equilibrium forms where they balance.
+A central bank, such as the Bank of Canada, the US Federal Reserve or the European Central Bank, mainly fights inflation by changing its key interest rate. Higher rates make borrowing costlier, cool spending and ease price pressures. The Bank of Canada aims to keep inflation at 2%, and in November 2026 it and the federal government renewed that target for 2027 to 2031.
 
-Explain: Inflation. A general rise in prices over time that reduces the purchasing power of money.
+Example: Canada's yearly inflation rate hit 8.1% in June 2022, the highest since January 1983. A basket of goods that cost $100 in June 2021 cost about $108.10 a year later. The Bank of Canada raised its policy rate from 0.25% in early 2022 to 5% by July 2023. Inflation then fell back toward the target, first a period of disinflation, with prices still rising but more slowly, not deflation.
 
-Explain: Deflation vs. disinflation. Deflation is falling overall prices; disinflation is a slowdown in the rate of inflation.
+## Watch out for
 
-Explain: Central banks. Manage monetary policy, interest rates, and financial stability (e.g., Bank of Canada, US Federal Reserve, ECB).
+Thinking falling inflation means falling prices. If inflation drops from 8% to 3%, prices are still rising, just at a slower pace. Prices only fall during deflation.
 
 ## Questions
 
-Type: recall
-Q: Explain: Separation of powers.
-A: Dividing government authority among legislative (makes laws), executive (enforces laws), and judicial (interprets laws) branches.
-Choices: Countries or individuals gain from specializing in producing goods with lower opportunity cost and trading. ; Goods that are non-excludable and non-rivalrous (like street lighting or national defense), often under-supplied by pure markets.
+Type: short
+Q: Which branch of government interprets the law?
+A: The courts
+Also: judicial ; the judiciary ; judicial branch
+Choices: The legislature ; The executive ; The civil service
+Why: Courts decide what laws mean and whether actions follow them.
 
-Type: recall
-Q: Explain: Rule of law.
-A: Laws apply equally to everyone, including leaders, and are publicly established and fairly enforced.
-Choices: In progressive systems, higher tax rates apply only to income within that top slice, not your entire income. ; State or institutional manipulation of information to shape public opinion or suppress dissent.
+Type: short
+Q: What does the rule of law require?
+A: Laws apply equally to everyone, including leaders
+Also: no one is above the law ; equal application of law
+Choices: Leaders can set aside laws in emergencies at will ; Only elected officials must follow laws ; Laws can be kept secret
+Why: Equal, public and fairly enforced laws are the core of the rule of law.
 
-Type: recall
-Q: Explain: Democracy vs. republic.
-A: Democracy rests on rule by the people, a republic is a state where power is held by the people/representatives rather than a monarch.
-Choices: Global industrial conflict sparked in Europe that toppled major empires and redrew maps. ; Laws apply equally to everyone, including leaders, and are publicly established and fairly enforced.
+Type: short
+Q: Which of these is a constitutional monarchy rather than a republic?
+A: Canada
+Choices: France ; The United States ; Germany
+Why: Canada is a democracy whose head of state is a monarch, so it is not a republic.
 
-Type: recall
-Q: Explain: Constitutionalism.
-A: A constitution defines government powers, procedures, and limits/rights to prevent unchecked authority.
-Choices: Deadliest conflict in human history, fought between the Allies and Axis powers across Europe, Asia, and the Pacific. ; Reflects borrowing and repayment habits (on-time payments, credit utilization, account history)—paying on time and keeping balances low matters most.
+Type: short
+Q: Inflation falls from 6% to 2%. What is happening to prices?
+A: They are still rising, but more slowly
+Also: rising more slowly ; disinflation
+Choices: They are falling ; They are unchanged ; They have fallen back to earlier levels
+Why: That is disinflation; prices fall only in deflation.
 
-Type: recall
-Q: Explain: Supply and demand.
-A: Higher prices generally reduce quantity demanded and increase quantity supplied, equilibrium forms where they balance.
-Choices: Decades-long geopolitical rivalry (~1947–1991) between the US-led Western bloc and Soviet-led Eastern bloc without direct superpower warfare. ; Costs or benefits of an economic activity experienced by third parties not involved in the transaction (e.g., pollution).
+Type: short
+Q: What inflation rate does the Bank of Canada target?
+A: 2%
+Also: 2 ; two percent
+Choices: 0% ; 5% ; 10%
+Why: The 2% target was renewed in November 2026 for the years 2027 to 2031.
 
-Type: recall
-Q: Explain: Inflation.
-A: A general rise in prices over time that reduces the purchasing power of money.
-Choices: Reflects borrowing and repayment habits (on-time payments, credit utilization, account history)—paying on time and keeping balances low matters most. ; Gutenberg's movable-type press (~1440s) dramatically lowered book costs, accelerating literacy, science, and religious/political change.
-
-Type: recall
-Q: Explain: Deflation vs. disinflation.
-A: Deflation is falling overall prices, disinflation is a slowdown in the rate of inflation.
-Choices: A monopoly has a single dominant seller with little competition, often raising prices and reducing choice. ; Deadliest conflict in human history, fought between the Allies and Axis powers across Europe, Asia, and the Pacific.
-
-Type: recall
-Q: Explain: Central banks.
-A: Manage monetary policy, interest rates, and financial stability (e.g., Bank of Canada, US Federal Reserve, ECB).
-Choices: Transition from analog and mechanical systems to semiconductors, personal computing, the internet, and smartphones. ; Foundational UN milestone outlining basic civil, political, economic, and social rights.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Separation of powers (core), Rule of law (core), Democracy vs. republic, Constitutionalism).
-Model: Explain: Separation of powers. Dividing government authority among legislative (makes laws), executive (enforces laws), and judicial (interprets laws) branches. Explain: Rule of law. Laws apply equally to everyone, including leaders, and are publicly established and fairly enforced. Explain: Democracy vs. republic. Democracy rests on rule by the people, a republic is a state where power is held by the people/representatives rather than a monarch.
+Type: short
+Q: What was Canada's peak yearly inflation rate in June 2022?
+A: 8.1%
+Also: 8.1 ; about 8%
+Choices: 3.1% ; 12.4% ; 5.0%
+Why: It was the highest rate since January 1983.
 
 Type: explain
-Q: Compare Separation of powers (core) and Rule of law (core). What is each one, and what is the key difference between them?
-Model: Explain: Separation of powers. Dividing government authority among legislative (makes laws), executive (enforces laws), and judicial (interprets laws) branches. Explain: Rule of law. Laws apply equally to everyone, including leaders, and are publicly established and fairly enforced.
-
-Type: explain
-Q: Compare Democracy vs. republic and Constitutionalism. What is each one, and what is the key difference between them?
-Model: Explain: Democracy vs. republic. Democracy rests on rule by the people, a republic is a state where power is held by the people/representatives rather than a monarch. Explain: Constitutionalism. A constitution defines government powers, procedures, and limits/rights to prevent unchecked authority.
+Q: How does raising interest rates help a central bank like the Bank of Canada bring inflation down?
+Model: Higher rates make mortgages, car loans and business borrowing more expensive, and they reward saving. People and companies spend and borrow less, so demand across the economy cools. With less demand chasing the same goods, price increases slow toward the target.
+Why: Interest rates are the main tool central banks use to steer demand and inflation.

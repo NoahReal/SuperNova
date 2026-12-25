@@ -4,57 +4,92 @@ title: Files, folders and a repository
 unit: picture
 visuals: cmap:Repository ; Folders ; README ; Source code ; Config files | links
 builds_on: api
+sources: Repository (version control), Wikipedia => https://en.wikipedia.org/wiki/Repository_(version_control) ;; README, Wikipedia => https://en.wikipedia.org/wiki/README ;; Markdown, Wikipedia => https://en.wikipedia.org/wiki/Markdown
 ---
 
 ## Why it matters
 
-Opening someone's code for the first time is intimidating. Knowing the usual layout lets you find your way around any project in minutes.
+In this lesson: repositories, the README, source code versus configuration, hidden files and where a program starts.
+
+Opening someone else's code for the first time is intimidating: hundreds of files and no idea where to look. Most projects follow the same pattern, so once you know it you can find your way around almost any repo in minutes.
 
 ## The basic idea
 
-A repository (repo) is a project folder whose full history is tracked by Git. Most repos follow a pattern: a README explaining the project, folders for each part of the app, configuration files at the top, and tests. Source code is the human-written code; everything else is configuration, data or generated output.
+A **repository**, or repo, is a project folder whose full history is tracked by Git. Inside, the files fall into a few groups. **Source code** is what people wrote by hand: the `.py`, `.js` and `.jsx` files. **Configuration** tells tools how to build, test and host the app. **Generated output**, like a `dist` folder or downloaded packages in `node_modules`, is made by tools and can be rebuilt any time, so you rarely need to read it.
 
-## In your app
+At the top there is almost always a **README**, a file explaining what the project is and how to run it. READMEs are usually written in **Markdown** (`.md`), plain text with simple marks like `#` for headings, which John Gruber created in 2004 and which GitHub displays nicely.
 
-Your Family Table repo is laid out like this: `README.md` (what it is and how to run it), `BLUEPRINT.md` (design notes), `DEPLOY.md` (how it goes live), `frontend/` (React), `backend/` (Python), `scripts/` (one-off data tools), `docs/` (screenshots), plus `Dockerfile`, `railway.json` and `.github/workflows/ci.yml` for building, hosting and testing.
+Files whose names start with a dot, such as `.gitignore`, are hidden by default. They configure tools; `.gitignore` lists files Git should never save.
 
-```text
-frontend/src/App.jsx       which page to show
-backend/app/main.py        the server starts here
-backend/app/models.py      database tables
-backend/tests/             automatic tests
+## How it works
+
+Family Table's repo has `README.md` (what it is and how to run it), `BLUEPRINT.md` (design notes), `DEPLOY.md` (how it goes live), `frontend/` (React), `backend/` (Python), `scripts/` (one-off data tools) and `docs/` (screenshots), plus `Dockerfile`, `railway.json` and `.github/workflows/ci.yml` for building, hosting and testing. Four files are worth knowing first: `frontend/src/App.jsx` (which page to show), `backend/app/main.py` (where the server starts), `backend/app/models.py` (the database tables) and `backend/tests/` (the automatic tests).
+
+Example: A good habit in any new repo is to find the README and the entry points first. This Python script, run from the top of a repo, lists every `README.md`, `main.py` and `main.jsx` while skipping generated folders.
+
+```python
+from pathlib import Path
+
+repo = Path(".")
+starts = {"README.md", "main.py", "main.jsx"}
+for path in sorted(repo.rglob("*")):
+    if "node_modules" in path.parts or ".git" in path.parts:
+        continue
+    if path.name in starts:
+        print(path)
 ```
 
-## Going deeper
+In a Family Table-style layout it prints three lines: `README.md`, `backend/app/main.py` and `frontend/src/main.jsx`. That is your reading order: what the project is, where the server starts, where the pages start. A typical `node_modules` folder holds thousands of files, which is why the script skips it.
 
-Files that start with a dot, like `.gitignore`, are hidden by default; they configure tools. `.md` files are Markdown, plain text with simple formatting that GitHub displays nicely.
+## Watch out for
 
-## In context
+Don't start reading at the top of the file list and work down. You'll drown in configuration. Read the README, find the entry point, then follow what it imports. And never edit files in `node_modules` or `dist`: they are rebuilt from scratch, so your changes vanish.
 
-Start any unfamiliar repo with the README, then find where the program starts (`main.py`, `main.jsx`).
 ## Questions
 
-Type: recall
+Type: short
 Q: What is a repository?
 A: A project folder whose history is tracked by Git
-Also: a project tracked by git ; project folder with history
-Choices: A database ; A web server
-Why: A repo holds the code and every saved version of it.
+Also: a project folder tracked by Git ; a repo
+Choices: A single backup file ; A type of database server ; A web browser plug-in
+Why: The repo holds every file of the project plus the record of every saved change.
 
 Type: short
 Q: Which file should you read first in an unfamiliar repo?
 A: The README
 Also: README.md ; README
-Choices: package-lock.json ; .gitignore
-Why: The README explains what the project is and how to run it.
+Choices: .gitignore ; package-lock.json ; The Dockerfile
+Why: The README says what the project is and how to run it.
 
 Type: short
-Q: Which file is where Family Table's backend server starts?
+Q: What does a `.md` file contain?
+A: Markdown: plain text with simple formatting
+Also: Markdown ; formatted plain text
+Choices: Machine code ; A database ; A compressed image
+Why: Markdown uses marks like `#` for headings, and GitHub shows it formatted.
+
+Type: short
+Q: What does `.gitignore` do?
+A: Lists files Git should never save
+Also: tells Git what to ignore
+Choices: Deletes old commits ; Hides the README ; Speeds up the server
+Why: It keeps things like secrets and generated folders out of the repo.
+
+Type: short
+Q: Which of these is generated output rather than source code?
+A: The node_modules folder
+Also: node_modules ; dist
+Choices: App.jsx ; main.py ; models.py
+Why: Tools download or build it, so it can always be recreated.
+
+Type: short
+Q: In Family Table, which file is where the server starts?
 A: backend/app/main.py
 Also: main.py
-Choices: frontend/index.html ; README.md
-Why: `main.py` creates the FastAPI app and plugs in the routers.
+Choices: frontend/src/App.jsx ; backend/app/models.py ; DEPLOY.md
+Why: `main.py` creates the backend app and plugs in its routers.
 
-Type: explain
-Q: Explain to a friend, in two to four sentences: files, folders and a repository. Use Family Table as your example.
-Model: A repository (repo) is a project folder whose full history is tracked by Git. Most repos follow a pattern: a README explaining the project, folders for each part of the app, configuration files at the top, and tests. Source code is the human-written code; everything else is configuration, data or generated output.
+Type: order
+Q: Put a good reading order for a new repo.
+Items: Read the README ; Find the entry point, such as main.py ; Follow the files it imports ; Look at the tests
+Why: Start with the overview, then follow the code from where it begins.

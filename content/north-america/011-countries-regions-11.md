@@ -4,62 +4,78 @@ title: The last states, the capital, and the shape of the land
 unit: countries-regions
 visuals: photo:Arctic Archipelago | map:Canada | links
 builds_on: countries-regions-10
+sources: Washington, D.C., Wikipedia => https://en.wikipedia.org/wiki/Washington,_D.C. ;; Wyoming, Wikipedia => https://en.wikipedia.org/wiki/Wyoming ;; Canadian Shield, Wikipedia => https://en.wikipedia.org/wiki/Canadian_Shield ;; Tornado Alley, Wikipedia => https://en.wikipedia.org/wiki/Tornado_Alley
 ---
 
 ## Why it matters
 
 In this lesson: West Virginia, Wisconsin, Wyoming, Washington, D.C., Canadian Shield, Great Plains, Arctic Archipelago and Tornado Alley.
 
-This lesson finishes the states and steps back to see the big landforms they sit on. The Canadian Shield, the Great Plains and Tornado Alley explain where North Americans farm, mine and live, and why some places face storms that others never see.
+This lesson finishes the list of states, explains why the US capital is not in any state, and then steps back to the land itself. Four big landforms, from the rocky Shield to the stormy Plains, explain where North Americans farm, mine and live.
 
 ## The basic idea
 
-West Virginia split from Virginia during the Civil War, in 1863, siding with the Union; it is mountainous Appalachian coal country. Wisconsin, on the Great Lakes, is America's Dairyland, famous for cheese. Wyoming has the fewest people of any state and contains most of Yellowstone, the world's first national park, created in 1872. It was also the first territory to give women the vote, in 1869.
+**West Virginia** split from Virginia in 1863, during the Civil War, because its mountain counties sided with the Union. It is Appalachian coal country. **Wisconsin**, on Lakes Michigan and Superior, is "America's Dairyland", famous for cheese. **Wyoming** has the fewest people of any state and holds most of Yellowstone, the world's first national park, created in 1872. As a territory in 1869 it was the first place in the US to give women the vote.
 
-Washington, D.C. is not a state but a federal district, created so the capital would not belong to any one state. Its roughly 700,000 residents pay federal taxes but have no voting representation in Congress, which is why its licence plates once read Taxation Without Representation.
+**Washington, D.C.** is not a state but a federal district, created so the capital would not belong to any one state. Its residents pay federal taxes but have no voting member of Congress.
+
+Now the land. The **Canadian Shield** is a vast area of ancient rock, worn flat by glaciers, that covers about half of Canada in a horseshoe around Hudson Bay. Its soils are thin and poor for farming, but it is rich in nickel, gold, iron and copper and dotted with countless lakes. The **Great Plains** run from the Canadian Prairies south to Texas: flat, dry grassland turned into wheat and cattle country. In the 1930s, drought and over-ploughing turned parts of it into the Dust Bowl. The **Arctic Archipelago** is Canada's huge group of northern islands, including Baffin, Victoria and Ellesmere, mostly treeless and frozen much of the year.
 
 ## How it works
 
-Now the land. The Canadian Shield is a vast region of ancient rock, worn flat by glaciers, that covers about half of Canada around Hudson Bay. Its thin soils are poor for farming but rich in minerals like nickel, gold and iron, and dotted with countless lakes.
+**Tornado Alley** covers the southern Plains, roughly from Texas through Oklahoma and Kansas into Nebraska. In spring, warm, wet air from the Gulf of Mexico slides under cold, dry air from Canada and the Rockies. The clash builds giant thunderstorms called supercells, which spin up more violent tornadoes than anywhere else on earth. The US records more than 1,000 tornadoes in a typical year.
 
-The Great Plains stretch from Canada's Prairies down to Texas: flat, dry grassland that became the world's great wheat and cattle region. In the 1930s, drought and poor farming turned parts of it into the Dust Bowl.
-
-Tornado Alley covers the southern Plains, roughly from Texas through Oklahoma and Kansas to Nebraska. In spring, warm, wet air from the Gulf of Mexico collides with cold, dry air from Canada and the Rockies, producing more violent tornadoes than anywhere else on earth.
-
-In the far north, the Arctic Archipelago is a huge group of islands in Canada's Arctic, including Baffin and Ellesmere, mostly treeless and frozen.
+Example: D.C. against Wyoming. Washington, D.C. has about 700,000 residents, while Wyoming has about 590,000. Subtract: 700,000 − 590,000 = 110,000 more people in D.C. Yet Wyoming has two senators and one representative, while D.C. has none with a vote. Since the 23rd Amendment in 1961, D.C. does get three electoral votes for president, the same as Wyoming.
 
 ## Watch out for
 
-Washington, D.C. is not in any state. The Canadian Shield is rock, not farmland. Wyoming, not Alaska, has the smallest population of any state.
+Washington, D.C. is not part of Maryland or Virginia, even though it sits between them. The Canadian Shield is rock and lakes, not farmland: Canada's grain comes from the Prairies, which are part of the Great Plains.
 
 ## Questions
 
-Type: recall
-Q: Why does Tornado Alley get more violent tornadoes than anywhere else on earth?
-A: Warm, moist air from the Gulf of Mexico collides with cold, dry air from Canada and the Rockies over the flat Plains, creating huge thunderstorms.
-Why: The flat land lets the air masses meet freely.
-
-Type: recall
-Q: Washington, D.C. residents pay federal taxes. What political right do they lack?
-A: Voting representation in Congress, because D.C. is a federal district, not a state.
-Why: This led to the slogan Taxation Without Representation.
+Type: short
+Q: Which state split from Virginia during the Civil War?
+A: West Virginia
+Choices: Kentucky ; Maryland ; Tennessee
+Why: Its mountain counties sided with the Union and became a state in 1863.
 
 Type: short
-Q: Why is the Canadian Shield poor for farming but valuable for mining?
-A: Its ancient rock has thin soils scraped by glaciers but holds rich deposits of metals like nickel, gold and iron.
-Also: thin soil ; poor soil, rich minerals
-Why: It covers about half of Canada.
+Q: Which state has the smallest population?
+A: Wyoming
+Choices: Alaska ; Vermont ; Rhode Island
+Why: Wyoming has about 590,000 people.
 
 Type: short
-Q: Which state split from Virginia during the Civil War to side with the Union?
-A: West Virginia.
-Why: It became a state in 1863.
+Q: What was the world's first national park, created in 1872?
+A: Yellowstone
+Also: Yellowstone National Park
+Choices: Yosemite ; Banff ; Grand Canyon
+Why: Most of Yellowstone lies in Wyoming.
 
 Type: short
-Q: Which state has the fewest people and contains most of the world's first national park?
-A: Wyoming.
-Why: Yellowstone was created in 1872.
+Q: How many electoral votes does Washington, D.C. have?
+A: Three
+Also: 3
+Choices: None ; One ; Ten
+Why: The 23rd Amendment of 1961 gave D.C. as many as the smallest state.
 
-Type: explain
-Q: In two to four sentences of your own, explain how the Great Plains have shaped American farming and history.
-Model: The Great Plains are flat, dry grassland stretching from Canada to Texas. They became the world's great wheat and cattle region. But drought and poor farming caused the Dust Bowl of the 1930s, and the area also suffers violent storms in Tornado Alley.
+Type: short
+Q: Which landform covers about half of Canada around Hudson Bay?
+A: The Canadian Shield
+Also: Canadian Shield ; Shield
+Choices: The Great Plains ; The Cordillera ; The Arctic Archipelago
+Why: It is ancient rock rich in minerals but poor for farming.
+
+Type: short
+Q: What caused the Dust Bowl on the Great Plains in the 1930s?
+A: Drought and over-ploughing
+Also: drought ; drought and poor farming
+Choices: Volcanic ash ; Hurricanes ; Forest fires
+Why: Ploughed land with no grass to hold it blew away when the rain stopped.
+
+Type: short
+Q: In Tornado Alley, warm, wet air from where meets cold, dry air from Canada?
+A: The Gulf of Mexico
+Also: Gulf of Mexico ; the Gulf
+Choices: The Pacific Ocean ; Hudson Bay ; The Great Lakes
+Why: That clash builds the supercell storms that make tornadoes.

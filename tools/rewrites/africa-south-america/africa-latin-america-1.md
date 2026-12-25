@@ -1,59 +1,84 @@
 ---
 title: Africa's great landscapes and its biggest economy
+sources: Sahara, Wikipedia => https://en.wikipedia.org/wiki/Sahara ;; Grand Ethiopian Renaissance Dam, Wikipedia => https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam ;; Ethiopia inaugurates Africa's biggest dam, Dawn => https://www.dawn.com/news/1940869 ;; Economy of South Africa, Wikipedia => https://en.wikipedia.org/wiki/Economy_of_South_Africa
 ---
 
 ## Why it matters
 
-In this lesson: Sahara, Congo Basin, Nile basin states, Great Rift Valley, Serengeti migration, Kilimanjaro and South Africa economy.
+In this lesson: Sahara, Congo Basin, Nile basin states, Great Rift Valley, Serengeti migration, Kilimanjaro and South Africa's economy.
 
-Africa is huge: China, India, the US and most of Europe would fit inside it. Its landscapes, from the world's largest hot desert to its second-largest rainforest, decide where its 1.5 billion people live and how they make a living.
+Africa covers about 30 million square kilometres. Canada, the United States, China and India together would still leave room to spare. Its landscapes decide where its roughly 1.5 billion people live, what they grow and which rivers they argue over.
 
 ## The basic idea
 
-The Sahara covers most of North Africa, about the size of the United States, the largest hot desert on earth. It was green with lakes and grassland only about 6,000 to 10,000 years ago, before the climate dried. South of it, the Congo Basin holds the second-largest rainforest after the Amazon, drained by the Congo River, the deepest river in the world.
+Africa's big landscapes run in bands. The Sahara fills most of the north. At about 9 million square kilometres it is the largest hot desert on Earth, and as recently as 6,000 to 10,000 years ago it was green, with lakes and grassland. South of it lies the Congo Basin, the second-largest rainforest after the Amazon. The Congo River drains it and is the deepest river in the world, more than 200 metres deep in places.
 
-The Great Rift Valley runs from the Red Sea down through Ethiopia, Kenya and Tanzania toward Mozambique, where the African plate is slowly splitting apart; it holds deep lakes, volcanoes like Kilimanjaro, Africa's highest mountain at about 5,895 metres, and some of the oldest fossils of human ancestors. On the Serengeti plains of Tanzania and Kenya, over a million wildebeest move in a great circle each year following the rains, the largest land migration on earth.
+Down the east side runs the Great Rift Valley, from the Red Sea through Ethiopia, Kenya and Tanzania toward Mozambique. Here the African plate is slowly splitting in two. The pulling apart made deep lakes, volcanoes such as Kilimanjaro (5,895 metres, Africa's highest mountain) and the sites where many of the oldest human-ancestor fossils have been found. On the Serengeti plains of Tanzania and Kenya, more than a million wildebeest, with zebras and gazelles, follow the rains in a yearly loop, the largest land migration on Earth.
 
 ## How it works
 
-The Nile basin is shared by eleven countries. Egypt depends on the Nile almost entirely, while Ethiopia, where the Blue Nile rises, has built the Grand Ethiopian Renaissance Dam, the largest in Africa, completed in 2025; Egypt fears it could reduce its water, making the river a source of tension.
+Rivers cross borders, so water becomes politics. The Nile basin is shared by 11 countries. Egypt gets almost all its fresh water from the Nile, but about 85 percent of the water reaching Egypt starts as rain on the Ethiopian highlands, mostly via the Blue Nile.
 
-South Africa has the most industrialised economy in Africa, built on gold, platinum, coal and diamonds, with Johannesburg as its financial centre. But it also has one of the highest levels of inequality and unemployment in the world, a legacy of apartheid, and frequent power cuts have held its growth back.
+Example: Ethiopia built the Grand Ethiopian Renaissance Dam on the Blue Nile and inaugurated it on September 9, 2025. It is Africa's largest hydroelectric dam, rated at about 5,150 megawatts. Its reservoir can hold about 74 billion cubic metres. Egypt's share of the Nile under a 1959 treaty with Sudan is 55.5 billion cubic metres a year. Divide 74 by 55.5 and you get about 1.3: the reservoir can hold more than a full year of Egypt's water. That is why Egypt worries about how fast it is filled in dry years, and why Ethiopia, which badly needs electricity, sees it as a national triumph.
+
+South Africa has Africa's most industrialised economy, built on gold, platinum, coal and diamonds, with Johannesburg as its financial centre. It is also one of the most unequal societies in the world, a legacy of apartheid, with unemployment above 30 percent. Rolling power cuts, worst in 2023, held growth back before easing from 2024.
 
 ## Watch out for
 
-The Sahara is the largest hot desert; Antarctica is the largest desert overall. Kilimanjaro is in Tanzania, near the Kenyan border. The Congo River is the deepest in the world, over 200 metres in places.
+The Sahara is the largest hot desert, but Antarctica is the largest desert overall, because a desert is defined by low precipitation, not heat. Also, Kilimanjaro is in Tanzania, just south of the Kenyan border, even though many famous photos of it are taken from Kenya.
 
 ## Questions
 
-Type: recall
-Q: Why is the Grand Ethiopian Renaissance Dam a source of tension between Ethiopia and Egypt?
-A: It sits on the Blue Nile, which provides most of the Nile's water, and Egypt, which depends almost entirely on the Nile, fears the dam could reduce its supply.
-Why: Ethiopia sees it as essential for electricity and development.
-
 Type: short
 Q: What is happening to Africa along the Great Rift Valley?
-A: The African plate is slowly splitting apart.
-Also: it is splitting ; the continent is pulling apart
-Why: This creates the valley's lakes and volcanoes.
+A: The African plate is slowly splitting apart
+Also: it is splitting ; the continent is pulling apart ; rifting
+Choices: Two plates are colliding to build mountains ; The land is sinking under the sea ; Glaciers are carving out a valley
+Why: The pulling apart thins the crust, which is why the Rift has deep lakes and volcanoes.
 
 Type: short
 Q: Which is Africa's highest mountain?
-A: Kilimanjaro, in Tanzania.
-Also: Kilimanjaro
-Why: It rises about 5,895 metres.
+A: Kilimanjaro
+Also: Mount Kilimanjaro
+Choices: Mount Kenya ; Mount Stanley ; Ras Dashen
+Why: Kilimanjaro, a volcano in Tanzania, rises to 5,895 metres.
 
 Type: short
-Q: What is the largest land migration on earth?
-A: The Serengeti migration of over a million wildebeest, with zebras and gazelles.
-Also: the wildebeest migration ; Serengeti migration
-Why: The herds follow the rains in a yearly circle.
+Q: The Congo River holds which world record?
+A: It is the deepest river
+Also: deepest river in the world ; deepest
+Choices: It is the longest river ; It carries the most water ; It has the most waterfalls
+Why: Parts of the lower Congo are more than 200 metres deep; the Nile is longest and the Amazon carries the most water.
 
-Type: recall
-Q: South Africa has Africa's most industrialised economy. Name two problems that hold it back.
-A: Very high inequality and unemployment, a legacy of apartheid, and frequent power cuts.
-Why: Its economy is built on mining and finance.
+Type: short
+Q: Which animal makes up most of the great Serengeti migration?
+A: Wildebeest
+Also: gnu ; wildebeests
+Choices: Elephants ; Zebras ; Gazelles
+Why: Over a million wildebeest move each year, with zebras and gazelles alongside them.
 
-Type: explain
-Q: In two to four sentences of your own, explain how Africa's landscapes shape where people live.
-Model: The Sahara and other deserts are too dry for most people, so populations cluster along the Nile, the coasts and in fertile highlands. The Congo rainforest is dense and hard to cross. Rift Valley highlands and river valleys with good rain and soils hold large populations.
+Type: short
+Q: On which river did Ethiopia build the Grand Ethiopian Renaissance Dam?
+A: The Blue Nile
+Also: Blue Nile
+Choices: The White Nile ; The Congo ; The Zambezi
+Why: The Blue Nile starts in the Ethiopian highlands and carries most of the water that reaches Egypt.
+
+Type: short
+Q: The dam's reservoir holds about 74 billion cubic metres and Egypt's yearly Nile share is 55.5 billion. About how many years of Egypt's share could the reservoir hold?
+A: About 1.3 years
+Also: 1.3 ; about one and a third years
+Choices: About 0.5 years ; About 3 years ; About 10 years
+Why: 74 divided by 55.5 is about 1.3, which explains Egypt's worry about filling in dry years.
+
+Type: short
+Q: Which country has Africa's most industrialised economy?
+A: South Africa
+Choices: Nigeria ; Egypt ; Kenya
+Why: South Africa's mining, manufacturing and finance, centred on Johannesburg, are the most developed on the continent.
+
+Type: short
+Q: What is the largest desert in the world overall?
+A: Antarctica
+Choices: The Sahara ; The Arabian Desert ; The Gobi
+Why: Deserts are defined by low precipitation, so frozen Antarctica counts; the Sahara is the largest hot desert.

@@ -4,62 +4,80 @@ title: Islands, sacred rock and the world's highest mountains
 unit: deep-dive-regions-featur
 visuals: photo:Uluru | map:Australia ; Kiribati ; Vietnam ; Tuvalu ; Nepal ; India | links
 builds_on: deep-dive-regions-featur-1
+sources: Mount Everest, Wikipedia => https://en.wikipedia.org/wiki/Mount_Everest ;; Uluru, Wikipedia => https://en.wikipedia.org/wiki/Uluru ;; Falepili Union, Wikipedia => https://en.wikipedia.org/wiki/Falepili_Union ;; Mekong Delta, Wikipedia => https://en.wikipedia.org/wiki/Mekong_Delta
 ---
 
 ## Why it matters
 
 In this lesson: Sri Lanka, Uluru, Pacific islands, Himalayan mountain peaks and Mekong delta.
 
-From the highest point on earth to low coral islands that may vanish under rising seas, this lesson shows the extremes of Asia and the Pacific, and the people whose lives depend on them.
+These five places are on the front line of big stories: mountaineering records, the rights of Indigenous peoples, rising seas and the food supply of Southeast Asia. Each also shows how a landscape can carry deep meaning for the people who live with it.
 
 ## The basic idea
 
-The Himalayas hold all of the world's mountains over 8,000 metres, along with the nearby Karakoram. Mount Everest, at about 8,849 metres on the border of Nepal and China, is the highest; K2, on the Pakistan-China border, is the second highest and far more dangerous to climb. The range is still rising, because India keeps pushing north into Asia, a collision that began about 50 million years ago.
+Every mountain on earth over 8,000 m is in Asia, in the Himalaya and the nearby Karakoram. Mount Everest, 8,849 m, sits on the border of Nepal and China; K2, 8,611 m, on the Pakistan-China border, is second and is considered harder and deadlier to climb. The mountains are still rising, because the Indian plate keeps pushing north into Asia, a collision that began about 50 million years ago.
 
-Sri Lanka, the teardrop island off India's southern tip, is mostly Buddhist and Sinhalese, with a large Tamil minority in the north and east; a civil war between the government and Tamil separatists lasted from 1983 to 2009. It is famous for tea, grown in its cool central hills since British times.
+Sri Lanka, the teardrop island off India's southern tip, is mostly Sinhalese and Buddhist, with a large Tamil minority in the north and east. A civil war between the government and Tamil separatists ran from 1983 to 2009. The island is famous for tea, grown in its cool central hills since British times.
+
+Uluru, in the heart of Australia, is a sandstone monolith rising 348 m above the plain. It is sacred to the Anangu, its Aboriginal traditional owners, and climbing it has been banned since October 2019 out of respect for them. It was long called Ayers Rock.
 
 ## How it works
 
-Uluru, in the middle of Australia, is a huge sandstone monolith, sacred to the Anangu, its Aboriginal owners. Since 2019 climbing it has been banned out of respect for its cultural significance.
+Example: Everest is 8,849 m and K2 is 8,611 m, so Everest is only 8,849 - 8,611 = 238 m taller. Yet K2 has had far fewer climbers and a much higher death rate, because it is steeper, farther from help and has worse weather. Height alone does not decide how dangerous a mountain is.
 
-The Pacific islands, Melanesia, Micronesia and Polynesia, are scattered over a third of the earth's surface. Many are low coral atolls just a few metres above the sea. For countries like Tuvalu and Kiribati, rising seas threaten their very existence; Tuvalu has signed a treaty with Australia that lets some of its citizens migrate there.
+The Pacific islands, grouped as Melanesia, Micronesia and Polynesia, are scattered across about a third of the earth's surface. Many are low coral atolls a few metres above the sea, so rising seas threaten whole countries such as Tuvalu and Kiribati. In 2024 the Falepili Union treaty between Tuvalu and Australia came into force, letting up to 280 Tuvaluans a year move to Australia.
 
-The Mekong Delta, in southern Vietnam, is one of the world's great rice bowls, producing about half of Vietnam's rice; it is sinking and being invaded by salt water as dams upstream trap sediment and seas rise.
+The Mekong Delta in southern Vietnam is one of the world's great rice bowls, growing about half of Vietnam's rice. It is sinking and salt water is moving in, as dams upstream trap the river's sediment and the sea rises.
 
 ## Watch out for
 
-K2 is second highest but considered harder than Everest. Uluru was long called Ayers Rock. The Mekong Delta is in Vietnam, though the river starts in Tibet.
+Don't assume the highest mountain is the hardest. Everest has well-used routes and support; K2 is lower but far more dangerous. And the Mekong Delta is in Vietnam even though the river begins in Tibet.
 
 ## Questions
 
-Type: recall
+Type: short
+Q: How much taller is Everest (8,849 m) than K2 (8,611 m)?
+A: 238 m
+Also: 238 ; about 240 m
+Choices: 38 m ; 538 m ; 1,238 m
+Why: 8,849 minus 8,611 is 238.
+
+Type: short
 Q: Why are the Himalayas still getting higher?
-A: The Indian plate is still pushing north into the Eurasian plate, crumpling and lifting the land.
-Why: The collision began about 50 million years ago.
-
-Type: recall
-Q: Why do low Pacific nations like Tuvalu and Kiribati fear rising seas more than most countries?
-A: Many of their islands are coral atolls only a few metres above sea level, so rising seas could flood or make them uninhabitable.
-Why: Tuvalu has a migration treaty with Australia.
+A: India's plate keeps pushing north into Asia
+Also: plate collision ; the Indian plate pushing north
+Choices: Volcanoes keep erupting there ; Snow piles up on the peaks ; The sea level is falling
+Why: The collision began about 50 million years ago and continues today.
 
 Type: short
-Q: Why was climbing Uluru banned in 2019?
-A: Out of respect for its sacred meaning to the Anangu, its Aboriginal owners.
-Also: it is sacred ; respect for the Anangu
-Why: It was long called Ayers Rock.
+Q: Which mountain is the world's second highest?
+A: K2
+Choices: Kangchenjunga ; Lhotse ; Annapurna
+Why: K2 is 8,611 m, on the Pakistan-China border.
 
 Type: short
-Q: Which civil war ended in Sri Lanka in 2009?
-A: The war between the government and Tamil separatists.
-Also: the Tamil war ; civil war with Tamil separatists
-Why: It began in 1983.
+Q: Which crop is Sri Lanka's central highland famous for?
+A: Tea
+Choices: Coffee ; Rubber ; Cocoa
+Why: The British planted tea there in the 1800s, and Ceylon tea is still a major export.
 
 Type: short
-Q: Why is the Mekong Delta losing land and facing salt water?
-A: Dams upstream trap the sediment that built it, it is sinking, and sea levels are rising.
-Also: dams and rising seas
-Why: It grows about half of Vietnam's rice.
+Q: Which Aboriginal people are the traditional owners of Uluru?
+A: The Anangu
+Also: Anangu
+Choices: The Noongar ; The Yolngu ; The Arrernte
+Why: Climbing Uluru was banned in 2019 out of respect for the Anangu.
 
-Type: explain
-Q: In two to four sentences of your own, explain how forces far away can threaten places like the Mekong Delta and Tuvalu.
-Model: The Mekong Delta depends on sediment carried from far upstream, which dams in other countries now trap. Tuvalu's islands are threatened by sea-level rise caused by global warming from emissions elsewhere. Neither place can solve the problem alone.
+Type: short
+Q: Under the Falepili Union, how many Tuvaluans a year can move to Australia?
+A: Up to 280
+Also: 280
+Choices: Up to 28 ; Up to 2,800 ; Unlimited
+Why: The treaty came into force in 2024 as rising seas threaten the atolls.
+
+Type: short
+Q: About what share of Vietnam's rice comes from the Mekong Delta?
+A: About half
+Also: half ; 50%
+Choices: About a tenth ; About a quarter ; Nearly all
+Why: The delta's flat, wet land is ideal for rice, but salt water now threatens it.

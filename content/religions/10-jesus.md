@@ -7,47 +7,74 @@ builds_on: second, reading
 visuals: photo:Sea of Galilee | links
 reference: christianity
 drills: nt27, apostles
+sources: Jesus, Wikipedia => https://en.wikipedia.org/wiki/Jesus ;; Synoptic Gospels, Wikipedia => https://en.wikipedia.org/wiki/Synoptic_Gospels ;; Q source, Wikipedia => https://en.wikipedia.org/wiki/Q_source ;; Historical Jesus, Wikipedia => https://en.wikipedia.org/wiki/Historical_Jesus
 ---
 
 ## Why it matters
 
-Christianity is the world's largest religion and begins with one Galilean teacher.
+In this lesson: the life and teaching of Jesus, the four Gospels, the synoptic problem, and faith and history.
+
+Christianity is the world's largest religion, with about 2.3 billion followers, and it begins with one Jewish teacher from Galilee. His sayings, from "love your neighbour" to the parable of the Good Samaritan, have shaped ethics, art and everyday language far beyond the Church.
 
 ## The basic idea
 
-Jesus of Nazareth (c. 4 BCE-c. 30/33 CE) preached the Kingdom of God, taught in parables, healed, gathered twelve disciples and was crucified under Pontius Pilate. His followers proclaimed he rose from the dead and was the Messiah (Christ) and Son of God.
+Jesus of Nazareth was born around 4 BCE and was crucified around 30 to 33 CE. He was a Jew who taught in Galilee and Judea. He proclaimed the coming of the Kingdom of God, taught in parables, healed the sick, ate with outcasts and gathered twelve disciples. On a visit to Jerusalem at Passover he was arrested and crucified on the orders of the Roman governor Pontius Pilate.
+
+His followers proclaimed that God raised him from the dead on the third day, that he was the Messiah (in Greek, Christos, "anointed") and the Son of God. Christians believe that through his death and resurrection God offers forgiveness and new life to all people. Easter celebrates this, and it is the heart of Christian faith.
 
 ## How it works
 
-The four Gospels are ancient biographies written c. 66-100 CE. Mark is earliest; Matthew and Luke used Mark plus a sayings source scholars call "Q" (the synoptic problem); John is later and more theological ("I am the bread of life").
+The main sources are the four Gospels, ancient biographies written roughly 66 to 100 CE. Most scholars think Mark came first, around 70. Matthew and Luke share most of Mark's material, often word for word, plus about 200 verses of sayings that are not in Mark. Many scholars explain this by a lost sayings collection they call "Q", from the German Quelle, "source". Because Matthew, Mark and Luke can be "seen together" in parallel columns, they are called the Synoptic Gospels. John is different in order and style, with long speeches such as "I am the bread of life".
 
-## Going deeper
+Example: Of Mark's 661 verses, around 600 have a parallel in Matthew and about 350 in Luke. That overlap is why most scholars conclude Matthew and Luke both used Mark. Each still shaped the story for its readers. Matthew, writing for Jewish Christians, presents Jesus giving the Sermon on the Mount like a new Moses. Luke, writing for a wider Gentile audience, includes the parables of the Good Samaritan and the Prodigal Son, which stress God's welcome to outsiders.
 
-Historians agree Jesus existed, was baptised by John and was crucified; the Resurrection is a matter of faith. Each Gospel shapes the story for its audience: Matthew for Jewish Christians (Jesus as new Moses), Luke for Gentiles (saviour of outsiders).
+## Watch out for
+
+Keep history and faith claims distinct without dismissing either. Nearly all historians agree that Jesus existed, was baptized by John the Baptist and was crucified under Pilate; Roman writers such as Tacitus mention his execution. The resurrection is a belief of faith that historians can describe but not test. Christians hold it as the central truth of their faith.
 
 ## Questions
 
 Type: short
-Q: Which Gospel is generally thought to be the earliest?
-A: Mark
-Choices: John ; Matthew ; Luke
-Also: Gospel of Mark
-Why: Mark (about 66-70 CE) is shortest and earliest; Matthew and Luke both reuse much of it.
-
-Type: recall
-Q: "Q" is…
-A: a hypothetical sayings source shared by Matthew and Luke
-Choices: Peter's letter ; a Gnostic gospel ; the oldest manuscript of John
-Also: a sayings source ; source shared by Matthew and Luke
-Why: Q (from German Quelle, "source") is the hypothetical collection of sayings that Matthew and Luke share but Mark lacks.
+Q: Under which Roman governor was Jesus crucified?
+A: Pontius Pilate
+Also: Pilate
+Choices: Herod the Great ; Augustus ; Pompey
+Why: Tacitus, a Roman historian, also records the execution under Pilate.
 
 Type: short
-Q: Who ordered the crucifixion?
-A: Pontius Pilate
-Choices: Nero ; Caiaphas ; Herod the Great
-Also: Pilate
-Why: Pontius Pilate, the Roman prefect of Judea (26-36 CE), ordered the crucifixion; only Rome could carry out an execution.
+Q: What does "Christ" mean?
+A: Anointed one
+Also: Messiah ; anointed
+Choices: Teacher ; Son of David ; Saviour of the world
+Why: Christos is Greek for the Hebrew Mashiach, Messiah.
 
-Type: explain
-Q: In two to four sentences of your own: jesus and the Gospels. What is it, and why does it matter?
-Model: Jesus of Nazareth (c. 4 BCE-c. 30/33 CE) preached the Kingdom of God, taught in parables, healed, gathered twelve disciples and was crucified under Pontius Pilate. His followers proclaimed he rose from the dead and was the Messiah (Christ) and Son of God. Christianity is the world's largest religion and begins with one Galilean teacher.
+Type: short
+Q: Which Gospel do most scholars think was written first?
+A: Mark
+Choices: Matthew ; Luke ; John
+Why: Matthew and Luke both reuse most of Mark's material.
+
+Type: short
+Q: What do scholars call the lost sayings source shared by Matthew and Luke?
+A: Q
+Also: Quelle ; the Q source
+Choices: M ; L ; Didache
+Why: Q stands for the German Quelle, "source".
+
+Type: short
+Q: Which Gospel is NOT one of the Synoptics?
+A: John
+Choices: Mark ; Matthew ; Luke
+Why: John differs in order and style, with long "I am" speeches.
+
+Type: short
+Q: Which Gospel includes the parables of the Good Samaritan and the Prodigal Son?
+A: Luke
+Choices: Mark ; Matthew ; John
+Why: Luke stresses God's welcome to outsiders.
+
+Type: short
+Q: Which Christian festival celebrates the resurrection?
+A: Easter
+Choices: Christmas ; Pentecost ; Epiphany
+Why: Christians see the resurrection as the centre of their faith.

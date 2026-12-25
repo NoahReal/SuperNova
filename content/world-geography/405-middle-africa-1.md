@@ -3,123 +3,82 @@ id: middle-africa-1
 title: Middle Africa 1: Democratic Republic of the Congo, Chad, Angola, Central African Republic and South Sudan
 unit: africa
 visuals: flags:cd=Democratic Republic of the Congo;td=Chad;ao=Angola;cf=Central African Republic;ss=South Sudan | map:Democratic Republic of the Congo ; Chad ; Angola ; Central African Republic ; South Sudan | links
+sources: Democratic Republic of the Congo, Wikipedia => https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo ;; Lake Chad, Wikipedia => https://en.wikipedia.org/wiki/Lake_Chad ;; List of countries and dependencies by population, Wikipedia => https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
 ---
 
 ## Why it matters
 
-Middle Africa: 10 countries, the largest 5 here. The Congo Basin, with the world's second-largest rainforest.
+In this lesson: the Democratic Republic of the Congo, Chad, Angola, the Central African Republic and South Sudan.
 
-## The countries
+The battery in your phone or an electric car probably contains cobalt, and about 70 per cent of the world's mined cobalt came from the Democratic Republic of the Congo in 2023. These five big countries hold enormous natural wealth, yet most of their people are among the poorest in the world.
 
-Democratic Republic of the Congo: Capital Kinshasa · 11th largest country · French and Kikongo · Congolese franc · borders Angola, Burundi, the Central African Republic and the Republic of the Congo and more. Africa's second-largest country, with most of the Congo rainforest and huge mineral wealth.
+## The basic idea
 
-Chad: Capital N'Djamena · 20th largest country · Arabic and French · Central African CFA franc · landlocked. Named after Lake Chad, which has shrunk dramatically.
+This lesson covers five of Africa's largest countries, at the heart of the continent. The Democratic Republic of the Congo (DRC), capital Kinshasa, is the second-largest country in Africa at about 2.35 million km², with roughly 116 million people. It is the most populous country where French is an official language. Most of it is drained by the Congo River, the deepest river in the world, and covered by the Congo rainforest, the second-largest rainforest after the Amazon.
 
-Angola: Capital Luanda · 22nd largest country · Portuguese · Angolan kwanza · borders the Republic of the Congo, the Democratic Republic of the Congo, Zambia and Namibia. Major oil producer on the Atlantic coast, a former Portuguese colony.
+North of the rainforest the land dries out. Chad, capital N'Djamena, and the Central African Republic, capital Bangui, are landlocked; Chad stretches from the Sahara in the north to wetter savanna in the south. South Sudan, capital Juba, is the newest country in the world. It split from Sudan in 2011 after decades of war, and the White Nile flows through it.
 
-Central African Republic: Capital Bangui · 42nd largest country · French and Sango · Central African CFA franc · landlocked.
+Angola, capital Luanda, lies on the Atlantic coast south of the DRC. It was a Portuguese colony until 1975, still speaks Portuguese, and is one of Africa's largest oil producers.
 
-South Sudan: Capital Juba · 43rd largest country · English · South Sudanese pound · landlocked.
+## How it works
 
-## In context
+Water in this region swings between far too much and far too little. The rainforest gets rain almost every day, while the Sahel to the north depends on a short wet season.
 
-Biggest to smallest: Democratic Republic of the Congo, Chad, Angola, Central African Republic and South Sudan.
+Example: Lake Chad, which gives Chad its name and is shared with Cameroon, Niger and Nigeria, covered about 25,000 km² in 1960. By 1994 it had shrunk to about 1,756 km². That is a loss of 25,000 minus 1,756, or about 23,200 km², which is 93 per cent of the lake and more than the whole area of Lake Ontario. Droughts, overgrazing and irrigation that diverted its rivers all played a part. Millions of people who fish, farm and herd around the lake depend on what is left.
+
+## Watch out for
+
+There are two Congos. The Democratic Republic of the Congo (capital Kinshasa) is the huge one; it was a Belgian colony and was called Zaire from 1971 to 1997. The Republic of the Congo (capital Brazzaville) is the smaller one, a former French colony just across the river.
 
 ## Questions
 
 Type: short
-Q: Which country's flag is this?
-Flag: cd
-A: Democratic Republic of the Congo
-Also: DR Congo ; DRC ; Congo-Kinshasa
-Choices: Rwanda ; Tanzania ; Burundi
-Why: That's the flag of Democratic Republic of the Congo, in Middle Africa; its capital is Kinshasa.
+Q: Which is the second-largest country in Africa by area?
+A: The Democratic Republic of the Congo
+Also: DRC ; DR Congo ; Democratic Republic of the Congo ; Congo-Kinshasa
+Choices: Chad ; Angola ; South Sudan
+Why: It covers about 2.35 million km², behind only Algeria.
 
 Type: short
-Q: What is the capital of Democratic Republic of the Congo?
+Q: What is the capital of the Democratic Republic of the Congo?
 A: Kinshasa
-Choices: Bangui ; Yaoundé ; N'Djamena
-Why: Kinshasa is the capital of Democratic Republic of the Congo, in Middle Africa. Democratic Republic of the Congo borders Angola, Burundi, the Central African Republic, the Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda and Zambia.
+Choices: Brazzaville ; Bangui ; Luanda
+Why: Brazzaville, capital of the other Congo, is just across the river.
 
 Type: short
-Q: Which country's flag is this?
-Flag: td
-A: Chad
-Choices: Niger ; Cameroon ; Libya
-Why: That's the flag of Chad, in Middle Africa; its capital is N'Djamena.
-
-Type: short
-Q: What is the capital of Chad?
-A: N'Djamena
-Choices: Bangui ; Luanda ; Juba
-Why: N'Djamena is the capital of Chad, in Middle Africa. Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
-
-Type: short
-Q: Which country's flag is this?
-Flag: ao
-A: Angola
-Choices: Namibia ; Zambia ; Republic of the Congo
-Why: That's the flag of Angola, in Middle Africa; its capital is Luanda.
-
-Type: short
-Q: What is the capital of Angola?
-A: Luanda
-Choices: Brazzaville ; Kinshasa ; Yaoundé
-Why: Luanda is the capital of Angola, in Middle Africa. Angola borders the Republic of the Congo, the Democratic Republic of the Congo, Zambia and Namibia.
-
-Type: short
-Q: Which country's flag is this?
-Flag: cf
-A: Central African Republic
-Choices: Cameroon ; Chad ; Sudan
-Why: That's the flag of Central African Republic, in Middle Africa; its capital is Bangui.
-
-Type: short
-Q: What is the capital of Central African Republic?
-A: Bangui
-Choices: Juba ; Luanda ; Kinshasa
-Why: Bangui is the capital of Central African Republic, in Middle Africa. Central African Republic is landlocked, with no coastline, and borders Cameroon, Chad, the Democratic Republic of the Congo, the Republic of the Congo, South Sudan and Sudan.
-
-Type: short
-Q: Which country's flag is this?
-Flag: ss
+Q: Which country became independent in 2011, making it the newest country in the world?
 A: South Sudan
-Choices: Uganda ; Sudan ; Ethiopia
-Why: That's the flag of South Sudan, in Middle Africa; its capital is Juba.
+Choices: Chad ; The Central African Republic ; Angola
+Why: It split from Sudan after decades of war; its capital is Juba.
 
 Type: short
-Q: What is the capital of South Sudan?
-A: Juba
-Choices: Libreville ; Ciudad de la Paz ; N'Djamena
-Why: Juba is the capital of South Sudan, in Middle Africa. South Sudan is landlocked, with no coastline, and borders the Central African Republic, the Democratic Republic of the Congo, Ethiopia, Kenya, Sudan and Uganda.
+Q: About what share of the world's mined cobalt came from the DRC in 2023?
+A: About 70 per cent
+Also: 70% ; 70 per cent
+Choices: About 10 per cent ; About 30 per cent ; About 95 per cent
+Why: Cobalt is used in rechargeable batteries for phones and electric cars.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Democratic Republic of the Congo
-A: Democratic Republic of the Congo
-Also: DR Congo ; DRC ; Congo-Kinshasa
-Choices: South Sudan ; Angola ; Zambia
-Why: Democratic Republic of the Congo borders Angola, Burundi, the Central African Republic, the Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda and Zambia.
+Q: About how much of Lake Chad's 1960 area had disappeared by 1994?
+A: About 93 per cent
+Also: 93% ; about 90 per cent
+Choices: About 10 per cent ; About 30 per cent ; About half
+Why: It fell from about 25,000 km² to about 1,756 km².
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Chad
-A: Chad
-Choices: Libya ; Niger ; Sudan
-Why: Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
+Q: Which European country ruled Angola until 1975?
+A: Portugal
+Choices: Belgium ; France ; Britain
+Why: That is why Portuguese is Angola's official language.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Angola
-A: Angola
-Choices: Namibia ; Zambia ; Chad
-Why: Angola borders the Republic of the Congo, the Democratic Republic of the Congo, Zambia and Namibia.
+Q: What was the Democratic Republic of the Congo called from 1971 to 1997?
+A: Zaire
+Choices: Rhodesia ; Dahomey ; Upper Volta
+Why: The name returned to Congo after the ruler Mobutu Sese Seko was overthrown.
 
-Type: order
-Q: Put these countries in order from largest to smallest by area.
-Items: Democratic Republic of the Congo ; Chad ; Angola ; Central African Republic ; South Sudan
-Why: Democratic Republic of the Congo: 2,344,858 km². Chad: 1,284,000 km². Angola: 1,246,700 km². Central African Republic: 622,984 km². South Sudan: 619,745 km².
-
-Type: explain
-Q: Describe where Democratic Republic of the Congo is and one thing that makes it distinctive.
-Model: Democratic Republic of the Congo borders Angola, Burundi, the Central African Republic, the Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda and Zambia. Its capital is Kinshasa. Africa's second-largest country, with most of the Congo rainforest and huge mineral wealth.
+Type: short
+Q: What is the capital of the Central African Republic?
+A: Bangui
+Choices: N'Djamena ; Juba ; Kinshasa
+Why: Bangui sits on the Ubangi River, across from the DRC.

@@ -3,121 +3,82 @@ id: central-asia
 title: Central Asia: Kazakhstan, Turkmenistan, Uzbekistan, Kyrgyzstan and Tajikistan
 unit: asia
 visuals: flags:kz=Kazakhstan;tm=Turkmenistan;uz=Uzbekistan;kg=Kyrgyzstan;tj=Tajikistan | map:Kazakhstan ; Turkmenistan ; Uzbekistan ; Kyrgyzstan ; Tajikistan | links
+sources: Aral Sea, Wikipedia => https://en.wikipedia.org/wiki/Aral_Sea ;; Astana, Wikipedia => https://en.wikipedia.org/wiki/Astana ;; List of countries and dependencies by population, Wikipedia => https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
 ---
 
 ## Why it matters
 
-Central Asia: 5 countries. Former Soviet republics along the old Silk Road, far from any ocean.
+In this lesson: Kazakhstan, Turkmenistan, Uzbekistan, Kyrgyzstan and Tajikistan.
 
-## The countries
+For centuries, caravans on the Silk Road carried silk, paper and ideas between China and Europe right through this region. Today its oil, gas and minerals still make it a place that bigger powers compete to trade with, and it is where the world's first astronaut, Yuri Gagarin, was launched in 1961.
 
-Kazakhstan: Capital Astana · 9th largest country · Kazakh and Russian · Kazakhstani tenge · landlocked. World's largest landlocked country; home of the Baikonur Cosmodrome.
+## The basic idea
 
-Turkmenistan: Capital Ashgabat · 52nd largest country · Russian and Turkmen · Turkmenistan manat · landlocked.
+All five are landlocked "stans" that were Soviet republics until the Soviet Union broke up in 1991. The ending "-stan" comes from Persian and means "land of," so Uzbekistan is "land of the Uzbeks." Russian is still widely spoken, but each country has its own national language.
 
-Uzbekistan: Capital Tashkent · 56th largest country · Russian and Uzbek · Uzbekistani soʻm · landlocked. Silk Road cities Samarkand and Bukhara; one of two double-landlocked countries.
+The land rises from west to east. In the west are deserts and dry steppe around the Caspian and Aral Seas. In the east, the Tian Shan and Pamir mountains climb past 7,000 m; mountains cover about 90 per cent of both Kyrgyzstan (capital Bishkek) and Tajikistan (capital Dushanbe).
 
-Kyrgyzstan: Capital Bishkek · 85th largest country · Kyrgyz and Russian · Kyrgyzstani som · landlocked. Mountainous country, over 90% covered by the Tian Shan range.
+Kazakhstan is the giant: the ninth-largest country in the world and the largest landlocked one, with about 20.6 million people. Its capital moved from Almaty to Astana in 1997; the city was renamed Nur-Sultan in 2019 and changed back to Astana in 2022. Russia still rents the Baikonur Cosmodrome there, the launch site Gagarin flew from. Uzbekistan (capital Tashkent) has the most people, about 39 million, and the old Silk Road cities of Samarkand and Bukhara. Turkmenistan (capital Ashgabat) is mostly desert sitting on some of the world's largest reserves of natural gas.
 
-Tajikistan: Capital Dushanbe · 94th largest country · Russian and Tajik · Tajikistani somoni · landlocked.
+## How it works
 
-## In context
+Being far from any ocean makes water precious, and Soviet planners spent it freely on cotton.
 
-Biggest to smallest: Kazakhstan, Turkmenistan, Uzbekistan, Kyrgyzstan and Tajikistan.
+Example: In the 1960s, the Soviet Union diverted the Amu Darya and Syr Darya rivers to irrigate cotton fields. The Aral Sea, on the Kazakhstan-Uzbekistan border, covered about 68,000 km² in 1960. By 2018 its two remaining parts covered about 3,142 km² and 5,179 km², or 8,321 km² in all. That is a loss of 68,000 minus 8,321, about 59,700 km², or nearly 90 per cent of the lake. Fishing towns were left stranded far from the water. A dam that Kazakhstan finished in 2005 has helped the smaller northern part recover.
+
+## Watch out for
+
+Uzbekistan is not just landlocked but doubly landlocked: every country around it is also landlocked, so its goods must cross at least two borders to reach the sea. The only other doubly landlocked country is Liechtenstein, in Europe.
 
 ## Questions
 
 Type: short
-Q: Which country's flag is this?
-Flag: kz
+Q: Which is the largest landlocked country in the world?
 A: Kazakhstan
-Choices: China ; Uzbekistan ; Kyrgyzstan
-Why: That's the flag of Kazakhstan, in Central Asia; its capital is Astana.
+Choices: Mongolia ; Uzbekistan ; Chad
+Why: Kazakhstan is the ninth-largest country of any kind, at about 2.7 million km².
 
 Type: short
 Q: What is the capital of Kazakhstan?
 A: Astana
-Choices: Dushanbe ; Ashgabat ; Bishkek
-Why: Astana is the capital of Kazakhstan, in Central Asia. Kazakhstan is landlocked, with no coastline, and borders China, Kyrgyzstan, Russia, Turkmenistan and Uzbekistan.
+Also: Nur-Sultan
+Choices: Almaty ; Tashkent ; Bishkek
+Why: It replaced Almaty in 1997 and was called Nur-Sultan from 2019 to 2022.
 
 Type: short
-Q: Which country's flag is this?
-Flag: tm
-A: Turkmenistan
-Choices: Iran ; Kazakhstan ; Afghanistan
-Why: That's the flag of Turkmenistan, in Central Asia; its capital is Ashgabat.
+Q: What does the ending "-stan" mean?
+A: Land of
+Also: land ; place of
+Choices: River of ; Mountain of ; People of the steppe
+Why: It comes from Persian, so Kazakhstan is "land of the Kazakhs."
 
 Type: short
-Q: What is the capital of Turkmenistan?
-A: Ashgabat
-Choices: Dushanbe ; Astana ; Bishkek
-Why: Ashgabat is the capital of Turkmenistan, in Central Asia. Turkmenistan is landlocked, with no coastline, and borders Afghanistan, Iran, Kazakhstan and Uzbekistan.
-
-Type: short
-Q: Which country's flag is this?
-Flag: uz
+Q: Which Central Asian country has the most people and the Silk Road cities of Samarkand and Bukhara?
 A: Uzbekistan
-Choices: Kyrgyzstan ; Tajikistan ; Kazakhstan
-Why: That's the flag of Uzbekistan, in Central Asia; its capital is Tashkent.
+Choices: Kazakhstan ; Turkmenistan ; Tajikistan
+Why: Uzbekistan has about 39 million people.
 
 Type: short
-Q: What is the capital of Uzbekistan?
-A: Tashkent
-Choices: Dushanbe ; Bishkek ; Astana
-Why: Tashkent is the capital of Uzbekistan, in Central Asia. Uzbekistan is landlocked, with no coastline, and borders Afghanistan, Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan.
+Q: Why did the Aral Sea shrink by nearly 90 per cent?
+A: Its rivers were diverted to irrigate cotton
+Also: irrigation ; rivers diverted for cotton
+Choices: An earthquake drained it ; It was filled in for farmland ; Climate became much wetter
+Why: Soviet planners took the Amu Darya and Syr Darya for cotton fields from the 1960s.
 
 Type: short
-Q: Which country's flag is this?
-Flag: kg
-A: Kyrgyzstan
-Choices: Tajikistan ; China ; Kazakhstan
-Why: That's the flag of Kyrgyzstan, in Central Asia; its capital is Bishkek.
+Q: Which country, besides Uzbekistan, is doubly landlocked?
+A: Liechtenstein
+Choices: Switzerland ; Kyrgyzstan ; Bolivia
+Why: Liechtenstein is surrounded only by Switzerland and Austria, both landlocked.
+
+Type: short
+Q: When did the five Central Asian countries become independent?
+A: 1991
+Choices: 1945 ; 1917 ; 2001
+Why: They were Soviet republics until the Soviet Union broke up.
 
 Type: short
 Q: What is the capital of Kyrgyzstan?
 A: Bishkek
-Choices: Tashkent ; Astana ; Ashgabat
-Why: Bishkek is the capital of Kyrgyzstan, in Central Asia. Kyrgyzstan is landlocked, with no coastline, and borders China, Kazakhstan, Tajikistan and Uzbekistan.
-
-Type: short
-Q: Which country's flag is this?
-Flag: tj
-A: Tajikistan
-Choices: China ; Kyrgyzstan ; Afghanistan
-Why: That's the flag of Tajikistan, in Central Asia; its capital is Dushanbe.
-
-Type: short
-Q: What is the capital of Tajikistan?
-A: Dushanbe
-Choices: Astana ; Tashkent ; Ashgabat
-Why: Dushanbe is the capital of Tajikistan, in Central Asia. Tajikistan is landlocked, with no coastline, and borders Afghanistan, China, Kyrgyzstan and Uzbekistan.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Kazakhstan
-A: Kazakhstan
-Choices: Kyrgyzstan ; Uzbekistan ; Turkmenistan
-Why: Kazakhstan is landlocked, with no coastline, and borders China, Kyrgyzstan, Russia, Turkmenistan and Uzbekistan.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Turkmenistan
-A: Turkmenistan
-Choices: Afghanistan ; Uzbekistan ; Kazakhstan
-Why: Turkmenistan is landlocked, with no coastline, and borders Afghanistan, Iran, Kazakhstan and Uzbekistan.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Uzbekistan
-A: Uzbekistan
-Choices: Kyrgyzstan ; Afghanistan ; Kazakhstan
-Why: Uzbekistan is landlocked, with no coastline, and borders Afghanistan, Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan.
-
-Type: order
-Q: Put these countries in order from largest to smallest by area.
-Items: Kazakhstan ; Turkmenistan ; Uzbekistan ; Kyrgyzstan ; Tajikistan
-Why: Kazakhstan: 2,724,900 km². Turkmenistan: 488,100 km². Uzbekistan: 447,400 km². Kyrgyzstan: 199,951 km². Tajikistan: 143,100 km².
-
-Type: explain
-Q: Describe where Kazakhstan is and one thing that makes it distinctive.
-Model: Kazakhstan is landlocked, with no coastline, and borders China, Kyrgyzstan, Russia, Turkmenistan and Uzbekistan. Its capital is Astana. World's largest landlocked country; home of the Baikonur Cosmodrome.
+Choices: Dushanbe ; Ashgabat ; Almaty
+Why: Bishkek lies at the foot of the Tian Shan, which cover most of the country.

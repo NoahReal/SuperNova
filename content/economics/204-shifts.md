@@ -4,62 +4,94 @@ title: Shifts versus movements
 unit: markets
 visuals: cmap:Shift in demand ; Shift in supply ; Movement along a curve ; Ceteris paribus | econ:shiftD
 builds_on: equilibrium
+sources: Supply and demand, Wikipedia => https://en.wikipedia.org/wiki/Supply_and_demand ;; Ceteris paribus, Wikipedia => https://en.wikipedia.org/wiki/Ceteris_paribus ;; Coffee prices hit record highs, Perfect Daily Grind => https://perfectdailygrind.com/2025/02/coffee-prices-record-highs-roasters/
 ---
 
 ## Why it matters
 
-This is the single most common mistake in economics exams, and in news commentary. Learning to tell a shift from a movement lets you predict exactly what happens to prices and quantities.
+In this lesson: shifts versus movements, the four basic cases, ceteris paribus and the 2025 coffee price spike.
+
+Mixing up a shift with a movement is the single most common mistake on economics exams, and it shows up in news stories too. Once you can tell them apart, you can predict what happens to prices and quantities after almost any event.
 
 ## The basic idea
 
-A change in the good's own price causes a movement along the curve: a change in quantity demanded or supplied. A change in anything else, like income, tastes or costs, shifts the whole curve: a change in demand or supply.
+A change in the good's own price causes a **movement along** a curve. Economists call this a change in quantity demanded or quantity supplied.
 
-When demand shifts right, price and quantity both rise. When supply shifts left, price rises but quantity falls.
+A change in anything else, such as income, tastes, input costs or weather, **shifts** the whole curve. That is a change in demand or a change in supply.
 
 ## How it works
 
-Use four simple cases. Demand up: price up, quantity up. Demand down: price down, quantity down. Supply up: price down, quantity up. Supply down: price up, quantity down.
+Learn four cases and you can handle most questions:
 
-Economists use the Latin phrase ceteris paribus, other things being equal, to mean changing one factor at a time so its effect can be seen.
+- **Demand rises** (shifts right): price up, quantity up.
+- **Demand falls** (shifts left): price down, quantity down.
+- **Supply rises** (shifts right): price down, quantity up.
+- **Supply falls** (shifts left): price up, quantity down.
 
-## A real example
+To use them, ask two questions about any event. First: does it change what buyers want, or what sellers can offer? Second: which direction? Then read the result from the list.
 
-A frost destroys part of Brazil's coffee crop. Supply shifts left, so the world price of coffee beans rises and fewer beans are sold. Café owners then face higher costs, which can shift the supply of lattes left too.
+Economists use the Latin phrase **ceteris paribus**, "other things being equal," to mean changing one factor at a time so its effect can be seen. In real life, several things often change at once. If demand and supply both rise, quantity surely rises, but the price could go either way depending on which shift is bigger.
+
+Example: Coffee in 2024 and 2025. Brazil is the world's largest coffee grower, and poor weather there, along with weak crops in Vietnam and shrinking stockpiles, cut the supply of coffee beans. That is a leftward shift of supply. As the four cases predict, the price rose: arabica futures climbed about 70 percent during 2024 to their highest level since 1977, then passed US$4.30 a pound in February 2025, a record. Nobody's taste for coffee had to change. Then the effect spread. Beans are an input for cafés, so higher bean costs shifted the supply of lattes left as well, and many cafés and roasters raised their prices. Meanwhile, coffee drinkers who bought less because of those higher prices were moving along their demand curves, not shifting them.
 
 ## Watch out for
 
-Do not say demand rose because the price fell. A lower price raises the quantity demanded, a movement along the curve, not demand itself.
+Never say "demand rose because the price fell." A lower price raises the quantity demanded, a movement along the curve. Demand itself rises only when something other than the price changes, such as higher incomes or a new trend.
+
 ## Questions
 
-Type: recall
-Q: A popular study finds blueberries are very healthy. What happens to the demand curve for blueberries, and to their price?
-A: Demand shifts right, so the price rises and more blueberries are sold.
-Why: A change in tastes shifts demand.
+Type: short
+Q: The price of apples falls and people buy more apples. What is this?
+A: An increase in quantity demanded
+Also: a movement along the demand curve
+Choices: An increase in demand ; A decrease in supply ; An increase in supply
+Why: A change in the good's own price moves along the curve.
 
 Type: short
-Q: Is a fall in the price of a product a shift of its demand curve or a movement along it?
-A: A movement along it.
-Also: a movement along it ; movement
-Why: Only changes in other factors shift the curve.
+Q: Incomes rise and people buy more restaurant meals at every price. What happens?
+A: Demand shifts right
+Also: demand increases
+Choices: Quantity demanded rises along the curve ; Supply shifts left ; Demand shifts left
+Why: Income is not the good's own price, so the whole curve moves.
 
 Type: short
-Q: A frost destroys part of the coffee crop. What happens to the price and quantity of coffee sold?
-A: The price rises and the quantity sold falls.
+Q: Supply of a good falls. What happens to price and quantity?
+A: Price rises and quantity falls
 Also: price up, quantity down
-Why: Supply shifts left.
+Choices: Price falls and quantity rises ; Both rise ; Both fall
+Why: Less is offered at every price, so buyers bid the price up and less is sold.
+
+Type: short
+Q: Demand for a good rises. What happens to price and quantity?
+A: Both rise
+Also: price up, quantity up
+Choices: Both fall ; Price rises and quantity falls ; Price falls and quantity rises
+Why: More buyers chase the same supply, so more is sold at a higher price.
 
 Type: short
 Q: What does ceteris paribus mean?
-A: Other things being equal.
-Also: other things being equal ; all else equal
-Why: It means changing one factor at a time.
+A: Other things being equal
+Also: all else equal ; holding other things constant
+Choices: Supply equals demand ; Buyer beware ; At the margin
+Why: Economists change one factor at a time to see its effect.
 
 Type: short
-Q: A new factory cuts the cost of making phones. What happens to price and quantity?
-A: Supply shifts right: the price falls and quantity rises.
-Also: price down, quantity up
-Why: Lower costs increase supply.
+Q: Poor harvests in Brazil cut the coffee crop in 2024. Which curve moved, and which way?
+A: Supply shifted left
+Also: supply decreased
+Choices: Demand shifted right ; Demand shifted left ; Supply shifted right
+Why: Bad weather reduced how much coffee growers could offer at every price.
 
-Type: explain
-Q: In two to four sentences of your own, explain shifts versus movements, with an example from everyday life.
-Model: A change in the good's own price causes a movement along the curve: a change in quantity demanded or supplied. A change in anything else, like income, tastes or costs, shifts the whole curve: a change in demand or supply.
+Type: short
+Q: In February 2025, arabica coffee futures passed what record price?
+A: US$4.30 a pound
+Also: $4.30 ; about $4 a pound
+Choices: US$1.20 a pound ; US$2.00 a pound ; US$9.50 a pound
+Why: The supply shock pushed prices to the highest in the market's history.
+
+Type: short
+Q: Both demand and supply rise at the same time. What do you know for sure?
+A: Quantity rises
+Also: quantity sold increases
+Choices: Price rises ; Price falls ; Quantity falls
+Why: Both shifts raise quantity, but they push price in opposite directions.

@@ -5,57 +5,74 @@ when: 1885 | 1885-1908
 unit: highimp
 visuals: photo:Congo Free State | map:Democratic Republic of the Congo ; Belgium | links
 builds_on: scramble
+sources: Congo Free State, Wikipedia => https://en.wikipedia.org/wiki/Congo_Free_State ;; Casement Report, Wikipedia => https://en.wikipedia.org/wiki/Casement_Report ;; Congo Reform Association, Wikipedia => https://en.wikipedia.org/wiki/Congo_Reform_Association ;; Belgian king expresses deepest regret for colonial era cruelty, Euronews => https://www.euronews.com/2020/06/30/belgian-king-expresses-deepest-regret-for-colonial-era-cruelty
 ---
 
 ## Why it matters
 
-The Congo Free State was the personal property of one man, King Leopold II of Belgium, and one of the worst atrocities of the colonial era. Its exposure created the first modern international human rights campaign.
+In this lesson: Leopold II's private colony, the rubber terror, the death toll and its debate, the campaign that exposed it, and what came after 1908.
+
+The Congo Free State was owned by one man, King Leopold II of Belgium, and it became a byword for colonial cruelty. The campaign against it was one of the first international human rights movements, using eyewitness reports and photographs to change public opinion.
 
 ## The basic idea
 
-At the Berlin Conference Leopold II won recognition for the Congo Free State, a territory about 76 times the size of Belgium, as his private possession, claiming humanitarian and anti-slavery aims.
+At the time of the Berlin Conference in 1884-85, the other powers recognised Leopold's claim to the Congo basin. He presented his project as humanitarian, promising to end the Arab-Swahili slave trade and bring free trade and Christianity. In practice, from 1885 to 1908 the Congo Free State was run as his personal property, separate from the Belgian state.
 
 ## How it works
 
-When world demand for rubber boomed in the 1890s for bicycle and car tyres, Leopold's agents forced Congolese villages to meet rubber quotas. The Force Publique, his private army, took women hostage, burned villages and cut off hands as proof that bullets had not been wasted. Millions died from violence, famine and disease; estimates often cited are in the range of several million to around 10 million, though exact numbers are debated.
+The colony made money first from ivory and then, in the 1890s, from wild rubber, as demand soared for bicycle and car tyres. Leopold declared most land "vacant" and therefore his, and gave concessions to companies he partly owned. Villages were given rubber quotas. His private army, the Force Publique, took women and children hostage until men brought in rubber, flogged people with the chicotte, a hippopotamus-hide whip, and burned villages that fell short. Soldiers were told to account for their bullets, and severed hands were sometimes collected as proof of kills.
 
-## Going deeper
+Example: The Free State covered about 2,344,000 square kilometres. Belgium covers about 30,700. So Leopold's private colony was about 2,344,000 / 30,700 = roughly 76 times the size of the country he ruled as king. Rubber profits paid for monuments and buildings in Brussels and Ostend, while in the Congo violence, famine and disease, especially sleeping sickness, killed huge numbers of people.
 
-Missionaries, the British consul Roger Casement and the journalist E. D. Morel exposed the abuses, with photographs of mutilated people. Morel's Congo Reform Association became a mass movement in Britain and America. Writers like Joseph Conrad (Heart of Darkness) and Mark Twain joined in.
+## Watch out for
 
-## In context
-
-Under international pressure Belgium took the Congo from Leopold in 1908 as the Belgian Congo. It became independent in 1960 with very few trained officials, and its first prime minister, Patrice Lumumba, was murdered in 1961 with Belgian and American involvement. The Democratic Republic of the Congo still suffers from conflict over its minerals.
+Be careful with the death toll. No census was taken before 1924, so historians estimate. Adam Hochschild and Jan Vansina put the population loss at about 10 million, roughly half the population; other historians argue for lower figures and stress that epidemics also played a large part. Every serious estimate is in the millions, and the abuses themselves are well documented. The British consul Roger Casement's 1904 report, the journalist E. D. Morel's Congo Reform Association, missionaries' photographs and writers such as Mark Twain turned the issue into a mass campaign. Under that pressure Belgium took over the colony in 1908 as the Belgian Congo, which became independent in 1960 with very few trained Congolese officials. Its first prime minister, Patrice Lumumba, was killed in 1961, and a 2001 Belgian inquiry found Belgium morally responsible for its part. In 2020 King Philippe expressed his "deepest regrets" for the wounds of the colonial past.
 
 ## Questions
+
 Type: short
-Q: Who personally owned the Congo Free State?
+Q: Who owned the Congo Free State?
 A: King Leopold II of Belgium
 Also: Leopold II ; Leopold
-Choices: Queen Victoria ; Cecil Rhodes
-Why: The Berlin Conference recognised it as Leopold's private possession, not a Belgian colony.
+Choices: The Belgian parliament ; The British East India Company ; Otto von Bismarck
+Why: It was Leopold's personal property from 1885 to 1908, not a Belgian colony.
 
 Type: short
-Q: Which product were Congolese villages forced to collect?
+Q: Which product drove the worst abuses in the 1890s?
 A: Rubber
 Also: wild rubber
-Choices: Diamonds ; Cotton
-Why: Booming demand for tyres made wild rubber hugely profitable, enforced through violence.
+Choices: Diamonds ; Cotton ; Cobalt
+Why: Demand for tyres made rubber hugely profitable, and villages were forced to meet quotas.
 
 Type: short
-Q: Who led the Congo Reform Association?
-A: E. D. Morel
-Also: Morel ; Edmund Morel
-Choices: Henry Morton Stanley ; David Livingstone
-Why: Morel, with Roger Casement, built the first mass international human rights campaign.
+Q: What was the Force Publique?
+A: Leopold's private army in the Congo
+Also: Leopold's army
+Choices: A Congolese independence party ; A missionary society ; A Belgian trade union
+Why: Its soldiers took hostages, flogged people and burned villages to enforce rubber quotas.
 
-Type: recall
-Q: What happened in 1908?
-A: Belgium took the Congo from Leopold as a state colony
-Also: Belgium annexed it ; became the Belgian Congo
-Choices: The Congo became independent ; Britain took the Congo
-Why: Public outrage forced the Belgian state to annex the territory.
+Type: short
+Q: About how many times larger than Belgium was the Congo Free State?
+A: About 76 times
+Also: 76 ; about 76
+Choices: About 7 times ; About 20 times ; About 300 times
+Why: About 2,344,000 square kilometres against about 30,700.
+
+Type: short
+Q: Whose 1904 report exposed the abuses to the British government?
+A: Roger Casement
+Also: Casement
+Choices: Joseph Conrad ; Henry Morton Stanley ; Cecil Rhodes
+Why: Casement, a British consul, travelled the Congo and documented the violence.
+
+Type: short
+Q: What happened to the colony in 1908?
+A: Belgium took it over from Leopold
+Also: it became the Belgian Congo
+Choices: It became independent ; Britain annexed it ; It was split between France and Portugal
+Why: International outrage forced the handover to the Belgian state.
 
 Type: explain
-Q: In two to four sentences of your own: the Congo Free State. What was it, and why does it matter?
-Model: At the Berlin Conference Leopold II won recognition for the Congo Free State, a territory about 76 times the size of Belgium, as his private possession, claiming humanitarian and anti-slavery aims. The Congo Free State was the personal property of one man, King Leopold II of Belgium, and one of the worst atrocities of the colonial era.
+Q: Why is the Congo Free State remembered as one of the worst colonial regimes?
+Model: It was run as one man's private property for profit, with almost no pretence of rule for the people's benefit, and its army enforced rubber quotas through hostage-taking, flogging, burning villages and mutilation. Together with famine and disease, this caused a population loss usually estimated in the millions, perhaps around 10 million. The abuses were documented by eyewitnesses and photographs, which made it the focus of a worldwide reform campaign.
+Why: Good answers combine the system, the scale of death and the evidence.

@@ -3,121 +3,81 @@ id: southern-asia-1
 title: Southern Asia 1: India, Iran, Pakistan, Afghanistan and Bangladesh
 unit: asia
 visuals: flags:in=India;ir=Iran;pk=Pakistan;af=Afghanistan;bd=Bangladesh | map:India ; Iran ; Pakistan ; Afghanistan ; Bangladesh | links
+sources: List of countries and dependencies by population, Wikipedia => https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population ;; Partition of India, Wikipedia => https://en.wikipedia.org/wiki/Partition_of_India ;; Indonesia's Jakarta now the world's largest city, Tokyo falls to third: UN, Al Jazeera => https://www.aljazeera.com/news/2025/11/26/indonesias-jakarta-now-the-worlds-largest-city-tokyo-falls-to-third-un
 ---
 
 ## Why it matters
 
-Southern Asia: 9 countries, the largest 5 here. Home to about a quarter of the world's people, with India at its centre.
+In this lesson: India, Iran, Pakistan, Afghanistan and Bangladesh.
 
-## The countries
+About one person in four on Earth lives in Southern Asia, and most of them live in just three of these countries. India is now the most populous country in the world, and its software, films and food reach almost everywhere, including your own town.
 
-India: Capital New Delhi · 7th largest country · English and Hindi · Indian rupee · borders Bangladesh, Bhutan, Myanmar and China and more.
+## The basic idea
 
-Iran: Capital Tehran · 17th largest country · Persian (Farsi) · Iranian rial · borders Afghanistan, Armenia, Azerbaijan and Iraq and more. Ancient Persia; has huge oil and gas reserves and the Zagros and Alborz mountains.
+Southern Asia is a wedge of land cut off from the rest of Asia by the highest mountains on Earth. The Himalayas and the Karakoram run along its north; K2, the world's second-highest mountain at 8,611 m, stands on Pakistan's border with China. Below the mountains, three great rivers, the Indus, the Ganges and the Brahmaputra, water the plains where most people live.
 
-Pakistan: Capital Islamabad · 33rd largest country · English and Urdu · Pakistani rupee · borders Afghanistan, China, India and Iran. Fifth most populous country; home of K2, the second-highest mountain.
+India, capital New Delhi, fills the centre with more than 1.4 billion people. Pakistan (capital Islamabad) lies to the west along the Indus, and Bangladesh (capital Dhaka) to the east, on the delta where the Ganges and Brahmaputra meet the sea. All three were part of British India. In 1947 it was partitioned into India and Pakistan, a split that forced about 15 million people from their homes. Pakistan then had two parts 1,600 km apart; the eastern part broke away in 1971 to become Bangladesh.
 
-Afghanistan: Capital Kabul · 40th largest country · Dari and Pashto · Afghan afghani · landlocked.
+Farther west are Afghanistan, a landlocked, mountainous country with its capital at Kabul, and Iran, capital Tehran. Iran is the old Persia, and its main language is Persian (Farsi), not Arabic.
 
-Bangladesh: Capital Dhaka · 92nd largest country · Bengali · Bangladeshi taka · borders Myanmar and India. One of the most densely populated countries; formed by the Ganges-Brahmaputra delta.
+## How it works
 
-## In context
+The river deltas and plains can feed huge numbers of people, so density here is extreme.
 
-Biggest to smallest: India, Iran, Pakistan, Afghanistan and Bangladesh.
+Example: Bangladesh counted about 169.8 million people in its 2022 census, on roughly 148,000 km² of land, about the size of the US state of Iowa. Its density is 169,800,000 ÷ 148,000, or about 1,150 people per km², the highest of any country that is not a tiny city-state or island. Canada, for comparison, has about 4 people per km². A 2025 United Nations report ranked Dhaka the world's second-largest city, with about 36.6 million people, behind only Jakarta. Pakistan is also huge: its 2023 census counted about 241.5 million people, the fifth most of any country.
+
+## Watch out for
+
+Iran and Afghanistan are often lumped into "the Middle East," but the United Nations groups them with Southern Asia. Iran is also not an Arab country: Persians, Kurds, Azeris and other peoples live there, and its language is unrelated to Arabic, even though it uses a similar alphabet.
 
 ## Questions
 
 Type: short
-Q: Which country's flag is this?
-Flag: in
+Q: Which country has the largest population in the world?
 A: India
-Choices: Nepal ; Myanmar ; Pakistan
-Why: That's the flag of India, in Southern Asia; its capital is New Delhi.
-
-Type: short
-Q: What is the capital of India?
-A: New Delhi
-Choices: Islamabad ; Tehran ; Colombo
-Why: New Delhi is the capital of India, in Southern Asia. India borders Bangladesh, Bhutan, Myanmar, China, Nepal and Pakistan.
-
-Type: short
-Q: Which country's flag is this?
-Flag: ir
-A: Iran
-Choices: Pakistan ; Azerbaijan ; Iraq
-Why: That's the flag of Iran, in Southern Asia; its capital is Tehran.
-
-Type: short
-Q: What is the capital of Iran?
-A: Tehran
-Choices: Colombo ; Malé ; Thimphu
-Why: Tehran is the capital of Iran, in Southern Asia. Iran borders Afghanistan, Armenia, Azerbaijan, Iraq, Pakistan, Turkey (Türkiye) and Turkmenistan.
-
-Type: short
-Q: Which country's flag is this?
-Flag: pk
-A: Pakistan
-Choices: India ; Iran ; Afghanistan
-Why: That's the flag of Pakistan, in Southern Asia; its capital is Islamabad.
+Choices: China ; Pakistan ; Indonesia
+Why: India passed China in 2023 and has more than 1.4 billion people.
 
 Type: short
 Q: What is the capital of Pakistan?
 A: Islamabad
-Choices: Colombo ; Malé ; Kathmandu
-Why: Islamabad is the capital of Pakistan, in Southern Asia. Pakistan borders Afghanistan, China, India and Iran.
+Choices: Karachi ; Lahore ; Kabul
+Why: Islamabad was built as a new capital in the 1960s; Karachi is the largest city.
 
 Type: short
-Q: Which country's flag is this?
-Flag: af
-A: Afghanistan
-Choices: Tajikistan ; Turkmenistan ; China
-Why: That's the flag of Afghanistan, in Southern Asia; its capital is Kabul.
+Q: In what year was British India partitioned into India and Pakistan?
+A: 1947
+Choices: 1918 ; 1971 ; 1857
+Why: About 15 million people were forced from their homes in the partition.
 
 Type: short
-Q: What is the capital of Afghanistan?
-A: Kabul
-Choices: Malé ; Colombo ; Kathmandu
-Why: Kabul is the capital of Afghanistan, in Southern Asia. Afghanistan is landlocked, with no coastline, and borders Iran, Pakistan, Turkmenistan, Uzbekistan, Tajikistan and China.
-
-Type: short
-Q: Which country's flag is this?
-Flag: bd
+Q: Which country was East Pakistan until it broke away in 1971?
 A: Bangladesh
-Choices: Myanmar ; India ; Nepal
-Why: That's the flag of Bangladesh, in Southern Asia; its capital is Dhaka.
+Choices: Nepal ; Sri Lanka ; Myanmar
+Why: The two halves of Pakistan were about 1,600 km apart, with India between them.
 
 Type: short
-Q: What is the capital of Bangladesh?
-A: Dhaka
-Choices: Thimphu ; Malé ; Tehran
-Why: Dhaka is the capital of Bangladesh, in Southern Asia. Bangladesh borders Myanmar and India.
+Q: What is the main language of Iran?
+A: Persian
+Also: Farsi
+Choices: Arabic ; Urdu ; Turkish
+Why: Iran is the old Persia; its language uses an alphabet like Arabic's but is unrelated.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: India
-A: India
-Choices: Myanmar ; Bhutan ; Bangladesh
-Why: India borders Bangladesh, Bhutan, Myanmar, China, Nepal and Pakistan.
+Q: About how many people per km² live in Bangladesh?
+A: About 1,150
+Also: 1,150 ; about 1,100 ; over 1,000
+Choices: About 115 ; About 400 ; About 11,500
+Why: About 170 million people share roughly 148,000 km².
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Iran
-A: Iran
-Choices: Armenia ; Turkey (Türkiye) ; Afghanistan
-Why: Iran borders Afghanistan, Armenia, Azerbaijan, Iraq, Pakistan, Turkey (Türkiye) and Turkmenistan.
+Q: Which country in this lesson is landlocked?
+A: Afghanistan
+Choices: Iran ; Pakistan ; Bangladesh
+Why: Afghanistan's trade has to pass through Pakistan, Iran or Central Asia.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Pakistan
+Q: K2, the world's second-highest mountain, is on the border between China and which country?
 A: Pakistan
-Choices: Iran ; Afghanistan ; China
-Why: Pakistan borders Afghanistan, China, India and Iran.
-
-Type: order
-Q: Put these countries in order from largest to smallest by area.
-Items: India ; Iran ; Pakistan ; Afghanistan ; Bangladesh
-Why: India: 3,287,590 km². Iran: 1,648,195 km². Pakistan: 881,912 km². Afghanistan: 652,230 km². Bangladesh: 147,570 km².
-
-Type: explain
-Q: Describe where India is and one thing that makes it distinctive.
-Model: India borders Bangladesh, Bhutan, Myanmar, China, Nepal and Pakistan. Its capital is New Delhi. Saffron, white and green stripes with a blue wheel (Ashoka Chakra).
+Choices: India ; Nepal ; Afghanistan
+Why: K2 rises to 8,611 m in the Karakoram range.

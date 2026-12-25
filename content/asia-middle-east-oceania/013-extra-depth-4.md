@@ -4,60 +4,77 @@ title: Fire, mountains and three financial hubs
 unit: extra-depth
 visuals: photo:Ring of Fire | map:Singapore ; Indonesia ; Japan ; China | links
 builds_on: extra-depth-3
+sources: Hong Kong Holds Third While Singapore Fourth In 2026 Global Financial Centers Index Report, Business Today Malaysia => https://www.businesstoday.com.my/2026/09/16/hong-kong-holds-third-while-singapore-fourth-in-2026-global-financial-centers-index-report/ ;; Mount Fuji, Wikipedia => https://en.wikipedia.org/wiki/Mount_Fuji ;; Hong Kong national security law, Wikipedia => https://en.wikipedia.org/wiki/Hong_Kong_national_security_law ;; 2011 Tohoku earthquake and tsunami, Wikipedia => https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami
 ---
 
 ## Why it matters
 
 In this lesson: Ring of Fire, Mount Fuji, Hong Kong, Taiwan and Singapore.
 
-East Asia combines extreme natural risk with extreme economic success. Some of the world's richest, most crowded places sit right on its most active fault lines. This lesson shows how they live with the danger and why they matter so much.
+East Asia combines some of the most dangerous ground on earth with some of the world's richest, most connected cities. Money, chips and shipping flow through places that also face earthquakes, volcanoes and political tension, and both kinds of risk move markets.
 
 ## The basic idea
 
-The Ring of Fire runs right through East Asia. Mount Fuji, Japan's highest mountain at about 3,776 metres, is an active volcano that last erupted in 1707; its near-perfect cone is the symbol of Japan. Japan has prepared for disaster more than almost anywhere, with strict building codes and tsunami walls, yet the 2011 earthquake and tsunami killed nearly 20,000 people and caused the Fukushima nuclear disaster.
+Natural risk and financial strength sit side by side in this part of Asia.
 
-Taiwan sits on the same belt; it is mountainous and earthquake-prone, yet it makes most of the world's most advanced computer chips.
+The Ring of Fire runs right through it. Mount Fuji, Japan's highest mountain at 3,776 m, is an active volcano that last erupted in 1707; its near-perfect cone is a national symbol. Japan prepares for disaster more than almost anywhere, with strict building codes and sea walls, yet the March 2011 earthquake and tsunami killed nearly 20,000 people and caused the Fukushima nuclear disaster. Taiwan sits on the same belt: mountainous, earthquake-prone, and the maker of most of the world's most advanced computer chips, mainly at TSMC.
+
+Three places became financial hubs. Hong Kong was a British colony until 1997, when it returned to China under "one country, two systems". Singapore, independent since 1965, is a city-state with a huge port, low taxes and a reputation for efficient government. In the Global Financial Centres Index of September 2026, Hong Kong ranked third and Singapore fourth in the world, behind New York and London.
 
 ## How it works
 
-Three places became financial hubs. Hong Kong was a British colony until 1997, when it returned to China under a promise of one country, two systems with its own laws and freedoms for 50 years; after mass protests in 2019, China imposed a National Security Law in 2020 that sharply reduced those freedoms. It remains a major financial centre, though its role has changed.
+Example: Under the 1984 Sino-British Joint Declaration, China promised that Hong Kong's capitalist system and way of life would stay unchanged for 50 years after the 1997 handover. Add it up: 1997 + 50 = 2047, the year that promise formally runs out. After mass protests in 2019, Beijing imposed a National Security Law in 2020. China and the Hong Kong government say it restored order and stability; critics, including many Western governments, say it sharply curbed free speech and opposition politics. The city remains a major financial centre, increasingly tied to mainland China.
 
-Singapore, independent since 1965, is a city-state with a world-class port, low taxes and a reputation for clean, efficient government; it has become Asia's leading financial hub alongside Hong Kong.
-
-Taiwan's semiconductor industry, led by TSMC, makes it one of the most important places in the global economy, and the question of its future relationship with China is one of the most dangerous issues in world politics.
+Taiwan's chip industry makes the island vital to the world economy. The People's Republic of China claims Taiwan and has not ruled out force; Taiwan's government, the Republic of China, says it is a sovereign state whose future is for its people to decide.
 
 ## Watch out for
 
-Mount Fuji is active, though it has not erupted since 1707. Hong Kong is now a Special Administrative Region of China. Singapore is both a city and a country.
+Mount Fuji is not extinct; it is active and simply quiet since 1707, and Japan plans for an eruption. Hong Kong is now a Special Administrative Region of China, not a separate country, while Singapore is both a city and a country.
 
 ## Questions
 
-Type: recall
-Q: What was the promise of one country, two systems for Hong Kong, and what changed in 2020?
-A: Hong Kong returned to China in 1997 with a promise of its own laws and freedoms for 50 years; in 2020 China imposed a National Security Law that sharply reduced those freedoms.
-Why: The law followed mass protests in 2019.
-
 Type: short
 Q: When did Mount Fuji last erupt?
-A: 1707.
-Why: It is still considered active.
+A: 1707
+Choices: 1868 ; 1923 ; 2011
+Why: It is active but has been quiet for more than three centuries.
 
 Type: short
-Q: What happened in Japan in March 2011?
-A: A huge earthquake and tsunami killed nearly 20,000 people and caused the Fukushima nuclear disaster.
-Also: an earthquake and tsunami ; the Tohoku earthquake
-Why: It was one of the most powerful earthquakes ever recorded.
+Q: How tall is Mount Fuji?
+A: 3,776 m
+Also: 3776 ; about 3,800 m
+Choices: 2,776 m ; 4,776 m ; 8,849 m
+Why: It is Japan's highest mountain.
 
 Type: short
-Q: When did Singapore become independent?
-A: 1965.
-Why: It separated from Malaysia.
+Q: What disaster did the 2011 earthquake and tsunami cause at a Japanese power plant?
+A: The Fukushima nuclear disaster
+Also: Fukushima ; Fukushima Daiichi
+Choices: The Chernobyl disaster ; The Three Mile Island accident ; The Kobe fire
+Why: The tsunami flooded the plant and knocked out its cooling.
 
-Type: recall
-Q: Why do Taiwan's earthquakes worry companies all over the world?
-A: Taiwan makes most of the world's most advanced chips, so an earthquake that stops its factories could disrupt electronics and car production everywhere.
-Why: TSMC dominates advanced chip-making.
+Type: short
+Q: In which year did Hong Kong return from British to Chinese rule?
+A: 1997
+Choices: 1949 ; 1984 ; 1999
+Why: The 1984 Joint Declaration set the handover date.
 
-Type: explain
-Q: In two to four sentences of your own, explain how East Asia combines natural risk with economic success.
-Model: Places like Japan and Taiwan sit on the Ring of Fire and face earthquakes, volcanoes and tsunamis. Yet they built some of the world's most advanced economies, with strict building codes and planning. Their importance means a disaster there affects the whole world.
+Type: short
+Q: If China promised Hong Kong 50 years of its own system from 1997, when does that promise end?
+A: 2047
+Choices: 2027 ; 2037 ; 2097
+Why: 1997 plus 50 is 2047.
+
+Type: short
+Q: Which law did Beijing impose on Hong Kong in 2020?
+A: The National Security Law
+Also: National Security Law ; NSL
+Choices: The Basic Law ; The Joint Declaration ; The Patriot Act
+Why: It followed the 2019 protests; supporters cite stability, critics lost freedoms.
+
+Type: short
+Q: Where did Hong Kong and Singapore rank in the September 2026 Global Financial Centres Index?
+A: Third and fourth
+Also: 3rd and 4th
+Choices: First and second ; Fifth and sixth ; Tenth and eleventh
+Why: Only New York and London ranked higher.

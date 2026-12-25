@@ -3,151 +3,81 @@ id: eastern-africa-3
 title: Eastern Africa 3: Eritrea, Burundi, Rwanda, Djibouti, Mauritius, Comoros and Seychelles
 unit: africa
 visuals: flags:er=Eritrea;bi=Burundi;rw=Rwanda;dj=Djibouti;mu=Mauritius;km=Comoros;sc=Seychelles | map:Eritrea ; Burundi ; Rwanda ; Djibouti ; Mauritius ; Comoros ; Seychelles | links
+sources: Djibouti, Wikipedia => https://en.wikipedia.org/wiki/Djibouti ;; Rwanda, Wikipedia => https://en.wikipedia.org/wiki/Rwanda ;; Dodo, Wikipedia => https://en.wikipedia.org/wiki/Dodo ;; List of countries and dependencies by population, Wikipedia => https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
 ---
 
 ## Why it matters
 
-Eastern Africa: 17 countries, the next 7 here. The Great Rift Valley and the Horn of Africa, where many of the oldest fossils of human ancestors were found.
+In this lesson: Eritrea and Djibouti, Rwanda, Burundi, Mauritius, the Comoros and Seychelles.
 
-## The countries
+Some of the smallest countries in Africa matter far beyond their size. A ship carrying goods between Asia and Europe through the Suez Canal must pass Djibouti and Eritrea, and the dodo, the world's most famous extinct animal, lived only on Mauritius.
 
-Eritrea: Capital Asmara · 99th largest country · Arabic and English · Eritrean nakfa · borders Djibouti, Ethiopia and Sudan.
+## The basic idea
 
-Burundi: Capital Gitega · 143rd largest country · French and Kirundi · Burundian franc · landlocked.
+These seven countries are in three groups. In the Horn of Africa, on the Red Sea, are Eritrea and Djibouti. Eritrea, capital Asmara, became independent from Ethiopia in 1993; Asmara is known for its Italian-era modernist buildings. Djibouti, capital Djibouti City, sits on the Bab-el-Mandeb strait at the mouth of the Red Sea. That spot is so strategic that the United States, France, Italy, Japan and China all keep military bases there. Djibouti also has Lake Assal, about 155 m below sea level, the lowest point in Africa.
 
-Rwanda: Capital Kigali · 145th largest country · English and French · Rwandan franc · landlocked. "Land of a Thousand Hills," known for mountain gorillas.
+In the hills near Lake Tanganyika are Rwanda and Burundi. Rwanda, capital Kigali, is the "Land of a Thousand Hills" and home to about a third of the world's mountain gorillas. In 1994, over about 100 days, between 500,000 and 1 million people, most of them Tutsi, were killed in the Rwandan genocide. Burundi moved its political capital from Bujumbura to Gitega in 2019.
 
-Djibouti: Capital Djibouti · 147th largest country · Arabic and French · Djiboutian franc · borders Eritrea, Ethiopia and Somalia. Strategic port at the mouth of the Red Sea, hosting several foreign military bases.
+Out in the Indian Ocean are three island countries. Mauritius, capital Port Louis, was the only home of the dodo. The Comoros, capital Moroni, are volcanic islands between Mozambique and Madagascar. Seychelles, capital Victoria, is a chain of 115 islands with about 124,000 people, the smallest population in Africa.
 
-Mauritius: Capital Port Louis · 171st largest country · English and French · Mauritian rupee · island nation. Indian Ocean island famous as the dodo's only home.
+## How it works
 
-Comoros: Capital Moroni · 172nd largest country · Arabic and French · Comorian franc · island nation.
+Small, hilly and fertile land can hold a lot of people, but it leaves little room to spare.
 
-Seychelles: Capital Victoria · 183rd largest country · Seychellois Creole and English · Seychellois rupee · island nation. Africa's smallest country by population, a chain of 115 Indian Ocean islands.
+Example: Rwanda had about 14.1 million people in 2025 on 26,338 km², about half the size of Nova Scotia. Its density is 14,100,000 ÷ 26,338, or about 535 people per km², one of the highest in Africa. Nova Scotia has about 20. Almost every hillside in Rwanda is farmed, often in terraces.
 
-## In context
+## Watch out for
 
-Biggest to smallest: Eritrea, Burundi, Rwanda, Djibouti, Mauritius, Comoros and Seychelles.
+The dodo did not die out in the distant past. Dutch sailors first recorded it on Mauritius in 1598, the last widely accepted sighting was in 1662, and it was probably gone by about 1700. Hunting and the rats, pigs and monkeys that ships brought ended it within a century.
 
 ## Questions
 
 Type: short
-Q: Which country's flag is this?
-Flag: er
-A: Eritrea
-Choices: Sudan ; Ethiopia ; Djibouti
-Why: That's the flag of Eritrea, in Eastern Africa; its capital is Asmara.
+Q: On which island country did the dodo live?
+A: Mauritius
+Choices: Seychelles ; Madagascar ; The Comoros
+Why: It was probably extinct by about 1700, within a century of being recorded.
+
+Type: short
+Q: Which country, at the mouth of the Red Sea, hosts military bases of the US, France, Japan, Italy and China?
+A: Djibouti
+Choices: Eritrea ; Somalia ; Yemen
+Why: It sits on the Bab-el-Mandeb strait, the southern entrance to the Red Sea.
+
+Type: short
+Q: Which country is called the "Land of a Thousand Hills"?
+A: Rwanda
+Choices: Burundi ; Eritrea ; Uganda
+Why: It is also home to about a third of the world's mountain gorillas.
+
+Type: short
+Q: What is the lowest point in Africa?
+A: Lake Assal
+Also: Lake Assal in Djibouti
+Choices: The Qattara Depression ; Lake Victoria ; Lake Tanganyika
+Why: It is about 155 m below sea level, in Djibouti.
 
 Type: short
 Q: What is the capital of Eritrea?
 A: Asmara
-Choices: Maputo ; Kigali ; Lusaka
-Why: Asmara is the capital of Eritrea, in Eastern Africa. Eritrea borders Djibouti, Ethiopia and Sudan.
+Choices: Djibouti City ; Addis Ababa ; Kigali
+Why: Asmara is famous for its Italian-era modernist architecture.
 
 Type: short
-Q: Which country's flag is this?
-Flag: bi
-A: Burundi
-Choices: Tanzania ; Rwanda ; Malawi
-Why: That's the flag of Burundi, in Eastern Africa; its capital is Gitega.
-
-Type: short
-Q: What is the capital of Burundi?
-A: Gitega
-Choices: Moroni ; Dodoma ; Addis Ababa
-Why: Gitega is the capital of Burundi, in Eastern Africa. Burundi is landlocked, with no coastline, and borders the Democratic Republic of the Congo, Rwanda and Tanzania.
-
-Type: short
-Q: Which country's flag is this?
-Flag: rw
-A: Rwanda
-Choices: Tanzania ; Uganda ; Burundi
-Why: That's the flag of Rwanda, in Eastern Africa; its capital is Kigali.
-
-Type: short
-Q: What is the capital of Rwanda?
-A: Kigali
-Choices: Gitega ; Mogadishu ; Maputo
-Why: Kigali is the capital of Rwanda, in Eastern Africa. Rwanda is landlocked, with no coastline, and borders Burundi, the Democratic Republic of the Congo, Tanzania and Uganda.
-
-Type: short
-Q: Which country's flag is this?
-Flag: dj
-A: Djibouti
-Choices: Ethiopia ; Somalia ; Eritrea
-Why: That's the flag of Djibouti, in Eastern Africa; its capital is Djibouti.
-
-Type: short
-Q: What is the capital of Djibouti?
-A: Djibouti
-Choices: Antananarivo ; Lusaka ; Mogadishu
-Why: Djibouti is the capital of Djibouti, in Eastern Africa. Djibouti borders Eritrea, Ethiopia and Somalia.
-
-Type: short
-Q: Which country's flag is this?
-Flag: mu
-A: Mauritius
-Choices: Burundi ; Mozambique ; Kenya
-Why: That's the flag of Mauritius, in Eastern Africa; its capital is Port Louis.
-
-Type: short
-Q: What is the capital of Mauritius?
-A: Port Louis
-Choices: Gitega ; Antananarivo ; Asmara
-Why: Port Louis is the capital of Mauritius, in Eastern Africa. Mauritius shares no land border with any country; it is surrounded by sea.
-
-Type: short
-Q: Which country's flag is this?
-Flag: km
-A: Comoros
-Choices: Somalia ; Mauritius ; Malawi
-Why: That's the flag of Comoros, in Eastern Africa; its capital is Moroni.
-
-Type: short
-Q: What is the capital of Comoros?
-A: Moroni
-Choices: Lusaka ; Djibouti ; Antananarivo
-Why: Moroni is the capital of Comoros, in Eastern Africa. Comoros is an island nation, with no land borders.
-
-Type: short
-Q: Which country's flag is this?
-Flag: sc
+Q: Which African country has the smallest population?
 A: Seychelles
-Choices: Uganda ; Somalia ; Kenya
-Why: That's the flag of Seychelles, in Eastern Africa; its capital is Victoria.
+Choices: Mauritius ; The Comoros ; Djibouti
+Why: It has about 124,000 people on 115 islands.
 
 Type: short
-Q: What is the capital of Seychelles?
-A: Victoria
-Choices: Nairobi ; Lilongwe ; Lusaka
-Why: Victoria is the capital of Seychelles, in Eastern Africa. Seychelles is an island nation, with no land borders.
+Q: About how many people per km² live in Rwanda?
+A: About 535
+Also: 535 ; about 500 ; over 500
+Choices: About 50 ; About 150 ; About 5,000
+Why: About 14.1 million people share 26,338 km².
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Eritrea
-A: Eritrea
-Choices: Djibouti ; Sudan ; Ethiopia
-Why: Eritrea borders Djibouti, Ethiopia and Sudan.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Burundi
-A: Burundi
-Choices: Tanzania ; Rwanda ; Comoros
-Why: Burundi is landlocked, with no coastline, and borders the Democratic Republic of the Congo, Rwanda and Tanzania.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Rwanda
-A: Rwanda
-Choices: Tanzania ; Burundi ; Uganda
-Why: Rwanda is landlocked, with no coastline, and borders Burundi, the Democratic Republic of the Congo, Tanzania and Uganda.
-
-Type: order
-Q: Put these countries in order from largest to smallest by area.
-Items: Eritrea ; Burundi ; Rwanda ; Djibouti ; Mauritius ; Comoros ; Seychelles
-Why: Eritrea: 117,600 km². Burundi: 27,834 km². Rwanda: 26,338 km². Djibouti: 23,200 km². Mauritius: 2,040 km². Comoros: 1,862 km². Seychelles: 452 km².
-
-Type: explain
-Q: Describe where Eritrea is and one thing that makes it distinctive.
-Model: Eritrea borders Djibouti, Ethiopia and Sudan. Its capital is Asmara. Red triangle with green and blue triangles and a gold olive wreath.
+Q: Which city became Burundi's political capital in 2019?
+A: Gitega
+Choices: Bujumbura ; Kigali ; Moroni
+Why: Bujumbura, on Lake Tanganyika, is still its biggest city.

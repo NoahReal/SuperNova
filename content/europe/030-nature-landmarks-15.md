@@ -4,6 +4,7 @@ title: Lines on the map: boundaries, time and the Iron Curtain
 unit: nature-landmarks
 visuals: photo:Lake District | map:Iceland | links
 builds_on: nature-landmarks-14
+sources: Prime meridian (Greenwich), Wikipedia => https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich) ;; Time in Spain, Wikipedia => https://en.wikipedia.org/wiki/Time_in_Spain ;; Iron Curtain, Wikipedia => https://en.wikipedia.org/wiki/Iron_Curtain ;; Bulgaria joins the euro, European Central Bank => https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html
 ---
 
 ## Why it matters
@@ -14,19 +15,21 @@ Some of Europe's most important features are lines: a meridian, a time zone, an 
 
 ## The basic idea
 
-Start with lines of measurement. The Prime Meridian, 0° longitude, runs through Greenwich in London, agreed internationally in 1884; every time zone on earth is counted from it. Most of continental Europe uses Central European Time, one hour ahead of Greenwich, from Spain to Poland. Spain is geographically in line with Britain but chose Central European Time in 1940, which is why its sunsets and dinners come so late.
+Start with lines of measurement. The Prime Meridian, 0 degrees longitude, runs through Greenwich in London, agreed internationally in 1884; time zones around the world are counted from it. Most of continental Europe uses Central European Time, one hour ahead of Greenwich, from Spain to Poland.
 
 Then geological lines. The Mid-Atlantic Ridge runs down the Atlantic floor where plates pull apart; Iceland sits on top of it. The Europe-Asia boundary is a convention, usually drawn along the Urals, the Ural River, the Caspian, the Caucasus and the Turkish straits.
 
 ## How it works
 
-The most famous line was political. In 1946 Winston Churchill said an Iron Curtain had descended across Europe, splitting the Soviet-dominated east from the democratic west. It ran from the Baltic to the Adriatic, with Berlin divided inside it, and fell in 1989.
+The most famous line was political. In 1946 Winston Churchill said an Iron Curtain had descended across Europe, splitting the Soviet-dominated east from the democratic west. It ran from the Baltic to the Adriatic, with Berlin divided inside it, and it fell in 1989.
 
-Today's lines are about cooperation. The eurozone is the group of EU countries using the euro; not all EU members have joined it. The Council of Europe, founded in 1949, is separate from the EU, covers 46 countries and runs the European Court of Human Rights.
+Today's lines are about cooperation. The eurozone is the group of EU countries using the euro: 21 of the 27 since Bulgaria joined on January 1, 2026. The Council of Europe, founded in 1949, is separate from the EU, has 46 member countries and runs the European Court of Human Rights.
 
-Alpine passes, like the Brenner between Austria and Italy or the Gotthard in Switzerland, have been the gateways between north and south since Roman times, now crossed by long rail tunnels.
+Example: Spain sits mostly west of the Prime Meridian, in line with Britain, so by geography it belongs on Greenwich time. But in 1940 Francisco Franco moved Spain's clocks forward one hour to match Germany, and they never moved back. Madrid lies at about 3.7 degrees west; the sun moves 15 degrees an hour, so solar noon in Madrid comes about 15 minutes after noon on Greenwich time (3.7 x 4 minutes). On Central European Time it comes about 1 hour 15 minutes after the clock says noon, and in summer about 2 hours 15 minutes after. That is a big reason Spanish lunches, dinners and sunsets come so late.
 
-Three wild places mark the edges: the Danube Delta in Romania, one of Europe's largest wetlands, where the river meets the Black Sea; the Camargue, the Rhône's delta in France, famous for white horses and pink flamingos; and the Lake District in north-west England, whose lakes and fells inspired the Romantic poets.
+Alpine passes, like the Brenner between Austria and Italy or the Gotthard in Switzerland, have been gateways between north and south since Roman times. The Gotthard Base Tunnel, opened in 2016, runs 57 km under the mountains.
+
+Three wild places mark the edges: the Danube Delta in Romania, one of Europe's largest wetlands; the Camargue, the Rhône delta in France, famous for white horses and pink flamingos; and the Lake District in northwest England, whose lakes and fells inspired the Romantic poets.
 
 ## Watch out for
 
@@ -34,38 +37,48 @@ Not every EU country uses the euro. The Council of Europe is not an EU body. Gre
 
 ## Questions
 
-Type: recall
-Q: Spain lies roughly in line with Britain, yet its clocks are an hour ahead. Why?
-A: Spain moved to Central European Time in 1940 and never switched back, so its clocks run ahead of its geography, making sunsets and meals late.
-Why: Franco aligned Spain's clocks with Germany's.
+Type: short
+Q: Through which place does the Prime Meridian run?
+A: Greenwich
+Also: Greenwich, London
+Choices: Paris ; Lisbon ; Edinburgh
+Why: It was agreed internationally in 1884.
 
 Type: short
-Q: Through which part of London does the Prime Meridian run?
-A: Greenwich.
-Why: It was adopted internationally in 1884.
-
-Type: order
-Q: Put these in order, earliest first.
-Items: The Prime Meridian is agreed at Greenwich ; Spain adopts Central European Time ; Churchill describes an Iron Curtain ; The Iron Curtain falls
-Why: 1884, 1940, 1946, 1989.
+Q: Who moved Spain's clocks onto Central European Time in 1940?
+A: Francisco Franco
+Also: Franco
+Choices: King Juan Carlos ; Napoleon ; Winston Churchill
+Why: He matched Germany's time, and Spain never changed back.
 
 Type: short
-Q: Which wetland forms where the Danube meets the Black Sea, in Romania?
-A: The Danube Delta.
+Q: Who said in 1946 that an Iron Curtain had descended across Europe?
+A: Winston Churchill
+Also: Churchill
+Choices: Franklin Roosevelt ; Charles de Gaulle ; Harry Truman
+Why: He gave the speech in Fulton, Missouri.
+
+Type: short
+Q: How many EU countries use the euro as of 2026?
+A: 21
+Choices: 19 ; 20 ; 27
+Why: Croatia made it 20 in 2023 and Bulgaria made it 21 in 2026.
+
+Type: short
+Q: Which wetland in Romania forms where a great river meets the Black Sea?
+A: The Danube Delta
 Also: Danube Delta
+Choices: The Camargue ; The Po Delta ; The Volga Delta
 Why: It is one of Europe's largest wetlands.
 
 Type: short
 Q: Which French delta is famous for white horses and pink flamingos?
-A: The Camargue.
+A: The Camargue
 Also: Camargue
-Why: It is the delta of the Rhône.
-
-Type: recall
-Q: A friend says the Council of Europe is the EU's government. Correct them.
-A: The Council of Europe is a separate organisation of 46 countries, founded in 1949, focused on human rights; it runs the European Court of Human Rights and is not part of the EU.
-Why: The names are confusingly similar to the EU's European Council and Council of the EU.
+Choices: The Danube Delta ; The Lake District ; The Wadden Sea
+Why: It is where the Rhône meets the Mediterranean.
 
 Type: explain
-Q: In two to four sentences of your own, explain how invisible lines like time zones and the Iron Curtain have shaped life in Europe.
-Model: Time zones decide when the sun sets on the clock, which is why Spanish evenings run late. The Iron Curtain split Europe into two political worlds for over forty years, shaping economies and freedoms on each side. Even today, lines like the eurozone's edge decide what money people use.
+Q: Why does the sun set so late in Spain compared with Portugal or Britain?
+Model: Spain lies mostly west of the Prime Meridian but has used Central European Time, one hour ahead of Greenwich, since 1940. Its clocks run well ahead of the sun, so sunset, and daily life with it, happens later by the clock than in neighbours on Greenwich time.
+Why: Time zones are political choices, not just geography.

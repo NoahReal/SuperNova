@@ -1,104 +1,80 @@
 ---
 id: language-models-modern-a-2
-title: Temperature, Hallucination and Retrieval-augmented generation…
+title: Temperature, hallucination, RAG and scaling
 unit: language-models-modern-a
 visuals: photo:Temperature | links
 builds_on: language-models-modern-a-1
 photo_from: neural-networks-deep-learning/language-models-modern-a-2
+sources: Softmax function, Wikipedia => https://en.wikipedia.org/wiki/Softmax_function ;; Retrieval-augmented generation, Wikipedia => https://en.wikipedia.org/wiki/Retrieval-augmented_generation ;; Neural scaling law, Wikipedia => https://en.wikipedia.org/wiki/Neural_scaling_law ;; Language Models are Few-Shot Learners, arXiv => https://arxiv.org/abs/2005.14165
 ---
 
 ## Why it matters
 
-In this lesson: Temperature, Hallucination, Retrieval-augmented generation (RAG), Scaling laws, In-context learning and Multimodal model.
+In this lesson: temperature, hallucination, retrieval-augmented generation (RAG), scaling laws, in-context learning and multimodal models.
+
+These ideas explain how a chatbot actually picks its words, why it sometimes makes things up, how companies make it answer from their own documents, and why labs keep building bigger models. They're the levers you can pull, or at least understand, every time you use one.
 
 ## The basic idea
 
-What does the temperature setting change? How random the model's word choices are.
+At each step a language model produces a score, called a logit, for every token in its vocabulary. Softmax turns those scores into probabilities, and the model samples one. **Temperature** changes how random that choice is: the logits are divided by the temperature before softmax. Low values sharpen the odds toward the top choice, giving repetitive but reliable text; high values flatten them, giving more creative but error-prone text.
 
-What is an AI hallucination? A fluent, confident output that is false or made up.
-
-What is RAG? Looking up relevant documents and putting them in the prompt so the model answers from them.
-
-What do neural scaling laws describe? Loss falls predictably as model size, data and compute grow together.
-
-What is in-context learning? A model picking up a task from examples in the prompt, without any weight updates.
-
-What is a multimodal model? A model that handles more than one kind of data, such as text, images and audio.
+**Hallucination** is fluent, confident output that is false or made up. The model generates statistically plausible text without checking it against any source of truth. **RAG** reduces this: a search step, often by embedding similarity, finds relevant documents and puts them into the prompt, so the model answers from fresh or private information. The answer is only as good as what the search finds.
 
 ## How it works
 
-Temperature: Logits are divided by the temperature before softmax: low values sharpen toward the top choice, high values flatten the odds.
+**Scaling laws** describe how loss falls predictably as model size, data and compute grow together, following power laws. That predictability lets labs forecast the gains from a bigger training run before paying for it, though each improvement costs far more compute, and high-quality text may run out.
 
-Hallucination: The model generates statistically plausible text without checking it against a source of truth.
+Scale also brought **in-context learning**: a model picks up a new task from examples in the prompt, with no weight updates at all. OpenAI's 2020 GPT-3 paper, "Language Models are Few-Shot Learners", showed that its 175-billion-parameter model could do this far better than smaller ones. It's limited by the context window and sensitive to how the examples are worded.
 
-Retrieval-augmented generation (RAG): A search step (often by embedding similarity) feeds fresh or private information into the context.
+**Multimodal models** handle text, images and audio by turning each kind of input into embeddings in a shared space that the transformer processes together. They're harder to train and evaluate, and an error in one kind of input can mislead the others.
 
-Scaling laws: The relationships follow power laws, which let labs forecast the gains from bigger training runs.
-
-In-context learning: Pretraining on varied text teaches the model to recognise patterns and continue them.
-
-Multimodal model: Each input type is turned into embeddings in a shared space that the transformer processes together.
+Example: Take three tokens with logits 2, 1 and 0. At temperature 1, softmax gives about 0.67, 0.24 and 0.09. At temperature 0.5, divide first to get 4, 2 and 0: e⁴ ≈ 54.6, e² ≈ 7.39 and e⁰ = 1, total 63.0, so the probabilities become about 0.87, 0.12 and 0.02. At temperature 2, the logits become 1, 0.5 and 0: e¹ ≈ 2.72, e^0.5 ≈ 1.65 and 1, total 5.37, giving about 0.51, 0.31 and 0.19. Same model, very different behaviour.
 
 ## Watch out for
 
-Temperature: Low temperature is repetitive but reliable; high temperature is creative but more error-prone.
-
-Hallucination: Reduced with retrieval (RAG), citations and verification, but not eliminated.
-
-Retrieval-augmented generation (RAG): Answers are only as good as what the retrieval finds.
-
-Scaling laws: Each improvement costs far more compute, and the high-quality data may run out.
-
-In-context learning: It's limited by the context window and can be sensitive to how the examples are worded.
-
-Multimodal model: It's harder to train and evaluate, and errors in one modality can mislead the others.
+RAG and citations reduce hallucination but don't eliminate it. A model can misread a retrieved passage, blend it with what it already "knows", or cite a real source for a claim the source doesn't make. Open the citation and check that it says what the answer claims.
 
 ## Questions
 
-Type: recall
-Q: What does the temperature setting change?
-A: How random the model's word choices are.
-Choices: Loss falls predictably as model size, data and compute grow together. ; Predicting the next token, given everything that came before it.
-Why: Logits are divided by the temperature before softmax: low values sharpen toward the top choice, high values flatten the odds. Low temperature is repetitive but reliable, high temperature is creative but more error-prone.
+Type: short
+Q: What does lowering the temperature do to a model's word choices?
+A: Makes them less random, favouring the top choice
+Choices: Makes them more random ; Makes the model run faster ; Lets the model read longer prompts
+Why: Dividing logits by a small number sharpens the probabilities toward the highest score.
 
-Type: recall
-Q: What is an AI hallucination?
-A: A fluent, confident output that is false or made up.
-Choices: A model picking up a task from examples in the prompt, without any weight updates. ; Loss falls predictably as model size, data and compute grow together.
-Why: The model generates statistically plausible text without checking it against a source of truth. Reduced with retrieval (RAG), citations and verification, but not eliminated.
+Type: short
+Q: With logits 2, 1 and 0 at temperature 0.5, about what probability does the top token get?
+A: About 0.87
+Also: 0.87 ; 87%
+Choices: About 0.67 ; About 0.51 ; About 0.99
+Why: The logits become 4, 2 and 0, and 54.6 ÷ 63.0 ≈ 0.87.
 
-Type: recall
-Q: What is RAG?
-A: Looking up relevant documents and putting them in the prompt so the model answers from them.
-Choices: A model that handles more than one kind of data, such as text, images and audio. ; How random the model's word choices are.
-Why: A search step (often by embedding similarity) feeds fresh or private information into the context. Answers are only as good as what the retrieval finds.
+Type: short
+Q: Why do language models hallucinate?
+A: They generate plausible text without checking it against a source of truth
+Choices: Their GPUs overheat ; Their temperature is always zero ; They read the internet live during every answer
+Why: The training goal rewards likely-sounding text, not verified facts.
 
-Type: recall
-Q: What do neural scaling laws describe?
-A: Loss falls predictably as model size, data and compute grow together.
-Choices: A model that handles more than one kind of data, such as text, images and audio. ; How random the model's word choices are.
-Why: The relationships follow power laws, which let labs forecast the gains from bigger training runs. Each improvement costs far more compute, and the high-quality data may run out.
+Type: short
+Q: What does the retrieval step in RAG usually rely on?
+A: Embedding similarity between the question and documents
+Also: embeddings ; search
+Choices: Random sampling of documents ; Retraining the whole model ; The model's temperature setting
+Why: Passages whose embeddings sit close to the question are put into the prompt.
 
-Type: recall
+Type: short
 Q: What is in-context learning?
-A: A model picking up a task from examples in the prompt, without any weight updates.
-Choices: A model that handles more than one kind of data, such as text, images and audio. ; A very large transformer trained on huge amounts of text to predict the next token.
-Why: Pretraining on varied text teaches the model to recognise patterns and continue them. It's limited by the context window and can be sensitive to how the examples are worded.
+A: Picking up a task from examples in the prompt without changing weights
+Choices: Retraining on a new data set ; Reading only the most recent sentence ; Learning from a teacher model's weights
+Why: GPT-3 showed that large models can follow patterns from a few examples in the prompt.
 
-Type: recall
-Q: What is a multimodal model?
-A: A model that handles more than one kind of data, such as text, images and audio.
-Choices: A very large transformer trained on huge amounts of text to predict the next token. ; Pretraining learns general knowledge from huge, broad data, fine-tuning adapts the model to a specific task or style with smaller, targeted data.
-Why: Each input type is turned into embeddings in a shared space that the transformer processes together. It's harder to train and evaluate, and errors in one modality can mislead the others.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Temperature, Hallucination, Retrieval-augmented generation (RAG), Scaling laws).
-Model: What does the temperature setting change? How random the model's word choices are. What is an AI hallucination? A fluent, confident output that is false or made up. What is RAG? Looking up relevant documents and putting them in the prompt so the model answers from them.
+Type: short
+Q: What makes scaling laws useful to AI labs?
+A: They let labs forecast gains from bigger training runs
+Choices: They guarantee models stop hallucinating ; They reduce the cost of electricity ; They remove the need for training data
+Why: Loss follows predictable power laws as size, data and compute grow.
 
 Type: explain
-Q: Compare Temperature and Hallucination. What is each one, and what is the key difference between them?
-Model: What does the temperature setting change? How random the model's word choices are. What is an AI hallucination? A fluent, confident output that is false or made up.
-
-Type: explain
-Q: Compare Retrieval-augmented generation (RAG) and Scaling laws. What is each one, and what is the key difference between them?
-Model: What is RAG? Looking up relevant documents and putting them in the prompt so the model answers from them. What do neural scaling laws describe? Loss falls predictably as model size, data and compute grow together.
+Q: Why would you set a low temperature for a chatbot that answers tax questions but a higher one for a poem generator?
+Model: Tax answers need the single most likely, consistent response, and low temperature keeps the model close to its top choices, cutting random errors. A poem benefits from surprising word choices, and higher temperature flattens the odds so less obvious words get picked, at the cost of more mistakes.
+Why: Temperature trades reliability for variety, so the right setting depends on the job.

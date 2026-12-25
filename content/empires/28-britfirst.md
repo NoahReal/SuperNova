@@ -6,57 +6,75 @@ unit: colonial
 visuals: photo:Jamestown Settlement | map:United States ; Jamaica ; Barbados ; Canada | links
 builds_on: dutch
 bridge: history/amrev
+sources: First British Empire, Wikipedia => https://en.wikipedia.org/wiki/First_British_Empire ;; History of Barbados, Wikipedia => https://en.wikipedia.org/wiki/History_of_Barbados ;; Navigation Acts, Wikipedia => https://en.wikipedia.org/wiki/Navigation_Acts ;; Royal Proclamation of 1763, Wikipedia => https://en.wikipedia.org/wiki/Royal_Proclamation_of_1763
 ---
 
 ## Why it matters
 
-Britain's first empire was built on Atlantic colonies, sugar and slavery. Losing the American colonies in 1783 turned it toward Asia and Africa, creating the much bigger empire that followed.
+In this lesson: Jamestown and tobacco, the Caribbean sugar islands, the Navigation Acts, the Seven Years' War and the loss of the thirteen colonies.
+
+Britain's first empire was an Atlantic empire built on tobacco, sugar and enslaved labour. Losing most of it in 1783 turned Britain toward India, Africa and the Pacific, and the Loyalists who fled north helped shape English Canada.
 
 ## The basic idea
 
-England founded Jamestown in Virginia in 1607 and settled Plymouth (1620), Massachusetts and other colonies along the North American coast. It took Caribbean islands such as Barbados (1627) and Jamaica (1655), which became immensely profitable sugar colonies.
+England founded Jamestown in Virginia in 1607, Plymouth in 1620 and a string of colonies along North America's Atlantic coast. In the Caribbean it settled Barbados in 1627 and took Jamaica from Spain in 1655. Most colonies began as ventures of chartered companies or wealthy proprietors, and many soon had elected assemblies of property owners.
 
 ## How it works
 
-Most colonies were founded by companies or proprietors with royal charters and ran their own elected assemblies. Under mercantilism, the Navigation Acts required colonial trade to go through English ships and ports. The Caribbean sugar islands, worked by enslaved Africans, were worth far more to Britain than the mainland colonies.
+Colonies had to pay their way, so they grew cash crops for Europe. In Virginia, John Rolfe began growing a sweeter tobacco around 1612, and it became the colony's money. The first recorded enslaved Africans arrived there in 1619. Early labour came mostly from indentured servants, poor Britons who worked for several years to pay their passage. As those workers became scarce and expensive, planters turned to enslaved Africans, who could be held for life, along with their children.
 
-## Going deeper
+Under mercantilism, Britain saw colonies as sources of raw materials and markets for British goods. The Navigation Acts, starting in 1651, required colonial trade to travel on English ships and pass through English ports.
 
-Britain beat France in the Seven Years' War (1756-1763), winning Canada and dominance in India. But the war's debts led Parliament to tax the American colonists, who protested 'no taxation without representation'. The thirteen colonies declared independence in 1776 and won it with French help in 1783.
+Example: Barbados switched from tobacco to sugar in the 1640s. Sugar needed gangs of workers to cut cane and boil it fast, so planters bought enslaved Africans in large numbers. By 1660 the island had about 27,000 Black people and 26,000 white people. By 1680, planters held 17 enslaved Africans for every indentured servant, and Barbados, an island of about 430 square kilometres, generated more trade than all the other English colonies combined.
 
-## In context
+## Watch out for
 
-Settlement pushed native Americans off their land through war, disease and treaties. Britain's Royal Proclamation of 1763 tried to limit settlement west of the Appalachians, angering colonists. Loyalists who fled the new United States helped settle Canada, which stayed British.
+Don't picture the first empire as mainly about the thirteen colonies. To Britain, the small sugar islands were often worth more than the mainland. Settlement also pushed Indigenous nations off their lands through war, disease and treaties. Britain beat France in the Seven Years' War (1756-1763), winning Canada. Its Royal Proclamation of 1763 tried to limit settlement west of the Appalachians and recognised Indigenous land rights, which angered settlers. War debts led Parliament to tax the colonists, who protested "no taxation without representation". The thirteen colonies declared independence in 1776 and won it, with French help, in 1783.
 
 ## Questions
+
 Type: short
-Q: What was the first permanent English settlement in America, in 1607?
+Q: What was England's first lasting colony in North America, founded in 1607?
 A: Jamestown
-Also: Jamestown, Virginia
-Choices: Plymouth ; Boston
-Why: The Virginia Company founded Jamestown, which survived through tobacco farming.
+Also: Virginia
+Choices: Plymouth ; Quebec ; New Amsterdam
+Why: Jamestown survived early starvation and became rich from tobacco.
 
 Type: short
-Q: Which colonies were most valuable to Britain in the 1700s?
-A: The Caribbean sugar islands
-Also: sugar islands ; the Caribbean
-Choices: New England ; Canada
-Why: Sugar from Jamaica and Barbados, produced by enslaved people, earned more than the mainland colonies.
+Q: Which crop made Virginia profitable?
+A: Tobacco
+Choices: Sugar ; Cotton ; Coffee
+Why: John Rolfe's tobacco, grown from about 1612, became the colony's main export.
 
 Type: short
-Q: Which war of 1756-1763 left Britain dominant in North America and India?
-A: The Seven Years' War
-Also: Seven Years War ; the French and Indian War
-Choices: The Hundred Years' War ; The War of 1812
-Why: Britain took Canada from France, but the war's debt led to taxes that angered the colonists.
+Q: Who were indentured servants?
+A: Workers who served for several years to pay for their passage
+Also: contract workers
+Choices: Enslaved Africans held for life ; Royal governors' guards ; Indigenous traders
+Why: Planters later shifted to enslaved Africans, who could be held for life with their children.
 
-Type: recall
-Q: What did "no taxation without representation" mean?
-A: Colonists objected to being taxed by a Parliament where they had no members
-Also: no seats in Parliament
-Choices: Colonists refused all taxes ; Britain refused to tax the colonies
-Why: Colonists argued only their own assemblies could tax them.
+Type: short
+Q: What did the Navigation Acts require?
+A: That colonial trade go on English ships and through English ports
+Also: trade only with England
+Choices: That colonists elect members of Parliament ; That colonies stop growing tobacco ; That slavery be banned at sea
+Why: Under mercantilism, colonies existed to enrich the mother country.
+
+Type: short
+Q: By 1680, how many enslaved Africans were there in Barbados for every indentured servant?
+A: About 17
+Also: 17
+Choices: About 2 ; About 5 ; About 100
+Why: Sugar's demand for labour made Barbados a slave society within a few decades.
+
+Type: short
+Q: What did the Royal Proclamation of 1763 try to do?
+A: Limit settlement west of the Appalachians
+Also: protect Indigenous lands
+Choices: Tax tea in the colonies ; End the slave trade ; Give Canada to France
+Why: It recognised Indigenous land rights, and it is still named in Canada's Charter of Rights and Freedoms.
 
 Type: explain
-Q: In two to four sentences of your own: britain's first empire: America and the Caribbean. What was it, and why does it matter?
-Model: England founded Jamestown in Virginia in 1607 and settled Plymouth (1620), Massachusetts and other colonies along the North American coast. It took Caribbean islands such as Barbados (1627) and Jamaica (1655), which became immensely profitable sugar colonies. Britain's first empire was built on Atlantic colonies, sugar and slavery.
+Q: Why did Britain's first empire in America and the Caribbean depend on sugar, tobacco and slavery?
+Model: Colonies had to make money, and sugar and tobacco were the crops that sold best in Europe. Both needed huge amounts of hard labour, and when indentured servants grew scarce, planters bought enslaved Africans who could be forced to work for life. Under the Navigation Acts these crops flowed through British ports, so the empire's profits rested on slavery, especially in the Caribbean.
+Why: Good answers link the cash crops to the labour they demanded and to how Britain profited.

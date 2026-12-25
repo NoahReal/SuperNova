@@ -1,77 +1,78 @@
 ---
 id: symbols-flags-3
-title: Peace sign, Caduceus vs Rod of Asclepius and Scales of justice
+title: Peace signs, snakes on staffs and other symbols with meaning
 unit: symbols-flags
 visuals: photo:Peace symbols | links
 builds_on: symbols-flags-2
+sources: Peace symbols, Wikipedia => https://en.wikipedia.org/wiki/Peace_symbols ;; Caduceus as a symbol of medicine, Wikipedia => https://en.wikipedia.org/wiki/Caduceus_as_a_symbol_of_medicine ;; Lady Justice, Wikipedia => https://en.wikipedia.org/wiki/Lady_Justice ;; Medicine wheel, Wikipedia => https://en.wikipedia.org/wiki/Medicine_wheel
 ---
 
 ## Why it matters
 
-In this lesson: Peace sign, Caduceus vs Rod of Asclepius, Scales of justice, Yin-yang, Om, Cross, crescent and star, Star of David and Medicine wheel.
+In this lesson: the peace sign, the caduceus and the Rod of Asclepius, the scales of justice, yin and yang, Om, major religious symbols and the medicine wheel.
+
+You see these symbols on ambulances, courthouses, jewellery and protest signs. Each has a specific origin, and a few are often used in the wrong place. Knowing the story helps you read them correctly and respectfully.
 
 ## The basic idea
 
-Peace sign: Designed in 1958 for nuclear disarmament (semaphore N and D).
+A symbol packs an idea into a shape, and its meaning comes from the people who made and use it.
 
-Caduceus vs Rod of Asclepius: The single-snake rod is the true medical symbol.
+The peace sign was designed in 1958 by British artist Gerald Holtom for the Campaign for Nuclear Disarmament. It combines the flag-semaphore signals for N and D, for "nuclear disarmament", inside a circle. The scales of justice stand for weighing evidence fairly; Lady Justice often holds them along with a sword, and since the 1500s she is often shown blindfolded to mean that justice does not favour anyone. Yin and yang, from Chinese philosophy, shows two opposite but connected forces, dark and light, each holding a small dot of the other.
 
-Scales of justice: Fairness and balance; Lady Justice is often blindfolded.
+Religious symbols identify traditions. The cross is the main symbol of Christianity, and the Star of David is widely used for Judaism. The crescent and star is often associated with Islam, though it began as an Ottoman emblem and some Muslims do not treat it as a religious symbol. Om is a sacred sound and symbol in Hinduism, and it is also used in Buddhism, Jainism and Sikhism. The medicine wheel, used by many Indigenous peoples of the Plains, is a circle divided into four parts that can represent the four directions, the seasons and the balance of body, mind, emotion and spirit; colours and teachings vary by nation.
 
-Yin-yang: Balance of opposites.
+## How it works
 
-## More to know
+Example: Two snakes or one? The Rod of Asclepius, a staff with a single snake, belongs to the Greek god of healing and is the traditional symbol of medicine. The World Health Organization's logo uses it. The caduceus, a winged staff with two snakes, belongs to Hermes, messenger of the gods and patron of trade and travellers. In 1902 the US Army Medical Department adopted the caduceus, and many American medical groups copied it. A study of US health organizations in the 1990s found that commercial groups used the caduceus far more often than professional ones did.
 
-Om: Hinduism/Buddhism.
+## Watch out for
 
-Which symbols & flag fits this description: Christianity, Islam, Judaism. Cross, crescent and star, Star of David.
-
-Medicine wheel: Four directions and balance in many Indigenous traditions.
+The caduceus is not the true medical symbol. If you see two snakes and wings, it is Hermes' staff, linked to commerce. The single snake on a plain staff is the Rod of Asclepius. When a symbol is sacred to a community, like Om or the medicine wheel, describe it with its own meaning rather than treating it as decoration.
 
 ## Questions
 
 Type: short
-Q: Designed in 1958 for nuclear disarmament (semaphore N and D). Which symbol or flag is this?
-A: Peace sign
-Choices: Red star and hammer and sickle ; Tricolore
+Q: The peace sign was designed in 1958 for which cause?
+A: Nuclear disarmament
+Also: the Campaign for Nuclear Disarmament ; banning nuclear weapons
+Choices: Ending the Vietnam War ; Civil rights ; Protecting the environment
+Why: Gerald Holtom designed it for Britain's Campaign for Nuclear Disarmament.
 
 Type: short
-Q: The single-snake rod is the true medical symbol. Which symbol or flag is this?
-A: Caduceus vs Rod of Asclepius
-Choices: Peace sign ; Canadian flag colours
+Q: Which two semaphore letters make up the peace sign?
+A: N and D
+Also: N, D
+Choices: P and S ; N and W ; C and D
+Why: N and D stand for "nuclear disarmament".
 
 Type: short
-Q: Fairness and balance, Lady Justice is often blindfolded. Which symbol or flag is this?
-A: Scales of justice
-Choices: Rising sun ; Bald eagle
+Q: How many snakes are on the Rod of Asclepius?
+A: One
+Also: 1 ; a single snake
+Choices: Two ; Three ; None
+Why: The single-snake rod is the traditional symbol of medicine; the caduceus has two.
 
 Type: short
-Q: Balance of opposites. Which symbol or flag is this?
-A: Yin-yang
-Choices: Stars and Stripes ; Canadian flag colours
+Q: Which Greek god carried the caduceus?
+A: Hermes
+Choices: Asclepius ; Apollo ; Zeus
+Why: Hermes was the messenger god and patron of trade and travellers.
 
 Type: short
-Q: Hinduism/Buddhism. Which symbol or flag is this?
-A: Om
-Choices: Medicine wheel ; Peace sign
-
-Type: recall
-Q: Christianity, Islam, Judaism. Which symbol or flag is this?
-A: Cross, crescent and star, Star of David
+Q: What does Lady Justice's blindfold mean?
+A: Justice is impartial
+Also: fairness ; justice does not favour anyone ; impartiality
+Choices: Justice is secret ; Justice is slow ; Justice is blind to the law
+Why: The blindfold shows that judgment should not depend on who stands before the court.
 
 Type: short
-Q: Four directions and balance in many Indigenous traditions. Which symbol or flag is this?
-A: Medicine wheel
-Choices: Peace sign ; Red star and hammer and sickle
+Q: Yin and yang comes from which tradition?
+A: Chinese philosophy
+Also: Taoism ; Daoism ; China
+Choices: Japanese Shinto ; Indian Hinduism ; Greek philosophy
+Why: It shows connected opposites, each containing a seed of the other.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Peace sign, Caduceus vs Rod of Asclepius, Scales of justice, Yin-yang).
-Model: Peace sign: Designed in 1958 for nuclear disarmament (semaphore N and D). Caduceus vs Rod of Asclepius: The single-snake rod is the true medical symbol. Scales of justice: Fairness and balance, Lady Justice is often blindfolded.
-
-Type: explain
-Q: Compare Peace sign and Caduceus vs Rod of Asclepius. What is each one, and what is the key difference between them?
-Model: Peace sign: Designed in 1958 for nuclear disarmament (semaphore N and D). Caduceus vs Rod of Asclepius: The single-snake rod is the true medical symbol.
-
-Type: explain
-Q: Compare Scales of justice and Yin-yang. What is each one, and what is the key difference between them?
-Model: Scales of justice: Fairness and balance, Lady Justice is often blindfolded. Yin-yang: Balance of opposites.
+Q: Why do many people say the caduceus is the wrong symbol for medicine?
+Model: The caduceus, with two snakes and wings, belongs to Hermes, the god of messengers and trade, not healing. The traditional medical symbol is the Rod of Asclepius, the Greek god of medicine, which has a single snake. The mix-up spread after the US Army Medical Department adopted the caduceus in 1902.
+Why: Mixing up the two shows how a symbol can spread by habit rather than meaning.

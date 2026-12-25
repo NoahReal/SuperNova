@@ -4,54 +4,89 @@ title: Monopoly and market power
 unit: firms
 visuals: cmap:Monopoly ; Barriers to entry ; Market power ; Antitrust ; Natural monopoly
 builds_on: competition
+sources: Monopoly, Wikipedia => https://en.wikipedia.org/wiki/Monopoly ;; Standard Oil Co. of New Jersey v. United States, Wikipedia => https://en.wikipedia.org/wiki/Standard_Oil_Co._of_New_Jersey_v._United_States ;; Natural monopoly, Wikipedia => https://en.wikipedia.org/wiki/Natural_monopoly
 ---
 
 ## Why it matters
 
-When one firm controls a market, prices go up and choice goes down. Understanding monopoly explains antitrust cases against tech giants, regulated utilities and why patents exist.
+In this lesson: monopoly, barriers to entry, natural monopoly, deadweight loss and the breakup of Standard Oil.
+
+When one firm controls a market, prices tend to go up and choice goes down. Understanding monopoly explains competition cases against tech giants, why your power company is regulated and why drug patents exist.
 
 ## The basic idea
 
-A monopoly is a market with a single seller and no close substitutes. Unlike a competitive firm, a monopolist is a price maker: it can raise prices by selling less.
+A **monopoly** is a market with a single seller of a product that has no close substitutes. Unlike a competitive firm, a monopolist is a **price maker**: it can raise its price, accepting that it will sell less.
 
-A monopoly typically charges more and sells less than a competitive market would, creating deadweight loss.
+To maximize profit, a monopolist produces where marginal revenue equals marginal cost, then charges the highest price buyers will pay for that amount. The result is a higher price and a smaller quantity than a competitive market would give.
 
 ## How it works
 
-Monopolies survive behind barriers to entry: control of a key resource, legal protection like patents and licences, huge economies of scale, or network effects where a product is more valuable the more people use it.
+A worked case shows the cost to society. Suppose demand is P = 100 minus Q, and each unit costs $20 to make. A competitive market would sell 80 units at $20. A monopolist's marginal revenue is 100 minus 2Q, which equals $20 at 40 units, so it sells 40 units at $60 and earns $1,600 of profit. The 40 units that buyers valued above $20 but never get form a triangle of deadweight loss: one half times 40 times $40, or $800.
 
-A natural monopoly arises when one firm can supply the whole market more cheaply than several could, like water pipes or power lines. These are usually regulated or publicly owned rather than broken up.
+Monopolies survive behind **barriers to entry**: control of a key resource, legal protection such as patents and licences, large economies of scale, or **network effects**, where a product is worth more the more people use it.
 
-## A real example
+A **natural monopoly** arises when one firm can supply the whole market more cheaply than several could, as with water pipes or power lines. These are usually regulated or publicly owned rather than broken up.
 
-Patents give a drug company a temporary monopoly, typically 20 years, on a new medicine. That lets it charge high prices to recover research costs, which encourages innovation, but makes the drug expensive until cheaper generic copies arrive when the patent expires.
+Example: Standard Oil. John D. Rockefeller's Standard Oil grew by buying rivals and winning secret discounts from railways, and by about 1880 it controlled roughly 90 percent of oil refining in the United States. In 1911, the U.S. Supreme Court ruled that it had illegally monopolized the industry under the Sherman Antitrust Act of 1890, and ordered it broken into 34 separate companies. Some later became Exxon, Mobil and Chevron. Historians still debate the case: critics of Rockefeller point to his tactics against rivals, while defenders note that kerosene prices fell sharply as Standard grew, because it was so efficient.
+
+That debate continues today. One school, linked to economists at the University of Chicago, argues that competition law should act only when consumers are harmed through higher prices. Another, sometimes called the "neo-Brandeis" school, argues that sheer size and control over markets can harm workers, suppliers and new rivals even when prices look low.
 
 ## Watch out for
 
-A big firm is not automatically a monopoly. What matters is whether customers have real alternatives. Competition laws, called antitrust in the US, target abuse of market power rather than size alone.
+A big firm is not automatically a monopoly. What matters is whether customers have real alternatives. Competition laws, called antitrust laws in the United States, target the abuse of market power rather than size alone.
+
 ## Questions
 
-Type: recall
-Q: Why are water pipes and electricity lines usually natural monopolies?
-A: One network can supply the whole area far more cheaply than several competing networks, because the fixed costs are huge.
-Why: Duplicate networks would waste resources.
-
-Type: recall
-Q: What is a network effect?
-A: When a product becomes more valuable the more people use it, like a social network or messaging app.
-Why: Network effects can lock in a dominant firm.
-
-Type: recall
-Q: Why do governments grant patents, even though they create monopolies?
-A: To reward and encourage innovation by letting inventors earn back their research costs for a limited time.
-Why: Patents trade temporary high prices for new inventions.
+Type: short
+Q: What makes a market a monopoly?
+A: A single seller with no close substitutes
+Also: one seller
+Choices: A few large sellers ; Many sellers of identical goods ; A single buyer
+Why: With no close substitutes, buyers cannot easily go elsewhere.
 
 Type: short
-Q: Compared with a competitive market, does a monopoly usually charge more or less, and sell more or less?
-A: It charges more and sells less.
-Also: charges more and sells less
-Why: That creates deadweight loss.
+Q: How does a monopolist choose how much to produce?
+A: Where marginal revenue equals marginal cost
+Also: MR = MC
+Choices: Where price equals marginal cost ; As much as possible ; Where average cost is lowest
+Why: That output maximizes profit, and the price is then set from demand.
+
+Type: short
+Q: Demand is P = 100 minus Q and marginal cost is $20. What price does the monopolist charge?
+A: $60
+Also: 60
+Choices: $20 ; $40 ; $80
+Why: Marginal revenue of 100 minus 2Q equals 20 at 40 units, and P = 100 minus 40.
+
+Type: short
+Q: Which of these is a natural monopoly?
+A: A city's water pipes
+Also: water system
+Choices: A pizza restaurant ; A clothing store ; A wheat farm
+Why: One network of pipes can serve everyone more cheaply than several competing ones.
+
+Type: short
+Q: What barrier to entry does a messaging app with millions of users enjoy?
+A: Network effects
+Also: network effect
+Choices: A patent ; Control of a natural resource ; Diminishing returns
+Why: The app is more useful the more people already use it.
+
+Type: short
+Q: Into how many companies was Standard Oil broken up in 1911?
+A: 34
+Also: thirty-four
+Choices: 2 ; 7 ; 100
+Why: The Supreme Court ordered the split under the Sherman Antitrust Act.
+
+Type: short
+Q: Why does monopoly create deadweight loss?
+A: It sells less than the efficient amount, so some valuable trades never happen
+Also: lower output ; lost trades
+Choices: It pays too much in taxes ; It produces more than buyers want ; Its costs are always higher
+Why: Buyers who value the good above its cost are priced out.
 
 Type: explain
-Q: In two to four sentences of your own, explain monopoly and market power, with an example from everyday life.
-Model: A monopoly is a market with a single seller and no close substitutes. Unlike a competitive firm, a monopolist is a price maker: it can raise prices by selling less.
+Q: Why do competition-law experts disagree about how to treat a giant firm with low prices?
+Model: One view holds that antitrust should act only when consumers are harmed, usually through higher prices, so a giant with low prices is fine. Another view argues that great size can still hurt workers, suppliers and would-be rivals, and can reduce innovation, even when prices look low. The two views lead to very different decisions about tech giants.
+Why: The Chicago and neo-Brandeis schools measure harm in different ways.

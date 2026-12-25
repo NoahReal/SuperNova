@@ -3,58 +3,79 @@ id: deep-dive-more-region-1
 title: Energy and rain: the Gulf, Indonesia and monsoon Asia
 unit: deep-dive-more-region
 visuals: photo:Himalayas | map:Indonesia ; Australia ; India | links
+sources: Nickel, Mineral Commodity Summaries 2025, U.S. Geological Survey => https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-nickel.pdf ;; Amid regional conflict, the Strait of Hormuz remains critical oil chokepoint, U.S. Energy Information Administration => https://www.eia.gov/TODAYinEnergy/detail.php?id=65504 ;; Strait of Hormuz, Wikipedia => https://en.wikipedia.org/wiki/Strait_of_Hormuz ;; Indonesia, Wikipedia => https://en.wikipedia.org/wiki/Indonesia
 ---
 
 ## Why it matters
 
 In this lesson: Himalayas, Strait of Hormuz, Persian Gulf states, Indonesia, Great Barrier Reef and Monsoon Asia.
 
-This lesson follows energy and water, the two flows that power Asia. Oil from the Persian Gulf runs the world's engines; monsoon rain and Himalayan snow feed its fields. Both are under strain.
+The fuel in a car, the battery in an electric one and the rice on a dinner plate all trace back to the places in this lesson. They also show the two sides of energy: the wealth it creates, and the warming climate that now threatens glaciers, monsoon rains and coral reefs.
 
 ## The basic idea
 
-Most of the Gulf's oil leaves through one narrow passage. The Strait of Hormuz, between Iran and Oman, is only about 39 km wide at its narrowest; about a fifth of the world's oil passes through it, along with much of Qatar's liquefied gas. Iran has repeatedly threatened to close it during confrontations with the West. The Gulf states have built pipelines to bypass it, but it remains the world's most important oil chokepoint.
+Energy wealth depends on geography, and so does the damage from burning it.
 
-The Persian Gulf states have used their oil wealth differently. The UAE turned Dubai into a trade, aviation and tourism hub. Qatar built a giant gas industry and hosted the 2022 football World Cup. Saudi Arabia is spending heavily to diversify its economy before oil demand falls.
+Most of the Persian Gulf's oil leaves through one passage. The Strait of Hormuz, between Iran and Oman, is about 39 km wide at its narrowest. In 2024 about 20 million barrels of oil a day went through it, roughly a fifth of world use, along with about a fifth of the world's liquefied natural gas trade, mostly from Qatar. Saudi Arabia and the UAE have built pipelines to bypass it, but they carry only part of the flow.
+
+The Gulf states have used that wealth in different ways. The UAE made Dubai a hub for trade, flights and tourism. Qatar built a giant gas industry and hosted the 2022 men's football World Cup. Saudi Arabia is spending heavily to grow tourism and industry before oil demand falls.
+
+Indonesia is Southeast Asia's largest economy and the country with the most Muslims in the world. It exports coal and palm oil, and clearing rainforest for plantations and mines is a major environmental worry.
 
 ## How it works
 
-Indonesia is the largest economy in Southeast Asia and the world's largest Muslim-majority country. It is a major exporter of coal and palm oil and holds the world's largest reserves of nickel, needed for electric car batteries; clearing rainforest for palm oil and mines has been a major environmental problem.
+The same warming that comes from burning fossil fuels hits monsoon Asia twice. It makes the summer monsoon rains more erratic, and it shrinks the Himalayan glaciers that feed rivers in the dry season. At sea, warmer water causes more frequent mass bleaching on the Great Barrier Reef.
 
-Monsoon Asia relies on two water sources: summer monsoon rains and meltwater from the Himalayas. Climate change threatens both, making the monsoon more erratic and shrinking glaciers. The Great Barrier Reef shows the same warming at sea, with mass bleaching events becoming more frequent.
+Example: Indonesia now dominates nickel, a metal used in many electric-car batteries. The U.S. Geological Survey estimates the world mined about 3.7 million tonnes of nickel in 2024, and Indonesia mined about 2.2 million tonnes. Work it out: 2.2 / 3.7 = about 0.59, so nearly 60% of the world's nickel came from one country. Indonesia also has the world's largest reserves. It banned exports of raw nickel ore in 2020 to make companies build smelters at home.
 
 ## Watch out for
 
-The Strait of Hormuz is the exit of the Persian Gulf, not the Red Sea. Indonesia, not a Middle Eastern country, has the world's largest Muslim population. Palm oil is in a huge range of foods and cosmetics.
+Don't assume the largest Muslim countries are in the Middle East. Indonesia has the most Muslims, followed by Pakistan and India. And the Strait of Hormuz is the exit of the Persian Gulf, not the Red Sea; the Red Sea's southern gate is Bab-el-Mandeb.
 
 ## Questions
 
-Type: recall
-Q: Why does any threat to close the Strait of Hormuz move world oil prices?
-A: About a fifth of the world's oil passes through it, and there are few alternative routes, so a closure would cut supply sharply.
-Why: Iran borders the strait.
+Type: short
+Q: Which two countries face each other across the Strait of Hormuz?
+A: Iran and Oman
+Also: Oman and Iran
+Choices: Saudi Arabia and Iran ; Iraq and Kuwait ; Qatar and Bahrain
+Why: Oman's Musandam Peninsula juts out to form the strait's southern side.
 
 Type: short
-Q: Which country has the world's largest Muslim population?
-A: Indonesia.
-Why: Around 240 million Indonesians are Muslim.
+Q: Roughly what share of the world's oil use passed through the Strait of Hormuz in 2024?
+A: About a fifth
+Also: 20% ; one fifth
+Choices: About 2% ; About half ; About three quarters
+Why: About 20 million barrels a day went through it.
 
 Type: short
-Q: Which metal, needed for electric car batteries, does Indonesia hold the world's largest reserves of?
-A: Nickel.
-Why: Indonesia has built smelters to process it at home.
-
-Type: recall
-Q: How does climate change threaten water supplies in monsoon Asia?
-A: It makes monsoon rains more erratic and shrinks Himalayan glaciers that feed rivers in the dry season.
-Why: Billions depend on both sources.
+Q: Which Gulf country hosted the 2022 men's football World Cup?
+A: Qatar
+Choices: Saudi Arabia ; The United Arab Emirates ; Kuwait
+Why: Qatar's gas wealth paid for new stadiums and transport.
 
 Type: short
-Q: Why have Gulf states like Saudi Arabia and the UAE invested heavily outside oil?
-A: To diversify their economies before world demand for oil declines.
-Also: to diversify ; to prepare for the end of oil
-Why: Dubai became a hub for trade, flights and tourism.
+Q: If the world mined 3.7 million tonnes of nickel in 2024 and Indonesia mined 2.2 million, what was Indonesia's share?
+A: About 60%
+Also: 59% ; about 59% ; 60%
+Choices: About 6% ; About 25% ; About 90%
+Why: 2.2 divided by 3.7 is about 0.59.
 
-Type: explain
-Q: In two to four sentences of your own, explain how energy and water connect the countries in this lesson.
-Model: Gulf oil flows through the Strait of Hormuz to power Asia's economies. Asia's farms depend on monsoon rain and Himalayan meltwater, both threatened by a warming climate. Burning fossil fuels drives that warming, so the two flows are linked.
+Type: short
+Q: Which country has the largest Muslim population in the world?
+A: Indonesia
+Choices: Saudi Arabia ; Egypt ; Iran
+Why: Indonesia has more Muslims than any Middle Eastern country.
+
+Type: short
+Q: Why do shrinking Himalayan glaciers threaten Asia's rivers?
+A: Meltwater keeps rivers flowing in the dry season
+Also: glaciers feed rivers ; less meltwater
+Choices: Glaciers block the rivers ; Melting ice makes rivers salty ; Glaciers cause the monsoon
+Why: When the glaciers shrink, dry-season flows fall for farms and cities downstream.
+
+Type: short
+Q: Which Indonesian export has led to large-scale rainforest clearing for plantations?
+A: Palm oil
+Choices: Coffee ; Rubber ; Tea
+Why: Oil palm plantations have replaced large areas of forest on Sumatra and Borneo.

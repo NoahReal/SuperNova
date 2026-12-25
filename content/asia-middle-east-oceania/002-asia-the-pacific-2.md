@@ -4,62 +4,86 @@ title: Rivers, islands and the giants of South Asia
 unit: asia-the-pacific
 visuals: photo:Three Gorges | map:Philippines ; Singapore ; Indonesia ; Pakistan ; India ; China | links
 builds_on: asia-the-pacific-1
+sources: Three Gorges Dam, Wikipedia => https://en.wikipedia.org/wiki/Three_Gorges_Dam ;; Indus Waters Treaty, Wikipedia => https://en.wikipedia.org/wiki/Indus_Waters_Treaty ;; Nusantara (city), Wikipedia => https://en.wikipedia.org/wiki/Nusantara_(city) ;; Ganges Delta, Wikipedia => https://en.wikipedia.org/wiki/Ganges_Delta
 ---
 
 ## Why it matters
 
 In this lesson: Three Gorges and Yangtze, Indonesia archipelago, Philippines, Singapore, India's states, Pakistan and the Indus and Bangladesh delta.
 
-This lesson covers some of the most populous places on earth: India, Indonesia, Pakistan, Bangladesh and the Philippines together hold well over two billion people. Rivers and islands decide how they live, trade and govern themselves.
+Nearly a third of humanity lives in the countries in this lesson. Their rivers decide where food grows and where floods strike, and their islands sit on some of the busiest sea lanes on earth. When you hear about a dam, a water dispute or a typhoon in Asia, it usually involves one of these places.
 
 ## The basic idea
 
-China's Yangtze is Asia's longest river and the backbone of its economy, flowing past Chongqing, Wuhan and Shanghai. The Three Gorges Dam, completed in the 2000s, is the largest power station in the world by capacity; it controls floods and lets ships travel far inland, but it displaced over a million people.
+Rivers built the mainland countries; the sea built the island ones.
 
-South Asia's rivers are just as vital. Pakistan is essentially the Indus valley: most of its farmland is irrigated from the Indus and its tributaries, shared with India under a 1960 treaty. Bangladesh sits on the delta where the Ganges and Brahmaputra meet the sea, one of the largest and most fertile deltas in the world, but also one of the most exposed to floods, cyclones and rising seas.
+China's Yangtze, about 6,300 km long, is Asia's longest river and the backbone of China's economy, flowing past Chongqing, Wuhan and Shanghai. Pakistan is largely the valley of the Indus: most of its farmland is watered by the Indus and its tributaries. Bangladesh sits on the delta where the Ganges and Brahmaputra reach the Bay of Bengal, one of the largest and most fertile deltas in the world, and one of the most exposed to floods, cyclones and rising seas. India is a union of 28 states and 8 union territories, many drawn along language lines.
 
-India is a union of 28 states and 8 union territories, many drawn along language lines; it has 22 official languages listed in its constitution, with Hindi and English used by the central government.
+Out at sea, Indonesia is the world's largest archipelago country, with more than 17,000 islands spread over about 5,000 km; Java alone holds more than half its people. The Philippines has more than 7,000 islands and is hit by many typhoons each year. Singapore, a small island at the tip of the Malay Peninsula on the Strait of Malacca, became independent in 1965 and grew rich through trade, finance and one of the world's busiest ports.
 
 ## How it works
 
-The islands are a different world. Indonesia is the largest archipelago country, with over 17,000 islands stretching about 5,000 km; Java, one of them, holds more than half its people. The Philippines has over 7,000 islands, and its location makes it one of the most disaster-prone countries, hit by many typhoons each year.
+Big rivers bring both power and conflict. Dams store floodwater and make electricity, but they move people and change the water that reaches the next country.
 
-Singapore shows what location can do. A tiny island at the tip of the Malay Peninsula, on the Strait of Malacca, it became independent in 1965 with no resources and turned itself into one of the richest countries in the world through trade, finance and a world-class port.
+Example: The Three Gorges Dam on the Yangtze is the largest power station in the world by installed capacity, fully running since 2012. It has 32 main generators of 700 MW each: 32 x 700 = 22,400 MW, plus two small 50 MW units, for 22,500 MW in all. Building its reservoir meant relocating between about 1.1 and 1.4 million people.
+
+Water can also become a diplomatic issue. India and Pakistan shared the Indus rivers under the 1960 Indus Waters Treaty, brokered by the World Bank. After an attack on tourists at Pahalgam in April 2025, India announced it was holding the treaty "in abeyance", citing security concerns. Pakistan says the treaty cannot be suspended by one side and has warned that cutting its water would be treated as an act of war.
 
 ## Watch out for
 
-The Yangtze is Asia's longest river; the Yellow River is China's second. Bangladesh was East Pakistan until 1971. Indonesia's capital is being moved from Jakarta to a new city, Nusantara, on Borneo.
+Indonesia's capital is changing slowly, not overnight. Jakarta still hosts most of the government; the new city of Nusantara on Borneo is under construction, with the government aiming to make it the political capital around 2028. And remember Bangladesh was East Pakistan until 1971.
 
 ## Questions
 
-Type: recall
-Q: Why is Bangladesh both fertile and dangerous to live in?
-A: It sits on the vast delta of the Ganges and Brahmaputra, whose silt makes rich farmland, but the low land is exposed to floods, cyclones and rising seas.
-Why: Most of the country is only a few metres above sea level.
+Type: short
+Q: Which is Asia's longest river?
+A: The Yangtze
+Also: Yangtze ; Chang Jiang
+Choices: The Yellow River ; The Mekong ; The Ganges
+Why: The Yangtze runs about 6,300 km across China to Shanghai.
 
 Type: short
-Q: Which dam on the Yangtze is the largest power station in the world?
-A: The Three Gorges Dam.
-Also: Three Gorges
-Why: It also displaced over a million people.
+Q: How many main 700 MW generators does the Three Gorges Dam have?
+A: 32
+Also: thirty-two
+Choices: 12 ; 22 ; 50
+Why: 32 x 700 MW gives 22,400 MW, the bulk of its 22,500 MW total.
 
 Type: short
-Q: About how many islands make up Indonesia?
-A: Over 17,000.
-Also: more than 17,000 ; 17,000
-Why: Java holds more than half its people.
-
-Type: recall
-Q: How did Singapore become rich without natural resources?
-A: Its location on the Strait of Malacca let it build a world-class port and become a centre of trade and finance after independence in 1965.
-Why: Good government and openness to investment helped.
+Q: Which two great rivers form the delta that Bangladesh sits on?
+A: The Ganges and the Brahmaputra
+Also: Ganges and Brahmaputra
+Choices: The Indus and the Ganges ; The Mekong and the Irrawaddy ; The Brahmaputra and the Yangtze
+Why: The two rivers meet and reach the Bay of Bengal through Bangladesh.
 
 Type: short
-Q: Which river and its tributaries irrigate most of Pakistan's farmland?
-A: The Indus.
-Also: Indus
-Why: India and Pakistan share it under the 1960 Indus Waters Treaty.
+Q: Which river system is Pakistan's farmland mostly watered by?
+A: The Indus
+Also: Indus ; Indus River
+Choices: The Ganges ; The Amu Darya ; The Tigris
+Why: The Indus and its tributaries irrigate most of Pakistan's crops.
 
-Type: explain
-Q: In two to four sentences of your own, explain how rivers and islands shape life in South and Southeast Asia.
-Model: Rivers like the Indus and Ganges water the farmland that feeds huge populations, but their deltas flood. Island countries like Indonesia and the Philippines are spread across thousands of islands, which makes them hard to govern and exposed to typhoons and earthquakes. Location can also create wealth, as Singapore shows.
+Type: short
+Q: About how many islands does Indonesia have?
+A: More than 17,000
+Also: 17,000 ; over 17,000
+Choices: About 700 ; About 3,000 ; About 70,000
+Why: It is the largest archipelago country, stretching about 5,000 km.
+
+Type: short
+Q: Which Indonesian island holds more than half the country's people?
+A: Java
+Choices: Sumatra ; Borneo ; Sulawesi
+Why: Java is small but fertile and volcanic, and home to Jakarta.
+
+Type: short
+Q: In which year did Singapore become independent?
+A: 1965
+Choices: 1947 ; 1957 ; 1975
+Why: It left Malaysia in 1965 and built its wealth on trade and its port.
+
+Type: short
+Q: Which country was called East Pakistan until 1971?
+A: Bangladesh
+Choices: Sri Lanka ; Myanmar ; Nepal
+Why: Bangladesh won independence from Pakistan in 1971.

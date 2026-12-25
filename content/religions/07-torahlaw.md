@@ -7,46 +7,76 @@ builds_on: second
 visuals: photo:Talmud | links
 reference: judaism
 drills: torah5, tanakh, mishnah, commandments
+sources: Talmud, Wikipedia => https://en.wikipedia.org/wiki/Talmud ;; Mishnah, Wikipedia => https://en.wikipedia.org/wiki/Mishnah ;; Halakha, Wikipedia => https://en.wikipedia.org/wiki/Halakha ;; Shulchan Aruch, Wikipedia => https://en.wikipedia.org/wiki/Shulchan_Aruch
 ---
 
 ## Why it matters
 
-Judaism is lived through law and study. The Talmud's argument-based learning has shaped Jewish life for 1,500 years.
+In this lesson: Yavneh after 70 CE, the Mishnah and Gemara, halakha, the 613 commandments and the great law codes.
+
+For most of its history, Judaism has been lived through law and study rather than through a central temple or creed. The Talmud's style of learning, where students argue in pairs over a page full of disagreements, has shaped Jewish life for about 1,500 years.
 
 ## The basic idea
 
-After Rome destroyed the Second Temple (70 CE), Yohanan ben Zakkai's academy at Yavneh rebuilt Judaism around prayer, study and law. The Mishnah (c. 200, Judah ha-Nasi) recorded the oral law in six orders; the Gemara commented on it; together they form the Talmud (Babylonian, c. 500-600).
+After the Romans destroyed the Second Temple in 70 CE, sacrifice ended. Tradition says the sage Yohanan ben Zakkai founded an academy at Yavneh, where rabbis rebuilt Jewish life around prayer, study and keeping the commandments.
+
+Jews hold that God gave Moses both a written Torah and an oral Torah, a living tradition explaining how to apply it. Around 200 CE Rabbi Judah ha-Nasi wrote down the oral law as the **Mishnah**, organized into six orders: agriculture, festivals, women and marriage, damages, holy things, and purity. Later rabbis discussed the Mishnah line by line; that commentary is the **Gemara**. Mishnah plus Gemara make the **Talmud**. There are two: the Jerusalem Talmud (about 400 CE) and the longer Babylonian Talmud (about 500-600 CE), which became the main authority.
 
 ## How it works
 
-Halakha ("the way") covers Sabbath, food (kashrut), prayer, family and ethics. Tradition counts 613 commandments. Later codes: Maimonides' Mishneh Torah and Karo's Shulchan Aruch (1565).
+Jewish law is called **halakha**, "the way" or "the path you walk". It covers the Sabbath, food (kashrut), prayer, marriage, business and ethics. Tradition counts 613 commandments in the Torah: 248 positive ("do") and 365 negative ("don't"). Because the Talmud is huge and full of debate, later scholars wrote codes. Moses Maimonides finished his Mishneh Torah around 1180. Joseph Karo's Shulchan Aruch ("set table"), printed in 1565, with notes by Moses Isserles for Ashkenazi Jews, is still the standard reference for Orthodox practice.
 
-## Going deeper
+Example: The Torah says not to work on the Sabbath but does not define work. The Mishnah lists 39 categories of forbidden labour, based on the tasks used to build the Tabernacle in the wilderness: sowing, baking, writing two letters, lighting a fire and so on. Later rulings apply these to new cases. Many Orthodox authorities, for instance, treat switching on an electric light as forbidden, which is why some families set timers before Shabbat begins on Friday evening.
 
-The Talmud preserves minority opinions: the House of Hillel usually wins, but the House of Shammai is recorded too, because "these and those are the words of the living God".
+## Watch out for
+
+The Talmud is not a rule book with one answer per question. It records minority opinions on purpose. The schools of Hillel and Shammai disagreed in hundreds of cases; the law usually follows Hillel, yet Shammai's views are preserved, because the Talmud says "these and those are the words of the living God."
 
 ## Questions
 
-Type: recall
-Q: What is the Mishnah?
-A: The written record of the Oral Torah, edited c. 200 CE
-Choices: The prayer book ; A mystical commentary ; The Hebrew Bible
-Also: oral Torah written down ; the oral law
-Why: Judah ha-Nasi edited the Mishnah around 200 CE so the oral law would survive after the Temple's destruction; it has six orders.
+Type: short
+Q: Around 200 CE, who wrote down the oral law as the Mishnah?
+A: Judah ha-Nasi
+Also: Rabbi Judah the Prince ; Judah the Prince
+Choices: Maimonides ; Yohanan ben Zakkai ; Joseph Karo
+Why: He organized the oral Torah into six orders.
 
 Type: short
-Q: Talmud =
-A: Mishnah + Gemara
-Choices: Psalms + Proverbs ; Zohar + Mishnah ; Torah + Prophets
+Q: The Talmud is made of which two parts?
+A: The Mishnah and the Gemara
 Also: Mishnah and Gemara
-Why: The Talmud prints the Mishnah with the Gemara, the later rabbis' long discussion of it.
+Choices: The Torah and the Prophets ; The Zohar and the Mishnah ; The Psalms and the Gemara
+Why: The Gemara is the rabbis' line-by-line discussion of the Mishnah.
+
+Type: short
+Q: What does "halakha" mean?
+A: The way, or the path
+Also: the way ; the path
+Choices: The covenant ; The teaching ; The blessing
+Why: Jewish law is pictured as the path you walk each day.
 
 Type: short
 Q: How many commandments does tradition count in the Torah?
 A: 613
-Choices: 114 ; 40 ; 10
-Why: Rabbinic tradition counts 613 commandments (mitzvot) in the Torah: 248 positive and 365 negative.
+Choices: 10 ; 39 ; 248
+Why: That is 248 positive commandments and 365 negative ones.
 
-Type: explain
-Q: In two to four sentences of your own: torah, Talmud and Jewish law. What is it, and why does it matter?
-Model: After Rome destroyed the Second Temple (70 CE), Yohanan ben Zakkai's academy at Yavneh rebuilt Judaism around prayer, study and law. The Mishnah (c. 200, Judah ha-Nasi) recorded the oral law in six orders; the Gemara commented on it; together they form the Talmud (Babylonian, c. 500-600). Judaism is lived through law and study.
+Type: short
+Q: How many categories of forbidden work does the Mishnah list for the Sabbath?
+A: 39
+Choices: 10 ; 613 ; 7
+Why: They are based on the tasks used to build the Tabernacle.
+
+Type: short
+Q: Which law code, printed in 1565, is still the standard reference for Orthodox practice?
+A: The Shulchan Aruch
+Also: Shulchan Aruch
+Choices: The Mishneh Torah ; The Zohar ; The Guide for the Perplexed
+Why: Joseph Karo wrote it, and Moses Isserles added Ashkenazi customs.
+
+Type: short
+Q: Whose school does Jewish law usually follow when it disagrees with Shammai's?
+A: Hillel's
+Also: Hillel ; the House of Hillel
+Choices: Akiva's ; Maimonides' ; Rashi's
+Why: The Talmud still keeps Shammai's opinions alongside Hillel's.

@@ -1,130 +1,78 @@
 ---
 id: extended-core-5
-title: Moral luck, Medical ethics and Business ethics
+title: Applied fields and ways to face a meaningless world
 unit: extended-core
 visuals: photo:Nihilism | links
 builds_on: extended-core-4
 photo_from: pre-course-philosophy-ethics/extended-core-5
+sources: Volkswagen emissions scandal, Wikipedia => https://en.wikipedia.org/wiki/Volkswagen_emissions_scandal ;; Environmental ethics, Wikipedia => https://en.wikipedia.org/wiki/Environmental_ethics ;; The Myth of Sisyphus, Wikipedia => https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus ;; Existence precedes essence, Wikipedia => https://en.wikipedia.org/wiki/Existence_precedes_essence
 ---
 
 ## Why it matters
 
-In this lesson: Moral luck, Medical ethics, Business ethics, Animal ethics, Environmental ethics, Existentialism, Nihilism and Stoicism.
+In this lesson: moral luck, medical, business, animal and environmental ethics, existentialism, nihilism and Stoicism.
 
-It challenges responsibility. They guide clinicians.
+Some ethics lives in workplaces and policy; some lives in how you face your own life. This lesson pairs the applied fields that guide professionals with three philosophies people still turn to when life feels uncertain or pointless.
 
 ## The basic idea
 
-What is moral luck? When we judge people for outcomes beyond their control.
+The applied fields each centre on a core question. **Medical ethics** uses four principles, autonomy, beneficence, non-maleficence and justice, so it's more than just doing what patients want. **Business ethics** asks what firms owe beyond profit, though in practice ethics and profit often go together: trust and reputation are assets. **Animal ethics** draws on Peter Singer's claim that animal suffering deserves equal consideration; Singer doesn't deny human interests, he denies that species alone settles whose suffering counts. **Environmental ethics** asks what we owe nature and future generations, not only how nature can serve us. **Moral luck** challenges how we assign responsibility, since outcomes beyond our control shape blame, and it's far from rare: it touches every accident and near miss.
 
-What are core principles of biomedical ethics? Autonomy, beneficence, non-maleficence and justice.
-
-Why does ethics matter in business? Trust, reputation and legal exposure depend on it.
-
-What does Peter Singer argue? That animal suffering deserves equal consideration.
-
-What does environmental ethics ask? What we owe nature and future generations.
-
-What is a central claim of existentialism? Existence precedes essence: we create meaning through choices.
-
-What is nihilism? The view that life lacks inherent meaning or value.
-
-What is the Stoic core idea? Focus on what you can control and accept what you cannot.
+Three philosophies address meaning. **Existentialism**, with Jean-Paul Sartre as a key voice, holds that "existence precedes essence": you exist first and define yourself through your choices. That's a call to responsibility, not despair. **Nihilism** says life has no built-in meaning or value. Philosophers respond in many ways; Albert Camus, in *The Myth of Sisyphus* (1942), accepted that the universe is silent about meaning but argued we should live fully anyway, ending: "One must imagine Sisyphus happy." **Stoicism** teaches focusing on what you control and accepting what you can't. It builds resilience, but it isn't about suppressing all feeling.
 
 ## How it works
 
-Moral luck: It challenges responsibility.
+Business ethics becomes concrete when a company's choices are exposed.
 
-Medical ethics: They guide clinicians.
-
-Business ethics: It affects long-term value.
-
-Animal ethics: It informs debates on diet and research.
-
-Environmental ethics: It shapes policy.
-
-Existentialism: Sartre is a key voice.
-
-Nihilism: Philosophers respond in many ways.
-
-Stoicism: It builds resilience.
+Example: On September 18, 2015, the U.S. Environmental Protection Agency announced that Volkswagen had installed "defeat device" software in diesel cars. The software detected when a car was being tested and turned on full emissions controls, then switched them down on the road, where the cars emitted nitrogen oxides up to 40 times the U.S. limit. About 11 million vehicles worldwide were affected. Volkswagen's chief executive resigned within days, the company pleaded guilty to criminal charges in the United States in 2017, and the scandal cost it tens of billions of dollars in fines, settlements and repairs. The case shows why the claim that ethics is separate from profit fails over the long run: the short-term gain from cheating was dwarfed by the cost to trust and the company's balance sheet.
 
 ## Watch out for
 
-Moral luck: Dismissing it as rare.
-
-Medical ethics: Reducing it to patient wishes.
-
-Business ethics: Treating it as separate from profit.
-
-Animal ethics: Saying he denies human interests.
-
-Environmental ethics: Limiting it to human use.
-
-Existentialism: Equating it with despair.
-
-Nihilism: Assuming it requires despair.
-
-Stoicism: Equating it with suppressing emotion.
+Don't equate existentialism or nihilism with despair. Sartre's freedom is demanding but hopeful, and Camus's response to meaninglessness is defiance and joy. Even many nihilists argue that a lack of cosmic meaning leaves people free to create their own.
 
 ## Questions
 
-Type: recall
-Q: What is moral luck?
-A: When we judge people for outcomes beyond their control.
-Choices: If the premises were true, the conclusion would have to be true. ; How benefits and burdens should be shared.
-Why: It challenges responsibility. Dismissing it as rare.
+Type: short
+Q: What is the central claim of existentialism, in Sartre's words?
+A: Existence precedes essence
+Choices: Virtue is the only good ; Pleasure is the highest good ; Knowledge is justified true belief
+Why: You exist first and then define who you are through your choices.
 
 Type: short
-Q: What are core principles of biomedical ethics?
-A: Autonomy, beneficence, non-maleficence and justice.
-Choices: I think, therefore I am. ; The nature and limits of knowledge.
-Why: They guide clinicians. Reducing it to patient wishes.
-
-Type: recall
-Q: Why does ethics matter in business?
-A: Trust, reputation and legal exposure depend on it.
-Choices: A set of premises offered to support a conclusion. ; Whether our choices are free or determined by prior causes.
-Why: It affects long-term value. Treating it as separate from profit.
+Q: Which philosopher wrote "One must imagine Sisyphus happy"?
+A: Albert Camus
+Also: Camus
+Choices: Jean-Paul Sartre ; Friedrich Nietzsche ; Epictetus
+Why: Camus ended The Myth of Sisyphus (1942) with this response to a meaningless universe.
 
 Type: short
-Q: What does Peter Singer argue?
-A: That animal suffering deserves equal consideration.
-Choices: Virtue lies between excess and deficiency. ; They are distinct substances.
-Why: It informs debates on diet and research. Saying he denies human interests.
+Q: About how many vehicles worldwide were affected by Volkswagen's defeat-device software?
+A: About 11 million
+Also: 11 million
+Choices: About 110,000 ; About 1 million ; About 110 million
+Why: The software was installed in diesel cars sold around the world.
 
-Type: recall
+Type: short
+Q: What did Volkswagen's defeat device do?
+A: Turned on full emissions controls only during testing
+Also: cheated emissions tests ; detected tests and cut emissions only then
+Choices: Boosted fuel economy on the road ; Disabled the brakes ; Tracked drivers' locations
+Why: On the road the cars emitted nitrogen oxides far above legal limits.
+
+Type: short
 Q: What does environmental ethics ask?
-A: What we owe nature and future generations.
-Choices: Attacking the person instead of the argument. ; When we judge people for outcomes beyond their control.
-Why: It shapes policy. Limiting it to human use.
+A: What we owe nature and future generations
+Choices: How to maximize profit from resources ; Only how nature can serve humans ; How to define knowledge
+Why: It extends moral concern beyond present human use.
 
-Type: recall
-Q: What is a central claim of existentialism?
-A: Existence precedes essence: we create meaning through choices.
-Choices: They serve as data points that theories must explain. ; A set of premises offered to support a conclusion.
-Why: Sartre is a key voice. Equating it with despair.
-
-Type: recall
-Q: What is nihilism?
-A: The view that life lacks inherent meaning or value.
-Choices: The right action produces the greatest overall happiness. ; They serve as data points that theories must explain.
-Why: Philosophers respond in many ways. Assuming it requires despair.
-
-Type: recall
-Q: What is the Stoic core idea?
-A: Focus on what you can control and accept what you cannot.
-Choices: Attacking the person instead of the argument. ; Choosing principles of justice without knowing your place in society.
-Why: It builds resilience. Equating it with suppressing emotion.
+Type: short
+Q: What does Stoicism teach?
+A: Focus on what you can control and accept what you can't
+Also: control what you can, accept the rest
+Choices: Suppress all emotions ; Pursue pleasure above all ; Create your own values from nothing
+Why: Stoics aimed for clear judgment and resilience, not emotional numbness.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Moral luck, Medical ethics, Business ethics, Animal ethics).
-Model: What is moral luck? When we judge people for outcomes beyond their control. What are core principles of biomedical ethics? Autonomy, beneficence, non-maleficence and justice. Why does ethics matter in business? Trust, reputation and legal exposure depend on it.
-
-Type: explain
-Q: Compare Moral luck and Medical ethics. What is each one, and what is the key difference between them?
-Model: What is moral luck? When we judge people for outcomes beyond their control. What are core principles of biomedical ethics? Autonomy, beneficence, non-maleficence and justice.
-
-Type: explain
-Q: Compare Business ethics and Animal ethics. What is each one, and what is the key difference between them?
-Model: Why does ethics matter in business? Trust, reputation and legal exposure depend on it. What does Peter Singer argue? That animal suffering deserves equal consideration.
+Q: Why is moral luck a real problem for how we assign blame, not just a rare curiosity?
+Model: We usually think people should be blamed only for what they control, yet we routinely blame a drunk driver who kills someone far more than one who gets home safely, though their choices were identical. Since luck shapes outcomes in nearly every action, either our everyday judgments are unfair or responsibility depends on more than what we control.
+Why: Moral luck exposes a clash between a principle we accept and judgments we keep making.

@@ -3,136 +3,82 @@ id: northern-africa
 title: Northern Africa: Algeria, Sudan, Libya, Egypt, Morocco and Tunisia
 unit: africa
 visuals: flags:dz=Algeria;sd=Sudan;ly=Libya;eg=Egypt;ma=Morocco;tn=Tunisia | map:Algeria ; Sudan ; Libya ; Egypt ; Morocco ; Tunisia | links
+sources: Egypt, Wikipedia => https://en.wikipedia.org/wiki/Egypt ;; Sudanese civil war (2023-present), Wikipedia => https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present) ;; List of countries and dependencies by population, Wikipedia => https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population ;; Indonesia's Jakarta now the world's largest city, Tokyo falls to third: UN, Al Jazeera => https://www.aljazeera.com/news/2025/11/26/indonesias-jakarta-now-the-worlds-largest-city-tokyo-falls-to-third-un
 ---
 
 ## Why it matters
 
-Northern Africa: 6 countries. Countries along the Mediterranean and the Sahara, closely tied to Europe and the Arab world.
+In this lesson: Algeria, Sudan, Libya, Egypt, Morocco and Tunisia.
 
-## The countries
+Northern Africa is Europe's closest neighbour; at the Strait of Gibraltar, Morocco is only about 14 km from Spain. Ancient Egypt, Carthage and the Nile shaped history for thousands of years, and today the region supplies much of Europe's natural gas and fruit.
 
-Algeria: Capital Algiers · 10th largest country · Arabic · Algerian dinar · borders Tunisia, Libya, Niger and Mauritania and more. Africa's largest country by area; over 80% is Sahara Desert.
+## The basic idea
 
-Sudan: Capital Khartoum · 15th largest country · Arabic and English · Sudanese pound · borders the Central African Republic, Chad, Egypt and Eritrea and more.
+The Sahara, the largest hot desert in the world, covers most of this region. People crowd into the few places with water: the Mediterranean coast, the Atlas Mountains of Morocco and Algeria, and above all the valley of the Nile.
 
-Libya: Capital Tripoli · 16th largest country · Arabic · Libyan dinar · borders Algeria, Chad, Egypt and Niger and more.
+Algeria, capital Algiers, is the largest country in Africa, about 2.38 million km², and more than 80 per cent of it is desert. Libya, capital Tripoli, is almost all desert too, with nearly everyone living along the coast. Egypt, capital Cairo, has about 108 million people, the third most in Africa. A 2025 United Nations report ranked Cairo's wider area at about 32 million people, the largest city outside Asia.
 
-Egypt: Capital Cairo · 29th largest country · Arabic · Egyptian pound · borders Israel, Libya, Palestine and Sudan.
+Sudan, capital Khartoum, is where the White Nile and Blue Nile meet. It has more ancient pyramids than Egypt, built by the kingdom of Kush. Since April 2023 Sudan has been torn by a war between its army and a paramilitary force, the Rapid Support Forces, which has driven millions from their homes. Morocco (capital Rabat) and Tunisia (capital Tunis) face Europe across the Mediterranean; Tunisia's 2010 protests started the wave known as the Arab Spring.
 
-Morocco: Capital Rabat · 57th largest country · Arabic and Berber · Moroccan dirham · borders Algeria and Spain. Has Atlantic and Mediterranean coasts and the Atlas Mountains; reached the 2022 World Cup semi-finals.
+## How it works
 
-Tunisia: Capital Tunis · 91st largest country · Arabic · Tunisian dinar · borders Algeria and Libya.
+The Nile is a river crossing a desert. Its water and the silt it once spread each year let farmers grow crops in a narrow green strip, so almost everyone lives beside it.
 
-## In context
+Example: Egypt covers about 1,001,450 km², but about 99 per cent of Egyptians live in the Nile valley and delta, on roughly 5.5 per cent of the land. That strip is 1,001,450 × 0.055, or about 55,000 km². Putting about 107 million people on it gives 107,000,000 ÷ 55,000, or nearly 2,000 people per km². Spread over the whole country, Egypt's density would be only about 108 people per km².
 
-Biggest to smallest: Algeria, Sudan, Libya, Egypt, Morocco and Tunisia.
+## Watch out for
+
+Sudan used to be Africa's largest country. When South Sudan became independent in 2011, Sudan lost about a quarter of its land, and Algeria took first place. Older books and maps still say Sudan.
 
 ## Questions
 
 Type: short
-Q: Which country's flag is this?
-Flag: dz
+Q: Which is the largest country in Africa by area?
 A: Algeria
-Choices: Libya ; Morocco ; Tunisia
-Why: That's the flag of Algeria, in Northern Africa; its capital is Algiers.
+Choices: Sudan ; Libya ; Egypt
+Why: Algeria is about 2.38 million km², most of it in the Sahara.
 
 Type: short
-Q: What is the capital of Algeria?
-A: Algiers
-Choices: Tunis ; Cairo ; Rabat
-Why: Algiers is the capital of Algeria, in Northern Africa. Algeria borders Tunisia, Libya, Niger, Mauritania, Mali and Morocco.
-
-Type: short
-Q: Which country's flag is this?
-Flag: sd
-A: Sudan
-Choices: Egypt ; Libya ; Eritrea
-Why: That's the flag of Sudan, in Northern Africa; its capital is Khartoum.
-
-Type: short
-Q: What is the capital of Sudan?
+Q: In which city do the White Nile and Blue Nile meet?
 A: Khartoum
-Choices: Tripoli ; Tunis ; Rabat
-Why: Khartoum is the capital of Sudan, in Northern Africa. Sudan borders the Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya and South Sudan.
-
-Type: short
-Q: Which country's flag is this?
-Flag: ly
-A: Libya
-Choices: Chad ; Niger ; Egypt
-Why: That's the flag of Libya, in Northern Africa; its capital is Tripoli.
-
-Type: short
-Q: What is the capital of Libya?
-A: Tripoli
-Choices: Algiers ; Tunis ; Cairo
-Why: Tripoli is the capital of Libya, in Northern Africa. Libya borders Algeria, Chad, Egypt, Niger, Sudan and Tunisia.
-
-Type: short
-Q: Which country's flag is this?
-Flag: eg
-A: Egypt
-Choices: Libya ; Sudan ; Tunisia
-Why: That's the flag of Egypt, in Northern Africa; its capital is Cairo.
-
-Type: short
-Q: What is the capital of Egypt?
-A: Cairo
-Choices: Rabat ; Tripoli ; Khartoum
-Why: Cairo is the capital of Egypt, in Northern Africa. Egypt borders Israel, Libya, Palestine and Sudan.
-
-Type: short
-Q: Which country's flag is this?
-Flag: ma
-A: Morocco
-Choices: Algeria ; Tunisia ; Egypt
-Why: That's the flag of Morocco, in Northern Africa; its capital is Rabat.
+Choices: Cairo ; Tripoli ; Aswan
+Why: Khartoum, Sudan's capital, grew up where the two rivers join.
 
 Type: short
 Q: What is the capital of Morocco?
 A: Rabat
-Choices: Khartoum ; Algiers ; Cairo
-Why: Rabat is the capital of Morocco, in Northern Africa. Morocco borders Algeria and Spain.
+Choices: Casablanca ; Marrakesh ; Tunis
+Why: Casablanca is Morocco's biggest city, but the capital is Rabat.
 
 Type: short
-Q: Which country's flag is this?
-Flag: tn
-A: Tunisia
-Choices: Libya ; Algeria ; Egypt
-Why: That's the flag of Tunisia, in Northern Africa; its capital is Tunis.
-
-Type: short
-Q: What is the capital of Tunisia?
-A: Tunis
-Choices: Khartoum ; Algiers ; Tripoli
-Why: Tunis is the capital of Tunisia, in Northern Africa. Tunisia borders Algeria and Libya.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Algeria
-A: Algeria
-Choices: Libya ; Mali ; Tunisia
-Why: Algeria borders Tunisia, Libya, Niger, Mauritania, Mali and Morocco.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Sudan
+Q: Which country has more ancient pyramids than Egypt?
 A: Sudan
-Choices: Eritrea ; Libya ; South Sudan
-Why: Sudan borders the Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya and South Sudan.
+Choices: Libya ; Algeria ; Tunisia
+Why: The kingdom of Kush built them at sites like Meroë.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Libya
-A: Libya
-Choices: Chad ; Algeria ; Tunisia
-Why: Libya borders Algeria, Chad, Egypt, Niger, Sudan and Tunisia.
+Q: About what share of Egyptians live in the Nile valley and delta?
+A: About 99 per cent
+Also: 99% ; almost all
+Choices: About half ; About a quarter ; About 75 per cent
+Why: The rest of the country is mostly desert.
 
-Type: order
-Q: Put these countries in order from largest to smallest by area.
-Items: Algeria ; Sudan ; Libya ; Egypt ; Morocco ; Tunisia
-Why: Algeria: 2,381,741 km². Sudan: 1,886,068 km². Libya: 1,759,540 km². Egypt: 1,002,450 km². Morocco: 446,550 km². Tunisia: 163,610 km².
+Type: short
+Q: In which country did the protests that began the Arab Spring start in 2010?
+A: Tunisia
+Choices: Egypt ; Libya ; Morocco
+Why: Protests there spread across much of the Arab world in 2011.
 
-Type: explain
-Q: Describe where Algeria is and one thing that makes it distinctive.
-Model: Algeria borders Tunisia, Libya, Niger, Mauritania, Mali and Morocco. Its capital is Algiers. Africa's largest country by area; over 80% is Sahara Desert.
+Type: short
+Q: Why did Sudan stop being Africa's largest country in 2011?
+A: South Sudan became independent
+Also: South Sudan split off ; South Sudan's independence
+Choices: Egypt took part of it ; Its desert was given to Libya ; It merged with Chad
+Why: Sudan lost about a quarter of its land, and Algeria became the largest.
+
+Type: short
+Q: How far apart are Morocco and Spain at the Strait of Gibraltar?
+A: About 14 km
+Also: 14 km ; 14 kilometres
+Choices: About 140 km ; About 1 km ; About 400 km
+Why: The narrow strait joins the Mediterranean to the Atlantic.

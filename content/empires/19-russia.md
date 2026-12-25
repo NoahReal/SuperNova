@@ -6,56 +6,76 @@ unit: gunpowder
 visuals: photo:Moscow Kremlin | map:Russia ; Ukraine ; Kazakhstan ; Belarus | links
 builds_on: mongols
 bridge: history/russrev
+sources: Russian Empire, Wikipedia => https://en.wikipedia.org/wiki/Russian_Empire ;; Russian conquest of Siberia, Wikipedia => https://en.wikipedia.org/wiki/Russian_conquest_of_Siberia ;; Yermak Timofeyevich, Wikipedia => https://en.wikipedia.org/wiki/Yermak_Timofeyevich ;; Emancipation reform of 1861, Wikipedia => https://en.wikipedia.org/wiki/Emancipation_reform_of_1861
 ---
 
 ## Why it matters
 
-Russia grew from a small principality around Moscow into the largest country on earth. Its expansion across Siberia and into Central Asia and the Caucasus explains Russia's size, diversity and fears today.
+In this lesson: Moscow's rise after the Mongols, the first tsars, Cossacks and the fur frontier in Siberia, Peter and Catherine, and serfdom.
+
+Russia grew from a small principality around Moscow into the largest country on earth. Its conquests in Siberia, the Caucasus and Central Asia explain why Russia today spans 11 time zones and contains dozens of peoples, and why its leaders still think in imperial terms.
 
 ## The basic idea
 
-Moscow rose after the Mongol Golden Horde weakened, throwing off its rule in 1480. Ivan IV, 'the Terrible', was crowned the first tsar in 1547. Peter the Great proclaimed the Russian Empire in 1721.
+Moscow rose as the Mongol Golden Horde weakened. Ivan III stopped paying tribute to the Horde in 1480, and Ivan IV, "the Terrible", was crowned the first tsar in 1547. Ivan IV conquered the Tatar khanates of Kazan (1552) and Astrakhan (1556), which opened the whole Volga River and the road east. Peter the Great proclaimed the Russian Empire in 1721.
 
 ## How it works
 
-Russia expanded by land: across Siberia to the Pacific by the 1640s, drawn by furs, then into Ukraine, the Baltic, Poland, the Caucasus and Central Asia. Cossack frontiersmen led much of the advance. The tsar ruled as an autocrat, backed by nobles whose estates were worked by serfs, peasants bound to the land.
+Russia expanded overland rather than by sea, mainly in search of furs, especially sable. Cossacks, free frontier warriors, and merchant families led the way. They built small wooden forts at river crossings, then forced local peoples such as the Khanty, Evenks and Yakuts to pay yasak, a tribute in furs, often by holding hostages. Disease, alcohol and violence cut many Indigenous populations sharply, and groups like the Chukchi fought back for decades.
 
-## Going deeper
+At home the tsar ruled as an autocrat, backed by nobles whose estates were worked by serfs, peasants legally bound to the land. Peter the Great (ruled 1682-1725) built a navy, forced Western-style reforms on the nobles and founded St Petersburg in 1703. Catherine the Great (ruled 1762-1796) annexed Crimea in 1783 and took a large share of Poland.
 
-Peter the Great (1682-1725) forced Western-style reforms, built a navy and founded St Petersburg as a 'window on Europe'. Catherine the Great (1762-1796) took Crimea and much of Poland. Russia sold Alaska to the United States in 1867.
+Example: In 1582 the Cossack leader Yermak, hired by the wealthy Stroganov family, crossed the Ural Mountains with about 800 men and attacked the Khanate of Sibir. Just 57 years later, in 1639, a Cossack party led by Ivan Moskvitin reached the Pacific at the Sea of Okhotsk, about 5,000 km farther east. That works out to an average advance of about 5,000 / 57 = roughly 90 km a year across forest and frozen rivers. In 1689 the Treaty of Nerchinsk with Qing China fixed part of the border in the Far East.
 
-## In context
+## Watch out for
 
-Defeat in the Crimean War (1853-1856) led Alexander II to free the serfs in 1861. Defeat by Japan in 1905 and the losses of the First World War brought revolution in 1917, and the Romanov dynasty fell. The Soviet Union kept most of the empire's lands until 1991.
+Don't think colonialism only happened overseas. Russia's push into Siberia, the Caucasus and Central Asia was a colonial conquest too, with settlers taking land and local peoples ruled as subjects. In the Caucasus wars, which ended in 1864, Russian forces killed or expelled hundreds of thousands of Circassians. Russia sold Alaska to the United States in 1867. Defeat in the Crimean War pushed Alexander II to free the serfs in 1861. Defeat by Japan in 1905 and the losses of the First World War brought revolution in 1917, and the Soviet Union kept most of the empire's lands until 1991.
 
 ## Questions
+
 Type: short
-Q: Who was crowned the first tsar of Russia in 1547?
+Q: Who was the first ruler crowned tsar, in 1547?
 A: Ivan IV
-Also: Ivan the Terrible ; Ivan IV the Terrible
-Choices: Peter the Great ; Ivan III
-Why: Ivan IV took the title tsar, from Caesar, claiming Byzantine-style imperial authority.
+Also: Ivan the Terrible
+Choices: Peter the Great ; Ivan III ; Catherine the Great
+Why: Ivan IV took the title tsar and conquered Kazan and Astrakhan.
 
 Type: short
-Q: Which tsar founded St Petersburg and forced Western-style reforms?
-A: Peter the Great
-Also: Peter I ; Peter
-Choices: Catherine the Great ; Nicholas II
-Why: Peter built his new capital on the Baltic in 1703 as Russia's window on Europe.
-
-Type: short
-Q: What drew Russians across Siberia to the Pacific?
+Q: What resource drew Russians across Siberia?
 A: Furs
-Also: the fur trade ; sable furs
-Choices: Gold ; Spices
-Why: Furs, especially sable, were Russia's most valuable export, and Cossacks pushed east to collect them as tribute.
+Also: fur ; sable
+Choices: Gold ; Spices ; Silver
+Why: Sable and other furs were Russia's most valuable export, so traders kept pushing east.
 
 Type: short
-Q: When did Alexander II free the serfs?
-A: 1861
-Choices: 1917 ; 1721
-Why: After defeat in the Crimean War exposed Russia's backwardness, Alexander II emancipated the serfs in 1861.
+Q: What was yasak?
+A: Tribute in furs taken from Siberian peoples
+Also: fur tribute
+Choices: A Cossack fort ; A tax on Moscow's merchants ; A Mongol cavalry unit
+Why: Russian officials often held hostages to force local peoples to pay it.
+
+Type: short
+Q: Which Cossack leader crossed the Urals in 1582 to attack the Khanate of Sibir?
+A: Yermak
+Also: Yermak Timofeyevich
+Choices: Ivan Moskvitin ; Semyon Dezhnev ; Stenka Razin
+Why: The Stroganov family hired him, and his campaign began the Russian conquest of Siberia.
+
+Type: short
+Q: About how long did it take Russians to get from the Urals to the Pacific?
+A: About 57 years
+Also: 57 years ; less than 60 years
+Choices: About 10 years ; About 150 years ; About 300 years
+Why: From Yermak in 1582 to the Sea of Okhotsk in 1639, roughly 90 km a year.
+
+Type: short
+Q: Which ruler founded St Petersburg in 1703?
+A: Peter the Great
+Also: Peter I
+Choices: Catherine the Great ; Ivan IV ; Alexander II
+Why: Peter wanted a port on the Baltic and a capital facing Europe.
 
 Type: explain
-Q: In two to four sentences of your own: the Russian Empire. What was it, and why does it matter?
-Model: Moscow rose after the Mongol Golden Horde weakened, throwing off its rule in 1480. Ivan IV, 'the Terrible', was crowned the first tsar in 1547. Peter the Great proclaimed the Russian Empire in 1721. Russia grew from a small principality around Moscow into the largest country on earth.
+Q: How did Russia expand from Moscow across Siberia to the Pacific?
+Model: After taking Kazan and Astrakhan in the 1550s, Russia used rivers to push east, led by Cossacks and merchants hunting furs. They built small forts and forced local peoples to pay fur tribute, often by taking hostages, while disease and violence weakened Indigenous resistance. In under 60 years they went from crossing the Urals in 1582 to the Pacific in 1639.
+Why: Good answers name the fur motive, the Cossack forts and the cost to Siberia's Indigenous peoples.

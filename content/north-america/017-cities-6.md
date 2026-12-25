@@ -4,61 +4,77 @@ title: Cities of Mexico, Cuba, Panama and Hawaii
 unit: cities
 visuals: photo:Honolulu | map:Cuba | links
 builds_on: cities-5
+sources: Mexico City, Wikipedia => https://en.wikipedia.org/wiki/Mexico_City ;; Cancún, Wikipedia => https://en.wikipedia.org/wiki/Canc%C3%BAn ;; Old Havana, Wikipedia => https://en.wikipedia.org/wiki/Old_Havana ;; ʻIolani Palace, Wikipedia => https://en.wikipedia.org/wiki/%CA%BBIolani_Palace
 ---
 
 ## Why it matters
 
 In this lesson: Honolulu, Mexico City, Guadalajara, Monterrey, Cancún, Tijuana, Havana and Panama City.
 
-South of the US border lie some of the biggest and oldest cities in the Americas. Mexico City was a great capital before Europeans arrived; Havana was the treasure port of Spain's empire. Add Honolulu in the Pacific, and this lesson covers the edges of North America.
+South of the US border and out in the Pacific are some of the oldest and fastest-changing cities in North America. Mexico City is bigger than any city in Canada or the US, Cancún is a favourite winter escape for Canadians, and three Mexican cities hosted 2026 World Cup games.
 
 ## The basic idea
 
-Mexico City is one of the largest cities in the world, with over 20 million people in its metro area. It is built on the site of Tenochtitlan, the Aztec capital on a lake island, which Spanish conquistadors captured in 1521. Because it sits on old lake beds, parts of the city are sinking, and earthquakes hit it hard.
+**Mexico City** has more than 20 million people in its metro area, among the largest urban areas in the world. It stands on the site of Tenochtitlan, the Aztec capital built on an island in Lake Texcoco, which Spanish forces captured in 1521. Because much of the city sits on old lake-bed clay, and wells pump water from beneath it, the ground is slowly sinking, and earthquakes shake the soft soil hard.
 
-Mexico's next two cities have their own roles. Guadalajara, the second city, is the home of mariachi music and tequila, which comes from the nearby town of the same name, and is now a tech hub. Monterrey, near the US border, is Mexico's industrial and business powerhouse, closely tied to Texas trade.
+Mexico's next two cities have their own roles. **Guadalajara**, the second city, is the home of mariachi music and close to the town of Tequila, where the drink comes from; it is also a tech hub. **Monterrey**, about 200 km from the Texas border, is Mexico's industrial and business powerhouse. All three cities hosted matches at the 2026 FIFA World Cup.
+
+Two border and beach cities show Mexico's ties to the north. **Tijuana**, across from San Diego, has one of the busiest land border crossings in the world and many factories serving US markets. **Cancún** was a nearly empty sandbar until the Mexican government picked it for planned tourist development around 1970; it is now one of the busiest resort areas in the Americas.
+
+Beyond Mexico, **Havana**, Cuba's capital, was the meeting point for Spain's treasure fleets for centuries; Old Havana is a UNESCO World Heritage Site. **Panama City** sits at the Pacific end of the Panama Canal and is a banking hub. **Honolulu**, on Oahu, is Hawaii's capital and the only US city with a royal palace, ʻIolani Palace, from the Hawaiian kingdom.
 
 ## How it works
 
-Two border and beach cities show Mexico's links to the US. Tijuana, across from San Diego, has one of the busiest land border crossings in the world and many factories serving US markets. Cancún was a nearly empty strip of beach until the Mexican government chose it for tourism development in 1970; now it is one of the busiest resorts in the Americas.
+Example: Studies using satellite radar have measured parts of Mexico City sinking by more than 20 cm a year. At 20 cm a year, a street drops 20 × 10 = 200 cm, or 2 metres, in a decade. That is why some old churches tilt, pipes crack and the Metro needs constant repairs. The cause is simple: the city pumps groundwater from the clay beneath it faster than rain refills it, and the clay squeezes down like a drying sponge.
 
-Havana, Cuba's capital, was the gathering point for Spain's treasure fleets for centuries; its colonial old town is a World Heritage site, and its 1950s American cars are a legacy of the US embargo since 1962. Panama City sits at the Pacific end of the Panama Canal and is a banking hub.
-
-Honolulu, on Oahu, is Hawaii's capital, the only US state capital with a royal palace, Iolani, from the days of the Hawaiian kingdom.
+Havana's old American cars tell another story. After the US embargo of 1962 cut off new imports, Cubans kept their 1950s Chevrolets and Fords running for decades.
 
 ## Watch out for
 
-Tenochtitlan was the Aztec capital where Mexico City now stands. Cancún is a planned resort, not an old city. Havana's old American cars come from the period before the 1962 embargo cut off new imports.
+Tenochtitlan was the Aztec capital where Mexico City stands today, not a separate ruin. Cancún is a planned resort, not an old colonial city. And Panama City, Panama, is different from Panama City, Florida.
 
 ## Questions
 
-Type: recall
+Type: short
+Q: Which Aztec capital stood where Mexico City is today?
+A: Tenochtitlan
+Choices: Teotihuacan ; Chichén Itzá ; Tikal
+Why: Spanish forces captured the island city in 1521.
+
+Type: short
 Q: Why is Mexico City sinking?
-A: It is built on old lake beds, the site of the Aztec capital Tenochtitlan, and pumping water from underground makes the soft ground subside.
-Why: Some areas sink by tens of centimetres a year.
+A: Groundwater is pumped out of the clay beneath it
+Also: groundwater pumping ; pumping water from under the city
+Choices: Volcanic eruptions ; Rising sea levels ; Heavy skyscrapers alone
+Why: The old lake-bed clay compresses as water is removed.
 
 Type: short
-Q: Which Mexican resort city was a nearly empty strip of beach until the government developed it for tourism from 1970?
-A: Cancún.
-Also: Cancun
-Why: It is now one of the busiest resorts in the Americas.
+Q: At 20 cm a year, how far would a street in Mexico City sink in 10 years?
+A: 2 metres
+Also: 200 cm ; 2 m
+Choices: 20 cm ; 50 cm ; 20 metres
+Why: 20 cm times 10 years is 200 cm, which is 2 metres.
 
 Type: short
-Q: Which Mexican city is the home of mariachi music and tequila?
-A: Guadalajara.
-Why: The town of Tequila is nearby.
+Q: Which Mexican city is the home of mariachi music?
+A: Guadalajara
+Choices: Monterrey ; Puebla ; Tijuana
+Why: Guadalajara and the state of Jalisco are the heartland of mariachi.
 
 Type: short
-Q: Why are there so many 1950s American cars in Havana?
-A: The US embargo from 1962 cut off new car imports, so Cubans kept old cars running.
-Also: the US embargo ; embargo
-Why: Many have been patched with parts from other vehicles.
+Q: Which Mexican beach city was a planned tourist development begun around 1970?
+A: Cancún
+Choices: Acapulco ; Puerto Vallarta ; Veracruz
+Why: The government chose an almost empty sandbar and built a resort city.
 
 Type: short
-Q: Which is the only US state capital with a royal palace?
-A: Honolulu.
-Why: Iolani Palace was the home of Hawaii's monarchs.
+Q: Which Mexican city sits right across the border from San Diego?
+A: Tijuana
+Choices: Monterrey ; Ciudad Juárez ; Mexicali
+Why: The San Ysidro crossing between them is one of the busiest in the world.
 
-Type: explain
-Q: In two to four sentences of your own, explain how Mexico's cities reflect its links with the United States.
-Model: Border cities like Tijuana and Monterrey are tied to US trade, with factories and busy crossings. Cancún was built for tourists, many of them American. Even Mexico City's economy depends heavily on exports to the US under the USMCA.
+Type: short
+Q: Which US city has a royal palace from the days of the Hawaiian kingdom?
+A: Honolulu
+Choices: Hilo ; Anchorage ; San Juan
+Why: ʻIolani Palace was the home of Hawaii's last monarchs.

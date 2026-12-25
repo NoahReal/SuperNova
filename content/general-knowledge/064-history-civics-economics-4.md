@@ -1,86 +1,83 @@
 ---
 id: history-civics-economics-4
-title: Decolonization, Universal Declaration of Human… and Information Revolution
+title: The postwar world: rights, independence, trade and reading the past
 unit: history-civics-economics
 visuals: photo:Information Age | links
 builds_on: history-civics-economics-3
 photo_from: core-general-knowledge-250/history-civics-economics-4
+sources: Universal Declaration of Human Rights, Wikipedia => https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights ;; John Peters Humphrey, Wikipedia => https://en.wikipedia.org/wiki/John_Peters_Humphrey ;; Year of Africa, Wikipedia => https://en.wikipedia.org/wiki/Year_of_Africa ;; Nixon shock, Wikipedia => https://en.wikipedia.org/wiki/Nixon_shock
 ---
 
 ## Why it matters
 
-In this lesson: Decolonization, Universal Declaration of Human Rights (1, Information Revolution, Propaganda & censorship, Primary vs. secondary sources, Historical context (presentism), Trade routes & globalization and Fiat currency.
+In this lesson: Decolonization, Universal Declaration of Human Rights, Trade routes and globalization, Fiat currency, Primary vs. secondary sources and Historical context (presentism).
+
+Most of the world's countries became independent in living memory, the money in your wallet is backed by trust rather than gold, and much of what you buy crossed an ocean in a steel box. This lesson explains how that world took shape and how historians judge evidence about it.
 
 ## The basic idea
 
-Explain: Decolonization. Mid-20th-century wave in which numerous colonies across Asia, Africa, and the Caribbean gained independence.
+After 1945, the world was rebuilt around independent nations, shared ideas of human rights and trade on an enormous scale.
 
-Explain: Universal Declaration of Human Rights (1948). Foundational UN milestone outlining basic civil, political, economic, and social rights.
+Decolonization was the wave, mostly from the late 1940s to the 1970s, in which dozens of colonies in Asia, Africa, the Caribbean and the Pacific won independence from European empires. India and Pakistan became independent in 1947. In 1960 alone, 17 African countries gained independence, which is why it is called the Year of Africa.
 
-Explain: Information Revolution. Transition from analog and mechanical systems to semiconductors, personal computing, the internet, and smartphones.
+Long-distance trade is ancient; the Silk Road linked China and the Mediterranean for centuries. Globalization sped up after the 1950s, when standard shipping containers made moving goods by sea far cheaper. Money changed too. Fiat currency is money backed by government decree and public trust, not by gold. The last link between the US dollar and gold ended in August 1971, when President Richard Nixon suspended the dollar's conversion into gold.
 
-Explain: Propaganda & censorship. State or institutional manipulation of information to shape public opinion or suppress dissent.
+## How it works
 
-## More to know
+Historians separate two kinds of evidence. Primary sources come from the time itself: letters, diaries, laws, photographs, newspapers. Secondary sources are later works that analyse them, such as textbooks and documentaries. Both are useful, but a secondary source is only as good as the primary sources behind it.
 
-Explain: Primary vs. secondary sources. Primary sources come directly from the era/event (letters, laws, photos); secondary sources analyze or interpret them later.
+Reading the past well also means understanding its context. Presentism is judging people only by today's values without asking what they knew, believed and could do. Understanding context is not the same as excusing; it is how you explain why things happened.
 
-Explain: Historical context (presentism). Judging past actors purely by modern norms without understanding the constraints and beliefs of their time.
+Example: On December 10, 1948, in Paris, the UN General Assembly adopted the Universal Declaration of Human Rights, 30 articles setting out rights such as freedom from torture, equality before the law and the right to education. The first draft was written by a Canadian law professor, John Peters Humphrey of McGill University, and the drafting commission was chaired by Eleanor Roosevelt. Of the 58 UN members then, 48 voted in favour, none against and 8 abstained, while 2 did not vote. December 10 is now marked as Human Rights Day.
 
-Explain: Trade routes & globalization. Long-distance trade (from Silk Road caravans to container shipping) links distant economies and cultures.
+## Watch out for
 
-Explain: Fiat currency. Money backed by government decree and trust rather than a physical commodity like gold.
+Assuming a primary source is automatically true. A wartime newspaper or government poster is a primary source, but it may be propaganda. Primary means "from the time", not "accurate"; always ask who made it and why.
 
 ## Questions
 
-Type: recall
-Q: Explain: Decolonization.
-A: Mid-20th-century wave in which numerous colonies across Asia, Africa, and the Caribbean gained independence.
-Choices: Systematic, state-sponsored genocide of six million European Jews and millions of others by Nazi Germany. ; A monopoly has a single dominant seller with little competition, often raising prices and reducing choice.
+Type: short
+Q: In which year did India and Pakistan become independent?
+A: 1947
+Choices: 1919 ; 1960 ; 1971
+Why: British rule over the subcontinent ended in August 1947 with partition into two states.
 
-Type: recall
-Q: Explain: Universal Declaration of Human Rights (1948).
-A: Foundational UN milestone outlining basic civil, political, economic, and social rights.
-Choices: Deadliest conflict in human history, fought between the Allies and Axis powers across Europe, Asia, and the Pacific. ; Voting, staying informed, jury duty, and local engagement keep institutions accountable.
+Type: short
+Q: Why is 1960 called the Year of Africa?
+A: 17 African countries gained independence that year
+Also: many African countries became independent ; seventeen countries became independent
+Choices: The African Union was founded that year ; Africa's first railway opened ; The Suez Canal was built
+Why: The wave of independence peaked that year, mostly in former French colonies.
 
-Type: recall
-Q: Explain: Information Revolution.
-A: Transition from analog and mechanical systems to semiconductors, personal computing, the internet, and smartphones.
-Choices: Tariffs are taxes on imports, quotas cap import quantities, subsidies lower domestic production costs. ; Global industrial conflict sparked in Europe that toppled major empires and redrew maps.
+Type: short
+Q: Which Canadian wrote the first draft of the Universal Declaration of Human Rights?
+A: John Peters Humphrey
+Also: John Humphrey ; Humphrey
+Choices: Lester B. Pearson ; Pierre Trudeau ; Tommy Douglas
+Why: Humphrey, a McGill law professor, directed the UN's human rights division.
 
-Type: recall
-Q: Explain: Propaganda & censorship.
-A: State or institutional manipulation of information to shape public opinion or suppress dissent.
-Choices: Costs or benefits of an economic activity experienced by third parties not involved in the transaction (e.g., pollution). ; Deflation is falling overall prices, disinflation is a slowdown in the rate of inflation.
+Type: short
+Q: What backs a fiat currency like the Canadian dollar?
+A: Government decree and public trust
+Also: trust in the government ; the government's authority
+Choices: Gold held in a vault ; Silver coins ; Oil reserves
+Why: Fiat money has value because people and governments accept it, not because it can be exchanged for a commodity.
 
-Type: recall
-Q: Explain: Primary vs. secondary sources.
-A: Primary sources come directly from the era/event (letters, laws, photos), secondary sources analyze or interpret them later.
-Choices: International organization established after WWII to promote peace, security, diplomacy, and cooperation. ; Global industrial conflict sparked in Europe that toppled major empires and redrew maps.
+Type: short
+Q: Which of these is a primary source on the First World War?
+A: A soldier's letter home from 1916
+Also: a soldier's letter
+Choices: A 2014 documentary about the war ; A history textbook chapter ; A modern encyclopedia article
+Why: Primary sources were created at the time by people who lived through events.
 
-Type: recall
-Q: Explain: Historical context (presentism).
-A: Judging past actors purely by modern norms without understanding the constraints and beliefs of their time.
-Choices: Voting, staying informed, jury duty, and local engagement keep institutions accountable. ; Primary sources come directly from the era/event (letters, laws, photos), secondary sources analyze or interpret them later.
-
-Type: recall
-Q: Explain: Trade routes & globalization.
-A: Long-distance trade (from Silk Road caravans to container shipping) links distant economies and cultures.
-Choices: An asset puts value/cash in your pocket or holds worth, a liability is an obligation or debt you owe. ; Roughly 10,000+ years ago, farming and animal domestication enabled settled communities, surpluses, and complex states.
-
-Type: recall
-Q: Explain: Fiat currency.
-A: Money backed by government decree and trust rather than a physical commodity like gold.
-Choices: State or institutional manipulation of information to shape public opinion or suppress dissent. ; A constitution defines government powers, procedures, and limits/rights to prevent unchecked authority.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Decolonization, Universal Declaration of Human Rights (1, Information Revolution, Propaganda & censorship).
-Model: Explain: Decolonization. Mid-20th-century wave in which numerous colonies across Asia, Africa, and the Caribbean gained independence. Explain: Universal Declaration of Human Rights (1948). Foundational UN milestone outlining basic civil, political, economic, and social rights. Explain: Information Revolution. Transition from analog and mechanical systems to semiconductors, personal computing, the internet, and smartphones.
+Type: short
+Q: What is presentism?
+A: Judging the past only by today's values
+Also: judging past people by modern standards
+Choices: Studying only recent history ; Using present tense in history essays ; Ignoring primary sources
+Why: Historians try to understand people in the context of their own time.
 
 Type: explain
-Q: Compare Decolonization and Universal Declaration of Human Rights (1948). What is each one, and what is the key difference between them?
-Model: Explain: Decolonization. Mid-20th-century wave in which numerous colonies across Asia, Africa, and the Caribbean gained independence. Explain: Universal Declaration of Human Rights (1948). Foundational UN milestone outlining basic civil, political, economic, and social rights.
-
-Type: explain
-Q: Compare Information Revolution and Propaganda & censorship. What is each one, and what is the key difference between them?
-Model: Explain: Information Revolution. Transition from analog and mechanical systems to semiconductors, personal computing, the internet, and smartphones. Explain: Propaganda & censorship. State or institutional manipulation of information to shape public opinion or suppress dissent.
+Q: Why should a historian treat a government poster from 1940 carefully, even though it is a primary source?
+Model: The poster really is from the time, so it shows what the government wanted people to believe and how it tried to persuade them. But it was made to influence opinion, so its claims may be exaggerated, one-sided or false. It is excellent evidence of the message, and weak evidence that the message was true.
+Why: Asking who made a source and why it was made decides what it can actually prove.
