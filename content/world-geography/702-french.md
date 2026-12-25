@@ -3,102 +3,78 @@ id: french
 title: Where French is spoken
 unit: languages
 visuals: flags:ca=Canada;cd=Democratic Republic of the Congo;td=Chad;ne=Niger;ml=Mali;cf=Central African Republic;mg=Madagascar;fr=France | map:Canada ; Democratic Republic of the Congo ; Chad ; Niger ; Mali ; Central African Republic ; Madagascar ; France | links
+sources: French language, Wikipedia => https://en.wikipedia.org/wiki/French_language ;; Mali drops French as official language, Africanews => https://www.africanews.com/2023/07/26/mali-drops-french-as-official-language/ ;; Hausa replaces French as the official language of Niger, Global Voices => https://globalvoices.org/2025/06/28/hausa-replaces-french-as-the-official-language-of-niger-in-a-bold-assertion-of-sovereignty/ ;; Burkina abandons French as an official language, Africanews => https://www.africanews.com/2023/12/07/burkina-abandons-french-as-an-official-language/
 ---
 
 ## Why it matters
 
-French is an official or main language in 31 countries, a map of history: empires, trade and migration spread it.
+In this lesson: Canada, the Democratic Republic of the Congo, Chad, Niger, Mali, the Central African Republic, Madagascar and France.
+
+French is one of Canada's two official languages, and it is one of the six official languages of the United Nations and an official language of the Olympics. Most of the world's French speakers no longer live in Europe but in Africa, and that shift is changing the language's future.
 
 ## The basic idea
 
-The largest countries where French is official: Canada, Democratic Republic of the Congo, Chad, Niger, Mali, Central African Republic, Madagascar and France.
+French spread from France through two waves of empire. In the 1600s and 1700s French settlers founded New France along the St. Lawrence, which is why Quebec, Acadia and other parts of Canada speak French today. In the late 1800s France built a huge empire in West and Central Africa and the Indian Ocean, and Belgium, a partly French-speaking country, ruled the Congo. After independence around 1960, many of these countries kept French for government and schools.
+
+Today French is official in more than 25 countries. By area, the largest where it has been official are Canada, the Democratic Republic of the Congo, Chad, Niger, Mali, the Central African Republic, Madagascar and France. The OIF, the international organization of French-speaking countries, estimated about 321 million people could speak French in 2022, and most of them live in Africa.
 
 ## How it works
 
-Canada borders the United States.
+Because Africa's population is young and growing fast, the number of French speakers there is rising much faster than in Europe or Canada.
 
-Democratic Republic of the Congo borders Angola, Burundi, the Central African Republic, the Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda and Zambia.
+Example: In the Democratic Republic of the Congo, the number of people who speak French grew from about 31 million in 2010 to about 68 million in 2025. That is an increase of 68 − 31, or 37 million, and 68 ÷ 31 is about 2.2, so the number more than doubled in 15 years. France itself has about 68 million people, so the DRC may already have about as many French speakers as France. Projections for 2050 range from about 470 million to over a billion French speakers worldwide, the large majority in Africa.
 
-Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
+## Watch out for
 
-Niger is landlocked, with no coastline, and borders Algeria, Benin, Burkina Faso, Chad, Libya, Mali and Nigeria.
-
-Mali is landlocked, with no coastline, and borders Algeria, Burkina Faso, Guinea, Côte d'Ivoire (Ivory Coast), Mauritania, Niger and Senegal.
-
-Central African Republic is landlocked, with no coastline, and borders Cameroon, Chad, the Democratic Republic of the Congo, the Republic of the Congo, South Sudan and Sudan.
-
-## Going deeper
-
-Canada: capital Ottawa, 9,984,670 km², in North America.
-
-Democratic Republic of the Congo: capital Kinshasa, 2,344,858 km², in Middle Africa.
-
-Chad: capital N'Djamena, 1,284,000 km², in Middle Africa.
-
-Niger: capital Niamey, 1,267,000 km², in Western Africa.
-
-Mali: capital Bamako, 1,240,192 km², in Western Africa.
-
-Central African Republic: capital Bangui, 622,984 km², in Middle Africa.
-
-Madagascar: capital Antananarivo, 587,041 km², in Eastern Africa.
-
-France: capital Paris, 551,695 km², in Western Europe.
-
-## In context
-
-Of these, Canada is the largest, at 9,984,670 km², and France the smallest, at 551,695 km². Africa, Americas, Asia, Europe and Oceania each have at least one.
+Lists of French-speaking countries go out of date. Mali's 2023 constitution made 13 national languages official and kept French only as a working language. Burkina Faso did the same in December 2023, and in March 2025 Niger made Hausa its official language and relegated French to a working language. All three also left the OIF that month. French is still widely used in their schools and offices.
 
 ## Questions
 
 Type: short
-Q: Name a country where French is an official language.
-A: Canada
-Also: Democratic Republic of the Congo ; Chad ; Niger ; Mali ; Central African Republic ; Madagascar ; France ; Cameroon ; Republic of the Congo ; Côte d'Ivoire (Ivory Coast) ; Burkina Faso ; Gabon ; Guinea ; Senegal ; Benin ; Togo ; Switzerland ; Belgium ; Equatorial Guinea ; Burundi ; Haiti ; Rwanda ; Djibouti ; Vanuatu ; Lebanon ; Luxembourg ; Mauritius ; Comoros ; Seychelles ; Monaco ; DR Congo ; DRC ; Congo-Kinshasa ; Congo ; Congo-Brazzaville ; Côte d'Ivoire ; Ivory Coast
-Why: Any of these: Canada, Democratic Republic of the Congo, Chad, Niger, Mali, Central African Republic, Madagascar and France.
+Q: Which Canadian province has French as its only official language?
+A: Quebec
+Choices: New Brunswick ; Ontario ; Manitoba
+Why: New Brunswick is officially bilingual; Quebec uses French alone.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Canada
-A: Canada
-Choices: Mexico ; United States ; Democratic Republic of the Congo
-Why: Canada. Canada borders the United States.
+Q: Where do most of the world's French speakers live?
+A: Africa
+Choices: Europe ; North America ; Asia
+Why: Africa's young, fast-growing population is driving the increase.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Democratic Republic of the Congo
-A: Democratic Republic of the Congo
-Also: DR Congo ; DRC ; Congo-Kinshasa
-Choices: South Sudan ; Angola ; Gabon
-Why: Democratic Republic of the Congo. Democratic Republic of the Congo borders Angola, Burundi, the Central African Republic, the Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda and Zambia.
+Q: About how many people could speak French in 2022, according to the OIF?
+A: About 321 million
+Also: 321 million ; about 320 million ; about 300 million
+Choices: About 32 million ; About 1 billion ; About 80 million
+Why: That counts everyone able to speak it, not just native speakers.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Chad
-A: Chad
-Choices: Cameroon ; Niger ; Equatorial Guinea
-Why: Chad. Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
+Q: Which European country, besides France, ruled the Congo and spread French there?
+A: Belgium
+Choices: Portugal ; Germany ; Spain
+Why: Belgium, which is partly French-speaking, ruled the Congo until 1960.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Niger
-A: Niger
-Choices: Benin ; Nigeria ; Mali
-Why: Niger. Niger is landlocked, with no coastline, and borders Algeria, Benin, Burkina Faso, Chad, Libya, Mali and Nigeria.
+Q: About how many times did the number of French speakers in the DRC grow from 2010 to 2025?
+A: About 2.2 times
+Also: more than doubled ; 2.2
+Choices: About 1.1 times ; About 5 times ; About 10 times
+Why: It went from about 31 million to about 68 million.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Mali
-A: Mali
-Choices: Guinea ; Senegal ; Niger
-Why: Mali. Mali is landlocked, with no coastline, and borders Algeria, Burkina Faso, Guinea, Côte d'Ivoire (Ivory Coast), Mauritania, Niger and Senegal.
+Q: Which language did Niger make official in 2025, in place of French?
+A: Hausa
+Choices: Arabic ; Swahili ; Wolof
+Why: French became a working language instead.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Barbados, Chad and Democratic Republic of the Congo?
-A: Barbados
-Choices: Democratic Republic of the Congo ; Chad
-Why: Barbados is not one of them; Democratic Republic of the Congo and Chad are.
+Q: Which of these is one of the six official languages of the United Nations?
+A: French
+Choices: German ; Portuguese ; Italian
+Why: The six are Arabic, Chinese, English, French, Russian and Spanish.
 
 Type: explain
-Q: Why is French spoken in so many countries?
-Model: French spread mainly through empire, trade, religion and migration, and many countries kept it after independence as a language of government, education and business.
+Q: Why are Mali, Burkina Faso and Niger moving away from French as an official language?
+Model: French was the language of colonial rule, and only a minority of people in these countries speak it well. Their military-led governments have raised local languages such as Bambara and Hausa to official status, saying they want to assert independence from France. French remains a working language because it is still used in schools, offices and dealings with other countries.
+Why: Choosing an official language is also a statement about identity and history.

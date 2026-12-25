@@ -3,102 +3,79 @@ id: largest
 title: The largest countries
 unit: patterns
 visuals: flags:ru=Russia;ca=Canada;cn=China;us=United States;br=Brazil;au=Australia;in=India;ar=Argentina | map:Russia ; Canada ; China ; United States ; Brazil ; Australia ; India ; Argentina | links
+sources: List of countries and dependencies by area, Wikipedia => https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area ;; List of countries and dependencies by population, Wikipedia => https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population
 ---
 
 ## Why it matters
 
-Eight countries cover about half of the world's land. Knowing them gives you the outline of the world map.
+In this lesson: Russia, Canada, China, the United States, Brazil, Australia, India and Argentina.
+
+Eight countries cover almost half of all the land on Earth, and Canada is second among them. Learn these eight and you have the outline of the world map: almost every big shape you see on a globe belongs to one of them.
 
 ## The basic idea
 
-From largest: Russia (17,098,242 km²), Canada (9,984,670 km²), China (9,706,961 km²), United States (9,372,610 km²), Brazil (8,515,767 km²), Australia (7,692,024 km²), India (3,287,590 km²) and Argentina (2,780,400 km²). Russia alone is larger than the next country, Canada, by about 7 million km².
+From largest to smallest, the eight giants are Russia (about 17.1 million km²), Canada (about 10 million), China and the United States (each about 9.5 to 9.6 million), Brazil (8.5 million), Australia (7.7 million), India (3.3 million) and Argentina (2.8 million). Russia stands far ahead: it is bigger than Canada by about 7.1 million km², an extra area nearly the size of Australia.
+
+Big countries are big in different ways. Russia, Canada and Australia are huge but mostly empty, because so much of their land is frozen, forested or desert. China and India are huge and crowded, with more than 1.4 billion people each. Brazil holds most of the Amazon rainforest. Every inhabited continent except Africa has at least one of the eight. The biggest in Africa, Algeria, ranks tenth, just behind Kazakhstan, the largest country with no coastline.
 
 ## How it works
 
-Russia borders Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, North Korea, Latvia, Lithuania, Mongolia, Norway, Poland and Ukraine.
+To compare a group of countries to the whole world, add their areas and divide by the world total.
 
-Canada borders the United States.
+Example: Using the areas in the Wikipedia list, the eight add up to 17.10 + 9.98 + 9.60 + 9.53 + 8.51 + 7.74 + 3.29 + 2.78, or about 68.5 million km². Earth's total land area, including Antarctica, is about 148.9 million km². So 68.5 ÷ 148.9 is about 0.46: these eight countries hold about 46 per cent of all land. Leave out Antarctica, which belongs to no country, and the share rises to about half.
 
-China borders Afghanistan, Bhutan, Myanmar, India, Kazakhstan, Nepal, North Korea, Kyrgyzstan, Laos, Mongolia, Pakistan, Russia, Tajikistan and Vietnam.
+Area shapes daily life too. Canada's 9.98 million km² with about 41.8 million people gives only about 4 people per km², while India's 3.29 million km² with more than 1.4 billion people gives over 430.
 
-United States borders Canada and Mexico.
+## Watch out for
 
-Brazil borders Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay and Venezuela.
-
-Australia shares no land border with any country; it is surrounded by sea.
-
-## Going deeper
-
-Russia: capital Moscow, 17,098,242 km², in Eastern Europe.
-
-Canada: capital Ottawa, 9,984,670 km², in North America.
-
-China: capital Beijing, 9,706,961 km², in Eastern Asia.
-
-United States: capital Washington D.C., 9,372,610 km², in North America.
-
-Brazil: capital Brasília, 8,515,767 km², in South America.
-
-Australia: capital Canberra, 7,692,024 km², in Australia and New Zealand.
-
-India: capital New Delhi, 3,287,590 km², in Southern Asia.
-
-Argentina: capital Buenos Aires, 2,780,400 km², in South America.
-
-## In context
-
-Of these, Russia is the largest, at 17,098,242 km², and Argentina the smallest, at 2,780,400 km². Americas, Asia, Europe and Oceania each have at least one.
+China and the United States swap third and fourth place depending on the source. The UN and the CIA count the US's coastal and territorial waters, which puts it ahead. On land alone, China is larger. If a quiz insists on one order, check which measure it uses.
 
 ## Questions
 
 Type: short
-Q: Name one of the eight largest countries by area.
-A: Russia
-Also: Canada ; China ; United States ; Brazil ; Australia ; India ; Argentina ; USA ; United States of America ; America
-Why: Any of these: Russia, Canada, China, United States, Brazil, Australia, India and Argentina.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Russia
-A: Russia
-Choices: Belarus ; Ukraine ; China
-Why: Russia. Russia borders Azerbaijan, Belarus, China, Estonia, Finland, Georgia, Kazakhstan, North Korea, Latvia, Lithuania, Mongolia, Norway, Poland and Ukraine.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Canada
+Q: Which is the second-largest country in the world?
 A: Canada
-Choices: United States ; Mexico ; Brazil
-Why: Canada. Canada borders the United States.
+Choices: China ; The United States ; Brazil
+Why: Canada covers about 9.98 million km², behind only Russia.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: China
-A: China
-Choices: India ; North Korea ; Mongolia
-Why: China. China borders Afghanistan, Bhutan, Myanmar, India, Kazakhstan, Nepal, North Korea, Kyrgyzstan, Laos, Mongolia, Pakistan, Russia, Tajikistan and Vietnam.
+Q: By about how much is Russia larger than Canada?
+A: About 7 million km²
+Also: 7 million ; 7.1 million km²
+Choices: About 700,000 km² ; About 1 million km² ; About 15 million km²
+Why: 17.1 million minus 9.98 million is about 7.1 million km², nearly another Australia.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: United States
-A: United States
-Also: USA ; United States of America ; America
-Choices: Mexico ; Canada ; Brazil
-Why: United States. United States borders Canada and Mexico.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Brazil
+Q: Which is the largest country in South America?
 A: Brazil
-Choices: Peru ; Paraguay ; Suriname
-Why: Brazil. Brazil borders Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay and Venezuela.
+Choices: Argentina ; Peru ; Colombia
+Why: Brazil is fifth in the world at about 8.5 million km².
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Canada, China and Croatia?
-A: Croatia
-Choices: Canada ; China
-Why: Croatia is not one of them; Canada and China are.
+Q: About what share of Earth's land, including Antarctica, do the eight largest countries cover?
+A: About 46 per cent
+Also: 46% ; almost half
+Choices: About 10 per cent ; About 25 per cent ; About 75 per cent
+Why: About 68.5 million km² out of about 148.9 million km².
+
+Type: short
+Q: Which is the largest country in Africa, ranked tenth in the world?
+A: Algeria
+Choices: The Democratic Republic of the Congo ; Sudan ; Egypt
+Why: Algeria covers about 2.38 million km², most of it in the Sahara.
+
+Type: short
+Q: Which is the eighth-largest country in the world?
+A: Argentina
+Choices: Kazakhstan ; Mexico ; India
+Why: Argentina covers about 2.78 million km², just ahead of Kazakhstan.
+
+Type: order
+Q: Put these countries in order from largest to smallest by area.
+Items: Russia ; Canada ; Brazil ; Australia ; India ; Argentina
+Why: About 17.1, 10.0, 8.5, 7.7, 3.3 and 2.8 million km².
 
 Type: explain
-Q: Why do the largest countries matter for understanding the world map?
-Model: The eight largest countries cover about half of the world's land, so they shape the outline of every continent: Russia across northern Eurasia, Canada and the United States across North America, Brazil in South America, Australia, China, India and Argentina.
+Q: Why do sources disagree about whether China or the United States is the third-largest country?
+Model: The United States' official figure includes its coastal and territorial waters, while China's figure covers land and inland water only. Counting land alone, China is a little larger, but adding the US's waters puts the US ahead. The answer depends on what you count as part of a country's area.
+Why: Rankings are only as good as the definition behind the numbers.

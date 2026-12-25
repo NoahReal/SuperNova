@@ -3,101 +3,78 @@ id: landlocked-africa
 title: Landlocked countries of Africa
 unit: patterns
 visuals: flags:td=Chad;ne=Niger;ml=Mali;et=Ethiopia;zm=Zambia;cf=Central African Republic;ss=South Sudan;bw=Botswana | map:Chad ; Niger ; Mali ; Ethiopia ; Zambia ; Central African Republic ; South Sudan ; Botswana | links
+sources: Landlocked country, Wikipedia => https://en.wikipedia.org/wiki/Landlocked_country ;; Addis Ababa-Djibouti Railway, Wikipedia => https://en.wikipedia.org/wiki/Addis_Ababa%E2%80%93Djibouti_Railway ;; List of countries and dependencies by area, Wikipedia => https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
 ---
 
 ## Why it matters
 
-A landlocked country has no coastline, so its trade must cross a neighbour to reach the sea. That shapes its economy and its politics.
+In this lesson: Chad, Niger, Mali, Ethiopia, Zambia, the Central African Republic, South Sudan and Botswana.
+
+Africa has more landlocked countries than any other continent: 16 of the world's 44. Every phone, tractor or bag of fertilizer they import has to cross someone else's border first, which makes goods dearer and trade slower, and helps explain why many of the world's poorest countries have no coast.
 
 ## The basic idea
 
-Africa has 16 landlocked countries: Chad, Niger, Mali, Ethiopia, Zambia, Central African Republic, South Sudan, Botswana, Zimbabwe, Burkina Faso, Uganda, Malawi, Lesotho, Burundi, Rwanda and Eswatini.
+A landlocked country has no coastline on the open ocean. Africa's 16 are Chad, Niger, Mali, Ethiopia, Zambia, the Central African Republic, South Sudan, Botswana, Zimbabwe, Burkina Faso, Uganda, Malawi, Lesotho, Burundi, Rwanda and Eswatini. Many of their borders were drawn by European colonial powers in the late 1800s, with little thought for access to the sea.
+
+The biggest are in the Sahara and Sahel: Chad (about 1.28 million km²), Niger and Mali, each more than three times the size of Germany. Others sit in the high middle and east of the continent, like Ethiopia, which lost its Red Sea coast when Eritrea became independent in 1993, and Zambia, Zimbabwe and Malawi in the south-central plateau. South Sudan exports its oil through a pipeline across Sudan to the Red Sea. Lesotho is the extreme case: it is completely surrounded by one country, South Africa.
 
 ## How it works
 
-Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
+Being landlocked raises costs. A United Nations trade agency found that landlocked developing countries pay much more to ship goods than coastal ones; in Asia, about three times as much. International law gives landlocked countries a right to pass through their neighbours to the sea, but they still depend on those neighbours' roads, ports, fees and politics. Of the 12 countries with the lowest human development scores, nine are landlocked.
 
-Niger is landlocked, with no coastline, and borders Algeria, Benin, Burkina Faso, Chad, Libya, Mali and Nigeria.
+Example: Ethiopia, with about 135 million people, is the most populous landlocked country in the world, and more than 95 per cent of its trade goes through the port of Djibouti. In 2018 the 759 km Addis Ababa-Djibouti Railway began commercial service. Planners expected it to cut freight time from about three days by road to about 12 hours. Three days is 72 hours, so 72 ÷ 12 means the train is about six times faster.
 
-Mali is landlocked, with no coastline, and borders Algeria, Burkina Faso, Guinea, Côte d'Ivoire (Ivory Coast), Mauritania, Niger and Senegal.
+## Watch out for
 
-Ethiopia is landlocked, with no coastline, and borders Djibouti, Eritrea, Kenya, Somalia, South Sudan and Sudan.
-
-Zambia is landlocked, with no coastline, and borders Angola, Botswana, the Democratic Republic of the Congo, Malawi, Mozambique, Namibia, Tanzania and Zimbabwe.
-
-Central African Republic is landlocked, with no coastline, and borders Cameroon, Chad, the Democratic Republic of the Congo, the Republic of the Congo, South Sudan and Sudan.
-
-## Going deeper
-
-Chad: capital N'Djamena, 1,284,000 km², in Middle Africa.
-
-Niger: capital Niamey, 1,267,000 km², in Western Africa.
-
-Mali: capital Bamako, 1,240,192 km², in Western Africa.
-
-Ethiopia: capital Addis Ababa, 1,104,300 km², in Eastern Africa.
-
-Zambia: capital Lusaka, 752,612 km², in Eastern Africa.
-
-Central African Republic: capital Bangui, 622,984 km², in Middle Africa.
-
-South Sudan: capital Juba, 619,745 km², in Middle Africa.
-
-Botswana: capital Gaborone, 582,000 km², in Southern Africa.
-
-## In context
-
-Of these, Chad is the largest, at 1,284,000 km², and Botswana the smallest, at 582,000 km². All of them are in Africa.
+Botswana shows that being landlocked is not destiny. It has no coast, yet careful management of its diamond wealth since independence in 1966 has made it one of Africa's most stable, middle-income countries.
 
 ## Questions
 
 Type: short
-Q: Name one landlocked country in Africa.
+Q: How many of Africa's countries are landlocked?
+A: 16
+Also: sixteen
+Choices: 6 ; 26 ; 44
+Why: That is the most of any continent; there are 44 landlocked countries in the world.
+
+Type: short
+Q: Which is the largest landlocked country in Africa?
 A: Chad
-Also: Niger ; Mali ; Ethiopia ; Zambia ; Central African Republic ; South Sudan ; Botswana ; Zimbabwe ; Burkina Faso ; Uganda ; Malawi ; Lesotho ; Burundi ; Rwanda ; Eswatini ; Swaziland
-Why: Any of these: Chad, Niger, Mali, Ethiopia, Zambia, Central African Republic, South Sudan and Botswana.
+Choices: Niger ; Mali ; Ethiopia
+Why: Chad covers about 1.28 million km², just ahead of Niger.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Chad
-A: Chad
-Choices: Cameroon ; Niger ; São Tomé and Príncipe
-Why: Chad. Chad is landlocked, with no coastline, and borders Cameroon, the Central African Republic, Libya, Niger, Nigeria and Sudan.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Niger
-A: Niger
-Choices: Benin ; Nigeria ; Mali
-Why: Niger. Niger is landlocked, with no coastline, and borders Algeria, Benin, Burkina Faso, Chad, Libya, Mali and Nigeria.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Mali
-A: Mali
-Choices: Côte d'Ivoire (Ivory Coast) ; Guinea ; Senegal
-Why: Mali. Mali is landlocked, with no coastline, and borders Algeria, Burkina Faso, Guinea, Côte d'Ivoire (Ivory Coast), Mauritania, Niger and Senegal.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Ethiopia
+Q: Which is the most populous landlocked country in the world?
 A: Ethiopia
-Choices: Somalia ; Djibouti ; Eritrea
-Why: Ethiopia. Ethiopia is landlocked, with no coastline, and borders Djibouti, Eritrea, Kenya, Somalia, South Sudan and Sudan.
+Choices: Uganda ; Niger ; Zambia
+Why: It has about 135 million people.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Zambia
-A: Zambia
-Choices: Zimbabwe ; Malawi ; Botswana
-Why: Zambia. Zambia is landlocked, with no coastline, and borders Angola, Botswana, the Democratic Republic of the Congo, Malawi, Mozambique, Namibia, Tanzania and Zimbabwe.
+Q: Through which country's port does more than 95 per cent of Ethiopia's trade pass?
+A: Djibouti
+Choices: Kenya ; Somalia ; Sudan
+Why: A 759 km railway links Addis Ababa to Djibouti's port.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Bhutan, Mali and Niger?
-A: Bhutan
-Choices: Niger ; Mali
-Why: Bhutan is not one of them; Niger and Mali are.
+Q: Which landlocked country is completely surrounded by South Africa?
+A: Lesotho
+Choices: Eswatini ; Botswana ; Zimbabwe
+Why: It is one of only three countries entirely inside another.
+
+Type: short
+Q: About how much faster is the Addis Ababa-Djibouti Railway expected to move freight than trucks?
+A: About six times faster
+Also: 6 times ; six times
+Choices: About twice as fast ; About 20 times faster ; About the same
+Why: About 12 hours instead of about 72 hours.
+
+Type: short
+Q: Which landlocked African country has done well by managing its diamond wealth?
+A: Botswana
+Choices: Chad ; South Sudan ; Burundi
+Why: It has been stable and middle-income since independence in 1966.
 
 Type: explain
-Q: Why does being landlocked matter for a country in Africa?
-Model: A landlocked country depends on its neighbours' roads, railways and ports to trade by sea, which adds cost and delay and makes good relations with coastal neighbours important.
+Q: Why does being landlocked tend to make a country poorer?
+Model: A landlocked country has to send its imports and exports through a neighbour's roads and ports, paying fees and suffering delays at borders. That makes shipping much more expensive, so its goods are less competitive and imports cost more. It also depends on its neighbours staying peaceful and cooperative.
+Why: Transport costs and dependence on others act like an extra tax on all trade.

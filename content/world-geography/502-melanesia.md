@@ -14,17 +14,17 @@ Melanesia holds the most language-rich country on Earth: Papua New Guinea alone 
 
 ## The basic idea
 
-Melanesia is the chain of islands curving north and east of Australia. The name comes from Greek and means "black islands," a label European explorers gave in the 1800s. Most of the islands are volcanic or mountainous, covered in rainforest, and ringed by coral reefs.
+Melanesia is the chain of islands curving north and east of Australia. The name comes from Greek and means "black islands," a label the French navigator Jules Dumont d'Urville gave in 1832 because of the islanders' dark skin. Most of the islands are volcanic or mountainous, covered in rainforest, and ringed by coral reefs.
 
 Papua New Guinea, capital Port Moresby, is by far the biggest. It takes up the eastern half of the island of New Guinea, the second-largest island in the world; the western half belongs to Indonesia. Its 2024 count found about 10.2 million people, most living in rural villages in rugged highlands and valleys.
 
-The Solomon Islands, capital Honiara, is a double chain of islands. Honiara is on Guadalcanal, where US and Japanese forces fought one of the major campaigns of the Pacific war in 1942 and 1943. Fiji, capital Suva, has about 330 islands and around 900,000 people; about a third are Indo-Fijians, descendants of workers brought from India under British rule. Vanuatu, capital Port Vila, was once the New Hebrides, ruled jointly by Britain and France until independence in 1980. Its national language is Bislama, a creole based on English.
+The Solomon Islands, capital Honiara, is a double chain of islands. Honiara is on Guadalcanal, where US and Japanese forces fought one of the major campaigns of the Pacific war in 1942 and 1943. Fiji, capital Suva, has about 330 islands and around 900,000 people; more than a third are Indo-Fijians, descendants of workers brought from India under British rule. Vanuatu, capital Port Vila, was once the New Hebrides, ruled jointly by Britain and France until independence in 1980. Its national language is Bislama, a creole based on English.
 
 ## How it works
 
 Steep mountains and dense forest kept small groups of people apart for thousands of years, so each valley developed its own language.
 
-Example: Papua New Guinea has about 840 living languages and about 10.2 million people. Dividing 10,200,000 by 840 gives roughly 12,000 speakers per language, on average. Canada, by comparison, has about 40 million people and two official languages. To talk across all these groups, people in Papua New Guinea use Tok Pisin, an English-based creole, along with English and Hiri Motu, its official languages.
+Example: Papua New Guinea has about 840 living languages and about 10.2 million people. Dividing 10,200,000 by 840 gives roughly 12,000 speakers per language, on average. Canada, by comparison, has about 40 million people and two official languages. To talk across all these groups, people in Papua New Guinea use Tok Pisin, an English-based creole, which is recognized in law along with English, Hiri Motu and Papua New Guinean Sign Language.
 
 ## Watch out for
 

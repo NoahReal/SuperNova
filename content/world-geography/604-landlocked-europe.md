@@ -3,102 +3,79 @@ id: landlocked-europe
 title: Landlocked countries of Europe
 unit: patterns
 visuals: flags:by=Belarus;hu=Hungary;rs=Serbia;at=Austria;cz=Czechia;sk=Slovakia;ch=Switzerland;md=Moldova | map:Belarus ; Hungary ; Serbia ; Austria ; Czechia ; Slovakia ; Switzerland ; Moldova | links
+sources: Landlocked country, Wikipedia => https://en.wikipedia.org/wiki/Landlocked_country ;; Moldauhafen, Wikipedia => https://en.wikipedia.org/wiki/Moldauhafen ;; Port of Basel, Wikipedia => https://en.wikipedia.org/wiki/Port_of_Basel
 ---
 
 ## Why it matters
 
-A landlocked country has no coastline, so its trade must cross a neighbour to reach the sea. That shapes its economy and its politics.
+In this lesson: Belarus, Hungary, Serbia, Austria, Czechia, Slovakia, Switzerland and Moldova.
+
+Europe has some of the richest landlocked countries in the world, Switzerland and Austria among them. They show that a country without a coast can still trade with everyone, if it has good neighbours, rivers and railways, and how borders drawn after wars can cut a country off from the sea.
 
 ## The basic idea
 
-Europe has 15 landlocked countries: Belarus, Hungary, Serbia, Austria, Czechia, Slovakia, Switzerland, Moldova, North Macedonia, Kosovo, Luxembourg, Andorra, Liechtenstein, San Marino and Vatican City.
+Europe has 14 landlocked countries recognized by the United Nations, or 15 if you count Kosovo. They are Belarus, Hungary, Serbia, Austria, Czechia, Slovakia, Switzerland, Moldova, North Macedonia, Kosovo, Luxembourg, Andorra, Liechtenstein, San Marino and Vatican City. Belarus is the largest, at about 207,600 km²; Vatican City is the smallest. Liechtenstein, squeezed between Switzerland and Austria, is doubly landlocked: you must cross two borders to reach any sea.
+
+Most of them sit in the middle of the continent, along the Alps or the Danube. Several lost their coasts in the 20th century. Austria-Hungary had a long Adriatic coast until it broke up in 1918; after the peace treaties of 1919 and 1920, both Austria and Hungary were left without one. Serbia became landlocked in 2006, when Montenegro, which held the coast, voted for independence.
 
 ## How it works
 
-Belarus is landlocked, with no coastline, and borders Latvia, Lithuania, Poland, Russia and Ukraine.
+Big rivers act as highways to the sea. The Rhine carries barges from Basel, Switzerland's only cargo port, down through Germany to ocean ships at Rotterdam in the Netherlands. The Danube links Austria, Slovakia, Hungary and Serbia to the Black Sea. Membership in the European Union, which Austria, Czechia, Slovakia, Hungary and Luxembourg have, removes customs checks at their borders, so a landlocked member trades almost as easily as a coastal one.
 
-Hungary is landlocked, with no coastline, and borders Austria, Croatia, Romania, Serbia, Slovakia, Slovenia and Ukraine.
+Example: Czechoslovakia was created in 1918 without a coast. The Treaty of Versailles let it lease port space in Hamburg, Germany, linked to Prague by the Vltava and Elbe rivers. In 1929 it signed a 99-year lease for a lot called the Moldauhafen, about 28,500 m². Adding 1929 + 99 gives 2028, so Czechia, the successor state, holds that patch of Hamburg's port until 2028.
 
-Serbia is landlocked, with no coastline, and borders Bosnia and Herzegovina, Bulgaria, Croatia, Hungary, Kosovo, North Macedonia, Montenegro and Romania.
+## Watch out for
 
-Austria is landlocked, with no coastline, and borders Czechia, Germany, Hungary, Italy, Liechtenstein, Slovakia, Slovenia and Switzerland.
-
-Czechia is landlocked, with no coastline, and borders Austria, Germany, Poland and Slovakia.
-
-Slovakia is landlocked, with no coastline, and borders Austria, Czechia, Hungary, Poland and Ukraine.
-
-## Going deeper
-
-Belarus: capital Minsk, 207,600 km², in Eastern Europe.
-
-Hungary: capital Budapest, 93,028 km², in Central Europe.
-
-Serbia: capital Belgrade, 88,361 km², in Southeast Europe.
-
-Austria: capital Vienna, 83,871 km², in Central Europe.
-
-Czechia: capital Prague, 78,865 km², in Central Europe.
-
-Slovakia: capital Bratislava, 49,037 km², in Central Europe.
-
-Switzerland: capital Bern, 41,284 km², in Western Europe.
-
-Moldova: capital Chișinău, 33,846 km², in Eastern Europe.
-
-## In context
-
-Of these, Belarus is the largest, at 207,600 km², and Moldova the smallest, at 33,846 km². All of them are in Europe.
+Being landlocked does not mean having no navy or ships. Switzerland has flown its flag on ocean-going merchant ships since the Second World War, when it needed its own way to bring in food, and several landlocked countries patrol lakes and rivers. "Landlocked" only means no coastline on the open sea.
 
 ## Questions
 
 Type: short
-Q: Name one landlocked country in Europe.
+Q: Which is the largest landlocked country in Europe?
 A: Belarus
-Also: Hungary ; Serbia ; Austria ; Czechia ; Slovakia ; Switzerland ; Moldova ; North Macedonia ; Kosovo ; Luxembourg ; Andorra ; Liechtenstein ; San Marino ; Vatican City ; Czech Republic ; Macedonia ; Vatican ; Holy See
-Why: Any of these: Belarus, Hungary, Serbia, Austria, Czechia, Slovakia, Switzerland and Moldova.
+Choices: Hungary ; Austria ; Serbia
+Why: Belarus covers about 207,600 km².
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Belarus
-A: Belarus
-Choices: Ukraine ; Russia ; Moldova
-Why: Belarus. Belarus is landlocked, with no coastline, and borders Latvia, Lithuania, Poland, Russia and Ukraine.
+Q: When did Serbia become landlocked?
+A: 2006
+Choices: 1918 ; 1991 ; 2014
+Why: Montenegro, which held the coast, voted for independence.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Hungary
-A: Hungary
-Choices: Slovenia ; Serbia ; Austria
-Why: Hungary. Hungary is landlocked, with no coastline, and borders Austria, Croatia, Romania, Serbia, Slovakia, Slovenia and Ukraine.
+Q: Which river carries Swiss barges from Basel to Rotterdam?
+A: The Rhine
+Also: Rhine
+Choices: The Danube ; The Rhône ; The Elbe
+Why: Basel is Switzerland's only cargo port.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Serbia
-A: Serbia
-Choices: North Macedonia ; Romania ; Bulgaria
-Why: Serbia. Serbia is landlocked, with no coastline, and borders Bosnia and Herzegovina, Bulgaria, Croatia, Hungary, Kosovo, North Macedonia, Montenegro and Romania.
+Q: Which river links Austria, Slovakia, Hungary and Serbia to the Black Sea?
+A: The Danube
+Also: Danube
+Choices: The Rhine ; The Vistula ; The Dnieper
+Why: It flows through or along ten countries before reaching the Black Sea.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Austria
-A: Austria
-Choices: Slovenia ; Hungary ; Slovakia
-Why: Austria. Austria is landlocked, with no coastline, and borders Czechia, Germany, Hungary, Italy, Liechtenstein, Slovakia, Slovenia and Switzerland.
+Q: In which German port does Czechia lease the Moldauhafen until 2028?
+A: Hamburg
+Choices: Rotterdam ; Gdańsk ; Trieste
+Why: The 99-year lease was signed in 1929 under the Treaty of Versailles.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Czechia
-A: Czechia
-Also: Czech Republic
-Choices: Austria ; Slovakia ; Poland
-Why: Czechia. Czechia is landlocked, with no coastline, and borders Austria, Germany, Poland and Slovakia.
+Q: Which European empire lost its Adriatic coast when it broke up in 1918?
+A: Austria-Hungary
+Also: Austro-Hungarian Empire
+Choices: The Ottoman Empire ; The Russian Empire ; The German Empire
+Why: Austria and Hungary were both left landlocked afterward.
 
 Type: short
-Q: Which of these does NOT belong in this lesson's group: Hungary, Kazakhstan and Serbia?
-A: Kazakhstan
-Choices: Hungary ; Serbia
-Why: Kazakhstan is not one of them; Hungary and Serbia are.
+Q: Which landlocked country lies between Romania and Ukraine?
+A: Moldova
+Choices: Belarus ; Slovakia ; Serbia
+Why: Moldova's capital is Chișinău.
 
 Type: explain
-Q: Why does being landlocked matter for a country in Europe?
-Model: A landlocked country depends on its neighbours' roads, railways and ports to trade by sea, which adds cost and delay and makes good relations with coastal neighbours important.
+Q: How can landlocked countries like Switzerland and Austria be rich?
+Model: They sit in the middle of a wealthy, peaceful continent with excellent roads, railways and navigable rivers like the Rhine and Danube, so reaching the sea is cheap and reliable. Open borders and trade agreements with their neighbours remove most delays. They also earn money from services such as banking, tourism and high-value manufacturing, which do not depend on shipping bulk goods.
+Why: Good neighbours and infrastructure can cancel most of the cost of having no coast.

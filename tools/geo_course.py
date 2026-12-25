@@ -219,3 +219,8 @@ print(len(glob.glob(os.path.join(OUT, '*.md'))), 'lessons')
 
 # hand-written explanations on top of the generated lessons
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import geo_intros; geo_intros.apply(OUT)
+
+# fully hand-written lessons (tools/geo_hand/<file>.md) replace the generated file outright
+import shutil
+for _f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'geo_hand', '*.md')):
+    shutil.copy(_f, os.path.join(OUT, os.path.basename(_f)))

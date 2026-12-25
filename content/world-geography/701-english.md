@@ -3,102 +3,81 @@ id: english
 title: Where English is spoken
 unit: languages
 visuals: flags:ca=Canada;us=United States;au=Australia;in=India;sd=Sudan;za=South Africa;tz=Tanzania;ng=Nigeria | map:Canada ; United States ; Australia ; India ; Sudan ; South Africa ; Tanzania ; Nigeria | links
+sources: List of countries and territories where English is an official language, Wikipedia => https://en.wikipedia.org/wiki/List_of_countries_and_territories_where_English_is_an_official_language ;; English language, Wikipedia => https://en.wikipedia.org/wiki/English_language
 ---
 
 ## Why it matters
 
-English is an official or main language in 59 countries, a map of history: empires, trade and migration spread it.
+In this lesson: Canada, the United States, Australia, India, Sudan, South Africa, Tanzania and Nigeria.
+
+English is the most widely spoken language in the world when you count everyone who speaks it as a second language. It is the main language of air traffic control, science and the internet, so knowing where it is official helps explain how business, travel and diplomacy work, including for Canadians abroad.
 
 ## The basic idea
 
-The largest countries where English is official: Canada, United States, Australia, India, Sudan, South Africa, Tanzania and Nigeria.
+English spread mainly through the British Empire, which at its height in the early 1900s ruled about a quarter of the world's land. Settlers carried it to Canada, the United States, Australia and New Zealand, where it became the main home language. In colonies in Africa and Asia, such as India, Nigeria and Tanzania, the British used English for government, courts and schools, and it stayed on after independence as a shared language among many local ones.
+
+Today about 58 sovereign countries have English as an official language, and a few more, including the United Kingdom and Australia, use it as the main language without a law naming it. The United States had no official language in law for most of its history; in 2025 a presidential executive order declared English official. The largest countries by area where English is official are Canada, the United States, Australia, India, Sudan, South Africa, Tanzania and Nigeria. Many share it with other languages: Canada with French, India with Hindi, South Africa with 11 others, and Tanzania with Swahili.
 
 ## How it works
 
-Canada borders the United States.
+Most English speakers did not learn it at home. Linguists divide speakers into first-language (native) and second-language speakers.
 
-United States borders Canada and Mexico.
+Example: Ethnologue's 2021 estimate counts about 1.457 billion English speakers: about 380 million native speakers and about 1.077 billion second-language speakers. So 1.077 ÷ 1.457 means roughly 74 per cent, or about three in four, learned English as an extra language. That is why English is only the third most common native language, after Mandarin Chinese and Spanish, but the most spoken overall. In Nigeria, for example, over 150 million people speak some form of English, often Nigerian Pidgin, alongside Hausa, Yoruba, Igbo or other languages.
 
-Australia shares no land border with any country; it is surrounded by sea.
+## Watch out for
 
-India borders Bangladesh, Bhutan, Myanmar, China, Nepal and Pakistan.
-
-Sudan borders the Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya and South Sudan.
-
-South Africa borders Botswana, Lesotho, Mozambique, Namibia, Eswatini and Zimbabwe.
-
-## Going deeper
-
-Canada: capital Ottawa, 9,984,670 km², in North America.
-
-United States: capital Washington D.C., 9,372,610 km², in North America.
-
-Australia: capital Canberra, 7,692,024 km², in Australia and New Zealand.
-
-India: capital New Delhi, 3,287,590 km², in Southern Asia.
-
-Sudan: capital Khartoum, 1,886,068 km², in Northern Africa.
-
-South Africa: capital Pretoria, 1,221,037 km², in Southern Africa.
-
-Tanzania: capital Dodoma, 945,087 km², in Eastern Africa.
-
-Nigeria: capital Abuja, 923,768 km², in Western Africa.
-
-## In context
-
-Of these, Canada is the largest, at 9,984,670 km², and Nigeria the smallest, at 923,768 km². Africa, Americas, Asia, Europe and Oceania each have at least one.
+"Official" does not mean "spoken by everyone." India has the largest population of any country where English is official, yet fewer than 5 per cent of Indians speak it fluently. It is mainly a language of government, higher education and business there.
 
 ## Questions
 
 Type: short
-Q: Name a country where English is an official language.
-A: Canada
-Also: United States ; Australia ; India ; Sudan ; South Africa ; Tanzania ; Nigeria ; Pakistan ; Namibia ; Zambia ; South Sudan ; Botswana ; Kenya ; Cameroon ; Papua New Guinea ; Zimbabwe ; Philippines ; Malaysia ; New Zealand ; United Kingdom ; Uganda ; Ghana ; Guyana ; Malawi ; Eritrea ; Liberia ; Sierra Leone ; Ireland ; Lesotho ; Solomon Islands ; Rwanda ; Belize ; Fiji ; Eswatini ; Bahamas ; Vanuatu ; Jamaica ; The Gambia ; Trinidad and Tobago ; Samoa ; Mauritius ; Kiribati ; Dominica ; Tonga ; Singapore ; Micronesia ; Saint Lucia ; Palau ; Seychelles ; Antigua and Barbuda ; Barbados ; Saint Vincent and the Grenadines ; Grenada ; Malta ; Saint Kitts and Nevis ; Marshall Islands ; Tuvalu ; Nauru ; USA ; United States of America ; America ; UK ; Britain ; Great Britain ; Swaziland ; Gambia
-Why: Any of these: Canada, United States, Australia, India, Sudan, South Africa, Tanzania and Nigeria.
+Q: How did English spread to so many countries?
+A: Mainly through the British Empire
+Also: British Empire ; British colonization
+Choices: Through the Roman Empire ; Through the spread of Christianity alone ; Through American films in the 1900s
+Why: Settlers and colonial governments brought English to every continent.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Canada
-A: Canada
-Choices: Mexico ; United States ; Tanzania
-Why: Canada. Canada borders the United States.
+Q: About how many sovereign countries have English as an official language?
+A: About 58
+Also: 58 ; about 60
+Choices: About 8 ; About 20 ; About 150
+Why: A few more, like the UK and Australia, use it as the main language without a law.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: United States
-A: United States
-Also: USA ; United States of America ; America
-Choices: Mexico ; Canada ; Sudan
-Why: United States. United States borders Canada and Mexico.
+Q: About what share of the world's English speakers learned it as a second language?
+A: About three in four
+Also: 74% ; about 75 per cent ; three quarters
+Choices: About one in ten ; About half ; Almost none
+Why: About 1.077 billion of about 1.457 billion speakers are second-language speakers.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Australia
-A: Australia
-Choices: New Zealand ; United States ; Canada
-Why: Australia. Australia shares no land border with any country; it is surrounded by sea.
+Q: Which language shares official status with English in Tanzania?
+A: Swahili
+Also: Kiswahili
+Choices: Arabic ; Zulu ; Hausa
+Why: Swahili is spoken across much of East Africa.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: India
+Q: Which is the most populous country where English is an official language?
 A: India
-Choices: Nepal ; Bangladesh ; Bhutan
-Why: India. India borders Bangladesh, Bhutan, Myanmar, China, Nepal and Pakistan.
+Choices: The United States ; Nigeria ; Pakistan
+Why: But fewer than 5 per cent of Indians speak English fluently.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Sudan
+Q: Which language is the most common native language in the world?
+A: Mandarin Chinese
+Also: Mandarin ; Chinese
+Choices: English ; Spanish ; Hindi
+Why: English is third by native speakers but first when second-language speakers are added.
+
+Type: short
+Q: Which African country, one of the largest, has English as an official language alongside Arabic?
 A: Sudan
-Choices: Libya ; Egypt ; Tunisia
-Why: Sudan. Sudan borders the Central African Republic, Chad, Egypt, Eritrea, Ethiopia, Libya and South Sudan.
-
-Type: short
-Q: Which of these does NOT belong in this lesson's group: Australia, Morocco and United States?
-A: Morocco
-Choices: United States ; Australia
-Why: Morocco is not one of them; United States and Australia are.
+Choices: Egypt ; Algeria ; Libya
+Why: It was ruled jointly by Britain and Egypt until 1956.
 
 Type: explain
-Q: Why is English spoken in so many countries?
-Model: English spread mainly through empire, trade, religion and migration, and many countries kept it after independence as a language of government, education and business.
+Q: Why is English an official language in countries like India and Nigeria, where few people speak it at home?
+Model: Both countries have hundreds of local languages, and choosing one of them for government could favour one group over others. English, left over from British rule, works as a neutral shared language for courts, schools and national business. Most people speak it as a second language alongside their own.
+Why: A former colonial language can serve as a bridge between many language groups.
