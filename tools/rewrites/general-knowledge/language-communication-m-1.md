@@ -1,6 +1,6 @@
 ---
 title: Reading the news and the feed with a clear head
-sources: Fake viral images of an explosion at the Pentagon were probably created by AI, NPR => https://www.npr.org/2023/05/22/1177590231/fake-viral-images-of-an-explosion-at-the-pentagon-were-probably-created-by-ai ;; Lateral reading, Wikipedia => https://en.wikipedia.org/wiki/Lateral_reading ;; Straw man, Wikipedia => https://en.wikipedia.org/wiki/Straw_man ;; Ad hominem, Wikipedia => https://en.wikipedia.org/wiki/Ad_hominem
+sources: Fake viral images of an explosion at the Pentagon were probably created by AI, NPR => https://www.npr.org/2023/05/22/1177590231/fake-viral-images-of-an-explosion-at-the-pentagon-were-probably-created-by-ai ;; Fact-checking, Wikipedia => https://en.wikipedia.org/wiki/Fact-checking ;; Straw man, Wikipedia => https://en.wikipedia.org/wiki/Straw_man ;; Ad hominem, Wikipedia => https://en.wikipedia.org/wiki/Ad_hominem
 ---
 
 ## Why it matters
