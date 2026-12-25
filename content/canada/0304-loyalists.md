@@ -5,54 +5,78 @@ unit: colony
 visuals: photo:The Coming of the Loyalists | cmap:Quebec Act 1774 ; American Revolution ; Loyalists ; New Brunswick ; Constitutional Act 1791 | map:Canada
 photo_from: canadian-history-government-geog/extra-depth-ii-1
 builds_on: conquest
+sources: Quebec Act, Wikipedia => https://en.wikipedia.org/wiki/Quebec_Act ;; United Empire Loyalist, Wikipedia => https://en.wikipedia.org/wiki/United_Empire_Loyalist ;; Black Loyalist, Wikipedia => https://en.wikipedia.org/wiki/Black_Loyalist ;; Constitutional Act 1791, Wikipedia => https://en.wikipedia.org/wiki/Constitutional_Act_1791
 ---
 
 ## Why it matters
 
-Why did Canada not join the American Revolution? The answer lies in a clever British law for Quebec and in the tens of thousands of refugees who fled north after the war, founding English Canada.
+In this lesson: the Quebec Act of 1774, the American Revolution, the Loyalists, New Brunswick and the Constitutional Act of 1791.
+
+When the Thirteen Colonies rebelled against Britain, the northern colonies stayed British. The reasons lie in a clever British law for Quebec and in the tens of thousands of refugees who fled north after the war. Those refugees founded much of English-speaking Canada, and their arrival created the provinces of New Brunswick and, in time, Ontario.
 
 ## The basic idea
 
-The Quebec Act of 1774 let French Canadians keep French civil law, the seigneurial system and the Catholic faith, freely practised. It won their loyalty, or at least their neutrality, when the Thirteen Colonies rebelled a year later.
+The **Quebec Act of 1774** let French Canadians keep French civil law, the seigneurial system and the freedom to practise the Catholic faith. It also pushed Quebec's borders south into the Ohio Valley. The act won the loyalty, or at least the neutrality, of most French Canadians. When American forces invaded in 1775 and attacked Quebec City on December 31, few Canadiens joined them, and the attack failed.
 
-After the American Revolution, around 40,000 to 50,000 Loyalists, colonists who had stayed loyal to Britain, moved north. They included Black Loyalists who had been promised freedom and Haudenosaunee allies.
+After Britain lost the war in 1783, around 40,000 to 50,000 **Loyalists**, colonists who had sided with Britain, moved to British North America. They came from many backgrounds: farmers, merchants, about 3,000 Black Loyalists promised freedom for serving Britain, and Haudenosaunee allies led by Joseph Brant.
 
 ## How it works
 
-Most Loyalists settled in Nova Scotia and in what is now Ontario. So many came to the Saint John River valley that Britain created a new colony for them, New Brunswick, in 1784.
+Most Loyalists went to Nova Scotia or to the western part of Quebec along the upper St. Lawrence and Lake Ontario. So many settled in the Saint John River valley that Britain split off a new colony for them in 1784: **New Brunswick**. Saint John, incorporated in 1785, became the first incorporated city in what is now Canada.
 
-The English-speaking Loyalists in the west of Quebec wanted British law and an elected assembly. The Constitutional Act of 1791 split the colony into Upper Canada (later Ontario), mainly English, and Lower Canada (later Quebec), mainly French, each with an elected assembly.
+The English-speaking Loyalists in western Quebec wanted English law and an elected assembly. The **Constitutional Act of 1791** split Quebec in two: Upper Canada (later Ontario), mainly English-speaking, and Lower Canada (later Quebec), mainly French-speaking. Each got an elected assembly, though real power stayed with appointed governors and councils.
 
-## A closer look
-
-Black Loyalists who settled in Nova Scotia faced broken promises of land and harsh discrimination. In 1792 about 1,200 of them left for Sierra Leone in West Africa, founding Freetown. Those who stayed built communities such as Birchtown and later Africville.
+Example: Black Loyalists who settled in Nova Scotia were promised land, but many received small, rocky lots or none at all, and they faced harsh discrimination. Birchtown, near Shelburne, became the largest free Black settlement in North America at the time. In January 1792, about 1,200 Black Loyalists sailed from Halifax to Sierra Leone in West Africa, where they helped found Freetown. Out of roughly 3,000, that was about two in five. Those who stayed built communities that lasted, including those that later formed Africville in Halifax.
 
 ## Watch out for
 
-American colonists counted the Quebec Act among the Intolerable Acts: they resented its toleration of Catholicism and its extension of Quebec's borders into the Ohio country.
+The Quebec Act was not popular everywhere. American colonists counted it among the "Intolerable Acts": they resented its toleration of Catholicism and its grant of the Ohio country to Quebec. And not all Loyalists were English: they included Black, Indigenous, German, Dutch and Scottish settlers.
+
 ## Questions
 
-Type: recall
+Type: short
 Q: What did the Quebec Act of 1774 allow?
-A: French civil law, the seigneurial system and freedom for the Catholic faith in Quebec.
-Why: It helped keep French Canadians from joining the American Revolution.
+A: French civil law, the seigneurial system and the Catholic faith in Quebec
+Also: French civil law and Catholic freedom ; kept French law and religion
+Choices: An elected assembly for French Canadians only ; The expulsion of English merchants ; Independence for Quebec
+Why: Britain hoped to keep French Canadians loyal as trouble grew in the Thirteen Colonies.
+
+Type: short
+Q: Why did the American colonists dislike the Quebec Act?
+A: It tolerated Catholicism and gave Quebec the Ohio country
+Also: Catholic toleration and Ohio lands
+Choices: It raised taxes on tea ; It banned the fur trade ; It freed enslaved people
+Why: They counted it among the "Intolerable Acts".
+
+Type: short
+Q: About how many Loyalists moved to British North America after the American Revolution?
+A: About 40,000 to 50,000
+Also: 40,000 ; 50,000
+Choices: About 4,000 ; About 500,000 ; About 1 million
+Why: They reshaped the English-speaking population of the colonies.
 
 Type: short
 Q: Which colony was created in 1784 for Loyalist refugees?
-A: New Brunswick.
-Also: New Brunswick
-Why: Many Loyalists settled in the Saint John River valley.
+A: New Brunswick
+Choices: Upper Canada ; Prince Edward Island ; Newfoundland
+Why: Thousands of Loyalists had settled in the Saint John River valley.
 
-Type: recall
+Type: short
 Q: What did the Constitutional Act of 1791 do?
-A: Split Quebec into Upper Canada, mainly English-speaking, and Lower Canada, mainly French-speaking, each with an elected assembly.
-Why: They later became Ontario and Quebec.
+A: Split Quebec into Upper and Lower Canada, each with an elected assembly
+Also: created Upper and Lower Canada
+Choices: United all the colonies into one country ; Gave the colonies responsible government ; Abolished the seigneurial system
+Why: Upper Canada was mainly English-speaking and Lower Canada mainly French-speaking.
 
-Type: recall
-Q: Why did some Black Loyalists leave Nova Scotia for Sierra Leone in 1792?
-A: Promises of land were broken and they faced harsh discrimination.
-Why: They helped found Freetown.
+Type: short
+Q: Why did about 1,200 Black Loyalists leave Nova Scotia for Sierra Leone in 1792?
+A: Promises of land were broken and they faced discrimination
+Also: broken promises ; discrimination
+Choices: They were deported by the British ; They were offered gold mines ; They were fleeing a war with France
+Why: They helped found Freetown in West Africa.
 
-Type: explain
-Q: In two to four sentences of your own, explain the Quebec Act and the Loyalists, with one specific example.
-Model: The Quebec Act of 1774 let French Canadians keep French civil law, the seigneurial system and the Catholic faith, freely practised. It won their loyalty, or at least their neutrality, when the Thirteen Colonies rebelled a year later.
+Type: short
+Q: Which Nova Scotia settlement became the largest free Black community in North America at the time?
+A: Birchtown
+Choices: Grand-Pré ; Louisbourg ; Port-Royal
+Why: Black Loyalists founded Birchtown near Shelburne in 1783.
