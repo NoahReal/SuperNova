@@ -1,107 +1,92 @@
 ---
 id: countries-10
-title: North Macedonia, Norway and Oman
+title: Countries N to Q: North Macedonia to Qatar
 unit: countries
 visuals: cmap:North Macedonia ; Norway ; Oman ; Pakistan ; Palau ; Palestine ; Panama ; Papua New Guinea | map:Papua New Guinea ; North Macedonia ; Portugal ; Pakistan ; Poland ; Qatar ; Palau ; Peru ; Oman | links
 builds_on: countries-9
+sources: Panama Canal, Wikipedia => https://en.wikipedia.org/wiki/Panama_Canal ;; International recognition of Palestine, Wikipedia => https://en.wikipedia.org/wiki/International_recognition_of_Palestine ;; Ngerulmud, Wikipedia => https://en.wikipedia.org/wiki/Ngerulmud ;; Islamabad, Wikipedia => https://en.wikipedia.org/wiki/Islamabad
 ---
 
 ## Why it matters
 
-In this lesson: North Macedonia, Norway, Oman, Pakistan, Palau, Palestine, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Poland, Portugal and Qatar.
+In this lesson: North Macedonia, Norway, Oman, Pakistan, Palau, Palestine, Panama, Papua New Guinea, Paraguay, Peru, the Philippines, Poland, Portugal and Qatar.
+
+This group includes one of the world's most important shipping shortcuts, a country that changed its name in 2019 and a capital most people have never heard of. Several of these countries are also regular newsmakers.
 
 ## The basic idea
 
-North Macedonia: Landlocked Balkan country renamed in 2019; home of Lake Ohrid.
+- **North Macedonia**, capital **Skopje**: renamed from "Macedonia" in 2019 under an agreement with Greece.
+- **Norway**, **Oslo**: famous for fjords; awards the Nobel Peace Prize in Oslo.
+- **Oman**, **Muscat**: on the southeast corner of the Arabian Peninsula.
+- **Pakistan**, **Islamabad**: a planned capital built in the 1960s, replacing Karachi.
+- **Palau**, **Ngerulmud**: a Pacific island nation; its capital moved from Koror in 2006 and is one of the least populated capitals.
+- **Palestine**, **Ramallah** (administrative centre): the State of Palestine claims East Jerusalem as its capital. It is recognized by a large majority of UN members, including Canada since 2025, but not by all.
+- **Panama**, **Panama City**: the canal linking the Atlantic and Pacific.
+- **Papua New Guinea**, **Port Moresby**: more than 800 languages, more than any other country.
+- **Paraguay**, **Asunción**: a landlocked South American country where Guaraní is an official language alongside Spanish.
+- **Peru**, **Lima**: home of Machu Picchu and the heart of the Inca Empire.
+- **Philippines**, **Manila**: more than 7,000 islands.
+- **Poland**, **Warsaw**: rebuilt after near-total destruction in the Second World War.
+- **Portugal**, **Lisbon**: the westernmost capital of mainland Europe.
+- **Qatar**, **Doha**: a gas-rich peninsula that hosted the 2022 FIFA World Cup.
 
-Norway: Famous for fjords, oil wealth and its huge sovereign wealth fund.
+## How it works
 
-Oman: White, red and green stripes with a red vertical band and emblem.
+Example: The Panama Canal opened on August 15, 1914, cutting through about 82 km of the Isthmus of Panama. Before it, a ship sailing from New York to San Francisco had to go around Cape Horn at the tip of South America, about 20,900 km. Through the canal, the trip is about 8,400 km, so the shortcut saves roughly 20,900 − 8,400 = 12,500 km. Locks lift ships about 26 m to Gatun Lake and lower them on the other side. The United States built and ran the canal, then handed full control to Panama on December 31, 1999.
 
-Pakistan: Fifth most populous country; home of K2, the second-highest mountain.
+## Watch out for
 
-Palau: Pacific island country known for Jellyfish Lake.
-
-Palestine: Made up of the West Bank and Gaza; recognized as a state by most UN members.
-
-Panama: Home of the Panama Canal joining two oceans.
-
-## More to know
-
-Papua New Guinea: Red and black halves with a bird of paradise and Southern Cross.
-
-Paraguay: Landlocked; one of the few flags with a different design on each side.
-
-Peru: Home of Machu Picchu and the source of the Amazon.
-
-Philippines: Over 7,600 islands; one of Asia's two mostly Catholic countries.
-
-Poland: Central European country with one of the fastest-growing EU economies.
-
-Portugal: Westernmost country in mainland Europe; once ruled a global empire.
-
-Qatar: Peninsula with very high income per person; hosted the 2022 World Cup.
+Portugal's capital is Lisbon, not Porto, and Pakistan's is Islamabad, not Karachi or Lahore. In Palau, older sources list Koror, which was the capital until 2006.
 
 ## Questions
 
 Type: short
-Q: Landlocked Balkan country renamed in 2019, home of Lake Ohrid. Which country is this?
+Q: What is the capital of Pakistan?
+A: Islamabad
+Choices: Karachi ; Lahore ; Kabul
+Why: Islamabad was built in the 1960s to replace Karachi.
+
+Type: short
+Q: Which country changed its name in 2019 under an agreement with Greece?
 A: North Macedonia
-Choices: Eritrea ; Sri Lanka
+Choices: Albania ; Montenegro ; Moldova
+Why: Its capital is Skopje.
 
 Type: short
-Q: Famous for fjords, oil wealth and its huge sovereign wealth fund. Which country is this?
-A: Norway
-Choices: Saint Kitts and Nevis ; Germany
+Q: What is the capital of Palau?
+A: Ngerulmud
+Choices: Koror ; Majuro ; Palikir
+Why: The capital moved from Koror in 2006.
 
 Type: short
-Q: White, red and green stripes with a red vertical band and emblem. Which country is this?
-A: Oman
-Choices: Moldova ; Bangladesh
+Q: About how much distance does the Panama Canal save between New York and San Francisco?
+A: About 12,500 km
+Also: 12,500 km ; about 12,000 km
+Choices: About 1,250 km ; About 125,000 km ; About 3,000 km
+Why: About 20,900 km around Cape Horn versus about 8,400 km through the canal.
 
 Type: short
-Q: Pacific island country known for Jellyfish Lake. Which country is this?
-A: Palau
-Choices: Turkmenistan ; Spain
+Q: When did Panama gain full control of the canal?
+A: December 31, 1999
+Also: 1999
+Choices: 1914 ; 1977 ; 1989
+Why: A 1977 treaty set the handover for the end of 1999.
 
 Type: short
-Q: Made up of the West Bank and Gaza, recognized as a state by most UN members. Which country is this?
-A: Palestine
-Choices: Bosnia and Herzegovina ; Timor-Leste
-
-Type: short
-Q: Red and black halves with a bird of paradise and Southern Cross. Which country is this?
+Q: Which country has the most languages in the world?
 A: Papua New Guinea
-Choices: San Marino ; Peru
+Choices: India ; Indonesia ; Nigeria
+Why: More than 800 languages are spoken there.
 
 Type: short
-Q: Landlocked, one of the few flags with a different design on each side. Which country is this?
-A: Paraguay
-Choices: Republic of the Congo ; Democratic Republic of the Congo
+Q: What is the capital of Paraguay?
+A: Asunción
+Also: Asuncion
+Choices: Montevideo ; La Paz ; Sucre
+Why: Montevideo is Uruguay's capital.
 
 Type: short
-Q: Home of Machu Picchu and the source of the Amazon. Which country is this?
-A: Peru
-Choices: Grenada ; Canada
-
-Type: short
-Q: Central European country with one of the fastest-growing EU economies. Which country is this?
-A: Poland
-Choices: The Gambia ; Mauritius
-
-Type: short
-Q: Westernmost country in mainland Europe, once ruled a global empire. Which country is this?
-A: Portugal
-Choices: Comoros ; Sudan
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (North Macedonia, Norway, Oman, Pakistan).
-Model: North Macedonia: Landlocked Balkan country renamed in 2019, home of Lake Ohrid. Norway: Famous for fjords, oil wealth and its huge sovereign wealth fund. Oman: White, red and green stripes with a red vertical band and emblem.
-
-Type: explain
-Q: Compare North Macedonia and Norway. What is each one, and what is the key difference between them?
-Model: North Macedonia: Landlocked Balkan country renamed in 2019, home of Lake Ohrid. Norway: Famous for fjords, oil wealth and its huge sovereign wealth fund.
-
-Type: explain
-Q: Compare Oman and Pakistan. What is each one, and what is the key difference between them?
-Model: Oman: White, red and green stripes with a red vertical band and emblem. Pakistan: Fifth most populous country, home of K2, the second-highest mountain.
+Q: Which is the westernmost capital of mainland Europe?
+A: Lisbon
+Choices: Madrid ; Dublin ; Reykjavík
+Why: Dublin and Reykjavík are farther west but are on islands.

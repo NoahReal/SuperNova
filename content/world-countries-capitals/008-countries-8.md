@@ -1,107 +1,91 @@
 ---
 id: countries-8
-title: Luxembourg, Madagascar and Malawi
+title: Countries L to M: Luxembourg to Monaco
 unit: countries
 visuals: cmap:Luxembourg ; Madagascar ; Malawi ; Malaysia ; Maldives ; Mali ; Malta ; Marshall Islands | map:Marshall Islands ; Mauritania ; Madagascar ; Luxembourg ; Mauritius ; Malaysia ; Monaco ; Mexico ; Malawi ; Malta ; Mali | links
 builds_on: countries-7
+sources: Mexico City, Wikipedia => https://en.wikipedia.org/wiki/Mexico_City ;; Tenochtitlan, Wikipedia => https://en.wikipedia.org/wiki/Tenochtitlan ;; Maldives, Wikipedia => https://en.wikipedia.org/wiki/Maldives ;; Putrajaya, Wikipedia => https://en.wikipedia.org/wiki/Putrajaya
 ---
 
 ## Why it matters
 
-In this lesson: Luxembourg, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Mauritania, Mauritius, Mexico, Micronesia, Moldova and Monaco.
+In this lesson: Luxembourg, Madagascar, Malawi, Malaysia, the Maldives, Mali, Malta, the Marshall Islands, Mauritania, Mauritius, Mexico, Micronesia, Moldova and Monaco.
+
+Fourteen countries start with M or end the L's, and many of their capitals are easy to swap: Malé and Mali, Majuro and Palikir, Port Louis and Nouakchott. This lesson pins each one down with a fact that sticks.
 
 ## The basic idea
 
-Luxembourg: Among the world's richest countries per person; the last grand duchy.
+- **Luxembourg**, capital **Luxembourg**: one of the richest countries per person and a seat of several EU institutions.
+- **Madagascar**, **Antananarivo**: the fourth-largest island in the world; most of its animals, like lemurs, live nowhere else.
+- **Malawi**, **Lilongwe**: a narrow country along Lake Malawi.
+- **Malaysia**, **Kuala Lumpur**: the official capital, home of the Petronas Towers; much of the government works from Putrajaya nearby.
+- **Maldives**, **Malé**: about 1,200 coral islands; the world's lowest-lying country, very exposed to rising seas.
+- **Mali**, **Bamako**: home of the historic city of Timbuktu, a centre of learning in the 1300s and 1400s.
+- **Malta**, **Valletta**: a small Mediterranean island nation, the EU's smallest member by area.
+- **Marshall Islands**, **Majuro**: Pacific atolls, including Bikini, where the US tested nuclear weapons.
+- **Mauritania**, **Nouakchott**: mostly Sahara; the last country to abolish slavery formally, in 1981.
+- **Mauritius**, **Port Louis**: an Indian Ocean island, the only known home of the extinct dodo.
+- **Mexico**, **Mexico City**: the most populous Spanish-speaking country.
+- **Micronesia**, **Palikir**: the Federated States of Micronesia, four states spread across the western Pacific.
+- **Moldova**, **Chișinău**: a small country between Romania and Ukraine.
+- **Monaco**, **Monaco**: the second-smallest country in the world and the most densely populated.
 
-Madagascar: World's fourth-largest island; about 90% of its wildlife, like lemurs, is found nowhere else.
+## How it works
 
-Malawi: Black, red and green stripes with a red rising sun.
+Example: Mexico City stands on the site of Tenochtitlan, the Aztec capital founded in 1325 on an island in Lake Texcoco. The Spanish conquered it in 1521 and built their colonial capital on top, then drained most of the lake over the following centuries. Today the city lies about 2,240 m above sea level, and its metropolitan area has more than 20 million people. Because so much water is pumped from the old lake bed beneath it, parts of the city are sinking by tens of centimetres a year. The site has been a capital for 2026 − 1325 = about 700 years.
 
-Malaysia: Split between the Malay Peninsula and Borneo; home of the Petronas Towers.
+## Watch out for
 
-Maldives: World's lowest-lying country, about 1.5 m above sea level on average.
-
-Mali: Home of historic Timbuktu and the Great Mosque of Djenné.
-
-Malta: EU's smallest country, packed with ancient temples older than the pyramids.
-
-## More to know
-
-Marshall Islands: Coral atolls including Bikini, site of US nuclear tests.
-
-Mauritania: Mostly Sahara; home of the giant "Eye of the Sahara" rock formation.
-
-Mauritius: Indian Ocean island famous as the dodo's only home.
-
-Mexico: Most populous Spanish-speaking country; co-hosted the 2026 World Cup.
-
-Micronesia: About 600 islands spread across the western Pacific.
-
-Moldova: Blue, yellow and red stripes with an eagle coat of arms.
-
-Monaco: Second-smallest country and most densely populated; hosts a famous F1 Grand Prix.
+Malé is the capital of the Maldives; Mali is a country in West Africa whose capital is Bamako. Majuro (Marshall Islands) and Palikir (Micronesia) are both Pacific capitals; link the M in Majuro to Marshall to keep them apart.
 
 ## Questions
 
 Type: short
-Q: Among the world's richest countries per person, the last grand duchy. Which country is this?
-A: Luxembourg
-Choices: North Macedonia ; Taiwan
+Q: What is the capital of the Maldives?
+A: Malé
+Also: Male
+Choices: Colombo ; Port Louis ; Victoria
+Why: Malé sits on a coral island in the Indian Ocean.
 
 Type: short
-Q: World's fourth-largest island, about 90% of its wildlife, like lemurs, is found nowhere else. Which country is this?
-A: Madagascar
-Choices: Germany ; Turkey (Türkiye)
+Q: What is the capital of Mali?
+A: Bamako
+Choices: Malé ; Niamey ; Nouakchott
+Why: Timbuktu is famous, but Bamako is the capital.
 
 Type: short
-Q: Black, red and green stripes with a red rising sun. Which country is this?
-A: Malawi
-Choices: Solomon Islands ; Jordan
+Q: Which Aztec city once stood where Mexico City is today?
+A: Tenochtitlan
+Choices: Teotihuacan ; Chichén Itzá ; Tikal
+Why: Tenochtitlan was founded in 1325 on an island in Lake Texcoco.
 
 Type: short
-Q: World's lowest-lying country, about 1.5 m above sea level on average. Which country is this?
-A: Maldives
-Choices: Cabo Verde ; Uruguay
+Q: What is the capital of Madagascar?
+A: Antananarivo
+Choices: Port Louis ; Moroni ; Maputo
+Why: Antananarivo sits in the island's central highlands.
 
 Type: short
-Q: Home of historic Timbuktu and the Great Mosque of Djenné. Which country is this?
-A: Mali
-Choices: São Tomé and Príncipe ; Côte d'Ivoire (Ivory Coast)
-
-Type: short
-Q: Coral atolls including Bikini, site of US nuclear tests. Which country is this?
-A: Marshall Islands
-Choices: Azerbaijan ; Cyprus
-
-Type: short
-Q: Mostly Sahara, home of the giant "Eye of the Sahara" rock formation. Which country is this?
-A: Mauritania
-Choices: Kuwait ; São Tomé and Príncipe
-
-Type: short
-Q: Indian Ocean island famous as the dodo's only home. Which country is this?
+Q: On which island was the dodo found?
 A: Mauritius
-Choices: Serbia ; Timor-Leste
+Choices: Madagascar ; Malta ; The Maldives
+Why: The flightless bird was extinct by the late 1600s.
 
 Type: short
-Q: About 600 islands spread across the western Pacific. Which country is this?
-A: Micronesia
-Choices: North Korea ; Senegal
+Q: What is the capital of the Marshall Islands?
+A: Majuro
+Choices: Palikir ; Funafuti ; Ngerulmud
+Why: Palikir is Micronesia's capital, Funafuti Tuvalu's and Ngerulmud Palau's.
 
 Type: short
-Q: Blue, yellow and red stripes with an eagle coat of arms. Which country is this?
-A: Moldova
-Choices: Honduras ; Saint Kitts and Nevis
+Q: What is the capital of Moldova?
+A: Chișinău
+Also: Chisinau ; Kishinev
+Choices: Bucharest ; Kyiv ; Minsk
+Why: Moldova lies between Romania and Ukraine.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Luxembourg, Madagascar, Malawi, Malaysia).
-Model: Luxembourg: Among the world's richest countries per person, the last grand duchy. Madagascar: World's fourth-largest island, about 90% of its wildlife, like lemurs, is found nowhere else. Malawi: Black, red and green stripes with a red rising sun.
-
-Type: explain
-Q: Compare Luxembourg and Madagascar. What is each one, and what is the key difference between them?
-Model: Luxembourg: Among the world's richest countries per person, the last grand duchy. Madagascar: World's fourth-largest island, about 90% of its wildlife, like lemurs, is found nowhere else.
-
-Type: explain
-Q: Compare Malawi and Malaysia. What is each one, and what is the key difference between them?
-Model: Malawi: Black, red and green stripes with a red rising sun. Malaysia: Split between the Malay Peninsula and Borneo, home of the Petronas Towers.
+Type: short
+Q: Which is the smallest EU member by area?
+A: Malta
+Choices: Luxembourg ; Cyprus ; Monaco
+Why: Monaco is smaller but is not an EU member.

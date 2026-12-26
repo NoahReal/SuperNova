@@ -3,200 +3,80 @@ id: south-america-2
 title: South America 2: Venezuela, Chile, Paraguay, Ecuador, Guyana, Uruguay and Suriname
 unit: americas
 visuals: flags:ve=Venezuela;cl=Chile;py=Paraguay;ec=Ecuador;gy=Guyana;uy=Uruguay;sr=Suriname | map:Venezuela ; Chile ; Paraguay ; Ecuador ; Guyana ; Uruguay ; Suriname | links
-sources: Chile, Wikipedia => https://en.wikipedia.org/wiki/Chile ;; French Guiana, Wikipedia => https://en.wikipedia.org/wiki/French_Guiana ;; Landlocked country, Wikipedia => https://en.wikipedia.org/wiki/Landlocked_country
+sources: Chile, Wikipedia => https://en.wikipedia.org/wiki/Chile ;; Angel Falls, Wikipedia => https://en.wikipedia.org/wiki/Angel_Falls ;; Flag of Paraguay, Wikipedia => https://en.wikipedia.org/wiki/Flag_of_Paraguay ;; 1930 FIFA World Cup, Wikipedia => https://en.wikipedia.org/wiki/1930_FIFA_World_Cup
 ---
 
 ## Why it matters
 
-These seven countries show how much shape matters. Chile is a ribbon of land squeezed between the Andes and the Pacific. Paraguay has no coast at all. Guyana and Suriname, on the northeast shoulder, were colonized by Britain and the Netherlands, so they feel more Caribbean than Latin American.
+In this lesson: Venezuela, Chile, Paraguay, Ecuador, Guyana, Uruguay, Suriname and the Galápagos.
+
+These seven countries hold some of the world's most extreme places: the driest desert, the highest waterfall, the islands that inspired Darwin. They also break the "South America speaks Spanish" rule, since Guyana speaks English and Suriname Dutch.
 
 ## The basic idea
 
-Chile is more than 4,000 km long but, on average, less than 200 km wide. Its north holds the Atacama, one of the driest deserts on Earth; its south breaks into fjords and glaciers.
+Shape and location explain a lot about each country.
 
-Only two South American countries are landlocked: Bolivia and Paraguay. Ecuador is named after the equator, which passes just north of its capital, Quito.
+**Chile**, capital Santiago, is a thin strip between the Andes and the Pacific, about 4,300 km long and on average only about 175 km wide; its north holds the Atacama, the driest non-polar desert on Earth. **Venezuela**, capital Caracas, has Angel Falls, at 979 m the world's highest uninterrupted waterfall, and the largest proven oil reserves of any country. **Ecuador**, capital Quito, is named after the equator, which crosses it, and owns the Galápagos Islands about 1,000 km offshore; it has used the US dollar since 2000.
 
-Guyana speaks English and Suriname speaks Dutch, the only countries on the continent to do so. Just east of Suriname is French Guiana, which is not a country but part of France, so its people vote in French elections and use the euro.
+**Paraguay**, capital Asunción, is landlocked; Guaraní, an Indigenous language, is official alongside Spanish and widely spoken. **Uruguay**, capital Montevideo, hosted and won the first FIFA World Cup in 1930. On the northeast coast, **Guyana**, capital Georgetown, is the only English-speaking country in South America, a former British colony, and **Suriname**, capital Paramaribo, is Dutch-speaking, independent from the Netherlands since 1975, and the smallest country in South America.
 
-## The countries
+## How it works
 
-Venezuela: Capital Caracas · 32nd largest country · Spanish · Venezuelan bolívar soberano · borders Brazil, Colombia and Guyana. Has Angel Falls, the highest waterfall, and the largest proven oil reserves.
+A country's shape changes how it works. Long, thin countries have many climates and hard transport; compact ones are easier to connect.
 
-Chile: Capital Santiago · 37th largest country · Spanish · Chilean peso · borders Argentina, Bolivia and Peru. About 4,300 km long but averaging 175 km wide; has the Atacama, the driest desert.
-
-Paraguay: Capital Asunción · 59th largest country · Guaraní and Spanish · Paraguayan guaraní · landlocked. Landlocked; one of the few flags with a different design on each side.
-
-Ecuador: Capital Quito · 73rd largest country · Spanish · United States dollar · borders Colombia and Peru. Named after the equator; owns the Galápagos Islands.
-
-Guyana: Capital Georgetown · 83rd largest country · English · Guyanese dollar · borders Brazil, Suriname and Venezuela. Only English-speaking country in South America, with a new oil boom.
-
-Uruguay: Capital Montevideo · 89th largest country · Spanish · Uruguayan peso · borders Argentina and Brazil. Won the first World Cup (1930); one of the most stable democracies in Latin America.
-
-Suriname: Capital Paramaribo · 90th largest country · Dutch · Surinamese dollar · borders Brazil and Guyana. Smallest South American country, Dutch-speaking and mostly rainforest.
-
-## How to remember it
-
-Biggest to smallest here: Venezuela, Chile, Paraguay, Ecuador, Guyana, Uruguay, Suriname. Two pairs help: Paraguay and Uruguay both sit between Argentina and Brazil, but Uruguay has a coast and Paraguay doesn't. Guyana and Suriname sit side by side, English and Dutch.
+Example: Chile's length is about 4,300 km and its average width about 175 km. Multiply them: 4,300 × 175 = 752,500 km², very close to Chile's real mainland area of about 756,000 km². Because it stretches across about 38 degrees of latitude, Chile runs from desert in the north, through a Mediterranean-style central valley around Santiago, to glaciers and fjords in Patagonia. Driving its length is like driving from Halifax to Vancouver, without ever being more than a few hundred kilometres from the sea.
 
 ## Watch out for
 
-Uruguay's capital, Montevideo, and Argentina's, Buenos Aires, face each other across the wide Río de la Plata estuary. They're often mixed up because they're so close.
-
-## In context
-
-Biggest to smallest: Venezuela, Chile, Paraguay, Ecuador, Guyana, Uruguay and Suriname.
+Paraguay's flag is one of the few with a different design on each side: the front shows the national coat of arms and the back the treasury seal. And Ecuador's capital is Quito, not Guayaquil, its biggest city and main port.
 
 ## Questions
 
 Type: short
-Q: Which country's flag is this?
-Flag: ve
+Q: About how wide is Chile on average?
+A: About 175 km
+Also: 175 km ; about 175 kilometres
+Choices: About 20 km ; About 800 km ; About 1,500 km
+Why: It is about 4,300 km long but very narrow.
+
+Type: short
+Q: Which country has Angel Falls, the world's highest waterfall?
 A: Venezuela
-Choices: Colombia ; Guyana ; Brazil
-Why: That's the flag of Venezuela, in South America; its capital is Caracas.
+Choices: Guyana ; Brazil ; Colombia
+Why: Angel Falls drops 979 m in Venezuela's southeast.
 
 Type: short
-Q: What is the capital of Venezuela?
-A: Caracas
-Choices: Quito ; Asunción ; Santiago
-Why: Caracas is the capital of Venezuela, in South America. Venezuela borders Brazil, Colombia and Guyana.
-
-Type: short
-Q: Which country's flag is this?
-Flag: cl
-A: Chile
-Choices: Peru ; Argentina ; Bolivia
-Why: That's the flag of Chile, in South America; its capital is Santiago.
-
-Type: short
-Q: What is the capital of Chile?
-A: Santiago
-Choices: Lima ; Sucre ; Paramaribo
-Why: Santiago is the capital of Chile, in South America. Chile borders Argentina, Bolivia and Peru.
-
-Type: short
-Q: Which country's flag is this?
-Flag: py
-A: Paraguay
-Choices: Bolivia ; Brazil ; Argentina
-Why: That's the flag of Paraguay, in South America; its capital is Asunción.
+Q: Which country owns the Galápagos Islands?
+A: Ecuador
+Choices: Peru ; Chile ; Colombia
+Why: They lie about 1,000 km off Ecuador's coast.
 
 Type: short
 Q: What is the capital of Paraguay?
 A: Asunción
-Choices: Buenos Aires ; Bogotá ; Paramaribo
-Why: Asunción is the capital of Paraguay, in South America. Paraguay is landlocked, with no coastline, and borders Argentina, Bolivia and Brazil.
+Also: Asuncion
+Choices: Montevideo ; Sucre ; Ciudad del Este
+Why: Paraguay is landlocked, with Asunción on the Paraguay River.
 
 Type: short
-Q: Which country's flag is this?
-Flag: ec
-A: Ecuador
-Choices: Colombia ; Peru ; Uruguay
-Why: That's the flag of Ecuador, in South America; its capital is Quito.
-
-Type: short
-Q: What is the capital of Ecuador?
-A: Quito
-Choices: Sucre ; Santiago ; Lima
-Why: Quito is the capital of Ecuador, in South America. Ecuador borders Colombia and Peru.
-
-Type: short
-Q: Which country's flag is this?
-Flag: gy
+Q: Which is the only English-speaking country in South America?
 A: Guyana
-Choices: Venezuela ; Suriname ; Brazil
-Why: That's the flag of Guyana, in South America; its capital is Georgetown.
+Choices: Suriname ; French Guiana ; Belize
+Why: Guyana was British Guiana; Belize is in Central America.
 
 Type: short
-Q: What is the capital of Guyana?
-A: Georgetown
-Choices: Bogotá ; Buenos Aires ; Lima
-Why: Georgetown is the capital of Guyana, in South America. Guyana borders Brazil, Suriname and Venezuela.
-
-Type: short
-Q: Which country's flag is this?
-Flag: uy
+Q: Which country hosted and won the first FIFA World Cup in 1930?
 A: Uruguay
-Choices: Argentina ; Brazil ; Colombia
-Why: That's the flag of Uruguay, in South America; its capital is Montevideo.
+Choices: Argentina ; Brazil ; Italy
+Why: Uruguay beat Argentina 4-2 in the final in Montevideo.
 
 Type: short
-Q: What is the capital of Uruguay?
-A: Montevideo
-Choices: Caracas ; Lima ; Sucre
-Why: Montevideo is the capital of Uruguay, in South America. Uruguay borders Argentina and Brazil.
-
-Type: short
-Q: Which country's flag is this?
-Flag: sr
-A: Suriname
-Choices: Guyana ; Brazil ; Venezuela
-Why: That's the flag of Suriname, in South America; its capital is Paramaribo.
-
-Type: short
-Q: What is the capital of Suriname?
-A: Paramaribo
-Choices: Montevideo ; Bogotá ; Santiago
-Why: Paramaribo is the capital of Suriname, in South America. Suriname borders Brazil and Guyana.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Venezuela
-A: Venezuela
-Choices: Guyana ; Brazil ; Colombia
-Why: Venezuela borders Brazil, Colombia and Guyana.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Chile
-A: Chile
-Choices: Bolivia ; Peru ; Argentina
-Why: Chile borders Argentina, Bolivia and Peru.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Paraguay
-A: Paraguay
-Choices: Brazil ; Bolivia ; Argentina
-Why: Paraguay is landlocked, with no coastline, and borders Argentina, Bolivia and Brazil.
+Q: What is the official language of Suriname?
+A: Dutch
+Choices: English ; Portuguese ; French
+Why: Suriname was a Dutch colony until 1975.
 
 Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Venezuela ; Chile ; Paraguay ; Ecuador ; Guyana ; Uruguay ; Suriname
-Why: Venezuela: 916,445 km². Chile: 756,102 km². Paraguay: 406,752 km². Ecuador: 276,841 km². Guyana: 214,969 km². Uruguay: 181,034 km². Suriname: 163,820 km².
-
-Type: explain
-Q: Describe where Venezuela is and one thing that makes it distinctive.
-Model: Venezuela borders Brazil, Colombia and Guyana. Its capital is Caracas. Has Angel Falls, the highest waterfall, and the largest proven oil reserves.
-
-Type: short
-Q: Which two South American countries are landlocked?
-A: Bolivia and Paraguay
-Also: Paraguay and Bolivia
-Choices: Uruguay and Paraguay ; Bolivia and Ecuador ; Guyana and Suriname
-Why: Every other country on the continent has a coast.
-
-Type: short
-Q: Which country is more than 4,000 km long but on average less than 200 km wide?
-A: Chile
-Choices: Argentina ; Peru ; Ecuador
-Why: It's squeezed between the Andes and the Pacific.
-
-Type: short
-Q: Which South American country speaks Dutch?
-A: Suriname
-Choices: Guyana ; French Guiana ; Venezuela
-Why: It was a Dutch colony until 1975. Guyana speaks English.
-
-Type: short
-Q: French Guiana, east of Suriname, is not on this list of countries. Why?
-A: It's part of France
-Also: part of France ; it belongs to France ; it is French territory
-Choices: It joined Brazil ; It's part of Suriname ; It's a British territory
-Why: Its people vote in French elections and use the euro.
-
-Type: short
-Q: Which country is named after the equator?
-A: Ecuador
-Choices: Colombia ; Peru ; Venezuela
-Why: The equator passes just north of Quito.
+Why: Venezuela is about 916,000 km² and Suriname about 164,000 km².

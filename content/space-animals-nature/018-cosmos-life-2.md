@@ -1,127 +1,84 @@
 ---
 id: cosmos-life-2
-title: Seasons, Animal adaptation and Food chains
+title: Deep dive: seasons, adaptation, food chains, extinctions, reefs, migration and hotspots
 unit: cosmos-life
 visuals: photo:Season | map:Madagascar | links
 builds_on: cosmos-life-1
+sources: Season, Wikipedia => https://en.wikipedia.org/wiki/Season ;; History of wolves in Yellowstone, Wikipedia => https://en.wikipedia.org/wiki/History_of_wolves_in_Yellowstone ;; Biodiversity hotspot, Wikipedia => https://en.wikipedia.org/wiki/Biodiversity_hotspot ;; Coral bleaching, Wikipedia => https://en.wikipedia.org/wiki/Coral_bleaching
 ---
 
 ## Why it matters
 
-In this lesson: Seasons, Animal adaptation, Food chains, Keystone species (deep dive), Extinction events, Coral reefs, Migration and Biodiversity hotspots.
+In this lesson: the seasons, animal adaptation, food chains, keystone species, extinction events, coral reefs, migration and biodiversity hotspots.
+
+These ideas link astronomy and biology. Earth's tilt sets the rhythm of life on the planet, and life responds through adaptation, migration and, when change comes too fast, extinction.
 
 ## The basic idea
 
-What causes the seasons? Earth's 23.5-degree axial tilt, not its distance from the Sun.
+The **seasons** come from Earth's axial tilt of about 23.5 degrees, not from changing distance to the Sun. When your hemisphere tilts toward the Sun, sunlight hits it more directly and days are longer, so it is summer.
 
-What is adaptation? A trait that improves survival and reproduction in an environment.
+An **adaptation** is an inherited trait that improves survival and reproduction in a particular environment, shaped by natural selection. A snowshoe hare's coat turns white in winter.
 
-What is a trophic level? A position in a food chain from producers to top predators.
+A **trophic level** is a position in a food chain: producers, then herbivores, then predators. Energy declines at each level.
 
-What is a keystone species? One with outsized influence on its ecosystem, like sea otters controlling urchins.
+A **keystone species** has an influence far bigger than its numbers. When wolves were reintroduced to Yellowstone National Park in 1995, elk changed where they grazed, and some streamside willows and aspens began to recover.
 
-What caused the dinosaur extinction? An asteroid impact about 66 million years ago, plus volcanic activity.
+The extinction of the non-bird **dinosaurs** about 66 million years ago followed an asteroid impact, with massive volcanic eruptions in India also stressing life. Dust and soot blocked sunlight and collapsed food chains.
 
-Why are coral reefs important? They host about a quarter of marine species and protect coasts.
-
-How do animals navigate migrations? Using the Sun, stars, magnetic fields and smell.
-
-What is a biodiversity hotspot? A region with many endemic species under threat, such as Madagascar.
+**Coral reefs** host roughly a quarter of marine species and protect coasts from waves. Corals depend on algae living in their tissues. Animals **migrate** using the Sun, stars, Earth's magnetic field and smell, combining instinct with learning. A **biodiversity hotspot** is a region rich in species found nowhere else and under heavy threat, such as Madagascar.
 
 ## How it works
 
-Seasons: Tilt changes sunlight angle.
-
-Animal adaptation: Natural selection shapes it.
-
-Food chains: Energy declines up levels.
-
-Keystone species (deep dive): Removal changes the whole system.
-
-Extinction events: Dust blocked sunlight.
-
-Coral reefs: Algae partners feed corals.
-
-Migration: Instinct plus learning.
-
-Biodiversity hotspots: Isolation breeds unique species.
+Example: The noon Sun's height above the horizon is 90 degrees minus your latitude, plus the tilt in summer or minus it in winter. In Charlottetown, at about 46.2 degrees north, the noon Sun reaches 90 - 46.2 + 23.4, about 67 degrees, at the June solstice, but only 90 - 46.2 - 23.4, about 20 degrees, at the December solstice. Low winter sunlight spreads over more ground and passes through more air, so each square metre gets much less heat.
 
 ## Watch out for
 
-Seasons: Many people think distance matters.
-
-Animal adaptation: Traits can mismatch when environments change.
-
-Food chains: Disrupting top predators cascades, as with wolves in Yellowstone.
-
-Keystone species (deep dive): Hard to identify beforehand.
-
-Extinction events: Birds survived as living dinosaurs.
-
-Coral reefs: Heat causes bleaching.
-
-Migration: Habitat loss disrupts routes.
-
-Biodiversity hotspots: Small areas hold large losses.
+Distance does not cause the seasons. Earth is actually closest to the Sun in early January, about 147 million km away, and farthest in early July, about 152 million km. If distance mattered most, the whole planet would have summer in January; instead the Northern Hemisphere has winter. Coral bleaching is another common confusion: heat stress makes corals expel their algae, turning them white, and if heat lasts too long they starve.
 
 ## Questions
 
-Type: recall
-Q: What causes the seasons?
-A: Earth's 23.5-degree axial tilt, not its distance from the Sun.
-Choices: By watching stars dim as planets pass in front (transit) or wobble from gravitational pull. ; The orbit range where liquid water could exist on a planet's surface.
-Why: Tilt changes sunlight angle. Many people think distance matters.
+Type: short
+Q: What causes Earth's seasons?
+A: Earth's axial tilt of about 23.5 degrees
+Also: axial tilt ; the tilt
+Choices: Earth's changing distance from the Sun ; Changes in the Sun's brightness ; The Moon's orbit
+Why: Tilt changes how directly sunlight strikes each hemisphere.
 
-Type: recall
-Q: What is adaptation?
-A: A trait that improves survival and reproduction in an environment.
-Choices: A region where gravity is so strong that not even light escapes. ; An asteroid impact about 66 million years ago, plus volcanic activity.
-Why: Natural selection shapes it. Traits can mismatch when environments change.
+Type: short
+Q: When is Earth closest to the Sun?
+A: Early January
+Also: January
+Choices: Early July ; March ; September
+Why: That is northern winter, which shows distance does not cause the seasons.
 
-Type: recall
-Q: What is a trophic level?
-A: A position in a food chain from producers to top predators.
-Choices: A region where gravity is so strong that not even light escapes. ; They host about a quarter of marine species and protect coasts.
-Why: Energy declines up levels. Disrupting top predators cascades, as with wolves in Yellowstone.
+Type: short
+Q: About how high is the noon Sun in Charlottetown at the June solstice?
+A: About 67 degrees
+Also: 67 ; about 67°
+Choices: About 20 degrees ; About 90 degrees ; About 46 degrees
+Why: 90 - 46.2 + 23.4 is about 67 degrees.
 
-Type: recall
-Q: What is a keystone species?
-A: One with outsized influence on its ecosystem, like sea otters controlling urchins.
-Choices: An asteroid impact about 66 million years ago, plus volcanic activity. ; The universe expanded from a hot dense state about 13.8 billion years ago.
-Why: Removal changes the whole system. Hard to identify beforehand.
+Type: short
+Q: What happened after wolves returned to Yellowstone in 1995?
+A: Elk changed their grazing and some streamside plants recovered
+Also: willows and aspens recovered
+Choices: The elk went extinct ; All trees disappeared ; Nothing changed
+Why: A top predator can reshape a whole ecosystem.
 
-Type: recall
-Q: What caused the dinosaur extinction?
-A: An asteroid impact about 66 million years ago, plus volcanic activity.
-Choices: Using the Sun, stars, magnetic fields and smell. ; It once had water and may have hosted life, and is the nearest plausible human destination.
-Why: Dust blocked sunlight. Birds survived as living dinosaurs.
+Type: short
+Q: What causes coral bleaching?
+A: Heat stress makes corals expel their algae
+Also: warm water ; heat
+Choices: Too much sunlight on cold days ; Fish eating the coral ; Rain diluting the sea
+Why: Without their algae, corals turn white and can starve.
 
-Type: recall
-Q: Why are coral reefs important?
-A: They host about a quarter of marine species and protect coasts.
-Choices: The universe expanded from a hot dense state about 13.8 billion years ago. ; The Moon's gravity pulls ocean water, with the Sun adding effect.
-Why: Algae partners feed corals. Heat causes bleaching.
-
-Type: recall
-Q: How do animals navigate migrations?
-A: Using the Sun, stars, magnetic fields and smell.
-Choices: By watching stars dim as planets pass in front (transit) or wobble from gravitational pull. ; The orbit range where liquid water could exist on a planet's surface.
-Why: Instinct plus learning. Habitat loss disrupts routes.
-
-Type: recall
-Q: What is a biodiversity hotspot?
-A: A region with many endemic species under threat, such as Madagascar.
-Choices: One with outsized influence on its ecosystem, like sea otters controlling urchins. ; The universe expanded from a hot dense state about 13.8 billion years ago.
-Why: Isolation breeds unique species. Small areas hold large losses.
+Type: short
+Q: Which island is a classic biodiversity hotspot?
+A: Madagascar
+Choices: Greenland ; Iceland ; Prince Edward Island
+Why: Most of its species are found nowhere else and face heavy threat.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Seasons, Animal adaptation, Food chains, Keystone species (deep dive)).
-Model: What causes the seasons? Earth's 23.5-degree axial tilt, not its distance from the Sun. What is adaptation? A trait that improves survival and reproduction in an environment. What is a trophic level? A position in a food chain from producers to top predators.
-
-Type: explain
-Q: Compare Seasons and Animal adaptation. What is each one, and what is the key difference between them?
-Model: What causes the seasons? Earth's 23.5-degree axial tilt, not its distance from the Sun. What is adaptation? A trait that improves survival and reproduction in an environment.
-
-Type: explain
-Q: Compare Food chains and Keystone species (deep dive). What is each one, and what is the key difference between them?
-Model: What is a trophic level? A position in a food chain from producers to top predators. What is a keystone species? One with outsized influence on its ecosystem, like sea otters controlling urchins.
+Q: Why does the Northern Hemisphere have winter when Earth is closest to the Sun?
+Model: In January the Northern Hemisphere is tilted away from the Sun, so sunlight arrives at a low angle and days are short. Low-angle light spreads over more ground and passes through more atmosphere, delivering much less heat per square metre. The small change in distance, about 3%, matters far less than the tilt.
+Why: Angle and day length, set by tilt, control the seasons.

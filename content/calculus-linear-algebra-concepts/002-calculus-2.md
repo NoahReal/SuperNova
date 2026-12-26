@@ -1,127 +1,89 @@
 ---
 id: calculus-2
-title: Exponential growth, Partial derivatives and Gradient descent
+title: Derivative rules, exponential growth, partial derivatives and gradient descent
 unit: calculus
 visuals: photo:Exponential growth | links
 builds_on: calculus-1
+sources: Moore's law, Wikipedia => https://en.wikipedia.org/wiki/Moore%27s_law ;; Exponential growth, Wikipedia => https://en.wikipedia.org/wiki/Exponential_growth ;; Partial derivative, Wikipedia => https://en.wikipedia.org/wiki/Partial_derivative ;; Gradient descent, Wikipedia => https://en.wikipedia.org/wiki/Gradient_descent
 ---
 
 ## Why it matters
 
-In this lesson: Exponential growth, Partial derivatives, Gradient descent, Derivative as slope, Derivative notation, Power rule, Product rule and Quotient rule.
+In this lesson: Derivative as slope, Power, product and quotient rules, Exponential growth, Partial derivatives and Gradient descent.
+
+Derivative rules are the everyday tools of calculus; once you know them, you can find the rate of change of almost any formula in seconds. The same ideas, stretched to many variables, are how machine-learning systems train: gradient descent is calculus running billions of times.
 
 ## The basic idea
 
-What defines exponential growth? The rate of change is proportional to the current amount.
+The **derivative** of a function at a point is the slope of its tangent line, the instantaneous rate of change. The notations f'(x) and dy/dx both mean the derivative of y = f(x) with respect to x.
 
-What is a partial derivative? The rate of change in one variable holding others fixed.
+Three rules cover most formulas:
+- **Power rule**: the derivative of x^n is n x^(n-1). So x^5 becomes 5x^4.
+- **Product rule**: the derivative of f(x)g(x) is f'(x)g(x) + f(x)g'(x).
+- **Quotient rule**: the derivative of f(x)/g(x) is (f'g - fg') / g^2.
 
-What does gradient descent do? It moves downhill along the negative gradient to minimise a function.
+**Exponential growth** happens when the rate of change is proportional to the current amount: dP/dt = kP. Its solution is P = P0 e^(kt), and the doubling time is ln 2 / k, about 0.693 / k.
 
-What does the derivative of a function at a point measure? The instantaneous rate of change, which is the slope of the tangent line at that point.
+A **partial derivative** measures the rate of change in one variable while holding the others fixed. For f(x, y) = x^2 y + 3y^2, the partial with respect to x is 2xy, and with respect to y is x^2 + 6y. The **gradient** collects all the partials into a vector that points uphill.
 
-What do f'(x) and dy/dx both express? The derivative of y = f(x) with respect to x.
-
-What is the derivative of x^n? N times x^(n-1).
-
-How do you differentiate f(x)g(x)? F'(x)g(x) + f(x)g'(x).
-
-How do you differentiate f(x)/g(x)? (f'g - f g') / g^2.
+**Gradient descent** minimizes a function by taking repeated small steps in the direction of the negative gradient, downhill.
 
 ## How it works
 
-Exponential growth: Doubling time is constant.
+Example: Moore's law. In 1965 Gordon Moore, who later co-founded Intel, predicted that the number of transistors on a chip would double every year; in 1975 he revised it to about every two years. Intel's first microprocessor, the 4004 of 1971, had about 2,300 transistors. Doubling every two years for 50 years is 25 doublings: 2,300 x 2^25 is about 77 billion. Leading chips in the 2020s did reach tens of billions of transistors, so the prediction held remarkably well for decades. In calculus terms, a doubling time of 2 years means k = ln 2 / 2, about 0.35 per year.
 
-Partial derivatives: Gradient collects them.
-
-Gradient descent: Core of machine learning training.
-
-Derivative as slope: It is the limit of the slope of secant lines as the two points get closer together.
-
-Derivative notation: Leibniz notation reads as a tiny change in y divided by a tiny change in x; prime notation names the derived function.
-
-Power rule: Bring the exponent down as a multiplier and reduce the exponent by one.
-
-Product rule: Each factor changes while the other is held fixed, and the two effects add.
-
-Quotient rule: It follows from the product rule applied to f times 1/g.
+Gradient descent in one variable: to minimize f(x) = (x - 3)^2, start at x = 0 with step size 0.25. The slope is f'(x) = 2(x - 3), which is -6 at x = 0. Step: x = 0 - 0.25 x (-6) = 1.5. Repeating gives 2.25, then 2.625, closing in on the minimum at x = 3.
 
 ## Watch out for
 
-Exponential growth: Real growth hits limits.
-
-Partial derivatives: Order of limits matters.
-
-Gradient descent: Can get stuck in local minima.
-
-Derivative as slope: It does not exist at corners, cusps or jumps, so a continuous function can still fail to be differentiable.
-
-Derivative notation: Dy/dx looks like a fraction but is a single operator, so cancelling the d's carelessly gives wrong results.
-
-Power rule: It applies to constant exponents only; an exponential like 2^x needs a different rule.
-
-Product rule: The derivative of a product is not the product of the derivatives, which is the most common mistake.
-
-Quotient rule: It is easy to flip the order of the numerator terms, so many people rewrite as a product instead.
+The derivative of a product is not the product of the derivatives. For x^2 sin x, the answer is 2x sin x + x^2 cos x, not 2x cos x. Use the product rule every time two functions of x are multiplied.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What defines exponential growth?
-A: The rate of change is proportional to the current amount.
-Choices: When differentiating a function inside another function. ; The net signed area between the graph of f and the x-axis from a to b.
-Why: Doubling time is constant. Real growth hits limits.
-
-Type: recall
-Q: What is a partial derivative?
-A: The rate of change in one variable holding others fixed.
-Choices: The rate of change is proportional to the current amount. ; It approximates a function near a point as a polynomial built from its derivatives at that point.
-Why: Gradient collects them. Order of limits matters.
-
-Type: recall
-Q: What does gradient descent do?
-A: It moves downhill along the negative gradient to minimise a function.
-Choices: Define variables, write the function, use the constraint, differentiate, solve, check the answer. ; An equation relating a function to its derivatives, modelling change.
-Why: Core of machine learning training. Can get stuck in local minima.
-
-Type: recall
-Q: What does the derivative of a function at a point measure?
-A: The instantaneous rate of change, which is the slope of the tangent line at that point.
-Choices: They are zero at critical points, which you then test. ; A point where f'(x) = 0 or f'(x) does not exist.
-Why: It is the limit of the slope of secant lines as the two points get closer together. It does not exist at corners, cusps or jumps, so a continuous function can still fail to be differentiable.
-
-Type: recall
-Q: What do f'(x) and dy/dx both express?
-A: The derivative of y = f(x) with respect to x.
-Choices: Composite functions such as sin(3x) and e^(x^2). ; It approximates a function near a point as a polynomial built from its derivatives at that point.
-Why: Leibniz notation reads as a tiny change in y divided by a tiny change in x, prime notation names the derived function. Dy/dx looks like a fraction but is a single operator, so cancelling the d's carelessly gives wrong results.
+A: The rate of change is proportional to the current amount
+Also: dP/dt = kP ; growth proportional to size
+Choices: The amount grows by the same number each year ; The rate of change is constant ; The amount grows then always levels off
+Why: Bigger amounts grow faster, which gives P = P0 e^(kt).
 
 Type: short
-Q: What is the derivative of x^n?
-A: n times x^(n-1).
-Choices: f'(x)g(x) + f(x)g'(x). ; Differentiation and integration are inverse processes.
-Why: Bring the exponent down as a multiplier and reduce the exponent by one. It applies to constant exponents only, an exponential like 2^x needs a different rule.
+Q: What is the derivative of x^5?
+A: 5x^4
+Also: 5x⁴
+Choices: x^4 ; 5x^5 ; 4x^5
+Why: Power rule: bring down the 5 and lower the exponent by one.
 
 Type: short
-Q: How do you differentiate f(x)g(x)?
-A: f'(x)g(x) + f(x)g'(x).
-Choices: 1/x. ; x^(n+1) divided by (n+1), plus C.
-Why: Each factor changes while the other is held fixed, and the two effects add. The derivative of a product is not the product of the derivatives, which is the most common mistake.
+Q: What is the derivative of x^2 sin x?
+A: 2x sin x + x^2 cos x
+Also: x^2 cos x + 2x sin x
+Choices: 2x cos x ; x^2 cos x ; 2x sin x
+Why: Product rule: f'g + fg'.
 
 Type: short
 Q: How do you differentiate f(x)/g(x)?
-A: (f'g - f g') / g^2.
-Choices: x^(n+1) divided by (n+1), plus C. ; f'(x)g(x) + f(x)g'(x).
-Why: It follows from the product rule applied to f times 1/g. It is easy to flip the order of the numerator terms, so many people rewrite as a product instead.
+A: (f'g - fg') / g^2
+Also: quotient rule
+Choices: f'/g' ; (f'g + fg') / g ; (fg' - f'g) / g^2
+Why: The quotient rule has a minus sign, and the order matters.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Exponential growth, Partial derivatives, Gradient descent, Derivative as slope).
-Model: What defines exponential growth? The rate of change is proportional to the current amount. What is a partial derivative? The rate of change in one variable holding others fixed. What does gradient descent do? It moves downhill along the negative gradient to minimise a function.
+Type: short
+Q: For f(x, y) = x^2 y + 3y^2, what is the partial derivative with respect to x?
+A: 2xy
+Choices: x^2 + 6y ; 2x + 6y ; 2xy + 6y
+Why: Treat y as a constant; only x^2 y depends on x.
 
-Type: explain
-Q: Compare Exponential growth and Partial derivatives. What is each one, and what is the key difference between them?
-Model: What defines exponential growth? The rate of change is proportional to the current amount. What is a partial derivative? The rate of change in one variable holding others fixed.
+Type: short
+Q: Something grows at a continuous rate of 5% a year. About how long does it take to double?
+A: About 13.9 years
+Also: 13.9 ; about 14 years
+Choices: About 20 years ; About 5 years ; About 10 years
+Why: Doubling time = ln 2 / 0.05 = 13.86 years.
 
-Type: explain
-Q: Compare Gradient descent and Derivative as slope. What is each one, and what is the key difference between them?
-Model: What does gradient descent do? It moves downhill along the negative gradient to minimise a function. What does the derivative of a function at a point measure? The instantaneous rate of change, which is the slope of the tangent line at that point.
+Type: short
+Q: What does gradient descent do?
+A: Takes repeated steps along the negative gradient to minimize a function
+Also: moves downhill to a minimum
+Choices: Finds the maximum by moving uphill ; Integrates a function step by step ; Solves equations exactly in one step
+Why: The negative gradient points in the direction of steepest decrease.

@@ -1,109 +1,91 @@
 ---
 id: countries-13
-title: Tuvalu, Uganda and Ukraine
+title: Countries T to Z: Tuvalu to Zimbabwe
 unit: countries
 visuals: cmap:Tuvalu ; Uganda ; Ukraine ; United Arab Emirates ; United Kingdom ; United States ; Uruguay ; Uzbekistan | map:United Arab Emirates ; United Kingdom ; Vatican City ; Venezuela ; Vietnam ; Vanuatu ; Uruguay ; Ukraine ; Ireland ; Zambia ; Uganda ; Russia | links
 builds_on: countries-12
+sources: Washington, D.C., Wikipedia => https://en.wikipedia.org/wiki/Washington,_D.C. ;; Residence Act, Wikipedia => https://en.wikipedia.org/wiki/Residence_Act ;; Vatican City, Wikipedia => https://en.wikipedia.org/wiki/Vatican_City ;; Tuvalu, Wikipedia => https://en.wikipedia.org/wiki/Tuvalu
 ---
 
 ## Why it matters
 
-In this lesson: Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vanuatu, Vatican City, Venezuela, Vietnam, Yemen, Zambia and Zimbabwe.
+In this lesson: Tuvalu, Uganda, Ukraine, the United Arab Emirates, the United Kingdom, the United States, Uruguay, Uzbekistan, Vanuatu, Vatican City, Venezuela, Vietnam, Yemen, Zambia and Zimbabwe.
+
+The end of the alphabet includes the world's smallest country, Canada's southern neighbour and two African countries that share one of the world's great waterfalls. Several are in the news constantly.
 
 ## The basic idea
 
-Tuvalu: One of the smallest and lowest-lying countries, threatened by rising seas; earns money from its ".tv" web domain.
+- **Tuvalu**, capital **Funafuti**: nine low Pacific islands, among the countries most threatened by rising seas.
+- **Uganda**, **Kampala**: on Lake Victoria, near the source of the White Nile.
+- **Ukraine**, **Kyiv**: the largest country entirely in Europe, invaded by Russia in 2022.
+- **United Arab Emirates**, **Abu Dhabi**: a federation of seven emirates; Dubai is the largest city.
+- **United Kingdom**, **London**: England, Scotland, Wales and Northern Ireland.
+- **United States**, **Washington, D.C.**: the third-largest country by area.
+- **Uruguay**, **Montevideo**: won the first FIFA World Cup, which it hosted in 1930.
+- **Uzbekistan**, **Tashkent**: one of only two doubly landlocked countries, along with Liechtenstein.
+- **Vanuatu**, **Port Vila**: about 80 islands in the South Pacific.
+- **Vatican City**, **Vatican City**: the world's smallest country, under half a square kilometre, inside Rome.
+- **Venezuela**, **Caracas**: home of Angel Falls, the world's highest waterfall.
+- **Vietnam**, **Hanoi**: a long S-shaped country; its largest city is Ho Chi Minh City.
+- **Yemen**, **Sana'a**: on the southern tip of Arabia; a long civil war has divided control of the country.
+- **Zambia**, **Lusaka**: shares Victoria Falls with Zimbabwe.
+- **Zimbabwe**, **Harare**: named after Great Zimbabwe, a medieval stone city.
 
-Uganda: Black, yellow and red stripes with a grey crowned crane.
+## How it works
 
-Ukraine: Largest country entirely in Europe, a major grain exporter; invaded by Russia in 2022.
+Example: The US Constitution called for a federal district outside any state, so no state could control the national government. The Residence Act of 1790 let President George Washington pick a site on the Potomac River. The original district was a square 10 miles on each side, so 10 × 10 = 100 square miles, carved from Maryland and Virginia. Virginia's part was returned in 1846, leaving about 68 square miles. Congress first met there in 1800. Because D.C. is not a state, its residents have no voting member of Congress, a long-running political debate.
 
-United Arab Emirates: Seven emirates including Dubai, home of the Burj Khalifa, the tallest building.
+## Watch out for
 
-United Kingdom: The Union Jack, combining the crosses of England, Scotland and Ireland.
-
-United States: Third most populous country and the world's largest economy.
-
-Uruguay: Won the first World Cup (1930); one of the most stable democracies in Latin America.
-
-Uzbekistan: Silk Road cities Samarkand and Bukhara; one of two double-landlocked countries.
-
-## More to know
-
-Vanuatu: Red and green with a black triangle and a gold boar's tusk.
-
-Vatican City: World's smallest country, run by the Pope, inside Rome; one of two square flags.
-
-Venezuela: Has Angel Falls, the highest waterfall, and the largest proven oil reserves.
-
-Vietnam: Long S-shaped country; Ho Chi Minh City is the largest city.
-
-Yemen: At the southern tip of Arabia, in a long civil war.
-
-Zambia: Green with an orange eagle and red, black and orange bars.
-
-Zimbabwe: Green, gold, red and black stripes with a white triangle and Zimbabwe Bird.
+The UAE's capital is Abu Dhabi, not Dubai, and Vietnam's is Hanoi, not Ho Chi Minh City. Australia, Canada, Turkey and Nigeria follow the same pattern, where the most famous or largest city is not the capital.
 
 ## Questions
 
 Type: short
-Q: One of the smallest and lowest-lying countries, threatened by rising seas, earns money from its ".tv" web domain. Which country is this?
-A: Tuvalu
-Choices: Benin ; Niger
+Q: What is the capital of the United Arab Emirates?
+A: Abu Dhabi
+Choices: Dubai ; Doha ; Sharjah
+Why: Dubai is the largest city, but Abu Dhabi is the capital.
 
 Type: short
-Q: Black, yellow and red stripes with a grey crowned crane. Which country is this?
-A: Uganda
-Choices: Portugal ; Yemen
-
-Type: short
-Q: Seven emirates including Dubai, home of the Burj Khalifa, the tallest building. Which country is this?
-A: United Arab Emirates
-Choices: Niger ; Armenia
-
-Type: short
-Q: The Union Jack, combining the crosses of England, Scotland and Ireland. Which country is this?
-A: United Kingdom
-Choices: Mozambique ; Bolivia
-
-Type: short
-Q: Won the first World Cup (1930), one of the most stable democracies in Latin America. Which country is this?
-A: Uruguay
-Choices: Tajikistan ; Burkina Faso
-
-Type: short
-Q: Silk Road cities Samarkand and Bukhara, one of two double-landlocked countries. Which country is this?
-A: Uzbekistan
-Choices: Russia ; Liberia
-
-Type: short
-Q: World's smallest country, run by the Pope, inside Rome, one of two square flags. Which country is this?
+Q: Which is the world's smallest country?
 A: Vatican City
-Choices: North Macedonia ; Suriname
+Choices: Monaco ; San Marino ; Nauru
+Why: It covers under half a square kilometre inside Rome.
 
 Type: short
-Q: Has Angel Falls, the highest waterfall, and the largest proven oil reserves. Which country is this?
-A: Venezuela
-Choices: Namibia ; Côte d'Ivoire (Ivory Coast)
+Q: What is the capital of Vietnam?
+A: Hanoi
+Choices: Ho Chi Minh City ; Da Nang ; Hue
+Why: Ho Chi Minh City, formerly Saigon, is the largest city.
 
 Type: short
-Q: At the southern tip of Arabia, in a long civil war. Which country is this?
-A: Yemen
-Choices: Kiribati ; Nigeria
+Q: Which country won the first FIFA World Cup in 1930?
+A: Uruguay
+Choices: Argentina ; Brazil ; Italy
+Why: Uruguay hosted and won, beating Argentina in the final.
 
 Type: short
-Q: Green with an orange eagle and red, black and orange bars. Which country is this?
-A: Zambia
-Choices: Vietnam ; Nigeria
+Q: Which waterfall do Zambia and Zimbabwe share?
+A: Victoria Falls
+Choices: Angel Falls ; Niagara Falls ; Iguazu Falls
+Why: The falls lie on the Zambezi River on their border.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Tuvalu, Uganda, Ukraine, United Arab Emirates).
-Model: Tuvalu: One of the smallest and lowest-lying countries, threatened by rising seas, earns money from its ".tv" web domain. Uganda: Black, yellow and red stripes with a grey crowned crane. Ukraine: Largest country entirely in Europe, a major grain exporter, invaded by Russia in 2022.
+Type: short
+Q: What is the capital of Uzbekistan?
+A: Tashkent
+Choices: Bishkek ; Almaty ; Dushanbe
+Why: Uzbekistan is doubly landlocked: its neighbours have no coast either.
 
-Type: explain
-Q: Compare Tuvalu and Uganda. What is each one, and what is the key difference between them?
-Model: Tuvalu: One of the smallest and lowest-lying countries, threatened by rising seas, earns money from its ".tv" web domain. Uganda: Black, yellow and red stripes with a grey crowned crane.
+Type: short
+Q: How big was the original District of Columbia?
+A: 100 square miles
+Also: 10 miles by 10 miles ; 100 sq mi
+Choices: 10 square miles ; 68 square miles ; 1,000 square miles
+Why: It was a 10-mile square; Virginia's part was returned in 1846.
 
-Type: explain
-Q: Compare Ukraine and United Arab Emirates. What is each one, and what is the key difference between them?
-Model: Ukraine: Largest country entirely in Europe, a major grain exporter, invaded by Russia in 2022. United Arab Emirates: Seven emirates including Dubai, home of the Burj Khalifa, the tallest building.
+Type: short
+Q: What is the capital of Tuvalu?
+A: Funafuti
+Choices: Apia ; Suva ; Port Vila
+Why: Funafuti is an atoll only a few metres above sea level.

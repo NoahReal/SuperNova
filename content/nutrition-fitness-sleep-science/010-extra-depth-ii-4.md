@@ -1,109 +1,81 @@
 ---
 id: extra-depth-ii-4
-title: HIIT, VO2 max and Recovery
+title: Warming up, stretching, recovery and the sleep athletes need
 unit: extra-depth-ii
 visuals: photo:Sleep debt | links
 builds_on: extra-depth-ii-3
+sources: Comprehensive warm-up programme to prevent injuries in young female footballers, BMJ via PubMed Central => https://pmc.ncbi.nlm.nih.gov/articles/PMC2600961 ;; Stretching, Wikipedia => https://en.wikipedia.org/wiki/Stretching ;; Slow-wave sleep, Wikipedia => https://en.wikipedia.org/wiki/Slow-wave_sleep ;; VO2 max, Wikipedia => https://en.wikipedia.org/wiki/VO2_max
 ---
 
 ## Why it matters
 
-In this lesson: HIIT, VO2 max, Recovery, Warm-up, Stretching, Sleep need, Sleep stages and Deep sleep.
+In this lesson: Warm-up, Stretching, Recovery, VO2 max, Sleep need and Deep sleep.
+
+Much of what happens before and after a workout matters as much as the workout itself. Warm-ups, stretching, rest and sleep are where many people cut corners, and they are also where some of the clearest research on injury and performance has been done.
 
 ## The basic idea
 
-What is HIIT? Alternating hard bursts and rest.
+Training is stress, and the routines around it, preparing beforehand and recovering afterwards, decide whether that stress makes you fitter or gets you hurt.
 
-What is VO2 max? The maximum oxygen use during exercise.
+A warm-up raises muscle temperature, heart rate and blood flow and rehearses the movements you are about to do. Dynamic movements such as leg swings, skips and light jogging suit this best. Static stretching, holding a stretch for 30 seconds or more, improves flexibility over weeks, but long holds right before explosive efforts can slightly reduce power for a short time, and research has not shown that it reliably prevents injury. Many coaches therefore put static stretching after training or in separate sessions.
 
-Why is recovery important? Adaptation occurs during rest.
-
-Why warm up? Raises temperature and prepares muscles.
-
-What is static stretching best for? After exercise to maintain flexibility.
-
-How much sleep do adults need? About 7 to 9 hours.
-
-What are sleep stages? Light, deep and REM.
-
-What happens in deep sleep? Physical restoration and hormone release.
+Recovery is when adaptation happens. VO2 max, strength and muscle size all improve between sessions, not during them, as the body repairs and rebuilds. Sleep is the most powerful recovery tool. Sleep experts and Canada's 2020 24-Hour Movement Guidelines suggest 7 to 9 hours of good-quality sleep for most adults. Deep, or slow-wave, sleep, concentrated early in the night, is when the body releases most of its growth hormone and does much of its physical repair.
 
 ## How it works
 
-VO2 max: It indicates fitness.
+Example: Researchers in Norway, led by Torbjørn Soligard, tested a structured warm-up, later named the FIFA 11+, over one league season with 1,892 female youth soccer players from 125 teams. About half the teams did the 20-minute program of running drills, strength, balance and jumping exercises before practices; the rest warmed up as usual. Published in the BMJ in 2008, the study found the warm-up group had about 32 percent fewer injuries overall and about 45 percent fewer severe injuries. Put simply, for every 100 injuries expected without the program, about 100 × (1 − 0.32) = 68 occurred with it. FIFA has since promoted the program worldwide.
 
-Recovery: Overtraining harms.
-
-Warm-up: Reduces injury risk.
-
-Stretching: Not before power work.
-
-Sleep stages: Cycles repeat.
-
-Deep sleep: Early night dominant.
+The lesson is that a warm-up works when it prepares the body for the specific demands of the sport, cutting, landing and changing direction, not just when it raises body temperature.
 
 ## Watch out for
 
-VO2 max: Heart rate.
-
-Warm-up: Stretch cold.
+Don't confuse soreness with progress. Muscle soreness a day or two after unfamiliar exercise is common, but it is not a reliable sign of a good workout, and sharp or lasting pain is a reason to stop and get checked. Recovery needs vary with age, sleep, stress and health; a doctor or physiotherapist can help with ongoing problems.
 
 ## Questions
 
 Type: short
-Q: What is HIIT?
-A: Alternating hard bursts and rest.
-Choices: Physical restoration and hormone release. ; Memory consolidation and emotional processing.
+Q: What kind of movements suit a warm-up best?
+A: Dynamic movements such as leg swings and light jogging
+Also: dynamic movements ; dynamic warm-up
+Choices: Long static stretches only ; Maximum-weight lifts ; Lying still for ten minutes
+Why: They raise temperature and rehearse the movements to come.
 
 Type: short
-Q: What is VO2 max?
-A: The maximum oxygen use during exercise.
-Choices: Gradually increasing training stress. ; It fragments sleep and reduces REM.
-Why: It indicates fitness. Heart rate.
+Q: What can long static stretches do right before explosive efforts?
+A: Slightly reduce power for a short time
+Also: reduce power ; lower power briefly
+Choices: Double sprint speed ; Prevent all injuries ; Raise VO2 max
+Why: That is why many coaches move static stretching after training.
 
 Type: short
-Q: Why is recovery important?
-A: Adaptation occurs during rest.
-Choices: Signals night to the body. ; Carbohydrates, protein and fat.
-Why: Overtraining harms.
+Q: How much sleep do Canada's 2020 movement guidelines suggest for most adults?
+A: 7 to 9 hours
+Also: 7-9 hours ; seven to nine hours
+Choices: 4 to 5 hours ; 5 to 6 hours ; 10 to 12 hours
+Why: Good-quality sleep in this range supports health and recovery.
 
 Type: short
-Q: Why warm up?
-A: Raises temperature and prepares muscles.
-Choices: Light, deep and REM. ; It raises LDL cholesterol.
-Why: Reduces injury risk. Stretch cold.
+Q: During which sleep stage does the body release most growth hormone?
+A: Deep, slow-wave sleep
+Also: deep sleep ; slow-wave sleep
+Choices: REM sleep ; Light sleep ; While falling asleep
+Why: Slow-wave sleep is concentrated early in the night.
 
 Type: short
-Q: What is static stretching best for?
-A: After exercise to maintain flexibility.
-Choices: One with all essential amino acids. ; It raises LDL cholesterol.
-Why: Not before power work.
+Q: By about how much did the FIFA 11+ warm-up cut severe injuries in the Norwegian study?
+A: About 45 percent
+Also: 45% ; nearly half
+Choices: About 5 percent ; About 15 percent ; About 90 percent
+Why: Overall injuries fell about 32 percent and severe ones about 45 percent.
 
 Type: short
-Q: How much sleep do adults need?
-A: About 7 to 9 hours.
-Choices: Half-life around five hours. ; Gradually increasing training stress.
-
-Type: short
-Q: What are sleep stages?
-A: Light, deep and REM.
-Choices: It raises LDL and lowers HDL. ; Memory consolidation and emotional processing.
-Why: Cycles repeat.
-
-Type: short
-Q: What happens in deep sleep?
-A: Physical restoration and hormone release.
-Choices: Raises temperature and prepares muscles. ; After exercise to maintain flexibility.
-Why: Early night dominant.
+Q: If 100 injuries were expected without the program, about how many occurred with a 32 percent reduction?
+A: About 68
+Also: 68
+Choices: About 32 ; About 50 ; About 132
+Why: 100 × (1 − 0.32) = 68.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (HIIT, VO2 max, Recovery, Warm-up).
-Model: What is HIIT? Alternating hard bursts and rest. What is VO2 max? The maximum oxygen use during exercise. Why is recovery important? Adaptation occurs during rest.
-
-Type: explain
-Q: Compare HIIT and VO2 max. What is each one, and what is the key difference between them?
-Model: What is HIIT? Alternating hard bursts and rest. What is VO2 max? The maximum oxygen use during exercise.
-
-Type: explain
-Q: Compare Recovery and Warm-up. What is each one, and what is the key difference between them?
-Model: Why is recovery important? Adaptation occurs during rest. Why warm up? Raises temperature and prepares muscles.
+Q: Why did the FIFA 11+ warm-up reduce injuries when a simple jog might not?
+Model: The program trains the specific skills linked to soccer injuries, such as landing, cutting, balance and leg strength, rather than just raising body temperature. Done regularly, it builds control and strength in the movements where players most often get hurt.
+Why: Warm-ups work best when they match the demands of the sport.

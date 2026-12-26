@@ -1,102 +1,84 @@
 ---
 id: game-theory-1
-title: Prisoner's dilemma, Nash equilibrium and Dominant strategy
+title: The prisoner's dilemma, Nash equilibrium and dominant strategies
 unit: game-theory
 visuals: photo:Tit for tat | links
+sources: Prisoner's dilemma, Wikipedia => https://en.wikipedia.org/wiki/Prisoner%27s_dilemma ;; Nash equilibrium, Wikipedia => https://en.wikipedia.org/wiki/Nash_equilibrium ;; Tit for tat, Wikipedia => https://en.wikipedia.org/wiki/Tit_for_tat ;; Chicken (game), Wikipedia => https://en.wikipedia.org/wiki/Chicken_(game)
 ---
 
 ## Why it matters
 
-In this lesson: Prisoner's dilemma, Nash equilibrium, Dominant strategy, Zero-sum game, Tit for tat and Chicken game.
+In this lesson: the prisoner's dilemma, Nash equilibrium, dominant strategies, zero-sum games, tit for tat and the game of chicken.
+
+Game theory studies choices where your best move depends on what someone else does: price wars, climate deals, salary talks, even who yields at a four-way stop. A handful of simple games explain why sensible people often end up somewhere none of them wanted.
 
 ## The basic idea
 
-What is the prisoner's dilemma? Each player's best choice is to defect, though mutual cooperation gives a better outcome.
+A **dominant strategy** is a move that is best for you no matter what the other player does. A **Nash equilibrium**, named after mathematician John Nash, is a set of choices where no player can do better by changing their own move alone. If each player has a dominant strategy, playing them is a Nash equilibrium.
 
-What is a Nash equilibrium? A set of strategies where no player gains by changing alone.
+The **prisoner's dilemma** shows how an equilibrium can be bad for everyone. Each player's dominant strategy is to defect, yet if both cooperated, both would be better off.
 
-What is a dominant strategy? One that is best regardless of what opponents do.
-
-What is a zero-sum game? One where gains for one player equal losses for others.
-
-What is tit for tat? Cooperate first, then copy the opponent's previous move.
-
-What is the game of chicken? Two players each prefer the other to swerve, but mutual non-swerving is worst.
+In a **zero-sum game** one side's gain is exactly the other's loss, as in chess or a poker pot. Most of life is not zero-sum: trade, for example, can leave both sides better off.
 
 ## How it works
 
-Prisoner's dilemma: Defection is a dominant strategy.
+Example: Two suspects are held in separate rooms. If both stay silent, each gets 1 year. If both confess, each gets 5 years. If one confesses and the other stays silent, the confessor walks free and the silent one gets 10 years. Look at it from one suspect's seat. If the partner stays silent, confessing gives 0 years instead of 1. If the partner confesses, confessing gives 5 instead of 10. Confessing wins either way, so both confess and each serves 5 years, when silence would have cost them only 1.
 
-Nash equilibrium: No unilateral improvement.
+Things change when the game repeats. In 1980 political scientist Robert Axelrod ran computer tournaments of repeated prisoner's dilemmas. The winner, submitted by Anatol Rapoport, was **tit for tat**: cooperate on the first round, then copy whatever the other player did last time. It is nice, quick to punish and quick to forgive.
 
-Dominant strategy: Removes guesswork.
-
-Zero-sum game: Chess and poker are examples.
-
-Tit for tat: Axelrod's tournaments favored it.
-
-Chicken game: Commitment and credibility matter.
+The **game of chicken** is different. Two drivers head at each other; each wants the other to swerve, but if neither does, both crash. There is no dominant strategy, so credibility matters: the driver who convincingly commits to not swerving tends to win.
 
 ## Watch out for
 
-Prisoner's dilemma: Repeated play can sustain cooperation.
-
-Nash equilibrium: May not be socially optimal.
-
-Dominant strategy: Not every game has one.
-
-Zero-sum game: Most real-life interactions are not zero-sum.
-
-Tit for tat: Noise can cause endless retaliation.
-
-Chicken game: Brinkmanship risks disaster.
+A Nash equilibrium is stable, not good. People often assume the equilibrium is the best joint outcome; the prisoner's dilemma is the classic proof that it can be the worst one both players could reasonably reach.
 
 ## Questions
 
-Type: recall
-Q: What is the prisoner's dilemma?
-A: Each player's best choice is to defect, though mutual cooperation gives a better outcome.
-Choices: Two players each prefer the other to swerve, but mutual non-swerving is worst. ; Cooperate first, then copy the opponent's previous move.
-Why: Defection is a dominant strategy. Repeated play can sustain cooperation.
-
-Type: recall
-Q: What is a Nash equilibrium?
-A: A set of strategies where no player gains by changing alone.
-Choices: Each player's best choice is to defect, though mutual cooperation gives a better outcome. ; Randomizing makes you unpredictable when no pure equilibrium exists.
-Why: No unilateral improvement. May not be socially optimal.
-
-Type: recall
+Type: short
 Q: What is a dominant strategy?
-A: One that is best regardless of what opponents do.
-Choices: Costly actions that credibly reveal private information, like education. ; A set of strategies where no player gains by changing alone.
-Why: Removes guesswork. Not every game has one.
+A: A move that is best whatever the other player does
+Also: best regardless of opponents ; always the best response
+Choices: The move with the highest possible payoff ; A move both players agree on ; A move that wins a zero-sum game
+Why: You don't need to guess the opponent's choice if one move beats the others in every case.
 
-Type: recall
-Q: What is a zero-sum game?
-A: One where gains for one player equal losses for others.
-Choices: Each player's best choice is to defect, though mutual cooperation gives a better outcome. ; A set of strategies where no player gains by changing alone.
-Why: Chess and poker are examples. Most real-life interactions are not zero-sum.
+Type: short
+Q: In a Nash equilibrium, what can't any single player do?
+A: Do better by changing only their own move
+Also: gain by deviating alone ; improve by switching alone
+Choices: Talk to the other players ; Earn a positive payoff ; Choose a mixed strategy
+Why: Stability comes from nobody wanting to switch on their own.
 
-Type: recall
-Q: What is tit for tat?
-A: Cooperate first, then copy the opponent's previous move.
-Choices: Costly actions that credibly reveal private information, like education. ; One where gains for one player equal losses for others.
-Why: Axelrod's tournaments favored it. Noise can cause endless retaliation.
+Type: short
+Q: In the lesson's example, how many years does each suspect serve when both confess?
+A: 5 years
+Also: five ; 5
+Choices: 1 year ; 10 years ; 0 years
+Why: Confessing is dominant, so both confess and land on 5 each instead of 1 each.
 
-Type: recall
-Q: What is the game of chicken?
-A: Two players each prefer the other to swerve, but mutual non-swerving is worst.
-Choices: Costly actions that credibly reveal private information, like education. ; One where gains for one player equal losses for others.
-Why: Commitment and credibility matter. Brinkmanship risks disaster.
+Type: short
+Q: Which strategy won Robert Axelrod's repeated prisoner's dilemma tournaments?
+A: Tit for tat
+Also: tit-for-tat
+Choices: Always defect ; Always cooperate ; Random play
+Why: Starting nice and copying the last move rewarded cooperation and punished defection.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Prisoner's dilemma, Nash equilibrium, Dominant strategy, Zero-sum game).
-Model: What is the prisoner's dilemma? Each player's best choice is to defect, though mutual cooperation gives a better outcome. What is a Nash equilibrium? A set of strategies where no player gains by changing alone. What is a dominant strategy? One that is best regardless of what opponents do.
+Type: short
+Q: Which of these is a zero-sum game?
+A: A poker pot between two players
+Also: poker ; chess
+Choices: A trade of goods between two countries ; Two firms forming a joint venture ; Neighbours sharing a snowblower
+Why: Whatever one player wins from the pot, the other loses.
 
-Type: explain
-Q: Compare Prisoner's dilemma and Nash equilibrium. What is each one, and what is the key difference between them?
-Model: What is the prisoner's dilemma? Each player's best choice is to defect, though mutual cooperation gives a better outcome. What is a Nash equilibrium? A set of strategies where no player gains by changing alone.
+Type: short
+Q: In the game of chicken, what is the worst outcome for both players?
+A: Neither swerves
+Also: both go straight ; a crash
+Choices: Both swerve ; Only the other player swerves ; Only you swerve
+Why: Each wants the other to back down, but mutual stubbornness ends in disaster.
 
-Type: explain
-Q: Compare Dominant strategy and Zero-sum game. What is each one, and what is the key difference between them?
-Model: What is a dominant strategy? One that is best regardless of what opponents do. What is a zero-sum game? One where gains for one player equal losses for others.
+Type: short
+Q: Why does the prisoner's dilemma matter beyond prisons?
+A: It shows individually sensible choices can leave everyone worse off
+Also: self-interest can hurt the group
+Choices: It proves cooperation is always irrational ; It shows all games are zero-sum ; It shows equilibria are always best
+Why: Price wars, arms races and overfishing follow the same pattern.

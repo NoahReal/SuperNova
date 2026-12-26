@@ -1,107 +1,92 @@
 ---
 id: countries-12
-title: Singapore, Slovakia and Slovenia
+title: Countries S: Singapore to Switzerland
 unit: countries
 visuals: cmap:Singapore ; Slovakia ; Slovenia ; Solomon Islands ; Somalia ; South Africa ; South Korea ; South Sudan | map:South Sudan ; Sri Lanka ; Singapore ; Slovakia ; Slovenia ; Somalia ; Sweden ; Spain ; Egypt | links
 builds_on: countries-11
+sources: Capital of South Africa, Wikipedia => https://en.wikipedia.org/wiki/Capital_of_South_Africa ;; Sri Jayawardenepura Kotte, Wikipedia => https://en.wikipedia.org/wiki/Sri_Jayawardenepura_Kotte ;; Bern, Wikipedia => https://en.wikipedia.org/wiki/Bern ;; South Sudan, Wikipedia => https://en.wikipedia.org/wiki/South_Sudan
 ---
 
 ## Why it matters
 
-In this lesson: Singapore, Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Sweden and Switzerland.
+In this lesson: Singapore, Slovakia, Slovenia, the Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Suriname, Sweden and Switzerland.
+
+This group holds some of the trickiest capital questions anywhere: a country with three capitals, one with a capital few people can spell, the world's newest country and a nation that officially has no capital at all.
 
 ## The basic idea
 
-Singapore: City-state and one of the world's busiest ports and richest countries.
+- **Singapore**, capital **Singapore**: a city-state at the tip of the Malay Peninsula and one of the world's busiest ports.
+- **Slovakia**, **Bratislava**: the only national capital that borders two other countries, Austria and Hungary.
+- **Slovenia**, **Ljubljana**: an Alpine country with a short Adriatic coast.
+- **Solomon Islands**, **Honiara**: on Guadalcanal, scene of heavy fighting in 1942 and 1943.
+- **Somalia**, **Mogadishu**: the longest coastline on mainland Africa.
+- **South Africa**: three capitals, **Pretoria** (executive), **Cape Town** (legislative) and **Bloemfontein** (judicial).
+- **South Korea**, **Seoul**: a technology and pop-culture powerhouse.
+- **South Sudan**, **Juba**: the world's newest widely recognized country, independent since July 9, 2011.
+- **Spain**, **Madrid**: one of Europe's highest capitals, at about 650 m.
+- **Sri Lanka**, **Sri Jayawardenepura Kotte**: the official capital, a suburb of Colombo, which remains the largest city and commercial capital.
+- **Sudan**, **Khartoum**: where the Blue Nile and White Nile meet; a civil war began in 2023.
+- **Suriname**, **Paramaribo**: the smallest country in South America; Dutch is the official language.
+- **Sweden**, **Stockholm**: built on 14 islands where Lake Mälaren meets the Baltic Sea.
+- **Switzerland**, **Bern**: officially a "federal city" rather than a capital; four national languages.
 
-Slovakia: Has more castles per person than almost anywhere; Bratislava borders two countries.
+## How it works
 
-Slovenia: White, blue and red stripes with a shield showing Triglav.
+Example: South Africa formed in 1910 by uniting four British colonies. Each wanted the capital. The compromise spread the branches of government around: the executive in Pretoria, capital of the Transvaal; Parliament in Cape Town, capital of the Cape Colony; and the top court in Bloemfontein, capital of the Orange River Colony. That is three capitals for four colonies, with Natal getting compensation instead. Pretoria and Cape Town are about 1,300 km apart, so every year ministers and officials travel between them when Parliament sits.
 
-Solomon Islands: Blue and green split by a yellow diagonal with five stars.
+## Watch out for
 
-Somalia: Has mainland Africa's longest coastline, on the Horn of Africa.
-
-South Africa: Has three capitals; known for Table Mountain, Kruger Park and Nelson Mandela.
-
-South Korea: White with a red-and-blue taegeuk circle and four black trigrams.
-
-## More to know
-
-South Sudan: Black, red and green stripes with a blue triangle and gold star.
-
-Spain: Second most visited country; includes the Canary and Balearic islands; 2026 world football champions.
-
-Sri Lanka: Sri Jayawardenepura Kotte (official), Colombo (commercial).
-
-Sudan: Where the Blue and White Nile meet; has more pyramids than Egypt.
-
-Suriname: Smallest South American country, Dutch-speaking and mostly rainforest.
-
-Sweden: Largest Nordic country by population, home of IKEA and the Nobel Prizes.
-
-Switzerland: Neutral, with four national languages; one of only two square national flags.
+On a quiz, "the capital of Switzerland" is Bern, not Zurich or Geneva, even though Swiss law calls it the federal city. For Sri Lanka, the expected answer is usually Sri Jayawardenepura Kotte, but check whether the question asks for the commercial capital, Colombo.
 
 ## Questions
 
 Type: short
-Q: City-state and one of the world's busiest ports and richest countries. Which country is this?
-A: Singapore
-Choices: Kiribati ; Tajikistan
+Q: Which South African city is the seat of Parliament?
+A: Cape Town
+Choices: Pretoria ; Bloemfontein ; Johannesburg
+Why: Pretoria is the executive capital and Bloemfontein the judicial one.
 
 Type: short
-Q: Has more castles per person than almost anywhere, Bratislava borders two countries. Which country is this?
-A: Slovakia
-Choices: Qatar ; Fiji
+Q: What is the official capital of Sri Lanka?
+A: Sri Jayawardenepura Kotte
+Also: Kotte
+Choices: Colombo ; Kandy ; Galle
+Why: Colombo is the largest city and commercial capital.
 
 Type: short
-Q: White, blue and red stripes with a shield showing Triglav. Which country is this?
-A: Slovenia
-Choices: Japan ; Belgium
-
-Type: short
-Q: Has mainland Africa's longest coastline, on the Horn of Africa. Which country is this?
-A: Somalia
-Choices: North Macedonia ; Liechtenstein
-
-Type: short
-Q: Has three capitals, known for Table Mountain, Kruger Park and Nelson Mandela. Which country is this?
-A: South Africa
-Choices: Palau ; Switzerland
-
-Type: short
-Q: Black, red and green stripes with a blue triangle and gold star. Which country is this?
+Q: Which country became independent on July 9, 2011?
 A: South Sudan
-Choices: Kenya ; Turkey (Türkiye)
+Choices: Eritrea ; Kosovo ; Montenegro
+Why: South Sudan split from Sudan after a referendum; its capital is Juba.
 
 Type: short
-Q: Second most visited country, includes the Canary and Balearic islands, 2026 world football champions. Which country is this?
-A: Spain
-Choices: Sweden ; India
+Q: Which national capital borders two other countries?
+A: Bratislava
+Choices: Vienna ; Ljubljana ; Budapest
+Why: Bratislava touches both Austria and Hungary.
 
 Type: short
-Q: Sri Jayawardenepura Kotte (official), Colombo (commercial). Which country is this?
-A: Sri Lanka
-Choices: Bolivia ; Liberia
+Q: What is the capital of Switzerland?
+A: Bern
+Also: Berne
+Choices: Zurich ; Geneva ; Basel
+Why: Bern is the federal city, where the government and parliament sit.
 
 Type: short
-Q: Smallest South American country, Dutch-speaking and mostly rainforest. Which country is this?
+Q: Which is the smallest country in South America?
 A: Suriname
-Choices: Finland ; Uruguay
+Choices: Uruguay ; Guyana ; Paraguay
+Why: Suriname's capital is Paramaribo, and Dutch is its official language.
 
 Type: short
-Q: Largest Nordic country by population, home of IKEA and the Nobel Prizes. Which country is this?
-A: Sweden
-Choices: Greece ; Hungary
+Q: Which two rivers meet at Khartoum?
+A: The Blue Nile and the White Nile
+Also: Blue Nile and White Nile
+Choices: The Tigris and the Euphrates ; The Niger and the Benue ; The Congo and the Ubangi
+Why: Together they form the main Nile flowing north into Egypt.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Singapore, Slovakia, Slovenia, Solomon Islands).
-Model: Singapore: City-state and one of the world's busiest ports and richest countries. Slovakia: Has more castles per person than almost anywhere, Bratislava borders two countries. Slovenia: White, blue and red stripes with a shield showing Triglav.
-
-Type: explain
-Q: Compare Singapore and Slovakia. What is each one, and what is the key difference between them?
-Model: Singapore: City-state and one of the world's busiest ports and richest countries. Slovakia: Has more castles per person than almost anywhere, Bratislava borders two countries.
-
-Type: explain
-Q: Compare Slovenia and Solomon Islands. What is each one, and what is the key difference between them?
-Model: Slovenia: White, blue and red stripes with a shield showing Triglav. Solomon Islands: Blue and green split by a yellow diagonal with five stars.
+Type: short
+Q: What is the capital of Slovenia?
+A: Ljubljana
+Choices: Bratislava ; Zagreb ; Sarajevo
+Why: Bratislava is Slovakia's capital; Zagreb is Croatia's.

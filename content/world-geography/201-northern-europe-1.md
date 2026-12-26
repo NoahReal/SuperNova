@@ -3,157 +3,84 @@ id: northern-europe-1
 title: Northern Europe 1: Sweden, Finland, Norway, United Kingdom and Iceland
 unit: europe
 visuals: flags:se=Sweden;fi=Finland;no=Norway;gb=United Kingdom;is=Iceland | map:Sweden ; Finland ; Norway ; United Kingdom ; Iceland | links
-sources: Nordic countries, Wikipedia => https://en.wikipedia.org/wiki/Nordic_countries ;; Brexit, Wikipedia => https://en.wikipedia.org/wiki/Brexit ;; Member states of NATO, Wikipedia => https://en.wikipedia.org/wiki/Member_states_of_NATO
+sources: Finland's membership in NATO, Ministry for Foreign Affairs of Finland => https://um.fi/finland-and-nato ;; Sweden Joins NATO, Arms Control Association => https://www.armscontrol.org/act/2024-04/news-briefs/sweden-joins-nato ;; Reykjavík, Wikipedia => https://en.wikipedia.org/wiki/Reykjav%C3%ADk ;; North Atlantic Current, Wikipedia => https://en.wikipedia.org/wiki/North_Atlantic_Current
 ---
 
 ## Why it matters
 
-These five run from the Arctic to the North Sea, and between them they show the three ways a European country can relate to the European Union: Sweden and Finland are members, Norway and Iceland chose to stay out, and the United Kingdom joined and then left in 2020.
+In this lesson: Sweden, Finland, Norway, the United Kingdom, Iceland and the warm North Atlantic Current.
+
+These countries sit as far north as northern Quebec and Labrador, yet they are rich, crowded in their south and far milder than you might expect. They are also in the news for security: Finland joined NATO in April 2023 and Sweden in March 2024, after Russia's full-scale invasion of Ukraine.
 
 ## The basic idea
 
-Sweden, Norway and Finland share the Scandinavian peninsula and the lands around it: long coastlines, forests and lakes, few people for their size, and high taxes that pay for strong public services. Iceland sits alone in the North Atlantic on the ridge where two plates pull apart, which is why it has volcanoes and hot springs, and it has no army.
+Northern Europe is cold in latitude but warmed by the sea.
 
-The United Kingdom is the odd one out: far more people than the other four put together, a former global empire, and the only one of them that left the EU, on January 31, 2020.
+**Sweden**, capital Stockholm, is the largest Nordic country by population, about 10.6 million, and home of the Nobel Prizes. **Finland**, capital Helsinki, has two official languages, Finnish and Swedish, uses the euro and is dotted with about 188,000 lakes; it shares a long border with Russia. **Norway**, capital Oslo, is known for its fjords, deep sea inlets carved by glaciers, and for oil wealth saved in a huge national fund; like Iceland, it is not in the European Union. Sweden, Norway and Denmark make up Scandinavia; add Finland and Iceland and you have the Nordic countries.
 
-## The countries
+The **United Kingdom**, capital London, joins England, Scotland, Wales and Northern Ireland; its only land border is with Ireland, and it left the EU in January 2020. **Iceland**, capital Reykjavík, sits on the Mid-Atlantic Ridge, where two tectonic plates pull apart, so it has volcanoes, geysers and glaciers side by side.
 
-Sweden: Capital Stockholm · 55th largest country · Swedish · Swedish krona · borders Finland and Norway. Largest Nordic country by population, home of IKEA and the Nobel Prizes.
+## How it works
 
-Finland: Capital Helsinki · 65th largest country · Finnish and Swedish · Euro · borders Norway, Sweden and Russia. "Land of a thousand lakes" (actually about 188,000) and the world's happiest country in many surveys.
+The **North Atlantic Current**, an extension of the Gulf Stream, carries warm water from the tropics to northern Europe. That keeps Norway's coast ice-free and gives London milder winters than Montreal, though London is much farther north.
 
-Norway: Capital Oslo · 68th largest country · Norwegian Nynorsk and Norwegian Bokmål · Norwegian krone · borders Finland, Sweden and Russia. Famous for fjords, oil wealth and its huge sovereign wealth fund.
-
-United Kingdom: Capital London · 78th largest country · English · British pound · borders Ireland. The Union Jack, combining the crosses of England, Scotland and Ireland.
-
-Iceland: Capital Reykjavik · 106th largest country · Icelandic · Icelandic króna · island nation. Land of volcanoes, glaciers and geysers on the Mid-Atlantic Ridge.
-
-## How to remember it
-
-Biggest to smallest here: Sweden, Finland, Norway, the United Kingdom, Iceland. Try "Sweden Finds Norway's Unusual Icebergs." And note that Norway is bigger than the UK even though the UK has about twelve times as many people.
+Example: Reykjavík lies at about 64°N, which makes it the northernmost capital of a sovereign country, at roughly the same latitude as Fairbanks, Alaska. Yet its January average is around 0°C, while Fairbanks often sits near −20°C. Iceland has about 397,700 people on about 103,000 km², or 397,700 ÷ 103,000, roughly 4 people per km², almost the same as Canada. Like Canada, it is crowded in one corner: about two-thirds of Icelanders live in and around Reykjavík.
 
 ## Watch out for
 
-Scandinavia strictly means Denmark, Norway and Sweden. Finland and Iceland are Nordic countries but not Scandinavian. And Finland and Sweden joined NATO only recently, in 2023 and 2024, after Russia's full-scale invasion of Ukraine.
-
-## In context
-
-Biggest to smallest: Sweden, Finland, Norway, United Kingdom and Iceland.
+Finland is a Nordic country but not part of Scandinavia, strictly speaking, and Finnish is not related to Swedish or Norwegian at all; it belongs to the Uralic family, with Estonian and Hungarian. Swedes, Norwegians and Danes can often understand each other; Finns speaking Finnish cannot be understood by them.
 
 ## Questions
 
 Type: short
-Q: Which country's flag is this?
-Flag: se
-A: Sweden
-Choices: Norway ; Finland ; Lithuania
-Why: That's the flag of Sweden, in Northern Europe; its capital is Stockholm.
-
-Type: short
-Q: What is the capital of Sweden?
-A: Stockholm
-Choices: Riga ; Vilnius ; Copenhagen
-Why: Stockholm is the capital of Sweden, in Northern Europe. Sweden borders Finland and Norway.
-
-Type: short
-Q: Which country's flag is this?
-Flag: fi
-A: Finland
-Choices: Russia ; Sweden ; Norway
-Why: That's the flag of Finland, in Northern Europe; its capital is Helsinki.
-
-Type: short
-Q: What is the capital of Finland?
-A: Helsinki
-Choices: Dublin ; Vilnius ; Reykjavik
-Why: Helsinki is the capital of Finland, in Northern Europe. Finland borders Norway, Sweden and Russia.
-
-Type: short
-Q: Which country's flag is this?
-Flag: no
-A: Norway
-Choices: Finland ; Russia ; Sweden
-Why: That's the flag of Norway, in Northern Europe; its capital is Oslo.
-
-Type: short
 Q: What is the capital of Norway?
 A: Oslo
-Choices: Vilnius ; Dublin ; Riga
-Why: Oslo is the capital of Norway, in Northern Europe. Norway borders Finland, Sweden and Russia.
+Choices: Stockholm ; Bergen ; Copenhagen
+Why: Bergen is Norway's second city, on the west coast.
 
 Type: short
-Q: Which country's flag is this?
-Flag: gb
-A: United Kingdom
-Also: UK ; Britain ; Great Britain
-Choices: Ireland ; Iceland ; Denmark
-Why: That's the flag of United Kingdom, in Northern Europe; its capital is London.
+Q: When did Finland join NATO?
+A: April 2023
+Also: 2023
+Choices: 1949 ; 1995 ; March 2024
+Why: Sweden followed in March 2024.
 
 Type: short
-Q: What is the capital of United Kingdom?
-A: London
-Choices: Helsinki ; Stockholm ; Riga
-Why: London is the capital of United Kingdom, in Northern Europe. United Kingdom borders Ireland.
+Q: Which capital is the northernmost capital of a sovereign country?
+A: Reykjavík
+Also: Reykjavik
+Choices: Oslo ; Helsinki ; Ottawa
+Why: It lies at about 64°N.
 
 Type: short
-Q: Which country's flag is this?
-Flag: is
-A: Iceland
-Choices: Norway ; United Kingdom ; Sweden
-Why: That's the flag of Iceland, in Northern Europe; its capital is Reykjavik.
+Q: What keeps northern Europe's coasts much milder than their latitude suggests?
+A: The North Atlantic Current
+Also: the Gulf Stream ; North Atlantic Drift
+Choices: The Labrador Current ; Volcanic heat everywhere ; The Arctic jet stream
+Why: It carries warm tropical water northeast.
 
 Type: short
-Q: What is the capital of Iceland?
-A: Reykjavik
-Choices: Vilnius ; Copenhagen ; Stockholm
-Why: Reykjavik is the capital of Iceland, in Northern Europe. Iceland is an island nation, with no land borders.
+Q: Which language family does Finnish belong to?
+A: Uralic
+Also: Finno-Ugric
+Choices: Germanic ; Slavic ; Romance
+Why: Its relatives include Estonian and Hungarian, not Swedish.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Sweden
-A: Sweden
-Choices: Norway ; Finland ; Denmark
-Why: Sweden borders Finland and Norway.
+Q: What are fjords?
+A: Deep sea inlets carved by glaciers
+Also: glacier-carved inlets
+Choices: Volcanic craters ; Coral reefs ; Desert valleys
+Why: Norway's coast is lined with them.
 
 Type: short
-Q: Which country is highlighted on the map?
-Map: Finland
-A: Finland
-Choices: Norway ; Russia ; Sweden
-Why: Finland borders Norway, Sweden and Russia.
-
-Type: short
-Q: Which country is highlighted on the map?
-Map: Norway
-A: Norway
-Choices: Sweden ; Finland ; Russia
-Why: Norway borders Finland, Sweden and Russia.
+Q: When did the United Kingdom leave the European Union?
+A: January 2020
+Also: 2020 ; January 31, 2020
+Choices: June 2016 ; January 2016 ; March 2024
+Why: The vote was in 2016, but the exit took effect in 2020.
 
 Type: order
 Q: Put these countries in order from largest to smallest by area.
 Items: Sweden ; Finland ; Norway ; United Kingdom ; Iceland
-Why: Sweden: 450,295 km². Finland: 338,424 km². Norway: 323,802 km². United Kingdom: 242,900 km². Iceland: 103,000 km².
-
-Type: explain
-Q: Describe where Sweden is and one thing that makes it distinctive.
-Model: Sweden borders Finland and Norway. Its capital is Stockholm. Largest Nordic country by population, home of IKEA and the Nobel Prizes.
-
-Type: short
-Q: Which of these countries left the European Union in 2020?
-A: The United Kingdom
-Also: UK ; United Kingdom ; Britain
-Choices: Norway ; Sweden ; Iceland
-Why: Norway and Iceland never joined; Sweden and Finland are members.
-
-Type: short
-Q: Why does Iceland have so many volcanoes and hot springs?
-A: It sits where two tectonic plates pull apart
-Also: it is on a plate boundary ; the Mid-Atlantic Ridge ; plates pulling apart
-Choices: It is close to the North Pole ; It has warm ocean currents ; It is made of coral
-Why: The Mid-Atlantic Ridge runs right through the island.
-
-Type: short
-Q: Which of these Nordic countries is NOT Scandinavian, strictly speaking?
-A: Finland
-Choices: Norway ; Sweden ; Denmark
-Why: Scandinavia means Denmark, Norway and Sweden; Finland and Iceland are Nordic.
+Why: Sweden is about 450,000 km² and Iceland about 103,000 km².

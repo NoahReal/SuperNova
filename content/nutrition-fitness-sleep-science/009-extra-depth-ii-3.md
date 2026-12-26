@@ -1,117 +1,81 @@
 ---
 id: extra-depth-ii-3
-title: BMR, TDEE and Energy balance
+title: Metabolism, energy balance and training for strength and size
 unit: extra-depth-ii
 visuals: photo:Hypertrophy | links
 builds_on: extra-depth-ii-2
+sources: Basal metabolic rate, Wikipedia => https://en.wikipedia.org/wiki/Basal_metabolic_rate ;; Minnesota Starvation Experiment, Wikipedia => https://en.wikipedia.org/wiki/Minnesota_Starvation_Experiment ;; Muscle hypertrophy, Wikipedia => https://en.wikipedia.org/wiki/Muscle_hypertrophy ;; Thermic effect of food, Wikipedia => https://en.wikipedia.org/wiki/Specific_dynamic_action
 ---
 
 ## Why it matters
 
-In this lesson: BMR, TDEE, Energy balance, Deficit, Progressive overload, Hypertrophy, Rep ranges and Cardio.
+In this lesson: BMR, TDEE, Energy balance, Hypertrophy, Rep ranges and Cardio.
+
+Apps and gyms throw around terms like BMR, TDEE and hypertrophy as if they were simple. They are useful ideas, but the body adjusts in ways a calculator cannot. This lesson explains what the terms mean and why real bodies do not behave like spreadsheets.
 
 ## The basic idea
 
-What is basal metabolic rate? Calories burned at rest.
+Your energy use is not fixed: it has several parts, and the body adapts each of them when your food intake or activity changes.
 
-What is TDEE? Total daily energy expenditure.
+Basal metabolic rate (BMR) is the energy your body uses at complete rest to keep you alive: breathing, circulation, brain activity and keeping warm. For most people it is the largest part of daily energy use, often around 60 to 70 percent. Total daily energy expenditure (TDEE) adds two more parts: the thermic effect of food, the energy used to digest and process meals, roughly 10 percent, and physical activity, from workouts to fidgeting and walking around. Activity varies most from person to person.
 
-What determines weight change? Energy in versus energy out.
-
-How big a deficit supports steady loss? About 300 to 500 calories a day.
-
-What is progressive overload? Gradually increasing training stress.
-
-What drives muscle growth? Mechanical tension, volume and adequate protein.
-
-What rep range suits strength? Lower reps with heavy loads.
-
-What are exercise guidelines? About 150 minutes of moderate activity weekly.
+Energy balance compares energy in with TDEE. When intake and expenditure match over time, weight tends to stay stable. But the two sides are linked: eating much less can make the body use less, and exercising more can make people hungrier.
 
 ## How it works
 
-BMR: It is the largest part of expenditure.
+Example: In 1944 and 1945, the physiologist Ancel Keys ran the Minnesota Starvation Experiment with 36 male volunteers, conscientious objectors during the Second World War. The goal was to learn how to help starving people in post-war Europe. For 24 weeks their food was cut sharply, and on average they lost about 25 percent of their body weight. Their basal metabolism fell by roughly 40 percent, far more than weight loss alone would explain, and they became cold, tired, irritable and obsessed with food. For a man who started at 70 kg, a 25 percent loss is 70 × 0.25 = 17.5 kg. The study showed how strongly the body defends itself when food is scarce, and why severe restriction is dangerous. It is now an ethics case as well as a science one.
 
-TDEE: BMR plus activity.
-
-Energy balance: Quality still matters.
-
-Deficit: Slow is sustainable.
-
-Progressive overload: It drives adaptation.
-
-Hypertrophy: Rest also matters.
-
-Rep ranges: About 1 to 5.
-
-Cardio: Plus strength twice.
+Training works through adaptation too. Hypertrophy, the growth of muscle fibres, is driven by mechanical tension and enough total training volume over time, supported by adequate protein and sleep. Research suggests muscles can grow across a wide range of repetitions when sets are taken close to fatigue, while maximal strength improves most with heavier loads and fewer reps, because strength is partly a skill the nervous system learns. Cardio, or aerobic training, strengthens the heart and improves endurance, and it combines well with strength work.
 
 ## Watch out for
 
-BMR: Exercise calories.
-
-Energy balance: Only exercise.
-
-Progressive overload: Same weight.
+Don't trust online calculators as exact. BMR and TDEE formulas give averages for groups and can be off by hundreds of kilocalories for an individual. Anyone planning major changes to eating or training, especially with a health condition, should get advice from a doctor or registered dietitian.
 
 ## Questions
 
 Type: short
-Q: What is basal metabolic rate?
-A: Calories burned at rest.
-Choices: About 7 to 9 hours. ; Linked to better heart health.
-Why: It is the largest part of expenditure. Exercise calories.
+Q: What does basal metabolic rate measure?
+A: The energy the body uses at complete rest
+Also: energy at rest ; resting energy use
+Choices: Energy used during exercise only ; Energy stored as fat ; Energy in one meal
+Why: BMR covers breathing, circulation, brain activity and staying warm.
 
 Type: short
-Q: What is TDEE?
-A: Total daily energy expenditure.
-Choices: Physical restoration and hormone release. ; Light, deep and REM.
-Why: BMR plus activity.
+Q: Which part of total daily energy expenditure varies most between people?
+A: Physical activity
+Also: activity ; movement
+Choices: Basal metabolic rate ; The thermic effect of food ; Sleep
+Why: Some people move far more than others, from exercise to everyday walking.
 
 Type: short
-Q: What determines weight change?
-A: Energy in versus energy out.
-Choices: Alternating hard bursts and rest. ; Menstruating women and vegetarians.
-Why: Quality still matters. Only exercise.
-
-Type: recall
-Q: How big a deficit supports steady loss?
-A: About 300 to 500 calories a day.
-Choices: Consistent times, dark cool room, limited screens. ; How quickly a food raises blood sugar.
-Why: Slow is sustainable.
+Q: What is the thermic effect of food?
+A: The energy used to digest and process meals
+Also: energy for digestion
+Choices: Heat from spicy food ; Calories in hot drinks ; Energy stored in muscle
+Why: It accounts for roughly 10 percent of daily energy use.
 
 Type: short
-Q: What is progressive overload?
-A: Gradually increasing training stress.
-Choices: The maximum oxygen use during exercise. ; Raises temperature and prepares muscles.
-Why: It drives adaptation. Same weight.
+Q: How many volunteers took part in the Minnesota Starvation Experiment?
+A: 36
+Also: thirty-six
+Choices: 6 ; 100 ; 500
+Why: All 36 were men and conscientious objectors during the Second World War.
 
 Type: short
-Q: What drives muscle growth?
-A: Mechanical tension, volume and adequate protein.
-Choices: Ones the body cannot make. ; The roughly 24-hour body clock.
-Why: Rest also matters.
+Q: For a 70 kg person, how much is a 25 percent loss of body weight?
+A: 17.5 kg
+Also: 17.5
+Choices: 7 kg ; 25 kg ; 52.5 kg
+Why: 70 × 0.25 = 17.5 kg.
 
 Type: short
-Q: What rep range suits strength?
-A: Lower reps with heavy loads.
-Choices: Under 10 percent of calories. ; Adaptation occurs during rest.
-Why: About 1 to 5.
-
-Type: recall
-Q: What are exercise guidelines?
-A: About 150 minutes of moderate activity weekly.
-Choices: About 2 to 3 litres of fluids daily. ; About 0.8 grams per kilogram for adults.
-Why: Plus strength twice.
+Q: Why does maximal strength improve most with heavy loads and few reps?
+A: Strength is partly a skill the nervous system learns
+Also: neural adaptation
+Choices: Light weights cannot build any muscle ; Heavy loads skip recovery ; Few reps burn more fat
+Why: Practising near-maximal efforts trains the nervous system to recruit muscle.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (BMR, TDEE, Energy balance, Deficit).
-Model: What is basal metabolic rate? Calories burned at rest. What is TDEE? Total daily energy expenditure. What determines weight change? Energy in versus energy out.
-
-Type: explain
-Q: Compare BMR and TDEE. What is each one, and what is the key difference between them?
-Model: What is basal metabolic rate? Calories burned at rest. What is TDEE? Total daily energy expenditure.
-
-Type: explain
-Q: Compare Energy balance and Deficit. What is each one, and what is the key difference between them?
-Model: What determines weight change? Energy in versus energy out. How big a deficit supports steady loss? About 300 to 500 calories a day.
+Q: Why did the Minnesota volunteers' metabolism fall more than their weight loss alone would predict?
+Model: When food became scarce, their bodies conserved energy by slowing basal processes, lowering body temperature and cutting spontaneous movement. This protective adaptation meant they burned far less energy than expected for their size, showing that the body actively defends itself against severe restriction.
+Why: Energy balance is dynamic because the body adjusts its own energy use.

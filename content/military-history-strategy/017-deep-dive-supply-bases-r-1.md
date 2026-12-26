@@ -1,115 +1,81 @@
 ---
 id: deep-dive-supply-bases-r-1
-title: Forward operating bases, Logistics tail and Pipelines and fuel
+title: Rail, convoys, blockades and the fight for supply
 unit: deep-dive-supply-bases-r
 visuals: photo:Pipeline | links
 photo_from: military-logistics-basing/deep-dive-supply-bases-r-1
+sources: Battle of the Atlantic, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_the_Atlantic ;; HX convoys, Wikipedia => https://en.wikipedia.org/wiki/HX_convoys ;; Strategic bombing, Wikipedia => https://en.wikipedia.org/wiki/Strategic_bombing ;; Operation Pluto, Wikipedia => https://en.wikipedia.org/wiki/Operation_Pluto
 ---
 
 ## Why it matters
 
-In this lesson: Forward operating bases, Logistics tail, Pipelines and fuel, Rail in war, Naval blockade, Convoy system and Strategic bombing.
+In this lesson: forward operating bases, the logistics tail, pipelines and fuel, rail in war, naval blockade, the convoy system and strategic bombing.
+
+In both world wars, the side that could move and protect more supplies won. Much of the fighting was not about armies meeting but about attacking or defending the flow of goods: railways, oil, merchant ships and factories. Halifax, Nova Scotia, sat at the centre of one of those struggles.
 
 ## The basic idea
 
-What is a forward operating base? A small base close to the front for supply and operations.
+At the front, **forward operating bases** are small bases close to the fighting that shorten response times, but every one needs a steady stream of fuel, food and ammunition. That makes the **logistics tail**, the support forces and equipment behind the combat units, very large. **Fuel** is usually the biggest bulk load, and in 1944 the Allies even laid **pipelines** under the English Channel, Operation PLUTO, to feed armies in France.
 
-What does a long logistics tail mean? A large share of personnel and equipment is needed to support combat forces.
+**Railways** transformed war from the 1860s on, moving troops and supplies far faster than horses. Their fixed timetables also shaped how countries mobilized in 1914.
 
-Why is fuel the biggest bulk load in modern war? Vehicles, aircraft and generators consume vast amounts.
-
-Why were railways crucial in the World Wars? They moved troops and supplies far faster than horses.
-
-What is a naval blockade? Preventing ships from reaching an enemy's ports.
-
-Why did convoys protect shipping? Grouped ships with escorts were harder for submarines to find.
-
-What was strategic bombing meant to do? Destroy industry and morale far behind the front.
+Three strategies attack supply directly. A **naval blockade** stops ships reaching an enemy's ports; Britain's blockade of Germany in the First World War caused severe food shortages. **Strategic bombing** hits factories, rail yards and cities far behind the front to cut production and morale. Submarines attack merchant shipping, and the **convoy system** is the defence: merchant ships sail together, guarded by warships.
 
 ## How it works
 
-Forward operating bases: It shortens response times.
+Convoys work because the ocean is huge. Forty ships sailing in one group are not much easier to spot than one ship alone, so submarines find far fewer targets, and when they do attack, escorts are there to hunt them.
 
-Logistics tail: Modern armies have a large tail.
-
-Pipelines and fuel: Supply convoys are targets.
-
-Rail in war: Timetables shaped mobilisation.
-
-Naval blockade: It strangles trade.
-
-Convoy system: Used in both World Wars.
-
-Strategic bombing: It was used widely in WWII.
+Example: The Battle of the Atlantic, 1939 to 1945. Britain needed about a million tonnes of imports a week to survive, much of it from North America. The first convoy of the war from Halifax, HX 1, sailed on September 16, 1939, and Halifax's Bedford Basin became one of the main assembly points for eastbound convoys. The Royal Canadian Navy, which began the war with only about a dozen warships and a few thousand sailors, grew into one of the largest navies in the world, carrying a large share of convoy escort duty. Losses were heavy, especially in 1942, but by mid-1943 long-range aircraft, radar, broken German codes and stronger escorts had turned the tide against the U-boats, and supplies kept flowing for D-Day.
 
 ## Watch out for
 
-Forward operating bases: It is vulnerable to attack.
-
-Logistics tail: Cutting it risks supply failure.
-
-Pipelines and fuel: Efficiency reduces vulnerability.
-
-Rail in war: Rails were targets.
-
-Naval blockade: It can harm neutral shipping.
-
-Convoy system: Convoys slow the fleet.
-
-Strategic bombing: Effectiveness was disputed.
+Strategic bombing did less than its supporters promised. In the Second World War, German war production actually rose until late 1944, despite heavy bombing, because factories were dispersed and rebuilt. Bombing became truly decisive only when it concentrated on oil and transport in 1944 and 1945. Air power works best against bottlenecks, not against an entire economy at once.
 
 ## Questions
 
-Type: recall
-Q: What is a forward operating base?
-A: A small base close to the front for supply and operations.
-Choices: It out-produced the Axis in ships, planes and tanks. ; Destroy industry and morale far behind the front.
-Why: It shortens response times. It is vulnerable to attack.
+Type: short
+Q: What was Operation PLUTO?
+A: Fuel pipelines laid under the English Channel
+Also: a pipeline under the Channel ; undersea fuel pipelines
+Choices: A bombing raid on oil refineries ; A convoy route to Russia ; A code-breaking program
+Why: It fed fuel to Allied armies in France in 1944 and 1945.
 
-Type: recall
-Q: What does a long logistics tail mean?
-A: A large share of personnel and equipment is needed to support combat forces.
-Choices: Convincing an adversary an attack won't succeed. ; A small base close to the front for supply and operations.
-Why: Modern armies have a large tail. Cutting it risks supply failure.
+Type: short
+Q: Why do convoys reduce losses to submarines?
+A: Grouped ships are hard to find and escorts can fight back
+Also: fewer targets to find ; escorts protect them
+Choices: Convoys sail faster ; Submarines cannot attack groups ; Merchant ships are armoured
+Why: A convoy is barely easier to spot than one ship, and warships guard it.
 
-Type: recall
-Q: Why is fuel the biggest bulk load in modern war?
-A: Vehicles, aircraft and generators consume vast amounts.
-Choices: It out-produced the Axis in ships, planes and tanks. ; Allies supplied West Berlin by air from 1948 to 1949 during the Soviet blockade.
-Why: Supply convoys are targets. Efficiency reduces vulnerability.
+Type: short
+Q: From which Canadian port did convoy HX 1 sail in September 1939?
+A: Halifax
+Also: Halifax, Nova Scotia
+Choices: Montreal ; Saint John ; St. John's
+Why: Halifax's Bedford Basin became a main convoy assembly point.
 
-Type: recall
-Q: Why were railways crucial in the World Wars?
-A: They moved troops and supplies far faster than horses.
-Choices: Allies supplied West Berlin by air from 1948 to 1949 during the Soviet blockade. ; Grouped ships with escorts were harder for submarines to find.
-Why: Timetables shaped mobilisation. Rails were targets.
+Type: short
+Q: What does a naval blockade aim to do?
+A: Stop ships from reaching an enemy's ports
+Also: cut off seaborne trade
+Choices: Protect merchant convoys ; Land troops on a beach ; Bomb factories from the sea
+Why: Blockades starve an enemy of imports.
 
-Type: recall
-Q: What is a naval blockade?
-A: Preventing ships from reaching an enemy's ports.
-Choices: A carrier, escort cruisers and destroyers, submarines and supply ships. ; Part-time forces that can be called up in emergencies.
-Why: It strangles trade. It can harm neutral shipping.
+Type: short
+Q: When did German war production peak despite Allied bombing?
+A: In late 1944
+Also: 1944
+Choices: In 1940 ; In 1942 ; In 1939
+Why: Dispersed and rebuilt factories kept output rising until late in the war.
 
-Type: recall
-Q: Why did convoys protect shipping?
-A: Grouped ships with escorts were harder for submarines to find.
-Choices: A large share of personnel and equipment is needed to support combat forces. ; Fixed plans left little time for diplomacy.
-Why: Used in both World Wars. Convoys slow the fleet.
-
-Type: recall
-Q: What was strategic bombing meant to do?
-A: Destroy industry and morale far behind the front.
-Choices: A small base close to the front for supply and operations. ; Grouped ships with escorts were harder for submarines to find.
-Why: It was used widely in WWII. Effectiveness was disputed.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Forward operating bases, Logistics tail, Pipelines and fuel, Rail in war).
-Model: What is a forward operating base? A small base close to the front for supply and operations. What does a long logistics tail mean? A large share of personnel and equipment is needed to support combat forces. Why is fuel the biggest bulk load in modern war? Vehicles, aircraft and generators consume vast amounts.
+Type: short
+Q: Which part of an army is the "logistics tail"?
+A: The support forces and equipment behind combat units
+Also: support troops ; the supply chain behind the front
+Choices: The rearguard in a retreat ; The cavalry on the flanks ; The reserve infantry
+Why: Modern armies need a large tail to keep the teeth fighting.
 
 Type: explain
-Q: Compare Forward operating bases and Logistics tail. What is each one, and what is the key difference between them?
-Model: What is a forward operating base? A small base close to the front for supply and operations. What does a long logistics tail mean? A large share of personnel and equipment is needed to support combat forces.
-
-Type: explain
-Q: Compare Pipelines and fuel and Rail in war. What is each one, and what is the key difference between them?
-Model: Why is fuel the biggest bulk load in modern war? Vehicles, aircraft and generators consume vast amounts. Why were railways crucial in the World Wars? They moved troops and supplies far faster than horses.
+Q: Why did strategic bombing become more effective when it targeted oil and transport in 1944?
+Model: Bombing scattered factories was hard because they could be dispersed and rebuilt, so production kept rising. Oil refineries and rail networks were bottlenecks that the entire war economy depended on, and they were hard to replace quickly. Hitting them starved tanks, aircraft and factories of fuel and movement all at once.
+Why: Attacking bottlenecks is more effective than attacking everything.

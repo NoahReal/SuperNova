@@ -1,127 +1,85 @@
 ---
 id: calculus-4
-title: Optimization, Related rates and Mean Value Theorem
+title: Optimization, related rates, the Mean Value Theorem and basic integrals
 unit: calculus
 visuals: photo:Mathematical optimization | links
 builds_on: calculus-3
+sources: Mean value theorem, Wikipedia => https://en.wikipedia.org/wiki/Mean_value_theorem ;; SPECS (speed camera), Wikipedia => https://en.wikipedia.org/wiki/SPECS_(speed_camera) ;; Related rates, Wikipedia => https://en.wikipedia.org/wiki/Related_rates ;; Integration by substitution, Wikipedia => https://en.wikipedia.org/wiki/Integration_by_substitution
 ---
 
 ## Why it matters
 
-In this lesson: Optimization, Related rates, Mean Value Theorem, Definite integral meaning, Antiderivative, Fundamental Theorem of Calculus, Integral of x^n and Substitution.
+In this lesson: Optimization, Related rates, Mean Value Theorem, Definite integrals and antiderivatives, Fundamental Theorem of Calculus and Substitution.
+
+These are the applied tools of a first calculus course. They answer practical questions: what shape uses the least material, how fast a shadow grows, whether a driver must have broken the speed limit, and how much total change builds up over time.
 
 ## The basic idea
 
-What are the usual steps to optimize a quantity such as the area of a fenced field? Write the quantity as a function of one variable using the constraint, differentiate, set to zero, then check endpoints and the second derivative.
+**Optimization** steps: write the quantity as a function of one variable using the constraint, differentiate, set the derivative to zero, solve, then check endpoints or use a derivative test.
 
-What is the idea behind a related-rates problem? Differentiate an equation connecting changing quantities with respect to time to relate their rates.
+**Related rates**: write an equation linking the changing quantities, differentiate both sides with respect to time, then plug in the known values.
 
-What does the Mean Value Theorem guarantee? For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval.
+The **Mean Value Theorem** says that if f is continuous on [a, b] and differentiable on (a, b), then at some point c the tangent slope equals the average slope: f'(c) = (f(b) - f(a)) / (b - a).
 
-What does the definite integral of f from a to b represent? The net signed area between the graph of f and the x-axis from a to b.
+The **definite integral** of f from a to b is the net signed area between the graph and the x-axis. An **antiderivative** of f is a function F whose derivative is f. The **Fundamental Theorem of Calculus** connects them: the integral from a to b equals F(b) - F(a). For n not equal to -1, the integral of x^n is x^(n+1) / (n + 1) + C. For example, the integral of x^2 from 0 to 3 is 3^3/3 - 0 = 9.
 
-What is an antiderivative of f? A function F whose derivative is f.
-
-What is the main idea of the Fundamental Theorem of Calculus? Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a).
-
-What is the integral of x^n for n not equal to -1? X^(n+1) divided by (n+1), plus C.
-
-When is u-substitution useful? When the integrand contains a function and its derivative, so that setting u equal to the inner function simplifies the integral.
+**Substitution** helps when the integrand contains a function and its derivative. For the integral of 2x(x^2 + 1)^3, let u = x^2 + 1, so du = 2x dx, and the integral becomes u^3 du = u^4/4 + C = (x^2 + 1)^4 / 4 + C.
 
 ## How it works
 
-Optimization: The constraint removes variables so single-variable calculus applies.
+Example: Average-speed cameras. Many UK roads use average-speed cameras, such as the SPECS system, which photograph each car at two points and divide the distance by the time between them. Suppose two cameras are 30 km apart and a car passes them 15 minutes apart. Its average speed is 30 / 0.25 = 120 km/h. The driver may claim never to have gone that fast. But a car's position is continuous and differentiable, so by the Mean Value Theorem there was at least one moment when the speedometer read exactly 120 km/h. On a 100 km/h road, the theorem proves the car was speeding at some point.
 
-Related rates: The chain rule links dx/dt to dy/dt through the relationship between x and y.
-
-Mean Value Theorem: The average rate of change must be matched by the instantaneous rate somewhere.
-
-Definite integral meaning: It is the limit of Riemann sums that add up thin rectangles as the widths shrink to zero.
-
-Antiderivative: Integration reverses differentiation.
-
-Fundamental Theorem of Calculus: Accumulated change equals the net of the antiderivative at the endpoints.
-
-Integral of x^n: Raise the exponent by one and divide by the new exponent.
-
-Substitution: It is the chain rule run backwards.
+Related rates: a 5-metre ladder leans on a wall, with its foot sliding away at 0.5 m/s. With x the foot's distance and y the top's height, x^2 + y^2 = 25. Differentiating: 2x dx/dt + 2y dy/dt = 0. When x = 3, y = 4, so dy/dt = -(3/4)(0.5) = -0.375 m/s. The top slides down at 0.375 m/s.
 
 ## Watch out for
 
-Optimization: A mathematical optimum may be physically invalid, so check that the answer lies in the allowed domain.
-
-Related rates: Substitute numerical values only after differentiating, not before.
-
-Mean Value Theorem: It proves a point exists but does not tell you where it is.
-
-Definite integral meaning: Area below the axis counts as negative, so net area can differ from total area.
-
-Antiderivative: It is only defined up to a constant, so indefinite integrals carry +C.
-
-Fundamental Theorem of Calculus: It requires f to be continuous on the interval.
-
-Integral of x^n: For n = -1 the result is the natural log of the absolute value of x, because the rule would divide by zero.
-
-Substitution: With a definite integral, either convert the limits to u or switch back to x before evaluating.
+The Mean Value Theorem guarantees that some point c exists; it doesn't tell you where. And it needs both conditions. A function with a jump or a sharp corner can break it.
 
 ## Questions
 
-Type: recall
-Q: What are the usual steps to optimize a quantity such as the area of a fenced field?
-A: Write the quantity as a function of one variable using the constraint, differentiate, set to zero, then check endpoints and the second derivative.
-Choices: A function F whose derivative is f. ; The net signed area between the graph of f and the x-axis from a to b.
-Why: The constraint removes variables so single-variable calculus applies. A mathematical optimum may be physically invalid, so check that the answer lies in the allowed domain.
-
-Type: recall
-Q: What is the idea behind a related-rates problem?
-A: Differentiate an equation connecting changing quantities with respect to time to relate their rates.
-Choices: Composite functions such as sin(3x) and e^(x^2). ; It moves downhill along the negative gradient to minimise a function.
-Why: The chain rule links dx/dt to dy/dt through the relationship between x and y. Substitute numerical values only after differentiating, not before.
-
-Type: recall
-Q: What does the Mean Value Theorem guarantee?
-A: For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval.
-Choices: It moves downhill along the negative gradient to minimise a function. ; The rate of change in one variable holding others fixed.
-Why: The average rate of change must be matched by the instantaneous rate somewhere. It proves a point exists but does not tell you where it is.
-
-Type: recall
-Q: What does the definite integral of f from a to b represent?
-A: The net signed area between the graph of f and the x-axis from a to b.
-Choices: An equation relating a function to its derivatives, modelling change. ; They are zero at critical points, which you then test.
-Why: It is the limit of Riemann sums that add up thin rectangles as the widths shrink to zero. Area below the axis counts as negative, so net area can differ from total area.
-
-Type: recall
-Q: What is an antiderivative of f?
-A: A function F whose derivative is f.
-Choices: The instantaneous rate of change, which is the slope of the tangent line at that point. ; An equation relating a function to its derivatives, modelling change.
-Why: Integration reverses differentiation. It is only defined up to a constant, so indefinite integrals carry +C.
-
-Type: recall
-Q: What is the main idea of the Fundamental Theorem of Calculus?
-A: Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a).
-Choices: The point is a local minimum, because the graph is concave up there. ; It moves downhill along the negative gradient to minimise a function.
-Why: Accumulated change equals the net of the antiderivative at the endpoints. It requires f to be continuous on the interval.
+Type: order
+Q: Put the steps for solving an optimization problem in order.
+Items: Write the quantity as a function of one variable ; Differentiate it ; Set the derivative to zero and solve ; Check that the answer is a maximum or minimum
+Why: The constraint first reduces the problem to one variable.
 
 Type: short
-Q: What is the integral of x^n for n not equal to -1?
-A: x^(n+1) divided by (n+1), plus C.
-Choices: n times x^(n-1). ; Its derivative is f'(g(x)) times g'(x).
-Why: Raise the exponent by one and divide by the new exponent. For n = -1 the result is the natural log of the absolute value of x, because the rule would divide by zero.
+Q: A car covers 30 km between two cameras in 15 minutes. What speed does the Mean Value Theorem say it hit at some moment?
+A: 120 km/h
+Also: 120
+Choices: 100 km/h ; 30 km/h ; 150 km/h
+Why: Average speed is 30 / 0.25 = 120, and some instant matches the average.
 
-Type: recall
-Q: When is u-substitution useful?
-A: When the integrand contains a function and its derivative, so that setting u equal to the inner function simplifies the integral.
-Choices: Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a). ; A corner, a vertical tangent, a jump or a cusp.
-Why: It is the chain rule run backwards. With a definite integral, either convert the limits to u or switch back to x before evaluating.
+Type: short
+Q: What does the Mean Value Theorem guarantee?
+A: Some point has a tangent slope equal to the average slope over the interval
+Also: f'(c) equals the average rate of change
+Choices: The function has a maximum at the midpoint ; The function is always increasing ; The integral equals zero
+Why: It needs continuity on [a, b] and differentiability on (a, b).
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Optimization, Related rates, Mean Value Theorem, Definite integral meaning).
-Model: What are the usual steps to optimize a quantity such as the area of a fenced field? Write the quantity as a function of one variable using the constraint, differentiate, set to zero, then check endpoints and the second derivative. What is the idea behind a related-rates problem? Differentiate an equation connecting changing quantities with respect to time to relate their rates. What does the Mean Value Theorem guarantee? For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval.
+Type: short
+Q: A 5-metre ladder's foot slides out at 0.5 m/s. How fast is the top sliding down when the foot is 3 metres from the wall?
+A: 0.375 m/s
+Also: 0.375 ; 3/8 m/s
+Choices: 0.5 m/s ; 0.667 m/s ; 0.25 m/s
+Why: dy/dt = -(x/y)(dx/dt) = -(3/4)(0.5).
 
-Type: explain
-Q: Compare Optimization and Related rates. What is each one, and what is the key difference between them?
-Model: What are the usual steps to optimize a quantity such as the area of a fenced field? Write the quantity as a function of one variable using the constraint, differentiate, set to zero, then check endpoints and the second derivative. What is the idea behind a related-rates problem? Differentiate an equation connecting changing quantities with respect to time to relate their rates.
+Type: short
+Q: What is the integral of x^2 from 0 to 3?
+A: 9
+Also: nine
+Choices: 27 ; 6 ; 3
+Why: Antiderivative x^3/3 gives 27/3 - 0 = 9.
 
-Type: explain
-Q: Compare Mean Value Theorem and Definite integral meaning. What is each one, and what is the key difference between them?
-Model: What does the Mean Value Theorem guarantee? For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval. What does the definite integral of f from a to b represent? The net signed area between the graph of f and the x-axis from a to b.
+Type: short
+Q: What is the integral of x^n, for n not equal to -1?
+A: x^(n+1) / (n + 1) + C
+Also: x^(n+1)/(n+1)
+Choices: n x^(n-1) + C ; x^n / n + C ; (n + 1) x^(n+1) + C
+Why: Raise the power by one and divide by the new power.
+
+Type: short
+Q: For the integral of 2x(x^2 + 1)^3, what substitution makes it easy?
+A: u = x^2 + 1
+Also: u = x² + 1
+Choices: u = 2x ; u = (x^2 + 1)^3 ; u = x
+Why: Its derivative, 2x, is already in the integrand.

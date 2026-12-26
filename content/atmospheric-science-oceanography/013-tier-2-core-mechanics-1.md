@@ -1,113 +1,86 @@
 ---
 id: tier-2-core-mechanics-1
-title: Plate tectonics, Weathering and erosion and Greenhouse effect
+title: Plates, erosion, heat transport and how stars shine
 unit: tier-2-core-mechanics
 visuals: photo:Weathering | links
 photo_from: pre-course-earth-space-science/tier-2-core-mechanics-1
+sources: Plate tectonics, Wikipedia => https://en.wikipedia.org/wiki/Plate_tectonics ;; Hopewell Rocks, Wikipedia => https://en.wikipedia.org/wiki/Hopewell_Rocks ;; Stellar nucleosynthesis, Wikipedia => https://en.wikipedia.org/wiki/Stellar_nucleosynthesis ;; Light-year, Wikipedia => https://en.wikipedia.org/wiki/Light-year
 ---
 
 ## Why it matters
 
-In this lesson: Plate tectonics, Weathering and erosion, Greenhouse effect, Ocean currents, Stars, Light-years and Gravity.
+In this lesson: the three plate boundaries, weathering and erosion, the greenhouse effect, ocean heat transport, how stars shine, the light-year and orbits.
 
-Explains quakes and volcanoes. Landform formation.
+These mechanisms connect the ground under you, the sea beside you and the sky above. Each one explains a landscape or a light you can actually go and see.
 
 ## The basic idea
 
-What are the three plate boundary types? Divergent, convergent and transform.
+Earth's surface is shaped by forces from inside and from outside.
 
-What is the difference between weathering and erosion? Weathering breaks rock down; erosion moves the material.
+From inside, **plate tectonics** moves the lithosphere. Plates meet at three kinds of boundaries:
+- **Divergent**: plates pull apart and new crust forms, as at the Mid-Atlantic Ridge.
+- **Convergent**: plates collide; one may sink beneath the other, building mountains and volcanoes.
+- **Transform**: plates slide past each other, as on California's San Andreas Fault.
 
-What is the greenhouse effect? Gases trap heat in the atmosphere, warming Earth.
+From outside, **weathering** breaks rock down in place, by frost, roots or chemical reactions, and **erosion** carries the pieces away by water, wind or ice.
 
-How do ocean currents affect climate? They move heat around the globe.
-
-What powers a star? Nuclear fusion in its core.
-
-What is a light-year? The distance light travels in one year.
-
-What keeps planets in orbit? The Sun's gravity balanced with the planet's motion.
+The **greenhouse effect** traps heat as gases absorb and re-emit infrared radiation. **Ocean currents** then move that heat around the globe, from the tropics toward the poles.
 
 ## How it works
 
-Plate tectonics: Explains quakes and volcanoes.
+Example: At the Hopewell Rocks in New Brunswick, the Bay of Fundy's tides rise and fall up to about 14 m twice a day. Frost and rain weather the sandstone and conglomerate cliffs, loosening grains, and the tides erode the base faster than the top. The result is tall "flowerpot" rocks, wide on top and narrow at the bottom, which you can walk around at low tide and kayak around at high tide. In 2016 part of one well-known formation, Elephant Rock, collapsed, a reminder that erosion never stops.
 
-Weathering and erosion: Landform formation.
-
-Greenhouse effect: Climate science.
-
-Ocean currents: Regional climates.
-
-Light-years: Cosmic distances.
-
-Gravity: Mechanics of the solar system.
+Beyond Earth, a **star** shines because of **nuclear fusion** in its core: hydrogen nuclei fuse into helium, and a little mass turns into a great deal of energy. The Sun converts about 4 million tonnes of mass into energy every second. A **light-year** is the distance light travels in a year, about 9.46 trillion km. **Planets stay in orbit** because the Sun's gravity constantly pulls them inward while their sideways motion carries them forward; the balance bends their path into an orbit instead of a fall.
 
 ## Watch out for
 
-Plate tectonics: Thinking plates only collide.
-
-Greenhouse effect: Thinking it is only harmful.
-
-Ocean currents: Ignoring winds.
-
-Stars: Thinking it burns like fire.
-
-Light-years: Treating it as time.
-
-Gravity: Saying there is no gravity in space.
+Using "weathering" and "erosion" as if they mean the same thing. Weathering breaks rock where it sits; erosion moves the pieces somewhere else. A cracked boulder that hasn't moved has been weathered but not eroded.
 
 ## Questions
 
 Type: short
-Q: What are the three plate boundary types?
-A: Divergent, convergent and transform.
-Choices: Nuclear fusion in its core. ; They move heat around the globe.
-Why: Explains quakes and volcanoes. Thinking plates only collide.
-
-Type: recall
-Q: What is the difference between weathering and erosion?
-A: Weathering breaks rock down, erosion moves the material.
-Choices: The distance light travels in one year. ; Gases trap heat in the atmosphere, warming Earth.
-Why: Landform formation.
-
-Type: recall
-Q: What is the greenhouse effect?
-A: Gases trap heat in the atmosphere, warming Earth.
-Choices: The distance light travels in one year. ; Weathering breaks rock down, erosion moves the material.
-Why: Climate science. Thinking it is only harmful.
+Q: What happens at a divergent plate boundary?
+A: Plates pull apart and new crust forms
+Choices: Plates collide and one sinks ; Plates slide past each other ; Plates stop moving
+Why: Magma rises to fill the gap, as at the Mid-Atlantic Ridge.
 
 Type: short
-Q: How do ocean currents affect climate?
-A: They move heat around the globe.
-Choices: Divergent, convergent and transform. ; Nuclear fusion in its core.
-Why: Regional climates. Ignoring winds.
+Q: What kind of boundary is California's San Andreas Fault?
+A: Transform
+Choices: Divergent ; Convergent ; Hotspot
+Why: The Pacific and North American plates slide past each other there.
+
+Type: short
+Q: What is the difference between weathering and erosion?
+A: Weathering breaks rock down; erosion moves the pieces
+Choices: They mean the same thing ; Erosion happens only underwater ; Weathering moves rock and erosion breaks it
+Why: One acts in place, the other carries material away.
+
+Type: short
+Q: Why are the Hopewell Rocks shaped like flowerpots?
+A: Tides erode their bases faster than their tops
+Choices: Wind carved their tops ; They were built by volcanoes ; Glaciers stacked them
+Why: Twice-daily tides wear away the lower rock.
 
 Type: short
 Q: What powers a star?
-A: Nuclear fusion in its core.
-Choices: They move heat around the globe. ; Divergent, convergent and transform.
-Why: Thinking it burns like fire.
+A: Nuclear fusion in its core
+Choices: Burning gas like a fire ; Gravity alone ; Radioactive decay of uranium
+Why: Fusing hydrogen into helium releases enormous energy.
 
-Type: recall
-Q: What is a light-year?
-A: The distance light travels in one year.
-Choices: The Sun's gravity balanced with the planet's motion. ; Gases trap heat in the atmosphere, warming Earth.
-Why: Cosmic distances. Treating it as time.
+Type: short
+Q: What does a light-year measure?
+A: Distance
+Choices: Time ; Brightness ; Mass
+Why: It is how far light travels in a year, about 9.46 trillion km.
 
-Type: recall
-Q: What keeps planets in orbit?
-A: The Sun's gravity balanced with the planet's motion.
-Choices: Gases trap heat in the atmosphere, warming Earth. ; The distance light travels in one year.
-Why: Mechanics of the solar system. Saying there is no gravity in space.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Plate tectonics, Weathering and erosion, Greenhouse effect, Ocean currents).
-Model: What are the three plate boundary types? Divergent, convergent and transform. What is the difference between weathering and erosion? Weathering breaks rock down, erosion moves the material. What is the greenhouse effect? Gases trap heat in the atmosphere, warming Earth.
+Type: short
+Q: How do ocean currents affect climate?
+A: They carry heat from the tropics toward the poles
+Choices: They create the greenhouse effect ; They block sunlight ; They keep all coasts the same temperature
+Why: Currents like the Gulf Stream move vast amounts of heat.
 
 Type: explain
-Q: Compare Plate tectonics and Weathering and erosion. What is each one, and what is the key difference between them?
-Model: What are the three plate boundary types? Divergent, convergent and transform. What is the difference between weathering and erosion? Weathering breaks rock down, erosion moves the material.
-
-Type: explain
-Q: Compare Greenhouse effect and Ocean currents. What is each one, and what is the key difference between them?
-Model: What is the greenhouse effect? Gases trap heat in the atmosphere, warming Earth. How do ocean currents affect climate? They move heat around the globe.
+Q: Why doesn't Earth fall into the Sun if the Sun's gravity is always pulling on it?
+Model: Earth is also moving sideways very fast, about 30 km/s. Gravity bends that motion toward the Sun, but by the time Earth has fallen a little, it has also moved forward enough to miss. It keeps falling around the Sun rather than into it, which is what an orbit is.
+Why: Orbits balance inward pull against forward motion.

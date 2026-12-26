@@ -1,107 +1,90 @@
 ---
 id: countries-11
-title: Republic of the Congo, Romania and Russia
+title: Countries R to S: Republic of the Congo to Sierra Leone
 unit: countries
 visuals: photo:Saint Kitts | map:Saint Vincent and the Grenadines ; Saint Kitts and Nevis ; Republic of the Congo ; Sierra Leone ; Saint Lucia ; San Marino ; Senegal ; Romania ; Serbia ; Rwanda ; Samoa ; Italy | links
 builds_on: countries-10
+sources: Samoa, Wikipedia => https://en.wikipedia.org/wiki/Samoa ;; Time in Samoa, Wikipedia => https://en.wikipedia.org/wiki/Time_in_Samoa ;; Brazzaville, Wikipedia => https://en.wikipedia.org/wiki/Brazzaville ;; List of national capitals, Wikipedia => https://en.wikipedia.org/wiki/List_of_national_capitals
 ---
 
 ## Why it matters
 
-In this lesson: Republic of the Congo, Romania, Russia, Rwanda, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, San Marino, Saudi Arabia, Senegal, Serbia, Seychelles and Sierra Leone.
+In this lesson: the Republic of the Congo, Romania, Russia, Rwanda, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Samoa, San Marino, Saudi Arabia, Senegal, Serbia, Seychelles and Sierra Leone.
+
+This group mixes the world's largest country with some of its smallest, including three Caribbean "Saint" nations that are easy to confuse. It also includes a country that skipped a whole day on the calendar.
 
 ## The basic idea
 
-Republic of the Congo: Its capital faces Kinshasa across the Congo River, the world's closest pair of capitals.
+- **Republic of the Congo**, capital **Brazzaville**: faces Kinshasa, the capital of the much larger Democratic Republic of the Congo, across the Congo River.
+- **Romania**, **Bucharest**: a Latin-based language in Eastern Europe; home of the Carpathians and Transylvania.
+- **Russia**, **Moscow**: the largest country by area, spanning 11 time zones.
+- **Rwanda**, **Kigali**: the "land of a thousand hills," known for its mountain gorillas.
+- **Saint Kitts and Nevis**, **Basseterre**: the smallest country in the Americas.
+- **Saint Lucia**, **Castries**: famous for the Pitons, two volcanic peaks.
+- **Saint Vincent and the Grenadines**, **Kingstown**: a main island and a chain of small Grenadine islands.
+- **Samoa**, **Apia**: a Polynesian island nation in the South Pacific.
+- **San Marino**, **San Marino**: one of the oldest surviving republics, traditionally dated to 301, surrounded by Italy.
+- **Saudi Arabia**, **Riyadh**: covers most of the Arabian Peninsula; home of Mecca and Medina, Islam's holiest cities.
+- **Senegal**, **Dakar**: the westernmost point of mainland Africa.
+- **Serbia**, **Belgrade**: where the Sava River meets the Danube.
+- **Seychelles**, **Victoria**: 115 islands in the Indian Ocean; Africa's smallest country by population.
+- **Sierra Leone**, **Freetown**: founded as a settlement for freed enslaved people in the 1790s.
 
-Romania: Home of Transylvania, the Carpathians and the Danube Delta.
+## How it works
 
-Russia: Largest country on Earth, spanning 11 time zones; Lake Baikal is the deepest lake.
+Example: For more than a century, Samoa sat just east of the International Date Line, sharing a calendar day with nearby Hawaii and California. But by the 2000s its main trading partners were Australia and New Zealand, on the other side of the line. When it was Friday in Apia, it was already Saturday in Sydney, so businesses lost two working days a week. In 2011 Samoa moved to the west side of the line. The clock jumped from the end of Thursday, December 29, straight to Saturday, December 31. December 30, 2011, never happened in Samoa. Its time zone shifted by 24 hours, and its working week now overlaps with Australia's.
 
-Rwanda: "Land of a Thousand Hills," known for mountain gorillas.
+## Watch out for
 
-Saint Kitts and Nevis: Green and red triangles divided by a black band with two white stars.
-
-Saint Lucia: Blue with a black, white and gold triangle.
-
-Saint Vincent and the Grenadines: Blue, gold and green stripes with three green diamonds.
-
-## More to know
-
-Samoa: Polynesian island nation; skipped December 30, 2011 to move west of the date line.
-
-San Marino: Claims to be the world's oldest republic (founded 301 AD), surrounded by Italy.
-
-Saudi Arabia: Home of Mecca and Medina; the largest country without a river.
-
-Senegal: Green, yellow and red stripes with a green star.
-
-Serbia: Landlocked Balkan country where the Sava meets the Danube.
-
-Seychelles: Africa's smallest country by population, a chain of 115 Indian Ocean islands.
-
-Sierra Leone: Freetown was founded for freed slaves; rich in diamonds.
+Kingstown (Saint Vincent and the Grenadines) is not Kingston (Jamaica). And Brazzaville is the capital of the Republic of the Congo; Kinshasa is the capital of the Democratic Republic of the Congo.
 
 ## Questions
 
 Type: short
-Q: Its capital faces Kinshasa across the Congo River, the world's closest pair of capitals. Which country is this?
-A: Republic of the Congo
-Choices: Uzbekistan ; Tanzania
+Q: What is the capital of the Republic of the Congo?
+A: Brazzaville
+Choices: Kinshasa ; Libreville ; Bangui
+Why: Kinshasa, across the river, is the capital of the DR Congo.
 
 Type: short
-Q: Home of Transylvania, the Carpathians and the Danube Delta. Which country is this?
-A: Romania
-Choices: China ; Nauru
+Q: Which date did Samoa skip in 2011 when it moved across the International Date Line?
+A: December 30, 2011
+Also: December 30 ; Friday, December 30
+Choices: December 31, 2011 ; January 1, 2012 ; December 25, 2011
+Why: Samoa went from Thursday, December 29, straight to Saturday, December 31.
 
 Type: short
-Q: Largest country on Earth, spanning 11 time zones, Lake Baikal is the deepest lake. Which country is this?
-A: Russia
-Choices: Tajikistan ; France
+Q: What is the capital of Saint Vincent and the Grenadines?
+A: Kingstown
+Choices: Kingston ; Castries ; Basseterre
+Why: Kingston, without the w, is Jamaica's capital.
 
 Type: short
-Q: Green and red triangles divided by a black band with two white stars. Which country is this?
+Q: What is the capital of Saint Lucia?
+A: Castries
+Choices: Basseterre ; Bridgetown ; Roseau
+Why: Basseterre is the capital of Saint Kitts and Nevis.
+
+Type: short
+Q: What is the capital of Rwanda?
+A: Kigali
+Choices: Kampala ; Bujumbura ; Nairobi
+Why: Kampala is Uganda's capital and Bujumbura is Burundi's largest city.
+
+Type: short
+Q: Which is the smallest country in the Americas?
 A: Saint Kitts and Nevis
-Choices: Algeria ; United Kingdom
+Choices: Grenada ; Saint Lucia ; Barbados
+Why: The two islands together cover about 261 km².
 
 Type: short
-Q: Blue with a black, white and gold triangle. Which country is this?
-A: Saint Lucia
-Choices: Czechia ; Cameroon
+Q: Where in Serbia's capital do the Sava and Danube rivers meet?
+A: Belgrade
+Choices: Novi Sad ; Zagreb ; Budapest
+Why: Belgrade's fortress overlooks the meeting of the two rivers.
 
 Type: short
-Q: Polynesian island nation, skipped December 30, 2011 to move west of the date line. Which country is this?
-A: Samoa
-Choices: Antigua and Barbuda ; Uruguay
-
-Type: short
-Q: Claims to be the world's oldest republic (founded 301 AD), surrounded by Italy. Which country is this?
-A: San Marino
-Choices: Portugal ; Namibia
-
-Type: short
-Q: Home of Mecca and Medina, the largest country without a river. Which country is this?
-A: Saudi Arabia
-Choices: Norway ; Cabo Verde
-
-Type: short
-Q: Landlocked Balkan country where the Sava meets the Danube. Which country is this?
-A: Serbia
-Choices: Togo ; Netherlands
-
-Type: short
-Q: Africa's smallest country by population, a chain of 115 Indian Ocean islands. Which country is this?
-A: Seychelles
-Choices: Ecuador ; Israel
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Republic of the Congo, Romania, Russia, Rwanda).
-Model: Republic of the Congo: Its capital faces Kinshasa across the Congo River, the world's closest pair of capitals. Romania: Home of Transylvania, the Carpathians and the Danube Delta. Russia: Largest country on Earth, spanning 11 time zones, Lake Baikal is the deepest lake.
-
-Type: explain
-Q: Compare Republic of the Congo and Romania. What is each one, and what is the key difference between them?
-Model: Republic of the Congo: Its capital faces Kinshasa across the Congo River, the world's closest pair of capitals. Romania: Home of Transylvania, the Carpathians and the Danube Delta.
-
-Type: explain
-Q: Compare Russia and Rwanda. What is each one, and what is the key difference between them?
-Model: Russia: Largest country on Earth, spanning 11 time zones, Lake Baikal is the deepest lake. Rwanda: "Land of a Thousand Hills," known for mountain gorillas.
+Q: What is the capital of Sierra Leone?
+A: Freetown
+Choices: Monrovia ; Conakry ; Banjul
+Why: Freetown was founded in the 1790s as a home for freed enslaved people.

@@ -1,84 +1,84 @@
 ---
 id: design-2
-title: Expo 67 and the CBC "exploding…, Industrial design and Dieter Rams
+title: Expo 67, Dieter Rams and design for everyone
 unit: design
 visuals: photo:Industrial design | links
 builds_on: design-1
+sources: Dieter Rams, Wikipedia => https://en.wikipedia.org/wiki/Dieter_Rams ;; CBC Television, Wikipedia => https://en.wikipedia.org/wiki/CBC_Television ;; Eames Lounge Chair, Wikipedia => https://en.wikipedia.org/wiki/Eames_Lounge_Chair ;; Design thinking, Wikipedia => https://en.wikipedia.org/wiki/Design_thinking
 ---
 
 ## Why it matters
 
-In this lesson: Expo 67 and the CBC "exploding pizza", Industrial design, Dieter Rams, Jony Ive, Eames chair, UX / UI design, Design thinking and Accessibility.
+In this lesson: Expo 67 and the CBC "exploding pizza", industrial design, Dieter Rams, Jony Ive, the Eames chair, UX and UI design, design thinking and accessibility.
+
+Designers decide how the objects, screens and spaces in your day work and feel. The same principles connect a 1960s Braun radio, the iPhone and a well-made government website, and Canada played a notable part in modern graphic design.
 
 ## The basic idea
 
-Which design fits this description: Modernist Canadian graphic design moments. Expo 67 and the CBC "exploding pizza".
+**Expo 67** in Montreal and the **CBC "exploding pizza"** logo (1974, by Burton Kramer) are landmarks of modernist Canadian graphic design. **Industrial design** shapes mass-produced products. **Dieter Rams**, head of design at the German company Braun, summed up his approach as "less, but better". **Jony Ive** led design at Apple on the iMac, iPod and iPhone before leaving in 2019. The **Eames Lounge Chair** (1956) by Charles and Ray Eames is a mid-century modern icon. **UX** (user experience) is how a product works and feels to use; **UI** (user interface) is how its screens look and respond. **Design thinking** is a process: empathize, define, ideate, prototype, test. **Accessibility** means designing so everyone, including people with disabilities, can use something.
 
-Industrial design: Designing mass-produced products.
+## How it works
 
-Dieter Rams: Braun designer; "less, but better"; inspired Apple.
+Example: Dieter Rams's influence on Apple is easy to see. Around 1970 he set out ten principles of good design, including that good design is innovative, useful, understandable, unobtrusive, honest, long-lasting and "as little design as possible". His Braun T3 pocket radio of 1958, a small rectangle with a round speaker grid and a simple dial, looks strikingly like Apple's first iPod from 2001. His Braun ET44 calculator of 1977 was echoed in the design of Apple's iPhone calculator app. Ive has openly acknowledged Rams as an influence, and Rams himself has called Apple one of the few companies designing by his principles.
 
-Jony Ive: Designed the iMac, iPod and iPhone.
+Canadian design had its own modernist moment. The Expo 67 logo by Julien Hébert used a ring of stylized human figures. Kramer's CBC logo, a red letter C radiating outward in rings, became so familiar that Canadians nicknamed it the exploding pizza.
 
-## More to know
+Accessibility improves design for everyone. Curb cuts were designed for wheelchair users but also help people with strollers, carts and bikes, an idea called the "curb-cut effect". Captions help deaf viewers and people watching on a noisy bus.
 
-Eames chair: Mid-century modern icon by Charles and Ray Eames.
+## Watch out for
 
-UX / UI design: User experience (how it works) and user interface (how it looks).
-
-Design thinking: Empathise, define, ideate, prototype, test.
-
-Accessibility: Designing so everyone, including people with disabilities, can use it.
+**UX** and **UI** are not the same. UI is the visible layer: buttons, colours, fonts. UX is the whole experience: whether a person can complete a task easily, quickly and without confusion. A beautiful interface with a confusing checkout process has good UI but poor UX.
 
 ## Questions
 
-Type: recall
-Q: Modernist Canadian graphic design moments. Which design is this?
-A: Expo 67 and the CBC "exploding pizza"
+Type: short
+Q: Who designed the CBC's 1974 "exploding pizza" logo?
+A: Burton Kramer
+Also: Kramer
+Choices: Julien Hébert ; Jony Ive ; George Stanley
+Why: The red C radiating in rings became a Canadian design icon.
 
 Type: short
-Q: Designing mass-produced products. Which design is this?
-A: Industrial design
-Choices: Typography ; Eames chair
-
-Type: short
-Q: Braun designer, "less, but better", inspired Apple. Which design is this?
+Q: Which Braun designer summed up his approach as "less, but better"?
 A: Dieter Rams
-Choices: Typography ; Jony Ive
+Also: Rams
+Choices: Jony Ive ; Charles Eames ; Walter Gropius
+Why: His ten principles of good design influenced Apple and many others.
 
 Type: short
-Q: Designed the iMac, iPod and iPhone. Which design is this?
+Q: Which Apple designer led work on the iMac, iPod and iPhone?
 A: Jony Ive
-Choices: Industrial design ; Grid systems
+Also: Ive ; Jonathan Ive
+Choices: Steve Wozniak ; Dieter Rams ; Tim Cook
+Why: Ive acknowledged Rams's influence and left Apple in 2019.
 
 Type: short
-Q: Mid-century modern icon by Charles and Ray Eames. Which design is this?
-A: Eames chair
-Choices: Dieter Rams ; Jony Ive
+Q: The 1956 Lounge Chair is by which designers?
+A: Charles and Ray Eames
+Also: the Eameses ; Eames
+Choices: Alvar and Aino Aalto ; Arne Jacobsen ; Le Corbusier and Charlotte Perriand
+Why: It is a mid-century modern icon still made today.
 
 Type: short
-Q: User experience (how it works) and user interface (how it looks). Which design is this?
-A: UX / UI design
-Choices: Graphic design ; Swiss / International Style
+Q: What does UX stand for?
+A: User experience
+Also: user experience
+Choices: User extension ; Universal exchange ; User examination
+Why: UX is how a product works and feels; UI is how its screens look.
+
+Type: order
+Q: Put the stages of design thinking in order.
+Items: Empathize ; Define ; Ideate ; Prototype ; Test
+Why: You understand users first, then frame the problem, generate ideas, build and test.
 
 Type: short
-Q: Empathise, define, ideate, prototype, test. Which design is this?
-A: Design thinking
-Choices: Logos ; Swiss / International Style
-
-Type: short
-Q: Designing so everyone, including people with disabilities, can use it. Which design is this?
-A: Accessibility
-Choices: Logos ; Helvetica
+Q: Curb cuts made for wheelchairs also help people with strollers and bikes. What is this called?
+A: The curb-cut effect
+Also: curb cut effect
+Choices: The Bilbao effect ; The Rams effect ; The halo effect
+Why: Accessible design often benefits many more people than its original target.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Expo 67 and the CBC "exploding pizza", Industrial design, Dieter Rams, Jony Ive).
-Model: Which design fits this description: Modernist Canadian graphic design moments. Expo 67 and the CBC "exploding pizza". Industrial design: Designing mass-produced products. Dieter Rams: Braun designer, "less, but better", inspired Apple.
-
-Type: explain
-Q: Compare Expo 67 and the CBC "exploding pizza" and Industrial design. What is each one, and what is the key difference between them?
-Model: Which design fits this description: Modernist Canadian graphic design moments. Expo 67 and the CBC "exploding pizza". Industrial design: Designing mass-produced products.
-
-Type: explain
-Q: Compare Dieter Rams and Jony Ive. What is each one, and what is the key difference between them?
-Model: Dieter Rams: Braun designer, "less, but better", inspired Apple. Jony Ive: Designed the iMac, iPod and iPhone.
+Q: Why can a product have good UI but poor UX?
+Model: UI is the visual layer, so an app can look polished with attractive buttons and colours. UX is whether people can actually complete their tasks easily; if the steps are confusing or slow, the experience is poor even though the screens look good.
+Why: Appearance and usability are related but separate goals.

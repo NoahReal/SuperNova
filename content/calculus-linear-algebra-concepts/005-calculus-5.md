@@ -1,127 +1,89 @@
 ---
 id: calculus-5
-title: Integration by parts, Improper integral and L'Hopital's rule
+title: Integration by parts, improper integrals, L'Hôpital's rule and continuity
 unit: calculus
 visuals: photo:Improper integral | links
 builds_on: calculus-4
+sources: Gabriel's horn, Wikipedia => https://en.wikipedia.org/wiki/Gabriel%27s_horn ;; L'Hôpital's rule, Wikipedia => https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule ;; Integration by parts, Wikipedia => https://en.wikipedia.org/wiki/Integration_by_parts ;; Continuous function, Wikipedia => https://en.wikipedia.org/wiki/Continuous_function
 ---
 
 ## Why it matters
 
-In this lesson: Integration by parts, Improper integral, L'Hopital's rule, Taylor series idea, Continuity, Gradient, Gradient descent and Exponential growth.
+In this lesson: Integration by parts, Improper integrals, L'Hôpital's rule, Taylor series, Continuity and Gradients.
+
+These tools handle the awkward cases: integrals of products, areas that stretch to infinity, and limits that look like 0/0. They show up everywhere from probability, where total probability is an integral to infinity, to physics and machine learning.
 
 ## The basic idea
 
-What formula does integration by parts use? The integral of u dv equals uv minus the integral of v du.
+**Integration by parts** reverses the product rule: the integral of u dv equals uv minus the integral of v du. Pick u to be something that gets simpler when differentiated. For the integral of x e^x, let u = x and dv = e^x dx; then the answer is x e^x - e^x + C.
 
-What makes an integral improper? An infinite limit of integration or an integrand that is unbounded on the interval.
+An integral is **improper** if a limit of integration is infinite or the integrand is unbounded on the interval. You evaluate it as a limit. The integral of 1/x^2 from 1 to infinity is the limit of (1 - 1/b) as b grows, which is 1. It **converges**.
 
-When can L'Hopital's rule be applied? To limits of the form 0/0 or infinity/infinity, by differentiating the numerator and denominator separately.
+**L'Hôpital's rule** handles limits of the form 0/0 or infinity/infinity: differentiate the top and bottom separately, then take the limit. For sin x / x as x goes to 0, you get cos x / 1, which is 1.
 
-What does a Taylor series do? It approximates a function near a point as a polynomial built from its derivatives at that point.
+A **Taylor series** approximates a function near a point by a polynomial built from its derivatives there.
 
-What are the three conditions for continuity at a point? The function is defined there, the limit exists there, and the limit equals the function value.
+A function is **continuous** at a point if three things hold: it's defined there, its limit exists there, and the limit equals the function's value.
 
-What does the gradient vector of a function point toward? The direction of steepest increase of the function.
-
-How does gradient descent minimize a function? It repeatedly steps in the direction opposite the gradient.
-
-What does dy/dt = ky say about y? The rate of change is proportional to the current amount, giving y = y0 e^(kt).
+The **gradient** of a function of several variables points in the direction of steepest increase; **gradient descent** steps the other way to find a minimum. The equation dy/dt = ky describes **exponential growth**, with solution y = y0 e^(kt).
 
 ## How it works
 
-Integration by parts: It is the product rule run backwards.
+Example: Gabriel's horn. In 1643 the Italian mathematician Evangelista Torricelli, better known for inventing the barometer, studied the shape made by spinning the curve y = 1/x, for x from 1 to infinity, around the x-axis. Its volume is π times the integral of 1/x^2 from 1 to infinity, which is π x 1 = π, about 3.14 cubic units. But its surface area involves an integral at least as big as 2π times the integral of 1/x, which grows like ln b without limit. So the horn has finite volume but infinite surface area: you could fill it with paint but never paint its surface. The result astonished mathematicians and showed that improper integrals need care.
 
-Improper integral: It is defined as a limit of ordinary integrals.
-
-L'Hopital's rule: Near the limit point both functions change in proportion to their derivatives.
-
-Taylor series idea: Each higher derivative adds a correction term matching the function's shape more closely.
-
-Continuity: The graph has no hole, jump or break at the point.
-
-Gradient: Its components are the partial derivatives, and its length is the steepest slope.
-
-Gradient descent: Each small step decreases the function value when the step size is small enough.
-
-Exponential growth: Growth feeds on itself, so the larger y gets, the faster it grows.
+The rule itself has an odd history. It first appeared in print in 1696, in the first calculus textbook, by the Marquis de l'Hôpital, but it was discovered by his tutor Johann Bernoulli, whom he paid for his mathematical results.
 
 ## Watch out for
 
-Integration by parts: A poor choice of u and dv can make the integral harder, not easier.
-
-Improper integral: Some converge to a finite value and others diverge, like 1/x^2 versus 1/x from 1 to infinity.
-
-L'Hopital's rule: It is invalid if the form is not indeterminate, and it does not use the quotient rule.
-
-Taylor series idea: The approximation is only good near the centre and may not converge everywhere.
-
-Continuity: Continuous does not imply differentiable.
-
-Gradient: It is zero at critical points, which can be maxima, minima or saddles.
-
-Gradient descent: Too large a step overshoots, and non-convex functions can trap it in a local minimum.
-
-Exponential growth: Real systems saturate, so pure exponentials only hold for limited periods.
+L'Hôpital's rule only works on 0/0 or infinity/infinity forms. Applying it to a limit like (x + 1)/x as x goes to 1, which is just 2/1 = 2, gives a wrong answer. Check the form first, and differentiate top and bottom separately, not as a quotient.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What formula does integration by parts use?
-A: The integral of u dv equals uv minus the integral of v du.
-Choices: It moves downhill along the negative gradient to minimise a function. ; An equation relating a function to its derivatives, modelling change.
-Why: It is the product rule run backwards. A poor choice of u and dv can make the integral harder, not easier.
+A: The integral of u dv equals uv minus the integral of v du
+Also: uv - ∫v du
+Choices: The integral of uv equals the integral of u times the integral of v ; The integral of u dv equals u'v' ; The integral of u dv equals uv plus the integral of v du
+Why: It comes from reversing the product rule.
 
-Type: recall
+Type: short
+Q: What is the integral of 1/x^2 from 1 to infinity?
+A: 1
+Also: one
+Choices: Infinity ; 0 ; 2
+Why: The limit of (1 - 1/b) as b grows is 1, so it converges.
+
+Type: short
 Q: What makes an integral improper?
-A: An infinite limit of integration or an integrand that is unbounded on the interval.
-Choices: Define variables, write the function, use the constraint, differentiate, solve, check the answer. ; The direction of steepest increase of the function.
-Why: It is defined as a limit of ordinary integrals. Some converge to a finite value and others diverge, like 1/x^2 versus 1/x from 1 to infinity.
+A: An infinite limit of integration or an unbounded integrand
+Also: infinite bounds ; unbounded function
+Choices: A negative answer ; A trig function in the integrand ; Using substitution
+Why: Both cases must be handled as limits.
 
-Type: recall
-Q: When can L'Hopital's rule be applied?
-A: To limits of the form 0/0 or infinity/infinity, by differentiating the numerator and denominator separately.
-Choices: When differentiating a function inside another function. ; The direction of steepest increase of the function.
-Why: Near the limit point both functions change in proportion to their derivatives. It is invalid if the form is not indeterminate, and it does not use the quotient rule.
+Type: short
+Q: Using L'Hôpital's rule, what is the limit of sin x / x as x approaches 0?
+A: 1
+Also: one
+Choices: 0 ; Infinity ; It doesn't exist
+Why: Differentiate top and bottom: cos x / 1, which is 1 at x = 0.
 
-Type: recall
-Q: What does a Taylor series do?
-A: It approximates a function near a point as a polynomial built from its derivatives at that point.
-Choices: The derivative of y = f(x) with respect to x. ; The rate of change in one variable holding others fixed.
-Why: Each higher derivative adds a correction term matching the function's shape more closely. The approximation is only good near the centre and may not converge everywhere.
+Type: short
+Q: What is the volume of Gabriel's horn, made by spinning y = 1/x for x from 1 to infinity?
+A: π
+Also: pi ; about 3.14
+Choices: Infinite ; 1 ; 2π
+Why: Volume = π times the integral of 1/x^2 from 1 to infinity = π.
 
-Type: recall
+Type: short
 Q: What are the three conditions for continuity at a point?
-A: The function is defined there, the limit exists there, and the limit equals the function value.
-Choices: Differentiate an equation connecting changing quantities with respect to time to relate their rates. ; It repeatedly steps in the direction opposite the gradient.
-Why: The graph has no hole, jump or break at the point. Continuous does not imply differentiable.
+A: The function is defined there, the limit exists, and the limit equals the function value
+Also: defined, limit exists, limit equals value
+Choices: The function is positive, increasing and smooth ; The derivative exists, is zero and is continuous ; The function has no corners, no zeros and no asymptotes
+Why: Fail any one and the graph has a break there.
 
-Type: recall
-Q: What does the gradient vector of a function point toward?
-A: The direction of steepest increase of the function.
-Choices: When the integrand contains a function and its derivative, so that setting u equal to the inner function simplifies the integral. ; If f' changes from positive to negative it is a local max, negative to positive, a local min, no sign change means neither.
-Why: Its components are the partial derivatives, and its length is the steepest slope. It is zero at critical points, which can be maxima, minima or saddles.
-
-Type: recall
-Q: How does gradient descent minimize a function?
-A: It repeatedly steps in the direction opposite the gradient.
-Choices: If f' changes from positive to negative it is a local max, negative to positive, a local min, no sign change means neither. ; To limits of the form 0/0 or infinity/infinity, by differentiating the numerator and denominator separately.
-Why: Each small step decreases the function value when the step size is small enough. Too large a step overshoots, and non-convex functions can trap it in a local minimum.
-
-Type: recall
-Q: What does dy/dt = ky say about y?
-A: The rate of change is proportional to the current amount, giving y = y0 e^(kt).
-Choices: Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a). ; They are zero at critical points, which you then test.
-Why: Growth feeds on itself, so the larger y gets, the faster it grows. Real systems saturate, so pure exponentials only hold for limited periods.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Integration by parts, Improper integral, L'Hopital's rule, Taylor series idea).
-Model: What formula does integration by parts use? The integral of u dv equals uv minus the integral of v du. What makes an integral improper? An infinite limit of integration or an integrand that is unbounded on the interval. When can L'Hopital's rule be applied? To limits of the form 0/0 or infinity/infinity, by differentiating the numerator and denominator separately.
-
-Type: explain
-Q: Compare Integration by parts and Improper integral. What is each one, and what is the key difference between them?
-Model: What formula does integration by parts use? The integral of u dv equals uv minus the integral of v du. What makes an integral improper? An infinite limit of integration or an integrand that is unbounded on the interval.
-
-Type: explain
-Q: Compare L'Hopital's rule and Taylor series idea. What is each one, and what is the key difference between them?
-Model: When can L'Hopital's rule be applied? To limits of the form 0/0 or infinity/infinity, by differentiating the numerator and denominator separately. What does a Taylor series do? It approximates a function near a point as a polynomial built from its derivatives at that point.
+Type: short
+Q: Who discovered the rule later published by the Marquis de l'Hôpital in 1696?
+A: Johann Bernoulli
+Also: Bernoulli
+Choices: Isaac Newton ; Leonhard Euler ; Blaise Pascal
+Why: L'Hôpital paid Bernoulli for his results and published them in his textbook.

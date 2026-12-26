@@ -1,127 +1,88 @@
 ---
 id: calculus-3
-title: Chain rule, Derivative of e^x and Derivative of ln x
+title: Chain rule, e^x, ln x, trig derivatives and reading a graph from its derivatives
 unit: calculus
 visuals: photo:Derivative test | links
 builds_on: calculus-2
+sources: Chain rule, Wikipedia => https://en.wikipedia.org/wiki/Chain_rule ;; Radiocarbon dating, Wikipedia => https://en.wikipedia.org/wiki/Radiocarbon_dating ;; Derivative test, Wikipedia => https://en.wikipedia.org/wiki/Derivative_test ;; Inflection point, Wikipedia => https://en.wikipedia.org/wiki/Inflection_point
 ---
 
 ## Why it matters
 
-In this lesson: Chain rule, Derivative of e^x, Derivative of ln x, Trig derivatives, Critical points, First derivative test, Second derivative test and Concavity and inflection.
+In this lesson: Chain rule, Derivatives of e^x and ln x, Trig derivatives, Critical points, Derivative tests and Concavity and inflection.
+
+These rules let you differentiate the functions that describe the real world: exponential decay, waves, logarithmic scales. Then the first and second derivatives let you sketch a graph and find its peaks without plotting a single point.
 
 ## The basic idea
 
-What does the chain rule say about f(g(x))? Its derivative is f'(g(x)) times g'(x).
+The **chain rule** says the derivative of f(g(x)) is f'(g(x)) times g'(x): differentiate the outside, keep the inside, then multiply by the inside's derivative.
 
-What is the derivative of e^x? E^x itself.
+Four derivatives to know by heart:
+- The derivative of **e^x** is e^x itself. With the chain rule, e^(3x) gives 3e^(3x).
+- The derivative of **ln x** is 1/x. With the chain rule, ln(x^2 + 1) gives 2x / (x^2 + 1).
+- The derivative of **sin x** is cos x.
+- The derivative of **cos x** is -sin x.
 
-What is the derivative of ln(x)? 1/x.
+A **critical point** is where f'(x) = 0 or f'(x) doesn't exist. The **first derivative test** checks the sign of f' on each side: positive to negative is a local maximum, negative to positive a local minimum, no sign change is neither. The **second derivative test** is quicker: if f'(c) = 0 and f''(c) > 0, the graph is concave up there (a cup), so it's a local minimum; if f''(c) < 0, it's concave down, a local maximum.
 
-What are the derivatives of sin x and cos x? The derivative of sin x is cos x, and the derivative of cos x is -sin x.
-
-What is a critical point of f? A point where f'(x) = 0 or f'(x) does not exist.
-
-How does the first derivative test classify a critical point? If f' changes from positive to negative it is a local max; negative to positive, a local min; no sign change means neither.
-
-What does f''(c) > 0 at a critical point c tell you? The point is a local minimum, because the graph is concave up there.
-
-What is an inflection point? A point where the concavity of the graph changes, typically where f'' changes sign.
+An **inflection point** is where concavity changes, typically where f'' changes sign.
 
 ## How it works
 
-Chain rule: Rates multiply along a chain of dependent quantities: outer rate at the inner value times inner rate.
+Take f(x) = x^3 - 6x^2 + 9x + 1. Then f'(x) = 3x^2 - 12x + 9 = 3(x - 1)(x - 3), so the critical points are x = 1 and x = 3. The second derivative is f''(x) = 6x - 12. At x = 1, f'' = -6, so it's a local maximum, with f(1) = 5. At x = 3, f'' = 6, so it's a local minimum, with f(3) = 1. Concavity flips where 6x - 12 = 0, so there's an inflection point at x = 2.
 
-Derivative of e^x: E is defined as the base whose exponential function has slope equal to its own value at every point.
-
-Derivative of ln x: It is the inverse of e^x, so the inverse-function rule gives 1/e^(ln x) = 1/x.
-
-Trig derivatives: Both are sinusoids shifted by a quarter period, so differentiation rotates the phase.
-
-Critical points: Local maxima and minima can only occur where the slope is zero or undefined.
-
-First derivative test: It tracks whether the function is rising or falling on each side.
-
-Second derivative test: Positive curvature means the slope is increasing, so the slope passes upward through zero.
-
-Concavity and inflection: The curvature switches from bending up to bending down or the reverse.
+Example: Radiocarbon dating. Willard Libby developed radiocarbon dating at the University of Chicago in the late 1940s and won the 1960 Nobel prize in chemistry. Carbon-14 decays so that the amount left is N(t) = N0 e^(-kt), with a half-life of about 5,730 years, which makes k = ln 2 / 5,730, about 0.000121 per year. The chain rule gives the decay rate: dN/dt = -k N0 e^(-kt) = -kN. The rate is proportional to how much is left. After 10,000 years, e^(-0.000121 x 10,000) is about 0.30, so roughly 30% of the original carbon-14 remains.
 
 ## Watch out for
 
-Chain rule: Forgetting the inner derivative is the standard error, especially with trig and exponentials.
-
-Derivative of e^x: Only base e has this property; a^x differentiates to ln(a) times a^x.
-
-Derivative of ln x: It is only defined for x > 0.
-
-Trig derivatives: These hold only when x is in radians; in degrees extra factors of pi/180 appear.
-
-Critical points: A critical point is a candidate only; it can be a max, a min or neither, like x^3 at 0.
-
-First derivative test: It gives local extrema only, not global ones, unless the domain is checked at the endpoints too.
-
-Second derivative test: If f''(c) = 0 the test is inconclusive.
-
-Concavity and inflection: F'' = 0 alone does not guarantee an inflection; the sign must actually change.
+Don't forget the inner derivative. The derivative of e^(3x) is 3e^(3x), not e^(3x), and the derivative of sin(5x) is 5cos(5x). Forgetting the chain rule's final multiplication is the most common derivative mistake.
 
 ## Questions
 
 Type: short
-Q: What does the chain rule say about f(g(x))?
-A: Its derivative is f'(g(x)) times g'(x).
-Choices: (f'g - f g') / g^2. ; n times x^(n-1).
-Why: Rates multiply along a chain of dependent quantities: outer rate at the inner value times inner rate. Forgetting the inner derivative is the standard error, especially with trig and exponentials.
+Q: What is the derivative of e^(3x)?
+A: 3e^(3x)
+Choices: e^(3x) ; 3e^x ; e^(3x) / 3
+Why: Chain rule: e^(3x) times the inside's derivative, 3.
 
 Type: short
-Q: What is the derivative of e^x?
-A: e^x itself.
-Choices: n times x^(n-1). ; Differentiation and integration are inverse processes.
-Why: E is defined as the base whose exponential function has slope equal to its own value at every point. Only base e has this property, a^x differentiates to ln(a) times a^x.
+Q: What is the derivative of ln x?
+A: 1/x
+Also: x^-1
+Choices: e^x ; ln x / x ; x
+Why: It's one of the basic derivatives to know by heart.
 
 Type: short
-Q: What is the derivative of ln(x)?
-A: 1/x.
-Choices: Differentiation and integration are inverse processes. ; (f'g - f g') / g^2.
-Why: It is the inverse of e^x, so the inverse-function rule gives 1/e^(ln x) = 1/x. It is only defined for x > 0.
+Q: What is the derivative of cos x?
+A: -sin x
+Also: negative sin x
+Choices: sin x ; -cos x ; cos x
+Why: Sine goes to cosine, but cosine goes to minus sine.
 
-Type: recall
-Q: What are the derivatives of sin x and cos x?
-A: The derivative of sin x is cos x, and the derivative of cos x is -sin x.
-Choices: The instantaneous rate of change, which is the slope of the tangent line at that point. ; The function is defined there, the limit exists there, and the limit equals the function value.
-Why: Both are sinusoids shifted by a quarter period, so differentiation rotates the phase. These hold only when x is in radians, in degrees extra factors of pi/180 appear.
-
-Type: recall
+Type: short
 Q: What is a critical point of f?
-A: A point where f'(x) = 0 or f'(x) does not exist.
-Choices: The function is defined there, the limit exists there, and the limit equals the function value. ; The direction of steepest increase of the function.
-Why: Local maxima and minima can only occur where the slope is zero or undefined. A critical point is a candidate only, it can be a max, a min or neither, like x^3 at 0.
+A: A point where f'(x) = 0 or f'(x) doesn't exist
+Also: where the derivative is zero or undefined
+Choices: A point where f(x) = 0 ; Any point where f is negative ; The highest point on the whole graph
+Why: Maximums and minimums can only occur at critical points or endpoints.
 
-Type: recall
-Q: How does the first derivative test classify a critical point?
-A: If f' changes from positive to negative it is a local max, negative to positive, a local min, no sign change means neither.
-Choices: When the integrand contains a function and its derivative, so that setting u equal to the inner function simplifies the integral. ; For a function continuous on [a,b] and differentiable on (a,b), some point has a tangent slope equal to the average slope over the interval.
-Why: It tracks whether the function is rising or falling on each side. It gives local extrema only, not global ones, unless the domain is checked at the endpoints too.
+Type: short
+Q: For f(x) = x^3 - 6x^2 + 9x + 1, what kind of point is x = 3?
+A: A local minimum
+Also: minimum ; local min
+Choices: A local maximum ; An inflection point ; Not a critical point
+Why: f'(3) = 0 and f''(3) = 6 > 0, so the graph is concave up there.
 
-Type: recall
-Q: What does f''(c) > 0 at a critical point c tell you?
-A: The point is a local minimum, because the graph is concave up there.
-Choices: Differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a). ; A point where the concavity of the graph changes, typically where f'' changes sign.
-Why: Positive curvature means the slope is increasing, so the slope passes upward through zero. If f''(c) = 0 the test is inconclusive.
-
-Type: recall
+Type: short
 Q: What is an inflection point?
-A: A point where the concavity of the graph changes, typically where f'' changes sign.
-Choices: The integral of u dv equals uv minus the integral of v du. ; The accumulated total, such as area under a curve.
-Why: The curvature switches from bending up to bending down or the reverse. F'' = 0 alone does not guarantee an inflection, the sign must actually change.
+A: A point where the graph's concavity changes
+Also: where f'' changes sign
+Choices: A point where f' = 0 ; The highest point of a graph ; A point where the graph crosses the x-axis
+Why: The curve switches between cup and cap shapes.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Chain rule, Derivative of e^x, Derivative of ln x, Trig derivatives).
-Model: What does the chain rule say about f(g(x))? Its derivative is f'(g(x)) times g'(x). What is the derivative of e^x? E^x itself. What is the derivative of ln(x)? 1/x.
-
-Type: explain
-Q: Compare Chain rule and Derivative of e^x. What is each one, and what is the key difference between them?
-Model: What does the chain rule say about f(g(x))? Its derivative is f'(g(x)) times g'(x). What is the derivative of e^x? E^x itself.
-
-Type: explain
-Q: Compare Derivative of ln x and Trig derivatives. What is each one, and what is the key difference between them?
-Model: What is the derivative of ln(x)? 1/x. What are the derivatives of sin x and cos x? The derivative of sin x is cos x, and the derivative of cos x is -sin x.
+Type: short
+Q: Carbon-14 has a half-life of about 5,730 years. Roughly what share remains after 10,000 years?
+A: About 30%
+Also: 30% ; 0.3
+Choices: About 50% ; About 10% ; About 70%
+Why: e^(-0.000121 x 10,000) is about 0.30.

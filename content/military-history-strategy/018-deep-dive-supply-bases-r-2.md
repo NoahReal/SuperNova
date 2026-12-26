@@ -1,114 +1,82 @@
 ---
 id: deep-dive-supply-bases-r-2
-title: Mobilisation timetables, Overseas basing and Status of Forces Agreement
+title: Mobilisation, basing agreements and the systems behind modern forces
 unit: deep-dive-supply-bases-r
 visuals: photo:Logistics | links
 builds_on: deep-dive-supply-bases-r-1
 photo_from: military-logistics-basing/deep-dive-supply-bases-r-2
+sources: Schlieffen Plan, Wikipedia => https://en.wikipedia.org/wiki/Schlieffen_Plan ;; July Crisis, Wikipedia => https://en.wikipedia.org/wiki/July_Crisis ;; Status of forces agreement, Wikipedia => https://en.wikipedia.org/wiki/Status_of_forces_agreement ;; Carrier strike group, Wikipedia => https://en.wikipedia.org/wiki/Carrier_strike_group
 ---
 
 ## Why it matters
 
-In this lesson: Mobilisation timetables, Overseas basing, Status of Forces Agreement, Aircraft carrier strike group, Cyber and logistics, Space assets and Mobilisation and reserves.
+In this lesson: mobilisation timetables, overseas basing, status of forces agreements, carrier strike groups, cyber threats to logistics, space assets, and reserves.
+
+Military power rests on systems most people never see: railway timetables, legal agreements with host countries, satellites, computer networks and part-time soldiers who can be called up. In 1914, one of those systems helped turn a regional crisis into a world war. Today, others are among the first things an enemy would try to break.
 
 ## The basic idea
 
-Why did mobilisation schedules contribute to WWI? Fixed plans left little time for diplomacy.
+**Mobilisation** is turning a peacetime army into a wartime one: calling up reserves, gathering supplies and moving units to the border. Before 1914, it ran on detailed railway **timetables** that took weeks to complete and were hard to change once started. **Military reserves** are part-time or former soldiers who fill out the army in an emergency.
 
-Why do countries keep bases abroad? To project power, deter rivals and reassure allies.
+Global powers keep **overseas bases** to shorten response times, deter rivals and reassure allies. The United States has hundreds of military sites abroad. Each relationship rests on a **status of forces agreement (SOFA)**, which sets the legal rules: which country's courts handle crimes by visiting troops, tax and customs rules, and use of land. NATO members signed a common SOFA in 1951.
 
-What is a SOFA? An agreement setting legal rules for troops stationed abroad.
+At sea, a **carrier strike group** puts an aircraft carrier at the centre of escorting cruisers or destroyers, often a submarine, and supply ships, so the group can defend itself and operate for long periods.
 
-What does a carrier strike group include? A carrier, escort cruisers and destroyers, submarines and supply ships.
-
-Why is logistics vulnerable to cyberattack? Supply systems depend on networks that can be disrupted.
-
-Why are satellites vital to modern militaries? They provide navigation, communication and reconnaissance.
-
-What are military reserves? Part-time forces that can be called up in emergencies.
+Modern logistics depends on networks. **Cyberattacks** on ordering, tracking or transport systems can stall supply without firing a shot, and **satellites** provide navigation, communications, weather and reconnaissance. Losing them would blind and slow a modern force.
 
 ## How it works
 
-Mobilisation timetables: Delay risked defeat.
-
-Overseas basing: The US has hundreds of overseas sites.
-
-Status of Forces Agreement: It covers jurisdiction and taxes.
-
-Aircraft carrier strike group: It gives mobile air power.
-
-Cyber and logistics: Software controls fuel and parts.
-
-Space assets: GPS guides munitions.
-
-Mobilisation and reserves: They expand capacity cheaply.
+Example: The July Crisis of 1914. After Archduke Franz Ferdinand was assassinated in Sarajevo on June 28, Austria-Hungary declared war on Serbia on July 28. Russia, Serbia's protector, ordered general mobilisation on July 30. Germany's war plan, the Schlieffen Plan, assumed Russia would mobilise slowly, giving Germany about six weeks to defeat France first by marching through Belgium. Once Russia mobilised, German planners felt they could not wait. Germany declared war on Russia on August 1 and on France on August 3, and invaded Belgium. Britain, a guarantor of Belgian neutrality, declared war on August 4. In about a week, timetables and fixed plans had left almost no room for diplomacy.
 
 ## Watch out for
 
-Mobilisation timetables: Plans reduced flexibility.
-
-Overseas basing: Host countries sometimes object.
-
-Status of Forces Agreement: Disputes arise after incidents.
-
-Aircraft carrier strike group: It needs protection from missiles.
-
-Space assets: Anti-satellite weapons threaten them.
-
-Mobilisation and reserves: Readiness varies.
+Mobilisation timetables did not cause the war by themselves; leaders made choices. But rigid plans narrowed those choices dramatically, because each side feared that waiting a few days would mean losing. That is a lasting lesson: military plans that leave no flexibility can drag politics along behind them.
 
 ## Questions
 
-Type: recall
-Q: Why did mobilisation schedules contribute to WWI?
-A: Fixed plans left little time for diplomacy.
-Choices: A carrier, escort cruisers and destroyers, submarines and supply ships. ; Part-time forces that can be called up in emergencies.
-Why: Delay risked defeat. Plans reduced flexibility.
+Type: short
+Q: What is mobilisation?
+A: Turning a peacetime army into a wartime one
+Also: calling up reserves and preparing for war
+Choices: Signing a peace treaty ; Closing overseas bases ; Building a new navy
+Why: It includes calling up reserves and moving units to the front.
 
-Type: recall
-Q: Why do countries keep bases abroad?
-A: To project power, deter rivals and reassure allies.
-Choices: Part-time forces that can be called up in emergencies. ; A large share of personnel and equipment is needed to support combat forces.
-Why: The US has hundreds of overseas sites. Host countries sometimes object.
+Type: short
+Q: What does a status of forces agreement set out?
+A: The legal rules for foreign troops in a host country
+Also: legal rules for troops stationed abroad ; jurisdiction and taxes
+Choices: A ceasefire line ; The size of an army ; A trade deal
+Why: It covers jurisdiction, taxes, customs and land use.
 
-Type: recall
-Q: What is a SOFA?
-A: An agreement setting legal rules for troops stationed abroad.
-Choices: Convincing an adversary an attack won't succeed. ; They moved troops and supplies far faster than horses.
-Why: It covers jurisdiction and taxes. Disputes arise after incidents.
+Type: short
+Q: What sits at the centre of a carrier strike group?
+A: An aircraft carrier
+Also: a carrier
+Choices: A battleship ; A submarine ; A supply ship
+Why: Cruisers, destroyers, submarines and supply ships support the carrier.
 
-Type: recall
-Q: What does a carrier strike group include?
-A: A carrier, escort cruisers and destroyers, submarines and supply ships.
-Choices: Grouped ships with escorts were harder for submarines to find. ; Allies supplied West Berlin by air from 1948 to 1949 during the Soviet blockade.
-Why: It gives mobile air power. It needs protection from missiles.
+Type: short
+Q: Germany's 1914 war plan to defeat France first was named after which general?
+A: Alfred von Schlieffen
+Also: Schlieffen
+Choices: Helmuth von Moltke ; Erich Ludendorff ; Paul von Hindenburg
+Why: The plan relied on Russia mobilising slowly.
 
-Type: recall
-Q: Why is logistics vulnerable to cyberattack?
-A: Supply systems depend on networks that can be disrupted.
-Choices: Allies supplied West Berlin by air from 1948 to 1949 during the Soviet blockade. ; To project power, deter rivals and reassure allies.
-Why: Software controls fuel and parts.
+Type: short
+Q: Why did Britain declare war on Germany on August 4, 1914?
+A: Germany invaded neutral Belgium
+Also: the invasion of Belgium
+Choices: Germany attacked Britain directly ; Russia asked Britain to ; Austria invaded France
+Why: Britain was a guarantor of Belgian neutrality.
 
 Type: short
 Q: Why are satellites vital to modern militaries?
-A: They provide navigation, communication and reconnaissance.
-Choices: Consumption can far exceed peacetime production. ; Compulsory military service.
-Why: GPS guides munitions. Anti-satellite weapons threaten them.
-
-Type: recall
-Q: What are military reserves?
-A: Part-time forces that can be called up in emergencies.
-Choices: They moved troops and supplies far faster than horses. ; A small base close to the front for supply and operations.
-Why: They expand capacity cheaply. Readiness varies.
+A: They provide navigation, communications and reconnaissance
+Also: GPS, communications and surveillance
+Choices: They launch missiles ; They carry supplies ; They replace aircraft carriers
+Why: Losing them would blind and slow modern forces.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mobilisation timetables, Overseas basing, Status of Forces Agreement, Aircraft carrier strike group).
-Model: Why did mobilisation schedules contribute to WWI? Fixed plans left little time for diplomacy. Why do countries keep bases abroad? To project power, deter rivals and reassure allies. What is a SOFA? An agreement setting legal rules for troops stationed abroad.
-
-Type: explain
-Q: Compare Mobilisation timetables and Overseas basing. What is each one, and what is the key difference between them?
-Model: Why did mobilisation schedules contribute to WWI? Fixed plans left little time for diplomacy. Why do countries keep bases abroad? To project power, deter rivals and reassure allies.
-
-Type: explain
-Q: Compare Status of Forces Agreement and Aircraft carrier strike group. What is each one, and what is the key difference between them?
-Model: What is a SOFA? An agreement setting legal rules for troops stationed abroad. What does a carrier strike group include? A carrier, escort cruisers and destroyers, submarines and supply ships.
+Q: How did rigid mobilisation plans help turn the July Crisis into a world war?
+Model: Germany's plan required defeating France quickly before Russia finished mobilising, so once Russia began to mobilise, Germany felt it had to strike at once. The plan also required invading Belgium, which brought Britain in. Fixed timetables meant each side believed waiting would mean defeat, leaving almost no time for diplomacy.
+Why: Inflexible military plans can force political leaders' hands.
