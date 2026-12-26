@@ -1,129 +1,79 @@
 ---
 id: extended-core-1
-title: Thesis, Audience and Purpose
+title: From thesis to paragraph: claims, evidence and topic sentences
 unit: extended-core
 visuals: photo:Audience | links
 photo_from: pre-course-writing-rhetoric/extended-core-1
+sources: Confederation Bridge, Wikipedia => https://en.wikipedia.org/wiki/Confederation_Bridge ;; Topic sentence, Wikipedia => https://en.wikipedia.org/wiki/Topic_sentence ;; Modes of persuasion, Wikipedia => https://en.wikipedia.org/wiki/Modes_of_persuasion
 ---
 
 ## Why it matters
 
-In this lesson: Thesis, Audience, Purpose, Ethos, Pathos, Logos, Claim and evidence and Topic sentence.
+In this lesson: the thesis as an anchor, audience and purpose, the three appeals on the page, claim and evidence, and the topic sentence.
 
-It anchors structure. Writing is for readers.
+A thesis tells readers where you are going; paragraphs get them there. Most weak essays are not short of ideas. They fail because paragraphs drift, quotes sit unexplained and readers cannot tell what each section is for. A simple paragraph pattern fixes most of that.
 
 ## The basic idea
 
-What is a thesis statement? A clear claim that the whole piece argues for.
+Every body paragraph is a small argument that supports the thesis. It starts with a **topic sentence** that states the paragraph's point, a claim that links back to the thesis. Then comes **evidence**: a fact, figure, quotation or example. Then the step most writers skip: **explanation**, which tells the reader how the evidence proves the claim. Many teachers call this pattern claim, evidence, explanation, or PEEL (point, evidence, explain, link).
 
-Why identify your audience? It shapes tone, evidence and detail.
-
-What are common writing purposes? To inform, persuade, explain or entertain.
-
-What is ethos? An appeal to the speaker's credibility.
-
-What is pathos? An appeal to the audience's emotions.
-
-What is logos? An appeal to logic and evidence.
-
-How should a paragraph be built? State a claim, give evidence, then explain its meaning.
-
-What does a topic sentence do? States the paragraph's main point.
+Your **audience** and **purpose** decide which evidence to choose. A city council wants costs and numbers; a general reader may need a human example first. The three appeals still apply: **logos** in the evidence, **ethos** in accurate, fairly presented sources, and **pathos** in a well-placed detail that makes the reader care. Ethos is not the same as emotion; it is about whether the reader trusts you.
 
 ## How it works
 
-Thesis: It anchors structure.
+Example: Say your thesis is "The Confederation Bridge changed daily life on Prince Edward Island." One paragraph might run like this. Topic sentence: "The bridge turned an unpredictable trip into a routine drive." Evidence: "Opened on May 31, 1997, the 12.9-kilometre bridge links Borden-Carleton, PEI, to Cape Jourimain, New Brunswick, and takes about 10 minutes to cross, replacing a ferry that ran on a fixed schedule and could be delayed by ice and storms." Explanation: "Because islanders no longer had to plan around sailing times or weather, commuting, shipping goods and visiting the mainland became ordinary decisions instead of trips to plan." Link: "That reliability is the first way the bridge reshaped island life."
 
-Audience: Writing is for readers.
-
-Purpose: Purpose guides choices.
-
-Ethos: It builds trust.
-
-Pathos: It motivates.
-
-Logos: It supports reasoned claims.
-
-Claim and evidence: Evidence needs interpretation.
-
-Topic sentence: It guides readers.
+Notice that the explanation is the writer's own thinking. The facts alone do not say "life changed"; the writer connects them to the claim. That connection is what graders and readers are looking for.
 
 ## Watch out for
 
-Thesis: Stating a topic instead of a claim.
-
-Audience: Writing for yourself.
-
-Purpose: Mixing purposes without focus.
-
-Ethos: Confusing it with emotion.
-
-Pathos: Treating it as manipulation only.
-
-Logos: Using statistics without context.
-
-Claim and evidence: Dropping quotes with no analysis.
-
-Topic sentence: Burying it at the end.
+The most common mistake is the dropped quote: a quotation or statistic placed in a paragraph with no explanation, as if it speaks for itself. It never does. After every piece of evidence, write at least one sentence that begins in your head with "This shows that..." Also, put the topic sentence first. A paragraph whose main point appears only in the last line makes readers work too hard to follow you.
 
 ## Questions
 
-Type: recall
-Q: What is a thesis statement?
-A: A clear claim that the whole piece argues for.
-Choices: Joining two independent clauses with only a comma. ; A clear subject, brief message and any needed action.
-Why: It anchors structure. Stating a topic instead of a claim.
+Type: short
+Q: Where should the topic sentence usually go in a body paragraph?
+A: At the start
+Also: first ; the beginning
+Choices: At the end ; In the middle ; In a footnote
+Why: Readers need the paragraph's point before the evidence.
 
 Type: short
-Q: Why identify your audience?
-A: It shapes tone, evidence and detail.
-Choices: A pronoun whose noun is ambiguous. ; To inform, persuade, explain or entertain.
-Why: Writing is for readers. Writing for yourself.
+Q: In the claim, evidence, explanation pattern, which step do writers most often skip?
+A: Explanation
+Also: the explanation ; analysis
+Choices: Claim ; Evidence ; Topic sentence
+Why: Evidence does not explain itself; you must connect it to the claim.
 
 Type: short
-Q: What are common writing purposes?
-A: To inform, persuade, explain or entertain.
-Choices: Summary, introduction, findings, analysis and recommendations. ; An appeal to the speaker's credibility.
-Why: Purpose guides choices. Mixing purposes without focus.
+Q: What does the L in the PEEL paragraph pattern stand for?
+A: Link
+Also: link back to the thesis
+Choices: Logic ; Length ; List
+Why: The final sentence links the paragraph back to the thesis.
 
 Type: short
-Q: What is ethos?
-A: An appeal to the speaker's credibility.
-Choices: Through stereotypes or loaded terms. ; An appeal to logic and evidence.
-Why: It builds trust. Confusing it with emotion.
+Q: How long is the Confederation Bridge?
+A: 12.9 kilometres
+Also: 12.9 km ; about 13 km
+Choices: 3.2 kilometres ; 25 kilometres ; 8 kilometres
+Why: It links PEI and New Brunswick across the Northumberland Strait.
 
 Type: short
-Q: What is pathos?
-A: An appeal to the audience's emotions.
-Choices: Summary, introduction, findings, analysis and recommendations. ; It makes ideas concrete and memorable.
-Why: It motivates. Treating it as manipulation only.
+Q: Which appeal is about whether readers trust the writer?
+A: Ethos
+Also: credibility
+Choices: Pathos ; Logos ; Kairos
+Why: Ethos is credibility, not emotion.
 
 Type: short
-Q: What is logos?
-A: An appeal to logic and evidence.
-Choices: Last, after content is settled. ; They feel complete and memorable.
-Why: It supports reasoned claims. Using statistics without context.
-
-Type: recall
-Q: How should a paragraph be built?
-A: State a claim, give evidence, then explain its meaning.
-Choices: The distinctive personality conveyed through word choice and rhythm. ; Revising changes ideas and structure, editing fixes sentences and errors.
-Why: Evidence needs interpretation. Dropping quotes with no analysis.
-
-Type: short
-Q: What does a topic sentence do?
-A: States the paragraph's main point.
-Choices: Relevant, credible, current and sufficient. ; Read the piece aloud.
-Why: It guides readers. Burying it at the end.
+Q: What is a "dropped quote"?
+A: A quotation left with no explanation
+Also: a quote with no analysis
+Choices: A quote that was misspelled ; A quote with no citation ; A quote removed during editing
+Why: Every quote needs the writer's explanation of what it shows.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Thesis, Audience, Purpose, Ethos).
-Model: What is a thesis statement? A clear claim that the whole piece argues for. Why identify your audience? It shapes tone, evidence and detail. What are common writing purposes? To inform, persuade, explain or entertain.
-
-Type: explain
-Q: Compare Thesis and Audience. What is each one, and what is the key difference between them?
-Model: What is a thesis statement? A clear claim that the whole piece argues for. Why identify your audience? It shapes tone, evidence and detail.
-
-Type: explain
-Q: Compare Purpose and Ethos. What is each one, and what is the key difference between them?
-Model: What are common writing purposes? To inform, persuade, explain or entertain. What is ethos? An appeal to the speaker's credibility.
+Q: Why is the explanation sentence after evidence often worth more marks than the evidence itself?
+Model: Anyone can copy a fact or quotation, but the explanation shows the writer's thinking: how the evidence supports the claim and why it matters to the thesis. Without it, the reader has to guess the connection, and the argument is incomplete.
+Why: Analysis is what turns information into an argument.

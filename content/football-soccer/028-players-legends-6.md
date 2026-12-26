@@ -1,145 +1,79 @@
 ---
 id: players-legends-6
-title: Nuno Mendes, Trent Alexander-Arnold and Pau Cubarsí
+title: Modern defenders: Nuno Mendes, Alexander-Arnold, Cubarsí and Alphonso Davies
 unit: players-legends
 visuals: cmap:Nuno Mendes ; Trent Alexander-Arnold ; Pau Cubarsí ; Marc Cucurella ; Alessandro Bastoni ; Antonio Rüdiger ; Joško Gvardiol ; Dayot Upamecano | map:Saudi Arabia ; Canada | links
 builds_on: players-legends-5
+sources: Alphonso Davies, Wikipedia => https://en.wikipedia.org/wiki/Alphonso_Davies ;; Trent Alexander-Arnold, Wikipedia => https://en.wikipedia.org/wiki/Trent_Alexander-Arnold ;; Pau Cubarsí, Wikipedia => https://en.wikipedia.org/wiki/Pau_Cubars%C3%AD ;; Ballon d'Or 2026 winners full list, Sports Illustrated => https://www.si.com/soccer/ballon-dor-2026-winners-full-list
 ---
 
 ## Why it matters
 
-In this lesson: Nuno Mendes, Trent Alexander-Arnold, Pau Cubarsí, Marc Cucurella, Alessandro Bastoni, Antonio Rüdiger, Joško Gvardiol, Dayot Upamecano, Willian Pacho, Jules Koundé, Federico Dimarco, Micky van de Ven, Dean Huijsen, Alphonso Davies, Éder Militão, Ronald Araújo, Alejandro Balde, Ferland Mendy, Dani Carvajal, Theo Hernández, Riccardo Calafiori, Ben White, Jurriën Timber, Myles Lewis-Skelly, Ibrahima Konaté, Andy Robertson, Jeremie Frimpong, Milos Kerkez, Kyle Walker, John Stones, Nathan Aké, Rico Lewis and Abdukodir Khusanov.
+In this lesson: Nuno Mendes, Trent Alexander-Arnold, Pau Cubarsí, Alphonso Davies, Joško Gvardiol and Dani Carvajal.
+
+Defenders used to be judged only on stopping attacks. Today the best ones also start them, with long passes, overlapping runs and dribbles out of pressure. These six show how the job has changed, and one of them is Canada's most famous player.
 
 ## The basic idea
 
-Nuno Mendes: Portuguese left-back at PSG known for pace and defensive skill.
+The modern full-back is part defender, part playmaker. **Trent Alexander-Arnold**, a right-back from Liverpool's academy, has one of the best passing ranges in the world and often moves into midfield when his team has the ball. He won the Champions League and Premier League with Liverpool, then left his boyhood club for Real Madrid on a free transfer in 2025. **Nuno Mendes**, Portugal's left-back, combines pace with strong one-on-one defending and was a key player in Paris Saint-Germain's Champions League wins in 2025 and 2026. **Dani Carvajal** of Spain has won six Champions Leagues with Real Madrid and Euro 2024.
 
-Trent Alexander-Arnold: English right-back with elite passing who left boyhood club Liverpool for Real Madrid in 2025.
+Centre-backs now need to pass as well as head the ball. **Pau Cubarsí**, born in 2007, broke into Barcelona's first team at 16 and is admired for his calm, line-breaking passes; he was runner-up for the 2026 Kopa Trophy for the best player under 21. **Joško Gvardiol**, a Croatian, joined Manchester City in 2023 for one of the largest fees ever paid for a defender and can play centre-back or left-back.
 
-Pau Cubarsí: Teenage Barcelona centre-back with exceptional passing and composure.
+## How it works
 
-Marc Cucurella: Spanish left-back known for his curly hair and grit, a Euro 2024 winner.
+Clubs now pay for defenders who can do two jobs. A left-back who can sprint 60 m to support an attack and recover in time gives the team an extra attacker without losing a defender.
 
-Alessandro Bastoni: Italian left-footed centre-back at Inter Milan.
+Example: **Alphonso Davies** was born in 2000 in the Buduburam refugee camp in Ghana to Liberian parents and moved to Edmonton at age 5. He joined the Vancouver Whitecaps at 15, and in 2019 Bayern Munich signed him for a fee that was then an MLS record. Converted from winger to left-back, he won the 2020 Champions League with Bayern. On November 27, 2022, he headed Canada's first ever goal at a men's World Cup, after about 68 seconds against Croatia, one of the fastest goals of that tournament. Canada lost 4-1, but the goal ended a wait that had lasted since the country's only earlier World Cup in 1986, where it failed to score.
 
-Antonio Rüdiger: German centre-back at Real Madrid known for intensity and mind games.
+## Watch out for
 
-Joško Gvardiol: Croatian defender who became the most expensive defender ever when joining Man City.
-
-Dayot Upamecano: French centre-back at Bayern Munich.
-
-Willian Pacho: Ecuadorian centre-back who became a key part of PSG's defence.
-
-Jules Koundé: French defender at Barcelona, usually a right-back.
-
-Federico Dimarco: Italian wing-back at Inter Milan with a wonderful left foot.
-
-Micky van de Ven: Dutch centre-back at Tottenham, one of the fastest players in the Premier League.
-
-Dean Huijsen: Spanish centre-back who broke through at Bournemouth and joined Real Madrid in 2025.
-
-Alphonso Davies: Canadian left-back with explosive speed, a Champions League winner with Bayern Munich and Canada's captain.
-
-Éder Militão: Brazilian centre-back at Real Madrid.
-
-Ronald Araújo: Uruguayan centre-back at Barcelona, known for strength and speed.
-
-Alejandro Balde: Spanish left-back from Barcelona's academy.
-
-## More to know
-
-Ferland Mendy: French left-back at Real Madrid known for one-on-one defending.
-
-Dani Carvajal: Spanish right-back who has won six Champions Leagues with Real Madrid and Euro 2024.
-
-Theo Hernández: French attacking left-back who starred at AC Milan before moving to Saudi Arabia.
-
-Riccardo Calafiori: Italian defender who joined Arsenal after a strong Euro 2024.
-
-Ben White: English right-back at Arsenal.
-
-Jurriën Timber: Dutch defender at Arsenal.
-
-Myles Lewis-Skelly: Arsenal academy left-back who broke through as a teenager and scored on his England debut.
-
-Ibrahima Konaté: French centre-back at Liverpool.
-
-Andy Robertson: Scottish left-back and captain, a Liverpool legend.
-
-Jeremie Frimpong: Dutch wing-back with speed who starred for Leverkusen and joined Liverpool.
-
-Milos Kerkez: Hungarian left-back who joined Liverpool from Bournemouth in 2025.
-
-Kyle Walker: English right-back famous for pace, Man City treble winner.
-
-John Stones: English ball-playing centre-back at Man City.
-
-Nathan Aké: Dutch defender at Man City.
-
-Rico Lewis: Man City academy full-back and midfielder.
-
-Abdukodir Khusanov: Uzbek centre-back who joined Man City in 2025.
+A full-back who attacks often leaves space behind. Teams with attacking full-backs need a midfielder or centre-back to cover that space, or fast opponents will exploit it on the counter. When a famous full-back looks bad defending, check who was meant to cover for him.
 
 ## Questions
 
 Type: short
-Q: Portuguese left-back at PSG known for pace and defensive skill. Which player or legend is this?
-A: Nuno Mendes
-Choices: Gabriel Magalhães ; Gerd Müller
+Q: Which club did Trent Alexander-Arnold join in 2025?
+A: Real Madrid
+Also: Madrid
+Choices: Barcelona ; Manchester City ; Paris Saint-Germain
+Why: He left Liverpool, his boyhood club, on a free transfer.
 
 Type: short
-Q: Spanish left-back known for his curly hair and grit, a Euro 2024 winner. Which player or legend is this?
-A: Marc Cucurella
-Choices: Kaká ; Yoane Wissa
+Q: How many Champions Leagues has Dani Carvajal won with Real Madrid?
+A: Six
+Also: 6
+Choices: Four ; Five ; Seven
+Why: He won it in 2014, 2016, 2017, 2018, 2022 and 2024.
 
 Type: short
-Q: Croatian defender who became the most expensive defender ever when joining Man City. Which player or legend is this?
-A: Joško Gvardiol
-Choices: Kevin De Bruyne ; Alexander Isak
+Q: At what age did Pau Cubarsí break into Barcelona's first team?
+A: 16
+Also: sixteen
+Choices: 18 ; 19 ; 15
+Why: He was born in 2007 and debuted in early 2024.
 
 Type: short
-Q: French defender at Barcelona, usually a right-back. Which player or legend is this?
-A: Jules Koundé
-Choices: Romelu Lukaku ; Paolo Maldini
+Q: Where was Alphonso Davies born?
+A: In a refugee camp in Ghana
+Also: Buduburam refugee camp ; Ghana
+Choices: Edmonton, Alberta ; Monrovia, Liberia ; Vancouver, British Columbia
+Why: His Liberian family moved to Edmonton when he was 5.
 
 Type: short
-Q: Canadian left-back with explosive speed, a Champions League winner with Bayern Munich and Canada's captain. Which player or legend is this?
-A: Alphonso Davies
-Choices: Franck Ribéry ; Marcus Thuram
+Q: What did Davies achieve against Croatia at the 2022 World Cup?
+A: He scored Canada's first men's World Cup goal
+Also: Canada's first World Cup goal
+Choices: He scored a hat-trick ; He saved a penalty ; He scored the winning goal in a 2-1 win
+Why: Canada had failed to score in its only earlier World Cup, in 1986.
 
 Type: short
-Q: Spanish left-back from Barcelona's academy. Which player or legend is this?
-A: Alejandro Balde
-Choices: Mariona Caldentey ; Warren Zaïre-Emery
-
-Type: short
-Q: French attacking left-back who starred at AC Milan before moving to Saudi Arabia. Which player or legend is this?
-A: Theo Hernández
-Choices: Javier Zanetti ; Emiliano Martínez
-
-Type: short
-Q: Arsenal academy left-back who broke through as a teenager and scored on his England debut. Which player or legend is this?
-A: Myles Lewis-Skelly
-Choices: Andy Robertson ; Luis Suárez
-
-Type: short
-Q: Dutch wing-back with speed who starred for Leverkusen and joined Liverpool. Which player or legend is this?
-A: Jeremie Frimpong
-Choices: Emma Hayes ; Sergio Agüero
-
-Type: short
-Q: English ball-playing centre-back at Man City. Which player or legend is this?
-A: John Stones
-Choices: Claude Makélélé ; Gianluigi Donnarumma
+Q: Which club did Joško Gvardiol join in 2023?
+A: Manchester City
+Also: Man City ; City
+Choices: Chelsea ; Real Madrid ; Bayern Munich
+Why: He came from RB Leipzig for one of the biggest fees ever paid for a defender.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Nuno Mendes, Trent Alexander-Arnold, Pau Cubarsí, Marc Cucurella).
-Model: Nuno Mendes: Portuguese left-back at PSG known for pace and defensive skill. Trent Alexander-Arnold: English right-back with elite passing who left boyhood club Liverpool for Real Madrid in 2025. Pau Cubarsí: Teenage Barcelona centre-back with exceptional passing and composure.
-
-Type: explain
-Q: Compare Nuno Mendes and Trent Alexander-Arnold. What is each one, and what is the key difference between them?
-Model: Nuno Mendes: Portuguese left-back at PSG known for pace and defensive skill. Trent Alexander-Arnold: English right-back with elite passing who left boyhood club Liverpool for Real Madrid in 2025.
-
-Type: explain
-Q: Compare Pau Cubarsí and Marc Cucurella. What is each one, and what is the key difference between them?
-Model: Pau Cubarsí: Teenage Barcelona centre-back with exceptional passing and composure. Marc Cucurella: Spanish left-back known for his curly hair and grit, a Euro 2024 winner.
+Q: Why do teams with very attacking full-backs need careful cover behind them?
+Model: When a full-back like Alexander-Arnold or Davies joins the attack, the flank behind him is empty. If the team loses the ball, a fast winger can run into that space. A holding midfielder or centre-back has to slide across, or the team will concede on the counter.
+Why: Every attacking move by a defender creates a gap someone else must fill.

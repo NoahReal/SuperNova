@@ -1,150 +1,81 @@
 ---
 id: players-legends-13
-title: Bobby Moore, Gordon Banks and Stanley Matthews
+title: England's 1966 heroes, Premier League icons and African greats
 unit: players-legends
 visuals: cmap:Bobby Moore ; Gordon Banks ; Stanley Matthews ; Kevin Keegan ; Alan Shearer ; Paul Scholes ; Paul Gascoigne ; Michael Owen | map:Liberia ; France | links
 builds_on: players-legends-12
+sources: 2012 UEFA Champions League final, Wikipedia => https://en.wikipedia.org/wiki/2012_UEFA_Champions_League_final ;; Stanley Matthews, Wikipedia => https://en.wikipedia.org/wiki/Stanley_Matthews ;; George Weah, Wikipedia => https://en.wikipedia.org/wiki/George_Weah ;; Gordon Banks, Wikipedia => https://en.wikipedia.org/wiki/Gordon_Banks
 ---
 
 ## Why it matters
 
-In this lesson: Bobby Moore, Gordon Banks, Stanley Matthews, Kevin Keegan, Alan Shearer, Paul Scholes, Paul Gascoigne, Michael Owen, Rio Ferdinand, John Terry, Ryan Giggs, Kenny Dalglish, Eric Cantona, Patrick Vieira, Claude Makélélé, Lilian Thuram, Franck Ribéry, Peter Schmeichel, Michael Laudrup, Nemanja Vidić, Hristo Stoichkov, Gheorghe Hagi, Andriy Shevchenko, George Weah, Samuel Eto'o, Roger Milla, Didier Drogba, Yaya Touré, Mohamed Aboutrika, Gabriel Batistuta, Juan Román Riquelme, Mario Kempes and Sergio Agüero.
+In this lesson: Bobby Moore, Gordon Banks, Stanley Matthews, Alan Shearer, George Weah and Didier Drogba.
+
+English football's history and African football's rise meet in the Premier League. These six players are the reference points: the men England measures every captain, keeper and striker against, and the Africans who proved they could be the best in Europe.
 
 ## The basic idea
 
-Bobby Moore: England captain who lifted the 1966 World Cup, known for classy defending.
+England's greatest moment, the 1966 World Cup, rested on its defence. **Bobby Moore**, the calm, elegant captain, lifted the trophy at Wembley, and **Gordon Banks** was in goal. Four years later in Mexico, Banks made what is often called the save of the century, diving to scoop a downward header from Pelé over the bar. Before them, **Stanley Matthews**, a dribbling winger, won the first Ballon d'Or in 1956 and played top-flight football until he was 50.
 
-Gordon Banks: England's 1966 goalkeeper, famous for "the save of the century" against Pelé in 1970.
+In the Premier League era, **Alan Shearer** set the scoring standard. With Blackburn Rovers and Newcastle United he scored 260 Premier League goals, still the record as of 2026.
 
-Stanley Matthews: English winger who won the first-ever Ballon d'Or in 1956 and played top-flight football past age 50.
+Africa's greats changed how European clubs scouted. **George Weah** of Liberia won the 1995 Ballon d'Or with AC Milan, still the only African winner, and later served as President of Liberia from 2018 to 2024. **Didier Drogba** of Ivory Coast was Chelsea's big-game striker and, in 2005, appealed on television for an end to his country's civil war.
 
-Kevin Keegan: English forward who won two Ballon d'Ors in the late 1970s at Hamburg.
+## How it works
 
-Alan Shearer: The Premier League's all-time top scorer with 260 goals, a Newcastle icon.
+Some players are remembered for one match that summed them up. For a striker, that often means scoring when the team has almost nothing left.
 
-Paul Scholes: Man United midfielder with brilliant passing, part of the "Class of '92.".
+Example: The 2012 Champions League final, on May 19 at Bayern Munich's own stadium. Bayern led 1-0 through Thomas Müller in the 83rd minute. In the 88th minute Drogba met a corner with a powerful near-post header to make it 1-1. In extra time he gave away a penalty, which Petr Čech saved from Arjen Robben. The shootout went 3-3 after four rounds each, and Drogba took Chelsea's fifth kick and scored: 4-3. It was Chelsea's first European Cup.
 
-Paul Gascoigne: English midfielder "Gazza" with huge talent, famous for tears at Italia '90 and a goal against Scotland at Euro '96.
+## Watch out for
 
-Michael Owen: English striker who won the 2001 Ballon d'Or and scored a legendary solo goal at the 1998 World Cup.
-
-Rio Ferdinand: English centre-back, a pillar of Man United's 2008 Champions League side.
-
-John Terry: Chelsea's long-time captain and defensive leader.
-
-Ryan Giggs: Welsh winger with the most Premier League titles ever (13), all at Man United.
-
-Kenny Dalglish: Scottish forward and Liverpool's "King Kenny," later manager who won titles at Liverpool and Blackburn.
-
-Eric Cantona: French forward whose arrival sparked Man United's 1990s dominance, famous for his upturned collar and kung-fu kick.
-
-Patrick Vieira: French midfielder and Arsenal Invincibles captain, a World Cup winner.
-
-Claude Makélélé: French defensive midfielder so influential the "Makélélé role" was named after him.
-
-Lilian Thuram: French defender who scored both goals in the 1998 World Cup semi-final, France's record cap holder for years.
-
-Franck Ribéry: French winger and Bayern Munich legend, 2013 treble winner.
-
-## More to know
-
-Peter Schmeichel: Danish goalkeeper who won Euro 1992 and the 1999 treble with Man United.
-
-Michael Laudrup: Danish playmaker who starred for Juventus, Barcelona and Real Madrid.
-
-Nemanja Vidić: Serbian centre-back and Man United captain, Rio Ferdinand's partner.
-
-Hristo Stoichkov: Bulgarian striker who won the 1994 Ballon d'Or and was part of Cruyff's Dream Team.
-
-Gheorghe Hagi: Romanian playmaker nicknamed the "Maradona of the Carpathians.".
-
-Andriy Shevchenko: Ukrainian striker and 2004 Ballon d'Or winner at AC Milan.
-
-George Weah: Liberian striker who won the 1995 Ballon d'Or, the only African winner, and later became President of Liberia.
-
-Samuel Eto'o: Cameroonian striker who won back-to-back trebles with Barcelona and Inter Milan.
-
-Roger Milla: Cameroonian striker famous for corner-flag dances at the 1990 World Cup aged 38.
-
-Didier Drogba: Ivorian striker and Chelsea's 2012 Champions League final hero, who helped promote peace in Ivory Coast.
-
-Yaya Touré: Ivorian midfielder who powered Man City's first Premier League titles.
-
-Mohamed Aboutrika: Egyptian playmaker and Al Ahly icon, hugely loved in the Arab world.
-
-Gabriel Batistuta: Argentine striker "Batigol," Fiorentina's legendary scorer.
-
-Juan Román Riquelme: Argentine classic number 10 and Boca Juniors idol.
-
-Mario Kempes: Argentine striker who won the 1978 World Cup Golden Boot and Golden Ball.
-
-Sergio Agüero: Argentine striker who scored Man City's last-second title winner in 2012, the club's record scorer.
+Matthews's Ballon d'Or came in 1956, when the award was open only to European players. Until 1995 non-Europeans playing in Europe were not eligible, which is why Weah's win that year was historic, and why Pelé and Maradona never won the original award.
 
 ## Questions
 
 Type: short
-Q: England captain who lifted the 1966 World Cup, known for classy defending. Which player or legend is this?
+Q: Who captained England to the 1966 World Cup?
 A: Bobby Moore
-Choices: Victor Boniface ; Kobbie Mainoo
+Also: Moore
+Choices: Bobby Charlton ; Geoff Hurst ; Gordon Banks
+Why: Moore lifted the trophy at Wembley.
 
 Type: short
-Q: English forward who won two Ballon d'Ors in the late 1970s at Hamburg. Which player or legend is this?
-A: Kevin Keegan
-Choices: Phil Foden ; Beth Mead
+Q: Whose header did Gordon Banks save in the famous 1970 "save of the century"?
+A: Pelé
+Also: Pele
+Choices: Jairzinho ; Rivelino ; Tostão
+Why: Banks scooped the downward header over the bar in Guadalajara.
 
 Type: short
-Q: English midfielder "Gazza" with huge talent, famous for tears at Italia '90 and a goal against Scotland at Euro '96. Which player or legend is this?
-A: Paul Gascoigne
-Choices: Mikel Arteta ; Franz Beckenbauer
+Q: Who won the first Ballon d'Or, in 1956?
+A: Stanley Matthews
+Also: Matthews
+Choices: Alfredo Di Stéfano ; Raymond Kopa ; Ferenc Puskás
+Why: Matthews kept playing top-flight football until he was 50.
 
 Type: short
-Q: Chelsea's long-time captain and defensive leader. Which player or legend is this?
-A: John Terry
-Choices: Cody Gakpo ; Claude Makélélé
+Q: How many Premier League goals did Alan Shearer score?
+A: 260
+Also: two hundred and sixty
+Choices: 213 ; 208 ; 187
+Why: It is still the league record as of 2026.
 
 Type: short
-Q: French midfielder and Arsenal Invincibles captain, a World Cup winner. Which player or legend is this?
-A: Patrick Vieira
-Choices: Gregor Kobel ; Weston McKennie
-
-Type: short
-Q: French winger and Bayern Munich legend, 2013 treble winner. Which player or legend is this?
-A: Franck Ribéry
-Choices: Manuel Locatelli ; Hakan Çalhanoğlu
-
-Type: short
-Q: Serbian centre-back and Man United captain, Rio Ferdinand's partner. Which player or legend is this?
-A: Nemanja Vidić
-Choices: Lucas Paquetá ; Bryan Mbeumo
-
-Type: short
-Q: Liberian striker who won the 1995 Ballon d'Or, the only African winner, and later became President of Liberia. Which player or legend is this?
+Q: Who is the only African player to win the Ballon d'Or?
 A: George Weah
-Choices: Thomas Müller ; Serge Gnabry
+Also: Weah
+Choices: Didier Drogba ; Samuel Eto'o ; Mohamed Salah
+Why: Weah won it in 1995 with AC Milan.
 
 Type: short
-Q: Ivorian striker and Chelsea's 2012 Champions League final hero, who helped promote peace in Ivory Coast. Which player or legend is this?
-A: Didier Drogba
-Choices: Unai Simón ; Karim Adeyemi
-
-Type: short
-Q: Argentine striker "Batigol," Fiorentina's legendary scorer. Which player or legend is this?
-A: Gabriel Batistuta
-Choices: Sam Kerr ; Gabriel Martinelli
+Q: How did Chelsea win the 2012 Champions League final?
+A: 4-3 on penalties after a 1-1 draw
+Also: on penalties
+Choices: 2-1 in extra time ; 1-0 in normal time ; 5-4 on penalties after 2-2
+Why: Drogba equalized in the 88th minute and scored the winning penalty.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Bobby Moore, Gordon Banks, Stanley Matthews, Kevin Keegan).
-Model: Bobby Moore: England captain who lifted the 1966 World Cup, known for classy defending. Gordon Banks: England's 1966 goalkeeper, famous for "the save of the century" against Pelé in 1970. Stanley Matthews: English winger who won the first-ever Ballon d'Or in 1956 and played top-flight football past age 50.
-
-Type: explain
-Q: Compare Bobby Moore and Gordon Banks. What is each one, and what is the key difference between them?
-Model: Bobby Moore: England captain who lifted the 1966 World Cup, known for classy defending. Gordon Banks: England's 1966 goalkeeper, famous for "the save of the century" against Pelé in 1970.
-
-Type: explain
-Q: Compare Stanley Matthews and Kevin Keegan. What is each one, and what is the key difference between them?
-Model: Stanley Matthews: English winger who won the first-ever Ballon d'Or in 1956 and played top-flight football past age 50. Kevin Keegan: English forward who won two Ballon d'Ors in the late 1970s at Hamburg.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Stanley Matthews ; Bobby Moore ; Lilian Thuram ; Michael Owen ; Rio Ferdinand
-Why: Stanley Matthews: 1956. Bobby Moore: 1966. Lilian Thuram: 1998. Michael Owen: 2001. Rio Ferdinand: 2008.
+Q: Why was George Weah's 1995 Ballon d'Or such a landmark?
+Model: Until 1995 the award was open only to European players, so stars from Africa and South America could not win it. That year the rules changed to include non-Europeans at European clubs, and Weah won straight away. He remains the only African winner.
+Why: Rule changes explain why some great players have no Ballon d'Or.

@@ -1,105 +1,93 @@
 ---
 id: tier-2-core-mechanics-1
-title: Adjusting entries, Depreciation and Contribution margin
+title: Adjusting entries, depreciation and contribution margin
 unit: tier-2-core-mechanics
 visuals: cmap:Adjusting entries ; Depreciation ; Contribution margin ; Fixed vs variable cost ; Break-even point ; Inventory methods | links
 photo_from: pre-course-accounting/tier-2-core-mechanics-1
+sources: Adjusting entries, Wikipedia => https://en.wikipedia.org/wiki/Adjusting_entries ;; Contribution margin, Wikipedia => https://en.wikipedia.org/wiki/Contribution_margin ;; Break-even (economics), Wikipedia => https://en.wikipedia.org/wiki/Break-even_(economics) ;; Depreciation, Wikipedia => https://en.wikipedia.org/wiki/Depreciation
 ---
 
 ## Why it matters
 
-In this lesson: Adjusting entries, Depreciation, Contribution margin, Fixed vs variable cost, Break-even point and Inventory methods.
+In this lesson: adjusting entries, depreciation as a non-cash expense, contribution margin, fixed cost behaviour, break-even and FIFO versus LIFO.
 
-Adjusting entries are a standard exam problem at period end. It appears in income, balance sheet and cash flow reconciliation.
+Adjusting entries make the statements tell the truth about a period; contribution margin tells a manager how many sales it takes to stop losing money. Both show up on nearly every accounting exam and in every small business.
 
 ## The basic idea
 
-Why do we adjust accounts before preparing statements? To record revenue and expenses in the right period so the matching principle holds.
+Before statements are prepared, accounts are **adjusted** so revenue and expenses land in the right period, as the matching principle requires. There are four common types:
+- **Accrued revenue**: earned but not yet billed or collected.
+- **Accrued expense**: incurred but not yet paid, like wages.
+- **Prepaid expense used up**: insurance or rent paid in advance and now consumed.
+- **Unearned revenue earned**: cash received earlier for work now done.
 
-Does depreciation provide cash to replace the asset? No, it allocates cost over the useful life; it is a non-cash expense.
+**Depreciation** is an adjusting entry too. It allocates an asset's cost over its useful life. It doesn't set aside cash to replace the asset; it's a non-cash expense.
 
-What is contribution margin per unit? Selling price minus variable cost per unit.
-
-If volume doubles, what happens to total fixed cost and fixed cost per unit? Total fixed cost stays the same within the relevant range; per-unit fixed cost halves.
-
-How many units must be sold to break even? Fixed costs divided by contribution margin per unit.
-
-In rising prices, which method gives higher profit: FIFO or LIFO? FIFO, because older cheaper costs go to cost of goods sold.
+For managers, **contribution margin per unit** = selling price − variable cost per unit. It's what each sale contributes toward fixed costs and then profit. **Break-even units** = fixed costs ÷ contribution margin per unit.
 
 ## How it works
 
-Adjusting entries: Adjusting entries are a standard exam problem at period end.
+Example: Fundy Kayak Tours closes its books on December 31.
+- On October 1 it paid $2,400 for a year of insurance. Three months are used up, so it records debit insurance expense $600, credit prepaid insurance $600.
+- Guides have earned $1,500 of wages not yet paid: debit wages expense $1,500, credit wages payable $1,500.
 
-Depreciation: It appears in income, balance sheet and cash flow reconciliation.
+Each adjustment balances and moves an expense into the period where it belongs.
 
-Contribution margin: It drives break-even, CVP and pricing decisions in managerial accounting.
+For planning, Fundy charges $80 a tour, with variable costs of $30 (guide pay, gear, snacks) and fixed costs of $15,000 a month. Contribution margin is $80 − $30 = $50 a tour, so break-even is $15,000 ÷ $50 = 300 tours a month. Tour 301 earns the first $50 of profit.
 
-Fixed vs variable cost: Cost behaviour underlies budgeting, CVP and make-or-buy.
+Fixed costs behave in a particular way. If volume doubles, **total fixed cost stays the same** within the relevant range, but **fixed cost per unit halves**. At 300 tours, fixed cost is $50 a tour; at 600 tours, it's $25.
 
-Break-even point: Break-even and target profit are core CVP questions.
-
-Inventory methods: Inventory costing links cost of goods sold to taxes and profit.
+Inventory method also shifts profit: in rising prices, **FIFO** gives higher profit than **LIFO**, because older, cheaper costs go to cost of goods sold.
 
 ## Watch out for
 
-Adjusting entries: Forgetting accruals such as wages owed or prepaid expenses used up.
-
-Depreciation: Believing depreciation funds replacement or reflects market value.
-
-Contribution margin: Subtracting fixed costs per unit, which gives a misleading number.
-
-Fixed vs variable cost: Mixing totals with per-unit behaviour.
-
-Break-even point: Using selling price instead of contribution margin per unit.
-
-Inventory methods: Assuming LIFO is permitted everywhere (it is not under IFRS).
+Thinking depreciation builds a fund to replace the asset. The entry debits depreciation expense and credits accumulated depreciation; no cash moves. A company that wants money for a new truck has to save it separately.
 
 ## Questions
 
-Type: recall
-Q: Why do we adjust accounts before preparing statements?
-A: To record revenue and expenses in the right period so the matching principle holds.
-Choices: No, it allocates cost over the useful life, it is a non-cash expense. ; Total fixed cost stays the same within the relevant range, per-unit fixed cost halves.
-Why: Adjusting entries are a standard exam problem at period end. Forgetting accruals such as wages owed or prepaid expenses used up.
+Type: short
+Q: Why are adjusting entries made before statements are prepared?
+A: To put revenue and expenses in the correct period
+Choices: To increase reported profit ; To reconcile the bank account ; To close the temporary accounts
+Why: They apply the matching principle at period end.
 
-Type: recall
-Q: Does depreciation provide cash to replace the asset?
-A: No, it allocates cost over the useful life, it is a non-cash expense.
-Choices: Total fixed cost stays the same within the relevant range, per-unit fixed cost halves. ; Fixed costs divided by contribution margin per unit.
-Why: It appears in income, balance sheet and cash flow reconciliation. Believing depreciation funds replacement or reflects market value.
+Type: short
+Q: $2,400 of insurance for 12 months was paid on October 1. What is the December 31 adjustment?
+A: Debit insurance expense $600, credit prepaid insurance $600
+Choices: Debit insurance expense $2,400, credit cash $2,400 ; Debit prepaid insurance $600, credit cash $600 ; No adjustment is needed
+Why: Three of twelve months are used: $2,400 × 3/12 = $600.
 
-Type: recall
-Q: What is contribution margin per unit?
-A: Selling price minus variable cost per unit.
-Choices: No, it allocates cost over the useful life, it is a non-cash expense. ; To record revenue and expenses in the right period so the matching principle holds.
-Why: It drives break-even, CVP and pricing decisions in managerial accounting. Subtracting fixed costs per unit, which gives a misleading number.
+Type: short
+Q: Does depreciation provide cash to replace an asset?
+A: No, it is a non-cash allocation of cost
+Choices: Yes, it creates a replacement fund ; Only under IFRS ; Only for buildings
+Why: No cash moves when depreciation is recorded.
 
-Type: recall
-Q: If volume doubles, what happens to total fixed cost and fixed cost per unit?
-A: Total fixed cost stays the same within the relevant range, per-unit fixed cost halves.
-Choices: Selling price minus variable cost per unit. ; To record revenue and expenses in the right period so the matching principle holds.
-Why: Cost behaviour underlies budgeting, CVP and make-or-buy. Mixing totals with per-unit behaviour.
+Type: short
+Q: A tour sells for $80 with variable costs of $30. What is the contribution margin per tour?
+A: $50
+Choices: $110 ; $30 ; $2.67
+Why: Price minus variable cost per unit.
 
-Type: recall
-Q: How many units must be sold to break even?
-A: Fixed costs divided by contribution margin per unit.
-Choices: To record revenue and expenses in the right period so the matching principle holds. ; No, it allocates cost over the useful life, it is a non-cash expense.
-Why: Break-even and target profit are core CVP questions. Using selling price instead of contribution margin per unit.
+Type: short
+Q: Fixed costs are $15,000 and contribution margin is $50 per unit. What is break-even volume?
+A: 300 units
+Choices: 750 units ; 187 units ; 30 units
+Why: $15,000 ÷ $50 = 300.
 
-Type: recall
-Q: In rising prices, which method gives higher profit: FIFO or LIFO?
-A: FIFO, because older cheaper costs go to cost of goods sold.
-Choices: No, it allocates cost over the useful life, it is a non-cash expense. ; To record revenue and expenses in the right period so the matching principle holds.
-Why: Inventory costing links cost of goods sold to taxes and profit. Assuming LIFO is permitted everywhere (it is not under IFRS).
+Type: short
+Q: If volume doubles within the relevant range, what happens to fixed cost per unit?
+A: It halves
+Choices: It doubles ; It stays the same ; It falls to zero
+Why: The same total fixed cost is spread over twice as many units.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Adjusting entries, Depreciation, Contribution margin, Fixed vs variable cost).
-Model: Why do we adjust accounts before preparing statements? To record revenue and expenses in the right period so the matching principle holds. Does depreciation provide cash to replace the asset? No, it allocates cost over the useful life, it is a non-cash expense. What is contribution margin per unit? Selling price minus variable cost per unit.
-
-Type: explain
-Q: Compare Adjusting entries and Depreciation. What is each one, and what is the key difference between them?
-Model: Why do we adjust accounts before preparing statements? To record revenue and expenses in the right period so the matching principle holds. Does depreciation provide cash to replace the asset? No, it allocates cost over the useful life, it is a non-cash expense.
+Type: short
+Q: Which adjusting entry records wages earned but not yet paid?
+A: Debit wages expense, credit wages payable
+Choices: Debit wages payable, credit cash ; Debit cash, credit wages expense ; Debit prepaid wages, credit wages expense
+Why: It's an accrued expense: the cost is recognized and a liability created.
 
 Type: explain
-Q: Compare Contribution margin and Fixed vs variable cost. What is each one, and what is the key difference between them?
-Model: What is contribution margin per unit? Selling price minus variable cost per unit. If volume doubles, what happens to total fixed cost and fixed cost per unit? Total fixed cost stays the same within the relevant range, per-unit fixed cost halves.
+Q: Why does a business with high fixed costs gain so much from each sale above break-even?
+Model: Once fixed costs are covered, each extra sale adds its full contribution margin to profit, because no new fixed cost is incurred. A business with large fixed costs usually has a high contribution margin per unit, so profit climbs quickly above break-even. The same structure makes losses deepen quickly below it.
+Why: Above break-even, contribution margin flows straight to profit.

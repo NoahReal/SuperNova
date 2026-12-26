@@ -1,105 +1,84 @@
 ---
 id: tier-2-core-mechanics-1
-title: Consideration, Acceptance and Negligence test
+title: Core mechanics: consideration, acceptance, negligence, employers and companies
 unit: tier-2-core-mechanics
 visuals: cmap:Consideration ; Acceptance ; Negligence test ; Vicarious liability ; Limited liability ; Remedies | links
 photo_from: pre-course-business-law/tier-2-core-mechanics-1
+sources: Bazley v Curry, Wikipedia => https://en.wikipedia.org/wiki/Bazley_v_Curry ;; Limited liability, Wikipedia => https://en.wikipedia.org/wiki/Limited_liability ;; Vicarious liability, Wikipedia => https://en.wikipedia.org/wiki/Vicarious_liability ;; Counteroffer, Wikipedia => https://en.wikipedia.org/wiki/Counteroffer
 ---
 
 ## Why it matters
 
-In this lesson: Consideration, Acceptance, Negligence test, Vicarious liability, Limited liability and Remedies.
+In this lesson: consideration, acceptance and counter-offers, the negligence test, vicarious liability, limited liability and remedies.
 
-Consideration problems recur. Offer and acceptance analysis.
+These mechanics answer the practical questions a business owner faces: is this deal binding, am I responsible for what my staff do, and how much can I personally lose if the company fails? They come up in almost every exam question too.
 
 ## The basic idea
 
-Why is a promise to give a gift not enforceable as a contract? There is no consideration (bargained-for exchange) from the recipient.
+Each mechanic is a simple rule with a common trap.
 
-When is a counteroffer made? When the reply changes terms, rejecting the original offer and making a new one.
+A promise to give a gift is not enforceable because there is no **consideration**, no bargained-for exchange from the recipient. A reply that changes the terms is a **counter-offer**: it rejects the original offer and makes a new one, so the first offer can no longer be accepted. **Negligence** has four steps: duty of care, breach of the standard of care, causation and damage, and you must also check that the harm was not too remote.
 
-What are the elements of negligence? Duty of care, breach of standard, causation and damage.
-
-Why can an employer be liable for an employee's tort? Wrongs committed in the course of employment are attributed to the employer.
-
-What does incorporation do for shareholders? It creates a separate legal person, limiting shareholders' loss to their investment.
-
-What is the usual aim of damages in contract? To put the innocent party in the position they would have been in had the contract been performed.
+Under **vicarious liability**, wrongs an employee commits in the course of employment are attributed to the employer, who controls the risk and can insure against it. Incorporation creates a separate legal person, giving shareholders **limited liability**: they can lose what they invested but are not usually personally liable for the company's debts, though directors can be liable in some cases. Contract **damages** aim to put the innocent party where they would have been if the contract had been performed, not to punish the party in breach.
 
 ## How it works
 
-Consideration: Consideration problems recur.
-
-Acceptance: Offer and acceptance analysis.
-
-Negligence test: Standard four-step analysis.
-
-Vicarious liability: Employment and agency questions.
-
-Limited liability: Corporate law builds on it.
-
-Remedies: Remedies questions test this principle.
+Example: Bazley v Curry (1999). The Children's Foundation ran residential care homes in British Columbia for emotionally troubled children. It hired Leslie Curry, who, it later emerged, sexually abused a child in its care. The foundation had checked him and did not know. The victim, Patrick Bazley, sued the foundation. The Supreme Court of Canada held the employer vicariously liable. The test was whether the employer's enterprise significantly increased the risk of the wrong: the job gave Curry power, intimacy and time alone with vulnerable children, so the wrong was closely connected to the work. The court said placing the cost on the employer was fair and encouraged prevention.
 
 ## Watch out for
 
-Consideration: Thinking any promise is binding.
-
-Acceptance: Treating changes as acceptance.
-
-Negligence test: Skipping causation or remoteness.
-
-Vicarious liability: Ignoring the scope of employment.
-
-Limited liability: Believing owners are never personally liable.
-
-Remedies: Awarding punishment.
+Limited liability does not mean owners are never personally liable. Directors can be personally liable for unpaid employee wages and certain taxes, and owners who personally guarantee a bank loan, as many small-business owners must, are on the hook for it.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: Why is a promise to give a gift not enforceable as a contract?
-A: There is no consideration (bargained-for exchange) from the recipient.
-Choices: When the reply changes terms, rejecting the original offer and making a new one. ; It creates a separate legal person, limiting shareholders' loss to their investment.
-Why: Consideration problems recur. Thinking any promise is binding.
+A: There is no consideration from the recipient
+Also: no consideration ; no bargained-for exchange
+Choices: It isn't notarized ; Gifts are taxed ; It was made in private
+Why: The recipient gives nothing in exchange.
 
-Type: recall
-Q: When is a counteroffer made?
-A: When the reply changes terms, rejecting the original offer and making a new one.
-Choices: To put the innocent party in the position they would have been in had the contract been performed. ; It creates a separate legal person, limiting shareholders' loss to their investment.
-Why: Offer and acceptance analysis. Treating changes as acceptance.
+Type: short
+Q: What happens to the original offer when a counter-offer is made?
+A: It is rejected and can no longer be accepted
+Also: it ends ; it is destroyed
+Choices: It stays open alongside the new one ; It becomes binding automatically ; It goes to a judge
+Why: Treating changes as acceptance is a classic error.
 
-Type: recall
-Q: What are the elements of negligence?
-A: Duty of care, breach of standard, causation and damage.
-Choices: It creates a separate legal person, limiting shareholders' loss to their investment. ; To put the innocent party in the position they would have been in had the contract been performed.
-Why: Standard four-step analysis. Skipping causation or remoteness.
+Type: order
+Q: Put the elements of negligence in the order you analyze them.
+Items: Duty of care ; Breach of the standard ; Causation ; Damage
+Why: Check remoteness after causation as well.
 
-Type: recall
-Q: Why can an employer be liable for an employee's tort?
-A: Wrongs committed in the course of employment are attributed to the employer.
-Choices: Duty of care, breach of standard, causation and damage. ; There is no consideration (bargained-for exchange) from the recipient.
-Why: Employment and agency questions. Ignoring the scope of employment.
+Type: short
+Q: What test did the court use in Bazley v Curry?
+A: Whether the employer's enterprise significantly increased the risk of the wrong
+Also: significant increase in risk ; close connection to the job
+Choices: Whether the employer intended harm ; Whether the employee was paid ; Whether the act happened on a weekday
+Why: The job gave the employee power and time alone with children.
 
-Type: recall
-Q: What does incorporation do for shareholders?
-A: It creates a separate legal person, limiting shareholders' loss to their investment.
-Choices: To put the innocent party in the position they would have been in had the contract been performed. ; Duty of care, breach of standard, causation and damage.
-Why: Corporate law builds on it. Believing owners are never personally liable.
+Type: short
+Q: What does limited liability protect shareholders from?
+A: Personal liability for the company's debts beyond their investment
+Also: losing more than they invested
+Choices: Paying any taxes ; Losing their investment ; Being sued for their own fraud
+Why: They can still lose what they put in.
 
-Type: recall
-Q: What is the usual aim of damages in contract?
-A: To put the innocent party in the position they would have been in had the contract been performed.
-Choices: It creates a separate legal person, limiting shareholders' loss to their investment. ; Wrongs committed in the course of employment are attributed to the employer.
-Why: Remedies questions test this principle. Awarding punishment.
+Type: short
+Q: When might a company owner be personally liable for a company loan?
+A: When they personally guaranteed it
+Also: personal guarantee
+Choices: Never ; Only if the company made a profit ; When the loan is under $1,000
+Why: Banks often require guarantees from small-business owners.
+
+Type: short
+Q: What is the usual aim of contract damages?
+A: To put the innocent party where performance would have left them
+Also: expectation damages ; compensation
+Choices: To punish the breaching party ; To return both sides to before the deal in all cases ; To pay the court's costs
+Why: Punishment is not the aim of contract damages.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Consideration, Acceptance, Negligence test, Vicarious liability).
-Model: Why is a promise to give a gift not enforceable as a contract? There is no consideration (bargained-for exchange) from the recipient. When is a counteroffer made? When the reply changes terms, rejecting the original offer and making a new one. What are the elements of negligence? Duty of care, breach of standard, causation and damage.
-
-Type: explain
-Q: Compare Consideration and Acceptance. What is each one, and what is the key difference between them?
-Model: Why is a promise to give a gift not enforceable as a contract? There is no consideration (bargained-for exchange) from the recipient. When is a counteroffer made? When the reply changes terms, rejecting the original offer and making a new one.
-
-Type: explain
-Q: Compare Negligence test and Vicarious liability. What is each one, and what is the key difference between them?
-Model: What are the elements of negligence? Duty of care, breach of standard, causation and damage. Why can an employer be liable for an employee's tort? Wrongs committed in the course of employment are attributed to the employer.
+Q: Why did the Supreme Court think it fair to hold the employer liable in Bazley v Curry even though it had not been careless?
+Model: The employer created and profited from an enterprise that put staff in positions of power and intimacy over vulnerable children, which significantly increased the risk of abuse. Placing the cost on the employer compensates victims fairly and gives organizations a strong reason to take precautions.
+Why: Vicarious liability rests on risk and fairness, not fault.

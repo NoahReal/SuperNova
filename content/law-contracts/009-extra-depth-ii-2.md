@@ -1,127 +1,86 @@
 ---
 id: extra-depth-ii-2
-title: Restraint of trade, Liquidated damages and Penalty clause
+title: Clauses that limit trade and damages, and the building blocks of negligence
 unit: extra-depth-ii
 visuals: photo:Duty of care | links
 builds_on: extra-depth-ii-1
+sources: Mustapha v Culligan of Canada Ltd, Wikipedia => https://en.wikipedia.org/wiki/Mustapha_v_Culligan_of_Canada_Ltd ;; Restraint of trade, Wikipedia => https://en.wikipedia.org/wiki/Restraint_of_trade ;; Penalty clause, Wikipedia => https://en.wikipedia.org/wiki/Penalty_clause ;; Contributory negligence, Wikipedia => https://en.wikipedia.org/wiki/Contributory_negligence
 ---
 
 ## Why it matters
 
-In this lesson: Restraint of trade, Liquidated damages, Penalty clause, Tort, Duty of care, Causation, Remoteness and Contributory negligence.
+In this lesson: restraint of trade, liquidated damages, penalty clauses, tort, duty of care, causation, remoteness and contributory negligence.
+
+These rules decide whether your employment contract can stop you working for a competitor, whether a late-delivery fee is legal, and how much you can recover if someone's carelessness hurts you. They balance freedom of contract against fairness.
 
 ## The basic idea
 
-When is a non-compete enforceable? When reasonable in time, area and scope.
+Courts police contract clauses that go too far, and they limit negligence claims so liability does not stretch forever.
 
-What is a liquidated damages clause? A pre-agreed sum payable on breach.
+A **restraint of trade** clause, such as a non-compete, is enforceable only when it is reasonable in time, area and scope and protects a legitimate interest like trade secrets or clients. A **liquidated damages** clause, a pre-agreed sum payable on breach, is valid if it is a genuine estimate of loss. A **penalty clause**, meant to punish or scare rather than compensate, is unenforceable.
 
-Why are penalty clauses unenforceable? They punish rather than compensate.
-
-What is the neighbour principle? You owe a duty to those foreseeably affected by your actions.
-
-What shows a duty of care? Foreseeability and proximity.
-
-What is the but-for test? Would the harm have occurred but for the defendant's act?
-
-What limits liability for consequences? Only foreseeable kinds of harm are recoverable.
-
-What is contributory negligence? The plaintiff's own fault reduces damages.
+In **tort**, the neighbour principle from *Donoghue v Stevenson* (1932) says you owe a duty to people foreseeably affected by your actions. A **duty of care** needs foreseeability and proximity, a close enough relationship, and courts add policy concerns. **Causation** uses the but-for test: would the harm have happened but for the defendant's act? **Remoteness** then caps liability to foreseeable kinds of harm. **Contributory negligence** reduces, but does not usually bar, damages when the plaintiff was partly at fault; fault is apportioned by percentage.
 
 ## How it works
 
-Restraint of trade: Courts protect legitimate interests.
-
-Liquidated damages: It must be a genuine estimate.
-
-Penalty clause: Courts review them.
-
-Tort: Donoghue v Stevenson established it.
-
-Duty of care: Courts add policy.
-
-Causation: It tests cause in fact.
-
-Remoteness: It caps responsibility.
-
-Contributory negligence: Fault is apportioned.
+Example: Mustapha v Culligan (2008). In 2001, Waddah Mustapha, a Windsor, Ontario hairstylist, was replacing an empty water jug from Culligan when he saw a dead fly, and part of another, in the new bottle. He developed a serious anxiety disorder and phobia and could not run his business. A trial judge awarded him over $340,000. The Supreme Court of Canada agreed that Culligan owed him a duty of care, breached it and caused his illness. But it ruled the damage was too remote: a person of ordinary fortitude would not suffer such a severe reaction, so the harm was not reasonably foreseeable. He received nothing.
 
 ## Watch out for
 
-Restraint of trade: Enforcing any clause.
-
-Liquidated damages: Treating it as a penalty.
-
-Penalty clause: Enforcing as written.
-
-Tort: Applying it to everyone.
-
-Duty of care: Skipping proximity.
-
-Causation: Using only foreseeability.
-
-Remoteness: Recovering all loss.
-
-Contributory negligence: Barring all recovery.
+Causation and remoteness are different tests. Causation asks whether the defendant's act actually caused the harm, as a matter of fact. Remoteness asks whether that kind of harm was foreseeable enough to make the defendant pay. Mustapha passed the first and failed the second.
 
 ## Questions
 
-Type: recall
-Q: When is a non-compete enforceable?
-A: When reasonable in time, area and scope.
-Choices: Only foreseeable kinds of harm are recoverable. ; When it is fundamental and shared or known to the other party.
-Why: Courts protect legitimate interests. Enforcing any clause.
-
 Type: short
-Q: What is a liquidated damages clause?
-A: A pre-agreed sum payable on breach.
-Choices: They punish rather than compensate. ; Brand identifiers that distinguish goods.
-Why: It must be a genuine estimate. Treating it as a penalty.
+Q: When is a non-compete clause enforceable?
+A: When it is reasonable in time, area and scope
+Also: when reasonable ; when it protects a legitimate interest
+Choices: Always, once signed ; Never ; Only if it lasts at least ten years
+Why: Courts protect legitimate interests, not competition itself.
 
 Type: short
 Q: Why are penalty clauses unenforceable?
-A: They punish rather than compensate.
-Choices: A false statement harming reputation. ; Original expression, not ideas.
-Why: Courts review them. Enforcing as written.
-
-Type: recall
-Q: What is the neighbour principle?
-A: You owe a duty to those foreseeably affected by your actions.
-Choices: The strongest form of ownership of land. ; Limits using outside evidence to contradict a written contract.
-Why: Donoghue v Stevenson established it. Applying it to everyone.
+A: They punish rather than compensate
+Also: they aim to punish ; they are not a genuine estimate
+Choices: They are too small ; They are written in Latin ; They benefit the buyer
+Why: Contract damages are meant to compensate.
 
 Type: short
-Q: What shows a duty of care?
-A: Foreseeability and proximity.
-Choices: Original expression, not ideas. ; Unauthorized entry onto land.
-Why: Courts add policy. Skipping proximity.
-
-Type: recall
-Q: What is the but-for test?
-A: Would the harm have occurred but for the defendant's act?
-Choices: Resolving a dispute by a private neutral decision maker. ; Limits using outside evidence to contradict a written contract.
-Why: It tests cause in fact. Using only foreseeability.
-
-Type: recall
-Q: What limits liability for consequences?
-A: Only foreseeable kinds of harm are recoverable.
-Choices: A holding of property by one person for another's benefit. ; Limits using outside evidence to contradict a written contract.
-Why: It caps responsibility. Recovering all loss.
+Q: What two things show a duty of care?
+A: Foreseeability and proximity
+Also: foreseeable harm and a close relationship
+Choices: A contract and a witness ; Intent and motive ; Payment and delivery
+Why: Courts may also consider policy reasons.
 
 Type: short
-Q: What is contributory negligence?
-A: The plaintiff's own fault reduces damages.
-Choices: A pre-agreed sum payable on breach. ; They punish rather than compensate.
-Why: Fault is apportioned. Barring all recovery.
+Q: What does the but-for test ask?
+A: Would the harm have happened but for the defendant's act?
+Also: but for the act, would harm have occurred
+Choices: Was the harm foreseeable? ; Did the defendant intend harm? ; Was there a contract?
+Why: It tests factual cause.
+
+Type: short
+Q: What did Mustapha find in his water bottle?
+A: Dead flies
+Also: a dead fly ; flies
+Choices: A snail ; A mouse ; Broken glass
+Why: The snail was in Donoghue's ginger beer.
+
+Type: short
+Q: Why did Mustapha receive no damages?
+A: His harm was too remote, not reasonably foreseeable
+Also: remoteness ; not foreseeable
+Choices: There was no duty of care ; He sued too late ; Culligan wasn't careless
+Why: A person of ordinary fortitude would not have reacted so severely.
+
+Type: short
+Q: What is the usual effect of contributory negligence today?
+A: It reduces the plaintiff's damages
+Also: apportions fault ; reduces damages
+Choices: It bars all recovery ; It doubles the damages ; It shifts all blame to the plaintiff
+Why: Fault is split by percentage between the parties.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Restraint of trade, Liquidated damages, Penalty clause, Tort).
-Model: When is a non-compete enforceable? When reasonable in time, area and scope. What is a liquidated damages clause? A pre-agreed sum payable on breach. Why are penalty clauses unenforceable? They punish rather than compensate.
-
-Type: explain
-Q: Compare Restraint of trade and Liquidated damages. What is each one, and what is the key difference between them?
-Model: When is a non-compete enforceable? When reasonable in time, area and scope. What is a liquidated damages clause? A pre-agreed sum payable on breach.
-
-Type: explain
-Q: Compare Penalty clause and Tort. What is each one, and what is the key difference between them?
-Model: Why are penalty clauses unenforceable? They punish rather than compensate. What is the neighbour principle? You owe a duty to those foreseeably affected by your actions.
+Q: How did the Supreme Court separate causation from remoteness in Mustapha v Culligan?
+Model: The court accepted that seeing the flies actually caused Mustapha's illness, so causation was proven. But it held that such a severe psychiatric reaction was not a reasonably foreseeable result for a person of ordinary fortitude, so the damage was too remote for Culligan to be liable.
+Why: Passing one test does not guarantee passing the other.

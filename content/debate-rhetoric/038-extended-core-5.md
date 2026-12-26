@@ -1,125 +1,82 @@
 ---
 id: extended-core-5
-title: Quotation, Evidence quality and Counterargument
+title: Quotations, evidence and the rhetorical situation
 unit: extended-core
 visuals: photo:Analogy | links
 builds_on: extended-core-4
 photo_from: pre-course-writing-rhetoric/extended-core-5
+sources: Rhetorical situation, Wikipedia => https://en.wikipedia.org/wiki/Rhetorical_situation ;; We choose to go to the Moon, Wikipedia => https://en.wikipedia.org/wiki/We_choose_to_go_to_the_Moon ;; Mixed metaphor, Wikipedia => https://en.wikipedia.org/wiki/Mixed_metaphor
 ---
 
 ## Why it matters
 
-In this lesson: Quotation, Evidence quality, Counterargument, Rebuttal, Rhetorical situation, Metaphor, Analogy and Repetition.
+In this lesson: when to quote, evidence quality, counterargument and rebuttal, the rhetorical situation, metaphor, analogy and repetition.
 
-Short quotes work best. Weak evidence weakens claims.
+Strong writing borrows wisely and answers its critics. Knowing when to quote, how to judge evidence and how to read the situation you are writing in turns a list of facts into an argument people take seriously. The same tools let you analyze anyone else's persuasion.
 
 ## The basic idea
 
-When should you quote? When exact wording matters or is striking.
+Quote when the exact wording matters: a striking phrase, a legal definition, a claim you are about to challenge. Otherwise paraphrase. Keep quotes short, and never let a long block do your thinking for you.
 
-What makes evidence strong? Relevant, credible, current and sufficient.
+Strong evidence is **relevant** (it proves this point), **credible** (from a reliable source), **current** (recent enough to still be true) and **sufficient** (enough of it to carry the claim). One anecdote is an illustration, not proof.
 
-Why address counterarguments? It shows fairness and strengthens your case.
+A **counterargument** is the best objection to your position; a **rebuttal** is your reply showing why it fails or matters less. Leaving out the counterargument looks either unaware or evasive.
 
-What is a rebuttal? A response showing why a counterargument fails or matters less.
-
-What are elements of the rhetorical situation? Writer, audience, purpose, context and message.
-
-What is a metaphor? A figure of speech comparing two things as the same.
-
-How does an analogy persuade? By showing similarity between a familiar and unfamiliar idea.
-
-How can repetition work? It emphasizes key points and builds rhythm.
+The **rhetorical situation**, a term from the scholar Lloyd Bitzer's 1968 essay, is the full setting of any message: writer, audience, purpose, context and the message itself. Every choice, from word choice to evidence, should fit it. Figures of speech then do the persuading: a **metaphor** presents one thing as another, an **analogy** explains the unfamiliar through the familiar, and **repetition** drives home key points.
 
 ## How it works
 
-Quotation: Short quotes work best.
-
-Evidence quality: Weak evidence weakens claims.
-
-Counterargument: It answers objections.
-
-Rebuttal: It completes the argument.
-
-Rhetorical situation: It frames every choice.
-
-Metaphor: It makes ideas vivid.
-
-Analogy: It aids understanding.
+Example: On September 12, 1962, President John F. Kennedy spoke to a crowd of about 40,000 at Rice University in Houston. The situation: the Cold War, the Soviet Union ahead in space, and taxpayers asked to fund an expensive program. His purpose was to justify going to the Moon before 1970. He used repetition, "We choose to go to the Moon... We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard." He met the counterargument head-on by asking why the Moon, and why now, then rebutted it by tying the goal to national ambition. He compressed 50,000 years of human history into a 50-year analogy, in which the printing press came "this year," electric lights and airplanes arrived "last month," and reaching the stars would happen "before midnight tonight." Every device fit the audience and the moment. Apollo 11 landed in July 1969.
 
 ## Watch out for
 
-Quotation: Quoting long blocks.
-
-Evidence quality: Using anecdotes as proof.
-
-Counterargument: Ignoring opposing views.
-
-Rebuttal: Dismissing without reason.
-
-Rhetorical situation: Focusing only on content.
-
-Metaphor: Mixing metaphors.
-
-Analogy: Overextending the comparison.
+Mixed metaphors undermine you: "We'll burn that bridge when we come to it" or "this plan will open a can of worms that snowballs." Pick one image and stick with it. And do not overextend analogies. An analogy explains; it does not prove. If your opponent can find one key difference between the two things you compared, the comparison collapses.
 
 ## Questions
 
-Type: recall
-Q: When should you quote?
-A: When exact wording matters or is striking.
-Choices: Show key visuals and short points, not full paragraphs. ; Its is possessive, it's means it is.
-Why: Short quotes work best. Quoting long blocks.
+Type: short
+Q: When is quoting better than paraphrasing?
+A: When the exact wording matters
+Also: when wording is striking ; when the words themselves are the point
+Choices: Whenever a source is long ; When you have no time to paraphrase ; When the source is a website
+Why: Quote for precise or memorable words; paraphrase everything else.
 
 Type: short
-Q: What makes evidence strong?
-A: Relevant, credible, current and sufficient.
-Choices: Verbs match their subjects in number. ; Through stereotypes or loaded terms.
-Why: Weak evidence weakens claims. Using anecdotes as proof.
+Q: Which of these is not one of the four tests of strong evidence?
+A: Dramatic
+Also: emotional
+Choices: Relevant ; Credible ; Sufficient
+Why: Strong evidence is relevant, credible, current and sufficient.
 
-Type: recall
-Q: Why address counterarguments?
-A: It shows fairness and strengthens your case.
-Choices: Hook the reader, give context and state the thesis. ; When exact wording matters or is striking.
-Why: It answers objections. Ignoring opposing views.
-
-Type: recall
+Type: short
 Q: What is a rebuttal?
-A: A response showing why a counterargument fails or matters less.
-Choices: Condenses the key findings and recommendations at the start. ; A figure of speech comparing two things as the same.
-Why: It completes the argument. Dismissing without reason.
+A: A reply showing why a counterargument fails or matters less
+Also: an answer to an objection
+Choices: The best objection to your thesis ; A summary of your main points ; A quotation from an expert
+Why: The counterargument raises the objection; the rebuttal answers it.
 
 Type: short
-Q: What are elements of the rhetorical situation?
-A: Writer, audience, purpose, context and message.
-Choices: Read the piece aloud. ; Relevant, credible, current and sufficient.
-Why: It frames every choice. Focusing only on content.
+Q: Which scholar introduced the term "rhetorical situation" in 1968?
+A: Lloyd Bitzer
+Also: Bitzer
+Choices: Kenneth Burke ; Aristotle ; Marshall McLuhan
+Why: Bitzer described how every message responds to a specific situation.
 
-Type: recall
-Q: What is a metaphor?
-A: A figure of speech comparing two things as the same.
-Choices: Use concrete detail rather than stating conclusions. ; A clear claim that the whole piece argues for.
-Why: It makes ideas vivid. Mixing metaphors.
+Type: short
+Q: At which university did Kennedy give his 1962 "We choose to go to the Moon" speech?
+A: Rice University
+Also: Rice
+Choices: Harvard University ; MIT ; University of Texas
+Why: He spoke in Houston, home of NASA's new crewed spaceflight centre.
 
-Type: recall
-Q: How does an analogy persuade?
-A: By showing similarity between a familiar and unfamiliar idea.
-Choices: It credits ideas and lets readers check evidence. ; A fact can be checked, an opinion reflects a view.
-Why: It aids understanding. Overextending the comparison.
-
-Type: recall
-Q: How can repetition work?
-A: It emphasizes key points and builds rhythm.
-Choices: State a claim, give evidence, then explain its meaning. ; Show key visuals and short points, not full paragraphs.
+Type: short
+Q: "We'll cross that bridge when it rains." What problem does this sentence show?
+A: A mixed metaphor
+Also: mixed metaphor
+Choices: A simile ; An analogy ; Hyperbole
+Why: It blends two unrelated images, which confuses the reader.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Quotation, Evidence quality, Counterargument, Rebuttal).
-Model: When should you quote? When exact wording matters or is striking. What makes evidence strong? Relevant, credible, current and sufficient. Why address counterarguments? It shows fairness and strengthens your case.
-
-Type: explain
-Q: Compare Quotation and Evidence quality. What is each one, and what is the key difference between them?
-Model: When should you quote? When exact wording matters or is striking. What makes evidence strong? Relevant, credible, current and sufficient.
-
-Type: explain
-Q: Compare Counterargument and Rebuttal. What is each one, and what is the key difference between them?
-Model: Why address counterarguments? It shows fairness and strengthens your case. What is a rebuttal? A response showing why a counterargument fails or matters less.
+Q: How did Kennedy's Rice speech fit its rhetorical situation?
+Model: Facing a Cold War audience worried about the Soviet lead in space and the cost of a Moon program, Kennedy framed the goal as a proud national challenge chosen "because it is hard." Repetition and a vivid history analogy made the case memorable, and answering "why the Moon?" directly met the doubts his audience held.
+Why: Effective persuasion matches its devices to the audience, purpose and moment.

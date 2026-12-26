@@ -1,89 +1,89 @@
 ---
 id: music-artists-8
-title: Warhol to Ai Weiwei - Pop and contemporary art
+title: Streaming-era stars - Adele to Taylor Swift
 unit: music-artists
 visuals: cmap:Adele ; Justin Bieber ; Drake ; The Weeknd ; Bruno Mars ; Ed Sheeran ; Kendrick Lamar ; Taylor Swift | links
 builds_on: music-artists-7
 sources: Andy Warhol, Wikipedia => https://en.wikipedia.org/wiki/Andy_Warhol ;; Jean-Michel Basquiat, Wikipedia => https://en.wikipedia.org/wiki/Jean-Michel_Basquiat ;; Love Is in the Bin, Wikipedia => https://en.wikipedia.org/wiki/Love_Is_in_the_Bin ;; Yayoi Kusama, Wikipedia => https://en.wikipedia.org/wiki/Yayoi_Kusama
+sources: The Eras era ends, NPR => https://www.npr.org/2024/12/09/nx-s1-5222234/taylor-swift-eras-tour-record-sales ;; Kendrick Lamar, Wikipedia => https://en.wikipedia.org/wiki/Kendrick_Lamar ;; 21 (Adele album), Wikipedia => https://en.wikipedia.org/wiki/21_(Adele_album) ;; Blinding Lights, Wikipedia => https://en.wikipedia.org/wiki/Blinding_Lights
 ---
 
 ## Why it matters
 
-In this lesson: Andy Warhol, Roy Lichtenstein, Jean-Michel Basquiat, Yayoi Kusama, David Hockney, Banksy and Ai Weiwei.
+In this lesson: Adele, Justin Bieber, Drake, the Weeknd, Bruno Mars, Ed Sheeran, Kendrick Lamar and Taylor Swift.
 
-These are the artists whose work shows up in news headlines about record sales, protest and art pranks. Learning them helps you follow debates about money, fame and politics in today's art world.
+These are the stars of the streaming age, when songs are counted in billions of plays. Three of them are Canadian, and one ran the most lucrative concert tour in history, finishing in Vancouver in December 2024.
 
 ## The basic idea
 
-Since the 1960s, the most famous artists have often been as interested in fame, mass media and politics as in paint.
+Since about 2010, hits have been made by streams, social media and live tours more than by CD sales.
 
-**Andy Warhol** (1928 to 1987) turned soup cans, Coca-Cola bottles and Marilyn Monroe into silkscreen prints made in his studio, the Factory. He is linked with the line that everyone will be famous for 15 minutes. **Roy Lichtenstein** (1923 to 1997) blew up comic-strip panels, painting the printing dots by hand, as in *Whaam!* (1963).
+**Adele** (born 1988), from London, released *21* in 2011, with "Rolling in the Deep" and "Someone Like You"; it became the best-selling album of the 2010s worldwide. Her album *25* (2015) followed.
 
-**Jean-Michel Basquiat** (1960 to 1988) started as a graffiti writer in New York and became a star painter with raw, crowded canvases full of words and crowns. He died at 27.
+Three Canadians broke through. **Justin Bieber** (born 1994), from Stratford, Ontario, was discovered through YouTube videos by the manager Scooter Braun in 2008. **Drake** (born 1986), from Toronto, first known as an actor on *Degrassi: The Next Generation*, became one of the most-streamed artists in the world. **The Weeknd** (Abel Tesfaye, born 1990), also from Toronto, released "Blinding Lights" in 2019; in 2021 Billboard ranked it the top song in the history of the Hot 100.
 
-**Yayoi Kusama** (born 1929, Japan) is known for polka dots, pumpkins and *Infinity Mirror Rooms*. **David Hockney** (born 1937, England) painted Los Angeles swimming pools, as in *A Bigger Splash* (1967), and later made art on an iPad.
+**Bruno Mars** (born 1985), from Hawaii, sang on Mark Ronson's "Uptown Funk" (2014). **Ed Sheeran** (born 1991), from England, wrote "Shape of You" (2017), one of the most-streamed songs ever on Spotify. **Kendrick Lamar** (born 1987), from Compton, California, won the 2018 Pulitzer Prize for Music for *DAMN.*, the first winner outside classical music and jazz.
 
-**Banksy**, an anonymous British street artist, sprays political stencils on walls. **Ai Weiwei** (born 1957, China) makes installations about freedom and human rights; he was detained by Chinese authorities for 81 days in 2011.
+**Taylor Swift** (born 1989) moved from country to pop and re-recorded her early albums to own her masters.
 
 ## How it works
 
-Many of these artists blurred art and business. Warhol said that being good in business was the most fascinating kind of art. Banksy uses surprise and the news cycle as part of the work.
+Streaming pays per play, so long careers and huge catalogues earn steadily, but most income for big stars now comes from touring and merchandise. Stadium tours have become the main business.
 
-Example: On October 5, 2018, Banksy's *Girl with Balloon* sold at Sotheby's in London for about 1.04 million pounds. Seconds after the hammer fell, a shredder hidden in the frame sliced the lower half of the canvas into strips. Banksy renamed it *Love Is in the Bin*. The buyer kept it, and in 2021 the same work sold again at Sotheby's for about 18.6 million pounds. The prank meant to mock the art market ended up making the work far more valuable.
+Example: Taylor Swift's Eras Tour began in Glendale, Arizona, in March 2023 and ended in Vancouver in December 2024. Across 149 shows, it sold about 10.2 million tickets and grossed about 2.08 billion US dollars, according to figures reported by NPR. That works out to roughly 204 dollars per ticket on average: 2.08 billion divided by 10.2 million. It was the first tour to pass 2 billion dollars, more than double the previous record, set by Elton John's farewell tour. Each show ran about three and a half hours, with songs from each of her "eras."
 
 ## Watch out for
 
-Lichtenstein's dots are not printed. He painted them by hand, often using stencils, to imitate cheap comic printing. The point is that a mechanical look took careful hand work.
-
-And Basquiat was not "just" a street artist. He had trained himself widely in art history and anatomy, and he showed in top galleries from 1981.
+"Most-streamed" records change often and depend on the platform and the date. A song or artist at the top of Spotify in one year can be passed the next. When you see such a claim, check which service it counts and when.
 
 ## Questions
 
 Type: short
-Q: What was the name of Andy Warhol's New York studio?
-A: The Factory
-Also: Factory
-Choices: The Studio ; The Warehouse ; The Workshop
-Why: The Factory produced silkscreens like an assembly line.
+Q: Which Adele album was the best-selling album of the 2010s?
+A: 21
+Choices: 19 ; 25 ; 30
+Why: 21 (2011) included "Rolling in the Deep" and "Someone Like You."
 
 Type: short
-Q: Lichtenstein's Whaam! is based on what kind of source?
-A: A comic strip
-Also: comic book ; comics
-Choices: A newspaper photo ; A soup advertisement ; A film poster
-Why: Lichtenstein enlarged comic panels and painted their printing dots by hand.
+Q: Justin Bieber comes from which Ontario town?
+A: Stratford
+Choices: London ; Barrie ; Kitchener
+Why: Bieber posted YouTube videos from Stratford before being signed.
 
 Type: short
-Q: In which city did Jean-Michel Basquiat start as a graffiti writer?
-A: New York
-Also: New York City
-Choices: Los Angeles ; London ; Paris
-Why: Basquiat sprayed poetic tags in lower Manhattan before showing in galleries.
+Q: Drake first became known as an actor on which TV show?
+A: Degrassi: The Next Generation
+Also: Degrassi
+Choices: Instant Star ; Kim's Convenience ; Schitt's Creek
+Why: He played Jimmy Brooks on Degrassi before his music career.
 
 Type: short
-Q: Which artist is famous for polka dots and Infinity Mirror Rooms?
-A: Yayoi Kusama
-Also: Kusama
-Choices: David Hockney ; Ai Weiwei ; Roy Lichtenstein
-Why: Kusama has used dots and mirrored rooms since the 1960s.
+Q: Which song did Billboard rank the top Hot 100 hit of all time in 2021?
+A: Blinding Lights
+Choices: Shape of You ; Uptown Funk ; Rolling in the Deep
+Why: The Weeknd's song spent a record time in the top 10.
 
 Type: short
-Q: A Bigger Splash shows a swimming pool in which region?
-A: Southern California
-Also: California ; Los Angeles
-Choices: Southern France ; Florida ; Yorkshire
-Why: Hockney moved to Los Angeles in the 1960s and painted its pools.
+Q: Kendrick Lamar won a Pulitzer Prize for which album?
+A: DAMN.
+Also: DAMN ; Damn
+Choices: To Pimp a Butterfly ; good kid, m.A.A.d city ; GNX
+Why: DAMN. won the 2018 Pulitzer Prize for Music.
 
 Type: short
-Q: What happened to Girl with Balloon at auction in 2018?
-A: It shredded itself
-Also: it was shredded ; a hidden shredder cut it
-Choices: It was stolen ; It was revealed as a fake ; It was set on fire
-Why: A shredder hidden in the frame cut half the canvas after the sale.
+Q: In which city did the Eras Tour end?
+A: Vancouver
+Choices: Toronto ; Los Angeles ; London
+Why: The final shows were in Vancouver in December 2024.
 
 Type: short
-Q: For how many days was Ai Weiwei detained in 2011?
-A: 81
-Also: 81 days ; eighty-one
-Choices: 10 ; 30 ; 365
-Why: He was held without charge for 81 days, which drew world attention.
+Q: About how much did the Eras Tour gross?
+A: About 2.08 billion US dollars
+Also: $2 billion ; 2 billion ; 2.08 billion
+Choices: About 500 million US dollars ; About 1 billion US dollars ; About 5 billion US dollars
+Why: It was the first tour to pass 2 billion dollars.
+
+Type: explain
+Q: Why do today's biggest music stars earn more from touring than from recordings?
+Model: Streaming pays only a fraction of a cent per play, so even billions of streams bring in less than ticket sales did for CDs. A stadium tour sells millions of tickets at high prices, plus merchandise, so the live show is where most of the money is.
+Why: Streaming changed where the money in music comes from.

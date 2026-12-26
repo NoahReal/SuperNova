@@ -1,144 +1,90 @@
 ---
 id: causes-turning-points-7
-title: Imperialism motives, Interwar economy and Lend-Lease
+title: Imperialism, hyperinflation, Lend-Lease and other turning points
 unit: causes-turning-points
 visuals: photo:Normandy landings | map:Portugal ; Canada ; Spain | links
 builds_on: causes-turning-points-6
+sources: Hyperinflation in the Weimar Republic, Wikipedia => https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic ;; Lend-Lease, Wikipedia => https://en.wikipedia.org/wiki/Lend-Lease ;; Treaty of Tordesillas, Wikipedia => https://en.wikipedia.org/wiki/Treaty_of_Tordesillas ;; Women's suffrage in Canada, Wikipedia => https://en.wikipedia.org/wiki/Women%27s_suffrage_in_Canada
 ---
 
 ## Why it matters
 
-In this lesson: Imperialism motives, Interwar economy, Lend-Lease, D-Day (deep dive), Bretton Woods institutions, Decolonization wave, Treaty of Tordesillas (deep dive), Suffrage in Canada and Confederation of Canada.
+In this lesson: the motives for imperialism, the interwar economy, Lend-Lease, D-Day, the IMF and World Bank, decolonization, the Treaty of Tordesillas, suffrage in Canada and Confederation.
+
+These topics explain why empires grew and shrank, why money matters in politics, and how Canada got its vote and its federation. Several of them still shape the world economy and Canadian politics.
 
 ## The basic idea
 
-Why did European powers expand empires? Economic gain, strategic rivalry, national prestige and a belief in civilizing missions.
+European powers built empires for **economic gain**, since factories needed raw materials and markets; for **strategic rivalry**; for **national prestige**; and from a belief in a "civilizing mission" that ranked other peoples as inferior. Imperial rule cost colonized peoples enormously.
 
-Why did the Weimar Republic suffer hyperinflation? Printing money to pay war debts and reparations collapsed the mark in 1923.
-
-What was Lend-Lease? A US program supplying Allies with war materiel from 1941.
-
-What was D-Day? The Allied invasion of Normandy on 6 June 1944, opening the Western Front.
-
-What are the IMF and World Bank? Institutions created in 1944 to stabilize currencies and fund reconstruction and development.
-
-How did decolonization reshape the world after 1945? Dozens of colonies became independent, tripling the number of states.
-
-What did the Treaty of Tordesillas do? In 1494 it divided newly found lands between Spain and Portugal along a line in the Atlantic.
-
-When did Canadian women gain the federal vote? Most in 1918, with Indigenous people gaining it unconditionally in 1960.
-
-How did Canada become a country in 1867? The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
+Long before, in 1494, the **Treaty of Tordesillas**, following papal mediation, split newly found lands between Spain and Portugal along a line about 370 leagues west of the Cape Verde Islands. Land east of it went to Portugal, which is why Brazil speaks Portuguese. Other powers simply ignored the treaty.
 
 ## How it works
 
-Imperialism motives: Industrialization needed raw materials and markets.
+Example: Hyperinflation in Germany, 1923. Germany had paid for the First World War largely by borrowing and owed huge reparations. When it fell behind on payments, French and Belgian troops occupied the Ruhr, Germany's industrial heart, in January 1923. The government paid striking workers by printing money. A loaf of bread in Berlin cost about 250 marks in January 1923 and about 200 billion marks by November. One US dollar, worth about 4.2 marks in 1914, was worth 4.2 trillion marks. Prices were doubling every few days. Middle-class savings were wiped out, and many Germans lost faith in their democracy.
 
-Interwar economy: Occupation of the Ruhr cut output.
+During the Second World War, the US **Lend-Lease** program, from March 1941, supplied Britain, the USSR, China and other Allies with about $50 billion in weapons, food and fuel, making America "the arsenal of democracy" before it even entered the war. **D-Day**, on June 6, 1944, succeeded partly through deception plans that convinced Germany the main landing would come at Calais, and through Allied air power, though casualties were heavy on beaches like Omaha.
 
-Lend-Lease: America became the arsenal of democracy.
+At **Bretton Woods** in 1944 the Allies created the International Monetary Fund, to stabilize currencies, and the World Bank, to fund rebuilding and development. Their loans often come with conditions that draw criticism.
 
-D-Day (deep dive): Deception plans and air power helped the landings.
+**Decolonization** after 1945, driven by weakened European powers and nationalist movements, created dozens of new states; UN membership rose from 51 in 1945 to 193 today. Borders drawn by colonizers caused conflicts.
 
-Bretton Woods institutions: They lend to countries with conditions.
-
-Decolonization wave: Weakened European powers and nationalist movements drove it.
-
-Treaty of Tordesillas (deep dive): Papal mediation avoided conflict.
-
-Suffrage in Canada: Wartime service built support.
-
-Confederation of Canada: Fear of American expansion and railway needs drove union.
+In Canada, most women won the federal vote in 1918, helped by wartime service. Quebec women waited until 1940 for the provincial vote, and First Nations people gained the federal vote unconditionally in 1960. **Confederation** in 1867, under the British North America Act, united the Province of Canada, Nova Scotia and New Brunswick. Fear of American expansion after the Civil War, and the need for railways and markets, drove the union. PEI joined in 1873.
 
 ## Watch out for
 
-Imperialism motives: Imperial rule cost colonized peoples enormously.
-
-Interwar economy: Middle-class savings were wiped out.
-
-Lend-Lease: It tied Allied supply to US industrial capacity.
-
-D-Day (deep dive): Heavy casualties on beaches like Omaha.
-
-Bretton Woods institutions: Conditions often drew criticism.
-
-Decolonization wave: Borders drawn by colonizers caused conflicts.
-
-Treaty of Tordesillas (deep dive): Other powers ignored it, as Brazil became Portuguese.
-
-Suffrage in Canada: Quebec women waited until 1940 for provincial votes.
-
-Confederation of Canada: Provinces still debate the balance of powers.
+The Province of Canada became two provinces in 1867, Ontario and Quebec. So Confederation united three colonies but created four provinces.
 
 ## Questions
 
-Type: recall
-Q: Why did European powers expand empires?
-A: Economic gain, strategic rivalry, national prestige and a belief in civilizing missions.
-Choices: Search for spices and gold, plus new ships and navigation tools. ; Economic collapse, political fragmentation and elite deals led to appointment as chancellor, then dictatorial consolidation.
-Why: Industrialization needed raw materials and markets. Imperial rule cost colonized peoples enormously.
+Type: short
+Q: Which country's troops occupied Germany's Ruhr region in 1923, alongside Belgium?
+A: France
+Choices: Britain ; the United States ; Russia
+Why: Germany had fallen behind on reparations payments.
 
-Type: recall
-Q: Why did the Weimar Republic suffer hyperinflation?
-A: Printing money to pay war debts and reparations collapsed the mark in 1923.
-Choices: The 1688 replacement of James II by William and Mary, confirming parliamentary supremacy. ; A wave of uprisings across Europe demanding liberal reform and national unity.
-Why: Occupation of the Ruhr cut output. Middle-class savings were wiped out.
+Type: short
+Q: By November 1923, about how many marks was one US dollar worth?
+A: About 4.2 trillion
+Also: 4.2 trillion ; trillions
+Choices: About 4.2 ; About 420 ; About 4.2 million
+Why: The government printed money until the currency was worthless.
 
-Type: recall
-Q: What was Lend-Lease?
-A: A US program supplying Allies with war materiel from 1941.
-Choices: Strong capital walls, trade wealth and Greek fire, lasting until 1453. ; The Nazi genocide of about six million Jews, along with Roma, disabled people and others.
-Why: America became the arsenal of democracy. It tied Allied supply to US industrial capacity.
+Type: short
+Q: What did the US Lend-Lease program do from 1941?
+A: Supplied the Allies with weapons, food and fuel
+Also: supplied Allies ; war materiel
+Choices: Lent money to Germany ; Drafted Canadians ; Built the atomic bomb
+Why: It made the US "the arsenal of democracy" before Pearl Harbor.
 
-Type: recall
-Q: What was D-Day?
-A: The Allied invasion of Normandy on 6 June 1944, opening the Western Front.
-Choices: Search for spices and gold, plus new ships and navigation tools. ; Dozens of colonies became independent, tripling the number of states.
-Why: Deception plans and air power helped the landings. Heavy casualties on beaches like Omaha.
+Type: short
+Q: Which two institutions were created at Bretton Woods in 1944?
+A: The IMF and the World Bank
+Also: IMF and World Bank
+Choices: The UN and NATO ; The EU and the WTO ; The League of Nations and the Red Cross
+Why: They were meant to stabilize currencies and fund rebuilding.
 
-Type: recall
-Q: What are the IMF and World Bank?
-A: Institutions created in 1944 to stabilize currencies and fund reconstruction and development.
-Choices: It set principles such as written codes and legal equality that shaped European law. ; The principle that even the king is subject to law, limiting arbitrary power.
-Why: They lend to countries with conditions. Conditions often drew criticism.
+Type: short
+Q: Why does Brazil speak Portuguese?
+A: The Treaty of Tordesillas put it on Portugal's side of the line
+Also: Treaty of Tordesillas
+Choices: Portugal bought it from Spain ; Brazil chose Portuguese in 1900 ; The Dutch gave it to Portugal
+Why: The 1494 line gave Portugal lands to its east, including the bulge of Brazil.
 
-Type: recall
-Q: How did decolonization reshape the world after 1945?
-A: Dozens of colonies became independent, tripling the number of states.
-Choices: A system where lords gave land to vassals in exchange for military service and loyalty. ; The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
-Why: Weakened European powers and nationalist movements drove it. Borders drawn by colonizers caused conflicts.
+Type: short
+Q: In which year did Quebec women win the provincial vote?
+A: 1940
+Choices: 1918 ; 1960 ; 1867
+Why: It was the last province to grant women the vote.
 
-Type: recall
-Q: What did the Treaty of Tordesillas do?
-A: In 1494 it divided newly found lands between Spain and Portugal along a line in the Atlantic.
-Choices: The Napoleonic Code, administrative reforms and spread of revolutionary ideas, though he ended as an emperor. ; A US program supplying Allies with war materiel from 1941.
-Why: Papal mediation avoided conflict. Other powers ignored it, as Brazil became Portuguese.
-
-Type: recall
-Q: When did Canadian women gain the federal vote?
-A: Most in 1918, with Indigenous people gaining it unconditionally in 1960.
-Choices: The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security. ; It spread books quickly, boosting literacy and ideas.
-Why: Wartime service built support. Quebec women waited until 1940 for provincial votes.
-
-Type: recall
-Q: How did Canada become a country in 1867?
-A: The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873.
-Choices: It spread books quickly, boosting literacy and ideas. ; A system where lords gave land to vassals in exchange for military service and loyalty.
-Why: Fear of American expansion and railway needs drove union. Provinces still debate the balance of powers.
+Type: short
+Q: Which law created Canada in 1867?
+A: The British North America Act
+Also: BNA Act ; Constitution Act, 1867
+Choices: The Statute of Westminster ; The Quebec Act ; The Act of Union
+Why: It is now called the Constitution Act, 1867.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Imperialism motives, Interwar economy, Lend-Lease, D-Day (deep dive)).
-Model: Why did European powers expand empires? Economic gain, strategic rivalry, national prestige and a belief in civilizing missions. Why did the Weimar Republic suffer hyperinflation? Printing money to pay war debts and reparations collapsed the mark in 1923. What was Lend-Lease? A US program supplying Allies with war materiel from 1941.
-
-Type: explain
-Q: Compare Imperialism motives and Interwar economy. What is each one, and what is the key difference between them?
-Model: Why did European powers expand empires? Economic gain, strategic rivalry, national prestige and a belief in civilizing missions. Why did the Weimar Republic suffer hyperinflation? Printing money to pay war debts and reparations collapsed the mark in 1923.
-
-Type: explain
-Q: Compare Lend-Lease and D-Day (deep dive). What is each one, and what is the key difference between them?
-Model: What was Lend-Lease? A US program supplying Allies with war materiel from 1941. What was D-Day? The Allied invasion of Normandy on 6 June 1944, opening the Western Front.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Treaty of Tordesillas (deep dive) ; Interwar economy ; Lend-Lease ; D-Day (deep dive) ; Decolonization wave
-Why: Treaty of Tordesillas (deep dive): 1494. Interwar economy: 1923. Lend-Lease: 1941. D-Day (deep dive): 1944. Decolonization wave: 1945.
+Q: How did hyperinflation in 1923 damage German democracy?
+Model: Printing money to pay striking Ruhr workers and war debts made the mark worthless, so families' savings, pensions and wages vanished within months. The middle class blamed the democratic Weimar government that had presided over the collapse. That loss of trust made extremist promises more appealing when the Depression hit a few years later.
+Why: Economic disaster can turn people against the political system they blame for it.

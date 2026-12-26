@@ -1,130 +1,80 @@
 ---
 id: extended-core-4
-title: Subject-verb agreement, Parallelism and Pronoun reference
+title: Agreement, apostrophes and honest citations
 unit: extended-core
 visuals: cmap:Subject-verb agreement ; Parallelism ; Pronoun reference ; Semicolon ; Apostrophe ; Citations ; Plagiarism ; Paraphrase | links
 builds_on: extended-core-3
 photo_from: pre-course-writing-rhetoric/extended-core-4
+sources: Subject–verb agreement, Wikipedia => https://en.wikipedia.org/wiki/Subject%E2%80%93verb_agreement ;; Semicolon, Wikipedia => https://en.wikipedia.org/wiki/Semicolon ;; Paraphrase, Wikipedia => https://en.wikipedia.org/wiki/Paraphrase ;; Plagiarism, Wikipedia => https://en.wikipedia.org/wiki/Plagiarism
 ---
 
 ## Why it matters
 
-In this lesson: Subject-verb agreement, Parallelism, Pronoun reference, Semicolon, Apostrophe, Citations, Plagiarism and Paraphrase.
+In this lesson: subject-verb agreement, parallel structure, pronoun reference, semicolons, its and it's, citations, plagiarism and paraphrase.
 
-It keeps grammar correct. It improves rhythm and clarity.
+Small errors cost big credibility. A reader who trips over "the list of items are" or "it's tail" starts wondering what else you got wrong. And a missing citation can turn a good essay into an academic integrity case. These are the mechanics that let your argument be judged on its ideas.
 
 ## The basic idea
 
-What does agreement require? Verbs match their subjects in number.
+**Subject-verb agreement** means the verb matches its subject in number: one dog barks, two dogs bark. The trap is a phrase between them: "The box of old letters *is* in the attic," because the subject is "box," not "letters." **Parallel structure** gives related items the same grammatical form: "She likes hiking, swimming and reading," not "hiking, swimming and to read." **Pronoun reference** must be clear: in "Sam told Alex that he was late," nobody knows who "he" is.
 
-What is parallel structure? Using the same grammatical form for related items.
-
-What is an unclear pronoun reference? A pronoun whose noun is ambiguous.
-
-When do you use a semicolon? To join closely related independent clauses.
-
-What are its and it's? Its is possessive; it's means it is.
-
-Why cite sources? It credits ideas and lets readers check evidence.
-
-What is plagiarism? Presenting someone else's words or ideas as your own.
-
-What makes a good paraphrase? Restating ideas in your own words and structure, with a citation.
+Two punctuation points cause the most trouble. A **semicolon** joins two closely related complete sentences: "The game was cancelled; the field was flooded." It does not introduce a list; that is the colon's job. **Its** is possessive (the dog wagged its tail); **it's** means "it is" or "it has." Test it by saying "it is": if the sentence still works, use the apostrophe.
 
 ## How it works
 
-Subject-verb agreement: It keeps grammar correct.
+Using sources honestly takes three skills. A **citation** credits where an idea came from and lets readers check it. You cite quotations, paraphrases, statistics and any idea that is not your own or common knowledge. **Plagiarism** is presenting someone else's words or ideas as yours. A good **paraphrase** restates an idea in your own words *and* your own sentence structure, and still carries a citation.
 
-Parallelism: It improves rhythm and clarity.
-
-Pronoun reference: Readers lose meaning.
-
-Semicolon: It links ideas.
-
-Apostrophe: A common error.
-
-Citations: It avoids plagiarism.
-
-Plagiarism: It carries serious penalties.
-
-Paraphrase: It shows understanding.
+Example: Here is a source sentence: "The Confederation Bridge, which opened in 1997, is the longest bridge in the world over ice-covered water." A bad paraphrase swaps a few words: "The Confederation Bridge, which opened in 1997, is the world's longest bridge over icy water." That is still plagiarism, because the structure and most words are copied. A good paraphrase rebuilds it: "No bridge crossing water that freezes is longer than the one linking PEI to New Brunswick, completed in 1997 (Author, Year)," with the real author and year filled in." New structure, new wording, same idea, credited.
 
 ## Watch out for
 
-Subject-verb agreement: Matching to the nearest noun.
-
-Parallelism: Mixing forms in lists.
-
-Pronoun reference: Using it or this without a clear noun.
-
-Semicolon: Using it before a list incorrectly.
-
-Apostrophe: Adding an apostrophe to possessive its.
-
-Citations: Citing only quotes.
-
-Plagiarism: Thinking paraphrase needs no citation.
-
-Paraphrase: Changing a few words.
+Agreement errors usually come from matching the verb to the nearest noun instead of the real subject. Cross out the middle phrase and check again: "The quality of the essays (is/are) high" becomes "The quality is high." The same test works for "each," "everyone" and "neither," which are singular: "Each of the players *has* a locker."
 
 ## Questions
 
 Type: short
-Q: What does agreement require?
-A: Verbs match their subjects in number.
-Choices: Relevant, credible, current and sufficient. ; They feel complete and memorable.
-Why: It keeps grammar correct. Matching to the nearest noun.
-
-Type: recall
-Q: What is parallel structure?
-A: Using the same grammatical form for related items.
-Choices: Joining two independent clauses with only a comma. ; Writing readers can understand at first reading.
-Why: It improves rhythm and clarity. Mixing forms in lists.
+Q: Which is correct: "The box of old letters is in the attic" or "are in the attic"?
+A: Is
+Also: is in the attic
+Choices: Are ; Both are correct ; Were
+Why: The subject is "box," which is singular.
 
 Type: short
-Q: What is an unclear pronoun reference?
-A: A pronoun whose noun is ambiguous.
-Choices: Verbs match their subjects in number. ; Check author, purpose, evidence and date.
-Why: Readers lose meaning. Using it or this without a clear noun.
+Q: Which list uses parallel structure?
+A: Running, cycling and swimming
+Also: running, cycling, and swimming
+Choices: Running, cycling and to swim ; To run, cycling and swim ; Running, to cycle and swims
+Why: All three items share the same "-ing" form.
 
 Type: short
-Q: When do you use a semicolon?
-A: To join closely related independent clauses.
-Choices: They show relationships between ideas. ; An appeal to the speaker's credibility.
-Why: It links ideas. Using it before a list incorrectly.
+Q: "Jordan called Lee after he got home." What is the problem?
+A: Unclear pronoun reference
+Also: ambiguous pronoun ; unclear "he"
+Choices: Comma splice ; Subject-verb disagreement ; Fragment
+Why: "He" could mean either Jordan or Lee.
 
-Type: recall
-Q: What are its and it's?
-A: Its is possessive, it's means it is.
-Choices: A clear claim that the whole piece argues for. ; It credits ideas and lets readers check evidence.
-Why: A common error. Adding an apostrophe to possessive its.
+Type: short
+Q: What is the main job of a semicolon?
+A: To join two closely related complete sentences
+Also: link independent clauses
+Choices: To introduce a list ; To show possession ; To end a question
+Why: A colon introduces a list; a semicolon links two full clauses.
 
-Type: recall
-Q: Why cite sources?
-A: It credits ideas and lets readers check evidence.
-Choices: Using the same grammatical form for related items. ; Synthesize the argument and show its significance.
-Why: It avoids plagiarism. Citing only quotes.
+Type: short
+Q: Fill the blank: "The company changed ___ logo."
+A: Its
+Also: its
+Choices: It's ; Its' ; It is
+Why: Possessive "its" has no apostrophe.
 
-Type: recall
-Q: What is plagiarism?
-A: Presenting someone else's words or ideas as your own.
-Choices: State a claim, give evidence, then explain its meaning. ; Clear purpose, concise structure and a stated action.
-Why: It carries serious penalties. Thinking paraphrase needs no citation.
-
-Type: recall
-Q: What makes a good paraphrase?
-A: Restating ideas in your own words and structure, with a citation.
-Choices: Condenses the key findings and recommendations at the start. ; The writer's attitude conveyed through word choice and style.
-Why: It shows understanding. Changing a few words.
+Type: short
+Q: Which paraphrase needs a citation?
+A: Every paraphrase of someone else's idea
+Also: all of them ; any paraphrase
+Choices: Only paraphrases longer than a paragraph ; Only paraphrases of books ; None, since the words are yours
+Why: Citations credit ideas, not just exact words.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Subject-verb agreement, Parallelism, Pronoun reference, Semicolon).
-Model: What does agreement require? Verbs match their subjects in number. What is parallel structure? Using the same grammatical form for related items. What is an unclear pronoun reference? A pronoun whose noun is ambiguous.
-
-Type: explain
-Q: Compare Subject-verb agreement and Parallelism. What is each one, and what is the key difference between them?
-Model: What does agreement require? Verbs match their subjects in number. What is parallel structure? Using the same grammatical form for related items.
-
-Type: explain
-Q: Compare Pronoun reference and Semicolon. What is each one, and what is the key difference between them?
-Model: What is an unclear pronoun reference? A pronoun whose noun is ambiguous. When do you use a semicolon? To join closely related independent clauses.
+Q: Why is swapping a few words in a source sentence still plagiarism?
+Model: The sentence structure, most of the wording and the idea all still belong to the original author, so the writer is presenting borrowed work as their own. A real paraphrase rebuilds the idea in new words and a new structure and still cites the source.
+Why: Light rewording copies the author's work while hiding that it was copied.

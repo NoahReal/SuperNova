@@ -1,126 +1,82 @@
 ---
 id: valuation-capital-2
-title: Modigliani-Miller, Capital structure trade-off and Dividend policy
+title: Capital structure theory, real options and measuring risk
 unit: valuation-capital
 visuals: photo:Monte Carlo | links
 builds_on: valuation-capital-1
+sources: Modigliani-Miller theorem, Wikipedia => https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem ;; Sharpe ratio, Wikipedia => https://en.wikipedia.org/wiki/Sharpe_ratio ;; Madoff investment scandal, Wikipedia => https://en.wikipedia.org/wiki/Madoff_investment_scandal ;; Efficient frontier, Wikipedia => https://en.wikipedia.org/wiki/Efficient_frontier
 ---
 
 ## Why it matters
 
-In this lesson: Modigliani-Miller, Capital structure trade-off, Dividend policy, Real options, Sensitivity analysis, Monte Carlo, Efficient frontier and Sharpe ratio.
+In this lesson: the Modigliani-Miller theorem, the trade-off theory of capital structure, dividend policy, real options, sensitivity analysis, Monte Carlo simulation, the efficient frontier and the Sharpe ratio.
+
+These are the ideas finance professors use to think about how a company should be funded and how risky an investment really is. They also give you a way to spot results that look too good to be true.
 
 ## The basic idea
 
-What does Modigliani-Miller say? In a world without taxes or frictions, capital structure doesn't change firm value.
+In 1958 Franco Modigliani and Merton Miller showed that in a perfect world, with no taxes, bankruptcy costs or information gaps, a company's value does not depend on its mix of debt and equity. The pie is the same size however you slice it. Both later won Nobel Prizes. The **Modigliani-Miller theorem** matters because it tells you where value really comes from: the business's assets, plus whatever real-world frictions you can exploit.
 
-What is the trade-off theory of capital structure? Firms balance the tax benefit of debt against bankruptcy costs.
-
-Why do firms pay dividends or buy back shares? To return cash when there are no better investments.
-
-What are real options? The value of flexibility to expand, delay or abandon a project.
-
-What is sensitivity analysis? Testing how value changes when key assumptions change.
-
-How is Monte Carlo used in finance? Simulating many random scenarios to see a range of outcomes.
-
-What is the efficient frontier? Portfolios with the highest return for each level of risk.
-
-What does the Sharpe ratio measure? Excess return per unit of volatility.
+The **trade-off theory** brings those frictions back. Interest is tax-deductible, which makes debt valuable, but too much debt raises the risk and cost of financial distress. The best capital structure balances the two. **Dividend policy** follows similar logic: firms return cash through dividends or buybacks when they have no better investments.
 
 ## How it works
 
-Modigliani-Miller: Value comes from assets.
+Good analysts treat forecasts as uncertain. **Sensitivity analysis** changes one input at a time, such as price or volume, to see which matters most. **Monte Carlo simulation** runs thousands of random scenarios to produce a range of outcomes and their odds. **Real options** value the flexibility to expand, delay or abandon a project, which a fixed forecast misses.
 
-Capital structure trade-off: Optimal leverage exists.
+For portfolios, Harry Markowitz's 1952 work showed that combining assets that do not move together lowers risk. The **efficient frontier** is the set of portfolios with the highest expected return for each level of risk. The **Sharpe ratio** measures return per unit of risk: (return − risk-free rate) ÷ standard deviation.
 
-Dividend policy: Buybacks are flexible and tax-efficient.
-
-Real options: Uncertainty adds value to options.
-
-Sensitivity analysis: Shows which inputs matter.
-
-Monte Carlo: Captures uncertainty distributions.
-
-Efficient frontier: Diversification lowers risk.
-
-Sharpe ratio: Compares risk-adjusted performance.
+Example: Bernard Madoff's fund reported returns of roughly 10% a year for decades with almost no losing months. Suppose a fund reports 10% a year with only 2.5% volatility and the risk-free rate is 3%: its Sharpe ratio is (10 − 3) ÷ 2.5 = 2.8. A stock index earning the same 10% with 16% volatility has a Sharpe ratio of about 0.44. A ratio that high, held steady for years, should have been a red flag, and the analyst Harry Markopolos warned regulators repeatedly. In December 2008 Madoff confessed that the fund was a Ponzi scheme, with about US$65 billion in fictional account balances.
 
 ## Watch out for
 
-Modigliani-Miller: Taxes and distress costs break the result.
-
-Capital structure trade-off: Pecking order suggests firms prefer internal funds.
-
-Dividend policy: Cutting dividends signals trouble.
-
-Real options: Hard to estimate inputs.
-
-Sensitivity analysis: Ignores correlation of variables.
-
-Monte Carlo: Garbage inputs give garbage output.
-
-Efficient frontier: Estimation error undermines optimization.
-
-Sharpe ratio: Assumes normal returns.
+A high Sharpe ratio is not proof of skill. It assumes returns follow a normal bell curve, and strategies that sell insurance against rare crashes can show smooth gains for years before one disastrous loss. Unusually smooth returns deserve more questions, not fewer.
 
 ## Questions
 
-Type: recall
-Q: What does Modigliani-Miller say?
-A: In a world without taxes or frictions, capital structure doesn't change firm value.
-Choices: The right to buy an asset at a set price before expiry. ; Estimate extra cash flows from the combination and discount them.
-Why: Value comes from assets. Taxes and distress costs break the result.
-
-Type: recall
-Q: What is the trade-off theory of capital structure?
-A: Firms balance the tax benefit of debt against bankruptcy costs.
-Choices: Short rates above long rates, often preceding recessions. ; To return cash when there are no better investments.
-Why: Optimal leverage exists. Pecking order suggests firms prefer internal funds.
-
-Type: recall
-Q: Why do firms pay dividends or buy back shares?
-A: To return cash when there are no better investments.
-Choices: Price to earnings and enterprise value to EBITDA, quick comparisons across firms. ; With non-conventional cash flows or when ranking mutually exclusive projects of different scale.
-Why: Buybacks are flexible and tax-efficient. Cutting dividends signals trouble.
-
-Type: recall
-Q: What are real options?
-A: The value of flexibility to expand, delay or abandon a project.
-Choices: The time needed to recover the initial investment. ; With non-conventional cash flows or when ranking mutually exclusive projects of different scale.
-Why: Uncertainty adds value to options. Hard to estimate inputs.
-
-Type: recall
-Q: What is sensitivity analysis?
-A: Testing how value changes when key assumptions change.
-Choices: The value of cash flows beyond the forecast period, often over half of DCF value. ; When net present value is positive, since it adds value above the cost of capital.
-Why: Shows which inputs matter. Ignores correlation of variables.
-
-Type: recall
-Q: How is Monte Carlo used in finance?
-A: Simulating many random scenarios to see a range of outcomes.
-Choices: Operating cash flow minus capital expenditure, cash available to investors. ; European option values from price, strike, time, volatility and rates.
-Why: Captures uncertainty distributions. Garbage inputs give garbage output.
-
-Type: recall
-Q: What is the efficient frontier?
-A: Portfolios with the highest return for each level of risk.
-Choices: The time needed to recover the initial investment. ; To return cash when there are no better investments.
-Why: Diversification lowers risk. Estimation error undermines optimization.
+Type: short
+Q: Under the Modigliani-Miller theorem with no taxes or frictions, how does capital structure affect firm value?
+A: It does not affect it
+Also: no effect ; it has no effect
+Choices: More debt always raises value ; More equity always raises value ; Value is highest at 50% debt
+Why: In a perfect market, value comes from the assets, not how they are financed.
 
 Type: short
-Q: What does the Sharpe ratio measure?
-A: Excess return per unit of volatility.
-Why: Compares risk-adjusted performance. Assumes normal returns.
+Q: In the trade-off theory, what is balanced against the tax benefit of debt?
+A: The cost of financial distress
+Also: bankruptcy costs ; distress costs
+Choices: The cost of dividends ; The inflation rate ; Management salaries
+Why: Debt saves tax but raises the risk of costly distress.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Modigliani-Miller, Capital structure trade-off, Dividend policy, Real options).
-Model: What does Modigliani-Miller say? In a world without taxes or frictions, capital structure doesn't change firm value. What is the trade-off theory of capital structure? Firms balance the tax benefit of debt against bankruptcy costs. Why do firms pay dividends or buy back shares? To return cash when there are no better investments.
+Type: short
+Q: What does a real option capture that a fixed cash flow forecast misses?
+A: The value of flexibility to expand, delay or abandon
+Also: flexibility ; the option to change course
+Choices: The value of tax credits ; The cost of debt ; The value of past spending
+Why: Managers can react to new information, and that choice has value.
 
-Type: explain
-Q: Compare Modigliani-Miller and Capital structure trade-off. What is each one, and what is the key difference between them?
-Model: What does Modigliani-Miller say? In a world without taxes or frictions, capital structure doesn't change firm value. What is the trade-off theory of capital structure? Firms balance the tax benefit of debt against bankruptcy costs.
+Type: short
+Q: What does a Monte Carlo simulation produce?
+A: A range of outcomes from many random scenarios
+Also: a distribution of outcomes ; thousands of scenarios
+Choices: One best estimate ; A list of comparable companies ; A company's credit rating
+Why: It shows how likely different results are, not just a single answer.
 
-Type: explain
-Q: Compare Dividend policy and Real options. What is each one, and what is the key difference between them?
-Model: Why do firms pay dividends or buy back shares? To return cash when there are no better investments. What are real options? The value of flexibility to expand, delay or abandon a project.
+Type: short
+Q: Who developed modern portfolio theory and the efficient frontier in 1952?
+A: Harry Markowitz
+Also: Markowitz
+Choices: William Sharpe ; Eugene Fama ; Fischer Black
+Why: Markowitz showed how diversification lowers risk for a given return.
+
+Type: short
+Q: A fund returns 10% with 2.5% volatility and the risk-free rate is 3%. What is its Sharpe ratio?
+A: 2.8
+Choices: 4.0 ; 1.2 ; 0.44
+Why: (10 − 3) ÷ 2.5 = 2.8.
+
+Type: short
+Q: Whose fund reported suspiciously smooth returns before being exposed as a Ponzi scheme in 2008?
+A: Bernard Madoff
+Also: Madoff ; Bernie Madoff
+Choices: Ray Dalio ; Jim Simons ; John Paulson
+Why: Madoff confessed in December 2008 to running a Ponzi scheme.

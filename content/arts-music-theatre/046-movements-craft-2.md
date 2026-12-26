@@ -1,125 +1,87 @@
 ---
 id: movements-craft-2
-title: Blues (deep dive), Rock and roll (deep dive) and Hip hop (deep dive)
+title: How music and theatre are built - blues, rock, hip hop, the orchestra and the stage
 unit: movements-craft
 visuals: cmap:Blues (deep dive) ; Rock and roll (deep dive) ; Hip hop (deep dive) ; Orchestra sections ; Opera ; Shakespeare ; Greek theatre ; Broadway | map:Italy | links
 builds_on: movements-craft-1
+sources: Blues, Wikipedia => https://en.wikipedia.org/wiki/Blues ;; Orchestra, Wikipedia => https://en.wikipedia.org/wiki/Orchestra ;; Theatre of ancient Greece, Wikipedia => https://en.wikipedia.org/wiki/Theatre_of_ancient_Greece ;; Opera, Wikipedia => https://en.wikipedia.org/wiki/Opera
 ---
 
 ## Why it matters
 
-In this lesson: Blues (deep dive), Rock and roll (deep dive), Hip hop (deep dive), Orchestra sections, Opera, Shakespeare, Greek theatre and Broadway.
+In this lesson: the blues, rock and roll and hip hop, the orchestra's sections, opera, and Greek theatre and Broadway.
+
+Behind every song and show is a structure: a chord pattern, a set of instruments, a kind of stage. Once you know how these are built, you can hear and see why a blues sounds like a blues, why an orchestra sits the way it does, and why theatres look the way they do.
 
 ## The basic idea
 
-What are features of the blues? The 12-bar form and blue notes with themes of hardship.
+Popular music and the stage both grew from older forms that keep showing through.
 
-How did rock and roll emerge? 1950s fusion of rhythm and blues, country and gospel, popularized by Elvis and Chuck Berry.
+The **blues** grew from African American work songs that used **call and response**, a leader singing a line and a group answering. The blues kept that pattern: a sung line, then a guitar reply. **Rock and roll** in the 1950s fused rhythm and blues, country and gospel and spread through radio and the electric guitar. **Hip hop**, born in the Bronx in the 1970s, built new music from looped breaks of older records.
 
-What are the pillars of hip hop? MCing, DJing, breakdancing and graffiti, born in the Bronx in the 1970s.
+A symphony **orchestra** has four sections: **strings** (violins, violas, cellos, double basses), **woodwinds** (flutes, oboes, clarinets, bassoons), **brass** (horns, trumpets, trombones, tuba) and **percussion** (timpani, drums, cymbals). A full modern orchestra has about 80 to 100 players. The loudest sections sit at the back, so the strings in front can balance them.
 
-What are the four orchestra sections? Strings, woodwinds, brass and percussion.
-
-What is opera? A drama sung throughout with orchestra, from 1600s Italy.
-
-Which are Shakespeare's major tragedies? Hamlet, Othello, King Lear and Macbeth.
-
-What did Greek theatre introduce? Tragedy and comedy performed in open amphitheaters with a chorus and masks.
-
-What is Broadway? The New York theatre district known for large commercial musicals.
+**Opera**, a drama sung throughout with orchestra, began in Florence around 1600; Claudio Monteverdi's *L'Orfeo* (1607) is the earliest still often staged. **Greek theatre** in Athens gave us tragedy, comedy, the chorus and masks. **Broadway**, in New York, is the centre of the large commercial musical.
 
 ## How it works
 
-Blues (deep dive): Call and response roots from African American work songs.
+Greek theatres were designed for sound. Audiences sat on curved stone rows cut into a hillside, facing a round dancing floor called the **orchestra**, the origin of our word, with a stage building behind it called the **skene**, the root of "scene."
 
-Rock and roll (deep dive): Electric guitars and radio spread it.
-
-Hip hop (deep dive): Block parties used looped breaks.
-
-Orchestra sections: Each has distinct timbres.
-
-Opera: Music carries the emotion of the plot.
-
-Shakespeare: Flawed protagonists fall through choices.
-
-Greek theatre: Festival competitions funded it.
-
-Broadway: Long runs and touring recoup huge costs.
+Example: The Theatre of Epidaurus in Greece, built in the 300s BCE, seats about 13,000 to 14,000 people in 55 rows. Its acoustics are famous: a coin dropped or a match struck at the centre can be heard in the top rows, about 60 metres away. In 2007, researchers at Georgia Tech suggested one reason: the ridged rows of seats filter out low-frequency background noise such as murmuring, while letting the higher frequencies of actors' voices through. The theatre is still used for performances each summer.
 
 ## Watch out for
 
-Blues (deep dive): Fed rock and roll.
-
-Rock and roll (deep dive): Black originators were often under-credited.
-
-Hip hop (deep dive): It grew from marginalized communities into a global industry.
-
-Orchestra sections: Seating is arranged for balance.
-
-Opera: Costly to stage, relying on subsidies.
-
-Shakespeare: Staging and language demand skill.
-
-Greek theatre: Only a fraction of plays survive.
-
-Broadway: Most shows lose money.
+An orchestra's woodwinds are not all made of wood, and that is not what the name means. Modern flutes are usually metal, and saxophones are brass but count as woodwinds. The difference is how the sound starts: woodwinds use air across an edge or a reed, while brass instruments use the player's buzzing lips.
 
 ## Questions
 
-Type: recall
-Q: What are features of the blues?
-A: The 12-bar form and blue notes with themes of hardship.
-Choices: Moog and others made new sounds, leading to electronic and dance genres. ; Bach, Handel and Vivaldi, known for counterpoint and ornament.
-Why: Call and response roots from African American work songs. Fed rock and roll.
-
-Type: recall
-Q: How did rock and roll emerge?
-A: 1950s fusion of rhythm and blues, country and gospel, popularized by Elvis and Chuck Berry.
-Choices: New Orleans in the early 1900s, blending blues, ragtime and brass bands. ; It took over realism, pushing painters toward impression and abstraction.
-Why: Electric guitars and radio spread it. Black originators were often under-credited.
-
-Type: recall
-Q: What are the pillars of hip hop?
-A: MCing, DJing, breakdancing and graffiti, born in the Bronx in the 1970s.
-Choices: A wax model is coated in mold, melted out and replaced by molten metal. ; The New York theatre district known for large commercial musicals.
-Why: Block parties used looped breaks. It grew from marginalized communities into a global industry.
+Type: short
+Q: What is the pattern of a leader singing and a group answering called?
+A: Call and response
+Choices: Counterpoint ; Harmony ; A refrain
+Why: Call and response from work songs shaped the blues and gospel.
 
 Type: short
-Q: What are the four orchestra sections?
-A: Strings, woodwinds, brass and percussion.
-Why: Each has distinct timbres. Seating is arranged for balance.
-
-Type: recall
-Q: What is opera?
-A: A drama sung throughout with orchestra, from 1600s Italy.
-Choices: Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise. ; Tragedy and comedy performed in open amphitheaters with a chorus and masks.
-Why: Music carries the emotion of the plot. Costly to stage, relying on subsidies.
+Q: In which borough of New York did hip hop begin?
+A: The Bronx
+Also: Bronx
+Choices: Brooklyn ; Harlem ; Queens
+Why: Hip hop grew from Bronx block parties in the 1970s.
 
 Type: short
-Q: Which are Shakespeare's major tragedies?
-A: Hamlet, Othello, King Lear and Macbeth.
-Why: Flawed protagonists fall through choices. Staging and language demand skill.
+Q: Which section of the orchestra includes the oboe and clarinet?
+A: Woodwinds
+Also: woodwind
+Choices: Brass ; Strings ; Percussion
+Why: Both use a reed to start the sound.
 
-Type: recall
-Q: What did Greek theatre introduce?
-A: Tragedy and comedy performed in open amphitheaters with a chorus and masks.
-Choices: David, the Pieta and the Sistine Chapel ceiling. ; The Mona Lisa and The Last Supper.
-Why: Festival competitions funded it. Only a fraction of plays survive.
+Type: short
+Q: Why do brass and percussion sit at the back of an orchestra?
+A: They are loudest
+Also: to balance the sound ; because they are louder
+Choices: They arrived last historically ; They need the most light ; They play the fewest notes
+Why: Putting loud sections at the back lets the strings balance them.
 
-Type: recall
-Q: What is Broadway?
-A: The New York theatre district known for large commercial musicals.
-Choices: Postwar New York style using gesture and color, as in Pollock and Rothko. ; Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once.
-Why: Long runs and touring recoup huge costs. Most shows lose money.
+Type: short
+Q: In which Italian city did opera begin around 1600?
+A: Florence
+Choices: Venice ; Rome ; Naples
+Why: Florentine scholars tried to revive Greek drama in song.
+
+Type: short
+Q: The Greek word skene, the stage building, gave us which English word?
+A: Scene
+Choices: Screen ; Skin ; Sketch
+Why: The skene stood behind the playing area of a Greek theatre.
+
+Type: short
+Q: About how many people does the Theatre of Epidaurus seat?
+A: About 14,000
+Also: 13,000 ; 14,000 ; about 13,000 to 14,000
+Choices: About 1,500 ; About 5,000 ; About 50,000
+Why: Its 55 rows hold about 13,000 to 14,000 spectators.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Blues (deep dive), Rock and roll (deep dive), Hip hop (deep dive), Orchestra sections).
-Model: What are features of the blues? The 12-bar form and blue notes with themes of hardship. How did rock and roll emerge? 1950s fusion of rhythm and blues, country and gospel, popularized by Elvis and Chuck Berry. What are the pillars of hip hop? MCing, DJing, breakdancing and graffiti, born in the Bronx in the 1970s.
-
-Type: explain
-Q: Compare Blues (deep dive) and Rock and roll (deep dive). What is each one, and what is the key difference between them?
-Model: What are features of the blues? The 12-bar form and blue notes with themes of hardship. How did rock and roll emerge? 1950s fusion of rhythm and blues, country and gospel, popularized by Elvis and Chuck Berry.
-
-Type: explain
-Q: Compare Hip hop (deep dive) and Orchestra sections. What is each one, and what is the key difference between them?
-Model: What are the pillars of hip hop? MCing, DJing, breakdancing and graffiti, born in the Bronx in the 1970s. What are the four orchestra sections? Strings, woodwinds, brass and percussion.
+Q: What makes the acoustics of the Theatre of Epidaurus so good?
+Model: Its steep, curved rows face a central circle, so sound travels to every seat without obstruction. Researchers have suggested that the ridged stone seats also filter out low-pitched background noise while letting the higher frequencies of actors' voices carry, so even the top rows hear clearly.
+Why: Ancient builders achieved through design what modern halls do with electronics.

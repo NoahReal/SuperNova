@@ -1,94 +1,84 @@
 ---
 id: core-ideas-ii-2
-title: Cash flow statement, Working capital and Standard costing
+title: Cash flows, working capital, variances and absorption costing
 unit: core-ideas-ii
 visuals: photo:Variable costing | links
 builds_on: core-ideas-ii-1
 photo_from: pre-course-accounting/core-ideas-ii-2
+sources: Cash flow statement, Wikipedia => https://en.wikipedia.org/wiki/Cash_flow_statement ;; Total absorption costing, Wikipedia => https://en.wikipedia.org/wiki/Total_absorption_costing ;; Flexible budget, Wikipedia => https://en.wikipedia.org/wiki/Flexible_budget ;; Variance analysis (accounting), Wikipedia => https://en.wikipedia.org/wiki/Variance_(accounting)
 ---
 
 ## Why it matters
 
-In this lesson: Cash flow statement, Working capital, Standard costing, Variable costing and Budgeting.
+In this lesson: the three sections of the cash flow statement, working capital, variances, absorption costing and the flexible budget.
 
-Profitable firms can still run out of cash. It shows short-term liquidity.
+These tools connect financial reporting to running a business. They show whether a company can pay its bills, why inventory build-ups can flatter profit, and how to judge a manager fairly when sales change.
 
 ## The basic idea
 
-What are the three sections of the cash flow statement? Operating, investing and financing activities.
+The **cash flow statement** sorts cash into **operating**, **investing** and **financing** activities. A profitable company can still run out of cash, which is why this statement matters. **Working capital** = current assets − current liabilities, a measure of short-term liquidity.
 
-How is working capital calculated? Current assets minus current liabilities.
+A **variance** is the difference between actual results and the budget or standard. It's **favourable** if it raises profit and **unfavourable** if it lowers it.
 
-What does a variance show? The difference between actual and budgeted or standard results.
+**Absorption costing**, required for external reporting, includes fixed manufacturing overhead in product cost. That overhead sits in inventory until the goods are sold. **Variable costing**, used for internal decisions, expenses all fixed overhead in the period.
 
-How does absorption costing treat fixed manufacturing overhead? It includes it in product cost, so it is deferred in inventory until sold.
-
-Why do managers prepare a flexible budget? It adjusts the budget to actual activity so comparisons are fair.
+A **flexible budget** adjusts the budget to the actual level of activity, so comparisons are fair.
 
 ## How it works
 
-Cash flow statement: Profitable firms can still run out of cash.
+Example: Acadian Boatworks has fixed manufacturing overhead of $50,000. This year it builds 10,000 paddles and sells 8,000. Under absorption costing, each paddle carries $50,000 ÷ 10,000 = $5 of fixed overhead, so the 2,000 paddles left in inventory carry $10,000 of it onto the balance sheet. Absorption income is $10,000 higher than variable-costing income, though nothing more was sold.
 
-Working capital: It shows short-term liquidity.
-
-Standard costing: Managers investigate large variances.
-
-Variable costing: Profit can differ from variable costing when inventory changes.
-
-Budgeting: It separates volume effects from efficiency.
+The plant manager's budget assumed 1,000 boats at $12 of variable cost each plus $20,000 of fixed cost: $32,000 in total. The plant actually built 1,200 boats and spent $36,500. Against the static budget, that looks $4,500 over. But the flexible budget for 1,200 boats is 1,200 × $12 + $20,000 = $34,400, so the true unfavourable spending variance is only $36,500 − $34,400 = $2,100. The rest came from making more boats, which the company wanted.
 
 ## Watch out for
 
-Cash flow statement: Assuming net income equals operating cash flow.
-
-Working capital: Using total assets.
-
-Standard costing: Treating every variance as bad.
-
-Variable costing: Thinking the methods always produce the same profit.
-
-Budgeting: Comparing actual to a static budget at a different volume.
+Judging performance with a static budget. If activity rises, costs naturally rise too, and a static comparison blames managers for doing more work. If activity falls, a static budget makes them look thrifty for doing less. Flex the budget first.
 
 ## Questions
 
 Type: short
-Q: What are the three sections of the cash flow statement?
-A: Operating, investing and financing activities.
-Choices: Current assets minus current liabilities. ; Assets equal liabilities plus equity.
-Why: Profitable firms can still run out of cash. Assuming net income equals operating cash flow.
+Q: Paying dividends appears in which section of the cash flow statement?
+A: Financing
+Choices: Operating ; Investing ; It is not reported
+Why: Dividends are payments to owners, a financing flow.
 
 Type: short
-Q: How is working capital calculated?
-A: Current assets minus current liabilities.
-Choices: Operating, investing and financing activities. ; Assets equal liabilities plus equity.
-Why: It shows short-term liquidity. Using total assets.
+Q: Current assets are $120,000 and current liabilities are $70,000. What is working capital?
+A: $50,000
+Choices: $190,000 ; 1.71 ; $70,000
+Why: Working capital = current assets − current liabilities.
 
-Type: recall
-Q: What does a variance show?
-A: The difference between actual and budgeted or standard results.
-Choices: It spreads the cost of a long-lived asset over its useful life. ; It includes it in product cost, so it is deferred in inventory until sold.
-Why: Managers investigate large variances. Treating every variance as bad.
-
-Type: recall
+Type: short
 Q: How does absorption costing treat fixed manufacturing overhead?
-A: It includes it in product cost, so it is deferred in inventory until sold.
-Choices: Expenses are recorded in the same period as the revenues they helped earn. ; Revenues and expenses over a period, ending in net income.
-Why: Profit can differ from variable costing when inventory changes. Thinking the methods always produce the same profit.
+A: Includes it in product cost, deferred in inventory until sold
+Choices: Expenses it all in the period ; Ignores it ; Treats it as a selling expense
+Why: Each unit absorbs a share of fixed overhead.
 
-Type: recall
+Type: short
+Q: $50,000 fixed overhead, 10,000 units made, 8,000 sold. How much fixed overhead stays in ending inventory under absorption costing?
+A: $10,000
+Choices: $40,000 ; $50,000 ; $0
+Why: 2,000 units × $5 per unit = $10,000.
+
+Type: short
+Q: Variable cost $12 per unit and fixed cost $20,000. What is the flexible budget for 1,200 units?
+A: $34,400
+Choices: $32,000 ; $14,400 ; $36,500
+Why: 1,200 × $12 + $20,000 = $34,400.
+
+Type: short
+Q: Actual cost is $36,500 and the flexible budget is $34,400. What is the variance?
+A: $2,100 unfavourable
+Choices: $2,100 favourable ; $4,500 unfavourable ; $36,500 unfavourable
+Why: Spending more than the flexible budget lowers profit.
+
+Type: short
 Q: Why do managers prepare a flexible budget?
-A: It adjusts the budget to actual activity so comparisons are fair.
-Choices: It spreads the cost of a long-lived asset over its useful life. ; Records revenue when earned and expenses when incurred, not when cash moves.
-Why: It separates volume effects from efficiency. Comparing actual to a static budget at a different volume.
+A: To compare actual costs with what costs should have been at actual activity
+Choices: To raise the original targets ; To replace the cash budget ; To eliminate fixed costs
+Why: It separates spending efficiency from changes in volume.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cash flow statement, Working capital, Standard costing, Variable costing).
-Model: What are the three sections of the cash flow statement? Operating, investing and financing activities. How is working capital calculated? Current assets minus current liabilities. What does a variance show? The difference between actual and budgeted or standard results.
-
-Type: explain
-Q: Compare Cash flow statement and Working capital. What is each one, and what is the key difference between them?
-Model: What are the three sections of the cash flow statement? Operating, investing and financing activities. How is working capital calculated? Current assets minus current liabilities.
-
-Type: explain
-Q: Compare Standard costing and Variable costing. What is each one, and what is the key difference between them?
-Model: What does a variance show? The difference between actual and budgeted or standard results. How does absorption costing treat fixed manufacturing overhead? It includes it in product cost, so it is deferred in inventory until sold.
+Q: Why can producing more than you sell raise profit under absorption costing?
+Model: Under absorption costing, fixed manufacturing overhead is spread across every unit made, and units that aren't sold carry their share into inventory. Producing extra units moves more fixed overhead onto the balance sheet instead of the income statement. Profit rises even though sales didn't, which is why managers can be tempted to overproduce.
+Why: Deferring fixed overhead in inventory shifts cost out of the current period.

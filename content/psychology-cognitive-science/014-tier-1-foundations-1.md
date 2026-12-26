@@ -1,117 +1,89 @@
 ---
 id: tier-1-foundations-1
-title: Scientific method in psychology, Operational definition and Sampling
+title: How psychology studies the mind: method, sampling, nature and nurture, conditioning and memory
 unit: tier-1-foundations
 visuals: cmap:Scientific method in psychology ; Operational definition ; Sampling ; Nature and nurture ; Conditioning ; Memory stages ; Cognitive bias | links
 photo_from: pre-course-psychology/tier-1-foundations-1
+sources: Classical conditioning, Wikipedia => https://en.wikipedia.org/wiki/Classical_conditioning ;; Atkinson–Shiffrin memory model, Wikipedia => https://en.wikipedia.org/wiki/Atkinson%E2%80%93Shiffrin_memory_model ;; Psychology, Wikipedia => https://en.wikipedia.org/wiki/Psychology ;; Nature versus nurture, Wikipedia => https://en.wikipedia.org/wiki/Nature_versus_nurture
 ---
 
 ## Why it matters
 
-In this lesson: Scientific method in psychology, Operational definition, Sampling, Nature and nurture, Conditioning, Memory stages and Cognitive bias.
+In this lesson: the scientific method in psychology, operational definitions, sampling, nature and nurture, classical conditioning, memory stages and cognitive bias.
 
-Every research-method question in the course turns on this logic. Findings only compare if variables are measured the same way.
+Every research question in psychology rests on these foundations. If you understand how a study is designed and who it sampled, you can judge for yourself whether a headline like "Study shows X makes you happier" is worth believing.
 
 ## The basic idea
 
-Why do psychologists use experiments with a control group? To isolate whether the manipulated factor causes a change by comparing with a group that did not get it.
+Psychologists use **experiments with a control group** to test cause and effect. One group gets the treatment, the other does not, and everything else is kept as similar as possible. If the groups differ afterward, the treatment is the likely cause.
 
-What is an operational definition? A precise, measurable way of defining a concept for study, like measuring stress by cortisol level.
+An **operational definition** spells out exactly how a concept is measured, such as measuring stress by cortisol level in saliva.
 
-Why does a random sample matter? It gives each person an equal chance of being picked, so results generalise to the population.
+A **random sample** gives everyone in a population an equal chance of being picked, so the results can be generalized to that population.
 
-What is the nature-nurture debate? The question of how much genes versus environment shape behaviour.
+The **nature-nurture** question asks how much genes and environment shape behaviour. The modern answer is that they interact: genes set ranges, environments shape where people land.
 
-What is classical conditioning? Learning by association, where a neutral stimulus comes to trigger a response after pairing with a natural one.
+**Classical conditioning**, discovered by Ivan Pavlov with dogs around 1900, is learning by association. A bell paired repeatedly with food comes to make the dog salivate on its own.
 
-What are the three memory stages? Sensory memory, short-term or working memory, and long-term memory.
+A classic model of memory, from Richard Atkinson and Richard Shiffrin in 1968, has three stores: **sensory memory**, **short-term (working) memory** and **long-term memory**.
 
-What is a cognitive bias? A systematic pattern of deviation from rational judgement.
+A **cognitive bias** is a systematic pattern of error in judgment.
 
 ## How it works
 
-Scientific method in psychology: Every research-method question in the course turns on this logic.
+Classical conditioning pairs a neutral stimulus with one that naturally triggers a response. After enough pairings, the neutral stimulus alone triggers it. That is why the sound of a dentist's drill can make you tense before anything touches you.
 
-Operational definition: Findings only compare if variables are measured the same way.
-
-Sampling: Explains why many classic findings are questioned.
-
-Nature and nurture: Almost every topic is framed as gene-environment interplay.
-
-Conditioning: Pavlov and Skinner are exam staples.
-
-Memory stages: Later topics build on how information moves between stages.
-
-Cognitive bias: Appears in decision making, social and clinical topics.
+Example: In 2010, Joseph Henrich, Steven Heine and Ara Norenzayan reviewed the samples behind top psychology journals. About 96% of participants came from Western industrialized countries that hold only about 12% of the world's population, and many were university students. They called these samples WEIRD: Western, Educated, Industrialized, Rich and Democratic. Some "universal" findings, such as how people perceive certain visual illusions, turned out to vary widely across cultures.
 
 ## Watch out for
 
-Scientific method in psychology: Concluding cause from a plain correlation.
-
-Operational definition: Studying vague ideas such as happiness without saying how they are measured.
-
-Sampling: Using a convenient group such as psychology students and generalising to everyone.
-
-Nature and nurture: Treating it as either-or instead of interaction.
-
-Conditioning: Mixing it up with operant conditioning, which uses consequences.
-
-Memory stages: Thinking memory is a single store.
-
-Cognitive bias: Assuming biases only affect other people.
+Do not mix up classical and operant conditioning. Classical conditioning links two stimuli, and the response is automatic, like salivating. Operant conditioning, studied by B. F. Skinner, links a behaviour to its consequences: rewarded behaviour increases, punished behaviour decreases.
 
 ## Questions
 
-Type: recall
-Q: Why do psychologists use experiments with a control group?
-A: To isolate whether the manipulated factor causes a change by comparing with a group that did not get it.
-Choices: It gives each person an equal chance of being picked, so results generalise to the population. ; Sensory memory, short-term or working memory, and long-term memory.
-Why: Every research-method question in the course turns on this logic. Concluding cause from a plain correlation.
+Type: short
+Q: Why do experiments include a control group?
+A: To compare against a group that did not get the treatment
+Also: baseline for comparison ; to isolate the cause
+Choices: To make the sample larger ; To save money ; To let participants choose their group
+Why: Differences between groups can then be traced to the treatment.
 
-Type: recall
-Q: What is an operational definition?
-A: A precise, measurable way of defining a concept for study, like measuring stress by cortisol level.
-Choices: Learning by association, where a neutral stimulus comes to trigger a response after pairing with a natural one. ; It gives each person an equal chance of being picked, so results generalise to the population.
-Why: Findings only compare if variables are measured the same way. Studying vague ideas such as happiness without saying how they are measured.
+Type: short
+Q: Which is an operational definition of stress?
+A: Cortisol level in a saliva sample
+Also: cortisol level
+Choices: Feeling overwhelmed ; A bad day ; Being under pressure at work
+Why: It states exactly how stress will be measured.
 
-Type: recall
-Q: Why does a random sample matter?
-A: It gives each person an equal chance of being picked, so results generalise to the population.
-Choices: A systematic pattern of deviation from rational judgement. ; The question of how much genes versus environment shape behaviour.
-Why: Explains why many classic findings are questioned. Using a convenient group such as psychology students and generalising to everyone.
+Type: short
+Q: About what share of participants in top psychology journals came from Western industrialized countries, per Henrich and colleagues?
+A: About 96%
+Also: 96 ; 96 percent
+Choices: About 12% ; About 50% ; About 25%
+Why: Those countries hold only about 12% of the world's people.
 
-Type: recall
-Q: What is the nature-nurture debate?
-A: The question of how much genes versus environment shape behaviour.
-Choices: A systematic pattern of deviation from rational judgement. ; It gives each person an equal chance of being picked, so results generalise to the population.
-Why: Almost every topic is framed as gene-environment interplay. Treating it as either-or instead of interaction.
+Type: short
+Q: Who discovered classical conditioning?
+A: Ivan Pavlov
+Also: Pavlov
+Choices: B. F. Skinner ; Sigmund Freud ; Jean Piaget
+Why: His dogs learned to salivate at a sound paired with food.
 
-Type: recall
-Q: What is classical conditioning?
-A: Learning by association, where a neutral stimulus comes to trigger a response after pairing with a natural one.
-Choices: The question of how much genes versus environment shape behaviour. ; A precise, measurable way of defining a concept for study, like measuring stress by cortisol level.
-Why: Pavlov and Skinner are exam staples. Mixing it up with operant conditioning, which uses consequences.
+Type: short
+Q: What are the three memory stores in the Atkinson-Shiffrin model?
+A: Sensory, short-term and long-term memory
+Also: sensory short-term long-term
+Choices: Episodic, semantic and procedural ; Encoding, storage and retrieval ; Conscious, subconscious and unconscious
+Why: Information moves from sensory to short-term to long-term memory.
 
-Type: recall
-Q: What are the three memory stages?
-A: Sensory memory, short-term or working memory, and long-term memory.
-Choices: Learning by association, where a neutral stimulus comes to trigger a response after pairing with a natural one. ; A precise, measurable way of defining a concept for study, like measuring stress by cortisol level.
-Why: Later topics build on how information moves between stages. Thinking memory is a single store.
-
-Type: recall
-Q: What is a cognitive bias?
-A: A systematic pattern of deviation from rational judgement.
-Choices: A precise, measurable way of defining a concept for study, like measuring stress by cortisol level. ; Sensory memory, short-term or working memory, and long-term memory.
-Why: Appears in decision making, social and clinical topics. Assuming biases only affect other people.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Scientific method in psychology, Operational definition, Sampling, Nature and nurture).
-Model: Why do psychologists use experiments with a control group? To isolate whether the manipulated factor causes a change by comparing with a group that did not get it. What is an operational definition? A precise, measurable way of defining a concept for study, like measuring stress by cortisol level. Why does a random sample matter? It gives each person an equal chance of being picked, so results generalise to the population.
+Type: short
+Q: What is the modern view of nature and nurture?
+A: Genes and environment interact
+Also: both interact ; interaction
+Choices: Genes decide everything ; Environment decides everything ; They have no effect on behaviour
+Why: Genes set ranges and environments shape outcomes within them.
 
 Type: explain
-Q: Compare Scientific method in psychology and Operational definition. What is each one, and what is the key difference between them?
-Model: Why do psychologists use experiments with a control group? To isolate whether the manipulated factor causes a change by comparing with a group that did not get it. What is an operational definition? A precise, measurable way of defining a concept for study, like measuring stress by cortisol level.
-
-Type: explain
-Q: Compare Sampling and Nature and nurture. What is each one, and what is the key difference between them?
-Model: Why does a random sample matter? It gives each person an equal chance of being picked, so results generalise to the population. What is the nature-nurture debate? The question of how much genes versus environment shape behaviour.
+Q: Why can a study of only university students mislead us about people in general?
+Model: University students are younger, more educated and usually from wealthier, Western backgrounds than most of humanity. Traits like perception, fairness or reasoning styles can vary across cultures and ages. A finding from such a narrow sample may describe that group well but fail to generalize.
+Why: Results generalize only to the population the sample represents.

@@ -1,103 +1,89 @@
 ---
 id: molecular-biology-geneti-2
-title: Dominance, Linked genes and Gene regulation
+title: Dominance, linked genes, gene regulation, CRISPR, PCR and epigenetics
 unit: molecular-biology-geneti
 visuals: photo:Regulation of gene expression | links
 builds_on: molecular-biology-geneti-1
+sources: Lac operon, Wikipedia => https://en.wikipedia.org/wiki/Lac_operon ;; CRISPR gene editing, Wikipedia => https://en.wikipedia.org/wiki/CRISPR_gene_editing ;; Polymerase chain reaction, Wikipedia => https://en.wikipedia.org/wiki/Polymerase_chain_reaction ;; Genetic linkage, Wikipedia => https://en.wikipedia.org/wiki/Genetic_linkage
 ---
 
 ## Why it matters
 
 In this lesson: Dominance, Linked genes, Gene regulation, CRISPR, PCR and Epigenetics.
 
+These ideas take genetics from Mendel's pea plants to modern medicine. PCR made COVID-19 testing possible, CRISPR is now an approved treatment for sickle cell disease, and gene regulation explains how cells with identical DNA become muscle, skin or brain.
+
 ## The basic idea
 
-What is a dominant allele? One that masks a recessive allele in heterozygotes.
+A **dominant allele** masks a recessive one in a heterozygote. A plant with one purple-flower allele and one white-flower allele is purple.
 
-Why do linked genes violate independent assortment? Genes close together on a chromosome tend to be inherited together.
+Mendel's law of independent assortment says genes for different traits are inherited separately. **Linked genes** break that rule: genes close together on the same chromosome tend to travel together, because crossing over rarely splits them.
 
-What does the lac operon show? Bacteria switch genes on only when lactose is present.
+**Gene regulation** decides which genes are switched on. The classic case is the **lac operon** in E. coli, described by François Jacob and Jacques Monod in 1961. The bacteria make lactose-digesting enzymes only when lactose is present; otherwise a repressor protein blocks the genes.
 
-How does CRISPR-Cas9 edit genes? A guide RNA directs Cas9 to cut a target DNA sequence.
+**CRISPR-Cas9** is a gene-editing tool adapted from a bacterial defence system. A guide RNA leads the Cas9 enzyme to a matching DNA sequence, where it cuts. The cell's repair then disables or changes the gene. Jennifer Doudna and Emmanuelle Charpentier won the 2020 Nobel prize in chemistry for developing it.
 
-What does PCR do? It amplifies a target DNA segment through cycles of heating and cooling.
+**PCR** (polymerase chain reaction), invented by Kary Mullis in 1983, copies a chosen DNA segment over and over through cycles of heating and cooling.
 
-What is epigenetics? Heritable changes in gene activity without changing DNA sequence, like methylation.
+**Epigenetics** covers changes in gene activity that don't change the DNA sequence, such as methyl groups added to DNA, and that can be passed on when cells divide.
 
 ## How it works
 
-Dominance: Dominance concerns expression, not frequency.
+Each PCR cycle has three steps: heat to about 95°C to separate the strands, cool to about 50 to 65°C so short primers stick to either end of the target, then warm to about 72°C so a heat-stable polymerase copies the strand. Each cycle roughly doubles the target.
 
-Linked genes: Crossing over can separate them.
-
-Gene regulation: A repressor blocks transcription until lactose binds it.
-
-CRISPR: Cells repair the break, enabling changes.
-
-PCR: Taq polymerase survives high heat.
-
-Epigenetics: Marks silence or activate genes.
+Example: PCR testing for COVID-19. A swab may contain only a few copies of viral genetic material. The test first turns the virus's RNA into DNA, then runs PCR. After 30 cycles, one starting copy can become up to 2^30, about 1.07 billion copies, enough for a fluorescent signal to show. That is why PCR tests can detect very small amounts of virus, and why labs report a "cycle threshold": the fewer cycles needed to see a signal, the more virus was in the sample.
 
 ## Watch out for
 
-Dominance: Incomplete dominance blends phenotypes.
-
-Linked genes: Distance sets recombination rate.
-
-Gene regulation: Regulation costs resources but avoids waste.
-
-CRISPR: Off-target cuts are a risk.
-
-PCR: Contamination can ruin results.
-
-Epigenetics: Many effects reset between generations.
+Dominant doesn't mean common or better. A dominant allele simply shows up in heterozygotes. Huntington's disease is caused by a dominant allele that is rare, while some recessive traits, like type O blood, are very common.
 
 ## Questions
 
-Type: recall
-Q: What is a dominant allele?
-A: One that masks a recessive allele in heterozygotes.
-Choices: It builds an RNA strand from a DNA template. ; Genes close together on a chromosome tend to be inherited together.
-Why: Dominance concerns expression, not frequency. Incomplete dominance blends phenotypes.
+Type: short
+Q: A plant has one purple allele and one white allele and its flowers are purple. Which allele is dominant?
+A: Purple
+Also: the purple allele
+Choices: White ; Neither ; Both equally
+Why: The dominant allele masks the recessive one in a heterozygote.
 
-Type: recall
-Q: Why do linked genes violate independent assortment?
-A: Genes close together on a chromosome tend to be inherited together.
-Choices: On ribosomes, where tRNA matches codons to amino acids. ; Heritable changes in gene activity without changing DNA sequence, like methylation.
-Why: Crossing over can separate them. Distance sets recombination rate.
+Type: short
+Q: Why do linked genes break the law of independent assortment?
+A: They sit close together on the same chromosome and are inherited together
+Also: close together on one chromosome
+Choices: They are on different chromosomes ; They are always recessive ; They are found only in bacteria
+Why: Crossing over rarely separates genes that are close together.
 
-Type: recall
-Q: What does the lac operon show?
-A: Bacteria switch genes on only when lactose is present.
-Choices: On ribosomes, where tRNA matches codons to amino acids. ; A guide RNA directs Cas9 to cut a target DNA sequence.
-Why: A repressor blocks transcription until lactose binds it. Regulation costs resources but avoids waste.
+Type: short
+Q: When does E. coli switch on its lac operon?
+A: When lactose is present
+Also: in the presence of lactose
+Choices: When glucose is plentiful and lactose is absent ; At all times ; Only during cell division
+Why: Lactose removes the repressor so the digestion genes can be read.
 
-Type: recall
-Q: How does CRISPR-Cas9 edit genes?
-A: A guide RNA directs Cas9 to cut a target DNA sequence.
-Choices: Heritable changes in gene activity without changing DNA sequence, like methylation. ; DNA is transcribed to RNA, which is translated to protein.
-Why: Cells repair the break, enabling changes. Off-target cuts are a risk.
+Type: short
+Q: In CRISPR-Cas9, what guides Cas9 to the right place in the DNA?
+A: A guide RNA
+Also: guide RNA ; gRNA
+Choices: A ribosome ; A restriction enzyme ; An antibody
+Why: The guide RNA matches the target sequence, and Cas9 cuts there.
 
-Type: recall
-Q: What does PCR do?
-A: It amplifies a target DNA segment through cycles of heating and cooling.
-Choices: DNA is transcribed to RNA, which is translated to protein. ; Each new double helix keeps one original strand and one new strand.
-Why: Taq polymerase survives high heat. Contamination can ruin results.
+Type: short
+Q: Who shared the 2020 Nobel prize in chemistry for CRISPR-Cas9 gene editing?
+A: Jennifer Doudna and Emmanuelle Charpentier
+Also: Doudna and Charpentier
+Choices: James Watson and Francis Crick ; Kary Mullis and Michael Smith ; Katalin Karikó and Drew Weissman
+Why: Their 2012 work turned a bacterial defence into a programmable tool.
 
-Type: recall
+Type: short
+Q: Starting from one copy, about how many copies can 30 cycles of PCR make?
+A: About a billion
+Also: about 1 billion ; 2^30 ; 1.07 billion
+Choices: About 30 ; About 900 ; About a million
+Why: Each cycle doubles the target: 2^30 = about 1.07 billion.
+
+Type: short
 Q: What is epigenetics?
-A: Heritable changes in gene activity without changing DNA sequence, like methylation.
-Choices: DNA is transcribed to RNA, which is translated to protein. ; Bacteria switch genes on only when lactose is present.
-Why: Marks silence or activate genes. Many effects reset between generations.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Dominance, Linked genes, Gene regulation, CRISPR).
-Model: What is a dominant allele? One that masks a recessive allele in heterozygotes. Why do linked genes violate independent assortment? Genes close together on a chromosome tend to be inherited together. What does the lac operon show? Bacteria switch genes on only when lactose is present.
-
-Type: explain
-Q: Compare Dominance and Linked genes. What is each one, and what is the key difference between them?
-Model: What is a dominant allele? One that masks a recessive allele in heterozygotes. Why do linked genes violate independent assortment? Genes close together on a chromosome tend to be inherited together.
-
-Type: explain
-Q: Compare Gene regulation and CRISPR. What is each one, and what is the key difference between them?
-Model: What does the lac operon show? Bacteria switch genes on only when lactose is present. How does CRISPR-Cas9 edit genes? A guide RNA directs Cas9 to cut a target DNA sequence.
+A: Changes in gene activity without a change in DNA sequence
+Also: heritable changes in gene expression ; DNA methylation
+Choices: Changes in the DNA base sequence ; The study of extinct species ; Copying DNA in a test tube
+Why: Marks like methyl groups turn genes up or down without rewriting them.

@@ -1,107 +1,82 @@
 ---
 id: extra-depth-ii-2
-title: Nationalism, Environmentalism and Populism
+title: Nationalism, green politics, populism and the forms of democracy
 unit: extra-depth-ii
 visuals: cmap:Nationalism ; Environmentalism ; Populism ; Democracy ; Direct democracy ; Representative ; Republic ; Constitutional monarchy | links
 builds_on: extra-depth-ii-1
 photo_from: political-ideologies-systems-of/extra-depth-ii-2
+sources: 1999 Australian republic referendum, Wikipedia => https://en.wikipedia.org/wiki/1999_Australian_republic_referendum ;; Barbados, Wikipedia => https://en.wikipedia.org/wiki/Barbados ;; Green politics, Wikipedia => https://en.wikipedia.org/wiki/Green_politics ;; Representative democracy, Wikipedia => https://en.wikipedia.org/wiki/Representative_democracy
 ---
 
 ## Why it matters
 
-In this lesson: Nationalism, Environmentalism, Populism, Democracy, Direct democracy, Representative, Republic and Constitutional monarchy.
+In this lesson: nationalism, environmentalism, populism, liberal democracy, direct and representative democracy, republics and constitutional monarchies.
+
+Several of Canada's fellow Commonwealth realms have debated dropping the monarchy, and some have done it. Those debates bring together almost every idea in this lesson: national identity, direct votes and what kind of democracy a country wants to be.
 
 ## The basic idea
 
-What is nationalism? Loyalty and identity based on nation.
+Some ideas are about who "we" are. **Nationalism** builds political loyalty around a nation and its right to self-government. It can be civic, based on shared citizenship and institutions, or ethnic, based on ancestry, language or religion. **Environmentalism**, or green politics, puts ecological sustainability at the centre of policy; green parties have joined governments in Germany, Finland, Ireland and New Zealand. **Populism** frames politics as the honest people against a self-serving elite and can attach to almost any program.
 
-What is green politics? Policy centred on ecological sustainability.
+Other ideas are about how decisions get made. **Liberal democracy** combines free elections with protected rights, a free press and independent courts. In **representative democracy**, voters choose officials who make decisions for them; in **direct democracy**, citizens decide questions themselves through referendums and initiatives. Most countries mix the two.
 
-What is populism? Pitting the people against elites.
-
-What is a liberal democracy? Elections with protected rights and rule of law.
-
-What is direct democracy? Citizens vote on decisions themselves.
-
-What is representative democracy? Elected officials make decisions.
-
-What is a republic? A state without a hereditary monarch.
-
-What is a constitutional monarchy? A monarch with powers limited by a constitution.
+Finally, form of state. A **republic** has no hereditary monarch; its head of state is elected or appointed. A **constitutional monarchy** keeps a hereditary head of state whose powers are limited and used on ministers' advice. Both can be fully democratic: Norway and Japan are monarchies, while Germany and Ireland are republics.
 
 ## How it works
 
-Nationalism: Can unify or divide.
+Example: Australia's 1999 republic referendum. Voters were asked to replace the King or Queen with a president chosen by a two-thirds vote of Parliament. Changing Australia's constitution needs a "double majority": a majority of voters nationally and a majority in at least four of the six states. The proposal won only about 45% nationally and failed in every state. Many republicans voted no because they wanted a directly elected president, not one picked by politicians, so the monarchy survived a vote that polls suggested a republic could have won.
 
-Environmentalism: Climate focus.
+Barbados took another route. On November 30, 2021, it became a republic by an act of its parliament, with Sandra Mason as its first president, while staying in the Commonwealth.
 
-Populism: Left or right.
+## Watch out for
 
-Democracy: Not only voting.
-
-Representative: Most common.
-
-Republic: Head of state is chosen.
-
-Constitutional monarchy: UK is an example.
+A republic is not automatically more democratic than a monarchy. North Korea calls itself a republic; Sweden and Denmark are monarchies with some of the world's strongest democracies. What matters is how power is chosen and limited, not whether the head of state wears a crown.
 
 ## Questions
 
 Type: short
-Q: What is nationalism?
-A: Loyalty and identity based on nation.
-Choices: Courts can strike down unconstitutional laws. ; Rule by a small elite.
-Why: Can unify or divide.
+Q: What is the difference between civic and ethnic nationalism?
+A: Civic is based on shared citizenship; ethnic on ancestry, language or religion
+Also: citizenship vs ancestry
+Choices: Civic is rural and ethnic is urban ; Civic is left-wing and ethnic is right-wing ; There is no difference
+Why: Civic nationalism can include anyone who joins the political community.
 
 Type: short
-Q: What is green politics?
-A: Policy centred on ecological sustainability.
-Choices: Citizens vote on decisions themselves. ; Government provides social protection and services.
-Why: Climate focus.
+Q: In which system do elected officials make decisions on voters' behalf?
+A: Representative democracy
+Also: representative
+Choices: Direct democracy ; Absolute monarchy ; Technocracy
+Why: Voters choose representatives rather than voting on each law.
 
 Type: short
-Q: What is populism?
-A: Pitting the people against elites.
-Choices: Government by religious authority. ; Power centred in the national government.
-Why: Left or right.
-
-Type: recall
-Q: What is a liberal democracy?
-A: Elections with protected rights and rule of law.
-Choices: Power divided between central and regional governments. ; People accept authority in exchange for protection.
-Why: Not only voting.
+Q: What does a republic lack?
+A: A hereditary monarch
+Also: a king or queen ; a monarch
+Choices: Elections ; A constitution ; A parliament
+Why: Its head of state is elected or appointed, not born to the role.
 
 Type: short
-Q: What is direct democracy?
-A: Citizens vote on decisions themselves.
-Choices: Monarchs derive authority from God. ; Concentrated power with limited freedoms.
+Q: About what share of Australians voted yes in the 1999 republic referendum?
+A: About 45%
+Also: 45%
+Choices: About 30% ; About 55% ; About 65%
+Why: It also failed in all six states, missing the double majority.
 
 Type: short
-Q: What is representative democracy?
-A: Elected officials make decisions.
-Choices: Pitting the people against elites. ; A classless society with common ownership.
-Why: Most common.
+Q: What is Australia's "double majority" for constitutional change?
+A: A national majority plus majorities in at least four of six states
+Also: majority nationally and in four states
+Choices: Two-thirds of both houses of Parliament ; A majority in two referendums ; Unanimous support of the states
+Why: It protects smaller states from being outvoted by larger ones.
 
 Type: short
-Q: What is a republic?
-A: A state without a hereditary monarch.
-Choices: Power centred in the national government. ; The executive is elected separately.
-Why: Head of state is chosen.
-
-Type: recall
-Q: What is a constitutional monarchy?
-A: A monarch with powers limited by a constitution.
-Choices: The candidate with most votes wins the seat. ; People accept authority in exchange for protection.
-Why: UK is an example.
+Q: When did Barbados become a republic?
+A: November 30, 2021
+Also: 2021
+Choices: 1966 ; 1999 ; 2016
+Why: Sandra Mason became its first president; it stayed in the Commonwealth.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Nationalism, Environmentalism, Populism, Democracy).
-Model: What is nationalism? Loyalty and identity based on nation. What is green politics? Policy centred on ecological sustainability. What is populism? Pitting the people against elites.
-
-Type: explain
-Q: Compare Nationalism and Environmentalism. What is each one, and what is the key difference between them?
-Model: What is nationalism? Loyalty and identity based on nation. What is green politics? Policy centred on ecological sustainability.
-
-Type: explain
-Q: Compare Populism and Democracy. What is each one, and what is the key difference between them?
-Model: What is populism? Pitting the people against elites. What is a liberal democracy? Elections with protected rights and rule of law.
+Q: Why did Australia's 1999 republic referendum fail even though many Australians favoured a republic?
+Model: The proposal had Parliament choose the president, and many republicans wanted a directly elected one, so they voted no alongside monarchists. Because constitutional change needs a national majority and majorities in four of six states, the split among republicans was enough to defeat it everywhere.
+Why: The details of a referendum question can matter as much as the principle.

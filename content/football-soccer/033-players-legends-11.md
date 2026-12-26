@@ -1,150 +1,79 @@
 ---
 id: players-legends-11
-title: Diego Maradona, Johan Cruyff and Franz Beckenbauer
+title: Maradona, Cruyff, Beckenbauer and the first great legends
 unit: players-legends
 visuals: cmap:Diego Maradona ; Johan Cruyff ; Franz Beckenbauer ; Alfredo Di Stéfano ; Ferenc Puskás ; Eusébio ; George Best ; Bobby Charlton | map:Mozambique ; France ; Spain | links
 builds_on: players-legends-10
+sources: Argentina v England (1986 FIFA World Cup), Wikipedia => https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup) ;; Johan Cruyff, Wikipedia => https://en.wikipedia.org/wiki/Johan_Cruyff ;; Franz Beckenbauer, Wikipedia => https://en.wikipedia.org/wiki/Franz_Beckenbauer ;; Lev Yashin, Wikipedia => https://en.wikipedia.org/wiki/Lev_Yashin
 ---
 
 ## Why it matters
 
-In this lesson: Diego Maradona, Johan Cruyff, Franz Beckenbauer, Alfredo Di Stéfano, Ferenc Puskás, Eusébio, George Best, Bobby Charlton, Gerd Müller, Lev Yashin, Marco van Basten, Franco Baresi, Paolo Maldini, Zinedine Zidane, Ronaldo Nazário, Ronaldinho, Kaká, Thierry Henry, Andrés Iniesta, Xavi, Andrea Pirlo, Gianluigi Buffon, Iker Casillas, Steven Gerrard, Frank Lampard, Wayne Rooney, David Beckham, Zlatan Ibrahimović, Garrincha, Zico, Romário, Rivaldo and Roberto Carlos.
+In this lesson: Diego Maradona, Johan Cruyff, Franz Beckenbauer, Alfredo Di Stéfano, Ferenc Puskás and Lev Yashin.
+
+These players invented much of what you see on a pitch today: the free-roaming defender, the positional game of Barcelona, the dribbler who carries a team. Commentators still compare every new star to them, and several major awards carry their names.
 
 ## The basic idea
 
-Diego Maradona: Argentine genius who won the 1986 World Cup almost single-handedly, including the "Hand of God" and "Goal of the Century." Napoli's idol.
+Each legend changed the game in a lasting way. **Johan Cruyff** of the Netherlands was the leader of "Total Football" at Ajax and with the Dutch team that reached the 1974 World Cup final, and won three Ballon d'Ors. As Barcelona's coach from 1988 to 1996, he built the passing philosophy and academy model that later produced Xavi, Iniesta and Messi. **Franz Beckenbauer**, "der Kaiser", turned the sweeper into an attacking role and won the World Cup as West Germany's captain in 1974 and as coach in 1990.
 
-Johan Cruyff: Dutch master of "Total Football" and three-time Ballon d'Or winner. As Barcelona coach he created the philosophy behind La Masia and the modern Barça.
+Before them, **Alfredo Di Stéfano**, born in Argentina, led Real Madrid to the first five European Cups, from 1956 to 1960, playing almost everywhere on the pitch. His teammate **Ferenc Puskás**, star of Hungary's "Magical Magyars", scored four goals in the 1960 final; FIFA's goal of the year award is named after him. **Lev Yashin** of the Soviet Union remains the only goalkeeper to win the Ballon d'Or, in 1963, and the best goalkeeper award is now named after him.
 
-Franz Beckenbauer: German "Kaiser" who reinvented the sweeper role and won the World Cup as both captain (1974) and coach (1990).
+## How it works
 
-Alfredo Di Stéfano: Argentine-born forward who led Real Madrid to five straight European Cups (1956-60). Considered one of the most complete players ever.
+**Diego Maradona** of Argentina was a short, powerful left-footer with balance that made him almost impossible to knock over. He carried Argentina to the 1986 World Cup and later led Napoli to their first Italian titles.
 
-Ferenc Puskás: Hungarian forward of the 1950s "Magical Magyars" and Real Madrid great; FIFA's goal of the year award is named after him.
+Example: Argentina against England in the 1986 World Cup quarter-final, on June 22 at the Estadio Azteca in Mexico City. Six minutes into the second half, Maradona punched the ball over goalkeeper Peter Shilton; the referee did not see it, and Maradona later called it "the hand of God". Four minutes later he picked up the ball in his own half and ran about 60 m, past five England players and Shilton, to score what FIFA fans later voted the Goal of the Century. Argentina won 2-1 and went on to win the final 3-2 against West Germany.
 
-Eusébio: Mozambique-born Portuguese striker known as the "Black Panther," Benfica's 1962 European Cup winner and 1966 World Cup top scorer.
+## Watch out for
 
-George Best: Northern Irish winger and Man United's 1968 European Cup winner, football's first celebrity rock star.
-
-Bobby Charlton: English midfielder who survived the 1958 Munich air disaster, won the 1966 World Cup and 1968 European Cup.
-
-Gerd Müller: German striker nicknamed "Der Bomber," held the record of 40 Bundesliga goals in a season until 2021.
-
-Lev Yashin: Soviet goalkeeper and the only goalkeeper to win the Ballon d'Or (1963). The best goalkeeper award is named after him.
-
-Marco van Basten: Dutch striker with three Ballon d'Ors, famous for his volley in the Euro 1988 final. Career cut short by ankle injury.
-
-Franco Baresi: Italian sweeper and AC Milan captain, a model of defensive intelligence.
-
-Paolo Maldini: Italian defender who played 25 seasons for AC Milan, winning five European Cups. The model of elegant defending.
-
-Zinedine Zidane: French playmaker who won the 1998 World Cup with two headers in the final. Later coached Real Madrid to three straight Champions Leagues.
-
-Ronaldo Nazário: Brazilian striker known as "O Fenômeno," two-time World Cup winner and three-time FIFA World Player of the Year.
-
-Ronaldinho: Brazilian magician with joyful skills who won the 2005 Ballon d'Or at Barcelona and the 2002 World Cup.
-
-Kaká: Brazilian attacking midfielder and the 2007 Ballon d'Or winner, the last before the Messi-Ronaldo era.
-
-## More to know
-
-Thierry Henry: French forward and Arsenal's all-time top scorer, a leader of the 2003-04 Invincibles and a World Cup winner.
-
-Andrés Iniesta: Spanish midfielder who scored the winning goal in the 2010 World Cup final; the heart of Barcelona's golden era.
-
-Xavi: Spanish playmaker who defined Barcelona and Spain's tiki-taka era, later Barcelona's coach.
-
-Andrea Pirlo: Italian deep-lying playmaker famous for elegance and free kicks, a 2006 World Cup winner.
-
-Gianluigi Buffon: Italian goalkeeper with a career lasting nearly 30 years, 2006 World Cup winner and Juventus legend.
-
-Iker Casillas: Spanish goalkeeper who captained Spain to the 2010 World Cup and two Euros.
-
-Steven Gerrard: Liverpool captain and hero of the 2005 "Miracle of Istanbul" Champions League final comeback.
-
-Frank Lampard: English midfielder and Chelsea's all-time top scorer, extraordinary for a midfielder.
-
-Wayne Rooney: Man United's all-time top scorer and a former England record scorer.
-
-David Beckham: English midfielder famous for crossing and free kicks, a global icon who later co-founded Inter Miami.
-
-Zlatan Ibrahimović: Swedish striker with outrageous acrobatic goals and ego, who won titles in four countries.
-
-Garrincha: Brazilian winger with bent legs and devastating dribbling, star of the 1962 World Cup.
-
-Zico: Brazilian playmaker known as the "White Pelé," star of the 1982 World Cup team.
-
-Romário: Brazilian striker who won the 1994 World Cup Golden Ball, a prolific box finisher.
-
-Rivaldo: Brazilian playmaker and the 1999 Ballon d'Or winner, a 2002 World Cup winner.
-
-Roberto Carlos: Brazilian left-back famous for his "impossible" banana free kick against France in 1997.
+Cruyff never won the World Cup. His Netherlands team lost the 1974 final 2-1 to Beckenbauer's West Germany, even though Johan Neeskens scored a penalty in the first two minutes. Greatness and trophies do not always line up.
 
 ## Questions
 
 Type: short
-Q: Argentine genius who won the 1986 World Cup almost single-handedly, including the "Hand of God" and "Goal of the Century." Napoli's idol. Which player or legend is this?
-A: Diego Maradona
-Choices: Gianfranco Zola ; Millie Bright
-
-Type: short
-Q: Argentine-born forward who led Real Madrid to five straight European Cups (1956-60). Considered one of the most complete players ever. Which player or legend is this?
-A: Alfredo Di Stéfano
-Choices: Theo Hernández ; Frank Rijkaard
-
-Type: short
-Q: Northern Irish winger and Man United's 1968 European Cup winner, football's first celebrity rock star. Which player or legend is this?
-A: George Best
-Choices: Federico Dimarco ; Bob Paisley
-
-Type: short
-Q: Soviet goalkeeper and the only goalkeeper to win the Ballon d'Or (1963). The best goalkeeper award is named after him. Which player or legend is this?
+Q: Which is the only goalkeeper to win the Ballon d'Or?
 A: Lev Yashin
-Choices: Javier Mascherano ; Thomas Frank
+Also: Yashin
+Choices: Dino Zoff ; Gordon Banks ; Manuel Neuer
+Why: He won in 1963, and the best goalkeeper award now bears his name.
 
 Type: short
-Q: French playmaker who won the 1998 World Cup with two headers in the final. Later coached Real Madrid to three straight Champions Leagues. Which player or legend is this?
-A: Zinedine Zidane
-Choices: Lionel Messi ; Andriy Shevchenko
+Q: How did Franz Beckenbauer win the World Cup twice?
+A: As captain in 1974 and as coach in 1990
+Also: captain 1974, coach 1990
+Choices: As captain in 1974 and 1990 ; As a player in 1970 and 1974 ; As coach in 1986 and 1990
+Why: He was one of the first to win it in both roles.
 
 Type: short
-Q: Brazilian attacking midfielder and the 2007 Ballon d'Or winner, the last before the Messi-Ronaldo era. Which player or legend is this?
-A: Kaká
-Choices: Tyler Adams ; Dayot Upamecano
+Q: Which club did Alfredo Di Stéfano lead to the first five European Cups?
+A: Real Madrid
+Also: Madrid
+Choices: Barcelona ; Benfica ; AC Milan
+Why: Real won every European Cup from 1956 to 1960.
 
 Type: short
-Q: Spanish playmaker who defined Barcelona and Spain's tiki-taka era, later Barcelona's coach. Which player or legend is this?
-A: Xavi
-Choices: Luís Figo ; Dino Zoff
+Q: Which award is named after Ferenc Puskás?
+A: FIFA's goal of the year award
+Also: Puskás Award ; goal of the year
+Choices: The best young player award ; The best goalkeeper award ; The World Cup Golden Ball
+Why: He scored four goals in the 1960 European Cup final.
 
 Type: short
-Q: Liverpool captain and hero of the 2005 "Miracle of Istanbul" Champions League final comeback. Which player or legend is this?
-A: Steven Gerrard
-Choices: Dean Huijsen ; Iker Casillas
+Q: What score did Argentina beat England by in the 1986 quarter-final?
+A: 2-1
+Also: 2 1
+Choices: 1-0 ; 3-2 ; 2-0
+Why: Both Argentine goals were Maradona's, four minutes apart.
 
 Type: short
-Q: English midfielder famous for crossing and free kicks, a global icon who later co-founded Inter Miami. Which player or legend is this?
-A: David Beckham
-Choices: Raymond Kopa ; Paul Scholes
-
-Type: short
-Q: Brazilian playmaker known as the "White Pelé," star of the 1982 World Cup team. Which player or legend is this?
-A: Zico
-Choices: Stanislav Lobotka ; Jurriën Timber
+Q: Which country beat Johan Cruyff's Netherlands in the 1974 World Cup final?
+A: West Germany
+Also: Germany
+Choices: Brazil ; Italy ; Argentina
+Why: West Germany came back from a first-minute penalty to win 2-1.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Diego Maradona, Johan Cruyff, Franz Beckenbauer, Alfredo Di Stéfano).
-Model: Diego Maradona: Argentine genius who won the 1986 World Cup almost single-handedly, including the "Hand of God" and "Goal of the Century." Napoli's idol. Johan Cruyff: Dutch master of "Total Football" and three-time Ballon d'Or winner. As Barcelona coach he created the philosophy behind La Masia and the modern Barça. Franz Beckenbauer: German "Kaiser" who reinvented the sweeper role and won the World Cup as both captain (1974) and coach (1990).
-
-Type: explain
-Q: Compare Diego Maradona and Johan Cruyff. What is each one, and what is the key difference between them?
-Model: Diego Maradona: Argentine genius who won the 1986 World Cup almost single-handedly, including the "Hand of God" and "Goal of the Century." Napoli's idol. Johan Cruyff: Dutch master of "Total Football" and three-time Ballon d'Or winner. As Barcelona coach he created the philosophy behind La Masia and the modern Barça.
-
-Type: explain
-Q: Compare Franz Beckenbauer and Alfredo Di Stéfano. What is each one, and what is the key difference between them?
-Model: Franz Beckenbauer: German "Kaiser" who reinvented the sweeper role and won the World Cup as both captain (1974) and coach (1990). Alfredo Di Stéfano: Argentine-born forward who led Real Madrid to five straight European Cups (1956-60). Considered one of the most complete players ever.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Alfredo Di Stéfano ; Eusébio ; George Best ; Franz Beckenbauer ; Diego Maradona
-Why: Alfredo Di Stéfano: 1956. Eusébio: 1962. George Best: 1968. Franz Beckenbauer: 1974. Diego Maradona: 1986.
+Q: Why is Johan Cruyff considered so influential even though he never won a World Cup?
+Model: As a player he embodied Total Football, in which players swap positions and press as a unit. As Barcelona's coach he built a passing style and an academy model that produced Xavi, Iniesta and Messi and shaped Pep Guardiola's teams. His ideas still guide how many top clubs play.
+Why: Influence can outlast trophies.

@@ -5,124 +5,83 @@ unit: rhetorical-devices
 visuals: photo:Antithesis | links
 builds_on: rhetorical-devices-1
 photo_from: english-mastery-speaking-registe/rhetorical-devices-2
+sources: Inauguration of John F. Kennedy, Wikipedia => https://en.wikipedia.org/wiki/Inauguration_of_John_F._Kennedy ;; We shall fight on the beaches, Wikipedia => https://en.wikipedia.org/wiki/We_shall_fight_on_the_beaches ;; Chiasmus, Wikipedia => https://en.wikipedia.org/wiki/Chiasmus ;; Veni, vidi, vici, Wikipedia => https://en.wikipedia.org/wiki/Veni,_vidi,_vici
 ---
 
 ## Why it matters
 
-In this lesson: Anaphora, Antithesis, Chiasmus, Tricolon, Rhetorical question, Euphemism, Metonymy and Synecdoche.
+In this lesson: anaphora, antithesis, chiasmus, tricolon, rhetorical questions, euphemism, metonymy and synecdoche.
+
+These are the structural tools of great speeches. They explain why certain lines are quoted for generations while others are forgotten. Spotting them helps you analyze persuasion, and using them sparingly makes your own presentations stick.
 
 ## The basic idea
 
-What is anaphora (uh-NAF-uh-ruh)? Repeating a word at the start of successive clauses.
-
-What is antithesis? Putting contrasting ideas in balanced phrases.
-
-What is chiasmus (ky-AZ-mus)? A reversal of grammatical structure in successive phrases.
-
-What is a tricolon? A series of three parallel items.
-
-What is a rhetorical question? A question asked for effect, not an answer.
-
-What is a euphemism? A mild word replacing something harsh.
-
-What is metonymy (muh-TON-uh-mee)? Referring to something by an associated thing.
-
-What is synecdoche (sih-NEK-duh-kee)? Using a part to represent the whole.
+**Anaphora** (uh-NAF-uh-ruh) repeats a word or phrase at the start of successive clauses. **Antithesis** sets contrasting ideas in balanced phrases: "To err is human; to forgive, divine." **Chiasmus** (ky-AZ-mus) reverses the structure in the second half: A-B, then B-A. A **tricolon** is a series of three parallel parts. A **rhetorical question** is asked for effect, not for an answer. A **euphemism** is a mild word for something harsh: "passed away" for died. **Metonymy** (muh-TON-uh-mee) names something by an associated thing: "the Crown" for the monarchy, "Ottawa" for the federal government. **Synecdoche** (sih-NEK-duh-kee) uses a part for the whole: "all hands on deck".
 
 ## How it works
 
-Anaphora: Example: We shall fight on the beaches, we shall fight on the landing grounds.
+Example: John F. Kennedy's inaugural address on January 20, 1961, contains the most quoted chiasmus in modern English: "Ask not what your country can do for you; ask what you can do for your country." Map it: the first half has *country* (A) doing something for *you* (B); the second reverses to *you* (B) doing something for *country* (A). The mirror shape makes the line feel complete and turns a request into a memorable rule. It also contains anaphora, since both halves start with "ask".
 
-Antithesis: Example: To err is human; to forgive, divine.
+Winston Churchill's speech to the House of Commons on June 4, 1940, shows anaphora at length: "We shall fight on the beaches, we shall fight on the landing grounds, we shall fight in the fields and in the streets, we shall fight in the hills; we shall never surrender." Each repetition of "we shall" builds momentum.
 
-Chiasmus: Example: Ask not what your country can do for you; ask what you can do for your country.
-
-Tricolon: Example: I came, I saw, I conquered.
-
-Rhetorical question: Example: Who doesn't want to be happy?
-
-Euphemism: Example: Passed away for died.
-
-Metonymy: Example: The Crown for the monarchy.
-
-Synecdoche: Example: All hands on deck.
+The tricolon's best-known example is Julius Caesar's report after the Battle of Zela in 47 BCE: *Veni, vidi, vici*, "I came, I saw, I conquered." Three short, parallel parts feel complete, which is why speechwriters use the "rule of three" so often.
 
 ## Watch out for
 
-Anaphora: Powerful in speeches.
-
-Antithesis: Common in persuasion.
-
-Chiasmus: Memorable and elegant.
-
-Tricolon: The rule of three feels complete.
-
-Rhetorical question: Engages the audience.
-
-Euphemism: Can obscure the truth.
-
-Metonymy: Journalism staple.
-
-Synecdoche: A special kind of metonymy.
+**Metonymy** and **synecdoche** are easy to confuse. Synecdoche is a part standing for the whole: "hands" for workers, "wheels" for a car. Metonymy uses something merely associated, not a part: "the Crown" is not part of the monarchy, "the press" is not part of journalists. Most experts treat synecdoche as a special kind of metonymy, so if in doubt, metonymy is the broader term.
 
 ## Questions
 
-Type: recall
-Q: What is anaphora (uh-NAF-uh-ruh)?
-A: Repeating a word at the start of successive clauses.
-Choices: A statement that seems contradictory but may be true. ; Using a part to represent the whole.
-Why: Example: We shall fight on the beaches, we shall fight on the landing grounds. Powerful in speeches.
+Type: short
+Q: "We shall fight on the beaches, we shall fight on the landing grounds..." Which device repeats "we shall"?
+A: Anaphora
+Also: anaphora
+Choices: Chiasmus ; Synecdoche ; Euphemism
+Why: Anaphora repeats words at the start of successive clauses, as Churchill did in June 1940.
 
 Type: short
-Q: What is antithesis?
-A: Putting contrasting ideas in balanced phrases.
-Choices: Giving human qualities to non-human things. ; Two contradictory terms combined.
-Why: Example: To err is human, to forgive, divine. Common in persuasion.
-
-Type: recall
-Q: What is chiasmus (ky-AZ-mus)?
-A: A reversal of grammatical structure in successive phrases.
-Choices: Aristotle's three appeals: credibility, emotion and logic. ; A figure of speech that describes something as being something else.
-Why: Example: Ask not what your country can do for you, ask what you can do for your country. Memorable and elegant.
+Q: "To err is human; to forgive, divine." Which device balances these contrasting ideas?
+A: Antithesis
+Also: antithesis
+Choices: Anaphora ; Metonymy ; Tricolon
+Why: Antithesis sets contrasting ideas in parallel phrases.
 
 Type: short
-Q: What is a tricolon?
-A: A series of three parallel items.
-Choices: Deliberate exaggeration for effect. ; Omitting conjunctions for speed or emphasis.
-Why: Example: I came, I saw, I conquered. The rule of three feels complete.
-
-Type: recall
-Q: What is a rhetorical question?
-A: A question asked for effect, not an answer.
-Choices: Using a part to represent the whole. ; Repeating a word at the start of successive clauses.
-Why: Example: Who doesn't want to be happy? Engages the audience.
+Q: Kennedy's "Ask not what your country can do for you; ask what you can do for your country" is a famous example of what?
+A: Chiasmus
+Also: chiasmus
+Choices: Tricolon ; Euphemism ; Synecdoche
+Why: The structure reverses, country-you then you-country, in an A-B-B-A pattern.
 
 Type: short
-Q: What is a euphemism?
-A: A mild word replacing something harsh.
-Choices: A comparison using like or as. ; Deliberate exaggeration for effect.
-Why: Example: Passed away for died. Can obscure the truth.
+Q: Julius Caesar's "I came, I saw, I conquered" is an example of which device?
+A: Tricolon
+Also: tricolon ; rule of three
+Choices: Chiasmus ; Antithesis ; Metonymy
+Why: A tricolon is three parallel parts, which feels complete and memorable.
 
-Type: recall
-Q: What is metonymy (muh-TON-uh-mee)?
-A: Referring to something by an associated thing.
-Choices: A sudden drop from the elevated to the trivial. ; One word applied to two others in different senses.
-Why: Example: The Crown for the monarchy. Journalism staple.
+Type: short
+Q: "Passed away" instead of "died" is an example of what?
+A: Euphemism
+Also: a euphemism
+Choices: Metonymy ; Anaphora ; Antithesis
+Why: A euphemism softens something harsh, though it can also hide the truth.
 
-Type: recall
-Q: What is synecdoche (sih-NEK-duh-kee)?
-A: Using a part to represent the whole.
-Choices: Repeating a word at the start of successive clauses. ; A sudden drop from the elevated to the trivial.
-Why: Example: All hands on deck. A special kind of metonymy.
+Type: short
+Q: A headline says "Ottawa announces new tax rules." Which device uses "Ottawa" for the federal government?
+A: Metonymy
+Also: metonymy
+Choices: Synecdoche ; Chiasmus ; Tricolon
+Why: The city is associated with the government but is not literally a part of it.
+
+Type: short
+Q: "All hands on deck," meaning all sailors, uses which device?
+A: Synecdoche
+Also: synecdoche
+Choices: Euphemism ; Antithesis ; Anaphora
+Why: Synecdoche uses a part, hands, to stand for the whole person.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Anaphora, Antithesis, Chiasmus, Tricolon).
-Model: What is anaphora (uh-NAF-uh-ruh)? Repeating a word at the start of successive clauses. What is antithesis? Putting contrasting ideas in balanced phrases. What is chiasmus (ky-AZ-mus)? A reversal of grammatical structure in successive phrases.
-
-Type: explain
-Q: Compare Anaphora and Antithesis. What is each one, and what is the key difference between them?
-Model: What is anaphora (uh-NAF-uh-ruh)? Repeating a word at the start of successive clauses. What is antithesis? Putting contrasting ideas in balanced phrases.
-
-Type: explain
-Q: Compare Chiasmus and Tricolon. What is each one, and what is the key difference between them?
-Model: What is chiasmus (ky-AZ-mus)? A reversal of grammatical structure in successive phrases. What is a tricolon? A series of three parallel items.
+Q: Why does the A-B-B-A shape of chiasmus make a line like Kennedy's so memorable?
+Model: Chiasmus repeats the same words in mirror order, so the second half feels like the satisfying resolution of the first. The reversal also highlights a contrast, here between taking from your country and giving to it, which turns an idea into a compact, quotable rule.
+Why: Structure, not just content, is what makes great lines stick.

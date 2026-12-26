@@ -1,150 +1,79 @@
 ---
 id: players-legends-7
-title: Levi Colwill, Reece James and Wesley Fofana
+title: Centre-backs and keepers: Romero, Guéhi, Courtois and Emiliano Martínez
 unit: players-legends
 visuals: cmap:Levi Colwill ; Reece James ; Wesley Fofana ; Lisandro Martínez ; Cristian Romero ; Pedro Porro ; Destiny Udogie ; Marc Guéhi | links
 builds_on: players-legends-6
+sources: 2022 FIFA World Cup final, Wikipedia => https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final ;; Emiliano Martínez, Wikipedia => https://en.wikipedia.org/wiki/Emiliano_Mart%C3%ADnez ;; 2022 UEFA Champions League final, Wikipedia => https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final ;; Marc Guéhi, Wikipedia => https://en.wikipedia.org/wiki/Marc_Gu%C3%A9hi
 ---
 
 ## Why it matters
 
-In this lesson: Levi Colwill, Reece James, Wesley Fofana, Lisandro Martínez, Cristian Romero, Pedro Porro, Destiny Udogie, Marc Guéhi, Leny Yoro, Matthijs de Ligt, Diogo Dalot, Kim Min-jae, Jonathan Tah, Nico Schlotterbeck, Josip Stanišić, Giovanni Di Lorenzo, Alessandro Buongiorno, Gleison Bremer, Lucas Hernández, Robin Le Normand, José María Giménez, Nahuel Molina, Pau Torres, Aymeric Laporte, Antonee Robinson, Moïse Bombito, Alistair Johnston, Alisson, Thibaut Courtois, Gianluigi Donnarumma, Emiliano Martínez, Ederson and Jan Oblak.
+In this lesson: Chelsea's Reece James and Levi Colwill, Cristian Romero, Marc Guéhi, Canada's Alistair Johnston, Thibaut Courtois and Emiliano Martínez.
+
+Finals are usually tight, and in tight games defenders and goalkeepers decide trophies. The players in this lesson have each won a major final mostly by stopping the other team, which is why clubs value them as highly as many forwards.
 
 ## The basic idea
 
-Levi Colwill: English centre-back from Chelsea's academy.
+A good defence is a unit, and every member has a role. **Reece James**, a right-back from Chelsea's academy, became the club's captain, and **Levi Colwill**, another Chelsea academy product, is a left-footed centre-back who can pass through the lines. **Cristian Romero** of Argentina is an aggressive centre-back who steps out to win the ball early; he won the 2022 World Cup and lifted the 2025 Europa League with Tottenham. **Marc Guéhi** captained Crystal Palace to their first major trophy, the 2025 FA Cup, beating Manchester City 1-0. **Alistair Johnston**, a right-back from Ontario, moved from MLS to Celtic in 2023 and has won Scottish titles there.
 
-Reece James: English right-back and Chelsea captain.
+Behind them, the goalkeeper is the last line. **Thibaut Courtois** of Belgium, about 2 m tall, uses his reach to cover the goal. **Emiliano Martínez** of Argentina is known as a shootout specialist and for unsettling penalty takers.
 
-Wesley Fofana: French centre-back at Chelsea.
+## How it works
 
-Lisandro Martínez: Argentine centre-back and World Cup winner, known for aggression despite his size.
+Keepers win finals in two ways: big saves in open play and saves in shootouts. Shootouts reward preparation, since keepers study where each taker usually aims, and composure, since one save can be enough.
 
-Cristian Romero: Argentine centre-back and World Cup winner, Tottenham captain.
+Example: Two finals in 2022. On May 28, Courtois made nine saves as Real Madrid beat Liverpool 1-0 in the Champions League final in Paris, and was named man of the match. On December 18, in the World Cup final, Argentina and France were 3-3 in the 123rd minute when Randal Kolo Muani went clean through; Martínez blocked his shot with an outstretched leg. In the shootout he saved from Kingsley Coman, Aurélien Tchouaméni missed, and Argentina won 4-2. Martínez won the Golden Glove as the tournament's best keeper.
 
-Pedro Porro: Spanish attacking right-back at Tottenham.
+## Watch out for
 
-Destiny Udogie: Italian left-back at Tottenham.
-
-Marc Guéhi: English centre-back who captained Crystal Palace to the 2025 FA Cup.
-
-Leny Yoro: French centre-back who joined Man United as a teenager from Lille.
-
-Matthijs de Ligt: Dutch centre-back who captained Ajax at 19.
-
-Diogo Dalot: Portuguese full-back at Man United.
-
-Kim Min-jae: South Korean centre-back who helped Napoli win Serie A, then joined Bayern.
-
-Jonathan Tah: German centre-back from Leverkusen's unbeaten side, who joined Bayern in 2025.
-
-Nico Schlotterbeck: German centre-back at Borussia Dortmund.
-
-Josip Stanišić: Croatian defender who won the Bundesliga on loan at Leverkusen.
-
-Giovanni Di Lorenzo: Italian right-back and Napoli captain.
-
-Alessandro Buongiorno: Italian centre-back at Napoli.
-
-## More to know
-
-Gleison Bremer: Brazilian centre-back at Juventus.
-
-Lucas Hernández: French defender and 2018 World Cup winner.
-
-What is the position for Robin Le Normand? Defender.
-
-José María Giménez: Uruguayan centre-back at Atlético Madrid.
-
-Nahuel Molina: Argentine right-back and World Cup winner who scored in the 2022 quarter-final.
-
-Pau Torres: Spanish left-footed centre-back.
-
-What is the position for Aymeric Laporte? Defender.
-
-Antonee Robinson: US left-back at Fulham, nicknamed "Jedi," one of the Premier League's top assist providers from defence.
-
-Moïse Bombito: Canadian centre-back with pace who moved to Europe after MLS.
-
-Alistair Johnston: Canadian right-back who won trophies with Celtic.
-
-Alisson: Brazilian goalkeeper and Liverpool's Champions League and Premier League winner, known for calm and shot-stopping.
-
-Thibaut Courtois: Belgian goalkeeper who was man of the match in Real Madrid's 2022 Champions League final win.
-
-Gianluigi Donnarumma: Italian goalkeeper who was player of the tournament at Euro 2020 and a hero of PSG's 2025 Champions League run.
-
-Emiliano Martínez: Argentine goalkeeper known for penalty-shootout heroics and mind games, won the 2022 World Cup Golden Glove.
-
-Ederson: Brazilian goalkeeper with elite passing range, Man City treble winner.
-
-Jan Oblak: Slovenian goalkeeper and Atlético Madrid's long-time rock.
+A shootout save is not the only way a keeper wins it. Martínez saved one penalty and France missed another, so France scored two of four. In a shootout, pressure on the takers matters as much as the keeper's dives. Shootout records are also small samples, so a keeper can look like a specialist after only a few good nights.
 
 ## Questions
 
 Type: short
-Q: English centre-back from Chelsea's academy. Which player or legend is this?
-A: Levi Colwill
-Choices: Myles Lewis-Skelly ; Weston McKennie
+Q: Which trophy did Marc Guéhi lift as Crystal Palace captain in 2025?
+A: The FA Cup
+Also: FA Cup
+Choices: The League Cup ; The Conference League ; The Community Shield
+Why: Palace beat Manchester City 1-0 for their first major trophy.
 
 Type: short
-Q: Argentine centre-back and World Cup winner, known for aggression despite his size. Which player or legend is this?
-A: Lisandro Martínez
-Choices: Phil Foden ; George Weah
+Q: Which two major trophies has Cristian Romero won since 2022?
+A: The World Cup and the Europa League
+Also: World Cup and Europa League
+Choices: The Copa América final and the Champions League ; The Premier League and the FA Cup ; The Club World Cup and the League Cup
+Why: He won the 2022 World Cup with Argentina and the 2025 Europa League with Tottenham.
 
 Type: short
-Q: Italian left-back at Tottenham. Which player or legend is this?
-A: Destiny Udogie
-Choices: Marc-André ter Stegen ; Beth Mead
+Q: How many saves did Thibaut Courtois make in the 2022 Champions League final?
+A: Nine
+Also: 9
+Choices: Five ; Twelve ; Three
+Why: Real Madrid beat Liverpool 1-0, and he was man of the match.
 
 Type: short
-Q: Dutch centre-back who captained Ajax at 19. Which player or legend is this?
-A: Matthijs de Ligt
-Choices: Robert Lewandowski ; Maxime Crépeau
+Q: Whose late shot did Emiliano Martínez block in the 123rd minute of the 2022 World Cup final?
+A: Randal Kolo Muani
+Also: Kolo Muani
+Choices: Kylian Mbappé ; Olivier Giroud ; Antoine Griezmann
+Why: It was 3-3, and the save took the game to penalties.
 
 Type: short
-Q: German centre-back at Borussia Dortmund. Which player or legend is this?
-A: Nico Schlotterbeck
-Choices: Dani Carvajal ; Joško Gvardiol
+Q: What score did Argentina win the 2022 World Cup final shootout by?
+A: 4-2
+Also: 4 2
+Choices: 5-3 ; 3-2 ; 4-3
+Why: Martínez saved from Coman and Tchouaméni missed.
 
 Type: short
-Q: Italian centre-back at Napoli. Which player or legend is this?
-A: Alessandro Buongiorno
-Choices: Endrick ; Arsène Wenger
-
-Type: short
-Q: What is the position for Robin Le Normand?
-A: Defender
-Choices: Karl-Heinz Rummenigge ; Lucy Bronze
-
-Type: short
-Q: What is the position for Aymeric Laporte?
-A: Defender
-Choices: Gordon Banks ; Mason Mount
-
-Type: short
-Q: Canadian right-back who won trophies with Celtic. Which player or legend is this?
-A: Alistair Johnston
-Choices: Martín Zubimendi ; Eric Cantona
-
-Type: short
-Q: Italian goalkeeper who was player of the tournament at Euro 2020 and a hero of PSG's 2025 Champions League run. Which player or legend is this?
-A: Gianluigi Donnarumma
-Choices: Fernando Torres ; Ismaël Koné
+Q: Which Scottish club did Canada's Alistair Johnston join in 2023?
+A: Celtic
+Also: Celtic FC
+Choices: Rangers ; Hearts ; Aberdeen
+Why: He moved from CF Montréal and won league titles in Glasgow.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Levi Colwill, Reece James, Wesley Fofana, Lisandro Martínez).
-Model: Levi Colwill: English centre-back from Chelsea's academy. Reece James: English right-back and Chelsea captain. Wesley Fofana: French centre-back at Chelsea.
-
-Type: explain
-Q: Compare Levi Colwill and Reece James. What is each one, and what is the key difference between them?
-Model: Levi Colwill: English centre-back from Chelsea's academy. Reece James: English right-back and Chelsea captain.
-
-Type: explain
-Q: Compare Wesley Fofana and Lisandro Martínez. What is each one, and what is the key difference between them?
-Model: Wesley Fofana: French centre-back at Chelsea. Lisandro Martínez: Argentine centre-back and World Cup winner, known for aggression despite his size.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Lucas Hernández ; Gianluigi Donnarumma ; Nahuel Molina ; Marc Guéhi
-Why: Lucas Hernández: 2018. Gianluigi Donnarumma: 2020. Nahuel Molina: 2022. Marc Guéhi: 2025.
+Q: Why does a team's defence depend on more than its best individual defender?
+Model: Defending is about spacing and timing as a group: if one player steps out like Romero, others must cover the gap behind him. A brilliant defender in a badly organized line still gets caught out. Finals like Palace's 2025 win are won by the whole unit holding its shape.
+Why: Defence is collective, even when one player gets the headlines.

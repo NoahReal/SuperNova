@@ -1,103 +1,82 @@
 ---
 id: estimation-expected-valu-2
-title: Standard deviation, Normal distribution and Central limit theorem
+title: Standard deviation, the bell curve and the central limit theorem
 unit: estimation-expected-valu
 visuals: cmap:Standard deviation ; Normal distribution ; Central limit theorem ; Standard error ; Expected value ; Risk vs uncertainty | links
 builds_on: estimation-expected-valu-1
+sources: Central limit theorem, Wikipedia => https://en.wikipedia.org/wiki/Central_limit_theorem ;; Standard error, Wikipedia => https://en.wikipedia.org/wiki/Standard_error ;; Galton board, Wikipedia => https://en.wikipedia.org/wiki/Galton_board ;; Knightian uncertainty, Wikipedia => https://en.wikipedia.org/wiki/Knightian_uncertainty
 ---
 
 ## Why it matters
 
-In this lesson: Standard deviation, Normal distribution, Central limit theorem, Standard error, Expected value and Risk vs uncertainty.
+In this lesson: standard deviation, the normal distribution, the central limit theorem, standard error, expected value, and risk versus uncertainty.
+
+Test scores, manufacturing tolerances, polls and investment returns are all described with these ideas. If you know what a standard deviation is and why averages behave so nicely, you can read most statistics in the news without a formula sheet.
 
 ## The basic idea
 
-What does standard deviation describe? How spread out values are around the mean.
+The **expected value**, or mean, tells you the centre. The **standard deviation** tells you how spread out the values are around it. A class where everyone scores between 70 and 80 has a small standard deviation; one with scores from 30 to 100 has a large one.
 
-Why is the normal distribution so common? The central limit theorem makes sums and averages of many independent effects approximately normal.
+The **normal distribution** is the bell curve: symmetric, with most values near the middle and fewer far out. It shows up so often because of the **central limit theorem**: when you add up or average many independent random effects, the result is close to normal, whatever shape each single effect had.
 
-What does the central limit theorem state? The distribution of sample means approaches a normal distribution as sample size grows, regardless of the original shape.
+The **standard error** is the standard deviation of a sample average, not of the data. It equals the standard deviation divided by the square root of the sample size, so averages from bigger samples bounce around less.
 
-How is standard error different from standard deviation? Standard error measures the variability of a sample statistic; standard deviation measures the variability of the data.
-
-What is expected value? The probability-weighted average of all possible outcomes.
-
-What is the difference between risk and uncertainty? Risk has known probabilities; uncertainty has unknown or unknowable ones.
+Finally, the economist Frank Knight in 1921 split **risk**, where you know the odds (a dice game), from **uncertainty**, where you cannot know them (whether a new technology will catch on). Expected value works well for risk but can give false confidence under uncertainty.
 
 ## How it works
 
-Standard deviation: It is the square root of the average squared deviation.
-
-Normal distribution: Many small independent influences add up.
-
-Central limit theorem: Averaging smooths out irregularities.
-
-Standard error: It equals standard deviation divided by the square root of n.
-
-Expected value: Multiply each outcome by its probability and sum.
-
-Risk vs uncertainty: Insurance can price risk but struggles with true uncertainty.
+Example: Roll one fair die. Every face from 1 to 6 is equally likely, so the distribution is flat, not a bell. The mean is 3.5 and the standard deviation is about 1.71. Now roll 30 dice and average them, again and again. Those averages pile up in a bell shape around 3.5. Their spread is the standard error: 1.71 ÷ √30 = 1.71 ÷ 5.48 ≈ 0.31. So about 95 percent of the 30-dice averages land within 2 × 0.31 of 3.5, roughly between 2.9 and 4.1. Francis Galton showed the same effect in the 1870s with his "bean machine": balls bounce left or right off rows of pins, and the pile at the bottom forms a bell curve.
 
 ## Watch out for
 
-Standard deviation: It is sensitive to outliers and best suited to roughly symmetric data.
-
-Normal distribution: Real data, especially in finance, have fatter tails than a normal distribution.
-
-Central limit theorem: It needs independent samples and finite variance.
-
-Standard error: Larger samples shrink standard error but not the spread of the data.
-
-Expected value: It ignores risk, so a positive expected value bet can still ruin you.
-
-Risk vs uncertainty: Treating uncertainty as risk gives false precision.
+Don't confuse standard deviation with standard error. The standard deviation of people's heights does not shrink if you measure more people; the standard error of the average height does. If a report gives a tiny "±" value, check which one it is.
 
 ## Questions
 
-Type: recall
-Q: What does standard deviation describe?
-A: How spread out values are around the mean.
-Choices: The number of pairs grows quadratically (about 253 pairs for 23 people). ; Break a question into factors you can roughly estimate and multiply them, errors tend to cancel.
-Why: It is the square root of the average squared deviation. It is sensitive to outliers and best suited to roughly symmetric data.
+Type: short
+Q: What does standard deviation measure?
+A: How spread out values are around the mean
+Also: spread ; variability of the data
+Choices: The centre of the data ; The most common value ; The chance the mean is correct
+Why: A small standard deviation means values cluster close to the mean.
 
-Type: recall
-Q: Why is the normal distribution so common?
-A: The central limit theorem makes sums and averages of many independent effects approximately normal.
-Choices: Break a question into factors you can roughly estimate and multiply them, errors tend to cancel. ; Distributions where extreme events are far more likely than a normal curve predicts.
-Why: Many small independent influences add up. Real data, especially in finance, have fatter tails than a normal distribution.
+Type: short
+Q: What does the central limit theorem say about averages of many independent values?
+A: Their distribution is close to normal
+Also: they form a bell curve ; approximately normal
+Choices: They are always exactly equal to the mean ; They follow the shape of the original data ; They become more spread out
+Why: Averaging smooths out the original shape into a bell curve.
 
-Type: recall
-Q: What does the central limit theorem state?
-A: The distribution of sample means approaches a normal distribution as sample size grows, regardless of the original shape.
-Choices: When data are skewed or have outliers, because the median is not pulled by extremes. ; It measures how widely outcomes vary, a common proxy for risk.
-Why: Averaging smooths out irregularities. It needs independent samples and finite variance.
+Type: short
+Q: How do you calculate the standard error of a mean?
+A: Standard deviation divided by the square root of n
+Also: SD / √n ; s / √n
+Choices: Standard deviation times n ; Standard deviation divided by n squared ; Mean divided by n
+Why: Larger samples give more stable averages, shrinking with √n.
 
-Type: recall
-Q: How is standard error different from standard deviation?
-A: Standard error measures the variability of a sample statistic, standard deviation measures the variability of the data.
-Choices: When data are skewed or have outliers, because the median is not pulled by extremes. ; Random fluctuations average out as sample size grows.
-Why: It equals standard deviation divided by the square root of n. Larger samples shrink standard error but not the spread of the data.
+Type: short
+Q: A die has a standard deviation of about 1.71. What is the standard error of the average of 30 dice?
+A: About 0.31
+Also: 0.31
+Choices: About 1.71 ; About 0.06 ; About 5.48
+Why: 1.71 ÷ √30 = 1.71 ÷ 5.48 ≈ 0.31.
 
-Type: recall
-Q: What is expected value?
-A: The probability-weighted average of all possible outcomes.
-Choices: How spread out values are around the mean. ; Random fluctuations average out as sample size grows.
-Why: Multiply each outcome by its probability and sum. It ignores risk, so a positive expected value bet can still ruin you.
+Type: short
+Q: Which economist distinguished risk from uncertainty in 1921?
+A: Frank Knight
+Also: Knight
+Choices: John Maynard Keynes ; Milton Friedman ; Adam Smith
+Why: Knight argued profit comes from bearing uncertainty that cannot be measured.
 
-Type: recall
-Q: What is the difference between risk and uncertainty?
-A: Risk has known probabilities, uncertainty has unknown or unknowable ones.
-Choices: Simple models have high bias but low variance, complex models have low bias but high variance. ; A model fits noise in the training data and performs worse on new data.
-Why: Insurance can price risk but struggles with true uncertainty. Treating uncertainty as risk gives false precision.
+Type: short
+Q: Betting on a fair coin involves which: risk or uncertainty?
+A: Risk
+Choices: Uncertainty ; Neither ; Both equally
+Why: The probabilities are known exactly, which is Knight's definition of risk.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Standard deviation, Normal distribution, Central limit theorem, Standard error).
-Model: What does standard deviation describe? How spread out values are around the mean. Why is the normal distribution so common? The central limit theorem makes sums and averages of many independent effects approximately normal. What does the central limit theorem state? The distribution of sample means approaches a normal distribution as sample size grows, regardless of the original shape.
-
-Type: explain
-Q: Compare Standard deviation and Normal distribution. What is each one, and what is the key difference between them?
-Model: What does standard deviation describe? How spread out values are around the mean. Why is the normal distribution so common? The central limit theorem makes sums and averages of many independent effects approximately normal.
-
-Type: explain
-Q: Compare Central limit theorem and Standard error. What is each one, and what is the key difference between them?
-Model: What does the central limit theorem state? The distribution of sample means approaches a normal distribution as sample size grows, regardless of the original shape. How is standard error different from standard deviation? Standard error measures the variability of a sample statistic, standard deviation measures the variability of the data.
+Type: short
+Q: What device did Francis Galton build to show a bell curve forming?
+A: A bean machine
+Also: Galton board ; quincunx
+Choices: A slot machine ; A roulette wheel ; An abacus
+Why: Balls bouncing off rows of pins pile up in a bell shape.

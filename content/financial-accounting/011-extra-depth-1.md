@@ -1,124 +1,90 @@
 ---
 id: extra-depth-1
-title: Revenue recognition, Contra account and Closing entries
+title: Revenue recognition, contra accounts and closing the books
 unit: extra-depth
 visuals: cmap:Revenue recognition ; Contra account ; Closing entries ; Inventory methods ; Trial balance ; Accounts receivable ; Goodwill ; Equity | links
+sources: Closing entries, Wikipedia => https://en.wikipedia.org/wiki/Closing_entries ;; Contra account, Wikipedia => https://en.wikipedia.org/wiki/Contra_account ;; Retained earnings, Wikipedia => https://en.wikipedia.org/wiki/Retained_earnings ;; Revenue recognition, Wikipedia => https://en.wikipedia.org/wiki/Revenue_recognition
 ---
 
 ## Why it matters
 
-In this lesson: Revenue recognition, Contra account, Closing entries, Inventory methods, Trial balance, Accounts receivable, Goodwill and Equity.
+In this lesson: revenue recognition, contra accounts, closing entries, FIFO, the trial balance, the allowance for doubtful accounts, goodwill and retained earnings.
+
+These mechanics run at the end of every accounting period. Getting them right is what lets this year's profit stand on its own and next year start from zero.
 
 ## The basic idea
 
-When is revenue recognized under accrual accounting? When it is earned, as performance obligations are satisfied.
+Some accounts track a single period and must be reset; others carry forward forever.
 
-What is a contra asset account? An account that reduces an asset, like accumulated depreciation.
+Under accrual accounting, revenue is recognized when it's earned, as each **performance obligation** is satisfied, not when cash arrives.
 
-What do closing entries do? Reset temporary accounts to zero and move net income to retained earnings.
+A **contra account** sits beside a main account and reduces it. **Accumulated depreciation** reduces equipment; the **allowance for doubtful accounts** reduces receivables. Keeping them separate preserves the original cost while showing the net amount.
 
-What is FIFO? First-in, first-out costing, assuming oldest costs expense first.
-
-What is a trial balance? A list of all account balances checking that debits equal credits.
-
-What is the allowance for doubtful accounts? An estimate of receivables unlikely to be collected.
-
-What is goodwill? The premium paid over fair value of net assets in an acquisition.
-
-What is retained earnings? Cumulative profits not paid out as dividends.
+**Temporary accounts**, meaning revenue, expenses and dividends, measure one period. **Closing entries** bring them to zero and move the period's net income, less dividends, into **retained earnings**, the cumulative profit a company has kept rather than paid out. Permanent accounts, meaning assets, liabilities and equity, carry their balances forward.
 
 ## How it works
 
-Revenue recognition: It matches revenue to period.
+Example: At year-end, Cabot Trail Tours has revenue of $90,000, expenses of $65,000, dividends of $10,000 and opening retained earnings of $40,000. The closing entries are:
+1. Debit revenue $90,000; credit income summary $90,000.
+2. Debit income summary $65,000; credit expenses $65,000.
+3. Debit income summary $25,000; credit retained earnings $25,000 (the net income).
+4. Debit retained earnings $10,000; credit dividends $10,000.
 
-Contra account: It shows book value.
+Each entry balances. Retained earnings end at $40,000 + $25,000 − $10,000 = $55,000, and every temporary account starts next year at zero.
 
-Closing entries: They prepare the next period.
+On the balance sheet, Cabot's van shows as equipment $50,000 less accumulated depreciation $20,000, a net book value of $30,000. Its receivables of $12,000 less an allowance of $800 show at $11,200.
 
-Inventory methods: In inflation it gives higher profit.
-
-Trial balance: It spots recording errors.
-
-Accounts receivable: It matches bad debt to sales.
-
-Goodwill: It is tested for impairment.
-
-Equity: It links statements.
+Other items in this unit: **FIFO** assumes the oldest costs are expensed first. A **trial balance** lists all account balances to check that debits equal credits, before and after closing. **Goodwill** is the premium paid over the fair value of net assets in an acquisition, and it is never closed, since it's a permanent asset account.
 
 ## Watch out for
 
-Revenue recognition: Waiting for cash.
-
-Contra account: Treating it as a liability.
-
-Closing entries: Closing balance sheet accounts.
-
-Trial balance: Assuming it proves accuracy.
-
-Accounts receivable: Writing off only when known.
-
-Goodwill: Amortizing it under IFRS.
-
-Equity: Treating it as cash.
+Closing dividends to the income summary. Dividends are a distribution to owners, not an expense, so they don't reduce net income. They're closed straight to retained earnings.
 
 ## Questions
 
-Type: recall
+Type: short
+Q: What does a contra asset account do?
+A: Reduces the balance of a related asset
+Choices: Increases an asset ; Records revenue ; Replaces the asset account
+Why: Accumulated depreciation, for example, reduces equipment to its net book value.
+
+Type: short
+Q: Which account is closed at year-end?
+A: Rent expense
+Choices: Cash ; Accounts payable ; Equipment
+Why: Expenses are temporary accounts; assets and liabilities carry forward.
+
+Type: short
+Q: Revenue $90,000 and expenses $65,000. How much is credited to retained earnings when the income summary is closed?
+A: $25,000
+Choices: $90,000 ; $155,000 ; $15,000
+Why: The income summary balance equals net income, $90,000 − $65,000.
+
+Type: short
+Q: Opening retained earnings $40,000, net income $25,000, dividends $10,000. What is ending retained earnings?
+A: $55,000
+Choices: $65,000 ; $75,000 ; $45,000
+Why: 40,000 + 25,000 − 10,000 = 55,000.
+
+Type: short
+Q: Equipment costs $50,000 with accumulated depreciation of $20,000. What is its net book value?
+A: $30,000
+Choices: $70,000 ; $50,000 ; $20,000
+Why: The contra account reduces cost to the net amount.
+
+Type: short
+Q: Where are dividends closed?
+A: Directly to retained earnings
+Choices: To the income summary ; To cash ; To revenue
+Why: Dividends are distributions to owners, not expenses.
+
+Type: short
 Q: When is revenue recognized under accrual accounting?
-A: When it is earned, as performance obligations are satisfied.
-Choices: A list of all account balances checking that debits equal credits. ; First-in, first-out costing, assuming oldest costs expense first.
-Why: It matches revenue to period. Waiting for cash.
-
-Type: recall
-Q: What is a contra asset account?
-A: An account that reduces an asset, like accumulated depreciation.
-Choices: An estimate of receivables unlikely to be collected. ; The premium paid over fair value of net assets in an acquisition.
-Why: It shows book value. Treating it as a liability.
-
-Type: recall
-Q: What do closing entries do?
-A: Reset temporary accounts to zero and move net income to retained earnings.
-Choices: When it is earned, as performance obligations are satisfied. ; The premium paid over fair value of net assets in an acquisition.
-Why: They prepare the next period. Closing balance sheet accounts.
-
-Type: recall
-Q: What is FIFO?
-A: First-in, first-out costing, assuming oldest costs expense first.
-Choices: Reset temporary accounts to zero and move net income to retained earnings. ; An estimate of receivables unlikely to be collected.
-Why: In inflation it gives higher profit.
-
-Type: recall
-Q: What is a trial balance?
-A: A list of all account balances checking that debits equal credits.
-Choices: Reset temporary accounts to zero and move net income to retained earnings. ; An estimate of receivables unlikely to be collected.
-Why: It spots recording errors. Assuming it proves accuracy.
-
-Type: recall
-Q: What is the allowance for doubtful accounts?
-A: An estimate of receivables unlikely to be collected.
-Choices: Cumulative profits not paid out as dividends. ; Reset temporary accounts to zero and move net income to retained earnings.
-Why: It matches bad debt to sales. Writing off only when known.
-
-Type: recall
-Q: What is goodwill?
-A: The premium paid over fair value of net assets in an acquisition.
-Choices: An estimate of receivables unlikely to be collected. ; First-in, first-out costing, assuming oldest costs expense first.
-Why: It is tested for impairment. Amortizing it under IFRS.
-
-Type: recall
-Q: What is retained earnings?
-A: Cumulative profits not paid out as dividends.
-Choices: An estimate of receivables unlikely to be collected. ; When it is earned, as performance obligations are satisfied.
-Why: It links statements. Treating it as cash.
+A: When a performance obligation is satisfied
+Choices: When cash is received ; When an invoice is printed ; At year-end only
+Why: Earning the revenue, by delivering control, triggers recognition.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Revenue recognition, Contra account, Closing entries, Inventory methods).
-Model: When is revenue recognized under accrual accounting? When it is earned, as performance obligations are satisfied. What is a contra asset account? An account that reduces an asset, like accumulated depreciation. What do closing entries do? Reset temporary accounts to zero and move net income to retained earnings.
-
-Type: explain
-Q: Compare Revenue recognition and Contra account. What is each one, and what is the key difference between them?
-Model: When is revenue recognized under accrual accounting? When it is earned, as performance obligations are satisfied. What is a contra asset account? An account that reduces an asset, like accumulated depreciation.
-
-Type: explain
-Q: Compare Closing entries and Inventory methods. What is each one, and what is the key difference between them?
-Model: What do closing entries do? Reset temporary accounts to zero and move net income to retained earnings. What is FIFO? First-in, first-out costing, assuming oldest costs expense first.
+Q: Why must revenue and expense accounts be closed at the end of each year?
+Model: They measure performance for a single period, so their balances must start at zero to measure next year's results separately. Closing moves the year's net income into retained earnings, where it accumulates. Without closing, every year's revenue would pile on top of the last.
+Why: Temporary accounts measure one period; retained earnings carries the total forward.

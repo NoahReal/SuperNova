@@ -1,78 +1,85 @@
 ---
 id: landmark-films-2
-title: Citizen Kane, Casablanca and Seven Samurai
+title: Classic landmarks, from Citizen Kane to The Godfather
 unit: landmark-films
 visuals: cmap:Citizen Kane ; Casablanca ; Seven Samurai ; Vertigo / Psycho ; Lawrence of Arabia ; 2001: A Space Odyssey ; The Godfather | map:Morocco ; Japan | links
 builds_on: landmark-films-1
+sources: Citizen Kane, Wikipedia => https://en.wikipedia.org/wiki/Citizen_Kane ;; Seven Samurai, Wikipedia => https://en.wikipedia.org/wiki/Seven_Samurai ;; Psycho (1960 film), Wikipedia => https://en.wikipedia.org/wiki/Psycho_(1960_film) ;; The Godfather, Wikipedia => https://en.wikipedia.org/wiki/The_Godfather
 ---
 
 ## Why it matters
 
-In this lesson: Citizen Kane, Casablanca, Seven Samurai, Vertigo / Psycho, Lawrence of Arabia, 2001: A Space Odyssey and The Godfather.
+In this lesson: Citizen Kane, Casablanca, Seven Samurai, Vertigo and Psycho, Lawrence of Arabia, 2001: A Space Odyssey and The Godfather.
+
+These films top "greatest of all time" lists and are still studied in film schools. When critics talk about deep focus, a shower scene or a match cut from a bone to a spaceship, they are pointing back to this group.
 
 ## The basic idea
 
-Citizen Kane: A reporter pieces together the life of dead newspaper tycoon Charles Foster Kane to learn the meaning of his last word: "Rosebud".
+- **Citizen Kane** (1941), directed by and starring **Orson Welles** at age 25, told a newspaper tycoon's life in flashbacks and used deep focus, keeping near and far objects sharp at once. Its mystery word is "Rosebud".
+- **Casablanca** (1942), with **Humphrey Bogart** and **Ingrid Bergman**, is a wartime romance in Morocco, full of famous lines like "Here's looking at you, kid." It won Best Picture.
+- **Seven Samurai** (1954), by **Akira Kurosawa**, follows villagers hiring seven samurai to fight bandits. It shaped the "assemble a team" story and was remade as the Western The Magnificent Seven (1960).
+- **Vertigo** (1958) and **Psycho** (1960), by **Alfred Hitchcock**. In 2012, a Sight and Sound critics' poll named Vertigo the greatest film ever, ending Citizen Kane's 50-year run at the top. Psycho killed off its star, Janet Leigh, early in the film.
+- **Lawrence of Arabia** (1962), by **David Lean**, with Peter O'Toole, is a desert epic shot in 70 mm.
+- **2001: A Space Odyssey** (1968), by **Stanley Kubrick**, used realistic special effects and the computer HAL 9000.
+- **The Godfather** (1972), by **Francis Ford Coppola**, with Marlon Brando and Al Pacino, told the story of the Corleone crime family. It won Best Picture.
 
-Casablanca: In wartime Morocco, cynical nightclub owner Rick must decide whether to help his lost love Ilsa and her Resistance-leader husband escape the Nazis.
+## How it works
 
-Seven Samurai: Farmers in 16th-century Japan hire seven masterless samurai to defend their village from bandits who will return at harvest.
+Directors in this era built meaning through the camera, not just dialogue. Hitchcock used editing to create fear: the shower scene in Psycho lasts about three minutes on screen but contains dozens of quick cuts, and you never clearly see the knife touch the victim. Your imagination fills the gap.
 
-Vertigo / Psycho: Vertigo: an ex-detective with a fear of heights becomes obsessed with a woman he's hired to follow.
+Example: The Sight and Sound poll is held once every ten years. Citizen Kane topped it in 1962, 1972, 1982, 1992 and 2002, five polls in a row. It was replaced only in the 2012 poll, so it held first place for 2012 minus 1962 = 50 years. Vertigo then led in 2012. In 2022, the top film was Chantal Akerman's Jeanne Dielman (1975), the first film by a woman to top the poll.
 
-## More to know
+## Watch out for
 
-Lawrence of Arabia: British officer T. E. Lawrence unites Arab tribes against the Ottoman Turks in the First World War and is changed by the desert and the war.
-
-2001: A Space Odyssey: From apes touching a mysterious monolith to a mission to Jupiter where the ship's computer HAL 9000 turns on the crew, a journey through human evolution.
-
-The Godfather: The aging head of the Corleone crime family is shot, and his reluctant youngest son Michael is drawn in and becomes a ruthless new Don.
+Seven Samurai is Japanese, not Chinese, and samurai are Japanese warriors. Kurosawa also influenced Star Wars: George Lucas has said The Hidden Fortress (1958) was an inspiration.
 
 ## Questions
 
 Type: short
-Q: A reporter pieces together the life of dead newspaper tycoon Charles Foster Kane to learn the meaning of his last word: "Rosebud". Which landmark film is this?
-A: Citizen Kane
-Choices: Schindler's List ; The Dark Knight
+Q: Who directed and starred in Citizen Kane?
+A: Orson Welles
+Also: Welles
+Choices: John Huston ; Humphrey Bogart ; Howard Hawks
+Why: He made it at age 25 for RKO.
 
 Type: short
-Q: In wartime Morocco, cynical nightclub owner Rick must decide whether to help his lost love Ilsa and her Resistance-leader husband escape the Nazis. Which landmark film is this?
-A: Casablanca
-Choices: The Matrix ; The Godfather
+Q: What is the famous mystery word in Citizen Kane?
+A: Rosebud
+Also: "Rosebud"
+Choices: Xanadu ; Casablanca ; Maltese
+Why: It is Kane's dying word; Xanadu is the name of his estate.
 
 Type: short
-Q: Farmers in 16th-century Japan hire seven masterless samurai to defend their village from bandits who will return at harvest. Which landmark film is this?
-A: Seven Samurai
-Choices: Back to the Future ; Jurassic Park
+Q: Which Western was a remake of Seven Samurai?
+A: The Magnificent Seven
+Also: Magnificent Seven
+Choices: The Searchers ; High Noon ; Shane
+Why: The 1960 film moved the story to the American West.
 
 Type: short
-Q: Vertigo: an ex-detective with a fear of heights becomes obsessed with a woman he's hired to follow. Which landmark film is this?
-A: Vertigo / Psycho
-Choices: Schindler's List ; Seven Samurai
+Q: Which film replaced Citizen Kane at the top of the 2012 Sight and Sound poll?
+A: Vertigo
+Also: Hitchcock's Vertigo
+Choices: Psycho ; The Godfather ; 2001: A Space Odyssey
+Why: Kane had led every poll since 1962.
 
 Type: short
-Q: British officer T. E. Lawrence unites Arab tribes against the Ottoman Turks in the First World War and is changed by the desert and the war. Which landmark film is this?
-A: Lawrence of Arabia
-Choices: The Jazz Singer ; Schindler's List
+Q: What is the name of the computer in 2001: A Space Odyssey?
+A: HAL 9000
+Also: HAL
+Choices: Skynet ; Mother ; Deep Thought
+Why: Kubrick's film made HAL one of cinema's most famous machines.
 
 Type: short
-Q: From apes touching a mysterious monolith to a mission to Jupiter where the ship's computer HAL 9000 turns on the crew, a journey through human evolution. Which landmark film is this?
-A: 2001: A Space Odyssey
-Choices: The Wizard of Oz ; The Birth of a Nation
+Q: Who directed The Godfather?
+A: Francis Ford Coppola
+Also: Coppola
+Choices: Martin Scorsese ; Brian De Palma ; Sergio Leone
+Why: The 1972 film won Best Picture, as did its sequel.
 
 Type: short
-Q: The aging head of the Corleone crime family is shot, and his reluctant youngest son Michael is drawn in and becomes a ruthless new Don. Which landmark film is this?
-A: The Godfather
-Choices: Pulp Fiction ; Schindler's List
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Citizen Kane, Casablanca, Seven Samurai, Vertigo / Psycho).
-Model: Citizen Kane: A reporter pieces together the life of dead newspaper tycoon Charles Foster Kane to learn the meaning of his last word: "Rosebud". Casablanca: In wartime Morocco, cynical nightclub owner Rick must decide whether to help his lost love Ilsa and her Resistance-leader husband escape the Nazis. Seven Samurai: Farmers in 16th-century Japan hire seven masterless samurai to defend their village from bandits who will return at harvest.
-
-Type: explain
-Q: Compare Citizen Kane and Casablanca. What is each one, and what is the key difference between them?
-Model: Citizen Kane: A reporter pieces together the life of dead newspaper tycoon Charles Foster Kane to learn the meaning of his last word: "Rosebud". Casablanca: In wartime Morocco, cynical nightclub owner Rick must decide whether to help his lost love Ilsa and her Resistance-leader husband escape the Nazis.
-
-Type: explain
-Q: Compare Seven Samurai and Vertigo / Psycho. What is each one, and what is the key difference between them?
-Model: Seven Samurai: Farmers in 16th-century Japan hire seven masterless samurai to defend their village from bandits who will return at harvest. Vertigo / Psycho: Vertigo: an ex-detective with a fear of heights becomes obsessed with a woman he's hired to follow.
+Q: For how many years did Citizen Kane top the Sight and Sound poll?
+A: 50 years
+Also: 50 ; fifty
+Choices: 10 years ; 30 years ; 70 years
+Why: It led from the 1962 poll until Vertigo replaced it in 2012.

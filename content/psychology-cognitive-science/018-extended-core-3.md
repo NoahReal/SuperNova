@@ -1,128 +1,84 @@
 ---
 id: extended-core-3
-title: Amygdala, Hippocampus and Sensation vs perception
+title: Amygdala, hippocampus, perception, attention, sleep and conditioning
 unit: extended-core
 visuals: photo:Amygdala | links
 builds_on: extended-core-2
 photo_from: pre-course-psychology/extended-core-3
+sources: Amygdala, Wikipedia => https://en.wikipedia.org/wiki/Amygdala ;; Inattentional blindness, Wikipedia => https://en.wikipedia.org/wiki/Inattentional_blindness ;; Sleep cycle, Wikipedia => https://en.wikipedia.org/wiki/Sleep_cycle ;; Reinforcement, Wikipedia => https://en.wikipedia.org/wiki/Reinforcement
 ---
 
 ## Why it matters
 
-In this lesson: Amygdala, Hippocampus, Sensation vs perception, Attention, Sleep stages, Learning, Operant conditioning and Reinforcement schedule.
+In this lesson: the amygdala, the hippocampus, sensation versus perception, attention, sleep stages, learning, operant conditioning and reinforcement schedules.
 
-It prepares the body to react. Damage impairs new learning.
+These topics link brain structures to everyday experience: why a sudden noise makes your heart race, why you miss things right in front of you, why sleep matters for exams and why some habits are so hard to break.
 
 ## The basic idea
 
-What is the amygdala known for? Processing fear and emotional salience.
+The **amygdala**, a pair of almond-shaped structures deep in the brain, flags emotionally important events, especially threats, and helps trigger the body's alarm response. It also responds to rewards and other emotionally significant events, so "fear centre" is too narrow. The **hippocampus** is essential for forming new long-term memories of facts and events, though memories are later stored across the cortex.
 
-What does the hippocampus do? Forms new long-term memories.
+**Sensation** is detecting a stimulus: light hitting the retina. **Perception** is interpreting it: recognizing a face. Optical illusions show that perception is an active guess, not a camera.
 
-What is the difference between sensation and perception? Sensation detects stimuli; perception interprets them.
+**Selective attention** is focusing on one thing while filtering out others. Attention is limited, which is why multitasking costs accuracy and time.
 
-What is selective attention? Focusing on one stimulus while filtering others.
+Sleep runs in cycles of about 90 minutes through lighter stages, deep slow-wave sleep and **REM sleep**, when brain activity looks much like waking and vivid dreams are common. Adults usually go through four to six cycles a night.
 
-What happens in REM sleep? Vivid dreaming and brain activity similar to waking.
-
-What is classical conditioning? Learning to link a neutral stimulus with a meaningful one.
-
-What is operant conditioning? Behaviour is shaped by its consequences.
-
-Which reinforcement schedule is most resistant to extinction? Variable ratio.
+**Classical conditioning** links a neutral stimulus to a meaningful one. **Operant conditioning** shapes behaviour by consequences. The **variable-ratio** schedule, rewards after an unpredictable number of responses, is the most resistant to extinction.
 
 ## How it works
 
-Amygdala: It prepares the body to react.
-
-Hippocampus: Damage impairs new learning.
-
-Sensation vs perception: Illusions show interpretation.
-
-Attention: Limits explain multitasking costs.
-
-Sleep stages: It supports memory and emotion.
-
-Learning: Pavlov showed it.
-
-Operant conditioning: Reinforcement increases behaviour.
-
-Reinforcement schedule: Slot machines use it.
+Example: In 1999, Daniel Simons and Christopher Chabris asked people to watch a video of students passing basketballs and count the passes by the team in white. Midway, a person in a gorilla suit walked into the scene, thumped their chest and walked off, about nine seconds on screen. Roughly half the viewers did not notice the gorilla at all. Their attention was locked on counting, so an unexpected and obvious event went unseen. This is called inattentional blindness.
 
 ## Watch out for
 
-Amygdala: Calling it the fear centre only.
-
-Hippocampus: Saying it stores all memories.
-
-Attention: Believing people multitask well.
-
-Sleep stages: Saying dreams happen only in REM.
-
-Learning: Mixing with operant conditioning.
-
-Operant conditioning: Thinking punishment teaches what to do.
-
-Reinforcement schedule: Saying continuous.
+Dreams do not happen only in REM sleep. They are most vivid and story-like in REM, but people woken from other stages also report dreams, usually shorter and less vivid. And punishment can stop a behaviour without teaching what to do instead; pairing it with reinforcement of a better behaviour works far better.
 
 ## Questions
 
 Type: short
-Q: What is the amygdala known for?
-A: Processing fear and emotional salience.
-Choices: Planning, decision making and impulse control. ; Emotions follow bodily reactions.
-Why: It prepares the body to react. Calling it the fear centre only.
+Q: Which brain structure helps flag threats and trigger the alarm response?
+A: The amygdala
+Also: amygdala
+Choices: The hippocampus ; The cerebellum ; The occipital lobe
+Why: It flags emotionally important events, especially threats.
 
 Type: short
-Q: What does the hippocampus do?
-A: Forms new long-term memories.
-Choices: The outcome that is measured. ; Meaningful processing and elaboration.
-Why: Damage impairs new learning. Saying it stores all memories.
+Q: Damage to which structure makes it hard to form new long-term memories?
+A: The hippocampus
+Also: hippocampus
+Choices: The amygdala ; The brainstem ; The spinal cord
+Why: Henry Molaison lost most of his hippocampus and could not form new declarative memories.
 
 Type: short
 Q: What is the difference between sensation and perception?
-A: Sensation detects stimuli, perception interprets them.
-Choices: Planning, decision making and impulse control. ; Sensory, short-term (working) and long-term.
-Why: Illusions show interpretation.
-
-Type: recall
-Q: What is selective attention?
-A: Focusing on one stimulus while filtering others.
-Choices: The gap where neurons communicate via neurotransmitters. ; Certain cognitive abilities, not all of intelligence.
-Why: Limits explain multitasking costs. Believing people multitask well.
-
-Type: recall
-Q: What happens in REM sleep?
-A: Vivid dreaming and brain activity similar to waking.
-Choices: Many studies fail to reproduce when repeated. ; Doing something for its own interest or enjoyment.
-Why: It supports memory and emotion. Saying dreams happen only in REM.
-
-Type: recall
-Q: What is classical conditioning?
-A: Learning to link a neutral stimulus with a meaningful one.
-Choices: The discomfort of holding conflicting beliefs or actions. ; People are less likely to help when others are present.
-Why: Pavlov showed it. Mixing with operant conditioning.
+A: Sensation detects stimuli; perception interprets them
+Also: detecting versus interpreting
+Choices: They are the same thing ; Sensation interprets; perception detects ; Perception happens only in sleep
+Why: Illusions show perception is active interpretation.
 
 Type: short
-Q: What is operant conditioning?
-A: Behaviour is shaped by its consequences.
-Choices: Roughly four to seven chunks briefly. ; Favouring information that supports existing beliefs.
-Why: Reinforcement increases behaviour. Thinking punishment teaches what to do.
+Q: In the 1999 gorilla study, about what share of viewers missed the gorilla?
+A: About half
+Also: 50% ; half
+Choices: Almost none ; About 5% ; Everyone
+Why: Focused attention on counting passes made an obvious event invisible.
+
+Type: short
+Q: About how long is one sleep cycle?
+A: About 90 minutes
+Also: 90 minutes ; an hour and a half
+Choices: About 10 minutes ; About 4 hours ; About 30 seconds
+Why: Adults usually pass through four to six cycles a night.
 
 Type: short
 Q: Which reinforcement schedule is most resistant to extinction?
-A: Variable ratio.
-Choices: Planning, decision making and impulse control. ; Both shape traits in combination.
-Why: Slot machines use it. Saying continuous.
+A: Variable ratio
+Also: variable-ratio
+Choices: Continuous ; Fixed interval ; Fixed ratio
+Why: When rewards are unpredictable, a dry spell does not signal the end.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Amygdala, Hippocampus, Sensation vs perception, Attention).
-Model: What is the amygdala known for? Processing fear and emotional salience. What does the hippocampus do? Forms new long-term memories. What is the difference between sensation and perception? Sensation detects stimuli, perception interprets them.
-
-Type: explain
-Q: Compare Amygdala and Hippocampus. What is each one, and what is the key difference between them?
-Model: What is the amygdala known for? Processing fear and emotional salience. What does the hippocampus do? Forms new long-term memories.
-
-Type: explain
-Q: Compare Sensation vs perception and Attention. What is each one, and what is the key difference between them?
-Model: What is the difference between sensation and perception? Sensation detects stimuli, perception interprets them. What is selective attention? Focusing on one stimulus while filtering others.
+Q: Why is talking on a phone while driving risky even with a hands-free device?
+Model: Attention is limited, so following a conversation draws resources away from watching the road. Like viewers who missed the gorilla, a distracted driver can look straight at a hazard and not notice it. The problem is the mental load, not just having a hand off the wheel.
+Why: Inattentional blindness shows that seeing requires attention.

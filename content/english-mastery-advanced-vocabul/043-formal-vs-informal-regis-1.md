@@ -4,124 +4,85 @@ title: Purchase vs buy, Commence vs start and Ascertain vs find out
 unit: formal-vs-informal-regis
 visuals: cmap:Purchase vs buy ; Commence vs start ; Ascertain vs find out ; Inquire vs ask ; Assist vs help ; Endeavour vs try ; Terminate vs end ; Utilize vs use | links
 photo_from: english-mastery-speaking-registe/formal-vs-informal-regis-1
+sources: Politics and the English Language, Wikipedia => https://en.wikipedia.org/wiki/Politics_and_the_English_Language ;; Plain Writing Act of 2010, Wikipedia => https://en.wikipedia.org/wiki/Plain_Writing_Act_of_2010 ;; Register (sociolinguistics), Wikipedia => https://en.wikipedia.org/wiki/Register_(sociolinguistics)
 ---
 
 ## Why it matters
 
-In this lesson: Purchase vs buy, Commence vs start, Ascertain vs find out, Inquire vs ask, Assist vs help, Endeavour vs try, Terminate vs end and Utilize vs use.
+In this lesson: purchase vs buy, commence vs start, ascertain vs find out, inquire vs ask, assist vs help, endeavour vs try, terminate vs end, and utilize vs use.
+
+Register is the level of formality you choose for a situation. A job application, a legal notice and a text to a friend need different words for the same idea. Knowing both the formal and everyday versions lets you match your audience, and know when formal words get in the way.
 
 ## The basic idea
 
-What is the formal word for buy? Purchase.
+Each pair has the same core meaning at different levels. **Purchase** is formal for buy. **Commence** is formal for start. **Ascertain** is formal for find out. **Inquire** is formal for ask (in Canada also spelled enquire). **Assist** is formal for help. **Endeavour** is formal for try. **Terminate** is formal for end. **Utilize** is formal for use.
 
-What is the formal word for start? Commence.
-
-What is the formal word for find out? Ascertain.
-
-What is the formal word for ask? Inquire.
-
-What is the formal word for help? Assist.
-
-What is the formal word for try? Endeavour.
-
-What is the formal word for end? Terminate.
-
-What is the formal word for use? Utilize.
+Many formal words come from Latin through French, while the everyday ones are older English words. That is why formal English often sounds longer and more abstract: commence, terminate and ascertain against start, end and find out.
 
 ## How it works
 
-Purchase vs buy: Example: Please purchase tickets in advance.
+Formal words suit formal settings. "The ceremony will commence at noon" fits a printed program. "I'm writing to inquire about a vacancy" fits a cover letter. "How may I assist you?" is standard customer service. "The contract was terminated" is legal language. "We endeavour to reply within 24 hours" fits a company policy page.
 
-Commence vs start: Example: The ceremony will commence at noon.
+In speech, though, most of these sound stiff. Saying "Shall we commence?" to friends is either a joke or odd. Even in writing, a formal word is only better if it adds precision or the setting truly demands it.
 
-Ascertain vs find out: Example: We must ascertain the facts.
-
-Inquire vs ask: Example: I'm writing to inquire about a vacancy.
-
-Assist vs help: Example: How may I assist you?
-
-Endeavour vs try: Example: We endeavour to reply within 24 hours.
-
-Terminate vs end: Example: The contract was terminated.
-
-Utilize vs use: Example: Utilize the tools provided.
+Example: Two famous calls for plain words. In his 1946 essay "Politics and the English Language", George Orwell set out rules for clear writing, including "Never use a long word where a short one will do." In 2010 the United States passed the Plain Writing Act, signed on October 13 by President Barack Obama, which requires federal agencies to write public documents in clear, plain language. The Government of Canada's own writing guidance for Canada.ca also asks writers to choose common words. Under such guidance, "utilize the tools provided" becomes "use the tools provided", and "commence" becomes "start".
 
 ## Watch out for
 
-Purchase vs buy: Purchase is formal; buy is neutral.
-
-Commence vs start: Sounds stiff in speech.
-
-Ascertain vs find out: Official writing.
-
-Inquire vs ask: Formal letters.
-
-Assist vs help: Customer service tone.
-
-Endeavour vs try: Formal or literary.
-
-Terminate vs end: Legal or technical.
-
-Utilize vs use: Often unnecessary; use is clearer.
+**Utilize** is the classic example of an unnecessary formal word. In most sentences, use says exactly the same thing more clearly. Some editors keep utilize only for the narrow sense of putting something to a practical use it was not designed for: "they utilized old tires as boat fenders". If in doubt, use use. Also, **terminate** can sound harsh in personal contexts; you terminate a contract, but you end a friendship.
 
 ## Questions
 
 Type: short
-Q: What is the formal word for buy?
-A: Purchase.
-Choices: Demonstrate. ; Terminate.
-Why: Example: Please purchase tickets in advance. Purchase is formal, buy is neutral.
+Q: Which is the formal equivalent of "buy" on a ticket website?
+A: Purchase
+Also: purchase
+Choices: Ascertain ; Terminate ; Endeavour
+Why: Purchase is formal; buy is neutral and works almost everywhere.
 
 Type: short
-Q: What is the formal word for start?
-A: Commence.
-Choices: Purchase. ; Regarding.
-Why: Example: The ceremony will commence at noon. Sounds stiff in speech.
+Q: A printed program says the ceremony will "___ at noon." Which formal word means start?
+A: Commence
+Also: commence ; begin
+Choices: Terminate ; Ascertain ; Utilize
+Why: Commence suits formal writing but sounds stiff in speech.
 
 Type: short
-Q: What is the formal word for find out?
-A: Ascertain.
-Choices: Terminate. ; Commence.
-Why: Example: We must ascertain the facts. Official writing.
+Q: "We must ___ the facts before acting." Which formal word means find out?
+A: Ascertain
+Also: ascertain
+Choices: Endeavour ; Inquire ; Assist
+Why: Ascertain is common in official and legal writing.
 
 Type: short
-Q: What is the formal word for ask?
-A: Inquire.
-Choices: Commence. ; Obtain.
-Why: Example: I'm writing to inquire about a vacancy. Formal letters.
+Q: Which formal verb fits a cover letter: "I am writing to ___ about the vacancy"?
+A: Inquire
+Also: inquire ; enquire
+Choices: Ascertain ; Terminate ; Commence
+Why: Inquire is the formal word for ask, standard in formal letters.
 
 Type: short
-Q: What is the formal word for help?
-A: Assist.
-Choices: Obtain. ; Endeavour.
-Why: Example: How may I assist you? Customer service tone.
+Q: "We ___ to reply within 24 hours." Which formal word means try?
+A: Endeavour
+Also: endeavour ; endeavor
+Choices: Assist ; Utilize ; Purchase
+Why: Endeavour is formal or literary; Canadian spelling keeps the u.
 
 Type: short
-Q: What is the formal word for try?
-A: Endeavour.
-Choices: Ascertain. ; Obtain.
-Why: Example: We endeavour to reply within 24 hours. Formal or literary.
+Q: Who wrote "Never use a long word where a short one will do" in a 1946 essay?
+A: George Orwell
+Also: Orwell
+Choices: Winston Churchill ; Ernest Hemingway ; Virginia Woolf
+Why: It comes from Orwell's essay "Politics and the English Language".
 
 Type: short
-Q: What is the formal word for end?
-A: Terminate.
-Choices: Utilize. ; Demonstrate.
-Why: Example: The contract was terminated. Legal or technical.
-
-Type: short
-Q: What is the formal word for use?
-A: Utilize.
-Choices: Commence. ; Inquire.
-Why: Example: Utilize the tools provided. Often unnecessary, use is clearer.
+Q: In most sentences, which word is clearer than "utilize"?
+A: Use
+Also: use
+Choices: Utilization ; Employ fully ; Leverage
+Why: Utilize usually adds length without adding meaning.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Purchase vs buy, Commence vs start, Ascertain vs find out, Inquire vs ask).
-Model: What is the formal word for buy? Purchase. What is the formal word for start? Commence. What is the formal word for find out? Ascertain.
-
-Type: explain
-Q: Compare Purchase vs buy and Commence vs start. What is each one, and what is the key difference between them?
-Model: What is the formal word for buy? Purchase. What is the formal word for start? Commence.
-
-Type: explain
-Q: Compare Ascertain vs find out and Inquire vs ask. What is each one, and what is the key difference between them?
-Model: What is the formal word for find out? Ascertain. What is the formal word for ask? Inquire.
+Q: Why might "How may I assist you?" suit a hotel front desk while "Can I help you?" suits a corner store?
+Model: Assist is more formal than help, so it matches the polished, service-focused tone a hotel wants to project. In a relaxed corner store, the same formal phrasing would sound stiff, so the everyday word help fits the setting better.
+Why: Register means matching your words to the situation, not always choosing the fanciest option.

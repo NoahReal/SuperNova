@@ -19,7 +19,7 @@ Russell Peters, from Brampton, Ontario, built a world following when clips of hi
 
 ## How it works
 
-Example: Schitt's Creek grew slowly. Its early seasons drew modest audiences in Canada, but after streaming made it easy to watch in the United States, word of mouth spread. At the Emmy Awards on September 20, 2020, after its final season, it won all seven major comedy awards, including best comedy series and all four lead and supporting acting prizes, for Eugene Levy, Catherine O'Hara, Dan Levy and Annie Murphy. Counting two awards from the earlier creative arts ceremony, it won nine Emmys that year, a record for a comedy in a single season.
+Example: Schitt's Creek grew slowly. Its early seasons drew modest audiences in Canada, but after streaming made it easy to watch in the United States, word of mouth spread. At the Emmy Awards on September 20, 2020, after its final season, it won all seven major comedy awards, including best comedy series and all four lead and supporting acting prizes, for Eugene Levy, Catherine O'Hara, Dan Levy and Annie Murphy. Counting two awards from the earlier creative arts ceremony, it won nine Emmys that year, at the time a record for a comedy in a single season.
 
 Seth Rogen of Vancouver started in Judd Apatow's TV series Freaks and Geeks (1999) and co-wrote Superbad (2007), with his childhood friend Evan Goldberg, based on their high-school years. Ricky Gervais, from England, co-created The Office (2001), whose cringe comedy built laughs from awkward silences, and he hosted the Golden Globes five times. In the same period, Chris Rock and Dave Chappelle made sharp social commentary central to stand-up.
 

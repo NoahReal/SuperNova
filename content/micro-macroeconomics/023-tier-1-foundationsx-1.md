@@ -44,7 +44,7 @@ Why: Scarcity exists even when markets clear; it is why choices are needed.
 
 Type: short
 Q: What does "other things equal" mean in the law of demand?
-A: Only the good's own price changes; income, tastes and other prices are held fixed
+A: Only the good's own price changes, while income, tastes and other prices are held fixed
 Also: ceteris paribus ; hold other factors constant
 Choices: All prices change at once ; Supply and demand are always equal ; Income always rises with price
 Why: Otherwise you can't tell a movement along the curve from a shift.

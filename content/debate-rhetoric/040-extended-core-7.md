@@ -1,130 +1,82 @@
 ---
 id: extended-core-7
-title: Public speaking, Active listening and Feedback
+title: Speaking, listening and judging sources
 unit: extended-core
 visuals: photo:Public speaking | links
 builds_on: extended-core-6
 photo_from: pre-course-writing-rhetoric/extended-core-7
+sources: Active listening, Wikipedia => https://en.wikipedia.org/wiki/Active_listening ;; Fact-checkers outperform historians in evaluating online information, Stanford News => https://news.stanford.edu/stories/2017/10/fact-checkers-outperform-historians-evaluating-online-information ;; Plain language, Wikipedia => https://en.wikipedia.org/wiki/Plain_language ;; Glossophobia, Wikipedia => https://en.wikipedia.org/wiki/Glossophobia
 ---
 
 ## Why it matters
 
-In this lesson: Public speaking, Active listening, Feedback, Plain language, Bias in language, Fact vs opinion, Logical fallacies and Source evaluation.
+In this lesson: public speaking, active listening, feedback, plain language, bias in language, fact versus opinion, fallacies in everyday talk, and evaluating sources.
 
-Preparation builds confidence. It improves communication.
+Communication runs both ways. You need to speak so people follow you, listen so you actually understand them, and judge what you read before you repeat it. These everyday skills matter in class presentations, job interviews, team meetings and every time you share something online.
 
 ## The basic idea
 
-How can you reduce speaking anxiety? Prepare, practise aloud and focus on the message.
+Fear of public speaking, called glossophobia, is one of the most common fears there is. The cure is preparation, not memorization: know your structure, practise aloud a few times, and focus on the message rather than on yourself. Memorizing every word makes you sound stiff and leaves you stuck if you lose your place.
 
-What is active listening? Giving full attention and checking understanding.
+**Active listening** means giving full attention, then checking you understood: "So you're saying the deadline is the problem, not the budget?" The usual failure is planning your reply while the other person is still talking. **Useful feedback** is specific, timely and about the work or behaviour, not the person: "Your second slide had too much text" beats "Good job" or "That was bad."
 
-What makes feedback useful? Specific, timely and focused on behaviour or work.
-
-What is plain language? Writing readers can understand at first reading.
-
-How can language show bias? Through stereotypes or loaded terms.
-
-How do fact and opinion differ? A fact can be checked; an opinion reflects a view.
-
-What is a false dilemma? Presenting only two options when more exist.
-
-How do you judge a web source? Check author, purpose, evidence and date.
+**Plain language** is writing people can understand on first reading. It is not dumbing down; it is respect for the reader. Language can also carry **bias** through stereotypes or loaded words: "the elderly" and "older adults" describe the same people, but the first can sound like a frail, separate group. No wording is perfectly neutral, so choose deliberately. Keep **facts**, which can be checked, separate from **opinions**, which express a view, and watch for fallacies like the false dilemma in ordinary conversation.
 
 ## How it works
 
-Public speaking: Preparation builds confidence.
+Example: In a 2017 study, researchers Sam Wineburg and Sarah McGrew of Stanford University asked three groups to judge unfamiliar websites: professional fact-checkers, history PhDs and Stanford undergraduates. The fact-checkers were far faster and more accurate. The difference was method. Historians and students read *vertically*, staying on the site and studying its "About" page and design. Fact-checkers read *laterally*: within seconds, they opened new tabs to see what other sources said about the site and who funded it. A polished site run by an interest group fooled many of the academics; the fact-checkers spotted it quickly. **Lateral reading** is now taught as a core source-checking skill.
 
-Active listening: It improves communication.
-
-Feedback: It enables improvement.
-
-Plain language: It widens access.
-
-Bias in language: Inclusive language is more accurate.
-
-Fact vs opinion: Arguments need both treated properly.
-
-Logical fallacies: It limits thinking.
-
-Source evaluation: Quality varies widely.
+To judge any source, ask four things: Who wrote it? Why was it written? What evidence does it give? When was it published?
 
 ## Watch out for
 
-Public speaking: Memorizing every word.
-
-Active listening: Planning your reply while others talk.
-
-Feedback: Vague praise or criticism.
-
-Plain language: Dumbing down.
-
-Bias in language: Assuming neutrality.
-
-Fact vs opinion: Calling strong opinions facts.
-
-Logical fallacies: Using it as a rhetorical tool.
-
-Source evaluation: Trusting the first result.
+Do not trust the first search result just because it ranks highly. Ranking reflects popularity and optimization, not accuracy. And do not call a strong opinion a fact. "This is the best phone on the market" is an opinion even when stated with total confidence; "This phone's battery lasted 14 hours in a published lab test" is a checkable claim.
 
 ## Questions
 
-Type: recall
-Q: How can you reduce speaking anxiety?
-A: Prepare, practise aloud and focus on the message.
-Choices: Presenting someone else's words or ideas as your own. ; A figure of speech comparing two things as the same.
-Why: Preparation builds confidence. Memorizing every word.
+Type: short
+Q: What is the best way to reduce public-speaking anxiety?
+A: Prepare and practise aloud
+Also: preparation and practice ; practise out loud
+Choices: Memorize every word ; Avoid rehearsing ; Read straight from the slides
+Why: Practice builds confidence while keeping delivery natural.
 
 Type: short
-Q: What is active listening?
-A: Giving full attention and checking understanding.
-Choices: Relevant, credible, current and sufficient. ; Check author, purpose, evidence and date.
-Why: It improves communication. Planning your reply while others talk.
-
-Type: recall
-Q: What makes feedback useful?
-A: Specific, timely and focused on behaviour or work.
-Choices: When exact wording matters or is striking. ; Specific words, simple structure and logical order.
-Why: It enables improvement. Vague praise or criticism.
-
-Type: recall
-Q: What is plain language?
-A: Writing readers can understand at first reading.
-Choices: A clear claim that the whole piece argues for. ; A fact can be checked, an opinion reflects a view.
-Why: It widens access. Dumbing down.
+Q: What is the most common failure of active listening?
+A: Planning your reply while the other person talks
+Also: thinking about your response instead of listening
+Choices: Asking clarifying questions ; Summarizing what you heard ; Making eye contact
+Why: You cannot fully understand someone while rehearsing your answer.
 
 Type: short
-Q: How can language show bias?
-A: Through stereotypes or loaded terms.
-Choices: A pronoun whose noun is ambiguous. ; An appeal to the audience's emotions.
-Why: Inclusive language is more accurate. Assuming neutrality.
-
-Type: recall
-Q: How do fact and opinion differ?
-A: A fact can be checked, an opinion reflects a view.
-Choices: Words that tell readers where the argument is going. ; Its is possessive, it's means it is.
-Why: Arguments need both treated properly. Calling strong opinions facts.
-
-Type: recall
-Q: What is a false dilemma?
-A: Presenting only two options when more exist.
-Choices: It credits ideas and lets readers check evidence. ; Use concrete detail rather than stating conclusions.
-Why: It limits thinking. Using it as a rhetorical tool.
+Q: Which is the most useful feedback?
+A: "Your second slide had too much text"
+Also: the specific one about the slide
+Choices: "Good job" ; "That was bad" ; "You're not a natural speaker"
+Why: Specific feedback about the work tells the person what to change.
 
 Type: short
-Q: How do you judge a web source?
-A: Check author, purpose, evidence and date.
-Choices: They feel complete and memorable. ; States the paragraph's main point.
-Why: Quality varies widely. Trusting the first result.
+Q: "Canada has ten provinces." Is this a fact or an opinion?
+A: A fact
+Also: fact
+Choices: An opinion ; A prediction ; A value judgment
+Why: It can be checked and confirmed.
+
+Type: short
+Q: What is lateral reading?
+A: Checking what other sources say about a site
+Also: opening new tabs to verify a source ; leaving the site to check it
+Choices: Reading the site's About page carefully ; Reading a page from top to bottom ; Skimming headlines only
+Why: Fact-checkers learn more from outside sources than from a site's own claims.
+
+Type: short
+Q: In the 2017 Stanford study, which group judged websites most accurately?
+A: Professional fact-checkers
+Also: fact-checkers
+Choices: History PhDs ; Stanford undergraduates ; Librarians
+Why: Their habit of reading laterally made them faster and more accurate.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Public speaking, Active listening, Feedback, Plain language).
-Model: How can you reduce speaking anxiety? Prepare, practise aloud and focus on the message. What is active listening? Giving full attention and checking understanding. What makes feedback useful? Specific, timely and focused on behaviour or work.
-
-Type: explain
-Q: Compare Public speaking and Active listening. What is each one, and what is the key difference between them?
-Model: How can you reduce speaking anxiety? Prepare, practise aloud and focus on the message. What is active listening? Giving full attention and checking understanding.
-
-Type: explain
-Q: Compare Feedback and Plain language. What is each one, and what is the key difference between them?
-Model: What makes feedback useful? Specific, timely and focused on behaviour or work. What is plain language? Writing readers can understand at first reading.
+Q: Why is plain language not the same as "dumbing down"?
+Model: Plain language keeps the full content and precision but removes unnecessary jargon, long sentences and vague phrasing so readers understand it on first reading. It treats the reader's time with respect. Dumbing down removes substance; plain language removes obstacles.
+Why: Clear writing serves expert and general readers alike.

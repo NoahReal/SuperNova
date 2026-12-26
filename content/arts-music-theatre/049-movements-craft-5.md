@@ -1,115 +1,92 @@
 ---
 id: movements-craft-5
-title: Musical notation, Ballet and Musical theatre
+title: Craft behind the arts - notation, ballet, musicals, casting and patronage
 unit: movements-craft
 visuals: cmap:Musical notation ; Ballet ; Musical theatre ; Sculpture techniques ; Renaissance patronage ; Folk music ; Film score | map:France | links
 builds_on: movements-craft-4
+sources: Time signature, Wikipedia => https://en.wikipedia.org/wiki/Time_signature ;; Ballet, Wikipedia => https://en.wikipedia.org/wiki/Ballet ;; Lost-wax casting, Wikipedia => https://en.wikipedia.org/wiki/Lost-wax_casting ;; Perseus with the Head of Medusa, Wikipedia => https://en.wikipedia.org/wiki/Perseus_with_the_Head_of_Medusa
 ---
 
 ## Why it matters
 
-In this lesson: Musical notation, Ballet, Musical theatre, Sculpture techniques, Renaissance patronage, Folk music and Film score.
+In this lesson: musical notation, ballet, musical theatre, sculpture techniques, Renaissance patronage, folk music and film scores.
+
+Behind every performance and statue is a craft most audiences never see: the code on a sheet of music, the five positions a dancer drills for years, the molten bronze poured into a mould. Knowing the craft makes the finished work far more impressive.
 
 ## The basic idea
 
-What does a time signature tell you? How many beats per measure and which note gets a beat.
+Each art has its own technical system, developed over centuries so that skills can be taught and passed on.
 
-What is ballet? A formal dance form from Renaissance courts, codified in France, with positions and pointe work.
+**Musical notation** writes music down. The **time signature** at the start tells you how many beats are in each bar and which note gets one beat: 4/4 means four quarter-note beats, and 3/4, the waltz, means three.
 
-How did musicals evolve? From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943.
+**Ballet** began in Italian Renaissance courts and was codified in France. King Louis XIV, a keen dancer, founded the Royal Academy of Dance in 1661, which is why ballet's terms, like *plié* and *pirouette*, are French. Dancers learn five basic foot positions, and women began dancing **en pointe**, on the tips of their toes, in the early 1800s.
 
-How does lost-wax casting work? A wax model is coated in mold, melted out and replaced by molten metal.
+**Musical theatre** grew from operetta and vaudeville into stories told through song; *Oklahoma!* (1943) made songs advance the plot. **Folk music** is traditional songs passed on by ear, often with no known author. **Film scores** guide emotion and use **leitmotifs**, themes tied to characters, an idea taken from Wagner.
 
-Why did patrons matter to artists? Wealthy families and the Church commissioned works and paid for materials.
-
-What defines folk music? Traditional songs passed down orally, often telling community stories.
-
-How does a film score shape a scene? Music steers emotion, signals themes and ties scenes together, as with leitmotifs.
+**Renaissance patronage** paid for art: popes, guilds and families like the Medici commissioned works, chose subjects and bought costly materials. Sculptors cast bronze by the **lost-wax** method.
 
 ## How it works
 
-Musical notation: Sets the rhythm pattern.
+Lost-wax casting works in steps. The sculptor makes a model in wax, often over a heat-proof core. It is coated in a mould of clay or plaster with channels for metal and air. The mould is heated so the wax melts and runs out, the "lost" wax. Molten bronze, at about 1,100 degrees Celsius, is poured into the empty space. When it cools, the mould is broken away and the surface is cleaned and polished.
 
-Ballet: Training builds technique.
-
-Musical theatre: Songs advance plot.
-
-Sculpture techniques: Allows fine detail.
-
-Renaissance patronage: Patrons shaped subjects.
-
-Folk music: Simple forms are easy to share.
-
-Film score: Wagner's leitmotif idea is borrowed.
+Example: Benvenuto Cellini's *Perseus with the Head of Medusa*, commissioned by Duke Cosimo I de' Medici in 1545 and unveiled in Florence in 1554, is over 3 metres tall with its base. In his autobiography, Cellini describes the casting going wrong: the metal began to solidify too soon, so he threw in his household pewter plates, bowls and pots, about 200 pieces, to keep it flowing. The statue came out complete except for the toes of one foot, which he cast separately. It still stands in the Loggia dei Lanzi, beside Florence's city hall.
 
 ## Watch out for
 
-Musical notation: Changing meters challenge performers.
-
-Ballet: Physical demands and injuries.
-
-Musical theatre: High cost and long runs.
-
-Sculpture techniques: Each cast needs a new mold.
-
-Renaissance patronage: Artists depended on their taste.
-
-Folk music: Authorship is unclear.
-
-Film score: Overbearing music tells viewers how to feel.
+Time signatures look like fractions but are not. In 6/8, the 6 means six beats counted by eighth notes, usually felt as two groups of three. So 6/8 and 3/4 hold the same total length of notes but feel very different.
 
 ## Questions
 
-Type: recall
-Q: What does a time signature tell you?
-A: How many beats per measure and which note gets a beat.
-Choices: To express the unconscious through dreamlike imagery, as with Dali and Magritte. ; Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise.
-Why: Sets the rhythm pattern. Changing meters challenge performers.
+Type: short
+Q: In a 3/4 time signature, how many beats are in each bar?
+A: Three
+Also: 3
+Choices: Two ; Four ; Six
+Why: The top number gives beats per bar; 3/4 is the waltz.
 
-Type: recall
-Q: What is ballet?
-A: A formal dance form from Renaissance courts, codified in France, with positions and pointe work.
-Choices: Tragedy and comedy performed in open amphitheaters with a chorus and masks. ; Wealthy families and the Church commissioned works and paid for materials.
-Why: Training builds technique. Physical demands and injuries.
+Type: short
+Q: Which king founded the Royal Academy of Dance in 1661?
+A: Louis XIV
+Also: Louis the Fourteenth
+Choices: Louis XVI ; Henry VIII ; Napoleon
+Why: Louis XIV loved dance, which is why ballet terms are French.
 
-Type: recall
-Q: How did musicals evolve?
-A: From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943.
-Choices: A Detroit label founded by Berry Gordy in 1959 that sold polished soul music to wide audiences. ; A drama sung throughout with orchestra, from 1600s Italy.
-Why: Songs advance plot. High cost and long runs.
+Type: short
+Q: What is dancing on the tips of the toes called?
+A: En pointe
+Also: pointe ; pointe work
+Choices: Plié ; Arabesque ; Jeté
+Why: Pointe work became common for ballerinas in the early 1800s.
 
-Type: recall
-Q: How does lost-wax casting work?
-A: A wax model is coated in mold, melted out and replaced by molten metal.
-Choices: From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943. ; David, the Pieta and the Sistine Chapel ceiling.
-Why: Allows fine detail. Each cast needs a new mold.
+Type: short
+Q: In lost-wax casting, what happens to the wax?
+A: It is melted out of the mould
+Also: it melts out ; melted away
+Choices: It becomes the surface of the statue ; It is painted gold ; It hardens into bronze
+Why: The empty space left by the wax is filled with molten metal.
 
-Type: recall
-Q: Why did patrons matter to artists?
-A: Wealthy families and the Church commissioned works and paid for materials.
-Choices: 1950s-60s art using mass-media imagery, such as Warhol's soup cans. ; To express the unconscious through dreamlike imagery, as with Dali and Magritte.
-Why: Patrons shaped subjects. Artists depended on their taste.
+Type: short
+Q: Who commissioned Cellini's Perseus?
+A: Cosimo I de' Medici
+Also: Cosimo de' Medici ; the Medici ; Duke Cosimo I
+Choices: Pope Julius II ; Lorenzo the Magnificent ; King Francis I
+Why: Cosimo I wanted a symbol of Medici power for the city square.
 
-Type: recall
-Q: What defines folk music?
-A: Traditional songs passed down orally, often telling community stories.
-Choices: Per-stream payments are tiny, so artists rely more on touring. ; Postwar New York style using gesture and color, as in Pollock and Rothko.
-Why: Simple forms are easy to share. Authorship is unclear.
+Type: short
+Q: Which musical made songs advance the plot, in 1943?
+A: Oklahoma!
+Also: Oklahoma
+Choices: Show Boat ; Cats ; West Side Story
+Why: Rodgers and Hammerstein's Oklahoma! integrated song and story.
 
-Type: recall
-Q: How does a film score shape a scene?
-A: Music steers emotion, signals themes and ties scenes together, as with leitmotifs.
-Choices: How many beats per measure and which note gets a beat. ; Postwar New York style using gesture and color, as in Pollock and Rothko.
-Why: Wagner's leitmotif idea is borrowed. Overbearing music tells viewers how to feel.
+Type: short
+Q: Film composers borrowed the leitmotif from which composer?
+A: Richard Wagner
+Also: Wagner
+Choices: Mozart ; Bach ; Chopin
+Why: Wagner tied themes to characters in his operas.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Musical notation, Ballet, Musical theatre, Sculpture techniques).
-Model: What does a time signature tell you? How many beats per measure and which note gets a beat. What is ballet? A formal dance form from Renaissance courts, codified in France, with positions and pointe work. How did musicals evolve? From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943.
-
-Type: explain
-Q: Compare Musical notation and Ballet. What is each one, and what is the key difference between them?
-Model: What does a time signature tell you? How many beats per measure and which note gets a beat. What is ballet? A formal dance form from Renaissance courts, codified in France, with positions and pointe work.
-
-Type: explain
-Q: Compare Musical theatre and Sculpture techniques. What is each one, and what is the key difference between them?
-Model: How did musicals evolve? From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943. How does lost-wax casting work? A wax model is coated in mold, melted out and replaced by molten metal.
+Q: Why did Cellini throw his pewter dishes into the furnace while casting Perseus?
+Model: The bronze was cooling and thickening before it could fill the whole mould, which would have ruined the statue. Adding pewter, a tin alloy that melts at a lower temperature, helped the metal flow again, so the casting came out almost complete.
+Why: Bronze casting is a race against cooling metal.

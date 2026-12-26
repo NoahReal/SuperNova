@@ -1,131 +1,82 @@
 ---
 id: extended-core-5
-title: Cognitive bias, Heuristics and Anchoring
+title: Biases and heuristics, intelligence, motivation, emotion and stress
 unit: extended-core
 visuals: photo:Self-determination | links
 builds_on: extended-core-4
 photo_from: pre-course-psychology/extended-core-5
+sources: Intelligence quotient, Wikipedia => https://en.wikipedia.org/wiki/Intelligence_quotient ;; James–Lange theory, Wikipedia => https://en.wikipedia.org/wiki/James%E2%80%93Lange_theory ;; Fight-or-flight response, Wikipedia => https://en.wikipedia.org/wiki/Fight-or-flight_response ;; Flynn effect, Wikipedia => https://en.wikipedia.org/wiki/Flynn_effect
 ---
 
 ## Why it matters
 
-In this lesson: Cognitive bias, Heuristics, Anchoring, Intelligence, Motivation, Self-determination, Emotion and Stress response.
+In this lesson: cognitive bias, heuristics, anchoring, intelligence, motivation, self-determination, emotion and the stress response.
 
-It distorts judgement. It exaggerates vivid risks.
+These ideas cover how we judge, what drives us and how the body reacts to pressure. They help you read IQ claims sensibly, resist pricing tricks and understand why chronic stress damages health.
 
 ## The basic idea
 
-What is confirmation bias? Favouring information that supports existing beliefs.
+**Confirmation bias** is favouring evidence that fits your beliefs. The **availability heuristic** judges likelihood by how easily examples come to mind. **Anchoring** is relying too much on the first number you see; it affects experts and novices alike.
 
-What is the availability heuristic? Judging likelihood by how easily examples come to mind.
+**IQ tests** measure certain cognitive abilities, such as reasoning, vocabulary and working memory, not all of intelligence. They are scored so the average is 100 and the standard deviation is 15. Scores predict some outcomes, like school performance, but say nothing about a person's worth.
 
-What is anchoring? Relying too heavily on the first number seen.
+**Intrinsic motivation** is doing something for its own sake. **Self-determination theory** says it grows when three needs are met: autonomy, competence and relatedness.
 
-What do IQ tests measure? Certain cognitive abilities, not all of intelligence.
+The **James-Lange theory**, from the 1880s, says emotions follow bodily reactions: you feel afraid because you notice your heart racing. The Cannon-Bard theory countered that body and feeling happen at the same time, and the Schachter-Singer theory added that we label arousal based on the situation.
 
-What is intrinsic motivation? Doing something for its own interest or enjoyment.
-
-What three needs does self-determination theory name? Autonomy, competence and relatedness.
-
-What is the James-Lange theory? Emotions follow bodily reactions.
-
-What is fight or flight? The body's rapid arousal to threat.
+The **fight-or-flight response**, named by Walter Cannon, is the body's rapid arousal to threat: adrenaline, a faster heart and quick breathing. Cortisol follows. Short bursts help; chronic activation harms health.
 
 ## How it works
 
-Cognitive bias: It distorts judgement.
-
-Heuristics: It exaggerates vivid risks.
-
-Anchoring: It affects negotiation and pricing.
-
-Intelligence: They predict some outcomes.
-
-Motivation: It sustains learning.
-
-Self-determination: They support motivation.
-
-Emotion: It started debate on emotion.
-
-Stress response: Chronic activation harms health.
+Example: IQ scores follow a bell curve. With a mean of 100 and a standard deviation of 15, about 68% of people score within one standard deviation, between 85 and 115. About 95% score within two, between 70 and 130. A score of 130 is about the 98th percentile. Average raw scores also rose about 3 points per decade through much of the 20th century in many countries, the Flynn effect, which is why tests are re-normed so that 100 stays the average.
 
 ## Watch out for
 
-Cognitive bias: Thinking only others have it.
-
-Heuristics: Treating memory ease as frequency.
-
-Anchoring: Believing only novices fall for it.
-
-Intelligence: Treating IQ as fixed worth.
-
-Motivation: Assuming rewards always help.
-
-Self-determination: Citing only rewards.
-
-Emotion: Saying emotion causes the body response.
-
-Stress response: Believing it only means fighting.
+The stress response is not only "fight or flight". People may also freeze, and researcher Shelley Taylor described a "tend and befriend" pattern of seeking out and protecting others under stress. And IQ is not a fixed measure of worth: scores can change with schooling, health and environment, as the Flynn effect shows.
 
 ## Questions
 
 Type: short
-Q: What is confirmation bias?
-A: Favouring information that supports existing beliefs.
-Choices: Variable ratio. ; Meaningful processing and elaboration.
-Why: It distorts judgement. Thinking only others have it.
-
-Type: recall
-Q: What is the availability heuristic?
-A: Judging likelihood by how easily examples come to mind.
-Choices: A nerve cell that sends signals through electrical and chemical activity. ; Overestimating personality and underestimating situation in others' behaviour.
-Why: It exaggerates vivid risks. Treating memory ease as frequency.
-
-Type: recall
-Q: What is anchoring?
-A: Relying too heavily on the first number seen.
-Choices: Later information can distort memory of an event. ; Children pass through stages of cognitive development.
-Why: It affects negotiation and pricing. Believing only novices fall for it.
-
-Type: recall
-Q: What do IQ tests measure?
-A: Certain cognitive abilities, not all of intelligence.
-Choices: The mind categorizes groups to save effort, creating generalizations. ; Overestimating personality and underestimating situation in others' behaviour.
-Why: They predict some outcomes. Treating IQ as fixed worth.
-
-Type: recall
-Q: What is intrinsic motivation?
-A: Doing something for its own interest or enjoyment.
-Choices: The discomfort of holding conflicting beliefs or actions. ; The mental effort required by working memory.
-Why: It sustains learning. Assuming rewards always help.
+Q: What is the mean and standard deviation of IQ scores?
+A: Mean 100, standard deviation 15
+Also: 100 and 15
+Choices: Mean 50, standard deviation 10 ; Mean 100, standard deviation 50 ; Mean 150, standard deviation 15
+Why: Tests are scaled so the average is 100.
 
 Type: short
-Q: What three needs does self-determination theory name?
-A: Autonomy, competence and relatedness.
-Choices: Variable ratio. ; Memory fades quickly without review.
-Why: They support motivation. Citing only rewards.
+Q: About what share of people score between 85 and 115 on an IQ test?
+A: About 68%
+Also: 68 ; about two-thirds
+Choices: About 95% ; About 50% ; About 99%
+Why: That range is within one standard deviation of the mean.
 
 Type: short
-Q: What is the James-Lange theory?
-A: Emotions follow bodily reactions.
-Also: Emotion
-Choices: Favouring information that supports existing beliefs. ; Acting to change the stressor.
-Why: It started debate on emotion. Saying emotion causes the body response.
+Q: What does the James-Lange theory claim?
+A: Emotions follow bodily reactions
+Also: we feel emotions because of body changes
+Choices: Emotions cause bodily reactions ; Emotions and body are unrelated ; Emotions come only from thoughts
+Why: You feel afraid because you notice your body's arousal.
 
 Type: short
-Q: What is fight or flight?
-A: The body's rapid arousal to threat.
-Choices: Sensory, short-term (working) and long-term. ; Variable ratio.
-Why: Chronic activation harms health. Believing it only means fighting.
+Q: What is the Flynn effect?
+A: Average IQ scores rose over generations
+Also: rising IQ scores ; about 3 points per decade
+Choices: IQ falls with age ; IQ is fixed at birth ; Twins have identical IQs
+Why: Raw scores rose about 3 points per decade in much of the 20th century.
+
+Type: short
+Q: A store lists a jacket "was $300, now $150". Which bias does the $300 exploit?
+A: Anchoring
+Choices: Availability ; Confirmation bias ; Hindsight bias
+Why: The first number sets a reference point that makes $150 seem cheap.
+
+Type: short
+Q: Which hormone rises in chronic stress and harms health over time?
+A: Cortisol
+Choices: Insulin ; Melatonin ; Oxytocin
+Why: Short bursts help, but long-term high cortisol has many harmful effects.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Cognitive bias, Heuristics, Anchoring, Intelligence).
-Model: What is confirmation bias? Favouring information that supports existing beliefs. What is the availability heuristic? Judging likelihood by how easily examples come to mind. What is anchoring? Relying too heavily on the first number seen.
-
-Type: explain
-Q: Compare Cognitive bias and Heuristics. What is each one, and what is the key difference between them?
-Model: What is confirmation bias? Favouring information that supports existing beliefs. What is the availability heuristic? Judging likelihood by how easily examples come to mind.
-
-Type: explain
-Q: Compare Anchoring and Intelligence. What is each one, and what is the key difference between them?
-Model: What is anchoring? Relying too heavily on the first number seen. What do IQ tests measure? Certain cognitive abilities, not all of intelligence.
+Q: Why don't IQ tests measure all of intelligence?
+Model: IQ tests sample specific abilities such as verbal reasoning, pattern solving and working memory under timed conditions. They leave out things many people count as intelligence, like creativity, practical judgment and social skill. They predict some outcomes reasonably well, but a single score cannot capture everything a person can think and do.
+Why: A test measures what it samples, not the whole concept.

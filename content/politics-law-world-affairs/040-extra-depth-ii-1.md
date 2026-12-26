@@ -1,117 +1,79 @@
 ---
 id: extra-depth-ii-1
-title: Liberalism, Conservatism and Socialism
+title: Mapping eight ideologies on two axes
 unit: extra-depth-ii
 visuals: cmap:Liberalism ; Conservatism ; Socialism ; Communism ; Social democracy ; Fascism ; Anarchism ; Libertarianism | links
 photo_from: political-ideologies-systems-of/extra-depth-ii-1
+sources: Nolan Chart, Wikipedia => https://en.wikipedia.org/wiki/Nolan_Chart ;; 1988 Chilean national plebiscite, Wikipedia => https://en.wikipedia.org/wiki/1988_Chilean_national_plebiscite ;; Chicago Boys, Wikipedia => https://en.wikipedia.org/wiki/Chicago_Boys ;; Political spectrum, Wikipedia => https://en.wikipedia.org/wiki/Political_spectrum
 ---
 
 ## Why it matters
 
-In this lesson: Liberalism, Conservatism, Socialism, Communism, Social democracy, Fascism, Anarchism and Libertarianism.
+In this lesson: liberalism, conservatism, socialism, communism, social democracy, fascism, anarchism and libertarianism, placed on one map.
+
+A single left-right line cannot explain why some dictatorships embraced free markets or why some anarchists sound like socialists and others like libertarians. A second axis fixes much of that confusion and sharpens how you read political history.
 
 ## The basic idea
 
-What does classical liberalism stress? Individual rights, limited government and free markets.
+Many political scientists split the spectrum into two questions. The **economic axis** asks how much the state should own, tax and redistribute. The **personal-freedom axis** asks how much the state should control speech, religion, private life and political opposition. The American libertarian David Nolan drew this as a chart around 1970; later versions such as the "political compass" use the same idea.
 
-What does conservatism value? Tradition, order and gradual change.
+Place the ideologies on it. **Classical liberalism** favours free markets and personal freedom. **Libertarianism** pushes both further, toward a minimal state. **Conservatism** usually supports markets but values tradition and order in social life. **Social democracy** wants more economic redistribution while keeping full civil liberties. **Socialism** goes further on collective ownership; democratic socialists keep free elections, while state socialists do not. **Communism**, as practised by ruling communist parties, combined state ownership with tight political control. **Fascism** sat at the authoritarian extreme, subordinating both business and individuals to the nation and the leader, while usually leaving private ownership in place. **Anarchism** rejects the state entirely; collectivist anarchists want common ownership, while individualist anarchists stress private freedom.
 
-What does socialism advocate? Collective or public ownership and greater equality.
-
-What is Marxist communism's goal? A classless society with common ownership.
-
-What is social democracy? A market economy with strong welfare and regulation.
-
-What defines fascism? Authoritarian ultranationalism with a strong leader.
-
-What do anarchists seek? A society without the state.
-
-What does libertarianism prioritize? Individual liberty and minimal state.
+The lesson of the map: economic and personal freedom do not always move together.
 
 ## How it works
 
-Liberalism: Locke influenced it.
-
-Conservatism: Burke is a key thinker.
-
-Socialism: Many forms exist.
-
-Communism: Marx and Engels wrote it.
-
-Social democracy: Nordic models.
-
-Fascism: It rejects liberalism.
-
-Anarchism: Forms differ.
-
-Libertarianism: Free markets.
+Example: Chile under Augusto Pinochet. After the military coup of September 11, 1973, Pinochet's regime banned parties, censored the press and killed or "disappeared" thousands of opponents: the far authoritarian end of the personal-freedom axis. Yet economists trained at the University of Chicago, the "Chicago Boys", ran a sweeping free-market program of privatization, low tariffs and private pensions: the far market end of the economic axis. In the October 5, 1988 plebiscite, about 56% of voters said "No" to eight more years of his rule, against about 44% "Yes", a gap of 56 − 44 = 12 points. Democracy returned in 1990, after 17 years of military rule, and later governments kept many of the economic reforms while restoring civil liberties.
 
 ## Watch out for
 
-Conservatism: Radical change.
-
-Socialism: Pure markets.
-
-Anarchism: Strong state.
+Every two-axis chart is a simplification. Where a party "really" sits depends on which questions you ask, and online quizzes often reflect their designers' views. Use the axes to ask better questions, not to label people permanently.
 
 ## Questions
 
-Type: recall
-Q: What does classical liberalism stress?
-A: Individual rights, limited government and free markets.
-Choices: The executive comes from and answers to the legislature. ; People accept authority in exchange for protection.
-Why: Locke influenced it.
+Type: short
+Q: Who drew an early two-axis chart separating economic and personal freedom?
+A: David Nolan
+Also: Nolan
+Choices: Maurice Duverger ; Hannah Arendt ; Robert Nozick
+Why: The Nolan Chart dates from around 1970.
 
 Type: short
-Q: What does conservatism value?
-A: Tradition, order and gradual change.
-Choices: Allocates seats by vote share. ; A society without the state.
-Why: Burke is a key thinker. Radical change.
-
-Type: recall
-Q: What does socialism advocate?
-A: Collective or public ownership and greater equality.
-Choices: A market economy with strong welfare and regulation. ; Individual rights, limited government and free markets.
-Why: Many forms exist. Pure markets.
+Q: Which ideology favours both maximal economic freedom and maximal personal freedom?
+A: Libertarianism
+Also: libertarian
+Choices: Social democracy ; Conservatism ; Fascism
+Why: Libertarians want a minimal state on both axes.
 
 Type: short
-Q: What is Marxist communism's goal?
-A: A classless society with common ownership.
-Choices: Markets plus government involvement. ; Tradition, order and gradual change.
-Why: Marx and Engels wrote it.
-
-Type: recall
-Q: What is social democracy?
-A: A market economy with strong welfare and regulation.
-Choices: Collective or public ownership and greater equality. ; The candidate with most votes wins the seat.
-Why: Nordic models.
+Q: Which ideology combines full civil liberties with strong economic redistribution?
+A: Social democracy
+Also: social democrat
+Choices: Libertarianism ; Fascism ; Classical liberalism
+Why: It keeps democracy and markets but taxes heavily for a welfare state.
 
 Type: short
-Q: What defines fascism?
-A: Authoritarian ultranationalism with a strong leader.
-Choices: Loyalty and identity based on nation. ; Government by religious authority.
-Why: It rejects liberalism.
+Q: What nickname was given to the free-market economists who advised Pinochet?
+A: The Chicago Boys
+Also: Chicago Boys
+Choices: The Harvard Group ; The Vienna Circle ; The Cambridge Five
+Why: Many had trained at the University of Chicago.
 
 Type: short
-Q: What do anarchists seek?
-A: A society without the state.
-Choices: Government by religious authority. ; Monarchs derive authority from God.
-Why: Forms differ. Strong state.
+Q: In Chile's 1988 plebiscite, about what share voted "No" to more years of Pinochet?
+A: About 56%
+Also: 56%
+Choices: About 44% ; About 75% ; About 51%
+Why: The "No" side won by about 12 points, leading to elections in 1989.
 
 Type: short
-Q: What does libertarianism prioritize?
-A: Individual liberty and minimal state.
-Choices: Monarchs derive authority from God. ; Legislative, executive and judicial.
-Why: Free markets.
+Q: How long did military rule last in Chile?
+A: 17 years
+Also: seventeen ; 1973 to 1990
+Choices: 7 years ; 10 years ; 25 years
+Why: From the 1973 coup to the return of democracy in 1990.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Liberalism, Conservatism, Socialism, Communism).
-Model: What does classical liberalism stress? Individual rights, limited government and free markets. What does conservatism value? Tradition, order and gradual change. What does socialism advocate? Collective or public ownership and greater equality.
-
-Type: explain
-Q: Compare Liberalism and Conservatism. What is each one, and what is the key difference between them?
-Model: What does classical liberalism stress? Individual rights, limited government and free markets. What does conservatism value? Tradition, order and gradual change.
-
-Type: explain
-Q: Compare Socialism and Communism. What is each one, and what is the key difference between them?
-Model: What does socialism advocate? Collective or public ownership and greater equality. What is Marxist communism's goal? A classless society with common ownership.
+Q: Why does Pinochet's Chile show that a single left-right line can mislead?
+Model: Pinochet's regime was extremely authoritarian, banning parties and killing opponents, yet it ran one of the most free-market economic programs of its time. On a single line those facts seem to clash, but on two axes the regime simply sits at the authoritarian end of personal freedom and the market end of economics.
+Why: Economic freedom and political freedom are separate dimensions.

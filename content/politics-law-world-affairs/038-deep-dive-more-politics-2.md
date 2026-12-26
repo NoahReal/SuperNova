@@ -1,98 +1,79 @@
 ---
 id: deep-dive-more-politics-2
-title: Separation of powers, Social democracy and Neoliberalism
+title: Neoliberalism, social democracy and the other big economic visions
 unit: deep-dive-more-politics
 visuals: cmap:Separation of powers ; Social democracy ; Neoliberalism ; Communism ; Anarchism ; Conservatism | links
 builds_on: deep-dive-more-politics-1
 photo_from: political-ideologies-systems-of/deep-dive-more-politics-2
+sources: Neoliberalism, Wikipedia => https://en.wikipedia.org/wiki/Neoliberalism ;; BT Group history, Wikipedia => https://en.wikipedia.org/wiki/BT_Group ;; Rogernomics, Wikipedia => https://en.wikipedia.org/wiki/Rogernomics ;; Separation of powers, Wikipedia => https://en.wikipedia.org/wiki/Separation_of_powers
 ---
 
 ## Why it matters
 
-In this lesson: Separation of powers, Social democracy, Neoliberalism, Communism, Anarchism and Conservatism.
+In this lesson: separation of powers, social democracy, neoliberalism, the communist ideal, anarchism and conservatism.
+
+Much of the economic debate of the last 50 years has been a contest between the post-war welfare state and the free-market turn that followed. Knowing what neoliberalism actually means helps you follow arguments about privatization, taxes and trade.
 
 ## The basic idea
 
-What does the separation of powers aim to do? Divide authority among legislative, executive and judicial branches.
+**Separation of powers** divides government into branches so no single person or body holds all authority; it is the institutional backdrop for every economic program, since laws, budgets and courts all check one another.
 
-What does social democracy combine? Market economy with strong welfare and regulation.
+The big economic visions differ on how much the state should own and steer. **Social democracy**, dominant in much of the West from 1945 to the 1970s, combines a market economy with a large welfare state, strong unions and regulation. **Neoliberalism** rose in the late 1970s and 1980s after a decade of high inflation and slow growth. It favours free markets, low inflation, deregulation, privatization of state-owned companies, lower taxes and freer trade. Economists such as Milton Friedman and Friedrich Hayek shaped it; Margaret Thatcher in Britain (from 1979) and Ronald Reagan in the United States (from 1981) put it into practice. Today the word is mostly used by its critics, and few politicians call themselves neoliberal.
 
-What does neoliberalism emphasise? Free markets, deregulation and privatisation.
-
-What is the communist ideal? A classless society with shared ownership of production.
-
-What do anarchists oppose? Compulsory hierarchical authority, including the state.
-
-What does conservatism prioritise? Tradition, gradual change and institutions.
+Further out, the **communist ideal** is a classless society with shared ownership of production, while **anarchists** oppose compulsory authority, including the state. **Conservatism** prioritizes tradition and gradual change; in the 1980s many conservative parties embraced market reforms, while others stayed wary of rapid change of any kind.
 
 ## How it works
 
-Separation of powers: Checks abuse.
-
-Social democracy: Nordic model.
-
-Anarchism: Prefer voluntary cooperation.
+Example: The sale of British Telecom. In November 1984, Thatcher's government sold 50.2% of the state-owned phone company to the public for about £3.9 billion, then the largest share offering in history. That price implied a value for the whole company of roughly 3.9 ÷ 0.502 ≈ £7.8 billion. Millions of people bought shares for the first time, and the sale became a model for privatizing gas, water, electricity and railways in Britain and around the world. Even a Labour government in New Zealand followed a similar path from 1984, in reforms nicknamed "Rogernomics" after finance minister Roger Douglas.
 
 ## Watch out for
 
-Separation of powers: Slows decisions.
-
-Social democracy: High taxes.
-
-Neoliberalism: Critics cite inequality.
-
-Communism: State versions centralised power.
-
-Anarchism: Varied strands.
-
-Conservatism: Defines what to conserve differs.
+Neoliberalism did not belong to one party. Centre-left governments, including Labour in New Zealand in the 1980s, adopted many of its ideas, and centre-left leaders in the 1990s kept much of it. Judge policies by what they do, such as selling state firms or cutting trade barriers, rather than by which party's label they carry.
 
 ## Questions
 
-Type: recall
-Q: What does the separation of powers aim to do?
-A: Divide authority among legislative, executive and judicial branches.
-Choices: A classless society with shared ownership of production. ; Limit opposition, control media and use coercion.
-Why: Checks abuse. Slows decisions.
-
-Type: recall
-Q: What does social democracy combine?
-A: Market economy with strong welfare and regulation.
-Choices: The president is elected separately from the legislature. ; Divide authority among legislative, executive and judicial branches.
-Why: Nordic model. High taxes.
+Type: short
+Q: Which of these is a typical neoliberal policy?
+A: Privatizing state-owned companies
+Also: privatization
+Choices: Nationalizing key industries ; Raising tariffs to protect industry ; Expanding public ownership of banks
+Why: Neoliberalism favours markets over state ownership.
 
 Type: short
-Q: What does neoliberalism emphasise?
-A: Free markets, deregulation and privatisation.
-Choices: Government based on religious authority. ; Compulsory hierarchical authority, including the state.
-Why: Critics cite inequality.
-
-Type: recall
-Q: What is the communist ideal?
-A: A classless society with shared ownership of production.
-Choices: The candidate with most votes in a riding wins. ; Market economy with strong welfare and regulation.
-Why: State versions centralised power.
+Q: Which British leader put neoliberal ideas into practice from 1979?
+A: Margaret Thatcher
+Also: Thatcher
+Choices: Clement Attlee ; Harold Wilson ; Edward Heath
+Why: Her governments privatized many state industries and cut union power.
 
 Type: short
-Q: What do anarchists oppose?
-A: Compulsory hierarchical authority, including the state.
-Choices: Citizens vote on laws themselves. ; Seats match parties' vote shares.
-Why: Prefer voluntary cooperation. Varied strands.
+Q: Which economist is most associated with monetarism and free-market ideas in the neoliberal era?
+A: Milton Friedman
+Also: Friedman
+Choices: John Maynard Keynes ; Karl Marx ; Thomas Piketty
+Why: Friedman argued that controlling the money supply was the key to fighting inflation.
 
 Type: short
-Q: What does conservatism prioritise?
-A: Tradition, gradual change and institutions.
-Choices: Individual rights, liberty and limited government. ; Citizens vote on laws themselves.
-Why: Defines what to conserve differs.
+Q: About what share of British Telecom was sold in 1984?
+A: About half (50.2%)
+Also: 50.2% ; half ; 50%
+Choices: About 10% ; About 25% ; All of it
+Why: The government sold 50.2% for about £3.9 billion.
+
+Type: short
+Q: If 50.2% of BT sold for £3.9 billion, about what was the whole company valued at?
+A: About £7.8 billion
+Also: 7.8 billion ; £7.8bn
+Choices: About £3.9 billion ; About £2 billion ; About £39 billion
+Why: 3.9 ÷ 0.502 ≈ 7.8.
+
+Type: short
+Q: What nickname was given to New Zealand's market reforms from 1984?
+A: Rogernomics
+Choices: Reaganomics ; Thatcherism ; Abenomics
+Why: The reforms were named after finance minister Roger Douglas.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Separation of powers, Social democracy, Neoliberalism, Communism).
-Model: What does the separation of powers aim to do? Divide authority among legislative, executive and judicial branches. What does social democracy combine? Market economy with strong welfare and regulation. What does neoliberalism emphasise? Free markets, deregulation and privatisation.
-
-Type: explain
-Q: Compare Separation of powers and Social democracy. What is each one, and what is the key difference between them?
-Model: What does the separation of powers aim to do? Divide authority among legislative, executive and judicial branches. What does social democracy combine? Market economy with strong welfare and regulation.
-
-Type: explain
-Q: Compare Neoliberalism and Communism. What is each one, and what is the key difference between them?
-Model: What does neoliberalism emphasise? Free markets, deregulation and privatisation. What is the communist ideal? A classless society with shared ownership of production.
+Q: Why did neoliberal ideas gain ground in the late 1970s and 1980s?
+Model: The 1970s brought high inflation together with slow growth and unemployment, which the post-war social democratic approach struggled to fix. Leaders like Thatcher and Reagan argued that freer markets, privatization and tight control of inflation would restore growth, and voters were willing to try a new approach.
+Why: Economic crises open the door to new ideas.

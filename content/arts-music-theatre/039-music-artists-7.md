@@ -4,6 +4,7 @@ title: Canadian painters and two New York giants
 unit: music-artists
 visuals: cmap:Eminem ; Radiohead ; Oasis ; Coldplay ; Beyoncé ; Kanye West (Ye) ; Rihanna ; Lady Gaga | links
 builds_on: music-artists-6
+sources: Lose Yourself, Wikipedia => https://en.wikipedia.org/wiki/Lose_Yourself ;; Oasis Live '25 Tour, Wikipedia => https://en.wikipedia.org/wiki/Oasis_Live_%2725_Tour ;; Beyoncé's Grammy totals, Documentarytube => https://www.documentarytube.com/blog/how-many-grammys-does-beyonce-have-her-2026-wins-and-nominations-total/ ;; Coldplay officially biggest rock tour ever, Louder => https://loudersound.com/news/coldplay-officially-biggest-rock-tour-ever
 sources: Tom Thomson, Wikipedia => https://en.wikipedia.org/wiki/Tom_Thomson ;; Scotiabank Maud Lewis Gallery, Art Gallery of Nova Scotia => https://agns.ca/exhibition/maud-lewis-gallery/ ;; Emily Carr, Wikipedia => https://en.wikipedia.org/wiki/Emily_Carr ;; Norval Morrisseau, Wikipedia => https://en.wikipedia.org/wiki/Norval_Morrisseau
 ---
 

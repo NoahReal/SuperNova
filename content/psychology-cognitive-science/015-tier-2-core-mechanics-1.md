@@ -1,117 +1,86 @@
 ---
 id: tier-2-core-mechanics-1
-title: Operant conditioning, Confirmation bias and Working memory limits
+title: Operant conditioning, bias, memory limits, attribution, obedience and heuristics
 unit: tier-2-core-mechanics
 visuals: cmap:Operant conditioning ; Confirmation bias ; Working memory limits ; Spacing effect ; Attribution ; Obedience and conformity ; Heuristics | links
 photo_from: pre-course-psychology/tier-2-core-mechanics-1
+sources: Operant conditioning, Wikipedia => https://en.wikipedia.org/wiki/Operant_conditioning ;; Reinforcement, Wikipedia => https://en.wikipedia.org/wiki/Reinforcement ;; Fundamental attribution error, Wikipedia => https://en.wikipedia.org/wiki/Fundamental_attribution_error ;; Heuristic (psychology), Wikipedia => https://en.wikipedia.org/wiki/Heuristic_(psychology)
 ---
 
 ## Why it matters
 
-In this lesson: Operant conditioning, Confirmation bias, Working memory limits, Spacing effect, Attribution, Obedience and conformity and Heuristics.
+In this lesson: operant conditioning, confirmation bias, working memory limits, the spacing effect, attribution, obedience and conformity, and heuristics.
 
-Used in learning, parenting and behaviour therapy. Explains belief persistence and bad research design.
+These are the mechanics behind everyday behaviour: why slot machines are so hard to walk away from, why people cling to beliefs, why cramming fails and why we judge strangers harshly. They come up across nearly every psychology course.
 
 ## The basic idea
 
-How do reinforcement and punishment differ? Reinforcement increases a behaviour and punishment decreases it.
+In **operant conditioning**, studied by B. F. Skinner, consequences shape behaviour. **Reinforcement** increases a behaviour; **punishment** decreases it. "Positive" means adding something and "negative" means removing something. So negative reinforcement removes something unpleasant to increase a behaviour, like a car's seatbelt chime stopping once you buckle up.
 
-What is confirmation bias? Favouring evidence that fits what you already believe.
+**Confirmation bias** is favouring evidence that fits what you already believe. It is a normal thinking habit, not lying.
 
-Roughly how many chunks can working memory hold? About four, possibly seven according to older estimates.
+**Working memory** holds only about four chunks; an older estimate by George Miller in 1956 was seven, plus or minus two. The **spacing effect** means reviews spread over time beat cramming.
 
-Why is spaced practice better than cramming? Retrieval after forgetting strengthens memory more than massed repetition.
+The **fundamental attribution error** is blaming other people's behaviour on personality and overlooking their situation.
 
-What is the fundamental attribution error? Overestimating personality and underestimating situation when explaining others' behaviour.
+Stanley **Milgram**'s obedience studies showed many people continued giving what they believed were harmful shocks when an authority told them to.
 
-What did Milgram's obedience study show? Many people continued to give what they believed were harmful shocks when told to by an authority.
-
-What is the availability heuristic? Judging likelihood by how easily examples come to mind.
+The **availability heuristic** judges how likely something is by how easily examples come to mind.
 
 ## How it works
 
-Operant conditioning: Used in learning, parenting and behaviour therapy.
+How often reinforcement comes matters. Rewards on a **variable-ratio** schedule, after an unpredictable number of responses, produce the most persistent behaviour. That is how slot machines pay out.
 
-Confirmation bias: Explains belief persistence and bad research design.
-
-Working memory limits: Basis for study techniques and cognitive load.
-
-Spacing effect: Core of the effective-learning unit.
-
-Attribution: Central to social psychology.
-
-Obedience and conformity: Links to ethics and situational influence.
-
-Heuristics: Explains risk misjudgements in news and finance.
+Example: In 1948, Skinner put hungry pigeons in a box that dropped food every 15 seconds no matter what they did. Six of the eight birds developed odd rituals: one turned counter-clockwise, another thrust its head into a corner. Whatever each bird happened to be doing when food arrived was reinforced, so it did it more, which made it more likely to be doing it at the next drop. Skinner called it "superstition in the pigeon".
 
 ## Watch out for
 
-Operant conditioning: Confusing negative reinforcement with punishment.
-
-Confirmation bias: Treating it as lying rather than a normal thinking habit.
-
-Working memory limits: Believing memory is unlimited if you try harder.
-
-Spacing effect: Choosing cramming because it feels easier.
-
-Attribution: Applying it to yourself, which is a different bias.
-
-Obedience and conformity: Treating participants as simply cruel.
-
-Heuristics: Assuming vivid events are common.
+Negative reinforcement is not punishment. Both involve something unpleasant, but negative reinforcement removes it to make a behaviour more likely, while punishment makes a behaviour less likely. Taking an aspirin to end a headache is negative reinforcement for taking aspirin.
 
 ## Questions
 
-Type: recall
-Q: How do reinforcement and punishment differ?
-A: Reinforcement increases a behaviour and punishment decreases it.
-Choices: Retrieval after forgetting strengthens memory more than massed repetition. ; Overestimating personality and underestimating situation when explaining others' behaviour.
-Why: Used in learning, parenting and behaviour therapy. Confusing negative reinforcement with punishment.
+Type: short
+Q: What does reinforcement do to a behaviour?
+A: Makes it more likely
+Also: increases it
+Choices: Makes it less likely ; Has no effect ; Makes it automatic immediately
+Why: Punishment is what makes a behaviour less likely.
 
-Type: recall
-Q: What is confirmation bias?
-A: Favouring evidence that fits what you already believe.
-Choices: Retrieval after forgetting strengthens memory more than massed repetition. ; Judging likelihood by how easily examples come to mind.
-Why: Explains belief persistence and bad research design. Treating it as lying rather than a normal thinking habit.
+Type: short
+Q: A car chime stops when you buckle your seatbelt, so you buckle up faster. What is this?
+A: Negative reinforcement
+Choices: Positive punishment ; Negative punishment ; Classical conditioning
+Why: Removing something unpleasant increases the behaviour.
 
-Type: recall
-Q: Roughly how many chunks can working memory hold?
-A: About four, possibly seven according to older estimates.
-Choices: Judging likelihood by how easily examples come to mind. ; Reinforcement increases a behaviour and punishment decreases it.
-Why: Basis for study techniques and cognitive load. Believing memory is unlimited if you try harder.
+Type: short
+Q: Which reinforcement schedule do slot machines use?
+A: Variable ratio
+Also: variable-ratio
+Choices: Fixed interval ; Fixed ratio ; Continuous
+Why: Unpredictable payouts produce the most persistent behaviour.
 
-Type: recall
-Q: Why is spaced practice better than cramming?
-A: Retrieval after forgetting strengthens memory more than massed repetition.
-Choices: Overestimating personality and underestimating situation when explaining others' behaviour. ; Many people continued to give what they believed were harmful shocks when told to by an authority.
-Why: Core of the effective-learning unit. Choosing cramming because it feels easier.
+Type: short
+Q: In Skinner's 1948 study, how many of eight pigeons developed odd rituals?
+A: Six
+Also: 6
+Choices: One ; Four ; All eight
+Why: Food came on a timer, but each bird repeated whatever it was doing when food arrived.
 
-Type: recall
-Q: What is the fundamental attribution error?
-A: Overestimating personality and underestimating situation when explaining others' behaviour.
-Choices: Many people continued to give what they believed were harmful shocks when told to by an authority. ; Judging likelihood by how easily examples come to mind.
-Why: Central to social psychology. Applying it to yourself, which is a different bias.
+Type: short
+Q: George Miller's 1956 estimate for short-term memory was about how many items?
+A: Seven, plus or minus two
+Also: seven ; 7
+Choices: Two, plus or minus one ; Twenty ; Unlimited
+Why: Newer research suggests about four chunks.
 
-Type: recall
-Q: What did Milgram's obedience study show?
-A: Many people continued to give what they believed were harmful shocks when told to by an authority.
-Choices: Reinforcement increases a behaviour and punishment decreases it. ; Judging likelihood by how easily examples come to mind.
-Why: Links to ethics and situational influence. Treating participants as simply cruel.
-
-Type: recall
-Q: What is the availability heuristic?
-A: Judging likelihood by how easily examples come to mind.
-Choices: Reinforcement increases a behaviour and punishment decreases it. ; Retrieval after forgetting strengthens memory more than massed repetition.
-Why: Explains risk misjudgements in news and finance. Assuming vivid events are common.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Operant conditioning, Confirmation bias, Working memory limits, Spacing effect).
-Model: How do reinforcement and punishment differ? Reinforcement increases a behaviour and punishment decreases it. What is confirmation bias? Favouring evidence that fits what you already believe. Roughly how many chunks can working memory hold? About four, possibly seven according to older estimates.
+Type: short
+Q: Judging the risk of shark attacks by how many you have seen in the news is an example of what?
+A: The availability heuristic
+Also: availability
+Choices: Confirmation bias ; Operant conditioning ; The spacing effect
+Why: Vivid, easily recalled examples feel more common than they are.
 
 Type: explain
-Q: Compare Operant conditioning and Confirmation bias. What is each one, and what is the key difference between them?
-Model: How do reinforcement and punishment differ? Reinforcement increases a behaviour and punishment decreases it. What is confirmation bias? Favouring evidence that fits what you already believe.
-
-Type: explain
-Q: Compare Working memory limits and Spacing effect. What is each one, and what is the key difference between them?
-Model: Roughly how many chunks can working memory hold? About four, possibly seven according to older estimates. Why is spaced practice better than cramming? Retrieval after forgetting strengthens memory more than massed repetition.
+Q: Why are variable-ratio reward schedules so hard to resist?
+Model: Because a reward could come on any response, every attempt might be the winning one, so there is no natural point to stop. Even long dry spells do not signal that rewards have ended. Behaviour learned this way keeps going much longer without rewards than behaviour learned on predictable schedules.
+Why: Unpredictability makes behaviour resistant to extinction.

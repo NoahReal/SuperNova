@@ -1,126 +1,91 @@
 ---
 id: movements-craft-1
-title: Impressionism (deep dive), Cubism (deep dive) and Surrealism (deep dive)
+title: How three revolutions in seeing worked - Impressionism, Cubism, Surrealism
 unit: movements-craft
 visuals: cmap:Impressionism (deep dive) ; Cubism (deep dive) ; Surrealism (deep dive) ; Renaissance perspective ; Michelangelo (deep dive) ; Baroque music ; Classical symphony ; Jazz origins | links
+sources: Impressionism, Wikipedia => https://en.wikipedia.org/wiki/Impressionism ;; Cubism, Wikipedia => https://en.wikipedia.org/wiki/Cubism ;; Surrealism, Wikipedia => https://en.wikipedia.org/wiki/Surrealism ;; Perspective (graphical), Wikipedia => https://en.wikipedia.org/wiki/Perspective_(graphical)
 ---
 
 ## Why it matters
 
-In this lesson: Impressionism (deep dive), Cubism (deep dive), Surrealism (deep dive), Renaissance perspective, Michelangelo (deep dive), Baroque music, Classical symphony and Jazz origins.
+In this lesson: Impressionism, Cubism, Surrealism, Renaissance perspective, and the parallel shifts in music from Baroque to the symphony and jazz.
+
+For about 450 years, Western painting followed one rule: a picture is a window onto a scene seen from one spot. Impressionism, Cubism and Surrealism broke that rule in three different ways. Understanding how they did it is the key to reading almost all modern art.
 
 ## The basic idea
 
-What did the Impressionists paint? Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise.
+Each movement rejected a different part of the Renaissance window.
 
-What is Cubism? Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once.
+**Renaissance perspective** set the rule. Filippo Brunelleschi demonstrated it around 1415, and Leon Battista Alberti wrote it down in *On Painting* (1435): parallel lines running away from you meet at a **vanishing point** on the horizon, and objects shrink at a fixed rate with distance.
 
-What did Surrealists seek? To express the unconscious through dreamlike imagery, as with Dali and Magritte.
+**Impressionism** (from 1874) kept the window but painted only what the eye catches in an instant: light and colour, not solid outlines. Painting outdoors, artists like Monet put down unmixed colours side by side in quick strokes.
 
-How did Renaissance painters create depth? Linear perspective with a vanishing point, as formalized by Brunelleschi and Alberti.
+**Cubism** (from about 1908) broke the window itself. Picasso and Braque showed an object from several viewpoints at once, splitting it into flat, overlapping planes. Later, in 1912, they glued newspaper and wallpaper onto canvas, inventing **collage** in fine art.
 
-What are Michelangelo's greatest works? David, the Pieta and the Sistine Chapel ceiling.
+**Surrealism** (from 1924) kept realistic-looking space but filled it with dream logic. Inspired by Sigmund Freud, André Breton's group tried **automatism**, drawing or writing without conscious control, to reach the unconscious.
 
-Who were key Baroque composers? Bach, Handel and Vivaldi, known for counterpoint and ornament.
-
-What is a symphony? A large orchestral work usually in four movements, developed by Haydn and Mozart.
-
-Where did jazz come from? New Orleans in the early 1900s, blending blues, ragtime and brass bands.
+Music changed in parallel. Baroque composers like Bach used **counterpoint**, several melodies at once over a **basso continuo** bass line. Haydn and Mozart built the **symphony** in four movements using **sonata form**. Jazz, born in New Orleans around 1900, made improvisation central.
 
 ## How it works
 
-Impressionism (deep dive): Painting outdoors captured changing light.
+Monet's series paintings show the Impressionist method. He painted the same subject over and over at different times of day, because the subject was really the light.
 
-Cubism (deep dive): Fractured forms replaced single-point perspective.
-
-Surrealism (deep dive): Freud's ideas inspired automatic techniques.
-
-Renaissance perspective: Mathematical rules mapped 3D space on a flat surface.
-
-Michelangelo (deep dive): He combined anatomical study and drama.
-
-Baroque music: Basso continuo anchored harmony.
-
-Classical symphony: Sonata form structures movements.
-
-Jazz origins: Improvisation and syncopation defined it.
+Example: In 1892 and 1893, Monet rented rooms opposite Rouen Cathedral and painted its west front more than 30 times. He worked on many canvases at once, switching to a new one as the light changed, sometimes every half hour. In one version the stone looks white in morning fog; in another it glows orange at sunset; in another it is blue in shadow. In 1895 he showed 20 of them together in Paris. The same building appears in each, but no two paintings share the same colours.
 
 ## Watch out for
 
-Impressionism (deep dive): The Salon rejected them at first.
-
-Cubism (deep dive): Hard for viewers to read at first.
-
-Surrealism (deep dive): Critics said it was gimmicky.
-
-Renaissance perspective: Rigid perspective limited expressive distortion.
-
-Michelangelo (deep dive): He saw himself as a sculptor first.
-
-Baroque music: Their music was nearly forgotten until the 19th century revival.
-
-Classical symphony: Beethoven expanded it with voices in the Ninth.
-
-Jazz origins: Racial segregation limited early opportunities.
+Cubism does not mean painting cubes. The name came from a critic, Louis Vauxcelles, who in 1908 mocked Braque's landscapes as made of "little cubes." The real aim was to show more of an object than one view can reveal, and to stress that a painting is a flat surface.
 
 ## Questions
 
-Type: recall
-Q: What did the Impressionists paint?
-A: Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise.
-Choices: Public art outside galleries, such as graffiti and murals, like Banksy's. ; Over 600 works including operas, symphonies and concertos by age 35.
-Why: Painting outdoors captured changing light. The Salon rejected them at first.
+Type: short
+Q: Who first wrote down the rules of linear perspective, in 1435?
+A: Leon Battista Alberti
+Also: Alberti
+Choices: Filippo Brunelleschi ; Leonardo da Vinci ; Giotto
+Why: Alberti's On Painting explained the method Brunelleschi had demonstrated.
 
-Type: recall
-Q: What is Cubism?
-A: Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once.
-Choices: From operetta and vaudeville to integrated story and song, as in Oklahoma! in 1943. ; Art using distorted forms and color to convey inner feeling, as in Munch's The Scream.
-Why: Fractured forms replaced single-point perspective. Hard for viewers to read at first.
+Type: short
+Q: What is the point where parallel lines seem to meet in perspective called?
+A: The vanishing point
+Also: vanishing point
+Choices: The focal point ; The horizon line ; The picture plane
+Why: Lines running away from the viewer converge at the vanishing point.
 
-Type: recall
-Q: What did Surrealists seek?
-A: To express the unconscious through dreamlike imagery, as with Dali and Magritte.
-Choices: A formal dance form from Renaissance courts, codified in France, with positions and pointe work. ; An 1800-1850 movement valuing emotion, nature and the individual over reason.
-Why: Freud's ideas inspired automatic techniques. Critics said it was gimmicky.
+Type: short
+Q: How many times did Monet paint the front of Rouen Cathedral?
+A: More than 30
+Also: over 30 ; 30
+Choices: About 5 ; Exactly 12 ; About 100
+Why: He painted it more than 30 times to capture changing light.
 
-Type: recall
-Q: How did Renaissance painters create depth?
-A: Linear perspective with a vanishing point, as formalized by Brunelleschi and Alberti.
-Choices: Over 600 works including operas, symphonies and concertos by age 35. ; Mid-1800s art depicting ordinary life without idealization, as with Courbet.
-Why: Mathematical rules mapped 3D space on a flat surface. Rigid perspective limited expressive distortion.
+Type: short
+Q: Which art technique did Picasso and Braque bring into fine art in 1912?
+A: Collage
+Choices: Fresco ; Pointillism ; Silkscreen
+Why: They glued newspaper and printed paper onto their canvases.
 
-Type: recall
-Q: What are Michelangelo's greatest works?
-A: David, the Pieta and the Sistine Chapel ceiling.
-Choices: Per-stream payments are tiny, so artists rely more on touring. ; 1950s-60s art using mass-media imagery, such as Warhol's soup cans.
-Why: He combined anatomical study and drama. He saw himself as a sculptor first.
+Type: short
+Q: What is the Surrealist technique of drawing or writing without conscious control?
+A: Automatism
+Also: automatic drawing ; automatic writing
+Choices: Impasto ; Chiaroscuro ; Pointillism
+Why: Surrealists hoped automatism would release the unconscious.
 
-Type: recall
-Q: Who were key Baroque composers?
-A: Bach, Handel and Vivaldi, known for counterpoint and ornament.
-Choices: The New York theatre district known for large commercial musicals. ; Wealthy families and the Church commissioned works and paid for materials.
-Why: Basso continuo anchored harmony. Their music was nearly forgotten until the 19th century revival.
+Type: short
+Q: Which thinker's ideas inspired the Surrealists?
+A: Sigmund Freud
+Also: Freud
+Choices: Karl Marx ; Charles Darwin ; Friedrich Nietzsche
+Why: Freud's theories of dreams and the unconscious shaped Surrealism.
 
-Type: recall
-Q: What is a symphony?
-A: A large orchestral work usually in four movements, developed by Haydn and Mozart.
-Choices: The 12-bar form and blue notes with themes of hardship. ; The Mona Lisa and The Last Supper.
-Why: Sonata form structures movements. Beethoven expanded it with voices in the Ninth.
-
-Type: recall
-Q: Where did jazz come from?
-A: New Orleans in the early 1900s, blending blues, ragtime and brass bands.
-Choices: Music steers emotion, signals themes and ties scenes together, as with leitmotifs. ; 1950s-60s art using mass-media imagery, such as Warhol's soup cans.
-Why: Improvisation and syncopation defined it. Racial segregation limited early opportunities.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Impressionism (deep dive), Cubism (deep dive), Surrealism (deep dive), Renaissance perspective).
-Model: What did the Impressionists paint? Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise. What is Cubism? Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once. What did Surrealists seek? To express the unconscious through dreamlike imagery, as with Dali and Magritte.
+Type: short
+Q: What musical form gives structure to most first movements of Classical symphonies?
+A: Sonata form
+Choices: Fugue ; Rondo ; Theme and variations
+Why: Sonata form presents, develops and returns to its themes.
 
 Type: explain
-Q: Compare Impressionism (deep dive) and Cubism (deep dive). What is each one, and what is the key difference between them?
-Model: What did the Impressionists paint? Light and fleeting moments in loose brushwork, such as Monet's Impression, Sunrise. What is Cubism? Picasso and Braque's early 1900s style showing objects from multiple viewpoints at once.
-
-Type: explain
-Q: Compare Surrealism (deep dive) and Renaissance perspective. What is each one, and what is the key difference between them?
-Model: What did Surrealists seek? To express the unconscious through dreamlike imagery, as with Dali and Magritte. How did Renaissance painters create depth? Linear perspective with a vanishing point, as formalized by Brunelleschi and Alberti.
+Q: How did Cubism break the rule of single-point perspective?
+Model: Single-point perspective shows a scene from one fixed spot, as through a window. Cubists showed an object from several viewpoints at once, breaking it into flat, overlapping planes, so the painting became a record of looking from many angles rather than an illusion of depth.
+Why: Cubism replaced the window with a flat surface built from many views.

@@ -1,126 +1,79 @@
 ---
 id: players-legends-15
-title: Lionel Scaloni, Luis de la Fuente and Thomas Tuchel
+title: Great coaches: Scaloni, de la Fuente, Wiegman and the managers who built dynasties
 unit: players-legends
 visuals: cmap:Lionel Scaloni ; Luis de la Fuente ; Thomas Tuchel ; Mauricio Pochettino ; Jesse Marsch ; Roberto Martínez ; Eddie Howe ; Oliver Glasner | map:Netherlands ; Argentina ; Portugal ; Canada ; Spain | links
 builds_on: players-legends-14
+sources: Spain is the 2026 World Cup champion, NPR => https://www.npr.org/2026/07/19/nx-s1-5899071/spain-2026-world-cup-champion ;; Ballon d'Or 2026 winners full list, Sports Illustrated => https://www.si.com/soccer/ballon-dor-2026-winners-full-list ;; Sarina Wiegman, Wikipedia => https://en.wikipedia.org/wiki/Sarina_Wiegman ;; Alex Ferguson, Wikipedia => https://en.wikipedia.org/wiki/Alex_Ferguson
 ---
 
 ## Why it matters
 
-In this lesson: Lionel Scaloni, Luis de la Fuente, Thomas Tuchel, Mauricio Pochettino, Jesse Marsch, Roberto Martínez, Eddie Howe, Oliver Glasner, Andoni Iraola, Sarina Wiegman, Emma Hayes, Alex Ferguson, Arsène Wenger, Rinus Michels, Arrigo Sacchi, Bob Paisley, Bill Shankly, Brian Clough, Vicente del Bosque, Marcelo Bielsa and Louis van Gaal.
+In this lesson: Lionel Scaloni, Luis de la Fuente, Sarina Wiegman, Emma Hayes, Sir Alex Ferguson and the coaches who changed tactics.
+
+Players win matches, but coaches build teams that win for years. National-team coaches in particular have only a few weeks a year with their players, so the ones who win several tournaments in a row are rare. These are the names behind the trophies of the last decade and of football's history.
 
 ## The basic idea
 
-Lionel Scaloni: Argentina's coach who won the 2021 Copa América, 2022 World Cup and 2024 Copa América.
+The best national coaches win by creating a settled group. **Lionel Scaloni** took over Argentina in 2018 with little experience and won the 2021 Copa América, the 2022 World Cup and the 2024 Copa América. **Luis de la Fuente** had coached most of Spain's young players in the youth teams before taking the senior job in 2022; he won the 2023 Nations League, Euro 2024 and the 2026 World Cup, and was named coach of the year at the 2026 Ballon d'Or awards.
 
-Luis de la Fuente: Spain's coach who won Euro 2024 and the 2023 Nations League.
+In women's football, **Sarina Wiegman** of the Netherlands has won three European Championships: with the Netherlands in 2017 and England in 2022 and 2025. **Emma Hayes** built Chelsea into England's dominant club, then led the United States to Olympic gold in 2024.
 
-Thomas Tuchel: German coach who won the 2021 Champions League with Chelsea and became England manager in 2025.
+## How it works
 
-Mauricio Pochettino: Argentine coach who built a strong Tottenham side and became USA head coach in 2024.
+Club coaches build over years. **Sir Alex Ferguson** managed Manchester United for 26 years, winning 13 Premier League titles and two Champions Leagues. Others are remembered for ideas: **Rinus Michels** created Total Football with Ajax and the Netherlands; **Arrigo Sacchi**'s pressing AC Milan won back-to-back European Cups in 1989 and 1990; and **Marcelo Bielsa**'s intense style shaped coaches such as Pep Guardiola and Mauricio Pochettino.
 
-Jesse Marsch: American coach who became Canada's men's national team coach in 2024.
+Example: The 2026 World Cup final, on July 19, 2026, at MetLife Stadium in New Jersey, pitted de la Fuente against Scaloni, the reigning champion. Argentina's Enzo Fernández was sent off late in normal time, and Spain used the extra man in extra time; Ferran Torres scored the only goal from a Nico Williams header. Spain won 1-0, their second World Cup after 2010, and de la Fuente joined Vicente del Bosque as a Spain coach who won both the World Cup and the European Championship.
 
-Roberto Martínez: Spanish coach of Portugal who won the 2025 Nations League.
+## Watch out for
 
-Eddie Howe: English coach who led Newcastle to the 2025 League Cup.
-
-Oliver Glasner: Austrian coach who won the 2022 Europa League with Frankfurt and the 2025 FA Cup with Crystal Palace.
-
-Andoni Iraola: Spanish coach known for high-intensity football at Bournemouth.
-
-Sarina Wiegman: Dutch coach who won Euros with the Netherlands (2017) and England (2022, 2025).
-
-Emma Hayes: English coach who built Chelsea into a WSL dynasty, then led the USA to 2024 Olympic gold.
-
-## More to know
-
-Alex Ferguson: Scottish manager who won 13 Premier League titles and two Champions Leagues in 26 years at Man United.
-
-Arsène Wenger: French manager who modernized English football at Arsenal and led the 2003-04 Invincibles.
-
-Rinus Michels: Dutch coach who created Total Football with Ajax and the Netherlands, named FIFA's coach of the century.
-
-Arrigo Sacchi: Italian coach whose pressing AC Milan side won back-to-back European Cups (1989, 1990).
-
-Bob Paisley: Liverpool manager who won three European Cups between 1977 and 1981.
-
-Bill Shankly: Scottish manager who built modern Liverpool in the 1960s.
-
-Brian Clough: English manager who won the league with Derby and two European Cups with Nottingham Forest.
-
-Vicente del Bosque: Spanish coach who won the 2010 World Cup and Euro 2012 with Spain.
-
-Marcelo Bielsa: Argentine coaching guru "El Loco" whose intense style influenced Guardiola and Pochettino.
-
-Louis van Gaal: Dutch coach who won the 1995 Champions League with a young Ajax side.
+A coach's record depends on the players available. Scaloni inherited Lionel Messi, and de la Fuente had Pedri, Rodri and Lamine Yamal. The skill lies in fitting talented players into a team that works, which is why some coaches with great squads still fail.
 
 ## Questions
 
 Type: short
-Q: Argentina's coach who won the 2021 Copa América, 2022 World Cup and 2024 Copa América. Which player or legend is this?
-A: Lionel Scaloni
-Choices: John Stones ; Rinus Michels
+Q: Which three major trophies did Lionel Scaloni win with Argentina from 2021 to 2024?
+A: Two Copa Américas and the World Cup
+Also: 2021 Copa América, 2022 World Cup, 2024 Copa América
+Choices: Two World Cups and a Copa América ; Three Copa Américas ; A Copa América, the World Cup and the Olympics
+Why: Argentina won the 2021 Copa, the 2022 World Cup and the 2024 Copa.
 
 Type: short
-Q: German coach who won the 2021 Champions League with Chelsea and became England manager in 2025. Which player or legend is this?
-A: Thomas Tuchel
-Choices: Diego Simeone ; Bobby Charlton
+Q: Who coached Spain to the 2026 World Cup?
+A: Luis de la Fuente
+Also: de la Fuente
+Choices: Vicente del Bosque ; Luis Enrique ; Julen Lopetegui
+Why: He had already won Euro 2024 with many of the same players.
 
 Type: short
-Q: American coach who became Canada's men's national team coach in 2024. Which player or legend is this?
-A: Jesse Marsch
-Choices: Thibaut Courtois ; Khéphren Thuram
+Q: How many European Championships has Sarina Wiegman won as a coach?
+A: Three
+Also: 3
+Choices: Two ; One ; Four
+Why: With the Netherlands in 2017 and England in 2022 and 2025.
 
 Type: short
-Q: English coach who led Newcastle to the 2025 League Cup. Which player or legend is this?
-A: Eddie Howe
-Choices: Joško Gvardiol ; Alexis Mac Allister
+Q: Which national team did Emma Hayes lead to Olympic gold in 2024?
+A: The United States
+Also: USA ; United States
+Choices: England ; Canada ; Great Britain
+Why: She left Chelsea in 2024 to take the job.
 
 Type: short
-Q: Spanish coach known for high-intensity football at Bournemouth. Which player or legend is this?
-A: Andoni Iraola
-Choices: Roberto Baggio ; Kevin Keegan
+Q: How many Premier League titles did Sir Alex Ferguson win with Manchester United?
+A: 13
+Also: thirteen
+Choices: 11 ; 15 ; 20
+Why: He managed the club for 26 years, until 2013.
 
 Type: short
-Q: English coach who built Chelsea into a WSL dynasty, then led the USA to 2024 Olympic gold. Which player or legend is this?
-A: Emma Hayes
-Choices: Kadidiatou Diani ; Ewa Pajor
-
-Type: short
-Q: French manager who modernized English football at Arsenal and led the 2003-04 Invincibles. Which player or legend is this?
-A: Arsène Wenger
-Choices: Naomi Girma ; Christian Pulisic
-
-Type: short
-Q: Italian coach whose pressing AC Milan side won back-to-back European Cups (1989, 1990). Which player or legend is this?
-A: Arrigo Sacchi
-Choices: Yaya Touré ; Henrikh Mkhitaryan
-
-Type: short
-Q: Scottish manager who built modern Liverpool in the 1960s. Which player or legend is this?
-A: Bill Shankly
-Choices: Andrea Pirlo ; Lea Schüller
-
-Type: short
-Q: Spanish coach who won the 2010 World Cup and Euro 2012 with Spain. Which player or legend is this?
-A: Vicente del Bosque
-Choices: Philipp Lahm ; Michel Platini
+Q: Who scored the only goal of the 2026 World Cup final?
+A: Ferran Torres
+Also: Torres
+Choices: Lamine Yamal ; Mikel Oyarzabal ; Nico Williams
+Why: He finished a Nico Williams header in extra time.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Lionel Scaloni, Luis de la Fuente, Thomas Tuchel, Mauricio Pochettino).
-Model: Lionel Scaloni: Argentina's coach who won the 2021 Copa América, 2022 World Cup and 2024 Copa América. Luis de la Fuente: Spain's coach who won Euro 2024 and the 2023 Nations League. Thomas Tuchel: German coach who won the 2021 Champions League with Chelsea and became England manager in 2025.
-
-Type: explain
-Q: Compare Lionel Scaloni and Luis de la Fuente. What is each one, and what is the key difference between them?
-Model: Lionel Scaloni: Argentina's coach who won the 2021 Copa América, 2022 World Cup and 2024 Copa América. Luis de la Fuente: Spain's coach who won Euro 2024 and the 2023 Nations League.
-
-Type: explain
-Q: Compare Thomas Tuchel and Mauricio Pochettino. What is each one, and what is the key difference between them?
-Model: Thomas Tuchel: German coach who won the 2021 Champions League with Chelsea and became England manager in 2025. Mauricio Pochettino: Argentine coach who built a strong Tottenham side and became USA head coach in 2024.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Sarina Wiegman ; Lionel Scaloni ; Oliver Glasner ; Luis de la Fuente ; Roberto Martínez
-Why: Sarina Wiegman: 2017. Lionel Scaloni: 2021. Oliver Glasner: 2022. Luis de la Fuente: 2024. Roberto Martínez: 2025.
+Q: Why is it harder for a national-team coach than a club coach to build a winning team?
+Model: A national coach only has players for short international windows and a few weeks before tournaments, so there is little time to drill tactics. He cannot buy players and must pick from one country's pool. Coaches like de la Fuente succeed by knowing players from youth teams and keeping a stable core.
+Why: Time and player choice are the national coach's biggest limits.

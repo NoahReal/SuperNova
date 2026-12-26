@@ -1,126 +1,94 @@
 ---
 id: extended-core-3
-title: Strings, Boolean and Arrays
+title: Strings, Booleans, arrays and return values
 unit: extended-core
 visuals: photo:String | links
 builds_on: extended-core-2
 photo_from: pre-course-computer-science/extended-core-3
+sources: String (computer science), Wikipedia => https://en.wikipedia.org/wiki/String_(computer_science) ;; Boolean data type, Wikipedia => https://en.wikipedia.org/wiki/Boolean_data_type ;; Zero-based numbering, Wikipedia => https://en.wikipedia.org/wiki/Zero-based_numbering ;; Text sequence type (str), Python documentation => https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str
 ---
 
 ## Why it matters
 
-In this lesson: Strings, Boolean, Arrays, Index, Loops, Conditionals, Functions and Return value.
+In this lesson: strings, Booleans, arrays, indexes, loops, conditionals, functions and return values.
 
-It holds text. Conditions use it.
+Most everyday programming is moving text and lists around: checking a postal code, sorting names, deciding whether a password is long enough. These few data types and tools do almost all of that work, in nearly every language.
 
 ## The basic idea
 
-What is a string? A sequence of characters.
+A **string** is a sequence of characters, written in quotes: `"Charlottetown"`. Each character has a position called an **index**. Most languages, including Python, JavaScript, Java and C, start counting at **0**, so the first character is at index 0 and the last is at index length minus 1. Python also lets you count from the end with negative indexes: `-1` is the last character. A **slice** such as `city[0:7]` takes characters from index 0 up to, but not including, index 7.
 
-What is a boolean? A value that is true or false.
+A **Boolean** has only two values, true or false, named after the English mathematician George Boole, who wrote an algebra of logic in 1847 and 1854. Comparisons such as `age >= 18` produce Booleans, and `and`, `or` and `not` combine them. **Conditionals** use Booleans to pick a path.
 
-What is an array or list? An ordered collection of items.
+An **array** (a `list` in Python) holds many values in order, also numbered from 0. **Loops** walk through strings and arrays one item at a time.
 
-How do array indexes start in most languages? At zero.
-
-What is the difference between for and while loops? For repeats a set number of times; while repeats as long as a condition holds.
-
-What does an else branch do? Runs when the if condition is false.
-
-What are parameters and arguments? Parameters are names in the definition; arguments are the values passed.
-
-What does return do? Sends a value back from a function and ends it.
+A **function** takes inputs and can hand back a **return value**. Returning is different from printing: `print` shows something on screen for a person, while `return` gives a value back to the code that called the function, so it can be stored, compared or passed on.
 
 ## How it works
 
-Strings: It holds text.
+Example: Index a city name, then write a function that returns whether a phrase is a palindrome, reading the same both ways once you ignore case, spaces and punctuation.
 
-Arrays: It stores sequences.
+```python
+def is_palindrome(text):
+    letters = [c.lower() for c in text if c.isalpha()]
+    return letters == letters[::-1]
 
-Index: The first item is index 0.
+city = "Charlottetown"
+print(city[0], city[-1], city[0:7], len(city))
+print(is_palindrome("Racecar"), is_palindrome("Was it a car or a cat I saw?"), is_palindrome(city))
+```
 
-Loops: Choose by need.
-
-Conditionals: It handles alternatives.
-
-Functions: They connect callers and code.
-
-Return value: It delivers results.
+The first line prints `C n Charlot 13`: the first character, the last, the first seven and the length. The function loops through the text, keeps only letters in lower case, and builds an array. `letters[::-1]` is that array reversed. Comparing the two with `==` produces a Boolean, which the function returns. The second line prints `True True False`. The same indexing works in JavaScript: `"Charlottetown".slice(0, 7)` also gives `"Charlot"`.
 
 ## Watch out for
 
-Strings: Treating it as a number.
-
-Boolean: Storing it as text.
-
-Arrays: Using one name per item.
-
-Index: Starting at one.
-
-Loops: Making infinite loops.
-
-Conditionals: Forgetting edge cases.
-
-Return value: Printing instead of returning.
+The most common slip is the **off-by-one error**. "Charlottetown" has 13 characters, but its last index is 12, not 13. Asking for `city[13]` raises an `IndexError` in Python; in JavaScript it quietly gives `undefined`, which can cause stranger bugs later.
 
 ## Questions
 
 Type: short
-Q: What is a string?
-A: A sequence of characters.
-Choices: A first-in, first-out collection. ; A class reusing and extending another.
-Why: It holds text. Treating it as a number.
-
-Type: recall
-Q: What is a boolean?
-A: A value that is true or false.
-Choices: A number identifying a device on a network. ; A defined way for programs to talk to each other.
-Why: Storing it as text.
+Q: In Python and JavaScript, what index does the first character of a string have?
+A: 0
+Also: zero ; index 0
+Choices: 1 ; -1 ; It depends on the string's length
+Why: Most languages count positions from zero.
 
 Type: short
-Q: What is an array or list?
-A: An ordered collection of items.
-Choices: A blueprint for creating objects. ; Plain-language outline of an algorithm.
-Why: It stores sequences. Using one name per item.
+Q: What does "Charlottetown"[-1] give in Python?
+A: "n"
+Also: n
+Choices: "C" ; "w" ; An error
+Why: Negative indexes count back from the end, so -1 is the last character.
 
 Type: short
-Q: How do array indexes start in most languages?
-A: At zero.
-Choices: Tricking people into revealing information. ; Code that breaks the language's rules.
-Why: The first item is index 0. Starting at one.
+Q: What does the slice city[0:7] return when city is "Charlottetown"?
+A: "Charlot"
+Also: Charlot
+Choices: "Charlott" ; "harlott" ; "Charlottetown"
+Why: A slice includes the start index and stops just before the end index.
 
-Type: recall
-Q: What is the difference between for and while loops?
-A: For repeats a set number of times, while repeats as long as a condition holds.
-Choices: Computers learning patterns from data to make predictions. ; They check code works and catch regressions.
-Why: Choose by need. Making infinite loops.
+Type: short
+Q: Who is the Boolean type named after?
+A: George Boole
+Also: Boole
+Choices: Alan Turing ; Ada Lovelace ; Blaise Pascal
+Why: Boole wrote an algebra of true-and-false logic in the 1840s and 1850s.
 
-Type: recall
-Q: What does an else branch do?
-A: Runs when the if condition is false.
-Choices: Computers learning patterns from data to make predictions. ; A defined way for programs to talk to each other.
-Why: It handles alternatives. Forgetting edge cases.
+Type: short
+Q: What is the difference between print and return in a function?
+A: print shows text on screen, while return hands a value back to the calling code
+Also: return gives the value back
+Choices: They do the same thing ; return shows text and print saves it ; print ends the program
+Why: Only a returned value can be stored or used by other code.
 
-Type: recall
-Q: What are parameters and arguments?
-A: Parameters are names in the definition, arguments are the values passed.
-Choices: Organizing code into objects that combine data and behaviour. ; Frontend is what users see, backend is the server logic and data.
-Why: They connect callers and code.
-
-Type: recall
-Q: What does return do?
-A: Sends a value back from a function and ends it.
-Choices: Human-readable instructions written in a programming language. ; Storage keeps data persistently, RAM is fast but temporary.
-Why: It delivers results. Printing instead of returning.
+Type: short
+Q: What is the last valid index of a 13-character string?
+A: 12
+Also: twelve
+Choices: 13 ; 14 ; 0
+Why: Counting from 0, the last index is the length minus 1.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Strings, Boolean, Arrays, Index).
-Model: What is a string? A sequence of characters. What is a boolean? A value that is true or false. What is an array or list? An ordered collection of items.
-
-Type: explain
-Q: Compare Strings and Boolean. What is each one, and what is the key difference between them?
-Model: What is a string? A sequence of characters. What is a boolean? A value that is true or false.
-
-Type: explain
-Q: Compare Arrays and Index. What is each one, and what is the key difference between them?
-Model: What is an array or list? An ordered collection of items. How do array indexes start in most languages? At zero.
+Q: Why does is_palindrome keep only letters and lower-case them before comparing?
+Model: Phrases like "Was it a car or a cat I saw?" are palindromes only if you ignore spaces, punctuation and capital letters. Without that cleanup, "W" and "w" or a question mark would make the forward and reversed versions differ and the function would wrongly return False.
+Why: Cleaning input first makes the comparison test what you actually mean.

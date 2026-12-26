@@ -4,124 +4,85 @@ title: Metaphor, Simile and Hyperbole
 unit: rhetorical-devices
 visuals: photo:Metaphor | links
 photo_from: english-mastery-speaking-registe/rhetorical-devices-1
+sources: Houston, we have a problem, Wikipedia => https://en.wikipedia.org/wiki/Houston,_we_have_a_problem ;; Litotes, Wikipedia => https://en.wikipedia.org/wiki/Litotes ;; Figure of speech, Wikipedia => https://en.wikipedia.org/wiki/Figure_of_speech
 ---
 
 ## Why it matters
 
-In this lesson: Metaphor, Simile, Hyperbole, Understatement, Litotes, Irony, Oxymoron and Alliteration.
+In this lesson: metaphor, simile, hyperbole, understatement, litotes, irony, oxymoron and alliteration.
+
+Figures of speech are tools for making language vivid and memorable. Speechwriters, advertisers, poets and comedians use them on purpose. Recognizing them helps you analyze texts in school, see how persuasion works, and add colour to your own writing.
 
 ## The basic idea
 
-What is a metaphor? A figure of speech that describes something as being something else.
-
-What is a simile? A comparison using like or as.
-
-What is hyperbole (hy-PER-buh-lee)? Deliberate exaggeration for effect.
-
-What is understatement? Presenting something as less important than it is.
-
-What is litotes (LY-tuh-teez)? Understatement by negating the opposite.
-
-What is verbal irony? Saying the opposite of what you mean.
-
-What is an oxymoron? Two contradictory terms combined.
-
-What is alliteration? Repeating initial consonant sounds.
+A **metaphor** says one thing *is* another: "Time is a thief." A **simile** compares using *like* or *as*: "as brave as a lion." **Hyperbole** (hy-PER-buh-lee) is deliberate exaggeration: "I've told you a million times." **Understatement** presents something as less than it is: "It's a bit chilly" at minus 30. **Litotes** (LY-tuh-teez) is understatement by denying the opposite: "not bad at all" means very good. **Verbal irony** says the opposite of what you mean: "What lovely weather," in a downpour. An **oxymoron** joins two contradictory words: "deafening silence". **Alliteration** repeats the first consonant sound: "Peter Piper picked a peck".
 
 ## How it works
 
-Metaphor: Example: Time is a thief.
+Metaphor and simile do the same job with different force. A simile keeps the comparison visible ("she fought like a tiger"), while a metaphor fuses the two ("she was a tiger in the debate"), which is usually stronger. Hyperbole and understatement are opposites: one inflates, the other shrinks, and both rely on the listener knowing the real size of things.
 
-Simile: Example: As brave as a lion.
+Litotes is a special kind of understatement. "She's no fool" means she is clever; "that's not unusual" means it is common. It sounds modest and often dry.
 
-Hyperbole: Example: I've told you a million times.
+Example: The most famous understatement in spaceflight came on April 13, 1970, aboard Apollo 13, about 320,000 km from Earth. An oxygen tank exploded, crippling the spacecraft's power and air supply. Astronaut Jack Swigert radioed, "Okay, Houston, we've had a problem here," and commander Jim Lovell repeated, "Houston, we've had a problem." The crew survived by using the lunar module as a lifeboat and returned safely on April 17. The calm words for a life-threatening disaster are a textbook understatement, and the phrase, usually misquoted as "Houston, we have a problem", is now used for any crisis.
 
-Understatement: Example: It's a bit chilly at minus thirty.
-
-Litotes: Example: Not bad at all means very good.
-
-Irony: Example: What lovely weather, said in the rain.
-
-Oxymoron: Example: Deafening silence.
-
-Alliteration: Example: Peter Piper picked.
+Alliteration makes phrases stick, which is why so many brands use it: Coca-Cola, PayPal, Best Buy.
 
 ## Watch out for
 
-Metaphor: Stronger than a simile.
-
-Simile: Explicit comparison.
-
-Hyperbole: Often humorous.
-
-Understatement: British humour staple.
-
-Litotes: Subtle and ironic.
-
-Irony: Sarcasm is harsher.
-
-Oxymoron: Creates striking effect.
-
-Alliteration: Makes phrases memorable.
+**Verbal irony** and **sarcasm** overlap but are not the same. Irony means saying the opposite of what you mean, and it can be gentle or playful. Sarcasm is irony used to mock or wound: "Oh, great job," said to someone who just broke something. All sarcasm is ironic, but not all irony is sarcastic.
 
 ## Questions
 
-Type: recall
-Q: What is a metaphor?
-A: A figure of speech that describes something as being something else.
-Choices: An indirect reference to a person, event or work. ; Repeating a word at the start of successive clauses.
-Why: Example: Time is a thief. Stronger than a simile.
+Type: short
+Q: "Time is a thief." Which figure of speech is this?
+A: Metaphor
+Also: a metaphor
+Choices: Simile ; Hyperbole ; Oxymoron
+Why: A metaphor says one thing is another, without like or as.
 
 Type: short
-Q: What is a simile?
-A: A comparison using like or as.
-Choices: Repeating initial consonant sounds. ; Putting contrasting ideas in balanced phrases.
-Why: Example: As brave as a lion. Explicit comparison.
+Q: "As brave as a lion." Which figure of speech is this?
+A: Simile
+Also: a simile
+Choices: Metaphor ; Litotes ; Alliteration
+Why: A simile makes the comparison openly with like or as.
 
 Type: short
-Q: What is hyperbole (hy-PER-buh-lee)?
-A: Deliberate exaggeration for effect.
-Choices: Giving human qualities to non-human things. ; A comparison using like or as.
-Why: Example: I've told you a million times. Often humorous.
-
-Type: recall
-Q: What is understatement?
-A: Presenting something as less important than it is.
-Choices: A sudden drop from the elevated to the trivial. ; Aristotle's three appeals: credibility, emotion and logic.
-Why: Example: It's a bit chilly at minus thirty. British humour staple.
+Q: "I've told you a million times." Which device is this?
+A: Hyperbole
+Also: exaggeration
+Choices: Understatement ; Litotes ; Oxymoron
+Why: Hyperbole is deliberate exaggeration, often humorous.
 
 Type: short
-Q: What is litotes (LY-tuh-teez)?
-A: Understatement by negating the opposite.
-Choices: Putting contrasting ideas in balanced phrases. ; Omitting conjunctions for speed or emphasis.
-Why: Example: Not bad at all means very good. Subtle and ironic.
-
-Type: recall
-Q: What is verbal irony?
-A: Saying the opposite of what you mean.
-Choices: An indirect reference to a person, event or work. ; Repeating a word at the start of successive clauses.
-Why: Example: What lovely weather, said in the rain. Sarcasm is harsher.
+Q: After an oxygen tank exploded on Apollo 13 in 1970, the crew radioed "Houston, we've had a problem." Which device is that?
+A: Understatement
+Also: an understatement
+Choices: Hyperbole ; Oxymoron ; Alliteration
+Why: Calm, modest words for a life-threatening disaster are classic understatement.
 
 Type: short
-Q: What is an oxymoron?
-A: Two contradictory terms combined.
-Choices: Omitting conjunctions for speed or emphasis. ; Understatement by negating the opposite.
-Why: Example: Deafening silence. Creates striking effect.
+Q: "She's no fool," meaning she is clever. Which device is this?
+A: Litotes
+Also: litotes
+Choices: Hyperbole ; Simile ; Oxymoron
+Why: Litotes is understatement by denying the opposite.
 
 Type: short
-Q: What is alliteration?
-A: Repeating initial consonant sounds.
-Choices: A comparison using like or as. ; A mild word replacing something harsh.
-Why: Example: Peter Piper picked. Makes phrases memorable.
+Q: "Deafening silence." Which device joins these two words?
+A: Oxymoron
+Also: an oxymoron
+Choices: Alliteration ; Simile ; Litotes
+Why: An oxymoron combines two contradictory terms for striking effect.
+
+Type: short
+Q: Brand names like PayPal and Best Buy use which device?
+A: Alliteration
+Also: alliteration
+Choices: Oxymoron ; Litotes ; Irony
+Why: Alliteration repeats initial consonant sounds, making names memorable.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Metaphor, Simile, Hyperbole, Understatement).
-Model: What is a metaphor? A figure of speech that describes something as being something else. What is a simile? A comparison using like or as. What is hyperbole (hy-PER-buh-lee)? Deliberate exaggeration for effect.
-
-Type: explain
-Q: Compare Metaphor and Simile. What is each one, and what is the key difference between them?
-Model: What is a metaphor? A figure of speech that describes something as being something else. What is a simile? A comparison using like or as.
-
-Type: explain
-Q: Compare Hyperbole and Understatement. What is each one, and what is the key difference between them?
-Model: What is hyperbole (hy-PER-buh-lee)? Deliberate exaggeration for effect. What is understatement? Presenting something as less important than it is.
+Q: How does sarcasm differ from ordinary verbal irony?
+Model: Both say the opposite of what is meant, but sarcasm uses that reversal to mock or hurt someone. Irony can be gentle or playful, such as calling a rainy day lovely, while sarcasm, such as "great job" to someone who failed, has a target and an edge.
+Why: All sarcasm is ironic, but not all irony is sarcastic.

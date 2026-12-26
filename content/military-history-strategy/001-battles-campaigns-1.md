@@ -1,133 +1,78 @@
 ---
 id: battles-campaigns-1
-title: Thermopylae, Cannae and Hastings
+title: Eight battles that changed history, 480 BCE to 1863
 unit: battles-campaigns
 visuals: photo:Thermopylae | links
+sources: Battle of Cannae, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Cannae ;; Battle of Thermopylae, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Thermopylae ;; Battle of Agincourt, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Agincourt ;; Battle of Waterloo, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Waterloo
 ---
 
 ## Why it matters
 
 In this lesson: Thermopylae, Cannae, Hastings, Agincourt, Lepanto, Trafalgar, Waterloo and Gettysburg.
 
-Famous battles, the ideas behind warfare, and how armies and navies have changed.
+A few battles decided who ruled whole regions for centuries, and their names still turn up in speeches, films and everyday phrases ("meeting your Waterloo"). Knowing what happened at each gives you a timeline of how warfare and the map of the world changed.
 
 ## The basic idea
 
-What happened at Thermopylae in 480 BC? A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked.
+Each of these battles is remembered for a turning point or a lesson. At **Thermopylae** in 480 BCE, a small Greek force led by King Leonidas of Sparta held a narrow pass against the much larger Persian army of Xerxes for three days before being outflanked. At **Cannae** in 216 BCE, Hannibal of Carthage surrounded and destroyed a larger Roman army. At **Hastings** in 1066, William of Normandy defeated the English king Harold II, beginning the Norman conquest of England.
 
-Why is Cannae a classic battle? At Cannae in 216 BC Hannibal encircled and destroyed a larger Roman army.
-
-What was the Battle of Hastings? The 1066 battle in which William of Normandy defeated Harold and became king of England.
-
-How did the English win at Agincourt in 1415? Longbowmen cut down French knights stuck in mud on a narrow front.
-
-What was the Battle of Lepanto? A 1571 naval battle where the Holy League defeated the Ottoman fleet in the Mediterranean.
-
-What was the result of Trafalgar in 1805? Nelson's British fleet destroyed the French and Spanish fleets, ensuring British naval supremacy.
-
-What happened at Waterloo? In 1815 Wellington and Blucher's armies defeated Napoleon, ending his rule.
-
-Why was Gettysburg a turning point in the American Civil War? The Union victory in July 1863 ended Lee's invasion of the North and began a Confederate decline.
+At **Agincourt** in 1415, Henry V's outnumbered English army, mostly longbowmen, beat French knights struggling through deep mud. At **Lepanto** in 1571, a Christian coalition called the Holy League defeated the Ottoman fleet in one of the last great battles of oared galleys. At **Trafalgar** in 1805, Admiral Horatio Nelson's British fleet defeated a French and Spanish fleet, securing British naval dominance for a century; Nelson was killed in the battle. At **Waterloo** in 1815, the Duke of Wellington and the Prussian general Blücher ended Napoleon's rule for good. At **Gettysburg** in 1863, Union forces turned back Robert E. Lee's invasion of the North in the American Civil War.
 
 ## How it works
 
-Thermopylae: The narrow pass negated numbers.
+Example: Cannae is still taught in military academies as the perfect encirclement. Hannibal had roughly 50,000 soldiers against about 86,000 Romans. He placed his weaker troops in the centre in a curved line bulging toward the enemy and his best African infantry on the wings. As the Romans pushed into the centre, it bent back without breaking. The African troops then turned inward on both sides, and Hannibal's cavalry, having beaten the Roman horsemen, closed the rear. Packed together, the Romans could barely swing their weapons. Ancient sources claim around 50,000 or more Romans died in a single afternoon, one of the deadliest days in the history of warfare.
 
-Cannae: His weak centre drew Romans in while the wings closed.
-
-Hastings: Norman cavalry broke the Saxon shield wall.
-
-Agincourt: Terrain favoured the defenders.
-
-Lepanto: It was among the last major galley battles.
-
-Trafalgar: Nelson died in the battle.
-
-Waterloo: Prussian arrival turned the day.
-
-Gettysburg: It had huge casualties.
+Yet Rome won the war. It refused to negotiate, raised new armies and avoided another pitched battle with Hannibal, eventually defeating Carthage at Zama in 202 BCE.
 
 ## Watch out for
 
-Thermopylae: Greek losses were heavy.
-
-Cannae: Rome refused to make peace and won the war.
-
-Hastings: It transformed English language and aristocracy.
-
-Agincourt: It did not secure lasting victory in the war.
-
-Lepanto: Ottoman power recovered quickly.
-
-Trafalgar: Napoleon turned his focus to the continent.
-
-Waterloo: It started a long period of relative European peace.
-
-Gettysburg: The war lasted almost two more years.
+Winning a famous battle is not the same as winning the war. Thermopylae was a Greek defeat, though the Greeks won at Salamis the same year. Cannae was a crushing Carthaginian victory in a war Carthage lost. Ask what happened next, not just who held the field at sunset.
 
 ## Questions
 
-Type: recall
-Q: What happened at Thermopylae in 480 BC?
-A: A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked.
-Choices: Longbowmen cut down French knights stuck in mud on a narrow front. ; Nelson's British fleet destroyed the French and Spanish fleets, ensuring British naval supremacy.
-Why: The narrow pass negated numbers. Greek losses were heavy.
+Type: short
+Q: Which Spartan king led the Greek defence at Thermopylae in 480 BCE?
+A: Leonidas
+Also: Leonidas I ; King Leonidas
+Choices: Xerxes ; Pericles ; Themistocles
+Why: Leonidas held the pass for three days against Xerxes' Persian army.
 
-Type: recall
-Q: Why is Cannae a classic battle?
-A: At Cannae in 216 BC Hannibal encircled and destroyed a larger Roman army.
-Choices: The Soviet victory in early 1943 destroyed a German army and shifted the Eastern Front. ; In 1815 Wellington and Blucher's armies defeated Napoleon, ending his rule.
-Why: His weak centre drew Romans in while the wings closed. Rome refused to make peace and won the war.
+Type: short
+Q: Which general destroyed a larger Roman army at Cannae in 216 BCE?
+A: Hannibal
+Also: Hannibal Barca
+Choices: Scipio Africanus ; Julius Caesar ; Alexander the Great
+Why: Hannibal's encirclement at Cannae is still studied today.
 
-Type: recall
-Q: What was the Battle of Hastings?
-A: The 1066 battle in which William of Normandy defeated Harold and became king of England.
-Choices: US forces sank four Japanese carriers, turning the Pacific War. ; A 1571 naval battle where the Holy League defeated the Ottoman fleet in the Mediterranean.
-Why: Norman cavalry broke the Saxon shield wall. It transformed English language and aristocracy.
+Type: short
+Q: Who won the Battle of Hastings in 1066?
+A: William of Normandy
+Also: William the Conqueror ; William
+Choices: Harold II ; Alfred the Great ; Henry V
+Why: His victory began the Norman conquest of England.
 
-Type: recall
-Q: How did the English win at Agincourt in 1415?
-A: Longbowmen cut down French knights stuck in mud on a narrow front.
-Choices: In 1815 Wellington and Blucher's armies defeated Napoleon, ending his rule. ; The 1066 battle in which William of Normandy defeated Harold and became king of England.
-Why: Terrain favoured the defenders. It did not secure lasting victory in the war.
+Type: short
+Q: Which weapon is most associated with the English victory at Agincourt?
+A: The longbow
+Also: longbow ; longbowmen
+Choices: The musket ; The crossbow ; The cannon
+Why: English archers shot down French knights struggling through mud.
 
-Type: recall
-Q: What was the Battle of Lepanto?
-A: A 1571 naval battle where the Holy League defeated the Ottoman fleet in the Mediterranean.
-Choices: Longbowmen cut down French knights stuck in mud on a narrow front. ; The June 6, 1944 Allied landing in Normandy, including Canadians at Juno Beach.
-Why: It was among the last major galley battles. Ottoman power recovered quickly.
+Type: short
+Q: Which British admiral was killed while winning the Battle of Trafalgar in 1805?
+A: Horatio Nelson
+Also: Nelson ; Lord Nelson
+Choices: Duke of Wellington ; Francis Drake ; John Jellicoe
+Why: Nelson died aboard HMS Victory as his fleet won.
 
-Type: recall
-Q: What was the result of Trafalgar in 1805?
-A: Nelson's British fleet destroyed the French and Spanish fleets, ensuring British naval supremacy.
-Choices: US forces sank four Japanese carriers, turning the Pacific War. ; The 1066 battle in which William of Normandy defeated Harold and became king of England.
-Why: Nelson died in the battle. Napoleon turned his focus to the continent.
-
-Type: recall
-Q: What happened at Waterloo?
-A: In 1815 Wellington and Blucher's armies defeated Napoleon, ending his rule.
-Choices: The Soviet victory in early 1943 destroyed a German army and shifted the Eastern Front. ; US forces sank four Japanese carriers, turning the Pacific War.
-Why: Prussian arrival turned the day. It started a long period of relative European peace.
-
-Type: recall
-Q: Why was Gettysburg a turning point in the American Civil War?
-A: The Union victory in July 1863 ended Lee's invasion of the North and began a Confederate decline.
-Choices: In 1815 Wellington and Blucher's armies defeated Napoleon, ending his rule. ; Nelson's British fleet destroyed the French and Spanish fleets, ensuring British naval supremacy.
-Why: It had huge casualties. The war lasted almost two more years.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Thermopylae, Cannae, Hastings, Agincourt).
-Model: What happened at Thermopylae in 480 BC? A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked. Why is Cannae a classic battle? At Cannae in 216 BC Hannibal encircled and destroyed a larger Roman army. What was the Battle of Hastings? The 1066 battle in which William of Normandy defeated Harold and became king of England.
-
-Type: explain
-Q: Compare Thermopylae and Cannae. What is each one, and what is the key difference between them?
-Model: What happened at Thermopylae in 480 BC? A small Greek force led by Leonidas held the pass against the huge Persian army before being outflanked. Why is Cannae a classic battle? At Cannae in 216 BC Hannibal encircled and destroyed a larger Roman army.
-
-Type: explain
-Q: Compare Hastings and Agincourt. What is each one, and what is the key difference between them?
-Model: What was the Battle of Hastings? The 1066 battle in which William of Normandy defeated Harold and became king of England. How did the English win at Agincourt in 1415? Longbowmen cut down French knights stuck in mud on a narrow front.
+Type: short
+Q: Who commanded the Confederate army at Gettysburg?
+A: Robert E. Lee
+Also: Lee
+Choices: Ulysses S. Grant ; George Meade ; Stonewall Jackson
+Why: Lee's invasion of the North was turned back in July 1863.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Hastings ; Agincourt ; Lepanto ; Trafalgar ; Waterloo
-Why: Hastings: 1066. Agincourt: 1415. Lepanto: 1571. Trafalgar: 1805. Waterloo: 1815.
+Q: Put these battles in order, from earliest to latest.
+Items: Thermopylae ; Cannae ; Hastings ; Agincourt ; Lepanto ; Waterloo
+Why: 480 BCE, 216 BCE, 1066, 1415, 1571 and 1815.

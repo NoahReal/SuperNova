@@ -1,94 +1,82 @@
 ---
 id: core-ideas-ii-4
-title: Practical significance, Conditional probability and Independence
+title: Practical significance, independence, mutually exclusive events and Bayes' rule
 unit: core-ideas-ii
 visuals: cmap:Practical significance ; Conditional probability ; Independence ; Mutually exclusive ; Bayes rule | links
 builds_on: core-ideas-ii-3
 photo_from: pre-course-statistics-probabilit/core-ideas-ii-4
+sources: Naive Bayes spam filtering, Wikipedia => https://en.wikipedia.org/wiki/Naive_Bayes_spam_filtering ;; Mutual exclusivity, Wikipedia => https://en.wikipedia.org/wiki/Mutual_exclusivity ;; Bayes' theorem, Wikipedia => https://en.wikipedia.org/wiki/Bayes%27_theorem ;; Clinical significance, Wikipedia => https://en.wikipedia.org/wiki/Clinical_significance
 ---
 
 ## Why it matters
 
-In this lesson: Practical significance, Conditional probability, Independence, Mutually exclusive and Bayes rule.
+In this lesson: practical significance, conditional probability, independence, mutually exclusive events and Bayes' rule.
 
-Managers need effect size, not only p-values. Medical tests, risk and Bayes rule all rest on it.
+Your email's spam filter, a doctor's reading of a test and a manager deciding whether a "significant" improvement is worth paying for all rely on these ideas. They are also among the most commonly confused terms on statistics exams.
 
 ## The basic idea
 
-Why can a statistically significant result still be unimportant? With a large sample, tiny effects become significant even if they are too small to matter in practice.
+**Practical significance** asks whether an effect is big enough to matter. A new teaching method that raises average test scores by 0.3 points out of 100 may be statistically significant in a huge study and still not worth the cost. Always look at the size of the effect, not just the p-value.
 
-What does P(A given B) mean? The probability of A once you know B has happened.
+**Conditional probability** is P(A | B) = P(A and B) ÷ P(B), the chance of A when you know B happened. Two events are **independent** if P(A | B) = P(A): knowing B tells you nothing about A. Two events are **mutually exclusive** if they cannot happen together, so P(A and B) = 0.
 
-When are two events independent? When knowing one occurred does not change the probability of the other.
+These two are opposites in an important way. If A and B are mutually exclusive and each can happen, they cannot be independent: knowing B happened tells you A definitely did not. Rolling a 2 and rolling a 5 on one die are mutually exclusive. Rolling a 2 on one die and a 5 on another are independent.
 
-What does mutually exclusive mean? Two events cannot both happen at the same time.
-
-Why do rare conditions produce many false positives even with accurate tests? Because the few true cases are swamped by errors on the large healthy group.
+**Bayes' rule** reverses a conditional probability: P(A | B) = P(B | A) × P(A) ÷ P(B). It lets you go from "how likely is this evidence if A is true" to "how likely is A, given the evidence."
 
 ## How it works
 
-Practical significance: Managers need effect size, not only p-values.
-
-Conditional probability: Medical tests, risk and Bayes rule all rest on it.
-
-Independence: It lets you multiply probabilities.
-
-Mutually exclusive: It lets you add probabilities directly.
-
-Bayes rule: It explains why screening results need base rates.
+Example: In 2002 the programmer Paul Graham described a spam filter based on Bayes' rule, and filters built on the idea spread quickly. Suppose half of incoming email is spam. The word "winner" appears in 20 percent of spam messages and 1 percent of real ones. Out of 1,000 emails, 500 are spam and 100 of those contain "winner"; 500 are real and 5 of those contain it. So P(spam | "winner") = 100 ÷ (100 + 5) ≈ 0.95. One word moves the chance of spam from 50 to 95 percent. Real filters combine evidence from many words, updating the probability each time.
 
 ## Watch out for
 
-Practical significance: Equating significant with important.
-
-Conditional probability: Reversing it: P(A given B) is not P(B given A).
-
-Independence: Confusing independent with mutually exclusive.
-
-Mutually exclusive: Assuming mutually exclusive events are independent; they are in fact dependent.
-
-Bayes rule: Ignoring the base rate.
+Don't mix up "mutually exclusive" with "independent." Mutually exclusive means the events cannot occur together. Independent means one does not affect the other's chance. If an exam asks whether disjoint events with positive probabilities are independent, the answer is no.
 
 ## Questions
 
-Type: recall
-Q: Why can a statistically significant result still be unimportant?
-A: With a large sample, tiny effects become significant even if they are too small to matter in practice.
-Choices: For large enough samples, the distribution of the sample mean is approximately normal, whatever the population shape. ; The value is 2 standard deviations above the mean.
-Why: Managers need effect size, not only p-values. Equating significant with important.
+Type: short
+Q: A study of 500,000 students finds a statistically significant 0.3-point gain out of 100. What does this lack?
+A: Practical significance
+Also: practical importance ; a meaningful effect size
+Choices: Statistical significance ; A large sample ; A null hypothesis
+Why: A tiny effect can be significant in a huge sample and still not matter.
 
-Type: recall
-Q: What does P(A given B) mean?
-A: The probability of A once you know B has happened.
-Choices: It shrinks, in proportion to one over the square root of n. ; A population is every member of the group you care about, a sample is the subset you actually measure.
-Why: Medical tests, risk and Bayes rule all rest on it. Reversing it: P(A given B) is not P(B given A).
+Type: short
+Q: What does it mean for A and B to be mutually exclusive?
+A: They cannot happen together
+Also: P(A and B) = 0 ; disjoint
+Choices: One does not affect the other ; They always happen together ; They have equal probabilities
+Why: Mutually exclusive events have no overlap.
 
-Type: recall
-Q: When are two events independent?
-A: When knowing one occurred does not change the probability of the other.
-Choices: About 68% of values fall within 1 SD of the mean, 95% within 2 SD and 99.7% within 3 SD. ; The typical distance of observations from the mean, in the data's own units.
-Why: It lets you multiply probabilities. Confusing independent with mutually exclusive.
+Type: short
+Q: Which condition defines independence of A and B?
+A: P(A | B) = P(A)
+Also: P(A and B) = P(A)P(B)
+Choices: P(A and B) = 0 ; P(A) = P(B) ; P(A | B) = P(B | A)
+Why: Knowing B happened leaves the chance of A unchanged.
 
-Type: recall
-Q: What does mutually exclusive mean?
-A: Two events cannot both happen at the same time.
-Choices: The probability of results at least as extreme as observed if the null hypothesis were true. ; The default claim of no effect or no difference, which the test tries to find evidence against.
-Why: It lets you add probabilities directly. Assuming mutually exclusive events are independent, they are in fact dependent.
+Type: short
+Q: Are rolling a 2 and rolling a 5 on a single die independent?
+A: No, they are mutually exclusive
+Also: no ; not independent
+Choices: Yes, always ; Only if the die is fair ; Yes, because each has probability 1/6
+Why: If you rolled a 2, you certainly did not roll a 5, so one affects the other.
 
-Type: recall
-Q: Why do rare conditions produce many false positives even with accurate tests?
-A: Because the few true cases are swamped by errors on the large healthy group.
-Choices: About 68% of values fall within 1 SD of the mean, 95% within 2 SD and 99.7% within 3 SD. ; The linear pattern may not hold outside the range of the data you observed.
-Why: It explains why screening results need base rates. Ignoring the base rate.
+Type: short
+Q: In the spam example, what is P(spam | "winner")?
+A: About 0.95
+Also: 95% ; about 95 percent
+Choices: About 0.20 ; About 0.50 ; About 0.01
+Why: 100 spam emails versus 5 real emails contain the word, so 100 ÷ 105.
+
+Type: short
+Q: What does Bayes' rule let you do?
+A: Reverse a conditional probability
+Also: update a prior with evidence ; get P(A|B) from P(B|A)
+Choices: Add mutually exclusive probabilities ; Find a mean ; Test for independence only
+Why: It turns P(evidence | hypothesis) into P(hypothesis | evidence).
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Practical significance, Conditional probability, Independence, Mutually exclusive).
-Model: Why can a statistically significant result still be unimportant? With a large sample, tiny effects become significant even if they are too small to matter in practice. What does P(A given B) mean? The probability of A once you know B has happened. When are two events independent? When knowing one occurred does not change the probability of the other.
-
-Type: explain
-Q: Compare Practical significance and Conditional probability. What is each one, and what is the key difference between them?
-Model: Why can a statistically significant result still be unimportant? With a large sample, tiny effects become significant even if they are too small to matter in practice. What does P(A given B) mean? The probability of A once you know B has happened.
-
-Type: explain
-Q: Compare Independence and Mutually exclusive. What is each one, and what is the key difference between them?
-Model: When are two events independent? When knowing one occurred does not change the probability of the other. What does mutually exclusive mean? Two events cannot both happen at the same time.
+Q: Why can two events with positive probabilities not be both mutually exclusive and independent?
+Model: If they are mutually exclusive, P(A and B) = 0. Independence would require P(A and B) = P(A) × P(B), which is positive when both probabilities are positive. Since 0 cannot equal a positive number, the two properties contradict each other.
+Why: Knowing a disjoint event happened always tells you the other did not.

@@ -1,132 +1,92 @@
 ---
 id: causes-turning-points-4
-title: Women's suffrage, Spanish flu and Printing and literacy
+title: Suffrage, the 1918 flu, printing and medieval turning points
 unit: causes-turning-points
 visuals: photo:Women's suffrage | map:New Zealand ; France | links
 builds_on: causes-turning-points-3
+sources: Women's suffrage, Wikipedia => https://en.wikipedia.org/wiki/Women%27s_suffrage ;; Spanish flu, Wikipedia => https://en.wikipedia.org/wiki/Spanish_flu ;; Viking expansion, Wikipedia => https://en.wikipedia.org/wiki/Viking_expansion ;; No taxation without representation, Wikipedia => https://en.wikipedia.org/wiki/No_taxation_without_representation
 ---
 
 ## Why it matters
 
-In this lesson: Women's suffrage, Spanish flu, Printing and literacy, Crusades (deep dive), Viking Age (deep dive), Feudalism (deep dive), Hundred Years' War (deep dive) and American Revolution.
+In this lesson: women's suffrage, the 1918 flu, printing and literacy, the Crusades, the Viking Age, feudalism, the Hundred Years' War and the American Revolution.
+
+Each of these topics answers a "why" question: why women won the vote when they did, why a flu killed tens of millions, why Vikings sailed, why colonists rebelled. The same kinds of causes, from money to technology to war, show up again and again.
 
 ## The basic idea
 
-When did women win the vote? New Zealand in 1893, Britain partly in 1918 and the US in 1920.
+**Women's suffrage** came country by country. New Zealand was first, in 1893. Britain gave the vote to women over 30 who met property rules in 1918, and to all women over 21 in 1928. The US 19th Amendment came in 1920. Decades of campaigning, plus women's war work in 1914-1918, built support, but many women were still left out by race or property for years.
 
-What was the 1918 flu pandemic? An influenza outbreak killing an estimated 50 million people worldwide.
+The **1918 flu pandemic** killed an estimated 50 million people. Troop movements at the end of the war spread it, and wartime censorship hid early reports. It was unusually deadly for healthy young adults.
 
-How did the printing press affect Europe? It spread books quickly, boosting literacy and ideas.
-
-What were the Crusades? Religious wars from 1095 to the 1200s launched by Western Christians to retake Jerusalem.
-
-Why did the Vikings raid and trade? Population pressure, ships and wealth targets like monasteries drove raids from about 793.
-
-What was feudalism? A system where lords gave land to vassals in exchange for military service and loyalty.
-
-What changed in the Hundred Years' War (1337-1453)? Longbows and cannons, and growth of French national identity, ended with France expelling England from the continent.
-
-Why did the American colonies revolt? Disputes over taxation without representation and imperial control after the Seven Years' War.
+**Printing** after about 1450 cut the cost of books sharply, so more people learned to read and ideas, true and false, spread faster.
 
 ## How it works
 
-Women's suffrage: Decades of campaigns and war work built support.
+The medieval topics show how technology and belief drove change.
 
-Spanish flu: Troop movements spread it.
+The **Crusades** (from 1095) began when Pope Urban II called on Christians to retake Jerusalem, promising spiritual rewards. They damaged relations with Muslims and with the Byzantines, whose capital crusaders sacked in 1204.
 
-Printing and literacy: Cost per book dropped sharply.
+The **Viking Age** began with the raid on the monastery at Lindisfarne, England, in 793. Population pressure at home, rich and poorly defended targets such as monasteries, and longships with shallow hulls that could sail up rivers all drove the raids. Many Vikings became settlers and traders in England, Normandy and Russia.
 
-Crusades (deep dive): Papal calls promised spiritual reward.
+**Feudalism** grew when money was scarce: land was held in exchange for service. Rights and duties varied widely from place to place. In the **Hundred Years' War**, English longbowmen beat mounted French knights at Crécy (1346) and Agincourt (1415). Joan of Arc became a French national symbol, and France expelled England by 1453.
 
-Viking Age (deep dive): Longships allowed shallow river travel.
-
-Feudalism (deep dive): Land held in exchange for service replaced a money economy.
-
-Hundred Years' War (deep dive): Infantry missiles beat knights at Crecy and Agincourt.
-
-American Revolution: Britain sought revenue to pay war debts.
+Example: Why the American colonies revolted. The Seven Years' War nearly doubled Britain's national debt, from about 75 million pounds to about 133 million. Parliament decided the colonies should help pay for their own defence. The Stamp Act of 1765 taxed newspapers, legal papers and playing cards; the Townshend Acts of 1767 taxed tea, glass and paper. The colonists had no members in Parliament, so they protested "no taxation without representation". After the Boston Tea Party of 1773, Britain closed Boston's port, and fighting began at Lexington and Concord in 1775. French money, troops and ships proved decisive in the final victory at Yorktown in 1781.
 
 ## Watch out for
 
-Women's suffrage: Many were excluded by race or property.
-
-Spanish flu: Wartime censorship hid early reports; the name Spanish is misleading.
-
-Printing and literacy: Misinformation also spread faster.
-
-Crusades (deep dive): They damaged relations with Muslims and Byzantines.
-
-Viking Age (deep dive): Many became settlers and traders in England, Normandy and Russia.
-
-Feudalism (deep dive): Rights and duties varied widely.
-
-Hundred Years' War (deep dive): Joan of Arc became a national symbol.
-
-American Revolution: French support was decisive.
+New Zealand was the first self-governing country to give all women the vote, in 1893, but women could not stand for its Parliament until 1919. Winning the vote and winning the right to run for office often came at different times.
 
 ## Questions
 
-Type: recall
-Q: When did women win the vote?
-A: New Zealand in 1893, Britain partly in 1918 and the US in 1920.
-Choices: A wave of uprisings across Europe demanding liberal reform and national unity. ; Industrial capacity, resources, manpower and Soviet fighting on the Eastern Front.
-Why: Decades of campaigns and war work built support. Many were excluded by race or property.
+Type: short
+Q: Which country was the first to give women the vote nationally, in 1893?
+A: New Zealand
+Choices: Britain ; the United States ; Canada
+Why: Britain followed partly in 1918 and the US in 1920.
 
-Type: recall
-Q: What was the 1918 flu pandemic?
-A: An influenza outbreak killing an estimated 50 million people worldwide.
-Choices: Barbarian invasions, fiscal strain, political instability and weakened armies together ended imperial rule in the west. ; Alliances, militarism, imperial rivalry and nationalism, triggered by the 1914 assassination of Franz Ferdinand.
-Why: Troop movements spread it. Wartime censorship hid early reports, the name Spanish is misleading.
+Type: short
+Q: About how many people died in the 1918 flu pandemic?
+A: About 50 million
+Also: 50 million ; tens of millions
+Choices: About 500,000 ; About 5 million ; About 500 million
+Why: Troop movements spread it, and censorship hid early reports.
 
-Type: recall
-Q: How did the printing press affect Europe?
-A: It spread books quickly, boosting literacy and ideas.
-Choices: It killed perhaps a third of Europe, causing labor shortages that raised wages and weakened serfdom. ; It set principles such as written codes and legal equality that shaped European law.
-Why: Cost per book dropped sharply. Misinformation also spread faster.
+Type: short
+Q: Who called the First Crusade in 1095?
+A: Pope Urban II
+Also: Urban II
+Choices: Charlemagne ; Pope Leo III ; Richard the Lionheart
+Why: He promised spiritual rewards to those who fought to retake Jerusalem.
 
-Type: recall
-Q: What were the Crusades?
-A: Religious wars from 1095 to the 1200s launched by Western Christians to retake Jerusalem.
-Choices: Mounting casualties, the draft and televised coverage eroded support. ; The weak Articles of Confederation lacked taxing power and central authority.
-Why: Papal calls promised spiritual reward. They damaged relations with Muslims and Byzantines.
+Type: short
+Q: Which raid in 793 is often said to begin the Viking Age?
+A: The raid on Lindisfarne
+Also: Lindisfarne
+Choices: The Battle of Hastings ; The siege of Paris ; The founding of Dublin
+Why: The rich, undefended monastery shocked Christian Europe.
 
-Type: recall
-Q: Why did the Vikings raid and trade?
-A: Population pressure, ships and wealth targets like monasteries drove raids from about 793.
-Choices: The 1688 replacement of James II by William and Mary, confirming parliamentary supremacy. ; Experiment and mathematical description replaced reliance on ancient authority.
-Why: Longships allowed shallow river travel. Many became settlers and traders in England, Normandy and Russia.
+Type: short
+Q: What made Viking longships good for raiding?
+A: Shallow hulls that could sail up rivers
+Also: shallow draft ; could sail up rivers
+Choices: Steam engines ; Iron armour ; Cannons
+Why: Vikings could strike deep inland as well as on coasts.
 
-Type: recall
-Q: What was feudalism?
-A: A system where lords gave land to vassals in exchange for military service and loyalty.
-Choices: A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power. ; Mounting casualties, the draft and televised coverage eroded support.
-Why: Land held in exchange for service replaced a money economy. Rights and duties varied widely.
+Type: short
+Q: Which weapon helped the English win at Crécy and Agincourt?
+A: The longbow
+Also: longbow ; longbows
+Choices: The musket ; The crossbow ; Greek fire
+Why: Massed archers cut down mounted French knights.
 
-Type: recall
-Q: What changed in the Hundred Years' War (1337-1453)?
-A: Longbows and cannons, and growth of French national identity, ended with France expelling England from the continent.
-Choices: US policy to stop the spread of communism without direct war, outlined by George Kennan. ; Dozens of colonies became independent, tripling the number of states.
-Why: Infantry missiles beat knights at Crecy and Agincourt. Joan of Arc became a national symbol.
-
-Type: recall
-Q: Why did the American colonies revolt?
-A: Disputes over taxation without representation and imperial control after the Seven Years' War.
-Choices: Population pressure, ships and wealth targets like monasteries drove raids from about 793. ; It spread books quickly, boosting literacy and ideas.
-Why: Britain sought revenue to pay war debts. French support was decisive.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Women's suffrage, Spanish flu, Printing and literacy, Crusades (deep dive)).
-Model: When did women win the vote? New Zealand in 1893, Britain partly in 1918 and the US in 1920. What was the 1918 flu pandemic? An influenza outbreak killing an estimated 50 million people worldwide. How did the printing press affect Europe? It spread books quickly, boosting literacy and ideas.
+Type: short
+Q: What slogan summed up the colonists' complaint against British taxes?
+A: No taxation without representation
+Choices: Liberty or death ; Peace, order and good government ; Remember the Alamo
+Why: The colonies had no members in the British Parliament.
 
 Type: explain
-Q: Compare Women's suffrage and Spanish flu. What is each one, and what is the key difference between them?
-Model: When did women win the vote? New Zealand in 1893, Britain partly in 1918 and the US in 1920. What was the 1918 flu pandemic? An influenza outbreak killing an estimated 50 million people worldwide.
-
-Type: explain
-Q: Compare Printing and literacy and Crusades (deep dive). What is each one, and what is the key difference between them?
-Model: How did the printing press affect Europe? It spread books quickly, boosting literacy and ideas. What were the Crusades? Religious wars from 1095 to the 1200s launched by Western Christians to retake Jerusalem.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Crusades (deep dive) ; Hundred Years' War (deep dive) ; Women's suffrage ; Spanish flu
-Why: Crusades (deep dive): 1095. Hundred Years' War (deep dive): 1337. Women's suffrage: 1893. Spanish flu: 1918.
+Q: How did the Seven Years' War lead to the American Revolution?
+Model: Winning the Seven Years' War left Britain with a huge debt, so Parliament taxed the American colonies through laws like the Stamp Act and Townshend Acts. Colonists, who had no seats in Parliament, saw this as unfair and protested. Britain's harsh response to protests like the Boston Tea Party turned the dispute into war in 1775.
+Why: Britain's victory created the debt, and the debt created the taxes that sparked the revolt.

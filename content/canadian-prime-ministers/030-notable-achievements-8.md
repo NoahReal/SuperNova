@@ -4,7 +4,7 @@ title: Pearson's social programs and Pierre Trudeau's constitution
 unit: notable-achievements
 visuals: cmap:Lester B. Pearson: Medicare ; Lester B. Pearson: Canada Pension Plan ; Lester B. Pearson: Auto Pact ; Lester B. Pearson: signature legacy ; Pierre Trudeau: Official Languages Act ; Pierre Trudeau: Constitution Act 1982 ; Pierre Trudeau: October Crisis ; Pierre Trudeau: Multiculturalism policy | map:Canada | links
 builds_on: notable-achievements-7
-sources: Medical Care Act, Wikipedia => https://en.wikipedia.org/wiki/Medical_Care_Act ;; Canada–United States Automotive Products Agreement, Wikipedia => https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_Automotive_Products_Agreement ;; October Crisis, Wikipedia => https://en.wikipedia.org/wiki/October_Crisis ;; Constitution Act, 1982, Wikipedia => https://en.wikipedia.org/wiki/Constitution_Act,_1982
+sources: Medicare (Canada), Wikipedia => https://en.wikipedia.org/wiki/Medicare_(Canada) ;; Canada–United States Automotive Products Agreement, Wikipedia => https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_Automotive_Products_Agreement ;; October Crisis, Wikipedia => https://en.wikipedia.org/wiki/October_Crisis ;; Constitution Act, 1982, Wikipedia => https://en.wikipedia.org/wiki/Constitution_Act,_1982
 ---
 
 ## Why it matters

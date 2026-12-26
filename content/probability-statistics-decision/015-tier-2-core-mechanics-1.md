@@ -1,105 +1,83 @@
 ---
 id: tier-2-core-mechanics-1
-title: Normal distribution, Z-score and Conditional probability
+title: The normal curve, z-scores, conditional probability and correlation
 unit: tier-2-core-mechanics
 visuals: photo:Standard score | links
 photo_from: pre-course-statistics-probabilit/tier-2-core-mechanics-1
+sources: 68–95–99.7 rule, Wikipedia => https://en.wikipedia.org/wiki/68%E2%80%9395%E2%80%9399.7_rule ;; Standard score, Wikipedia => https://en.wikipedia.org/wiki/Standard_score ;; Intelligence quotient, Wikipedia => https://en.wikipedia.org/wiki/Intelligence_quotient ;; Pearson correlation coefficient, Wikipedia => https://en.wikipedia.org/wiki/Pearson_correlation_coefficient
 ---
 
 ## Why it matters
 
-In this lesson: Normal distribution, Z-score, Conditional probability, Central limit theorem, Confidence interval and Correlation.
+In this lesson: the normal distribution, z-scores, conditional probability, the central limit theorem, confidence intervals and correlation.
 
-It is the basis for z-scores and confidence intervals. Standardising lets you use normal tables.
+These are the core mechanics behind percentiles on standardized tests, quality control in factories, and the "±" on every poll. Once you can turn a value into a z-score, you can compare things measured on completely different scales.
 
 ## The basic idea
 
-What does the 68-95-99.7 rule say? About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
+The **normal distribution** is the symmetric bell curve. It follows the **68-95-99.7 rule**: about 68 percent of values lie within 1 standard deviation of the mean, 95 percent within 2 and 99.7 percent within 3.
 
-What does a z-score of 2 mean? The value is two standard deviations above the mean.
+A **z-score** tells you how many standard deviations a value is from the mean: z = (value − mean) ÷ standard deviation. A z-score of 2 means two standard deviations above average; −1 means one below.
 
-What does P(A given B) mean? The probability of A once you know B has occurred.
+**Conditional probability**, P(A | B), is the chance of A once you know B happened: P(A and B) ÷ P(B).
 
-Why are sample means approximately normal? Averages of many independent observations tend toward a normal shape regardless of the original distribution.
+The **central limit theorem** explains why the normal curve matters so much: averages of many independent observations are close to normal even when the original data are not. That lets us build a **95 percent confidence interval** for a mean, roughly the sample mean plus or minus 2 standard errors. The method captures the true value in about 95 percent of repeated samples.
 
-What does a 95% confidence interval mean? The method captures the true parameter in 95% of repeated samples.
-
-What does correlation of 0.8 tell you? A strong positive linear association, not causation.
+**Correlation**, r, runs from −1 to +1 and measures how closely two variables follow a straight line. An r of 0.8 is a strong positive linear link, but it says nothing about which causes which.
 
 ## How it works
 
-Normal distribution: It is the basis for z-scores and confidence intervals.
-
-Z-score: Standardising lets you use normal tables.
-
-Conditional probability: Bayes' rule and diagnostic tests depend on it.
-
-Central limit theorem: It justifies most standard inference.
-
-Confidence interval: Interpretation questions are common.
-
-Correlation: Regression builds on it.
+Example: Modern IQ tests such as the Wechsler scales are designed so scores have a mean of 100 and a standard deviation of 15. A score of 130 has z = (130 − 100) ÷ 15 = 2. By the 68-95-99.7 rule, 95 percent of people score between 70 and 130, leaving 5 percent in the two tails, so about 2.5 percent score above 130 (the exact figure is about 2.3 percent). A score of 85 has z = (85 − 100) ÷ 15 = −1, so about 16 percent of people score below it, since 68 percent are within one standard deviation and the remaining 32 percent split evenly between the tails.
 
 ## Watch out for
 
-Normal distribution: Applying it to non-normal data.
-
-Z-score: Forgetting to divide by the standard deviation.
-
-Conditional probability: Reversing it: P(A given B) is not P(B given A).
-
-Central limit theorem: Believing the data themselves become normal.
-
-Confidence interval: Saying there is a 95% chance this interval contains the parameter.
-
-Correlation: Inferring causation or ignoring nonlinear patterns.
+The 68-95-99.7 rule works only for data that are roughly normal. Incomes, house prices and city sizes are strongly skewed, so a z-score of 2 there does not mean the top 2.5 percent. Check the shape of the data before using the rule.
 
 ## Questions
 
-Type: recall
-Q: What does the 68-95-99.7 rule say?
-A: About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
-Choices: A strong positive linear association, not causation. ; The method captures the true parameter in 95% of repeated samples.
-Why: It is the basis for z-scores and confidence intervals. Applying it to non-normal data.
+Type: short
+Q: About what percentage of values in a normal distribution lie within 2 standard deviations of the mean?
+A: About 95 percent
+Also: 95% ; 95 percent
+Choices: About 68 percent ; About 99.7 percent ; About 50 percent
+Why: The 68-95-99.7 rule gives 95 percent for two standard deviations.
 
-Type: recall
+Type: short
 Q: What does a z-score of 2 mean?
-A: The value is two standard deviations above the mean.
-Choices: A strong positive linear association, not causation. ; The probability of A once you know B has occurred.
-Why: Standardising lets you use normal tables. Forgetting to divide by the standard deviation.
+A: The value is two standard deviations above the mean
+Also: two standard deviations above average
+Choices: The value is twice the mean ; The value is in the top 2 percent exactly ; The value is two units above the mean
+Why: z counts standard deviations, not raw units.
 
-Type: recall
-Q: What does P(A given B) mean?
-A: The probability of A once you know B has occurred.
-Choices: Averages of many independent observations tend toward a normal shape regardless of the original distribution. ; The method captures the true parameter in 95% of repeated samples.
-Why: Bayes' rule and diagnostic tests depend on it. Reversing it: P(A given B) is not P(B given A).
+Type: short
+Q: IQ scores have mean 100 and standard deviation 15. What is the z-score of 130?
+A: 2
+Also: z = 2 ; +2
+Choices: 1.3 ; 3 ; 30
+Why: (130 − 100) ÷ 15 = 2.
 
-Type: recall
-Q: Why are sample means approximately normal?
-A: Averages of many independent observations tend toward a normal shape regardless of the original distribution.
-Choices: A strong positive linear association, not causation. ; About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
-Why: It justifies most standard inference. Believing the data themselves become normal.
+Type: short
+Q: About what share of people score below 85 on an IQ test with mean 100 and SD 15?
+A: About 16 percent
+Also: 16% ; about 16 percent
+Choices: About 32 percent ; About 2.5 percent ; About 50 percent
+Why: 85 is one SD below the mean, and half of the outside 32 percent is 16 percent.
 
-Type: recall
-Q: What does a 95% confidence interval mean?
-A: The method captures the true parameter in 95% of repeated samples.
-Choices: A strong positive linear association, not causation. ; About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
-Why: Interpretation questions are common. Saying there is a 95% chance this interval contains the parameter.
+Type: short
+Q: Why are sample means approximately normal even when the data are not?
+A: The central limit theorem
+Also: central limit theorem ; CLT
+Choices: The law of small numbers ; The 68-95-99.7 rule ; Bayes' theorem
+Why: Averaging many independent values produces a bell shape.
 
-Type: recall
-Q: What does correlation of 0.8 tell you?
-A: A strong positive linear association, not causation.
-Choices: Averages of many independent observations tend toward a normal shape regardless of the original distribution. ; About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
-Why: Regression builds on it. Inferring causation or ignoring nonlinear patterns.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Normal distribution, Z-score, Conditional probability, Central limit theorem).
-Model: What does the 68-95-99.7 rule say? About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean. What does a z-score of 2 mean? The value is two standard deviations above the mean. What does P(A given B) mean? The probability of A once you know B has occurred.
-
-Type: explain
-Q: Compare Normal distribution and Z-score. What is each one, and what is the key difference between them?
-Model: What does the 68-95-99.7 rule say? About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean. What does a z-score of 2 mean? The value is two standard deviations above the mean.
+Type: short
+Q: What does a correlation of 0.8 tell you?
+A: A strong positive linear relationship
+Also: strong positive association
+Choices: That one variable causes the other ; That 80 percent of points are identical ; That there is no relationship
+Why: Correlation measures linear association, not causation.
 
 Type: explain
-Q: Compare Conditional probability and Central limit theorem. What is each one, and what is the key difference between them?
-Model: What does P(A given B) mean? The probability of A once you know B has occurred. Why are sample means approximately normal? Averages of many independent observations tend toward a normal shape regardless of the original distribution.
+Q: How can z-scores let you compare a student's result on two tests with different scales?
+Model: A z-score converts each result into the number of standard deviations above or below that test's mean. That removes the units, so a z of 1.5 on one test and 0.8 on another show that the first result was more exceptional relative to other test-takers. Raw scores alone cannot show this when the tests have different averages and spreads.
+Why: Standardizing puts different measurements on a common scale.

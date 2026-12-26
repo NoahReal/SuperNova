@@ -1,105 +1,84 @@
 ---
 id: tier-3-pre-exam-readinesx-1
-title: Comparative advantage, Real vs nominal and Multiplier
+title: Pre-exam check - comparative advantage, real values, the multiplier and the cycle
 unit: tier-3-pre-exam-readinesx
 visuals: cmap:Comparative advantage ; Real vs nominal ; Multiplier ; Unemployment types ; Business cycle ; Deadweight loss | links
 photo_from: pre-course-micro-macroeconomics/tier-3-pre-exam-readines-1
+sources: Comparative advantage, Wikipedia => https://en.wikipedia.org/wiki/Comparative_advantage ;; Fiscal multiplier, Wikipedia => https://en.wikipedia.org/wiki/Fiscal_multiplier ;; Business cycle, Wikipedia => https://en.wikipedia.org/wiki/Business_cycle ;; Deadweight loss, Wikipedia => https://en.wikipedia.org/wiki/Deadweight_loss
 ---
 
 ## Why it matters
 
 In this lesson: Comparative advantage, Real vs nominal, Multiplier, Unemployment types, Business cycle and Deadweight loss.
 
-Explains gains from trade. Required in macro interpretation.
+This is a final review of the ideas most likely to appear in advanced exam questions. Each one is short on its own; the marks come from using two or three together, with numbers, and explaining what the result means.
 
 ## The basic idea
 
-What is comparative advantage? Producing at a lower opportunity cost than others.
+**Comparative advantage** means producing a good at a lower opportunity cost than others. It explains why trade benefits both sides even if one is better at everything.
 
-What is the difference between real and nominal values? Real values are adjusted for inflation.
+**Real values** are adjusted for inflation; **nominal values** are not. Macro answers should almost always talk in real terms.
 
-What is the fiscal multiplier? The effect of a change in spending on total output.
+The **fiscal multiplier** is the total effect on output of a change in government spending. In the simple model it is 1 / (1 - MPC), but leakages to saving, taxes and imports make it smaller in practice.
 
-What are frictional, structural and cyclical unemployment? Job search, skill mismatch and downturn-related.
+Unemployment has three types: **frictional** (job search), **structural** (skill or location mismatch) and **cyclical** (downturns). The **business cycle** moves through expansion, peak, contraction and trough.
 
-What are the phases of the business cycle? Expansion, peak, contraction and trough.
-
-What is deadweight loss? Lost surplus when a market is distorted away from the efficient quantity.
+**Deadweight loss** is the surplus lost when a market is pushed away from the efficient quantity by a tax, a price control or market power.
 
 ## How it works
 
-Comparative advantage: Explains gains from trade.
+Example: Canada and the United States trading lumber and cars. Suppose that in a year a Canadian worker can produce 20 units of lumber or 2 cars, and a US worker 25 units of lumber or 5 cars. The US worker is better at both. But a Canadian car costs 20 / 2 = 10 units of lumber, while a US car costs 25 / 5 = 5 units. Cars are relatively cheap in the US, and lumber is relatively cheap in Canada: a unit of lumber costs 0.1 cars in Canada but 0.2 cars in the US. Canada has the comparative advantage in lumber, which matches the real pattern of trade: softwood lumber has long been one of Canada's major exports to the US.
 
-Real vs nominal: Required in macro interpretation.
+Adding the multiplier with leakages: if households spend 80% of extra income but 20% of that spending goes on imports and taxes take more, the share that stays and gets re-spent at home might be only 50%. The multiplier is then 1 / (1 - 0.5) = 2, not 1 / (1 - 0.8) = 5.
 
-Multiplier: Appears in stimulus debates.
-
-Unemployment types: Policy depends on type.
-
-Business cycle: Context for policy.
-
-Deadweight loss: Used in tax and monopoly analysis.
+Real versus nominal: a wage that rises from $50,000 to $52,000 is a 4% nominal raise. With 3% inflation, the real raise is about 1%.
 
 ## Watch out for
 
-Comparative advantage: Confusing it with absolute advantage.
-
-Real vs nominal: Comparing nominal values across years.
-
-Multiplier: Assuming it is always above one.
-
-Unemployment types: Treating all unemployment as the same.
-
-Business cycle: Expecting regular timing.
-
-Deadweight loss: Thinking taxes always shift all burden to firms.
+When you compare opportunity costs, keep the units straight. "Lumber per car" and "cars per lumber" are reciprocals. Work out one country's cost of each good in terms of the other, then compare like with like.
 
 ## Questions
 
-Type: recall
-Q: What is comparative advantage?
-A: Producing at a lower opportunity cost than others.
-Choices: Lost surplus when a market is distorted away from the efficient quantity. ; The effect of a change in spending on total output.
-Why: Explains gains from trade. Confusing it with absolute advantage.
+Type: short
+Q: A Canadian worker makes 20 units of lumber or 2 cars; a US worker makes 25 units of lumber or 5 cars. What is the opportunity cost of a car in Canada?
+A: 10 units of lumber
+Also: 10 ; ten units of lumber
+Choices: 5 units of lumber ; 0.1 units of lumber ; 2 units of lumber
+Why: 20 lumber / 2 cars = 10 lumber per car.
 
 Type: short
-Q: What is the difference between real and nominal values?
-A: Real values are adjusted for inflation.
-Choices: Job search, skill mismatch and downturn-related. ; Expansion, peak, contraction and trough.
-Why: Required in macro interpretation. Comparing nominal values across years.
-
-Type: recall
-Q: What is the fiscal multiplier?
-A: The effect of a change in spending on total output.
-Choices: Lost surplus when a market is distorted away from the efficient quantity. ; Producing at a lower opportunity cost than others.
-Why: Appears in stimulus debates. Assuming it is always above one.
+Q: A Canadian worker makes 20 units of lumber or 2 cars; a US worker makes 25 units of lumber or 5 cars. Which country has the comparative advantage in lumber?
+A: Canada
+Choices: The United States ; Both equally ; Neither
+Why: Lumber costs 0.1 cars in Canada but 0.2 cars in the US.
 
 Type: short
-Q: What are frictional, structural and cyclical unemployment?
-A: Job search, skill mismatch and downturn-related.
-Choices: Expansion, peak, contraction and trough. ; Real values are adjusted for inflation.
-Why: Policy depends on type. Treating all unemployment as the same.
+Q: If 50% of each extra dollar is re-spent at home after leakages, what is the multiplier?
+A: 2
+Also: two
+Choices: 5 ; 1.5 ; 0.5
+Why: 1 / (1 - 0.5) = 2.
 
 Type: short
-Q: What are the phases of the business cycle?
-A: Expansion, peak, contraction and trough.
-Choices: Job search, skill mismatch and downturn-related. ; Real values are adjusted for inflation.
-Why: Context for policy. Expecting regular timing.
+Q: A salary rises from $50,000 to $52,000 while inflation is 3%. Roughly what is the real raise?
+A: About 1%
+Also: 1% ; one percent
+Choices: About 4% ; About 7% ; About -1%
+Why: Nominal raise is 4%, minus 3% inflation.
 
-Type: recall
-Q: What is deadweight loss?
-A: Lost surplus when a market is distorted away from the efficient quantity.
-Choices: Producing at a lower opportunity cost than others. ; The effect of a change in spending on total output.
-Why: Used in tax and monopoly analysis. Thinking taxes always shift all burden to firms.
+Type: short
+Q: A worker leaves one job and spends three weeks looking for a better one. What type of unemployment is this?
+A: Frictional
+Also: frictional unemployment
+Choices: Structural ; Cyclical ; Seasonal
+Why: Short spells of searching between jobs are frictional.
+
+Type: order
+Q: Put the phases of the business cycle in order, starting from an expansion.
+Items: Expansion ; Peak ; Contraction ; Trough
+Why: Output rises, tops out, shrinks, then bottoms before the next expansion.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Comparative advantage, Real vs nominal, Multiplier, Unemployment types).
-Model: What is comparative advantage? Producing at a lower opportunity cost than others. What is the difference between real and nominal values? Real values are adjusted for inflation. What is the fiscal multiplier? The effect of a change in spending on total output.
-
-Type: explain
-Q: Compare Comparative advantage and Real vs nominal. What is each one, and what is the key difference between them?
-Model: What is comparative advantage? Producing at a lower opportunity cost than others. What is the difference between real and nominal values? Real values are adjusted for inflation.
-
-Type: explain
-Q: Compare Multiplier and Unemployment types. What is each one, and what is the key difference between them?
-Model: What is the fiscal multiplier? The effect of a change in spending on total output. What are frictional, structural and cyclical unemployment? Job search, skill mismatch and downturn-related.
+Q: Why is the real-world fiscal multiplier usually smaller than 1 / (1 - MPC)?
+Model: The simple formula assumes every dollar not saved is spent again on domestic output. In reality part of each round goes on imports and part goes to taxes, so less is re-spent at home in each round. Higher interest rates can also crowd out some private spending, which shrinks the total effect further.
+Why: Leakages and crowding out cut each round of the spending chain.

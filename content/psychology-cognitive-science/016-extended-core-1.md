@@ -1,129 +1,84 @@
 ---
 id: extended-core-1
-title: Psychology, Scientific method and Hypothesis
+title: Psychology as a science: hypotheses, variables, controls, placebos and blinding
 unit: extended-core
 visuals: photo:Hypothesis | links
 photo_from: pre-course-psychology/extended-core-1
+sources: Dependent and independent variables, Wikipedia => https://en.wikipedia.org/wiki/Dependent_and_independent_variables ;; Placebo, Wikipedia => https://en.wikipedia.org/wiki/Placebo ;; Blinded experiment, Wikipedia => https://en.wikipedia.org/wiki/Blinded_experiment ;; Falsifiability, Wikipedia => https://en.wikipedia.org/wiki/Falsifiability
 ---
 
 ## Why it matters
 
-In this lesson: Psychology, Scientific method, Hypothesis, Independent variable, Dependent variable, Control group, Placebo and Double blind.
+In this lesson: what psychology is, the scientific method, hypotheses, independent and dependent variables, control groups, placebos and double-blind studies.
 
-It uses evidence, not just intuition. It separates knowledge from opinion.
+Psychology is the scientific study of behaviour and mental processes, not just therapy. What makes it a science is the method: testing ideas against evidence in ways designed to catch our own biases. These tools let you separate a real finding from a confident opinion.
 
 ## The basic idea
 
-What is psychology? The scientific study of behaviour and mental processes.
+The **scientific method** tests ideas against evidence. It starts with a **hypothesis**: a specific prediction that could turn out false. "Music affects people" is too vague to test. "Students who study with lyrical music will score lower on a reading test than students who study in silence" can be tested and could fail.
 
-Why is the scientific method used in psychology? It tests ideas against evidence to reduce bias.
+The **independent variable** is what the researcher changes, the proposed cause. The **dependent variable** is what is measured, the outcome. In the music study, music versus silence is the independent variable and the test score is the dependent variable.
 
-What makes a hypothesis testable? It makes a specific prediction that could be shown false.
+A **control group** gets no treatment, or the usual one, giving a baseline to compare against.
 
-What is the independent variable? The factor the researcher manipulates.
+The **placebo effect** is improvement that comes from believing in a treatment rather than from the treatment itself. Trials control for it by giving the control group a look-alike, such as a sugar pill.
 
-What is the dependent variable? The outcome that is measured.
-
-Why use a control group? It provides a baseline to compare with the treatment.
-
-What is the placebo effect? Improvement due to belief in a treatment rather than the treatment itself.
-
-What is a double-blind study? Neither participants nor researchers know who gets the treatment.
+In a **double-blind study**, neither participants nor the researchers who deal with them know who is in which group, so nobody's expectations can bias the results.
 
 ## How it works
 
-Psychology: It uses evidence, not just intuition.
+Random assignment to groups spreads out differences such as ability or mood, so the groups start out alike and any difference at the end can be traced to the independent variable.
 
-Scientific method: It separates knowledge from opinion.
-
-Hypothesis: Vague claims cannot be tested.
-
-Independent variable: It is the proposed cause.
-
-Dependent variable: It shows the effect.
-
-Control group: It isolates the effect.
-
-Placebo: Trials must control for it.
-
-Double blind: It reduces bias.
+Example: In 2014, Pam Mueller and Daniel Oppenheimer had students watch TED talks and take notes on either a laptop or paper. The independent variable was note-taking method; the dependent variable was test performance. Laptop users wrote more words but copied more verbatim, and longhand note-takers did better on conceptual questions. But a 2019 replication by Kayla Morehead and colleagues found the advantage for longhand was small and unreliable. One study, even a famous one, is a starting point rather than proof.
 
 ## Watch out for
 
-Psychology: Calling it only therapy.
-
-Scientific method: Treating common sense as proof.
-
-Hypothesis: Making it too broad.
-
-Independent variable: Mixing with dependent.
-
-Dependent variable: Confusing with the manipulated variable.
-
-Control group: Skipping comparison.
-
-Placebo: Calling it fake.
-
-Double blind: Only hiding from participants.
+A placebo is not "fake" in its effects. Placebo responses can produce real, measurable changes in how people report pain or symptoms. That is exactly why trials must include a placebo group: without one, a drug could look effective just because people expected it to work.
 
 ## Questions
 
-Type: recall
-Q: What is psychology?
-A: The scientific study of behaviour and mental processes.
-Choices: Repetition in a stable context links cue to action. ; The gap where neurons communicate via neurotransmitters.
-Why: It uses evidence, not just intuition. Calling it only therapy.
-
-Type: recall
-Q: Why is the scientific method used in psychology?
-A: It tests ideas against evidence to reduce bias.
-Choices: People often agree with a group even when it is clearly wrong. ; People are less likely to help when others are present.
-Why: It separates knowledge from opinion. Treating common sense as proof.
-
-Type: recall
+Type: short
 Q: What makes a hypothesis testable?
-A: It makes a specific prediction that could be shown false.
-Choices: Relying too heavily on the first number seen. ; A third variable or reverse direction may explain the link.
-Why: Vague claims cannot be tested. Making it too broad.
+A: It makes a specific prediction that could be shown false
+Also: it is falsifiable ; specific and falsifiable
+Choices: It agrees with common sense ; It uses technical words ; It cannot be disproven
+Why: A claim that no result could contradict cannot be tested.
 
 Type: short
-Q: What is the independent variable?
-A: The factor the researcher manipulates.
-Choices: Favouring information that supports existing beliefs. ; Acting to change the stressor.
-Why: It is the proposed cause. Mixing with dependent.
+Q: In a study of caffeine and reaction time, what is the independent variable?
+A: Whether people get caffeine
+Also: caffeine
+Choices: Reaction time ; The participants' age ; The room temperature
+Why: The independent variable is what the researcher changes.
 
 Type: short
-Q: What is the dependent variable?
-A: The outcome that is measured.
-Choices: The body's rapid arousal to threat. ; The factor the researcher manipulates.
-Why: It shows the effect. Confusing with the manipulated variable.
+Q: In the same study, what is the dependent variable?
+A: Reaction time
+Choices: Caffeine dose ; The researcher ; The number of participants
+Why: The dependent variable is the measured outcome.
 
-Type: recall
-Q: Why use a control group?
-A: It provides a baseline to compare with the treatment.
-Choices: Retrieval practice strengthens memory more than rereading. ; Spaced practice beats massed cramming for long-term retention.
-Why: It isolates the effect. Skipping comparison.
-
-Type: recall
+Type: short
 Q: What is the placebo effect?
-A: Improvement due to belief in a treatment rather than the treatment itself.
-Choices: Retrieval practice strengthens memory more than rereading. ; Spaced practice beats massed cramming for long-term retention.
-Why: Trials must control for it. Calling it fake.
+A: Improvement from believing in a treatment rather than the treatment itself
+Also: belief-driven improvement
+Choices: A side effect of real drugs ; A failed experiment ; A type of control group
+Why: Expectations alone can change how people feel.
 
-Type: recall
-Q: What is a double-blind study?
-A: Neither participants nor researchers know who gets the treatment.
-Choices: The discomfort of holding conflicting beliefs or actions. ; A third variable or reverse direction may explain the link.
-Why: It reduces bias. Only hiding from participants.
+Type: short
+Q: In a double-blind study, who does not know who is in which group?
+A: Both participants and researchers
+Also: participants and researchers ; both
+Choices: Only participants ; Only researchers ; Only the ethics board
+Why: Hiding it from both stops expectations biasing results.
+
+Type: short
+Q: What did the 2019 replication of the laptop note-taking study find?
+A: The longhand advantage was small and unreliable
+Also: weak or no clear advantage
+Choices: Laptops were three times better ; Longhand doubled scores ; Neither group learned anything
+Why: Famous single studies can shrink when repeated.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Psychology, Scientific method, Hypothesis, Independent variable).
-Model: What is psychology? The scientific study of behaviour and mental processes. Why is the scientific method used in psychology? It tests ideas against evidence to reduce bias. What makes a hypothesis testable? It makes a specific prediction that could be shown false.
-
-Type: explain
-Q: Compare Psychology and Scientific method. What is each one, and what is the key difference between them?
-Model: What is psychology? The scientific study of behaviour and mental processes. Why is the scientific method used in psychology? It tests ideas against evidence to reduce bias.
-
-Type: explain
-Q: Compare Hypothesis and Independent variable. What is each one, and what is the key difference between them?
-Model: What makes a hypothesis testable? It makes a specific prediction that could be shown false. What is the independent variable? The factor the researcher manipulates.
+Q: Why does random assignment let researchers claim cause and effect?
+Model: When people are assigned to groups by chance, differences like intelligence, mood or motivation end up spread evenly across the groups. The groups start out alike on average, so the only systematic difference between them is the independent variable. Any reliable difference in the outcome can then be attributed to it.
+Why: Randomization rules out other explanations.

@@ -1,150 +1,103 @@
 ---
 id: extended-core-5
-title: Encryption, Hashing and Security
+title: Stacks, queues and testing your code
 unit: extended-core
 visuals: photo:Security | links
 builds_on: extended-core-4
 photo_from: pre-course-computer-science/extended-core-5
+sources: Stack (abstract data type), Wikipedia => https://en.wikipedia.org/wiki/Stack_(abstract_data_type) ;; Unit testing, Wikipedia => https://en.wikipedia.org/wiki/Unit_testing ;; Ariane flight V88, Wikipedia => https://en.wikipedia.org/wiki/Ariane_flight_V88 ;; Multi-factor authentication, Wikipedia => https://en.wikipedia.org/wiki/Multi-factor_authentication
 ---
 
 ## Why it matters
 
-In this lesson: Encryption, Hashing, Security, Two-factor, Cloud, AI, Algorithms, Stack, Queue and Testing.
+In this lesson: stacks and queues, testing, algorithms, encryption and hashing, two-factor login, the cloud and AI.
 
-It protects privacy. Passwords use it.
+Every program has bugs; the question is whether you find them or your users do. Testing is how professionals catch mistakes before they ship, and a simple data structure, the stack, shows how a small, well-tested piece of code can be trusted everywhere.
 
 ## The basic idea
 
-What is encryption? Scrambling data so only authorized parties can read it.
+A **stack** adds and removes items at the same end: last in, first out. Think of a stack of plates or the undo button in a document. A **queue** adds at the back and removes from the front: first in, first out, like a lineup or a list of print jobs. Choosing between them is choosing the order in which work gets done.
 
-What is hashing? Turning data into a fixed-size fingerprint, one way.
+An **algorithm** is a precise recipe for a task, and **testing** checks that the recipe actually works. A **unit test** runs one small piece of code, such as one function, on a known input and checks the output. Good tests cover the normal case, the edge cases (empty input, one item, the largest allowed value) and the inputs that should be rejected. Tests are kept and rerun automatically on every change, so a fix in one place can't quietly break another.
 
-What is phishing? Tricking people into revealing information.
-
-Why use two-factor authentication? A second proof stops attacks from stolen passwords.
-
-What is cloud computing? Using remote servers over the internet for storage and computing.
-
-What is machine learning? Computers learning patterns from data to make predictions.
-
-What is sorting used for? Putting items in order so searching is faster.
-
-What is a stack? A last-in, first-out collection.
-
-What is a queue? A first-in, first-out collection.
-
-Why write tests? They check code works and catch regressions.
+The same habit of checking applies to security. **Encryption** scrambles data so only someone with the key can read it. **Hashing** makes a one-way fingerprint, used to check passwords without storing them. **Two-factor authentication** asks for a second proof, such as a code from your phone, beyond your password. Much of this runs in the **cloud**, on rented servers in providers' data centres. And **AI** systems are themselves algorithms, ones that learn patterns from data instead of following only hand-written rules, which makes testing them harder but just as necessary.
 
 ## How it works
 
-Encryption: It protects privacy.
+Example: Check whether brackets in a line of code are balanced, using a stack, then test it.
 
-Security: It is a common attack.
+```python
+def balanced(text):
+    pairs = {")": "(", "]": "[", "}": "{"}
+    stack = []
+    for ch in text:
+        if ch in "([{":
+            stack.append(ch)
+        elif ch in pairs:
+            if not stack or stack.pop() != pairs[ch]:
+                return False
+    return not stack
 
-Two-factor: It adds protection.
+assert balanced("print(len([1, 2]))")
+assert not balanced("(]")
+assert not balanced("((")
+assert balanced("")
+print("all tests passed")
+```
 
-Cloud: It scales on demand.
+Each opening bracket is pushed; each closing one must match the most recent opener, which is exactly what a stack gives you. The four tests cover a normal line, a mismatch, unclosed brackets and an empty string. Each `assert` stops the program with an error if its check is false. Here they all pass. Code editors run checks like this as you type.
 
-AI: It powers modern AI.
-
-Algorithms: It is fundamental.
-
-Stack: Undo features use it.
-
-Queue: Lines and tasks use it.
-
-Testing: They support changes.
+Skipped testing can be very costly. On June 4, 1996, the first Ariane 5 rocket broke up about 37 seconds after launch. Guidance software reused from the smaller Ariane 4 tried to fit a 64-bit number into a 16-bit integer, overflowed and shut down. The faster rocket's flight values had never been tested against that code.
 
 ## Watch out for
 
-Encryption: Calling it hashing.
-
-Hashing: Believing it can be decrypted.
-
-Security: Thinking only careless people fall for it.
-
-Two-factor: Trusting passwords alone.
-
-Cloud: Thinking data floats nowhere.
-
-AI: Saying it is programmed rule by rule.
-
-Stack: Mixing with a queue.
-
-Queue: Using it like a stack.
-
-Testing: Testing only once.
+Passing tests only proves the cases you thought of. In the Ariane 5 failure, the code had worked for years on Ariane 4. Always ask which inputs you haven't tried, especially edge cases and new conditions.
 
 ## Questions
 
-Type: recall
-Q: What is encryption?
-A: Scrambling data so only authorized parties can read it.
-Choices: Storage keeps data persistently, RAM is fast but temporary. ; Using remote servers over the internet for storage and computing.
-Why: It protects privacy. Calling it hashing.
-
-Type: recall
-Q: What is hashing?
-A: Turning data into a fixed-size fingerprint, one way.
-Choices: A second proof stops attacks from stolen passwords. ; Sends a value back from a function and ends it.
-Why: Believing it can be decrypted.
+Type: short
+Q: Which data structure works last in, first out?
+A: A stack
+Also: stack ; LIFO
+Choices: A queue ; A hash table ; A sorted array
+Why: The last plate put on the pile is the first one taken off.
 
 Type: short
-Q: What is phishing?
-A: Tricking people into revealing information.
-Choices: A value that does not change. ; A first-in, first-out collection.
-Why: It is a common attack. Thinking only careless people fall for it.
-
-Type: recall
-Q: Why use two-factor authentication?
-A: A second proof stops attacks from stolen passwords.
-Choices: A field linking to another table's key. ; A number identifying a device on a network.
-Why: It adds protection. Trusting passwords alone.
-
-Type: recall
-Q: What is cloud computing?
-A: Using remote servers over the internet for storage and computing.
-Choices: Human-readable instructions written in a programming language. ; They check code works and catch regressions.
-Why: It scales on demand. Thinking data floats nowhere.
-
-Type: recall
-Q: What is machine learning?
-A: Computers learning patterns from data to make predictions.
-Choices: Code that runs but gives wrong results. ; Frontend is what users see, backend is the server logic and data.
-Why: It powers modern AI. Saying it is programmed rule by rule.
-
-Type: recall
-Q: What is sorting used for?
-A: Putting items in order so searching is faster.
-Choices: Organizing code into objects that combine data and behaviour. ; Sends a value back from a function and ends it.
-Why: It is fundamental.
+Q: Print jobs are handled in the order they arrive. Which structure fits?
+A: A queue
+Also: queue ; FIFO
+Choices: A stack ; A binary tree ; A hash function
+Why: First in, first out matches a lineup.
 
 Type: short
-Q: What is a stack?
-A: A last-in, first-out collection.
-Choices: Eight. ; A class reusing and extending another.
-Why: Undo features use it. Mixing with a queue.
+Q: What does a unit test check?
+A: That one small piece of code gives the expected output for a known input
+Also: one function works correctly
+Choices: That the whole company's network is secure ; How fast the internet is ; That the code is spelled correctly
+Why: Small, focused tests pinpoint exactly what broke.
 
 Type: short
-Q: What is a queue?
-A: A first-in, first-out collection.
-Choices: Controls the appearance of web pages. ; Where a variable can be used.
-Why: Lines and tasks use it. Using it like a stack.
+Q: Why does the bracket checker use a stack?
+A: Each closing bracket must match the most recent unclosed opener
+Also: the last opened must close first
+Choices: Stacks sort brackets alphabetically ; Stacks are faster than every other structure ; Brackets must be checked in random order
+Why: Last opened, first closed is exactly last in, first out.
 
-Type: recall
-Q: Why write tests?
-A: They check code works and catch regressions.
-Choices: Storage keeps data persistently, RAM is fast but temporary. ; A defined way for programs to talk to each other.
-Why: They support changes. Testing only once.
+Type: short
+Q: What does balanced("((") return?
+A: False
+Also: false
+Choices: True ; An error ; 2
+Why: The stack still holds two openers at the end, so not every bracket was closed.
+
+Type: short
+Q: About how long after launch did the first Ariane 5 break up in 1996?
+A: About 37 seconds
+Also: 37 seconds ; 37
+Choices: About 3 seconds ; About 37 minutes ; About 3 hours
+Why: A number too big for a 16-bit integer crashed its reused guidance software.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Encryption, Hashing, Security, Two-factor).
-Model: What is encryption? Scrambling data so only authorized parties can read it. What is hashing? Turning data into a fixed-size fingerprint, one way. What is phishing? Tricking people into revealing information.
-
-Type: explain
-Q: Compare Encryption and Hashing. What is each one, and what is the key difference between them?
-Model: What is encryption? Scrambling data so only authorized parties can read it. What is hashing? Turning data into a fixed-size fingerprint, one way.
-
-Type: explain
-Q: Compare Security and Two-factor. What is each one, and what is the key difference between them?
-Model: What is phishing? Tricking people into revealing information. Why use two-factor authentication? A second proof stops attacks from stolen passwords.
+Q: Why did code that had worked for years on Ariane 4 fail on Ariane 5?
+Model: Ariane 5 flew faster, so one flight value grew larger than the 16-bit integer the old code stored it in, causing an overflow that shut the guidance system down. The code had only ever been run on Ariane 4's smaller values, and no test covered the new rocket's range.
+Why: Tests only prove the conditions they actually try.

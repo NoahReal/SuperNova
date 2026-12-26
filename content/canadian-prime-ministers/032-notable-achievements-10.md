@@ -4,7 +4,7 @@ title: Mulroney's GST and treaties, Campbell's firsts and the Clarity Act
 unit: notable-achievements
 visuals: cmap:Brian Mulroney: GST ; Brian Mulroney: Acid Rain Treaty ; Brian Mulroney: NAFTA ; Brian Mulroney: signature legacy ; Kim Campbell: First woman PM ; Kim Campbell: Gun control ; Kim Campbell: signature legacy ; Jean Chrétien: Clarity Act | map:Canada | links
 builds_on: notable-achievements-9
-sources: Goods and services tax (Canada), Wikipedia => https://en.wikipedia.org/wiki/Goods_and_services_tax_(Canada) ;; Canada–United States Air Quality Agreement, Wikipedia => https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_Air_Quality_Agreement ;; Kim Campbell, Wikipedia => https://en.wikipedia.org/wiki/Kim_Campbell ;; Clarity Act, Wikipedia => https://en.wikipedia.org/wiki/Clarity_Act
+sources: Goods and services tax (Canada), Wikipedia => https://en.wikipedia.org/wiki/Goods_and_services_tax_(Canada) ;; Acid Rain Treaty, Wikipedia => https://en.wikipedia.org/wiki/Acid_Rain_Treaty ;; Kim Campbell, Wikipedia => https://en.wikipedia.org/wiki/Kim_Campbell ;; Clarity Act, Wikipedia => https://en.wikipedia.org/wiki/Clarity_Act
 ---
 
 ## Why it matters

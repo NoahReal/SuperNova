@@ -1,6 +1,6 @@
 ---
 title: Meighen's crises and King's social programs
-sources: Winnipeg general strike, Wikipedia => https://en.wikipedia.org/wiki/Winnipeg_general_strike ;; King–Byng affair, Wikipedia => https://en.wikipedia.org/wiki/King%E2%80%93Byng_affair ;; Old Age Pensions Act, 1927, The Canadian Encyclopedia => https://www.thecanadianencyclopedia.ca/en/article/old-age-pension ;; William Lyon Mackenzie King, Wikipedia => https://en.wikipedia.org/wiki/William_Lyon_Mackenzie_King
+sources: Winnipeg general strike, Wikipedia => https://en.wikipedia.org/wiki/Winnipeg_general_strike ;; King–Byng affair, Wikipedia => https://en.wikipedia.org/wiki/King%E2%80%93Byng_affair ;; Old Age Security, Wikipedia => https://en.wikipedia.org/wiki/Old_Age_Security ;; William Lyon Mackenzie King, Wikipedia => https://en.wikipedia.org/wiki/William_Lyon_Mackenzie_King
 ---
 
 ## Why it matters

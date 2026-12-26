@@ -1,127 +1,88 @@
 ---
 id: statements-standards-7
-title: Leases, Auditor role and Earnings quality
+title: Leases, auditors, earnings quality and free cash flow
 unit: statements-standards
 visuals: cmap:Leases ; Auditor role ; Earnings quality ; Free cash flow ; The financial statements ; Current assets ; Accounting cycle ; Profit but no cash | links
 builds_on: statements-standards-6
+sources: IFRS 16 Leases, IFRS Foundation => https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/ ;; Free cash flow, Wikipedia => https://en.wikipedia.org/wiki/Free_cash_flow ;; Big Four accounting firms, Wikipedia => https://en.wikipedia.org/wiki/Big_Four_accounting_firms ;; Accounting information system, Wikipedia => https://en.wikipedia.org/wiki/Accounting_information_system
 ---
 
 ## Why it matters
 
-In this lesson: Leases, Auditor role, Earnings quality, Free cash flow, The financial statements, Current assets, Accounting cycle and Profit but no cash.
+In this lesson: leases on the balance sheet, the external auditor's role, earnings quality, free cash flow, the accounting cycle and why profit and cash differ.
+
+Lenders and investors don't just read profit; they ask whether it's real and whether it turns into cash. These are the tools they use to answer.
 
 ## The basic idea
 
-How do modern lease standards treat leases? Most leases are put on the balance sheet as a right-of-use asset and liability.
+Reported profit is only as useful as it is reliable and backed by cash.
 
-What does an external auditor do? Provides an independent opinion on whether financial statements are fairly presented.
+Under IFRS 16, a lessee puts most leases on the balance sheet: a **right-of-use asset** and a **lease liability** equal to the present value of the lease payments. The asset is depreciated, and the liability earns interest as it's paid down.
 
-What is earnings quality? How well reported profit reflects sustainable cash-generating performance.
+An **external auditor**, often one of the Big Four firms (Deloitte, EY, KPMG and PwC), gives an independent opinion on whether the statements are fairly presented. An audit gives reasonable, not absolute, assurance.
 
-What is free cash flow? Operating cash flow minus capital expenditures.
-
-Which are the main financial statements? Balance sheet, income statement, cash flow statement and statement of equity.
-
-Which are current assets? Cash, receivables, inventory and prepaid expenses.
-
-What is the order of the accounting cycle? Record transactions, post to ledger, trial balance, adjust, statements, close.
-
-A firm shows a profit but is short of cash. Name two likely reasons. Customers have not paid yet (receivables) and cash went into inventory or equipment.
+**Earnings quality** is how well profit reflects sustainable, cash-generating performance. **Free cash flow** = operating cash flow − capital expenditures: the cash left after keeping and growing the asset base.
 
 ## How it works
 
-Leases: IFRS 16 and ASC 842 reduce off-balance-sheet financing.
+Example: Seaside Café signs a 5-year lease for its espresso equipment at $10,000 a year, paid at year-end, with a 6% interest rate. The present value of the payments is $10,000 × (1 − 1.06⁻⁵) ÷ 0.06 ≈ $42,124. The entry is debit right-of-use asset $42,124, credit lease liability $42,124; both sides equal. In year 1, interest is 6% × $42,124 ≈ $2,527, so $7,473 of the $10,000 payment reduces the liability.
 
-Auditor role: It gives users reasonable, not absolute, assurance.
+If Seaside's operating cash flow is $180,000 and it spends $120,000 on new ovens and renovations, its free cash flow is $60,000. That is the cash it could use to repay debt or pay owners.
 
-Earnings quality: High-quality earnings are backed by cash and conservative estimates.
+Every period follows the **accounting cycle**: record transactions in the journal, post them to the ledger, prepare a trial balance, make adjusting entries, prepare the statements, then close the temporary accounts. The main statements are the balance sheet, income statement, cash flow statement and statement of changes in equity. **Current assets** include cash, receivables, inventory and prepaid expenses.
 
-Free cash flow: It is cash available to investors after maintaining the asset base.
-
-The financial statements: Each shows a different view of performance and position.
-
-Current assets: They convert to cash or are used within a year.
-
-Accounting cycle: Each step prepares the next.
-
-Profit but no cash: Accrual profit counts revenue when earned, not when cash arrives.
+A business can show a profit but run short of cash for two common reasons: customers haven't paid yet, so the profit sits in receivables, or the cash went into inventory or equipment.
 
 ## Watch out for
 
-Leases: Metrics like leverage rise after adoption.
-
-Auditor role: Audits can miss fraud.
-
-Earnings quality: Aggressive accruals signal risk.
-
-Free cash flow: Definitions vary and can be gamed by delaying spending.
-
-The financial statements: They are linked.
-
-Current assets: Classification depends on timing.
-
-Accounting cycle: Skipping adjustments misstates income.
-
-Profit but no cash: Assuming profit and cash flow are the same.
+Treating a clean audit opinion as a fraud guarantee. Auditors test samples and judge material misstatement; a well-hidden fraud by senior managers can slip through. The opinion says the statements are fairly presented in all material respects, nothing more.
 
 ## Questions
 
-Type: recall
-Q: How do modern lease standards treat leases?
-A: Most leases are put on the balance sheet as a right-of-use asset and liability.
-Choices: Assets expected to be turned into cash or used within one year or operating cycle. ; Expenses are recorded in the same period as the revenues they help produce.
-Why: IFRS 16 and ASC 842 reduce off-balance-sheet financing. Metrics like leverage rise after adoption.
-
-Type: recall
-Q: What does an external auditor do?
-A: Provides an independent opinion on whether financial statements are fairly presented.
-Choices: Cash received before goods or services are delivered, recorded as a liability. ; Obligations kept off the balance sheet via structures like special purpose entities.
-Why: It gives users reasonable, not absolute, assurance. Audits can miss fraud.
-
-Type: recall
-Q: What is earnings quality?
-A: How well reported profit reflects sustainable cash-generating performance.
-Choices: The systematic allocation of an asset's cost over its useful life. ; Recognize revenue when control of goods or services transfers to the customer.
-Why: High-quality earnings are backed by cash and conservative estimates. Aggressive accruals signal risk.
+Type: short
+Q: Under IFRS 16, what does a lessee record when a lease begins?
+A: A right-of-use asset and a lease liability
+Choices: Only rent expense each month ; Only a note disclosure ; A gain on the lease
+Why: Both are measured at the present value of the lease payments.
 
 Type: short
-Q: What is free cash flow?
-A: Operating cash flow minus capital expenditures.
-Choices: Unqualified (clean), qualified, adverse and disclaimer. ; Net income divided by revenue.
-Why: It is cash available to investors after maintaining the asset base. Definitions vary and can be gamed by delaying spending.
-
-Type: recall
-Q: Which are the main financial statements?
-A: Balance sheet, income statement, cash flow statement and statement of equity.
-Choices: FIFO uses oldest costs for goods sold, LIFO uses newest. ; Straight-line spreads cost evenly, declining balance takes more early.
-Why: Each shows a different view of performance and position. They are linked.
+Q: Operating cash flow is $180,000 and capital expenditures are $120,000. What is free cash flow?
+A: $60,000
+Choices: $300,000 ; $120,000 ; $180,000
+Why: Free cash flow = operating cash flow − capital expenditures.
 
 Type: short
-Q: Which are current assets?
-A: Cash, receivables, inventory and prepaid expenses.
-Choices: Operating, investing and financing activities. ; Unqualified (clean), qualified, adverse and disclaimer.
-Why: They convert to cash or are used within a year. Classification depends on timing.
+Q: What does an external auditor provide?
+A: An independent opinion on whether the statements are fairly presented
+Choices: A guarantee that no fraud occurred ; The company's bookkeeping ; A forecast of future profit
+Why: Auditors give reasonable assurance, not certainty.
 
-Type: recall
-Q: What is the order of the accounting cycle?
-A: Record transactions, post to ledger, trial balance, adjust, statements, close.
-Choices: A snapshot of assets, liabilities and equity at a point in time. ; Beginning inventory plus purchases minus ending inventory.
-Why: Each step prepares the next. Skipping adjustments misstates income.
+Type: short
+Q: Which step comes right after posting to the ledger in the accounting cycle?
+A: Preparing a trial balance
+Choices: Closing entries ; Preparing the statements ; Recording transactions
+Why: The trial balance checks the ledger before adjustments are made.
 
-Type: recall
-Q: A firm shows a profit but is short of cash. Name two likely reasons.
-A: Customers have not paid yet (receivables) and cash went into inventory or equipment.
-Choices: Beginning inventory plus purchases minus ending inventory. ; Recognize revenue when control of goods or services transfers to the customer.
-Why: Accrual profit counts revenue when earned, not when cash arrives. Assuming profit and cash flow are the same.
+Type: short
+Q: A lease liability of $42,124 at 6% interest. About how much interest is charged in year 1?
+A: About $2,527
+Choices: About $10,000 ; About $600 ; About $4,212
+Why: 6% × $42,124 ≈ $2,527.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Leases, Auditor role, Earnings quality, Free cash flow).
-Model: How do modern lease standards treat leases? Most leases are put on the balance sheet as a right-of-use asset and liability. What does an external auditor do? Provides an independent opinion on whether financial statements are fairly presented. What is earnings quality? How well reported profit reflects sustainable cash-generating performance.
+Type: short
+Q: A firm reports a profit but can't pay its suppliers. What is a likely reason?
+A: Its customers haven't paid their receivables yet
+Choices: Its revenue was too high ; It has too little inventory ; Its depreciation expense is too large
+Why: Profit tied up in receivables isn't cash in the bank.
 
-Type: explain
-Q: Compare Leases and Auditor role. What is each one, and what is the key difference between them?
-Model: How do modern lease standards treat leases? Most leases are put on the balance sheet as a right-of-use asset and liability. What does an external auditor do? Provides an independent opinion on whether financial statements are fairly presented.
+Type: short
+Q: Which is a current asset?
+A: Prepaid insurance
+Choices: Land ; Goodwill ; A ten-year bond payable
+Why: Prepaid expenses will be used up within a year.
 
-Type: explain
-Q: Compare Earnings quality and Free cash flow. What is each one, and what is the key difference between them?
-Model: What is earnings quality? How well reported profit reflects sustainable cash-generating performance. What is free cash flow? Operating cash flow minus capital expenditures.
+Type: short
+Q: Which of the Big Four is not an accounting firm?
+A: Goldman Sachs
+Choices: Deloitte ; KPMG ; PwC
+Why: The Big Four are Deloitte, EY, KPMG and PwC; Goldman Sachs is an investment bank.

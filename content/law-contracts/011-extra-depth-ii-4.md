@@ -1,101 +1,88 @@
 ---
 id: extra-depth-ii-4
-title: Wills, Intellectual property and Patent
+title: Wills, intellectual property and two ways to settle disputes
 unit: extra-depth-ii
 visuals: cmap:Wills ; Intellectual property ; Patent ; Trademark ; Arbitration ; Mediation | links
 builds_on: extra-depth-ii-3
+sources: Insulin, Wikipedia => https://en.wikipedia.org/wiki/Insulin ;; Patent, Wikipedia => https://en.wikipedia.org/wiki/Patent ;; Will and testament, Wikipedia => https://en.wikipedia.org/wiki/Will_and_testament ;; Idea–expression distinction, Wikipedia => https://en.wikipedia.org/wiki/Idea%E2%80%93expression_distinction
 ---
 
 ## Why it matters
 
-In this lesson: Wills, Intellectual property, Patent, Trademark, Arbitration and Mediation.
+In this lesson: wills, intellectual property, patents, trademarks, arbitration and mediation.
+
+These rules protect what you leave behind and what you create. A will that skips a formality can fail, an idea alone cannot be owned, and choosing mediation or arbitration can save months and thousands of dollars in a dispute.
 
 ## The basic idea
 
-What makes a will valid? Writing, signature and witnesses.
+The law protects intentions and creations, but only when they meet set requirements.
 
-What does copyright protect? Original expression, not ideas.
+A valid **will** generally needs to be in writing, signed by the person making it and witnessed, usually by two people who do not benefit from it. The formalities protect against fraud and show the person really meant it; oral wishes usually count for nothing. Some provinces also accept a holograph will, written entirely in the person's own handwriting and signed.
 
-What does a patent grant? A time-limited monopoly on an invention.
+**Copyright** protects original expression, the words, music or code, not the underlying idea or facts. A **patent** grants a time-limited monopoly on an invention, about 20 years from filing in Canada, in exchange for publicly disclosing how it works; you cannot patent an idea alone, only a new, useful and non-obvious invention. A **trademark** protects brand identifiers that distinguish a business's goods and prevent confusion; it does not protect inventions.
 
-What does a trademark protect? Brand identifiers that distinguish goods.
-
-What is arbitration? Resolving a dispute by a private neutral decision maker.
-
-How does mediation differ from arbitration? The mediator helps parties agree; the arbitrator decides.
+In **arbitration**, a private neutral decides the dispute and the decision binds the parties. In **mediation**, the mediator only helps the parties reach their own agreement and has no power to impose one.
 
 ## How it works
 
-Wills: Formalities protect intent.
-
-Intellectual property: It lasts for a set period.
-
-Patent: It rewards disclosure.
-
-Trademark: It prevents confusion.
-
-Arbitration: It is faster than court.
-
-Mediation: Mediation is non-binding.
+Example: The insulin patent. In 1921-22, at the University of Toronto, Frederick Banting, Charles Best, James Collip and John Macleod developed insulin to treat diabetes. In 1923 Banting, Best and Collip assigned their patent to the university for $1 each. Their aim was to stop others from patenting it and controlling the price, while the university licensed drug makers to produce it widely. Banting reportedly said insulin belonged to the world. The patent shows the bargain at the heart of the system: public disclosure in exchange for temporary control.
 
 ## Watch out for
 
-Wills: Relying on oral wishes.
-
-Intellectual property: Protecting facts.
-
-Patent: Protecting ideas alone.
-
-Trademark: Protecting inventions.
-
-Arbitration: Calling it mediation.
+Copyright does not protect ideas. If you think of a story about a wizard school, anyone can write their own. What copyright protects is your particular expression of it, the actual sentences, characters' specific details and structure, and copying that is infringement.
 
 ## Questions
 
 Type: short
-Q: What makes a will valid?
-A: Writing, signature and witnesses.
-Choices: Unreasonable interference with enjoying your land. ; Liability without proof of fault.
-Why: Formalities protect intent. Relying on oral wishes.
+Q: What does a valid will generally need?
+A: Writing, a signature and witnesses
+Also: written, signed and witnessed
+Choices: A lawyer and a judge ; A video recording ; Only a verbal statement
+Why: Formalities protect the person's real intent.
+
+Type: short
+Q: What is a holograph will?
+A: A will written entirely in the person's own handwriting and signed
+Also: handwritten will
+Choices: A will recorded on video ; A will made by a lawyer ; A will with three witnesses
+Why: Some provinces accept it without witnesses.
 
 Type: short
 Q: What does copyright protect?
-A: Original expression, not ideas.
-Choices: Writing, signature and witnesses. ; A false statement harming reputation.
-Why: It lasts for a set period. Protecting facts.
+A: Original expression, not ideas
+Also: expression ; the form of expression
+Choices: Ideas ; Facts ; Inventions
+Why: Ideas and facts are free for anyone to use.
 
 Type: short
-Q: What does a patent grant?
-A: A time-limited monopoly on an invention.
-Choices: They punish rather than compensate. ; Foreseeability and proximity.
-Why: It rewards disclosure. Protecting ideas alone.
+Q: What does a patent grant in exchange for disclosure?
+A: A time-limited monopoly on an invention
+Also: exclusive rights for a limited time
+Choices: Permanent ownership of an idea ; A government grant of money ; Protection for a brand name
+Why: In Canada it lasts about 20 years from filing.
+
+Type: short
+Q: For how much did Banting, Best and Collip assign the insulin patent?
+A: $1 each
+Also: one dollar each ; $1
+Choices: $1 million ; $10,000 each ; Nothing at all
+Why: They wanted insulin widely available, not monopolized.
 
 Type: short
 Q: What does a trademark protect?
-A: Brand identifiers that distinguish goods.
-Choices: A pre-agreed sum payable on breach. ; Acceptance must match the offer exactly.
-Why: It prevents confusion. Protecting inventions.
+A: Brand identifiers like names and logos
+Also: brand names ; logos
+Choices: Inventions ; Novels ; Secret recipes
+Why: Inventions are patents; recipes kept secret are trade secrets.
 
-Type: recall
-Q: What is arbitration?
-A: Resolving a dispute by a private neutral decision maker.
-Choices: Terms not written but included by law, custom or necessity. ; Before acceptance, unless an option is bought.
-Why: It is faster than court. Calling it mediation.
-
-Type: recall
-Q: How does mediation differ from arbitration?
-A: The mediator helps parties agree, the arbitrator decides.
-Choices: Before acceptance, unless an option is bought. ; An offer shows willingness to be bound once accepted.
-Why: Mediation is non-binding.
+Type: short
+Q: Who decides the outcome in mediation?
+A: The parties themselves
+Also: the parties ; both sides
+Choices: The mediator ; A jury ; A judge
+Why: In arbitration, the arbitrator decides.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Wills, Intellectual property, Patent, Trademark).
-Model: What makes a will valid? Writing, signature and witnesses. What does copyright protect? Original expression, not ideas. What does a patent grant? A time-limited monopoly on an invention.
-
-Type: explain
-Q: Compare Wills and Intellectual property. What is each one, and what is the key difference between them?
-Model: What makes a will valid? Writing, signature and witnesses. What does copyright protect? Original expression, not ideas.
-
-Type: explain
-Q: Compare Patent and Trademark. What is each one, and what is the key difference between them?
-Model: What does a patent grant? A time-limited monopoly on an invention. What does a trademark protect? Brand identifiers that distinguish goods.
+Q: Why does patent law require an inventor to disclose how the invention works?
+Model: The patent system is a bargain: society gives the inventor a temporary monopoly, and in return the inventor publishes the details. That way others can learn from it and build on it, and anyone can use it freely once the patent expires.
+Why: Disclosure is the price of the monopoly.

@@ -1,131 +1,89 @@
 ---
 id: causes-turning-points-1
-title: Fall of Rome, Black Death (deep dive) and Magna Carta (deep dive)
+title: Why Rome fell, and other turning points to 1789
 unit: causes-turning-points
 visuals: photo:Fall of the Western Roman Empire | links
+sources: Fall of the Western Roman Empire, Wikipedia => https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire ;; Consequences of the Black Death, Wikipedia => https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death ;; Causes of the French Revolution, Wikipedia => https://en.wikipedia.org/wiki/Causes_of_the_French_Revolution ;; Magna Carta, Wikipedia => https://en.wikipedia.org/wiki/Magna_Carta
 ---
 
 ## Why it matters
 
-In this lesson: Fall of Rome, Black Death (deep dive), Magna Carta (deep dive), Reformation (deep dive), Peace of Westphalia (deep dive), Scientific Revolution (deep dive), Enlightenment and French Revolution (deep dive).
+In this lesson: the fall of Rome, the Black Death, Magna Carta, the Reformation, the Peace of Westphalia, the Scientific Revolution, the Enlightenment and the French Revolution.
+
+Knowing that something happened is the first step; knowing why it happened is what lets you compare it with today. Each of these turning points had several causes working together, and each had results nobody planned.
 
 ## The basic idea
 
-Why did the Western Roman Empire fall in 476? Barbarian invasions, fiscal strain, political instability and weakened armies together ended imperial rule in the west.
+Big changes rarely have a single cause.
 
-What was the impact of the Black Death (1347-51)? It killed perhaps a third of Europe, causing labor shortages that raised wages and weakened serfdom.
+The **Western Roman Empire** fell in 476 because several problems fed each other. Defending long borders was expensive, so taxes rose; Rome relied more and more on Germanic soldiers; civil wars produced about 25 emperors in 50 years during the 200s crisis; and invaders such as the Goths and Vandals pushed in. The Eastern Empire, richer and better defended, survived another 977 years.
 
-What did Magna Carta (1215) establish? The principle that even the king is subject to law, limiting arbitrary power.
+The **Black Death** (1347-1351) killed perhaps a third or more of Europe. With fewer workers, surviving peasants could demand higher wages or leave for better land, which weakened serfdom. The plague also brought persecution: Jewish communities were falsely blamed and massacred in many cities.
 
-What sparked the Protestant Reformation? Luther's 95 Theses of 1517 challenged indulgences, aided by the printing press.
-
-What did the Peace of Westphalia (1648) establish? It ended the Thirty Years' War and recognized state sovereignty as the basis of European order.
-
-What changed in the Scientific Revolution? Experiment and mathematical description replaced reliance on ancient authority.
-
-What were core ideas of the Enlightenment? Reason, individual rights and limited government, from thinkers like Locke and Voltaire.
-
-Why did the French Revolution break out in 1789? Fiscal crisis, unequal taxation, food shortages and Enlightenment ideals.
+**Magna Carta** (1215) came about because King John lost wars in France and taxed his barons heavily to pay for them. They forced him to accept that the king was subject to law. Most of its clauses protected only barons, and it was reissued several times, but its principle lasted.
 
 ## How it works
 
-Fall of Rome: Rising military costs required heavy taxes and reliance on Germanic soldiers.
+The early modern turning points built on each other. Luther's 95 Theses of 1517 attacked the sale of indulgences, and printing spread his ideas across Germany within weeks; a century of religious wars followed. The **Peace of Westphalia** (1648) ended the worst of them and made rulers sovereign over their own lands and religion. The **Scientific Revolution** replaced trust in ancient authorities with experiment and mathematics, even as the Church tried Galileo. The **Enlightenment** applied reason to government, challenging the divine right of kings, though some of its thinkers also defended colonial and racial hierarchies.
 
-Black Death (deep dive): Fewer workers meant peasants could demand more.
-
-Magna Carta (deep dive): Barons forced John to accept legal limits.
-
-Reformation (deep dive): Print spread his ideas quickly across German lands.
-
-Peace of Westphalia (deep dive): Rulers gained authority over their own territory and religion.
-
-Scientific Revolution (deep dive): Copernicus, Galileo and Newton changed astronomy and physics.
-
-Enlightenment: They challenged divine right and church authority.
-
-French Revolution (deep dive): Calling the Estates General opened political conflict.
+Example: The French Revolution of 1789. By 1788 France was nearly bankrupt, partly from paying for the American Revolutionary War; interest on debt took about half of royal spending. The clergy and nobles, the First and Second Estates, paid little tax, while the Third Estate, about 97 percent of people, paid most. A poor harvest in 1788 pushed bread prices up until a loaf could take more than half a worker's daily wage. Louis XVI called the Estates-General in May 1789 to raise taxes. The Third Estate declared itself a National Assembly, and Parisians stormed the Bastille on July 14. The revolution later radicalized into the Terror (1793-1794), in which about 17,000 people were officially executed, and ended with Napoleon taking power in 1799.
 
 ## Watch out for
 
-Fall of Rome: The Eastern Empire survived another thousand years, so Rome did not fall everywhere.
-
-Black Death (deep dive): Waves of plague kept returning, and persecution of minorities followed.
-
-Magna Carta (deep dive): Most clauses were narrow baronial rights, and it was reissued often.
-
-Reformation (deep dive): It led to a century of religious wars.
-
-Peace of Westphalia (deep dive): It did not end wars, but set the model of nation-states.
-
-Scientific Revolution (deep dive): Church resistance, as with Galileo, slowed acceptance.
-
-Enlightenment: Ideas inspired revolutions but also justified colonial hierarchies.
-
-French Revolution (deep dive): Radicalization produced the Terror and Napoleon.
+"Rome fell in 476" is shorthand. The Western Empire's decline took over a century, Roman ways of life continued in many places after 476, and the Eastern Roman Empire lasted until 1453.
 
 ## Questions
 
-Type: recall
-Q: Why did the Western Roman Empire fall in 476?
-A: Barbarian invasions, fiscal strain, political instability and weakened armies together ended imperial rule in the west.
-Choices: The Napoleonic Code, administrative reforms and spread of revolutionary ideas, though he ended as an emperor. ; A system where monarchs held total power, exemplified by Louis XIV.
-Why: Rising military costs required heavy taxes and reliance on Germanic soldiers. The Eastern Empire survived another thousand years, so Rome did not fall everywhere.
+Type: short
+Q: Which half of the Roman Empire survived for nearly 1,000 years after 476?
+A: The Eastern Empire
+Also: Eastern Roman Empire ; Byzantine Empire
+Choices: The Western Empire ; The North African provinces ; The British provinces
+Why: Its capital, Constantinople, was rich and well defended until 1453.
 
-Type: recall
-Q: What was the impact of the Black Death (1347-51)?
-A: It killed perhaps a third of Europe, causing labor shortages that raised wages and weakened serfdom.
-Choices: Slavery and its expansion into new territories led southern states to secede in 1860-61. ; Most in 1918, with Indigenous people gaining it unconditionally in 1960.
-Why: Fewer workers meant peasants could demand more. Waves of plague kept returning, and persecution of minorities followed.
+Type: short
+Q: How did the Black Death help weaken serfdom?
+A: Labour shortages let surviving peasants demand higher wages
+Also: labour shortage ; fewer workers
+Choices: It killed all the lords ; The Church abolished serfdom ; Kings freed all serfs by law
+Why: With so many dead, workers were scarce and could bargain.
 
-Type: recall
-Q: What did Magna Carta (1215) establish?
-A: The principle that even the king is subject to law, limiting arbitrary power.
-Choices: The British North America Act united Canada, Nova Scotia and New Brunswick, with PEI joining in 1873. ; He conquered the Persian Empire by 323 BCE, spreading Greek culture.
-Why: Barons forced John to accept legal limits. Most clauses were narrow baronial rights, and it was reissued often.
+Type: short
+Q: What principle did Magna Carta establish?
+A: That even the king is subject to the law
+Also: king subject to law ; rule of law
+Choices: That all men can vote ; That the Church controls the king ; That England is a republic
+Why: King John's barons forced him to accept legal limits in 1215.
 
-Type: recall
-Q: What sparked the Protestant Reformation?
-A: Luther's 95 Theses of 1517 challenged indulgences, aided by the printing press.
-Choices: US policy to stop the spread of communism without direct war, outlined by George Kennan. ; Trade wealth in cities like Florence, patronage by families like the Medici and rediscovery of classical texts.
-Why: Print spread his ideas quickly across German lands. It led to a century of religious wars.
+Type: short
+Q: What technology helped Luther's ideas spread quickly?
+A: The printing press
+Also: printing ; printing press
+Choices: The telegraph ; The steam engine ; The compass
+Why: Printed copies of his writings reached all of Germany within weeks.
 
-Type: recall
-Q: What did the Peace of Westphalia (1648) establish?
-A: It ended the Thirty Years' War and recognized state sovereignty as the basis of European order.
-Choices: Kennedy blockaded Cuba and a deal removed Soviet missiles in exchange for a US pledge not to invade and a secret removal of missiles in Turkey. ; Most in 1918, with Indigenous people gaining it unconditionally in 1960.
-Why: Rulers gained authority over their own territory and religion. It did not end wars, but set the model of nation-states.
+Type: short
+Q: What did the Peace of Westphalia make the basis of European order?
+A: State sovereignty
+Also: sovereignty ; sovereign states
+Choices: Papal authority ; A single European empire ; Free trade
+Why: Rulers gained authority over their own territory and religion.
 
-Type: recall
-Q: What changed in the Scientific Revolution?
-A: Experiment and mathematical description replaced reliance on ancient authority.
-Choices: Fiscal crisis, unequal taxation, food shortages and Enlightenment ideals. ; The US sought to end the war without invasion of Japan.
-Why: Copernicus, Galileo and Newton changed astronomy and physics. Church resistance, as with Galileo, slowed acceptance.
+Type: short
+Q: What replaced reliance on ancient authorities during the Scientific Revolution?
+A: Experiment and mathematics
+Also: experiment ; observation and mathematics
+Choices: Church councils ; Astrology ; Royal decrees
+Why: Scientists such as Galileo and Newton tested ideas instead of trusting Aristotle.
 
-Type: recall
-Q: What were core ideas of the Enlightenment?
-A: Reason, individual rights and limited government, from thinkers like Locke and Voltaire.
-Choices: Search for spices and gold, plus new ships and navigation tools. ; Luther's 95 Theses of 1517 challenged indulgences, aided by the printing press.
-Why: They challenged divine right and church authority. Ideas inspired revolutions but also justified colonial hierarchies.
-
-Type: recall
-Q: Why did the French Revolution break out in 1789?
-A: Fiscal crisis, unequal taxation, food shortages and Enlightenment ideals.
-Choices: A system where monarchs held total power, exemplified by Louis XIV. ; Luther's 95 Theses of 1517 challenged indulgences, aided by the printing press.
-Why: Calling the Estates General opened political conflict. Radicalization produced the Terror and Napoleon.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Fall of Rome, Black Death (deep dive), Magna Carta (deep dive), Reformation (deep dive)).
-Model: Why did the Western Roman Empire fall in 476? Barbarian invasions, fiscal strain, political instability and weakened armies together ended imperial rule in the west. What was the impact of the Black Death (1347-51)? It killed perhaps a third of Europe, causing labor shortages that raised wages and weakened serfdom. What did Magna Carta (1215) establish? The principle that even the king is subject to law, limiting arbitrary power.
+Type: short
+Q: Why did Louis XVI call the Estates-General in 1789?
+A: To raise taxes because France was nearly bankrupt
+Also: money ; bankruptcy ; to raise taxes
+Choices: To declare war on Britain ; To abolish the monarchy ; To elect a new king
+Why: The meeting opened a political fight that became the Revolution.
 
 Type: explain
-Q: Compare Fall of Rome and Black Death (deep dive). What is each one, and what is the key difference between them?
-Model: Why did the Western Roman Empire fall in 476? Barbarian invasions, fiscal strain, political instability and weakened armies together ended imperial rule in the west. What was the impact of the Black Death (1347-51)? It killed perhaps a third of Europe, causing labor shortages that raised wages and weakened serfdom.
-
-Type: explain
-Q: Compare Magna Carta (deep dive) and Reformation (deep dive). What is each one, and what is the key difference between them?
-Model: What did Magna Carta (1215) establish? The principle that even the king is subject to law, limiting arbitrary power. What sparked the Protestant Reformation? Luther's 95 Theses of 1517 challenged indulgences, aided by the printing press.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Magna Carta (deep dive) ; Black Death (deep dive) ; Reformation (deep dive) ; Peace of Westphalia (deep dive) ; French Revolution (deep dive)
-Why: Magna Carta (deep dive): 1215. Black Death (deep dive): 1347. Reformation (deep dive): 1517. Peace of Westphalia (deep dive): 1648. French Revolution (deep dive): 1789.
+Q: Why do historians say the French Revolution had several causes rather than one?
+Model: France faced a debt crisis, partly from the American war, while the clergy and nobles paid little tax and the Third Estate paid most. A bad harvest in 1788 sent bread prices soaring, and Enlightenment ideas gave people a language to challenge the king. When Louis XVI called the Estates-General to fix the money problem, all these tensions came together.
+Why: Money, inequality, hunger and ideas each made revolution more likely, and together they made it happen.

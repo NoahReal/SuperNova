@@ -1,117 +1,83 @@
 ---
 id: extra-practice-1
-title: Trial balance, Accounts receivable and Accrued expense
+title: Trial balances, receivables, accruals and prepayments
 unit: extra-practice
 visuals: cmap:Trial balance ; Accounts receivable ; Accrued expense ; Prepaid expense ; Matching principle ; Gross margin ; Working capital | links
 photo_from: pre-course-accounting/extra-practice-1
+sources: Trial balance, Wikipedia => https://en.wikipedia.org/wiki/Trial_balance ;; Accounts receivable, Wikipedia => https://en.wikipedia.org/wiki/Accounts_receivable ;; Accrued liabilities, Wikipedia => https://en.wikipedia.org/wiki/Accrued_liabilities ;; Prepaid expense, Wikipedia => https://en.wikipedia.org/wiki/Prepaid_expense
 ---
 
 ## Why it matters
 
-In this lesson: Trial balance, Accounts receivable, Accrued expense, Prepaid expense, Matching principle, Gross margin and Working capital.
+In this lesson: the trial balance, accounts receivable, accrued expenses, prepaid expenses, the matching principle, gross margin and working capital.
 
-Catches posting errors before statements are built. Explains why profit and cash differ.
+These are the practical mechanics of closing a month. Accountants use them every period, and exams test them because they show whether you can apply the rules, not just recite them.
 
 ## The basic idea
 
-What does a trial balance check, and what can it miss? It checks total debits equal total credits; it misses errors that affect both sides equally, such as a wrong account.
+A **trial balance** lists every account balance to check that total debits equal total credits. It misses any error that affects both sides equally: a transaction never recorded, an entry posted to the wrong account, or the same wrong amount on both sides.
 
-When a company sells on credit, which account rises and what is not yet received? Accounts receivable rises and revenue is recognised, but no cash has arrived.
+When a company **sells on credit**, accounts receivable rises and revenue is recognized, though no cash has arrived. Wages earned in December but paid in January are an **accrued expense**: in December, debit wages expense and credit wages payable. A year of insurance paid up front is a **prepaid expense**, an asset expensed month by month as coverage is used.
 
-Wages are earned in December but paid in January. What is the December entry? Debit wage expense and credit wages payable in December.
-
-A firm pays a year of insurance upfront. Is it an expense immediately? No. It is an asset (prepaid insurance) expensed month by month as coverage is used.
-
-What does the matching principle require? Expenses are recorded in the same period as the revenues they helped earn.
-
-How is gross margin calculated? Revenue minus cost of goods sold, often shown as a percentage of revenue.
-
-What is working capital? Current assets minus current liabilities.
+These all apply the **matching principle**: expenses go in the period of the revenue they helped earn. **Gross margin** = revenue − cost of goods sold, often as a percentage of revenue. **Working capital** = current assets − current liabilities.
 
 ## How it works
 
-Trial balance: Catches posting errors before statements are built.
+Example: At June 30, Victoria Park Café's trial balance shows these debits: cash $14,000, accounts receivable $6,000, prepaid insurance $1,800, equipment $20,000, wages expense $22,000 and rent expense $8,900, for a total of $72,700. Its credits are accounts payable $4,500, wages payable $1,200, share capital $25,000 and revenue $42,000, also totalling $72,700. The trial balance balances.
 
-Accounts receivable: Explains why profit and cash differ.
+But suppose a $900 rent payment had been posted to wages expense instead. Wages would show $22,900 and rent $8,000, and the debits would still total $72,700. The trial balance would look perfect while two expense accounts were wrong.
 
-Accrued expense: The core accrual idea behind adjusting entries.
-
-Prepaid expense: Matching principle in practice.
-
-Matching principle: Drives accruals, depreciation and COGS.
-
-Gross margin: First profitability line on the income statement.
-
-Working capital: Links accounting to liquidity and cash management.
+From the same figures: current assets are $14,000 + $6,000 + $1,800 = $21,800 and current liabilities are $4,500 + $1,200 = $5,700, so working capital is $16,100. The $20,000 of equipment is long-term and not part of it.
 
 ## Watch out for
 
-Trial balance: Believing a balanced trial balance means the books are right.
-
-Accounts receivable: Counting a credit sale as cash collected.
-
-Accrued expense: Waiting to record the expense until cash is paid.
-
-Prepaid expense: Expensing the whole payment on day one.
-
-Matching principle: Matching to cash payment dates.
-
-Gross margin: Including operating expenses in it.
-
-Working capital: Assuming more is always better.
+Treating a balanced trial balance as clean books. Balance only proves debits equal credits. Reviewing unusual balances, reconciling the bank and checking source documents are what actually catch wrong-account and missing-entry errors.
 
 ## Questions
 
-Type: recall
-Q: What does a trial balance check, and what can it miss?
-A: It checks total debits equal total credits, it misses errors that affect both sides equally, such as a wrong account.
-Choices: Revenue minus cost of goods sold, often shown as a percentage of revenue. ; A high proportion of fixed costs, so profit swings more than sales when volume changes.
-Why: Catches posting errors before statements are built. Believing a balanced trial balance means the books are right.
-
-Type: recall
-Q: When a company sells on credit, which account rises and what is not yet received?
-A: Accounts receivable rises and revenue is recognised, but no cash has arrived.
-Choices: Variable costing treats fixed manufacturing overhead as a period cost, absorption puts it into inventory. ; Estimated total overhead divided by estimated total allocation base such as direct labour hours.
-Why: Explains why profit and cash differ. Counting a credit sale as cash collected.
-
-Type: recall
-Q: Wages are earned in December but paid in January. What is the December entry?
-A: Debit wage expense and credit wages payable in December.
-Choices: When many identical units are produced in continuous flow, so costs are averaged per unit. ; The project earns more than the required rate of return, so it adds value.
-Why: The core accrual idea behind adjusting entries. Waiting to record the expense until cash is paid.
-
-Type: recall
-Q: A firm pays a year of insurance upfront. Is it an expense immediately?
-A: No. It is an asset (prepaid insurance) expensed month by month as coverage is used.
-Choices: The difference between actual and standard price multiplied by actual quantity purchased. ; Operating income divided by average invested assets.
-Why: Matching principle in practice. Expensing the whole payment on day one.
-
-Type: recall
-Q: What does the matching principle require?
-A: Expenses are recorded in the same period as the revenues they helped earn.
-Choices: It checks total debits equal total credits, it misses errors that affect both sides equally, such as a wrong account. ; The difference between actual cost and the planned standard cost.
-Why: Drives accruals, depreciation and COGS. Matching to cash payment dates.
-
-Type: recall
-Q: How is gross margin calculated?
-A: Revenue minus cost of goods sold, often shown as a percentage of revenue.
-Choices: Operating income divided by average invested assets. ; Direct materials, direct labour and manufacturing overhead.
-Why: First profitability line on the income statement. Including operating expenses in it.
+Type: short
+Q: What does a trial balance check?
+A: That total debits equal total credits
+Choices: That every entry is in the correct account ; That cash matches the bank ; That profit is correct
+Why: It is a test of equality, not of accuracy.
 
 Type: short
-Q: What is working capital?
-A: Current assets minus current liabilities.
-Choices: Future costs that differ between alternatives. ; Planning, coordinating, communicating and controlling performance.
-Why: Links accounting to liquidity and cash management. Assuming more is always better.
+Q: Which error will a trial balance miss?
+A: Rent posted to wages expense
+Choices: A $500 debit with a $50 credit ; A debit entered with no credit ; A debit posted twice
+Why: A wrong-account error keeps debits equal to credits.
+
+Type: short
+Q: A company sells $3,000 of goods on credit. Which asset increases?
+A: Accounts receivable
+Choices: Cash ; Inventory ; Prepaid expenses
+Why: The customer owes the money; no cash has arrived yet.
+
+Type: short
+Q: Wages are earned in December and paid in January. What is the December entry?
+A: Debit wages expense, credit wages payable
+Choices: Debit wages payable, credit cash ; No entry until January ; Debit cash, credit wages expense
+Why: The expense belongs to December, when the work was done.
+
+Type: short
+Q: A firm pays $2,400 for a year of insurance on January 1. What is the insurance expense for January?
+A: $200
+Choices: $2,400 ; $0 ; $1,200
+Why: One month of coverage is used: $2,400 ÷ 12.
+
+Type: short
+Q: Current assets are $21,800 and current liabilities $5,700. What is working capital?
+A: $16,100
+Choices: $27,500 ; $3.82 ; $36,100
+Why: $21,800 − $5,700 = $16,100.
+
+Type: short
+Q: Revenue $42,000 and cost of goods sold $16,800. What is the gross margin percentage?
+A: 60%
+Choices: 40% ; 25,200% ; 16.8%
+Why: ($42,000 − $16,800) ÷ $42,000 = 0.60.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Trial balance, Accounts receivable, Accrued expense, Prepaid expense).
-Model: What does a trial balance check, and what can it miss? It checks total debits equal total credits, it misses errors that affect both sides equally, such as a wrong account. When a company sells on credit, which account rises and what is not yet received? Accounts receivable rises and revenue is recognised, but no cash has arrived. Wages are earned in December but paid in January. What is the December entry? Debit wage expense and credit wages payable in December.
-
-Type: explain
-Q: Compare Trial balance and Accounts receivable. What is each one, and what is the key difference between them?
-Model: What does a trial balance check, and what can it miss? It checks total debits equal total credits, it misses errors that affect both sides equally, such as a wrong account. When a company sells on credit, which account rises and what is not yet received? Accounts receivable rises and revenue is recognised, but no cash has arrived.
-
-Type: explain
-Q: Compare Accrued expense and Prepaid expense. What is each one, and what is the key difference between them?
-Model: Wages are earned in December but paid in January. What is the December entry? Debit wage expense and credit wages payable in December. A firm pays a year of insurance upfront. Is it an expense immediately? No. It is an asset (prepaid insurance) expensed month by month as coverage is used.
+Q: Why can a perfectly balanced trial balance still hide serious errors?
+Model: The trial balance only tests whether debits equal credits. An entry posted to the wrong account, a transaction never recorded, or an amount wrong on both sides all keep the totals equal. Catching those needs reviews, reconciliations and source documents.
+Why: Equality of totals says nothing about whether each entry is right.

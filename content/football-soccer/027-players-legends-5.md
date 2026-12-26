@@ -1,150 +1,81 @@
 ---
 id: players-legends-5
-title: Stanislav Lobotka, Teun Koopmeiners and Manuel Locatelli
+title: Midfield engines: Lobotka, Koopmeiners, Locatelli, Kanté and Eriksen
 unit: players-legends
 visuals: cmap:Stanislav Lobotka ; Teun Koopmeiners ; Manuel Locatelli ; Khéphren Thuram ; Leon Goretzka ; Aleksandar Pavlović ; Granit Xhaka ; Xavi Simons | map:Germany ; Canada | links
 builds_on: players-legends-4
+sources: Christian Eriksen, Wikipedia => https://en.wikipedia.org/wiki/Christian_Eriksen ;; N'Golo Kanté, Wikipedia => https://en.wikipedia.org/wiki/N%27Golo_Kant%C3%A9 ;; Stanislav Lobotka, Wikipedia => https://en.wikipedia.org/wiki/Stanislav_Lobotka ;; Stephen Eustáquio, Wikipedia => https://en.wikipedia.org/wiki/Stephen_Eust%C3%A1quio
 ---
 
 ## Why it matters
 
-In this lesson: Stanislav Lobotka, Teun Koopmeiners, Manuel Locatelli, Khéphren Thuram, Leon Goretzka, Aleksandar Pavlović, Granit Xhaka, Xavi Simons, Morgan Gibbs-White, Eberechi Eze, James Maddison, Youri Tielemans, Warren Zaïre-Emery, Adrien Rabiot, N'Golo Kanté, İlkay Gündoğan, Mateo Kovačić, Tijjani Reijnders, Elliot Anderson, Joelinton, Amadou Onana, Lucas Paquetá, Christian Eriksen, Weston McKennie, Tyler Adams, Stephen Eustáquio, Ismaël Koné, Virgil van Dijk, Rúben Dias, William Saliba, Gabriel Magalhães, Marquinhos and Achraf Hakimi.
+In this lesson: Stanislav Lobotka, Teun Koopmeiners, Manuel Locatelli, N'Golo Kanté, Christian Eriksen and Canada's Stephen Eustáquio.
+
+Most midfielders never top the scoring charts, yet coaches build teams around them. These players show the quieter jobs in the middle of the pitch, controlling tempo, covering ground and organizing, and one of them shows how much football's medical care has changed.
 
 ## The basic idea
 
-Stanislav Lobotka: Slovak midfielder who controls Napoli's tempo.
+A team's rhythm comes from its midfield. **Stanislav Lobotka**, a short Slovak midfielder, is the metronome of Napoli: he takes the ball under pressure and keeps it moving with short passes. He was central to Napoli's Serie A titles in 2023 and 2025. **Manuel Locatelli** of Italy plays a similar role and won Euro 2020 with Italy, scoring twice against Switzerland in the group stage. **Teun Koopmeiners** of the Netherlands is more attacking: a left-footer who scores from midfield and takes set pieces. He won the 2024 Europa League with Atalanta and then joined Juventus.
 
-Teun Koopmeiners: Dutch midfielder who starred at Atalanta and joined Juventus.
+**N'Golo Kanté** of France is the model of a ball-winning midfielder. Small and tireless, he seemed to cover every blade of grass, and he won the 2018 World Cup with France and the 2021 Champions League with Chelsea.
 
-Manuel Locatelli: Italian midfielder and Euro 2020 winner at Juventus.
+## How it works
 
-Khéphren Thuram: French midfielder, son of Lilian and brother of Marcus, at Juventus.
+Midfielders often move to a new league in their mid-twenties, once a big club trusts their consistency. **Stephen Eustáquio**, born in Leamington, Ontario, and raised in Portugal, became Canada's midfield organizer, played at the 2022 World Cup, and joined Porto in 2022.
 
-Leon Goretzka: Powerful German midfielder at Bayern Munich.
+Example: Kanté won the English title in back-to-back seasons with two different clubs. In 2015-16 he was a key part of Leicester City's 5000-1 title. Chelsea then signed him for about £32 million, and in 2016-17 they won the league with him in midfield. Eric Cantona had done something similar with Leeds and Manchester United in 1992 and 1993. Kanté was also voted the players' player of the year in 2017.
 
-Aleksandar Pavlović: Young Bayern academy midfielder and Germany international.
+**Christian Eriksen**, Denmark's playmaker, collapsed with a cardiac arrest during a Euro 2020 match against Finland on June 12, 2021. Teammates shielded him while medics used a defibrillator on the pitch, and he survived. He returned to top football with Brentford in 2022, playing with an implanted heart device, and then joined Manchester United.
 
-Granit Xhaka: Swiss captain who led Leverkusen's unbeaten season after leaving Arsenal, then joined Sunderland.
+## Watch out for
 
-Xavi Simons: Dutch attacking midfielder who came through Barcelona's academy and starred at Leipzig before joining Tottenham.
-
-Morgan Gibbs-White: English creative midfielder and Nottingham Forest's key player.
-
-Eberechi Eze: English attacker who scored the winning goal in the 2025 FA Cup final for Crystal Palace, then joined Arsenal.
-
-James Maddison: English creative midfielder known for set pieces and darts celebrations.
-
-Youri Tielemans: Belgian midfielder who scored a stunning winner in the 2021 FA Cup final for Leicester.
-
-Warren Zaïre-Emery: French teenage midfielder from PSG's academy.
-
-Adrien Rabiot: French midfielder with a long career at PSG, Juventus and Marseille.
-
-N'Golo Kanté: French midfielder famous for tireless ball-winning, won the Premier League with Leicester and Chelsea and the 2018 World Cup.
-
-İlkay Gündoğan: German midfielder and Man City treble captain, famous for big-game goals.
-
-Mateo Kovačić: Croatian midfielder who won four Champions Leagues across Real Madrid and Chelsea.
-
-## More to know
-
-Tijjani Reijnders: Dutch midfielder who starred at AC Milan and joined Man City in 2025.
-
-Elliot Anderson: English midfielder who developed at Newcastle and starred for Nottingham Forest.
-
-Joelinton: Brazilian forward-turned-midfielder known for power and energy at Newcastle.
-
-Amadou Onana: Tall Belgian midfielder at Aston Villa.
-
-Lucas Paquetá: Brazilian midfielder with flair and skill.
-
-Christian Eriksen: Danish playmaker who returned to football after a cardiac arrest at Euro 2020.
-
-Weston McKennie: Versatile US midfielder at Juventus.
-
-Tyler Adams: US midfielder and captain at the 2022 World Cup.
-
-Stephen Eustáquio: Canada's midfield organizer, who played for Porto.
-
-Ismaël Koné: Canadian midfielder who went from Montreal to Europe's top leagues.
-
-Virgil van Dijk: Dutch centre-back and Liverpool captain, one of the best defenders of his generation. Runner-up for the 2019 Ballon d'Or.
-
-Rúben Dias: Portuguese centre-back and leader of Man City's treble-winning defence.
-
-William Saliba: French centre-back who forms the core of Arsenal's defence.
-
-Gabriel Magalhães: Brazilian centre-back for Arsenal, dangerous from set pieces.
-
-Marquinhos: Brazilian centre-back and long-time PSG captain who finally won the Champions League in 2025.
-
-Achraf Hakimi: Moroccan attacking right-back at PSG, who scored in the 2025 Champions League final.
+Do not judge holding midfielders by goals and assists. Lobotka and Kanté rarely score; their value shows in balls won, passes completed under pressure and how few chances the opponent creates. Stats like these are why clubs now pay big money for players who seldom appear on highlight reels.
 
 ## Questions
 
 Type: short
-Q: Slovak midfielder who controls Napoli's tempo. Which player or legend is this?
-A: Stanislav Lobotka
-Choices: Yaya Touré ; Dayot Upamecano
+Q: For which club has Stanislav Lobotka been the midfield metronome?
+A: Napoli
+Also: SSC Napoli
+Choices: Juventus ; Inter ; Atalanta
+Why: He was central to Napoli's titles in 2023 and 2025.
 
 Type: short
-Q: French midfielder, son of Lilian and brother of Marcus, at Juventus. Which player or legend is this?
-A: Khéphren Thuram
-Choices: Roberto Martínez ; Manuel Ugarte
+Q: Which trophy did Teun Koopmeiners win with Atalanta in 2024?
+A: The Europa League
+Also: Europa League ; UEFA Europa League
+Choices: Serie A ; The Coppa Italia ; The Conference League
+Why: Atalanta beat Bayer Leverkusen 3-0 in the final.
 
 Type: short
-Q: Swiss captain who led Leverkusen's unbeaten season after leaving Arsenal, then joined Sunderland. Which player or legend is this?
-A: Granit Xhaka
-Choices: Clint Dempsey ; Didier Drogba
+Q: Which two clubs did N'Golo Kanté win back-to-back English titles with?
+A: Leicester City and Chelsea
+Also: Leicester and Chelsea
+Choices: Leicester City and Arsenal ; Chelsea and Manchester City ; Caen and Leicester City
+Why: Leicester in 2015-16, then Chelsea in 2016-17.
 
 Type: short
-Q: English attacker who scored the winning goal in the 2025 FA Cup final for Crystal Palace, then joined Arsenal. Which player or legend is this?
-A: Eberechi Eze
-Choices: Ronaldinho ; Fernando Torres
+Q: What happened to Christian Eriksen at Euro 2020?
+A: He suffered a cardiac arrest on the pitch
+Also: cardiac arrest ; his heart stopped
+Choices: He broke his leg in the final ; He was sent off in the opening game ; He scored the winning goal in the final
+Why: A defibrillator saved him, and he later returned to top football.
 
 Type: short
-Q: French midfielder with a long career at PSG, Juventus and Marseille. Which player or legend is this?
-A: Adrien Rabiot
-Choices: Keylor Navas ; Claude Makélélé
+Q: Which club did Eriksen return to top football with in 2022?
+A: Brentford
+Also: Brentford FC
+Choices: Tottenham Hotspur ; Inter ; Ajax
+Why: He played with an implanted heart device.
 
 Type: short
-Q: Croatian midfielder who won four Champions Leagues across Real Madrid and Chelsea. Which player or legend is this?
-A: Mateo Kovačić
-Choices: Jadon Sancho ; Thiago Silva
-
-Type: short
-Q: Brazilian forward-turned-midfielder known for power and energy at Newcastle. Which player or legend is this?
-A: Joelinton
-Choices: Enzo Francescoli ; Mallory Swanson
-
-Type: short
-Q: Versatile US midfielder at Juventus. Which player or legend is this?
-A: Weston McKennie
-Choices: Xavi Simons ; Grace Geyoro
-
-Type: short
-Q: Canadian midfielder who went from Montreal to Europe's top leagues. Which player or legend is this?
-A: Ismaël Koné
-Choices: Yoane Wissa ; Lisandro Martínez
-
-Type: short
-Q: French centre-back who forms the core of Arsenal's defence. Which player or legend is this?
-A: William Saliba
-Choices: Patrick Vieira ; Ewa Pajor
+Q: Where was Canada's Stephen Eustáquio born?
+A: Leamington, Ontario
+Also: Leamington ; Ontario
+Choices: Lisbon, Portugal ; Vancouver, British Columbia ; Montreal, Quebec
+Why: He grew up in Portugal but chose to play for Canada.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Stanislav Lobotka, Teun Koopmeiners, Manuel Locatelli, Khéphren Thuram).
-Model: Stanislav Lobotka: Slovak midfielder who controls Napoli's tempo. Teun Koopmeiners: Dutch midfielder who starred at Atalanta and joined Juventus. Manuel Locatelli: Italian midfielder and Euro 2020 winner at Juventus.
-
-Type: explain
-Q: Compare Stanislav Lobotka and Teun Koopmeiners. What is each one, and what is the key difference between them?
-Model: Stanislav Lobotka: Slovak midfielder who controls Napoli's tempo. Teun Koopmeiners: Dutch midfielder who starred at Atalanta and joined Juventus.
-
-Type: explain
-Q: Compare Manuel Locatelli and Khéphren Thuram. What is each one, and what is the key difference between them?
-Model: Manuel Locatelli: Italian midfielder and Euro 2020 winner at Juventus. Khéphren Thuram: French midfielder, son of Lilian and brother of Marcus, at Juventus.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: N'Golo Kanté ; Manuel Locatelli ; Youri Tielemans ; Tyler Adams ; Eberechi Eze
-Why: N'Golo Kanté: 2018. Manuel Locatelli: 2020. Youri Tielemans: 2021. Tyler Adams: 2022. Eberechi Eze: 2025.
+Q: Why can a midfielder like Lobotka be one of a team's most valuable players while rarely scoring?
+Model: His job is to keep possession under pressure and move the ball to attackers quickly, which lets the team control matches and create chances. If he loses the ball, the opponent counter-attacks through the middle. His value shows in pass completion and possession won, not in goals.
+Why: A player's worth depends on the job his role asks of him.

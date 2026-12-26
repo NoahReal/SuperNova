@@ -1,120 +1,82 @@
 ---
 id: research-methods-social-1
-title: Replication crisis, Milgram experiment and Stanford prison experiment
+title: The replication crisis and psychology's most famous experiments
 unit: research-methods-social
 visuals: photo:Milgram experiment | links
+sources: Milgram experiment, Wikipedia => https://en.wikipedia.org/wiki/Milgram_experiment ;; Replication crisis, Wikipedia => https://en.wikipedia.org/wiki/Replication_crisis ;; Stanford prison experiment, Wikipedia => https://en.wikipedia.org/wiki/Stanford_prison_experiment ;; Asch conformity experiments, Wikipedia => https://en.wikipedia.org/wiki/Asch_conformity_experiments
 ---
 
 ## Why it matters
 
-In this lesson: Replication crisis, Milgram experiment, Stanford prison experiment, Bystander effect, Conformity, Correlation and causation and Placebo and blinding.
+In this lesson: the replication crisis, the Milgram experiment, the Stanford prison experiment, the bystander effect, conformity, correlation and causation, and placebos and blinding.
+
+These famous studies appear in every psychology textbook, and some of them are shakier than their fame suggests. Learning both what they found and how they have been questioned teaches you to read any science headline with a sharper eye.
 
 ## The basic idea
 
-What is the replication crisis in psychology? Many published findings failed to reproduce when repeated.
+The **replication crisis** is the discovery that many published psychology findings do not hold up when repeated. In 2015 the Open Science Collaboration redid 100 studies from top journals and got statistically significant results in only about 36%. Small samples, flexible analysis ("p-hacking") and journals favouring surprising results all played a part.
 
-What did Milgram's obedience study show? Most participants gave what they believed were severe shocks when told to by an authority.
+In the **Milgram experiment**, beginning in 1961, participants were told to give a "learner" electric shocks of rising voltage. The shocks were fake, but participants did not know that.
 
-Why is the Stanford prison experiment doubted? Participants were coached and the design lacked controls.
+The **Stanford prison experiment** in 1971 assigned students to be guards or prisoners. It is now widely doubted: recordings show guards were coached toward harshness, and there was no control group.
 
-What is the bystander effect? People are less likely to help when others are present.
+The **bystander effect**: people are less likely to help when others are around, because responsibility feels shared. Solomon **Asch**'s line studies showed many people will give an obviously wrong answer to match a group, but one ally makes conformity drop sharply.
 
-What did Asch's line experiments show? Many people give wrong answers to match a group.
-
-Why can correlation not show cause in psychology studies? A third variable or reverse direction may explain the link.
-
-Why use double-blind designs? Neither participants nor researchers know group assignment, preventing expectation effects.
+**Correlation does not prove causation**: a third factor or reversed direction may explain a link. **Double-blind** designs, where neither participants nor researchers know who got the real treatment, stop expectations from biasing results.
 
 ## How it works
 
-Replication crisis: Small samples and p-hacking contributed.
-
-Milgram experiment: Situations shape behaviour strongly.
-
-Stanford prison experiment: Its famous conclusion is not reliable.
-
-Bystander effect: Responsibility diffuses.
-
-Conformity: Pressure fades with one ally.
-
-Correlation and causation: Experiments with random assignment test cause.
-
-Placebo and blinding: Reduces bias.
+Example: In Stanley Milgram's 1963 report, 26 of 40 men, 26 / 40 = 65%, continued to the maximum 450-volt switch, labelled "XXX", even as the learner pounded the wall and then fell silent. Before the study, psychiatrists had predicted only about one in a thousand would go that far. In later versions, obedience fell when the experimenter gave orders by phone or when two other "teachers" refused.
 
 ## Watch out for
 
-Replication crisis: Preregistration and larger samples are fixes.
-
-Milgram experiment: Ethics and later reanalysis complicate interpretation.
-
-Stanford prison experiment: Still taught as a cautionary tale about methods.
-
-Bystander effect: Direct requests to one person break it.
-
-Conformity: Private opinion may differ from public behaviour.
-
-Correlation and causation: Many findings are correlational.
-
-Placebo and blinding: Hard when treatments are obvious.
+Milgram's results are real but more complicated than "people blindly obey". Later analysis of his archives found that many participants doubted the shocks were real, and that obedience varied hugely across his more than 20 variations. The ethics of deceiving and distressing participants are also why such studies could not be run the same way today.
 
 ## Questions
 
-Type: recall
-Q: What is the replication crisis in psychology?
-A: Many published findings failed to reproduce when repeated.
-Choices: Many people give wrong answers to match a group. ; People are less likely to help when others are present.
-Why: Small samples and p-hacking contributed. Preregistration and larger samples are fixes.
+Type: short
+Q: In the 2015 replication project, about what share of 100 psychology studies gave significant results again?
+A: About 36%
+Also: 36 ; about a third
+Choices: About 90% ; About 5% ; About 75%
+Why: The low rate fuelled reforms like preregistration and larger samples.
 
-Type: recall
-Q: What did Milgram's obedience study show?
-A: Most participants gave what they believed were severe shocks when told to by an authority.
-Choices: Most participants obeyed authority even when told to give painful shocks. ; A precise description of how a concept is measured in a study.
-Why: Situations shape behaviour strongly. Ethics and later reanalysis complicate interpretation.
+Type: short
+Q: In Milgram's 1963 report, what share of participants went to 450 volts?
+A: 65%
+Also: 26 of 40 ; about two-thirds
+Choices: 1% ; 10% ; 100%
+Why: 26 of 40 men continued to the maximum, far more than experts predicted.
 
-Type: recall
-Q: Why is the Stanford prison experiment doubted?
-A: Participants were coached and the design lacked controls.
-Choices: Most participants gave what they believed were severe shocks when told to by an authority. ; Many published findings failed to reproduce when repeated.
-Why: Its famous conclusion is not reliable. Still taught as a cautionary tale about methods.
+Type: short
+Q: Why is the Stanford prison experiment now widely doubted?
+A: Guards were coached and there was no control group
+Also: coaching and no controls
+Choices: It was never actually run ; It used too many participants ; It was repeated with identical results
+Why: Its famous conclusion about roles turning people cruel is not reliable.
 
-Type: recall
-Q: What is the bystander effect?
-A: People are less likely to help when others are present.
-Choices: Most participants gave what they believed were severe shocks when told to by an authority. ; Many published psychology findings failed to reproduce in repeat studies.
-Why: Responsibility diffuses. Direct requests to one person break it.
+Type: short
+Q: What happens to conformity in Asch's study when one other person gives the correct answer?
+A: It drops sharply
+Also: falls ; decreases a lot
+Choices: It doubles ; It stays the same ; It disappears only after five allies
+Why: A single ally breaks the pressure of a unanimous group.
 
-Type: recall
-Q: What did Asch's line experiments show?
-A: Many people give wrong answers to match a group.
-Choices: Reliability is consistency, validity is whether a measure captures what it should. ; Participants were coached and the design lacked controls.
-Why: Pressure fades with one ally. Private opinion may differ from public behaviour.
+Type: short
+Q: Why are people less likely to help when there are many bystanders?
+A: Responsibility feels spread among everyone
+Also: diffusion of responsibility
+Choices: Crowds block the view ; Groups are always less kind ; Laws forbid helping in groups
+Why: Each person assumes someone else will act.
 
-Type: recall
-Q: Why can correlation not show cause in psychology studies?
-A: A third variable or reverse direction may explain the link.
-Choices: Many people give wrong answers to match a group. ; Neither participants nor researchers know group assignment, preventing expectation effects.
-Why: Experiments with random assignment test cause. Many findings are correlational.
-
-Type: recall
-Q: Why use double-blind designs?
-A: Neither participants nor researchers know group assignment, preventing expectation effects.
-Choices: Reliability is consistency, validity is whether a measure captures what it should. ; Most participants gave what they believed were severe shocks when told to by an authority.
-Why: Reduces bias. Hard when treatments are obvious.
-
-Type: recall
-Q: What was the replication crisis?
-A: Many published psychology findings failed to reproduce in repeat studies.
-Choices: Many published findings failed to reproduce when repeated. ; Reliability is consistency, validity is whether a measure captures what it should.
-Why: Small samples, flexible analysis and publication bias inflated results. It prompted preregistration and larger samples.
+Type: short
+Q: What does a double-blind study prevent?
+A: Expectations of participants and researchers from biasing results
+Also: expectation effects ; bias
+Choices: Participants from dropping out ; Any placebo response ; Random assignment
+Why: Neither side knows who got the real treatment.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Replication crisis, Milgram experiment, Stanford prison experiment, Bystander effect).
-Model: What is the replication crisis in psychology? Many published findings failed to reproduce when repeated. What did Milgram's obedience study show? Most participants gave what they believed were severe shocks when told to by an authority. Why is the Stanford prison experiment doubted? Participants were coached and the design lacked controls.
-
-Type: explain
-Q: Compare Replication crisis and Milgram experiment. What is each one, and what is the key difference between them?
-Model: What is the replication crisis in psychology? Many published findings failed to reproduce when repeated. What did Milgram's obedience study show? Most participants gave what they believed were severe shocks when told to by an authority.
-
-Type: explain
-Q: Compare Stanford prison experiment and Bystander effect. What is each one, and what is the key difference between them?
-Model: Why is the Stanford prison experiment doubted? Participants were coached and the design lacked controls. What is the bystander effect? People are less likely to help when others are present.
+Q: Why did the replication crisis lead researchers to preregister their studies?
+Model: Many failed findings came from flexible analysis, where researchers tried many tests and reported the ones that reached significance. Preregistration means publicly stating the hypothesis, sample size and analysis plan before collecting data. That stops results being shaped after the fact and makes a significant result more trustworthy.
+Why: Fixing the plan in advance removes hidden flexibility.

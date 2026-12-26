@@ -1,104 +1,86 @@
 ---
 id: containers-ports-1
-title: The shipping container, TEU and Economies of scale in ship size
+title: The shipping container, TEU and the economics of giant ships
 unit: containers-ports
 visuals: cmap:The shipping container ; TEU ; Economies of scale in ship size ; Transshipment hubs ; Flags of convenience ; Freight rate volatility | map:Marshall Islands ; Singapore ; Liberia ; Panama | links
+sources: Containerization, Wikipedia => https://en.wikipedia.org/wiki/Containerization ;; Malcom McLean, Wikipedia => https://en.wikipedia.org/wiki/Malcom_McLean ;; Twenty-foot equivalent unit, Wikipedia => https://en.wikipedia.org/wiki/Twenty-foot_equivalent_unit ;; Flag of convenience, Wikipedia => https://en.wikipedia.org/wiki/Flag_of_convenience
 ---
 
 ## Why it matters
 
-In this lesson: The shipping container, TEU, Economies of scale in ship size, Transshipment hubs, Flags of convenience and Freight rate volatility.
+In this lesson: the shipping container, the TEU, economies of scale in ship size, transshipment hubs, flags of convenience and freight rate swings.
 
-About 80% of world trade by volume moves by sea. Learn the boxes, the ports, the canals and the narrow passages the world economy squeezes through.
+Most of what you own spent part of its life inside a steel box on a ship. About 80% of world trade by volume moves by sea, and the humble container is a big reason a T-shirt made in Bangladesh can cost less in Halifax than a sandwich.
 
 ## The basic idea
 
-Why did the standard container transform global trade? A uniform steel box moves between ship, train and truck without unloading the goods.
+Before containers, cargo was loaded piece by piece: sacks, barrels and crates carried by teams of dockworkers. A ship could spend a week in port. In 1956 a North Carolina trucking businessman, Malcom McLean, sent a converted tanker, the *Ideal-X*, from Newark to Houston carrying 58 truck-sized boxes. Loading loose cargo then cost about US$5.86 a ton; McLean's boxes cost about 16 cents a ton. By the late 1960s international standards fixed container sizes, so any box fits any ship, crane, train or truck worldwide.
 
-What does a TEU measure? Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU.
+Capacity is counted in **TEU**, twenty-foot equivalent units. A standard 20-foot box is 1 TEU; the common 40-foot box is 2 TEU.
 
-Why have container ships grown to over 20,000 TEU? Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes.
+Ships have grown because bigger is cheaper per box. A ship's carrying volume grows faster than its hull surface and crew, so fuel, crew and building cost are spread over more containers. The largest ships today carry about 24,000 TEU and are about 400 metres long, longer than four football fields.
 
-Why do ports like Singapore and Rotterdam dominate? They sit on major shipping lanes and transfer containers between big ships and feeder vessels.
+Giant ships can only call at a few deep ports, so cargo is swapped at **transshipment hubs** such as Singapore, where boxes move from huge mainline ships onto smaller **feeder** ships serving nearby ports.
 
-Why are most large ships registered in Panama, Liberia or the Marshall Islands? Open registries charge low fees and taxes with light regulation of crew and operations.
-
-Why can a container's freight rate quadruple in months? Ship supply is fixed in the short run while demand and port congestion swing wildly.
+Many ships fly a **flag of convenience**, registered in a country like Panama, Liberia or the Marshall Islands regardless of where the owner lives, for lower fees, taxes and lighter rules.
 
 ## How it works
 
-The shipping container: Standardised dimensions let cranes, ships and trailers handle any cargo identically, slashing handling time and theft.
+Freight prices swing wildly because the number of ships is fixed in the short run: a new ship takes two to three years to order and build. When demand jumps, only the price can adjust.
 
-TEU: A common unit lets ports and carriers compare throughput of different box sizes.
-
-Economies of scale in ship size: Cargo capacity grows with volume (cubed) while hull resistance grows roughly with surface area (squared).
-
-Transshipment hubs: Hubs pool cargo so mainline ships call at few ports, cutting transit time and cost.
-
-Flags of convenience: Under international law the flag state governs a ship, so owners shop for the cheapest jurisdiction.
-
-Freight rate volatility: New ships take 2-3 years to build, so shocks to demand or capacity change spot prices instead of quantities.
+Example: Before the pandemic, shipping a 40-foot container on major east-west routes cost roughly US$1,500 on Drewry's World Container Index. In 2020 and 2021, locked-down consumers bought goods instead of services, ports jammed and boxes ended up in the wrong places. By September 2021 the index average peaked above US$10,000, nearly seven times the old level. Carriers ordered record numbers of new ships, and when those arrived and demand cooled, rates fell sharply again.
 
 ## Watch out for
 
-The shipping container: Containers favour huge ports and standard goods, and empty-container repositioning wastes money.
-
-TEU: It ignores weight and box type, so a TEU count can hide mix such as reefers versus dry boxes.
-
-Economies of scale in ship size: Few ports can handle them, they need deep channels and giant cranes, and a grounding (Ever Given) blocks a canal.
-
-Transshipment hubs: Hubs concentrate risk, as a disruption at one port ripples through global supply chains.
-
-Flags of convenience: Weaker enforcement can mean poorer safety and labour conditions and makes accountability hard.
-
-Freight rate volatility: Spikes hurt importers, while overbuilding afterwards drives rates below cost.
+A TEU count measures space, not weight or value. A ship full of empty containers being repositioned still counts its TEU, and about a fifth or more of boxes moved at ports in some years are empties. Compare ports and carriers with that in mind.
 
 ## Questions
 
-Type: recall
-Q: Why did the standard container transform global trade?
-A: A uniform steel box moves between ship, train and truck without unloading the goods.
-Choices: Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU. ; Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes.
-Why: Standardised dimensions let cranes, ships and trailers handle any cargo identically, slashing handling time and theft. Containers favour huge ports and standard goods, and empty-container repositioning wastes money.
+Type: short
+Q: Who launched the first commercially successful container ship voyage in 1956?
+A: Malcom McLean
+Also: McLean
+Choices: Henry Ford ; Aristotle Onassis ; A. P. Møller
+Why: His Ideal-X carried 58 containers from Newark to Houston.
 
-Type: recall
-Q: What does a TEU measure?
-A: Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU.
-Choices: They sit on major shipping lanes and transfer containers between big ships and feeder vessels. ; A uniform steel box moves between ship, train and truck without unloading the goods.
-Why: A common unit lets ports and carriers compare throughput of different box sizes. It ignores weight and box type, so a TEU count can hide mix such as reefers versus dry boxes.
+Type: short
+Q: How many TEU is one 40-foot container?
+A: 2
+Also: two ; 2 TEU
+Choices: 1 ; 4 ; 40
+Why: TEU means twenty-foot equivalent unit.
 
-Type: recall
-Q: Why have container ships grown to over 20,000 TEU?
-A: Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes.
-Choices: Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU. ; Open registries charge low fees and taxes with light regulation of crew and operations.
-Why: Cargo capacity grows with volume (cubed) while hull resistance grows roughly with surface area (squared). Few ports can handle them, they need deep channels and giant cranes, and a grounding (Ever Given) blocks a canal.
+Type: short
+Q: Why do bigger container ships cost less per box to run?
+A: Fuel, crew and building costs are spread over many more containers
+Also: economies of scale
+Choices: Big ships pay no canal tolls ; Big ships need no crew ; Big ships sail faster than small ones
+Why: Carrying volume grows faster than the hull and crew needed.
 
-Type: recall
-Q: Why do ports like Singapore and Rotterdam dominate?
-A: They sit on major shipping lanes and transfer containers between big ships and feeder vessels.
-Choices: Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU. ; Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes.
-Why: Hubs pool cargo so mainline ships call at few ports, cutting transit time and cost. Hubs concentrate risk, as a disruption at one port ripples through global supply chains.
+Type: short
+Q: About how many TEU do today's largest container ships carry?
+A: About 24,000
+Also: 24,000 TEU ; 24,000
+Choices: About 2,400 ; About 8,000 ; About 100,000
+Why: The largest are about 400 metres long.
 
-Type: recall
-Q: Why are most large ships registered in Panama, Liberia or the Marshall Islands?
-A: Open registries charge low fees and taxes with light regulation of crew and operations.
-Choices: Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes. ; They sit on major shipping lanes and transfer containers between big ships and feeder vessels.
-Why: Under international law the flag state governs a ship, so owners shop for the cheapest jurisdiction. Weaker enforcement can mean poorer safety and labour conditions and makes accountability hard.
+Type: short
+Q: What happens at a transshipment hub like Singapore?
+A: Containers move between big mainline ships and smaller feeder ships
+Also: boxes are swapped between ships
+Choices: Containers are built ; Ships are scrapped ; Cargo is unpacked for sale
+Why: Hubs let giant ships call at only a few ports.
 
-Type: recall
-Q: Why can a container's freight rate quadruple in months?
-A: Ship supply is fixed in the short run while demand and port congestion swing wildly.
-Choices: Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes. ; A uniform steel box moves between ship, train and truck without unloading the goods.
-Why: New ships take 2-3 years to build, so shocks to demand or capacity change spot prices instead of quantities. Spikes hurt importers, while overbuilding afterwards drives rates below cost.
+Type: short
+Q: Which of these countries is a major flag-of-convenience registry?
+A: Liberia
+Also: Panama ; Marshall Islands
+Choices: Switzerland ; Canada ; Japan
+Why: Liberia, Panama and the Marshall Islands register huge fleets owned elsewhere.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (The shipping container, TEU, Economies of scale in ship size, Transshipment hubs).
-Model: Why did the standard container transform global trade? A uniform steel box moves between ship, train and truck without unloading the goods. What does a TEU measure? Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU. Why have container ships grown to over 20,000 TEU? Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes.
-
-Type: explain
-Q: Compare The shipping container and TEU. What is each one, and what is the key difference between them?
-Model: Why did the standard container transform global trade? A uniform steel box moves between ship, train and truck without unloading the goods. What does a TEU measure? Twenty-foot equivalent unit: the standard measure of container capacity, so a 40-ft box is 2 TEU.
-
-Type: explain
-Q: Compare Economies of scale in ship size and Transshipment hubs. What is each one, and what is the key difference between them?
-Model: Why have container ships grown to over 20,000 TEU? Cost per container falls as ship size rises because crew, fuel and capital are spread over more boxes. Why do ports like Singapore and Rotterdam dominate? They sit on major shipping lanes and transfer containers between big ships and feeder vessels.
+Type: short
+Q: Why did container freight rates soar in 2021?
+A: Demand jumped while ship numbers couldn't grow quickly
+Also: fixed ship supply and high demand
+Choices: Containers were banned ; Fuel became free ; Ports shut permanently
+Why: New ships take two to three years to build, so price did the adjusting.

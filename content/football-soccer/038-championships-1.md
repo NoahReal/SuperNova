@@ -1,139 +1,85 @@
 ---
 id: championships-1
-title: FIFA World Cup 1930, 1934 and 1938
+title: The World Cup, 1930 to 2026
 unit: championships
 visuals: cmap:FIFA World Cup 1930 ; FIFA World Cup 1934 ; FIFA World Cup 1938 ; FIFA World Cup 1950 ; FIFA World Cup 1954 ; FIFA World Cup 1958 ; FIFA World Cup 1962 ; FIFA World Cup 1966 | map:Netherlands ; Uruguay ; Mexico ; Canada | links
+sources: FIFA World Cup, Wikipedia => https://en.wikipedia.org/wiki/FIFA_World_Cup ;; Uruguay v Brazil (1950 FIFA World Cup), Wikipedia => https://en.wikipedia.org/wiki/Uruguay_v_Brazil_(1950_FIFA_World_Cup) ;; Spain is the 2026 World Cup champion, NPR => https://www.npr.org/2026/07/19/nx-s1-5899071/spain-2026-world-cup-champion ;; FIFA Women's World Cup, Wikipedia => https://en.wikipedia.org/wiki/FIFA_Women%27s_World_Cup
 ---
 
 ## Why it matters
 
-In this lesson: FIFA World Cup 1930, FIFA World Cup 1934, FIFA World Cup 1938, FIFA World Cup 1950, FIFA World Cup 1954, FIFA World Cup 1958, FIFA World Cup 1962, FIFA World Cup 1966, FIFA World Cup 1970, FIFA World Cup 1974, FIFA World Cup 1978, FIFA World Cup 1982, FIFA World Cup 1986, FIFA World Cup 1990, FIFA World Cup 1994, FIFA World Cup 1998, FIFA World Cup 2002, FIFA World Cup 2006, FIFA World Cup 2010, FIFA World Cup 2014, FIFA World Cup 2018, FIFA World Cup 2022, FIFA World Cup 2026, FIFA Women's World Cup 1991, FIFA Women's World Cup 1995, FIFA Women's World Cup 1999, FIFA Women's World Cup 2003 and FIFA Women's World Cup 2007.
+In this lesson: the first World Cups of the 1930s, the Maracanazo and the Miracle of Bern, Brazil's golden era, the modern winners up to 2026, and the first Women's World Cups.
+
+The men's World Cup is the most watched sporting event on Earth, and its winners form a short, exclusive list. Knowing who won when, and the famous finals, gives you the backbone of football history.
 
 ## The basic idea
 
-FIFA World Cup 1930: Beat Argentina; first World Cup, hosted by Uruguay.
+Only eight countries have won the men's World Cup. **Uruguay** hosted and won the first one in 1930, beating Argentina 4-2 in Montevideo. **Italy**, under coach Vittorio Pozzo, won in 1934 at home and in 1938 in France, beating Hungary 4-2; Pozzo is still the only coach to win two World Cups. After the Second World War, Uruguay won again in 1950, and **West Germany** stunned Hungary's "Magical Magyars" 3-2 in the 1954 final, the "Miracle of Bern".
 
-Who was the winner of FIFA World Cup 1934? Italy.
+**Brazil** then took over. A 17-year-old Pelé helped them win in Sweden in 1958, they kept the trophy in 1962, and the 1970 team, beating Italy 4-1, is often called the best ever. England won at home in 1966 with Geoff Hurst's hat-trick. Brazil now have five titles (also 1994 and 2002), Germany and Italy four each, Argentina three (1978, 1986, 2022), France two (1998, 2018), Uruguay two, Spain two (2010 and 2026) and England one.
 
-FIFA World Cup 1938: Beat Hungary.
+## How it works
 
-FIFA World Cup 1950: Beat Brazil in the 'Maracanazo'.
+The tournament has grown from 13 teams in 1930 to 16, then 24 in 1982, 32 in 1998 and 48 in 2026, when Canada, the United States and Mexico co-hosted and the winners played eight matches. Spain beat Argentina 1-0 after extra time in that final, with a goal by Ferran Torres.
 
-FIFA World Cup 1954: Beat Hungary, the 'Miracle of Bern'.
+The **Women's World Cup** began in 1991 in China, won by the United States against Norway. Norway won in 1995, the United States again in 1999 on penalties against China at the Rose Bowl, and Germany in 2003 and 2007.
 
-FIFA World Cup 1958: Beat Sweden; 17-year-old Pelé starred.
+Example: The 1950 tournament had no final; a four-team group decided the winner. In the last match, at the Maracanã in Rio, Brazil needed only a draw against Uruguay in front of a crowd estimated at about 200,000. Brazil led 1-0, but Juan Alberto Schiaffino equalized and Alcides Ghiggia scored the winner in the 79th minute. Uruguay won 2-1, and Brazilians still call the day the Maracanazo.
 
-Who was the winner of FIFA World Cup 1962? Brazil.
+## Watch out for
 
-FIFA World Cup 1966: Beat West Germany 4-2 at Wembley; Geoff Hurst hat-trick.
-
-FIFA World Cup 1970: Beat Italy 4-1; Pelé's third title.
-
-Who was the winner of FIFA World Cup 1974? West Germany.
-
-Who was the winner of FIFA World Cup 1978? Argentina.
-
-FIFA World Cup 1982: Beat West Germany; Paolo Rossi top scorer.
-
-FIFA World Cup 1986: Beat West Germany; Maradona's tournament.
-
-FIFA World Cup 1990: Salvatore Schillaci.
-
-## More to know
-
-FIFA World Cup 1994: Beat Italy on penalties.
-
-FIFA World Cup 1998: Beat Brazil 3-0; Zidane scored twice.
-
-FIFA World Cup 2002: Beat Germany; Ronaldo scored twice.
-
-FIFA World Cup 2006: Beat France on penalties; Zidane headbutt.
-
-FIFA World Cup 2010: Beat the Netherlands 1-0 in extra time; Iniesta goal.
-
-FIFA World Cup 2014: Beat Argentina 1-0 in extra time; Götze goal.
-
-FIFA World Cup 2018: Beat Croatia 4-2.
-
-FIFA World Cup 2022: Beat France on penalties after 3-3; Messi's first World Cup.
-
-FIFA World Cup 2026: Beat Argentina 1-0 after extra time in New Jersey; Ferran Torres goal. First 48-team World Cup, hosted by Canada, USA and Mexico.
-
-FIFA Women's World Cup 1991: Beat Norway.
-
-FIFA Women's World Cup 1995: Beat Germany.
-
-FIFA Women's World Cup 1999: Beat China on penalties at the Rose Bowl.
-
-FIFA Women's World Cup 2003: Beat Sweden.
-
-FIFA Women's World Cup 2007: Beat Brazil.
+Count Germany's titles carefully. West Germany won in 1954, 1974 and 1990, and unified Germany in 2014, making four. FIFA treats them as the same team, so "Germany has four World Cups" is correct.
 
 ## Questions
 
 Type: short
-Q: Beat Argentina, first World Cup, hosted by Uruguay. Which championship is this?
-A: FIFA World Cup 1930
-Choices: MLS Cup 2024 ; UEFA European Championship (Euros) 1976
+Q: Who won the first World Cup, in 1930?
+A: Uruguay
+Also: Uruguayan national team
+Choices: Argentina ; Italy ; Brazil
+Why: The hosts beat Argentina 4-2 in the final in Montevideo.
 
 Type: short
-Q: Beat Hungary. Which championship is this?
-A: FIFA World Cup 1938
-Choices: Manchester City ; Michel Platini (France)
+Q: Which coach is the only one to win two World Cups?
+A: Vittorio Pozzo
+Also: Pozzo
+Choices: Helmut Schön ; Mário Zagallo ; Vicente del Bosque
+Why: He led Italy to titles in 1934 and 1938.
 
 Type: short
-Q: Beat Sweden, 17-year-old Pelé starred. Which championship is this?
-A: FIFA World Cup 1958
-Choices: Karl-Heinz Rummenigge (West Germany) ; UEFA European Championship (Euros) 2004
+Q: What is the 1954 World Cup final known as?
+A: The Miracle of Bern
+Also: Miracle of Bern ; Das Wunder von Bern
+Choices: The Maracanazo ; The Battle of Santiago ; The Game of the Century
+Why: West Germany came from 2-0 down to beat favourites Hungary 3-2.
 
 Type: short
-Q: Beat Italy 4-1, Pelé's third title. Which championship is this?
-A: FIFA World Cup 1970
-Choices: Italy ; Bundesliga (Germany) 2006-07
+Q: How many men's World Cups has Brazil won?
+A: Five
+Also: 5
+Choices: Four ; Six ; Three
+Why: 1958, 1962, 1970, 1994 and 2002.
 
 Type: short
-Q: Beat West Germany, Paolo Rossi top scorer. Which championship is this?
-A: FIFA World Cup 1982
-Choices: Sevilla ; Eintracht Frankfurt
+Q: Who scored the winning goal for Uruguay in the 1950 Maracanazo?
+A: Alcides Ghiggia
+Also: Ghiggia
+Choices: Juan Alberto Schiaffino ; Obdulio Varela ; Ademir
+Why: His 79th-minute goal silenced the Maracanã.
 
 Type: short
-Q: Beat Italy on penalties. Which championship is this?
-A: FIFA World Cup 1994
-Choices: Ballon d'Or (men) 2020 ; FIFA World Cup 2002
-
-Type: short
-Q: Beat Germany, Ronaldo scored twice. Which championship is this?
-A: FIFA World Cup 2002
-Choices: Portugal ; Juventus
-
-Type: short
-Q: Beat Argentina 1-0 in extra time, Götze goal. Which championship is this?
-A: FIFA World Cup 2014
-Choices: UEFA European Championship (Euros) 1968 ; Kevin Keegan (England)
-
-Type: short
-Q: Beat Argentina 1-0 after extra time in New Jersey, Ferran Torres goal. First 48-team World Cup, hosted by Canada, USA and Mexico. Which championship is this?
-A: FIFA World Cup 2026
-Choices: Premier League (England) 2023-24 ; Copa Libertadores 2018
-
-Type: short
-Q: Beat China on penalties at the Rose Bowl. Which championship is this?
-A: FIFA Women's World Cup 1999
-Choices: Flamengo ; Serie A (Italy) 2022-23
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (FIFA World Cup 1930, FIFA World Cup 1934, FIFA World Cup 1938, FIFA World Cup 1950).
-Model: FIFA World Cup 1930: Beat Argentina, first World Cup, hosted by Uruguay. Who was the winner of FIFA World Cup 1934? Italy. FIFA World Cup 1938: Beat Hungary.
-
-Type: explain
-Q: Compare FIFA World Cup 1930 and FIFA World Cup 1934. What is each one, and what is the key difference between them?
-Model: FIFA World Cup 1930: Beat Argentina, first World Cup, hosted by Uruguay. Who was the winner of FIFA World Cup 1934? Italy.
-
-Type: explain
-Q: Compare FIFA World Cup 1938 and FIFA World Cup 1950. What is each one, and what is the key difference between them?
-Model: FIFA World Cup 1938: Beat Hungary. FIFA World Cup 1950: Beat Brazil in the 'Maracanazo'.
+Q: How many teams played at the 2026 World Cup?
+A: 48
+Also: forty-eight
+Choices: 32 ; 40 ; 64
+Why: It was the first 48-team tournament, hosted by Canada, the United States and Mexico.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: FIFA World Cup 1930 ; FIFA World Cup 1934 ; FIFA World Cup 1938 ; FIFA World Cup 1950 ; FIFA World Cup 1954
-Why: FIFA World Cup 1930: 1930. FIFA World Cup 1934: 1934. FIFA World Cup 1938: 1938. FIFA World Cup 1950: 1950. FIFA World Cup 1954: 1954.
+Q: Put these first-time World Cup wins in order, earliest first.
+Items: Italy ; West Germany ; England ; Argentina ; Spain
+Why: Italy 1934, West Germany 1954, England 1966, Argentina 1978, Spain 2010.
+
+Type: explain
+Q: Why did the 1950 World Cup decide its winner without a true final, and why did that make the Maracanazo so dramatic?
+Model: The 1950 tournament used a final group of four teams, so the champion was whoever had the most points. By luck the last game, Brazil against Uruguay, decided the title, and Brazil needed only a draw at home. Losing from a winning position in front of about 200,000 fans made it a national trauma.
+Why: Format shapes how history remembers a tournament.

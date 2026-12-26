@@ -1,114 +1,84 @@
 ---
 id: deep-dive-more-molecular-1
-title: Mutation, Gel electrophoresis and Innate immunity
+title: Point mutations, gel electrophoresis, immunity and mRNA vaccines
 unit: deep-dive-more-molecular
 visuals: photo:Gel electrophoresis | links
+sources: Point mutation, Wikipedia => https://en.wikipedia.org/wiki/Point_mutation ;; Gel electrophoresis, Wikipedia => https://en.wikipedia.org/wiki/Gel_electrophoresis ;; mRNA vaccine, Wikipedia => https://en.wikipedia.org/wiki/MRNA_vaccine ;; Katalin Karikó, Wikipedia => https://en.wikipedia.org/wiki/Katalin_Karik%C3%B3
 ---
 
 ## Why it matters
 
-In this lesson: Mutation, Gel electrophoresis, Innate immunity, Adaptive immunity, Antibodies, Vaccines and mRNA vaccines.
+In this lesson: Point mutations, Gel electrophoresis, Innate and adaptive immunity, Antibodies, Vaccines and mRNA vaccines.
+
+A single changed letter in DNA can cause a lifelong disease, and lab tools can spot that change in an afternoon. Meanwhile, the mRNA vaccines given to billions of people during COVID-19 used the cell's own protein-making machinery to train the immune system. This lesson links the two.
 
 ## The basic idea
 
-What are the types of point mutation? Silent, missense and nonsense.
+A **point mutation** changes one base. There are three kinds by effect. A **silent** mutation changes a codon to another that codes for the same amino acid. A **missense** mutation swaps in a different amino acid. A **nonsense** mutation turns a codon into a stop signal, cutting the protein short.
 
-How does gel electrophoresis separate DNA? Electric current moves fragments through a gel; smaller ones move farther.
+**Gel electrophoresis** separates DNA fragments by size. DNA carries a negative charge, so when current runs through a gel, fragments move toward the positive end. Smaller fragments slip through the gel's pores faster and travel farther.
 
-What is innate immunity? The fast, nonspecific first line of defense.
+The immune system has two layers. **Innate immunity** is the fast, nonspecific first line of defence. **Adaptive immunity** is slower and specific, and it remembers. **Antibodies**, made by B cells, bind specific antigens to neutralize germs or mark them for destruction.
 
-What is adaptive immunity? A slower, specific response that remembers pathogens.
-
-What do antibodies do? They bind specific antigens to neutralise or mark pathogens.
-
-How do vaccines protect? They train memory cells without causing disease.
-
-How do mRNA vaccines work? They deliver instructions for cells to make an antigen, prompting immunity.
+**Vaccines** train memory cells without causing disease. **mRNA vaccines** deliver instructions, wrapped in tiny fat bubbles, that tell your cells to make one harmless viral protein for a short time. The immune system sees that protein and builds memory. The mRNA breaks down within days and never enters the nucleus or changes your DNA.
 
 ## How it works
 
-Mutation: They differ in effect on protein.
+Example: Sickle cell disease is caused by a single missense mutation in the gene for beta-globin, part of haemoglobin. The codon GAG becomes GTG, so the sixth amino acid changes from glutamic acid to valine. That one swap makes haemoglobin molecules stick together when oxygen is low, bending red blood cells into a sickle shape. A lab can test for it with electrophoresis: normal and sickle haemoglobin carry slightly different charges, so they form bands in different places on a gel.
 
-Gel electrophoresis: Used for fingerprinting.
-
-Innate immunity: Includes skin and phagocytes.
-
-Adaptive immunity: T cells and B cells.
-
-Antibodies: Produced by B cells.
-
-Vaccines: Types include mRNA and inactivated.
-
-mRNA vaccines: MRNA degrades quickly.
+mRNA vaccines took decades of groundwork. Katalin Karikó and Drew Weissman found in 2005 that swapping one RNA building block for a modified version stopped the body from attacking the mRNA itself. In December 2020, the Pfizer-BioNTech COVID-19 vaccine built on this became the first mRNA vaccine authorized for widespread use, and Karikó and Weissman won the 2023 Nobel prize in physiology or medicine.
 
 ## Watch out for
 
-Mutation: Most are neutral or harmful.
-
-Gel electrophoresis: Needs a size ladder.
-
-Innate immunity: No memory.
-
-Adaptive immunity: Basis of vaccines.
-
-Antibodies: Specific to one target.
-
-Vaccines: Boosters maintain immunity.
-
-mRNA vaccines: Cold storage needed.
+On a gel, the band that travels farthest is the smallest piece, not the largest. Also remember that DNA moves toward the positive electrode, because opposite charges attract.
 
 ## Questions
 
 Type: short
-Q: What are the types of point mutation?
-A: Silent, missense and nonsense.
-Choices: Carriers resist malaria. ; Resistant bacteria survive treatment and multiply.
-Why: They differ in effect on protein. Most are neutral or harmful.
+Q: A mutation changes a codon to a stop codon. What type of mutation is it?
+A: Nonsense
+Also: nonsense mutation
+Choices: Silent ; Missense ; Frameshift
+Why: A premature stop signal cuts the protein short.
 
-Type: recall
-Q: How does gel electrophoresis separate DNA?
-A: Electric current moves fragments through a gel, smaller ones move farther.
-Choices: The fast, nonspecific first line of defense. ; A slower, specific response that remembers pathogens.
-Why: Used for fingerprinting. Needs a size ladder.
+Type: short
+Q: A mutation changes a codon but the same amino acid is still made. What type is it?
+A: Silent
+Also: silent mutation
+Choices: Nonsense ; Missense ; Deletion
+Why: Several codons code for most amino acids.
 
-Type: recall
-Q: What is innate immunity?
-A: The fast, nonspecific first line of defense.
-Choices: It mapped the roughly 3 billion base pairs of human DNA. ; They deliver instructions for cells to make an antigen, prompting immunity.
-Why: Includes skin and phagocytes. No memory.
+Type: short
+Q: In gel electrophoresis, which DNA fragments travel farthest?
+A: The smallest fragments
+Also: smallest ; shortest
+Choices: The largest fragments ; The most negatively charged ones only ; All fragments travel the same distance
+Why: Small fragments slip through the gel's pores more easily.
 
-Type: recall
-Q: What is adaptive immunity?
-A: A slower, specific response that remembers pathogens.
-Choices: They deliver instructions for cells to make an antigen, prompting immunity. ; It mapped the roughly 3 billion base pairs of human DNA.
-Why: T cells and B cells. Basis of vaccines.
+Type: short
+Q: Toward which electrode does DNA move in a gel?
+A: The positive electrode
+Also: positive ; anode
+Choices: The negative electrode ; Neither ; Whichever is closer
+Why: DNA's phosphate backbone is negatively charged.
 
-Type: recall
-Q: What do antibodies do?
-A: They bind specific antigens to neutralise or mark pathogens.
-Choices: Electric current moves fragments through a gel, smaller ones move farther. ; Misfolded proteins that cause others to misfold.
-Why: Produced by B cells. Specific to one target.
+Type: short
+Q: Which amino acid change causes sickle cell disease?
+A: Glutamic acid to valine
+Also: glutamate to valine
+Choices: Valine to glutamic acid ; Glycine to alanine ; Leucine to proline
+Why: The codon GAG becomes GTG at the sixth position of beta-globin.
 
-Type: recall
-Q: How do vaccines protect?
-A: They train memory cells without causing disease.
-Choices: Electric current moves fragments through a gel, smaller ones move farther. ; Misfolded proteins that cause others to misfold.
-Why: Types include mRNA and inactivated. Boosters maintain immunity.
+Type: short
+Q: What does an mRNA vaccine give your cells?
+A: Instructions to make a harmless viral protein
+Also: instructions for an antigen
+Choices: A weakened live virus ; Ready-made antibodies ; New DNA for the nucleus
+Why: Your cells make the protein briefly, and the immune system learns it.
 
-Type: recall
-Q: How do mRNA vaccines work?
-A: They deliver instructions for cells to make an antigen, prompting immunity.
-Choices: The immune system attacks the body's own tissues. ; A slower, specific response that remembers pathogens.
-Why: MRNA degrades quickly. Cold storage needed.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mutation, Gel electrophoresis, Innate immunity, Adaptive immunity).
-Model: What are the types of point mutation? Silent, missense and nonsense. How does gel electrophoresis separate DNA? Electric current moves fragments through a gel, smaller ones move farther. What is innate immunity? The fast, nonspecific first line of defense.
-
-Type: explain
-Q: Compare Mutation and Gel electrophoresis. What is each one, and what is the key difference between them?
-Model: What are the types of point mutation? Silent, missense and nonsense. How does gel electrophoresis separate DNA? Electric current moves fragments through a gel, smaller ones move farther.
-
-Type: explain
-Q: Compare Innate immunity and Adaptive immunity. What is each one, and what is the key difference between them?
-Model: What is innate immunity? The fast, nonspecific first line of defense. What is adaptive immunity? A slower, specific response that remembers pathogens.
+Type: short
+Q: Who won the 2023 Nobel prize in physiology or medicine for work behind mRNA vaccines?
+A: Katalin Karikó and Drew Weissman
+Also: Karikó and Weissman
+Choices: Jennifer Doudna and Emmanuelle Charpentier ; Kary Mullis and Michael Smith ; Frederick Banting and John Macleod
+Why: Their modified RNA building block kept the body from attacking the mRNA.

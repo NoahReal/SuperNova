@@ -1,99 +1,85 @@
 ---
 id: motivation-emotion-devel-1
-title: Hierarchy of needs, Self-determination theory and Overjustification effect
+title: Maslow, self-determination, rewards that backfire, attachment and Piaget
 unit: motivation-emotion-devel
 visuals: photo:Maslow's hierarchy of needs | links
+sources: Maslow's hierarchy of needs, Wikipedia => https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs ;; Self-determination theory, Wikipedia => https://en.wikipedia.org/wiki/Self-determination_theory ;; Overjustification effect, Wikipedia => https://en.wikipedia.org/wiki/Overjustification_effect ;; Piaget's theory of cognitive development, Wikipedia => https://en.wikipedia.org/wiki/Piaget%27s_theory_of_cognitive_development
 ---
 
 ## Why it matters
 
-In this lesson: Hierarchy of needs, Self-determination theory, Overjustification effect, Growth mindset, Attachment theory and Piaget stages.
+In this lesson: Maslow's hierarchy of needs, self-determination theory, the overjustification effect, growth mindset, attachment theory and Piaget's stages.
+
+These theories shape how schools teach, how managers motivate staff and how parents raise children. Knowing what each one claims, and where the evidence is weaker, helps you use them wisely instead of repeating them as slogans.
 
 ## The basic idea
 
-What is Maslow's hierarchy of needs? A model ranking needs from physiological and safety up to belonging, esteem and self-actualization.
+Abraham Maslow's **hierarchy of needs**, from 1943, ranks needs as physiological, safety, belonging, esteem and self-actualization. Lower needs press hardest when they are unmet.
 
-What three needs does self-determination theory say drive motivation? Autonomy, competence and relatedness.
+**Self-determination theory**, from Edward Deci and Richard Ryan, says people are most motivated from within when three needs are met: **autonomy** (choice), **competence** (feeling capable) and **relatedness** (connection to others).
 
-What is the overjustification effect? Rewards for an enjoyable activity can reduce intrinsic interest in it.
+The **overjustification effect** is when rewarding an activity someone already enjoys reduces their interest in it. They start to see the reward as the reason they do it.
 
-What is a growth mindset? The belief that abilities can be developed through effort.
+A **growth mindset**, Carol Dweck's idea, is the belief that ability can grow with effort and strategy.
 
-What does attachment theory say? Early bonds with caregivers shape later relationships.
+**Attachment theory**, from John Bowlby and Mary Ainsworth, says early bonds with caregivers shape later relationships. Ainsworth's "Strange Situation" test sorted infants into secure, avoidant and resistant patterns; a disorganized pattern was added later.
 
-What are Piaget's four stages of cognitive development? Sensorimotor, preoperational, concrete operational and formal operational.
+Jean Piaget proposed four stages of cognitive development: **sensorimotor** (birth to about 2), **preoperational** (about 2 to 7), **concrete operational** (about 7 to 11) and **formal operational** (about 11 and up).
 
 ## How it works
 
-Hierarchy of needs: Lower needs press first.
+Piaget's stages show up in simple tasks. Pour the same water from a short, wide glass into a tall, thin one, and a four-year-old usually says the tall glass has more. Around age seven, children grasp **conservation**: the amount stays the same.
 
-Self-determination theory: Meeting them boosts intrinsic motivation.
-
-Overjustification effect: People attribute effort to the reward.
-
-Growth mindset: Associated with Carol Dweck.
-
-Piaget stages: Children construct understanding actively.
+Example: In 1973, Mark Lepper, David Greene and Richard Nisbett studied preschoolers who already liked drawing with markers. One group was told they would get a "Good Player" certificate for drawing; another got the same certificate as a surprise; a third got nothing. A week or two later, during free play, the children who had expected the reward spent about half as much time drawing as the others. The surprise reward did not hurt interest; the promised one did.
 
 ## Watch out for
 
-Hierarchy of needs: Research does not support strict ordering.
-
-Self-determination theory: External rewards can undermine interest.
-
-Overjustification effect: Use rewards sparingly for activities already enjoyed.
-
-Growth mindset: Effects of interventions are modest.
-
-Attachment theory: Patterns can change over time.
-
-Piaget stages: Later research shows abilities appear earlier.
+Maslow's pyramid is not a strict ladder. Research does not show that people must fully satisfy one level before caring about the next; people in poverty still seek belonging and meaning. Likewise, later studies show children often develop Piaget's abilities earlier than he thought.
 
 ## Questions
 
-Type: recall
-Q: What is Maslow's hierarchy of needs?
-A: A model ranking needs from physiological and safety up to belonging, esteem and self-actualization.
-Choices: Delay of gratification predicted later success, replications found much of the link vanished after controlling for family background. ; A person's belief in their ability to succeed at a task.
-Why: Lower needs press first. Research does not support strict ordering.
+Type: short
+Q: What sits at the base of Maslow's hierarchy of needs?
+A: Physiological needs
+Also: physiological ; food water sleep
+Choices: Self-actualization ; Esteem ; Belonging
+Why: Basic survival needs press hardest when unmet.
 
 Type: short
-Q: What three needs does self-determination theory say drive motivation?
-A: Autonomy, competence and relatedness.
-Why: Meeting them boosts intrinsic motivation. External rewards can undermine interest.
+Q: Which three needs drive motivation in self-determination theory?
+A: Autonomy, competence and relatedness
+Also: autonomy competence relatedness
+Choices: Safety, esteem and money ; Power, fame and control ; Hunger, thirst and sleep
+Why: Meeting these three boosts motivation that comes from within.
 
-Type: recall
-Q: What is the overjustification effect?
-A: Rewards for an enjoyable activity can reduce intrinsic interest in it.
-Choices: Early bonds with caregivers shape expectations about relationships later in life. ; A model ranking needs from physiological and safety up to belonging, esteem and self-actualization.
-Why: People attribute effort to the reward. Use rewards sparingly for activities already enjoyed.
+Type: short
+Q: In Lepper's 1973 study, which children later drew the least during free play?
+A: Those who had been promised a reward
+Also: expected-reward group ; promised certificate
+Choices: Those who got a surprise reward ; Those who got no reward ; All drew equally
+Why: Expecting the reward made them see drawing as work for a prize.
 
-Type: recall
-Q: What is a growth mindset?
-A: The belief that abilities can be developed through effort.
-Choices: Sensorimotor, preoperational, concrete operational and formal operational. ; Intrinsic comes from enjoyment of the activity, extrinsic comes from outside rewards or pressures.
-Why: Associated with Carol Dweck. Effects of interventions are modest.
+Type: short
+Q: What is Piaget's stage for children of about 7 to 11?
+A: Concrete operational
+Choices: Sensorimotor ; Preoperational ; Formal operational
+Why: Children in this stage grasp conservation and logic about concrete things.
 
-Type: recall
-Q: What does attachment theory say?
-A: Early bonds with caregivers shape later relationships.
-Choices: A state of full absorption in a challenging task matched to skill. ; A person's belief in their ability to succeed at a task.
-Why: Patterns can change over time.
+Type: short
+Q: A four-year-old says a tall thin glass holds more water than the short wide glass it was poured from. What hasn't the child grasped yet?
+A: Conservation
+Also: conservation of volume
+Choices: Object permanence ; Abstract reasoning ; Attachment
+Why: Conservation usually appears around age seven.
 
-Type: recall
-Q: What are Piaget's four stages of cognitive development?
-A: Sensorimotor, preoperational, concrete operational and formal operational.
-Choices: A state of full absorption in a challenging task matched to skill. ; Repeating a behaviour in a stable context links cue to action until it becomes automatic.
-Why: Children construct understanding actively. Later research shows abilities appear earlier.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hierarchy of needs, Self-determination theory, Overjustification effect, Growth mindset).
-Model: What is Maslow's hierarchy of needs? A model ranking needs from physiological and safety up to belonging, esteem and self-actualization. What three needs does self-determination theory say drive motivation? Autonomy, competence and relatedness. What is the overjustification effect? Rewards for an enjoyable activity can reduce intrinsic interest in it.
-
-Type: explain
-Q: Compare Hierarchy of needs and Self-determination theory. What is each one, and what is the key difference between them?
-Model: What is Maslow's hierarchy of needs? A model ranking needs from physiological and safety up to belonging, esteem and self-actualization. What three needs does self-determination theory say drive motivation? Autonomy, competence and relatedness.
+Type: short
+Q: Who developed the Strange Situation test of infant attachment?
+A: Mary Ainsworth
+Also: Ainsworth
+Choices: Abraham Maslow ; Carol Dweck ; Jean Piaget
+Why: Her test sorted infants into secure and insecure patterns.
 
 Type: explain
-Q: Compare Overjustification effect and Growth mindset. What is each one, and what is the key difference between them?
-Model: What is the overjustification effect? Rewards for an enjoyable activity can reduce intrinsic interest in it. What is a growth mindset? The belief that abilities can be developed through effort.
+Q: Why might paying children to read books they already enjoy reduce their reading later?
+Model: The overjustification effect says an expected reward can shift how a child explains their own behaviour, from "I read because I like it" to "I read to get paid". Once the reward stops, the reason to read seems to disappear too. Self-determination theory adds that controlling rewards can undercut the sense of autonomy that fuels intrinsic motivation.
+Why: Rewards can crowd out interest in activities people already enjoy.

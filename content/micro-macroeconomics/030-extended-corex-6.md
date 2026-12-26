@@ -40,7 +40,7 @@ Paying off the debt isn't the usual goal. Most governments aim to keep debt stab
 
 Type: short
 Q: What is the difference between a deficit and the debt?
-A: A deficit is one year's shortfall; debt is the total of past deficits
+A: A deficit is one year's shortfall, while debt is the total of past deficits
 Also: deficit is yearly, debt is accumulated
 Choices: They mean the same ; Debt is one year's shortfall ; A deficit is money owed abroad only
 Why: Each deficit adds to the debt; each surplus subtracts.

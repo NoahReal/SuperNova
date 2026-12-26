@@ -1,103 +1,79 @@
 ---
 id: thinking-bias-2
-title: System 1 and System 2, Cognitive dissonance and Hindsight bias
+title: Fast and slow thinking, cognitive dissonance, hindsight and framing
 unit: thinking-bias
 visuals: cmap:System 1 and System 2 ; Cognitive dissonance ; Hindsight bias ; Framing effect ; System 1 and 2 ; Sunk cost fallacy | links
 builds_on: thinking-bias-1
+sources: Thinking, Fast and Slow, Wikipedia => https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow ;; Cognitive dissonance, Wikipedia => https://en.wikipedia.org/wiki/Cognitive_dissonance ;; Framing effect (psychology), Wikipedia => https://en.wikipedia.org/wiki/Framing_effect_(psychology) ;; Hindsight bias, Wikipedia => https://en.wikipedia.org/wiki/Hindsight_bias
 ---
 
 ## Why it matters
 
-In this lesson: System 1 and System 2, Cognitive dissonance, Hindsight bias, Framing effect, System 1 and 2 and Sunk cost fallacy.
+In this lesson: System 1 and System 2 thinking, cognitive dissonance, hindsight bias, the framing effect and the sunk cost fallacy.
+
+These ideas explain why a simple puzzle can fool a whole lecture hall, why people defend choices they secretly regret, and why "90% fat-free" sells better than "10% fat". They are useful any time you make a decision or try to persuade someone.
 
 ## The basic idea
 
-What are Kahneman's two thinking systems? System 1 is fast and intuitive; System 2 is slow and deliberate.
+Psychologist Daniel Kahneman, in his 2011 book *Thinking, Fast and Slow*, described two modes of thinking. **System 1** is fast, automatic and intuitive: reading a face, finishing "bread and...". **System 2** is slow, effortful and deliberate: long division, filling in a tax form. System 1 runs most of the time and is usually right, but it takes shortcuts that produce predictable errors. System 2 can catch them, but it is lazy and tires easily.
 
-What is cognitive dissonance? Discomfort from holding conflicting beliefs or acting against beliefs, prompting us to rationalise.
+**Cognitive dissonance**, studied by Leon Festinger, is the discomfort of holding two clashing beliefs, or acting against what you believe. People often ease it by changing the belief rather than the behaviour.
 
-What is hindsight bias? Feeling after the fact that an outcome was predictable.
+**Hindsight bias** is the "I knew it all along" feeling after an outcome is known.
 
-What is the framing effect? The same facts lead to different choices depending on how they are presented.
+The **framing effect**: the same facts presented differently, as gains or as losses, lead to different choices.
 
-What are System 1 and System 2 thinking? System 1 is fast and automatic; System 2 is slow and deliberate.
-
-Why do people continue failing projects? They weigh past unrecoverable investment in current decisions.
+The **sunk cost fallacy** keeps people in failing projects because abandoning them feels like admitting a loss.
 
 ## How it works
 
-System 1 and System 2: Most errors come from System 1 shortcuts.
+Example: Try this. A bat and a ball cost $1.10 together. The bat costs $1.00 more than the ball. How much is the ball? System 1 shouts "10 cents". But then the bat would be $1.10 and the total $1.20. System 2 does the algebra: ball + (ball + 1.00) = 1.10, so 2 x ball = 0.10 and the ball costs 5 cents. Many students at top universities get this wrong.
 
-Cognitive dissonance: Festinger studied it.
-
-Hindsight bias: Distorts learning from events.
-
-Framing effect: Gains versus losses wording matters.
-
-System 1 and 2: Heuristics from System 1 save effort.
-
-Sunk cost fallacy: Abandoning feels like admitting loss.
+Dissonance has its own classic. In 1959 Festinger and James Carlsmith paid students either $1 or $20 to tell the next person that a dull task was fun. Later, the $1 group rated the task as more enjoyable. With only $1 as a reason for lying, they eased the clash by deciding the task was not so bad.
 
 ## Watch out for
 
-System 1 and System 2: System 2 is lazy and tires.
-
-Cognitive dissonance: People often change beliefs, not behaviour.
-
-Hindsight bias: Record predictions beforehand.
-
-Framing effect: Reframe the question to test consistency.
-
-System 1 and 2: System 1 is prone to systematic biases when the situation is unusual.
-
-Sunk cost fallacy: Only future costs and benefits should matter.
+Hindsight bias quietly ruins learning from experience. If every outcome seems obvious afterward, you never notice how uncertain things really were. The fix is to write down your prediction, and how confident you are, before the result comes in.
 
 ## Questions
 
-Type: recall
-Q: What are Kahneman's two thinking systems?
-A: System 1 is fast and intuitive, System 2 is slow and deliberate.
-Choices: Discomfort from holding conflicting beliefs or acting against beliefs, prompting us to rationalise. ; Low skill can come with overestimating one's ability because the skill to judge is missing.
-Why: Most errors come from System 1 shortcuts. System 2 is lazy and tires.
+Type: short
+Q: Which thinking system is fast, automatic and intuitive?
+A: System 1
+Choices: System 2 ; System 3 ; Working memory
+Why: System 2 is the slow, deliberate one.
 
-Type: recall
-Q: What is cognitive dissonance?
-A: Discomfort from holding conflicting beliefs or acting against beliefs, prompting us to rationalise.
-Choices: Judging how common something is by how easily examples come to mind. ; Judging one's own accuracy as higher than it is.
-Why: Festinger studied it. People often change beliefs, not behaviour.
+Type: short
+Q: A bat and ball cost $1.10, and the bat costs $1.00 more than the ball. What does the ball cost?
+A: 5 cents
+Also: $0.05 ; 0.05 ; five cents
+Choices: 10 cents ; 1 cent ; 55 cents
+Why: Ball + ball + $1.00 = $1.10, so the ball is 5 cents and the bat $1.05.
 
-Type: recall
+Type: short
+Q: In Festinger and Carlsmith's study, which group later rated the dull task as more enjoyable?
+A: The group paid $1
+Also: $1 group ; one dollar
+Choices: The group paid $20 ; Both equally ; The group paid nothing to lie
+Why: With little reason to lie, they eased the dissonance by liking the task more.
+
+Type: short
 Q: What is hindsight bias?
-A: Feeling after the fact that an outcome was predictable.
-Choices: System 1 is fast and intuitive, System 2 is slow and deliberate. ; Losses feel about twice as painful as equal gains feel good.
-Why: Distorts learning from events. Record predictions beforehand.
+A: Feeling after the fact that an outcome was predictable
+Also: I knew it all along
+Choices: Fearing future losses ; Trusting the first number you hear ; Continuing because of past costs
+Why: Knowing the result makes it seem more obvious than it was.
 
-Type: recall
-Q: What is the framing effect?
-A: The same facts lead to different choices depending on how they are presented.
-Choices: Judgments are pulled toward an initial number or idea, even if irrelevant. ; System 1 is fast and intuitive, System 2 is slow and deliberate.
-Why: Gains versus losses wording matters. Reframe the question to test consistency.
+Type: short
+Q: A yogurt labelled "90% fat-free" outsells the same yogurt labelled "10% fat". What is this?
+A: The framing effect
+Also: framing
+Choices: Cognitive dissonance ; Hindsight bias ; The sunk cost fallacy
+Why: Identical facts framed positively feel more appealing.
 
-Type: recall
-Q: What are System 1 and System 2 thinking?
-A: System 1 is fast and automatic, System 2 is slow and deliberate.
-Choices: Judging one's own accuracy as higher than it is. ; System 1 is fast and intuitive, System 2 is slow and deliberate.
-Why: Heuristics from System 1 save effort. System 1 is prone to systematic biases when the situation is unusual.
-
-Type: recall
-Q: Why do people continue failing projects?
-A: They weigh past unrecoverable investment in current decisions.
-Choices: Low skill can come with overestimating one's ability because the skill to judge is missing. ; People with low skill tend to overestimate their ability because they lack the skill to judge it.
-Why: Abandoning feels like admitting loss. Only future costs and benefits should matter.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (System 1 and System 2, Cognitive dissonance, Hindsight bias, Framing effect).
-Model: What are Kahneman's two thinking systems? System 1 is fast and intuitive, System 2 is slow and deliberate. What is cognitive dissonance? Discomfort from holding conflicting beliefs or acting against beliefs, prompting us to rationalise. What is hindsight bias? Feeling after the fact that an outcome was predictable.
-
-Type: explain
-Q: Compare System 1 and System 2 and Cognitive dissonance. What is each one, and what is the key difference between them?
-Model: What are Kahneman's two thinking systems? System 1 is fast and intuitive, System 2 is slow and deliberate. What is cognitive dissonance? Discomfort from holding conflicting beliefs or acting against beliefs, prompting us to rationalise.
-
-Type: explain
-Q: Compare Hindsight bias and Framing effect. What is each one, and what is the key difference between them?
-Model: What is hindsight bias? Feeling after the fact that an outcome was predictable. What is the framing effect? The same facts lead to different choices depending on how they are presented.
+Type: short
+Q: What is the best defence against hindsight bias?
+A: Write down predictions before the outcome
+Also: record predictions beforehand
+Choices: Trust your gut afterward ; Avoid making predictions ; Ask someone who already knows the result
+Why: A written record shows how uncertain you really were.

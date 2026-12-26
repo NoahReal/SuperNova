@@ -1,132 +1,95 @@
 ---
 id: causes-turning-points-6
-title: 9/11 and aftermath, European Union origins and Brexit (deep dive)
+title: 9/11, the European Union, Brexit and turning points of the ancient world
 unit: causes-turning-points
 visuals: photo:September 11 attacks | map:Afghanistan ; Iraq | links
 builds_on: causes-turning-points-5
+sources: European Coal and Steel Community, Wikipedia => https://en.wikipedia.org/wiki/European_Coal_and_Steel_Community ;; 2016 United Kingdom European Union membership referendum, Wikipedia => https://en.wikipedia.org/wiki/2016_United_Kingdom_European_Union_membership_referendum ;; Walls of Constantinople, Wikipedia => https://en.wikipedia.org/wiki/Walls_of_Constantinople ;; Twelve Tables, Wikipedia => https://en.wikipedia.org/wiki/Twelve_Tables
 ---
 
 ## Why it matters
 
-In this lesson: 9/11 and aftermath, European Union origins, Brexit (deep dive), Roman Republic to Empire, Alexander the Great (deep dive), Greek city-states, Roman law and Byzantine Empire (deep dive).
+In this lesson: the aftermath of 9/11, the origins of the European Union, Brexit, Rome's change from republic to empire, Alexander the Great, Athens and Sparta, Roman law and the long life of the Byzantine Empire.
+
+Modern and ancient turning points follow the same logic: a shock or a new idea changes how people organize power. Europe after 1945 and Rome after its civil wars both rebuilt their politics to stop endless war.
 
 ## The basic idea
 
-What followed the 11 September 2001 attacks? The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security.
+After the **September 11, 2001** attacks, the US declared a "war on terror", invaded Afghanistan in 2001 and Iraq in 2003, and created the Department of Homeland Security in 2002. The long wars cost trillions of dollars and hundreds of thousands of lives.
 
-How did the EU begin? The 1951 European Coal and Steel Community tied French and German industry to prevent future war.
-
-What was Brexit? The UK voted in 2016 to leave the EU and left in 2020.
-
-How did the Roman Republic become an empire? Civil wars and ambitious generals like Caesar ended republican norms, and Augustus created the principate in 27 BCE.
-
-What did Alexander the Great accomplish? He conquered the Persian Empire by 323 BCE, spreading Greek culture.
-
-How did Athens and Sparta differ? Athens developed democracy and trade; Sparta built a militarized society with helot labor.
-
-Why did Roman law matter? It set principles such as written codes and legal equality that shaped European law.
-
-Why did the Byzantine Empire survive so long? Strong capital walls, trade wealth and Greek fire, lasting until 1453.
+The **European Union** began with an idea: tie France's and Germany's coal and steel industries together so they could never again build weapons to fight each other. The European Coal and Steel Community of 1951 had six members; the 1957 Treaty of Rome created a common market. Integration has also met resistance.
 
 ## How it works
 
-9/11 and aftermath: Al-Qaeda's attacks changed security policy.
+Example: Brexit. On June 23, 2016, the UK voted in a referendum on EU membership. Turnout was 72 percent, and "Leave" won 51.9 percent to 48.1 percent, a margin of about 1.3 million votes out of 33.6 million. Concerns about sovereignty and immigration drove the Leave vote. After years of negotiation, two prime ministers' resignations, and a 2019 election, the UK left on January 31, 2020, after 47 years of membership. New trade barriers and the problem of the border on the island of Ireland followed.
 
-European Union origins: Shared control of resources made war costly.
+The ancient turning points:
 
-Brexit (deep dive): Sovereignty and immigration concerns drove the vote.
+**Rome's Republic became an empire** when armies grew loyal to their generals, who paid them, rather than to the state. Civil wars between Marius and Sulla, then Caesar and Pompey, broke republican norms. Augustus kept the Senate and the forms of the Republic but held real power from 27 BCE.
 
-Roman Republic to Empire: Armies loyal to generals replaced loyalty to the state.
+**Alexander the Great** conquered the Persian Empire with the Macedonian phalanx, a block of infantry with spears about 6 metres long, combined with heavy cavalry. After his death in 323 BCE his empire split among his generals.
 
-Alexander the Great (deep dive): Phalanx and cavalry tactics won key battles.
+**Athens and Sparta** grew apart partly because of geography: Athens, with a port, built democracy, trade and a navy; Sparta, inland, built a military society that depended on enslaved helots. Their rivalry led to the Peloponnesian War.
 
-Greek city-states: Different geography and economies shaped their systems.
+**Roman law**, from the Twelve Tables of about 450 BCE to Justinian's Code in the 500s CE, set out written laws and legal procedures that still shape European law, though it also protected slavery and class privilege.
 
-Roman law: The Twelve Tables and Justinian's Code preserved them.
-
-Byzantine Empire (deep dive): Constantinople controlled the Bosporus trade.
+The **Byzantine Empire** lasted until 1453 thanks to Constantinople's triple land walls, wealth from controlling the Bosporus trade route, and Greek fire, a liquid weapon that burned on water. Long wars with Persians and Arabs drained it.
 
 ## Watch out for
 
-9/11 and aftermath: Long wars cost trillions and thousands of lives.
-
-European Union origins: Integration has met resistance, as with Brexit.
-
-Brexit (deep dive): Trade frictions and Northern Ireland issues followed.
-
-Roman Republic to Empire: Rome kept republican forms while power was concentrated.
-
-Alexander the Great (deep dive): His empire split among generals after his death.
-
-Greek city-states: Their rivalry led to the Peloponnesian War.
-
-Roman law: Slavery and class limits coexisted.
-
-Byzantine Empire (deep dive): Wars with Persians and Arabs drained it.
+The EU did not begin as a political union. It started as a narrow economic deal on coal and steel, and expanded step by step. Its peace-keeping purpose was there from the start, though.
 
 ## Questions
 
-Type: recall
-Q: What followed the 11 September 2001 attacks?
-A: The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security.
-Choices: A system where monarchs held total power, exemplified by Louis XIV. ; A US program supplying Allies with war materiel from 1941.
-Why: Al-Qaeda's attacks changed security policy. Long wars cost trillions and thousands of lives.
+Type: short
+Q: Which US department was created after the September 11 attacks?
+A: The Department of Homeland Security
+Also: Homeland Security ; DHS
+Choices: The Department of Defense ; The CIA ; The Department of State
+Why: It was set up in 2002 to coordinate defence against terrorism at home.
 
-Type: recall
-Q: How did the EU begin?
-A: The 1951 European Coal and Steel Community tied French and German industry to prevent future war.
-Choices: The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970. ; It imposed war guilt, reparations, territorial losses and military limits.
-Why: Shared control of resources made war costly. Integration has met resistance, as with Brexit.
+Type: short
+Q: What was the European Union's first step, in 1951?
+A: The European Coal and Steel Community
+Also: ECSC ; Coal and Steel Community
+Choices: The euro ; NATO ; The Schengen Agreement
+Why: Shared control of coal and steel made war between France and Germany very hard.
 
-Type: recall
-Q: What was Brexit?
-A: The UK voted in 2016 to leave the EU and left in 2020.
-Choices: Mounting casualties, the draft and televised coverage eroded support. ; In 1494 it divided newly found lands between Spain and Portugal along a line in the Atlantic.
-Why: Sovereignty and immigration concerns drove the vote. Trade frictions and Northern Ireland issues followed.
+Type: short
+Q: What share of the vote did "Leave" win in the 2016 Brexit referendum?
+A: About 52 percent
+Also: 51.9 percent ; 52%
+Choices: About 60 percent ; About 48 percent ; About 75 percent
+Why: Remain won 48.1 percent; the UK left the EU in January 2020.
 
-Type: recall
-Q: How did the Roman Republic become an empire?
-A: Civil wars and ambitious generals like Caesar ended republican norms, and Augustus created the principate in 27 BCE.
-Choices: Sustained contact between the Americas and Europe, including the Columbian Exchange. ; Roosevelt's programs of relief, recovery and reform in the 1930s, including Social Security.
-Why: Armies loyal to generals replaced loyalty to the state. Rome kept republican forms while power was concentrated.
+Type: short
+Q: Why did Roman armies help destroy the Republic?
+A: Soldiers became loyal to their generals rather than the state
+Also: loyal to generals
+Choices: They refused to fight ; They were all foreigners ; They elected the consuls
+Why: Generals like Caesar could use their armies in civil wars.
 
-Type: recall
-Q: What did Alexander the Great accomplish?
-A: He conquered the Persian Empire by 323 BCE, spreading Greek culture.
-Choices: Experiment and mathematical description replaced reliance on ancient authority. ; US policy to stop the spread of communism without direct war, outlined by George Kennan.
-Why: Phalanx and cavalry tactics won key battles. His empire split among generals after his death.
+Type: short
+Q: What military formation helped Alexander the Great win his battles?
+A: The Macedonian phalanx
+Also: phalanx
+Choices: The Roman legion ; The tercio ; The shield wall
+Why: Long spears in close ranks combined with cavalry charges.
 
-Type: recall
-Q: How did Athens and Sparta differ?
-A: Athens developed democracy and trade, Sparta built a militarized society with helot labor.
-Choices: Strong capital walls, trade wealth and Greek fire, lasting until 1453. ; The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970.
-Why: Different geography and economies shaped their systems. Their rivalry led to the Peloponnesian War.
+Type: short
+Q: Which early Roman law code dates from about 450 BCE?
+A: The Twelve Tables
+Also: Twelve Tables
+Choices: Justinian's Code ; The Napoleonic Code ; Magna Carta
+Why: Writing laws down let ordinary Romans know the rules.
 
-Type: recall
-Q: Why did Roman law matter?
-A: It set principles such as written codes and legal equality that shaped European law.
-Choices: The Napoleonic Code, administrative reforms and spread of revolutionary ideas, though he ended as an emperor. ; Mounting casualties, the draft and televised coverage eroded support.
-Why: The Twelve Tables and Justinian's Code preserved them. Slavery and class limits coexisted.
-
-Type: recall
-Q: Why did the Byzantine Empire survive so long?
-A: Strong capital walls, trade wealth and Greek fire, lasting until 1453.
-Choices: Most in 1918, with Indigenous people gaining it unconditionally in 1960. ; Economic stagnation, nationalism, reforms under Gorbachev and a failed coup.
-Why: Constantinople controlled the Bosporus trade. Wars with Persians and Arabs drained it.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (9/11 and aftermath, European Union origins, Brexit (deep dive), Roman Republic to Empire).
-Model: What followed the 11 September 2001 attacks? The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security. How did the EU begin? The 1951 European Coal and Steel Community tied French and German industry to prevent future war. What was Brexit? The UK voted in 2016 to leave the EU and left in 2020.
+Type: short
+Q: What liquid weapon helped Byzantium defend itself at sea?
+A: Greek fire
+Choices: Boiling oil ; Gunpowder ; Poison gas
+Why: It kept burning even on water, which terrified enemy fleets.
 
 Type: explain
-Q: Compare 9/11 and aftermath and European Union origins. What is each one, and what is the key difference between them?
-Model: What followed the 11 September 2001 attacks? The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security. How did the EU begin? The 1951 European Coal and Steel Community tied French and German industry to prevent future war.
-
-Type: explain
-Q: Compare Brexit (deep dive) and Roman Republic to Empire. What is each one, and what is the key difference between them?
-Model: What was Brexit? The UK voted in 2016 to leave the EU and left in 2020. How did the Roman Republic become an empire? Civil wars and ambitious generals like Caesar ended republican norms, and Augustus created the principate in 27 BCE.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Byzantine Empire (deep dive) ; European Union origins ; 9/11 and aftermath ; Brexit (deep dive)
-Why: Byzantine Empire (deep dive): 1453. European Union origins: 1951. 9/11 and aftermath: 2001. Brexit (deep dive): 2016.
+Q: Why did the founders of the European Union begin with coal and steel?
+Model: Coal and steel were the raw materials of tanks, guns and warships, and France and Germany had fought three wars in 70 years. Placing both countries' industries under a shared authority made it very hard for either to prepare for war secretly. Economic ties were meant to build trust that could grow into wider cooperation.
+Why: The goal was to make war between old enemies not just unwanted but impractical.

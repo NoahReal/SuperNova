@@ -1,132 +1,94 @@
 ---
 id: causes-turning-points-2
-title: Congress of Vienna (deep dive), Industrial Revolution (deep dive) and Unification of Germany
+title: From the Congress of Vienna to Hitler's rise
 unit: causes-turning-points
 visuals: photo:Congress of Vienna | map:Germany ; Denmark ; Austria ; France ; Italy | links
 builds_on: causes-turning-points-1
+sources: Congress of Vienna, Wikipedia => https://en.wikipedia.org/wiki/Congress_of_Vienna ;; Unification of Italy, Wikipedia => https://en.wikipedia.org/wiki/Unification_of_Italy ;; Causes of World War I, Wikipedia => https://en.wikipedia.org/wiki/Causes_of_World_War_I ;; Treaty of Versailles, Wikipedia => https://en.wikipedia.org/wiki/Treaty_of_Versailles
 ---
 
 ## Why it matters
 
-In this lesson: Congress of Vienna (deep dive), Industrial Revolution (deep dive), Unification of Germany, Unification of Italy, Causes of World War I, Treaty of Versailles (deep dive), Russian Revolution (deep dive) and Rise of Hitler.
+In this lesson: the Congress of Vienna, why industry began in Britain, the unification of Germany and Italy, the causes of the First World War, the Treaty of Versailles, the Bolshevik seizure of power and Hitler's rise.
+
+These causes and effects, from 1815 to 1933, form one long chain. A settlement in 1815 held down nationalism; nationalism built Germany and Italy; rivalry between new and old powers led to a world war; and that war's peace helped bring Hitler to power.
 
 ## The basic idea
 
-What was the Congress of Vienna? A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power.
+The **Congress of Vienna** (1814-1815), led by Austria's Klemens von Metternich, redrew Europe after Napoleon. It restored monarchs and balanced the great powers so no single state could dominate. It kept a general peace for decades but suppressed nationalist and liberal movements, which exploded in 1848.
 
-Why did the Industrial Revolution start in Britain? Coal, capital, colonial markets, stable institutions and inventions like the steam engine.
+The **Industrial Revolution** started in Britain because it had cheap coal near the surface, high wages that made machines worth buying, capital from trade, colonial markets, and stable laws protecting property and patents.
 
-How did Bismarck unify Germany? Through three wars (Denmark, Austria, France) ending in 1871 with the German Empire proclaimed at Versailles.
-
-Who were the key figures of Italian unification? Cavour, Garibaldi and King Victor Emmanuel II, culminating in 1861.
-
-What caused World War I? Alliances, militarism, imperial rivalry and nationalism, triggered by the 1914 assassination of Franz Ferdinand.
-
-What did the Treaty of Versailles do to Germany? It imposed war guilt, reparations, territorial losses and military limits.
-
-How did the Bolsheviks take power in 1917? They exploited war weariness and an unstable provisional government to seize Petrograd in October.
-
-How did Hitler gain power in 1933? Economic collapse, political fragmentation and elite deals led to appointment as chancellor, then dictatorial consolidation.
+**Germany** was unified by Otto von Bismarck, Prussia's chief minister, through three short wars: against Denmark (1864), Austria (1866) and France (1870-1871). The German Empire was proclaimed in the Hall of Mirrors at Versailles in January 1871. **Italy** was unified in 1861 under King Victor Emmanuel II, through the diplomacy of Count Cavour and Giuseppe Garibaldi's campaign with his "Thousand" Red Shirts in Sicily and Naples.
 
 ## How it works
 
-Congress of Vienna (deep dive): Great powers aimed to prevent another dominant state.
+The causes of the **First World War** are often remembered as MAIN: militarism, alliances, imperialism and nationalism. The trigger came on June 28, 1914, when Gavrilo Princip, a Bosnian Serb, assassinated Archduke Franz Ferdinand of Austria-Hungary in Sarajevo.
 
-Industrial Revolution (deep dive): Cheap coal made machines profitable.
+Example: How one murder became a world war in five weeks. Austria-Hungary, backed by Germany, declared war on Serbia on July 28. Russia, Serbia's protector, mobilized. Germany declared war on Russia on August 1 and on France on August 3, and invaded Belgium to reach France. Britain had guaranteed Belgian neutrality in 1839, so it declared war on August 4, which brought in Canada automatically. In 37 days, alliance chains turned a Balkan crisis into war among six great powers.
 
-Unification of Germany: Prussian military power and diplomacy isolated rivals.
+The **Treaty of Versailles** (1919) made Germany accept guilt for the war, pay reparations later set at 132 billion gold marks, give up about 13 percent of its European land and all its colonies, and limit its army to 100,000 men. Many Germans felt humiliated.
 
-Unification of Italy: Diplomacy and the Thousand Red Shirts united north and south.
+In Russia, the **Bolsheviks** promised "peace, land and bread" to a country exhausted by war, and seized Petrograd from a weak provisional government in October 1917.
 
-Causes of World War I: Alliance chains pulled in great powers.
-
-Treaty of Versailles (deep dive): Victors sought security against future aggression.
-
-Russian Revolution (deep dive): Promises of peace, land and bread won support.
-
-Rise of Hitler: The Depression drove voters to extremes.
+**Hitler** rose as the Depression drove German unemployment to about 30 percent. The Nazis became the largest party in 1932, and conservative politicians, thinking they could control him, had him appointed chancellor in January 1933. He then used legal emergency powers to abolish democracy within months.
 
 ## Watch out for
 
-Congress of Vienna (deep dive): It suppressed nationalism, which returned in 1848.
-
-Industrial Revolution (deep dive): Cities grew fast with harsh conditions.
-
-Unification of Germany: The new state was powerful and later destabilized Europe.
-
-Unification of Italy: North-south economic gaps persist.
-
-Causes of World War I: The war was not inevitable, and decisions mattered.
-
-Treaty of Versailles (deep dive): Resentment fueled extremist politics.
-
-Russian Revolution (deep dive): Civil war and repression followed.
-
-Rise of Hitler: He gained power through legal means before abolishing democracy.
+The First World War was not inevitable. Leaders made choices at each step in July 1914, and different decisions in Vienna, Berlin or St. Petersburg could have kept it a local war.
 
 ## Questions
 
-Type: recall
-Q: What was the Congress of Vienna?
-A: A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power.
-Choices: A scandal over a 1972 break-in and cover-up leading to Nixon's resignation in 1974. ; Longbows and cannons, and growth of French national identity, ended with France expelling England from the continent.
-Why: Great powers aimed to prevent another dominant state. It suppressed nationalism, which returned in 1848.
+Type: short
+Q: What was the main goal of the Congress of Vienna?
+A: A balance of power so no single state could dominate Europe
+Also: balance of power
+Choices: To unify Germany ; To spread democracy ; To end the slave trade worldwide
+Why: After Napoleon, the great powers wanted to prevent another dominant France.
 
-Type: recall
-Q: Why did the Industrial Revolution start in Britain?
-A: Coal, capital, colonial markets, stable institutions and inventions like the steam engine.
-Choices: The movement of millions of Black Americans from the rural South to northern cities from 1916 to 1970. ; Search for spices and gold, plus new ships and navigation tools.
-Why: Cheap coal made machines profitable. Cities grew fast with harsh conditions.
+Type: short
+Q: Which three countries did Prussia fight to unify Germany?
+A: Denmark, Austria and France
+Also: Denmark Austria France
+Choices: Russia, Britain and Italy ; Poland, Sweden and Spain ; Austria, Russia and Turkey
+Why: Each short war isolated a rival, ending with the German Empire in 1871.
 
-Type: recall
-Q: How did Bismarck unify Germany?
-A: Through three wars (Denmark, Austria, France) ending in 1871 with the German Empire proclaimed at Versailles.
-Choices: The principle that even the king is subject to law, limiting arbitrary power. ; Printing money to pay war debts and reparations collapsed the mark in 1923.
-Why: Prussian military power and diplomacy isolated rivals. The new state was powerful and later destabilized Europe.
+Type: short
+Q: Who led the "Thousand" Red Shirts in the unification of Italy?
+A: Giuseppe Garibaldi
+Also: Garibaldi
+Choices: Count Cavour ; Victor Emmanuel II ; Giuseppe Mazzini
+Why: His campaign took Sicily and Naples, joining the south to the new kingdom.
 
-Type: recall
-Q: Who were the key figures of Italian unification?
-A: Cavour, Garibaldi and King Victor Emmanuel II, culminating in 1861.
-Choices: The Napoleonic Code, administrative reforms and spread of revolutionary ideas, though he ended as an emperor. ; The US launched the war on terror, invading Afghanistan and later Iraq, and created the Department of Homeland Security.
-Why: Diplomacy and the Thousand Red Shirts united north and south. North-south economic gaps persist.
+Type: short
+Q: Whose assassination in 1914 triggered the First World War?
+A: Archduke Franz Ferdinand
+Also: Franz Ferdinand
+Choices: Tsar Nicholas II ; Kaiser Wilhelm II ; King George V
+Why: He was heir to Austria-Hungary's throne, shot in Sarajevo on June 28, 1914.
 
-Type: recall
-Q: What caused World War I?
-A: Alliances, militarism, imperial rivalry and nationalism, triggered by the 1914 assassination of Franz Ferdinand.
-Choices: Most in 1918, with Indigenous people gaining it unconditionally in 1960. ; The 1688 replacement of James II by William and Mary, confirming parliamentary supremacy.
-Why: Alliance chains pulled in great powers. The war was not inevitable, and decisions mattered.
+Type: short
+Q: Why did Britain declare war on Germany in August 1914?
+A: Germany invaded neutral Belgium
+Also: Belgium ; invasion of Belgium
+Choices: Germany attacked London ; Germany sank the Titanic ; Germany invaded Canada
+Why: Britain had guaranteed Belgian neutrality in 1839.
 
-Type: recall
-Q: What did the Treaty of Versailles do to Germany?
-A: It imposed war guilt, reparations, territorial losses and military limits.
-Choices: A system where lords gave land to vassals in exchange for military service and loyalty. ; Athens developed democracy and trade, Sparta built a militarized society with helot labor.
-Why: Victors sought security against future aggression. Resentment fueled extremist politics.
+Type: short
+Q: How large an army did the Treaty of Versailles allow Germany?
+A: 100,000 men
+Also: 100,000
+Choices: 1 million men ; 10,000 men ; No limit
+Why: The victors wanted to stop Germany from fighting again.
 
-Type: recall
-Q: How did the Bolsheviks take power in 1917?
-A: They exploited war weariness and an unstable provisional government to seize Petrograd in October.
-Choices: Eastern Bloc reforms, mass protest and a confused announcement opened the border. ; A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power.
-Why: Promises of peace, land and bread won support. Civil war and repression followed.
-
-Type: recall
-Q: How did Hitler gain power in 1933?
-A: Economic collapse, political fragmentation and elite deals led to appointment as chancellor, then dictatorial consolidation.
-Choices: Longbows and cannons, and growth of French national identity, ended with France expelling England from the continent. ; The US sought to end the war without invasion of Japan.
-Why: The Depression drove voters to extremes. He gained power through legal means before abolishing democracy.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Congress of Vienna (deep dive), Industrial Revolution (deep dive), Unification of Germany, Unification of Italy).
-Model: What was the Congress of Vienna? A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power. Why did the Industrial Revolution start in Britain? Coal, capital, colonial markets, stable institutions and inventions like the steam engine. How did Bismarck unify Germany? Through three wars (Denmark, Austria, France) ending in 1871 with the German Empire proclaimed at Versailles.
+Type: short
+Q: What slogan helped the Bolsheviks win support in 1917?
+A: Peace, land and bread
+Also: peace land bread
+Choices: Liberty, equality, fraternity ; Workers of the world, unite ; Blood and iron
+Why: Russians were exhausted by war and hunger.
 
 Type: explain
-Q: Compare Congress of Vienna (deep dive) and Industrial Revolution (deep dive). What is each one, and what is the key difference between them?
-Model: What was the Congress of Vienna? A 1814-15 settlement after Napoleon restoring monarchs and creating a balance of power. Why did the Industrial Revolution start in Britain? Coal, capital, colonial markets, stable institutions and inventions like the steam engine.
-
-Type: explain
-Q: Compare Unification of Germany and Unification of Italy. What is each one, and what is the key difference between them?
-Model: How did Bismarck unify Germany? Through three wars (Denmark, Austria, France) ending in 1871 with the German Empire proclaimed at Versailles. Who were the key figures of Italian unification? Cavour, Garibaldi and King Victor Emmanuel II, culminating in 1861.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Congress of Vienna (deep dive) ; Unification of Italy ; Unification of Germany ; Causes of World War I ; Russian Revolution (deep dive)
-Why: Congress of Vienna (deep dive): 1814. Unification of Italy: 1861. Unification of Germany: 1871. Causes of World War I: 1914. Russian Revolution (deep dive): 1917.
+Q: How did the Treaty of Versailles help create the conditions for Hitler's rise?
+Model: The treaty forced Germany to accept blame for the war, pay huge reparations, lose territory and shrink its army, which many Germans saw as a humiliation. Nationalists blamed the new democratic Weimar government for signing it. When the Depression struck, Hitler promised to tear up the treaty and restore German pride, and millions voted for him.
+Why: Resentment of the treaty gave extremists a powerful message once the economy collapsed.

@@ -79,7 +79,7 @@ Why: Foreigners need fewer of their own dollars to buy Canadian goods.
 
 Type: short
 Q: What is the difference between a deficit and the debt?
-A: A deficit is one year's shortfall; debt is the total built up over time
+A: A deficit is one year's shortfall, while debt is the total built up over time
 Also: deficit is yearly, debt is accumulated
 Choices: They are the same thing ; Debt is one year, deficit is the total ; A deficit is money owed to other countries only
 Why: Each year's deficit adds to the stock of debt.

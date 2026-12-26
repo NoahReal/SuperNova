@@ -1,130 +1,80 @@
 ---
 id: extended-core-6
-title: Rule of three, Storytelling and Business writing
+title: Business writing: emails, memos, reports and slides
 unit: extended-core
 visuals: photo:Storytelling | links
 builds_on: extended-core-5
 photo_from: pre-course-writing-rhetoric/extended-core-6
+sources: Executive summary, Wikipedia => https://en.wikipedia.org/wiki/Executive_summary ;; Memorandum, Wikipedia => https://en.wikipedia.org/wiki/Memorandum ;; Jeff Bezos Says This Is Why He Banned PowerPoint at Amazon, Inc. => https://www.inc.com/justin-bariso/amazon-jeff-bezos-powerpoint-meetings-how-to-think.html ;; Rule of three (writing), Wikipedia => https://en.wikipedia.org/wiki/Rule_of_three_(writing)
 ---
 
 ## Why it matters
 
-In this lesson: Rule of three, Storytelling, Business writing, Email, Memo, Executive summary, Report structure and Presentation.
+In this lesson: the rule of three, storytelling, business writing, emails, memos, executive summaries, report structure and presentations.
 
-Common in speeches. It engages readers.
+At work, writing is how decisions get made. A clear email gets a quick yes; a vague one sits unread. A report with the answer on page one gets acted on; one that hides it gets skimmed and forgotten. The rhetoric you learned for speeches applies directly, with one extra rule: your reader is busy.
 
 ## The basic idea
 
-Why use groups of three? They feel complete and memorable.
+Business writing puts the point first. Say what you want, why, and by when, then add detail. Groups of three help: three options, three reasons, three next steps feel complete without overwhelming. A short story, such as one customer's experience, makes numbers concrete.
 
-How does story help writing? It makes ideas concrete and memorable.
-
-What marks effective business writing? Clear purpose, concise structure and a stated action.
-
-What belongs in a professional email? A clear subject, brief message and any needed action.
-
-What is a memo for? Short internal communication about a decision or action.
-
-What does an executive summary do? Condenses the key findings and recommendations at the start.
-
-What is a typical report structure? Summary, introduction, findings, analysis and recommendations.
-
-How should slides support a talk? Show key visuals and short points, not full paragraphs.
+Each format has a job. An **email** needs a specific subject line ("Approval needed: Q3 budget by Friday"), a short body and a clear request. A **memo** is a short internal document that records or announces a decision or action; it is not an essay. A **report** usually runs: executive summary, introduction, findings, analysis and recommendations. The **executive summary** sits at the front and condenses the key findings and recommendations into a page or less, because many decision-makers read nothing else. Write it last, once you know what the report concludes.
 
 ## How it works
 
-Rule of three: Common in speeches.
+Presentations reverse the usual instinct. Slides should show visuals and a few key words; the speaker carries the message. Reading slides aloud makes the speaker redundant, since the audience can read faster than you can talk.
 
-Storytelling: It engages readers.
-
-Business writing: Readers are busy.
-
-Email: It respects time.
-
-Memo: It records and informs.
-
-Executive summary: Decision makers read it first.
-
-Report structure: It guides readers.
-
-Presentation: The speaker carries the message.
+Example: Amazon is famous for pushing this idea to the limit. In 2004, founder Jeff Bezos told senior executives to stop using PowerPoint in their meetings. Instead, the person proposing an idea writes a narrative memo of up to six pages, and meetings begin with everyone reading it in silence, often for about 20 to 30 minutes, before discussion. Bezos's reasoning was that full sentences force clearer thinking than bullet points, which can hide weak logic. Amazon also uses "working backwards" documents written as a mock press release, so a team must explain the customer benefit in plain words before building anything.
 
 ## Watch out for
 
-Rule of three: Forcing three items.
-
-Storytelling: Using stories with no point.
-
-Business writing: Burying the request.
-
-Email: Vague subject lines.
-
-Memo: Writing it like an essay.
-
-Executive summary: Writing it before the work is done.
-
-Report structure: Hiding the conclusion.
-
-Presentation: Reading slides aloud.
+The most common business-writing mistake is burying the request. If your email asks for approval, the ask belongs in the first two lines and the subject line, not in paragraph four after the background. A good test: if your reader saw only the subject line and first sentence, would they know what you need? Also, do not force everything into threes. Use the rule when it fits; if you have two strong reasons, a weak third one only dilutes them.
 
 ## Questions
 
 Type: short
-Q: Why use groups of three?
-A: They feel complete and memorable.
-Choices: Last, after content is settled. ; It organizes ideas and shows gaps.
-Why: Common in speeches. Forcing three items.
+Q: Which is the best email subject line?
+A: Approval needed: Q3 budget by Friday
+Also: the one with the request and deadline
+Choices: Quick question ; Hi ; Following up
+Why: It states the request and the deadline before the email is opened.
 
 Type: short
-Q: How does story help writing?
-A: It makes ideas concrete and memorable.
-Choices: They show relationships between ideas. ; Summary, introduction, findings, analysis and recommendations.
-Why: It engages readers. Using stories with no point.
-
-Type: recall
-Q: What marks effective business writing?
-A: Clear purpose, concise structure and a stated action.
-Choices: It shows fairness and strengthens your case. ; Presenting someone else's words or ideas as your own.
-Why: Readers are busy. Burying the request.
-
-Type: recall
-Q: What belongs in a professional email?
-A: A clear subject, brief message and any needed action.
-Choices: When exact wording matters or is striking. ; A clear claim that the whole piece argues for.
-Why: It respects time. Vague subject lines.
-
-Type: recall
-Q: What is a memo for?
-A: Short internal communication about a decision or action.
-Choices: The writer's attitude conveyed through word choice and style. ; State a claim, give evidence, then explain its meaning.
-Why: It records and informs. Writing it like an essay.
-
-Type: recall
-Q: What does an executive summary do?
-A: Condenses the key findings and recommendations at the start.
-Choices: Short internal communication about a decision or action. ; Presenting only two options when more exist.
-Why: Decision makers read it first. Writing it before the work is done.
+Q: What is the purpose of an executive summary?
+A: To condense the key findings and recommendations at the start
+Also: summarize the report up front
+Choices: To list every source used ; To thank the team ; To describe the research method in detail
+Why: Many decision-makers read only the summary.
 
 Type: short
-Q: What is a typical report structure?
-A: Summary, introduction, findings, analysis and recommendations.
-Choices: Last, after content is settled. ; Read the piece aloud.
-Why: It guides readers. Hiding the conclusion.
+Q: When should you write the executive summary?
+A: Last, after the report is done
+Also: last ; at the end
+Choices: First, before research ; Halfway through ; Never, it is optional
+Why: You cannot summarize conclusions you have not reached.
 
-Type: recall
-Q: How should slides support a talk?
-A: Show key visuals and short points, not full paragraphs.
-Choices: Specific, timely and focused on behaviour or work. ; A group of words missing a subject or complete verb.
-Why: The speaker carries the message. Reading slides aloud.
+Type: short
+Q: What should slides do in a good presentation?
+A: Show key visuals and short points
+Also: support the speaker ; show visuals and key words
+Choices: Contain the full script ; Repeat every word the speaker says ; Replace the speaker
+Why: The speaker carries the message; slides support it.
+
+Type: short
+Q: What did Jeff Bezos replace PowerPoint with in Amazon's senior meetings?
+A: Narrative memos of up to six pages
+Also: six-page memos ; written narratives
+Choices: Video calls ; Spreadsheets ; Whiteboard sketches
+Why: He believed full sentences force clearer thinking than bullet points.
+
+Type: short
+Q: Which is the typical first section of a business report?
+A: Executive summary
+Also: the executive summary
+Choices: Appendix ; Recommendations ; Analysis
+Why: Busy readers get the answer up front.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Rule of three, Storytelling, Business writing, Email).
-Model: Why use groups of three? They feel complete and memorable. How does story help writing? It makes ideas concrete and memorable. What marks effective business writing? Clear purpose, concise structure and a stated action.
-
-Type: explain
-Q: Compare Rule of three and Storytelling. What is each one, and what is the key difference between them?
-Model: Why use groups of three? They feel complete and memorable. How does story help writing? It makes ideas concrete and memorable.
-
-Type: explain
-Q: Compare Business writing and Email. What is each one, and what is the key difference between them?
-Model: What marks effective business writing? Clear purpose, concise structure and a stated action. What belongs in a professional email? A clear subject, brief message and any needed action.
+Q: Why does business writing put the main point or request first, unlike many school essays?
+Model: Business readers are busy and often read only the start of a message, so the request or conclusion must appear immediately or it may be missed. Leading with the point also lets the reader decide quickly whether to act, and treats their time with respect.
+Why: In business, clarity and speed for the reader come first.

@@ -1,91 +1,82 @@
 ---
 id: estimation-expected-valu-3
-title: Variance and risk, Fat tails and Kelly criterion
+title: Variance, fat tails, the Kelly bet and overfitting
 unit: estimation-expected-valu
 visuals: cmap:Variance and risk ; Fat tails ; Kelly criterion ; Overfitting ; Bias-variance trade-off | links
 builds_on: estimation-expected-valu-2
+sources: Black Monday (1987), Wikipedia => https://en.wikipedia.org/wiki/Black_Monday_(1987) ;; Fat-tailed distribution, Wikipedia => https://en.wikipedia.org/wiki/Fat-tailed_distribution ;; Kelly criterion, Wikipedia => https://en.wikipedia.org/wiki/Kelly_criterion ;; Bias–variance tradeoff, Wikipedia => https://en.wikipedia.org/wiki/Bias%E2%80%93variance_tradeoff
 ---
 
 ## Why it matters
 
-In this lesson: Variance and risk, Fat tails, Kelly criterion, Overfitting and Bias-variance trade-off.
+In this lesson: variance and risk, fat tails, the Kelly criterion, overfitting and the bias-variance trade-off.
+
+Investors, insurers and data scientists all fight the same enemy: outcomes that swing more than expected. These ideas explain why markets crash more often than textbooks predict, why sensible bettors never go all in, and why a model that fits the past perfectly can fail tomorrow.
 
 ## The basic idea
 
-Why do investors care about variance? It measures how widely outcomes vary, a common proxy for risk.
+**Variance** is the average squared distance of outcomes from the mean; its square root is the standard deviation. In finance, higher variance means less predictable returns, so investors usually treat it as a measure of risk.
 
-What are fat tails? Distributions where extreme events are far more likely than a normal curve predicts.
+Many models assume a bell curve, where huge moves are almost impossible. Real data often have **fat tails**: extreme events happen far more often than the bell curve predicts. Stock market crashes, pandemics and floods all live in the tails.
 
-What does the Kelly criterion suggest? Bet a fraction of your bankroll proportional to your edge to maximize long-run growth.
+The **Kelly criterion** says how much of your money to bet when you have an edge. For a bet paying b to 1 that you win with probability p, bet the fraction p − (1 − p) ÷ b. Bet more and you risk ruin; bet less and you grow slowly. Because you rarely know p exactly, many professionals bet half of Kelly.
 
-What is overfitting? A model fits noise in the training data and performs worse on new data.
-
-What is the bias-variance trade-off? Simple models have high bias but low variance; complex models have low bias but high variance.
+In modelling, **overfitting** means a model learns the noise in its training data, not the pattern, so it does badly on new data. The **bias-variance trade-off** describes the balance: a very simple model is biased (it misses real patterns), while a very complex one has high variance (it changes wildly with each new sample). The best model sits in between.
 
 ## How it works
 
-Variance and risk: Higher variance means less predictable returns.
-
-Fat tails: Rare big shocks dominate outcomes.
-
-Kelly criterion: It balances growth against the risk of ruin.
-
-Overfitting: Complex models can memorize rather than generalize.
-
-Bias-variance trade-off: Total error combines both plus noise.
+Example: On October 19, 1987, Black Monday, the Dow Jones Industrial Average fell about 22.6 percent in a single day. The index's daily moves at the time had a standard deviation of roughly 1 percent. Under a normal model, 22.6 ÷ 1 is a move of more than 20 standard deviations, an event so unlikely it should not happen once in the life of the universe. Yet it happened, along with other huge drops in 1929, 2008 and March 2020. The lesson is not that the market broke the rules of probability. It is that the bell curve was the wrong model for the tails.
 
 ## Watch out for
 
-Variance and risk: Variance treats upside and downside surprises alike.
-
-Fat tails: Models assuming normality underprice crashes.
-
-Kelly criterion: It requires accurate probability estimates; errors make full Kelly too aggressive.
-
-Overfitting: Cross-validation and simpler models reduce it.
-
-Bias-variance trade-off: The best model balances them for the data size at hand.
+A strategy can have a positive expected value and still wipe you out. If you bet everything on a 60 percent coin flip at even money, you will eventually lose a flip and lose it all. Kelly would have you bet 0.6 − 0.4 ÷ 1 = 20 percent, which survives losing streaks.
 
 ## Questions
 
-Type: recall
-Q: Why do investors care about variance?
-A: It measures how widely outcomes vary, a common proxy for risk.
-Choices: The probability-weighted average of all possible outcomes. ; The distribution of sample means approaches a normal distribution as sample size grows, regardless of the original shape.
-Why: Higher variance means less predictable returns. Variance treats upside and downside surprises alike.
+Type: short
+Q: In finance, what does higher variance in returns usually signal?
+A: Higher risk
+Also: more risk ; less predictable returns
+Choices: Higher guaranteed profit ; Lower risk ; A lower average return
+Why: Returns that swing widely are harder to predict.
 
-Type: recall
-Q: What are fat tails?
-A: Distributions where extreme events are far more likely than a normal curve predicts.
-Choices: When data are skewed or have outliers, because the median is not pulled by extremes. ; A model fits noise in the training data and performs worse on new data.
-Why: Rare big shocks dominate outcomes. Models assuming normality underprice crashes.
+Type: short
+Q: What is a fat-tailed distribution?
+A: One where extreme events are more likely than a bell curve predicts
+Also: extreme events are more common than normal
+Choices: One with no extreme values ; One that is perfectly symmetric ; One with a very small variance
+Why: Crashes and disasters happen more often than a normal model allows.
 
-Type: recall
-Q: What does the Kelly criterion suggest?
-A: Bet a fraction of your bankroll proportional to your edge to maximize long-run growth.
-Choices: When data are skewed or have outliers, because the median is not pulled by extremes. ; Bet the fraction of bankroll equal to edge divided by odds, maximising long-run growth.
-Why: It balances growth against the risk of ruin. It requires accurate probability estimates, errors make full Kelly too aggressive.
+Type: short
+Q: About how much did the Dow fall on Black Monday in 1987?
+A: About 22.6 percent
+Also: 22.6% ; about 23 percent ; 22.6 percent
+Choices: About 2 percent ; About 50 percent ; About 8 percent
+Why: It remains the largest one-day percentage drop in the Dow's history.
 
-Type: recall
+Type: short
+Q: A bet pays 1 to 1 and you win with probability 0.55. What fraction does Kelly suggest?
+A: 10 percent
+Also: 10% ; 0.1
+Choices: 55 percent ; 45 percent ; 1 percent
+Why: 0.55 − 0.45 ÷ 1 = 0.10.
+
+Type: short
+Q: Why do many professionals bet only half of the Kelly amount?
+A: Because they are unsure of their true edge
+Also: uncertainty about the probability ; their edge is uncertain
+Choices: Because Kelly always loses money ; Because casinos require it ; Because half Kelly grows faster
+Why: Overestimating your edge with full Kelly can lead to heavy losses.
+
+Type: short
 Q: What is overfitting?
-A: A model fits noise in the training data and performs worse on new data.
-Choices: Multiply each outcome by its probability and sum. ; Bet a fraction of your bankroll proportional to your edge to maximize long-run growth.
-Why: Complex models can memorize rather than generalize. Cross-validation and simpler models reduce it.
+A: A model learning noise instead of the real pattern
+Also: fitting noise ; memorizing the training data
+Choices: A model that is too simple ; Using too much data ; Testing on new data
+Why: An overfit model looks great on old data and fails on new data.
 
-Type: recall
-Q: What is the bias-variance trade-off?
-A: Simple models have high bias but low variance, complex models have low bias but high variance.
-Choices: Bet the fraction of bankroll equal to edge divided by odds, maximising long-run growth. ; Break a question into factors you can roughly estimate and multiply them, errors tend to cancel.
-Why: Total error combines both plus noise. The best model balances them for the data size at hand.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Variance and risk, Fat tails, Kelly criterion, Overfitting).
-Model: Why do investors care about variance? It measures how widely outcomes vary, a common proxy for risk. What are fat tails? Distributions where extreme events are far more likely than a normal curve predicts. What does the Kelly criterion suggest? Bet a fraction of your bankroll proportional to your edge to maximize long-run growth.
-
-Type: explain
-Q: Compare Variance and risk and Fat tails. What is each one, and what is the key difference between them?
-Model: Why do investors care about variance? It measures how widely outcomes vary, a common proxy for risk. What are fat tails? Distributions where extreme events are far more likely than a normal curve predicts.
-
-Type: explain
-Q: Compare Kelly criterion and Overfitting. What is each one, and what is the key difference between them?
-Model: What does the Kelly criterion suggest? Bet a fraction of your bankroll proportional to your edge to maximize long-run growth. What is overfitting? A model fits noise in the training data and performs worse on new data.
+Type: short
+Q: A very simple model that misses real patterns has high what?
+A: Bias
+Choices: Variance ; Noise ; Power
+Why: Simple models are stable but systematically off; complex ones have high variance.

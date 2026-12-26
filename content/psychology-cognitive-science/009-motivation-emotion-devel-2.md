@@ -1,101 +1,87 @@
 ---
 id: motivation-emotion-devel-2
-title: Marshmallow test, Flow and Intrinsic vs extrinsic motivation
+title: The marshmallow test, flow, kinds of motivation, self-efficacy and habits
 unit: motivation-emotion-devel
 visuals: photo:Stanford marshmallow experiment | links
 builds_on: motivation-emotion-devel-1
+sources: Stanford marshmallow experiment, Wikipedia => https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment ;; Flow (psychology), Wikipedia => https://en.wikipedia.org/wiki/Flow_(psychology) ;; Self-efficacy, Wikipedia => https://en.wikipedia.org/wiki/Self-efficacy ;; Habit, Wikipedia => https://en.wikipedia.org/wiki/Habit
 ---
 
 ## Why it matters
 
-In this lesson: Marshmallow test, Flow, Intrinsic vs extrinsic motivation, Maslow hierarchy, Self-efficacy and Habit formation.
+In this lesson: the marshmallow test, flow, intrinsic and extrinsic motivation, Maslow's hierarchy, self-efficacy and habit formation.
+
+If you want to study more, exercise regularly or break a bad habit, these are the ideas that matter. They also show how a famous finding can shrink when researchers check it more carefully.
 
 ## The basic idea
 
-What did the marshmallow test claim, and what weakened it? Delay of gratification predicted later success; replications found much of the link vanished after controlling for family background.
+In the **marshmallow test**, run by Walter Mischel at Stanford starting in the late 1960s, preschoolers could eat one treat now or wait alone for two. Follow-ups suggested children who waited longer did better years later. But a 2018 replication with about 900 children, by Tyler Watts and colleagues, found the link shrank by about two-thirds once family background and early abilities were accounted for.
 
-What is flow? A state of full absorption in a challenging task matched to skill.
+**Flow**, described by Mihaly Csikszentmihalyi, is the state of total absorption in a task where the challenge matches your skill. Too easy brings boredom; too hard brings anxiety.
 
-What is the difference between intrinsic and extrinsic motivation? Intrinsic comes from enjoyment of the activity; extrinsic comes from outside rewards or pressures.
+**Intrinsic motivation** comes from enjoying the activity itself. **Extrinsic motivation** comes from outside rewards or pressure, like grades or pay.
 
-What does Maslow's hierarchy of needs propose? Needs progress from physiological and safety to belonging, esteem and self-actualization.
+**Maslow's hierarchy** ranks needs from physiological and safety up to belonging, esteem and self-actualization.
 
-What is self-efficacy? A person's belief in their ability to succeed at a task.
+**Self-efficacy**, Albert Bandura's term from 1977, is your belief that you can succeed at a specific task. Higher self-efficacy leads to more effort and persistence.
 
-How do habits form? Repeating a behaviour in a stable context links cue to action until it becomes automatic.
+**Habits** form when you repeat a behaviour in a stable context until the cue triggers the action automatically.
 
 ## How it works
 
-Marshmallow test: Context shapes self-control.
+Habits run on a loop: a **cue** (finishing dinner), a **routine** (a 10-minute walk) and a **reward** (feeling good, a podcast episode). Keep the cue the same and the behaviour gradually needs less willpower.
 
-Intrinsic vs extrinsic motivation: Self-determination theory links intrinsic motivation to autonomy, competence and relatedness.
-
-Maslow hierarchy: Lower needs must be reasonably met before higher ones dominate.
-
-Self-efficacy: It affects effort, persistence and goals.
-
-Habit formation: Cue, routine and reward loops reinforce it.
+Example: In a 2009 study at University College London, Phillippa Lally and colleagues asked 96 people to adopt a new daily habit, such as drinking water with lunch or doing sit-ups, and tracked how automatic it felt. The median time to reach automaticity was 66 days, with a huge range from 18 to 254 days. Missing a single day did not ruin progress. The popular claim that a habit takes 21 days has no good evidence behind it.
 
 ## Watch out for
 
-Marshmallow test: Single tests rarely predict lives.
-
-Flow: Too easy brings boredom; too hard brings anxiety.
-
-Intrinsic vs extrinsic motivation: Rewards can reduce interest in activities people already enjoy.
-
-Maslow hierarchy: Empirical support for a strict order is weak.
-
-Self-efficacy: Overconfidence can lead to poor preparation.
-
-Habit formation: Disrupted contexts break habits, and automatic bad habits are hard to stop.
+Self-efficacy is about belief, and belief can overshoot. Students who feel very confident sometimes prepare less and get surprised. The best self-efficacy rests on real evidence: past successes, practice tests and feedback.
 
 ## Questions
 
-Type: recall
-Q: What did the marshmallow test claim, and what weakened it?
-A: Delay of gratification predicted later success, replications found much of the link vanished after controlling for family background.
-Choices: Needs progress from physiological and safety to belonging, esteem and self-actualization. ; Intrinsic comes from enjoyment of the activity, extrinsic comes from outside rewards or pressures.
-Why: Context shapes self-control. Single tests rarely predict lives.
+Type: short
+Q: What did the 2018 replication of the marshmallow test find?
+A: The link to later success mostly shrank after accounting for family background
+Also: the effect shrank by about two-thirds
+Choices: The original effect doubled ; Waiting caused later success ; No child could wait at all
+Why: Much of the link reflected background, not self-control alone.
 
-Type: recall
-Q: What is flow?
-A: A state of full absorption in a challenging task matched to skill.
-Choices: Needs progress from physiological and safety to belonging, esteem and self-actualization. ; The belief that abilities can be developed through effort.
-Why: Too easy brings boredom, too hard brings anxiety.
+Type: short
+Q: When are you most likely to experience flow?
+A: When the challenge matches your skill
+Also: challenge matched to skill
+Choices: When a task is very easy ; When a task is far too hard ; When you are distracted
+Why: Too easy is boring and too hard causes anxiety.
 
-Type: recall
-Q: What is the difference between intrinsic and extrinsic motivation?
-A: Intrinsic comes from enjoyment of the activity, extrinsic comes from outside rewards or pressures.
-Choices: Rewards for an enjoyable activity can reduce intrinsic interest in it. ; A person's belief in their ability to succeed at a task.
-Why: Self-determination theory links intrinsic motivation to autonomy, competence and relatedness. Rewards can reduce interest in activities people already enjoy.
+Type: short
+Q: Studying because you find the topic fascinating is which kind of motivation?
+A: Intrinsic
+Also: intrinsic motivation
+Choices: Extrinsic ; Overjustified ; Physiological
+Why: The motive comes from the activity itself.
 
-Type: recall
-Q: What does Maslow's hierarchy of needs propose?
-A: Needs progress from physiological and safety to belonging, esteem and self-actualization.
-Choices: Sensorimotor, preoperational, concrete operational and formal operational. ; The range of tasks a learner can do with help but not yet alone.
-Why: Lower needs must be reasonably met before higher ones dominate. Empirical support for a strict order is weak.
+Type: short
+Q: Who introduced the idea of self-efficacy?
+A: Albert Bandura
+Also: Bandura
+Choices: Walter Mischel ; Abraham Maslow ; Carol Dweck
+Why: Bandura described it in 1977 as belief in your ability to succeed at a task.
 
-Type: recall
-Q: What is self-efficacy?
-A: A person's belief in their ability to succeed at a task.
-Choices: The range of tasks a learner can do with help but not yet alone. ; A model ranking needs from physiological and safety up to belonging, esteem and self-actualization.
-Why: It affects effort, persistence and goals. Overconfidence can lead to poor preparation.
+Type: short
+Q: In Lally's 2009 study, what was the median time for a new habit to become automatic?
+A: 66 days
+Also: 66 ; about two months
+Choices: 21 days ; 7 days ; 365 days
+Why: The range was 18 to 254 days; the 21-day claim has no good evidence.
 
-Type: recall
-Q: How do habits form?
-A: Repeating a behaviour in a stable context links cue to action until it becomes automatic.
-Choices: Sensorimotor, preoperational, concrete operational and formal operational. ; Needs progress from physiological and safety to belonging, esteem and self-actualization.
-Why: Cue, routine and reward loops reinforce it. Disrupted contexts break habits, and automatic bad habits are hard to stop.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Marshmallow test, Flow, Intrinsic vs extrinsic motivation, Maslow hierarchy).
-Model: What did the marshmallow test claim, and what weakened it? Delay of gratification predicted later success, replications found much of the link vanished after controlling for family background. What is flow? A state of full absorption in a challenging task matched to skill. What is the difference between intrinsic and extrinsic motivation? Intrinsic comes from enjoyment of the activity, extrinsic comes from outside rewards or pressures.
-
-Type: explain
-Q: Compare Marshmallow test and Flow. What is each one, and what is the key difference between them?
-Model: What did the marshmallow test claim, and what weakened it? Delay of gratification predicted later success, replications found much of the link vanished after controlling for family background. What is flow? A state of full absorption in a challenging task matched to skill.
+Type: short
+Q: What are the three parts of the habit loop?
+A: Cue, routine and reward
+Also: cue routine reward
+Choices: Goal, plan and deadline ; Need, want and buy ; Start, stop and repeat
+Why: A stable cue triggers the routine, and the reward reinforces it.
 
 Type: explain
-Q: Compare Intrinsic vs extrinsic motivation and Maslow hierarchy. What is each one, and what is the key difference between them?
-Model: What is the difference between intrinsic and extrinsic motivation? Intrinsic comes from enjoyment of the activity, extrinsic comes from outside rewards or pressures. What does Maslow's hierarchy of needs propose? Needs progress from physiological and safety to belonging, esteem and self-actualization.
+Q: Why might a student with very high self-efficacy still do poorly on an exam?
+Model: High self-efficacy usually increases effort and persistence, but if the confidence is not based on real evidence, the student may decide they need less preparation. They might skip practice tests that would reveal gaps. Accurate self-efficacy, built from past results and feedback, helps; inflated confidence can backfire.
+Why: Belief helps most when it matches actual skill.

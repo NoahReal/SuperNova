@@ -1,6 +1,6 @@
 ---
 title: Pearson's social programs and Pierre Trudeau's constitution
-sources: Medical Care Act, Wikipedia => https://en.wikipedia.org/wiki/Medical_Care_Act ;; Canada–United States Automotive Products Agreement, Wikipedia => https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_Automotive_Products_Agreement ;; October Crisis, Wikipedia => https://en.wikipedia.org/wiki/October_Crisis ;; Constitution Act, 1982, Wikipedia => https://en.wikipedia.org/wiki/Constitution_Act,_1982
+sources: Medicare (Canada), Wikipedia => https://en.wikipedia.org/wiki/Medicare_(Canada) ;; Canada–United States Automotive Products Agreement, Wikipedia => https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_Automotive_Products_Agreement ;; October Crisis, Wikipedia => https://en.wikipedia.org/wiki/October_Crisis ;; Constitution Act, 1982, Wikipedia => https://en.wikipedia.org/wiki/Constitution_Act,_1982
 ---
 
 ## Why it matters

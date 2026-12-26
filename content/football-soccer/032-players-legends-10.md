@@ -1,150 +1,79 @@
 ---
 id: players-legends-10
-title: Rose Lavelle, Naomi Girma and Alex Morgan
+title: Sinclair, Marta, Morgan and the stars of the Americas
 unit: players-legends
 visuals: cmap:Rose Lavelle ; Naomi Girma ; Alex Morgan ; Megan Rapinoe ; Salma Paralluelo ; Patri Guijarro ; Irene Paredes ; Caroline Graham Hansen | map:Netherlands ; Canada | links
 builds_on: players-legends-9
+sources: Christine Sinclair, Wikipedia => https://en.wikipedia.org/wiki/Christine_Sinclair ;; Football at the 2020 Summer Olympics – Women's tournament, Wikipedia => https://en.wikipedia.org/wiki/Football_at_the_2020_Summer_Olympics_%E2%80%93_Women%27s_tournament ;; Marta (footballer), Wikipedia => https://en.wikipedia.org/wiki/Marta_(footballer) ;; Naomi Girma, Wikipedia => https://en.wikipedia.org/wiki/Naomi_Girma
 ---
 
 ## Why it matters
 
-In this lesson: Rose Lavelle, Naomi Girma, Alex Morgan, Megan Rapinoe, Salma Paralluelo, Patri Guijarro, Irene Paredes, Caroline Graham Hansen, Ada Hegerberg, Kadidiatou Diani, Wendie Renard, Marie-Antoinette Katoto, Grace Geyoro, Lea Schüller, Giulia Gwinn, Lena Oberdorf, Melchie Dumornay, Tabitha Chawinga, Khadija Shaw, Marta, Vivianne Miedema, Lieke Martens, Fridolina Rolfö, Stina Blackstenius, Yui Hasegawa, Jessie Fleming, Kadeisha Buchanan, Vanessa Gilles, Ashley Lawrence, Kailen Sheridan, Adriana Leon, Christine Sinclair and Pelé.
+In this lesson: Christine Sinclair, Jessie Fleming, Alex Morgan, Naomi Girma, Marta and Pelé.
+
+The Americas produced the greatest scorers in football history, men and women alike. If you are Canadian, one of them is from your own country: no player has scored more international goals than Christine Sinclair.
 
 ## The basic idea
 
-Rose Lavelle: Creative US midfielder who scored in the 2019 World Cup final.
+Records in the Americas belong to a few giants. **Christine Sinclair**, from Burnaby, British Columbia, scored 190 goals for Canada, the most by any player, man or woman, in international football. She played at six World Cups and retired from international play in 2023. **Marta** of Brazil was named FIFA World Player of the Year six times and has scored 17 goals at Women's World Cups, the record for that tournament. **Pelé**, also from Brazil, is the only player to win three men's World Cups, in 1958, 1962 and 1970, and was football's first global superstar.
 
-Naomi Girma: US centre-back who became the first $1M transfer in women's football when joining Chelsea in 2025.
+The United States built the most successful women's program. **Alex Morgan**, a striker, won the World Cup in 2015 and 2019 and an Olympic gold in 2012, and retired in 2024. **Naomi Girma**, a calm centre-back, joined Chelsea in January 2025 in the first transfer in women's football reported at more than US$1 million.
 
-Alex Morgan: US striker, two-time World Cup winner and global icon of the women's game, retired in 2024.
+## How it works
 
-Megan Rapinoe: US forward who won the 2019 World Cup Golden Ball and Ballon d'Or, and a high-profile activist.
+Women's international football has had different centres of power at different times: the United States has won four World Cups, Germany two, and Norway, Japan and Spain one each. Smaller nations win by being organized and clutch in knockout games.
 
-Salma Paralluelo: Spanish forward and former track athlete who won the 2023 World Cup Young Player award.
+Example: Canada won Olympic gold at the Tokyo Games on August 6, 2021. In the semi-final, **Jessie Fleming** scored a penalty to beat the United States 1-0, Canada's first win over the Americans in 20 years. In the final against Sweden, Stina Blackstenius scored first, and Fleming equalized from the spot. After 1-1 through extra time, goalkeeper Stephanie Labbé made saves in the shootout and Julia Grosso scored the winning kick for a 3-2 win. Sinclair, then 38, finally had the gold medal after bronzes in 2012 and 2016.
 
-Patri Guijarro: Spanish holding midfielder at Barcelona.
+## Watch out for
 
-Irene Paredes: Spanish centre-back and World Cup winner.
-
-Caroline Graham Hansen: Norwegian winger at Barcelona and one of the best dribblers in the women's game.
-
-Ada Hegerberg: Norwegian striker and the first women's Ballon d'Or winner (2018), Lyon's record scorer.
-
-Kadidiatou Diani: French winger known for speed and goals.
-
-Wendie Renard: French centre-back and long-time Lyon captain with eight Champions League titles.
-
-Marie-Antoinette Katoto: French striker and one of PSG's all-time top scorers.
-
-Grace Geyoro: French midfielder who became the world's most expensive women's player when joining London City Lionesses in 2025.
-
-Lea Schüller: German striker at Bayern Munich.
-
-Giulia Gwinn: German right-back and captain.
-
-Lena Oberdorf: German defensive midfielder, the 2019 World Cup's best young player.
-
-Melchie Dumornay: Haitian attacking midfielder at Lyon, one of the game's brightest young talents.
-
-## More to know
-
-Tabitha Chawinga: Malawian striker who won the 2024 NWSL MVP and Golden Boot.
-
-Khadija Shaw: Jamaican striker known as "Bunny," Man City's prolific scorer and multiple WSL Golden Boot winner.
-
-Marta: Brazilian forward, six-time FIFA World Player of the Year, and the top scorer in World Cup history.
-
-Vivianne Miedema: Dutch striker, the Netherlands' all-time top scorer.
-
-Lieke Martens: Dutch winger who was Player of the Tournament at the Netherlands' 2017 Euro win.
-
-Fridolina Rolfö: Swedish forward who scored the winning goal in Barcelona's 2023 Champions League final comeback.
-
-Stina Blackstenius: Swedish striker who scored the winner in Arsenal's 2025 Champions League final.
-
-Yui Hasegawa: Japanese midfielder known for intelligence and passing.
-
-Jessie Fleming: Canadian midfielder who scored key penalties in Canada's Olympic gold run at Tokyo 2020.
-
-Kadeisha Buchanan: Canadian centre-back with multiple Champions League titles at Lyon.
-
-Vanessa Gilles: Canadian centre-back who has played for Lyon.
-
-Ashley Lawrence: Canadian full-back and Olympic champion.
-
-Kailen Sheridan: Canadian goalkeeper and NWSL Goalkeeper of the Year.
-
-Adriana Leon: Canadian forward and Olympic champion.
-
-Christine Sinclair: Canadian icon and the all-time leading international goalscorer in men's or women's football (190 goals). Olympic gold medalist in 2021.
-
-Pelé: Brazilian forward and the only player to win three World Cups (1958, 1962, 1970). Santos legend and football's first global superstar.
+Sinclair's 190 goals are the international record, not a club record, and Marta's 17 are the Women's World Cup record. Since the 2026 tournament, Kylian Mbappé holds the men's World Cup record with 22. Records are kept separately for men's and women's football, for clubs and countries. Always check which competition a "record" refers to.
 
 ## Questions
 
 Type: short
-Q: Creative US midfielder who scored in the 2019 World Cup final. Which player or legend is this?
-A: Rose Lavelle
-Choices: Christian Pulisic ; Rivaldo
+Q: How many international goals did Christine Sinclair score for Canada?
+A: 190
+Also: one hundred and ninety
+Choices: 123 ; 159 ; 211
+Why: It is the most by any player, man or woman.
 
 Type: short
-Q: US forward who won the 2019 World Cup Golden Ball and Ballon d'Or, and a high-profile activist. Which player or legend is this?
-A: Megan Rapinoe
-Choices: Darwin Núñez ; Ronaldinho
+Q: Who scored Canada's penalty in the Tokyo 2020 Olympic semi-final against the United States?
+A: Jessie Fleming
+Also: Fleming
+Choices: Christine Sinclair ; Julia Grosso ; Janine Beckie
+Why: Canada won 1-0, then beat Sweden in the final.
 
 Type: short
-Q: Spanish centre-back and World Cup winner. Which player or legend is this?
-A: Irene Paredes
-Choices: Paulo Dybala ; Karim Benzema
+Q: Who scored the winning shootout kick for Canada in the Tokyo 2020 final?
+A: Julia Grosso
+Also: Grosso
+Choices: Jessie Fleming ; Ashley Lawrence ; Adriana Leon
+Why: Canada won the shootout 3-2 after a 1-1 draw with Sweden.
 
 Type: short
-Q: French winger known for speed and goals. Which player or legend is this?
-A: Kadidiatou Diani
-Choices: Diogo Costa ; Jeremie Frimpong
+Q: How many Women's World Cup goals has Marta scored?
+A: 17
+Also: seventeen
+Choices: 14 ; 16 ; 22
+Why: It is the record for the Women's World Cup.
 
 Type: short
-Q: German striker at Bayern Munich. Which player or legend is this?
-A: Lea Schüller
-Choices: Kyle Walker ; Park Ji-sung
+Q: Who is the only player to win three men's World Cups?
+A: Pelé
+Also: Pele
+Choices: Cafu ; Ronaldo Nazário ; Diego Maradona
+Why: He won in 1958, 1962 and 1970.
 
 Type: short
-Q: Haitian attacking midfielder at Lyon, one of the game's brightest young talents. Which player or legend is this?
-A: Melchie Dumornay
-Choices: Stanislav Lobotka ; Alfredo Di Stéfano
-
-Type: short
-Q: Brazilian forward, six-time FIFA World Player of the Year, and the top scorer in World Cup history. Which player or legend is this?
-A: Marta
-Choices: Steven Gerrard ; Thomas Tuchel
-
-Type: short
-Q: Swedish striker who scored the winner in Arsenal's 2025 Champions League final. Which player or legend is this?
-A: Stina Blackstenius
-Choices: Frank Rijkaard ; Arjen Robben
-
-Type: short
-Q: Canadian centre-back with multiple Champions League titles at Lyon. Which player or legend is this?
-A: Kadeisha Buchanan
-Choices: Alex Ferguson ; Harry Kane
-
-Type: short
-Q: Canadian goalkeeper and NWSL Goalkeeper of the Year. Which player or legend is this?
-A: Kailen Sheridan
-Choices: Nico Williams ; Ada Hegerberg
+Q: Which club did Naomi Girma join in January 2025?
+A: Chelsea
+Also: Chelsea Women
+Choices: Arsenal ; Barcelona ; Lyon
+Why: It was the first women's transfer reported above US$1 million.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Rose Lavelle, Naomi Girma, Alex Morgan, Megan Rapinoe).
-Model: Rose Lavelle: Creative US midfielder who scored in the 2019 World Cup final. Naomi Girma: US centre-back who became the first $1M transfer in women's football when joining Chelsea in 2025. Alex Morgan: US striker, two-time World Cup winner and global icon of the women's game, retired in 2024.
-
-Type: explain
-Q: Compare Rose Lavelle and Naomi Girma. What is each one, and what is the key difference between them?
-Model: Rose Lavelle: Creative US midfielder who scored in the 2019 World Cup final. Naomi Girma: US centre-back who became the first $1M transfer in women's football when joining Chelsea in 2025.
-
-Type: explain
-Q: Compare Alex Morgan and Megan Rapinoe. What is each one, and what is the key difference between them?
-Model: Alex Morgan: US striker, two-time World Cup winner and global icon of the women's game, retired in 2024. Megan Rapinoe: US forward who won the 2019 World Cup Golden Ball and Ballon d'Or, and a high-profile activist.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Ada Hegerberg ; Rose Lavelle ; Salma Paralluelo ; Alex Morgan ; Naomi Girma
-Why: Ada Hegerberg: 2018. Rose Lavelle: 2019. Salma Paralluelo: 2023. Alex Morgan: 2024. Naomi Girma: 2025.
+Q: Why was Canada's 2021 semi-final win over the United States such a big moment?
+Model: The United States had dominated the rivalry, and Canada had not beaten them in 20 years, including a painful semi-final loss at the 2012 Olympics. Winning 1-0 put Canada into its first Olympic final. It showed the team could beat the world's strongest program when it mattered.
+Why: Context turns a single result into a turning point.

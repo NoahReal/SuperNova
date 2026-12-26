@@ -1,101 +1,82 @@
 ---
 id: extra-depth-ii-4
-title: CRISPR, Genome sequencing and Human genome
+title: CRISPR, genome sequencing, cloning, stem cells and immunity
 unit: extra-depth-ii
 visuals: photo:Whole genome sequencing | links
 builds_on: extra-depth-ii-3
+sources: Dolly (sheep), Wikipedia => https://en.wikipedia.org/wiki/Dolly_(sheep) ;; Exagamglogene autotemcel, Wikipedia => https://en.wikipedia.org/wiki/Exagamglogene_autotemcel ;; Human Genome Project, Wikipedia => https://en.wikipedia.org/wiki/Human_Genome_Project ;; Stem cell, Wikipedia => https://en.wikipedia.org/wiki/Stem_cell
 ---
 
 ## Why it matters
 
-In this lesson: CRISPR, Genome sequencing, Human genome, Cloning, Stem cells, Innate immunity, Adaptive immunity and T cells.
+In this lesson: CRISPR, Genome sequencing, Human genome, Cloning, Stem cells and Innate and adaptive immunity.
+
+In one generation, biology went from reading a few genes to reading whole genomes in a day and editing them with precision. These tools are now in clinics: the first CRISPR treatment for sickle cell disease was approved in 2023. Understanding them also means understanding the cells and defences they work on.
 
 ## The basic idea
 
-What is CRISPR? A gene-editing tool using guided Cas9 cuts.
+**CRISPR** is a gene-editing tool. A guide RNA leads the Cas9 enzyme to a matching DNA sequence, where Cas9 cuts both strands; the cell's repair then disables or rewrites the gene.
 
-What is genome sequencing? Reading the full DNA sequence.
+**Genome sequencing** means reading the full DNA sequence of an organism. The **human genome** has about 3 billion base pairs and roughly 20,000 protein-coding genes. The Human Genome Project took 13 years and about US$3 billion to finish a draft in 2003; today a genome can be read in a day or two for a few hundred dollars.
 
-How many base pairs in the human genome? About 3 billion.
+**Cloning** makes a genetically identical copy. **Stem cells** can self-renew and become other cell types, which makes them central to both cloning and new therapies.
 
-What is cloning? Making a genetically identical copy.
-
-What are stem cells? Cells that can become other cell types.
-
-What is innate immunity? Rapid non-specific defence.
-
-What is adaptive immunity? Specific defence with memory.
-
-What do T cells do? Kill infected cells and coordinate responses.
+The body's defences come in two layers. **Innate immunity** is a rapid, non-specific defence. **Adaptive immunity** is specific and has memory. Its **T cells** kill infected cells (cytotoxic T cells) and coordinate the response (helper T cells).
 
 ## How it works
 
-Genome sequencing: Cost fell.
+Example: Dolly the sheep. In 1996, at the Roslin Institute in Scotland, Ian Wilmut and Keith Campbell took the nucleus from an udder cell of a six-year-old sheep and put it into an egg cell whose own nucleus had been removed. The egg developed into an embryo, which a surrogate ewe carried to term. Dolly, born on July 5, 1996, was the first mammal cloned from an adult body cell. It took 277 attempts to get one lamb. Dolly showed that a specialized adult cell still holds all the instructions needed to build a whole animal; the egg's cytoplasm can reset it, in effect, to a stem-cell-like state.
 
-Human genome: Project completed.
-
-Innate immunity: Skin, phagocytes.
-
-Adaptive immunity: B and T cells.
+CRISPR therapy takes a different route. In Casgevy, approved in the UK and US in late 2023, doctors remove a patient's own blood stem cells, use CRISPR to switch off a gene that normally silences fetal haemoglobin, and return the edited cells. Fetal haemoglobin doesn't sickle, so symptoms ease.
 
 ## Watch out for
 
-Human genome: 3 million.
+A clone is a genetic copy, not an identical twin in every way. Dolly's surrogate mother, her environment and random events in development all shaped her, and cloned animals often differ in markings and behaviour from their donor.
 
 ## Questions
 
-Type: recall
-Q: What is CRISPR?
-A: A gene-editing tool using guided Cas9 cuts.
-Choices: Heritable changes in gene expression without altering DNA. ; Genes close on a chromosome inherited together.
+Type: short
+Q: In CRISPR-Cas9, which part does the cutting?
+A: The Cas9 enzyme
+Also: Cas9
+Choices: The guide RNA ; A ribosome ; DNA polymerase
+Why: The guide RNA finds the target; Cas9 cuts it.
 
 Type: short
-Q: What is genome sequencing?
-A: Reading the full DNA sequence.
-Choices: Specific defence with memory. ; AUG.
-Why: Cost fell.
+Q: About how many base pairs are in the human genome?
+A: About 3 billion
+Also: 3 billion
+Choices: About 20,000 ; About 3 million ; About 46
+Why: Those base pairs hold roughly 20,000 protein-coding genes.
 
 Type: short
-Q: How many base pairs in the human genome?
-A: About 3 billion.
-Choices: A molecule triggering an immune response. ; A change of a single base.
-Why: Project completed. 3 million.
+Q: When was Dolly the sheep born?
+A: 1996
+Choices: 1953 ; 1978 ; 2003
+Why: She was born on July 5, 1996, at the Roslin Institute in Scotland.
 
 Type: short
-Q: What is cloning?
-A: Making a genetically identical copy.
-Choices: Making RNA from a DNA template. ; Genetic instructions.
-
-Type: recall
-Q: What are stem cells?
-A: Cells that can become other cell types.
-Choices: A with T and C with G. ; Heritable changes in gene expression without altering DNA.
+Q: What did Dolly's cloning show about adult body cells?
+A: They still hold all the instructions to build a whole animal
+Also: adult nuclei can be reprogrammed
+Choices: They lose most of their DNA ; They can't divide at all ; They are identical to sperm cells
+Why: An udder cell's nucleus produced a complete sheep.
 
 Type: short
-Q: What is innate immunity?
-A: Rapid non-specific defence.
-Choices: Separates DNA fragments by size. ; They enable faster responses on re-exposure.
-Why: Skin, phagocytes.
+Q: What does the CRISPR therapy Casgevy do for sickle cell disease?
+A: Edits blood stem cells so they make fetal haemoglobin
+Also: turns on fetal haemoglobin
+Choices: Replaces all red blood cells with donor blood ; Kills the malaria parasite ; Removes the spleen
+Why: Fetal haemoglobin doesn't sickle, so symptoms ease.
 
 Type: short
-Q: What is adaptive immunity?
-A: Specific defence with memory.
-Choices: An overreaction to a harmless antigen. ; Probabilities of offspring genotypes.
-Why: B and T cells.
-
-Type: short
-Q: What do T cells do?
-A: Kill infected cells and coordinate responses.
-Choices: Control which genes are turned on. ; Single-stranded with uracil and ribose.
+Q: What do helper T cells do?
+A: Coordinate the immune response
+Also: activate other immune cells
+Choices: Make antibodies directly ; Carry oxygen ; Kill infected cells
+Why: Cytotoxic T cells do the killing; helper T cells direct the response.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (CRISPR, Genome sequencing, Human genome, Cloning).
-Model: What is CRISPR? A gene-editing tool using guided Cas9 cuts. What is genome sequencing? Reading the full DNA sequence. How many base pairs in the human genome? About 3 billion.
-
-Type: explain
-Q: Compare CRISPR and Genome sequencing. What is each one, and what is the key difference between them?
-Model: What is CRISPR? A gene-editing tool using guided Cas9 cuts. What is genome sequencing? Reading the full DNA sequence.
-
-Type: explain
-Q: Compare Human genome and Cloning. What is each one, and what is the key difference between them?
-Model: How many base pairs in the human genome? About 3 billion. What is cloning? Making a genetically identical copy.
+Q: Why are stem cells so important for both cloning and new medical treatments?
+Model: Stem cells can keep dividing and can turn into many specialized cell types. In cloning, the egg resets an adult nucleus to a stem-cell-like state so it can build a whole body. In medicine, stem cells can be edited or grown to replace damaged tissue, as with the blood stem cells edited in CRISPR therapy for sickle cell disease.
+Why: Self-renewal plus flexibility is what makes them useful.
