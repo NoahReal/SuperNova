@@ -1,117 +1,86 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Correlation vs causation, Replication crisis and Ethics
+title: Exam review: causation, replication, ethics, measurement, placebo, memory and mental health
 unit: tier-3-pre-exam-readines
 visuals: cmap:Correlation vs causation ; Replication crisis ; Ethics ; Reliability vs validity ; Placebo effect ; Memory reconstruction ; Mental health basics | links
 photo_from: pre-course-psychology/tier-3-pre-exam-readines-1
+sources: Correlation does not imply causation, Wikipedia => https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation ;; Lancet MMR autism fraud, Wikipedia => https://en.wikipedia.org/wiki/Lancet_MMR_autism_fraud ;; Informed consent, Wikipedia => https://en.wikipedia.org/wiki/Informed_consent ;; DSM-5, Wikipedia => https://en.wikipedia.org/wiki/DSM-5
 ---
 
 ## Why it matters
 
-In this lesson: Correlation vs causation, Replication crisis, Ethics, Reliability vs validity, Placebo effect, Memory reconstruction and Mental health basics.
+In this lesson: correlation versus causation, the replication crisis, ethics, reliability versus validity, the placebo effect, memory reconstruction and mental health basics.
 
-Appears on almost every exam. Explains modern emphasis on pre-registration.
+These seven ideas appear on almost every psychology exam, and they are the tools for judging any claim about the mind. Master them and you can explain why a study's conclusion does or does not follow.
 
 ## The basic idea
 
-A study finds ice cream sales and drownings rise together. What is going on? A third factor, hot weather, drives both; it is correlation not causation.
+**Correlation is not causation.** If ice cream sales and drownings rise together, a third factor, hot weather, drives both. Only experiments with random assignment can show cause.
 
-What is the replication crisis? Many published findings fail to reproduce when repeated.
+The **replication crisis** is the finding that many published results do not reproduce when repeated. It led to larger samples and **preregistration**, publicly stating a study's plan before collecting data.
 
-What is informed consent? Participants agree to take part knowing the risks and purpose, with the right to withdraw.
+**Ethics** in research require **informed consent**: people agree knowing the purpose and risks, and can withdraw at any time. Debriefing afterward is also required, but it never replaces consent.
 
-What is the difference between reliability and validity? Reliability is consistency; validity is measuring what you intend.
+**Reliability** is consistency; **validity** is measuring what you intend. A test can be reliable without being valid.
 
-What is the placebo effect? Improvement due to expectation rather than the active treatment.
+The **placebo effect** is improvement from expectation rather than the active treatment. It produces real changes in reported symptoms, which is why trials need placebo control groups.
 
-Why is eyewitness memory fallible? Memory is rebuilt at recall and can be altered by suggestion.
+**Memory is reconstructed** at each recall, so suggestion can alter it. Vivid, confident memories can still be wrong.
 
-How do psychologists define a disorder? Patterns of thought or behaviour that cause distress or impair functioning.
+A psychological **disorder** is generally defined as a pattern of thought, feeling or behaviour that causes significant distress or impairs daily functioning. Unusual is not the same as disordered.
 
 ## How it works
 
-Correlation vs causation: Appears on almost every exam.
-
-Replication crisis: Explains modern emphasis on pre-registration.
-
-Ethics: Research ethics questions are common.
-
-Reliability vs validity: Core measurement concept.
-
-Placebo effect: Explains why trials use control groups.
-
-Memory reconstruction: Links to law and misinformation.
-
-Mental health basics: Clinical units use diagnostic manuals with criteria.
+Example: In 1998, Andrew Wakefield and colleagues published a paper in The Lancet on 12 children, suggesting a link between the MMR vaccine and autism. The study was tiny and had no control group, large studies involving hundreds of thousands of children found no link, and investigations found that data had been misrepresented and children had undergone invasive tests without proper ethical approval. The Lancet fully retracted the paper in 2010, and Wakefield was struck off the UK medical register. One study failed on causation, replication and ethics all at once, and vaccination rates fell as a result.
 
 ## Watch out for
 
-Correlation vs causation: Claiming one causes the other.
-
-Replication crisis: Concluding psychology is all false.
-
-Ethics: Thinking debriefing replaces consent.
-
-Reliability vs validity: A reliable test is always valid.
-
-Placebo effect: Dismissing it as imaginary.
-
-Memory reconstruction: Assuming vivid memory is accurate.
-
-Mental health basics: Treating unusual as disordered.
+Debriefing does not replace informed consent. Researchers sometimes use mild deception, but ethics boards must approve it in advance, participants still consent to take part, and they must be told the truth afterward. And a test that gives consistent scores is not automatically valid.
 
 ## Questions
 
-Type: recall
-Q: A study finds ice cream sales and drownings rise together. What is going on?
-A: A third factor, hot weather, drives both, it is correlation not causation.
-Choices: Memory is rebuilt at recall and can be altered by suggestion. ; Participants agree to take part knowing the risks and purpose, with the right to withdraw.
-Why: Appears on almost every exam. Claiming one causes the other.
+Type: short
+Q: A study finds ice cream sales and drownings rise together. What is the best explanation?
+A: Hot weather drives both
+Also: a third variable ; hot weather
+Choices: Ice cream causes drowning ; Drowning causes ice cream sales ; The data must be fake
+Why: Correlation alone cannot show cause; a third factor explains this one.
 
-Type: recall
-Q: What is the replication crisis?
-A: Many published findings fail to reproduce when repeated.
-Choices: Participants agree to take part knowing the risks and purpose, with the right to withdraw. ; Memory is rebuilt at recall and can be altered by suggestion.
-Why: Explains modern emphasis on pre-registration. Concluding psychology is all false.
+Type: short
+Q: What is preregistration?
+A: Publicly stating a study's hypothesis and plan before collecting data
+Also: registering the plan in advance
+Choices: Signing up participants early ; Publishing results before peer review ; Repeating a study twice
+Why: It prevents results being shaped after the fact.
 
-Type: recall
-Q: What is informed consent?
-A: Participants agree to take part knowing the risks and purpose, with the right to withdraw.
-Choices: Improvement due to expectation rather than the active treatment. ; Memory is rebuilt at recall and can be altered by suggestion.
-Why: Research ethics questions are common. Thinking debriefing replaces consent.
+Type: short
+Q: Does debriefing after a study replace informed consent?
+A: No
+Choices: Yes, always ; Yes, if the study was short ; Only for adults
+Why: Consent must come first; debriefing explains the study afterward.
 
-Type: recall
-Q: What is the difference between reliability and validity?
-A: Reliability is consistency, validity is measuring what you intend.
-Choices: Participants agree to take part knowing the risks and purpose, with the right to withdraw. ; Memory is rebuilt at recall and can be altered by suggestion.
-Why: Core measurement concept. A reliable test is always valid.
+Type: short
+Q: How many children were in Wakefield's 1998 MMR paper?
+A: 12
+Also: twelve
+Choices: 1,200 ; 120 ; 12,000
+Why: The tiny, uncontrolled study was retracted by The Lancet in 2010.
 
-Type: recall
-Q: What is the placebo effect?
-A: Improvement due to expectation rather than the active treatment.
-Choices: Many published findings fail to reproduce when repeated. ; Memory is rebuilt at recall and can be altered by suggestion.
-Why: Explains why trials use control groups. Dismissing it as imaginary.
+Type: short
+Q: Why do drug trials need a placebo group?
+A: Expectation alone can improve symptoms
+Also: to control for the placebo effect
+Choices: Placebos cure most diseases ; To make the trial cheaper ; Because real drugs have no effect
+Why: Without one, a drug might look effective only because people expect it to work.
 
-Type: recall
-Q: Why is eyewitness memory fallible?
-A: Memory is rebuilt at recall and can be altered by suggestion.
-Choices: A third factor, hot weather, drives both, it is correlation not causation. ; Patterns of thought or behaviour that cause distress or impair functioning.
-Why: Links to law and misinformation. Assuming vivid memory is accurate.
-
-Type: recall
-Q: How do psychologists define a disorder?
-A: Patterns of thought or behaviour that cause distress or impair functioning.
-Choices: Improvement due to expectation rather than the active treatment. ; Reliability is consistency, validity is measuring what you intend.
-Why: Clinical units use diagnostic manuals with criteria. Treating unusual as disordered.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Correlation vs causation, Replication crisis, Ethics, Reliability vs validity).
-Model: A study finds ice cream sales and drownings rise together. What is going on? A third factor, hot weather, drives both, it is correlation not causation. What is the replication crisis? Many published findings fail to reproduce when repeated. What is informed consent? Participants agree to take part knowing the risks and purpose, with the right to withdraw.
+Type: short
+Q: What generally defines a psychological disorder?
+A: Patterns that cause significant distress or impair functioning
+Also: distress or impairment
+Choices: Any unusual behaviour ; Having one bad week ; Disagreeing with others
+Why: Unusual is not the same as disordered.
 
 Type: explain
-Q: Compare Correlation vs causation and Replication crisis. What is each one, and what is the key difference between them?
-Model: A study finds ice cream sales and drownings rise together. What is going on? A third factor, hot weather, drives both, it is correlation not causation. What is the replication crisis? Many published findings fail to reproduce when repeated.
-
-Type: explain
-Q: Compare Ethics and Reliability vs validity. What is each one, and what is the key difference between them?
-Model: What is informed consent? Participants agree to take part knowing the risks and purpose, with the right to withdraw. What is the difference between reliability and validity? Reliability is consistency, validity is measuring what you intend.
+Q: Why can a confident eyewitness still be wrong?
+Model: Memory is rebuilt each time it is recalled, using fragments of the event plus expectations and later information. Leading questions, news reports or talking with other witnesses can add details that feel just as real as the original. Repeated retelling can even increase confidence while accuracy stays the same or falls.
+Why: Confidence and accuracy are only loosely linked.

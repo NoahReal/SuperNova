@@ -1,93 +1,79 @@
 ---
 id: logistics-1
-title: Tooth-to-tail, Supply lines and Railheads and ports
+title: Supply lines, ports and the tooth-to-tail ratio
 unit: logistics
 visuals: photo:Port | links
 photo_from: military-logistics-basing/logistics-1
+sources: Battle of the Scheldt, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_the_Scheldt ;; Tooth-to-tail ratio, Wikipedia => https://en.wikipedia.org/wiki/Tooth-to-tail_ratio ;; Military logistics, Wikipedia => https://en.wikipedia.org/wiki/Military_logistics ;; Berlin Blockade, Wikipedia => https://en.wikipedia.org/wiki/Berlin_Blockade
 ---
 
 ## Why it matters
 
-In this lesson: Tooth-to-tail, Supply lines, Railheads and ports, Strategic airlift and Ammunition consumption.
+In this lesson: the tooth-to-tail ratio, supply lines, railheads and ports, strategic airlift, and ammunition consumption.
 
-Armies march on their stomachs: the supply lines, bases and chokepoints that decide wars.
+Armies win battles, but supply decides how far and how long they can fight. Many famous offensives stopped not because the enemy was stronger but because the trucks, trains and ships could not keep up. Understanding logistics explains why ports, railways and factories are so often the real objectives of war.
 
 ## The basic idea
 
-What is the tooth-to-tail ratio? It is the number of support personnel needed per frontline combatant, often many times higher.
+The **tooth-to-tail ratio** compares combat troops (the "teeth") to support troops (the "tail"): drivers, mechanics, cooks, medics, clerks. In modern armies the tail is usually much larger than the teeth, because tanks, aircraft and artillery need constant fuel, ammunition and repair.
 
-Why do advancing armies lose strength as they go deeper? Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo.
+**Supply lines** get weaker the longer they stretch. Every extra kilometre needs more trucks, more drivers and more guards, and trucks burn part of their own cargo in fuel. That is why advances slow down the farther they go.
 
-Why do offensives often halt at rail or port limits? Rail and ports move bulk supplies far more efficiently than trucks.
-
-Why is airlift limited for large operations? Aircraft carry tiny fractions of the tonnage ships do.
-
-Why do modern wars strain ammunition stocks? Peacetime inventories assume short wars while intensive artillery use burns thousands of shells daily.
+**Railheads and ports** move bulk supplies far more efficiently than trucks. One freight train or one cargo ship can carry what hundreds of trucks carry, so offensives often pause when they outrun the nearest working railhead or harbour. **Strategic airlift** moves urgent troops and gear quickly, but planes carry only a small fraction of what ships do. **Ammunition consumption** in intense fighting can exceed what factories produce, because peacetime stockpiles and production lines are sized for short wars.
 
 ## How it works
 
-Tooth-to-tail: Combat units need fuel, ammunition, food and repair that require large logistics forces.
-
-Supply lines: Fuel for supply trucks eats into what reaches the front.
-
-Railheads and ports: Capturing them extends the effective range of supply.
-
-Strategic airlift: Sea lift moves heavy equipment cheaply but slowly.
-
-Ammunition consumption: Industrial capacity cannot ramp quickly because production lines and materials take time.
+Example: Antwerp and the Battle of the Scheldt, 1944. After breaking out of Normandy, Allied armies raced across France so fast that most supplies still had to come by truck from the Normandy beaches and Cherbourg, hundreds of kilometres behind. British troops captured Antwerp, one of Europe's largest ports, almost intact on September 4, 1944. But the port sits about 80 kilometres up the Scheldt estuary, and German forces still held its banks, so no ship could reach it. The First Canadian Army was given the job of clearing them. In five weeks of fighting through flooded polders in October and November, Canada suffered about 6,400 casualties. Minesweepers then cleared the channel, and the first Allied convoy reached Antwerp on November 28, 1944. With a major port working, the Allied supply crisis eased.
 
 ## Watch out for
 
-Tooth-to-tail: Adding firepower increases support demand, limiting speed and reach.
-
-Supply lines: Armies stall unless they seize ports or railheads.
-
-Railheads and ports: Rail gauges and damage slow advance (Germans in Russia).
-
-Strategic airlift: Ports and escorts become targets, so reliance on sea lift is risky.
-
-Ammunition consumption: Stockpiling is costly, so states underinvest until a crisis.
+Airlift is not a substitute for sealift in a big war. The Berlin Airlift of 1948 and 1949 moved about 2.3 million tonnes over 15 months, an extraordinary feat, but a handful of large cargo ships can carry in days what the airlift took weeks to fly. Planes are for speed; ships and trains are for volume.
 
 ## Questions
 
-Type: recall
-Q: What is the tooth-to-tail ratio?
-A: It is the number of support personnel needed per frontline combatant, often many times higher.
-Choices: Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo. ; Rail and ports move bulk supplies far more efficiently than trucks.
-Why: Combat units need fuel, ammunition, food and repair that require large logistics forces. Adding firepower increases support demand, limiting speed and reach.
+Type: short
+Q: What does the tooth-to-tail ratio compare?
+A: Combat troops to support troops
+Also: fighters to support personnel
+Choices: Tanks to aircraft ; Officers to soldiers ; Weapons to ammunition
+Why: Modern armies need many support troops for each combat soldier.
 
-Type: recall
-Q: Why do advancing armies lose strength as they go deeper?
-A: Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo.
-Choices: It is the number of support personnel needed per frontline combatant, often many times higher. ; Peacetime inventories assume short wars while intensive artillery use burns thousands of shells daily.
-Why: Fuel for supply trucks eats into what reaches the front. Armies stall unless they seize ports or railheads.
+Type: short
+Q: Why do advancing armies lose strength the farther they go?
+A: Supply lines get longer and harder to maintain
+Also: longer supply lines ; supplies cannot keep up
+Choices: Soldiers forget their training ; Maps become inaccurate ; Weapons wear out instantly
+Why: Each extra kilometre needs more vehicles, fuel and guards.
 
-Type: recall
-Q: Why do offensives often halt at rail or port limits?
-A: Rail and ports move bulk supplies far more efficiently than trucks.
-Choices: Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo. ; Peacetime inventories assume short wars while intensive artillery use burns thousands of shells daily.
-Why: Capturing them extends the effective range of supply. Rail gauges and damage slow advance (Germans in Russia).
+Type: short
+Q: Why do offensives often pause at railheads and ports?
+A: Rail and ships move bulk supplies far more efficiently than trucks
+Also: rail and sea carry much more
+Choices: Soldiers need rest at stations ; Ports are easy to defend ; Trains are faster than planes
+Why: Beyond a working railhead or port, supply depends on slow, costly trucking.
 
-Type: recall
+Type: short
+Q: Which army cleared the Scheldt estuary to open Antwerp in 1944?
+A: The First Canadian Army
+Also: Canadian Army ; Canadians
+Choices: The US Third Army ; The British Eighth Army ; The Free French Army
+Why: Canadians fought through flooded ground in October and November 1944.
+
+Type: short
+Q: When did the first Allied convoy reach Antwerp?
+A: November 28, 1944
+Also: 28 November 1944 ; late November 1944
+Choices: June 6, 1944 ; September 4, 1944 ; May 8, 1945
+Why: The port was captured in September but blocked until the estuary was cleared.
+
+Type: short
 Q: Why is airlift limited for large operations?
-A: Aircraft carry tiny fractions of the tonnage ships do.
-Choices: Rail and ports move bulk supplies far more efficiently than trucks. ; It is the number of support personnel needed per frontline combatant, often many times higher.
-Why: Sea lift moves heavy equipment cheaply but slowly. Ports and escorts become targets, so reliance on sea lift is risky.
-
-Type: recall
-Q: Why do modern wars strain ammunition stocks?
-A: Peacetime inventories assume short wars while intensive artillery use burns thousands of shells daily.
-Choices: Aircraft carry tiny fractions of the tonnage ships do. ; It is the number of support personnel needed per frontline combatant, often many times higher.
-Why: Industrial capacity cannot ramp quickly because production lines and materials take time. Stockpiling is costly, so states underinvest until a crisis.
+A: Planes carry a small fraction of what ships carry
+Also: aircraft carry far less tonnage
+Choices: Planes cannot fly at night ; Airlift is slower than sealift ; Planes cannot carry troops
+Why: Airlift is fast but cannot match sealift's volume.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Tooth-to-tail, Supply lines, Railheads and ports, Strategic airlift).
-Model: What is the tooth-to-tail ratio? It is the number of support personnel needed per frontline combatant, often many times higher. Why do advancing armies lose strength as they go deeper? Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo. Why do offensives often halt at rail or port limits? Rail and ports move bulk supplies far more efficiently than trucks.
-
-Type: explain
-Q: Compare Tooth-to-tail and Supply lines. What is each one, and what is the key difference between them?
-Model: What is the tooth-to-tail ratio? It is the number of support personnel needed per frontline combatant, often many times higher. Why do advancing armies lose strength as they go deeper? Longer supply routes need more vehicles and guards, and each truck consumes part of its own cargo.
-
-Type: explain
-Q: Compare Railheads and ports and Strategic airlift. What is each one, and what is the key difference between them?
-Model: Why do offensives often halt at rail or port limits? Rail and ports move bulk supplies far more efficiently than trucks. Why is airlift limited for large operations? Aircraft carry tiny fractions of the tonnage ships do.
+Q: Why was capturing Antwerp useless to the Allies until the Scheldt was cleared?
+Model: A port only helps if ships can reach it. Antwerp lies far up the Scheldt estuary, and German forces holding its banks and the mines in the channel blocked all shipping. Until Canadian troops cleared the banks and minesweepers cleared the channel, the Allies still had to truck supplies hundreds of kilometres from Normandy.
+Why: In logistics, access to a port matters as much as owning it.

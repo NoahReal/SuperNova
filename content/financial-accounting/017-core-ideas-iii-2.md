@@ -5,7 +5,7 @@ unit: core-ideas-iii
 visuals: photo:Inventory | links
 builds_on: core-ideas-iii-1
 photo_from: pre-course-accounting/core-ideas-iii-2
-sources: Cost of goods sold, Wikipedia => https://en.wikipedia.org/wiki/Cost_of_goods_sold ;; Product cost, Wikipedia => https://en.wikipedia.org/wiki/Product_cost ;; Current liability, Wikipedia => https://en.wikipedia.org/wiki/Current_liability ;; Depreciation, Wikipedia => https://en.wikipedia.org/wiki/Depreciation
+sources: Cost of goods sold, Wikipedia => https://en.wikipedia.org/wiki/Cost_of_goods_sold ;; Manufacturing cost, Wikipedia => https://en.wikipedia.org/wiki/Manufacturing_cost ;; Current liability, Wikipedia => https://en.wikipedia.org/wiki/Current_liability ;; Depreciation, Wikipedia => https://en.wikipedia.org/wiki/Depreciation
 ---
 
 ## Why it matters

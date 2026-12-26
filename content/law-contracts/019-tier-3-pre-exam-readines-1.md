@@ -1,80 +1,86 @@
 ---
 id: tier-3-pre-exam-readines-1
-title: Misrepresentation, Exclusion clauses and Duty of care
+title: Exam readiness: misrepresentation, exclusion clauses, duty of care and mitigation
 unit: tier-3-pre-exam-readines
 visuals: cmap:Misrepresentation ; Exclusion clauses ; Duty of care ; Mitigation | links
 photo_from: pre-course-business-law/tier-3-pre-exam-readines-1
+sources: Queen v Cognos Inc, Wikipedia => https://en.wikipedia.org/wiki/Queen_v_Cognos_Inc ;; Misrepresentation, Wikipedia => https://en.wikipedia.org/wiki/Misrepresentation ;; Anns v Merton London Borough Council, Wikipedia => https://en.wikipedia.org/wiki/Anns_v_Merton_LBC ;; Mitigation (law), Wikipedia => https://en.wikipedia.org/wiki/Mitigation_(law)
 ---
 
 ## Why it matters
 
-In this lesson: Misrepresentation, Exclusion clauses, Duty of care and Mitigation.
+In this lesson: misrepresentation, exclusion clauses, duty of care and mitigation.
 
-Exam fact patterns test the distinction. Standard form contracts are common problems.
+These four topics show up in almost every business law exam fact pattern because they turn on careful classification. A statement can be a term or a misrepresentation, a clause can be signed but unenforceable, and a defendant can owe a duty to some people but not others.
 
 ## The basic idea
 
-How does misrepresentation differ from a term of the contract? A pre-contract statement inducing agreement, with remedies like rescission, versus a promise forming part of the contract.
+Each topic has a two-step test that exam answers must work through.
 
-Can a party always rely on an exclusion clause? No: it must be properly incorporated and not unconscionable or against public policy.
+A **misrepresentation** is a false statement of fact, made before the contract, that induces the other party to agree. It is not a term of the contract, which is a promise forming part of the deal. The difference matters for remedies: misrepresentation mainly gives **rescission**, undoing the contract, plus damages if it was negligent or fraudulent, while breach of a term gives contract damages. Opinions and sales puffery, like "the best pizza in town", are not misrepresentations.
 
-How is a duty of care found? By proximity and foreseeable harm, subject to policy limits.
-
-What must a plaintiff do after a breach? Take reasonable steps to reduce loss.
+An **exclusion clause** cannot always be relied on. It must be properly incorporated, with reasonable notice, and it must cover the loss. Even then, a Canadian court will refuse to enforce it if it is unconscionable or if public policy outweighs enforcement, as the Supreme Court said in *Tercon* (2010). A **duty of care** is found through foreseeable harm and proximity, then limited by policy concerns, under the Anns/Cooper test used in Canada; it is not owed to everyone. After a breach, the plaintiff must **mitigate**, taking reasonable steps to reduce the loss, or damages are reduced.
 
 ## How it works
 
-Misrepresentation: Exam fact patterns test the distinction.
-
-Exclusion clauses: Standard form contracts are common problems.
-
-Duty of care: Case analysis questions.
-
-Mitigation: Damages calculation questions.
+Example: Queen v Cognos (1993). In the early 1980s Douglas Queen, a chartered accountant in Calgary, interviewed with the software company Cognos for a job in Ottawa. The interviewer described the project as a major, well-funded one and did not mention that its funding had not yet been approved. Queen accepted, quit a secure job and moved his family. Within months the project was cut back, and he was dismissed in 1985. The Supreme Court of Canada held Cognos liable for negligent misrepresentation: the interviewer owed a duty of care, made inaccurate statements carelessly, Queen reasonably relied on them, and he suffered loss. He was awarded about $67,000.
 
 ## Watch out for
 
-Misrepresentation: Classifying all statements as terms.
-
-Exclusion clauses: Assuming signed means enforceable in every case.
-
-Duty of care: Assuming duty exists to everyone.
-
-Mitigation: Ignoring the duty and claiming full damages.
+Don't claim full damages while ignoring mitigation. If a supplier fails to deliver and you could have bought the same goods elsewhere for $500 more, your recoverable loss is roughly that $500, not the lost profit on a whole season you made no effort to save.
 
 ## Questions
 
-Type: recall
-Q: How does misrepresentation differ from a term of the contract?
-A: A pre-contract statement inducing agreement, with remedies like rescission, versus a promise forming part of the contract.
-Choices: By proximity and foreseeable harm, subject to policy limits. ; No: it must be properly incorporated and not unconscionable or against public policy.
-Why: Exam fact patterns test the distinction. Classifying all statements as terms.
+Type: short
+Q: How does a misrepresentation differ from a term?
+A: It is a pre-contract statement that induces agreement, not a promise in the contract
+Also: a statement inducing the contract, not part of it
+Choices: It is always in writing ; It is a promise made after signing ; It only applies to land sales
+Why: The classification decides which remedies are available.
 
-Type: recall
-Q: Can a party always rely on an exclusion clause?
-A: No: it must be properly incorporated and not unconscionable or against public policy.
-Choices: By proximity and foreseeable harm, subject to policy limits. ; A pre-contract statement inducing agreement, with remedies like rescission, versus a promise forming part of the contract.
-Why: Standard form contracts are common problems. Assuming signed means enforceable in every case.
+Type: short
+Q: What is the main remedy for misrepresentation?
+A: Rescission
+Also: undoing the contract ; rescind
+Choices: Specific performance ; A criminal fine ; Punitive damages only
+Why: Damages may be added if it was negligent or fraudulent.
 
-Type: recall
-Q: How is a duty of care found?
-A: By proximity and foreseeable harm, subject to policy limits.
-Choices: No: it must be properly incorporated and not unconscionable or against public policy. ; A pre-contract statement inducing agreement, with remedies like rescission, versus a promise forming part of the contract.
-Why: Case analysis questions. Assuming duty exists to everyone.
+Type: short
+Q: Is "the best pizza in town" a misrepresentation?
+A: No, it is sales puffery
+Also: no ; puffery
+Choices: Yes, always ; Only if the pizza is bad ; Only if written on a menu
+Why: Vague praise is not a statement of fact.
+
+Type: short
+Q: Can a signed exclusion clause always be relied on?
+A: No
+Also: not always
+Choices: Yes, always ; Only if signed in ink ; Only if read aloud
+Why: It must be incorporated, cover the loss, and not be unconscionable or against public policy.
+
+Type: short
+Q: What test do Canadian courts use to find a new duty of care?
+A: The Anns/Cooper test: foreseeability and proximity, then policy
+Also: Anns/Cooper ; foreseeability, proximity and policy
+Choices: The but-for test ; The mirror image rule ; The Bardal factors
+Why: The but-for test is for causation, not duty.
+
+Type: short
+Q: What did Cognos's interviewer fail to tell Douglas Queen?
+A: That the project's funding was not yet approved
+Also: the funding wasn't approved ; the project might not go ahead
+Choices: The salary ; The office address ; The job title
+Why: Careless statements in the interview led to liability.
 
 Type: short
 Q: What must a plaintiff do after a breach?
-A: Take reasonable steps to reduce loss.
-Why: Damages calculation questions. Ignoring the duty and claiming full damages.
+A: Take reasonable steps to reduce the loss
+Also: mitigate ; limit the loss
+Choices: Wait for the court to act ; Refuse any substitute ; Increase the damages
+Why: Losses that could reasonably have been avoided are not recoverable.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Misrepresentation, Exclusion clauses, Duty of care, Mitigation).
-Model: How does misrepresentation differ from a term of the contract? A pre-contract statement inducing agreement, with remedies like rescission, versus a promise forming part of the contract. Can a party always rely on an exclusion clause? No: it must be properly incorporated and not unconscionable or against public policy. How is a duty of care found? By proximity and foreseeable harm, subject to policy limits.
-
-Type: explain
-Q: Compare Misrepresentation and Exclusion clauses. What is each one, and what is the key difference between them?
-Model: How does misrepresentation differ from a term of the contract? A pre-contract statement inducing agreement, with remedies like rescission, versus a promise forming part of the contract. Can a party always rely on an exclusion clause? No: it must be properly incorporated and not unconscionable or against public policy.
-
-Type: explain
-Q: Compare Duty of care and Mitigation. What is each one, and what is the key difference between them?
-Model: How is a duty of care found? By proximity and foreseeable harm, subject to policy limits. What must a plaintiff do after a breach? Take reasonable steps to reduce loss.
+Q: Why was Cognos liable even though the interviewer did not lie on purpose?
+Model: Negligent misrepresentation does not need intent to deceive. The interviewer had a special relationship with Queen as a job candidate, so there was a duty of care; the statements about the project were inaccurate and made carelessly, Queen reasonably relied on them, and he suffered loss when he gave up his old job and the new one disappeared.
+Why: Carelessness, not dishonesty, is enough for negligent misrepresentation.

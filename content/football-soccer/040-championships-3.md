@@ -1,140 +1,86 @@
 ---
 id: championships-3
-title: Copa América 1999, 2001 and 2004
+title: Copa América, the Africa Cup of Nations and the Gold Cup
 unit: championships
 visuals: cmap:Copa América 1999 ; Copa América 2001 ; Copa América 2004 ; Copa América 2007 ; Copa América 2011 ; Copa América 2015 ; Copa América 2016 ; Copa América 2019 | map:Colombia ; Cameroon ; Tunisia ; Senegal ; Nigeria ; Morocco ; Algeria ; Zambia ; Mexico ; Canada ; Brazil ; Egypt | links
 builds_on: championships-2
+sources: Senegal reinstated as 2025 Africa Cup of Nations winners over Morocco, Al Jazeera => https://www.aljazeera.com/amp/sports/2026/11/24/senegal-reinstated-as-2025-africa-cup-of-nations-winners-over-morocco ;; Copa América, Wikipedia => https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica ;; Africa Cup of Nations, Wikipedia => https://en.wikipedia.org/wiki/Africa_Cup_of_Nations ;; 2000 CONCACAF Gold Cup, Wikipedia => https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup
 ---
 
 ## Why it matters
 
-In this lesson: Copa América 1999, Copa América 2001, Copa América 2004, Copa América 2007, Copa América 2011, Copa América 2015, Copa América 2016, Copa América 2019, Copa América 2021, Copa América 2024, Africa Cup of Nations (AFCON) 2000, Africa Cup of Nations (AFCON) 2002, Africa Cup of Nations (AFCON) 2004, Africa Cup of Nations (AFCON) 2006, Africa Cup of Nations (AFCON) 2008, Africa Cup of Nations (AFCON) 2010, Africa Cup of Nations (AFCON) 2012, Africa Cup of Nations (AFCON) 2013, Africa Cup of Nations (AFCON) 2015, Africa Cup of Nations (AFCON) 2017, Africa Cup of Nations (AFCON) 2019, Africa Cup of Nations (AFCON) 2021, Africa Cup of Nations (AFCON) 2023, Africa Cup of Nations (AFCON) 2025, CONCACAF Gold Cup 2000, CONCACAF Gold Cup 2017, CONCACAF Gold Cup 2019 and CONCACAF Gold Cup 2021.
+In this lesson: the Copa América from 1999 to 2024, the Africa Cup of Nations from 2000 to 2025, Egypt's hat-trick of titles, Canada's 2000 Gold Cup and the disputed 2025 AFCON final.
+
+Every continent has its own championship, and for many countries these trophies matter more than a distant shot at the World Cup. They are also where stars like Lionel Messi and Mohamed Salah carry their countries.
 
 ## The basic idea
 
-Who was the winner of Copa América 1999? Brazil.
+South America's **Copa América** is the oldest international tournament, first played in 1916. Brazil won in 1999, 2004, 2007 and 2019; Colombia won its only title at home in 2001; and Chile won its first two in a row, in 2015 at home and in the 2016 Centenario edition in the United States, both on penalties against Argentina. Argentina then won in 2021, Messi's first senior trophy with his country, and again in 2024, for a record 16th title.
 
-Copa América 2001: Colombia.
+Africa's **Africa Cup of Nations** (AFCON) has been dominated by a few teams. Cameroon won in 2000, 2002 and 2017. **Egypt** won three in a row, 2006, 2008 and 2010, and hold the record of seven titles. Zambia's 2012 win in Gabon came close to where a plane crash had killed most of its national team in 1993. Ivory Coast won in 2015 and again as hosts in early 2024, and Senegal won its first title in early 2022.
 
-Who was the winner of Copa América 2004? Brazil.
+## How it works
 
-Who was the winner of Copa América 2007? Brazil.
+North and Central America play the **CONCACAF Gold Cup**, usually won by Mexico or the United States. The one exception that matters to Canadians came in 2000, when Canada, managed by Holger Osieck, won the Gold Cup by beating Colombia, an invited guest team, 2-0 in the final. It remains Canada's only men's continental title. Mexico won in 2019, 2023 and 2025, and the United States in 2017 and 2021.
 
-Copa América 2011: Record 15th title at the time.
+Example: The 2025 AFCON final, played on January 18, 2026, in Rabat. Late in normal time, Morocco were given a penalty after a video review, and Senegal's players left the pitch in protest for about 14 minutes. When play resumed, Brahim Díaz's penalty was saved, and Pape Gueye scored the winner for Senegal in extra time, 1-0. In March 2026 CAF ruled that the walk-off was a forfeit and awarded the title to Morocco. Senegal appealed to the Court of Arbitration for Sport, which in November 2026 reinstated Senegal as champions.
 
-Copa América 2015: Chile.
+## Watch out for
 
-Copa América 2016: Centenario edition in the USA.
-
-Who was the winner of Copa América 2019? Brazil.
-
-Copa América 2021: Messi's first major international trophy.
-
-Copa América 2024: Record 16th title.
-
-Who was the winner of Africa Cup of Nations (AFCON) 2000? Cameroon.
-
-Who was the winner of Africa Cup of Nations (AFCON) 2002? Cameroon.
-
-Africa Cup of Nations (AFCON) 2004: Tunisia.
-
-Who was the winner of Africa Cup of Nations (AFCON) 2006? Egypt.
-
-## More to know
-
-Who was the winner of Africa Cup of Nations (AFCON) 2008? Egypt.
-
-Africa Cup of Nations (AFCON) 2010: Egypt's record third straight title.
-
-Africa Cup of Nations (AFCON) 2012: Zambia.
-
-Africa Cup of Nations (AFCON) 2013: Nigeria.
-
-Africa Cup of Nations (AFCON) 2015: Ivory Coast.
-
-Who was the winner of Africa Cup of Nations (AFCON) 2017? Cameroon.
-
-Africa Cup of Nations (AFCON) 2019: Algeria.
-
-Africa Cup of Nations (AFCON) 2021: Played in 2022.
-
-Africa Cup of Nations (AFCON) 2023: Played in 2024 as hosts.
-
-Africa Cup of Nations (AFCON) 2025: Senegal won the final 1-0 on the pitch, but CAF later awarded the title to Morocco after Senegal's walk-off.
-
-CONCACAF Gold Cup 2000: Canada's only Gold Cup title.
-
-Who was the winner of CONCACAF Gold Cup 2017? USA.
-
-Who was the winner of CONCACAF Gold Cup 2019? Mexico.
-
-Who was the winner of CONCACAF Gold Cup 2021? USA.
+Tournament names and years often differ. AFCON 2021 was played in 2022, AFCON 2023 in 2024, and AFCON 2025 in January 2026. Always check whether a source means the edition's name or the year it was played.
 
 ## Questions
 
 Type: short
-Q: Who was the winner of Copa América 1999?
-A: Brazil
-Choices: CONCACAF Gold Cup 2000 ; Ligue 1 (France) 2011-12
+Q: When was the Copa América first played?
+A: 1916
+Also: in 1916
+Choices: 1930 ; 1960 ; 1904
+Why: It is the oldest international football tournament.
 
 Type: short
-Q: Who was the winner of Copa América 2004?
-A: Brazil
-Choices: Ballon d'Or (men) 2003 ; Africa Cup of Nations (AFCON) 2013
+Q: Which country won the Copa América in 2015 and 2016?
+A: Chile
+Also: Chilean team
+Choices: Argentina ; Colombia ; Uruguay
+Why: Both finals were won on penalties against Argentina.
 
 Type: short
-Q: Chile. Which championship is this?
-A: Copa América 2015
-Choices: Michel Platini (France) ; FIFA Women's World Cup 1999
-
-Type: short
-Q: Messi's first major international trophy. Which championship is this?
-A: Copa América 2021
-Choices: Ballon d'Or (men) 1993 ; Copa América 2016
-
-Type: short
-Q: Who was the winner of Africa Cup of Nations (AFCON) 2002?
-A: Cameroon
-Choices: MLS Cup 2022 ; Ballon d'Or (men) 2000
-
-Type: short
-Q: Who was the winner of Africa Cup of Nations (AFCON) 2008?
+Q: Which country won three straight Africa Cups of Nations from 2006 to 2010?
 A: Egypt
-Choices: Ajax ; Lille
+Also: Egyptian team
+Choices: Cameroon ; Ghana ; Nigeria
+Why: Egypt also hold the record of seven titles.
 
 Type: short
-Q: Zambia. Which championship is this?
-A: Africa Cup of Nations (AFCON) 2012
-Choices: Ballon d'Or (men) 1970 ; Ballon d'Or (men) 2000
+Q: Whom did Canada beat in the 2000 Gold Cup final?
+A: Colombia
+Also: Colombian team
+Choices: Mexico ; United States ; Costa Rica
+Why: Canada won 2-0 for its only men's continental title.
 
 Type: short
-Q: Who was the winner of Africa Cup of Nations (AFCON) 2017?
-A: Cameroon
-Choices: Ballon d'Or (men) 1995 ; Ballon d'Or (men) 1961
+Q: Who scored Senegal's winner in the 2025 AFCON final?
+A: Pape Gueye
+Also: Gueye
+Choices: Sadio Mané ; Nicolas Jackson ; Ismaïla Sarr
+Why: His extra-time goal beat Morocco 1-0 in Rabat.
 
 Type: short
-Q: Played in 2024 as hosts. Which championship is this?
-A: Africa Cup of Nations (AFCON) 2023
-Choices: MLS Cup 2021 ; Bundesliga (Germany) 2008-09
+Q: Which body reinstated Senegal as 2025 AFCON champions?
+A: The Court of Arbitration for Sport
+Also: CAS
+Choices: FIFA ; CAF ; The Moroccan football federation
+Why: CAS overturned CAF's forfeit ruling in November 2026.
 
 Type: short
-Q: Who was the winner of CONCACAF Gold Cup 2017?
-A: USA
-Choices: UEFA Women's Champions League 2022 ; Africa Cup of Nations (AFCON) 2015
+Q: How many Copa América titles did Argentina have after 2024?
+A: 16
+Also: sixteen
+Choices: 15 ; 14 ; 17
+Why: It moved them one ahead of Uruguay's 15.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Copa América 1999, Copa América 2001, Copa América 2004, Copa América 2007).
-Model: Who was the winner of Copa América 1999? Brazil. Copa América 2001: Colombia. Who was the winner of Copa América 2004? Brazil.
-
-Type: explain
-Q: Compare Copa América 1999 and Copa América 2001. What is each one, and what is the key difference between them?
-Model: Who was the winner of Copa América 1999? Brazil. Copa América 2001: Colombia.
-
-Type: explain
-Q: Compare Copa América 2004 and Copa América 2007. What is each one, and what is the key difference between them?
-Model: Who was the winner of Copa América 2004? Brazil. Who was the winner of Copa América 2007? Brazil.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Copa América 1999 ; Copa América 2001 ; Copa América 2004 ; Copa América 2007 ; Copa América 2011
-Why: Copa América 1999: 1999. Copa América 2001: 2001. Copa América 2004: 2004. Copa América 2007: 2007. Copa América 2011: 2011.
+Q: Why was the 2025 AFCON title disputed for most of 2026?
+Model: Senegal won the final 1-0 on the pitch, but their players had walked off for about 14 minutes in protest at a penalty. CAF ruled that the walk-off was a forfeit and gave the title to Morocco, then the Court of Arbitration for Sport overturned that ruling and reinstated Senegal. The result depended on how the rules on abandoning a match were read.
+Why: Sporting results can be changed by disciplinary rulings and appeals.

@@ -1,91 +1,86 @@
 ---
 id: oceans-climate-2
-title: Albedo feedback, Milankovitch cycles and Climate vs weather
+title: Ice-albedo feedback, orbital cycles and climate sensitivity
 unit: oceans-climate
 visuals: photo:Milankovitch cycles | links
 builds_on: oceans-climate-1
+sources: Ice–albedo feedback, Wikipedia => https://en.wikipedia.org/wiki/Ice%E2%80%93albedo_feedback ;; Milankovitch cycles, Wikipedia => https://en.wikipedia.org/wiki/Milankovitch_cycles ;; Climate sensitivity, Wikipedia => https://en.wikipedia.org/wiki/Climate_sensitivity ;; Arctic sea ice decline, Wikipedia => https://en.wikipedia.org/wiki/Arctic_sea_ice_decline
 ---
 
 ## Why it matters
 
-In this lesson: Albedo feedback, Milankovitch cycles, Climate vs weather, Carbon cycle and Climate sensitivity.
+In this lesson: the ice-albedo feedback, Milankovitch cycles, weather versus climate, the main carbon reservoirs and equilibrium climate sensitivity.
+
+Climate can change slowly through Earth's orbit or quickly through greenhouse gases, and feedbacks decide how far a push goes. These ideas explain both the ice ages and why the Arctic is warming faster than anywhere else.
 
 ## The basic idea
 
-What is ice-albedo feedback? Melting ice exposes darker surfaces that absorb more sunlight, causing more warming.
+Small pushes on the climate get amplified or damped by feedbacks.
 
-What are Milankovitch cycles? Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages.
+**Albedo** is the fraction of sunlight a surface reflects. Fresh snow and sea ice reflect most of it, about 80% or more; dark open ocean reflects only about 6%. In the **ice-albedo feedback**, warming melts ice, exposing darker water or land that absorbs more sunlight, which causes more warming and more melting.
 
-What is the difference between weather and climate? Weather is short-term conditions; climate is long-term averages, usually 30 years.
+**Milankovitch cycles** are slow changes in Earth's orbit: the shape of the orbit (eccentricity, about 100,000 years), the tilt of the axis (between about 22.1° and 24.5°, over about 41,000 years) and the wobble of the axis (precession, about 26,000 years). They shift where and when sunlight falls and pace the ice ages; the last glacial maximum was about 20,000 years ago.
 
-What are the main carbon reservoirs? Oceans, soils and vegetation, rocks, fossil fuels and the atmosphere.
-
-What is equilibrium climate sensitivity? The long-term global warming from a doubling of atmospheric CO2, likely 2.5 to 4 C.
+**Weather** is conditions over hours to days; **climate** is the average over decades, usually 30 years.
 
 ## How it works
 
-Albedo feedback: Reflectivity falls as ice shrinks.
+Carbon moves among big reservoirs: the oceans (by far the largest active store), soils and vegetation, rocks, fossil fuels and the atmosphere. Burning fossil fuels moves carbon from rocks to air in decades instead of millions of years.
 
-Milankovitch cycles: They alter sunlight distribution.
+**Equilibrium climate sensitivity** is the long-term warming from doubling atmospheric CO₂. The IPCC's 2021 assessment gives a likely range of 2.5 to 4°C, with a best estimate of 3°C.
 
-Climate vs weather: Averaging smooths daily variability.
-
-Carbon cycle: Fossil fuel burning moves old carbon into air quickly.
-
-Climate sensitivity: Feedbacks decide how large the response is.
+Example: In September 2012, Arctic sea ice shrank to about 3.4 million km², the smallest extent in the satellite record, far below the roughly 7 million km² typical of September minimums around 1980. Here is the feedback in numbers: if 100 watts of sunlight hit a square metre of sea ice, about 85 bounce back and 15 are absorbed. Replace the ice with open ocean and about 94 are absorbed, roughly six times as much heat. That extra heat is a big reason the Arctic has warmed several times faster than the global average.
 
 ## Watch out for
 
-Albedo feedback: It amplifies Arctic warming.
-
-Milankovitch cycles: Orbital changes alone are too small without feedbacks.
-
-Climate vs weather: One cold day says little about climate.
-
-Carbon cycle: Sinks may saturate with warming.
-
-Climate sensitivity: Cloud feedbacks remain the largest uncertainty.
+Blaming today's warming on Milankovitch cycles. Those cycles act over tens of thousands of years, and the current orbital trend points slightly toward cooling. The rapid warming since the 1800s tracks the rise in greenhouse gases, not Earth's orbit.
 
 ## Questions
 
-Type: recall
-Q: What is ice-albedo feedback?
-A: Melting ice exposes darker surfaces that absorb more sunlight, causing more warming.
-Choices: Thermal expansion of warming water and melting land ice. ; It carries warm water from the Gulf of Mexico north across the Atlantic, warming northwest Europe.
-Why: Reflectivity falls as ice shrinks. It amplifies Arctic warming.
+Type: short
+Q: What is albedo?
+A: The fraction of sunlight a surface reflects
+Choices: The amount of CO₂ in the air ; The temperature of the ocean ; The tilt of Earth's axis
+Why: Bright surfaces have high albedo; dark ones low.
 
-Type: recall
-Q: What are Milankovitch cycles?
-A: Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages.
-Choices: Differences in water density from temperature and salinity. ; Melting ice exposes darker surfaces that absorb more sunlight, causing more warming.
-Why: They alter sunlight distribution. Orbital changes alone are too small without feedbacks.
+Type: short
+Q: How does the ice-albedo feedback amplify warming?
+A: Melting ice exposes darker surfaces that absorb more sunlight
+Choices: Ice releases CO₂ when it melts ; Melting ice cools the ocean ; More ice reflects more heat into the ground
+Why: More absorbed sunlight means more warming and more melting.
 
-Type: recall
-Q: What is the difference between weather and climate?
-A: Weather is short-term conditions, climate is long-term averages, usually 30 years.
-Choices: The long-term global warming from a doubling of atmospheric CO2, likely 2.5 to 4 C. ; Thermal expansion of warming water and melting land ice.
-Why: Averaging smooths daily variability. One cold day says little about climate.
+Type: short
+Q: About how long is the axial tilt cycle?
+A: About 41,000 years
+Choices: About 100 years ; About 1 million years ; About 4,100 years
+Why: Tilt varies between about 22.1° and 24.5° over that period.
 
-Type: recall
-Q: What are the main carbon reservoirs?
-A: Oceans, soils and vegetation, rocks, fossil fuels and the atmosphere.
-Choices: Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages. ; Differences in water density from temperature and salinity.
-Why: Fossil fuel burning moves old carbon into air quickly. Sinks may saturate with warming.
-
-Type: recall
+Type: short
 Q: What is equilibrium climate sensitivity?
-A: The long-term global warming from a doubling of atmospheric CO2, likely 2.5 to 4 C.
-Choices: Oceans, soils and vegetation, rocks, fossil fuels and the atmosphere. ; Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages.
-Why: Feedbacks decide how large the response is. Cloud feedbacks remain the largest uncertainty.
+A: Long-term warming from doubling atmospheric CO₂
+Choices: The warming in one year ; How fast ice melts ; The temperature of the stratosphere
+Why: It sums up how strongly climate responds to CO₂.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Albedo feedback, Milankovitch cycles, Climate vs weather, Carbon cycle).
-Model: What is ice-albedo feedback? Melting ice exposes darker surfaces that absorb more sunlight, causing more warming. What are Milankovitch cycles? Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages. What is the difference between weather and climate? Weather is short-term conditions, climate is long-term averages, usually 30 years.
+Type: short
+Q: What is the IPCC's best estimate of equilibrium climate sensitivity?
+A: About 3°C
+Choices: About 0.5°C ; About 10°C ; About 1°C
+Why: The 2021 assessment gives a likely range of 2.5 to 4°C.
 
-Type: explain
-Q: Compare Albedo feedback and Milankovitch cycles. What is each one, and what is the key difference between them?
-Model: What is ice-albedo feedback? Melting ice exposes darker surfaces that absorb more sunlight, causing more warming. What are Milankovitch cycles? Periodic changes in orbital eccentricity, axial tilt and precession that pace ice ages.
+Type: short
+Q: In what year did Arctic sea ice reach its record low in the satellite era?
+A: 2012
+Choices: 1998 ; 1980 ; 2005
+Why: It fell to about 3.4 million km² that September.
 
-Type: explain
-Q: Compare Climate vs weather and Carbon cycle. What is each one, and what is the key difference between them?
-Model: What is the difference between weather and climate? Weather is short-term conditions, climate is long-term averages, usually 30 years. What are the main carbon reservoirs? Oceans, soils and vegetation, rocks, fossil fuels and the atmosphere.
+Type: short
+Q: How long is the usual averaging period for climate?
+A: About 30 years
+Choices: One year ; One season ; One week
+Why: Decades of data smooth out year-to-year weather swings.
+
+Type: short
+Q: Which reservoir holds the most actively cycling carbon?
+A: The oceans
+Choices: The atmosphere ; Living animals ; Clouds
+Why: The deep ocean stores many times more carbon than the air.

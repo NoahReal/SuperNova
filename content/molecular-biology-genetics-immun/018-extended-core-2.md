@@ -1,128 +1,84 @@
 ---
 id: extended-core-2
-title: Lysosome, Chloroplast and Osmosis
+title: Lysosomes, chloroplasts, membrane transport and how cells make ATP
 unit: extended-core
 visuals: photo:Lysosome | links
 builds_on: extended-core-1
 photo_from: pre-course-biology/extended-core-2
+sources: Sodium–potassium pump, Wikipedia => https://en.wikipedia.org/wiki/Sodium%E2%80%93potassium_pump ;; Glycolysis, Wikipedia => https://en.wikipedia.org/wiki/Glycolysis ;; Citric acid cycle, Wikipedia => https://en.wikipedia.org/wiki/Citric_acid_cycle ;; Lysosome, Wikipedia => https://en.wikipedia.org/wiki/Lysosome
 ---
 
 ## Why it matters
 
-In this lesson: Lysosome, Chloroplast, Osmosis, Diffusion, Active transport, ATP, Glycolysis and Krebs.
+In this lesson: Lysosomes, Chloroplasts, Osmosis and diffusion, Active transport, ATP, Glycolysis and the Krebs cycle.
 
-They recycle. They capture light.
+Every cell has to move materials in and out, recycle its worn parts and make a steady supply of energy. These processes explain why salt water can't quench thirst, why your brain uses so much energy, and how a single glucose molecule powers your cells.
 
 ## The basic idea
 
-What do lysosomes do? Break down waste and worn parts with enzymes.
+**Lysosomes** break down waste, worn-out organelles and swallowed germs using digestive enzymes that work in their acidic interior. **Chloroplasts** carry out photosynthesis in plant and algal cells.
 
-What do chloroplasts do? Carry out photosynthesis in plant cells.
+**Diffusion** is movement of particles from high to low concentration; it needs no energy. **Osmosis** is water moving across a membrane toward the side with higher solute concentration. Put a red blood cell in pure water and it swells and bursts; put it in very salty water and it shrivels. **Active transport** moves substances against their gradient, from low to high concentration, and needs energy.
 
-What is osmosis? Water moving across a membrane toward higher solute concentration.
+**ATP** (adenosine triphosphate) is the cell's energy currency. Breaking off its last phosphate releases energy that powers pumps, muscle contraction and building molecules.
 
-What is diffusion? Movement from high to low concentration.
-
-What is active transport? Moving substances against a gradient using energy.
-
-What is ATP? The cell's energy currency.
-
-Where does glycolysis occur? In the cytoplasm.
-
-What does the Krebs cycle produce? Carrier molecules and carbon dioxide for the electron chain.
+Cellular respiration makes ATP in stages. **Glycolysis**, in the cytoplasm, splits one glucose into two pyruvate molecules, netting 2 ATP. The **Krebs cycle** (citric acid cycle), in the mitochondria, finishes breaking down the carbon, releasing carbon dioxide and loading carrier molecules (NADH and FADH2) with electrons for the **electron transport chain**, which makes most of the ATP.
 
 ## How it works
 
-Lysosome: They recycle.
+Example: The sodium-potassium pump. In 1957 the Danish scientist Jens Skou discovered the enzyme that pumps sodium out of cells and potassium in, both against their gradients. Each cycle uses one ATP to move 3 sodium ions out and 2 potassium ions in. The gradients it builds let nerve cells fire signals and help cells control their volume. It is so central that it uses a large share of the body's energy at rest, and a much bigger share in the brain. Skou shared the 1997 Nobel prize in chemistry for the discovery.
 
-Chloroplast: They capture light.
-
-Osmosis: Cells swell or shrink.
-
-Diffusion: It needs no energy.
-
-ATP: Cells spend it for work.
-
-Glycolysis: It splits glucose without oxygen.
-
-Krebs: It is part of respiration.
+The ATP tally from one glucose: glycolysis nets 2 ATP, the Krebs cycle gives 2 more, and the electron transport chain about 26 to 28, for a modern estimate of about 30 to 32 ATP in total. Older textbooks say 36 or 38; the lower figure reflects measured losses. Glycolysis alone, as in fermentation, gives only 2, about 15 times less.
 
 ## Watch out for
 
-Lysosome: Calling them energy producers.
-
-Chloroplast: Placing them in animals.
-
-Osmosis: Calling it solute movement.
-
-Diffusion: Saying it uses ATP.
-
-Active transport: Calling it passive.
-
-ATP: Calling it stored fat.
-
-Glycolysis: Placing it in mitochondria.
-
-Krebs: Saying it makes most ATP directly.
+In osmosis, water moves toward the higher concentration of solute, which is the lower concentration of water. Students often say water moves "toward the more concentrated side" and then forget which concentration they meant. Track the solute.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: What do lysosomes do?
-A: Break down waste and worn parts with enzymes.
-Choices: Populations become isolated and diverge until they cannot interbreed. ; Carrier molecules and carbon dioxide for the electron chain.
-Why: They recycle. Calling them energy producers.
+A: Break down waste and worn-out parts with enzymes
+Also: digest waste
+Choices: Make proteins ; Capture light ; Store DNA
+Why: Their acidic interior holds digestive enzymes.
 
 Type: short
-Q: What do chloroplasts do?
-A: Carry out photosynthesis in plant cells.
-Choices: Bacteria, Archaea and Eukarya. ; Making ATP without oxygen.
-Why: They capture light. Placing them in animals.
-
-Type: recall
-Q: What is osmosis?
-A: Water moving across a membrane toward higher solute concentration.
-Choices: They lack cell structure and need hosts to replicate. ; Moving substances against a gradient using energy.
-Why: Cells swell or shrink. Calling it solute movement.
+Q: A red blood cell is placed in pure water. What happens?
+A: It swells and may burst
+Also: swells ; bursts
+Choices: It shrivels ; Nothing changes ; It divides
+Why: Water moves in by osmosis toward the higher solute concentration inside.
 
 Type: short
-Q: What is diffusion?
-A: Movement from high to low concentration.
-Choices: The cell's DNA. ; Build proteins.
-Why: It needs no energy. Saying it uses ATP.
-
-Type: recall
-Q: What is active transport?
-A: Moving substances against a gradient using energy.
-Choices: Each new DNA has one old and one new strand. ; Fossils, comparative anatomy, DNA and observed change.
-Why: Calling it passive.
+Q: How does active transport differ from diffusion?
+A: It moves substances against their gradient using energy
+Also: uses energy to move against a gradient
+Choices: It needs no energy ; It only moves water ; It moves from high to low concentration
+Why: Diffusion is passive; active transport needs ATP.
 
 Type: short
-Q: What is ATP?
-A: The cell's energy currency.
-Choices: Resources, predators, disease and space. ; Making ATP without oxygen.
-Why: Cells spend it for work. Calling it stored fat.
+Q: How many sodium ions does the sodium-potassium pump move out of the cell per ATP?
+A: 3
+Also: three
+Choices: 2 ; 1 ; 4
+Why: It moves 3 sodium out and 2 potassium in for each ATP.
 
 Type: short
-Q: Where does glycolysis occur?
-A: In the cytoplasm.
-Choices: A position in a food chain. ; Probabilities of offspring genotypes.
-Why: It splits glucose without oxygen. Placing it in mitochondria.
+Q: Where does glycolysis take place?
+A: In the cytoplasm
+Also: cytoplasm ; cytosol
+Choices: In the mitochondria ; In the nucleus ; In the chloroplast
+Why: The later stages happen in the mitochondria.
 
-Type: recall
-Q: What does the Krebs cycle produce?
-A: Carrier molecules and carbon dioxide for the electron chain.
-Choices: They lack cell structure and need hosts to replicate. ; Bind specific antigens to mark pathogens for destruction.
-Why: It is part of respiration. Saying it makes most ATP directly.
+Type: short
+Q: About how many ATP does a cell make from one glucose with oxygen, by modern estimates?
+A: About 30 to 32
+Also: 30 ; 32 ; about 30
+Choices: 2 ; About 100 ; 4
+Why: Glycolysis, Krebs and the electron transport chain together give about 30 to 32.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Lysosome, Chloroplast, Osmosis, Diffusion).
-Model: What do lysosomes do? Break down waste and worn parts with enzymes. What do chloroplasts do? Carry out photosynthesis in plant cells. What is osmosis? Water moving across a membrane toward higher solute concentration.
-
-Type: explain
-Q: Compare Lysosome and Chloroplast. What is each one, and what is the key difference between them?
-Model: What do lysosomes do? Break down waste and worn parts with enzymes. What do chloroplasts do? Carry out photosynthesis in plant cells.
-
-Type: explain
-Q: Compare Osmosis and Diffusion. What is each one, and what is the key difference between them?
-Model: What is osmosis? Water moving across a membrane toward higher solute concentration. What is diffusion? Movement from high to low concentration.
+Q: Why does a cell make far more ATP from glucose with oxygen than without it?
+Model: Without oxygen, the cell can only run glycolysis, which nets 2 ATP per glucose. With oxygen, pyruvate enters the mitochondria, where the Krebs cycle and electron transport chain extract the remaining energy, with oxygen as the final electron acceptor. That yields about 30 to 32 ATP in total.
+Why: Oxygen allows the electron transport chain, where most ATP is made.

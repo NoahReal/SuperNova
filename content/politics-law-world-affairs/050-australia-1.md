@@ -1,90 +1,79 @@
 ---
 id: australia-1
-title: Australian system, Compulsory voting and Preferential voting
+title: Australia's system: compulsory and preferential voting, the Senate and the governor-general
 unit: australia
 visuals: cmap:Australian system ; Compulsory voting ; Preferential voting ; Australian Senate ; Governor-General of Australia | map:Australia ; Canada | links
 photo_from: world-civics-snapshots/australia-1
+sources: 1975 Australian constitutional crisis, Wikipedia => https://en.wikipedia.org/wiki/1975_Australian_constitutional_crisis ;; Compulsory voting in Australia, Wikipedia => https://en.wikipedia.org/wiki/Compulsory_voting_in_Australia ;; Australian Senate, Wikipedia => https://en.wikipedia.org/wiki/Australian_Senate ;; Instant-runoff voting, Wikipedia => https://en.wikipedia.org/wiki/Instant-runoff_voting
 ---
 
 ## Why it matters
 
-In this lesson: Australian system, Compulsory voting, Preferential voting, Australian Senate and Governor-General of Australia.
+In this lesson: the Australian system, compulsory voting, preferential voting, the Australian Senate and the governor-general.
+
+Australia shares Canada's monarch and Westminster roots, but it made different choices: everyone must vote, voters rank candidates, and the Senate is elected and powerful. Comparing the two shows what Canada might look like with different rules.
 
 ## The basic idea
 
-What type of government does Australia have? A constitutional monarchy with a federal parliamentary system.
+Australia became a federation on January 1, 1901, joining six colonies into states. It is a **constitutional monarchy** with King Charles III as head of state, represented by a **governor-general**, and a parliamentary system in which the prime minister must hold the confidence of the House of Representatives.
 
-Is voting compulsory in Australia? Yes for federal elections.
+**Compulsory voting** has applied to federal elections since 1924. Citizens 18 and over must enrol and attend a polling place or vote by post; those who fail to vote without a valid reason face a small fine. As a result, turnout is usually around 90%, compared with roughly 60% to 70% in recent Canadian federal elections.
 
-How does Australia elect its House of Representatives? Instant-runoff preferential voting.
+The House of Representatives uses **preferential voting**, also called instant-runoff. Voters number every candidate in order. If no one has more than half the first preferences, the last-place candidate is eliminated and those ballots go to their next preference, repeating until someone passes 50%.
 
-How is the Australian Senate elected? By proportional representation with 12 senators per state.
-
-Who represents the Crown in Australia? The Governor-General.
+The **Senate** has 76 members: 12 from each of the six states and 2 from each of the two mainland territories. They are elected by proportional representation, so minor parties and independents often hold the balance of power. Unlike Canada's appointed Senate, it is elected and can block money bills.
 
 ## How it works
 
-Australian system: Similar to Canada's Westminster model.
-
-Compulsory voting: Fines apply for not voting without reason.
-
-Preferential voting: Voters rank candidates.
-
-Australian Senate: Elected for six-year terms.
-
-Governor-General of Australia: Dismissed PM Whitlam in 1975.
+Example: The 1975 dismissal. In October 1975, the opposition-controlled Senate refused to pass the budget of Labor Prime Minister Gough Whitlam, threatening to leave the government without money. On November 11, 1975, Governor-General Sir John Kerr used the Crown's reserve powers to dismiss Whitlam and appoint opposition leader Malcolm Fraser as caretaker prime minister, on condition he call an election. Fraser's coalition won the December 1975 election in a landslide, winning 91 of the 127 House seats, about 91 ÷ 127 ≈ 72%. It remains the only time a governor-general has dismissed an Australian prime minister, and it is still debated.
 
 ## Watch out for
 
-Australian system: Federal Parliament has an elected Senate.
-
-Compulsory voting: Turnout is above 90 percent.
-
-Preferential voting: Different from first past the post.
-
-Australian Senate: Elected, unlike Canada's appointed Senate.
-
-Governor-General of Australia: Reserve powers are rarely used.
+Compulsory voting means compulsory attendance, not a compulsory choice. Voters must have their name marked off and receive a ballot, but what they write on it is secret. A blank or spoiled ballot is allowed; it just does not count for any candidate.
 
 ## Questions
 
-Type: recall
-Q: What type of government does Australia have?
-A: A constitutional monarchy with a federal parliamentary system.
-Why: Similar to Canada's Westminster model. Federal Parliament has an elected Senate.
+Type: short
+Q: Since what year has voting been compulsory in Australian federal elections?
+A: 1924
+Choices: 1901 ; 1949 ; 1975
+Why: Turnout has been around 90% ever since.
 
 Type: short
-Q: Is voting compulsory in Australia?
-A: Yes for federal elections.
-Choices: Instant-runoff preferential voting. ; The Governor-General.
-Why: Fines apply for not voting without reason. Turnout is above 90 percent.
+Q: In Australia's preferential voting, what happens to the last-place candidate's ballots?
+A: They go to each voter's next preference
+Also: transferred to next preferences ; redistributed
+Choices: They are discarded ; They go to the leading candidate ; They decide a tie only
+Why: Counting continues until one candidate has more than half.
 
 Type: short
-Q: How does Australia elect its House of Representatives?
-A: Instant-runoff preferential voting.
-Also: Preferential voting
-Choices: The Governor-General. ; Yes for federal elections.
-Why: Voters rank candidates. Different from first past the post.
-
-Type: recall
-Q: How is the Australian Senate elected?
-A: By proportional representation with 12 senators per state.
-Why: Elected for six-year terms. Elected, unlike Canada's appointed Senate.
+Q: How many senators does each Australian state elect?
+A: 12
+Also: twelve
+Choices: 2 ; 6 ; 24
+Why: The two mainland territories elect 2 each, for 76 in total.
 
 Type: short
-Q: Who represents the Crown in Australia?
-A: The Governor-General.
-Choices: Instant-runoff preferential voting. ; Yes for federal elections.
-Why: Dismissed PM Whitlam in 1975. Reserve powers are rarely used.
+Q: Who dismissed Prime Minister Gough Whitlam in 1975?
+A: Governor-General Sir John Kerr
+Also: John Kerr ; Kerr ; the governor-general
+Choices: Queen Elizabeth II ; Malcolm Fraser ; The High Court
+Why: Kerr used the Crown's reserve powers after the Senate blocked the budget.
+
+Type: short
+Q: About what share of House seats did Malcolm Fraser's coalition win in December 1975?
+A: About 72%
+Also: 72% ; 91 of 127
+Choices: About 51% ; About 60% ; About 90%
+Why: 91 ÷ 127 ≈ 0.72, a landslide.
+
+Type: short
+Q: In what year did Australia become a federation?
+A: 1901
+Choices: 1867 ; 1788 ; 1931
+Why: Six colonies joined as states on January 1, 1901.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Australian system, Compulsory voting, Preferential voting, Australian Senate).
-Model: What type of government does Australia have? A constitutional monarchy with a federal parliamentary system. Is voting compulsory in Australia? Yes for federal elections. How does Australia elect its House of Representatives? Instant-runoff preferential voting.
-
-Type: explain
-Q: Compare Australian system and Compulsory voting. What is each one, and what is the key difference between them?
-Model: What type of government does Australia have? A constitutional monarchy with a federal parliamentary system. Is voting compulsory in Australia? Yes for federal elections.
-
-Type: explain
-Q: Compare Preferential voting and Australian Senate. What is each one, and what is the key difference between them?
-Model: How does Australia elect its House of Representatives? Instant-runoff preferential voting. How is the Australian Senate elected? By proportional representation with 12 senators per state.
+Q: Why could Australia's Senate cause a crisis in 1975 when Canada's Senate rarely does?
+Model: Australia's Senate is elected and has the power to block money bills, so an opposition majority there refused to pass Whitlam's budget and left the government facing a shutdown. Canada's Senate is appointed and, by convention, defers to the elected House on budgets, so it lacks the political legitimacy to force a government out.
+Why: An elected upper house has the authority to use its powers.

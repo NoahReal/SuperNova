@@ -1,77 +1,80 @@
 ---
 id: architects-1
-title: Imhotep, Vitruvius and Filippo Brunelleschi
+title: Imhotep, Vitruvius and Brunelleschi
 unit: architects
 visuals: photo:Imhotep | links
+sources: Florence Cathedral, Wikipedia => https://en.wikipedia.org/wiki/Florence_Cathedral ;; Vitruvius, Wikipedia => https://en.wikipedia.org/wiki/Vitruvius ;; Sagrada Familia completion in 2026, Time Out => https://www.timeout.com/news/is-the-sagrada-familia-finally-complete-heres-what-visitors-can-expect-in-2026-061126 ;; St Paul's Cathedral, Wikipedia => https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral
 ---
 
 ## Why it matters
 
 In this lesson: Imhotep, Vitruvius, Filippo Brunelleschi, Andrea Palladio, Christopher Wren, Antoni Gaudí and Louis Sullivan.
 
+These seven architects span about 4,500 years, and each changed how people build. Their ideas still show up in houses, churches and skyscrapers, so knowing them explains a great deal of the world you walk through.
+
 ## The basic idea
 
-Imhotep: Step Pyramid of Djoser; first known architect.
+**Imhotep** designed the Step Pyramid of Djoser in Egypt, around 2650 BCE, and is the first architect known by name. **Vitruvius**, a Roman engineer, wrote *De Architectura* around 25 BCE, the only full architecture book to survive from ancient times; he said good buildings need firmness, commodity and delight (strength, usefulness and beauty). **Filippo Brunelleschi** built the great dome of Florence Cathedral and worked out the rules of linear perspective. **Andrea Palladio** (1508 to 1580) designed villas near Venice whose temple fronts inspired Georgian architecture and much of early American building. **Christopher Wren** rebuilt St Paul's Cathedral in London (1675 to 1710) after the Great Fire of 1666. **Antoni Gaudí** spent decades on the Sagrada Família in Barcelona. **Louis Sullivan**, the "father of skyscrapers", wrote that "form ever follows function".
 
-Vitruvius: Wrote De Architectura: firmness, commodity, delight.
+## How it works
 
-Filippo Brunelleschi: Dome of Florence Cathedral; linear perspective.
+Example: Brunelleschi's dome solved a problem everyone thought impossible. Florence Cathedral had a gap about 44 m wide over its crossing, and no one knew how to build wooden scaffolding big enough to support a dome while it set. Brunelleschi won the commission in 1418 and built from 1420 to 1436 without that support. He used two shells, an inner and a lighter outer one, and laid more than 4 million bricks in a herringbone pattern so each ring held itself up as it rose. It is still the largest brick dome ever built.
 
-Andrea Palladio: Villas that inspired Georgian and US architecture.
+Gaudí's project shows how long great buildings can take. He took over the Sagrada Família in 1883 and worked on it until he died in 1926, after being hit by a tram. Construction continued for a century, funded by donations and tickets. In February 2026 its central Tower of Jesus Christ reached its full height of 172.5 m, making it the world's tallest church, though work on the interior and the main Glory façade continues.
 
-## More to know
+Sullivan's motto became the slogan of modernism: a building's shape should come from what it does, not from added decoration.
 
-Christopher Wren: St Paul's Cathedral after the Great Fire of London.
+## Watch out for
 
-Antoni Gaudí: Sagrada Família, still being finished.
-
-Louis Sullivan: "Father of skyscrapers"; "form follows function.".
+**Vitruvius** did not draw the famous "Vitruvian Man". Leonardo da Vinci drew it around 1490, based on Vitruvius's description of ideal human proportions. Vitruvius wrote the text; Leonardo made the picture about 1,500 years later.
 
 ## Questions
 
 Type: short
-Q: Step Pyramid of Djoser, first known architect. Which architect is this?
+Q: Who designed the Step Pyramid of Djoser and is the first architect known by name?
 A: Imhotep
-Choices: Renzo Piano ; Louis Sullivan
+Also: Imhotep
+Choices: Vitruvius ; Khufu ; Ramesses II
+Why: Imhotep built it around 2650 BCE for the pharaoh Djoser.
 
 Type: short
-Q: Wrote De Architectura: firmness, commodity, delight. Which architect is this?
+Q: Which Roman wrote that buildings need firmness, commodity and delight?
 A: Vitruvius
-Choices: Norman Foster ; Christopher Wren
+Also: Vitruvius
+Choices: Palladio ; Brunelleschi ; Cicero
+Why: His De Architectura is the only complete architecture book surviving from antiquity.
 
 Type: short
-Q: Dome of Florence Cathedral, linear perspective. Which architect is this?
-A: Filippo Brunelleschi
-Choices: Moshe Safdie ; Ludwig Mies van der Rohe
+Q: Brunelleschi laid more than 4 million bricks in what pattern so the dome held itself up?
+A: Herringbone
+Also: herringbone pattern
+Choices: Checkerboard ; Spiral ; Diamond
+Why: Herringbone bricks locked each ring in place as it rose, without full scaffolding.
 
 Type: short
-Q: Villas that inspired Georgian and US architecture. Which architect is this?
+Q: Whose villas near Venice inspired Georgian and early American architecture?
 A: Andrea Palladio
-Choices: Arthur Erickson ; Frank Gehry
+Also: Palladio
+Choices: Christopher Wren ; Brunelleschi ; Michelangelo
+Why: Palladian temple fronts spread through Britain and its colonies.
 
 Type: short
-Q: St Paul's Cathedral after the Great Fire of London. Which architect is this?
+Q: Who rebuilt St Paul's Cathedral in London after the Great Fire of 1666?
 A: Christopher Wren
-Choices: Bjarke Ingels ; Filippo Brunelleschi
+Also: Wren ; Sir Christopher Wren
+Choices: Inigo Jones ; Andrea Palladio ; Louis Sullivan
+Why: Wren built the new cathedral between 1675 and 1710.
 
 Type: short
-Q: Sagrada Família, still being finished. Which architect is this?
-A: Antoni Gaudí
-Choices: Le Corbusier ; Arthur Erickson
+Q: In 2026, the Sagrada Família's central tower reached 172.5 m, making it what?
+A: The world's tallest church
+Also: tallest church in the world
+Choices: Europe's tallest building ; The world's oldest cathedral ; The world's largest dome
+Why: Gaudí began work in 1883; the tower reached full height in February 2026.
 
 Type: short
-Q: "Father of skyscrapers", "form follows function." Which architect is this?
+Q: Which architect, the "father of skyscrapers", wrote that form follows function?
 A: Louis Sullivan
-Choices: Christopher Wren ; Filippo Brunelleschi
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Imhotep, Vitruvius, Filippo Brunelleschi, Andrea Palladio).
-Model: Imhotep: Step Pyramid of Djoser, first known architect. Vitruvius: Wrote De Architectura: firmness, commodity, delight. Filippo Brunelleschi: Dome of Florence Cathedral, linear perspective.
-
-Type: explain
-Q: Compare Imhotep and Vitruvius. What is each one, and what is the key difference between them?
-Model: Imhotep: Step Pyramid of Djoser, first known architect. Vitruvius: Wrote De Architectura: firmness, commodity, delight.
-
-Type: explain
-Q: Compare Filippo Brunelleschi and Andrea Palladio. What is each one, and what is the key difference between them?
-Model: Filippo Brunelleschi: Dome of Florence Cathedral, linear perspective. Andrea Palladio: Villas that inspired Georgian and US architecture.
+Also: Sullivan
+Choices: Frank Lloyd Wright ; Le Corbusier ; Antoni Gaudí
+Why: Sullivan's motto became a slogan of modernism.

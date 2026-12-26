@@ -1,91 +1,81 @@
 ---
 id: electionsx-5
-title: John Diefenbaker: elections won, elections lost and election story
+title: Diefenbaker, Pearson and Trudeau: landslides and minorities
 unit: electionsx
 visuals: cmap:John Diefenbaker: elections won ; John Diefenbaker: elections lost ; John Diefenbaker: election story ; Lester B. Pearson: elections won ; Lester B. Pearson: election story ; Pierre Trudeau: elections won ; Pierre Trudeau: elections lost ; Pierre Trudeau: election story | links
 builds_on: electionsx-4
 photo_from: canadian-prime-ministers/elections-5
+sources: 1958 Canadian federal election, Wikipedia => https://en.wikipedia.org/wiki/1958_Canadian_federal_election ;; 1972 Canadian federal election, Wikipedia => https://en.wikipedia.org/wiki/1972_Canadian_federal_election ;; Lester B. Pearson, Wikipedia => https://en.wikipedia.org/wiki/Lester_B._Pearson ;; Pierre Trudeau, Wikipedia => https://en.wikipedia.org/wiki/Pierre_Trudeau
 ---
 
 ## Why it matters
 
-In this lesson: John Diefenbaker: elections won, John Diefenbaker: elections lost, John Diefenbaker: election story, Lester B. Pearson: elections won, Lester B. Pearson: election story, Pierre Trudeau: elections won, Pierre Trudeau: elections lost and Pierre Trudeau: election story.
+In this lesson: John Diefenbaker's three wins and 1963 loss, Lester Pearson's two minority victories, and Pierre Trudeau's four wins around his 1979 defeat.
+
+The 1957 to 1980 period was the age of minority governments: six of the ten elections from 1957 to 1980 produced one. Yet those minority Parliaments passed medicare, the Canada Pension Plan and the maple leaf flag, which shows that a government without a majority can still get a great deal done.
 
 ## The basic idea
 
-In which federal elections did John Diefenbaker win government as leader? 1957, 1958, 1962.
+Results swung wildly, from the biggest landslide of its time to razor-thin minorities.
 
-In which election did John Diefenbaker lose power or lose as leader? 1963.
+Diefenbaker's Progressive Conservatives won a minority in 1957 and then, in 1958, a landslide of 208 of 265 seats. Their support faded, and they were cut back to a minority in 1962. In 1963 the government fell over defence policy, including whether to accept US nuclear warheads, and lost to Lester Pearson's Liberals.
 
-What is the key election note on John Diefenbaker? Won the biggest majority then recorded in 1958, with 208 of 265 seats, but lost in 1963.
+Pearson won in 1963 and 1965, both times with a minority. He relied on smaller parties, mostly the NDP, to pass his programs.
 
-In which federal elections did Lester B. Pearson win government as leader? 1963, 1965.
+## How it works
 
-## More to know
+Pierre Trudeau took over in 1968 and won a majority that June amid "Trudeaumania." In 1972 he nearly lost. He recovered with a majority in 1974, then lost to Joe Clark's minority in 1979. When Clark's government fell on its budget, Trudeau came back and won a majority in February 1980. His record as leader: four wins (1968, 1972, 1974, 1980) and one loss (1979).
 
-What is the key election note on Lester B. Pearson? Won the Nobel Peace Prize in 1957 for Suez and led two minority governments.
+Example: The 1972 near-miss. The Liberals won 109 seats and the PCs 107, a gap of just 2, in a House of 264. A majority needed 133, so the Liberals were 24 seats short (133 minus 109). David Lewis's NDP, with 31 seats, kept them in office in exchange for policies such as a national oil company, which became Petro-Canada. In 1974 the NDP helped defeat Trudeau's budget, and he won back a majority in the election that followed.
 
-In which federal elections did Pierre Trudeau win government as leader? 1968, 1972, 1974, 1980.
+## Watch out for
 
-In which election did Pierre Trudeau lose power or lose as leader? 1979.
+Don't assume a minority government is a weak or failed one. Pearson never won a majority, yet his minorities brought in the Canada Pension Plan, national medicare and the new flag. And Diefenbaker's 1958 record of 208 seats was later broken by Mulroney's 211 in 1984, so "biggest majority ever" depends on the year you are describing.
 
-What is the key election note on Pierre Trudeau? Won a majority in 1968, a minority in 1972, a majority in 1974, then lost in 1979 before returning in 1980.
+Finally, count Diefenbaker's wins carefully. He won three elections (1957, 1958 and 1962), but only one of them, 1958, gave him a majority. His 1957 and 1962 governments both depended on other parties to survive.
 
 ## Questions
 
 Type: short
-Q: In which federal elections did John Diefenbaker win government as leader?
-A: 1957, 1958, 1962.
-Choices: 2011. ; Alexander Mackenzie from 1873.
+Q: How many seats did Diefenbaker's PCs win in the 1958 landslide?
+A: 208
+Choices: 112 ; 211 ; 155
+Why: It was 208 of 265 seats, the biggest majority until 1984.
 
 Type: short
-Q: In which election did John Diefenbaker lose power or lose as leader?
-A: 1963.
-Choices: 1911, 1917. ; 1874.
-
-Type: recall
-Q: What is the key election note on John Diefenbaker?
-A: Won the biggest majority then recorded in 1958, with 208 of 265 seats, but lost in 1963.
-Choices: Charles Tupper with 68 days in 1896. ; Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
+Q: In which election did Diefenbaker lose power?
+A: 1963
+Choices: 1962 ; 1965 ; 1957
+Why: His minority fell over defence and nuclear policy, and Pearson won.
 
 Type: short
-Q: In which federal elections did Lester B. Pearson win government as leader?
-A: 1963, 1965.
-Choices: 1896. ; 1896, 1900, 1904, 1908.
-
-Type: recall
-Q: What is the key election note on Lester B. Pearson?
-A: Won the Nobel Peace Prize in 1957 for Suez and led two minority governments.
-Choices: Longest-serving PM at 21 years and 154 days. In 1925 the Liberals won fewer seats than the Conservatives yet kept power. ; Replaced by Charles Tupper after a cabinet revolt.
+Q: What kind of governments did Lester Pearson lead?
+A: Two minority governments
+Also: minority ; minorities
+Choices: Two majority governments ; A coalition with the PCs ; One majority and one minority
+Why: He won in 1963 and 1965 but never got a majority.
 
 Type: short
-Q: In which federal elections did Pierre Trudeau win government as leader?
-A: 1968, 1972, 1974, 1980.
-Choices: 2025. ; 1878.
+Q: In which election did Pierre Trudeau lose power?
+A: 1979
+Choices: 1972 ; 1974 ; 1984
+Why: Joe Clark's PCs won a minority; Trudeau returned in 1980.
 
 Type: short
-Q: In which election did Pierre Trudeau lose power or lose as leader?
-A: 1979.
-Choices: 1963. ; 1911, 1917.
+Q: In the 1972 election, how many seats separated the Liberals from the PCs?
+A: Two
+Also: 2
+Choices: Twelve ; Twenty-four ; Thirty-one
+Why: The Liberals won 109 seats and the PCs 107.
 
-Type: recall
-Q: What is the key election note on Pierre Trudeau?
-A: Won a majority in 1968, a minority in 1972, a majority in 1974, then lost in 1979 before returning in 1980.
-Choices: No. Held two very short terms, losing both elections to Mackenzie King. ; Held two very short terms, losing both elections to Mackenzie King.
+Type: short
+Q: Which party kept Trudeau's 1972 minority government in office?
+A: The NDP
+Also: New Democratic Party ; NDP under David Lewis
+Choices: Social Credit ; The Progressive Conservatives ; The Bloc Québécois
+Why: The Bloc did not exist until 1991; the NDP's 31 seats were enough.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (John Diefenbaker: elections won, John Diefenbaker: elections lost, John Diefenbaker: election story, Lester B. Pearson: elections won).
-Model: In which federal elections did John Diefenbaker win government as leader? 1957, 1958, 1962. In which election did John Diefenbaker lose power or lose as leader? 1963. What is the key election note on John Diefenbaker? Won the biggest majority then recorded in 1958, with 208 of 265 seats, but lost in 1963.
-
-Type: explain
-Q: Compare John Diefenbaker: elections won and John Diefenbaker: elections lost. What is each one, and what is the key difference between them?
-Model: In which federal elections did John Diefenbaker win government as leader? 1957, 1958, 1962. In which election did John Diefenbaker lose power or lose as leader? 1963.
-
-Type: explain
-Q: Compare John Diefenbaker: election story and Lester B. Pearson: elections won. What is each one, and what is the key difference between them?
-Model: What is the key election note on John Diefenbaker? Won the biggest majority then recorded in 1958, with 208 of 265 seats, but lost in 1963. In which federal elections did Lester B. Pearson win government as leader? 1963, 1965.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: John Diefenbaker: elections won ; John Diefenbaker: election story ; John Diefenbaker: elections lost ; Pierre Trudeau: elections won ; Pierre Trudeau: elections lost
-Why: John Diefenbaker: elections won: 1957. John Diefenbaker: election story: 1958. John Diefenbaker: elections lost: 1963. Pierre Trudeau: elections won: 1968. Pierre Trudeau: elections lost: 1979.
+Q: How did Pearson's minority governments manage to pass major programs like medicare and the Canada Pension Plan?
+Model: Pearson needed votes from other parties to survive, and the NDP and others supported social programs they had long wanted. That shared interest let him pass big reforms without a majority, while the risk of defeat pushed him to compromise.
+Why: Minority Parliaments can be productive when parties share goals.

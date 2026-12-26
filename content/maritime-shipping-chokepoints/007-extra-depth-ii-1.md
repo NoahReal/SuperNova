@@ -1,90 +1,84 @@
 ---
 id: extra-depth-ii-1
-title: Suez, Ever Given and Panama
+title: Suez, the Ever Given and the other great straits
 unit: extra-depth-ii
 visuals: photo:Suez | map:China | links
+sources: 2021 Suez Canal obstruction, Wikipedia => https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction ;; Bosporus, Wikipedia => https://en.wikipedia.org/wiki/Bosporus ;; Montreux Convention Regarding the Regime of the Straits, Wikipedia => https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits ;; Strait of Malacca, Wikipedia => https://en.wikipedia.org/wiki/Strait_of_Malacca
 ---
 
 ## Why it matters
 
-In this lesson: Suez, Ever Given, Panama, Neopanamax, Malacca, Hormuz, Bab-el-Mandeb and Bosphorus.
+In this lesson: the Suez Canal, the Ever Given, Neopanamax locks, the Strait of Malacca, the Strait of Hormuz and the Bosphorus.
+
+In March 2021 one ship stuck sideways in a canal held up billions of dollars of goods a day. That week showed how much of the world economy runs through a few narrow strips of water, and how little slack the system has.
 
 ## The basic idea
 
-Why is Suez important? It links Asia and Europe, saving a trip around Africa.
+A chokepoint is dangerous because traffic has nowhere else to go, so even a short closure ripples across the world.
 
-What happened in March 2021? The Ever Given blocked the Suez Canal for six days.
+The **Suez Canal** carried roughly 12 percent of world trade before the Red Sea crisis. On March 23, 2021, the **Ever Given**, a 400-metre container ship carrying about 20,000 TEU, was pushed by strong winds and wedged across the canal. Dredgers and tugs freed it on March 29. By then at least 369 ships were queued at either end.
 
-What limits Panama Canal capacity? Water levels and lock size.
+The **Panama Canal** is limited by lock size and by fresh water from Gatun Lake. The **Neopanamax** locks opened in 2016 for ships up to 366 metres long.
 
-What is a neopanamax ship? A vessel sized for the expanded locks opened in 2016.
-
-Why is the Strait of Malacca critical? A major route between the Indian and Pacific Oceans.
-
-What passes through Hormuz? About a fifth of global oil.
-
-What is Bab-el-Mandeb? A strait linking the Red Sea and Gulf of Aden.
-
-What is the Bosphorus? A strait through Istanbul linking the Black Sea and Mediterranean.
+The **Strait of Malacca**, between Malaysia, Singapore and Indonesia, is the main link between the Indian and Pacific Oceans. Its Singapore end narrows to under 3 kilometres of usable channel, and most of the oil bound for China, Japan and South Korea passes through it.
 
 ## How it works
 
-Suez: 12 percent of trade.
+Each chokepoint has its own rules and risks. The **Strait of Hormuz**, the only sea exit from the Persian Gulf, carried about a fifth of the world's oil until traffic nearly stopped after the war with Iran began in late February 2026. **Bab-el-Mandeb**, at the Red Sea's southern end, controls access to Suez; Houthi attacks from late 2023 sent most container lines around Africa.
 
-Malacca: China oil.
+The **Bosphorus** runs through the middle of Istanbul and is about 700 metres wide at its narrowest. Under the **Montreux Convention** of 1936, merchant ships pass freely in peacetime, but Turkey controls warship movements. In 2022, Turkey used it to close the straits to warships of countries at war, including Russia's.
+
+Example: Lloyd's List estimated that the Ever Given blockage held up about $9.6 billion of trade each day. Over six days that is 9.6 × 6 ≈ $58 billion of goods delayed. Most of it was not lost, only late, but ports in Europe then received a wave of ships at once, and the knock-on congestion lasted for weeks.
+
+## Watch out for
+
+A canal and a strait are different. A canal such as Suez or Panama is built and run by one country, which sets tolls and rules. A strait such as Hormuz or Malacca is a natural passage, and international law gives ships a right to pass through it, though the coastal states can still disrupt traffic in a conflict.
 
 ## Questions
 
-Type: recall
-Q: Why is Suez important?
-A: It links Asia and Europe, saving a trip around Africa.
-Choices: Gulf of Aden and Gulf of Guinea. ; They link the Baltic to the North Sea.
-Why: 12 percent of trade.
-
-Type: recall
-Q: What happened in March 2021?
-A: The Ever Given blocked the Suez Canal for six days.
-Choices: Time a container stays in a terminal. ; A major route between the Indian and Pacific Oceans.
+Type: short
+Q: In which year did the Ever Given block the Suez Canal?
+A: 2021
+Also: March 2021 ; in 2021
+Choices: 2016 ; 2019 ; 2023
+Why: It ran aground on March 23 and was freed on March 29.
 
 Type: short
-Q: What limits Panama Canal capacity?
-A: Water levels and lock size.
-Choices: The Atlantic-Mediterranean entrance. ; Red Sea attacks.
-
-Type: recall
-Q: What is a neopanamax ship?
-A: A vessel sized for the expanded locks opened in 2016.
-Choices: They link the Baltic to the North Sea. ; A strait linking the Red Sea and Gulf of Aden.
-
-Type: recall
-Q: Why is the Strait of Malacca critical?
-A: A major route between the Indian and Pacific Oceans.
-Choices: Gulf of Aden and Gulf of Guinea. ; A strait linking the Red Sea and Gulf of Aden.
-Why: China oil.
+Q: About how long was the Suez Canal blocked by the Ever Given?
+A: Six days
+Also: 6 days ; about a week
+Choices: Six hours ; Six weeks ; Six months
+Why: Dredging and tugs at high tide finally refloated it.
 
 Type: short
-Q: What passes through Hormuz?
-A: About a fifth of global oil.
-Choices: Roll-on roll-off for vehicles. ; Crude oil.
+Q: Which strait links the Indian Ocean to the South China Sea past Singapore?
+A: The Strait of Malacca
+Also: Malacca ; Strait of Malacca
+Choices: The Strait of Hormuz ; The Bosphorus ; The Lombok Strait
+Why: Most oil for China, Japan and South Korea passes through it.
 
-Type: recall
-Q: What is Bab-el-Mandeb?
-A: A strait linking the Red Sea and Gulf of Aden.
-Choices: A cap on sulphur in marine fuel. ; Gulf of Aden and Gulf of Guinea.
+Type: short
+Q: Which strait runs through the middle of Istanbul?
+A: The Bosphorus
+Also: Bosporus ; Bosphorus
+Choices: The Dardanelles ; The Strait of Gibraltar ; Bab-el-Mandeb
+Why: It links the Black Sea to the Sea of Marmara and on to the Mediterranean.
 
-Type: recall
-Q: What is the Bosphorus?
-A: A strait through Istanbul linking the Black Sea and Mediterranean.
-Choices: Demand surges and labour or equipment shortages. ; The Ever Given blocked the Suez Canal for six days.
+Type: short
+Q: Which 1936 treaty governs ships passing through the Turkish straits?
+A: The Montreux Convention
+Also: Montreux ; Montreux Convention
+Choices: The Treaty of Versailles ; The Treaty of Lausanne ; UNCLOS
+Why: It lets merchant ships pass freely while Turkey controls warships.
+
+Type: short
+Q: What limits how many ships the Panama Canal can handle?
+A: Lock size and water from Gatun Lake
+Also: water levels ; lock size ; fresh water
+Choices: Tides in the Pacific ; The width of the Atlantic entrance ; Ice in winter
+Why: Every transit uses fresh lake water, so droughts force cuts.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Suez, Ever Given, Panama, Neopanamax).
-Model: Why is Suez important? It links Asia and Europe, saving a trip around Africa. What happened in March 2021? The Ever Given blocked the Suez Canal for six days. What limits Panama Canal capacity? Water levels and lock size.
-
-Type: explain
-Q: Compare Suez and Ever Given. What is each one, and what is the key difference between them?
-Model: Why is Suez important? It links Asia and Europe, saving a trip around Africa. What happened in March 2021? The Ever Given blocked the Suez Canal for six days.
-
-Type: explain
-Q: Compare Panama and Neopanamax. What is each one, and what is the key difference between them?
-Model: What limits Panama Canal capacity? Water levels and lock size. What is a neopanamax ship? A vessel sized for the expanded locks opened in 2016.
+Q: Why did the Ever Given cause problems for weeks even though the canal reopened after six days?
+Model: Hundreds of ships had queued, so when the canal reopened they all arrived at European and Asian ports in a bunch. Ports couldn't unload them at once, schedules were thrown off and containers ended up in the wrong places, so delays spread long after the canal itself was clear.
+Why: A chokepoint closure is a timing shock that spreads through every later port call.

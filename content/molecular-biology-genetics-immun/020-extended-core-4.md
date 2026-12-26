@@ -1,130 +1,84 @@
 ---
 id: extended-core-4
-title: Chromosomes, Karyotype and Punnett
+title: Chromosomes, karyotypes, inheritance patterns, evolution and speciation
 unit: extended-core
 visuals: photo:Karyotype | links
 builds_on: extended-core-3
 photo_from: pre-course-biology/extended-core-4
+sources: Karyotype, Wikipedia => https://en.wikipedia.org/wiki/Karyotype ;; Down syndrome, Wikipedia => https://en.wikipedia.org/wiki/Down_syndrome ;; Dominance (genetics), Wikipedia => https://en.wikipedia.org/wiki/Dominance_(genetics) ;; Speciation, Wikipedia => https://en.wikipedia.org/wiki/Speciation
 ---
 
 ## Why it matters
 
-In this lesson: Chromosomes, Karyotype, Punnett, Incomplete dominance, Sex linkage, Evolution evidence, Adaptation and Speciation.
+In this lesson: Chromosomes and karyotypes, Punnett squares, Incomplete dominance, Sex linkage, Evidence for evolution and Speciation.
 
-Gametes have 23. It detects abnormalities.
+Chromosome counts are checked in prenatal tests, inheritance patterns explain family medical histories, and speciation explains where the millions of species on Earth came from. This lesson moves from a single cell's chromosomes to the origin of new species.
 
 ## The basic idea
 
-How many chromosomes do humans have? 46 in 23 pairs.
+Humans have **46 chromosomes in 23 pairs**: 22 pairs of autosomes and one pair of sex chromosomes. Gametes have 23. A **karyotype** is a picture of a cell's chromosomes, arranged in pairs by size and banding, used to spot missing, extra or rearranged chromosomes.
 
-What does a karyotype show? The chromosomes of a cell.
+A **Punnett square** shows the probabilities of offspring genotypes. In **incomplete dominance**, heterozygotes show a blend: red and white snapdragons give pink offspring. **X-linked traits** are more common in males because males have one X, so a single recessive allele shows.
 
-What does a Punnett square predict? Probabilities of offspring genotypes.
+Evidence for **evolution** comes from fossils, comparative anatomy (the same bones in a human arm, a bat wing and a whale flipper), DNA similarities and change observed directly in living populations. An **adaptation** is a trait that improves survival or reproduction in a particular environment.
 
-What is incomplete dominance? Heterozygotes show a blend of traits.
-
-Why are X-linked traits more common in males? Males have one X chromosome, so one recessive allele shows.
-
-What evidence supports evolution? Fossils, comparative anatomy, DNA and observed change.
-
-What is an adaptation? A trait that improves survival or reproduction in an environment.
-
-How does speciation occur? Populations become isolated and diverge until they cannot interbreed.
+**Speciation** happens when populations become isolated, by a mountain range, an ocean or a difference in timing, and diverge until they can no longer interbreed.
 
 ## How it works
 
-Chromosomes: Gametes have 23.
+Example: The karyotype of Down syndrome. In 1959 the French researcher Jérôme Lejeune, with Marthe Gautier and Raymond Turpin, reported that children with Down syndrome have 47 chromosomes, with three copies of chromosome 21 instead of two. It was the first condition linked to an extra chromosome. It usually arises when chromosome 21 fails to separate during meiosis, so an egg or sperm carries two copies; fertilization adds a third. A karyotype shows the three copies plainly, and prenatal screening now looks for the same thing. The chance rises with the mother's age.
 
-Karyotype: It detects abnormalities.
-
-Punnett: It models inheritance.
-
-Incomplete dominance: Red and white give pink.
-
-Sex linkage: Colour blindness is an example.
-
-Evolution evidence: Many lines agree.
-
-Adaptation: Selection shapes it.
-
-Speciation: It creates new species.
+Incomplete dominance changes the ratios. Cross two pink snapdragons (RW x RW). The Punnett square gives RR, RW, WR and WW, so the offspring are 1/4 red, 1/2 pink and 1/4 white, a 1:2:1 ratio of phenotypes as well as genotypes. With complete dominance, the same cross would give a 3:1 ratio.
 
 ## Watch out for
 
-Chromosomes: Saying 23 in body cells.
-
-Karyotype: Showing genes.
-
-Punnett: Predicting certainty.
-
-Incomplete dominance: Mixing with codominance.
-
-Sex linkage: Saying Y carries it.
-
-Evolution evidence: Citing one source.
-
-Adaptation: Saying organisms choose them.
-
-Speciation: Saying it is sudden.
+Incomplete dominance is not the same as codominance. In incomplete dominance, the heterozygote is an in-between blend (pink). In codominance, both traits show fully side by side, as in AB blood type, where both A and B markers appear on red blood cells.
 
 ## Questions
 
 Type: short
-Q: How many chromosomes do humans have?
-A: 46 in 23 pairs.
-Choices: Resources, predators, disease and space. ; Defend the body against infection.
-Why: Gametes have 23. Saying 23 in body cells.
+Q: How many chromosomes does a typical human body cell have?
+A: 46
+Also: 46 in 23 pairs ; forty-six
+Choices: 23 ; 48 ; 44
+Why: 22 pairs of autosomes plus one pair of sex chromosomes.
 
 Type: short
-Q: What does a karyotype show?
-A: The chromosomes of a cell.
-Choices: Resources, predators, disease and space. ; Build proteins.
-Why: It detects abnormalities. Showing genes.
+Q: What is a karyotype?
+A: A picture of a cell's chromosomes arranged in pairs
+Also: an image of the chromosomes
+Choices: A list of a person's genes ; A type of blood test for sugar ; A family tree
+Why: It shows the number and structure of chromosomes.
 
 Type: short
-Q: What does a Punnett square predict?
-A: Probabilities of offspring genotypes.
-Choices: Making and transporting proteins and lipids. ; Heterozygotes show a blend of traits.
-Why: It models inheritance. Predicting certainty.
+Q: How many copies of chromosome 21 do people with Down syndrome usually have?
+A: Three
+Also: 3
+Choices: One ; Two ; Four
+Why: Lejeune's team reported this extra copy in 1959.
 
 Type: short
-Q: What is incomplete dominance?
-A: Heterozygotes show a blend of traits.
-Choices: In the small intestine. ; In the cytoplasm.
-Why: Red and white give pink. Mixing with codominance.
+Q: Two pink snapdragons (incomplete dominance) are crossed. What fraction of offspring are pink?
+A: 1/2
+Also: 50% ; half
+Choices: 1/4 ; 3/4 ; All of them
+Why: RW x RW gives 1/4 RR red, 1/2 RW pink and 1/4 WW white.
 
-Type: recall
-Q: Why are X-linked traits more common in males?
-A: Males have one X chromosome, so one recessive allele shows.
-Choices: Hormones travel in blood and act more slowly and longer. ; A DNA segment coding for a product like a protein.
-Why: Colour blindness is an example. Saying Y carries it.
+Type: short
+Q: Which is evidence for evolution from comparative anatomy?
+A: The same bone pattern in a human arm, a bat wing and a whale flipper
+Also: homologous structures
+Choices: All animals have the same number of cells ; Every species lives in the same habitat ; Fossils never change over time
+Why: Shared structures point to a common ancestor.
 
-Type: recall
-Q: What evidence supports evolution?
-A: Fossils, comparative anatomy, DNA and observed change.
-Choices: They lack cell structure and need hosts to replicate. ; Cells, metabolism, growth, reproduction, response and homeostasis.
-Why: Many lines agree. Citing one source.
-
-Type: recall
-Q: What is an adaptation?
-A: A trait that improves survival or reproduction in an environment.
-Choices: A DNA segment coding for a product like a protein. ; Populations become isolated and diverge until they cannot interbreed.
-Why: Selection shapes it. Saying organisms choose them.
-
-Type: recall
-Q: How does speciation occur?
-A: Populations become isolated and diverge until they cannot interbreed.
-Choices: Moving substances against a gradient using energy. ; Cells, metabolism, growth, reproduction, response and homeostasis.
-Why: It creates new species. Saying it is sudden.
+Type: short
+Q: How does speciation usually begin?
+A: Populations become isolated and diverge
+Also: isolation of populations
+Choices: One animal decides to change ; All members of a species mate more ; A species stops reproducing
+Why: Over time, isolated populations can no longer interbreed.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Chromosomes, Karyotype, Punnett, Incomplete dominance).
-Model: How many chromosomes do humans have? 46 in 23 pairs. What does a karyotype show? The chromosomes of a cell. What does a Punnett square predict? Probabilities of offspring genotypes.
-
-Type: explain
-Q: Compare Chromosomes and Karyotype. What is each one, and what is the key difference between them?
-Model: How many chromosomes do humans have? 46 in 23 pairs. What does a karyotype show? The chromosomes of a cell.
-
-Type: explain
-Q: Compare Punnett and Incomplete dominance. What is each one, and what is the key difference between them?
-Model: What does a Punnett square predict? Probabilities of offspring genotypes. What is incomplete dominance? Heterozygotes show a blend of traits.
+Q: How can an error in meiosis lead to a child with an extra chromosome?
+Model: In meiosis, each pair of chromosomes should separate so that each gamete gets one copy. If a pair fails to separate, called nondisjunction, one gamete gets two copies of that chromosome. When it joins a normal gamete at fertilization, the embryo ends up with three copies, as with chromosome 21 in Down syndrome.
+Why: Chromosome number depends on accurate separation during meiosis.

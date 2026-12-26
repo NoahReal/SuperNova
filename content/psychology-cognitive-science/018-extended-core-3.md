@@ -54,7 +54,7 @@ Type: short
 Q: What is the difference between sensation and perception?
 A: Sensation detects stimuli; perception interprets them
 Also: detecting versus interpreting
-Choices: They are the same thing ; Sensation interprets; perception detects ; Perception happens only in sleep
+Choices: They are the same thing ; Sensation interprets and perception detects ; Perception happens only in sleep
 Why: Illusions show perception is active interpretation.
 
 Type: short

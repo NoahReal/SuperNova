@@ -1,124 +1,78 @@
 ---
 id: extra-depth-ii-1
-title: Sun Tzu, Clausewitz and Fog of war
+title: Fog, friction and the centre of gravity
 unit: extra-depth-ii
 visuals: photo:Center of mass | map:Germany | links
+sources: Fog of war, Wikipedia => https://en.wikipedia.org/wiki/Fog_of_war ;; Center of gravity (military), Wikipedia => https://en.wikipedia.org/wiki/Center_of_gravity_(military) ;; Battle of Marathon, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Marathon ;; On War, Wikipedia => https://en.wikipedia.org/wiki/On_War
 ---
 
 ## Why it matters
 
-In this lesson: Sun Tzu, Clausewitz, Fog of war, Friction, Center of gravity, Blitzkrieg, Trench warfare and Marathon.
+In this lesson: Sun Tzu and Clausewitz compared, the fog of war, friction, the centre of gravity, why blitzkrieg and trench warfare happened, and the Battle of Marathon.
+
+Clausewitz gave strategists a vocabulary that is still used in every staff college and plenty of boardrooms. "Fog," "friction" and "centre of gravity" describe why even good plans go wrong and where to aim your effort. They are as useful for a startup or a sports team as for an army.
 
 ## The basic idea
 
-What is Sun Tzu's central idea? Win without fighting where possible.
+Sun Tzu and Clausewitz agree more than people think. Sun Tzu stressed deception, preparation and winning without a fight where possible. Clausewitz stressed that war serves politics and that once fighting starts, it tends toward extremes. Neither said fighting is always the answer.
 
-What did Clausewitz say war is? A continuation of politics by other means.
-
-What is the fog of war? Uncertainty in military operations.
-
-What is friction in Clausewitz's sense? The many small difficulties that make simple things hard in war.
-
-What is a center of gravity? The source of an enemy's strength.
-
-What is blitzkrieg? Fast combined arms offensives using armour and air power.
-
-Why did trench warfare dominate World War I? Defensive firepower beat offensive mobility.
-
-What was the Battle of Marathon? A 490 BC Athenian victory over Persia.
+Clausewitz added three key ideas. **Fog of war** is the uncertainty commanders face: reports are late, incomplete or wrong, and the enemy hides its intentions. **Friction** is the pile-up of small problems, such as fatigue, rain, broken equipment and misunderstood orders, that makes "everything in war very simple, but the simplest thing difficult," as he put it. The **centre of gravity** is "the hub of all power and movement" on which the enemy depends. It might be an army, an alliance, a leader or public will. Strike it, and the rest collapses.
 
 ## How it works
 
-Sun Tzu: The Art of War stresses deception and preparation.
+Technology shifts where friction and the centre of gravity lie. In the First World War, machine guns and artillery made defence so strong that armies dug into trenches. By 1939 and 1940, Germany's **blitzkrieg** used tanks, aircraft and radio to move faster than the enemy's decision-making, aiming at command and morale rather than every soldier.
 
-Clausewitz: He wrote On War.
-
-Fog of war: It limits decisions.
-
-Friction: It separates plans from reality.
-
-Center of gravity: Attack it to win.
-
-Blitzkrieg: Germany used it in 1939 and 1940.
-
-Trench warfare: Machine guns and artillery mattered.
-
-Marathon: It ended the first Persian invasion.
+Example: The Battle of Marathon, 490 BCE. A Persian force landed on the plain of Marathon, about 40 kilometres from Athens. About 10,000 Athenians and some 1,000 allies from Plataea faced a larger Persian army. The Greeks, under the general Miltiades, thinned their centre and strengthened their wings, then charged. The wings beat the Persians on either side and turned inward. According to the historian Herodotus, about 6,400 Persians died against 192 Athenians. The Athenians had found the Persian weak point, their flanks, and hit it hard. The victory ended the first Persian invasion of Greece; the second, ten years later, brought Thermopylae.
 
 ## Watch out for
 
-Sun Tzu: Saying fight always.
-
-Clausewitz: Calling it pure violence.
-
-Fog of war: Calling it weather.
-
-Center of gravity: Saying the capital only.
-
-Blitzkrieg: Calling it trench war.
-
-Trench warfare: Saying poor generals only.
-
-Marathon: Dating it to 480 BC.
+The centre of gravity is not automatically the enemy capital. Napoleon took Moscow in 1812 and still lost, because Russia's real strength was its army and its will to keep fighting, not the city. Also, do not mix up Marathon (490 BCE) with Thermopylae (480 BCE); they belong to two different Persian invasions.
 
 ## Questions
 
 Type: short
-Q: What is Sun Tzu's central idea?
-A: Win without fighting where possible.
-Choices: Supply failure, distance and winter attrition. ; Defensive firepower beat offensive mobility.
-Why: The Art of War stresses deception and preparation. Saying fight always.
-
-Type: recall
-Q: What did Clausewitz say war is?
-A: A continuation of politics by other means.
-Choices: Combined arms of phalanx and cavalry with tactical flexibility. ; Speed, concentration of force and corps system.
-Why: He wrote On War. Calling it pure violence.
+Q: What term describes the uncertainty commanders face about the enemy and the battlefield?
+A: Fog of war
+Also: the fog of war
+Choices: Friction ; Centre of gravity ; Culmination
+Why: Reports are often late, incomplete or wrong.
 
 Type: short
-Q: What is the fog of war?
-A: Uncertainty in military operations.
-Choices: William of Normandy defeated Harold. ; Securing and winning over the population.
-Why: It limits decisions. Calling it weather.
-
-Type: recall
-Q: What is friction in Clausewitz's sense?
-A: The many small difficulties that make simple things hard in war.
-Choices: Armies cannot fight without supplies and transport. ; It destroyed four Japanese carriers in 1942.
-Why: It separates plans from reality.
+Q: What did Clausewitz call the small difficulties that make simple things hard in war?
+A: Friction
+Also: friction
+Choices: Fog of war ; Attrition ; Inertia
+Why: Fatigue, weather and confusion pile up and slow everything.
 
 Type: short
-Q: What is a center of gravity?
-A: The source of an enemy's strength.
-Choices: Uncertainty in military operations. ; Mutually assured destruction.
-Why: Attack it to win. Saying the capital only.
-
-Type: recall
-Q: What is blitzkrieg?
-A: Fast combined arms offensives using armour and air power.
-Choices: The German Sixth Army was lost in 1943. ; It destroyed four Japanese carriers in 1942.
-Why: Germany used it in 1939 and 1940. Calling it trench war.
+Q: What is the "centre of gravity" in Clausewitz's theory?
+A: The source of the enemy's strength
+Also: the hub of all power and movement ; the enemy's key source of power
+Choices: The middle of the battlefield ; The heaviest unit in an army ; The enemy's capital, always
+Why: Hitting it can cause the rest of the enemy's effort to collapse.
 
 Type: short
-Q: Why did trench warfare dominate World War I?
-A: Defensive firepower beat offensive mobility.
-Choices: Preventing attack by threatening unacceptable retaliation. ; Mutually assured destruction.
-Why: Machine guns and artillery mattered. Saying poor generals only.
+Q: In which year was the Battle of Marathon fought?
+A: 490 BCE
+Also: 490 BC ; 490
+Choices: 480 BCE ; 331 BCE ; 216 BCE
+Why: It ended the first Persian invasion; Thermopylae came in 480 BCE.
 
-Type: recall
-Q: What was the Battle of Marathon?
-A: A 490 BC Athenian victory over Persia.
-Choices: Hannibal's double envelopment destroyed a larger Roman army in 216 BC. ; Integrating infantry, armour, artillery and air for mutual support.
-Why: It ended the first Persian invasion. Dating it to 480 BC.
+Type: short
+Q: Which Athenian general led the Greeks at Marathon?
+A: Miltiades
+Also: Miltiades the Younger
+Choices: Leonidas ; Pericles ; Themistocles
+Why: He thinned the centre and strengthened the wings.
+
+Type: short
+Q: Why did Napoleon's capture of Moscow in 1812 not win the war?
+A: Russia's centre of gravity was its army and will, not the city
+Also: Moscow was not the centre of gravity
+Choices: He captured the wrong city ; Russia surrendered too late ; The city was already in British hands
+Why: Russia kept fighting, and Napoleon's army collapsed in retreat.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Sun Tzu, Clausewitz, Fog of war, Friction).
-Model: What is Sun Tzu's central idea? Win without fighting where possible. What did Clausewitz say war is? A continuation of politics by other means. What is the fog of war? Uncertainty in military operations.
-
-Type: explain
-Q: Compare Sun Tzu and Clausewitz. What is each one, and what is the key difference between them?
-Model: What is Sun Tzu's central idea? Win without fighting where possible. What did Clausewitz say war is? A continuation of politics by other means.
-
-Type: explain
-Q: Compare Fog of war and Friction. What is each one, and what is the key difference between them?
-Model: What is the fog of war? Uncertainty in military operations. What is friction in Clausewitz's sense? The many small difficulties that make simple things hard in war.
+Q: Why might a carefully planned attack fail even when the planners did nothing obviously wrong?
+Model: Clausewitz's friction means countless small problems, such as delays, bad weather, tired soldiers and misunderstood orders, add up and slow every action. The fog of war means commanders act on incomplete or wrong information. Together they open a gap between the plan and what actually happens.
+Why: Good strategists plan for friction and uncertainty instead of assuming they away.

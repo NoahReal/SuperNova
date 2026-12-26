@@ -1,78 +1,83 @@
 ---
 id: solar-system-2
-title: Jupiter, Saturn and Uranus
+title: The giant planets, Pluto and the icy edge of the Solar System
 unit: solar-system
 visuals: photo:Jupiter | links
 builds_on: solar-system-1
+sources: Jupiter, Wikipedia => https://en.wikipedia.org/wiki/Jupiter ;; Discovery of Neptune, Wikipedia => https://en.wikipedia.org/wiki/Discovery_of_Neptune ;; New Horizons, Wikipedia => https://en.wikipedia.org/wiki/New_Horizons ;; Halley's Comet, Wikipedia => https://en.wikipedia.org/wiki/Halley%27s_Comet
 ---
 
 ## Why it matters
 
-In this lesson: Jupiter, Saturn, Uranus, Neptune, Pluto, Kuiper Belt and Oort Cloud and Comets.
+In this lesson: Jupiter, Saturn, Uranus, Neptune, Pluto, the Kuiper Belt and Oort Cloud, and comets.
+
+The outer Solar System is a place of giants and ice. Its planets hold oceans under ice that might host life, a planet found with pencil and paper, and the comets that have inspired awe and fear for thousands of years.
 
 ## The basic idea
 
-Jupiter: Largest planet; Great Red Spot storm; about 95 moons, including Ganymede (largest moon) and Europa.
+**Jupiter** is the largest planet, more than twice as massive as all the others combined. Its **Great Red Spot** is a storm wider than Earth. It has more than 90 known moons, including **Ganymede**, the largest moon in the Solar System, bigger than the planet Mercury, and **Europa**, which hides a salty ocean under its ice.
 
-Saturn: Famous ice rings; less dense than water; moon Titan has methane lakes.
+**Saturn** has the most spectacular rings, made mostly of ice chunks. It is less dense than water. Its moon **Titan** has a thick atmosphere and lakes of liquid methane.
 
-Uranus: Tilted on its side (about 98°); faint rings.
+**Uranus** is tipped on its side, tilted about 98 degrees, probably from an ancient collision. William Herschel discovered it in 1781. **Neptune** has the fastest winds measured in the Solar System, over 2,000 km/h.
 
-Neptune: Fastest winds (over 2,000 km/h); found through maths in 1846.
+**Pluto** was reclassified as a dwarf planet in 2006. NASA's New Horizons probe flew past in July 2015 and found a huge heart-shaped plain of nitrogen ice.
 
-## More to know
+Beyond Neptune lies the **Kuiper Belt** of icy bodies, and far beyond that the vast **Oort Cloud**. They are the source of **comets**: icy "dirty snowballs" that grow glowing tails, always pointing away from the Sun, as they warm up.
 
-Pluto: Reclassified from planet in 2006; heart-shaped glacier seen by New Horizons (2015).
+## How it works
 
-Kuiper Belt and Oort Cloud: Icy bodies beyond Neptune; source of comets.
+A comet's tail points away from the Sun, not behind the comet, because sunlight and the solar wind push the gas and dust outward. When a comet is heading back out to the far Solar System, its tail actually leads the way.
 
-Comets: Icy "dirty snowballs" with tails pointing away from the Sun; Halley's Comet returns about every 76 years (next 2061).
+Example: Neptune was found by mathematics. Uranus was not moving quite as predicted, so French mathematician Urbain Le Verrier calculated where an unseen planet must be to tug on it. On September 23, 1846, Johann Galle in Berlin pointed his telescope there and found Neptune within about 1 degree of the predicted spot. Neptune is so far away, about 4.5 billion km, that its light takes 4,500,000,000 / 300,000 = 15,000 seconds, a little over 4 hours, to reach us.
+
+## Watch out for
+
+Saturn is not the only planet with rings. Jupiter, Uranus and Neptune all have faint ring systems. Saturn's are just by far the brightest and largest, because they are made of highly reflective water ice.
 
 ## Questions
 
 Type: short
-Q: Largest planet, Great Red Spot storm, about 95 moons, including Ganymede (largest moon) and Europa. Which solar system is this?
-A: Jupiter
-Choices: Comets ; Asteroid belt
+Q: Which is the largest moon in the Solar System?
+A: Ganymede
+Choices: Titan ; Europa ; Earth's Moon
+Why: Jupiter's Ganymede is even bigger than the planet Mercury.
 
 Type: short
-Q: Famous ice rings, less dense than water, moon Titan has methane lakes. Which solar system is this?
+Q: Which planet is less dense than water?
 A: Saturn
-Choices: Asteroid belt ; Earth
+Choices: Jupiter ; Neptune ; Mars
+Why: Its average density is below that of water.
 
 Type: short
-Q: Tilted on its side (about 98°), faint rings. Which solar system is this?
-A: Uranus
-Choices: Neptune ; Pluto
+Q: What makes Uranus unusual among the planets?
+A: It is tipped on its side
+Also: tilted about 98 degrees ; tilted on its side
+Choices: It has no atmosphere ; It spins faster than light ; It is the closest to the Sun
+Why: A tilt of about 98 degrees means it rolls around the Sun.
 
 Type: short
-Q: Fastest winds (over 2,000 km/h), found through maths in 1846. Which solar system is this?
-A: Neptune
-Choices: Jupiter ; Earth
+Q: How was Neptune discovered in 1846?
+A: Through calculations of its pull on Uranus
+Also: by mathematics ; predicted by maths
+Choices: By a space probe ; By accident while watching the Moon ; From ancient star charts
+Why: Le Verrier predicted its position and Galle found it within about 1 degree.
 
 Type: short
-Q: Reclassified from planet in 2006, heart-shaped glacier seen by New Horizons (2015). Which solar system is this?
-A: Pluto
-Choices: Uranus ; Venus
+Q: When did New Horizons fly past Pluto?
+A: July 2015
+Also: 2015
+Choices: 1986 ; 2006 ; 2021
+Why: It revealed a heart-shaped plain of nitrogen ice.
 
 Type: short
-Q: Icy bodies beyond Neptune, source of comets. Which solar system is this?
-A: Kuiper Belt and Oort Cloud
-Choices: Venus ; Pluto
+Q: Which way does a comet's tail point?
+A: Away from the Sun
+Choices: Behind the comet ; Toward the Sun ; Toward Earth
+Why: Sunlight and the solar wind push gas and dust outward.
 
 Type: short
-Q: Icy "dirty snowballs" with tails pointing away from the Sun, Halley's Comet returns about every 76 years (next 2061). Which solar system is this?
-A: Comets
-Choices: Moon ; Mercury
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Jupiter, Saturn, Uranus, Neptune).
-Model: Jupiter: Largest planet, Great Red Spot storm, about 95 moons, including Ganymede (largest moon) and Europa. Saturn: Famous ice rings, less dense than water, moon Titan has methane lakes. Uranus: Tilted on its side (about 98°), faint rings.
-
-Type: explain
-Q: Compare Jupiter and Saturn. What is each one, and what is the key difference between them?
-Model: Jupiter: Largest planet, Great Red Spot storm, about 95 moons, including Ganymede (largest moon) and Europa. Saturn: Famous ice rings, less dense than water, moon Titan has methane lakes.
-
-Type: explain
-Q: Compare Uranus and Neptune. What is each one, and what is the key difference between them?
-Model: Uranus: Tilted on its side (about 98°), faint rings. Neptune: Fastest winds (over 2,000 km/h), found through maths in 1846.
+Q: When is Halley's Comet next expected to return?
+A: 2061
+Choices: 2030 ; 2046 ; 2099
+Why: It returns about every 76 years; its last visit was in 1986.

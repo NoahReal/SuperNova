@@ -1,91 +1,82 @@
 ---
 id: electionsx-4
-title: William Lyon Mackenzie King:…, William Lyon Mackenzie King:… and R. B. Bennett: elections won
+title: King's record, Bennett's Depression and St. Laurent's fall
 unit: electionsx
 visuals: cmap:William Lyon Mackenzie King: elections l ; William Lyon Mackenzie King: election st ; R. B. Bennett: elections won ; R. B. Bennett: elections lost ; R. B. Bennett: election story ; Louis St. Laurent: elections won ; Louis St. Laurent: elections lost ; Louis St. Laurent: election story | links
 builds_on: electionsx-3
 photo_from: canadian-prime-ministers/elections-4
+sources: William Lyon Mackenzie King, Wikipedia => https://en.wikipedia.org/wiki/William_Lyon_Mackenzie_King ;; R. B. Bennett, Wikipedia => https://en.wikipedia.org/wiki/R._B._Bennett ;; Pipeline Debate, Wikipedia => https://en.wikipedia.org/wiki/Pipeline_Debate ;; 1957 Canadian federal election, Wikipedia => https://en.wikipedia.org/wiki/1957_Canadian_federal_election
 ---
 
 ## Why it matters
 
-In this lesson: William Lyon Mackenzie King: elections l, William Lyon Mackenzie King: election st, R. B. Bennett: elections won, R. B. Bennett: elections lost, R. B. Bennett: election story, Louis St. Laurent: elections won, Louis St. Laurent: elections lost and Louis St. Laurent: election story.
+In this lesson: Mackenzie King's election record and his one real defeat, R. B. Bennett's single win and loss, and Louis St. Laurent's two victories before the 1957 upset.
+
+King is the most electorally successful prime minister in Canadian history, yet he was also the one beaten by the Depression. His successor's fall in 1957 shows how even a popular government can lose when voters think it has grown arrogant.
 
 ## The basic idea
 
-In which election did William Lyon Mackenzie King lose power or lose as leader? 1930.
+King won often, lost once, and outlasted everyone.
 
-What is the key election note on William Lyon Mackenzie King? Longest-serving PM at 21 years and 154 days. In 1925 the Liberals won fewer seats than the Conservatives yet kept power.
+King led the Liberals to power in 1921, held on after 1925, won again in 1926, then lost in 1930. He came back to win in 1935, 1940 and 1945, and retired in 1948 with a total of 21 years and 154 days in office, the longest of any prime minister.
 
-In which federal elections did R. B. Bennett win government as leader? 1930.
+R. B. Bennett beat King in 1930, as the Depression was beginning, promising to "blast" Canada's way into world markets with high tariffs. Conditions only got worse, and in 1935 King returned with a large majority. Bennett won one election and lost one.
 
-In which election did R. B. Bennett lose power or lose as leader? 1935.
+## How it works
 
-## More to know
+Louis St. Laurent, King's successor, won big in 1949 and 1953. Voters liked "Uncle Louis," and the economy boomed. But in 1956 his government used closure repeatedly to force a bill through the House funding the TransCanada gas pipeline, cutting off debate to meet a construction deadline. The Pipeline Debate made the Liberals look arrogant after 22 years in power.
 
-What is the key election note on R. B. Bennett? Governed through the worst of the Great Depression and was defeated in 1935.
+In 1957 John Diefenbaker's Progressive Conservatives won a narrow upset. St. Laurent, now 75, resigned rather than try to govern with fewer seats.
 
-In which federal elections did Louis St. Laurent win government as leader? 1949, 1953.
+Example: The 1957 result. The PCs won 112 seats and the Liberals 105 out of 265. A majority needed 133 (half of 265 is 132.5), so Diefenbaker was 21 seats short (133 minus 112) and formed a minority government. The Liberals actually won slightly more of the popular vote, but the seat count decided it. A year later, in 1958, Diefenbaker called another election and won 208 seats, then the largest majority in Canadian history.
 
-In which election did Louis St. Laurent lose power or lose as leader? 1957.
+## Watch out for
 
-What is the key election note on Louis St. Laurent? Known as Uncle Louis; the Pipeline Debate helped end his government.
+Don't count 1925 as a clean King victory. The Conservatives won more seats that year, and King stayed in office only with Progressive support. His clear defeat was in 1930, when Bennett's Conservatives won a majority. Also, St. Laurent's 1957 loss was a seat loss, not a popular-vote loss.
 
 ## Questions
 
 Type: short
-Q: In which election did William Lyon Mackenzie King lose power or lose as leader?
-A: 1930.
-Choices: 1968, 1972, 1974, 1980. ; Jean Chrétien.
-
-Type: recall
-Q: What is the key election note on William Lyon Mackenzie King?
-A: Longest-serving PM at 21 years and 154 days. In 1925 the Liberals won fewer seats than the Conservatives yet kept power.
-Choices: No. Served 79 days and lost the 1984 election. ; Led a minority government weakened by the Sponsorship Scandal.
+Q: In which election did Mackenzie King clearly lose power?
+A: 1930
+Choices: 1925 ; 1935 ; 1945
+Why: Bennett's Conservatives won a majority as the Depression began.
 
 Type: short
-Q: In which federal elections did R. B. Bennett win government as leader?
-A: 1930.
-Choices: 2025. ; 1896.
+Q: How long did Mackenzie King serve as prime minister in total?
+A: About 21 and a half years
+Also: 21 years and 154 days ; 21 years ; over 21 years
+Choices: About 15 years ; About 18 years ; About 25 years
+Why: That total, across three stints, is the record.
 
 Type: short
-Q: In which election did R. B. Bennett lose power or lose as leader?
-A: 1935.
-Choices: 1878. ; 1980.
-
-Type: recall
-Q: What is the key election note on R. B. Bennett?
-A: Governed through the worst of the Great Depression and was defeated in 1935.
-Choices: Won 211 of 282 seats in 1984, the largest majority in Canadian history, Meech Lake and Charlottetown both failed. ; Macdonald in 1891 and Thompson in 1894.
+Q: In which election did R. B. Bennett win as leader?
+A: 1930
+Choices: 1926 ; 1935 ; 1925
+Why: He lost to King in 1935 after five hard Depression years.
 
 Type: short
-Q: In which federal elections did Louis St. Laurent win government as leader?
-A: 1949, 1953.
-Choices: 2011. ; 1979.
+Q: In which two elections did Louis St. Laurent win as leader?
+A: 1949 and 1953
+Also: 1949, 1953
+Choices: 1945 and 1949 ; 1953 and 1957 ; 1949 and 1957
+Why: He lost to Diefenbaker in 1957.
 
 Type: short
-Q: In which election did Louis St. Laurent lose power or lose as leader?
-A: 1957.
-Choices: 1993, 1997, 2000. ; 2025.
+Q: What 1956 controversy made the St. Laurent government look arrogant?
+A: The Pipeline Debate
+Also: pipeline debate ; the TransCanada pipeline closure fight
+Choices: The King-Byng affair ; The Avro Arrow cancellation ; The October Crisis
+Why: The government repeatedly cut off debate to pass pipeline funding.
 
-Type: recall
-Q: What is the key election note on Louis St. Laurent?
-A: Known as Uncle Louis, the Pipeline Debate helped end his government.
-Choices: Resigned in 1873 over the Pacific Scandal, then returned in 1878. Died in office in 1891. ; Served 79 days and lost the 1984 election.
+Type: short
+Q: How many seats short of a majority were Diefenbaker's PCs after the 1957 election?
+A: 21
+Also: twenty-one
+Choices: 7 ; 12 ; 33
+Why: They won 112, and a majority of 265 needed 133.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (William Lyon Mackenzie King: elections l, William Lyon Mackenzie King: election st, R. B. Bennett: elections won, R. B. Bennett: elections lost).
-Model: In which election did William Lyon Mackenzie King lose power or lose as leader? 1930. What is the key election note on William Lyon Mackenzie King? Longest-serving PM at 21 years and 154 days. In 1925 the Liberals won fewer seats than the Conservatives yet kept power. In which federal elections did R. B. Bennett win government as leader? 1930.
-
-Type: explain
-Q: Compare William Lyon Mackenzie King: elections lost and William Lyon Mackenzie King: election story. What is each one, and what is the key difference between them?
-Model: In which election did William Lyon Mackenzie King lose power or lose as leader? 1930. What is the key election note on William Lyon Mackenzie King? Longest-serving PM at 21 years and 154 days. In 1925 the Liberals won fewer seats than the Conservatives yet kept power.
-
-Type: explain
-Q: Compare R. B. Bennett: elections won and R. B. Bennett: elections lost. What is each one, and what is the key difference between them?
-Model: In which federal elections did R. B. Bennett win government as leader? 1930. In which election did R. B. Bennett lose power or lose as leader? 1935.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: William Lyon Mackenzie King: election story ; William Lyon Mackenzie King: elections lost ; R. B. Bennett: elections lost ; Louis St. Laurent: elections won ; Louis St. Laurent: elections lost
-Why: William Lyon Mackenzie King: election story: 1925. William Lyon Mackenzie King: elections lost: 1930. R. B. Bennett: elections lost: 1935. Louis St. Laurent: elections won: 1949. Louis St. Laurent: elections lost: 1957.
+Q: How did the Pipeline Debate help end 22 years of Liberal government in 1957?
+Model: To meet a construction deadline, the St. Laurent government used closure again and again to force pipeline funding through the House, limiting debate. Opponents and many voters saw this as contempt for Parliament from a party that had been in power too long, and Diefenbaker turned that feeling into a narrow win.
+Why: How a government passes laws can matter to voters as much as what it passes.

@@ -1,140 +1,86 @@
 ---
 id: championships-12
-title: Ligue 1 (France) 2007-08, 2008-09 and 2009-10
+title: Ligue 1 since 2007 and the first Ballon d'Or winners
 unit: championships
 visuals: cmap:Ligue 1 (France) 2007-08 ; Ligue 1 (France) 2008-09 ; Ligue 1 (France) 2009-10 ; Ligue 1 (France) 2010-11 ; Ligue 1 (France) 2011-12 ; Ligue 1 (France) 2012-13 ; Ligue 1 (France) 2013-14 ; Ligue 1 (France) 2014-15 | map:Monaco ; France ; Spain ; Italy | links
 builds_on: championships-11
+sources: List of French football champions, Wikipedia => https://en.wikipedia.org/wiki/List_of_French_football_champions ;; 2016–17 AS Monaco FC season, Wikipedia => https://en.wikipedia.org/wiki/2016%E2%80%9317_AS_Monaco_FC_season ;; Ballon d'Or, Wikipedia => https://en.wikipedia.org/wiki/Ballon_d%27Or ;; How Paris Saint-Germain won its record-extending 14th Ligue 1 title, Fox Sports => https://www.foxsports.com/articles/soccer/how-paris-saintgermain-won-its-recordextending-14th-ligue-1-title
 ---
 
 ## Why it matters
 
-In this lesson: Ligue 1 (France) 2007-08, Ligue 1 (France) 2008-09, Ligue 1 (France) 2009-10, Ligue 1 (France) 2010-11, Ligue 1 (France) 2011-12, Ligue 1 (France) 2012-13, Ligue 1 (France) 2013-14, Ligue 1 (France) 2014-15, Ligue 1 (France) 2015-16, Ligue 1 (France) 2016-17, Ligue 1 (France) 2017-18, Ligue 1 (France) 2018-19, Ligue 1 (France) 2019-20, Ligue 1 (France) 2020-21, Ligue 1 (France) 2021-22, Ligue 1 (France) 2022-23, Ligue 1 (France) 2023-24, Ligue 1 (France) 2024-25, Ligue 1 (France) 2025-26, Ballon d'Or (men) 1956, Ballon d'Or (men) 1957, Ballon d'Or (men) 1958, Ballon d'Or (men) 1959, Ballon d'Or (men) 1960, Ballon d'Or (men) 1961, Ballon d'Or (men) 1962, Ballon d'Or (men) 1963 and Ballon d'Or (men) 1964.
+In this lesson: Lyon's seventh straight title, the surprise champions Bordeaux, Marseille, Lille and Montpellier, the PSG era from 2013, Monaco's 2017 title, and the Ballon d'Or winners from 1956 to 1964.
+
+France's league shows how one takeover can reshape a competition: before 2012 it had many different champions, and since then PSG have won almost every year. The early Ballon d'Or list, meanwhile, is a roll call of the players who made European football.
 
 ## The basic idea
 
-Ligue 1 (France) 2007-08: Lyon's seventh straight.
+**Lyon** completed their seventh straight title in 2007-08. Then came four different champions in four years: Bordeaux in 2008-09, Marseille in 2009-10, Lille in 2010-11, and Montpellier in 2011-12, with Olivier Giroud the league's top scorer.
 
-Ligue 1 (France) 2008-09: Bordeaux.
+After Qatar Sports Investments bought **Paris Saint-Germain** in 2011, they won in 2012-13 and every season since, apart from three: Monaco in 2016-17 and Lille in 2020-21. PSG's 2025-26 title was their fifth in a row and their 14th in total, a French record.
 
-Who was the winner of Ligue 1 (France) 2009-10? Marseille.
+The **Ballon d'Or**, created by the magazine France Football in 1956, was at first only for European players. Stanley Matthews won the first, then Alfredo Di Stéfano in 1957 and 1959, Raymond Kopa in 1958, Luis Suárez of Spain in 1960, Omar Sívori in 1961, Josef Masopust of Czechoslovakia in 1962, Lev Yashin, the only goalkeeper winner, in 1963, and Scotland's Denis Law in 1964.
 
-Who was the winner of Ligue 1 (France) 2010-11? Lille.
+## How it works
 
-Ligue 1 (France) 2011-12: Montpellier.
+Breaking PSG's hold needs an exceptional season, usually from a young team that peaks at once and is then broken up by transfers.
 
-Who was the winner of Ligue 1 (France) 2012-13? Paris Saint-Germain.
+Example: Monaco won the 2016-17 Ligue 1 under Leonardo Jardim. They scored 107 league goals in 38 games, almost three a match (107 ÷ 38 = 2.8), and finished with 95 points, eight ahead of PSG. The team included Radamel Falcao, Bernardo Silva, Fabinho and an 18-year-old Kylian Mbappé. Within a year most of them had been sold, with Mbappé joining PSG.
 
-Who was the winner of Ligue 1 (France) 2013-14? Paris Saint-Germain.
+## Watch out for
 
-Who was the winner of Ligue 1 (France) 2014-15? Paris Saint-Germain.
-
-Who was the winner of Ligue 1 (France) 2015-16? Paris Saint-Germain.
-
-Who was the winner of Ligue 1 (France) 2016-17? Monaco.
-
-Who was the winner of Ligue 1 (France) 2017-18? Paris Saint-Germain.
-
-Who was the winner of Ligue 1 (France) 2018-19? Paris Saint-Germain.
-
-Who was the winner of Ligue 1 (France) 2019-20? Paris Saint-Germain.
-
-Who was the winner of Ligue 1 (France) 2020-21? Lille.
-
-## More to know
-
-Who was the winner of Ligue 1 (France) 2021-22? Paris Saint-Germain.
-
-Who was the winner of Ligue 1 (France) 2022-23? Paris Saint-Germain.
-
-Who was the winner of Ligue 1 (France) 2023-24? Paris Saint-Germain.
-
-Who was the winner of Ligue 1 (France) 2024-25? Paris Saint-Germain.
-
-Who was the winner of Ligue 1 (France) 2025-26? Paris Saint-Germain.
-
-Ballon d'Or (men) 1956: Stanley Matthews (England).
-
-Who was the winner of Ballon d'Or (men) 1957? Alfredo Di Stéfano (Spain).
-
-Ballon d'Or (men) 1958: Raymond Kopa (France).
-
-Who was the winner of Ballon d'Or (men) 1959? Alfredo Di Stéfano (Spain).
-
-Ballon d'Or (men) 1960: Luis Suárez Miramontes (Spain).
-
-Ballon d'Or (men) 1961: Omar Sívori (Italy).
-
-Ballon d'Or (men) 1962: Josef Masopust (Czechoslovakia).
-
-Ballon d'Or (men) 1963: Lev Yashin (Soviet Union).
-
-Ballon d'Or (men) 1964: Denis Law (Scotland).
+PSG have not won every title since 2013. Monaco in 2016-17 and Lille in 2020-21 broke their run, and both did it with young squads that were sold off quickly afterward. And Di Stéfano is listed as Spanish on the Ballon d'Or roll because he had become a Spanish citizen, even though he was born in Argentina.
 
 ## Questions
 
 Type: short
-Q: Lyon's seventh straight. Which championship is this?
-A: Ligue 1 (France) 2007-08
-Choices: Ballon d'Or (men) 1963 ; Flamengo
+Q: How many straight Ligue 1 titles did Lyon complete in 2007-08?
+A: Seven
+Also: 7
+Choices: Five ; Six ; Eight
+Why: Their run began in 2001-02.
 
 Type: short
-Q: Who was the winner of Ligue 1 (France) 2009-10?
-A: Marseille
-Choices: Monaco ; FIFA World Cup 2006
+Q: Which club won Ligue 1 in 2011-12, with Olivier Giroud as top scorer?
+A: Montpellier
+Also: Montpellier HSC
+Choices: Lille ; Marseille ; Bordeaux
+Why: It was the last title before the PSG era began.
 
 Type: short
-Q: Who was the winner of Ligue 1 (France) 2012-13?
-A: Paris Saint-Germain
-Choices: Copa Libertadores 2024 ; Africa Cup of Nations (AFCON) 2012
+Q: How many Ligue 1 goals did Monaco score in their 2016-17 title season?
+A: 107
+Also: one hundred and seven
+Choices: 95 ; 89 ; 112
+Why: That is about 2.8 goals per game over 38 matches.
 
 Type: short
-Q: Who was the winner of Ligue 1 (France) 2015-16?
-A: Paris Saint-Germain
-Choices: UEFA Europa League 2025 ; Ballon d'Or (men) 2005
+Q: Which club won Ligue 1 in 2020-21, interrupting PSG's run?
+A: Lille
+Also: LOSC Lille
+Choices: Monaco ; Lyon ; Marseille
+Why: Lille finished one point ahead of PSG.
 
 Type: short
-Q: Who was the winner of Ligue 1 (France) 2018-19?
-A: Paris Saint-Germain
-Choices: Copa Libertadores 2018 ; FIFA Women's World Cup 1991
+Q: Which magazine created the Ballon d'Or in 1956?
+A: France Football
+Also: France Football magazine
+Choices: L'Équipe Magazine ; World Soccer ; Kicker
+Why: The award was for European players until 1995.
 
 Type: short
-Q: Who was the winner of Ligue 1 (France) 2021-22?
-A: Paris Saint-Germain
-Choices: Marco van Basten (Netherlands) ; Serie A (Italy) 2024-25
-
-Type: short
-Q: Who was the winner of Ligue 1 (France) 2023-24?
-A: Paris Saint-Germain
-Choices: Olympic football (men) 2020 ; Benfica
-
-Type: short
-Q: Stanley Matthews (England). Which championship is this?
-A: Ballon d'Or (men) 1956
-Choices: Copa América 2011 ; Copa Libertadores 2024
-
-Type: short
-Q: Who was the winner of Ballon d'Or (men) 1959?
-A: Alfredo Di Stéfano (Spain)
-Choices: Ballon d'Or (men) 2000 ; Africa Cup of Nations (AFCON) 2025
-
-Type: short
-Q: Josef Masopust (Czechoslovakia). Which championship is this?
-A: Ballon d'Or (men) 1962
-Choices: UEFA European Championship (Euros) 2012 ; Bayern Munich
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ligue 1 (France) 2007-08, Ligue 1 (France) 2008-09, Ligue 1 (France) 2009-10, Ligue 1 (France) 2010-11).
-Model: Ligue 1 (France) 2007-08: Lyon's seventh straight. Ligue 1 (France) 2008-09: Bordeaux. Who was the winner of Ligue 1 (France) 2009-10? Marseille.
-
-Type: explain
-Q: Compare Ligue 1 (France) 2007-08 and Ligue 1 (France) 2008-09. What is each one, and what is the key difference between them?
-Model: Ligue 1 (France) 2007-08: Lyon's seventh straight. Ligue 1 (France) 2008-09: Bordeaux.
-
-Type: explain
-Q: Compare Ligue 1 (France) 2009-10 and Ligue 1 (France) 2010-11. What is each one, and what is the key difference between them?
-Model: Who was the winner of Ligue 1 (France) 2009-10? Marseille. Who was the winner of Ligue 1 (France) 2010-11? Lille.
+Q: Which Czechoslovak midfielder won the 1962 Ballon d'Or?
+A: Josef Masopust
+Also: Masopust
+Choices: Antonín Panenka ; Ladislav Kubala ; Pavel Nedvěd
+Why: He led Czechoslovakia to the 1962 World Cup final.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Ligue 1 (France) 2007-08 ; Ligue 1 (France) 2008-09 ; Ligue 1 (France) 2009-10 ; Ligue 1 (France) 2010-11 ; Ligue 1 (France) 2011-12
-Why: Ligue 1 (France) 2007-08: 2007. Ligue 1 (France) 2008-09: 2008. Ligue 1 (France) 2009-10: 2009. Ligue 1 (France) 2010-11: 2010. Ligue 1 (France) 2011-12: 2011.
+Q: Put these Ligue 1 champions in order, earliest first.
+Items: Bordeaux ; Lille's first modern title ; Montpellier ; Monaco ; PSG's 14th title
+Why: 2008-09, 2010-11, 2011-12, 2016-17 and 2025-26.
+
+Type: explain
+Q: Why did Ligue 1 go from many different champions to almost always PSG?
+Model: Before 2011, several French clubs had similar budgets, so the title moved around. After Qatar Sports Investments bought PSG, the club's income and spending grew far beyond its rivals', letting it sign stars like Ibrahimović, Neymar and Mbappé. Rivals now usually win only when a young team peaks together before being sold.
+Why: Money concentrated in one club changes a league's competitive balance.

@@ -1,6 +1,6 @@
 ---
 title: Foundations - cell theory, prokaryotes and eukaryotes, DNA to protein and energy
-sources: Cell theory, Wikipedia => https://en.wikipedia.org/wiki/Cell_theory ;; Prokaryote, Wikipedia => https://en.wikipedia.org/wiki/Prokaryote ;; Endosymbiotic theory, Wikipedia => https://en.wikipedia.org/wiki/Symbiogenesis ;; Cellular respiration, Wikipedia => https://en.wikipedia.org/wiki/Cellular_respiration
+sources: Cell theory, Wikipedia => https://en.wikipedia.org/wiki/Cell_theory ;; Prokaryote, Wikipedia => https://en.wikipedia.org/wiki/Prokaryote ;; Symbiogenesis, Wikipedia => https://en.wikipedia.org/wiki/Symbiogenesis ;; Cellular respiration, Wikipedia => https://en.wikipedia.org/wiki/Cellular_respiration
 ---
 
 ## Why it matters

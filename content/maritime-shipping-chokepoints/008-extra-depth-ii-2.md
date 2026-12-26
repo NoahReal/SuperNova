@@ -1,98 +1,81 @@
 ---
 id: extra-depth-ii-2
-title: Gibraltar, Danish straits and Cape route
+title: Gibraltar, the Danish straits, the Cape route and the ships that use them
 unit: extra-depth-ii
 visuals: photo:Danish Straits | links
 builds_on: extra-depth-ii-1
+sources: Strait of Gibraltar, Wikipedia => https://en.wikipedia.org/wiki/Strait_of_Gibraltar ;; Sound Dues, Wikipedia => https://en.wikipedia.org/wiki/Sound_Dues ;; Felicity Ace, Wikipedia => https://en.wikipedia.org/wiki/Felicity_Ace ;; Bulk carrier, Wikipedia => https://en.wikipedia.org/wiki/Bulk_carrier
 ---
 
 ## Why it matters
 
-In this lesson: Gibraltar, Danish straits, Cape route, Container ship, Bulk carrier, Tanker, LNG carrier and Ro-ro.
+In this lesson: the Strait of Gibraltar, the Danish straits, the Cape route, container ships, bulk carriers, tankers, LNG carriers and ro-ro ships.
+
+Europe's seas have only a few doors. Everything sailing into the Mediterranean or the Baltic squeezes through them, and the type of ship you see there tells you what the region buys and sells.
 
 ## The basic idea
 
-What is the Strait of Gibraltar? The Atlantic-Mediterranean entrance.
+Every major sea has a gateway, and each kind of cargo has a ship built just for it.
 
-Why are Danish straits important? They link the Baltic to the North Sea.
-
-Why did ships reroute around the Cape of Good Hope in 2024? Red Sea attacks.
-
-What is the largest container ship class? About 24,000 TEU.
-
-What do bulk carriers carry? Grain, ore and coal.
-
-What do VLCCs carry? Crude oil.
-
-What do LNG carriers carry? Liquefied natural gas at minus 162 C.
-
-What is a ro-ro ship? Roll-on roll-off for vehicles.
+The **Strait of Gibraltar**, between Spain and Morocco, is the Mediterranean's only natural link to the Atlantic, about 14 kilometres wide at its narrowest. Ships heading from Suez to northern Europe pass through it. The **Danish straits** (the Øresund, the Great Belt and the Little Belt) connect the Baltic Sea to the North Sea, so ships serving Poland, Finland, the Baltic states and Russia's Baltic ports must use them. Their shallow water limits how deep a loaded ship can sit. The **Cape route** around southern Africa is the long way between Asia and Europe, used when Suez is unsafe or a ship is too big for it.
 
 ## How it works
 
-Container ship: Ultra large.
+Ships specialize. **Container ships** carry manufactured goods in boxes; the largest hold about 24,000 TEU. **Bulk carriers** carry loose cargo such as grain, iron ore and coal, poured into open holds. **Tankers** carry liquids; the very large crude carriers move about 2 million barrels of oil. **LNG carriers** keep natural gas liquid at about minus 162°C in insulated tanks. **Ro-ro** ships (roll-on, roll-off) have ramps so cars, trucks and trailers drive on and off; ferries and car carriers are ro-ros.
 
-Bulk carrier: Dry bulk.
+Gateways can also carry history. For more than 400 years, from 1429, Denmark charged every ship passing the Øresund a toll called the **Sound Dues**. The Copenhagen Convention of 1857 abolished them, and the Danish straits became free for all commercial shipping.
 
-Tanker: Very large crude carriers.
+Example: In February 2022 the car carrier Felicity Ace sailed from Emden, Germany, for the United States with 3,965 Volkswagen Group cars, including Porsches and Bentleys. It caught fire south of the Azores and sank on March 1. The cargo was estimated at over $400 million, so the average car was worth about 400,000,000 ÷ 3,965 ≈ $100,000. Ro-ro fires are hard to fight because the open car decks have no walls to stop flames spreading, and electric car batteries burn hot and long.
 
 ## Watch out for
 
-Container ship: 5,000.
+Don't mix up the classes. A tanker carries liquid in bulk, but it is not called a bulk carrier; that name is kept for dry loose cargo. And LNG carriers are not ordinary tankers: they need super-cold, insulated tanks, which makes them among the most expensive cargo ships to build.
 
 ## Questions
 
 Type: short
-Q: What is the Strait of Gibraltar?
-A: The Atlantic-Mediterranean entrance.
-Choices: A major Danish container carrier. ; Over a million.
-
-Type: recall
-Q: Why are Danish straits important?
-A: They link the Baltic to the North Sea.
-Choices: A vessel sized for the expanded locks opened in 2016. ; Time a container stays in a terminal.
+Q: Which strait connects the Mediterranean to the Atlantic?
+A: The Strait of Gibraltar
+Also: Gibraltar ; Strait of Gibraltar
+Choices: The Bosphorus ; The Dardanelles ; The Strait of Messina
+Why: It separates Spain from Morocco and is about 14 km wide at its narrowest.
 
 Type: short
-Q: Why did ships reroute around the Cape of Good Hope in 2024?
-A: Red Sea attacks.
-Choices: Running ships slower to save fuel. ; Supply, demand and congestion.
+Q: The Danish straits link the Baltic Sea to which sea?
+A: The North Sea
+Also: North Sea ; the Kattegat and North Sea
+Choices: The Norwegian Sea ; The Barents Sea ; The Irish Sea
+Why: Ships serving Baltic ports have to pass through them.
 
 Type: short
-Q: What is the largest container ship class?
-A: About 24,000 TEU.
-Choices: Shanghai. ; Pandemic border restrictions.
-Why: Ultra large. 5,000.
+Q: What were the Sound Dues?
+A: A toll Denmark charged ships passing the Øresund
+Also: a Danish toll ; a toll on ships
+Choices: A tax on Baltic fish ; A fee for using the Kiel Canal ; A Swedish tariff on iron
+Why: They lasted from 1429 until the Copenhagen Convention of 1857.
 
 Type: short
-Q: What do bulk carriers carry?
-A: Grain, ore and coal.
-Choices: Over a million. ; Lower costs and fewer rules.
-Why: Dry bulk.
+Q: What does a bulk carrier usually carry?
+A: Loose dry cargo such as grain, ore or coal
+Also: grain ; iron ore ; coal ; dry bulk
+Choices: Crude oil ; Liquefied gas ; Cars and trucks
+Why: Cargo is poured or scooped into open holds rather than packed.
 
 Type: short
-Q: What do VLCCs carry?
-A: Crude oil.
-Choices: Over a million. ; Strategic location and efficiency.
-Why: Very large crude carriers.
-
-Type: recall
-Q: What do LNG carriers carry?
-A: Liquefied natural gas at minus 162 C.
-Choices: They link the Baltic to the North Sea. ; Gulf of Aden and Gulf of Guinea.
+Q: What does "ro-ro" stand for?
+A: Roll-on, roll-off
+Also: roll on roll off ; roll-on roll-off
+Choices: Row-over, row-out ; Rotate-on, rotate-off ; Run-on, run-off
+Why: Vehicles drive on and off using ramps.
 
 Type: short
-Q: What is a ro-ro ship?
-A: Roll-on roll-off for vehicles.
-Choices: Small demand changes amplify upstream. ; About a fifth of global oil.
+Q: About how many cars was the Felicity Ace carrying when it sank in 2022?
+A: About 4,000
+Also: 3,965 ; about 4000 ; nearly 4,000
+Choices: About 400 ; About 15,000 ; About 40,000
+Why: It carried 3,965 Volkswagen Group cars worth over $400 million.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Gibraltar, Danish straits, Cape route, Container ship).
-Model: What is the Strait of Gibraltar? The Atlantic-Mediterranean entrance. Why are Danish straits important? They link the Baltic to the North Sea. Why did ships reroute around the Cape of Good Hope in 2024? Red Sea attacks.
-
-Type: explain
-Q: Compare Gibraltar and Danish straits. What is each one, and what is the key difference between them?
-Model: What is the Strait of Gibraltar? The Atlantic-Mediterranean entrance. Why are Danish straits important? They link the Baltic to the North Sea.
-
-Type: explain
-Q: Compare Cape route and Container ship. What is each one, and what is the key difference between them?
-Model: Why did ships reroute around the Cape of Good Hope in 2024? Red Sea attacks. What is the largest container ship class? About 24,000 TEU.
+Q: Why do ships still use the long Cape route when Suez exists?
+Model: Ships go around the Cape when the Red Sea or Suez is unsafe, as during the Houthi attacks from late 2023, or when a ship is too large or deep to pass the canal. The extra fuel and days cost money, but lower insurance and no canal toll can make the detour worth it.
+Why: Route choice weighs distance against risk, tolls and ship size.

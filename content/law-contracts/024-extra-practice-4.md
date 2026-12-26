@@ -1,130 +1,87 @@
 ---
 id: extra-practice-4
-title: Negligence elements, Standard of care and Vicarious liability
+title: Practice set: negligence, agency, business forms, directors and IP
 unit: extra-practice
 visuals: cmap:Negligence elements ; Standard of care ; Vicarious liability ; Agency ; Sole proprietorship vs corporation ; Partnership liability ; Directors' duties ; Intellectual property | links
 builds_on: extra-practice-3
 photo_from: pre-course-business-law/extra-practice-4
+sources: Peoples Department Stores Inc (Trustee of) v Wise, Wikipedia => https://en.wikipedia.org/wiki/Peoples_Department_Stores_Inc_(Trustee_of)_v_Wise ;; Business judgment rule, Wikipedia => https://en.wikipedia.org/wiki/Business_judgment_rule ;; Law of agency, Wikipedia => https://en.wikipedia.org/wiki/Law_of_agency ;; Sole proprietorship, Wikipedia => https://en.wikipedia.org/wiki/Sole_proprietorship
 ---
 
 ## Why it matters
 
-In this lesson: Negligence elements, Standard of care, Vicarious liability, Agency, Sole proprietorship vs corporation, Partnership liability, Directors' duties and Intellectual property.
+In this lesson: negligence elements, the standard of care, vicarious liability, agency, sole proprietorships versus corporations, partnership liability, directors' duties and intellectual property.
 
-All four must be proven. Professionals are held to the standard of their profession.
+These topics decide who pays when a business causes harm or fails: the employee, the employer, the owners or the directors. Getting them straight is the core of running a business with your eyes open.
 
 ## The basic idea
 
-What are the elements of negligence? Duty of care, breach of the standard of care, causation and damage.
+Liability flows through relationships, and each relationship has its rule.
 
-What is the standard of care in negligence? What a reasonable person would do in the circumstances.
+**Negligence** needs duty of care, breach of the standard, causation and damage that was foreseeable, not too remote. The **standard of care** is what a reasonable person would do in the circumstances, and professionals are held to the standard of a reasonable member of their profession, judged without hindsight. Under **vicarious liability**, an employer is liable for employees' torts committed in the course of employment, but generally not for independent contractors.
 
-What is vicarious liability? An employer is liable for torts of an employee committed in the course of employment.
-
-What is an agent? A person authorized to act for a principal and bind them in contracts with third parties.
-
-How does a corporation differ from a sole proprietorship? A corporation is a separate legal person with limited liability; a sole proprietor is personally liable.
-
-What is the liability of partners in a general partnership? Joint and several unlimited liability for partnership debts.
-
-What are directors' fiduciary duties? To act honestly and in good faith in the best interests of the corporation and with care, diligence and skill.
-
-What do patents, trademarks and copyright protect? Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression.
+An **agent** is authorized to act for a principal and bind them in contracts with third parties, using actual or apparent authority; usually the principal, not the agent, is bound. A **corporation** is a separate legal person with limited liability, while a **sole proprietor** is personally liable for every business debt. General **partners** have joint and several unlimited liability, and each can bind the firm. **Directors** must act honestly and in good faith in the best interests of the corporation and with care, diligence and skill; the **business judgment rule** protects reasonable decisions even if they turn out badly. **Patents** protect inventions, **trademarks** protect brand identifiers and **copyright** protects original expression, each with its own registration and duration rules.
 
 ## How it works
 
-Negligence elements: All four must be proven.
-
-Standard of care: Professionals are held to the standard of their profession.
-
-Vicarious liability: It places risk on the party who benefits.
-
-Agency: Authority can be actual or apparent.
-
-Sole proprietorship vs corporation: It affects risk, tax and raising capital.
-
-Partnership liability: Each partner can bind the firm.
-
-Directors' duties: The business judgment rule protects reasonable decisions.
-
-Intellectual property: Each has different registration and duration rules.
+Example: Peoples v Wise (2004). In 1992 Wise Stores, a Quebec retailer controlled by three Wise brothers, bought the Peoples Department Stores chain. To fix inventory problems, the brothers, as directors, approved a new joint purchasing policy under which Peoples bought most of the inventory for both chains. Within two years both companies went bankrupt, and Peoples' trustee sued the brothers for failing creditors. The Supreme Court of Canada held they were not liable: directors' fiduciary duty is owed to the corporation, not to creditors directly, and the policy was a reasonable business decision made in good faith, protected by the business judgment rule.
 
 ## Watch out for
 
-Negligence elements: Forgetting that foreseeable damage is also required.
-
-Standard of care: Judging by hindsight.
-
-Vicarious liability: Assuming it covers independent contractors.
-
-Agency: Believing the agent is always personally liable.
-
-Sole proprietorship vs corporation: Assuming limited liability is absolute.
-
-Partnership liability: Assuming partners are shielded by the business.
-
-Directors' duties: Assuming directors owe duties to shareholders individually.
-
-Intellectual property: Believing an idea itself is protected by copyright.
+Directors do not owe fiduciary duties to individual shareholders or creditors. They owe them to the corporation. Stakeholders may have other remedies, such as the oppression remedy, but the fiduciary duty itself runs to the company.
 
 ## Questions
 
-Type: recall
-Q: What are the elements of negligence?
-A: Duty of care, breach of the standard of care, causation and damage.
-Choices: One with a grossly unfair bargain made where one party took advantage of inequality of bargaining power. ; What a reasonable person would do in the circumstances.
-Why: All four must be proven. Forgetting that foreseeable damage is also required.
+Type: short
+Q: What must the damage be, besides caused by the breach, in negligence?
+A: Foreseeable, not too remote
+Also: reasonably foreseeable ; not too remote
+Choices: Intentional ; Over $1,000 ; Witnessed by police
+Why: Remoteness caps liability to foreseeable kinds of harm.
 
-Type: recall
-Q: What is the standard of care in negligence?
-A: What a reasonable person would do in the circumstances.
-Choices: When the employee acts in the course of employment. ; A clear, definite expression of willingness to be bound on specific terms, communicated to the offeree.
-Why: Professionals are held to the standard of their profession. Judging by hindsight.
+Type: short
+Q: What standard are professionals held to?
+A: That of a reasonable member of their profession
+Also: the reasonable professional standard
+Choices: The highest possible standard ; The standard of an average person ; No standard at all
+Why: A surgeon is judged against a reasonable surgeon, not a layperson.
 
-Type: recall
-Q: What is vicarious liability?
-A: An employer is liable for torts of an employee committed in the course of employment.
-Choices: To put the innocent party in the position as if performed. ; To act honestly and in good faith in the best interests of the corporation and with care, diligence and skill.
-Why: It places risk on the party who benefits. Assuming it covers independent contractors.
+Type: short
+Q: Is an employer usually vicariously liable for independent contractors?
+A: No
+Also: generally not
+Choices: Yes, always ; Only for contractors over a year ; Only if they wear a uniform
+Why: Vicarious liability usually covers employees acting in the course of employment.
 
-Type: recall
-Q: What is an agent?
-A: A person authorized to act for a principal and bind them in contracts with third parties.
-Choices: The law protects those lacking capacity to contract. ; Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression.
-Why: Authority can be actual or apparent. Believing the agent is always personally liable.
+Type: short
+Q: Who is usually bound when an agent makes a contract within their authority?
+A: The principal
+Also: the principal, not the agent
+Choices: The agent alone ; Both equally always ; Nobody
+Why: The agent acts on the principal's behalf.
 
-Type: recall
-Q: How does a corporation differ from a sole proprietorship?
-A: A corporation is a separate legal person with limited liability, a sole proprietor is personally liable.
-Choices: The injured party must take reasonable steps to reduce its loss. ; Breach of a condition goes to the root and allows termination, breach of a warranty allows damages only.
-Why: It affects risk, tax and raising capital. Assuming limited liability is absolute.
+Type: short
+Q: How is a sole proprietor liable for business debts?
+A: Personally, without limit
+Also: personally liable ; unlimited liability
+Choices: Only up to their investment ; Not at all ; Only for tax debts
+Why: A sole proprietorship is not a separate legal person.
 
-Type: recall
-Q: What is the liability of partners in a general partnership?
-A: Joint and several unlimited liability for partnership debts.
-Choices: To put the innocent party in the position as if performed. ; A false statement of fact that induces a contract.
-Why: Each partner can bind the firm. Assuming partners are shielded by the business.
+Type: short
+Q: What protects directors' reasonable decisions that turn out badly?
+A: The business judgment rule
+Also: business judgment rule
+Choices: The postal rule ; The mirror image rule ; The parol evidence rule
+Why: Peoples v Wise applied it to the Wise brothers' inventory policy.
 
-Type: recall
-Q: What are directors' fiduciary duties?
-A: To act honestly and in good faith in the best interests of the corporation and with care, diligence and skill.
-Choices: When it was properly brought to the party's attention, is not unconscionable and covers the breach. ; A corporation is a separate legal person with limited liability, a sole proprietor is personally liable.
-Why: The business judgment rule protects reasonable decisions. Assuming directors owe duties to shareholders individually.
-
-Type: recall
-Q: What do patents, trademarks and copyright protect?
-A: Patents protect inventions, trademarks protect brand identifiers and copyright protects original expression.
-Choices: A false statement of fact that induces a contract. ; When it was properly brought to the party's attention, is not unconscionable and covers the breach.
-Why: Each has different registration and duration rules. Believing an idea itself is protected by copyright.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Negligence elements, Standard of care, Vicarious liability, Agency).
-Model: What are the elements of negligence? Duty of care, breach of the standard of care, causation and damage. What is the standard of care in negligence? What a reasonable person would do in the circumstances. What is vicarious liability? An employer is liable for torts of an employee committed in the course of employment.
+Type: short
+Q: To whom did the Supreme Court say directors owe their fiduciary duty in Peoples v Wise?
+A: The corporation
+Also: the company
+Choices: The creditors ; Each shareholder ; The employees
+Why: Creditors may use other remedies, such as oppression.
 
 Type: explain
-Q: Compare Negligence elements and Standard of care. What is each one, and what is the key difference between them?
-Model: What are the elements of negligence? Duty of care, breach of the standard of care, causation and damage. What is the standard of care in negligence? What a reasonable person would do in the circumstances.
-
-Type: explain
-Q: Compare Vicarious liability and Agency. What is each one, and what is the key difference between them?
-Model: What is vicarious liability? An employer is liable for torts of an employee committed in the course of employment. What is an agent? A person authorized to act for a principal and bind them in contracts with third parties.
+Q: Why does the law protect directors with the business judgment rule?
+Model: Business decisions involve risk, and courts are poorly placed to second-guess them with hindsight. If directors could be personally liable whenever a reasonable, good-faith decision went wrong, capable people would refuse to serve or would avoid all risk, so the rule protects informed, honest decisions while still holding directors to account for bad faith or carelessness.
+Why: The rule balances accountability with sensible risk-taking.

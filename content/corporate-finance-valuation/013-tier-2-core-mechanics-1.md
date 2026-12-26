@@ -1,105 +1,80 @@
 ---
 id: tier-2-core-mechanics-1
-title: NPV rule, IRR and WACC
+title: NPV, WACC, CAPM and the perpetuity formula
 unit: tier-2-core-mechanics
 visuals: photo:Perpetuity | links
 photo_from: pre-course-finance/tier-2-core-mechanics-1
+sources: Consol (bond), Wikipedia => https://en.wikipedia.org/wiki/Consol_(bond) ;; Perpetuity, Wikipedia => https://en.wikipedia.org/wiki/Perpetuity ;; Systematic risk, Wikipedia => https://en.wikipedia.org/wiki/Systematic_risk ;; Net present value, Wikipedia => https://en.wikipedia.org/wiki/Net_present_value
 ---
 
 ## Why it matters
 
-In this lesson: NPV rule, IRR, WACC, Diversification, CAPM and Perpetuity.
+In this lesson: the NPV rule, IRR, WACC, diversification and systematic risk, the CAPM and the perpetuity.
 
-NPV is the central capital budgeting decision rule. IRR versus NPV conflicts are standard exam points.
+These are the working tools of a corporate finance analyst. Together they answer one practical question: what return should this investment earn, and does it beat that?
 
 ## The basic idea
 
-When should a firm accept a project using NPV? When NPV is positive: discounted inflows exceed the cost, creating value.
+A firm should accept a project when its **net present value (NPV)** is positive: the discounted value of the cash it brings in exceeds what it costs today. The **internal rate of return (IRR)** is the discount rate that sets NPV to zero; a project whose IRR beats the required return usually has a positive NPV.
 
-What does IRR represent? The discount rate that makes NPV zero.
+The required return for an average project is the **WACC**, the blended cost of debt and equity. Because interest is tax-deductible, debt costs less after tax than its interest rate suggests.
 
-What is WACC and why use after-tax debt cost? The blended cost of debt and equity financing; interest is tax-deductible, so debt costs less after tax.
-
-What type of risk does diversification remove? Firm-specific (unsystematic) risk, not market (systematic) risk.
-
-What does CAPM say determines expected return? The risk-free rate plus beta times the market risk premium.
-
-What is the present value of a perpetuity? Cash flow divided by the discount rate.
+The cost of equity depends on risk, but only one kind. **Diversification** removes firm-specific, or **unsystematic**, risk: one company's lawsuit or failed product is offset by others in a portfolio. It cannot remove **systematic** risk, such as recessions and interest-rate swings, that hits almost everything at once. Since investors can diversify away the first kind for free, the market pays them only for bearing the second. The **CAPM** captures this: expected return = risk-free rate + beta × market risk premium, where beta measures systematic risk.
 
 ## How it works
 
-NPV rule: NPV is the central capital budgeting decision rule.
+Many valuations rely on one neat shortcut, the **perpetuity**: a cash flow that continues forever. Its present value is simply cash flow ÷ discount rate. If it grows at a steady rate g, it becomes cash flow ÷ (r − g).
 
-IRR: IRR versus NPV conflicts are standard exam points.
-
-WACC: WACC is the hurdle rate in valuation.
-
-Diversification: Beta and CAPM rest on this distinction.
-
-CAPM: CAPM provides the cost of equity.
-
-Perpetuity: Growing perpetuity underlies stock valuation.
+Example: Britain issued real perpetual bonds, called consols, and some dated back to the 1750s. One famous issue, the 3.5% War Loan, paid £3.50 a year on each £100 of face value with no maturity date. At a 2% market yield, the perpetuity formula values that payment at £3.50 ÷ 0.02 = £175. At a 4% yield it is worth £3.50 ÷ 0.04 = £87.50. Because there is no repayment date, the price swings sharply with interest rates. When rates were very low, the UK Treasury chose to repay these bonds, and in 2015 it redeemed the last of its perpetual debt, including the War Loan and the remaining consols.
 
 ## Watch out for
 
-NPV rule: Ignoring the timing of cash flows or using accounting profit.
-
-IRR: Using IRR for mutually exclusive projects of different scale without checking NPV.
-
-WACC: Using the coupon rate instead of the after-tax yield.
-
-Diversification: Thinking a large portfolio removes all risk.
-
-CAPM: Using total standard deviation instead of beta.
-
-Perpetuity: Applying it when the first payment is not one period away.
+The perpetuity formula is very sensitive to the rate. Halving the rate from 4% to 2% doubles the value. In growing-perpetuity form, the growth rate must stay below the discount rate, or the formula breaks down. Always ask whether "forever" and "constant growth" are reasonable assumptions for the asset you are valuing.
 
 ## Questions
 
-Type: recall
-Q: When should a firm accept a project using NPV?
-A: When NPV is positive: discounted inflows exceed the cost, creating value.
-Choices: Cash flow divided by the discount rate. ; Firm-specific (unsystematic) risk, not market (systematic) risk.
-Why: NPV is the central capital budgeting decision rule. Ignoring the timing of cash flows or using accounting profit.
+Type: short
+Q: When should a firm accept a project under the NPV rule?
+A: When NPV is positive
+Also: positive NPV ; NPV above zero
+Choices: When NPV is negative ; When IRR equals zero ; When payback is under one year
+Why: Positive NPV means the project earns more than its cost of capital.
 
-Type: recall
-Q: What does IRR represent?
-A: The discount rate that makes NPV zero.
-Choices: The risk-free rate plus beta times the market risk premium. ; Cash flow divided by the discount rate.
-Why: IRR versus NPV conflicts are standard exam points. Using IRR for mutually exclusive projects of different scale without checking NPV.
-
-Type: recall
-Q: What is WACC and why use after-tax debt cost?
-A: The blended cost of debt and equity financing, interest is tax-deductible, so debt costs less after tax.
-Choices: The risk-free rate plus beta times the market risk premium. ; The discount rate that makes NPV zero.
-Why: WACC is the hurdle rate in valuation. Using the coupon rate instead of the after-tax yield.
-
-Type: recall
+Type: short
 Q: What type of risk does diversification remove?
-A: Firm-specific (unsystematic) risk, not market (systematic) risk.
-Choices: When NPV is positive: discounted inflows exceed the cost, creating value. ; The discount rate that makes NPV zero.
-Why: Beta and CAPM rest on this distinction. Thinking a large portfolio removes all risk.
+A: Firm-specific risk
+Also: unsystematic risk ; company-specific risk ; idiosyncratic risk
+Choices: Systematic risk ; Market risk ; Interest-rate risk
+Why: One firm's bad news is offset by others; market-wide shocks remain.
 
-Type: recall
-Q: What does CAPM say determines expected return?
-A: The risk-free rate plus beta times the market risk premium.
-Choices: Cash flow divided by the discount rate. ; When NPV is positive: discounted inflows exceed the cost, creating value.
-Why: CAPM provides the cost of equity. Using total standard deviation instead of beta.
+Type: short
+Q: Why does the market reward only systematic risk?
+A: Investors can diversify away firm-specific risk for free
+Also: unsystematic risk can be diversified away
+Choices: Systematic risk is smaller ; Regulators ban firm-specific risk ; Firm-specific risk always pays off
+Why: No one pays you to take a risk you could easily eliminate.
 
-Type: recall
-Q: What is the present value of a perpetuity?
-A: Cash flow divided by the discount rate.
-Choices: When NPV is positive: discounted inflows exceed the cost, creating value. ; Firm-specific (unsystematic) risk, not market (systematic) risk.
-Why: Growing perpetuity underlies stock valuation. Applying it when the first payment is not one period away.
+Type: short
+Q: What is the present value of £3.50 a year forever at a 2% discount rate?
+A: £175
+Also: 175
+Choices: £70 ; £350 ; £87.50
+Why: Perpetuity value is cash flow ÷ rate: 3.50 ÷ 0.02.
+
+Type: short
+Q: In what year did the UK redeem the last of its perpetual consols and War Loan?
+A: 2015
+Choices: 1945 ; 1999 ; 2008
+Why: With rates low, the Treasury repaid the old perpetual debt.
+
+Type: short
+Q: The risk-free rate is 3%, beta is 0.8 and the market risk premium is 6%. What does CAPM predict?
+A: 7.8%
+Also: 7.8
+Choices: 9.0% ; 4.8% ; 8.4%
+Why: 3% + 0.8 × 6% = 7.8%.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (NPV rule, IRR, WACC, Diversification).
-Model: When should a firm accept a project using NPV? When NPV is positive: discounted inflows exceed the cost, creating value. What does IRR represent? The discount rate that makes NPV zero. What is WACC and why use after-tax debt cost? The blended cost of debt and equity financing, interest is tax-deductible, so debt costs less after tax.
-
-Type: explain
-Q: Compare NPV rule and IRR. What is each one, and what is the key difference between them?
-Model: When should a firm accept a project using NPV? When NPV is positive: discounted inflows exceed the cost, creating value. What does IRR represent? The discount rate that makes NPV zero.
-
-Type: explain
-Q: Compare WACC and Diversification. What is each one, and what is the key difference between them?
-Model: What is WACC and why use after-tax debt cost? The blended cost of debt and equity financing, interest is tax-deductible, so debt costs less after tax. What type of risk does diversification remove? Firm-specific (unsystematic) risk, not market (systematic) risk.
+Q: Why does a perpetual bond's price swing more with interest rates than a two-year bond's?
+Model: A perpetual bond's value comes entirely from payments stretching forever, and every one of them is discounted at the new rate. A two-year bond repays its face value soon, so a rate change affects only a couple of payments. The longer the stream of payments, the more a change in the discount rate moves the price.
+Why: Longer cash flows are more sensitive to discount-rate changes.

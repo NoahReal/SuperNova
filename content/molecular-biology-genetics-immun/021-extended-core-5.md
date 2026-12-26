@@ -1,130 +1,84 @@
 ---
 id: extended-core-5
-title: Taxonomy, Domains and Bacteria
+title: Classifying life, bacteria and viruses, and the body's signalling systems
 unit: extended-core
 visuals: photo:Taxonomy | links
 builds_on: extended-core-4
 photo_from: pre-course-biology/extended-core-5
+sources: Carl Woese, Wikipedia => https://en.wikipedia.org/wiki/Carl_Woese ;; Three-domain system, Wikipedia => https://en.wikipedia.org/wiki/Three-domain_system ;; Taxonomic rank, Wikipedia => https://en.wikipedia.org/wiki/Taxonomic_rank ;; Nerve conduction velocity, Wikipedia => https://en.wikipedia.org/wiki/Nerve_conduction_velocity
 ---
 
 ## Why it matters
 
-In this lesson: Taxonomy, Domains, Bacteria, Viruses, Immune system, Antibodies, Nervous system and Hormones.
+In this lesson: Taxonomy, Three domains, Bacteria, Viruses, Immune defence, Nervous system and Hormones.
 
-It organizes life. Based on cell type.
+Naming and grouping living things lets scientists everywhere talk about the same species, and it reflects how life is related. The body's own systems of defence and communication then show how a complex organism coordinates trillions of cells.
 
 ## The basic idea
 
-What is the order of taxonomic ranks? Domain, kingdom, phylum, class, order, family, genus, species.
+**Taxonomy** sorts life into ranks, from broadest to narrowest: **domain, kingdom, phylum, class, order, family, genus, species**. A mnemonic: "Dear King Philip Came Over For Good Soup." Every species gets a two-part name, genus then species, a system Carl Linnaeus set out in 1753: humans are *Homo sapiens*.
 
-What are the three domains of life? Bacteria, Archaea and Eukarya.
+Life falls into **three domains**: **Bacteria**, **Archaea** and **Eukarya**. Bacteria and archaea are both prokaryotes, but they differ deeply in their chemistry. Bacteria reproduce by **binary fission**, copying their DNA and splitting in two.
 
-How do bacteria reproduce? By binary fission.
+**Viruses** are not considered cells. They have no cell structure, no metabolism, and can replicate only inside a host cell.
 
-Why are viruses not considered cells? They lack cell structure and need hosts to replicate.
+The body defends itself with **white blood cells**, which find and destroy invaders, and **antibodies**, which bind specific antigens and mark germs for destruction.
 
-What do white blood cells do? Defend the body against infection.
-
-What do antibodies do? Bind specific antigens to mark pathogens for destruction.
-
-What is the role of the nervous system? Sends rapid signals to coordinate responses.
-
-How do hormones differ from nerve signals? Hormones travel in blood and act more slowly and longer.
+Two systems coordinate the body. The **nervous system** sends rapid electrical signals along nerves. **Hormones** are chemical messengers released by glands that travel in the blood; they act more slowly, but their effects last longer.
 
 ## How it works
 
-Taxonomy: It organizes life.
+Example: Carl Woese finds a third domain. Until the 1970s, biologists split life into prokaryotes and eukaryotes. At the University of Illinois, Carl Woese compared the sequences of ribosomal RNA, a molecule all cells have, across many microbes. In 1977 he and George Fox reported that some methane-making microbes, which looked like bacteria under a microscope, had ribosomal RNA as different from bacteria as from humans. He called them archaea. In 1990 Woese, Otto Kandler and Mark Wheelis formally proposed the three-domain system. Archaea are now known to live everywhere, from hot springs to the human gut.
 
-Domains: Based on cell type.
-
-Bacteria: They multiply rapidly.
-
-Viruses: They are borderline living.
-
-Immune system: Some make antibodies.
-
-Antibodies: Vaccines train them.
-
-Nervous system: It uses neurons.
-
-Hormones: Both coordinate.
+Speed sets the two signalling systems apart. Fast nerve fibres carry signals at up to about 120 metres per second. A signal from your toe to your brain, about 1.8 metres, arrives in 1.8 / 120 = 0.015 seconds. Blood takes roughly a minute to circulate around the body, so a hormone takes far longer to reach its targets.
 
 ## Watch out for
 
-Taxonomy: Mixing order.
-
-Domains: Naming five kingdoms.
-
-Bacteria: Calling it mitosis.
-
-Viruses: Calling them bacteria.
-
-Immune system: Naming red cells.
-
-Antibodies: Calling them cells.
-
-Nervous system: Using hormones.
-
-Hormones: Saying they are faster.
+Archaea aren't a kind of bacteria, despite looking similar. In some ways, such as how they read their genes, archaea are closer to eukaryotes like us than to bacteria.
 
 ## Questions
 
-Type: recall
-Q: What is the order of taxonomic ranks?
-A: Domain, kingdom, phylum, class, order, family, genus, species.
-Choices: Cells, metabolism, growth, reproduction, response and homeostasis. ; Break down waste and worn parts with enzymes.
-Why: It organizes life. Mixing order.
+Type: order
+Q: Put these taxonomic ranks in order from broadest to narrowest.
+Items: Domain ; Kingdom ; Phylum ; Class ; Order ; Family ; Genus ; Species
+Why: Each rank groups organisms more narrowly than the one before.
 
 Type: short
 Q: What are the three domains of life?
-A: Bacteria, Archaea and Eukarya.
-Choices: A relationship benefiting both species. ; Pumps blood around the body.
-Why: Based on cell type. Naming five kingdoms.
+A: Bacteria, Archaea and Eukarya
+Also: bacteria, archaea, eukaryotes
+Choices: Plants, animals and fungi ; Prokaryotes, viruses and eukaryotes ; Bacteria, fungi and protists
+Why: Carl Woese's ribosomal RNA work revealed archaea as a separate domain.
 
 Type: short
 Q: How do bacteria reproduce?
-A: By binary fission.
-Choices: In the cytoplasm. ; Heterozygotes show a blend of traits.
-Why: They multiply rapidly. Calling it mitosis.
+A: By binary fission
+Also: binary fission ; splitting in two
+Choices: By meiosis ; By making spores only ; By mitosis with a nucleus
+Why: They copy their DNA and split into two cells.
 
-Type: recall
+Type: short
 Q: Why are viruses not considered cells?
-A: They lack cell structure and need hosts to replicate.
-Choices: Hormones travel in blood and act more slowly and longer. ; Domain, kingdom, phylum, class, order, family, genus, species.
-Why: They are borderline living. Calling them bacteria.
+A: They lack cell structure and need a host to replicate
+Also: no cell structure, need a host
+Choices: They are too large ; They have too many nuclei ; They only infect plants
+Why: Viruses have no metabolism or machinery of their own.
 
 Type: short
-Q: What do white blood cells do?
-A: Defend the body against infection.
-Choices: The cell's DNA. ; Resources, predators, disease and space.
-Why: Some make antibodies. Naming red cells.
-
-Type: recall
-Q: What do antibodies do?
-A: Bind specific antigens to mark pathogens for destruction.
-Choices: Controls what enters and leaves the cell. ; Water moving across a membrane toward higher solute concentration.
-Why: Vaccines train them. Calling them cells.
+Q: Which molecule did Carl Woese compare to discover the archaea?
+A: Ribosomal RNA
+Also: rRNA ; 16S rRNA
+Choices: Haemoglobin ; Insulin ; Chlorophyll
+Why: All cells have ribosomal RNA, so its sequence can be compared across life.
 
 Type: short
-Q: What is the role of the nervous system?
-A: Sends rapid signals to coordinate responses.
-Choices: By binary fission. ; Movement from high to low concentration.
-Why: It uses neurons. Using hormones.
-
-Type: recall
-Q: How do hormones differ from nerve signals?
-A: Hormones travel in blood and act more slowly and longer.
-Choices: Each new DNA has one old and one new strand. ; A DNA segment coding for a product like a protein.
-Why: Both coordinate. Saying they are faster.
+Q: A nerve signal travels 1.8 metres at 120 metres per second. How long does it take?
+A: 0.015 seconds
+Also: 15 milliseconds ; 0.015
+Choices: 1.5 seconds ; 0.15 seconds ; 66 seconds
+Why: 1.8 / 120 = 0.015 seconds.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Taxonomy, Domains, Bacteria, Viruses).
-Model: What is the order of taxonomic ranks? Domain, kingdom, phylum, class, order, family, genus, species. What are the three domains of life? Bacteria, Archaea and Eukarya. How do bacteria reproduce? By binary fission.
-
-Type: explain
-Q: Compare Taxonomy and Domains. What is each one, and what is the key difference between them?
-Model: What is the order of taxonomic ranks? Domain, kingdom, phylum, class, order, family, genus, species. What are the three domains of life? Bacteria, Archaea and Eukarya.
-
-Type: explain
-Q: Compare Bacteria and Viruses. What is each one, and what is the key difference between them?
-Model: How do bacteria reproduce? By binary fission. Why are viruses not considered cells? They lack cell structure and need hosts to replicate.
+Q: Why does the body use nerves for some messages and hormones for others?
+Model: Nerve signals are electrical and travel along specific pathways in milliseconds, which suits quick reactions like pulling your hand from a hot stove. Hormones travel in the blood, reach many tissues and act more slowly but for longer, which suits processes like growth or controlling blood sugar. Each system fits a different kind of job.
+Why: Speed and reach trade off between the two signalling systems.

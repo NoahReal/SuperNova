@@ -1,105 +1,84 @@
 ---
 id: core-ideas-ii-2
-title: Mitosis vs meiosis, Allele and Genotype vs phenotype
+title: Meiosis, alleles, genotype and phenotype, and natural selection
 unit: core-ideas-ii
 visuals: photo:Dominance (genetics) | links
 builds_on: core-ideas-ii-1
 photo_from: pre-course-biology/core-ideas-ii-2
+sources: Meiosis, Wikipedia => https://en.wikipedia.org/wiki/Meiosis ;; Peter and Rosemary Grant, Wikipedia => https://en.wikipedia.org/wiki/Peter_and_Rosemary_Grant ;; Fitness (biology), Wikipedia => https://en.wikipedia.org/wiki/Fitness_(biology) ;; Natural selection, Wikipedia => https://en.wikipedia.org/wiki/Natural_selection
 ---
 
 ## Why it matters
 
-In this lesson: Mitosis vs meiosis, Allele, Genotype vs phenotype, Dominant allele, Natural selection and Evolution.
+In this lesson: Mitosis vs meiosis, Alleles, Genotype vs phenotype, Dominant alleles, Natural selection and Fitness.
 
-Meiosis produces gametes and genetic variation. Genetics problems track which alleles an organism carries.
+Meiosis is why you resemble your parents without being a copy of either. Natural selection is why species fit their surroundings. Together they explain both the variety within a family and the variety of life on Earth, and genetics problems depend on tracking alleles through both.
 
 ## The basic idea
 
-How do mitosis and meiosis differ in outcome? Mitosis makes two identical diploid cells; meiosis makes four genetically different haploid cells.
+**Mitosis** makes two genetically identical diploid cells, for growth and repair. **Meiosis** makes four genetically different haploid cells, the gametes. Variation comes from **crossing over**, where paired chromosomes swap segments, and from the random way pairs line up and separate.
 
-What is an allele? One version of a gene.
+An **allele** is one version of a gene. Your **genotype** is the alleles you carry, such as Bb; your **phenotype** is the observable trait, such as brown eyes. In a heterozygote, a **dominant allele** determines the phenotype and masks the recessive one.
 
-What is the difference between genotype and phenotype? Genotype is the genetic makeup; phenotype is the observable trait.
+**Natural selection** needs three conditions: **variation** among individuals, **heritability** of that variation, and **differential survival or reproduction**, meaning some variants leave more offspring than others. When all three hold, favoured traits become more common over generations. That change in a population over time is **evolution**.
 
-What does a dominant allele do in a heterozygote? It determines the phenotype, masking the recessive allele.
-
-What are the key conditions for natural selection? Variation, heritability and differential survival or reproduction.
-
-What does fitness mean in evolution? An organism's reproductive success relative to others.
+**Fitness** in evolution means an organism's reproductive success relative to others, not its strength or health. A slow animal that leaves many surviving offspring is fitter than a fast one that leaves none.
 
 ## How it works
 
-Mitosis vs meiosis: Meiosis produces gametes and genetic variation.
+Example: Darwin's finches on Daphne Major. Since 1973, Peter and Rosemary Grant of Princeton University have studied finches on this tiny Galápagos island, measuring and tagging nearly every bird. In 1977 a severe drought left mostly large, hard seeds. Medium ground finches with bigger, deeper beaks could crack them; many small-beaked birds starved, and the population crashed by more than 80%. The survivors bred, and their offspring had beaks measurably deeper, by about 4% on average, than the generation before the drought. All three conditions were there: beak sizes varied, beak size is strongly inherited, and survival depended on it. The Grants had watched evolution happen within a few years.
 
-Allele: Genetics problems track which alleles an organism carries.
-
-Genotype vs phenotype: The environment can change phenotype without changing genotype.
-
-Dominant allele: It predicts inheritance ratios like 3:1.
-
-Natural selection: It explains adaptation over generations.
-
-Evolution: It is about passing on genes, not strength.
+The arithmetic of selection compounds. If birds with deep beaks leave 1.2 surviving offspring for every 1 left by shallow-beaked birds, the ratio of deep to shallow grows by 1.2 each generation: after 5 generations it is 1.2^5, about 2.5 times its starting value.
 
 ## Watch out for
 
-Mitosis vs meiosis: Saying meiosis makes diploid cells.
-
-Allele: Using it as a synonym for gene.
-
-Genotype vs phenotype: Assuming genotype alone determines phenotype.
-
-Dominant allele: Believing dominant means more common.
-
-Natural selection: Thinking individuals evolve during their lifetime.
-
-Evolution: Equating fitness with physical strength.
+Individuals don't evolve; populations do. A finch can't grow a deeper beak because it needs one. The population's average beak changed because of who survived and bred.
 
 ## Questions
 
-Type: recall
-Q: How do mitosis and meiosis differ in outcome?
-A: Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
-Choices: Light, carbon dioxide and water produce glucose and oxygen. ; Eukaryotes have a membrane-bound nucleus and organelles, prokaryotes do not.
-Why: Meiosis produces gametes and genetic variation. Saying meiosis makes diploid cells.
+Type: short
+Q: How does meiosis create genetic variation?
+A: Through crossing over and the random sorting of chromosome pairs
+Also: crossing over ; independent assortment
+Choices: By copying DNA perfectly ; By making identical diploid cells ; By removing all recessive alleles
+Why: Each gamete gets a new mix of parental chromosomes.
 
 Type: short
 Q: What is an allele?
-A: One version of a gene.
-Why: Genetics problems track which alleles an organism carries. Using it as a synonym for gene.
+A: One version of a gene
+Also: a gene variant
+Choices: A whole chromosome ; A pair of cells ; A type of mutation in proteins
+Why: Different alleles can give different traits.
 
-Type: recall
-Q: What is the difference between genotype and phenotype?
-A: Genotype is the genetic makeup, phenotype is the observable trait.
-Choices: To release energy from glucose and store it as ATP. ; Transcription in the nucleus, translation at ribosomes in the cytoplasm.
-Why: The environment can change phenotype without changing genotype. Assuming genotype alone determines phenotype.
-
-Type: recall
+Type: short
 Q: What does a dominant allele do in a heterozygote?
-A: It determines the phenotype, masking the recessive allele.
-Choices: Transcription in the nucleus, translation at ribosomes in the cytoplasm. ; Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells.
-Why: It predicts inheritance ratios like 3:1. Believing dominant means more common.
+A: It determines the phenotype, masking the recessive allele
+Also: masks the recessive allele
+Choices: It is switched off ; It blends with the recessive allele ; It changes the recessive allele into a dominant one
+Why: One copy is enough for the trait to show.
 
-Type: recall
-Q: What are the key conditions for natural selection?
-A: Variation, heritability and differential survival or reproduction.
-Choices: Roughly 10% of energy passes to the next level, so energy runs out. ; They lower the activation energy without being consumed.
-Why: It explains adaptation over generations. Thinking individuals evolve during their lifetime.
+Type: short
+Q: Which three conditions does natural selection need?
+A: Variation, heritability and differential survival or reproduction
+Also: variation, inheritance and differential reproduction
+Choices: Mutation, migration and isolation ; Large size, speed and strength ; Climate change, predators and disease
+Why: Without all three, traits won't shift over generations.
 
-Type: recall
+Type: short
 Q: What does fitness mean in evolution?
-A: An organism's reproductive success relative to others.
-Choices: All living things are made of cells, the cell is the basic unit of life, and cells come only from existing cells. ; Roughly 10% of energy passes to the next level, so energy runs out.
-Why: It is about passing on genes, not strength. Equating fitness with physical strength.
+A: Reproductive success relative to others
+Also: relative reproductive success
+Choices: Physical strength ; Speed and endurance ; Living the longest
+Why: Leaving surviving offspring is what counts.
+
+Type: short
+Q: After the 1977 drought on Daphne Major, how did the finches' beaks change?
+A: They became deeper on average
+Also: bigger ; deeper beaks
+Choices: They became smaller on average ; They didn't change ; They disappeared
+Why: Birds with deep beaks could crack the hard seeds that remained.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Mitosis vs meiosis, Allele, Genotype vs phenotype, Dominant allele).
-Model: How do mitosis and meiosis differ in outcome? Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. What is an allele? One version of a gene. What is the difference between genotype and phenotype? Genotype is the genetic makeup, phenotype is the observable trait.
-
-Type: explain
-Q: Compare Mitosis vs meiosis and Allele. What is each one, and what is the key difference between them?
-Model: How do mitosis and meiosis differ in outcome? Mitosis makes two identical diploid cells, meiosis makes four genetically different haploid cells. What is an allele? One version of a gene.
-
-Type: explain
-Q: Compare Genotype vs phenotype and Dominant allele. What is each one, and what is the key difference between them?
-Model: What is the difference between genotype and phenotype? Genotype is the genetic makeup, phenotype is the observable trait. What does a dominant allele do in a heterozygote? It determines the phenotype, masking the recessive allele.
+Q: Why is the Daphne Major drought a clear example of natural selection?
+Model: Beak depth varied among the finches, and offspring tend to inherit their parents' beak size. During the drought, birds with deeper beaks survived and bred more because they could crack the remaining hard seeds. The next generation had deeper beaks on average, showing a heritable trait shifting because of differential survival.
+Why: All three conditions of selection were measured directly.

@@ -1,100 +1,80 @@
 ---
 id: deep-dive-more-war-1
-title: Clausewitz, Sun Tzu and Phalanx
+title: Phalanx, legion, gunpowder and Napoleon
 unit: deep-dive-more-war
 visuals: photo:Roman legion | links
+sources: Phalanx, Wikipedia => https://en.wikipedia.org/wiki/Phalanx ;; Battle of Cynoscephalae, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Cynoscephalae ;; Roman legion, Wikipedia => https://en.wikipedia.org/wiki/Roman_legion ;; Napoleonic Wars, Wikipedia => https://en.wikipedia.org/wiki/Napoleonic_Wars
 ---
 
 ## Why it matters
 
-In this lesson: Clausewitz, Sun Tzu, Phalanx, Roman legion, Gunpowder and Napoleonic warfare.
+In this lesson: the phalanx, the Roman legion, gunpowder, Napoleonic warfare, and how Sun Tzu and Clausewitz fit in.
+
+For 2,000 years, the way soldiers were organized mattered as much as their weapons. Studying how formations rose and fell shows a pattern that still holds: every system has a weakness, and the winners are usually those who spot it first.
 
 ## The basic idea
 
-What does Clausewitz argue war is? A continuation of politics by other means.
+The **phalanx** was a tight block of heavy infantry. Greek hoplites stood shoulder to shoulder with overlapping shields and spears. Philip II and Alexander the Great of Macedon made it deadlier with the sarissa, a pike about 5 to 6 metres long, so that several rows of points stuck out in front. Head-on, a phalanx was almost unstoppable; on rough ground or from the side, it was clumsy.
 
-What is a core idea of The Art of War? Win by outmanoeuvring the enemy without fighting where possible.
+The **Roman legion** answered with flexibility. A legion of roughly 4,000 to 5,000 men was split into smaller units, later called cohorts and centuries, that could move separately, fill gaps and attack weak points. Legionaries carried short swords, javelins and large shields, and were drilled to fight in open order.
 
-Why was the Greek phalanx effective? Tight formations of spearmen presented a wall of shields and spears.
-
-What made Roman legions successful? Training, flexible units and engineering.
-
-How did gunpowder change warfare? It made castles vulnerable and favoured centralised states.
-
-What marked Napoleon's approach? Speed, concentration of force and mass armies.
+**Gunpowder**, invented in China, reached Europe by the 13th century. Over the next centuries cannons broke castle walls and muskets let ordinary soldiers kill armoured knights. **Napoleonic warfare**, around 1800 to 1815, combined mass conscript armies, mobile artillery and independent **corps**, each a small army that could march separately and unite for battle. Napoleon studied the generals before him; Clausewitz then studied Napoleon, writing *On War* from what he saw. Sun Tzu's much older ideas about deception and speed fit Napoleon's style well.
 
 ## How it works
 
-Clausewitz: Introduced friction and fog of war.
-
-Sun Tzu: Know yourself and the enemy.
-
-Phalanx: Required discipline.
-
-Roman legion: Logistics supported campaigns.
-
-Gunpowder: Needed large armies.
-
-Napoleonic warfare: Corps system.
+Example: At Cynoscephalae in Thessaly, in 197 BCE, a Roman army under Titus Quinctius Flamininus met the Macedonian phalanx of Philip V. The battle was fought on uneven hills, and the phalanx's two wings got separated. Its right wing pushed the Romans back, but the left wing was still forming up and was routed. Then an unnamed Roman officer took about 20 maniples, small units of roughly 120 men each, and swung them around to hit the victorious Macedonian right wing from behind. Phalanx soldiers could not turn their long pikes to face the rear. The Macedonian line collapsed. Rough ground and a flexible enemy had beaten a formation that was invincible from the front.
 
 ## Watch out for
 
-Clausewitz: Misread as pure aggression.
-
-Sun Tzu: Context is ancient China.
-
-Phalanx: Vulnerable on flanks.
-
-Roman legion: Dependent on money.
-
-Gunpowder: Cost rose.
+Gunpowder did not end armour and pikes overnight. For about 200 years, European armies mixed pikemen with musketeers, because early muskets were slow to reload and pikes protected the shooters from cavalry. Military change is usually gradual, with old and new systems fighting side by side.
 
 ## Questions
 
-Type: recall
-Q: What does Clausewitz argue war is?
-A: A continuation of politics by other means.
-Choices: Weaker side's stakes are higher and time favours them. ; Combining military force with disinformation and economic pressure.
-Why: Introduced friction and fog of war. Misread as pure aggression.
-
-Type: recall
-Q: What is a core idea of The Art of War?
-A: Win by outmanoeuvring the enemy without fighting where possible.
-Choices: Tight formations of spearmen presented a wall of shields and spears. ; Weaker side's stakes are higher and time favours them.
-Why: Know yourself and the enemy. Context is ancient China.
-
-Type: recall
-Q: Why was the Greek phalanx effective?
-A: Tight formations of spearmen presented a wall of shields and spears.
-Choices: Allied decryption of Enigma gave insight into German plans. ; Combining military force with disinformation and economic pressure.
-Why: Required discipline. Vulnerable on flanks.
+Type: short
+Q: What was the sarissa?
+A: A long Macedonian pike
+Also: a pike ; a long spear
+Choices: A short Roman sword ; A Greek shield ; A siege engine
+Why: At about 5 to 6 metres, it let several rows of points face the enemy.
 
 Type: short
-Q: What made Roman legions successful?
-A: Training, flexible units and engineering.
-Choices: Machine guns and artillery favoured defense. ; Preventing attack by threatening unacceptable retaliation.
-Why: Logistics supported campaigns. Dependent on money.
+Q: What was the main weakness of the phalanx?
+A: Its flanks and rear, especially on rough ground
+Also: flanks ; rough terrain ; attacks from the side
+Choices: Its spears were too short ; It had no armour ; It moved too fast
+Why: A phalanx was strong from the front but slow to turn.
 
-Type: recall
-Q: How did gunpowder change warfare?
-A: It made castles vulnerable and favoured centralised states.
-Choices: Control of the seas determines national power. ; Win by outmanoeuvring the enemy without fighting where possible.
-Why: Needed large armies. Cost rose.
+Type: short
+Q: What gave the Roman legion its advantage over the phalanx?
+A: Flexibility from smaller units
+Also: flexibility ; small units that moved separately
+Choices: Longer spears ; More cavalry ; Heavier armour
+Why: Small units could move independently and hit weak points.
 
-Type: recall
-Q: What marked Napoleon's approach?
-A: Speed, concentration of force and mass armies.
-Choices: The Soviet victory destroyed a German army and shifted initiative. ; Control of the seas determines national power.
-Why: Corps system.
+Type: short
+Q: At which battle in 197 BCE did a Roman army defeat Philip V's phalanx?
+A: Cynoscephalae
+Also: Battle of Cynoscephalae
+Choices: Cannae ; Marathon ; Zama
+Why: Roman units attacked the phalanx from behind on hilly ground.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Clausewitz, Sun Tzu, Phalanx, Roman legion).
-Model: What does Clausewitz argue war is? A continuation of politics by other means. What is a core idea of The Art of War? Win by outmanoeuvring the enemy without fighting where possible. Why was the Greek phalanx effective? Tight formations of spearmen presented a wall of shields and spears.
+Type: short
+Q: Where was gunpowder invented?
+A: China
+Also: in China
+Choices: Persia ; Rome ; India
+Why: It spread from China and reached Europe by the 13th century.
 
-Type: explain
-Q: Compare Clausewitz and Sun Tzu. What is each one, and what is the key difference between them?
-Model: What does Clausewitz argue war is? A continuation of politics by other means. What is a core idea of The Art of War? Win by outmanoeuvring the enemy without fighting where possible.
+Type: short
+Q: What was a corps in Napoleon's army?
+A: A self-contained small army that could march separately
+Also: a mini army ; an independent army unit
+Choices: A cavalry charge ; A type of cannon ; A fortress
+Why: Corps marched separately and united for battle, giving speed and flexibility.
 
-Type: explain
-Q: Compare Phalanx and Roman legion. What is each one, and what is the key difference between them?
-Model: Why was the Greek phalanx effective? Tight formations of spearmen presented a wall of shields and spears. What made Roman legions successful? Training, flexible units and engineering.
+Type: short
+Q: Which theorist based his ideas largely on observing Napoleon's wars?
+A: Carl von Clausewitz
+Also: Clausewitz
+Choices: Sun Tzu ; Thucydides ; Vegetius
+Why: Clausewitz fought against Napoleon and wrote On War from that experience.

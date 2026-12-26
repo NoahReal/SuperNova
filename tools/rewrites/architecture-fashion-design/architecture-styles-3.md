@@ -17,7 +17,7 @@ Twentieth-century styles shaped the skylines and campuses most Canadians live wi
 
 Each style reacted to the one before. Art Deco celebrated the machine age with decoration. The International Style said decoration was dishonest and showed plain structure. Brutalism made that honesty heavy and sculptural. Postmodernists found the result cold and brought back wit and history. Sustainable design now asks a different question: how much energy and carbon does a building use?
 
-Example: Habitat 67 in Montreal began as a student's thesis. Moshe Safdie, a McGill University architecture student, developed the idea and, at 23, was asked to build it for Expo 67. The complex stacks 354 prefabricated concrete boxes, made on site and lifted into place by crane, into a hillside of apartments with private terraces and gardens. Its raw concrete links it to Brutalism, but its real aim was to show that dense housing could still feel like a village. It is still lived in today.
+Example: Habitat 67 in Montreal began as a student's thesis. Moshe Safdie, a McGill University architecture student, developed the idea in his thesis, and a few years later was asked to build it for Expo 67. The complex stacks 354 prefabricated concrete boxes, made on site and lifted into place by crane, into a hillside of apartments with private terraces and gardens. Its raw concrete links it to Brutalism, but its real aim was to show that dense housing could still feel like a village. It is still lived in today.
 
 The Centre Pompidou flipped the usual rules. Architects Renzo Piano and Richard Rogers put structure, ducts and escalators on the outside, colour-coded by job: blue for air, green for water, yellow for electricity, red for moving people.
 

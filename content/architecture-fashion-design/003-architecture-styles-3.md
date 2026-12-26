@@ -1,78 +1,81 @@
 ---
 id: architecture-styles-3
-title: Art Deco, Bauhaus / International Style and Brutalism
+title: Art Deco to green building
 unit: architecture-styles
 visuals: photo:Art Deco | links
 builds_on: architecture-styles-2
+sources: Habitat 67, Wikipedia => https://en.wikipedia.org/wiki/Habitat_67 ;; Brutalist architecture, Wikipedia => https://en.wikipedia.org/wiki/Brutalist_architecture ;; Chrysler Building, Wikipedia => https://en.wikipedia.org/wiki/Chrysler_Building ;; Centre Pompidou, Wikipedia => https://en.wikipedia.org/wiki/Centre_Pompidou
 ---
 
 ## Why it matters
 
-In this lesson: Art Deco, Bauhaus / International Style, Brutalism, Postmodernism, Deconstructivism, High-tech and Sustainable / green.
+In this lesson: Art Deco, Bauhaus and the International Style, Brutalism, Postmodernism, Deconstructivism, High-tech and sustainable design.
+
+Twentieth-century styles shaped the skylines and campuses most Canadians live with today. Knowing them helps you understand why a downtown has glass boxes, why a university has raw concrete, and why new buildings are going green.
 
 ## The basic idea
 
-Art Deco: Chrysler Building, Empire State Building.
+**Art Deco** (1920s and 1930s) used bold geometry, stepped shapes and shiny ornament, as in New York's Chrysler Building (1930) and Empire State Building (1931). **Bauhaus** and the **International Style** stripped ornament away: glass, steel and the idea that a building's form should follow its function. **Brutalism** (1950s to 1970s) used raw, exposed concrete in massive shapes, as at Boston City Hall; the name comes from the French *béton brut*, "raw concrete". **Postmodernism** (1970s and 1980s) rebelled with colour, humour and borrowed historical details. **Deconstructivism** breaks buildings into twisting fragments, as in Frank Gehry's Guggenheim Museum Bilbao (1997). **High-tech** shows off structure and services, as in the Centre Pompidou in Paris (1977), where pipes and escalators run outside. **Sustainable** design focuses on energy efficiency, green roofs and materials such as mass timber.
 
-Bauhaus / International Style: "Form follows function," glass, steel, no ornament.
+## How it works
 
-Brutalism: Habitat 67 (Montreal, by Moshe Safdie) is related; Boston City Hall.
+Each style reacted to the one before. Art Deco celebrated the machine age with decoration. The International Style said decoration was dishonest and showed plain structure. Brutalism made that honesty heavy and sculptural. Postmodernists found the result cold and brought back wit and history. Sustainable design now asks a different question: how much energy and carbon does a building use?
 
-Postmodernism: Playful references, colour, mixing styles.
+Example: Habitat 67 in Montreal began as a student's thesis. Moshe Safdie, a McGill University architecture student, developed the idea in his thesis, and a few years later was asked to build it for Expo 67. The complex stacks 354 prefabricated concrete boxes, made on site and lifted into place by crane, into a hillside of apartments with private terraces and gardens. Its raw concrete links it to Brutalism, but its real aim was to show that dense housing could still feel like a village. It is still lived in today.
 
-## More to know
+The Centre Pompidou flipped the usual rules. Architects Renzo Piano and Richard Rogers put structure, ducts and escalators on the outside, colour-coded by job: blue for air, green for water, yellow for electricity, red for moving people.
 
-Deconstructivism: Guggenheim Bilbao (Frank Gehry, Toronto-born).
+## Watch out for
 
-High-tech: Centre Pompidou, Lloyd's building.
-
-Sustainable / green: Energy efficiency, green roofs, mass timber.
+**Art Deco** and **Art Nouveau** are easily confused. Art Nouveau (about 1890 to 1910) is soft, curving and plant-like. Art Deco (1920s and 1930s) is sharp, geometric and streamlined. Curves like vines: Nouveau. Zigzags and sunbursts: Deco.
 
 ## Questions
 
 Type: short
-Q: Chrysler Building, Empire State Building. Which architecture style is this?
+Q: The Chrysler Building (1930), with its stepped, shiny crown, is in which style?
 A: Art Deco
-Choices: Renaissance ; Islamic
+Also: Art Deco
+Choices: Art Nouveau ; Brutalism ; Postmodernism
+Why: Art Deco celebrated machine-age geometry in the 1920s and 1930s.
 
 Type: short
-Q: "Form follows function," glass, steel, no ornament. Which architecture style is this?
-A: Bauhaus / International Style
-Choices: Neoclassical ; Beaux-Arts
+Q: Glass, steel, no ornament, and "form follows function" describe which movement?
+A: Bauhaus and the International Style
+Also: International Style ; Bauhaus ; modernism
+Choices: Art Deco ; Postmodernism ; Beaux-Arts
+Why: Modernists rejected decoration in favour of plain structure.
 
 Type: short
-Q: Habitat 67 (Montreal, by Moshe Safdie) is related, Boston City Hall. Which architecture style is this?
-A: Brutalism
-Choices: Postmodernism ; Roman
+Q: The name "Brutalism" comes from a French phrase meaning what?
+A: Raw concrete
+Also: béton brut ; raw concrete
+Choices: Brutal force ; Heavy stone ; Bare steel
+Why: Béton brut means raw concrete, the style's main material.
 
 Type: short
-Q: Playful references, colour, mixing styles. Which architecture style is this?
-A: Postmodernism
-Choices: Victorian ; Bauhaus / International Style
+Q: Habitat 67 in Montreal is built from how many prefabricated concrete boxes?
+A: 354
+Also: 354 modules
+Choices: 54 ; 1,067 ; 12
+Why: Moshe Safdie stacked 354 modules for Expo 67, giving each home a terrace.
 
 Type: short
-Q: Guggenheim Bilbao (Frank Gehry, Toronto-born). Which architecture style is this?
+Q: Frank Gehry's twisting, titanium Guggenheim Museum Bilbao (1997) is an example of which style?
 A: Deconstructivism
-Choices: Gothic Revival ; Georgian / Colonial
+Also: Deconstructivist
+Choices: Brutalism ; Art Deco ; Neoclassical
+Why: Deconstructivism breaks buildings into fragmented, sculptural forms.
 
 Type: short
-Q: Centre Pompidou, Lloyd's building. Which architecture style is this?
-A: High-tech
-Choices: Art Deco ; Roman
+Q: Which Paris building puts its pipes and escalators on the outside?
+A: The Centre Pompidou
+Also: Centre Pompidou ; Pompidou Centre
+Choices: The Louvre ; The Eiffel Tower ; Notre-Dame
+Why: It is the classic High-tech building, opened in 1977.
 
 Type: short
-Q: Energy efficiency, green roofs, mass timber. Which architecture style is this?
-A: Sustainable / green
-Choices: Neoclassical ; Renaissance
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Art Deco, Bauhaus / International Style, Brutalism, Postmodernism).
-Model: Art Deco: Chrysler Building, Empire State Building. Bauhaus / International Style: "Form follows function," glass, steel, no ornament. Brutalism: Habitat 67 (Montreal, by Moshe Safdie) is related, Boston City Hall.
-
-Type: explain
-Q: Compare Art Deco and Bauhaus / International Style. What is each one, and what is the key difference between them?
-Model: Art Deco: Chrysler Building, Empire State Building. Bauhaus / International Style: "Form follows function," glass, steel, no ornament.
-
-Type: explain
-Q: Compare Brutalism and Postmodernism. What is each one, and what is the key difference between them?
-Model: Brutalism: Habitat 67 (Montreal, by Moshe Safdie) is related, Boston City Hall. Postmodernism: Playful references, colour, mixing styles.
+Q: Green roofs, energy efficiency and mass timber belong to which approach?
+A: Sustainable design
+Also: green building ; sustainable
+Choices: Art Deco ; Postmodernism ; Brutalism
+Why: Sustainable design focuses on a building's energy use and carbon.

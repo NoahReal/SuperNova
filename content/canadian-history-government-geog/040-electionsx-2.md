@@ -1,86 +1,84 @@
 ---
 id: electionsx-2
-title: John Thompson: no election wins, John Thompson: election story and Mackenzie Bowell: no election wins
+title: Thompson, Bowell, Tupper and the 1896 turning point
 unit: electionsx
 visuals: cmap:John Thompson: no election wins ; John Thompson: election story ; Mackenzie Bowell: no election wins ; Mackenzie Bowell: election story ; Charles Tupper: no election wins ; Charles Tupper: elections lost ; Charles Tupper: election story ; Wilfrid Laurier: elections won | links
 builds_on: electionsx-1
 photo_from: canadian-prime-ministers/elections-2
+sources: 1896 Canadian federal election, Wikipedia => https://en.wikipedia.org/wiki/1896_Canadian_federal_election ;; Manitoba Schools Question, Wikipedia => https://en.wikipedia.org/wiki/Manitoba_Schools_Question ;; Mackenzie Bowell, Wikipedia => https://en.wikipedia.org/wiki/Mackenzie_Bowell ;; Wilfrid Laurier, Wikipedia => https://en.wikipedia.org/wiki/Wilfrid_Laurier
 ---
 
 ## Why it matters
 
-In this lesson: John Thompson: no election wins, John Thompson: election story, Mackenzie Bowell: no election wins, Mackenzie Bowell: election story, Charles Tupper: no election wins, Charles Tupper: elections lost, Charles Tupper: election story and Wilfrid Laurier: elections won.
+In this lesson: John Thompson and Mackenzie Bowell, who never won an election as leader, Charles Tupper's 1896 defeat, and Wilfrid Laurier's four straight victories.
+
+The 1896 election ended 18 years of Conservative rule and began 15 years of Liberal government. It was fought over religion, language and schools, issues that still echo in debates about provincial rights.
 
 ## The basic idea
 
-Did John Thompson win a federal election as leader? No. First Catholic PM; he died suddenly at Windsor Castle in December 1894.
+Three Conservative prime ministers in a row never won an election as leader, and the third lost one.
 
-What is the key election note on John Thompson? First Catholic PM; he died suddenly at Windsor Castle in December 1894.
+John Thompson took over in 1892 and died at Windsor Castle in December 1894, before he could face voters. Mackenzie Bowell, a senator, succeeded him but was undermined by his own cabinet: in January 1896 seven ministers resigned, calling him incompetent. He agreed to give way, and Charles Tupper became prime minister on May 1, 1896. Tupper lost the June 23 election to Wilfrid Laurier and left office after 69 days, the shortest term in Canadian history.
 
-Did Mackenzie Bowell win a federal election as leader? No. Replaced by Charles Tupper after a cabinet revolt.
+Laurier then won four elections in a row: 1896, 1900, 1904 and 1908.
 
-What is the key election note on Mackenzie Bowell? Replaced by Charles Tupper after a cabinet revolt.
+## How it works
 
-## More to know
+The big issue of 1896 was the Manitoba Schools Question. In 1890 Manitoba had ended public funding for Catholic schools, which mostly served French-speaking families. The Conservatives promised federal "remedial" legislation to restore the funding, and many Quebec bishops urged Catholics to vote Conservative.
 
-Did Charles Tupper win a federal election as leader? No. Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
+Laurier, a French-Canadian Catholic, opposed forcing Manitoba's hand and promised to negotiate instead, calling his approach "sunny ways." Quebec voted for him anyway, and the Liberals won. In office, he reached the Laurier-Greenway compromise of 1896, which allowed religious instruction at certain times in public schools but did not restore separate Catholic schools.
 
-In which election did Charles Tupper lose power or lose as leader? 1896.
+Example: Laurier's run. His Liberals won in 1896, 1900, 1904 and 1908, four elections in 12 years. He finally lost in 1911, when the Conservatives under Robert Borden campaigned against his reciprocity deal with the United States. Counting the elections he fought as prime minister, Laurier won 4 of 5, or 80% (4 divided by 5), and his 15 years in office from 1896 to 1911 remain the longest unbroken term of any prime minister.
 
-What is the key election note on Charles Tupper? Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
+## Watch out for
 
-In which federal elections did Wilfrid Laurier win government as leader? 1896, 1900, 1904, 1908.
+Don't assume Tupper's short term means he was a minor figure. He was a Father of Confederation and a former premier of Nova Scotia, and he had led Nova Scotia into Confederation. He simply took over a divided party weeks before an election it was likely to lose.
 
 ## Questions
 
-Type: recall
-Q: Did John Thompson win a federal election as leader?
-A: No. First Catholic PM, he died suddenly at Windsor Castle in December 1894.
-Choices: First Catholic PM, he died suddenly at Windsor Castle in December 1894. ; No. Served 79 days and lost the 1984 election.
-
-Type: recall
-Q: What is the key election note on John Thompson?
-A: First Catholic PM, he died suddenly at Windsor Castle in December 1894.
-Choices: The Liberals under Mark Carney, with a minority of 169 seats. ; Her party fell from a majority to two seats in the 1993 election.
-
-Type: recall
-Q: Did Mackenzie Bowell win a federal election as leader?
-A: No. Replaced by Charles Tupper after a cabinet revolt.
-Choices: Led a minority government and became PM at 39, then lost the 1980 election. ; Won 211 of 282 seats in 1984, the largest majority in Canadian history, Meech Lake and Charlottetown both failed.
-
-Type: recall
-Q: What is the key election note on Mackenzie Bowell?
-A: Replaced by Charles Tupper after a cabinet revolt.
-Choices: Governed through the worst of the Great Depression and was defeated in 1935. ; Known as Uncle Louis, the Pipeline Debate helped end his government.
-
-Type: recall
-Q: Did Charles Tupper win a federal election as leader?
-A: No. Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
-Choices: Brian Mulroney in 1984 with 211 of 282 seats. ; First Liberal PM, a stonemason by trade, and he took office after the Pacific Scandal.
+Type: short
+Q: Why did John Thompson never fight an election as prime minister?
+A: He died in office in December 1894
+Also: he died ; death
+Choices: He resigned over a scandal ; He lost his seat ; He was removed by the Senate
+Why: He died suddenly at Windsor Castle at age 49.
 
 Type: short
-Q: In which election did Charles Tupper lose power or lose as leader?
-A: 1896.
-Choices: 1993. ; 1878.
-
-Type: recall
-Q: What is the key election note on Charles Tupper?
-A: Lost the 1896 election to Laurier after only 68 days, the shortest term of any PM.
-Choices: Led a minority government and became PM at 39, then lost the 1980 election. ; Held two very short terms, losing both elections to Mackenzie King.
+Q: What happened in Mackenzie Bowell's cabinet in January 1896?
+A: Seven ministers resigned in protest at his leadership
+Also: a cabinet revolt ; seven ministers resigned
+Choices: The cabinet voted to join the Liberals ; Half the cabinet was arrested ; The cabinet demanded an immediate election
+Why: The revolt led to Tupper replacing him that spring.
 
 Type: short
-Q: In which federal elections did Wilfrid Laurier win government as leader?
-A: 1896, 1900, 1904, 1908.
-Choices: 1911. ; 1993.
+Q: Who won the 1896 federal election?
+A: Wilfrid Laurier's Liberals
+Also: Laurier ; the Liberals
+Choices: Charles Tupper's Conservatives ; Mackenzie Bowell's Conservatives ; Robert Borden's Conservatives
+Why: Laurier ended 18 years of Conservative rule.
+
+Type: short
+Q: What issue dominated the 1896 election?
+A: The Manitoba Schools Question
+Also: Manitoba Schools ; Catholic school funding in Manitoba
+Choices: Conscription ; Reciprocity with the United States ; The Pacific Scandal
+Why: Manitoba had ended funding for Catholic schools in 1890.
+
+Type: short
+Q: In which years did Laurier win federal elections?
+A: 1896, 1900, 1904 and 1908
+Also: 1896 1900 1904 1908
+Choices: 1896, 1900, 1904 and 1911 ; 1891, 1896, 1900 and 1904 ; 1900, 1904, 1908 and 1911
+Why: He lost in 1911 over reciprocity.
+
+Type: short
+Q: How long did Charles Tupper serve as prime minister?
+A: 69 days
+Also: 69 ; about ten weeks
+Choices: 132 days ; 79 days ; 6 months
+Why: 132 days was Kim Campbell and 79 days John Turner.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (John Thompson: no election wins, John Thompson: election story, Mackenzie Bowell: no election wins, Mackenzie Bowell: election story).
-Model: Did John Thompson win a federal election as leader? No. First Catholic PM, he died suddenly at Windsor Castle in December 1894. What is the key election note on John Thompson? First Catholic PM, he died suddenly at Windsor Castle in December 1894. Did Mackenzie Bowell win a federal election as leader? No. Replaced by Charles Tupper after a cabinet revolt.
-
-Type: explain
-Q: Compare John Thompson: no election wins and John Thompson: election story. What is each one, and what is the key difference between them?
-Model: Did John Thompson win a federal election as leader? No. First Catholic PM, he died suddenly at Windsor Castle in December 1894. What is the key election note on John Thompson? First Catholic PM, he died suddenly at Windsor Castle in December 1894.
-
-Type: explain
-Q: Compare Mackenzie Bowell: no election wins and Mackenzie Bowell: election story. What is each one, and what is the key difference between them?
-Model: Did Mackenzie Bowell win a federal election as leader? No. Replaced by Charles Tupper after a cabinet revolt. What is the key election note on Mackenzie Bowell? Replaced by Charles Tupper after a cabinet revolt.
+Q: Why did Quebec vote for Laurier in 1896 even though many bishops backed the Conservatives' remedial bill?
+Model: Laurier was a French-Canadian Catholic, and many Quebec voters saw a chance to elect one of their own as prime minister. His promise to settle the schools dispute through negotiation ("sunny ways") also seemed more workable than forcing Manitoba, so loyalty to Laurier outweighed the bishops' advice.
+Why: It marked the start of the Liberals' long dominance in Quebec.

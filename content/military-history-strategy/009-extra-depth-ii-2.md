@@ -1,127 +1,79 @@
 ---
 id: extra-depth-ii-2
-title: Thermopylae, Cannae and Alexander
+title: Alexander, legions, Mongols and longbows
 unit: extra-depth-ii
 visuals: photo:Cannae | links
 builds_on: extra-depth-ii-1
+sources: Battle of Gaugamela, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Gaugamela ;; Mongol Empire, Wikipedia => https://en.wikipedia.org/wiki/Mongol_Empire ;; Battle of Agincourt, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Agincourt ;; Fall of Constantinople, Wikipedia => https://en.wikipedia.org/wiki/Fall_of_Constantinople
 ---
 
 ## Why it matters
 
-In this lesson: Thermopylae, Cannae, Alexander, Legion, Mongols, Hastings, Agincourt and Gunpowder.
+In this lesson: Thermopylae and Cannae revisited, Alexander the Great, the Roman legion, the Mongols, Hastings, Agincourt and the arrival of gunpowder.
+
+From Alexander to the Mongols, a handful of armies conquered huge territories with forces smaller than their enemies. What they shared was not just courage but a system: training, mobility and the right weapon for the moment. Each system eventually met its match.
 
 ## The basic idea
 
-What happened at Thermopylae? A small Greek force held a pass against Persia in 480 BC.
+**Alexander the Great** of Macedon conquered the Persian Empire between 334 and 330 BCE, combining a pike phalanx that pinned the enemy in front with heavy cavalry, the Companions, that struck at a weak point. He never lost a major battle. The **Roman legion** dominated the Mediterranean for centuries through discipline, engineering and flexible units, despite disasters like **Cannae** in 216 BCE. **Thermopylae** in 480 BCE remains the classic example of a small force using narrow ground to hold off a huge one.
 
-Why is Cannae famous? Hannibal's double envelopment destroyed a larger Roman army in 216 BC.
+The **Mongols** under Genghis Khan and his successors built the largest connected land empire in history in the 13th century. Their armies were almost entirely mounted archers, each rider with several horses, which let them cover enormous distances and use feigned retreats to draw enemies into traps.
 
-What made Alexander's army effective? Combined arms of phalanx and cavalry with tactical flexibility.
-
-Why did Roman legions succeed? Discipline, training, engineering and logistics.
-
-What gave the Mongols an edge? Mobility, horse archers and discipline.
-
-What happened at Hastings in 1066? William of Normandy defeated Harold.
-
-What won Agincourt in 1415? English longbows in mud against French knights.
-
-How did gunpowder change war? It made castles vulnerable and favoured centralised states.
+At **Hastings** in 1066, Norman cavalry and archers broke an English shield wall. At **Agincourt** in 1415, English longbowmen helped defeat a much larger French army. **Gunpowder** then changed everything: in 1453, Ottoman cannons broke the walls of Constantinople, which had stood for about a thousand years.
 
 ## How it works
 
-Thermopylae: It delayed the invasion.
-
-Cannae: It is a model of encirclement.
-
-Alexander: He rarely lost.
-
-Legion: They built roads and camps.
-
-Mongols: They used intelligence and terror.
-
-Hastings: It began Norman rule.
-
-Agincourt: Terrain mattered.
-
-Gunpowder: Cannon breached walls.
+Example: Gaugamela, 331 BCE, in what is now northern Iraq. The Persian king Darius III had a much larger army, with ancient estimates in the hundreds of thousands and modern estimates closer to 50,000 to 100,000, against about 47,000 Macedonians. Darius chose flat ground so his scythed chariots and cavalry could work. Alexander advanced at an angle, drifting to his right. Persian cavalry followed to block him, stretching their line until a gap opened near the centre. Alexander led the Companion cavalry straight into it, aiming at Darius himself. Darius fled, and the Persian army collapsed. Within months Alexander held Babylon and Persepolis.
 
 ## Watch out for
 
-Thermopylae: Calling it a Greek victory.
-
-Cannae: Saying Rome won.
-
-Alexander: Saying numbers only.
-
-Legion: Saying size only.
-
-Mongols: Saying technology only.
-
-Hastings: Dating it 1215.
-
-Agincourt: Saying cannon.
-
-Gunpowder: Saying it ended knights at once.
+Numbers in ancient sources are often wildly exaggerated. Herodotus said Xerxes brought millions to Greece; modern historians think it was more like 100,000 to 300,000. When you read a battle story, treat ancient figures as signs of "very large," not exact counts.
 
 ## Questions
 
-Type: recall
-Q: What happened at Thermopylae?
-A: A small Greek force held a pass against Persia in 480 BC.
-Choices: Costly attrition in 1916 with huge casualties. ; Hannibal's double envelopment destroyed a larger Roman army in 216 BC.
-Why: It delayed the invasion. Calling it a Greek victory.
-
-Type: recall
-Q: Why is Cannae famous?
-A: Hannibal's double envelopment destroyed a larger Roman army in 216 BC.
-Choices: Irregular tactics by small mobile forces against a stronger enemy. ; It destroyed four Japanese carriers in 1942.
-Why: It is a model of encirclement. Saying Rome won.
-
-Type: recall
-Q: What made Alexander's army effective?
-A: Combined arms of phalanx and cavalry with tactical flexibility.
-Choices: The German Sixth Army was lost in 1943. ; Defeat at Waterloo by Wellington and Blucher.
-Why: He rarely lost. Saying numbers only.
+Type: short
+Q: What was the name of Alexander's elite heavy cavalry?
+A: The Companions
+Also: Companion cavalry ; Companions
+Choices: The Immortals ; The Praetorians ; The Hoplites
+Why: The Companions struck the decisive blow at Gaugamela.
 
 Type: short
-Q: Why did Roman legions succeed?
-A: Discipline, training, engineering and logistics.
-Choices: William of Normandy defeated Harold. ; Win without fighting where possible.
-Why: They built roads and camps. Saying size only.
+Q: Which Persian king did Alexander defeat at Gaugamela in 331 BCE?
+A: Darius III
+Also: Darius
+Choices: Xerxes I ; Cyrus the Great ; Cambyses II
+Why: Darius fled when Alexander's cavalry charged toward him.
 
 Type: short
-Q: What gave the Mongols an edge?
-A: Mobility, horse archers and discipline.
-Choices: Discipline, training, engineering and logistics. ; Bleed France white through attrition.
-Why: They used intelligence and terror. Saying technology only.
+Q: What kind of soldier made up most Mongol armies?
+A: Mounted archers
+Also: horse archers ; cavalry archers
+Choices: Heavy infantry ; Pikemen ; War elephants
+Why: Riders with several horses each could move fast and fight from a distance.
 
 Type: short
-Q: What happened at Hastings in 1066?
-A: William of Normandy defeated Harold.
-Choices: Mobility, horse archers and discipline. ; Mobilizing a whole society for war.
-Why: It began Norman rule. Dating it 1215.
+Q: Which tactic did the Mongols often use to draw enemies into traps?
+A: The feigned retreat
+Also: fake retreat ; pretending to flee
+Choices: The shield wall ; The creeping barrage ; The testudo
+Why: Enemies who chased them broke formation and were surrounded.
 
-Type: recall
-Q: What won Agincourt in 1415?
-A: English longbows in mud against French knights.
-Choices: Armies cannot fight without supplies and transport. ; Defeat at Waterloo by Wellington and Blucher.
-Why: Terrain mattered. Saying cannon.
+Type: short
+Q: In which year did Ottoman cannons help capture Constantinople?
+A: 1453
+Also: in 1453
+Choices: 1066 ; 1204 ; 1571
+Why: Gunpowder artillery broke walls that had stood for about a thousand years.
 
-Type: recall
-Q: How did gunpowder change war?
-A: It made castles vulnerable and favoured centralised states.
-Choices: The German Sixth Army was lost in 1943. ; Integrating infantry, armour, artillery and air for mutual support.
-Why: Cannon breached walls. Saying it ended knights at once.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Thermopylae, Cannae, Alexander, Legion).
-Model: What happened at Thermopylae? A small Greek force held a pass against Persia in 480 BC. Why is Cannae famous? Hannibal's double envelopment destroyed a larger Roman army in 216 BC. What made Alexander's army effective? Combined arms of phalanx and cavalry with tactical flexibility.
-
-Type: explain
-Q: Compare Thermopylae and Cannae. What is each one, and what is the key difference between them?
-Model: What happened at Thermopylae? A small Greek force held a pass against Persia in 480 BC. Why is Cannae famous? Hannibal's double envelopment destroyed a larger Roman army in 216 BC.
+Type: short
+Q: Which formation did Norman forces break at Hastings in 1066?
+A: The English shield wall
+Also: shield wall
+Choices: The Macedonian phalanx ; The Roman testudo ; The Swiss pike square
+Why: Repeated attacks and archery wore down the English line.
 
 Type: explain
-Q: Compare Alexander and Legion. What is each one, and what is the key difference between them?
-Model: What made Alexander's army effective? Combined arms of phalanx and cavalry with tactical flexibility. Why did Roman legions succeed? Discipline, training, engineering and logistics.
+Q: How did Alexander create a gap in the Persian line at Gaugamela?
+Model: He moved his army at an angle toward his right, and Persian cavalry shifted to follow and block him. That stretched the Persian line until a gap opened near its centre. Alexander then led his Companion cavalry into the gap straight at Darius, who fled, causing the Persian army to collapse.
+Why: Alexander used movement to make the enemy create its own weak point.

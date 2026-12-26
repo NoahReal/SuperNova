@@ -1,6 +1,6 @@
 ---
 title: Cash flows, working capital, variances and absorption costing
-sources: Cash flow statement, Wikipedia => https://en.wikipedia.org/wiki/Cash_flow_statement ;; Total absorption costing, Wikipedia => https://en.wikipedia.org/wiki/Total_absorption_costing ;; Flexible budget, Wikipedia => https://en.wikipedia.org/wiki/Flexible_budget ;; Variance analysis (accounting), Wikipedia => https://en.wikipedia.org/wiki/Variance_(accounting)
+sources: Cash flow statement, Wikipedia => https://en.wikipedia.org/wiki/Cash_flow_statement ;; Total absorption costing, Wikipedia => https://en.wikipedia.org/wiki/Total_absorption_costing ;; Budget, Wikipedia => https://en.wikipedia.org/wiki/Budget ;; Variance analysis (accounting), Wikipedia => https://en.wikipedia.org/wiki/Variance_(accounting)
 ---
 
 ## Why it matters

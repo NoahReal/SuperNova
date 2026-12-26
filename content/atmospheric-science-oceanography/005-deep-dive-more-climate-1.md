@@ -1,113 +1,81 @@
 ---
 id: deep-dive-more-climate-1
-title: Coriolis effect, Hadley cell and Thermohaline circulation
+title: How rotation, heat and salt move the air and sea
 unit: deep-dive-more-climate
 visuals: photo:Coriolis force | links
+sources: Coriolis force, Wikipedia => https://en.wikipedia.org/wiki/Coriolis_force ;; Hadley cell, Wikipedia => https://en.wikipedia.org/wiki/Hadley_cell ;; Ocean acidification, Wikipedia => https://en.wikipedia.org/wiki/Ocean_acidification ;; Sea level rise, Wikipedia => https://en.wikipedia.org/wiki/Sea_level_rise
 ---
 
 ## Why it matters
 
-In this lesson: Coriolis effect, Hadley cell, Thermohaline circulation, Albedo, Greenhouse effect, Ocean acidification and Sea level rise.
+In this lesson: the Coriolis effect, the Hadley cell, thermohaline circulation, albedo, greenhouse warming, ocean acidification and sea level rise.
+
+These are the gears of the climate system. Together they explain the planet's wind belts, its deep ocean currents, and the two ocean changes coastal communities worry about most.
 
 ## The basic idea
 
-Why do winds in the Northern Hemisphere curve to the right? Earth's rotation deflects moving air.
+Uneven heating sets air and water moving, and Earth's spin and chemistry shape where they go.
 
-What is a Hadley cell? A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees.
+Winds in the Northern Hemisphere curve to the right because of the **Coriolis effect**: Earth rotates beneath moving air, so its path bends relative to the ground. In the Southern Hemisphere the bend is to the left.
 
-What drives the thermohaline circulation? Differences in water density from temperature and salinity.
+The **Hadley cell** is the tropical loop: air rises at the equator, flows poleward high up, sinks near 30° latitude and returns along the surface as the trade winds. Beyond it, the Ferrel and polar cells complete three loops in each hemisphere.
 
-What is albedo and why does it matter for ice? The fraction of sunlight reflected; ice reflects a lot.
+In the ocean, **thermohaline circulation** runs on density: cold, salty water sinks in the North Atlantic and spreads along the sea floor.
 
-How do greenhouse gases warm the planet? They absorb outgoing infrared and re-emit some of it downward.
-
-How does carbon dioxide acidify the ocean? It dissolves to form carbonic acid, lowering pH.
-
-What are the two main contributors to sea level rise? Thermal expansion of warming water and melting land ice.
+**Albedo**, the share of sunlight reflected, helps set how much heat the planet takes in. **Greenhouse gases** then absorb outgoing infrared and re-emit some back down, warming the surface.
 
 ## How it works
 
-Coriolis effect: The effect grows with latitude and is zero at the equator.
+Carbon dioxide doesn't stay only in the air. When it dissolves in seawater it forms carbonic acid, lowering pH and using up carbonate ions that shell-builders need.
 
-Hadley cell: Sinking dry air forms deserts.
+Example: In 2007 and 2008, the Whiskey Creek Shellfish Hatchery in Netarts Bay, Oregon, saw its oyster larvae die off in huge numbers. Scientists traced the cause to upwelled, CO₂-rich water so corrosive that young oysters couldn't build shells. The hatchery began monitoring seawater chemistry and buffering its intake water, and production recovered. It became one of the first clear cases of ocean acidification hurting a business.
 
-Thermohaline circulation: Cold salty water sinks near the poles.
-
-Albedo: Melting exposes darker surfaces, which absorb more heat.
-
-Greenhouse effect: Without them Earth would be far colder.
-
-Ocean acidification: Shell builders find carbonate scarcer.
-
-Sea level rise: Floating sea ice melting adds little.
+**Sea level** has risen about 20 cm since 1900, and the rate has sped up. The two main contributors are **thermal expansion**, as warming water takes up more space, and **melting land ice** from glaciers and the Greenland and Antarctic ice sheets. For low-lying coasts like Prince Edward Island's, higher seas make storm surges reach farther inland.
 
 ## Watch out for
 
-Coriolis effect: Matters for large systems, not for draining sinks.
-
-Hadley cell: Cells shift with climate change.
-
-Thermohaline circulation: Freshwater melt could slow it.
-
-Albedo: This is a positive feedback.
-
-Greenhouse effect: More gas raises the effect.
-
-Ocean acidification: Effects vary with local chemistry.
-
-Sea level rise: Local rise varies with land movement.
+Thinking the Coriolis effect is a force that pushes air. It is an apparent deflection seen from a rotating Earth. From space, the air moves fairly straight; the ground turns beneath it. It's strongest near the poles and zero at the equator, which is why hurricanes don't form right on the equator.
 
 ## Questions
 
 Type: short
 Q: Why do winds in the Northern Hemisphere curve to the right?
-A: Earth's rotation deflects moving air.
-Why: The effect grows with latitude and is zero at the equator. Matters for large systems, not for draining sinks.
+A: Earth's rotation deflects their path relative to the ground
+Choices: The Moon pulls them ; Mountains push them ; The Sun heats the right side more
+Why: The Coriolis effect bends moving air to the right in the north.
 
-Type: recall
-Q: What is a Hadley cell?
-A: A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees.
-Choices: They can both cool by reflecting sunlight and warm by trapping heat. ; Thermal expansion of warming water and melting land ice.
-Why: Sinking dry air forms deserts. Cells shift with climate change.
+Type: short
+Q: Where is the Coriolis effect zero?
+A: At the equator
+Choices: At the poles ; At 30° latitude ; Over the oceans only
+Why: That's why hurricanes can't form right on the equator.
 
-Type: recall
-Q: What drives the thermohaline circulation?
-A: Differences in water density from temperature and salinity.
-Choices: A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees. ; They can both cool by reflecting sunlight and warm by trapping heat.
-Why: Cold salty water sinks near the poles. Freshwater melt could slow it.
+Type: short
+Q: How many circulation cells does each hemisphere have?
+A: Three
+Choices: One ; Two ; Six
+Why: The Hadley, Ferrel and polar cells.
 
-Type: recall
-Q: What is albedo and why does it matter for ice?
-A: The fraction of sunlight reflected, ice reflects a lot.
-Choices: They absorb outgoing infrared and re-emit some of it downward. ; Warm ocean water, moist air and low wind shear.
-Why: Melting exposes darker surfaces, which absorb more heat. This is a positive feedback.
+Type: short
+Q: Which surface has the highest albedo?
+A: Fresh snow
+Choices: Open ocean ; Asphalt ; A pine forest
+Why: Snow reflects most sunlight; dark ocean absorbs most of it.
 
-Type: recall
-Q: How do greenhouse gases warm the planet?
-A: They absorb outgoing infrared and re-emit some of it downward.
-Choices: A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees. ; Seasonal temperature differences between land and sea reverse wind direction.
-Why: Without them Earth would be far colder. More gas raises the effect.
+Type: short
+Q: What killed oyster larvae at an Oregon hatchery in 2007–2008?
+A: Corrosive, CO₂-rich seawater
+Choices: An oil spill ; A heat wave in the air ; Overfishing
+Why: Acidified water stopped the larvae from building shells.
 
-Type: recall
-Q: How does carbon dioxide acidify the ocean?
-A: It dissolves to form carbonic acid, lowering pH.
-Choices: The gravity of the Moon and Sun pulling on the oceans. ; Weather is short-term conditions, climate is the long-term average.
-Why: Shell builders find carbonate scarcer. Effects vary with local chemistry.
+Type: short
+Q: About how much has global sea level risen since 1900?
+A: About 20 cm
+Choices: About 2 cm ; About 2 m ; About 20 m
+Why: The rise is accelerating as warming continues.
 
-Type: recall
-Q: What are the two main contributors to sea level rise?
-A: Thermal expansion of warming water and melting land ice.
-Choices: Seasonal temperature differences between land and sea reverse wind direction. ; They can both cool by reflecting sunlight and warm by trapping heat.
-Why: Floating sea ice melting adds little. Local rise varies with land movement.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Coriolis effect, Hadley cell, Thermohaline circulation, Albedo).
-Model: Why do winds in the Northern Hemisphere curve to the right? Earth's rotation deflects moving air. What is a Hadley cell? A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees. What drives the thermohaline circulation? Differences in water density from temperature and salinity.
-
-Type: explain
-Q: Compare Coriolis effect and Hadley cell. What is each one, and what is the key difference between them?
-Model: Why do winds in the Northern Hemisphere curve to the right? Earth's rotation deflects moving air. What is a Hadley cell? A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees.
-
-Type: explain
-Q: Compare Thermohaline circulation and Albedo. What is each one, and what is the key difference between them?
-Model: What drives the thermohaline circulation? Differences in water density from temperature and salinity. What is albedo and why does it matter for ice? The fraction of sunlight reflected, ice reflects a lot.
+Type: short
+Q: What are the two main causes of sea level rise?
+A: Thermal expansion and melting land ice
+Choices: Rain and rivers ; Melting sea ice and tides ; Earthquakes and volcanoes
+Why: Warming water expands and melting ice on land adds water to the sea.

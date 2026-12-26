@@ -1,125 +1,80 @@
 ---
 id: extra-depth-1
-title: Canada system, US system and UK system
+title: Eight systems side by side, from Ottawa to Bern and Beijing
 unit: extra-depth
 visuals: cmap:Canada system ; US system ; UK system ; France ; Germany ; Switzerland ; China ; India | map:Switzerland ; Germany ; France ; Canada ; India ; China | links
 photo_from: world-civics-snapshots/extra-depth-1
+sources: Swiss Federal Council, Wikipedia => https://en.wikipedia.org/wiki/Federal_Council_(Switzerland) ;; Magic formula (Switzerland), Wikipedia => https://en.wikipedia.org/wiki/Magic_formula_(Switzerland) ;; 2018 amendment to the Constitution of China, Wikipedia => https://en.wikipedia.org/wiki/2018_amendment_to_the_Constitution_of_China ;; National People's Congress, Wikipedia => https://en.wikipedia.org/wiki/National_People%27s_Congress
 ---
 
 ## Why it matters
 
-In this lesson: Canada system, US system, UK system, France, Germany, Switzerland, China and India.
+In this lesson: the systems of Canada, the United States, the United Kingdom, France, Germany, Switzerland, China and India.
+
+These eight cover most of the ways large countries organize power today. Two of them, Switzerland and China, break the usual patterns in opposite directions: one spreads power so widely that no single leader stands out, and the other concentrates it in one party.
 
 ## The basic idea
 
-What system of government does Canada have? A federal parliamentary constitutional monarchy.
+**Canada** is a federal parliamentary constitutional monarchy: the King is head of state, and the prime minister governs with the confidence of the House of Commons. **The United Kingdom** has the same model but is unitary, with devolved parliaments. **The United States** is a federal presidential republic with strict separation of powers. **France** is a semi-presidential republic: a powerful elected president plus a prime minister answerable to the National Assembly. **Germany** is a federal parliamentary republic led by a chancellor elected by the Bundestag. **India** is a federal parliamentary republic, the world's largest democracy, with a ceremonial president and a governing prime minister.
 
-How does the US differ? It is a presidential republic with separated powers.
+**Switzerland** is a federation of 26 cantons with no single head of government. Executive power belongs to the seven-member **Federal Council**, elected by parliament. Each year one councillor serves as president of the Confederation, mostly as first among equals. Citizens can force a national referendum on a new law with 50,000 signatures, or propose a constitutional amendment with 100,000.
 
-What is the UK's system? A parliamentary constitutional monarchy.
-
-What is France's political system? A semi-presidential republic.
-
-What is the head of government in Germany? The Chancellor.
-
-How is Switzerland governed? By a federal council with strong direct democracy through referendums.
-
-What is China's political system? A one-party state led by the Communist Party.
-
-What is India's system? A federal parliamentary republic.
+**China** is a one-party state. The Communist Party controls the government, army and courts. The National People's Congress, with nearly 3,000 delegates, is formally the highest state body but meets briefly each year and approves decisions already taken by party leaders. The real top post is the party's general secretary, held by Xi Jinping since 2012.
 
 ## How it works
 
-Canada system: The Crown is the head of state.
+Example: Two very different ways of sharing power at the top. From 1959 to 2003, Switzerland's four largest parties divided the Federal Council by an unwritten "magic formula": two seats each for the three biggest parties and one for the fourth, 2 + 2 + 2 + 1 = 7. No party could govern alone, and decisions were made collectively.
 
-US system: The president is elected separately.
-
-UK system: The Prime Minister leads government.
-
-France: Both a president and prime minister have roles.
-
-Germany: The President is largely ceremonial.
-
-Switzerland: Cantons hold power.
-
-China: National People's Congress is formal.
-
-India: It is the largest democracy.
+In China, in March 2018, the National People's Congress voted to remove the two-term limit on the state presidency. The vote was 2,958 in favour, 2 against and 3 abstentions, so 2,958 ÷ 2,963 ≈ 99.8% voted yes. In 2023, Xi Jinping began a third term as president, which the old rule would have barred.
 
 ## Watch out for
 
-Canada system: Calling it a republic.
-
-US system: Calling it parliamentary.
-
-UK system: Saying the King governs.
-
-France: Calling it purely presidential.
-
-Switzerland: Calling it a monarchy.
-
-China: Calling it multiparty.
-
-India: Calling it presidential.
+A large legislature that meets often is not the same as a powerful one. China's National People's Congress is huge, but because one party controls who sits in it and what it votes on, it rarely if ever rejects leadership proposals. What matters is whether a body can actually say no.
 
 ## Questions
 
 Type: short
-Q: What system of government does Canada have?
-A: A federal parliamentary constitutional monarchy.
-Choices: A continental union of African states. ; Proposes laws and enforces EU rules.
-Why: The Crown is the head of state. Calling it a republic.
-
-Type: recall
-Q: How does the US differ?
-A: It is a presidential republic with separated powers.
-Choices: One with central government holding main power. ; By a federal council with strong direct democracy through referendums.
-Why: The president is elected separately. Calling it parliamentary.
+Q: How many members sit on Switzerland's Federal Council?
+A: Seven
+Also: 7
+Choices: Five ; Nine ; Twenty-six
+Why: The seven councillors share executive power collectively.
 
 Type: short
-Q: What is the UK's system?
-A: A parliamentary constitutional monarchy.
-Choices: By perception indices like Transparency International's. ; Settles disputes between states.
-Why: The Prime Minister leads government. Saying the King governs.
+Q: How many signatures do Swiss citizens need to force a referendum on a new law?
+A: 50,000
+Choices: 5,000 ; 100,000 ; 500,000
+Why: A constitutional initiative needs 100,000.
 
 Type: short
-Q: What is France's political system?
-A: A semi-presidential republic.
-Choices: The Chancellor. ; By perception indices like Transparency International's.
-Why: Both a president and prime minister have roles. Calling it purely presidential.
+Q: What was Switzerland's "magic formula" for dividing Federal Council seats?
+A: Two seats each for the three biggest parties and one for the fourth
+Also: 2-2-2-1 ; 2+2+2+1
+Choices: All seven seats to the largest party ; One seat for each of seven parties ; Seats chosen by lottery
+Why: It shared power among the major parties from 1959 to 2003.
 
 Type: short
-Q: What is the head of government in Germany?
-A: The Chancellor.
-Choices: A parliamentary republic. ; Proposes laws and enforces EU rules.
-Why: The President is largely ceremonial.
-
-Type: recall
-Q: How is Switzerland governed?
-A: By a federal council with strong direct democracy through referendums.
-Choices: A group of oil-producing countries coordinating production. ; Provides financial stability support and policy advice.
-Why: Cantons hold power. Calling it a monarchy.
-
-Type: recall
-Q: What is China's political system?
-A: A one-party state led by the Communist Party.
-Choices: A system combining local seats with party list seats for proportionality. ; A parliamentary constitutional monarchy with an emperor as symbol.
-Why: National People's Congress is formal. Calling it multiparty.
+Q: In 2018, China's legislature removed the term limit on which office?
+A: The state presidency
+Also: president ; presidency
+Choices: Premier ; General secretary of the party ; Chair of the Military Commission
+Why: It allowed Xi Jinping to begin a third term as president in 2023.
 
 Type: short
-Q: What is India's system?
-A: A federal parliamentary republic.
-Choices: A parliamentary constitutional monarchy. ; A continental union of African states.
-Why: It is the largest democracy. Calling it presidential.
+Q: About what share of votes cast backed the 2018 removal of China's presidential term limits?
+A: About 99.8%
+Also: 99.8% ; almost all
+Choices: About 51% ; About 67% ; About 90%
+Why: 2,958 ÷ 2,963 ≈ 0.998.
+
+Type: short
+Q: Which of these countries is unitary but has devolved parliaments?
+A: The United Kingdom
+Also: UK ; United Kingdom
+Choices: Canada ; Germany ; Switzerland
+Why: Scotland, Wales and Northern Ireland have devolved bodies.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Canada system, US system, UK system, France).
-Model: What system of government does Canada have? A federal parliamentary constitutional monarchy. How does the US differ? It is a presidential republic with separated powers. What is the UK's system? A parliamentary constitutional monarchy.
-
-Type: explain
-Q: Compare Canada system and US system. What is each one, and what is the key difference between them?
-Model: What system of government does Canada have? A federal parliamentary constitutional monarchy. How does the US differ? It is a presidential republic with separated powers.
-
-Type: explain
-Q: Compare UK system and France. What is each one, and what is the key difference between them?
-Model: What is the UK's system? A parliamentary constitutional monarchy. What is France's political system? A semi-presidential republic.
+Q: Why does Switzerland have no single, powerful head of government?
+Model: Executive power belongs to the seven-member Federal Council, which decides collectively, and the presidency rotates each year among its members as first among equals. Combined with strong federalism and frequent referendums, this spreads power across parties, cantons and citizens rather than concentrating it in one leader.
+Why: Swiss institutions were built to share power among diverse regions and languages.

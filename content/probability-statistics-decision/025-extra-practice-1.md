@@ -1,115 +1,77 @@
 ---
 id: extra-practice-1
-title: Normal distribution, Central limit theorem and Confidence interval
+title: Extra practice: is normal body temperature really 37 degrees?
 unit: extra-practice
 visuals: cmap:Normal distribution ; Central limit theorem ; Confidence interval ; P-value ; Correlation vs causation ; Conditional probability ; Regression | links
 photo_from: pre-course-statistics-probabilit/extra-practice-1
+sources: Human body temperature, Wikipedia => https://en.wikipedia.org/wiki/Human_body_temperature ;; Carl Reinhold August Wunderlich, Wikipedia => https://en.wikipedia.org/wiki/Carl_Reinhold_August_Wunderlich ;; Confidence interval, Wikipedia => https://en.wikipedia.org/wiki/Confidence_interval ;; Central limit theorem, Wikipedia => https://en.wikipedia.org/wiki/Central_limit_theorem
 ---
 
 ## Why it matters
 
-In this lesson: Normal distribution, Central limit theorem, Confidence interval, P-value, Correlation vs causation, Conditional probability and Regression.
+In this lesson: the normal distribution, the central limit theorem, confidence intervals, p-values, correlation versus causation, conditional probability and regression.
 
-Basis of many inference methods. Justifies confidence intervals and tests.
+This lesson pulls the core tools together on one real question. Working a full problem from start to finish is the best preparation for an exam, and it shows how these ideas fit into a single argument.
 
 ## The basic idea
 
-Roughly what share of data lies within two standard deviations of the mean in a normal distribution? About 95 percent.
+For roughly normal data, about 95 percent of values lie within 2 standard deviations of the mean. The **central limit theorem** says sample means are approximately normal for large samples, whatever the population's shape, so we can build a **95 percent confidence interval** as x̄ ± 1.96 × s ÷ √n. The method captures the true mean in about 95 percent of repeated samples. A **p-value** tells you how surprising the data would be if a claimed value were true.
 
-What does the central limit theorem say about sample means? They become approximately normal as sample size grows, regardless of the population shape.
-
-What does a 95 percent confidence interval mean? The procedure captures the true value in 95 percent of repeated samples.
-
-What is a p-value? The probability of data at least this extreme if the null hypothesis is true.
-
-Why does correlation not prove causation? A third factor or reverse causation may explain the link.
-
-If P(A and B) is 0.2 and P(B) is 0.5, what is P(A given B)? 0.4.
-
-What does a regression slope tell you? The expected change in the outcome per one unit change in the predictor.
+Three more tools round out the kit. **Conditional probability** is P(A | B) = P(A and B) ÷ P(B); if P(A and B) = 0.2 and P(B) = 0.5, then P(A | B) = 0.4. A **regression slope** gives the expected change in y for each one-unit change in x. And **correlation does not prove causation**: a third factor or reverse causation may explain a link.
 
 ## How it works
 
-Normal distribution: Basis of many inference methods.
-
-Central limit theorem: Justifies confidence intervals and tests.
-
-Confidence interval: Standard way to report uncertainty.
-
-P-value: Interpreting hypothesis tests.
-
-Correlation vs causation: Critical reading of studies.
-
-Conditional probability: Basis of Bayes and diagnostics.
-
-Regression: Core modelling tool.
+Example: In 1868 the German physician Carl Wunderlich published conclusions from about a million armpit readings and set normal body temperature at 37.0 °C (98.6 °F). In 1992 a team led by Philip Mackowiak measured healthy adults with modern thermometers and found an average closer to 36.8 °C. A widely used teaching data set based on that study has 130 adults with a mean of about 98.25 °F, or 36.81 °C, and a standard deviation of about 0.41 °C. The standard error is 0.41 ÷ √130 = 0.41 ÷ 11.4 ≈ 0.036. The 95 percent interval is 36.81 ± 1.96 × 0.036 = 36.81 ± 0.07, or about 36.74 to 36.88 °C. The value 37.0 lies far outside it: it is (37.0 − 36.81) ÷ 0.036 ≈ 5.3 standard errors away, so the p-value for "the true mean is 37.0" is tiny. The data point to a mean slightly below the textbook number.
 
 ## Watch out for
 
-Normal distribution: Applying it to heavily skewed data.
-
-Central limit theorem: Thinking the data itself becomes normal.
-
-Confidence interval: Saying there is a 95 percent chance this particular interval contains it.
-
-P-value: Treating it as the probability the null is true.
-
-Correlation vs causation: Assuming a strong correlation implies a cause.
-
-Conditional probability: Reversing the conditional.
-
-Regression: Interpreting the slope as causal.
+The confidence interval is about the average, not about individuals. Plenty of healthy people have a temperature of 37.0 °C or higher; with a standard deviation of 0.41, about 95 percent of individuals fall between roughly 36.0 and 37.6 °C. Confusing the spread of the data with the precision of the mean is one of the most common exam mistakes.
 
 ## Questions
 
 Type: short
-Q: Roughly what share of data lies within two standard deviations of the mean in a normal distribution?
-A: About 95 percent.
-Why: Basis of many inference methods. Applying it to heavily skewed data.
-
-Type: recall
-Q: What does the central limit theorem say about sample means?
-A: They become approximately normal as sample size grows, regardless of the population shape.
-Choices: The expected change in the outcome per one unit change in the predictor. ; The probability of data at least this extreme if the null hypothesis is true.
-Why: Justifies confidence intervals and tests. Thinking the data itself becomes normal.
-
-Type: recall
-Q: What does a 95 percent confidence interval mean?
-A: The procedure captures the true value in 95 percent of repeated samples.
-Choices: The expected change in the outcome per one unit change in the predictor. ; The probability of data at least this extreme if the null hypothesis is true.
-Why: Standard way to report uncertainty. Saying there is a 95 percent chance this particular interval contains it.
-
-Type: recall
-Q: What is a p-value?
-A: The probability of data at least this extreme if the null hypothesis is true.
-Choices: They become approximately normal as sample size grows, regardless of the population shape. ; A third factor or reverse causation may explain the link.
-Why: Interpreting hypothesis tests. Treating it as the probability the null is true.
-
-Type: recall
-Q: Why does correlation not prove causation?
-A: A third factor or reverse causation may explain the link.
-Choices: The expected change in the outcome per one unit change in the predictor. ; The probability of data at least this extreme if the null hypothesis is true.
-Why: Critical reading of studies. Assuming a strong correlation implies a cause.
+Q: About what share of data lies within two standard deviations of the mean in a normal distribution?
+A: About 95 percent
+Also: 95% ; 95 percent
+Choices: About 68 percent ; About 99.7 percent ; About 50 percent
+Why: This is the middle value of the 68-95-99.7 rule.
 
 Type: short
-Q: If P(A and B) is 0.2 and P(B) is 0.5, what is P(A given B)?
-A: 0.4.
-Why: Basis of Bayes and diagnostics. Reversing the conditional.
+Q: If P(A and B) = 0.2 and P(B) = 0.5, what is P(A | B)?
+A: 0.4
+Also: 40%
+Choices: 0.1 ; 0.7 ; 2.5
+Why: P(A | B) = 0.2 ÷ 0.5 = 0.4.
 
-Type: recall
-Q: What does a regression slope tell you?
-A: The expected change in the outcome per one unit change in the predictor.
-Choices: They become approximately normal as sample size grows, regardless of the population shape. ; A third factor or reverse causation may explain the link.
-Why: Core modelling tool. Interpreting the slope as causal.
+Type: short
+Q: For 130 adults with standard deviation 0.41 °C, what is the standard error of the mean?
+A: About 0.036 °C
+Also: 0.036 ; about 0.04
+Choices: About 0.41 ; About 0.0032 ; About 1.96
+Why: 0.41 ÷ √130 = 0.41 ÷ 11.4 ≈ 0.036.
+
+Type: short
+Q: What was the 95 percent confidence interval for mean body temperature in the example?
+A: About 36.74 to 36.88 °C
+Also: 36.74 to 36.88 ; 36.81 ± 0.07
+Choices: About 36.0 to 37.6 °C ; About 36.9 to 37.1 °C ; About 36.4 to 37.2 °C
+Why: 36.81 ± 1.96 × 0.036 gives about 36.74 to 36.88.
+
+Type: short
+Q: Who set normal body temperature at 37.0 °C in 1868?
+A: Carl Wunderlich
+Also: Wunderlich
+Choices: Louis Pasteur ; Daniel Fahrenheit ; Anders Celsius
+Why: His armpit readings became the textbook standard for over a century.
+
+Type: short
+Q: What does a regression slope of 2.5 mean?
+A: y is expected to rise 2.5 units for each one-unit increase in x
+Also: 2.5 more y per unit of x
+Choices: x causes y to rise 2.5 times ; The correlation is 2.5 ; y equals 2.5 when x is zero
+Why: The slope is the predicted change in the response per unit of the predictor.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Normal distribution, Central limit theorem, Confidence interval, P-value).
-Model: Roughly what share of data lies within two standard deviations of the mean in a normal distribution? About 95 percent. What does the central limit theorem say about sample means? They become approximately normal as sample size grows, regardless of the population shape. What does a 95 percent confidence interval mean? The procedure captures the true value in 95 percent of repeated samples.
-
-Type: explain
-Q: Compare Normal distribution and Central limit theorem. What is each one, and what is the key difference between them?
-Model: Roughly what share of data lies within two standard deviations of the mean in a normal distribution? About 95 percent. What does the central limit theorem say about sample means? They become approximately normal as sample size grows, regardless of the population shape.
-
-Type: explain
-Q: Compare Confidence interval and P-value. What is each one, and what is the key difference between them?
-Model: What does a 95 percent confidence interval mean? The procedure captures the true value in 95 percent of repeated samples. What is a p-value? The probability of data at least this extreme if the null hypothesis is true.
+Q: Why does the interval of 36.74 to 36.88 °C not mean a temperature of 37.0 °C is unhealthy?
+Model: The confidence interval describes where the population average probably lies, using the standard error, which is small because n is large. Individual temperatures vary much more, with a standard deviation of about 0.41 °C, so many healthy people sit at 37.0 or above. The interval tells you about the mean, not the range of normal individuals.
+Why: Standard error measures the precision of the mean; standard deviation measures the spread of people.

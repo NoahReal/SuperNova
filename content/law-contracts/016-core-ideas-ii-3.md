@@ -1,118 +1,80 @@
 ---
 id: core-ideas-ii-3
-title: Exclusion clauses, Remedies and Mitigation
+title: Exclusion clauses, remedies, mitigation and business forms
 unit: core-ideas-ii
 visuals: cmap:Exclusion clauses ; Remedies ; Mitigation ; Agency ; Partnership ; Corporation ; Directors' duties | links
 builds_on: core-ideas-ii-2
 photo_from: pre-course-business-law/core-ideas-ii-3
+sources: Tercon Contractors Ltd v British Columbia, Wikipedia => https://en.wikipedia.org/wiki/Tercon_Contractors_Ltd_v_British_Columbia ;; Exclusion clause, Wikipedia => https://en.wikipedia.org/wiki/Exclusion_clause ;; Apparent authority, Wikipedia => https://en.wikipedia.org/wiki/Apparent_authority ;; Mitigation (law), Wikipedia => https://en.wikipedia.org/wiki/Mitigation_(law)
 ---
 
 ## Why it matters
 
-In this lesson: Exclusion clauses, Remedies, Mitigation, Agency, Partnership, Corporation and Directors' duties.
+In this lesson: exclusion clauses, remedies, mitigation, agency, partnership, corporations and directors' duties.
 
-Courts read such clauses narrowly. It protects expectations.
+Choosing a business form and writing your contracts decides how much you can lose. A badly drafted exclusion clause, a partner's debts or a director's careless decision can reach your personal assets.
 
 ## The basic idea
 
-What must a business do for an exclusion clause to bind? Give reasonable notice before or at contract formation and have the clause cover the loss.
+Contracts can shift risk, and business forms decide who carries it.
 
-What is the usual goal of contract damages? To place the innocent party in the position they would have been in had the contract been performed.
+An **exclusion clause** limits or removes one party's liability. To bind the other side, the business must give reasonable notice of it before or at the time the contract is made, and the clause must clearly cover the loss. Courts read such clauses narrowly, and signing does not mean there are no limits. Contract **damages** aim to put the innocent party where performance would have left them, not to punish. Under the **duty to mitigate**, the injured party must take reasonable steps to limit losses, in contract and in tort; failing to do so reduces damages.
 
-What is the duty to mitigate? The injured party must take reasonable steps to limit losses.
-
-What is an agent's authority? The power to bind a principal, which may be actual or apparent.
-
-What is the liability of general partners? Joint and several, so each can be personally liable for the firm's debts.
-
-What is limited liability? Shareholders lose at most what they invested; the corporation is a separate legal person.
-
-What are directors' fiduciary duties? Act honestly and in good faith in the corporation's best interests and with care, diligence and skill.
+In **agency**, an agent can bind a principal using actual authority or apparent authority, where the principal's conduct leads a third party to reasonably believe the agent has power. General **partners** face joint and several liability, so each can be personally liable for all the firm's debts. A **corporation** is a separate legal person, so shareholders lose at most what they invested. **Directors** owe fiduciary duties to the corporation itself, to act honestly and in good faith in its best interests, and a duty of care, diligence and skill; breach can lead to personal liability.
 
 ## How it works
 
-Exclusion clauses: Courts read such clauses narrowly.
-
-Remedies: It protects expectations.
-
-Mitigation: Failing to mitigate reduces damages.
-
-Agency: Third parties rely on apparent authority.
-
-Partnership: Choice of business form decides personal risk.
-
-Corporation: It encourages investment.
-
-Directors' duties: Breach can lead to personal liability.
+Example: Tercon Contractors v British Columbia (2010). The B.C. government invited bids to build a highway in the northwest of the province and said only six pre-qualified firms could bid. It then accepted a bid from one firm that had secretly teamed up with an ineligible company. Tercon, the second-lowest bidder, sued. The province relied on a clause saying no bidder could claim compensation "as a result of participating in" the process. The Supreme Court of Canada ruled 5-4 that the clause did not cover accepting an ineligible bid, which was outside the process altogether. Tercon was awarded about $3.3 million in lost profit.
 
 ## Watch out for
 
-Exclusion clauses: Assuming signed means no limits.
-
-Remedies: Confusing it with punishing the breaching party.
-
-Mitigation: Thinking it applies only to tort.
-
-Agency: Believing the agent alone is always bound.
-
-Partnership: Assuming a partnership shields personal assets.
-
-Corporation: Believing directors are never personally liable.
-
-Directors' duties: Mixing duties to shareholders with duties to the corporation.
+Directors owe their fiduciary duty to the corporation, not directly to shareholders. In BCE Inc. v 1976 Debentureholders (2008), the Supreme Court of Canada said directors may consider the interests of shareholders, employees, creditors and others, but their duty is to act in the best interests of the corporation as a whole.
 
 ## Questions
 
-Type: recall
-Q: What must a business do for an exclusion clause to bind?
-A: Give reasonable notice before or at contract formation and have the clause cover the loss.
-Choices: Act honestly and in good faith in the corporation's best interests and with care, diligence and skill. ; The power to bind a principal, which may be actual or apparent.
-Why: Courts read such clauses narrowly. Assuming signed means no limits.
+Type: short
+Q: What must a business do for an exclusion clause to bind a customer?
+A: Give reasonable notice before or at contract formation
+Also: give notice before the contract ; draw attention to it in time
+Choices: Print it after the sale ; Say it only verbally ; Post it online after delivery
+Why: The clause must also clearly cover the loss.
 
-Type: recall
-Q: What is the usual goal of contract damages?
-A: To place the innocent party in the position they would have been in had the contract been performed.
-Choices: Shareholders lose at most what they invested, the corporation is a separate legal person. ; Give reasonable notice before or at contract formation and have the clause cover the loss.
-Why: It protects expectations. Confusing it with punishing the breaching party.
+Type: short
+Q: What does the duty to mitigate require?
+A: Reasonable steps to limit your losses
+Also: limit losses ; minimize damage
+Choices: Suing as fast as possible ; Refusing all offers ; Paying the other side's costs
+Why: Failing to mitigate reduces the damages you recover.
 
-Type: recall
-Q: What is the duty to mitigate?
-A: The injured party must take reasonable steps to limit losses.
-Choices: Minors, those with serious mental incapacity and intoxicated persons. ; Shareholders lose at most what they invested, the corporation is a separate legal person.
-Why: Failing to mitigate reduces damages. Thinking it applies only to tort.
+Type: short
+Q: What is apparent authority?
+A: Authority a third party reasonably believes an agent has, based on the principal's conduct
+Also: ostensible authority
+Choices: Authority written in a contract ; Authority granted by a court ; Authority of a police officer
+Why: Third parties can rely on what the principal led them to believe.
 
-Type: recall
-Q: What is an agent's authority?
-A: The power to bind a principal, which may be actual or apparent.
-Choices: Something of value exchanged by each party. ; Public law governs the state and individuals (criminal, constitutional), private law governs relations among individuals.
-Why: Third parties rely on apparent authority. Believing the agent alone is always bound.
+Type: short
+Q: How are general partners liable for the firm's debts?
+A: Jointly and severally, so each can be personally liable
+Also: joint and several liability ; personally liable for everything
+Choices: Only up to their investment ; Not at all ; Only for debts they personally signed
+Why: A partnership does not shield personal assets.
 
-Type: recall
-Q: What is the liability of general partners?
-A: Joint and several, so each can be personally liable for the firm's debts.
-Choices: Statutes, regulations and judicial decisions (common law), plus the Constitution. ; Courts follow earlier decisions from higher courts in the same jurisdiction.
-Why: Choice of business form decides personal risk. Assuming a partnership shields personal assets.
+Type: short
+Q: To whom do directors owe their fiduciary duty?
+A: The corporation
+Also: the company
+Choices: Each shareholder personally ; The government ; The company's customers
+Why: BCE (2008) confirmed the duty runs to the corporation as a whole.
 
-Type: recall
-Q: What is limited liability?
-A: Shareholders lose at most what they invested, the corporation is a separate legal person.
-Choices: The injured party must take reasonable steps to limit losses. ; Minors, those with serious mental incapacity and intoxicated persons.
-Why: It encourages investment. Believing directors are never personally liable.
-
-Type: recall
-Q: What are directors' fiduciary duties?
-A: Act honestly and in good faith in the corporation's best interests and with care, diligence and skill.
-Choices: An employer is liable for torts employees commit in the course of employment. ; Courts follow earlier decisions from higher courts in the same jurisdiction.
-Why: Breach can lead to personal liability. Mixing duties to shareholders with duties to the corporation.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Exclusion clauses, Remedies, Mitigation, Agency).
-Model: What must a business do for an exclusion clause to bind? Give reasonable notice before or at contract formation and have the clause cover the loss. What is the usual goal of contract damages? To place the innocent party in the position they would have been in had the contract been performed. What is the duty to mitigate? The injured party must take reasonable steps to limit losses.
+Type: short
+Q: Why did the exclusion clause fail in Tercon?
+A: It did not cover accepting an ineligible bidder, which was outside the process
+Also: it didn't cover the breach ; read narrowly
+Choices: It was unsigned ; It was in French ; It was added after the contract
+Why: Courts read exclusion clauses narrowly.
 
 Type: explain
-Q: Compare Exclusion clauses and Remedies. What is each one, and what is the key difference between them?
-Model: What must a business do for an exclusion clause to bind? Give reasonable notice before or at contract formation and have the clause cover the loss. What is the usual goal of contract damages? To place the innocent party in the position they would have been in had the contract been performed.
-
-Type: explain
-Q: Compare Mitigation and Agency. What is each one, and what is the key difference between them?
-Model: What is the duty to mitigate? The injured party must take reasonable steps to limit losses. What is an agent's authority? The power to bind a principal, which may be actual or apparent.
+Q: How does choice of business form affect an owner's personal risk?
+Model: In a sole proprietorship or general partnership, the owner is personally liable for business debts, and partners can even be liable for each other's business obligations. A corporation is a separate legal person, so shareholders usually risk only their investment, though personal guarantees and certain director liabilities can still reach them.
+Why: Business form decides who carries the risk.

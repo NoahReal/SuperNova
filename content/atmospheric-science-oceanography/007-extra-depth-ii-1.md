@@ -1,103 +1,82 @@
 ---
 id: extra-depth-ii-1
-title: Troposphere, Stratosphere and Coriolis
+title: The troposphere, the stratosphere and winds that steer weather
 unit: extra-depth-ii
 visuals: photo:Troposphere | links
+sources: Stratosphere, Wikipedia => https://en.wikipedia.org/wiki/Stratosphere ;; Red Bull Stratos, Wikipedia => https://en.wikipedia.org/wiki/Red_Bull_Stratos ;; Trade winds, Wikipedia => https://en.wikipedia.org/wiki/Trade_winds ;; Jet stream, Wikipedia => https://en.wikipedia.org/wiki/Jet_stream
 ---
 
 ## Why it matters
 
-In this lesson: Troposphere, Stratosphere, Coriolis, Hadley cell, Trade winds, Jet stream, Front and Humidity.
+In this lesson: the troposphere, the stratosphere and its ozone, the Coriolis effect, the Hadley cell and trade winds, the jet stream and cold fronts.
+
+These two lower layers hold almost all the air you'll ever breathe and fly through. The winds inside them decide where storms go and how long your flight takes.
 
 ## The basic idea
 
-What is the troposphere? The lowest atmospheric layer where weather occurs.
+The lower atmosphere has two very different layers, separated by a temperature flip.
 
-What is in the stratosphere? The ozone layer.
+In the **troposphere**, the lowest layer, temperature falls with height, so warm air near the ground tends to rise. That churning makes clouds, rain and storms; it's where weather happens. Its top, the **tropopause**, lies about 8 km up at the poles and 16 to 18 km at the equator.
 
-What is the Coriolis effect? Deflection of moving air or water due to Earth's rotation.
-
-What is a Hadley cell? Tropical circulation of rising and sinking air.
-
-Which way do trade winds blow? Toward the equator from the east.
-
-What is the jet stream? Fast high-altitude winds steering weather.
-
-What is a cold front? A boundary where cold air replaces warm air.
-
-What is relative humidity? Moisture as a share of the maximum the air can hold.
+Above it is the **stratosphere**, up to about 50 km, which contains the **ozone layer**. Ozone absorbs ultraviolet light and warms the air, so temperature *rises* with height. Warm air on top of cold air is stable, so the stratosphere barely mixes vertically. That's why airliners like to cruise near its base, above most turbulence, and why volcanic particles that reach it can linger for years.
 
 ## How it works
 
-Troposphere: Temperature falls with height.
+Winds are steered by Earth's spin. The **Coriolis effect** deflects moving air right in the Northern Hemisphere and left in the Southern. In the **Hadley cell**, air rises at the equator and sinks near 30°; the surface return flow, bent by Coriolis, becomes the **trade winds**, blowing toward the equator from the northeast in the north and the southeast in the south.
 
-Stratosphere: Temperature rises.
+The **jet stream** is a fast, winding river of air near the tropopause, often 150 to 300 km/h or more. It steers storms and separates cold polar air from warmer air to the south. A **cold front** is a boundary where cold air advances and replaces warm air, often with a line of storms and a sharp temperature drop.
 
-Coriolis: Right in the north.
-
-Hadley cell: Trade winds.
-
-Humidity: Temperature dependent.
+Example: On October 14, 2012, Austrian skydiver Felix Baumgartner jumped from a balloon capsule about 39 km up, deep in the stratosphere. The air there is so thin, under 1% of sea-level pressure, that he fell with little drag and reached about 1,358 km/h, faster than the speed of sound. As he dropped into the thicker air of the lower stratosphere and troposphere, drag slowed him, and he opened his parachute and landed in New Mexico.
 
 ## Watch out for
 
-Humidity: Total water.
+Assuming it always gets colder as you go up. That's true in the troposphere and the mesosphere, but in the stratosphere and thermosphere temperature rises with height. Each layer boundary is defined by where that trend flips.
 
 ## Questions
 
-Type: recall
-Q: What is the troposphere?
-A: The lowest atmospheric layer where weather occurs.
-Choices: A cold current flowing south off eastern Canada. ; A boundary where cold air replaces warm air.
-Why: Temperature falls with height.
+Type: short
+Q: Why does weather happen mainly in the troposphere?
+A: Temperature falls with height there, so air rises and mixes
+Choices: It contains the ozone layer ; It is the warmest layer ; It has no water vapour
+Why: Rising air cools and forms clouds and storms.
 
 Type: short
-Q: What is in the stratosphere?
-A: The ozone layer.
-Choices: A threshold causing abrupt, hard-to-reverse change. ; Sudden seafloor displacement from quakes.
-Why: Temperature rises.
-
-Type: recall
-Q: What is the Coriolis effect?
-A: Deflection of moving air or water due to Earth's rotation.
-Choices: A rotating column of air touching the ground. ; Ocean circulation driven by temperature and salinity.
-Why: Right in the north.
-
-Type: recall
-Q: What is a Hadley cell?
-A: Tropical circulation of rising and sinking air.
-Choices: A seasonal wind reversal bringing heavy rain. ; A warm Atlantic current warming Western Europe.
-Why: Trade winds.
+Q: Which layer contains the ozone layer?
+A: The stratosphere
+Choices: The troposphere ; The mesosphere ; The exosphere
+Why: Ozone sits mostly between about 15 and 35 km up.
 
 Type: short
-Q: Which way do trade winds blow?
-A: Toward the equator from the east.
-Choices: Seawater absorbing carbon dioxide. ; Warm Pacific waters affecting global weather.
+Q: Why does temperature rise with height in the stratosphere?
+A: Ozone absorbs ultraviolet light and warms the air
+Choices: It is closer to the Sun ; Heat rises from the ground ; Lightning heats it
+Why: UV absorption heats the upper stratosphere most.
 
 Type: short
-Q: What is the jet stream?
-A: Fast high-altitude winds steering weather.
-Choices: Wind blowing over water. ; Trapped air bubbles record past gases.
+Q: From which direction do Northern Hemisphere trade winds blow?
+A: From the northeast
+Choices: From the southwest ; From the northwest ; From the south
+Why: Air flowing toward the equator is deflected to the right, coming from the northeast.
 
-Type: recall
-Q: What is a cold front?
-A: A boundary where cold air replaces warm air.
-Choices: The bay's shape resonates with tidal timing. ; Deflection of moving air or water due to Earth's rotation.
+Type: short
+Q: About how high was Felix Baumgartner's 2012 jump?
+A: About 39 km
+Choices: About 10 km ; About 100 km ; About 3.9 km
+Why: That height is well into the stratosphere.
 
-Type: recall
-Q: What is relative humidity?
-A: Moisture as a share of the maximum the air can hold.
-Choices: Cold nutrient-rich water rising to the surface. ; A rotating column of air touching the ground.
-Why: Temperature dependent. Total water.
+Type: short
+Q: Why could Baumgartner fall faster than sound?
+A: The air was so thin there was little drag
+Choices: Gravity is stronger high up ; He used a rocket ; The stratosphere has no gravity
+Why: With under 1% of sea-level pressure, air resistance was tiny.
+
+Type: short
+Q: What happens at a cold front?
+A: Cold air advances and replaces warm air
+Choices: Warm air replaces cold air slowly ; Air stops moving ; Two warm air masses merge
+Why: The cold air pushes under the warm air and lifts it.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Troposphere, Stratosphere, Coriolis, Hadley cell).
-Model: What is the troposphere? The lowest atmospheric layer where weather occurs. What is in the stratosphere? The ozone layer. What is the Coriolis effect? Deflection of moving air or water due to Earth's rotation.
-
-Type: explain
-Q: Compare Troposphere and Stratosphere. What is each one, and what is the key difference between them?
-Model: What is the troposphere? The lowest atmospheric layer where weather occurs. What is in the stratosphere? The ozone layer.
-
-Type: explain
-Q: Compare Coriolis and Hadley cell. What is each one, and what is the key difference between them?
-Model: What is the Coriolis effect? Deflection of moving air or water due to Earth's rotation. What is a Hadley cell? Tropical circulation of rising and sinking air.
+Q: Why do volcanic particles that reach the stratosphere stay much longer than those in the troposphere?
+Model: The stratosphere is stable because its temperature rises with height, so there is little vertical mixing. It also has almost no rain to wash particles out. Particles injected there can circle the globe for a year or more, while those in the troposphere are rained out within days or weeks.
+Why: Stability and the lack of precipitation keep stratospheric particles aloft.

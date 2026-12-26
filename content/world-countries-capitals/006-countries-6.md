@@ -1,107 +1,92 @@
 ---
 id: countries-6
-title: Haiti, Honduras and Hungary
+title: Countries H to J: Haiti to Jordan
 unit: countries
 visuals: cmap:Haiti ; Honduras ; Hungary ; Iceland ; India ; Indonesia ; Iran ; Iraq | map:Vatican City ; San Marino ; Indonesia ; Honduras ; Ireland ; Hungary ; Israel ; France ; Japan ; Italy ; Haiti ; China | links
 builds_on: countries-5
+sources: Nusantara (city), Wikipedia => https://en.wikipedia.org/wiki/Nusantara_(city) ;; Jakarta to remain national capital until decree is issued, The Jakarta Post => https://www.thejakartapost.com/indonesia/2024/03/07/jakarta-to-remain-national-capital-until-decree-is-issued-says-presidential-aide ;; Indonesia's Nusantara capital project faces fresh doubts, The Star => https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/27/indonesias-nusantara-capital-project-faces-fresh-doubts ;; List of national capitals, Wikipedia => https://en.wikipedia.org/wiki/List_of_national_capitals
 ---
 
 ## Why it matters
 
 In this lesson: Haiti, Honduras, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Israel, Italy, Jamaica, Japan and Jordan.
 
+This group includes the world's most populous country, its largest island nation, and several countries that are in the news almost every day. A couple of the capitals are also changing or disputed, which is worth knowing precisely.
+
 ## The basic idea
 
-Haiti: First Black republic, independent from France in 1804.
+- **Haiti**, capital **Port-au-Prince**: in 1804 the first independent nation founded after a successful revolt by enslaved people.
+- **Honduras**, **Tegucigalpa**: a Central American country whose capital sits in a mountain valley.
+- **Hungary**, **Budapest**: the capital is two historic cities, Buda and Pest, joined across the Danube.
+- **Iceland**, **Reykjavík**: the world's northernmost capital of a sovereign state, powered largely by geothermal and hydro energy.
+- **India**, **New Delhi**: the most populous country since 2023, when it passed China.
+- **Indonesia**, **Jakarta**: the world's largest archipelago country, with more than 17,000 islands.
+- **Iran**, **Tehran**: the heart of ancient Persia.
+- **Iraq**, **Baghdad**: on the Tigris, in the land once called Mesopotamia.
+- **Ireland**, **Dublin**: an island shared with Northern Ireland, part of the United Kingdom.
+- **Israel**, **Jerusalem**: Israel names Jerusalem as its capital, but many countries do not recognize this and keep their embassies in Tel Aviv, because the city's status is disputed.
+- **Italy**, **Rome**: surrounds two independent states, Vatican City and San Marino.
+- **Jamaica**, **Kingston**: birthplace of reggae and of sprinter Usain Bolt.
+- **Japan**, **Tokyo**: the Tokyo region is the most populous metropolitan area in the world, at around 37 million people.
+- **Jordan**, **Amman**: home to the ancient city of Petra and part of the Dead Sea shore.
 
-Honduras: Blue, white and blue stripes with five blue stars.
+## How it works
 
-Hungary: Landlocked, with Lake Balaton and the Danube through Budapest.
+Example: Indonesia passed a law in 2022 to build a new capital, Nusantara, in East Kalimantan on the island of Borneo, about 1,200 km from Jakarta. The reasons were serious: Jakarta is crowded, and parts of it are sinking by several centimetres a year because groundwater is pumped from beneath it. Under the law, though, the capital officially moves only when the president signs a decree. As of late 2026 that decree had not been issued, and reports raised fresh doubts about the project's pace, so Jakarta remains the capital. A quiz that says "Nusantara" is ahead of the facts.
 
-Iceland: Land of volcanoes, glaciers and geysers on the Mid-Atlantic Ridge.
+## Watch out for
 
-India: Saffron, white and green stripes with a blue wheel (Ashoka Chakra).
-
-Indonesia: World's largest archipelago with over 17,000 islands and the largest Muslim population.
-
-Iran: Ancient Persia; has huge oil and gas reserves and the Zagros and Alborz mountains.
-
-## More to know
-
-Iraq: Ancient Mesopotamia between the Tigris and Euphrates, "cradle of civilization.".
-
-Ireland: "The Emerald Isle"; a European tech and pharma hub.
-
-Israel: Contains the Dead Sea, the lowest point on land; its capital's status is disputed.
-
-Italy: Has the most UNESCO World Heritage Sites (tied with China); surrounds San Marino and Vatican City.
-
-Jamaica: Gold diagonal cross with green and black triangles.
-
-Japan: Island nation of four main islands; Tokyo is the world's largest metro area.
-
-Jordan: Black, white and green stripes with a red triangle and white star.
+Iceland's capital is Reykjavík, but don't confuse Iceland with Ireland on a fast quiz. And Jamaica's capital, Kingston, shares its name with a city in Ontario and the capital of Saint Vincent and the Grenadines, which is Kingstown, with a "w."
 
 ## Questions
 
 Type: short
-Q: First Black republic, independent from France in 1804. Which country is this?
-A: Haiti
-Choices: Ireland ; Kosovo
+Q: What is the capital of Indonesia as of late 2026?
+A: Jakarta
+Choices: Nusantara ; Surabaya ; Bandung
+Why: Nusantara becomes the capital only after a presidential decree, which had not been issued.
 
 Type: short
-Q: Blue, white and blue stripes with five blue stars. Which country is this?
-A: Honduras
-Choices: Bangladesh ; Nepal
-
-Type: short
-Q: Landlocked, with Lake Balaton and the Danube through Budapest. Which country is this?
-A: Hungary
-Choices: Zimbabwe ; Tuvalu
-
-Type: short
-Q: Saffron, white and green stripes with a blue wheel (Ashoka Chakra). Which country is this?
+Q: Which country became the world's most populous in 2023?
 A: India
-Choices: Indonesia ; Switzerland
+Choices: China ; Indonesia ; Nigeria
+Why: India passed China, according to United Nations estimates.
 
 Type: short
-Q: World's largest archipelago with over 17,000 islands and the largest Muslim population. Which country is this?
-A: Indonesia
-Choices: Iraq ; Haiti
+Q: What is the capital of Honduras?
+A: Tegucigalpa
+Choices: San Pedro Sula ; Managua ; San Salvador
+Why: Tegucigalpa lies in a valley in the central highlands.
 
 Type: short
-Q: Ancient Mesopotamia between the Tigris and Euphrates, "cradle of civilization." Which country is this?
-A: Iraq
-Choices: Iran ; China
+Q: Which two historic cities joined to form Budapest?
+A: Buda and Pest
+Also: Buda, Pest and Óbuda
+Choices: Bud and Apest ; Pest and Óbuda only ; Buda and Szeged
+Why: They were united in 1873 across the Danube, along with Óbuda.
 
 Type: short
-Q: "The Emerald Isle", a European tech and pharma hub. Which country is this?
-A: Ireland
-Choices: Spain ; Niger
+Q: Which country was the first founded after a successful revolt by enslaved people?
+A: Haiti
+Choices: Jamaica ; Cuba ; Dominican Republic
+Why: Haiti declared independence from France in 1804.
 
 Type: short
-Q: Contains the Dead Sea, the lowest point on land, its capital's status is disputed. Which country is this?
-A: Israel
-Choices: Antigua and Barbuda ; Ireland
+Q: What is the capital of Jordan?
+A: Amman
+Choices: Damascus ; Beirut ; Riyadh
+Why: Amman is Jordan's largest city.
 
 Type: short
-Q: Gold diagonal cross with green and black triangles. Which country is this?
-A: Jamaica
-Choices: Spain ; Pakistan
+Q: Which is the northernmost capital of a sovereign state?
+A: Reykjavík
+Also: Reykjavik
+Choices: Oslo ; Helsinki ; Nuuk
+Why: Nuuk is farther north but is the capital of Greenland, part of the Danish realm.
 
 Type: short
-Q: Island nation of four main islands, Tokyo is the world's largest metro area. Which country is this?
-A: Japan
-Choices: Antigua and Barbuda ; Togo
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Haiti, Honduras, Hungary, Iceland).
-Model: Haiti: First Black republic, independent from France in 1804. Honduras: Blue, white and blue stripes with five blue stars. Hungary: Landlocked, with Lake Balaton and the Danube through Budapest.
-
-Type: explain
-Q: Compare Haiti and Honduras. What is each one, and what is the key difference between them?
-Model: Haiti: First Black republic, independent from France in 1804. Honduras: Blue, white and blue stripes with five blue stars.
-
-Type: explain
-Q: Compare Hungary and Iceland. What is each one, and what is the key difference between them?
-Model: Hungary: Landlocked, with Lake Balaton and the Danube through Budapest. Iceland: Land of volcanoes, glaciers and geysers on the Mid-Atlantic Ridge.
+Q: Which two independent states lie entirely within Italy?
+A: Vatican City and San Marino
+Also: San Marino and Vatican City
+Choices: Monaco and Andorra ; Malta and San Marino ; Liechtenstein and Vatican City
+Why: Both are enclaves surrounded by Italian territory.

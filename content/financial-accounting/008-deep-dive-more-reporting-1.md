@@ -3,7 +3,7 @@ id: deep-dive-more-reporting-1
 title: IFRS or ASPE, revenue recognition and inventory choices
 unit: deep-dive-more-reporting
 visuals: cmap:IFRS vs ASPE ; Revenue recognition ; Accrual accounting ; FIFO vs LIFO ; Straight-line depreciation ; Current ratio | links
-sources: Accounting Standards for Private Enterprises, Wikipedia => https://en.wikipedia.org/wiki/Accounting_Standards_for_Private_Enterprises ;; IFRS 15 Revenue from Contracts with Customers, IFRS Foundation => https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/ ;; FIFO and LIFO accounting, Wikipedia => https://en.wikipedia.org/wiki/FIFO_and_LIFO_accounting ;; International Financial Reporting Standards, Wikipedia => https://en.wikipedia.org/wiki/International_Financial_Reporting_Standards
+sources: Canadian GAAP, Wikipedia => https://en.wikipedia.org/wiki/Canadian_GAAP ;; IFRS 15 Revenue from Contracts with Customers, IFRS Foundation => https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/ ;; FIFO and LIFO accounting, Wikipedia => https://en.wikipedia.org/wiki/FIFO_and_LIFO_accounting ;; International Financial Reporting Standards, Wikipedia => https://en.wikipedia.org/wiki/International_Financial_Reporting_Standards
 ---
 
 ## Why it matters

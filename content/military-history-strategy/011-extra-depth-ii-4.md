@@ -1,126 +1,79 @@
 ---
 id: extra-depth-ii-4
-title: Verdun, Midway and Stalingrad
+title: Verdun to the bomb: turning points of the world wars
 unit: extra-depth-ii
 visuals: photo:Verdun | map:Japan | links
 builds_on: extra-depth-ii-3
+sources: Battle of Verdun, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Verdun ;; Atomic bombings of Hiroshima and Nagasaki, Wikipedia => https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki ;; Battle of Midway, Wikipedia => https://en.wikipedia.org/wiki/Battle_of_Midway ;; Vietnam War, Wikipedia => https://en.wikipedia.org/wiki/Vietnam_War
 ---
 
 ## Why it matters
 
-In this lesson: Verdun, Midway, Stalingrad, D-Day, Atomic bomb, Deterrence, MAD and Guerrilla.
+In this lesson: Verdun, Midway, Stalingrad, D-Day, the atomic bomb, deterrence and MAD, and guerrilla war.
+
+In 30 years, war went from armies bleeding each other white at Verdun to a single bomb destroying a city. The atomic age then froze great-power war into deterrence, while fighting moved to guerrilla conflicts. This lesson connects those turning points.
 
 ## The basic idea
 
-What was the idea at Verdun? Bleed France white through attrition.
+**Verdun**, from February to December 1916, was the longest battle of the First World War. Germany attacked a French fortress city aiming, its commander Erich von Falkenhayn later claimed, to "bleed France white." The French held, under the slogan "They shall not pass," but the two sides suffered roughly 700,000 casualties between them.
 
-Why was Midway decisive? It destroyed four Japanese carriers in 1942.
+In the Second World War, three battles in under two years turned the tide. At **Midway** in June 1942, US forces sank four Japanese carriers. At **Stalingrad**, the German Sixth Army was surrounded and surrendered in February 1943. On **D-Day**, June 6, 1944, Allied troops landed in Normandy and opened a western front.
 
-Why was Stalingrad a turning point? The German Sixth Army was lost in 1943.
-
-What was D-Day? The June 1944 Allied landing in Normandy.
-
-Which cities were bombed in 1945? Hiroshima and Nagasaki.
-
-What is nuclear deterrence? Preventing attack by threatening unacceptable retaliation.
-
-What does MAD stand for? Mutually assured destruction.
-
-What is guerrilla warfare? Irregular tactics by small mobile forces against a stronger enemy.
+The war ended in the Pacific with the **atomic bomb**. Afterward, **deterrence** kept the nuclear powers from fighting each other: if both can destroy each other even after being attacked, a situation called **mutual assured destruction (MAD)**, neither gains by striking first. Conflict shifted to **guerrilla** wars, where weaker forces fought by ambush and endurance.
 
 ## How it works
 
-Verdun: It lasted most of 1916.
+Example: On August 6, 1945, the United States dropped an atomic bomb on Hiroshima, Japan. It exploded with the force of about 15,000 tonnes of TNT and killed an estimated 70,000 to 80,000 people instantly; by the end of the year, deaths from burns, injuries and radiation had reached roughly 90,000 to 140,000. A second bomb destroyed Nagasaki on August 9. Japan announced its surrender on August 15. Within four years, the Soviet Union tested its own bomb, in 1949, and the arms race began. By the 1960s each superpower had enough weapons to destroy the other many times over, the condition that made MAD a reality.
 
-Midway: It shifted Pacific momentum.
-
-Stalingrad: It ended German advances east.
-
-D-Day: It opened the Western front.
-
-Atomic bomb: Japan surrendered afterward.
-
-Deterrence: Second strike capability supports it.
-
-MAD: It stabilized Cold War standoff.
-
-Guerrilla: It targets will and supply.
+Guerrilla war showed the limits of firepower. In Vietnam, the United States had overwhelming military strength, but North Vietnam and the Viet Cong fought on until American public support ran out. US combat troops left in 1973, and Saigon fell in 1975.
 
 ## Watch out for
 
-Verdun: Saying manoeuvre war.
-
-Stalingrad: Calling it a victory for Germany.
-
-Deterrence: Calling it disarmament.
-
-MAD: Calling it a treaty.
-
-Guerrilla: Calling it conventional.
+Do not confuse deterrence with disarmament. Deterrence keeps weapons in order to prevent their use, and depends on the threat being believable. Historians still debate how much the atomic bombs, versus the Soviet declaration of war on Japan on August 8, 1945, drove Japan's decision to surrender; most agree both mattered.
 
 ## Questions
 
 Type: short
-Q: What was the idea at Verdun?
-A: Bleed France white through attrition.
-Choices: Discipline, training, engineering and logistics. ; Supply failure, distance and winter attrition.
-Why: It lasted most of 1916. Saying manoeuvre war.
-
-Type: recall
-Q: Why was Midway decisive?
-A: It destroyed four Japanese carriers in 1942.
-Choices: It ended Lee's invasion of the North in July 1863. ; It made castles vulnerable and favoured centralised states.
-Why: It shifted Pacific momentum.
-
-Type: recall
-Q: Why was Stalingrad a turning point?
-A: The German Sixth Army was lost in 1943.
-Choices: English longbows in mud against French knights. ; It destroyed four Japanese carriers in 1942.
-Why: It ended German advances east. Calling it a victory for Germany.
-
-Type: recall
-Q: What was D-Day?
-A: The June 1944 Allied landing in Normandy.
-Choices: The German Sixth Army was lost in 1943. ; Conflict between very unequal forces using unconventional methods.
-Why: It opened the Western front.
+Q: Which 1916 battle was the longest of the First World War?
+A: Verdun
+Also: Battle of Verdun
+Choices: The Somme ; Ypres ; Vimy Ridge
+Why: It lasted from February to December 1916.
 
 Type: short
-Q: Which cities were bombed in 1945?
-A: Hiroshima and Nagasaki.
-Choices: Supply failure, distance and winter attrition. ; British naval supremacy.
-Why: Japan surrendered afterward.
+Q: What French slogan is associated with the defence of Verdun?
+A: They shall not pass
+Also: Ils ne passeront pas ; "They shall not pass"
+Choices: Liberty or death ; Never surrender ; Hold the line
+Why: It became a symbol of French determination.
 
 Type: short
-Q: What is nuclear deterrence?
-A: Preventing attack by threatening unacceptable retaliation.
-Choices: Win without fighting where possible. ; British naval supremacy.
-Why: Second strike capability supports it. Calling it disarmament.
+Q: On what date was the atomic bomb dropped on Hiroshima?
+A: August 6, 1945
+Also: 6 August 1945
+Choices: August 9, 1945 ; June 6, 1944 ; December 7, 1941
+Why: Nagasaki followed on August 9.
 
 Type: short
-Q: What does MAD stand for?
-A: Mutually assured destruction.
-Choices: Sea power determines national greatness. ; Win without fighting where possible.
-Why: It stabilized Cold War standoff. Calling it a treaty.
+Q: In which year did the Soviet Union test its first atomic bomb?
+A: 1949
+Also: in 1949
+Choices: 1945 ; 1957 ; 1962
+Why: The test ended the US monopoly and began the arms race.
 
-Type: recall
-Q: What is guerrilla warfare?
-A: Irregular tactics by small mobile forces against a stronger enemy.
-Choices: Hannibal's double envelopment destroyed a larger Roman army in 216 BC. ; The German Sixth Army was lost in 1943.
-Why: It targets will and supply. Calling it conventional.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Verdun, Midway, Stalingrad, D-Day).
-Model: What was the idea at Verdun? Bleed France white through attrition. Why was Midway decisive? It destroyed four Japanese carriers in 1942. Why was Stalingrad a turning point? The German Sixth Army was lost in 1943.
-
-Type: explain
-Q: Compare Verdun and Midway. What is each one, and what is the key difference between them?
-Model: What was the idea at Verdun? Bleed France white through attrition. Why was Midway decisive? It destroyed four Japanese carriers in 1942.
-
-Type: explain
-Q: Compare Stalingrad and D-Day. What is each one, and what is the key difference between them?
-Model: Why was Stalingrad a turning point? The German Sixth Army was lost in 1943. What was D-Day? The June 1944 Allied landing in Normandy.
+Type: short
+Q: What does MAD describe?
+A: Both sides being able to destroy each other even after a first strike
+Also: mutual assured destruction
+Choices: A plan to disarm both sides ; A missile defence shield ; A treaty banning nuclear tests
+Why: Because neither side could win, neither had a reason to strike first.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Midway ; Stalingrad ; D-Day ; Atomic bomb
-Why: Midway: 1942. Stalingrad: 1943. D-Day: 1944. Atomic bomb: 1945.
+Q: Put these events in order, from earliest to latest.
+Items: Verdun ; Midway ; Stalingrad surrender ; D-Day ; Hiroshima
+Why: 1916, June 1942, February 1943, June 1944 and August 1945.
+
+Type: explain
+Q: How could North Vietnam outlast the far stronger United States?
+Model: North Vietnam and the Viet Cong avoided the kind of open battles the US would win and instead fought a long guerrilla war, accepting heavy losses. Their aim was to outlast American political will rather than defeat its army. As casualties and costs mounted, US public support fell, and American forces withdrew in 1973.
+Why: In asymmetric war, the weaker side often targets the stronger side's will, not its army.

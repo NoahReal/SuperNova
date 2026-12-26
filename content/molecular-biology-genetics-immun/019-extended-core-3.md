@@ -1,130 +1,82 @@
 ---
 id: extended-core-3
-title: Fermentation, Light reactions and Calvin cycle
+title: Fermentation, the two stages of photosynthesis, and DNA's structure
 unit: extended-core
 visuals: photo:Fermentation | links
 builds_on: extended-core-2
 photo_from: pre-course-biology/extended-core-3
+sources: Calvin cycle, Wikipedia => https://en.wikipedia.org/wiki/Calvin_cycle ;; Melvin Calvin, Wikipedia => https://en.wikipedia.org/wiki/Melvin_Calvin ;; Fermentation, Wikipedia => https://en.wikipedia.org/wiki/Fermentation ;; Light-dependent reactions, Wikipedia => https://en.wikipedia.org/wiki/Light-dependent_reactions
 ---
 
 ## Why it matters
 
-In this lesson: Fermentation, Light reactions, Calvin cycle, DNA structure, Base pairing, Replication, Mutations and Genes.
+In this lesson: Fermentation, Light reactions, Calvin cycle, DNA structure and replication, Mutations and Genes.
 
-Yeast makes ethanol; muscles make lactate. They power sugar building.
+Fermentation gives us bread, beer and yogurt, and explains the burn in your muscles during a sprint. Photosynthesis feeds nearly all life on Earth. And DNA's structure explains how all of this is passed on. This lesson links energy and information, the two things every cell must manage.
 
 ## The basic idea
 
-What is fermentation? Making ATP without oxygen.
+**Fermentation** makes ATP without oxygen. It runs glycolysis (2 ATP per glucose) and then recycles the carrier molecule NAD+ so glycolysis can keep going. Yeast turns pyruvate into **ethanol** and carbon dioxide; your muscles, short of oxygen, turn it into **lactate**.
 
-What do the light reactions of photosynthesis produce? ATP, NADPH and oxygen.
+Photosynthesis has two stages. The **light reactions**, in the thylakoid membranes of chloroplasts, use light to split water, release **oxygen** and make **ATP** and **NADPH**. The **Calvin cycle**, in the fluid stroma around them, spends that ATP and NADPH to build sugar from **carbon dioxide**. The enzyme that grabs the CO2, rubisco, is probably the most abundant protein on Earth.
 
-What does the Calvin cycle do? Builds sugar from carbon dioxide.
-
-How is DNA structured? A double helix of two strands with paired bases.
-
-Which bases pair in DNA? A with T and G with C.
-
-What is semiconservative replication? Each new DNA has one old and one new strand.
-
-What is a mutation? A change in DNA sequence.
-
-What is a gene? A DNA segment coding for a product like a protein.
+**DNA** is a double helix of two strands with paired bases: A with T, and G with C. Replication is **semiconservative**: each new DNA molecule has one old strand and one new. A **mutation** is a change in the DNA sequence. A **gene** is a DNA segment that codes for a product, usually a protein.
 
 ## How it works
 
-Fermentation: Yeast makes ethanol; muscles make lactate.
+Example: Melvin Calvin maps the cycle. In the late 1940s and 1950s at the University of California, Berkeley, Melvin Calvin, Andrew Benson and James Bassham fed the green alga Chlorella carbon dioxide containing radioactive carbon-14. They let photosynthesis run for a few seconds, then plunged the algae into hot alcohol to stop every reaction. Using paper chromatography, they found which molecules held the radioactive carbon. After about 5 seconds, most was in a three-carbon compound, 3-phosphoglycerate; with longer times it spread into sugars. Step by step they reconstructed the cycle, and Calvin won the 1961 Nobel prize in chemistry.
 
-Light reactions: They power sugar building.
-
-Calvin cycle: It uses ATP and NADPH.
-
-DNA structure: Pairing allows copying.
-
-Base pairing: Pairing preserves information.
-
-Replication: It preserves accuracy.
-
-Mutations: It creates variation.
-
-Genes: Genes influence traits.
+The cycle's bookkeeping is exact. Each turn fixes one CO2. To build one six-carbon glucose takes 6 turns, which use 18 ATP and 12 NADPH from the light reactions. That's why the Calvin cycle stops within moments in the dark: it runs out of ATP and NADPH.
 
 ## Watch out for
 
-Fermentation: Calling it aerobic.
-
-Light reactions: Saying they make glucose.
-
-Calvin cycle: Saying it needs light directly.
-
-DNA structure: Calling it single stranded.
-
-Base pairing: Pairing A with G.
-
-Replication: Saying both are new.
-
-Mutations: Saying all are harmful.
-
-Genes: Equating it with chromosome.
+The Calvin cycle is sometimes called the "dark reactions", but it doesn't run in the dark. It depends on products of the light reactions and on enzymes activated by light, so in most plants it runs during the day.
 
 ## Questions
 
 Type: short
-Q: What is fermentation?
-A: Making ATP without oxygen.
-Choices: ATP, NADPH and oxygen. ; In the cytoplasm.
-Why: Yeast makes ethanol, muscles make lactate. Calling it aerobic.
+Q: What does yeast produce during fermentation?
+A: Ethanol and carbon dioxide
+Also: alcohol and CO2
+Choices: Lactate and oxygen ; Glucose and oxygen ; Water and ATP only
+Why: Bread rises from the CO2; beer gets its alcohol from the ethanol.
 
 Type: short
 Q: What do the light reactions of photosynthesis produce?
-A: ATP, NADPH and oxygen.
-Choices: In the cytoplasm. ; Defend the body against infection.
-Why: They power sugar building. Saying they make glucose.
+A: ATP, NADPH and oxygen
+Also: ATP and NADPH
+Choices: Glucose and carbon dioxide ; Ethanol and lactate ; Proteins and lipids
+Why: Water is split, releasing oxygen, and energy is stored in ATP and NADPH.
 
 Type: short
-Q: What does the Calvin cycle do?
-A: Builds sugar from carbon dioxide.
-Choices: The chromosomes of a cell. ; Heterozygotes show a blend of traits.
-Why: It uses ATP and NADPH. Saying it needs light directly.
-
-Type: recall
-Q: How is DNA structured?
-A: A double helix of two strands with paired bases.
-Choices: A trait that improves survival or reproduction in an environment. ; A DNA segment coding for a product like a protein.
-Why: Pairing allows copying. Calling it single stranded.
-
-Type: recall
-Q: Which bases pair in DNA?
-A: A with T and G with C.
-Choices: A trait that improves survival or reproduction in an environment. ; Fossils, comparative anatomy, DNA and observed change.
-Why: Pairing preserves information. Pairing A with G.
-
-Type: recall
-Q: What is semiconservative replication?
-A: Each new DNA has one old and one new strand.
-Choices: Males have one X chromosome, so one recessive allele shows. ; A trait that improves survival or reproduction in an environment.
-Why: It preserves accuracy. Saying both are new.
+Q: What does the Calvin cycle build?
+A: Sugar from carbon dioxide
+Also: glucose from CO2
+Choices: Oxygen from water ; ATP from light ; DNA from amino acids
+Why: It spends ATP and NADPH to fix CO2 into sugar.
 
 Type: short
-Q: What is a mutation?
-A: A change in DNA sequence.
-Choices: Plants, fungi and many bacteria. ; Resources, predators, disease and space.
-Why: It creates variation. Saying all are harmful.
+Q: How many turns of the Calvin cycle does it take to make one glucose?
+A: 6
+Also: six
+Choices: 1 ; 3 ; 12
+Why: Each turn fixes one CO2, and glucose has six carbons.
 
-Type: recall
+Type: short
+Q: Which radioactive isotope did Calvin's team use to trace carbon in photosynthesis?
+A: Carbon-14
+Also: C-14 ; 14C
+Choices: Uranium-235 ; Iodine-131 ; Hydrogen-1
+Why: Tracking where carbon-14 ended up revealed each step of the cycle.
+
+Type: short
 Q: What is a gene?
-A: A DNA segment coding for a product like a protein.
-Choices: They lack cell structure and need hosts to replicate. ; Moving substances against a gradient using energy.
-Why: Genes influence traits. Equating it with chromosome.
+A: A DNA segment that codes for a product, usually a protein
+Also: a stretch of DNA coding for a protein
+Choices: A whole chromosome ; A type of cell ; A single base pair
+Why: Genes are the units of heredity carried on chromosomes.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Fermentation, Light reactions, Calvin cycle, DNA structure).
-Model: What is fermentation? Making ATP without oxygen. What do the light reactions of photosynthesis produce? ATP, NADPH and oxygen. What does the Calvin cycle do? Builds sugar from carbon dioxide.
-
-Type: explain
-Q: Compare Fermentation and Light reactions. What is each one, and what is the key difference between them?
-Model: What is fermentation? Making ATP without oxygen. What do the light reactions of photosynthesis produce? ATP, NADPH and oxygen.
-
-Type: explain
-Q: Compare Calvin cycle and DNA structure. What is each one, and what is the key difference between them?
-Model: What does the Calvin cycle do? Builds sugar from carbon dioxide. How is DNA structured? A double helix of two strands with paired bases.
+Q: Why does the Calvin cycle stop soon after a plant is put in the dark, even though it doesn't use light directly?
+Model: The Calvin cycle needs a constant supply of ATP and NADPH, which are made only by the light reactions. In the dark, the light reactions stop, so those supplies run out within moments. Several Calvin cycle enzymes are also switched on by light, so the cycle shuts down.
+Why: The two stages of photosynthesis are linked through ATP and NADPH.

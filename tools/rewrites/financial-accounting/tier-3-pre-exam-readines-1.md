@@ -1,6 +1,6 @@
 ---
 title: Profit versus cash, product versus period costs, and overhead
-sources: Predetermined overhead rate, Wikipedia => https://en.wikipedia.org/wiki/Predetermined_overhead_rate ;; Overhead (business), Wikipedia => https://en.wikipedia.org/wiki/Overhead_(business) ;; Product cost, Wikipedia => https://en.wikipedia.org/wiki/Product_cost ;; Relevant cost, Wikipedia => https://en.wikipedia.org/wiki/Relevant_cost
+sources: Predetermined overhead rate, Wikipedia => https://en.wikipedia.org/wiki/Predetermined_overhead_rate ;; Overhead (business), Wikipedia => https://en.wikipedia.org/wiki/Overhead_(business) ;; Manufacturing cost, Wikipedia => https://en.wikipedia.org/wiki/Manufacturing_cost ;; Relevant cost, Wikipedia => https://en.wikipedia.org/wiki/Relevant_cost
 ---
 
 ## Why it matters

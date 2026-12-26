@@ -1,90 +1,81 @@
 ---
 id: electionsx-1
-title: John A. Macdonald: elections won, elections lost and election story
+title: Macdonald, Mackenzie and Abbott at the ballot box
 unit: electionsx
 visuals: cmap:John A. Macdonald: elections won ; John A. Macdonald: elections lost ; John A. Macdonald: election story ; Alexander Mackenzie: elections won ; Alexander Mackenzie: elections lost ; Alexander Mackenzie: election story ; John Abbott: no election wins ; John Abbott: election story | links
 photo_from: canadian-prime-ministers/elections-1
+sources: John A. Macdonald, Wikipedia => https://en.wikipedia.org/wiki/John_A._Macdonald ;; Alexander Mackenzie (politician), Wikipedia => https://en.wikipedia.org/wiki/Alexander_Mackenzie_(politician) ;; 1891 Canadian federal election, Wikipedia => https://en.wikipedia.org/wiki/1891_Canadian_federal_election ;; John Abbott, Wikipedia => https://en.wikipedia.org/wiki/John_Abbott
 ---
 
 ## Why it matters
 
-In this lesson: John A. Macdonald: elections won, John A. Macdonald: elections lost, John A. Macdonald: election story, Alexander Mackenzie: elections won, Alexander Mackenzie: elections lost, Alexander Mackenzie: election story, John Abbott: no election wins and John Abbott: election story.
+In this lesson: John A. Macdonald's election wins and his one loss, Alexander Mackenzie's single victory and defeat, and John Abbott, who never faced voters as leader.
+
+Election records show how dominant a leader really was. Macdonald won six of the first seven federal elections, a record no one has matched, while his successor Abbott never fought one. Comparing them shows how different paths to power can be.
 
 ## The basic idea
 
-In which federal elections did John A. Macdonald win government as leader? 1867, 1872, 1878, 1882, 1887, 1891.
+Macdonald won every federal election he led except one.
 
-In which election did John A. Macdonald lose power or lose as leader? 1874.
+Macdonald's Conservatives won in 1867, 1872, 1878, 1882, 1887 and 1891. His only defeat came in 1874. He had resigned in November 1873 over the Pacific Scandal, after it emerged that his party had taken large campaign donations from Sir Hugh Allan, who wanted the contract to build the Pacific railway. Alexander Mackenzie took over and called an election for early 1874, which the Liberals won decisively.
 
-What is the key election note on John A. Macdonald? Resigned in 1873 over the Pacific Scandal, then returned in 1878. Died in office in 1891.
+Mackenzie, a Scottish-born stonemason, won only that one election. His government brought in the secret ballot and created the Supreme Court of Canada in 1875, but an economic depression hurt it badly. In 1878, Macdonald returned promising the National Policy of protective tariffs, and Mackenzie lost.
 
-In which federal elections did Alexander Mackenzie win government as leader? 1874.
+## How it works
 
-## More to know
+Macdonald's last campaign, in March 1891, ran on the slogan "The old flag, the old policy, the old leader" against Liberal plans for free trade with the United States. He won, but he was 76 and exhausted, and he died on June 6, 1891.
 
-In which election did Alexander Mackenzie lose power or lose as leader? 1878.
+John Abbott, a Montreal lawyer and senator, took over as a compromise choice. He led the government from the Senate, one of only two prime ministers to do so, and resigned in November 1892 because of illness. He never led his party in an election.
 
-What is the key election note on Alexander Mackenzie? First Liberal PM, a stonemason by trade, and he took office after the Pacific Scandal.
+Example: Macdonald's win rate. He led his party in seven general elections: 1867, 1872, 1874, 1878, 1882, 1887 and 1891. He won six and lost one. Divide 6 by 7 and you get about 0.86, a win rate of roughly 86%. Mackenzie, by contrast, won 1 of 2, or 50%. Macdonald's six election victories remain the most of any Canadian prime minister.
 
-Did John Abbott win a federal election as leader? No. Never led his party to an election win; he resigned in 1892 due to ill health.
+## Watch out for
 
-What is the key election note on John Abbott? Never led his party to an election win; he resigned in 1892 due to ill health.
+Don't say Macdonald lost power in an election in 1873. He resigned in 1873 before any vote, and the election he lost was in 1874, under Mackenzie as prime minister. Also, Abbott is not "defeated"; he simply never fought an election as leader.
 
 ## Questions
 
 Type: short
-Q: In which federal elections did John A. Macdonald win government as leader?
-A: 1867, 1872, 1878, 1882, 1887, 1891.
-Choices: 1921, 1926. ; Kim Campbell in 1993.
+Q: In which election did John A. Macdonald lose as leader?
+A: 1874
+Choices: 1873 ; 1878 ; 1882
+Why: He resigned in 1873, and the Liberals won the election held in early 1874.
 
 Type: short
-Q: In which election did John A. Macdonald lose power or lose as leader?
-A: 1874.
-Choices: 2011. ; 1935.
-
-Type: recall
-Q: What is the key election note on John A. Macdonald?
-A: Resigned in 1873 over the Pacific Scandal, then returned in 1878. Died in office in 1891.
-Choices: Macdonald in 1891 and Thompson in 1894. ; Known as Uncle Louis, the Pipeline Debate helped end his government.
+Q: How many general elections did Macdonald win as leader?
+A: Six
+Also: 6
+Choices: Four ; Five ; Seven
+Why: He won 1867, 1872, 1878, 1882, 1887 and 1891.
 
 Type: short
-Q: In which federal elections did Alexander Mackenzie win government as leader?
-A: 1874.
-Choices: 1963. ; 1949, 1953.
+Q: What scandal forced Macdonald to resign in 1873?
+A: The Pacific Scandal
+Also: Pacific Scandal
+Choices: The Customs Scandal ; The Sponsorship Scandal ; The Beauharnois Scandal
+Why: His party had taken donations from Hugh Allan, who wanted the railway contract.
 
 Type: short
-Q: In which election did Alexander Mackenzie lose power or lose as leader?
-A: 1878.
-Choices: 1968, 1972, 1974, 1980. ; 2004.
+Q: Which election did Alexander Mackenzie win as Liberal leader?
+A: 1874
+Choices: 1872 ; 1878 ; 1887
+Why: It was his only election win; he lost in 1878.
 
-Type: recall
-Q: What is the key election note on Alexander Mackenzie?
-A: First Liberal PM, a stonemason by trade, and he took office after the Pacific Scandal.
-Choices: Held two very short terms, losing both elections to Mackenzie King. ; Won 211 of 282 seats in 1984, the largest majority in Canadian history, Meech Lake and Charlottetown both failed.
+Type: short
+Q: What policy did Macdonald campaign on to win back power in 1878?
+A: The National Policy of protective tariffs
+Also: National Policy ; tariffs
+Choices: Free trade with the United States ; Abolishing the Senate ; Votes for women
+Why: Tariffs promised jobs during an economic depression.
 
-Type: recall
-Q: Did John Abbott win a federal election as leader?
-A: No. Never led his party to an election win, he resigned in 1892 due to ill health.
-Choices: Resigned in 1873 over the Pacific Scandal, then returned in 1878. Died in office in 1891. ; Won a majority in 1968, a minority in 1972, a majority in 1974, then lost in 1979 before returning in 1980.
-
-Type: recall
-Q: What is the key election note on John Abbott?
-A: Never led his party to an election win, he resigned in 1892 due to ill health.
-Choices: William Lyon Mackenzie King at 21 years and 154 days. ; Won three straight majorities and balanced the budget with Paul Martin as finance minister.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (John A. Macdonald: elections won, John A. Macdonald: elections lost, John A. Macdonald: election story, Alexander Mackenzie: elections won).
-Model: In which federal elections did John A. Macdonald win government as leader? 1867, 1872, 1878, 1882, 1887, 1891. In which election did John A. Macdonald lose power or lose as leader? 1874. What is the key election note on John A. Macdonald? Resigned in 1873 over the Pacific Scandal, then returned in 1878. Died in office in 1891.
+Type: short
+Q: Why did John Abbott never fight an election as prime minister?
+A: He resigned in 1892 because of illness
+Also: ill health ; he resigned due to illness
+Choices: He lost his seat in 1891 ; The Senate removed him ; He died in office
+Why: He served only about 17 months, leading from the Senate.
 
 Type: explain
-Q: Compare John A. Macdonald: elections won and John A. Macdonald: elections lost. What is each one, and what is the key difference between them?
-Model: In which federal elections did John A. Macdonald win government as leader? 1867, 1872, 1878, 1882, 1887, 1891. In which election did John A. Macdonald lose power or lose as leader? 1874.
-
-Type: explain
-Q: Compare John A. Macdonald: election story and Alexander Mackenzie: elections won. What is each one, and what is the key difference between them?
-Model: What is the key election note on John A. Macdonald? Resigned in 1873 over the Pacific Scandal, then returned in 1878. Died in office in 1891. In which federal elections did Alexander Mackenzie win government as leader? 1874.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: John A. Macdonald: elections won ; John A. Macdonald: election story ; John A. Macdonald: elections lost ; Alexander Mackenzie: elections lost ; John Abbott: no election wins
-Why: John A. Macdonald: elections won: 1867. John A. Macdonald: election story: 1873. John A. Macdonald: elections lost: 1874. Alexander Mackenzie: elections lost: 1878. John Abbott: no election wins: 1892.
+Q: How did Macdonald turn a scandal-driven defeat in 1874 into a comeback in 1878?
+Model: After the Pacific Scandal, the Liberals won in 1874 but then governed through a long economic depression. Macdonald offered the National Policy of protective tariffs as a way to build industry and jobs, and voters who blamed Mackenzie for hard times returned him to power.
+Why: Economic conditions often matter more to voters than past scandals.

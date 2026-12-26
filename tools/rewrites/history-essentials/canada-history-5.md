@@ -1,6 +1,6 @@
 ---
 title: PEI joins, the Indian Act and Canada at war, 1873-1918
-sources: Indian Act, Wikipedia => https://en.wikipedia.org/wiki/Indian_Act ;; Klondike Gold Rush, Wikipedia => https://en.wikipedia.org/wiki/Klondike_Gold_Rush ;; Newfoundland Regiment at Beaumont-Hamel, Wikipedia => https://en.wikipedia.org/wiki/Attack_on_Beaumont-Hamel ;; Military history of Canada during World War I, Wikipedia => https://en.wikipedia.org/wiki/Military_history_of_Canada_during_World_War_I
+sources: Indian Act, Wikipedia => https://en.wikipedia.org/wiki/Indian_Act ;; Klondike Gold Rush, Wikipedia => https://en.wikipedia.org/wiki/Klondike_Gold_Rush ;; Attack on Beaumont-Hamel, Wikipedia => https://en.wikipedia.org/wiki/Attack_on_Beaumont-Hamel ;; Military history of Canada during World War I, Wikipedia => https://en.wikipedia.org/wiki/Military_history_of_Canada_during_World_War_I
 ---
 
 ## Why it matters

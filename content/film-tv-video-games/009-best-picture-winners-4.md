@@ -1,90 +1,86 @@
 ---
 id: best-picture-winners-4
-title: The Artist, Argo and 12 Years a Slave
+title: Best Picture winners, 2011 to 2018
 unit: best-picture-winners
 visuals: cmap:The Artist ; Argo ; 12 Years a Slave ; Birdman ; Spotlight ; Moonlight ; The Shape of Water ; Green Book | map:Canada ; Iran | links
 builds_on: best-picture-winners-3
+sources: The Artist (film), Wikipedia => https://en.wikipedia.org/wiki/The_Artist_(film) ;; Moonlight (2016 film), Wikipedia => https://en.wikipedia.org/wiki/Moonlight_(2016_film) ;; The Shape of Water, Wikipedia => https://en.wikipedia.org/wiki/The_Shape_of_Water ;; Argo (2012 film), Wikipedia => https://en.wikipedia.org/wiki/Argo_(2012_film)
 ---
 
 ## Why it matters
 
 In this lesson: The Artist, Argo, 12 Years a Slave, Birdman, Spotlight, Moonlight, The Shape of Water and Green Book.
 
+These winners include a silent film, a true story with a Canadian twist, a famous envelope mix-up on stage and a filmmaker's love letter to monster movies. They also mark the Academy's growing attention to stories and filmmakers it had long overlooked.
+
 ## The basic idea
 
-The Artist: A silent-film star's career collapses with the arrival of talkies while the young actress he discovered rises to fame.
+- **The Artist** (2011), a black-and-white silent film from France, was the first mostly silent winner since Wings.
+- **Argo** (2012), directed by and starring **Ben Affleck**, told how six American diplomats escaped Iran in 1980 posing as a Canadian film crew. Canada's ambassador, Ken Taylor, sheltered some of them in his residence.
+- **12 Years a Slave** (2013), by **Steve McQueen**, made him the first Black director of a Best Picture winner. It was based on Solomon Northup's 1853 memoir.
+- **Birdman** (2014), by Alejandro González Iñárritu, was edited to look like nearly one continuous shot.
+- **Spotlight** (2015) followed Boston Globe reporters uncovering abuse in the Catholic Archdiocese of Boston.
+- **Moonlight** (2016), by **Barry Jenkins**, followed a young Black man in Miami at three stages of life. It was the first winner with an all-Black cast and the first with an LGBTQ lead.
+- **The Shape of Water** (2017), by **Guillermo del Toro**, was a fairy tale about a mute woman and an amphibian creature. Much of it was filmed in Toronto and Hamilton, Ontario.
+- **Green Book** (2018) followed pianist Don Shirley and his driver on a 1962 tour of the American South.
 
-Argo: A CIA agent poses as a film producer to smuggle six Americans out of revolutionary Iran in 1980, with Canada's help.
+## How it works
 
-12 Years a Slave: Solomon Northup, a free Black man from New York, is kidnapped in 1841 and sold into slavery in Louisiana.
+The winner is read from a card inside a sealed envelope. Accountants from the firm that counts the votes hold duplicate sets of envelopes backstage.
 
-Birdman: A washed-up actor famous for playing a superhero tries to revive his career with a Broadway play, haunted by his alter ego.
+Example: The 2017 mix-up. Presenters Warren Beatty and Faye Dunaway were handed the duplicate envelope for Best Actress (Emma Stone, La La Land) instead of Best Picture. Dunaway read "La La Land", and its producers were partway through their speeches before the mistake was caught and Moonlight was announced. La La Land had 14 nominations, tying the record at the time, and won 6. Moonlight had 8 nominations and won 3, including Best Picture. So the film with fewer total wins took the top prize, which happens fairly often.
 
-## More to know
+## Watch out for
 
-Spotlight: The Boston Globe's investigative team uncovers the Catholic Church's cover-up of child abuse by priests.
-
-Moonlight: Chiron grows up in Miami across three chapters of his life, wrestling with identity, masculinity and love.
-
-The Shape of Water: A mute cleaner at a Cold War government lab falls in love with a captured amphibious creature and plots to free him.
-
-Green Book: An Italian-American bouncer drives Black pianist Don Shirley on a 1962 concert tour of the segregated Deep South.
+Argo was praised as a thriller but criticized in Canada for shrinking Canada's role. Ken Taylor and his staff did most of the work of hiding the Americans and getting them Canadian passports. A postscript was added to the film's ending after Canadian complaints.
 
 ## Questions
 
 Type: short
-Q: A silent-film star's career collapses with the arrival of talkies while the young actress he discovered rises to fame. Which best picture winner is this?
-A: The Artist
-Choices: Annie Hall ; One Battle After Another
+Q: What was unusual about The Artist?
+A: It was a mostly silent, black-and-white film
+Also: silent film ; black and white and silent
+Choices: It was entirely animated ; It was shot on a phone ; It had no actors
+Why: It was the first mostly silent winner since Wings.
 
 Type: short
-Q: A CIA agent poses as a film producer to smuggle six Americans out of revolutionary Iran in 1980, with Canada's help. Which best picture winner is this?
-A: Argo
-Choices: The King's Speech ; Annie Hall
+Q: In Argo, what did the six Americans pretend to be?
+A: A Canadian film crew
+Also: Canadian filmmakers ; a film crew
+Choices: Swiss bankers ; British journalists ; Oil engineers
+Why: The 1980 escape relied on Canadian passports and a fake film project.
 
 Type: short
-Q: Solomon Northup, a free Black man from New York, is kidnapped in 1841 and sold into slavery in Louisiana. Which best picture winner is this?
-A: 12 Years a Slave
-Choices: The Godfather Part II ; Chicago
+Q: Who was the first Black director of a Best Picture winner?
+A: Steve McQueen
+Also: McQueen
+Choices: Spike Lee ; Barry Jenkins ; Jordan Peele
+Why: He directed 12 Years a Slave.
 
 Type: short
-Q: A washed-up actor famous for playing a superhero tries to revive his career with a Broadway play, haunted by his alter ego. Which best picture winner is this?
+Q: Which film was edited to look like one continuous shot?
 A: Birdman
-Choices: CODA ; The Silence of the Lambs
+Also: Birdman (2014)
+Choices: Spotlight ; Moonlight ; Green Book
+Why: Hidden cuts joined long takes into one apparent shot.
 
 Type: short
-Q: The Boston Globe's investigative team uncovers the Catholic Church's cover-up of child abuse by priests. Which best picture winner is this?
-A: Spotlight
-Choices: The King's Speech ; Green Book
+Q: Which film was wrongly announced as Best Picture in 2017?
+A: La La Land
+Also: La La Land (2016)
+Choices: Manchester by the Sea ; Hidden Figures ; Arrival
+Why: The presenters had the Best Actress envelope; Moonlight was the real winner.
 
 Type: short
-Q: Chiron grows up in Miami across three chapters of his life, wrestling with identity, masculinity and love. Which best picture winner is this?
-A: Moonlight
-Choices: Nomadland ; The Shape of Water
+Q: Who directed The Shape of Water?
+A: Guillermo del Toro
+Also: del Toro
+Choices: Alfonso Cuarón ; Alejandro González Iñárritu ; Denis Villeneuve
+Why: He filmed much of it in Ontario.
 
 Type: short
-Q: A mute cleaner at a Cold War government lab falls in love with a captured amphibious creature and plots to free him. Which best picture winner is this?
-A: The Shape of Water
-Choices: Crash ; The Silence of the Lambs
-
-Type: short
-Q: An Italian-American bouncer drives Black pianist Don Shirley on a 1962 concert tour of the segregated Deep South. Which best picture winner is this?
-A: Green Book
-Choices: Crash ; Chicago
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (The Artist, Argo, 12 Years a Slave, Birdman).
-Model: The Artist: A silent-film star's career collapses with the arrival of talkies while the young actress he discovered rises to fame. Argo: A CIA agent poses as a film producer to smuggle six Americans out of revolutionary Iran in 1980, with Canada's help. 12 Years a Slave: Solomon Northup, a free Black man from New York, is kidnapped in 1841 and sold into slavery in Louisiana.
-
-Type: explain
-Q: Compare The Artist and Argo. What is each one, and what is the key difference between them?
-Model: The Artist: A silent-film star's career collapses with the arrival of talkies while the young actress he discovered rises to fame. Argo: A CIA agent poses as a film producer to smuggle six Americans out of revolutionary Iran in 1980, with Canada's help.
-
-Type: explain
-Q: Compare 12 Years a Slave and Birdman. What is each one, and what is the key difference between them?
-Model: 12 Years a Slave: Solomon Northup, a free Black man from New York, is kidnapped in 1841 and sold into slavery in Louisiana. Birdman: A washed-up actor famous for playing a superhero tries to revive his career with a Broadway play, haunted by his alter ego.
-
-Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: 12 Years a Slave ; Green Book ; Argo
-Why: 12 Years a Slave: 1841. Green Book: 1962. Argo: 1980.
+Q: How many Oscars did La La Land win from its 14 nominations?
+A: Six
+Also: 6
+Choices: Three ; Eleven ; None
+Why: It won 6, including Best Director, but not Best Picture.

@@ -1,130 +1,80 @@
 ---
 id: core-ideas-iii-2
-title: Standard normal, Probability rules and Binomial
+title: The standard normal, binomial counts and Student's t
 unit: core-ideas-iii
 visuals: photo:Normal distribution | links
 builds_on: core-ideas-iii-1
 photo_from: pre-course-statistics-probabilit/core-ideas-iii-2
+sources: Student's t-distribution, Wikipedia => https://en.wikipedia.org/wiki/Student%27s_t-distribution ;; William Sealy Gosset, Wikipedia => https://en.wikipedia.org/wiki/William_Sealy_Gosset ;; Binomial distribution, Wikipedia => https://en.wikipedia.org/wiki/Binomial_distribution ;; Stratified sampling, Wikipedia => https://en.wikipedia.org/wiki/Stratified_sampling
 ---
 
 ## Why it matters
 
-In this lesson: Standard normal, Probability rules, Binomial, Expected value, Sampling methods, Confidence level, t distribution and One-sample test.
+In this lesson: the standard normal, probability rules, the binomial distribution, expected value, sampling methods, confidence levels, the t distribution and the one-sample test.
 
-Z-scores map to it. It avoids double counting.
+These tools turn raw data into probabilities and decisions. You will use them on statistics exams, and they sit behind quality checks in breweries, factories and labs.
 
 ## The basic idea
 
-What is the standard normal distribution? A normal with mean 0 and standard deviation 1.
+The **standard normal** distribution has mean 0 and standard deviation 1; any normal value converts to it with a z-score. The **addition rule** for "or" is P(A or B) = P(A) + P(B) − P(A and B), which avoids double counting.
 
-What is the addition rule? P(A or B) = P(A) + P(B) minus P(A and B).
+A **binomial** setting has a fixed number of trials, two outcomes each time, the same probability of success and independent trials. The chance of exactly k successes in n trials is C(n, k) × p^k × (1 − p)^(n − k). For a player who makes 70 percent of free throws, the chance of exactly 4 out of 5 is 5 × 0.7⁴ × 0.3 ≈ 0.36. Its expected value is n × p, here 3.5 makes. In general, the **expected value** of a discrete variable is the sum of each value times its probability.
 
-What conditions define a binomial setting? Fixed trials, two outcomes, constant probability and independence.
+**Stratified sampling** divides the population into groups, such as provinces, and samples from each so every group is represented. A higher **confidence level** widens an interval: more certainty costs precision.
 
-How do you compute expected value of a discrete variable? Sum each value times its probability.
-
-What is stratified sampling? Dividing the population into groups and sampling from each.
-
-What does a higher confidence level do to the interval? It widens the interval.
-
-When use the t distribution instead of z? When the population standard deviation is unknown and the sample is small.
-
-What does a one-sample t test check? Whether a mean differs from a hypothesized value.
+When the population standard deviation is unknown, you estimate it with s and use the **t distribution** instead of z. It looks like the normal curve but with heavier tails, which allow for the extra uncertainty; as the sample grows, it approaches the normal. A **one-sample t test** checks whether a mean differs from a claimed value: t = (x̄ − μ₀) ÷ (s ÷ √n).
 
 ## How it works
 
-Standard normal: Z-scores map to it.
-
-Probability rules: It avoids double counting.
-
-Binomial: It models counts of successes.
-
-Expected value: It gives long-run average.
-
-Sampling methods: It improves representation.
-
-Confidence level: Certainty costs precision.
-
-t distribution: It has heavier tails.
-
-One-sample test: It uses sample mean and standard error.
+Example: William Sealy Gosset was a chemist at the Guinness brewery in Dublin who tested barley and hops using very small samples. He found the normal curve gave wrong answers when n was small and σ had to be estimated. In 1908 he published the fix, but Guinness did not let staff publish under their own names, so he signed the paper "Student." That is why it is still called Student's t. To see it at work, suppose 9 batches have a mean of 4.6 percent alcohol with s = 0.3, and the label claims 4.4. Then t = (4.6 − 4.4) ÷ (0.3 ÷ √9) = 0.2 ÷ 0.1 = 2.0, with 8 degrees of freedom. The critical value at α = 0.05 (two-sided) is about 2.31, so the difference is not significant.
 
 ## Watch out for
 
-Standard normal: Using raw values.
-
-Probability rules: Forgetting the overlap.
-
-Binomial: Using it without independence.
-
-Expected value: Using the most likely value.
-
-Sampling methods: Mixing with cluster sampling.
-
-Confidence level: Believing it narrows.
-
-t distribution: Using z always.
-
-One-sample test: Using it for two groups.
+With small samples, using z instead of t makes intervals too narrow and tests too eager to reject. Use t whenever you estimate σ from the sample; with a large n, the two give nearly the same answer.
 
 ## Questions
 
-Type: recall
-Q: What is the standard normal distribution?
-A: A normal with mean 0 and standard deviation 1.
-Choices: Fixed trials, two outcomes, constant probability and independence. ; The share of variation in y explained by x.
-Why: Z-scores map to it. Using raw values.
-
-Type: recall
-Q: What is the addition rule?
-A: P(A or B) = P(A) + P(B) minus P(A and B).
-Choices: A long tail on the high side with mean above median. ; Dividing the population into groups and sampling from each.
-Why: It avoids double counting. Forgetting the overlap.
-
-Type: recall
-Q: What conditions define a binomial setting?
-A: Fixed trials, two outcomes, constant probability and independence.
-Choices: A third factor related to both cause and effect. ; P(A or B) = P(A) + P(B) minus P(A and B).
-Why: It models counts of successes. Using it without independence.
+Type: short
+Q: What are the mean and standard deviation of the standard normal distribution?
+A: Mean 0 and standard deviation 1
+Also: 0 and 1
+Choices: Mean 1 and SD 0 ; Mean 100 and SD 15 ; Mean 0 and SD 10
+Why: Z-scores convert any normal distribution to this one.
 
 Type: short
-Q: How do you compute expected value of a discrete variable?
-A: Sum each value times its probability.
-Choices: It shows magnitude, not just significance. ; Groups may differ in other ways.
-Why: It gives long-run average. Using the most likely value.
-
-Type: recall
-Q: What is stratified sampling?
-A: Dividing the population into groups and sampling from each.
-Choices: To estimate the effect of one variable while holding others constant. ; When measurements are linked, like before and after on the same subjects.
-Why: It improves representation. Mixing with cluster sampling.
+Q: Which is NOT a condition for a binomial setting?
+A: The data must be normally distributed
+Also: normal data
+Choices: A fixed number of trials ; The same probability of success each trial ; Independent trials
+Why: Binomial counts need fixed n, two outcomes, constant p and independence, not normality.
 
 Type: short
-Q: What does a higher confidence level do to the interval?
-A: It widens the interval.
-Choices: Median, quartiles and outliers. ; The sum of squared residuals.
-Why: Certainty costs precision. Believing it narrows.
+Q: A 70 percent shooter takes 5 free throws. What is the expected number of makes?
+A: 3.5
+Choices: 5 ; 0.7 ; 4
+Why: Expected value of a binomial is n × p = 5 × 0.7.
 
-Type: recall
-Q: When use the t distribution instead of z?
-A: When the population standard deviation is unknown and the sample is small.
-Choices: Bias when those who respond differ from those who do not. ; When measurements are linked, like before and after on the same subjects.
-Why: It has heavier tails. Using z always.
+Type: short
+Q: What does a higher confidence level do to a confidence interval?
+A: It makes it wider
+Also: widens it ; wider
+Choices: It makes it narrower ; It moves its centre ; It has no effect
+Why: Being more confident requires a bigger margin.
 
-Type: recall
-Q: What does a one-sample t test check?
-A: Whether a mean differs from a hypothesized value.
-Choices: P(A or B) = P(A) + P(B) minus P(A and B). ; 90% of values fall at or below it.
-Why: It uses sample mean and standard error. Using it for two groups.
+Type: short
+Q: Under what name did William Gosset publish the t distribution?
+A: Student
+Choices: Guinness ; Fisher ; Pearson
+Why: His employer, the Guinness brewery, did not allow staff to publish under their names.
+
+Type: short
+Q: Nine batches have mean 4.6, s = 0.3, and the claim is 4.4. What is the t statistic?
+A: 2.0
+Also: 2 ; t = 2
+Choices: 0.67 ; 6.0 ; 0.2
+Why: t = 0.2 ÷ (0.3 ÷ 3) = 0.2 ÷ 0.1 = 2.0.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Standard normal, Probability rules, Binomial, Expected value).
-Model: What is the standard normal distribution? A normal with mean 0 and standard deviation 1. What is the addition rule? P(A or B) = P(A) + P(B) minus P(A and B). What conditions define a binomial setting? Fixed trials, two outcomes, constant probability and independence.
-
-Type: explain
-Q: Compare Standard normal and Probability rules. What is each one, and what is the key difference between them?
-Model: What is the standard normal distribution? A normal with mean 0 and standard deviation 1. What is the addition rule? P(A or B) = P(A) + P(B) minus P(A and B).
-
-Type: explain
-Q: Compare Binomial and Expected value. What is each one, and what is the key difference between them?
-Model: What conditions define a binomial setting? Fixed trials, two outcomes, constant probability and independence. How do you compute expected value of a discrete variable? Sum each value times its probability.
+Q: Why does the t distribution have heavier tails than the standard normal?
+Model: When σ is unknown, you estimate it with the sample standard deviation s, which itself varies from sample to sample. That adds uncertainty, so extreme t values are more likely than extreme z values. With more data, s becomes a better estimate and the t distribution approaches the normal.
+Why: The heavier tails are the price of not knowing the population spread.

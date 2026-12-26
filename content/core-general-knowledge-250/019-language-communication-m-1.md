@@ -3,7 +3,7 @@ id: language-communication-m-1
 title: Facts, sources, clickbait and fake media
 unit: language-communication-m
 visuals: cmap:Fact vs. opinion ; Source evaluation (lateral reading) ; Clickbait & outrage incentives ; Deepfakes & manipulated media ; Algorithmic echo chambers ; Straw man argument ; Ad hominem attack | links
-sources: Lateral Reading: Reading Less and Learning More When Evaluating Digital Information, Stanford History Education Group => https://purl.stanford.edu/yk133ht8603 ;; Lateral reading, Wikipedia => https://en.wikipedia.org/wiki/Lateral_reading ;; Deepfake, Wikipedia => https://en.wikipedia.org/wiki/Deepfake ;; Echo chamber (media), Wikipedia => https://en.wikipedia.org/wiki/Echo_chamber_(media)
+sources: Lateral Reading: Reading Less and Learning More When Evaluating Digital Information, Stanford History Education Group => https://purl.stanford.edu/yk133ht8603 ;; Deepfake, Wikipedia => https://en.wikipedia.org/wiki/Deepfake ;; Echo chamber (media), Wikipedia => https://en.wikipedia.org/wiki/Echo_chamber_(media)
 ---
 
 ## Why it matters

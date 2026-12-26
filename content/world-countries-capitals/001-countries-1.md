@@ -1,106 +1,93 @@
 ---
 id: countries-1
-title: Afghanistan, Albania and Algeria
+title: Countries A to B: Afghanistan to Bangladesh
 unit: countries
 visuals: photo:Antigua | map:Antigua and Barbuda ; Saudi Arabia ; Afghanistan ; Bangladesh ; Azerbaijan ; Australia ; Argentina ; Bahrain ; Bahamas ; Algeria ; Albania ; Angola | links
+sources: List of national capitals, Wikipedia => https://en.wikipedia.org/wiki/List_of_national_capitals ;; Canberra, Wikipedia => https://en.wikipedia.org/wiki/Canberra ;; Co-princes of Andorra, Wikipedia => https://en.wikipedia.org/wiki/Co-princes_of_Andorra ;; Aconcagua, Wikipedia => https://en.wikipedia.org/wiki/Aconcagua
 ---
 
 ## Why it matters
 
-In this lesson: Afghanistan, Albania, Algeria, Andorra, Angola, Antigua and Barbuda, Argentina, Armenia, Australia, Austria, Azerbaijan, Bahamas, Bahrain and Bangladesh.
+In this lesson: Afghanistan, Albania, Algeria, Andorra, Angola, Antigua and Barbuda, Argentina, Armenia, Australia, Austria, Azerbaijan, the Bahamas, Bahrain and Bangladesh.
 
-All 197 countries with capitals, flags, size and population, plus world geography records. Learn by continent, then drill capitals and flags until automatic.
+Knowing countries and their capitals makes the news, travel and history far easier to follow. This first group stretches from the Caribbean to Central Asia, and a few of its capitals are surprises that trip up even keen geography fans.
 
 ## The basic idea
 
-Afghanistan: Black, red and green stripes with an emblem (Taliban use a white flag with the Shahada).
+Learn each country with its capital and one fact that makes it stick.
 
-Albania: Adriatic country that was one of Europe's most closed communist states.
+- **Afghanistan**, capital **Kabul**: a mountainous, landlocked country in Central and South Asia.
+- **Albania**, **Tirana**: on the Adriatic Sea, once one of Europe's most closed communist states.
+- **Algeria**, **Algiers**: Africa's largest country by area; more than 80 percent is Sahara Desert.
+- **Andorra**, **Andorra la Vella**: a tiny Pyrenees principality with two co-princes, the president of France and the Bishop of Urgell in Spain.
+- **Angola**, **Luanda**: a major oil producer on the Atlantic coast and a former Portuguese colony.
+- **Antigua and Barbuda**, **St. John's**: a Caribbean country of two main islands.
+- **Argentina**, **Buenos Aires**: the eighth-largest country, home to Aconcagua (6,961 m), the highest peak outside Asia.
+- **Armenia**, **Yerevan**: the first country to adopt Christianity as its state religion, traditionally dated to 301.
+- **Australia**, **Canberra**: the sixth-largest country and a continent of its own.
+- **Austria**, **Vienna**: an Alpine country and the former heart of the Habsburg Empire.
+- **Azerbaijan**, **Baku**: an oil-rich country on the Caspian Sea; Baku lies below sea level.
+- **The Bahamas**, **Nassau**: about 700 islands and cays in the Atlantic.
+- **Bahrain**, **Manama**: an island kingdom in the Persian Gulf, linked to Saudi Arabia by a 25-km causeway.
+- **Bangladesh**, **Dhaka**: one of the most densely populated countries, on the delta of the Ganges and Brahmaputra.
 
-Algeria: Africa's largest country by area; over 80% is Sahara Desert.
+## How it works
 
-Andorra: Tiny Pyrenees principality with two co-princes: the French president and a Spanish bishop.
+Many capitals are the biggest city, but not all. Some were chosen as a compromise.
 
-Angola: Major oil producer on the Atlantic coast, a former Portuguese colony.
+Example: When Australia's colonies united in 1901, Sydney and Melbourne both wanted to be the capital. The constitution settled it: the capital had to be in New South Wales, but at least 100 miles (about 160 km) from Sydney. A site was chosen in 1908, and an international design contest in 1912 was won by the American architects Walter Burley Griffin and Marion Mahony Griffin. Parliament moved from Melbourne to Canberra in 1927. Today Canberra has under 500,000 people, while Sydney and Melbourne each have about 5 million, so the capital is roughly a tenth the size of either rival.
 
-Antigua and Barbuda: Red with a black, blue and white V-shape and a rising sun.
+## Watch out for
 
-Argentina: Eighth-largest country; home of Aconcagua (6,961 m), the highest peak outside Asia.
-
-Armenia: First country to adopt Christianity as state religion (301 AD).
-
-Australia: Sixth-largest country and a continent of its own; Great Barrier Reef.
-
-Austria: Alpine country; one of the world's oldest flag designs.
-
-Azerbaijan: Oil-rich country on the Caspian Sea; Baku is below sea level.
-
-Bahamas: Aquamarine, gold and aquamarine stripes with a black triangle.
-
-Bahrain: Island kingdom in the Persian Gulf linked to Saudi Arabia by a causeway.
-
-Bangladesh: One of the most densely populated countries; formed by the Ganges-Brahmaputra delta.
+The capital of Australia is Canberra, not Sydney. Likewise, Antigua and Barbuda's capital is St. John's, which shares its name with the capital of Newfoundland and Labrador. Learn the country together with the capital to keep the two apart.
 
 ## Questions
 
 Type: short
-Q: Black, red and green stripes with an emblem (Taliban use a white flag with the Shahada). Which country is this?
-A: Afghanistan
-Choices: Australia ; Burundi
+Q: What is the capital of Australia?
+A: Canberra
+Choices: Sydney ; Melbourne ; Perth
+Why: Canberra was built as a compromise between rivals Sydney and Melbourne.
 
 Type: short
-Q: Adriatic country that was one of Europe's most closed communist states. Which country is this?
-A: Albania
-Choices: El Salvador ; Kyrgyzstan
-
-Type: short
-Q: Africa's largest country by area, over 80% is Sahara Desert. Which country is this?
+Q: Which country is Africa's largest by area?
 A: Algeria
-Choices: Gabon ; Qatar
+Choices: Sudan ; Democratic Republic of the Congo ; Libya
+Why: Algeria became the largest after South Sudan split from Sudan in 2011.
 
 Type: short
-Q: Major oil producer on the Atlantic coast, a former Portuguese colony. Which country is this?
-A: Angola
-Choices: Venezuela ; Antigua and Barbuda
+Q: What is the capital of Azerbaijan?
+A: Baku
+Choices: Yerevan ; Tbilisi ; Ashgabat
+Why: Baku sits on the Caspian Sea and lies below sea level.
 
 Type: short
-Q: Red with a black, blue and white V-shape and a rising sun. Which country is this?
-A: Antigua and Barbuda
-Choices: South Korea ; Timor-Leste
-
-Type: short
-Q: First country to adopt Christianity as state religion (301 AD). Which country is this?
+Q: Which country was the first to adopt Christianity as a state religion?
 A: Armenia
-Choices: Micronesia ; Netherlands
+Choices: Greece ; Italy ; Georgia
+Why: Armenia's conversion is traditionally dated to 301.
 
 Type: short
-Q: Sixth-largest country and a continent of its own, Great Barrier Reef. Which country is this?
-A: Australia
-Choices: Tajikistan ; Vatican City
+Q: Who are the two co-princes of Andorra?
+A: The president of France and the Bishop of Urgell
+Also: French president and Spanish bishop
+Choices: The kings of Spain and France ; The pope and the president of France ; The prime ministers of Spain and France
+Why: This shared arrangement dates back to the Middle Ages.
 
 Type: short
-Q: Alpine country, one of the world's oldest flag designs. Which country is this?
-A: Austria
-Choices: Canada ; Slovakia
+Q: What is the capital of Bangladesh?
+A: Dhaka
+Choices: Kolkata ; Karachi ; Kathmandu
+Why: Dhaka sits near the delta of the Ganges and Brahmaputra rivers.
 
 Type: short
-Q: Aquamarine, gold and aquamarine stripes with a black triangle. Which country is this?
-A: Bahamas
-Choices: North Korea ; Namibia
+Q: What is the capital of Bahrain?
+A: Manama
+Choices: Doha ; Muscat ; Kuwait City
+Why: Bahrain is an island kingdom connected to Saudi Arabia by a causeway.
 
 Type: short
-Q: Island kingdom in the Persian Gulf linked to Saudi Arabia by a causeway. Which country is this?
-A: Bahrain
-Choices: Jamaica ; Greece
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Afghanistan, Albania, Algeria, Andorra).
-Model: Afghanistan: Black, red and green stripes with an emblem (Taliban use a white flag with the Shahada). Albania: Adriatic country that was one of Europe's most closed communist states. Algeria: Africa's largest country by area, over 80% is Sahara Desert.
-
-Type: explain
-Q: Compare Afghanistan and Albania. What is each one, and what is the key difference between them?
-Model: Afghanistan: Black, red and green stripes with an emblem (Taliban use a white flag with the Shahada). Albania: Adriatic country that was one of Europe's most closed communist states.
-
-Type: explain
-Q: Compare Algeria and Andorra. What is each one, and what is the key difference between them?
-Model: Algeria: Africa's largest country by area, over 80% is Sahara Desert. Andorra: Tiny Pyrenees principality with two co-princes: the French president and a Spanish bishop.
+Q: In which country is Aconcagua, the highest peak outside Asia?
+A: Argentina
+Choices: Chile ; Peru ; Bolivia
+Why: Aconcagua, at 6,961 m, is in the Argentine Andes near the border with Chile.

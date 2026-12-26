@@ -1,128 +1,77 @@
 ---
 id: extra-depth-2
-title: Russia, Japan and Brazil
+title: Russia, Japan, Brazil, Mexico, South Africa, Australia, the EU and NATO compared
 unit: extra-depth
 visuals: cmap:Russia ; Japan ; Brazil ; Mexico ; South Africa ; Australia ; EU institutions ; NATO | map:South Africa ; Australia ; Russia ; Mexico ; Brazil ; Japan | links
 builds_on: extra-depth-1
 photo_from: world-civics-snapshots/extra-depth-2
+sources: 2020 amendments to the Constitution of Russia, Wikipedia => https://en.wikipedia.org/wiki/2020_amendments_to_the_Constitution_of_Russia ;; Institutions of the European Union, Wikipedia => https://en.wikipedia.org/wiki/Institutions_of_the_European_Union ;; President of South Africa, Wikipedia => https://en.wikipedia.org/wiki/President_of_South_Africa ;; NATO, Wikipedia => https://en.wikipedia.org/wiki/NATO
 ---
 
 ## Why it matters
 
-In this lesson: Russia, Japan, Brazil, Mexico, South Africa, Australia, EU institutions and NATO.
+In this lesson: the systems of Russia, Japan, Brazil, Mexico, South Africa and Australia, plus the institutions of the EU and NATO.
+
+Labels like "federal republic" can describe both a vigorous democracy and a system where one man has ruled for a quarter-century. Comparing these cases teaches you to look past the label to how power is actually held and limited.
 
 ## The basic idea
 
-What is Russia's system? A federation with a strong presidency.
+**Russia** is formally a federal semi-presidential republic, but power is concentrated in the presidency, and elections are tightly managed. **Japan** is a parliamentary constitutional monarchy with the emperor as a symbol and the prime minister governing through the Diet. **Brazil** and **Mexico** are both federal presidential republics: Brazil's presidents may serve two consecutive four-year terms, while Mexico's serve one six-year term with no re-election. **South Africa** is an unusual hybrid: its head of state and government is called the president, but he is elected by the National Assembly, as a prime minister would be, and can be removed by a vote of no confidence. **Australia** is a federal parliamentary constitutional monarchy, like Canada, but with an elected Senate and compulsory voting.
 
-What is Japan's system? A parliamentary constitutional monarchy with an emperor as symbol.
-
-What is Brazil's system? A federal presidential republic.
-
-What is Mexico's system? A federal presidential republic.
-
-What is South Africa's system? A parliamentary republic.
-
-What is Australia's system? A federal parliamentary constitutional monarchy.
-
-What does the European Commission do? Proposes laws and enforces EU rules.
-
-What is NATO? A transatlantic military alliance founded in 1949.
+The **European Union** has its own institutions. The **European Commission** proposes laws and enforces EU rules. The directly elected **European Parliament** and the **Council of the EU**, made up of national ministers, pass laws together. The **European Council**, the heads of government, sets overall direction. **NATO**, founded in 1949, is a military alliance of 32 countries, not a government: decisions are taken by consensus among members.
 
 ## How it works
 
-Russia: Power is concentrated.
-
-Japan: The Diet is the legislature.
-
-Brazil: It has many states.
-
-Mexico: It has 31 states and a federal district.
-
-South Africa: The president is chosen by parliament.
-
-Australia: The Governor-General represents the Crown.
-
-EU institutions: The Parliament and Council adopt them.
-
-NATO: Article 5 covers collective defence.
+Example: Russia's 2020 term "reset". Russia's constitution limited a president to two consecutive terms, which is why Vladimir Putin, president from 2000 to 2008, served as prime minister from 2008 to 2012 before returning. In 2020, constitutional amendments approved in a nationwide vote changed the limit to two terms in total, but set Putin's previous terms back to zero. That allowed him to run in 2024 and, if he chooses, in 2030. A six-year term starting in 2030 would end in 2036, when Putin, born in 1952, would be 2036 − 1952 = 84 years old. By then he would have held one of the two top jobs without a break since 1999, about 37 years.
 
 ## Watch out for
 
-Russia: Calling it parliamentary.
-
-Japan: Calling the emperor ruler.
-
-Brazil: Calling it parliamentary.
-
-Mexico: Calling it parliamentary.
-
-South Africa: Calling it directly elected.
-
-Australia: Calling it republic.
-
-EU institutions: Saying it passes laws alone.
-
-NATO: Calling it the UN.
+Formal titles can mislead. South Africa's "president" is chosen like a prime minister and answers to parliament. Russia's constitution sets term limits, but they were rewritten for the person in office. Always ask who chooses the leader and who can remove them.
 
 ## Questions
 
 Type: short
-Q: What is Russia's system?
-A: A federation with a strong presidency.
-Choices: A parliamentary constitutional monarchy. ; The UN health agency.
-Why: Power is concentrated. Calling it parliamentary.
-
-Type: recall
-Q: What is Japan's system?
-A: A parliamentary constitutional monarchy with an emperor as symbol.
-Choices: A forum of major economies including emerging ones. ; A regional group of Southeast Asian nations.
-Why: The Diet is the legislature. Calling the emperor ruler.
+Q: Who elects South Africa's president?
+A: The National Assembly
+Also: parliament ; National Assembly
+Choices: Voters directly ; The provincial premiers ; The Constitutional Court
+Why: The president can also be removed by a no-confidence vote, like a prime minister.
 
 Type: short
-Q: What is Brazil's system?
-A: A federal presidential republic.
-Choices: A parliamentary constitutional monarchy. ; A federation with a strong presidency.
-Why: It has many states. Calling it parliamentary.
+Q: Which EU institution proposes new laws?
+A: The European Commission
+Also: Commission
+Choices: The European Parliament ; The European Council ; The European Central Bank
+Why: The Parliament and the Council of the EU then amend and pass them.
 
 Type: short
-Q: What is Mexico's system?
-A: A federal presidential republic.
-Choices: The Chancellor. ; Funds development projects and reduces poverty.
-Why: It has 31 states and a federal district. Calling it parliamentary.
+Q: Which EU body is made up of national heads of government and sets overall direction?
+A: The European Council
+Also: European Council
+Choices: The Council of Europe ; The European Commission ; The Court of Justice
+Why: Don't confuse it with the Council of the EU, which is made up of ministers.
 
 Type: short
-Q: What is South Africa's system?
-A: A parliamentary republic.
-Choices: A semi-presidential republic. ; Settles disputes between states.
-Why: The president is chosen by parliament. Calling it directly elected.
+Q: What did Russia's 2020 constitutional amendments do for Vladimir Putin?
+A: Reset his previous presidential terms to zero
+Also: reset his terms ; let him run again in 2024 and 2030
+Choices: Made him president for life automatically ; Abolished the presidency ; Banned him from running again
+Why: The new two-term limit did not count his earlier terms.
 
 Type: short
-Q: What is Australia's system?
-A: A federal parliamentary constitutional monarchy.
-Choices: The UN health agency. ; A federation with a strong presidency.
-Why: The Governor-General represents the Crown. Calling it republic.
+Q: How old would Putin be at the end of a term finishing in 2036?
+A: 84
+Choices: 74 ; 80 ; 90
+Why: He was born in 1952: 2036 − 1952 = 84.
 
 Type: short
-Q: What does the European Commission do?
-A: Proposes laws and enforces EU rules.
-Choices: The UN health agency. ; A semi-presidential republic.
-Why: The Parliament and Council adopt them. Saying it passes laws alone.
-
-Type: recall
-Q: What is NATO?
-A: A transatlantic military alliance founded in 1949.
-Choices: It is a presidential republic with separated powers. ; Prosecutes individuals for genocide and war crimes.
-Why: Article 5 covers collective defence. Calling it the UN.
+Q: How does NATO make decisions?
+A: By consensus among members
+Also: consensus ; unanimously
+Choices: By majority vote of members ; By the US president alone ; By the UN Security Council
+Why: Every member must agree, which gives even small allies a voice.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Russia, Japan, Brazil, Mexico).
-Model: What is Russia's system? A federation with a strong presidency. What is Japan's system? A parliamentary constitutional monarchy with an emperor as symbol. What is Brazil's system? A federal presidential republic.
-
-Type: explain
-Q: Compare Russia and Japan. What is each one, and what is the key difference between them?
-Model: What is Russia's system? A federation with a strong presidency. What is Japan's system? A parliamentary constitutional monarchy with an emperor as symbol.
-
-Type: explain
-Q: Compare Brazil and Mexico. What is each one, and what is the key difference between them?
-Model: What is Brazil's system? A federal presidential republic. What is Mexico's system? A federal presidential republic.
+Q: Why is South Africa's head of government called a president but chosen like a prime minister?
+Model: Under South Africa's 1996 constitution, the president is both head of state and head of government, but is elected by the National Assembly from among its members rather than by voters directly. Because the president depends on the Assembly's support and can be removed by a no-confidence vote, the office works like a parliamentary prime minister with a presidential title.
+Why: Titles describe tradition; selection rules describe power.

@@ -1,74 +1,84 @@
 ---
 id: best-picture-winners-1
-title: Wings, Gone with the Wind and Casablanca
+title: Best Picture winners, from Wings to Annie Hall
 unit: best-picture-winners
 visuals: cmap:Wings ; Gone with the Wind ; Casablanca ; Ben-Hur ; The Sound of Music ; The Godfather ; The Godfather Part II ; Annie Hall | map:Morocco ; Austria | links
+sources: Academy Award for Best Picture, Wikipedia => https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture ;; Wings (1927 film), Wikipedia => https://en.wikipedia.org/wiki/Wings_(1927_film) ;; Ben-Hur (1959 film), Wikipedia => https://en.wikipedia.org/wiki/Ben-Hur_(1959_film) ;; The Godfather Part II, Wikipedia => https://en.wikipedia.org/wiki/The_Godfather_Part_II
 ---
 
 ## Why it matters
 
 In this lesson: Wings, Gone with the Wind, Casablanca, Ben-Hur, The Sound of Music, The Godfather, The Godfather Part II and Annie Hall.
 
+The Academy Award for Best Picture is the most famous prize in film. Knowing a few winners from each era gives you a map of what Hollywood valued, from silent war epics to musicals to personal comedies.
+
 ## The basic idea
 
-Wings: Two small-town rivals in love with the same woman become fighter pilots and friends in the First World War.
+- **Wings** won the first top prize, at the first Academy Awards ceremony in May 1929, for films of 1927 and 1928. It was a silent First World War film about fighter pilots.
+- **Gone with the Wind** (1939) won Best Picture and seven other competitive Oscars.
+- **Casablanca** (1942) won at the March 1944 ceremony, because of how release dates were counted then.
+- **Ben-Hur** (1959), a Roman-era epic with a famous chariot race, won **11 Oscars**, a record later tied by Titanic and The Lord of the Rings: The Return of the King.
+- **The Sound of Music** (1965), starring Julie Andrews, was a musical set in Austria and one of the biggest hits of the 1960s.
+- **The Godfather** (1972) and **The Godfather Part II** (1974), by Francis Ford Coppola, both won. Part II was the first sequel to win Best Picture.
+- **Annie Hall** (1977), Woody Allen's romantic comedy, won over Star Wars.
 
-Gone with the Wind: Headstrong Scarlett O'Hara fights to save her Georgia plantation through the Civil War and Reconstruction while circling a stormy romance with Rhett Butler.
+## How it works
 
-Casablanca: In wartime Morocco, cynical nightclub owner Rick must decide whether to help his lost love Ilsa and her Resistance-leader husband escape the Nazis.
+Members of the Academy of Motion Picture Arts and Sciences vote. Since 2009 Best Picture has used a "preferential" ballot: voters rank the nominees, and the film with the fewest first choices is dropped and its votes passed to the next choice, until one film has more than half. A film liked by many people can beat one loved by some and disliked by others.
 
-Ben-Hur: Jewish prince Judah Ben-Hur is betrayed into slavery by his Roman friend Messala and seeks revenge, culminating in a famous chariot race.
+Example: Count the Godfather wins. The Godfather won Best Picture at the 1973 ceremony and The Godfather Part II at the 1975 ceremony. Marlon Brando won Best Actor as Vito Corleone in the first film, and Robert De Niro won Best Supporting Actor playing the younger Vito in Part II. That makes Vito Corleone the first character for whom two different actors won Oscars. The Godfather Part III (1990) was nominated but did not win, so the series went 2 for 3.
 
-## More to know
+## Watch out for
 
-The Sound of Music: A free-spirited novice nun becomes governess to a naval captain's seven children in Austria as the Nazis take over.
-
-The Godfather: The aging head of the Corleone crime family is shot, and his reluctant youngest son Michael is drawn in and becomes a ruthless new Don.
-
-The Godfather Part II: Michael Corleone tightens his grip on the family empire while flashbacks show young Vito's rise in 1900s New York.
-
-Annie Hall: A neurotic New York comedian looks back on his up-and-down relationship with the charming, offbeat Annie Hall.
+Ceremony year and film year are different. The ceremony honours films from the year before, so Annie Hall (1977) won at the 1978 ceremony. When you see "won in 1978", check whether it means the ceremony or the film.
 
 ## Questions
 
 Type: short
-Q: Two small-town rivals in love with the same woman become fighter pilots and friends in the First World War. Which best picture winner is this?
+Q: Which film won the first Academy Award for the top picture?
 A: Wings
-Choices: Gone with the Wind ; Ben-Hur
+Also: Wings (1927)
+Choices: Sunrise ; The Jazz Singer ; All Quiet on the Western Front
+Why: It won at the first ceremony in 1929.
 
 Type: short
-Q: Headstrong Scarlett O'Hara fights to save her Georgia plantation through the Civil War and Reconstruction while circling a stormy romance with Rhett Butler. Which best picture winner is this?
-A: Gone with the Wind
-Choices: The Hurt Locker ; Birdman
+Q: How many Oscars did Ben-Hur win?
+A: 11
+Also: eleven
+Choices: 8 ; 9 ; 14
+Why: Titanic and The Return of the King later tied that record.
 
 Type: short
-Q: In wartime Morocco, cynical nightclub owner Rick must decide whether to help his lost love Ilsa and her Resistance-leader husband escape the Nazis. Which best picture winner is this?
-A: Casablanca
-Choices: Annie Hall ; Green Book
-
-Type: short
-Q: A free-spirited novice nun becomes governess to a naval captain's seven children in Austria as the Nazis take over. Which best picture winner is this?
-A: The Sound of Music
-Choices: The Godfather Part II ; Slumdog Millionaire
-
-Type: short
-Q: The aging head of the Corleone crime family is shot, and his reluctant youngest son Michael is drawn in and becomes a ruthless new Don. Which best picture winner is this?
-A: The Godfather
-Choices: Argo ; Moonlight
-
-Type: short
-Q: Michael Corleone tightens his grip on the family empire while flashbacks show young Vito's rise in 1900s New York. Which best picture winner is this?
+Q: Which was the first sequel to win Best Picture?
 A: The Godfather Part II
-Choices: Anora ; One Battle After Another
+Also: Godfather Part II ; Godfather II
+Choices: The Return of the King ; The French Connection II ; Rocky II
+Why: It won for 1974, two years after The Godfather.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Wings, Gone with the Wind, Casablanca, Ben-Hur).
-Model: Wings: Two small-town rivals in love with the same woman become fighter pilots and friends in the First World War. Gone with the Wind: Headstrong Scarlett O'Hara fights to save her Georgia plantation through the Civil War and Reconstruction while circling a stormy romance with Rhett Butler. Casablanca: In wartime Morocco, cynical nightclub owner Rick must decide whether to help his lost love Ilsa and her Resistance-leader husband escape the Nazis.
+Type: short
+Q: In which country is The Sound of Music set?
+A: Austria
+Also: Austria (Salzburg)
+Choices: Switzerland ; Germany ; Italy
+Why: It follows the von Trapp family in Salzburg.
 
-Type: explain
-Q: Compare Wings and Gone with the Wind. What is each one, and what is the key difference between them?
-Model: Wings: Two small-town rivals in love with the same woman become fighter pilots and friends in the First World War. Gone with the Wind: Headstrong Scarlett O'Hara fights to save her Georgia plantation through the Civil War and Reconstruction while circling a stormy romance with Rhett Butler.
+Type: short
+Q: Which famous film did Annie Hall beat for Best Picture?
+A: Star Wars
+Also: Star Wars (1977)
+Choices: Jaws ; E.T. ; Close Encounters of the Third Kind
+Why: Both were 1977 films; Close Encounters was not a Best Picture nominee.
 
-Type: explain
-Q: Compare Casablanca and Ben-Hur. What is each one, and what is the key difference between them?
-Model: Casablanca: In wartime Morocco, cynical nightclub owner Rick must decide whether to help his lost love Ilsa and her Resistance-leader husband escape the Nazis. Ben-Hur: Jewish prince Judah Ben-Hur is betrayed into slavery by his Roman friend Messala and seeks revenge, culminating in a famous chariot race.
+Type: short
+Q: Which two actors won Oscars for playing Vito Corleone?
+A: Marlon Brando and Robert De Niro
+Also: Brando and De Niro
+Choices: Al Pacino and James Caan ; Marlon Brando and Al Pacino ; Robert De Niro and Robert Duvall
+Why: Brando played the older Vito; De Niro played him young.
+
+Type: short
+Q: At which ceremony did Annie Hall (1977) win?
+A: The 1978 ceremony
+Also: 1978
+Choices: The 1977 ceremony ; The 1979 ceremony ; The 1980 ceremony
+Why: The ceremony honours films from the previous year.

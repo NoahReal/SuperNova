@@ -1,118 +1,87 @@
 ---
 id: core-ideas-ii-2
-title: Contract formation, Offer vs invitation and Acceptance
+title: Forming a contract: invitations, the postal rule, capacity, misrepresentation and terms
 unit: core-ideas-ii
 visuals: cmap:Contract formation ; Offer vs invitation ; Acceptance ; Consideration ; Capacity ; Misrepresentation ; Terms | links
 builds_on: core-ideas-ii-1
 photo_from: pre-course-business-law/core-ideas-ii-2
+sources: Adams v Lindsell, Wikipedia => https://en.wikipedia.org/wiki/Adams_v_Lindsell ;; Posting rule, Wikipedia => https://en.wikipedia.org/wiki/Posting_rule ;; Misrepresentation, Wikipedia => https://en.wikipedia.org/wiki/Misrepresentation ;; Capacity (law), Wikipedia => https://en.wikipedia.org/wiki/Capacity_(law)
 ---
 
 ## Why it matters
 
-In this lesson: Contract formation, Offer vs invitation, Acceptance, Consideration, Capacity, Misrepresentation and Terms.
+In this lesson: contract formation, offer versus invitation, acceptance, consideration, capacity, misrepresentation, and conditions versus warranties.
 
-Missing any element can defeat the contract. The customer makes the offer at checkout.
+Whether a contract exists, and what you can do if you were misled into it, are the questions behind most contract disputes. These rules decide when a deal starts, who can make one and how serious a broken promise has to be before you can walk away.
 
 ## The basic idea
 
-What are the essentials of a valid contract? Offer, acceptance, consideration, intention to create legal relations and capacity.
+A contract needs the right ingredients in the right order, made by people able to agree.
 
-What is an invitation to treat? An invitation to make offers, such as a store display or advertisement, not an offer itself.
+The essentials are **offer**, **acceptance**, **consideration** (something of value from each side), **intention to create legal relations** and **capacity**. A store display or ad is usually an **invitation to treat**: the customer makes the offer at checkout. Acceptance usually takes effect when the offeror receives it, but under the **postal rule**, an acceptance sent by mail takes effect when it is posted. That rule does not apply to instant communication like phone calls, and courts generally do not apply it to email. Past consideration, something done before the promise was made, does not count.
 
-When does acceptance generally take effect by mail? When it is posted, under the postal rule, though instantaneous communication differs.
-
-What is consideration? Something of value exchanged by each party.
-
-Who may lack capacity to contract? Minors, those with serious mental incapacity and intoxicated persons.
-
-What is the remedy for misrepresentation? The innocent party may rescind the contract and sometimes claim damages.
-
-What is the difference between a condition and a warranty? A condition goes to the root of the contract; a warranty is a lesser term.
+People who may lack **capacity** include minors, people with serious mental incapacity and people so intoxicated they cannot understand the deal; contracts with them may be voidable. A **misrepresentation** is a false statement of fact that induces a contract; the innocent party may rescind, or undo, the contract and sometimes claim damages. Terms differ in weight: a **condition** goes to the root of the contract, so breaching it allows termination, while a **warranty** is a lesser term whose breach only allows damages.
 
 ## How it works
 
-Contract formation: Missing any element can defeat the contract.
-
-Offer vs invitation: The customer makes the offer at checkout.
-
-Acceptance: Timing decides whether the contract exists.
-
-Consideration: Without it a promise is generally unenforceable.
-
-Capacity: Contracts with them may be voidable.
-
-Misrepresentation: It protects people misled into a deal.
-
-Terms: Breaching a condition allows termination.
+Example: Adams v Lindsell (1818). On September 2, 1818, wool dealers Lindsell wrote to Adams offering to sell wool, asking for a reply by post. They addressed the letter wrongly, so it reached Adams late, on the evening of September 5. Adams posted an acceptance that same evening, and it arrived on September 9. Lindsell had expected an answer by the 7th and sold the wool to someone else on the 8th. The court held the contract was formed when Adams posted his acceptance on the 5th, so Lindsell was liable. The offeror chose the post and bore the risk of delay.
 
 ## Watch out for
 
-Contract formation: Forgetting consideration.
-
-Offer vs invitation: Treating an ad as binding in all cases.
-
-Acceptance: Applying the postal rule to email.
-
-Consideration: Counting past consideration.
-
-Capacity: Assuming such contracts are always void.
-
-Misrepresentation: Treating sales puffery as misrepresentation.
-
-Terms: Calling every term a condition.
+Don't apply the postal rule to email or text messages. Courts treat those as close to instant, so acceptance generally takes effect when it reaches the offeror. The postal rule is a narrow exception for slow mail where post is a reasonable method of reply.
 
 ## Questions
 
-Type: recall
-Q: What are the essentials of a valid contract?
-A: Offer, acceptance, consideration, intention to create legal relations and capacity.
-Choices: Give reasonable notice before or at contract formation and have the clause cover the loss. ; The innocent party may rescind the contract and sometimes claim damages.
-Why: Missing any element can defeat the contract. Forgetting consideration.
-
-Type: recall
+Type: short
 Q: What is an invitation to treat?
-A: An invitation to make offers, such as a store display or advertisement, not an offer itself.
-Choices: Joint and several, so each can be personally liable for the firm's debts. ; Shareholders lose at most what they invested, the corporation is a separate legal person.
-Why: The customer makes the offer at checkout. Treating an ad as binding in all cases.
+A: An invitation to make offers, such as a store display
+Also: an invitation to bargain
+Choices: A binding offer to everyone ; An acceptance by conduct ; A signed contract
+Why: The customer makes the offer at checkout.
 
-Type: recall
-Q: When does acceptance generally take effect by mail?
-A: When it is posted, under the postal rule, though instantaneous communication differs.
-Choices: An employer is liable for torts employees commit in the course of employment. ; Courts follow earlier decisions from higher courts in the same jurisdiction.
-Why: Timing decides whether the contract exists. Applying the postal rule to email.
+Type: short
+Q: Under the postal rule, when does a mailed acceptance take effect?
+A: When it is posted
+Also: when mailed ; on posting
+Choices: When it is received ; When it is read ; When the goods are delivered
+Why: The offeror who invites a reply by post bears the risk of delay.
 
-Type: recall
-Q: What is consideration?
-A: Something of value exchanged by each party.
-Choices: Joint and several, so each can be personally liable for the firm's debts. ; Public law governs the state and individuals (criminal, constitutional), private law governs relations among individuals.
-Why: Without it a promise is generally unenforceable. Counting past consideration.
+Type: short
+Q: When did Adams post his acceptance?
+A: The evening of September 5, 1818
+Also: September 5 ; the evening he received the offer
+Choices: September 2 ; September 8 ; September 9
+Why: The contract was formed then, before Lindsell sold the wool.
 
-Type: recall
+Type: short
+Q: Why doesn't past consideration count?
+A: It was given before the promise, so it wasn't part of a bargain
+Also: not exchanged for the promise
+Choices: It is too small ; It must be in cash ; It was given by a minor
+Why: Consideration must be given in exchange for the promise.
+
+Type: short
 Q: Who may lack capacity to contract?
-A: Minors, those with serious mental incapacity and intoxicated persons.
-Choices: To place the innocent party in the position they would have been in had the contract been performed. ; An employer is liable for torts employees commit in the course of employment.
-Why: Contracts with them may be voidable. Assuming such contracts are always void.
+A: Minors
+Also: minors, people with serious mental incapacity and intoxicated persons
+Choices: Retired people ; Foreign citizens ; Small-business owners
+Why: Contracts with them may be voidable.
 
-Type: recall
-Q: What is the remedy for misrepresentation?
-A: The innocent party may rescind the contract and sometimes claim damages.
-Choices: Offer, acceptance, consideration, intention to create legal relations and capacity. ; The injured party must take reasonable steps to limit losses.
-Why: It protects people misled into a deal. Treating sales puffery as misrepresentation.
+Type: short
+Q: What is the main remedy for misrepresentation?
+A: Rescission, undoing the contract
+Also: rescind the contract ; rescission
+Choices: Jail for the other party ; Specific performance only ; A fine paid to the court
+Why: Damages may also be available, depending on the type.
 
-Type: recall
-Q: What is the difference between a condition and a warranty?
-A: A condition goes to the root of the contract, a warranty is a lesser term.
-Choices: Public law governs the state and individuals (criminal, constitutional), private law governs relations among individuals. ; Duty of care, breach of the standard, causation and damage.
-Why: Breaching a condition allows termination. Calling every term a condition.
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Contract formation, Offer vs invitation, Acceptance, Consideration).
-Model: What are the essentials of a valid contract? Offer, acceptance, consideration, intention to create legal relations and capacity. What is an invitation to treat? An invitation to make offers, such as a store display or advertisement, not an offer itself. When does acceptance generally take effect by mail? When it is posted, under the postal rule, though instantaneous communication differs.
-
-Type: explain
-Q: Compare Contract formation and Offer vs invitation. What is each one, and what is the key difference between them?
-Model: What are the essentials of a valid contract? Offer, acceptance, consideration, intention to create legal relations and capacity. What is an invitation to treat? An invitation to make offers, such as a store display or advertisement, not an offer itself.
+Type: short
+Q: What can you do if the other party breaches a condition?
+A: Terminate the contract and claim damages
+Also: terminate ; end the contract
+Choices: Only claim damages ; Nothing ; Only ask for an apology
+Why: Breach of a warranty allows damages only.
 
 Type: explain
-Q: Compare Acceptance and Consideration. What is each one, and what is the key difference between them?
-Model: When does acceptance generally take effect by mail? When it is posted, under the postal rule, though instantaneous communication differs. What is consideration? Something of value exchanged by each party.
+Q: Why should the postal rule not apply to acceptances sent by email?
+Model: The postal rule exists because mail is slow and the offeror chose that method, so the risk of delay is placed on them. Email arrives almost instantly and the sender can usually tell if it failed, so courts treat it like instant communication, where acceptance takes effect when it is received.
+Why: The rule's reason does not fit instant messages.

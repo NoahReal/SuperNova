@@ -1,107 +1,92 @@
 ---
 id: countries-5
-title: Ethiopia, Fiji and Finland
+title: Countries E to G: Ethiopia to Guyana
 unit: countries
 visuals: cmap:Ethiopia ; Fiji ; Finland ; France ; Gabon ; Georgia ; Germany ; Ghana | map:Guinea-Bissau ; Guatemala ; Ethiopia ; Senegal ; Germany ; Finland ; Guyana ; Greece ; France ; Niger ; Ghana ; Gabon | links
 builds_on: countries-4
+sources: Berlin/Bonn Act, Wikipedia => https://en.wikipedia.org/wiki/Berlin/Bonn_Act ;; Capital of Germany, Wikipedia => https://en.wikipedia.org/wiki/Capital_of_Germany ;; Ethiopia, Wikipedia => https://en.wikipedia.org/wiki/Ethiopia ;; List of national capitals, Wikipedia => https://en.wikipedia.org/wiki/List_of_national_capitals
 ---
 
 ## Why it matters
 
 In this lesson: Ethiopia, Fiji, Finland, France, Gabon, Georgia, Germany, Ghana, Greece, Grenada, Guatemala, Guinea, Guinea-Bissau and Guyana.
 
+This group includes two of Europe's most powerful countries, the home of the African Union and three neighbouring West African states with almost identical names. Sorting them out is a classic geography skill.
+
 ## The basic idea
 
-Ethiopia: Never colonized (apart from a brief Italian occupation); Africa's second most populous country and home of coffee.
+- **Ethiopia**, capital **Addis Ababa**: one of only two African countries never colonized (with Liberia), apart from an Italian occupation from 1936 to 1941; Addis Ababa hosts the African Union.
+- **Fiji**, **Suva**: more than 300 islands in the South Pacific.
+- **Finland**, **Helsinki**: often called the land of a thousand lakes; it actually has about 188,000.
+- **France**, **Paris**: the largest country in the European Union by area.
+- **Gabon**, **Libreville**: on the Equator, mostly covered in rainforest.
+- **Georgia**, **Tbilisi**: in the Caucasus Mountains, with its own alphabet; not to be confused with the US state.
+- **Germany**, **Berlin**: the EU's most populous country.
+- **Ghana**, **Accra**: in 1957 the first sub-Saharan African colony to win independence.
+- **Greece**, **Athens**: birthplace of democracy and the Olympic Games.
+- **Grenada**, **St. George's**: the "Spice Isle," famous for nutmeg.
+- **Guatemala**, **Guatemala City**: the heartland of the ancient Maya, with ruins such as Tikal.
+- **Guinea**, **Conakry**: rich in bauxite, the ore used to make aluminium.
+- **Guinea-Bissau**, **Bissau**: a former Portuguese colony, south of Senegal.
+- **Guyana**, **Georgetown**: the only South American country with English as its official language.
 
-Fiji: Light blue with the Union Jack and a shield.
+## How it works
 
-Finland: "Land of a thousand lakes" (actually about 188,000) and the world's happiest country in many surveys.
+A capital can be decided by a single vote in parliament.
 
-France: Most visited country in the world; its overseas territories make it span 12 time zones.
+Example: When West and East Germany reunited in October 1990, the treaty named Berlin as the capital, but the government was still in Bonn, West Germany's capital since 1949. On June 20, 1991, the Bundestag debated for 12 hours and voted 338 to 320 to move parliament and most of the government to Berlin. The margin was 338 − 320 = 18 votes out of 658. The move was completed in 1999, and the Bundestag now meets in the renovated Reichstag building, topped by a glass dome. Bonn kept several ministries under a 1994 law.
 
-Gabon: Nearly 90% covered by rainforest.
+## Watch out for
 
-Georgia: Caucasus country often called the birthplace of wine.
-
-Germany: Most populous country entirely in Europe and its biggest economy.
-
-## More to know
-
-Ghana: First sub-Saharan colony to gain independence (1957); Lake Volta is one of the largest reservoirs.
-
-Greece: About 6,000 islands; birthplace of democracy and the Olympics.
-
-Grenada: Red border with yellow and green triangles and a nutmeg.
-
-Guatemala: Light blue, white and light blue stripes with a quetzal bird.
-
-Guinea: Source of the Niger, Senegal and Gambia rivers; major bauxite producer.
-
-Guinea-Bissau: Small West African country with the Bijagós island archipelago.
-
-Guyana: Only English-speaking country in South America, with a new oil boom.
+Three West African countries share the "Guinea" name. **Guinea** (capital Conakry) was a French colony. **Guinea-Bissau** (capital Bissau) was Portuguese. **Equatorial Guinea** (capital Ciudad de la Paz since 2026) was Spanish. A fourth, **Papua New Guinea**, is in the Pacific.
 
 ## Questions
 
 Type: short
-Q: Never colonized (apart from a brief Italian occupation), Africa's second most populous country and home of coffee. Which country is this?
-A: Ethiopia
-Choices: Egypt ; Gabon
+Q: Which city hosts the headquarters of the African Union?
+A: Addis Ababa
+Choices: Nairobi ; Cairo ; Accra
+Why: Addis Ababa is the capital of Ethiopia.
 
 Type: short
-Q: Light blue with the Union Jack and a shield. Which country is this?
-A: Fiji
-Choices: Argentina ; Greece
+Q: What is the capital of Georgia, the country in the Caucasus?
+A: Tbilisi
+Choices: Atlanta ; Yerevan ; Baku
+Why: Atlanta is the capital of the US state of Georgia.
 
 Type: short
-Q: "Land of a thousand lakes" (actually about 188,000) and the world's happiest country in many surveys. Which country is this?
-A: Finland
-Choices: Romania ; Eswatini
+Q: In 1991, by how many votes did the Bundestag choose Berlin over Bonn?
+A: 18
+Also: eighteen ; 338 to 320
+Choices: 2 ; 80 ; 180
+Why: The vote was 338 to 320 after a 12-hour debate.
 
 Type: short
-Q: Nearly 90% covered by rainforest. Which country is this?
-A: Gabon
-Choices: Bahamas ; Bhutan
+Q: What is the capital of Guinea?
+A: Conakry
+Choices: Bissau ; Freetown ; Monrovia
+Why: Bissau is the capital of Guinea-Bissau, a different country.
 
 Type: short
-Q: Caucasus country often called the birthplace of wine. Which country is this?
-A: Georgia
-Choices: Côte d'Ivoire (Ivory Coast) ; Saudi Arabia
-
-Type: short
-Q: First sub-Saharan colony to gain independence (1957), Lake Volta is one of the largest reservoirs. Which country is this?
+Q: Which was the first sub-Saharan African colony to gain independence, in 1957?
 A: Ghana
-Choices: Egypt ; Cyprus
+Choices: Nigeria ; Kenya ; Senegal
+Why: The Gold Coast became Ghana under Kwame Nkrumah.
 
 Type: short
-Q: About 6,000 islands, birthplace of democracy and the Olympics. Which country is this?
-A: Greece
-Choices: Kuwait ; Bahrain
+Q: Which South American country has English as its official language?
+A: Guyana
+Choices: Suriname ; Belize ; French Guiana
+Why: Guyana was British Guiana until 1966; Suriname speaks Dutch.
 
 Type: short
-Q: Red border with yellow and green triangles and a nutmeg. Which country is this?
+Q: Which island country is known as the "Spice Isle"?
 A: Grenada
-Choices: Paraguay ; Uruguay
+Choices: Jamaica ; Barbados ; Saint Lucia
+Why: Grenada is famous for nutmeg, which appears on its flag.
 
 Type: short
-Q: Source of the Niger, Senegal and Gambia rivers, major bauxite producer. Which country is this?
-A: Guinea
-Choices: Jordan ; Andorra
-
-Type: short
-Q: Small West African country with the Bijagós island archipelago. Which country is this?
-A: Guinea-Bissau
-Choices: Mexico ; Costa Rica
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ethiopia, Fiji, Finland, France).
-Model: Ethiopia: Never colonized (apart from a brief Italian occupation), Africa's second most populous country and home of coffee. Fiji: Light blue with the Union Jack and a shield. Finland: "Land of a thousand lakes" (actually about 188,000) and the world's happiest country in many surveys.
-
-Type: explain
-Q: Compare Ethiopia and Fiji. What is each one, and what is the key difference between them?
-Model: Ethiopia: Never colonized (apart from a brief Italian occupation), Africa's second most populous country and home of coffee. Fiji: Light blue with the Union Jack and a shield.
-
-Type: explain
-Q: Compare Finland and France. What is each one, and what is the key difference between them?
-Model: Finland: "Land of a thousand lakes" (actually about 188,000) and the world's happiest country in many surveys. France: Most visited country in the world, its overseas territories make it span 12 time zones.
+Q: What is the capital of Fiji?
+A: Suva
+Choices: Apia ; Nuku'alofa ; Port Vila
+Why: Suva is on Viti Levu, Fiji's largest island.

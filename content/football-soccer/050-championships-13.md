@@ -1,140 +1,84 @@
 ---
 id: championships-13
-title: Ballon d'Or (men) 1965, 1966 and 1967
+title: Ballon d'Or winners, 1965 to 1992
 unit: championships
 visuals: cmap:Ballon d'Or (men) 1965 ; Ballon d'Or (men) 1966 ; Ballon d'Or (men) 1967 ; Ballon d'Or (men) 1968 ; Ballon d'Or (men) 1969 ; Ballon d'Or (men) 1970 ; Ballon d'Or (men) 1971 ; Ballon d'Or (men) 1972 | map:Netherlands ; Portugal ; Hungary ; Denmark ; France ; Italy | links
 builds_on: championships-12
+sources: Ballon d'Or, Wikipedia => https://en.wikipedia.org/wiki/Ballon_d%27Or ;; Michel Platini, Wikipedia => https://en.wikipedia.org/wiki/Michel_Platini ;; Marco van Basten, Wikipedia => https://en.wikipedia.org/wiki/Marco_van_Basten ;; Igor Belanov, Wikipedia => https://en.wikipedia.org/wiki/Igor_Belanov
 ---
 
 ## Why it matters
 
-In this lesson: Ballon d'Or (men) 1965, Ballon d'Or (men) 1966, Ballon d'Or (men) 1967, Ballon d'Or (men) 1968, Ballon d'Or (men) 1969, Ballon d'Or (men) 1970, Ballon d'Or (men) 1971, Ballon d'Or (men) 1972, Ballon d'Or (men) 1973, Ballon d'Or (men) 1974, Ballon d'Or (men) 1975, Ballon d'Or (men) 1976, Ballon d'Or (men) 1977, Ballon d'Or (men) 1978, Ballon d'Or (men) 1979, Ballon d'Or (men) 1980, Ballon d'Or (men) 1981, Ballon d'Or (men) 1982, Ballon d'Or (men) 1983, Ballon d'Or (men) 1984, Ballon d'Or (men) 1985, Ballon d'Or (men) 1986, Ballon d'Or (men) 1987, Ballon d'Or (men) 1988, Ballon d'Or (men) 1989, Ballon d'Or (men) 1990, Ballon d'Or (men) 1991 and Ballon d'Or (men) 1992.
+In this lesson: the Ballon d'Or from 1965 to 1992, the three-time winners Cruyff, Platini and van Basten, the German and Dutch dominance, and the surprise winners from Eastern Europe and Scandinavia.
+
+The Ballon d'Or list is a quick map of who ruled European football in each era. In these 28 years it went to Benfica's Eusébio, Manchester United's 1968 stars, the Total Football Dutch, the great German teams and AC Milan's Dutch trio.
 
 ## The basic idea
 
-Ballon d'Or (men) 1965: Eusébio (Portugal).
+The award was still only for European players, and the winners track Europe's best teams. **Eusébio** of Portugal won in 1965, **Bobby Charlton** in 1966 after England's World Cup, Hungary's Flórián Albert in 1967, **George Best** in 1968 after Manchester United's European Cup, and Italy's Gianni Rivera in 1969.
 
-Ballon d'Or (men) 1966: Bobby Charlton (England).
+The 1970s belonged to the Dutch and Germans. Gerd Müller won in 1970, **Johan Cruyff** in 1971, 1973 and 1974, and **Franz Beckenbauer** in 1972 and 1976. Oleg Blokhin of the Soviet Union won in 1975, Denmark's Allan Simonsen in 1977, and **Kevin Keegan**, playing for Hamburg, in 1978 and 1979. Karl-Heinz Rummenigge won in 1980 and 1981, and Paolo Rossi in 1982 after his six goals won Italy the World Cup.
 
-Ballon d'Or (men) 1967: Flórián Albert (Hungary).
+## How it works
 
-Ballon d'Or (men) 1968: George Best (Northern Ireland).
+Three players won the award three times in this period. **Michel Platini** won three in a row, 1983 to 1985, while starring for Juventus. **Marco van Basten** won in 1988, 1989 and 1992 at AC Milan, with his Dutch teammate Ruud Gullit winning in 1987. Lothar Matthäus won in 1990 after captaining West Germany to the World Cup, and Jean-Pierre Papin of Marseille in 1991.
 
-Ballon d'Or (men) 1969: Gianni Rivera (Italy).
+Example: Counting by country shows the balance of power. The Netherlands had seven winners from 1971 to 1992: Cruyff three, Gullit one and van Basten three, so 3 + 1 + 3 = 7. West Germany had six: Müller one, Beckenbauer two, Rummenigge two and Matthäus one, so 1 + 2 + 2 + 1 = 6. Together the two countries won 13 of the 22 awards in those years.
 
-Ballon d'Or (men) 1970: Gerd Müller (West Germany).
+## Watch out for
 
-Who was the winner of Ballon d'Or (men) 1971? Johan Cruyff (Netherlands).
-
-Who was the winner of Ballon d'Or (men) 1972? Franz Beckenbauer (West Germany).
-
-Who was the winner of Ballon d'Or (men) 1973? Johan Cruyff (Netherlands).
-
-Who was the winner of Ballon d'Or (men) 1974? Johan Cruyff (Netherlands).
-
-Ballon d'Or (men) 1975: Oleg Blokhin (Soviet Union).
-
-Who was the winner of Ballon d'Or (men) 1976? Franz Beckenbauer (West Germany).
-
-Ballon d'Or (men) 1977: Allan Simonsen (Denmark).
-
-Who was the winner of Ballon d'Or (men) 1978? Kevin Keegan (England).
-
-## More to know
-
-Who was the winner of Ballon d'Or (men) 1979? Kevin Keegan (England).
-
-Who was the winner of Ballon d'Or (men) 1980? Karl-Heinz Rummenigge (West Germany).
-
-Who was the winner of Ballon d'Or (men) 1981? Karl-Heinz Rummenigge (West Germany).
-
-Ballon d'Or (men) 1982: Paolo Rossi (Italy).
-
-Who was the winner of Ballon d'Or (men) 1983? Michel Platini (France).
-
-Who was the winner of Ballon d'Or (men) 1984? Michel Platini (France).
-
-Who was the winner of Ballon d'Or (men) 1985? Michel Platini (France).
-
-Ballon d'Or (men) 1986: Igor Belanov (Soviet Union).
-
-Ballon d'Or (men) 1987: Ruud Gullit (Netherlands).
-
-Who was the winner of Ballon d'Or (men) 1988? Marco van Basten (Netherlands).
-
-Who was the winner of Ballon d'Or (men) 1989? Marco van Basten (Netherlands).
-
-Ballon d'Or (men) 1990: Lothar Matthäus (West Germany).
-
-Ballon d'Or (men) 1991: Jean-Pierre Papin (France).
-
-Who was the winner of Ballon d'Or (men) 1992? Marco van Basten (Netherlands).
+Some winners came from outside the big clubs. Igor Belanov won in 1986 while playing for Dynamo Kyiv in the Soviet league, and Allan Simonsen in 1977 for Borussia Mönchengladbach. Do not assume every winner played for Real Madrid, Barcelona or a Milan club.
 
 ## Questions
 
 Type: short
-Q: Eusébio (Portugal). Which championship is this?
-A: Ballon d'Or (men) 1965
-Choices: Michel Platini (France) ; MLS Cup 2021
+Q: Who won the Ballon d'Or in 1968, the year of Manchester United's first European Cup?
+A: George Best
+Also: Best
+Choices: Bobby Charlton ; Denis Law ; Eusébio
+Why: Charlton had won it in 1966.
 
 Type: short
-Q: Flórián Albert (Hungary). Which championship is this?
-A: Ballon d'Or (men) 1967
-Choices: Bundesliga (Germany) 2006-07 ; Arsenal
+Q: How many Ballon d'Ors did Johan Cruyff win?
+A: Three
+Also: 3
+Choices: Two ; Four ; One
+Why: He won in 1971, 1973 and 1974.
 
 Type: short
-Q: Gerd Müller (West Germany). Which championship is this?
-A: Ballon d'Or (men) 1970
-Choices: Copa América 2001 ; Ballon d'Or (men) 1975
+Q: Which player won three Ballon d'Ors in a row from 1983 to 1985?
+A: Michel Platini
+Also: Platini
+Choices: Marco van Basten ; Karl-Heinz Rummenigge ; Diego Maradona
+Why: He was then starring for Juventus.
 
 Type: short
-Q: Who was the winner of Ballon d'Or (men) 1973?
-A: Johan Cruyff (Netherlands)
-Choices: Bayern Munich ; Argentina
+Q: For which club was Kevin Keegan playing when he won the Ballon d'Or in 1978 and 1979?
+A: Hamburger SV
+Also: Hamburg ; HSV
+Choices: Liverpool ; Southampton ; Newcastle United
+Why: He had moved from Liverpool to Hamburg in 1977.
 
 Type: short
-Q: Who was the winner of Ballon d'Or (men) 1976?
-A: Franz Beckenbauer (West Germany)
-Choices: FIFA World Cup 1954 ; FIFA Women's World Cup 1995
+Q: Who won the 1986 Ballon d'Or while playing for Dynamo Kyiv?
+A: Igor Belanov
+Also: Belanov
+Choices: Oleg Blokhin ; Rinat Dasayev ; Oleg Protasov
+Why: Dynamo Kyiv won the Cup Winners' Cup that year.
 
 Type: short
-Q: Who was the winner of Ballon d'Or (men) 1979?
-A: Kevin Keegan (England)
-Choices: Paris Saint-Germain ; FIFA Women's World Cup 2023
-
-Type: short
-Q: Who was the winner of Ballon d'Or (men) 1981?
-A: Karl-Heinz Rummenigge (West Germany)
-Choices: UEFA European Championship (Euros) 1968 ; Sevilla
-
-Type: short
-Q: Who was the winner of Ballon d'Or (men) 1984?
-A: Michel Platini (France)
-Choices: UEFA Europa League 2023 ; Flamengo
-
-Type: short
-Q: Ruud Gullit (Netherlands). Which championship is this?
-A: Ballon d'Or (men) 1987
-Choices: UEFA European Championship (Euros) 2008 ; Ballon d'Or Féminin (women) 2018
-
-Type: short
-Q: Lothar Matthäus (West Germany). Which championship is this?
-A: Ballon d'Or (men) 1990
-Choices: Bundesliga (Germany) 2008-09 ; Italy
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ballon d'Or (men) 1965, Ballon d'Or (men) 1966, Ballon d'Or (men) 1967, Ballon d'Or (men) 1968).
-Model: Ballon d'Or (men) 1965: Eusébio (Portugal). Ballon d'Or (men) 1966: Bobby Charlton (England). Ballon d'Or (men) 1967: Flórián Albert (Hungary).
-
-Type: explain
-Q: Compare Ballon d'Or (men) 1965 and Ballon d'Or (men) 1966. What is each one, and what is the key difference between them?
-Model: Ballon d'Or (men) 1965: Eusébio (Portugal). Ballon d'Or (men) 1966: Bobby Charlton (England).
-
-Type: explain
-Q: Compare Ballon d'Or (men) 1967 and Ballon d'Or (men) 1968. What is each one, and what is the key difference between them?
-Model: Ballon d'Or (men) 1967: Flórián Albert (Hungary). Ballon d'Or (men) 1968: George Best (Northern Ireland).
+Q: How many Ballon d'Ors did Dutch players win from 1971 to 1992?
+A: Seven
+Also: 7
+Choices: Five ; Six ; Nine
+Why: Cruyff three, Gullit one and van Basten three.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Ballon d'Or (men) 1965 ; Ballon d'Or (men) 1966 ; Ballon d'Or (men) 1967 ; Ballon d'Or (men) 1968 ; Ballon d'Or (men) 1969
-Why: Ballon d'Or (men) 1965: 1965. Ballon d'Or (men) 1966: 1966. Ballon d'Or (men) 1967: 1967. Ballon d'Or (men) 1968: 1968. Ballon d'Or (men) 1969: 1969.
+Q: Put these Ballon d'Or winners in order, earliest first.
+Items: Eusébio ; Gerd Müller ; Allan Simonsen ; Paolo Rossi ; Jean-Pierre Papin
+Why: 1965, 1970, 1977, 1982 and 1991.
+
+Type: explain
+Q: Why do Ballon d'Or winners cluster in countries and clubs that are winning big trophies?
+Model: Voters, mainly journalists, tend to reward players who shine in major finals and tournaments, such as Rossi after the 1982 World Cup or Matthäus after 1990. Strong club sides like Milan or Bayern also give their players the stage to stand out. So the list follows the most successful teams of each era.
+Why: Awards reflect team success as well as individual skill.

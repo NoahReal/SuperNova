@@ -1,126 +1,80 @@
 ---
 id: deep-dive-more-wellness-1
-title: Macronutrients, Protein quality and Fibre
+title: The food guide plate, protein quality, hydration and two kinds of exercise
 unit: deep-dive-more-wellness
 visuals: photo:Protein quality | links
+sources: Canada's Food Guide, Wikipedia => https://en.wikipedia.org/wiki/Canada%27s_Food_Guide ;; Complete protein, Wikipedia => https://en.wikipedia.org/wiki/Complete_protein ;; Dehydration, Wikipedia => https://en.wikipedia.org/wiki/Dehydration ;; Anaerobic exercise, Wikipedia => https://en.wikipedia.org/wiki/Anaerobic_exercise
 ---
 
 ## Why it matters
 
-In this lesson: Macronutrients, Protein quality, Fibre, Glycemic index, Vitamin D, Hydration, Caloric balance and Aerobic vs anaerobic.
+In this lesson: Macronutrients, Protein quality, Fibre, Vitamin D, Hydration and Aerobic vs anaerobic.
+
+Canada's own food guide changed dramatically in 2019, and many people still picture the old rainbow of servings. This lesson pulls together the basics of eating, drinking and moving in a way that matches current Canadian guidance and the science behind it.
 
 ## The basic idea
 
-What are the three macronutrients? Carbohydrates, protein and fat.
+Health guidance has shifted from counting servings of individual nutrients to looking at overall patterns: what fills your plate, what you drink and how you move.
 
-What makes a complete protein? It contains all essential amino acids.
-
-Why is fibre beneficial? It aids digestion and gut health and lowers cholesterol.
-
-What does glycemic index measure? How quickly a food raises blood sugar.
-
-Why do Canadians often need vitamin D? Limited winter sun reduces production.
-
-How much does hydration affect performance? Even mild dehydration lowers focus and endurance.
-
-What drives weight change? Calories in versus energy expended over time.
-
-How do aerobic and anaerobic exercise differ? Aerobic uses oxygen for sustained effort; anaerobic is short, intense.
+The three macronutrients, carbohydrate, protein and fat, all have a place. Protein quality depends on amino acids. A complete protein contains all nine essential amino acids in useful amounts; animal foods, soy and quinoa are examples. Most plant proteins are low in one or more, but combining them, such as rice with beans or hummus with whole-wheat pita, fills the gaps over the day. Fibre from vegetables, fruit, whole grains and legumes supports digestion and heart health, and many Canadians get less than experts suggest. Vitamin D gets special attention in Canada because winter sunlight is too weak for the skin to make much of it.
 
 ## How it works
 
-Macronutrients: Each gives energy.
+Water makes up roughly 50 to 60 percent of an adult's body weight. You lose it through breathing, sweat and urine, and thirst is the body's main signal to replace it. Even mild dehydration, around 2 percent of body weight lost through sweat, can reduce endurance and concentration; for a 70 kg person, that is 70 × 0.02 = 1.4 kg, about the same as 1.4 litres of fluid.
 
-Protein quality: Animal sources are complete.
+Exercise uses two energy systems. Aerobic exercise, like a long walk, run or bike ride, uses oxygen to break down fuel slowly and can last a long time. Anaerobic exercise, like a sprint or heavy lift, releases energy quickly without enough oxygen and can last only seconds to a couple of minutes before fatigue forces you to slow down. Most sports mix both.
 
-Fibre: Soluble and insoluble types.
-
-Glycemic index: Fibre and fat slow it.
-
-Vitamin D: Supports bone health.
-
-Hydration: Thirst is a late signal.
-
-Caloric balance: Quality affects satiety.
-
-Aerobic vs anaerobic: Both improve health.
+Example: On January 22, 2019, Health Canada released a new Canada's Food Guide. It dropped the four food groups and the recommended number of daily servings used since 1992. Instead, it shows a single plate: about half vegetables and fruit, a quarter whole-grain foods and a quarter protein foods, with plant-based proteins encouraged. As fractions, 1/2 + 1/4 + 1/4 = 1, a whole plate. It also named water as the drink of choice and added advice about habits, such as cooking more often, eating with others and reading labels. Milk was no longer a separate food group; dairy became one of many protein options.
 
 ## Watch out for
 
-Macronutrients: Needs vary by person.
-
-Protein quality: Combine plant sources.
-
-Fibre: Add gradually.
-
-Glycemic index: Portion size also matters.
-
-Vitamin D: Excess is harmful.
-
-Hydration: Overdrinking can cause hyponatremia.
-
-Caloric balance: Metabolism adapts.
-
-Aerobic vs anaerobic: Mix for balance.
+Don't treat the food guide plate as a strict rule for every meal or every person. It is a general picture of healthy eating patterns for the population. People with medical conditions, athletes and pregnant people may have different needs, which a doctor or registered dietitian can help with.
 
 ## Questions
 
 Type: short
-Q: What are the three macronutrients?
-A: Carbohydrates, protein and fat.
-Choices: It contains all essential amino acids. ; Light, deep and REM sleep.
-Why: Each gives energy. Needs vary by person.
+Q: What makes a protein "complete"?
+A: It contains all nine essential amino acids
+Also: all essential amino acids
+Choices: It has no fat ; It comes only from meat ; It contains fibre
+Why: Animal foods, soy and quinoa are complete proteins.
 
 Type: short
-Q: What makes a complete protein?
-A: It contains all essential amino acids.
-Choices: High intake raises blood pressure. ; Cues, small steps and consistent repetition.
-Why: Animal sources are complete. Combine plant sources.
-
-Type: recall
-Q: Why is fibre beneficial?
-A: It aids digestion and gut health and lowers cholesterol.
-Choices: Calories in versus energy expended over time. ; They are energy-dense and easy to overeat.
-Why: Soluble and insoluble types. Add gradually.
-
-Type: recall
-Q: What does glycemic index measure?
-A: How quickly a food raises blood sugar.
-Choices: It aids digestion and gut health and lowers cholesterol. ; Plants, olive oil, fish and moderate wine.
-Why: Fibre and fat slow it. Portion size also matters.
+Q: Why is rice with beans a good protein combination?
+A: Each supplies amino acids the other is low in
+Also: complementary proteins ; they fill each other's gaps
+Choices: Rice contains no protein ; Beans contain no carbohydrate ; The mixture has fewer calories
+Why: Combining plant proteins provides all the essential amino acids.
 
 Type: short
-Q: Why do Canadians often need vitamin D?
-A: Limited winter sun reduces production.
-Choices: Light, deep and REM sleep. ; Cues, small steps and consistent repetition.
-Why: Supports bone health. Excess is harmful.
+Q: For a 70 kg person, about how much is 2 percent of body weight?
+A: About 1.4 kg
+Also: 1.4 ; 1.4 kg
+Choices: About 0.2 kg ; About 7 kg ; About 14 kg
+Why: 70 × 0.02 = 1.4 kg, roughly 1.4 litres of water.
 
-Type: recall
-Q: How much does hydration affect performance?
-A: Even mild dehydration lowers focus and endurance.
-Choices: How quickly a food raises blood sugar. ; Plants, olive oil, fish and moderate wine.
-Why: Thirst is a late signal. Overdrinking can cause hyponatremia.
+Type: short
+Q: Which kind of exercise uses oxygen to fuel long, steady effort?
+A: Aerobic exercise
+Also: aerobic
+Choices: Anaerobic exercise ; Isometric exercise ; Plyometric exercise
+Why: Aerobic work breaks down fuel slowly with oxygen.
 
-Type: recall
-Q: What drives weight change?
-A: Calories in versus energy expended over time.
-Choices: Even mild dehydration lowers focus and endurance. ; It aids digestion and gut health and lowers cholesterol.
-Why: Quality affects satiety. Metabolism adapts.
+Type: short
+Q: In which year did Health Canada release the current plate-style food guide?
+A: 2019
+Choices: 1992 ; 2007 ; 2024
+Why: It replaced the four food groups used since 1992.
 
-Type: recall
-Q: How do aerobic and anaerobic exercise differ?
-A: Aerobic uses oxygen for sustained effort, anaerobic is short, intense.
-Choices: The maximum rate of oxygen use during exercise. ; They are energy-dense and easy to overeat.
-Why: Both improve health. Mix for balance.
+Type: short
+Q: About what share of the 2019 food guide plate is vegetables and fruit?
+A: About half
+Also: half ; 1/2
+Choices: About a quarter ; About a third ; Nearly all of it
+Why: The rest is a quarter whole grains and a quarter protein foods.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Macronutrients, Protein quality, Fibre, Glycemic index).
-Model: What are the three macronutrients? Carbohydrates, protein and fat. What makes a complete protein? It contains all essential amino acids. Why is fibre beneficial? It aids digestion and gut health and lowers cholesterol.
-
-Type: explain
-Q: Compare Macronutrients and Protein quality. What is each one, and what is the key difference between them?
-Model: What are the three macronutrients? Carbohydrates, protein and fat. What makes a complete protein? It contains all essential amino acids.
-
-Type: explain
-Q: Compare Fibre and Glycemic index. What is each one, and what is the key difference between them?
-Model: Why is fibre beneficial? It aids digestion and gut health and lowers cholesterol. What does glycemic index measure? How quickly a food raises blood sugar.
+Type: short
+Q: What does the 2019 food guide name as the drink of choice?
+A: Water
+Choices: Milk ; Fruit juice ; Sports drinks
+Why: The guide moved milk into the protein foods and recommended water for drinking.

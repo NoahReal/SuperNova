@@ -1,114 +1,80 @@
 ---
 id: deep-dive-more-climate-2
-title: Hurricanes, Monsoon and Ozone layer
+title: Hurricanes, monsoons, ozone and the cooling power of aerosols
 unit: deep-dive-more-climate
 visuals: photo:Tropical cyclone | links
 builds_on: deep-dive-more-climate-1
+sources: Montreal Protocol, Wikipedia => https://en.wikipedia.org/wiki/Montreal_Protocol ;; Mount Pinatubo, Wikipedia => https://en.wikipedia.org/wiki/Mount_Pinatubo ;; Monsoon, Wikipedia => https://en.wikipedia.org/wiki/Monsoon ;; Ozone depletion, Wikipedia => https://en.wikipedia.org/wiki/Ozone_depletion
 ---
 
 ## Why it matters
 
-In this lesson: Hurricanes, Monsoon, Ozone layer, Climate vs weather, Aerosols, Tides and Cloud feedback.
+In this lesson: hurricane formation, monsoons, the ozone layer, weather versus climate, aerosols, tides and why clouds are hard to model.
+
+Monsoon rains feed over a billion people, the ozone layer protects every living thing from UV, and a single volcano can cool the whole planet for a year. These are the big levers of the climate system.
 
 ## The basic idea
 
-What conditions let hurricanes form? Warm ocean water, moist air and low wind shear.
+Some climate drivers work season by season; others work through tiny particles and thin layers of gas.
 
-What causes a monsoon? Seasonal temperature differences between land and sea reverse wind direction.
+**Hurricanes** form over warm ocean water, generally above about 26.5°C, with moist air and low wind shear. A **monsoon** is a seasonal reversal of winds caused by land and sea heating differently. In summer, land heats faster than the ocean, air rises over the land and moist ocean air flows in, bringing heavy rain. In winter the pattern reverses. India's southwest monsoon, from June to September, brings about three quarters of the country's yearly rain.
 
-Why does the ozone layer matter? It absorbs most harmful ultraviolet radiation.
-
-What is the difference between climate and weather? Weather is short-term conditions; climate is the long-term average.
-
-How do aerosols affect climate? They reflect sunlight and seed clouds, usually cooling.
-
-What causes ocean tides? The gravity of the Moon and Sun pulling on the oceans.
-
-Why are clouds hard to model? They can both cool by reflecting sunlight and warm by trapping heat.
+The **ozone layer** in the stratosphere absorbs most harmful ultraviolet radiation. **Weather** is short-term conditions; **climate** is the long-term average.
 
 ## How it works
 
-Hurricanes: Heat is the fuel.
+Small particles called **aerosols**, such as sulphate droplets from volcanoes or pollution, reflect sunlight and help seed clouds, usually cooling the climate.
 
-Monsoon: Summer land heats and draws moist air in.
+Example: In June 1991, Mount Pinatubo in the Philippines erupted, blasting about 15 million tonnes of sulphur dioxide into the stratosphere. The sulphate haze spread around the globe and cooled average temperatures by about 0.5°C in 1992, before the particles settled out over the next few years.
 
-Ozone layer: CFCs destroyed it, prompting the Montreal Protocol.
+The ozone story shows people can fix a global problem. In 1985 British Antarctic Survey scientists reported a deep seasonal "hole" in ozone over Antarctica, caused by chlorofluorocarbons (CFCs) from fridges and spray cans. The **Montreal Protocol**, signed in Montreal in 1987, phased those chemicals out, and it is the only UN treaty ratified by every country. The ozone layer is now slowly recovering.
 
-Climate vs weather: One cold day does not disprove warming.
-
-Aerosols: Volcanic eruptions can cool the planet temporarily.
-
-Tides: Spring tides occur when they align.
-
-Cloud feedback: The effect depends on type and height.
+**Tides** come from the gravity of the Moon and, to a lesser degree, the Sun pulling on the oceans. **Clouds** are hard to model because they work both ways: low, thick clouds cool by reflecting sunlight, while high, thin clouds warm by trapping heat, and they form at scales smaller than most climate models can see.
 
 ## Watch out for
 
-Hurricanes: Warming may increase intensity more than frequency.
-
-Monsoon: Timing varies year to year.
-
-Ozone layer: Ozone near the ground is a pollutant.
-
-Climate vs weather: Predicting weather is harder beyond days than climate trends.
-
-Aerosols: Soot can absorb and warm.
-
-Tides: Local geography changes the range.
-
-Cloud feedback: Largest uncertainty in sensitivity.
+Mixing up the ozone hole and global warming. They are separate problems with different causes. CFCs thin the ozone layer and let more UV through; greenhouse gases trap heat. The ozone hole doesn't let heat "escape in" and isn't the main cause of warming.
 
 ## Questions
 
-Type: recall
-Q: What conditions let hurricanes form?
-A: Warm ocean water, moist air and low wind shear.
-Choices: The gravity of the Moon and Sun pulling on the oceans. ; They can both cool by reflecting sunlight and warm by trapping heat.
-Why: Heat is the fuel. Warming may increase intensity more than frequency.
-
-Type: recall
+Type: short
 Q: What causes a monsoon?
-A: Seasonal temperature differences between land and sea reverse wind direction.
-Choices: A circulation where air rises at the equator, moves poleward aloft and sinks near 30 degrees. ; They reflect sunlight and seed clouds, usually cooling.
-Why: Summer land heats and draws moist air in. Timing varies year to year.
+A: Land and sea heating at different rates, reversing seasonal winds
+Choices: The Moon's gravity ; Ocean currents freezing ; Volcanic eruptions
+Why: Summer land heats fast, drawing in moist ocean air.
 
 Type: short
-Q: Why does the ozone layer matter?
-A: It absorbs most harmful ultraviolet radiation.
-Why: CFCs destroyed it, prompting the Montreal Protocol. Ozone near the ground is a pollutant.
+Q: About how much of India's yearly rain comes from the summer monsoon?
+A: About three quarters
+Choices: About a tenth ; About a quarter ; All of it
+Why: The June to September monsoon brings most of the year's rain.
 
-Type: recall
-Q: What is the difference between climate and weather?
-A: Weather is short-term conditions, climate is the long-term average.
-Choices: The fraction of sunlight reflected, ice reflects a lot. ; Thermal expansion of warming water and melting land ice.
-Why: One cold day does not disprove warming. Predicting weather is harder beyond days than climate trends.
+Type: short
+Q: How did Mount Pinatubo's 1991 eruption affect global temperature?
+A: It cooled the planet by about 0.5°C
+Choices: It warmed the planet by 2°C ; It had no measurable effect ; It cooled the planet by 5°C
+Why: Sulphate particles in the stratosphere reflected sunlight for over a year.
 
-Type: recall
-Q: How do aerosols affect climate?
-A: They reflect sunlight and seed clouds, usually cooling.
-Choices: The fraction of sunlight reflected, ice reflects a lot. ; Differences in water density from temperature and salinity.
-Why: Volcanic eruptions can cool the planet temporarily. Soot can absorb and warm.
+Type: short
+Q: Which chemicals caused the Antarctic ozone hole?
+A: Chlorofluorocarbons (CFCs)
+Choices: Carbon dioxide ; Methane ; Water vapour
+Why: CFCs release chlorine that destroys ozone in the cold stratosphere.
 
-Type: recall
-Q: What causes ocean tides?
-A: The gravity of the Moon and Sun pulling on the oceans.
-Choices: Differences in water density from temperature and salinity. ; It dissolves to form carbonic acid, lowering pH.
-Why: Spring tides occur when they align. Local geography changes the range.
+Type: short
+Q: In which city was the 1987 treaty to protect the ozone layer signed?
+A: Montreal
+Choices: Kyoto ; Paris ; Geneva
+Why: The Montreal Protocol phased out ozone-depleting chemicals worldwide.
 
-Type: recall
-Q: Why are clouds hard to model?
-A: They can both cool by reflecting sunlight and warm by trapping heat.
-Choices: Seasonal temperature differences between land and sea reverse wind direction. ; Warm ocean water, moist air and low wind shear.
-Why: The effect depends on type and height. Largest uncertainty in sensitivity.
+Type: short
+Q: How do aerosols usually affect climate?
+A: They cool it by reflecting sunlight
+Choices: They warm it by trapping heat ; They have no effect ; They destroy the ozone layer
+Why: Bright particles bounce sunlight back to space and help form clouds.
 
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Hurricanes, Monsoon, Ozone layer, Climate vs weather).
-Model: What conditions let hurricanes form? Warm ocean water, moist air and low wind shear. What causes a monsoon? Seasonal temperature differences between land and sea reverse wind direction. Why does the ozone layer matter? It absorbs most harmful ultraviolet radiation.
-
-Type: explain
-Q: Compare Hurricanes and Monsoon. What is each one, and what is the key difference between them?
-Model: What conditions let hurricanes form? Warm ocean water, moist air and low wind shear. What causes a monsoon? Seasonal temperature differences between land and sea reverse wind direction.
-
-Type: explain
-Q: Compare Ozone layer and Climate vs weather. What is each one, and what is the key difference between them?
-Model: Why does the ozone layer matter? It absorbs most harmful ultraviolet radiation. What is the difference between climate and weather? Weather is short-term conditions, climate is the long-term average.
+Type: short
+Q: Why are clouds hard to represent in climate models?
+A: They can cool or warm, and form at small scales
+Choices: They don't affect climate ; Satellites can't see them ; They only occur at night
+Why: Their net effect depends on height, thickness and location.

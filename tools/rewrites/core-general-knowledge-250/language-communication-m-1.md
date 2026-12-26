@@ -1,6 +1,6 @@
 ---
 title: Facts, sources, clickbait and fake media
-sources: Lateral Reading: Reading Less and Learning More When Evaluating Digital Information, Stanford History Education Group => https://purl.stanford.edu/yk133ht8603 ;; Lateral reading, Wikipedia => https://en.wikipedia.org/wiki/Lateral_reading ;; Deepfake, Wikipedia => https://en.wikipedia.org/wiki/Deepfake ;; Echo chamber (media), Wikipedia => https://en.wikipedia.org/wiki/Echo_chamber_(media)
+sources: Lateral Reading: Reading Less and Learning More When Evaluating Digital Information, Stanford History Education Group => https://purl.stanford.edu/yk133ht8603 ;; Deepfake, Wikipedia => https://en.wikipedia.org/wiki/Deepfake ;; Echo chamber (media), Wikipedia => https://en.wikipedia.org/wiki/Echo_chamber_(media)
 ---
 
 ## Why it matters

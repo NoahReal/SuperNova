@@ -1,140 +1,84 @@
 ---
 id: championships-4
-title: CONCACAF Gold Cup 2023, CONCACAF Gold Cup 2025 and UEFA Nations League 2019
+title: Nations League, Olympic football and the first European Cups
 unit: championships
 visuals: cmap:CONCACAF Gold Cup 2023 ; CONCACAF Gold Cup 2025 ; UEFA Nations League 2019 ; UEFA Nations League 2021 ; UEFA Nations League 2023 ; UEFA Nations League 2025 ; Olympic football (men) 2016 ; Olympic football (men) 2020 | map:Portugal ; Germany ; Mexico ; France ; Spain | links
 builds_on: championships-3
+sources: 1960 European Cup final, Wikipedia => https://en.wikipedia.org/wiki/1960_European_Cup_final ;; UEFA Nations League, Wikipedia => https://en.wikipedia.org/wiki/UEFA_Nations_League ;; Football at the Summer Olympics, Wikipedia => https://en.wikipedia.org/wiki/Football_at_the_Summer_Olympics ;; List of European Cup and UEFA Champions League finals, Wikipedia => https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals
 ---
 
 ## Why it matters
 
-In this lesson: CONCACAF Gold Cup 2023, CONCACAF Gold Cup 2025, UEFA Nations League 2019, UEFA Nations League 2021, UEFA Nations League 2023, UEFA Nations League 2025, Olympic football (men) 2016, Olympic football (men) 2020, Olympic football (men) 2024, Olympic football (women) 2016, Olympic football (women) 2020, Olympic football (women) 2024, European Cup / UEFA Champions League 195, European Cup / UEFA Champions League 195, European Cup / UEFA Champions League 195, European Cup / UEFA Champions League 195, European Cup / UEFA Champions League 196, European Cup / UEFA Champions League 196, European Cup / UEFA Champions League 196, European Cup / UEFA Champions League 196, European Cup / UEFA Champions League 196, European Cup / UEFA Champions League 196, European Cup / UEFA Champions League 196, European Cup / UEFA Champions League 196, European Cup / UEFA Champions League 196, European Cup / UEFA Champions League 196, European Cup / UEFA Champions League 197 and European Cup / UEFA Champions League 197.
+In this lesson: the UEFA Nations League, the Gold Cups of 2023 and 2025, Olympic football from 2016 to 2024, and the European Cup's first era from 1956 to 1971.
+
+Newer competitions like the Nations League fill the international calendar, the Olympics give younger players and women's teams a gold-medal stage, and the early European Cup created the club rivalries that still define Europe. Together they explain much of the modern trophy cabinet.
 
 ## The basic idea
 
-Who was the winner of CONCACAF Gold Cup 2023? Mexico.
+The **UEFA Nations League**, started in 2018, replaced most friendlies with competitive games, ending in a four-team final round. Portugal won the first edition in 2019, France in 2021, Spain in 2023, and Portugal again in 2025, beating Spain on penalties. In North America, Mexico won the Gold Cup in both 2023 and 2025.
 
-Who was the winner of CONCACAF Gold Cup 2025? Mexico.
+**Olympic men's football** is mostly an under-23 tournament, with three older players allowed per team. Brazil finally won gold at home in 2016, with Neymar scoring the winning shootout penalty against Germany, and kept it in Tokyo, played in 2021. Spain won in Paris in 2024, beating France 5-3 after extra time. **Olympic women's football** has no age limit: Germany won in 2016, Canada in Tokyo, and the United States in 2024, beating Brazil 1-0 with a goal from Mallory Swanson.
 
-Who was the winner of UEFA Nations League 2019? Portugal.
+## How it works
 
-UEFA Nations League 2021: France.
+The **European Cup** began in 1955-56 for league champions. **Real Madrid** won the first five, from 1956 to 1960. **Benfica**, led by Eusébio, won the next two, in 1961 and 1962. The Milan clubs followed: AC Milan in 1963, and Inter, under Helenio Herrera's defensive catenaccio, in 1964 and 1965. Real Madrid won a sixth in 1966. Then the north took over: Celtic in 1967 as the first British winners, Manchester United in 1968, ten years after the Munich air disaster, AC Milan again in 1969, Feyenoord in 1970 as the first Dutch winners, and Ajax in 1971.
 
-Who was the winner of UEFA Nations League 2023? Spain.
+Example: The 1960 final at Hampden Park in Glasgow, on May 18, 1960, in front of more than 127,000 fans. Real Madrid beat Eintracht Frankfurt 7-3. Ferenc Puskás scored four and Alfredo Di Stéfano three, so the two of them scored all seven: 4 + 3 = 7. It remains the highest-scoring European Cup final and is often called the greatest club match ever played.
 
-Who was the winner of UEFA Nations League 2025? Portugal.
+## Watch out for
 
-Olympic football (men) 2016: Neymar's winning penalty at home.
-
-Olympic football (men) 2020: Held in 2021.
-
-Who was the winner of Olympic football (men) 2024? Spain.
-
-Olympic football (women) 2016: Germany.
-
-Olympic football (women) 2020: Beat Sweden on penalties; held in 2021.
-
-Who was the winner of Olympic football (women) 2024? USA.
-
-Who was the winner of European Cup / UEFA Champions League 1956? Real Madrid.
-
-Who was the winner of European Cup / UEFA Champions League 1957? Real Madrid.
-
-## More to know
-
-Which championship fits this description: 3-2 (a.e.t.). European Cup / UEFA Champions League 1958.
-
-Who was the winner of European Cup / UEFA Champions League 1959? Real Madrid.
-
-Who was the winner of European Cup / UEFA Champions League 1960? Real Madrid.
-
-Who was the winner of European Cup / UEFA Champions League 1961? Benfica.
-
-Who was the winner of European Cup / UEFA Champions League 1962? Benfica.
-
-Who was the winner of European Cup / UEFA Champions League 1963? AC Milan.
-
-Who was the winner of European Cup / UEFA Champions League 1964? Inter Milan.
-
-Who was the winner of European Cup / UEFA Champions League 1965? Inter Milan.
-
-Who was the winner of European Cup / UEFA Champions League 1966? Real Madrid.
-
-Which championship fits this description: First British winner. European Cup / UEFA Champions League 1967.
-
-Who was the winner of European Cup / UEFA Champions League 1968? Manchester United.
-
-Who was the winner of European Cup / UEFA Champions League 1969? AC Milan.
-
-Which championship fits this description: 2-1 (a.e.t.). European Cup / UEFA Champions League 1970.
-
-Which championship fits this description: Panathinaikos. European Cup / UEFA Champions League 1971.
+Olympic men's medals do not rank alongside the World Cup, because most teams send under-23 squads. For women's teams, Olympic gold is a full-strength senior title, and many players rank it alongside the World Cup.
 
 ## Questions
 
 Type: short
-Q: Who was the winner of CONCACAF Gold Cup 2023?
-A: Mexico
-Choices: Ballon d'Or (men) 1977 ; FIFA World Cup 1958
-
-Type: short
-Q: Who was the winner of UEFA Nations League 2019?
+Q: Which country won the first UEFA Nations League in 2019?
 A: Portugal
-Choices: FIFA World Cup 2002 ; Bundesliga (Germany) 2006-07
+Also: Portuguese team
+Choices: Netherlands ; France ; Spain
+Why: Portugal also won the 2025 edition.
 
 Type: short
-Q: Who was the winner of UEFA Nations League 2025?
-A: Portugal
-Choices: Ballon d'Or (men) 1991 ; Africa Cup of Nations (AFCON) 2004
+Q: How many older players may each men's Olympic team include?
+A: Three
+Also: 3
+Choices: None ; Five ; Two
+Why: The rest of the squad must be under 23.
 
 Type: short
-Q: Who was the winner of Olympic football (men) 2024?
-A: Spain
-Choices: Serie A (Italy) 2019-20 ; Copa América 2011
+Q: Who scored the winning goal in the 2024 Olympic women's final?
+A: Mallory Swanson
+Also: Swanson
+Choices: Sophia Wilson ; Trinity Rodman ; Lindsey Horan
+Why: The United States beat Brazil 1-0 in Paris.
 
 Type: short
-Q: Who was the winner of Olympic football (women) 2024?
-A: USA
-Choices: MLS Cup 2022 ; Bundesliga (Germany) 2006-07
-
-Type: recall
-Q: 3-2 (a.e.t.). Which championship is this?
-A: European Cup / UEFA Champions League 1958
-Choices: European Cup / UEFA Champions League 1971 ; European Cup / UEFA Champions League 1991
-
-Type: short
-Q: Who was the winner of European Cup / UEFA Champions League 1960?
+Q: Which club won the first five European Cups?
 A: Real Madrid
-Choices: Copa América 2021 ; Johan Cruyff (Netherlands)
+Also: Madrid
+Choices: Benfica ; AC Milan ; Barcelona
+Why: Real won every final from 1956 to 1960.
 
 Type: short
-Q: Who was the winner of European Cup / UEFA Champions League 1963?
-A: AC Milan
-Choices: Ballon d'Or (men) 1991 ; Copa Libertadores 2015
+Q: How many goals did Ferenc Puskás score in the 1960 European Cup final?
+A: Four
+Also: 4
+Choices: Three ; Two ; Five
+Why: Di Stéfano scored the other three in a 7-3 win.
 
 Type: short
-Q: Who was the winner of European Cup / UEFA Champions League 1966?
-A: Real Madrid
-Choices: FIFA World Cup 1950 ; Ballon d'Or (men) 1963
-
-Type: short
-Q: Who was the winner of European Cup / UEFA Champions League 1969?
-A: AC Milan
-Choices: Seattle Sounders ; Bundesliga (Germany) 2006-07
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (CONCACAF Gold Cup 2023, CONCACAF Gold Cup 2025, UEFA Nations League 2019, UEFA Nations League 2021).
-Model: Who was the winner of CONCACAF Gold Cup 2023? Mexico. Who was the winner of CONCACAF Gold Cup 2025? Mexico. Who was the winner of UEFA Nations League 2019? Portugal.
-
-Type: explain
-Q: Compare CONCACAF Gold Cup 2023 and CONCACAF Gold Cup 2025. What is each one, and what is the key difference between them?
-Model: Who was the winner of CONCACAF Gold Cup 2023? Mexico. Who was the winner of CONCACAF Gold Cup 2025? Mexico.
-
-Type: explain
-Q: Compare UEFA Nations League 2019 and UEFA Nations League 2021. What is each one, and what is the key difference between them?
-Model: Who was the winner of UEFA Nations League 2019? Portugal. UEFA Nations League 2021: France.
+Q: Which club was the first Dutch winner of the European Cup?
+A: Feyenoord
+Also: Feyenoord Rotterdam
+Choices: Ajax ; PSV Eindhoven ; AZ Alkmaar
+Why: Feyenoord won in 1970, a year before Ajax's first.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Olympic football (men) 2016 ; UEFA Nations League 2019 ; UEFA Nations League 2021 ; CONCACAF Gold Cup 2023 ; CONCACAF Gold Cup 2025
-Why: Olympic football (men) 2016: 2016. UEFA Nations League 2019: 2019. UEFA Nations League 2021: 2021. CONCACAF Gold Cup 2023: 2023. CONCACAF Gold Cup 2025: 2025.
+Q: Put these European Cup winners in order, earliest first.
+Items: Benfica ; Inter ; Celtic ; Manchester United ; Feyenoord
+Why: 1961, 1964, 1967, 1968 and 1970.
+
+Type: explain
+Q: Why was the Nations League created, and how did it change international football?
+Model: UEFA wanted to replace meaningless friendlies with competitive matches, so teams were grouped into divisions with promotion and relegation and a final tournament for the top sides. It gave national teams more meaningful games against similar opponents. Big nations now take it seriously, as winners like Spain and Portugal show.
+Why: Competition format shapes how seriously teams treat games.

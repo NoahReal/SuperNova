@@ -1,105 +1,86 @@
 ---
 id: extended-core-1
-title: Contract: intention, Contract: certainty and Unconscionability
+title: Advanced formation and vitiating factors: intention, certainty, unfairness and frustration
 unit: extended-core
 visuals: photo:Frustration | links
 photo_from: pre-course-business-law/extended-core-1
+sources: Krell v Henry, Wikipedia => https://en.wikipedia.org/wiki/Krell_v_Henry ;; Balfour v Balfour, Wikipedia => https://en.wikipedia.org/wiki/Balfour_v_Balfour ;; Frustration in English law, Wikipedia => https://en.wikipedia.org/wiki/Frustration_in_English_law ;; Unconscionability, Wikipedia => https://en.wikipedia.org/wiki/Unconscionability
 ---
 
 ## Why it matters
 
-In this lesson: Contract: intention, Contract: certainty, Unconscionability, Duress, Undue influence and Frustration.
+In this lesson: intention to create legal relations, certainty of terms, unconscionability, duress, undue influence and frustration.
 
-Courts enforce commercial bargains. Clear terms prevent disputes.
+Even when offer, acceptance and consideration are present, a contract can still fail. Advanced questions test whether you can spot these hidden defects and, just as importantly, resist stretching them to cover ordinary bad deals.
 
 ## The basic idea
 
-Why are social agreements usually not contracts? The parties lack intention to create legal relations.
+A contract can fail because the parties never meant to be bound, because the terms are too vague, because consent was tainted, or because events changed everything.
 
-Why must contract terms be certain? Courts cannot enforce vague agreements.
+Social and family agreements are presumed to lack **intention to create legal relations**, while commercial bargains are presumed to have it. In *Balfour v Balfour* (1919), a husband's promise of a monthly allowance to his wife was not enforceable. Terms must be **certain**: courts cannot enforce vague agreements or an "agreement to agree" later on price. **Unconscionability** sets aside a contract arising from unequal bargaining power that produces an improvident bargain, but it does not apply to every bad deal. **Duress** is illegitimate pressure or threats, not hard bargaining. **Undue influence** is abuse of a position of trust to obtain consent; unlike misrepresentation, it is about pressure, not false statements.
 
-What is unconscionability? A contract so unfair that arises from unequal bargaining power may be set aside.
-
-What is duress? Pressure or threats forcing agreement.
-
-What is undue influence? One party abusing a position of trust to obtain consent.
-
-What is frustration of contract? An unforeseen event makes performance impossible or radically different.
+**Frustration** ends a contract when an unforeseen event, not the fault of either party, makes performance impossible or radically different from what was agreed. Both sides are released from future obligations.
 
 ## How it works
 
-Contract: intention: Courts enforce commercial bargains.
-
-Contract: certainty: Clear terms prevent disputes.
-
-Unconscionability: It protects the weak.
-
-Duress: It makes a contract voidable.
-
-Undue influence: It makes a contract voidable.
-
-Frustration: It discharges the parties.
+Example: Krell v Henry (1903). Edward VII's coronation procession was set for June 26 and 27, 1902. C.S. Henry agreed to rent Paul Krell's flat on Pall Mall for those two days, for £75, to watch the procession, paying a £25 deposit. On June 24 the king was diagnosed with appendicitis and the coronation was postponed. Henry refused to pay the remaining £50. The Court of Appeal held the contract frustrated: although the written agreement did not mention the procession, viewing it was the foundation of the deal, and without it performance was radically different. Henry did not have to pay the balance.
 
 ## Watch out for
 
-Contract: intention: Treating every promise as legal.
-
-Contract: certainty: Allowing agreements to agree.
-
-Unconscionability: Applying it to any bad deal.
-
-Duress: Equating it with hard bargaining.
-
-Undue influence: Mixing with misrepresentation.
-
-Frustration: Using it for higher cost.
+Frustration does not cover a contract simply becoming more expensive or less profitable. If a supplier's costs double, the contract still stands; that is an ordinary commercial risk. The event must make performance impossible or radically different in kind.
 
 ## Questions
 
-Type: recall
+Type: short
 Q: Why are social agreements usually not contracts?
-A: The parties lack intention to create legal relations.
-Choices: A contract so unfair that arises from unequal bargaining power may be set aside. ; To correct unequal bargaining power and information.
-Why: Courts enforce commercial bargains. Treating every promise as legal.
+A: The parties are presumed not to intend legal relations
+Also: no intention to create legal relations
+Choices: They lack an offer ; They are always oral ; They involve no money
+Why: Balfour v Balfour is the classic example.
 
 Type: short
 Q: Why must contract terms be certain?
-A: Courts cannot enforce vague agreements.
-Choices: Pressure or threats forcing agreement. ; The goods must match the description.
-Why: Clear terms prevent disputes. Allowing agreements to agree.
-
-Type: recall
-Q: What is unconscionability?
-A: A contract so unfair that arises from unequal bargaining power may be set aside.
-Choices: To correct unequal bargaining power and information. ; The parties lack intention to create legal relations.
-Why: It protects the weak. Applying it to any bad deal.
+A: Courts cannot enforce vague agreements
+Also: vague terms can't be enforced
+Choices: To make contracts longer ; To satisfy tax rules ; So both sides need lawyers
+Why: An agreement to agree on price later is usually unenforceable.
 
 Type: short
-Q: What is duress?
-A: Pressure or threats forcing agreement.
-Choices: The goods must match the description. ; Courts cannot enforce vague agreements.
-Why: It makes a contract voidable. Equating it with hard bargaining.
+Q: How does duress differ from hard bargaining?
+A: Duress uses illegitimate pressure such as threats
+Also: illegitimate pressure ; threats
+Choices: Duress involves lower prices ; Hard bargaining is illegal ; There is no difference
+Why: Driving a tough bargain is lawful.
 
-Type: recall
-Q: What is undue influence?
-A: One party abusing a position of trust to obtain consent.
-Choices: The parties lack intention to create legal relations. ; An unforeseen event makes performance impossible or radically different.
-Why: It makes a contract voidable. Mixing with misrepresentation.
+Type: short
+Q: What makes undue influence different from misrepresentation?
+A: It is abuse of trust, not a false statement
+Also: pressure through a relationship of trust
+Choices: It requires a written lie ; It only applies to minors ; It always involves violence
+Why: Misrepresentation is about false facts that induce a contract.
 
-Type: recall
-Q: What is frustration of contract?
-A: An unforeseen event makes performance impossible or radically different.
-Choices: A contract so unfair that arises from unequal bargaining power may be set aside. ; Only parties to a contract can sue or be sued on it.
-Why: It discharges the parties. Using it for higher cost.
+Type: short
+Q: Why was Henry's contract frustrated?
+A: The coronation procession, the foundation of the deal, was postponed
+Also: the coronation was cancelled ; the king's illness postponed the procession
+Choices: Krell sold the flat ; Henry ran out of money ; The flat burned down
+Why: Watching the procession was the whole point of the rental.
+
+Type: short
+Q: What is the effect of frustration?
+A: Both parties are released from future obligations
+Also: the contract ends ; both are discharged
+Choices: The breaching party pays double ; The contract is rewritten by the court ; Only the buyer is released
+Why: Neither side is at fault, so the contract simply ends.
+
+Type: short
+Q: Which of these would not frustrate a contract?
+A: The supplier's costs doubling
+Also: higher costs
+Choices: The venue burning down ; A law making performance illegal ; The death of a performer in a personal-services contract
+Why: Rising costs are an ordinary commercial risk.
 
 Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Contract: intention, Contract: certainty, Unconscionability, Duress).
-Model: Why are social agreements usually not contracts? The parties lack intention to create legal relations. Why must contract terms be certain? Courts cannot enforce vague agreements. What is unconscionability? A contract so unfair that arises from unequal bargaining power may be set aside.
-
-Type: explain
-Q: Compare Contract: intention and Contract: certainty. What is each one, and what is the key difference between them?
-Model: Why are social agreements usually not contracts? The parties lack intention to create legal relations. Why must contract terms be certain? Courts cannot enforce vague agreements.
-
-Type: explain
-Q: Compare Unconscionability and Duress. What is each one, and what is the key difference between them?
-Model: What is unconscionability? A contract so unfair that arises from unequal bargaining power may be set aside. What is duress? Pressure or threats forcing agreement.
+Q: Why did the court find Krell v Henry frustrated even though the contract never mentioned the coronation?
+Model: Both parties knew the flat was being rented for the two procession days precisely so Henry could watch the coronation, so that purpose was the foundation of the contract. When the procession was postponed, renting the flat on those days became radically different from what both had intended, so the contract was frustrated.
+Why: Courts look at the shared purpose, not just the written words.

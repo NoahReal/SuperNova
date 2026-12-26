@@ -1,6 +1,6 @@
 ---
 title: Lease accounting, quarterly reports and the auditor's report
-sources: IFRS 16 Leases, IFRS Foundation => https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/ ;; Auditor's report, Wikipedia => https://en.wikipedia.org/wiki/Auditor%27s_report ;; Inventory turnover, Wikipedia => https://en.wikipedia.org/wiki/Inventory_turnover ;; Interim financial statements, Wikipedia => https://en.wikipedia.org/wiki/Interim_financial_statements
+sources: IFRS 16 Leases, IFRS Foundation => https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/ ;; Auditor's report, Wikipedia => https://en.wikipedia.org/wiki/Auditor%27s_report ;; Inventory turnover, Wikipedia => https://en.wikipedia.org/wiki/Inventory_turnover ;; Earnings report, Wikipedia => https://en.wikipedia.org/wiki/Earnings_report
 ---
 
 ## Why it matters

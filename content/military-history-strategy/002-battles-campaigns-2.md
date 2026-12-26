@@ -21,7 +21,7 @@ The 20th century's battles were fought with machine guns, tanks, aircraft carrie
 
 ## How it works
 
-Example: The Gulf War showed a new kind of war. Iraq invaded Kuwait in August 1990. A coalition of 35 countries, including Canada, assembled in Saudi Arabia. The air campaign began on January 17, 1991, and lasted about five weeks, striking command centres, air defences and supply lines with precision-guided weapons and stealth aircraft. The ground war that followed lasted only about 100 hours before a ceasefire on February 28. Coalition deaths were in the hundreds; Iraqi military deaths were in the many thousands. The contrast with the Somme, where armies spent months gaining a few kilometres, shows how far technology, satellites and air power had changed war in 75 years.
+Example: The Gulf War showed a new kind of war. Iraq invaded Kuwait in August 1990. A coalition of more than 30 countries, including Canada, assembled in Saudi Arabia. The air campaign began on January 17, 1991, and lasted about five weeks, striking command centres, air defences and supply lines with precision-guided weapons and stealth aircraft. The ground war that followed lasted only about 100 hours before a ceasefire on February 28. Coalition deaths were in the hundreds; Iraqi military deaths were in the many thousands. The contrast with the Somme, where armies spent months gaining a few kilometres, shows how far technology, satellites and air power had changed war in 75 years.
 
 ## Watch out for
 
