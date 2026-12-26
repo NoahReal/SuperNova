@@ -1,140 +1,84 @@
 ---
 id: championships-14
-title: Ballon d'Or (men) 1993, 1994 and 1995
+title: Ballon d'Or winners, 1993 to 2020: from Baggio to the Messi-Ronaldo duopoly
 unit: championships
 visuals: cmap:Ballon d'Or (men) 1993 ; Ballon d'Or (men) 1994 ; Ballon d'Or (men) 1995 ; Ballon d'Or (men) 1996 ; Ballon d'Or (men) 1997 ; Ballon d'Or (men) 1998 ; Ballon d'Or (men) 1999 ; Ballon d'Or (men) 2000 | map:Argentina ; Portugal ; Bulgaria ; Ukraine ; Liberia ; Germany ; Croatia ; France ; Brazil ; Italy | links
 builds_on: championships-13
+sources: Ballon d'Or, Wikipedia => https://en.wikipedia.org/wiki/Ballon_d%27Or ;; George Weah, Wikipedia => https://en.wikipedia.org/wiki/George_Weah ;; FIFA Ballon d'Or, Wikipedia => https://en.wikipedia.org/wiki/FIFA_Ballon_d%27Or ;; Luka Modrić, Wikipedia => https://en.wikipedia.org/wiki/Luka_Modri%C4%87
 ---
 
 ## Why it matters
 
-In this lesson: Ballon d'Or (men) 1993, Ballon d'Or (men) 1994, Ballon d'Or (men) 1995, Ballon d'Or (men) 1996, Ballon d'Or (men) 1997, Ballon d'Or (men) 1998, Ballon d'Or (men) 1999, Ballon d'Or (men) 2000, Ballon d'Or (men) 2001, Ballon d'Or (men) 2002, Ballon d'Or (men) 2003, Ballon d'Or (men) 2004, Ballon d'Or (men) 2005, Ballon d'Or (men) 2006, Ballon d'Or (men) 2007, Ballon d'Or (men) 2008, Ballon d'Or (men) 2009, Ballon d'Or (men) 2010, Ballon d'Or (men) 2011, Ballon d'Or (men) 2012, Ballon d'Or (men) 2013, Ballon d'Or (men) 2014, Ballon d'Or (men) 2015, Ballon d'Or (men) 2016, Ballon d'Or (men) 2017, Ballon d'Or (men) 2018, Ballon d'Or (men) 2019 and Ballon d'Or (men) 2020.
+In this lesson: the Ballon d'Or from 1993 to 2020, George Weah's historic win, the Brazilian winners, the Messi-Ronaldo era, Luka Modrić's 2018 award, and the cancelled 2020 edition.
+
+This stretch covers the change from a European-only award to a truly global one, and then the most one-sided period in the award's history. If you have heard fans argue about Messi and Ronaldo, the numbers in this lesson are what they are arguing about.
 
 ## The basic idea
 
-Ballon d'Or (men) 1993: Roberto Baggio (Italy).
+The 1990s winners were a mix. Roberto Baggio won in 1993 and Hristo Stoichkov of Bulgaria, Barcelona's striker, in 1994. In 1995 the rules opened the award to non-Europeans playing in Europe, and **George Weah** of Liberia won straight away with AC Milan, still the only African winner. Matthias Sammer won in 1996 after Germany's Euro 96 title, **Ronaldo Nazário** of Brazil in 1997 at age 21, and Zinedine Zidane in 1998 after his two headers in the World Cup final.
 
-Ballon d'Or (men) 1994: Hristo Stoichkov (Bulgaria).
+Brazilians and others shared the next decade: Rivaldo in 1999, Luís Figo in 2000, Michael Owen in 2001, Ronaldo again in 2002, Pavel Nedvěd in 2003, Andriy Shevchenko in 2004, Ronaldinho in 2005, Fabio Cannavaro, a defender, in 2006, and Kaká in 2007.
 
-Ballon d'Or (men) 1995: George Weah (Liberia).
+## How it works
 
-Ballon d'Or (men) 1996: Matthias Sammer (Germany).
+From 2008 the award belonged to two players. **Cristiano Ronaldo** won in 2008, 2013, 2014, 2016 and 2017. **Lionel Messi** won four in a row from 2009 to 2012, then 2015 and 2019. From 2010 to 2015 the award was merged with FIFA's World Player of the Year and called the FIFA Ballon d'Or, before France Football took it back.
 
-Who was the winner of Ballon d'Or (men) 1997? Ronaldo Nazário (Brazil).
+Example: Count the twelve awards from 2008 to 2019. Messi won six (2009, 2010, 2011, 2012, 2015, 2019) and Ronaldo five (2008, 2013, 2014, 2016, 2017), so 6 + 5 = 11 of 12. The only exception was **Luka Modrić** in 2018, after he led Croatia to the World Cup final and won a third straight Champions League with Real Madrid. In 2020 there was no award at all: France Football cancelled it because the pandemic disrupted the season.
 
-Ballon d'Or (men) 1998: Zinedine Zidane (France).
+## Watch out for
 
-Ballon d'Or (men) 1999: Rivaldo (Brazil).
-
-Ballon d'Or (men) 2000: Luís Figo (Portugal).
-
-Ballon d'Or (men) 2001: Michael Owen (England).
-
-Who was the winner of Ballon d'Or (men) 2002? Ronaldo Nazário (Brazil).
-
-Ballon d'Or (men) 2003: Pavel Nedvěd (Czech Republic).
-
-Ballon d'Or (men) 2004: Andriy Shevchenko (Ukraine).
-
-Ballon d'Or (men) 2005: Ronaldinho (Brazil).
-
-Ballon d'Or (men) 2006: Fabio Cannavaro (Italy).
-
-## More to know
-
-Ballon d'Or (men) 2007: Kaká (Brazil).
-
-Who was the winner of Ballon d'Or (men) 2008? Cristiano Ronaldo (Portugal).
-
-Who was the winner of Ballon d'Or (men) 2009? Lionel Messi (Argentina).
-
-Who was the winner of Ballon d'Or (men) 2010? Lionel Messi (Argentina).
-
-Who was the winner of Ballon d'Or (men) 2011? Lionel Messi (Argentina).
-
-Who was the winner of Ballon d'Or (men) 2012? Lionel Messi (Argentina).
-
-Who was the winner of Ballon d'Or (men) 2013? Cristiano Ronaldo (Portugal).
-
-Who was the winner of Ballon d'Or (men) 2014? Cristiano Ronaldo (Portugal).
-
-Who was the winner of Ballon d'Or (men) 2015? Lionel Messi (Argentina).
-
-Who was the winner of Ballon d'Or (men) 2016? Cristiano Ronaldo (Portugal).
-
-Who was the winner of Ballon d'Or (men) 2017? Cristiano Ronaldo (Portugal).
-
-Ballon d'Or (men) 2018: Luka Modrić (Croatia).
-
-Who was the winner of Ballon d'Or (men) 2019? Lionel Messi (Argentina).
-
-Ballon d'Or (men) 2020: Not awarded (COVID-19).
+There are two different Ronaldos. Ronaldo Nazário, the Brazilian striker, won in 1997 and 2002; Cristiano Ronaldo, the Portuguese forward, won five times from 2008 to 2017. When a quiz says "Ronaldo" without a first name, check the years.
 
 ## Questions
 
 Type: short
-Q: Roberto Baggio (Italy). Which championship is this?
-A: Ballon d'Or (men) 1993
-Choices: Ballon d'Or (men) 1994 ; UEFA European Championship (Euros) 2000
+Q: Who became the first non-European to win the Ballon d'Or, in 1995?
+A: George Weah
+Also: Weah
+Choices: Ronaldo Nazário ; Romário ; Gabriel Batistuta
+Why: The award had just been opened to non-Europeans at European clubs.
 
 Type: short
-Q: George Weah (Liberia). Which championship is this?
-A: Ballon d'Or (men) 1995
-Choices: Johan Cruyff (Netherlands) ; Alexia Putellas (Spain)
+Q: Which defender won the Ballon d'Or in 2006?
+A: Fabio Cannavaro
+Also: Cannavaro
+Choices: Paolo Maldini ; John Terry ; Lilian Thuram
+Why: He captained Italy to the 2006 World Cup.
 
 Type: short
-Q: Zinedine Zidane (France). Which championship is this?
-A: Ballon d'Or (men) 1998
-Choices: Ballon d'Or (men) 1987 ; FIFA World Cup 2006
+Q: In which two years did Ronaldo Nazário win the Ballon d'Or?
+A: 1997 and 2002
+Also: 1997, 2002
+Choices: 1996 and 2002 ; 1997 and 1999 ; 1998 and 2002
+Why: His second came after he won the 2002 World Cup.
 
 Type: short
-Q: Michael Owen (England). Which championship is this?
-A: Ballon d'Or (men) 2001
-Choices: UEFA Europa League 2025 ; UEFA Women's Euro 2025
+Q: How many Ballon d'Ors in a row did Messi win from 2009?
+A: Four
+Also: 4
+Choices: Three ; Five ; Two
+Why: 2009, 2010, 2011 and 2012.
 
 Type: short
-Q: Andriy Shevchenko (Ukraine). Which championship is this?
-A: Ballon d'Or (men) 2004
-Choices: FIFA Club World Cup 2025 ; Ballon d'Or (men) 1962
+Q: Who was the only player other than Messi or Ronaldo to win from 2008 to 2019?
+A: Luka Modrić
+Also: Modrić ; Modric
+Choices: Andrés Iniesta ; Antoine Griezmann ; Virgil van Dijk
+Why: He won in 2018 after the World Cup final.
 
 Type: short
-Q: Kaká (Brazil). Which championship is this?
-A: Ballon d'Or (men) 2007
-Choices: Ballon d'Or (men) 2001 ; UEFA European Championship (Euros) 1996
-
-Type: short
-Q: Who was the winner of Ballon d'Or (men) 2009?
-A: Lionel Messi (Argentina)
-Choices: Premier League (England) 2011-12 ; Bundesliga (Germany) 2023-24
-
-Type: short
-Q: Who was the winner of Ballon d'Or (men) 2012?
-A: Lionel Messi (Argentina)
-Choices: Ballon d'Or (men) 1987 ; MLS Cup 2024
-
-Type: short
-Q: Who was the winner of Ballon d'Or (men) 2015?
-A: Lionel Messi (Argentina)
-Choices: Ballon d'Or (men) 2026 ; Ballon d'Or (men) 2003
-
-Type: short
-Q: Luka Modrić (Croatia). Which championship is this?
-A: Ballon d'Or (men) 2018
-Choices: Alfredo Di Stéfano (Spain) ; FIFA World Cup 1970
-
-Type: explain
-Q: In two to four sentences of your own, explain the main ideas of this lesson (Ballon d'Or (men) 1993, Ballon d'Or (men) 1994, Ballon d'Or (men) 1995, Ballon d'Or (men) 1996).
-Model: Ballon d'Or (men) 1993: Roberto Baggio (Italy). Ballon d'Or (men) 1994: Hristo Stoichkov (Bulgaria). Ballon d'Or (men) 1995: George Weah (Liberia).
-
-Type: explain
-Q: Compare Ballon d'Or (men) 1993 and Ballon d'Or (men) 1994. What is each one, and what is the key difference between them?
-Model: Ballon d'Or (men) 1993: Roberto Baggio (Italy). Ballon d'Or (men) 1994: Hristo Stoichkov (Bulgaria).
-
-Type: explain
-Q: Compare Ballon d'Or (men) 1995 and Ballon d'Or (men) 1996. What is each one, and what is the key difference between them?
-Model: Ballon d'Or (men) 1995: George Weah (Liberia). Ballon d'Or (men) 1996: Matthias Sammer (Germany).
+Q: Why was there no Ballon d'Or in 2020?
+A: The pandemic disrupted the season
+Also: COVID-19 ; the pandemic
+Choices: A voting scandal ; A dispute between FIFA and France Football ; No player met the criteria
+Why: France Football cancelled it for that year only.
 
 Type: order
-Q: Put these in order by the year the lesson gives for each, earliest first.
-Items: Ballon d'Or (men) 1993 ; Ballon d'Or (men) 1994 ; Ballon d'Or (men) 1995 ; Ballon d'Or (men) 1996 ; Ballon d'Or (men) 1997
-Why: Ballon d'Or (men) 1993: 1993. Ballon d'Or (men) 1994: 1994. Ballon d'Or (men) 1995: 1995. Ballon d'Or (men) 1996: 1996. Ballon d'Or (men) 1997: 1997.
+Q: Put these Ballon d'Or winners in order, earliest first.
+Items: Hristo Stoichkov ; Zinedine Zidane ; Michael Owen ; Kaká ; Luka Modrić
+Why: 1994, 1998, 2001, 2007 and 2018.
+
+Type: explain
+Q: Why did the 1995 rule change make the Ballon d'Or a different kind of award?
+Model: Before 1995 only European players could win, so stars like Pelé and Maradona were never eligible. Opening it to any player at a European club made it a world player award in practice, and Weah, Ronaldo, Rivaldo, Ronaldinho, Kaká and Messi all won soon after. The list from 1995 on reflects global talent, not just European.
+Why: Eligibility rules shape who appears on an honours list.
